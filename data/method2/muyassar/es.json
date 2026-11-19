@@ -1,0 +1,232 @@
+{
+ "lang": "es",
+ "set": "muyassar",
+ "about": "Item A1, batch 27 (relay/w1/0072-review-queue/decisions-1.3.md #147): the published 1.2-era Muyassar files in Spanish that translate an ayah's words, redone by method 2 for the ayat BACKLOG_144 names (scripts/translate/muyassar-scope.mjs) and no others. Each row starts from the reviewed 1.2 text (web/public/explain/es/<S>_<A>.json) and changes only the spans that translate the ayah's words: the transliteration in parentheses (decision 48), with the bridge the following text needs and a back-translation per sentence (decision 56). `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte; the ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs --replace).",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ); the reviewed 1.2 text of web/public/explain/es",
+ "translator": "Claude Sonnet 5.5 (claude-sonnet-5-5) over the reviewed 1.2 text, with scripts/translate/glossary/es.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 6,
+ "rows": [
+  {
+   "id": "quran:37:35",
+   "ar": "إن أولئك المشركين كانوا في الدنيا إذا قيل لهم: لا إله إلا الله، ودعوا إليها، وأُمروا بترك ما ينافيها، يستكبرون عنها وعلى من جاء بها.",
+   "sentences": [
+    "En verdad, aquellos idólatras estaban en la vida mundanal (idha qila lahum la ilaha illa llah) – cuando se les decía así –, y se les invitaba a esa palabra, y se les ordenaba abandonar lo que la contradice, se mostraban arrogantes ante ella y ante quien la traía."
+   ],
+   "text": "En verdad, aquellos idólatras estaban en la vida mundanal (idha qila lahum la ilaha illa llah) – cuando se les decía así –, y se les invitaba a esa palabra, y se les ordenaba abandonar lo que la contradice, se mostraban arrogantes ante ella y ante quien la traía.",
+   "backSentences": [
+    "Indeed, those polytheists, in the worldly life (idha qila lahum la ilaha illa llah) – when it was said to them thus –, and they were called to that word, and commanded to abandon what contradicts it, they would show arrogance toward it and toward the one who brought it."
+   ],
+   "backTranslation": "Indeed, those polytheists, in the worldly life (idha qila lahum la ilaha illa llah) – when it was said to them thus –, and they were called to that word, and commanded to abandon what contradicts it, they would show arrogance toward it and toward the one who brought it.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.mushrikun"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "37:35",
+     "ar": "إذا قيل لهم: لا إله إلا الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:42:13",
+   "ar": "شرع الله لكم- أيها الناس- من الدِّين الذي أوحيناه إليك -أيها الرسول، وهو الإسلام- ما وصَّى به نوحًا أن يعمله ويبلغه، وما وصينا به إبراهيم وموسى وعيسى (هؤلاء الخمسة هم أولو العزم من الرسل على المشهور) أن أقيموا الدين بالتوحيد وطاعة الله وعبادته دون مَن سواه، ولا تختلفوا في الدين الذي أمرتكم به، عَظُمَ على المشركين ما تدعوهم إليه من توحيد الله وإخلاص العبادة له، الله يصطفي للتوحيد مَن يشاء مِن خلقه، ويوفِّق للعمل بطاعته مَن يرجع إليه.",
+   "sentences": [
+    "Dios os ha prescrito, oh gente, de la religión que os hemos revelado —oh, Mensajero, que es el Islam— lo que recomendó a Noé que practicara y transmitiera, y (wama wassayna bihi ibrahima wamusa wa'isa) – lo que recomendamos a Abraham, Moisés y Jesús – (estos cinco son los de firme resolución entre los Mensajeros, según lo más conocido) (an aqimu d-dina) – es decir: establecer la religión – mediante el monoteísmo, la obediencia a Dios y Su adoración sin nadie más que Él, y que no discrepéis en la religión que os he ordenado. Les resultó grave a los asociadores aquello a lo que los invitáis: el monoteísmo de Dios y la sinceridad en la adoración a Él. Dios elige para el monoteísmo a quien quiere de Su creación, y facilita la práctica de Su obediencia a quien se vuelve a Él."
+   ],
+   "text": "Dios os ha prescrito, oh gente, de la religión que os hemos revelado —oh, Mensajero, que es el Islam— lo que recomendó a Noé que practicara y transmitiera, y (wama wassayna bihi ibrahima wamusa wa'isa) – lo que recomendamos a Abraham, Moisés y Jesús – (estos cinco son los de firme resolución entre los Mensajeros, según lo más conocido) (an aqimu d-dina) – es decir: establecer la religión – mediante el monoteísmo, la obediencia a Dios y Su adoración sin nadie más que Él, y que no discrepéis en la religión que os he ordenado. Les resultó grave a los asociadores aquello a lo que los invitáis: el monoteísmo de Dios y la sinceridad en la adoración a Él. Dios elige para el monoteísmo a quien quiere de Su creación, y facilita la práctica de Su obediencia a quien se vuelve a Él.",
+   "backSentences": [
+    "God has prescribed for you—O people—from the religion which We revealed to you—O Messenger, which is Islam—what He enjoined upon Noah to practice and convey, and (wama wassayna bihi ibrahima wamusa wa'isa) – what We enjoined upon Abraham, Moses, and Jesus – (these five are the resolute messengers according to the well-known view) (an aqimu d-dina) – that is: establish the religion – through monotheism, obedience to God, and worship of Him alone, and not to differ in the religion which I have commanded you. It was great upon the polytheists what you call them to of the oneness of God and sincere worship of Him. God chooses for monotheism whom He wills from His creation, and grants success in acting in obedience to Him to whoever turns back to Him."
+   ],
+   "backTranslation": "God has prescribed for you—O people—from the religion which We revealed to you—O Messenger, which is Islam—what He enjoined upon Noah to practice and convey, and (wama wassayna bihi ibrahima wamusa wa'isa) – what We enjoined upon Abraham, Moses, and Jesus – (these five are the resolute messengers according to the well-known view) (an aqimu d-dina) – that is: establish the religion – through monotheism, obedience to God, and worship of Him alone, and not to differ in the religion which I have commanded you. It was great upon the polytheists what you call them to of the oneness of God and sincere worship of Him. God chooses for monotheism whom He wills from His creation, and grants success in acting in obedience to Him to whoever turns back to Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.isa",
+    "m.islam",
+    "m.musa",
+    "m.mushrikun",
+    "m.rasul",
+    "m.tawhid"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "42:13",
+     "ar": "وما وصينا به إبراهيم وموسى وعيسى"
+    },
+    {
+     "ref": "42:13",
+     "ar": "أن أقيموا الدين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:42:53",
+   "ar": "وكما أوحينا إلى الأنبياء من قبلك -أيها النبي- أوحينا إليك قرآنًا من عندنا، ما كنت تدري قبله ما الكتب السابقة ولا الإيمان ولا الشرائع الإلهية؟ ولكن جعلنا القرآن ضياء للناس نهدي به مَن نشاء مِن عبادنا إلى الصراط المستقيم. وإنك -أيها الرسول- لَتَدُلُّ وَتُرْشِدُ بإذن الله إلى صراط مستقيم- وهو الإسلام- صراط الله الذي له ملك جميع ما في السموات وما في الأرض، لا شريك له في ذلك. ألا إلى الله- أيها الناس- ترجع جميع أموركم من الخير والشر، فيجازي كلا بعمله: إن خيرًا فخير، وإن شرًا فشر.",
+   "sentences": [
+    "Y así como inspiramos a los profetas antes de ti -oh Profeta-, te inspiramos a ti un Corán de Nuestra parte; no sabías antes de él qué eran los libros anteriores ni la fe ni las leyes divinas.",
+    "Pero hicimos del Corán una luz para la gente, (nahdi bihi man nasha'u min 'ibadina) – guiamos – hacia el camino recto.",
+    "Y tú -oh Mensajero- ciertamente guías y diriges con permiso de Dios hacia un camino recto -que es el Islam-, el camino de Dios, a Quien pertenece el dominio de todo (ma fi s-samawati wama fi l-'ardi); no tiene asociado en ello.",
+    "Ciertamente, a Dios -oh gente- retornan todos vuestros asuntos, tanto el bien como el mal, y Él recompensará a cada uno según su obra: si es bien, bien; y si es mal, mal."
+   ],
+   "text": "Y así como inspiramos a los profetas antes de ti -oh Profeta-, te inspiramos a ti un Corán de Nuestra parte; no sabías antes de él qué eran los libros anteriores ni la fe ni las leyes divinas. Pero hicimos del Corán una luz para la gente, (nahdi bihi man nasha'u min 'ibadina) – guiamos – hacia el camino recto. Y tú -oh Mensajero- ciertamente guías y diriges con permiso de Dios hacia un camino recto -que es el Islam-, el camino de Dios, a Quien pertenece el dominio de todo (ma fi s-samawati wama fi l-'ardi); no tiene asociado en ello. Ciertamente, a Dios -oh gente- retornan todos vuestros asuntos, tanto el bien como el mal, y Él recompensará a cada uno según su obra: si es bien, bien; y si es mal, mal.",
+   "backSentences": [
+    "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws?",
+    "But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path.",
+    "And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that.",
+    "Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil."
+   ],
+   "backTranslation": "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws? But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path. And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that. Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi",
+    "m.quran",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "42:52",
+     "ar": "نهدي به مَن نشاء مِن عبادنا"
+    },
+    {
+     "ref": "42:53",
+     "ar": "ما في السموات وما في الأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:48:26",
+   "ar": "إذ جعل الذين كفروا في قلوبهم الأنَفَة أنَفَة الجاهلية؛ لئلا يقروا برسالة محمد صلى الله عليه وسلم، ومن ذلك امتناعهم أن يكتبوا في صلح \"الحديبية\"بسم الله الرحمن الرحيم\" وأبوا أن يكتبوا \"هذا ما قاضى عليه محمد رسول الله\"، فأنزل الله الطمأنينة على رسوله وعلى المؤمنين معه، وألزمهم قول \"لا إله إلا الله\" التي هي رأس كل تقوى، وكان الرسول صلى الله عليه وسلم والمؤمنون معه أحق بكلمة التقوى من المشركين، وكانوا كذلك أهل هذه الكلمة دون المشركين. وكان الله بكل شيء عليمًا لا يخفى عليه شيء.",
+   "sentences": [
+    "(idh ja'ala lladhina kafaru fi qulubihim) – cuando los que no creyeron pusieron en sus corazones – la altivez, la altivez de la ignorancia (jahiliyya);",
+    "para no reconocer el mensaje de Muhammad, la paz sea con él, y de ello su negativa a escribir en el tratado de Hudaybiyya \"بسم الله الرحمن الرحيم\" y su rechazo a escribir \"هذا ما قاضى عليه محمد رسول الله\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); entonces Allah hizo descender la tranquilidad ('ala rasulihi wa'ala l-mu'minina) – sobre Su Mensajero y sobre los creyentes – que estaban con él, y les hizo obligatoria la expresión (la ilaha illa llah), que es la cabeza de toda piedad, y el Mensajero de Allah, la paz sea con él, y los creyentes con él eran más merecedores de la palabra de la piedad que los asociadores, y eran ellos los dueños de esta palabra, no los asociadores.",
+    "Y Allah era de todo conocimiento, nada se Le oculta."
+   ],
+   "text": "(idh ja'ala lladhina kafaru fi qulubihim) – cuando los que no creyeron pusieron en sus corazones – la altivez, la altivez de la ignorancia (jahiliyya); para no reconocer el mensaje de Muhammad, la paz sea con él, y de ello su negativa a escribir en el tratado de Hudaybiyya \"بسم الله الرحمن الرحيم\" y su rechazo a escribir \"هذا ما قاضى عليه محمد رسول الله\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); entonces Allah hizo descender la tranquilidad ('ala rasulihi wa'ala l-mu'minina) – sobre Su Mensajero y sobre los creyentes – que estaban con él, y les hizo obligatoria la expresión (la ilaha illa llah), que es la cabeza de toda piedad, y el Mensajero de Allah, la paz sea con él, y los creyentes con él eran más merecedores de la palabra de la piedad que los asociadores, y eran ellos los dueños de esta palabra, no los asociadores. Y Allah era de todo conocimiento, nada se Le oculta.",
+   "backSentences": [
+    "(idh ja'ala lladhina kafaru fi qulubihim) – when those who disbelieved placed in their hearts – the pride—the pride of ignorance;",
+    "so that they would not acknowledge the message of Muhammad, peace and blessings be upon him, and among that was their refusal to write in the Treaty of al-Hudaybiyyah \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\", and they refused to write \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – with him, and He made them adhere to the saying (la ilaha illa llah), which is the head of all piety, and the Messenger of Allah, peace and blessings be upon him, and the believers with him were more deserving of the word of piety than the polytheists, and they were indeed the people of this word, not the polytheists.",
+    "And Allah is All-Knowing of everything, nothing is hidden from Him."
+   ],
+   "backTranslation": "(idh ja'ala lladhina kafaru fi qulubihim) – when those who disbelieved placed in their hearts – the pride—the pride of ignorance; so that they would not acknowledge the message of Muhammad, peace and blessings be upon him, and among that was their refusal to write in the Treaty of al-Hudaybiyyah \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\", and they refused to write \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – with him, and He made them adhere to the saying (la ilaha illa llah), which is the head of all piety, and the Messenger of Allah, peace and blessings be upon him, and the believers with him were more deserving of the word of piety than the polytheists, and they were indeed the people of this word, not the polytheists. And Allah is All-Knowing of everything, nothing is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw",
+    "m.taqwa"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "بسم الله الرحمن الرحيم",
+     "source": "HadeethEnc",
+     "hadith": "66342",
+     "url": "https://hadeethenc.com/ar/browse/hadith/66342",
+     "ref": "HadeethEnc 66342 (رواه البخاري, صحيح): the words the Prophet dictated at al-Hudaybiyah, as the Muyassar quotes them"
+    },
+    {
+     "kind": "hadith",
+     "ar": "هذا ما قاضى عليه محمد رسول الله",
+     "source": "HadeethEnc",
+     "hadith": "66342",
+     "url": "https://hadeethenc.com/ar/browse/hadith/66342",
+     "ref": "HadeethEnc 66342 (رواه البخاري, صحيح): the words the Prophet dictated at al-Hudaybiyah, as the Muyassar quotes them"
+    }
+   ],
+   "partialQuotes": [
+    {
+     "ref": "48:26",
+     "ar": "إذ جعل الذين كفروا في قلوبهم"
+    },
+    {
+     "ref": "48:26",
+     "ar": "على رسوله وعلى المؤمنين"
+    },
+    {
+     "ref": "37:35",
+     "ar": "لا إله إلا الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:59:23",
+   "ar": "هو الله المعبود بحق، الذي لا إله إلا هو، الملك لجميع الأشياء، المتصرف فيها بلا ممانعة ولا مدافعة، المنزَّه عن كل نقص، الذي سلِم من كل عيب، المصدِّق رسله وأنبياءه بما أرسلهم به من الآيات البينات، الرقيب على كل خلقه في أعمالهم، العزيز الذي لا يغالَب، الجبار الذي قهر جميع العباد، وأذعن له سائر الخلق، المتكبِّر الذي له الكبرياء والعظمة. تنزَّه الله تعالى عن كل ما يشركونه به في عبادته.",
+   "sentences": [
+    "Él es Al-lah, el adorado con derecho, (alladhi la ilaha illa huwa l-maliku) – el Rey – de todas las cosas, el que dispone de ellas sin oposición ni resistencia, el exento de toda deficiencia, el que está libre de todo defecto, el que confirma a Sus mensajeros y profetas con las señales claras que les envió, el Vigilante de toda Su creación en sus obras, el Poderoso que no puede ser vencido, el Dominador que ha sometido a todos los siervos y a Él se rinden todas las criaturas, el Soberbio que posee la grandeza y la majestad.",
+    "Al-lah, el Altísimo, está exento de todo lo que Le asocian en Su adoración."
+   ],
+   "text": "Él es Al-lah, el adorado con derecho, (alladhi la ilaha illa huwa l-maliku) – el Rey – de todas las cosas, el que dispone de ellas sin oposición ni resistencia, el exento de toda deficiencia, el que está libre de todo defecto, el que confirma a Sus mensajeros y profetas con las señales claras que les envió, el Vigilante de toda Su creación en sus obras, el Poderoso que no puede ser vencido, el Dominador que ha sometido a todos los siervos y a Él se rinden todas las criaturas, el Soberbio que posee la grandeza y la majestad. Al-lah, el Altísimo, está exento de todo lo que Le asocian en Su adoración.",
+   "backSentences": [
+    "He is Allah, the One worshipped with truth, (alladhi la ilaha illa huwa l-maliku) – the Sovereign – over all things, the Disposer of them without opposition or resistance, the One exalted above every deficiency, the One free from every flaw, the One who confirms His messengers and prophets with the clear signs He sent them with, the Watcher over all His creation in their deeds, the Almighty who cannot be overcome, the Compeller who has subdued all servants, and all creation has submitted to Him, the Proud who possesses pride and majesty.",
+    "Allah, the Exalted, is exalted above everything they associate with Him in His worship."
+   ],
+   "backTranslation": "He is Allah, the One worshipped with truth, (alladhi la ilaha illa huwa l-maliku) – the Sovereign – over all things, the Disposer of them without opposition or resistance, the One exalted above every deficiency, the One free from every flaw, the One who confirms His messengers and prophets with the clear signs He sent them with, the Watcher over all His creation in their deeds, the Almighty who cannot be overcome, the Compeller who has subdued all servants, and all creation has submitted to Him, the Proud who possesses pride and majesty. Allah, the Exalted, is exalted above everything they associate with Him in His worship.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:23",
+     "ar": "الذي لا إله إلا هو، الملك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:59:24",
+   "ar": "هو الله سبحانه وتعالى الخالق المقدر للخلق، البارئ المنشئ الموجد لهم على مقتضى حكمته، المصوِّر خلقه كيف يشاء، له سبحانه الأسماء الحسنى والصفات العلى، يسبِّح له جميع ما في السموات والأرض، وهو العزيز شديد الانتقام مِن أعدائه، الحكيم في تدبيره أمور خلقه.",
+   "sentences": [
+    "Él es Alá, glorificado y exaltado sea, el Creador que determina la creación, el Formador que origina y hace existir a ellos según Su sabiduría, el Configurador de Su creación como Él quiere; a Él, glorificado sea, pertenecen los nombres más bellos y los atributos más altos; Le glorifica todo (ma fi s-samawati wal-ardi wahuwa l-'azizu) – y Él es el Poderoso –, severo en el castigo contra Sus enemigos, el Sabio en la gestión de los asuntos de Su creación."
+   ],
+   "text": "Él es Alá, glorificado y exaltado sea, el Creador que determina la creación, el Formador que origina y hace existir a ellos según Su sabiduría, el Configurador de Su creación como Él quiere; a Él, glorificado sea, pertenecen los nombres más bellos y los atributos más altos; Le glorifica todo (ma fi s-samawati wal-ardi wahuwa l-'azizu) – y Él es el Poderoso –, severo en el castigo contra Sus enemigos, el Sabio en la gestión de los asuntos de Su creación.",
+   "backSentences": [
+    "He is Allah, Glorified and Exalted, the Creator who decrees creation, the Originator who brings them into existence according to His wisdom, the Fashioner of His creation as He wills; to Him belong the most beautiful names and the highest attributes; all (ma fi s-samawati wal-ardi wahuwa l-'azizu) glorifies Him – and He is the Almighty – severe in retribution against His enemies, the Wise in managing the affairs of His creation."
+   ],
+   "backTranslation": "He is Allah, Glorified and Exalted, the Creator who decrees creation, the Originator who brings them into existence according to His wisdom, the Fashioner of His creation as He wills; to Him belong the most beautiful names and the highest attributes; all (ma fi s-samawati wal-ardi wahuwa l-'azizu) glorifies Him – and He is the Almighty – severe in retribution against His enemies, the Wise in managing the affairs of His creation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.subhanahu"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:24",
+     "ar": "ما في السموات والأرض، وهو العزيز"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}

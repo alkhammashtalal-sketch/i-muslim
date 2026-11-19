@@ -766,6 +766,106 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:1",
+   "ar": "يا أيها الناس خافوا الله والتزموا أوامره، واجتنبوا نواهيه؛ فهو الذي خلقكم من نفس واحدة هي آدم عليه السلام، وخلق منها زوجها وهي حواء، ونشر منهما في أنحاء الأرض رجالا كثيرًا ونساء كثيرات، وراقبوا الله الذي يَسْأل به بعضكم بعضًا، واحذروا أن تقطعوا أرحامكم. إن الله مراقب لجميع أحوالكم.",
+   "sentences": [
+    "Wahai manusia, takutlah kepada Allah dan berpegang teguhlah pada perintah-Nya, serta jauhilah larangan-Nya;",
+    "Dialah yang menciptakan kamu daripada satu diri iaitu Adam alaihissalam, dan menciptakan daripadanya pasangannya iaitu Hawa, dan menyebarkan daripada keduanya di segenap penjuru bumi lelaki yang ramai dan perempuan yang ramai; dan berwaspadalah kepada Allah yang dengan nama-Nya sebahagian kamu meminta kepada sebahagian yang lain, dan berhati-hatilah supaya kamu tidak memutuskan hubungan kekeluargaan kamu.",
+    "Sesungguhnya Allah sentiasa memerhati segala keadaan kamu."
+   ],
+   "text": "Wahai manusia, takutlah kepada Allah dan berpegang teguhlah pada perintah-Nya, serta jauhilah larangan-Nya; Dialah yang menciptakan kamu daripada satu diri iaitu Adam alaihissalam, dan menciptakan daripadanya pasangannya iaitu Hawa, dan menyebarkan daripada keduanya di segenap penjuru bumi lelaki yang ramai dan perempuan yang ramai; dan berwaspadalah kepada Allah yang dengan nama-Nya sebahagian kamu meminta kepada sebahagian yang lain, dan berhati-hatilah supaya kamu tidak memutuskan hubungan kekeluargaan kamu. Sesungguhnya Allah sentiasa memerhati segala keadaan kamu.",
+   "backSentences": [
+    "O people, fear Allah and hold fast to His commands, and avoid His prohibitions;",
+    "He is the One who created you from a single soul, namely Adam, peace be upon him, and created from it its mate, namely Eve, and spread from the two of them over the regions of the earth many men and many women; and be mindful of Allah, by whom you ask one another, and beware of cutting your ties of kinship.",
+    "Indeed Allah is watchful over all your conditions."
+   ],
+   "backTranslation": "O people, fear Allah and hold fast to His commands, and avoid His prohibitions; He is the One who created you from a single soul, namely Adam, peace be upon him, and created from it its mate, namely Eve, and spread from the two of them over the regions of the earth many men and many women; and be mindful of Allah, by whom you ask one another, and beware of cutting your ties of kinship. Indeed Allah is watchful over all your conditions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:2",
+   "ar": "وأعطوا مَن مات آباؤهم وهم دون البلوغ، وكنتم عليهم أوصياء، أموالهم إذا وصلوا سن البلوغ، ورأيتم منهم قدرة على حفظ أموالهم، ولا تأخذوا الجيِّد من أموالهم، وتجعلوا مكانه الرديء من أموالكم، ولا تخلطوا أموالهم بأموالكم؛ لتحتالوا بذلك على أكل أموالهم. إن من تجرأ على ذلك فقد ارتكب إثمًا عظيمًا.",
+   "sentences": [
+    "Dan berikanlah kepada anak-anak yang bapa-bapa mereka telah meninggal dunia sedang mereka belum baligh, dan kamu menjadi penjaga mereka, harta-harta mereka apabila mereka telah sampai umur baligh dan kamu melihat pada mereka kemampuan menjaga harta mereka, dan janganlah kamu mengambil yang baik daripada harta mereka lalu meletakkan gantinya yang buruk daripada harta kamu, dan janganlah kamu mencampurkan harta mereka dengan harta kamu;",
+    "supaya kamu berdalih dengan itu untuk memakan harta mereka.",
+    "Sesungguhnya sesiapa yang berani melakukan yang demikian itu, sesungguhnya dia telah melakukan dosa yang besar."
+   ],
+   "text": "Dan berikanlah kepada anak-anak yang bapa-bapa mereka telah meninggal dunia sedang mereka belum baligh, dan kamu menjadi penjaga mereka, harta-harta mereka apabila mereka telah sampai umur baligh dan kamu melihat pada mereka kemampuan menjaga harta mereka, dan janganlah kamu mengambil yang baik daripada harta mereka lalu meletakkan gantinya yang buruk daripada harta kamu, dan janganlah kamu mencampurkan harta mereka dengan harta kamu; supaya kamu berdalih dengan itu untuk memakan harta mereka. Sesungguhnya sesiapa yang berani melakukan yang demikian itu, sesungguhnya dia telah melakukan dosa yang besar.",
+   "backSentences": [
+    "And give to those whose fathers have died while they were below puberty, and you were their guardians, their property when they reach the age of puberty and you see in them the ability to look after their property, and do not take the good from their property and put in its place the bad from your property, and do not mix their property with your property;",
+    "so that you devise a pretext by that to consume their property.",
+    "Indeed whoever dares to do that has committed a great sin."
+   ],
+   "backTranslation": "And give to those whose fathers have died while they were below puberty, and you were their guardians, their property when they reach the age of puberty and you see in them the ability to look after their property, and do not take the good from their property and put in its place the bad from your property, and do not mix their property with your property; so that you devise a pretext by that to consume their property. Indeed whoever dares to do that has committed a great sin.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:3",
+   "ar": "وإن خفتم ألا تعدلوا في يتامى النساء اللاتي تحت أيديكم بأن لا تعطوهن مهورهن كغيرهن، فاتركوهن وانكحوا ما طاب لكم من النساء من غيرهن: اثنتين أو ثلاثًا أو أربعًا، فإن خشيتم ألا تعدلوا بينهن فاكتفوا بواحدة، أو بما عندكم من الإماء. ذلك الذي شرعته لكم في اليتيمات والزواج من واحدة إلى أربع، أو الاقتصار على واحدة أو ملك اليمين، أقرب إلى عدم الجَوْرِ والتعدي.",
+   "sentences": [
+    "Dan jika kamu bimbang bahawa kamu tidak akan berlaku adil terhadap anak-anak yatim perempuan yang berada dalam jagaan kamu iaitu dengan tidak memberi mereka mas kahwin mereka sebagaimana orang lain, maka tinggalkanlah mereka dan kahwinilah wanita-wanita yang baik bagi kamu daripada selain mereka: dua, atau tiga, atau empat; dan jika kamu takut bahawa kamu tidak akan berlaku adil antara mereka maka cukuplah dengan seorang sahaja, atau dengan hamba perempuan yang kamu miliki.",
+    "Yang demikian itu, iaitu apa yang Aku syariatkan bagi kamu tentang anak-anak yatim perempuan dan berkahwin dengan seorang hingga empat, atau mencukupkan dengan seorang sahaja atau hamba yang dimiliki, adalah lebih dekat kepada tidak berlaku zalim dan melampaui batas."
+   ],
+   "text": "Dan jika kamu bimbang bahawa kamu tidak akan berlaku adil terhadap anak-anak yatim perempuan yang berada dalam jagaan kamu iaitu dengan tidak memberi mereka mas kahwin mereka sebagaimana orang lain, maka tinggalkanlah mereka dan kahwinilah wanita-wanita yang baik bagi kamu daripada selain mereka: dua, atau tiga, atau empat; dan jika kamu takut bahawa kamu tidak akan berlaku adil antara mereka maka cukuplah dengan seorang sahaja, atau dengan hamba perempuan yang kamu miliki. Yang demikian itu, iaitu apa yang Aku syariatkan bagi kamu tentang anak-anak yatim perempuan dan berkahwin dengan seorang hingga empat, atau mencukupkan dengan seorang sahaja atau hamba yang dimiliki, adalah lebih dekat kepada tidak berlaku zalim dan melampaui batas.",
+   "backSentences": [
+    "And if you fear that you will not be just with the orphan women who are under your care, by not giving them their dowries as you give others, then leave them and marry what is good for you of women other than them: two, or three, or four; and if you fear that you will not be just between them, then be content with one only, or with what you possess of slave women.",
+    "That, namely what I have legislated for you concerning the orphan women and marrying from one to four, or limiting oneself to one or to what the right hand possesses, is nearer to not committing injustice and transgression."
+   ],
+   "backTranslation": "And if you fear that you will not be just with the orphan women who are under your care, by not giving them their dowries as you give others, then leave them and marry what is good for you of women other than them: two, or three, or four; and if you fear that you will not be just between them, then be content with one only, or with what you possess of slave women. That, namely what I have legislated for you concerning the orphan women and marrying from one to four, or limiting oneself to one or to what the right hand possesses, is nearer to not committing injustice and transgression.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:4",
+   "ar": "وأعطوا النساء مهورهن، عطية واجبة وفريضة لازمة عن طيب نفس منكم. فإن طابت أنفسهن لكم عن شيء من المهر فوهَبْنه لكم فخذوه، وتصرَّفوا فيه، فهو حلال طيب.",
+   "sentences": [
+    "Dan berikanlah kepada wanita-wanita mas kahwin mereka sebagai pemberian yang wajib dan kefarduan yang mesti, dengan hati yang senang daripada kamu.",
+    "Maka jika hati mereka senang untuk kamu menerima sebahagian daripada mas kahwin lalu mereka menghadiahkannya kepada kamu, ambillah ia dan gunakanlah ia, maka ia halal lagi baik."
+   ],
+   "text": "Dan berikanlah kepada wanita-wanita mas kahwin mereka sebagai pemberian yang wajib dan kefarduan yang mesti, dengan hati yang senang daripada kamu. Maka jika hati mereka senang untuk kamu menerima sebahagian daripada mas kahwin lalu mereka menghadiahkannya kepada kamu, ambillah ia dan gunakanlah ia, maka ia halal lagi baik.",
+   "backSentences": [
+    "And give the women their dowries, as an obligatory gift and a binding duty, with a willing heart from you.",
+    "So if they are willing to let you have something of the dowry and give it to you as a gift, take it and make use of it, for it is lawful and good."
+   ],
+   "backTranslation": "And give the women their dowries, as an obligatory gift and a binding duty, with a willing heart from you. So if they are willing to let you have something of the dowry and give it to you as a gift, take it and make use of it, for it is lawful and good.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:5",
+   "ar": "ولا تؤتوا -أيها الأولياء- من يُبَذِّر من الرجال والنساء والصبيان أموالهم التي تحت أيديكم فيضعوها في غير وجهها، فهذه الأموال هي التي عليها قيام حياة الناس، وأنفقوا عليهم منها واكسوهم، وقولوا لهم قولا معروفًا من الكلام الطيب والخلق الحسن.",
+   "sentences": [
+    "Dan janganlah kamu menyerahkan – wahai para penjaga – kepada orang yang memboroskan, daripada lelaki, perempuan dan kanak-kanak, harta mereka yang berada dalam jagaan kamu lalu mereka meletakkannya bukan pada tempatnya, kerana harta-harta inilah yang menjadi tegaknya kehidupan manusia; dan belanjakanlah ke atas mereka daripadanya serta berilah mereka pakaian, dan katakanlah kepada mereka kata-kata yang baik daripada tutur kata yang elok dan akhlak yang baik."
+   ],
+   "text": "Dan janganlah kamu menyerahkan – wahai para penjaga – kepada orang yang memboroskan, daripada lelaki, perempuan dan kanak-kanak, harta mereka yang berada dalam jagaan kamu lalu mereka meletakkannya bukan pada tempatnya, kerana harta-harta inilah yang menjadi tegaknya kehidupan manusia; dan belanjakanlah ke atas mereka daripadanya serta berilah mereka pakaian, dan katakanlah kepada mereka kata-kata yang baik daripada tutur kata yang elok dan akhlak yang baik.",
+   "backSentences": [
+    "And do not hand over – O guardians – to the one who squanders, of men, women and children, their property which is in your care so that they put it in the wrong place, for these properties are what the life of people stands upon; and spend on them from it and clothe them, and say to them a kind word, of good speech and good character."
+   ],
+   "backTranslation": "And do not hand over – O guardians – to the one who squanders, of men, women and children, their property which is in your care so that they put it in the wrong place, for these properties are what the life of people stands upon; and spend on them from it and clothe them, and say to them a kind word, of good speech and good character.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:4:6",
    "ar": "واختبروا مَن تحت أيديكم من اليتامى لمعرفة قدرتهم على حسن التصرف في أموالهم، حتى إذا وصلوا إلى سن البلوغ، وعَلمتم منهم صلاحًا في دينهم، وقدرة على حفظ أموالهم، فسلِّموها لهم، ولا تعتدوا عليها بإنفاقها في غير موضعها إسرافًا ومبادرة لأكلها قبل أن يأخذوها منكم. ومَن كان صاحب مال منكم فليستعفف بغناه، ولا يأخذ من مال اليتيم شيئًا، ومن كان فقيرًا فليأخذ بقدر حاجته عند الضرورة. فإذا علمتم أنهم قادرون على حفظ أموالهم بعد بلوغهم الحُلُم وسلمتموها إليهم، فأَشْهِدوا عليهم؛ ضمانًا لوصول حقهم كاملا إليهم؛ لئلا ينكروا ذلك. ويكفيكم أن الله شاهد عليكم، ومحاسب لكم على ما فعلتم.",
    "sentences": [
@@ -788,6 +888,385 @@
    "backTranslation": "Test the orphans under your care to know their ability to manage their property well, until, when they reach puberty and you find in them soundness in their religion and ability to guard their property, hand it over to them; and do not transgress against it by spending it in the wrong place wastefully and in haste to consume it before they take it from you. Whoever of you is wealthy, let him restrain himself by his wealth and take nothing of the orphan's property; and whoever is poor, let him take according to his need in necessity. When you know that they are able to guard their property after reaching puberty and you have handed it over to them, take witnesses over them; as a guarantee that their right reaches them in full; so that they do not deny it. And it is enough for you that Allah is Witness over you and will call you to account for what you have done.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:7",
+   "ar": "للذكور -صغارًا أو كبارًا- نصيب شرعه الله فيما تركه الوالدان والأقربون من المال، قليلا كان أو كثيرًا، في أنصبة محددة واضحة فرضها الله عز وجل لهؤلاء، وللنساء كذلك.",
+   "sentences": [
+    "Bagi kaum lelaki – kecil atau besar – ada bahagian yang disyariatkan Allah daripada harta yang ditinggalkan oleh ibu bapa dan kaum kerabat, sedikit atau banyak, dalam bahagian-bahagian yang ditentukan lagi jelas yang difardukan Allah Yang Maha Agung lagi Maha Mulia untuk mereka ini, dan bagi kaum wanita juga demikian."
+   ],
+   "text": "Bagi kaum lelaki – kecil atau besar – ada bahagian yang disyariatkan Allah daripada harta yang ditinggalkan oleh ibu bapa dan kaum kerabat, sedikit atau banyak, dalam bahagian-bahagian yang ditentukan lagi jelas yang difardukan Allah Yang Maha Agung lagi Maha Mulia untuk mereka ini, dan bagi kaum wanita juga demikian.",
+   "backSentences": [
+    "For males – young or old – there is a share that Allah has legislated of the property left by the parents and the near relatives, whether little or much, in fixed and clear shares that Allah, the Mighty and Majestic, has made obligatory for these, and for women likewise."
+   ],
+   "backTranslation": "For males – young or old – there is a share that Allah has legislated of the property left by the parents and the near relatives, whether little or much, in fixed and clear shares that Allah, the Mighty and Majestic, has made obligatory for these, and for women likewise.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:8",
+   "ar": "وإذا حضر قسمةَ الميراث أقاربُ الميت ممن لا حقَّ لهم في التركة، أو حضرها من مات آباؤهم وهم صغار، أو مَن لا مال لهم فأعطوهم شيئًا من المال على وجه الاستحباب قبل تقسيم التركة على أصحابها، وقولوا لهم قولا حسنًا غير فاحش ولا قبيح.",
+   "sentences": [
+    "Dan apabila hadir pada pembahagian pusaka kaum kerabat si mati yang tidak berhak ke atas harta peninggalan, atau hadir padanya anak-anak yang bapa-bapa mereka telah meninggal sedang mereka masih kecil, atau orang-orang yang tidak mempunyai harta, maka berikanlah kepada mereka sedikit daripada harta secara sunat sebelum harta peninggalan itu dibahagikan kepada yang berhak, dan katakanlah kepada mereka kata-kata yang baik, tidak keji dan tidak buruk."
+   ],
+   "text": "Dan apabila hadir pada pembahagian pusaka kaum kerabat si mati yang tidak berhak ke atas harta peninggalan, atau hadir padanya anak-anak yang bapa-bapa mereka telah meninggal sedang mereka masih kecil, atau orang-orang yang tidak mempunyai harta, maka berikanlah kepada mereka sedikit daripada harta secara sunat sebelum harta peninggalan itu dibahagikan kepada yang berhak, dan katakanlah kepada mereka kata-kata yang baik, tidak keji dan tidak buruk.",
+   "backSentences": [
+    "And when there attend the division of the inheritance relatives of the deceased who have no right to the estate, or there attend it those whose fathers have died while they are young, or those who have no property, then give them something of the property as a recommended act before the estate is divided among its owners, and say to them a good word, neither indecent nor ugly."
+   ],
+   "backTranslation": "And when there attend the division of the inheritance relatives of the deceased who have no right to the estate, or there attend it those whose fathers have died while they are young, or those who have no property, then give them something of the property as a recommended act before the estate is divided among its owners, and say to them a good word, neither indecent nor ugly.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:9",
+   "ar": "ولْيَخَفِ الذين لو ماتوا وتركوا من خلفهم أبناء صغارًا ضعافًا خافوا عليهم الظلم والضياع، فليراقبوا الله فيمن تحت أيديهم من اليتامى وغيرهم، وذلك بحفظ أموالهم، وحسن تربيتهم، ودَفْع الأذى عنهم، وليقولوا لهم قولا موافقا للعدل والمعروف.",
+   "sentences": [
+    "Dan hendaklah takut orang-orang yang sekiranya mereka mati dan meninggalkan di belakang mereka anak-anak yang kecil lagi lemah, mereka bimbang atas anak-anak itu kezaliman dan kehilangan; maka hendaklah mereka berwaspada kepada Allah tentang orang-orang yang di bawah jagaan mereka daripada anak-anak yatim dan selain mereka, iaitu dengan menjaga harta mereka, mendidik mereka dengan baik, dan menolak gangguan daripada mereka, dan hendaklah mereka mengatakan kepada anak-anak itu kata-kata yang selaras dengan keadilan dan kebaikan."
+   ],
+   "text": "Dan hendaklah takut orang-orang yang sekiranya mereka mati dan meninggalkan di belakang mereka anak-anak yang kecil lagi lemah, mereka bimbang atas anak-anak itu kezaliman dan kehilangan; maka hendaklah mereka berwaspada kepada Allah tentang orang-orang yang di bawah jagaan mereka daripada anak-anak yatim dan selain mereka, iaitu dengan menjaga harta mereka, mendidik mereka dengan baik, dan menolak gangguan daripada mereka, dan hendaklah mereka mengatakan kepada anak-anak itu kata-kata yang selaras dengan keadilan dan kebaikan.",
+   "backSentences": [
+    "And let those fear who, if they were to die and leave behind them small, weak children, would fear for them injustice and loss; so let them be mindful of Allah regarding those under their care of orphans and others, by looking after their property, bringing them up well, and warding off harm from them, and let them say to them a word in accordance with justice and what is right."
+   ],
+   "backTranslation": "And let those fear who, if they were to die and leave behind them small, weak children, would fear for them injustice and loss; so let them be mindful of Allah regarding those under their care of orphans and others, by looking after their property, bringing them up well, and warding off harm from them, and let them say to them a word in accordance with justice and what is right.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:10",
+   "ar": "إن الذين يعْتَدون على أموال اليتامى، فيأخذونها بغير حق، إنما يأكلون نارًا تتأجّج في بطونهم يوم القيامة، وسيدخلون نارا يقاسون حرَّها.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang menceroboh harta anak-anak yatim lalu mengambilnya tanpa hak, sebenarnya mereka memakan api yang menyala-nyala dalam perut mereka pada Hari Kiamat, dan mereka akan masuk ke dalam neraka yang mereka rasai bahangnya."
+   ],
+   "text": "Sesungguhnya orang-orang yang menceroboh harta anak-anak yatim lalu mengambilnya tanpa hak, sebenarnya mereka memakan api yang menyala-nyala dalam perut mereka pada Hari Kiamat, dan mereka akan masuk ke dalam neraka yang mereka rasai bahangnya.",
+   "backSentences": [
+    "Indeed those who transgress against the property of orphans and take it without right are only eating a fire that blazes in their bellies on the Day of Resurrection, and they will enter a fire whose heat they will suffer."
+   ],
+   "backTranslation": "Indeed those who transgress against the property of orphans and take it without right are only eating a fire that blazes in their bellies on the Day of Resurrection, and they will enter a fire whose heat they will suffer.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:11",
+   "ar": "يوصيكم الله ويأمركم في شأن أولادكم: إذا مات أحد منكم وترك أولادًا: ذكورًا وإناثًا، فميراثه كله لهم: للذكر مثل نصيب الأنثيين، إذا لم يكن هناك وارث غيرهم. فإن ترك بنات فقط فللبنتين فأكثر ثلثا ما ترك، وإن كانت ابنة واحدة، فلها النصف. ولوالِدَي الميت لكل واحد منهما السدس إن كان له ولد: ذكرًا كان أو أنثى، واحدًا أو أكثر. فإن لم يكن له ولد وورثه والداه فلأمه الثلث ولأبيه الباقي. فإن كان للميت إخوة اثنان فأكثر، ذكورًا كانوا أو إناثًا، فلأمه السدس، وللأب الباقي ولا شيء للإخوة. وهذا التقسيم للتركة إنما يكون بعد إخراج وصية الميت في حدود الثلث أو إخراج ما عليه من دَيْن. آباؤكم وأبْناؤكم الذين فُرِض لهم الإرث لا تعرفون أيهم أقرب لكم نفعًا في دنياكم وأخراكم، فلا تفضلوا واحدًا منهم على الآخر. هذا الذي أوصيتكم به مفروض عليكم من الله. إن الله كان عليمًا بخلقه، حكيمًا فيما شرعه لهم.",
+   "sentences": [
+    "Allah mewasiatkan kamu dan memerintahkan kamu tentang urusan anak-anak kamu: apabila seseorang daripada kamu meninggal dunia dan meninggalkan anak-anak: lelaki dan perempuan, maka pusakanya semuanya untuk mereka: bagi lelaki seumpama bahagian dua orang perempuan, jika tidak ada waris selain mereka.",
+    "Maka jika dia meninggalkan anak-anak perempuan sahaja, bagi dua orang anak perempuan atau lebih dua pertiga daripada apa yang ditinggalkannya, dan jika hanya seorang anak perempuan, maka dia mendapat separuh.",
+    "Dan bagi kedua ibu bapa si mati, bagi setiap seorang daripada keduanya satu perenam jika dia mempunyai anak: lelaki atau perempuan, seorang atau lebih.",
+    "(fa-in lam yakun lahu waladun wawarithahu) – jika dia tiada anak dan diwarisi oleh – kedua ibu bapanya, ibunya mendapat satu pertiga dan bapanya bakinya.",
+    "Maka jika si mati mempunyai saudara-saudara, dua orang atau lebih, lelaki atau perempuan, maka ibunya mendapat satu perenam, dan bapa mendapat bakinya dan tiada apa-apa untuk saudara-saudara.",
+    "Pembahagian harta peninggalan ini hanyalah dilakukan selepas ditunaikan wasiat si mati dalam had satu pertiga, atau ditunaikan apa yang menjadi hutangnya.",
+    "Bapa-bapa kamu dan anak-anak kamu yang telah difardukan pusaka bagi mereka, kamu tidak mengetahui siapa di antara mereka yang lebih dekat kepada kamu dari segi manfaat di dunia kamu dan akhirat kamu, maka janganlah kamu melebihkan seorang daripada mereka atas yang lain.",
+    "Inilah yang telah Aku wasiatkan kepada kamu, ia difardukan ke atas kamu daripada Allah.",
+    "Sesungguhnya Allah sentiasa Maha Mengetahui tentang makhluk-Nya, Maha Bijaksana dalam apa yang disyariatkan-Nya bagi mereka."
+   ],
+   "text": "Allah mewasiatkan kamu dan memerintahkan kamu tentang urusan anak-anak kamu: apabila seseorang daripada kamu meninggal dunia dan meninggalkan anak-anak: lelaki dan perempuan, maka pusakanya semuanya untuk mereka: bagi lelaki seumpama bahagian dua orang perempuan, jika tidak ada waris selain mereka. Maka jika dia meninggalkan anak-anak perempuan sahaja, bagi dua orang anak perempuan atau lebih dua pertiga daripada apa yang ditinggalkannya, dan jika hanya seorang anak perempuan, maka dia mendapat separuh. Dan bagi kedua ibu bapa si mati, bagi setiap seorang daripada keduanya satu perenam jika dia mempunyai anak: lelaki atau perempuan, seorang atau lebih. (fa-in lam yakun lahu waladun wawarithahu) – jika dia tiada anak dan diwarisi oleh – kedua ibu bapanya, ibunya mendapat satu pertiga dan bapanya bakinya. Maka jika si mati mempunyai saudara-saudara, dua orang atau lebih, lelaki atau perempuan, maka ibunya mendapat satu perenam, dan bapa mendapat bakinya dan tiada apa-apa untuk saudara-saudara. Pembahagian harta peninggalan ini hanyalah dilakukan selepas ditunaikan wasiat si mati dalam had satu pertiga, atau ditunaikan apa yang menjadi hutangnya. Bapa-bapa kamu dan anak-anak kamu yang telah difardukan pusaka bagi mereka, kamu tidak mengetahui siapa di antara mereka yang lebih dekat kepada kamu dari segi manfaat di dunia kamu dan akhirat kamu, maka janganlah kamu melebihkan seorang daripada mereka atas yang lain. Inilah yang telah Aku wasiatkan kepada kamu, ia difardukan ke atas kamu daripada Allah. Sesungguhnya Allah sentiasa Maha Mengetahui tentang makhluk-Nya, Maha Bijaksana dalam apa yang disyariatkan-Nya bagi mereka.",
+   "backSentences": [
+    "Allah enjoins you and commands you concerning your children: if one of you dies and leaves children, males and females, then his inheritance, all of it, is for them: for the male the like of the share of two females, if there is no heir other than them.",
+    "So if he leaves daughters only, then for two daughters or more two thirds of what he left, and if there is one daughter, she has the half.",
+    "And for the two parents of the deceased, for each one of them a sixth if he has a child, male or female, one or more.",
+    "(fa-in lam yakun lahu waladun wawarithahu) – if he has no child and is inherited by – his two parents, his mother has a third and his father the remainder.",
+    "So if the deceased has brothers and sisters, two or more, male or female, then his mother has a sixth, and the father the remainder, and nothing for the brothers and sisters.",
+    "This division of the estate takes place only after the deceased's bequest is carried out within the limit of a third, or what he owes of a debt is paid.",
+    "Your fathers and your sons for whom inheritance has been made obligatory, you do not know which of them is nearer to you in benefit in your life in this world and the next, so do not prefer one of them over the other.",
+    "This which I have enjoined upon you is made obligatory upon you from Allah.",
+    "Indeed Allah is ever All-Knowing of His creation, Wise in what He has legislated for them."
+   ],
+   "backTranslation": "Allah enjoins you and commands you concerning your children: if one of you dies and leaves children, males and females, then his inheritance, all of it, is for them: for the male the like of the share of two females, if there is no heir other than them. So if he leaves daughters only, then for two daughters or more two thirds of what he left, and if there is one daughter, she has the half. And for the two parents of the deceased, for each one of them a sixth if he has a child, male or female, one or more. (fa-in lam yakun lahu waladun wawarithahu) – if he has no child and is inherited by – his two parents, his mother has a third and his father the remainder. So if the deceased has brothers and sisters, two or more, male or female, then his mother has a sixth, and the father the remainder, and nothing for the brothers and sisters. This division of the estate takes place only after the deceased's bequest is carried out within the limit of a third, or what he owes of a debt is paid. Your fathers and your sons for whom inheritance has been made obligatory, you do not know which of them is nearer to you in benefit in your life in this world and the next, so do not prefer one of them over the other. This which I have enjoined upon you is made obligatory upon you from Allah. Indeed Allah is ever All-Knowing of His creation, Wise in what He has legislated for them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:11",
+     "ar": "فإن لم يكن له ولد وورثه"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:12",
+   "ar": "ولكم -أيها الرجال- نصف ما ترك أزواجكم بعد وفاتهن إن لم يكن لهن ولد ذكرًا كان أو أنثى، فإن كان لهن ولد فلكم الربع مما تركن، ترثونه من بعد إنفاذ وصيتهن الجائزة، أو ما يكون عليهن من دَيْن لمستحقيه. ولأزواجكم - أيها الرجال - الربع مما تركتم، إن لم يكن لكم ابن أو ابنة منهن أو من غيرهن، فإن كان لكم ابن أو ابنة فلهن الثمن مما تركتم، يقسم الربع أو الثمن بينهن، فإن كانت زوجة واحدة كان هذا ميراثًا لها، من بعد إنفاذ ما كنتم أوصيتم به من الوصايا الجائزة، أو قضاء ما يكون عليكم من دَيْن. وإن مات رجل أو امراة وليس له أو لها ولد ولا والد، وله أو لها أخ أو أخت من أم فلكل واحد منهما السدس. فإن كان الإخوة أو الأخوات لأم أكثر من ذلك فهم شركاء في الثلث يقسم بينهم بالسوية لا فرق بين الذكر والأنثى، وهذا الذي فرضه الله للإخوة والأخوات لأم يأخذونه ميراثًا لهم من بعد قضاء ديون الميت، وإنفاذ وصيته إن كان قد أوصى بشيء لا ضرر فيه على الورثة. بهذا أوصاكم ربكم وصية نافعة لكم. والله عليم بما يصلح خلقه، حليم لا يعاجلهم بالعقوبة.",
+   "sentences": [
+    "Dan bagi kamu – wahai para suami – separuh daripada apa yang ditinggalkan oleh isteri-isteri kamu selepas kematian mereka jika mereka tidak mempunyai anak, lelaki atau perempuan, (fa-in kana lahunna waladun fa-lakumu r-rub'u mimma tarakna) – satu perempat – kamu mewarisinya selepas ditunaikan wasiat mereka yang dibenarkan, atau apa yang menjadi hutang mereka kepada orang yang berhak.",
+    "Dan bagi isteri-isteri kamu – wahai para suami – (ar-rub'u mimma tarakutum in lam yakun lakum) – satu perempat jika kamu tidak mempunyai – anak lelaki atau anak perempuan daripada mereka atau daripada selain mereka, maka jika kamu mempunyai anak lelaki atau anak perempuan maka bagi mereka satu perlapan daripada apa yang kamu tinggalkan, satu perempat atau satu perlapan itu dibahagikan antara mereka, dan jika isteri itu hanya seorang maka itulah pusaka baginya, selepas ditunaikan apa yang telah kamu wasiatkan daripada wasiat-wasiat yang dibenarkan, atau dilunaskan apa yang menjadi hutang kamu.",
+    "Dan jika seorang lelaki atau perempuan meninggal dunia dan dia tidak mempunyai anak dan tidak pula bapa, dan dia mempunyai seorang saudara lelaki atau saudara perempuan seibu, maka bagi setiap seorang daripada keduanya satu perenam.",
+    "Maka jika saudara-saudara lelaki atau saudara-saudara perempuan seibu itu (akthara min dhalika fahum shuraka'u fi th-thuluthi) – lebih ramai daripada itu –, maka satu pertiga itu dibahagikan antara mereka sama rata tanpa perbezaan antara lelaki dan perempuan, dan inilah yang telah Allah fardukan bagi saudara-saudara lelaki dan perempuan seibu, mereka mengambilnya sebagai pusaka selepas dilunaskan hutang si mati, dan ditunaikan wasiatnya jika dia telah berwasiat dengan sesuatu yang tidak memudaratkan para waris.",
+    "Dengan inilah Tuhan kamu mewasiatkan kamu suatu wasiat yang bermanfaat bagi kamu.",
+    "Dan Allah Maha Mengetahui apa yang memperbaiki makhluk-Nya, Maha Penyantun, tidak menyegerakan hukuman ke atas mereka."
+   ],
+   "text": "Dan bagi kamu – wahai para suami – separuh daripada apa yang ditinggalkan oleh isteri-isteri kamu selepas kematian mereka jika mereka tidak mempunyai anak, lelaki atau perempuan, (fa-in kana lahunna waladun fa-lakumu r-rub'u mimma tarakna) – satu perempat – kamu mewarisinya selepas ditunaikan wasiat mereka yang dibenarkan, atau apa yang menjadi hutang mereka kepada orang yang berhak. Dan bagi isteri-isteri kamu – wahai para suami – (ar-rub'u mimma tarakutum in lam yakun lakum) – satu perempat jika kamu tidak mempunyai – anak lelaki atau anak perempuan daripada mereka atau daripada selain mereka, maka jika kamu mempunyai anak lelaki atau anak perempuan maka bagi mereka satu perlapan daripada apa yang kamu tinggalkan, satu perempat atau satu perlapan itu dibahagikan antara mereka, dan jika isteri itu hanya seorang maka itulah pusaka baginya, selepas ditunaikan apa yang telah kamu wasiatkan daripada wasiat-wasiat yang dibenarkan, atau dilunaskan apa yang menjadi hutang kamu. Dan jika seorang lelaki atau perempuan meninggal dunia dan dia tidak mempunyai anak dan tidak pula bapa, dan dia mempunyai seorang saudara lelaki atau saudara perempuan seibu, maka bagi setiap seorang daripada keduanya satu perenam. Maka jika saudara-saudara lelaki atau saudara-saudara perempuan seibu itu (akthara min dhalika fahum shuraka'u fi th-thuluthi) – lebih ramai daripada itu –, maka satu pertiga itu dibahagikan antara mereka sama rata tanpa perbezaan antara lelaki dan perempuan, dan inilah yang telah Allah fardukan bagi saudara-saudara lelaki dan perempuan seibu, mereka mengambilnya sebagai pusaka selepas dilunaskan hutang si mati, dan ditunaikan wasiatnya jika dia telah berwasiat dengan sesuatu yang tidak memudaratkan para waris. Dengan inilah Tuhan kamu mewasiatkan kamu suatu wasiat yang bermanfaat bagi kamu. Dan Allah Maha Mengetahui apa yang memperbaiki makhluk-Nya, Maha Penyantun, tidak menyegerakan hukuman ke atas mereka.",
+   "backSentences": [
+    "And for you – O husbands – half of what your wives leave after their death if they have no child, male or female, (fa-in kana lahunna waladun fa-lakumu r-rub'u mimma tarakna) – a quarter – you inherit it after their permissible bequest is carried out, or what they owe of a debt to those entitled to it.",
+    "And for your wives – O husbands – (ar-rub'u mimma tarakutum in lam yakun lakum) – a quarter if you have no – son or daughter by them or by others, but if you have a son or daughter then for them an eighth of what you leave, the quarter or the eighth is divided among them, and if the wife is only one then this is an inheritance for her, after what you bequeathed of permissible bequests is carried out, or what you owe of a debt is settled.",
+    "And if a man or a woman dies and has no child and no father, and has a brother or sister from the mother, then for each one of them a sixth.",
+    "So if the brothers or sisters from the mother (akthara min dhalika fahum shuraka'u fi th-thuluthi) – are more than that –, then the third is divided among them equally with no difference between male and female, and this is what Allah has made obligatory for the brothers and sisters from the mother, they take it as their inheritance after the deceased's debts are settled and his bequest is carried out if he bequeathed something that does no harm to the heirs.",
+    "By this your Lord has enjoined upon you a bequest beneficial to you.",
+    "And Allah is All-Knowing of what sets right His creation, Forbearing, not hastening to punish them."
+   ],
+   "backTranslation": "And for you – O husbands – half of what your wives leave after their death if they have no child, male or female, (fa-in kana lahunna waladun fa-lakumu r-rub'u mimma tarakna) – a quarter – you inherit it after their permissible bequest is carried out, or what they owe of a debt to those entitled to it. And for your wives – O husbands – (ar-rub'u mimma tarakutum in lam yakun lakum) – a quarter if you have no – son or daughter by them or by others, but if you have a son or daughter then for them an eighth of what you leave, the quarter or the eighth is divided among them, and if the wife is only one then this is an inheritance for her, after what you bequeathed of permissible bequests is carried out, or what you owe of a debt is settled. And if a man or a woman dies and has no child and no father, and has a brother or sister from the mother, then for each one of them a sixth. So if the brothers or sisters from the mother (akthara min dhalika fahum shuraka'u fi th-thuluthi) – are more than that –, then the third is divided among them equally with no difference between male and female, and this is what Allah has made obligatory for the brothers and sisters from the mother, they take it as their inheritance after the deceased's debts are settled and his bequest is carried out if he bequeathed something that does no harm to the heirs. By this your Lord has enjoined upon you a bequest beneficial to you. And Allah is All-Knowing of what sets right His creation, Forbearing, not hastening to punish them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:12",
+     "ar": "فإن كان لهن ولد فلكم الربع مما تركن"
+    },
+    {
+     "ref": "4:12",
+     "ar": "الربع مما تركتم، إن لم يكن لكم"
+    },
+    {
+     "ref": "4:12",
+     "ar": "أكثر من ذلك فهم شركاء في الثلث"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:13",
+   "ar": "تلك الأحكام الإلهية التي شرعها الله في اليتامى والنساء والمواريث، شرائعه الدالة على أنها مِن عند الله العليم الحكيم. ومَن يطع الله ورسوله فيما شرع لعباده من هذه الأحكام وغيرها، يدخله جنات كثيرة الأشجار والقصور، تجري من تحتها الأنهار بمياهها العذبة، وهم باقون في هذا النعيم، لا يخرجون منه، وذلك الثواب هو الفلاح العظيم.",
+   "sentences": [
+    "Itulah hukum-hukum ilahi yang telah disyariatkan Allah tentang anak-anak yatim, wanita dan pusaka, syariat-syariat-Nya yang menunjukkan bahawa ia daripada Allah Yang Maha Mengetahui lagi Maha Bijaksana.",
+    "Dan sesiapa yang taat kepada Allah dan Rasul-Nya dalam apa yang disyariatkan-Nya untuk hamba-hamba-Nya daripada hukum-hukum ini dan selainnya, Dia akan memasukkannya ke dalam syurga-syurga yang banyak pokok dan istana, yang mengalir di bawahnya sungai-sungai dengan airnya yang tawar, dan mereka kekal dalam nikmat ini, tidak keluar daripadanya, dan pahala itulah kemenangan yang besar."
+   ],
+   "text": "Itulah hukum-hukum ilahi yang telah disyariatkan Allah tentang anak-anak yatim, wanita dan pusaka, syariat-syariat-Nya yang menunjukkan bahawa ia daripada Allah Yang Maha Mengetahui lagi Maha Bijaksana. Dan sesiapa yang taat kepada Allah dan Rasul-Nya dalam apa yang disyariatkan-Nya untuk hamba-hamba-Nya daripada hukum-hukum ini dan selainnya, Dia akan memasukkannya ke dalam syurga-syurga yang banyak pokok dan istana, yang mengalir di bawahnya sungai-sungai dengan airnya yang tawar, dan mereka kekal dalam nikmat ini, tidak keluar daripadanya, dan pahala itulah kemenangan yang besar.",
+   "backSentences": [
+    "Those are the divine rulings that Allah has legislated concerning orphans, women and inheritances, His laws indicating that they are from Allah, the All-Knowing, the Wise.",
+    "And whoever obeys Allah and His Messenger in what He has legislated for His servants of these rulings and others, He will admit him into gardens abundant in trees and palaces, beneath which rivers flow with their sweet water, and they will remain in this bliss, not leaving it, and that reward is the great success."
+   ],
+   "backTranslation": "Those are the divine rulings that Allah has legislated concerning orphans, women and inheritances, His laws indicating that they are from Allah, the All-Knowing, the Wise. And whoever obeys Allah and His Messenger in what He has legislated for His servants of these rulings and others, He will admit him into gardens abundant in trees and palaces, beneath which rivers flow with their sweet water, and they will remain in this bliss, not leaving it, and that reward is the great success.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:14",
+   "ar": "ومَن يَعْصِ الله ورسوله، بإنكاره لأحكام الله، وتجاوزه ما شرعه الله لعباده بتغييرها، أو تعطيل العمل بها، يدخله نارًا ماكثًا فيها، وله عذاب يخزيه ويهينه.",
+   "sentences": [
+    "Dan sesiapa yang menderhakai Allah dan Rasul-Nya, dengan mengingkari hukum-hukum Allah dan melampaui apa yang telah Allah syariatkan untuk hamba-hamba-Nya dengan mengubahnya atau menghentikan pengamalannya, Dia akan memasukkannya ke dalam neraka, kekal di dalamnya, dan baginya azab yang menghinakannya dan merendahkannya."
+   ],
+   "text": "Dan sesiapa yang menderhakai Allah dan Rasul-Nya, dengan mengingkari hukum-hukum Allah dan melampaui apa yang telah Allah syariatkan untuk hamba-hamba-Nya dengan mengubahnya atau menghentikan pengamalannya, Dia akan memasukkannya ke dalam neraka, kekal di dalamnya, dan baginya azab yang menghinakannya dan merendahkannya.",
+   "backSentences": [
+    "And whoever disobeys Allah and His Messenger, by denying the rulings of Allah and exceeding what Allah has legislated for His servants by changing it or suspending its practice, He will admit him into a fire, remaining in it, and for him is a punishment that disgraces and humiliates him."
+   ],
+   "backTranslation": "And whoever disobeys Allah and His Messenger, by denying the rulings of Allah and exceeding what Allah has legislated for His servants by changing it or suspending its practice, He will admit him into a fire, remaining in it, and for him is a punishment that disgraces and humiliates him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:15",
+   "ar": "واللاتي يزنين من نسائكم، فاستشهدوا -أيها الولاة والقضاة- عليهن أربعة رجال عدول من المسلمين، فإن شهدوا عليهن بذلك فاحبسوهن في البيوت حتى تنتهي حياتهن بالموت، أو يجعل الله لهن طريقًا للخلاص من ذلك.",
+   "sentences": [
+    "Dan wanita-wanita yang melakukan zina daripada isteri-isteri kamu, maka carilah – wahai para pemerintah dan hakim – empat orang lelaki adil daripada kalangan orang-orang Islam sebagai saksi ke atas mereka; jika mereka menjadi saksi ke atas mereka tentang itu maka kurunglah mereka di dalam rumah sehingga kehidupan mereka berakhir dengan kematian, atau Allah menjadikan bagi mereka jalan keluar daripada yang demikian."
+   ],
+   "text": "Dan wanita-wanita yang melakukan zina daripada isteri-isteri kamu, maka carilah – wahai para pemerintah dan hakim – empat orang lelaki adil daripada kalangan orang-orang Islam sebagai saksi ke atas mereka; jika mereka menjadi saksi ke atas mereka tentang itu maka kurunglah mereka di dalam rumah sehingga kehidupan mereka berakhir dengan kematian, atau Allah menjadikan bagi mereka jalan keluar daripada yang demikian.",
+   "backSentences": [
+    "And the women who commit adultery from among your women, so call – O rulers and judges – four just men from among the Muslims as witnesses against them; if they bear witness against them to that, then confine them in the houses until their lives end in death, or Allah makes for them a way out of that."
+   ],
+   "backTranslation": "And the women who commit adultery from among your women, so call – O rulers and judges – four just men from among the Muslims as witnesses against them; if they bear witness against them to that, then confine them in the houses until their lives end in death, or Allah makes for them a way out of that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:16",
+   "ar": "واللذان يقعان في فاحشة الزنى، فآذُوهما بالضرب والهجر والتوبيخ، فإن تابا عمَّا وقع منهما وأصلحا بما يقدِّمان من الأعمال الصالحة فاصفحوا عن أذاهما. ويستفاد من هذه الآية والتي قبلها أن الرجال إذا فعلوا الفاحشة يُؤْذَوْن، والنساء يُحْبَسْنَ ويُؤذَيْنَ، فالحبس غايتة الموت، والأذية نهايتها إلى التوبة والصلاح. وكان هذا في صدر الإسلام، ثم نُسخ بما شرع الله ورسوله، وهو الرجم للمحصن والمحصنة، وهما الحران البالغان العاقلان، اللذان جامعا في نكاح صحيح، والجلدُ مائة جلدة، وتغريب عام لغيرهما. إن الله كان توابا على عباده التائبين، رحيمًا بهم.",
+   "sentences": [
+    "Dan dua orang yang melakukan perbuatan keji zina, maka seksalah mereka berdua dengan pukulan, pulauan dan cercaan; maka jika mereka bertaubat daripada apa yang berlaku daripada mereka dan memperbaiki diri dengan amalan soleh yang mereka kemukakan, maka maafkanlah gangguan terhadap mereka berdua.",
+    "Dan difahami daripada ayat ini dan yang sebelumnya bahawa lelaki apabila melakukan perbuatan keji itu mereka diseksa, dan wanita dikurung dan diseksa; maka kurungan itu penghujungnya mati, dan seksaan itu penghujungnya kepada taubat dan kebaikan.",
+    "Dan ini berlaku pada awal Islam, kemudian dimansuhkan dengan apa yang disyariatkan Allah dan Rasul-Nya, iaitu rejam bagi lelaki dan perempuan yang telah berkahwin, iaitu mereka yang merdeka, baligh dan berakal, yang telah bersetubuh dalam perkahwinan yang sah, dan sebat seratus kali serta buang negeri selama setahun bagi selain mereka.",
+    "Sesungguhnya Allah sentiasa Maha Penerima taubat terhadap hamba-hamba-Nya yang bertaubat, Maha Penyayang terhadap mereka."
+   ],
+   "text": "Dan dua orang yang melakukan perbuatan keji zina, maka seksalah mereka berdua dengan pukulan, pulauan dan cercaan; maka jika mereka bertaubat daripada apa yang berlaku daripada mereka dan memperbaiki diri dengan amalan soleh yang mereka kemukakan, maka maafkanlah gangguan terhadap mereka berdua. Dan difahami daripada ayat ini dan yang sebelumnya bahawa lelaki apabila melakukan perbuatan keji itu mereka diseksa, dan wanita dikurung dan diseksa; maka kurungan itu penghujungnya mati, dan seksaan itu penghujungnya kepada taubat dan kebaikan. Dan ini berlaku pada awal Islam, kemudian dimansuhkan dengan apa yang disyariatkan Allah dan Rasul-Nya, iaitu rejam bagi lelaki dan perempuan yang telah berkahwin, iaitu mereka yang merdeka, baligh dan berakal, yang telah bersetubuh dalam perkahwinan yang sah, dan sebat seratus kali serta buang negeri selama setahun bagi selain mereka. Sesungguhnya Allah sentiasa Maha Penerima taubat terhadap hamba-hamba-Nya yang bertaubat, Maha Penyayang terhadap mereka.",
+   "backSentences": [
+    "And the two who fall into the indecency of adultery, so harm them with beating, shunning and rebuke; then if they repent of what occurred from them and set right by the righteous deeds they offer, then forgo harming them.",
+    "It is understood from this ayah and the one before it that men, when they commit the indecency, are harmed, and women are confined and harmed; so the confinement ends in death, and the harm ends in repentance and righteousness.",
+    "And this was at the beginning of Islam, then it was abrogated by what Allah and His Messenger legislated, namely stoning for the married man and woman, who are the free, adult, sane ones who have had intercourse in a valid marriage, and flogging of a hundred lashes and exile for a year for others.",
+    "Indeed Allah is ever Accepting of repentance toward His servants who repent, Merciful to them."
+   ],
+   "backTranslation": "And the two who fall into the indecency of adultery, so harm them with beating, shunning and rebuke; then if they repent of what occurred from them and set right by the righteous deeds they offer, then forgo harming them. It is understood from this ayah and the one before it that men, when they commit the indecency, are harmed, and women are confined and harmed; so the confinement ends in death, and the harm ends in repentance and righteousness. And this was at the beginning of Islam, then it was abrogated by what Allah and His Messenger legislated, namely stoning for the married man and woman, who are the free, adult, sane ones who have had intercourse in a valid marriage, and flogging of a hundred lashes and exile for a year for others. Indeed Allah is ever Accepting of repentance toward His servants who repent, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:17",
+   "ar": "إنَّما يقبل الله التوبة من الذين يرتكبون المعاصي والذنوب بجهل منهم لعاقبتها، وإيجابها لسخط الله -فكل عاص لله مخطئًا أو متعمِّدًا فهو جاهل بهذا الاعتبار، وإن كان عالمًا بالتحريم -ثم يرجعون إلى ربهم بالإنابة والطاعة قبل معاينة الموت، فأولئك يقبل الله توبتهم. وكان الله عليمًا بخلقه، حكيمًا في تدبيره وتقديره.",
+   "sentences": [
+    "Sesungguhnya Allah hanya menerima taubat daripada orang-orang yang melakukan maksiat dan dosa dengan kejahilan mereka tentang akibatnya dan bahawa ia mewajibkan kemurkaan Allah – maka setiap orang yang derhaka kepada Allah, sama ada tersilap atau sengaja, adalah jahil dari sudut ini walaupun dia mengetahui pengharamannya – kemudian mereka kembali kepada Tuhan mereka dengan bertaubat dan taat sebelum menyaksikan kematian, maka mereka itulah yang Allah terima taubat mereka.",
+    "Dan Allah sentiasa Maha Mengetahui tentang makhluk-Nya, Maha Bijaksana dalam pentadbiran dan penentuan-Nya."
+   ],
+   "text": "Sesungguhnya Allah hanya menerima taubat daripada orang-orang yang melakukan maksiat dan dosa dengan kejahilan mereka tentang akibatnya dan bahawa ia mewajibkan kemurkaan Allah – maka setiap orang yang derhaka kepada Allah, sama ada tersilap atau sengaja, adalah jahil dari sudut ini walaupun dia mengetahui pengharamannya – kemudian mereka kembali kepada Tuhan mereka dengan bertaubat dan taat sebelum menyaksikan kematian, maka mereka itulah yang Allah terima taubat mereka. Dan Allah sentiasa Maha Mengetahui tentang makhluk-Nya, Maha Bijaksana dalam pentadbiran dan penentuan-Nya.",
+   "backSentences": [
+    "Indeed Allah accepts repentance only from those who commit acts of disobedience and sins out of ignorance of their consequence and that it incurs Allah's wrath – so every one who disobeys Allah, whether by mistake or deliberately, is ignorant in this respect even if he knows the prohibition – then they return to their Lord in repentance and obedience before witnessing death; those are the ones whose repentance Allah accepts.",
+    "And Allah was ever All-Knowing of His creation, Wise in His management and decree."
+   ],
+   "backTranslation": "Indeed Allah accepts repentance only from those who commit acts of disobedience and sins out of ignorance of their consequence and that it incurs Allah's wrath – so every one who disobeys Allah, whether by mistake or deliberately, is ignorant in this respect even if he knows the prohibition – then they return to their Lord in repentance and obedience before witnessing death; those are the ones whose repentance Allah accepts. And Allah was ever All-Knowing of His creation, Wise in His management and decree.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:18",
+   "ar": "وليس قَبول التوبة للذين يُصِرُّون على ارتكاب المعاصي، ولا يرجعون إلى ربهم إلى أن تأتيهم سكرات الموت، فيقول أحدهم: إني تبت الآن، كما لا تُقبل توبة الذين يموتون وهم جاحدون، منكرون لوحدانية الله ورسالة رسوله محمد صلى الله عليه وسلم. أولئك المصرُّون على المعاصي إلى أن ماتوا، والجاحدون الذين يموتون وهم كفار، أعتدنا لهم عذابًا موجعًا.",
+   "sentences": [
+    "Dan penerimaan taubat itu bukan bagi orang-orang yang berterusan melakukan maksiat dan tidak kembali kepada Tuhan mereka sehingga datang kepada mereka sakaratulmaut, lalu salah seorang daripada mereka berkata: sesungguhnya aku bertaubat sekarang, sebagaimana tidak diterima taubat orang-orang yang mati sedang mereka menolak lagi mengingkari keesaan Allah dan kerasulan Rasul-Nya Muhammad ﷺ.",
+    "Mereka yang berterusan melakukan maksiat sehingga mereka mati, dan orang-orang yang menolak yang mati sedang mereka kafir, Kami telah sediakan bagi mereka azab yang pedih."
+   ],
+   "text": "Dan penerimaan taubat itu bukan bagi orang-orang yang berterusan melakukan maksiat dan tidak kembali kepada Tuhan mereka sehingga datang kepada mereka sakaratulmaut, lalu salah seorang daripada mereka berkata: sesungguhnya aku bertaubat sekarang, sebagaimana tidak diterima taubat orang-orang yang mati sedang mereka menolak lagi mengingkari keesaan Allah dan kerasulan Rasul-Nya Muhammad ﷺ. Mereka yang berterusan melakukan maksiat sehingga mereka mati, dan orang-orang yang menolak yang mati sedang mereka kafir, Kami telah sediakan bagi mereka azab yang pedih.",
+   "backSentences": [
+    "And the acceptance of repentance is not for those who persist in committing acts of disobedience and do not return to their Lord until the agonies of death come to them, and one of them says: I repent now, just as the repentance of those who die while they are deniers, rejecters of the oneness of Allah and the message of His Messenger Muhammad ﷺ is not accepted.",
+    "Those who persist in acts of disobedience until they die, and the deniers who die as disbelievers, We have prepared for them a painful punishment."
+   ],
+   "backTranslation": "And the acceptance of repentance is not for those who persist in committing acts of disobedience and do not return to their Lord until the agonies of death come to them, and one of them says: I repent now, just as the repentance of those who die while they are deniers, rejecters of the oneness of Allah and the message of His Messenger Muhammad ﷺ is not accepted. Those who persist in acts of disobedience until they die, and the deniers who die as disbelievers, We have prepared for them a painful punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:19",
+   "ar": "يا أيها الذين آمنوا لا يجوز لكم أن تجعلوا نساء آبائكم من جملة تَرِكتهم، تتصرفون فيهن بالزواج منهن، أو المنع لهن، أو تزويجهن للآخرين، وهن كارهات لذلك كله، ولا يجوز لكم أن تضارُّوا أزواجكم وأنتم كارهون لهن؛ ليتنازلن عن بعض ما آتيتموهن من مهر ونحوه، إلا أن يرتكبن أمرا فاحشا كالزنى، فلكم حينئذ إمساكهن حتى تأخذوا ما أعطيتموهن. ولتكن مصاحبتكم لنسائكم مبنية على التكريم والمحبة، وأداء ما لهن من حقوق. فإن كرهتموهن لسبب من الأسباب الدنيوية فاصبروا؛ فعسى أن تكرهوا أمرًا من الأمور ويكون فيه خير كثير.",
+   "sentences": [
+    "Wahai orang-orang yang beriman, tidak boleh bagi kamu menjadikan isteri-isteri bapa-bapa kamu sebahagian daripada harta pusaka mereka, kamu bertindak ke atas mereka dengan mengahwini mereka, atau menghalang mereka, atau mengahwinkan mereka dengan orang lain, sedang mereka tidak menyukai semua itu, dan tidak boleh bagi kamu menyusahkan isteri-isteri kamu sedang kamu membenci mereka;",
+    "supaya mereka melepaskan sebahagian daripada apa yang kamu berikan kepada mereka daripada mas kahwin dan seumpamanya, kecuali jika mereka melakukan perkara yang keji seperti zina, maka ketika itu kamu boleh menahan mereka sehingga kamu mengambil apa yang telah kamu berikan kepada mereka.",
+    "Dan hendaklah pergaulan kamu dengan isteri-isteri kamu berasaskan penghormatan dan kasih sayang, dan menunaikan hak-hak mereka.",
+    "Maka jika kamu membenci mereka kerana sesuatu sebab daripada sebab-sebab duniawi, bersabarlah;",
+    "kerana mungkin kamu membenci sesuatu perkara dan padanya terdapat kebaikan yang banyak."
+   ],
+   "text": "Wahai orang-orang yang beriman, tidak boleh bagi kamu menjadikan isteri-isteri bapa-bapa kamu sebahagian daripada harta pusaka mereka, kamu bertindak ke atas mereka dengan mengahwini mereka, atau menghalang mereka, atau mengahwinkan mereka dengan orang lain, sedang mereka tidak menyukai semua itu, dan tidak boleh bagi kamu menyusahkan isteri-isteri kamu sedang kamu membenci mereka; supaya mereka melepaskan sebahagian daripada apa yang kamu berikan kepada mereka daripada mas kahwin dan seumpamanya, kecuali jika mereka melakukan perkara yang keji seperti zina, maka ketika itu kamu boleh menahan mereka sehingga kamu mengambil apa yang telah kamu berikan kepada mereka. Dan hendaklah pergaulan kamu dengan isteri-isteri kamu berasaskan penghormatan dan kasih sayang, dan menunaikan hak-hak mereka. Maka jika kamu membenci mereka kerana sesuatu sebab daripada sebab-sebab duniawi, bersabarlah; kerana mungkin kamu membenci sesuatu perkara dan padanya terdapat kebaikan yang banyak.",
+   "backSentences": [
+    "O you who believe, it is not permissible for you to make the wives of your fathers part of their estate, dealing with them by marrying them, or preventing them, or marrying them off to others, while they dislike all of that, and it is not permissible for you to harm your wives while you dislike them;",
+    "so that they give up some of what you gave them of dowry and the like, except that they commit an indecent act such as adultery, then at that point you may keep them until you take what you gave them.",
+    "And let your companionship with your wives be built on honouring and love, and giving them their rights.",
+    "So if you dislike them for some worldly reason, be patient;",
+    "for perhaps you dislike a thing and in it there is much good."
+   ],
+   "backTranslation": "O you who believe, it is not permissible for you to make the wives of your fathers part of their estate, dealing with them by marrying them, or preventing them, or marrying them off to others, while they dislike all of that, and it is not permissible for you to harm your wives while you dislike them; so that they give up some of what you gave them of dowry and the like, except that they commit an indecent act such as adultery, then at that point you may keep them until you take what you gave them. And let your companionship with your wives be built on honouring and love, and giving them their rights. So if you dislike them for some worldly reason, be patient; for perhaps you dislike a thing and in it there is much good.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:20",
+   "ar": "وإن أردتم استبدال زوجة مكان أخرى، وكنتم قد أعطيتم مَن تريدون طلاقها مالا كثيرًا مهرًا لها، فلا يحل لكم أن تأخذوا منه شيئًا، أتأخذونه كذبًا وافتراءً واضحًا؟",
+   "sentences": [
+    "Dan jika kamu hendak menggantikan seorang isteri dengan yang lain, dan kamu telah memberi kepada orang yang kamu mahu ceraikan harta yang banyak sebagai mas kahwinnya, maka tidak halal bagi kamu mengambil sesuatu pun daripadanya; adakah kamu mengambilnya dengan dusta dan fitnah yang nyata?"
+   ],
+   "text": "Dan jika kamu hendak menggantikan seorang isteri dengan yang lain, dan kamu telah memberi kepada orang yang kamu mahu ceraikan harta yang banyak sebagai mas kahwinnya, maka tidak halal bagi kamu mengambil sesuatu pun daripadanya; adakah kamu mengambilnya dengan dusta dan fitnah yang nyata?",
+   "backSentences": [
+    "And if you wish to replace one wife with another, and you had given the one you wish to divorce a great deal of wealth as her dowry, then it is not lawful for you to take anything of it; would you take it by lying and manifest slander?"
+   ],
+   "backTranslation": "And if you wish to replace one wife with another, and you had given the one you wish to divorce a great deal of wealth as her dowry, then it is not lawful for you to take anything of it; would you take it by lying and manifest slander?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:21",
+   "ar": "وكيف يحلُّ لكم أن تأخذوا ما أعطيتموهن من مهر، وقد استمتع كل منكما بالآخر بالجماع، وأخَذْنَ منكم ميثاقًا غليظًا من إمساكهن بمعروف أو تسريحهن بإحسان؟",
+   "sentences": [
+    "Dan bagaimana halal bagi kamu mengambil apa yang telah kamu berikan sebagai mas kahwin, sedang setiap seorang daripada kamu telah bersenang-senang dengan yang lain melalui persetubuhan, dan mereka telah mengambil daripada kamu perjanjian yang teguh iaitu menahan mereka dengan cara yang baik atau melepaskan mereka dengan baik?"
+   ],
+   "text": "Dan bagaimana halal bagi kamu mengambil apa yang telah kamu berikan sebagai mas kahwin, sedang setiap seorang daripada kamu telah bersenang-senang dengan yang lain melalui persetubuhan, dan mereka telah mengambil daripada kamu perjanjian yang teguh iaitu menahan mereka dengan cara yang baik atau melepaskan mereka dengan baik?",
+   "backSentences": [
+    "And how is it lawful for you to take what you gave as dowry, when each of you has enjoyed the other through intercourse, and they have taken from you a firm covenant of keeping them in kindness or releasing them with good grace?"
+   ],
+   "backTranslation": "And how is it lawful for you to take what you gave as dowry, when each of you has enjoyed the other through intercourse, and they have taken from you a firm covenant of keeping them in kindness or releasing them with good grace?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:22",
+   "ar": "ولا تتزوجوا مَن تزوجه آباؤكم من النساء إلا ما قد سلف منكم ومضى في الجاهلية فلا مؤاخذة فيه. إن زواج الأبناء من زوجات آبائهم أمر قبيح يفحش ويعظم قبحه، وبغيض يمقت الله فاعله، وبئس طريقًا ومنهجًا ما كنتم تفعلونه في جاهليتكم.",
+   "sentences": [
+    "Dan janganlah kamu mengahwini wanita yang telah dikahwini (aba'ukum mina n-nisa'i illa ma qad salafa) – oleh bapa-bapa kamu, kecuali apa yang telah berlalu – daripada kamu dan telah lewat pada zaman jahiliah, maka tiada pengambilan kesalahan padanya.",
+    "Sesungguhnya perkahwinan anak-anak dengan isteri-isteri bapa mereka adalah perkara yang buruk, yang sangat keji dan besar keburukannya, dan sangat dibenci yang dimurkai Allah pelakunya, dan seburuk-buruk jalan dan cara hidup apa yang kamu lakukan pada zaman jahiliah kamu."
+   ],
+   "text": "Dan janganlah kamu mengahwini wanita yang telah dikahwini (aba'ukum mina n-nisa'i illa ma qad salafa) – oleh bapa-bapa kamu, kecuali apa yang telah berlalu – daripada kamu dan telah lewat pada zaman jahiliah, maka tiada pengambilan kesalahan padanya. Sesungguhnya perkahwinan anak-anak dengan isteri-isteri bapa mereka adalah perkara yang buruk, yang sangat keji dan besar keburukannya, dan sangat dibenci yang dimurkai Allah pelakunya, dan seburuk-buruk jalan dan cara hidup apa yang kamu lakukan pada zaman jahiliah kamu.",
+   "backSentences": [
+    "And do not marry the women whom (aba'ukum mina n-nisa'i illa ma qad salafa) – your fathers married, except what has passed – of you and gone by in the Jahiliyyah, so there is no blame in it.",
+    "Indeed the marriage of sons to the wives of their fathers is an ugly matter that is indecent and great in its ugliness, and a hateful thing whose doer Allah abhors, and evil is the path and way of what you used to do in your Jahiliyyah."
+   ],
+   "backTranslation": "And do not marry the women whom (aba'ukum mina n-nisa'i illa ma qad salafa) – your fathers married, except what has passed – of you and gone by in the Jahiliyyah, so there is no blame in it. Indeed the marriage of sons to the wives of their fathers is an ugly matter that is indecent and great in its ugliness, and a hateful thing whose doer Allah abhors, and evil is the path and way of what you used to do in your Jahiliyyah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:22",
+     "ar": "آباؤكم من النساء إلا ما قد سلف"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -3220,15 +3699,15 @@
    "sentences": [
     "Allah memberi kurnia kepada hamba-hamba-Nya dengan menjadikan Kaabah, Baitulharam, sebagai kebaikan bagi agama mereka dan keamanan bagi kehidupan mereka;",
     "dan itu apabila mereka beriman kepada Allah dan Rasul-Nya dan menegakkan fardu-fardu-Nya, dan Dia mengharamkan pencerobohan dan peperangan dalam bulan-bulan haram (iaitu Zulkaedah, Zulhijjah, Muharam dan Rejab), maka tidak boleh seorang pun menceroboh seorang yang lain padanya, dan Dia Taala mengharamkan pencerobohan terhadap apa yang dihadiahkan ke Tanah Haram daripada binatang ternakan, dan mengharamkan juga pencerobohan terhadap kalung-kalung, iaitu apa yang dikalungkan sebagai tanda bahawa ia dimaksudkan untuk ibadat nusuk;",
-    "(dhalika li-ta'lamu anna llaha ya'lamu) – demikian itu supaya kamu mengetahui bahawa Allah mengetahui – semua (ma fi s-samawati wa-ma fi l-ardi) – yang ada di langit dan di bumi –, dan antara itu apa yang disyariatkan-Nya untuk melindungi makhluk-Nya antara satu sama lain, (wa-anna llaha bikulli shay'in 'alim) – dan bahawa Allah Maha Mengetahui segala sesuatu –, maka tidak tersembunyi daripada-Nya sesuatu yang tersembunyi."
+    "(dhalika li-ta'lamu anna llaha ya'lamu) – demikian itu supaya kamu mengetahui bahawa Allah mengetahui – semua (ma fi s-samawati wa-ma fi l-ardi), dan antara itu apa yang disyariatkan-Nya untuk melindungi makhluk-Nya antara satu sama lain, (wa-anna llaha bikulli shay'in 'alim) – dan bahawa Allah Maha Mengetahui segala sesuatu –, maka tidak tersembunyi daripada-Nya sesuatu yang tersembunyi."
    ],
-   "text": "Allah memberi kurnia kepada hamba-hamba-Nya dengan menjadikan Kaabah, Baitulharam, sebagai kebaikan bagi agama mereka dan keamanan bagi kehidupan mereka; dan itu apabila mereka beriman kepada Allah dan Rasul-Nya dan menegakkan fardu-fardu-Nya, dan Dia mengharamkan pencerobohan dan peperangan dalam bulan-bulan haram (iaitu Zulkaedah, Zulhijjah, Muharam dan Rejab), maka tidak boleh seorang pun menceroboh seorang yang lain padanya, dan Dia Taala mengharamkan pencerobohan terhadap apa yang dihadiahkan ke Tanah Haram daripada binatang ternakan, dan mengharamkan juga pencerobohan terhadap kalung-kalung, iaitu apa yang dikalungkan sebagai tanda bahawa ia dimaksudkan untuk ibadat nusuk; (dhalika li-ta'lamu anna llaha ya'lamu) – demikian itu supaya kamu mengetahui bahawa Allah mengetahui – semua (ma fi s-samawati wa-ma fi l-ardi) – yang ada di langit dan di bumi –, dan antara itu apa yang disyariatkan-Nya untuk melindungi makhluk-Nya antara satu sama lain, (wa-anna llaha bikulli shay'in 'alim) – dan bahawa Allah Maha Mengetahui segala sesuatu –, maka tidak tersembunyi daripada-Nya sesuatu yang tersembunyi.",
+   "text": "Allah memberi kurnia kepada hamba-hamba-Nya dengan menjadikan Kaabah, Baitulharam, sebagai kebaikan bagi agama mereka dan keamanan bagi kehidupan mereka; dan itu apabila mereka beriman kepada Allah dan Rasul-Nya dan menegakkan fardu-fardu-Nya, dan Dia mengharamkan pencerobohan dan peperangan dalam bulan-bulan haram (iaitu Zulkaedah, Zulhijjah, Muharam dan Rejab), maka tidak boleh seorang pun menceroboh seorang yang lain padanya, dan Dia Taala mengharamkan pencerobohan terhadap apa yang dihadiahkan ke Tanah Haram daripada binatang ternakan, dan mengharamkan juga pencerobohan terhadap kalung-kalung, iaitu apa yang dikalungkan sebagai tanda bahawa ia dimaksudkan untuk ibadat nusuk; (dhalika li-ta'lamu anna llaha ya'lamu) – demikian itu supaya kamu mengetahui bahawa Allah mengetahui – semua (ma fi s-samawati wa-ma fi l-ardi), dan antara itu apa yang disyariatkan-Nya untuk melindungi makhluk-Nya antara satu sama lain, (wa-anna llaha bikulli shay'in 'alim) – dan bahawa Allah Maha Mengetahui segala sesuatu –, maka tidak tersembunyi daripada-Nya sesuatu yang tersembunyi.",
    "backSentences": [
     "Allah bestowed favour on His servants by making the Kaaba, the Sacred House, a source of well-being for their religion and security for their lives;",
     "and that is because they believed in Allah and His Messenger and established His obligations, and He forbade aggression and fighting in the sacred months (which are Dhul-Qadah, Dhul-Hijjah, Muharram and Rajab), so that none attacks another in them, and the Exalted forbade aggression against what is sent as offering to the Haram of the grazing animals, and forbade likewise aggression against the garlands, which is what is garlanded as a sign that it is intended for the rite of nusuk;",
-    "(dhalika li-ta'lamu anna llaha ya'lamu) – that is so that you know that Allah knows – all (ma fi s-samawati wa-ma fi l-ardi) – that is in the heavens and on the earth –, and among that is what He legislated to protect His creation from one another, (wa-anna llaha bikulli shay'in 'alim) – and that Allah is All-Knowing of everything –, so nothing hidden is hidden from Him."
+    "(dhalika li-ta'lamu anna llaha ya'lamu) – that is so that you know that Allah knows – all (ma fi s-samawati wa-ma fi l-ardi), and among that is what He legislated to protect His creation from one another, (wa-anna llaha bikulli shay'in 'alim) – and that Allah is All-Knowing of everything –, so nothing hidden is hidden from Him."
    ],
-   "backTranslation": "Allah bestowed favour on His servants by making the Kaaba, the Sacred House, a source of well-being for their religion and security for their lives; and that is because they believed in Allah and His Messenger and established His obligations, and He forbade aggression and fighting in the sacred months (which are Dhul-Qadah, Dhul-Hijjah, Muharram and Rajab), so that none attacks another in them, and the Exalted forbade aggression against what is sent as offering to the Haram of the grazing animals, and forbade likewise aggression against the garlands, which is what is garlanded as a sign that it is intended for the rite of nusuk; (dhalika li-ta'lamu anna llaha ya'lamu) – that is so that you know that Allah knows – all (ma fi s-samawati wa-ma fi l-ardi) – that is in the heavens and on the earth –, and among that is what He legislated to protect His creation from one another, (wa-anna llaha bikulli shay'in 'alim) – and that Allah is All-Knowing of everything –, so nothing hidden is hidden from Him.",
+   "backTranslation": "Allah bestowed favour on His servants by making the Kaaba, the Sacred House, a source of well-being for their religion and security for their lives; and that is because they believed in Allah and His Messenger and established His obligations, and He forbade aggression and fighting in the sacred months (which are Dhul-Qadah, Dhul-Hijjah, Muharram and Rajab), so that none attacks another in them, and the Exalted forbade aggression against what is sent as offering to the Haram of the grazing animals, and forbade likewise aggression against the garlands, which is what is garlanded as a sign that it is intended for the rite of nusuk; (dhalika li-ta'lamu anna llaha ya'lamu) – that is so that you know that Allah knows – all (ma fi s-samawati wa-ma fi l-ardi), and among that is what He legislated to protect His creation from one another, (wa-anna llaha bikulli shay'in 'alim) – and that Allah is All-Knowing of everything –, so nothing hidden is hidden from Him.",
    "glossaryTerms": [
     "m.allah",
     "m.kabah",
@@ -91630,16 +92109,16 @@
    "ar": "إذ جعل الذين كفروا في قلوبهم الأنَفَة أنَفَة الجاهلية؛ لئلا يقروا برسالة محمد صلى الله عليه وسلم، ومن ذلك امتناعهم أن يكتبوا في صلح \"الحديبية\"بسم الله الرحمن الرحيم\" وأبوا أن يكتبوا \"هذا ما قاضى عليه محمد رسول الله\"، فأنزل الله الطمأنينة على رسوله وعلى المؤمنين معه، وألزمهم قول \"لا إله إلا الله\" التي هي رأس كل تقوى، وكان الرسول صلى الله عليه وسلم والمؤمنون معه أحق بكلمة التقوى من المشركين، وكانوا كذلك أهل هذه الكلمة دون المشركين. وكان الله بكل شيء عليمًا لا يخفى عليه شيء.",
    "sentences": [
     "(idh ja'ala lladhina kafaru fi qulubihim) – ketika orang-orang kafir menjadikan dalam hati mereka – perasaan sombong, iaitu kesombongan jahiliah;",
-    "agar mereka tidak mengakui kerasulan Muhammad ﷺ, dan antara yang demikian itu keengganan mereka menulis (bismi llahi r-rahmani r-rahim) dalam perjanjian Hudaibiyah, dan mereka enggan menulis: \"Ini apa yang telah dipersetujui oleh Muhammad Rasul Allah\"; maka Allah menurunkan ketenangan ('ala rasulihi wa'ala l-mu'minina) – kepada Rasul-Nya dan kepada orang-orang beriman – yang bersamanya, dan mewajibkan mereka ucapan (la ilaha illa llah) yang menjadi pokok segala takwa, dan Rasul ﷺ serta orang-orang beriman yang bersamanya lebih berhak dengan kalimah takwa itu daripada orang-orang musyrik, dan mereka juga ahli kalimah itu, bukan orang-orang musyrik.",
+    "agar mereka tidak mengakui kerasulan Muhammad ﷺ, dan antara yang demikian itu keengganan mereka menulis \"بسم الله الرحمن الرحيم\" dalam perjanjian Hudaibiyah, dan mereka enggan menulis \"هذا ما قاضى عليه محمد رسول الله\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); maka Allah menurunkan ketenangan ('ala rasulihi wa'ala l-mu'minina) – kepada Rasul-Nya dan kepada orang-orang beriman – yang bersamanya, dan mewajibkan mereka ucapan (la ilaha illa llah) yang menjadi pokok segala takwa, dan Rasul ﷺ serta orang-orang beriman yang bersamanya lebih berhak dengan kalimah takwa itu daripada orang-orang musyrik, dan mereka juga ahli kalimah itu, bukan orang-orang musyrik.",
     "Dan adalah Allah Maha Mengetahui segala sesuatu, tiada sesuatu pun yang tersembunyi daripada-Nya."
    ],
-   "text": "(idh ja'ala lladhina kafaru fi qulubihim) – ketika orang-orang kafir menjadikan dalam hati mereka – perasaan sombong, iaitu kesombongan jahiliah; agar mereka tidak mengakui kerasulan Muhammad ﷺ, dan antara yang demikian itu keengganan mereka menulis (bismi llahi r-rahmani r-rahim) dalam perjanjian Hudaibiyah, dan mereka enggan menulis: \"Ini apa yang telah dipersetujui oleh Muhammad Rasul Allah\"; maka Allah menurunkan ketenangan ('ala rasulihi wa'ala l-mu'minina) – kepada Rasul-Nya dan kepada orang-orang beriman – yang bersamanya, dan mewajibkan mereka ucapan (la ilaha illa llah) yang menjadi pokok segala takwa, dan Rasul ﷺ serta orang-orang beriman yang bersamanya lebih berhak dengan kalimah takwa itu daripada orang-orang musyrik, dan mereka juga ahli kalimah itu, bukan orang-orang musyrik. Dan adalah Allah Maha Mengetahui segala sesuatu, tiada sesuatu pun yang tersembunyi daripada-Nya.",
+   "text": "(idh ja'ala lladhina kafaru fi qulubihim) – ketika orang-orang kafir menjadikan dalam hati mereka – perasaan sombong, iaitu kesombongan jahiliah; agar mereka tidak mengakui kerasulan Muhammad ﷺ, dan antara yang demikian itu keengganan mereka menulis \"بسم الله الرحمن الرحيم\" dalam perjanjian Hudaibiyah, dan mereka enggan menulis \"هذا ما قاضى عليه محمد رسول الله\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); maka Allah menurunkan ketenangan ('ala rasulihi wa'ala l-mu'minina) – kepada Rasul-Nya dan kepada orang-orang beriman – yang bersamanya, dan mewajibkan mereka ucapan (la ilaha illa llah) yang menjadi pokok segala takwa, dan Rasul ﷺ serta orang-orang beriman yang bersamanya lebih berhak dengan kalimah takwa itu daripada orang-orang musyrik, dan mereka juga ahli kalimah itu, bukan orang-orang musyrik. Dan adalah Allah Maha Mengetahui segala sesuatu, tiada sesuatu pun yang tersembunyi daripada-Nya.",
    "backSentences": [
     "(idh ja'ala lladhina kafaru fi qulubihim) – when those who disbelieved placed in their hearts – pride, which is the pride of the jahiliyyah;",
-    "so that they would not acknowledge the messengership of Muhammad ﷺ, and among that was their refusal to write (bismi llahi r-rahmani r-rahim) in the Hudaibiyah treaty, and they refused to write: \"This is what Muhammad, the Messenger of Allah, has agreed\"; so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – who were with him, and bound them to the saying (la ilaha illa llah) which is the head of all taqwa, and the Messenger ﷺ and the believers with him were more deserving of the word of taqwa than the polytheists, and they were likewise the people of that word, not the polytheists.",
+    "so that they would not acknowledge the messengership of Muhammad ﷺ, and among that was their refusal to write \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\" in the Hudaibiyah treaty, and they refused to write \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – who were with him, and bound them to the saying (la ilaha illa llah) which is the head of all taqwa, and the Messenger ﷺ and the believers with him were more deserving of the word of taqwa than the polytheists, and they were likewise the people of that word, not the polytheists.",
     "And Allah is All-Knowing of everything, nothing is hidden from Him."
    ],
-   "backTranslation": "(idh ja'ala lladhina kafaru fi qulubihim) – when those who disbelieved placed in their hearts – pride, which is the pride of the jahiliyyah; so that they would not acknowledge the messengership of Muhammad ﷺ, and among that was their refusal to write (bismi llahi r-rahmani r-rahim) in the Hudaibiyah treaty, and they refused to write: \"This is what Muhammad, the Messenger of Allah, has agreed\"; so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – who were with him, and bound them to the saying (la ilaha illa llah) which is the head of all taqwa, and the Messenger ﷺ and the believers with him were more deserving of the word of taqwa than the polytheists, and they were likewise the people of that word, not the polytheists. And Allah is All-Knowing of everything, nothing is hidden from Him.",
+   "backTranslation": "(idh ja'ala lladhina kafaru fi qulubihim) – when those who disbelieved placed in their hearts – pride, which is the pride of the jahiliyyah; so that they would not acknowledge the messengership of Muhammad ﷺ, and among that was their refusal to write \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\" in the Hudaibiyah treaty, and they refused to write \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – who were with him, and bound them to the saying (la ilaha illa llah) which is the head of all taqwa, and the Messenger ﷺ and the believers with him were more deserving of the word of taqwa than the polytheists, and they were likewise the people of that word, not the polytheists. And Allah is All-Knowing of everything, nothing is hidden from Him.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -91647,6 +92126,24 @@
     "m.rasul",
     "m.saw",
     "m.taqwa"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "بسم الله الرحمن الرحيم",
+     "source": "HadeethEnc",
+     "hadith": "66342",
+     "url": "https://hadeethenc.com/ar/browse/hadith/66342",
+     "ref": "HadeethEnc 66342 (رواه البخاري, صحيح): the words the Prophet dictated at al-Hudaybiyah, as the Muyassar quotes them"
+    },
+    {
+     "kind": "hadith",
+     "ar": "هذا ما قاضى عليه محمد رسول الله",
+     "source": "HadeethEnc",
+     "hadith": "66342",
+     "url": "https://hadeethenc.com/ar/browse/hadith/66342",
+     "ref": "HadeethEnc 66342 (رواه البخاري, صحيح): the words the Prophet dictated at al-Hudaybiyah, as the Muyassar quotes them"
+    }
    ],
    "partialQuotes": [
     {
@@ -91656,10 +92153,6 @@
     {
      "ref": "48:26",
      "ar": "على رسوله وعلى المؤمنين"
-    },
-    {
-     "ref": "27:30",
-     "ar": "بسم الله الرحمن الرحيم"
     },
     {
      "ref": "37:35",
@@ -103759,13 +104252,13 @@
    "id": "quran:59:24",
    "ar": "هو الله سبحانه وتعالى الخالق المقدر للخلق، البارئ المنشئ الموجد لهم على مقتضى حكمته، المصوِّر خلقه كيف يشاء، له سبحانه الأسماء الحسنى والصفات العلى، يسبِّح له جميع ما في السموات والأرض، وهو العزيز شديد الانتقام مِن أعدائه، الحكيم في تدبيره أمور خلقه.",
    "sentences": [
-    "Dialah Allah Subhanahu wa Ta'ala, Pencipta yang menentukan kadar bagi makhluk, Yang Mengadakan dan Yang Mewujudkan mereka menurut tuntutan hikmah-Nya, Yang Membentuk rupa makhluk-Nya sebagaimana yang Dia kehendaki; bagi-Nya, Maha Suci Dia, nama-nama yang sebaik-baiknya dan sifat-sifat yang tinggi; bertasbih kepada-Nya seluruh (ma fi s-samawati wal-ardi wahuwa l-'azizu) – yang ada di langit dan di bumi, dan Dialah Yang Maha Perkasa – yang keras pembalasan-Nya terhadap musuh-musuh-Nya, Yang Maha Bijaksana dalam mengatur urusan makhluk-Nya."
+    "Dialah Allah Subhanahu wa Ta'ala, Pencipta yang menentukan kadar bagi makhluk, Yang Mengadakan dan Yang Mewujudkan mereka menurut tuntutan hikmah-Nya, Yang Membentuk rupa makhluk-Nya sebagaimana yang Dia kehendaki; bagi-Nya, Maha Suci Dia, nama-nama yang sebaik-baiknya dan sifat-sifat yang tinggi; bertasbih kepada-Nya seluruh (ma fi s-samawati wal-ardi wahuwa l-'azizu) – dan Dialah Yang Maha Perkasa – yang keras pembalasan-Nya terhadap musuh-musuh-Nya, Yang Maha Bijaksana dalam mengatur urusan makhluk-Nya."
    ],
-   "text": "Dialah Allah Subhanahu wa Ta'ala, Pencipta yang menentukan kadar bagi makhluk, Yang Mengadakan dan Yang Mewujudkan mereka menurut tuntutan hikmah-Nya, Yang Membentuk rupa makhluk-Nya sebagaimana yang Dia kehendaki; bagi-Nya, Maha Suci Dia, nama-nama yang sebaik-baiknya dan sifat-sifat yang tinggi; bertasbih kepada-Nya seluruh (ma fi s-samawati wal-ardi wahuwa l-'azizu) – yang ada di langit dan di bumi, dan Dialah Yang Maha Perkasa – yang keras pembalasan-Nya terhadap musuh-musuh-Nya, Yang Maha Bijaksana dalam mengatur urusan makhluk-Nya.",
+   "text": "Dialah Allah Subhanahu wa Ta'ala, Pencipta yang menentukan kadar bagi makhluk, Yang Mengadakan dan Yang Mewujudkan mereka menurut tuntutan hikmah-Nya, Yang Membentuk rupa makhluk-Nya sebagaimana yang Dia kehendaki; bagi-Nya, Maha Suci Dia, nama-nama yang sebaik-baiknya dan sifat-sifat yang tinggi; bertasbih kepada-Nya seluruh (ma fi s-samawati wal-ardi wahuwa l-'azizu) – dan Dialah Yang Maha Perkasa – yang keras pembalasan-Nya terhadap musuh-musuh-Nya, Yang Maha Bijaksana dalam mengatur urusan makhluk-Nya.",
    "backSentences": [
-    "He is Allah, Subhanahu wa Ta'ala, the Creator who determines the measure of creation, the Originator and Bringer-into-being of them according to the requirement of His wisdom, the Fashioner of His creation as He wills; to Him, glory be to Him, belong the best names and the lofty attributes; there glorifies Him all (ma fi s-samawati wal-ardi wahuwa l-'azizu) – that is in the heavens and the earth, and He is the Almighty – severe in punishing His enemies, the Wise in the management of the affairs of His creation."
+    "He is Allah, Subhanahu wa Ta'ala, the Creator who determines the measure of creation, the Originator and Bringer-into-being of them according to the requirement of His wisdom, the Fashioner of His creation as He wills; to Him, glory be to Him, belong the best names and the lofty attributes; there glorifies Him all (ma fi s-samawati wal-ardi wahuwa l-'azizu) – and He is the Almighty – severe in punishing His enemies, the Wise in the management of the affairs of His creation."
    ],
-   "backTranslation": "He is Allah, Subhanahu wa Ta'ala, the Creator who determines the measure of creation, the Originator and Bringer-into-being of them according to the requirement of His wisdom, the Fashioner of His creation as He wills; to Him, glory be to Him, belong the best names and the lofty attributes; there glorifies Him all (ma fi s-samawati wal-ardi wahuwa l-'azizu) – that is in the heavens and the earth, and He is the Almighty – severe in punishing His enemies, the Wise in the management of the affairs of His creation.",
+   "backTranslation": "He is Allah, Subhanahu wa Ta'ala, the Creator who determines the measure of creation, the Originator and Bringer-into-being of them according to the requirement of His wisdom, the Fashioner of His creation as He wills; to Him, glory be to Him, belong the best names and the lofty attributes; there glorifies Him all (ma fi s-samawati wal-ardi wahuwa l-'azizu) – and He is the Almighty – severe in punishing His enemies, the Wise in the management of the affairs of His creation.",
    "glossaryTerms": [
     "m.allah",
     "m.subhanahu"

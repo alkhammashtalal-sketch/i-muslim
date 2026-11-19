@@ -2332,6 +2332,192 @@
    "back": "p. {p}"
   }
  },
+ "muyassar": {
+  "about": "Decision 147 (relay/w1/0072-review-queue/decisions-1.3.md #147): the 18 terms of the seven ayat 2:255, 37:35, 42:13, 42:53, 48:26, 59:23 and 59:24 as our method-2 translation into Hindi renders them (data/method2/muyassar/hi.json, checked by scripts/translate/check.mjs checkMuyassar). «render» is the form written; «forms» are its other forms the checker accepts, the ones the reviewed 1.2 text of the language already uses. Each form is read from the language's existing glossary (w.allah, w.dunya) or the displayed human Quran translation or HadeethEnc in the language, never from memory: «evidence» gives the whole-corpus counts (Q: the displayed Quran translation, H: HadeethEnc); a form with 0 and 0 is the reviewed 1.2 text's own and is named for the reviewer. Draft: status as the rows, until the independent review.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "अल्लाह",
+    "back": "Allah",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: अल्लाह: Q3028 H5035"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "दुनिया",
+    "back": "this world",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: दुनिया: Q73 H117"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "इबादत",
+    "back": "worship",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: इबादत: Q121 H48"
+   },
+   "m.ibrahim": {
+    "ar": "إبراهيم",
+    "translit": "Ibrāhīm",
+    "render": "इबराहीम",
+    "forms": [
+     "इब्राहीम"
+    ],
+    "back": "Ibrahim (Abraham)",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: इबराहीम: Q82 H48; इब्राहीम: Q0 H10"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "ईमान",
+    "back": "faith (iman)",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: ईमान: Q787 H110"
+   },
+   "m.isa": {
+    "ar": "عيسى",
+    "translit": "ʿĪsā",
+    "render": "ईसा",
+    "back": "'Isa (Jesus)",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: ईसा: Q49 H37"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "इस्लाम",
+    "back": "Islam",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: इस्लाम: Q23 H69"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "ईमान वाले",
+    "forms": [
+     "मोमिन"
+    ],
+    "back": "the believers",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: ईमान वाले: Q64 H3; मोमिन: Q19 H97"
+   },
+   "m.musa": {
+    "ar": "موسى",
+    "translit": "Mūsā",
+    "render": "मूसा",
+    "back": "Musa (Moses)",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: मूसा: Q177 H106"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "मुश्रिक",
+    "forms": [
+     "बहुदेववादी",
+     "मुशरिक"
+    ],
+    "back": "the polytheists (who associate others with Allah)",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: मुश्रिक: Q42 H27; बहुदेववादी: Q6 H1; मुशरिक: Q1 H0"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "नबी",
+    "back": "the Prophet",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: नबी: Q310 H1197"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "क़ुरआन",
+    "forms": [
+     "कुरआन"
+    ],
+    "back": "the Quran",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: क़ुरआन: Q158 H130; कुरआन: Q2 H9"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "रब",
+    "forms": [
+     "पालनहार"
+    ],
+    "back": "Lord",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: रब: Q99 H344; पालनहार: Q896 H20"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "रसूल",
+    "back": "the Messenger",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: रसूल: Q388 H2486"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "सल्लल्लाहु अलैहि व सल्लम",
+    "back": "ﷺ (peace and blessings of Allah be upon him)",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: सल्लल्लाहु अलैहि व सल्लम: Q0 H3123"
+   },
+   "m.subhanahu": {
+    "ar": "سبحانه وتعالى",
+    "translit": "subḥānahu wa taʿālā",
+    "render": "पाक",
+    "back": "the Glorified, the Exalted",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: पाक: Q38 H60"
+   },
+   "m.taqwa": {
+    "ar": "التقوى",
+    "arForms": [
+     "المتقين",
+     "المتقون"
+    ],
+    "translit": "al-taqwā",
+    "render": "तक़वा",
+    "forms": [
+     "परहेज़गारी",
+     "तक़्वा"
+    ],
+    "back": "fear of Allah, mindfulness of Him (taqwa)",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: तक़वा: Q8 H5; परहेज़गारी: Q9 H3; तक़्वा: Q3 H1"
+   },
+   "m.tawhid": {
+    "ar": "التوحيد",
+    "translit": "al-tawḥīd",
+    "render": "एकेश्वरवाद",
+    "back": "the oneness of Allah (tawhid)",
+    "evidence": "displayed translation (QuranEnc hindi_omari) / HadeethEnc hi, whole-corpus counts: एकेश्वरवाद: Q5 H1"
+   }
+  }
+ },
  "sharh": {
   "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49): the recurring religious terms and formulas of HadeethEnc's Arabic explanations and benefits, as our method-2 translation of «معناه» into this language writes them every time (data/method2/sharh/hi.json, checked by scripts/translate/sharh-check.mjs). «render» is the form written; «forms» the other forms the checker accepts. «hadeethenc» is the witness from HadeethEnc's own human rows in this language (scripts/translate/build-sharh-glossary.mjs): the rendering, in how many («n») of the rows whose Arabic holds the term («of»), and the first hadith ids; null where HadeethEnc has no row to witness it. A row where the Arabic word does not carry the term's sense (al-nar as an ordinary fire, al-sunnah as a year) names the term in its «termExceptions» with the reason. Draft, every term: the independent reviewer settles them.",
   "status": "draft",
