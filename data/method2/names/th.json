@@ -21,25 +21,25 @@
    "id": "name-2.meaning",
    "n": 2,
    "ar": "الحفيظ حفظ ما خلق، وعلمه محيط بكل ما أوجد.",
-   "tr": "อัล-หะฟีซ์ ทรงพิทักษ์สิ่งที่ทรงสร้าง และความรอบรู้ของพระองค์ครอบคลุมทุกสิ่งที่ทรงให้เกิดขึ้น",
+   "tr": "อัล-หะฟีซ ทรงพิทักษ์สิ่งที่ทรงสร้าง และความรอบรู้ของพระองค์ครอบคลุมทุกสิ่งที่ทรงให้เกิดขึ้น",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-หะฟีซ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-3.meaning",
    "n": 3,
    "ar": "اللطيف يعلم أخفى الأشياء، حتى ما في القلوب وما في الأرض من البذور.",
-   "tr": "อัล-ละฏีฟ์ ทรงรู้สิ่งที่ลี้ลับที่สุด แม้แต่สิ่งที่อยู่ในหัวใจและเมล็ดพืชที่อยู่ในแผ่นดิน",
+   "tr": "อัล-ละฏีฟ ทรงรู้สิ่งที่ลี้ลับที่สุด แม้แต่สิ่งที่อยู่ในหัวใจและเมล็ดพืชที่อยู่ในแผ่นดิน",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-ละฏีฟ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-4.meaning",
@@ -153,13 +153,13 @@
    "id": "name-13.meaning",
    "n": 13,
    "ar": "الأكرم كثير الكرم والإحسان، واسع الجود.",
-   "tr": "อัล-อักเราะม ทรงมีความเอื้อเฟื้อและความดีงามมากมาย ทรงมีพระกรุณาอันกว้างขวาง",
+   "tr": "อัล-อักร็อม ทรงมีความเอื้อเฟื้อและความดีงามมากมาย ทรงมีพระกรุณาอันกว้างขวาง",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-อักเราะม» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-14.meaning",
@@ -177,7 +177,7 @@
    "id": "name-15.meaning",
    "n": 15,
    "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
-   "tr": "อัล-อัววัล: «ليس قبله شيء» ทุกสิ่งนอกจากพระองค์เกิดขึ้นหลังจากที่ไม่เคยมีมาก่อน",
+   "tr": "อัล-เอาวัล: «ليس قبله شيء» ทุกสิ่งนอกจากพระองค์เกิดขึ้นหลังจากที่ไม่เคยมีมาก่อน",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -190,7 +190,7 @@
      "source": "kept in Arabic: no th text of the hadith in the app's data (HadeethEnc #6335)"
     }
    ],
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-อัววัล» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-16.meaning",
@@ -284,25 +284,25 @@
    "id": "name-22.meaning",
    "n": 22,
    "ar": "التواب يقبل توبة كل من رجع إليه صادقًا، مهما كان ذنبه.",
-   "tr": "อัต-ตัววาบ ทรงรับการสำนึกผิดของทุกคนที่กลับมาหาพระองค์อย่างจริงใจ ไม่ว่าบาปของเขาจะเป็นเช่นไร",
+   "tr": "อัต-เตาวาบ ทรงรับการสำนึกผิดของทุกคนที่กลับมาหาพระองค์อย่างจริงใจ ไม่ว่าบาปของเขาจะเป็นเช่นไร",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัต-ตัววาบ» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-23.meaning",
    "n": 23,
    "ar": "الحافظ يحفظ عباده من كل ما يكرهون.",
-   "tr": "อัล-หาฟิซ์ ทรงพิทักษ์บ่าวของพระองค์จากทุกสิ่งที่พวกเขาเกลียดชัง",
+   "tr": "อัล-หาฟิซ ทรงพิทักษ์บ่าวของพระองค์จากทุกสิ่งที่พวกเขาเกลียดชัง",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-หาฟิซ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-24.meaning",
@@ -440,13 +440,13 @@
    "id": "name-35.meaning",
    "n": 35,
    "ar": "الرؤوف شديد الرحمة بعباده، يتمّ عليهم نعمته التي بدأها.",
-   "tr": "อัร-เราะอูฟ์ ทรงเมตตายิ่งต่อบ่าวของพระองค์ ทรงทำให้ความโปรดปรานที่ทรงเริ่มไว้สมบูรณ์แก่พวกเขา",
+   "tr": "อัร-เราะอูฟ ทรงเมตตายิ่งต่อบ่าวของพระองค์ ทรงทำให้ความโปรดปรานที่ทรงเริ่มไว้สมบูรณ์แก่พวกเขา",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัร-เราะอูฟ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-36.meaning",
@@ -476,13 +476,13 @@
    "id": "name-38.meaning",
    "n": 38,
    "ar": "الرزاق يرزق كل المخلوقات، فلا يوجد مخلوق إلا وهو يعيش من رزقه.",
-   "tr": "อัร-เราะซซาก ทรงประทานปัจจัยยังชีพแก่สรรพสิ่งที่ถูกสร้างทั้งหมด ดังนั้นไม่มีสิ่งที่ถูกสร้างใดที่ไม่ดำรงชีวิตด้วยปัจจัยยังชีพจากพระองค์",
+   "tr": "อัร-ร็อซซาก ทรงประทานปัจจัยยังชีพแก่สรรพสิ่งที่ถูกสร้างทั้งหมด ดังนั้นไม่มีสิ่งที่ถูกสร้างใดที่ไม่ดำรงชีวิตด้วยปัจจัยยังชีพจากพระองค์",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัร-เราะซซาก» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-39.meaning",
@@ -560,13 +560,13 @@
    "id": "name-45.meaning",
    "n": 45,
    "ar": "العزيز له العزة كلها: قوة لا تُغلب، وغلبة على كل شيء، وامتناع فلا يناله أحد بسوء.",
-   "tr": "อัล-อะซีซ์ ทรงมีเกียรติศักดิ์ทั้งหมด คือพลังที่ไม่อาจเอาชนะได้ ชัยชนะเหนือทุกสิ่ง และการปกป้องที่ไม่มีผู้ใดทำร้ายพระองค์ได้",
+   "tr": "อัล-อะซีซ ทรงมีเกียรติศักดิ์ทั้งหมด คือพลังที่ไม่อาจเอาชนะได้ ชัยชนะเหนือทุกสิ่ง และการปกป้องที่ไม่มีผู้ใดทำร้ายพระองค์ได้",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-อะซีซ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-46.meaning",
@@ -688,13 +688,13 @@
    "id": "name-55.meaning",
    "n": 55,
    "ar": "القدوس منزه عن كل نقص، معظَّم في صفاته وجلاله.",
-   "tr": "อัล-กุดดูส์ ทรงบริสุทธิ์จากทุกข้อบกพร่อง ทรงได้รับการเทิดทูนในคุณลักษณะและความยิ่งใหญ่ของพระองค์",
+   "tr": "อัล-กุดดูส ทรงบริสุทธิ์จากทุกข้อบกพร่อง ทรงได้รับการเทิดทูนในคุณลักษณะและความยิ่งใหญ่ของพระองค์",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-กุดดูส์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-56.meaning",
@@ -832,25 +832,25 @@
    "id": "name-67.meaning",
    "n": 67,
    "ar": "المحيط أحاط بكل شيء علمًا وقدرةً ورحمةً وقهرًا.",
-   "tr": "อัล-มุหีฏ์ ทรงครอบคลุมทุกสิ่งด้วยความรอบรู้ อำนาจ ความเมตตา และชัยชนะ",
+   "tr": "อัล-มุหีฏ ทรงครอบคลุมทุกสิ่งด้วยความรอบรู้ อำนาจ ความเมตตา และชัยชนะ",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-มุหีฏ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-68.meaning",
    "n": 68,
    "ar": "المصور يعطي كل مخلوق صورته التي أرادها له.",
-   "tr": "อัล-มุเศาะววิร ทรงประทานรูปร่างที่ทรงประสงค์ให้แก่สิ่งที่ถูกสร้างแต่ละสิ่ง",
+   "tr": "อัล-มุเศาวิร ทรงประทานรูปร่างที่ทรงประสงค์ให้แก่สิ่งที่ถูกสร้างแต่ละสิ่ง",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-มุเศาะววิร» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-69.meaning",
@@ -904,13 +904,13 @@
    "id": "name-73.meaning",
    "n": 73,
    "ar": "المولى يتولى أمور عباده المؤمنين بلطفه، وينصرهم.",
-   "tr": "อัล-มัวลา ทรงดูแลกิจการของบ่าวผู้ศรัทธาของพระองค์ด้วยความกรุณา และทรงช่วยเหลือพวกเขา",
+   "tr": "อัล-เมาลา ทรงดูแลกิจการของบ่าวผู้ศรัทธาของพระองค์ด้วยความกรุณา และทรงช่วยเหลือพวกเขา",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-มัวลา» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-74.meaning",
@@ -952,13 +952,13 @@
    "id": "name-77.meaning",
    "n": 77,
    "ar": "الوارث هو الباقي بعد فناء الخلق، ترجع إليه الأرض ومن عليها.",
-   "tr": "อัล-วาริษ์ คือผู้ที่ทรงคงอยู่หลังจากสรรพสิ่งที่ถูกสร้างสูญสิ้น แผ่นดินและผู้ที่อยู่บนนั้นจะกลับไปหาพระองค์",
+   "tr": "อัล-วาริษ คือผู้ที่ทรงคงอยู่หลังจากสรรพสิ่งที่ถูกสร้างสูญสิ้น แผ่นดินและผู้ที่อยู่บนนั้นจะกลับไปหาพระองค์",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-วาริษ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-78.meaning",
@@ -1068,13 +1068,13 @@
    "id": "name-86.meaning",
    "n": 86,
    "ar": "الرب يربي عباده بتدبيره ونعمه.",
-   "tr": "อัร-เราะบ ทรงอบรมเลี้ยงดูบ่าวของพระองค์ด้วยการจัดการและความโปรดปรานของพระองค์",
+   "tr": "อัร-ร็อบ ทรงอบรมเลี้ยงดูบ่าวของพระองค์ด้วยการจัดการและความโปรดปรานของพระองค์",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัร-เราะบ» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-87.meaning",
@@ -1118,25 +1118,25 @@
    "id": "name-90.meaning",
    "n": 90,
    "ar": "الطيب منزه عن كل نقص وعيب، متصف بالكمال.",
-   "tr": "อัฏ-เฏาะยยิบ ทรงบริสุทธิ์จากทุกข้อบกพร่องและความบกพร่อง ทรงประกอบด้วยความสมบูรณ์",
+   "tr": "อัฏ-ฏ็อยยิบ ทรงบริสุทธิ์จากทุกข้อบกพร่องและความบกพร่อง ทรงประกอบด้วยความสมบูรณ์",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัฏ-เฏาะยยิบ» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-91.meaning",
    "n": 91,
    "ar": "القابض الباسط اسمان يُذكران معًا، لأن الكمال في اجتماع الوصفين.",
-   "tr": "อัล-กอบิฎ์ และอัล-บาสิฏ์ เป็นสองพระนามที่กล่าวถึงพร้อมกัน เพราะความสมบูรณ์อยู่ในการรวมกันของสองคุณลักษณะ",
+   "tr": "อัล-กอบิฎ และอัล-บาสิฏ เป็นสองพระนามที่กล่าวถึงพร้อมกัน เพราะความสมบูรณ์อยู่ในการรวมกันของสองคุณลักษณะ",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-กอบิฎ์ / อัล-บาสิฏ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
+   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
   },
   {
    "id": "name-92.meaning",

@@ -427,6 +427,8 @@ export function kana(ph) {
  *  Muslim speaker's reading is a later improvement. */
 const THAI = { ʾ: 'อ', b: 'บ', t: 'ต', ṯ: 'ษ', j: 'ญ', ḥ: 'ห', ḫ: 'ค', d: 'ด', ḏ: 'ซ', r: 'ร', z: 'ซ', s: 'ส', š: 'ช', ṣ: 'ศ', ḍ: 'ฎ', ṭ: 'ฏ', ẓ: 'ซ', ʿ: 'อ', ġ: 'ฆ', f: 'ฟ', q: 'ก', k: 'ก', l: 'ล', m: 'ม', n: 'น', h: 'ฮ', w: 'ว', y: 'ย' }
 const THAI_FINAL_OK = new Set(['บ', 'ด', 'ต', 'ก', 'ม', 'น', 'ว', 'ย', 'ร', 'ล'])
+// Letters a Thai reader sounds at a word's end as they stand: the thanthakhat would silence them, so they take none (ห ฮ ญ keep it).
+const THAI_FINAL_BARE = new Set(['ซ', 'ฟ', 'ส', 'ษ', 'ฏ', 'ฎ'])
 const THAI_HEAVY_A = new Set([...'rṣḍṭẓ']) // short a: «เ-าะ»
 const THAI_HEAVY_O = new Set([...'qḫġ']) // short a: «-็อ»
 export function thai(ph) {
@@ -435,7 +437,7 @@ export function thai(ph) {
   let s = ''
   for (let i = 0; i < steps.length; i++) {
     const x = steps[i]
-    if (x.kind === 'sep') s += '-'
+    if (x.kind === 'sep') s += x.sep === ' ' ? ' ' : '-'
     else if (x.kind === 'coda') {
       const nx = steps[i + 1]
       if (x.gem && nx?.end) continue // a doubled consonant at a word's end, once
@@ -444,15 +446,19 @@ export function thai(ph) {
       else {
         const l = THAI[x.c]
         // before the hyphen (the article's consonant) and the plain half of a doubled consonant: no mark
-        s += nx?.kind === 'sep' || x.gem || THAI_FINAL_OK.has(l) ? l : l + '์'
+        s += (nx?.kind === 'sep' && nx.sep === '-') || x.gem || THAI_FINAL_OK.has(l) || THAI_FINAL_BARE.has(l) ? l : l + '์'
       }
     } else {
       const c = x.kind === 'v' ? 'อ' : THAI[x.c]
       const nx = steps[i + 1]
       const closed = nx?.kind === 'coda'
       const glottal = closed && (nx.c === 'ʿ' || nx.c === 'ʾ')
-      if (x.v === 'a') {
-        if (x.kind === 'cv' && THAI_HEAVY_A.has(x.c) && !x.long) s += 'เ' + c + 'าะ'
+      if (x.v === 'a' && !x.long && nx?.kind === 'coda' && nx.c === 'w') {
+        // the diphthong aw is «เ-า» («เมาลา», «เอาวัล»); the w is not written again, and a doubled w keeps its second half
+        s += 'เ' + c + 'า'
+        i++
+      } else if (x.v === 'a') {
+        if (x.kind === 'cv' && THAI_HEAVY_A.has(x.c) && !x.long) s += closed && !glottal && nx.c !== 'ḥ' && nx.c !== 'h' ? c + '็อ' : 'เ' + c + 'าะ' // ห์ is silent: the syllable stays open
         else if (x.kind === 'cv' && THAI_HEAVY_O.has(x.c)) s += x.long ? c + 'อ' : c + '็อ'
         else if (x.kind === 'cv' && THAI_HEAVY_A.has(x.c)) s += c + 'อ'
         else s += x.long ? c + 'า' : closed && !glottal ? c + 'ั' : c + 'ะ'
