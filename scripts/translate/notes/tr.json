@@ -4,7 +4,7 @@
  "status": "draft",
  "reviewer": null,
  "rows": {
-  "grade:30696beb5f48": "{g.atharSahih}.\nUyarı:\n{name.umar}'in eserini {grader.albani} (Allah ona rahmet etsin) sahih saymıştır.\n{name.hafsah}'nın eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) sahih saymıştır.\n{name.jundub}'un eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) ve {grader.albani} sahih saymıştır",
+  "grade:30696beb5f48": "{g.atharSahih}.\nUyarı:\n{name.umar}'in eserini {grader.albani} (Allah ona rahmet etsin) sahih saymıştır.\n{name.hafsah}'nın eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) sahih saymıştır.\n{name.jundub}'ün eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) ve {grader.albani} sahih saymıştır",
   "takhrij:7558a76b2f40": "{c.bukhari} rivayet etmiştir.\nNot:\nHadisin {book.tawhid} kitabındaki baş kısmı, {basis.sahihBukhari}'deki ile farklıdır. {c.bukhari}'nin lafzı {Q0} şeklindedir. Tahric kaynaklarında «{X0}» geçmemektedir; ancak İbnü'l-A'râbî'nin Mu'cem'inde (2/455, {ref.no} 890) ve Ebü'ş-Şeyh el-Isbahânî'nin Emsâlü'l-Hadîs'inde ({ref.page} 154, {ref.no} 116) {Q1} şeklinde geçer",
   "takhrij:b65478d3368e": "{agreed}; ancak {c.bukhari}'de {name.abuhurayrah} hadisi, {c.muslim}'de ise {name.aishah} hadisidir"
  }
