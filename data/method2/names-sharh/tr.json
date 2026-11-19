@@ -16714,19 +16714,13 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "Ve Qatadah dedi ki: şu sözüyle emin kıldı: o haktır. Ve İbn Zeyd dedi ki: mü'min kullarını O'na imanlarında tasdik etti",
+     "tr": "Ve Katâde dedi ki: şu sözüyle emin kıldı: o haktır. Ve İbn Zeyd dedi ki: mü'min kullarını O'na imanlarında tasdik etti",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And Qatadah said: He gave safety by His saying: it is true. And Ibn Zayd said: He confirmed His believing servants in their faith in Him",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: Qatadah as the tr glossary writes him"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-61.deep.2",
@@ -17184,7 +17178,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve İbn Kesîr, Qatadah'tan naklen: Al-Mutakabbir, her kötülükten.",
+     "tr": "Ve İbn Kesîr, Katâde'den naklen: Al-Mutakabbir, her kötülükten.",
      "quotes": [],
      "basis": {
       "ar": "وقال قتادة: المتكبر: يعني عن كل سوء",
@@ -17192,21 +17186,14 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-      "tr": "Ve Qatadah dedi ki: Al-Mutakabbir: yani her kötülükten",
-      "quotes": [],
-      "back": "And Qatadah said: Al-Mutakabbir: that is, above every evil"
+      "tr": "Ve Katâde dedi ki: Al-Mutakabbir: yani her kötülükten",
+      "quotes": []
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And Ibn Kathir, reporting from Qatadah: Al-Mutakabbir, above every evil.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: Qatadah as the tr glossary writes him | basis: Qatadah as the tr glossary writes him"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-63.deep.1",

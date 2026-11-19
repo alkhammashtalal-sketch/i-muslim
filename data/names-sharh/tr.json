@@ -4477,7 +4477,7 @@
    }
   },
   "61": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Muʾmin, kendisini kemal sıfatlarıyla ve celâl ve cemâlin kemaliyle öven, resûllerini gönderen ve kitaplarını âyetler ve deliller ile indiren, resûllerini her âyet ve delille tasdik eden, bunlar onların doğruluğuna ve getirdiklerinin sıhhatine delâlet eder"
@@ -4505,9 +4505,6 @@
      "basis": {
       "tr": "Dahhâk, İbn Abbâs'tan dedi ki: yani yarattıklarını kendisinin onlara zulmetmesinden emin kıldı"
      }
-    },
-    "deep.1": {
-     "tr": "Ve Qatadah dedi ki: şu sözüyle emin kıldı: o haktır. Ve İbn Zeyd dedi ki: mü'min kullarını O'na imanlarında tasdik etti"
     },
     "deep.2": {
      "tr": "Bütün ayıplardan, zulümden ve haksızlıktan münezzeh."
@@ -4584,7 +4581,7 @@
    }
   },
   "63": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Mutakabbir, azameti ve kibriyâsı sebebiyle kötülükten, noksandan ve ayıplardan yüce"
@@ -4605,12 +4602,6 @@
      "tr": "Ve kibriyâ yalnız O'na yaraşır.",
      "basis": {
       "tr": "cebr ancak O'na yakışır, kibriyâ ancak O'nun azametine lâyıktır"
-     }
-    },
-    "easy.2": {
-     "tr": "Ve İbn Kesîr, Qatadah'tan naklen: Al-Mutakabbir, her kötülükten.",
-     "basis": {
-      "tr": "Ve Qatadah dedi ki: Al-Mutakabbir: yani her kötülükten"
      }
     },
     "deep.1": {
