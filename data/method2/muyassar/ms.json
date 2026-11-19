@@ -3074,20 +3074,27 @@
    "id": "quran:3:109",
    "ar": "ولله ما في السموات وما في الأرض، ملكٌ له وحده خلقًا وتدبيرًا، ومصير جميع الخلائق إليه وحده، فيجازي كلا على قدر استحقاقه.",
    "sentences": [
-    "Dan kepunyaan Allah segala yang ada di langit dan di bumi, hak milik-Nya semata-mata dari segi penciptaan dan pengurusan, dan kesudahan semua makhluk kembali kepada-Nya semata-mata, lalu Dia membalas setiap orang menurut kadar kelayakannya."
+    "(wa-lillahi ma fi s-samawati wa-ma fi l-ardi), hak milik-Nya semata-mata dari segi penciptaan dan pengurusan, dan kesudahan semua makhluk kembali kepada-Nya semata-mata, lalu Dia membalas setiap orang menurut kadar kelayakannya."
    ],
-   "text": "Dan kepunyaan Allah segala yang ada di langit dan di bumi, hak milik-Nya semata-mata dari segi penciptaan dan pengurusan, dan kesudahan semua makhluk kembali kepada-Nya semata-mata, lalu Dia membalas setiap orang menurut kadar kelayakannya.",
+   "text": "(wa-lillahi ma fi s-samawati wa-ma fi l-ardi), hak milik-Nya semata-mata dari segi penciptaan dan pengurusan, dan kesudahan semua makhluk kembali kepada-Nya semata-mata, lalu Dia membalas setiap orang menurut kadar kelayakannya.",
    "backSentences": [
-    "And to Allah belongs all that is in the heavens and the earth, His alone in creation and management, and the return of all creatures is to Him alone, and He recompenses each according to what he deserves."
+    "(wa-lillahi ma fi s-samawati wa-ma fi l-ardi), His possession alone in creation and management, and the return of all creatures is to Him alone, and He recompenses each according to what he deserves."
    ],
-   "backTranslation": "And to Allah belongs all that is in the heavens and the earth, His alone in creation and management, and the return of all creatures is to Him alone, and He recompenses each according to what he deserves.",
-   "glossaryTerms": [
-    "m.allah"
-   ],
+   "backTranslation": "(wa-lillahi ma fi s-samawati wa-ma fi l-ardi), His possession alone in creation and management, and the return of all creatures is to Him alone, and He recompenses each according to what he deserves.",
+   "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "partialQuotes": [
+    {
+     "ref": "3:109",
+     "ar": "ولله ما في السموات وما في الأرض"
+    }
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:3:110",
