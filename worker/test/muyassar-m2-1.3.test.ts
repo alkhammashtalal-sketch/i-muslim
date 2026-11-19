@@ -154,6 +154,20 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
     expect((await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [{ ...q, text: 'Unser Herr, wir haben gesündigt.' }] }), 'de', c)).join()).toMatch(/not in german_rwwad 7:23|verbatim/)
   })
 
+  it('review 34 (ms 3:168): a span cited by its reference in the text with no humanQuotes or partialQuotes entry is refused', async () => {
+    // made-up Muyassar-like text with no braces: the Muyassar repeats the ayah's words unmarked, and the translation cites a human span
+    const ar = 'ثم دعا الأبوان ربهما معترفين بذنبهما نادمين على ما كان منهما، فتاب الله عليهما وغفر لهما.'
+    const human = 'Unser Herr, wir haben uns selbst Unrecht zugefügt.'
+    const c = ctxFor('de', { 'quran:1:1': ar }, { '7:23': `Sie (beide) sagten: „${human} Und …“` })
+    const s = [`Dann riefen sie ihren Herrn an: „${human}“ [7:23, Bedeutungsübersetzung]; und Allah nahm ihre Reue an.`]
+    const b = ['Then they called on their Lord: "Our Lord, we have wronged ourselves." [7:23]; and Allah accepted their repentance.']
+    const q = { kind: 'ayah', ref: '7:23', sura: 7, aya: 23, sourceKey: 'german_rwwad', source: 'test', text: human, ar: ayahOf('7:23') }
+    expect((await errorsOf(row('de', 'quran:1:1', ar, s, b), 'de', c)).join()).toMatch(/cites 7:23 .* no humanQuotes or partialQuotes entry declares/)
+    expect(await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [q] }), 'de', c)).toEqual([])
+    // an entry for another ayah does not declare this one
+    expect((await errorsOf(row('de', 'quran:1:1', ar, s.map((x) => x.replace('[7:23,', '[7:24,')), b, { humanQuotes: [q] }), 'de', c)).join()).toMatch(/cites 7:24/)
+  })
+
   it('add carries partialQuotes from the chunk into the row (decision 48)', () => {
     const gl = read('scripts/translate/glossary/ms.json')
     const r = buildRow('quran:1:1', AR, { s: ['a'], b: ['a'], partialQuotes: ['7:23'] }, gl)
