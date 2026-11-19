@@ -48,6 +48,78 @@ const STOP = new Set(
 const isStop = (w) => STOP.has(w) || STOP.has(w.replace(/^[وفبكل]/, '')) || STOP.has(w.replace(/^(ال)/, ''))
 export const contentWords = (ws) => ws.filter((w) => !isStop(w)).length
 
+/** The Opus review of batch 1 (19 Nov, decisions-1.3 #114, #133): wording of an ayah or a hadith that the numbers above miss or
+ *  cut, made one run wherever this exact Arabic occurs. A hadith said again with its person changed («ليس قبله شيء» for «فليس
+ *  قبلك شيء»: #114, «ولا يقطع التتابع … تغيّر الزمن أو الشخص»; the short meaning of 15, 16, 17, 85 and 93 quotes the same words
+ *  in HadeethEnc's text), a three-word hadith run with HADITH_MIN above it («يحب الحياء والستر»), a tafsir's ayah before «أي:» or
+ *  a report («أخبر أنه …») whose content words are under CONTENT_MIN, and a quote the finder cuts or runs past (#114: «ولا يكمَّل
+ *  المحفوظ المقطوع بترجمة»). `source` is the ayah or the hadith whose human text a span is taken from. */
+export const FORCE = [
+  ['ليس قبله شيء', 'hadith:6335'],
+  ['ليس بعده شيء', 'hadith:6335'],
+  ['ليس فوقه شيء', 'hadith:6335'],
+  ['ليس دونه شيء', 'hadith:6335'],
+  ['يحب الحياء والستر', 'hadith:8292'],
+  ['لا مانع لما أعطى، ولا معطي لما منع', 'hadith:65102'],
+  ['لا معطي لما منع', 'hadith:65102'],
+  ['ولا مانع لما أعطى', 'hadith:65102'],
+  ['ولا معطي لما منعت', 'hadith:65102'],
+  ['ومن ستر مسلما ستر الله عليه في الدنيا، والآخرة', 'hadith:4801'],
+  ['سبحان ربي العظيم', 'hadith:3727'],
+  // two runs: HadeethEnc gives the hadith's two clauses the other way round
+  ['إذا دعي الله به أجاب', 'hadith:5486'],
+  ['وإذا سئل به أعطى', 'hadith:5486'],
+  ['ما نقص ذلك من ملكه شيئًا', 'hadith:4810'],
+  ['فيصبح يكشف ستر الله عليه', 'hadith:3756'],
+  ['إلى أضعاف كثيرة', 'hadith:4322'],
+  ['ولا حول ولا قوة إلا به', 'hadith:3504'],
+  ['يديه إليه أن يردّهما خائبتين', 'hadith:5499'],
+  ['لا يقبل من العمل إلا ما كان خالصًا له', 'hadith:65107'],
+  ['إذا أراد شيئا قال له: كن، فيكون', 'quran:36:82'],
+  ['إذا أراد شيئًا قال له: كن، فيكون', 'quran:36:82'],
+  ['إذا أراد شيئاً قال له: كن فيكون', 'quran:36:82'],
+  ['يرث الأرض ومن عليها وإليه يرجعون', 'quran:19:40'],
+  ['الذي لا إله إلا هو', 'quran:59:22', 'فأخبر أنه الله المألوه المعبود، الذي لا إله إلا هو'],
+  ['إن الله هو الرزاق', 'quran:51:58'],
+  ['بأن الله هو الحق', 'quran:22:6'],
+  ['وكان الله واسعا', 'quran:4:130'],
+  ['هو الله أحد', 'quran:112:1'],
+  ['إنه هو التواب', 'quran:2:37'],
+  ['هو الله الخالق', 'quran:59:24'],
+  ['أن الله هو الحق', 'quran:24:25', 'ويعلمون يومئذ أن الله هو الحق'],
+  ['أن الله هو الحق', 'quran:24:25', 'أن الله هو الحق الذي يبين'],
+  ['من نعمة فمن الله', 'quran:16:53'],
+  ['من نعمة، فمن الله', 'quran:16:53'],
+  ['ولا يسأل سبحانه عما يفعل', 'quran:21:23'],
+  ['علمهم ما لم يكونوا يعلمون', 'quran:2:151'],
+  ['لا يعلمها إلا هو', 'quran:6:59'],
+  ['علّم الإنسان ما لم يكن يعلم', 'quran:96:5'],
+  ['وهو بكل شيء عليم', 'quran:57:3', 'والباطن الذي ليس دونه شيء. وهو بكل شيء عليم'],
+  ['ما من دابة في الأرض', 'quran:11:6'],
+  ['ولا يضيع أجر من أحسن عملا', 'quran:18:30'],
+  ['ولا يضيع أجر من أحسن عمله', 'quran:18:30'],
+  ['يريد بهم اليسر ولا يريد بهم العسر', 'quran:2:185'],
+  ['يريد بهم اليسر', 'quran:2:185'],
+  ['فيخرجهم من الظلمات إلى النور', 'quran:2:257'],
+  // an ayah the scholar quotes by «قال:», at any length (decisions-1.3, the Muyassar's «بقوله:»)
+  ['فَادْعُوهُ بِهَا', 'quran:7:180', 'ولذلك قال: فَادْعُوهُ بِهَا'],
+].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
+/** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
+ *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
+ *  screens pronounce them, #114's first case), an adverbial phrase of time or place («في الدنيا والآخرة», #114 «ظروف»), and a
+ *  scholar's own sentence in the words of a supplication (#114's third case). */
+export const NOT_QUOTE = new Set([
+  'خاف أن لا يقوم', 'دعوه في الدنيا', 'لا يخلق شيئًا', 'فلا يخلق شيئاً', 'على شيء مما', 'إله غيره ولا', 'السماوات والأرض، ومن', 'معه على أمر',
+  'الأول والآخر والظاهر والباطن', 'الخالق، البارئ، المصور',
+  'في الدنيا والآخرة', 'في الدنيا، والآخرة', 'في الأولى، والآخرة',
+  // the scholar's own example of a supplication by the Names (#114's third case: the words in his own argument); 65461, the
+  // only hadith with them, has no human translation
+  'وارحمني، إنك أنت الغفور الرحيم', 'واغفر لنا ذنوبنا',
+  // his own sentence that breaks the formula with his words («فلا حول ولا قوة لأحد من المخلوقين إلا به»)
+  'فلا حول ولا قوة',
+])
+const SENTENCE_END = /[.؟!]$/
+
 let idx = null
 /** The 3-gram indexes of the Quran and of the hadith text (built once). */
 export async function index() {
@@ -97,33 +169,66 @@ export async function runsOf(text) {
   const { quran, ayat, hadith, hws } = await index()
   const T = tokens(text)
   const W = T.map((t) => t.w)
+  // a run never runs over the end of a sentence (the review of batch 1: «ليس دونه شيء. وهو بكل شيء عليم» took the hadith's
+  // «شيء» into 6:101)
+  const room = (a) => {
+    let n = 1
+    while (a + n < T.length && !SENTENCE_END.test(text.slice(T[a + n - 1].s, T[a + n - 1].e))) n++
+    return n
+  }
   const found = []
   for (let a = 0; a + RUN_MIN <= W.length; a++) {
-    const k = W.slice(a, a + RUN_MIN).join(' ')
-    for (const h of quran.get(k) ?? []) {
-      const B = ayat.get(h.id).ws
-      const n = ext(W, a, B, h.i)
-      found.push({ a, n, kind: 'ayah', id: h.id, b: h.i, blen: B.length })
-    }
-    for (const h of hadith.get(k) ?? []) {
-      const n = ext(W, a, hws.get(h.id), h.i)
-      found.push({ a, n, kind: 'hadith', id: h.id, b: h.i, blen: hws.get(h.id).length })
+    const max = room(a)
+    if (max < RUN_MIN) continue
+    // the first word also without a «و» or «ف» before it (#114: «ولا يقطع التتابع … و/ف»; the review of batch 1: «فليس كمثله
+    // شيء» is 42:11)
+    const first = [W[a]]
+    if (/^[وف]/.test(W[a]) && W[a].length > 2) first.push(W[a].slice(1))
+    for (const w0 of first) {
+      const k = [w0, ...W.slice(a + 1, a + RUN_MIN)].join(' ')
+      const len = (B, b) => (w0 === W[a] ? ext(W, a, B, b) : 1 + ext(W, a + 1, B, b + 1))
+      for (const h of quran.get(k) ?? []) {
+        const B = ayat.get(h.id).ws
+        found.push({ a, n: Math.min(max, len(B, h.i)), kind: 'ayah', id: h.id, b: h.i, blen: B.length })
+      }
+      for (const h of hadith.get(k) ?? []) {
+        const B = hws.get(h.id)
+        found.push({ a, n: Math.min(max, len(B, h.i)), kind: 'hadith', id: h.id, b: h.i, blen: B.length })
+      }
     }
   }
-  found.sort((x, y) => y.n - x.n || (x.kind === 'ayah' ? -1 : 1) - (y.kind === 'ayah' ? -1 : 1) || x.a - y.a)
+  const isWhole = (f) => f.kind === 'ayah' && f.b === 0 && f.n === f.blen
+  // longest first; at one length a whole ayah first (26:220 «إنه هو السميع العليم» after 26:218-219, not 8:61), then an ayah
+  found.sort((x, y) => y.n - x.n || Number(isWhole(y)) - Number(isWhole(x)) || (x.kind === 'ayah' ? -1 : 1) - (y.kind === 'ayah' ? -1 : 1) || x.a - y.a)
   const taken = new Array(W.length).fill(false)
   const out = []
   for (const f of found) {
     let ok = true
     for (let i = f.a; i < f.a + f.n; i++) if (taken[i]) ok = false
     if (!ok) continue
-    for (let i = f.a; i < f.a + f.n; i++) taken[i] = true
     const [s, e] = trimSpan(text, T[f.a].s, T[f.a + f.n - 1].e)
     const ws = W.slice(f.a, f.a + f.n)
+    // a run the numbers drop takes no words, so a shorter run inside it still counts (the review of batch 1: 22:6's «وأنه على
+    // كل شيء» hid 6:102's «على كل شيء وكيل»); a NOT_QUOTE one takes its words, nothing inside it is a quote either
     if (contentWords(ws) < CONTENT_MIN || (f.kind === 'hadith' && f.n < HADITH_MIN)) continue
-    out.push({ s, e, text: text.slice(s, e), kind: f.kind, id: f.id, words: f.n, whole: f.kind === 'ayah' && f.b === 0 && f.n === f.blen })
+    for (let i = f.a; i < f.a + f.n; i++) taken[i] = true
+    if (NOT_QUOTE.has(text.slice(s, e))) continue
+    out.push({ s, e, text: text.slice(s, e), kind: f.kind, id: f.id, words: f.n, whole: isWhole(f) })
   }
-  return out.sort((x, y) => x.s - y.s)
+  // the forced runs, longest first; one a found run strictly holds stays inside it, any other overlap gives way to the forced
+  const forced = []
+  for (const F of [...FORCE].sort((x, y) => y.text.length - x.text.length)) {
+    for (let at = text.indexOf(F.ctx); at >= 0; at = text.indexOf(F.ctx, at + 1)) {
+      const s = at + F.ctx.indexOf(F.text)
+      const e = s + F.text.length
+      if (forced.some((r) => r.s < e && s < r.e)) continue
+      if (out.some((r) => r.s <= s && e <= r.e && r.e - r.s > e - s)) continue
+      const [kind, ...rest] = F.source.split(':')
+      forced.push({ s, e, text: F.text, kind: kind === 'quran' ? 'ayah' : 'hadith', id: kind === 'quran' ? F.source : rest.join(':'), words: tokens(F.text).length, whole: false, forced: true })
+    }
+  }
+  const kept = out.filter((r) => !forced.some((f) => f.s < r.e && r.s < f.e))
+  return [...kept, ...forced].sort((x, y) => x.s - y.s)
 }
 export const ayahOf = async (id) => (await index()).ayat.get(id)
 

@@ -89,15 +89,37 @@ export async function runsFor(ar) {
   return runCache.get(ar)
 }
 
-/** The language's human text of an ayah (the app's ayah-meaning data): en = Sahih International (quran.jsonl `text_en`),
- *  the rest data/processed/ayah_translations.jsonl (id, tr, ms, bn, fr, es, ur). */
+/** The language's human text of an ayah, the one the app's ayah-meaning screen shows (CLAUDE.md §4, worker/src/meaning.ts):
+ *  en = Sahih International (quran.jsonl `text_en`); a language QuranEnc translates (source ط) = its translation in
+ *  data/raw/quranenc/<key> (MANIFEST.json), the footnote marks «[509]» taken out; bn and ms = source أ
+ *  (data/processed/ayah_translations.jsonl). The Opus review of batch 1 found id and tr read from the old file (Diyanet, an
+ *  older Ministry text) while the app shows QuranEnc's (Rowwad, Ministry 1.0.1). */
 let ayahTr = null
 let quranEn = null
+const QE = new Map()
+let qeKeys = null
 export async function humanOf(lang, id) {
   if (lang === 'en') {
     if (!quranEn) quranEn = (await index()).ayat
     const a = quranEn.get(id)
     return a?.text_en ? { text: a.text_en.trim(), translator: 'Sahih International' } : null
+  }
+  if (!qeKeys) {
+    qeKeys = new Map()
+    const m = P('data/raw/quranenc/MANIFEST.json')
+    if (fs.existsSync(m)) for (const [key, v] of Object.entries(readJson(m).keys)) if (!qeKeys.has(v.lang)) qeKeys.set(v.lang, { key, title: v.title, version: v.version })
+  }
+  const qe = qeKeys.get(lang)
+  if (qe) {
+    const [, sura, aya] = id.split(':')
+    const k = `${lang}|${sura}`
+    if (!QE.has(k)) {
+      const f = P('data/raw/quranenc', qe.key, `${sura}.json`)
+      const rows = fs.existsSync(f) ? readJson(f).result : []
+      QE.set(k, new Map(rows.map((r) => [String(r.aya), r.translation])))
+    }
+    const t = QE.get(k).get(String(aya))
+    return t ? { text: t.replace(/\[\d+\]/g, '').replace(/\s+/g, ' ').trim(), translator: `${qe.title.replace(/^.*? - /, '')} (QuranEnc ${qe.key} ${qe.version})` } : null
   }
   if (!ayahTr) {
     ayahTr = new Map()
@@ -140,7 +162,8 @@ export async function expand(lang, ar, draft) {
     const r = runs[k]
     const h = r.whole ? await humanOf(lang, r.id) : null
     let q = h ? { kind: 'human', text: h.text, source: r.id, translator: h.translator } : { kind: 'arabic', text: r.text, source: r.kind === 'ayah' ? r.id : `hadith:${r.id}` }
-    // a hadith run may be given as {k|<span>}: a verbatim span of HadeethEnc's text of that hadith in the language
+    // a run may be given as {k|<span>} (decisions-1.3 #133 (ب): the words are quoted in their human translation): a verbatim
+    // span of HadeethEnc's text of that hadith in the language, or of the ayah's human text in the language
     const m = new RegExp(`\\{${k + 1}\\|([^}]+)\\}`).exec(draft)
     let mark = `{${k + 1}}`
     if (m && r.kind === 'hadith') {
@@ -149,7 +172,13 @@ export async function expand(lang, ar, draft) {
       const span = m[1].trim()
       if (!full || !full.includes(span)) faults.push(`${mark}: not a verbatim span of HadeethEnc ${r.id} in ${lang}`)
       else q = { kind: 'human', text: span, source: `hadith:${r.id}`, translator: 'HadeethEnc' }
-    } else if (m) faults.push(`${mark}: only a hadith run takes a span`)
+    } else if (m) {
+      mark = m[0]
+      const h = await humanOf(lang, r.id)
+      const span = m[1].trim()
+      if (!h || !h.text.includes(span)) faults.push(`${mark}: not a verbatim span of the human text of ${r.id} in ${lang}`)
+      else q = { kind: 'human', text: span, source: r.id, translator: h.translator, span: true }
+    }
     if (!draft.includes(mark)) faults.push(`placeholder ${mark} missing (${r.kind}: ${r.text})`)
     tr = tr.split(mark).join(`«${q.text}»`)
     quotes.push(q)
@@ -169,6 +198,15 @@ export const COMMON_NOUN = new Map([
   [textId('يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات'), new Set([95])],
   [textId('الوتر وهو العدد المفرد، مفضَّل في الأعمال وكثير من الطاعات.'), new Set([95])],
   [textId('لأن الحكم لله وحده، فهو الذي يأمر وينهى، ويشرع الشرائع، ويسن الأحكام'), new Set([84])],
+  // the review of batch 1: «ودينه هو الحق»، «وعبادته … هي الحق»: the truth, said of His religion and His worship, not the Name
+  [textId('فقوله حق، وفعله حق، ولقاؤه حق، ورسوله حق، وكتبه حق، ودينه هو الحق، وعبادته وحده لا شريك له هي الحق، وكل شيء إليه فهو حق'), new Set([25])],
+  [textId('وقوله حق، ووعده حق، ولقاؤه حق، ودينه هو الحق.'), new Set([25])],
+  [textId('فقوله حق، وفعله حق، ولقاؤه حق، ورسوله حق، وكتبه حق، ودينه هو الحق'), new Set([25])],
+  // the review of batch 1: «وصفه البر» is His attribute al-birr (goodness), the quality the name Al-Barr is from
+  [textId('وصفه البر وآثار هذا الوصف جميع النعم الظاهرة، والباطنة، فلا يستغني مخلوق عن إحسانه وبره طرفة عين'), new Set([20])],
+  [textId('وصفه البر وآثار هذا الوصف جميع النعم الظاهرة، والباطنة'), new Set([20])],
+  // the review of batch 1: «الوكيل» here is any trustee, the rule the scholar then applies to Allah
+  [textId('والوكالة التامة لا بد فيها من علم الوكيل، بما كان وكيلا عليه، وإحاطته بتفاصيله، ومن قدرة تامة على ما هو وكيل عليه'), new Set([5])],
 ])
 const FORMULAS = /صلى الله عليه وسلم|رضي الله عنه(?:ا|م|ما)?|صلى الله عليه وآله وسلم|عليه الصلاة والسلام|رحمه الله/g
 function namesSaid(arRest0, card) {
@@ -202,8 +240,9 @@ export async function unitFaults(lang, id, unit, card) {
       else if (!full || !full.includes(q.text)) f.push(`${id}: the human quote is not a verbatim span of HadeethEnc's text in the language`)
     } else if (q.kind === 'human') {
       const h = await humanOf(lang, q.source)
-      if (!r.whole || r.id !== q.source) f.push(`${id}: a human quote stands only for a whole ayah of the Arabic`)
+      if (r.kind !== 'ayah' || r.id !== q.source) f.push(`${id}: a human ayah quote stands for the run of that ayah`)
       else if (!h || !h.text.includes(q.text)) f.push(`${id}: the human quote is not a verbatim span of the ayah's text in the language`)
+      else if (r.whole && !q.span && q.text !== h.text) f.push(`${id}: a whole ayah is quoted whole (its human text now: «${h.text}»)`)
       if (!q.translator) f.push(`${id}: a human quote carries its translator`)
     }
     rest = rest.split(`«${q.text}»`).join(' ')
@@ -241,6 +280,10 @@ export async function unitFaults(lang, id, unit, card) {
   return f
 }
 
+/** An item the review failed (`review: { status: "fail", reviewer, reason }`, still a draft): it is never shown, and it waits
+ *  for its redraft (`add` replaces it), so its translation is not checked again; the rest of its record is. */
+export const failed = (item) => item?.review?.status === 'fail'
+
 /** The faults of one item against its card's item now. */
 export async function itemFaults(lang, item, cur, card) {
   const f = []
@@ -248,13 +291,16 @@ export async function itemFaults(lang, item, cur, card) {
   if (!cur) return [`${id}: no such item on the card`]
   if (item.kind !== cur.kind) f.push(`${id}: the kind is not the card's`)
   for (const k of ['ar', 'scholar', 'book', 'ref', 'url']) if (item[k] !== cur[k]) f.push(`${id}: ${k} is not the card's now (stale)`)
-  f.push(...(await unitFaults(lang, id, item, card)))
+  const fail = failed(item)
+  if (fail && !(item.review.reviewer && typeof item.review.reason === 'string' && item.review.reason.trim())) f.push(`${id}: a failed item names its reviewer and its reason`)
+  if (fail && item.status === 'reviewed') f.push(`${id}: failed and reviewed at once`)
+  if (!fail) f.push(...(await unitFaults(lang, id, item, card)))
   if (cur.kind === 'simple' && cur.basis) {
     const b = item.basis
     if (!b) f.push(`${id}: the quote this sentence simplifies (basis) is missing`)
     else {
       for (const k of ['ar', 'scholar', 'book', 'ref', 'url']) if (b[k] !== cur.basis[k]) f.push(`${id}: basis ${k} is not the card's now (stale)`)
-      f.push(...(await unitFaults(lang, `${id} basis`, b, card)))
+      if (!fail) f.push(...(await unitFaults(lang, `${id} basis`, b, card)))
     }
   }
   if (item.label !== 'ترجمة آلية') f.push(`${id}: not marked «ترجمة آلية»`)
@@ -330,13 +376,14 @@ export async function checkAll(langs = LANGS) {
 export function stats(lang) {
   const d = readFile(lang)
   if (!d) return null
-  let items = 0, human = 0, arabic = 0, reviewed = 0
+  let items = 0, human = 0, arabic = 0, reviewed = 0, fail = 0
   for (const r of d.rows) for (const it of r.items) {
     items++
     if (it.status === 'reviewed') reviewed++
+    if (failed(it)) fail++
     for (const q of [...(it.quotes ?? []), ...(it.basis?.quotes ?? [])]) q.kind === 'human' ? human++ : arabic++
   }
-  return { names: d.rows.length, items, reviewed, human, arabic }
+  return { names: d.rows.length, items, reviewed, failed: fail, human, arabic }
 }
 
 /** The short-meaning translation (names/<lang>.json, a machine row with no quote) of a text that is a card's plain sentence and
@@ -413,9 +460,13 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
       if (!need.some((t) => fresh.has(t))) continue
       if (!need.every((t) => known.has(t))) { waiting.push(card.n); continue }
       const old = d.rows.find((r) => r.n === card.n)
-      if (old?.items.some((it) => it.status === 'reviewed')) { faults.push(`name-${card.n}: already reviewed; replaced only by name after a review`); continue }
+      // a reviewed item stays as the review passed it; a draft or a failed item is replaced (the redraft of a failed one)
+      const keep = new Map((old?.items ?? []).filter((it) => it.status === 'reviewed').map((it) => [it.id, it]))
       const mk = (x) => { const e = known.get(x.tid); return { ar: x.ar, scholar: x.scholar, book: x.book, ref: x.ref, url: x.url, tr: e.tr, quotes: e.quotes } }
       const items = card.items.map((it) => {
+        if (keep.has(it.id) && keep.get(it.id).ar === it.ar) return keep.get(it.id)
+        const was = old?.items.find((x) => x.id === it.id)
+        if (failed(was) && was.ar === it.ar && !fresh.has(it.tid) && !(it.basis && fresh.has(it.basis.tid))) return was
         const e = known.get(it.tid)
         return { id: it.id, tier: it.tier, i: it.i, kind: it.kind, ...mk(it), ...(it.basis ? { basis: mk(it.basis) } : {}), ...(e.back ? { back: e.back } : {}), mark: 'machine', label: 'ترجمة آلية', translator: e.translator ?? translator, status: 'draft', reviewer: null }
       })
@@ -437,7 +488,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
     const faults = await checkAll(langs)
     for (const lang of langs) {
       const s = stats(lang)
-      if (s && !process.argv.includes('--quiet')) console.log(`${lang}: ${s.names} names, ${s.items} items (${s.reviewed} reviewed), quotes ${s.human} human, ${s.arabic} Arabic`)
+      if (s && !process.argv.includes('--quiet')) console.log(`${lang}: ${s.names} names, ${s.items} items (${s.reviewed} reviewed, ${s.failed} failed), quotes ${s.human} human, ${s.arabic} Arabic`)
     }
     if (faults.length) {
       console.error(faults.join('\n'))

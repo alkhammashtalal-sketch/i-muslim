@@ -1,8 +1,8 @@
 // Add-on 0072-add178 §3.4 (tier 3 of the Beautiful Names, decision 39): the full explanation of each name in the reader's
 // language by method 2, checked by scripts/names/sharh-check.mjs and read by the app through scripts/names/sharh-build.mjs.
 import { describe, expect, it } from 'vitest'
-import { checkAll, expand, itemFaults, runsFor, scope, stats, textId, unitFaults, LANGS } from '../../scripts/names/sharh-check.mjs'
-import { runsOf, contentWords } from '../../scripts/names/sharh-runs.mjs'
+import { checkAll, expand, failed, humanOf, itemFaults, readFile, runsFor, scope, stats, textId, unitFaults, LANGS } from '../../scripts/names/sharh-check.mjs'
+import { runsOf, contentWords, FORCE, NOT_QUOTE } from '../../scripts/names/sharh-runs.mjs'
 import { buildAll, webOf } from '../../scripts/names/sharh-build.mjs'
 
 type Card = { n: number; name: string; items: any[] }
@@ -23,12 +23,67 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect(await checkAll()).toEqual([])
   }, 120000)
 
-  it('batch 1 is complete: all 99 names in en, id and tr, all drafts', () => {
+  it('batch 1 is complete in en, id and tr, and the Opus review has judged items: reviewed with their reviewer and back, or failed with a reason', () => {
     for (const lang of ['en', 'id', 'tr']) {
       const s = stats(lang)
-      expect(s, lang).toMatchObject({ names: 99, items: 1038, reviewed: 0 })
+      expect(s, lang).toMatchObject({ names: 99, items: 1038 })
+      expect(s.reviewed, lang).toBeGreaterThan(0)
+      expect(s.failed, lang).toBeGreaterThan(0)
+      for (const r of readFile(lang).rows) for (const it of r.items) {
+        if (it.status === 'reviewed') expect(it.reviewer, it.id).toMatch(/opus/)
+        if (failed(it)) expect(it.review.reason.length, it.id).toBeGreaterThan(20)
+      }
     }
     expect(LANGS).toContain('en')
+  })
+
+  it('the review of batch 1 tightened rule A: a hadith said again in the third person, a three-word hadith, a lemma before «أي:», no run over a full stop, a whole ayah before a part, «ف» before the first word', async () => {
+    // decisions-1.3 #114: a change of person does not end the run (the short meaning of 15 quotes the same words)
+    expect((await runsOf('هو الأول الذي ليس قبله شيء'))[0]).toMatchObject({ kind: 'hadith', id: '6335', text: 'ليس قبله شيء' })
+    expect((await runsOf('الحيي يحب الحياء والستر.'))[0]).toMatchObject({ kind: 'hadith', id: '8292' })
+    expect((await runsOf('المعطي لا مانع لما أعطى، ولا معطي لما منع.'))[0].text).toBe('لا مانع لما أعطى، ولا معطي لما منع')
+    expect((await runsOf('إن الله هو الرزاق أي: كثير الرزق'))[0]).toMatchObject({ kind: 'ayah', id: 'quran:51:58' })
+    // «ليس دونه شيء.» then 57:3: the hadith's «شيء» is not taken into 6:101
+    const bat = await runsOf('والباطن الذي ليس دونه شيء. وهو بكل شيء عليم قد أحاط علمه')
+    expect(bat.map((r: any) => r.text)).toEqual(['ليس دونه شيء', 'وهو بكل شيء عليم'])
+    // 26:218-220 whole, not 8:61 for the third
+    const sees = await runsOf('قال تعالى: الذي يراك حين تقوم وتقلبك في الساجدين إنه هو السميع العليم')
+    expect(sees.map((r: any) => r.id)).toEqual(['quran:26:218', 'quran:26:219', 'quran:26:220'])
+    expect(sees.every((r: any) => r.whole)).toBe(true)
+    expect((await runsOf('فليس كمثله شيء.'))[0]).toMatchObject({ kind: 'ayah', id: 'quran:42:11' })
+    // a dropped run takes no words: 6:102 inside 22:6's «وأنه على كل شيء»
+    expect((await runsOf('أنه خالق لجميع العالم العلوي والسفلي، وأنه على كل شيء وكيل'))[0]).toMatchObject({ id: 'quran:6:102', text: 'على كل شيء وكيل' })
+    // and what is not a quote: a list of the Names, an adverbial phrase, a chance match, the scholar's own supplication
+    expect(await runsOf('الأول والآخر والظاهر والباطن من الأسماء الحسنى.')).toEqual([])
+    expect(await runsOf('ومن اتبع رسوله وآمن بكتابه فالله ناصره في الدنيا والآخرة.')).toEqual([])
+    expect(await runsOf('الحكيم لا يخلق شيئًا عبثًا، ولا يشرع حكمًا بلا فائدة.')).toEqual([])
+    expect(await runsOf('فيقول الداعي مثلا اللّهم اغفر لي وارحمني، إنك أنت الغفور الرحيم')).toEqual([])
+    // every forced run and every exception still stands in a card's text
+    const all = [...scope().texts.values()].map((t: any) => t.ar)
+    for (const f of FORCE) expect(all.some((ar: string) => ar.includes(f.ctx)), f.text).toBe(true)
+    for (const n of NOT_QUOTE) expect(all.some((ar: string) => ar.includes(n)), n).toBe(true)
+  })
+
+  it('an ayah run is quoted in the human text the app shows in the language: QuranEnc for id and tr, a verbatim span for a part (#133 (ب))', async () => {
+    expect((await humanOf('tr', 'quran:26:80'))!.text).toBe('"Hastalandığımda da O bana şifa verir."')
+    expect((await humanOf('id', 'quran:20:5'))!.text).not.toMatch(/\[\d+\]/)
+    const ar = 'الرحمن الرحيم: اسمان دالان على أنه تعالى ذو الرحمة الواسعة العظيمة التي وسعت كل شيء، وعمت كل مخلوق'
+    const ok = await expand('en', ar, 'Ar-Rahmān, Ar-Rahīm: two names showing that the Exalted has the vast, great mercy that {1|encompasses all things}, and covered every creature')
+    expect(ok.faults).toEqual([])
+    expect(ok.quotes[0]).toMatchObject({ kind: 'human', source: 'quran:7:156', translator: 'Sahih International' })
+    expect((await expand('en', ar, 'x {1|covers every thing}')).faults.join()).toMatch(/not a verbatim span of the human text of quran:7:156/)
+    // a whole ayah in the older file's text (Diyanet groups 26:75-83) is refused
+    const old = { kind: 'human', text: 'Hasta olduğumda bana O şifa verir.', source: 'quran:26:80', translator: 'Diyanet Isleri' }
+    expect((await unitFaults('tr', 'x', { ar: 'وإذا مرضت فهو يشفين', tr: 'İbrahim: «Hasta olduğumda bana O şifa verir.»', quotes: [old] }, card(4))).join()).toMatch(/verbatim span|quoted whole/)
+  })
+
+  it('a failed item is never shown and waits for its redraft: its translation is not checked again, its reason is', async () => {
+    const c = card(2)
+    const i = c.items[0]
+    const f = { ...i, tr: '«إن ربي» broken', quotes: [], mark: 'machine', label: 'ترجمة آلية', translator: 't', status: 'draft', reviewer: null, review: { status: 'fail', reviewer: 'claude-opus-5-5', reason: 'rule A: the ayah words are to be quoted in their human translation' } }
+    expect(await itemFaults('en', f, i, c)).toEqual([])
+    expect((await itemFaults('en', { ...f, review: { status: 'fail' } }, i, c)).join()).toMatch(/reviewer and its reason/)
+    expect((await itemFaults('en', { ...f, status: 'reviewed', reviewer: 'r', back: 'b' }, i, c)).join()).toMatch(/failed and reviewed/)
   })
 
   it('finds the runs of three words or more of an ayah or a hadith (rule A), and not a common collocation', async () => {
@@ -82,11 +137,21 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect((await itemFaults('en', { ...ok, status: 'reviewed', reviewer: null, back: 'b' }, i, c)).join()).toMatch(/reviewer/)
   })
 
-  it('the builder writes reviewed items only, keyed by tier and position, and nothing while every item is a draft', async () => {
-    expect(webOf('en')).toBeNull()
+  it('the builder writes reviewed items only, keyed by tier and position: no draft, no failed item', async () => {
     const files = await buildAll()
-    expect(Object.keys(files)).toEqual(['index.json'])
-    expect(files['index.json'].langs).toEqual({})
+    for (const lang of ['en', 'id', 'tr']) {
+      const w = webOf(lang)!
+      expect(w, lang).not.toBeNull()
+      expect(files[`${lang}.json`]).toEqual(w)
+      const d = readFile(lang)
+      let n = 0
+      for (const r of d.rows) for (const it of r.items) {
+        const got = w.names[r.n]?.items[`${it.tier}.${it.i}`]
+        if (it.status === 'reviewed') { n++; expect(got?.tr, it.id).toBe(it.tr) } else expect(got, it.id).toBeUndefined()
+      }
+      expect(files['index.json'].langs[lang].names).toBe(Object.keys(w.names).length)
+      expect(n).toBeGreaterThan(0)
+    }
   }, 120000)
 })
 
