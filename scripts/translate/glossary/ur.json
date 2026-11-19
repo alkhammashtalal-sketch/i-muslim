@@ -2159,6 +2159,13 @@
    "render": "سعید بن جبیر",
    "back": "Sa'id ibn Jubayr",
    "how": "arabic-script"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "زکریا",
+   "back": "Zakariyya",
+   "how": "arabic-script"
   }
  },
  "templates": {
