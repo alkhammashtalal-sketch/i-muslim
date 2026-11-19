@@ -10,6 +10,442 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:37:50",
+   "ar": "فأقبل بعضهم على بعض يتساءلون عن أحوالهم في الدنيا وما كانوا يعانون فيها، وما أنعم الله به عليهم في الجنة، وهذا من تمام الأنس.",
+   "sentences": [
+    "“Sai sãshensu ya fuskanta a kan sãshe, sunã tambayar jũna.” [Sũrar As-Saffat 37:50, ma'anar Alƙur'ãni ta Gummi] Tambayar jũna game da halinsu a dũniya, da abin da suka sha wahala a cikinta, da abin da Allah Ya yi musu na ni'ima a Aljanna, kuma wannan yanã daga cikar abõtaka."
+   ],
+   "text": "“Sai sãshensu ya fuskanta a kan sãshe, sunã tambayar jũna.” [Sũrar As-Saffat 37:50, ma'anar Alƙur'ãni ta Gummi] Tambayar jũna game da halinsu a dũniya, da abin da suka sha wahala a cikinta, da abin da Allah Ya yi musu na ni'ima a Aljanna, kuma wannan yanã daga cikar abõtaka.",
+   "backSentences": [
+    "“Then some of them turned to others, asking one another.” [As-Saffat 37:50, Gummi's translation of the meanings] Asking one another about their state in the world, and what they used to suffer in it, and what Allah favoured them with in Paradise, and this is from the perfection of intimacy."
+   ],
+   "backTranslation": "“Then some of them turned to others, asking one another.” [As-Saffat 37:50, Gummi's translation of the meanings] Asking one another about their state in the world, and what they used to suffer in it, and what Allah favoured them with in Paradise, and this is from the perfection of intimacy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:50",
+     "sura": 37,
+     "aya": 50,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai sãshensu ya fuskanta a kan sãshe, sunã tambayar jũna."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:51",
+   "ar": "قال قائل من أهل الجنة: لقد كان لي في الدنيا صاحب ملازم لي.",
+   "sentences": [
+    "Wani mai magana daga mutãnen Aljanna ya ce: Lalle, haƙĩƙa, wani abõki ya kasance a gare ni a dũniya, bã ya rabuwa da ni."
+   ],
+   "text": "Wani mai magana daga mutãnen Aljanna ya ce: Lalle, haƙĩƙa, wani abõki ya kasance a gare ni a dũniya, bã ya rabuwa da ni.",
+   "backSentences": [
+    "A speaker from the people of Paradise said: Indeed, I had a companion in the world, who did not part from me."
+   ],
+   "backTranslation": "A speaker from the people of Paradise said: Indeed, I had a companion in the world, who did not part from me.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:52",
+   "ar": "يقول: كيف تصدِّق بالبعث الذي هو في غاية الاستغراب؟ أإذا متنا وتمزقنا وصرنا ترابًا وعظامًا، نُبعث ونُحاسب ونُجازى بأعمالنا؟",
+   "sentences": [
+    "Yanã cẽwa: Yãya zã ka gaskata da tãyarwar da ta fi ƙarfin mamãki?",
+    "Shin, idan mun mutu, kuma muka tsattsãge, kuma muka zama turɓaya da kasũsuwa, ashe, anã tãyar da mu, kuma anã yi mana lissafi, kuma anã sãka mana da ayyukanmu?"
+   ],
+   "text": "Yanã cẽwa: Yãya zã ka gaskata da tãyarwar da ta fi ƙarfin mamãki? Shin, idan mun mutu, kuma muka tsattsãge, kuma muka zama turɓaya da kasũsuwa, ashe, anã tãyar da mu, kuma anã yi mana lissafi, kuma anã sãka mana da ayyukanmu?",
+   "backSentences": [
+    "He says: How do you believe in the resurrection, which is beyond all astonishment?",
+    "When we have died, and been torn apart, and become dust and bones, are we raised, and reckoned with, and recompensed for our deeds?"
+   ],
+   "backTranslation": "He says: How do you believe in the resurrection, which is beyond all astonishment? When we have died, and been torn apart, and become dust and bones, are we raised, and reckoned with, and recompensed for our deeds?",
+   "glossaryTerms": [
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:53",
+   "ar": "يقول: كيف تصدِّق بالبعث الذي هو في غاية الاستغراب؟ أإذا متنا وتمزقنا وصرنا ترابًا وعظامًا، نُبعث ونُحاسب ونُجازى بأعمالنا؟",
+   "sentences": [
+    "Yanã cẽwa: Yãya zã ka gaskata da tãyarwar da ta fi ƙarfin mamãki?",
+    "Shin, idan mun mutu, kuma muka tsattsãge, kuma muka zama turɓaya da kasũsuwa, ashe, anã tãyar da mu, kuma anã yi mana lissafi, kuma anã sãka mana da ayyukanmu?"
+   ],
+   "text": "Yanã cẽwa: Yãya zã ka gaskata da tãyarwar da ta fi ƙarfin mamãki? Shin, idan mun mutu, kuma muka tsattsãge, kuma muka zama turɓaya da kasũsuwa, ashe, anã tãyar da mu, kuma anã yi mana lissafi, kuma anã sãka mana da ayyukanmu?",
+   "backSentences": [
+    "He says: How do you believe in the resurrection, which is beyond all astonishment?",
+    "When we have died, and been torn apart, and become dust and bones, are we raised, and reckoned with, and recompensed for our deeds?"
+   ],
+   "backTranslation": "He says: How do you believe in the resurrection, which is beyond all astonishment? When we have died, and been torn apart, and become dust and bones, are we raised, and reckoned with, and recompensed for our deeds?",
+   "glossaryTerms": [
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:54",
+   "ar": "قال هذا المؤمن الذي أُدخل الجنة لأصحابه: هل أنتم مُطَّلعون لنرى مصير ذلك القرين؟ فاطلع فرأى قرينه في وسط النار.",
+   "sentences": [
+    "Wannan mũmini wanda aka shigar da shi Aljanna ya ce wa abokansa: Shin, kõ ku mãsu tsinkãya ne, dõmin mu ga makõmar wancan abõki?",
+    "Sai ya tsinkãya, sai ya ga abõkinsa a cikin tsakar wuta."
+   ],
+   "text": "Wannan mũmini wanda aka shigar da shi Aljanna ya ce wa abokansa: Shin, kõ ku mãsu tsinkãya ne, dõmin mu ga makõmar wancan abõki? Sai ya tsinkãya, sai ya ga abõkinsa a cikin tsakar wuta.",
+   "backSentences": [
+    "This believer who was made to enter Paradise said to his companions: Are you, then, ones who look down, so that we see the end of that companion?",
+    "So he looked down, and he saw his companion in the middle of the Fire."
+   ],
+   "backTranslation": "This believer who was made to enter Paradise said to his companions: Are you, then, ones who look down, so that we see the end of that companion? So he looked down, and he saw his companion in the middle of the Fire.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:55",
+   "ar": "قال هذا المؤمن الذي أُدخل الجنة لأصحابه: هل أنتم مُطَّلعون لنرى مصير ذلك القرين؟ فاطلع فرأى قرينه في وسط النار.",
+   "sentences": [
+    "Wannan mũmini wanda aka shigar da shi Aljanna ya ce wa abokansa: Shin, kõ ku mãsu tsinkãya ne, dõmin mu ga makõmar wancan abõki?",
+    "Sai ya tsinkãya, sai ya ga abõkinsa a cikin tsakar wuta."
+   ],
+   "text": "Wannan mũmini wanda aka shigar da shi Aljanna ya ce wa abokansa: Shin, kõ ku mãsu tsinkãya ne, dõmin mu ga makõmar wancan abõki? Sai ya tsinkãya, sai ya ga abõkinsa a cikin tsakar wuta.",
+   "backSentences": [
+    "This believer who was made to enter Paradise said to his companions: Are you, then, ones who look down, so that we see the end of that companion?",
+    "So he looked down, and he saw his companion in the middle of the Fire."
+   ],
+   "backTranslation": "This believer who was made to enter Paradise said to his companions: Are you, then, ones who look down, so that we see the end of that companion? So he looked down, and he saw his companion in the middle of the Fire.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:56",
+   "ar": "قال المؤمن لقرينه المنكر للبعث: لقد قاربت أن تهلكني بصدك إياي عن الإيمان لو أطعتك. ولولا فضل ربي بهدايتي إلى الإيمان وتثبيتي عليه، لكنت من المحضرين في العذاب معك.",
+   "sentences": [
+    "Mũmini ya ce wa abõkinsa mai musun tãyarwa: Haƙĩƙa kã yi kusa da halakãni, dõmin kã hana ni daga ĩmãni, dã na yi maka biyayya.",
+    "Kuma dã bã dõmin falalar Ubangijĩna ba, ta shiryar da ni zuwa ga ĩmãni kuma ta tsai da ni a kansa, dã na kasance daga waɗanda ake halartarwa a cikin azãba tãre da kai."
+   ],
+   "text": "Mũmini ya ce wa abõkinsa mai musun tãyarwa: Haƙĩƙa kã yi kusa da halakãni, dõmin kã hana ni daga ĩmãni, dã na yi maka biyayya. Kuma dã bã dõmin falalar Ubangijĩna ba, ta shiryar da ni zuwa ga ĩmãni kuma ta tsai da ni a kansa, dã na kasance daga waɗanda ake halartarwa a cikin azãba tãre da kai.",
+   "backSentences": [
+    "The believer said to his companion, the denier of the resurrection: You came close to destroying me, because you prevented me from faith, had I obeyed you.",
+    "And had it not been for the favour of my Lord, in guiding me to faith and keeping me firm in it, I would have been among those brought forth into the torment with you."
+   ],
+   "backTranslation": "The believer said to his companion, the denier of the resurrection: You came close to destroying me, because you prevented me from faith, had I obeyed you. And had it not been for the favour of my Lord, in guiding me to faith and keeping me firm in it, I would have been among those brought forth into the torment with you.",
+   "glossaryTerms": [
+    "m.bath",
+    "m.iman"
+   ],
+   "termExceptions": {
+    "m.rabb": "«Ubangijĩna» (my Lord), the inflected first-person form that Gummi writes in 37:57 itself, not the bare «Ubangiji»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:57",
+   "ar": "قال المؤمن لقرينه المنكر للبعث: لقد قاربت أن تهلكني بصدك إياي عن الإيمان لو أطعتك. ولولا فضل ربي بهدايتي إلى الإيمان وتثبيتي عليه، لكنت من المحضرين في العذاب معك.",
+   "sentences": [
+    "Mũmini ya ce wa abõkinsa mai musun tãyarwa: Haƙĩƙa kã yi kusa da halakãni, dõmin kã hana ni daga ĩmãni, dã na yi maka biyayya.",
+    "Kuma dã bã dõmin falalar Ubangijĩna ba, ta shiryar da ni zuwa ga ĩmãni kuma ta tsai da ni a kansa, dã na kasance daga waɗanda ake halartarwa a cikin azãba tãre da kai."
+   ],
+   "text": "Mũmini ya ce wa abõkinsa mai musun tãyarwa: Haƙĩƙa kã yi kusa da halakãni, dõmin kã hana ni daga ĩmãni, dã na yi maka biyayya. Kuma dã bã dõmin falalar Ubangijĩna ba, ta shiryar da ni zuwa ga ĩmãni kuma ta tsai da ni a kansa, dã na kasance daga waɗanda ake halartarwa a cikin azãba tãre da kai.",
+   "backSentences": [
+    "The believer said to his companion, the denier of the resurrection: You came close to destroying me, because you prevented me from faith, had I obeyed you.",
+    "And had it not been for the favour of my Lord, in guiding me to faith and keeping me firm in it, I would have been among those brought forth into the torment with you."
+   ],
+   "backTranslation": "The believer said to his companion, the denier of the resurrection: You came close to destroying me, because you prevented me from faith, had I obeyed you. And had it not been for the favour of my Lord, in guiding me to faith and keeping me firm in it, I would have been among those brought forth into the torment with you.",
+   "glossaryTerms": [
+    "m.bath",
+    "m.iman"
+   ],
+   "termExceptions": {
+    "m.rabb": "«Ubangijĩna» (my Lord), the inflected first-person form that Gummi writes in 37:57 itself, not the bare «Ubangiji»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:58",
+   "ar": "أحقًا أننا مخلَّدون منعَّمون، فما نحن بميتين إلا موتتنا الأولى في الدنيا، وما نحن بمعذَّبين بعد دخولنا الجنة؟ إنَّ ما نحن فيه من نعيم لهُوَ الظَّفَر العظيم.",
+   "sentences": [
+    "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna?",
+    "Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma."
+   ],
+   "text": "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna? Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma.",
+   "backSentences": [
+    "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise?",
+    "Indeed what we are in, of bliss, is the great success."
+   ],
+   "backTranslation": "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise? Indeed what we are in, of bliss, is the great success.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:59",
+   "ar": "أحقًا أننا مخلَّدون منعَّمون، فما نحن بميتين إلا موتتنا الأولى في الدنيا، وما نحن بمعذَّبين بعد دخولنا الجنة؟ إنَّ ما نحن فيه من نعيم لهُوَ الظَّفَر العظيم.",
+   "sentences": [
+    "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna?",
+    "Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma."
+   ],
+   "text": "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna? Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma.",
+   "backSentences": [
+    "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise?",
+    "Indeed what we are in, of bliss, is the great success."
+   ],
+   "backTranslation": "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise? Indeed what we are in, of bliss, is the great success.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:60",
+   "ar": "أحقًا أننا مخلَّدون منعَّمون، فما نحن بميتين إلا موتتنا الأولى في الدنيا، وما نحن بمعذَّبين بعد دخولنا الجنة؟ إنَّ ما نحن فيه من نعيم لهُوَ الظَّفَر العظيم.",
+   "sentences": [
+    "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna?",
+    "Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma."
+   ],
+   "text": "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna? Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma.",
+   "backSentences": [
+    "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise?",
+    "Indeed what we are in, of bliss, is the great success."
+   ],
+   "backTranslation": "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise? Indeed what we are in, of bliss, is the great success.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:61",
+   "ar": "لمثل هذا النعيم الكامل، والخلود الدائم، والفوز العظيم، فليعمل العاملون في الدنيا؛ ليصيروا إليه في الآخرة.",
+   "sentences": [
+    "Dõmin irin wannan ni'ima cikakkiya, da dawwama ta har abada, da babban rabo mai girma, sai mãsu aiki su yi aiki a dũniya,",
+    "dõmin su kai gare shi a Lãhira."
+   ],
+   "text": "Dõmin irin wannan ni'ima cikakkiya, da dawwama ta har abada, da babban rabo mai girma, sai mãsu aiki su yi aiki a dũniya, dõmin su kai gare shi a Lãhira.",
+   "backSentences": [
+    "For the like of this complete bliss, and everlasting permanence, and great success, let the workers work in the world;",
+    "so that they reach it in the Hereafter."
+   ],
+   "backTranslation": "For the like of this complete bliss, and everlasting permanence, and great success, let the workers work in the world; so that they reach it in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:62",
+   "ar": "أذلك الذي سبق وصفه مِن نعيم الجنة خير ضيافة وعطاء من الله، أم شجرة الزقوم الخبيثة الملعونة، طعام أهل النار؟",
+   "sentences": [
+    "Shin, wancan da aka siffanta shi a baya, na ni'imar Aljanna, shĩ ne mafi alhẽri a matsayin liyafa da kyautã daga Allah, kõ kuwa itãciyar zaƙƙũm, mai ƙazanta, la'ananniya, abincin mutãnen wuta?"
+   ],
+   "text": "Shin, wancan da aka siffanta shi a baya, na ni'imar Aljanna, shĩ ne mafi alhẽri a matsayin liyafa da kyautã daga Allah, kõ kuwa itãciyar zaƙƙũm, mai ƙazanta, la'ananniya, abincin mutãnen wuta?",
+   "backSentences": [
+    "Is that which was described before, of the bliss of Paradise, better as hospitality and a gift from Allah, or the tree of zaqqum, the filthy, the cursed, the food of the people of the Fire?"
+   ],
+   "backTranslation": "Is that which was described before, of the bliss of Paradise, better as hospitality and a gift from Allah, or the tree of zaqqum, the filthy, the cursed, the food of the people of the Fire?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:63",
+   "ar": "إنا جعلناها فتنة افتتن بها الظالمون لأنفسهم بالكفر والمعاصي، وقالوا مستنكرين: إن صاحبكم ينبئكم أن في النار شجرة، والنار تأكل الشجر.",
+   "sentences": [
+    "Mun sanya ta fitina wadda azzãlumai, waɗanda suka zãlunci kansu da kãfirci da sãɓon Allah, suka fãɗa a cikinta, kuma suka ce, sunã mãsu musun haka: Lalle abõkinku yanã sanar da ku cẽwa a cikin wuta akwai itãciya, alhãli kuwa wuta tanã cin itãce."
+   ],
+   "text": "Mun sanya ta fitina wadda azzãlumai, waɗanda suka zãlunci kansu da kãfirci da sãɓon Allah, suka fãɗa a cikinta, kuma suka ce, sunã mãsu musun haka: Lalle abõkinku yanã sanar da ku cẽwa a cikin wuta akwai itãciya, alhãli kuwa wuta tanã cin itãce.",
+   "backSentences": [
+    "We made it a trial into which the wrongdoers to themselves, with disbelief and disobedience, fell, and they said, denying this: Indeed your companion informs you that in the Fire there is a tree, while the Fire eats trees."
+   ],
+   "backTranslation": "We made it a trial into which the wrongdoers to themselves, with disbelief and disobedience, fell, and they said, denying this: Indeed your companion informs you that in the Fire there is a tree, while the Fire eats trees.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:64",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:65",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:66",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:67",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:68",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:37:69",
    "ar": "إنهم وجدوا آباءهم على الشرك والضلال، فسارعوا إلى متابعتهم على ذلك.",
    "sentences": [
