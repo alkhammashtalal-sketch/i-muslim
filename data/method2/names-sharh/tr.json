@@ -233,10 +233,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «has encompassed everything»",
-     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «has encompassed everything»"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is complete, Al-Halīm, whose forbearance is complete, Ar-Rahīm, whose mercy is complete; His mercy «has encompassed everything»",
+     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «has encompassed everything»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)’s span «her şeyi kuşatmıştır» says «وسعت … كل شيء», the shortest that does; «rahmeti» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -16150,10 +16155,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "And part of His grandeur is that «His Kursi has covered the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
-     "translatorBack": "And part of His grandeur is that «His Kursi has covered the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "One part of His grandeur is this: «His Kursi has covered the heavens and the earth»; one part of His majesty and grandeur is that the forelocks of the servants are in His hand; so they act only by His will",
+     "translatorBack": "And part of His grandeur is that «His Kursi has covered the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)’s span «O'nun Kürsü'sü gökleri ve yeri kaplamıştır» says the run"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -17854,10 +17864,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «has encompassed everything», Al-Qadīr whom nothing overcomes",
-     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «has encompassed everything», Al-Qadīr whom nothing overcomes"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "and their breadth; so the standing of each of His attributes is great: He is Al-ʿAlīm, perfect in knowledge, He is Ar-Rahīm: His mercy «has encompassed everything»; He is Al-Qadīr, whom nothing renders powerless",
+     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «has encompassed everything», Al-Qadīr whom nothing overcomes",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)’s span «her şeyi kuşatmıştır» says «وسعت … كل شيء», the shortest that does; «rahmeti» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -17943,15 +17958,20 @@
         "span": true
        }
       ],
-      "back": "He is Al-ʿAlīm, perfect in knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing frustrates"
+      "back": "He is Al-ʿAlīm, perfect in knowledge, He is Ar-Rahīm: His mercy «has encompassed everything»; He is Al-Qadīr, whom nothing renders powerless"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "So every one of His attributes is great: His knowledge is perfect, His mercy «has encompassed everything», and nothing overcomes His power.",
-     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «has encompassed everything», and nothing overcomes His power."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "So each of His attributes is great: His knowledge is perfect, His mercy «has encompassed everything», nothing can render His power helpless.",
+     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «has encompassed everything», and nothing overcomes His power.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)’s span «her şeyi kuşatmıştır» says «وسعت … كل شيء», the shortest that does; «rahmeti» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.easy.2",

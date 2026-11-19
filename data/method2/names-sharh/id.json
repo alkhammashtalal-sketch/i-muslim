@@ -228,10 +228,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»",
-     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect, Al-Halīm, whose gentleness is perfect, Ar-Rahīm, whose mercy is perfect, whose mercy «covers everything»",
+     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)’s span «meliputi segala sesuatu» says «وسعت … كل شيء», the shortest that does; «rahmat-Nya» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -16020,10 +16025,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "And part of His grandeur is that «His Kursi encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
-     "translatorBack": "And part of His grandeur is that «His Kursi encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "And among His grandeur is that «His Kursi covers the heavens and the earth», and among His majesty and grandeur is that the forelocks of the servants are in His hand, so that they do not act except by His will",
+     "translatorBack": "And part of His grandeur is that «His Kursi encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)’s span «Kursi-Nya meliputi langit dan bumi» says the run"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -17707,10 +17717,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes",
-     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "and its breadth, so each of His attributes is great in standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «covers everything», Al-Qadīr, whom nothing weakens",
+     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)’s span «meliputi segala sesuatu» says «وسعت … كل شيء», the shortest that does; «rahmat-Nya» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -17796,15 +17811,20 @@
         "span": true
        }
       ],
-      "back": "He is Al-ʿAlīm, perfect in knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing can frustrate"
+      "back": "He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «covers everything», Al-Qadīr, whom nothing weakens"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power.",
-     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "So each of His attributes is great: His knowledge is perfect, His mercy «covers everything», and His power cannot be weakened by anything.",
+     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)’s span «meliputi segala sesuatu» says «وسعت … كل شيء», the shortest that does; «rahmat-Nya» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.easy.2",

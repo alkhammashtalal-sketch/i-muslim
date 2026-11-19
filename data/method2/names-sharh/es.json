@@ -228,10 +228,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»",
-     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect, Al-Halīm, whose clemency is perfect, Ar-Rahīm, whose mercy is perfect and «embraces everything»",
+     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Isa Garcia (QuranEnc spanish_garcia 1.0.2)’s span «lo abarca todo» says «وسعت … كل شيء», the shortest that does; «misericordia» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -16374,13 +16379,18 @@
        "span": true
       }
      ],
-     "back": "And part of His grandeur is that the «footstool of His Throne encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "back": "And of His magnificence is that the «footstool of His Throne embraces the heavens and the Earth», and of His greatness and His magnificence is that the foreheads of the servants are in His hand, so they act only by His will",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorBack": "And part of His grandeur is that the «footstool of His Throne encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "And part of His grandeur is that the «footstool of His Throne encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Isa Garcia (QuranEnc spanish_garcia 1.0.2)’s span «escabel de Su Trono abarca los cielos y la Tierra» says the run; it starts at «escabel» so Garcia’s capital «El» is not changed (our «el» before it), and «escabel de Su Trono» is the Muyassar’s «موضع القدمين», distinct from the Throne as Garcia’s own note [2] says"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -18136,13 +18146,18 @@
        "span": true
       }
      ],
-     "back": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes",
+     "back": "and their breadth, so each of His attributes is of great importance: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «embraces everything», Al-Qadīr, whom nothing overcomes",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Isa Garcia (QuranEnc spanish_garcia 1.0.2)’s span «lo abarca todo» says «وسعت … كل شيء», the shortest that does; «misericordia» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -18230,15 +18245,20 @@
         "span": true
        }
       ],
-      "back": "So He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy embraced everything, Al-Qadīr, whom nothing is beyond"
+      "back": "Thus He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «embraces everything», Al-Qadīr, whom nothing overcomes"
      },
-     "back": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power.",
+     "back": "Thus each of His attributes is great: His knowledge is perfect, His mercy «embraces everything», and His power, nothing overcomes it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Isa Garcia (QuranEnc spanish_garcia 1.0.2)’s span «lo abarca todo» says «وسعت … كل شيء», the shortest that does; «misericordia» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.easy.2",

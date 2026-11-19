@@ -233,10 +233,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
      "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «is encompassing each thing»",
-     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «is encompassing each thing»"
+     "back": "because He is perfect in His attributes: Al-Alim, whose knowledge has become perfect, Al-Halim, whose forbearance has become perfect, Ar-Rahim, whose mercy became perfect, whose mercy «is encompassing every thing»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)’s span «प्रत्येक चीज़ को घेरे हुए है» says «وسعت … كل شيء», the shortest that does; «दया» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -16608,10 +16613,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
      "translatorBack": "And part of His grandeur is that «His Kursi is pervading the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
-     "back": "And part of His grandeur is that «His Kursi is pervading the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
+     "back": "And of His greatness is this, that «His Kursi pervades the heavens and the earth», and of His majesty and greatness is this, that the foreheads of the servants are in His hand, therefore they do nothing without His will",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)’s span «उसकी कुर्सी आकाशों और धरती को व्याप्त है» says the run"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -18414,10 +18424,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
      "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «is encompassing each thing», Al-Qadīr whom nothing overcomes",
-     "back": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «is encompassing each thing», Al-Qadīr whom nothing overcomes"
+     "back": "and their vastness, so the standing of every attribute among His attributes is great, therefore He is Al-Alim, perfect in His knowledge, Ar-Rahim, whose mercy «is encompassing every thing», Al-Qadir, whom nothing renders incapable",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)’s span «प्रत्येक चीज़ को घेरे हुए है» says «وسعت … كل شيء», the shortest that does; «दया» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -18508,10 +18523,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
      "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «is encompassing each thing», and nothing overcomes His power.",
-     "back": "So every one of His attributes is great: His knowledge is perfect, His mercy «is encompassing each thing», and nothing overcomes His power."
+     "back": "So every attribute among His attributes is great: His knowledge is perfect, and His mercy «is encompassing every thing», and nothing renders His power incapable.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)’s span «प्रत्येक चीज़ को घेरे हुए है» says «وسعت … كل شيء», the shortest that does; «दया» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.easy.2",

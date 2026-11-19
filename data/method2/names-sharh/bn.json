@@ -230,8 +230,8 @@
      "reviewer": null,
      "review": {
       "status": "fail",
-      "reviewer": "Claude Sonnet 5.5, redraft check (decision 162), 2026-11-19",
-      "reason": "bn 7:156 (Muhiuddin Khan) reads «আমার আযাব তারই উপর পরিব্যাপ্ত» (my punishment pervades it), with no words for «ورحمتي وسعت كل شيء»; no span of it says the run, and an ayah run has no English fallback (decisions 152, 162)"
+      "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+      "reason": "bn 7:156 (Muhiuddin Khan, source أ) as our data has it reads «আল্লাহ তা’আলা বললেন, আমার আযাব তারই উপর পরিব্যাপ্ত। সুতরাং …»: no words in it for «ورحمتي وسعت كل شيء», so no span says the run «وسعت رحمته كل شيء», and an ayah run has no English fallback (decisions 152, 162)"
      }
     },
     {
@@ -16496,7 +16496,12 @@
      "translator": "Claude Sonnet 5.5 (method 2)",
      "status": "draft",
      "reviewer": null,
-     "translatorBack": "And part of His grandeur is that «His throne encompasses all the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
+     "translatorBack": "And part of His grandeur is that «His throne encompasses all the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "review": {
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+      "reason": "bn 2:255 (Muhiuddin Khan) reads «তাঁর সিংহাসন» (His throne) for «كرسيه»: Khan’s সিংহাসন is a king’s throne (12:100 and 27:38 for «العرش», 38:34 for Sulaymān’s «كرسيه»), and the reader takes it for the Throne, while the scholar himself on 2:255 says «والكرسي ليس أكبر مخلوقات الله تعالى، بل هنا ما هو أعظم منه وهو العرش» and the Muyassar «الكرسي: هو موضع قدمي الرب»; so the span does not say the run, and no other span of the ayah carries the Kursi (decision 162; Rowwad’s ru «Подножие Его Трона», the footstool of the Throne, is not this case)"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -18283,8 +18288,8 @@
      "reviewer": null,
      "review": {
       "status": "fail",
-      "reviewer": "Claude Sonnet 5.5, redraft check (decision 162), 2026-11-19",
-      "reason": "bn 7:156 (Muhiuddin Khan) reads «আমার আযাব তারই উপর পরিব্যাপ্ত» (my punishment pervades it), with no words for «ورحمتي وسعت كل شيء»; no span of it says the run, and an ayah run has no English fallback (decisions 152, 162)"
+      "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+      "reason": "bn 7:156 (Muhiuddin Khan, source أ) as our data has it reads «আল্লাহ তা’আলা বললেন, আমার আযাব তারই উপর পরিব্যাপ্ত। সুতরাং …»: no words in it for «ورحمتي وسعت كل شيء», so no span says the run «وسعت رحمته كل شيء», and an ayah run has no English fallback (decisions 152, 162)"
      }
     },
     {
@@ -18371,8 +18376,8 @@
      "reviewer": null,
      "review": {
       "status": "fail",
-      "reviewer": "Claude Sonnet 5.5, redraft check (decision 162), 2026-11-19",
-      "reason": "bn 7:156 (Muhiuddin Khan) reads «আমার আযাব তারই উপর পরিব্যাপ্ত» (my punishment pervades it), with no words for «ورحمتي وسعت كل شيء»; no span of it says the run, and an ayah run has no English fallback (decisions 152, 162)"
+      "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+      "reason": "bn 7:156 (Muhiuddin Khan, source أ) as our data has it reads «আল্লাহ তা’আলা বললেন, আমার আযাব তারই উপর পরিব্যাপ্ত। সুতরাং …»: no words in it for «ورحمتي وسعت كل شيء», so no span says the run «وسعت رحمته كل شيء», and an ayah run has no English fallback (decisions 152, 162); the plain sentence’s kept Arabic «وسعت كل شيء» leaves the run with no meaning in Bengali (decision 135)"
      }
     },
     {
