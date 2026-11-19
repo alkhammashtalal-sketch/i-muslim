@@ -2159,6 +2159,30 @@
    "translit": "Zakariyyā",
    "render": "宰凯里雅",
    "back": "Zakariyya (Zechariah)"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "艾布·瓦伊勒",
+   "back": "Abu Wa'il",
+   "note": "added in the Opus review of the names sharh (zh): the person check reads only «name.» entries, and these three were in the cards without one (decision 157)"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "赛义德·本·朱拜尔",
+   "back": "Sa'id ibn Jubayr",
+   "note": "added in the Opus review of the names sharh (zh): the person check reads only «name.» entries, and these three were in the cards without one (decision 157); the render of s.name.ibnjubayr"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "aṭ-Ṭabarānī",
+   "render": "泰伯拉尼",
+   "back": "al-Tabarani",
+   "note": "added in the Opus review of the names sharh (zh): the person check reads only «name.» entries, and these three were in the cards without one (decision 157); the render of c.tabarani"
   }
  },
  "templates": {
