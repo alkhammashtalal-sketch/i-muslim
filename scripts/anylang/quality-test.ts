@@ -8,7 +8,8 @@
 //   chrF      each back-translation against its English (the source for the interface, the reviewed English for the
 //             explanations), 0..1.
 // PASS: ident, at least 18 of 20 strings pass their checks, mean chrF ≥ 0.50 and at least 15 of 20 strings ≥ 0.40.
-// A failed call (no reply, bad JSON) counts its strings as failed; the language is tried no second time in a run.
+// A failed call (no reply, bad JSON) counts its strings as failed; a failure of the service itself (8004, a timeout) is
+// tried once more after the pace; the language is not tried again in the same run.
 //
 // Through a local preview of the Worker on env v11 (next is frozen), the AI binding alone:
 //   cd worker && npx vite-node ../scripts/anylang/quality-test.ts [--controls] [--only xx,yy] [--max-per-min 6]
@@ -66,6 +67,13 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 let lastStart = 0
 let requests = 0
 async function probe(base: string, token: string, body: unknown): Promise<Call> {
+  // one more try, after the pace, for a failure of the service itself (8004 «Internal server error», a timeout), never for
+  // a reply that is there but wrong
+  const first = await probeOnce(base, token, body)
+  if (first.ok || !/ai_error|timeout|fetch|http_5/.test(first.error ?? '')) return first
+  return probeOnce(base, token, body)
+}
+async function probeOnce(base: string, token: string, body: unknown): Promise<Call> {
   const wait = lastStart + GAP_MS - Date.now()
   if (wait > 0) await sleep(wait)
   lastStart = Date.now()
