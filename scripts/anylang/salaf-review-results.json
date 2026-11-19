@@ -1,0 +1,146 @@
+{
+ "about": "scripts/anylang/salaf-review.ts (add-on 0072-add181 §5)",
+ "reviewer": "@cf/openai/gpt-oss-120b",
+ "threshold": {
+  "text": 0.4,
+  "short": 0.2,
+  "cardLines": 0.2
+ },
+ "passes": [
+  {
+   "lines": false,
+   "costUsd": 0.0913,
+   "langs": {
+    "am": {
+     "rows": 204,
+     "reviewed": 125
+    },
+    "yo": {
+     "rows": 205,
+     "reviewed": 153
+    },
+    "so": {
+     "rows": 205,
+     "reviewed": 173
+    },
+    "ta": {
+     "rows": 204,
+     "reviewed": 156
+    },
+    "ml": {
+     "rows": 204,
+     "reviewed": 155
+    },
+    "ha": {
+     "rows": 204,
+     "reviewed": 179
+    },
+    "ps": {
+     "rows": 204,
+     "reviewed": 180
+    },
+    "ku": {
+     "rows": 204,
+     "reviewed": 130
+    }
+   }
+  },
+  {
+   "lines": true,
+   "costUsd": 0.0104,
+   "langs": {
+    "am": {
+     "rows": 41,
+     "reviewed": 11,
+     "kept": 30,
+     "cards": 13
+    },
+    "yo": {
+     "rows": 29,
+     "reviewed": 3,
+     "kept": 26,
+     "cards": 27
+    },
+    "so": {
+     "rows": 19,
+     "reviewed": 4,
+     "kept": 15,
+     "cards": 36
+    },
+    "ta": {
+     "rows": 30,
+     "reviewed": 14,
+     "kept": 16,
+     "cards": 31
+    },
+    "ml": {
+     "rows": 36,
+     "reviewed": 18,
+     "kept": 18,
+     "cards": 37
+    },
+    "ha": {
+     "rows": 17,
+     "reviewed": 7,
+     "kept": 10,
+     "cards": 41
+    },
+    "ps": {
+     "rows": 19,
+     "reviewed": 4,
+     "kept": 15,
+     "cards": 44
+    },
+    "ku": {
+     "rows": 51,
+     "reviewed": 19,
+     "kept": 32,
+     "cards": 29
+    }
+   }
+  }
+ ],
+ "wired": {
+  "am": {
+   "cards": 13,
+   "of": 49,
+   "proofLabel": false
+  },
+  "yo": {
+   "cards": 27,
+   "of": 49,
+   "proofLabel": true
+  },
+  "so": {
+   "cards": 36,
+   "of": 49,
+   "proofLabel": true
+  },
+  "ta": {
+   "cards": 31,
+   "of": 49,
+   "proofLabel": false
+  },
+  "ml": {
+   "cards": 37,
+   "of": 49,
+   "proofLabel": false
+  },
+  "ha": {
+   "cards": 41,
+   "of": 49,
+   "proofLabel": false
+  },
+  "ps": {
+   "cards": 44,
+   "of": 49,
+   "proofLabel": false
+  },
+  "ku": {
+   "cards": 29,
+   "of": 49,
+   "proofLabel": true
+  }
+ },
+ "note": "The first pass read every draft row; the second (--lines) the card's own lines still in draft, at 0.20 and against each English rendering of the labels. «ثبوت الإسناد» stays a draft in am, ta, ml, ha and ps: the reviewer read «سند» as «document» or «reason», so it could not confirm it; the card shows no proof link there (build-web.mjs)."
+}

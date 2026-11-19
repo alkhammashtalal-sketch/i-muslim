@@ -2265,7 +2265,17 @@
   "requestLimited": "Maombi ya leo yamefikia kikomo. Unaweza kuiomba kesho.",
   "requestFailed": "Ombi halikufika. Tafadhali jaribu tena.",
   "requestLetters": "Andika jina la lugha kwa herufi tu, kuanzia 2 hadi 40.",
-  "untilThen": "Mpaka wakati huo"
+  "untilThen": "Mpaka wakati huo",
+  "worldLangs": "Lugha zaidi",
+  "tierReviewed": "Imekaguliwa",
+  "tierA": "Kamili",
+  "tierB": "Qur'ani na mambo ya msingi",
+  "tierC": "Lugha yoyote",
+  "legendTiers": "Viwango",
+  "legendReviewed": "Imekaguliwa: kiolesura na maudhui ni kazi yetu iliyokaguliwa.",
+  "legendA": "Kamili: Qur'ani na hadithi pamoja na maelezo yake kwa tafsiri ya binadamu; kiolesura kwa tafsiri ya mashine.",
+  "legendB": "Qur'ani na mambo ya msingi: maana za Qur'ani kwa tafsiri ya binadamu; mengine kwa tafsiri ya mashine.",
+  "legendC": "Lugha yoyote: kiolesura na maelezo kwa tafsiri ya mashine; aya na hadithi kwa Kiarabu kando ya tafsiri ya binadamu."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2942,7 +2952,11 @@
   "fatiha": "Sura al-Fatiha katika Mus-haf",
   "stepsHead": "Hatua",
   "opened": "imefunguliwa",
-  "current": "Uko hapa"
+  "current": "Uko hapa",
+  "ihHead": "Kutoka IslamHouse kwa lugha yako",
+  "ihMatters": "Masuala ya Muislamu mpya",
+  "ihEmbrace": "Jinsi ya kuingia katika Uislamu",
+  "ihNote": "Vitabu na maudhui kwa tafsiri ya binadamu, hufunguka kwenye tovuti yao."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Muislamu mpya: hatua fupi na mpango wa siku {n} za kwanza"

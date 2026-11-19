@@ -1,11 +1,13 @@
 // Decision 29 of 1.3, item A9: «اشرح لي بلغتي» for the 23 languages whose method-2 work is reviewed, each with its name
-// from the registry, its usual terms and a check of its script; the eight drafts are not offered (no button, and the
-// Worker refuses them). Mock texts only: no model is called.
+// from the registry, its usual terms and a check of its script; since add-on 0072-add178 §3.8 the eight drafts too, and
+// the world languages (add-on 0072-add179 §1), each explanation in them reviewed by another model. Mock texts and
+// stubbed models only: no model is called.
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import type { Env } from '../src/index'
-import { explainCheck, explainMessages, handleExplain, languageCheck, type ExplainSource } from '../src/explain'
+import { explainCheck, explainMessages, handleExplain, languageCheck, needsReview, reviewExplanation, type ExplainSource } from '../src/explain'
+import { LISTED_WORLD } from '../../shared/world-langs'
 import { ALL_LANGS, EXPLAIN_LANGS, explainOffered, langEntry, METHOD2_DRAFT_LANGS } from '../../shared/langs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -60,12 +62,14 @@ const TERM: Record<string, string> = {
 const REVIEWED = ALL_LANGS.filter((l) => l !== 'ar' && !(METHOD2_DRAFT_LANGS as readonly string[]).includes(l))
 
 describe('which languages are offered', () => {
-  it('Arabic and the 23 reviewed; the eight drafts not (decision 8): am, yo, so, ta, ml, ha, ps, ku', () => {
+  it('the 32 (add-on 0072-add178 §3.8 ends decision 29’s withholding): the eight drafts too, each explanation reviewed by another model', () => {
     expect([...METHOD2_DRAFT_LANGS].sort()).toEqual(['am', 'ha', 'ku', 'ml', 'ps', 'so', 'ta', 'yo'])
     expect(REVIEWED).toHaveLength(23)
-    expect([...EXPLAIN_LANGS].sort()).toEqual(['ar', ...REVIEWED].sort())
-    for (const l of METHOD2_DRAFT_LANGS) expect(explainOffered(l), l).toBe(false)
+    expect([...EXPLAIN_LANGS].sort()).toEqual([...ALL_LANGS].sort())
+    for (const l of METHOD2_DRAFT_LANGS) expect(explainOffered(l), l).toBe(true)
+    for (const l of METHOD2_DRAFT_LANGS) expect(needsReview(l), l).toBe(true)
     for (const l of REVIEWED) expect(explainOffered(l), l).toBe(true)
+    for (const l of [...REVIEWED, 'ar']) expect(needsReview(l), l).toBe(false)
     expect(explainOffered('ar')).toBe(true)
     expect(explainOffered('xx')).toBe(false)
   })
@@ -74,7 +78,7 @@ describe('which languages are offered', () => {
     for (const l of METHOD2_DRAFT_LANGS) expect(status(l), l).toBe('draft')
     for (const l of REVIEWED) expect(status(l), l).toBe('reviewed')
   })
-  it('the Worker refuses a draft language (400) and takes a reviewed one (on to the source: 404 here, no row)', async () => {
+  it('the Worker takes every language of the 32 and a listed world language (on to the source: 404 here, no row); any other is 400', async () => {
     const env = {
       READER_EXPLAIN: 'true',
       LLM_MODE: 'mock',
@@ -85,8 +89,19 @@ describe('which languages are offered', () => {
       const res = await handleExplain(new Request(url, { method: 'POST', body: JSON.stringify({ id: 'quran:2:255', lang }) }), env, url)
       return res!.status
     }
-    for (const l of METHOD2_DRAFT_LANGS) expect(await post(l), l).toBe(400)
-    for (const l of [...REVIEWED, 'ar']) expect(await post(l), l).toBe(404)
+    for (const l of [...REVIEWED, 'ar', ...METHOD2_DRAFT_LANGS, ...LISTED_WORLD.slice(0, 3).map((w) => w.code)]) expect(await post(l), l).toBe(404)
+    for (const l of ['xx', 'uzb', 'en-GB']) expect(await post(l), l).toBe(400)
+  })
+  it('the review of another model (CLAUDE.md §1 method 2) for a draft or a world language: its language named, no ayah carried', async () => {
+    const envOf = (lang: string, back: string) =>
+      ({
+        DB: { prepare: () => ({ bind: () => ({ first: async () => ({ usd: 0, alerted: null }), run: async () => ({ meta: { changes: 1 } }) }) }) },
+        AI: { run: async () => ({ output: [{ type: 'message', content: [{ type: 'output_text', text: JSON.stringify({ lang, items: [back] }) }] }], usage: { input_tokens: 1, output_tokens: 1 } }) },
+      }) as unknown as Env
+    const en = 'Allah! There is no deity except Him, the Ever-Living, the Sustainer of existence.'
+    expect(await reviewExplanation(envOf('am', 'This verse shows that Allah alone deserves worship.'), 'ይህ አንቀጽ…', 'am', en)).toBeNull()
+    expect(await reviewExplanation(envOf('ti', 'This verse shows that Allah alone deserves worship.'), 'ይህ አንቀጽ…', 'am', en)).toBe('review_other_language')
+    expect(await reviewExplanation(envOf('am', 'There is no deity except Him, the Ever-Living, the Sustainer.'), 'ይህ አንቀጽ…', 'am', en)).toBe('review_carries_ayah')
   })
 })
 

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { worldLang } from '../../../shared/world-langs'
 import type { AnswerResponse, Cite, FatwaQuote, Quote, ReferralResponse, Sentence } from '../../../shared/api'
 import { ALIFTA_URL, USE_MOCK } from '../api/client'
 import { LANGS, levelLabel, numberLocale, useI18n } from '../i18n'
@@ -141,7 +142,8 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
   // The explanation is in the language the model answered in (command 08), which may differ from the interface.
   const ansLang = res.answer_lang ?? lang
   const ansBase = ansLang.split('-')[0].toLowerCase()
-  const ansDir = RTL_LANGS.has(ansBase) ? 'rtl' : 'ltr'
+  // a world language of the any-language layer by its own script's direction (shared/world-langs.ts)
+  const ansDir = RTL_LANGS.has(ansBase) || worldLang(ansBase)?.dir === 'rtl' ? 'rtl' : 'ltr'
   const untested = !LANGS.some((l) => l.code === ansBase)
   const hasExplanation = res.explanation.length > 0
   const muyassarUrl = res.tafsir?.find((x) => x.name === 'التفسير الميسر')?.url

@@ -2,7 +2,8 @@ import { useCallback, useEffect, useState } from 'react'
 import type { Lang } from '../../shared/api'
 import { isLang } from './i18n'
 import { isPackLang, isRegistered } from '../../shared/langs'
-import { contentFor } from './v2/lang/served'
+import { contentFor, isServed } from './v2/lang/served'
+import { isWorldLang, supportOf } from '../../shared/world-langs'
 import { deviceTimeZone, firstRunLanguage } from './v2/lang/first-run'
 import { deviceStorage } from './storage/device'
 import { HOME_LOOK_DEFAULT, QIBLA_DEFAULT, homeLookOf, qiblaOf, type HomeLook, type QiblaStyle } from './v2/home/sky/look'
@@ -11,7 +12,9 @@ import { HOME_LOOK_DEFAULT, QIBLA_DEFAULT, homeLookOf, qiblaOf, type HomeLook, t
 export type FontSize = 'sm' | 'md' | 'lg'
 /** `lang` is the interface (one of the ten); `content` the language of the sources' translations (reply 0033 §أ1):
  *  the same as `lang`, or any other served language with the English interface. */
-export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string; look?: HomeLook; qibla?: QiblaStyle }
+/** `world`: a world language of the any-language layer chosen as the interface (add-on 0072-add179 §1;
+ *  web/src/anylang/overlay.ts): `lang` is then 'en' and `content` the support language. */
+export type Settings = { lang: Lang; fontSize: FontSize; simple: boolean; content: string; look?: HomeLook; qibla?: QiblaStyle; world?: string }
 
 const KEY = 'imuslim.settings.v1'
 const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' }
@@ -40,7 +43,16 @@ function load(): Settings {
   const preview = !isLang(lang) && isRegistered(lang) && isPackLang(lang)
   if (isLang(lang) || preview) s.lang = lang as Lang
   if (!isLang(s.lang) && !preview) s.lang = 'ar'
-  s.content = contentFor(stored.content, s.lang)
+  // a world language (add-on 0072-add179 §1): by a link (?lang=km) or as kept; one of the 32 by the link lifts it
+  const world = isWorldLang(lang) ? lang : isLang(lang) || preview ? undefined : isWorldLang(stored.world) ? stored.world : undefined
+  if (world) {
+    s.world = world
+    s.lang = 'en'
+    s.content = isServed(stored.content) && stored.world === world ? stored.content : supportOf(world)
+  } else {
+    delete s.world
+    s.content = contentFor(stored.content, s.lang)
+  }
   // «مظهر يومك»: «الأصلي» unless a known option was chosen (improvement 6 of the sky options)
   s.look = homeLookOf(stored.look)
   // the qibla's mark on the compass looks: B unless A was chosen (Talal's consolidated decision 1.2)
@@ -60,6 +72,8 @@ export function toStored(settings: Settings): Partial<Settings> {
 
 /** The interface language the app opens in (main.tsx loads its strings before the first screen). */
 export const initialLang = (): Lang => load().lang
+/** The world language the app opens in, if any (main.tsx makes it the interface before the first screen). */
+export const initialWorld = (): string | null => load().world ?? null
 
 export function useSettings() {
   const [settings, setSettings] = useState<Settings>(load)

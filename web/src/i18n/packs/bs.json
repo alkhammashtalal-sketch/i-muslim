@@ -2256,7 +2256,17 @@
   "requestLimited": "Današnji zahtjevi su dostigli granicu. Možete ga zatražiti sutra.",
   "requestFailed": "Zahtjev nije stigao. Molim pokušajte ponovo.",
   "requestLetters": "Napišite naziv jezika samo slovima, od 2 do 40.",
-  "untilThen": "Do tada"
+  "untilThen": "Do tada",
+  "worldLangs": "Više jezika",
+  "tierReviewed": "Pregledano",
+  "tierA": "Potpuno",
+  "tierB": "Kur'an i osnove",
+  "tierC": "Bilo koji jezik",
+  "legendTiers": "Nivoi",
+  "legendReviewed": "Pregledano: sučelje i sadržaj su naš pregledani rad.",
+  "legendA": "Potpuno: Kur'an i hadisi s objašnjenjem u ljudskom prijevodu; sučelje u mašinskom prijevodu.",
+  "legendB": "Kur'an i osnove: značenja Kur'ana u ljudskom prijevodu; ostalo u mašinskom prijevodu.",
+  "legendC": "Bilo koji jezik: sučelje i objašnjenja u mašinskom prijevodu; ajet i hadis na arapskom uz ljudski prijevod."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2934,7 +2944,11 @@
   "fatiha": "Sura el-Fatiha u mushafu",
   "stepsHead": "Koraci",
   "opened": "otvoreno",
-  "current": "Ovdje si"
+  "current": "Ovdje si",
+  "ihHead": "Sa IslamHousea na vašem jeziku",
+  "ihMatters": "Pitanja novog muslimana",
+  "ihEmbrace": "Kako primiti islam",
+  "ihNote": "Knjige i materijali u ljudskom prijevodu, otvaraju se na njihovoj stranici."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Novi musliman: kratki koraci i plan za prvih {n} dana"

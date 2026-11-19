@@ -138,8 +138,12 @@ export const writtenInLatin = (code: string): boolean => /[A-Za-z]/.test(BY_CODE
  *  translations, so what method 2 makes in them stays out of the app (relay/w1/0072-review-queue/method2-1.3/README.md).
  *  The other 23 (every language but Arabic and these) are reviewed. */
 export const METHOD2_DRAFT_LANGS = ['am', 'yo', 'so', 'ta', 'ml', 'ha', 'ps', 'ku'] as const satisfies readonly Lang[]
-/** «بسّط لي» / «اشرح لي بلغتي» (CLAUDE.md §3 rule 12; decision 29 of 1.3, item A9): Arabic, and the 23 languages whose
- *  method-2 work is reviewed. The drafts show no button until a speaker reviews a sample. The Worker refuses the others
- *  (worker/src/explain.ts) and the web shows the button only for these (web/src/trust/ExplainBox.tsx). */
-export const EXPLAIN_LANGS = ALL_LANGS.filter((l) => !(METHOD2_DRAFT_LANGS as readonly string[]).includes(l)) as readonly Lang[]
+/** «بسّط لي» / «اشرح لي بلغتي» (CLAUDE.md §3 rule 12): every language of the 32 (add-on 0072-add178 §3.8: «يعملان بلغته»,
+ *  which ends decision 29's withholding of the eight drafts), the eight with the independent review of another model on
+ *  each explanation before it is shown or kept (worker/src/explain.ts needsReview, as the world languages of
+ *  shared/world-langs.ts). The web shows the button for these (web/src/trust/ExplainBox.tsx). */
+export const EXPLAIN_LANGS = ALL_LANGS as readonly Lang[]
+/** The 23 languages whose method-2 work is reviewed (all but Arabic and the eight drafts): the scope of the stored
+ *  method-2 sets (scripts/translate/sharh-scope.mjs), which EXPLAIN_LANGS was until add-on 0072-add178 §3.8. */
+export const METHOD2_REVIEWED_LANGS = ALL_LANGS.filter((l) => l !== 'ar' && !(METHOD2_DRAFT_LANGS as readonly string[]).includes(l)) as readonly Lang[]
 export const explainOffered = (code: string): boolean => (EXPLAIN_LANGS as readonly string[]).includes(code)

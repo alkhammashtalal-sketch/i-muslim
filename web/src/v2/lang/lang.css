@@ -397,3 +397,23 @@
   }
 }
 
+
+/* ---------- Tiers of the any-language layer (add-on 0072-add181 §2, §6) ---------- */
+/* Shown on the rows below the first list (the meanings-only languages and the world languages) and in their legend;
+ * the first list keeps its look (CLAUDE.md §8: the welcome page's picker is locked). The same quiet tag as a partial
+ * badge, «كاملة» in the full badge's colours. */
+.lp-badge.lp-tier {
+  background: var(--soft-box);
+  border: 1px solid var(--border);
+  color: var(--lp-muted, var(--muted));
+  font-weight: 500;
+  white-space: normal;
+  max-width: 11em;
+}
+.lp-badge.lp-tier.is-tier-A,
+.lp-badge.lp-tier.is-tier-reviewed {
+  background: var(--green-bg);
+  color: var(--green);
+  border-color: transparent;
+  font-weight: 600;
+}

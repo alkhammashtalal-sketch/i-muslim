@@ -60,8 +60,11 @@ describe('method 2: the stored translations (add-on 0072-add160 §أ2, §أ5)', 
           else {
             expect(r.status).toBe('reviewed')
             // sonnet-independent for the first reviews; opus-independent for salaf batch 1 (decision 39: Opus reviews
-            // what the session model translated)
-            expect(['sonnet-independent', 'opus-independent']).toContain(r.reviewer)
+            // what the session model translated); gpt-oss-independent for the eight drafts' salaf rows (add-on
+            // 0072-add181 §5: the any-language layer's reviewer, by back-translation against the reviewed English,
+            // scripts/anylang/salaf-review.ts), with its back-translation and score
+            expect(['sonnet-independent', 'opus-independent', 'gpt-oss-independent']).toContain(r.reviewer)
+            if (r.reviewer === 'gpt-oss-independent') expect((r as { review?: { back?: string; chrf?: number } }).review?.back, r.id).toBeTruthy()
           }
           expect(r.tr.trim().length).toBeGreaterThan(0)
           expect(r.backTranslation.trim().length).toBeGreaterThan(0)

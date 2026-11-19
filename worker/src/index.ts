@@ -1,5 +1,6 @@
 import pkg from '../package.json'
 import { handleAdmin } from './admin'
+import { handleAnylang } from './anylang/routes'
 import { handleAsbab } from './asbab'
 import { handleAsk } from './ask'
 import { handleLibrary } from './library'
@@ -129,6 +130,8 @@ async function route(request: Request, env: Env): Promise<Response> {
   if (admin) return admin
 
   if (url.pathname === '/api/ask' && request.method === 'POST') return handleAsk(request, env)
+  const anylang = await handleAnylang(request, env, url)
+  if (anylang) return anylang
   const job = await handleJob(request, env, url)
   if (job) return job
   const qfx = await handleQfExtras(request, env, url)
