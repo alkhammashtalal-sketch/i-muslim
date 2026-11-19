@@ -10,6 +10,437 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:37:106",
+   "ar": "إن الأمر بذبح ابنك هو الابتلاء الشاق الذي أبان عن صدق إيمانك.",
+   "sentences": [
+    "Lalle umurnin yanka ɗanka, shĩ ne jarrabãwa mai wahala wadda ta bayyana gaskiyar ĩmãni nãka."
+   ],
+   "text": "Lalle umurnin yanka ɗanka, shĩ ne jarrabãwa mai wahala wadda ta bayyana gaskiyar ĩmãni nãka.",
+   "backSentences": [
+    "Indeed the command to slaughter your son is the hard trial that made clear the truth of your faith."
+   ],
+   "backTranslation": "Indeed the command to slaughter your son is the hard trial that made clear the truth of your faith.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:107",
+   "ar": "واستنقذنا إسماعيل، فجعلنا بديلا عنه كبشًا عظيمًا.",
+   "sentences": [
+    "Kuma Muka ceci Isma'ĩla, sai Muka sanya rago babba maimakonsa."
+   ],
+   "text": "Kuma Muka ceci Isma'ĩla, sai Muka sanya rago babba maimakonsa.",
+   "backSentences": [
+    "And We saved Ismail, so We made a great ram in his place."
+   ],
+   "backTranslation": "And We saved Ismail, so We made a great ram in his place.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:108",
+   "ar": "وأبقينا لإبراهيم ثناءً حسنًا في الأمم بعده.",
+   "sentences": [
+    "Kuma Muka bar wa Ibrãhĩm yabo mai kyau a cikin al'ummai bayansa."
+   ],
+   "text": "Kuma Muka bar wa Ibrãhĩm yabo mai kyau a cikin al'ummai bayansa.",
+   "backSentences": [
+    "And We left for Ibrahim good praise among the nations after him."
+   ],
+   "backTranslation": "And We left for Ibrahim good praise among the nations after him.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:109",
+   "ar": "تحيةٌ لإبراهيم من عند الله، ودعاءٌ له بالسلامة من كل آفة.",
+   "sentences": [
+    "Gaisuwa ga Ibrãhĩm daga wurin Allah, da addu'ã gare shi da aminci daga dukan masĩfa."
+   ],
+   "text": "Gaisuwa ga Ibrãhĩm daga wurin Allah, da addu'ã gare shi da aminci daga dukan masĩfa.",
+   "backSentences": [
+    "A greeting to Ibrahim from Allah, and a prayer for him for safety from every calamity."
+   ],
+   "backTranslation": "A greeting to Ibrahim from Allah, and a prayer for him for safety from every calamity.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:110",
+   "ar": "كما جزينا إبراهيم على طاعته لنا وامتثاله أمرنا، نجزي المحسنين من عبادنا.",
+   "sentences": [
+    "Kamar yadda Muka sãka wa Ibrãhĩm sabõda biyayyarsa gare Mu da bin umurninMu, Munã sãka wa mãsu kyautatãwa daga bãyinMu."
+   ],
+   "text": "Kamar yadda Muka sãka wa Ibrãhĩm sabõda biyayyarsa gare Mu da bin umurninMu, Munã sãka wa mãsu kyautatãwa daga bãyinMu.",
+   "backSentences": [
+    "As We rewarded Ibrahim for his obedience to Us and following Our command, We reward the doers of good from Our servants."
+   ],
+   "backTranslation": "As We rewarded Ibrahim for his obedience to Us and following Our command, We reward the doers of good from Our servants.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:111",
+   "ar": "إنه من عبادنا المؤمنين الذين أعطَوا العبودية حقها.",
+   "sentences": [
+    "“Lalle shĩ, yanã daga bãyinMu mũminai.” [Sũrar As-Saffat 37:111, ma'anar Alƙur'ãni ta Gummi] Mũminai waɗanda suka ba bauta haƙƙinta."
+   ],
+   "text": "“Lalle shĩ, yanã daga bãyinMu mũminai.” [Sũrar As-Saffat 37:111, ma'anar Alƙur'ãni ta Gummi] Mũminai waɗanda suka ba bauta haƙƙinta.",
+   "backSentences": [
+    "“Indeed he is among Our believing servants.” [As-Saffat 37:111, Gummi's translation of the meanings] Believers who gave worship its due."
+   ],
+   "backTranslation": "“Indeed he is among Our believing servants.” [As-Saffat 37:111, Gummi's translation of the meanings] Believers who gave worship its due.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:111",
+     "sura": 37,
+     "aya": 111,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle shĩ, yanã daga bãyinMu mũminai."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:113",
+   "ar": "وأنزلنا عليهما البركة. ومِن ذريتهما من هو مطيع لربه، محسن لنفسه، ومَن هو ظالم لها ظلمًا بيِّنًا بكفره ومعصيته.",
+   "sentences": [
+    "Kuma Muka saukar da albarka a kansu.",
+    "Kuma daga cikin zurriyarsu akwai wanda yake mai biyayya ga Ubangijinsa, mai kyautatãwa ga kansa, kuma akwai wanda yake mai zãlunci ga kansa, zãlunci bayyananne, sabõda kãfircinsa da sãɓãwarsa."
+   ],
+   "text": "Kuma Muka saukar da albarka a kansu. Kuma daga cikin zurriyarsu akwai wanda yake mai biyayya ga Ubangijinsa, mai kyautatãwa ga kansa, kuma akwai wanda yake mai zãlunci ga kansa, zãlunci bayyananne, sabõda kãfircinsa da sãɓãwarsa.",
+   "backSentences": [
+    "And We sent down blessing upon them.",
+    "And among their offspring there is one who is obedient to his Lord, good to himself, and there is one who is unjust to himself, manifest injustice, because of his disbelief and his disobedience."
+   ],
+   "backTranslation": "And We sent down blessing upon them. And among their offspring there is one who is obedient to his Lord, good to himself, and there is one who is unjust to himself, manifest injustice, because of his disbelief and his disobedience.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:114",
+   "ar": "ولقد مننَّا على موسى وهارون بالنبوة والرسالة، ونجيناهما وقومهما من الغرق، وما كانوا فيه من عبودية ومَذلَّة.",
+   "sentences": [
+    "“Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna.” [Sũrar As-Saffat 37:114, ma'anar Alƙur'ãni ta Gummi] Ni'imar ita ce annabci da manzanci, kuma Muka tsĩrar da su, su da mutãnensu, daga nutsewa, da abin da suka kasance a cikinsa na bauta da wulãkanci."
+   ],
+   "text": "“Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna.” [Sũrar As-Saffat 37:114, ma'anar Alƙur'ãni ta Gummi] Ni'imar ita ce annabci da manzanci, kuma Muka tsĩrar da su, su da mutãnensu, daga nutsewa, da abin da suka kasance a cikinsa na bauta da wulãkanci.",
+   "backSentences": [
+    "“Indeed, We showed favour to Moses and Aaron.” [As-Saffat 37:114, Gummi's translation of the meanings] The favour is prophethood and messengership, and We saved them, them and their people, from drowning, and from what they were in of servitude and humiliation."
+   ],
+   "backTranslation": "“Indeed, We showed favour to Moses and Aaron.” [As-Saffat 37:114, Gummi's translation of the meanings] The favour is prophethood and messengership, and We saved them, them and their people, from drowning, and from what they were in of servitude and humiliation.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:114",
+     "sura": 37,
+     "aya": 114,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:115",
+   "ar": "ولقد مننَّا على موسى وهارون بالنبوة والرسالة، ونجيناهما وقومهما من الغرق، وما كانوا فيه من عبودية ومَذلَّة.",
+   "sentences": [
+    "“Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna.” [Sũrar As-Saffat 37:114, ma'anar Alƙur'ãni ta Gummi] Ni'imar ita ce annabci da manzanci, kuma Muka tsĩrar da su, su da mutãnensu, daga nutsewa, da abin da suka kasance a cikinsa na bauta da wulãkanci."
+   ],
+   "text": "“Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna.” [Sũrar As-Saffat 37:114, ma'anar Alƙur'ãni ta Gummi] Ni'imar ita ce annabci da manzanci, kuma Muka tsĩrar da su, su da mutãnensu, daga nutsewa, da abin da suka kasance a cikinsa na bauta da wulãkanci.",
+   "backSentences": [
+    "“Indeed, We showed favour to Moses and Aaron.” [As-Saffat 37:114, Gummi's translation of the meanings] The favour is prophethood and messengership, and We saved them, them and their people, from drowning, and from what they were in of servitude and humiliation."
+   ],
+   "backTranslation": "“Indeed, We showed favour to Moses and Aaron.” [As-Saffat 37:114, Gummi's translation of the meanings] The favour is prophethood and messengership, and We saved them, them and their people, from drowning, and from what they were in of servitude and humiliation.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:114",
+     "sura": 37,
+     "aya": 114,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:116",
+   "ar": "ونصرناهم، فكانت لهم العزة والنصرة والغلبة على فرعون وآله.",
+   "sentences": [
+    "Kuma Muka taimake su, sai suka sãmi ɗaukaka da taimako da rinjãya a kan Fir'auna da mutãnensa."
+   ],
+   "text": "Kuma Muka taimake su, sai suka sãmi ɗaukaka da taimako da rinjãya a kan Fir'auna da mutãnensa.",
+   "backSentences": [
+    "And We helped them, so they obtained honour, help and victory over Pharaoh and his people."
+   ],
+   "backTranslation": "And We helped them, so they obtained honour, help and victory over Pharaoh and his people.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:117",
+   "ar": "وآتيناهما التوراة البينة، وهديناهما الطريق المستقيم الذي لا اعوجاج فيه، وهو الإسلام دين الله الذي ابتعث به أنبياءه، وأبقينا لهما ثناءً حسنًا وذكرًا جميلا فيمن بعدهما.",
+   "sentences": [
+    "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu."
+   ],
+   "text": "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu.",
+   "backSentences": [
+    "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them."
+   ],
+   "backTranslation": "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:118",
+   "ar": "وآتيناهما التوراة البينة، وهديناهما الطريق المستقيم الذي لا اعوجاج فيه، وهو الإسلام دين الله الذي ابتعث به أنبياءه، وأبقينا لهما ثناءً حسنًا وذكرًا جميلا فيمن بعدهما.",
+   "sentences": [
+    "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu."
+   ],
+   "text": "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu.",
+   "backSentences": [
+    "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them."
+   ],
+   "backTranslation": "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:119",
+   "ar": "وآتيناهما التوراة البينة، وهديناهما الطريق المستقيم الذي لا اعوجاج فيه، وهو الإسلام دين الله الذي ابتعث به أنبياءه، وأبقينا لهما ثناءً حسنًا وذكرًا جميلا فيمن بعدهما.",
+   "sentences": [
+    "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu."
+   ],
+   "text": "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu.",
+   "backSentences": [
+    "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them."
+   ],
+   "backTranslation": "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:120",
+   "ar": "تحيةٌ لموسى وهارون من عند الله، وثناءٌ ودعاءٌ لهما بالسلامة من كل آفة، كما جزيناهما الجزاء الحسن نجزي المحسنين من عبادنا المخلصين لنا بالصدق والإيمان والعمل. إنهما من عبادنا الراسخين في الإيمان.",
+   "sentences": [
+    "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki.",
+    "Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni."
+   ],
+   "text": "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki. Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni.",
+   "backSentences": [
+    "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action.",
+    "Indeed they are among Our servants who are firmly established in faith."
+   ],
+   "backTranslation": "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action. Indeed they are among Our servants who are firmly established in faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:121",
+   "ar": "تحيةٌ لموسى وهارون من عند الله، وثناءٌ ودعاءٌ لهما بالسلامة من كل آفة، كما جزيناهما الجزاء الحسن نجزي المحسنين من عبادنا المخلصين لنا بالصدق والإيمان والعمل. إنهما من عبادنا الراسخين في الإيمان.",
+   "sentences": [
+    "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki.",
+    "Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni."
+   ],
+   "text": "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki. Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni.",
+   "backSentences": [
+    "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action.",
+    "Indeed they are among Our servants who are firmly established in faith."
+   ],
+   "backTranslation": "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action. Indeed they are among Our servants who are firmly established in faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:122",
+   "ar": "تحيةٌ لموسى وهارون من عند الله، وثناءٌ ودعاءٌ لهما بالسلامة من كل آفة، كما جزيناهما الجزاء الحسن نجزي المحسنين من عبادنا المخلصين لنا بالصدق والإيمان والعمل. إنهما من عبادنا الراسخين في الإيمان.",
+   "sentences": [
+    "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki.",
+    "Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni."
+   ],
+   "text": "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki. Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni.",
+   "backSentences": [
+    "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action.",
+    "Indeed they are among Our servants who are firmly established in faith."
+   ],
+   "backTranslation": "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action. Indeed they are among Our servants who are firmly established in faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:123",
+   "ar": "وإن عبدنا إلياس لمن الذين أكرمناهم بالنبوة والرسالة، إذ قال لقومه من بني إسرائيل: اتقوا الله وحده وخافوه، ولا تشركوا معه غيره، كيف تعبدون صنمًا، وتتركون عبادة الله أحسن الخالقين، وهو ربكم الذي خلقكم، وخلق آباءكم الماضين قبلكم؟",
+   "sentences": [
+    "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?"
+   ],
+   "text": "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?",
+   "backSentences": [
+    "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?"
+   ],
+   "backTranslation": "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:124",
+   "ar": "وإن عبدنا إلياس لمن الذين أكرمناهم بالنبوة والرسالة، إذ قال لقومه من بني إسرائيل: اتقوا الله وحده وخافوه، ولا تشركوا معه غيره، كيف تعبدون صنمًا، وتتركون عبادة الله أحسن الخالقين، وهو ربكم الذي خلقكم، وخلق آباءكم الماضين قبلكم؟",
+   "sentences": [
+    "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?"
+   ],
+   "text": "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?",
+   "backSentences": [
+    "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?"
+   ],
+   "backTranslation": "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:125",
+   "ar": "وإن عبدنا إلياس لمن الذين أكرمناهم بالنبوة والرسالة، إذ قال لقومه من بني إسرائيل: اتقوا الله وحده وخافوه، ولا تشركوا معه غيره، كيف تعبدون صنمًا، وتتركون عبادة الله أحسن الخالقين، وهو ربكم الذي خلقكم، وخلق آباءكم الماضين قبلكم؟",
+   "sentences": [
+    "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?"
+   ],
+   "text": "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?",
+   "backSentences": [
+    "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?"
+   ],
+   "backTranslation": "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:126",
+   "ar": "وإن عبدنا إلياس لمن الذين أكرمناهم بالنبوة والرسالة، إذ قال لقومه من بني إسرائيل: اتقوا الله وحده وخافوه، ولا تشركوا معه غيره، كيف تعبدون صنمًا، وتتركون عبادة الله أحسن الخالقين، وهو ربكم الذي خلقكم، وخلق آباءكم الماضين قبلكم؟",
+   "sentences": [
+    "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?"
+   ],
+   "text": "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?",
+   "backSentences": [
+    "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?"
+   ],
+   "backTranslation": "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:37:127",
    "ar": "فكذب قوم إلياس نبيهم، فليجمعنهم الله يوم القيامة للحساب والعقاب، إلا عباد الله الذين أخلصوا دينهم لله، فإنهم ناجون من عذابه.",
    "sentences": [
