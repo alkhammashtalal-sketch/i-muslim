@@ -2070,6 +2070,29 @@ function iznikRosette(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: 
   ctx.fill()
   ctx.restore()
 }
+/** The verse rosette of Kufic Qurans (add-on 0072-add190 §1): a gold disc in a ring, red and green dots round it. */
+function kuficRosette(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: number) {
+  ctx.save()
+  for (let k = 0; k < 8; k++) {
+    const a = (k * Math.PI) / 4
+    ctx.beginPath()
+    ctx.arc(cx + Math.cos(a) * r * 1.02, cy + Math.sin(a) * r * 1.02, r * 0.16, 0, Math.PI * 2)
+    ctx.fillStyle = k % 2 ? '#3f6b3a' : '#a8402c'
+    ctx.fill()
+  }
+  ctx.beginPath()
+  ctx.arc(cx, cy, r * 0.72, 0, Math.PI * 2)
+  ctx.fillStyle = '#d4a63c'
+  ctx.fill()
+  ctx.lineWidth = Math.max(1.2, r * 0.1)
+  ctx.strokeStyle = '#8a6420'
+  ctx.stroke()
+  ctx.beginPath()
+  ctx.arc(cx, cy, r * 0.32, 0, Math.PI * 2)
+  ctx.fillStyle = '#f3dc8e'
+  ctx.fill()
+  ctx.restore()
+}
 /** «تذهيب»'s ink and halo (add-on 0072-add184 §3): a darker ink, and round its letters a light gold halo so faint it is
  *  not seen as a shadow, parting them from the gold leaf's grain. */
 const TADHHIB_INK = '#1c1206'
@@ -2094,7 +2117,17 @@ const iznikSep = (ctx: CanvasRenderingContext2D, cx: number, y: number) => {
   fadeRules(ctx, cx, y, 120, 24, IZNIK_INK.rule)
   iznikRosette(ctx, cx, y, 13)
 }
+/** «كوفي»'s inks: its own ink, the kicker a gold brown (add-on 0072-add190 §1). */
+const KUFIC_INK = { ink: '#3b2717', gold: '#5c3c0f', rule: '#b08a3e' }
+/** The separator of Kufic Qurans: two fading gold rules and the verse rosette (add-on 0072-add190 §1). */
+const kuficSep = (ctx: CanvasRenderingContext2D, cx: number, y: number) => {
+  fadeRules(ctx, cx, y, 120, 22, KUFIC_INK.rule)
+  kuficRosette(ctx, cx, y, 11)
+}
 const COVER_ILL: Partial<Record<Style, CoverIll>> = {
+  // add-on 0072-add190 §1, §3: no number in the head («مسلم» stays); the kicker in Markazi bold, gold brown; the title in
+  // Reem Kufi (the elegant one) about three times larger, the separator under it; the block in the inner frame's middle
+  kufic: { title: FACES.reem, kick: FACES.markaziB, titleMax: 128, lines: 2, kickPx: 42, ink: KUFIC_INK.ink, small: KUFIC_INK.gold, under: { h: 60, draw: kuficSep } },
   // add-on 0072-add189 §1: a small rosette over the kicker, the title on two large lines (about two and a half times),
   // the separator, «مسلم»; no number
   iznik: { titleMax: 112, lines: 2, kickPx: 40, appPx: 36, ink: IZNIK_INK.ink, small: IZNIK_INK.turq, top: { h: 70, draw: (ctx, cx, cy) => iznikRosette(ctx, cx, cy, 24) }, under: { h: 56, draw: iznikSep } },
@@ -2380,6 +2413,8 @@ function heroPlan(ctx: CanvasRenderingContext2D, d: Spec, b: Extract<Block, { ki
   const gapBy = (cfg.gapBy ?? 18) * k
   const gapSrc = (cfg.gapSrc ?? 6) * k
   const words = b.text.trim().split(/\s+/)
+  // a face whose words are set further apart is measured so (add-on 0072-add190 §2)
+  const spaced = !!cfg.wordSpacing && 'wordSpacing' in ctx
   const fill = cfg.fill * frameH
   const sizes: number[] = []
   for (let px = Math.round(max); px > base + 1e-9; px -= 2) sizes.push(px)
@@ -2389,6 +2424,7 @@ function heroPlan(ctx: CanvasRenderingContext2D, d: Spec, b: Extract<Block, { ki
     const limit = px > base + 1e-9 ? Math.min(room, fill) : room
     const qFont = fontOf(qFace, px)
     ctx.font = qFont
+    if (spaced) ctx.wordSpacing = `${(cfg.wordSpacing! * px).toFixed(1)}px`
     // a short saying on fewer lines than the round's (its words two to a line at the most)
     const most = Math.max(1, Math.min(cfg.lines[1], Math.ceil(words.length / 2)))
     for (let n = Math.min(cfg.lines[0], most); n <= most; n++) {
@@ -2396,10 +2432,14 @@ function heroPlan(ctx: CanvasRenderingContext2D, d: Spec, b: Extract<Block, { ki
       if (!cut) continue
       const qLh = clearLh(qFont, cut.lines, pxIn(qFont) * (cfg.lh ?? 1.6), 'center', LINE_GAP)
       const h = extra + cut.lines.length * qLh + cfg.sepH * k + (by.length ? gapBy + by.length * byLh : 0) + gapSrc + src.length * srcLh
-      if (h <= limit) return { qFont, q: cut.lines, qLh, byFont, by, byLh, srcFont, src, srcLh, h, cfg, gapBy, gapSrc }
+      if (h <= limit) {
+        if (spaced) ctx.wordSpacing = '0px'
+        return { qFont, q: cut.lines, qLh, byFont, by, byLh, srcFont, src, srcLh, h, cfg, gapBy, gapSrc }
+      }
       break
     }
   }
+  if (spaced) ctx.wordSpacing = '0px'
   return null
 }
 
@@ -2432,6 +2472,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add190 §2-§4: three even lines in Reem Kufi with its words further apart (0.28 of the size), the
+  // rosette's separator, the by-line and the source in Markazi bold, larger, the source on two lines; the head as it is
+  kufic: { max: 66, lines: [3, 4], fill: 1, lh: 1.6, qFace: FACES.reem, wordSpacing: 0.28, byPx: 44, srcPx: 34, byFace: FACES.markaziB, srcFace: FACES.markaziB, sepH: 58, gapBy: 0, gapSrc: 4, ink: { quote: KUFIC_INK.ink, by: KUFIC_INK.ink, src: KUFIC_INK.ink }, sep: kuficSep, head: { face: FACES.markaziB, px: 38, ink: KUFIC_INK.gold, gap: 8 } },
   // add-on 0072-add189 §2, §3: three even lines («من» with «الخير»), the rosette's separator, the by-line, the source on
   // two lines in a light blue, «مسلم» and the number under them
   iznik: { max: 68, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 52, gapBy: 0, gapSrc: 4, ink: { quote: IZNIK_INK.ink, by: IZNIK_INK.ink, src: IZNIK_INK.src }, sep: iznikSep, head: { face: FACES.sheh, px: 38, ink: IZNIK_INK.turq, gap: 6 }, foot: { face: FACES.sheh, px: 34, ink: IZNIK_INK.turq } },
