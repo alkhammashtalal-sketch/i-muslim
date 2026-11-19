@@ -11,12 +11,14 @@
    "ident": true
   },
   "ran": {
-   "last": "2026-11-19T11:34:48.213Z",
+   "last": "2026-11-19T13:12:17.291Z",
    "firstOfThisRun": "2026-11-19T11:08:05.757Z",
    "pacePerMinuteMax": 6,
    "requestsThisRun": 0,
-   "requests_quality-results.part0.json": 12,
-   "requests_quality-results.part1.json": 9
+   "requests_quality-results.part0.json": 27,
+   "requests_quality-results.part1.json": 29,
+   "requests_quality-results.part2.json": 122,
+   "requests_quality-results.part3.json": 122
   }
  },
  "counts": {
@@ -24,11 +26,11 @@
   "A": 24,
   "B": 5,
   "C": 174,
-  "listedA": 2,
+  "listedA": 18,
   "listedB": 2,
-  "listedC": 12,
+  "listedC": 60,
   "candidates": 203,
-  "listedBeyond32": 16
+  "listedBeyond32": 80
  },
  "langs": [
   {
@@ -871,8 +873,8 @@
    "origin": "sources",
    "quality": {
     "pass": false,
-    "score": 0,
-    "why": "review: wrong item count",
+    "score": 0.247,
+    "why": "reviewer named kbd",
     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
     "reviewer": "@cf/openai/gpt-oss-120b"
    },
@@ -949,8 +951,8 @@
    "origin": "sources",
    "quality": {
     "pass": false,
-    "score": 0,
-    "why": "translate failed: bad_json",
+    "score": 0.097,
+    "why": "reviewer named mev",
     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
     "reviewer": "@cf/openai/gpt-oss-120b"
    },
@@ -1105,8 +1107,8 @@
    "origin": "sources",
    "quality": {
     "pass": false,
-    "score": 0,
-    "why": "review failed: bad_json",
+    "score": 0.195,
+    "why": "mean chrF 0.195",
     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
     "reviewer": "@cf/openai/gpt-oss-120b"
    },
@@ -1315,8 +1317,8 @@
    "origin": "sources",
    "quality": {
     "pass": false,
-    "score": 0,
-    "why": "translate failed: bad_json",
+    "score": 0.125,
+    "why": "reviewer named mos",
     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
     "reviewer": "@cf/openai/gpt-oss-120b"
    },
@@ -1735,7 +1737,13 @@
    "islamhouse": 25,
    "support": "mdh",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.357,
+    "why": "reviewer named kap",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -1781,8 +1789,14 @@
    "islamhouse": 4,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.728,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "ka",
@@ -1801,8 +1815,14 @@
    "islamhouse": 94,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.581,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "kbd",
@@ -1821,7 +1841,13 @@
    "islamhouse": 126,
    "support": "ru",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.208,
+    "why": "mean chrF 0.208",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -1841,7 +1867,13 @@
    "islamhouse": null,
    "support": "fr",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.076,
+    "why": "reviewer named dag",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -1861,7 +1893,13 @@
    "islamhouse": 5,
    "support": "sw",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.254,
+    "why": "mean chrF 0.254",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -1881,8 +1919,14 @@
    "islamhouse": 406,
    "support": "ru",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.59,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "km",
@@ -1904,8 +1948,14 @@
    "islamhouse": 73,
    "support": "km",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.63,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "kmr",
@@ -1924,8 +1974,14 @@
    "islamhouse": 62,
    "support": "tr",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.675,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "kn",
@@ -1946,8 +2002,14 @@
    "islamhouse": 159,
    "support": "kn",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.606,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "ko",
@@ -1966,7 +2028,13 @@
    "islamhouse": 172,
    "support": "en",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.45,
+    "why": "mean chrF 0.45",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -1986,7 +2054,13 @@
    "islamhouse": 3,
    "support": "ur",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.432,
+    "why": "mean chrF 0.432",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2006,7 +2080,13 @@
    "islamhouse": 6,
    "support": "ru",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.502,
+    "why": "reviewer named crh",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2028,8 +2108,14 @@
    "islamhouse": 107,
    "support": "ky",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.593,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "lg",
@@ -2048,7 +2134,13 @@
    "islamhouse": 476,
    "support": "en",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.444,
+    "why": "mean chrF 0.444",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2070,7 +2162,13 @@
    "islamhouse": 22,
    "support": "ln",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.327,
+    "why": "mean chrF 0.327",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2090,7 +2188,13 @@
    "islamhouse": 56,
    "support": "th",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2112,8 +2216,14 @@
    "islamhouse": 38,
    "support": "lt",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.657,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "luy",
@@ -2132,7 +2242,13 @@
    "islamhouse": 1,
    "support": "sw",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.288,
+    "why": "reviewer named lun",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2152,8 +2268,14 @@
    "islamhouse": 5,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.667,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "mdh",
@@ -2174,7 +2296,13 @@
    "islamhouse": 78,
    "support": "mdh",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.36,
+    "why": "reviewer named kap",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2194,7 +2322,13 @@
    "islamhouse": 7,
    "support": "en",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2214,8 +2348,14 @@
    "islamhouse": 50,
    "support": "fr",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.641,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "mg",
@@ -2234,8 +2374,14 @@
    "islamhouse": 51,
    "support": "fr",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.667,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "mk",
@@ -2256,8 +2402,14 @@
    "islamhouse": 37,
    "support": "mk",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.665,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "mn",
@@ -2276,8 +2428,14 @@
    "islamhouse": 5,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.557,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "mnk",
@@ -2296,7 +2454,13 @@
    "islamhouse": 191,
    "support": "en",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.128,
+    "why": "reviewer named men",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2318,7 +2482,13 @@
    "islamhouse": 127,
    "support": "mos",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.175,
+    "why": "reviewer named ses",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2338,8 +2508,14 @@
    "islamhouse": 20,
    "support": "hi",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.653,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "my",
@@ -2358,8 +2534,14 @@
    "islamhouse": 25,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.572,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "ne",
@@ -2378,8 +2560,14 @@
    "islamhouse": 272,
    "support": "hi",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.633,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "nl",
@@ -2400,8 +2588,14 @@
    "islamhouse": 513,
    "support": "nl",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.768,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "no",
@@ -2420,8 +2614,14 @@
    "islamhouse": 54,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.731,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "nqo",
@@ -2442,7 +2642,13 @@
    "islamhouse": 10,
    "support": "nqo",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.146,
+    "why": "mean chrF 0.146",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2462,8 +2668,14 @@
    "islamhouse": 20,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.548,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "om",
@@ -2485,7 +2697,13 @@
    "islamhouse": 1002,
    "support": "om",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.553,
+    "why": "14/20 strings at chrF ≥ 0.4",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2505,8 +2723,14 @@
    "islamhouse": 3,
    "support": "hi",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.601,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "pa",
@@ -2527,8 +2751,14 @@
    "islamhouse": 15,
    "support": "pa",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.678,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "pl",
@@ -2547,8 +2777,14 @@
    "islamhouse": 60,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.73,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "prs",
@@ -2567,8 +2803,14 @@
    "islamhouse": 49,
    "support": "fa",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.673,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "qu",
@@ -2587,7 +2829,13 @@
    "islamhouse": 27,
    "support": "es",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.295,
+    "why": "mean chrF 0.295",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2607,7 +2855,13 @@
    "islamhouse": 814,
    "support": "bn",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.526,
+    "why": "reviewer named bn",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2629,7 +2883,13 @@
    "islamhouse": 32,
    "support": "rn",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.548,
+    "why": "reviewer named rw",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2651,8 +2911,14 @@
    "islamhouse": 269,
    "support": "ro",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.712,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "rw",
@@ -2673,8 +2939,14 @@
    "islamhouse": 123,
    "support": "rw",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.554,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "sat",
@@ -2693,7 +2965,13 @@
    "islamhouse": null,
    "support": "hi",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.174,
+    "why": "mean chrF 0.174",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2713,8 +2991,14 @@
    "islamhouse": 13,
    "support": "ur",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.672,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "sg",
@@ -2733,7 +3017,13 @@
    "islamhouse": 43,
    "support": "fr",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.129,
+    "why": "reviewer named kg",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2755,8 +3045,14 @@
    "islamhouse": 429,
    "support": "si",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.627,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "sk",
@@ -2775,8 +3071,14 @@
    "islamhouse": 16,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.658,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "sl",
@@ -2795,8 +3097,14 @@
    "islamhouse": 24,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.679,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "sn",
@@ -2815,8 +3123,14 @@
    "islamhouse": 25,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.605,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "snk",
@@ -2835,7 +3149,13 @@
    "islamhouse": 330,
    "support": "fr",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.207,
+    "why": "reviewer named mev",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2858,8 +3178,14 @@
    "islamhouse": 691,
    "support": "sq",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.69,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "sr",
@@ -2880,8 +3206,14 @@
    "islamhouse": 491,
    "support": "sr",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.638,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "st",
@@ -2900,8 +3232,14 @@
    "islamhouse": 23,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.531,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "sv",
@@ -2922,8 +3260,14 @@
    "islamhouse": 89,
    "support": "sv",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.745,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "swb",
@@ -2942,7 +3286,13 @@
    "islamhouse": 4,
    "support": "fr",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.569,
+    "why": "reviewer named sw",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -2964,8 +3314,14 @@
    "islamhouse": 418,
    "support": "te",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.606,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "tg",
@@ -2986,8 +3342,14 @@
    "islamhouse": 1082,
    "support": "tg",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.638,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "ti",
@@ -3006,7 +3368,13 @@
    "islamhouse": 1028,
    "support": "am",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.412,
+    "why": "mean chrF 0.412",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3026,7 +3394,13 @@
    "islamhouse": 58,
    "support": "ru",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.539,
+    "why": "14/20 strings at chrF ≥ 0.4",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3046,7 +3420,13 @@
    "islamhouse": 38,
    "support": "fr",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.3,
+    "why": "reviewer named tzm",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3066,8 +3446,14 @@
    "islamhouse": 68,
    "support": "ru",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.617,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "ug",
@@ -3088,8 +3474,14 @@
    "islamhouse": 801,
    "support": "ug",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.563,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "uk",
@@ -3108,8 +3500,14 @@
    "islamhouse": 240,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.631,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "wo",
@@ -3128,7 +3526,13 @@
    "islamhouse": 294,
    "support": "fr",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.367,
+    "why": "mean chrF 0.367",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3148,7 +3552,13 @@
    "islamhouse": 6,
    "support": "en",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.559,
+    "why": "14/20 strings at chrF ≥ 0.4",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3168,7 +3578,13 @@
    "islamhouse": 4,
    "support": "sw",
    "origin": "sources",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.312,
+    "why": "reviewer named ny",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3188,8 +3604,14 @@
    "islamhouse": 21,
    "support": "en",
    "origin": "sources",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.614,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "jv",
@@ -3208,8 +3630,14 @@
    "islamhouse": null,
    "support": "id",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.602,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "su",
@@ -3228,8 +3656,14 @@
    "islamhouse": null,
    "support": "id",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.636,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "mad",
@@ -3248,7 +3682,13 @@
    "islamhouse": null,
    "support": "id",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.399,
+    "why": "mean chrF 0.399",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3268,7 +3708,13 @@
    "islamhouse": null,
    "support": "id",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.455,
+    "why": "mean chrF 0.455",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3288,7 +3734,13 @@
    "islamhouse": null,
    "support": "id",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.354,
+    "why": "mean chrF 0.354",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3308,7 +3760,13 @@
    "islamhouse": null,
    "support": "id",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.43,
+    "why": "reviewer named mak",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3328,7 +3786,13 @@
    "islamhouse": null,
    "support": "id",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.59,
+    "why": "reviewer named min",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3348,7 +3812,13 @@
    "islamhouse": null,
    "support": "id",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3368,7 +3838,13 @@
    "islamhouse": null,
    "support": "tl",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.465,
+    "why": "reviewer named kap",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3388,7 +3864,13 @@
    "islamhouse": null,
    "support": "mdh",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.342,
+    "why": "reviewer named kap",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3408,8 +3890,14 @@
    "islamhouse": null,
    "support": "tl",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.569,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "hil",
@@ -3428,8 +3916,14 @@
    "islamhouse": null,
    "support": "tl",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.635,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "war",
@@ -3448,8 +3942,14 @@
    "islamhouse": null,
    "support": "tl",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.535,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "azb",
@@ -3468,7 +3968,13 @@
    "islamhouse": null,
    "support": "fa",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.551,
+    "why": "13/20 strings at chrF ≥ 0.4",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3488,7 +3994,13 @@
    "islamhouse": null,
    "support": "fa",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.633,
+    "why": "reviewer named fa",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3508,7 +4020,13 @@
    "islamhouse": null,
    "support": "fa",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.477,
+    "why": "reviewer named fa",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3528,7 +4046,13 @@
    "islamhouse": null,
    "support": "fa",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.612,
+    "why": "reviewer named fa",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3548,7 +4072,13 @@
    "islamhouse": null,
    "support": "tr",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.426,
+    "why": "mean chrF 0.426",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3568,8 +4098,14 @@
    "islamhouse": null,
    "support": "ru",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.637,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "kaa",
@@ -3588,7 +4124,13 @@
    "islamhouse": null,
    "support": "uz",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.582,
+    "why": "reviewer named kk",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3608,7 +4150,13 @@
    "islamhouse": null,
    "support": "ru",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.239,
+    "why": "reviewer named ce",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3628,7 +4176,13 @@
    "islamhouse": null,
    "support": "ru",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3648,7 +4202,13 @@
    "islamhouse": null,
    "support": "ru",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.119,
+    "why": "reviewer named kbd",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3668,7 +4228,13 @@
    "islamhouse": null,
    "support": "ru",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.5,
+    "why": "reviewer named crh",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3688,7 +4254,13 @@
    "islamhouse": null,
    "support": "ru",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.58,
+    "why": "reviewer named kk",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3708,7 +4280,13 @@
    "islamhouse": null,
    "support": "ru",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.115,
+    "why": "mean chrF 0.115",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3728,7 +4306,13 @@
    "islamhouse": null,
    "support": "ur",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.667,
+    "why": "reviewer named ur",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3748,8 +4332,14 @@
    "islamhouse": null,
    "support": "ur",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.663,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "bho",
@@ -3768,8 +4358,14 @@
    "islamhouse": null,
    "support": "hi",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.604,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "mai",
@@ -3788,8 +4384,14 @@
    "islamhouse": null,
    "support": "hi",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.599,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "kok",
@@ -3808,7 +4410,13 @@
    "islamhouse": null,
    "support": "hi",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.487,
+    "why": "reviewer named mr",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3828,7 +4436,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.353,
+    "why": "mean chrF 0.353",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3848,7 +4462,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.383,
+    "why": "reviewer named bo",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3868,7 +4488,13 @@
    "islamhouse": null,
    "support": "fr",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.344,
+    "why": "reviewer named tzm",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3888,7 +4514,13 @@
    "islamhouse": null,
    "support": "fr",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.343,
+    "why": "reviewer named tzm",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3908,7 +4540,13 @@
    "islamhouse": null,
    "support": "ha",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3928,7 +4566,13 @@
    "islamhouse": null,
    "support": "fr",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.356,
+    "why": "reviewer named wo",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3948,7 +4592,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.076,
+    "why": "reviewer named und",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3968,7 +4618,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.601,
+    "why": "reviewer named pcm",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -3988,7 +4644,13 @@
    "islamhouse": null,
    "support": "ha",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4008,7 +4670,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.332,
+    "why": "reviewer named so",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4028,7 +4696,13 @@
    "islamhouse": null,
    "support": "am",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.38,
+    "why": "reviewer named ti",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4048,7 +4722,13 @@
    "islamhouse": null,
    "support": "aa",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.243,
+    "why": "reviewer named so",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4068,7 +4748,13 @@
    "islamhouse": null,
    "support": "am",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.397,
+    "why": "reviewer named ti",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4088,7 +4774,13 @@
    "islamhouse": null,
    "support": "am",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.482,
+    "why": "reviewer named om",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4108,7 +4800,13 @@
    "islamhouse": null,
    "support": "am",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4128,7 +4826,13 @@
    "islamhouse": null,
    "support": "fr",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.2,
+    "why": "reviewer named bm",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4148,7 +4852,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.15,
+    "why": "reviewer named und",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4168,7 +4878,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.128,
+    "why": "reviewer named ibb",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4188,7 +4904,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4208,7 +4930,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.202,
+    "why": "mean chrF 0.202",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4228,7 +4956,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.204,
+    "why": "reviewer named dag",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4248,7 +4982,13 @@
    "islamhouse": null,
    "support": "fr",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.256,
+    "why": "reviewer named ln",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4268,7 +5008,13 @@
    "islamhouse": null,
    "support": "fr",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.305,
+    "why": "reviewer named kik",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4288,7 +5034,13 @@
    "islamhouse": null,
    "support": "pt",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.137,
+    "why": "reviewer named und",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4308,7 +5060,13 @@
    "islamhouse": null,
    "support": "pt",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.232,
+    "why": "reviewer named kg",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4328,7 +5086,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.506,
+    "why": "13/20 strings at chrF ≥ 0.4",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4348,7 +5112,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.473,
+    "why": "mean chrF 0.473",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4368,7 +5138,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.559,
+    "why": "12/20 strings at chrF ≥ 0.4",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4388,7 +5164,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.383,
+    "why": "mean chrF 0.383",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4408,7 +5190,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.53,
+    "why": "11/20 strings at chrF ≥ 0.4",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4428,7 +5216,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.593,
+    "why": "reviewer named zu",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4448,7 +5242,13 @@
    "islamhouse": null,
    "support": "sw",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.095,
+    "why": "reviewer named kng",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4468,7 +5268,13 @@
    "islamhouse": null,
    "support": "sw",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.225,
+    "why": "reviewer named ki",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4488,7 +5294,13 @@
    "islamhouse": null,
    "support": "sw",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.207,
+    "why": "mean chrF 0.207",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4508,7 +5320,13 @@
    "islamhouse": null,
    "support": "sw",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.193,
+    "why": "reviewer named lu",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4528,7 +5346,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.344,
+    "why": "reviewer named lg",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4548,7 +5372,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.197,
+    "why": "reviewer named lu",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4568,7 +5398,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4588,7 +5424,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0,
+    "why": "translate failed: bad_json",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4608,8 +5450,14 @@
    "islamhouse": null,
    "support": "ru",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.671,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "mt",
@@ -4628,8 +5476,14 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.702,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "ca",
@@ -4648,8 +5502,14 @@
    "islamhouse": null,
    "support": "es",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.687,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "eu",
@@ -4668,8 +5528,14 @@
    "islamhouse": null,
    "support": "es",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.673,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "gl",
@@ -4688,8 +5554,14 @@
    "islamhouse": null,
    "support": "es",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.725,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "cy",
@@ -4708,8 +5580,14 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.687,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "ga",
@@ -4728,8 +5606,14 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.674,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "gd",
@@ -4748,8 +5632,14 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.633,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "lb",
@@ -4768,8 +5658,14 @@
    "islamhouse": null,
    "support": "de",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.694,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "fy",
@@ -4788,8 +5684,14 @@
    "islamhouse": null,
    "support": "nl",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.703,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "br",
@@ -4808,7 +5710,13 @@
    "islamhouse": null,
    "support": "fr",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.608,
+    "why": "14/20 strings at chrF ≥ 0.4",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4828,8 +5736,14 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.611,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "yi",
@@ -4848,7 +5762,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.169,
+    "why": "mean chrF 0.169",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4868,7 +5788,13 @@
    "islamhouse": null,
    "support": "es",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.402,
+    "why": "mean chrF 0.402",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4888,7 +5814,13 @@
    "islamhouse": null,
    "support": "es",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.577,
+    "why": "reviewer named es",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4908,7 +5840,13 @@
    "islamhouse": null,
    "support": "es",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.264,
+    "why": "mean chrF 0.264",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4928,8 +5866,14 @@
    "islamhouse": null,
    "support": "es",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.703,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "to",
@@ -4948,7 +5892,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.447,
+    "why": "mean chrF 0.447",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4968,7 +5918,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.547,
+    "why": "14/20 strings at chrF ≥ 0.4",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -4988,7 +5944,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.375,
+    "why": "mean chrF 0.375",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -5008,8 +5970,14 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.568,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "ty",
@@ -5028,7 +5996,13 @@
    "islamhouse": null,
    "support": "fr",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.405,
+    "why": "mean chrF 0.405",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -5048,7 +6022,13 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
+   "quality": {
+    "pass": false,
+    "score": 0.466,
+    "why": "mean chrF 0.466",
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
    "listed": false
   },
   {
@@ -5068,8 +6048,14 @@
    "islamhouse": null,
    "support": "en",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.566,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   },
   {
    "code": "yue",
@@ -5088,8 +6074,14 @@
    "islamhouse": null,
    "support": "zh",
    "origin": "extra",
-   "quality": null,
-   "listed": false
+   "quality": {
+    "pass": true,
+    "score": 0.567,
+    "why": null,
+    "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "reviewer": "@cf/openai/gpt-oss-120b"
+   },
+   "listed": true
   }
  ]
 }
