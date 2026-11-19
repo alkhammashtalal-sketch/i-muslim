@@ -1,0 +1,2401 @@
+{
+ "lang": "es",
+ "tag": "es",
+ "label": "ترجمة آلية",
+ "sources": {
+  "عبد الرحمن بن ناصر السعدي": "ʿAbd ar-Raḥmān ibn Nāṣir as-Saʿdī",
+  "ابن كثير": "Ibn Kathīr",
+  "محمد بن صالح العثيمين": "Muḥammad ibn Ṣāliḥ al-ʿUthaymīn",
+  "ابن جرير الطبري": "Ibn Jarīr aṭ-Ṭabarī",
+  "شارح موسوعة الأحاديث النبوية": "El comentarista de la Enciclopedia de los hadices proféticos",
+  "تفسير أسماء الله الحسنى": "Comentario sobre los nombres más bellos de Al-lah",
+  "تيسير الكريم الرحمن في تفسير كلام المنان": "Taysīr al-Karīm ar-Raḥmān fī Tafsīr Kalām al-Mannān",
+  "تفسير القرآن العظيم": "Tafsīr al-Qurʾān al-ʿAẓīm",
+  "موسوعة الأحاديث النبوية": "Enciclopedia de los hadices proféticos",
+  "القواعد المثلى في صفات الله وأسمائه الحسنى": "Las reglas excelentes sobre los atributos y los nombres más bellos de Al-lah",
+  "جامع البيان عن تأويل آي القرآن": "Jāmiʿ al-Bayān sobre la interpretación de los versículos del Corán"
+ },
+ "names": {
+  "1": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "As-Samad significa el Señor perfecto y el amo, el Grande, que no dejó atributo de perfección sin poseerlo, descrito en su grado más alto y en su plenitud."
+    },
+    "meaning.1": {
+     "tr": "As-Samad es Aquel hacia quien se vuelven todas las criaturas en todas sus necesidades y condiciones."
+    },
+    "meaning.2": {
+     "tr": "Al-lah, As-Samad, es decir, Aquel a quien se recurre en todas las necesidades. La gente del mundo de arriba y del mundo de abajo tiene una necesidad extrema de Él; le piden lo que necesitan y se vuelven hacia Él en sus asuntos importantes."
+    },
+    "meaning.3": {
+     "tr": "Ikrima dijo, de Ibn Abbas: significa Aquel hacia quien las criaturas se vuelven en sus necesidades y peticiones."
+    },
+    "easy.0": {
+     "tr": "As-Samad es Aquel a quien acuden todas las criaturas en todas sus necesidades.",
+     "basis": {
+      "tr": "As-Samad es Aquel hacia quien se vuelven todas las criaturas en todas sus necesidades y condiciones."
+     }
+    },
+    "easy.1": {
+     "tr": "Él es perfecto en todos Sus atributos: los corazones no pueden abarcar Sus atributos y las lenguas no pueden describirlos.",
+     "basis": {
+      "tr": "de modo que las criaturas no pueden abarcar con sus corazones ni siquiera una parte de esos atributos, ni expresarlos con sus lenguas"
+     }
+    },
+    "easy.2": {
+     "tr": "Él se basta a Sí mismo y todas las criaturas lo necesitan en todo estado.",
+     "basis": {
+      "tr": "Él se basta a Sí mismo, mientras que todos los seres lo necesitan por su misma naturaleza"
+     }
+    },
+    "deep.1": {
+     "tr": "Él es As-Samad, hacia quien se vuelven todas las criaturas, buscándolo con humildad, necesidad y dependencia."
+    },
+    "deep.2": {
+     "tr": "porque Él es perfecto en Sus atributos: Al-ʿAlīm, cuya ciencia es perfecta, Al-Halīm, cuya clemencia es perfecta, Ar-Rahīm, cuya misericordia es perfecta y abarca todas las cosas"
+    },
+    "deep.3": {
+     "tr": "El mundo entero se refugia en Él, y Él es perfecto en Su ciencia, Su sabiduría, Su clemencia, Su poder, Su grandeza, Su misericordia y todos Sus demás atributos"
+    },
+    "deep.4": {
+     "tr": "Ali ibn Abi Talha dijo, de Ibn Abbas: es el señor cuya soberanía es perfecta, el noble cuya nobleza es perfecta y el grande cuya grandeza es perfecta"
+    },
+    "deep.6": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "2": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Hafīz es Aquel que preserva lo que creó, cuya ciencia abarca lo que hizo existir, y que protege a Sus allegados del pecado y de la perdición."
+    },
+    "meaning.1": {
+     "tr": "Es benévolo con ellos en sus movimientos y su quietud, y lleva la cuenta de las obras de los siervos y de su retribución. Al-Hafīz comprende dos sentidos."
+    },
+    "meaning.2": {
+     "tr": "«mi Señor es el Protector de todas las cosas», es decir: es testigo y guardián de las palabras y las obras de Sus siervos, y los retribuye por ellas: si es bien, con bien, y si es mal, con mal",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "mi Señor es el Protector de todas las cosas",
+       "source": "quran:11:57",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Hafīz preserva lo que creó, y Su conocimiento abarca todo lo que hizo existir.",
+     "basis": {
+      "tr": "Al-Hafīz es Aquel que preserva lo que creó y cuya ciencia abarca lo que hizo existir"
+     }
+    },
+    "easy.1": {
+     "tr": "Lleva registro de todas las obras de los siervos y luego los retribuye por Su favor y Su justicia.",
+     "basis": {
+      "tr": "El primero: que ha guardado registro de lo que Sus siervos hicieron, de bien y de mal, de obediencia y de desobediencia"
+     }
+    },
+    "easy.2": {
+     "tr": "Protege a Sus siervos de lo que detestan y protege a Sus allegados de lo que daña su fe.",
+     "basis": {
+      "tr": "La segunda clase: Su protección particular de Sus allegados, además de lo anterior, guardándolos de lo que daña su fe o sacude su certeza, como las dudas, las pruebas y los deseos"
+     }
+    },
+    "deep.1": {
+     "tr": "El segundo sentido de Al-Hafīz: que Él, el Altísimo, protege a Sus siervos de todo lo que detestan, y Su protección de Su creación es de dos clases, general y particular"
+    },
+    "deep.2": {
+     "tr": "Según la fe que tiene el siervo, Al-lah lo defiende con Su benevolencia"
+    },
+    "deep.3": {
+     "tr": "Este sentido de Su preservación exige que la ciencia de Al-lah abarque todos los estados de los siervos, los visibles y los ocultos"
+    },
+    "deep.4": {
+     "tr": "Su daño recae solo sobre ustedes: a Al-lah no lo perjudica la desobediencia de los desobedientes ni lo beneficia la obediencia de los obedientes"
+    },
+    "deep.5": {
+     "tr": "Quien quiera la protección de Al-lah que guarde Sus órdenes, Sus prohibiciones y Sus límites, y Al-lah lo protegerá en su persona, su religión, sus bienes y sus hijos.",
+     "basis": {
+      "tr": "es decir: guarda Sus órdenes cumpliéndolas, Sus prohibiciones evitándolas y Sus límites no transgrediéndolos, y Él te protegerá en tu persona, tu religión, tus bienes y tus hijos"
+     }
+    },
+    "deep.6": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "3": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Entre Sus nombres más bellos está Al-Latīf: Aquel cuya ciencia es tan sutil que percibe lo oculto y lo velado, lo que contienen los pechos y lo que la tierra guarda de semillas, que es benévolo con Sus allegados y Sus elegidos, facilitándoles el camino fácil y apartándolos del difícil."
+    },
+    "meaning.1": {
+     "tr": "La sutileza, como atributo Suyo, significa: Aquel que percibe los corazones y los secretos, que conduce a Sus siervos, en especial a los creyentes, hacia lo que les conviene «de maneras que no comprenden», y sin que lo prevean.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "de maneras que no comprenden",
+       "source": "quran:7:182",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Latīf conoce lo más oculto de las cosas, incluso lo que hay en los corazones y las semillas dentro de la tierra.",
+     "basis": {
+      "tr": "Aquel cuya ciencia es tan sutil que percibe lo oculto y lo velado, lo que contienen los pechos y lo que la tierra guarda de semillas"
+     }
+    },
+    "easy.1": {
+     "tr": "Y hace llegar el bien a Sus siervos «de donde menos lo esperaban».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "de donde menos lo esperaban",
+       "source": "quran:16:26",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Aquel que conduce a Sus siervos, en especial a los creyentes, hacia lo que les conviene «de maneras que no comprenden», y sin que lo prevean.",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "de maneras que no comprenden",
+        "source": "quran:7:182",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Puede apartar de Su siervo algo que ama porque le dañaría en su religión, por misericordia hacia él.",
+     "basis": {
+      "tr": "Cuántas veces un siervo ha puesto la mira en un fin de este mundo, un cargo, una autoridad u otro medio amado, y Al-lah lo aparta de ello y lo aparta de él, por misericordia hacia él, para que no le dañe en su religión"
+     }
+    },
+    "deep.1": {
+     "tr": "La misericordia que llega al siervo sin que la sienta, o sin que sienta sus causas, es la benevolencia. Cuando el siervo dice: Oh Latīf, sé benévolo conmigo, o hacia mí, y te pido Tu benevolencia, significa: tómame bajo Tu cuidado especial, con el que se corrigen mis estados visibles y ocultos"
+    },
+    "deep.2": {
+     "tr": "Parte de Su benevolencia con Sus siervos es que fija su sustento según Su conocimiento de lo que más les conviene, y no según sus deseos. Pueden desear una cosa cuando otra es mejor, y Él les decreta lo mejor aunque lo detesten"
+    },
+    "deep.3": {
+     "tr": "Parte de la benevolencia de Al-lah, el Altísimo, con Su siervo es que hace de los pecados con que lo pone a prueba una causa de Su misericordia, abriéndole, cuando ocurren, la puerta del arrepentimiento, la súplica humilde y la súplica ferviente a su Señor"
+    },
+    "deep.4": {
+     "tr": "Reconoció esta gracia y dijo: «Mi Señor es Sutil con quien quiere, y Él todo lo sabe, es Sabio»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Mi Señor es Sutil con quien quiere, y Él todo lo sabe, es Sabio",
+       "source": "quran:12:100",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "y: provéeme, oh Razzāq, y sé benévolo conmigo, oh Latīf, y cosas semejantes"
+    },
+    "deep.6": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "4": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Cura a este enfermo; Tú, glorificado seas, eres Ash-Shāfī; me acerco a Ti por Tu nombre Ash-Shāfī: no hay para el enfermo curación sino Tu curación y Tu bienestar."
+    },
+    "meaning.1": {
+     "tr": "es decir: cuando caigo enfermo, nadie más que Él puede curarme, mediante las causas que decreta y que conducen a ello"
+    },
+    "meaning.2": {
+     "tr": "As-Sayyid, Ash-Shāfī, At-Tayyib"
+    },
+    "easy.0": {
+     "tr": "Ash-Shāfī es Al-lah solo; no hay curación sino Su curación.",
+     "basis": {
+      "tr": "no hay para el enfermo curación sino Tu curación y Tu bienestar"
+     }
+    },
+    "easy.1": {
+     "tr": "El médico y la medicina son causas, y solo benefician con el permiso de Al-lah.",
+     "basis": {
+      "tr": "Ash-Shāfī es Al-lah, el Poderoso y Majestuoso. En cuanto al médico y la medicina, son causas que ni benefician ni perjudican sino con el permiso de Al-lah."
+     }
+    },
+    "easy.2": {
+     "tr": "Abraham, la paz sea con él, dijo: «Cuando enfermo, Él es Quien me cura», atribuyéndose la enfermedad a sí mismo por cortesía.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Cuando enfermo, Él es Quien me cura",
+       "source": "quran:26:80",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Se atribuyó la enfermedad a sí mismo, aunque proviene del decreto de Al-lah, de Su disposición y de Su creación, pero se la atribuyó a sí mismo por cortesía"
+     }
+    },
+    "deep.2": {
+     "tr": "Aliento para quien visita al enfermo a suplicar por él con esta bendita súplica transmitida del Profeta."
+    },
+    "deep.3": {
+     "tr": "Visitar al enfermo es uno de los derechos de los musulmanes unos sobre otros, y es más debido a los parientes que a los demás."
+    },
+    "deep.4": {
+     "tr": "Suplicaba a su Señor por el enfermo: que le quitara la enfermedad, su violencia y su dolor, y le concediera una curación tras la cual no viniera enfermedad"
+    },
+    "deep.5": {
+     "tr": "Parte de la guía del Profeta, la paz y las bendiciones sean con él, era el tratamiento con la ruqya lícita, con el Corán y las buenas súplicas. Hacía la ruqya sobre sí mismo cuando enfermaba, y de igual modo sobre quienes de su familia y de otros se quejaban de un mal."
+    },
+    "deep.6": {
+     "tr": "Así atribuyó el favor a Al-lah, glorificado y exaltado sea, mientras que en la ira se omite el sujeto por cortesía, y atribuyó el extravío a los siervos"
+    },
+    "deep.7": {
+     "tr": "La respuesta: la súplica es adoración, y no se opone a la recompensa ni a la expiación, porque ambas se obtienen con la primera enfermedad y con la paciencia en ella"
+    },
+    "deep.9": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "5": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Wakīl es Aquel que se encarga de la gestión de Sus criaturas con Su ciencia, Su poder perfecto y la amplitud de Su sabiduría, que se encarga de Sus allegados, les facilita el camino fácil, los aparta del difícil y les basta en sus asuntos. A quien lo toma por garante, Él le basta."
+    },
+    "meaning.1": {
+     "tr": "El Altísimo informa de que Él es el creador de todas las cosas, su Señor y su Soberano, que dispone de ellas, y que todo está bajo Su gestión, Su dominio y Su cuidado"
+    },
+    "easy.0": {
+     "tr": "Al-Wakīl gestiona los asuntos de Sus criaturas con Su ciencia, Su poder y Su sabiduría.",
+     "basis": {
+      "tr": "Al-Wakīl es Aquel que se encarga de la gestión de Sus criaturas con Su ciencia, Su poder perfecto y la amplitud de Su sabiduría"
+     }
+    },
+    "easy.1": {
+     "tr": "A quien toma a Al-lah por garante, Él le basta.",
+     "basis": {
+      "tr": "A quien lo toma por garante, Él le basta."
+     }
+    },
+    "easy.2": {
+     "tr": "Su garantía es perfecta: conoce lo que se Le confía, puede hacerlo y lo preserva.",
+     "basis": {
+      "tr": "La garantía perfecta exige que el garante conozca aquello de lo que es garante, abarque sus detalles y tenga poder perfecto sobre ello"
+     }
+    },
+    "deep.1": {
+     "tr": "que Al-lah, el Altísimo, informó sobre Su noble persona que es el creador de todo el mundo, de arriba y de abajo, y que «Él es el Protector de todas las cosas»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es el Protector de todas las cosas",
+       "source": "quran:6:102",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "que se encarga de Sus allegados, les facilita el camino fácil, los aparta del difícil y les basta en sus asuntos"
+    },
+    "deep.3": {
+     "tr": "Su anuncio de que «Él es el Protector de todas las cosas» muestra que Su ciencia abarca todas las cosas, que Su poder para gestionarlas es perfecto, que Su gestión es perfecta y que Su sabiduría, con la que pone cada cosa en su lugar, es perfecta",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es el Protector de todas las cosas",
+       "source": "quran:6:102",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Quien siente que algo le pesa que diga: «Dios es suficiente para nosotros, porque Él es el mejor protector».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dios es suficiente para nosotros, porque Él es el mejor protector",
+       "source": "quran:3:173",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Aliento a pedir ayuda a Al-lah, el Altísimo, a refugiarse en Él y a apresurarse a la obra recta."
+    },
+    "deep.6": {
+     "tr": "El creyente toma las causas y luego confía su asunto a Al-lah, y Él es quien le basta.",
+     "basis": {
+      "tr": "y les basta en sus asuntos. A quien lo toma por garante, Él le basta."
+     }
+    },
+    "deep.8": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "6": {
+   "complete": false,
+   "items": {
+    "meaning.0": {
+     "tr": "Entre Sus nombres, el Altísimo, están Ash-Shākir y Ash-Shakūr: Aquel que agradece la obra poca, sincera, pura y útil, y perdona muchas faltas"
+    },
+    "meaning.1": {
+     "tr": "«Él es Absolvedor, Recompensador»: les perdonó sus malas obras y aceptó de ellos sus pocas buenas obras.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es Absolvedor, Recompensador",
+       "source": "quran:35:30",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "Él es Perdonador, es decir, de sus pecados, y Agradecido de lo poco de sus obras"
+    },
+    "easy.1": {
+     "tr": "«recompensaré todas sus obras»; más aún, Él multiplica esa recompensa muchas veces.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "recompensaré todas sus obras",
+       "source": "quran:18:30",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ],
+     "basis": {
+      "tr": "«recompensaré todas sus obras»; más aún, Él multiplica esa recompensa una y otra vez, sin número ni cuenta",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "recompensaré todas sus obras",
+        "source": "quran:18:30",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Quien renuncia a algo por Al-lah, Al-lah se lo compensa con algo mejor.",
+     "basis": {
+      "tr": "Parte de Su agradecimiento a Su siervo es que quien renuncia a algo por Al-lah, Al-lah se lo compensa con algo mejor"
+     }
+    },
+    "deep.1": {
+     "tr": "Agradecido, pues aceptó de nosotros las buenas obras y las multiplicó, y nos dio de Su favor lo que no alcanzaban ni nuestras obras ni nuestros deseos"
+    },
+    "deep.2": {
+     "tr": "Cuando Su siervo cumple Sus órdenes y se conforma con la obediencia a Él, lo ayuda en ello, lo elogia, lo alaba y lo retribuye con luz, fe y amplitud en su corazón"
+    },
+    "deep.3": {
+     "tr": "Al-lah puede retribuir al siervo por una obra con clases de recompensa de este mundo antes de la recompensa de la otra vida"
+    },
+    "deep.4": {
+     "tr": "Luego, después de eso, llega a la recompensa de la otra vida junto a su Señor, completa y abundante, que estas cosas no han disminuido."
+    },
+    "deep.5": {
+     "tr": "es decir: para que les dé por completo la recompensa de lo que hicieron y se la multiplique con aumentos que nunca imaginaron"
+    },
+    "deep.7": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "7": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Jabbār significa el Altísimo, el Elevado, y significa el Dominador, y significa"
+    },
+    "meaning.1": {
+     "tr": "el Compasivo, Al-Jabbār que repara los corazones quebrantados, al débil y al impotente, y a quien se refugia en Él y se vuelve hacia Él"
+    },
+    "meaning.2": {
+     "tr": "Al-Jabbār es Aquel que ha sometido a todos los siervos, ante quien se someten todas las criaturas, que repara al quebrantado y enriquece al pobre"
+    },
+    "easy.0": {
+     "tr": "Al-Jabbār repara los corazones quebrantados, enriquece al pobre y facilita las cosas al que está en apuros.",
+     "basis": {
+      "tr": "Repara al quebrantado, enriquece al pobre y alivia toda dificultad al que está en apuros"
+     }
+    },
+    "easy.1": {
+     "tr": "Él es el Dominador ante quien todo se somete.",
+     "basis": {
+      "tr": "El segundo sentido: que Él es el Dominador de todo, a quien todo obedece y ante quien todo se humilla."
+     }
+    },
+    "easy.2": {
+     "tr": "Él es el Altísimo, por encima de todo.",
+     "basis": {
+      "tr": "El tercer sentido: que Él es el Altísimo sobre todo"
+     }
+    },
+    "deep.1": {
+     "tr": "Repara al afligido concediéndole firmeza y paciencia, y lo compensa por su desgracia con la mayor recompensa si cumple lo que ella exige"
+    },
+    "deep.2": {
+     "tr": "Repara de manera particular los corazones de quienes se humillan ante Su grandeza y Su majestad, y los corazones de quienes Lo aman, con lo que derrama sobre ellos de clases de honra, de clases de conocimiento y de estados de fe"
+    },
+    "deep.3": {
+     "tr": "También puede entenderse un cuarto sentido: a saber, Al-Mutakabbir, por encima de todo mal e imperfección, por encima de toda semejanza con alguien, y por encima de tener un igual, un opuesto, un homónimo o un asociado en Sus cualidades propias y Sus derechos"
+    },
+    "deep.4": {
+     "tr": "Los corazones de quienes están quebrantados por Su causa, su reparación está cerca. Cuando quien suplica dice: Oh Al-lah, repárame, se refiere a esta reparación, cuya realidad es enmendar al siervo y apartar de él todo lo detestable"
+    },
+    "deep.5": {
+     "tr": "Al-Jabbār, Al-Mutakabbir, es decir: Aquel a quien únicamente conviene el poder que todo lo somete, y la grandeza suprema no conviene sino a Su grandeza"
+    },
+    "deep.6": {
+     "tr": "Al-Mutakabbir es Aquel a quien pertenecen la grandeza suprema y la majestad, que está exento de todos los defectos, de la injusticia y de la iniquidad."
+    },
+    "deep.7": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "8": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Ghafūr es Aquel que no ha cesado de perdonar los pecados y de aceptar el arrepentimiento de todo el que se arrepiente"
+    },
+    "meaning.1": {
+     "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: Aquel que siempre ha sido y siempre será conocido por el perdón y descrito por la indulgencia y el pasar por alto las faltas de Sus siervos."
+    },
+    "meaning.2": {
+     "tr": "«Él es el Absolvedor, el Misericordioso» es decir: el perdón y la misericordia son Sus atributos, dos atributos inherentes a Su ser, de los que Su ser nunca se separa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es el Absolvedor, el Misericordioso",
+       "source": "quran:12:98",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Ghafūr perdona los pecados y acepta el arrepentimiento de todo el que se arrepiente.",
+     "basis": {
+      "tr": "Al-Ghafūr es Aquel que no ha cesado de perdonar los pecados y de aceptar el arrepentimiento de todo el que se arrepiente"
+     }
+    },
+    "easy.1": {
+     "tr": "Que nadie desespere, pues, de la misericordia de Al-lah, por muchos que sean sus pecados.",
+     "basis": {
+      "tr": "«No desesperen de la misericordia de Dios» es decir: no desesperen de ella, y «no se causen perjuicio a ustedes mismos»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "No desesperen de la misericordia de Dios",
+        "source": "quran:39:53",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       },
+       {
+        "kind": "human",
+        "text": "no se causen perjuicio a ustedes mismos",
+        "source": "quran:2:195",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Entre las causas del perdón: el arrepentimiento, la petición de perdón, la fe, la obra recta y el bien hacia la gente.",
+     "basis": {
+      "tr": "Al-lah ha abierto los caminos para obtener Su perdón: el arrepentimiento, la petición de perdón, la fe, la obra recta, el bien hacia los siervos de Al-lah y perdonarlos"
+     }
+    },
+    "deep.1": {
+     "tr": "Este noble versículo es una llamada a todos los pecadores, incrédulos y otros, al arrepentimiento y al regreso, y el anuncio de que «Dios tiene poder para perdonar todos los pecados» para quien se arrepiente de ellos y se aparta de ellos",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dios tiene poder para perdonar todos los pecados",
+       "source": "quran:39:53",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "y la fuerte esperanza en el favor de Al-lah, la buena opinión acerca de Al-lah y otras cosas que Al-lah ha hecho medio para acercarse a Su perdón"
+    },
+    "deep.3": {
+     "tr": "Este versículo no puede entenderse sin arrepentimiento, porque la idolatría no se perdona a quien no se arrepiente de ella"
+    },
+    "deep.4": {
+     "tr": "y sus efectos no han dejado de extenderse en la existencia, llenando todo lo que existe"
+    },
+    "deep.5": {
+     "tr": "Pero conozcan a su Señor por Sus nombres que indican Su generosidad y Su bondad, y sepan que «Dios tiene poder para perdonar todos los pecados»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dios tiene poder para perdonar todos los pecados",
+       "source": "quran:39:53",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.7": {
+     "tr": "Quien suplica dice, por ejemplo: Oh Al-lah, perdóname y ten misericordia de mí, pues Tú eres Al-Ghafūr, Ar-Rahīm"
+    },
+    "deep.8": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "9": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Qarīb, es decir: Él está cerca de todos, y Su cercanía es de dos clases"
+    },
+    "meaning.1": {
+     "tr": "Una cercanía general con todos, por Su conocimiento, Su saber minucioso, Su vigilancia, Su observación y Su abarcarlo todo; y Él está más cerca del ser humano «que su propia vena yugular».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "que su propia vena yugular",
+       "source": "quran:50:16",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "Y una cercanía especial con quienes Lo adoran, Le piden y Le responden, una cercanía que implica amor, auxilio y respaldo en sus movimientos y en su quietud, la respuesta a quienes invocan, la aceptación y la recompensa."
+    },
+    "easy.0": {
+     "tr": "Al-Qarīb está cerca de todos por Su conocimiento y porque lo abarca todo.",
+     "basis": {
+      "tr": "una cercanía general con todos, por Su conocimiento, Su saber minucioso, Su vigilancia, Su observación y Su abarcarlo todo"
+     }
+    },
+    "easy.1": {
+     "tr": "Y está cerca, con una cercanía especial, de quien Lo adora y Lo invoca: lo ama, lo auxilia y le responde.",
+     "basis": {
+      "tr": "y una cercanía especial con quienes Lo adoran, Le piden y Le responden, una cercanía que implica amor y auxilio"
+     }
+    },
+    "easy.2": {
+     "tr": "Por eso Su nombre Al-Qarīb viene junto a Su nombre Al-Mujīb.",
+     "basis": {
+      "tr": "Por eso se une a Su nombre Al-Qarīb Su nombre Al-Mujīb"
+     }
+    },
+    "deep.1": {
+     "tr": "«mi Señor está próximo [cuando Lo invocan] y responde sus súplicas» es decir: cercano a quien Lo invoca, ya sea con una súplica de petición o con una súplica de adoración, y le responde concediéndole lo que pide y aceptando su adoración",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "mi Señor está próximo [cuando Lo invocan] y responde sus súplicas",
+       "source": "quran:11:61",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Esta cercanía Suya es de aquellas cuya realidad no se alcanza a conocer; solo se conocen sus efectos: Su bondad con Su siervo, Su atención hacia él, Su concesión de éxito y Su guía certera, y entre sus efectos están la respuesta a quienes invocan y la recompensa a quienes adoran"
+    },
+    "deep.3": {
+     "tr": "Pidan, pues, Su perdón por lo que cometieron, de incredulidad, de idolatría y de pecados, y abandónenlos, «arrepiéntanse» es decir: vuelvan a Él con un arrepentimiento sincero y un retorno a Él",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "arrepiéntanse",
+       "source": "quran:11:61",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "«mi Señor está próximo [cuando Lo invocan] y responde sus súplicas» como dijo el Altísimo: «Y cuando Mis siervos te pregunten por Mí [¡Oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "mi Señor está próximo [cuando Lo invocan] y responde sus súplicas",
+       "source": "quran:11:61",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "Y cuando Mis siervos te pregunten por Mí [¡Oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca",
+       "source": "quran:2:186",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "10": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-lah es Aquel a quien se adora y se rinde culto, el dueño de la divinidad y de la servidumbre de todas Sus criaturas hacia Él, por los atributos de divinidad con que está descrito, que son los atributos de perfección"
+    },
+    "meaning.1": {
+     "tr": "Y el nombre Al-lah es el que reúne todos los nombres más bellos y los atributos más elevados"
+    },
+    "meaning.2": {
+     "tr": "«Yo soy Al-lah, y no hay más divinidad que Yo» es decir: Al-lah, el que merece la divinidad y está descrito por ella, porque es perfecto en Sus nombres y Sus atributos, único en Sus actos",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yo soy Al-lah, y no hay más divinidad que Yo",
+       "source": "quran:20:14",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-lah es Aquel a quien se adora, a quien los corazones veneran y rinden culto, por Su perfección.",
+     "basis": {
+      "tr": "Al-lah es Aquel a quien se adora y se rinde culto, el dueño de la divinidad y de la servidumbre de todas Sus criaturas hacia Él"
+     }
+    },
+    "easy.1": {
+     "tr": "El nombre Al-lah reúne los significados de todos los nombres más bellos.",
+     "basis": {
+      "tr": "Y el nombre Al-lah es el que reúne todos los nombres más bellos y los atributos más elevados"
+     }
+    },
+    "easy.2": {
+     "tr": "Y todos los demás fuera de Él «no pueden beneficiarse ni perjudicarse ni siquiera a sí mismos», por lo que solo a Él se vinculan el amor, el temor y la esperanza.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "no pueden beneficiarse ni perjudicarse ni siquiera a sí mismos",
+       "source": "quran:13:16",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Y cuando se establece en su mente que solo Al-lah es Aquel a quien se adora, le resulta obligado vincular a su Señor su amor, su temor y su esperanza"
+     }
+    },
+    "deep.1": {
+     "tr": "Y cuando se establece en su mente que solo Al-lah es Aquel a quien se adora, le resulta obligado vincular a su Señor su amor, su temor y su esperanza, y volverse a Él en todos sus asuntos"
+    },
+    "deep.2": {
+     "tr": "Luego mencionó la oración en particular, aunque está incluida en la adoración, por su mérito y su nobleza y porque encierra la servidumbre del corazón, de la lengua y de los miembros."
+    },
+    "deep.3": {
+     "tr": "Esta es la primera obligación de quienes son responsables ante la ley religiosa: saber que «No hay más dios que Al-lah, único y sin asociado»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "No hay más dios que Al-lah, único y sin asociado",
+       "source": "hadith:3008",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Al-lah: es el nombre que reúne todos los significados de la divinidad, que son todos los atributos de perfección"
+    },
+    "deep.6": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "11": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Wāhid, Al-Ahad es Aquel que es único en todas las perfecciones y se singulariza en cada perfección, gloria, majestad, belleza, alabanza, sabiduría, misericordia y los demás atributos de perfección, de modo que no tiene en ellos igual ni par"
+    },
+    "meaning.1": {
+     "tr": "«Él es Al-lah, Uno» es decir: la unicidad se concentra únicamente en Él; es Al-Ahad, el único en perfección: «A Él pertenecen los nombres [y los atributos] más sublimes», y los atributos perfectos y elevados, y los actos santos; no tiene par ni igual.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es Al-lah, Uno",
+       "source": "quran:112:1",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "A Él pertenecen los nombres [y los atributos] más sublimes",
+       "source": "quran:20:8",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "Él es Al-Wāhid, Al-Ahad, que no tiene par ni auxiliar, ni rival, ni semejante, ni igual"
+    },
+    "easy.0": {
+     "tr": "Al-Ahad es el único en perfección, sin igual ni par.",
+     "basis": {
+      "tr": "Él es Al-Ahad, el único en perfección: «A Él pertenecen los nombres [y los atributos] más sublimes», y los atributos perfectos y elevados, y los actos santos; no tiene par ni igual.",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "A Él pertenecen los nombres [y los atributos] más sublimes",
+        "source": "quran:20:8",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Por eso debe afirmarse Su unicidad con la creencia, la palabra y la obra.",
+     "basis": {
+      "tr": "Por eso los siervos deben afirmar Su unicidad con el credo, la palabra y la obra"
+     }
+    },
+    "easy.2": {
+     "tr": "Y parte de afirmar Su unicidad es dedicar a Él solo todas las formas de adoración.",
+     "basis": {
+      "tr": "reconociendo Su perfección absoluta y Su singularidad en la unicidad, y dedicando a Él solo todas las formas de adoración"
+     }
+    },
+    "deep.1": {
+     "tr": "Él es Al-Ahad en Su vida, Su subsistencia por Sí mismo, Su conocimiento, Su poder, Su grandeza, Su majestad, Su belleza, Su alabanza, Su sabiduría, Su misericordia y los demás atributos Suyos, descrito con el grado máximo de perfección"
+    },
+    "deep.2": {
+     "tr": "Dilo con firmeza, creyendo en ello y conociendo su significado"
+    },
+    "deep.3": {
+     "tr": "Y esta palabra no se aplica a nadie en afirmación excepto a Al-lah, el Poderoso y Majestuoso, porque es perfecto en todos Sus atributos y actos"
+    },
+    "deep.4": {
+     "tr": "y nada que Le sea afín en modo alguno"
+    },
+    "deep.5": {
+     "tr": "«A Él pertenecen los nombres [y los atributos] más sublimes», y los atributos perfectos y elevados, y los actos santos",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "A Él pertenecen los nombres [y los atributos] más sublimes",
+       "source": "quran:20:8",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.7": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "12": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Entre Sus nombres más bellos están Al-ʿAliyy y Al-Aʿlā, y eso indica que todos los sentidos de la elevación son atributos establecidos de Al-lah en todo aspecto: Suya es la elevación de la esencia"
+    },
+    "meaning.1": {
+     "tr": "y es que Él se ha elevado sobre Su Trono, por encima de toda Su creación, separado de ella, y con todo ello está al tanto de sus circunstancias, las observa y administra sus asuntos, manifiestos y ocultos"
+    },
+    "meaning.2": {
+     "tr": "El Altísimo ordena glorificarLo, lo cual abarca recordarLo y adorarLo, someterse a Su majestad y humillarse ante Su grandeza"
+    },
+    "easy.0": {
+     "tr": "Al-Aʿlā posee toda la elevación: la elevación de la esencia, la elevación del rango y la elevación del dominio.",
+     "basis": {
+      "tr": "Y eso indica que todos los sentidos de la elevación son atributos establecidos de Al-lah en todo aspecto: Suya es la elevación de la esencia"
+     }
+    },
+    "easy.1": {
+     "tr": "Está por encima de Su creación, y aun así conoce sus circunstancias y administra sus asuntos.",
+     "basis": {
+      "tr": "por encima de toda Su creación, separado de ella, y con todo ello está al tanto de sus circunstancias, las observa y administra sus asuntos"
+     }
+    },
+    "easy.2": {
+     "tr": "Y el creyente Lo glorifica mencionando Sus nombres más bellos con sus grandes significados.",
+     "basis": {
+      "tr": "y que sea una glorificación que convenga a la grandeza de Al-lah, el Altísimo, mencionando Sus nombres más bellos y elevados, cada nombre con su bello y gran significado"
+     }
+    },
+    "deep.1": {
+     "tr": "En cuanto a la elevación del rango, es la elevación de Sus atributos y su grandeza: ningún atributo de criatura se Le asemeja; más aún, todas las criaturas juntas no pueden abarcar siquiera algunos de los significados de uno solo de Sus atributos"
+    },
+    "deep.2": {
+     "tr": "Y Suya es la elevación del dominio, pues Él es Al-Wāhid, Al-Qahhār, que con Su poderío y Su elevación sometió a toda la creación, y sus frentes están en Su mano"
+    },
+    "deep.3": {
+     "tr": "Al-ʿAliyy en Su esencia, pues está por encima de todas las criaturas; en Su rango, pues es perfecto en atributos; y en Su dominio sobre todas las criaturas"
+    },
+    "deep.4": {
+     "tr": "Y eso por la perfección de Su capacidad, la efectividad de Su voluntad y la extrema necesidad que todas las criaturas tienen de Él en todo aspecto"
+    },
+    "deep.5": {
+     "tr": "Al-ʿAliyy, sobre el cual no hay nadie más alto; Al-Kabīr, que no tiene a nadie más grande que Él; exaltado, santo y libre de todo defecto"
+    },
+    "deep.7": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "13": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«¡Lee! Que tu Señor es el más Generoso» es decir: de atributos numerosos y amplios, de mucha generosidad y bondad, de dádiva amplia.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "¡Lee! Que tu Señor es el más Generoso",
+       "source": "quran:96:3",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Entre Sus nombres, el Altísimo: Al-Barr, Al-Wahhāb, Al-Karīm, cuya bondad, dones y generosidad abarcan a todos los seres, pues Él es Quien otorga el bien, de constante beneficencia y de dones amplios"
+    },
+    "easy.0": {
+     "tr": "Al-Akram es abundante en generosidad y bondad, de dádiva amplia.",
+     "basis": {
+      "tr": "abundante en generosidad y bondad, de dádiva amplia."
+     }
+    },
+    "easy.1": {
+     "tr": "Y Su generosidad ha abarcado a todas las criaturas.",
+     "basis": {
+      "tr": "que abarcó a todos los seres con Su bondad, Sus dones y Su generosidad"
+     }
+    },
+    "easy.2": {
+     "tr": "Y parte de Su generosidad es que «le enseñó al ser humano lo que este no sabía».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "le enseñó al ser humano lo que este no sabía",
+       "source": "quran:96:5",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ],
+     "basis": {
+      "tr": "«¡Lee! Que tu Señor es el más Generoso» «Enseñó la escritura con la pluma» «y le enseñó al ser humano lo que este no sabía»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "¡Lee! Que tu Señor es el más Generoso",
+        "source": "quran:96:3",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       },
+       {
+        "kind": "human",
+        "text": "Enseñó la escritura con la pluma",
+        "source": "quran:96:4",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       },
+       {
+        "kind": "human",
+        "text": "y le enseñó al ser humano lo que este no sabía",
+        "source": "quran:96:5",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Y estos nombres indican la amplitud de Su misericordia y de Sus dones, con los que cubrió toda la existencia según lo que requiere Su sabiduría."
+    },
+    "deep.2": {
+     "tr": "Y esta misericordia especial que piden los profetas y sus seguidores requiere la asistencia divina para la fe, el conocimiento, la obra y la rectitud de todas las circunstancias"
+    },
+    "deep.3": {
+     "tr": "Así, Al-Latīf es cercano en significado a Al-Khabīr, Ar-Raʾūf y Al-Karīm"
+    },
+    "deep.4": {
+     "tr": "Y en esto participan el piadoso y el pecador, los habitantes del cielo y los habitantes de la tierra, los responsables religiosamente y otros."
+    },
+    "deep.5": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "14": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Y Al-Ilāh es el que reúne todos los atributos de perfección y las cualidades de majestad, de modo que en este nombre están incluidos todos los nombres más bellos"
+    },
+    "meaning.1": {
+     "tr": "Una única divinidad, es decir: único y singular en Su esencia, Sus nombres, Sus atributos y Sus actos; no tiene asociado en Su esencia, ni homónimo, ni equivalente, ni semejante, ni par, ni otro creador ni administrador fuera de Él"
+    },
+    "meaning.2": {
+     "tr": "El Altísimo informa de Su singularidad en la divinidad y de que no tiene asociado ni igual"
+    },
+    "easy.0": {
+     "tr": "Al-Ilāh es Aquel que, Él solo, merece ser adorado, porque es perfecto en todos Sus atributos.",
+     "basis": {
+      "tr": "Siendo así, solo Él merece ser adorado y venerado con todas las formas de adoración, y nadie de Su creación debe ser asociado a Él"
+     }
+    },
+    "easy.1": {
+     "tr": "Y toda gracia que los siervos tienen proviene de Al-lah, así que solo Él merece el amor, el temor, la esperanza y la confianza.",
+     "basis": {
+      "tr": "supo que solo Al-lah merece todas las formas de adoración, y que se debe reservar a Él solo el amor, el temor, la esperanza, la veneración y la confianza"
+     }
+    },
+    "easy.2": {
+     "tr": "Y una de las mayores injusticias es que se adore a otro junto a Al-lah.",
+     "basis": {
+      "tr": "y que de las peores injusticias y de lo más feo de lo feo es apartarse de adorarLo para adorar a siervos"
+     }
+    },
+    "deep.1": {
+     "tr": "Por eso la opinión correcta es que Al-lah tiene por origen Al-Ilāh, y que el nombre Al-lah es el que reúne todos los nombres más bellos y los atributos más elevados"
+    },
+    "deep.2": {
+     "tr": "Por Su misericordia existieron las criaturas, por Su misericordia obtuvieron toda clase de perfecciones y por Su misericordia se apartó de ellas todo castigo"
+    },
+    "deep.3": {
+     "tr": "Y cuando los siervos saben que todas «las gracias que tienen provienen de Dios», y que ninguna criatura beneficia a nadie",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "las gracias que tienen provienen de Dios",
+       "source": "quran:16:53",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "15": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "El Profeta, la paz y las bendiciones sean con él, las explicó de manera completa y clara y dijo: «Tú Eres El Primero, nada hubo antes de Ti»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Tú Eres El Primero, nada hubo antes de Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Al-Awwal indica que todo lo que no es Él es originado, que existe después de no haber existido, y obliga al siervo a advertir el favor de su Señor en toda gracia, religiosa o mundana, pues tanto la causa como lo causado provienen de Él, el Altísimo."
+    },
+    "meaning.2": {
+     "tr": "Él es Al-Awwal: «nada hubo antes de Ti»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nada hubo antes de Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Awwal: «nada hubo antes de Ti». Y todo lo que no es Él existió después de no haber existido.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nada hubo antes de Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "Al-Awwal indica que todo lo que no es Él es originado, que existe después de no haber existido"
+     }
+    },
+    "easy.1": {
+     "tr": "Así, toda gracia que tienes tiene su origen en Su favor, y sus causas provienen de Él.",
+     "basis": {
+      "tr": "y obliga al siervo a advertir el favor de su Señor en toda gracia, religiosa o mundana, pues tanto la causa como lo causado provienen de Él, el Altísimo."
+     }
+    },
+    "easy.2": {
+     "tr": "Y por más atrás que la gente calcule épocas anteriores, Al-lah es anterior a eso.",
+     "basis": {
+      "tr": "Por más atrás que calculen los que calculan y supongan los que suponen épocas anteriores encadenadas sin fin, Al-lah es anterior a eso"
+     }
+    },
+    "deep.2": {
+     "tr": "Así explicó cada nombre con todo su significado y negó de él todo lo que lo contradice y se le opone"
+    },
+    "deep.3": {
+     "tr": "Él es quien dio existencia a los tiempos y a todo lo existente, y todo ello depende para su existencia y su permanencia de Al-lah"
+    },
+    "deep.4": {
+     "tr": "Por eso nadie merece el nombre de Ser Necesario sino Él; y una de Sus particularidades es que solo puede ser un existente perfecto"
+    },
+    "deep.5": {
+     "tr": "Se recomienda comenzar la súplica alabando a Al-lah con Sus nombres más bellos y Sus atributos más elevados."
+    },
+    "deep.7": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "16": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«y Tú Eres el Último, nada hay después de Ti»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "y Tú Eres el Último, nada hay después de Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Y Al-Ākhir indica que Él es la meta final y As-Samad, a quien se dirigen las criaturas con su adoración, su anhelo, su temor y todas sus peticiones."
+    },
+    "meaning.2": {
+     "tr": "y Al-Ākhir: «nada hay después de Ti»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nada hay después de Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Ākhir: «nada hay después de Ti». Él permanece y todo perece.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nada hay después de Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "Y permanece el «Viviente Inmortal»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Viviente Inmortal",
+        "source": "quran:25:58",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Y Él es la meta hacia la que se dirigen las criaturas con su anhelo, su temor y todas sus peticiones.",
+     "basis": {
+      "tr": "Y Al-Ākhir indica que Él es la meta final y As-Samad, a quien se dirigen las criaturas con su adoración, su anhelo, su temor y todas sus peticiones."
+     }
+    },
+    "easy.2": {
+     "tr": "Y por más adelante que la gente calcule épocas posteriores, Al-lah es posterior a eso.",
+     "basis": {
+      "tr": "y todo tiempo posterior, por lejos que se calcule o se suponga, Al-lah es posterior a eso"
+     }
+    },
+    "deep.3": {
+     "tr": "es decir: todo el que está sobre la tierra, de humanos, genios, animales y demás criaturas, perecerá, morirá y se extinguirá"
+    },
+    "deep.4": {
+     "tr": "«el Majestuoso y el Noble» es decir: el dueño de la grandeza, la magnificencia y la gloria, aquel por cuya causa se engrandece, se venera y se honra",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "el Majestuoso y el Noble",
+       "source": "quran:55:27",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "y el honor, que es la amplitud del favor y la generosidad, y que lo impulsa a honrar a Sus allegados y a los elegidos de Su creación con diversas formas de honra"
+    },
+    "deep.6": {
+     "tr": "Al-Awwal, Al-Ākhir, Az-Zāhir y Al-Bātin están entre los nombres más bellos."
+    },
+    "deep.7": {
+     "tr": "Así explicó cada nombre con todo su significado y negó de él todo lo que lo contradice y se le opone"
+    },
+    "deep.8": {
+     "tr": "Él es quien dio existencia a los tiempos y a todo lo existente, y todo ello depende para su existencia y su permanencia de Al-lah"
+    },
+    "deep.10": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "17": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«Tú Eres El Más Sobresaliente, nada hay sobre Ti»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Tú Eres El Más Sobresaliente, nada hay sobre Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Y Az-Zāhir indica la grandeza de Sus atributos, la desaparición de todo ante Su grandeza, de esencias y atributos, y Su elevación."
+    },
+    "meaning.2": {
+     "tr": "y Az-Zāhir: «nada hay sobre Ti»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nada hay sobre Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Az-Zāhir: «nada hay sobre Ti». Él es el Elevado, por encima de todo.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nada hay sobre Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "Y Az-Zāhir indica la grandeza de Sus atributos, la desaparición de todo ante Su grandeza, de esencias y atributos, y Su elevación."
+     }
+    },
+    "easy.1": {
+     "tr": "Y todo se hace pequeño ante Su grandeza.",
+     "basis": {
+      "tr": "y la desaparición de todo ante Su grandeza, de esencias y atributos"
+     }
+    },
+    "easy.2": {
+     "tr": "Y no hay contradicción entre Sus nombres Az-Zāhir y Al-Bātin: Él es Al-ʿAliyy en Su cercanía, Al-Qarīb en Su elevación.",
+     "basis": {
+      "tr": "Y no se contradicen Az-Zāhir y Al-Bātin, porque Al-lah es de tal modo que «No hay nada ni nadie semejante a Dios» en ninguno de los atributos; así que es Al-ʿAliyy en Su proximidad, Al-Qarīb en Su elevación",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "No hay nada ni nadie semejante a Dios",
+        "source": "quran:42:11",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "deep.2": {
+     "tr": "Al-lah, glorificado y exaltado sea, está por encima del mundo, por encima en sentido real."
+    },
+    "deep.3": {
+     "tr": "y es que Él se ha elevado sobre Su Trono, por encima de toda Su creación, separado de ella, y con todo ello está al tanto de sus circunstancias y las observa"
+    },
+    "deep.4": {
+     "tr": "Al-Awwal, Al-Ākhir, Az-Zāhir y Al-Bātin están entre los nombres más bellos."
+    },
+    "deep.5": {
+     "tr": "Él es Aquel que «se elevó sobre el Trono», tomó posesión del dominio y está descrito con todos los atributos de grandeza, magnificencia, majestad y belleza, y con el colmo de la perfección",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "se elevó sobre el Trono",
+       "source": "quran:20:5",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.6": {
+     "tr": "Así explicó cada nombre con todo su significado y negó de él todo lo que lo contradice y se le opone"
+    },
+    "deep.7": {
+     "tr": "Y no se contradicen Az-Zāhir y Al-Bātin, porque Al-lah es de tal modo que «No hay nada ni nadie semejante a Dios» en ninguno de los atributos; así que es Al-ʿAliyy en Su proximidad, Al-Qarīb en Su elevación",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "No hay nada ni nadie semejante a Dios",
+       "source": "quran:42:11",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.9": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "18": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "El Profeta, la paz y las bendiciones sean con él, las explicó de manera completa y clara y dijo: «Tú Eres El Primero, nada hubo antes de Ti, y Tú Eres el Último, nada hay después de Ti. Tú Eres El Más Sobresaliente, nada hay sobre Ti. Tú Eres El Oculto, nada hay que se interponga ante Ti»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Tú Eres El Primero, nada hubo antes de Ti, y Tú Eres el Último, nada hay después de Ti. Tú Eres El Más Sobresaliente, nada hay sobre Ti. Tú Eres El Oculto, nada hay que se interponga ante Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Y Al-Bātin indica que está al tanto de los secretos, las intimidades, lo oculto y lo velado y los detalles más sutiles de las cosas, así como indica la perfección de Su cercanía y proximidad"
+    },
+    "meaning.2": {
+     "tr": "y Al-Bātin: «nada hay que se interponga ante Ti». «Él conoce todas las cosas»: Su conocimiento ha abarcado lo manifiesto y lo oculto, los secretos y lo velado, los asuntos anteriores y los posteriores",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nada hay que se interponga ante Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "Él conoce todas las cosas",
+       "source": "quran:57:3",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Bātin: «No hay nada en la Tierra ni en el cielo que pueda esconderse de Dios». Conoce lo que hay en los corazones y lo que se ocultó de los asuntos y sus detalles.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "No hay nada en la Tierra ni en el cielo que pueda esconderse de Dios",
+       "source": "quran:3:5",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Y Al-Bātin indica que está al tanto de los secretos, las intimidades, lo oculto y lo velado y los detalles más sutiles de las cosas"
+     }
+    },
+    "easy.1": {
+     "tr": "Y, a pesar de Su elevación, está cerca de Sus siervos, por lo que no hay contradicción entre Su nombre Az-Zāhir y Su nombre Al-Bātin.",
+     "basis": {
+      "tr": "Y no se contradicen Az-Zāhir y Al-Bātin, porque Al-lah es de tal modo que «No hay nada ni nadie semejante a Dios» en ninguno de los atributos; así que es Al-ʿAliyy en Su proximidad, Al-Qarīb en Su elevación",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "No hay nada ni nadie semejante a Dios",
+        "source": "quran:42:11",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "deep.2": {
+     "tr": "Así explicó cada nombre con todo su significado y negó de él todo lo que lo contradice y se le opone"
+    },
+    "deep.3": {
+     "tr": "Se recomienda comenzar la súplica alabando a Al-lah con Sus nombres más bellos y Sus atributos más elevados."
+    },
+    "deep.4": {
+     "tr": "Por eso el musulmán comienza su súplica alabando a Al-lah con estos nombres, como en la súplica antes de dormir, y luego pide lo que necesita.",
+     "basis": {
+      "tr": "Se recomienda comenzar la súplica alabando a Al-lah con Sus nombres más bellos y Sus atributos más elevados."
+     }
+    },
+    "deep.6": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "19": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Khāliq, Al-Bāriʾ, Al-Musawwir, que creó todo lo existente y lo hizo surgir, lo conformó con Su sabiduría, lo modeló con Su alabanza y Su sabiduría, y siempre ha sido y seguirá siendo descrito con este gran atributo"
+    },
+    "meaning.1": {
+     "tr": "La creación (jalq) es la determinación, y al-barʾ es al-farī, es decir, la ejecución y sacar a la existencia lo que determinó y decretó"
+    },
+    "meaning.2": {
+     "tr": "«Él es Al-lah, el Creador», de todas las criaturas, Al-Bāriʾ de lo que se hace surgir, Al-Musawwir de lo que se modela; estos nombres se relacionan con la creación, la gestión y la determinación, y todo eso lo tiene Al-lah en exclusiva, sin que nadie participe con Él en ello",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es Al-lah, el Creador",
+       "source": "quran:59:24",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Bāriʾ es Aquel que saca a la existencia lo que determinó, de modo que lo creado existe después de no haber existido.",
+     "basis": {
+      "tr": "y es la ejecución y sacar a la existencia lo que determinó y decretó"
+     }
+    },
+    "easy.1": {
+     "tr": "Y toda criatura que ves, Al-lah la hizo surgir y la conformó con Su sabiduría, y nadie participó con Él en ello.",
+     "basis": {
+      "tr": "Y estos nombres se relacionan con la creación, la gestión y la determinación, y todo eso lo tiene Al-lah en exclusiva, sin que nadie participe con Él en ello"
+     }
+    },
+    "easy.2": {
+     "tr": "Al-lah siempre ha sido Creador, Al-Bāriʾ y Formador, y lo seguirá siendo.",
+     "basis": {
+      "tr": "y Él siempre ha sido y seguirá siendo descrito con este gran atributo"
+     }
+    },
+    "deep.1": {
+     "tr": "Y no todo el que determina algo y lo ordena es capaz de ejecutarlo y darle existencia, salvo Al-lah, el Poderoso y Majestuoso"
+    },
+    "deep.2": {
+     "tr": "Y parte de su belleza es que Al-lah los ama, ama a quien los ama y ama que Sus siervos Lo invoquen y Le pidan por medio de ellos"
+    },
+    "deep.3": {
+     "tr": "que todos «quienes están en los cielos y en la Tierra» Le necesitan constantemente, Lo glorifican con alabanza y Le piden sus necesidades, y Él les da de Su favor y Su generosidad lo que requieren Su misericordia y Su sabiduría",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "quienes están en los cielos y en la Tierra",
+       "source": "quran:3:83",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "20": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Entre Sus nombres, el Altísimo: Al-Barr, Al-Wahhāb, Al-Karīm, cuya bondad, dones y generosidad abarcan a todos los seres, pues Él es Quien otorga el bien, de constante beneficencia y de dones amplios"
+    },
+    "meaning.1": {
+     "tr": "Su atributo es la bondad, y los efectos de este atributo son todas las gracias, manifiestas y ocultas; ninguna criatura puede prescindir de Su benevolencia y Su bondad ni un parpadeo"
+    },
+    "meaning.2": {
+     "tr": "«Él es el Bondadoso, el Misericordioso» Así, por Su bondad hacia nosotros y Su misericordia con nosotros, nos concedió Su complacencia y el Paraíso, y nos protegió de Su ira y del Fuego",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es el Bondadoso, el Misericordioso",
+       "source": "quran:52:28",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Barr es Aquel cuya benevolencia abarcó a toda la creación; toda gracia, manifiesta u oculta, es un efecto de Su bondad.",
+     "basis": {
+      "tr": "Su atributo es la bondad, y los efectos de este atributo son todas las gracias, manifiestas y ocultas"
+     }
+    },
+    "easy.1": {
+     "tr": "Y nadie puede prescindir de Su bondad ni un instante.",
+     "basis": {
+      "tr": "así que ninguna criatura puede prescindir de Su benevolencia y Su bondad ni un parpadeo"
+     }
+    },
+    "easy.2": {
+     "tr": "Y parte de Su bondad es que la gente del Paraíso Lo invocó en esta vida, y Él los hizo entrar en Su complacencia y en el Paraíso.",
+     "basis": {
+      "tr": "Así, por Su bondad hacia nosotros y Su misericordia con nosotros, nos concedió Su complacencia y el Paraíso, y nos protegió de Su ira y del Fuego"
+     }
+    },
+    "deep.1": {
+     "tr": "Y Su benevolencia es general y particular"
+    },
+    "deep.2": {
+     "tr": "Y en esto participan el piadoso y el pecador, los habitantes del cielo y los habitantes de la tierra, los responsables religiosamente y otros."
+    },
+    "deep.3": {
+     "tr": "y la particular: Su misericordia y Sus gracias para los piadosos"
+    },
+    "deep.4": {
+     "tr": "Y esta misericordia especial que piden los profetas y sus seguidores requiere la asistencia divina para la fe, el conocimiento, la obra y la rectitud de todas las circunstancias, la felicidad eterna, el éxito y el triunfo, y es el objetivo más grande de los elegidos de la creación"
+    },
+    "deep.5": {
+     "tr": "Y esto abarca la súplica de adoración y la súplica de petición, es decir: no hemos cesado de acercarnos a Él con diversas formas de acercamiento y de invocarLo en todo momento"
+    },
+    "deep.6": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "21": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Basīr es Aquel cuya vista abarca todo lo visible en los confines de la tierra y de los cielos, hasta lo más oculto que hay en ellos, de modo que ve el caminar de la hormiga negra sobre la roca dura en la noche oscura"
+    },
+    "meaning.1": {
+     "tr": "Y es también As-Samīʿ y Al-Basīr respecto de quien merece la retribución según Su sabiduría, y el último sentido remite a Su sabiduría"
+    },
+    "meaning.2": {
+     "tr": "«No hay nada ni nadie semejante a Dios» es decir: ninguna de Sus criaturas se Le parece ni se Le iguala, ni en Su esencia, ni en Sus nombres, ni en Sus atributos, ni en Sus actos",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "No hay nada ni nadie semejante a Dios",
+       "source": "quran:42:11",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Basīr ve todo, por pequeño u oculto que sea, en la tierra y en los cielos.",
+     "basis": {
+      "tr": "Al-Basīr es Aquel cuya vista abarca todo lo visible en los confines de la tierra y de los cielos"
+     }
+    },
+    "easy.1": {
+     "tr": "Y ve incluso lo que ocurre en los corazones, movimientos y pensamientos.",
+     "basis": {
+      "tr": "Y ve las traiciones de los ojos, el movimiento de los párpados y los movimientos del corazón"
+     }
+    },
+    "easy.2": {
+     "tr": "Y Su vista no se parece a la vista de las criaturas: «No hay nada ni nadie semejante a Dios».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "No hay nada ni nadie semejante a Dios",
+       "source": "quran:42:11",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ],
+     "basis": {
+      "tr": "no se Le parece ni se Le iguala ninguna de Sus criaturas, ni en Su esencia, ni en Sus nombres, ni en Sus atributos, ni en Sus actos"
+     }
+    },
+    "deep.1": {
+     "tr": "Dijo el Altísimo: «El que te ve cuando te pones de pie [para orar en soledad]» «y cuando realizas tus movimientos entre los que se prosternan [durante la oración comunitaria]» «Él todo lo oye, todo lo sabe»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "El que te ve cuando te pones de pie [para orar en soledad]",
+       "source": "quran:26:218",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "y cuando realizas tus movimientos entre los que se prosternan [durante la oración comunitaria]",
+       "source": "quran:26:219",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "Él todo lo oye, todo lo sabe",
+       "source": "quran:26:220",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Y con frecuencia Al-lah une a As-Samīʿ con Al-Basīr"
+    },
+    "deep.3": {
+     "tr": "Y este versículo y los semejantes a él son prueba de la postura de la gente de la Sunna y la comunidad: afirmar los atributos y negar que las criaturas se Le asemejen"
+    },
+    "deep.5": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "22": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "At-Tawwāb es Aquel que siempre ha aceptado el arrepentimiento de quienes se arrepienten y perdona los pecados de quienes se vuelven a Él, así que todo el que se arrepiente «sinceramente ante Dios», Al-lah acepta su arrepentimiento",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "sinceramente ante Dios",
+       "source": "quran:66:8",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«Él es el Indulgente» con quien se arrepiente ante Él y se vuelve a Él. Y Su aceptación del arrepentimiento es de dos clases: primero, Su asistencia divina para que se arrepienta; segundo, aceptar el arrepentimiento cuando se reúnen sus condiciones",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es el Indulgente",
+       "source": "quran:2:37",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "At-Tawwāb acepta el arrepentimiento de todo el que vuelve a Él con sinceridad, sea cual sea su pecado.",
+     "basis": {
+      "tr": "Así, todo el que se arrepiente «sinceramente ante Dios», Al-lah acepta su arrepentimiento",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "sinceramente ante Dios",
+        "source": "quran:66:8",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Él es quien primero concede al siervo la asistencia divina para arrepentirse y luego se lo acepta.",
+     "basis": {
+      "tr": "Y Su aceptación del arrepentimiento es de dos clases: primero, Su asistencia divina para que se arrepienta; segundo, aceptar el arrepentimiento cuando se reúnen sus condiciones"
+     }
+    },
+    "easy.2": {
+     "tr": "Y las condiciones del arrepentimiento son: abandonar el pecado, lamentarlo, resolverse a no volver a él y hacer en su lugar una buena obra.",
+     "basis": {
+      "tr": "Así cumple con el arrepentimiento y sus condiciones: abandonar los pecados, lamentar haberlos cometido, resolverse a no volver a ellos y sustituirlos por una buena obra"
+     }
+    },
+    "easy.3": {
+     "tr": "Y el Profeta, la paz y las bendiciones sean con él, pedía perdón con frecuencia, para enseñar a su nación.",
+     "basis": {
+      "tr": "aunque él, la paz y las bendiciones sean con él, hacía eso para enseñar a su nación y guiarla en el camino de pedir perdón"
+     }
+    },
+    "deep.1": {
+     "tr": "La primera: que Él pone en el corazón de Su siervo el arrepentimiento hacia Él y el volverse a Él"
+    },
+    "deep.2": {
+     "tr": "La segunda: Su aceptación del arrepentimiento de Su siervo, aceptándolo y respondiéndolo y borrando con él los pecados, pues el arrepentimiento sincero borra lo que hubo antes de él"
+    },
+    "deep.3": {
+     "tr": "Y Adán recibió, es decir: captó y le fue enseñado, y Al-lah le inspiró «unas palabras de su Señor», que son Su dicho: «¡Señor nuestro! Hemos sido injustos con nosotros mismos», el versículo; entonces reconoció su pecado y pidió a Al-lah Su perdón",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "unas palabras de su Señor",
+       "source": "quran:2:37",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "¡Señor nuestro! Hemos sido injustos con nosotros mismos",
+       "source": "quran:7:23",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Es recomendable pedir perdón con frecuencia, porque el Profeta, la paz y las bendiciones sean con él, aunque sin duda estaba perdonado, pedía perdón cien veces en una sola reunión"
+    },
+    "deep.6": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "23": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Y el segundo de los dos sentidos de Al-Hafīz: que Él, el Altísimo, es Al-Hāfiz, el que protege a Sus siervos de todo lo que detestan"
+    },
+    "meaning.1": {
+     "tr": "«Dios es mejor custodio que ustedes, y el más Misericordioso de los misericordiosos» es decir: conoce mi situación, y espero que tenga misericordia de mí, que lo proteja y me lo devuelva",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dios es mejor custodio que ustedes, y el más Misericordioso de los misericordiosos",
+       "source": "quran:12:64",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Hāfiz protege a Sus siervos de todo lo que detestan.",
+     "basis": {
+      "tr": "que Él, el Altísimo, es Al-Hāfiz, el que protege a Sus siervos de todo lo que detestan"
+     }
+    },
+    "easy.1": {
+     "tr": "Y cuando Jacob, la paz sea con él, temió por su hijo, no confió en las promesas de sus hijos, y confió en la protección de Al-lah.",
+     "basis": {
+      "tr": "así que no confío en su compromiso ni en su custodia, sino que confío en Al-lah, el Altísimo"
+     }
+    },
+    "easy.2": {
+     "tr": "Y parte de Su protección de la creación es que dispuso para el ser humano ángeles que apartan de él lo que le perjudica.",
+     "basis": {
+      "tr": "Y ha asignado a cada ser humano guardianes de entre los ángeles nobles que «lo protegen por orden de Dios», es decir, que apartan de él todo lo que le perjudica",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "lo protegen por orden de Dios",
+        "source": "quran:13:11",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "«y el más Misericordioso de los misericordiosos» es decir: Él es el más misericordioso de los misericordiosos conmigo, y tendrá misericordia de mi vejez, mi debilidad y mi aflicción por mi hijo, y espero de Al-lah que me lo devuelva y reúna mi familia con él",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "y el más Misericordioso de los misericordiosos",
+       "source": "quran:12:64",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Él es quien preserva «los cielos y la Tierra para que no se desvíen [de su órbita]», y preserva a las criaturas con Sus gracias",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "los cielos y la Tierra para que no se desvíen [de su órbita]",
+       "source": "quran:35:41",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Y esto es general: protegerlos de todo lo que les perjudica en su religión y en su vida mundana; según la fe que tenga el siervo, será la defensa que Al-lah haga por él con Su sutil bondad"
+    },
+    "deep.4": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "24": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Hasīb es Aquel que conoce bien a Sus siervos, que basta a quienes confían en Él y que retribuye a Sus siervos con bien y con mal según Su sabiduría y Su conocimiento de sus obras, mínimas y grandes"
+    },
+    "meaning.1": {
+     "tr": "Y Al-Hasīb tiene el sentido de Ar-Raqīb, el que pide cuentas a Sus siervos y se encarga de su retribución con justicia y con favor, y el sentido de Aquel que basta a Su siervo en sus preocupaciones y sus penas"
+    },
+    "meaning.2": {
+     "tr": "«Dios tiene en cuenta todas las cosas» así que lleva el registro de las obras de los siervos, buenas y malas, pequeñas y grandes, y luego los retribuye según lo que exigen Su favor, Su justicia y Su juicio digno de alabanza",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dios tiene en cuenta todas las cosas",
+       "source": "quran:4:86",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Hasīb conoce las obras de Sus siervos, pequeñas y grandes, y los retribuye por ellas.",
+     "basis": {
+      "tr": "que retribuye a Sus siervos con bien y con mal según Su sabiduría y Su conocimiento de sus obras, mínimas y grandes"
+     }
+    },
+    "easy.1": {
+     "tr": "Y también es el Suficiente: basta a Su siervo en sus preocupaciones y sus penas.",
+     "basis": {
+      "tr": "y el sentido de Aquel que basta a Su siervo en sus preocupaciones y sus penas"
+     }
+    },
+    "easy.2": {
+     "tr": "Y a quien confía en Al-lah, Él le basta en los asuntos de su religión y de su vida mundana.",
+     "basis": {
+      "tr": "Y más particular que eso es que Él es Al-Hasīb para quienes confían en Él: «Quien deposite su confianza en Dios, sepa que Él le será suficiente», es decir, Él le basta en los asuntos de su religión y de su vida mundana",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Quien deposite su confianza en Dios, sepa que Él le será suficiente",
+        "source": "quran:65:3",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "es decir: Él te basta a ti y basta a tus seguidores; la suficiencia de Al-lah para Su siervo es según cuánto cumpla con seguir al Mensajero, en lo externo y en lo interno, y con la servidumbre a Al-lah, el Altísimo"
+    },
+    "deep.2": {
+     "tr": "Luego el Altísimo hizo una promesa y una advertencia sobre el hacer buenas y malas obras con Su dicho: «Dios tiene en cuenta todas las cosas»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dios tiene en cuenta todas las cosas",
+       "source": "quran:4:86",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Cuanto más sigue el siervo al Mensajero, la paz y las bendiciones sean con él, y adora a Al-lah, más le basta Al-lah.",
+     "basis": {
+      "tr": "Así, la suficiencia de Al-lah para Su siervo es según cuánto cumpla con seguir al Mensajero, en lo externo y en lo interno, y con la servidumbre a Al-lah, el Altísimo"
+     }
+    },
+    "deep.4": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "25": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Haqq en Su esencia y en Sus atributos: Él es el Ser Necesario, perfecto en atributos y cualidades; Su existencia es consecuencia inherente de Su esencia, y nada existe sino por Él."
+    },
+    "meaning.1": {
+     "tr": "Así, Su palabra es verdad, Su obra es verdad, el encuentro con Él es verdad, Su Mensajero es verdad, Sus libros son verdad, Su religión es la verdad, y adorarLo, «único y sin asociado», es la verdad, y todo lo que se remonta a Él es verdad",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "único y sin asociado",
+       "source": "hadith:3008",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«Porque Dios es la Verdad» es decir: el Firme, que no cesa ni desaparece, Al-Awwal: «nada hubo antes de Ti», Al-Ākhir: «nada hay después de Ti», perfecto en nombres y atributos, veraz en Su promesa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Porque Dios es la Verdad",
+       "source": "quran:22:6",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "nada hubo antes de Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "nada hay después de Ti",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-lah es Al-Haqq: existente sin cesar, perfecto en Sus atributos, y nada existe sino por Él.",
+     "basis": {
+      "tr": "Él es el Ser Necesario, perfecto en atributos y cualidades; Su existencia es consecuencia inherente de Su esencia, y nada existe sino por Él."
+     }
+    },
+    "easy.1": {
+     "tr": "Su palabra es verdad, Su promesa es verdad, el encuentro con Él es verdad y Su religión es la verdad.",
+     "basis": {
+      "tr": "Así, Su palabra es verdad, Su obra es verdad, el encuentro con Él es verdad, Su Mensajero es verdad, Sus libros son verdad y Su religión es la verdad"
+     }
+    },
+    "easy.2": {
+     "tr": "Y todo lo que se adora fuera de Él es falso, porque no puede causar «perjuicio ni beneficio».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "perjuicio ni beneficio",
+       "source": "quran:5:76",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Y todo lo que se adora fuera de Él, el Altísimo, es falso; porque no puede causar «perjuicio ni beneficio»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "perjuicio ni beneficio",
+        "source": "quran:5:76",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Él es Aquel que siempre ha sido, y siempre será, descrito con majestad, belleza y perfección."
+    },
+    "deep.2": {
+     "tr": "Y Tu palabra es Al-Haqq: lo que dijiste es veracidad, verdad y justicia, «No puede ser adulterado agregando algo o suprimiendo [parte de él]»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "No puede ser adulterado agregando algo o suprimiendo [parte de él]",
+       "source": "quran:41:42",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Al-Haqq es uno de Sus nombres, el Altísimo, y uno de Sus atributos."
+    },
+    "deep.5": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "26": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Y en aquella gran comparecencia sabrán «que Dios es la Verdad evidente», y así sabrán que la verdad manifiesta, Al-Mubīn, se halla solo en Al-lah, el Altísimo.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "que Dios es la Verdad evidente",
+       "source": "quran:24:25",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Y ese día sabrán «que Dios es la Verdad», Aquel que les aclara las realidades del castigo que les prometía en esta vida",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "que Dios es la Verdad",
+       "source": "quran:24:25",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«sabrán que Dios es la Verdad evidente» es decir: Su promesa, Su advertencia y Su cuenta son la justicia, en la que no hay injusticia",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "sabrán que Dios es la Verdad evidente",
+       "source": "quran:24:25",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Mubīn es la Verdad clara; el Día del Juicio muestra a la gente la realidad de lo que les prometió.",
+     "basis": {
+      "tr": "«que Dios es la Verdad», Aquel que les aclara las realidades del castigo que les prometía en esta vida",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "que Dios es la Verdad",
+        "source": "quran:24:25",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Así, ese día sabrán que toda la verdad está solo en Al-lah.",
+     "basis": {
+      "tr": "así sabrán que la verdad manifiesta, Al-Mubīn, se halla solo en Al-lah, el Altísimo."
+     }
+    },
+    "easy.2": {
+     "tr": "Y la gente hallará la retribución de sus obras completa, con justicia, sin que se disminuya nada de ella.",
+     "basis": {
+      "tr": "es decir: su retribución por sus obras, la retribución verdadera, con justicia y equidad; hallarán su retribución completa, sin perder nada de ella"
+     }
+    },
+    "deep.1": {
+     "tr": "Así, Sus grandes atributos son verdad, Sus obras son la verdad, adorarLo es la verdad, el encuentro con Él es verdad, Su promesa, Su advertencia y Su juicio religioso y retributivo son verdad, y Sus mensajeros son verdad; no hay verdad sino en Al-lah y en lo que procede de Al-lah."
+    },
+    "deep.2": {
+     "tr": "Y entonces se desvanecerá la duda sobre ello en la gente de la hipocresía, que dudaba de lo que les prometía en esta vida"
+    },
+    "deep.3": {
+     "tr": "Quien conoce este nombre tiene certeza de la promesa de Al-lah en esta vida antes de verla el Día del Juicio.",
+     "basis": {
+      "tr": "es decir: Su promesa, Su advertencia y Su cuenta son la justicia, en la que no hay injusticia"
+     }
+    },
+    "deep.4": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "27": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Hakīm es Aquel que tiene la sabiduría suprema en Su creación y en Su mandato: «quien perfeccionó todo lo que ha creado»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "quien perfeccionó todo lo que ha creado",
+       "source": "quran:32:7",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Así, no crea nada en vano ni legisla nada sin propósito; Aquel a quien pertenece el juicio en esta vida y en la otra"
+    },
+    "meaning.2": {
+     "tr": "Y la sabiduría es poner las cosas en su lugar y darles su rango"
+    },
+    "easy.0": {
+     "tr": "Al-Hakīm no crea nada en vano ni legisla una norma sin utilidad.",
+     "basis": {
+      "tr": "Así, no crea nada en vano ni legisla nada sin propósito"
+     }
+    },
+    "easy.1": {
+     "tr": "Y la sabiduría es poner cada cosa en el lugar que le corresponde.",
+     "basis": {
+      "tr": "Y la sabiduría es poner las cosas en su lugar y darles su rango"
+     }
+    },
+    "easy.2": {
+     "tr": "Y Su sabiduría en Su creación: creó todo con el mejor orden, de modo que no ves en ello defecto alguno.",
+     "basis": {
+      "tr": "creó todas las criaturas con el mejor orden y las dispuso de la forma más perfecta"
+     }
+    },
+    "easy.3": {
+     "tr": "Y Su sabiduría en Su legislación: no ordena sino lo que contiene un beneficio, y no prohíbe sino lo que contiene un perjuicio.",
+     "basis": {
+      "tr": "puro o predominante, y no prohíbe sino aquello cuyo perjuicio es puro o predominante."
+     }
+    },
+    "deep.1": {
+     "tr": "El segundo tipo: la sabiduría en Su legislación y Su mandato, pues el Altísimo estableció las leyes, hizo descender los libros y envió a los mensajeros para que los siervos Lo conozcan y Lo adoren"
+    },
+    "deep.2": {
+     "tr": "Y a los sabios y prudentes de entre ellos les basta con conocer muchas de Sus sabidurías y con enterarse de parte de lo que hay en ellas de belleza y perfección."
+    },
+    "deep.3": {
+     "tr": "Así, Él es Al-Hakīm en Sus decretos del destino, Sus decretos de la ley religiosa y Sus decretos retributivos."
+    },
+    "deep.5": {
+     "tr": "Al-Hakīm es Aquel que pone las cosas en su lugar: por Tu poder y Tu sabiduría, concédenos la victoria sobre nuestros enemigos, perdona nuestros pecados y enmienda nuestros defectos"
+    },
+    "deep.6": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "28": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Halīm es Aquel que posee la tolerancia perfecta, cuya tolerancia abarca a la gente de «la incredulidad, la corrupción y la desobediencia», y retiene Su castigo para que no caiga pronto sobre los injustos: les da plazo para que se arrepientan y no los descuida si persisten",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "la incredulidad, la corrupción y la desobediencia",
+       "source": "quran:49:7",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Y Al-Halīm es Aquel que derrama sobre Su creación las gracias manifiestas y ocultas a pesar de sus desobediencias y la abundancia de sus deslices"
+    },
+    "meaning.2": {
+     "tr": "Al-Halīm, pues no se apresuró a castigar a los desobedientes por sus desobediencias, aunque tiene poder sobre ellos"
+    },
+    "easy.0": {
+     "tr": "Al-Halīm no apresura el castigo a los desobedientes, sino que les da plazo para que se arrepientan.",
+     "basis": {
+      "tr": "Él les da plazo para que se arrepientan y no los descuida si persisten"
+     }
+    },
+    "easy.1": {
+     "tr": "Y continúa agraciando a Su creación a pesar de la abundancia de sus pecados.",
+     "basis": {
+      "tr": "Y Al-Halīm es Aquel que derrama sobre Su creación las gracias manifiestas y ocultas a pesar de sus desobediencias y la abundancia de sus deslices"
+     }
+    },
+    "easy.2": {
+     "tr": "Así que cuando veas que Al-lah te da plazo, apresúrate al arrepentimiento.",
+     "basis": {
+      "tr": "Les pide que enmienden su conducta para que se arrepientan, y les da plazo para que se vuelvan a Él"
+     }
+    },
+    "deep.1": {
+     "tr": "Y Su tolerancia, el Altísimo, requiere dar plazo a los desobedientes y no apresurarse contra ellos para que se arrepientan, y Su indulgencia requiere perdonar los pecados que cometieron, sobre todo si aportan las causas del perdón: pedir perdón, el arrepentimiento, la fe y las buenas obras"
+    },
+    "deep.2": {
+     "tr": "Y de la perfección de Su indulgencia es que a quienes fueron excesivos contra sí mismos, cuando se arrepienten ante Él, les perdona todo delito, pequeño y grande"
+    },
+    "deep.3": {
+     "tr": "Y los guió a albergar el bien y no el mal; luego no les hizo desesperar de Su misericordia ni los privó de la esperanza en Su beneficio"
+    },
+    "deep.5": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "29": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Hamīd en Su esencia, Sus nombres, Sus atributos y Sus actos: Suyos son los nombres más bellos, los atributos más perfectos y los actos más completos y hermosos, pues Sus actos, el Altísimo, oscilan entre el favor y la justicia"
+    },
+    "meaning.1": {
+     "tr": "Al-Hamīd en Su esencia y en Sus nombres, porque son los más bellos, en Sus atributos, porque son los más elevados, y en Sus actos, porque son favor, bondad, justicia, sabiduría y misericordia"
+    },
+    "easy.0": {
+     "tr": "Al-Hamīd es el digno de alabanza en Su esencia, Sus nombres, Sus atributos y Sus actos.",
+     "basis": {
+      "tr": "Al-Hamīd en Su esencia, Sus nombres, Sus atributos y Sus actos"
+     }
+    },
+    "easy.1": {
+     "tr": "Se Le alaba porque creó a la gente, la sustentó y la agració, y toda gracia viene de Él.",
+     "basis": {
+      "tr": "entre ellas, que Al-lah es quien los creó, los sustentó y les concedió las gracias manifiestas y ocultas, religiosas y mundanas"
+     }
+    },
+    "easy.2": {
+     "tr": "Y se Le alaba por Sus nombres más bellos y Sus atributos perfectos, aunque no hubiera agraciado a nadie.",
+     "basis": {
+      "tr": "El segundo aspecto: que se Le alaba por los nombres más bellos y los atributos perfectos y elevados que posee"
+     }
+    },
+    "deep.1": {
+     "tr": "Así, en cuanto a los siervos, todas «las gracias que tienen provienen de Dios», y nadie aparta los males sino Él, de modo que merece que Lo alaben en todo momento, Lo ensalcen y Le agradezcan tantas veces como instantes hay.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "las gracias que tienen provienen de Dios",
+       "source": "quran:16:53",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Y los pormenores de Su alabanza y aquello por lo que se Le alaba no los abarcan los pensamientos ni los cuentan las plumas"
+    },
+    "deep.3": {
+     "tr": "Aquel que posee la suficiencia plena en todo aspecto, de modo que no necesita lo que Su creación necesita"
+    },
+    "deep.5": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "30": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Hayy, Al-Qayyūm: perfecto en vida y subsistente por Sí mismo."
+    },
+    "meaning.1": {
+     "tr": "Así, Al-Hayy es el de vida perfecta, y eso incluye todos los atributos esenciales de Al-lah, como el conocimiento, el poderío, la capacidad, la voluntad, la grandeza y la magnificencia"
+    },
+    "meaning.2": {
+     "tr": "Así, Al-Hayy es quien tiene la vida perfecta, que implica todos los atributos de la esencia, como el oído, la vista, el conocimiento y la capacidad"
+    },
+    "easy.0": {
+     "tr": "Al-Hayy: Su vida es perfecta, y ningún defecto la alcanza.",
+     "basis": {
+      "tr": "Al-Hayy, Al-Qayyūm: perfecto en vida y subsistente por Sí mismo."
+     }
+    },
+    "easy.1": {
+     "tr": "Y de la perfección de Su vida: la perfección de Su conocimiento, Su capacidad, Su oído y Su vista.",
+     "basis": {
+      "tr": "Así, Al-Hayy es quien tiene la vida perfecta, que implica todos los atributos de la esencia, como el oído, la vista, el conocimiento y la capacidad"
+     }
+    },
+    "easy.2": {
+     "tr": "Ni la somnolencia ni el sueño Lo toman.",
+     "basis": {
+      "tr": "Y de la perfección de Su vida y de Su subsistencia por Sí mismo es que «No Lo afectan somnolencia ni sueño»; la somnolencia es la modorra",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "No Lo afectan somnolencia ni sueño",
+        "source": "quran:2:255",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Los atributos de la esencia remiten a Al-Hayy, y los significados de los actos remiten a Al-Qayyūm"
+    },
+    "deep.2": {
+     "tr": "y unirlos es lo más apropiado, como Al-lah los unió en varios lugares de Su Libro"
+    },
+    "deep.3": {
+     "tr": "Por eso dijeron algunos de los investigadores: son el Nombre más Grande, con el que, «si se le implora, responde», y, «si se le suplica, otorga»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "si se le implora, responde",
+       "source": "hadith:5486",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "si se le suplica, otorga",
+       "source": "hadith:5486",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Al-Hayy, Al-Qayyūm: estos dos nombres nobles indican todos los demás nombres más bellos, por correspondencia, por inclusión y por implicación necesaria"
+    },
+    "deep.5": {
+     "tr": "y la referencia de todos los atributos de perfección remite a estos dos nombres nobles"
+    },
+    "deep.7": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
