@@ -665,6 +665,13 @@ export async function checkMuyassarRow(row, lang, ctx) {
     const latin = text.match(/[A-Za-zÀ-ɏ]+/g)
     if (latin) err(`Latin letters in Urdu: ${latin.slice(0, 5).join(' ')}`)
     if (/[٪٬]/.test(text)) err('odd_marks U+066A/U+066C')
+  } else if (lang === 'am') {
+    // Amharic is written in Ethiopic script: at least 80% of the letters, the ayah's Arabic words kept in quotation
+    // marks or parentheses (decision 62, as Urdu) set aside, and no Latin letter at all
+    const own = (textOut.replace(/\p{Script=Arabic}+/gu, ' ').match(/\p{L}/gu) ?? []).length || 1
+    if ((textOut.match(/\p{Script=Ethiopic}/gu) ?? []).length / own < 0.8) err('not_target_language: under 80% Ethiopic script')
+    const latin = text.match(/[A-Za-zÀ-ɏ]+/g)
+    if (latin) err(`Latin letters in Amharic: ${latin.slice(0, 5).join(' ')}`)
   } else if (share(/\p{Script=Latin}/gu) < 0.8) err('not_target_language: under 80% Latin script')
   if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(text)) err('wrong_script')
   const ay = ctx.ayah?.(row.id)

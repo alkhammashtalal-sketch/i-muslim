@@ -116,6 +116,18 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
     expect((await errorsOf(row('ur', 'quran:1:1', ar, ['اور Allah بخشنے والا، رحم والا ہے۔'], ['And Allah is forgiving, merciful.']), 'ur', c)).join()).toMatch(/Latin letters in Urdu/)
   })
 
+  it('reads Amharic by its Ethiopic script: at least 80% of the letters, no Latin letter (add-on 0072-add178)', async () => {
+    const ar = 'وأن الله غفور رحيم.'
+    const c0 = ctxFor('am', { 'quran:1:1': ar })
+    const c = { ...c0, gl: { ...c0.gl, muyassar: { terms: { 'm.allah': { ar: 'الله', render: 'አላህ' } } } } }
+    const am = ['እንዲሁም አላህ መሐሪና አዛኝ ነው።']
+    const G = { glossaryTerms: ['m.allah'] }
+    const back = ['And Allah is forgiving and merciful.']
+    expect(await errorsOf(row('am', 'quran:1:1', ar, am, back, G), 'am', c)).toEqual([])
+    expect((await errorsOf(row('am', 'quran:1:1', ar, ['And Allah is forgiving and merciful.'], back, G), 'am', c)).join()).toMatch(/not_target_language: under 80% Ethiopic/)
+    expect((await errorsOf(row('am', 'quran:1:1', ar, ['እንዲሁም Allah መሐሪና አዛኝ ነው።'], back, G), 'am', c)).join()).toMatch(/Latin letters in Amharic/)
+  })
+
   it('gives an ayah the Muyassar quotes by its human translation from our data, never translated', async () => {
     const ar = 'ثم قال تعالى: {رَبَّنَا ظَلَمْنَا أَنْفُسَنَا (7:23)} فتاب الله عليه.'
     const human = 'Unser Herr, wir haben uns selbst Unrecht zugefügt.'
