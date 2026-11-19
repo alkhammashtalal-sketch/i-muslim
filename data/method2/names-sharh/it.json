@@ -14160,6 +14160,12 @@
       "status": "pass",
       "fixed": true,
       "note": "item: «وإني لغفار» is 20:82's own wording in Allah's «I»; the draft put our «Egli è Al-Ghaffār» in its place. Our words never speak as Allah, and an ayah's words are not ours to translate (decision 168): Rowwad's span «Sono in verità Perdonatore» after the frame «Allah dice:», which names the speaker of the first person. The quote's record waits for decision 168's FORCE ['وإني لغفار', 'quran:20:82'] (06def1237, names-sharh-force5), not on this branch; once merged the draft is «Allah dice: {1|Sono in verità Perdonatore}, cioè: …» with 4:136 as {2|…}. 4:136: Rowwad carries «ورسله» («i Suoi profeti»), so the Hindi fail of #161 does not arise"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Rowwad spans verbatim: «Sono in verità Perdonatore» (20:82) and 4:136's «Allāh, e i Suoi angeli, e i Suoi Libri, e i Suoi profeti e l'ultimo Giorno» (carries «ورسله»). Frame «Allah dice:» names the speaker of the ayah's «I»; our words stay third person. Note: the 20:82 span is not yet in the quotes record (waits for the FORCE in names-sharh-force5, as the review note says)."
      }
     },
     {
@@ -21779,6 +21785,12 @@
       "status": "pass",
       "fixed": true,
       "note": "item: «ونحن الوارثون» is 15:23's own wording in Allah's «We»; the draft's «E Lui è l'Erede» put our third person in its place. Our words never speak as Allah and an ayah's words are not ours to translate (decision 168): Rowwad's 15:23 span «e siamo Noi gli Eredi» after the frame «Allah dice:». Its record waits for decision 168's FORCE ['ونحن الوارثون', 'quran:15:23', 'ونحن الوارثون كقوله'] (06def1237, names-sharh-force5); once merged the draft is «Allah dice: {1|e siamo Noi gli Eredi}, come la Sua parola: {2}»"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Rowwad spans verbatim: 15:23 «e siamo Noi gli Eredi» and the whole of 19:40. «come la Sua parola» renders «كقوله». Note: the 15:23 span is not yet in the quotes record (waits for names-sharh-force5)."
      }
     },
     {
@@ -21812,6 +21824,12 @@
       "status": "pass",
       "fixed": true,
       "note": "item: «ha informato che Lui, l'Altissimo: «Noi…»» was no sentence and left 19:40's «Noi» without a speaker; the scholar retells 19:40 in the third person (#114), so the span stands verbatim after «ha informato dicendo:»"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span «Noi erediteremo la terra e quelli che ci abitano, e torneranno a Noi» is verbatim from Rowwad 19:40 and covers the retold run. The frame «ha informato dicendo:» is acceptable; «ha informato che» would read a little more naturally but would then misattribute the first person, so no issue."
      }
     },
     {
@@ -23640,6 +23658,12 @@
       "status": "pass",
       "fixed": true,
       "note": "item: the second 16:53 span ran past the run: «è a Lui che gridate aiuto» (تجأرون) is not the scholar's «يرجعون، وبه يتضرعون», which our words then said again; the span is cut to «se vi prende una disgrazia» (مسهم الضر) and our «al quale … ritornano» carries «فإليه» (as en, de, fr, es); the frame «quanto ai servi,» removed (as 29.deep.1)"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Both 16:53 spans are verbatim from Rowwad and cut to the run («مسهم الضر»); «فإليه يرجعون» and «وبه يتضرعون» are the scholar's own words and are rendered by ours, not by the ayah's «gridate aiuto». Style only: «ha abbracciato» for «عم» is a little literal."
      }
     },
     {
@@ -23783,6 +23807,12 @@
       "status": "pass",
       "fixed": true,
       "note": "item: «أحاكم إليه، وأتقيد بأوامره ونواهيه» describe the other judge of the rhetorical question; the draft made them a statement about Allah (as es, de)"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span «Devo forse accettare un giudice all'infuori di Allāh» is verbatim from Rowwad 6:114 and is the ayah run; the rest is the scholar's own words, rendered faithfully, including that «أحاكم إليه…» describes the other judge. Back is fair."
      }
     },
     {
@@ -25292,6 +25322,12 @@
       "status": "pass",
       "fixed": true,
       "note": "item: decision 161: the run «السيدُ الله» in HadeethEnc's own Italian of 3389 («Il vero Signore è Allah»), not the Arabic with the English (#135 (ب) is the last resort, CLAUDE.md §1); «vero» renders the exclusive definite article of «السيدُ الله» (the Master in full is Allah alone), it adds no meaning; «Signore» is HadeethEnc's word for «السيد» in the scene, the same root as the file's «signoria» for «السؤدد» that follows"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span «Il vero Signore è Allah» is verbatim from HadeethEnc Italian 3389. Our words are faithful (signoria perfetta, creature, servi); «vero» renders the exclusive article, as the review note argues. Style only: «dunque» appears twice."
      }
     },
     {
@@ -27148,6 +27184,12 @@
       "status": "pass",
       "fixed": true,
       "note": "item: decisions 166 and 169 (the force4 FORCE, merged): «وهو وتر» and «يحب الوتر» are both 10416's words, the hadith whose explanation the card quotes; the draft translated «وهو وتر» («Ed Egli è Witr») and kept «يحب الوتر» from 11271. No Italian HadeethEnc text of 10416 or 11271, so both stay Arabic with 10416's English beside (#135 (ب)); our «Egli» before the second takes its person (as de)"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Both spans checked against HadeethEnc 10416 (no Italian text exists; the English «He is One» and «He loves odd numbers» are verbatim from its English). Our words are faithful to the Arabic, third person, nothing translated from the run. Minor style only: «non ha socio» is slightly stiff Italian («non ha associati»)."
      }
     },
     {
@@ -27253,6 +27295,12 @@
       "status": "pass",
       "fixed": true,
       "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again, so it is forced (decision 169); the draft's «ama ciò che è dispari» was our translation of it; basis as 95.meaning.0"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Sentence and basis both keep «يحب الوتر» Arabic with HadeethEnc's English verbatim; our Italian matches the Arabic sentence and its basis; back is fair."
      }
     },
     {
