@@ -220,15 +220,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "क्योंकि वह अपने गुणों में पूर्ण है: अल-अलीम जिसका ज्ञान पूर्ण हो चुका है, अल-हलीम जिसका धैर्य पूर्ण हो चुका है, अर-रहीम जिसकी दया पूर्ण हुई, जिसकी दया हर चीज़ को समेटे हुए है",
-     "quotes": [],
+     "tr": "क्योंकि वह अपने गुणों में पूर्ण है: अल-अलीम जिसका ज्ञान पूर्ण हो चुका है, अल-हलीम जिसका धैर्य पूर्ण हो चुका है, अर-रहीम जिसकी दया पूर्ण हुई, जिसकी दया «प्रत्येक चीज़ को घेरे हुए है»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "प्रत्येक चीज़ को घेरे हुए है",
+       "source": "quran:7:156",
+       "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "Because He is perfect in His attributes: the All-Knowing whose knowledge is complete, the Forbearing whose forbearance is complete, the Merciful whose mercy is complete, whose mercy encompasses everything",
-     "back": "Because He is perfect in His attributes: Al-Alim, whose knowledge is complete; Al-Halim, whose forbearance is complete; Ar-Rahim, whose mercy is complete, whose mercy embraces everything"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «is encompassing each thing»",
+     "back": "because He is perfect in His attributes: Al-Alim, whose knowledge has become perfect, Al-Halim, whose forbearance has become perfect, Ar-Rahim, whose mercy became perfect, whose mercy «is encompassing every thing»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)’s span «प्रत्येक चीज़ को घेरे हुए है» says «وسعت … كل شيء», the shortest that does; «दया» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -2309,7 +2322,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "So let no one despair of Allah's mercy, however many his sins.",
-     "back": "So let no one despair of Allah's mercy, however many his sins become."
+     "back": "So let no one despair of Allah's mercy, however many his sins become.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): basis 39:53 [11] (the span ends at it): an explanation that agrees with the span, the occasion: polytheists who had killed and fornicated asked for an expiation, and 25:68 and this ayah came down (Bukhari 4810)",
+      "footnotes": [
+       "39:53 [11]"
+      ]
+     }
     },
     {
      "id": "name-8.easy.2",
@@ -2701,7 +2722,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "«Indeed my Lord is near and responsive (to prayers)», that is: near to the one who called on Him, with a calling of asking or a calling of worship, He answers him by giving him what he asked and accepting his worship",
-     "back": "«Indeed my Lord is near, (and) responsive (to prayers)», that is: He is near to whoever calls on Him, whether a call of asking or a call of worship; He answers him by granting his request and accepting his worship"
+     "back": "«Indeed my Lord is near, (and) responsive (to prayers)», that is: He is near to whoever calls on Him, whether a call of asking or a call of worship; He answers him by granting his request and accepting his worship",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 11:61 [21] (the span ends at it): a cross-reference, «see al-Baqarah 186»",
+      "footnotes": [
+       "11:61 [21]"
+      ]
+     }
     },
     {
      "id": "name-9.deep.2",
@@ -2784,7 +2813,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "«Indeed my Lord is near and responsive (to prayers)», as the Exalted said: «And (O Prophet!) when My servants ask you about Me, then indeed I am (to them) near. I answer the call of the caller when he calls Me»",
-     "back": "«Indeed my Lord is near, (and) responsive (to prayers)», as the Exalted said: «And (O Prophet), when My servants ask you about Me, then surely I am near (to them). I answer the prayer of the one who calls when he calls on Me»"
+     "back": "«Indeed my Lord is near, (and) responsive (to prayers)», as the Exalted said: «And (O Prophet), when My servants ask you about Me, then surely I am near (to them). I answer the prayer of the one who calls when he calls on Me»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 11:61 [21] (the span ends at it): a cross-reference, «see al-Baqarah 186»",
+      "footnotes": [
+       "11:61 [21]"
+      ]
+     }
     },
     {
      "id": "name-9.deep.5",
@@ -3173,7 +3210,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item, 11.easy.0's basis and 11.deep.5: our «जो पूर्ण है:» («who is perfect:») before the partial span of 20:8 taken out; the span stands as its own clause (decision 152); 112:1 quoted in Omari's words"
+      "note": "item, 11.easy.0's basis and 11.deep.5: our «जो पूर्ण है:» («who is perfect:») before the partial span of 20:8 taken out; the span stands as its own clause (decision 152); 112:1 quoted in Omari's words | footnote (decision 164 (ج)): item 112:1 [1] (the span ends at it): an explanation that agrees with the span, «أحد»: no partner in His being or attributes, one, not like a tree with branches",
+      "footnotes": [
+       "112:1 [1]"
+      ]
      }
     },
     {
@@ -3903,7 +3943,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "And part of His generosity is that «He taught man what he did not know».",
-     "back": "And of His generosity is that «He taught man what he did not know»."
+     "back": "And of His generosity is that «He taught man what he did not know».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 96:5 [1] (the span ends at it): an explanation that agrees with the span, the first revelation, in the cave of Hira; basis 96:5 [1] (the span ends at it): an explanation that agrees with the span, the first revelation, in the cave of Hira",
+      "footnotes": [
+       "96:5 [1]"
+      ]
+     }
     },
     {
      "id": "name-13.deep.1",
@@ -5131,7 +5179,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis (and 17.deep.7, 18.easy.1's basis): «अल्लाह के विषय में «…» है» left the quote hanging without a construction"
+      "note": "basis (and 17.deep.7, 18.easy.1's basis): «अल्लाह के विषय में «…» है» left the quote hanging without a construction | footnote (decision 164 (ج)): basis 42:11 [9] (inside the span): an explanation that agrees with the span, none is like Him in His being, attributes or acts",
+      "footnotes": [
+       "42:11 [9]"
+      ]
      }
     },
     {
@@ -5277,7 +5328,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: as 17.easy.2's basis"
+      "note": "item: as 17.easy.2's basis | footnote (decision 164 (ج)): item 42:11 [9] (inside the span): an explanation that agrees with the span, none is like Him in His being, attributes or acts",
+      "footnotes": [
+       "42:11 [9]"
+      ]
      }
     },
     {
@@ -5493,7 +5547,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: as 17.easy.2's basis"
+      "note": "basis: as 17.easy.2's basis | footnote (decision 164 (ج)): basis 42:11 [9] (inside the span): an explanation that agrees with the span, none is like Him in His being, attributes or acts",
+      "footnotes": [
+       "42:11 [9]"
+      ]
      }
     },
     {
@@ -6271,7 +6328,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item and 21.easy.2's basis: «उसकी तआला के» is not a Hindi construction; 42:11 quoted in Omari's words"
+      "note": "item and 21.easy.2's basis: «उसकी तआला के» is not a Hindi construction; 42:11 quoted in Omari's words | footnote (decision 164 (ج)): item 42:11 [9] (inside the span): an explanation that agrees with the span, none is like Him in His being, attributes or acts",
+      "footnotes": [
+       "42:11 [9]"
+      ]
      }
     },
     {
@@ -6370,7 +6430,11 @@
      "back": "And His sight is not like the sight of creatures: «there is nothing like Him».",
      "review": {
       "status": "pass",
-      "fixed": true
+      "fixed": true,
+      "note": "footnote (decision 164 (ج)): item 42:11 [9] (inside the span): an explanation that agrees with the span, none is like Him in His being, attributes or acts",
+      "footnotes": [
+       "42:11 [9]"
+      ]
      }
     },
     {
@@ -6410,7 +6474,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "The Exalted said: «who sees you when you stand. And your moving about among those who prostrate. Indeed He is the All-Hearing, the All-Knowing.»",
-     "back": "The Exalted said: «Who sees you when you stand up.» «And your movements among those who prostrate.» «Surely He alone is the All-Hearing, the All-Knowing.»"
+     "back": "The Exalted said: «Who sees you when you stand up.» «And your movements among those who prostrate.» «Surely He alone is the All-Hearing, the All-Knowing.»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 26:219 [40] (the span ends at it): an explanation that agrees with the span, at every time, alone or among people",
+      "footnotes": [
+       "26:219 [40]"
+      ]
+     }
     },
     {
      "id": "name-21.deep.2",
@@ -6513,7 +6585,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "At-Tawwab who has always accepted the repentance of the repentant and forgiven the sins of those who turn back; so whoever made «sincere repentance before Allah», Allah accepted his repentance",
-     "back": "At-Tawwab, who has ever been accepting the repentance of the repentant and forgiving the sins of those who turn back; so whoever made «sincere repentance to Allah», Allah accepted his repentance"
+     "back": "At-Tawwab, who has ever been accepting the repentance of the repentant and forgiving the sins of those who turn back; so whoever made «sincere repentance to Allah», Allah accepted his repentance",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 66:8 [6] (the span ends at it): an explanation that agrees with the span, sincere repentance: leaving the sin, regret, resolve, and restoring what was taken",
+      "footnotes": [
+       "66:8 [6]"
+      ]
+     }
     },
     {
      "id": "name-22.meaning.1",
@@ -6583,7 +6663,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "At-Tawwab accepts the repentance of everyone who returns to Him sincerely, whatever his sin.",
-     "back": "At-Tawwab accepts the repentance of everyone who returns to Him sincerely, whatever his sin."
+     "back": "At-Tawwab accepts the repentance of everyone who returns to Him sincerely, whatever his sin.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): basis 66:8 [6] (the span ends at it): an explanation that agrees with the span, sincere repentance: leaving the sin, regret, resolve, and restoring what was taken",
+      "footnotes": [
+       "66:8 [6]"
+      ]
+     }
     },
     {
      "id": "name-22.easy.1",
@@ -7007,7 +7095,10 @@
      "back": "So He is the One who «holds the heavens and the earth lest they cease (from their places)», and protects the creatures with His blessings",
      "review": {
       "status": "pass",
-      "note": "item: Omari's «थामे (रोके) हुए है» (holds) stands between «आकाशों और धरती» and «हट न जाएँ», the two parts of the run, so the span cannot leave it out; the scholar's «يحفظ» explains 35:41's «يمسك», the same sense"
+      "note": "item: Omari's «थामे (रोके) हुए है» (holds) stands between «आकाशों और धरती» and «हट न जाएँ», the two parts of the run, so the span cannot leave it out; the scholar's «يحفظ» explains 35:41's «يمسك», the same sense | footnote (decision 164 (ج)): item 35:41 [15] (inside the span): an explanation that agrees with the span, the Prophet ﷺ recited this whole ayah at night looking at the sky (Bukhari 7452)",
+      "footnotes": [
+       "35:41 [15]"
+      ]
      }
     },
     {
@@ -14757,7 +14848,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "«Whatever mercy Allah opens for people, none can withhold it»",
-     "back": "«Whatever mercy Allah opens for people, none can withhold it»"
+     "back": "«Whatever mercy Allah opens for people, none can withhold it»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 35:2 [2] (inside the span): an explanation that agrees with the span, i.e. He gives health, wealth, knowledge; basis 35:2 [2] (inside the span): an explanation that agrees with the span, i.e. He gives health, wealth, knowledge",
+      "footnotes": [
+       "35:2 [2]"
+      ]
+     }
     },
     {
      "id": "name-52.deep.1",
@@ -16574,7 +16673,10 @@
      "back": "And of His greatness is that «on the Day of Resurrection the whole earth will be in His single grip».",
      "review": {
       "status": "pass",
-      "note": "item and basis: Omari's 39:67 keeps «قبضته» (His grip) and «بيمينه» (in His right hand) as the attributes they are (unlike Basmeih's «genggaman kuasaNya» in ms); passed"
+      "note": "item and basis: Omari's 39:67 keeps «قبضته» (His grip) and «بيمينه» (in His right hand) as the attributes they are (unlike Basmeih's «genggaman kuasaNya» in ms); passed | footnote (decision 164 (ج)): basis 39:67 [14] (inside the span): an explanation that agrees with the span, the hadith of the rabbi and the fingers (Bukhari 4812 and others)",
+      "footnotes": [
+       "39:67 [14]"
+      ]
      }
     },
     {
@@ -16587,15 +16689,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "और उसकी बड़ाई में से यह है कि उसकी कुर्सी ने आकाशों और धरती को घेर रखा है, और उसकी महानता और बड़ाई में से यह है कि बंदों के माथे उसके हाथ में हैं, इसलिए वे उसकी इच्छा के बिना कुछ नहीं करते",
-     "quotes": [],
+     "tr": "और उसकी बड़ाई में से यह है कि «उसकी कुर्सी आकाशों और धरती को व्याप्त है», और उसकी महानता और बड़ाई में से यह है कि बंदों के माथे उसके हाथ में हैं, इसलिए वे उसकी इच्छा के बिना कुछ नहीं करते",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "उसकी कुर्सी आकाशों और धरती को व्याप्त है",
+       "source": "quran:2:255",
+       "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "And part of His grandeur is that His Kursi encompasses the heavens and the earth, and part of His greatness and grandeur is that the servants' forelocks are in His hand, so they do nothing except by His will",
-     "back": "And of His grandeur is that His Kursi encompasses the heavens and the earth; and of His greatness and grandeur is that the forelocks of the servants are in His Hand, so they do nothing except by His will"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "And part of His grandeur is that «His Kursi is pervading the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "back": "And of His greatness is this, that «His Kursi pervades the heavens and the earth», and of His majesty and greatness is this, that the foreheads of the servants are in His hand, therefore they do nothing without His will",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)’s span «उसकी कुर्सी आकाशों और धरती को व्याप्त है» says the run"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -18138,7 +18253,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "«My Lord is near, He accepts» that is: near to the one who calls on Him, whether the call of asking or the call of worship; He answers him by giving him what he asks and accepting his worship",
-     "back": "«Indeed my Lord is near, (and) responsive (to prayers)», that is: He is near to whoever calls on Him, whether a call of asking or a call of worship; He answers him by granting his request and accepting his worship"
+     "back": "«Indeed my Lord is near, (and) responsive (to prayers)», that is: He is near to whoever calls on Him, whether a call of asking or a call of worship; He answers him by granting his request and accepting his worship",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 11:61 [21] (the span ends at it): a cross-reference, «see al-Baqarah 186»",
+      "footnotes": [
+       "11:61 [21]"
+      ]
+     }
     },
     {
      "id": "name-65.easy.0",
@@ -18253,7 +18376,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "A general answer to everyone who called on Him, a calling of worship or a calling of asking; the Exalted said: «And your Lord has said: Call on Me. I will respond to you»",
-     "back": "A general answer to everyone who calls on Him, with the call of worship or the call of asking; the Exalted said: «And your Lord has said: Call on Me; I will answer your prayer»"
+     "back": "A general answer to everyone who calls on Him, with the call of worship or the call of asking; the Exalted said: «And your Lord has said: Call on Me; I will answer your prayer»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 40:60 [18] (inside the span): an explanation that agrees with the span, the hadith «supplication is worship», then he recited this ayah (Tirmidhi 2969)",
+      "footnotes": [
+       "40:60 [18]"
+      ]
+     }
     },
     {
      "id": "name-65.deep.2",
@@ -18385,15 +18516,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p1",
-     "tr": "और उनकी विशालता, तो उसके गुणों में से हर गुण की शान महान है, इसलिए वह अल-अलीम है जो अपने ज्ञान में पूर्ण है, अर-रहीम है जिसकी दया ने हर चीज़ को घेर रखा है, अल-क़दीर है जिसे कोई चीज़ अक्षम नहीं करती",
-     "quotes": [],
+     "tr": "और उनकी विशालता, तो उसके गुणों में से हर गुण की शान महान है, इसलिए वह अल-अलीम है जो अपने ज्ञान में पूर्ण है, अर-रहीम है जिसकी दया «प्रत्येक चीज़ को घेरे हुए है», अल-क़दीर है जिसे कोई चीज़ अक्षम नहीं करती",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "प्रत्येक चीज़ को घेरे हुए है",
+       "source": "quran:7:156",
+       "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "And their vastness, so every attribute of His is great in standing; He is al-Alim, complete in His knowledge, ar-Rahim, whose mercy encompasses everything, al-Qadir, whom nothing overpowers",
-     "back": "and their vastness; so every one of His attributes is great in standing: He is Al-Alim, perfect in His knowledge; Ar-Rahim, whose mercy encompasses everything; Al-Qadir, whom nothing can escape"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «is encompassing each thing», Al-Qadīr whom nothing overcomes",
+     "back": "and their vastness, so the standing of every attribute among His attributes is great, therefore He is Al-Alim, perfect in His knowledge, Ar-Rahim, whose mercy «is encompassing every thing», Al-Qadir, whom nothing renders incapable",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)’s span «प्रत्येक चीज़ को घेरे हुए है» says «وسعت … كل شيء», the shortest that does; «दया» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -18470,16 +18614,29 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p1",
-      "tr": "तो वह अल-अलीम है जो अपने ज्ञान में पूर्ण है, अर-रहीम है जिसकी दया ने हर चीज़ को घेर रखा है, अल-क़दीर है जिसे कोई चीज़ अक्षम नहीं करती",
-      "quotes": []
+      "tr": "तो वह अल-अलीम है जो अपने ज्ञान में पूर्ण है, अर-रहीम है जिसकी दया «प्रत्येक चीज़ को घेरे हुए है», अल-क़दीर है जिसे कोई चीज़ अक्षम नहीं करती",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "प्रत्येक चीज़ को घेरे हुए है",
+        "source": "quran:7:156",
+        "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+        "span": true
+       }
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "So every attribute of His is great: His knowledge is complete, and His mercy «encompasses everything», and nothing overpowers His power.",
-     "back": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing escapes His power."
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «is encompassing each thing», and nothing overcomes His power.",
+     "back": "So every attribute among His attributes is great: His knowledge is perfect, and His mercy «is encompassing every thing», and nothing renders His power incapable.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)’s span «प्रत्येक चीज़ को घेरे हुए है» says «وسعت … كل شيء», the shortest that does; «दया» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.easy.2",
@@ -19112,7 +19269,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "As His saying: «in whatever form He willed, He assembled you»",
-     "back": "As in His saying: «In whatever form He willed, He has fashioned you.»"
+     "back": "As in His saying: «In whatever form He willed, He has fashioned you.»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 82:8 [2] (the span ends at it): an explanation that agrees with the span, the signs of His power in man's making: do not deem the Rising impossible",
+      "footnotes": [
+       "82:8 [2]"
+      ]
+     }
     },
     {
      "id": "name-68.deep.2",
@@ -19861,7 +20026,15 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
      "translatorBack": "«He is Allah, other than whom there is no true god, the King» that is: the Owner of all things, disposing of them without any prevention or resistance",
-     "back": "«He is Allah, other than whom there is no true god, He is the King», that is: Owner of all things, disposing of them without hindrance or resistance"
+     "back": "«He is Allah, other than whom there is no true god, He is the King», that is: Owner of all things, disposing of them without hindrance or resistance",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 59:23 [10] (inside the span): an explanation that agrees with the span, eleven of His names here, and the hadith of the ninety-nine names",
+      "footnotes": [
+       "59:23 [10]"
+      ]
+     }
     },
     {
      "id": "name-71.easy.0",
@@ -21509,7 +21682,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: «मियादें … निर्धारित कीं» (feminine plural agreement)"
+      "note": "basis: «मियादें … निर्धारित कीं» (feminine plural agreement) | footnote (decision 164 (ج)): basis 76:1 [1] (inside the span): an explanation that agrees with the span, i.e. he had no existence",
+      "footnotes": [
+       "76:1 [1]"
+      ]
      }
     },
     {

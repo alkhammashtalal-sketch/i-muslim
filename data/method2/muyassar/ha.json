@@ -10,6 +10,1962 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:37:40",
+   "ar": "إلا عباد الله تعالى الذين أخلصوا له في عبادته، فأخلصهم واختصهم برحمته؛ فإنهم ناجون من العذاب الأليم.",
+   "sentences": [
+    "Fãce bãyin Allah Maɗaukaki waɗanda suka tsarkake bautarsu ga Shi, sai Ya tsarkake su, kuma Ya keɓe su da rahamarSa;",
+    "to, lalle sũ, mãsu tsĩra ne daga azãba mai raɗaɗi."
+   ],
+   "text": "Fãce bãyin Allah Maɗaukaki waɗanda suka tsarkake bautarsu ga Shi, sai Ya tsarkake su, kuma Ya keɓe su da rahamarSa; to, lalle sũ, mãsu tsĩra ne daga azãba mai raɗaɗi.",
+   "backSentences": [
+    "Except the servants of Allah the Exalted who were sincere to Him in their worship, so He purified them and singled them out with His mercy;",
+    "for indeed they are ones saved from the painful torment."
+   ],
+   "backTranslation": "Except the servants of Allah the Exalted who were sincere to Him in their worship, so He purified them and singled them out with His mercy; for indeed they are ones saved from the painful torment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:41",
+   "ar": "أولئك المخلصون لهم في الجنة رزق معلوم لا ينقطع.",
+   "sentences": [
+    "Waɗannan mãsu tsarkake bautarsu suna da abinci sananne a Aljanna, bã ya yankẽwa."
+   ],
+   "text": "Waɗannan mãsu tsarkake bautarsu suna da abinci sananne a Aljanna, bã ya yankẽwa.",
+   "backSentences": [
+    "Those sincere ones have in Paradise a known provision that does not cease."
+   ],
+   "backTranslation": "Those sincere ones have in Paradise a known provision that does not cease.",
+   "glossaryTerms": [
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:42",
+   "ar": "ذلك الرزق فواكه متنوعة، وهم مكرمون بكرامة الله لهم في جنات النعيم الدائم.",
+   "sentences": [
+    "Wancan arziki 'ya'yan itãcen marmari iri daban-daban ne, sunã waɗanda ake girmamãwa da girmamãwar Allah “A cikin gidãjen Aljannar ni'ima.” [Sũrar As-Saffat 37:43, ma'anar Alƙur'ãni ta Gummi] Ni'ima mai dawwama."
+   ],
+   "text": "Wancan arziki 'ya'yan itãcen marmari iri daban-daban ne, sunã waɗanda ake girmamãwa da girmamãwar Allah “A cikin gidãjen Aljannar ni'ima.” [Sũrar As-Saffat 37:43, ma'anar Alƙur'ãni ta Gummi] Ni'ima mai dawwama.",
+   "backSentences": [
+    "That provision is various fruits, they are honoured with Allah's honour “In the gardens of bliss.” [As-Saffat 37:43, Gummi's translation of the meanings] Everlasting bliss."
+   ],
+   "backTranslation": "That provision is various fruits, they are honoured with Allah's honour “In the gardens of bliss.” [As-Saffat 37:43, Gummi's translation of the meanings] Everlasting bliss.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:43",
+     "sura": 37,
+     "aya": 43,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A cikin gidãjen Aljannar ni'ima."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:43",
+   "ar": "ذلك الرزق فواكه متنوعة، وهم مكرمون بكرامة الله لهم في جنات النعيم الدائم.",
+   "sentences": [
+    "Wancan arziki 'ya'yan itãcen marmari iri daban-daban ne, sunã waɗanda ake girmamãwa da girmamãwar Allah “A cikin gidãjen Aljannar ni'ima.” [Sũrar As-Saffat 37:43, ma'anar Alƙur'ãni ta Gummi] Ni'ima mai dawwama."
+   ],
+   "text": "Wancan arziki 'ya'yan itãcen marmari iri daban-daban ne, sunã waɗanda ake girmamãwa da girmamãwar Allah “A cikin gidãjen Aljannar ni'ima.” [Sũrar As-Saffat 37:43, ma'anar Alƙur'ãni ta Gummi] Ni'ima mai dawwama.",
+   "backSentences": [
+    "That provision is various fruits, they are honoured with Allah's honour “In the gardens of bliss.” [As-Saffat 37:43, Gummi's translation of the meanings] Everlasting bliss."
+   ],
+   "backTranslation": "That provision is various fruits, they are honoured with Allah's honour “In the gardens of bliss.” [As-Saffat 37:43, Gummi's translation of the meanings] Everlasting bliss.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:43",
+     "sura": 37,
+     "aya": 43,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A cikin gidãjen Aljannar ni'ima."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:44",
+   "ar": "ومن كرامتهم عند ربهم وإكرام بعضهم بعضًا أنهم على سرر متقابلين فيما بينهم.",
+   "sentences": [
+    "Kuma daga girmamãwa a gare su a wurin Ubangijinsu, da girmama sãshensu ga sãshe, a tsakãninsu, cẽwa: “A kan karagu, sunã mãsu fuskantar jũna.” [Sũrar As-Saffat 37:44, ma'anar Alƙur'ãni ta Gummi]"
+   ],
+   "text": "Kuma daga girmamãwa a gare su a wurin Ubangijinsu, da girmama sãshensu ga sãshe, a tsakãninsu, cẽwa: “A kan karagu, sunã mãsu fuskantar jũna.” [Sũrar As-Saffat 37:44, ma'anar Alƙur'ãni ta Gummi]",
+   "backSentences": [
+    "And of their honour with their Lord, and their honouring one another, among themselves, that: “On couches, facing one another.” [As-Saffat 37:44, Gummi's translation of the meanings]"
+   ],
+   "backTranslation": "And of their honour with their Lord, and their honouring one another, among themselves, that: “On couches, facing one another.” [As-Saffat 37:44, Gummi's translation of the meanings]",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:44",
+     "sura": 37,
+     "aya": 44,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A kan karagu, sunã mãsu fuskantar jũna."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:45",
+   "ar": "يدار عليهم في مجالسهم بكؤوس خمر من أنهار جارية، لا يخافون انقطاعها، بيضاء في لونها، لذيذة في شربها، ليس فيها أذى للجسم ولا للعقل.",
+   "sentences": [
+    "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba."
+   ],
+   "text": "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba.",
+   "backSentences": [
+    "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind."
+   ],
+   "backTranslation": "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:46",
+   "ar": "يدار عليهم في مجالسهم بكؤوس خمر من أنهار جارية، لا يخافون انقطاعها، بيضاء في لونها، لذيذة في شربها، ليس فيها أذى للجسم ولا للعقل.",
+   "sentences": [
+    "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba."
+   ],
+   "text": "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba.",
+   "backSentences": [
+    "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind."
+   ],
+   "backTranslation": "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:47",
+   "ar": "يدار عليهم في مجالسهم بكؤوس خمر من أنهار جارية، لا يخافون انقطاعها، بيضاء في لونها، لذيذة في شربها، ليس فيها أذى للجسم ولا للعقل.",
+   "sentences": [
+    "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba."
+   ],
+   "text": "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba.",
+   "backSentences": [
+    "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind."
+   ],
+   "backTranslation": "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:48",
+   "ar": "وعندهم في مجالسهم نساء عفيفات، لا ينظرن إلى غير أزواجهن حسان الأعين، كأنهن بَيْض مصون لم تمسه الأيدي.",
+   "sentences": [
+    "Kuma a wurinsu, a cikin majalisai, akwai mãtan aure mãsu kãme kansu, bã sa kallon wanin mazansu, mãsu kyawun idãnu, kamar dai su ƙwai ne ɓõyayyu, waɗanda hannãye ba su taɓa shi ba."
+   ],
+   "text": "Kuma a wurinsu, a cikin majalisai, akwai mãtan aure mãsu kãme kansu, bã sa kallon wanin mazansu, mãsu kyawun idãnu, kamar dai su ƙwai ne ɓõyayyu, waɗanda hannãye ba su taɓa shi ba.",
+   "backSentences": [
+    "And with them, in their gatherings, there are chaste women, who look at none but their husbands, beautiful of eyes, as if they were hidden eggs that hands have not touched."
+   ],
+   "backTranslation": "And with them, in their gatherings, there are chaste women, who look at none but their husbands, beautiful of eyes, as if they were hidden eggs that hands have not touched.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:49",
+   "ar": "وعندهم في مجالسهم نساء عفيفات، لا ينظرن إلى غير أزواجهن حسان الأعين، كأنهن بَيْض مصون لم تمسه الأيدي.",
+   "sentences": [
+    "Kuma a wurinsu, a cikin majalisai, akwai mãtan aure mãsu kãme kansu, bã sa kallon wanin mazansu, mãsu kyawun idãnu, kamar dai su ƙwai ne ɓõyayyu, waɗanda hannãye ba su taɓa shi ba."
+   ],
+   "text": "Kuma a wurinsu, a cikin majalisai, akwai mãtan aure mãsu kãme kansu, bã sa kallon wanin mazansu, mãsu kyawun idãnu, kamar dai su ƙwai ne ɓõyayyu, waɗanda hannãye ba su taɓa shi ba.",
+   "backSentences": [
+    "And with them, in their gatherings, there are chaste women, who look at none but their husbands, beautiful of eyes, as if they were hidden eggs that hands have not touched."
+   ],
+   "backTranslation": "And with them, in their gatherings, there are chaste women, who look at none but their husbands, beautiful of eyes, as if they were hidden eggs that hands have not touched.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:50",
+   "ar": "فأقبل بعضهم على بعض يتساءلون عن أحوالهم في الدنيا وما كانوا يعانون فيها، وما أنعم الله به عليهم في الجنة، وهذا من تمام الأنس.",
+   "sentences": [
+    "“Sai sãshensu ya fuskanta a kan sãshe, sunã tambayar jũna.” [Sũrar As-Saffat 37:50, ma'anar Alƙur'ãni ta Gummi] Tambayar jũna game da halinsu a dũniya, da abin da suka sha wahala a cikinta, da abin da Allah Ya yi musu na ni'ima a Aljanna, kuma wannan yanã daga cikar abõtaka."
+   ],
+   "text": "“Sai sãshensu ya fuskanta a kan sãshe, sunã tambayar jũna.” [Sũrar As-Saffat 37:50, ma'anar Alƙur'ãni ta Gummi] Tambayar jũna game da halinsu a dũniya, da abin da suka sha wahala a cikinta, da abin da Allah Ya yi musu na ni'ima a Aljanna, kuma wannan yanã daga cikar abõtaka.",
+   "backSentences": [
+    "“Then some of them turned to others, asking one another.” [As-Saffat 37:50, Gummi's translation of the meanings] Asking one another about their state in the world, and what they used to suffer in it, and what Allah favoured them with in Paradise, and this is from the perfection of intimacy."
+   ],
+   "backTranslation": "“Then some of them turned to others, asking one another.” [As-Saffat 37:50, Gummi's translation of the meanings] Asking one another about their state in the world, and what they used to suffer in it, and what Allah favoured them with in Paradise, and this is from the perfection of intimacy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:50",
+     "sura": 37,
+     "aya": 50,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai sãshensu ya fuskanta a kan sãshe, sunã tambayar jũna."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:51",
+   "ar": "قال قائل من أهل الجنة: لقد كان لي في الدنيا صاحب ملازم لي.",
+   "sentences": [
+    "Wani mai magana daga mutãnen Aljanna ya ce: Lalle, haƙĩƙa, wani abõki ya kasance a gare ni a dũniya, bã ya rabuwa da ni."
+   ],
+   "text": "Wani mai magana daga mutãnen Aljanna ya ce: Lalle, haƙĩƙa, wani abõki ya kasance a gare ni a dũniya, bã ya rabuwa da ni.",
+   "backSentences": [
+    "A speaker from the people of Paradise said: Indeed, I had a companion in the world, who did not part from me."
+   ],
+   "backTranslation": "A speaker from the people of Paradise said: Indeed, I had a companion in the world, who did not part from me.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:52",
+   "ar": "يقول: كيف تصدِّق بالبعث الذي هو في غاية الاستغراب؟ أإذا متنا وتمزقنا وصرنا ترابًا وعظامًا، نُبعث ونُحاسب ونُجازى بأعمالنا؟",
+   "sentences": [
+    "Yanã cẽwa: Yãya zã ka gaskata da tãyarwar da ta fi ƙarfin mamãki?",
+    "Shin, idan mun mutu, kuma muka tsattsãge, kuma muka zama turɓaya da kasũsuwa, ashe, anã tãyar da mu, kuma anã yi mana lissafi, kuma anã sãka mana da ayyukanmu?"
+   ],
+   "text": "Yanã cẽwa: Yãya zã ka gaskata da tãyarwar da ta fi ƙarfin mamãki? Shin, idan mun mutu, kuma muka tsattsãge, kuma muka zama turɓaya da kasũsuwa, ashe, anã tãyar da mu, kuma anã yi mana lissafi, kuma anã sãka mana da ayyukanmu?",
+   "backSentences": [
+    "He says: How do you believe in the resurrection, which is beyond all astonishment?",
+    "When we have died, and been torn apart, and become dust and bones, are we raised, and reckoned with, and recompensed for our deeds?"
+   ],
+   "backTranslation": "He says: How do you believe in the resurrection, which is beyond all astonishment? When we have died, and been torn apart, and become dust and bones, are we raised, and reckoned with, and recompensed for our deeds?",
+   "glossaryTerms": [
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:53",
+   "ar": "يقول: كيف تصدِّق بالبعث الذي هو في غاية الاستغراب؟ أإذا متنا وتمزقنا وصرنا ترابًا وعظامًا، نُبعث ونُحاسب ونُجازى بأعمالنا؟",
+   "sentences": [
+    "Yanã cẽwa: Yãya zã ka gaskata da tãyarwar da ta fi ƙarfin mamãki?",
+    "Shin, idan mun mutu, kuma muka tsattsãge, kuma muka zama turɓaya da kasũsuwa, ashe, anã tãyar da mu, kuma anã yi mana lissafi, kuma anã sãka mana da ayyukanmu?"
+   ],
+   "text": "Yanã cẽwa: Yãya zã ka gaskata da tãyarwar da ta fi ƙarfin mamãki? Shin, idan mun mutu, kuma muka tsattsãge, kuma muka zama turɓaya da kasũsuwa, ashe, anã tãyar da mu, kuma anã yi mana lissafi, kuma anã sãka mana da ayyukanmu?",
+   "backSentences": [
+    "He says: How do you believe in the resurrection, which is beyond all astonishment?",
+    "When we have died, and been torn apart, and become dust and bones, are we raised, and reckoned with, and recompensed for our deeds?"
+   ],
+   "backTranslation": "He says: How do you believe in the resurrection, which is beyond all astonishment? When we have died, and been torn apart, and become dust and bones, are we raised, and reckoned with, and recompensed for our deeds?",
+   "glossaryTerms": [
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:54",
+   "ar": "قال هذا المؤمن الذي أُدخل الجنة لأصحابه: هل أنتم مُطَّلعون لنرى مصير ذلك القرين؟ فاطلع فرأى قرينه في وسط النار.",
+   "sentences": [
+    "Wannan mũmini wanda aka shigar da shi Aljanna ya ce wa abokansa: Shin, kõ ku mãsu tsinkãya ne, dõmin mu ga makõmar wancan abõki?",
+    "Sai ya tsinkãya, sai ya ga abõkinsa a cikin tsakar wuta."
+   ],
+   "text": "Wannan mũmini wanda aka shigar da shi Aljanna ya ce wa abokansa: Shin, kõ ku mãsu tsinkãya ne, dõmin mu ga makõmar wancan abõki? Sai ya tsinkãya, sai ya ga abõkinsa a cikin tsakar wuta.",
+   "backSentences": [
+    "This believer who was made to enter Paradise said to his companions: Are you, then, ones who look down, so that we see the end of that companion?",
+    "So he looked down, and he saw his companion in the middle of the Fire."
+   ],
+   "backTranslation": "This believer who was made to enter Paradise said to his companions: Are you, then, ones who look down, so that we see the end of that companion? So he looked down, and he saw his companion in the middle of the Fire.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:55",
+   "ar": "قال هذا المؤمن الذي أُدخل الجنة لأصحابه: هل أنتم مُطَّلعون لنرى مصير ذلك القرين؟ فاطلع فرأى قرينه في وسط النار.",
+   "sentences": [
+    "Wannan mũmini wanda aka shigar da shi Aljanna ya ce wa abokansa: Shin, kõ ku mãsu tsinkãya ne, dõmin mu ga makõmar wancan abõki?",
+    "Sai ya tsinkãya, sai ya ga abõkinsa a cikin tsakar wuta."
+   ],
+   "text": "Wannan mũmini wanda aka shigar da shi Aljanna ya ce wa abokansa: Shin, kõ ku mãsu tsinkãya ne, dõmin mu ga makõmar wancan abõki? Sai ya tsinkãya, sai ya ga abõkinsa a cikin tsakar wuta.",
+   "backSentences": [
+    "This believer who was made to enter Paradise said to his companions: Are you, then, ones who look down, so that we see the end of that companion?",
+    "So he looked down, and he saw his companion in the middle of the Fire."
+   ],
+   "backTranslation": "This believer who was made to enter Paradise said to his companions: Are you, then, ones who look down, so that we see the end of that companion? So he looked down, and he saw his companion in the middle of the Fire.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:56",
+   "ar": "قال المؤمن لقرينه المنكر للبعث: لقد قاربت أن تهلكني بصدك إياي عن الإيمان لو أطعتك. ولولا فضل ربي بهدايتي إلى الإيمان وتثبيتي عليه، لكنت من المحضرين في العذاب معك.",
+   "sentences": [
+    "Mũmini ya ce wa abõkinsa mai musun tãyarwa: Haƙĩƙa kã yi kusa da halakãni, dõmin kã hana ni daga ĩmãni, dã na yi maka biyayya.",
+    "Kuma dã bã dõmin falalar Ubangijĩna ba, ta shiryar da ni zuwa ga ĩmãni kuma ta tsai da ni a kansa, dã na kasance daga waɗanda ake halartarwa a cikin azãba tãre da kai."
+   ],
+   "text": "Mũmini ya ce wa abõkinsa mai musun tãyarwa: Haƙĩƙa kã yi kusa da halakãni, dõmin kã hana ni daga ĩmãni, dã na yi maka biyayya. Kuma dã bã dõmin falalar Ubangijĩna ba, ta shiryar da ni zuwa ga ĩmãni kuma ta tsai da ni a kansa, dã na kasance daga waɗanda ake halartarwa a cikin azãba tãre da kai.",
+   "backSentences": [
+    "The believer said to his companion, the denier of the resurrection: You came close to destroying me, because you prevented me from faith, had I obeyed you.",
+    "And had it not been for the favour of my Lord, in guiding me to faith and keeping me firm in it, I would have been among those brought forth into the torment with you."
+   ],
+   "backTranslation": "The believer said to his companion, the denier of the resurrection: You came close to destroying me, because you prevented me from faith, had I obeyed you. And had it not been for the favour of my Lord, in guiding me to faith and keeping me firm in it, I would have been among those brought forth into the torment with you.",
+   "glossaryTerms": [
+    "m.bath",
+    "m.iman"
+   ],
+   "termExceptions": {
+    "m.rabb": "«Ubangijĩna» (my Lord), the inflected first-person form that Gummi writes in 37:57 itself, not the bare «Ubangiji»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:57",
+   "ar": "قال المؤمن لقرينه المنكر للبعث: لقد قاربت أن تهلكني بصدك إياي عن الإيمان لو أطعتك. ولولا فضل ربي بهدايتي إلى الإيمان وتثبيتي عليه، لكنت من المحضرين في العذاب معك.",
+   "sentences": [
+    "Mũmini ya ce wa abõkinsa mai musun tãyarwa: Haƙĩƙa kã yi kusa da halakãni, dõmin kã hana ni daga ĩmãni, dã na yi maka biyayya.",
+    "Kuma dã bã dõmin falalar Ubangijĩna ba, ta shiryar da ni zuwa ga ĩmãni kuma ta tsai da ni a kansa, dã na kasance daga waɗanda ake halartarwa a cikin azãba tãre da kai."
+   ],
+   "text": "Mũmini ya ce wa abõkinsa mai musun tãyarwa: Haƙĩƙa kã yi kusa da halakãni, dõmin kã hana ni daga ĩmãni, dã na yi maka biyayya. Kuma dã bã dõmin falalar Ubangijĩna ba, ta shiryar da ni zuwa ga ĩmãni kuma ta tsai da ni a kansa, dã na kasance daga waɗanda ake halartarwa a cikin azãba tãre da kai.",
+   "backSentences": [
+    "The believer said to his companion, the denier of the resurrection: You came close to destroying me, because you prevented me from faith, had I obeyed you.",
+    "And had it not been for the favour of my Lord, in guiding me to faith and keeping me firm in it, I would have been among those brought forth into the torment with you."
+   ],
+   "backTranslation": "The believer said to his companion, the denier of the resurrection: You came close to destroying me, because you prevented me from faith, had I obeyed you. And had it not been for the favour of my Lord, in guiding me to faith and keeping me firm in it, I would have been among those brought forth into the torment with you.",
+   "glossaryTerms": [
+    "m.bath",
+    "m.iman"
+   ],
+   "termExceptions": {
+    "m.rabb": "«Ubangijĩna» (my Lord), the inflected first-person form that Gummi writes in 37:57 itself, not the bare «Ubangiji»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:58",
+   "ar": "أحقًا أننا مخلَّدون منعَّمون، فما نحن بميتين إلا موتتنا الأولى في الدنيا، وما نحن بمعذَّبين بعد دخولنا الجنة؟ إنَّ ما نحن فيه من نعيم لهُوَ الظَّفَر العظيم.",
+   "sentences": [
+    "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna?",
+    "Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma."
+   ],
+   "text": "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna? Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma.",
+   "backSentences": [
+    "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise?",
+    "Indeed what we are in, of bliss, is the great success."
+   ],
+   "backTranslation": "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise? Indeed what we are in, of bliss, is the great success.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:59",
+   "ar": "أحقًا أننا مخلَّدون منعَّمون، فما نحن بميتين إلا موتتنا الأولى في الدنيا، وما نحن بمعذَّبين بعد دخولنا الجنة؟ إنَّ ما نحن فيه من نعيم لهُوَ الظَّفَر العظيم.",
+   "sentences": [
+    "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna?",
+    "Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma."
+   ],
+   "text": "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna? Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma.",
+   "backSentences": [
+    "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise?",
+    "Indeed what we are in, of bliss, is the great success."
+   ],
+   "backTranslation": "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise? Indeed what we are in, of bliss, is the great success.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:60",
+   "ar": "أحقًا أننا مخلَّدون منعَّمون، فما نحن بميتين إلا موتتنا الأولى في الدنيا، وما نحن بمعذَّبين بعد دخولنا الجنة؟ إنَّ ما نحن فيه من نعيم لهُوَ الظَّفَر العظيم.",
+   "sentences": [
+    "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna?",
+    "Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma."
+   ],
+   "text": "Shin, gaskiya ne cẽwa mũ madawwama ne, mãsu ni'ima? Sai bã mu zama mãsu mutuwa ba, fãce mutuwarmu ta farko a dũniya, kuma bã mu zama waɗanda ake azabtarwa ba a bãyan mun shiga Aljanna? Lalle abin da muke a cikinsa na ni'ima shĩ ne babban rabo mai girma.",
+   "backSentences": [
+    "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise?",
+    "Indeed what we are in, of bliss, is the great success."
+   ],
+   "backTranslation": "Is it true that we are everlasting, in bliss? So we are not to die, except our first death in the world, and we are not to be those who are tormented after we have entered Paradise? Indeed what we are in, of bliss, is the great success.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:61",
+   "ar": "لمثل هذا النعيم الكامل، والخلود الدائم، والفوز العظيم، فليعمل العاملون في الدنيا؛ ليصيروا إليه في الآخرة.",
+   "sentences": [
+    "Dõmin irin wannan ni'ima cikakkiya, da dawwama ta har abada, da babban rabo mai girma, sai mãsu aiki su yi aiki a dũniya,",
+    "dõmin su kai gare shi a Lãhira."
+   ],
+   "text": "Dõmin irin wannan ni'ima cikakkiya, da dawwama ta har abada, da babban rabo mai girma, sai mãsu aiki su yi aiki a dũniya, dõmin su kai gare shi a Lãhira.",
+   "backSentences": [
+    "For the like of this complete bliss, and everlasting permanence, and great success, let the workers work in the world;",
+    "so that they reach it in the Hereafter."
+   ],
+   "backTranslation": "For the like of this complete bliss, and everlasting permanence, and great success, let the workers work in the world; so that they reach it in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:62",
+   "ar": "أذلك الذي سبق وصفه مِن نعيم الجنة خير ضيافة وعطاء من الله، أم شجرة الزقوم الخبيثة الملعونة، طعام أهل النار؟",
+   "sentences": [
+    "Shin, wancan da aka siffanta shi a baya, na ni'imar Aljanna, shĩ ne mafi alhẽri a matsayin liyafa da kyautã daga Allah, kõ kuwa itãciyar zaƙƙũm, mai ƙazanta, la'ananniya, abincin mutãnen wuta?"
+   ],
+   "text": "Shin, wancan da aka siffanta shi a baya, na ni'imar Aljanna, shĩ ne mafi alhẽri a matsayin liyafa da kyautã daga Allah, kõ kuwa itãciyar zaƙƙũm, mai ƙazanta, la'ananniya, abincin mutãnen wuta?",
+   "backSentences": [
+    "Is that which was described before, of the bliss of Paradise, better as hospitality and a gift from Allah, or the tree of zaqqum, the filthy, the cursed, the food of the people of the Fire?"
+   ],
+   "backTranslation": "Is that which was described before, of the bliss of Paradise, better as hospitality and a gift from Allah, or the tree of zaqqum, the filthy, the cursed, the food of the people of the Fire?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:63",
+   "ar": "إنا جعلناها فتنة افتتن بها الظالمون لأنفسهم بالكفر والمعاصي، وقالوا مستنكرين: إن صاحبكم ينبئكم أن في النار شجرة، والنار تأكل الشجر.",
+   "sentences": [
+    "Mun sanya ta fitina wadda azzãlumai, waɗanda suka zãlunci kansu da kãfirci da sãɓon Allah, suka fãɗa a cikinta, kuma suka ce, sunã mãsu musun haka: Lalle abõkinku yanã sanar da ku cẽwa a cikin wuta akwai itãciya, alhãli kuwa wuta tanã cin itãce."
+   ],
+   "text": "Mun sanya ta fitina wadda azzãlumai, waɗanda suka zãlunci kansu da kãfirci da sãɓon Allah, suka fãɗa a cikinta, kuma suka ce, sunã mãsu musun haka: Lalle abõkinku yanã sanar da ku cẽwa a cikin wuta akwai itãciya, alhãli kuwa wuta tanã cin itãce.",
+   "backSentences": [
+    "We made it a trial into which the wrongdoers to themselves, with disbelief and disobedience, fell, and they said, denying this: Indeed your companion informs you that in the Fire there is a tree, while the Fire eats trees."
+   ],
+   "backTranslation": "We made it a trial into which the wrongdoers to themselves, with disbelief and disobedience, fell, and they said, denying this: Indeed your companion informs you that in the Fire there is a tree, while the Fire eats trees.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:64",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:65",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:66",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:67",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:68",
+   "ar": "إنها شجرة تنبت في قعر جهنم، ثمرها قبيح المنظر كأنه رؤوس الشياطين، فإذا كانت كذلك فلا تَسْألْ بعد هذا عن طعمها، فإن المشركين لآكلون من تلك الشجرة فمالئون منها بطونهم. ثم إنهم بعد الأكل منها لشاربون شرابًا خليطًا قبيحًا حارًّا، ثم إن مردَّهم بعد هذا العذاب إلى عذاب النار.",
+   "sentences": [
+    "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta.",
+    "Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce."
+   ],
+   "text": "Lalle ita itãciya ce wadda take fita daga ƙasan Jahannama, ɗanyen 'ya'yanta mummunan gani ne kamar kãnun Shaiɗan. To, idan dai haka ne, sai kada ka tambaya a bãyan wannan game da ɗanɗanonta, dõmin mushirikai haƙĩƙa mãsu ci ne daga wannan itãciya, kuma mãsu cika cikunansu daga gare ta. Sa'an nan lalle sũ, a bãyan cin daga gare ta, haƙĩƙa mãsu shan wani abin sha garwayayye ne, mummuna, mai zãfi. Sa'an nan lalle makõmarsu a bãyan wannan azãba zuwa ga azãbar wuta ce.",
+   "backSentences": [
+    "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it.",
+    "Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire."
+   ],
+   "backTranslation": "Indeed it is a tree that comes out from the bottom of Jahannam, its unripe fruits ugly to look at, like the heads of the devils. So, if it is so, then do not ask after this about its taste, for the polytheists will surely eat from this tree and fill their bellies from it. Then indeed they, after eating from it, will surely drink a mixed drink, ugly, hot. Then indeed their return after this torment is to the torment of the Fire.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.mushrikun",
+    "m.nar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:69",
+   "ar": "إنهم وجدوا آباءهم على الشرك والضلال، فسارعوا إلى متابعتهم على ذلك.",
+   "sentences": [
+    "Lalle sũ, sun sãmi ubanninsu a kan shirki da ɓata, sai suka yi gaggãwar bin su a kan hakan."
+   ],
+   "text": "Lalle sũ, sun sãmi ubanninsu a kan shirki da ɓata, sai suka yi gaggãwar bin su a kan hakan.",
+   "backSentences": [
+    "Indeed they found their fathers on polytheism and misguidance, so they hastened to follow them in that."
+   ],
+   "backTranslation": "Indeed they found their fathers on polytheism and misguidance, so they hastened to follow them in that.",
+   "glossaryTerms": [
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:70",
+   "ar": "إنهم وجدوا آباءهم على الشرك والضلال، فسارعوا إلى متابعتهم على ذلك.",
+   "sentences": [
+    "Lalle sũ, sun sãmi ubanninsu a kan shirki da ɓata, sai suka yi gaggãwar bin su a kan hakan."
+   ],
+   "text": "Lalle sũ, sun sãmi ubanninsu a kan shirki da ɓata, sai suka yi gaggãwar bin su a kan hakan.",
+   "backSentences": [
+    "Indeed they found their fathers on polytheism and misguidance, so they hastened to follow them in that."
+   ],
+   "backTranslation": "Indeed they found their fathers on polytheism and misguidance, so they hastened to follow them in that.",
+   "glossaryTerms": [
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:71",
+   "ar": "ولقد ضلَّ عن الحق قبل قومك -أيها الرسول- أكثر الأمم السابقة.",
+   "sentences": [
+    "Kuma haƙĩƙa, a gabãnin mutãnenka – kai Manzo – mafi yawan al'ummai na farko sun ɓace daga gaskiya."
+   ],
+   "text": "Kuma haƙĩƙa, a gabãnin mutãnenka – kai Manzo – mafi yawan al'ummai na farko sun ɓace daga gaskiya.",
+   "backSentences": [
+    "And indeed, before your people – O Messenger – most of the earlier nations went astray from the truth."
+   ],
+   "backTranslation": "And indeed, before your people – O Messenger – most of the earlier nations went astray from the truth.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:72",
+   "ar": "ولقد أرسلنا في تلك الأمم مرسلين أنذروهم بالعذاب فكفروا.",
+   "sentences": [
+    "Kuma haƙĩƙa Mun aika a cikin waɗancan al'ummai manzanni, suka yi musu gargaɗi da azãba, sai suka kãfirta."
+   ],
+   "text": "Kuma haƙĩƙa Mun aika a cikin waɗancan al'ummai manzanni, suka yi musu gargaɗi da azãba, sai suka kãfirta.",
+   "backSentences": [
+    "And indeed We sent among those nations messengers, who warned them of the punishment, and they disbelieved."
+   ],
+   "backTranslation": "And indeed We sent among those nations messengers, who warned them of the punishment, and they disbelieved.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:73",
+   "ar": "فتأمَّل كيف كانت نهاية تلك الأمم التي أنذرت، فكفرت؟ فقد عُذِّبت، وصارت للناس عبرة.",
+   "sentences": [
+    "Sai ka yi tunãni yadda ƙarshen waɗancan al'ummai da aka yi musu gargaɗi, sai suka kãfirta, ya kasance?",
+    "Lalle an azabtar da su, kuma suka zama wa'azi ga mutãne."
+   ],
+   "text": "Sai ka yi tunãni yadda ƙarshen waɗancan al'ummai da aka yi musu gargaɗi, sai suka kãfirta, ya kasance? Lalle an azabtar da su, kuma suka zama wa'azi ga mutãne.",
+   "backSentences": [
+    "So reflect how the end was of those nations that were warned, and then disbelieved?",
+    "Indeed they were punished, and became a lesson for people."
+   ],
+   "backTranslation": "So reflect how the end was of those nations that were warned, and then disbelieved? Indeed they were punished, and became a lesson for people.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:74",
+   "ar": "إلا عباد الله الذين أخلصهم الله، وخصَّهم برحمته لإخلاصهم له.",
+   "sentences": [
+    "Fãce bãyin Allah waɗanda Allah Ya tsarkake, kuma Ya keɓe su da rahamarSa sabõda tsarkakewa da suka yi gare Shi."
+   ],
+   "text": "Fãce bãyin Allah waɗanda Allah Ya tsarkake, kuma Ya keɓe su da rahamarSa sabõda tsarkakewa da suka yi gare Shi.",
+   "backSentences": [
+    "Except the servants of Allah whom Allah purified, and whom He singled out with His mercy because of their sincerity to Him."
+   ],
+   "backTranslation": "Except the servants of Allah whom Allah purified, and whom He singled out with His mercy because of their sincerity to Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:75",
+   "ar": "ولقد نادانا نبينا نوح؛ لننصره على قومه، فلنعم المجيبون له نحن.",
+   "sentences": [
+    "Kuma haƙĩƙa annabinMu Nũhu ya kira Mu;",
+    "dõmin Mu taimake shi a kan mutãnensa, sai madalla da mãsu karɓãwa masa, Mu."
+   ],
+   "text": "Kuma haƙĩƙa annabinMu Nũhu ya kira Mu; dõmin Mu taimake shi a kan mutãnensa, sai madalla da mãsu karɓãwa masa, Mu.",
+   "backSentences": [
+    "And indeed Our prophet Nuh called upon Us;",
+    "so that We help him against his people, and how excellent are We, the ones who answer him."
+   ],
+   "backTranslation": "And indeed Our prophet Nuh called upon Us; so that We help him against his people, and how excellent are We, the ones who answer him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:76",
+   "ar": "ونجيناه وأهله والمؤمنين معه مِن أذى المشركين، ومن الغرق بالطوفان العظيم.",
+   "sentences": [
+    "Kuma Muka tsĩrar da shi da mutãnensa da mũminai tãre da shi daga cũtarwar mushirikai, da daga nutsewa a cikin ɗũfãna babba."
+   ],
+   "text": "Kuma Muka tsĩrar da shi da mutãnensa da mũminai tãre da shi daga cũtarwar mushirikai, da daga nutsewa a cikin ɗũfãna babba.",
+   "backSentences": [
+    "And We saved him and his family and the believers with him from the harm of the polytheists, and from drowning in the great flood."
+   ],
+   "backTranslation": "And We saved him and his family and the believers with him from the harm of the polytheists, and from drowning in the great flood.",
+   "glossaryTerms": [
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:77",
+   "ar": "وجعلنا ذرية نوح هم الباقين بعد غرق قومه.",
+   "sentences": [
+    "Kuma Muka sanya zurriyar Nũhu sũ ne mãsu wanzuwa bayan mutãnensa sun nutse."
+   ],
+   "text": "Kuma Muka sanya zurriyar Nũhu sũ ne mãsu wanzuwa bayan mutãnensa sun nutse.",
+   "backSentences": [
+    "And We made the offspring of Nuh the ones who remained after his people drowned."
+   ],
+   "backTranslation": "And We made the offspring of Nuh the ones who remained after his people drowned.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:78",
+   "ar": "وأبقينا له ذِكْرًا جميلا وثناءً حسنًا فيمن جاء بعده من الناس يذكرونه به.",
+   "sentences": [
+    "Kuma Muka bar masa ambato mai kyau da yabo mai kyau a cikin waɗanda suka zo bayansa daga mutãne, sunã ambatonsa da shi."
+   ],
+   "text": "Kuma Muka bar masa ambato mai kyau da yabo mai kyau a cikin waɗanda suka zo bayansa daga mutãne, sunã ambatonsa da shi.",
+   "backSentences": [
+    "And We left for him a good mention and good praise among those of the people who came after him, mentioning him with it."
+   ],
+   "backTranslation": "And We left for him a good mention and good praise among those of the people who came after him, mentioning him with it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:79",
+   "ar": "أمان لنوح وسلامة له من أن يُذْكر بسوء في الآخِرين، بل تُثني عليه الأجيال من بعده.",
+   "sentences": [
+    "Aminci ga Nũhu da tsĩra gare shi daga a ambace shi da mummuna a cikin waɗanda suka zo bayansa, sai dai ƙarnõni da suka zo bayansa sunã yabonsa."
+   ],
+   "text": "Aminci ga Nũhu da tsĩra gare shi daga a ambace shi da mummuna a cikin waɗanda suka zo bayansa, sai dai ƙarnõni da suka zo bayansa sunã yabonsa.",
+   "backSentences": [
+    "Peace for Nuh and safety for him from being mentioned with evil among those who came after him, rather the generations who came after him praise him."
+   ],
+   "backTranslation": "Peace for Nuh and safety for him from being mentioned with evil among those who came after him, rather the generations who came after him praise him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:80",
+   "ar": "مثل جزاء نوح نجزي كلَّ مَن أحسن من العباد في طاعة الله.",
+   "sentences": [
+    "Kamar sakamakon Nũhu, Munã sãka wa dukan wanda ya kyautata daga bãyi a cikin biyayya ga Allah."
+   ],
+   "text": "Kamar sakamakon Nũhu, Munã sãka wa dukan wanda ya kyautata daga bãyi a cikin biyayya ga Allah.",
+   "backSentences": [
+    "Like the reward of Nuh, We reward everyone who does good among the servants in obedience to Allah."
+   ],
+   "backTranslation": "Like the reward of Nuh, We reward everyone who does good among the servants in obedience to Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:81",
+   "ar": "إن نوحًا من عبادنا المصدقين المخلصين العاملين بأوامر الله.",
+   "sentences": [
+    "Lalle Nũhu yanã daga bãyinMu mãsu gaskatãwa, mãsu tsarkakewa, mãsu aiki da umurnin Allah."
+   ],
+   "text": "Lalle Nũhu yanã daga bãyinMu mãsu gaskatãwa, mãsu tsarkakewa, mãsu aiki da umurnin Allah.",
+   "backSentences": [
+    "Indeed Nuh is among Our servants who believe, who are sincere, who act by the commands of Allah."
+   ],
+   "backTranslation": "Indeed Nuh is among Our servants who believe, who are sincere, who act by the commands of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:82",
+   "ar": "ثم أغرقنا الآخرين المكذبين من قومه بالطوفان، فلم تبق منهم عين تَطْرِف.",
+   "sentences": [
+    "“Sã'an nan Muka nutsar da waɗansunsu.” [Sũrar As-Saffat 37:82, ma'anar Alƙur'ãni ta Gummi] Sũ ne mãsu ƙaryatãwa daga mutãnensa, kuma Mun nutsar da su da ɗũfãna, har bã wani mai rai da ya ragu daga cikinsu."
+   ],
+   "text": "“Sã'an nan Muka nutsar da waɗansunsu.” [Sũrar As-Saffat 37:82, ma'anar Alƙur'ãni ta Gummi] Sũ ne mãsu ƙaryatãwa daga mutãnensa, kuma Mun nutsar da su da ɗũfãna, har bã wani mai rai da ya ragu daga cikinsu.",
+   "backSentences": [
+    "“Then We drowned the others.” [As-Saffat 37:82, Gummi's translation of the meanings] They are the deniers from his people, and We drowned them with the flood, until no living one of them remained."
+   ],
+   "backTranslation": "“Then We drowned the others.” [As-Saffat 37:82, Gummi's translation of the meanings] They are the deniers from his people, and We drowned them with the flood, until no living one of them remained.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:82",
+     "sura": 37,
+     "aya": 82,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sã'an nan Muka nutsar da waɗansunsu."
+    }
+   ]
+  },
+  {
+   "id": "quran:37:83",
+   "ar": "وإنَّ من أشياع نوح على منهاجه وملَّته نبيَّ الله إبراهيم، حين جاء ربه بقلب بريء من كل اعتقاد باطل وخُلُق ذميم، حين قال لأبيه وقومه منكرًا عليهم: ما الذي تعبدونه من دون الله؟ أتريدون آلهة مختلَقَة تعبدونها، وتتركون عبادة الله المستحق للعبادة وحده؟ فما ظنكم برب العالمين أنه فاعل بكم إذا أشركتم به وعبدتم معه غيره؟",
+   "sentences": [
+    "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah?",
+    "Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa?",
+    "“\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?"
+   ],
+   "text": "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah? Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa? “\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?",
+   "backSentences": [
+    "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah?",
+    "Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped?",
+    "“\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?"
+   ],
+   "backTranslation": "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah? Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped? “\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:87",
+     "sura": 37,
+     "aya": 87,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"To, mẽne ne zatonku game da Ubangijin halittu?\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:84",
+   "ar": "وإنَّ من أشياع نوح على منهاجه وملَّته نبيَّ الله إبراهيم، حين جاء ربه بقلب بريء من كل اعتقاد باطل وخُلُق ذميم، حين قال لأبيه وقومه منكرًا عليهم: ما الذي تعبدونه من دون الله؟ أتريدون آلهة مختلَقَة تعبدونها، وتتركون عبادة الله المستحق للعبادة وحده؟ فما ظنكم برب العالمين أنه فاعل بكم إذا أشركتم به وعبدتم معه غيره؟",
+   "sentences": [
+    "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah?",
+    "Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa?",
+    "“\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?"
+   ],
+   "text": "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah? Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa? “\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?",
+   "backSentences": [
+    "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah?",
+    "Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped?",
+    "“\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?"
+   ],
+   "backTranslation": "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah? Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped? “\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:87",
+     "sura": 37,
+     "aya": 87,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"To, mẽne ne zatonku game da Ubangijin halittu?\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:85",
+   "ar": "وإنَّ من أشياع نوح على منهاجه وملَّته نبيَّ الله إبراهيم، حين جاء ربه بقلب بريء من كل اعتقاد باطل وخُلُق ذميم، حين قال لأبيه وقومه منكرًا عليهم: ما الذي تعبدونه من دون الله؟ أتريدون آلهة مختلَقَة تعبدونها، وتتركون عبادة الله المستحق للعبادة وحده؟ فما ظنكم برب العالمين أنه فاعل بكم إذا أشركتم به وعبدتم معه غيره؟",
+   "sentences": [
+    "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah?",
+    "Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa?",
+    "“\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?"
+   ],
+   "text": "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah? Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa? “\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?",
+   "backSentences": [
+    "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah?",
+    "Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped?",
+    "“\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?"
+   ],
+   "backTranslation": "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah? Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped? “\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:87",
+     "sura": 37,
+     "aya": 87,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"To, mẽne ne zatonku game da Ubangijin halittu?\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:86",
+   "ar": "وإنَّ من أشياع نوح على منهاجه وملَّته نبيَّ الله إبراهيم، حين جاء ربه بقلب بريء من كل اعتقاد باطل وخُلُق ذميم، حين قال لأبيه وقومه منكرًا عليهم: ما الذي تعبدونه من دون الله؟ أتريدون آلهة مختلَقَة تعبدونها، وتتركون عبادة الله المستحق للعبادة وحده؟ فما ظنكم برب العالمين أنه فاعل بكم إذا أشركتم به وعبدتم معه غيره؟",
+   "sentences": [
+    "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah?",
+    "Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa?",
+    "“\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?"
+   ],
+   "text": "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah? Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa? “\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?",
+   "backSentences": [
+    "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah?",
+    "Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped?",
+    "“\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?"
+   ],
+   "backTranslation": "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah? Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped? “\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:87",
+     "sura": 37,
+     "aya": 87,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"To, mẽne ne zatonku game da Ubangijin halittu?\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:87",
+   "ar": "وإنَّ من أشياع نوح على منهاجه وملَّته نبيَّ الله إبراهيم، حين جاء ربه بقلب بريء من كل اعتقاد باطل وخُلُق ذميم، حين قال لأبيه وقومه منكرًا عليهم: ما الذي تعبدونه من دون الله؟ أتريدون آلهة مختلَقَة تعبدونها، وتتركون عبادة الله المستحق للعبادة وحده؟ فما ظنكم برب العالمين أنه فاعل بكم إذا أشركتم به وعبدتم معه غيره؟",
+   "sentences": [
+    "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah?",
+    "Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa?",
+    "“\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?"
+   ],
+   "text": "Kuma lalle daga ƙungiyar Nũhu, a kan hanyarsa da addininsa, akwai annabin Allah Ibrãhĩm, a lõkacin da ya zo wa Ubangijinsa da zũciya wadda ta kuɓuta daga dukan gaskata ƙarya da mummunan hãli, a lõkacin da ya ce wa ubansa da mutãnensa yanã mai musunsu: Mẽne ne kuke bautãwa baicin Allah? Shin, kunã nufin gumãka ƙirƙirarru ne kuke bauta musu, kuma kuke barin bautar Allah wanda Shĩ kaɗai ne ya cancanci a bauta masa? “\"To, mẽne ne zatonku game da Ubangijin halittu?\"” [Sũrar As-Saffat 37:87, ma'anar Alƙur'ãni ta Gummi] Zatonku cẽwa Shĩ mai aikata muku ne, idan kuka yi shirki da Shi, kuma kuka bauta wa waninSa tãre da Shi?",
+   "backSentences": [
+    "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah?",
+    "Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped?",
+    "“\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?"
+   ],
+   "backTranslation": "And indeed among the party of Noah, on his way and his religion, is the prophet of Allah Ibrahim, when he came to his Lord with a heart free from every false belief and bad character, when he said to his father and his people, denouncing them: What do you worship besides Allah? Do you intend fabricated gods that you worship, and leave the worship of Allah who alone deserves to be worshipped? “\"So what is your thought about the Lord of the worlds?\"” [As-Saffat 37:87, Gummi's translation of the meanings] Your thought that He will do to you, if you associate others with Him, and worship other than Him with Him?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:87",
+     "sura": 37,
+     "aya": 87,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"To, mẽne ne zatonku game da Ubangijin halittu?\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:88",
+   "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
+   "sentences": [
+    "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne.",
+    "Wannan kuwa ishãra ce daga gare shi.",
+    "Sai suka bar shi a bayansu."
+   ],
+   "text": "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne. Wannan kuwa ishãra ce daga gare shi. Sai suka bar shi a bayansu.",
+   "backSentences": [
+    "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill.",
+    "And this was an allusion from him.",
+    "So they left him behind their backs."
+   ],
+   "backTranslation": "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill. And this was an allusion from him. So they left him behind their backs.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:88",
+     "sura": 37,
+     "aya": 88,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri."
+    }
+   ]
+  },
+  {
+   "id": "quran:37:89",
+   "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
+   "sentences": [
+    "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne.",
+    "Wannan kuwa ishãra ce daga gare shi.",
+    "Sai suka bar shi a bayansu."
+   ],
+   "text": "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne. Wannan kuwa ishãra ce daga gare shi. Sai suka bar shi a bayansu.",
+   "backSentences": [
+    "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill.",
+    "And this was an allusion from him.",
+    "So they left him behind their backs."
+   ],
+   "backTranslation": "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill. And this was an allusion from him. So they left him behind their backs.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:88",
+     "sura": 37,
+     "aya": 88,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri."
+    }
+   ]
+  },
+  {
+   "id": "quran:37:90",
+   "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
+   "sentences": [
+    "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne.",
+    "Wannan kuwa ishãra ce daga gare shi.",
+    "Sai suka bar shi a bayansu."
+   ],
+   "text": "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne. Wannan kuwa ishãra ce daga gare shi. Sai suka bar shi a bayansu.",
+   "backSentences": [
+    "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill.",
+    "And this was an allusion from him.",
+    "So they left him behind their backs."
+   ],
+   "backTranslation": "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill. And this was an allusion from him. So they left him behind their backs.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:88",
+     "sura": 37,
+     "aya": 88,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri."
+    }
+   ]
+  },
+  {
+   "id": "quran:37:91",
+   "ar": "فمال مسرعًا إلى أصنام قومه فقال مستهزئًا بها: ألا تاكلون هذا الطعام الذي يقدمه لكم سدنتكم؟ ما لكم لا تنطقون ولا تجيبون مَن يسألكم؟",
+   "sentences": [
+    "Sai ya karkata da gaggãwa zuwa ga gumãkan mutãnensa, sai ya ce yanã mai yi musu izgili: Ashe bã zã ku ci wannan abinci wanda waɗanda suke yi muku hidima suke kawo muku ba?",
+    "“\"Me ya sãme ku, bã ku magana?\"” [Sũrar As-Saffat 37:92, ma'anar Alƙur'ãni ta Gummi] kuma bã ku amsãwa ga wanda yake tambayar ku?"
+   ],
+   "text": "Sai ya karkata da gaggãwa zuwa ga gumãkan mutãnensa, sai ya ce yanã mai yi musu izgili: Ashe bã zã ku ci wannan abinci wanda waɗanda suke yi muku hidima suke kawo muku ba? “\"Me ya sãme ku, bã ku magana?\"” [Sũrar As-Saffat 37:92, ma'anar Alƙur'ãni ta Gummi] kuma bã ku amsãwa ga wanda yake tambayar ku?",
+   "backSentences": [
+    "So he turned in haste to the gods of his people, and said mockingly to them: Will you not eat this food which those who serve you bring to you?",
+    "“\"Why is it with you, you do not speak?\"” [As-Saffat 37:92, Gummi's translation of the meanings] and you do not answer the one who asks you?"
+   ],
+   "backTranslation": "So he turned in haste to the gods of his people, and said mockingly to them: Will you not eat this food which those who serve you bring to you? “\"Why is it with you, you do not speak?\"” [As-Saffat 37:92, Gummi's translation of the meanings] and you do not answer the one who asks you?",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:92",
+     "sura": 37,
+     "aya": 92,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Me ya sãme ku, bã ku magana?\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:92",
+   "ar": "فمال مسرعًا إلى أصنام قومه فقال مستهزئًا بها: ألا تاكلون هذا الطعام الذي يقدمه لكم سدنتكم؟ ما لكم لا تنطقون ولا تجيبون مَن يسألكم؟",
+   "sentences": [
+    "Sai ya karkata da gaggãwa zuwa ga gumãkan mutãnensa, sai ya ce yanã mai yi musu izgili: Ashe bã zã ku ci wannan abinci wanda waɗanda suke yi muku hidima suke kawo muku ba?",
+    "“\"Me ya sãme ku, bã ku magana?\"” [Sũrar As-Saffat 37:92, ma'anar Alƙur'ãni ta Gummi] kuma bã ku amsãwa ga wanda yake tambayar ku?"
+   ],
+   "text": "Sai ya karkata da gaggãwa zuwa ga gumãkan mutãnensa, sai ya ce yanã mai yi musu izgili: Ashe bã zã ku ci wannan abinci wanda waɗanda suke yi muku hidima suke kawo muku ba? “\"Me ya sãme ku, bã ku magana?\"” [Sũrar As-Saffat 37:92, ma'anar Alƙur'ãni ta Gummi] kuma bã ku amsãwa ga wanda yake tambayar ku?",
+   "backSentences": [
+    "So he turned in haste to the gods of his people, and said mockingly to them: Will you not eat this food which those who serve you bring to you?",
+    "“\"Why is it with you, you do not speak?\"” [As-Saffat 37:92, Gummi's translation of the meanings] and you do not answer the one who asks you?"
+   ],
+   "backTranslation": "So he turned in haste to the gods of his people, and said mockingly to them: Will you not eat this food which those who serve you bring to you? “\"Why is it with you, you do not speak?\"” [As-Saffat 37:92, Gummi's translation of the meanings] and you do not answer the one who asks you?",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:92",
+     "sura": 37,
+     "aya": 92,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Me ya sãme ku, bã ku magana?\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:93",
+   "ar": "فأقبل على آلهتهم يضربها ويكسِّرها بيده اليمني؛ ليثبت لقومه خطأ عبادتهم لها.",
+   "sentences": [
+    "Sai ya fuskanci gumãkansu yanã dũka su, yanã karya su da hannunsa na dãma;",
+    "dõmin ya tabbatar wa mutãnensa kuskuren bautãwar da suke yi musu."
+   ],
+   "text": "Sai ya fuskanci gumãkansu yanã dũka su, yanã karya su da hannunsa na dãma; dõmin ya tabbatar wa mutãnensa kuskuren bautãwar da suke yi musu.",
+   "backSentences": [
+    "So he turned to their gods striking them and breaking them with his right hand;",
+    "in order to establish for his people the error of their worship of them."
+   ],
+   "backTranslation": "So he turned to their gods striking them and breaking them with his right hand; in order to establish for his people the error of their worship of them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:94",
+   "ar": "فأقبلوا إليه يَعْدُون مسرعين غاضبين.",
+   "sentences": [
+    "Sai suka fuskanto shi sunã gudu da gaggãwa, sunã fushi."
+   ],
+   "text": "Sai suka fuskanto shi sunã gudu da gaggãwa, sunã fushi.",
+   "backSentences": [
+    "So they came towards him running in haste, angry."
+   ],
+   "backTranslation": "So they came towards him running in haste, angry.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:95",
+   "ar": "فلقيهم إبراهيم بثبات قائلا كيف تعبدون أصنامًا تنحتونها أنتم، وتصنعونها بأيديكم، وتتركون عبادة ربكم الذي خلقكم، وخلق عملكم؟",
+   "sentences": [
+    "Sai Ibrãhĩm ya haɗu da su da ƙarfin zũciya yanã cẽwa: Yãya kuke bauta wa gumãka waɗanda kũ kanku kuke sassaƙa su, kuma kuke yin su da hannuwanku, kuma kuke barin bautar Ubangijinku wanda Ya halitta ku, kuma Ya halitta aikinku?"
+   ],
+   "text": "Sai Ibrãhĩm ya haɗu da su da ƙarfin zũciya yanã cẽwa: Yãya kuke bauta wa gumãka waɗanda kũ kanku kuke sassaƙa su, kuma kuke yin su da hannuwanku, kuma kuke barin bautar Ubangijinku wanda Ya halitta ku, kuma Ya halitta aikinku?",
+   "backSentences": [
+    "So Ibrahim met them with firmness saying: How do you worship idols that you yourselves carve, and make with your hands, and leave the worship of your Lord who created you, and created your work?"
+   ],
+   "backTranslation": "So Ibrahim met them with firmness saying: How do you worship idols that you yourselves carve, and make with your hands, and leave the worship of your Lord who created you, and created your work?",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:96",
+   "ar": "فلقيهم إبراهيم بثبات قائلا كيف تعبدون أصنامًا تنحتونها أنتم، وتصنعونها بأيديكم، وتتركون عبادة ربكم الذي خلقكم، وخلق عملكم؟",
+   "sentences": [
+    "Sai Ibrãhĩm ya haɗu da su da ƙarfin zũciya yanã cẽwa: Yãya kuke bauta wa gumãka waɗanda kũ kanku kuke sassaƙa su, kuma kuke yin su da hannuwanku, kuma kuke barin bautar Ubangijinku wanda Ya halitta ku, kuma Ya halitta aikinku?"
+   ],
+   "text": "Sai Ibrãhĩm ya haɗu da su da ƙarfin zũciya yanã cẽwa: Yãya kuke bauta wa gumãka waɗanda kũ kanku kuke sassaƙa su, kuma kuke yin su da hannuwanku, kuma kuke barin bautar Ubangijinku wanda Ya halitta ku, kuma Ya halitta aikinku?",
+   "backSentences": [
+    "So Ibrahim met them with firmness saying: How do you worship idols that you yourselves carve, and make with your hands, and leave the worship of your Lord who created you, and created your work?"
+   ],
+   "backTranslation": "So Ibrahim met them with firmness saying: How do you worship idols that you yourselves carve, and make with your hands, and leave the worship of your Lord who created you, and created your work?",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:97",
+   "ar": "(فلما قامت عليهم الحجة لجؤوا إلى القوة) وقالوا: ابنوا له بنيانًا واملؤوه حطبًا، ثم ألقوه فيه.",
+   "sentences": [
+    "(To, a lõkacin da hujja ta tsayu a kansu, sai suka koma ga ƙarfi) kuma suka ce: Ku gina masa wani gini, kuma ku cika shi da itace, sa'an nan ku jẽfa shi a cikinsa."
+   ],
+   "text": "(To, a lõkacin da hujja ta tsayu a kansu, sai suka koma ga ƙarfi) kuma suka ce: Ku gina masa wani gini, kuma ku cika shi da itace, sa'an nan ku jẽfa shi a cikinsa.",
+   "backSentences": [
+    "(So when the proof was established against them, they resorted to force) and they said: Build him a building, and fill it with wood, then throw him into it."
+   ],
+   "backTranslation": "(So when the proof was established against them, they resorted to force) and they said: Build him a building, and fill it with wood, then throw him into it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:98",
+   "ar": "فأراد قوم إبراهيم به كيدًا لإهلاكه، فجعلناهم المقهورين المغلوبين، وردَّ الله كيدهم في نحورهم، وجعل النار على إبراهيم بردًا وسلامًا.",
+   "sentences": [
+    "Sai mutãnen Ibrãhĩm suka yi nufin makirci game da shi dõmin su halaka shi, sai Muka sanya su waɗanda aka rinjãya, waɗanda aka sãmi nasara a kansu, kuma Allah Ya mayar da makircinsu a cikin wuyansu, kuma Ya sanya wutar ta zama sanyi da aminci a kan Ibrãhĩm."
+   ],
+   "text": "Sai mutãnen Ibrãhĩm suka yi nufin makirci game da shi dõmin su halaka shi, sai Muka sanya su waɗanda aka rinjãya, waɗanda aka sãmi nasara a kansu, kuma Allah Ya mayar da makircinsu a cikin wuyansu, kuma Ya sanya wutar ta zama sanyi da aminci a kan Ibrãhĩm.",
+   "backSentences": [
+    "So the people of Ibrahim intended a plot against him in order to destroy him, so We made them the lowest, the defeated, and Allah returned their plot into their necks, and made the fire cool and safe upon Ibrahim."
+   ],
+   "backTranslation": "So the people of Ibrahim intended a plot against him in order to destroy him, so We made them the lowest, the defeated, and Allah returned their plot into their necks, and made the fire cool and safe upon Ibrahim.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:99",
+   "ar": "وقال إبراهيم: إني مهاجر إلى ربي من بلد قومي إلى حيث أتمكن من عبادة ربي؛ فإنه سيدلني على الخير في ديني ودنياي. رب أعطني ولدًا صالحًا.",
+   "sentences": [
+    "Ibrãhĩm ya ce: Lalle nĩ mai hijira ne zuwa ga Ubangijĩna, daga garin mutãnena zuwa inda zan sãmi ĩko a kan yin bautar Ubangijĩna;",
+    "dõmin lalle Shĩ zai shiryar da ni ga alhẽri a cikin addinĩna da dũniyãta.",
+    "Ya Ubangijĩna, Ka ba ni ɗa nagari."
+   ],
+   "text": "Ibrãhĩm ya ce: Lalle nĩ mai hijira ne zuwa ga Ubangijĩna, daga garin mutãnena zuwa inda zan sãmi ĩko a kan yin bautar Ubangijĩna; dõmin lalle Shĩ zai shiryar da ni ga alhẽri a cikin addinĩna da dũniyãta. Ya Ubangijĩna, Ka ba ni ɗa nagari.",
+   "backSentences": [
+    "Ibrahim said: Indeed I am emigrating to my Lord, from the town of my people to where I can have the ability to worship my Lord;",
+    "for indeed He will guide me to good in my religion and my worldly life.",
+    "My Lord, give me a righteous son."
+   ],
+   "backTranslation": "Ibrahim said: Indeed I am emigrating to my Lord, from the town of my people to where I can have the ability to worship my Lord; for indeed He will guide me to good in my religion and my worldly life. My Lord, give me a righteous son.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "termExceptions": {
+    "m.rabb": "«Ubangijĩna» (my Lord), the inflected first-person form that Gummi writes in 37:99-100, not the bare «Ubangiji»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:100",
+   "ar": "وقال إبراهيم: إني مهاجر إلى ربي من بلد قومي إلى حيث أتمكن من عبادة ربي؛ فإنه سيدلني على الخير في ديني ودنياي. رب أعطني ولدًا صالحًا.",
+   "sentences": [
+    "Ibrãhĩm ya ce: Lalle nĩ mai hijira ne zuwa ga Ubangijĩna, daga garin mutãnena zuwa inda zan sãmi ĩko a kan yin bautar Ubangijĩna;",
+    "dõmin lalle Shĩ zai shiryar da ni ga alhẽri a cikin addinĩna da dũniyãta.",
+    "Ya Ubangijĩna, Ka ba ni ɗa nagari."
+   ],
+   "text": "Ibrãhĩm ya ce: Lalle nĩ mai hijira ne zuwa ga Ubangijĩna, daga garin mutãnena zuwa inda zan sãmi ĩko a kan yin bautar Ubangijĩna; dõmin lalle Shĩ zai shiryar da ni ga alhẽri a cikin addinĩna da dũniyãta. Ya Ubangijĩna, Ka ba ni ɗa nagari.",
+   "backSentences": [
+    "Ibrahim said: Indeed I am emigrating to my Lord, from the town of my people to where I can have the ability to worship my Lord;",
+    "for indeed He will guide me to good in my religion and my worldly life.",
+    "My Lord, give me a righteous son."
+   ],
+   "backTranslation": "Ibrahim said: Indeed I am emigrating to my Lord, from the town of my people to where I can have the ability to worship my Lord; for indeed He will guide me to good in my religion and my worldly life. My Lord, give me a righteous son.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "termExceptions": {
+    "m.rabb": "«Ubangijĩna» (my Lord), the inflected first-person form that Gummi writes in 37:99-100, not the bare «Ubangiji»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:102",
+   "ar": "فلما كَبِر إسماعيل ومشى مع أبيه قال له أبوه: إني أرى في المنام أني أذبحك، فما رأيك؟ (ورؤيا الأنبياء حق) فقال إسماعيل مُرْضيًا ربه، بارًّا بوالده، معينًا له على طاعة الله: أمض ما أمرك الله به مِن ذبحي، ستجدني -إن شاء الله- صابرًا طائعًا محتسبًا.",
+   "sentences": [
+    "To, a lõkacin da Isma'ĩla ya girma, kuma ya yi tafiya tãre da ubansa, ubansa ya ce masa: (inni ara fi l-manami anni adhbahuka), to, mẽ ka gani?",
+    "(Kuma mafarkin annabãwa gaskiya ne) sai Isma'ĩla ya ce, yanã mai yardar da Ubangijinsa, mai biyayya ga ubansa, mai taimakonsa a kan biyayya ga Allah: Ka aikata abin da Allah Ya umurce ka da shi na yanka ni, zã ka sãme ni, in Allah Ya so, mai haƙuri, mai biyayya, mai neman lãda."
+   ],
+   "text": "To, a lõkacin da Isma'ĩla ya girma, kuma ya yi tafiya tãre da ubansa, ubansa ya ce masa: (inni ara fi l-manami anni adhbahuka), to, mẽ ka gani? (Kuma mafarkin annabãwa gaskiya ne) sai Isma'ĩla ya ce, yanã mai yardar da Ubangijinsa, mai biyayya ga ubansa, mai taimakonsa a kan biyayya ga Allah: Ka aikata abin da Allah Ya umurce ka da shi na yanka ni, zã ka sãme ni, in Allah Ya so, mai haƙuri, mai biyayya, mai neman lãda.",
+   "backSentences": [
+    "So when Ismail grew up and walked with his father, his father said to him: (inni ara fi l-manami anni adhbahuka), so what is your opinion?",
+    "(And the dream of the prophets is true) so Ismail said, pleasing his Lord, dutiful to his father, helping him in obedience to Allah: Do what Allah has commanded you of slaughtering me, you will find me, if Allah wills, patient, obedient, seeking reward."
+   ],
+   "backTranslation": "So when Ismail grew up and walked with his father, his father said to him: (inni ara fi l-manami anni adhbahuka), so what is your opinion? (And the dream of the prophets is true) so Ismail said, pleasing his Lord, dutiful to his father, helping him in obedience to Allah: Do what Allah has commanded you of slaughtering me, you will find me, if Allah wills, patient, obedient, seeking reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:102",
+     "ar": "إني أرى في المنام أني أذبحك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:103",
+   "ar": "فلما استسلما لأمر الله وانقادا له، وألقى إبراهيم ابنه على جبينه -وهو جانب الجبهة- على الأرض؛ ليذبحه.",
+   "sentences": [
+    "To, a lõkacin da su biyun suka miƙa wuya ga umurnin Allah kuma suka bi shi, kuma Ibrãhĩm ya kwantar da ɗansa a kan gefen goshinsa – shĩ ne gefen goshi – a ƙasa;",
+    "dõmin ya yanka shi."
+   ],
+   "text": "To, a lõkacin da su biyun suka miƙa wuya ga umurnin Allah kuma suka bi shi, kuma Ibrãhĩm ya kwantar da ɗansa a kan gefen goshinsa – shĩ ne gefen goshi – a ƙasa; dõmin ya yanka shi.",
+   "backSentences": [
+    "So when the two of them submitted to the command of Allah and obeyed it, and Ibrahim laid his son down on the side of his forehead – it is the side of the forehead – on the ground;",
+    "in order to slaughter him."
+   ],
+   "backTranslation": "So when the two of them submitted to the command of Allah and obeyed it, and Ibrahim laid his son down on the side of his forehead – it is the side of the forehead – on the ground; in order to slaughter him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:104",
+   "ar": "ونادينا إبراهيم في تلك الحالة العصيبة: أن يا إبراهيم، قد فعلتَ ما أُمرت به وصَدَّقْتَ رؤياك، إنا كما جزيناك على تصديقك نجزي الذين أحسنوا مثلك، فنخلِّصهم من الشدائد في الدنيا والآخرة.",
+   "sentences": [
+    "Kuma Muka kira Ibrãhĩm a cikin wannan hãli mai wuya: Ya Ibrãhĩm, haƙĩƙa kã aikata abin da aka umurce ka, kuma kã gaskata mafarkinka, lalle Mu, kamar yadda Muka sãka maka sabõda gaskatãwar da kã yi, Munã sãka wa waɗanda suka kyautata kamarka, sai Mu kuɓutar da su daga masĩfu a dũniya da Lãhira."
+   ],
+   "text": "Kuma Muka kira Ibrãhĩm a cikin wannan hãli mai wuya: Ya Ibrãhĩm, haƙĩƙa kã aikata abin da aka umurce ka, kuma kã gaskata mafarkinka, lalle Mu, kamar yadda Muka sãka maka sabõda gaskatãwar da kã yi, Munã sãka wa waɗanda suka kyautata kamarka, sai Mu kuɓutar da su daga masĩfu a dũniya da Lãhira.",
+   "backSentences": [
+    "And We called Ibrahim in this difficult state: O Ibrahim, you have indeed done what you were commanded, and believed your dream, indeed We, as We rewarded you for your believing, reward those who did good like you, so We deliver them from hardships in this world and the Hereafter."
+   ],
+   "backTranslation": "And We called Ibrahim in this difficult state: O Ibrahim, you have indeed done what you were commanded, and believed your dream, indeed We, as We rewarded you for your believing, reward those who did good like you, so We deliver them from hardships in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:105",
+   "ar": "ونادينا إبراهيم في تلك الحالة العصيبة: أن يا إبراهيم، قد فعلتَ ما أُمرت به وصَدَّقْتَ رؤياك، إنا كما جزيناك على تصديقك نجزي الذين أحسنوا مثلك، فنخلِّصهم من الشدائد في الدنيا والآخرة.",
+   "sentences": [
+    "Kuma Muka kira Ibrãhĩm a cikin wannan hãli mai wuya: Ya Ibrãhĩm, haƙĩƙa kã aikata abin da aka umurce ka, kuma kã gaskata mafarkinka, lalle Mu, kamar yadda Muka sãka maka sabõda gaskatãwar da kã yi, Munã sãka wa waɗanda suka kyautata kamarka, sai Mu kuɓutar da su daga masĩfu a dũniya da Lãhira."
+   ],
+   "text": "Kuma Muka kira Ibrãhĩm a cikin wannan hãli mai wuya: Ya Ibrãhĩm, haƙĩƙa kã aikata abin da aka umurce ka, kuma kã gaskata mafarkinka, lalle Mu, kamar yadda Muka sãka maka sabõda gaskatãwar da kã yi, Munã sãka wa waɗanda suka kyautata kamarka, sai Mu kuɓutar da su daga masĩfu a dũniya da Lãhira.",
+   "backSentences": [
+    "And We called Ibrahim in this difficult state: O Ibrahim, you have indeed done what you were commanded, and believed your dream, indeed We, as We rewarded you for your believing, reward those who did good like you, so We deliver them from hardships in this world and the Hereafter."
+   ],
+   "backTranslation": "And We called Ibrahim in this difficult state: O Ibrahim, you have indeed done what you were commanded, and believed your dream, indeed We, as We rewarded you for your believing, reward those who did good like you, so We deliver them from hardships in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:106",
+   "ar": "إن الأمر بذبح ابنك هو الابتلاء الشاق الذي أبان عن صدق إيمانك.",
+   "sentences": [
+    "Lalle umurnin yanka ɗanka, shĩ ne jarrabãwa mai wahala wadda ta bayyana gaskiyar ĩmãni nãka."
+   ],
+   "text": "Lalle umurnin yanka ɗanka, shĩ ne jarrabãwa mai wahala wadda ta bayyana gaskiyar ĩmãni nãka.",
+   "backSentences": [
+    "Indeed the command to slaughter your son is the hard trial that made clear the truth of your faith."
+   ],
+   "backTranslation": "Indeed the command to slaughter your son is the hard trial that made clear the truth of your faith.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:107",
+   "ar": "واستنقذنا إسماعيل، فجعلنا بديلا عنه كبشًا عظيمًا.",
+   "sentences": [
+    "Kuma Muka ceci Isma'ĩla, sai Muka sanya rago babba maimakonsa."
+   ],
+   "text": "Kuma Muka ceci Isma'ĩla, sai Muka sanya rago babba maimakonsa.",
+   "backSentences": [
+    "And We saved Ismail, so We made a great ram in his place."
+   ],
+   "backTranslation": "And We saved Ismail, so We made a great ram in his place.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:108",
+   "ar": "وأبقينا لإبراهيم ثناءً حسنًا في الأمم بعده.",
+   "sentences": [
+    "Kuma Muka bar wa Ibrãhĩm yabo mai kyau a cikin al'ummai bayansa."
+   ],
+   "text": "Kuma Muka bar wa Ibrãhĩm yabo mai kyau a cikin al'ummai bayansa.",
+   "backSentences": [
+    "And We left for Ibrahim good praise among the nations after him."
+   ],
+   "backTranslation": "And We left for Ibrahim good praise among the nations after him.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:109",
+   "ar": "تحيةٌ لإبراهيم من عند الله، ودعاءٌ له بالسلامة من كل آفة.",
+   "sentences": [
+    "Gaisuwa ga Ibrãhĩm daga wurin Allah, da addu'ã gare shi da aminci daga dukan masĩfa."
+   ],
+   "text": "Gaisuwa ga Ibrãhĩm daga wurin Allah, da addu'ã gare shi da aminci daga dukan masĩfa.",
+   "backSentences": [
+    "A greeting to Ibrahim from Allah, and a prayer for him for safety from every calamity."
+   ],
+   "backTranslation": "A greeting to Ibrahim from Allah, and a prayer for him for safety from every calamity.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:110",
+   "ar": "كما جزينا إبراهيم على طاعته لنا وامتثاله أمرنا، نجزي المحسنين من عبادنا.",
+   "sentences": [
+    "Kamar yadda Muka sãka wa Ibrãhĩm sabõda biyayyarsa gare Mu da bin umurninMu, Munã sãka wa mãsu kyautatãwa daga bãyinMu."
+   ],
+   "text": "Kamar yadda Muka sãka wa Ibrãhĩm sabõda biyayyarsa gare Mu da bin umurninMu, Munã sãka wa mãsu kyautatãwa daga bãyinMu.",
+   "backSentences": [
+    "As We rewarded Ibrahim for his obedience to Us and following Our command, We reward the doers of good from Our servants."
+   ],
+   "backTranslation": "As We rewarded Ibrahim for his obedience to Us and following Our command, We reward the doers of good from Our servants.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:111",
+   "ar": "إنه من عبادنا المؤمنين الذين أعطَوا العبودية حقها.",
+   "sentences": [
+    "“Lalle shĩ, yanã daga bãyinMu mũminai.” [Sũrar As-Saffat 37:111, ma'anar Alƙur'ãni ta Gummi] Mũminai waɗanda suka ba bauta haƙƙinta."
+   ],
+   "text": "“Lalle shĩ, yanã daga bãyinMu mũminai.” [Sũrar As-Saffat 37:111, ma'anar Alƙur'ãni ta Gummi] Mũminai waɗanda suka ba bauta haƙƙinta.",
+   "backSentences": [
+    "“Indeed he is among Our believing servants.” [As-Saffat 37:111, Gummi's translation of the meanings] Believers who gave worship its due."
+   ],
+   "backTranslation": "“Indeed he is among Our believing servants.” [As-Saffat 37:111, Gummi's translation of the meanings] Believers who gave worship its due.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:111",
+     "sura": 37,
+     "aya": 111,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle shĩ, yanã daga bãyinMu mũminai."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:113",
+   "ar": "وأنزلنا عليهما البركة. ومِن ذريتهما من هو مطيع لربه، محسن لنفسه، ومَن هو ظالم لها ظلمًا بيِّنًا بكفره ومعصيته.",
+   "sentences": [
+    "Kuma Muka saukar da albarka a kansu.",
+    "Kuma daga cikin zurriyarsu akwai wanda yake mai biyayya ga Ubangijinsa, mai kyautatãwa ga kansa, kuma akwai wanda yake mai zãlunci ga kansa, zãlunci bayyananne, sabõda kãfircinsa da sãɓãwarsa."
+   ],
+   "text": "Kuma Muka saukar da albarka a kansu. Kuma daga cikin zurriyarsu akwai wanda yake mai biyayya ga Ubangijinsa, mai kyautatãwa ga kansa, kuma akwai wanda yake mai zãlunci ga kansa, zãlunci bayyananne, sabõda kãfircinsa da sãɓãwarsa.",
+   "backSentences": [
+    "And We sent down blessing upon them.",
+    "And among their offspring there is one who is obedient to his Lord, good to himself, and there is one who is unjust to himself, manifest injustice, because of his disbelief and his disobedience."
+   ],
+   "backTranslation": "And We sent down blessing upon them. And among their offspring there is one who is obedient to his Lord, good to himself, and there is one who is unjust to himself, manifest injustice, because of his disbelief and his disobedience.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:114",
+   "ar": "ولقد مننَّا على موسى وهارون بالنبوة والرسالة، ونجيناهما وقومهما من الغرق، وما كانوا فيه من عبودية ومَذلَّة.",
+   "sentences": [
+    "“Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna.” [Sũrar As-Saffat 37:114, ma'anar Alƙur'ãni ta Gummi] Ni'imar ita ce annabci da manzanci, kuma Muka tsĩrar da su, su da mutãnensu, daga nutsewa, da abin da suka kasance a cikinsa na bauta da wulãkanci."
+   ],
+   "text": "“Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna.” [Sũrar As-Saffat 37:114, ma'anar Alƙur'ãni ta Gummi] Ni'imar ita ce annabci da manzanci, kuma Muka tsĩrar da su, su da mutãnensu, daga nutsewa, da abin da suka kasance a cikinsa na bauta da wulãkanci.",
+   "backSentences": [
+    "“Indeed, We showed favour to Moses and Aaron.” [As-Saffat 37:114, Gummi's translation of the meanings] The favour is prophethood and messengership, and We saved them, them and their people, from drowning, and from what they were in of servitude and humiliation."
+   ],
+   "backTranslation": "“Indeed, We showed favour to Moses and Aaron.” [As-Saffat 37:114, Gummi's translation of the meanings] The favour is prophethood and messengership, and We saved them, them and their people, from drowning, and from what they were in of servitude and humiliation.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:114",
+     "sura": 37,
+     "aya": 114,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:115",
+   "ar": "ولقد مننَّا على موسى وهارون بالنبوة والرسالة، ونجيناهما وقومهما من الغرق، وما كانوا فيه من عبودية ومَذلَّة.",
+   "sentences": [
+    "“Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna.” [Sũrar As-Saffat 37:114, ma'anar Alƙur'ãni ta Gummi] Ni'imar ita ce annabci da manzanci, kuma Muka tsĩrar da su, su da mutãnensu, daga nutsewa, da abin da suka kasance a cikinsa na bauta da wulãkanci."
+   ],
+   "text": "“Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna.” [Sũrar As-Saffat 37:114, ma'anar Alƙur'ãni ta Gummi] Ni'imar ita ce annabci da manzanci, kuma Muka tsĩrar da su, su da mutãnensu, daga nutsewa, da abin da suka kasance a cikinsa na bauta da wulãkanci.",
+   "backSentences": [
+    "“Indeed, We showed favour to Moses and Aaron.” [As-Saffat 37:114, Gummi's translation of the meanings] The favour is prophethood and messengership, and We saved them, them and their people, from drowning, and from what they were in of servitude and humiliation."
+   ],
+   "backTranslation": "“Indeed, We showed favour to Moses and Aaron.” [As-Saffat 37:114, Gummi's translation of the meanings] The favour is prophethood and messengership, and We saved them, them and their people, from drowning, and from what they were in of servitude and humiliation.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:114",
+     "sura": 37,
+     "aya": 114,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle, Mun yi ni'ima ga Mũsã da Hãrũna."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:116",
+   "ar": "ونصرناهم، فكانت لهم العزة والنصرة والغلبة على فرعون وآله.",
+   "sentences": [
+    "Kuma Muka taimake su, sai suka sãmi ɗaukaka da taimako da rinjãya a kan Fir'auna da mutãnensa."
+   ],
+   "text": "Kuma Muka taimake su, sai suka sãmi ɗaukaka da taimako da rinjãya a kan Fir'auna da mutãnensa.",
+   "backSentences": [
+    "And We helped them, so they obtained honour, help and victory over Pharaoh and his people."
+   ],
+   "backTranslation": "And We helped them, so they obtained honour, help and victory over Pharaoh and his people.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:117",
+   "ar": "وآتيناهما التوراة البينة، وهديناهما الطريق المستقيم الذي لا اعوجاج فيه، وهو الإسلام دين الله الذي ابتعث به أنبياءه، وأبقينا لهما ثناءً حسنًا وذكرًا جميلا فيمن بعدهما.",
+   "sentences": [
+    "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu."
+   ],
+   "text": "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu.",
+   "backSentences": [
+    "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them."
+   ],
+   "backTranslation": "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:118",
+   "ar": "وآتيناهما التوراة البينة، وهديناهما الطريق المستقيم الذي لا اعوجاج فيه، وهو الإسلام دين الله الذي ابتعث به أنبياءه، وأبقينا لهما ثناءً حسنًا وذكرًا جميلا فيمن بعدهما.",
+   "sentences": [
+    "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu."
+   ],
+   "text": "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu.",
+   "backSentences": [
+    "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them."
+   ],
+   "backTranslation": "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:119",
+   "ar": "وآتيناهما التوراة البينة، وهديناهما الطريق المستقيم الذي لا اعوجاج فيه، وهو الإسلام دين الله الذي ابتعث به أنبياءه، وأبقينا لهما ثناءً حسنًا وذكرًا جميلا فيمن بعدهما.",
+   "sentences": [
+    "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu."
+   ],
+   "text": "Kuma Muka ba su Attaura bayyananniya, kuma Muka shiryar da su ga hanya mĩƙaƙƙiya wadda bãbu karkatã a cikinta, ita ce Musulunci, addinin Allah wanda Ya aiko annabãwanSa da shi, kuma Muka bar musu yabo mai kyau da ambato mai kyau a cikin waɗanda suka zo bayansu.",
+   "backSentences": [
+    "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them."
+   ],
+   "backTranslation": "And We gave them the clear Torah, and guided them to the straight path in which there is no crookedness, which is Islam, the religion of Allah with which He sent His prophets, and We left for them good praise and a good mention among those who came after them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:120",
+   "ar": "تحيةٌ لموسى وهارون من عند الله، وثناءٌ ودعاءٌ لهما بالسلامة من كل آفة، كما جزيناهما الجزاء الحسن نجزي المحسنين من عبادنا المخلصين لنا بالصدق والإيمان والعمل. إنهما من عبادنا الراسخين في الإيمان.",
+   "sentences": [
+    "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki.",
+    "Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni."
+   ],
+   "text": "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki. Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni.",
+   "backSentences": [
+    "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action.",
+    "Indeed they are among Our servants who are firmly established in faith."
+   ],
+   "backTranslation": "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action. Indeed they are among Our servants who are firmly established in faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:121",
+   "ar": "تحيةٌ لموسى وهارون من عند الله، وثناءٌ ودعاءٌ لهما بالسلامة من كل آفة، كما جزيناهما الجزاء الحسن نجزي المحسنين من عبادنا المخلصين لنا بالصدق والإيمان والعمل. إنهما من عبادنا الراسخين في الإيمان.",
+   "sentences": [
+    "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki.",
+    "Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni."
+   ],
+   "text": "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki. Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni.",
+   "backSentences": [
+    "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action.",
+    "Indeed they are among Our servants who are firmly established in faith."
+   ],
+   "backTranslation": "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action. Indeed they are among Our servants who are firmly established in faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:122",
+   "ar": "تحيةٌ لموسى وهارون من عند الله، وثناءٌ ودعاءٌ لهما بالسلامة من كل آفة، كما جزيناهما الجزاء الحسن نجزي المحسنين من عبادنا المخلصين لنا بالصدق والإيمان والعمل. إنهما من عبادنا الراسخين في الإيمان.",
+   "sentences": [
+    "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki.",
+    "Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni."
+   ],
+   "text": "Gaisuwa daga Allah ga Mũsã da Hãrũna, da yabo da addu'ã gare su da aminci daga dukan masĩfa, kamar yadda Muka sãka musu da sakamako mai kyau, Munã sãka wa mãsu kyautatãwa daga bãyinMu mãsu tsarkakewa gare Mu da gaskiya da ĩmãni da aiki. Lalle sũ, sunã daga bãyinMu waɗanda suka tabbata a cikin ĩmãni.",
+   "backSentences": [
+    "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action.",
+    "Indeed they are among Our servants who are firmly established in faith."
+   ],
+   "backTranslation": "A greeting from Allah to Moses and Aaron, and praise and a prayer for them for safety from every calamity, as We rewarded them with a good reward, We reward the doers of good from Our servants who are sincere to Us in truthfulness, faith and action. Indeed they are among Our servants who are firmly established in faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:123",
+   "ar": "وإن عبدنا إلياس لمن الذين أكرمناهم بالنبوة والرسالة، إذ قال لقومه من بني إسرائيل: اتقوا الله وحده وخافوه، ولا تشركوا معه غيره، كيف تعبدون صنمًا، وتتركون عبادة الله أحسن الخالقين، وهو ربكم الذي خلقكم، وخلق آباءكم الماضين قبلكم؟",
+   "sentences": [
+    "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?"
+   ],
+   "text": "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?",
+   "backSentences": [
+    "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?"
+   ],
+   "backTranslation": "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:124",
+   "ar": "وإن عبدنا إلياس لمن الذين أكرمناهم بالنبوة والرسالة، إذ قال لقومه من بني إسرائيل: اتقوا الله وحده وخافوه، ولا تشركوا معه غيره، كيف تعبدون صنمًا، وتتركون عبادة الله أحسن الخالقين، وهو ربكم الذي خلقكم، وخلق آباءكم الماضين قبلكم؟",
+   "sentences": [
+    "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?"
+   ],
+   "text": "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?",
+   "backSentences": [
+    "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?"
+   ],
+   "backTranslation": "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:125",
+   "ar": "وإن عبدنا إلياس لمن الذين أكرمناهم بالنبوة والرسالة، إذ قال لقومه من بني إسرائيل: اتقوا الله وحده وخافوه، ولا تشركوا معه غيره، كيف تعبدون صنمًا، وتتركون عبادة الله أحسن الخالقين، وهو ربكم الذي خلقكم، وخلق آباءكم الماضين قبلكم؟",
+   "sentences": [
+    "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?"
+   ],
+   "text": "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?",
+   "backSentences": [
+    "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?"
+   ],
+   "backTranslation": "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:126",
+   "ar": "وإن عبدنا إلياس لمن الذين أكرمناهم بالنبوة والرسالة، إذ قال لقومه من بني إسرائيل: اتقوا الله وحده وخافوه، ولا تشركوا معه غيره، كيف تعبدون صنمًا، وتتركون عبادة الله أحسن الخالقين، وهو ربكم الذي خلقكم، وخلق آباءكم الماضين قبلكم؟",
+   "sentences": [
+    "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?"
+   ],
+   "text": "Kuma lalle bãwanMu Ilyãs yanã daga waɗanda Muka girmama da annabci da manzanci, a lõkacin da ya ce wa mutãnensa daga Banĩ Isrã'ĩla: Ku ji tsõron Allah shi kaɗai, kuma ku ji tsõronSa, kuma kada ku yi shirki da Shi da waninSa, yãya kuke bauta wa gunki, kuma kuke barin bautar Allah, Mafi kyautatãwar mãsu halitta, alhãli Shĩ ne Ubangijinku wanda Ya halitta ku, kuma Ya halitta ubanninku waɗanda suka shige a gabaninku?",
+   "backSentences": [
+    "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?"
+   ],
+   "backTranslation": "And indeed Our servant Ilyas is among those whom We honoured with prophethood and messengership, when he said to his people from the Children of Israel: Fear Allah alone, and fear Him, and do not associate others with Him, how do you worship an idol, and leave the worship of Allah, the Best of creators, while He is your Lord who created you, and created your fathers who passed before you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:37:127",
    "ar": "فكذب قوم إلياس نبيهم، فليجمعنهم الله يوم القيامة للحساب والعقاب، إلا عباد الله الذين أخلصوا دينهم لله، فإنهم ناجون من عذابه.",
    "sentences": [
@@ -20788,9 +22744,9 @@
    "id": "quran:54:50",
    "ar": "وما أمرنا للشيء إذا أردناه إلا أن نقول قولة واحدة وهي \"كن\"، فيكون كلمح البصر، لا يتأخر طرفة عين.",
    "sentences": [
-    "Kuma umurninMu ga abu idan Mun yi nufinsa bai zamo ba fãce Mu ce magana guda, ita ce “Kun” (Kasance), sai ya kasance kamar walƙãwar ido, bã ya jinkiri da kiftawar ido."
+    "Kuma umurninMu ga abu idan Mun yi nufinsa bai zamo ba fãce Mu ce magana guda, ita ce “Kun” (Kasance), sai ya kasance kamar walƙãwar ido, bã ya jinkiri da ƙiftawar ido."
    ],
-   "text": "Kuma umurninMu ga abu idan Mun yi nufinsa bai zamo ba fãce Mu ce magana guda, ita ce “Kun” (Kasance), sai ya kasance kamar walƙãwar ido, bã ya jinkiri da kiftawar ido.",
+   "text": "Kuma umurninMu ga abu idan Mun yi nufinsa bai zamo ba fãce Mu ce magana guda, ita ce “Kun” (Kasance), sai ya kasance kamar walƙãwar ido, bã ya jinkiri da ƙiftawar ido.",
    "backSentences": [
     "And Our command for a thing when We intend it is only that We say one word, which is “Kun” (Be), and it is like the blink of an eye, not delayed by a blink of an eye."
    ],
