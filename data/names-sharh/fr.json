@@ -405,15 +405,7 @@
      "tr": "Il est Très Clément, c’est-à-dire envers leurs péchés, et Reconnaissant du peu de leurs actes"
     },
     "easy.0": {
-     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, «se taisant sur nombre de vos dissimulations» en fait de fautes.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "se taisant sur nombre de vos dissimulations",
-       "source": "quran:5:15",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ],
+     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, et pardonne beaucoup de fautes.",
      "basis": {
       "tr": "Il est Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes"
      }
@@ -3789,11 +3781,11 @@
      }
     },
     "easy.2": {
-     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, cela «ne diminuerait en rien» Son royaume.",
+     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, «cela ne diminuerait en rien Mon royaume».",
      "quotes": [
       {
        "kind": "human",
-       "text": "ne diminuerait en rien",
+       "text": "cela ne diminuerait en rien Mon royaume",
        "source": "hadith:4810",
        "translator": "HadeethEnc"
       }

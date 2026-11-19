@@ -1599,16 +1599,8 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ash-Shakūr halis amelin azını kabul eder ve kusurlardan «çoğunu da (açıklamadan) geçiveren» O'dur.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "çoğunu da (açıklamadan) geçiveren",
-       "source": "quran:5:15",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
-       "span": true
-      }
-     ],
+     "tr": "Ash-Shakūr halis amelin azını kabul eder ve çok kusuru affeder.",
+     "quotes": [],
      "basis": {
       "ar": "وهو الذي يشكر القليل من العمل الخالص النقي النافع، ويعفو عن الكثير من الزلل",
       "scholar": "عبد الرحمن بن ناصر السعدي",
@@ -1616,20 +1608,15 @@
       "ref": "ص210",
       "url": "https://shamela.ws/book/10090/80#p3",
       "tr": "O, halis, temiz ve faydalı amelin azını takdir eden ve çok kusuru affeden Zât'tır",
-      "quotes": [],
-      "back": "He is the Being who values a little of a deed that is sincere, pure and beneficial, and who pardons many faults"
+      "quotes": []
      },
+     "back": "Ash-Shakur accepts the little of a sincere deed and forgives many faults.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "Ash-Shakūr accepts the little of a sincere deed, and it is He who «passes over much (without exposing it)» of the faults.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
-     }
+     "reviewer": "claude-opus-5-5, independent review (tr), 2026-11-19",
+     "translatorBack": "Ash-Shakūr accepts the little of a sincere deed and forgives many faults."
     },
     {
      "id": "name-6.easy.1",

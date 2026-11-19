@@ -1585,16 +1585,8 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, «se taisant sur nombre de vos dissimulations» en fait de fautes.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "se taisant sur nombre de vos dissimulations",
-       "source": "quran:5:15",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)",
-       "span": true
-      }
-     ],
+     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, et pardonne beaucoup de fautes.",
+     "quotes": [],
      "basis": {
       "ar": "وهو الذي يشكر القليل من العمل الخالص النقي النافع، ويعفو عن الكثير من الزلل",
       "scholar": "عبد الرحمن بن ناصر السعدي",
@@ -1602,20 +1594,15 @@
       "ref": "ص210",
       "url": "https://shamela.ws/book/10090/80#p3",
       "tr": "Il est Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes",
-      "quotes": [],
-      "back": "He is the One who appreciates a small deed that is sincere, pure and beneficial, and pardons many slips"
+      "quotes": []
      },
+     "back": "Ash-Shakur accepts the little of sincere work, and pardons many faults.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "Ash-Shakūr accepts a little sincere work, «keeping silent over many of your concealments» as to faults.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: our frame around the span removed (no «comme dans le verset», «dont il est dit», «au sujet duquel»)"
-     }
+     "translatorBack": "Ash-Shakūr accepts the little of sincere work, and forgives many faults."
     },
     {
      "id": "name-6.easy.1",
@@ -13865,11 +13852,11 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, cela «ne diminuerait en rien» Son royaume.",
+     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, «cela ne diminuerait en rien Mon royaume».",
      "quotes": [
       {
        "kind": "human",
-       "text": "ne diminuerait en rien",
+       "text": "cela ne diminuerait en rien Mon royaume",
        "source": "hadith:4810",
        "translator": "HadeethEnc"
       }
@@ -13881,20 +13868,15 @@
       "ref": "ص220",
       "url": "https://shamela.ws/book/10090/92#p3",
       "tr": "et Il a donné à chacun d’eux ce qu’il a demandé et ce qu’ont atteint ses souhaits, et cela n’a pas diminué Son royaume du poids d’un atome",
-      "quotes": [],
-      "back": "and He gave each of them what he asked and what his wishes reached, and that did not diminish His dominion by an atom’s weight"
+      "quotes": []
      },
+     "back": "And even if He gave all creation what it asked of Him, «that would diminish My kingdom in nothing».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "Even if He gave all creation what they asked, «this would cause no loss to My dominion».",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "basis: «n’a diminué» without «pas» read as a slip"
-     }
+     "translatorBack": "And even if He gave all creation what it asked of Him, «that would not diminish My dominion in the least»."
     },
     {
      "id": "name-51.deep.1",
