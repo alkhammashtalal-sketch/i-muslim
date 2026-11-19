@@ -1116,6 +1116,7 @@ const ON_GOLD: Style[] = ['night']
 /** A design's own pictures, by name (the rounds' vectors from their generators, add-ons 0072-add196 to 0072-add204). */
 const STYLE_PICS: Partial<Record<Style, Record<string, string>>> = {
   desert: { cover: '/art/cards/desert-cover.svg', plain: '/art/cards/desert-plain.svg', sun: '/art/cards/desert-sun.svg', paper: '/art/paper.png' },
+  dawn: { dawnCover: '/art/cards/dawn-cover.svg', dawnPlain: '/art/cards/dawn-plain.svg', dawnSun: '/art/cards/dawn-sun.svg' },
 }
 async function stylePics(style?: Style): Promise<Record<string, HTMLImageElement | null>> {
   const want = style ? [STYLE_PICS[style] ?? {}] : Object.values(STYLE_PICS)
@@ -2504,6 +2505,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add198 §4, §5: three lines of Amiri in the indigo, the small sun, the by-line at 46, the source on two
+  // lines at 38; the rose of the texts #94455D
+  dawn: { max: 94, lines: [3, 4], fill: 0.6, lh: 1.6, byPx: 46, srcPx: 38, qFace: FACES.amiriB, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 90, gapBy: 0, gapSrc: 8, wordSpacing: 0.1, spaceAll: true, ink: { quote: '#2b2f5e', by: '#7a4258', src: '#4a4f72' } },
   // add-on 0072-add197 §2: from the reading side, three lines at 96 from y 360, the emerald bar, the by-line 600, the
   // source on two lines at 40 in #4D4D4D
   simple: { max: 96, lines: [3, 4], fill: 0.62, lh: 1.5, byPx: 46, srcPx: 40, byFace: FACES.plexSemi, srcFace: FACES.plex, qFace: FACES.plexB, sepH: 74, gapBy: 6, gapSrc: 8, side: true, atTop: true, ink: { quote: '#141414', by: '#141414', src: '#4d4d4d' } },
