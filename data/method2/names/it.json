@@ -1,0 +1,1753 @@
+{
+ "lang": "it",
+ "set": "names",
+ "about": "The Beautiful Names' short meaning in the language (add-on 0072-add177 §3د, tier 1), shown under the Arabic name with its pronunciation. A human translation first (`mark: \"human\"`: an IslamHouse names book in the language, matched name by name, its words as the book gives them, with the book, the translator and the link), else method 2 (CLAUDE.md §1, rule 2): `ar` is the card's own short meaning byte for byte (the first «قراءة ميسرة» sentence of data/names-quoted.json, a plain sentence of the app's, never an ayah or a hadith), `tr` its translation with the name written as the names screens pronounce it, `back` the translation back into English for the reviewer. Draft until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic name beside it (scripts/names/i18n-build.mjs).",
+ "source": "data/names-quoted.json `easy` (the first `simple` item of each card)",
+ "label": "ترجمة آلية",
+ "rows": [
+  {
+   "id": "name-1.meaning",
+   "n": 1,
+   "ar": "الصمد هو الذي يقصده الخلق كلهم في حاجاتهم.",
+   "tr": "As-Samad è Colui al quale tutte le creature si rivolgono in tutti i loro bisogni.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "As-Samad is the One to whom all creatures turn in all their needs.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-2.meaning",
+   "n": 2,
+   "ar": "الحفيظ حفظ ما خلق، وعلمه محيط بكل ما أوجد.",
+   "tr": "Al-Hafīz custodisce ciò che ha creato, e la Sua scienza abbraccia tutto ciò che ha fatto esistere.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Hafīz guards what He has created, and His knowledge embraces all that He made exist.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-3.meaning",
+   "n": 3,
+   "ar": "اللطيف يعلم أخفى الأشياء، حتى ما في القلوب وما في الأرض من البذور.",
+   "tr": "Al-Latīf conosce le cose più nascoste, perfino ciò che è nei cuori e i semi dentro la terra.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Latīf knows the most hidden things, even what is in hearts and the seeds inside the earth.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-4.meaning",
+   "n": 4,
+   "ar": "الشافي هو الله وحده، لا شفاء إلا شفاؤه.",
+   "tr": "Ash-Shāfī è Allah soltanto; non c'è guarigione se non la Sua guarigione.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ash-Shāfī is Allah alone; there is no healing except His healing.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-5.meaning",
+   "n": 5,
+   "ar": "الوكيل يدبّر أمور خلقه بعلمه وقدرته وحكمته.",
+   "tr": "Al-Wakīl regola gli affari delle Sue creature con la Sua scienza, la Sua potenza e la Sua saggezza.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Wakīl regulates the affairs of His creatures with His knowledge, His power and His wisdom.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-6.meaning",
+   "n": 6,
+   "ar": "الشكور يقبل القليل من العمل الخالص، ويعفو عن كثير من الزلل.",
+   "tr": "Ash-Shakūr accetta un'opera piccola compiuta con sincerità, e perdona molti passi falsi.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ash-Shakūr accepts a small work done with sincerity, and forgives many false steps.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-7.meaning",
+   "n": 7,
+   "ar": "الجبار يجبر القلوب المنكسرة، ويغني الفقير، وييسّر على المعسر.",
+   "tr": "Al-Jabbār risana i cuori spezzati, arricchisce il povero e rende facili le cose a chi è in difficoltà.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Jabbār heals broken hearts, enriches the poor and makes things easy for whoever is in difficulty.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-8.meaning",
+   "n": 8,
+   "ar": "الغفور يغفر الذنوب، ويتوب على كل من تاب.",
+   "tr": "Al-Ghafūr perdona i peccati e accetta il pentimento di chiunque si penta.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Ghafūr forgives sins and accepts the repentance of whoever repents.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-9.meaning",
+   "n": 9,
+   "ar": "القريب قريب من كل أحد بعلمه وإحاطته.",
+   "tr": "Al-Qarīb è vicino a ciascuno con la Sua scienza e perché abbraccia ogni cosa.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Qarīb is near to each one with His knowledge and because He embraces everything.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-10.meaning",
+   "n": 10,
+   "ar": "الله هو المعبود الذي تألهه القلوب وتعبده، لكماله.",
+   "tr": "Allah è l'Adorato, che i cuori amano e adorano, per la Sua perfezione.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Allah is the Worshipped One, whom hearts love and worship, for His perfection.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-11.meaning",
+   "n": 11,
+   "ar": "الأحد هو المنفرد بالكمال، لا مثيل له ولا نظير.",
+   "tr": "Al-Ahad è l'Unico nella perfezione; non ha simile né uguale.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Ahad is the Unique in perfection; He has no like and no equal.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-12.meaning",
+   "n": 12,
+   "ar": "الأعلى له العلو كله: علو الذات، وعلو القدر، وعلو القهر.",
+   "tr": "Al-Aʿlā possiede tutta l'altezza: l'altezza del Suo Essere, l'altezza del Suo rango e l'altezza del Suo dominio.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Aʿlā possesses all height: the height of His Being, the height of His rank and the height of His dominion.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-13.meaning",
+   "n": 13,
+   "ar": "الأكرم كثير الكرم والإحسان، واسع الجود.",
+   "tr": "Al-Akram è abbondante in generosità e bontà, ampio nei Suoi doni.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Akram is abundant in generosity and goodness, ample in His gifts.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-14.meaning",
+   "n": 14,
+   "ar": "الإله هو الذي يستحق العبادة وحده، لأنه الكامل في كل صفاته.",
+   "tr": "Al-Ilāh è Colui che solo merita l'adorazione, perché è perfetto in tutti i Suoi attributi.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Ilāh is the One who alone deserves worship, because He is perfect in all His attributes.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-15.meaning",
+   "n": 15,
+   "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
+   "tr": "Al-Awwal indica che tutto ciò che è altro da Lui è stato originato, venendo all'esistenza dopo non essere stato. «أنت الأولُ فليس قبلك شيء»",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-sonnet-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "quotes": [
+    {
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no it human translation of it in the app's data"
+    }
+   ],
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Al-Awwal indicates that all that is other than Him was originated, coming into existence after not having been. «evidence: the hadith's Arabic, HadeethEnc 6335»",
+   "basis": [
+    {
+     "ar": "فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p5"
+    }
+   ]
+  },
+  {
+   "id": "name-16.meaning",
+   "n": 16,
+   "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
+   "tr": "Al-Ākhir indica che Egli è il fine ultimo e As-Samad, verso cui si volgono le creature. «أنت الآخرُ فليس بعدك شيء»",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-sonnet-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "quotes": [
+    {
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no it human translation of it in the app's data"
+    }
+   ],
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Al-Akhir indicates that He is the ultimate end and As-Samad, toward whom the creatures turn. «evidence: the hadith's Arabic, HadeethEnc 6335»",
+   "basis": [
+    {
+     "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p6"
+    }
+   ]
+  },
+  {
+   "id": "name-17.meaning",
+   "n": 17,
+   "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
+   "tr": "Az-Zāhir indica la grandezza dei Suoi attributi, il dileguarsi di ogni cosa, esseri e attributi, davanti alla Sua grandezza, e la Sua altezza. «أنت الظاهرُ فليس فوقك شيء»",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-sonnet-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "quotes": [
+    {
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no it human translation of it in the app's data"
+    }
+   ],
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Az-Zahir indicates the greatness of His attributes, the fading away of all things, beings and attributes, before His greatness, and His height. «evidence: the hadith's Arabic, HadeethEnc 6335»",
+   "basis": [
+    {
+     "ar": "والظاهر: يدل على عظمة صفاته، واضمحلال كل شيء عند عظمته من ذوات وصفات وعلى علوه.",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص170",
+     "url": "https://shamela.ws/book/10090/27#p1"
+    }
+   ]
+  },
+  {
+   "id": "name-18.meaning",
+   "n": 18,
+   "ar": "الباطن هو الذي لا يخفى عليه شيء: يعلم ما في القلوب وما خفي من الأمور ودقائقها.",
+   "tr": "Al-Bātin è Colui al quale nulla è nascosto: conosce ciò che è nei cuori e le cose nascoste nei loro dettagli.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Bātin is the One from whom nothing is hidden: He knows what is in hearts and hidden things in their details.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-19.meaning",
+   "n": 19,
+   "ar": "البارئ هو الذي يُخرج ما قدّره إلى الوجود، فيصير المخلوق موجودًا بعد أن لم يكن.",
+   "tr": "Al-Bāriʾ è Colui che fa venire all'esistenza ciò che ha decretato, così la creatura esiste dopo non essere stata.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Bāriʾ is the One who brings into existence what He has decreed, so the creature exists after not having been.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-20.meaning",
+   "n": 20,
+   "ar": "البر هو الذي عمّ إحسانه الخلق كلهم، فكل نعمة ظاهرة أو خفية أثرٌ من بره.",
+   "tr": "Al-Barr è Colui la cui bontà abbraccia tutto il creato; ogni grazia, visibile o nascosta, è una traccia della Sua bontà.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Barr is the One whose goodness embraces all creation; every grace, visible or hidden, is a trace of His goodness.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-21.meaning",
+   "n": 21,
+   "ar": "البصير يرى كل شيء، مهما صغر أو خفي، في الأرض والسماوات.",
+   "tr": "Al-Basīr vede ogni cosa, per quanto piccola o nascosta, sulla terra e nei cieli.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Basīr sees everything, however small or hidden, on earth and in the heavens.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-22.meaning",
+   "n": 22,
+   "ar": "التواب يقبل توبة كل من رجع إليه صادقًا، مهما كان ذنبه.",
+   "tr": "At-Tawwāb accetta il pentimento di chiunque torni a Lui sinceramente, qualunque sia il suo peccato.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "At-Tawwāb accepts the repentance of whoever returns to Him sincerely, whatever his sin.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-23.meaning",
+   "n": 23,
+   "ar": "الحافظ يحفظ عباده من كل ما يكرهون.",
+   "tr": "Al-Hāfiz protegge i Suoi servi da tutto ciò che detestano.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Hāfiz protects His servants from all they detest.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-24.meaning",
+   "n": 24,
+   "ar": "الحسيب يعلم أعمال عباده صغيرها وكبيرها، ويجازيهم عليها.",
+   "tr": "Al-Hasīb conosce le opere dei Suoi servi, piccole e grandi, e li ricompensa per esse.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Hasīb knows the works of His servants, small and great, and repays them for them.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-25.meaning",
+   "n": 25,
+   "ar": "الله هو الحق: موجود لا يزول، كامل في صفاته، ولا يوجد شيء إلا به.",
+   "tr": "Allah è Al-Haqq: esiste e non cessa mai di esistere, perfetto nei Suoi attributi, e nulla esiste se non per mezzo di Lui.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Allah is Al-Haqq: He exists and never ceases to exist, perfect in His attributes, and nothing exists except through Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-26.meaning",
+   "n": 26,
+   "ar": "المبين هو الحق الواضح، يُظهر للناس يوم القيامة حقيقة ما وعدهم به.",
+   "tr": "Al-Mubīn è la Verità evidente; nel Giorno della Resurrezione mostra alla gente la realtà di ciò che ha promesso loro.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Mubīn is the evident Truth; on the Day of Resurrection He shows people the reality of what He promised them.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-27.meaning",
+   "n": 27,
+   "ar": "الحكيم لا يخلق شيئًا عبثًا، ولا يشرع حكمًا بلا فائدة.",
+   "tr": "Al-Hakīm non crea nulla invano e non stabilisce alcuna norma senza beneficio.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Hakīm creates nothing in vain and establishes no rule without benefit.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-28.meaning",
+   "n": 28,
+   "ar": "الحليم لا يعجّل العقوبة على العاصين، بل يمهلهم ليتوبوا.",
+   "tr": "Al-Halīm non affretta il castigo dei disobbedienti, ma concede loro una dilazione perché si pentano.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Halīm does not hasten the punishment of the disobedient, but grants them a delay so that they repent.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-29.meaning",
+   "n": 29,
+   "ar": "الحميد هو المحمود في ذاته وأسمائه وصفاته وأفعاله.",
+   "tr": "Al-Hamīd è il Lodato nel Suo Essere, nei Suoi nomi, nei Suoi attributi e nelle Sue azioni.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Hamīd is the Praised in His Being, in His names, in His attributes and in His actions.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-30.meaning",
+   "n": 30,
+   "ar": "الحي حياته كاملة، لا يلحقها نقص.",
+   "tr": "Al-Hayy: la Sua vita è perfetta, nessuna imperfezione la tocca.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Hayy: His life is perfect; no imperfection touches it.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-31.meaning",
+   "n": 31,
+   "ar": "القيوم قائم بنفسه، غني عن كل أحد.",
+   "tr": "Al-Qayyūm sussiste per Sé stesso e non ha bisogno di nessuno.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Qayyūm subsists by Himself and needs no one.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-32.meaning",
+   "n": 32,
+   "ar": "الخبير يعلم الظاهر والخفي، والماضي والحاضر والمستقبل، فلا يخفى عليه شيء.",
+   "tr": "Al-Khabīr conosce il palese e il nascosto, il passato, il presente e il futuro; nulla Gli è nascosto.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Khabīr knows the evident and the hidden, the past, the present and the future; nothing is hidden from Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-33.meaning",
+   "n": 33,
+   "ar": "الخالق هو الذي خلق كل الموجودات، وسوّاها بحكمته.",
+   "tr": "Al-Khāliq è Colui che ha creato tutto ciò che esiste e lo ha ordinato con la Sua saggezza.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Khāliq is the One who created all that exists and ordered it with His wisdom.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-34.meaning",
+   "n": 34,
+   "ar": "الخلاق خالق كل مخلوق، كثير الخلق.",
+   "tr": "Al-Khallāq è il Creatore di ogni creatura, Colui che crea in abbondanza.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Khallāq is the Creator of every creature, the One who creates in abundance.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-35.meaning",
+   "n": 35,
+   "ar": "الرؤوف شديد الرحمة بعباده، يتمّ عليهم نعمته التي بدأها.",
+   "tr": "Ar-Raʾūf è sommamente compassionevole verso i Suoi servi; completa per loro la grazia che ha iniziato.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ar-Raʾūf is supremely compassionate toward His servants; He completes for them the grace He began.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-36.meaning",
+   "n": 36,
+   "ar": "الرحمن رحمته واسعة، عمّت كل مخلوق.",
+   "tr": "Ar-Rahmān: la Sua misericordia è immensa e ha abbracciato ogni creatura.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ar-Rahmān: His mercy is immense and has embraced every creature.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-37.meaning",
+   "n": 37,
+   "ar": "الرحيم يرحم عباده، وكتب الرحمة الكاملة لمن اتقاه واتبع رسله.",
+   "tr": "Ar-Rahīm usa misericordia ai Suoi servi, e ha prescritto la misericordia completa per chi Lo teme e segue i Suoi messaggeri.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ar-Rahīm shows mercy to His servants, and has prescribed complete mercy for whoever fears Him and follows His messengers.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-38.meaning",
+   "n": 38,
+   "ar": "الرزاق يرزق كل المخلوقات، فلا يوجد مخلوق إلا وهو يعيش من رزقه.",
+   "tr": "Ar-Razzāq provvede al sostentamento di tutte le creature; non c'è creatura che non viva della Sua provvidenza.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ar-Razzāq provides sustenance for all creatures; there is no creature that does not live by His provision.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-39.meaning",
+   "n": 39,
+   "ar": "الرقيب يطّلع على ما في القلوب، وعلى كل ما يعمله الناس.",
+   "tr": "Ar-Raqīb vede ciò che è nei cuori e tutto ciò che la gente fa.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ar-Raqīb sees what is in hearts and everything people do.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-40.meaning",
+   "n": 40,
+   "ar": "السلام هو السالم من كل عيب ونقص.",
+   "tr": "As-Salām è Colui che è esente da ogni difetto e imperfezione.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "As-Salām is the One who is free of every defect and imperfection.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-41.meaning",
+   "n": 41,
+   "ar": "السميع يسمع كل الأصوات، بكل اللغات، مهما اختلفت حاجات الناس.",
+   "tr": "As-Samīʿ ode tutte le voci, in tutte le lingue, per quanto diversi siano i bisogni della gente.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "As-Samīʿ hears all voices, in all languages, however different people's needs may be.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-42.meaning",
+   "n": 42,
+   "ar": "الشاكر يقبل العمل القليل الخالص، ويعطي عليه الأجر الكثير.",
+   "tr": "Ash-Shākir accetta un'opera piccola compiuta con sincerità e dà per essa una grande ricompensa.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ash-Shākir accepts a small work done with sincerity and gives a great reward for it.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-43.meaning",
+   "n": 43,
+   "ar": "الشهيد مطّلع على كل شيء: يسمع كل صوت، ويرى كل موجود.",
+   "tr": "Ash-Shahīd è testimone di ogni cosa: ode ogni voce e vede tutto ciò che esiste.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ash-Shahīd is witness of everything: He hears every voice and sees all that exists.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-44.meaning",
+   "n": 44,
+   "ar": "العالم يعلم الغيب والشهادة: ما غاب عن الناس وما يرونه.",
+   "tr": "Al-ʿĀlim conosce l'invisibile e il visibile: ciò che è nascosto alla gente e ciò che essa vede.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-ʿĀlim knows the unseen and the visible: what is hidden from people and what they see.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-45.meaning",
+   "n": 45,
+   "ar": "العزيز له العزة كلها: قوة لا تُغلب، وغلبة على كل شيء، وامتناع فلا يناله أحد بسوء.",
+   "tr": "Al-ʿAzīz possiede tutta la potenza: una forza mai vinta, il dominio su ogni cosa e l'inaccessibilità, così che nessuno può raggiungerLo con un danno.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-ʿAzīz possesses all might: a strength never defeated, dominion over everything and inaccessibility, so that no one can reach Him with harm.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-46.meaning",
+   "n": 46,
+   "ar": "العظيم له كل صفات العظمة والكبرياء والمجد.",
+   "tr": "Al-ʿAzīm possiede tutti gli attributi di grandezza, maestà e gloria.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-ʿAzīm possesses all the attributes of greatness, majesty and glory.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-47.meaning",
+   "n": 47,
+   "ar": "العفو لم يزل يعفو عن عباده ويصفح عنهم.",
+   "tr": "Al-ʿAfuww non ha mai smesso di perdonare i Suoi servi e di passar sopra alle loro colpe.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-ʿAfuww has never stopped pardoning His servants and passing over their faults.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-48.meaning",
+   "n": 48,
+   "ar": "العليم يعلم كل شيء، في كل مكان وكل زمان.",
+   "tr": "Al-ʿAlīm conosce ogni cosa, in ogni luogo e in ogni tempo.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-ʿAlīm knows everything, in every place and at every time.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-49.meaning",
+   "n": 49,
+   "ar": "العلي عالٍ بذاته فوق عرشه، عالٍ بقهره على كل المخلوقات، عالٍ بقدره لكمال صفاته.",
+   "tr": "Al-ʿAliyy è l'Altissimo con il Suo Essere sopra il Suo Trono, l'Altissimo per il Suo dominio su tutte le creature e l'Altissimo nel rango per la perfezione dei Suoi attributi.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-ʿAliyy is the Most High with His Being above His Throne, the Most High by His dominion over all creatures and the Most High in rank by the perfection of His attributes.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-50.meaning",
+   "n": 50,
+   "ar": "الغفار كثير المغفرة لمن تاب وآمن وعمل صالحًا ثم اهتدى.",
+   "tr": "Al-Ghaffār perdona abbondantemente a «chi si è pentito e ha creduto e ha fatto il bene, poi ha seguito la retta via».",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-sonnet-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "quotes": [
+    {
+     "text": "chi si è pentito e ha creduto e ha fatto il bene, poi ha seguito la retta via",
+     "kind": "human",
+     "source": "QuranEnc Rowwad Translation Center v1.0.2 (italian_rwwad), 20:82"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār forgives abundantly «whoever has repented and believed and done good, then followed the right way»."
+  },
+  {
+   "id": "name-51.meaning",
+   "n": 51,
+   "ar": "الغني لا يحتاج إلى أحد في شيء، وغناه تام من كل وجه.",
+   "tr": "Al-Ghaniyy non ha bisogno di nessuno in nulla, e la Sua ricchezza è completa sotto ogni aspetto.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Ghaniyy needs no one in anything, and His richness is complete in every respect.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-52.meaning",
+   "n": 52,
+   "ar": "الفتاح يحكم بين عباده بالحق.",
+   "tr": "Al-Fattāh giudica tra i Suoi servi con la verità.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Fattāh judges between His servants with the truth.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-53.meaning",
+   "n": 53,
+   "ar": "القادر لا يعجزه شيء، وقدرته كاملة.",
+   "tr": "Al-Qādir: nulla Lo rende incapace, e la Sua potenza è perfetta.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Qādir: nothing makes Him incapable, and His power is perfect.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-54.meaning",
+   "n": 54,
+   "ar": "القاهر لا يتحرك شيء ولا يسكن إلا بمشيئته.",
+   "tr": "Al-Qāhir: nulla si muove né si ferma se non per Sua volontà.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Qāhir: nothing moves or stops except by His will.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-55.meaning",
+   "n": 55,
+   "ar": "القدوس منزه عن كل نقص، معظَّم في صفاته وجلاله.",
+   "tr": "Al-Quddūs è esente da ogni imperfezione, esaltato nei Suoi attributi e nella Sua maestà.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Quddūs is free of every imperfection, exalted in His attributes and His majesty.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-56.meaning",
+   "n": 56,
+   "ar": "القدير كامل القدرة: بها أوجد المخلوقات ودبّرها.",
+   "tr": "Al-Qadīr è perfetto in potenza: con essa ha fatto esistere le creature e le governa.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Qadīr is perfect in power: with it He made creatures exist and governs them.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-57.meaning",
+   "n": 57,
+   "ar": "القوي له القوة كلها، ولا قوة لأحد إلا به.",
+   "tr": "Al-Qawiyy possiede tutta la forza, e nessuno ha forza se non per mezzo di Lui.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Qawiyy possesses all strength, and no one has strength except through Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-58.meaning",
+   "n": 58,
+   "ar": "القهار قهر كل شيء، فخضعت له المخلوقات.",
+   "tr": "Al-Qahhār ha soggiogato ogni cosa, e tutte le creature si sottomettono a Lui.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Qahhār has subjugated everything, and all creatures submit to Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-59.meaning",
+   "n": 59,
+   "ar": "الكبير له الكبرياء في ذاته وصفاته.",
+   "tr": "Al-Kabīr possiede la grandezza nel Suo Essere e nei Suoi attributi.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Kabīr possesses greatness in His Being and in His attributes.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-60.meaning",
+   "n": 60,
+   "ar": "الكريم كثير الخير، يعمّ به الشاكر والكافر.",
+   "tr": "Al-Karīm è abbondante nel bene, che raggiunge tanto il riconoscente quanto il miscredente.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Karīm is abundant in good, which reaches the grateful as much as the unbeliever.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-61.meaning",
+   "n": 61,
+   "ar": "المؤمن هو الذي صدّق رسله بالآيات والبراهين الواضحة.",
+   "tr": "Al-Muʾmin è Colui che ha confermato i Suoi messaggeri con segni e prove evidenti.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Muʾmin is the One who confirmed His messengers with signs and evident proofs.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-62.meaning",
+   "n": 62,
+   "ar": "المتعال عالٍ على جميع خلقه بذاته وقدرته وقهره.",
+   "tr": "Al-Mutaʿāl è al di sopra di tutta la Sua creazione con il Suo Essere, la Sua potenza e il Suo dominio.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Mutaʿāl is above all His creation with His Being, His power and His dominion.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-63.meaning",
+   "n": 63,
+   "ar": "المتكبر منزه عن كل سوء ونقص وعيب، لعظمته وكبريائه.",
+   "tr": "Al-Mutakabbir è esente da ogni male, imperfezione e difetto, per la Sua grandezza e la Sua maestà.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Mutakabbir is free of every evil, imperfection and defect, by His greatness and His majesty.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-64.meaning",
+   "n": 64,
+   "ar": "المتين شديد القوة، له القوة والقدرة كلها.",
+   "tr": "Al-Matīn è di forza intensa; tutta la forza e la potenza Gli appartengono.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Matīn is of intense strength; all strength and power belong to Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-65.meaning",
+   "n": 65,
+   "ar": "المجيب يجيب دعوة من دعاه، ويعطي من سأله.",
+   "tr": "Al-Mujīb esaudisce l'invocazione di chi Lo invoca e dà a chi Gli chiede.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Mujīb grants the invocation of whoever invokes Him and gives to whoever asks Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-66.meaning",
+   "n": 66,
+   "ar": "المجيد له المجد العظيم، وهو عظمة الصفات وسعتها.",
+   "tr": "Al-Majīd possiede una gloria immensa, che è la grandezza e l'ampiezza dei Suoi attributi.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Majīd possesses immense glory, which is the greatness and amplitude of His attributes.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-67.meaning",
+   "n": 67,
+   "ar": "المحيط أحاط بكل شيء علمًا وقدرةً ورحمةً وقهرًا.",
+   "tr": "Al-Muhīt abbraccia ogni cosa con la Sua scienza, la Sua potenza, la Sua misericordia e il Suo dominio.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Muhīt embraces everything with His knowledge, His power, His mercy and His dominion.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-68.meaning",
+   "n": 68,
+   "ar": "المصور يعطي كل مخلوق صورته التي أرادها له.",
+   "tr": "Al-Musawwir dà a ogni creatura la forma che ha voluto per essa.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Musawwir gives every creature the form He willed for it.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-69.meaning",
+   "n": 69,
+   "ar": "المقتدر كامل القدرة، يفعل ما يشاء.",
+   "tr": "Al-Muqtadir è perfetto in potenza; fa ciò che vuole.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Muqtadir is perfect in power; He does what He wills.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-70.meaning",
+   "n": 70,
+   "ar": "المقيت أوصل إلى كل مخلوق قوته ورزقه.",
+   "tr": "Al-Muqīt ha fatto giungere a ogni creatura il suo cibo e il suo sostentamento.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Muqīt has made its food and sustenance reach every creature.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-71.meaning",
+   "n": 71,
+   "ar": "الملك له الملك كله، يتصرف في خلقه وأمره كما يشاء.",
+   "tr": "Al-Malik possiede tutto il regno; dispone della Sua creazione e del Suo comando come vuole.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Malik possesses the whole kingdom; He disposes of His creation and His command as He wills.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-72.meaning",
+   "n": 72,
+   "ar": "المليك هو الملك العظيم، خالق الأشياء كلها ومقدّرها.",
+   "tr": "Al-Malīk è il Re immenso, Creatore di tutte le cose e Colui che ne ha stabilito la misura.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Malīk is the immense King, Creator of all things and the One who established their measure.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-73.meaning",
+   "n": 73,
+   "ar": "المولى يتولى أمور عباده المؤمنين بلطفه، وينصرهم.",
+   "tr": "Al-Mawlā si prende cura degli affari dei Suoi servi credenti con la Sua benevolenza e concede loro la vittoria.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Mawlā takes care of the affairs of His believing servants with His benevolence and grants them victory.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-74.meaning",
+   "n": 74,
+   "ar": "المهيمن يطّلع على خفايا الأمور وما تخفيه الصدور.",
+   "tr": "Al-Muhaymin vede le cose nascoste e ciò che i petti celano.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Muhaymin sees hidden things and what the breasts conceal.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-75.meaning",
+   "n": 75,
+   "ar": "النصير ينصر عباده على أعدائهم، ويدفع عنهم كل مكروه.",
+   "tr": "An-Nasīr concede ai Suoi servi la vittoria sui loro nemici e allontana da loro ogni male.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "An-Nasīr grants His servants victory over their enemies and keeps every evil away from them.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-76.meaning",
+   "n": 76,
+   "ar": "الواحد منفرد في ذاته وصفاته وأفعاله، لا شريك له.",
+   "tr": "Al-Wāhid è unico nel Suo Essere, nei Suoi attributi e nelle Sue azioni; non ha associati.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Wāhid is unique in His Being, His attributes and His actions; He has no associates.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-77.meaning",
+   "n": 77,
+   "ar": "الوارث هو الباقي بعد فناء الخلق، ترجع إليه الأرض ومن عليها.",
+   "tr": "Al-Wārith è Colui che rimane dopo la scomparsa del creato; la terra e chi vi si trova ritornano a Lui.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Wārith is the One who remains after creation disappears; the earth and whoever is on it return to Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-78.meaning",
+   "n": 78,
+   "ar": "الواسع صفاته واسعة، لا يحصي أحد الثناء عليه.",
+   "tr": "Al-Wāsiʿ: i Suoi attributi sono immensi; nessuno può contare le lodi che Gli spettano.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Wāsiʿ: His attributes are immense; no one can count the praises due to Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-79.meaning",
+   "n": 79,
+   "ar": "الودود يحب أنبياءه وأولياءه، وهم يحبونه أكثر من كل شيء.",
+   "tr": "Al-Wadūd ama i Suoi profeti e i Suoi alleati, ed essi Lo amano più di ogni cosa.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Wadūd loves His prophets and His allies, and they love Him more than everything.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-80.meaning",
+   "n": 80,
+   "ar": "الولي يتولى أمور عباده، ويقوم بمصالح دينهم ودنياهم.",
+   "tr": "Al-Waliyy si prende cura degli affari dei Suoi servi e provvede al bene della loro religione e della loro vita terrena.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Waliyy takes care of the affairs of His servants and provides for the good of their religion and their earthly life.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-81.meaning",
+   "n": 81,
+   "ar": "الوهاب واسع العطاء، كثير الهبات.",
+   "tr": "Al-Wahhāb è ampio nei Suoi doni, abbondante nelle Sue elargizioni.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Wahhāb is ample in His gifts, abundant in His bestowals.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-82.meaning",
+   "n": 82,
+   "ar": "الجميل جميل في ذاته وأسمائه وصفاته وأفعاله.",
+   "tr": "Al-Jamīl è bello nel Suo Essere, nei Suoi nomi, nei Suoi attributi e nelle Sue azioni.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Jamīl is beautiful in His Being, His names, His attributes and His actions.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-83.meaning",
+   "n": 83,
+   "ar": "الجواد عمّ جوده جميع المخلوقات، وملأها من فضله ونعمه.",
+   "tr": "Al-Jawād: la Sua generosità raggiunge tutte le creature, ed Egli le ha colmate del Suo favore e delle Sue grazie.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Jawād: His generosity reaches all creatures, and He has filled them with His favour and His graces.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-84.meaning",
+   "n": 84,
+   "ar": "الحكم يحكم بين عباده بالعدل، فلا يظلم أحدًا مثقال ذرة.",
+   "tr": "Al-Hakam giudica tra i Suoi servi con giustizia e non fa torto a nessuno, neppure del peso di un atomo.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Hakam judges between His servants with justice and wrongs no one, not even by an atom's weight.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-85.meaning",
+   "n": 85,
+   "ar": "الحيي يحب الحياء والستر.",
+   "tr": "Al-Hayiyy: Il Signore, pur non avendo bisogno di tutta la creazione, per generosità prova pudore nell'esporre il servo, nello svergognarlo e nel far scendere su di lui il castigo; perciò lo copre con i mezzi di copertura che gli concede, lo grazia e lo perdona. Il Suo pudore è un attributo che Gli si addice e non somiglia al pudore delle creature. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-sonnet-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "quotes": [
+    {
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no it human translation of it in the app's data"
+    }
+   ],
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; fixed by Opus (batch 3): the second basis was the card's own plain sentence («وحياؤه يليق به، لا يشبه حياء المخلوقين») credited to the commentator; it is now his own words in the card («وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين», شرح الحديث 8292), and the line says «an attribute» (وصف) as he does («تعالى» is left as an honorific); and «mezzi di protezione» is «mezzi di copertura» for «أسباب الستر» (means of covering)",
+   "back": "Al-Hayiyy: The Lord, though not needing all creation, out of generosity feels modesty in exposing the servant, shaming him and bringing punishment down on him; so He covers him with the means of covering He grants him, pardons him and forgives him. His modesty is an attribute that befits Him and does not resemble the modesty of creatures. «evidence: the hadith's Arabic, HadeethEnc 8292»",
+   "basis": [
+    {
+     "ar": "والرب مع كمال غناه عن الخلق كلهم من كرمه يستحي من هتكه، وفضيحته، وإحلال العقوبة به، فيستره بما يفيض له من أسباب الستر، ويعفو عنه، ويغفر له",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص193",
+     "url": "https://shamela.ws/book/10090/58#p2"
+    },
+    {
+     "ar": "وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين",
+     "author": "شارح موسوعة الأحاديث النبوية",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 8292",
+     "url": "https://hadeethenc.com/ar/browse/hadith/8292"
+    }
+   ]
+  },
+  {
+   "id": "name-86.meaning",
+   "n": 86,
+   "ar": "الرب يربي عباده بتدبيره ونعمه.",
+   "tr": "Ar-Rabb fa crescere i Suoi servi con il Suo governo e le Sue grazie.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ar-Rabb makes His servants grow with His governance and His graces.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-87.meaning",
+   "n": 87,
+   "ar": "الرفيق رفيق بعباده، يريد بهم اليسر، ولا يكلفهم فوق طاقتهم.",
+   "tr": "Ar-Rafīq è mite con i Suoi servi; vuole per loro la facilità e non li grava oltre le loro forze.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Ar-Rafīq is mild with His servants; He wants ease for them and does not burden them beyond their strength.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-88.meaning",
+   "n": 88,
+   "ar": "السبوح هو الذي يُسبَّح ويُنزَّه عن كل نقص.",
+   "tr": "As-Subbūh è Colui che è glorificato e dichiarato esente da ogni imperfezione.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "As-Subbūh is the One who is glorified and declared free of every imperfection.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-89.meaning",
+   "n": 89,
+   "ar": "السيد هو الله، له السيادة التامة على خلقه، وهم عبيده.",
+   "tr": "As-Sayyid è Allah; ha la signoria completa sulla Sua creazione, ed essi sono i Suoi servi.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "As-Sayyid is Allah; He has complete lordship over His creation, and they are His servants.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-90.meaning",
+   "n": 90,
+   "ar": "الطيب منزه عن كل نقص وعيب، متصف بالكمال.",
+   "tr": "At-Tayyib è esente da ogni imperfezione e difetto, descritto con la perfezione.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "At-Tayyib is free of every imperfection and defect, described with perfection.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-91.meaning",
+   "n": 91,
+   "ar": "القابض الباسط اسمان يُذكران معًا، لأن الكمال في اجتماع الوصفين.",
+   "tr": "Al-Qābid e Al-Bāsit sono due nomi menzionati insieme, perché la perfezione sta nell'unione dei due attributi.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Qābid and Al-Bāsit are two names mentioned together, because perfection lies in the union of the two attributes.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-92.meaning",
+   "n": 92,
+   "ar": "المقدم المؤخر اسمان يُذكران معًا: يقدّم الله من يشاء ويؤخر من يشاء بحكمته.",
+   "tr": "Al-Muqaddim e Al-Muʾakhkhir sono due nomi menzionati insieme: Allah fa avanzare chi vuole e fa indietreggiare chi vuole, con la Sua saggezza.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Muqaddim and Al-Muʾakhkhir are two names mentioned together: Allah makes advance whom He wills and makes withdraw whom He wills, with His wisdom.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-93.meaning",
+   "n": 93,
+   "ar": "المعطي لا مانع لما أعطى، ولا معطي لما منع.",
+   "tr": "Al-Muʿtī: «non v’è chi possa impedire ciò che Tu concedi, e non v’è chi possa concedere ciò che Tu impedisci».",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-sonnet-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "quotes": [
+    {
+     "text": "non v’è chi possa impedire ciò che Tu concedi, e non v’è chi possa concedere ciò che Tu impedisci",
+     "kind": "human",
+     "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), it text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: «there is none who can prevent what You grant, and none who can grant what You prevent»."
+  },
+  {
+   "id": "name-94.meaning",
+   "n": 94,
+   "ar": "المنان دائم الإحسان، كثير العطاء.",
+   "tr": "Al-Mannān è costante nella Sua bontà, abbondante nei Suoi doni.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Mannān is constant in His goodness, abundant in His gifts.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-95.meaning",
+   "n": 95,
+   "ar": "الوتر هو الواحد الذي لا شريك له.",
+   "tr": "Al-Witr è l'Unico che non ha associati.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Witr is the Unique One who has no associates.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-96.meaning",
+   "n": 96,
+   "ar": "الستير يستر على عباده ويحب الستر.",
+   "tr": "As-Sittīr copre le colpe dei Suoi servi e ama il celare.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "As-Sittīr covers the faults of His servants and loves concealing.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-97.meaning",
+   "n": 97,
+   "ar": "الحفي هو الرحيم الرؤوف بعبده، المعتني به.",
+   "tr": "Al-Hafiyy è il Misericordioso, il Compassionevole verso il Suo servo, che si prende cura di lui.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Hafiyy is the Merciful, the Compassionate toward His servant, who takes care of him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-98.meaning",
+   "n": 98,
+   "ar": "المحسن هو المتفضّل المنعم على خلقه، الرحيم بهم.",
+   "tr": "Al-Muhsin è Colui che concede il Suo favore e le Sue grazie alla Sua creazione, misericordioso verso di essa.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Muhsin is the One who grants His favour and His graces to His creation, merciful toward it.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  },
+  {
+   "id": "name-99.meaning",
+   "n": 99,
+   "ar": "المانع يمنع من يشاء بحكمته ورحمته، كما يعطي من يشاء.",
+   "tr": "Al-Māniʿ trattiene da chi vuole, con la Sua saggezza e la Sua misericordia, così come dà a chi vuole.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "translator": "claude-opus-5-5",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "back": "Al-Māniʿ withholds from whom He wills, with His wisdom and His mercy, just as He gives to whom He wills.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
+  }
+ ]
+}
