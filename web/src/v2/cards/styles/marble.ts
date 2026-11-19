@@ -1,77 +1,74 @@
-// «الرخام»: white marble with calm grey veins drawn by code, a quiet gold in a fine double frame, no more ornament.
-// Amiri for the title, Noto Naskh Arabic for the text, Cormorant Garamond for other scripts.
+// «الرخام» (add-on 0072-add195, after the cards' council): white marble with directional veins after Perlin's marble,
+// generated once (art/cards/marble.webp, 1080 × 1920, by the round's own method) and drawn at its own scale, never at the
+// card's time; a sharp double gold frame with diamonds at its corners; on the cover a fine gold star of twelve points
+// round a light disc. Amiri for the Arabic, Cormorant Garamond for other scripts.
 import { FACES, type Kit } from './kit'
-import { circle, fillPoly, frameRect, khatam, rect, rng, starPts, strokePoly } from './paint'
+import { circle, fillPoly, frameRect, starPts, strokePoly } from './paint'
 
-const C = { marble: '#f5f3ef', shade: '#e9e5de', vein: '#8f8a80', gold: '#b8954a', disc: '#fbfaf7' }
-/** The veins' strongest: 20% of their grey over the marble (the darkest ground a line may lie on). */
-export const VEIN_ALPHA = 0.2
+const C = { marble: '#edece8', gold: '#b08a3e', ring: '#d6c49c', disc: 'rgba(251, 250, 248, 0.45)', ink: '#2a2824', grey: '#565045', label: '#6f531c' }
 
-function veins(ctx: CanvasRenderingContext2D, W: number, H: number, seed: number) {
-  const r = rng(seed)
-  for (let k = 0; k < 9; k++) {
-    let x = r() * W
-    let y = -40
-    ctx.beginPath()
-    ctx.moveTo(x, y)
-    while (y < H + 40) {
-      const nx = x + (r() - 0.5) * 360
-      const ny = y + 160 + r() * 260
-      ctx.quadraticCurveTo(x + (r() - 0.5) * 300, (y + ny) / 2, nx, ny)
-      x = nx
-      y = ny
-    }
-    ctx.save()
-    ctx.globalAlpha = 0.08 + r() * (VEIN_ALPHA - 0.08)
-    ctx.strokeStyle = C.vein
-    ctx.lineWidth = 1 + r() * 4
-    ctx.stroke()
-    ctx.restore()
-  }
+/** The fine gold star of twelve points (its notches at 0.80 of its tips), its fill at 0.28 (add-on 0072-add195 §3). */
+function star12(ctx: CanvasRenderingContext2D, cx: number, cy: number, R: number, line: number) {
+  const pts = starPts(12, cx, cy, R, R * 0.8)
+  fillPoly(ctx, pts, C.gold, 0.28)
+  strokePoly(ctx, pts, C.gold, line)
 }
 
 export const marble: Kit = {
   style: 'marble',
   title: FACES.amiriB,
-  body: FACES.naskh,
-  bold: FACES.naskhB,
+  body: FACES.amiri,
+  bold: FACES.amiriB,
   meta: FACES.amiriB,
   latin: FACES.corm,
   latinTitle: FACES.cormB,
   look: {
-    pal: { ink: '#2a2824', big: '#2a2824', ref: '#565045', label: '#6f531c', num: '#6f531c', app: '#6f531c', title: '#2a2824', kicker: '#6f531c', closeInk: '#2a2824', closeHint: '#565045', qrDark: '#2a2824', qrLight: '#ffffff' },
+    pal: { ink: C.ink, big: C.ink, ref: C.grey, label: C.label, num: C.label, app: C.label, title: C.ink, kicker: C.label, closeInk: C.ink, closeHint: C.grey, qrDark: C.ink, qrLight: '#ffffff' },
     align: 'center',
     head: 'col',
+    numSlash: true,
+    qrRim: C.gold,
     ground(ctx, f) {
-      rect(ctx, 0, 0, f.W, f.H, C.marble)
-      const g = ctx.createRadialGradient(f.W * 0.3, f.H * 0.2, 0, f.W * 0.3, f.H * 0.2, Math.max(f.W, f.H))
-      g.addColorStop(0, 'rgba(255,255,255,0.6)')
-      g.addColorStop(1, 'rgba(233,229,222,0.5)')
-      ctx.fillStyle = g
+      ctx.fillStyle = C.marble
       ctx.fillRect(0, 0, f.W, f.H)
-      veins(ctx, f.W, f.H, 11 + f.H)
-      frameRect(ctx, 48, 48, f.W - 96, f.H - 96, C.gold, 2)
-      frameRect(ctx, 60, 60, f.W - 120, f.H - 120, C.gold, 1)
-      for (const [x, y] of [[54, 54], [f.W - 54, 54], [54, f.H - 54], [f.W - 54, f.H - 54]] as const) {
-        fillPoly(ctx, [[x, y - 16], [x + 16, y], [x, y + 16], [x - 16, y]], C.marble)
-        strokePoly(ctx, [[x, y - 16], [x + 16, y], [x, y + 16], [x - 16, y]], C.gold, 2)
-      }
+      const img = f.pics?.marble
+      // the marble at its own scale, its top left at the card's (never stretched)
+      if (img && img.width) ctx.drawImage(img, 0, 0, Math.min(f.W, img.width), Math.min(f.H, img.height), 0, 0, Math.min(f.W, img.width), Math.min(f.H, img.height))
+      frameRect(ctx, 46, 46, f.W - 92, f.H - 92, C.gold, 2.5)
+      frameRect(ctx, 58, 58, f.W - 116, f.H - 116, C.gold, 1.5)
+      for (const [x, y] of [[52, 52], [f.W - 52, 52], [52, f.H - 52], [f.W - 52, f.H - 52]] as const) fillPoly(ctx, [[x, y - 13], [x + 13, y], [x, y + 13], [x - 13, y]], C.gold)
     },
     emblem(ctx, x, y, s) {
-      const k = s / 1000
+      const k = s / 560
       const cx = x + s / 2
       const cy = y + s / 2
-      circle(ctx, cx, cy, 470 * k, null, C.gold, 3 * k)
-      circle(ctx, cx, cy, 445 * k, null, C.gold, 1.5 * k)
-      strokePoly(ctx, starPts(12, cx, cy, 420 * k, 330 * k), C.gold, 4 * k)
-      circle(ctx, cx, cy, 300 * k, C.disc, C.gold, 2 * k)
-      return { color: '#2a2824', ground: C.disc, width: 500 * k, at: cy, well: { kind: 'circle', cx, cy, r: 300 * k } }
+      star12(ctx, cx, cy, 250 * k, 2 * k)
+      circle(ctx, cx, cy, 236 * k, null, C.ring, 1.5 * k)
+      circle(ctx, cx, cy, 186 * k, C.disc)
+      // the title in the disc, its middle 18 px over the disc's (add-on 0072-add195 §3)
+      return { color: C.ink, ground: '#f4f3f0', width: 300 * k, at: cy - 18 * k, well: { kind: 'circle', cx, cy: cy - 18 * k, r: 186 * k - 18 * k } }
+    },
+    // add-on 0072-add195 §3: «من أقوال السلف» over the star, the title on two lines in its disc; no number
+    round: {
+      size: (f) => (f.H <= 1080 ? 500 : 560),
+      kick: { px: 44, gap: 40, ink: C.label },
+      title: { from: (s) => s * 0.15, ink: C.ink },
     },
     sep(ctx, cx, _x0, _x1, y) {
-      ctx.fillStyle = C.gold
-      ctx.fillRect(cx - 80, y - 0.75, 160, 1.5)
-      fillPoly(ctx, khatam(cx, y, 6), C.gold)
+      marbleSep(ctx, cx, y)
     },
-    grounds: { body: [C.marble, C.shade, '#d9d6cf'], cover: [C.marble, C.shade, '#d9d6cf'], closing: [C.marble, C.shade, '#d9d6cf'] },
+    heroSep: (ctx, cx, y) => marbleSep(ctx, cx, y),
+    grounds: { body: [C.marble, '#e2e0da', '#d7d4cd'], cover: [C.marble, '#e2e0da', '#d7d4cd'], closing: [C.marble, '#e2e0da', '#d7d4cd'] },
   },
+}
+
+/** A small star of twelve points in a ring between two gold rules (add-on 0072-add195 §4). */
+function marbleSep(ctx: CanvasRenderingContext2D, cx: number, y: number) {
+  ctx.save()
+  ctx.fillStyle = C.gold
+  ctx.fillRect(cx - 160, y - 0.75, 128, 1.5)
+  ctx.fillRect(cx + 32, y - 0.75, 128, 1.5)
+  ctx.restore()
+  circle(ctx, cx, y, 15, null, C.gold, 1.2)
+  star12(ctx, cx, y, 11, 1.2)
 }

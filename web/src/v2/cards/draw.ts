@@ -1102,7 +1102,7 @@ function loadImage(src: string): Promise<HTMLImageElement | null> {
 }
 
 /** `art`: the illuminated design's crop (./illuminated.ts), loaded only for that design. */
-type Pics = { painting: HTMLImageElement | null; shamsa: HTMLImageElement | null; icon: HTMLImageElement | null; art?: HTMLImageElement | null; art2?: HTMLImageElement | null; lapis?: HTMLImageElement | null; gold?: HTMLImageElement | null }
+type Pics = { painting: HTMLImageElement | null; shamsa: HTMLImageElement | null; icon: HTMLImageElement | null; art?: HTMLImageElement | null; art2?: HTMLImageElement | null; lapis?: HTMLImageElement | null; gold?: HTMLImageElement | null; marble?: HTMLImageElement | null }
 
 /** The app's lapis paper (add-on 0072-add180 §٤ 9): the welcome painting's starless lapis as the widgets carry it
  *  (public/art/sky-lapis.png, 1121 × 253), at the card's width, every other row mirrored so no seam shows, never
@@ -1113,6 +1113,8 @@ const ON_LAPIS: Style[] = ['manuscript', 'night']
 /** The sky's gold, its rays and lilies (add-on 0072-add193): «الليل». */
 const SKY_GOLD_SRC = '/art/sky-gold-mask.png'
 const ON_GOLD: Style[] = ['night']
+/** «الرخام»'s marble, generated once by the round's method (add-on 0072-add195 §1). */
+const MARBLE_SRC = '/art/cards/marble.webp'
 function lapisPaper(ctx: CanvasRenderingContext2D, W: number, H: number, img: HTMLImageElement | null | undefined, under = LAPIS_SOLID) {
   ctx.fillStyle = under
   ctx.fillRect(0, 0, W, H)
@@ -2488,6 +2490,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add195 §4: Amiri; three lines at 96, the small star of twelve points between two rules, the by-line gold
+  // at 46, the source on two lines grey at 38
+  marble: { max: 96, lines: [3, 4], fill: 0.64, lh: 1.6, byPx: 46, srcPx: 38, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 70, gapBy: 0, gapSrc: 8, ink: { quote: '#2a2824', by: '#6f531c', src: '#565045' } },
   // add-on 0072-add194 §4: three lines at 96 with a line of 1.6, the star between two rules, the by-line, the source on
   // two lines 20 px at the least under it
   mihrab: { max: 96, lines: [3, 4], fill: 0.66, lh: 1.6, byPx: 46, srcPx: 36, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 70, gapBy: 0, gapSrc: 20, ink: { quote: '#0b3a2e', by: '#6a531f', src: '#5a5040' } },
@@ -2752,7 +2757,7 @@ export type { DrawOpts }
 
 const loadPics = async (style?: Style): Promise<Pics> => {
   const shp = style && isIlluminated(style) ? illShape(style, 'post', 1080, 1440) : null
-  const [painting, shamsa, icon, artImg, art2, lapisImg, goldImg] = await Promise.all([
+  const [painting, shamsa, icon, artImg, art2, lapisImg, goldImg, marbleImg] = await Promise.all([
     useB4() ? loadImage(PAINTING_SRC) : Promise.resolve(null),
     loadImage(SHAMSA_SRC),
     loadImage(ICON_SRC),
@@ -2760,8 +2765,9 @@ const loadPics = async (style?: Style): Promise<Pics> => {
     shp?.src2 ? loadImage(shp.src2) : Promise.resolve(null),
     !style || ON_LAPIS.includes(style) ? loadImage(LAPIS_PAPER_SRC) : Promise.resolve(null),
     !style || ON_GOLD.includes(style) ? loadImage(SKY_GOLD_SRC) : Promise.resolve(null),
+    !style || style === 'marble' ? loadImage(MARBLE_SRC) : Promise.resolve(null),
   ])
-  return { painting, shamsa, icon, art: artImg, art2, lapis: lapisImg, gold: goldImg }
+  return { painting, shamsa, icon, art: artImg, art2, lapis: lapisImg, gold: goldImg, marble: marbleImg }
 }
 
 /** The cover alone, small: the design's picture in the builder. */
@@ -3281,7 +3287,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
 }
 
 function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
-  pagePics = { lapis: pics.lapis, shamsa: pics.shamsa, gold: pics.gold }
+  pagePics = { lapis: pics.lapis, shamsa: pics.shamsa, gold: pics.gold, marble: pics.marble }
   const d0 = spec(o.style, o.shape, o.opt)
   // the cover and the closing card of a design drawn from the art: in the art's own frame (add-on 0072-add163 §٤)
   const d = p.kind === 'body' ? d0 : artSpec(d0)

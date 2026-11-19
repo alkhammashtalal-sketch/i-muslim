@@ -88,7 +88,7 @@ export type Palette = {
 export type Frame = { W: number; H: number; shape: Shape; story: boolean; safe: { top: number; bottom: number; side: number }; kind: 'cover' | 'body' | 'closing'; tone: Tone; rtl: boolean; pics?: LookPics }
 /** The app's pictures a design may draw with (loaded by ../draw.ts for the designs that use them): the welcome
  *  painting's starless lapis (art/sky-lapis.png), the shamsa (art/medallion.png), the sky's gold (art/sky-gold-mask.png). */
-export type LookPics = { lapis?: HTMLImageElement | null; shamsa?: HTMLImageElement | null; gold?: HTMLImageElement | null }
+export type LookPics = { lapis?: HTMLImageElement | null; shamsa?: HTMLImageElement | null; gold?: HTMLImageElement | null; marble?: HTMLImageElement | null }
 /** The place of a card's text and its head and foot lines. */
 export type Layout = { x0: number; x1: number; top: number; bottom: number; headY: number; footY: number }
 
