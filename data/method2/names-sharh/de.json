@@ -71,14 +71,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "Allah, As-Samad, das heißt: Der, an den man sich in allen Anliegen wendet. Die Bewohner der oberen und der unteren Welt sind aufs Äußerste auf Ihn angewiesen; sie bitten Ihn um ihre Anliegen und richten in ihren wichtigen Angelegenheiten ihr Verlangen auf Ihn",
-     "quotes": [],
-     "back": "Allah, As-Samad, that is: the One to whom one turns in all needs. The inhabitants of the upper and the lower world are utterly dependent on Him; they ask Him for their needs and direct their longing to Him in their important affairs",
+     "tr": "«Allah, der Überlegene», das heißt: Der, an den man sich in allen Anliegen wendet. Die Bewohner der oberen und der unteren Welt sind aufs Äußerste auf Ihn angewiesen; sie bitten Ihn um ihre Anliegen und richten in ihren wichtigen Angelegenheiten ihr Verlangen auf Ihn",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah, der Überlegene",
+       "source": "quran:112:2",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)",
+       "span": true
+      }
+     ],
+     "back": "«Allah, the Superior», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-1.meaning.3",
@@ -1648,15 +1656,22 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "Er ist allvergebend, das heißt: für ihre Sünden, und dankbar für das Wenige an ihren Werken",
-     "quotes": [],
-     "back": "He is All-Forgiving, that is: of their sins, and grateful for the little of their works",
+     "tr": "«Wahrlich, Er ist allvergebend», das heißt: für ihre Sünden, und dankbar für das Wenige an ihren Werken",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Wahrlich, Er ist allvergebend",
+       "source": "quran:35:30",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)",
+       "span": true
+      }
+     ],
+     "back": "«Truly, He is All-Forgiving», that is, of their sins, and Appreciative of the little they do",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "He is All-Forgiving, that is: for their sins, and grateful for the little of their deeds"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-6.easy.0",
@@ -4113,20 +4128,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "Ein einziger Gott, das heißt: Er ist einzig und alleinig in Seinem Wesen, Seinen Namen, Seinen Eigenschaften und Seinen Taten; Er hat keinen Teilhaber an Seinem Wesen, keinen Namensgleichen, keinen Ebenbürtigen, keinen Gleichen und keinen Entsprechenden, und es gibt keinen Schöpfer und keinen Lenker außer Ihm",
-     "quotes": [],
-     "back": "One single God, that is: He is alone and unique in His essence, His names, His attributes and His acts; He has no partner in His essence, no namesake, no equal, no like and no counterpart, and there is no creator and no director but He",
+     "tr": "«ein einziger Anbetungswürdiger», das heißt: Er ist einzig und alleinig in Seinem Wesen, Seinen Namen, Seinen Eigenschaften und Seinen Taten; Er hat keinen Teilhaber an Seinem Wesen, keinen Namensgleichen, keinen Ebenbürtigen, keinen Gleichen und keinen Entsprechenden, und es gibt keinen Schöpfer und keinen Lenker außer Ihm",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ein einziger Anbetungswürdiger",
+       "source": "quran:2:163",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)",
+       "span": true
+      }
+     ],
+     "back": "«a single One-worthy-of-worship», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "One single god, that is: He is sole and alone in His Self, His names, His attributes and His acts; He has no partner in His Self, no namesake, no peer, no like, no counterpart and no creator and director besides Him",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «ولا خالق ولا مدبر غيره» is there is no creator and no director but He; «Er hat … keinen Schöpfer … außer Ihm» said He has one"
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-14.meaning.2",
@@ -6807,8 +6824,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "Da empfing Adam, das heißt: er nahm es auf und lernte es, und Allah gab ihm ein: «von seinem Herrn Worte»; und das ist sein Wort: «Unser Herr, wir haben uns selbst Unrecht zugefügt», der Vers; so bekannte er seine Schuld und bat Allah um Seine Vergebung",
+     "tr": "«Da empfing Adam», das heißt: er nahm es auf und lernte es, und Allah gab ihm ein: «von seinem Herrn Worte»; und das ist sein Wort: «Unser Herr, wir haben uns selbst Unrecht zugefügt», der Vers; so bekannte er seine Schuld und bat Allah um Seine Vergebung",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Da empfing Adam",
+       "source": "quran:2:37",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "von seinem Herrn Worte",
@@ -6824,18 +6848,12 @@
        "span": true
       }
      ],
-     "back": "Then Adam received, that is: he took it up and learned it, and Allah inspired him: «from his Lord words»; and that is his saying: «Our Lord, we have wronged ourselves», the verse; so he confessed his sin and asked Allah for His forgiveness",
+     "back": "«Then Adam received», that is: grasped and was taught, and Allah inspired him with «words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "Adam received, that is: he took it up and learned it, and Allah inspired him: «from his Lord words»; and these are His words: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «وهي قوله» is Adam's saying (the words he received), not «Seine Worte» (Allah's) (#148 rule 3, «قوله»)"
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-22.deep.5",
@@ -14304,8 +14322,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "Und „Ich bin wahrlich ein Allvergebender“, das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt und an «Allah, Seine Engel, Seine Schriften, Seine Gesandten und den Jüngsten Tag» glaubt und Rechtschaffenes tut an Werken des Herzens und des Körpers und an Worten der Zunge",
+     "tr": "Sein Wort: «Und Ich bin wahrlich ein Allvergebender», das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt und an «Allah, Seine Engel, Seine Schriften, Seine Gesandten und den Jüngsten Tag» glaubt und Rechtschaffenes tut an Werken des Herzens und des Körpers und an Worten der Zunge",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Und Ich bin wahrlich ein Allvergebender",
+       "source": "quran:20:82",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "Allah, Seine Engel, Seine Schriften, Seine Gesandten und den Jüngsten Tag",
@@ -14314,18 +14339,12 @@
        "span": true
       }
      ],
-     "back": "And “I am indeed All-Forgiving”, that is: abundant in forgiveness and mercy for whoever turns back from disbelief, innovation and wickedness and believes in «Allah, His angels, His Books, His Messengers and the Last Day» and does righteousness of the works of the heart and the body and the words of the tongue",
+     "back": "His words: «And I am truly All-Forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "And I am surely Forgiving, that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers, and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
-     "review": {
-      "status": "pass",
-      "fixed": false,
-      "note": "item: Rowwad's 4:136 span carries «Seine Gesandten» (ورسله) as the scholar does (the Hindi fail of #161 does not arise)"
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-50.meaning.1",
@@ -14372,16 +14391,24 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-      "tr": "Und „Ich bin wahrlich ein Allvergebender“, das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt",
-      "quotes": []
+      "tr": "Sein Wort: «Und Ich bin wahrlich ein Allvergebender», das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Und Ich bin wahrlich ein Allvergebender",
+        "source": "quran:20:82",
+        "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)",
+        "span": true
+       }
+      ],
+      "back": "His words: «And I am truly All-Forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
      "back": "Al-Ghaffār is abundant in forgiveness «for whoever repents and believes and acts righteously and then lets himself be guided».",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "Al-Ghaffār is abundant in forgiveness «of whoever repents and believes and does righteousness and then continues in guidance»."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-50.easy.1",
@@ -21907,23 +21934,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-     "tr": "und: Wir sind die Erben – wie Sein Wort: «Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht»",
+     "tr": "Sein Wort: «und Wir sind die (alles) Erbenden» – wie Sein Wort: «Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht.»",
      "quotes": [
       {
        "kind": "human",
-       "text": "Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht",
-       "source": "quran:19:40",
+       "text": "und Wir sind die (alles) Erbenden",
+       "source": "quran:15:23",
        "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)",
        "span": true
+      },
+      {
+       "kind": "human",
+       "text": "Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht.",
+       "source": "quran:19:40",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
       }
      ],
-     "back": "and: We are the inheritors – as His word: «Indeed, it is We who will inherit the earth and (all those) who are on it. And to Us they will be returned»",
+     "back": "His words: «and We are the (all-)Inheriting», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "and We are the Inheritors, as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-77.meaning.1",

@@ -73,15 +73,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "Аллах, Ас-Самад, — то есть Тот, к Кому обращаются во всех нуждах. Обитатели верхнего и нижнего миров крайне нуждаются в Нём: они просят Его о своих нуждах и устремляются к Нему в своих важных делах.",
-     "quotes": [],
-     "back": "Allah, As-Samad, that is, the One turned to in all needs. The dwellers of the upper and lower worlds are in utmost need of Him: they ask Him for their needs and turn to Him in their weighty affairs.",
+     "tr": "«Аллах — Самодостаточный» — то есть Тот, к Кому обращаются во всех нуждах. Обитатели верхнего и нижнего миров крайне нуждаются в Нём: они просят Его о своих нуждах и устремляются к Нему в своих важных делах.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Аллах — Самодостаточный",
+       "source": "quran:112:2",
+       "translator": "Rowwad Translation Center (QuranEnc russian_rwwad 1.0.1)",
+       "span": true
+      }
+     ],
+     "back": "«Allah is the Self-Sufficient», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "Allah, As-Samad, that is, the One to whom one turns in all needs. The inhabitants of the upper and lower worlds are in utmost need of Him: they ask Him for their needs and turn eagerly to Him in their important affairs."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-1.meaning.3",
@@ -1598,15 +1605,22 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "Он прощающий — то есть Он прощает их грехи, — и благодарный за малое из их деяний",
-     "quotes": [],
-     "back": "He is forgiving, that is, He forgives their sins, and appreciative of the little of their deeds",
+     "tr": "«Воистину, Он — прощающий» — то есть Он прощает их грехи, — и благодарный за малое из их деяний",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Воистину, Он — прощающий",
+       "source": "quran:35:30",
+       "translator": "Rowwad Translation Center (QuranEnc russian_rwwad 1.0.1)",
+       "span": true
+      }
+     ],
+     "back": "«Truly, He is Forgiving», that is, of their sins, and Appreciative of the little they do",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "He is forgiving, that is, forgiving of their sins, and appreciative of the little of their deeds"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-6.easy.0",
@@ -4017,15 +4031,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "Единый Бог — то есть единственный и один в Своей Сущности, Своих именах, Своих свойствах и Своих деяниях: нет у Него сотоварища в Его Сущности, ни тёзки, ни равного, ни подобного, ни схожего, и нет ни творца, ни управителя, кроме Него",
-     "quotes": [],
-     "back": "One God, that is, alone and single in His Essence, His names, His attributes and His acts: He has no partner in His Essence, no namesake, no equal, no like, no peer, and there is no creator and no manager other than Him",
+     "tr": "«Бог Единственный» — то есть единственный и один в Своей Сущности, Своих именах, Своих свойствах и Своих деяниях: нет у Него сотоварища в Его Сущности, ни тёзки, ни равного, ни подобного, ни схожего, и нет ни творца, ни управителя, кроме Него",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Бог Единственный",
+       "source": "quran:2:163",
+       "translator": "Rowwad Translation Center (QuranEnc russian_rwwad 1.0.1)",
+       "span": true
+      }
+     ],
+     "back": "«the Only God», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "One God, that is, unique and alone in His Essence, His names, His attributes and His acts: He has no partner in His Essence, no namesake, no equal, no like, no peer, and there is no creator or manager besides Him"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-14.meaning.2",
@@ -6569,8 +6590,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "Адам воспринял — то есть усвоил и перенял, — и Аллах внушил ему «от своего Господа слова», а это слова: «Господь наш! Мы были несправедливы к самим себе» (до конца аята); и он признал свой грех и попросил у Аллаха прощения за него",
+     "tr": "«Адам получил» — то есть усвоил и перенял, — и Аллах внушил ему «от своего Господа слова», а это слова: «Господь наш! Мы были несправедливы к самим себе» (до конца аята); и он признал свой грех и попросил у Аллаха прощения за него",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Адам получил",
+       "source": "quran:2:37",
+       "translator": "Rowwad Translation Center (QuranEnc russian_rwwad 1.0.1)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "от своего Господа слова",
@@ -6586,18 +6614,12 @@
        "span": true
       }
      ],
-     "back": "Adam received, that is, took in and learned, and Allah inspired him with «words from his Lord», and these are the words: «Our Lord! We have wronged ourselves» (to the end of the verse); and he admitted his sin and asked Allah's forgiveness for it",
+     "back": "«Adam received», that is: grasped and was taught, and Allah inspired him with «words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "Adam received, that is, took in and learned, and Allah inspired him with words from his Lord, and they are the words: Our Lord, we have wronged ourselves, the verse; and he acknowledged his sin and asked Allah for forgiveness of it",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «الآية» after a cited verse is «(to the end of the verse)», not «— аят»"
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-22.deep.5",
@@ -13763,8 +13785,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "Я — премного прощающий — то есть многопрощающий и милостивый к тому, кто покаялся в неверии, нововведении и нечестии и уверовал в «Аллаха, Его ангелов, Его писания, Его посланников и Последний день», и совершил праведное из деяний сердца и тела и слов языка",
+     "tr": "Его слова: «Воистину, Я — премного прощающий» — то есть многопрощающий и милостивый к тому, кто покаялся в неверии, нововведении и нечестии и уверовал в «Аллаха, Его ангелов, Его писания, Его посланников и Последний день», и совершил праведное из деяний сердца и тела и слов языка",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Воистину, Я — премного прощающий",
+       "source": "quran:20:82",
+       "translator": "Rowwad Translation Center (QuranEnc russian_rwwad 1.0.1)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "Аллаха, Его ангелов, Его писания, Его посланников и Последний день",
@@ -13773,13 +13802,12 @@
        "span": true
       }
      ],
-     "back": "I am much-forgiving, that is, abundant in forgiveness and mercy to whoever repented of disbelief, innovation and defiance and believed in «Allah, His angels, His Books, His messengers and the Last Day», and did righteous deeds of the heart and body and words of the tongue",
+     "back": "His words: «Truly, I am abundantly forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "I am Most Forgiving, that is, abundant in forgiveness and mercy toward whoever repented of disbelief, innovation and wickedness and believed in Allah, His angels, His books, His messengers and the Last Day, and did righteous deeds of the heart and body and words of the tongue"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-50.meaning.1",
@@ -13827,16 +13855,24 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-      "tr": "Я — премного прощающий — то есть многопрощающий и милостивый к тому, кто покаялся в неверии, нововведении и нечестии",
-      "quotes": []
+      "tr": "Его слова: «Воистину, Я — премного прощающий» — то есть многопрощающий и милостивый к тому, кто покаялся в неверии, нововведении и нечестии",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Воистину, Я — премного прощающий",
+        "source": "quran:20:82",
+        "translator": "Rowwad Translation Center (QuranEnc russian_rwwad 1.0.1)",
+        "span": true
+       }
+      ],
+      "back": "His words: «Truly, I am abundantly forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
      "back": "Al-Ghaffar is much-forgiving «to whoever repented, believed and did righteousness and then followed guidance».",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "Al-Ghaffar is abundantly forgiving for the one who repented, believed and did righteous deeds, and then was guided."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-50.easy.1",
@@ -21102,8 +21138,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-     "tr": "И Мы — наследующие, как в Его словах: «Воистину, Мы унаследуем землю и тех, кто на ней, и к Нам они будут возвращены.»",
+     "tr": "Его слова: «Мы и есть наследники», как в Его словах: «Воистину, Мы унаследуем землю и тех, кто на ней, и к Нам они будут возвращены.»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Мы и есть наследники",
+       "source": "quran:15:23",
+       "translator": "Rowwad Translation Center (QuranEnc russian_rwwad 1.0.1)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "Воистину, Мы унаследуем землю и тех, кто на ней, и к Нам они будут возвращены.",
@@ -21111,13 +21154,12 @@
        "translator": "Rowwad Translation Center (QuranEnc russian_rwwad 1.0.1)"
       }
      ],
-     "back": "And We are the inheritors, as in His words: «Indeed, We will inherit the earth and those on it, and to Us they will be returned.»",
+     "back": "His words: «We are the heirs», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "And We are the inheritors, as in His words: Indeed, We will inherit the earth and those on it, and to Us they will be returned."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-77.meaning.1",

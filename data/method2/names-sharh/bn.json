@@ -73,15 +73,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "আল্লাহ, আস-সামাদ, অর্থাৎ সব প্রয়োজনে যাঁর কাছে যাওয়া হয়। ঊর্ধ্ব জগৎ ও নিম্ন জগতের অধিবাসীরা চরমভাবে তাঁর মুখাপেক্ষী; তারা তাঁর কাছে নিজেদের প্রয়োজন চায় এবং নিজেদের গুরুত্বপূর্ণ বিষয়ে তাঁর প্রতি আগ্রহ রাখে।",
-     "quotes": [],
-     "back": "Allah, As-Samad, that is: the One sought in all needs. The dwellers of the upper and the lower world are utterly in need of Him; they ask Him for their needs and turn to Him in longing in their weighty affairs.",
+     "tr": "«আল্লাহ অমুখাপেক্ষী», অর্থাৎ সব প্রয়োজনে যাঁর কাছে যাওয়া হয়। ঊর্ধ্ব জগৎ ও নিম্ন জগতের অধিবাসীরা চরমভাবে তাঁর মুখাপেক্ষী; তারা তাঁর কাছে নিজেদের প্রয়োজন চায় এবং নিজেদের গুরুত্বপূর্ণ বিষয়ে তাঁর প্রতি আগ্রহ রাখে।",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "আল্লাহ অমুখাপেক্ষী",
+       "source": "quran:112:2",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      }
+     ],
+     "back": "«Allah is free of need», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "Allah, As-Samad, that is, the One to whom one goes in all needs. The people of the upper world and the lower world are utterly dependent on Him; they ask Him for their needs and turn to Him with longing in their important affairs."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-1.meaning.3",
@@ -1593,15 +1600,22 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "তিনি ক্ষমাশীল, অর্থাৎ তাদের গোনাহের জন্য, এবং গুণগ্রাহী তাদের অল্প আমলের জন্য",
-     "quotes": [],
-     "back": "He is Forgiving, that is, of their sins, and Appreciative of their few deeds.",
+     "tr": "«নিশ্চয় তিনি ক্ষমাশীল», অর্থাৎ তাদের গোনাহের জন্য, এবং গুণগ্রাহী তাদের অল্প আমলের জন্য",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "নিশ্চয় তিনি ক্ষমাশীল",
+       "source": "quran:35:30",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      }
+     ],
+     "back": "«Indeed He is Forgiving», that is, of their sins, and Appreciative of the little they do",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "He is Forgiving, that is, of their sins, and Appreciative of their few deeds"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-6.easy.0",
@@ -4038,15 +4052,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "এক উপাস্য, অর্থাৎ তিনি তাঁর সত্তা, নাম, গুণ ও কর্মে একক ও অদ্বিতীয়; তাই তাঁর সত্তায় কোনো শরীক নেই, কোনো সমনামধারী নেই, কোনো সমকক্ষ নেই, কোনো সদৃশ নেই, কোনো তুল্য নেই, এবং তিনি ছাড়া কোনো স্রষ্টা বা পরিচালক নেই",
-     "quotes": [],
-     "back": "One God, that is: alone and unique in His Essence, names, attributes and acts; He has no partner in His Essence, no namesake, no peer, no like, no equal, and there is no creator and no manager besides Him.",
+     "tr": "«একইমাত্র উপাস্য», অর্থাৎ তিনি তাঁর সত্তা, নাম, গুণ ও কর্মে একক ও অদ্বিতীয়; তাই তাঁর সত্তায় কোনো শরীক নেই, কোনো সমনামধারী নেই, কোনো সমকক্ষ নেই, কোনো সদৃশ নেই, কোনো তুল্য নেই, এবং তিনি ছাড়া কোনো স্রষ্টা বা পরিচালক নেই",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "একইমাত্র উপাস্য",
+       "source": "quran:2:163",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      }
+     ],
+     "back": "«one single object of worship», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "One god, that is: He is unique and alone in His essence, names, attributes and acts; so He has no partner in His essence, no namesake, no equal, no like, no match, and no creator or manager besides Him"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-14.meaning.2",
@@ -6624,8 +6645,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "তখন আদম গ্রহণ করলেন, অর্থাৎ বুঝে নিলেন ও শিখে নিলেন, এবং আল্লাহ তাঁর অন্তরে ইলহাম করলেন «স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা», আর তা হলো তাঁর বাণী: «হে আমাদের পালনকর্তা আমরা নিজেদের প্রতি জুলম করেছি», আয়াতটি; ফলে তিনি নিজের গোনাহ স্বীকার করলেন এবং আল্লাহর কাছে ক্ষমা চাইলেন",
+     "tr": "তখন «হযরত আদম (আঃ) স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা শিখে নিলেন», অর্থাৎ বুঝে নিলেন ও শিখে নিলেন, এবং আল্লাহ তাঁর অন্তরে ইলহাম করলেন «স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা», আর তা হলো তাঁর বাণী: «হে আমাদের পালনকর্তা আমরা নিজেদের প্রতি জুলম করেছি», আয়াতটি; ফলে তিনি নিজের গোনাহ স্বীকার করলেন এবং আল্লাহর কাছে ক্ষমা চাইলেন",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "হযরত আদম (আঃ) স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা শিখে নিলেন",
+       "source": "quran:2:37",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা",
@@ -6641,13 +6669,12 @@
        "span": true
       }
      ],
-     "back": "Then Adam received, that is, grasped and learned, and Allah inspired in him «from his Lord some words», which are His saying: «Our Lord, we have wronged ourselves», the verse; so he admitted his sin and asked Allah for His forgiveness.",
+     "back": "«Adam learned some words from his Lord», that is: grasped and was taught, and Allah inspired him with «some words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "So Adam received, that is, grasped and learned, and Allah inspired him with «some words from his Lord», which is His saying: «our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for forgiveness"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-22.deep.5",
@@ -13857,8 +13884,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "আর আমি অবশ্যই বহু ক্ষমাশীল, অর্থাৎ: প্রচুর ক্ষমাশীল ও দয়ালু তার প্রতি, যে কুফর, বিদআত ও পাপাচার থেকে তাওবা করে এবং ঈমান আনে «আল্লাহর উপর, তাঁর ফেরেশতাদের উপর, তাঁর কিতাব সমূহের উপর এবং রসূলগণের উপর ও কিয়ামতদিনের উপর», আর অন্তর ও দেহের আমল এবং জিহ্বার কথার মধ্য থেকে নেক আমল করে",
+     "tr": "তাঁর বাণী: «আমি তার প্রতি অবশ্যই ক্ষমাশীল», অর্থাৎ: প্রচুর ক্ষমাশীল ও দয়ালু তার প্রতি, যে কুফর, বিদআত ও পাপাচার থেকে তাওবা করে এবং ঈমান আনে «আল্লাহর উপর, তাঁর ফেরেশতাদের উপর, তাঁর কিতাব সমূহের উপর এবং রসূলগণের উপর ও কিয়ামতদিনের উপর», আর অন্তর ও দেহের আমল এবং জিহ্বার কথার মধ্য থেকে নেক আমল করে",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "আমি তার প্রতি অবশ্যই ক্ষমাশীল",
+       "source": "quran:20:82",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "আল্লাহর উপর, তাঁর ফেরেশতাদের উপর, তাঁর কিতাব সমূহের উপর এবং রসূলগণের উপর ও কিয়ামতদিনের উপর",
@@ -13867,13 +13901,12 @@
        "span": true
       }
      ],
-     "back": "«And I am indeed Most Forgiving», that is: abundant in forgiveness and mercy, to whoever repents of disbelief, innovation and sin, believes «in Allah, His angels, His Books, His messengers and the Last Day», and does good deeds of the heart and the body and words of the tongue.",
+     "back": "His words: «I am surely forgiving toward him», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And I am most forgiving, that is: abundantly forgiving and merciful toward whoever repents of disbelief, innovation and wickedness and believes «in Allah, His angels, His books, the messengers and the Day of Resurrection», and does righteous deeds among the deeds of the heart and body and the words of the tongue"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-50.meaning.1",
@@ -13920,16 +13953,24 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-      "tr": "আর আমি অবশ্যই বহু ক্ষমাশীল, অর্থাৎ: প্রচুর ক্ষমাশীল ও দয়ালু তার প্রতি, যে কুফর, বিদআত ও পাপাচার থেকে তাওবা করে",
-      "quotes": []
+      "tr": "তাঁর বাণী: «আমি তার প্রতি অবশ্যই ক্ষমাশীল», অর্থাৎ: প্রচুর ক্ষমাশীল ও দয়ালু তার প্রতি, যে কুফর, বিদআত ও পাপাচার থেকে তাওবা করে",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "আমি তার প্রতি অবশ্যই ক্ষমাশীল",
+        "source": "quran:20:82",
+        "translator": "Muhiuddin Khan",
+        "span": true
+       }
+      ],
+      "back": "His words: «I am surely forgiving toward him», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
      "back": "Al-Ghaffar is abundant in forgiveness to him «who repents, believes, does good deeds, and then stays on guidance».",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "Al-Ghaffar is abundantly forgiving toward the one «who repents, believes and does righteous deeds and then remains firm on the right path»."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-50.easy.1",
@@ -21229,8 +21270,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-     "tr": "আর আমিই ওয়ারিস, যেমন তাঁর বাণী: «আমিই চুড়ান্ত মালিকানার অধিকারী হব পৃথিবীর এবং তার উপর যারা আছে তাদের এবং আমারই কাছে তারা প্রত্যাবর্তিত হবে।»",
+     "tr": "তাঁর বাণী: «আমিই চুড়ান্ত মালিকানার অধিকারী», যেমন তাঁর বাণী: «আমিই চুড়ান্ত মালিকানার অধিকারী হব পৃথিবীর এবং তার উপর যারা আছে তাদের এবং আমারই কাছে তারা প্রত্যাবর্তিত হবে।»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "আমিই চুড়ান্ত মালিকানার অধিকারী",
+       "source": "quran:15:23",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "আমিই চুড়ান্ত মালিকানার অধিকারী হব পৃথিবীর এবং তার উপর যারা আছে তাদের এবং আমারই কাছে তারা প্রত্যাবর্তিত হবে।",
@@ -21238,13 +21286,12 @@
        "translator": "Muhiuddin Khan"
       }
      ],
-     "back": "«And We are the Inheritors», as His saying: «It is I who will inherit the earth and whoever is on it, and to Me they will be returned».",
+     "back": "His words: «I am the ultimate owner», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And I am the Inheritor, as in His saying: «I will be the ultimate owner of the earth and of all who are on it, and to Me they will return»"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-77.meaning.1",

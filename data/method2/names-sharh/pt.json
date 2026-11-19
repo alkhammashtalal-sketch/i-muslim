@@ -76,15 +76,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "ALLAH é As-Samad, isto é, Aquele a quem se recorre em todas as necessidades. Os habitantes do mundo superior e do inferior dependem dEle ao extremo: pedem-Lhe as suas necessidades e dirigem-Lhe o desejo nos seus assuntos importantes.",
-     "quotes": [],
-     "back": "ALLAH is As-Samad, that is, the One sought in every need. The dwellers of the upper and the lower world are in utmost need of Him: they ask Him for their needs and turn their longing to Him in their weighty affairs.",
+     "tr": "«Allah é O Solicitado», isto é, Aquele a quem se recorre em todas as necessidades. Os habitantes do mundo superior e do inferior dependem dEle ao extremo: pedem-Lhe as suas necessidades e dirigem-Lhe o desejo nos seus assuntos importantes.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah é O Solicitado",
+       "source": "quran:112:2",
+       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
+       "span": true
+      }
+     ],
+     "back": "«Allah is The Sought-after», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
-     "translatorBack": "Allah is As-Samad, that is, the One to whom one turns in all needs. The inhabitants of the upper and the lower world depend on Him utterly: they ask Him for their needs and direct their longing to Him in their important affairs."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-1.meaning.3",
@@ -1640,14 +1647,22 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "Por certo, Ele é perdoador, isto é, dos pecados deles, e agradecido pelo pouco das obras deles",
-     "quotes": [],
+     "tr": "«Por certo, Ele é Perdoador», isto é, dos pecados deles, e agradecido pelo pouco das obras deles",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Por certo, Ele é Perdoador",
+       "source": "quran:35:30",
+       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
-     "back": "Surely He is forgiving, that is, of their sins, and appreciative of the little of their deeds"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "«Surely, He is Forgiving», that is, of their sins, and Appreciative of the little they do"
     },
     {
      "id": "name-6.easy.0",
@@ -4078,20 +4093,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "Um só Deus, isto é: único e singular em Sua essência, nos Seus nomes, nos Seus atributos e nos Seus atos; não tem associado em Sua essência, nem homônimo, nem par, nem igual, nem semelhante, nem criador, nem governante senão Ele.",
-     "quotes": [],
-     "back": "One God, that is: alone and singular in His essence, His names, His attributes and His acts; He has no partner in His essence, no namesake, no peer, no equal, no like, and there is no creator and no manager but Him.",
+     "tr": "«Deus Único», isto é: único e singular em Sua essência, nos Seus nomes, nos Seus atributos e nos Seus atos; não tem associado em Sua essência, nem homônimo, nem par, nem igual, nem semelhante, nem criador, nem governante senão Ele.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Deus Único",
+       "source": "quran:2:163",
+       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
+       "span": true
+      }
+     ],
+     "back": "«Unique God», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
-     "translatorBack": "one god, that is: unique and singular in His essence, His names, His attributes and His acts; He has no partner in His essence, no namesake, no peer, no equal, no like, no creator and no ruler other than Him.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «um só deus» in lower case for Allah made «Um só Deus»"
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-14.meaning.2",
@@ -6752,8 +6769,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "E Adão recebeu, isto é: apreendeu e aprendeu, e ALLAH lhe inspirou «palavras de seu Senhor», que são o seu dito: «Senhor nosso! Fomos injustos com nós mesmos», o versículo; então ele reconheceu o seu pecado e pediu a ALLAH o Seu perdão",
+     "tr": "«Adão recebeu», isto é: apreendeu e aprendeu, e ALLAH lhe inspirou «palavras de seu Senhor», que são o seu dito: «Senhor nosso! Fomos injustos com nós mesmos», o versículo; então ele reconheceu o seu pecado e pediu a ALLAH o Seu perdão",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Adão recebeu",
+       "source": "quran:2:37",
+       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "palavras de seu Senhor",
@@ -6769,18 +6793,12 @@
        "span": true
       }
      ],
-     "back": "And Adam received, that is: took in and learned, and ALLAH inspired him with «words from his Lord», which are his saying: «Our Lord! We have wronged ourselves», the verse; so he acknowledged his sin and asked ALLAH for His forgiveness",
+     "back": "«Adam received», that is: grasped and was taught, and Allah inspired him with «words of his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
-     "translatorBack": "And Adam received, that is: grasped and learned, and ALLAH inspired him with «words from his Lord», which are His saying: «Our Lord! We have been unjust to ourselves», the verse; then he acknowledged his sin and asked ALLAH for His forgiveness",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «قوله» is Adam's saying, not «a Sua palavra» (His, Allah's; fr the same)"
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-22.deep.5",
@@ -14120,26 +14138,32 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "E sou muito Perdoador, isto é: de muito perdão e misericórdia, para quem se arrependeu da descrença, da inovação e da transgressão, e creu «بالله وملائكته وكتبه ورسله واليوم الآخر», e praticou o bem das obras do coração e do corpo e das palavras da língua",
+     "tr": "Sua palavra: «E, por certo, sou Perdoador», isto é: de muito perdão e misericórdia, para quem se arrependeu da descrença, da inovação e da transgressão, e creu «بالله وملائكته وكتبه ورسله واليوم الآخر», e praticou o bem das obras do coração e do corpo e das palavras da língua",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "E, por certo, sou Perdoador",
+       "source": "quran:20:82",
+       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
+       "span": true
+      },
       {
        "kind": "arabic",
        "text": "بالله وملائكته وكتبه ورسله واليوم الآخر",
        "source": "quran:4:136"
       }
      ],
-     "back": "And I am much Forgiving, that is: of much forgiveness and mercy, for whoever has repented of disbelief, innovation and transgression, and believed «بالله وملائكته وكتبه ورسله واليوم الآخر», and done good of the deeds of the heart and the body and the words of the tongue",
+     "back": "His words: «And, surely, I am Forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
      "status": "draft",
      "reviewer": null,
      "review": {
       "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
-      "reason": "The run «بالله وملائكته وكتبه ورسله واليوم الآخر» (4:136) has Nasr's words only as the objects of «renega» («E quem renega a Allah e a Seus anjos e a Seus Livros e a Seus Mensageiros e ao Derradeiro Dia»), each with the «a» that «renegar» takes; after our «creu», which takes «em», no span of them can stand, and an ayah run has no fallback (decisions 152, 161; as hi 50.meaning.0). Besides, the draft opens with «E sou muito Perdoador», 20:82's «وإني لغفار» (Nasr: «E, por certo, sou Perdoador») in Allah's first person in our words: a redraft quotes Nasr there, as the basis of 50.easy.0 now does. The earlier record named the pt translator and the coordinator's instruction, not this review"
-     },
-     "translatorBack": "And I am Most Forgiving, that is: of much forgiveness and mercy, for whoever repented of disbelief, innovation and transgression, and believed «بالله وملائكته وكتبه ورسله واليوم الآخر», and did good of the works of the heart and the body and the words of the tongue"
+      "reason": "Unchanged from the Opus review of the Portuguese: the run «بالله وملائكته وكتبه ورسله واليوم الآخر» (4:136) has Nasr's words only as the objects of «renega» («E quem renega a Allah e a Seus anjos...»), each with the «a» that «renegar» takes; after our «creu», which takes «em», no span of them can stand, and an ayah run has no fallback (decisions 152, 161). Force5 (decision 168) redrafts only the first run, «وإني لغفار» (20:82), now Nasr's own «E, por certo, sou Perdoador» registered between « » after a colon frame, with our words in the third person",
+      "reviewer": "force5 translator, pending the Opus review"
+     }
     },
     {
      "id": "name-50.meaning.1",
@@ -14186,21 +14210,24 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-      "tr": "«E, por certo, sou Perdoador», isto é: de muito perdão e misericórdia, para quem se arrependeu da descrença, da inovação e da transgressão",
-      "quotes": []
+      "tr": "Sua palavra: «E, por certo, sou Perdoador», isto é: de muito perdão e misericórdia, para quem se arrependeu da descrença, da inovação e da transgressão",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "E, por certo, sou Perdoador",
+        "source": "quran:20:82",
+        "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
+        "span": true
+       }
+      ],
+      "back": "His words: «And, surely, I am Forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
      "back": "Al-Ghaffār is much Forgiving «of whoever turns in repentance and believes and does good, then is guided».",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
-     "translatorBack": "Al-Ghaffar is the one of much forgiveness «of whoever turns repentant and believes and does good, then is guided».",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «o de muito perdão «de quem…»» did not join the span («de quem» hangs on Nasr's «Perdoador») | basis: «وإني لغفار» is 20:82's wording in Allah's first person; the draft's «E sou muito Perdoador» put it in our words: now Nasr's own «E, por certo, sou Perdoador» between « », checked verbatim against portuguese_nasr 1.4.1 20:82 (two words, under the finder's three, so not in `quotes`), and our words after it in the third person"
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-50.easy.1",
@@ -21525,8 +21552,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-     "tr": "E Ele disse: «Nós somos O Herdeiro», como na Sua palavra: «Por certo, somos Nós Que herdaremos a terra e quem sobre ela existe. E a Nós eles serão retornados.»",
+     "tr": "Sua palavra: «Nós somos O Herdeiro», como na Sua palavra: «Por certo, somos Nós Que herdaremos a terra e quem sobre ela existe. E a Nós eles serão retornados.»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Nós somos O Herdeiro",
+       "source": "quran:15:23",
+       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "Por certo, somos Nós Que herdaremos a terra e quem sobre ela existe. E a Nós eles serão retornados.",
@@ -21534,21 +21568,12 @@
        "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)"
       }
      ],
-     "back": "And He said: «We are the Inheritor», as in His saying: «Surely it is We who will inherit the earth and whoever is on it. And to Us they will be returned.»",
+     "back": "His words: «We are The Heir», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
-     "translatorBack": "And He is the Inheritor, like His saying: «Indeed, it is We who will inherit the earth and whoever is on it. And to Us they will be returned.»",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «ونحن الوارثون» is 15:23's wording (also 28:58) in Allah's first person; the draft's «E Ele é o Herdeiro» put it in our words in the third person: now Nasr's own 15:23 «Nós somos O Herdeiro» under «E Ele disse:», checked verbatim against portuguese_nasr 1.4.1 (two words, under the finder's three, so not in `quotes`); «como a Sua palavra» made «como na Sua palavra» | footnote (decision 164 (ج)), judged by hand as the span is not in `quotes`: 15:23 [1] (the span ends at it): «Deus é Eterno, e sobrevive a todos e a tudo, dos quais é o Herdeiro Único», agrees with the span and the scholar; kept",
-      "footnotes": [
-       "15:23 [1]"
-      ]
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-77.meaning.1",

@@ -73,15 +73,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "اللہ، الصمد، یعنی وہ جس سے ہر حاجت میں مانگا جاتا ہے۔ عالمِ بالا اور عالمِ زیریں کے لوگ اس کے انتہائی محتاج ہیں؛ وہ اس سے اپنی حاجتیں مانگتے ہیں اور اپنے اہم معاملات میں اس کی طرف رغبت کرتے ہیں۔",
-     "quotes": [],
+     "tr": "«اللہ تعالیٰ بے نیاز ہے»، یعنی وہ جس سے ہر حاجت میں مانگا جاتا ہے۔ عالمِ بالا اور عالمِ زیریں کے لوگ اس کے انتہائی محتاج ہیں؛ وہ اس سے اپنی حاجتیں مانگتے ہیں اور اپنے اہم معاملات میں اس کی طرف رغبت کرتے ہیں۔",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "اللہ تعالیٰ بے نیاز ہے",
+       "source": "quran:112:2",
+       "translator": "Muhammad Junagarhi (QuranEnc urdu_junagarhi 1.1.3)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "Allah, As-Samad, that is: the One from whom everything needed is asked. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in their important affairs.",
-     "back": "Allah, As-Samad, that is: the One who is asked in every need. The dwellers of the upper and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him with longing in their weighty matters."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "«Allah the Almighty is free of need», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them."
     },
     {
      "id": "name-1.meaning.3",
@@ -1711,15 +1718,22 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "وہ بخشنے والا ہے، یعنی ان کے گناہوں کو، اور ان کے تھوڑے اعمال کی قدر کرنے والا",
-     "quotes": [],
+     "tr": "«بےشک وه بڑا بخشنے واﻻ»، یعنی ان کے گناہوں کو، اور ان کے تھوڑے اعمال کی قدر کرنے والا",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "بےشک وه بڑا بخشنے واﻻ",
+       "source": "quran:35:30",
+       "translator": "Muhammad Junagarhi (QuranEnc urdu_junagarhi 1.1.3)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "He is forgiving, that is, of their sins, and appreciative of their small deeds",
-     "back": "He is forgiving, that is, of their sins, and appreciative of the little of their deeds."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "«Indeed He is the great Forgiver», that is, of their sins, and Appreciative of the little they do"
     },
     {
      "id": "name-6.easy.0",
@@ -4239,15 +4253,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "ایک معبود، یعنی: وہ اپنی ذات، اپنے ناموں، اپنی صفات اور اپنے افعال میں یکتا اور منفرد ہے؛ چنانچہ اس کی ذات میں اس کا کوئی شریک نہیں، نہ اس کا ہم نام، نہ ہمسر، نہ مثل، نہ نظیر، اور نہ اس کے سوا کوئی خالق یا مدبر",
-     "quotes": [],
+     "tr": "«ایک ہی معبود»، یعنی: وہ اپنی ذات، اپنے ناموں، اپنی صفات اور اپنے افعال میں یکتا اور منفرد ہے؛ چنانچہ اس کی ذات میں اس کا کوئی شریک نہیں، نہ اس کا ہم نام، نہ ہمسر، نہ مثل، نہ نظیر، اور نہ اس کے سوا کوئی خالق یا مدبر",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ایک ہی معبود",
+       "source": "quran:2:163",
+       "translator": "Muhammad Junagarhi (QuranEnc urdu_junagarhi 1.1.3)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "One God, that is: unique and alone in His essence, names, attributes and acts; so He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
-     "back": "One God, that is: alone and unique in His Self, His names, His attributes and His acts; so He has no partner in His Self, no namesake, no equal, no like, no peer, and there is no creator or manager other than Him."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "«one God», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him"
     },
     {
      "id": "name-14.meaning.2",
@@ -6902,8 +6923,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "پس آدم نے «اپنے رب سے چند باتیں» سیکھ لیں، یعنی انہیں اخذ کیا اور وہ انہیں سکھائی گئیں، اور اللہ نے انہیں ان کا الہام کیا، اور وہ اس کا یہ فرمان ہے: «اے ہمارے رب! ہم نے اپنا بڑا نقصان کیا» آیت، تو انہوں نے اپنے گناہ کا اعتراف کیا اور اللہ سے اس کی مغفرت مانگی",
+     "tr": "«آدم (علیہ السلام) نے اپنے رب سے چند باتیں سیکھ لیں»، یعنی انہوں نے اخذ کیا اور سیکھا، اور اللہ نے انہیں «اپنے رب سے چند باتیں» الہام کیں، اور وہ ان کا یہ فرمان ہے: «اے ہمارے رب! ہم نے اپنا بڑا نقصان کیا» آیت، تو انہوں نے اپنے گناہ کا اعتراف کیا اور اللہ سے اس کی مغفرت مانگی",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "آدم (علیہ السلام) نے اپنے رب سے چند باتیں سیکھ لیں",
+       "source": "quran:2:37",
+       "translator": "Muhammad Junagarhi (QuranEnc urdu_junagarhi 1.1.3)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "اپنے رب سے چند باتیں",
@@ -6921,11 +6949,10 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "So Adam learned «some words from his Lord», that is: grasped them and was taught them, and Allah inspired him with them, and they are His saying: «Our Lord, we have greatly wronged ourselves», the verse, so he acknowledged his sin and asked Allah for His forgiveness",
-     "back": "So Adam learned «a few words from his Lord», that is, he took them and was taught them, and Allah inspired him with them, and they are His saying: «O our Lord, we have done ourselves great harm», the verse; so he admitted his sin and asked Allah for His forgiveness."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "«Adam learned some things from his Lord», that is: grasped and was taught, and Allah inspired him with «some things from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness"
     },
     {
      "id": "name-22.deep.5",
@@ -14437,8 +14464,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "اور میں بہت بخشنے والا ہوں، یعنی: کفر، بدعت اور فسق سے توبہ کرنے والے کے لیے بہت زیادہ مغفرت اور رحمت والا، جو «اللہ تعالیٰ سے اور اس کے فرشتوں سے اور اس کی کتابوں سے اور اس کے رسولوں سے اور قیامت کے دن سے» کفر نہ کرے بلکہ ایمان لائے، اور دل اور بدن کے اعمال اور زبان کے اقوال میں سے نیک عمل کرے",
+     "tr": "اس کا فرمان: «میں انہیں بخش دینے واﻻ ہوں»، یعنی: کفر، بدعت اور فسق سے توبہ کرنے والے کے لیے بہت زیادہ مغفرت اور رحمت والا، جو «اللہ تعالیٰ سے اور اس کے فرشتوں سے اور اس کی کتابوں سے اور اس کے رسولوں سے اور قیامت کے دن سے» کفر نہ کرے بلکہ ایمان لائے، اور دل اور بدن کے اعمال اور زبان کے اقوال میں سے نیک عمل کرے",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "میں انہیں بخش دینے واﻻ ہوں",
+       "source": "quran:20:82",
+       "translator": "Muhammad Junagarhi (QuranEnc urdu_junagarhi 1.1.3)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "اللہ تعالیٰ سے اور اس کے فرشتوں سے اور اس کی کتابوں سے اور اس کے رسولوں سے اور قیامت کے دن سے",
@@ -14449,11 +14483,10 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "And I am surely Forgiving, that is: abundantly forgiving and merciful to whoever repents of disbelief, innovation and wickedness, and does not disbelieve in «Allah, His angels, His books, His messengers and the Last Day» but believes, and does righteous deeds of the heart and body and words of the tongue",
-     "back": "And I am much forgiving, that is: of much forgiveness and mercy for whoever repents of disbelief, innovation and sin, who does not disbelieve in «Allah the Exalted, His angels, His Books, His messengers and the Last Day» but believes, and does good deeds of the heart and the body and words of the tongue."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "His words: «I am the one who forgives», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue"
     },
     {
      "id": "name-50.meaning.1",
@@ -14501,24 +14534,24 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-      "tr": "اور میں بہت بخشنے والا ہوں، یعنی: کفر، بدعت اور فسق سے توبہ کرنے والے کے لیے بہت زیادہ مغفرت اور رحمت والا",
-      "quotes": []
+      "tr": "اس کا فرمان: «میں انہیں بخش دینے واﻻ ہوں»، یعنی: کفر، بدعت اور فسق سے توبہ کرنے والے کے لیے بہت زیادہ مغفرت اور رحمت والا",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "میں انہیں بخش دینے واﻻ ہوں",
+        "source": "quran:20:82",
+        "translator": "Muhammad Junagarhi (QuranEnc urdu_junagarhi 1.1.3)",
+        "span": true
+       }
+      ],
+      "back": "His words: «I am the one who forgives», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "Al-Ghaffar is abundant in forgiveness toward those «who repent, believe, do good and also stay on the right path»",
-     "back": "Al-Ghaffar is of much forgiveness for those «who repent, believe, do good deeds and keep to the right way».",
-     "review": {
-      "status": "pass",
-      "fixed": false,
-      "note": "footnote (decision 164 (ج)): item 20:82 [1] (the span ends at it): an explanation that agrees with the span, four things earn forgiveness: repentance, faith, good deeds, and keeping to the path till death",
-      "footnotes": [
-       "20:82 [1]"
-      ]
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "Al-Ghaffar is of much forgiveness for those «who repent, believe, do good deeds and keep to the right way»."
     },
     {
      "id": "name-50.easy.1",
@@ -22136,8 +22169,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-     "tr": "اور ہم ہی وارث ہیں، جیسا کہ اس کا فرمان ہے: «خود زمین کے اور تمام زمین والوں کے وارث ہم ہی ہوں گے اور سب لوگ ہماری ہی طرف لوٹا کر ﻻئے جائیں گے.»",
+     "tr": "اس کا فرمان: «اور ہم ہی (بالﺂخر) وارث ہیں»، جیسا کہ اس کا فرمان ہے: «خود زمین کے اور تمام زمین والوں کے وارث ہم ہی ہوں گے اور سب لوگ ہماری ہی طرف لوٹا کر ﻻئے جائیں گے.»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "اور ہم ہی (بالﺂخر) وارث ہیں",
+       "source": "quran:15:23",
+       "translator": "Muhammad Junagarhi (QuranEnc urdu_junagarhi 1.1.3)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "خود زمین کے اور تمام زمین والوں کے وارث ہم ہی ہوں گے اور سب لوگ ہماری ہی طرف لوٹا کر ﻻئے جائیں گے.",
@@ -22147,11 +22187,10 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "and We are the Inheritors, as in His saying: «We shall be the inheritors of the earth itself and of all who are on it, and all will be brought back to Us»",
-     "back": "And We are the inheritors, as He said: «It is We who will inherit the earth and all who are on it, and to Us they will all be brought back»."
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "His words: «and we are the heirs», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»"
     },
     {
      "id": "name-77.meaning.1",

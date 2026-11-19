@@ -73,15 +73,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "अल्लाह अस-समद अर्थात् सब आवश्यकताओं में जिसकी ओर रुख़ किया जाता है। तो ऊपरी और निचले संसार के लोग उसके अत्यंत मोहताज हैं, वे उससे अपनी आवश्यकताएँ माँगते हैं और अपने महत्वपूर्ण कामों में उसकी ओर लगाव रखते हैं",
-     "quotes": [],
+     "tr": "«अल्लाह बेनियाज़ है» अर्थात् सब आवश्यकताओं में जिसकी ओर रुख़ किया जाता है। तो ऊपरी और निचले संसार के लोग उसके अत्यंत मोहताज हैं, वे उससे अपनी आवश्यकताएँ माँगते हैं और अपने महत्वपूर्ण कामों में उसकी ओर लगाव रखते हैं",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "अल्लाह बेनियाज़ है",
+       "source": "quran:112:2",
+       "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "Allah, as-Samad, that is: the One turned to in all needs. The people of the upper and the lower world are in the utmost need of Him; they ask Him for their needs and turn to Him in their important matters",
-     "back": "Allah, as-Samad, that is: the One turned to in every need. The people of the upper and the lower world are in utmost need of Him; they ask Him for their needs and turn eagerly to Him in their weighty affairs"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "«Allah is free of need», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them."
     },
     {
      "id": "name-1.meaning.3",
@@ -1613,20 +1620,22 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "निःसंदेह वह बहुत क्षमा करने वाला है, अर्थात् उनके पापों को; और उनके थोड़े-से कर्मों का भी गुणग्राही (क़द्र करने वाला) है",
-     "quotes": [],
+     "tr": "«निःसंदेह वह बहुत क्षमा करने वाला», अर्थात् उनके पापों को; और उनके थोड़े-से कर्मों का भी गुणग्राही (क़द्र करने वाला) है",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "निःसंदेह वह बहुत क्षमा करने वाला",
+       "source": "quran:35:30",
+       "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "He is Most Forgiving, that is, of their sins, Appreciative of a little of their deeds",
-     "back": "Indeed He is Most Forgiving, that is, of their sins; and Appreciative even of the little of their deeds",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «إنه» rendered; «गुणग्राही है ... को» is not a Hindi construction (rule 5 of decision 148)"
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "«Indeed He is Most Forgiving», that is, of their sins, and Appreciative of the little they do"
     },
     {
      "id": "name-6.easy.0",
@@ -4098,15 +4107,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "एक पूज्य अर्थात् अपनी ज़ात, अपने नामों, अपने गुणों और अपने कर्मों में अकेला और अद्वितीय, तो उसकी ज़ात में उसका कोई साझी नहीं, न कोई हमनाम, न कोई बराबर, न कोई समान, न कोई जोड़, न उसके सिवा कोई रचयिता और न कोई व्यवस्थापक",
-     "quotes": [],
+     "tr": "«एक ही पूज्य (मा'बूद)» अर्थात् अपनी ज़ात, अपने नामों, अपने गुणों और अपने कर्मों में अकेला और अद्वितीय, तो उसकी ज़ात में उसका कोई साझी नहीं, न कोई हमनाम, न कोई बराबर, न कोई समान, न कोई जोड़, न उसके सिवा कोई रचयिता और न कोई व्यवस्थापक",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "एक ही पूज्य (मा'बूद)",
+       "source": "quran:2:163",
+       "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "One God, that is: single and unique in His Self, His names, His attributes and His acts, so He has no partner in His Self, no namesake, no equal, no like, no peer, and no creator or manager other than Him",
-     "back": "One god, that is: one and alone in His Self, His names, His attributes and His acts; He has no partner in His Self, no namesake, no equal, no like, no peer, and there is no creator and no manager other than Him"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "«one single worshipped one», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him"
     },
     {
      "id": "name-14.meaning.2",
@@ -6810,8 +6826,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "तो आदम ने ग्रहण किया, अर्थात् पकड़ा और सीखा, और अल्लाह ने उन्हें «अपने पालनहार से कुछ शब्द» सुझाए, और वे उनका यह कथन हैं: «ऐ हमारे पालनहार! हमने अपने आपपर अत्याचार किया है» आयत, तो उन्होंने अपने पाप को स्वीकार किया और अल्लाह से उसकी क्षमा माँगी",
+     "tr": "तो «फिर आदम ने अपने पालनहार से कुछ शब्द सीख लिए», अर्थात् पकड़ा और सीखा, और अल्लाह ने उन्हें «अपने पालनहार से कुछ शब्द» सुझाए, और वे उनका यह कथन हैं: «ऐ हमारे पालनहार! हमने अपने आपपर अत्याचार किया है» आयत, तो उन्होंने अपने पाप को स्वीकार किया और अल्लाह से उसकी क्षमा माँगी",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "फिर आदम ने अपने पालनहार से कुछ शब्द सीख लिए",
+       "source": "quran:2:37",
+       "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "अपने पालनहार से कुछ शब्द",
@@ -6829,16 +6852,10 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "So Adam received, that is: grasped and learned, and Allah inspired him with «some words from his Lord», and they are His saying: «Our Lord, we have wronged ourselves» the verse, so he acknowledged his sin and asked Allah's forgiveness for it",
-     "back": "So Adam received, that is, caught and learned, and Allah inspired him with «some words from his Lord», and they are his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: Adam in the form of respect throughout («उन्होंने», «उनका»), not «उसने» after «उन्हें» (decision 157)"
-     }
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "«Then Adam learned some words from his Lord», that is: grasped and was taught, and Allah inspired him with «some words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness"
     },
     {
      "id": "name-22.deep.5",
@@ -14098,8 +14115,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "और मैं बहुत क्षमा करने वाला हूँ अर्थात् बहुत क्षमा और दया वाला, उसके लिए जिसने कुफ़्र, बिदअत और पाप से तौबा की, और ईमान लाया «अल्लाह, उसके फ़रिश्तों, उसकी पुस्तकों और अंतिम दिवस (परलोक)» तथा उसके रसूलों पर, और दिल और शरीर के भले कर्म किए और ज़बान की बातें",
+     "tr": "उसका कथन: «निःसंदेह मैं निश्चय उसको बहुत क्षमा करने वाला हूँ», अर्थात् बहुत क्षमा और दया वाला, उसके लिए जिसने कुफ़्र, बिदअत और पाप से तौबा की, और ईमान लाया «अल्लाह, उसके फ़रिश्तों, उसकी पुस्तकों और अंतिम दिवस (परलोक)» तथा उसके रसूलों पर, और दिल और शरीर के भले कर्म किए और ज़बान की बातें",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "निःसंदेह मैं निश्चय उसको बहुत क्षमा करने वाला हूँ",
+       "source": "quran:20:82",
+       "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "अल्लाह, उसके फ़रिश्तों, उसकी पुस्तकों और अंतिम दिवस (परलोक)",
@@ -14110,15 +14134,14 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
      "status": "draft",
      "reviewer": null,
-     "translatorBack": "And «I am indeed Most Forgiving», that is: of much forgiveness and mercy, for whoever repented of disbelief, innovation and transgression, and believed in «Allah, His angels, His books and the Last Day (the Hereafter)» and His messengers, and did righteous works of heart and body and words of the tongue",
-     "back": "And «I am indeed Most Forgiving», that is: of much forgiveness and mercy, for whoever repented of disbelief, innovation and transgression, and believed in «Allah, His angels, His books and the Last Day (the Hereafter)» and His messengers, and did righteous works of heart and body and words of the tongue",
+     "back": "His words: «Indeed I am surely very forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
      "review": {
       "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-      "reason": "item (flag 2): Omari's 4:136 «अल्लाह, उसके फ़रिश्तों, उसकी पुस्तकों और अंतिम दिवस (परलोक)» has no «ورسله» (His messengers), so the span does not say what the run «بالله وملائكته وكتبه ورسله واليوم الآخر» says, and the draft's «तथा उसके रसूलों पर» outside the quote completes it with our words (decision 152); an ayah run has no fallback. For Talal: Omari's 4:136 (QuranEnc hindi_omari) may have lost «ورسله»"
+      "reason": "Unchanged from the Opus review of the Hindi: the run «بالله وملائكته وكتبه ورسله واليوم الآخر» (4:136) has no span of Omari's text that can stand after «ईमान लाया» with the run's every word (the old quote also cut «तथा उसके रसूलों पर»), and an ayah run has no fallback (decisions 152, 161). Force5 (decision 168) redrafts only the first run, «وإني لغفار» (20:82), now Omari's own words between « » after a colon frame, with our words in the third person",
+      "reviewer": "force5 translator, pending the Opus review"
      }
     },
     {
@@ -14172,15 +14195,23 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-      "tr": "और मैं बहुत क्षमा करने वाला हूँ अर्थात् बहुत क्षमा और दया वाला, उसके लिए जिसने कुफ़्र, बिदअत और पाप से तौबा की",
-      "quotes": []
+      "tr": "उसका कथन: «निःसंदेह मैं निश्चय उसको बहुत क्षमा करने वाला हूँ», अर्थात् बहुत क्षमा और दया वाला, उसके लिए जिसने कुफ़्र, बिदअत और पाप से तौबा की",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "निःसंदेह मैं निश्चय उसको बहुत क्षमा करने वाला हूँ",
+        "source": "quran:20:82",
+        "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+        "span": true
+       }
+      ],
+      "back": "His words: «Indeed I am surely very forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "Al-Ghaffar is the Most Forgiving, for «whoever repents and believes and does a good deed, then follows the straight path».",
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
      "back": "Al-Ghaffar is much forgiving to the one «who repents, believes and does good deeds, then keeps to the right way»."
     },
     {
@@ -21517,8 +21548,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-     "tr": "और हम ही उत्तराधिकारी हैं, जैसे उसका कथन: «निःसंदेह हम ही धरती के उत्तराधिकारी होंगे और उनके भी जो उसपर हैं और वे हमारी ही ओर लौटाए जाएँगे।»",
+     "tr": "उसका कथन: «और हम ही (सबके) उत्तराधिकारी हैं», जैसे उसका कथन: «निःसंदेह हम ही धरती के उत्तराधिकारी होंगे और उनके भी जो उसपर हैं और वे हमारी ही ओर लौटाए जाएँगे।»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "और हम ही (सबके) उत्तराधिकारी हैं",
+       "source": "quran:15:23",
+       "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "निःसंदेह हम ही धरती के उत्तराधिकारी होंगे और उनके भी जो उसपर हैं और वे हमारी ही ओर लौटाए जाएँगे।",
@@ -21528,11 +21566,10 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-     "translatorBack": "And We are the inheritors, as His saying: «Indeed it is We who will inherit the earth and whoever is on it, and to Us they will be returned»",
-     "back": "And We are the inheritors, as in His saying: «Surely We alone will inherit the earth and those who are on it, and to Us alone they will be returned.»"
+     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null,
+     "back": "His words: «and we are the heirs», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»"
     },
     {
      "id": "name-77.meaning.1",
