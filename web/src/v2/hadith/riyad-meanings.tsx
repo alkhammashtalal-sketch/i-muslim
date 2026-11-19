@@ -38,7 +38,7 @@ export function RiyadMeaning({ file, id }: { file: RiyadFile | null; id: string 
   const row = riyadRow(file, id)
   if (!file || !row) return null
   return (
-    <div className="dhikr-hisn hd-riyad-meaning" data-testid={`forty-meaning-${id}`}>
+    <div className="dhikr-hisn hd-riyad-meaning" data-testid={`riyad-meaning-${id}`}>
       <p className="lbl">
         <span data-human="">{s.humanTr}</span>
       </p>
