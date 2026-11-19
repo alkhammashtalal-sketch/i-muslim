@@ -6496,13 +6496,13 @@
    "id": "quran:3:45",
    "ar": "وما كنت - يا نبي الله - هناك حين قالت الملائكة: يا مريم إن الله يُبَشِّرْكِ بولد يكون وجوده بكلمة من الله، أي يقول له: \"كن\"، فيكون، اسمه المسيح عيسى ابن مريم، له الجاه العظيم في الدنيا والآخرة، ومن المقربين عند الله يوم القيامة.",
    "sentences": [
-    "Dan engkau tidak berada di sana – wahai Nabi Allah – ketika (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – malaikat berkata: wahai Maryam, sesungguhnya Allah memberi khabar gembira kepadamu – dengan seorang anak yang kewujudannya dengan satu kalimah daripada Allah, iaitu Dia berfirman kepadanya: \"Jadilah\", maka jadilah dia, namanya al-Masih Isa ibni Maryam, yang mempunyai kedudukan yang agung di dunia dan akhirat, dan termasuk golongan yang didekatkan di sisi Allah pada Hari Kiamat."
+    "Dan engkau tidak berada di sana – wahai Nabi Allah – ketika (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – malaikat berkata: wahai Maryam, sesungguhnya Allah memberi khabar gembira kepadamu – dengan seorang anak yang kewujudannya dengan satu kalimah daripada Allah, iaitu Dia berfirman kepadanya: (Kun), maka jadilah dia, namanya al-Masih Isa ibni Maryam, yang mempunyai kedudukan yang agung di dunia dan akhirat, dan termasuk golongan yang didekatkan di sisi Allah pada Hari Kiamat."
    ],
-   "text": "Dan engkau tidak berada di sana – wahai Nabi Allah – ketika (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – malaikat berkata: wahai Maryam, sesungguhnya Allah memberi khabar gembira kepadamu – dengan seorang anak yang kewujudannya dengan satu kalimah daripada Allah, iaitu Dia berfirman kepadanya: \"Jadilah\", maka jadilah dia, namanya al-Masih Isa ibni Maryam, yang mempunyai kedudukan yang agung di dunia dan akhirat, dan termasuk golongan yang didekatkan di sisi Allah pada Hari Kiamat.",
+   "text": "Dan engkau tidak berada di sana – wahai Nabi Allah – ketika (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – malaikat berkata: wahai Maryam, sesungguhnya Allah memberi khabar gembira kepadamu – dengan seorang anak yang kewujudannya dengan satu kalimah daripada Allah, iaitu Dia berfirman kepadanya: (Kun), maka jadilah dia, namanya al-Masih Isa ibni Maryam, yang mempunyai kedudukan yang agung di dunia dan akhirat, dan termasuk golongan yang didekatkan di sisi Allah pada Hari Kiamat.",
    "backSentences": [
-    "And you were not there – O Prophet of Allah – when (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – the angels said: O Maryam, indeed Allah gives you glad tidings – of a son whose coming to be is by a word from Allah, that is He says to it: \"Be\", and it is, his name is al-Masih Isa ibn Maryam, who has great standing in the world and the hereafter, and is among those brought near with Allah on the Day of Resurrection."
+    "And you were not there – O Prophet of Allah – when (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – the angels said: O Maryam, indeed Allah gives you glad tidings – of a son whose coming to be is by a word from Allah, that is He says to it: (Kun), and it is, his name is al-Masih Isa ibn Maryam, who has great standing in the world and the hereafter, and is among those brought near with Allah on the Day of Resurrection."
    ],
-   "backTranslation": "And you were not there – O Prophet of Allah – when (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – the angels said: O Maryam, indeed Allah gives you glad tidings – of a son whose coming to be is by a word from Allah, that is He says to it: \"Be\", and it is, his name is al-Masih Isa ibn Maryam, who has great standing in the world and the hereafter, and is among those brought near with Allah on the Day of Resurrection.",
+   "backTranslation": "And you were not there – O Prophet of Allah – when (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – the angels said: O Maryam, indeed Allah gives you glad tidings – of a son whose coming to be is by a word from Allah, that is He says to it: (Kun), and it is, his name is al-Masih Isa ibn Maryam, who has great standing in the world and the hereafter, and is among those brought near with Allah on the Day of Resurrection.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -6515,7 +6515,8 @@
     {
      "ref": "3:45",
      "ar": "قالت الملائكة: يا مريم إن الله يُبَشِّرْكِ"
-    }
+    },
+    "3:47"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -6548,15 +6549,18 @@
    "ar": "قالت مريم متعجبة من هذا الأمر: أنَّى يكون لي ولد وأنا لست بذات زوج ولا بَغِيٍّ؟ قال لها المَلَك: هذا الذي يحدث لكِ ليس بمستبعد على الإله القادر، الذي يوجِد ما يشاء من العدم، فإذا أراد إيجاد شيء فإنما يقول له: \"كُن\" فيكون.",
    "sentences": [
     "Maryam berkata dengan hairan akan perkara ini: bagaimanakah aku akan mempunyai anak sedangkan aku tidak mempunyai suami dan bukan pula seorang perempuan jalang?",
-    "Malaikat berkata kepadanya: apa yang berlaku kepadamu ini bukanlah sesuatu yang jauh bagi Tuhan Yang Maha Berkuasa, yang mengadakan apa yang Dia kehendaki daripada tiada, maka apabila Dia mahu mengadakan sesuatu, Dia hanya berfirman kepadanya: \"Jadilah\", lalu jadilah ia."
+    "Malaikat berkata kepadanya: apa yang berlaku kepadamu ini bukanlah sesuatu yang jauh bagi Tuhan Yang Maha Berkuasa, yang mengadakan apa yang Dia kehendaki daripada tiada, maka apabila Dia mahu mengadakan sesuatu, Dia hanya berfirman kepadanya: (Kun), lalu jadilah ia."
    ],
-   "text": "Maryam berkata dengan hairan akan perkara ini: bagaimanakah aku akan mempunyai anak sedangkan aku tidak mempunyai suami dan bukan pula seorang perempuan jalang? Malaikat berkata kepadanya: apa yang berlaku kepadamu ini bukanlah sesuatu yang jauh bagi Tuhan Yang Maha Berkuasa, yang mengadakan apa yang Dia kehendaki daripada tiada, maka apabila Dia mahu mengadakan sesuatu, Dia hanya berfirman kepadanya: \"Jadilah\", lalu jadilah ia.",
+   "text": "Maryam berkata dengan hairan akan perkara ini: bagaimanakah aku akan mempunyai anak sedangkan aku tidak mempunyai suami dan bukan pula seorang perempuan jalang? Malaikat berkata kepadanya: apa yang berlaku kepadamu ini bukanlah sesuatu yang jauh bagi Tuhan Yang Maha Berkuasa, yang mengadakan apa yang Dia kehendaki daripada tiada, maka apabila Dia mahu mengadakan sesuatu, Dia hanya berfirman kepadanya: (Kun), lalu jadilah ia.",
    "backSentences": [
     "Maryam said, astonished at this matter: how shall I have a child when I have no husband and am not unchaste?",
-    "The angel said to her: what happens to you is not far-fetched for the Almighty God, who brings into being what He wills from nothing, so when He wants to bring something into being, He only says to it: \"Be\", and it is."
+    "The angel said to her: what happens to you is not far-fetched for the Almighty God, who brings into being what He wills from nothing, so when He wants to bring something into being, He only says to it: (Kun), and it is."
    ],
-   "backTranslation": "Maryam said, astonished at this matter: how shall I have a child when I have no husband and am not unchaste? The angel said to her: what happens to you is not far-fetched for the Almighty God, who brings into being what He wills from nothing, so when He wants to bring something into being, He only says to it: \"Be\", and it is.",
+   "backTranslation": "Maryam said, astonished at this matter: how shall I have a child when I have no husband and am not unchaste? The angel said to her: what happens to you is not far-fetched for the Almighty God, who brings into being what He wills from nothing, so when He wants to bring something into being, He only says to it: (Kun), and it is.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    "3:47"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
