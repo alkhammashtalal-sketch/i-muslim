@@ -93,6 +93,8 @@ export const FORCE = [
   ['ولا يسأل سبحانه عما يفعل', 'quran:21:23'],
   ['علمهم ما لم يكونوا يعلمون', 'quran:2:151'],
   ['لا يعلمها إلا هو', 'quran:6:59'],
+  ['لم يتخذ صاحباً ولا ولداً', 'quran:72:3'],
+  ['ولا شريكاً في الملك، ولا ولياً من الذل', 'quran:17:111'],
   ['علّم الإنسان ما لم يكن يعلم', 'quran:96:5'],
   ['وهو بكل شيء عليم', 'quran:57:3', 'والباطن الذي ليس دونه شيء. وهو بكل شيء عليم'],
   ['ما من دابة في الأرض', 'quran:11:6'],
@@ -102,6 +104,9 @@ export const FORCE = [
   ['يريد بهم اليسر', 'quran:2:185'],
   ['فيخرجهم من الظلمات إلى النور', 'quran:2:257'],
   // an ayah the scholar quotes by «قال:», at any length (decisions-1.3, the Muyassar's «بقوله:»)
+  // «بل المعنى في هذه الآية»: 82:6 quoted with the scholar's «يا ابن آدم» inside it
+  ['ما غرك', 'quran:82:6', 'ما غرك يا ابن آدم بربك الكريم'],
+  ['بربك الكريم', 'quran:82:6', 'ما غرك يا ابن آدم بربك الكريم'],
   ['فَادْعُوهُ بِهَا', 'quran:7:180', 'ولذلك قال: فَادْعُوهُ بِهَا'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
