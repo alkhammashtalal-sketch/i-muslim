@@ -134,6 +134,13 @@ export const FORCE = [
   // language's 89.meaning.0 quotes HadeethEnc's human text of 3389 (en «The Master is Allah»), or keeps the Arabic with the
   // English beside it where the language has no row (decision 135 (ب))
   ['السيدُ الله', 'hadith:3389', 'فقال لهم صلى الله عليه وسلم: السيدُ الله'],
+  // the Russian review (as-Saʿdī's «الرحيم الذي وسعت رحمته كل شيء», 1.deep.2, 66.meaning.1, 66.easy.1's basis): 7:156's «ورحمتي
+  // وسعت كل شيء» said again with its person changed and its subject after the verb. A change of person does not cut a run
+  // (#114), and the one word between «وسعت» and «كل شيء» is the ayah's own subject naming its referent (#115 (ب)); the finder
+  // misses it as no three words stand in a row. The plain sentence of 66 («ورحمته وسعت كل شيء») is already 7:156's run
+  ['وسعت رحمته كل شيء', 'quran:7:156'],
+  // the same review (59.deep.1): «أن كرسيه وسع السماوات والأرض» is 2:255's «وسع كرسيه السماوات والأرض», its subject before the verb
+  ['كرسيه وسع السماوات والأرض', 'quran:2:255'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
