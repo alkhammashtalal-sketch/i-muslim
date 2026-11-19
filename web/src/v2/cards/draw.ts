@@ -1566,7 +1566,7 @@ function splitsOf(t: string, n: number): string[][] {
  *  shape's diameter inside its ring (./legible.ts inWell). From `from` px down to its least (`font` floors it there:
  *  the labels' 31 px, larger for a decorative face with small letters), on one line; then on two, again from `from`;
  *  where none fits, at its least on as many lines as the shape's width takes, never cut. */
-function wellText(ctx: CanvasRenderingContext2D, t: string, well: Well, font: (px: number) => string, from: number, color: string, dir: 'rtl' | 'ltr', role: string, dry = false, largest = false): { px: number; lines: string[]; fits: boolean } {
+function wellText(ctx: CanvasRenderingContext2D, t: string, well: Well, font: (px: number) => string, from: number, color: string, dir: 'rtl' | 'ltr', role: string, dry = false, largest = false, two2 = false): { px: number; lines: string[]; fits: boolean } {
   type At = { lines: string[]; xs: number[]; ys: number[]; box: Box }
   const place = (px: number, lines: string[]): At => {
     const f0 = font(px)
@@ -1606,7 +1606,7 @@ function wellText(ctx: CanvasRenderingContext2D, t: string, well: Well, font: (p
     }
     const one = at(1)
     const two = t.trim().includes(' ') ? at(2) : null
-    const pick = two && (!one || two.px >= one.px * 0.85) ? two : one
+    const pick = two && (two2 || !one || two.px >= one.px * 0.85) ? two : one
     if (pick) {
       got = pick.got
       px = pick.px
@@ -1745,7 +1745,8 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
   // a round's design: «مسلم» alone in the middle of the foot at 44 (add-on 0072-add199 §1, §3)
   const mid = look.align === 'center' || (!!look.round && !look.signSide)
   const sp = SIGN_PX
-  if (!closing) text(ctx, o.appName, mid ? cx : rtl ? L.x1 : L.x0, inkWithin(ctx, o.appName, mf(o.appName, sp), dir, L.footY, band.lo, band.hi), mf(o.appName, sp), P.app, mid ? 'center' : rtl ? 'right' : 'left', dir)
+  const sf = (t: string, px: number) => (look.signFace && katibehFor(t) ? fontIn(look.signFace, cpx(px), 'chrome') : mf(t, px))
+  if (!closing) text(ctx, o.appName, mid ? cx : rtl ? L.x1 : L.x0, inkWithin(ctx, o.appName, sf(o.appName, sp), dir, L.footY, band.lo, band.hi), sf(o.appName, sp), P.app, mid ? 'center' : rtl ? 'right' : 'left', dir)
 }
 
 /** A heading on the look's chip (a lapis cartouche in «النستعليق»), or as a plain line. The chip as large as the
@@ -2406,6 +2407,9 @@ export type HeroCfg = {
    *  the by-line and the source too (Amiri's narrow space in «الليل», add-on 0072-add193 §5) */
   wordSpacing?: number
   spaceAll?: boolean
+  /** the by-line's and the source's own spacing of words (a part of their size) */
+  byWS?: number
+  srcWS?: number
   /** from the reading side, the block from the box's top (add-on 0072-add197 §2: «البسيط»'s identity) */
   side?: boolean
   atTop?: boolean
@@ -2499,21 +2503,29 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
   c.sep?.(ctx, sepX, y + (c.sepH * k) / 2)
   y += c.sepH * k
   const all = spaced && c.spaceAll
+  const wsOf = (own: number | undefined, font: string) => {
+    const k = own ?? (all ? c.wordSpacing! : 0)
+    if ('wordSpacing' in ctx) ctx.wordSpacing = `${(k * pxIn(font)).toFixed(1)}px`
+  }
   if (plan.by.length) {
     y += plan.gapBy
-    if (all) ctx.wordSpacing = `${(c.wordSpacing! * pxIn(plan.byFont)).toFixed(1)}px`
+    wsOf(c.byWS, plan.byFont)
     draw(ctx, 'ref', plan.by, x, y + plan.byLh / 2, plan.byLh, plan.byFont, c.ink.by, align)
     y += plan.by.length * plan.byLh
   }
   y += plan.gapSrc
-  if (all) ctx.wordSpacing = `${(c.wordSpacing! * pxIn(plan.srcFont)).toFixed(1)}px`
+  wsOf(c.srcWS, plan.srcFont)
   draw(ctx, 'source', plan.src, x, y + plan.srcLh / 2, plan.srcLh, plan.srcFont, c.ink.src, align)
-  if (all) ctx.wordSpacing = ws
+  if ('wordSpacing' in ctx) ctx.wordSpacing = spaced ? ws : '0px'
   return y + plan.src.length * plan.srcLh
 }
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add201 §8-§12: three lines in Nastaliq at 84 with a line of 1.95 and the words .45 of the size apart
+  // («الخيرفاعمل» read as one word otherwise), the small star with a gold heart between two gold rules, the by-line in
+  // Nastaliq at 54 with its words .5 apart («عمروبن»), the source on two lines in Amiri; 32 px between the rule and the name
+  nastaliq: { max: 84, lines: [3, 4], fill: 0.66, lh: 1.95, byPx: 54, srcPx: 38, qFace: FACES.nastaliqB, byFace: FACES.nastaliq, srcFace: FACES.amiri, sepH: 110, gapBy: 0, gapSrc: 10, wordSpacing: 0.45, byWS: 0.5, srcWS: 0, ink: { quote: '#1f3a68', by: '#1f3a68', src: '#4b4a4a' } },
   // add-on 0072-add200 §12-§16: three lines of Amiri bold at 86 with a line of 1.55 («الخير» in the NR face), the palm's
   // crown between two hairlines, the by-line, the source on two lines
   oasis: { max: 86, lines: [3, 4], fill: 0.6, lh: 1.55, byPx: 44, srcPx: 38, qFace: FACES.amiriB, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 84, gapBy: 0, gapSrc: 6, wordSpacing: 0.12, ink: { quote: '#2f4a26', by: '#5a3418', src: '#4a5a3a' } },
@@ -3077,7 +3089,7 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
   const module = sq ? 7 : 9
   const qr = qrCount(o.storeUrl) * module
   const pad = (ms ? 4 : 2) * module
-  const MF = (t: string, px: number) => metaFont(d, t, px, deck.lang)
+  const MF = (t: string, px: number) => (d.look?.closeFace && katibehFor(t) ? fontIn(d.look.closeFace, px, 'chrome') : metaFont(d, t, px, deck.lang))
   // «حمّل «مسلم»» and «امسح الرمز لتحميل التطبيق» (add-on 0072-add180 §٣ 7) in as many lines as they take (two at most),
   // as large as the card's width holds them
   const width = W - 280
@@ -3249,7 +3261,7 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   const big = name ?? deck.title
   let size = R.size(fr)
   const band = lookBand(d, true)
-  const signFont = MF(o.appName, SIGN_PX)
+  const signFont = look.signFace && katibehFor(o.appName) ? fontIn(look.signFace, SIGN_PX, 'chrome') : MF(o.appName, SIGN_PX)
   const signY = inkWithin(ctx, o.appName, signFont, deck.dir, R.signY?.(fr) ?? L.footY, band.lo, band.hi)
   const kick = deck.kicker && !name ? deck.kicker : ''
   // the kicker on one line as large as the round's size, smaller to fit the card's width (a long one, «موسوعة الأحاديث
@@ -3266,7 +3278,7 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   // the emblem drawn on the measures' canvas first: whether its shape holds the title
   const probe = look.emblem(measureCtx(), cx - size / 2, cy - size / 2, size, fr, !!name).well
   if (!probe) return false
-  const fits = wellText(ctx, big, probe, (px) => TF(big, px), Math.round(R.title.from(size)), '', dirOfText(big), name ? 'name' : 'title', true, !name && !R.title.one).fits
+  const fits = wellText(ctx, big, probe, (px) => TF(big, px), Math.round(R.title.from(size)), '', dirOfText(big), name ? 'name' : 'title', true, !name && !R.title.one, !name && !!R.title.two).fits
   // a title its shape does not hold (a long hadith's): under the emblem and all it draws round it (its reach), the
   // emblem smaller to make the room, a star in its heart, as the covers before the rounds
   if (!fits && name) return false
@@ -3303,12 +3315,14 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
     inkY1 = cy + reach(size) + 30 + tFit.lines.length * lh
     ctx.font = MF(deck.title, tFit.px)
     inkW = Math.max(inkW, ...tFit.lines.map((l) => nrWidth(ctx, l)))
-  } else wellText(ctx, big, e.well!, (px) => TF(big, px), Math.round(R.title.from(size)), R.title.ink ?? e.color, dirOfText(big), name ? 'name' : 'title', false, !name && !R.title.one)
+  } else wellText(ctx, big, e.well!, (px) => TF(big, px), Math.round(R.title.from(size)), R.title.ink ?? e.color, dirOfText(big), name ? 'name' : 'title', false, !name && !R.title.one, !name && !!R.title.two)
   const kickY = R.kick.y && (!tFit || R.fixed) ? R.kick.y(fr) : cy - reach(size) - Math.max(0, R.kick.gap - (reach(size) - size / 2)) - (R.kick.px * 1.5) / 2
   if (kick && kickFit) {
     const klh = clearLh(kickFont, kickFit.lines, kickFit.px * Math.max(1.4, faceLh(kickFont)), 'center')
     // its first line clear of a story's band
-    const k0 = Math.max(kickY - ((kickFit.lines.length - 1) * klh) / 2, band.lo + kickFit.px * 0.8)
+    ctx.font = kickFont
+    ctx.direction = dirOfText(kick)
+    const k0 = Math.max(kickY - ((kickFit.lines.length - 1) * klh) / 2, band.lo + Math.max(kickFit.px * 0.8, ctx.measureText(kickFit.lines[0]).actualBoundingBoxAscent + 4))
     textLines(ctx, kickFit.lines, cx, k0, klh, kickFont, R.kick.ink ?? P.kicker, 'center', dirOfText(kick))
   }
   // the design's ornament round the cover's block once it is placed (add-on 0072-add193 §6: «الليل»'s stars), clear of

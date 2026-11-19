@@ -135,6 +135,10 @@ export type Look = {
   diamondFoot?: string
   /** «مسلم» at the text's side on the text cards (its cover's in the middle) */
   signSide?: boolean
+  /** «مسلم»'s face, and the closing card's lines', where the short lines' own would mislead (Nastaliq's quotation marks
+   *  part from the falling word: add-on 0072-add201 §14) */
+  signFace?: Face
+  closeFace?: Face
   /** the closing card's head as a text card's, the set's kicker for its heading */
   closeHead?: boolean
   /** an ornament drawn round a large saying once it is placed, clear of its ink's box (from its heading to its source) */
@@ -148,7 +152,7 @@ export type LookRound = {
   size: (f: Frame) => number
   cy?: (f: Frame) => number
   kick: { px: number; face?: Face; ink?: string; gap: number; y?: (f: Frame) => number }
-  title: { from: (size: number) => number; face?: Face; ink?: string; /** on one line where it fits */ one?: boolean }
+  title: { from: (size: number) => number; face?: Face; ink?: string; /** on one line where it fits */ one?: boolean; /** on two lines where it has two words */ two?: boolean }
   /** the emblem is the ground's (drawn by the scene): it stays at its place and size */
   fixed?: boolean
   /** the highest the cover's block may begin (under an arch's apex) */
