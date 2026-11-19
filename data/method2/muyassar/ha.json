@@ -347,6 +347,7 @@
    "backTranslation": "And those who believed in Allah and His messengers and made no distinction between any of them, those are the truthful whose belief is complete in what the Messengers came with, in conviction, word and deed, and the martyrs with their Lord have their abundant reward with Allah, and their great light on the Day of Resurrection, and those who disbelieved and denied Our proofs and arguments, those are the people of Jahim, so they have no reward and no light.",
    "glossaryTerms": [
     "m.allah",
+    "m.jahim",
     "m.qiyamah",
     "m.rabb",
     "m.rasul"
@@ -4241,6 +4242,7 @@
     "m.akhirah",
     "m.allah",
     "m.dunya",
+    "m.istithna",
     "m.rabb"
    ],
    "humanQuotes": [
@@ -4288,6 +4290,7 @@
     "m.akhirah",
     "m.allah",
     "m.dunya",
+    "m.istithna",
     "m.rabb"
    ],
    "humanQuotes": [
@@ -4335,6 +4338,7 @@
     "m.akhirah",
     "m.allah",
     "m.dunya",
+    "m.istithna",
     "m.rabb"
    ],
    "humanQuotes": [
@@ -4382,6 +4386,7 @@
     "m.akhirah",
     "m.allah",
     "m.dunya",
+    "m.istithna",
     "m.rabb"
    ],
    "humanQuotes": [
@@ -4429,6 +4434,7 @@
     "m.akhirah",
     "m.allah",
     "m.dunya",
+    "m.istithna",
     "m.rabb"
    ],
    "humanQuotes": [
@@ -4476,6 +4482,7 @@
     "m.akhirah",
     "m.allah",
     "m.dunya",
+    "m.istithna",
     "m.rabb"
    ],
    "humanQuotes": [
@@ -4523,6 +4530,7 @@
     "m.akhirah",
     "m.allah",
     "m.dunya",
+    "m.istithna",
     "m.rabb"
    ],
    "humanQuotes": [
@@ -5678,7 +5686,8 @@
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
-    "m.jahannam"
+    "m.jahannam",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -5701,7 +5710,8 @@
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
-    "m.jahannam"
+    "m.jahannam",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -5724,7 +5734,8 @@
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
-    "m.jahannam"
+    "m.jahannam",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -5747,7 +5758,8 @@
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
-    "m.jahannam"
+    "m.jahannam",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -5770,7 +5782,8 @@
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
-    "m.jahannam"
+    "m.jahannam",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -9144,6 +9157,7 @@
     "m.quran",
     "m.rabb",
     "m.salah",
+    "m.tahajjud",
     "m.zakah"
    ],
    "mark": "machine",
@@ -11889,7 +11903,8 @@
    ],
    "backTranslation": "And from the night humble yourself to your Lord, pray to Him, and perform night vigil for Him for a long time in it.",
    "glossaryTerms": [
-    "m.rabb"
+    "m.rabb",
+    "m.tahajjud"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -13672,7 +13687,9 @@
     "The mountains are blown away after their firmness, and become like a mirage."
    ],
    "backTranslation": "The mountains are blown away after their firmness, and become like a mirage.",
-   "glossaryTerms": [],
+   "glossaryTerms": [
+    "m.sarab"
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -16276,7 +16293,8 @@
    ],
    "backTranslation": "The faces of the people of bliss on that day are illuminated, joyful and delighted, and the faces of the people of Jahim are dark and blackened, covered by humiliation. Those described by this description are those who disbelieved in the blessings of Allah and denied His signs, and dared against His prohibitions with immorality and tyranny.",
    "glossaryTerms": [
-    "m.allah"
+    "m.allah",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -16297,7 +16315,8 @@
    ],
    "backTranslation": "The faces of the people of bliss on that day are illuminated, joyful and delighted, and the faces of the people of Jahim are dark and blackened, covered by humiliation. Those described by this description are those who disbelieved in the blessings of Allah and denied His signs, and dared against His prohibitions with immorality and tyranny.",
    "glossaryTerms": [
-    "m.allah"
+    "m.allah",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -16318,7 +16337,8 @@
    ],
    "backTranslation": "The faces of the people of bliss on that day are illuminated, joyful and delighted, and the faces of the people of Jahim are dark and blackened, covered by humiliation. Those described by this description are those who disbelieved in the blessings of Allah and denied His signs, and dared against His prohibitions with immorality and tyranny.",
    "glossaryTerms": [
-    "m.allah"
+    "m.allah",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -16339,7 +16359,8 @@
    ],
    "backTranslation": "The faces of the people of bliss on that day are illuminated, joyful and delighted, and the faces of the people of Jahim are dark and blackened, covered by humiliation. Those described by this description are those who disbelieved in the blessings of Allah and denied His signs, and dared against His prohibitions with immorality and tyranny.",
    "glossaryTerms": [
-    "m.allah"
+    "m.allah",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -16360,7 +16381,8 @@
    ],
    "backTranslation": "The faces of the people of bliss on that day are illuminated, joyful and delighted, and the faces of the people of Jahim are dark and blackened, covered by humiliation. Those described by this description are those who disbelieved in the blessings of Allah and denied His signs, and dared against His prohibitions with immorality and tyranny.",
    "glossaryTerms": [
-    "m.allah"
+    "m.allah",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -17424,7 +17446,8 @@
    "backTranslation": "And truly the wicked who fell short in the rights of Allah and the rights of His servants are in Jahim, its flame reaches them on the day of recompense, and they will not be absent from the punishment of Jahannam, neither by leaving nor by death.",
    "glossaryTerms": [
     "m.allah",
-    "m.jahannam"
+    "m.jahannam",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -17444,7 +17467,8 @@
    "backTranslation": "And truly the wicked who fell short in the rights of Allah and the rights of His servants are in Jahim, its flame reaches them on the day of recompense, and they will not be absent from the punishment of Jahannam, neither by leaving nor by death.",
    "glossaryTerms": [
     "m.allah",
-    "m.jahannam"
+    "m.jahannam",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -17464,7 +17488,8 @@
    "backTranslation": "And truly the wicked who fell short in the rights of Allah and the rights of His servants are in Jahim, its flame reaches them on the day of recompense, and they will not be absent from the punishment of Jahannam, neither by leaving nor by death.",
    "glossaryTerms": [
     "m.allah",
-    "m.jahannam"
+    "m.jahannam",
+    "m.jahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -20366,6 +20391,7 @@
    ],
    "backTranslation": "What you were told of in this surah is among what is established in meaning in the scrolls sent down before the Quran, namely “The scriptures of Abraham and Moses.” [87:19, in the Sahih International translation] peace be upon them both.",
    "glossaryTerms": [
+    "m.as",
     "m.ibrahim",
     "m.musa",
     "m.quran",
@@ -24646,6 +24672,7 @@
    ],
    "backTranslation": "And what has made you know, O Messenger, what this abyss is?",
    "glossaryTerms": [
+    "m.hawiya",
     "m.rasul"
    ],
    "mark": "machine",
@@ -24756,6 +24783,7 @@
    ],
    "backTranslation": "It is not fitting that abundance of wealth should distract you thus; if you knew with true knowledge, you would have desisted and hastened to save yourselves from destruction. You will surely see Jahim, then you will surely see it without doubt, then you will surely be asked on the Day of Resurrection about every kind of blessing.",
    "glossaryTerms": [
+    "m.jahim",
     "m.qiyamah"
    ],
    "mark": "machine",
@@ -24777,6 +24805,7 @@
    ],
    "backTranslation": "It is not fitting that abundance of wealth should distract you thus; if you knew with true knowledge, you would have desisted and hastened to save yourselves from destruction. You will surely see Jahim, then you will surely see it without doubt, then you will surely be asked on the Day of Resurrection about every kind of blessing.",
    "glossaryTerms": [
+    "m.jahim",
     "m.qiyamah"
    ],
    "mark": "machine",
@@ -24798,6 +24827,7 @@
    ],
    "backTranslation": "It is not fitting that abundance of wealth should distract you thus; if you knew with true knowledge, you would have desisted and hastened to save yourselves from destruction. You will surely see Jahim, then you will surely see it without doubt, then you will surely be asked on the Day of Resurrection about every kind of blessing.",
    "glossaryTerms": [
+    "m.jahim",
     "m.qiyamah"
    ],
    "mark": "machine",
@@ -24819,6 +24849,7 @@
    ],
    "backTranslation": "It is not fitting that abundance of wealth should distract you thus; if you knew with true knowledge, you would have desisted and hastened to save yourselves from destruction. You will surely see Jahim, then you will surely see it without doubt, then you will surely be asked on the Day of Resurrection about every kind of blessing.",
    "glossaryTerms": [
+    "m.jahim",
     "m.qiyamah"
    ],
    "mark": "machine",

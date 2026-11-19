@@ -2444,7 +2444,7 @@
   }
  },
  "muyassar": {
-  "about": "Item A1, batch 1 (decisions-1.3 #28): the recurring terms of al-Tafsir al-Muyassar as our method-2 translation into Hausa renders them every time (data/method2/muyassar/ha.json, checked by scripts/translate/check.mjs checkMuyassar). «render» is the form written; «forms» are its other inflections the checker accepts (plurals, adjectives, the grammatical case). A row where the Arabic word does not carry the term's sense (al-jannah as a garden, al-nar as an ordinary fire, «ربك» in a quoted saying) names the term in its «termExceptions» with the reason. Draft: status as the rows, until the independent review.",
+  "about": "Item A1, batch 1 (decisions-1.3 #28): the recurring terms of al-Tafsir al-Muyassar as our method-2 translation into Hausa renders them every time (data/method2/muyassar/ha.json, checked by scripts/translate/check.mjs checkMuyassar). «render» is the form written; «forms» are its other inflections the checker accepts (plurals, adjectives, the grammatical case). A row where the Arabic word does not carry the term's sense (al-jannah as a garden, al-nar as an ordinary fire, «ربك» in a quoted saying) names the term in its «termExceptions» with the reason. Draft: status as the rows, until the independent review. Review 01–09 (Opus, 2026-11-19): «attested» names the human Hausa source in our data (Gummi's QuranEnc meanings, HadeethEnc ha) that uses the term; a borrowed term enters only so. «retired» lists a form the drafts of batches 1–9 wrote and that no source of ours uses: still in «forms» so those drafts stay valid until their fixes land (as m.makkah's «Mekah» in ms, review 23), and never written in a new or fixed row.",
   "status": "draft",
   "reviewer": null,
   "terms": {
@@ -2495,9 +2495,23 @@
    },
    "m.as": {
     "ar": "عليه السلام",
+    "arForms": [
+     "عليهما السلام",
+     "عليهم السلام"
+    ],
     "translit": "ʿalayhi al-salām",
-    "render": "Alaihis salam",
-    "back": "peace be upon him"
+    "render": "amincin Allah ya tabbata a gare shi",
+    "forms": [
+     "amincin Allah ya tabbata a gare su",
+     "Alaihis salam",
+     "Alaihimas salam"
+    ],
+    "retired": [
+     "Alaihis salam",
+     "Alaihimas salam"
+    ],
+    "back": "peace be upon him (them)",
+    "attested": "Gummi's own wording (footnotes 16:102, 21:91; 7 times) and HadeethEnc ha (47 times, «… a gare su» 5 of them); «Alaihis salam» is in neither (review 01–09)"
    },
    "m.salah": {
     "ar": "الصلاة",
@@ -2678,7 +2692,8 @@
     "ar": "التوحيد",
     "translit": "al-tawḥīd",
     "render": "tauhidi",
-    "back": "the oneness of Allah (tawhid)"
+    "back": "the oneness of Allah (tawhid)",
+    "attested": "Gummi footnotes 1:7, 17:7 («tauhidi»), 20:83, 17:40 («tauhĩdi»); HadeethEnc ha 21 times (review 01–09)"
    },
    "m.malaikah": {
     "ar": "الملائكة",
@@ -2849,6 +2864,83 @@
     "translit": "subḥānahu wa taʿālā",
     "render": "Mai tsarki, Maɗaukaki",
     "back": "the Glorified, the Exalted"
+   },
+   "m.jahim": {
+    "ar": "الجحيم",
+    "arForms": [
+     "جحيم"
+    ],
+    "translit": "al-jaḥīm",
+    "render": "Jahĩm",
+    "forms": [
+     "Jahim"
+    ],
+    "back": "al-Jahim (the Blazing Fire)",
+    "attested": "Gummi 57:19, 69:31, 79:36, 81:12, 82:14, 102:6 (21 times) (review 01–09)"
+   },
+   "m.hawiya": {
+    "ar": "الهاوية",
+    "arForms": [
+     "هاوية"
+    ],
+    "translit": "al-hāwiyah",
+    "render": "Hãwiya",
+    "forms": [
+     "Hawiya"
+    ],
+    "back": "al-Hawiyah (the Abyss)",
+    "attested": "Gummi 101:9 «Hãwiya», footnote 15:44 «Alhãwiya» (review 01–09)"
+   },
+   "m.istithna": {
+    "ar": "الاستثناء",
+    "arForms": [
+     "تستثنون",
+     "يستثنون"
+    ],
+    "translit": "al-istithnāʾ",
+    "render": "tõgẽwa",
+    "forms": [
+     "togewa",
+     "istisna'i"
+    ],
+    "retired": [
+     "istisna'i"
+    ],
+    "back": "making the exception (saying «in shāʾ Allāh»)",
+    "attested": "Gummi 68:18 «bã su kõ tõgẽwa» for «ولا يستثنون»; «istisna'i» is in neither Gummi nor HadeethEnc ha (review 01–09)"
+   },
+   "m.tahajjud": {
+    "ar": "التهجد",
+    "arForms": [
+     "تهجد"
+    ],
+    "translit": "al-tahajjud",
+    "render": "tahajjudi",
+    "forms": [
+     "tahajjud"
+    ],
+    "retired": [
+     "tahajjud"
+    ],
+    "back": "the night prayer (tahajjud)",
+    "attested": "Gummi footnote 17:79 «tahajjudi»; HadeethEnc ha «tahajjudin»; the bare «tahajjud» is in neither (review 01–09)"
+   },
+   "m.sarab": {
+    "ar": "السراب",
+    "arForms": [
+     "سراب"
+    ],
+    "translit": "al-sarāb",
+    "render": "ƙawalwalniya",
+    "forms": [
+     "ƙawalwalniyã",
+     "ruɗin ido na hamada"
+    ],
+    "retired": [
+     "ruɗin ido na hamada"
+    ],
+    "back": "a mirage",
+    "attested": "Gummi 24:39 «ƙawalwalniyã» (and its footnote «ƙawalwalniyar»); «ruɗin ido na hamada» is in neither Gummi nor HadeethEnc ha (review 01–09)"
    }
   }
  }
