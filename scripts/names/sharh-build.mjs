@@ -11,7 +11,9 @@
 // `deep`), the key the screen already has when it draws the item:
 //   names[n]["easy.2"] = { tr, quotes: [{ kind, text, source }], basis?: { tr, quotes } }
 // `tr` has its quotes in place between « »: a `human` quote is a whole ayah in the app's ayah-meaning data (with its
-// translator in `translator`) or a span of HadeethEnc's text; an `arabic` one is the run kept in Arabic. `sources` gives the
+// translator in `translator`) or a span of HadeethEnc's text; an `arabic` one is the run kept in Arabic, with `en` (HadeethEnc's
+// English translation of those words, verbatim, decision 135 (ب)) beside it where the language has no human translation of them:
+// the screen shows it labelled as the English translation. `sources` gives the
 // scholars' and books' names in the language, for the line under each item. The screen marks every item «ترجمة آلية» and
 // keeps the Arabic beside it.
 import fs from 'node:fs'
@@ -24,7 +26,7 @@ const P = (...p) => path.join(ROOT, ...p)
 export const OUT_DIR = 'data/names-sharh'
 /** The BCP 47 tag of each language (shared/langs.ts), for the screens' lang attribute. */
 const TAG = { zh: 'zh-Hans', uz: 'uz-Cyrl', ku: 'ckb', tl: 'fil' }
-const quotesOf = (qs) => (qs ?? []).map((q) => ({ kind: q.kind, text: q.text, source: q.source, ...(q.translator ? { translator: q.translator } : {}) }))
+const quotesOf = (qs) => (qs ?? []).map((q) => ({ kind: q.kind, text: q.text, source: q.source, ...(q.translator ? { translator: q.translator } : {}), ...(q.en ? { en: q.en } : {}) }))
 
 /** One language's file for the app, or null when no item of it is reviewed. */
 export function webOf(lang) {

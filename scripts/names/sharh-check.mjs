@@ -168,10 +168,20 @@ export async function expand(lang, ar, draft) {
     let mark = `{${k + 1}}`
     if (m && r.kind === 'hadith') {
       mark = m[0]
-      const full = await hadithText(lang, r.id)
       const span = m[1].trim()
-      if (!full || !full.includes(span)) faults.push(`${mark}: not a verbatim span of HadeethEnc ${r.id} in ${lang}`)
-      else q = { kind: 'human', text: span, source: `hadith:${r.id}`, translator: 'HadeethEnc' }
+      if (span.startsWith('en:')) {
+        // decision 135 (ب): no human translation of the hadith's words in the language, so the words stay Arabic between « »
+        // and HadeethEnc's English translation of them goes beside, verbatim (the screen labels it the English translation)
+        const en = span.slice(3).trim()
+        const full = lang === 'en' ? null : await hadithText('en', r.id)
+        if (lang === 'en') faults.push(`${mark}: English is the language itself; use {k|span} or leave the run Arabic`)
+        else if (!full || !full.includes(en)) faults.push(`${mark}: not a verbatim span of HadeethEnc ${r.id} in English`)
+        else q.en = { text: en, source: `hadeethenc:${r.id}`, translator: 'HadeethEnc' }
+      } else {
+        const full = await hadithText(lang, r.id)
+        if (!full || !full.includes(span)) faults.push(`${mark}: not a verbatim span of HadeethEnc ${r.id} in ${lang}`)
+        else q = { kind: 'human', text: span, source: `hadith:${r.id}`, translator: 'HadeethEnc' }
+      }
     } else if (m) {
       mark = m[0]
       const h = await humanOf(lang, r.id)
@@ -239,6 +249,12 @@ export async function unitFaults(lang, id, unit, card) {
     if (!(typeof q.text === 'string' && q.text.trim() && (q.kind === 'human' || q.kind === 'arabic') && typeof q.source === 'string')) f.push(`${id}: a quote needs its text, its kind (human or arabic) and its source`)
     else if (!tr.includes(`«${q.text}»`)) f.push(`${id}: quote ${k + 1} is not in the translation between « »`)
     else if (q.kind === 'arabic' && (q.text !== r.text || !unit.ar.includes(q.text))) f.push(`${id}: an Arabic quote is not the run of the Arabic sentence`)
+    else if (q.kind === 'arabic' && q.en) {
+      // decision 135 (ب): the English translation beside a kept Arabic hadith run, a verbatim span of HadeethEnc's English text
+      const en = r.kind === 'hadith' && lang !== 'en' ? await hadithText('en', r.id) : null
+      if (!en) f.push(`${id}: an English translation beside the Arabic stands only for a hadith run, in a language other than English, with HadeethEnc's English`)
+      else if (!(q.en.text && q.en.source === `hadeethenc:${r.id}` && en.includes(q.en.text))) f.push(`${id}: the English translation is not a verbatim span of HadeethEnc ${r.id} in English`)
+    }
     else if (q.kind === 'human' && q.source.startsWith('hadith:')) {
       const full = await hadithText(lang, q.source.slice(7))
       if (r.kind !== 'hadith' || r.id !== q.source.slice(7)) f.push(`${id}: a human hadith quote stands for the hadith run of its number`)
