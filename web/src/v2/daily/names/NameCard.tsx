@@ -56,6 +56,9 @@ import { EvidenceSlot, NameSlot, nameHeard } from './name-card-listen'
 import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
 import { NameGloss, useNamesI18n } from './NameGloss'
+import { SharhTr, useNamesSharh } from './NameSharh'
+import { AnyRich } from '../../../anylang/AnyRich'
+import { sharhOf, type NamesSharhFile } from './name-sharh'
 import { NameBooks } from './NameBooks'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
@@ -440,7 +443,10 @@ function PairLine({ pair, home }: { pair: NamePair; home: boolean }) {
 
 /** One part of the quoted readings («المعنى», «قراءة ميسرة», «قراءة أعمق», add-on 0072-add157 §1.2): each sentence a
  *  scholar's words with their source, or a plain sentence of ours with the words it simplifies beside it. */
-function QuotedPart({ label, items, part }: { label: string; items: QuotedItem[]; part: string }) {
+function QuotedPart({ label, items, part, n, sharh }: { label: string; items: QuotedItem[]; part: string; n: number; sharh: { file: NamesSharhFile | null; lang: string } }) {
+  // The translation of each item in the reader's language, under the Arabic that stays as it is (add-on 0072-add178 §3.4);
+  // an item the reviewed file has no entry for keeps the Arabic alone. `i` is the item's place in its part, the file's key.
+  const tr = (i: number) => sharhOf(sharh.file, sharh.lang, n, part, i)
   return (
     <div className="nc-qpart" data-part={`quoted-${part}`} data-testid={`name-quoted-${part}`}>
       {/* The label is in the reader's language (NAME_DAY[lang]), so it takes the page's direction: forced RTL put
@@ -448,14 +454,26 @@ function QuotedPart({ label, items, part }: { label: string; items: QuotedItem[]
       <p className="nd-label nc-label">{label}</p>
       {items.map((it, i) =>
         it.kind === 'quote' ? (
-          it.quotes.map((q, k) => <Quote key={`${i}-${k}`} q={q} />)
+          it.quotes.map((q, k) => (
+            <Fragment key={`${i}-${k}`}>
+              <Quote q={q} />
+              {k === 0 && <SharhTr unit={tr(i)} file={sharh.file} lang={sharh.lang} q={q} />}
+              {k === 0 && <AnyRich route="names" id={`${n}.${part}.${i}`} />}
+            </Fragment>
+          ))
         ) : it.kind === 'simple' ? (
           <div key={i} className="nc-simple" data-part="simple">
             <p className="nc-simple-text" lang="ar" dir="rtl">
               {it.text}
             </p>
+            <SharhTr unit={tr(i)} file={sharh.file} lang={sharh.lang} />
+            <AnyRich route="names" id={`${n}.${part}.${i}`} />
             {it.quotes.map((q, k) => (
-              <Quote key={k} q={q} />
+              <Fragment key={k}>
+                <Quote q={q} />
+                {k === 0 && <SharhTr unit={tr(i)?.basis ?? null} file={sharh.file} lang={sharh.lang} q={q} />}
+                {k === 0 && <AnyRich route="names" id={`${n}.${part}.${i}.basis`} />}
+              </Fragment>
             ))}
           </div>
         ) : (
@@ -639,6 +657,7 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   const [focusFirst, setFocusFirst] = useState(false)
   const [cards, setCards] = useState(false)
   const gloss = useNamesI18n()
+  const sharh = useNamesSharh()
   // The set of cards from what the card shows (its sections in order), made once per opening.
   const deck = useMemo(() => (cards ? nameDeck(data, parts, lang, !!day) : null), [cards, data, parts, lang, day])
   const moreId = useId()
@@ -783,7 +802,7 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
                   <HadithBlock h={x.h} sep={eastern ? '✦' : '·'} />
                 </div>
               ) : x.kind === 'qpart' ? (
-                <QuotedPart key={`q${x.part}`} part={x.part} items={x.items} label={x.part === 'meaning' ? d.meaningLabel : x.part === 'easy' ? d.easyLabel : d.deepLabel} />
+                <QuotedPart key={`q${x.part}`} part={x.part} items={x.items} n={e.n} sharh={sharh} label={x.part === 'meaning' ? d.meaningLabel : x.part === 'easy' ? d.easyLabel : d.deepLabel} />
               ) : (
                 <Quote key={i} q={x.q} />
               ),

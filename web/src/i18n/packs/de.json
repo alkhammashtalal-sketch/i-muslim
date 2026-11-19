@@ -1886,7 +1886,9 @@
   "navLabel": "Die Namen Allahs",
   "pairedBy": "As-Sa‘di nennt die beiden Namen zusammen",
   "pairOpen": "Zu „{name}“",
-  "sharhInArabic": "Die Erklärung auf Arabisch"
+  "sharhInArabic": "Die Erklärung auf Arabisch",
+  "sharhEnglish": "Englische Übersetzung (HadeethEnc)",
+  "sharhBy": "Übersetzung: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkar des Fastens",
@@ -2306,8 +2308,8 @@
   "badgeNoTafsir": "Kein übersetzter Tafsir",
   "badgeSomeHadithAr": "Einige Hadithe auf Arabisch",
   "badgeHadithAr": "Hadithe auf Arabisch",
-  "legendLabel": "Was die Abzeichen bedeuten",
-  "legendFull": "Die Bedeutung des Verses und sein Tafsir, der Hadith und seine Erläuterung, alles in menschlicher Übersetzung.",
+  "legendLabel": "Abzeichen des Inhalts",
+  "legendFull": "Vollständiger Inhalt: die Bedeutung des Verses und sein Tafsir, der Hadith und seine Erläuterung, alles in menschlicher Übersetzung.",
   "legendNoTafsir": "Die Bedeutung des Verses und der Hadith in menschlicher Übersetzung; der Tafsir auf Arabisch, bis seine Übersetzung verfügbar ist.",
   "legendSomeHadithAr": "Noch nicht übersetzte Hadithe erscheinen auf Arabisch.",
   "legendHadithAr": "Die Hadithe sind auf Arabisch, bis ihre Übersetzung verfügbar ist.",

@@ -1766,7 +1766,9 @@
   "navLabel": "アッラーの御名",
   "pairedBy": "サアディーはこの二つの御名を対にして挙げています",
   "pairOpen": "「{name}」へ",
-  "sharhInArabic": "アラビア語の説明"
+  "sharhInArabic": "アラビア語の説明",
+  "sharhEnglish": "英語訳 (HadeethEnc)",
+  "sharhBy": "訳: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "斎戒のズィクル",
@@ -2180,8 +2182,8 @@
   "badgeNoTafsir": "翻訳されたタフスィールなし",
   "badgeSomeHadithAr": "一部のハディースはアラビア語",
   "badgeHadithAr": "ハディースはアラビア語",
-  "legendLabel": "バッジの意味",
-  "legendFull": "アーヤの意味とタフスィール、ハディースと解説が、すべて人による翻訳で。",
+  "legendLabel": "コンテンツのバッジ",
+  "legendFull": "コンテンツ完備：アーヤの意味とタフスィール、ハディースと解説が、すべて人による翻訳で。",
   "legendNoTafsir": "アーヤの意味とハディースは人による翻訳で。タフスィールは翻訳ができるまではアラビア語で。",
   "legendSomeHadithAr": "まだ翻訳されていないハディースはアラビア語で表示されます。",
   "legendHadithAr": "ハディースは翻訳ができるまではアラビア語です。",

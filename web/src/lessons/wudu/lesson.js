@@ -21,6 +21,7 @@ import { photoBlock } from '../photos.js'
 import { watchStepper } from '../stepper-fit.js'
 import { attachSwipe } from '../../paging/swipe.js'
 import { viewsBlock, viewsFor } from '../views.js'
+import { excerptId } from '../../anylang/rich-ids'
 // The companion (add-on 0071-add6, Talal 22 October 15:10): the first design drawn in code (companion.js), with feet,
 // fingers, the tawarruk and the feet close-up added in its own style. The Quaternius and VRM characters are no longer
 // used by this page; they stay in compare/ for comparison only.
@@ -49,6 +50,9 @@ const N = STEPS.length
 // the app's listen button under a text (add-on 0072-add14), in an element the app draws it into (../lesson-host.tsx):
 // an ayah by the reciter's recording, a text of ours or a translation in the device's voice; never an Arabic hadith
 const listen = (spec) => (opts.listen && !offscreen ? opts.listen(spec) : null)
+// a scholar's words in the reader's world language on request (decision 143 of 1.3), drawn by the app into an element it
+// gives (../lesson-host.tsx); only while a world language is the interface
+const rich = (id) => (opts.rich && !offscreen ? opts.rich({ id }) : null)
 const okText = (got) => (got && got.s === 'ok' ? got.text : null)
 // the ayah as its page of the Madinah mushaf, drawn by the app into an element it gives (../lesson-host.tsx; add-on
 // 0072-add167); the lesson's own text stays beside it out of sight, for the screen reader, the texts' check and the cards
@@ -447,6 +451,7 @@ function pronBlock(st) {
 function rulingQuote(r) {
   const t = T[state.lang]
   return h('div', { class: 'ruling' }, r.topic ? h('p', { class: 'topic', text: r.topic[state.lang] }) : null, h('p', { class: 'ar', lang: 'ar', dir: 'rtl', 'data-ref': `binbaz:${r.id}`, 'data-kind': 'excerpt', 'data-start': r.start, 'data-end': r.end, text: r.text }),
+    rich(excerptId({ src: 'binbaz', id: r.id, start: r.start, end: r.end })),
     h('p', { class: 'src' }, h('span', { text: t.rulingSrc(r.title) }), h('a', { href: r.url, target: '_blank', rel: 'noopener', text: t.openPage })))
 }
 function rulingBlock(st) {
@@ -461,7 +466,7 @@ function rulingBlock(st) {
       h('p', { class: 'topic', text: st.khilaf.topic[state.lang] }),
       h('p', { class: 'fixed', text: t.disputedText }),
       // the views as their scholars said them, with who said them and the links (add-on 0072-add157 §2, ../views.js)
-      viewsBlock(h, state.lang, viewsFor(st.khilaf.topic.ar), st.khilaf.texts.filter((x) => x.src === 'binbaz').map((x) => x.text), TR),
+      viewsBlock(h, state.lang, viewsFor(st.khilaf.topic.ar), st.khilaf.texts.filter((x) => x.src === 'binbaz').map((x) => x.text), TR, rich),
       // our data first, then sunnah.com and the Dorar link (add-on 0071-add10), then Ibn Baz's words
       ...st.khilaf.texts.filter((x) => x.src !== 'binbaz').map((x) => excerptBlock(x, 'how-item')),
       ...st.sunnah.filter((p) => p.place === 'khilaf').map(evItem),

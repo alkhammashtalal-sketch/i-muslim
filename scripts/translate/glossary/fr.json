@@ -1457,7 +1457,7 @@
     "قتادة بن ملحان"
    ],
    "translit": "Qatādah",
-   "render": "Qatadah",
+   "render": "Qatâda",
    "back": "Qatadah",
    "how": "transliteration"
   },
@@ -2143,6 +2143,135 @@
    "how": "transliteration",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Mujâhid",
+   "back": "Mujahid",
+   "how": "transliteration"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "aḍ-Ḍaḥḥāk",
+   "render": "ad-Dahhâk",
+   "back": "ad-Dahhak",
+   "how": "transliteration"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "Ikrima",
+   "back": "Ikrimah",
+   "how": "transliteration"
+  },
+  "name.wahb": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Wahb ibn Munabbih",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zayd",
+   "back": "Ibn Zayd",
+   "how": "transliteration"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "Ibn Kathîr",
+   "back": "Ibn Kathir",
+   "how": "transliteration"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ibn ʿUthaymîn",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration"
+  },
+  "name.matar": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Matar al-Warrâq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Saʿîd ibn Jubayr",
+   "back": "Said ibn Jubayr",
+   "how": "transliteration"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "as-Suddî",
+   "back": "as-Suddi",
+   "how": "transliteration"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "al-Aʿmash",
+   "back": "al-Amash",
+   "how": "transliteration"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "Abû Wâʾil",
+   "back": "Abu Wail",
+   "how": "transliteration"
+  },
+  "name.sadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "as-Saʿdî",
+   "back": "as-Sadi",
+   "how": "transliteration"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "aṭ-Ṭabarānī",
+   "render": "at-Tabarânî",
+   "back": "at-Tabarani",
+   "how": "transliteration"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Zacharie",
+   "back": "Zechariah",
+   "how": "French form, as Rachid Maach (QuranEnc) writes it"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "Abraham",
+   "back": "Abraham",
+   "how": "French form, as Rachid Maach (QuranEnc) writes it"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "Ismaël",
+   "back": "Ishmael",
+   "how": "French form, as Rachid Maach (QuranEnc) writes it"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Jacob",
+   "back": "Jacob",
+   "how": "French form, as Rachid Maach (QuranEnc) writes it"
   }
  },
  "templates": {

@@ -1,15 +1,19 @@
 // The any-language layer's routes (add-on 0072-add179 §1, add-on 0072-add181): one entry for worker/src/index.ts.
 //   GET  /api/anylang/ui        a world language's interface, part by part (ui.ts)
 //   POST /api/anylang/text      an explanation in a world language, on its first request (content.ts)
+//   POST /api/anylang/names     a name's explanation, item by item, with its ayah and hadith runs kept (rich.ts)
+//   POST /api/anylang/lessons   a scholar's words in a lesson, the same way (rich.ts)
+//   POST /api/anylang/adhkar    the scholars' note under a dhikr, the same way (rich.ts)
 //   POST /api/anylang/probe     the model quality test's door, in its local preview alone (probe.ts)
-// Before migration 0019 is applied the first two answer 200 with nothing made (status «capped»): the app shows the
+// Before migration 0019 is applied all but the probe answer 200 with nothing made (status «capped»): the app shows the
 // English, never an error.
 import type { Env } from '../index'
 import { handleText } from './content'
 import { handleProbe } from './probe'
+import { handleRich } from './rich'
 import { handleUi } from './ui'
 
 export async function handleAnylang(request: Request, env: Env, url: URL): Promise<Response | null> {
   if (!url.pathname.startsWith('/api/anylang/')) return null
-  return (await handleUi(request, env, url)) ?? (await handleText(request, env, url)) ?? (await handleProbe(request, env, url))
+  return (await handleUi(request, env, url)) ?? (await handleText(request, env, url)) ?? (await handleRich(request, env, url)) ?? (await handleProbe(request, env, url))
 }

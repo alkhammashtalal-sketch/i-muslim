@@ -1857,7 +1857,9 @@
   "navLabel": "Awọn Orukọ Allahu",
   "pairedBy": "Al-Saʿdi so awọn orukọ mejeeji pọ",
   "pairOpen": "Lọ si «{name}»",
-  "sharhInArabic": "Àlàyé ní èdè Lárúbáwá"
+  "sharhInArabic": "Àlàyé ní èdè Lárúbáwá",
+  "sharhEnglish": "Ìtúmọ̀ Gẹ̀ẹ́sì (HadeethEnc)",
+  "sharhBy": "Ìtúmọ̀: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Awọn iranti awẹ",
@@ -2271,8 +2273,8 @@
   "badgeNoTafsir": "Ko si tafsiri ti a tumọ",
   "badgeSomeHadithAr": "Awọn hadiisi kan ni ede Larubawa",
   "badgeHadithAr": "Awọn hadiisi ni ede Larubawa",
-  "legendLabel": "Ohun ti awọn ami tumọ si",
-  "legendFull": "Itumọ aaya ati tafsiri rẹ, hadiisi ati alaye rẹ, gbogbo rẹ ni itumọ eniyan.",
+  "legendLabel": "Awọn ami akoonu",
+  "legendFull": "Akoonu pipe: itumọ aaya ati tafsiri rẹ, hadiisi ati alaye rẹ, gbogbo rẹ ni itumọ eniyan.",
   "legendNoTafsir": "Itumọ aaya ati hadiisi ni itumọ eniyan; tafsiri ni ede Larubawa titi itumọ rẹ yoo fi wa.",
   "legendSomeHadithAr": "Awọn hadiisi ti a ko tii tumọ yoo han ni ede Larubawa.",
   "legendHadithAr": "Awọn hadiisi wa ni ede Larubawa titi itumọ wọn yoo fi wa.",

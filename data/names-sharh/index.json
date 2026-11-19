@@ -1,0 +1,21 @@
+{
+ "about": "The languages whose names screens show the full explanation (tier 3) in the reader’s language, with how many names are complete (scripts/names/sharh-build.mjs).",
+ "langs": {
+  "en": {
+   "names": 99,
+   "complete": 99
+  },
+  "id": {
+   "names": 99,
+   "complete": 99
+  },
+  "tr": {
+   "names": 99,
+   "complete": 97
+  },
+  "fr": {
+   "names": 99,
+   "complete": 99
+  }
+ }
+}

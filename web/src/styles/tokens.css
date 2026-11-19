@@ -31,6 +31,13 @@
   --chip: #ffffff;
   --green: #2f6b57;
   --green-bg: rgba(47, 107, 87, 0.09);
+  /* The language picker's two «complete» pills, told apart (decision 143 of 1.3): the content badge «كامل» of the first list
+   * keeps the green it was approved with (the same colours, so the locked list is unchanged), and the tier «كاملة» (with
+   * «مراجَعة») takes the azure. AA: #2f6b57 on its 9% tint over the card 5.5:1; #1e3a6b on its 8% tint 9.8:1. */
+  --lp-content-full: var(--green);
+  --lp-content-full-bg: var(--green-bg);
+  --lp-tier-full: var(--azure);
+  --lp-tier-full-bg: rgba(30, 58, 107, 0.08);
   --user: #e8eef8;
   --tint-gold: rgba(250, 226, 168, 0.95);
   --tint-blue: rgba(210, 224, 247, 0.95);

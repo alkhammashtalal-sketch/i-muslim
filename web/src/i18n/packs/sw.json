@@ -1827,7 +1827,9 @@
   "navLabel": "Majina ya Allah",
   "pairedBy": "As-Sa‘di huyataja majina haya mawili pamoja",
   "pairOpen": "Nenda kwa «{name}»",
-  "sharhInArabic": "Maelezo kwa Kiarabu"
+  "sharhInArabic": "Maelezo kwa Kiarabu",
+  "sharhEnglish": "Tafsiri ya Kiingereza (HadeethEnc)",
+  "sharhBy": "Tafsiri: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkari za funga",
@@ -2247,8 +2249,8 @@
   "badgeNoTafsir": "Bila tafsiri iliyotafsiriwa",
   "badgeSomeHadithAr": "Baadhi ya hadithi kwa Kiarabu",
   "badgeHadithAr": "Hadithi kwa Kiarabu",
-  "legendLabel": "Maana ya beji",
-  "legendFull": "Maana ya aya na tafsiri yake, hadithi na maelezo yake, vyote kwa tafsiri ya binadamu.",
+  "legendLabel": "Beji za maudhui",
+  "legendFull": "Maudhui kamili: maana ya aya na tafsiri yake, hadithi na maelezo yake, vyote kwa tafsiri ya binadamu.",
   "legendNoTafsir": "Maana ya aya na hadithi kwa tafsiri ya binadamu; tafsiri kwa Kiarabu hadi tafsiri yake ipatikane.",
   "legendSomeHadithAr": "Hadithi ambazo bado hazijatafsiriwa huonekana kwa Kiarabu.",
   "legendHadithAr": "Hadithi ziko kwa Kiarabu hadi tafsiri yake ipatikane.",

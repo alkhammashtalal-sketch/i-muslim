@@ -1319,7 +1319,7 @@
   "name.nazzal": {
    "ar": "النزال",
    "translit": "al-Nazzāl",
-   "render": "al-Nazzal",
+   "render": "Nezzâl",
    "back": "al-Nazzal",
    "how": "transliteration"
   },
@@ -1341,14 +1341,14 @@
   "name.muayqib": {
    "ar": "معيقيب",
    "translit": "Muʿayqīb",
-   "render": "Mu'ayqib",
+   "render": "Muaykîb",
    "back": "Mu'ayqib",
    "how": "transliteration"
   },
   "name.fadalah": {
    "ar": "فضالة",
    "translit": "Faḍālah",
-   "render": "Fadalah",
+   "render": "Fedâle",
    "back": "Fadalah",
    "how": "transliteration"
   },
@@ -1358,7 +1358,7 @@
     "أبي ثعلبة"
    ],
    "translit": "Abū Thaʿlabah",
-   "render": "Abu Tha'labah",
+   "render": "Ebû Sa'lebe",
    "back": "Abu Tha'labah",
    "how": "transliteration"
   },
@@ -1368,28 +1368,28 @@
     "أبي شريح"
    ],
    "translit": "Abū Shurayḥ",
-   "render": "Abu Shurayh",
+   "render": "Ebû Şüreyh",
    "back": "Abu Shurayh",
    "how": "transliteration"
   },
   "name.urwah": {
    "ar": "عروة البارقي",
    "translit": "ʿUrwah al-Bāriqī",
-   "render": "Urwah al-Bariqi",
+   "render": "Urve el-Bârikî",
    "back": "Urwah al-Bariqi",
    "how": "transliteration"
   },
   "name.bilal": {
    "ar": "بلال المزني",
    "translit": "Bilāl al-Muzanī",
-   "render": "Bilal al-Muzani",
+   "render": "Bilâl el-Müzenî",
    "back": "Bilal al-Muzani",
    "how": "transliteration"
   },
   "name.miqdad": {
    "ar": "المقداد",
    "translit": "al-Miqdād",
-   "render": "al-Miqdad",
+   "render": "Mikdâd",
    "back": "al-Miqdad",
    "how": "transliteration"
   },
@@ -1408,7 +1408,7 @@
   "name.jundub": {
    "ar": "جندب",
    "translit": "Jundub",
-   "render": "Jundub",
+   "render": "Cündüb",
    "back": "Jundub",
    "how": "transliteration"
   },
@@ -1424,7 +1424,7 @@
   "name.ashhali": {
    "ar": "الأشهلي",
    "translit": "al-Ashhalī",
-   "render": "al-Ashhali",
+   "render": "el-Eşhelî",
    "back": "al-Ashhali",
    "how": "transliteration"
   },
@@ -1446,14 +1446,14 @@
     "قتادة بن ملحان"
    ],
    "translit": "Qatādah",
-   "render": "Qatadah",
+   "render": "Katâde",
    "back": "Qatadah",
    "how": "transliteration"
   },
   "name.rabiah": {
    "ar": "ربيعة بن عامر",
    "translit": "Rabīʿah ibn ʿĀmir",
-   "render": "Rabi'ah ibn Amir",
+   "render": "Rebîa b. Âmir",
    "back": "Rabi'ah ibn Amir",
    "how": "transliteration"
   },
