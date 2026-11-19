@@ -3,8 +3,9 @@
 // verbatim, and the screens show it with its credit; a dhikr with no row shows nothing new.
 //   verbatim: each fixture row (data/samples/islamhouse-hisn/<code>.json) is the file's row letter for letter, and
 //     where the staged book text is on this machine (data/raw/staging-1.3/islamhouse-hisn, outside git) every row of
-//     the file is found in it, spaces folded (a PDF's line breaks, and its page footers where a paragraph runs over a
-//     page, are layout, not wording);
+//     the file is found in it, spaces and line breaks taken away (a PDF's line breaks, its page footers where a
+//     paragraph runs over a page, and the spacing the build takes from macOS PDFKit where pypdf broke a word — add-on
+//     0072-add177 §3أ — are layout, not wording);
 //   credit: the book's name in all 32 languages, the translator or publisher IslamHouse names, «IslamHouse», and the
 //     item's page on islamhouse.com; the source in data/sources.json with each language's version;
 //   nothing for the unmatched: every key is one of our entries, and a key with no row gives no row.
@@ -43,8 +44,24 @@ const KEYS = new Set<string>([
   ),
 ])
 
-/** Spaces folded, and a hyphen the PDF set apart from its word joined again, as the build joins a PDF's lines. */
-const fold = (s: string) => s.replace(/\s+/g, ' ').replace(/(\p{L}) -(\p{L})/gu, '$1-$2')
+/** Spaces and line breaks taken away: the letters alone, in their order. */
+const fold = (s: string) => s.replace(/\s+/g, '')
+/** add-on 0072-add177 §3أ: the row's letters as at most three runs of the book's, in order and close together (a
+ *  paragraph that runs over one or two pages, whose footnotes, page number and page mark sit between its parts, in
+ *  whatever form the edition writes them). */
+function inRuns(book: string, row: string, runs = 3, gap = 4000): boolean {
+  const go = (from: number, rest: string, left: number): boolean => {
+    if (!rest) return true
+    if (!left) return false
+    // the longest prefix of what is left found in the window, then the rest after it
+    for (let n = rest.length; n >= Math.min(15, rest.length); n--) {
+      const at = book.indexOf(rest.slice(0, n), from)
+      if (at >= 0 && (from === 0 || at - from <= gap)) return go(at + n, rest.slice(n), left - 1)
+    }
+    return false
+  }
+  return go(0, row, runs)
+}
 /** A PDF's text without its page footers: a footnote run (a line «1 …») to the page mark, and the page numbers. */
 function body(text: string) {
   const out: string[] = []
@@ -106,11 +123,21 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
       for (const r of s.rows) expect(fold(lines.slice(r.line - 1).join(' ')), `${f.lang} ${r.key} at line ${r.line}`).toContain(fold(r.text).slice(0, 24))
       for (const [k, row] of Object.entries(f.rows)) {
         const t = fold(row.text)
-        expect(plain.includes(t) || paged.includes(t), `${f.lang} ${k}`).toBe(true)
+        expect(plain.includes(t) || paged.includes(t) || inRuns(plain, t), `${f.lang} ${k}`).toBe(true)
       }
     }
     // the books are outside git: on a clean tree only the fixture is held
     expect(staged === 0 || staged === FILES.length).toBe(true)
+  })
+
+  it('keeps twin adhkar apart (add-on 0072-add177 §3أ: the skeleton match on a broken Arabic layer)', () => {
+    // the morning and evening wordings differ in a word or two (أصبحنا / أمسينا): never one translation for both
+    for (const f of FILES)
+      for (const id of ['3008', '5490']) {
+        const m = f.rows[`morning:${id}`]?.text
+        const e = f.rows[`evening:${id}`]?.text
+        if (m && e) expect(m, `${f.lang} ${id}`).not.toBe(e)
+      }
   })
 
   it('credits the book, its translator or publisher and IslamHouse, in every language', () => {

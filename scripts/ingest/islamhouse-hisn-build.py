@@ -140,6 +140,26 @@ def matches(entry_n, b):
     return (entry_n in n and len(entry_n) / len(n) >= 0.75) or (n in entry_n and len(n) / len(entry_n) >= 0.8)
 
 
+# add-on 0072-add177 §3أ/§4: a PDF whose Arabic text layer is broken in a known way (the shadda written as ه or ذ, a
+# final ya, a lam-alef, ra, ha, mim or jim dropped, hamza seats moved) is matched on the letters that layer keeps: the
+# same rule as matches() on both sides' «skeleton». The letters that tell twin adhkar apart stay (صبح / مسى, ذه / ذا are
+# kept apart by ص ب س ن ت ك ف ق ...). Checked on the four editions with a clean layer (it, tr, fr, ru): every skeleton
+# match there is the exact match where one exists, and the extra ones are the same dhikr with a spelling difference
+# (السموات/السماوات, «اللهم إني» / «اللهم») — worker/test/hisn-meanings-1.3.test.ts holds the twins apart.
+SKEL = re.compile(r'[هيىرحماأإآءئؤلجخذ]')
+
+
+def skel(n):
+    return SKEL.sub('', n)
+
+
+def skel_matches(entry_n, b):
+    es, s = skel(entry_n), b.get('s')
+    if not s or len(es) < 5 or len(entry_n) < 6:
+        return False
+    return (es in s and len(es) / len(s) >= 0.75) or (s in es and len(s) / len(es) >= 0.8)
+
+
 PAGE = re.compile(r'^\f?\[\[page \d+\]\]$')
 FOOT = re.compile(r'^\d{1,2}\s+(?!-)\S')
 
@@ -167,6 +187,90 @@ def pdf_quote(after_lines):
         out.append(l)
         if re.search(r'[»”"]\s*\d{0,2}\.?$', l) and (len(out) > 1 or len(l) > 2):
             return start, re.sub(r'(\w) -(\w)', r'\1-\2', ' '.join(out))
+    return None
+
+
+PNUM = re.compile(r'^\)?\(?\d{1,3}\)?\(?$')
+CLOSE = re.compile(r'([»”"」>\)\]]\s*(\(\d{1,2}\)|\d{1,2})?\s*[.。,]?|[.!?。]\s*(\(\d{1,2}\)|\d{1,2}))\s*$')
+OPEN = '«“"(「<{„'
+
+
+# the language's own small words, which a transliteration of Arabic does not have: a paragraph with fewer than one in
+# ten of them is the transliteration, not the translation
+LEX = {
+    'en': r'the|of|and|to|is|in|my|me|You|Your|from|with|who|for|all|there|be|by|on|us|our|O',
+    'es': r'de|que|y|en|el|los|las|del|por|con|para|es|mi|me|nos|te|tu|Tu|su|sus|un|una|Ti|Oh',
+    'id': r'yang|dan|aku|Engkau|dari|kepada|kami|dengan|tidak|ada|Ya|ini|itu|untuk|dalam|segala|bagi',
+    'tl': r'ang|ng|sa|na|at|mga|ako|Ikaw|Iyo|kay|ni|O|Niya|aking|kami|namin|ko|mo',
+    'sw': r'na|ya|wa|kwa|Mwenyezi|Mungu|Ewe|mimi|katika|kutoka|ni|za|la|yangu|yako|Wewe|zote',
+    'pt': r'de|que|e|o|a|os|as|do|da|em|por|com|para|é|meu|me|nos|Te|Tua|Teu|Ó|um|uma|Ti',
+    'so': r'iyo|waxaan|ee|ku|ka|oo|Ilaahow|Eebe|baan|aan|ay|u|kaa|kuu|leh|waa',
+    'ms': r'dan|yang|aku|Engkau|daripada|kepada|kami|dengan|tidak|ada|Ya|ini|itu|untuk|dalam|segala|bagi|Allah',
+}
+
+
+def lex_score(lang, t):
+    toks = re.findall(r"[^\W\d_]+", t)
+    if not toks:
+        return 0
+    rx = re.compile(r'^(?:' + LEX[lang] + r')$')
+    return sum(1 for x in toks if rx.match(x)) / len(toks)
+
+
+def pdf_para(cfg, lines, b, blocks_start, limit):
+    """add-on 0072-add177 §3أ: the paragraphs after a block, up to the next Arabic block, a page's footnotes and its
+    number left out. A paragraph opens on a line that starts with a space or an opening mark (the PDFs set each
+    paragraph's first line in by one space) and closes on a line that ends with a closing mark or a sentence end with
+    its footnote mark, or at a blank line. The translation is the first paragraph that is not the transliteration,
+    not a short lead-in and (where the edition has one) opens with an opening mark."""
+    # a paragraph runs over a page: the blank line, the page's footnotes, its mark and number between its two halves
+    # do not close it (the PDFs set the footnotes after a blank line, and the page number after the mark)
+    paras, cur, skip, j, seen, blank, paged = [], None, False, b['end'] + 1, 0, False, False
+    while j < len(lines) and seen < limit:
+        if j in blocks_start:
+            # the dhikr's own Arabic running over to the next page: passed over; another block ends the search
+            if paged and not paras:
+                j += 1
+                continue
+            break
+        raw = lines[j]; l = raw.strip(); j += 1
+        if PAGE.match(l):
+            skip = False; blank = False; paged = True
+            continue
+        if skip:
+            continue
+        if not l:
+            blank = blank or not paged
+            continue
+        seen += 1
+        if (cfg.get('foot') and re.match(cfg['foot'], l)) or (FOOT.match(l) and not re.match(cfg.get('numPrefix') or r'$^', l)):
+            skip = True; blank = False
+            continue
+        if PNUM.match(l):
+            continue
+        paged = False
+        if blank:
+            cur = None; blank = False
+        if cur is None or raw[:1] == ' ' or (l[:1] in OPEN and cfg.get('openStarts', True)) or (cfg.get('numPrefix') and re.match(cfg['numPrefix'], l)):
+            cur = {'start': j - 1, 'lines': [l]}; paras.append(cur)
+        else:
+            cur['lines'].append(l)
+        if re.search(cfg['close'], l) if cfg.get('close') else CLOSE.search(l):
+            cur = None
+    sep = cfg.get('sep', ' ')
+    # the translation is the first or second paragraph (after the transliteration); a later one is another text's
+    for p in paras[:cfg.get('maxPara', 2)]:
+        t = sep.join(p['lines'])
+        if sep == ' ':
+            t = re.sub(r'(\w) -(\w)', r'\1-\2', t)
+        head = re.sub(cfg.get('numPrefix') or r'$^', '', t).lstrip()
+        if translit_score(head) >= 0.3 or (head.endswith(':') and len(head) < 60):
+            continue
+        if cfg.get('open') and head[:1] not in cfg['open']:
+            continue
+        if cfg.get('lex') and lex_score(cfg['lex'], head) < 0.1:
+            continue
+        return p['start'], t
     return None
 
 
@@ -226,6 +330,20 @@ LANGS = {
     'fr': {'item': 2846930, 'file': 'risala_fr_hisnulmuslim.pdf', 'pick': 'pdf-quote', 'num': None, 'limit': 40, 'by': 'Message of The Two Holy Mosques'},
     # the Russian edition writes the transliteration after the translation, between slashes: left out
     'ru': {'item': 2846938, 'file': 'risala_ru-hisnul_muslim.pdf', 'pick': 'pdf-quote', 'num': None, 'limit': 40, 'tail': r'\s*/[^/]*/\s*\.?$', 'by': 'Послание Двух Святынь'},
+    # add-on 0072-add177 §3أ: the «Message of The Two Holy Mosques» editions whose Arabic text layer is broken (matched on
+    # its skeleton, above) and whose translation is the first paragraph after the transliteration (pdf_para)
+    'en': {'kit': True, 'lex': 'en', 'item': 2846907, 'file': 'risala_en_hisnulmuslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'by': 'Message of The Two Holy Mosques'},
+    'es': {'kit': True, 'lex': 'es', 'item': 2846934, 'file': 'risala_es_hisnul_muslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'by': 'Message of The Two Holy Mosques'},
+    'id': {'kit': True, 'lex': 'id', 'item': 2846946, 'file': 'risala_id_hisnulmuslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'num': None, 'by': 'Message of The Two Holy Mosques'},
+    'tl': {'kit': True, 'lex': 'tl', 'item': 2846945, 'file': 'risala_tl_hisnulmuslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'by': 'Message of The Two Holy Mosques'},
+    'sw': {'kit': True, 'lex': 'sw', 'item': 2846929, 'file': 'risala_sw_hisnulmuslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'reverse': True, 'open': OPEN, 'num': None, 'by': 'Message of The Two Holy Mosques'},
+    'am': {'kit': True, 'item': 2846941, 'file': 'risala_am_hisnulmuslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'by': 'Message of The Two Holy Mosques'},
+    # add-on 0072-add177 §3أ: other editions with a text layer
+    'pt': {'kit': True, 'lex': 'pt', 'maxPara': 3, 'item': 344717, 'file': 'pt-fortificac-o-do-muculmano.pdf', 'pick': 'pdf-para', 'skeleton': True, 'numPrefix': r'^\d{1,3}\.\s*', 'foot': r'^\d{1,2}\.\s+(\S.*\d/\d|(Al-|Attirmidhi|Abu |Ahmad|Ibn |Muslim|An-|At-|As-|Ad-|Ash-|Malik|Bukhari|Veja))', 'openStarts': False, 'open': OPEN, 'num': None},
+    'ja': {'kit': True, 'item': 45218, 'file': 'ja_Hisn_Almuslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'open': '「', 'sep': '', 'ratio': (0.15, 2.5), 'num': None},
+    'so': {'kit': True, 'lex': 'so', 'item': 380108, 'file': 'so_Xisnul_Muslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'open': '<“"', 'num': None},
+    'ms': {'kit': True, 'lex': 'ms', 'item': 1121, 'file': 'ms-invocations.pdf', 'pick': 'pdf-para', 'skeleton': True, 'num': None,
+           'close': r'\(\d{1,2}\)\s*$', 'numPrefix': r'^\d{1,3}-\(\d{1,3}\)', 'openStarts': False},
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }
 
@@ -289,33 +407,112 @@ def arabic_original():
 AR_MAP = {}
 
 
+KIT = {}
+
+
+def respace(path, text):
+    """The same letters with PDFKit's spacing (scripts/ingest/pdfkit-text.swift, <file>.kit.txt beside the book): a
+    word pypdf broke («My L ord») is whole again. Only where the paragraph's letters, spaces and line breaks taken away,
+    are a run of the PDFKit text letter for letter; otherwise the text stays as pypdf gave it."""
+    kp = path + '.kit.txt'
+    if not os.path.exists(kp):
+        return text
+    if kp not in KIT:
+        kit = open(kp).read()
+        idx = [i for i, c in enumerate(kit) if not c.isspace()]
+        KIT[kp] = (kit, idx, ''.join(kit[i] for i in idx))
+    kit, idx, flat = KIT[kp]
+    key = re.sub(r'\s+', '', text)
+    pos = flat.find(key) if key else -1
+    if pos < 0:
+        return text
+    out = re.sub(r'\s+', ' ', kit[idx[pos]:idx[pos + len(key) - 1] + 1])
+    return out if re.sub(r'\s+', '', out) == key else text
+
+
+LABEL = re.compile(r'^["“]?(Tafsiri|Yaani|Maana|ትርጉም)\s*[:፡,]\s*')
+
+
+def clean(cfg, raw):
+    """strip_wrap, and for add-on 0072-add177's editions: the edition's own numbering before the paragraph, its
+    «Translation:» / «Meaning:» label (Swahili «Tafsiri:», «Yaani:», Amharic «ትርጉም፡»), a footnote mark glued to its
+    last word (the text ends before it), and an opening mark the paragraph never closes. Layout, not wording."""
+    t = raw.strip()
+    if cfg.get('numPrefix'):
+        t = re.sub(cfg['numPrefix'], '', t).strip()
+    for _ in range(2):
+        if cfg['pick'] == 'pdf-para':
+            t = LABEL.sub('', t)
+            t = re.sub(r'\s*\(\d{1,2}\)\s*\.?$', '', t)
+            t = re.sub(r'(?<=[^\d\s(])\d{1,2}\s*\.?$', '', t).strip()
+            t = re.sub(r'(?<=[»”"\)\.!?])\s*\d{1,2}["”»]?\s*\.?$', '', t).strip()
+        t = strip_wrap(t)
+        for a, z in (('«', '»'), ('“', '”'), ('(', ')'), ('「', '」'), ('<', '>'), ('{', '}')):
+            if t.startswith(a) and z not in t:
+                t = t[1:].strip()
+            if t.endswith(z) and a not in t:
+                t = t[:-1].strip()
+        if cfg['pick'] == 'pdf-para':
+            t = re.sub(r'^<>\s*|\s*>>\s*\.?$', '', t).strip()
+        # a paragraph the edition sets in brackets or quotation marks as a whole, with the full stop after them
+        m = re.fullmatch(r'[(«“"]([^()«»“”"]*)[)»”"]+\s*[.,]?', t)
+        if m:
+            t = m.group(1).strip()
+        if t[:1] == '"' and t.count('"') == 1:
+            t = t[1:].strip()
+        if t[-1:] == '"' and t.count('"') == 1:
+            t = t[:-1].strip()
+    return t
+
+
 def build(lang, cfg, E, dump=False):
     src = os.path.join(STAGE, lang, cfg['file'] + '.txt')
     lines = open(src).read().split('\n')
+    if cfg.get('reverse'):
+        # the Swahili edition's text layer writes each Arabic line backwards (visual order): read it the right way
+        lines = [l[::-1] if is_arabic_line(l) else l for l in lines]
     blocks = blocks_of(lines, cfg.get('harakat', False), cfg.get('join', True))
+    for b in blocks:
+        b['s'] = skel(b['n'])
     starts = {i for b in blocks for i in range(b['start'], b['end'] + 1)}
     rows, misses = {}, Counter()
     for e in E:
         en = norm(e['ar'])
         hits = [b for b in blocks if matches(en, b)]
+        how = 'n'
+        if not hits and cfg.get('skeleton'):
+            hits = [b for b in blocks if skel_matches(en, b)]
+            how = 's'
         if not hits:
             misses['no Arabic block'] += 1
             continue
         got = []
         for b in hits:
-            t = pick_translation(cfg, following(lines, b, starts, limit=cfg.get('limit', 12)))
+            if cfg['pick'] == 'pdf-para':
+                t = pdf_para(cfg, lines, b, starts, cfg.get('limit', 40))
+            else:
+                t = pick_translation(cfg, following(lines, b, starts, limit=cfg.get('limit', 12)))
             got.append((b, t))
-        texts = {strip_wrap(t[1]) if t else None for _, t in got}
+        texts = {clean(cfg, t[1]) if t else None for _, t in got}
         if None in texts:
             misses['no translation paragraph'] += 1
             continue
-        if len(texts) > 1 or len({b['n'] for b, _ in got}) > 1:
+        if len(texts) > 1 or len({b[how] for b, _ in got}) > 1:
             misses['more than one block'] += 1
             if dump:
                 print('  AMBIG', e['key'], [(b['start'], t[0]) for b, t in got])
             continue
         b, (j, raw) = got[0]
-        text = strip_wrap(raw)
+        text = clean(cfg, raw)
+        if cfg.get('kit'):
+            text = respace(os.path.join(STAGE, lang, cfg['file']), text)
+            # a hyphen at a line's end is the word's own («kesalahan-kesalahanku»): the line break is not a space
+            text = re.sub(r'(\w)- (\w)', r'\1-\2', text)
+        if cfg.get('sep') == '':
+            # Japanese has no spaces between words: a line break is none, and the paragraph's 「」 are its quotation
+            text = re.sub(r'\s+(?=[\u3000-\u9fff\uff00-\uffef①-⑳])|(?<=[\u3000-\u9fff\uff00-\uffef①-⑳])\s+', '', text)
+            m = re.fullmatch(r'「([^「」]*)」', text)
+            text = (m.group(1) if m else text).strip()
         if len(text) < 3:
             misses['empty'] += 1
             continue
@@ -331,7 +528,8 @@ def build(lang, cfg, E, dump=False):
         # a transliteration taken for the translation, or a paragraph far longer or shorter than the dhikr (another
         # dhikr's): not taken
         ratio = len(text) / max(1, len(e['ar']))
-        if (cfg['pick'] in ('after-translit', 'second', 'quoted', 'pdf-quote') and translit_score(text) >= 0.3) or not 0.4 <= ratio <= 5:
+        lo, hi = cfg.get('ratio', (0.4, 5))
+        if (cfg['pick'] in ('after-translit', 'second', 'quoted', 'pdf-quote', 'pdf-para') and translit_score(text) >= 0.3) or not lo <= ratio <= hi:
             misses['not the translation (length or transliteration)'] += 1
             if dump:
                 print('  REJECT', e['key'], round(ratio, 1), text[:160])
