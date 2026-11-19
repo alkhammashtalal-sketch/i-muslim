@@ -6995,8 +6995,33 @@
    }
   },
   "95": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«وهو وتر», iaitu: Allah itu esa tiada sekutu bagi-Nya; Dia «يحب الوتر», bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وهو وتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He is One",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      },
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -7004,6 +7029,36 @@
      "tr": "Al-Witr ialah Yang Esa yang tiada sekutu bagi-Nya.",
      "basis": {
       "tr": "iaitu: Allah itu esa tiada sekutu bagi-Nya"
+     }
+    },
+    "easy.1": {
+     "tr": "Dan Dia «يحب الوتر» dalam banyak amalan dan ketaatan.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "basis": {
+      "tr": "Dia «يحب الوتر», bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "يحب الوتر",
+        "source": "hadith:10416",
+        "en": {
+         "text": "He loves odd numbers",
+         "source": "hadeethenc:10416",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      }
     },
     "easy.2": {

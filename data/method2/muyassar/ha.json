@@ -10,6 +10,354 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:37:23",
+   "ar": "ويقال للملائكة: اجمَعُوا الذين كفروا بالله ونظراءهم وآلهتهم التي كانوا يعبدونها من دون الله، فسوقوهم سوقًا عنيفًا إلى جهنم.",
+   "sentences": [
+    "Kuma anã cẽwa ga mala'iku: Ku tãra waɗanda suka kãfirta da Allah, da makwabtansu, da gumãkansu waɗanda suka kasance sunã bautãwa baicin Allah, sai ku kõra su da tsananin kõri zuwa Jahannama."
+   ],
+   "text": "Kuma anã cẽwa ga mala'iku: Ku tãra waɗanda suka kãfirta da Allah, da makwabtansu, da gumãkansu waɗanda suka kasance sunã bautãwa baicin Allah, sai ku kõra su da tsananin kõri zuwa Jahannama.",
+   "backSentences": [
+    "And it is said to the angels: Gather those who disbelieved in Allah, and their peers, and their gods that they used to worship besides Allah, and drive them with a harsh driving to Jahannam."
+   ],
+   "backTranslation": "And it is said to the angels: Gather those who disbelieved in Allah, and their peers, and their gods that they used to worship besides Allah, and drive them with a harsh driving to Jahannam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:24",
+   "ar": "واحبسوهم قبل أن يصلوا إلى جهنم؛ إنهم مسؤولون عن أعمالهم وأقوالهم التي صدرت عنهم في الدنيا، مساءلة إنكار عليهم وتبكيت لهم.",
+   "sentences": [
+    "Ku tsayar da su kãfin su isa zuwa Jahannama;",
+    "dõmin lalle sũ, anã tambayar su game da ayyukansu da maganganunsu waɗanda suka fita daga gare su a dũniya, tambayar ƙin yarda a kansu da kuma tsãwatarwa a gare su."
+   ],
+   "text": "Ku tsayar da su kãfin su isa zuwa Jahannama; dõmin lalle sũ, anã tambayar su game da ayyukansu da maganganunsu waɗanda suka fita daga gare su a dũniya, tambayar ƙin yarda a kansu da kuma tsãwatarwa a gare su.",
+   "backSentences": [
+    "Detain them before they reach Jahannam;",
+    "for indeed they are asked about their deeds and their sayings that came from them in the world, a questioning of rejection against them and of rebuke to them."
+   ],
+   "backTranslation": "Detain them before they reach Jahannam; for indeed they are asked about their deeds and their sayings that came from them in the world, a questioning of rejection against them and of rebuke to them.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:25",
+   "ar": "ويقال لهم توبيخًا: ما لكم لا ينصر بعضكم بعضًا؟",
+   "sentences": [
+    "Kuma anã cẽwa musu, anã tsãwatarwa: Me ya sãme ku, sãshenku bã ya taimakon sãshe?"
+   ],
+   "text": "Kuma anã cẽwa musu, anã tsãwatarwa: Me ya sãme ku, sãshenku bã ya taimakon sãshe?",
+   "backSentences": [
+    "And it is said to them, in rebuke: What is the matter with you, that some of you do not help others?"
+   ],
+   "backTranslation": "And it is said to them, in rebuke: What is the matter with you, that some of you do not help others?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:26",
+   "ar": "بل هم اليوم منقادون لأمر الله، لا يخالفونه ولا يحيدون عنه، غير منتصرين لأنفسهم.",
+   "sentences": [
+    "Ã'a, sũ a yau, mãsu biyayya ne ga umurnin Allah, bã sa sãɓã masa, kuma bã sa karkacẽwa daga gare shi, bã mãsu taimakon kansu ba."
+   ],
+   "text": "Ã'a, sũ a yau, mãsu biyayya ne ga umurnin Allah, bã sa sãɓã masa, kuma bã sa karkacẽwa daga gare shi, bã mãsu taimakon kansu ba.",
+   "backSentences": [
+    "Rather, today they are submissive to Allah's command, they do not oppose it and do not turn away from it, not helping themselves."
+   ],
+   "backTranslation": "Rather, today they are submissive to Allah's command, they do not oppose it and do not turn away from it, not helping themselves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:27",
+   "ar": "وأقبل بعض الكفار على بعض يتلاومون ويتخاصمون.",
+   "sentences": [
+    "Kuma sãshen kãfirai ya fuskanta ga sãshe, sunã zargin jũna, kuma sunã jãyayya."
+   ],
+   "text": "Kuma sãshen kãfirai ya fuskanta ga sãshe, sunã zargin jũna, kuma sunã jãyayya.",
+   "backSentences": [
+    "And some of the disbelievers turned to others, blaming one another and disputing."
+   ],
+   "backTranslation": "And some of the disbelievers turned to others, blaming one another and disputing.",
+   "glossaryTerms": [
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:28",
+   "ar": "قال الأتباع للمتبوعين: إنكم كنتم تأتوننا من قِبَل الدين والحق، فتهوِّنون علينا أمر الشريعة، وتُنَفِّروننا عنها، وتزينون لنا الضلال.",
+   "sentences": [
+    "Mabiya suka ce wa waɗanda aka bi: Lalle kũ, kun kasance kunã zuwa gare mu daga ɓangaren addini da gaskiya, sai ku sauƙaƙe mana al'amarin shari'a, kuma ku sa mu ƙyãma ta, kuma ku ƙawata mana ɓata."
+   ],
+   "text": "Mabiya suka ce wa waɗanda aka bi: Lalle kũ, kun kasance kunã zuwa gare mu daga ɓangaren addini da gaskiya, sai ku sauƙaƙe mana al'amarin shari'a, kuma ku sa mu ƙyãma ta, kuma ku ƙawata mana ɓata.",
+   "backSentences": [
+    "The followers said to those they followed: Indeed you used to come to us from the side of religion and truth, and make light for us the matter of the law, and make us shun it, and adorn error for us."
+   ],
+   "backTranslation": "The followers said to those they followed: Indeed you used to come to us from the side of religion and truth, and make light for us the matter of the law, and make us shun it, and adorn error for us.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:29",
+   "ar": "قال المتبوعون للتابعين: ما الأمر كما تزعمون، بل كانت قلوبكم منكرة للإيمان، قابلة للكفر والعصيان.",
+   "sentences": [
+    "Waɗanda aka bi suka ce wa mabiya: Al'amari bã haka yake ba kamar yadda kuke riyãwa, ã'a, zukãtanku sun kasance mãsu musun ĩmãni, mãsu karɓar kãfirci da sãɓo."
+   ],
+   "text": "Waɗanda aka bi suka ce wa mabiya: Al'amari bã haka yake ba kamar yadda kuke riyãwa, ã'a, zukãtanku sun kasance mãsu musun ĩmãni, mãsu karɓar kãfirci da sãɓo.",
+   "backSentences": [
+    "Those who were followed said to the followers: The matter is not as you claim, rather your hearts were denying of faith, receptive to disbelief and disobedience."
+   ],
+   "backTranslation": "Those who were followed said to the followers: The matter is not as you claim, rather your hearts were denying of faith, receptive to disbelief and disobedience.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:30",
+   "ar": "وما كان لنا عليكم من حجة أو قوَّة، فنصدكم بها عن الإيمان، بل كنتم -أيها المشركون- قومًا طاغين متجاوزين للحق.",
+   "sentences": [
+    "Kuma wata hujja ko ƙarfi bai kasance ba gare mu a kanku, dõmin mu hana ku daga ĩmãni da ita, ã'a, kun kasance – yã ku mushirikai – mutãne mãsu ɓarna, mãsu kẽtare gaskiya."
+   ],
+   "text": "Kuma wata hujja ko ƙarfi bai kasance ba gare mu a kanku, dõmin mu hana ku daga ĩmãni da ita, ã'a, kun kasance – yã ku mushirikai – mutãne mãsu ɓarna, mãsu kẽtare gaskiya.",
+   "backSentences": [
+    "And there was no argument or power for us over you, by which we would turn you away from faith, rather you were – O polytheists – a people transgressing, exceeding the truth."
+   ],
+   "backTranslation": "And there was no argument or power for us over you, by which we would turn you away from faith, rather you were – O polytheists – a people transgressing, exceeding the truth.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:31",
+   "ar": "فلزِمَنا جميعًا وعيد ربنا، إنا لذائقو العذاب، نحن وأنتم، بما قدمنا من ذنوبنا ومعاصينا في الدنيا.",
+   "sentences": [
+    "Sai tsõratarwar Ubangijinmu ta wajaba a kanmu gabã ɗaya, lalle mũ, haƙĩƙa mãsu ɗanɗana azãba ne, mũ da ku, sabõda abin da muka gabatar na zunubanmu da sãɓon da muka yi a dũniya."
+   ],
+   "text": "Sai tsõratarwar Ubangijinmu ta wajaba a kanmu gabã ɗaya, lalle mũ, haƙĩƙa mãsu ɗanɗana azãba ne, mũ da ku, sabõda abin da muka gabatar na zunubanmu da sãɓon da muka yi a dũniya.",
+   "backSentences": [
+    "So the threat of our Lord became binding on all of us, indeed we will surely taste the torment, we and you, because of what we put forward of our sins and our disobedience in the world."
+   ],
+   "backTranslation": "So the threat of our Lord became binding on all of us, indeed we will surely taste the torment, we and you, because of what we put forward of our sins and our disobedience in the world.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:32",
+   "ar": "فأضللناكم عن سبيل الله والإيمان به، إنا كنا ضالين من قبلكم، فهلكنا؛ بسبب كفرنا، وأهلكناكم معنا.",
+   "sentences": [
+    "Sai muka ɓatar da ku daga hanyar Allah da ĩmãni gare Shi, lalle mũ, mun kasance ɓatattu a gabãninku, sai muka halaka;",
+    "sabõda kãfirta da muka yi, kuma muka halakar da ku tãre da mu."
+   ],
+   "text": "Sai muka ɓatar da ku daga hanyar Allah da ĩmãni gare Shi, lalle mũ, mun kasance ɓatattu a gabãninku, sai muka halaka; sabõda kãfirta da muka yi, kuma muka halakar da ku tãre da mu.",
+   "backSentences": [
+    "So we led you astray from the way of Allah and faith in Him, indeed we were astray before you, so we perished;",
+    "because of our disbelief, and we destroyed you with us."
+   ],
+   "backTranslation": "So we led you astray from the way of Allah and faith in Him, indeed we were astray before you, so we perished; because of our disbelief, and we destroyed you with us.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:33",
+   "ar": "فإن الأتباع والمتبوعين مشتركون يوم القيامة في العذاب، كما اشتركوا في الدنيا في معصية الله.",
+   "sentences": [
+    "To, lalle mabiya da waɗanda aka bi, sunã tãrayya a Rãnar Ƙiyãma a cikin azãba, kamar yadda suka yi tãrayya a dũniya a cikin sãɓon Allah."
+   ],
+   "text": "To, lalle mabiya da waɗanda aka bi, sunã tãrayya a Rãnar Ƙiyãma a cikin azãba, kamar yadda suka yi tãrayya a dũniya a cikin sãɓon Allah.",
+   "backSentences": [
+    "So indeed the followers and those followed share in the torment on the Day of Resurrection, as they shared in the world in disobedience to Allah."
+   ],
+   "backTranslation": "So indeed the followers and those followed share in the torment on the Day of Resurrection, as they shared in the world in disobedience to Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:34",
+   "ar": "إنا هكذا نفعل بالذين اختاروا معاصي الله في الدنيا على طاعته، فنذيقهم العذاب الأليم.",
+   "sentences": [
+    "Lalle Mũ, haka Muke aikatãwa game da waɗanda suka zãɓi sãɓon Allah a dũniya a kan ɗã'a gare Shi, sai Mu ɗanɗana musu azãba mai raɗaɗi."
+   ],
+   "text": "Lalle Mũ, haka Muke aikatãwa game da waɗanda suka zãɓi sãɓon Allah a dũniya a kan ɗã'a gare Shi, sai Mu ɗanɗana musu azãba mai raɗaɗi.",
+   "backSentences": [
+    "Indeed We, thus We do with those who chose disobedience to Allah in the world over obedience to Him, so We make them taste the painful torment."
+   ],
+   "backTranslation": "Indeed We, thus We do with those who chose disobedience to Allah in the world over obedience to Him, so We make them taste the painful torment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:35",
+   "ar": "إن أولئك المشركين كانوا في الدنيا إذا قيل لهم: لا إله إلا الله، ودعوا إليها، وأُمروا بترك ما ينافيها، يستكبرون عنها وعلى من جاء بها.",
+   "sentences": [
+    "Lalle waɗannan mushirikai sun kasance a dũniya, (idha qila lahum la ilaha illa llah), kuma anã kiran su zuwa gare ta, kuma anã umurtar su da barin abin da ya sãɓa mata, sunã yin girman kai daga gare ta, kuma ga wanda ya zo da ita."
+   ],
+   "text": "Lalle waɗannan mushirikai sun kasance a dũniya, (idha qila lahum la ilaha illa llah), kuma anã kiran su zuwa gare ta, kuma anã umurtar su da barin abin da ya sãɓa mata, sunã yin girman kai daga gare ta, kuma ga wanda ya zo da ita.",
+   "backSentences": [
+    "Indeed those polytheists were in the world, (idha qila lahum la ilaha illa llah), and they were called to it, and ordered to leave what contradicts it, and they were arrogant against it and against the one who brought it."
+   ],
+   "backTranslation": "Indeed those polytheists were in the world, (idha qila lahum la ilaha illa llah), and they were called to it, and ordered to leave what contradicts it, and they were arrogant against it and against the one who brought it.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.mushrikun"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "37:35",
+     "ar": "إذا قيل لهم: لا إله إلا الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:36",
+   "ar": "ويقولون: أنترك عبادة آلهتنا لقول رجل شاعر مجنون؟ يعنون رسول الله صلى الله عليه وسلم.",
+   "sentences": [
+    "Kuma sunã cẽwa: Shin, zã mu bar bautar gumãkanmu sabõda maganar wani mutum, mawãƙi, mahaukaci?",
+    "Sunã nufin Manzon Allah ﷺ."
+   ],
+   "text": "Kuma sunã cẽwa: Shin, zã mu bar bautar gumãkanmu sabõda maganar wani mutum, mawãƙi, mahaukaci? Sunã nufin Manzon Allah ﷺ.",
+   "backSentences": [
+    "And they say: Shall we leave the worship of our gods for the saying of a man, a poet, a madman?",
+    "They mean the Messenger of Allah ﷺ."
+   ],
+   "backTranslation": "And they say: Shall we leave the worship of our gods for the saying of a man, a poet, a madman? They mean the Messenger of Allah ﷺ.",
+   "glossaryTerms": [
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:37",
+   "ar": "كذَبوا، ما محمد كما وصفوه به، بل جاء بالقرآن والتوحيد، وصدَّق المرسلين فيما أخبروا به عنه من شرع الله وتوحيده.",
+   "sentences": [
+    "Sun yi ƙarya, Muhammadu bã shĩ ne kamar yadda suka siffanta shi ba, ã'a, yã zo da Alƙur'ãni da tauhidi, kuma ya gaskata Manzanni a cikin abin da suka bãyar da lãbãri game da shi na shari'ar Allah da tauhidi gare Shi."
+   ],
+   "text": "Sun yi ƙarya, Muhammadu bã shĩ ne kamar yadda suka siffanta shi ba, ã'a, yã zo da Alƙur'ãni da tauhidi, kuma ya gaskata Manzanni a cikin abin da suka bãyar da lãbãri game da shi na shari'ar Allah da tauhidi gare Shi.",
+   "backSentences": [
+    "They lied, Muhammad is not as they described him, rather he came with the Quran and tawhid, and he confirmed the messengers in what they reported about him of Allah's law and His oneness."
+   ],
+   "backTranslation": "They lied, Muhammad is not as they described him, rather he came with the Quran and tawhid, and he confirmed the messengers in what they reported about him of Allah's law and His oneness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:38",
+   "ar": "إنكم -أيها المشركون- بقولكم وكفركم وتكذيبكم لذائقو العذاب الأليم الموجع.",
+   "sentences": [
+    "Lalle kũ – yã ku mushirikai – sabõda maganarku da kãfirta da kuka yi da ƙaryatãwa da kuka yi, haƙĩƙa mãsu ɗanɗana azãba ne mai raɗaɗi, mai cũtarwa."
+   ],
+   "text": "Lalle kũ – yã ku mushirikai – sabõda maganarku da kãfirta da kuka yi da ƙaryatãwa da kuka yi, haƙĩƙa mãsu ɗanɗana azãba ne mai raɗaɗi, mai cũtarwa.",
+   "backSentences": [
+    "Indeed you – O polytheists – because of your saying and your disbelief and your denial, will surely taste the painful, hurting torment."
+   ],
+   "backTranslation": "Indeed you – O polytheists – because of your saying and your disbelief and your denial, will surely taste the painful, hurting torment.",
+   "glossaryTerms": [
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:39",
+   "ar": "وما تجزون في الآخرة إلا بما كنتم تعملونه في الدنيا من المعاصي.",
+   "sentences": [
+    "Kuma bã a sãka muku a Lãhira, fãce da abin da kuka kasance kunã aikatãwa a dũniya na sãɓo."
+   ],
+   "text": "Kuma bã a sãka muku a Lãhira, fãce da abin da kuka kasance kunã aikatãwa a dũniya na sãɓo.",
+   "backSentences": [
+    "And you will not be recompensed in the Hereafter except for what you used to do in the world of disobedience."
+   ],
+   "backTranslation": "And you will not be recompensed in the Hereafter except for what you used to do in the world of disobedience.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:37:40",
    "ar": "إلا عباد الله تعالى الذين أخلصوا له في عبادته، فأخلصهم واختصهم برحمته؛ فإنهم ناجون من العذاب الأليم.",
    "sentences": [

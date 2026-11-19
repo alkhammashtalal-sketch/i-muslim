@@ -2183,7 +2183,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
-     "tr": "Al-Mutakabbir: Der, dem die Erhabenheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist.",
+     "tr": "Al-Mutakabbir: Der, dem die Hoheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist.",
      "quotes": [],
      "back": "Al-Mutakabbir: the One to whom belong supremacy and greatness, who is far above all faults, injustice and oppression.",
      "mark": "machine",
@@ -2191,7 +2191,12 @@
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "Al-Mutakabbir: the One to whom loftiness and greatness belong, who is exalted above all deficiencies, wrongdoing and injustice."
+     "translatorBack": "Al-Mutakabbir: the One to whom loftiness and greatness belong, who is exalted above all deficiencies, wrongdoing and injustice.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "decision 166 (Opus review of force4): «الكبرياء» is Hoheit as on cards 46, 55, 59 and 63 («Erhabenheit» is الجلال in 16.deep.4)"
+     }
     },
     {
      "id": "name-7.deep.7",
@@ -3118,7 +3123,7 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya14.html",
-     "tr": "Dies ist die erste Pflicht der Mündigen: zu wissen, dass «Es gibt keinen anbetungswürdigen Gott außer Allah, Ihm allein, keinen Partner hat Er»",
+     "tr": "Dies ist die erste Pflicht der Mündigen, nämlich zu wissen: «Es gibt keinen anbetungswürdigen Gott außer Allah, Ihm allein, keinen Partner hat Er»",
      "quotes": [
       {
        "kind": "human",
@@ -3127,12 +3132,18 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "This is the first duty of those held responsible: to know that «There is no deity worthy of worship but Allah, Him alone, He has no partner» (HadeethEnc 6203 in German)",
+     "back": "This is the first duty of those held responsible, namely to know: «There is no god worthy of worship but Allah, He alone, He has no partner»",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "translatorBack": "This is the first duty of those held responsible: to know that «There is no deity worthy of worship but Allah, Him alone, He has no partner» (HadeethEnc 6203 in German)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: ALSO 6203 (#166): its German says the whole run «لا إله إلا الله، وحده لا شريك له», verbatim and the shortest span that does, and replaces the Arabic with the English beside; the frame «zu wissen, dass «Es gibt …»» put a main clause after dass, so the quote stands after a colon («nämlich zu wissen:»), as fr «savoir ceci :»"
+     }
     },
     {
      "id": "name-10.deep.4",
@@ -18044,14 +18055,19 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
-     "tr": "Al-Mutakabbir: Der, dem die Erhabenheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist.",
+     "tr": "Al-Mutakabbir: Der, dem die Hoheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist.",
      "quotes": [],
      "back": "Al-Mutakabbir: the One to whom belong supremacy and greatness, who is far above all faults, injustice and oppression.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19"
+     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "decision 166 (Opus review of force4): «الكبرياء» is Hoheit as on cards 46, 55, 59 and 63 («Erhabenheit» is الجلال in 16.deep.4)"
+     }
     },
     {
      "id": "name-63.meaning.2",
@@ -27303,25 +27319,45 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "Er ist Witr, das heißt: Allah ist einer, ohne Teilhaber. Er «يحب الوتر», das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
+     "tr": "«وهو وتر», das heißt: Allah ist einer, ohne Teilhaber. Er «يحب الوتر», das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
      "quotes": [
       {
        "kind": "arabic",
-       "text": "يحب الوتر",
-       "source": "hadith:11271",
+       "text": "وهو وتر",
+       "source": "hadith:10416",
        "en": {
-        "text": "loves what is Witr (single, odd)",
-        "source": "hadeethenc:11271",
+        "text": "He is One",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      },
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
         "translator": "HadeethEnc"
        }
       }
      ],
-     "back": "He is Witr, that is: Allah is one, with no partner; He «يحب الوتر» (HadeethEnc English beside it: loves what is Witr (single, odd)), meaning: He prefers it in deeds and many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "«وهو وتر» (HadeethEnc's English beside it: He is One), that is: Allah is one, without partner. He «يحب الوتر» (beside it: He loves odd numbers), that is: He prefers it in the deeds and many acts of obedience",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 166 forced from 10416, the hadith whose explanation the card quotes (not 11271, the witr-prayer hadith): both of the scholar's quoted clauses, «وهو وتر» and «يحب الوتر», are 10416's words (#161: never translated, however short); each span is 10416's own text in the language, the shortest that says the clause, our words around it taking its person; no German HadeethEnc text of 10416 or 11271, so both runs stay Arabic with 10416's English beside (#135 (ب))"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -27382,8 +27418,19 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Und Er liebt das Ungerade bei vielen Taten und Gehorsamswerken.",
-     "quotes": [],
+     "tr": "Und Er «يحب الوتر» bei vielen Taten und Gehorsamswerken.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
@@ -27395,21 +27442,31 @@
        {
         "kind": "arabic",
         "text": "يحب الوتر",
-        "source": "hadith:11271",
+        "source": "hadith:10416",
         "en": {
-         "text": "loves what is Witr (single, odd)",
-         "source": "hadeethenc:11271",
+         "text": "He loves odd numbers",
+         "source": "hadeethenc:10416",
          "translator": "HadeethEnc"
         }
        }
       ]
      },
-     "back": "And He loves the odd in many deeds and acts of obedience. (basis: He «يحب الوتر» (HadeethEnc English beside it: loves what is Witr (single, odd)), meaning: He prefers it in deeds and many acts of obedience.)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And He «يحب الوتر» (beside it: He loves odd numbers) in many deeds and acts of obedience. (basis: He «يحب الوتر» (beside it: He loves odd numbers), that is: He prefers it in the deeds and many acts of obedience)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (#114, #166); the span in the sentence and in the basis is 10416's own text in the language; no German HadeethEnc text of 10416 or 11271, so both runs stay Arabic with 10416's English beside (#135 (ب))"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.easy.2",

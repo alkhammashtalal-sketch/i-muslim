@@ -6941,8 +6941,25 @@
    }
   },
   "95": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Y «Él es impar», es decir: Al-lah es uno, sin asociado; y a Él «le gusta lo impar», es decir: lo prefiere en las obras y en muchos actos de obediencia",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "le gusta lo impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -6950,6 +6967,28 @@
      "tr": "Al-Witr es el Uno que no tiene asociado.",
      "basis": {
       "tr": "es decir: Al-lah es uno, sin asociado"
+     }
+    },
+    "easy.1": {
+     "tr": "Y a Él «le gusta lo impar» en muchas obras y actos de obediencia.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "le gusta lo impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "A Él «le gusta lo impar», es decir: lo prefiere en las obras y en muchos actos de obediencia",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "le gusta lo impar",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {

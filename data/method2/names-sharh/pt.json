@@ -26787,6 +26787,12 @@
      "quotes": [
       {
        "kind": "human",
+       "text": "Ele é impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
        "text": "gosta do Witr",
        "source": "hadith:10416",
        "translator": "HadeethEnc"
@@ -26797,13 +26803,14 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 force5, after merging decision 166's 10416 entries), 2026-11-20",
      "translatorBack": "And He is Witr, that is: ALLAH is One, without partner; He loves the odd (witr), that is: He prefers it in deeds and many acts of obedience",
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: decision 166 (1): «يحب الوتر» (FORCE, hadith 11271, ALSO 10416) is the hadith's wording, which we never translate: HadeethEnc has no Portuguese of 11271, so 10416's Portuguese «e Ele é impar e gosta do Witr» (the hadith the card cites), span «gosta do Witr»; «وهو وتر» is the same hadith's wording too, so it is HadeethEnc's «Ele é impar» between « » (two words, under the finder's three, not in `quotes`, checked verbatim); its «impar» without the accent and «Witr» in Latin letters are HadeethEnc's own, and the scholar's «يعني: يفضله» right after gives the meaning"
-     }
+      "note": "item: decision 166 as reviewed (FORCE «وهو وتر» and «يحب الوتر» from 10416, the hadith the card explains): both clauses are 10416's words, never translated however short (#161); each span is HadeethEnc's Portuguese of 10416 verbatim, the shortest that says the clause («Ele é impar», «gosta do Witr»; «impar» without the accent and «Witr» in Latin letters are HadeethEnc's own); «Ele é impar» is now declared in `quotes`. The tr and its words around the spans are unchanged"
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-95.meaning.1",
@@ -26864,8 +26871,15 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "E Ele ama o ímpar em muitas obras e atos de obediência.",
-     "quotes": [],
+     "tr": "E Ele «gosta do Witr» em muitas obras e atos de obediência.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "gosta do Witr",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
@@ -26882,18 +26896,19 @@
        }
       ]
      },
-     "back": "And He loves the odd in many deeds and acts of obedience.",
+     "back": "And He «loves the Witr» in many deeds and acts of obedience. (basis: He «loves the Witr», that is: He prefers it in deeds and in many acts of obedience)",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 force5, after merging decision 166's 10416 entries), 2026-11-20",
      "translatorBack": "And He loves the odd in many deeds and acts of obedience.",
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: decision 166 (1): «يحب الوتر يعني» is the scholar's gloss of the hadith (FORCE, 11271, ALSO 10416): HadeethEnc's Portuguese of 10416 «gosta do Witr»; the item itself, «ويحب الوتر في كثير من الأعمال», is the app's plain sentence, which the FORCE does not reach (its ctx), so it stays our translation, as en, es, fr"
-     }
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (decision 166 as reviewed, ctx «ويحب الوتر في كثير»); «ama o ímpar» (ours) becomes HadeethEnc's Portuguese of 10416 «gosta do Witr», the same span as the basis, and our words around it keep the third person"
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-95.easy.2",

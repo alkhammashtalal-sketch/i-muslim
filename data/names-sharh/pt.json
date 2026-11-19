@@ -7004,6 +7004,12 @@
      "quotes": [
       {
        "kind": "human",
+       "text": "Ele é impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
        "text": "gosta do Witr",
        "source": "hadith:10416",
        "translator": "HadeethEnc"
@@ -7020,7 +7026,15 @@
      }
     },
     "easy.1": {
-     "tr": "E Ele ama o ímpar em muitas obras e atos de obediência.",
+     "tr": "E Ele «gosta do Witr» em muitas obras e atos de obediência.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "gosta do Witr",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "tr": "Ele «gosta do Witr», isto é: prefere-o nas obras e em muitos atos de obediência",
       "quotes": [

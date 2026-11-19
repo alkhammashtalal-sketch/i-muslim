@@ -26392,21 +26392,37 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "Y Él es Witr, es decir: Al-lah es uno, sin asociado; y a Él «le gusta lo impar», es decir: lo prefiere en las obras y en muchos actos de obediencia",
+     "tr": "Y «Él es impar», es decir: Al-lah es uno, sin asociado; y a Él «le gusta lo impar», es decir: lo prefiere en las obras y en muchos actos de obediencia",
      "quotes": [
       {
        "kind": "human",
+       "text": "Él es impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
        "text": "le gusta lo impar",
-       "source": "hadith:11271",
+       "source": "hadith:10416",
        "translator": "HadeethEnc"
       }
      ],
-     "back": "He is Witr, that is: Allah is one, with no partner; He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And «He is odd», that is: Allah is one, without partner; and «what is odd pleases» Him, that is: He prefers it in deeds and in many acts of obedience",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 166 forced from 10416, the hadith whose explanation the card quotes (not 11271, the witr-prayer hadith): both of the scholar's quoted clauses, «وهو وتر» and «يحب الوتر», are 10416's words (#161: never translated, however short); each span is 10416's own text in the language, the shortest that says the clause, our words around it taking its person"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -26467,8 +26483,15 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Y ama lo impar (witr) en muchas obras y actos de obediencia.",
-     "quotes": [],
+     "tr": "Y a Él «le gusta lo impar» en muchas obras y actos de obediencia.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "le gusta lo impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
@@ -26480,17 +26503,27 @@
        {
         "kind": "human",
         "text": "le gusta lo impar",
-        "source": "hadith:11271",
+        "source": "hadith:10416",
         "translator": "HadeethEnc"
        }
       ]
      },
-     "back": "And He loves the odd (witr) in many deeds and acts of obedience. (basis: He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience.)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And «what is odd pleases» Him in many deeds and acts of obedience. (basis: «What is odd pleases» Him, that is: He prefers it in deeds and in many acts of obedience)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (#114, #166); the span in the sentence and in the basis is 10416's own text in the language"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.easy.2",

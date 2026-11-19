@@ -57,8 +57,14 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect(await runsOf('ومن اتبع رسوله وآمن بكتابه فالله ناصره في الدنيا والآخرة.')).toEqual([])
     expect(await runsOf('الحكيم لا يخلق شيئًا عبثًا، ولا يشرع حكمًا بلا فائدة.')).toEqual([])
     expect(await runsOf('فيقول الداعي مثلا اللّهم اغفر لي وارحمني، إنك أنت الغفور الرحيم')).toEqual([])
+    // decision 166 (the Opus review of force4): both clauses of 10416 that card 95's scholar quotes, and the plain sentence that
+    // says «يحب الوتر» again, are forced from 10416, the hadith the card explains; 11271 is only its ALSO
+    const w = await runsOf('وهو وتر أي: الله واحد لا شريك له يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات')
+    expect(w.map((r: any) => [r.text, r.id])).toEqual([['وهو وتر', '10416'], ['يحب الوتر', '10416']])
+    expect(w[1].also).toEqual(['11271'])
+    expect((await runsOf('ويحب الوتر في كثير من الأعمال والطاعات.')).map((r: any) => [r.text, r.id])).toEqual([['يحب الوتر', '10416']])
     // every forced run and every exception still stands in a card's text
-    const all = [...scope().texts.values()].map((t: any) => t.ar)
+    const all =[...scope().texts.values()].map((t: any) => t.ar)
     for (const f of FORCE) expect(all.some((ar: string) => ar.includes(f.ctx)), f.text).toBe(true)
     for (const n of NOT_QUOTE) expect(all.some((ar: string) => ar.includes(n)), n).toBe(true)
   })

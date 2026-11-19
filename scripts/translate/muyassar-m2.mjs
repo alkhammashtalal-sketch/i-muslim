@@ -11,6 +11,9 @@
 //                                                                  "x": { "<term key>": "why the term is not rendered" },
 //                                                                  "h": [a hadith kept in Arabic: { kind, ar, source,
 //                                                                  hadith, url }] (decisions-1.3 #31),
+//                                                                  "hh": [{ kind: "hadith-human", hadith, lang, ar, text, source,
+//                                                                  url }] HadeethEnc's human translation of a kept hadith, its
+//                                                                  matching span verbatim, shown beside the Arabic (decision 155),
 //                                                                  "he": [{ run, reason }] ordinary Arabic that a hadith also has,
 //                                                                  named so the hadith-wording scan (decision 154) lets it pass } }
 //   node scripts/translate/muyassar-m2.mjs status
@@ -91,6 +94,7 @@ export function buildRow(id, ar, entry, gl) {
     ...(entry.x && Object.keys(entry.x).length ? { termExceptions: entry.x } : {}),
     ...(entry.q?.length ? { humanQuotes: entry.q } : {}),
     ...(hq.length ? { hadithQuotes: hq } : {}),
+    ...(entry.hh?.length ? { hadithHuman: entry.hh } : {}),
     ...(entry.partialQuotes?.length ? { partialQuotes: entry.partialQuotes } : {}),
     ...(entry.he?.length ? { hadithExceptions: entry.he } : {}),
     mark: 'machine',

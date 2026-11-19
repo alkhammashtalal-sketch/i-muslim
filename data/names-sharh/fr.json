@@ -6905,8 +6905,25 @@
    }
   },
   "95": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Et «Il est Unique», c’est-à-dire : Allah est unique, sans associé ; Il «aime ce qui est impair», c’est-à-dire qu’Il le préfère dans les œuvres et dans beaucoup d’actes d’obéissance",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Il est Unique",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "aime ce qui est impair",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -6914,6 +6931,28 @@
      "tr": "Al-Witr est l’Unique qui n’a pas d’associé.",
      "basis": {
       "tr": "c’est-à-dire : Allah est unique, sans associé"
+     }
+    },
+    "easy.1": {
+     "tr": "Et Il «aime ce qui est impair» dans beaucoup d’œuvres et d’actes d’obéissance.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "aime ce qui est impair",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "Il «aime ce qui est impair», c’est-à-dire qu’Il le préfère dans les œuvres et dans beaucoup d’actes d’obéissance",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "aime ce qui est impair",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
