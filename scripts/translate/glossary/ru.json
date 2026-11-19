@@ -2071,6 +2071,198 @@
    "back": "Ibn Abi Shaybah",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Адам",
+   "back": "Adam",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Я‘куб",
+   "back": "Yaqub",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "Ибрахим",
+   "back": "Ibrahim",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "Исма‘ил",
+   "back": "Ismail",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.wahbmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Вахб ибн Мунаббих",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.mujahidshort": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Муджахид",
+   "back": "Mujahid",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.dahhakshort": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "ад-Даххак",
+   "back": "ad-Dahhak",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ибн Зейд",
+   "back": "Ibn Zayd",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "Ибн Касир",
+   "back": "Ibn Kathir",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "‘Ата",
+   "back": "Ata",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "‘Атыйя",
+   "back": "Atiyyah",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "ас-Судди",
+   "back": "as-Suddi",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Матар аль-Варрак",
+   "back": "Matar al-Warraq",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Са‘ид ибн Джубайр",
+   "back": "Said ibn Jubayr",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Закария",
+   "back": "Zakariyya",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ибн ‘Усаймин",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.alibnabitalha": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥa",
+   "render": "Али ибн Аби Талха",
+   "back": "Ali ibn Abi Talhah",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "аль-А‘маш",
+   "back": "al-Amash",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Шакик",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "Абу Ваиль",
+   "back": "Abu Wail",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "ас-Са‘ди",
+   "back": "as-Sadi",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "‘Икрима",
+   "back": "Ikrimah",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "aṭ-Ṭabarānī",
+   "render": "ат-Табарани",
+   "back": "at-Tabarani",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "Шейх аль-Ислам",
+   "back": "Shaykh al-Islam",
+   "how": "transliteration",
+   "note": "added for the names sharh (ru), Claude Sonnet, method 2: the spelling of HadeethEnc and QuranEnc in Russian; for the Opus review"
   }
  },
  "templates": {

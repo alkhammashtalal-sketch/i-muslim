@@ -220,14 +220,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is complete, Al-Halīm, whose forbearance is complete, Ar-Rahīm, whose mercy is complete, whose mercy encompasses everything",
-     "quotes": [],
+     "tr": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is complete, Al-Halīm, whose forbearance is complete, Ar-Rahīm, whose mercy is complete, whose mercy «encompasses all things»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "encompasses all things",
+       "source": "quran:7:156",
+       "translator": "Sahih International",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is complete, Al-Halīm, whose forbearance is complete, Ar-Rahīm, whose mercy is complete, whose mercy encompasses everything"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is complete; Al-Halīm, whose forbearance is complete; Ar-Rahīm, whose mercy is complete, whose mercy «encompasses all things»",
+     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses all things»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Sahih International’s span «encompasses all things» says «وسعت … كل شيء», the shortest that does; «mercy» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -16053,18 +16067,27 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "And part of His grandeur is that His Kursi encompasses the heavens and the earth, and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
-     "quotes": [],
+     "tr": "And part of His grandeur is that «His Kursi extends over the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "His Kursi extends over the heavens and the earth",
+       "source": "quran:2:255",
+       "translator": "Sahih International",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And part of His grandeur is that His Kursi encompasses the heavens and the earth, and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "And of His grandeur is that «His Kursi extends over the heavens and the earth», and of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "translatorBack": "And part of His grandeur is that «His Kursi extends over the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "item: «السماوات والأرض، ومن» was a chance match with 21:19 running over two clauses: translated; the sentence around it had lost «and part of»"
+      "fixed": false,
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Sahih International’s span «His Kursi extends over the heavens and the earth» says the run; Sahih’s «extends over» carries «وسع»"
      }
     },
     {
@@ -17771,14 +17794,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p1",
-     "tr": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing overcomes",
-     "quotes": [],
+     "tr": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses all things», Al-Qadīr whom nothing overcomes",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "encompasses all things",
+       "source": "quran:7:156",
+       "translator": "Sahih International",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing overcomes"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "and their vastness, so each of His attributes is great in standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «encompasses all things», Al-Qadīr, whom nothing overcomes",
+     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses all things», Al-Qadīr whom nothing overcomes",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Sahih International’s span «encompasses all things» says «وسعت … كل شيء», the shortest that does; «mercy» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -17854,20 +17891,29 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p1",
-      "tr": "He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing overcomes",
-      "quotes": [],
-      "back": "He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing overcomes"
+      "tr": "He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses all things», Al-Qadīr whom nothing overcomes",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "encompasses all things",
+        "source": "quran:7:156",
+        "translator": "Sahih International",
+        "span": true
+       }
+      ],
+      "back": "He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «encompasses all things», Al-Qadīr, whom nothing overcomes"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses all things», and nothing overcomes His power.",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "So each of His attributes is great: His knowledge is perfect, His mercy «encompasses all things», and nothing overcomes His power.",
+     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses all things», and nothing overcomes His power.",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "item: the span cut to the run’s words (it carried words the scholar did not say)"
+      "fixed": false,
+      "note": "item and basis: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Sahih International’s span «encompasses all things» says «وسعت … كل شيء», the shortest that does; «mercy» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
      }
     },
     {

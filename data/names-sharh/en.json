@@ -53,7 +53,15 @@
      "tr": "He is As-Samad to whom all creatures turn, seeking Him in humility, need and dependence."
     },
     "deep.2": {
-     "tr": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is complete, Al-Halīm, whose forbearance is complete, Ar-Rahīm, whose mercy is complete, whose mercy encompasses everything"
+     "tr": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is complete, Al-Halīm, whose forbearance is complete, Ar-Rahīm, whose mercy is complete, whose mercy «encompasses all things»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "encompasses all things",
+       "source": "quran:7:156",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "deep.3": {
      "tr": "The whole world seeks refuge in Him, and He is the One who is complete in His knowledge, wisdom, forbearance, power, greatness, mercy and all His other attributes"
@@ -4369,7 +4377,15 @@
      }
     },
     "deep.1": {
-     "tr": "And part of His grandeur is that His Kursi encompasses the heavens and the earth, and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
+     "tr": "And part of His grandeur is that «His Kursi extends over the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "His Kursi extends over the heavens and the earth",
+       "source": "quran:2:255",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "deep.2": {
      "tr": "And likewise His great name Al-Kabīr, who has all the meanings of greatness and grandeur in His essence, names and attributes, and has all the meanings of magnification from the elect of His creation."
@@ -4786,7 +4802,15 @@
      "tr": "Al-Majīd is the One who has great glory, and glory is the greatness of the attributes,"
     },
     "meaning.1": {
-     "tr": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing overcomes"
+     "tr": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses all things», Al-Qadīr whom nothing overcomes",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "encompasses all things",
+       "source": "quran:7:156",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Glorious; and glory is the greatness of the attributes and their vastness, so He has the attributes of perfection, and of every attribute of perfection He has the most perfect, the most complete, the most comprehensive."
@@ -4808,7 +4832,15 @@
       }
      ],
      "basis": {
-      "tr": "He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing overcomes"
+      "tr": "He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses all things», Al-Qadīr whom nothing overcomes",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "encompasses all things",
+        "source": "quran:7:156",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "easy.2": {

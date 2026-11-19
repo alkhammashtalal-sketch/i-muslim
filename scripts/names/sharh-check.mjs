@@ -116,10 +116,10 @@ export async function humanOf(lang, id) {
     if (!QE.has(k)) {
       const f = P('data/raw/quranenc', qe.key, `${sura}.json`)
       const rows = fs.existsSync(f) ? readJson(f).result : []
-      QE.set(k, new Map(rows.map((r) => [String(r.aya), r.translation])))
+      QE.set(k, new Map(rows.map((r) => [String(r.aya), r])))
     }
-    const t = QE.get(k).get(String(aya))
-    return t ? { text: t.replace(/\[\d+\]/g, '').replace(/\s+/g, ' ').trim(), translator: `${qe.title.replace(/^.*? - /, '')} (QuranEnc ${qe.key} ${qe.version})` } : null
+    const t = QE.get(k).get(String(aya))?.translation
+    return t ? { text: shownOf(t), translator: `${qe.title.replace(/^.*? - /, '')} (QuranEnc ${qe.key} ${qe.version})` } : null
   }
   if (!ayahTr) {
     ayahTr = new Map()
@@ -130,6 +130,84 @@ export async function humanOf(lang, id) {
     }
   }
   return ayahTr.get(`${lang}|${id}`) ?? null
+}
+
+/** The text a human quote is matched against: QuranEnc's translation with its footnote marks «[n]» taken out. */
+export const shownOf = (t) => t.replace(/\[\d+\]/g, '').replace(/\s+/g, ' ').trim()
+
+/** QuranEnc's raw row of an ayah in the language ({ translation, footnotes }, the marks in), or null: en, bn and ms read
+ *  other sources (humanOf), with no marks. */
+export async function rawQuranEnc(lang, id) {
+  if (lang === 'en') return null
+  if (!(await humanOf(lang, id)) || !qeKeys?.get(lang)) return null
+  const [, sura, aya] = id.split(':')
+  return QE.get(`${lang}|${sura}`)?.get(String(aya)) ?? null
+}
+
+/** A footnote's text by its mark, from QuranEnc's `footnotes` field («[158] Son Repose-Pied, …\n[159] …»). */
+export function footnoteText(footnotes, n) {
+  const parts = String(footnotes ?? '').split(/\[(\d+)\]/)
+  for (let i = 1; i + 1 < parts.length; i += 2) if (parts[i] === String(n)) return parts[i + 1].trim()
+  return null
+}
+
+/** Decision 164 (ج): the footnote marks of the raw QuranEnc text `raw` that a span of its shown text (shownOf) holds
+ *  inside, or ends at (only spaces, punctuation or quote marks between the span's end and the mark). Every place the span
+ *  stands in the shown text is looked at. [{ n, at: 'inside'|'end' }], each mark once. */
+const GAP = /^[\s\p{P}\p{S}«»“”„‘’"']*$/u
+export function marksOfSpan(raw, span) {
+  let t = ''
+  const marks = []
+  const re = /\[(\d+)\]/g
+  let last = 0
+  for (let m; (m = re.exec(raw)); last = m.index + m[0].length) { t += raw.slice(last, m.index); marks.push({ n: m[1], t: t.length }) }
+  t += raw.slice(last)
+  // the shown text, built as shownOf builds it, with where each position of `t` lands in it
+  const map = new Array(t.length + 1)
+  let s = ''
+  for (let i = 0; i < t.length; i++) {
+    map[i] = s.length
+    if (/\s/.test(t[i])) { if (s && s[s.length - 1] !== ' ') s += ' ' } else s += t[i]
+  }
+  map[t.length] = s.length
+  s = s.replace(/ $/, '')
+  const out = new Map()
+  if (!span) return []
+  for (let at = s.indexOf(span); at >= 0; at = s.indexOf(span, at + 1)) {
+    const end = at + span.length
+    for (const mk of marks) {
+      const p = Math.min(map[mk.t], s.length)
+      if (p > at && p < end) out.set(mk.n, 'inside')
+      else if (p >= end && GAP.test(s.slice(end, p)) && !out.has(mk.n)) out.set(mk.n, 'end')
+    }
+  }
+  return [...out].map(([n, at]) => ({ n, at }))
+}
+
+/** Decision 164 (ج): a warning, not a fault, for each human Quran quote of a language's file that holds a footnote mark of
+ *  its QuranEnc text or ends at one, with the footnote's text, for the review to judge. `judged` is true when the item's
+ *  review names that mark (`review.footnotes`, «S:A [n]»). [{ lang, id, source, n, at, footnote, judged, status }] */
+export async function footnoteWarnings(langs = LANGS) {
+  const out = []
+  for (const lang of langs) {
+    const d = readFile(lang)
+    if (!d) continue
+    for (const row of d.rows) for (const it of row.items) {
+      for (const [where, u] of [['item', it], ['basis', it.basis]]) {
+        if (!u) continue
+        for (const q of u.quotes ?? []) {
+          if (q.kind !== 'human' || !String(q.source).startsWith('quran:')) continue
+          const raw = await rawQuranEnc(lang, q.source)
+          if (!raw) continue
+          for (const { n, at } of marksOfSpan(raw.translation, q.text)) {
+            const ref = `${q.source.slice(6)} [${n}]`
+            out.push({ lang, id: it.id, where, source: q.source, n, at, text: q.text, footnote: footnoteText(raw.footnotes, n), judged: (it.review?.footnotes ?? []).includes(ref), status: failed(it) ? 'fail' : it.status })
+          }
+        }
+      }
+    }
+  }
+  return out
 }
 
 /** HadeethEnc's text of a hadith in the language (data/processed/hadith.jsonl, the rows of that language), by id; the ids asked. */
@@ -561,6 +639,14 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
     for (const lang of langs) {
       const s = stats(lang)
       if (s && !process.argv.includes('--quiet')) console.log(`${lang}: ${s.names} names, ${s.items} items (${s.reviewed} reviewed, ${s.failed} failed), quotes ${s.human} human, ${s.arabic} Arabic`)
+    }
+    // decision 164 (ج): the quotes holding a footnote mark, or ending at one, are warnings for the review; a judged one names
+    // the mark in its review (review.footnotes)
+    const warns = await footnoteWarnings(langs)
+    const open = warns.filter((w) => !w.judged && w.status !== 'fail')
+    if (!process.argv.includes('--quiet') || open.length) {
+      for (const w of process.argv.includes('--all-warnings') ? warns : open) console.log(`warning: ${w.lang} ${w.id}${w.where === 'basis' ? ' basis' : ''} ${w.source} [${w.n}] (${w.at === 'end' ? 'ends at the mark' : 'holds the mark'}): «${w.text}» footnote: «${w.footnote ?? '(none)'}»`)
+      console.log(`footnote marks (decision 164): ${warns.length} warning(s), ${warns.length - open.length} judged, ${open.length} open`)
     }
     if (faults.length) {
       console.error(faults.join('\n'))

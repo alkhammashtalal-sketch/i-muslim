@@ -53,7 +53,15 @@
      "tr": "Dialah As-Samad yang dituju oleh semua makhluk, mereka mencari-Nya dengan penuh kerendahan, kebutuhan dan ketergantungan."
     },
     "deep.2": {
-     "tr": "karena Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesantunan-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya meliputi segala sesuatu"
+     "tr": "karena Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesantunan-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya «meliputi segala sesuatu»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi segala sesuatu",
+       "source": "quran:7:156",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+      }
+     ]
     },
     "deep.3": {
      "tr": "Seluruh alam berlindung kepada-Nya, dan Dialah yang sempurna dalam ilmu, hikmah, kesantunan, kekuasaan, keagungan, rahmat dan seluruh sifat-Nya yang lain"
@@ -528,7 +536,7 @@
    }
   },
   "8": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Ghafūr adalah Dzat yang senantiasa mengampuni dosa dan menerima tobat setiap orang yang bertobat"
@@ -579,17 +587,6 @@
       "tr": "Allah telah membuka sebab-sebab untuk memperoleh ampunan-Nya, yaitu tobat, istigfar, iman, amal saleh, berbuat baik kepada hamba-hamba Allah, dan memaafkan mereka"
      }
     },
-    "deep.1": {
-     "tr": "Ayat yang mulia ini adalah seruan kepada seluruh pelaku maksiat, baik orang kafir maupun lainnya, untuk bertobat dan kembali, dan pemberitaan bahwa «Allah mengampuni dosa-dosa semuanya» bagi siapa yang bertobat darinya dan meninggalkannya",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah mengampuni dosa-dosa semuanya",
-       "source": "quran:39:53",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ]
-    },
     "deep.2": {
      "tr": "kuatnya harapan pada karunia Allah, berbaik sangka kepada Allah, dan hal-hal lain yang Allah jadikan sebagai pendekat kepada ampunan-Nya"
     },
@@ -598,17 +595,6 @@
     },
     "deep.4": {
      "tr": "dan pengaruh keduanya senantiasa mengalir dalam wujud, memenuhi segala yang ada"
-    },
-    "deep.5": {
-     "tr": "Tetapi kenalilah Rabb kalian dengan nama-nama-Nya yang menunjukkan kemurahan dan kedermawanan-Nya, dan ketahuilah bahwa «Allah mengampuni dosa-dosa semuanya»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah mengampuni dosa-dosa semuanya",
-       "source": "quran:39:53",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ]
     },
     "deep.7": {
      "tr": "Maka orang yang berdoa berkata, misalnya: Ya Allah, ampunilah aku dan rahmatilah aku, sesungguhnya Engkaulah Al-Ghafūr, Ar-Rahīm"
@@ -4369,7 +4355,15 @@
      }
     },
     "deep.1": {
-     "tr": "Dan di antara kebesaran-Nya adalah bahwa Kursi-Nya meliputi langit dan bumi, dan di antara keagungan dan kebesaran-Nya adalah bahwa ubun-ubun para hamba berada di tangan-Nya, sehingga mereka tidak bertindak kecuali dengan kehendak-Nya"
+     "tr": "Dan di antara kebesaran-Nya adalah bahwa «Kursi-Nya meliputi langit dan bumi», dan di antara keagungan dan kebesaran-Nya adalah bahwa ubun-ubun para hamba berada di tangan-Nya, sehingga mereka tidak bertindak kecuali dengan kehendak-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kursi-Nya meliputi langit dan bumi",
+       "source": "quran:2:255",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Dan demikian pula nama-Nya yang agung Al-Kabīr, yang memiliki seluruh makna keagungan dan kebesaran dalam Dzat, nama dan sifat-Nya, dan memiliki seluruh makna pengagungan dari makhluk pilihan-Nya."
@@ -4786,7 +4780,15 @@
      "tr": "Al-Majīd adalah Dzat yang memiliki kemuliaan yang agung, dan kemuliaan adalah keagungan sifat-sifat,"
     },
     "meaning.1": {
-     "tr": "dan keluasannya, maka setiap sifat-Nya agung kedudukannya: Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tidak ada yang melemahkan-Nya"
+     "tr": "dan keluasannya, maka setiap sifat-Nya agung kedudukannya: Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi segala sesuatu», Al-Qadīr yang tidak ada yang melemahkan-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi segala sesuatu",
+       "source": "quran:7:156",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Mulia; dan kemuliaan adalah keagungan sifat-sifat dan keluasannya, maka bagi-Nya sifat-sifat kesempurnaan, dan dari setiap sifat kesempurnaan Dia memiliki yang paling sempurna, paling lengkap dan paling menyeluruh."
@@ -4808,7 +4810,15 @@
       }
      ],
      "basis": {
-      "tr": "Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tidak ada yang melemahkan-Nya"
+      "tr": "Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi segala sesuatu», Al-Qadīr yang tidak ada yang melemahkan-Nya",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "meliputi segala sesuatu",
+        "source": "quran:7:156",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+       }
+      ]
      }
     },
     "easy.2": {
