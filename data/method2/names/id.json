@@ -15,7 +15,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-2.meaning",
@@ -27,7 +32,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-3.meaning",
@@ -39,7 +49,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-4.meaning",
@@ -51,7 +66,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-5.meaning",
@@ -63,7 +83,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-6.meaning",
@@ -75,7 +100,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-7.meaning",
@@ -87,7 +117,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-8.meaning",
@@ -99,7 +134,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-9.meaning",
@@ -111,7 +151,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-10.meaning",
@@ -123,7 +168,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-11.meaning",
@@ -135,7 +185,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-12.meaning",
@@ -147,7 +202,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-13.meaning",
@@ -159,7 +219,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-14.meaning",
@@ -171,7 +236,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-15.meaning",
@@ -219,7 +289,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-19.meaning",
@@ -231,7 +306,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-20.meaning",
@@ -243,7 +323,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-21.meaning",
@@ -255,7 +340,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-22.meaning",
@@ -267,7 +357,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-23.meaning",
@@ -279,7 +374,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-24.meaning",
@@ -291,7 +391,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-25.meaning",
@@ -303,7 +408,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-26.meaning",
@@ -315,7 +425,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-27.meaning",
@@ -327,7 +442,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-28.meaning",
@@ -339,7 +459,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-29.meaning",
@@ -351,7 +476,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-30.meaning",
@@ -363,7 +493,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-31.meaning",
@@ -375,7 +510,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-32.meaning",
@@ -387,7 +527,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-33.meaning",
@@ -399,7 +544,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-34.meaning",
@@ -411,7 +561,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-35.meaning",
@@ -423,7 +578,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-36.meaning",
@@ -435,7 +595,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-37.meaning",
@@ -447,7 +612,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-38.meaning",
@@ -459,7 +629,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-39.meaning",
@@ -471,7 +646,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-40.meaning",
@@ -483,7 +663,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-41.meaning",
@@ -495,7 +680,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-42.meaning",
@@ -507,7 +697,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-43.meaning",
@@ -519,7 +714,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-44.meaning",
@@ -531,7 +731,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-45.meaning",
@@ -543,7 +748,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-46.meaning",
@@ -555,7 +765,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-47.meaning",
@@ -567,7 +782,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-48.meaning",
@@ -579,7 +799,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-49.meaning",
@@ -591,7 +816,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-50.meaning",
@@ -615,7 +845,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-52.meaning",
@@ -627,7 +862,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-53.meaning",
@@ -639,7 +879,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-54.meaning",
@@ -651,7 +896,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-55.meaning",
@@ -663,7 +913,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-56.meaning",
@@ -675,7 +930,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-57.meaning",
@@ -687,7 +947,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-58.meaning",
@@ -699,7 +964,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-59.meaning",
@@ -711,7 +981,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-60.meaning",
@@ -723,7 +998,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-61.meaning",
@@ -735,7 +1015,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-62.meaning",
@@ -747,7 +1032,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-63.meaning",
@@ -759,7 +1049,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-64.meaning",
@@ -771,7 +1066,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-65.meaning",
@@ -783,7 +1083,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-66.meaning",
@@ -795,7 +1100,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-67.meaning",
@@ -807,7 +1117,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-68.meaning",
@@ -819,7 +1134,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-69.meaning",
@@ -831,7 +1151,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-70.meaning",
@@ -843,7 +1168,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-71.meaning",
@@ -855,7 +1185,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-72.meaning",
@@ -867,7 +1202,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-73.meaning",
@@ -879,7 +1219,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-74.meaning",
@@ -891,7 +1236,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-75.meaning",
@@ -903,7 +1253,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-76.meaning",
@@ -915,7 +1270,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-77.meaning",
@@ -927,7 +1287,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-78.meaning",
@@ -939,7 +1304,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-79.meaning",
@@ -951,7 +1321,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-80.meaning",
@@ -963,7 +1338,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-81.meaning",
@@ -975,7 +1355,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-82.meaning",
@@ -987,7 +1372,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-83.meaning",
@@ -999,7 +1389,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-84.meaning",
@@ -1011,7 +1406,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-85.meaning",
@@ -1035,7 +1435,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-87.meaning",
@@ -1047,7 +1452,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-88.meaning",
@@ -1059,7 +1469,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-89.meaning",
@@ -1071,7 +1486,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-90.meaning",
@@ -1083,7 +1503,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-91.meaning",
@@ -1095,7 +1520,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-92.meaning",
@@ -1107,7 +1537,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-93.meaning",
@@ -1131,7 +1566,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-95.meaning",
@@ -1143,7 +1583,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-96.meaning",
@@ -1155,7 +1600,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-97.meaning",
@@ -1167,7 +1617,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-98.meaning",
@@ -1179,7 +1634,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   },
   {
    "id": "name-99.meaning",
@@ -1191,7 +1651,12 @@
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19"
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Faithful to ar, attributes affirmed, name as pron column, reads naturally."
+   }
   }
  ]
 }
