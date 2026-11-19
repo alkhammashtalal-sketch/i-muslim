@@ -2741,15 +2741,15 @@
    "id": "quran:4:85",
    "ar": "من يَسْعَ لحصول غيره على الخير يكن له بشفاعته نصيب من الثواب، ومن يَسْعَ لإيصال الشر إلى غيره يكن له نصيب من الوزر والإثم. وكان الله على كل شيء شاهدًا وحفيظًا.",
    "sentences": [
-    "Sesiapa yang berusaha supaya orang lain memperoleh kebaikan, dia akan mendapat bahagian daripada pahala dengan syafaatnya itu; dan sesiapa yang berusaha menyampaikan keburukan kepada orang lain, dia akan mendapat bahagian daripada dosa dan kesalahan.",
-    "Dan Allah sentiasa menjadi saksi dan pemelihara atas segala sesuatu."
+    "Sesiapa yang berusaha supaya orang lain memperoleh kebaikan, dia akan mendapat bahagian daripada pahala kerana syafaatnya itu; dan sesiapa yang berusaha untuk menyampaikan keburukan kepada orang lain, dia akan mendapat bahagian daripada beban dan dosanya.",
+    "Dan Allah Maha Menyaksikan dan Maha Memelihara segala sesuatu."
    ],
-   "text": "Sesiapa yang berusaha supaya orang lain memperoleh kebaikan, dia akan mendapat bahagian daripada pahala dengan syafaatnya itu; dan sesiapa yang berusaha menyampaikan keburukan kepada orang lain, dia akan mendapat bahagian daripada dosa dan kesalahan. Dan Allah sentiasa menjadi saksi dan pemelihara atas segala sesuatu.",
+   "text": "Sesiapa yang berusaha supaya orang lain memperoleh kebaikan, dia akan mendapat bahagian daripada pahala kerana syafaatnya itu; dan sesiapa yang berusaha untuk menyampaikan keburukan kepada orang lain, dia akan mendapat bahagian daripada beban dan dosanya. Dan Allah Maha Menyaksikan dan Maha Memelihara segala sesuatu.",
    "backSentences": [
-    "Whoever strives so that another obtains good will have a share of the reward through his intercession; and whoever strives to bring evil to another will have a share of the burden and sin.",
-    "And Allah has always been a witness and preserver over everything."
+    "Whoever strives for another to obtain good will receive a share of the reward for his intercession; and whoever strives to bring evil to another will receive a share of its burden and sin.",
+    "And Allah is Witness and Keeper over all things."
    ],
-   "backTranslation": "Whoever strives so that another obtains good will have a share of the reward through his intercession; and whoever strives to bring evil to another will have a share of the burden and sin. And Allah has always been a witness and preserver over everything.",
+   "backTranslation": "Whoever strives for another to obtain good will receive a share of the reward for his intercession; and whoever strives to bring evil to another will receive a share of its burden and sin. And Allah is Witness and Keeper over all things.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -4838,6 +4838,108 @@
      "ref": "4:172",
      "ar": "المسيح أن يكون عبدًا لله"
     }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:173",
+   "ar": "فأمَّا الذين صَدَّقوا بالله اعتقادًا وقولا وعملا واستقاموا على شريعته فيوفيهم ثواب أعمالهم، ويزيدُهم من فضله، وأما الذين امتنعوا عن طاعة الله، واستكبروا عن التذلل له فيعذبهم عذابًا موجعًا، ولا يجدون لهم وليًّا ينجيهم من عذابه، ولا ناصرًا ينصرهم من دون الله.",
+   "sentences": [
+    "Adapun orang-orang yang membenarkan Allah dari segi iktikad, perkataan dan amalan serta teguh atas syariat-Nya, maka Dia memenuhi pahala amalan mereka, (wa-yazidhum min fadlihi wa-amma lladhina) enggan daripada mentaati Allah dan menyombong daripada merendah diri kepada-Nya, maka Dia mengazab mereka dengan azab yang pedih, dan mereka tidak mendapati bagi mereka pelindung yang menyelamatkan mereka daripada azab-Nya, dan tidak juga penolong yang menolong mereka selain Allah."
+   ],
+   "text": "Adapun orang-orang yang membenarkan Allah dari segi iktikad, perkataan dan amalan serta teguh atas syariat-Nya, maka Dia memenuhi pahala amalan mereka, (wa-yazidhum min fadlihi wa-amma lladhina) enggan daripada mentaati Allah dan menyombong daripada merendah diri kepada-Nya, maka Dia mengazab mereka dengan azab yang pedih, dan mereka tidak mendapati bagi mereka pelindung yang menyelamatkan mereka daripada azab-Nya, dan tidak juga penolong yang menolong mereka selain Allah.",
+   "backSentences": [
+    "As for those who believed Allah in belief, word and deed and stayed firm on His law, He gives them in full the reward of their deeds, (wa-yazidhum min fadlihi wa-amma lladhina) refused to obey Allah and were arrogant about humbling themselves before Him, He will punish them with a painful punishment, and they will not find for themselves a protector who saves them from His punishment, nor a helper who helps them besides Allah."
+   ],
+   "backTranslation": "As for those who believed Allah in belief, word and deed and stayed firm on His law, He gives them in full the reward of their deeds, (wa-yazidhum min fadlihi wa-amma lladhina) refused to obey Allah and were arrogant about humbling themselves before Him, He will punish them with a painful punishment, and they will not find for themselves a protector who saves them from His punishment, nor a helper who helps them besides Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:173",
+     "ar": "ويزيدُهم من فضله، وأما الذين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:174",
+   "ar": "يا أيها الناس قد جاءكم برهان من ربكم، وهو رسولنا محمد، وما جاء به من البينات والحجج القاطعة، وأعظمها القرآن الكريم، مما يشهد بصدق نبوته ورسالته الخاتمة، وأنزلنا إليكم القرآن هدًى ونورًا مبينًا.",
+   "sentences": [
+    "(ya ayyuha n-nasu qad ja'akum burhanun min rabbikum), iaitu Rasul kami Muhammad dan apa yang dibawanya daripada bukti-bukti yang nyata dan hujah-hujah yang tegas, yang paling besar ialah al-Quran yang mulia, yang menyaksikan kebenaran kenabian dan risalahnya yang terakhir, dan Kami telah menurunkan kepada kamu al-Quran sebagai petunjuk dan cahaya yang nyata."
+   ],
+   "text": "(ya ayyuha n-nasu qad ja'akum burhanun min rabbikum), iaitu Rasul kami Muhammad dan apa yang dibawanya daripada bukti-bukti yang nyata dan hujah-hujah yang tegas, yang paling besar ialah al-Quran yang mulia, yang menyaksikan kebenaran kenabian dan risalahnya yang terakhir, dan Kami telah menurunkan kepada kamu al-Quran sebagai petunjuk dan cahaya yang nyata.",
+   "backSentences": [
+    "(ya ayyuha n-nasu qad ja'akum burhanun min rabbikum), that is our Messenger Muhammad and what he brought of clear evidences and decisive proofs, the greatest of which is the noble Quran, which testifies to the truth of his prophethood and his final message, and We have sent down to you the Quran as guidance and a clear light."
+   ],
+   "backTranslation": "(ya ayyuha n-nasu qad ja'akum burhanun min rabbikum), that is our Messenger Muhammad and what he brought of clear evidences and decisive proofs, the greatest of which is the noble Quran, which testifies to the truth of his prophethood and his final message, and We have sent down to you the Quran as guidance and a clear light.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rasul"
+   ],
+   "termExceptions": {
+    "m.rabb": "«ربكم» stands only inside the ayah's words kept in transliteration, (… min rabbikum)"
+   },
+   "partialQuotes": [
+    {
+     "ref": "4:174",
+     "ar": "يا أيها الناس قد جاءكم برهان من ربكم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:175",
+   "ar": "فأمَّا الذين صدَّقوا بالله اعتقادًا وقولا وعملا واستمسكوا بالنور الذي أُنزل إليهم، فسيدخلهم الجنة رحمة منه وفضلا ويوفقهم إلى سلوك الطريق المستقيم المفضي إلى روضات الجنات.",
+   "sentences": [
+    "Adapun orang-orang yang membenarkan Allah dari segi iktikad, perkataan dan amalan, dan berpegang teguh dengan cahaya yang diturunkan kepada mereka, maka Dia akan memasukkan mereka ke dalam syurga sebagai rahmat dan kurnia daripada-Nya, dan memberi mereka taufik untuk menempuh jalan yang lurus yang membawa ke taman-taman syurga."
+   ],
+   "text": "Adapun orang-orang yang membenarkan Allah dari segi iktikad, perkataan dan amalan, dan berpegang teguh dengan cahaya yang diturunkan kepada mereka, maka Dia akan memasukkan mereka ke dalam syurga sebagai rahmat dan kurnia daripada-Nya, dan memberi mereka taufik untuk menempuh jalan yang lurus yang membawa ke taman-taman syurga.",
+   "backSentences": [
+    "As for those who believed Allah in belief, word and deed and held fast to the light sent down to them, He will enter them into the Garden as mercy and favour from Him, and grant them success to travel the straight path that leads to the gardens of the Gardens."
+   ],
+   "backTranslation": "As for those who believed Allah in belief, word and deed and held fast to the light sent down to them, He will enter them into the Garden as mercy and favour from Him, and grant them success to travel the straight path that leads to the gardens of the Gardens.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:176",
+   "ar": "يسألونك -أيها الرسول- عن حكم ميراث الكلالة، وهو من مات وليس له ولدٌ ولا والد، قل: الله يُبيِّن لكم الحكم فيها: إن مات امرؤ ليس له ولد ولا والد، وله أخت لأبيه وأمه، أو لأبيه فقط، فلها نصف تركته، ويرث أخوها شقيقًا كان أو لأب جميع مالها إذا ماتت وليس لها ولد ولا والد. فإن كان لمن مات كلالةً أختان فلهما الثلثان مما ترك. وإذا اجتمع الذكور من الإخوة لغير أم مع الإناث فللذكر مثل نصيب الأنثيين من أخواته. يُبيِّن الله لكم قسمة المواريث وحكم الكلالة، لئلا تضلوا عن الحقِّ في أمر المواريث. والله عالم بعواقب الأمور، وما فيها من الخير لعباده.",
+   "sentences": [
+    "Mereka meminta fatwa daripadamu – wahai Rasul – tentang hukum pusaka kalalah, iaitu orang yang mati dan tidak mempunyai anak mahupun bapa; katakanlah: Allah menjelaskan kepada kamu hukum tentangnya: jika seorang lelaki mati yang tidak mempunyai anak dan bapa, dan dia mempunyai seorang saudara perempuan seibu sebapa atau sebapa sahaja, maka baginya separuh harta peninggalannya, dan saudara lelakinya, sama ada seibu sebapa atau sebapa, mewarisi seluruh hartanya apabila dia mati dan tidak mempunyai anak mahupun bapa.",
+    "Maka jika bagi orang yang mati secara kalalah itu ada dua orang saudara perempuan, maka bagi kedua-duanya dua pertiga daripada harta yang ditinggalkan.",
+    "Dan apabila berhimpun saudara-saudara lelaki bukan seibu bersama saudara-saudara perempuan, maka bagi lelaki seumpama bahagian dua orang perempuan daripada saudara-saudara perempuannya.",
+    "Allah menjelaskan kepada kamu pembahagian pusaka dan hukum kalalah, supaya kamu tidak sesat daripada kebenaran dalam urusan pusaka.",
+    "Dan Allah Maha Mengetahui akibat segala urusan dan apa yang ada padanya daripada kebaikan bagi hamba-hamba-Nya."
+   ],
+   "text": "Mereka meminta fatwa daripadamu – wahai Rasul – tentang hukum pusaka kalalah, iaitu orang yang mati dan tidak mempunyai anak mahupun bapa; katakanlah: Allah menjelaskan kepada kamu hukum tentangnya: jika seorang lelaki mati yang tidak mempunyai anak dan bapa, dan dia mempunyai seorang saudara perempuan seibu sebapa atau sebapa sahaja, maka baginya separuh harta peninggalannya, dan saudara lelakinya, sama ada seibu sebapa atau sebapa, mewarisi seluruh hartanya apabila dia mati dan tidak mempunyai anak mahupun bapa. Maka jika bagi orang yang mati secara kalalah itu ada dua orang saudara perempuan, maka bagi kedua-duanya dua pertiga daripada harta yang ditinggalkan. Dan apabila berhimpun saudara-saudara lelaki bukan seibu bersama saudara-saudara perempuan, maka bagi lelaki seumpama bahagian dua orang perempuan daripada saudara-saudara perempuannya. Allah menjelaskan kepada kamu pembahagian pusaka dan hukum kalalah, supaya kamu tidak sesat daripada kebenaran dalam urusan pusaka. Dan Allah Maha Mengetahui akibat segala urusan dan apa yang ada padanya daripada kebaikan bagi hamba-hamba-Nya.",
+   "backSentences": [
+    "They ask you for a ruling – O Messenger – about the inheritance of kalalah, which is one who dies leaving no child or father; say: Allah makes clear to you the ruling on it: if a man dies leaving no child or father, and he has a sister, full or paternal only, she has half of his estate, and her brother, whether full or paternal, inherits all her wealth when she dies leaving no child or father.",
+    "So if the one who died as kalalah has two sisters, they have two-thirds of what he left.",
+    "And when male siblings not from the mother are together with females, the male has the like of the share of two females among his sisters.",
+    "Allah makes clear to you the division of inheritances and the ruling of kalalah, so that you do not go astray from the truth in the matter of inheritances.",
+    "And Allah is Knowing of the outcomes of matters and the good in them for His servants."
+   ],
+   "backTranslation": "They ask you for a ruling – O Messenger – about the inheritance of kalalah, which is one who dies leaving no child or father; say: Allah makes clear to you the ruling on it: if a man dies leaving no child or father, and he has a sister, full or paternal only, she has half of his estate, and her brother, whether full or paternal, inherits all her wealth when she dies leaving no child or father. So if the one who died as kalalah has two sisters, they have two-thirds of what he left. And when male siblings not from the mother are together with females, the male has the like of the share of two females among his sisters. Allah makes clear to you the division of inheritances and the ruling of kalalah, so that you do not go astray from the truth in the matter of inheritances. And Allah is Knowing of the outcomes of matters and the good in them for His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
