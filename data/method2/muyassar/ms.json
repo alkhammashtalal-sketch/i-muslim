@@ -904,12 +904,6 @@
      "ar": "للناس حبُّ الشهوات من النساء والبنين"
     }
    ],
-   "hadithExceptions": [
-    {
-     "run": "من الإبل والبقر والغنم",
-     "reason": "a plain list of livestock in the Muyassar's own words, found in a zakat hadith by coincidence; not the Prophet's wording quoted"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -1597,12 +1591,6 @@
     {
      "ref": "3:45",
      "ar": "قالت الملائكة: يا مريم إن الله يُبَشِّرْكِ"
-    }
-   ],
-   "hadithExceptions": [
-    {
-     "run": "عند الله يوم القيامة",
-     "reason": "the Muyassar's own closing phrase («with Allah on the Day of Resurrection»), ordinary Arabic found in a hadith by coincidence, not the Prophet's wording quoted"
     }
    ],
    "mark": "machine",
@@ -4154,13 +4142,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "hadithExceptions": [
-    {
-     "run": "يجاهد في سبيل الله",
-     "reason": "«في سبيل الله» is the ordinary phrase of the Muyassar's own words (Quranic idiom, rendered «di jalan Allah»), found in a hadith by coincidence; it is not the Prophet's wording quoted (decision 154)"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:4:75",
@@ -4661,13 +4643,7 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "hadithExceptions": [
-    {
-     "run": "الجهاد في سبيل الله",
-     "reason": "«في سبيل الله» is the ordinary phrase of the Muyassar's own words (Quranic idiom, rendered «di jalan Allah»), found in a hadith by coincidence; it is not the Prophet's wording quoted (decision 154)"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:4:96",

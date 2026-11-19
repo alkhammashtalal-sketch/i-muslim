@@ -666,10 +666,10 @@ export async function checkMuyassarRow(row, lang, ctx) {
   if (scan) {
     const { translatedRuns } = await import('./muyassar-hadith-scan.mjs')
     const pub = ctx.publishedText?.(row.id)
-    const { runs, unused } = translatedRuns({ ar: row.ar, text, hadithExceptions: row.hadithExceptions }, scan.idx, scan.quran)
+    const { runs, unused } = translatedRuns({ id: row.id, ar: row.ar, text, hadithExceptions: row.hadithExceptions }, scan.idx, scan.quran, scan)
     for (const u of unused) err(`hadithExceptions «${u}» excuses no run of a hadith's wording (or names no reason)`)
     for (const r of runs) {
-      const msg = `the Prophet's wording «${r.words.join(' ')}» (HadeethEnc ${r.ids.join(', ')}) is translated: it stays in Arabic with its reference (hadithQuotes), never translated (decision 154)`
+      const msg = `a hadith's wording «${r.words.join(' ')}» (HadeethEnc ${r.ids.join(', ')}) is translated: it stays in Arabic with its reference (hadithQuotes), never translated (decision 154)`
       if (pub === text) warnings.push(`${where}: ${msg} [published]`)
       else err(msg)
     }
@@ -687,7 +687,9 @@ export async function checkMuyassarRow(row, lang, ctx) {
   const share = (re) => (textOut.match(re) ?? []).length / letters
   if (lang === 'ur') {
     if (share(/\p{Script=Arabic}/gu) < 0.8) err('not_target_language: under 80% Arabic script')
-    const latin = text.match(/[A-Za-zÀ-ɏ]+/g)
+    // review 30: no Latin letter but a hadith's reference (HadeethEnc N and its URL), as bn and hi (decision 147) — the
+    // first Urdu rows to keep a hadith's wording (decision 154: 4:154, 26:221, 53:12–13)
+    const latin = hq6.reduce((a, q) => a.split(q.url).join(' ').split(`HadeethEnc ${q.hadith}`).join(' '), text).match(/[A-Za-zÀ-ɏ]+/g)
     if (latin) err(`Latin letters in Urdu: ${latin.slice(0, 5).join(' ')}`)
     if (/[٪٬]/.test(text)) err('odd_marks U+066A/U+066C')
   } else if (lang === 'am') {
@@ -814,6 +816,9 @@ export async function checkMuyassar({ quiet = false, only = null, dir = P(MUYASS
   const errors = []
   const warnings = []
   const stats = {}
+  // review 30: the named common phrases of the hadith-wording scan (decision 154) each carry a run and a reason
+  const { commonErrors } = await import('./muyassar-hadith-scan.mjs')
+  errors.push(...commonErrors((await loadHadithScan()).commonList))
   for (const lang of MUYASSAR_LANGS.filter((l) => !only || only.includes(l))) {
     const f = path.join(dir, `${lang}.json`)
     if (!fs.existsSync(f)) continue
