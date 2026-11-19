@@ -90,6 +90,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "os que Allah agracia: os Profetas e os veracíssimos e os mártires e os íntegros",
+     "ar": "عَلَيْهِم مِّنَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ",
      "span": true
     }
    ]
@@ -1861,7 +1862,8 @@
      "aya": 86,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E salva-nos, com Tua misericórdia, do povo renegador da Fé"
+     "text": "E salva-nos, com Tua misericórdia, do povo renegador da Fé",
+     "ar": "وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِرِينَ"
     }
    ],
    "mark": "machine",
@@ -2039,6 +2041,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "eles não discreparam senão após haver-lhes chegado a ciência",
+     "ar": "إِلَّا مِن بَعْدِ مَا جَاءَهُمُ الْعِلْمُ",
      "span": true
     }
    ]
@@ -2799,6 +2802,8 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "na terra nem no céu",
+     "ar": "فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+     "edge": "شيء",
      "span": true
     }
    ]
@@ -7122,7 +7127,8 @@
      "aya": 30,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E todos os anjos prosternaram-se, juntos,"
+     "text": "E todos os anjos prosternaram-se, juntos,",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -7153,7 +7159,8 @@
      "aya": 30,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E todos os anjos prosternaram-se, juntos,"
+     "text": "E todos os anjos prosternaram-se, juntos,",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -7977,6 +7984,8 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "na terra nem no céu",
+     "ar": "فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+     "edge": "شيء",
      "span": true
     }
    ]
@@ -8113,7 +8122,8 @@
      "aya": 95,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, Nós bastamo-te contra os zombadores."
+     "text": "Por certo, Nós bastamo-te contra os zombadores.",
+     "ar": "إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ"
     }
    ],
    "mark": "machine",
@@ -8146,7 +8156,8 @@
      "aya": 95,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, Nós bastamo-te contra os zombadores."
+     "text": "Por certo, Nós bastamo-te contra os zombadores.",
+     "ar": "إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ"
     }
    ],
    "mark": "machine",
@@ -13437,7 +13448,8 @@
      "aya": 2,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Este é o relato da misericórdia de teu Senhor, para com Seu servo Zacarias,"
+     "text": "Este é o relato da misericórdia de teu Senhor, para com Seu servo Zacarias,",
+     "ar": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّا"
     }
    ],
    "mark": "machine",
@@ -14788,7 +14800,8 @@
      "aya": 5,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "O Misericordioso estabeleceu-Se no Trono."
+     "text": "O Misericordioso estabeleceu-Se no Trono.",
+     "ar": "الرَّحْمَٰنُ عَلَى الْعَرْشِ اسْتَوَىٰ"
     }
    ],
    "mark": "machine",
@@ -15219,7 +15232,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -15259,7 +15273,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -15299,7 +15314,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -15339,7 +15355,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -15379,7 +15396,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -15419,7 +15437,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -15459,7 +15478,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -15499,7 +15519,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -15539,7 +15560,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -15579,7 +15601,8 @@
      "aya": 35,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, de nós. Tu és Onividente.\""
+     "text": "\"Por certo, de nós. Tu és Onividente.\"",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -18887,6 +18910,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "a ele fá-los-ão regressar, e se lhes dirá: \"Experimentai o castigo do Fogo",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -18923,6 +18947,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "a ele fá-los-ão regressar, e se lhes dirá: \"Experimentai o castigo do Fogo",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -19218,7 +19243,8 @@
      "aya": 43,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E o povo de Abraão e o povo de Lot."
+     "text": "E o povo de Abraão e o povo de Lot.",
+     "ar": "وَقَوْمُ إِبْرَاهِيمَ وَقَوْمُ لُوطٍ"
     }
    ]
   },
@@ -19252,7 +19278,8 @@
      "aya": 43,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E o povo de Abraão e o povo de Lot."
+     "text": "E o povo de Abraão e o povo de Lot.",
+     "ar": "وَقَوْمُ إِبْرَاهِيمَ وَقَوْمُ لُوطٍ"
     }
    ]
   },
@@ -19286,7 +19313,8 @@
      "aya": 43,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E o povo de Abraão e o povo de Lot."
+     "text": "E o povo de Abraão e o povo de Lot.",
+     "ar": "وَقَوْمُ إِبْرَاهِيمَ وَقَوْمُ لُوطٍ"
     }
    ]
   },
@@ -20818,7 +20846,8 @@
      "aya": 57,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, os que, pelo receio de seu Senhor, estão amedrontados."
+     "text": "Por certo, os que, pelo receio de seu Senhor, estão amedrontados.",
+     "ar": "إِنَّ الَّذِينَ هُم مِّنْ خَشْيَةِ رَبِّهِم مُّشْفِقُونَ"
     }
    ]
   },
@@ -21307,7 +21336,8 @@
      "aya": 86,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Dize: \"Quem é O Senhor dos sete céus e O Senhor do Trono?\""
+     "text": "Dize: \"Quem é O Senhor dos sete céus e O Senhor do Trono?\"",
+     "ar": "قُلْ مَن رَّبُّ السَّمَاوَاتِ السَّبْعِ وَرَبُّ الْعَرْشِ الْعَظِيمِ"
     }
    ],
    "mark": "machine",
@@ -23661,7 +23691,8 @@
      "aya": 51,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, se quiséssemos, haveríamos enviado a cada cidade um admoestador."
+     "text": "E, se quiséssemos, haveríamos enviado a cada cidade um admoestador.",
+     "ar": "وَلَوْ شِئْنَا لَبَعَثْنَا فِي كُلِّ قَرْيَةٍ نَّذِيرًا"
     }
    ]
   },
@@ -23913,6 +23944,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Exceto com suas mulheres, ou com as escravas que possuem",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -23972,6 +24004,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Exceto com suas mulheres, ou com as escravas que possuem",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -24031,6 +24064,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Exceto com suas mulheres, ou com as escravas que possuem",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -24090,6 +24124,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Exceto com suas mulheres, ou com as escravas que possuem",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -25010,7 +25045,8 @@
      "aya": 48,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"O Senhor de Moisés e Aarão!\""
+     "text": "\"O Senhor de Moisés e Aarão!\"",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -25041,7 +25077,8 @@
      "aya": 48,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"O Senhor de Moisés e Aarão!\""
+     "text": "\"O Senhor de Moisés e Aarão!\"",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -25072,7 +25109,8 @@
      "aya": 48,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"O Senhor de Moisés e Aarão!\""
+     "text": "\"O Senhor de Moisés e Aarão!\"",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -25428,7 +25466,8 @@
      "aya": 65,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E salvamos a Moisés e a quem estava com ele, a todos."
+     "text": "E salvamos a Moisés e a quem estava com ele, a todos.",
+     "ar": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -25461,7 +25500,8 @@
      "aya": 65,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E salvamos a Moisés e a quem estava com ele, a todos."
+     "text": "E salvamos a Moisés e a quem estava com ele, a todos.",
+     "ar": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -25510,7 +25550,8 @@
      "aya": 68,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, por certo, teu Senhor é O Todo-Poderoso, O Misericordiador."
+     "text": "E, por certo, teu Senhor é O Todo-Poderoso, O Misericordiador.",
+     "ar": "وَإِنَّ رَبَّكَ لَهُوَ الْعَزِيزُ الرَّحِيمُ"
     }
    ],
    "mark": "machine",
@@ -25666,7 +25707,8 @@
      "aya": 76,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Vós e vossos antigos pais?\""
+     "text": "\"Vós e vossos antigos pais?\"",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -25704,7 +25746,8 @@
      "aya": 76,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Vós e vossos antigos pais?\""
+     "text": "\"Vós e vossos antigos pais?\"",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -25742,7 +25785,8 @@
      "aya": 76,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Vós e vossos antigos pais?\""
+     "text": "\"Vós e vossos antigos pais?\"",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -25780,7 +25824,8 @@
      "aya": 76,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Vós e vossos antigos pais?\""
+     "text": "\"Vós e vossos antigos pais?\"",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -25818,7 +25863,8 @@
      "aya": 76,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Vós e vossos antigos pais?\""
+     "text": "\"Vós e vossos antigos pais?\"",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -25856,7 +25902,8 @@
      "aya": 76,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Vós e vossos antigos pais?\""
+     "text": "\"Vós e vossos antigos pais?\"",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -25894,7 +25941,8 @@
      "aya": 76,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Vós e vossos antigos pais?\""
+     "text": "\"Vós e vossos antigos pais?\"",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -25932,7 +25980,8 @@
      "aya": 76,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Vós e vossos antigos pais?\""
+     "text": "\"Vós e vossos antigos pais?\"",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -26045,7 +26094,8 @@
      "aya": 89,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Exceto a quem chegar a Allah, com coração imaculado.\""
+     "text": "Exceto a quem chegar a Allah, com coração imaculado.\"",
+     "ar": "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ"
     }
    ]
   },
@@ -26076,7 +26126,8 @@
      "aya": 89,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Exceto a quem chegar a Allah, com coração imaculado.\""
+     "text": "Exceto a quem chegar a Allah, com coração imaculado.\"",
+     "ar": "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ"
     }
    ]
   },
@@ -26220,7 +26271,8 @@
      "aya": 98,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Quando vos igualávamos aO Senhor dos mundos."
+     "text": "Quando vos igualávamos aO Senhor dos mundos.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -26257,7 +26309,8 @@
      "aya": 98,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Quando vos igualávamos aO Senhor dos mundos."
+     "text": "Quando vos igualávamos aO Senhor dos mundos.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -26294,7 +26347,8 @@
      "aya": 98,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Quando vos igualávamos aO Senhor dos mundos."
+     "text": "Quando vos igualávamos aO Senhor dos mundos.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -26331,7 +26385,8 @@
      "aya": 98,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Quando vos igualávamos aO Senhor dos mundos."
+     "text": "Quando vos igualávamos aO Senhor dos mundos.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -26479,7 +26534,8 @@
      "aya": 107,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, sou-vos leal Mensageiro:"
+     "text": "\"Por certo, sou-vos leal Mensageiro:",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -26525,7 +26581,8 @@
      "aya": 107,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, sou-vos leal Mensageiro:"
+     "text": "\"Por certo, sou-vos leal Mensageiro:",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -26571,7 +26628,8 @@
      "aya": 107,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, sou-vos leal Mensageiro:"
+     "text": "\"Por certo, sou-vos leal Mensageiro:",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -26617,7 +26675,8 @@
      "aya": 107,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, sou-vos leal Mensageiro:"
+     "text": "\"Por certo, sou-vos leal Mensageiro:",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -26663,7 +26722,8 @@
      "aya": 107,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por certo, sou-vos leal Mensageiro:"
+     "text": "\"Por certo, sou-vos leal Mensageiro:",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -27213,7 +27273,8 @@
      "aya": 138,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"E não seremos castigados.\""
+     "text": "\"E não seremos castigados.\"",
+     "ar": "وَمَا نَحْنُ بِمُعَذَّبِينَ"
     }
    ]
   },
@@ -27241,7 +27302,8 @@
      "aya": 138,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"E não seremos castigados.\""
+     "text": "\"E não seremos castigados.\"",
+     "ar": "وَمَا نَحْنُ بِمُعَذَّبِينَ"
     }
    ]
   },
@@ -28709,7 +28771,8 @@
      "aya": 218,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Que te vê quando te levantas, para orar,"
+     "text": "Que te vê quando te levantas, para orar,",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ],
    "mark": "machine",
@@ -28741,7 +28804,8 @@
      "aya": 218,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Que te vê quando te levantas, para orar,"
+     "text": "Que te vê quando te levantas, para orar,",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ],
    "mark": "machine",
@@ -28773,7 +28837,8 @@
      "aya": 218,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Que te vê quando te levantas, para orar,"
+     "text": "Que te vê quando te levantas, para orar,",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ],
    "mark": "machine",
@@ -28805,7 +28870,8 @@
      "aya": 218,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Que te vê quando te levantas, para orar,"
+     "text": "Que te vê quando te levantas, para orar,",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ],
    "mark": "machine",
@@ -28967,7 +29033,8 @@
      "aya": 226,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E que dizem o que não fazem? -"
+     "text": "E que dizem o que não fazem? -",
+     "ar": "وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ"
     }
    ]
   },
@@ -28999,7 +29066,8 @@
      "aya": 226,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E que dizem o que não fazem? -"
+     "text": "E que dizem o que não fazem? -",
+     "ar": "وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ"
     }
    ]
   },
@@ -32674,6 +32742,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "vos defende de Allah, se Ele vos deseja um mal",
+     "ar": "مِّنَ اللَّهِ إِنْ أَرَادَ بِكُمْ سُوءًا",
      "span": true
     }
    ]
@@ -32752,7 +32821,8 @@
      "aya": 30,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Ele disse: \"Senhor meu! Socorre-me contra o povo corruptor!\""
+     "text": "Ele disse: \"Senhor meu! Socorre-me contra o povo corruptor!\"",
+     "ar": "قَالَ رَبِّ انصُرْنِي عَلَى الْقَوْمِ الْمُفْسِدِينَ"
     }
    ],
    "mark": "machine",
@@ -33897,6 +33967,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Nada é igual a Ele. E Ele é O Oniouvinte, O Onividente",
+     "ar": "لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ",
      "span": true
     }
    ]
@@ -37121,6 +37192,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "de Allah nada se esconde, na terra nem no céu",
+     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
      "span": true
     }
    ]
@@ -37317,7 +37389,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Em seguida, fez-lhe a descendência da quintessência de gota d'água desprezível."
+     "text": "Em seguida, fez-lhe a descendência da quintessência de gota d'água desprezível.",
+     "ar": "ثُمَّ جَعَلَ نَسْلَهُ مِن سُلَالَةٍ مِّن مَّاءٍ مَّهِينٍ"
     }
    ]
   },
@@ -37463,7 +37536,8 @@
      "aya": 23,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Tu não és senão admoestador."
+     "text": "Tu não és senão admoestador.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -37514,7 +37588,8 @@
      "aya": 23,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Tu não és senão admoestador."
+     "text": "Tu não és senão admoestador.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -37565,7 +37640,8 @@
      "aya": 23,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Tu não és senão admoestador."
+     "text": "Tu não és senão admoestador.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -37616,7 +37692,8 @@
      "aya": 23,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Tu não és senão admoestador."
+     "text": "Tu não és senão admoestador.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -37667,7 +37744,8 @@
      "aya": 23,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Tu não és senão admoestador."
+     "text": "Tu não és senão admoestador.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -37718,7 +37796,8 @@
      "aya": 23,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Tu não és senão admoestador."
+     "text": "Tu não és senão admoestador.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -38972,7 +39051,8 @@
      "aya": 63,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Eis a Geena, que vos era prometida!"
+     "text": "\"Eis a Geena, que vos era prometida!",
+     "ar": "هَٰذِهِ جَهَنَّمُ الَّتِي كُنتُمْ تُوعَدُونَ"
     }
    ],
    "mark": "machine",
@@ -40022,7 +40102,8 @@
      "aya": 43,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nos Jardins da Delícia,"
+     "text": "Nos Jardins da Delícia,",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ],
    "mark": "machine",
@@ -40052,7 +40133,8 @@
      "aya": 44,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Estarão em leitos, frente a frente;"
+     "text": "Estarão em leitos, frente a frente;",
+     "ar": "عَلَىٰ سُرُرٍ مُّتَقَابِلِينَ"
     }
    ],
    "mark": "machine",
@@ -40135,7 +40217,8 @@
      "aya": 50,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E uns aos outros dirigir-se-ão, interrogando-se."
+     "text": "E uns aos outros dirigir-se-ão, interrogando-se.",
+     "ar": "فَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَسَاءَلُونَ"
     }
    ],
    "mark": "machine",
@@ -40740,7 +40823,8 @@
      "aya": 82,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Em seguida, afogamos os outros."
+     "text": "Em seguida, afogamos os outros.",
+     "ar": "ثُمَّ أَغْرَقْنَا الْآخَرِينَ"
     }
    ],
    "mark": "machine",
@@ -40777,7 +40861,8 @@
      "aya": 87,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"E qual vosso pensamento acerca do Senhor dos mundos?\""
+     "text": "\"E qual vosso pensamento acerca do Senhor dos mundos?\"",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -40814,7 +40899,8 @@
      "aya": 87,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"E qual vosso pensamento acerca do Senhor dos mundos?\""
+     "text": "\"E qual vosso pensamento acerca do Senhor dos mundos?\"",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -40851,7 +40937,8 @@
      "aya": 87,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"E qual vosso pensamento acerca do Senhor dos mundos?\""
+     "text": "\"E qual vosso pensamento acerca do Senhor dos mundos?\"",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -40888,7 +40975,8 @@
      "aya": 87,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"E qual vosso pensamento acerca do Senhor dos mundos?\""
+     "text": "\"E qual vosso pensamento acerca do Senhor dos mundos?\"",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -40951,7 +41039,8 @@
      "aya": 92,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por que não falais?\""
+     "text": "\"Por que não falais?\"",
+     "ar": "مَا لَكُمْ لَا تَنطِقُونَ"
     }
    ],
    "mark": "machine",
@@ -40981,7 +41070,8 @@
      "aya": 92,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Por que não falais?\""
+     "text": "\"Por que não falais?\"",
+     "ar": "مَا لَكُمْ لَا تَنطِقُونَ"
     }
    ],
    "mark": "machine",
@@ -41288,7 +41378,8 @@
      "aya": 111,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, ele era de Nossos servos crentes."
+     "text": "Por certo, ele era de Nossos servos crentes.",
+     "ar": "إِنَّهُ مِنْ عِبَادِنَا الْمُؤْمِنِينَ"
     }
    ],
    "mark": "machine",
@@ -41361,7 +41452,8 @@
      "aya": 114,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, com efeito, Nós fizemos mercê a Moisés e a Aarão,"
+     "text": "E, com efeito, Nós fizemos mercê a Moisés e a Aarão,",
+     "ar": "وَلَقَدْ مَنَنَّا عَلَىٰ مُوسَىٰ وَهَارُونَ"
     }
    ],
    "mark": "machine",
@@ -41717,7 +41809,8 @@
      "aya": 134,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Quando o salvamos e a sua família, a todos,"
+     "text": "Quando o salvamos e a sua família, a todos,",
+     "ar": "إِذْ نَجَّيْنَاهُ وَأَهْلَهُ أَجْمَعِينَ"
     }
    ],
    "mark": "machine",
@@ -41745,7 +41838,8 @@
      "aya": 134,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Quando o salvamos e a sua família, a todos,"
+     "text": "Quando o salvamos e a sua família, a todos,",
+     "ar": "إِذْ نَجَّيْنَاهُ وَأَهْلَهُ أَجْمَعِينَ"
     }
    ],
    "mark": "machine",
@@ -41984,7 +42078,8 @@
      "aya": 152,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Allah gerou\". E, por certo, são mentirosos."
+     "text": "\"Allah gerou\". E, por certo, são mentirosos.",
+     "ar": "وَلَدَ اللَّهُ وَإِنَّهُمْ لَكَاذِبُونَ"
     }
    ],
    "mark": "machine",
@@ -42016,7 +42111,8 @@
      "aya": 152,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Allah gerou\". E, por certo, são mentirosos."
+     "text": "\"Allah gerou\". E, por certo, são mentirosos.",
+     "ar": "وَلَدَ اللَّهُ وَإِنَّهُمْ لَكَاذِبُونَ"
     }
    ],
    "mark": "machine",
@@ -42577,7 +42673,8 @@
      "aya": 182,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E louvor a Allah, O Senhor dos mundos!"
+     "text": "E louvor a Allah, O Senhor dos mundos!",
+     "ar": "وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -43729,7 +43826,8 @@
      "aya": 73,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E todos os anjos prosternaram-se, juntos,"
+     "text": "E todos os anjos prosternaram-se, juntos,",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -43763,7 +43861,8 @@
      "aya": 73,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E todos os anjos prosternaram-se, juntos,"
+     "text": "E todos os anjos prosternaram-se, juntos,",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -43885,7 +43984,8 @@
      "aya": 81,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Até o dia do tempo determinado\""
+     "text": "\"Até o dia do tempo determinado\"",
+     "ar": "إِلَىٰ يَوْمِ الْوَقْتِ الْمَعْلُومِ"
     }
    ],
    "mark": "machine",
@@ -43915,7 +44015,8 @@
      "aya": 81,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Até o dia do tempo determinado\""
+     "text": "\"Até o dia do tempo determinado\"",
+     "ar": "إِلَىٰ يَوْمِ الْوَقْتِ الْمَعْلُومِ"
     }
    ],
    "mark": "machine",
@@ -46867,7 +46968,8 @@
      "aya": 2,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Esta é uma Revelação descida dO Misericordioso, dO Misericordiador"
+     "text": "Esta é uma Revelação descida dO Misericordioso, dO Misericordiador",
+     "ar": "تَنزِيلٌ مِّنَ الرَّحْمَٰنِ الرَّحِيمِ"
     }
    ],
    "mark": "machine",
@@ -47765,6 +47867,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "de Allah nada se esconde, na terra nem no céu",
+     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
      "span": true
     }
    ]
@@ -48651,7 +48754,8 @@
      "aya": 7,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E não lhes chegou profeta algum, sem que dele zombassem."
+     "text": "E não lhes chegou profeta algum, sem que dele zombassem.",
+     "ar": "وَمَا يَأْتِيهِم مِّن نَّبِيٍّ إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ"
     }
    ],
    "mark": "machine",
@@ -48688,7 +48792,8 @@
      "aya": 7,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E não lhes chegou profeta algum, sem que dele zombassem."
+     "text": "E não lhes chegou profeta algum, sem que dele zombassem.",
+     "ar": "وَمَا يَأْتِيهِم مِّن نَّبِيٍّ إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ"
     }
    ],
    "mark": "machine",
@@ -49223,6 +49328,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Não te impende, Muhammad, guiá-los para o bom caminho, mas Allah guia a quem quer",
+     "ar": "عَلَيْكَ هُدَاهُمْ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ",
      "span": true
     }
    ]
@@ -50019,7 +50125,8 @@
      "aya": 1,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr."
+     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -50080,7 +50187,8 @@
      "aya": 1,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr."
+     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -50141,7 +50249,8 @@
      "aya": 1,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr."
+     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -50202,7 +50311,8 @@
      "aya": 1,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr."
+     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -50263,7 +50373,8 @@
      "aya": 1,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr."
+     "text": "Por certo, fizemo-lo descer, na noite de al-Qadr.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -50502,7 +50613,8 @@
      "aya": 23,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, parte com Meus servos, durante a noite. Por certo, sereis perseguidos."
+     "text": "Então, parte com Meus servos, durante a noite. Por certo, sereis perseguidos.",
+     "ar": "فَأَسْرِ بِعِبَادِي لَيْلًا إِنَّكُم مُّتَّبَعُونَ"
     }
    ],
    "mark": "machine",
@@ -50766,7 +50878,8 @@
      "aya": 43,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, a árvore de Zaqqum"
+     "text": "Por certo, a árvore de Zaqqum",
+     "ar": "إِنَّ شَجَرَتَ الزَّقُّومِ"
     }
    ],
    "mark": "machine",
@@ -50888,7 +51001,8 @@
      "aya": 52,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Entre Jardins e fontes,"
+     "text": "Entre Jardins e fontes,",
+     "ar": "فِي جَنَّاتٍ وَعُيُونٍ"
     }
    ],
    "mark": "machine",
@@ -52732,6 +52846,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "e não encontrarão, para si, além de Allah, protetor nem socorredor",
+     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
      "span": true
     }
    ]
@@ -54501,7 +54616,8 @@
      "aya": 57,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não desejo deles sustento algum, e não desejo que Me alimentem."
+     "text": "Não desejo deles sustento algum, e não desejo que Me alimentem.",
+     "ar": "مَا أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ"
     }
    ],
    "mark": "machine",
@@ -54850,7 +54966,8 @@
      "aya": 17,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, os piedosos estarão em jardins e delícia."
+     "text": "Por certo, os piedosos estarão em jardins e delícia.",
+     "ar": "إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَعِيمٍ"
     }
    ],
    "mark": "machine",
@@ -54882,7 +54999,8 @@
      "aya": 17,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Por certo, os piedosos estarão em jardins e delícia."
+     "text": "Por certo, os piedosos estarão em jardins e delícia.",
+     "ar": "إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَعِيمٍ"
     }
    ],
    "mark": "machine",
@@ -55649,7 +55767,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Junto da Sidrat Al Muntaha;(árvore existente embaixo do Trono)"
+     "text": "Junto da Sidrat Al Muntaha;(árvore existente embaixo do Trono)",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -55658,7 +55777,8 @@
      "aya": 15,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Junto dela, está o Jardim de Al Mawa."
+     "text": "Junto dela, está o Jardim de Al Mawa.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -55713,7 +55833,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Junto da Sidrat Al Muntaha;(árvore existente embaixo do Trono)"
+     "text": "Junto da Sidrat Al Muntaha;(árvore existente embaixo do Trono)",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -55722,7 +55843,8 @@
      "aya": 15,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Junto dela, está o Jardim de Al Mawa."
+     "text": "Junto dela, está o Jardim de Al Mawa.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -55777,7 +55899,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Junto da Sidrat Al Muntaha;(árvore existente embaixo do Trono)"
+     "text": "Junto da Sidrat Al Muntaha;(árvore existente embaixo do Trono)",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -55786,7 +55909,8 @@
      "aya": 15,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Junto dela, está o Jardim de Al Mawa."
+     "text": "Junto dela, está o Jardim de Al Mawa.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -55841,7 +55965,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Junto da Sidrat Al Muntaha;(árvore existente embaixo do Trono)"
+     "text": "Junto da Sidrat Al Muntaha;(árvore existente embaixo do Trono)",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -55850,7 +55975,8 @@
      "aya": 15,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Junto dela, está o Jardim de Al Mawa."
+     "text": "Junto dela, está o Jardim de Al Mawa.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -56329,7 +56455,8 @@
      "aya": 40,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E que seu esforço será visto,"
+     "text": "E que seu esforço será visto,",
+     "ar": "وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ"
     }
    ],
    "mark": "machine",
@@ -56435,7 +56562,8 @@
      "aya": 45,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E que Ele é Quem criou o casal: o varão e a varoa,"
+     "text": "E que Ele é Quem criou o casal: o varão e a varoa,",
+     "ar": "وَأَنَّهُ خَلَقَ الزَّوْجَيْنِ الذَّكَرَ وَالْأُنثَىٰ"
     }
    ],
    "mark": "machine",
@@ -56463,7 +56591,8 @@
      "aya": 45,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E que Ele é Quem criou o casal: o varão e a varoa,"
+     "text": "E que Ele é Quem criou o casal: o varão e a varoa,",
+     "ar": "وَأَنَّهُ خَلَقَ الزَّوْجَيْنِ الذَّكَرَ وَالْأُنثَىٰ"
     }
    ],
    "mark": "machine",
@@ -56935,7 +57064,8 @@
      "aya": 16,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, como foi Meu castigo e Minhas admoestações?"
+     "text": "Então, como foi Meu castigo e Minhas admoestações?",
+     "ar": "فَكَيْفَ كَانَ عَذَابِي وَنُذُرِ"
     }
    ],
    "mark": "machine",
@@ -57020,7 +57150,8 @@
      "aya": 21,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, como foi Meu castigo e Minhas admoestações?"
+     "text": "Então, como foi Meu castigo e Minhas admoestações?",
+     "ar": "فَكَيْفَ كَانَ عَذَابِي وَنُذُرِ"
     }
    ],
    "mark": "machine",
@@ -58172,7 +58303,8 @@
      "aya": 43,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Dir-se-Ihes-á: \"Eis a Geena que os criminosos desmentiam.\""
+     "text": "Dir-se-Ihes-á: \"Eis a Geena que os criminosos desmentiam.\"",
+     "ar": "هَٰذِهِ جَهَنَّمُ الَّتِي يُكَذِّبُ بِهَا الْمُجْرِمُونَ"
     }
    ],
    "mark": "machine",
@@ -58205,7 +58337,8 @@
      "aya": 43,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Dir-se-Ihes-á: \"Eis a Geena que os criminosos desmentiam.\""
+     "text": "Dir-se-Ihes-á: \"Eis a Geena que os criminosos desmentiam.\"",
+     "ar": "هَٰذِهِ جَهَنَّمُ الَّتِي يُكَذِّبُ بِهَا الْمُجْرِمُونَ"
     }
    ],
    "mark": "machine",
@@ -58939,7 +59072,8 @@
      "aya": 12,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nos Jardins da Delícia,"
+     "text": "Nos Jardins da Delícia,",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ],
    "mark": "machine",
@@ -58972,7 +59106,8 @@
      "aya": 12,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nos Jardins da Delícia,"
+     "text": "Nos Jardins da Delícia,",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ],
    "mark": "machine",
@@ -59005,7 +59140,8 @@
      "aya": 12,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nos Jardins da Delícia,"
+     "text": "Nos Jardins da Delícia,",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ],
    "mark": "machine",
@@ -59613,7 +59749,8 @@
      "aya": 52,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Comereis, certamente, da árvore de Zaqqum."
+     "text": "Comereis, certamente, da árvore de Zaqqum.",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ],
    "mark": "machine",
@@ -59646,7 +59783,8 @@
      "aya": 52,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Comereis, certamente, da árvore de Zaqqum."
+     "text": "Comereis, certamente, da árvore de Zaqqum.",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ],
    "mark": "machine",
@@ -59679,7 +59817,8 @@
      "aya": 52,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Comereis, certamente, da árvore de Zaqqum."
+     "text": "Comereis, certamente, da árvore de Zaqqum.",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ],
    "mark": "machine",
@@ -59829,7 +59968,8 @@
      "aya": 67,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -59861,7 +60001,8 @@
      "aya": 67,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -59893,7 +60034,8 @@
      "aya": 67,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -59925,7 +60067,8 @@
      "aya": 67,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -60419,7 +60562,8 @@
      "aya": 96,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, glorifica o nome de teu Magnífico Senhor!"
+     "text": "Então, glorifica o nome de teu Magnífico Senhor!",
+     "ar": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ"
     }
    ],
    "mark": "machine",
@@ -60451,7 +60595,8 @@
      "aya": 96,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, glorifica o nome de teu Magnífico Senhor!"
+     "text": "Então, glorifica o nome de teu Magnífico Senhor!",
+     "ar": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ"
     }
    ],
    "mark": "machine",
@@ -60787,6 +60932,8 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "que crêem em Allah e em Seus Mensageiros e não fazem distinção entre nenhum deles",
+     "ar": "وَالَّذِينَ آمَنُوا بِاللَّهِ وَرُسُلِهِ وَلَمْ يُفَرِّقُوا بَيْنَ أَحَدٍ مِّنْهُمْ",
+     "edge": "أولئك",
      "span": true
     }
    ]
@@ -61418,6 +61565,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "no caminho de Allah. Esses são os verídicos",
+     "ar": "فِي سَبِيلِ اللَّهِ ۚ أُولَٰئِكَ هُمُ الصَّادِقُونَ",
      "span": true
     }
    ]
@@ -61746,6 +61894,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Então, quando se tornou evidente, para ele que era inimigo de Allah, rompeu com ele",
+     "ar": "فَلَمَّا تَبَيَّنَ لَهُ أَنَّهُ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ",
      "span": true
     }
    ]
@@ -63059,6 +63208,7 @@
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "ou vesti-los ou alforriar um escravo. E quem não encontra recursos, deve jejuar três dias",
+     "ar": "أَوْ كِسْوَتُهُمْ أَوْ تَحْرِيرُ رَقَبَةٍ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ",
      "span": true
     }
    ]
@@ -64322,7 +64472,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -64369,7 +64520,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -64416,7 +64568,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -64463,7 +64616,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -64510,7 +64664,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -64557,7 +64712,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Ou, aliás, desprovidos.\""
+     "text": "\"Ou, aliás, desprovidos.\"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -65538,7 +65694,8 @@
      "aya": 38,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, juro pelo que enxergais,"
+     "text": "Então, juro pelo que enxergais,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -65547,7 +65704,8 @@
      "aya": 39,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E pelo que não enxergais,"
+     "text": "E pelo que não enxergais,",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -65580,7 +65738,8 @@
      "aya": 38,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, juro pelo que enxergais,"
+     "text": "Então, juro pelo que enxergais,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -65589,7 +65748,8 @@
      "aya": 39,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E pelo que não enxergais,"
+     "text": "E pelo que não enxergais,",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -65622,7 +65782,8 @@
      "aya": 38,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, juro pelo que enxergais,"
+     "text": "Então, juro pelo que enxergais,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -65631,7 +65792,8 @@
      "aya": 39,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E pelo que não enxergais,"
+     "text": "E pelo que não enxergais,",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -65664,7 +65826,8 @@
      "aya": 38,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, juro pelo que enxergais,"
+     "text": "Então, juro pelo que enxergais,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -65673,7 +65836,8 @@
      "aya": 39,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E pelo que não enxergais,"
+     "text": "E pelo que não enxergais,",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -65706,7 +65870,8 @@
      "aya": 38,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, juro pelo que enxergais,"
+     "text": "Então, juro pelo que enxergais,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -65715,7 +65880,8 @@
      "aya": 39,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E pelo que não enxergais,"
+     "text": "E pelo que não enxergais,",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -68840,7 +69006,8 @@
      "aya": 48,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, não os beneficiará a intercessão dos intercessores."
+     "text": "Então, não os beneficiará a intercessão dos intercessores.",
+     "ar": "فَمَا تَنفَعُهُمْ شَفَاعَةُ الشَّافِعِينَ"
     }
    ],
    "mark": "machine",
@@ -70293,7 +70460,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, quando as estrelas se apagarem,"
+     "text": "Então, quando as estrelas se apagarem,",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -70329,7 +70497,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, quando as estrelas se apagarem,"
+     "text": "Então, quando as estrelas se apagarem,",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -70365,7 +70534,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, quando as estrelas se apagarem,"
+     "text": "Então, quando as estrelas se apagarem,",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -70401,7 +70571,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, quando as estrelas se apagarem,"
+     "text": "Então, quando as estrelas se apagarem,",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -70437,7 +70608,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, quando as estrelas se apagarem,"
+     "text": "Então, quando as estrelas se apagarem,",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -70473,7 +70645,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, quando as estrelas se apagarem,"
+     "text": "Então, quando as estrelas se apagarem,",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -70509,7 +70682,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Então, quando as estrelas se apagarem,"
+     "text": "Então, quando as estrelas se apagarem,",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -72523,7 +72697,8 @@
      "aya": 5,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Quanto ao que prescinde de ajuda,"
+     "text": "Quanto ao que prescinde de ajuda,",
+     "ar": "أَمَّا مَنِ اسْتَغْنَىٰ"
     }
    ],
    "mark": "machine",
@@ -72551,7 +72726,8 @@
      "aya": 5,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Quanto ao que prescinde de ajuda,"
+     "text": "Quanto ao que prescinde de ajuda,",
+     "ar": "أَمَّا مَنِ اسْتَغْنَىٰ"
     }
    ],
    "mark": "machine",
@@ -72786,7 +72962,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "De que cousa Ele o criou?"
+     "text": "De que cousa Ele o criou?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -72825,7 +73002,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "De que cousa Ele o criou?"
+     "text": "De que cousa Ele o criou?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -72864,7 +73042,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "De que cousa Ele o criou?"
+     "text": "De que cousa Ele o criou?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -72903,7 +73082,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "De que cousa Ele o criou?"
+     "text": "De que cousa Ele o criou?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -72942,7 +73122,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "De que cousa Ele o criou?"
+     "text": "De que cousa Ele o criou?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -72981,7 +73162,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "De que cousa Ele o criou?"
+     "text": "De que cousa Ele o criou?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -73020,7 +73202,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "De que cousa Ele o criou?"
+     "text": "De que cousa Ele o criou?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -73052,7 +73235,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, nela fizemos brotar grãos,"
+     "text": "E, nela fizemos brotar grãos,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -73084,7 +73268,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, nela fizemos brotar grãos,"
+     "text": "E, nela fizemos brotar grãos,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -73116,7 +73301,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, nela fizemos brotar grãos,"
+     "text": "E, nela fizemos brotar grãos,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -73148,7 +73334,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, nela fizemos brotar grãos,"
+     "text": "E, nela fizemos brotar grãos,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -73180,7 +73367,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, nela fizemos brotar grãos,"
+     "text": "E, nela fizemos brotar grãos,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -73212,7 +73400,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, nela fizemos brotar grãos,"
+     "text": "E, nela fizemos brotar grãos,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -73244,7 +73433,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, nela fizemos brotar grãos,"
+     "text": "E, nela fizemos brotar grãos,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -73276,7 +73466,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, nela fizemos brotar grãos,"
+     "text": "E, nela fizemos brotar grãos,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -73524,7 +73715,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E quando as montanhas forem movidas,"
+     "text": "E quando as montanhas forem movidas,",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -73562,7 +73754,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E quando as montanhas forem movidas,"
+     "text": "E quando as montanhas forem movidas,",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -73600,7 +73793,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E quando as montanhas forem movidas,"
+     "text": "E quando as montanhas forem movidas,",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -73638,7 +73832,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E quando as montanhas forem movidas,"
+     "text": "E quando as montanhas forem movidas,",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -73676,7 +73871,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E quando as montanhas forem movidas,"
+     "text": "E quando as montanhas forem movidas,",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -73714,7 +73910,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E quando as montanhas forem movidas,"
+     "text": "E quando as montanhas forem movidas,",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -73752,7 +73949,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E quando as montanhas forem movidas,"
+     "text": "E quando as montanhas forem movidas,",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -73790,7 +73988,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E quando as montanhas forem movidas,"
+     "text": "E quando as montanhas forem movidas,",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -73828,7 +74027,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E quando as montanhas forem movidas,"
+     "text": "E quando as montanhas forem movidas,",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -73931,7 +74131,8 @@
      "aya": 28,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Para quem, dentre vós, queira ser reto"
+     "text": "Para quem, dentre vós, queira ser reto",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ],
    "mark": "machine",
@@ -73965,7 +74166,8 @@
      "aya": 28,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Para quem, dentre vós, queira ser reto"
+     "text": "Para quem, dentre vós, queira ser reto",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ],
    "mark": "machine",
@@ -73999,7 +74201,8 @@
      "aya": 28,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Para quem, dentre vós, queira ser reto"
+     "text": "Para quem, dentre vós, queira ser reto",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ],
    "mark": "machine",
@@ -74148,7 +74351,8 @@
      "aya": 12,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Eles sabem o que fazeis."
+     "text": "Eles sabem o que fazeis.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ],
    "mark": "machine",
@@ -74181,7 +74385,8 @@
      "aya": 12,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Eles sabem o que fazeis."
+     "text": "Eles sabem o que fazeis.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ],
    "mark": "machine",
@@ -74942,7 +75147,8 @@
      "aya": 30,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, quando por eles passavam, piscavam os olhos, uns aos outros,"
+     "text": "E, quando por eles passavam, piscavam os olhos, uns aos outros,",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -74983,7 +75189,8 @@
      "aya": 30,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, quando por eles passavam, piscavam os olhos, uns aos outros,"
+     "text": "E, quando por eles passavam, piscavam os olhos, uns aos outros,",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -75024,7 +75231,8 @@
      "aya": 30,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, quando por eles passavam, piscavam os olhos, uns aos outros,"
+     "text": "E, quando por eles passavam, piscavam os olhos, uns aos outros,",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -75065,7 +75273,8 @@
      "aya": 30,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E, quando por eles passavam, piscavam os olhos, uns aos outros,"
+     "text": "E, quando por eles passavam, piscavam os olhos, uns aos outros,",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -75837,7 +76046,8 @@
      "aya": 16,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Fazedor do que Ele quer."
+     "text": "Fazedor do que Ele quer.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -75868,7 +76078,8 @@
      "aya": 16,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Fazedor do que Ele quer."
+     "text": "Fazedor do que Ele quer.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -75899,7 +76110,8 @@
      "aya": 16,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Fazedor do que Ele quer."
+     "text": "Fazedor do que Ele quer.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -75930,7 +76142,8 @@
      "aya": 16,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Fazedor do que Ele quer."
+     "text": "Fazedor do que Ele quer.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -75961,7 +76174,8 @@
      "aya": 16,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Fazedor do que Ele quer."
+     "text": "Fazedor do que Ele quer.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -75998,7 +76212,8 @@
      "aya": 19,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Mas os que renegam a Fé estão mergulhados no desmentir."
+     "text": "Mas os que renegam a Fé estão mergulhados no desmentir.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -76007,7 +76222,8 @@
      "aya": 22,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Registado em tábua custódia."
+     "text": "Registado em tábua custódia.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -76044,7 +76260,8 @@
      "aya": 19,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Mas os que renegam a Fé estão mergulhados no desmentir."
+     "text": "Mas os que renegam a Fé estão mergulhados no desmentir.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -76053,7 +76270,8 @@
      "aya": 22,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Registado em tábua custódia."
+     "text": "Registado em tábua custódia.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -76090,7 +76308,8 @@
      "aya": 19,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Mas os que renegam a Fé estão mergulhados no desmentir."
+     "text": "Mas os que renegam a Fé estão mergulhados no desmentir.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -76099,7 +76318,8 @@
      "aya": 22,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Registado em tábua custódia."
+     "text": "Registado em tábua custódia.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -76136,7 +76356,8 @@
      "aya": 19,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Mas os que renegam a Fé estão mergulhados no desmentir."
+     "text": "Mas os que renegam a Fé estão mergulhados no desmentir.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -76145,7 +76366,8 @@
      "aya": 22,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Registado em tábua custódia."
+     "text": "Registado em tábua custódia.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -76343,7 +76565,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E não um gracejo!"
+     "text": "E não um gracejo!",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ],
    "mark": "machine",
@@ -76376,7 +76599,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E não um gracejo!"
+     "text": "E não um gracejo!",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ],
    "mark": "machine",
@@ -76739,7 +76963,8 @@
      "aya": 19,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nas Páginas de Abraão e de Moisés"
+     "text": "Nas Páginas de Abraão e de Moisés",
+     "ar": "صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ"
     }
    ],
    "mark": "machine",
@@ -77077,7 +77302,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E ao céu, como foi elevado?"
+     "text": "E ao céu, como foi elevado?",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -77086,7 +77312,8 @@
      "aya": 19,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E às montanhas, como foram armadas?"
+     "text": "E às montanhas, como foram armadas?",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ],
    "mark": "machine",
@@ -77122,7 +77349,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E ao céu, como foi elevado?"
+     "text": "E ao céu, como foi elevado?",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -77131,7 +77359,8 @@
      "aya": 19,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E às montanhas, como foram armadas?"
+     "text": "E às montanhas, como foram armadas?",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ],
    "mark": "machine",
@@ -77167,7 +77396,8 @@
      "aya": 18,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E ao céu, como foi elevado?"
+     "text": "E ao céu, como foi elevado?",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -77176,7 +77406,8 @@
      "aya": 19,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "E às montanhas, como foram armadas?"
+     "text": "E às montanhas, como foram armadas?",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ],
    "mark": "machine",
@@ -77339,7 +77570,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Igual à qual nada foi criado, nas cidades?"
+     "text": "Igual à qual nada foi criado, nas cidades?",
+     "ar": "الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ"
     }
    ],
    "mark": "machine",
@@ -77370,7 +77602,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Igual à qual nada foi criado, nas cidades?"
+     "text": "Igual à qual nada foi criado, nas cidades?",
+     "ar": "الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ"
     }
    ],
    "mark": "machine",
@@ -77722,7 +77955,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Dir-se-á: \"Ó alma tranquila!"
+     "text": "Dir-se-á: \"Ó alma tranquila!",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ]
   },
@@ -77755,7 +77989,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Dir-se-á: \"Ó alma tranquila!"
+     "text": "Dir-se-á: \"Ó alma tranquila!",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ]
   },
@@ -77788,7 +78023,8 @@
      "aya": 27,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Dir-se-á: \"Ó alma tranquila!"
+     "text": "Dir-se-á: \"Ó alma tranquila!",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ]
   },
@@ -77856,7 +78092,8 @@
      "aya": 8,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não Ihe fizemos dois olhos?"
+     "text": "Não Ihe fizemos dois olhos?",
+     "ar": "أَلَمْ نَجْعَل لَّهُ عَيْنَيْنِ"
     }
    ]
   },
@@ -79232,7 +79469,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não sabe ele que Allah a tudo vê?"
+     "text": "Não sabe ele que Allah a tudo vê?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -79281,7 +79519,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não sabe ele que Allah a tudo vê?"
+     "text": "Não sabe ele que Allah a tudo vê?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -79330,7 +79569,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não sabe ele que Allah a tudo vê?"
+     "text": "Não sabe ele que Allah a tudo vê?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -79379,7 +79619,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não sabe ele que Allah a tudo vê?"
+     "text": "Não sabe ele que Allah a tudo vê?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -79428,7 +79669,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não sabe ele que Allah a tudo vê?"
+     "text": "Não sabe ele que Allah a tudo vê?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -79477,7 +79719,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não sabe ele que Allah a tudo vê?"
+     "text": "Não sabe ele que Allah a tudo vê?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -79526,7 +79769,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não sabe ele que Allah a tudo vê?"
+     "text": "Não sabe ele que Allah a tudo vê?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -79575,7 +79819,8 @@
      "aya": 14,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Não sabe ele que Allah a tudo vê?"
+     "text": "Não sabe ele que Allah a tudo vê?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -80455,7 +80700,8 @@
      "aya": 6,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "É o fogo aceso, de Allah,"
+     "text": "É o fogo aceso, de Allah,",
+     "ar": "نَارُ اللَّهِ الْمُوقَدَةُ"
     }
    ],
    "mark": "machine",
@@ -80745,7 +80991,8 @@
      "aya": 3,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Nem adorareis o que adoro.\""
+     "text": "\"Nem adorareis o que adoro.\"",
+     "ar": "وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ"
     }
    ],
    "mark": "machine",
@@ -80773,7 +81020,8 @@
      "aya": 4,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "\"Nem adorarei o que adorastes.\""
+     "text": "\"Nem adorarei o que adorastes.\"",
+     "ar": "وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ"
     }
    ],
    "mark": "machine",

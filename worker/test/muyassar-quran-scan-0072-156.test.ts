@@ -5,9 +5,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { crossSuraRuns, quranRunIndex, quotedSpans, rowRuns, reportMd, loadQuran, windowEdits, WINDOW_EDITS, EDGE_PARTICLE } from '../../scripts/translate/muyassar-quran-scan.mjs'
+import { crossSuraRuns, quranRunIndex, quotedSpans, humanQuoteSpans, rowRuns, scanAll, reportMd, loadQuran, windowEdits, WINDOW_EDITS, EDGE_PARTICLE } from '../../scripts/translate/muyassar-quran-scan.mjs'
 // @ts-expect-error a plain .mjs script
-import { checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms } from '../../scripts/translate/check.mjs'
+import { checkMuyassarRow, humanQuoteArErrors, AR_PENDING_LANGS, muyassarEntries, muyassarGlossaryTerms } from '../../scripts/translate/check.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const rows = [
@@ -126,5 +126,65 @@ describe('A1 batch 32 (decision 156, triage §1.4): an edge particle that opens 
       expect(crossSuraRuns(`قال اول ثاني ثالث رابع خامس سادس ${edge}`, '9:5', idx4, { quoted: quotedSpans(row, ayahText) })).toEqual([])
     }
     expect(EDGE_PARTICLE.test('ولا') && !EDGE_PARTICLE.test('في')).toBe(true)
+  })
+})
+
+describe('A1 batch 33 (decision 163): a human quote covers the run by its `ar`, not by the whole ayah', () => {
+  // made-up words stand for the ayah and the Muyassar (not source texts)
+  const ayah = 'اول ثاني ثالث رابع خامس سادس سابع'
+  const ayahText = (ref: string) => ({ '2:1': ayah })[ref]
+  const ar = 'قال اول ثاني ثالث رابع خامس سادس ثم ذهبوا'
+  const q = { idx, ayahText, ownWordsOf: () => new Set<string>() }
+  const hq = (a?: string, edge?: string) => ({ kind: 'ayah', ref: '2:1', ...(a ? { ar: a } : {}), ...(edge ? { edge } : {}) })
+  const run = (humanQuotes: unknown[]) => rowRuns({ id: 'quran:9:5', ar, text: 'x', humanQuotes }, q)
+
+  it('an `ar` that covers the six words quotes the run; a shorter one leaves it a run; no `ar` is still the whole ayah', () => {
+    expect(run([hq('اول ثاني ثالث رابع خامس سادس')])).toEqual([])
+    expect(run([hq('اول ثاني ثالث رابع خامس')])).toHaveLength(1)
+    expect(run([hq('ثاني ثالث رابع خامس سادس سابع')])).toHaveLength(1)
+    expect(run([hq()])).toEqual([])
+  })
+
+  it('the `ar` of entries side by side in the ayah are one span (42:11 says «لكم من أنفسكم أزواجا» and «لتسكنوا إليها وجعل» by two quotes)', () => {
+    expect(run([hq('اول ثاني ثالث'), hq('رابع خامس سادس')])).toEqual([])
+    expect(run([hq('اول ثاني ثالث'), hq('خامس سادس')])).toHaveLength(1)
+    expect(humanQuoteSpans([hq('اول ثاني ثالث'), hq('رابع خامس')], ayahText)).toEqual([{ words: ['اول', 'ثاني', 'ثالث', 'رابع', 'خامس'], edge: [] }])
+  })
+
+  it('a declared `edge` word beside `ar` may stay outside (15:86 «شيء», 57:19 «أولئك»), and only that word', () => {
+    expect(run([hq('ثاني ثالث رابع خامس سادس', 'اول')])).toEqual([])
+    expect(run([hq('ثاني ثالث رابع خامس سادس')])).toHaveLength(1)
+    expect(run([hq('ثالث رابع خامس سادس', 'اول')])).toHaveLength(1)
+    // the edge particle of review 32 may go at the other end with the declared one
+    const wide = quranRunIndex([...rows, { sura: 5, aya: 1, text: 'اول ثاني ثالث رابع خامس سادس ولا اخر' }])
+    const p = { id: 'quran:9:5', ar: 'قال اول ثاني ثالث رابع خامس سادس ولا', text: 'x' }
+    expect(rowRuns({ ...p, humanQuotes: [hq('ثاني ثالث رابع خامس سادس', 'اول')] }, { ...q, idx: wide })).toEqual([])
+  })
+
+  it('the row checker reads `ar`: missing is an error (but for the pending Hausa file), whole consecutive words of the ayah, the whole ayah for a whole-ayah quote, the edge beside it', () => {
+    const base = { sura: 2, aya: 1, text: 'x' }
+    const shownWhole = 'x'
+    expect(humanQuoteArErrors(base, 'de', shownWhole, ayah).join()).toMatch(/no `ar`.*decision 163/)
+    expect(AR_PENDING_LANGS).toEqual(['ha'])
+    expect(humanQuoteArErrors(base, 'ha', shownWhole, ayah)).toEqual([])
+    expect(humanQuoteArErrors({ ...base, ar: 'ثالث رابع', span: true }, 'de', 'xx', ayah)).toEqual([])
+    expect(humanQuoteArErrors({ ...base, ar: 'ثالث خامس', span: true }, 'de', 'xx', ayah).join()).toMatch(/not whole consecutive words/)
+    // a quote of the whole ayah as the app shows it says the whole ayah
+    expect(humanQuoteArErrors({ ...base, ar: 'ثالث رابع' }, 'de', 'x', ayah).join()).toMatch(/whole ayah/)
+    expect(humanQuoteArErrors({ ...base, ar: ayah }, 'de', 'x', ayah)).toEqual([])
+    // an edge: one word, a span, beside `ar`
+    expect(humanQuoteArErrors({ ...base, ar: 'ثالث رابع', span: true, edge: 'ثاني' }, 'de', 'xx', ayah)).toEqual([])
+    expect(humanQuoteArErrors({ ...base, ar: 'ثالث رابع', span: true, edge: 'سادس' }, 'de', 'xx', ayah).join()).toMatch(/not the word beside/)
+    expect(humanQuoteArErrors({ ...base, ar: 'ثالث رابع', edge: 'ثاني' }, 'de', 'xx', ayah).join()).toMatch(/edge/)
+  })
+
+  it('in the real data: the languages carry `ar` on every quote, and no run is left that `ar` does not cover', () => {
+    if (!fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))) return
+    const per = scanAll({ langs: ['ms', 'de', 'pt', 'ur'] })
+    for (const l of ['ms', 'de', 'pt', 'ur']) {
+      expect(per[l].noAr, l).toBe(0)
+      // ms 6:90 is the one known run of decision 156 left in a published file
+      expect(per[l].found.filter((f: { id: string }) => f.id !== 'quran:6:90'), l).toEqual([])
+    }
   })
 })

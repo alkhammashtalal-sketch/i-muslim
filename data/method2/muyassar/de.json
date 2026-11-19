@@ -67,7 +67,8 @@
      "aya": 2,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Das Lob gebührt Allah, dem Herrn der Welten(bewohner),"
+     "text": "Das Lob gebührt Allah, dem Herrn der Welten(bewohner),",
+     "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -193,6 +194,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "denen Allah Gunst erwiesen hat unter den Propheten, den Wahrhaftigen, den Märtyrern und den Rechtschaffenen",
+     "ar": "عَلَيْهِم مِّنَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ",
      "span": true
     }
    ]
@@ -5154,7 +5156,8 @@
      "aya": 30,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Da warfen sich die Engel allesamt zusammen nieder,"
+     "text": "Da warfen sich die Engel allesamt zusammen nieder,",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -5185,7 +5188,8 @@
      "aya": 30,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Da warfen sich die Engel allesamt zusammen nieder,"
+     "text": "Da warfen sich die Engel allesamt zusammen nieder,",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -6344,6 +6348,8 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "weder auf der Erde noch im Himmel",
+     "ar": "فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+     "edge": "شيء",
      "span": true
     }
    ]
@@ -6544,7 +6550,8 @@
      "aya": 95,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Wir genügen dir (als Schutz) vor den Spöttern,"
+     "text": "Wahrlich, Wir genügen dir (als Schutz) vor den Spöttern,",
+     "ar": "إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ"
     }
    ],
    "mark": "machine",
@@ -6577,7 +6584,8 @@
      "aya": 95,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Wir genügen dir (als Schutz) vor den Spöttern,"
+     "text": "Wahrlich, Wir genügen dir (als Schutz) vor den Spöttern,",
+     "ar": "إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ"
     }
    ],
    "mark": "machine",
@@ -8056,6 +8064,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "im Diesseits, und im Jenseits gibt es für sie gewaltige Strafe",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ",
      "span": true
     }
    ]
@@ -14421,7 +14430,8 @@
      "aya": 2,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Diese Verse sind) zur Erinnerung an die Barmherzigkeit deines Herrn zu Seinem Diener Zakariyya."
+     "text": "(Diese Verse sind) zur Erinnerung an die Barmherzigkeit deines Herrn zu Seinem Diener Zakariyya.",
+     "ar": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّا"
     }
    ],
    "mark": "machine",
@@ -16517,7 +16527,8 @@
      "aya": 5,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Der Allerbarmer hat Sich (mit Seinem Wesen) über den Thron erhoben."
+     "text": "Der Allerbarmer hat Sich (mit Seinem Wesen) über den Thron erhoben.",
+     "ar": "الرَّحْمَٰنُ عَلَى الْعَرْشِ اسْتَوَىٰ"
     }
    ],
    "mark": "machine",
@@ -16972,7 +16983,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17012,7 +17024,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17052,7 +17065,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17092,7 +17106,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17132,7 +17147,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17172,7 +17188,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17212,7 +17229,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17252,7 +17270,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17292,7 +17311,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17332,7 +17352,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -17372,7 +17393,8 @@
      "aya": 35,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Du siehst uns wohl.“"
+     "text": "Wahrlich, Du siehst uns wohl.“",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ],
    "mark": "machine",
@@ -22386,6 +22408,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "dahinein zurückgebracht, und es wird zu ihnen gesagt: „Kostet die Strafe des (Höllen)feuers",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -22422,6 +22445,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "dahinein zurückgebracht, und es wird zu ihnen gesagt: „Kostet die Strafe des (Höllen)feuers",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -22458,6 +22482,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "dahinein zurückgebracht, und es wird zu ihnen gesagt: „Kostet die Strafe des (Höllen)feuers",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -22494,6 +22519,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "dahinein zurückgebracht, und es wird zu ihnen gesagt: „Kostet die Strafe des (Höllen)feuers",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -22981,7 +23007,8 @@
      "aya": 43,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und (auch) das Volk Ibrahims und das Volk Luts"
+     "text": "und (auch) das Volk Ibrahims und das Volk Luts",
+     "ar": "وَقَوْمُ إِبْرَاهِيمَ وَقَوْمُ لُوطٍ"
     }
    ]
   },
@@ -23015,7 +23042,8 @@
      "aya": 43,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und (auch) das Volk Ibrahims und das Volk Luts"
+     "text": "und (auch) das Volk Ibrahims und das Volk Luts",
+     "ar": "وَقَوْمُ إِبْرَاهِيمَ وَقَوْمُ لُوطٍ"
     }
    ]
   },
@@ -23049,7 +23077,8 @@
      "aya": 43,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und (auch) das Volk Ibrahims und das Volk Luts"
+     "text": "und (auch) das Volk Ibrahims und das Volk Luts",
+     "ar": "وَقَوْمُ إِبْرَاهِيمَ وَقَوْمُ لُوطٍ"
     }
    ]
   },
@@ -24003,7 +24032,8 @@
      "aya": 5,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und denjenigen, die ihre Scham hüten,"
+     "text": "und denjenigen, die ihre Scham hüten,",
+     "ar": "وَالَّذِينَ هُمْ لِفُرُوجِهِمْ حَافِظُونَ"
     }
    ]
   },
@@ -25055,7 +25085,8 @@
      "aya": 57,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, diejenigen, die aus Furcht vor ihrem Herrn besorgt sind"
+     "text": "Wahrlich, diejenigen, die aus Furcht vor ihrem Herrn besorgt sind",
+     "ar": "إِنَّ الَّذِينَ هُم مِّنْ خَشْيَةِ رَبِّهِم مُّشْفِقُونَ"
     }
    ]
   },
@@ -25623,7 +25654,8 @@
      "aya": 86,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Sag: „Wer ist der Herr der sieben Himmel und der Herr des gewaltigen Thrones?“"
+     "text": "Sag: „Wer ist der Herr der sieben Himmel und der Herr des gewaltigen Thrones?“",
+     "ar": "قُلْ مَن رَّبُّ السَّمَاوَاتِ السَّبْعِ وَرَبُّ الْعَرْشِ الْعَظِيمِ"
     }
    ],
    "mark": "machine",
@@ -28994,7 +29026,8 @@
      "aya": 51,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und wenn Wir wollten, würden Wir fürwahr in jeder Ortschaft einen Warner erstehen lassen."
+     "text": "Und wenn Wir wollten, würden Wir fürwahr in jeder Ortschaft einen Warner erstehen lassen.",
+     "ar": "وَلَوْ شِئْنَا لَبَعَثْنَا فِي كُلِّ قَرْيَةٍ نَّذِيرًا"
     }
    ]
   },
@@ -29027,7 +29060,8 @@
      "aya": 51,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und wenn Wir wollten, würden Wir fürwahr in jeder Ortschaft einen Warner erstehen lassen."
+     "text": "Und wenn Wir wollten, würden Wir fürwahr in jeder Ortschaft einen Warner erstehen lassen.",
+     "ar": "وَلَوْ شِئْنَا لَبَعَثْنَا فِي كُلِّ قَرْيَةٍ نَّذِيرًا"
     }
    ]
   },
@@ -29403,6 +29437,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "außer gegenüber ihren Gattinnen oder dem, was ihre rechte Hand (an Sklavinnen) besitzt",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -29460,6 +29495,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "außer gegenüber ihren Gattinnen oder dem, was ihre rechte Hand (an Sklavinnen) besitzt",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -29517,6 +29553,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "außer gegenüber ihren Gattinnen oder dem, was ihre rechte Hand (an Sklavinnen) besitzt",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -29574,6 +29611,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "außer gegenüber ihren Gattinnen oder dem, was ihre rechte Hand (an Sklavinnen) besitzt",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -30754,7 +30792,8 @@
      "aya": 48,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "den Herrn von Musa und Harun.“"
+     "text": "den Herrn von Musa und Harun.“",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -30785,7 +30824,8 @@
      "aya": 48,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "den Herrn von Musa und Harun.“"
+     "text": "den Herrn von Musa und Harun.“",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -30816,7 +30856,8 @@
      "aya": 48,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "den Herrn von Musa und Harun.“"
+     "text": "den Herrn von Musa und Harun.“",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -31191,7 +31232,8 @@
      "aya": 65,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und Wir (er)retteten Musa und diejenigen, die mit ihm waren, allesamt."
+     "text": "Und Wir (er)retteten Musa und diejenigen, die mit ihm waren, allesamt.",
+     "ar": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -31224,7 +31266,8 @@
      "aya": 65,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und Wir (er)retteten Musa und diejenigen, die mit ihm waren, allesamt."
+     "text": "Und Wir (er)retteten Musa und diejenigen, die mit ihm waren, allesamt.",
+     "ar": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -31257,7 +31300,8 @@
      "aya": 65,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und Wir (er)retteten Musa und diejenigen, die mit ihm waren, allesamt."
+     "text": "Und Wir (er)retteten Musa und diejenigen, die mit ihm waren, allesamt.",
+     "ar": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -31309,7 +31353,8 @@
      "aya": 68,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und dein Herr ist ja fürwahr der Allmächtige und Barmherzige."
+     "text": "Und dein Herr ist ja fürwahr der Allmächtige und Barmherzige.",
+     "ar": "وَإِنَّ رَبَّكَ لَهُوَ الْعَزِيزُ الرَّحِيمُ"
     }
    ]
   },
@@ -31461,7 +31506,8 @@
      "aya": 76,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "ihr und eure Vorväter?"
+     "text": "ihr und eure Vorväter?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -31499,7 +31545,8 @@
      "aya": 76,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "ihr und eure Vorväter?"
+     "text": "ihr und eure Vorväter?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -31537,7 +31584,8 @@
      "aya": 76,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "ihr und eure Vorväter?"
+     "text": "ihr und eure Vorväter?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -31575,7 +31623,8 @@
      "aya": 76,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "ihr und eure Vorväter?"
+     "text": "ihr und eure Vorväter?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -31613,7 +31662,8 @@
      "aya": 76,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "ihr und eure Vorväter?"
+     "text": "ihr und eure Vorväter?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -31651,7 +31701,8 @@
      "aya": 76,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "ihr und eure Vorväter?"
+     "text": "ihr und eure Vorväter?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -31689,7 +31740,8 @@
      "aya": 76,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "ihr und eure Vorväter?"
+     "text": "ihr und eure Vorväter?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -31727,7 +31779,8 @@
      "aya": 76,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "ihr und eure Vorväter?"
+     "text": "ihr und eure Vorväter?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -31840,7 +31893,8 @@
      "aya": 89,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "außer wer zu Allah mit heilem Herzen kommt.“"
+     "text": "außer wer zu Allah mit heilem Herzen kommt.“",
+     "ar": "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ"
     }
    ]
   },
@@ -31871,7 +31925,8 @@
      "aya": 89,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "außer wer zu Allah mit heilem Herzen kommt.“"
+     "text": "außer wer zu Allah mit heilem Herzen kommt.“",
+     "ar": "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ"
     }
    ]
   },
@@ -31902,7 +31957,8 @@
      "aya": 89,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "außer wer zu Allah mit heilem Herzen kommt.“"
+     "text": "außer wer zu Allah mit heilem Herzen kommt.“",
+     "ar": "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ"
     }
    ]
   },
@@ -32065,7 +32121,8 @@
      "aya": 98,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "als wir euch dem Herrn der Weltenbewohner gleichsetzten."
+     "text": "als wir euch dem Herrn der Weltenbewohner gleichsetzten.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -32102,7 +32159,8 @@
      "aya": 98,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "als wir euch dem Herrn der Weltenbewohner gleichsetzten."
+     "text": "als wir euch dem Herrn der Weltenbewohner gleichsetzten.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -32139,7 +32197,8 @@
      "aya": 98,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "als wir euch dem Herrn der Weltenbewohner gleichsetzten."
+     "text": "als wir euch dem Herrn der Weltenbewohner gleichsetzten.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -32176,7 +32235,8 @@
      "aya": 98,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "als wir euch dem Herrn der Weltenbewohner gleichsetzten."
+     "text": "als wir euch dem Herrn der Weltenbewohner gleichsetzten.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -32322,7 +32382,8 @@
      "aya": 107,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter."
+     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -32368,7 +32429,8 @@
      "aya": 107,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter."
+     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -32414,7 +32476,8 @@
      "aya": 107,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter."
+     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -32460,7 +32523,8 @@
      "aya": 107,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter."
+     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -32506,7 +32570,8 @@
      "aya": 107,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter."
+     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -32552,7 +32617,8 @@
      "aya": 107,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter."
+     "text": "Wahrlich, ich bin für euch ein vertrauenswürdiger Gesandter.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -33154,7 +33220,8 @@
      "aya": 138,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und wir werden nicht gestraft werden.“"
+     "text": "Und wir werden nicht gestraft werden.“",
+     "ar": "وَمَا نَحْنُ بِمُعَذَّبِينَ"
     }
    ]
   },
@@ -33182,7 +33249,8 @@
      "aya": 138,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und wir werden nicht gestraft werden.“"
+     "text": "Und wir werden nicht gestraft werden.“",
+     "ar": "وَمَا نَحْنُ بِمُعَذَّبِينَ"
     }
    ]
   },
@@ -34938,7 +35006,8 @@
      "aya": 218,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Der dich sieht, wenn du aufrecht stehst,"
+     "text": "Der dich sieht, wenn du aufrecht stehst,",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ]
   },
@@ -34969,7 +35038,8 @@
      "aya": 218,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Der dich sieht, wenn du aufrecht stehst,"
+     "text": "Der dich sieht, wenn du aufrecht stehst,",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ]
   },
@@ -35000,7 +35070,8 @@
      "aya": 218,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Der dich sieht, wenn du aufrecht stehst,"
+     "text": "Der dich sieht, wenn du aufrecht stehst,",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ]
   },
@@ -35031,7 +35102,8 @@
      "aya": 218,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Der dich sieht, wenn du aufrecht stehst,"
+     "text": "Der dich sieht, wenn du aufrecht stehst,",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ]
   },
@@ -35189,7 +35261,8 @@
      "aya": 226,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dass sie sagen, was sie nicht tun?"
+     "text": "und dass sie sagen, was sie nicht tun?",
+     "ar": "وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ"
     }
    ]
   },
@@ -35221,7 +35294,8 @@
      "aya": 226,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dass sie sagen, was sie nicht tun?"
+     "text": "und dass sie sagen, was sie nicht tun?",
+     "ar": "وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ"
     }
    ]
   },
@@ -35253,7 +35327,8 @@
      "aya": 226,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dass sie sagen, was sie nicht tun?"
+     "text": "und dass sie sagen, was sie nicht tun?",
+     "ar": "وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ"
     }
    ]
   },
@@ -40054,6 +40129,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "vor Allah schützen könnte, wenn Er euch Schlechtes will",
+     "ar": "مِّنَ اللَّهِ إِنْ أَرَادَ بِكُمْ سُوءًا",
      "span": true
     }
    ]
@@ -40249,7 +40325,8 @@
      "aya": 30,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Er sagte: „Mein Herr, unterstütze mich gegen das unheilstiftende Volk.“"
+     "text": "Er sagte: „Mein Herr, unterstütze mich gegen das unheilstiftende Volk.“",
+     "ar": "قَالَ رَبِّ انصُرْنِي عَلَى الْقَوْمِ الْمُفْسِدِينَ"
     }
    ],
    "mark": "machine",
@@ -40624,6 +40701,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "die Jizyah(-Steuer) aus der Hand entrichten, während sie hierbei unterwürfig sind",
+     "ar": "يُعْطُوا الْجِزْيَةَ عَن يَدٍ وَهُمْ صَاغِرُونَ",
      "span": true
     }
    ]
@@ -41770,6 +41848,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Nichts ist Ihm gleich; und Er ist der Allhörende und der Allsehende",
+     "ar": "لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ",
      "span": true
     }
    ]
@@ -46928,6 +47007,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "vor Allah bleibt nichts verborgen, weder auf der Erde noch im Himmel",
+     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
      "span": true
     }
    ]
@@ -47367,7 +47447,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hierauf machte Er seine Nachkommenschaft aus einem Auszug aus verächtlichem Wasser."
+     "text": "Hierauf machte Er seine Nachkommenschaft aus einem Auszug aus verächtlichem Wasser.",
+     "ar": "ثُمَّ جَعَلَ نَسْلَهُ مِن سُلَالَةٍ مِّن مَّاءٍ مَّهِينٍ"
     }
    ]
   },
@@ -47558,7 +47639,8 @@
      "aya": 23,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Du bist nur ein Warner."
+     "text": "Du bist nur ein Warner.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -47609,7 +47691,8 @@
      "aya": 23,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Du bist nur ein Warner."
+     "text": "Du bist nur ein Warner.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -47660,7 +47743,8 @@
      "aya": 23,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Du bist nur ein Warner."
+     "text": "Du bist nur ein Warner.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -47711,7 +47795,8 @@
      "aya": 23,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Du bist nur ein Warner."
+     "text": "Du bist nur ein Warner.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -47762,7 +47847,8 @@
      "aya": 23,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Du bist nur ein Warner."
+     "text": "Du bist nur ein Warner.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -47813,7 +47899,8 @@
      "aya": 23,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Du bist nur ein Warner."
+     "text": "Du bist nur ein Warner.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -49672,7 +49759,8 @@
      "aya": 63,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Das ist die Hölle, die euch stets angedroht wurde."
+     "text": "Das ist die Hölle, die euch stets angedroht wurde.",
+     "ar": "هَٰذِهِ جَهَنَّمُ الَّتِي كُنتُمْ تُوعَدُونَ"
     }
    ],
    "mark": "machine",
@@ -50953,7 +51041,8 @@
      "aya": 43,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "in den Gärten der Wonne,"
+     "text": "in den Gärten der Wonne,",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ],
    "mark": "machine",
@@ -50983,7 +51072,8 @@
      "aya": 43,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "in den Gärten der Wonne,"
+     "text": "in den Gärten der Wonne,",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ],
    "mark": "machine",
@@ -51013,7 +51103,8 @@
      "aya": 44,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "auf Liegen (ruhend), einander gegenüber,"
+     "text": "auf Liegen (ruhend), einander gegenüber,",
+     "ar": "عَلَىٰ سُرُرٍ مُّتَقَابِلِينَ"
     }
    ],
    "mark": "machine",
@@ -51130,7 +51221,8 @@
      "aya": 50,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "So wenden sich die einen den anderen zu und fragen sich gegenseitig."
+     "text": "So wenden sich die einen den anderen zu und fragen sich gegenseitig.",
+     "ar": "فَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَسَاءَلُونَ"
     }
    ],
    "mark": "machine",
@@ -51798,7 +51890,8 @@
      "aya": 82,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hierauf ließen Wir die anderen ertrinken."
+     "text": "Hierauf ließen Wir die anderen ertrinken.",
+     "ar": "ثُمَّ أَغْرَقْنَا الْآخَرِينَ"
     }
    ],
    "mark": "machine",
@@ -51835,7 +51928,8 @@
      "aya": 87,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“"
+     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -51872,7 +51966,8 @@
      "aya": 87,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“"
+     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -51909,7 +52004,8 @@
      "aya": 87,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“"
+     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -51946,7 +52042,8 @@
      "aya": 87,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“"
+     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -51983,7 +52080,8 @@
      "aya": 87,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“"
+     "text": "Welche Meinung habt ihr denn vom Herrn der Weltenbewohner?“",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -52112,7 +52210,8 @@
      "aya": 92,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Was ist mit euch, dass ihr nicht redet?“"
+     "text": "Was ist mit euch, dass ihr nicht redet?“",
+     "ar": "مَا لَكُمْ لَا تَنطِقُونَ"
     }
    ],
    "mark": "machine",
@@ -52142,7 +52241,8 @@
      "aya": 92,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Was ist mit euch, dass ihr nicht redet?“"
+     "text": "Was ist mit euch, dass ihr nicht redet?“",
+     "ar": "مَا لَكُمْ لَا تَنطِقُونَ"
     }
    ],
    "mark": "machine",
@@ -52539,7 +52639,8 @@
      "aya": 111,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Er gehört ja zu Unseren gläubigen Dienern."
+     "text": "Er gehört ja zu Unseren gläubigen Dienern.",
+     "ar": "إِنَّهُ مِنْ عِبَادِنَا الْمُؤْمِنِينَ"
     }
    ],
    "mark": "machine",
@@ -52612,7 +52713,8 @@
      "aya": 114,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und Wir erwiesen ja bereits Musa und Harun eine Wohltat"
+     "text": "Und Wir erwiesen ja bereits Musa und Harun eine Wohltat",
+     "ar": "وَلَقَدْ مَنَنَّا عَلَىٰ مُوسَىٰ وَهَارُونَ"
     }
    ],
    "mark": "machine",
@@ -52642,7 +52744,8 @@
      "aya": 114,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und Wir erwiesen ja bereits Musa und Harun eine Wohltat"
+     "text": "Und Wir erwiesen ja bereits Musa und Harun eine Wohltat",
+     "ar": "وَلَقَدْ مَنَنَّا عَلَىٰ مُوسَىٰ وَهَارُونَ"
     }
    ],
    "mark": "machine",
@@ -53044,7 +53147,8 @@
      "aya": 134,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Als Wir ihn und seine Angehörigen allesamt erretteten,"
+     "text": "Als Wir ihn und seine Angehörigen allesamt erretteten,",
+     "ar": "إِذْ نَجَّيْنَاهُ وَأَهْلَهُ أَجْمَعِينَ"
     }
    ],
    "mark": "machine",
@@ -53072,7 +53176,8 @@
      "aya": 134,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Als Wir ihn und seine Angehörigen allesamt erretteten,"
+     "text": "Als Wir ihn und seine Angehörigen allesamt erretteten,",
+     "ar": "إِذْ نَجَّيْنَاهُ وَأَهْلَهُ أَجْمَعِينَ"
     }
    ],
    "mark": "machine",
@@ -53100,7 +53205,8 @@
      "aya": 134,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Als Wir ihn und seine Angehörigen allesamt erretteten,"
+     "text": "Als Wir ihn und seine Angehörigen allesamt erretteten,",
+     "ar": "إِذْ نَجَّيْنَاهُ وَأَهْلَهُ أَجْمَعِينَ"
     }
    ],
    "mark": "machine",
@@ -53417,7 +53523,8 @@
      "aya": 152,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "„Allah hat gezeugt.“ Wahrlich, sie sind aber Lügner."
+     "text": "„Allah hat gezeugt.“ Wahrlich, sie sind aber Lügner.",
+     "ar": "وَلَدَ اللَّهُ وَإِنَّهُمْ لَكَاذِبُونَ"
     }
    ],
    "mark": "machine",
@@ -53452,7 +53559,8 @@
      "aya": 152,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "„Allah hat gezeugt.“ Wahrlich, sie sind aber Lügner."
+     "text": "„Allah hat gezeugt.“ Wahrlich, sie sind aber Lügner.",
+     "ar": "وَلَدَ اللَّهُ وَإِنَّهُمْ لَكَاذِبُونَ"
     }
    ],
    "mark": "machine",
@@ -54131,7 +54239,8 @@
      "aya": 182,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und alles Lob gebührt Allah, dem Herrn der Welten(bewohner)."
+     "text": "Und alles Lob gebührt Allah, dem Herrn der Welten(bewohner).",
+     "ar": "وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -55790,7 +55899,8 @@
      "aya": 73,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Da warfen sich die Engel alle zusammen nieder,"
+     "text": "Da warfen sich die Engel alle zusammen nieder,",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -55827,7 +55937,8 @@
      "aya": 73,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Da warfen sich die Engel alle zusammen nieder,"
+     "text": "Da warfen sich die Engel alle zusammen nieder,",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -55970,7 +56081,8 @@
      "aya": 81,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "bis zum Tag der festgelegten Zeit.“"
+     "text": "bis zum Tag der festgelegten Zeit.“",
+     "ar": "إِلَىٰ يَوْمِ الْوَقْتِ الْمَعْلُومِ"
     }
    ],
    "mark": "machine",
@@ -56000,7 +56112,8 @@
      "aya": 81,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "bis zum Tag der festgelegten Zeit.“"
+     "text": "bis zum Tag der festgelegten Zeit.“",
+     "ar": "إِلَىٰ يَوْمِ الْوَقْتِ الْمَعْلُومِ"
     }
    ],
    "mark": "machine",
@@ -57026,6 +57139,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "oder sagt: „Mir ist (Offenbarung) eingegeben worden“, während ihm überhaupt nichts eingegeben worden ist",
+     "ar": "أَوْ قَالَ أُوحِيَ إِلَيَّ وَلَمْ يُوحَ إِلَيْهِ شَيْءٌ",
      "span": true
     }
    ]
@@ -60016,7 +60130,8 @@
      "aya": 2,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Dies ist) eine Hinabsendung vom Allerbarmer, dem Barmherzigen."
+     "text": "(Dies ist) eine Hinabsendung vom Allerbarmer, dem Barmherzigen.",
+     "ar": "تَنزِيلٌ مِّنَ الرَّحْمَٰنِ الرَّحِيمِ"
     }
    ],
    "mark": "machine",
@@ -60247,6 +60362,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Der die Himmel und die Erde in sechs Tagen erschuf",
+     "ar": "خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ",
      "span": true
     }
    ]
@@ -60923,6 +61039,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "diejenigen, die bei deinem Herrn sind, sind nicht zu hochmütig dazu",
+     "ar": "الَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ عَنْ",
      "span": true
     }
    ]
@@ -61310,6 +61427,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "vor Allah bleibt nichts verborgen, weder auf der Erde noch im Himmel",
+     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
      "span": true
     }
    ]
@@ -61559,6 +61677,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "dass Er euch aus euch selbst Gattinnen erschaffen hat",
+     "ar": "لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا",
      "span": true
     },
     {
@@ -61569,6 +61688,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "damit ihr bei ihnen Ruhe findet; und Er hat",
+     "ar": "لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ",
      "span": true
     }
    ]
@@ -61715,6 +61835,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "im Diesseits, und im Jenseits gibt es für sie gewaltige Strafe",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ",
      "span": true
     }
    ]
@@ -62721,7 +62842,8 @@
      "aya": 7,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und kein Gesandter kam zu ihnen, außer dass sie sich über ihn lustig gemacht hätten."
+     "text": "Und kein Gesandter kam zu ihnen, außer dass sie sich über ihn lustig gemacht hätten.",
+     "ar": "وَمَا يَأْتِيهِم مِّن نَّبِيٍّ إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ"
     }
    ],
    "mark": "machine",
@@ -62758,7 +62880,8 @@
      "aya": 7,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und kein Gesandter kam zu ihnen, außer dass sie sich über ihn lustig gemacht hätten."
+     "text": "Und kein Gesandter kam zu ihnen, außer dass sie sich über ihn lustig gemacht hätten.",
+     "ar": "وَمَا يَأْتِيهِم مِّن نَّبِيٍّ إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ"
     }
    ],
    "mark": "machine",
@@ -62795,7 +62918,8 @@
      "aya": 7,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und kein Gesandter kam zu ihnen, außer dass sie sich über ihn lustig gemacht hätten."
+     "text": "Und kein Gesandter kam zu ihnen, außer dass sie sich über ihn lustig gemacht hätten.",
+     "ar": "وَمَا يَأْتِيهِم مِّن نَّبِيٍّ إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ"
     }
    ],
    "mark": "machine",
@@ -63555,6 +63679,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Nicht dir obliegt ihre Rechtleitung, sondern Allah leitet recht, wen Er will",
+     "ar": "عَلَيْكَ هُدَاهُمْ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ",
      "span": true
     }
    ]
@@ -63969,7 +64094,8 @@
      "aya": 98,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Es wird dann zu ihnen gesagt:) „Wahrlich, ihr und das, was ihr anstatt Allahs anbetet, (ihr) seid Brennstoff der Hölle. Ihr werdet darin hineingehen.“"
+     "text": "(Es wird dann zu ihnen gesagt:) „Wahrlich, ihr und das, was ihr anstatt Allahs anbetet, (ihr) seid Brennstoff der Hölle. Ihr werdet darin hineingehen.“",
+     "ar": "إِنَّكُمْ وَمَا تَعْبُدُونَ مِن دُونِ اللَّهِ حَصَبُ جَهَنَّمَ أَنتُمْ لَهَا وَارِدُونَ"
     },
     {
      "kind": "ayah",
@@ -63978,7 +64104,8 @@
      "aya": 101,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, diejenigen, für die das Beste von Uns her vorausbestimmt ist, sie werden von ihr (also der Hölle) ferngehalten."
+     "text": "Wahrlich, diejenigen, für die das Beste von Uns her vorausbestimmt ist, sie werden von ihr (also der Hölle) ferngehalten.",
+     "ar": "إِنَّ الَّذِينَ سَبَقَتْ لَهُم مِّنَّا الْحُسْنَىٰ أُولَٰئِكَ عَنْهَا مُبْعَدُونَ"
     }
    ],
    "mark": "machine",
@@ -64719,7 +64846,8 @@
      "aya": 1,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt."
+     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -64780,7 +64908,8 @@
      "aya": 1,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt."
+     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -64841,7 +64970,8 @@
      "aya": 1,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt."
+     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -64902,7 +65032,8 @@
      "aya": 1,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt."
+     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -64963,7 +65094,8 @@
      "aya": 1,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt."
+     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -65024,7 +65156,8 @@
      "aya": 1,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt."
+     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -65085,7 +65218,8 @@
      "aya": 1,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt."
+     "text": "Wir haben ihn ja in der Nacht der Bestimmung hinabgesandt.",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -65408,7 +65542,8 @@
      "aya": 23,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "- „So zieh bei Nacht mit Meinen Dienern fort; ihr werdet ja verfolgt werden."
+     "text": "- „So zieh bei Nacht mit Meinen Dienern fort; ihr werdet ja verfolgt werden.",
+     "ar": "فَأَسْرِ بِعِبَادِي لَيْلًا إِنَّكُم مُّتَّبَعُونَ"
     }
    ],
    "mark": "machine",
@@ -65838,7 +65973,8 @@
      "aya": 43,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, der Zaqqum-Baum"
+     "text": "Wahrlich, der Zaqqum-Baum",
+     "ar": "إِنَّ شَجَرَتَ الزَّقُّومِ"
     }
    ],
    "mark": "machine",
@@ -65869,7 +66005,8 @@
      "aya": 43,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, der Zaqqum-Baum"
+     "text": "Wahrlich, der Zaqqum-Baum",
+     "ar": "إِنَّ شَجَرَتَ الزَّقُّومِ"
     }
    ],
    "mark": "machine",
@@ -66029,7 +66166,8 @@
      "aya": 52,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "in Gärten und an Quellen."
+     "text": "in Gärten und an Quellen.",
+     "ar": "فِي جَنَّاتٍ وَعُيُونٍ"
     }
    ],
    "mark": "machine",
@@ -68780,7 +68918,8 @@
      "aya": 1,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, Wir haben dir einen deutlichen Sieg verliehen,"
+     "text": "Wahrlich, Wir haben dir einen deutlichen Sieg verliehen,",
+     "ar": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا"
     }
    ],
    "mark": "machine",
@@ -69298,6 +69437,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "sie werden für sich anstatt Allahs weder Schutzherrn noch Helfer finden",
+     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
      "span": true
     }
    ]
@@ -69343,6 +69483,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "sie werden für sich anstatt Allahs weder Schutzherrn noch Helfer finden",
+     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
      "span": true
     }
    ]
@@ -69388,6 +69529,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "sie werden für sich anstatt Allahs weder Schutzherrn noch Helfer finden",
+     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
      "span": true
     }
    ]
@@ -71478,7 +71620,8 @@
      "aya": 22,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und im Himmel ist eure Versorgung und das, was euch versprochen wird."
+     "text": "Und im Himmel ist eure Versorgung und das, was euch versprochen wird.",
+     "ar": "وَفِي السَّمَاءِ رِزْقُكُمْ وَمَا تُوعَدُونَ"
     }
    ],
    "mark": "machine",
@@ -72212,7 +72355,8 @@
      "aya": 57,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Weder will Ich von ihnen irgendeine Versorgung noch will Ich, dass sie Mir zu essen geben."
+     "text": "Weder will Ich von ihnen irgendeine Versorgung noch will Ich, dass sie Mir zu essen geben.",
+     "ar": "مَا أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ"
     }
    ],
    "mark": "machine",
@@ -72663,7 +72807,8 @@
      "aya": 17,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, die (Allah-)Fürchtenden werden (dagegen) in Gärten und Wonne sein."
+     "text": "Wahrlich, die (Allah-)Fürchtenden werden (dagegen) in Gärten und Wonne sein.",
+     "ar": "إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَعِيمٍ"
     }
    ],
    "mark": "machine",
@@ -72697,7 +72842,8 @@
      "aya": 17,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wahrlich, die (Allah-)Fürchtenden werden (dagegen) in Gärten und Wonne sein."
+     "text": "Wahrlich, die (Allah-)Fürchtenden werden (dagegen) in Gärten und Wonne sein.",
+     "ar": "إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَعِيمٍ"
     }
    ],
    "mark": "machine",
@@ -73721,7 +73867,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),"
+     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -73730,7 +73877,8 @@
      "aya": 15,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "bei dem der Garten der Zuflucht ist."
+     "text": "bei dem der Garten der Zuflucht ist.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -73785,7 +73933,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),"
+     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -73794,7 +73943,8 @@
      "aya": 15,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "bei dem der Garten der Zuflucht ist."
+     "text": "bei dem der Garten der Zuflucht ist.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -73849,7 +73999,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),"
+     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -73858,7 +74009,8 @@
      "aya": 15,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "bei dem der Garten der Zuflucht ist."
+     "text": "bei dem der Garten der Zuflucht ist.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -73913,7 +74065,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),"
+     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -73922,7 +74075,8 @@
      "aya": 15,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "bei dem der Garten der Zuflucht ist."
+     "text": "bei dem der Garten der Zuflucht ist.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -73977,7 +74131,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),"
+     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -73986,7 +74141,8 @@
      "aya": 15,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "bei dem der Garten der Zuflucht ist."
+     "text": "bei dem der Garten der Zuflucht ist.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -74041,7 +74197,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),"
+     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -74050,7 +74207,8 @@
      "aya": 15,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "bei dem der Garten der Zuflucht ist."
+     "text": "bei dem der Garten der Zuflucht ist.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -74105,7 +74263,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),"
+     "text": "beim Sidr-Baum des Endziels (im siebten Himmel),",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -74114,7 +74273,8 @@
      "aya": 15,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "bei dem der Garten der Zuflucht ist."
+     "text": "bei dem der Garten der Zuflucht ist.",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -74155,7 +74315,8 @@
      "aya": 20,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und auch zu Manat, dieser anderen, der dritten (Götze)?"
+     "text": "und auch zu Manat, dieser anderen, der dritten (Götze)?",
+     "ar": "وَمَنَاةَ الثَّالِثَةَ الْأُخْرَىٰ"
     }
    ],
    "mark": "machine",
@@ -74186,7 +74347,8 @@
      "aya": 20,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und auch zu Manat, dieser anderen, der dritten (Götze)?"
+     "text": "und auch zu Manat, dieser anderen, der dritten (Götze)?",
+     "ar": "وَمَنَاةَ الثَّالِثَةَ الْأُخْرَىٰ"
     }
    ],
    "mark": "machine",
@@ -74702,7 +74864,8 @@
      "aya": 40,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dass sein Bemühen gesehen werden wird,"
+     "text": "und dass sein Bemühen gesehen werden wird,",
+     "ar": "وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ"
     }
    ],
    "mark": "machine",
@@ -74808,7 +74971,8 @@
      "aya": 45,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dass Er beide Teile des Paares, das Männliche und das Weibliche, erschafft"
+     "text": "und dass Er beide Teile des Paares, das Männliche und das Weibliche, erschafft",
+     "ar": "وَأَنَّهُ خَلَقَ الزَّوْجَيْنِ الذَّكَرَ وَالْأُنثَىٰ"
     }
    ],
    "mark": "machine",
@@ -74836,7 +75000,8 @@
      "aya": 45,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dass Er beide Teile des Paares, das Männliche und das Weibliche, erschafft"
+     "text": "und dass Er beide Teile des Paares, das Männliche und das Weibliche, erschafft",
+     "ar": "وَأَنَّهُ خَلَقَ الزَّوْجَيْنِ الذَّكَرَ وَالْأُنثَىٰ"
     }
    ],
    "mark": "machine",
@@ -75576,7 +75741,8 @@
      "aya": 16,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wie waren denn da Meine Strafe und Meine Warnungen!"
+     "text": "Wie waren denn da Meine Strafe und Meine Warnungen!",
+     "ar": "فَكَيْفَ كَانَ عَذَابِي وَنُذُرِ"
     }
    ],
    "mark": "machine",
@@ -75612,7 +75778,8 @@
      "aya": 16,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wie waren denn da Meine Strafe und Meine Warnungen!"
+     "text": "Wie waren denn da Meine Strafe und Meine Warnungen!",
+     "ar": "فَكَيْفَ كَانَ عَذَابِي وَنُذُرِ"
     }
    ],
    "mark": "machine",
@@ -75716,7 +75883,8 @@
      "aya": 21,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wie waren denn da Meine Strafe und Meine Warnungen!"
+     "text": "Wie waren denn da Meine Strafe und Meine Warnungen!",
+     "ar": "فَكَيْفَ كَانَ عَذَابِي وَنُذُرِ"
     }
    ],
    "mark": "machine",
@@ -77176,7 +77344,8 @@
      "aya": 43,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Das ist die Hölle, die die Übeltäter für Lüge erklären."
+     "text": "Das ist die Hölle, die die Übeltäter für Lüge erklären.",
+     "ar": "هَٰذِهِ جَهَنَّمُ الَّتِي يُكَذِّبُ بِهَا الْمُجْرِمُونَ"
     }
    ],
    "mark": "machine",
@@ -77207,7 +77376,8 @@
      "aya": 43,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Das ist die Hölle, die die Übeltäter für Lüge erklären."
+     "text": "Das ist die Hölle, die die Übeltäter für Lüge erklären.",
+     "ar": "هَٰذِهِ جَهَنَّمُ الَّتِي يُكَذِّبُ بِهَا الْمُجْرِمُونَ"
     }
    ],
    "mark": "machine",
@@ -78017,7 +78187,8 @@
      "aya": 12,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "in den Gärten der Wonne."
+     "text": "in den Gärten der Wonne.",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ],
    "mark": "machine",
@@ -78050,7 +78221,8 @@
      "aya": 12,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "in den Gärten der Wonne."
+     "text": "in den Gärten der Wonne.",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ],
    "mark": "machine",
@@ -78083,7 +78255,8 @@
      "aya": 12,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "in den Gärten der Wonne."
+     "text": "in den Gärten der Wonne.",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ],
    "mark": "machine",
@@ -78861,7 +79034,8 @@
      "aya": 52,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "gewiss von Zaqqum-Bäumen essen"
+     "text": "gewiss von Zaqqum-Bäumen essen",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ],
    "mark": "machine",
@@ -78894,7 +79068,8 @@
      "aya": 52,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "gewiss von Zaqqum-Bäumen essen"
+     "text": "gewiss von Zaqqum-Bäumen essen",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ],
    "mark": "machine",
@@ -78927,7 +79102,8 @@
      "aya": 52,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "gewiss von Zaqqum-Bäumen essen"
+     "text": "gewiss von Zaqqum-Bäumen essen",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ],
    "mark": "machine",
@@ -78960,7 +79136,8 @@
      "aya": 52,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "gewiss von Zaqqum-Bäumen essen"
+     "text": "gewiss von Zaqqum-Bäumen essen",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ],
    "mark": "machine",
@@ -78993,7 +79170,8 @@
      "aya": 52,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "gewiss von Zaqqum-Bäumen essen"
+     "text": "gewiss von Zaqqum-Bäumen essen",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ],
    "mark": "machine",
@@ -79168,7 +79346,8 @@
      "aya": 67,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr ist uns alles verwehrt worden.“"
+     "text": "Vielmehr ist uns alles verwehrt worden.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -79200,7 +79379,8 @@
      "aya": 67,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr ist uns alles verwehrt worden.“"
+     "text": "Vielmehr ist uns alles verwehrt worden.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -79232,7 +79412,8 @@
      "aya": 67,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr ist uns alles verwehrt worden.“"
+     "text": "Vielmehr ist uns alles verwehrt worden.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -79264,7 +79445,8 @@
      "aya": 67,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr ist uns alles verwehrt worden.“"
+     "text": "Vielmehr ist uns alles verwehrt worden.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -79296,7 +79478,8 @@
      "aya": 67,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr ist uns alles verwehrt worden.“"
+     "text": "Vielmehr ist uns alles verwehrt worden.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -79869,7 +80052,8 @@
      "aya": 96,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "So preise den Namen deines allgewaltigen Herrn."
+     "text": "So preise den Namen deines allgewaltigen Herrn.",
+     "ar": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ"
     }
    ],
    "mark": "machine",
@@ -79904,7 +80088,8 @@
      "aya": 96,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "So preise den Namen deines allgewaltigen Herrn."
+     "text": "So preise den Namen deines allgewaltigen Herrn.",
+     "ar": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ"
     }
    ],
    "mark": "machine",
@@ -80370,6 +80555,8 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "die an Allah und Seine Gesandten glauben und keinen Unterschied zwischen einem von ihnen machen",
+     "ar": "وَالَّذِينَ آمَنُوا بِاللَّهِ وَرُسُلِهِ وَلَمْ يُفَرِّقُوا بَيْنَ أَحَدٍ مِّنْهُمْ",
+     "edge": "أولئك",
      "span": true
     }
    ]
@@ -81400,6 +81587,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "auf dem Weg Allahs abmühen. Jene sind die Wahrhaftigen",
+     "ar": "فِي سَبِيلِ اللَّهِ ۚ أُولَٰئِكَ هُمُ الصَّادِقُونَ",
      "span": true
     }
    ]
@@ -81574,6 +81762,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "im Diesseits gestraft; und im Jenseits wird es für sie die Strafe des (Höllen)feuers geben",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابُ النَّارِ",
      "span": true
     }
    ]
@@ -81913,6 +82102,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Als es ihm aber klar wurde, dass er ein Feind Allahs war, sagte er sich von ihm los",
+     "ar": "فَلَمَّا تَبَيَّنَ لَهُ أَنَّهُ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ",
      "span": true
     }
    ]
@@ -83171,6 +83361,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "im Diesseits, und im Jenseits gibt es für sie gewaltige Strafe",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ",
      "span": true
     }
    ]
@@ -83849,6 +84040,7 @@
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "oder ihrer Bekleidung oder der Befreiung eines Sklaven. Wer nun keine (Möglichkeit) findet, (der hat) drei Tage (zu) fasten",
+     "ar": "أَوْ كِسْوَتُهُمْ أَوْ تَحْرِيرُ رَقَبَةٍ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ",
      "span": true
     }
    ]
@@ -85430,7 +85622,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“"
+     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -85477,7 +85670,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“"
+     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -85524,7 +85718,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“"
+     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -85571,7 +85766,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“"
+     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -85618,7 +85814,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“"
+     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -85665,7 +85862,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“"
+     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -85712,7 +85910,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“"
+     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -85759,7 +85958,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“"
+     "text": "Vielmehr sind wir jetzt diejenigen, denen (die Ernte) vorenthalten wurde.“",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ],
    "mark": "machine",
@@ -87091,7 +87291,8 @@
      "aya": 38,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,"
+     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -87100,7 +87301,8 @@
      "aya": 39,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dem, was ihr nicht erblickt."
+     "text": "und dem, was ihr nicht erblickt.",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -87133,7 +87335,8 @@
      "aya": 38,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,"
+     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -87142,7 +87345,8 @@
      "aya": 39,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dem, was ihr nicht erblickt."
+     "text": "und dem, was ihr nicht erblickt.",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -87175,7 +87379,8 @@
      "aya": 38,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,"
+     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -87184,7 +87389,8 @@
      "aya": 39,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dem, was ihr nicht erblickt."
+     "text": "und dem, was ihr nicht erblickt.",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -87217,7 +87423,8 @@
      "aya": 38,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,"
+     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -87226,7 +87433,8 @@
      "aya": 39,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dem, was ihr nicht erblickt."
+     "text": "und dem, was ihr nicht erblickt.",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -87259,7 +87467,8 @@
      "aya": 38,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,"
+     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -87268,7 +87477,8 @@
      "aya": 39,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dem, was ihr nicht erblickt."
+     "text": "und dem, was ihr nicht erblickt.",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -87301,7 +87511,8 @@
      "aya": 38,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,"
+     "text": "Nein! Ich schwöre bei dem, was ihr erblickt,",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -87310,7 +87521,8 @@
      "aya": 39,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und dem, was ihr nicht erblickt."
+     "text": "und dem, was ihr nicht erblickt.",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ],
    "mark": "machine",
@@ -91804,7 +92016,8 @@
      "aya": 48,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "So nützt ihnen die Fürsprache der Fürsprecher nicht."
+     "text": "So nützt ihnen die Fürsprache der Fürsprecher nicht.",
+     "ar": "فَمَا تَنفَعُهُمْ شَفَاعَةُ الشَّافِعِينَ"
     }
    ],
    "mark": "machine",
@@ -93852,7 +94065,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wenn dann die Sterne ausgelöscht werden"
+     "text": "Wenn dann die Sterne ausgelöscht werden",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -93888,7 +94102,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wenn dann die Sterne ausgelöscht werden"
+     "text": "Wenn dann die Sterne ausgelöscht werden",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -93924,7 +94139,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wenn dann die Sterne ausgelöscht werden"
+     "text": "Wenn dann die Sterne ausgelöscht werden",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -93960,7 +94176,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wenn dann die Sterne ausgelöscht werden"
+     "text": "Wenn dann die Sterne ausgelöscht werden",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -93996,7 +94213,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wenn dann die Sterne ausgelöscht werden"
+     "text": "Wenn dann die Sterne ausgelöscht werden",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -94032,7 +94250,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wenn dann die Sterne ausgelöscht werden"
+     "text": "Wenn dann die Sterne ausgelöscht werden",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -94068,7 +94287,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wenn dann die Sterne ausgelöscht werden"
+     "text": "Wenn dann die Sterne ausgelöscht werden",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -94104,7 +94324,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Wenn dann die Sterne ausgelöscht werden"
+     "text": "Wenn dann die Sterne ausgelöscht werden",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ],
    "mark": "machine",
@@ -95150,7 +95371,8 @@
      "aya": 10,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und Wir haben die Nacht zu einem Kleid gemacht."
+     "text": "Und Wir haben die Nacht zu einem Kleid gemacht.",
+     "ar": "وَجَعَلْنَا اللَّيْلَ لِبَاسًا"
     }
    ],
    "mark": "machine",
@@ -95178,7 +95400,8 @@
      "aya": 11,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und Wir haben den Tag zum (Erwerb des) Lebensunterhalt(s) gemacht."
+     "text": "Und Wir haben den Tag zum (Erwerb des) Lebensunterhalt(s) gemacht.",
+     "ar": "وَجَعَلْنَا النَّهَارَ مَعَاشًا"
     }
    ],
    "mark": "machine",
@@ -96998,7 +97221,8 @@
      "aya": 5,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Was nun denjenigen angeht, der sich (in Bezug auf den Glauben) für unbedürftig hält,"
+     "text": "Was nun denjenigen angeht, der sich (in Bezug auf den Glauben) für unbedürftig hält,",
+     "ar": "أَمَّا مَنِ اسْتَغْنَىٰ"
     }
    ],
    "mark": "machine",
@@ -97026,7 +97250,8 @@
      "aya": 5,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Was nun denjenigen angeht, der sich (in Bezug auf den Glauben) für unbedürftig hält,"
+     "text": "Was nun denjenigen angeht, der sich (in Bezug auf den Glauben) für unbedürftig hält,",
+     "ar": "أَمَّا مَنِ اسْتَغْنَىٰ"
     }
    ],
    "mark": "machine",
@@ -97054,7 +97279,8 @@
      "aya": 5,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Was nun denjenigen angeht, der sich (in Bezug auf den Glauben) für unbedürftig hält,"
+     "text": "Was nun denjenigen angeht, der sich (in Bezug auf den Glauben) für unbedürftig hält,",
+     "ar": "أَمَّا مَنِ اسْتَغْنَىٰ"
     }
    ],
    "mark": "machine",
@@ -97345,7 +97571,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Woraus hat Er ihn erschaffen?"
+     "text": "Woraus hat Er ihn erschaffen?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -97384,7 +97611,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Woraus hat Er ihn erschaffen?"
+     "text": "Woraus hat Er ihn erschaffen?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -97423,7 +97651,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Woraus hat Er ihn erschaffen?"
+     "text": "Woraus hat Er ihn erschaffen?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -97462,7 +97691,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Woraus hat Er ihn erschaffen?"
+     "text": "Woraus hat Er ihn erschaffen?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -97501,7 +97731,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Woraus hat Er ihn erschaffen?"
+     "text": "Woraus hat Er ihn erschaffen?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -97540,7 +97771,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Woraus hat Er ihn erschaffen?"
+     "text": "Woraus hat Er ihn erschaffen?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -97579,7 +97811,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Woraus hat Er ihn erschaffen?"
+     "text": "Woraus hat Er ihn erschaffen?",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ],
    "mark": "machine",
@@ -97611,7 +97844,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und lassen dann auf ihr Korn wachsen"
+     "text": "und lassen dann auf ihr Korn wachsen",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -97643,7 +97877,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und lassen dann auf ihr Korn wachsen"
+     "text": "und lassen dann auf ihr Korn wachsen",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -97675,7 +97910,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und lassen dann auf ihr Korn wachsen"
+     "text": "und lassen dann auf ihr Korn wachsen",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -97707,7 +97943,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und lassen dann auf ihr Korn wachsen"
+     "text": "und lassen dann auf ihr Korn wachsen",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -97739,7 +97976,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und lassen dann auf ihr Korn wachsen"
+     "text": "und lassen dann auf ihr Korn wachsen",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -97771,7 +98009,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und lassen dann auf ihr Korn wachsen"
+     "text": "und lassen dann auf ihr Korn wachsen",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -97803,7 +98042,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und lassen dann auf ihr Korn wachsen"
+     "text": "und lassen dann auf ihr Korn wachsen",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -97835,7 +98075,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und lassen dann auf ihr Korn wachsen"
+     "text": "und lassen dann auf ihr Korn wachsen",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -97867,7 +98108,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und lassen dann auf ihr Korn wachsen"
+     "text": "und lassen dann auf ihr Korn wachsen",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ],
    "mark": "machine",
@@ -98115,7 +98357,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98153,7 +98396,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98191,7 +98435,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98229,7 +98474,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98267,7 +98513,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98305,7 +98552,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98343,7 +98591,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98381,7 +98630,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98419,7 +98669,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98457,7 +98708,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98495,7 +98747,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98533,7 +98786,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98571,7 +98825,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98609,7 +98864,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn die Berge (von ihren Stellen) versetzt werden"
+     "text": "und wenn die Berge (von ihren Stellen) versetzt werden",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ],
    "mark": "machine",
@@ -98896,7 +99152,8 @@
      "aya": 28,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "für jemanden von euch, der sich recht verhalten will."
+     "text": "für jemanden von euch, der sich recht verhalten will.",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ],
    "mark": "machine",
@@ -98930,7 +99187,8 @@
      "aya": 28,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "für jemanden von euch, der sich recht verhalten will."
+     "text": "für jemanden von euch, der sich recht verhalten will.",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ],
    "mark": "machine",
@@ -98964,7 +99222,8 @@
      "aya": 28,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "für jemanden von euch, der sich recht verhalten will."
+     "text": "für jemanden von euch, der sich recht verhalten will.",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ],
    "mark": "machine",
@@ -98998,7 +99257,8 @@
      "aya": 28,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "für jemanden von euch, der sich recht verhalten will."
+     "text": "für jemanden von euch, der sich recht verhalten will.",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ],
    "mark": "machine",
@@ -99186,7 +99446,8 @@
      "aya": 12,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "die wissen, was ihr tut."
+     "text": "die wissen, was ihr tut.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ],
    "mark": "machine",
@@ -99219,7 +99480,8 @@
      "aya": 12,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "die wissen, was ihr tut."
+     "text": "die wissen, was ihr tut.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ],
    "mark": "machine",
@@ -99252,7 +99514,8 @@
      "aya": 12,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "die wissen, was ihr tut."
+     "text": "die wissen, was ihr tut.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ],
    "mark": "machine",
@@ -99285,7 +99548,8 @@
      "aya": 12,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "die wissen, was ihr tut."
+     "text": "die wissen, was ihr tut.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ],
    "mark": "machine",
@@ -100194,7 +100458,8 @@
      "aya": 30,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu."
+     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu.",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -100235,7 +100500,8 @@
      "aya": 30,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu."
+     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu.",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -100276,7 +100542,8 @@
      "aya": 30,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu."
+     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu.",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -100317,7 +100584,8 @@
      "aya": 30,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu."
+     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu.",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -100358,7 +100626,8 @@
      "aya": 30,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu."
+     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu.",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -100399,7 +100668,8 @@
      "aya": 30,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu."
+     "text": "und wenn sie an ihnen vorbeikamen, blinzelten sie einander zu.",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ],
    "mark": "machine",
@@ -101408,7 +101678,8 @@
      "aya": 16,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Er) tut alles, was Er will."
+     "text": "(Er) tut alles, was Er will.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -101438,7 +101709,8 @@
      "aya": 16,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Er) tut alles, was Er will."
+     "text": "(Er) tut alles, was Er will.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -101468,7 +101740,8 @@
      "aya": 16,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Er) tut alles, was Er will."
+     "text": "(Er) tut alles, was Er will.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -101498,7 +101771,8 @@
      "aya": 16,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Er) tut alles, was Er will."
+     "text": "(Er) tut alles, was Er will.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -101528,7 +101802,8 @@
      "aya": 16,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Er) tut alles, was Er will."
+     "text": "(Er) tut alles, was Er will.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ],
    "mark": "machine",
@@ -101565,7 +101840,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen."
+     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -101574,7 +101850,8 @@
      "aya": 22,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "auf einer wohlbehüteten Tafel."
+     "text": "auf einer wohlbehüteten Tafel.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -101611,7 +101888,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen."
+     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -101620,7 +101898,8 @@
      "aya": 22,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "auf einer wohlbehüteten Tafel."
+     "text": "auf einer wohlbehüteten Tafel.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -101657,7 +101936,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen."
+     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -101666,7 +101946,8 @@
      "aya": 22,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "auf einer wohlbehüteten Tafel."
+     "text": "auf einer wohlbehüteten Tafel.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -101703,7 +101984,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen."
+     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -101712,7 +101994,8 @@
      "aya": 22,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "auf einer wohlbehüteten Tafel."
+     "text": "auf einer wohlbehüteten Tafel.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -101749,7 +102032,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen."
+     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -101758,7 +102042,8 @@
      "aya": 22,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "auf einer wohlbehüteten Tafel."
+     "text": "auf einer wohlbehüteten Tafel.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -101795,7 +102080,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen."
+     "text": "Aber nein! Diejenigen, die ungläubig sind, verharren im Leugnen.",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -101804,7 +102090,8 @@
      "aya": 22,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "auf einer wohlbehüteten Tafel."
+     "text": "auf einer wohlbehüteten Tafel.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ],
    "mark": "machine",
@@ -102063,7 +102350,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "er ist kein Scherz."
+     "text": "er ist kein Scherz.",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ],
    "mark": "machine",
@@ -102096,7 +102384,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "er ist kein Scherz."
+     "text": "er ist kein Scherz.",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ],
    "mark": "machine",
@@ -102129,7 +102418,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "er ist kein Scherz."
+     "text": "er ist kein Scherz.",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ],
    "mark": "machine",
@@ -102162,7 +102452,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "er ist kein Scherz."
+     "text": "er ist kein Scherz.",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ],
    "mark": "machine",
@@ -102610,7 +102901,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "den Blättern Ibrahims und Musas."
+     "text": "den Blättern Ibrahims und Musas.",
+     "ar": "صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ"
     }
    ],
    "mark": "machine",
@@ -102643,7 +102935,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "den Blättern Ibrahims und Musas."
+     "text": "den Blättern Ibrahims und Musas.",
+     "ar": "صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ"
     }
    ],
    "mark": "machine",
@@ -103046,7 +103339,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und zum Himmel, wie er emporgehoben worden ist,"
+     "text": "und zum Himmel, wie er emporgehoben worden ist,",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -103055,7 +103349,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und zu den Bergen, wie sie aufgerichtet worden sind,"
+     "text": "und zu den Bergen, wie sie aufgerichtet worden sind,",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ],
    "mark": "machine",
@@ -103091,7 +103386,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und zum Himmel, wie er emporgehoben worden ist,"
+     "text": "und zum Himmel, wie er emporgehoben worden ist,",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -103100,7 +103396,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und zu den Bergen, wie sie aufgerichtet worden sind,"
+     "text": "und zu den Bergen, wie sie aufgerichtet worden sind,",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ],
    "mark": "machine",
@@ -103136,7 +103433,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und zum Himmel, wie er emporgehoben worden ist,"
+     "text": "und zum Himmel, wie er emporgehoben worden ist,",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -103145,7 +103443,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und zu den Bergen, wie sie aufgerichtet worden sind,"
+     "text": "und zu den Bergen, wie sie aufgerichtet worden sind,",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ],
    "mark": "machine",
@@ -103181,7 +103480,8 @@
      "aya": 18,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und zum Himmel, wie er emporgehoben worden ist,"
+     "text": "und zum Himmel, wie er emporgehoben worden ist,",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -103190,7 +103490,8 @@
      "aya": 19,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und zu den Bergen, wie sie aufgerichtet worden sind,"
+     "text": "und zu den Bergen, wie sie aufgerichtet worden sind,",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ],
    "mark": "machine",
@@ -103430,7 +103731,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "dergleichen nicht erschaffen wurden in den Landstrichen?"
+     "text": "dergleichen nicht erschaffen wurden in den Landstrichen?",
+     "ar": "الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ"
     }
    ],
    "mark": "machine",
@@ -103461,7 +103763,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "dergleichen nicht erschaffen wurden in den Landstrichen?"
+     "text": "dergleichen nicht erschaffen wurden in den Landstrichen?",
+     "ar": "الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ"
     }
    ],
    "mark": "machine",
@@ -103492,7 +103795,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "dergleichen nicht erschaffen wurden in den Landstrichen?"
+     "text": "dergleichen nicht erschaffen wurden in den Landstrichen?",
+     "ar": "الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ"
     }
    ],
    "mark": "machine",
@@ -103940,7 +104244,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "O du beruhigte Seele,"
+     "text": "O du beruhigte Seele,",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ],
    "mark": "machine",
@@ -103973,7 +104278,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "O du beruhigte Seele,"
+     "text": "O du beruhigte Seele,",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ],
    "mark": "machine",
@@ -104006,7 +104312,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "O du beruhigte Seele,"
+     "text": "O du beruhigte Seele,",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ],
    "mark": "machine",
@@ -104039,7 +104346,8 @@
      "aya": 27,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "O du beruhigte Seele,"
+     "text": "O du beruhigte Seele,",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ],
    "mark": "machine",
@@ -104220,7 +104528,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Haben Wir ihm nicht zwei Augen gemacht,"
+     "text": "Haben Wir ihm nicht zwei Augen gemacht,",
+     "ar": "أَلَمْ نَجْعَل لَّهُ عَيْنَيْنِ"
     }
    ],
    "mark": "machine",
@@ -104248,7 +104557,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Haben Wir ihm nicht zwei Augen gemacht,"
+     "text": "Haben Wir ihm nicht zwei Augen gemacht,",
+     "ar": "أَلَمْ نَجْعَل لَّهُ عَيْنَيْنِ"
     }
    ],
    "mark": "machine",
@@ -104276,7 +104586,8 @@
      "aya": 8,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Haben Wir ihm nicht zwei Augen gemacht,"
+     "text": "Haben Wir ihm nicht zwei Augen gemacht,",
+     "ar": "أَلَمْ نَجْعَل لَّهُ عَيْنَيْنِ"
     }
    ],
    "mark": "machine",
@@ -106084,7 +106395,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106133,7 +106445,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106182,7 +106495,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106231,7 +106545,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106280,7 +106595,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106329,7 +106645,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106378,7 +106695,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106427,7 +106745,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106476,7 +106795,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106525,7 +106845,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -106574,7 +106895,8 @@
      "aya": 14,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Hat er denn nicht gewusst, dass Allah sieht?"
+     "text": "Hat er denn nicht gewusst, dass Allah sieht?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ],
    "mark": "machine",
@@ -107765,7 +108087,8 @@
      "aya": 6,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Sie ist) Allahs entfachtes Feuer,"
+     "text": "(Sie ist) Allahs entfachtes Feuer,",
+     "ar": "نَارُ اللَّهِ الْمُوقَدَةُ"
     }
    ],
    "mark": "machine",
@@ -107795,7 +108118,8 @@
      "aya": 6,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "(Sie ist) Allahs entfachtes Feuer,"
+     "text": "(Sie ist) Allahs entfachtes Feuer,",
+     "ar": "نَارُ اللَّهِ الْمُوقَدَةُ"
     }
    ],
    "mark": "machine",
@@ -108235,7 +108559,8 @@
      "aya": 2,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "ich diene nicht dem, dem ihr dient,"
+     "text": "ich diene nicht dem, dem ihr dient,",
+     "ar": "لَا أَعْبُدُ مَا تَعْبُدُونَ"
     }
    ],
    "mark": "machine",
@@ -108266,7 +108591,8 @@
      "aya": 3,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "und ihr dient nicht Dem, Dem ich diene."
+     "text": "und ihr dient nicht Dem, Dem ich diene.",
+     "ar": "وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ"
     }
    ],
    "mark": "machine",
@@ -108294,7 +108620,8 @@
      "aya": 4,
      "sourceKey": "german_rwwad",
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Und ich werde (auch) nicht dem dienen, dem ihr gedient habt,"
+     "text": "Und ich werde (auch) nicht dem dienen, dem ihr gedient habt,",
+     "ar": "وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ"
     }
    ],
    "mark": "machine",

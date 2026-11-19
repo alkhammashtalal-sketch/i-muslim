@@ -34,6 +34,16 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 const DATA = fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
 const read = (p: string) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'))
 
+// decision 163: each humanQuotes entry names the Arabic it says; these tests quote real ayat of the data by a human text of their own
+let realAyah: Map<string, string> | null = null
+const ayahOf = (ref: string) => {
+  if (!realAyah) {
+    realAyah = new Map()
+    for (const l of fs.readFileSync(path.join(ROOT, 'data/processed/quran.jsonl'), 'utf8').split('\n')) if (l.trim()) { const r = JSON.parse(l); realAyah.set(`${r.sura}:${r.aya}`, r.text) }
+  }
+  return realAyah.get(ref) as string
+}
+
 type Row = Record<string, unknown> & { id: string; ar: string; sentences: string[] }
 
 // A made-up Muyassar-like text (not a source text): three sentences, four glossary terms.
@@ -138,7 +148,7 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
     const c = ctxFor('de', { 'quran:1:1': ar }, { '7:23': `Sie (beide) sagten: „${human} Und …“` })
     const s = [`Dann sagte Er, erhaben ist Er: „${human}“ [7:23]; und Allah nahm seine Reue an.`]
     const b = ['Then He, exalted is He, said: "Our Lord, we have wronged ourselves." [7:23]; and Allah accepted his repentance.']
-    const q = { kind: 'ayah', ref: '7:23', sura: 7, aya: 23, sourceKey: 'german_rwwad', source: 'test', text: human }
+    const q = { kind: 'ayah', ref: '7:23', sura: 7, aya: 23, sourceKey: 'german_rwwad', source: 'test', text: human, ar: ayahOf('7:23') }
     expect((await errorsOf(row('de', 'quran:1:1', ar, s, b), 'de', c)).join()).toMatch(/humanQuotes/)
     expect(await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [q] }), 'de', c)).toEqual([])
     expect((await errorsOf(row('de', 'quran:1:1', ar, s, b, { humanQuotes: [{ ...q, text: 'Unser Herr, wir haben gesündigt.' }] }), 'de', c)).join()).toMatch(/not in german_rwwad 7:23|verbatim/)
@@ -180,7 +190,7 @@ describe('A1 batch 5 (decision 47): a verbatim human translation of a quoted aya
   const ar = 'فقال الله تعالى: {نص آية مصطنع قصير (7:23)} فاستجاب له.'
   // the human text: long, with an exclamation mark, as a human translator may write it
   const human = 'Unser Herr, wir haben uns selbst Unrecht zugefügt und wenn Du uns nicht vergibst und Dich unser nicht erbarmst, so werden wir gewiss zu den Verlierern gehören! ' + 'Und so weiter. '.repeat(20).trim()
-  const q = { kind: 'ayah', ref: '7:23', sura: 7, aya: 23, sourceKey: 'german_rwwad', source: 'test', text: human }
+  const q = { kind: 'ayah', ref: '7:23', sura: 7, aya: 23, sourceKey: 'german_rwwad', source: 'test', text: human, ar: ayahOf('7:23') }
   const c = ctxFor('de', { 'quran:1:1': ar }, { '7:23': human })
   const back = ['And Allah said: "[the human translation of the ayah]" [7:23], and He answered him.']
   const mk = (sent: string, quote: Record<string, unknown> | null = q) => row('de', 'quran:1:1', ar, [sent], back, quote ? { humanQuotes: [quote] } : {})
@@ -239,7 +249,7 @@ describe('A1 batch 8 (decision 65): the Muyassar repeats a whole ayah with no ma
   // a made-up Muyassar-like sentence repeating the made-up AYAH whole, then explaining it (not source texts)
   const ar = 'نص آية مصطنع للاختبار وحده، أي: كلام كتبناه للتجربة وحدها لا لغيرها من الأغراض.'
   const human = { ms: 'Teks ayat rekaan untuk ujian sahaja', ur: 'صرف آزمائش کے لیے بنائی گئی آیت کا متن' }
-  const quote = (lang: 'ms' | 'ur') => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: lang === 'ms' ? 'ms_basmeih' : 'ur_jalandhry', source: 'test', text: human[lang] })
+  const quote = (lang: 'ms' | 'ur') => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: lang === 'ms' ? 'ms_basmeih' : 'ur_jalandhry', source: 'test', text: human[lang], ar: ayahOf('1:1') })
   const s = {
     ms: [`“${human.ms}” [al-Fatihah 1:1, terjemahan makna Basmeih], iaitu kata-kata yang kami tulis untuk ujian sahaja, bukan untuk tujuan lain.`],
     ur: [`[${human.ur}] (سورہ فاتحہ 1:1)، یعنی وہ بات جو ہم نے صرف تجربے کے لیے لکھی، کسی اور مقصد کے لیے نہیں۔`],
@@ -267,7 +277,7 @@ describe('A1 batch 9 (decision 74): a human translation with a footnote mark is 
   const raw = 'Texto de prova;[1](comentário do tradutor) Ó leitor![2]'
   const shown = 'Texto de prova;(comentário do tradutor) Ó leitor!'
   const c = ctxFor('pt', { 'quran:1:1': ar }, { '1:1': raw })
-  const q = (text: string) => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: 'portuguese_nasr', source: 'test', text })
+  const q = (text: string) => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: 'portuguese_nasr', source: 'test', text, ar: ayahOf('1:1') })
   const sent = (text: string) => [`"${text}" [1:1, Nasr], isto é, palavras que escrevemos só para a prova, não para outro fim.`]
   const b = ['"[the human translation of 1:1]" [1:1, in the Sahih International translation], that is, words we wrote for the test alone, not for any other end.']
   const mk = (text: string) => row('pt', 'quran:1:1', ar, sent(text), b, { humanQuotes: [q(text)] })
@@ -296,7 +306,7 @@ describe('decision 160: a part of a human translation with a footnote mark is ac
   const ar = 'نص آية مصطنع للاختبار وحده، أي: كلام كتبناه للتجربة وحدها لا لغيرها من الأغراض.'
   const raw = 'Primeira parte do texto de prova, segunda parte[1] e terceira parte do texto[2] fim de prova.'
   const c = ctxFor('pt', { 'quran:1:1': ar }, { '1:1': raw })
-  const q = (text: string) => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: 'portuguese_nasr', source: 'test', text })
+  const q = (text: string) => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: 'portuguese_nasr', source: 'test', text, ar: ayahOf('1:1') })
   const b = ['"[a part of the human translation of 1:1]" [1:1, in the Sahih International translation], that is, words we wrote for the test alone, not for any other end.']
   const mk = (text: string) => row('pt', 'quran:1:1', ar, [`"${text}" [1:1, Nasr], isto é, palavras que escrevemos só para a prova, não para outro fim.`], b, { humanQuotes: [q(text)] })
 

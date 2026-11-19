@@ -68,7 +68,8 @@
      "aya": 2,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Segala puji tertentu bagi Allah, Tuhan yang memelihara dan mentadbirkan sekalian alam."
+     "text": "Segala puji tertentu bagi Allah, Tuhan yang memelihara dan mentadbirkan sekalian alam.",
+     "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -194,6 +195,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "kepada mereka, iaitu Nabi-nabi, dan orang-orang Siddiqiin, dan orang-orang yang Syahid, serta orang-orang yang soleh",
+     "ar": "عَلَيْهِم مِّنَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ",
      "span": true
     }
    ]
@@ -3307,6 +3309,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "janganlah kamu mengambil orang-orang kafir menjadi teman rapat dengan meninggalkan orang-orang yang beriman",
+     "ar": "لَا تَتَّخِذُوا الْكَافِرِينَ أَوْلِيَاءَ مِن دُونِ الْمُؤْمِنِينَ",
      "span": true
     }
    ]
@@ -17073,7 +17076,8 @@
      "aya": 121,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sambil berkata: \"Kami beriman kepada Tuhan sekalian alam."
+     "text": "Sambil berkata: \"Kami beriman kepada Tuhan sekalian alam.",
+     "ar": "قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ"
     }
    ],
    "mark": "machine",
@@ -17104,7 +17108,8 @@
      "aya": 122,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"(Iaitu) Tuhan bagi Nabi Musa dan Nabi Harun\"."
+     "text": "\"(Iaitu) Tuhan bagi Nabi Musa dan Nabi Harun\".",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ],
    "mark": "machine",
@@ -17916,6 +17921,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Wahai Musa! Kami tidak akan beriman kepadamu sehingga kami dapat melihat Allah dengan terang (dengan mata kepala kami)",
+     "ar": "لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً",
      "span": true
     }
    ]
@@ -18022,6 +18028,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "menukar sesuatu yang kurang baik dengan meninggalkan yang lebih baik",
+     "ar": "الَّذِي هُوَ أَدْنَىٰ بِالَّذِي هُوَ خَيْرٌ",
      "span": true
     }
    ]
@@ -25954,7 +25961,8 @@
      "aya": 86,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\" Dan selamatkanlah kami dengan rahmatMu dari angkara kaum yang kafir\"."
+     "text": "\" Dan selamatkanlah kami dengan rahmatMu dari angkara kaum yang kafir\".",
+     "ar": "وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِرِينَ"
     }
    ],
    "mark": "machine",
@@ -26154,6 +26162,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "melainkan setelah sampai kepada mereka ajaran-ajaran yang memberi mereka mengetahui",
+     "ar": "إِلَّا مِن بَعْدِ مَا جَاءَهُمُ الْعِلْمُ",
      "span": true
     }
    ]
@@ -27314,6 +27323,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "sesuatu pun yang ada di bumi dan juga yang ada di langit",
+     "ar": "شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
      "span": true
     }
    ]
@@ -34393,7 +34403,8 @@
      "aya": 30,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah selesai kejadian Adam) maka sujudlah sekalian malaikat, semuanya sekali, -"
+     "text": "(Setelah selesai kejadian Adam) maka sujudlah sekalian malaikat, semuanya sekali, -",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -34424,7 +34435,8 @@
      "aya": 30,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah selesai kejadian Adam) maka sujudlah sekalian malaikat, semuanya sekali, -"
+     "text": "(Setelah selesai kejadian Adam) maka sujudlah sekalian malaikat, semuanya sekali, -",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ],
    "mark": "machine",
@@ -35583,6 +35595,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "sesuatu pun yang ada di bumi dan juga yang ada di langit",
+     "ar": "شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
      "span": true
     }
    ]
@@ -35781,7 +35794,8 @@
      "aya": 95,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami tetap memelihara dan mengawalmu dari kejahatan orang-orang yang mengejek-ejek dan mempersendakanmu, -"
+     "text": "Sesungguhnya Kami tetap memelihara dan mengawalmu dari kejahatan orang-orang yang mengejek-ejek dan mempersendakanmu, -",
+     "ar": "إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ"
     }
    ],
    "glossaryTerms": [
@@ -35814,7 +35828,8 @@
      "aya": 95,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami tetap memelihara dan mengawalmu dari kejahatan orang-orang yang mengejek-ejek dan mempersendakanmu, -"
+     "text": "Sesungguhnya Kami tetap memelihara dan mengawalmu dari kejahatan orang-orang yang mengejek-ejek dan mempersendakanmu, -",
+     "ar": "إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ"
     }
    ],
    "glossaryTerms": [
@@ -37292,6 +37307,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "di dunia bagi mereka, dan di akhirat kelak mereka beroleh azab seksa",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ",
      "span": true
     }
    ]
@@ -43681,7 +43697,8 @@
      "aya": 2,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Ini ialah) perihal limpahan rahmat Tuhanmu (wahai Muhammad), kepada hambaNya Zakaria."
+     "text": "(Ini ialah) perihal limpahan rahmat Tuhanmu (wahai Muhammad), kepada hambaNya Zakaria.",
+     "ar": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّا"
     }
    ],
    "mark": "machine",
@@ -45804,7 +45821,8 @@
      "aya": 5,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Iaitu (Allah) Ar-Rahman, yang bersemayam di atas Arasy."
+     "text": "Iaitu (Allah) Ar-Rahman, yang bersemayam di atas Arasy.",
+     "ar": "الرَّحْمَٰنُ عَلَى الْعَرْشِ اسْتَوَىٰ"
     }
    ]
   },
@@ -46234,7 +46252,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46274,7 +46293,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46314,7 +46334,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46354,7 +46375,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46394,7 +46416,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46434,7 +46457,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46474,7 +46498,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46514,7 +46539,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46554,7 +46580,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46594,7 +46621,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -46634,7 +46662,8 @@
      "aya": 35,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\"."
+     "text": "\"Sesungguhnya Engkau adalah sedia melihat dan mengetahui hal ehwal kami\".",
+     "ar": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
     }
    ]
   },
@@ -51594,6 +51623,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "kepadanya, serta dikatakan kepada mereka: \"Rasalah azab neraka",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -51630,6 +51660,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "kepadanya, serta dikatakan kepada mereka: \"Rasalah azab neraka",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -51666,6 +51697,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "kepadanya, serta dikatakan kepada mereka: \"Rasalah azab neraka",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -51702,6 +51734,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "kepadanya, serta dikatakan kepada mereka: \"Rasalah azab neraka",
+     "ar": "فِيهَا وَقِيلَ لَهُمْ ذُوقُوا عَذَابَ النَّارِ",
      "span": true
     }
    ]
@@ -52189,7 +52222,8 @@
      "aya": 43,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan (demikian juga) kaum Nabi Ibrahim dan kaum Nabi Lut;"
+     "text": "Dan (demikian juga) kaum Nabi Ibrahim dan kaum Nabi Lut;",
+     "ar": "وَقَوْمُ إِبْرَاهِيمَ وَقَوْمُ لُوطٍ"
     }
    ]
   },
@@ -52223,7 +52257,8 @@
      "aya": 43,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan (demikian juga) kaum Nabi Ibrahim dan kaum Nabi Lut;"
+     "text": "Dan (demikian juga) kaum Nabi Ibrahim dan kaum Nabi Lut;",
+     "ar": "وَقَوْمُ إِبْرَاهِيمَ وَقَوْمُ لُوطٍ"
     }
    ]
   },
@@ -52257,7 +52292,8 @@
      "aya": 43,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan (demikian juga) kaum Nabi Ibrahim dan kaum Nabi Lut;"
+     "text": "Dan (demikian juga) kaum Nabi Ibrahim dan kaum Nabi Lut;",
+     "ar": "وَقَوْمُ إِبْرَاهِيمَ وَقَوْمُ لُوطٍ"
     }
    ]
   },
@@ -53217,7 +53253,8 @@
      "aya": 5,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan mereka yang menjaga kehormatannya, -"
+     "text": "Dan mereka yang menjaga kehormatannya, -",
+     "ar": "وَالَّذِينَ هُمْ لِفُرُوجِهِمْ حَافِظُونَ"
     }
    ]
   },
@@ -54238,7 +54275,8 @@
      "aya": 57,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya orang-orang yang sentiasa bimbang disebabkan takut kepada (kemurkaan) Tuhan mereka;"
+     "text": "Sesungguhnya orang-orang yang sentiasa bimbang disebabkan takut kepada (kemurkaan) Tuhan mereka;",
+     "ar": "إِنَّ الَّذِينَ هُم مِّنْ خَشْيَةِ رَبِّهِم مُّشْفِقُونَ"
     }
    ]
   },
@@ -54807,7 +54845,8 @@
      "aya": 86,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tanyakanlah lagi: \"Siapakah Tuhan yang memiliki dan mentadbirkan langit yang tujuh, dan Tuhan yang mempunyai Arasy yang besar?\""
+     "text": "Tanyakanlah lagi: \"Siapakah Tuhan yang memiliki dan mentadbirkan langit yang tujuh, dan Tuhan yang mempunyai Arasy yang besar?\"",
+     "ar": "قُلْ مَن رَّبُّ السَّمَاوَاتِ السَّبْعِ وَرَبُّ الْعَرْشِ الْعَظِيمِ"
     }
    ],
    "mark": "machine",
@@ -58185,7 +58224,8 @@
      "aya": 51,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan kalau Kami kehendaki, tentulah Kami utuskan dalam tiap-tiap negeri, seorang Rasul pemberi amaran."
+     "text": "Dan kalau Kami kehendaki, tentulah Kami utuskan dalam tiap-tiap negeri, seorang Rasul pemberi amaran.",
+     "ar": "وَلَوْ شِئْنَا لَبَعَثْنَا فِي كُلِّ قَرْيَةٍ نَّذِيرًا"
     }
    ]
   },
@@ -58218,7 +58258,8 @@
      "aya": 51,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan kalau Kami kehendaki, tentulah Kami utuskan dalam tiap-tiap negeri, seorang Rasul pemberi amaran."
+     "text": "Dan kalau Kami kehendaki, tentulah Kami utuskan dalam tiap-tiap negeri, seorang Rasul pemberi amaran.",
+     "ar": "وَلَوْ شِئْنَا لَبَعَثْنَا فِي كُلِّ قَرْيَةٍ نَّذِيرًا"
     }
    ]
   },
@@ -58594,6 +58635,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Kecuali kepada isterinya atau hamba sahayanya",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -58651,6 +58693,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Kecuali kepada isterinya atau hamba sahayanya",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -58708,6 +58751,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Kecuali kepada isterinya atau hamba sahayanya",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -58765,6 +58809,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Kecuali kepada isterinya atau hamba sahayanya",
+     "ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ",
      "span": true
     }
    ]
@@ -59962,7 +60007,8 @@
      "aya": 48,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Tuhan Nabi Musa dan Nabi Harun\"."
+     "text": "\"Tuhan Nabi Musa dan Nabi Harun\".",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -59993,7 +60039,8 @@
      "aya": 48,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Tuhan Nabi Musa dan Nabi Harun\"."
+     "text": "\"Tuhan Nabi Musa dan Nabi Harun\".",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -60024,7 +60071,8 @@
      "aya": 48,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Tuhan Nabi Musa dan Nabi Harun\"."
+     "text": "\"Tuhan Nabi Musa dan Nabi Harun\".",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -60399,7 +60447,8 @@
      "aya": 65,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan Kami selamatkan Nabi Musa serta orang-orang yang bersama dengannya, semuanya."
+     "text": "Dan Kami selamatkan Nabi Musa serta orang-orang yang bersama dengannya, semuanya.",
+     "ar": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -60432,7 +60481,8 @@
      "aya": 65,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan Kami selamatkan Nabi Musa serta orang-orang yang bersama dengannya, semuanya."
+     "text": "Dan Kami selamatkan Nabi Musa serta orang-orang yang bersama dengannya, semuanya.",
+     "ar": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -60465,7 +60515,8 @@
      "aya": 65,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan Kami selamatkan Nabi Musa serta orang-orang yang bersama dengannya, semuanya."
+     "text": "Dan Kami selamatkan Nabi Musa serta orang-orang yang bersama dengannya, semuanya.",
+     "ar": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -60517,7 +60568,8 @@
      "aya": 68,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan sesungguhnya Tuhanmu (wahai Muhammad), Dia lah sahaja Yang Maha Kuasa, lagi Maha Mengasihani."
+     "text": "Dan sesungguhnya Tuhanmu (wahai Muhammad), Dia lah sahaja Yang Maha Kuasa, lagi Maha Mengasihani.",
+     "ar": "وَإِنَّ رَبَّكَ لَهُوَ الْعَزِيزُ الرَّحِيمُ"
     }
    ]
   },
@@ -60669,7 +60721,8 @@
      "aya": 76,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?"
+     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -60707,7 +60760,8 @@
      "aya": 76,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?"
+     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -60745,7 +60799,8 @@
      "aya": 76,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?"
+     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -60783,7 +60838,8 @@
      "aya": 76,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?"
+     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -60821,7 +60877,8 @@
      "aya": 76,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?"
+     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -60859,7 +60916,8 @@
      "aya": 76,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?"
+     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -60897,7 +60955,8 @@
      "aya": 76,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?"
+     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -60935,7 +60994,8 @@
      "aya": 76,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?"
+     "text": "\"(Yang sekian lama disembah oleh) kamu dan datuk nenek kamu yang dahulu?",
+     "ar": "أَنتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ"
     }
    ]
   },
@@ -61048,7 +61108,8 @@
      "aya": 89,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Kecuali (harta benda dan anak-pinak) orang-orang yang datang mengadap Allah dengan hati yang selamat sejahtera (dari syirik dan penyakit munafik);"
+     "text": "\"Kecuali (harta benda dan anak-pinak) orang-orang yang datang mengadap Allah dengan hati yang selamat sejahtera (dari syirik dan penyakit munafik);",
+     "ar": "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ"
     }
    ]
   },
@@ -61079,7 +61140,8 @@
      "aya": 89,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Kecuali (harta benda dan anak-pinak) orang-orang yang datang mengadap Allah dengan hati yang selamat sejahtera (dari syirik dan penyakit munafik);"
+     "text": "\"Kecuali (harta benda dan anak-pinak) orang-orang yang datang mengadap Allah dengan hati yang selamat sejahtera (dari syirik dan penyakit munafik);",
+     "ar": "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ"
     }
    ]
   },
@@ -61110,7 +61172,8 @@
      "aya": 89,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Kecuali (harta benda dan anak-pinak) orang-orang yang datang mengadap Allah dengan hati yang selamat sejahtera (dari syirik dan penyakit munafik);"
+     "text": "\"Kecuali (harta benda dan anak-pinak) orang-orang yang datang mengadap Allah dengan hati yang selamat sejahtera (dari syirik dan penyakit munafik);",
+     "ar": "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ"
     }
    ]
   },
@@ -61273,7 +61336,8 @@
      "aya": 98,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\" ` Kerana kami menyamakan kamu dengan Tuhan sekalian alam;"
+     "text": "\" ` Kerana kami menyamakan kamu dengan Tuhan sekalian alam;",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -61310,7 +61374,8 @@
      "aya": 98,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\" ` Kerana kami menyamakan kamu dengan Tuhan sekalian alam;"
+     "text": "\" ` Kerana kami menyamakan kamu dengan Tuhan sekalian alam;",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -61347,7 +61412,8 @@
      "aya": 98,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\" ` Kerana kami menyamakan kamu dengan Tuhan sekalian alam;"
+     "text": "\" ` Kerana kami menyamakan kamu dengan Tuhan sekalian alam;",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -61384,7 +61450,8 @@
      "aya": 98,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\" ` Kerana kami menyamakan kamu dengan Tuhan sekalian alam;"
+     "text": "\" ` Kerana kami menyamakan kamu dengan Tuhan sekalian alam;",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -61530,7 +61597,8 @@
      "aya": 107,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu."
+     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -61576,7 +61644,8 @@
      "aya": 107,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu."
+     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -61622,7 +61691,8 @@
      "aya": 107,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu."
+     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -61668,7 +61738,8 @@
      "aya": 107,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu."
+     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -61714,7 +61785,8 @@
      "aya": 107,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu."
+     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -61760,7 +61832,8 @@
      "aya": 107,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu."
+     "text": "\"Sesungguhnya aku ini ialah Rasul yang amanah, (yang diutus oleh Allah) kepada kamu.",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
     }
    ]
   },
@@ -62362,7 +62435,8 @@
      "aya": 138,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Dan kami pula tidak akan diseksa\"."
+     "text": "\"Dan kami pula tidak akan diseksa\".",
+     "ar": "وَمَا نَحْنُ بِمُعَذَّبِينَ"
     }
    ]
   },
@@ -62390,7 +62464,8 @@
      "aya": 138,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Dan kami pula tidak akan diseksa\"."
+     "text": "\"Dan kami pula tidak akan diseksa\".",
+     "ar": "وَمَا نَحْنُ بِمُعَذَّبِينَ"
     }
    ]
   },
@@ -64147,7 +64222,8 @@
      "aya": 218,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang melihatmu semasa engkau berdiri (mengerjakan sembahyang),"
+     "text": "Yang melihatmu semasa engkau berdiri (mengerjakan sembahyang),",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ]
   },
@@ -64178,7 +64254,8 @@
      "aya": 218,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang melihatmu semasa engkau berdiri (mengerjakan sembahyang),"
+     "text": "Yang melihatmu semasa engkau berdiri (mengerjakan sembahyang),",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ]
   },
@@ -64209,7 +64286,8 @@
      "aya": 218,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang melihatmu semasa engkau berdiri (mengerjakan sembahyang),"
+     "text": "Yang melihatmu semasa engkau berdiri (mengerjakan sembahyang),",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ]
   },
@@ -64240,7 +64318,8 @@
      "aya": 218,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang melihatmu semasa engkau berdiri (mengerjakan sembahyang),"
+     "text": "Yang melihatmu semasa engkau berdiri (mengerjakan sembahyang),",
+     "ar": "الَّذِي يَرَاكَ حِينَ تَقُومُ"
     }
    ]
   },
@@ -64365,7 +64444,8 @@
      "aya": 226,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bahawa mereka memperkatakan apa yang mereka tidak melakukannya?"
+     "text": "Dan bahawa mereka memperkatakan apa yang mereka tidak melakukannya?",
+     "ar": "وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ"
     }
    ]
   },
@@ -64397,7 +64477,8 @@
      "aya": 226,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bahawa mereka memperkatakan apa yang mereka tidak melakukannya?"
+     "text": "Dan bahawa mereka memperkatakan apa yang mereka tidak melakukannya?",
+     "ar": "وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ"
     }
    ]
   },
@@ -64429,7 +64510,8 @@
      "aya": 226,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bahawa mereka memperkatakan apa yang mereka tidak melakukannya?"
+     "text": "Dan bahawa mereka memperkatakan apa yang mereka tidak melakukannya?",
+     "ar": "وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ"
     }
    ]
   },
@@ -69255,6 +69337,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "dari kemurkaan Allah jika Ia mahu menimpakan bala bencana kepada kamu",
+     "ar": "مِّنَ اللَّهِ إِنْ أَرَادَ بِكُمْ سُوءًا",
      "span": true
     }
    ]
@@ -69454,7 +69537,8 @@
      "aya": 30,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Nabi Lut berdoa dengan berkata: \"Wahai Tuhanku, tolonglah daku terhadap kaum yang melakukan kerosakan (menderhaka)\"."
+     "text": "Nabi Lut berdoa dengan berkata: \"Wahai Tuhanku, tolonglah daku terhadap kaum yang melakukan kerosakan (menderhaka)\".",
+     "ar": "قَالَ رَبِّ انصُرْنِي عَلَى الْقَوْمِ الْمُفْسِدِينَ"
     }
    ]
   },
@@ -69800,6 +69884,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "membayar \"Jizyah\" dengan keadaan taat dan merendah diri",
+     "ar": "يُعْطُوا الْجِزْيَةَ عَن يَدٍ وَهُمْ صَاغِرُونَ",
      "span": true
     }
    ]
@@ -70970,6 +71055,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Tiada sesuatupun yang sebanding dengan (ZatNya, sifat-sifatNya, dan pentadbiranNya) dan Dia lah Yang Maha Mendengar, lagi Maha Melihat",
+     "ar": "لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ",
      "span": true
     }
    ]
@@ -76134,6 +76220,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "tidak tersembunyi kepadaNya sesuatu pun yang ada di bumi dan juga yang ada di langit",
+     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
      "span": true
     }
    ]
@@ -76574,7 +76661,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Kemudian Ia menjadikan keturunan manusia itu dari sejenis pati, iaitu dari air (benih) yang sedikit dipandang orang;"
+     "text": "Kemudian Ia menjadikan keturunan manusia itu dari sejenis pati, iaitu dari air (benih) yang sedikit dipandang orang;",
+     "ar": "ثُمَّ جَعَلَ نَسْلَهُ مِن سُلَالَةٍ مِّن مَّاءٍ مَّهِينٍ"
     }
    ]
   },
@@ -76765,7 +76853,8 @@
      "aya": 23,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
+     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -76816,7 +76905,8 @@
      "aya": 23,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
+     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -76867,7 +76957,8 @@
      "aya": 23,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
+     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -76918,7 +77009,8 @@
      "aya": 23,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
+     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -76969,7 +77061,8 @@
      "aya": 23,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
+     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -77020,7 +77113,8 @@
      "aya": 23,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
+     "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.",
+     "ar": "إِنْ أَنتَ إِلَّا نَذِيرٌ"
     }
    ],
    "partialQuotes": [
@@ -78899,7 +78993,8 @@
      "aya": 63,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Yang kamu saksikan sekarang ialah neraka Jahannam, yang kamu selalu diancam memasukinya (kalau kamu tidak taatkan perintah Allah)."
+     "text": "\"Yang kamu saksikan sekarang ialah neraka Jahannam, yang kamu selalu diancam memasukinya (kalau kamu tidak taatkan perintah Allah).",
+     "ar": "هَٰذِهِ جَهَنَّمُ الَّتِي كُنتُمْ تُوعَدُونَ"
     }
    ]
   },
@@ -80180,7 +80275,8 @@
      "aya": 43,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat."
+     "text": "Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ]
   },
@@ -80210,7 +80306,8 @@
      "aya": 43,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat."
+     "text": "Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ]
   },
@@ -80240,7 +80337,8 @@
      "aya": 44,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Mereka duduk berhadap-hadapan di atas pelamin-pelamin kebesaran;"
+     "text": "Mereka duduk berhadap-hadapan di atas pelamin-pelamin kebesaran;",
+     "ar": "عَلَىٰ سُرُرٍ مُّتَقَابِلِينَ"
     }
    ]
   },
@@ -80357,7 +80455,8 @@
      "aya": 50,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tinggalah penduduk Syurga itu menikmati kesenangan), lalu setengahnya mengadap yang lain, sambil berbincang dan bertanya-tanyaan."
+     "text": "(Tinggalah penduduk Syurga itu menikmati kesenangan), lalu setengahnya mengadap yang lain, sambil berbincang dan bertanya-tanyaan.",
+     "ar": "فَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَسَاءَلُونَ"
     }
    ]
   },
@@ -81025,7 +81124,8 @@
      "aya": 82,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Kemudian Kami tenggelamkan golongan yang lain (yang mendustakannya)."
+     "text": "Kemudian Kami tenggelamkan golongan yang lain (yang mendustakannya).",
+     "ar": "ثُمَّ أَغْرَقْنَا الْآخَرِينَ"
     }
    ]
   },
@@ -81062,7 +81162,8 @@
      "aya": 87,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\""
+     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\"",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -81099,7 +81200,8 @@
      "aya": 87,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\""
+     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\"",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -81136,7 +81238,8 @@
      "aya": 87,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\""
+     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\"",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -81173,7 +81276,8 @@
      "aya": 87,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\""
+     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\"",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -81210,7 +81314,8 @@
      "aya": 87,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\""
+     "text": "\"Maka bagaimana fikiran kamu pula terhadap Allah Tuhan sekalian alam?\"",
+     "ar": "فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -81339,7 +81444,8 @@
      "aya": 92,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Mengapa kamu tidak menjawab?\""
+     "text": "\"Mengapa kamu tidak menjawab?\"",
+     "ar": "مَا لَكُمْ لَا تَنطِقُونَ"
     }
    ]
   },
@@ -81369,7 +81475,8 @@
      "aya": 92,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Mengapa kamu tidak menjawab?\""
+     "text": "\"Mengapa kamu tidak menjawab?\"",
+     "ar": "مَا لَكُمْ لَا تَنطِقُونَ"
     }
    ]
   },
@@ -81763,7 +81870,8 @@
      "aya": 111,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Nabi Ibrahim itu dari hamba-hamba Kami yang beriman."
+     "text": "Sesungguhnya Nabi Ibrahim itu dari hamba-hamba Kami yang beriman.",
+     "ar": "إِنَّهُ مِنْ عِبَادِنَا الْمُؤْمِنِينَ"
     }
    ]
   },
@@ -81836,7 +81944,8 @@
      "aya": 114,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan demi sesungguhnya! kami telah melimpahkan nikmat pemberian kepada Nabi Musa dan Nabi Harun."
+     "text": "Dan demi sesungguhnya! kami telah melimpahkan nikmat pemberian kepada Nabi Musa dan Nabi Harun.",
+     "ar": "وَلَقَدْ مَنَنَّا عَلَىٰ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -81866,7 +81975,8 @@
      "aya": 114,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan demi sesungguhnya! kami telah melimpahkan nikmat pemberian kepada Nabi Musa dan Nabi Harun."
+     "text": "Dan demi sesungguhnya! kami telah melimpahkan nikmat pemberian kepada Nabi Musa dan Nabi Harun.",
+     "ar": "وَلَقَدْ مَنَنَّا عَلَىٰ مُوسَىٰ وَهَارُونَ"
     }
    ]
   },
@@ -82268,7 +82378,8 @@
      "aya": 134,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(ingatkanlah peristiwa) ketika kami selamatkan dia dan keluarga serta pengikut-pengikutnya semuanya,"
+     "text": "(ingatkanlah peristiwa) ketika kami selamatkan dia dan keluarga serta pengikut-pengikutnya semuanya,",
+     "ar": "إِذْ نَجَّيْنَاهُ وَأَهْلَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -82296,7 +82407,8 @@
      "aya": 134,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(ingatkanlah peristiwa) ketika kami selamatkan dia dan keluarga serta pengikut-pengikutnya semuanya,"
+     "text": "(ingatkanlah peristiwa) ketika kami selamatkan dia dan keluarga serta pengikut-pengikutnya semuanya,",
+     "ar": "إِذْ نَجَّيْنَاهُ وَأَهْلَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -82324,7 +82436,8 @@
      "aya": 134,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(ingatkanlah peristiwa) ketika kami selamatkan dia dan keluarga serta pengikut-pengikutnya semuanya,"
+     "text": "(ingatkanlah peristiwa) ketika kami selamatkan dia dan keluarga serta pengikut-pengikutnya semuanya,",
+     "ar": "إِذْ نَجَّيْنَاهُ وَأَهْلَهُ أَجْمَعِينَ"
     }
    ]
   },
@@ -82638,7 +82751,8 @@
      "aya": 152,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Allah beranak\"; sedang mereka, sesungguhnya adalah orang-orang yang berdusta!"
+     "text": "\"Allah beranak\"; sedang mereka, sesungguhnya adalah orang-orang yang berdusta!",
+     "ar": "وَلَدَ اللَّهُ وَإِنَّهُمْ لَكَاذِبُونَ"
     }
    ]
   },
@@ -82670,7 +82784,8 @@
      "aya": 152,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Allah beranak\"; sedang mereka, sesungguhnya adalah orang-orang yang berdusta!"
+     "text": "\"Allah beranak\"; sedang mereka, sesungguhnya adalah orang-orang yang berdusta!",
+     "ar": "وَلَدَ اللَّهُ وَإِنَّهُمْ لَكَاذِبُونَ"
     }
    ]
   },
@@ -83349,7 +83464,8 @@
      "aya": 182,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Serta (ingatlah bahawa) segala puji tertentu bagi Allah, Tuhan yang memelihara dan mentadbirkan seluruh alam."
+     "text": "Serta (ingatlah bahawa) segala puji tertentu bagi Allah, Tuhan yang memelihara dan mentadbirkan seluruh alam.",
+     "ar": "وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
     }
    ]
   },
@@ -85028,7 +85144,8 @@
      "aya": 73,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah selesai kejadian Adam) maka sujudlah sekalian malaikat, semuanya sekali, -"
+     "text": "(Setelah selesai kejadian Adam) maka sujudlah sekalian malaikat, semuanya sekali, -",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ]
   },
@@ -85062,7 +85179,8 @@
      "aya": 73,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah selesai kejadian Adam) maka sujudlah sekalian malaikat, semuanya sekali, -"
+     "text": "(Setelah selesai kejadian Adam) maka sujudlah sekalian malaikat, semuanya sekali, -",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ"
     }
    ]
   },
@@ -85209,7 +85327,8 @@
      "aya": 81,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\" Hingga ke hari masa yang termaklum \"."
+     "text": "\" Hingga ke hari masa yang termaklum \".",
+     "ar": "إِلَىٰ يَوْمِ الْوَقْتِ الْمَعْلُومِ"
     }
    ]
   },
@@ -85239,7 +85358,8 @@
      "aya": 81,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\" Hingga ke hari masa yang termaklum \"."
+     "text": "\" Hingga ke hari masa yang termaklum \".",
+     "ar": "إِلَىٰ يَوْمِ الْوَقْتِ الْمَعْلُومِ"
     }
    ]
   },
@@ -86261,6 +86381,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "atau orang yang berkata: \"Telah diberi wahyu kepadaku\", padahal tidak diberikan sesuatu wahyupunr kepadanya",
+     "ar": "أَوْ قَالَ أُوحِيَ إِلَيَّ وَلَمْ يُوحَ إِلَيْهِ شَيْءٌ",
      "span": true
     }
    ]
@@ -89299,7 +89420,8 @@
      "aya": 2,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Turunnya Kitab ini dari Allah Yang Maha Pemurah, lagi Maha Mengasihani."
+     "text": "Turunnya Kitab ini dari Allah Yang Maha Pemurah, lagi Maha Mengasihani.",
+     "ar": "تَنزِيلٌ مِّنَ الرَّحْمَٰنِ الرَّحِيمِ"
     }
    ]
   },
@@ -89526,6 +89648,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "menciptakan langit dan bumi dalam enam masa",
+     "ar": "خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ",
      "span": true
     }
    ]
@@ -90203,6 +90326,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "yang ada di sisi Tuhanmu tidak bersikap angkuh (ingkar) daripada",
+     "ar": "الَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ عَنْ",
      "span": true
     }
    ]
@@ -90591,6 +90715,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "tidak tersembunyi kepadaNya sesuatu pun yang ada di bumi dan juga yang ada di langit",
+     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
      "span": true
     }
    ]
@@ -90859,6 +90984,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "untuk kamu (wahai kaum lelaki), isteri-isteri dari jenis kamu sendiri",
+     "ar": "لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا",
      "span": true
     },
     {
@@ -90869,6 +90995,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "supaya kamu bersenang hati dan hidup mesra dengannya, dan dijadikanNya",
+     "ar": "لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ",
      "span": true
     }
    ]
@@ -91018,6 +91145,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "di dunia bagi mereka, dan di akhirat kelak mereka beroleh azab seksa",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ",
      "span": true
     }
    ]
@@ -92049,7 +92177,8 @@
      "aya": 7,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan tidak ada seseorang Nabi pun yang datang kepada mereka, melainkan mereka mempersenda dan mengejek-ejeknya."
+     "text": "Dan tidak ada seseorang Nabi pun yang datang kepada mereka, melainkan mereka mempersenda dan mengejek-ejeknya.",
+     "ar": "وَمَا يَأْتِيهِم مِّن نَّبِيٍّ إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ"
     }
    ]
   },
@@ -92086,7 +92215,8 @@
      "aya": 7,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan tidak ada seseorang Nabi pun yang datang kepada mereka, melainkan mereka mempersenda dan mengejek-ejeknya."
+     "text": "Dan tidak ada seseorang Nabi pun yang datang kepada mereka, melainkan mereka mempersenda dan mengejek-ejeknya.",
+     "ar": "وَمَا يَأْتِيهِم مِّن نَّبِيٍّ إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ"
     }
    ]
   },
@@ -92123,7 +92253,8 @@
      "aya": 7,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan tidak ada seseorang Nabi pun yang datang kepada mereka, melainkan mereka mempersenda dan mengejek-ejeknya."
+     "text": "Dan tidak ada seseorang Nabi pun yang datang kepada mereka, melainkan mereka mempersenda dan mengejek-ejeknya.",
+     "ar": "وَمَا يَأْتِيهِم مِّن نَّبِيٍّ إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ"
     }
    ]
   },
@@ -92877,6 +93008,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Tidaklah engkau diwajibkan (wahai Muhammad) menjadiKan mereka (yang kafir) mendapat petunjuk (kerana kewajipanmu hanya menyampaikan petunjuk), akan tetapi Allah jualah yang memberi petunjuk (dengan memberi taufik) kepada sesiapa yang dikehendakinya (menurut undang-undang peraturanNya)",
+     "ar": "عَلَيْكَ هُدَاهُمْ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ",
      "span": true
     }
    ]
@@ -93294,7 +93426,8 @@
      "aya": 98,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya kamu dan apa yang kamu sembah, yang lain dari Allah, menjadi bahan-bahan bakaran yang dilimparkan ke dalam neraka Jahannam; kamu (sudah tetap) akan memasukinya."
+     "text": "Sesungguhnya kamu dan apa yang kamu sembah, yang lain dari Allah, menjadi bahan-bahan bakaran yang dilimparkan ke dalam neraka Jahannam; kamu (sudah tetap) akan memasukinya.",
+     "ar": "إِنَّكُمْ وَمَا تَعْبُدُونَ مِن دُونِ اللَّهِ حَصَبُ جَهَنَّمَ أَنتُمْ لَهَا وَارِدُونَ"
     },
     {
      "kind": "ayah",
@@ -93303,7 +93436,8 @@
      "aya": 101,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya orang-orang yang telah tetap dari dahulu lagi memperoleh kebaikan dari Kami, mereka dijauhkan dari neraka itu."
+     "text": "Sesungguhnya orang-orang yang telah tetap dari dahulu lagi memperoleh kebaikan dari Kami, mereka dijauhkan dari neraka itu.",
+     "ar": "إِنَّ الَّذِينَ سَبَقَتْ لَهُم مِّنَّا الْحُسْنَىٰ أُولَٰئِكَ عَنْهَا مُبْعَدُونَ"
     }
    ],
    "mark": "machine",
@@ -94043,7 +94177,8 @@
      "aya": 1,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,"
+     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -94104,7 +94239,8 @@
      "aya": 1,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,"
+     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -94165,7 +94301,8 @@
      "aya": 1,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,"
+     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -94226,7 +94363,8 @@
      "aya": 1,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,"
+     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -94287,7 +94425,8 @@
      "aya": 1,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,"
+     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -94348,7 +94487,8 @@
      "aya": 1,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,"
+     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -94409,7 +94549,8 @@
      "aya": 1,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,"
+     "text": "Sesungguhnya Kami telah menurunkan (Al-Quran) ini pada Malam Lailatul-Qadar,",
+     "ar": "بِّسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
     }
    ],
    "partialQuotes": [
@@ -94736,7 +94877,8 @@
      "aya": 23,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu (diperintahkan kepadanya): \"Bawalah hamba-hambaku (pengikut-pengikutmu) keluar pada waktu malam, kerana sesungguhnya kamu akan dikejar (oleh Firaun dan orang-orangnya)."
+     "text": "Lalu (diperintahkan kepadanya): \"Bawalah hamba-hambaku (pengikut-pengikutmu) keluar pada waktu malam, kerana sesungguhnya kamu akan dikejar (oleh Firaun dan orang-orangnya).",
+     "ar": "فَأَسْرِ بِعِبَادِي لَيْلًا إِنَّكُم مُّتَّبَعُونَ"
     }
    ],
    "mark": "machine",
@@ -95166,7 +95308,8 @@
      "aya": 43,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Ingatlah), sesungguhnya pokok Zaqqum, -"
+     "text": "(Ingatlah), sesungguhnya pokok Zaqqum, -",
+     "ar": "إِنَّ شَجَرَتَ الزَّقُّومِ"
     }
    ],
    "mark": "machine",
@@ -95197,7 +95340,8 @@
      "aya": 43,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Ingatlah), sesungguhnya pokok Zaqqum, -"
+     "text": "(Ingatlah), sesungguhnya pokok Zaqqum, -",
+     "ar": "إِنَّ شَجَرَتَ الزَّقُّومِ"
     }
    ],
    "mark": "machine",
@@ -95361,7 +95505,8 @@
      "aya": 52,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Ia itu di dalam beberapa taman Syurga, dengan matair-matair terpancar padanya,"
+     "text": "Ia itu di dalam beberapa taman Syurga, dengan matair-matair terpancar padanya,",
+     "ar": "فِي جَنَّاتٍ وَعُيُونٍ"
     }
    ]
   },
@@ -98144,7 +98289,8 @@
      "aya": 1,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya Kami telah membuka bagi perjuanganmu (wahai Muhammad) satu jalan kemenangan yang jelas nyata,"
+     "text": "Sesungguhnya Kami telah membuka bagi perjuanganmu (wahai Muhammad) satu jalan kemenangan yang jelas nyata,",
+     "ar": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا"
     }
    ],
    "mark": "machine",
@@ -98666,6 +98812,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "dan mereka pula tidak akan memperoleh sesiapa pun - yang lain dari Allah - yang akan menjadi pelindung atau penolong bagi mereka",
+     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
      "span": true
     }
    ]
@@ -98712,6 +98859,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "dan mereka pula tidak akan memperoleh sesiapa pun - yang lain dari Allah - yang akan menjadi pelindung atau penolong bagi mereka",
+     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
      "span": true
     }
    ]
@@ -98758,6 +98906,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "dan mereka pula tidak akan memperoleh sesiapa pun - yang lain dari Allah - yang akan menjadi pelindung atau penolong bagi mereka",
+     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
      "span": true
     }
    ]
@@ -100845,7 +100994,8 @@
      "aya": 22,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan di langit pula terdapat (sebab-sebab) rezeki kamu, dan juga terdapat apa yang telah (ditakdirkan dan) dijanjikan kepada kamu."
+     "text": "Dan di langit pula terdapat (sebab-sebab) rezeki kamu, dan juga terdapat apa yang telah (ditakdirkan dan) dijanjikan kepada kamu.",
+     "ar": "وَفِي السَّمَاءِ رِزْقُكُمْ وَمَا تُوعَدُونَ"
     }
    ]
   },
@@ -101561,7 +101711,8 @@
      "aya": 57,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Aku tidak sekali-kali menghendaki sebarang rezeki pemberian dari mereka, dan Aku tidak menghendaki supaya mereka memberi makan kepadaKu."
+     "text": "Aku tidak sekali-kali menghendaki sebarang rezeki pemberian dari mereka, dan Aku tidak menghendaki supaya mereka memberi makan kepadaKu.",
+     "ar": "مَا أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ"
     }
    ]
   },
@@ -102003,7 +102154,8 @@
      "aya": 17,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya orang-orang yang bertaqwa, di tempatkan dalam taman-taman Syurga dan nikmat kesenangan (yang tidak ada taranya)."
+     "text": "Sesungguhnya orang-orang yang bertaqwa, di tempatkan dalam taman-taman Syurga dan nikmat kesenangan (yang tidak ada taranya).",
+     "ar": "إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَعِيمٍ"
     }
    ],
    "termExceptions": {
@@ -102040,7 +102192,8 @@
      "aya": 17,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Sesungguhnya orang-orang yang bertaqwa, di tempatkan dalam taman-taman Syurga dan nikmat kesenangan (yang tidak ada taranya)."
+     "text": "Sesungguhnya orang-orang yang bertaqwa, di tempatkan dalam taman-taman Syurga dan nikmat kesenangan (yang tidak ada taranya).",
+     "ar": "إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَعِيمٍ"
     }
    ]
   },
@@ -103067,7 +103220,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Di sisi \"Sidratul-Muntaha\";"
+     "text": "Di sisi \"Sidratul-Muntaha\";",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -103076,7 +103230,8 @@
      "aya": 15,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\"."
+     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\".",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -103131,7 +103286,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Di sisi \"Sidratul-Muntaha\";"
+     "text": "Di sisi \"Sidratul-Muntaha\";",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -103140,7 +103296,8 @@
      "aya": 15,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\"."
+     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\".",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -103195,7 +103352,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Di sisi \"Sidratul-Muntaha\";"
+     "text": "Di sisi \"Sidratul-Muntaha\";",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -103204,7 +103362,8 @@
      "aya": 15,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\"."
+     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\".",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -103259,7 +103418,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Di sisi \"Sidratul-Muntaha\";"
+     "text": "Di sisi \"Sidratul-Muntaha\";",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -103268,7 +103428,8 @@
      "aya": 15,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\"."
+     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\".",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -103323,7 +103484,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Di sisi \"Sidratul-Muntaha\";"
+     "text": "Di sisi \"Sidratul-Muntaha\";",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -103332,7 +103494,8 @@
      "aya": 15,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\"."
+     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\".",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -103387,7 +103550,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Di sisi \"Sidratul-Muntaha\";"
+     "text": "Di sisi \"Sidratul-Muntaha\";",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -103396,7 +103560,8 @@
      "aya": 15,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\"."
+     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\".",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -103451,7 +103616,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Di sisi \"Sidratul-Muntaha\";"
+     "text": "Di sisi \"Sidratul-Muntaha\";",
+     "ar": "عِندَ سِدْرَةِ الْمُنتَهَىٰ"
     },
     {
      "kind": "ayah",
@@ -103460,7 +103626,8 @@
      "aya": 15,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\"."
+     "text": "Yang di sisinya terletak Syurga \"Jannatul-Makwa\".",
+     "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -103505,7 +103672,8 @@
      "aya": 20,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Serta \"Manaat\" yang ketiga, yang bertaraf rendah lagi hina itu (layak disembah dan dianggap sebagai anak-anak perempuan Allah)?"
+     "text": "Serta \"Manaat\" yang ketiga, yang bertaraf rendah lagi hina itu (layak disembah dan dianggap sebagai anak-anak perempuan Allah)?",
+     "ar": "وَمَنَاةَ الثَّالِثَةَ الْأُخْرَىٰ"
     }
    ]
   },
@@ -103536,7 +103704,8 @@
      "aya": 20,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Serta \"Manaat\" yang ketiga, yang bertaraf rendah lagi hina itu (layak disembah dan dianggap sebagai anak-anak perempuan Allah)?"
+     "text": "Serta \"Manaat\" yang ketiga, yang bertaraf rendah lagi hina itu (layak disembah dan dianggap sebagai anak-anak perempuan Allah)?",
+     "ar": "وَمَنَاةَ الثَّالِثَةَ الْأُخْرَىٰ"
     }
    ]
   },
@@ -104062,7 +104231,8 @@
      "aya": 40,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bahawa sesungguhnya usahanya itu akan diperlihatkan (kepadanya, pada hari kiamat kelak);"
+     "text": "Dan bahawa sesungguhnya usahanya itu akan diperlihatkan (kepadanya, pada hari kiamat kelak);",
+     "ar": "وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ"
     }
    ]
   },
@@ -104169,7 +104339,8 @@
      "aya": 45,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bahawa sesungguhnya, Dia lah yang menciptakan pasangan - lelaki dan perempuan, -"
+     "text": "Dan bahawa sesungguhnya, Dia lah yang menciptakan pasangan - lelaki dan perempuan, -",
+     "ar": "وَأَنَّهُ خَلَقَ الزَّوْجَيْنِ الذَّكَرَ وَالْأُنثَىٰ"
     }
    ]
   },
@@ -104197,7 +104368,8 @@
      "aya": 45,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bahawa sesungguhnya, Dia lah yang menciptakan pasangan - lelaki dan perempuan, -"
+     "text": "Dan bahawa sesungguhnya, Dia lah yang menciptakan pasangan - lelaki dan perempuan, -",
+     "ar": "وَأَنَّهُ خَلَقَ الزَّوْجَيْنِ الذَّكَرَ وَالْأُنثَىٰ"
     }
    ]
   },
@@ -104941,7 +105113,8 @@
      "aya": 16,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu."
+     "text": "Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu.",
+     "ar": "فَكَيْفَ كَانَ عَذَابِي وَنُذُرِ"
     }
    ],
    "mark": "machine",
@@ -104977,7 +105150,8 @@
      "aya": 16,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu."
+     "text": "Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu.",
+     "ar": "فَكَيْفَ كَانَ عَذَابِي وَنُذُرِ"
     }
    ],
    "mark": "machine",
@@ -105081,7 +105255,8 @@
      "aya": 21,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Maka perhatikanlah, bagaimana buruknya azabKu dan kesan amaran-amaranKu!"
+     "text": "Maka perhatikanlah, bagaimana buruknya azabKu dan kesan amaran-amaranKu!",
+     "ar": "فَكَيْفَ كَانَ عَذَابِي وَنُذُرِ"
     }
    ],
    "mark": "machine",
@@ -106550,7 +106725,8 @@
      "aya": 43,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Lalu dikatakan kepada mereka): \"Inilah neraka Jahannam yang selalu orang-orang yang berdosa mendustakannya \"."
+     "text": "(Lalu dikatakan kepada mereka): \"Inilah neraka Jahannam yang selalu orang-orang yang berdosa mendustakannya \".",
+     "ar": "هَٰذِهِ جَهَنَّمُ الَّتِي يُكَذِّبُ بِهَا الْمُجْرِمُونَ"
     }
    ]
   },
@@ -106581,7 +106757,8 @@
      "aya": 43,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Lalu dikatakan kepada mereka): \"Inilah neraka Jahannam yang selalu orang-orang yang berdosa mendustakannya \"."
+     "text": "(Lalu dikatakan kepada mereka): \"Inilah neraka Jahannam yang selalu orang-orang yang berdosa mendustakannya \".",
+     "ar": "هَٰذِهِ جَهَنَّمُ الَّتِي يُكَذِّبُ بِهَا الْمُجْرِمُونَ"
     }
    ]
   },
@@ -107391,7 +107568,8 @@
      "aya": 12,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tinggal menetap) di dalam Syurga-syurga yang penuh nikmat."
+     "text": "(Tinggal menetap) di dalam Syurga-syurga yang penuh nikmat.",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ]
   },
@@ -107424,7 +107602,8 @@
      "aya": 12,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tinggal menetap) di dalam Syurga-syurga yang penuh nikmat."
+     "text": "(Tinggal menetap) di dalam Syurga-syurga yang penuh nikmat.",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ]
   },
@@ -107457,7 +107636,8 @@
      "aya": 12,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tinggal menetap) di dalam Syurga-syurga yang penuh nikmat."
+     "text": "(Tinggal menetap) di dalam Syurga-syurga yang penuh nikmat.",
+     "ar": "فِي جَنَّاتِ النَّعِيمِ"
     }
    ]
   },
@@ -108235,7 +108415,8 @@
      "aya": 52,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,"
+     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ]
   },
@@ -108268,7 +108449,8 @@
      "aya": 52,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,"
+     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ]
   },
@@ -108301,7 +108483,8 @@
      "aya": 52,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,"
+     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ]
   },
@@ -108334,7 +108517,8 @@
      "aya": 52,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,"
+     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ]
   },
@@ -108367,7 +108551,8 @@
      "aya": 52,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,"
+     "text": "Tetap akan memakan (pada hari itu) dari sebatang pokok, iaitu pokok zaqqum,",
+     "ar": "لَآكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
     }
    ]
   },
@@ -108542,7 +108727,8 @@
      "aya": 67,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \""
+     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -108574,7 +108760,8 @@
      "aya": 67,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \""
+     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -108606,7 +108793,8 @@
      "aya": 67,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \""
+     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -108638,7 +108826,8 @@
      "aya": 67,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \""
+     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -108670,7 +108859,8 @@
      "aya": 67,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \""
+     "text": "\"Bahkan kami hampa (dari mendapat sebarang hasil) \"",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -109240,7 +109430,8 @@
      "aya": 96,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, bertasbihlah dengan memuji nama Tuhanmu Yang Maha Besar."
+     "text": "Oleh itu, bertasbihlah dengan memuji nama Tuhanmu Yang Maha Besar.",
+     "ar": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ"
     }
    ]
   },
@@ -109272,7 +109463,8 @@
      "aya": 96,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, bertasbihlah dengan memuji nama Tuhanmu Yang Maha Besar."
+     "text": "Oleh itu, bertasbihlah dengan memuji nama Tuhanmu Yang Maha Besar.",
+     "ar": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ"
     }
    ]
   },
@@ -109733,6 +109925,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Dan orang-orang yang beriman kepada Allah dan Rasul-rasulNya dan mereka pula tidak membeza-bezakan (imannya terhadap) seseorang pun di antara Rasul-rasul itu, (maka) mereka yang demikian",
+     "ar": "وَالَّذِينَ آمَنُوا بِاللَّهِ وَرُسُلِهِ وَلَمْ يُفَرِّقُوا بَيْنَ أَحَدٍ مِّنْهُمْ أُولَٰئِكَ",
      "span": true
     }
    ]
@@ -110752,6 +110945,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "pada jalan Allah; mereka itulah orang-orang yang benar (pengakuan imannya)",
+     "ar": "فِي سَبِيلِ اللَّهِ ۚ أُولَٰئِكَ هُمُ الصَّادِقُونَ",
      "span": true
     }
    ]
@@ -110926,6 +111120,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "di dunia; dan mereka pula akan beroleh azab seksa neraka pada hari akhirat kelak",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابُ النَّارِ",
      "span": true
     }
    ]
@@ -111246,6 +111441,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "dan apabila ternyata kepada Nabi Ibrahim bahawa bapanya musuh bagi Allah, ia pun berlepas diri daripadanya",
+     "ar": "فَلَمَّا تَبَيَّنَ لَهُ أَنَّهُ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ",
      "span": true
     }
    ]
@@ -112507,6 +112703,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "di dunia bagi mereka, dan di akhirat kelak mereka beroleh azab seksa",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ",
      "span": true
     }
    ]
@@ -113165,6 +113362,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "atau memberi pakaian untuk mereka, atau memerdekakan seorang hamba. Kemudian sesiapa yang tidak dapat (menunaikan denda yang tersebut), maka hendaklah ia berpuasa tiga hari",
+     "ar": "أَوْ كِسْوَتُهُمْ أَوْ تَحْرِيرُ رَقَبَةٍ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ",
      "span": true
     }
    ]
@@ -114761,7 +114959,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\"."
+     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\".",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -114808,7 +115007,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\"."
+     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\".",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -114855,7 +115055,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\"."
+     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\".",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -114902,7 +115103,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\"."
+     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\".",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -114949,7 +115151,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\"."
+     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\".",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -114996,7 +115199,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\"."
+     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\".",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -115043,7 +115247,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\"."
+     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\".",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -115090,7 +115295,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\"."
+     "text": "(Setelah mereka perhati dengan teliti, mereka berkata: \"Tidak! Kita tidak sesat), bahkan kita orang-orang yang dihampakan (dari hasil kebun kita, dengan sebab ingatan buruk kita sendiri)\".",
+     "ar": "بَلْ نَحْنُ مَحْرُومُونَ"
     }
    ]
   },
@@ -116422,7 +116628,8 @@
      "aya": 38,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -"
+     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -116431,7 +116638,8 @@
      "aya": 39,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -"
+     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ]
   },
@@ -116464,7 +116672,8 @@
      "aya": 38,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -"
+     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -116473,7 +116682,8 @@
      "aya": 39,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -"
+     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ]
   },
@@ -116506,7 +116716,8 @@
      "aya": 38,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -"
+     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -116515,7 +116726,8 @@
      "aya": 39,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -"
+     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ]
   },
@@ -116548,7 +116760,8 @@
      "aya": 38,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -"
+     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -116557,7 +116770,8 @@
      "aya": 39,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -"
+     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ]
   },
@@ -116590,7 +116804,8 @@
      "aya": 38,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -"
+     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -116599,7 +116814,8 @@
      "aya": 39,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -"
+     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ]
   },
@@ -116632,7 +116848,8 @@
      "aya": 38,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -"
+     "text": "Maka Aku bersumpah: Demi segala (yang nyata) yang kamu melihatnya, -",
+     "ar": "فَلَا أُقْسِمُ بِمَا تُبْصِرُونَ"
     },
     {
      "kind": "ayah",
@@ -116641,7 +116858,8 @@
      "aya": 39,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -"
+     "text": "Dan segala (yang ghaib) yang kamu tidak melihatnya, -",
+     "ar": "وَمَا لَا تُبْصِرُونَ"
     }
    ]
   },
@@ -121080,7 +121298,8 @@
      "aya": 48,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Maka tidak akan berguna kepada mereka sebarang syafaat pertolongan (kalaulah ditakdirkan ada) sesiapa yang boleh memberikan syafaat itu."
+     "text": "Maka tidak akan berguna kepada mereka sebarang syafaat pertolongan (kalaulah ditakdirkan ada) sesiapa yang boleh memberikan syafaat itu.",
+     "ar": "فَمَا تَنفَعُهُمْ شَفَاعَةُ الشَّافِعِينَ"
     }
    ]
   },
@@ -123141,7 +123360,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;"
+     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ]
   },
@@ -123177,7 +123397,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;"
+     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ]
   },
@@ -123213,7 +123434,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;"
+     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ]
   },
@@ -123249,7 +123471,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;"
+     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ]
   },
@@ -123285,7 +123508,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;"
+     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ]
   },
@@ -123321,7 +123545,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;"
+     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ]
   },
@@ -123357,7 +123582,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;"
+     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ]
   },
@@ -123393,7 +123619,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;"
+     "text": "Oleh itu, apabila bintang-bintang (binasa dan) hilang lenyap;",
+     "ar": "فَإِذَا النُّجُومُ طُمِسَتْ"
     }
    ]
   },
@@ -124439,7 +124666,8 @@
      "aya": 10,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan Kami telah menjadikan malam (dengan gelapnya) sebagai pakaian (yang melindungi)?"
+     "text": "Dan Kami telah menjadikan malam (dengan gelapnya) sebagai pakaian (yang melindungi)?",
+     "ar": "وَجَعَلْنَا اللَّيْلَ لِبَاسًا"
     }
    ]
   },
@@ -124467,7 +124695,8 @@
      "aya": 11,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan Kami telah menjadikan siang (dengan cahaya terangnya) - masa untuk mencari rezeki?"
+     "text": "Dan Kami telah menjadikan siang (dengan cahaya terangnya) - masa untuk mencari rezeki?",
+     "ar": "وَجَعَلْنَا النَّهَارَ مَعَاشًا"
     }
    ]
   },
@@ -126287,7 +126516,8 @@
      "aya": 5,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Adapun orang yang merasa keadaannya telah cukup, tidak berhajat lagi (kepada ajaran Al-Quran),"
+     "text": "Adapun orang yang merasa keadaannya telah cukup, tidak berhajat lagi (kepada ajaran Al-Quran),",
+     "ar": "أَمَّا مَنِ اسْتَغْنَىٰ"
     }
    ]
   },
@@ -126315,7 +126545,8 @@
      "aya": 5,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Adapun orang yang merasa keadaannya telah cukup, tidak berhajat lagi (kepada ajaran Al-Quran),"
+     "text": "Adapun orang yang merasa keadaannya telah cukup, tidak berhajat lagi (kepada ajaran Al-Quran),",
+     "ar": "أَمَّا مَنِ اسْتَغْنَىٰ"
     }
    ]
   },
@@ -126343,7 +126574,8 @@
      "aya": 5,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Adapun orang yang merasa keadaannya telah cukup, tidak berhajat lagi (kepada ajaran Al-Quran),"
+     "text": "Adapun orang yang merasa keadaannya telah cukup, tidak berhajat lagi (kepada ajaran Al-Quran),",
+     "ar": "أَمَّا مَنِ اسْتَغْنَىٰ"
     }
    ]
   },
@@ -126634,7 +126866,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -"
+     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ]
   },
@@ -126673,7 +126906,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -"
+     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ]
   },
@@ -126712,7 +126946,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -"
+     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ]
   },
@@ -126751,7 +126986,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -"
+     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ]
   },
@@ -126790,7 +127026,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -"
+     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ]
   },
@@ -126829,7 +127066,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -"
+     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ]
   },
@@ -126868,7 +127106,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -"
+     "text": "(Tidakkah ia memikirkan) dari apakah ia diciptakan oleh Allah? -",
+     "ar": "مِنْ أَيِّ شَيْءٍ خَلَقَهُ"
     }
    ]
   },
@@ -126900,7 +127139,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,"
+     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ]
   },
@@ -126932,7 +127172,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,"
+     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ]
   },
@@ -126964,7 +127205,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,"
+     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ]
   },
@@ -126996,7 +127238,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,"
+     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ]
   },
@@ -127028,7 +127271,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,"
+     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ]
   },
@@ -127060,7 +127304,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,"
+     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ]
   },
@@ -127092,7 +127337,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,"
+     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ]
   },
@@ -127124,7 +127370,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,"
+     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ]
   },
@@ -127156,7 +127403,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,"
+     "text": "Lalu Kami tumbuhkan pada bumi biji-bijian,",
+     "ar": "فَأَنبَتْنَا فِيهَا حَبًّا"
     }
    ]
   },
@@ -127404,7 +127652,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127442,7 +127691,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127480,7 +127730,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127518,7 +127769,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127556,7 +127808,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127594,7 +127847,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127632,7 +127886,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127670,7 +127925,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127708,7 +127964,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127746,7 +128003,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127784,7 +128042,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127822,7 +128081,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127860,7 +128120,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -127898,7 +128159,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);"
+     "text": "Dan apabila gunung-ganang di terbangkan ke angkasa (setelah dihancurkan menjadi debu);",
+     "ar": "وَإِذَا الْجِبَالُ سُيِّرَتْ"
     }
    ]
   },
@@ -128185,7 +128447,8 @@
      "aya": 28,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Iaitu bagi sesiapa dari kamu yang mahu tetap teguh di atas jalan (Islam) yang betul."
+     "text": "Iaitu bagi sesiapa dari kamu yang mahu tetap teguh di atas jalan (Islam) yang betul.",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ]
   },
@@ -128219,7 +128482,8 @@
      "aya": 28,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Iaitu bagi sesiapa dari kamu yang mahu tetap teguh di atas jalan (Islam) yang betul."
+     "text": "Iaitu bagi sesiapa dari kamu yang mahu tetap teguh di atas jalan (Islam) yang betul.",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ]
   },
@@ -128253,7 +128517,8 @@
      "aya": 28,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Iaitu bagi sesiapa dari kamu yang mahu tetap teguh di atas jalan (Islam) yang betul."
+     "text": "Iaitu bagi sesiapa dari kamu yang mahu tetap teguh di atas jalan (Islam) yang betul.",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ]
   },
@@ -128287,7 +128552,8 @@
      "aya": 28,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Iaitu bagi sesiapa dari kamu yang mahu tetap teguh di atas jalan (Islam) yang betul."
+     "text": "Iaitu bagi sesiapa dari kamu yang mahu tetap teguh di atas jalan (Islam) yang betul.",
+     "ar": "لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ"
     }
    ]
   },
@@ -128475,7 +128741,8 @@
      "aya": 12,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Mereka mengetahui apa yang kamu lakukan."
+     "text": "Mereka mengetahui apa yang kamu lakukan.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ]
   },
@@ -128508,7 +128775,8 @@
      "aya": 12,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Mereka mengetahui apa yang kamu lakukan."
+     "text": "Mereka mengetahui apa yang kamu lakukan.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ]
   },
@@ -128541,7 +128809,8 @@
      "aya": 12,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Mereka mengetahui apa yang kamu lakukan."
+     "text": "Mereka mengetahui apa yang kamu lakukan.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ]
   },
@@ -128574,7 +128843,8 @@
      "aya": 12,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Mereka mengetahui apa yang kamu lakukan."
+     "text": "Mereka mengetahui apa yang kamu lakukan.",
+     "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ"
     }
    ]
   },
@@ -129483,7 +129753,8 @@
      "aya": 30,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya)."
+     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya).",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ]
   },
@@ -129524,7 +129795,8 @@
      "aya": 30,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya)."
+     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya).",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ]
   },
@@ -129565,7 +129837,8 @@
      "aya": 30,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya)."
+     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya).",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ]
   },
@@ -129606,7 +129879,8 @@
      "aya": 30,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya)."
+     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya).",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ]
   },
@@ -129647,7 +129921,8 @@
      "aya": 30,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya)."
+     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya).",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ]
   },
@@ -129688,7 +129963,8 @@
      "aya": 30,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya)."
+     "text": "Dan apabila orang-orang yang beriman lalu dekat mereka, mereka mengerling dan memejam celikkan mata sesama sendiri (mencemuhnya).",
+     "ar": "وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ"
     }
    ]
   },
@@ -130697,7 +130973,8 @@
      "aya": 16,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang berkuasa melakukan segala yang dikehendakinya."
+     "text": "Yang berkuasa melakukan segala yang dikehendakinya.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ]
   },
@@ -130727,7 +131004,8 @@
      "aya": 16,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang berkuasa melakukan segala yang dikehendakinya."
+     "text": "Yang berkuasa melakukan segala yang dikehendakinya.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ]
   },
@@ -130757,7 +131035,8 @@
      "aya": 16,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang berkuasa melakukan segala yang dikehendakinya."
+     "text": "Yang berkuasa melakukan segala yang dikehendakinya.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ]
   },
@@ -130787,7 +131066,8 @@
      "aya": 16,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang berkuasa melakukan segala yang dikehendakinya."
+     "text": "Yang berkuasa melakukan segala yang dikehendakinya.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ]
   },
@@ -130817,7 +131097,8 @@
      "aya": 16,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang berkuasa melakukan segala yang dikehendakinya."
+     "text": "Yang berkuasa melakukan segala yang dikehendakinya.",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
     }
    ]
   },
@@ -130854,7 +131135,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;"
+     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -130863,7 +131145,8 @@
      "aya": 22,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz."
+     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ]
   },
@@ -130900,7 +131183,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;"
+     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -130909,7 +131193,8 @@
      "aya": 22,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz."
+     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ]
   },
@@ -130946,7 +131231,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;"
+     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -130955,7 +131241,8 @@
      "aya": 22,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz."
+     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ]
   },
@@ -130992,7 +131279,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;"
+     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -131001,7 +131289,8 @@
      "aya": 22,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz."
+     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ]
   },
@@ -131038,7 +131327,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;"
+     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -131047,7 +131337,8 @@
      "aya": 22,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz."
+     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ]
   },
@@ -131084,7 +131375,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;"
+     "text": "(Kaummu wahai Muhammad, bukan sahaja menolak ajaranmu), bahkan orang-orang yang kafir itu terus tenggelam dalam keadaan mendustakan kebenaran;",
+     "ar": "بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ"
     },
     {
      "kind": "ayah",
@@ -131093,7 +131385,8 @@
      "aya": 22,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz."
+     "text": "(Lagi yang terpelihara dengan sebaik-baiknya) pada Lauh Mahfuz.",
+     "ar": "فِي لَوْحٍ مَّحْفُوظٍ"
     }
    ]
   },
@@ -131352,7 +131645,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bukanlah ia kata-kata yang olok-olok."
+     "text": "Dan bukanlah ia kata-kata yang olok-olok.",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ]
   },
@@ -131385,7 +131679,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bukanlah ia kata-kata yang olok-olok."
+     "text": "Dan bukanlah ia kata-kata yang olok-olok.",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ]
   },
@@ -131418,7 +131713,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bukanlah ia kata-kata yang olok-olok."
+     "text": "Dan bukanlah ia kata-kata yang olok-olok.",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ]
   },
@@ -131451,7 +131747,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan bukanlah ia kata-kata yang olok-olok."
+     "text": "Dan bukanlah ia kata-kata yang olok-olok.",
+     "ar": "وَمَا هُوَ بِالْهَزْلِ"
     }
    ]
   },
@@ -131899,7 +132196,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Iaitu Kitab-kitab Nabi Ibrahim dan Nabi Musa."
+     "text": "Iaitu Kitab-kitab Nabi Ibrahim dan Nabi Musa.",
+     "ar": "صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ"
     }
    ]
   },
@@ -131932,7 +132230,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Iaitu Kitab-kitab Nabi Ibrahim dan Nabi Musa."
+     "text": "Iaitu Kitab-kitab Nabi Ibrahim dan Nabi Musa.",
+     "ar": "صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ"
     }
    ]
   },
@@ -132335,7 +132634,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan keadaan langit bagaimana ia ditinggikan binaannya.?"
+     "text": "Dan keadaan langit bagaimana ia ditinggikan binaannya.?",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -132344,7 +132644,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan keadaan gunung-ganang bagaimana ia ditegakkan?"
+     "text": "Dan keadaan gunung-ganang bagaimana ia ditegakkan?",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ]
   },
@@ -132380,7 +132681,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan keadaan langit bagaimana ia ditinggikan binaannya.?"
+     "text": "Dan keadaan langit bagaimana ia ditinggikan binaannya.?",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -132389,7 +132691,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan keadaan gunung-ganang bagaimana ia ditegakkan?"
+     "text": "Dan keadaan gunung-ganang bagaimana ia ditegakkan?",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ]
   },
@@ -132425,7 +132728,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan keadaan langit bagaimana ia ditinggikan binaannya.?"
+     "text": "Dan keadaan langit bagaimana ia ditinggikan binaannya.?",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -132434,7 +132738,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan keadaan gunung-ganang bagaimana ia ditegakkan?"
+     "text": "Dan keadaan gunung-ganang bagaimana ia ditegakkan?",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ]
   },
@@ -132470,7 +132775,8 @@
      "aya": 18,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan keadaan langit bagaimana ia ditinggikan binaannya.?"
+     "text": "Dan keadaan langit bagaimana ia ditinggikan binaannya.?",
+     "ar": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ"
     },
     {
      "kind": "ayah",
@@ -132479,7 +132785,8 @@
      "aya": 19,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Dan keadaan gunung-ganang bagaimana ia ditegakkan?"
+     "text": "Dan keadaan gunung-ganang bagaimana ia ditegakkan?",
+     "ar": "وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ"
     }
    ]
   },
@@ -132715,7 +133022,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang belum pernah diciptakan sepertinya (tentang besar dan kukuhnya) di segala negeri (pada zamannya)?"
+     "text": "Yang belum pernah diciptakan sepertinya (tentang besar dan kukuhnya) di segala negeri (pada zamannya)?",
+     "ar": "الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ"
     }
    ],
    "mark": "machine",
@@ -132746,7 +133054,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang belum pernah diciptakan sepertinya (tentang besar dan kukuhnya) di segala negeri (pada zamannya)?"
+     "text": "Yang belum pernah diciptakan sepertinya (tentang besar dan kukuhnya) di segala negeri (pada zamannya)?",
+     "ar": "الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ"
     }
    ],
    "mark": "machine",
@@ -132777,7 +133086,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Yang belum pernah diciptakan sepertinya (tentang besar dan kukuhnya) di segala negeri (pada zamannya)?"
+     "text": "Yang belum pernah diciptakan sepertinya (tentang besar dan kukuhnya) di segala negeri (pada zamannya)?",
+     "ar": "الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ"
     }
    ],
    "mark": "machine",
@@ -133229,7 +133539,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah menerangkan akibat orang-orang yang tidak menghiraukan akhirat, Tuhan menyatakan bahawa orang-orang yang beriman dan beramal soleh akan disambut dengan kata-kata): \"Wahai orang yang mempunyai jiwa yang sentiasa tenang tetap dengan kepercayaan dan bawaan baiknya! -"
+     "text": "(Setelah menerangkan akibat orang-orang yang tidak menghiraukan akhirat, Tuhan menyatakan bahawa orang-orang yang beriman dan beramal soleh akan disambut dengan kata-kata): \"Wahai orang yang mempunyai jiwa yang sentiasa tenang tetap dengan kepercayaan dan bawaan baiknya! -",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ]
   },
@@ -133262,7 +133573,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah menerangkan akibat orang-orang yang tidak menghiraukan akhirat, Tuhan menyatakan bahawa orang-orang yang beriman dan beramal soleh akan disambut dengan kata-kata): \"Wahai orang yang mempunyai jiwa yang sentiasa tenang tetap dengan kepercayaan dan bawaan baiknya! -"
+     "text": "(Setelah menerangkan akibat orang-orang yang tidak menghiraukan akhirat, Tuhan menyatakan bahawa orang-orang yang beriman dan beramal soleh akan disambut dengan kata-kata): \"Wahai orang yang mempunyai jiwa yang sentiasa tenang tetap dengan kepercayaan dan bawaan baiknya! -",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ]
   },
@@ -133295,7 +133607,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah menerangkan akibat orang-orang yang tidak menghiraukan akhirat, Tuhan menyatakan bahawa orang-orang yang beriman dan beramal soleh akan disambut dengan kata-kata): \"Wahai orang yang mempunyai jiwa yang sentiasa tenang tetap dengan kepercayaan dan bawaan baiknya! -"
+     "text": "(Setelah menerangkan akibat orang-orang yang tidak menghiraukan akhirat, Tuhan menyatakan bahawa orang-orang yang beriman dan beramal soleh akan disambut dengan kata-kata): \"Wahai orang yang mempunyai jiwa yang sentiasa tenang tetap dengan kepercayaan dan bawaan baiknya! -",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ]
   },
@@ -133328,7 +133641,8 @@
      "aya": 27,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Setelah menerangkan akibat orang-orang yang tidak menghiraukan akhirat, Tuhan menyatakan bahawa orang-orang yang beriman dan beramal soleh akan disambut dengan kata-kata): \"Wahai orang yang mempunyai jiwa yang sentiasa tenang tetap dengan kepercayaan dan bawaan baiknya! -"
+     "text": "(Setelah menerangkan akibat orang-orang yang tidak menghiraukan akhirat, Tuhan menyatakan bahawa orang-orang yang beriman dan beramal soleh akan disambut dengan kata-kata): \"Wahai orang yang mempunyai jiwa yang sentiasa tenang tetap dengan kepercayaan dan bawaan baiknya! -",
+     "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ"
     }
    ]
   },
@@ -133509,7 +133823,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Mengapa manusia terpedaya dan bermegah-megah?) Tidakkah Kami telah menjadikan baginya: dua mata (untuk ia memerhatikan kekuasaan dan kekayaan Kami?) -"
+     "text": "(Mengapa manusia terpedaya dan bermegah-megah?) Tidakkah Kami telah menjadikan baginya: dua mata (untuk ia memerhatikan kekuasaan dan kekayaan Kami?) -",
+     "ar": "أَلَمْ نَجْعَل لَّهُ عَيْنَيْنِ"
     }
    ]
   },
@@ -133537,7 +133852,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Mengapa manusia terpedaya dan bermegah-megah?) Tidakkah Kami telah menjadikan baginya: dua mata (untuk ia memerhatikan kekuasaan dan kekayaan Kami?) -"
+     "text": "(Mengapa manusia terpedaya dan bermegah-megah?) Tidakkah Kami telah menjadikan baginya: dua mata (untuk ia memerhatikan kekuasaan dan kekayaan Kami?) -",
+     "ar": "أَلَمْ نَجْعَل لَّهُ عَيْنَيْنِ"
     }
    ]
   },
@@ -133565,7 +133881,8 @@
      "aya": 8,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Mengapa manusia terpedaya dan bermegah-megah?) Tidakkah Kami telah menjadikan baginya: dua mata (untuk ia memerhatikan kekuasaan dan kekayaan Kami?) -"
+     "text": "(Mengapa manusia terpedaya dan bermegah-megah?) Tidakkah Kami telah menjadikan baginya: dua mata (untuk ia memerhatikan kekuasaan dan kekayaan Kami?) -",
+     "ar": "أَلَمْ نَجْعَل لَّهُ عَيْنَيْنِ"
     }
    ]
   },
@@ -135373,7 +135690,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135422,7 +135740,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135471,7 +135790,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135520,7 +135840,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135569,7 +135890,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135618,7 +135940,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135667,7 +135990,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135716,7 +136040,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135765,7 +136090,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135814,7 +136140,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -135863,7 +136190,8 @@
      "aya": 14,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?"
+     "text": "Tidakkah ia mengetahui bahawa sesungguhnya Allah melihat (segala amal perbuatannya dan membalasnya)?",
+     "ar": "أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ"
     }
    ]
   },
@@ -137054,7 +137382,8 @@
      "aya": 6,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Al-Hutamah) ialah api Allah yang dinyalakan (dengan perintahNya), -"
+     "text": "(Al-Hutamah) ialah api Allah yang dinyalakan (dengan perintahNya), -",
+     "ar": "نَارُ اللَّهِ الْمُوقَدَةُ"
     }
    ]
   },
@@ -137084,7 +137413,8 @@
      "aya": 6,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(Al-Hutamah) ialah api Allah yang dinyalakan (dengan perintahNya), -"
+     "text": "(Al-Hutamah) ialah api Allah yang dinyalakan (dengan perintahNya), -",
+     "ar": "نَارُ اللَّهِ الْمُوقَدَةُ"
     }
    ]
   },
@@ -137524,7 +137854,8 @@
      "aya": 2,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Aku tidak akan menyembah apa yang kamu sembah."
+     "text": "\"Aku tidak akan menyembah apa yang kamu sembah.",
+     "ar": "لَا أَعْبُدُ مَا تَعْبُدُونَ"
     }
    ]
   },
@@ -137555,7 +137886,8 @@
      "aya": 3,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Dan kamu tidak mahu menyembah (Allah) yang aku sembah."
+     "text": "\"Dan kamu tidak mahu menyembah (Allah) yang aku sembah.",
+     "ar": "وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ"
     }
    ]
   },
@@ -137583,7 +137915,8 @@
      "aya": 4,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "\"Dan aku tidak akan beribadat secara kamu beribadat."
+     "text": "\"Dan aku tidak akan beribadat secara kamu beribadat.",
+     "ar": "وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ"
     }
    ]
   },

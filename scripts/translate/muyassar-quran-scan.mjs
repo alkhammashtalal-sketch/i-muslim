@@ -90,11 +90,21 @@ export function crossSuraRuns(ar, ref, idx, opts = {}, n = MIN_QURAN_RUN) {
 export const EDGE_PARTICLE = /^(?:ثم|[وف](?:لا|ما|لم|لن|إن|ان|أن|قد|لو|لما|هو|هي|هم|إذ|اذ|إذا|اذا))$/
 /** A run the row quotes: its words stand consecutively in the quoted ayah's words, or (decision 156, triage §1.4) all but one edge
  *  word that is a «و»/«ف»/«ثم» particle opening the Muyassar's next clause (15:86 «… في السماء ولا» ← 3:5; the quote is the six words). */
-function quotedRun(words, text, n) {
+function quotedRun(words, text, n, edge = []) {
   if (keptIn({ words }, text)) return true
-  if (words.length - 1 < n) return false
-  const particle = (w) => EDGE_PARTICLE.test(w)
-  return (particle(words[0]) && keptIn({ words: words.slice(1) }, text)) || (particle(words[words.length - 1]) && keptIn({ words: words.slice(0, -1) }, text))
+  // decision 163: a quote that declares an `edge` word (the one word beside its `ar` in the ayah that serves the Muyassar's own clause,
+  // «شيء» in 15:86 or «أولئك» in 57:19) leaves that one word at either end of the run outside, whatever the length left. An edge particle
+  // (below) may go with it, at the other end.
+  const particle = (w) => words.length - 1 >= n && EDGE_PARTICLE.test(w)
+  const loose = (w) => edge.includes(w) || particle(w)
+  for (const [lo, hi] of [[1, 0], [0, 1], [1, 1]]) {
+    if (words.length - lo - hi < 1) continue
+    if ((lo && !loose(words[0])) || (hi && !loose(words[words.length - 1]))) continue
+    // a particle alone is the old rule; two words go only when one of them is the declared edge
+    if (lo + hi === 2 && !(edge.includes(words[0]) || edge.includes(words[words.length - 1]))) continue
+    if (keptIn({ words: words.slice(lo, words.length - hi) }, text)) return true
+  }
+  return false
 }
 
 function runsOf(ws, ref, idx, opts, n) {
@@ -121,17 +131,55 @@ function runsOf(ws, ref, idx, opts, n) {
     i = j
     if (opts.ownWords?.size && words.every((w) => opts.ownWords.has(w))) continue
     if (opts.ownSeq?.length && windowEdits(words, opts.ownSeq) <= WINDOW_EDITS) continue
-    if ((opts.quoted ?? []).some((q) => quotedRun(words, q.words.join(' '), n))) continue
+    if ((opts.quoted ?? []).some((q) => quotedRun(words, q.words.join(' '), n, q.edge))) continue
     runs.push({ words, refs })
   }
   return runs
 }
 
-/** The spans a row quotes: partialQuotes' Arabic, and the Arabic of its humanQuotes' ayat (by the data's text). */
+/** Decision 163: the Arabic a `humanQuotes` entry says is its `ar` (the words of the run, whole words of the ayah `ref`), not the whole ayah
+ *  by assumption. The entries of one ayah whose `ar` lie side by side in it (42:11: «لكم من أنفسكم أزواجا» and «لتسكنوا إليها وجعل») are one span
+ *  of their union. An entry with no `ar` is still read as the whole ayah, as before (a language whose rows are not yet given theirs); an `edge` word
+ *  (one word beside `ar` in the ayah) is left outside the span, declared. Returns [{ words, edge }]. */
+export function humanQuoteSpans(quotes, ayahText) {
+  const out = []
+  const by = new Map()
+  for (const q of quotes) {
+    if (!q?.ref) continue
+    const aw = wordsOf(ayahText(q.ref) ?? '')
+    const w = typeof q.ar === 'string' && q.ar.trim() ? wordsOf(q.ar) : null
+    if (!w) {
+      out.push({ words: aw, edge: [] })
+      continue
+    }
+    let at = -1
+    for (let i = 0; i + w.length <= aw.length && at < 0; i++) if (w.every((x, k) => aw[i + k] === x)) at = i
+    if (at < 0) out.push({ words: w, edge: wordsOf(q.edge ?? '') })
+    else {
+      if (!by.has(q.ref)) by.set(q.ref, { aw, parts: [] })
+      by.get(q.ref).parts.push({ s: at, e: at + w.length, edge: wordsOf(q.edge ?? '') })
+    }
+  }
+  for (const { aw, parts } of by.values()) {
+    parts.sort((a, b) => a.s - b.s)
+    const merged = []
+    for (const p of parts) {
+      const last = merged[merged.length - 1]
+      if (last && p.s <= last.e) {
+        last.e = Math.max(last.e, p.e)
+        last.edge.push(...p.edge)
+      } else merged.push({ ...p, edge: [...p.edge] })
+    }
+    for (const m of merged) out.push({ words: aw.slice(m.s, m.e), edge: m.edge })
+  }
+  return out
+}
+
+/** The spans a row quotes: partialQuotes' Arabic, and the Arabic its humanQuotes say (decision 163: their `ar`; the whole ayah when an entry has none). */
 export function quotedSpans(row, ayahText) {
   const out = []
-  for (const p of Array.isArray(row?.partialQuotes) ? row.partialQuotes : []) out.push({ words: wordsOf(typeof p === 'string' ? ayahText(p) ?? '' : p?.ar ?? '') })
-  for (const q of Array.isArray(row?.humanQuotes) ? row.humanQuotes : []) if (q?.ref) out.push({ words: wordsOf(ayahText(q.ref) ?? '') })
+  for (const p of Array.isArray(row?.partialQuotes) ? row.partialQuotes : []) out.push({ words: wordsOf(typeof p === 'string' ? ayahText(p) ?? '' : p?.ar ?? ''), edge: [] })
+  out.push(...humanQuoteSpans(Array.isArray(row?.humanQuotes) ? row.humanQuotes : [], ayahText))
   return out.filter((q) => q.words.length)
 }
 
@@ -198,19 +246,21 @@ export function scanAll({ langs = MUYASSAR_LANGS, root = P('.'), quran = loadQur
   for (const lang of langs) {
     const found = []
     let n = 0
+    let noAr = 0
     for (const row of rowsOf(lang, quran.muyassar, root)) {
       n++
+      noAr += (Array.isArray(row.humanQuotes) ? row.humanQuotes : []).filter((q) => !(typeof q?.ar === 'string' && q.ar.trim())).length
       const runs = rowRuns(row, quran)
       if (runs.length) found.push({ id: row.id, where: row.where, runs: runs.map((r) => ({ run: r.words.join(' '), words: r.words.length, refs: r.refs })) })
     }
-    per[lang] = { scanned: n, found }
+    per[lang] = { scanned: n, found, noAr }
   }
   return per
 }
 
 export function reportMd(per) {
-  const L = ['# Ayah wording of another sura in the Muyassar translations (decision 156)', '', `A run is ${MIN_QURAN_RUN} or more consecutive words of the Muyassar's Arabic that are also an ayah's wording in another sura, with no quote marker (an interjection between dashes does not cut it): it is quoted, not translated. Left out: runs made only of the ayat the text explains, runs within ${WINDOW_EDITS} word edits of those ayat's own wording (the Muyassar restating its ayah, review 31), runs the row quotes (partialQuotes, humanQuotes), and runs whose Arabic bytes the translation keeps.`, '', '| lang | texts | with a run | runs |', '| --- | --- | --- | --- |']
-  for (const [lang, d] of Object.entries(per)) L.push(`| ${lang} | ${d.scanned} | ${d.found.length} | ${d.found.reduce((a, f) => a + f.runs.length, 0)} |`)
+  const L = ['# Ayah wording of another sura in the Muyassar translations (decision 156)', '', `A run is ${MIN_QURAN_RUN} or more consecutive words of the Muyassar's Arabic that are also an ayah's wording in another sura, with no quote marker (an interjection between dashes does not cut it): it is quoted, not translated. Left out: runs made only of the ayat the text explains, runs within ${WINDOW_EDITS} word edits of those ayat's own wording (the Muyassar restating its ayah, review 31), runs the row quotes (partialQuotes, and the Arabic «ar» that each humanQuotes entry says, decision 163: a run that «ar» does not cover is a run, whole-ayah assumed only for an entry with no «ar»), and runs whose Arabic bytes the translation keeps.`, '', '| lang | texts | with a run | runs | humanQuotes with no «ar» (read as the whole ayah) |', '| --- | --- | --- | --- | --- |']
+  for (const [lang, d] of Object.entries(per)) L.push(`| ${lang} | ${d.scanned} | ${d.found.length} | ${d.found.reduce((a, f) => a + f.runs.length, 0)} | ${d.noAr ?? 0} |`)
   for (const [lang, d] of Object.entries(per)) {
     if (!d.found.length) continue
     L.push('', `## ${lang}`, '')
@@ -226,6 +276,6 @@ async function main() {
   const per = scanAll({ langs: langs.length ? langs : MUYASSAR_LANGS })
   if (val('--out')) fs.writeFileSync(val('--out'), reportMd(per))
   if (val('--json')) fs.writeFileSync(val('--json'), JSON.stringify(per, null, 1))
-  for (const [l, d] of Object.entries(per)) console.log(`${l}: ${d.scanned} texts, ${d.found.length} with a run, ${d.found.reduce((x, f) => x + f.runs.length, 0)} runs`)
+  for (const [l, d] of Object.entries(per)) console.log(`${l}: ${d.scanned} texts, ${d.found.length} with a run, ${d.found.reduce((x, f) => x + f.runs.length, 0)} runs${d.noAr ? `, ${d.noAr} humanQuotes without ar` : ''}`)
 }
 if (import.meta.url === `file://${process.argv[1]}`) main().catch((e) => (console.error(e), process.exit(1)))

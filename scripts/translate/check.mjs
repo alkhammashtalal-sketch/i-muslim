@@ -457,6 +457,38 @@ export function partOfMarked(raw, span) {
   return false
 }
 
+/** Decision 163: each `humanQuotes` entry names the Arabic it says, in `ar`: whole words of the ayah it quotes, side by side in it, the whole ayah for a quote
+ *  of the whole ayah as the app shows it. The scan (muyassar-quran-scan.mjs) then reads a run of the Muyassar as quoted only when `ar` covers it, not
+ *  because the ayah has it. What `ar` says of the human words is the reviewer's to read: no machine tells which Arabic a German span translates.
+ *  `edge` (a span's, optional) is the one word beside `ar` in the ayah that serves the Muyassar's own clause («شيء» of 15:86, «أولئك» of 57:19, triage §1.4):
+ *  it is left outside the span, declared, and the reviewer reads it. The Hausa file (another branch, the Gummi quotes) is given its `ar` when that branch is
+ *  merged here: AR_PENDING_LANGS. Returns the errors. */
+export const AR_PENDING_LANGS = ['ha']
+export function humanQuoteArErrors(q, lang, shown, ayah) {
+  const out = []
+  const ref = `${q.sura}:${q.aya}`
+  const has = typeof q.ar === 'string' && q.ar.trim()
+  if (!has) return AR_PENDING_LANGS.includes(lang) ? out : [`the human quote of ${ref} has no \`ar\`: the Arabic words of the run it says, whole words of the ayah (decision 163)`]
+  if (q.edge !== undefined && (typeof q.edge !== 'string' || arWords(q.edge).length !== 1 || q.span !== true)) out.push(`the human quote of ${ref}: \`edge\` is one Arabic word, and only a span (span: true) declares one`)
+  if (!ayah) return out
+  const f = (t) => arWords(t).map(foldWord)
+  const aw = f(ayah)
+  const w = f(q.ar)
+  const at = (() => {
+    for (let i = 0; i + w.length <= aw.length; i++) if (w.every((x, k) => aw[i + k] === x)) return i
+    return -1
+  })()
+  if (at < 0) out.push(`the human quote of ${ref}: \`ar\` «${q.ar.slice(0, 40)}» is not whole consecutive words of the ayah (decision 163)`)
+  else {
+    if (q.span !== true && shown === q.text && w.length !== aw.length) out.push(`the human quote of ${ref} is the whole ayah as the app shows it: its \`ar\` is the whole ayah (decision 163)`)
+    if (q.edge && arWords(q.edge).length === 1) {
+      const e = f(q.edge)[0]
+      if (aw[at - 1] !== e && aw[at + w.length] !== e) out.push(`the human quote of ${ref}: \`edge\` «${q.edge}» is not the word beside \`ar\` in the ayah`)
+    }
+  }
+  return out
+}
+
 /** Decision 47: the humanQuotes whose text is the human translation in our data byte for byte (the whole entry; or, decision 156, a verbatim
  *  span of it that the entry marks `span: true`: the matching span of another sura's ayah that the Muyassar repeats; an unmarked excerpt is not exempt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
  *  sentence-length guards, which are about our own writing. Decision 74: the whole entry as the app shows it, its
@@ -869,6 +901,7 @@ export async function checkMuyassarRow(row, lang, ctx) {
       if (FOOTNOTE_MARK.test(q.text)) err(`the human translation of ${q.ref} keeps a footnote mark «[n]»: it is quoted as the app shows it, the mark off (decision 74)`)
       else if (FOOTNOTE_MARK.test(raw) && q.text !== shown && !partOfMarked(raw, q.text)) err(`«${q.text.slice(0, 40)}» is not the whole of ${q.sourceKey} ${q.sura}:${q.aya} as the app shows it, its footnote marks off (decisions 48 and 74)`)
       else if (!shown.includes(q.text)) err(`«${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+      for (const e of humanQuoteArErrors(q, lang, shown, ayahTextOf(ctx, `${q.sura}:${q.aya}`))) err(e)
     }
   }
   // 4. the rest
