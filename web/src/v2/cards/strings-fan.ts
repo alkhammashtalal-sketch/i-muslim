@@ -72,6 +72,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'ألوان الفجر الهادئة',
       oasis: 'نخيل وخضرة',
       nastaliq: 'لقرّاء الأردية والفارسية',
+      andalus: 'قوس أندلسي مفصّص',
     },
   },
   en: {
@@ -107,6 +108,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'The calm colours of dawn',
       oasis: 'Palms and greenery',
       nastaliq: 'For readers of Urdu and Persian',
+      andalus: 'A lobed Andalusian arch',
     },
   },
   ur: {
@@ -142,6 +144,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'فجر کے پُرسکون رنگ',
       oasis: 'کھجوریں اور ہریالی',
       nastaliq: 'اردو اور فارسی پڑھنے والوں کے لیے',
+      andalus: 'اندلس کی کنگورے دار محراب',
     },
   },
   id: {
@@ -177,6 +180,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Warna fajar yang tenang',
       oasis: 'Kurma dan kehijauan',
       nastaliq: 'Untuk pembaca Urdu dan Persia',
+      andalus: 'Lengkung Andalusia berlekuk',
     },
   },
   ms: {
@@ -212,6 +216,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Warna fajar yang tenang',
       oasis: 'Kurma dan kehijauan',
       nastaliq: 'Untuk pembaca Urdu dan Parsi',
+      andalus: 'Gerbang Andalus berlekuk',
     },
   },
   tr: {
@@ -247,6 +252,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Şafağın sakin renkleri',
       oasis: 'Hurma ağaçları ve yeşillik',
       nastaliq: 'Urduca ve Farsça okuyanlar için',
+      andalus: 'Dilimli bir Endülüs kemeri',
     },
   },
   fr: {
@@ -282,6 +288,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Les couleurs paisibles de l’aube',
       oasis: 'Palmiers et verdure',
       nastaliq: 'Pour les lecteurs d’ourdou et de persan',
+      andalus: 'Un arc andalou polylobé',
     },
   },
   es: {
@@ -317,6 +324,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Los colores serenos del alba',
       oasis: 'Palmeras y verdor',
       nastaliq: 'Para lectores de urdu y persa',
+      andalus: 'Un arco andalusí lobulado',
     },
   },
   bn: {
@@ -352,6 +360,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'ভোরের শান্ত রং',
       oasis: 'খেজুর গাছ ও সবুজ',
       nastaliq: 'উর্দু ও ফারসি পাঠকদের জন্য',
+      andalus: 'আন্দালুসের খাঁজকাটা খিলান',
     },
   },
   hi: {
@@ -387,6 +396,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'भोर के शांत रंग',
       oasis: 'खजूर के पेड़ और हरियाली',
       nastaliq: 'उर्दू और फ़ारसी पाठकों के लिए',
+      andalus: 'अंदलुस की कंगूरेदार मेहराब',
     },
   },
 }

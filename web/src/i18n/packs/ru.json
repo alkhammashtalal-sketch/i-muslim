@@ -1551,6 +1551,7 @@
   "dawn": "Рассвет",
   "oasis": "Оазис",
   "nastaliq": "Насталик",
+  "andalus": "Андалус",
   "snap": "Снэпчат",
   "fontSize": "Размер текста на карточках",
   "sizeNormal": "Обычный",
@@ -1591,7 +1592,8 @@
   "about.simple": "Чёрное и белое, без узоров",
   "about.dawn": "Спокойные цвета рассвета",
   "about.oasis": "Пальмы и зелень",
-  "about.nastaliq": "Для читающих на урду и фарси"
+  "about.nastaliq": "Для читающих на урду и фарси",
+  "about.andalus": "Андалусская многолопастная арка"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Поездка",

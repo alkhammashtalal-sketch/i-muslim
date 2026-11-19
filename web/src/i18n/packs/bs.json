@@ -1569,6 +1569,7 @@
   "dawn": "Zora",
   "oasis": "Oaza",
   "nastaliq": "Nastalik",
+  "andalus": "Andaluzija",
   "snap": "Snapchat",
   "fontSize": "Veličina teksta na karticama",
   "sizeNormal": "Obično",
@@ -1609,7 +1610,8 @@
   "about.simple": "Crno-bijelo, bez ukrasa",
   "about.dawn": "Mirne boje zore",
   "about.oasis": "Palme i zelenilo",
-  "about.nastaliq": "Za čitaoce urdua i perzijskog"
+  "about.nastaliq": "Za čitaoce urdua i perzijskog",
+  "about.andalus": "Andaluzijski luk s lukovima"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Putovanje",

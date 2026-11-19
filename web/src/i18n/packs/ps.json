@@ -1532,6 +1532,7 @@
   "dawn": "سهار",
   "oasis": "واحه",
   "nastaliq": "نستعلیق",
+  "andalus": "اندلس",
   "snap": "سنیپ چټ",
   "fontSize": "په کارتونو کې د لیک اندازه",
   "sizeNormal": "عادي",
@@ -1572,7 +1573,8 @@
   "about.simple": "تور او سپین، بې ښکلا کارۍ",
   "about.dawn": "د سهار ارام رنګونه",
   "about.oasis": "خرما او شنه بوټي",
-  "about.nastaliq": "د اردو او فارسي لوستونکو لپاره"
+  "about.nastaliq": "د اردو او فارسي لوستونکو لپاره",
+  "about.andalus": "اندلسي محراب"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "سفر",

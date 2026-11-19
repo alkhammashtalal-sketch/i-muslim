@@ -1625,6 +1625,7 @@
   "dawn": "Bukang-liwayway",
   "oasis": "Oasis",
   "nastaliq": "Nastaliq",
+  "andalus": "Andalus",
   "snap": "Snapchat",
   "fontSize": "Laki ng teksto sa mga card",
   "sizeNormal": "Karaniwan",
@@ -1665,7 +1666,8 @@
   "about.simple": "Itim at puti, walang palamuti",
   "about.dawn": "Mga payapang kulay ng bukang-liwayway",
   "about.oasis": "Mga palmera at luntian",
-  "about.nastaliq": "Para sa mga mambabasa ng Urdu at Persian"
+  "about.nastaliq": "Para sa mga mambabasa ng Urdu at Persian",
+  "about.andalus": "Arkong Andalus na may mga kurba"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Paglalakbay",

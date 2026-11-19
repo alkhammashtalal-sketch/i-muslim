@@ -1533,6 +1533,7 @@
   "dawn": "بەرەبەیان",
   "oasis": "واحە",
   "nastaliq": "نەستەعلیق",
+  "andalus": "ئەندەلوس",
   "snap": "سناپچات",
   "fontSize": "قەبارەی نووسین لە کارتەکاندا",
   "sizeNormal": "ئاسایی",
@@ -1573,7 +1574,8 @@
   "about.simple": "ڕەش و سپی، بێ نەخش",
   "about.dawn": "ڕەنگە هێمنەکانی بەرەبەیان",
   "about.oasis": "دار خورما و سەوزایی",
-  "about.nastaliq": "بۆ خوێنەرانی ئوردوو و فارسی"
+  "about.nastaliq": "بۆ خوێنەرانی ئوردوو و فارسی",
+  "about.andalus": "تاقی ئەندەلوسی"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "سەفەر",

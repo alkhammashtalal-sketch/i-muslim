@@ -14,8 +14,8 @@ test.skip(({ isMobile }) => !isMobile, 'the builder is checked on the phone')
 // the ayah's panel from the rows D1 is loaded from (as v2-0072-cards-illuminated), so the picker runs on vite dev too
 test.beforeEach(({ page }) => workerRoutes(page, ['passage', 'sura']))
 const NAMES = {
-  ar: ['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'الروشان', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق'],
-  en: ['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Roshan', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq'],
+  ar: ['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'الروشان', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق', 'الأندلس'],
+  en: ['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Roshan', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq', 'Andalus'],
 }
 
 async function open(page: Page, lang: 'ar' | 'en') {
@@ -101,7 +101,7 @@ test('the last design chosen is the one chosen next time (a new design, «الو
   await expect(oasis).toHaveAttribute('aria-checked', 'true')
   await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-style', 'oasis')
   await expect(page.getByTestId('cards-size').getByRole('tab', { name: 'أكبر' })).toHaveAttribute('aria-selected', 'true')
-  await expect(group.locator('img')).toHaveCount(20, { timeout: 90_000 })
+  await expect(group.locator('img')).toHaveCount(NAMES.ar.length, { timeout: 90_000 })
   // brought into view in the sideways scroll
   const [l, r, gl, gr] = await oasis.evaluate((x) => {
     const a = x.getBoundingClientRect()
@@ -139,10 +139,10 @@ test('the square offers eighteen designs, not «زليج» nor «إزنيق»; a
   const tabs = page.locator('.cd-pick .rd-tabs').first().getByRole('tab')
   await tabs.nth(3).click()
   await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-shape', 'square')
-  await expect(group).toHaveAttribute('data-count', '18')
-  await expect(group.getByRole('radio')).toHaveCount(18)
+  await expect(group).toHaveAttribute('data-count', String(NAMES.ar.length - 2))
+  await expect(group.getByRole('radio')).toHaveCount(NAMES.ar.length - 2)
   expect(await group.locator('.cd-style-name').allTextContents()).toEqual(NAMES.ar.filter((n) => n !== 'زليج' && n !== 'إزنيق'))
-  await expect(group.locator('img')).toHaveCount(18, { timeout: 90_000 })
+  await expect(group.locator('img')).toHaveCount(NAMES.ar.length - 2, { timeout: 90_000 })
   // every design measured for this set and shape: the line on exactly the swatches that do not hold it
   await expect(group).toHaveAttribute('data-measured', 'true', { timeout: 90_000 })
   for (const b of await group.getByRole('radio').all()) {
@@ -150,8 +150,8 @@ test('the square offers eighteen designs, not «زليج» nor «إزنيق»; a
     await expect(b.getByTestId('cards-style-nofit')).toHaveCount(no ? 1 : 0)
     if (no) await expect(b).toHaveAccessibleDescription('لا يسع هذه المجموعة')
   }
-  // the post offers the twenty again
+  // the post offers them all again
   await tabs.nth(0).click()
-  await expect(group).toHaveAttribute('data-count', '20')
+  await expect(group).toHaveAttribute('data-count', String(NAMES.ar.length))
   await expect(group.getByRole('radio', { name: 'زليج', exact: true })).toHaveCount(1)
 })

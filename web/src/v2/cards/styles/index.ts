@@ -22,6 +22,7 @@ import { simple } from './simple'
 import { dawn } from './dawn'
 import { oasis } from './oasis'
 import { nastaliq } from './nastaliq'
+import { andalus } from './andalus'
 
-export const KITS: Record<Style, Kit> = { manuscript, paper, geometry, tadhhib, goldleaf, tashjir, mamluk, zellige, iznik, kufic, roshan, ruqaa, night, mihrab, marble, desert, simple, dawn, oasis, nastaliq }
+export const KITS: Record<Style, Kit> = { manuscript, paper, geometry, tadhhib, goldleaf, tashjir, mamluk, zellige, iznik, kufic, roshan, ruqaa, night, mihrab, marble, desert, simple, dawn, oasis, nastaliq, andalus }
 export const kitOf = (s: Style): Kit => KITS[s] ?? manuscript

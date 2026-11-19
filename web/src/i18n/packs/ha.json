@@ -1593,6 +1593,7 @@
   "dawn": "Alfijir",
   "oasis": "Ƙorama",
   "nastaliq": "Nastaliq",
+  "andalus": "Andalus",
   "snap": "Snapchat",
   "fontSize": "Girman rubutu a katunan",
   "sizeNormal": "Na yau da kullum",
@@ -1633,7 +1634,8 @@
   "about.simple": "Baƙi da fari, ba ado",
   "about.dawn": "Launuka masu natsuwa na alfijir",
   "about.oasis": "Dabino da ciyayi",
-  "about.nastaliq": "Don masu karatun Urdu da Farisanci"
+  "about.nastaliq": "Don masu karatun Urdu da Farisanci",
+  "about.andalus": "Baka mai lanƙwasa na Andalus"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Tafiya",

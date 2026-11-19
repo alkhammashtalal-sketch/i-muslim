@@ -1643,6 +1643,7 @@
   "dawn": "Morgendämmerung",
   "oasis": "Oase",
   "nastaliq": "Nastaliq",
+  "andalus": "Al-Andalus",
   "snap": "Snapchat",
   "fontSize": "Textgröße der Karten",
   "sizeNormal": "Normal",
@@ -1683,7 +1684,8 @@
   "about.simple": "Schwarz und Weiß, ohne Schmuck",
   "about.dawn": "Die ruhigen Farben der Morgendämmerung",
   "about.oasis": "Palmen und Grün",
-  "about.nastaliq": "Für Leser des Urdu und Persischen"
+  "about.nastaliq": "Für Leser des Urdu und Persischen",
+  "about.andalus": "Ein andalusischer Vielpassbogen"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Reise",

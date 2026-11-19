@@ -1524,6 +1524,7 @@
   "dawn": "夜明け",
   "oasis": "オアシス",
   "nastaliq": "ナスタアリーク体",
+  "andalus": "アンダルス",
   "snap": "スナップチャット",
   "fontSize": "カードの文字サイズ",
   "sizeNormal": "標準",
@@ -1564,7 +1565,8 @@
   "about.simple": "白と黒、装飾なし",
   "about.dawn": "夜明けの穏やかな色",
   "about.oasis": "ナツメヤシと緑",
-  "about.nastaliq": "ウルドゥー語とペルシア語の読者に"
+  "about.nastaliq": "ウルドゥー語とペルシア語の読者に",
+  "about.andalus": "アンダルスの多弁アーチ"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "旅",

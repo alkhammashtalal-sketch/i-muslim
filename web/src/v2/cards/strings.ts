@@ -96,6 +96,7 @@ export type CardsStrings = {
   dawn: string
   oasis: string
   nastaliq: string
+  andalus: string
   /** The fourth shape (add-on 0072-add163 §٤ الوضوح 2): «سناب», beside «قصة إنستغرام» (`story`). */
   snap: string
   /** «حجم الخط في الكروت: عادي / كبير / أكبر» (add-on 0072-add163 §٤ الخطوط 7). */
@@ -170,6 +171,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'الفجر',
     oasis: 'الواحة',
     nastaliq: 'النستعليق',
+    andalus: 'الأندلس',
     snap: 'سناب',
     fontSize: 'حجم الخط في الكروت',
     sizeNormal: 'عادي',
@@ -239,6 +241,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'Dawn',
     oasis: 'Oasis',
     nastaliq: 'Nastaliq',
+    andalus: 'Andalus',
     snap: 'Snapchat',
     fontSize: 'Card text size',
     sizeNormal: 'Normal',
@@ -308,6 +311,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'فجر',
     oasis: 'نخلستان',
     nastaliq: 'نستعلیق',
+    andalus: 'اندلس',
     snap: 'اسنیپ چیٹ',
     fontSize: 'کارڈز میں حروف کا سائز',
     sizeNormal: 'عام',
@@ -377,6 +381,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'Fajar',
     oasis: 'Oase',
     nastaliq: 'Nastaʿliq',
+    andalus: 'Andalusia',
     snap: 'Snapchat',
     fontSize: 'Ukuran teks kartu',
     sizeNormal: 'Normal',
@@ -446,6 +451,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'Fajar',
     oasis: 'Oasis',
     nastaliq: 'Nastaʿliq',
+    andalus: 'Andalus',
     snap: 'Snapchat',
     fontSize: 'Saiz teks kad',
     sizeNormal: 'Biasa',
@@ -515,6 +521,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'Şafak',
     oasis: 'Vaha',
     nastaliq: 'Talik',
+    andalus: 'Endülüs',
     snap: 'Snapchat',
     fontSize: 'Kartlarda yazı boyutu',
     sizeNormal: 'Normal',
@@ -584,6 +591,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'Aube',
     oasis: 'Oasis',
     nastaliq: 'Nastaliq',
+    andalus: 'Al-Andalus',
     snap: 'Snapchat',
     fontSize: 'Taille du texte des cartes',
     sizeNormal: 'Normale',
@@ -653,6 +661,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'Alba',
     oasis: 'Oasis',
     nastaliq: 'Nastaliq',
+    andalus: 'Al-Ándalus',
     snap: 'Snapchat',
     fontSize: 'Tamaño del texto de las tarjetas',
     sizeNormal: 'Normal',
@@ -722,6 +731,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'ভোর',
     oasis: 'মরূদ্যান',
     nastaliq: 'নাস্তালিক',
+    andalus: 'আন্দালুস',
     snap: 'স্ন্যাপচ্যাট',
     fontSize: 'কার্ডে লেখার আকার',
     sizeNormal: 'সাধারণ',
@@ -791,6 +801,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     dawn: 'भोर',
     oasis: 'नख़लिस्तान',
     nastaliq: 'नस्तालीक़',
+    andalus: 'अंदलुस',
     snap: 'स्नैपचैट',
     fontSize: 'कार्ड में अक्षरों का आकार',
     sizeNormal: 'सामान्य',

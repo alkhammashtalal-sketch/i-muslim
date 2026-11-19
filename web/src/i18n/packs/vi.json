@@ -1639,6 +1639,7 @@
   "dawn": "Bình minh",
   "oasis": "Ốc đảo",
   "nastaliq": "Nastaliq",
+  "andalus": "Andalus",
   "snap": "Snapchat",
   "fontSize": "Cỡ chữ trên thẻ",
   "sizeNormal": "Bình thường",
@@ -1679,7 +1680,8 @@
   "about.simple": "Trắng đen, không hoa văn",
   "about.dawn": "Sắc màu êm dịu của bình minh",
   "about.oasis": "Cây chà là và màu xanh",
-  "about.nastaliq": "Dành cho người đọc tiếng Urdu và Ba Tư"
+  "about.nastaliq": "Dành cho người đọc tiếng Urdu và Ba Tư",
+  "about.andalus": "Vòm cung nhiều thùy kiểu Andalus"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Đi xa",

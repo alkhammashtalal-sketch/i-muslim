@@ -1554,6 +1554,7 @@
   "dawn": "Dan",
   "oasis": "Vaha",
   "nastaliq": "Nəstəliq",
+  "andalus": "Əndəlüs",
   "snap": "Snapchat",
   "fontSize": "Kartlarda yazı ölçüsü",
   "sizeNormal": "Adi",
@@ -1594,7 +1595,8 @@
   "about.simple": "Ağ və qara, naxışsız",
   "about.dawn": "Sübhün sakit rəngləri",
   "about.oasis": "Xurma ağacları və yaşıllıq",
-  "about.nastaliq": "Urdu və fars dilində oxuyanlar üçün"
+  "about.nastaliq": "Urdu və fars dilində oxuyanlar üçün",
+  "about.andalus": "Dilimli Əndəlüs tağı"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Səfər",

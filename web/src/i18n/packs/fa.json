@@ -1531,6 +1531,7 @@
   "dawn": "سپیده‌دم",
   "oasis": "واحه",
   "nastaliq": "نستعلیق",
+  "andalus": "اندلس",
   "snap": "اسنپ‌چت",
   "fontSize": "اندازهٔ نوشته در کارت‌ها",
   "sizeNormal": "معمولی",
@@ -1571,7 +1572,8 @@
   "about.simple": "سیاه و سفید، بی‌آرایه",
   "about.dawn": "رنگ‌های آرام سپیده‌دم",
   "about.oasis": "نخل و سبزه",
-  "about.nastaliq": "برای خوانندگان اردو و فارسی"
+  "about.nastaliq": "برای خوانندگان اردو و فارسی",
+  "about.andalus": "طاق کنگره‌دار اندلسی"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "سفر",

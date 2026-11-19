@@ -1115,6 +1115,7 @@ const SKY_GOLD_SRC = '/art/sky-gold-mask.png'
 const ON_GOLD: Style[] = ['night']
 /** A design's own pictures, by name (the rounds' vectors from their generators, add-ons 0072-add196 to 0072-add204). */
 const STYLE_PICS: Partial<Record<Style, Record<string, string>>> = {
+  andalus: { andalusPost: '/art/cards/andalus-frame-post.svg', andalusStory: '/art/cards/andalus-frame-story.svg', andalusSquare: '/art/cards/andalus-frame-square.svg', andalusSep: '/art/cards/andalus-sep.svg' },
   roshan: { roshanPost: '/art/cards/roshan-frame-post.svg', roshanStory: '/art/cards/roshan-frame-story.svg', roshanSquare: '/art/cards/roshan-frame-square.svg', roshanShutter: '/art/cards/roshan-shutter.svg', roshanSep: '/art/cards/roshan-sep.svg' },
   desert: { cover: '/art/cards/desert-cover.svg', plain: '/art/cards/desert-plain.svg', sun: '/art/cards/desert-sun.svg', paper: '/art/paper.png' },
   oasis: { pond: '/art/cards/oasis-pond.svg' },
@@ -2523,6 +2524,10 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add203 §12-§15: «٢ من ٣», the heading, three lines of Amiri bold at 72 with a line of 1.6 in the arch's
+  // opening (620 wide at the most), three of its voussoirs between two rules, the by-line at 48, the source on two
+  // lines in the blue #2B4E74
+  andalus: { max: 72, lines: [3, 4], fill: 0.62, lh: 1.6, byPx: 48, srcPx: 36, qFace: FACES.amiriB, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 80, gapBy: 0, gapSrc: 10, ink: { quote: '#22324a', by: '#22324a', src: '#2b4e74' } },
   // add-on 0072-add202 §13-§16: «٢ من ٣», the heading, three lines of Amiri bold at 78 with a line of 1.45 in the panel
   // (640 wide at the most), the small lattice diamond between two rules, the by-line at 46, the source on two lines at 34
   roshan: { max: 78, lines: [3, 4], fill: 0.62, lh: 1.45, byPx: 46, srcPx: 34, qFace: FACES.amiriB, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 90, gapBy: 0, gapSrc: 8, ink: { quote: '#3e2718', by: '#3e2718', src: '#56371f' } },
@@ -3260,7 +3265,10 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   const fr = frameOf(d, 'cover', deck.tone, deck.dir === 'rtl')
   const cx = (L.x0 + L.x1) / 2
   const MF = (t: string, px: number) => metaFont(d, t, px, deck.lang)
-  const TF = (t: string, px: number) => (R.title.face && katibehFor(t) ? fontIn(R.title.face, px, 'chrome') : titleFont(d, t, px, deck.lang))
+  const TF = (t: string, px: number) => {
+    const f = R.title.faceOf?.(t) ?? R.title.face
+    return f && katibehFor(t) ? fontIn(f, px, 'chrome') : titleFont(d, t, px, deck.lang)
+  }
   const KF = (t: string, px: number) => (R.kick.face && katibehFor(t) ? fontIn(R.kick.face, px, 'chrome') : MF(t, px))
   const big = name ?? deck.title
   let size = R.size(fr)

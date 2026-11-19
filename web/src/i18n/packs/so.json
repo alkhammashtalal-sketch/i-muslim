@@ -1576,6 +1576,7 @@
   "dawn": "Waaberi",
   "oasis": "Doox",
   "nastaliq": "Nastaliq",
+  "andalus": "Andalus",
   "snap": "Snapchat",
   "fontSize": "Cabbirka qoraalka kaararka",
   "sizeNormal": "Caadi",
@@ -1616,7 +1617,8 @@
   "about.simple": "Madow iyo cad, qurxin la’aan",
   "about.dawn": "Midabbada degganaanta waaberiga",
   "about.oasis": "Timir iyo cagaar",
-  "about.nastaliq": "Akhristayaasha Urduuga iyo Faarisiga"
+  "about.nastaliq": "Akhristayaasha Urduuga iyo Faarisiga",
+  "about.andalus": "Qaanso Andalus ah"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Safarka",

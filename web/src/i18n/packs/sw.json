@@ -1584,6 +1584,7 @@
   "dawn": "Alfajiri",
   "oasis": "Oasisi",
   "nastaliq": "Nastaliq",
+  "andalus": "Andalus",
   "snap": "Snapchat",
   "fontSize": "Ukubwa wa maandishi ya kadi",
   "sizeNormal": "Kawaida",
@@ -1624,7 +1625,8 @@
   "about.simple": "Nyeusi na nyeupe, bila mapambo",
   "about.dawn": "Rangi tulivu za alfajiri",
   "about.oasis": "Mitende na kijani",
-  "about.nastaliq": "Kwa wasomaji wa Kiurdu na Kiajemi"
+  "about.nastaliq": "Kwa wasomaji wa Kiurdu na Kiajemi",
+  "about.andalus": "Tao la Andalus lenye pindo"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Safari",

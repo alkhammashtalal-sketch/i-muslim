@@ -1532,6 +1532,7 @@
   "dawn": "ንጋት",
   "oasis": "የበረሃ ምንጭ",
   "nastaliq": "ናስታሊቅ",
+  "andalus": "አንዳሉስ",
   "snap": "ስናፕቻት",
   "fontSize": "በካርዶች ላይ የጽሑፍ መጠን",
   "sizeNormal": "መደበኛ",
@@ -1572,7 +1573,8 @@
   "about.simple": "ጥቁር እና ነጭ፣ ያለ ጌጥ",
   "about.dawn": "የንጋት የተረጋጉ ቀለሞች",
   "about.oasis": "የተምር ዛፎች እና ልምላሜ",
-  "about.nastaliq": "ለኡርዱ እና ለፋርስኛ አንባቢዎች"
+  "about.nastaliq": "ለኡርዱ እና ለፋርስኛ አንባቢዎች",
+  "about.andalus": "የአንዳሉስ ባለ ቅጠል ቅስት"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "ጉዞ",
