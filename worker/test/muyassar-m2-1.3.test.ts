@@ -406,6 +406,15 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(fold('داودي وسليمان', A)).toBeNull()
   })
 
+  it('decision 141: the name «اسرائيل» (Muyassar, no hamza, 5:32) and the ayah’s «إِسْرَائِيلَ» are one word at matching; the bytes returned are the ayah’s; other words stay different', () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    const A = 'مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِي إِسْرَائِيلَ أَنَّهُ مَن قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ'
+    expect(fold('اسرائيل أنه من قتل نفسا بغير', A)).toBe('إِسْرَائِيلَ أَنَّهُ مَن قَتَلَ نَفْسًا بِغَيْرِ')
+    expect(fold('إسرائيل أنه من قتل', A)).toBe('إِسْرَائِيلَ أَنَّهُ مَن قَتَلَ')
+    expect(fold('اسرائيلي أنه من قتل', A)).toBeNull()
+    expect(fold('سرائيل أنه من قتل', A)).toBeNull()
+  })
+
   it('decision 107: «أن لا» (two words) and «ألّا» (one word) are one word at matching, either way round; the bytes returned are the ayah’s; «إلا» and the opening «ألا» are not folded', () => {
     const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
     // 11:26: the Muyassar's «ألا تعبدوا» for the ayah's «أَن لَّا تَعْبُدُوا»
