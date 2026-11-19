@@ -81,15 +81,17 @@
        "span": true
       }
      ],
-     "back": "«Allah is the Absolute», that is: the One to whom one turns in all needs. The inhabitants of the upper world and of the lower world are in utmost need of Him: they ask Him for their needs and turn their desire to Him in their weighty affairs.",
+     "back": "«Allah is the Absolute», that is: the One to whom one turns in all needs. The dwellers of the upper world and of the lower world are in utmost need of Him: they ask Him for their needs and direct their longing to Him in their important affairs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 redraft, it), 2026-11-20",
+     "translatorBack": "«Allah is the Absolute», that is: the One to whom one turns in all needs. The inhabitants of the upper world and of the lower world are in utmost need of Him: they ask Him for their needs and turn their desire to Him in their weighty affairs.",
      "review": {
-      "status": "pending",
+      "status": "pass",
       "fixed": false,
-      "note": "footnote (decision 164): 112:2 [110], the span «Allāh è l`Assoluto» stops before it",
+      "note": "item: «الله الصمد» (112:2, FORCE) is the whole ayah, Rowwad's verbatim words without its «!»; the span opens the sentence as the lemma before «cioè:», as in en, de and pt, and the gloss after it is the scholar's, third person | footnote (decision 164 (ج)): 112:2 [110] (the span ends at it, after Rowwad's «!»): «La parola araba \"Samad\" ha diversi significati, tra cui: Sublimità dell'essenza divina, dei Suoi attributi e delle Sue azioni e della Sua assoluta autosufficienza» (the word Samad has several meanings, among them the sublimity of His essence, attributes and acts, and His absolute self-sufficiency): an explanation that names some meanings among several («tra cui»); it neither restricts nor corrects the scholar's «المقصود في جميع الحوائج» and agrees with the card's 1.meaning.0 (perfect in every attribute); stays",
       "footnotes": [
        "112:2 [110]"
       ]
@@ -1647,11 +1649,18 @@
        "span": true
       }
      ],
-     "back": "«truly He is Forgiving», that is of their sins, and appreciative of the little of their deeds",
+     "back": "«truly He is Forgiving», that is, of their sins, and grateful for the little of their deeds",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 redraft, it), 2026-11-20",
+     "translatorBack": "«truly He is Forgiving», that is of their sins, and appreciative of the little of their deeds",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «إنه غفور» (35:30, FORCE, Ibn Kathir's lemma before «أي») is Rowwad's verbatim «in verità Lui è Perdonatore», the shortest span that says the run (the rendering of «إنّ» may stand in it); it opens the sentence lower-case, as the verbatim span must, and reads as the lemma its gloss explains; «riconoscente» is the Name, ours, and the draft's second «cioè» (not in the Arabic) is gone"
+     }
     },
     {
      "id": "name-6.easy.0",
@@ -4035,7 +4044,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "«un Dio Unico», cioè: unico e singolare nella Sua essenza, nei Suoi Nomi, nei Suoi attributi e nelle Sue azioni: non ha associato nella Sua essenza, né omonimo, né pari, né simile, né creatore né amministratore all'infuori di Lui.",
+     "tr": "«un Dio Unico», cioè: unico e singolare nella Sua essenza, nei Suoi Nomi, nei Suoi attributi e nelle Sue azioni: non ha associato nella Sua essenza, né omonimo, né pari, né simile, né analogo, e non c'è creatore né amministratore all'infuori di Lui.",
      "quotes": [
       {
        "kind": "human",
@@ -4045,11 +4054,18 @@
        "span": true
       }
      ],
-     "back": "«one God», that is: one and singular in His essence, His Names, His attributes and His actions: He has no partner in His essence, nor namesake, nor peer, nor like, nor any creator or manager other than Him.",
+     "back": "«a Unique God», that is: unique and singular in His essence, His Names, His attributes and His actions: He has no partner in His essence, nor namesake, nor equal, nor like, nor counterpart, and there is no creator or manager other than Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 redraft, it), 2026-11-20",
+     "translatorBack": "«one God», that is: one and singular in His essence, His Names, His attributes and His actions: He has no partner in His essence, nor namesake, nor peer, nor like, nor any creator or manager other than Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «إله واحد» (2:163, FORCE) is Rowwad's verbatim «un Dio Unico», the shortest span that says the run (the article carries the indefinite); it opens the sentence as the lemma before «cioè:» | fixed (our words, carried from the earlier draft): «ولا نظير» was missing, now «né analogo»; and «non ha … né creatore né amministratore all'infuori di Lui» read «He has no creator other than Him», now «e non c'è creatore né amministratore all'infuori di Lui», the scholar's «ولا خالق ولا مدبر غيره» (de «es gibt keinen Schöpfer und keinen Lenker außer Ihm»)"
+     }
     },
     {
      "id": "name-14.meaning.2",
@@ -6698,11 +6714,18 @@
        "span": true
       }
      ],
-     "back": "«Ǣdem ( آدَم ) received», that is: he grasped and learned, and Allah inspired him with «some words from his Lord», and they are his words: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness.",
+     "back": "«Ǣdem ( آدَم ) received», that is: he grasped and learned, and Allah inspired him with «some words from his God», and they are his words: «Our God, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 redraft, it), 2026-11-20",
+     "translatorBack": "«Ǣdem ( آدَم ) received», that is: he grasped and learned, and Allah inspired him with «some words from his Lord», and they are his words: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «فتلقى آدم» (2:37, FORCE) is Rowwad's verbatim «Ǣdem ( آدَم ) ricevette», the shortest span that says the run; Rowwad's inline Arabic «( آدَم )» is its own text, which the ayah-meaning screen shows the same way, and no span that says Adam can leave it out (a span without the name does not say the run, and the name is not ours to write), so it stays inside the « »; «من ربه كلمات» and 7:23 as reviewed before; «le sue parole» is Adam's saying"
+     }
     },
     {
      "id": "name-22.deep.5",
@@ -14185,11 +14208,18 @@
        "span": true
       }
      ],
-     "back": "Allah says: «I am truly Forgiving», that is: the One who forgives much and has much mercy towards whoever repents of unbelief, innovation and wickedness, and believes in «Allah, and His angels, and His Books, and His prophets and the Last Day», and does a good deed, among the deeds of the heart and the body and the words of the tongue.",
+     "back": "Allah says: «I am truly Forgiving», that is: the One who forgives much and has much mercy towards whoever repents of unbelief, innovation and depravity, and believes in «Allah, and His angels, and His Books, and His prophets and the Last Day», and does a good deed, of the deeds of the heart and the body and the words of the tongue.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 redraft, it), 2026-11-20",
+     "translatorBack": "Allah says: «I am truly Forgiving», that is: the One who forgives much and has much mercy towards whoever repents of unbelief, innovation and wickedness, and believes in «Allah, and His angels, and His Books, and His prophets and the Last Day», and does a good deed, among the deeds of the heart and the body and the words of the tongue.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وإني لغفار» (20:82, FORCE) is Rowwad's verbatim «Sono in verità Perdonatore» after the colon frame; «Allah dice:» names the speaker of the ayah's first person, our words stay in the third person; 4:136 as reviewed before (Rowwad's objects of «nega» stand after our «crede in»)"
+     }
     },
     {
      "id": "name-50.meaning.1",
@@ -14247,11 +14277,18 @@
        }
       ]
      },
-     "back": "Al-Ghaffār forgives much «towards whoever has repented and believed and done good, then followed the right path».",
+     "back": "Al-Ghaffār forgives much «with whoever has repented and believed and done good, then followed the right path». (basis: Allah says: «I am truly Forgiving», that is: the One who forgives much and has much mercy towards whoever repents of unbelief, innovation and depravity.)",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 redraft, it), 2026-11-20",
+     "translatorBack": "Al-Ghaffār forgives much «towards whoever has repented and believed and done good, then followed the right path».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "basis: «وإني لغفار» (20:82, FORCE) is the same span after the same frame as 50.meaning.0; «Allah dice:» names the speaker of the ayah's first person, our words stay in the third person; the plain sentence as reviewed before"
+     }
     },
     {
      "id": "name-50.easy.1",
@@ -21805,11 +21842,18 @@
        "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
       }
      ],
-     "back": "Allah says: «and We are the Inheritors», as His word: «Truly We will inherit the earth and those who dwell on it, and to Us they will return.»",
+     "back": "Allah says: «and it is We who are the Heirs», like His word: «Truly We will inherit the earth and those who dwell on it, and to Us they will return.»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 redraft, it), 2026-11-20",
+     "translatorBack": "Allah says: «and We are the Inheritors», as His word: «Truly We will inherit the earth and those who dwell on it, and to Us they will return.»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «ونحن الوارثون» (15:23, FORCE) is Rowwad's verbatim «e siamo Noi gli Eredi» after the colon frame, the shortest span that says it; «Allah dice:» names the speaker of the ayah's first person, our words stay in the third person; «كقوله» and 19:40 as reviewed before"
+     }
     },
     {
      "id": "name-77.meaning.1",
@@ -24461,11 +24505,18 @@
        "span": true
       }
      ],
-     "back": "«Lord of the Worlds»: Ar-Rabb is the One who raises all the worlds, that is everything other than Allah, by creating them, preparing the means for them and filling them with great favours",
+     "back": "«God of the Worlds»: Ar-Rabb is the One who makes all the worlds grow, that is, everything other than Allah, by creating them, preparing the instruments for them and filling them with great favours",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft"
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168 redraft, it), 2026-11-20",
+     "translatorBack": "«Lord of the Worlds»: Ar-Rabb is the One who raises all the worlds, that is everything other than Allah, by creating them, preparing the means for them and filling them with great favours",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «رب العالمين» (1:2, FORCE, as-Saʿdī's lemma before «الرب، هو») is Rowwad's verbatim «Dio dei Mondi», the shortest span that says the two words; the span then a colon reads as the lemma, and «Ar-Rabb è Colui che…» ties Rowwad's «Dio» to the Name; «fa crescere» for «المربي» as 86.meaning.0"
+     }
     },
     {
      "id": "name-86.easy.0",
