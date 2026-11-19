@@ -27,7 +27,13 @@ const RIYAD = fs.existsSync(P(HADITH))
         .map((r) => String(r.id)),
     )
   : null
-type Sample = { lang: string; staged: string; rows: { id: string; n: number; text: string; line: number }[] }
+type Sample = { lang: string; staged: string; stagedMore?: string[]; glyphs?: Record<string, string>; rows: { id: string; n: number; text: string; line: number }[] }
+/** The staged book (all its volumes), its honorific glyphs read as the words they draw, as the build reads them. */
+function bookOf(s: Sample): string {
+  let t = [s.staged, ...(s.stagedMore ?? [])].map((f) => read(f)).join('\n')
+  for (const [g, w] of Object.entries(s.glyphs ?? {})) t = t.split(g).join(w)
+  return t
+}
 const SAMPLES = fs
   .readdirSync(P('data/samples/islamhouse-riyad'))
   .filter((f) => f.endsWith('.json'))
@@ -72,8 +78,8 @@ describe('Riyad al-Salihin from IslamHouse (add-on 0072-add178 §2)', () => {
         if (!ARABIC_SCRIPT.has(s.lang)) expect((r.text.match(/[ء-ي]/g) ?? []).length, `${s.lang} ${r.id}`).toBeLessThan(12)
       }
       if (!fs.existsSync(P(s.staged))) continue
-      const book = flat(read(s.staged))
-      const lines = read(s.staged).split('\n')
+      const book = flat(bookOf(s))
+      const lines = bookOf(s).split('\n')
       for (const r of s.rows) {
         expect(book.includes(flat(r.text)) || inRuns(book, flat(r.text)), `${s.lang} ${r.id}`).toBe(true)
         expect(r.line).toBeGreaterThan(0)
@@ -95,7 +101,7 @@ describe('Riyad al-Salihin from IslamHouse (add-on 0072-add178 §2)', () => {
       }
       const staged = P(s.staged)
       if (fs.existsSync(staged)) {
-        const book = flat(fs.readFileSync(staged, 'utf8'))
+        const book = flat(bookOf(s))
         for (const [id, row] of Object.entries(f.rows)) expect(book.includes(flat(row.text)) || inRuns(book, flat(row.text)), `${f.lang} ${id}`).toBe(true)
       }
     }

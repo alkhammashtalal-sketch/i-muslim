@@ -120,6 +120,30 @@ def sections_tr(lines):
     return ar, tr
 
 
+def sections_fa(lines):
+    """Persian (255798, Hewari-nasab's two volumes): «N- <Arabic>» then «N. <Persian>», to the next numbered line. The
+    ayat are in a symbol font (KFGQPC's Quran glyphs, not Unicode); the hadiths' Arabic is Unicode."""
+    ar, tr, cur, mode = {}, {}, None, None
+    for i, l in enumerate(lines):
+        s = l.strip()
+        m = re.match(r'^(\d{1,4})\s*-\s*(.*)$', s)
+        if m and AR.search(m.group(2)[:20]) and re.search(r'[\u064b-\u0652]', m.group(2)):
+            cur, mode = int(m.group(1)), 'ar'; ar[cur] = m.group(2); continue
+        m = re.match(r'^(\d{1,4})\.\s*(.*)$', s)
+        if m and cur == int(m.group(1)):
+            mode = 'tr'; tr[cur] = {'line': i + 1, 'lines': [m.group(2)]}; continue
+        if not s:
+            continue
+        if mode == 'tr' and cur in tr:
+            # the next hadith's Arabic, a chapter heading («باب …»), a gloss in Arabic, or the ayat's symbol font
+            if re.match(r'^(\d{1,3}\s*[-–]\s*)?باب', s) or (re.search(r'[\u064b-\u0652]', s) and len(re.findall(r'[\u064b-\u0652]', s)) > 0.2 * len(AR.findall(s))) or len(re.findall(r'[∃∉∈⇓⊇∩⎝⎠⎞⌠⎟⎜⎮ϒΦψθσϑξΝΖ]', s)) >= 3:
+                mode = None; continue
+            tr[cur]['lines'].append(s)
+        elif mode == 'ar' and AR.search(s):
+            ar[cur] += ' ' + s
+    return ar, tr
+
+
 def sections_en(lines):
     """English (290639): the Arabic in presentation forms, then «N. <English>» to the next Arabic line or number."""
     ar, tr, buf, cur = {}, {}, [], None
@@ -143,17 +167,27 @@ def sections_en(lines):
     return ar, tr
 
 
+# The Persian book writes the honorifics in a symbol font (AGA Arabesque): «τ» is «رضي الله عنه» and «ρ» is «صلى الله عليه
+# وسلم» drawn as one glyph. Read as the words the glyph draws (a font, not wording); a translation with any other
+# symbol glyph, or the glyph «ب» run into «روایت» (another honorific), is left out.
+GLYPHS = {'fa': {'τ': ' رضي الله عنه', 'ρ': ' صلى الله عليه وسلم'}}
+ODD = re.compile(r'[\u0370-\u03ff∃∉∈⇓⊇∩⎝⎠⎞⌠⎟⎜⎮]|[^\s«(]ب(?=روایت)')
+
+
 LANGS = {
     'tr': {'item': 900, 'file': 'tk_Riad_righteous.doc', 'parse': sections_tr, 'check': 'letters'},
     'en': {'item': 290639, 'file': 'en_Riyad_us_Saliheen.pdf', 'parse': sections_en, 'check': 'words', 'join': ' '},
+    # decision 134: the two volumes read as one book (their numbers run on)
+    'fa': {'item': 255798, 'file': 'fa_01_reyaz_al_saleheen_Hewari_nasab.doc', 'more': ['fa_02_reyaz_al_saleheen_Hewari_nasab.doc'], 'parse': sections_fa, 'check': 'letters'},
 }
 NO_ARABIC = {'de': [2829496, 328680], 'es': [175785], 'fr': [2830854, 260970], 'id': [202793], 'ru': [65200], 'sw': [2832923], 'zh': [717663]}
-NOT_READ = {'bn': '427546: the Word files give no Unicode text (a legacy Bengali font)', 'fa': '255798: Arabic as a symbol font; to be read next', 'pt': '2829886: the Arabic layer is broken', 'so': '2836109: pages of images, and Vision has no Somali', 'ur': '238780: a RAR archive (Dar-us-Salam), not fetched'}
+NOT_READ = {'bn': '427546: the Word files give no Unicode text (a legacy Bengali font)', 'pt': '2829886: the Arabic layer is broken', 'so': '2836109: pages of images, and Vision has no Somali', 'ur': '238780: a RAR archive (Dar-us-Salam), not fetched'}
 
 
 def build(lang, cfg, rows, num, ed, dump=False):
-    src = os.path.join(STAGE, lang, cfg['file'] + '.txt')
-    lines = open(src).read().split('\n')
+    lines = []
+    for fn in [cfg['file']] + cfg.get('more', []):
+        lines += open(os.path.join(STAGE, lang, fn + '.txt')).read().split('\n')
     ar, tr = cfg['parse'](lines)
     out, why = {}, Counter()
     # the book's own sections: the Arabic of number N and the translation of number N (the number ties them); each app
@@ -195,6 +229,13 @@ def build(lang, cfg, rows, num, ed, dump=False):
             agree += 1
         body = [x for x in tr[n]['lines'] if x.strip()]
         text = (cfg.get('join') or '\n').join(body).strip()
+        if lang in GLYPHS:
+            for g, w in GLYPHS[lang].items():
+                text = text.replace(g, w)
+            text = re.sub(r' +', ' ', text)
+            if ODD.search(text):
+                why['a symbol glyph left in the translation'] += 1
+                continue
         ratio = len(text) / max(1, len(r['text']))
         if not 0.5 <= ratio <= 4:
             why['not the translation (length)'] += 1
@@ -238,6 +279,8 @@ if __name__ == '__main__':
             json.dump(res, fh, ensure_ascii=False, indent=1); fh.write('\n')
         sample = {'_about': f'Up to 20 rows of data/processed/riyad-meanings/{lang}.json with where each stands in the staged text (outside git), for worker/test/riyad-meanings-1.3.test.ts. IslamHouse item {it["id"]}, {it["url"]}.',
                   'lang': lang, 'staged': f'data/raw/staging-1.3/islamhouse-riyad/{lang}/{cfg["file"]}.txt',
+                  **({'glyphs': GLYPHS[lang]} if lang in GLYPHS else {}),
+                  **({'stagedMore': [f'data/raw/staging-1.3/islamhouse-riyad/{lang}/{x}.txt' for x in cfg['more']]} if cfg.get('more') else {}),
                   'rows': [{'id': k, 'n': v['n'], 'text': v['text'], 'line': v['line']} for k, v in sorted(got.items(), key=lambda x: x[1]['n'])[:20]]}
         os.makedirs(os.path.join(ROOT, 'data/samples/islamhouse-riyad'), exist_ok=True)
         with open(os.path.join(ROOT, 'data/samples/islamhouse-riyad', f'{lang}.json'), 'w') as fh:
