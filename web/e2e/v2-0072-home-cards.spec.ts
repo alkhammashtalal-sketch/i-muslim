@@ -16,7 +16,9 @@ import { namesRoute } from './names-stub'
 //   U  «رتّب يومك» by «أعلى / أسفل» and the arrow keys on the handle: announced, kept after a reload
 //   G  by dragging the handle
 //   H  hide by the long press's sheet, show again from «أضف كرتًا»
-//   C  «اختصر الكل / وسّع الكل»; a compact card opens in place (180 ms) and folds back
+//   C  «اختصر الكل / وسّع الكل»; a compact card opens in place (180 ms) and folds back; since add-on 0072-add220 §3
+//      (decision 260(ج)) the compact card is the widget's folded paper card, and opened in place its body is the
+//      widget's open card (wc-ayah-body, wc-hadith-body); a card the reader made «expanded» keeps its full card
 //   R  «إعادة الترتيب الافتراضي»
 //   M  reduced motion: no transition
 //   N  the new cards from «أضف كرتًا», with their previews
@@ -104,28 +106,33 @@ async function stubDay(page: Page) {
   await page.route('**/api/**', (r, req) => (/\/api\/(passage|today|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
 }
 
-async function setup(page: Page, o: { layout?: unknown; reduce?: boolean } = {}) {
+/** `look`: the home's look in the reader's settings (the settings API, as e2e/home-sky-0072-add220.spec.ts): D compares
+ *  the page with the reference build's, whose blue date card «السماء» (the default since add-on 0072-add220 §4) puts in
+ *  the sky instead, so D is read under «الأصلي». */
+async function setup(page: Page, o: { layout?: unknown; reduce?: boolean; look?: string } = {}) {
   await page.clock.install({ time: DAY })
   if (o.reduce) await page.emulateMedia({ reducedMotion: 'reduce' })
   await stubDay(page)
   await page.addInitScript(
-    ([place, key, layout]) => {
+    ([place, key, layout, look]) => {
       localStorage.setItem('muslim.welcome.v1', '1')
       localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+      if (look) localStorage.setItem('imuslim.settings.v1', JSON.stringify({ ...JSON.parse(localStorage.getItem('imuslim.settings.v1') ?? '{}'), look }))
       if (!sessionStorage.getItem('yd-seeded')) {
         if (layout) localStorage.setItem(key as string, JSON.stringify(layout))
         else localStorage.removeItem(key as string)
         sessionStorage.setItem('yd-seeded', '1')
       }
     },
-    [RIYADH, KEY, o.layout ?? null] as const,
+    [RIYADH, KEY, o.layout ?? null, o.look ?? null] as const,
   )
 }
 
 async function open(page: Page, lang: string, width: number, cards = true) {
   await page.setViewportSize({ width, height: 844 })
   await page.goto(`/?lang=${lang}&theme=light`)
-  await expect(page.locator('.day-date')).toBeVisible({ timeout: 15000 })
+  // the home drawn (under «السماء» the date is the sky's, add-on 0072-add220 §4)
+  await expect(page.locator('.v2-home')).toBeVisible({ timeout: 15000 })
   if (cards) {
     await expect(page.locator('.dc-ayah-card, [data-card="ayah"] .yd-kc').first()).toBeVisible()
     await expect(page.locator('.dc-hadith-card, [data-card="hadith"] .yd-kc').first()).toBeVisible()
@@ -184,7 +191,7 @@ async function hold(page: Page, l: Locator) {
 for (const [lang, width] of COMBOS)
   test(`REF: 9a44ce3f’s home page, its sections and texts (${lang} ${width})`, async ({ page }) => {
     test.skip(!REF_OUT, 'REF_OUT not given')
-    await setup(page)
+    await setup(page, { layout: EXPANDED, look: 'original' })
     await open(page, lang, width)
     const ref = fs.existsSync(REF_OUT) ? JSON.parse(fs.readFileSync(REF_OUT, 'utf8')) : { build: '9a44ce3f', day: DAY.toISOString(), sections: {} }
     ref.sections[`${lang}-${width}`] = await signature(page)
@@ -200,8 +207,9 @@ for (const [lang, width] of COMBOS) {
   test.describe(`${lang} at ${width}`, () => {
     test('D: by default the page is 9a44ce3f’s, with «+ أضف كرتًا» alone added at its end; nothing stored', async ({ page }) => {
       test.skip(!!REF_OUT)
-      await setup(page, { layout: EXPANDED })
+      await setup(page, { layout: EXPANDED, look: 'original' })
       await open(page, lang, width)
+      await expect(page.locator('.day-date')).toBeVisible()
       const ref = JSON.parse(fs.readFileSync(REF, 'utf8')) as { sections: Record<string, string[]> }
       const now = await signature(page)
       const added = now.filter((s) => /\[yd-(add|live)\]/.test(s))
@@ -250,7 +258,7 @@ for (const [lang, width] of COMBOS) {
       await closeSheet(page)
       expect((await cardOrder(page)).slice(0, 3)).toEqual(['hadith', 'shortcuts', 'ayah'])
       await page.reload()
-      await expect(page.locator('.day-date')).toBeVisible()
+      await expect(page.locator('.v2-home')).toBeVisible()
       await expect(page.locator('.dc-hadith-card')).toBeVisible()
       expect((await cardOrder(page)).slice(0, 3)).toEqual(['hadith', 'shortcuts', 'ayah'])
       // the hadith card stands before the grid on the page
@@ -322,7 +330,7 @@ for (const [lang, width] of COMBOS) {
       // a tap opens it in place under its own line (add-on 0072-add177 §0), 180 ms, the line focused and «موسّع»
       await kc.click()
       const body = page.locator('.yd-opened[data-card="ayah"] .yd-body')
-      await expect(body.locator('.dc-ayah-card')).toBeVisible()
+      await expect(body.getByTestId('wc-ayah-body')).toBeVisible()
       expect(await body.evaluate((e) => getComputedStyle(e).animationDuration)).toBe('0.18s')
       await expect(kc).toHaveAttribute('aria-expanded', 'true')
       await expect(kc).toBeFocused()
@@ -361,7 +369,7 @@ for (const [lang, width] of COMBOS) {
       await open(page, lang, width)
       await page.locator('[data-card="hadith"] .yd-kc').click()
       const opened = page.locator('.yd-opened[data-card="hadith"] .yd-body')
-      await expect(opened.locator('.dc-hadith-card')).toBeVisible()
+      await expect(opened.getByTestId('wc-hadith-body')).toBeVisible()
       expect(await opened.evaluate((e) => getComputedStyle(e).animationName)).toBe('none')
     })
 
@@ -374,7 +382,8 @@ for (const [lang, width] of COMBOS) {
       for (const id of ['nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather']) {
         const row = list.locator(`.yd-addrow[data-id="${id}"]`)
         if (!(await visible(row))) continue
-        await expect(row.locator('.yd-preview .yd-kc')).toHaveCount(1)
+        // one card each: a compact line, or the widget's card (the prayer card, add-on 0072-add220 §3)
+        await expect(row.locator('.yd-preview :is(.yd-kc, .wc)')).toHaveCount(1)
         await expect(row.locator('.yd-preview')).toHaveAttribute('aria-hidden', 'true')
       }
       await list.locator('.yd-addrow[data-id="qibla"] button').click()

@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import { namesRoute } from './names-stub'
+import { narratorLine, takhrijSaid } from '../../worker/src/qudsi-text'
 
 // «يومك»'s cards from the widget's pieces (add-on 0072-add220 §3, add-on 0072-add223, add-on 0072-add225) and the
 // bottom bar's one-line labels (add-on 0072-add226 §2), on a preview at the phone's width:
@@ -69,7 +70,9 @@ async function stub(page: Page) {
       const id = row.hadeethenc?.id
       const ar = id ? he.get(`${id}:ar`) : null
       const tr = id && lang !== 'ar' ? he.get(`${id}:${lang}`) : null
-      const item = { n: row.n, text: row.text, grade: row.grade, takhrij: row.takhrij, more: row.more ?? [], page_num: row.page_num, url: row.url }
+      // what the Worker sends (worker/src/qudsi.ts): no Shamela link nor page, the takhrij in words, the narrator line
+      const more = (row.more ?? []).map((x) => (x.takhrij ? { ...x, takhrij: takhrijSaid(x.takhrij) } : x))
+      const item = { n: row.n, text: row.text, grade: row.grade, takhrij: takhrijSaid(row.takhrij), narrator: narratorLine(row.text), more }
       return r.fulfill({ json: { day: '2026-11-25', m: book.m, n: row.n, item, he: ar ? { ar: toHadith(ar), ...(tr ? { tr: toHadith(tr) } : {}) } : null } })
     }
     return r.fallback()
