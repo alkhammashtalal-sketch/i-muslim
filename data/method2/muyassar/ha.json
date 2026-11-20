@@ -10,6 +10,752 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:26:124",
+   "ar": "إذ قال لهم أخوهم هود: ألا تخشون الله فتخلصوا له العبادة؟ إني مرسَل إليكم لهدايتكم وإرشادكم، حفيظ على رسالة الله، أبلِّغها لكم كما أمرني ربي، فخافوا عقاب الله وأطيعوني فيما جئتكم به من عند الله. وما أطلب منكم على إرشادكم إلى التوحيد أيَّ نوع من أنواع الأجر، ما أجري إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Hũdu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah, sai ku keɓe Shi da bauta?",
+    "Lalle nĩ, anã aiko ni zuwa gare ku dõmin shiryar da ku da nũna muku hanya, mai kiyayẽwa a kan manzancin Allah, inã isar da shi gare ku kamar yadda Ubangijina Ya umurce ni, sabõda haka ku ji tsõron azãbar Allah, kuma ku yi mini ɗã'ã a cikin abin da na zo muku da shi daga wurin Allah.",
+    "Kuma bã ni neman wani nau'i na ijãra daga gare ku a kan nũna muku hanya zuwa tauhidi, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Hũdu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah, sai ku keɓe Shi da bauta? Lalle nĩ, anã aiko ni zuwa gare ku dõmin shiryar da ku da nũna muku hanya, mai kiyayẽwa a kan manzancin Allah, inã isar da shi gare ku kamar yadda Ubangijina Ya umurce ni, sabõda haka ku ji tsõron azãbar Allah, kuma ku yi mini ɗã'ã a cikin abin da na zo muku da shi daga wurin Allah. Kuma bã ni neman wani nau'i na ijãra daga gare ku a kan nũna muku hanya zuwa tauhidi, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Hud, their brother, said to them: Will you not fear Allah, and single Him out for worship?",
+    "Indeed I am sent to you to guide you and show you the way, a guardian over the message of Allah, I convey it to you as my Lord commanded me, so fear the punishment of Allah, and obey me in what I have come to you with from Allah.",
+    "And I do not seek any kind of wage from you for showing you the way to tawhid, my wage is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Hud, their brother, said to them: Will you not fear Allah, and single Him out for worship? Indeed I am sent to you to guide you and show you the way, a guardian over the message of Allah, I convey it to you as my Lord commanded me, so fear the punishment of Allah, and obey me in what I have come to you with from Allah. And I do not seek any kind of wage from you for showing you the way to tawhid, my wage is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:125",
+   "ar": "إذ قال لهم أخوهم هود: ألا تخشون الله فتخلصوا له العبادة؟ إني مرسَل إليكم لهدايتكم وإرشادكم، حفيظ على رسالة الله، أبلِّغها لكم كما أمرني ربي، فخافوا عقاب الله وأطيعوني فيما جئتكم به من عند الله. وما أطلب منكم على إرشادكم إلى التوحيد أيَّ نوع من أنواع الأجر، ما أجري إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Hũdu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah, sai ku keɓe Shi da bauta?",
+    "Lalle nĩ, anã aiko ni zuwa gare ku dõmin shiryar da ku da nũna muku hanya, mai kiyayẽwa a kan manzancin Allah, inã isar da shi gare ku kamar yadda Ubangijina Ya umurce ni, sabõda haka ku ji tsõron azãbar Allah, kuma ku yi mini ɗã'ã a cikin abin da na zo muku da shi daga wurin Allah.",
+    "Kuma bã ni neman wani nau'i na ijãra daga gare ku a kan nũna muku hanya zuwa tauhidi, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Hũdu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah, sai ku keɓe Shi da bauta? Lalle nĩ, anã aiko ni zuwa gare ku dõmin shiryar da ku da nũna muku hanya, mai kiyayẽwa a kan manzancin Allah, inã isar da shi gare ku kamar yadda Ubangijina Ya umurce ni, sabõda haka ku ji tsõron azãbar Allah, kuma ku yi mini ɗã'ã a cikin abin da na zo muku da shi daga wurin Allah. Kuma bã ni neman wani nau'i na ijãra daga gare ku a kan nũna muku hanya zuwa tauhidi, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Hud, their brother, said to them: Will you not fear Allah, and single Him out for worship?",
+    "Indeed I am sent to you to guide you and show you the way, a guardian over the message of Allah, I convey it to you as my Lord commanded me, so fear the punishment of Allah, and obey me in what I have come to you with from Allah.",
+    "And I do not seek any kind of wage from you for showing you the way to tawhid, my wage is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Hud, their brother, said to them: Will you not fear Allah, and single Him out for worship? Indeed I am sent to you to guide you and show you the way, a guardian over the message of Allah, I convey it to you as my Lord commanded me, so fear the punishment of Allah, and obey me in what I have come to you with from Allah. And I do not seek any kind of wage from you for showing you the way to tawhid, my wage is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:126",
+   "ar": "إذ قال لهم أخوهم هود: ألا تخشون الله فتخلصوا له العبادة؟ إني مرسَل إليكم لهدايتكم وإرشادكم، حفيظ على رسالة الله، أبلِّغها لكم كما أمرني ربي، فخافوا عقاب الله وأطيعوني فيما جئتكم به من عند الله. وما أطلب منكم على إرشادكم إلى التوحيد أيَّ نوع من أنواع الأجر، ما أجري إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Hũdu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah, sai ku keɓe Shi da bauta?",
+    "Lalle nĩ, anã aiko ni zuwa gare ku dõmin shiryar da ku da nũna muku hanya, mai kiyayẽwa a kan manzancin Allah, inã isar da shi gare ku kamar yadda Ubangijina Ya umurce ni, sabõda haka ku ji tsõron azãbar Allah, kuma ku yi mini ɗã'ã a cikin abin da na zo muku da shi daga wurin Allah.",
+    "Kuma bã ni neman wani nau'i na ijãra daga gare ku a kan nũna muku hanya zuwa tauhidi, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Hũdu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah, sai ku keɓe Shi da bauta? Lalle nĩ, anã aiko ni zuwa gare ku dõmin shiryar da ku da nũna muku hanya, mai kiyayẽwa a kan manzancin Allah, inã isar da shi gare ku kamar yadda Ubangijina Ya umurce ni, sabõda haka ku ji tsõron azãbar Allah, kuma ku yi mini ɗã'ã a cikin abin da na zo muku da shi daga wurin Allah. Kuma bã ni neman wani nau'i na ijãra daga gare ku a kan nũna muku hanya zuwa tauhidi, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Hud, their brother, said to them: Will you not fear Allah, and single Him out for worship?",
+    "Indeed I am sent to you to guide you and show you the way, a guardian over the message of Allah, I convey it to you as my Lord commanded me, so fear the punishment of Allah, and obey me in what I have come to you with from Allah.",
+    "And I do not seek any kind of wage from you for showing you the way to tawhid, my wage is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Hud, their brother, said to them: Will you not fear Allah, and single Him out for worship? Indeed I am sent to you to guide you and show you the way, a guardian over the message of Allah, I convey it to you as my Lord commanded me, so fear the punishment of Allah, and obey me in what I have come to you with from Allah. And I do not seek any kind of wage from you for showing you the way to tawhid, my wage is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:127",
+   "ar": "إذ قال لهم أخوهم هود: ألا تخشون الله فتخلصوا له العبادة؟ إني مرسَل إليكم لهدايتكم وإرشادكم، حفيظ على رسالة الله، أبلِّغها لكم كما أمرني ربي، فخافوا عقاب الله وأطيعوني فيما جئتكم به من عند الله. وما أطلب منكم على إرشادكم إلى التوحيد أيَّ نوع من أنواع الأجر، ما أجري إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Hũdu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah, sai ku keɓe Shi da bauta?",
+    "Lalle nĩ, anã aiko ni zuwa gare ku dõmin shiryar da ku da nũna muku hanya, mai kiyayẽwa a kan manzancin Allah, inã isar da shi gare ku kamar yadda Ubangijina Ya umurce ni, sabõda haka ku ji tsõron azãbar Allah, kuma ku yi mini ɗã'ã a cikin abin da na zo muku da shi daga wurin Allah.",
+    "Kuma bã ni neman wani nau'i na ijãra daga gare ku a kan nũna muku hanya zuwa tauhidi, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Hũdu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah, sai ku keɓe Shi da bauta? Lalle nĩ, anã aiko ni zuwa gare ku dõmin shiryar da ku da nũna muku hanya, mai kiyayẽwa a kan manzancin Allah, inã isar da shi gare ku kamar yadda Ubangijina Ya umurce ni, sabõda haka ku ji tsõron azãbar Allah, kuma ku yi mini ɗã'ã a cikin abin da na zo muku da shi daga wurin Allah. Kuma bã ni neman wani nau'i na ijãra daga gare ku a kan nũna muku hanya zuwa tauhidi, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Hud, their brother, said to them: Will you not fear Allah, and single Him out for worship?",
+    "Indeed I am sent to you to guide you and show you the way, a guardian over the message of Allah, I convey it to you as my Lord commanded me, so fear the punishment of Allah, and obey me in what I have come to you with from Allah.",
+    "And I do not seek any kind of wage from you for showing you the way to tawhid, my wage is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Hud, their brother, said to them: Will you not fear Allah, and single Him out for worship? Indeed I am sent to you to guide you and show you the way, a guardian over the message of Allah, I convey it to you as my Lord commanded me, so fear the punishment of Allah, and obey me in what I have come to you with from Allah. And I do not seek any kind of wage from you for showing you the way to tawhid, my wage is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:130",
+   "ar": "أتبنون بكل مكان مرتفع بناء عاليًا تشرفون منه فتسخرون مِنَ المارة؟ وذلك عبث وإسراف لا يعود عليكم بفائدة في الدين أو الدنيا، وتتخذون قصورًا منيعة وحصونًا مشيَّدة، كأنكم تخلدون في الدنيا ولا تموتون، وإذا بطشتم بأحد من الخلق قتلا أو ضربًا، فعلتم ذلك قاهرين ظالمين.",
+   "sentences": [
+    "Shin, kunã gina gini mai tsawo a kõwane wuri mai tsawo, kunã dũba daga gare shi, sai ku yi izgili ga mãsu wucẽwa?",
+    "Kuma wannan wãsa ne da ɓarna, bã ya kõma muku da wani amfani a cikin addini kõ dũniya, kuma kunã riƙon manyan gidãje da gãnuwõyi ingãtattu, kamar kunã dawwama a cikin dũniya, kuma bã ku mutuwa, kuma idan kun damƙi wani daga halitta da kisa kõ duka, kun yi haka kunã mãsu rinjãya, mãsu zãlunci."
+   ],
+   "text": "Shin, kunã gina gini mai tsawo a kõwane wuri mai tsawo, kunã dũba daga gare shi, sai ku yi izgili ga mãsu wucẽwa? Kuma wannan wãsa ne da ɓarna, bã ya kõma muku da wani amfani a cikin addini kõ dũniya, kuma kunã riƙon manyan gidãje da gãnuwõyi ingãtattu, kamar kunã dawwama a cikin dũniya, kuma bã ku mutuwa, kuma idan kun damƙi wani daga halitta da kisa kõ duka, kun yi haka kunã mãsu rinjãya, mãsu zãlunci.",
+   "backSentences": [
+    "Do you build on every high place a high building, from which you look down, and so mock the passers-by?",
+    "And that is play and waste, which returns to you with no benefit in religion or this world, and you take great houses and strong fortresses, as if you will live forever in this world and not die, and when you seize anyone of creation by killing or striking, you do so overpowering, wrongdoing."
+   ],
+   "backTranslation": "Do you build on every high place a high building, from which you look down, and so mock the passers-by? And that is play and waste, which returns to you with no benefit in religion or this world, and you take great houses and strong fortresses, as if you will live forever in this world and not die, and when you seize anyone of creation by killing or striking, you do so overpowering, wrongdoing.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:131",
+   "ar": "فخافوا الله، وامتثلوا ما أدعوكم إليه فإنه أنفع لكم، واخشوا الله الذي أعطاكم من أنواع النعم ما لا خفاء فيه عليكم، أعطاكم الأنعام: من الإبل والبقر والغنم، وأعطاكم الأولاد، وأعطاكم البساتين المثمرة، وفجَّر لكم الماء من العيون الجارية.",
+   "sentences": [
+    "Sabõda haka ku ji tsõron Allah, kuma ku bi abin da nake kiran ku zuwa gare shi, dõmin shi ne mafi amfani a gare ku, kuma ku ji tsõron Allah wanda Ya ba ku daga nau'ukan ni'ima abin da bãbu ɓõyewa a cikinsa a gare ku, Ya ba ku dabbõbin ni'ima: daga raƙuma da shãnu da tumãki, kuma Ya ba ku 'ya'ya, kuma Ya ba ku gõnaki waɗanda suke da 'ya'yan itãce, kuma Ya ɓuɓɓugar muku da ruwa daga marẽmari waɗanda suke gudãna."
+   ],
+   "text": "Sabõda haka ku ji tsõron Allah, kuma ku bi abin da nake kiran ku zuwa gare shi, dõmin shi ne mafi amfani a gare ku, kuma ku ji tsõron Allah wanda Ya ba ku daga nau'ukan ni'ima abin da bãbu ɓõyewa a cikinsa a gare ku, Ya ba ku dabbõbin ni'ima: daga raƙuma da shãnu da tumãki, kuma Ya ba ku 'ya'ya, kuma Ya ba ku gõnaki waɗanda suke da 'ya'yan itãce, kuma Ya ɓuɓɓugar muku da ruwa daga marẽmari waɗanda suke gudãna.",
+   "backSentences": [
+    "So fear Allah, and follow what I call you to, for it is of more benefit to you, and fear Allah who gave you of the kinds of blessings what has no concealment from you, He gave you the livestock: of camels, cattle and sheep, and He gave you children, and He gave you gardens that have fruit, and He made water gush forth for you from flowing springs."
+   ],
+   "backTranslation": "So fear Allah, and follow what I call you to, for it is of more benefit to you, and fear Allah who gave you of the kinds of blessings what has no concealment from you, He gave you the livestock: of camels, cattle and sheep, and He gave you children, and He gave you gardens that have fruit, and He made water gush forth for you from flowing springs.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:132",
+   "ar": "فخافوا الله، وامتثلوا ما أدعوكم إليه فإنه أنفع لكم، واخشوا الله الذي أعطاكم من أنواع النعم ما لا خفاء فيه عليكم، أعطاكم الأنعام: من الإبل والبقر والغنم، وأعطاكم الأولاد، وأعطاكم البساتين المثمرة، وفجَّر لكم الماء من العيون الجارية.",
+   "sentences": [
+    "Sabõda haka ku ji tsõron Allah, kuma ku bi abin da nake kiran ku zuwa gare shi, dõmin shi ne mafi amfani a gare ku, kuma ku ji tsõron Allah wanda Ya ba ku daga nau'ukan ni'ima abin da bãbu ɓõyewa a cikinsa a gare ku, Ya ba ku dabbõbin ni'ima: daga raƙuma da shãnu da tumãki, kuma Ya ba ku 'ya'ya, kuma Ya ba ku gõnaki waɗanda suke da 'ya'yan itãce, kuma Ya ɓuɓɓugar muku da ruwa daga marẽmari waɗanda suke gudãna."
+   ],
+   "text": "Sabõda haka ku ji tsõron Allah, kuma ku bi abin da nake kiran ku zuwa gare shi, dõmin shi ne mafi amfani a gare ku, kuma ku ji tsõron Allah wanda Ya ba ku daga nau'ukan ni'ima abin da bãbu ɓõyewa a cikinsa a gare ku, Ya ba ku dabbõbin ni'ima: daga raƙuma da shãnu da tumãki, kuma Ya ba ku 'ya'ya, kuma Ya ba ku gõnaki waɗanda suke da 'ya'yan itãce, kuma Ya ɓuɓɓugar muku da ruwa daga marẽmari waɗanda suke gudãna.",
+   "backSentences": [
+    "So fear Allah, and follow what I call you to, for it is of more benefit to you, and fear Allah who gave you of the kinds of blessings what has no concealment from you, He gave you the livestock: of camels, cattle and sheep, and He gave you children, and He gave you gardens that have fruit, and He made water gush forth for you from flowing springs."
+   ],
+   "backTranslation": "So fear Allah, and follow what I call you to, for it is of more benefit to you, and fear Allah who gave you of the kinds of blessings what has no concealment from you, He gave you the livestock: of camels, cattle and sheep, and He gave you children, and He gave you gardens that have fruit, and He made water gush forth for you from flowing springs.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:133",
+   "ar": "فخافوا الله، وامتثلوا ما أدعوكم إليه فإنه أنفع لكم، واخشوا الله الذي أعطاكم من أنواع النعم ما لا خفاء فيه عليكم، أعطاكم الأنعام: من الإبل والبقر والغنم، وأعطاكم الأولاد، وأعطاكم البساتين المثمرة، وفجَّر لكم الماء من العيون الجارية.",
+   "sentences": [
+    "Sabõda haka ku ji tsõron Allah, kuma ku bi abin da nake kiran ku zuwa gare shi, dõmin shi ne mafi amfani a gare ku, kuma ku ji tsõron Allah wanda Ya ba ku daga nau'ukan ni'ima abin da bãbu ɓõyewa a cikinsa a gare ku, Ya ba ku dabbõbin ni'ima: daga raƙuma da shãnu da tumãki, kuma Ya ba ku 'ya'ya, kuma Ya ba ku gõnaki waɗanda suke da 'ya'yan itãce, kuma Ya ɓuɓɓugar muku da ruwa daga marẽmari waɗanda suke gudãna."
+   ],
+   "text": "Sabõda haka ku ji tsõron Allah, kuma ku bi abin da nake kiran ku zuwa gare shi, dõmin shi ne mafi amfani a gare ku, kuma ku ji tsõron Allah wanda Ya ba ku daga nau'ukan ni'ima abin da bãbu ɓõyewa a cikinsa a gare ku, Ya ba ku dabbõbin ni'ima: daga raƙuma da shãnu da tumãki, kuma Ya ba ku 'ya'ya, kuma Ya ba ku gõnaki waɗanda suke da 'ya'yan itãce, kuma Ya ɓuɓɓugar muku da ruwa daga marẽmari waɗanda suke gudãna.",
+   "backSentences": [
+    "So fear Allah, and follow what I call you to, for it is of more benefit to you, and fear Allah who gave you of the kinds of blessings what has no concealment from you, He gave you the livestock: of camels, cattle and sheep, and He gave you children, and He gave you gardens that have fruit, and He made water gush forth for you from flowing springs."
+   ],
+   "backTranslation": "So fear Allah, and follow what I call you to, for it is of more benefit to you, and fear Allah who gave you of the kinds of blessings what has no concealment from you, He gave you the livestock: of camels, cattle and sheep, and He gave you children, and He gave you gardens that have fruit, and He made water gush forth for you from flowing springs.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:134",
+   "ar": "فخافوا الله، وامتثلوا ما أدعوكم إليه فإنه أنفع لكم، واخشوا الله الذي أعطاكم من أنواع النعم ما لا خفاء فيه عليكم، أعطاكم الأنعام: من الإبل والبقر والغنم، وأعطاكم الأولاد، وأعطاكم البساتين المثمرة، وفجَّر لكم الماء من العيون الجارية.",
+   "sentences": [
+    "Sabõda haka ku ji tsõron Allah, kuma ku bi abin da nake kiran ku zuwa gare shi, dõmin shi ne mafi amfani a gare ku, kuma ku ji tsõron Allah wanda Ya ba ku daga nau'ukan ni'ima abin da bãbu ɓõyewa a cikinsa a gare ku, Ya ba ku dabbõbin ni'ima: daga raƙuma da shãnu da tumãki, kuma Ya ba ku 'ya'ya, kuma Ya ba ku gõnaki waɗanda suke da 'ya'yan itãce, kuma Ya ɓuɓɓugar muku da ruwa daga marẽmari waɗanda suke gudãna."
+   ],
+   "text": "Sabõda haka ku ji tsõron Allah, kuma ku bi abin da nake kiran ku zuwa gare shi, dõmin shi ne mafi amfani a gare ku, kuma ku ji tsõron Allah wanda Ya ba ku daga nau'ukan ni'ima abin da bãbu ɓõyewa a cikinsa a gare ku, Ya ba ku dabbõbin ni'ima: daga raƙuma da shãnu da tumãki, kuma Ya ba ku 'ya'ya, kuma Ya ba ku gõnaki waɗanda suke da 'ya'yan itãce, kuma Ya ɓuɓɓugar muku da ruwa daga marẽmari waɗanda suke gudãna.",
+   "backSentences": [
+    "So fear Allah, and follow what I call you to, for it is of more benefit to you, and fear Allah who gave you of the kinds of blessings what has no concealment from you, He gave you the livestock: of camels, cattle and sheep, and He gave you children, and He gave you gardens that have fruit, and He made water gush forth for you from flowing springs."
+   ],
+   "backTranslation": "So fear Allah, and follow what I call you to, for it is of more benefit to you, and fear Allah who gave you of the kinds of blessings what has no concealment from you, He gave you the livestock: of camels, cattle and sheep, and He gave you children, and He gave you gardens that have fruit, and He made water gush forth for you from flowing springs.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:135",
+   "ar": "قال هود- عليه السَّلام- محذرًا لهم: إني أخاف إن أصررتم على ما أنتم عليه من التكذيب والظلم وكُفْر النِّعم، أن ينزل الله بكم عذابًا في يوم تعظم شدته من هول عذابه.",
+   "sentences": [
+    "Hũdu – amincin Allah ya tabbata a gare shi – ya ce, yanã yi musu gargaɗi: Lalle nĩ, inã jin tsõro, idan kuka dage a kan abin da kuke a kansa na ƙaryatãwa da zãlunci da butulci ga ni'ima, cẽwa Allah Ya saukar muku da azãba a cikin wani yini wanda tsanani yake girma a cikinsa daga firgici na azãbarSa."
+   ],
+   "text": "Hũdu – amincin Allah ya tabbata a gare shi – ya ce, yanã yi musu gargaɗi: Lalle nĩ, inã jin tsõro, idan kuka dage a kan abin da kuke a kansa na ƙaryatãwa da zãlunci da butulci ga ni'ima, cẽwa Allah Ya saukar muku da azãba a cikin wani yini wanda tsanani yake girma a cikinsa daga firgici na azãbarSa.",
+   "backSentences": [
+    "Hud – peace be upon him – said, warning them: Indeed I fear, if you persist in what you are upon of denial, wrongdoing and ingratitude for blessings, that Allah will send down upon you a punishment on a day whose severity is great from the terror of His punishment."
+   ],
+   "backTranslation": "Hud – peace be upon him – said, warning them: Indeed I fear, if you persist in what you are upon of denial, wrongdoing and ingratitude for blessings, that Allah will send down upon you a punishment on a day whose severity is great from the terror of His punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:136",
+   "ar": "قالوا له: يستوي عندنا تذكيرك وتخويفك لنا وتركه، فلن نؤمن لك.",
+   "sentences": [
+    "Suka ce masa: Daidai ne a wurinmu, kanã tunãtar da mu kuma kanã tsõratar da mu, kõ ka bar shi, sabõda haka bã zã mu yi ĩmãni da kai ba."
+   ],
+   "text": "Suka ce masa: Daidai ne a wurinmu, kanã tunãtar da mu kuma kanã tsõratar da mu, kõ ka bar shi, sabõda haka bã zã mu yi ĩmãni da kai ba.",
+   "backSentences": [
+    "They said to him: It is the same with us, whether you remind us and frighten us or leave it, so we will not believe in you."
+   ],
+   "backTranslation": "They said to him: It is the same with us, whether you remind us and frighten us or leave it, so we will not believe in you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:138",
+   "ar": "وقالوا: ما هذا الذي نحن عليه إلا دين الأولين وعاداتهم، وما نحن بمعذبين على ما نفعل مما حَذَّرْتنا منه من العذاب.",
+   "sentences": [
+    "Kuma suka ce: Wannan da muke a kansa bai zama ba fãce addinin mutãnen farko da al'ãdunsu, kuma mũ bã mu daga waɗanda ake azabtãwa ba a kan abin da muke aikatãwa, daga abin da ka tsõratar da mu daga gare shi na azãba."
+   ],
+   "text": "Kuma suka ce: Wannan da muke a kansa bai zama ba fãce addinin mutãnen farko da al'ãdunsu, kuma mũ bã mu daga waɗanda ake azabtãwa ba a kan abin da muke aikatãwa, daga abin da ka tsõratar da mu daga gare shi na azãba.",
+   "backSentences": [
+    "And they said: This that we are upon is nothing but the religion of the earlier people and their customs, and we are not among those who will be punished for what we do, of what you warned us of from punishment."
+   ],
+   "backTranslation": "And they said: This that we are upon is nothing but the religion of the earlier people and their customs, and we are not among those who will be punished for what we do, of what you warned us of from punishment.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:139",
+   "ar": "فاستمَرُّوا على تكذيبه، فأهلكهم الله بريح باردة شديدة. إن في ذلك الإهلاك لَعبرة لمن بعدهم، وما كان أكثر الذين سمعوا قصتهم مؤمنين بك. وإن ربك لهو العزيز الغالب على ما يريده من إهلاك المكذبين، الرحيم بالمؤمنين.",
+   "sentences": [
+    "Sai suka ci gaba a kan ƙaryata shi, sai Allah Ya halaka su da iska mai sanyi, mai tsanani.",
+    "Lalle a cikin wannan halaka haƙĩƙa akwai darasi ga waɗanda suke bãyansu, kuma mafi yawan waɗanda suka ji lãbarinsu ba su kasance mãsu ĩmãni da kai ba.",
+    "Kuma lalle Ubangijinka, haƙĩƙa, Shĩ ne Mabuwãyi, Mai rinjãye a kan abin da Yake nufi na halaka mãsu ƙaryatãwa, Mai jin ƙai ga mũminai."
+   ],
+   "text": "Sai suka ci gaba a kan ƙaryata shi, sai Allah Ya halaka su da iska mai sanyi, mai tsanani. Lalle a cikin wannan halaka haƙĩƙa akwai darasi ga waɗanda suke bãyansu, kuma mafi yawan waɗanda suka ji lãbarinsu ba su kasance mãsu ĩmãni da kai ba. Kuma lalle Ubangijinka, haƙĩƙa, Shĩ ne Mabuwãyi, Mai rinjãye a kan abin da Yake nufi na halaka mãsu ƙaryatãwa, Mai jin ƙai ga mũminai.",
+   "backSentences": [
+    "So they persisted in denying him, so Allah destroyed them with a cold, severe wind.",
+    "Indeed in this destruction there is a lesson for those after them, and most of those who heard their story were not believers in you.",
+    "And indeed your Lord is the Almighty, the Prevailing over what He wills of destroying the deniers, the Merciful to the believers."
+   ],
+   "backTranslation": "So they persisted in denying him, so Allah destroyed them with a cold, severe wind. Indeed in this destruction there is a lesson for those after them, and most of those who heard their story were not believers in you. And indeed your Lord is the Almighty, the Prevailing over what He wills of destroying the deniers, the Merciful to the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:140",
+   "ar": "فاستمَرُّوا على تكذيبه، فأهلكهم الله بريح باردة شديدة. إن في ذلك الإهلاك لَعبرة لمن بعدهم، وما كان أكثر الذين سمعوا قصتهم مؤمنين بك. وإن ربك لهو العزيز الغالب على ما يريده من إهلاك المكذبين، الرحيم بالمؤمنين.",
+   "sentences": [
+    "Sai suka ci gaba a kan ƙaryata shi, sai Allah Ya halaka su da iska mai sanyi, mai tsanani.",
+    "Lalle a cikin wannan halaka haƙĩƙa akwai darasi ga waɗanda suke bãyansu, kuma mafi yawan waɗanda suka ji lãbarinsu ba su kasance mãsu ĩmãni da kai ba.",
+    "Kuma lalle Ubangijinka, haƙĩƙa, Shĩ ne Mabuwãyi, Mai rinjãye a kan abin da Yake nufi na halaka mãsu ƙaryatãwa, Mai jin ƙai ga mũminai."
+   ],
+   "text": "Sai suka ci gaba a kan ƙaryata shi, sai Allah Ya halaka su da iska mai sanyi, mai tsanani. Lalle a cikin wannan halaka haƙĩƙa akwai darasi ga waɗanda suke bãyansu, kuma mafi yawan waɗanda suka ji lãbarinsu ba su kasance mãsu ĩmãni da kai ba. Kuma lalle Ubangijinka, haƙĩƙa, Shĩ ne Mabuwãyi, Mai rinjãye a kan abin da Yake nufi na halaka mãsu ƙaryatãwa, Mai jin ƙai ga mũminai.",
+   "backSentences": [
+    "So they persisted in denying him, so Allah destroyed them with a cold, severe wind.",
+    "Indeed in this destruction there is a lesson for those after them, and most of those who heard their story were not believers in you.",
+    "And indeed your Lord is the Almighty, the Prevailing over what He wills of destroying the deniers, the Merciful to the believers."
+   ],
+   "backTranslation": "So they persisted in denying him, so Allah destroyed them with a cold, severe wind. Indeed in this destruction there is a lesson for those after them, and most of those who heard their story were not believers in you. And indeed your Lord is the Almighty, the Prevailing over what He wills of destroying the deniers, the Merciful to the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:141",
+   "ar": "كذَّبت قبيلة ثمود أخاهم صالحًا في رسالته ودعوته إلى توحيد الله، فكانوا بهذا مكذِّبين لجميع الرسل؛ لأنهم جميعًا يدعون إلى توحيد الله.",
+   "sentences": [
+    "Ƙabĩlar Samũdãwa ta ƙaryata ɗan'uwansu Sãlihu a cikin manzancinsa da kiransa zuwa ga tauhidin Allah, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni;",
+    "dõmin sũ gabã ɗaya sunã kira zuwa ga tauhidin Allah."
+   ],
+   "text": "Ƙabĩlar Samũdãwa ta ƙaryata ɗan'uwansu Sãlihu a cikin manzancinsa da kiransa zuwa ga tauhidin Allah, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni; dõmin sũ gabã ɗaya sunã kira zuwa ga tauhidin Allah.",
+   "backSentences": [
+    "The tribe of Thamud denied their brother Salih in his message and his call to the oneness of Allah, so they were by this deniers of all the messengers;",
+    "because they all call to the oneness of Allah."
+   ],
+   "backTranslation": "The tribe of Thamud denied their brother Salih in his message and his call to the oneness of Allah, so they were by this deniers of all the messengers; because they all call to the oneness of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:142",
+   "ar": "إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟ إني مرسَل من الله إليكم، حفيظ على هذه الرسالة كما تلقيتها عن الله، فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه. وما أطلب منكم على نصحي وإرشادي لكم أي جزاء، ما جزائي إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Sãlihu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba, sai ku keɓe Shi da bauta?",
+    "Lalle nĩ, anã aiko ni zuwa gare ku daga Allah, mai kiyayẽwa a kan wannan manzanci kamar yadda na karɓe shi daga Allah, sabõda haka ku ji tsõron azãbarSa, Maɗaukaki, kuma ku bi abin da nake kiran ku zuwa gare shi.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan nasĩhãta da shiryar da ku, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Sãlihu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba, sai ku keɓe Shi da bauta? Lalle nĩ, anã aiko ni zuwa gare ku daga Allah, mai kiyayẽwa a kan wannan manzanci kamar yadda na karɓe shi daga Allah, sabõda haka ku ji tsõron azãbarSa, Maɗaukaki, kuma ku bi abin da nake kiran ku zuwa gare shi. Kuma bã ni neman wani sakamako daga gare ku a kan nasĩhãta da shiryar da ku, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Salih, their brother, said to them: Will you not fear the punishment of Allah, and single Him out for worship?",
+    "Indeed I am sent to you from Allah, a guardian over this message as I received it from Allah, so fear His punishment, the Exalted, and follow what I call you to.",
+    "And I do not seek any reward from you for my advice and guiding you, my reward is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Salih, their brother, said to them: Will you not fear the punishment of Allah, and single Him out for worship? Indeed I am sent to you from Allah, a guardian over this message as I received it from Allah, so fear His punishment, the Exalted, and follow what I call you to. And I do not seek any reward from you for my advice and guiding you, my reward is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:143",
+   "ar": "إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟ إني مرسَل من الله إليكم، حفيظ على هذه الرسالة كما تلقيتها عن الله، فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه. وما أطلب منكم على نصحي وإرشادي لكم أي جزاء، ما جزائي إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Sãlihu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba, sai ku keɓe Shi da bauta?",
+    "Lalle nĩ, anã aiko ni zuwa gare ku daga Allah, mai kiyayẽwa a kan wannan manzanci kamar yadda na karɓe shi daga Allah, sabõda haka ku ji tsõron azãbarSa, Maɗaukaki, kuma ku bi abin da nake kiran ku zuwa gare shi.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan nasĩhãta da shiryar da ku, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Sãlihu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba, sai ku keɓe Shi da bauta? Lalle nĩ, anã aiko ni zuwa gare ku daga Allah, mai kiyayẽwa a kan wannan manzanci kamar yadda na karɓe shi daga Allah, sabõda haka ku ji tsõron azãbarSa, Maɗaukaki, kuma ku bi abin da nake kiran ku zuwa gare shi. Kuma bã ni neman wani sakamako daga gare ku a kan nasĩhãta da shiryar da ku, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Salih, their brother, said to them: Will you not fear the punishment of Allah, and single Him out for worship?",
+    "Indeed I am sent to you from Allah, a guardian over this message as I received it from Allah, so fear His punishment, the Exalted, and follow what I call you to.",
+    "And I do not seek any reward from you for my advice and guiding you, my reward is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Salih, their brother, said to them: Will you not fear the punishment of Allah, and single Him out for worship? Indeed I am sent to you from Allah, a guardian over this message as I received it from Allah, so fear His punishment, the Exalted, and follow what I call you to. And I do not seek any reward from you for my advice and guiding you, my reward is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:144",
+   "ar": "إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟ إني مرسَل من الله إليكم، حفيظ على هذه الرسالة كما تلقيتها عن الله، فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه. وما أطلب منكم على نصحي وإرشادي لكم أي جزاء، ما جزائي إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Sãlihu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba, sai ku keɓe Shi da bauta?",
+    "Lalle nĩ, anã aiko ni zuwa gare ku daga Allah, mai kiyayẽwa a kan wannan manzanci kamar yadda na karɓe shi daga Allah, sabõda haka ku ji tsõron azãbarSa, Maɗaukaki, kuma ku bi abin da nake kiran ku zuwa gare shi.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan nasĩhãta da shiryar da ku, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Sãlihu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba, sai ku keɓe Shi da bauta? Lalle nĩ, anã aiko ni zuwa gare ku daga Allah, mai kiyayẽwa a kan wannan manzanci kamar yadda na karɓe shi daga Allah, sabõda haka ku ji tsõron azãbarSa, Maɗaukaki, kuma ku bi abin da nake kiran ku zuwa gare shi. Kuma bã ni neman wani sakamako daga gare ku a kan nasĩhãta da shiryar da ku, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Salih, their brother, said to them: Will you not fear the punishment of Allah, and single Him out for worship?",
+    "Indeed I am sent to you from Allah, a guardian over this message as I received it from Allah, so fear His punishment, the Exalted, and follow what I call you to.",
+    "And I do not seek any reward from you for my advice and guiding you, my reward is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Salih, their brother, said to them: Will you not fear the punishment of Allah, and single Him out for worship? Indeed I am sent to you from Allah, a guardian over this message as I received it from Allah, so fear His punishment, the Exalted, and follow what I call you to. And I do not seek any reward from you for my advice and guiding you, my reward is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:145",
+   "ar": "إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟ إني مرسَل من الله إليكم، حفيظ على هذه الرسالة كما تلقيتها عن الله، فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه. وما أطلب منكم على نصحي وإرشادي لكم أي جزاء، ما جزائي إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Sãlihu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba, sai ku keɓe Shi da bauta?",
+    "Lalle nĩ, anã aiko ni zuwa gare ku daga Allah, mai kiyayẽwa a kan wannan manzanci kamar yadda na karɓe shi daga Allah, sabõda haka ku ji tsõron azãbarSa, Maɗaukaki, kuma ku bi abin da nake kiran ku zuwa gare shi.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan nasĩhãta da shiryar da ku, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Sãlihu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba, sai ku keɓe Shi da bauta? Lalle nĩ, anã aiko ni zuwa gare ku daga Allah, mai kiyayẽwa a kan wannan manzanci kamar yadda na karɓe shi daga Allah, sabõda haka ku ji tsõron azãbarSa, Maɗaukaki, kuma ku bi abin da nake kiran ku zuwa gare shi. Kuma bã ni neman wani sakamako daga gare ku a kan nasĩhãta da shiryar da ku, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Salih, their brother, said to them: Will you not fear the punishment of Allah, and single Him out for worship?",
+    "Indeed I am sent to you from Allah, a guardian over this message as I received it from Allah, so fear His punishment, the Exalted, and follow what I call you to.",
+    "And I do not seek any reward from you for my advice and guiding you, my reward is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Salih, their brother, said to them: Will you not fear the punishment of Allah, and single Him out for worship? Indeed I am sent to you from Allah, a guardian over this message as I received it from Allah, so fear His punishment, the Exalted, and follow what I call you to. And I do not seek any reward from you for my advice and guiding you, my reward is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:147",
+   "ar": "أيترككم ربكم فيما أنتم فيه من النعيم مستقرين في هذه الدنيا آمنين من العذاب والزوال والموت؟ في حدائق مثمرة وعيون جارية وزروع كثيرة ونخل ثمرها يانع لين نضيج، وتنحتون من الجبال بيوتًا ماهرين بنحتها، أَشِرين بَطِرين.",
+   "sentences": [
+    "Shin, Ubangijinku zai bar ku a cikin abin da kuke a cikinsa na ni'ima, kunã zaunannu a cikin wannan dũniya, kunã amintattu daga azãba da gushẽwa da mutuwa?",
+    "A cikin gõnaki waɗanda suke da 'ya'yan itãce, da marẽmari waɗanda suke gudãna, da shuke-shuke da yawa, da dabĩnai waɗanda 'ya'yan itãcensu suka nuna, suka yi taushi, suka cika, kuma kunã sassaƙa gidãje daga duwãtsu, kunã mãsu ƙware a kan sassaƙa su, kunã mãsu alfãhari, mãsu girman kai."
+   ],
+   "text": "Shin, Ubangijinku zai bar ku a cikin abin da kuke a cikinsa na ni'ima, kunã zaunannu a cikin wannan dũniya, kunã amintattu daga azãba da gushẽwa da mutuwa? A cikin gõnaki waɗanda suke da 'ya'yan itãce, da marẽmari waɗanda suke gudãna, da shuke-shuke da yawa, da dabĩnai waɗanda 'ya'yan itãcensu suka nuna, suka yi taushi, suka cika, kuma kunã sassaƙa gidãje daga duwãtsu, kunã mãsu ƙware a kan sassaƙa su, kunã mãsu alfãhari, mãsu girman kai.",
+   "backSentences": [
+    "Will your Lord leave you in what you are in of bliss, settled in this world, secure from punishment and cessation and death?",
+    "In gardens that have fruit, and springs that flow, and many crops, and palm trees whose fruit has ripened, become soft, become complete, and you carve houses from the mountains, skilled at carving them, exultant, arrogant."
+   ],
+   "backTranslation": "Will your Lord leave you in what you are in of bliss, settled in this world, secure from punishment and cessation and death? In gardens that have fruit, and springs that flow, and many crops, and palm trees whose fruit has ripened, become soft, become complete, and you carve houses from the mountains, skilled at carving them, exultant, arrogant.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:149",
+   "ar": "أيترككم ربكم فيما أنتم فيه من النعيم مستقرين في هذه الدنيا آمنين من العذاب والزوال والموت؟ في حدائق مثمرة وعيون جارية وزروع كثيرة ونخل ثمرها يانع لين نضيج، وتنحتون من الجبال بيوتًا ماهرين بنحتها، أَشِرين بَطِرين.",
+   "sentences": [
+    "Shin, Ubangijinku zai bar ku a cikin abin da kuke a cikinsa na ni'ima, kunã zaunannu a cikin wannan dũniya, kunã amintattu daga azãba da gushẽwa da mutuwa?",
+    "A cikin gõnaki waɗanda suke da 'ya'yan itãce, da marẽmari waɗanda suke gudãna, da shuke-shuke da yawa, da dabĩnai waɗanda 'ya'yan itãcensu suka nuna, suka yi taushi, suka cika, kuma kunã sassaƙa gidãje daga duwãtsu, kunã mãsu ƙware a kan sassaƙa su, kunã mãsu alfãhari, mãsu girman kai."
+   ],
+   "text": "Shin, Ubangijinku zai bar ku a cikin abin da kuke a cikinsa na ni'ima, kunã zaunannu a cikin wannan dũniya, kunã amintattu daga azãba da gushẽwa da mutuwa? A cikin gõnaki waɗanda suke da 'ya'yan itãce, da marẽmari waɗanda suke gudãna, da shuke-shuke da yawa, da dabĩnai waɗanda 'ya'yan itãcensu suka nuna, suka yi taushi, suka cika, kuma kunã sassaƙa gidãje daga duwãtsu, kunã mãsu ƙware a kan sassaƙa su, kunã mãsu alfãhari, mãsu girman kai.",
+   "backSentences": [
+    "Will your Lord leave you in what you are in of bliss, settled in this world, secure from punishment and cessation and death?",
+    "In gardens that have fruit, and springs that flow, and many crops, and palm trees whose fruit has ripened, become soft, become complete, and you carve houses from the mountains, skilled at carving them, exultant, arrogant."
+   ],
+   "backTranslation": "Will your Lord leave you in what you are in of bliss, settled in this world, secure from punishment and cessation and death? In gardens that have fruit, and springs that flow, and many crops, and palm trees whose fruit has ripened, become soft, become complete, and you carve houses from the mountains, skilled at carving them, exultant, arrogant.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:150",
+   "ar": "فخافوا عقوبة الله، واقبلوا نصحي، ولا تنقادوا لأمر المسرفين على أنفسهم المتمادين في معصية الله الذين دأبوا على الإفساد في الأرض إفسادًا لا إصلاح فيه.",
+   "sentences": [
+    "Sabõda haka ku ji tsõron azãbar Allah, kuma ku karɓi nasĩhãta, kuma kada ku bi umurnin mãsu wuce iyaka a kan kansu, waɗanda suka dage a cikin sãɓon Allah, waɗanda suka ci gaba da yin ɓarna a cikin ƙasa, ɓarna wadda bãbu gyãra a cikinta."
+   ],
+   "text": "Sabõda haka ku ji tsõron azãbar Allah, kuma ku karɓi nasĩhãta, kuma kada ku bi umurnin mãsu wuce iyaka a kan kansu, waɗanda suka dage a cikin sãɓon Allah, waɗanda suka ci gaba da yin ɓarna a cikin ƙasa, ɓarna wadda bãbu gyãra a cikinta.",
+   "backSentences": [
+    "So fear the punishment of Allah, and accept my advice, and do not follow the command of those who transgress against themselves, who persist in disobedience to Allah, who continued corrupting the earth, a corruption in which there is no reform."
+   ],
+   "backTranslation": "So fear the punishment of Allah, and accept my advice, and do not follow the command of those who transgress against themselves, who persist in disobedience to Allah, who continued corrupting the earth, a corruption in which there is no reform.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:151",
+   "ar": "فخافوا عقوبة الله، واقبلوا نصحي، ولا تنقادوا لأمر المسرفين على أنفسهم المتمادين في معصية الله الذين دأبوا على الإفساد في الأرض إفسادًا لا إصلاح فيه.",
+   "sentences": [
+    "Sabõda haka ku ji tsõron azãbar Allah, kuma ku karɓi nasĩhãta, kuma kada ku bi umurnin mãsu wuce iyaka a kan kansu, waɗanda suka dage a cikin sãɓon Allah, waɗanda suka ci gaba da yin ɓarna a cikin ƙasa, ɓarna wadda bãbu gyãra a cikinta."
+   ],
+   "text": "Sabõda haka ku ji tsõron azãbar Allah, kuma ku karɓi nasĩhãta, kuma kada ku bi umurnin mãsu wuce iyaka a kan kansu, waɗanda suka dage a cikin sãɓon Allah, waɗanda suka ci gaba da yin ɓarna a cikin ƙasa, ɓarna wadda bãbu gyãra a cikinta.",
+   "backSentences": [
+    "So fear the punishment of Allah, and accept my advice, and do not follow the command of those who transgress against themselves, who persist in disobedience to Allah, who continued corrupting the earth, a corruption in which there is no reform."
+   ],
+   "backTranslation": "So fear the punishment of Allah, and accept my advice, and do not follow the command of those who transgress against themselves, who persist in disobedience to Allah, who continued corrupting the earth, a corruption in which there is no reform.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:152",
+   "ar": "فخافوا عقوبة الله، واقبلوا نصحي، ولا تنقادوا لأمر المسرفين على أنفسهم المتمادين في معصية الله الذين دأبوا على الإفساد في الأرض إفسادًا لا إصلاح فيه.",
+   "sentences": [
+    "Sabõda haka ku ji tsõron azãbar Allah, kuma ku karɓi nasĩhãta, kuma kada ku bi umurnin mãsu wuce iyaka a kan kansu, waɗanda suka dage a cikin sãɓon Allah, waɗanda suka ci gaba da yin ɓarna a cikin ƙasa, ɓarna wadda bãbu gyãra a cikinta."
+   ],
+   "text": "Sabõda haka ku ji tsõron azãbar Allah, kuma ku karɓi nasĩhãta, kuma kada ku bi umurnin mãsu wuce iyaka a kan kansu, waɗanda suka dage a cikin sãɓon Allah, waɗanda suka ci gaba da yin ɓarna a cikin ƙasa, ɓarna wadda bãbu gyãra a cikinta.",
+   "backSentences": [
+    "So fear the punishment of Allah, and accept my advice, and do not follow the command of those who transgress against themselves, who persist in disobedience to Allah, who continued corrupting the earth, a corruption in which there is no reform."
+   ],
+   "backTranslation": "So fear the punishment of Allah, and accept my advice, and do not follow the command of those who transgress against themselves, who persist in disobedience to Allah, who continued corrupting the earth, a corruption in which there is no reform.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:153",
+   "ar": "قالت ثمود لنبيها صالح: ما أنت إلا من الذين سُحروا سِحْرًا كثيرًا، حتى غلب السحر على عقلك. ما أنت إلا فرد مماثل لنا في البشرية من بني آدم، فكيف تتميز علينا بالرسالة؟ فأت بحجة واضحة تدل على ثبوت رسالتك، إن كنت صادقًا في دعواك أن الله أرسلك إلينا.",
+   "sentences": [
+    "Samũdãwa suka ce wa annabinsu Sãlihu: Kai dai bã kõwa kake ba fãce daga waɗanda aka yi wa sihiri, sihiri mai yawa, har sihiri ya rinjãyi hankalinka.",
+    "Bã kõwa kake ba fãce mutum ɗaya mai kama da mu daga 'ya'yan Ãdama, to, yãya zã ka bambanta da mu da manzanci?",
+    "To, ka zo da hujja bayyananna wadda take nũna gaskiyar manzancinka, idan kanã mai gaskiya a cikin abin da kake da'awa cẽwa Allah Ya aiko ka zuwa gare mu."
+   ],
+   "text": "Samũdãwa suka ce wa annabinsu Sãlihu: Kai dai bã kõwa kake ba fãce daga waɗanda aka yi wa sihiri, sihiri mai yawa, har sihiri ya rinjãyi hankalinka. Bã kõwa kake ba fãce mutum ɗaya mai kama da mu daga 'ya'yan Ãdama, to, yãya zã ka bambanta da mu da manzanci? To, ka zo da hujja bayyananna wadda take nũna gaskiyar manzancinka, idan kanã mai gaskiya a cikin abin da kake da'awa cẽwa Allah Ya aiko ka zuwa gare mu.",
+   "backSentences": [
+    "Thamud said to their prophet Salih: You are only one of those who were bewitched with much magic, until the magic overcame your mind.",
+    "You are only one individual like us from the children of Adam, so how can you be distinguished above us with the message?",
+    "So bring a clear proof that shows the truth of your message, if you are truthful in your claim that Allah sent you to us."
+   ],
+   "backTranslation": "Thamud said to their prophet Salih: You are only one of those who were bewitched with much magic, until the magic overcame your mind. You are only one individual like us from the children of Adam, so how can you be distinguished above us with the message? So bring a clear proof that shows the truth of your message, if you are truthful in your claim that Allah sent you to us.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:154",
+   "ar": "قالت ثمود لنبيها صالح: ما أنت إلا من الذين سُحروا سِحْرًا كثيرًا، حتى غلب السحر على عقلك. ما أنت إلا فرد مماثل لنا في البشرية من بني آدم، فكيف تتميز علينا بالرسالة؟ فأت بحجة واضحة تدل على ثبوت رسالتك، إن كنت صادقًا في دعواك أن الله أرسلك إلينا.",
+   "sentences": [
+    "Samũdãwa suka ce wa annabinsu Sãlihu: Kai dai bã kõwa kake ba fãce daga waɗanda aka yi wa sihiri, sihiri mai yawa, har sihiri ya rinjãyi hankalinka.",
+    "Bã kõwa kake ba fãce mutum ɗaya mai kama da mu daga 'ya'yan Ãdama, to, yãya zã ka bambanta da mu da manzanci?",
+    "To, ka zo da hujja bayyananna wadda take nũna gaskiyar manzancinka, idan kanã mai gaskiya a cikin abin da kake da'awa cẽwa Allah Ya aiko ka zuwa gare mu."
+   ],
+   "text": "Samũdãwa suka ce wa annabinsu Sãlihu: Kai dai bã kõwa kake ba fãce daga waɗanda aka yi wa sihiri, sihiri mai yawa, har sihiri ya rinjãyi hankalinka. Bã kõwa kake ba fãce mutum ɗaya mai kama da mu daga 'ya'yan Ãdama, to, yãya zã ka bambanta da mu da manzanci? To, ka zo da hujja bayyananna wadda take nũna gaskiyar manzancinka, idan kanã mai gaskiya a cikin abin da kake da'awa cẽwa Allah Ya aiko ka zuwa gare mu.",
+   "backSentences": [
+    "Thamud said to their prophet Salih: You are only one of those who were bewitched with much magic, until the magic overcame your mind.",
+    "You are only one individual like us from the children of Adam, so how can you be distinguished above us with the message?",
+    "So bring a clear proof that shows the truth of your message, if you are truthful in your claim that Allah sent you to us."
+   ],
+   "backTranslation": "Thamud said to their prophet Salih: You are only one of those who were bewitched with much magic, until the magic overcame your mind. You are only one individual like us from the children of Adam, so how can you be distinguished above us with the message? So bring a clear proof that shows the truth of your message, if you are truthful in your claim that Allah sent you to us.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:156",
+   "ar": "قال لهم صالح- وقد أتاهم بناقة أخرجها الله له من الصخرة-: هذه ناقة الله لها نصيب من الماء في يوم معلوم، ولكم نصيب منه في يوم آخر. ليس لكم أن تشربوا في اليوم الذي هو نصيبها، ولا هي تشرب في اليوم الذي هو نصيبكم، ولا تنالوها بشيء مما يسوءها كضَرْبٍ أو قتل أو نحو ذلك، فيهلككم الله بعذابِ يومٍ تعظم شدته؛ بسبب ما يقع فيه من الهول والشدة.",
+   "sentences": [
+    "Sãlihu ya ce musu – alhãli ya zo musu da rãkuma wadda Allah Ya fitar masa daga dũtse –: Wannan rãkumar Allah ce, tanã da rabo daga ruwa a wani yini sananne, kuma kunã da rabo daga gare shi a wani yini.",
+    "Bã ya halatta a gare ku ku sha a cikin yinin da yake rabonta ba, kuma ita bã ta sha a cikin yinin da yake rabonku ba, kuma kada ku sãme ta da wani abu daga abin da yake cũtar da ita kamar duka kõ kisa kõ irin wannan, sai Allah Ya halaka ku da azãbar yini wanda tsanani yake girma a cikinsa;",
+    "sabõda abin da yake aukuwa a cikinsa na firgici da tsanani."
+   ],
+   "text": "Sãlihu ya ce musu – alhãli ya zo musu da rãkuma wadda Allah Ya fitar masa daga dũtse –: Wannan rãkumar Allah ce, tanã da rabo daga ruwa a wani yini sananne, kuma kunã da rabo daga gare shi a wani yini. Bã ya halatta a gare ku ku sha a cikin yinin da yake rabonta ba, kuma ita bã ta sha a cikin yinin da yake rabonku ba, kuma kada ku sãme ta da wani abu daga abin da yake cũtar da ita kamar duka kõ kisa kõ irin wannan, sai Allah Ya halaka ku da azãbar yini wanda tsanani yake girma a cikinsa; sabõda abin da yake aukuwa a cikinsa na firgici da tsanani.",
+   "backSentences": [
+    "Salih said to them – when he had brought them a she-camel that Allah brought out for him from the rock –: This is the she-camel of Allah, she has a share of the water on a known day, and you have a share of it on another day.",
+    "It is not for you to drink on the day that is her share, nor does she drink on the day that is your share, and do not touch her with anything of what harms her such as striking or killing or the like, or Allah will destroy you with the punishment of a day whose severity is great;",
+    "because of what occurs in it of terror and severity."
+   ],
+   "backTranslation": "Salih said to them – when he had brought them a she-camel that Allah brought out for him from the rock –: This is the she-camel of Allah, she has a share of the water on a known day, and you have a share of it on another day. It is not for you to drink on the day that is her share, nor does she drink on the day that is your share, and do not touch her with anything of what harms her such as striking or killing or the like, or Allah will destroy you with the punishment of a day whose severity is great; because of what occurs in it of terror and severity.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:157",
+   "ar": "فنحروا الناقة، فأصبحوا متحسرين على ما فعلوا لَمَّا أيقنوا بالعذاب، فلم ينفعهم ندمهم.",
+   "sentences": [
+    "Sai suka yanka rãkuma, sai suka wãyi gari sunã mãsu nadãma a kan abin da suka aikata a lõkacin da suka tabbatar da azãba, sai nadãma tãsu ba ta amfane su ba."
+   ],
+   "text": "Sai suka yanka rãkuma, sai suka wãyi gari sunã mãsu nadãma a kan abin da suka aikata a lõkacin da suka tabbatar da azãba, sai nadãma tãsu ba ta amfane su ba.",
+   "backSentences": [
+    "So they slaughtered the she-camel, and they woke up regretting what they had done when they were certain of the punishment, so their regret did not benefit them."
+   ],
+   "backTranslation": "So they slaughtered the she-camel, and they woke up regretting what they had done when they were certain of the punishment, so their regret did not benefit them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:158",
+   "ar": "فنزل بهم عذاب الله الذي توعدهم به صالح عليه السلام، فأهلكهم. إن في إهلاك ثمود لَعبرة لمن اعتبر بهذا المصير، وما كان أكثرهم مؤمنين.",
+   "sentences": [
+    "Sai azãbar Allah wadda Sãlihu – amincin Allah ya tabbata a gare shi – ya yi musu tsõratarwa da ita ta sauka a kansu, sai ta halaka su.",
+    "Lalle a cikin halakar Samũdãwa haƙĩƙa akwai darasi ga wanda ya yi darasi da wannan ãƙibar, kuma mafi yawansu ba su kasance mãsu ĩmãni ba."
+   ],
+   "text": "Sai azãbar Allah wadda Sãlihu – amincin Allah ya tabbata a gare shi – ya yi musu tsõratarwa da ita ta sauka a kansu, sai ta halaka su. Lalle a cikin halakar Samũdãwa haƙĩƙa akwai darasi ga wanda ya yi darasi da wannan ãƙibar, kuma mafi yawansu ba su kasance mãsu ĩmãni ba.",
+   "backSentences": [
+    "So the punishment of Allah with which Salih – peace be upon him – had warned them descended upon them, and destroyed them.",
+    "Indeed in the destruction of Thamud there is a lesson for whoever took a lesson from this end, and most of them were not believers."
+   ],
+   "backTranslation": "So the punishment of Allah with which Salih – peace be upon him – had warned them descended upon them, and destroyed them. Indeed in the destruction of Thamud there is a lesson for whoever took a lesson from this end, and most of them were not believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:159",
+   "ar": "وإن ربك لهو العزيز القاهر المنتقم من أعدائه المكذبين، الرحيم بمن آمن من خلقه.",
+   "sentences": [
+    "Kuma lalle Ubangijinka, haƙĩƙa, Shĩ ne Mabuwãyi, Mai rinjãye, Wanda Yake yin azãbar rãmuwa daga maƙiyanSa mãsu ƙaryatãwa, Mai jin ƙai ga wanda ya yi ĩmãni daga halittunSa."
+   ],
+   "text": "Kuma lalle Ubangijinka, haƙĩƙa, Shĩ ne Mabuwãyi, Mai rinjãye, Wanda Yake yin azãbar rãmuwa daga maƙiyanSa mãsu ƙaryatãwa, Mai jin ƙai ga wanda ya yi ĩmãni daga halittunSa.",
+   "backSentences": [
+    "And indeed your Lord is the Almighty, the Prevailing, who carries out retribution against His enemies the deniers, the Merciful to whoever believed among His creation."
+   ],
+   "backTranslation": "And indeed your Lord is the Almighty, the Prevailing, who carries out retribution against His enemies the deniers, the Merciful to whoever believed among His creation.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:160",
+   "ar": "كَذَّبت قوم لوط برسالته، فكانوا بهذا مكذبين لسائر رسل الله؛ لأن ما جاؤوا به من التوحيد وأصول الشرائع واحد.",
+   "sentences": [
+    "Mutãnen Lũɗu sun ƙaryata manzancinsa, sai suka zama sabõda haka mãsu ƙaryata sauran manzannin Allah;",
+    "dõmin abin da suka zo da shi na tauhidi da tushen sharĩ'a ɗaya ne."
+   ],
+   "text": "Mutãnen Lũɗu sun ƙaryata manzancinsa, sai suka zama sabõda haka mãsu ƙaryata sauran manzannin Allah; dõmin abin da suka zo da shi na tauhidi da tushen sharĩ'a ɗaya ne.",
+   "backSentences": [
+    "The people of Lut denied his message, so they were by this deniers of the remaining messengers of Allah;",
+    "because what they came with of tawhid and the foundations of the laws is one."
+   ],
+   "backTranslation": "The people of Lut denied his message, so they were by this deniers of the remaining messengers of Allah; because what they came with of tawhid and the foundations of the laws is one.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:162",
+   "ar": "إذ قال لهم أخوهم لوط: ألا تخشون عذاب الله؟ إني رسول من ربكم، أمين على تبليغ رسالته إليكم، فاحذروا عقاب الله على تكذيبكم رسوله، واتبعوني فيما دعوتكم إليه، وما أسألكم على دعوتي لهدايتكم أيَّ أجر، ما أجري إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Lũɗu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba?",
+    "Lalle nĩ manzo ne daga Ubangijinku, amintacce a kan isar da manzancinSa zuwa gare ku, sabõda haka ku ji tsõron azãbar Allah a kan ƙaryata ManzonSa, kuma ku bi ni a cikin abin da nake kiran ku zuwa gare shi, kuma bã ni tambayar ku wata ijãra a kan kiran da nake yi muku dõmin shiryar da ku, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Lũɗu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba? Lalle nĩ manzo ne daga Ubangijinku, amintacce a kan isar da manzancinSa zuwa gare ku, sabõda haka ku ji tsõron azãbar Allah a kan ƙaryata ManzonSa, kuma ku bi ni a cikin abin da nake kiran ku zuwa gare shi, kuma bã ni tambayar ku wata ijãra a kan kiran da nake yi muku dõmin shiryar da ku, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Lut, their brother, said to them: Will you not fear the punishment of Allah?",
+    "Indeed I am a messenger from your Lord, trustworthy in conveying His message to you, so fear the punishment of Allah for your denying His Messenger, and follow me in what I call you to, and I do not ask you for any wage for my call to guide you, my wage is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Lut, their brother, said to them: Will you not fear the punishment of Allah? Indeed I am a messenger from your Lord, trustworthy in conveying His message to you, so fear the punishment of Allah for your denying His Messenger, and follow me in what I call you to, and I do not ask you for any wage for my call to guide you, my wage is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:163",
+   "ar": "إذ قال لهم أخوهم لوط: ألا تخشون عذاب الله؟ إني رسول من ربكم، أمين على تبليغ رسالته إليكم، فاحذروا عقاب الله على تكذيبكم رسوله، واتبعوني فيما دعوتكم إليه، وما أسألكم على دعوتي لهدايتكم أيَّ أجر، ما أجري إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Lũɗu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba?",
+    "Lalle nĩ manzo ne daga Ubangijinku, amintacce a kan isar da manzancinSa zuwa gare ku, sabõda haka ku ji tsõron azãbar Allah a kan ƙaryata ManzonSa, kuma ku bi ni a cikin abin da nake kiran ku zuwa gare shi, kuma bã ni tambayar ku wata ijãra a kan kiran da nake yi muku dõmin shiryar da ku, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Lũɗu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba? Lalle nĩ manzo ne daga Ubangijinku, amintacce a kan isar da manzancinSa zuwa gare ku, sabõda haka ku ji tsõron azãbar Allah a kan ƙaryata ManzonSa, kuma ku bi ni a cikin abin da nake kiran ku zuwa gare shi, kuma bã ni tambayar ku wata ijãra a kan kiran da nake yi muku dõmin shiryar da ku, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Lut, their brother, said to them: Will you not fear the punishment of Allah?",
+    "Indeed I am a messenger from your Lord, trustworthy in conveying His message to you, so fear the punishment of Allah for your denying His Messenger, and follow me in what I call you to, and I do not ask you for any wage for my call to guide you, my wage is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Lut, their brother, said to them: Will you not fear the punishment of Allah? Indeed I am a messenger from your Lord, trustworthy in conveying His message to you, so fear the punishment of Allah for your denying His Messenger, and follow me in what I call you to, and I do not ask you for any wage for my call to guide you, my wage is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:164",
+   "ar": "إذ قال لهم أخوهم لوط: ألا تخشون عذاب الله؟ إني رسول من ربكم، أمين على تبليغ رسالته إليكم، فاحذروا عقاب الله على تكذيبكم رسوله، واتبعوني فيما دعوتكم إليه، وما أسألكم على دعوتي لهدايتكم أيَّ أجر، ما أجري إلا على رب العالمين.",
+   "sentences": [
+    "Lõkacin da Lũɗu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba?",
+    "Lalle nĩ manzo ne daga Ubangijinku, amintacce a kan isar da manzancinSa zuwa gare ku, sabõda haka ku ji tsõron azãbar Allah a kan ƙaryata ManzonSa, kuma ku bi ni a cikin abin da nake kiran ku zuwa gare shi, kuma bã ni tambayar ku wata ijãra a kan kiran da nake yi muku dõmin shiryar da ku, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu."
+   ],
+   "text": "Lõkacin da Lũɗu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron azãbar Allah ba? Lalle nĩ manzo ne daga Ubangijinku, amintacce a kan isar da manzancinSa zuwa gare ku, sabõda haka ku ji tsõron azãbar Allah a kan ƙaryata ManzonSa, kuma ku bi ni a cikin abin da nake kiran ku zuwa gare shi, kuma bã ni tambayar ku wata ijãra a kan kiran da nake yi muku dõmin shiryar da ku, ijãrãta ba ta zama ba fãce a kan Ubangijin halittu.",
+   "backSentences": [
+    "When Lut, their brother, said to them: Will you not fear the punishment of Allah?",
+    "Indeed I am a messenger from your Lord, trustworthy in conveying His message to you, so fear the punishment of Allah for your denying His Messenger, and follow me in what I call you to, and I do not ask you for any wage for my call to guide you, my wage is only upon the Lord of the worlds."
+   ],
+   "backTranslation": "When Lut, their brother, said to them: Will you not fear the punishment of Allah? Indeed I am a messenger from your Lord, trustworthy in conveying His message to you, so fear the punishment of Allah for your denying His Messenger, and follow me in what I call you to, and I do not ask you for any wage for my call to guide you, my wage is only upon the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:26:165",
    "ar": "أتنكحون الذكور مِن بني آدم، وتتركون ما خلق الله لاستمتاعكم وتناسلكم مِن أزواجكم؟ بل أنتم قوم - بهذه المعصية- متجاوزون ما أباحه الله لكم من الحلال إلى الحرام.",
    "sentences": [
