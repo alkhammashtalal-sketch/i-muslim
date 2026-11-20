@@ -14647,13 +14647,13 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
+          "status": "draft",
+          "reviewer": null,
           "translatorBack": "\"Nothing and no one can prevent a mercy of God from reaching the people\", no one withholds it.",
           "review": {
-            "status": "pass",
-            "fixed": true,
-            "note": "item: «nadie la retiene» said again in our words what the verse's span already says («فلا يمسكها أحد» is the verse's «فلا ممسك لها» in the plain sentence)"
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 195 sweep (card 52, 35:2), 2026-11-20",
+            "reason": "item and basis (decision 195): Garcia's 35:2 «Nada ni nadie puede impedir que una misericordia de Dios alcance a la gente» renders «يفتح» (opens) «alcance» (reach), with Allah no longer the one who opens, and the opening is the very attribute this card's plain sentence and its basis show by this ayah, so the run loses what card 52 quotes it for; no span of 35:2 in this translation says «يفتح»; an ayah run has no fallback"
           }
         },
         {

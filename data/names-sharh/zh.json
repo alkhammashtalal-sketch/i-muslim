@@ -3912,7 +3912,7 @@
    }
   },
   "52": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "阿勒·法塔赫：祂以祂的教律裁决、前定裁决与回报裁决，在祂的众仆之间裁决者，祂以祂的恩慈开启了诚实者的洞察力，并开启"
@@ -3941,28 +3941,6 @@
      "tr": "祂为认识祂与爱祂而开启心灵，并为祂的众仆开启慈恩与给养之门。",
      "basis": {
       "tr": "他们的心，使之认识祂、爱祂、归向祂，并为祂的众仆开启慈恩与各种给养之门。"
-     }
-    },
-    "easy.2": {
-     "tr": "«无论安拉赏赐你们什么恩惠，绝无人能加以阻拦»，没有任何人能扣留它。",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "无论安拉赏赐你们什么恩惠，绝无人能加以阻拦",
-       "source": "quran:35:2",
-       "translator": "Muhammad Makeen (QuranEnc chinese_makin 1.0.2)"
-      }
-     ],
-     "basis": {
-      "tr": "至高的祂说：«无论安拉赏赐你们什么恩惠，绝无人能加以阻拦»",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "无论安拉赏赐你们什么恩惠，绝无人能加以阻拦",
-        "source": "quran:35:2",
-        "translator": "Muhammad Makeen (QuranEnc chinese_makin 1.0.2)"
-       }
-      ]
      }
     },
     "deep.1": {

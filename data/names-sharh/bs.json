@@ -3861,7 +3861,7 @@
    }
   },
   "52": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Fattāh: Onaj koji sudi među Svojim robovima Svojim šerijatskim propisima, Svojim odredbama sudbine i propisima uzvraćanja, Onaj koji je Svojom dobrotom otvorio uvide iskrenih i otvorio"
@@ -3890,28 +3890,6 @@
      "tr": "I otvara srca za spoznaju Njega i ljubav prema Njemu, i otvara Svojim robovima vrata milosti i opskrbe.",
      "basis": {
       "tr": "njihova srca za spoznaju Njega, ljubav prema Njemu i obraćanje Njemu, i otvorio Svojim robovima vrata milosti i raznovrsne opskrbe"
-     }
-    },
-    "easy.2": {
-     "tr": "«Milost koju Allah podari ljudima» niko ne može zadržati.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Milost koju Allah podari ljudima",
-       "source": "quran:35:2",
-       "translator": "Rowwad Translation Centre (QuranEnc bosnian_rwwad 2.0.4)"
-      }
-     ],
-     "basis": {
-      "tr": "Uzvišeni kaže: «Milost koju Allah podari ljudima niko ne može uskratiti»",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "Milost koju Allah podari ljudima niko ne može uskratiti",
-        "source": "quran:35:2",
-        "translator": "Rowwad Translation Centre (QuranEnc bosnian_rwwad 2.0.4)"
-       }
-      ]
      }
     },
     "deep.1": {

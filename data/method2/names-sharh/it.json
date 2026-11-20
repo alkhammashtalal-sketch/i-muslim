@@ -14990,13 +14990,13 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19",
+          "status": "draft",
+          "reviewer": null,
           "translatorBack": "«The Graces that Allah gives to people cannot» be withheld by anyone.",
           "review": {
-            "status": "pass",
-            "fixed": true,
-            "note": "item: the span stopped at «non possono» and our «essere trattenute da nessuno» finished it (#152: a partial quote is not completed by us); «فلا يمسكها أحد» is the verse's «فلا ممسك لها» in the plain sentence, so the whole clause (as es, en)"
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 195 sweep (card 52, 35:2), 2026-11-20",
+            "reason": "item and basis (decision 195): Rowwad's 35:2 «Le Grazie che Allāh dona agli uomini» renders «يفتح» (opens) «dona» (gives), and the opening is the very attribute this card's plain sentence and its basis show by this ayah, so the run loses what card 52 quotes it for; no span of 35:2 in this translation says «يفتح»; an ayah run has no fallback"
           }
         },
         {

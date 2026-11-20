@@ -3932,7 +3932,7 @@
    }
   },
   "52": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Fattāh: Đấng phán xét giữa các bầy tôi của Ngài, bằng các phán quyết thuộc luật (sharʿiyyah), các phán quyết thuộc định mệnh (qadariyyah) và các phán quyết về sự đền đáp; Đấng đã bằng sự tinh tế của Ngài mở ra sự sáng suốt của những người chân thật, và mở"
@@ -3961,28 +3961,6 @@
      "tr": "Và Ngài mở các trái tim cho sự hiểu biết Ngài và tình yêu Ngài, và mở cho các bầy tôi của Ngài các cánh cửa của lòng thương xót và bổng lộc.",
      "basis": {
       "tr": "trái tim của họ cho sự hiểu biết Ngài, tình yêu Ngài và sự quay về với Ngài, và mở cho các bầy tôi của Ngài các cánh cửa của lòng thương xót và các bổng lộc muôn loại"
-     }
-    },
-    "easy.2": {
-     "tr": "«Bất cứ ân huệ nào mà Allah muốn ban cho nhân loại» thì không ai giữ nó lại được.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Bất cứ ân huệ nào mà Allah muốn ban cho nhân loại",
-       "source": "quran:35:2",
-       "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)"
-      }
-     ],
-     "basis": {
-      "tr": "Ngài, Đấng Tối Cao, phán: ﴿«Bất cứ ân huệ nào mà Allah muốn ban cho nhân loại thì không ai có khả năng giữ nó lại»﴾",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "Bất cứ ân huệ nào mà Allah muốn ban cho nhân loại thì không ai có khả năng giữ nó lại",
-        "source": "quran:35:2",
-        "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)"
-       }
-      ]
      }
     },
     "deep.1": {
