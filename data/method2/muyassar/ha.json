@@ -10,6 +10,281 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:27:65",
+   "ar": "قل -أيها الرسول- لهم: لا يعلم أحد في السموات ولا في الأرض ما استأثر الله بعلمه من المغيَّبات، ولا يدرون متى هم مبعوثون مِن قبورهم عند قيام الساعة؟ بل تكامل علمهم في الآخرة، فأيقنوا بالدار الآخرة، وما فيها مِن أهوال حين عاينوها، وقد كانوا في الدنيا في شك منها، بل عميت عنها بصائرهم.",
+   "sentences": [
+    "Ka ce – yã kai Manzo – a gare su: Bãbu wanda ya san, a cikin sammai bã kuma a cikin ƙasa, abin da Allah Ya keɓe da saninsa na gaibi, kuma bã su sani ba a yaushe ne zã a tãyar da su daga kaburburansu a lõkacin tsayuwar Sã'a?",
+    "Ã'a, saninsu ya cika a cikin Lãhira, sai suka yi yaƙĩni da Gidan Lãhira da abin da ke cikinta na firgita a lõkacin da suka gan ta, alhãli kuwa sun kasance a cikin dũniya a cikin shakka daga gare ta, ã'a, sunã makãfin zũci daga gare ta."
+   ],
+   "text": "Ka ce – yã kai Manzo – a gare su: Bãbu wanda ya san, a cikin sammai bã kuma a cikin ƙasa, abin da Allah Ya keɓe da saninsa na gaibi, kuma bã su sani ba a yaushe ne zã a tãyar da su daga kaburburansu a lõkacin tsayuwar Sã'a? Ã'a, saninsu ya cika a cikin Lãhira, sai suka yi yaƙĩni da Gidan Lãhira da abin da ke cikinta na firgita a lõkacin da suka gan ta, alhãli kuwa sun kasance a cikin dũniya a cikin shakka daga gare ta, ã'a, sunã makãfin zũci daga gare ta.",
+   "backSentences": [
+    "Say – O Messenger – to them: No one knows, in the heavens or in the earth, what Allah has kept to Himself the knowledge of from the unseen, and they do not know when they will be raised from their graves at the standing of the Hour?",
+    "Rather, their knowledge became complete in the Hereafter, so they were certain of the Abode of the Hereafter and of the terrors in it when they saw it, whereas they were in this world in doubt about it; rather, they are blind of heart to it."
+   ],
+   "backTranslation": "Say – O Messenger – to them: No one knows, in the heavens or in the earth, what Allah has kept to Himself the knowledge of from the unseen, and they do not know when they will be raised from their graves at the standing of the Hour? Rather, their knowledge became complete in the Hereafter, so they were certain of the Abode of the Hereafter and of the terrors in it when they saw it, whereas they were in this world in doubt about it; rather, they are blind of heart to it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:66",
+   "ar": "قل -أيها الرسول- لهم: لا يعلم أحد في السموات ولا في الأرض ما استأثر الله بعلمه من المغيَّبات، ولا يدرون متى هم مبعوثون مِن قبورهم عند قيام الساعة؟ بل تكامل علمهم في الآخرة، فأيقنوا بالدار الآخرة، وما فيها مِن أهوال حين عاينوها، وقد كانوا في الدنيا في شك منها، بل عميت عنها بصائرهم.",
+   "sentences": [
+    "Ka ce – yã kai Manzo – a gare su: Bãbu wanda ya san, a cikin sammai bã kuma a cikin ƙasa, abin da Allah Ya keɓe da saninsa na gaibi, kuma bã su sani ba a yaushe ne zã a tãyar da su daga kaburburansu a lõkacin tsayuwar Sã'a?",
+    "Ã'a, saninsu ya cika a cikin Lãhira, sai suka yi yaƙĩni da Gidan Lãhira da abin da ke cikinta na firgita a lõkacin da suka gan ta, alhãli kuwa sun kasance a cikin dũniya a cikin shakka daga gare ta, ã'a, sunã makãfin zũci daga gare ta."
+   ],
+   "text": "Ka ce – yã kai Manzo – a gare su: Bãbu wanda ya san, a cikin sammai bã kuma a cikin ƙasa, abin da Allah Ya keɓe da saninsa na gaibi, kuma bã su sani ba a yaushe ne zã a tãyar da su daga kaburburansu a lõkacin tsayuwar Sã'a? Ã'a, saninsu ya cika a cikin Lãhira, sai suka yi yaƙĩni da Gidan Lãhira da abin da ke cikinta na firgita a lõkacin da suka gan ta, alhãli kuwa sun kasance a cikin dũniya a cikin shakka daga gare ta, ã'a, sunã makãfin zũci daga gare ta.",
+   "backSentences": [
+    "Say – O Messenger – to them: No one knows, in the heavens or in the earth, what Allah has kept to Himself the knowledge of from the unseen, and they do not know when they will be raised from their graves at the standing of the Hour?",
+    "Rather, their knowledge became complete in the Hereafter, so they were certain of the Abode of the Hereafter and of the terrors in it when they saw it, whereas they were in this world in doubt about it; rather, they are blind of heart to it."
+   ],
+   "backTranslation": "Say – O Messenger – to them: No one knows, in the heavens or in the earth, what Allah has kept to Himself the knowledge of from the unseen, and they do not know when they will be raised from their graves at the standing of the Hour? Rather, their knowledge became complete in the Hereafter, so they were certain of the Abode of the Hereafter and of the terrors in it when they saw it, whereas they were in this world in doubt about it; rather, they are blind of heart to it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:67",
+   "ar": "وقال الذين جحدوا وحدانية الله: أنحن وآباؤنا مبعوثون أحياء كهيئتنا من بعد مماتنا بعد أن صرنا ترابًا؟",
+   "sentences": [
+    "Kuma waɗanda suka musunta kaɗaitakar Allah suka ce: Shin, mũ da ubanninmu, anã tãyar da mu rãyayyu kamar yadda muke, a bãyan mutuwarmu, bãyan mun zama turɓaya?"
+   ],
+   "text": "Kuma waɗanda suka musunta kaɗaitakar Allah suka ce: Shin, mũ da ubanninmu, anã tãyar da mu rãyayyu kamar yadda muke, a bãyan mutuwarmu, bãyan mun zama turɓaya?",
+   "backSentences": [
+    "And those who rejected the oneness of Allah said: Are we and our fathers to be raised alive as we are, after our death, after we have become dust?"
+   ],
+   "backTranslation": "And those who rejected the oneness of Allah said: Are we and our fathers to be raised alive as we are, after our death, after we have become dust?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:68",
+   "ar": "لقد وُعدنا هذا البعث نحن وآباؤنا مِن قبل، فلم نر لذلك حقيقة ولم نؤمن به، ما هذا الوعد إلا مما سطَّره الأولون من الأكاذيب في كتبهم وافتروه.",
+   "sentences": [
+    "Lalle an yi mana wa'adin wannan tãyar da matattu, mũ da ubanninmu, a gabãnin haka, sai ba mu ga wata gaskiya ga haka ba, kuma ba mu yi ĩmãni da shi ba, wannan wa'adi bã kõme ba ne fãce daga tãtsũniyõyin da na farko suka rubuta na ƙarya a cikin littattafansu, kuma suka ƙirƙira shi."
+   ],
+   "text": "Lalle an yi mana wa'adin wannan tãyar da matattu, mũ da ubanninmu, a gabãnin haka, sai ba mu ga wata gaskiya ga haka ba, kuma ba mu yi ĩmãni da shi ba, wannan wa'adi bã kõme ba ne fãce daga tãtsũniyõyin da na farko suka rubuta na ƙarya a cikin littattafansu, kuma suka ƙirƙira shi.",
+   "backSentences": [
+    "Indeed we were promised this raising of the dead, we and our fathers, before, so we saw no truth in it and did not believe in it; this promise is nothing but from the tales that the earlier people wrote of lies in their books, and they invented it."
+   ],
+   "backTranslation": "Indeed we were promised this raising of the dead, we and our fathers, before, so we saw no truth in it and did not believe in it; this promise is nothing but from the tales that the earlier people wrote of lies in their books, and they invented it.",
+   "glossaryTerms": [
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:69",
+   "ar": "قل -أيها الرسول- لهؤلاء المكذبين: سيروا في الأرض، فانظروا إلى ديار مَن كان قبلكم من المجرمين، كيف كان عاقبة المكذبين للرسل؟ أهلكهم الله بتكذيبهم، والله فاعل بكم مثلهم إن لم تؤمنوا.",
+   "sentences": [
+    "Ka ce – yã kai Manzo – ga waɗannan mãsu ƙaryatãwa: Ku yi tafiya a cikin ƙasa, sai ku dũba zuwa ga gidãjen waɗanda suka kasance a gabãninku daga mãsu laifi, yãya ãƙibar mãsu ƙaryatãwa ga Manzanni ta kasance?",
+    "Allah Ya halaka su sabõda ƙaryatãwarsu, kuma Allah Mai aikata muku irin abin da Ya aikata musu ne, idan ba ku yi ĩmãni ba."
+   ],
+   "text": "Ka ce – yã kai Manzo – ga waɗannan mãsu ƙaryatãwa: Ku yi tafiya a cikin ƙasa, sai ku dũba zuwa ga gidãjen waɗanda suka kasance a gabãninku daga mãsu laifi, yãya ãƙibar mãsu ƙaryatãwa ga Manzanni ta kasance? Allah Ya halaka su sabõda ƙaryatãwarsu, kuma Allah Mai aikata muku irin abin da Ya aikata musu ne, idan ba ku yi ĩmãni ba.",
+   "backSentences": [
+    "Say – O Messenger – to these deniers: Travel through the earth, and look at the homes of those who were before you of the criminals, how was the end of those who denied the messengers?",
+    "Allah destroyed them for their denial, and Allah is going to do to you the like of what He did to them, if you do not believe."
+   ],
+   "backTranslation": "Say – O Messenger – to these deniers: Travel through the earth, and look at the homes of those who were before you of the criminals, how was the end of those who denied the messengers? Allah destroyed them for their denial, and Allah is going to do to you the like of what He did to them, if you do not believe.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:70",
+   "ar": "ولا تحزن على إعراض المشركين عنك وتكذيبهم لك، ولا يَضِقْ صدرك مِن مكرهم بك، فإن الله ناصرك عليهم.",
+   "sentences": [
+    "Kuma kada ka yi baƙin ciki a kan mushirikai, dõmin sunã bijirẽwa daga gare ka da ƙaryata ka, kuma kada ƙirjinka ya yi ƙunci daga mãkircinsu a gare ka, dõmin Allah Mai taimakonka ne a kansu."
+   ],
+   "text": "Kuma kada ka yi baƙin ciki a kan mushirikai, dõmin sunã bijirẽwa daga gare ka da ƙaryata ka, kuma kada ƙirjinka ya yi ƙunci daga mãkircinsu a gare ka, dõmin Allah Mai taimakonka ne a kansu.",
+   "backSentences": [
+    "And do not grieve over the polytheists' turning away from you and their denial of you, and let not your breast be narrowed by their plotting against you, for Allah is your helper against them."
+   ],
+   "backTranslation": "And do not grieve over the polytheists' turning away from you and their denial of you, and let not your breast be narrowed by their plotting against you, for Allah is your helper against them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:71",
+   "ar": "ويقول مشركو قومك -أيها الرسول-: متى يكون هذا الوعد بالعذاب الذي تَعِدُنا به أنت وأتباعك إن كنتم صادقين فيما تعدوننا به؟",
+   "sentences": [
+    "Kuma mushirikan mutãnenka sunã cẽwa – yã kai Manzo –: A yaushe wannan wa'adi na azãba zai kasance wanda kai da mabiyanka kuke yi mana wa'adi da shi, idan kun kasance mãsu gaskiya a cikin abin da kuke yi mana wa'adi da shi?"
+   ],
+   "text": "Kuma mushirikan mutãnenka sunã cẽwa – yã kai Manzo –: A yaushe wannan wa'adi na azãba zai kasance wanda kai da mabiyanka kuke yi mana wa'adi da shi, idan kun kasance mãsu gaskiya a cikin abin da kuke yi mana wa'adi da shi?",
+   "backSentences": [
+    "And the polytheists of your people say – O Messenger –: When will this promise of punishment be, which you and your followers promise us, if you are truthful in what you promise us?"
+   ],
+   "backTranslation": "And the polytheists of your people say – O Messenger –: When will this promise of punishment be, which you and your followers promise us, if you are truthful in what you promise us?",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:73",
+   "ar": "وإنَّ ربك لذو فضل على الناس؛ بتركه معاجلتهم بالعقوبة على معصيتهم إياه وكفرهم به، ولكن أكثرهم لا يشكرون له على ذلك، فيؤمنوا به ويخلصوا له العبادة.",
+   "sentences": [
+    "“Kuma lalle ne Ubangijinka, haƙĩƙa Mai falala ne” [Sũrar An-Naml 27:73, ma'anar Alƙur'ãni ta Gummi] a kan mutãne;",
+    "dõmin barinSa gaggãwar uƙũba a kansu sabõda sãɓa Masa da suka yi da kãfircinsu da Shi, amma mafi yawansu bã su gõdẽwa Masa ba a kan haka, sai su yi ĩmãni da Shi kuma su tsarkake Masa bauta."
+   ],
+   "text": "“Kuma lalle ne Ubangijinka, haƙĩƙa Mai falala ne” [Sũrar An-Naml 27:73, ma'anar Alƙur'ãni ta Gummi] a kan mutãne; dõmin barinSa gaggãwar uƙũba a kansu sabõda sãɓa Masa da suka yi da kãfircinsu da Shi, amma mafi yawansu bã su gõdẽwa Masa ba a kan haka, sai su yi ĩmãni da Shi kuma su tsarkake Masa bauta.",
+   "backSentences": [
+    "“Kuma lalle ne Ubangijinka, haƙĩƙa Mai falala ne” [Surah An-Naml 27:73, Gummi's translation of the meanings] upon the people;",
+    "by His leaving off hastening the punishment upon them for their disobedience to Him and their disbelief in Him, but most of them do not give thanks to Him for that, so that they would believe in Him and devote worship to Him alone."
+   ],
+   "backTranslation": "“Kuma lalle ne Ubangijinka, haƙĩƙa Mai falala ne” [Surah An-Naml 27:73, Gummi's translation of the meanings] upon the people; by His leaving off hastening the punishment upon them for their disobedience to Him and their disbelief in Him, but most of them do not give thanks to Him for that, so that they would believe in Him and devote worship to Him alone.",
+   "glossaryTerms": [
+    "m.ibadah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:73",
+     "sura": 27,
+     "aya": 73,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle ne Ubangijinka, haƙĩƙa Mai falala ne",
+     "ar": "وَإِنَّ رَبَّكَ لَذُو فَضْلٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:74",
+   "ar": "وإن ربك لَيعلم ما تخفيه صدور خلقه وما يظهرونه.",
+   "sentences": [
+    "Kuma lalle Ubangijinka Yanã sanin abin da ƙirãzan halittarSa suke ɓõyẽwa da abin da suke bayyanãwa."
+   ],
+   "text": "Kuma lalle Ubangijinka Yanã sanin abin da ƙirãzan halittarSa suke ɓõyẽwa da abin da suke bayyanãwa.",
+   "backSentences": [
+    "And indeed your Lord knows what the breasts of His creation conceal and what they reveal."
+   ],
+   "backTranslation": "And indeed your Lord knows what the breasts of His creation conceal and what they reveal.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:75",
+   "ar": "وما مِن شيء غائب عن أبصار الخلق في السماء والأرض إلا في كتاب واضح عند الله. قد أحاط ذلك الكتاب بجميع ما كان وما يكون.",
+   "sentences": [
+    "Kuma bãbu wani abu wanda yake ɓõyẽwa daga idãnun halitta “a cikin sama da ƙasa fãce tanã a cikin littafi” [Sũrar An-Naml 27:75, ma'anar Alƙur'ãni ta Gummi] bayyananne a wurin Allah.",
+    "Wannan littafi yã kẽwaye dukan abin da ya kasance da abin da zai kasance."
+   ],
+   "text": "Kuma bãbu wani abu wanda yake ɓõyẽwa daga idãnun halitta “a cikin sama da ƙasa fãce tanã a cikin littafi” [Sũrar An-Naml 27:75, ma'anar Alƙur'ãni ta Gummi] bayyananne a wurin Allah. Wannan littafi yã kẽwaye dukan abin da ya kasance da abin da zai kasance.",
+   "backSentences": [
+    "And there is nothing hidden from the eyes of creation “a cikin sama da ƙasa fãce tanã a cikin littafi” [Surah An-Naml 27:75, Gummi's translation of the meanings] clear with Allah.",
+    "That Book has encompassed everything that was and everything that will be."
+   ],
+   "backTranslation": "And there is nothing hidden from the eyes of creation “a cikin sama da ƙasa fãce tanã a cikin littafi” [Surah An-Naml 27:75, Gummi's translation of the meanings] clear with Allah. That Book has encompassed everything that was and everything that will be.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:75",
+     "sura": 27,
+     "aya": 75,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "a cikin sama da ƙasa fãce tanã a cikin littafi",
+     "ar": "فِي السَّمَاءِ وَالْأَرْضِ إِلَّا فِي كِتَابٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:77",
+   "ar": "وإن هذا القرآن لهداية من الضلال ورحمة من العذاب، لمن صدَّق به واهتدى بهداه.",
+   "sentences": [
+    "Kuma lalle wannan Alƙur'ãni haƙĩƙa shiriya ce daga ɓata da rahama daga azãba, ga wanda ya gaskata da shi kuma ya shiryu da shiriyarsa."
+   ],
+   "text": "Kuma lalle wannan Alƙur'ãni haƙĩƙa shiriya ce daga ɓata da rahama daga azãba, ga wanda ya gaskata da shi kuma ya shiryu da shiriyarsa.",
+   "backSentences": [
+    "And indeed this Quran is a guidance from misguidance and a mercy from punishment, for whoever believes in it and is guided by its guidance."
+   ],
+   "backTranslation": "And indeed this Quran is a guidance from misguidance and a mercy from punishment, for whoever believes in it and is guided by its guidance.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:78",
+   "ar": "إن ربك يقضي بين المختلفين من بني إسرائيل وغيرهم بحكمه فيهم، فينتقم من المبطل، ويجازي المحسن. وهو العزيز الغالب، فلا يُرَدُّ قضاؤه، العليم، فلا يلتبس عليه حق بباطل.",
+   "sentences": [
+    "Lalle Ubangijinka Yanã yin hukunci a tsakãnin waɗanda suke sãɓa wa jũna daga Banĩ Isrãĩla da waninsu da hukuncinSa a cikinsu, sai Ya rãma daga mai bin ɓãtacce, kuma Ya sãka wa mai kyautatãwa.",
+    "Kuma Shi ne Mabuwãyi, Mai rinjãye, sabõda haka bã a mayar da hukuncinSa ba, Masani, sabõda haka gaskiya bã ta rikicewa a gare Shi da ƙarya ba."
+   ],
+   "text": "Lalle Ubangijinka Yanã yin hukunci a tsakãnin waɗanda suke sãɓa wa jũna daga Banĩ Isrãĩla da waninsu da hukuncinSa a cikinsu, sai Ya rãma daga mai bin ɓãtacce, kuma Ya sãka wa mai kyautatãwa. Kuma Shi ne Mabuwãyi, Mai rinjãye, sabõda haka bã a mayar da hukuncinSa ba, Masani, sabõda haka gaskiya bã ta rikicewa a gare Shi da ƙarya ba.",
+   "backSentences": [
+    "Indeed your Lord judges between those who differ, of the Children of Israel and others, by His judgment among them, so He takes vengeance on the one who follows falsehood, and recompenses the one who does good.",
+    "And He is the Almighty, the Prevailing, so His decree is not turned back, the All-Knowing, so truth is not confused for Him with falsehood."
+   ],
+   "backTranslation": "Indeed your Lord judges between those who differ, of the Children of Israel and others, by His judgment among them, so He takes vengeance on the one who follows falsehood, and recompenses the one who does good. And He is the Almighty, the Prevailing, so His decree is not turned back, the All-Knowing, so truth is not confused for Him with falsehood.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:27:79",
    "ar": "فاعتمد -أيها الرسول- في كل أمورك على الله، وثق به؛ فإنه كافيك، إنك على الحق الواضح الذي لا شك فيه.",
    "sentences": [
