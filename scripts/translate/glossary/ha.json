@@ -2226,34 +2226,6 @@
    "status": "draft",
    "note": "added for the names sharh (ha), cards 1-50, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
   },
-  "bless.prophet": {
-   "ar": "صلى الله عليه وسلم",
-   "translit": "ṣallā llāhu ʿalayhi wa-sallam",
-   "render": "tsira da amincin Allah su tabbata agare shi",
-   "back": "may Allah's peace and blessings be upon him",
-   "hadeethenc": {
-    "arabic": "صلى الله عليه وسلم",
-    "usage": "tsira da amincin Allah su tabbata agare shi",
-    "n": 2057,
-    "note": "«a gare shi» (spaced) 1081 times, «agareshi» 44"
-   },
-   "status": "draft",
-   "note": "added for the names sharh (ha), cards 1-50: the blessing formulas as HadeethEnc Hausa writes them most often (decision 228's rule), counted in data/raw/hadeethenc-dl/ha/ha.csv; draft until the independent review"
-  },
-  "bless.prophets": {
-   "ar": "عليه السلام",
-   "translit": "ʿalayhi s-salām",
-   "render": "aminci ya tabbata agare shi",
-   "back": "peace be upon him",
-   "hadeethenc": {
-    "arabic": "عليه السلام",
-    "usage": "aminci ya tabbata agare shi",
-    "n": 12,
-    "note": "the other common form «amincin Allah ya tabbata a gare shi» 5 times"
-   },
-   "status": "draft",
-   "note": "added for the names sharh (ha), cards 1-50: the blessing formulas as HadeethEnc Hausa writes them most often (decision 228's rule), counted in data/raw/hadeethenc-dl/ha/ha.csv; draft until the independent review"
-  },
   "name.wahbibnmunabbih": {
    "ar": "وهب بن منبه",
    "translit": "Wahb ibn Munabbih",
@@ -3106,6 +3078,41 @@
     ],
     "back": "a mirage",
     "attested": "Gummi 24:39 «ƙawalwalniyã» (and its footnote «ƙawalwalniyar»); «ruɗin ido na hamada» is in neither Gummi nor HadeethEnc ha (review 01–09)"
+   }
+  }
+ },
+ "namesSharh": {
+  "about": "The fixed formulas of the full explanation of the Names in Hausa (data/method2/names-sharh/ha.json), each in HadeethEnc Hausa's own human wording, because the human source comes first (CLAUDE.md §1, rule 1; decisions-1.3 #228's rule: the source's most frequent form). «render» is the form written outside « » quotes; a quote keeps its source's wording. «hadeethenc» counts the occurrences in data/raw/hadeethenc-dl/ha/ha.csv.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "bless.prophet": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā llāhu ʿalayhi wa-sallam",
+    "render": "tsira da amincin Allah su tabbata agare shi",
+    "back": "may Allah's peace and blessings be upon him",
+    "hadeethenc": {
+     "arabic": "صلى الله عليه وسلم",
+     "usage": "tsira da amincin Allah su tabbata agare shi",
+     "n": 2057,
+     "note": "«a gare shi» (spaced) 1081 times, «agareshi» 44"
+    },
+    "status": "draft",
+    "note": "added for the names sharh (ha), cards 1-50: the blessing formulas as HadeethEnc Hausa writes them most often (decision 228's rule), counted in data/raw/hadeethenc-dl/ha/ha.csv; draft until the independent review; moved from `terms` (the grade-and-takhrij section, where the takhrij rows quote the formula inside a hadith's Arabic that stays as it is) to `namesSharh`, as the Somali glossary keeps its formulas, at the merge of the two ha reviews"
+   },
+   "bless.prophets": {
+    "ar": "عليه السلام",
+    "translit": "ʿalayhi s-salām",
+    "render": "aminci ya tabbata agare shi",
+    "back": "peace be upon him",
+    "hadeethenc": {
+     "arabic": "عليه السلام",
+     "usage": "aminci ya tabbata agare shi",
+     "n": 12,
+     "note": "the other common form «amincin Allah ya tabbata a gare shi» 5 times"
+    },
+    "status": "draft",
+    "note": "added for the names sharh (ha), cards 1-50: the blessing formulas as HadeethEnc Hausa writes them most often (decision 228's rule), counted in data/raw/hadeethenc-dl/ha/ha.csv; draft until the independent review; moved from `terms` (the grade-and-takhrij section, where the takhrij rows quote the formula inside a hadith's Arabic that stays as it is) to `namesSharh`, as the Somali glossary keeps its formulas, at the merge of the two ha reviews"
    }
   }
  }
