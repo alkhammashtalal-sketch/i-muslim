@@ -26732,22 +26732,16 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (az), 2026-11-20",
+     "status": "draft",
+     "reviewer": null,
      "translatorBack": "And He is bashful toward whoever raises {1}.",
      "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item and basis: «ممن مدّ» (before the one who stretches out), outside the run, was missing, so the kept hadith words had no head; HadeethEnc has no Azerbaijani for 5499, so the Arabic with the English stands (point 5)"
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (az), 2026-11-20",
+      "reason": "item: the Sonnet check (decision 169) is right: the kept run «يديه إليه أن يردّهما خائبتين» carries the scholar's own «خائبتين» as if it were the hadith's words (HadeethEnc 5499 ends «أن يَرُدَّهُمَا صِفْرًا»), and «uzadan kəsdən» left «مدّ» without its object. The run is set by FORCE in scripts/names/sharh-runs.mjs, and the checker requires a kept Arabic quote to be the whole run, so the quote cannot be cut to «يديه إليه أن يردّهما» in this file alone (the same run stands in fr, it, ja, ms). Hidden until the FORCE entry is cut; the redraft then: «Və O, «يديه إليه أن يردّهما» uzadan kəsdən həya edir, naümid.» (only «uzadan», «kəsdən» for «ممن مدّ» and «naümid» for the scholar's «خائبتين» are ours; the hands and the returning stay in the hadith's letters, with HadeethEnc's English beside)"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": {
-      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
-      "at": "2026-11-20",
-      "model": "claude-sonnet-5-5",
-      "result": "fail",
-      "note": "the arabic quote «يديه إليه أن يردّهما خائبتين» (source hadith:5499) is not letter-for-letter the hadith: data/raw/hadeethenc/ar/5499.json ends «أن يردّهما صِفْرًا», «خائبتين» is not in it (the item's own basis quote has «صفراً»); HadeethEnc has no az for 5499, so the Arabic with the HadeethEnc en span must be exact. Also «uzadan kəsdən həya edir» leaves «مدّ يديه» without its object. Not fixed (decision 169)."
-     }
+     "crossCheckNote": "the Sonnet fail of 2026-11-20 addressed: the item is failed and hidden until the FORCE run for 5499 is cut to «يديه إليه أن يردّهما»; it then awaits its redraft and a new other-model check (decision 169)"
     },
     {
      "id": "name-85.deep.1",
