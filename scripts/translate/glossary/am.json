@@ -1849,6 +1849,20 @@
    "render": "ዐሊይ ቢን አቢ ጦልሓ",
    "back": "ʿAlī ibn Abī Ṭalḥah",
    "how": "transliteration"
+  },
+  "name.wahbmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "ዋሕብ ቢን ሙነቢሕ",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "ሙጃሂድ",
+   "back": "Mujahid",
+   "how": "transliteration"
   }
  },
  "templates": {
