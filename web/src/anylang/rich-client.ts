@@ -4,10 +4,12 @@
 // Arabic kept with the support language's human text beside it), always with its mark. Kept on the device for the session
 // and in the cache storage by language, support language and id, so a second look asks nothing. Any failure (the route not
 // there before the deploy, a cap, no connection, a text that cannot be shown) is «none»: the screen keeps the Arabic and
-// what it showed before, never an error. Pure but for the fetch and the storage, so the unit tests read it.
+// what it showed before, never an error. A text in the language's pack (pack-store.ts, add-on 0072-add210 §1) for this
+// support language is read from it first, and no route is asked. Pure but for the fetch and the storage, so the unit tests read it.
 import { api } from '../api/base'
 import { afterMs } from './timeout'
 import { cacheStorage } from '../storage/device'
+import { packRich } from './pack-store'
 
 export type RichRoute = 'names' | 'lessons' | 'adhkar'
 export type RichQuote =
@@ -36,6 +38,9 @@ export function showable(j: unknown): RichDone | null {
 
 /** What is kept on the device for this text, or null. */
 export function keptRich(route: RichRoute, id: string, lang: string, support: string, s: Store = cacheStorage): RichDone | null {
+  const fromPack = packRich(lang, route, id, support, s)
+  const okPack = fromPack ? showable(fromPack) : null
+  if (okPack) return okPack
   const k = KEY(route, id, lang, support)
   const m = memo.get(k)
   if (m) return m

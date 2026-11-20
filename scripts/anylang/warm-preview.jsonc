@@ -1,0 +1,28 @@
+{
+  // The language packs' warm-up preview (add-on 0072-add210 §1; scripts/anylang/warm-next.sh starts it): run from worker/ as
+  //   ../scripts/wr.sh dev --remote --env next -c ../scripts/anylang/warm-preview.jsonc --ip 127.0.0.1 --port <p>
+  //     --var ADMIN_ENABLED:true --var ADMIN_TOKEN:<one-time>
+  // Never deployed. The Worker's own code (worker/src) with only what POST /api/admin/anylang-warm needs, bound as in
+  // worker/wrangler.jsonc env.next: the AI binding (Workers AI on the existing plan) and D1 imuslim-next, where the
+  // routes keep what the models make, where the packs are served from, and where the layer's daily cap and the shared
+  // monthly budget are counted. No Vectorize, Durable Object, rate limit, crons or assets. Next's public Worker keeps
+  // its admin routes closed; ADMIN_ENABLED is "false" here until --var turns it on for the run, with a token made for it
+  // (no secret is created or read). worker/test/anylang-packs-1.3.test.ts checks these bindings against env.next.
+  "name": "i-muslim-next-anylang-warm",
+  "main": "../../worker/src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "env": {
+    "next": {
+      "name": "i-muslim-next-anylang-warm",
+      "ai": { "binding": "AI" },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "imuslim-next",
+          "database_id": "22bc931b-3fcc-4b52-9cd8-1547525d4144"
+        }
+      ],
+      "vars": { "ADMIN_ENABLED": "false", "LLM_MODE": "live" }
+    }
+  }
+}

@@ -17,7 +17,7 @@ import source from '../config/anylang-ui-source.json'
 import type { Env } from '../index'
 import { isWorldLang, worldLang } from '../../../shared/world-langs'
 import { worldEnglish } from '../../../shared/world-names'
-import { glossaryFor, translateReviewed } from './method2'
+import { glossaryFor, translateReviewed, type Call } from './method2'
 import { dropPending, holdPending, refusal, takePending } from './spend'
 
 const json = (data: unknown, status = 200) =>
@@ -28,7 +28,7 @@ export const UI_ROWS = source.rows as readonly { t: string; k: string; en: strin
 export const UI_PARTS = Math.ceil(UI_ROWS.length / cfg.uiPartSize)
 export const partRows = (part: number) => UI_ROWS.slice(part * cfg.uiPartSize, (part + 1) * cfg.uiPartSize)
 
-type Strings = Record<string, Record<string, string>>
+export type Strings = Record<string, Record<string, string>>
 
 export async function handleUi(request: Request, env: Env, url: URL): Promise<Response | null> {
   if (url.pathname !== '/api/anylang/ui' || request.method !== 'GET') return null
@@ -45,34 +45,46 @@ export async function handleUi(request: Request, env: Env, url: URL): Promise<Re
   }
   if (row) return json({ ...head, status: 'stored', strings: JSON.parse(row.strings) as Strings })
 
-  const key = `ui:${lang}:${UI_VERSION}:${part}`
+  const key = uiKey(lang, part)
   if (!(await takePending(env, key))) return json({ ...head, status: 'pending', strings: {} })
   let held = false
   try {
     const refused = await refusal(env, request, 'anyui')
     if (refused) return json({ ...head, status: 'capped', why: refused, strings: {} })
-    const w = worldLang(lang)!
-    const target = { code: w.code, english: worldEnglish(w.code), script: w.script }
-    const glossary = await glossaryFor(env, target)
-    const rows = partRows(part)
-    const r = await translateReviewed(env, target, 'ui', rows.map((x) => x.en), rows.map((x) => x.en), glossary)
-    const strings: Strings = {}
-    rows.forEach((x, i) => {
-      const text = r.out[i]
-      if (text) (strings[x.t] ??= {})[x.k] = text
-    })
-    const ok = r.out.filter(Boolean).length
-    if (!ok) {
+    const r = await makePart(env, lang, part)
+    if (!r.ok) {
       held = true
       await holdPending(env, key)
-      return json({ ...head, status: 'failed', why: r.failed, strings: {} })
+      return json({ ...head, status: 'failed', why: r.why, strings: {} })
     }
-    const stats = { asked: rows.length, ok, retried: r.retried, failed: rows.length - ok, ident: r.ident, tokens: r.usage, calls: r.calls }
-    await env.DB.prepare('INSERT OR REPLACE INTO anylang_ui (lang, version, part, strings, stats, created) VALUES (?, ?, ?, ?, ?, ?)')
-      .bind(lang, UI_VERSION, part, JSON.stringify(strings), JSON.stringify(stats), new Date().toISOString())
-      .run()
-    return json({ ...head, status: 'made', strings })
+    return json({ ...head, status: 'made', strings: r.strings })
   } finally {
     if (!held) await dropPending(env, key)
   }
+}
+
+/** The pending key of a part (shared by the route and the warm-up, warm.ts, so neither pays for what the other makes). */
+export const uiKey = (lang: string, part: number) => `ui:${lang}:${UI_VERSION}:${part}`
+
+/** One part made by method 2 and kept in anylang_ui (the route's work after its checks; the warm-up's unit too). The
+ *  caller holds the part's pending key and has checked the caps. `call`: the model caller (method2.ts; the warm-up's
+ *  records its spend under its own scope too). */
+export async function makePart(env: Env, lang: string, part: number, call?: Call): Promise<{ ok: true; strings: Strings } | { ok: false; why: string | null }> {
+  const w = worldLang(lang)!
+  const target = { code: w.code, english: worldEnglish(w.code), script: w.script }
+  const glossary = await glossaryFor(env, target, call)
+  const rows = partRows(part)
+  const r = await translateReviewed(env, target, 'ui', rows.map((x) => x.en), rows.map((x) => x.en), glossary, call)
+  const strings: Strings = {}
+  rows.forEach((x, i) => {
+    const text = r.out[i]
+    if (text) (strings[x.t] ??= {})[x.k] = text
+  })
+  const ok = r.out.filter(Boolean).length
+  if (!ok) return { ok: false, why: r.failed }
+  const stats = { asked: rows.length, ok, retried: r.retried, failed: rows.length - ok, ident: r.ident, tokens: r.usage, calls: r.calls }
+  await env.DB.prepare('INSERT OR REPLACE INTO anylang_ui (lang, version, part, strings, stats, created) VALUES (?, ?, ?, ?, ?, ?)')
+    .bind(lang, UI_VERSION, part, JSON.stringify(strings), JSON.stringify(stats), new Date().toISOString())
+    .run()
+  return { ok: true, strings }
 }

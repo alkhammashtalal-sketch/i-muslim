@@ -15,7 +15,7 @@ import { anyText } from './overlay'
 import { askRich, keptRich, richPieces, type RichDone, type RichRoute } from './rich-client'
 
 export function AnyRich({ route, id }: { route: RichRoute; id: string }) {
-  const { lang, world, content } = useI18n()
+  const { lang, world, content, packGen } = useI18n()
   const [got, setGot] = useState<RichDone | null>(() => (world ? keptRich(route, id, world, content) : null))
   const [state, setState] = useState<'idle' | 'busy' | 'later' | 'none'>('idle')
   const [served, setServed] = useState(false)
@@ -29,7 +29,8 @@ export function AnyRich({ route, id }: { route: RichRoute; id: string }) {
   useEffect(() => {
     setGot(world ? keptRich(route, id, world, content) : null)
     setState('idle')
-  }, [route, id, world, content])
+    // and again when the language's pack arrives (pack-client.ts)
+  }, [route, id, world, content, packGen])
   if (!world) return null
   const w = worldLang(world)
   if (got) return <RichText d={got} tag={w?.tag ?? world} dir={w?.dir ?? 'ltr'} mark={anyText('mark', lang)} />
