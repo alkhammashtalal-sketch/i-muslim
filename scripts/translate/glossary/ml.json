@@ -1773,6 +1773,18 @@
    "translit": "Ibrāhīm",
    "render": "ഇബ്രാഹീം",
    "back": "Ibrahim"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "യഅ്ഖൂബ്",
+   "back": "Yaqub"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "ആദം",
+   "back": "Adam"
   }
  },
  "templates": {
