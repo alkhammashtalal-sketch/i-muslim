@@ -23032,6 +23032,420 @@
    "reviewer": null
   },
   {
+   "id": "quran:6:1",
+   "ar": "الثناء على الله بصفاته التي كلّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، الذي أنشأ السموات والأرض وما فيهن، وخلق الظلمات والنور، وذلك بتعاقب الليل والنهار. وفي هذا دلالة على عظمة الله تعالى، واستحقاقه وحده العبادة، فلا يجوز لأحد أن يشرك به غيره. ومع هذا الوضوح فإن الكافرين يسوون بالله غيره، ويشركون به.",
+   "sentences": [
+    "Das Lob Allahs mit Seinen Eigenschaften, die allesamt Eigenschaften der Vollkommenheit sind, und für Seine offenkundigen und verborgenen Gunstgaben, die religiösen und die weltlichen: Er ist es, der die Himmel und die Erde und was in ihnen ist ins Dasein gebracht und die Finsternisse und das Licht erschaffen hat, und das durch den Wechsel von Nacht und Tag.",
+    "Darin liegt ein Hinweis auf die Größe Allahs, des Erhabenen, und darauf, dass Ihm allein die Anbetung gebührt; so ist es niemandem erlaubt, Ihm einen anderen beizugesellen.",
+    "Und trotz dieser Deutlichkeit stellen die Ungläubigen Allah einen anderen gleich und gesellen Ihm bei."
+   ],
+   "text": "Das Lob Allahs mit Seinen Eigenschaften, die allesamt Eigenschaften der Vollkommenheit sind, und für Seine offenkundigen und verborgenen Gunstgaben, die religiösen und die weltlichen: Er ist es, der die Himmel und die Erde und was in ihnen ist ins Dasein gebracht und die Finsternisse und das Licht erschaffen hat, und das durch den Wechsel von Nacht und Tag. Darin liegt ein Hinweis auf die Größe Allahs, des Erhabenen, und darauf, dass Ihm allein die Anbetung gebührt; so ist es niemandem erlaubt, Ihm einen anderen beizugesellen. Und trotz dieser Deutlichkeit stellen die Ungläubigen Allah einen anderen gleich und gesellen Ihm bei.",
+   "backSentences": [
+    "The praise of Allah with His attributes, all of which are attributes of perfection, and for His outward and inward favours, the religious and the worldly: He is the one who brought the heavens and the earth and what is in them into being and created the darknesses and the light, and that through the alternation of night and day.",
+    "In this is an indication of the greatness of Allah, the Exalted, and that worship is due to Him alone; so it is not permitted for anyone to associate another with Him.",
+    "And despite this clarity, the unbelievers place another on a par with Allah and associate others with Him."
+   ],
+   "backTranslation": "The praise of Allah with His attributes, all of which are attributes of perfection, and for His outward and inward favours, the religious and the worldly: He is the one who brought the heavens and the earth and what is in them into being and created the darknesses and the light, and that through the alternation of night and day. In this is an indication of the greatness of Allah, the Exalted, and that worship is due to Him alone; so it is not permitted for anyone to associate another with Him. And despite this clarity, the unbelievers place another on a par with Allah and associate others with Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:2",
+   "ar": "هو الذي خلق أباكم آدم من طين وأنتم سلالة منه، ثم كتب مدة بقائكم في هذه الحياة الدنيا، وكتب أجلا آخر محدَّدًا لا يعلمه إلا هو جل وعلا وهو يوم القيامة، ثم أنتم بعد هذا تشكُّون في قدرة الله تعالى على البعث بعد الموت.",
+   "sentences": [
+    "Er ist es, der euren Vater Adam aus Lehm erschaffen hat, und ihr seid seine Nachkommenschaft; dann hat Er die Dauer eures Verbleibens in diesem diesseitigen Leben bestimmt und eine andere, festgelegte Frist bestimmt, die nur Er, der Erhabene und Hohe, kennt, und das ist der Tag der Auferstehung; und danach zweifelt ihr an der Macht Allahs, des Erhabenen, zur Auferweckung nach dem Tod."
+   ],
+   "text": "Er ist es, der euren Vater Adam aus Lehm erschaffen hat, und ihr seid seine Nachkommenschaft; dann hat Er die Dauer eures Verbleibens in diesem diesseitigen Leben bestimmt und eine andere, festgelegte Frist bestimmt, die nur Er, der Erhabene und Hohe, kennt, und das ist der Tag der Auferstehung; und danach zweifelt ihr an der Macht Allahs, des Erhabenen, zur Auferweckung nach dem Tod.",
+   "backSentences": [
+    "He is the one who created your father Adam from clay, and you are his offspring; then He decreed the duration of your stay in this worldly life and decreed another, fixed term that only He, the Exalted and High, knows, and that is the Day of Resurrection; and after this you doubt the power of Allah, the Exalted, to resurrect after death."
+   ],
+   "backTranslation": "He is the one who created your father Adam from clay, and you are his offspring; then He decreed the duration of your stay in this worldly life and decreed another, fixed term that only He, the Exalted and High, knows, and that is the Day of Resurrection; and after this you doubt the power of Allah, the Exalted, to resurrect after death.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:3",
+   "ar": "والله سبحانه هو الإله المعبود في السموات والأرض. ومن دلائل ألوهيته أنه يعلم جميع ما تخفونه -أيها الناس- وما تعلنونه، ويعلم جميع أعمالكم من خير أو شر؛ ولهذا فإنه -جلَّ وعلا- وحده هو الإله المستحق للعبادة.",
+   "sentences": [
+    "Und Allah, gepriesen sei Er, ist der angebetete Gott in den Himmeln und auf der Erde.",
+    "Und zu den Beweisen Seiner Göttlichkeit gehört, dass Er alles weiß, was ihr verbergt - ihr Menschen - und was ihr offenlegt, und alle eure Taten kennt, gute wie schlechte;",
+    "darum ist Er allein - erhaben und hoch ist Er - der Gott, der die Anbetung verdient."
+   ],
+   "text": "Und Allah, gepriesen sei Er, ist der angebetete Gott in den Himmeln und auf der Erde. Und zu den Beweisen Seiner Göttlichkeit gehört, dass Er alles weiß, was ihr verbergt - ihr Menschen - und was ihr offenlegt, und alle eure Taten kennt, gute wie schlechte; darum ist Er allein - erhaben und hoch ist Er - der Gott, der die Anbetung verdient.",
+   "backSentences": [
+    "And Allah, glorified is He, is the worshipped God in the heavens and on the earth.",
+    "And among the proofs of His divinity is that He knows everything you conceal - O people - and what you reveal, and knows all your deeds, good or bad;",
+    "therefore He alone - exalted and high is He - is the God who deserves worship."
+   ],
+   "backTranslation": "And Allah, glorified is He, is the worshipped God in the heavens and on the earth. And among the proofs of His divinity is that He knows everything you conceal - O people - and what you reveal, and knows all your deeds, good or bad; therefore He alone - exalted and high is He - is the God who deserves worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:4",
+   "ar": "هؤلاء الكفار الذين يشركون مع الله تعالى غيره قد جاءتهم الحجج الواضحة والدلالات البينة على وحدانية الله -جل وعلا- وصِدْقِ محمد صلى الله عليه وسلم في نبوته، وما جاء به، ولكن ما إن جاءتهم حتى أعرضوا عن قبولها، ولم يؤمنوا بها.",
+   "sentences": [
+    "Diesen Ungläubigen, die neben Allah, dem Erhabenen, einen anderen beigesellen, sind klare Beweise und deutliche Hinweise auf die Einzigkeit Allahs - erhaben und hoch ist Er - und auf die Wahrhaftigkeit Muhammads ﷺ in seiner Prophetenschaft und in dem, was er gebracht hat, zugekommen; doch kaum kamen sie zu ihnen, da wandten sie sich davon ab, sie anzunehmen, und glaubten nicht an sie."
+   ],
+   "text": "Diesen Ungläubigen, die neben Allah, dem Erhabenen, einen anderen beigesellen, sind klare Beweise und deutliche Hinweise auf die Einzigkeit Allahs - erhaben und hoch ist Er - und auf die Wahrhaftigkeit Muhammads ﷺ in seiner Prophetenschaft und in dem, was er gebracht hat, zugekommen; doch kaum kamen sie zu ihnen, da wandten sie sich davon ab, sie anzunehmen, und glaubten nicht an sie.",
+   "backSentences": [
+    "To these unbelievers who associate another with Allah, the Exalted, clear proofs and evident indications of the oneness of Allah - exalted and high is He - and of the truthfulness of Muhammad ﷺ in his prophethood and in what he brought have come; but hardly had they come to them when they turned away from accepting them and did not believe in them."
+   ],
+   "backTranslation": "To these unbelievers who associate another with Allah, the Exalted, clear proofs and evident indications of the oneness of Allah - exalted and high is He - and of the truthfulness of Muhammad ﷺ in his prophethood and in what he brought have come; but hardly had they come to them when they turned away from accepting them and did not believe in them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:5",
+   "ar": "لقد جحد هؤلاء الكفار الحقَّ الذي جاءهم به محمد صلى الله عليه وسلم وسخروا من دعائه؛ جهلا منهم بالله واغترارًا بإمهاله إياهم، فسوف يرون ما استهزءوا به أنه الحق والصدق، ويبين الله للمكذبين كذبهم وافتراءهم، ويجازيهم عليه.",
+   "sentences": [
+    "Diese Ungläubigen haben die Wahrheit verleugnet, die Muhammad ﷺ ihnen brachte, und sich über seinen Ruf lustig gemacht;",
+    "aus Unwissenheit über Allah und im Vertrauen auf Seinen Aufschub für sie; so werden sie bald sehen, dass das, worüber sie spotteten, die Wahrheit und das Wahre ist, und Allah wird den Leugnern ihre Lüge und ihre Erfindung klarmachen und sie dafür vergelten."
+   ],
+   "text": "Diese Ungläubigen haben die Wahrheit verleugnet, die Muhammad ﷺ ihnen brachte, und sich über seinen Ruf lustig gemacht; aus Unwissenheit über Allah und im Vertrauen auf Seinen Aufschub für sie; so werden sie bald sehen, dass das, worüber sie spotteten, die Wahrheit und das Wahre ist, und Allah wird den Leugnern ihre Lüge und ihre Erfindung klarmachen und sie dafür vergelten.",
+   "backSentences": [
+    "These unbelievers denied the truth that Muhammad ﷺ brought them and mocked his call;",
+    "out of ignorance of Allah and reliance on His respite for them; so they will soon see that what they mocked is the truth and the true, and Allah will make clear to the deniers their lie and their fabrication and recompense them for it."
+   ],
+   "backTranslation": "These unbelievers denied the truth that Muhammad ﷺ brought them and mocked his call; out of ignorance of Allah and reliance on His respite for them; so they will soon see that what they mocked is the truth and the true, and Allah will make clear to the deniers their lie and their fabrication and recompense them for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:6",
+   "ar": "ألم يعلم هؤلاء الذين يجحدون وحدانية الله تعالى واستحقاقه وحده العبادة، ويكذبون رسوله محمدًا صلى الله عليه وسلم ما حلَّ بالأمم المكذبة قبلهم من هلاك وتدمير، وقد مكنَّاهم في الأرض ما لم نمكن لكم أيها الكافرون، وأنعمنا عليهم بإنزال الأمطار وجريان الأنهار من تحت مساكنهم؛ استدراجًا وإملاءً لهم، فكفروا بنعم الله وكذبوا الرسل، فأهلكناهم بسبب ذنونهم، وأنشأنا من بعدهم أممًا أخرى خلفوهم في عمارة الأرض؟",
+   "sentences": [
+    "Wissen diese, die die Einzigkeit Allahs, des Erhabenen, und dass Ihm allein die Anbetung gebührt, verleugnen und Seinen Gesandten Muhammad ﷺ der Lüge zeihen, denn nicht, was die leugnenden Völker vor ihnen an Vernichtung und Zerstörung getroffen hat, den Völkern, „denen Wir auf der Erde eine feste Stellung verliehen hatten, wie Wir sie euch nicht verliehen haben“ [6:6, Übersetzung der Bedeutungen von Rowwad] – ihr Ungläubigen –, und denen Wir Gunst erwiesen durch das Herabsenden von Regen und das Fließen von Flüssen unter ihren Wohnstätten;",
+    "als Hinhalten und Aufschub für sie; da verleugneten sie die Gunstgaben Allahs und erklärten die Gesandten für Lügner, und Wir vernichteten sie wegen ihrer Sünden und ließen nach ihnen andere Völker entstehen, die ihnen beim Besiedeln der Erde nachfolgten?"
+   ],
+   "text": "Wissen diese, die die Einzigkeit Allahs, des Erhabenen, und dass Ihm allein die Anbetung gebührt, verleugnen und Seinen Gesandten Muhammad ﷺ der Lüge zeihen, denn nicht, was die leugnenden Völker vor ihnen an Vernichtung und Zerstörung getroffen hat, den Völkern, „denen Wir auf der Erde eine feste Stellung verliehen hatten, wie Wir sie euch nicht verliehen haben“ [6:6, Übersetzung der Bedeutungen von Rowwad] – ihr Ungläubigen –, und denen Wir Gunst erwiesen durch das Herabsenden von Regen und das Fließen von Flüssen unter ihren Wohnstätten; als Hinhalten und Aufschub für sie; da verleugneten sie die Gunstgaben Allahs und erklärten die Gesandten für Lügner, und Wir vernichteten sie wegen ihrer Sünden und ließen nach ihnen andere Völker entstehen, die ihnen beim Besiedeln der Erde nachfolgten?",
+   "backSentences": [
+    "Do these, who deny the oneness of Allah, the Exalted, and that worship is due to Him alone, and call His Messenger Muhammad ﷺ a liar, not know what befell the denying nations before them of destruction and ruin, the nations \"to whom We had given a firm position on the earth, as We have not given it to you\" - O unbelievers - and on whom We bestowed favour by sending down rain and making rivers flow beneath their dwellings;",
+    "as a drawing-on and respite for them; then they denied the favours of Allah and called the messengers liars, and We destroyed them for their sins and caused other nations to arise after them, who succeeded them in the settlement of the earth?"
+   ],
+   "backTranslation": "Do these, who deny the oneness of Allah, the Exalted, and that worship is due to Him alone, and call His Messenger Muhammad ﷺ a liar, not know what befell the denying nations before them of destruction and ruin, the nations \"to whom We had given a firm position on the earth, as We have not given it to you\" - O unbelievers - and on whom We bestowed favour by sending down rain and making rivers flow beneath their dwellings; as a drawing-on and respite for them; then they denied the favours of Allah and called the messengers liars, and We destroyed them for their sins and caused other nations to arise after them, who succeeded them in the settlement of the earth?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.kuffar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "6:6",
+     "sura": 6,
+     "aya": 6,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "denen Wir auf der Erde eine feste Stellung verliehen hatten, wie Wir sie euch nicht verliehen haben",
+     "ar": "مكناهم في الأرض ما لم نمكن لكم",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:7",
+   "ar": "ولو نزَّلنا عليك -أيها الرسول- كتابًا من السماء في أوراق فلمسه هؤلاء المشركون بأيديهم لقالوا: إنَّ ما جئت به -أيها الرسول- سحر واضح بيِّن.",
+   "sentences": [
+    "Hätten Wir dir - o Gesandter - ein Buch vom Himmel auf Blättern herabgesandt und diese Götzendiener es mit ihren Händen berührt, so hätten sie gesagt: Was du gebracht hast - o Gesandter -, ist klare, offenkundige Zauberei."
+   ],
+   "text": "Hätten Wir dir - o Gesandter - ein Buch vom Himmel auf Blättern herabgesandt und diese Götzendiener es mit ihren Händen berührt, so hätten sie gesagt: Was du gebracht hast - o Gesandter -, ist klare, offenkundige Zauberei.",
+   "backSentences": [
+    "Had We sent down to you - O Messenger - a book from heaven on sheets and these polytheists touched it with their hands, they would have said: What you have brought - O Messenger - is clear, evident sorcery."
+   ],
+   "backTranslation": "Had We sent down to you - O Messenger - a book from heaven on sheets and these polytheists touched it with their hands, they would have said: What you have brought - O Messenger - is clear, evident sorcery.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:8",
+   "ar": "وقال هؤلاء المشركون: هلا أنزل الله تعالى على محمد مَلَكًا من السماء؛ ليصدقه فيما جاء به من النبوة، ولوأنزلنا مَلَكًّا من السماء إجابة لطلبهم لقضي الأمر بإهلاكهم، ثم لا يمهلون لتوبة، فقد سبق في علم الله أنهم لا يؤمنون.",
+   "sentences": [
+    "Und diese Götzendiener sagten: Warum wurde nicht von Allah, dem Erhabenen, ein Engel vom Himmel auf Muhammad herabgesandt,",
+    "damit er ihm bestätigt, was er an Prophetenschaft gebracht hat; hätten Wir aber einen Engel vom Himmel herabgesandt, um ihrem Verlangen zu entsprechen, so wäre die Sache entschieden worden, nämlich durch ihre Vernichtung, und dann würde ihnen kein Aufschub zur Reue gewährt, denn in Allahs Wissen steht bereits, dass sie nicht glauben."
+   ],
+   "text": "Und diese Götzendiener sagten: Warum wurde nicht von Allah, dem Erhabenen, ein Engel vom Himmel auf Muhammad herabgesandt, damit er ihm bestätigt, was er an Prophetenschaft gebracht hat; hätten Wir aber einen Engel vom Himmel herabgesandt, um ihrem Verlangen zu entsprechen, so wäre die Sache entschieden worden, nämlich durch ihre Vernichtung, und dann würde ihnen kein Aufschub zur Reue gewährt, denn in Allahs Wissen steht bereits, dass sie nicht glauben.",
+   "backSentences": [
+    "And these polytheists said: Why was an angel not sent down from heaven by Allah, the Exalted, upon Muhammad,",
+    "to confirm for him what he has brought of prophethood; but had We sent down an angel from heaven to meet their demand, the matter would have been decided, namely through their destruction, and then they would be given no respite for repentance, for it has already been in Allah's knowledge that they will not believe."
+   ],
+   "backTranslation": "And these polytheists said: Why was an angel not sent down from heaven by Allah, the Exalted, upon Muhammad, to confirm for him what he has brought of prophethood; but had We sent down an angel from heaven to meet their demand, the matter would have been decided, namely through their destruction, and then they would be given no respite for repentance, for it has already been in Allah's knowledge that they will not believe.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:9",
+   "ar": "ولو جعلنا الرسول المرسل إليهم مَلَكًا إذ لم يقتنعوا بمحمد صلى الله عليه وسلم، لجعلنا ذلك الملك في صورة البشر، حتى يستطيعوا السماع منه ومخاطبته؛ إذ ليس بإمكانهم رؤية الملك على صورته الملائكية، ولو جاءهم الملك بصورة رجل لاشتبه الأمر عليهم، كما اشتبه عليهم أمر محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Und hätten Wir den Gesandten, der zu ihnen gesandt wurde, zu einem Engel gemacht, weil sie mit Muhammad ﷺ nicht zufrieden waren, so hätten Wir diesen Engel in Menschengestalt gemacht, damit sie ihn hören und ansprechen können;",
+    "denn es ist ihnen nicht möglich, den Engel in seiner Engelsgestalt zu sehen; und käme der Engel zu ihnen in Gestalt eines Mannes, so wäre die Sache für sie verworren, wie ihnen die Sache Muhammads ﷺ verworren war."
+   ],
+   "text": "Und hätten Wir den Gesandten, der zu ihnen gesandt wurde, zu einem Engel gemacht, weil sie mit Muhammad ﷺ nicht zufrieden waren, so hätten Wir diesen Engel in Menschengestalt gemacht, damit sie ihn hören und ansprechen können; denn es ist ihnen nicht möglich, den Engel in seiner Engelsgestalt zu sehen; und käme der Engel zu ihnen in Gestalt eines Mannes, so wäre die Sache für sie verworren, wie ihnen die Sache Muhammads ﷺ verworren war.",
+   "backSentences": [
+    "And had We made the messenger who was sent to them an angel, because they were not satisfied with Muhammad ﷺ, We would have made that angel in human form, so that they could hear him and address him;",
+    "for it is not possible for them to see the angel in his angelic form; and if the angel came to them in the form of a man, the matter would be confused for them, as the matter of Muhammad ﷺ was confused for them."
+   ],
+   "backTranslation": "And had We made the messenger who was sent to them an angel, because they were not satisfied with Muhammad ﷺ, We would have made that angel in human form, so that they could hear him and address him; for it is not possible for them to see the angel in his angelic form; and if the angel came to them in the form of a man, the matter would be confused for them, as the matter of Muhammad ﷺ was confused for them.",
+   "glossaryTerms": [
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:10",
+   "ar": "ولمَّا كان طلبهم إنزال الملك على سبيل الاستهزاء بمحمد صلى الله عليه وسلم بيَّن الله تعالى له أن الاستهزاء بالرسل عليهم السلام ليس أمرا حادثا، بل قد وقع من الكفار السابقين مع أنبيائهم، فأحاط بهم العذاب الذي كانوا يهزؤون به وينكرون وقوعه.",
+   "sentences": [
+    "Und da ihr Verlangen, dass der Engel herabgesandt werde, aus Spott gegenüber Muhammad ﷺ geschah, machte Allah, der Erhabene, ihm klar, dass der Spott über die Gesandten - Friede sei auf ihnen - nichts Neues ist, sondern schon von früheren Ungläubigen an ihren Propheten verübt wurde; da umschloss sie die Strafe, über die sie spotteten und deren Eintreten sie leugneten."
+   ],
+   "text": "Und da ihr Verlangen, dass der Engel herabgesandt werde, aus Spott gegenüber Muhammad ﷺ geschah, machte Allah, der Erhabene, ihm klar, dass der Spott über die Gesandten - Friede sei auf ihnen - nichts Neues ist, sondern schon von früheren Ungläubigen an ihren Propheten verübt wurde; da umschloss sie die Strafe, über die sie spotteten und deren Eintreten sie leugneten.",
+   "backSentences": [
+    "And since their demand that the angel be sent down was in mockery of Muhammad ﷺ, Allah, the Exalted, made clear to him that mockery of the messengers - peace be upon them - is nothing new, but was already committed by earlier unbelievers against their prophets; then the punishment they mocked and whose occurrence they denied encompassed them."
+   ],
+   "backTranslation": "And since their demand that the angel be sent down was in mockery of Muhammad ﷺ, Allah, the Exalted, made clear to him that mockery of the messengers - peace be upon them - is nothing new, but was already committed by earlier unbelievers against their prophets; then the punishment they mocked and whose occurrence they denied encompassed them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:11",
+   "ar": "قل لهم -أيها الرسول-: سيروا في الأرض ثم انظروا كيف أعقب الله المكذبين الهلاك والخزي؟ فاحذروا مثل مصارعهم، وخافوا أن يحلَّ بكم مثل الذي حل بهم.",
+   "sentences": [
+    "Sprich zu ihnen - o Gesandter -: „Zieht auf der Erde umher und schaut dann, wie“ [6:11, Übersetzung der Bedeutungen von Rowwad] Allah den Leugnern Vernichtung und Schande folgen ließ?",
+    "Hütet euch vor einem ähnlichen Niederstürzen wie dem ihren, und fürchtet, dass euch Ähnliches trifft wie das, was sie getroffen hat."
+   ],
+   "text": "Sprich zu ihnen - o Gesandter -: „Zieht auf der Erde umher und schaut dann, wie“ [6:11, Übersetzung der Bedeutungen von Rowwad] Allah den Leugnern Vernichtung und Schande folgen ließ? Hütet euch vor einem ähnlichen Niederstürzen wie dem ihren, und fürchtet, dass euch Ähnliches trifft wie das, was sie getroffen hat.",
+   "backSentences": [
+    "Say to them - O Messenger -: \"Travel through the land and then see how\" Allah made destruction and disgrace follow the deniers?",
+    "So beware of a downfall like theirs, and fear that something like what befell them befalls you."
+   ],
+   "backTranslation": "Say to them - O Messenger -: \"Travel through the land and then see how\" Allah made destruction and disgrace follow the deniers? So beware of a downfall like theirs, and fear that something like what befell them befalls you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "6:11",
+     "sura": 6,
+     "aya": 11,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Zieht auf der Erde umher und schaut dann, wie",
+     "ar": "سيروا في الأرض ثم انظروا كيف",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:12",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: لمن مُلكُ السموات والأرض وما فيهن؟ قل: هو لله كما تقرون بذلك وتعلمونه، فاعبدوه وحده. كتب الله على نفسه الرحمة فلا يعجل على عباده بالعقوبة. ليجمعنكم إلى يوم القيامة الذي لا شك فيه للحساب والجزاء. الذين أشركوا بالله أهلكوا أنفسهم، فهم لا يوحدون الله، ولا يصدقون بوعده ووعيده، ولا يقرون بنبوة محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Sprich - o Gesandter - zu diesen Götzendienern: Wem gehört die Herrschaft über die Himmel und die Erde und das, was in ihnen ist?",
+    "Sprich: Sie gehört Allah, wie ihr es anerkennt und wisst; so dient Ihm allein.",
+    "Allah hat Sich selbst die Barmherzigkeit vorgeschrieben, darum eilt Er mit der Strafe für Seine Diener nicht.",
+    "Er wird euch ganz bestimmt versammeln, bis zum Tag der Auferstehung, an dem zu zweifeln nicht möglich ist, zur Abrechnung und Vergeltung.",
+    "Diejenigen, die Allah etwas beigesellt haben, haben sich selbst zugrunde gerichtet; sie bekennen Allah nicht als den Einen, glauben nicht an Sein Versprechen und Seine Androhung und erkennen die Prophetenschaft Muhammads ﷺ nicht an."
+   ],
+   "text": "Sprich - o Gesandter - zu diesen Götzendienern: Wem gehört die Herrschaft über die Himmel und die Erde und das, was in ihnen ist? Sprich: Sie gehört Allah, wie ihr es anerkennt und wisst; so dient Ihm allein. Allah hat Sich selbst die Barmherzigkeit vorgeschrieben, darum eilt Er mit der Strafe für Seine Diener nicht. Er wird euch ganz bestimmt versammeln, bis zum Tag der Auferstehung, an dem zu zweifeln nicht möglich ist, zur Abrechnung und Vergeltung. Diejenigen, die Allah etwas beigesellt haben, haben sich selbst zugrunde gerichtet; sie bekennen Allah nicht als den Einen, glauben nicht an Sein Versprechen und Seine Androhung und erkennen die Prophetenschaft Muhammads ﷺ nicht an.",
+   "backSentences": [
+    "Say - O Messenger - to these polytheists: To whom belongs the dominion over the heavens and the earth and what is in them?",
+    "Say: It belongs to Allah, as you acknowledge and know; so worship Him alone.",
+    "Allah has prescribed mercy for Himself, so He does not hasten with punishment upon His servants.",
+    "He will surely gather you, up to the Day of Resurrection about which there can be no doubt, for reckoning and recompense.",
+    "Those who associated others with Allah have ruined themselves; they do not affirm Allah as the One, do not believe in His promise and His warning, and do not acknowledge the prophethood of Muhammad ﷺ."
+   ],
+   "backTranslation": "Say - O Messenger - to these polytheists: To whom belongs the dominion over the heavens and the earth and what is in them? Say: It belongs to Allah, as you acknowledge and know; so worship Him alone. Allah has prescribed mercy for Himself, so He does not hasten with punishment upon His servants. He will surely gather you, up to the Day of Resurrection about which there can be no doubt, for reckoning and recompense. Those who associated others with Allah have ruined themselves; they do not affirm Allah as the One, do not believe in His promise and His warning, and do not acknowledge the prophethood of Muhammad ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.mushrikun",
+    "m.qiyamah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:13",
+   "ar": "ولله ملك كل شيء في السموات والأرض، سكن أو تحرك، خفي أو ظهر، الجميع عبيده وخلقه، وتحت قهره وتصرفه وتدبيره، وهو السميع لأقوال عباده، العليم بحركاتهم وسرائرهم.",
+   "sentences": [
+    "Allah gehört die Herrschaft über alles in den Himmeln und auf der Erde, ob es ruht oder sich bewegt, verborgen oder offenbar ist; alles sind Seine Diener und Sein Geschöpf, und es ist unter Seiner Gewalt, Seinem Walten und Seiner Lenkung; und Er ist der Allhörende für die Worte Seiner Diener, der Allwissende über ihre Bewegungen und ihre Geheimnisse."
+   ],
+   "text": "Allah gehört die Herrschaft über alles in den Himmeln und auf der Erde, ob es ruht oder sich bewegt, verborgen oder offenbar ist; alles sind Seine Diener und Sein Geschöpf, und es ist unter Seiner Gewalt, Seinem Walten und Seiner Lenkung; und Er ist der Allhörende für die Worte Seiner Diener, der Allwissende über ihre Bewegungen und ihre Geheimnisse.",
+   "backSentences": [
+    "To Allah belongs the dominion over everything in the heavens and on the earth, whether it rests or moves, is hidden or apparent; all are His servants and His creation, and under His power, His disposing and His management; and He is the All-Hearing of the words of His servants, the All-Knowing of their movements and their secrets."
+   ],
+   "backTranslation": "To Allah belongs the dominion over everything in the heavens and on the earth, whether it rests or moves, is hidden or apparent; all are His servants and His creation, and under His power, His disposing and His management; and He is the All-Hearing of the words of His servants, the All-Knowing of their movements and their secrets.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:14",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين مع الله تعالى غيره: أغير الله تعالى أتخذ وليًّا ونصيرًا، وهو خالق السموات والأرض وما فيهن، وهو الذي يرزق خلقه ولا يرزقه أحد؟ قل -أيها الرسول-: إني أُمِرْتُ أن أكون أول مَن خضع وانقاد له بالعبودية من هذه الأمة، ونهيت أن أكون من المشركين معه غيره.",
+   "sentences": [
+    "Sprich - o Gesandter - zu diesen Götzendienern, die neben Allah, dem Erhabenen, einen anderen beigesellen: Soll ich einen anderen als Allah, den Erhabenen, zum Beschützer und Helfer nehmen, wo Er doch der Schöpfer der Himmel und der Erde und dessen ist, was in ihnen ist, und der es ist, der Seine Geschöpfe versorgt, während niemand Ihn versorgt?",
+    "„Sag“ [6:14, Übersetzung der Bedeutungen von Rowwad] - o Gesandter -: „Mir ist befohlen worden, der Erste zu sein, der“ [6:14, Rowwad] sich Ihm in Dienerschaft unterwarf und fügte, von dieser Gemeinschaft, und mir ist verboten worden, zu den Götzendienern zu gehören, die neben Ihm einen anderen beigesellen."
+   ],
+   "text": "Sprich - o Gesandter - zu diesen Götzendienern, die neben Allah, dem Erhabenen, einen anderen beigesellen: Soll ich einen anderen als Allah, den Erhabenen, zum Beschützer und Helfer nehmen, wo Er doch der Schöpfer der Himmel und der Erde und dessen ist, was in ihnen ist, und der es ist, der Seine Geschöpfe versorgt, während niemand Ihn versorgt? „Sag“ [6:14, Übersetzung der Bedeutungen von Rowwad] - o Gesandter -: „Mir ist befohlen worden, der Erste zu sein, der“ [6:14, Rowwad] sich Ihm in Dienerschaft unterwarf und fügte, von dieser Gemeinschaft, und mir ist verboten worden, zu den Götzendienern zu gehören, die neben Ihm einen anderen beigesellen.",
+   "backSentences": [
+    "Say - O Messenger - to these who associate another with Allah, the Exalted: Shall I take other than Allah, the Exalted, as a protector and helper, when He is the Creator of the heavens and the earth and of what is in them, and the one who provides for His creatures while no one provides for Him?",
+    "\"Say\" - O Messenger -: \"I have been commanded to be the first who\" submitted to Him in servitude and yielded, of this community, and I have been forbidden to be among those who associate another with Him."
+   ],
+   "backTranslation": "Say - O Messenger - to these who associate another with Allah, the Exalted: Shall I take other than Allah, the Exalted, as a protector and helper, when He is the Creator of the heavens and the earth and of what is in them, and the one who provides for His creatures while no one provides for Him? \"Say\" - O Messenger -: \"I have been commanded to be the first who\" submitted to Him in servitude and yielded, of this community, and I have been forbidden to be among those who associate another with Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "6:14",
+     "sura": 6,
+     "aya": 14,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Sag",
+     "ar": "قل",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "6:14",
+     "sura": 6,
+     "aya": 14,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Mir ist befohlen worden, der Erste zu sein, der",
+     "ar": "إني أمرت أن أكون أول من",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:15",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين مع الله غيره: إني أخاف إن عصيت ربي، فخالفت أمره، وأشركت معه غيره في عبادته، أن ينزل بي عذاب عظيم يوم القيامة.",
+   "sentences": [
+    "Sprich - o Gesandter - zu diesen Götzendienern, die neben Allah einen anderen beigesellen: Ich fürchte, wenn ich meinem Herrn ungehorsam bin und Seinem Befehl zuwiderhandle und neben Ihm einen anderen in Seiner Anbetung beigeselle, dass mich eine gewaltige Strafe am Tag der Auferstehung trifft."
+   ],
+   "text": "Sprich - o Gesandter - zu diesen Götzendienern, die neben Allah einen anderen beigesellen: Ich fürchte, wenn ich meinem Herrn ungehorsam bin und Seinem Befehl zuwiderhandle und neben Ihm einen anderen in Seiner Anbetung beigeselle, dass mich eine gewaltige Strafe am Tag der Auferstehung trifft.",
+   "backSentences": [
+    "Say - O Messenger - to these who associate another with Allah: I fear, if I disobey my Lord and act against His command and associate another with Him in His worship, that a mighty punishment will befall me on the Day of Resurrection."
+   ],
+   "backTranslation": "Say - O Messenger - to these who associate another with Allah: I fear, if I disobey my Lord and act against His command and associate another with Him in His worship, that a mighty punishment will befall me on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:16",
+   "ar": "من يصرف الله عنه ذلك العذاب الشديد فقد رحمه، وذلك الصرف هو الظفر البين بالنجاة من العذاب العظيم.",
+   "sentences": [
+    "Wem Allah an jenem Tag diese harte Strafe abwendet, dessen hat Er Sich erbarmt; und diese Abwendung ist der klare Erfolg der Rettung vor der gewaltigen Strafe."
+   ],
+   "text": "Wem Allah an jenem Tag diese harte Strafe abwendet, dessen hat Er Sich erbarmt; und diese Abwendung ist der klare Erfolg der Rettung vor der gewaltigen Strafe.",
+   "backSentences": [
+    "Whom Allah turns away on that day this severe punishment, He has had mercy on him; and that turning away is the clear success of rescue from the mighty punishment."
+   ],
+   "backTranslation": "Whom Allah turns away on that day this severe punishment, He has had mercy on him; and that turning away is the clear success of rescue from the mighty punishment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:6:18",
    "ar": "والله سبحانه هو الغالب القاهر فوق عباده؛ خضعت له الرقاب وذَلَّتْ له الجبابرة، وهو الحكيم الذي يضع الأشياء مواضعها وَفْق حكمته، الخبير الذي لا يخفى عليه شيء. ومن اتصف بهذه الصفات يجب ألا يشرك به. وفي هذه الآية إثبات الفوقية لله -تعالى- على جميع خلقه، فوقية مطلقة تليق بجلاله سبحانه.",
    "sentences": [
