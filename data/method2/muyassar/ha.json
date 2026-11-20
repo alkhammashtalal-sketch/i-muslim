@@ -10,6 +10,766 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:33:1",
+   "ar": "يا أيها النبي دُم على تقوى الله بالعمل بأوامره واجتناب محارمه، وليقتد بك المؤمنون؛ لأنهم أحوج إلى ذلك منك، ولا تطع الكافرين وأهل النفاق. إن الله كان عليمًا بكل شيء، حكيمًا في خلقه وأمره وتدبيره.",
+   "sentences": [
+    "Yã kai Annabi, ka dawwama a kan bin Allah da taƙawa ta hanyar aiki da umurninSa da nisantar abin da Ya haramta, kuma mũminai su yi koyi da kai;",
+    "dõmin su sun fi ka bukãtar haka, kuma kada ka yi ɗã'a ga kãfirai da munãfukai.",
+    "Lalle Allah Ya kasance Mai ilmi ga kõme, Mai hikima a cikin halittarSa da umurninSa da gudanar da al'amarinSa."
+   ],
+   "text": "Yã kai Annabi, ka dawwama a kan bin Allah da taƙawa ta hanyar aiki da umurninSa da nisantar abin da Ya haramta, kuma mũminai su yi koyi da kai; dõmin su sun fi ka bukãtar haka, kuma kada ka yi ɗã'a ga kãfirai da munãfukai. Lalle Allah Ya kasance Mai ilmi ga kõme, Mai hikima a cikin halittarSa da umurninSa da gudanar da al'amarinSa.",
+   "backSentences": [
+    "O Prophet, remain upon obeying Allah with taqwa by acting on His commands and avoiding what He has forbidden, and let the believers follow your example;",
+    "because they are more in need of that than you, and do not obey the disbelievers and the hypocrites.",
+    "Indeed Allah was Knowing of everything, Wise in His creation and His command and His management of affairs."
+   ],
+   "backTranslation": "O Prophet, remain upon obeying Allah with taqwa by acting on His commands and avoiding what He has forbidden, and let the believers follow your example; because they are more in need of that than you, and do not obey the disbelievers and the hypocrites. Indeed Allah was Knowing of everything, Wise in His creation and His command and His management of affairs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:2",
+   "ar": "واتبع ما يوحى إليك من ربك من القرآن والسنة، إن الله مطَّلِع على كل ما تعملون ومجازيكم به، لا يخفى عليه شيء من ذلك.",
+   "sentences": [
+    "(wa-ttabi' ma yuha ilayka min rabbika) – ka bi abin da aka yi wahayi da shi zuwa gare ka daga Ubangijinka – wato Alƙur'ãni da Sunna, lalle Allah Mai lura ne da dukan abin da kuke aikatãwa, kuma zai sãka muku da shi, bãbu wani abu daga haka da ke ɓõyuwa gare Shi."
+   ],
+   "text": "(wa-ttabi' ma yuha ilayka min rabbika) – ka bi abin da aka yi wahayi da shi zuwa gare ka daga Ubangijinka – wato Alƙur'ãni da Sunna, lalle Allah Mai lura ne da dukan abin da kuke aikatãwa, kuma zai sãka muku da shi, bãbu wani abu daga haka da ke ɓõyuwa gare Shi.",
+   "backSentences": [
+    "(wa-ttabi' ma yuha ilayka min rabbika) – follow what is revealed to you from your Lord – that is the Quran and the Sunnah, indeed Allah is Watchful over all that you do, and will recompense you for it, nothing of that is hidden from Him."
+   ],
+   "backTranslation": "(wa-ttabi' ma yuha ilayka min rabbika) – follow what is revealed to you from your Lord – that is the Quran and the Sunnah, indeed Allah is Watchful over all that you do, and will recompense you for it, nothing of that is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:2",
+     "ar": "واتبع ما يوحى إليك من ربك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:3",
+   "ar": "واعتمد على ربك، وفَوِّضْ جميع أمورك إليه، وحسبك به حافظًا لمن توكل عليه وأناب إليه.",
+   "sentences": [
+    "Ka dõgara ga Ubangijinka, kuma ka mayar da dukan al'amarinka gare Shi, kuma Ya isa Ya zama Mai tsaro ga wanda ya dõgara gare Shi kuma ya kõma gare Shi."
+   ],
+   "text": "Ka dõgara ga Ubangijinka, kuma ka mayar da dukan al'amarinka gare Shi, kuma Ya isa Ya zama Mai tsaro ga wanda ya dõgara gare Shi kuma ya kõma gare Shi.",
+   "backSentences": [
+    "Rely upon your Lord, and return all your affairs to Him, and He suffices as Guardian for whoever relies upon Him and turns back to Him."
+   ],
+   "backTranslation": "Rely upon your Lord, and return all your affairs to Him, and He suffices as Guardian for whoever relies upon Him and turns back to Him.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:4",
+   "ar": "ما جعل الله لأحد من البشر من قلبين في صدره، وما جعل زوجاتكم اللاتي تظاهرون منهن (في الحرمة) كحرمة أمهاتكم (والظهار أن يقول الرجل لامرأته: أنت عليَّ كظهر أمي، وقد كان هذا طلاقًا في الجاهلية، فبيَّن الله أن الزوجة لا تصير أُمًّا بحال) وما جعل الله الأولاد المتَبَنَّيْنَ أبناء في الشرع، بل إن الظهار والتبني لا حقيقة لهما في التحريم الأبدي، فلا تكون الزوجة المظاهَر منها كالأم في الحرمة، ولا يثبت النسب بالتبني من قول الشخص للدَّعِيِّ: هذا ابني، فهو كلام بالفم لا حقيقة له، ولا يُعتَدُّ به، والله سبحانه يقول الحق ويبيِّن لعباده سبيله، ويرشدهم إلى طريق الرشاد.",
+   "sentences": [
+    "Allah bai sanya wa kõwa daga mutãne zũciya biyu a cikin ƙirjinsa ba, kuma bai sanya mãtanku waɗanda kuke yin zihãri daga gare su (a cikin haramci) su zama kamar haramcin uwãyenku ba (zihãri shĩ ne mutum ya ce wa mãtarsa: Kin hau kaina kamar bayan mahaifiyata, kuma wannan ya kasance saki a zãmanin jãhiliyya, sai Allah Ya bayyana cẽwa mãtar aure bã ta zama uwa ta kõwane hãli ba), kuma bai sanya ɗiyan hankãkarku su zama ɗiyan gaske a cikin shari'a ba, sai dai zihãri da riƙon ɗan hankãka bã su da gaskiya a cikin haramci na har abada, sabõda haka mãtar da aka yi zihãri daga gare ta bã ta zama kamar uwa a cikin haramci, kuma nasaba bã ta tabbata da riƙon ɗan hankãka ta maganar mutum ga ɗan hankãka: Wannan ɗana ne, dõmin wannan magana ce ta baki bã ta da gaskiya, kuma bã a lissafa ta ba, kuma Allah – Mai tsarki – Yanã faɗar gaskiya, kuma Yanã bayyana wa bãyinSa hanyarSa, kuma Yanã shiryar da su zuwa hanyar ƙwarai."
+   ],
+   "text": "Allah bai sanya wa kõwa daga mutãne zũciya biyu a cikin ƙirjinsa ba, kuma bai sanya mãtanku waɗanda kuke yin zihãri daga gare su (a cikin haramci) su zama kamar haramcin uwãyenku ba (zihãri shĩ ne mutum ya ce wa mãtarsa: Kin hau kaina kamar bayan mahaifiyata, kuma wannan ya kasance saki a zãmanin jãhiliyya, sai Allah Ya bayyana cẽwa mãtar aure bã ta zama uwa ta kõwane hãli ba), kuma bai sanya ɗiyan hankãkarku su zama ɗiyan gaske a cikin shari'a ba, sai dai zihãri da riƙon ɗan hankãka bã su da gaskiya a cikin haramci na har abada, sabõda haka mãtar da aka yi zihãri daga gare ta bã ta zama kamar uwa a cikin haramci, kuma nasaba bã ta tabbata da riƙon ɗan hankãka ta maganar mutum ga ɗan hankãka: Wannan ɗana ne, dõmin wannan magana ce ta baki bã ta da gaskiya, kuma bã a lissafa ta ba, kuma Allah – Mai tsarki – Yanã faɗar gaskiya, kuma Yanã bayyana wa bãyinSa hanyarSa, kuma Yanã shiryar da su zuwa hanyar ƙwarai.",
+   "backSentences": [
+    "Allah has not made for anyone among people two hearts within his chest, and has not made your wives whom you declare zihar against (in prohibition) to be like the prohibition of your mothers (zihar is when a man says to his wife: You are upon me like the back of my mother, and this was a divorce in the time of ignorance, so Allah made clear that a wife does not become a mother in any case), and has not made your adopted sons to be real sons in the law, rather zihar and taking an adopted son have no reality in the permanent prohibition, so the wife against whom zihar was declared does not become like a mother in prohibition, and lineage is not established by taking an adopted son through a person's saying to the adopted son: This is my son, for this is a saying of the mouth with no reality, and it is not counted, and Allah – the Glorified – speaks the truth, and makes clear to His servants His way, and guides them to the right way."
+   ],
+   "backTranslation": "Allah has not made for anyone among people two hearts within his chest, and has not made your wives whom you declare zihar against (in prohibition) to be like the prohibition of your mothers (zihar is when a man says to his wife: You are upon me like the back of my mother, and this was a divorce in the time of ignorance, so Allah made clear that a wife does not become a mother in any case), and has not made your adopted sons to be real sons in the law, rather zihar and taking an adopted son have no reality in the permanent prohibition, so the wife against whom zihar was declared does not become like a mother in prohibition, and lineage is not established by taking an adopted son through a person's saying to the adopted son: This is my son, for this is a saying of the mouth with no reality, and it is not counted, and Allah – the Glorified – speaks the truth, and makes clear to His servants His way, and guides them to the right way.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:5",
+   "ar": "انسبوا أدعياءكم لآبائهم، هو أعدل وأقوم عند الله، فإن لم تعلموا آباءهم الحقيقيين فادعوهم إذًا بأخوَّة الدين التي تجمعكم بهم، فإنهم إخوانكم في الدين ومواليكم فيه، وليس عليكم إثم فيما وقعتم فيه من خطأ لم تتعمدوه، وإنما يؤاخذكم الله إذا تعمدتم ذلك. وكان الله غفورًا لمن أخطأ، رحيمًا لمن تاب من ذنبه.",
+   "sentences": [
+    "Ku kira ɗiyan hankãkarku ga ubanninsu, wannan shĩ ne mafi ãdalci kuma mafi daidai ('inda llahi fa-in lam ta'lamu aba'ahum) – a wurin Allah, to, idan ba ku san ubanninsu na gaskiya ba –, sai ku kira su da 'yan uwanku ga addini wanda ya tãra ku da su, dõmin su 'yan uwanku ne ga addini kuma dĩmajojinku ne a cikinsa, kuma bãbu laifi a gare ku ga abin da kuka yi kuskure a cikinsa wanda ba ku ganganta ba, kuma Allah yanã kama ku ne kawai idan kun ganganta haka.",
+    "Kuma Allah Yã kasance Mai gãfara ga wanda ya yi kuskure, Mai jin ƙai ga wanda ya tũba daga zunubinsa."
+   ],
+   "text": "Ku kira ɗiyan hankãkarku ga ubanninsu, wannan shĩ ne mafi ãdalci kuma mafi daidai ('inda llahi fa-in lam ta'lamu aba'ahum) – a wurin Allah, to, idan ba ku san ubanninsu na gaskiya ba –, sai ku kira su da 'yan uwanku ga addini wanda ya tãra ku da su, dõmin su 'yan uwanku ne ga addini kuma dĩmajojinku ne a cikinsa, kuma bãbu laifi a gare ku ga abin da kuka yi kuskure a cikinsa wanda ba ku ganganta ba, kuma Allah yanã kama ku ne kawai idan kun ganganta haka. Kuma Allah Yã kasance Mai gãfara ga wanda ya yi kuskure, Mai jin ƙai ga wanda ya tũba daga zunubinsa.",
+   "backSentences": [
+    "Call your adopted sons to their fathers, that is more just and more correct ('inda llahi fa-in lam ta'lamu aba'ahum) – with Allah, so if you do not know their real fathers –, then call them by your brothers in religion which unites you with them, for they are your brothers in religion and your clients in it, and there is no blame upon you in what you did by mistake which you did not intend, and Allah takes you to account only if you intend that.",
+    "And Allah was Forgiving to whoever erred, Merciful to whoever repented of his sin."
+   ],
+   "backTranslation": "Call your adopted sons to their fathers, that is more just and more correct ('inda llahi fa-in lam ta'lamu aba'ahum) – with Allah, so if you do not know their real fathers –, then call them by your brothers in religion which unites you with them, for they are your brothers in religion and your clients in it, and there is no blame upon you in what you did by mistake which you did not intend, and Allah takes you to account only if you intend that. And Allah was Forgiving to whoever erred, Merciful to whoever repented of his sin.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:5",
+     "ar": "عند الله، فإن لم تعلموا آباءهم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:7",
+   "ar": "واذكر -أيها النبي- حين أخذنا من النبيين العهد المؤكد بتبليغ الرسالة، وأخذنا الميثاق منك ومن نوح وإبراهيم وموسى وعيسى ابن مريم (وهم أولو العزم من الرسل على المشهور)، وأخذنا منهم عهدًا مؤكدًا بتبليغ الرسالة وأداء الأمانة، وأن يُصَدِّق بعضهم بعضًا.",
+   "sentences": [
+    "Kuma ka tuna – yã kai Annabi – a lõkacin da Muka riƙi alkawari mai kauri daga Annabãwa a kan iyar da Manzanci, kuma Muka riƙi alkawari (minka wa-min nuhin wa-ibrahima wa-musa wa-'isa bni maryama) – daga gare ka, kuma daga Nũhu da Ibrãhĩm da Mũsa da kuma Ĩsã ɗan Maryama – (waɗannan su ne mãsu ƙarfin niyya daga Manzanni bisa ga sananne), kuma Muka riƙi daga gare su alkawari mai kauri a kan iyar da Manzanci da cika amãna, kuma su gaskata jũna."
+   ],
+   "text": "Kuma ka tuna – yã kai Annabi – a lõkacin da Muka riƙi alkawari mai kauri daga Annabãwa a kan iyar da Manzanci, kuma Muka riƙi alkawari (minka wa-min nuhin wa-ibrahima wa-musa wa-'isa bni maryama) – daga gare ka, kuma daga Nũhu da Ibrãhĩm da Mũsa da kuma Ĩsã ɗan Maryama – (waɗannan su ne mãsu ƙarfin niyya daga Manzanni bisa ga sananne), kuma Muka riƙi daga gare su alkawari mai kauri a kan iyar da Manzanci da cika amãna, kuma su gaskata jũna.",
+   "backSentences": [
+    "And remember – O Prophet – when We took from the prophets the firm covenant to convey the message, and We took the covenant (minka wa-min nuhin wa-ibrahima wa-musa wa-'isa bni maryama) – from you, and from Nuh and Ibrahim and Musa and 'Isa son of Maryam – (these are the people of firm resolve among the messengers according to the well-known view), and We took from them a firm covenant to convey the message and fulfil the trust, and that they confirm one another."
+   ],
+   "backTranslation": "And remember – O Prophet – when We took from the prophets the firm covenant to convey the message, and We took the covenant (minka wa-min nuhin wa-ibrahima wa-musa wa-'isa bni maryama) – from you, and from Nuh and Ibrahim and Musa and 'Isa son of Maryam – (these are the people of firm resolve among the messengers according to the well-known view), and We took from them a firm covenant to convey the message and fulfil the trust, and that they confirm one another.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.isa",
+    "m.musa",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:7",
+     "ar": "منك ومن نوح وإبراهيم وموسى وعيسى ابن مريم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:8",
+   "ar": "(أخذ الله ذلك العهد من أولئك الرسل) ليسأل المرسلين عمَّا أجابتهم به أممهم، فيجزي الله المؤمنين الجنة، وأعد للكافرين يوم القيامة عذابًا شديدًا في جهنم.",
+   "sentences": [
+    "(Allah Ya riƙi wannan alkawari daga waɗannan Manzanni) dõmin Ya tambayi Manzanni game da abin da kõwace al'umma ta amsa musu da shi, sai Allah Ya sãka wa mũminai da Aljanna, kuma Ya yi tattalin azãba mai tsanani ga kãfirai a Rãnar Ƙiyãma a cikin Jahannama."
+   ],
+   "text": "(Allah Ya riƙi wannan alkawari daga waɗannan Manzanni) dõmin Ya tambayi Manzanni game da abin da kõwace al'umma ta amsa musu da shi, sai Allah Ya sãka wa mũminai da Aljanna, kuma Ya yi tattalin azãba mai tsanani ga kãfirai a Rãnar Ƙiyãma a cikin Jahannama.",
+   "backSentences": [
+    "(Allah took that covenant from those messengers) so that He may ask the messengers about what their nations answered them with, so Allah rewards the believers with Paradise, and has prepared a severe punishment for the disbelievers on the Day of Resurrection in Hell."
+   ],
+   "backTranslation": "(Allah took that covenant from those messengers) so that He may ask the messengers about what their nations answered them with, so Allah rewards the believers with Paradise, and has prepared a severe punishment for the disbelievers on the Day of Resurrection in Hell.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.jannah",
+    "m.kuffar",
+    "m.muminun",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:9",
+   "ar": "يا معشر المؤمنين اذكروا نعمة الله تعالى التي أنعمها عليكم في \"المدينة\" أيام غزوة الأحزاب -وهي غزوة الخندق-، حين اجتمع عليكم المشركون من خارج \"المدينة\"، واليهود والمنافقون من \"المدينة\" وما حولها، فأحاطوا بكم، فأرسلنا على الأحزاب ريحًا شديدة اقتلعت خيامهم ورمت قدورهم، وأرسلنا ملائكة من السماء لم تروها، فوقع الرعب في قلوبهم. وكان الله بما تعملون بصيرًا، لا يخفى عليه من ذلك شيء.",
+   "sentences": [
+    "Yã ku jama'ar mũminai, ku tuna ni'imar Allah Maɗaukaki wadda Ya ni'imta ku da ita a Madĩna a kwanakin yãƙin Ahzãb – shĩ ne yãƙin rami –, a lõkacin da mushirikai suka tãru a kanku daga wajen Madĩna, tãre da Yahũdawa da munãfukai daga Madĩna da kewayenta, sai suka kewaye ku, sai Muka aika iskã mai tsanani a kan Ahzãb wadda ta tumɓuke tanti nãsu kuma ta kife tukwãne nãsu, kuma Muka aika mala'iku daga sama waɗanda ba ku gani ba, sai tsõro ya fãɗa a cikin zukãtansu.",
+    "Kuma Allah Yã kasance Mai gani ga abin da kuke aikatãwa, bãbu wani abu daga haka da ke ɓõyuwa gare Shi."
+   ],
+   "text": "Yã ku jama'ar mũminai, ku tuna ni'imar Allah Maɗaukaki wadda Ya ni'imta ku da ita a Madĩna a kwanakin yãƙin Ahzãb – shĩ ne yãƙin rami –, a lõkacin da mushirikai suka tãru a kanku daga wajen Madĩna, tãre da Yahũdawa da munãfukai daga Madĩna da kewayenta, sai suka kewaye ku, sai Muka aika iskã mai tsanani a kan Ahzãb wadda ta tumɓuke tanti nãsu kuma ta kife tukwãne nãsu, kuma Muka aika mala'iku daga sama waɗanda ba ku gani ba, sai tsõro ya fãɗa a cikin zukãtansu. Kuma Allah Yã kasance Mai gani ga abin da kuke aikatãwa, bãbu wani abu daga haka da ke ɓõyuwa gare Shi.",
+   "backSentences": [
+    "O company of believers, remember the favour of Allah the Exalted which He bestowed upon you in Madinah in the days of the battle of al-Ahzab – it is the battle of the trench –, when the polytheists gathered against you from outside Madinah, along with the Jews and the hypocrites from Madinah and its surroundings, and they surrounded you, so We sent upon the confederates a violent wind which uprooted their tents and overturned their cooking pots, and We sent angels from the sky which you did not see, so fear fell into their hearts.",
+    "And Allah was Seeing of what you do, nothing of that is hidden from Him."
+   ],
+   "backTranslation": "O company of believers, remember the favour of Allah the Exalted which He bestowed upon you in Madinah in the days of the battle of al-Ahzab – it is the battle of the trench –, when the polytheists gathered against you from outside Madinah, along with the Jews and the hypocrites from Madinah and its surroundings, and they surrounded you, so We sent upon the confederates a violent wind which uprooted their tents and overturned their cooking pots, and We sent angels from the sky which you did not see, so fear fell into their hearts. And Allah was Seeing of what you do, nothing of that is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:10",
+   "ar": "اذكروا إذ جاؤوكم مِن فوقكم من أعلى الوادي من جهة المشرق، ومن أسفل منكم من بطن الوادي من جهة المغرب، وإذ شخصت الأبصار من شدة الحَيْرة والدهشة، وبلغت القلوب الحناجر من شدة الرعب، وغلب اليأس المنافقين، وكثرت الأقاويل، وتظنون بالله الظنون السيئة أنه لا ينصر دينه، ولا يعلي كلمته.",
+   "sentences": [
+    "Ku tuna a lõkacin da suka zo muku daga samanku, daga saman rãfi ta wajen gabas, kuma daga ƙasa daga gare ku, daga cikin rãfi ta wajen yamma, kuma a lõkacin da gannai suka karkata sabõda tsananin ruɗewar hankali da mamaki, kuma zukãta suka kai ga maƙõsai sabõda tsananin tsõro, kuma yanke kauna ta rinjayi munãfukai, kuma maganganu suka yawaita, kuma kunã yin zaton miyãgun zace-zace game da Allah cẽwa bã zã Ya taimaki addininSa ba, kuma bã zã Ya ɗaukaka kalmarSa ba."
+   ],
+   "text": "Ku tuna a lõkacin da suka zo muku daga samanku, daga saman rãfi ta wajen gabas, kuma daga ƙasa daga gare ku, daga cikin rãfi ta wajen yamma, kuma a lõkacin da gannai suka karkata sabõda tsananin ruɗewar hankali da mamaki, kuma zukãta suka kai ga maƙõsai sabõda tsananin tsõro, kuma yanke kauna ta rinjayi munãfukai, kuma maganganu suka yawaita, kuma kunã yin zaton miyãgun zace-zace game da Allah cẽwa bã zã Ya taimaki addininSa ba, kuma bã zã Ya ɗaukaka kalmarSa ba.",
+   "backSentences": [
+    "Remember when they came to you from above you, from the upper part of the valley on the east side, and from below you, from the bottom of the valley on the west side, and when the eyes turned away from the intensity of bewilderment and astonishment, and the hearts reached the throats from the intensity of fear, and despair overcame the hypocrites, and sayings multiplied, and you think evil thoughts about Allah, that He will not help His religion and will not exalt His word."
+   ],
+   "backTranslation": "Remember when they came to you from above you, from the upper part of the valley on the east side, and from below you, from the bottom of the valley on the west side, and when the eyes turned away from the intensity of bewilderment and astonishment, and the hearts reached the throats from the intensity of fear, and despair overcame the hypocrites, and sayings multiplied, and you think evil thoughts about Allah, that He will not help His religion and will not exalt His word.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:11",
+   "ar": "في ذلك الموقف العصيب اختُبر إيمان المؤمنين ومُحِّص القوم، وعُرف المؤمن من المنافق، واضطربوا اضطرابًا شديدًا بالخوف والقلق؛ ليتبين إيمانهم ويزيد يقينهم.",
+   "sentences": [
+    "A cikin wannan hãli mai tsanani aka jarrabi ĩmãnin mũminai, aka tace mutãne, aka san mũmini daga munãfuki, kuma suka girgiza girgiza mai tsanani sabõda tsõro da damuwa;",
+    "dõmin ĩmãninsu ya bayyana kuma yaƙini ya ƙaru a gare su."
+   ],
+   "text": "A cikin wannan hãli mai tsanani aka jarrabi ĩmãnin mũminai, aka tace mutãne, aka san mũmini daga munãfuki, kuma suka girgiza girgiza mai tsanani sabõda tsõro da damuwa; dõmin ĩmãninsu ya bayyana kuma yaƙini ya ƙaru a gare su.",
+   "backSentences": [
+    "In that critical situation the faith of the believers was tested and the people were sifted, and the believer was known from the hypocrite, and they were shaken severely by fear and anxiety;",
+    "so that their faith would become clear and their certainty would increase."
+   ],
+   "backTranslation": "In that critical situation the faith of the believers was tested and the people were sifted, and the believer was known from the hypocrite, and they were shaken severely by fear and anxiety; so that their faith would become clear and their certainty would increase.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:12",
+   "ar": "وإذ يقول المنافقون والذين في قلوبهم شك، وهم ضعفاء الإيمان: ما وعدنا الله ورسوله من النصر والتمكين إلا باطلا من القول وغرورًا، فلا تصدقوه.",
+   "sentences": [
+    "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) – a lõkacin da munãfukai da waɗanda akwai shakka a cikin zukãtansu ke cẽwa –, kuma sũ rãunanan ĩmãni ne: Allah da ManzonSa ba su yi mana wa'adin nasara da mulki ba fãce maganar ƙarya da rũɗi, sabõda haka kada ku gaskata shi."
+   ],
+   "text": "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) – a lõkacin da munãfukai da waɗanda akwai shakka a cikin zukãtansu ke cẽwa –, kuma sũ rãunanan ĩmãni ne: Allah da ManzonSa ba su yi mana wa'adin nasara da mulki ba fãce maganar ƙarya da rũɗi, sabõda haka kada ku gaskata shi.",
+   "backSentences": [
+    "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) – when the hypocrites and those in whose hearts there is doubt say –, and they are weak in faith: Allah and His Messenger have promised us nothing of victory and establishment except false speech and delusion, so do not believe it."
+   ],
+   "backTranslation": "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) – when the hypocrites and those in whose hearts there is doubt say –, and they are weak in faith: Allah and His Messenger have promised us nothing of victory and establishment except false speech and delusion, so do not believe it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:12",
+     "ar": "وإذ يقول المنافقون والذين في قلوبهم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:14",
+   "ar": "ولو دخل جيش الأحزاب \"المدينة\" من جوانبها، ثم سئل هؤلاء المنافقون الشرك بالله والرجوع عن الإسلام، لأجابوا إلى ذلك مبادرين، وما تأخروا عن الشرك إلا يسيرًا.",
+   "sentences": [
+    "Kuma dã rundunõnin Ahzãb sun shiga Madĩna daga sasanninta, sa'an nan aka tambayi waɗannan munãfukai shirka da Allah da komãwa daga Musulunci, lalle dã sun amsa haka sunã gaggãwa, kuma dã ba su yi jinkirin shirka ba fãce kaɗan."
+   ],
+   "text": "Kuma dã rundunõnin Ahzãb sun shiga Madĩna daga sasanninta, sa'an nan aka tambayi waɗannan munãfukai shirka da Allah da komãwa daga Musulunci, lalle dã sun amsa haka sunã gaggãwa, kuma dã ba su yi jinkirin shirka ba fãce kaɗan.",
+   "backSentences": [
+    "And if the armies of the confederates had entered Madinah from its sides, then these hypocrites had been asked for shirk with Allah and turning back from Islam, they would have answered that hastening, and they would not have delayed the shirk except a little."
+   ],
+   "backTranslation": "And if the armies of the confederates had entered Madinah from its sides, then these hypocrites had been asked for shirk with Allah and turning back from Islam, they would have answered that hastening, and they would not have delayed the shirk except a little.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:15",
+   "ar": "ولقد كان هؤلاء المنافقون عاهدوا الله على يد رسوله من قبل غزوة الخندق، لا يفرُّون إن شهدوا الحرب، ولا يتأخرون إذا دعوا إلى الجهاد، ولكنهم خانوا عهدهم، وسيحاسبهم الله على ذلك، ويسألهم عن ذلك العهد، وكان عهد الله مسؤولا عنه، محاسَبًا عليه.",
+   "sentences": [
+    "Kuma lalle waɗannan munãfukai sun yi wa Allah alkawari a hannun ManzonSa a gabãnin yãƙin rami, cẽwa bã zã su gudu ba idan sun halarci yãƙi, kuma bã zã su yi jinkiri ba idan aka kira su zuwa jihãdi, amma suka ci amanar alkawarinsu, kuma Allah zai yi musu hisãbi a kan haka, kuma zai tambaye su game da wannan alkawari, kuma alkawarin Allah ya kasance abin tambaya, abin yin hisãbi a kansa."
+   ],
+   "text": "Kuma lalle waɗannan munãfukai sun yi wa Allah alkawari a hannun ManzonSa a gabãnin yãƙin rami, cẽwa bã zã su gudu ba idan sun halarci yãƙi, kuma bã zã su yi jinkiri ba idan aka kira su zuwa jihãdi, amma suka ci amanar alkawarinsu, kuma Allah zai yi musu hisãbi a kan haka, kuma zai tambaye su game da wannan alkawari, kuma alkawarin Allah ya kasance abin tambaya, abin yin hisãbi a kansa.",
+   "backSentences": [
+    "And indeed these hypocrites had made a covenant with Allah at the hand of His Messenger before the battle of the trench, that they would not flee if they witnessed the war, and would not hold back when called to jihad, but they betrayed their covenant, and Allah will take them to account for that, and will ask them about that covenant, and the covenant of Allah was something asked about, something to be held to account for."
+   ],
+   "backTranslation": "And indeed these hypocrites had made a covenant with Allah at the hand of His Messenger before the battle of the trench, that they would not flee if they witnessed the war, and would not hold back when called to jihad, but they betrayed their covenant, and Allah will take them to account for that, and will ask them about that covenant, and the covenant of Allah was something asked about, something to be held to account for.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:16",
+   "ar": "قل -أيها النبي- لهؤلاء المنافقين: لن ينفعكم الفرار من المعركة خوفًا من الموت أو القتل؛ فإن ذلك لا يؤخر آجالكم، وإن فررتم فلن تتمتعوا في هذه الدنيا إلا بقدر أعماركم المحدودة، وهو زمن يسير جدًا بالنسبة إلى الآخرة.",
+   "sentences": [
+    "Ka ce – yã kai Annabi – ga waɗannan munãfukai: Gudu daga yãƙi sabõda tsõron mutuwa kõ kisa bã zai amfãne ku ba;",
+    "dõmin haka bã ya jinkirta lõkacin mutuwarku, kuma idan kun gudu bã zã ku ji dãɗi a cikin wannan dũniya ba fãce gwargwadon iyakar rãyuwarku, kuma shi lõkaci ne ƙarami ƙwarai idan aka kwatanta da Lãhira."
+   ],
+   "text": "Ka ce – yã kai Annabi – ga waɗannan munãfukai: Gudu daga yãƙi sabõda tsõron mutuwa kõ kisa bã zai amfãne ku ba; dõmin haka bã ya jinkirta lõkacin mutuwarku, kuma idan kun gudu bã zã ku ji dãɗi a cikin wannan dũniya ba fãce gwargwadon iyakar rãyuwarku, kuma shi lõkaci ne ƙarami ƙwarai idan aka kwatanta da Lãhira.",
+   "backSentences": [
+    "Say – O Prophet – to these hypocrites: Fleeing from the battle out of fear of death or killing will not benefit you;",
+    "for that does not delay your appointed times, and if you flee you will not enjoy this world except for the measure of your limited lives, and that is a very short time compared to the Hereafter."
+   ],
+   "backTranslation": "Say – O Prophet – to these hypocrites: Fleeing from the battle out of fear of death or killing will not benefit you; for that does not delay your appointed times, and if you flee you will not enjoy this world except for the measure of your limited lives, and that is a very short time compared to the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:17",
+   "ar": "قل -أيها النبي- لهم: مَن ذا الذي يمنعكم من الله، أو يجيركم مِن عذابه، إن أراد بكم سوءًا، أو أراد بكم رحمة، فإنه المعطي المانع الضارُّ النافع؟ ولا يجد هؤلاء المنافقون لهم من دون الله وليًّا يواليهم، ولا نصيرًا ينصرهم.",
+   "sentences": [
+    "Ka ce – yã kai Annabi – musu: Wãne ne wanda yake tsare ku daga Allah, kõ Ya kãre ku daga azãbarSa, (in arada bikum su'an aw arada bikum rahmatan) – idan Ya yi nufin wata cũta game da ku kõ Ya yi nufin rahama gare ku –, dõmin Shĩ ne Mai bãyarwa, Mai hanãwa, Mai cũtarwa, Mai amfãnarwa?",
+    "Kuma waɗannan munãfukai bã zã su sãmar wa kansu wani majiɓinci ba, banda Allah, wanda zai kula da su, kuma bã zã su sãmar wa kansu wani mataimaki wanda zai taimake su ba."
+   ],
+   "text": "Ka ce – yã kai Annabi – musu: Wãne ne wanda yake tsare ku daga Allah, kõ Ya kãre ku daga azãbarSa, (in arada bikum su'an aw arada bikum rahmatan) – idan Ya yi nufin wata cũta game da ku kõ Ya yi nufin rahama gare ku –, dõmin Shĩ ne Mai bãyarwa, Mai hanãwa, Mai cũtarwa, Mai amfãnarwa? Kuma waɗannan munãfukai bã zã su sãmar wa kansu wani majiɓinci ba, banda Allah, wanda zai kula da su, kuma bã zã su sãmar wa kansu wani mataimaki wanda zai taimake su ba.",
+   "backSentences": [
+    "Say – O Prophet – to them: Who is it that protects you from Allah, or shelters you from His punishment, (in arada bikum su'an aw arada bikum rahmatan) – if He intends harm for you or intends mercy for you –, for He is the Giver, the Withholder, the Harmer, the Benefiter?",
+    "And these hypocrites will not find for themselves any protector besides Allah who will take charge of them, and they will not find for themselves any helper who will help them."
+   ],
+   "backTranslation": "Say – O Prophet – to them: Who is it that protects you from Allah, or shelters you from His punishment, (in arada bikum su'an aw arada bikum rahmatan) – if He intends harm for you or intends mercy for you –, for He is the Giver, the Withholder, the Harmer, the Benefiter? And these hypocrites will not find for themselves any protector besides Allah who will take charge of them, and they will not find for themselves any helper who will help them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:17",
+     "ar": "إن أراد بكم سوءًا، أو أراد بكم رحمة"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:18",
+   "ar": "إن الله يعلم المثبطين عن الجهاد في سبيل الله، والقائلين لإخوانهم: تعالوا وانضموا إلينا، واتركوا محمدًا، فلا تشهدوا معه قتالا؛ فإنا نخاف عليكم الهلاك بهلاكه، وهم مع تخذيلهم هذا لا يأتون القتال إلا نادرًا؛ رياء وسمعة وخوف الفضيحة.",
+   "sentences": [
+    "Lalle Allah Ya san mãsu hana mutãne fita zuwa jihãdi a hanyar Allah, da mãsu cẽwa ga 'yan'uwansu: Ku zo wurinmu, kuma ku haɗu da mu, kuma ku bar Muhammadu, kada ku halarci yãƙi tãre da shi;",
+    "dõmin mũ munã jin tsõron halaka ta same ku da halakarsa, kuma sũ, tãre da wannan hanãwa da suke yi, bã su zuwa yãƙi fãce kaɗan;",
+    "sabõda riya da jin sũna da tsõron kunya."
+   ],
+   "text": "Lalle Allah Ya san mãsu hana mutãne fita zuwa jihãdi a hanyar Allah, da mãsu cẽwa ga 'yan'uwansu: Ku zo wurinmu, kuma ku haɗu da mu, kuma ku bar Muhammadu, kada ku halarci yãƙi tãre da shi; dõmin mũ munã jin tsõron halaka ta same ku da halakarsa, kuma sũ, tãre da wannan hanãwa da suke yi, bã su zuwa yãƙi fãce kaɗan; sabõda riya da jin sũna da tsõron kunya.",
+   "backSentences": [
+    "Indeed Allah knows those who hinder from jihad in the way of Allah, and those who say to their brothers: Come to us and join us, and leave Muhammad, do not witness fighting with him;",
+    "for we fear destruction will befall you with his destruction, and they, with this discouraging of theirs, do not come to fight except rarely;",
+    "out of showing off and seeking reputation and fear of disgrace."
+   ],
+   "backTranslation": "Indeed Allah knows those who hinder from jihad in the way of Allah, and those who say to their brothers: Come to us and join us, and leave Muhammad, do not witness fighting with him; for we fear destruction will befall you with his destruction, and they, with this discouraging of theirs, do not come to fight except rarely; out of showing off and seeking reputation and fear of disgrace.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:19",
+   "ar": "بُخَلاء عليكم -أيها المؤمنون- بالمال والنفس والجهد والمودة لما في نفوسهم من العداوة والحقد؛ حبًا في الحياة وكراهة للموت، فإذا حضر القتال خافوا الهلاك ورأيتهم ينظرون إليك، تدور أعينهم لذهاب عقولهم؛ خوفًا من القتل وفرارًا منه كدوران عين مَن حضره الموت، فإذا انتهت الحرب وذهب الرعب رموكم بألسنة حداد مؤذية، وتراهم عند قسمة الغنائم بخلاء وحسدة، أولئك لم يؤمنوا بقلوبهم، فأذهب الله ثواب أعمالهم، وكان ذلك على الله يسيرًا.",
+   "sentences": [
+    "Sunã mãsu rõwa gare ku – yã ku mũminai – da dũkiya da rai da ƙoƙari da ƙauna, sabõda abin da ke a cikin zukãtansu na ƙiyayya da ƙullata;",
+    "sabõda son rãyuwa da ƙin mutuwa, sa'an nan idan yãƙi ya halarta sai su ji tsõron halaka, kuma ka gan su sunã kallo zuwa gare ka, idãnunsu sunã kẽwaya sabõda ɓacẽwar hankulansu;",
+    "sabõda tsõron kisa da gudunsa kamar jujjuyãwar idon wanda mutuwa ta halarce shi, sa'an nan idan yãƙi ya ƙare kuma tsõro ya tafi, sai su yi muku miyãgun maganganu da harsuna mãsu kaifi mãsu cũtarwa, kuma ka gan su a lõkacin rabon ganĩma sunã mãsu rõwa da hasada, waɗannan ba su yi ĩmãni da zukãtansu ba, kuma Allah Ya ɓãta lãdar (a'malahum wa-kana dhalika 'ala llahi yasira) – ayyukansu, kuma wannan ya kasance mai sauƙi ga Allah –."
+   ],
+   "text": "Sunã mãsu rõwa gare ku – yã ku mũminai – da dũkiya da rai da ƙoƙari da ƙauna, sabõda abin da ke a cikin zukãtansu na ƙiyayya da ƙullata; sabõda son rãyuwa da ƙin mutuwa, sa'an nan idan yãƙi ya halarta sai su ji tsõron halaka, kuma ka gan su sunã kallo zuwa gare ka, idãnunsu sunã kẽwaya sabõda ɓacẽwar hankulansu; sabõda tsõron kisa da gudunsa kamar jujjuyãwar idon wanda mutuwa ta halarce shi, sa'an nan idan yãƙi ya ƙare kuma tsõro ya tafi, sai su yi muku miyãgun maganganu da harsuna mãsu kaifi mãsu cũtarwa, kuma ka gan su a lõkacin rabon ganĩma sunã mãsu rõwa da hasada, waɗannan ba su yi ĩmãni da zukãtansu ba, kuma Allah Ya ɓãta lãdar (a'malahum wa-kana dhalika 'ala llahi yasira) – ayyukansu, kuma wannan ya kasance mai sauƙi ga Allah –.",
+   "backSentences": [
+    "They are miserly toward you – O believers – with wealth and self and effort and affection, because of the enmity and hatred in their hearts;",
+    "out of love of life and dislike of death, then when fighting arrives they fear destruction, and you see them looking at you, their eyes revolving because of the loss of their minds;",
+    "out of fear of being killed and fleeing from it like the revolving of the eye of one whom death has come to, then when the war ends and the terror is gone they lash you with sharp, hurtful tongues, and you see them at the division of the spoils miserly and envious, those did not believe with their hearts, and Allah has made void the reward of (a'malahum wa-kana dhalika 'ala llahi yasira) – their deeds, and that was easy for Allah –."
+   ],
+   "backTranslation": "They are miserly toward you – O believers – with wealth and self and effort and affection, because of the enmity and hatred in their hearts; out of love of life and dislike of death, then when fighting arrives they fear destruction, and you see them looking at you, their eyes revolving because of the loss of their minds; out of fear of being killed and fleeing from it like the revolving of the eye of one whom death has come to, then when the war ends and the terror is gone they lash you with sharp, hurtful tongues, and you see them at the division of the spoils miserly and envious, those did not believe with their hearts, and Allah has made void the reward of (a'malahum wa-kana dhalika 'ala llahi yasira) – their deeds, and that was easy for Allah –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:19",
+     "ar": "أعمالهم، وكان ذلك على الله يسيرًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:20",
+   "ar": "يظن المنافقون أن الأحزاب الذين هزمهم الله تعالى شر هزيمة لم يذهبوا؛ ذلك من شدة الخوف والجبن، ولو عاد الأحزاب إلى \"المدينة\" لتمنَّى أولئك المنافقون أنهم كانوا غائبين عن \"المدينة\" بين أعراب البادية، يستخبرون عن أخباركم ويسألون عن أنبائكم، ولو كانوا فيكم ما قاتلوا معكم إلا قليلا لكثرة جبنهم وذلتهم وضعف يقينهم.",
+   "sentences": [
+    "Munãfukai sunã zaton Ahzãb, waɗanda Allah Maɗaukaki Ya rinjãye su rinjãya mafi muni, ba su tafi ba;",
+    "wannan daga tsananin tsõro da raunin zũciya ne, kuma dã Ahzãb sun kõma Madĩna, lalle dã waɗannan munãfukai sun yi gũrin dã sun kasance ba su a Madĩna, a cikin ƙauyãwa na karkara, sunã neman lãbãranku (wa-yas'aluna 'an anba'ikum wa-law kanu fikum ma qatalu) – sunã tambayar lãbãranku. Kuma kõ dã sun kasance a cikinku, bã zã su yi yãƙi tãre da ku ba –, fãce kaɗan, sabõda yawan tsõronsu da wulãƙanci da raunin yaƙini."
+   ],
+   "text": "Munãfukai sunã zaton Ahzãb, waɗanda Allah Maɗaukaki Ya rinjãye su rinjãya mafi muni, ba su tafi ba; wannan daga tsananin tsõro da raunin zũciya ne, kuma dã Ahzãb sun kõma Madĩna, lalle dã waɗannan munãfukai sun yi gũrin dã sun kasance ba su a Madĩna, a cikin ƙauyãwa na karkara, sunã neman lãbãranku (wa-yas'aluna 'an anba'ikum wa-law kanu fikum ma qatalu) – sunã tambayar lãbãranku. Kuma kõ dã sun kasance a cikinku, bã zã su yi yãƙi tãre da ku ba –, fãce kaɗan, sabõda yawan tsõronsu da wulãƙanci da raunin yaƙini.",
+   "backSentences": [
+    "The hypocrites think that the confederates, whom Allah the Exalted defeated with the worst defeat, have not gone;",
+    "that is from the intensity of fear and weakness of heart, and if the confederates returned to Madinah, those hypocrites would wish that they were absent from Madinah among the Bedouins of the desert, seeking news of you (wa-yas'aluna 'an anba'ikum wa-law kanu fikum ma qatalu) – asking about your news. And even if they were among you, they would not fight with you –, except a little, because of the abundance of their fear and their abasement and weakness of their certainty."
+   ],
+   "backTranslation": "The hypocrites think that the confederates, whom Allah the Exalted defeated with the worst defeat, have not gone; that is from the intensity of fear and weakness of heart, and if the confederates returned to Madinah, those hypocrites would wish that they were absent from Madinah among the Bedouins of the desert, seeking news of you (wa-yas'aluna 'an anba'ikum wa-law kanu fikum ma qatalu) – asking about your news. And even if they were among you, they would not fight with you –, except a little, because of the abundance of their fear and their abasement and weakness of their certainty.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:20",
+     "ar": "ويسألون عن أنبائكم، ولو كانوا فيكم ما قاتلوا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:21",
+   "ar": "لقد كان لكم -أيها المؤمنون- في أقوال رسول الله صلى الله عليه وسلم وأفعاله وأحواله قدوة حسنة تتأسون بها، فالزموا سنته، فإنما يسلكها ويتأسى بها مَن كان يرجو الله واليوم الآخر، وأكثرَ مِن ذكر الله واستغفاره، وشكره في كل حال.",
+   "sentences": [
+    "Lalle abin kõyi mai kyau ya kasance gare ku – yã ku mũminai – a cikin maganganun Manzon Allah ﷺ da ayyukansa da halayensa, wanda kuke yin kõyi da shi, sabõda haka ku riƙi sunnarsa, dõmin wanda yake fãtan rahamar Allah da Rãnar Lãhira ne kawai yake bin hanyarta kuma yake yin kõyi da ita, kuma ya yawaita ambaton Allah da neman gãfararSa da gõdẽwa gare Shi a kõwane hãli."
+   ],
+   "text": "Lalle abin kõyi mai kyau ya kasance gare ku – yã ku mũminai – a cikin maganganun Manzon Allah ﷺ da ayyukansa da halayensa, wanda kuke yin kõyi da shi, sabõda haka ku riƙi sunnarsa, dõmin wanda yake fãtan rahamar Allah da Rãnar Lãhira ne kawai yake bin hanyarta kuma yake yin kõyi da ita, kuma ya yawaita ambaton Allah da neman gãfararSa da gõdẽwa gare Shi a kõwane hãli.",
+   "backSentences": [
+    "Indeed there was for you – O believers – in the sayings of the Messenger of Allah ﷺ and his deeds and his states a good example which you follow, so hold to his Sunnah, for only one who hopes for the mercy of Allah and the Last Day follows its path and takes it as an example, and who remembers Allah much and seeks His forgiveness and thanks Him in every state."
+   ],
+   "backTranslation": "Indeed there was for you – O believers – in the sayings of the Messenger of Allah ﷺ and his deeds and his states a good example which you follow, so hold to his Sunnah, for only one who hopes for the mercy of Allah and the Last Day follows its path and takes it as an example, and who remembers Allah much and seeks His forgiveness and thanks Him in every state.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:22",
+   "ar": "ولمَّا شاهد المؤمنون الأحزاب الذين تحزَّبوا حول \"المدينة\" وأحاطوا بها، تذكروا أن موعد النصر قد قرب، فقالوا: هذا ما وعدنا الله ورسوله، من الابتلاء والمحنة والنصر، فأنجز الله وعده، وصدق رسوله فيما بشَّر به، وما زادهم النظر إلى الأحزاب إلا إيمانًا بالله وتسليمًا لقضائه وانقيادًا لأمره.",
+   "sentences": [
+    "Kuma a lõkacin da mũminai suka ga Ahzãb waɗanda suka tãru a kewayen Madĩna kuma suka kewaye ta, sai suka tuna cẽwa lõkacin nasara yã kusa, (fa-qalu hadha ma wa'adana llahu wa-rasuluhu) – sai suka ce: Wannan ne abin da Allah da ManzonSa suka yi mana wa'adi –, na jarrabãwa da fitina da nasara, sai Allah Ya cika wa'adinSa, kuma ManzonSa ya yi gaskiya a cikin abin da ya yi bushãra da shi, kuma kallon Ahzãb bai ƙãra musu kõme ba fãce ĩmãni da Allah da sallamãwa ga hukuncinSa da biyayya ga umurninSa."
+   ],
+   "text": "Kuma a lõkacin da mũminai suka ga Ahzãb waɗanda suka tãru a kewayen Madĩna kuma suka kewaye ta, sai suka tuna cẽwa lõkacin nasara yã kusa, (fa-qalu hadha ma wa'adana llahu wa-rasuluhu) – sai suka ce: Wannan ne abin da Allah da ManzonSa suka yi mana wa'adi –, na jarrabãwa da fitina da nasara, sai Allah Ya cika wa'adinSa, kuma ManzonSa ya yi gaskiya a cikin abin da ya yi bushãra da shi, kuma kallon Ahzãb bai ƙãra musu kõme ba fãce ĩmãni da Allah da sallamãwa ga hukuncinSa da biyayya ga umurninSa.",
+   "backSentences": [
+    "And when the believers saw the confederates who had gathered around Madinah and surrounded it, they remembered that the time of victory had drawn near, (fa-qalu hadha ma wa'adana llahu wa-rasuluhu) – so they said: This is what Allah and His Messenger promised us –, of trial and hardship and victory, so Allah fulfilled His promise, and His Messenger was truthful in what he gave glad tidings of, and looking at the confederates increased them in nothing except faith in Allah and submission to His decree and obedience to His command."
+   ],
+   "backTranslation": "And when the believers saw the confederates who had gathered around Madinah and surrounded it, they remembered that the time of victory had drawn near, (fa-qalu hadha ma wa'adana llahu wa-rasuluhu) – so they said: This is what Allah and His Messenger promised us –, of trial and hardship and victory, so Allah fulfilled His promise, and His Messenger was truthful in what he gave glad tidings of, and looking at the confederates increased them in nothing except faith in Allah and submission to His decree and obedience to His command.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:22",
+     "ar": "فقالوا: هذا ما وعدنا الله ورسوله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:24",
+   "ar": "ليثيب الله أهل الصدق بسبب صدقهم وبلائهم وهم المؤمنون، ويعذب المنافقين إن شاء تعذيبهم، بأن لا يوفقهم للتوبة النصوح قبل الموت، فيموتوا على الكفر، فيستوجبوا النار، أو يتوب عليهم بأن يوفقهم للتوبة والإنابة، إن الله كان غفورًا لذنوب المسرفين على أنفسهم إذا تابوا، رحيمًا بهم؛ حيث وفقهم للتوبة النصوح.",
+   "sentences": [
+    "Dõmin Allah Ya sãka wa mãsu gaskiya sabõda gaskiyarsu da jarrabãwa da aka yi musu, sũ ne mũminai, kuma Ya azabta munãfukai idan Ya so azabta su, ta hanyar bã Ya ba su dacẽwa ga tũba ta gaskiya a gabãnin mutuwa, sai su mutu a kan kãfirci, sai su cancanci wuta, kõ kuma Ya karɓi tũba a kansu ta hanyar ba su dacẽwa ga tũba da kõmãwa, lalle Allah Ya kasance Mai gãfara ga zunuban waɗanda suka yi ɓarna a kan rãyukansu idan sun tũba, Mai jin ƙai a gare su;",
+    "dõmin Ya ba su dacẽwa ga tũba ta gaskiya."
+   ],
+   "text": "Dõmin Allah Ya sãka wa mãsu gaskiya sabõda gaskiyarsu da jarrabãwa da aka yi musu, sũ ne mũminai, kuma Ya azabta munãfukai idan Ya so azabta su, ta hanyar bã Ya ba su dacẽwa ga tũba ta gaskiya a gabãnin mutuwa, sai su mutu a kan kãfirci, sai su cancanci wuta, kõ kuma Ya karɓi tũba a kansu ta hanyar ba su dacẽwa ga tũba da kõmãwa, lalle Allah Ya kasance Mai gãfara ga zunuban waɗanda suka yi ɓarna a kan rãyukansu idan sun tũba, Mai jin ƙai a gare su; dõmin Ya ba su dacẽwa ga tũba ta gaskiya.",
+   "backSentences": [
+    "So that Allah rewards the people of truthfulness for their truthfulness and their trial, and they are the believers, and punishes the hypocrites if He wishes to punish them, by not granting them success in sincere repentance before death, so they die upon disbelief, so they deserve the Fire, or accepts their repentance by granting them success in repentance and return, indeed Allah was Forgiving of the sins of those who were extravagant against themselves if they repent, Merciful to them;",
+    "since He granted them success in sincere repentance."
+   ],
+   "backTranslation": "So that Allah rewards the people of truthfulness for their truthfulness and their trial, and they are the believers, and punishes the hypocrites if He wishes to punish them, by not granting them success in sincere repentance before death, so they die upon disbelief, so they deserve the Fire, or accepts their repentance by granting them success in repentance and return, indeed Allah was Forgiving of the sins of those who were extravagant against themselves if they repent, Merciful to them; since He granted them success in sincere repentance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:27",
+   "ar": "وملَّككم الله -أيها المؤمنون- أرضهم ومساكنهم وأموالهم المنقولة كالحليِّ والسلاح والمواشي، وغير المنقولة كالمزارع والبيوت والحصون المنيعة، وأورثكم أرضًا لم تتمكنوا مِن وطئها من قبل؛ لمنعتها وعزتها عند أهلها. وكان الله على كل شيء قديرًا، لا يعجزه شيء.",
+   "sentences": [
+    "Kuma Allah Ya mallaka muku – yã ku mũminai – ƙasarsu da gidãjensu da dũkiyarsu wadda ake ɗauka, kamar kãyan ado da makamai da dabbõbi, da wadda bã a ɗauka, kamar gõnaki da gidãjen zama da gidãje masu ƙarfi na tsari, kuma Ya gãdar da ku wata ƙasa wadda ba ku taɓa tãkarta ba a gabãni;",
+    "sabõda ƙarfinta da izza a wurin mutãnenta.",
+    "(wa-kana llahu 'ala kulli shay'in qadira) – Allah Ya kasance Mai ĩkon yi ne a kan kõme –, bãbu wani abu da ke gajiyar da Shi."
+   ],
+   "text": "Kuma Allah Ya mallaka muku – yã ku mũminai – ƙasarsu da gidãjensu da dũkiyarsu wadda ake ɗauka, kamar kãyan ado da makamai da dabbõbi, da wadda bã a ɗauka, kamar gõnaki da gidãjen zama da gidãje masu ƙarfi na tsari, kuma Ya gãdar da ku wata ƙasa wadda ba ku taɓa tãkarta ba a gabãni; sabõda ƙarfinta da izza a wurin mutãnenta. (wa-kana llahu 'ala kulli shay'in qadira) – Allah Ya kasance Mai ĩkon yi ne a kan kõme –, bãbu wani abu da ke gajiyar da Shi.",
+   "backSentences": [
+    "And Allah made you – O believers – owners of their land and their homes and their property, the movable like ornaments and weapons and livestock, and the immovable like farms and houses and strong fortresses, and gave you as inheritance a land you had never trodden before;",
+    "because of its strength and its might among its people.",
+    "(wa-kana llahu 'ala kulli shay'in qadira) – Allah was All-Able over everything –, nothing makes Him incapable."
+   ],
+   "backTranslation": "And Allah made you – O believers – owners of their land and their homes and their property, the movable like ornaments and weapons and livestock, and the immovable like farms and houses and strong fortresses, and gave you as inheritance a land you had never trodden before; because of its strength and its might among its people. (wa-kana llahu 'ala kulli shay'in qadira) – Allah was All-Able over everything –, nothing makes Him incapable.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:27",
+     "ar": "وكان الله على كل شيء قديرًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:28",
+   "ar": "يا أيها النبي قل لأزواجك اللاتي اجتمعن عليك، يطلبن منك زيادة النفقة: إن كنتنَّ تردن الحياة الدنيا وزينتها فأقبِلْنَ أمتعكنَّ شيئًا مما عندي من الدنيا، وأفارقكنَّ دون ضرر أو إيذاء.",
+   "sentences": [
+    "Yã kai Annabi, ka ce wa mãtanka waɗanda suka tãru a kanka, sunã nẽman ƙãrin abin ciyarwa: (in kuntunna turidna l-hayata d-dunya wa-zinataha) – idan kun kasance kunã nufin rãyuwar dũniya da ƙawarta –, to, ku zo in yi muku kyautar ban kwãna da wani abu daga abin da yake a wurina na dũniya, kuma in rabu da ku bã tãre da cũta ba kõ wahalarwa."
+   ],
+   "text": "Yã kai Annabi, ka ce wa mãtanka waɗanda suka tãru a kanka, sunã nẽman ƙãrin abin ciyarwa: (in kuntunna turidna l-hayata d-dunya wa-zinataha) – idan kun kasance kunã nufin rãyuwar dũniya da ƙawarta –, to, ku zo in yi muku kyautar ban kwãna da wani abu daga abin da yake a wurina na dũniya, kuma in rabu da ku bã tãre da cũta ba kõ wahalarwa.",
+   "backSentences": [
+    "O Prophet, say to your wives who gathered around you, asking you for more maintenance: (in kuntunna turidna l-hayata d-dunya wa-zinataha) – if you desire the life of this world and its adornment –, then come, I will give you a parting gift of something of what I have of the world, and separate from you without harm or injury."
+   ],
+   "backTranslation": "O Prophet, say to your wives who gathered around you, asking you for more maintenance: (in kuntunna turidna l-hayata d-dunya wa-zinataha) – if you desire the life of this world and its adornment –, then come, I will give you a parting gift of something of what I have of the world, and separate from you without harm or injury.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:28",
+     "ar": "إن كنتنَّ تردن الحياة الدنيا وزينتها"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:29",
+   "ar": "وإن كنتن تردْنَ رضا الله ورضا رسوله وما أعدَّ الله لكُنَّ في الدار الآخرة، فاصبرْنَ على ما أنتُنَّ عليه، وأطعن الله ورسوله، فإن الله أعد للمحسنات منكنَّ ثوابًا عظيمًا. (وقد اخترن الله ورسوله، وما أعدَّ الله لهن في الدار الآخرة).",
+   "sentences": [
+    "Kuma idan kun kasance kunã nufin yardar Allah da yardar ManzonSa da abin da Allah Ya yi tattalin muku a gidan Lãhira, to, ku yi haƙuri a kan abin da kuke a kansa, kuma ku yi ɗã'a ga Allah da ManzonSa, dõmin lalle Allah Yã yi tattalin sakamako mai girma ga mãsu kyautatãwa daga gare ku.",
+    "(Sun zãɓi Allah da ManzonSa da abin da Allah Ya yi musu tattalin a gidan Lãhira)."
+   ],
+   "text": "Kuma idan kun kasance kunã nufin yardar Allah da yardar ManzonSa da abin da Allah Ya yi tattalin muku a gidan Lãhira, to, ku yi haƙuri a kan abin da kuke a kansa, kuma ku yi ɗã'a ga Allah da ManzonSa, dõmin lalle Allah Yã yi tattalin sakamako mai girma ga mãsu kyautatãwa daga gare ku. (Sun zãɓi Allah da ManzonSa da abin da Allah Ya yi musu tattalin a gidan Lãhira).",
+   "backSentences": [
+    "And if you desire the pleasure of Allah and the pleasure of His Messenger and what Allah has prepared for you in the Hereafter, then be patient upon what you are in, and obey Allah and His Messenger, for indeed Allah has prepared a great reward for those of you who do good.",
+    "(They chose Allah and His Messenger and what Allah has prepared for them in the Hereafter)."
+   ],
+   "backTranslation": "And if you desire the pleasure of Allah and the pleasure of His Messenger and what Allah has prepared for you in the Hereafter, then be patient upon what you are in, and obey Allah and His Messenger, for indeed Allah has prepared a great reward for those of you who do good. (They chose Allah and His Messenger and what Allah has prepared for them in the Hereafter).",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:30",
+   "ar": "يا نساء النبي مَن يأت منكن بمعصية ظاهرة يُضاعَف لها العذاب مرتين. فلما كانت مكانتهن رفيعة ناسب أن يجعل الله الذنب الواقع منهن عقوبته مغلظة؛ صيانة لجنابهن وجناب رسول الله صلى الله عليه وسلم. وكان ذلك العقاب على الله يسيرًا.",
+   "sentences": [
+    "(ya nisa'a n-nabiyyi man ya'ti minkunna) – Yã mãtan Annabi, wadda ta zo daga cikinku – da zunubi bayyananne, zã a ninka mata azãba ninki biyu.",
+    "Sabõda haka tun da matsayinsu ya ɗaukaka, yã dace Allah Ya sanya zunubin da ya auku daga gare su hukuncinsa ya yi tsanani;",
+    "dõmin kãre girmansu da girman Manzon Allah ﷺ.",
+    "Kuma wannan hukunci ya kasance mai sauƙi ga Allah."
+   ],
+   "text": "(ya nisa'a n-nabiyyi man ya'ti minkunna) – Yã mãtan Annabi, wadda ta zo daga cikinku – da zunubi bayyananne, zã a ninka mata azãba ninki biyu. Sabõda haka tun da matsayinsu ya ɗaukaka, yã dace Allah Ya sanya zunubin da ya auku daga gare su hukuncinsa ya yi tsanani; dõmin kãre girmansu da girman Manzon Allah ﷺ. Kuma wannan hukunci ya kasance mai sauƙi ga Allah.",
+   "backSentences": [
+    "(ya nisa'a n-nabiyyi man ya'ti minkunna) – O wives of the Prophet, whoever comes from among you – with a manifest sin, the punishment will be doubled for her twice.",
+    "So since their station is high, it is fitting that Allah make the sin that occurs from them its punishment severe;",
+    "to protect their honour and the honour of the Messenger of Allah ﷺ.",
+    "And that punishment is easy for Allah."
+   ],
+   "backTranslation": "(ya nisa'a n-nabiyyi man ya'ti minkunna) – O wives of the Prophet, whoever comes from among you – with a manifest sin, the punishment will be doubled for her twice. So since their station is high, it is fitting that Allah make the sin that occurs from them its punishment severe; to protect their honour and the honour of the Messenger of Allah ﷺ. And that punishment is easy for Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:30",
+     "ar": "يا نساء النبي مَن يأت منكن"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:31",
+   "ar": "ومن تطع منكن الله ورسوله، وتعمل بما أمر الله به، نُعْطها ثواب عملها مثلَي ثواب عمل غيرها من سائر النساء، وأعددنا لها رزقًا كريمًا، وهو الجنة.",
+   "sentences": [
+    "Kuma wadda ta yi ɗã'a ga Allah da ManzonSa daga cikinku, kuma ta yi aiki da abin da Allah Ya umurta, zã Mu bã ta lãdar aikinta ninki biyu na lãdar aikin waninta daga sauran mãtã, kuma Mun yi mata tattalin arziki ma karamci, shĩ ne Aljanna."
+   ],
+   "text": "Kuma wadda ta yi ɗã'a ga Allah da ManzonSa daga cikinku, kuma ta yi aiki da abin da Allah Ya umurta, zã Mu bã ta lãdar aikinta ninki biyu na lãdar aikin waninta daga sauran mãtã, kuma Mun yi mata tattalin arziki ma karamci, shĩ ne Aljanna.",
+   "backSentences": [
+    "And whoever of you obeys Allah and His Messenger and acts by what Allah has commanded, We will give her the reward of her work twice the reward of the work of others among the rest of the women, and We have prepared for her a noble provision, which is Paradise."
+   ],
+   "backTranslation": "And whoever of you obeys Allah and His Messenger and acts by what Allah has commanded, We will give her the reward of her work twice the reward of the work of others among the rest of the women, and We have prepared for her a noble provision, which is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:32",
+   "ar": "يا نساء النبيِّ -محمد- لستنَّ في الفضل والمنزلة كغيركنَّ من النساء، إن عملتن بطاعة الله وابتعدتن عن معاصيه، فلا تتحدثن مع الأجانب بصوت لَيِّن يُطمع الذي في قلبه فجور ومرض في الشهوة الحرام، وهذا أدب واجب على كل امرأة تؤمن بالله واليوم الآخر، وقُلن قولا بعيدًا عن الريبة، لا تنكره الشريعة.",
+   "sentences": [
+    "Yã mãtan Annabi – Muhammadu – bã ku zama kamar sauran mãtã a cikin falala da matsayi, idan kun yi aiki da ɗã'ar Allah kuma kuka nisanci sãɓonSa, to, kada ku yi magana da maza baƙi da murya mai laushi wadda ke sa wanda a cikin zuciyarsa akwai fasikanci da cũta ya yi ɗammani a cikin sha'awa ta haram, kuma wannan ladabi ne wãjibi a kan kõwace mace wadda ke yin ĩmãni da Allah da Rãnar Lãhira, kuma ku faɗi magana wadda ta nĩsanta daga shakka, wadda shari'a bã ta ƙin ta."
+   ],
+   "text": "Yã mãtan Annabi – Muhammadu – bã ku zama kamar sauran mãtã a cikin falala da matsayi, idan kun yi aiki da ɗã'ar Allah kuma kuka nisanci sãɓonSa, to, kada ku yi magana da maza baƙi da murya mai laushi wadda ke sa wanda a cikin zuciyarsa akwai fasikanci da cũta ya yi ɗammani a cikin sha'awa ta haram, kuma wannan ladabi ne wãjibi a kan kõwace mace wadda ke yin ĩmãni da Allah da Rãnar Lãhira, kuma ku faɗi magana wadda ta nĩsanta daga shakka, wadda shari'a bã ta ƙin ta.",
+   "backSentences": [
+    "O wives of the Prophet – Muhammad – you are not like other women in virtue and station, if you act in obedience to Allah and keep away from disobeying Him, then do not speak with strange men in a soft voice which makes one in whose heart is wickedness and disease covet in forbidden desire, and this is a manners obligatory upon every woman who believes in Allah and the Last Day, and say a saying far from suspicion, which the Shariah does not reject."
+   ],
+   "backTranslation": "O wives of the Prophet – Muhammad – you are not like other women in virtue and station, if you act in obedience to Allah and keep away from disobeying Him, then do not speak with strange men in a soft voice which makes one in whose heart is wickedness and disease covet in forbidden desire, and this is a manners obligatory upon every woman who believes in Allah and the Last Day, and say a saying far from suspicion, which the Shariah does not reject.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:34",
+   "ar": "واذكرن ما يتلى في بيوتكن من القرآن وحديث الرسول صلى الله عليه وسلم، واعملن به، واقدُرْنه حقَّ قَدْره، فهو من نِعَم الله عليكن، إن الله كان لطيفًا بكنَّ؛ إذ جعلكنَّ في البيوت التي تتلى فيها آيات الله والسنة، خبيرًا بكنَّ إذ اختاركنَّ لرسوله أزواجًا.",
+   "sentences": [
+    "(wa-dhkurna ma yutla fi buyutikunna min) – kuma ku tuna abin da ake karantãwa a cikin ɗãkunanku – daga Alƙur'ãni da hadisin Manzo ﷺ, kuma ku yi aiki da shi, kuma ku girmama shi kamar yadda ya cancanta, dõmin shĩ daga ni'imõmin Allah yake a kanku, lalle Allah Ya kasance Mai tausasãwa gare ku;",
+    "dõmin Ya sanya ku a cikin gidãjen da ake karantãwa a cikinsu ãyõyin Allah da Sunna, Mai labartawa gare ku dõmin Ya zãɓe ku mãtã ga ManzonSa."
+   ],
+   "text": "(wa-dhkurna ma yutla fi buyutikunna min) – kuma ku tuna abin da ake karantãwa a cikin ɗãkunanku – daga Alƙur'ãni da hadisin Manzo ﷺ, kuma ku yi aiki da shi, kuma ku girmama shi kamar yadda ya cancanta, dõmin shĩ daga ni'imõmin Allah yake a kanku, lalle Allah Ya kasance Mai tausasãwa gare ku; dõmin Ya sanya ku a cikin gidãjen da ake karantãwa a cikinsu ãyõyin Allah da Sunna, Mai labartawa gare ku dõmin Ya zãɓe ku mãtã ga ManzonSa.",
+   "backSentences": [
+    "(wa-dhkurna ma yutla fi buyutikunna min) – and remember what is recited in your houses – of the Quran and the hadith of the Messenger ﷺ, and act by it, and esteem it as it deserves, for it is of the favours of Allah upon you, indeed Allah was Gentle toward you;",
+    "since He placed you in the houses in which the verses of Allah and the Sunnah are recited, Aware of you since He chose you as wives for His Messenger."
+   ],
+   "backTranslation": "(wa-dhkurna ma yutla fi buyutikunna min) – and remember what is recited in your houses – of the Quran and the hadith of the Messenger ﷺ, and act by it, and esteem it as it deserves, for it is of the favours of Allah upon you, indeed Allah was Gentle toward you; since He placed you in the houses in which the verses of Allah and the Sunnah are recited, Aware of you since He chose you as wives for His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:34",
+     "ar": "واذكرن ما يتلى في بيوتكن من"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:35",
+   "ar": "إن المنقادين لأوامر الله والمنقادات، والمصَدِّقين والمصدِّقات والمطيعين لله ورسوله والمطيعات، والصادقين في أقوالهم والصادقات، والصابرين عن الشهوات وعلى الطاعات وعلى المكاره والصابرات، والخائفين من الله والخائفات، والمتصدقين بالفرض والنَّفْل والمتصدقات، والصائمين في الفرض والنَّفْل والصائمات، والحافظين فروجهم عن الزنى ومقدماته، وعن كشف العورات والحافظات، والذاكرين الله كثيرًا بقلوبهم وألسنتهم والذاكرات، أعدَّ الله لهؤلاء مغفرة لذنوبهم وثوابًا عظيمًا، وهو الجنة.",
+   "sentences": [
+    "Lalle mãsu miƙa wuya ga umurnin Allah maza da mãtã, da mãsu gaskatãwa maza da mãtã, da mãsu yi wa Allah da ManzonSa ɗã'a maza da mãtã, da mãsu gaskiya a cikin maganganunsu maza da mãtã, da mãsu haƙuri daga sha'awõyi da a kan biyayya da a kan abũbuwan ƙyãma maza da mãtã, da mãsu tsõron Allah maza da mãtã, da mãsu sadaka ta farilla da ta nãfila maza da mãtã, da mãsu azumi a cikin farilla da nãfila maza da mãtã, da mãsu tsare farjõjinsu daga zina da abin da ke kai gare ta, da daga bayyana al'aura, maza da mãtã, da mãsu ambaton Allah da yawa da zukãtansu da harsunansu maza da mãtã, Allah Ya yi tattalin gãfara ga zunubansu da sakamako mai girma ga waɗannan, shĩ ne Aljanna."
+   ],
+   "text": "Lalle mãsu miƙa wuya ga umurnin Allah maza da mãtã, da mãsu gaskatãwa maza da mãtã, da mãsu yi wa Allah da ManzonSa ɗã'a maza da mãtã, da mãsu gaskiya a cikin maganganunsu maza da mãtã, da mãsu haƙuri daga sha'awõyi da a kan biyayya da a kan abũbuwan ƙyãma maza da mãtã, da mãsu tsõron Allah maza da mãtã, da mãsu sadaka ta farilla da ta nãfila maza da mãtã, da mãsu azumi a cikin farilla da nãfila maza da mãtã, da mãsu tsare farjõjinsu daga zina da abin da ke kai gare ta, da daga bayyana al'aura, maza da mãtã, da mãsu ambaton Allah da yawa da zukãtansu da harsunansu maza da mãtã, Allah Ya yi tattalin gãfara ga zunubansu da sakamako mai girma ga waɗannan, shĩ ne Aljanna.",
+   "backSentences": [
+    "Indeed the men and women who submit to the commands of Allah, and the believing men and women, and the men and women who obey Allah and His Messenger, and the truthful men and women in their sayings, and the men and women who are patient against desires and in obedience and in hardships, and the men and women who fear Allah, and the men and women who give charity obligatory and voluntary, and the men and women who fast in obligatory and voluntary, and the men and women who guard their private parts from fornication and what leads to it, and from uncovering the private parts, and the men and women who remember Allah much with their hearts and their tongues, Allah has prepared for these forgiveness for their sins and a great reward, which is Paradise."
+   ],
+   "backTranslation": "Indeed the men and women who submit to the commands of Allah, and the believing men and women, and the men and women who obey Allah and His Messenger, and the truthful men and women in their sayings, and the men and women who are patient against desires and in obedience and in hardships, and the men and women who fear Allah, and the men and women who give charity obligatory and voluntary, and the men and women who fast in obligatory and voluntary, and the men and women who guard their private parts from fornication and what leads to it, and from uncovering the private parts, and the men and women who remember Allah much with their hearts and their tongues, Allah has prepared for these forgiveness for their sins and a great reward, which is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:38",
+   "ar": "ما كان على النبيِّ محمد صلى الله عليه وسلم من ذنب فيما أحلَّ الله له من زواج امرأة مَن تبنَّاه بعد طلاقها، كما أباحه للأنبياء قبله، سنة الله في الذين خَلَوا من قبل، وكان أمر الله قدرًا مقدورًا لا بد من وقوعه.",
+   "sentences": [
+    "Bãbu laifi a kan Annabi Muhammadu ﷺ a cikin abin da Allah Ya halatta masa na auren mãtar wanda ya zama ɗansa da tabanni a bãyan sakinta, kamar yadda Ya halatta shi ga Annabãwa a gabãninsa, (sunnata llahi fi lladhina khalaw min qablu wa-kana amru llahi qadaran maqdura) – wannan ƙã'idar Allah ce a cikin waɗanda suka shige daga gabãni, kuma umurnin Allah ya kasance abin ƙaddarãwa tabbatacce wanda dõle ne ya auku –."
+   ],
+   "text": "Bãbu laifi a kan Annabi Muhammadu ﷺ a cikin abin da Allah Ya halatta masa na auren mãtar wanda ya zama ɗansa da tabanni a bãyan sakinta, kamar yadda Ya halatta shi ga Annabãwa a gabãninsa, (sunnata llahi fi lladhina khalaw min qablu wa-kana amru llahi qadaran maqdura) – wannan ƙã'idar Allah ce a cikin waɗanda suka shige daga gabãni, kuma umurnin Allah ya kasance abin ƙaddarãwa tabbatacce wanda dõle ne ya auku –.",
+   "backSentences": [
+    "There is no sin upon the Prophet Muhammad ﷺ in what Allah made lawful for him of marrying the wife of his adopted son after her divorce, as He made it lawful for the prophets before him, (sunnata llahi fi lladhina khalaw min qablu wa-kana amru llahi qadaran maqdura) – this is the way of Allah among those who passed before, and the command of Allah was a decreed and certain matter which must come to pass –."
+   ],
+   "backTranslation": "There is no sin upon the Prophet Muhammad ﷺ in what Allah made lawful for him of marrying the wife of his adopted son after her divorce, as He made it lawful for the prophets before him, (sunnata llahi fi lladhina khalaw min qablu wa-kana amru llahi qadaran maqdura) – this is the way of Allah among those who passed before, and the command of Allah was a decreed and certain matter which must come to pass –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.saw"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:38",
+     "ar": "سنة الله في الذين خَلَوا من قبل، وكان أمر الله قدرًا مقدورًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:39",
+   "ar": "ثم ذكر سبحانه الأنبياء الماضين وأثنى عليهم بأنهم: الذين يُبَلِّغون رسالاتِ الله إلى الناس، ويخافون الله وحده، ولا يخافون أحدًا سواه. وكفى بالله محاسبًا عباده على جميع أعمالهم ومراقبًا لها.",
+   "sentences": [
+    "Sa'an nan Shi – Mai tsarki – Ya ambaci Annabãwa waɗanda suka shige, kuma Ya yabe su da cẽwa sũ ne waɗanda ke iyar da Manzancin Allah zuwa ga mutãne, kuma sunã jin tsõron Allah shi kaɗai, kuma bã su jin tsõron kõwa waninSa.",
+    "Kuma Allah Ya isa Ya zama Mai hisãbi ga bãyinSa a kan dukan ayyukansu kuma Mai lura da su."
+   ],
+   "text": "Sa'an nan Shi – Mai tsarki – Ya ambaci Annabãwa waɗanda suka shige, kuma Ya yabe su da cẽwa sũ ne waɗanda ke iyar da Manzancin Allah zuwa ga mutãne, kuma sunã jin tsõron Allah shi kaɗai, kuma bã su jin tsõron kõwa waninSa. Kuma Allah Ya isa Ya zama Mai hisãbi ga bãyinSa a kan dukan ayyukansu kuma Mai lura da su.",
+   "backSentences": [
+    "Then He – the Glorified – mentioned the prophets who passed and praised them in that they are those who convey the messages of Allah to people, and fear Allah alone, and fear no one besides Him.",
+    "And Allah suffices as Reckoner of His servants over all their deeds and Watchful over them."
+   ],
+   "backTranslation": "Then He – the Glorified – mentioned the prophets who passed and praised them in that they are those who convey the messages of Allah to people, and fear Allah alone, and fear no one besides Him. And Allah suffices as Reckoner of His servants over all their deeds and Watchful over them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:33:40",
    "ar": "ما كان محمد أبًا لأحد من رجالكم، ولكنه رسول الله وخاتم النبيين، فلا نبوة بعده إلى يوم القيامة. وكان الله بكل شيء من أعمالكم عليمًا، لا يخفى عليه شيء.",
    "sentences": [
@@ -228,23 +988,29 @@
    "id": "quran:33:50",
    "ar": "يا أيها النبي إنَّا أبَحْنا لك أزواجك اللاتي أعطيتهن مهورهن، وأبَحْنا لك ما مَلَكَتْ يمينك من الإماء، مما أنعم الله به عليك، وأبحنا لك الزواج من بنات عمك وبنات عماتك وبنات خالك وبنات خالاتك اللاتي هاجرن معك، وأبحنا لك امرأة مؤمنة مَنَحَتْ نفسها لك من غير مهر، إن كنت تريد الزواج منها خالصة لك، وليس لغيرك أن يتزوج امرأة بالهِبَة. قد علمنا ما أوجبنا على المؤمنين في أزواجهم وإمائهم بألا يتزوجوا إلا أربع نسوة، وما شاؤوا من الإماء، واشتراط الوليِّ والمهر والشهود عليهم، ولكنا رخصنا لك في ذلك، ووسَّعْنا عليك ما لم يُوسَّع على غيرك؛ لئلا يضيق صدرك في نكاح مَن نكحت مِن هؤلاء الأصناف. وكان الله غفورًا لذنوب عباده المؤمنين، رحيمًا بالتوسعة عليهم.",
    "sentences": [
-    "Yã kai Annabi, lalle Mũ, Mun halatta maka mãtanka waɗanda ka bai wa sadãkõkinsu, kuma Mun halatta maka abin da hannun dãmanka ya mallaka daga kuyangi, daga abin da Allah Ya ni'imta ka da shi, kuma Mun halatta maka aure daga 'yã'yan ('ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – baffanka da 'yã'yan goggonninka da 'yã'yan kãwunka da 'yã'yan innõninka waɗanda suka yi hijira tãre da kai –, kuma Mun halatta maka wata mace mũmina wadda ta bã ka kanta bã tare da sadaki ba, idan kanã nufin ka aure ta, kẽɓaɓɓiya gare ka, kuma bã ya halatta ga waninka ya auri mace da kyauta.",
+    "Yã kai Annabi, lalle Mũ, Mun halatta maka mãtanka waɗanda ka bai wa sadãkõkinsu, kuma Mun halatta maka abin da hannun dãmanka ya mallaka daga kuyangi, daga abin da Allah Ya ni'imta ka da shi, kuma Mun halatta maka aure daga (banati 'ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – 'yã'yan baffanka da 'yã'yan goggonninka da 'yã'yan kãwunka da 'yã'yan innõninka waɗanda suka yi hijira tãre da kai –, kuma Mun halatta maka wata mace mũmina wadda ta bã ka kanta bã tare da sadaki ba, idan kanã nufin ka aure ta, wannan kẽɓe yake gare ka, kuma bã ya halatta ga waninka ya auri mace da kyauta.",
     "Lalle Mun san abin da Muka wajabta a kan mũminai game da mãtansu da abin da hannayensu suka mallaka daga kuyangi, na kada su auri fãce mãtã huɗu, da abin da suka so na kuyangi, da sharaɗin majiɓinci da sadaki da shaidu a kansu, amma Mun ba ka sauƙi a game da haka, kuma Mun yalwata maka abin da ba a yalwata wa waninka ba;",
     "dõmin kada ƙirjinka ya yi ƙunci a cikin auren wadda ka aura daga waɗannan iri.",
     "Kuma Allah Yã kasance Mai gãfara ga zunuban bãyinSa mũminai, Mai jin ƙai da yalwata musu."
    ],
-   "text": "Yã kai Annabi, lalle Mũ, Mun halatta maka mãtanka waɗanda ka bai wa sadãkõkinsu, kuma Mun halatta maka abin da hannun dãmanka ya mallaka daga kuyangi, daga abin da Allah Ya ni'imta ka da shi, kuma Mun halatta maka aure daga 'yã'yan ('ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – baffanka da 'yã'yan goggonninka da 'yã'yan kãwunka da 'yã'yan innõninka waɗanda suka yi hijira tãre da kai –, kuma Mun halatta maka wata mace mũmina wadda ta bã ka kanta bã tare da sadaki ba, idan kanã nufin ka aure ta, kẽɓaɓɓiya gare ka, kuma bã ya halatta ga waninka ya auri mace da kyauta. Lalle Mun san abin da Muka wajabta a kan mũminai game da mãtansu da abin da hannayensu suka mallaka daga kuyangi, na kada su auri fãce mãtã huɗu, da abin da suka so na kuyangi, da sharaɗin majiɓinci da sadaki da shaidu a kansu, amma Mun ba ka sauƙi a game da haka, kuma Mun yalwata maka abin da ba a yalwata wa waninka ba; dõmin kada ƙirjinka ya yi ƙunci a cikin auren wadda ka aura daga waɗannan iri. Kuma Allah Yã kasance Mai gãfara ga zunuban bãyinSa mũminai, Mai jin ƙai da yalwata musu.",
+   "text": "Yã kai Annabi, lalle Mũ, Mun halatta maka mãtanka waɗanda ka bai wa sadãkõkinsu, kuma Mun halatta maka abin da hannun dãmanka ya mallaka daga kuyangi, daga abin da Allah Ya ni'imta ka da shi, kuma Mun halatta maka aure daga (banati 'ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – 'yã'yan baffanka da 'yã'yan goggonninka da 'yã'yan kãwunka da 'yã'yan innõninka waɗanda suka yi hijira tãre da kai –, kuma Mun halatta maka wata mace mũmina wadda ta bã ka kanta bã tare da sadaki ba, idan kanã nufin ka aure ta, wannan kẽɓe yake gare ka, kuma bã ya halatta ga waninka ya auri mace da kyauta. Lalle Mun san abin da Muka wajabta a kan mũminai game da mãtansu da abin da hannayensu suka mallaka daga kuyangi, na kada su auri fãce mãtã huɗu, da abin da suka so na kuyangi, da sharaɗin majiɓinci da sadaki da shaidu a kansu, amma Mun ba ka sauƙi a game da haka, kuma Mun yalwata maka abin da ba a yalwata wa waninka ba; dõmin kada ƙirjinka ya yi ƙunci a cikin auren wadda ka aura daga waɗannan iri. Kuma Allah Yã kasance Mai gãfara ga zunuban bãyinSa mũminai, Mai jin ƙai da yalwata musu.",
    "backSentences": [
-    "O Prophet, indeed We, We have made lawful for you your wives to whom you gave their dowries, and We have made lawful for you what your right hand possesses of slave women, of what Allah has bestowed upon you, and We have made lawful for you marriage from the daughters of ('ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – your paternal uncle and the daughters of your paternal aunts and the daughters of your maternal uncle and the daughters of your maternal aunts who emigrated with you –, and We have made lawful for you a believing woman who gave herself to you without a dowry, if you wish to marry her, exclusively for you, and it is not lawful for anyone other than you to marry a woman by gift.",
+    "O Prophet, indeed We, We have made lawful for you your wives to whom you gave their dowries, and We have made lawful for you what your right hand possesses of slave women, of what Allah has bestowed upon you, and We have made lawful for you marriage from (banati 'ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – the daughters of your paternal uncle and the daughters of your paternal aunts and the daughters of your maternal uncle and the daughters of your maternal aunts who emigrated with you –, and We have made lawful for you a believing woman who gave herself to you without a dowry, if you wish to marry her, this is exclusive to you, and it is not lawful for anyone other than you to marry a woman by gift.",
     "Indeed We know what We obligated upon the believers concerning their wives and what their right hands possess of slave women, that they not marry except four women, and what they wish of slave women, and the condition of a guardian and dowry and witnesses upon them, but We gave you ease in that, and We widened for you what was not widened for anyone other than you;",
     "so that your chest does not become constricted in marrying one whom you married of these kinds.",
     "And Allah was Forgiving of the sins of His believing servants, Merciful by widening for them."
    ],
-   "backTranslation": "O Prophet, indeed We, We have made lawful for you your wives to whom you gave their dowries, and We have made lawful for you what your right hand possesses of slave women, of what Allah has bestowed upon you, and We have made lawful for you marriage from the daughters of ('ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – your paternal uncle and the daughters of your paternal aunts and the daughters of your maternal uncle and the daughters of your maternal aunts who emigrated with you –, and We have made lawful for you a believing woman who gave herself to you without a dowry, if you wish to marry her, exclusively for you, and it is not lawful for anyone other than you to marry a woman by gift. Indeed We know what We obligated upon the believers concerning their wives and what their right hands possess of slave women, that they not marry except four women, and what they wish of slave women, and the condition of a guardian and dowry and witnesses upon them, but We gave you ease in that, and We widened for you what was not widened for anyone other than you; so that your chest does not become constricted in marrying one whom you married of these kinds. And Allah was Forgiving of the sins of His believing servants, Merciful by widening for them.",
+   "backTranslation": "O Prophet, indeed We, We have made lawful for you your wives to whom you gave their dowries, and We have made lawful for you what your right hand possesses of slave women, of what Allah has bestowed upon you, and We have made lawful for you marriage from (banati 'ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – the daughters of your paternal uncle and the daughters of your paternal aunts and the daughters of your maternal uncle and the daughters of your maternal aunts who emigrated with you –, and We have made lawful for you a believing woman who gave herself to you without a dowry, if you wish to marry her, this is exclusive to you, and it is not lawful for anyone other than you to marry a woman by gift. Indeed We know what We obligated upon the believers concerning their wives and what their right hands possess of slave women, that they not marry except four women, and what they wish of slave women, and the condition of a guardian and dowry and witnesses upon them, but We gave you ease in that, and We widened for you what was not widened for anyone other than you; so that your chest does not become constricted in marrying one whom you married of these kinds. And Allah was Forgiving of the sins of His believing servants, Merciful by widening for them.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
     "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:50",
+     "ar": "بنات عمك وبنات عماتك وبنات خالك وبنات خالاتك اللاتي هاجرن معك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -411,15 +1177,15 @@
    "id": "quran:33:61",
    "ar": "لئن لم يكفَّ الذين يضمرون الكفر ويظهرون الإيمان والذين في قلوبهم شك وريبة، والذين ينشرون الأخبار الكاذبة في مدينة الرسول صلى الله عليه وسلم عن قبائحهم وشرورهم، لنسلِّطنَّك عليهم، ثم لا يسكنون معك فيها إلا زمنًا قليلا. مطرودين من رحمة الله، في أي مكان وُجِدوا فيه أُسِروا وقُتِّلوا تقتيلا ما داموا مقيمين على النفاق ونشر الأخبار الكاذبة بين المسلمين بغرض الفتنة والفساد.",
    "sentences": [
-    "Idan waɗanda ke ɓõye kãfirci kuma ke bayyana ĩmãni, da waɗanda a cikin zukãtansu akwai shakka da kõkwanto, da waɗanda ke yãɗa lãbãrai na ƙarya a Madĩnar Manzo ﷺ game da mũnãnan ayyukansu da sharrinsu, ba su hanu ba, lalle zã Mu ba ka iko a kansu, sa'an nan bã zã su zauna tãre da kai a cikinta ba fãce na ɗan lõkaci kaɗan.",
+    "Idan waɗanda ke ɓõye kãfirci kuma ke bayyana ĩmãni, da waɗanda a cikin zukãtansu akwai shakka da kõkwanto, da waɗanda ke yãɗa lãbãrai na ƙarya a Madĩnar Manzo ﷺ, ba su hanu daga mũnãnan ayyukansu da sharrinsu ba, lalle zã Mu ba ka iko a kansu, sa'an nan bã zã su zauna tãre da kai a cikinta ba fãce na ɗan lõkaci kaɗan.",
     "An kõre su daga rahamar Allah, a duk inda aka sãme su, a kame su kuma a karkashe su, matuƙar sunã dawwama a kan munãfunci da yãɗa lãbãrai na ƙarya a tsakãnin Musulmi dõmin fitina da ɓarna."
    ],
-   "text": "Idan waɗanda ke ɓõye kãfirci kuma ke bayyana ĩmãni, da waɗanda a cikin zukãtansu akwai shakka da kõkwanto, da waɗanda ke yãɗa lãbãrai na ƙarya a Madĩnar Manzo ﷺ game da mũnãnan ayyukansu da sharrinsu, ba su hanu ba, lalle zã Mu ba ka iko a kansu, sa'an nan bã zã su zauna tãre da kai a cikinta ba fãce na ɗan lõkaci kaɗan. An kõre su daga rahamar Allah, a duk inda aka sãme su, a kame su kuma a karkashe su, matuƙar sunã dawwama a kan munãfunci da yãɗa lãbãrai na ƙarya a tsakãnin Musulmi dõmin fitina da ɓarna.",
+   "text": "Idan waɗanda ke ɓõye kãfirci kuma ke bayyana ĩmãni, da waɗanda a cikin zukãtansu akwai shakka da kõkwanto, da waɗanda ke yãɗa lãbãrai na ƙarya a Madĩnar Manzo ﷺ, ba su hanu daga mũnãnan ayyukansu da sharrinsu ba, lalle zã Mu ba ka iko a kansu, sa'an nan bã zã su zauna tãre da kai a cikinta ba fãce na ɗan lõkaci kaɗan. An kõre su daga rahamar Allah, a duk inda aka sãme su, a kame su kuma a karkashe su, matuƙar sunã dawwama a kan munãfunci da yãɗa lãbãrai na ƙarya a tsakãnin Musulmi dõmin fitina da ɓarna.",
    "backSentences": [
-    "If those who conceal disbelief and show faith, and those in whose hearts there is doubt and suspicion, and those who spread false news in the city of the Messenger ﷺ about their evils and their wickedness, do not desist, We will certainly give you power over them, then they will not stay near you in it except for a little while.",
+    "If those who conceal disbelief and show faith, and those in whose hearts there is doubt and suspicion, and those who spread false news in the city of the Messenger ﷺ, do not desist from their evils and their wickedness, We will certainly give you power over them, then they will not stay near you in it except for a little while.",
     "They are driven away from the mercy of Allah, wherever they are found they are seized and slaughtered, as long as they persist in hypocrisy and spreading false news among the Muslims for the purpose of sedition and corruption."
    ],
-   "backTranslation": "If those who conceal disbelief and show faith, and those in whose hearts there is doubt and suspicion, and those who spread false news in the city of the Messenger ﷺ about their evils and their wickedness, do not desist, We will certainly give you power over them, then they will not stay near you in it except for a little while. They are driven away from the mercy of Allah, wherever they are found they are seized and slaughtered, as long as they persist in hypocrisy and spreading false news among the Muslims for the purpose of sedition and corruption.",
+   "backTranslation": "If those who conceal disbelief and show faith, and those in whose hearts there is doubt and suspicion, and those who spread false news in the city of the Messenger ﷺ, do not desist from their evils and their wickedness, We will certainly give you power over them, then they will not stay near you in it except for a little while. They are driven away from the mercy of Allah, wherever they are found they are seized and slaughtered, as long as they persist in hypocrisy and spreading false news among the Muslims for the purpose of sedition and corruption.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -455,15 +1221,15 @@
    "id": "quran:33:64",
    "ar": "إن الله طرد الكافرين من رحمته في الدنيا والآخرة، وأعدَّ لهم في الآخرة نارًا موقدة شديدة الحرارة، ماكثين فيها أبدًا، لا يجدون وليًّا يتولاهم ويدافع عنهم، ولا نصيرًا ينصرهم، فيخرجهم من النار. يوم تُقَلَّب وجوه الكافرين في النار يقولون نادمين متحيِّرين: يا ليتنا أطعنا الله وأطعنا رسوله في الدنيا، فكنا من أهل الجنة.",
    "sentences": [
-    "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su, sai ya fitar da su daga wuta.",
+    "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su har ya fitar da su daga wuta.",
     "A Rãnar da ake jũya fuskõkin kãfirai a cikin wuta, sunã cẽwa sunã nadãma kuma sunã cikin dimuwa: Kaitonmu, dã mun yi ɗã'a ga Allah kuma mun yi ɗã'a ga ManzonSa a dũniya, dã mun kasance daga mutãnen Aljanna."
    ],
-   "text": "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su, sai ya fitar da su daga wuta. A Rãnar da ake jũya fuskõkin kãfirai a cikin wuta, sunã cẽwa sunã nadãma kuma sunã cikin dimuwa: Kaitonmu, dã mun yi ɗã'a ga Allah kuma mun yi ɗã'a ga ManzonSa a dũniya, dã mun kasance daga mutãnen Aljanna.",
+   "text": "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su har ya fitar da su daga wuta. A Rãnar da ake jũya fuskõkin kãfirai a cikin wuta, sunã cẽwa sunã nadãma kuma sunã cikin dimuwa: Kaitonmu, dã mun yi ɗã'a ga Allah kuma mun yi ɗã'a ga ManzonSa a dũniya, dã mun kasance daga mutãnen Aljanna.",
    "backSentences": [
-    "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them, so that he brings them out of the Fire.",
+    "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them so as to bring them out of the Fire.",
     "On the Day when the faces of the disbelievers are turned about in the Fire, they say, regretful and bewildered: Woe to us, if only we had obeyed Allah and had obeyed His Messenger in the world, we would have been among the people of Paradise."
    ],
-   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them, so that he brings them out of the Fire. On the Day when the faces of the disbelievers are turned about in the Fire, they say, regretful and bewildered: Woe to us, if only we had obeyed Allah and had obeyed His Messenger in the world, we would have been among the people of Paradise.",
+   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them so as to bring them out of the Fire. On the Day when the faces of the disbelievers are turned about in the Fire, they say, regretful and bewildered: Woe to us, if only we had obeyed Allah and had obeyed His Messenger in the world, we would have been among the people of Paradise.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -482,15 +1248,15 @@
    "id": "quran:33:65",
    "ar": "إن الله طرد الكافرين من رحمته في الدنيا والآخرة، وأعدَّ لهم في الآخرة نارًا موقدة شديدة الحرارة، ماكثين فيها أبدًا، لا يجدون وليًّا يتولاهم ويدافع عنهم، ولا نصيرًا ينصرهم، فيخرجهم من النار. يوم تُقَلَّب وجوه الكافرين في النار يقولون نادمين متحيِّرين: يا ليتنا أطعنا الله وأطعنا رسوله في الدنيا، فكنا من أهل الجنة.",
    "sentences": [
-    "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su, sai ya fitar da su daga wuta.",
+    "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su har ya fitar da su daga wuta.",
     "A Rãnar da ake jũya fuskõkin kãfirai a cikin wuta, sunã cẽwa sunã nadãma kuma sunã cikin dimuwa: Kaitonmu, dã mun yi ɗã'a ga Allah kuma mun yi ɗã'a ga ManzonSa a dũniya, dã mun kasance daga mutãnen Aljanna."
    ],
-   "text": "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su, sai ya fitar da su daga wuta. A Rãnar da ake jũya fuskõkin kãfirai a cikin wuta, sunã cẽwa sunã nadãma kuma sunã cikin dimuwa: Kaitonmu, dã mun yi ɗã'a ga Allah kuma mun yi ɗã'a ga ManzonSa a dũniya, dã mun kasance daga mutãnen Aljanna.",
+   "text": "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su har ya fitar da su daga wuta. A Rãnar da ake jũya fuskõkin kãfirai a cikin wuta, sunã cẽwa sunã nadãma kuma sunã cikin dimuwa: Kaitonmu, dã mun yi ɗã'a ga Allah kuma mun yi ɗã'a ga ManzonSa a dũniya, dã mun kasance daga mutãnen Aljanna.",
    "backSentences": [
-    "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them, so that he brings them out of the Fire.",
+    "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them so as to bring them out of the Fire.",
     "On the Day when the faces of the disbelievers are turned about in the Fire, they say, regretful and bewildered: Woe to us, if only we had obeyed Allah and had obeyed His Messenger in the world, we would have been among the people of Paradise."
    ],
-   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them, so that he brings them out of the Fire. On the Day when the faces of the disbelievers are turned about in the Fire, they say, regretful and bewildered: Woe to us, if only we had obeyed Allah and had obeyed His Messenger in the world, we would have been among the people of Paradise.",
+   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them so as to bring them out of the Fire. On the Day when the faces of the disbelievers are turned about in the Fire, they say, regretful and bewildered: Woe to us, if only we had obeyed Allah and had obeyed His Messenger in the world, we would have been among the people of Paradise.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -509,15 +1275,15 @@
    "id": "quran:33:66",
    "ar": "إن الله طرد الكافرين من رحمته في الدنيا والآخرة، وأعدَّ لهم في الآخرة نارًا موقدة شديدة الحرارة، ماكثين فيها أبدًا، لا يجدون وليًّا يتولاهم ويدافع عنهم، ولا نصيرًا ينصرهم، فيخرجهم من النار. يوم تُقَلَّب وجوه الكافرين في النار يقولون نادمين متحيِّرين: يا ليتنا أطعنا الله وأطعنا رسوله في الدنيا، فكنا من أهل الجنة.",
    "sentences": [
-    "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su, sai ya fitar da su daga wuta.",
+    "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su har ya fitar da su daga wuta.",
     "A Rãnar da ake jũya fuskõkin kãfirai a cikin wuta, sunã cẽwa sunã nadãma kuma sunã cikin dimuwa: Kaitonmu, dã mun yi ɗã'a ga Allah kuma mun yi ɗã'a ga ManzonSa a dũniya, dã mun kasance daga mutãnen Aljanna."
    ],
-   "text": "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su, sai ya fitar da su daga wuta. A Rãnar da ake jũya fuskõkin kãfirai a cikin wuta, sunã cẽwa sunã nadãma kuma sunã cikin dimuwa: Kaitonmu, dã mun yi ɗã'a ga Allah kuma mun yi ɗã'a ga ManzonSa a dũniya, dã mun kasance daga mutãnen Aljanna.",
+   "text": "Lalle Allah Ya kõre kãfirai daga rahamarSa a dũniya da Lãhira, kuma Ya yi musu tattalin wuta mai ƙõna mai tsananin zãfi a Lãhira, sunã mazaunin dindindin a cikinta har abada, bã su sãmun majiɓinci wanda zai kula da su kuma ya kãre su, kuma bã su sãmun mataimaki wanda zai taimake su har ya fitar da su daga wuta. A Rãnar da ake jũya fuskõkin kãfirai a cikin wuta, sunã cẽwa sunã nadãma kuma sunã cikin dimuwa: Kaitonmu, dã mun yi ɗã'a ga Allah kuma mun yi ɗã'a ga ManzonSa a dũniya, dã mun kasance daga mutãnen Aljanna.",
    "backSentences": [
-    "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them, so that he brings them out of the Fire.",
+    "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them so as to bring them out of the Fire.",
     "On the Day when the faces of the disbelievers are turned about in the Fire, they say, regretful and bewildered: Woe to us, if only we had obeyed Allah and had obeyed His Messenger in the world, we would have been among the people of Paradise."
    ],
-   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them, so that he brings them out of the Fire. On the Day when the faces of the disbelievers are turned about in the Fire, they say, regretful and bewildered: Woe to us, if only we had obeyed Allah and had obeyed His Messenger in the world, we would have been among the people of Paradise.",
+   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in this world and the Hereafter, and has prepared for them in the Hereafter a blazing Fire of intense heat, abiding in it forever, they find no protector who will take charge of them and defend them, and no helper who will help them so as to bring them out of the Fire. On the Day when the faces of the disbelievers are turned about in the Fire, they say, regretful and bewildered: Woe to us, if only we had obeyed Allah and had obeyed His Messenger in the world, we would have been among the people of Paradise.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
