@@ -10,6 +10,259 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:25:37",
+   "ar": "وأغرقنا قوم نوح بالطوفان حين كذَّبوه. ومن كذب رسولا فقد كذب الرسل جميعًا. وجعلنا إغراقهم للناس عبرة، وجعلنا لهم ولمن سلك سبيلهم في التكذيب يوم القيامة عذابًا موجعًا.",
+   "sentences": [
+    "Kuma Mun nutsar da mutãnen Nũhu da ɗũfãna a lõkacin da suka ƙaryata shi.",
+    "Kuma wanda ya ƙaryata Manzo ɗaya, to, haƙĩƙa yã ƙaryata dukan Manzanni.",
+    "Kuma Muka sanya nutsar da su wa'azi ga mutãne, kuma Muka yi musu, da wanda ya bi hanyarsu a cikin ƙaryatãwa, azãba mai raɗaɗi a Rãnar Ƙiyãma."
+   ],
+   "text": "Kuma Mun nutsar da mutãnen Nũhu da ɗũfãna a lõkacin da suka ƙaryata shi. Kuma wanda ya ƙaryata Manzo ɗaya, to, haƙĩƙa yã ƙaryata dukan Manzanni. Kuma Muka sanya nutsar da su wa'azi ga mutãne, kuma Muka yi musu, da wanda ya bi hanyarsu a cikin ƙaryatãwa, azãba mai raɗaɗi a Rãnar Ƙiyãma.",
+   "backSentences": [
+    "And We drowned the people of Nuh with the flood when they denied him.",
+    "And whoever denies one messenger has denied all the messengers.",
+    "And We made their drowning an admonition for the people, and We prepared for them, and for whoever followed their way in denial, a painful punishment on the Day of Resurrection."
+   ],
+   "backTranslation": "And We drowned the people of Nuh with the flood when they denied him. And whoever denies one messenger has denied all the messengers. And We made their drowning an admonition for the people, and We prepared for them, and for whoever followed their way in denial, a painful punishment on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:38",
+   "ar": "وأهلكنا عادًا قوم هود، وثمود قوم صالح، وأصحاب البئر وأممًا كثيرة بين قوم نوح وعاد وثمود وأصحاب الرسِّ، لا يعلمهم إلا الله.",
+   "sentences": [
+    "Kuma Mun halaka Ãdãwa, mutãnen Hũdu, da Samũdãwa, mutãnen Sãlihu, da mutãnen rijiya, da al'ummomi mãsu yawa a tsakãnin mutãnen Nũhu da Ãdãwa da Samũdãwa da mutãnen Rassi, bãbu wanda yake saninsu fãce Allah."
+   ],
+   "text": "Kuma Mun halaka Ãdãwa, mutãnen Hũdu, da Samũdãwa, mutãnen Sãlihu, da mutãnen rijiya, da al'ummomi mãsu yawa a tsakãnin mutãnen Nũhu da Ãdãwa da Samũdãwa da mutãnen Rassi, bãbu wanda yake saninsu fãce Allah.",
+   "backSentences": [
+    "And We destroyed 'Ad, the people of Hud, and Thamud, the people of Salih, and the people of the well, and many nations between the people of Nuh and 'Ad and Thamud and the people of ar-Rass, none knows them except Allah."
+   ],
+   "backTranslation": "And We destroyed 'Ad, the people of Hud, and Thamud, the people of Salih, and the people of the well, and many nations between the people of Nuh and 'Ad and Thamud and the people of ar-Rass, none knows them except Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:39",
+   "ar": "وكل الأمم بيَّنَّا لهم الحجج، ووضَّحنا لهم الأدلة، وأزحنا الأعذار عنهم، ومع ذلك لم يؤمنوا، فأهلكناهم بالعذاب إهلاكًا.",
+   "sentences": [
+    "Kuma dukan al'ummomi Mun bayyana musu hujjõji, kuma Mun kãwo musu dalĩlai, kuma Mun kõre musu kõwane uzuri, kuma tãre da haka ba su yi ĩmãni ba, sai Muka halaka su da azãba, halakãwa."
+   ],
+   "text": "Kuma dukan al'ummomi Mun bayyana musu hujjõji, kuma Mun kãwo musu dalĩlai, kuma Mun kõre musu kõwane uzuri, kuma tãre da haka ba su yi ĩmãni ba, sai Muka halaka su da azãba, halakãwa.",
+   "backSentences": [
+    "And to all the nations We made clear the arguments, and We clarified the proofs for them, and We removed the excuses from them, and yet they did not believe, so We destroyed them with punishment, a destruction."
+   ],
+   "backTranslation": "And to all the nations We made clear the arguments, and We clarified the proofs for them, and We removed the excuses from them, and yet they did not believe, so We destroyed them with punishment, a destruction.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:40",
+   "ar": "ولقد كان مشركو \"مكة\" يمرون في أسفارهم على قرية قوم لوط، وهي قرية \"سدوم\" التي أُهلِكت بالحجارة من السماء، فلم يعتبروا بها، بل كانوا لا يرجون معادًا يوم القيامة يجازون فيه.",
+   "sentences": [
+    "Kuma lalle mushirikan “Makka” sun kasance sunã wucẽwa a cikin tafiye-tafiyensu a kan alƙaryar mutãnen Lũɗu, wadda ita ce alƙaryar “Sadũm”, wadda aka halaka ta da duwatsu daga sama, sai ba su yi tunãni da ita ba, sai dai sun kasance bã su kwaɗayin kõmãwa a Rãnar Ƙiyãma da za a sãka musu a cikinta."
+   ],
+   "text": "Kuma lalle mushirikan “Makka” sun kasance sunã wucẽwa a cikin tafiye-tafiyensu a kan alƙaryar mutãnen Lũɗu, wadda ita ce alƙaryar “Sadũm”, wadda aka halaka ta da duwatsu daga sama, sai ba su yi tunãni da ita ba, sai dai sun kasance bã su kwaɗayin kõmãwa a Rãnar Ƙiyãma da za a sãka musu a cikinta.",
+   "backSentences": [
+    "And the polytheists of “Makkah” used to pass in their journeys by the town of the people of Lut, which is the town of “Sodom”, which was destroyed with stones from the sky, but they did not take a lesson from it, rather they did not hope for a return on the Day of Resurrection in which they would be requited."
+   ],
+   "backTranslation": "And the polytheists of “Makkah” used to pass in their journeys by the town of the people of Lut, which is the town of “Sodom”, which was destroyed with stones from the sky, but they did not take a lesson from it, rather they did not hope for a return on the Day of Resurrection in which they would be requited.",
+   "glossaryTerms": [
+    "m.makkah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:41",
+   "ar": "وإذا رآك هؤلاء المكذبون - أيها الرسول - استهزؤوا بك قائلين: أهذا الذي يزعم أن الله بعثه رسولا إلينا؟ إنه قارب أن يصرفنا عن عبادة أصنامنا بقوة حجته وبيانه، لولا أن ثَبَتْنا على عبادتها، وسوف يعلمون حين يرون ما يستحقون من العذاب: مَن أضل دينًا أهم أم محمد؟",
+   "sentences": [
+    "Kuma idan waɗannan mãsu ƙaryatãwa suka gan ka – yã kai Manzo – sai su yi maka izgili sunã cẽwa: Shin, wannan ne wanda yake da'awar cẽwa Allah Ya aiko shi Manzo zuwa gare mu?",
+    "Lalle shi, yã kusa ya karkatar da mu daga bauta wa gumãkanmu, da ƙarfin hujjarsa da bayãninsa, dã bã mu tabbata a kan bauta musu ba, kuma zã su sani, a lõkacin da suka ga abin da suka cancanta na azãba: wãne ne mafi ɓãta addĩni, sũ kõ Muhammadu?"
+   ],
+   "text": "Kuma idan waɗannan mãsu ƙaryatãwa suka gan ka – yã kai Manzo – sai su yi maka izgili sunã cẽwa: Shin, wannan ne wanda yake da'awar cẽwa Allah Ya aiko shi Manzo zuwa gare mu? Lalle shi, yã kusa ya karkatar da mu daga bauta wa gumãkanmu, da ƙarfin hujjarsa da bayãninsa, dã bã mu tabbata a kan bauta musu ba, kuma zã su sani, a lõkacin da suka ga abin da suka cancanta na azãba: wãne ne mafi ɓãta addĩni, sũ kõ Muhammadu?",
+   "backSentences": [
+    "And when these deniers see you – O Messenger – they mock you, saying: Is this the one who claims that Allah sent him as a messenger to us?",
+    "Indeed he was about to turn us away from worshipping our idols, by the strength of his argument and his clarity, had we not remained firm in worshipping them, and they will know, when they see what they deserve of punishment: who is more astray in religion, they or Muhammad?"
+   ],
+   "backTranslation": "And when these deniers see you – O Messenger – they mock you, saying: Is this the one who claims that Allah sent him as a messenger to us? Indeed he was about to turn us away from worshipping our idols, by the strength of his argument and his clarity, had we not remained firm in worshipping them, and they will know, when they see what they deserve of punishment: who is more astray in religion, they or Muhammad?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:42",
+   "ar": "وإذا رآك هؤلاء المكذبون - أيها الرسول - استهزؤوا بك قائلين: أهذا الذي يزعم أن الله بعثه رسولا إلينا؟ إنه قارب أن يصرفنا عن عبادة أصنامنا بقوة حجته وبيانه، لولا أن ثَبَتْنا على عبادتها، وسوف يعلمون حين يرون ما يستحقون من العذاب: مَن أضل دينًا أهم أم محمد؟",
+   "sentences": [
+    "Kuma idan waɗannan mãsu ƙaryatãwa suka gan ka – yã kai Manzo – sai su yi maka izgili sunã cẽwa: Shin, wannan ne wanda yake da'awar cẽwa Allah Ya aiko shi Manzo zuwa gare mu?",
+    "Lalle shi, yã kusa ya karkatar da mu daga bauta wa gumãkanmu, da ƙarfin hujjarsa da bayãninsa, dã bã mu tabbata a kan bauta musu ba, kuma zã su sani, a lõkacin da suka ga abin da suka cancanta na azãba: wãne ne mafi ɓãta addĩni, sũ kõ Muhammadu?"
+   ],
+   "text": "Kuma idan waɗannan mãsu ƙaryatãwa suka gan ka – yã kai Manzo – sai su yi maka izgili sunã cẽwa: Shin, wannan ne wanda yake da'awar cẽwa Allah Ya aiko shi Manzo zuwa gare mu? Lalle shi, yã kusa ya karkatar da mu daga bauta wa gumãkanmu, da ƙarfin hujjarsa da bayãninsa, dã bã mu tabbata a kan bauta musu ba, kuma zã su sani, a lõkacin da suka ga abin da suka cancanta na azãba: wãne ne mafi ɓãta addĩni, sũ kõ Muhammadu?",
+   "backSentences": [
+    "And when these deniers see you – O Messenger – they mock you, saying: Is this the one who claims that Allah sent him as a messenger to us?",
+    "Indeed he was about to turn us away from worshipping our idols, by the strength of his argument and his clarity, had we not remained firm in worshipping them, and they will know, when they see what they deserve of punishment: who is more astray in religion, they or Muhammad?"
+   ],
+   "backTranslation": "And when these deniers see you – O Messenger – they mock you, saying: Is this the one who claims that Allah sent him as a messenger to us? Indeed he was about to turn us away from worshipping our idols, by the strength of his argument and his clarity, had we not remained firm in worshipping them, and they will know, when they see what they deserve of punishment: who is more astray in religion, they or Muhammad?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:43",
+   "ar": "انظر - أيها الرسول - متعجبًا إلى مَن أطاع هواه كطاعة الله، أفأنت تكون عليه حفيظًا حتى تردَّه إلى الإيمان؟",
+   "sentences": [
+    "Dũba – yã kai Manzo – kanã mai mamãki ga wanda ya bi son zuciyarsa kamar ɗã'ar Allah. Shin, kai ne kake zama mai tsaro a kansa har ka mayar da shi zuwa ga ĩmãni?"
+   ],
+   "text": "Dũba – yã kai Manzo – kanã mai mamãki ga wanda ya bi son zuciyarsa kamar ɗã'ar Allah. Shin, kai ne kake zama mai tsaro a kansa har ka mayar da shi zuwa ga ĩmãni?",
+   "backSentences": [
+    "Look – O Messenger – in amazement at the one who obeyed his desire like the obedience of Allah. Are you the one who would be a guardian over him so that you bring him back to faith?"
+   ],
+   "backTranslation": "Look – O Messenger – in amazement at the one who obeyed his desire like the obedience of Allah. Are you the one who would be a guardian over him so that you bring him back to faith?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:45",
+   "ar": "ألم تر كيف مدَّ الله الظل من طلوع الفجر إلى طلوع الشمس؟ ولو شاء لجعله ثابتًا مستقرًا لا تزيله الشمس، ثم جعلنا الشمس علامة يُستَدَلُّ بأحوالها على أحواله، ثم تَقَلَّصَ الظل يسيرًا يسيرًا، فكلما ازداد ارتفاع الشمس ازداد نقصانه. وذلك من الأدلة على قدرة الله وعظمته، وأنه وحده المستحق للعبادة دون سواه.",
+   "sentences": [
+    "Shin, ba ka ga yadda Allah Ya miƙe inuwa daga fitar alfijir zuwa fitar rãnã ba?",
+    "Kuma dã Ya so, dã Ya sanya ta tabbatacciya, a tsaye, rãnã bã ta kõre ta, sa'an nan Muka sanya rãnã alãma, anã yin dalĩli da hãlin rãnã a kan hãlin inuwa, sa'an nan inuwar ta ragu kaɗan kaɗan, dukkan lõkacin da ɗaukakar rãnã ta ƙãru, sai ta ƙãra raguwa.",
+    "Kuma wannan yanã daga dalĩlai a kan ikon Allah da girmanSa, kuma cẽwa Shi kaɗai ne Wanda Ya cancanci a bauta Masa, bã waninSa ba."
+   ],
+   "text": "Shin, ba ka ga yadda Allah Ya miƙe inuwa daga fitar alfijir zuwa fitar rãnã ba? Kuma dã Ya so, dã Ya sanya ta tabbatacciya, a tsaye, rãnã bã ta kõre ta, sa'an nan Muka sanya rãnã alãma, anã yin dalĩli da hãlin rãnã a kan hãlin inuwa, sa'an nan inuwar ta ragu kaɗan kaɗan, dukkan lõkacin da ɗaukakar rãnã ta ƙãru, sai ta ƙãra raguwa. Kuma wannan yanã daga dalĩlai a kan ikon Allah da girmanSa, kuma cẽwa Shi kaɗai ne Wanda Ya cancanci a bauta Masa, bã waninSa ba.",
+   "backSentences": [
+    "Have you not seen how Allah extended the shadow from the rising of the dawn to the rising of the sun?",
+    "And if He willed, He would have made it fixed and still, the sun not removing it, then We made the sun a sign, by whose states the states of the shadow are inferred, then the shadow shrank little by little, so whenever the sun's height increased its shrinking increased.",
+    "And this is among the proofs of Allah's power and His greatness, and that He alone is the One Who deserves to be worshipped, none other than Him."
+   ],
+   "backTranslation": "Have you not seen how Allah extended the shadow from the rising of the dawn to the rising of the sun? And if He willed, He would have made it fixed and still, the sun not removing it, then We made the sun a sign, by whose states the states of the shadow are inferred, then the shadow shrank little by little, so whenever the sun's height increased its shrinking increased. And this is among the proofs of Allah's power and His greatness, and that He alone is the One Who deserves to be worshipped, none other than Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:46",
+   "ar": "ألم تر كيف مدَّ الله الظل من طلوع الفجر إلى طلوع الشمس؟ ولو شاء لجعله ثابتًا مستقرًا لا تزيله الشمس، ثم جعلنا الشمس علامة يُستَدَلُّ بأحوالها على أحواله، ثم تَقَلَّصَ الظل يسيرًا يسيرًا، فكلما ازداد ارتفاع الشمس ازداد نقصانه. وذلك من الأدلة على قدرة الله وعظمته، وأنه وحده المستحق للعبادة دون سواه.",
+   "sentences": [
+    "Shin, ba ka ga yadda Allah Ya miƙe inuwa daga fitar alfijir zuwa fitar rãnã ba?",
+    "Kuma dã Ya so, dã Ya sanya ta tabbatacciya, a tsaye, rãnã bã ta kõre ta, sa'an nan Muka sanya rãnã alãma, anã yin dalĩli da hãlin rãnã a kan hãlin inuwa, sa'an nan inuwar ta ragu kaɗan kaɗan, dukkan lõkacin da ɗaukakar rãnã ta ƙãru, sai ta ƙãra raguwa.",
+    "Kuma wannan yanã daga dalĩlai a kan ikon Allah da girmanSa, kuma cẽwa Shi kaɗai ne Wanda Ya cancanci a bauta Masa, bã waninSa ba."
+   ],
+   "text": "Shin, ba ka ga yadda Allah Ya miƙe inuwa daga fitar alfijir zuwa fitar rãnã ba? Kuma dã Ya so, dã Ya sanya ta tabbatacciya, a tsaye, rãnã bã ta kõre ta, sa'an nan Muka sanya rãnã alãma, anã yin dalĩli da hãlin rãnã a kan hãlin inuwa, sa'an nan inuwar ta ragu kaɗan kaɗan, dukkan lõkacin da ɗaukakar rãnã ta ƙãru, sai ta ƙãra raguwa. Kuma wannan yanã daga dalĩlai a kan ikon Allah da girmanSa, kuma cẽwa Shi kaɗai ne Wanda Ya cancanci a bauta Masa, bã waninSa ba.",
+   "backSentences": [
+    "Have you not seen how Allah extended the shadow from the rising of the dawn to the rising of the sun?",
+    "And if He willed, He would have made it fixed and still, the sun not removing it, then We made the sun a sign, by whose states the states of the shadow are inferred, then the shadow shrank little by little, so whenever the sun's height increased its shrinking increased.",
+    "And this is among the proofs of Allah's power and His greatness, and that He alone is the One Who deserves to be worshipped, none other than Him."
+   ],
+   "backTranslation": "Have you not seen how Allah extended the shadow from the rising of the dawn to the rising of the sun? And if He willed, He would have made it fixed and still, the sun not removing it, then We made the sun a sign, by whose states the states of the shadow are inferred, then the shadow shrank little by little, so whenever the sun's height increased its shrinking increased. And this is among the proofs of Allah's power and His greatness, and that He alone is the One Who deserves to be worshipped, none other than Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:47",
+   "ar": "والله تعالى هو الذي جعل لكم الليل ساترًا لكم بظلامه كما يستركم اللباس، وجعل النوم راحة لأبدانكم، وجعل لكم النهار؛ لتنتشروا في الأرض، وتطلبوا معايشكم.",
+   "sentences": [
+    "Kuma Allah Maɗaukaki Shĩ ne Wanda Ya sanya muku dare mai rufe ku da duhunsa kamar yadda tufa take rufe ku, kuma Ya sanya barci hũtãwa ga jikunanku, kuma Ya sanya muku yini;",
+    "dõmin ku wãtsu a cikin ƙasa, kuma ku nẽmi abũbuwan rãyuwarku."
+   ],
+   "text": "Kuma Allah Maɗaukaki Shĩ ne Wanda Ya sanya muku dare mai rufe ku da duhunsa kamar yadda tufa take rufe ku, kuma Ya sanya barci hũtãwa ga jikunanku, kuma Ya sanya muku yini; dõmin ku wãtsu a cikin ƙasa, kuma ku nẽmi abũbuwan rãyuwarku.",
+   "backSentences": [
+    "And Allah, the Exalted, is the One Who made the night for you a covering with its darkness as clothing covers you, and made sleep a rest for your bodies, and made for you the day;",
+    "so that you spread out in the land and seek your means of living."
+   ],
+   "backTranslation": "And Allah, the Exalted, is the One Who made the night for you a covering with its darkness as clothing covers you, and made sleep a rest for your bodies, and made for you the day; so that you spread out in the land and seek your means of living.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:48",
+   "ar": "وهو الذي أرسل الرياح التي تحمل السحاب، تبشر الناس بالمطر رحمة منه، وأنزلنا من السماء ماء يُتَطَهَّر به؛ لنخرج به النبات في مكان لا نبات فيه، فيحيا البلد الجدب بعد موات، ونُسْقي ذلك الماء مِن خَلْقِنا كثيرًا من الأنعام والناس.",
+   "sentences": [
+    "Kuma Shĩ ne Wanda Ya aiko iskõki waɗanda suke ɗaukar girgije, sunã yi wa mutãne bushãra da ruwa, rahama daga gare Shi, kuma Muka saukar da ruwa daga sama wanda anã yin tsarki da shi;",
+    "dõmin Mu fitar da tsirrai da shi a wurin da bãbu tsirrai a cikinsa, sai ƙasar da bã ta da tsirrai ta rãyu bayan mutuwa, kuma Munã shayar da wannan ruwa ga mãsu yawa daga dabbõbin ni'ima da mutãne daga halittarMu."
+   ],
+   "text": "Kuma Shĩ ne Wanda Ya aiko iskõki waɗanda suke ɗaukar girgije, sunã yi wa mutãne bushãra da ruwa, rahama daga gare Shi, kuma Muka saukar da ruwa daga sama wanda anã yin tsarki da shi; dõmin Mu fitar da tsirrai da shi a wurin da bãbu tsirrai a cikinsa, sai ƙasar da bã ta da tsirrai ta rãyu bayan mutuwa, kuma Munã shayar da wannan ruwa ga mãsu yawa daga dabbõbin ni'ima da mutãne daga halittarMu.",
+   "backSentences": [
+    "And He is the One Who sent the winds that carry the clouds, giving the people good news of the rain, a mercy from Him, and We sent down from the sky water with which purification is made;",
+    "so that We bring forth plants with it in a place where there are no plants, so the barren land comes alive after death, and We give that water to drink to many of the cattle and the people of Our creation."
+   ],
+   "backTranslation": "And He is the One Who sent the winds that carry the clouds, giving the people good news of the rain, a mercy from Him, and We sent down from the sky water with which purification is made; so that We bring forth plants with it in a place where there are no plants, so the barren land comes alive after death, and We give that water to drink to many of the cattle and the people of Our creation.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:49",
+   "ar": "وهو الذي أرسل الرياح التي تحمل السحاب، تبشر الناس بالمطر رحمة منه، وأنزلنا من السماء ماء يُتَطَهَّر به؛ لنخرج به النبات في مكان لا نبات فيه، فيحيا البلد الجدب بعد موات، ونُسْقي ذلك الماء مِن خَلْقِنا كثيرًا من الأنعام والناس.",
+   "sentences": [
+    "Kuma Shĩ ne Wanda Ya aiko iskõki waɗanda suke ɗaukar girgije, sunã yi wa mutãne bushãra da ruwa, rahama daga gare Shi, kuma Muka saukar da ruwa daga sama wanda anã yin tsarki da shi;",
+    "dõmin Mu fitar da tsirrai da shi a wurin da bãbu tsirrai a cikinsa, sai ƙasar da bã ta da tsirrai ta rãyu bayan mutuwa, kuma Munã shayar da wannan ruwa ga mãsu yawa daga dabbõbin ni'ima da mutãne daga halittarMu."
+   ],
+   "text": "Kuma Shĩ ne Wanda Ya aiko iskõki waɗanda suke ɗaukar girgije, sunã yi wa mutãne bushãra da ruwa, rahama daga gare Shi, kuma Muka saukar da ruwa daga sama wanda anã yin tsarki da shi; dõmin Mu fitar da tsirrai da shi a wurin da bãbu tsirrai a cikinsa, sai ƙasar da bã ta da tsirrai ta rãyu bayan mutuwa, kuma Munã shayar da wannan ruwa ga mãsu yawa daga dabbõbin ni'ima da mutãne daga halittarMu.",
+   "backSentences": [
+    "And He is the One Who sent the winds that carry the clouds, giving the people good news of the rain, a mercy from Him, and We sent down from the sky water with which purification is made;",
+    "so that We bring forth plants with it in a place where there are no plants, so the barren land comes alive after death, and We give that water to drink to many of the cattle and the people of Our creation."
+   ],
+   "backTranslation": "And He is the One Who sent the winds that carry the clouds, giving the people good news of the rain, a mercy from Him, and We sent down from the sky water with which purification is made; so that We bring forth plants with it in a place where there are no plants, so the barren land comes alive after death, and We give that water to drink to many of the cattle and the people of Our creation.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:25:52",
    "ar": "ولو شئنا لبعثنا في كل قرية نذيرًا، يدعوهم إلى الله عز وجل، وينذرهم عذابه، ولكنا جعلناك - أيها الرسول - مبعوثًا إلى جميع أهل الأرض، وأمرناك أن تبلغهم هذا القرآن، فلا تطع الكافرين في ترك شيء مما أرسلتَ به، بل ابذل جهدك في تبليغ الرسالة، وجاهد الكافرين بهذا القرآن جهادًا كبيرًا، لا يخالطه فتور.",
    "sentences": [
