@@ -17756,6 +17756,54 @@
    "reviewer": null
   },
   {
+   "id": "quran:8:62",
+   "ar": "وإن أراد الذين عاهدوك المكر بك فإن الله سيكفيك خداعهم؛ إنه هو الذي أنزل عليك نصره وقوَّاك بالمؤمنين من المهاجرين والأنصار، وجَمَع بين قلوبهم بعد التفرق، لو أنفقت مال الدنيا على جمع قلوبهم ما استطعت إلى ذلك سبيلا ولكن الله جمع بينها على الإيمان فأصبحوا إخوانًا متحابين، إنه عزيز في مُلْكه، حكيم في أمره وتدبيره.",
+   "sentences": [
+    "E se os que pactuaram contigo quiserem lograr-te com estratagema, Allah bastar-te-á contra o seu engano;",
+    "Ele é Quem fez descer sobre ti a Sua vitória e te fortaleceu com os crentes dos emigrantes e dos auxiliares, e juntou os seus corações depois da dispersão; se gastasses o dinheiro do mundo para juntar os seus corações, não terias caminho para isso, mas Allah juntou-os na fé, e tornaram-se irmãos que se amam; por certo, Ele é Todo-Poderoso no Seu reino, Sábio na Sua ordem e gestão."
+   ],
+   "text": "E se os que pactuaram contigo quiserem lograr-te com estratagema, Allah bastar-te-á contra o seu engano; Ele é Quem fez descer sobre ti a Sua vitória e te fortaleceu com os crentes dos emigrantes e dos auxiliares, e juntou os seus corações depois da dispersão; se gastasses o dinheiro do mundo para juntar os seus corações, não terias caminho para isso, mas Allah juntou-os na fé, e tornaram-se irmãos que se amam; por certo, Ele é Todo-Poderoso no Seu reino, Sábio na Sua ordem e gestão.",
+   "backSentences": [
+    "And if those who made a pact with you want to outwit you with a ruse, Allah will suffice you against their deception;",
+    "He is the One who sent down upon you His victory and strengthened you with the believers of the emigrants and the helpers, and united their hearts after the dispersion; if you had spent the money of the world to unite their hearts, you would have had no way to that, but Allah united them upon faith, and they became brothers who love one another; indeed, He is Mighty in His dominion, Wise in His command and management."
+   ],
+   "backTranslation": "And if those who made a pact with you want to outwit you with a ruse, Allah will suffice you against their deception; He is the One who sent down upon you His victory and strengthened you with the believers of the emigrants and the helpers, and united their hearts after the dispersion; if you had spent the money of the world to unite their hearts, you would have had no way to that, but Allah united them upon faith, and they became brothers who love one another; indeed, He is Mighty in His dominion, Wise in His command and management.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:63",
+   "ar": "وإن أراد الذين عاهدوك المكر بك فإن الله سيكفيك خداعهم؛ إنه هو الذي أنزل عليك نصره وقوَّاك بالمؤمنين من المهاجرين والأنصار، وجَمَع بين قلوبهم بعد التفرق، لو أنفقت مال الدنيا على جمع قلوبهم ما استطعت إلى ذلك سبيلا ولكن الله جمع بينها على الإيمان فأصبحوا إخوانًا متحابين، إنه عزيز في مُلْكه، حكيم في أمره وتدبيره.",
+   "sentences": [
+    "E se os que pactuaram contigo quiserem lograr-te com estratagema, Allah bastar-te-á contra o seu engano;",
+    "Ele é Quem fez descer sobre ti a Sua vitória e te fortaleceu com os crentes dos emigrantes e dos auxiliares, e juntou os seus corações depois da dispersão; se gastasses o dinheiro do mundo para juntar os seus corações, não terias caminho para isso, mas Allah juntou-os na fé, e tornaram-se irmãos que se amam; por certo, Ele é Todo-Poderoso no Seu reino, Sábio na Sua ordem e gestão."
+   ],
+   "text": "E se os que pactuaram contigo quiserem lograr-te com estratagema, Allah bastar-te-á contra o seu engano; Ele é Quem fez descer sobre ti a Sua vitória e te fortaleceu com os crentes dos emigrantes e dos auxiliares, e juntou os seus corações depois da dispersão; se gastasses o dinheiro do mundo para juntar os seus corações, não terias caminho para isso, mas Allah juntou-os na fé, e tornaram-se irmãos que se amam; por certo, Ele é Todo-Poderoso no Seu reino, Sábio na Sua ordem e gestão.",
+   "backSentences": [
+    "And if those who made a pact with you want to outwit you with a ruse, Allah will suffice you against their deception;",
+    "He is the One who sent down upon you His victory and strengthened you with the believers of the emigrants and the helpers, and united their hearts after the dispersion; if you had spent the money of the world to unite their hearts, you would have had no way to that, but Allah united them upon faith, and they became brothers who love one another; indeed, He is Mighty in His dominion, Wise in His command and management."
+   ],
+   "backTranslation": "And if those who made a pact with you want to outwit you with a ruse, Allah will suffice you against their deception; He is the One who sent down upon you His victory and strengthened you with the believers of the emigrants and the helpers, and united their hearts after the dispersion; if you had spent the money of the world to unite their hearts, you would have had no way to that, but Allah united them upon faith, and they became brothers who love one another; indeed, He is Mighty in His dominion, Wise in His command and management.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:64",
    "ar": "يا أيها النبي إن الله كافيك، وكافي الذين معك من المؤمنين شرَّ أعدائكم.",
    "sentences": [
@@ -18162,6 +18210,56 @@
     "m.allah",
     "m.makkah",
     "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:14",
+   "ar": "يا معشر المؤمنين قاتلوا أعداء الله يعذبهم عز وجل بأيديكم، ويذلهم بالهزيمة والخزي، وينصركم عليهم، ويُعْلِ كلمته، ويشف بهزيمتهم صدوركم التي طالما لحق بها الحزن والغم من كيد هؤلاء المشركين، ويُذْهِب عن قلوب المؤمنين الغيظ. ومن تاب من هؤلاء المعاندين فإن الله يتوب على من يشاء. والله عليم بصدق توبة التائب، حكيم في تدبيره وصنعه ووَضْع تشريعاته لعباده.",
+   "sentences": [
+    "Ó comunidade dos crentes, combatei os inimigos de Allah: Ele, o Poderoso e Majestoso, castigá-los-á pelas vossas mãos, e humilhá-los-á com a derrota e a ignomínia, e vos dará vitória sobre eles, e exaltará a Sua palavra, e curará com a sua derrota os vossos peitos, que tanto atingiu a tristeza e a angústia pelo ardil destes idólatras, e fará desaparecer dos corações dos crentes a raiva.",
+    "E quem dentre estes obstinados se arrepender, Allah aceita o arrependimento de quem Ele quer.",
+    "E Allah é Onisciente da sinceridade do arrependimento de quem se arrepende, Sábio na Sua gestão e na Sua obra e na instituição das Suas legislações para os Seus servos."
+   ],
+   "text": "Ó comunidade dos crentes, combatei os inimigos de Allah: Ele, o Poderoso e Majestoso, castigá-los-á pelas vossas mãos, e humilhá-los-á com a derrota e a ignomínia, e vos dará vitória sobre eles, e exaltará a Sua palavra, e curará com a sua derrota os vossos peitos, que tanto atingiu a tristeza e a angústia pelo ardil destes idólatras, e fará desaparecer dos corações dos crentes a raiva. E quem dentre estes obstinados se arrepender, Allah aceita o arrependimento de quem Ele quer. E Allah é Onisciente da sinceridade do arrependimento de quem se arrepende, Sábio na Sua gestão e na Sua obra e na instituição das Suas legislações para os Seus servos.",
+   "backSentences": [
+    "O community of believers, fight the enemies of Allah: He, the Mighty and Majestic, will punish them by your hands, and humiliate them with defeat and disgrace, and give you victory over them, and exalt His word, and heal with their defeat your chests, which grief and distress from the scheming of these idolaters have long afflicted, and remove the rage from the hearts of the believers.",
+    "And whoever among these obstinate ones repents, Allah accepts the repentance of whom He wills.",
+    "And Allah is All-Knowing of the sincerity of the repenter's repentance, Wise in His management and His work and in laying down His legislations for His servants."
+   ],
+   "backTranslation": "O community of believers, fight the enemies of Allah: He, the Mighty and Majestic, will punish them by your hands, and humiliate them with defeat and disgrace, and give you victory over them, and exalt His word, and heal with their defeat your chests, which grief and distress from the scheming of these idolaters have long afflicted, and remove the rage from the hearts of the believers. And whoever among these obstinate ones repents, Allah accepts the repentance of whom He wills. And Allah is All-Knowing of the sincerity of the repenter's repentance, Wise in His management and His work and in laying down His legislations for His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:15",
+   "ar": "يا معشر المؤمنين قاتلوا أعداء الله يعذبهم عز وجل بأيديكم، ويذلهم بالهزيمة والخزي، وينصركم عليهم، ويُعْلِ كلمته، ويشف بهزيمتهم صدوركم التي طالما لحق بها الحزن والغم من كيد هؤلاء المشركين، ويُذْهِب عن قلوب المؤمنين الغيظ. ومن تاب من هؤلاء المعاندين فإن الله يتوب على من يشاء. والله عليم بصدق توبة التائب، حكيم في تدبيره وصنعه ووَضْع تشريعاته لعباده.",
+   "sentences": [
+    "Ó comunidade dos crentes, combatei os inimigos de Allah: Ele, o Poderoso e Majestoso, castigá-los-á pelas vossas mãos, e humilhá-los-á com a derrota e a ignomínia, e vos dará vitória sobre eles, e exaltará a Sua palavra, e curará com a sua derrota os vossos peitos, que tanto atingiu a tristeza e a angústia pelo ardil destes idólatras, e fará desaparecer dos corações dos crentes a raiva.",
+    "E quem dentre estes obstinados se arrepender, Allah aceita o arrependimento de quem Ele quer.",
+    "E Allah é Onisciente da sinceridade do arrependimento de quem se arrepende, Sábio na Sua gestão e na Sua obra e na instituição das Suas legislações para os Seus servos."
+   ],
+   "text": "Ó comunidade dos crentes, combatei os inimigos de Allah: Ele, o Poderoso e Majestoso, castigá-los-á pelas vossas mãos, e humilhá-los-á com a derrota e a ignomínia, e vos dará vitória sobre eles, e exaltará a Sua palavra, e curará com a sua derrota os vossos peitos, que tanto atingiu a tristeza e a angústia pelo ardil destes idólatras, e fará desaparecer dos corações dos crentes a raiva. E quem dentre estes obstinados se arrepender, Allah aceita o arrependimento de quem Ele quer. E Allah é Onisciente da sinceridade do arrependimento de quem se arrepende, Sábio na Sua gestão e na Sua obra e na instituição das Suas legislações para os Seus servos.",
+   "backSentences": [
+    "O community of believers, fight the enemies of Allah: He, the Mighty and Majestic, will punish them by your hands, and humiliate them with defeat and disgrace, and give you victory over them, and exalt His word, and heal with their defeat your chests, which grief and distress from the scheming of these idolaters have long afflicted, and remove the rage from the hearts of the believers.",
+    "And whoever among these obstinate ones repents, Allah accepts the repentance of whom He wills.",
+    "And Allah is All-Knowing of the sincerity of the repenter's repentance, Wise in His management and His work and in laying down His legislations for His servants."
+   ],
+   "backTranslation": "O community of believers, fight the enemies of Allah: He, the Mighty and Majestic, will punish them by your hands, and humiliate them with defeat and disgrace, and give you victory over them, and exalt His word, and heal with their defeat your chests, which grief and distress from the scheming of these idolaters have long afflicted, and remove the rage from the hearts of the believers. And whoever among these obstinate ones repents, Allah accepts the repentance of whom He wills. And Allah is All-Knowing of the sincerity of the repenter's repentance, Wise in His management and His work and in laying down His legislations for His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
