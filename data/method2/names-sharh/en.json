@@ -7536,9 +7536,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "They will know on that day «that it is Allah who is the perfect in justice», who makes clear to them the realities of the punishment He used to promise them in the world"
+          "status": "draft",
+          "reviewer": null,
+          "back": "They will know on that day «that it is Allah who is the perfect in justice», who makes clear to them the realities of the punishment He used to promise them in the world",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, independent review (en, decision 188), 2026-11-20",
+            "reason": "item: Sahih International's 24:25 «that it is Allah who is the perfect in justice» renders «الحق المبين» as one phrase and does not say «الحق» (the Truth) of this run of at-Tabari («أن الله هو الحق»): «perfect» stands for «المبين», which he does not say here (he puts «الذي يبين لهم» in its place and goes on with it), and «justice» is not «the Truth» whose clearing up the sentence goes on to describe (as Basmeih's «Maha Adil», ms 26; decision 152); no shorter span of 24:25 says «الحق» without it, and Sahih International is the app's English (CLAUDE.md §4); an ayah run has no fallback (as ru, de, ms, pt, az, tr 26; decision 188)"
+          }
         },
         {
           "id": "name-26.meaning.2",
@@ -7600,9 +7605,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "Al-Mubīn is the clear Truth; on the Day of Resurrection He shows people the reality of what He promised them."
+          "status": "draft",
+          "reviewer": null,
+          "back": "Al-Mubīn is the clear Truth; on the Day of Resurrection He shows people the reality of what He promised them.",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, independent review (en, decision 188), 2026-11-20",
+            "reason": "basis: at-Tabari's «أن الله هو الحق الذي يبين لهم» in Sahih International's 24:25 span «that it is Allah who is the perfect in justice», which does not say «الحق» and carries «perfect» for «المبين», a word his run does not say; no shorter span says «الحق» (decision 152), so the quote beside the plain sentence fails, and with it the item (as ru, de, ms, pt, az, tr 26; decision 188)"
+          }
         },
         {
           "id": "name-26.easy.1",

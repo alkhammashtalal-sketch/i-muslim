@@ -1450,6 +1450,24 @@
    "back": "Qatadah",
    "how": "transliteration"
   },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "İbn Zeyd",
+   "back": "Ibn Zayd",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (tr), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-tr188-1.3-0072); keyed «name.» so the person check reads it; «İbn» and «Zeyd» as «İbn Abbâs» and «Üsâme b. Zeyd» write them"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "İbn Kesîr",
+   "back": "Ibn Kathir",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (tr), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-tr188-1.3-0072); keyed «name.» so the person check reads it; the usual Turkish form, as the tr names sharh already writes him"
+  },
   "name.rabiah": {
    "ar": "ربيعة بن عامر",
    "translit": "Rabīʿah ibn ʿĀmir",
