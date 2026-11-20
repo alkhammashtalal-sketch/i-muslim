@@ -1785,6 +1785,12 @@
    "translit": "Ādam",
    "render": "ആദം",
    "back": "Adam"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "ഇസ്മാഈൽ",
+   "back": "Isma'il"
   }
  },
  "templates": {
