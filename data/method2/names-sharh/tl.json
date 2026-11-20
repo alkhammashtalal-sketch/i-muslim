@@ -4822,7 +4822,7 @@
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص169",
             "url": "https://shamela.ws/book/10090/26#p6",
-            "tr": "At ang Al-Ākhir ay nagpapatunay na Siya ang hantungan, at ang As-Samad na pinupuntahan ng mga nilikha dahil sa pagkadulog nila, pag-asa nila, takot nila, at lahat ng hiling nila.",
+            "tr": "At ang Al-Ākhir ay nagpapatunay na Siya ang hantungan, at ang As-Samad na pinupuntahan ng mga nilikha dahil sa pagsamba nila, pag-asa nila, takot nila, at lahat ng hiling nila.",
             "quotes": []
           },
           "back": "And He is the end toward which creatures turn with their hope, their fear and all their requests.",
@@ -4831,7 +4831,12 @@
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
           "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
-          "translatorBack": "And He is the final end toward which creatures turn by their hope, their fear, and all their requests."
+          "translatorBack": "And He is the final end toward which creatures turn by their hope, their fear, and all their requests.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "basis: the same text as 16.meaning.1, fixed as there"
+          }
         },
         {
           "id": "name-16.easy.2",
@@ -8927,7 +8932,7 @@
             "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
             "ref": "",
             "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya255.html",
-            "tr": "Kaya ang Al-Hayy ay ang may ganap na buhay na nag-oobliga ng lahat ng katangian ng Sarili, gaya ng pandinig, paningin, kaalaman, at kakayahan",
+            "tr": "Kaya ang Al-Hayy ay ang may ganap na buhay na kaakibat ang lahat ng katangian ng Sarili, gaya ng pandinig, paningin, kaalaman, at kakayahan",
             "quotes": []
           },
           "back": "And part of the perfection of His life: the perfection of His knowledge, His power, His hearing and His sight.",
@@ -8936,7 +8941,12 @@
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
           "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
-          "translatorBack": "And among the perfection of His life: the perfection of His knowledge, His power, His hearing, and His sight."
+          "translatorBack": "And among the perfection of His life: the perfection of His knowledge, His power, His hearing, and His sight.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "basis: the same text as 30.meaning.2, fixed as there"
+          }
         },
         {
           "id": "name-30.easy.2",
@@ -15567,7 +15577,7 @@
             "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
             "ref": "",
             "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
-            "tr": "Sapagkat ang Al-Quddūs ay nagpapatunay sa paglilinis laban sa bawat kakulangan, at sa pagdakila kay Allāh sa mga katangian Niya at karingalan Niya.",
+            "tr": "Sapagkat ang Al-Quddūs ay nagpapatunay sa pagkamalayo Niya sa bawat kakulangan, at sa pagdakila kay Allāh sa mga katangian Niya at karingalan Niya.",
             "quotes": []
           },
           "back": "Al-Quddūs is far above every deficiency, magnified in His attributes and His majesty.",
@@ -15580,7 +15590,7 @@
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item: «منزه» as 55.meaning.1"
+            "note": "item: «منزه» as 55.meaning.1 | basis: the same text as 55.meaning.1, fixed as there"
           }
         },
         {
@@ -17519,7 +17529,7 @@
             "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
             "ref": "",
             "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura13-aya9.html",
-            "tr": "Ang Al-Mutaʿāl sa lahat ng nilikha Niya sa pamamagitan ng Sarili Niya, kakayahan Niya, at pananaig Niya.",
+            "tr": "Ang Al-Mutaʿāl sa ibabaw ng lahat ng nilikha Niya sa pamamagitan ng Sarili Niya, kakayahan Niya, at pananaig Niya.",
             "quotes": []
           },
           "back": "Al-Mutaʿāl is high above all His creation by His Self, His power and His overpowering.",
@@ -17528,7 +17538,12 @@
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
           "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
-          "translatorBack": "Al-Mutaʿāl is high above all His creation by His Self, His ability, and His overpowering."
+          "translatorBack": "Al-Mutaʿāl is high above all His creation by His Self, His ability, and His overpowering.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "basis: the same text as 62.meaning.0, fixed as there"
+          }
         },
         {
           "id": "name-62.easy.1",
@@ -17789,7 +17804,7 @@
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص235",
             "url": "https://shamela.ws/book/10090/110#p4",
-            "tr": "Ang Al-Mutakabbir higit sa kasamaan, kakulangan, at mga kapintasan, dahil sa kadakilaan Niya at kibriyāʾ Niya",
+            "tr": "Ang Al-Mutakabbir na nakatataas sa kasamaan, kakulangan, at mga kapintasan, dahil sa kadakilaan Niya at kamahalan Niya",
             "quotes": []
           },
           "back": "Al-Mutakabbir is far above every evil, deficiency and defect, because of His greatness and His grandeur.",
@@ -17802,7 +17817,7 @@
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item: «منزه» as 40.meaning.0 («dinadalisay» reads as a cleansing done to Him); «kibriyāʾ» as 59.meaning.0"
+            "note": "item: «منزه» as 40.meaning.0 («dinadalisay» reads as a cleansing done to Him); «kibriyāʾ» as 59.meaning.0 | basis: the same text as 63.meaning.0, fixed as there"
           }
         },
         {
@@ -21654,11 +21669,11 @@
             "book": "تفسير القرآن العظيم",
             "ref": "",
             "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura15-aya23.html",
-            "tr": "At ipinaalam Niya, ang Kataas-taasan: «magmamana ng lupa at ng sinumang nasa ibabaw nito, at tungo sa Amin sila pababalikin».",
+            "tr": "At ipinaalam Niya, ang Kataas-taasan: «Tunay na Kami ay magmamana ng lupa at ng sinumang nasa ibabaw nito, at tungo sa Amin sila pababalikin».",
             "quotes": [
               {
                 "kind": "human",
-                "text": "magmamana ng lupa at ng sinumang nasa ibabaw nito, at tungo sa Amin sila pababalikin",
+                "text": "Tunay na Kami ay magmamana ng lupa at ng sinumang nasa ibabaw nito, at tungo sa Amin sila pababalikin",
                 "source": "quran:19:40",
                 "translator": "Rowwad Translation Center (QuranEnc tagalog_rwwad 1.1.4)",
                 "span": true
@@ -21671,7 +21686,12 @@
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
           "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
-          "translatorBack": "Al-Wārith is the Remaining after the passing of creation; the earth and whoever is on it return to Him."
+          "translatorBack": "Al-Wārith is the Remaining after the passing of creation; the earth and whoever is on it return to Him.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "basis: the same text as 77.meaning.1, fixed as there"
+          }
         },
         {
           "id": "name-77.easy.1",
@@ -25401,9 +25421,10 @@
           "quotes": [],
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "back": "And the second kind: that Allāh makes His servant free of need of the unlawful through His lawful, and of anyone other than Him through His bounty."
         },
         {
           "id": "name-90.deep.5",
@@ -25451,12 +25472,13 @@
           "url": "https://shamela.ws/book/10090/30#p2",
           "tr": "Ang marangal na mga pangalang ito ay kabilang sa mga magkabaligtad na pangalan, na hindi nararapat na purihin si Allāh sa pamamagitan ng mga ito maliban sa bawat isa kasama ng isa pa, sapagkat ang ganap na kasakdalan ay nagmumula sa pagsasama ng dalawang katangian; kaya Siya ang Al-Qābid sa mga panustos, mga ispiritu, at mga kaluluwa, at ang Al-Bāsit sa mga panustos, awa, at mga puso",
           "quotes": [],
-          "back": "These noble names are among the opposing names, by which Allāh should not be praised except each one with the other, because absolute perfection comes from the joining of the two attributes; so He is Al-Qābid of provisions, spirits, and souls, and Al-Bāsit of provisions, mercy, and hearts",
+          "back": "These noble names are among the paired opposite names by which Allāh should not be praised except each with the other, because absolute perfection comes from the joining of the two attributes; so He is Al-Qābid of provisions, spirits and souls, and Al-Bāsit of provisions, mercy and hearts",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "These noble names are among the opposing names, by which Allāh should not be praised except each one with the other, because absolute perfection comes from the joining of the two attributes; so He is Al-Qābid of provisions, spirits, and souls, and Al-Bāsit of provisions, mercy, and hearts"
         },
         {
           "id": "name-91.meaning.1",
@@ -25470,12 +25492,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/8290",
           "tr": "Ibig sabihin: si Allāh, ang Kataas-taasan, ay Siya na nagpapamura ng mga bagay at nagpapamahal ng mga ito, at Siya ang nagpapahigpit ng panustos sa sinumang niloloob Niya at nagpapaluwag nito sa sinumang niloloob Niya",
           "quotes": [],
-          "back": "That is: Allāh, the Most High, is He who makes things cheap and makes them dear, and He restricts provision for whom He wills and widens it for whom He wills",
+          "back": "That is: Allāh, the Most High, is the one who makes things cheap and makes them dear, and He is the one who straitens provision for whom He wills and widens it for whom He wills",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "That is: Allāh, the Most High, is He who makes things cheap and makes them dear, and He restricts provision for whom He wills and widens it for whom He wills"
         },
         {
           "id": "name-91.easy.0",
@@ -25498,12 +25521,13 @@
             "tr": "Na hindi nararapat na purihin si Allāh sa pamamagitan ng mga ito maliban sa bawat isa kasama ng isa pa, sapagkat ang ganap na kasakdalan ay nagmumula sa pagsasama ng dalawang katangian",
             "quotes": []
           },
-          "back": "Al-Qābid and Al-Bāsit are two names mentioned together, because perfection is in the joining of the two attributes.",
+          "back": "Al-Qābid and Al-Bāsit are two names mentioned together, because perfection lies in the joining of the two attributes.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Al-Qābid and Al-Bāsit are two names mentioned together, because perfection is in the joining of the two attributes."
         },
         {
           "id": "name-91.easy.1",
@@ -25526,12 +25550,13 @@
             "tr": "At Siya ang nagpapahigpit ng panustos sa sinumang niloloob Niya at nagpapaluwag nito sa sinumang niloloob Niya",
             "quotes": []
           },
-          "back": "So Allāh restricts provision for whom He wills and widens it for whom He wills, by His wisdom.",
+          "back": "So Allāh straitens provision for whom He wills and widens it for whom He wills, according to His wisdom.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So Allāh restricts provision for whom He wills and widens it for whom He wills, by His wisdom."
         },
         {
           "id": "name-91.easy.2",
@@ -25554,12 +25579,13 @@
             "tr": "Kaya kailangan sa lingkod na umamin sa karunungan ni Allāh, gaya ng kailangan sa kanyang umamin sa biyaya Niya at magpasalamat sa Kanya sa pamamagitan ng dila niya, puso niya, at mga bahagi ng katawan niya.",
             "quotes": []
           },
-          "back": "So when He widens for you, thank Him with your tongue, your heart, and your deed; and when He restricts, know that He has wisdom in that.",
+          "back": "So when He widens for you, thank Him with your tongue, your heart and your deeds; and when He straitens, know that He has wisdom in it.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So when He widens for you, thank Him with your tongue, your heart, and your deed; and when He restricts, know that He has wisdom in that."
         },
         {
           "id": "name-91.deep.1",
@@ -25573,12 +25599,13 @@
           "url": "https://shamela.ws/book/10090/31#p2",
           "tr": "At ang lahat ng mga bagay na ito ay sumusunod sa katarungan Niya, karunungan Niya, at papuri Niya",
           "quotes": [],
-          "back": "And all these matters follow His justice, His wisdom, and His praise",
+          "back": "And all these matters follow His justice, His wisdom and His praise",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And all these matters follow His justice, His wisdom, and His praise"
         },
         {
           "id": "name-91.deep.2",
@@ -25592,12 +25619,13 @@
           "url": "https://shamela.ws/book/10090/31#p4",
           "tr": "At ito ay nag-oobliga sa lingkod na isagawa ang tawḥīd kay Allāh, at umasa sa Panginoon niya sa pagkamit ng iniibig niya, at magsikap sa paggawa ng mga kapaki-pakinabang na sanhi, sapagkat ang mga ito ay lugar ng karunungan ni Allāh",
           "quotes": [],
-          "back": "And this obliges the servant to uphold tawḥīd of Allāh, and rely on his Lord to attain what he loves, and strive in doing the beneficial causes, for they are the place of Allāh's wisdom",
+          "back": "And this obliges the servant to uphold the oneness of Allāh, rely on his Lord for attaining what he loves, and strive in doing beneficial means, for they are the place of Allāh's wisdom",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And this obliges the servant to uphold tawḥīd of Allāh, and rely on his Lord to attain what he loves, and strive in doing the beneficial causes, for they are the place of Allāh's wisdom"
         },
         {
           "id": "name-91.deep.3",
@@ -25611,12 +25639,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/8290",
           "tr": "Ang Al-Bāsit at ang Ar-Rāziq ay kabilang sa mga pangalan ni Allāh, ang Kataas-taasan, at inilalarawan si Allāh ng pagpapahigpit at pagpapaluwag.",
           "quotes": [],
-          "back": "Al-Bāsit and Ar-Rāziq are among the names of Allāh, the Most High, and Allāh is described with restricting and widening.",
+          "back": "Al-Bāsit and Ar-Rāziq are among the names of Allāh, the Most High, and Allāh is described with withholding and extending.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Al-Bāsit and Ar-Rāziq are among the names of Allāh, the Most High, and Allāh is described with restricting and widening."
         },
         {
           "id": "name-91.deep.5",
@@ -25638,12 +25667,13 @@
               "span": true
             }
           ],
-          "back": "«Allāh restricts and expands» That is: He widens provision for whom He wills and withholds it from whom He wills; so all disposal is in His hands and the axis of matters returns to Him; so withholding does not widen provision, and spending does not restrict it",
+          "back": "«Allāh withholds and extends» That is: He widens provision for whom He wills and withholds it from whom He wills; so all disposal is in His hands and the pivot of matters returns to Him; so holding back does not widen provision, and spending does not straiten it",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "«Allāh restricts and expands» That is: He widens provision for whom He wills and withholds it from whom He wills; so all disposal is in His hands and the axis of matters returns to Him; so withholding does not widen provision, and spending does not restrict it"
         },
         {
           "id": "name-91.deep.6",
@@ -25666,12 +25696,13 @@
             "tr": "Kaya ang pagpigil ay hindi nagpapaluwag ng panustos, at ang paggugol ay hindi nagpapahigpit nito, at sa kabila niyon ang paggugol ay hindi nasasayang para sa mga may-ari nito",
             "quotes": []
           },
-          "back": "So the one who spends in the way of Allāh does not fear poverty; withholding does not widen provision, and spending does not restrict it.",
+          "back": "So the one who spends in the path of Allāh does not fear poverty; holding back does not widen provision, and spending does not straiten it.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So the one who spends in the way of Allāh does not fear poverty; withholding does not widen provision, and spending does not restrict it."
         },
         {
           "id": "name-91.deep.7",
@@ -25694,12 +25725,13 @@
             "tr": "At ang pag-asa sa Panginoon niya sa pagkamit ng iniibig niya, at pagsisikap sa paggawa ng mga kapaki-pakinabang na sanhi, sapagkat ang mga ito ay lugar ng karunungan ni Allāh",
             "quotes": []
           },
-          "back": "And the servant takes the beneficial causes, and relies on his Lord for his provision.",
+          "back": "And the servant takes up the beneficial means, and relies on his Lord for his provision.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And the servant takes the beneficial causes, and relies on his Lord for his provision."
         },
         {
           "id": "name-91.deep.8",
@@ -25747,12 +25779,13 @@
           "url": "https://shamela.ws/book/10090/115#p3",
           "tr": "Ang Al-Muqaddim at ang Al-Muʾakhkhir ay kabilang sa Pinakamagagandang Pangalan Niya na magkapares at magkabaligtad, na hindi ibinabansag ang isa nang mag-isa kay Allāh maliban na may kasamang isa pa, sapagkat ang kasakdalan ay nagmumula sa pagsasama ng dalawa; kaya Siya, ang Kataas-taasan, ay ang Al-Muqaddim para sa sinumang niloloob Niya at ang Al-Muʾakhkhir para sa sinumang niloloob Niya ayon sa karunungan Niya",
           "quotes": [],
-          "back": "Al-Muqaddim and Al-Muʾakhkhir are among His Most Beautiful Names that are paired and opposing, one of which is not applied alone to Allāh except joined with the other, because perfection comes from their joining; so He, the Most High, is Al-Muqaddim for whom He wills and Al-Muʾakhkhir for whom He wills by His wisdom",
+          "back": "Al-Muqaddim and Al-Muʾakhkhir are among His Most Beautiful Names that are paired and opposite, neither of which is applied alone to Allāh except joined with the other, for perfection comes from their joining; so He, the Most High, is Al-Muqaddim for whom He wills and Al-Muʾakhkhir for whom He wills, by His wisdom",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Al-Muqaddim and Al-Muʾakhkhir are among His Most Beautiful Names that are paired and opposing, one of which is not applied alone to Allāh except joined with the other, because perfection comes from their joining; so He, the Most High, is Al-Muqaddim for whom He wills and Al-Muʾakhkhir for whom He wills by His wisdom"
         },
         {
           "id": "name-92.meaning.1",
@@ -25773,13 +25806,19 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "«You are the Advancer and You are the Delayer» You advance whom You will of Your creation to Your mercy by granting him success in what You are pleased with, and You delay whom You will from that by abandoning him, so there is no advancer of what You delayed, and no delayer of what You advanced of matters",
+          "back": "«You are the One who brings forward and You are the One who puts back» You bring forward whom You will of Your creation to Your mercy by granting him success in what pleases You, and You put back whom You will from that by forsaking him; so there is none to bring forward what You have put back, and none to put back what You have brought forward of matters",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "ALSO span (sharh-runs ALSO «أنت المقدم وأنت المؤخر»): HadeethEnc 5483's «Ikaw ay ang Tagapagpauna at Ikaw ay ang Tagapagpahuli»; 5471's own Filipino reads «Ikaw ang Pinaka-una at Ikaw ang Pinaka-huli» (the First and the Last), another meaning, so it is not used."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "ALSO span (sharh-runs ALSO «أنت المقدم وأنت المؤخر»): HadeethEnc 5483's «Ikaw ay ang Tagapagpauna at Ikaw ay ang Tagapagpahuli»; 5471's own Filipino reads «Ikaw ang Pinaka-una at Ikaw ang Pinaka-huli» (the First and the Last), another meaning, so it is not used.",
+          "translatorBack": "«You are the Advancer and You are the Delayer» You advance whom You will of Your creation to Your mercy by granting him success in what You are pleased with, and You delay whom You will from that by abandoning him, so there is no advancer of what You delayed, and no delayer of what You advanced of matters",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item (point 4): «أنت المقدم وأنت المؤخر» quoted from 5483's Tagalog (ALSO), «Ikaw ay ang Tagapagpauna at Ikaw ay ang Tagapagpahuli» (the One who brings forward, the One who puts back), which says the words; 5471's Tagalog says «Pinaka-una … Pinaka-huli» (the First, the Last), another meaning, so it is rightly not used; the explainer's own second person after it"
+          }
         },
         {
           "id": "name-92.easy.0",
@@ -25802,12 +25841,13 @@
             "tr": "Kaya Siya, ang Kataas-taasan, ay ang Al-Muqaddim para sa sinumang niloloob Niya at ang Al-Muʾakhkhir para sa sinumang niloloob Niya ayon sa karunungan Niya",
             "quotes": []
           },
-          "back": "Al-Muqaddim and Al-Muʾakhkhir are two names mentioned together: Allāh advances whom He wills and delays whom He wills by His wisdom.",
+          "back": "Al-Muqaddim and Al-Muʾakhkhir are two names mentioned together: Allāh brings forward whom He wills and puts back whom He wills by His wisdom.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Al-Muqaddim and Al-Muʾakhkhir are two names mentioned together: Allāh advances whom He wills and delays whom He wills by His wisdom."
         },
         {
           "id": "name-92.easy.1",
@@ -25830,12 +25870,13 @@
             "tr": "At ang pagpapaunang ito ay maaaring pangsansinukob, gaya ng pagpapauna sa ilan sa mga nilikha bago ang iba at pagpapahuli sa ilan sa mga ito sa iba, at gaya ng pagpapauna sa mga sanhi bago ang mga bunga ng mga ito",
             "quotes": []
           },
-          "back": "And among the advancing is what is in creation, like advancing the causes before their results.",
+          "back": "And part of bringing forward is in creation, such as putting causes before their results.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And among the advancing is what is in creation, like advancing the causes before their results."
         },
         {
           "id": "name-92.easy.2",
@@ -25858,12 +25899,13 @@
             "tr": "At maaaring maging pangsabatas, gaya ng pagpapaboran Niya sa mga propeta higit sa mga nilikha, at pagpapaboran Niya sa ilan sa kanila higit sa iba, at pagpapaboran Niya sa ilan sa mga lingkod Niya higit sa iba, at pagpapauna Niya sa kanila sa kaalaman, pananampalataya, gawa, at ugali",
             "quotes": []
           },
-          "back": "And among it is what is in religion, like favoring the prophets, and advancing some servants in knowledge, faith, and deed.",
+          "back": "And part of it is in religion, such as favouring the prophets, and putting some servants ahead in knowledge, faith and deeds.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And among it is what is in religion, like favoring the prophets, and advancing some servants in knowledge, faith, and deed."
         },
         {
           "id": "name-92.deep.1",
@@ -25880,9 +25922,9 @@
           "back": "And all of this follows His wisdom",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-92.deep.2",
@@ -25896,12 +25938,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/5471",
           "tr": "Ang paghingi ng tawad pagkatapos ng pagtalima ay nagpapahiwatig na ang lingkod ay dapat na nakasalalay kay Allāh at hindi sa gawa niya, kaya hindi siya malinlang sa ginawa niya.",
           "quotes": [],
-          "back": "Asking forgiveness after obedience indicates that the servant should depend on Allāh and not on his deed, so he is not deceived by what he did.",
+          "back": "Seeking forgiveness after obedience indicates that the servant should depend on Allāh, not on his deed, so he is not deluded by what he has done.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Asking forgiveness after obedience indicates that the servant should depend on Allāh and not on his deed, so he is not deceived by what he did."
         },
         {
           "id": "name-92.deep.3",
@@ -25926,9 +25969,9 @@
           "back": "Allāh, glory be to Him, raises whom He wills and lowers whom He wills, «He is not asked about what He does».",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-92.deep.4",
@@ -25942,12 +25985,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/5483",
           "tr": "Si Allāh, ang Kataas-taasan, ay higit na nakaaalam sa tao kaysa sa sarili niya, kaya kailangan niyang ipaubaya ang bagay niya kay Allāh, sapagkat maaari siyang magkamali nang hindi niya nalalaman.",
           "quotes": [],
-          "back": "Allāh, the Most High, knows the human being better than he knows himself, so he must entrust his affair to Allāh, for he may err without knowing it.",
+          "back": "Allāh, the Most High, knows a person better than he knows himself, so he should entrust his affair to Allāh, for he may err without knowing.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Allāh, the Most High, knows the human being better than he knows himself, so he must entrust his affair to Allāh, for he may err without knowing it."
         },
         {
           "id": "name-92.deep.5",
@@ -25970,12 +26014,13 @@
             "tr": "Si Allāh, ang Kataas-taasan, ay higit na nakaaalam sa tao kaysa sa sarili niya, kaya kailangan niyang ipaubaya ang bagay niya kay Allāh",
             "quotes": []
           },
-          "back": "So when a good thing is delayed for you, ask Allāh and entrust your affair to Him, for He knows you better than you know yourself.",
+          "back": "So when some good is delayed for you, ask Allāh and entrust your affair to Him, for He knows you better than you know yourself.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So when a good thing is delayed for you, ask Allāh and entrust your affair to Him, for He knows you better than you know yourself."
         },
         {
           "id": "name-92.deep.7",
@@ -25989,12 +26034,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/5471",
           "tr": "Ang pagiging kanais-nais na lumapit kay Allāh sa pamamagitan ng panalanging ito sa pagitan ng tashahhud at taslīm.",
           "quotes": [],
-          "back": "The desirability of drawing near to Allāh with this supplication between the tashahhud and the taslīm.",
+          "back": "The recommendation of drawing near to Allāh with this supplication between the tashahhud and the taslīm.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "The desirability of drawing near to Allāh with this supplication between the tashahhud and the taslīm."
         },
         {
           "id": "name-92.deep.8",
@@ -26049,13 +26095,19 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "So He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You gave, none can give what You withheld», so all interests and benefits are sought from Him, and in Him one longs for them, and He gives them to whom He wills and withholds them from whom He wills by His wisdom and mercy",
+          "back": "So He is Al-Muʿtī, Al-Māniʿ: «there is none to withhold what You have given, none to give what You have withheld», so all interests and benefits are sought from Him, and in Him one hopes for them, and He is the one who gives them to whom He wills and withholds them from whom He wills by His wisdom and His mercy",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed).",
+          "translatorBack": "So He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You gave, none can give what You withheld», so all interests and benefits are sought from Him, and in Him one longs for them, and He gives them to whom He wills and withholds them from whom He wills by His wisdom and mercy",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item (point 4): 65102's Tagalog is the supplication's second person («Mo»), the scholar's run its third person retelling (#114); after a colon, as 6335 (15.meaning.2) and the reviewed languages"
+          }
         },
         {
           "id": "name-93.meaning.1",
@@ -26069,12 +26121,13 @@
           "url": "https://shamela.ws/book/10090/109#p4",
           "tr": "Ang Al-Muʿtī, ang Al-Māniʿ: ang mga ito ay kabilang sa mga magkabaligtad na pangalan na hindi nararapat na purihin si Allāh sa pamamagitan ng mga ito maliban sa bawat isa kasama ng isa pa, sapagkat ang ganap na kasakdalan ay nagmumula sa pagsasama ng dalawang katangian",
           "quotes": [],
-          "back": "Al-Muʿtī, Al-Māniʿ: these are among the opposing names by which Allāh should not be praised except each one with the other, because absolute perfection comes from the joining of the two attributes",
+          "back": "Al-Muʿtī, Al-Māniʿ: these are among the opposite names by which Allāh should not be praised except each of them with the other, because absolute perfection comes from the joining of the two attributes",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Al-Muʿtī, Al-Māniʿ: these are among the opposing names by which Allāh should not be praised except each one with the other, because absolute perfection comes from the joining of the two attributes"
         },
         {
           "id": "name-93.meaning.2",
@@ -26091,9 +26144,9 @@
           "back": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-93.easy.0",
@@ -26105,7 +26158,7 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "Ang Al-Muʿtī, «walang tagapigil sa anumang ibinigay Mo, walang tagabigay sa anumang pinigil Mo».",
+          "tr": "Ang Al-Muʿtī: «walang tagapigil sa anumang ibinigay Mo, walang tagabigay sa anumang pinigil Mo».",
           "quotes": [
             {
               "kind": "human",
@@ -26130,13 +26183,19 @@
               }
             ]
           },
-          "back": "Al-Muʿtī, «none can withhold what You gave, none can give what You withheld».",
+          "back": "Al-Muʿtī: «there is none to withhold what You have given, none to give what You have withheld».",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed).",
+          "translatorBack": "Al-Muʿtī, «none can withhold what You gave, none can give what You withheld».",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: a colon before 65102's second person, as 93.meaning.0"
+          }
         },
         {
           "id": "name-93.easy.1",
@@ -26159,12 +26218,13 @@
             "tr": "Kaya ang lahat ng mga kapakanan at mga pakinabang ay hinihiling sa Kanya, at sa Kanya inaasam ang mga ito",
             "quotes": []
           },
-          "back": "So all benefits are sought from Him, and in Him one longs for them.",
+          "back": "So all benefits are sought from Him, and in Him one hopes for them.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So all benefits are sought from Him, and in Him one longs for them."
         },
         {
           "id": "name-93.easy.2",
@@ -26187,12 +26247,13 @@
             "tr": "At Siya ang nagbibigay ng mga ito sa sinumang niloloob Niya at nagpipigil ng mga ito sa sinumang niloloob Niya ayon sa karunungan Niya at awa Niya",
             "quotes": []
           },
-          "back": "And He gives to whom He wills and withholds from whom He wills by His wisdom and mercy.",
+          "back": "And He gives to whom He wills and withholds from whom He wills by His wisdom and His mercy.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And He gives to whom He wills and withholds from whom He wills by His wisdom and mercy."
         },
         {
           "id": "name-93.deep.0",
@@ -26204,7 +26265,7 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص171",
           "url": "https://shamela.ws/book/10090/30#p2",
-          "tr": "At Siya, ang Kataas-taasan, ang Al-Māniʿ, ang Al-Muʿtī; kaya «walang tagabigay sa anumang pinigil Mo»; «walang tagapigil sa anumang ibinigay Mo»",
+          "tr": "At Siya, ang Kataas-taasan, ang Al-Māniʿ, ang Al-Muʿtī: «walang tagabigay sa anumang pinigil Mo»; «walang tagapigil sa anumang ibinigay Mo»",
           "quotes": [
             {
               "kind": "human",
@@ -26219,13 +26280,19 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "And He, the Most High, is Al-Māniʿ, Al-Muʿtī; so «none can give what You withheld»; «none can withhold what You gave»",
+          "back": "And He, the Most High, is Al-Māniʿ, Al-Muʿtī: «there is none to give what You have withheld»; «there is none to withhold what You have given»",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed).",
+          "translatorBack": "And He, the Most High, is Al-Māniʿ, Al-Muʿtī; so «none can give what You withheld»; «none can withhold what You gave»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «kaya «… pinigil Mo»» ran our third person straight into 65102's «Mo»; a colon before the quotes, as 93.meaning.0"
+          }
         },
         {
           "id": "name-93.deep.1",
@@ -26248,12 +26315,13 @@
             "tr": "Ang Al-Muʿtī, ang Al-Māniʿ: ang mga ito ay kabilang sa mga magkabaligtad na pangalan na hindi nararapat na purihin si Allāh sa pamamagitan ng mga ito maliban sa bawat isa kasama ng isa pa, sapagkat ang ganap na kasakdalan ay nagmumula sa pagsasama ng dalawang katangian",
             "quotes": []
           },
-          "back": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposing names, and perfection is in their joining.",
+          "back": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposite names, and perfection lies in their joining.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposing names, and perfection is in their joining."
         },
         {
           "id": "name-93.deep.2",
@@ -26267,12 +26335,13 @@
           "url": "https://shamela.ws/book/10090/31#p3",
           "tr": "Kaya kailangan sa lingkod na umamin sa karunungan ni Allāh, gaya ng kailangan sa kanyang umamin sa biyaya Niya at magpasalamat sa Kanya sa pamamagitan ng dila niya, puso niya, at mga bahagi ng katawan niya.",
           "quotes": [],
-          "back": "So the servant must acknowledge Allāh's wisdom, as he must acknowledge His bounty and thank Him with his tongue, his heart, and his limbs.",
+          "back": "So the servant must acknowledge Allāh's wisdom, as he must acknowledge His bounty and thank Him with his tongue, his heart and his limbs.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So the servant must acknowledge Allāh's wisdom, as he must acknowledge His bounty and thank Him with his tongue, his heart, and his limbs."
         },
         {
           "id": "name-93.deep.3",
@@ -26369,9 +26438,9 @@
           "back": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-94.meaning.1",
@@ -26383,15 +26452,21 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص173",
           "url": "https://shamela.ws/book/10090/33#p2",
-          "tr": "Kaya Siya ang may-ari ng kagandahang-loob, at laging nagsasamabuting-loob, at malawak sa mga kaloob",
+          "tr": "Kaya Siya ang Tagapagkaloob ng kabutihan, at laging nagsasamabuting-loob, at malawak sa mga kaloob",
           "quotes": [],
-          "back": "So He is the owner of beneficence, and ever good-doing, and vast in gifts",
+          "back": "So He is the Bestower of good, ever doing good, and vast in gifts",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "Translator doubt: «مولى الجميل» is worded «ang may-ari ng kagandahang-loob» (mawlā as owner/giver, jamīl as beneficence); reviewer to confirm."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "Translator doubt: «مولى الجميل» is worded «ang may-ari ng kagandahang-loob» (mawlā as owner/giver, jamīl as beneficence); reviewer to confirm.",
+          "translatorBack": "So He is the owner of beneficence, and ever good-doing, and vast in gifts",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (point 5, the translator's doubt): «مولي الجميل» is the Bestower of favour (from أولى, to grant), not its owner: «ang may-ari ng kagandahang-loob» (owner of graciousness) said otherwise; «Tagapagkaloob ng kabutihan», as 13.meaning.1"
+          }
         },
         {
           "id": "name-94.meaning.2",
@@ -26407,9 +26482,10 @@
           "quotes": [],
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "back": "His attribute al-birr (goodness) and the traces of this attribute are all blessings, outward and inward"
         },
         {
           "id": "name-94.easy.0",
@@ -26429,15 +26505,21 @@
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص173",
             "url": "https://shamela.ws/book/10090/33#p2",
-            "tr": "Kaya Siya ang may-ari ng kagandahang-loob, at laging nagsasamabuting-loob, at malawak sa mga kaloob",
+            "tr": "Kaya Siya ang Tagapagkaloob ng kabutihan, at laging nagsasamabuting-loob, at malawak sa mga kaloob",
             "quotes": []
           },
-          "back": "Al-Mannān is ever good-doing, abundant in giving.",
+          "back": "Al-Mannān is ever doing good, abundant in giving.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Al-Mannān is ever good-doing, abundant in giving.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "basis: the same text as 94.meaning.1, fixed as there"
+          }
         },
         {
           "id": "name-94.easy.1",
@@ -26457,15 +26539,21 @@
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص173",
             "url": "https://shamela.ws/book/10090/33#p2",
-            "tr": "kaya walang nilikhang nakapagpapasawalang-bahala sa paggawa Niya ng maganda at kabutihang-loob Niya kahit isang kisap-mata",
+            "tr": "kaya walang nilikhang hindi nangangailangan sa paggawa Niya ng maganda at kabutihang-loob Niya kahit isang kisap-mata",
             "quotes": []
           },
-          "back": "And every favor in the servants is from His bounty, and no one is independent of His good-doing.",
+          "back": "And every blessing the servants have is from His bounty, and no one is free of need of His beneficence.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And every favor in the servants is from His bounty, and no one is independent of His good-doing.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "basis: «لا يستغني … عن» as 20.meaning.1"
+          }
         },
         {
           "id": "name-94.easy.2",
@@ -26491,9 +26579,9 @@
           "back": "And Ibn Uthaymin counted it among the names established by the Sunnah.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-94.deep.0",
@@ -26507,12 +26595,13 @@
           "url": "https://shamela.ws/book/10090/20#p3",
           "tr": "At kabilang sa pinakadakila sa ipinagkaloob Niya sa kanila ang pagpapakilala Niya sa Sarili Niya sa kanila sa pamamagitan ng Pinakamagagandang Pangalan Niya at pinakamataas na mga katangian Niya",
           "quotes": [],
-          "back": "And among the greatest of what He granted them is His making Himself known to them by His Most Beautiful Names and His Most High attributes",
+          "back": "And among the greatest of what He granted them is His making Himself known to them through His Most Beautiful Names and His highest attributes",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And among the greatest of what He granted them is His making Himself known to them by His Most Beautiful Names and His Most High attributes"
         },
         {
           "id": "name-94.deep.1",
@@ -26545,12 +26634,13 @@
           "url": "https://shamela.ws/book/10090/92#p3",
           "tr": "At ibinibigay Niya sa kanila mula sa biyaya Niya ang hiniling nila at ang hindi nila hiniling",
           "quotes": [],
-          "back": "And He gives them from His bounty what they asked and what they did not ask",
+          "back": "And He gives them of His bounty what they asked and what they did not ask",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And He gives them from His bounty what they asked and what they did not ask"
         },
         {
           "id": "name-94.deep.3",
@@ -26562,22 +26652,28 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص190",
           "url": "https://shamela.ws/book/10090/55#p5",
-          "tr": "Kaya ang nasa mga lingkod «na biyaya ay mula kay Allāh», at walang nagtataboy ng mga kasamaan maliban sa Kanya, kaya karapat-dapat Siya mula sa kanila na purihin nila Siya sa lahat ng mga oras",
+          "tr": "Kaya ang anumang nasa mga lingkod na «biyaya ay mula kay Allāh», at walang nagtataboy ng mga kasamaan maliban sa Kanya, kaya karapat-dapat Siya mula sa kanila na purihin nila Siya sa lahat ng mga oras",
           "quotes": [
             {
               "kind": "human",
-              "text": "na biyaya ay mula kay Allāh",
+              "text": "biyaya ay mula kay Allāh",
               "source": "quran:16:53",
               "translator": "Rowwad Translation Center (QuranEnc tagalog_rwwad 1.1.4)",
               "span": true
             }
           ],
-          "back": "So what the servants have «of blessing is from Allāh», and none repels evils except Him, so He deserves from them that they praise Him at all times",
+          "back": "So whatever is with the servants of «blessing is from Allāh», and none repels evils but He, so He deserves from them that they praise Him at all times",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So what the servants have «of blessing is from Allāh», and none repels evils except Him, so He deserves from them that they praise Him at all times",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: 16:53 as 14.deep.3 («ang anumang nasa mga lingkod na» ours, «na» outside the quote)"
+          }
         },
         {
           "id": "name-94.deep.4",
@@ -26638,13 +26734,19 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "«And He is Odd» That is: Allāh is One, with no partner, «He loves the Odd» that is: He gives it preference in deeds and in many acts of obedience",
+          "back": "«And He is Odd» That is: Allāh is one, with no partner, «He loves the odd» that is: He gives it preference in deeds and many acts of obedience",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "FORCE items (decisions 166, 169): «وهو وتر» and «يحب الوتر» are quoted from 10416's HadeethEnc Filipino, whose word for «وتر» is «Gansal» (odd); the spans are the human text."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "FORCE items (decisions 166, 169): «وهو وتر» and «يحب الوتر» are quoted from 10416's HadeethEnc Filipino, whose word for «وتر» is «Gansal» (odd); the spans are the human text.",
+          "translatorBack": "«And He is Odd» That is: Allāh is One, with no partner, «He loves the Odd» that is: He gives it preference in deeds and in many acts of obedience",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item (decisions 166, 169, FORCE): «وهو وتر» and «يحب الوتر» from 10416's Tagalog, the hadith of the names, «At Siya ay Gansal» and «niibig Niya ang Gansal», verbatim (HadeethEnc's own «niibig» for «iniibig» kept, the source's spelling)"
+          }
         },
         {
           "id": "name-95.meaning.1",
@@ -26661,9 +26763,9 @@
           "back": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-95.easy.0",
@@ -26689,9 +26791,9 @@
           "back": "Al-Witr is the One who has no partner.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-95.easy.1",
@@ -26728,13 +26830,14 @@
               }
             ]
           },
-          "back": "And «He loves the Odd» in many deeds and acts of obedience.",
+          "back": "And «He loves the odd» in many deeds and acts of obedience.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "FORCE item (decisions 166, 169): «يحب الوتر» is quoted from 10416's HadeethEnc Filipino «niibig Niya ang Gansal»."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "FORCE item (decisions 166, 169): «يحب الوتر» is quoted from 10416's HadeethEnc Filipino «niibig Niya ang Gansal».",
+          "translatorBack": "And «He loves the Odd» in many deeds and acts of obedience."
         },
         {
           "id": "name-95.easy.2",
@@ -26757,12 +26860,13 @@
             "tr": "At sa ḥadīth na ito ay may pagpapatibay sa mga pangalang ito, at wala itong pagtanggi sa ibang higit pa rito",
             "quotes": []
           },
-          "back": "And Allāh has many names besides the ninety-nine, and the ḥadīth does not deny what exceeds them.",
+          "back": "And Allāh has many names besides the ninety-nine, and the hadith does not deny more than them.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And Allāh has many names besides the ninety-nine, and the ḥadīth does not deny what exceeds them."
         },
         {
           "id": "name-95.deep.1",
@@ -26774,14 +26878,20 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 10416",
           "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-          "tr": "At ang ibig sabihin ng pagsasaulo ay ang pagbigkas mula sa memorya, at sinabi: ang kahulugan nito ay ang pananampalataya sa mga ito, ang pagsasagawa ayon sa mga ito, ang pagtalima ayon sa kahulugan ng bawat pangalan mula sa mga ito, at ang pagdalangin kay Allāh, ang Kataas-taasan, sa pamamagitan ng mga ito",
+          "tr": "At ang ibig sabihin ng pagsasaulo ay ang pagbigkas mula sa memorya, at may nagsabi: ang kahulugan nito ay ang pananampalataya sa mga ito, ang pagsasagawa ayon sa mga ito, ang pagtalima ayon sa kahulugan ng bawat pangalan mula sa mga ito, at ang pagdalangin kay Allāh, ang Kataas-taasan, sa pamamagitan ng mga ito",
           "quotes": [],
-          "back": "And the meaning of memorizing is reciting by heart, and it was said: its meaning is faith in them, acting by them, obedience according to the meaning of each name of them, and calling on Allāh, the Most High, by them",
+          "back": "And what is meant by memorising is reciting by heart, and some said: its meaning is believing in them, acting on them, obeying the meaning of each name of them, and calling on Allāh, the Most High, by them",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And the meaning of memorizing is reciting by heart, and it was said: its meaning is faith in them, acting by them, obedience according to the meaning of each name of them, and calling on Allāh, the Most High, by them",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «وقيل» is «and it was said» (by some): «may nagsabi»; «sinabi» alone had no subject"
+          }
         },
         {
           "id": "name-95.deep.2",
@@ -26797,9 +26907,10 @@
           "quotes": [],
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "back": "So the servants must single Him out, in belief, word and deed, by acknowledging His absolute perfection and His being alone in oneness, and singling Him out in the kinds of worship"
         },
         {
           "id": "name-95.deep.3",
@@ -26813,12 +26924,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/10416",
           "tr": "Ang witr ay ang bilang na gansal, na pinaglalamang sa mga gawa at sa marami sa mga pagtalima.",
           "quotes": [],
-          "back": "Witr is the odd number, which is favored in deeds and in many acts of obedience.",
+          "back": "The witr is the odd number, preferred in deeds and many acts of obedience.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Witr is the odd number, which is favored in deeds and in many acts of obedience."
         },
         {
           "id": "name-95.deep.4",
@@ -26896,7 +27008,7 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص193",
           "url": "https://shamela.ws/book/10090/58#p4",
-          "tr": "At Siya ang Al-Hayiyy, ang As-Sittīr: umiibig sa mga may hiya at pagtatakip, «Ang sinumang nagtakip sa isang Muslim, magtatakip sa kanya si Allāh sa Mundo at Kabilang-buhay»",
+          "tr": "At Siya ang Al-Hayiyy, ang As-Sittīr: umiibig sa mga may hiya at pagtatakip, at «Ang sinumang nagtakip sa isang Muslim, magtatakip sa kanya si Allāh sa Mundo at Kabilang-buhay»",
           "quotes": [
             {
               "kind": "human",
@@ -26905,12 +27017,18 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "And He is Al-Hayiyy, As-Sittīr: loving the people of modesty and concealment, «Whoever covers a Muslim, Allāh will cover him in this world and the Hereafter»",
+          "back": "And He is Al-Hayiyy, As-Sittīr: He loves the people of shyness and covering, and «Whoever covers a Muslim, Allāh will cover him in this world and the Hereafter»",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And He is Al-Hayiyy, As-Sittīr: loving the people of modesty and concealment, «Whoever covers a Muslim, Allāh will cover him in this world and the Hereafter»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «ومن ستر» joins the hadith's words with «و»: «at» before the quote"
+          }
         },
         {
           "id": "name-96.easy.0",
@@ -26933,12 +27051,13 @@
             "tr": "Kaya tinatakpan Niya siya sa pamamagitan ng ibinubuhos Niya para sa kanya na mga sanhi ng pagtatakip, at nagpapaumanhin Siya sa kanya at nagpapatawad sa kanya",
             "quotes": []
           },
-          "back": "As-Sittīr conceals His servants and loves concealment.",
+          "back": "As-Sittīr covers His servants and loves covering.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "As-Sittīr conceals His servants and loves concealment."
         },
         {
           "id": "name-96.easy.1",
@@ -26978,9 +27097,9 @@
           "back": "«Whoever covers a Muslim, Allāh will cover him in this world and the Hereafter».",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-96.easy.2",
@@ -27000,16 +27119,21 @@
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص193",
             "url": "https://shamela.ws/book/10090/58#p4",
-            "tr": "At dahil dito ay ayaw Niya sa lingkod Niya, kapag gumawa ito ng pagsuway, na ipahayag ito, bagkus nagbabalik-loob siya sa Kanya sa pagitan niya at ng Kanya at hindi inihahayag ito sa mga tao",
+            "tr": "At dahil dito ay ayaw Niyang ipahayag ng lingkod Niya ang pagsuway na ginawa nito, bagkus nagbabalik-loob siya sa Kanya sa pagitan niya at ng Kanya at hindi inihahayag ito sa mga tao",
             "quotes": []
           },
           "back": "So when the Muslim errs, he repents to Allāh between himself and Him, and does not expose himself.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "Basis: «يكره» is worded «ayaw Niya» (dislikes), not hate («يبغض»/«أمقت» are the hate words)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "Basis: «يكره» is worded «ayaw Niya» (dislikes), not hate («يبغض»/«أمقت» are the hate words).",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "basis (point 5): «يكره» as «ayaw Niya» (He dislikes) is the word for كره, not hatred, and stands; but «ayaw Niya sa lingkod Niya … na ipahayag ito» read «He dislikes His servant»: the object made the spreading of the sin, «ayaw Niyang ipahayag ng lingkod Niya ang pagsuway»"
+          }
         },
         {
           "id": "name-96.deep.1",
@@ -27021,14 +27145,20 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8292",
           "url": "https://hadeethenc.com/ar/browse/hadith/8292",
-          "tr": "Kaya hindi nararapat para sa isang Muslim na ilantad ang ʿawrah niya sa harap ng mga tao kapag naligo siya, bagkus kailangan sa kanya na magtakip",
+          "tr": "Kaya hindi nararapat para sa isang Muslim na ilantad ang ʿawrah niya (ang bahagi ng katawan na dapat takpan) sa harap ng mga tao kapag naligo siya, bagkus kailangan sa kanya na magtakip",
           "quotes": [],
-          "back": "So it is not fitting for a Muslim to expose his ʿawrah before people when he bathes, rather he must cover himself",
+          "back": "So a Muslim should not uncover his ʿawrah (the part of the body that must be covered) before people when he bathes; rather he must cover himself",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So it is not fitting for a Muslim to expose his ʿawrah before people when he bathes, rather he must cover himself",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «ʿawrah» alone left the reader without its meaning: its sense beside it"
+          }
         },
         {
           "id": "name-96.deep.2",
@@ -27049,13 +27179,19 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "And among the most hated of people to Him is the one who spent the night disobeying, while Allāh covers him, «he wakes up exposing what Allāh covered for him»",
+          "back": "And among the most hated of people to Him is one who spends the night disobeying, while Allāh covers him, and «in the morning he uncovers what Allāh had covered for him»",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "«أمقت الناس إليه» is worded «pinakakinasusuklaman ng mga tao sa Kanya» (the most hated), the hate not softened (decision 162)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "«أمقت الناس إليه» is worded «pinakakinasusuklaman ng mga tao sa Kanya» (the most hated), the hate not softened (decision 162).",
+          "translatorBack": "And among the most hated of people to Him is the one who spent the night disobeying, while Allāh covers him, «he wakes up exposing what Allāh covered for him»",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item (point 5, the translator's question): «أمقت» as «pinakakinasusuklaman» (most hated), the hatred said, not softened (decision 162); 3756's span verbatim"
+          }
         },
         {
           "id": "name-96.deep.3",
@@ -27088,12 +27224,13 @@
           "url": "https://shamela.ws/book/8874/20#p3",
           "tr": "Ito ang pinili namin sa pamamagitan ng pagsisiyasat: walumpu't isang pangalan sa Aklat ni Allāh, ang Kataas-taasan, at labingwalong pangalan sa Sunnah ng Sugo ni Allāh, basbasan siya ni Allāh at pangalagaan",
           "quotes": [],
-          "back": "This is what we chose by investigation: eighty-one names in the Book of Allāh, the Most High, and eighteen names in the Sunnah of the Messenger of Allāh, may Allah bless him and grant him protection",
+          "back": "This is what we chose by tracing: eighty-one names in the Book of Allāh, the Most High, and eighteen names in the Sunnah of the Messenger of Allāh, may Allāh bless him and grant him peace",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "This is what we chose by investigation: eighty-one names in the Book of Allāh, the Most High, and eighteen names in the Sunnah of the Messenger of Allāh, may Allah bless him and grant him protection"
         },
         {
           "id": "name-96.deep.5",
@@ -27116,12 +27253,13 @@
             "tr": "Ito ang pinili namin sa pamamagitan ng pagsisiyasat: walumpu't isang pangalan sa Aklat ni Allāh, ang Kataas-taasan, at labingwalong pangalan sa Sunnah ng Sugo ni Allāh, basbasan siya ni Allāh at pangalagaan",
             "quotes": []
           },
-          "back": "And As-Sittīr is not in Ibn Uthaymin's list that he counted, and it is established by an authentic ḥadīth.",
+          "back": "And As-Sittīr is not in Ibn Uthaymin's list that he counted, and it is established by a ṣaḥīḥ hadith.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And As-Sittīr is not in Ibn Uthaymin's list that he counted, and it is established by an authentic ḥadīth."
         },
         {
           "id": "name-96.deep.6",
@@ -27177,13 +27315,19 @@
               "span": true
             }
           ],
-          "back": "And although we have hesitation in including (Al-Hafiyy), because it was mentioned only in a restricted form in the saying of the Most High about Abraham: «Indeed He was ever gracious to me»",
+          "back": "And although we have hesitation about including (Al-Hafiyy), because it came only restricted, in the saying of the Most High about Abraham: «Indeed He is ever, to me, Gracious»",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "Translator doubt: «ورد مقيدًا» is worded «nabanggit lamang ito nang may pagtatakda» (mentioned in a restricted form); 19:47's span is Abraham's speech, QuranEnc's «Magiliw» for «حفيا»."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "Translator doubt: «ورد مقيدًا» is worded «nabanggit lamang ito nang may pagtatakda» (mentioned in a restricted form); 19:47's span is Abraham's speech, QuranEnc's «Magiliw» for «حفيا».",
+          "translatorBack": "And although we have hesitation in including (Al-Hafiyy), because it was mentioned only in a restricted form in the saying of the Most High about Abraham: «Indeed He was ever gracious to me»",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item (the translator's doubt): «ورد مقيدًا» as «nabanggit lamang ito nang may pagtatakda» (it came only in a restricted form, «بي», to me) says it; 19:47 is Abraham's speech, Rowwad's «Magiliw» for «حفيا»"
+          }
         },
         {
           "id": "name-97.meaning.1",
@@ -27205,12 +27349,13 @@
               "span": true
             }
           ],
-          "back": "«Indeed He was ever gracious to me» That is: merciful and compassionate toward my condition, caring for me",
+          "back": "«Indeed He is ever, to me, Gracious» That is: merciful and kind toward my state, caring for me",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "«Indeed He was ever gracious to me» That is: merciful and compassionate toward my condition, caring for me"
         },
         {
           "id": "name-97.easy.0",
@@ -27236,9 +27381,9 @@
           "back": "Al-Hafiyy is Ar-Rahīm, Ar-Raʾūf to His servant, the one who cares for him.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-97.easy.1",
@@ -27261,12 +27406,13 @@
             "tr": "Ibig sabihin: hindi ako titigil sa pagdalangin kay Allāh para sa iyo ng patnubay at kapatawaran, na patnubayan ka Niya tungo sa Islām, na sa pamamagitan nito ay nakakamit ang kapatawaran",
             "quotes": []
           },
-          "back": "Abraham, peace be upon him, said it while promising his father that he would call on Allāh for him for guidance and forgiveness.",
+          "back": "Abraham, peace be upon him, said it while promising his father to call on Allāh for him for guidance and forgiveness.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Abraham, peace be upon him, said it while promising his father that he would call on Allāh for him for guidance and forgiveness."
         },
         {
           "id": "name-97.easy.2",
@@ -27289,12 +27435,13 @@
             "tr": "At bagamat may pag-aalinlangan kami sa pagpasok ng (Al-Hafiyy), sapagkat nabanggit lamang ito nang may pagtatakda",
             "quotes": []
           },
-          "back": "And Ibn Uthaymin counted it among the names with hesitation, because it was mentioned in a restricted form in this verse.",
+          "back": "And Ibn Uthaymin counted it among the names with hesitation, because it came restricted in this ayah.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And Ibn Uthaymin counted it among the names with hesitation, because it was mentioned in a restricted form in this verse."
         },
         {
           "id": "name-97.deep.1",
@@ -27306,15 +27453,21 @@
           "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
           "ref": "",
           "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya47.html",
-          "tr": "Kaya sinagot siya ng Khalīl ng sagot ng mga lingkod ng Ar-Rahmān sa pagharap sa mga mangmang, at hindi niya ito minura, bagkus nagtiis siya, at hindi niya sinagot ang ama niya ng ayaw nito",
+          "tr": "Kaya sinagot siya ng Khalīl na si Abraham ng sagot ng mga lingkod ng Ar-Rahmān sa pagharap sa mga mangmang, at hindi niya ito minura, bagkus nagtiis siya, at hindi niya sinagot ang ama niya ng ayaw nito",
           "quotes": [],
-          "back": "So the Khalīl answered him with the answer of the servants of Ar-Rahmān when addressed by the ignorant, and did not curse him, rather he was patient, and did not meet his father with what he dislikes",
+          "back": "So the Khalīl, Abraham, answered him with the answer of the servants of Ar-Rahmān when addressed by the ignorant, and did not revile him, but was patient, and did not meet his father with what he would dislike",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "«الخليل» (the epithet of Abraham) is worded «Khalīl»; reviewer to confirm."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "«الخليل» (the epithet of Abraham) is worded «Khalīl»; reviewer to confirm.",
+          "translatorBack": "So the Khalīl answered him with the answer of the servants of Ar-Rahmān when addressed by the ignorant, and did not curse him, rather he was patient, and did not meet his father with what he dislikes",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (the translator's question): «الخليل» is Abraham's epithet (COMMON_PERSON, not a scholar); «ng Khalīl» alone left the reader without who is meant: «ng Khalīl na si Abraham», Rowwad's spelling"
+          }
         },
         {
           "id": "name-97.deep.2",
@@ -27326,14 +27479,20 @@
           "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
           "ref": "",
           "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya47.html",
-          "tr": "At inutusan na tayo ni Allāh na sundin ang relihiyon ni Abraham; kaya kabilang sa pagsunod sa relihiyon niya ang pagtahak sa daan niya sa pag-anyaya kay Allāh, sa pamamagitan ng kaalaman, karunungan, lambot, at kadalian",
+          "tr": "At inutusan na tayo ni Allāh na sundin ang relihiyon ni Abraham; kaya kabilang sa pagsunod sa relihiyon niya ang pagtahak sa daan niya sa pag-anyaya tungo kay Allāh, sa pamamagitan ng kaalaman, karunungan, lambot, at kadalian",
           "quotes": [],
-          "back": "And Allāh has commanded us to follow the religion of Abraham; so among following his religion is taking his path in calling to Allāh, by knowledge, wisdom, softness, and ease",
+          "back": "And Allāh has commanded us to follow the religion of Abraham; so part of following his religion is treading his way in calling to Allāh, by knowledge, wisdom, gentleness and ease",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And Allāh has commanded us to follow the religion of Abraham; so among following his religion is taking his path in calling to Allāh, by knowledge, wisdom, softness, and ease",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «الدعوة إلى الله» as 77.deep.2 («kay Allāh» read «inviting Allah»)"
+          }
         },
         {
           "id": "name-97.deep.3",
@@ -27356,12 +27515,13 @@
             "tr": "At ang pagtitiis sa nararanasan ng tagapag-anyaya na pananakit ng mga tao sa salita at gawa, at ang pagsagot doon ng pagpapalampas at pagpapaumanhin, bagkus ng pagsasamabuting-loob sa salita at gawa",
             "quotes": []
           },
-          "back": "So among the trace of this name is that the believer meet people's harm with patience and pardon, rather with good-doing in word and deed.",
+          "back": "So among the traces of this name is that the believer meets people's harm with patience and pardon, rather with good in word and deed.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So among the trace of this name is that the believer meet people's harm with patience and pardon, rather with good-doing in word and deed."
         },
         {
           "id": "name-97.deep.4",
@@ -27409,12 +27569,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/6326",
           "tr": "Kaya kabilang sa mga pangalan Niya, ang Kataas-taasan, ang Al-Muhsin, ibig sabihin: ang nagbibigay-biyaya, ang nagbibigay-pagpapala, ang maawain, ang mahabagin; kaya Siya, kaluwalhatian sa Kanya, ay umiibig sa pagbibigay-biyaya, pagbibigay-pagpapala, awa, at habag sa bawat bagay",
           "quotes": [],
-          "back": "So among His names, the Most High, is Al-Muhsin, that is: the bountiful, the favoring, the merciful, the compassionate; so He, glory be to Him, loves bounty, favor, mercy, and compassion in everything",
+          "back": "So among His names, the Most High, is Al-Muhsin, that is: the Bestower of favour, the Giver of blessings, the Merciful, the Kind; so He, glory be to Him, loves favour, blessing, mercy and kindness in every thing",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So among His names, the Most High, is Al-Muhsin, that is: the bountiful, the favoring, the merciful, the compassionate; so He, glory be to Him, loves bounty, favor, mercy, and compassion in everything"
         },
         {
           "id": "name-98.meaning.1",
@@ -27426,14 +27587,20 @@
           "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
           "ref": "ص16",
           "url": "https://shamela.ws/book/8874/20#p3",
-          "tr": "At gayon din ang (Al-Muhsin), sapagkat hindi namin natunghayan ang mga tagapagsalaysay nito sa Ṭabarānī, at binanggit ito ni Shaykh al-Islām kabilang sa mga pangalan",
+          "tr": "At gayon din ang (Al-Muhsin), sapagkat hindi namin natunghayan ang mga tagapagsalaysay nito sa al-Tabarani, at binanggit ito ni Shaykh al-Islām kabilang sa mga pangalan",
           "quotes": [],
-          "back": "And likewise (Al-Muhsin), because we did not look into its narrators in al-Ṭabarānī, and Shaykh al-Islām mentioned it among the names",
+          "back": "And likewise (Al-Muhsin), because we have not come across its narrators in al-Tabarani, and Shaykh al-Islām mentioned it among the names",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And likewise (Al-Muhsin), because we did not look into its narrators in al-Ṭabarānī, and Shaykh al-Islām mentioned it among the names",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «الطبراني» as the glossary renders him (name.tabarani, as c.tabarani); «Shaykh al-Islām» now a glossary person too"
+          }
         },
         {
           "id": "name-98.easy.0",
@@ -27456,12 +27623,13 @@
             "tr": "Kaya kabilang sa mga pangalan Niya, ang Kataas-taasan, ang Al-Muhsin, ibig sabihin: ang nagbibigay-biyaya, ang nagbibigay-pagpapala, ang maawain, ang mahabagin",
             "quotes": []
           },
-          "back": "Al-Muhsin is the bountiful, the favoring toward His creation, the merciful to them.",
+          "back": "Al-Muhsin is the Bestower of favour and blessings on His creatures, merciful to them.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Al-Muhsin is the bountiful, the favoring toward His creation, the merciful to them."
         },
         {
           "id": "name-98.easy.1",
@@ -27484,12 +27652,13 @@
             "tr": "Gayon din, kapag kinatay ninyo ang mga hayop, kailangan sa inyo na pagandahin ang pagkatay sa mga ito sa pamamagitan ng pagpapaginhawa sa kinakatay at pagpapatalas ng kutsilyo",
             "quotes": []
           },
-          "back": "And He loves, glory be to Him, good-doing in everything, even in slaughtering an animal: by giving ease to the slaughtered one and sharpening the knife.",
+          "back": "And He, glory be to Him, loves excellence in every thing, even in slaughtering an animal: by easing the slaughtered animal and sharpening the knife.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And He loves, glory be to Him, good-doing in everything, even in slaughtering an animal: by giving ease to the slaughtered one and sharpening the knife."
         },
         {
           "id": "name-98.easy.2",
@@ -27512,12 +27681,13 @@
             "tr": "Nararapat ang pagsasamabuting-loob sa lahat ng nilikha, ang kahinahunan sa kanila, at ang habag sa kanila.",
             "quotes": []
           },
-          "back": "So the Muslim does good to people, shows gentleness to them, and perfects his work.",
+          "back": "So the Muslim does good to people, is gentle with them, and does his work well.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So the Muslim does good to people, shows gentleness to them, and perfects his work."
         },
         {
           "id": "name-98.deep.1",
@@ -27534,9 +27704,9 @@
           "back": "Al-Muhsin is among the Most Beautiful Names.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20"
         },
         {
           "id": "name-98.deep.2",
@@ -27550,12 +27720,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/6326",
           "tr": "Kailangan ang pagpapakahusay sa lahat ng gawa, ngunit ang bawat isa ayon sa nararapat dito.",
           "quotes": [],
-          "back": "Perfecting is required in all deeds, but each according to what is fitting for it.",
+          "back": "Excellence is required in all deeds, but each according to what suits it.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Perfecting is required in all deeds, but each according to what is fitting for it."
         },
         {
           "id": "name-98.deep.3",
@@ -27569,12 +27740,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/6326",
           "tr": "Nararapat ang pagsasamabuting-loob sa lahat ng nilikha, ang kahinahunan sa kanila, at ang habag sa kanila.",
           "quotes": [],
-          "back": "Good-doing to all creatures is fitting, gentleness to them, and compassion for them.",
+          "back": "One should do good to all creatures, be gentle with them and have compassion on them.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Good-doing to all creatures is fitting, gentleness to them, and compassion for them."
         },
         {
           "id": "name-98.deep.4",
@@ -27629,13 +27801,19 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "So He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You gave, none can give what You withheld», so all interests and benefits are sought from Him, and in Him one longs for them, and He gives them to whom He wills and withholds them from whom He wills by His wisdom and mercy",
+          "back": "So He is Al-Muʿtī, Al-Māniʿ: «there is none to withhold what You have given, none to give what You have withheld», so all interests and benefits are sought from Him, and in Him one hopes for them, and He is the one who gives them to whom He wills and withholds them from whom He wills by His wisdom and His mercy",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed).",
+          "translatorBack": "So He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You gave, none can give what You withheld», so all interests and benefits are sought from Him, and in Him one longs for them, and He gives them to whom He wills and withholds them from whom He wills by His wisdom and mercy",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item (point 4): 65102's Tagalog is the supplication's second person («Mo»), the scholar's run its third person retelling (#114); after a colon, as 6335 (15.meaning.2) and the reviewed languages"
+          }
         },
         {
           "id": "name-99.meaning.1",
@@ -27647,7 +27825,7 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص171",
           "url": "https://shamela.ws/book/10090/30#p2",
-          "tr": "At Siya, ang Kataas-taasan, ang Al-Māniʿ, ang Al-Muʿtī; kaya «walang tagabigay sa anumang pinigil Mo»; «walang tagapigil sa anumang ibinigay Mo»",
+          "tr": "At Siya, ang Kataas-taasan, ang Al-Māniʿ, ang Al-Muʿtī: «walang tagabigay sa anumang pinigil Mo»; «walang tagapigil sa anumang ibinigay Mo»",
           "quotes": [
             {
               "kind": "human",
@@ -27662,13 +27840,19 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "And He, the Most High, is Al-Māniʿ, Al-Muʿtī; so «none can give what You withheld»; «none can withhold what You gave»",
+          "back": "And He, the Most High, is Al-Māniʿ, Al-Muʿtī: «there is none to give what You have withheld»; «there is none to withhold what You have given»",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed).",
+          "translatorBack": "And He, the Most High, is Al-Māniʿ, Al-Muʿtī; so «none can give what You withheld»; «none can withhold what You gave»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «kaya «… pinigil Mo»» ran our third person straight into 65102's «Mo»; a colon before the quotes, as 93.meaning.0"
+          }
         },
         {
           "id": "name-99.meaning.2",
@@ -27689,13 +27873,19 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "He informs, the Most High, that what He willed was, and what He did not will was not, and that: «none can withhold what You gave, none can give what You withheld»",
+          "back": "The Most High informs that what He wills happens, and what He does not will does not happen, and that: «there is none to withhold what You have given, none to give what You have withheld»",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed).",
+          "translatorBack": "He informs, the Most High, that what He willed was, and what He did not will was not, and that: «none can withhold what You gave, none can give what You withheld»",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item: 65102's second person after a colon, as 93.meaning.0"
+          }
         },
         {
           "id": "name-99.easy.0",
@@ -27718,12 +27908,13 @@
             "tr": "At Siya ang nagbibigay ng mga ito sa sinumang niloloob Niya at nagpipigil ng mga ito sa sinumang niloloob Niya ayon sa karunungan Niya at awa Niya",
             "quotes": []
           },
-          "back": "Al-Māniʿ withholds from whom He wills by His wisdom and mercy, as He gives to whom He wills.",
+          "back": "Al-Māniʿ withholds from whom He wills by His wisdom and His mercy, as He gives to whom He wills.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Al-Māniʿ withholds from whom He wills by His wisdom and mercy, as He gives to whom He wills."
         },
         {
           "id": "name-99.easy.1",
@@ -27743,7 +27934,7 @@
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص171",
             "url": "https://shamela.ws/book/10090/30#p2",
-            "tr": "Kaya «walang tagabigay sa anumang pinigil Mo»; «walang tagapigil sa anumang ibinigay Mo»",
+            "tr": "Kaya: «walang tagabigay sa anumang pinigil Mo»; «walang tagapigil sa anumang ibinigay Mo»",
             "quotes": [
               {
                 "kind": "human",
@@ -27759,13 +27950,19 @@
               }
             ]
           },
-          "back": "And what Allāh withheld, no one is able to give it.",
+          "back": "And what Allāh withholds, no one is able to give it.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed).",
+          "translatorBack": "And what Allāh withheld, no one is able to give it.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "basis: a colon before 65102's second person, as 93.deep.0"
+          }
         },
         {
           "id": "name-99.easy.2",
@@ -27788,12 +27985,13 @@
             "tr": "Kaya ito ay nag-oobliga ng pagkakabit kay Allāh, ang Kataas-taasan, at ng pangangailangan sa Kanya sa lahat ng anyo, at na walang dalanginan maliban sa Kanya, at walang katakutan at asahan maliban sa Kanya",
             "quotes": []
           },
-          "back": "So the heart is attached to Allāh alone, so none is called upon, hoped for, or feared except Him.",
+          "back": "So the heart is attached to Allāh alone, so no one is called on, hoped in or feared but He.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So the heart is attached to Allāh alone, so none is called upon, hoped for, or feared except Him."
         },
         {
           "id": "name-99.deep.0",
@@ -27805,14 +28003,20 @@
           "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
           "ref": "",
           "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya2.html",
-          "tr": "Pagkatapos binanggit ang pag-iisa Niya, ang Kataas-taasan, sa pamamahala, pagbibigay, at pagkakait",
+          "tr": "Pagkatapos ay binanggit Niya ang pag-iisa Niya, ang Kataas-taasan, sa pamamahala, pagbibigay, at pagkakait",
           "quotes": [],
-          "back": "Then it mentioned His uniqueness, the Most High, in management, giving, and withholding",
+          "back": "Then He mentioned His being alone, the Most High, in governance, giving and withholding",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "Then it mentioned His uniqueness, the Most High, in management, giving, and withholding",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «ثم ذكر» has Allah for subject (35:2): «binanggit Niya»"
+          }
         },
         {
           "id": "name-99.deep.1",
@@ -27835,12 +28039,13 @@
             "tr": "Ang Al-Muʿtī, ang Al-Māniʿ: ang mga ito ay kabilang sa mga magkabaligtad na pangalan na hindi nararapat na purihin si Allāh sa pamamagitan ng mga ito maliban sa bawat isa kasama ng isa pa, sapagkat ang ganap na kasakdalan ay nagmumula sa pagsasama ng dalawang katangian",
             "quotes": []
           },
-          "back": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposing names, and perfection is in their joining.",
+          "back": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposite names, and perfection lies in their joining.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposing names, and perfection is in their joining."
         },
         {
           "id": "name-99.deep.2",
@@ -27852,14 +28057,20 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص172",
           "url": "https://shamela.ws/book/10090/31#p2",
-          "tr": "At ang lahat ng mga bagay na ito ay sumusunod sa katarungan Niya, karunungan Niya, at papuri Niya, sapagkat para sa Kanya ang karunungan sa pagpapababa ng sinumang ibinababa Niya, pagpapahiya sa kanya, at pagkakait sa kanya, at walang katwiran ang sinuman laban kay Allāh, gaya ng para sa Kanya ang lingid na biyaya sa sinumang itinaas Niya at binigyan Niya at pinaluwag Niya para sa kanya ang mga kabutihan.",
+          "tr": "At ang lahat ng mga bagay na ito ay sumusunod sa katarungan Niya, karunungan Niya, at papuri Niya, sapagkat para sa Kanya ang karunungan sa pagpapababa ng sinumang ibinababa Niya, pang-aaba sa kanya, at pagkakait sa kanya, at walang katwiran ang sinuman laban kay Allāh, gaya ng para sa Kanya ang lingid na biyaya sa sinumang itinaas Niya at binigyan Niya at pinaluwag Niya para sa kanya ang mga kabutihan.",
           "quotes": [],
-          "back": "And all these matters follow His justice, His wisdom, and His praise, for to Him belongs the wisdom in lowering whom He lowers, humiliating him, and depriving him, and no one has an argument against Allāh, as to Him belongs the hidden bounty over whom He raised and gave and widened good things for.",
+          "back": "And all these matters follow His justice, His wisdom and His praise, for He has wisdom in lowering whom He lowers, abasing him and depriving him, and no one has an argument against Allāh, as He has hidden bounty upon whom He raised, gave and for whom He spread out good things.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And all these matters follow His justice, His wisdom, and His praise, for to Him belongs the wisdom in lowering whom He lowers, humiliating him, and depriving him, and no one has an argument against Allāh, as to Him belongs the hidden bounty over whom He raised and gave and widened good things for.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «يذله» is to abase, Rowwad's «nang-aaba» (3:26), as 71.easy.2"
+          }
         },
         {
           "id": "name-99.deep.3",
@@ -27880,13 +28091,14 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "«none can give what You withheld» That is: none can give to whomever You wanted to deprive of giving, by Your wisdom and Your justice",
+          "back": "«there is none to give what You have withheld» That is: there is none to give to whom You willed to deprive of the gift, by Your wisdom and Your justice",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null,
-          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed)."
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorNote": "HadeethEnc's Filipino of 65102 is in the second person («Mo», the supplication addressed to Allah); the Arabic run is in the third person («لما أعطى … لما منع»): same words, person only, as in the reviewed languages (the 6335 precedent); the only human text of these words in Filipino (10924's second-person Filipino is the ALSO, not needed).",
+          "translatorBack": "«none can give what You withheld» That is: none can give to whomever You wanted to deprive of giving, by Your wisdom and Your justice"
         },
         {
           "id": "name-99.deep.4",
@@ -27900,12 +28112,13 @@
           "url": "https://hadeethenc.com/ar/browse/hadith/65102",
           "tr": "At ang itinakda ni Allāh mula sa pagbibigay o pagkakait ay walang makababawi nito",
           "quotes": [],
-          "back": "And what Allāh decreed of giving or withholding has none to turn it back",
+          "back": "And what Allāh has decreed of giving or withholding, there is none to turn it back",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And what Allāh decreed of giving or withholding has none to turn it back"
         },
         {
           "id": "name-99.deep.5",
@@ -27919,12 +28132,13 @@
           "url": "https://shamela.ws/book/10090/31#p3",
           "tr": "Kaya kailangan sa lingkod na umamin sa karunungan ni Allāh, gaya ng kailangan sa kanyang umamin sa biyaya Niya at magpasalamat sa Kanya sa pamamagitan ng dila niya, puso niya, at mga bahagi ng katawan niya.",
           "quotes": [],
-          "back": "So the servant must acknowledge Allāh's wisdom, as he must acknowledge His bounty and thank Him with his tongue, his heart, and his limbs.",
+          "back": "So the servant must acknowledge Allāh's wisdom, as he must acknowledge His bounty and thank Him with his tongue, his heart and his limbs.",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "So the servant must acknowledge Allāh's wisdom, as he must acknowledge His bounty and thank Him with his tongue, his heart, and his limbs."
         },
         {
           "id": "name-99.deep.6",
@@ -27938,12 +28152,13 @@
           "url": "https://shamela.ws/book/10090/31#p4",
           "tr": "At ito ay nag-oobliga sa lingkod na isagawa ang tawḥīd kay Allāh, at umasa sa Panginoon niya sa pagkamit ng iniibig niya, at magsikap sa paggawa ng mga kapaki-pakinabang na sanhi, sapagkat ang mga ito ay lugar ng karunungan ni Allāh",
           "quotes": [],
-          "back": "And this obliges the servant to uphold tawḥīd of Allāh, and rely on his Lord to attain what he loves, and strive in doing the beneficial causes, for they are the place of Allāh's wisdom",
+          "back": "And this obliges the servant to uphold the oneness of Allāh, rely on his Lord for attaining what he loves, and strive in doing beneficial means, for they are the place of Allāh's wisdom",
           "mark": "machine",
           "label": "ترجمة آلية",
-          "translator": "Claude Sonnet 5.5 (tl translator, pending the Opus review)",
-          "status": "draft",
-          "reviewer": null
+          "translator": "Claude Sonnet 5.5",
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
+          "translatorBack": "And this obliges the servant to uphold tawḥīd of Allāh, and rely on his Lord to attain what he loves, and strive in doing the beneficial causes, for they are the place of Allāh's wisdom"
         },
         {
           "id": "name-99.deep.7",

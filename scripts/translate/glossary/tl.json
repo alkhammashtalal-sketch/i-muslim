@@ -2152,6 +2152,145 @@
    "render": "Wahb ibn Munabbih",
    "back": "Wahb ibn Munabbih",
    "how": "transliteration"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Mujahid",
+   "back": "Mujahid",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (55.meaning.2, 70.meaning.2)"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "Ata",
+   "back": "Ata",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (70.meaning.2); «من عطاء أو منع» (99.deep.4) is giving, COMMON_PERSON"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "Atiyyah",
+   "back": "Atiyyah",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (70.meaning.2)"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Matar al-Warraq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (70.meaning.2); the draft wrote «Mutarrif», another man"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "ad-Dahhak",
+   "back": "ad-Dahhak",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (61.meaning.2, 61.easy.2, 70.deep.3); not s.name.dahhak (al-Dahhak ibn Abd al-Rahman, the salaf entry), whom the draft had put here"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Sa'id ibn Jubayr",
+   "back": "Sa'id ibn Jubayr",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (70.deep.2), as s.name.ibnjubayr"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "as-Suddi",
+   "back": "as-Suddi",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (70.deep.2)"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zayd",
+   "back": "Ibn Zayd",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (61.deep.1, 70.deep.2)"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "Ibn Kathir",
+   "back": "Ibn Kathir",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (61.easy.2, 63.easy.2), as the file's `sources`"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ibn Uthaymin",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (83.easy.2, 94.easy.2, 96.deep.5, 97.easy.2)"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "as-Sa'di",
+   "back": "as-Sa'di",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (93.deep.1, 99.deep.1), as the file's `sources`"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "al-Aʿmash",
+   "back": "al-A'mash",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (89.deep.2)"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Shaqiq",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (89.deep.2)"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "Abu Wa'il",
+   "back": "Abu Wa'il",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (89.deep.2, «أبي وائل»)"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "al-Ṭabarānī",
+   "render": "al-Tabarani",
+   "back": "al-Tabarani",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (98.meaning.1); the render of c.tabarani"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "Shaykh al-Islām",
+   "back": "Shaykh al-Islam",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (98.meaning.1)"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Zacarias",
+   "back": "Zakariya",
+   "how": "transliteration",
+   "note": "the Opus review of the Filipino names sharh: a person the names cards name (the checker reads `ar`) (77.easy.2); Rowwad's spelling of the prophet (21:89 «si Zacarias»), as name.ibrahim «Abraham»"
   }
  },
  "templates": {
