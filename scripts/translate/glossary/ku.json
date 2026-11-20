@@ -2154,6 +2154,33 @@
    "back": "Ibn Uthaymin",
    "how": "arabic-script",
    "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "ئەلئەعمەش",
+   "back": "al-A'mash",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "شەقیق",
+   "back": "Shaqiq",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "ئەبو وائیل",
+   "back": "Abu Wa'il",
+   "how": "arabic-script",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
   }
  },
  "templates": {
