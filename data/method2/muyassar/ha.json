@@ -31,14 +31,14 @@
    "ar": "ما أنزلنا عليك - أيها الرسول - القرآن؛ لتشقى بما لا طاقة لك به من العمل.",
    "sentences": [
     "Yã kai Manzo, “Ba Mu saukar da Alƙur'ãni a gare ka dõmin ka wahala ba.” [Sũrar Ta-Ha 20:2, ma'anar Alƙur'ãni ta Gummi]",
-    "Wato bã dõmin ya cũtar da kai da aikin da bã ka da ƙarfin yinsa ba."
+    "Wato bã dõmin ka wahala da aikin da bã ka da ƙarfin yinsa ba."
    ],
-   "text": "Yã kai Manzo, “Ba Mu saukar da Alƙur'ãni a gare ka dõmin ka wahala ba.” [Sũrar Ta-Ha 20:2, ma'anar Alƙur'ãni ta Gummi] Wato bã dõmin ya cũtar da kai da aikin da bã ka da ƙarfin yinsa ba.",
+   "text": "Yã kai Manzo, “Ba Mu saukar da Alƙur'ãni a gare ka dõmin ka wahala ba.” [Sũrar Ta-Ha 20:2, ma'anar Alƙur'ãni ta Gummi] Wato bã dõmin ka wahala da aikin da bã ka da ƙarfin yinsa ba.",
    "backSentences": [
     "O Messenger, “We have not sent down to you the Qur'an that you be distressed” [20:2, in the Sahih International translation]",
-    "That is, not so that it harms you with work you have no strength for."
+    "That is, not so that you suffer distress through work you have no strength for."
    ],
-   "backTranslation": "O Messenger, “We have not sent down to you the Qur'an that you be distressed” [20:2, in the Sahih International translation] That is, not so that it harms you with work you have no strength for.",
+   "backTranslation": "O Messenger, “We have not sent down to you the Qur'an that you be distressed” [20:2, in the Sahih International translation] That is, not so that you suffer distress through work you have no strength for.",
    "glossaryTerms": [
     "m.quran",
     "m.rasul"
@@ -135,13 +135,13 @@
    "id": "quran:20:7",
    "ar": "وإن تجهر - أيها الرسول - بالقول، فتعلنه أو تخفه، فإن الله لا يخفى عليه شيء، يعلم السر وما هو أخفى من السر مما تحدِّث به نفسك.",
    "sentences": [
-    "Kuma idan ka bayyana magana – yã kai Manzo –, kõ ka sanar da ita kõ ka ɓõye ta, to, bãbu abin da yake bõyuwa gare Allah; Yanã sanin asĩri da abin da ya fi asĩri bõyuwa daga abin da ranka yake gaya maka."
+    "Kuma idan ka bayyana magana – yã kai Manzo –, kõ ka sanar da ita kõ ka ɓõye ta, to, “Lalle ne, Allah bãbu wani abin da ke ɓõyuwa gare Shi” [Sũrar Al Imran 3:5, ma'anar Alƙur'ãni ta Gummi]; Yanã sanin asĩri da abin da ya fi asĩri bõyuwa daga abin da ranka yake gaya maka."
    ],
-   "text": "Kuma idan ka bayyana magana – yã kai Manzo –, kõ ka sanar da ita kõ ka ɓõye ta, to, bãbu abin da yake bõyuwa gare Allah; Yanã sanin asĩri da abin da ya fi asĩri bõyuwa daga abin da ranka yake gaya maka.",
+   "text": "Kuma idan ka bayyana magana – yã kai Manzo –, kõ ka sanar da ita kõ ka ɓõye ta, to, “Lalle ne, Allah bãbu wani abin da ke ɓõyuwa gare Shi” [Sũrar Al Imran 3:5, ma'anar Alƙur'ãni ta Gummi]; Yanã sanin asĩri da abin da ya fi asĩri bõyuwa daga abin da ranka yake gaya maka.",
    "backSentences": [
-    "And if you speak aloud, O Messenger, whether you make it known or hide it, then nothing is hidden from Allah; He knows the secret and what is more hidden than the secret, of what your own soul tells you."
+    "And if you speak aloud, O Messenger, whether you make it known or hide it, then “Indeed, Allah, there is nothing that is hidden from Him” [Al Imran 3:5, Gummi's translation of the meanings]; He knows the secret and what is more hidden than the secret, of what your own soul tells you."
    ],
-   "backTranslation": "And if you speak aloud, O Messenger, whether you make it known or hide it, then nothing is hidden from Allah; He knows the secret and what is more hidden than the secret, of what your own soul tells you.",
+   "backTranslation": "And if you speak aloud, O Messenger, whether you make it known or hide it, then “Indeed, Allah, there is nothing that is hidden from Him” [Al Imran 3:5, Gummi's translation of the meanings]; He knows the secret and what is more hidden than the secret, of what your own soul tells you.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -149,7 +149,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:5",
+     "sura": 3,
+     "aya": 5,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne, Allah bãbu wani abin da ke ɓõyuwa gare Shi",
+     "ar": "إِنَّ اللَّهَ لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:20:8",
@@ -252,13 +265,13 @@
    "id": "quran:20:13",
    "ar": "وإني اخترتك يا موسى لرسالتي، فاستمع لما يوحى إليك مني.",
    "sentences": [
-    "Kuma lalle Nĩ nã zãɓe ka, yã Mũsã, dõmin saƙona; sai ka saurãri abin da ake yi maka wahayi daga gare Ni."
+    "Kuma lalle Nĩ nã zãɓe ka, yã Mũsã, dõmin saƙoNa; sai ka saurãri abin da ake yi maka wahayi daga gare Ni."
    ],
-   "text": "Kuma lalle Nĩ nã zãɓe ka, yã Mũsã, dõmin saƙona; sai ka saurãri abin da ake yi maka wahayi daga gare Ni.",
+   "text": "Kuma lalle Nĩ nã zãɓe ka, yã Mũsã, dõmin saƙoNa; sai ka saurãri abin da ake yi maka wahayi daga gare Ni.",
    "backSentences": [
-    "And I have chosen you, O Musa, for my message; so listen to what is revealed to you from Me."
+    "And I have chosen you, O Musa, for My message; so listen to what is revealed to you from Me."
    ],
-   "backTranslation": "And I have chosen you, O Musa, for my message; so listen to what is revealed to you from Me.",
+   "backTranslation": "And I have chosen you, O Musa, for My message; so listen to what is revealed to you from Me.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -271,9 +284,9 @@
    "id": "quran:20:14",
    "ar": "إنني أنا الله لا معبود بحق إلا أنا، لا شريك لي، فاعبدني وحدي، وأقم الصلاة لتذكرني فيها.",
    "sentences": [
-    "Lalle nĩ, Ni ne Allah, bãbu abin bautãwa da gaskiya fãce Ni, bãbu abõkin tarayya gare Ni; sai ka bauta Mini, Ni kaɗai, kuma ka tsayar da salla dõmin ka tuna Ni a cikinta."
+    "Lalle Nĩ, Ni ne Allah, bãbu abin bautãwa da gaskiya fãce Ni, bãbu abõkin tarayya gare Ni; sai ka bauta Mini, Ni kaɗai, kuma ka tsayar da salla dõmin ka tuna Ni a cikinta."
    ],
-   "text": "Lalle nĩ, Ni ne Allah, bãbu abin bautãwa da gaskiya fãce Ni, bãbu abõkin tarayya gare Ni; sai ka bauta Mini, Ni kaɗai, kuma ka tsayar da salla dõmin ka tuna Ni a cikinta.",
+   "text": "Lalle Nĩ, Ni ne Allah, bãbu abin bautãwa da gaskiya fãce Ni, bãbu abõkin tarayya gare Ni; sai ka bauta Mini, Ni kaɗai, kuma ka tsayar da salla dõmin ka tuna Ni a cikinta.",
    "backSentences": [
     "Indeed I, I am Allah, there is none truly worthy of worship except Me, there is no partner to Me; so worship Me, Me alone, and establish the prayer so that you remember Me in it."
    ],
@@ -392,10 +405,10 @@
    "ar": "قال الله لموسى: خذ الحية، ولا تَخَفْ منها، سوف نعيدها عصًا كما كانت في حالتها الأولى. واضمم يدك إلى جنبك تحت العَضُد تخرج بيضاء كالثلج من غير برص؛ لتكون لك علامة أخرى.",
    "sentences": [
     "Allah Ya ce wa Mũsã: Ka kãma macĩjiyar, kuma kada ka ji tsõro daga gare ta, zã Mu mayar da ita sanda kamar yadda ta kasance a hãlinta na farko.",
-    "Kuma ka haɗa hannunka zuwa gẽfenka a ƙarƙashin damtse, zai fita farin kamar ƙanƙara bã tare da kuturta ba;",
-    "dõmin ta zama maka wata alãma ta dabam."
+    "Kuma ka haɗa hannunka zuwa gẽfenka a ƙarƙashin damtse, zai fita fari kamar ƙanƙara bã tare da kuturta ba;",
+    "dõmin ya zama maka wata alãma ta dabam."
    ],
-   "text": "Allah Ya ce wa Mũsã: Ka kãma macĩjiyar, kuma kada ka ji tsõro daga gare ta, zã Mu mayar da ita sanda kamar yadda ta kasance a hãlinta na farko. Kuma ka haɗa hannunka zuwa gẽfenka a ƙarƙashin damtse, zai fita farin kamar ƙanƙara bã tare da kuturta ba; dõmin ta zama maka wata alãma ta dabam.",
+   "text": "Allah Ya ce wa Mũsã: Ka kãma macĩjiyar, kuma kada ka ji tsõro daga gare ta, zã Mu mayar da ita sanda kamar yadda ta kasance a hãlinta na farko. Kuma ka haɗa hannunka zuwa gẽfenka a ƙarƙashin damtse, zai fita fari kamar ƙanƙara bã tare da kuturta ba; dõmin ya zama maka wata alãma ta dabam.",
    "backSentences": [
     "Allah said to Musa: take the snake, and do not fear it, We will return it a staff as it was in its first state.",
     "And bring your hand to your side beneath the armpit, it will come out white like ice without leprosy;",
@@ -416,10 +429,10 @@
    "ar": "قال الله لموسى: خذ الحية، ولا تَخَفْ منها، سوف نعيدها عصًا كما كانت في حالتها الأولى. واضمم يدك إلى جنبك تحت العَضُد تخرج بيضاء كالثلج من غير برص؛ لتكون لك علامة أخرى.",
    "sentences": [
     "Allah Ya ce wa Mũsã: Ka kãma macĩjiyar, kuma kada ka ji tsõro daga gare ta, zã Mu mayar da ita sanda kamar yadda ta kasance a hãlinta na farko.",
-    "Kuma ka haɗa hannunka zuwa gẽfenka a ƙarƙashin damtse, zai fita farin kamar ƙanƙara bã tare da kuturta ba;",
-    "dõmin ta zama maka wata alãma ta dabam."
+    "Kuma ka haɗa hannunka zuwa gẽfenka a ƙarƙashin damtse, zai fita fari kamar ƙanƙara bã tare da kuturta ba;",
+    "dõmin ya zama maka wata alãma ta dabam."
    ],
-   "text": "Allah Ya ce wa Mũsã: Ka kãma macĩjiyar, kuma kada ka ji tsõro daga gare ta, zã Mu mayar da ita sanda kamar yadda ta kasance a hãlinta na farko. Kuma ka haɗa hannunka zuwa gẽfenka a ƙarƙashin damtse, zai fita farin kamar ƙanƙara bã tare da kuturta ba; dõmin ta zama maka wata alãma ta dabam.",
+   "text": "Allah Ya ce wa Mũsã: Ka kãma macĩjiyar, kuma kada ka ji tsõro daga gare ta, zã Mu mayar da ita sanda kamar yadda ta kasance a hãlinta na farko. Kuma ka haɗa hannunka zuwa gẽfenka a ƙarƙashin damtse, zai fita fari kamar ƙanƙara bã tare da kuturta ba; dõmin ya zama maka wata alãma ta dabam.",
    "backSentences": [
     "Allah said to Musa: take the snake, and do not fear it, We will return it a staff as it was in its first state.",
     "And bring your hand to your side beneath the armpit, it will come out white like ice without leprosy;",
@@ -484,23 +497,23 @@
    "id": "quran:20:26",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -545,23 +558,23 @@
    "id": "quran:20:27",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -606,23 +619,23 @@
    "id": "quran:20:28",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -667,23 +680,23 @@
    "id": "quran:20:29",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -728,23 +741,23 @@
    "id": "quran:20:30",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -789,23 +802,23 @@
    "id": "quran:20:31",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -850,23 +863,23 @@
    "id": "quran:20:32",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -911,23 +924,23 @@
    "id": "quran:20:33",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -972,23 +985,23 @@
    "id": "quran:20:34",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -1033,23 +1046,23 @@
    "id": "quran:20:35",
    "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
    "sentences": [
-    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã;",
+    "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã;",
     "dõmin su fahimci maganãta.",
     "Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna.",
     "Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo;",
     "“\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka.",
     "“\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu."
    ],
-   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka warware ƙullin harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
+   "text": "Mũsã ya ce: Yã Ubangiji, Ka buɗa mini ƙirjĩna, kuma Ka sauƙaƙe mini al'amarĩna, kuma Ka sakar da harshẽna da magana mai bayyanã; dõmin su fahimci maganãta. Kuma Ka sanya mini mataimaki daga iyãlĩna, Hãrũna ɗan'uwãna. Ka ƙarfafa ni da shi, kuma Ka ƙarfafa bãyãna da shi, kuma Ka shigar da shi tãre da ni a cikin annabci da isar da saƙo; “\"Dõmin mu tsarkake Ka da yawa.\"” [Sũrar Ta-Ha 20:33, ma'anar Alƙur'ãni ta Gummi] “\"Kuma mu tuna Ka da yawa.\"” [Sũrar Ta-Ha 20:34, ma'anar Alƙur'ãni ta Gummi] sai mu gõde Maka. “\"Lalle Kai, Ka kasance Mai gani gare mu.\"” [Sũrar Ta-Ha 20:35, ma'anar Alƙur'ãni ta Gummi] bã abin da yake ɓõyuwa gare Ka daga ayyukanmu.",
    "backSentences": [
-    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech;",
+    "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech;",
     "so that they understand my speech.",
     "And make for me a helper from my family, Harun my brother.",
     "Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message;",
     "“That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You.",
     "“Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and loosen the knot of my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: my Lord, expand for me my chest, and ease for me my affair, and release my tongue with clear speech; so that they understand my speech. And make for me a helper from my family, Harun my brother. Strengthen me with him, and strengthen my back with him, and let him share with me in prophethood and the conveying of the message; “That we may exalt You much” [20:33, in the Sahih International translation] “And remember You much.” [20:34, in the Sahih International translation] and we thank You. “Indeed, You are of us ever Seeing.\"” [20:35, in the Sahih International translation] nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -1094,13 +1107,13 @@
    "id": "quran:20:36",
    "ar": "قال الله: قد أعطيتك كل ما سألت يا موسى.",
    "sentences": [
-    "Allah Ya ce: Haƙĩƙa Mun ba ka dukan abin da ka rõƙa, yã Mũsã."
+    "Allah Ya ce: Haƙĩƙa Na ba ka dukan abin da ka rõƙa, yã Mũsã."
    ],
-   "text": "Allah Ya ce: Haƙĩƙa Mun ba ka dukan abin da ka rõƙa, yã Mũsã.",
+   "text": "Allah Ya ce: Haƙĩƙa Na ba ka dukan abin da ka rõƙa, yã Mũsã.",
    "backSentences": [
-    "Allah said: We have indeed given you all that you asked, O Musa."
+    "Allah said: I have indeed given you all that you asked, O Musa."
    ],
-   "backTranslation": "Allah said: We have indeed given you all that you asked, O Musa.",
+   "backTranslation": "Allah said: I have indeed given you all that you asked, O Musa.",
    "glossaryTerms": [
     "m.allah",
     "m.musa"
@@ -1208,9 +1221,9 @@
     "Ka tafi – yã Mũsã – kai da ɗan'uwanka Hãrũna da ãyõyiNa waɗanda suke nũni a kan cẽwa Nĩ ne abin bautãwa da cikar ikoNa da gaskiyar saƙonka, kuma kada ku yi rauni a kan dawwama da ambatoNa.",
     "Ku tafi tãre zuwa ga Fir'auna;",
     "lalle shi yã ƙẽtare iyãka a cikin kãfirci da zãlunci, sai ku gaya masa magana mai laushi;",
-    "kõ yã tuna, kõ kuwa ya ji tsõron Ubangijinsa."
+    "tsammãninsa zai tuna, kõ kuwa ya ji tsõron Ubangijinsa."
    ],
-   "text": "Ka tafi – yã Mũsã – kai da ɗan'uwanka Hãrũna da ãyõyiNa waɗanda suke nũni a kan cẽwa Nĩ ne abin bautãwa da cikar ikoNa da gaskiyar saƙonka, kuma kada ku yi rauni a kan dawwama da ambatoNa. Ku tafi tãre zuwa ga Fir'auna; lalle shi yã ƙẽtare iyãka a cikin kãfirci da zãlunci, sai ku gaya masa magana mai laushi; kõ yã tuna, kõ kuwa ya ji tsõron Ubangijinsa.",
+   "text": "Ka tafi – yã Mũsã – kai da ɗan'uwanka Hãrũna da ãyõyiNa waɗanda suke nũni a kan cẽwa Nĩ ne abin bautãwa da cikar ikoNa da gaskiyar saƙonka, kuma kada ku yi rauni a kan dawwama da ambatoNa. Ku tafi tãre zuwa ga Fir'auna; lalle shi yã ƙẽtare iyãka a cikin kãfirci da zãlunci, sai ku gaya masa magana mai laushi; tsammãninsa zai tuna, kõ kuwa ya ji tsõron Ubangijinsa.",
    "backSentences": [
     "Go, O Musa, you and your brother Harun with My signs which point to the fact that I am the one worthy of worship and the perfection of My power and the truth of your message, and do not weaken in persisting in My remembrance.",
     "Go together to Pharaoh;",
@@ -1235,9 +1248,9 @@
     "Ka tafi – yã Mũsã – kai da ɗan'uwanka Hãrũna da ãyõyiNa waɗanda suke nũni a kan cẽwa Nĩ ne abin bautãwa da cikar ikoNa da gaskiyar saƙonka, kuma kada ku yi rauni a kan dawwama da ambatoNa.",
     "Ku tafi tãre zuwa ga Fir'auna;",
     "lalle shi yã ƙẽtare iyãka a cikin kãfirci da zãlunci, sai ku gaya masa magana mai laushi;",
-    "kõ yã tuna, kõ kuwa ya ji tsõron Ubangijinsa."
+    "tsammãninsa zai tuna, kõ kuwa ya ji tsõron Ubangijinsa."
    ],
-   "text": "Ka tafi – yã Mũsã – kai da ɗan'uwanka Hãrũna da ãyõyiNa waɗanda suke nũni a kan cẽwa Nĩ ne abin bautãwa da cikar ikoNa da gaskiyar saƙonka, kuma kada ku yi rauni a kan dawwama da ambatoNa. Ku tafi tãre zuwa ga Fir'auna; lalle shi yã ƙẽtare iyãka a cikin kãfirci da zãlunci, sai ku gaya masa magana mai laushi; kõ yã tuna, kõ kuwa ya ji tsõron Ubangijinsa.",
+   "text": "Ka tafi – yã Mũsã – kai da ɗan'uwanka Hãrũna da ãyõyiNa waɗanda suke nũni a kan cẽwa Nĩ ne abin bautãwa da cikar ikoNa da gaskiyar saƙonka, kuma kada ku yi rauni a kan dawwama da ambatoNa. Ku tafi tãre zuwa ga Fir'auna; lalle shi yã ƙẽtare iyãka a cikin kãfirci da zãlunci, sai ku gaya masa magana mai laushi; tsammãninsa zai tuna, kõ kuwa ya ji tsõron Ubangijinsa.",
    "backSentences": [
     "Go, O Musa, you and your brother Harun with My signs which point to the fact that I am the one worthy of worship and the perfection of My power and the truth of your message, and do not weaken in persisting in My remembrance.",
     "Go together to Pharaoh;",
@@ -1279,17 +1292,17 @@
    "id": "quran:20:46",
    "ar": "قال الله لموسى وهارون: لا تخافا من فرعون؛ فإنني معكما أسمع كلامكما وأرى أفعالكما، فاذهبا إليه وقولا له: إننا رسولان إليك من ربك أن أطلق بني إسرائيل، ولا تكلِّفهم ما لا يطيقون من الأعمال، قد أتيناك بدلالة معجزة من ربك تدل على صدقنا في دعوتنا، والسلامة من عذاب الله تعالى لمن اتبع هداه. إن ربك قد أوحى إلينا أن عذابه على مَن كذَّب وأعرض عن دعوته وشريعته.",
    "sentences": [
-    "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna;",
-    "dõmin “Lalle Nĩ, Inã tãre da ku,” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] (asma'u) [Sũrar Ta-Ha 20:46] maganarku, “kuma Inã gani.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mu manzanni biyu ne zuwa gare ka daga Ubangijinka, ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja mai nũna gaskiyarmu a cikin kiranmu, da aminci daga azãbar Allah Maɗaukaki ga wanda ya bi shiryarSa.",
-    "Lalle Ubangijinka – “haƙĩƙa, an yi wahayi zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi] – kuma ya kau da kai daga kiranSa da shari'arSa."
+    "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna;",
+    "dõmin “Lalle Nĩ, Inã tãre da ku, Inaji” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] maganarku, “kuma Inã gani” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mũ manzanni biyu ne zuwa gare ka daga Ubangijinka, cẽwa ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja ta mu'ujiza daga Ubangijinka wadda take nũna gaskiyarmu a cikin kiranmu, kuma aminci daga azãbar Allah Maɗaukaki yanã ga wanda ya bi shiryarSa.",
+    "Lalle Ubangijinka haƙĩƙa Ya yi wahayi “zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi], kuma ya kau da kai daga kiranSa da shari'arSa."
    ],
-   "text": "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna; dõmin “Lalle Nĩ, Inã tãre da ku,” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] (asma'u) [Sũrar Ta-Ha 20:46] maganarku, “kuma Inã gani.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mu manzanni biyu ne zuwa gare ka daga Ubangijinka, ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja mai nũna gaskiyarmu a cikin kiranmu, da aminci daga azãbar Allah Maɗaukaki ga wanda ya bi shiryarSa. Lalle Ubangijinka – “haƙĩƙa, an yi wahayi zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi] – kuma ya kau da kai daga kiranSa da shari'arSa.",
+   "text": "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna; dõmin “Lalle Nĩ, Inã tãre da ku, Inaji” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] maganarku, “kuma Inã gani” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mũ manzanni biyu ne zuwa gare ka daga Ubangijinka, cẽwa ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja ta mu'ujiza daga Ubangijinka wadda take nũna gaskiyarmu a cikin kiranmu, kuma aminci daga azãbar Allah Maɗaukaki yanã ga wanda ya bi shiryarSa. Lalle Ubangijinka haƙĩƙa Ya yi wahayi “zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi], kuma ya kau da kai daga kiranSa da shari'arSa.",
    "backSentences": [
-    "Allah said to Musa and Harun: “Do not fear.” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh;",
-    "for “Indeed I, I am with you,” [Ta-Ha 20:46, Gummi's translation of the meanings] (asma'u) [Ta-Ha 20:46] your speech, “and I see.” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, so release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a proof from your Lord showing the truth of our call, and with safety from the punishment of Allah, the Exalted, for whoever follows His guidance.",
-    "Indeed your Lord – “indeed, revelation has been sent to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings] – and turned away from His call and His law."
+    "Allah said to Musa and Harun: “Do not fear” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh;",
+    "for “Indeed I, I am with you, I hear” [Ta-Ha 20:46, Gummi's translation of the meanings] your speech, “and I see” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, that you release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a miraculous proof from your Lord showing the truth of our call, and safety from the punishment of Allah, the Exalted, is for whoever follows His guidance.",
+    "Indeed your Lord has indeed revealed “to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings], and turned away from His call and His law."
    ],
-   "backTranslation": "Allah said to Musa and Harun: “Do not fear.” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh; for “Indeed I, I am with you,” [Ta-Ha 20:46, Gummi's translation of the meanings] (asma'u) [Ta-Ha 20:46] your speech, “and I see.” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, so release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a proof from your Lord showing the truth of our call, and with safety from the punishment of Allah, the Exalted, for whoever follows His guidance. Indeed your Lord – “indeed, revelation has been sent to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings] – and turned away from His call and His law.",
+   "backTranslation": "Allah said to Musa and Harun: “Do not fear” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh; for “Indeed I, I am with you, I hear” [Ta-Ha 20:46, Gummi's translation of the meanings] your speech, “and I see” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, that you release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a miraculous proof from your Lord showing the truth of our call, and safety from the punishment of Allah, the Exalted, is for whoever follows His guidance. Indeed your Lord has indeed revealed “to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings], and turned away from His call and His law.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -1304,7 +1317,7 @@
      "aya": 46,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Kada ku ji tsõro.",
+     "text": "Kada ku ji tsõro",
      "ar": "لَا تَخَافَا",
      "span": true
     },
@@ -1315,8 +1328,8 @@
      "aya": 46,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalle Nĩ, Inã tãre da ku,",
-     "ar": "إِنَّنِي مَعَكُمَا",
+     "text": "Lalle Nĩ, Inã tãre da ku, Inaji",
+     "ar": "إِنَّنِي مَعَكُمَا أَسْمَعُ",
      "span": true
     },
     {
@@ -1326,7 +1339,7 @@
      "aya": 46,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "kuma Inã gani.",
+     "text": "kuma Inã gani",
      "ar": "وَأَرَىٰ",
      "span": true
     },
@@ -1337,15 +1350,9 @@
      "aya": 48,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "haƙĩƙa, an yi wahayi zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata",
-     "ar": "قَدْ أُوحِيَ إِلَيْنَا أَنَّ الْعَذَابَ عَلَىٰ مَن كَذَّبَ",
+     "text": "zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata",
+     "ar": "إِلَيْنَا أَنَّ الْعَذَابَ عَلَىٰ مَن كَذَّبَ",
      "span": true
-    }
-   ],
-   "partialQuotes": [
-    {
-     "ref": "20:46",
-     "ar": "أسمع"
     }
    ],
    "mark": "machine",
@@ -1357,17 +1364,17 @@
    "id": "quran:20:47",
    "ar": "قال الله لموسى وهارون: لا تخافا من فرعون؛ فإنني معكما أسمع كلامكما وأرى أفعالكما، فاذهبا إليه وقولا له: إننا رسولان إليك من ربك أن أطلق بني إسرائيل، ولا تكلِّفهم ما لا يطيقون من الأعمال، قد أتيناك بدلالة معجزة من ربك تدل على صدقنا في دعوتنا، والسلامة من عذاب الله تعالى لمن اتبع هداه. إن ربك قد أوحى إلينا أن عذابه على مَن كذَّب وأعرض عن دعوته وشريعته.",
    "sentences": [
-    "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna;",
-    "dõmin “Lalle Nĩ, Inã tãre da ku,” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] (asma'u) [Sũrar Ta-Ha 20:46] maganarku, “kuma Inã gani.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mu manzanni biyu ne zuwa gare ka daga Ubangijinka, ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja mai nũna gaskiyarmu a cikin kiranmu, da aminci daga azãbar Allah Maɗaukaki ga wanda ya bi shiryarSa.",
-    "Lalle Ubangijinka – “haƙĩƙa, an yi wahayi zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi] – kuma ya kau da kai daga kiranSa da shari'arSa."
+    "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna;",
+    "dõmin “Lalle Nĩ, Inã tãre da ku, Inaji” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] maganarku, “kuma Inã gani” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mũ manzanni biyu ne zuwa gare ka daga Ubangijinka, cẽwa ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja ta mu'ujiza daga Ubangijinka wadda take nũna gaskiyarmu a cikin kiranmu, kuma aminci daga azãbar Allah Maɗaukaki yanã ga wanda ya bi shiryarSa.",
+    "Lalle Ubangijinka haƙĩƙa Ya yi wahayi “zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi], kuma ya kau da kai daga kiranSa da shari'arSa."
    ],
-   "text": "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna; dõmin “Lalle Nĩ, Inã tãre da ku,” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] (asma'u) [Sũrar Ta-Ha 20:46] maganarku, “kuma Inã gani.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mu manzanni biyu ne zuwa gare ka daga Ubangijinka, ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja mai nũna gaskiyarmu a cikin kiranmu, da aminci daga azãbar Allah Maɗaukaki ga wanda ya bi shiryarSa. Lalle Ubangijinka – “haƙĩƙa, an yi wahayi zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi] – kuma ya kau da kai daga kiranSa da shari'arSa.",
+   "text": "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna; dõmin “Lalle Nĩ, Inã tãre da ku, Inaji” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] maganarku, “kuma Inã gani” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mũ manzanni biyu ne zuwa gare ka daga Ubangijinka, cẽwa ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja ta mu'ujiza daga Ubangijinka wadda take nũna gaskiyarmu a cikin kiranmu, kuma aminci daga azãbar Allah Maɗaukaki yanã ga wanda ya bi shiryarSa. Lalle Ubangijinka haƙĩƙa Ya yi wahayi “zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi], kuma ya kau da kai daga kiranSa da shari'arSa.",
    "backSentences": [
-    "Allah said to Musa and Harun: “Do not fear.” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh;",
-    "for “Indeed I, I am with you,” [Ta-Ha 20:46, Gummi's translation of the meanings] (asma'u) [Ta-Ha 20:46] your speech, “and I see.” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, so release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a proof from your Lord showing the truth of our call, and with safety from the punishment of Allah, the Exalted, for whoever follows His guidance.",
-    "Indeed your Lord – “indeed, revelation has been sent to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings] – and turned away from His call and His law."
+    "Allah said to Musa and Harun: “Do not fear” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh;",
+    "for “Indeed I, I am with you, I hear” [Ta-Ha 20:46, Gummi's translation of the meanings] your speech, “and I see” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, that you release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a miraculous proof from your Lord showing the truth of our call, and safety from the punishment of Allah, the Exalted, is for whoever follows His guidance.",
+    "Indeed your Lord has indeed revealed “to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings], and turned away from His call and His law."
    ],
-   "backTranslation": "Allah said to Musa and Harun: “Do not fear.” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh; for “Indeed I, I am with you,” [Ta-Ha 20:46, Gummi's translation of the meanings] (asma'u) [Ta-Ha 20:46] your speech, “and I see.” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, so release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a proof from your Lord showing the truth of our call, and with safety from the punishment of Allah, the Exalted, for whoever follows His guidance. Indeed your Lord – “indeed, revelation has been sent to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings] – and turned away from His call and His law.",
+   "backTranslation": "Allah said to Musa and Harun: “Do not fear” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh; for “Indeed I, I am with you, I hear” [Ta-Ha 20:46, Gummi's translation of the meanings] your speech, “and I see” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, that you release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a miraculous proof from your Lord showing the truth of our call, and safety from the punishment of Allah, the Exalted, is for whoever follows His guidance. Indeed your Lord has indeed revealed “to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings], and turned away from His call and His law.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -1382,7 +1389,7 @@
      "aya": 46,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Kada ku ji tsõro.",
+     "text": "Kada ku ji tsõro",
      "ar": "لَا تَخَافَا",
      "span": true
     },
@@ -1393,8 +1400,8 @@
      "aya": 46,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalle Nĩ, Inã tãre da ku,",
-     "ar": "إِنَّنِي مَعَكُمَا",
+     "text": "Lalle Nĩ, Inã tãre da ku, Inaji",
+     "ar": "إِنَّنِي مَعَكُمَا أَسْمَعُ",
      "span": true
     },
     {
@@ -1404,7 +1411,7 @@
      "aya": 46,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "kuma Inã gani.",
+     "text": "kuma Inã gani",
      "ar": "وَأَرَىٰ",
      "span": true
     },
@@ -1415,15 +1422,9 @@
      "aya": 48,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "haƙĩƙa, an yi wahayi zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata",
-     "ar": "قَدْ أُوحِيَ إِلَيْنَا أَنَّ الْعَذَابَ عَلَىٰ مَن كَذَّبَ",
+     "text": "zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata",
+     "ar": "إِلَيْنَا أَنَّ الْعَذَابَ عَلَىٰ مَن كَذَّبَ",
      "span": true
-    }
-   ],
-   "partialQuotes": [
-    {
-     "ref": "20:46",
-     "ar": "أسمع"
     }
    ],
    "mark": "machine",
@@ -1435,17 +1436,17 @@
    "id": "quran:20:48",
    "ar": "قال الله لموسى وهارون: لا تخافا من فرعون؛ فإنني معكما أسمع كلامكما وأرى أفعالكما، فاذهبا إليه وقولا له: إننا رسولان إليك من ربك أن أطلق بني إسرائيل، ولا تكلِّفهم ما لا يطيقون من الأعمال، قد أتيناك بدلالة معجزة من ربك تدل على صدقنا في دعوتنا، والسلامة من عذاب الله تعالى لمن اتبع هداه. إن ربك قد أوحى إلينا أن عذابه على مَن كذَّب وأعرض عن دعوته وشريعته.",
    "sentences": [
-    "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna;",
-    "dõmin “Lalle Nĩ, Inã tãre da ku,” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] (asma'u) [Sũrar Ta-Ha 20:46] maganarku, “kuma Inã gani.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mu manzanni biyu ne zuwa gare ka daga Ubangijinka, ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja mai nũna gaskiyarmu a cikin kiranmu, da aminci daga azãbar Allah Maɗaukaki ga wanda ya bi shiryarSa.",
-    "Lalle Ubangijinka – “haƙĩƙa, an yi wahayi zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi] – kuma ya kau da kai daga kiranSa da shari'arSa."
+    "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna;",
+    "dõmin “Lalle Nĩ, Inã tãre da ku, Inaji” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] maganarku, “kuma Inã gani” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mũ manzanni biyu ne zuwa gare ka daga Ubangijinka, cẽwa ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja ta mu'ujiza daga Ubangijinka wadda take nũna gaskiyarmu a cikin kiranmu, kuma aminci daga azãbar Allah Maɗaukaki yanã ga wanda ya bi shiryarSa.",
+    "Lalle Ubangijinka haƙĩƙa Ya yi wahayi “zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi], kuma ya kau da kai daga kiranSa da shari'arSa."
    ],
-   "text": "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna; dõmin “Lalle Nĩ, Inã tãre da ku,” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] (asma'u) [Sũrar Ta-Ha 20:46] maganarku, “kuma Inã gani.” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mu manzanni biyu ne zuwa gare ka daga Ubangijinka, ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja mai nũna gaskiyarmu a cikin kiranmu, da aminci daga azãbar Allah Maɗaukaki ga wanda ya bi shiryarSa. Lalle Ubangijinka – “haƙĩƙa, an yi wahayi zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi] – kuma ya kau da kai daga kiranSa da shari'arSa.",
+   "text": "Allah Ya ce wa Mũsã da Hãrũna: “Kada ku ji tsõro” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] daga Fir'auna; dõmin “Lalle Nĩ, Inã tãre da ku, Inaji” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] maganarku, “kuma Inã gani” [Sũrar Ta-Ha 20:46, ma'anar Alƙur'ãni ta Gummi] ayyukanku, sai ku tafi zuwa gare shi, kuma ku ce masa: Lalle mũ manzanni biyu ne zuwa gare ka daga Ubangijinka, cẽwa ka saki Banĩ Isrã'ĩla, kuma kada ka ɗora musu abin da bã su iyãwa na ayyuka, haƙĩƙa mun zo maka da hujja ta mu'ujiza daga Ubangijinka wadda take nũna gaskiyarmu a cikin kiranmu, kuma aminci daga azãbar Allah Maɗaukaki yanã ga wanda ya bi shiryarSa. Lalle Ubangijinka haƙĩƙa Ya yi wahayi “zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata” [Sũrar Ta-Ha 20:48, ma'anar Alƙur'ãni ta Gummi], kuma ya kau da kai daga kiranSa da shari'arSa.",
    "backSentences": [
-    "Allah said to Musa and Harun: “Do not fear.” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh;",
-    "for “Indeed I, I am with you,” [Ta-Ha 20:46, Gummi's translation of the meanings] (asma'u) [Ta-Ha 20:46] your speech, “and I see.” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, so release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a proof from your Lord showing the truth of our call, and with safety from the punishment of Allah, the Exalted, for whoever follows His guidance.",
-    "Indeed your Lord – “indeed, revelation has been sent to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings] – and turned away from His call and His law."
+    "Allah said to Musa and Harun: “Do not fear” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh;",
+    "for “Indeed I, I am with you, I hear” [Ta-Ha 20:46, Gummi's translation of the meanings] your speech, “and I see” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, that you release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a miraculous proof from your Lord showing the truth of our call, and safety from the punishment of Allah, the Exalted, is for whoever follows His guidance.",
+    "Indeed your Lord has indeed revealed “to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings], and turned away from His call and His law."
    ],
-   "backTranslation": "Allah said to Musa and Harun: “Do not fear.” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh; for “Indeed I, I am with you,” [Ta-Ha 20:46, Gummi's translation of the meanings] (asma'u) [Ta-Ha 20:46] your speech, “and I see.” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, so release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a proof from your Lord showing the truth of our call, and with safety from the punishment of Allah, the Exalted, for whoever follows His guidance. Indeed your Lord – “indeed, revelation has been sent to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings] – and turned away from His call and His law.",
+   "backTranslation": "Allah said to Musa and Harun: “Do not fear” [Ta-Ha 20:46, Gummi's translation of the meanings] of Pharaoh; for “Indeed I, I am with you, I hear” [Ta-Ha 20:46, Gummi's translation of the meanings] your speech, “and I see” [Ta-Ha 20:46, Gummi's translation of the meanings] your deeds, so go to him and say to him: indeed we are two messengers to you from your Lord, that you release the Children of Israel, and do not burden them with work they cannot bear, we have indeed come to you with a miraculous proof from your Lord showing the truth of our call, and safety from the punishment of Allah, the Exalted, is for whoever follows His guidance. Indeed your Lord has indeed revealed “to us, that punishment is upon whoever denied” [Ta-Ha 20:48, Gummi's translation of the meanings], and turned away from His call and His law.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -1460,7 +1461,7 @@
      "aya": 46,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Kada ku ji tsõro.",
+     "text": "Kada ku ji tsõro",
      "ar": "لَا تَخَافَا",
      "span": true
     },
@@ -1471,8 +1472,8 @@
      "aya": 46,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Lalle Nĩ, Inã tãre da ku,",
-     "ar": "إِنَّنِي مَعَكُمَا",
+     "text": "Lalle Nĩ, Inã tãre da ku, Inaji",
+     "ar": "إِنَّنِي مَعَكُمَا أَسْمَعُ",
      "span": true
     },
     {
@@ -1482,7 +1483,7 @@
      "aya": 46,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "kuma Inã gani.",
+     "text": "kuma Inã gani",
      "ar": "وَأَرَىٰ",
      "span": true
     },
@@ -1493,15 +1494,9 @@
      "aya": 48,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "haƙĩƙa, an yi wahayi zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata",
-     "ar": "قَدْ أُوحِيَ إِلَيْنَا أَنَّ الْعَذَابَ عَلَىٰ مَن كَذَّبَ",
+     "text": "zuwa gare mu, cẽwa azãba tanã a kan wanda ya ƙaryata",
+     "ar": "إِلَيْنَا أَنَّ الْعَذَابَ عَلَىٰ مَن كَذَّبَ",
      "span": true
-    }
-   ],
-   "partialQuotes": [
-    {
-     "ref": "20:46",
-     "ar": "أسمع"
     }
    ],
    "mark": "machine",
@@ -1513,13 +1508,13 @@
    "id": "quran:20:49",
    "ar": "قال فرعون لهما: فمَن ربكما يا موسى؟",
    "sentences": [
-    "Fir'auna ya yi musu magana: “Ya ce: \"To, wãne ne Ubangijinku? Ya Mũsã!\"” [Sũrar Ta-Ha 20:49, ma'anar Alƙur'ãni ta Gummi]"
+    "Fir'auna ya ce musu: “To, wãne ne Ubangijinku? Ya Mũsã!” [Sũrar Ta-Ha 20:49, ma'anar Alƙur'ãni ta Gummi]"
    ],
-   "text": "Fir'auna ya yi musu magana: “Ya ce: \"To, wãne ne Ubangijinku? Ya Mũsã!\"” [Sũrar Ta-Ha 20:49, ma'anar Alƙur'ãni ta Gummi]",
+   "text": "Fir'auna ya ce musu: “To, wãne ne Ubangijinku? Ya Mũsã!” [Sũrar Ta-Ha 20:49, ma'anar Alƙur'ãni ta Gummi]",
    "backSentences": [
-    "Pharaoh spoke to them: “[Pharaoh] said, \"So who is the Lord of you two, O Moses?\"” [20:49, in the Sahih International translation]"
+    "Pharaoh said to them: “So, who is your Lord, O Musa” [Ta-Ha 20:49, Gummi's translation of the meanings]"
    ],
-   "backTranslation": "Pharaoh spoke to them: “[Pharaoh] said, \"So who is the Lord of you two, O Moses?\"” [20:49, in the Sahih International translation]",
+   "backTranslation": "Pharaoh said to them: “So, who is your Lord, O Musa” [Ta-Ha 20:49, Gummi's translation of the meanings]",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
@@ -1532,8 +1527,9 @@
      "aya": 49,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Ya ce: \"To, wãne ne Ubangijinku? Ya Mũsã!\"",
-     "ar": "قَالَ فَمَن رَّبُّكُمَا يَا مُوسَىٰ"
+     "text": "To, wãne ne Ubangijinku? Ya Mũsã!",
+     "ar": "فَمَن رَّبُّكُمَا يَا مُوسَىٰ",
+     "span": true
     }
    ],
    "mark": "machine",
@@ -1601,9 +1597,9 @@
    "id": "quran:20:52",
    "ar": "قال موسى لفرعون: عِلْمُ تلك القرون فيما فَعَلَت من ذلك عند ربي في اللوح المحفوظ، ولا عِلْمَ لي به، لا يضل ربي في أفعاله وأحكامه، ولا ينسى شيئًا ممَّا علمه منها.",
    "sentences": [
-    "Mũsã ya ce wa Fir'auna: Saninsu a kan abin da suka aikata na hakan yanã a wurin Ubangijina a cikin Allon Kiyayẽwa, kuma bãbu sani a gare ni da shi; Ubangijina bã Ya ɓacẽwa a cikin ayyukanSa da hukuncinSa, kuma bã Ya mantuwa da kõme daga abin da Ya sani daga gare su."
+    "Mũsã ya ce wa Fir'auna: Saninsu a kan abin da suka aikata na hakan yanã a wurin Ubangijina a cikin Allo Tsararre, kuma bãbu sani a gare ni da shi; Ubangijina bã Ya ɓacẽwa a cikin ayyukanSa da hukuncinSa, kuma bã Ya mantuwa da kõme daga abin da Ya sani daga gare su."
    ],
-   "text": "Mũsã ya ce wa Fir'auna: Saninsu a kan abin da suka aikata na hakan yanã a wurin Ubangijina a cikin Allon Kiyayẽwa, kuma bãbu sani a gare ni da shi; Ubangijina bã Ya ɓacẽwa a cikin ayyukanSa da hukuncinSa, kuma bã Ya mantuwa da kõme daga abin da Ya sani daga gare su.",
+   "text": "Mũsã ya ce wa Fir'auna: Saninsu a kan abin da suka aikata na hakan yanã a wurin Ubangijina a cikin Allo Tsararre, kuma bãbu sani a gare ni da shi; Ubangijina bã Ya ɓacẽwa a cikin ayyukanSa da hukuncinSa, kuma bã Ya mantuwa da kõme daga abin da Ya sani daga gare su.",
    "backSentences": [
     "Musa said to Pharaoh: the knowledge of them regarding what they did of that is with my Lord in the Preserved Tablet, and I have no knowledge of it; my Lord does not err in His acts and His rulings, and He does not forget anything of what He knew of them."
    ],
@@ -1644,9 +1640,9 @@
    "id": "quran:20:56",
    "ar": "ولقد أرينا فرعون أدلتنا وحججنا جميعها، الدالة على ألوهيتنا وقدرتنا وصِدْقِ رسالة موسى فكذَّب بها، وامتنع عن قَبول الحق.",
    "sentences": [
-    "Kuma lalle Mun nũna wa Fir'auna hujjõjinMu da dalĩlansu dukansu, waɗanda suke nũni a kan cẽwa Mũ ne abin bautãwa da ikonMu da gaskiyar saƙon Mũsã, sai ya ƙaryata su, kuma ya ƙi karɓar gaskiya."
+    "Kuma lalle Mun nũna wa Fir'auna hujjõjinMu da dalĩlanMu dukansu, waɗanda suke nũni a kan cẽwa Mũ ne abin bautãwa da ikonMu da gaskiyar saƙon Mũsã, sai ya ƙaryata su, kuma ya ƙi karɓar gaskiya."
    ],
-   "text": "Kuma lalle Mun nũna wa Fir'auna hujjõjinMu da dalĩlansu dukansu, waɗanda suke nũni a kan cẽwa Mũ ne abin bautãwa da ikonMu da gaskiyar saƙon Mũsã, sai ya ƙaryata su, kuma ya ƙi karɓar gaskiya.",
+   "text": "Kuma lalle Mun nũna wa Fir'auna hujjõjinMu da dalĩlanMu dukansu, waɗanda suke nũni a kan cẽwa Mũ ne abin bautãwa da ikonMu da gaskiyar saƙon Mũsã, sai ya ƙaryata su, kuma ya ƙi karɓar gaskiya.",
    "backSentences": [
     "And We indeed showed Pharaoh all Our proofs and evidences, which point to the fact that We are the one worthy of worship and to Our power and the truth of the message of Musa, but he denied them, and refused to accept the truth."
    ],
@@ -1684,13 +1680,13 @@
    "id": "quran:20:58",
    "ar": "فسوف نأتيك بسحر مثل سحرك، فاجعل بيننا وبينك موعدًا محددًا، لا نخلفه نحن ولا تخلفه أنت، في مكان مستوٍ معتدل بيننا وبينك.",
    "sentences": [
-    "Sai “munã zo maka da wani sihiri irinsa” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] – wato irin sihirinka –, “Sai ka sanya wani wa'adi a tsakãninmu da tsakãninka” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] wanda aka ƙayyade, “bã mu sãɓa masa mũ kai kuma, bã ka sãɓãwa” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] a wuri madaidaici, daidai tsakãninmu da tsakãninka."
+    "Sai “munã zo maka da wani sihiri irinsa” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] – wato irin sihirinka –, “Sai ka sanya wani wa'adi a tsakãninmu da tsakãninka” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] wanda aka ƙayyade, “bã mu sãɓa masa mũ kai kuma, bã ka sãɓãwa, a wani wuri” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] madaidaici, daidai tsakãninmu da tsakãninka."
    ],
-   "text": "Sai “munã zo maka da wani sihiri irinsa” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] – wato irin sihirinka –, “Sai ka sanya wani wa'adi a tsakãninmu da tsakãninka” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] wanda aka ƙayyade, “bã mu sãɓa masa mũ kai kuma, bã ka sãɓãwa” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] a wuri madaidaici, daidai tsakãninmu da tsakãninka.",
+   "text": "Sai “munã zo maka da wani sihiri irinsa” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] – wato irin sihirinka –, “Sai ka sanya wani wa'adi a tsakãninmu da tsakãninka” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] wanda aka ƙayyade, “bã mu sãɓa masa mũ kai kuma, bã ka sãɓãwa, a wani wuri” [Sũrar Ta-Ha 20:58, ma'anar Alƙur'ãni ta Gummi] madaidaici, daidai tsakãninmu da tsakãninka.",
    "backSentences": [
-    "So “we will come to you with a magic like it” [Ta-Ha 20:58, Gummi's translation of the meanings] – that is, like your magic –, “So set an appointment between us and between you” [Ta-Ha 20:58, Gummi's translation of the meanings] that is fixed, “we will not break it, we and you, you will not break it” [Ta-Ha 20:58, Gummi's translation of the meanings] in a level place, equal between us and between you."
+    "So “we will come to you with a magic like it” [Ta-Ha 20:58, Gummi's translation of the meanings] – that is, like your magic –, “So set an appointment between us and between you” [Ta-Ha 20:58, Gummi's translation of the meanings] that is fixed, “we will not break it, we and you, you will not break it, in some place” [Ta-Ha 20:58, Gummi's translation of the meanings] level, equal between us and between you."
    ],
-   "backTranslation": "So “we will come to you with a magic like it” [Ta-Ha 20:58, Gummi's translation of the meanings] – that is, like your magic –, “So set an appointment between us and between you” [Ta-Ha 20:58, Gummi's translation of the meanings] that is fixed, “we will not break it, we and you, you will not break it” [Ta-Ha 20:58, Gummi's translation of the meanings] in a level place, equal between us and between you.",
+   "backTranslation": "So “we will come to you with a magic like it” [Ta-Ha 20:58, Gummi's translation of the meanings] – that is, like your magic –, “So set an appointment between us and between you” [Ta-Ha 20:58, Gummi's translation of the meanings] that is fixed, “we will not break it, we and you, you will not break it, in some place” [Ta-Ha 20:58, Gummi's translation of the meanings] level, equal between us and between you.",
    "glossaryTerms": [],
    "humanQuotes": [
     {
@@ -1722,8 +1718,8 @@
      "aya": 58,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "bã mu sãɓa masa mũ kai kuma, bã ka sãɓãwa",
-     "ar": "لَّا نُخْلِفُهُ نَحْنُ وَلَا أَنتَ",
+     "text": "bã mu sãɓa masa mũ kai kuma, bã ka sãɓãwa, a wani wuri",
+     "ar": "لَّا نُخْلِفُهُ نَحْنُ وَلَا أَنتَ مَكَانًا",
      "span": true
     }
    ],
@@ -1776,9 +1772,9 @@
    "id": "quran:20:61",
    "ar": "قال موسى لسحرة فرعون يعظهم: احذروا، لا تختلقوا على الله الكذب، فيستأصلكم بعذاب مِن عنده ويُبيدكم، وقد خسر من اختلق على الله كذبًا.",
    "sentences": [
-    "Mũsã ya ce wa masihirtan Fir'auna yanã yi musu wa'azi: Ku kiyaye kanku, kada ku ƙirƙiri ƙarya ga Allah, har Ya tumɓuke ku da wata azãba daga wurinSa ya hallaka ku; kuma haƙĩƙa wanda ya ƙirƙiri ƙarya ga Allah ya tãɓe."
+    "Mũsã ya ce wa masihirtan Fir'auna yanã yi musu wa'azi: Ku kiyaye kanku, kada ku ƙirƙiri ƙarya ga Allah, har Ya tumɓuke ku da wata azãba daga wurinSa Ya hallaka ku; kuma haƙĩƙa wanda ya ƙirƙiri ƙarya ga Allah ya tãɓe."
    ],
-   "text": "Mũsã ya ce wa masihirtan Fir'auna yanã yi musu wa'azi: Ku kiyaye kanku, kada ku ƙirƙiri ƙarya ga Allah, har Ya tumɓuke ku da wata azãba daga wurinSa ya hallaka ku; kuma haƙĩƙa wanda ya ƙirƙiri ƙarya ga Allah ya tãɓe.",
+   "text": "Mũsã ya ce wa masihirtan Fir'auna yanã yi musu wa'azi: Ku kiyaye kanku, kada ku ƙirƙiri ƙarya ga Allah, har Ya tumɓuke ku da wata azãba daga wurinSa Ya hallaka ku; kuma haƙĩƙa wanda ya ƙirƙiri ƙarya ga Allah ya tãɓe.",
    "backSentences": [
     "Musa said to the magicians of Pharaoh, admonishing them: guard yourselves, do not invent a lie against Allah, lest He uproot you with a punishment from Him and destroy you; and indeed whoever invents a lie against Allah has failed."
    ],
@@ -1797,55 +1793,81 @@
    "id": "quran:20:62",
    "ar": "فتجاذب السحرة أمرهم بينهم وتحادثوا سرًا، قالوا: إن موسى وهارون ساحران يريدان أن يخرجاكم من بلادكم بسحرهما، ويذهبا بطريقة السحر العظيمة التي أنتم عليها، فأحكموا كيدكم، واعزموا عليه من غير اختلاف بينكم، ثم ائتوا صفًا واحدًا، وألقوا ما في أيديكم مرة واحدة؛ لتَبْهَروا الأبصار، وتغلبوا سحر موسى وأخيه، وقد ظفر بحاجته اليوم مَن علا على صاحبه، فغلبه وقهره.",
    "sentences": [
-    "Sai masihirtan suka yi jãyayya a kan al'amarinsu a tsakãninsu, kuma suka yi raɗa a ɓõye, suka ce: Lalle Mũsã da Hãrũna masihirta ne, sunã nufin su fitar da ku daga ƙasarku da sihirinsu, kuma su tafi da hanyar sihiri mai girma wadda kuke a kanta, sai ku ƙarfafa dabãrarku, kuma ku yi niyya a kanta bã tare da sãɓãni a tsakãninku ba, sa'an nan ku zo sahu ɗaya, kuma ku jẽfa abin da yake a hannayenku a lõkaci ɗaya;",
-    "dõmin ku ɗauke idãnu, kuma ku rinjãyi sihirin Mũsã da ɗan'uwansa, kuma haƙĩƙa wanda ya hau kan abõkinsa, har ya rinjãye shi ya rinjãye shi, ya sãmi bukãtarsa a yau."
+    "Sai masihirtan suka yi jãyayya a kan al'amarinsu a tsakãninsu, kuma suka yi raɗa a ɓõye, suka ce: “Lalle ne waɗannan biyun, haƙĩƙa masihirta ne sunã nufin su fitar da ku daga” [Sũrar Ta-Ha 20:63, ma'anar Alƙur'ãni ta Gummi] ƙasarku da sihirinsu – wato Mũsã da Hãrũna –, kuma su tafi da hanyar sihiri mai girma wadda kuke a kanta, sai ku ƙarfafa dabãrarku, kuma ku yi niyya a kanta bã tare da sãɓãni a tsakãninku ba, sa'an nan ku zo sahu ɗaya, kuma ku jẽfa abin da yake a hannayenku a lõkaci ɗaya;",
+    "dõmin ku ruɗe idãnu, kuma ku rinjãyi sihirin Mũsã da ɗan'uwansa, kuma haƙĩƙa wanda ya hau kan abõkinsa, har ya rinjãye shi, ya danne shi, ya sãmi bukãtarsa a yau."
    ],
-   "text": "Sai masihirtan suka yi jãyayya a kan al'amarinsu a tsakãninsu, kuma suka yi raɗa a ɓõye, suka ce: Lalle Mũsã da Hãrũna masihirta ne, sunã nufin su fitar da ku daga ƙasarku da sihirinsu, kuma su tafi da hanyar sihiri mai girma wadda kuke a kanta, sai ku ƙarfafa dabãrarku, kuma ku yi niyya a kanta bã tare da sãɓãni a tsakãninku ba, sa'an nan ku zo sahu ɗaya, kuma ku jẽfa abin da yake a hannayenku a lõkaci ɗaya; dõmin ku ɗauke idãnu, kuma ku rinjãyi sihirin Mũsã da ɗan'uwansa, kuma haƙĩƙa wanda ya hau kan abõkinsa, har ya rinjãye shi ya rinjãye shi, ya sãmi bukãtarsa a yau.",
+   "text": "Sai masihirtan suka yi jãyayya a kan al'amarinsu a tsakãninsu, kuma suka yi raɗa a ɓõye, suka ce: “Lalle ne waɗannan biyun, haƙĩƙa masihirta ne sunã nufin su fitar da ku daga” [Sũrar Ta-Ha 20:63, ma'anar Alƙur'ãni ta Gummi] ƙasarku da sihirinsu – wato Mũsã da Hãrũna –, kuma su tafi da hanyar sihiri mai girma wadda kuke a kanta, sai ku ƙarfafa dabãrarku, kuma ku yi niyya a kanta bã tare da sãɓãni a tsakãninku ba, sa'an nan ku zo sahu ɗaya, kuma ku jẽfa abin da yake a hannayenku a lõkaci ɗaya; dõmin ku ruɗe idãnu, kuma ku rinjãyi sihirin Mũsã da ɗan'uwansa, kuma haƙĩƙa wanda ya hau kan abõkinsa, har ya rinjãye shi, ya danne shi, ya sãmi bukãtarsa a yau.",
    "backSentences": [
-    "So the magicians disputed their affair among themselves, and spoke secretly, and said: indeed Musa and Harun are two magicians, they want to drive you out of your land with their magic, and to take away the great way of magic that you are on, so strengthen your plan, and resolve upon it without disagreement among you, then come in one row, and throw what is in your hands at one time;",
+    "So the magicians disputed their affair among themselves, and spoke secretly, and said: “Indeed, these two, surely they are magicians who intend to drive you out of” [Ta-Ha 20:63, Gummi's translation of the meanings] your land with their magic – that is, Musa and Harun –, and to take away the great way of magic that you are on, so strengthen your plan, and resolve upon it without disagreement among you, then come in one row, and throw what is in your hands at one time;",
     "so that you dazzle the eyes, and overcome the magic of Musa and his brother, and he who has risen above his companion, so that he overcame him and subdued him, has gained his need today."
    ],
-   "backTranslation": "So the magicians disputed their affair among themselves, and spoke secretly, and said: indeed Musa and Harun are two magicians, they want to drive you out of your land with their magic, and to take away the great way of magic that you are on, so strengthen your plan, and resolve upon it without disagreement among you, then come in one row, and throw what is in your hands at one time; so that you dazzle the eyes, and overcome the magic of Musa and his brother, and he who has risen above his companion, so that he overcame him and subdued him, has gained his need today.",
+   "backTranslation": "So the magicians disputed their affair among themselves, and spoke secretly, and said: “Indeed, these two, surely they are magicians who intend to drive you out of” [Ta-Ha 20:63, Gummi's translation of the meanings] your land with their magic – that is, Musa and Harun –, and to take away the great way of magic that you are on, so strengthen your plan, and resolve upon it without disagreement among you, then come in one row, and throw what is in your hands at one time; so that you dazzle the eyes, and overcome the magic of Musa and his brother, and he who has risen above his companion, so that he overcame him and subdued him, has gained his need today.",
    "glossaryTerms": [
     "m.musa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:63",
+     "sura": 20,
+     "aya": 63,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne waɗannan biyun, haƙĩƙa masihirta ne sunã nufin su fitar da ku daga",
+     "ar": "إِنْ هَٰذَانِ لَسَاحِرَانِ يُرِيدَانِ أَن يُخْرِجَاكُم مِّنْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:20:64",
    "ar": "فتجاذب السحرة أمرهم بينهم وتحادثوا سرًا، قالوا: إن موسى وهارون ساحران يريدان أن يخرجاكم من بلادكم بسحرهما، ويذهبا بطريقة السحر العظيمة التي أنتم عليها، فأحكموا كيدكم، واعزموا عليه من غير اختلاف بينكم، ثم ائتوا صفًا واحدًا، وألقوا ما في أيديكم مرة واحدة؛ لتَبْهَروا الأبصار، وتغلبوا سحر موسى وأخيه، وقد ظفر بحاجته اليوم مَن علا على صاحبه، فغلبه وقهره.",
    "sentences": [
-    "Sai masihirtan suka yi jãyayya a kan al'amarinsu a tsakãninsu, kuma suka yi raɗa a ɓõye, suka ce: Lalle Mũsã da Hãrũna masihirta ne, sunã nufin su fitar da ku daga ƙasarku da sihirinsu, kuma su tafi da hanyar sihiri mai girma wadda kuke a kanta, sai ku ƙarfafa dabãrarku, kuma ku yi niyya a kanta bã tare da sãɓãni a tsakãninku ba, sa'an nan ku zo sahu ɗaya, kuma ku jẽfa abin da yake a hannayenku a lõkaci ɗaya;",
-    "dõmin ku ɗauke idãnu, kuma ku rinjãyi sihirin Mũsã da ɗan'uwansa, kuma haƙĩƙa wanda ya hau kan abõkinsa, har ya rinjãye shi ya rinjãye shi, ya sãmi bukãtarsa a yau."
+    "Sai masihirtan suka yi jãyayya a kan al'amarinsu a tsakãninsu, kuma suka yi raɗa a ɓõye, suka ce: “Lalle ne waɗannan biyun, haƙĩƙa masihirta ne sunã nufin su fitar da ku daga” [Sũrar Ta-Ha 20:63, ma'anar Alƙur'ãni ta Gummi] ƙasarku da sihirinsu – wato Mũsã da Hãrũna –, kuma su tafi da hanyar sihiri mai girma wadda kuke a kanta, sai ku ƙarfafa dabãrarku, kuma ku yi niyya a kanta bã tare da sãɓãni a tsakãninku ba, sa'an nan ku zo sahu ɗaya, kuma ku jẽfa abin da yake a hannayenku a lõkaci ɗaya;",
+    "dõmin ku ruɗe idãnu, kuma ku rinjãyi sihirin Mũsã da ɗan'uwansa, kuma haƙĩƙa wanda ya hau kan abõkinsa, har ya rinjãye shi, ya danne shi, ya sãmi bukãtarsa a yau."
    ],
-   "text": "Sai masihirtan suka yi jãyayya a kan al'amarinsu a tsakãninsu, kuma suka yi raɗa a ɓõye, suka ce: Lalle Mũsã da Hãrũna masihirta ne, sunã nufin su fitar da ku daga ƙasarku da sihirinsu, kuma su tafi da hanyar sihiri mai girma wadda kuke a kanta, sai ku ƙarfafa dabãrarku, kuma ku yi niyya a kanta bã tare da sãɓãni a tsakãninku ba, sa'an nan ku zo sahu ɗaya, kuma ku jẽfa abin da yake a hannayenku a lõkaci ɗaya; dõmin ku ɗauke idãnu, kuma ku rinjãyi sihirin Mũsã da ɗan'uwansa, kuma haƙĩƙa wanda ya hau kan abõkinsa, har ya rinjãye shi ya rinjãye shi, ya sãmi bukãtarsa a yau.",
+   "text": "Sai masihirtan suka yi jãyayya a kan al'amarinsu a tsakãninsu, kuma suka yi raɗa a ɓõye, suka ce: “Lalle ne waɗannan biyun, haƙĩƙa masihirta ne sunã nufin su fitar da ku daga” [Sũrar Ta-Ha 20:63, ma'anar Alƙur'ãni ta Gummi] ƙasarku da sihirinsu – wato Mũsã da Hãrũna –, kuma su tafi da hanyar sihiri mai girma wadda kuke a kanta, sai ku ƙarfafa dabãrarku, kuma ku yi niyya a kanta bã tare da sãɓãni a tsakãninku ba, sa'an nan ku zo sahu ɗaya, kuma ku jẽfa abin da yake a hannayenku a lõkaci ɗaya; dõmin ku ruɗe idãnu, kuma ku rinjãyi sihirin Mũsã da ɗan'uwansa, kuma haƙĩƙa wanda ya hau kan abõkinsa, har ya rinjãye shi, ya danne shi, ya sãmi bukãtarsa a yau.",
    "backSentences": [
-    "So the magicians disputed their affair among themselves, and spoke secretly, and said: indeed Musa and Harun are two magicians, they want to drive you out of your land with their magic, and to take away the great way of magic that you are on, so strengthen your plan, and resolve upon it without disagreement among you, then come in one row, and throw what is in your hands at one time;",
+    "So the magicians disputed their affair among themselves, and spoke secretly, and said: “Indeed, these two, surely they are magicians who intend to drive you out of” [Ta-Ha 20:63, Gummi's translation of the meanings] your land with their magic – that is, Musa and Harun –, and to take away the great way of magic that you are on, so strengthen your plan, and resolve upon it without disagreement among you, then come in one row, and throw what is in your hands at one time;",
     "so that you dazzle the eyes, and overcome the magic of Musa and his brother, and he who has risen above his companion, so that he overcame him and subdued him, has gained his need today."
    ],
-   "backTranslation": "So the magicians disputed their affair among themselves, and spoke secretly, and said: indeed Musa and Harun are two magicians, they want to drive you out of your land with their magic, and to take away the great way of magic that you are on, so strengthen your plan, and resolve upon it without disagreement among you, then come in one row, and throw what is in your hands at one time; so that you dazzle the eyes, and overcome the magic of Musa and his brother, and he who has risen above his companion, so that he overcame him and subdued him, has gained his need today.",
+   "backTranslation": "So the magicians disputed their affair among themselves, and spoke secretly, and said: “Indeed, these two, surely they are magicians who intend to drive you out of” [Ta-Ha 20:63, Gummi's translation of the meanings] your land with their magic – that is, Musa and Harun –, and to take away the great way of magic that you are on, so strengthen your plan, and resolve upon it without disagreement among you, then come in one row, and throw what is in your hands at one time; so that you dazzle the eyes, and overcome the magic of Musa and his brother, and he who has risen above his companion, so that he overcame him and subdued him, has gained his need today.",
    "glossaryTerms": [
     "m.musa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:63",
+     "sura": 20,
+     "aya": 63,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne waɗannan biyun, haƙĩƙa masihirta ne sunã nufin su fitar da ku daga",
+     "ar": "إِنْ هَٰذَانِ لَسَاحِرَانِ يُرِيدَانِ أَن يُخْرِجَاكُم مِّنْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:20:65",
    "ar": "قال السحرة: يا موسى إما أن تلقي عصاك أولا وإما أن نبدأ نحن فنلقي ما معنا.",
    "sentences": [
-    "Masihirtan suka ce: “Ya Mũsã! Imma ka jefa, ko kuma” [Sũrar Ta-Ha 20:65, ma'anar Alƙur'ãni ta Gummi] mu fãra, mu jẽfa abin da yake tãre da mu."
+    "Masihirtan suka ce: “Ya Mũsã! Imma ka jefa, ko kuma” [Sũrar Ta-Ha 20:65, ma'anar Alƙur'ãni ta Gummi] – wato ka jẽfa sandarka tukuna – mu fãra, mu jẽfa abin da yake tãre da mu."
    ],
-   "text": "Masihirtan suka ce: “Ya Mũsã! Imma ka jefa, ko kuma” [Sũrar Ta-Ha 20:65, ma'anar Alƙur'ãni ta Gummi] mu fãra, mu jẽfa abin da yake tãre da mu.",
+   "text": "Masihirtan suka ce: “Ya Mũsã! Imma ka jefa, ko kuma” [Sũrar Ta-Ha 20:65, ma'anar Alƙur'ãni ta Gummi] – wato ka jẽfa sandarka tukuna – mu fãra, mu jẽfa abin da yake tãre da mu.",
    "backSentences": [
-    "The magicians said: “O Musa, either you throw, or else” [Ta-Ha 20:65, Gummi's translation of the meanings] we begin, and throw what is with us."
+    "The magicians said: “O Musa, either you throw, or else” [Ta-Ha 20:65, Gummi's translation of the meanings] – that is, you throw your staff first – we begin, and throw what is with us."
    ],
-   "backTranslation": "The magicians said: “O Musa, either you throw, or else” [Ta-Ha 20:65, Gummi's translation of the meanings] we begin, and throw what is with us.",
+   "backTranslation": "The magicians said: “O Musa, either you throw, or else” [Ta-Ha 20:65, Gummi's translation of the meanings] – that is, you throw your staff first – we begin, and throw what is with us.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -1871,9 +1893,9 @@
    "id": "quran:20:66",
    "ar": "قال لهم موسى: بل ألقُوا أنتم ما معكم أولا فألقَوا حبالهم وعصيَّهم، فتخيل موسى مِن قوة سحرهم أنها حيات تسعى، فشعر موسى في نفسه بالخوف.",
    "sentences": [
-    "Mũsã ya ce musu: Ã'a, ku jẽfa ku, abin da yake tãre da ku tukuna; sai suka jẽfa igiyoyinsu da sandunansu, sai Mũsã ya yi zato, sabõda ƙarfin sihirinsu, cẽwa sunã macizai suna tafiya da sauri, sai Mũsã ya ji tsõro a cikin ransa."
+    "Mũsã ya ce musu: Ã'a, kũ ku jẽfa abin da yake tãre da ku tukuna; sai suka jẽfa igiyoyinsu da sandunansu, sai Mũsã ya yi zato, sabõda ƙarfin sihirinsu, cẽwa macizai ne sunã tafiya da sauri, sai Mũsã ya ji tsõro a cikin ransa."
    ],
-   "text": "Mũsã ya ce musu: Ã'a, ku jẽfa ku, abin da yake tãre da ku tukuna; sai suka jẽfa igiyoyinsu da sandunansu, sai Mũsã ya yi zato, sabõda ƙarfin sihirinsu, cẽwa sunã macizai suna tafiya da sauri, sai Mũsã ya ji tsõro a cikin ransa.",
+   "text": "Mũsã ya ce musu: Ã'a, kũ ku jẽfa abin da yake tãre da ku tukuna; sai suka jẽfa igiyoyinsu da sandunansu, sai Mũsã ya yi zato, sabõda ƙarfin sihirinsu, cẽwa macizai ne sunã tafiya da sauri, sai Mũsã ya ji tsõro a cikin ransa.",
    "backSentences": [
     "Musa said to them: no, you throw what is with you first; so they threw their ropes and their staffs, and Musa imagined, because of the strength of their magic, that they were snakes moving swiftly, and Musa felt fear in his soul."
    ],
@@ -1890,9 +1912,9 @@
    "id": "quran:20:67",
    "ar": "قال لهم موسى: بل ألقُوا أنتم ما معكم أولا فألقَوا حبالهم وعصيَّهم، فتخيل موسى مِن قوة سحرهم أنها حيات تسعى، فشعر موسى في نفسه بالخوف.",
    "sentences": [
-    "Mũsã ya ce musu: Ã'a, ku jẽfa ku, abin da yake tãre da ku tukuna; sai suka jẽfa igiyoyinsu da sandunansu, sai Mũsã ya yi zato, sabõda ƙarfin sihirinsu, cẽwa sunã macizai suna tafiya da sauri, sai Mũsã ya ji tsõro a cikin ransa."
+    "Mũsã ya ce musu: Ã'a, kũ ku jẽfa abin da yake tãre da ku tukuna; sai suka jẽfa igiyoyinsu da sandunansu, sai Mũsã ya yi zato, sabõda ƙarfin sihirinsu, cẽwa macizai ne sunã tafiya da sauri, sai Mũsã ya ji tsõro a cikin ransa."
    ],
-   "text": "Mũsã ya ce musu: Ã'a, ku jẽfa ku, abin da yake tãre da ku tukuna; sai suka jẽfa igiyoyinsu da sandunansu, sai Mũsã ya yi zato, sabõda ƙarfin sihirinsu, cẽwa sunã macizai suna tafiya da sauri, sai Mũsã ya ji tsõro a cikin ransa.",
+   "text": "Mũsã ya ce musu: Ã'a, kũ ku jẽfa abin da yake tãre da ku tukuna; sai suka jẽfa igiyoyinsu da sandunansu, sai Mũsã ya yi zato, sabõda ƙarfin sihirinsu, cẽwa macizai ne sunã tafiya da sauri, sai Mũsã ya ji tsõro a cikin ransa.",
    "backSentences": [
     "Musa said to them: no, you throw what is with you first; so they threw their ropes and their staffs, and Musa imagined, because of the strength of their magic, that they were snakes moving swiftly, and Musa felt fear in his soul."
    ],
@@ -1909,13 +1931,13 @@
    "id": "quran:20:68",
    "ar": "قال الله لموسى حينئذ: لا تَخَفْ من شيء، فإنك أنت الأعلى على هؤلاء السحرة وعلى فرعون وجنوده، وستغلبهم.",
    "sentences": [
-    "Allah Ya ce wa Mũsã a lõkacin nan: Kada ka ji tsõro daga kõme, dõmin kai ne mafi ɗaukaka a kan waɗannan masihirta da kuma a kan Fir'auna da rundunarsa, kuma zã ka rinjãye su."
+    "Allah Ya ce wa Mũsã a lõkacin nan: “Kada ka ji tsõro” [Sũrar Ta-Ha 20:68, ma'anar Alƙur'ãni ta Gummi] daga kõme, dõmin “lalle kai ne mafi ɗaukaka” [Sũrar Ta-Ha 20:68, ma'anar Alƙur'ãni ta Gummi] a kan waɗannan masihirta da kuma a kan Fir'auna da rundunarsa, kuma zã ka rinjãye su."
    ],
-   "text": "Allah Ya ce wa Mũsã a lõkacin nan: Kada ka ji tsõro daga kõme, dõmin kai ne mafi ɗaukaka a kan waɗannan masihirta da kuma a kan Fir'auna da rundunarsa, kuma zã ka rinjãye su.",
+   "text": "Allah Ya ce wa Mũsã a lõkacin nan: “Kada ka ji tsõro” [Sũrar Ta-Ha 20:68, ma'anar Alƙur'ãni ta Gummi] daga kõme, dõmin “lalle kai ne mafi ɗaukaka” [Sũrar Ta-Ha 20:68, ma'anar Alƙur'ãni ta Gummi] a kan waɗannan masihirta da kuma a kan Fir'auna da rundunarsa, kuma zã ka rinjãye su.",
    "backSentences": [
-    "Allah said to Musa at that time: do not fear anything, for you are the highest over these magicians and over Pharaoh and his soldiers, and you will overcome them."
+    "Allah said to Musa at that time: “Do not fear” [Ta-Ha 20:68, Gummi's translation of the meanings] anything, for “indeed you are the most exalted” [Ta-Ha 20:68, Gummi's translation of the meanings] over these magicians and over Pharaoh and his soldiers, and you will overcome them."
    ],
-   "backTranslation": "Allah said to Musa at that time: do not fear anything, for you are the highest over these magicians and over Pharaoh and his soldiers, and you will overcome them.",
+   "backTranslation": "Allah said to Musa at that time: “Do not fear” [Ta-Ha 20:68, Gummi's translation of the meanings] anything, for “indeed you are the most exalted” [Ta-Ha 20:68, Gummi's translation of the meanings] over these magicians and over Pharaoh and his soldiers, and you will overcome them.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -1924,7 +1946,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:68",
+     "sura": 20,
+     "aya": 68,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kada ka ji tsõro",
+     "ar": "لَا تَخَفْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "20:68",
+     "sura": 20,
+     "aya": 68,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lalle kai ne mafi ɗaukaka",
+     "ar": "إِنَّكَ أَنتَ الْأَعْلَىٰ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:20:69",
@@ -1970,15 +2016,15 @@
    "sentences": [
     "Fir'auna ya ce wa masihirtan: Shin, kun gaskata Mũsã, kuma kuka bi shi, kuma kuka yarda masa tun kafin in yi muku izni da hakan?",
     "Lalle Mũsã, haƙĩƙa, shugabanku ne, “wanda ya sanar da ku sihirin” [Sũrar Ta-Ha 20:71, ma'anar Alƙur'ãni ta Gummi];",
-    "sabõda haka kuka bi shi, kuma lalle “zan kakkãtse hannayenku da ƙafãfunku” [Sũrar Ta-Ha 20:71, ma'anar Alƙur'ãni ta Gummi] a tarnaƙi, hannu daga wani gẽfe da ƙafa daga gẽfe na dabam, kuma lalle zan tsĩre ku – ta daure jikunanku – a kututturan itãcen dabĩno, kuma lalle zã ku sani, yã ku masihirta, wãne ne a cikinmu, ni kõ Ubangijin Mũsã, mafi tsananin azãba ga ɗayan, kuma mafi wanzuwa a gare shi?"
+    "sabõda haka kuka bi shi, kuma lalle “zan kakkãtse hannayenku da ƙafãfunku” [Sũrar Ta-Ha 20:71, ma'anar Alƙur'ãni ta Gummi] a tarnaƙi, hannu daga wani gẽfe da ƙafa daga gẽfe na dabam, kuma lalle zan tsĩre ku – ta hanyar ɗaure jikunanku – a kututturan itãcen dabĩno, kuma lalle zã ku sani, yã ku masihirta, wãne ne a cikinmu, ni kõ Ubangijin Mũsã, mafi tsananin azãba fiye da ɗayan, kuma mafi wanzuwa a gare shi?"
    ],
-   "text": "Fir'auna ya ce wa masihirtan: Shin, kun gaskata Mũsã, kuma kuka bi shi, kuma kuka yarda masa tun kafin in yi muku izni da hakan? Lalle Mũsã, haƙĩƙa, shugabanku ne, “wanda ya sanar da ku sihirin” [Sũrar Ta-Ha 20:71, ma'anar Alƙur'ãni ta Gummi]; sabõda haka kuka bi shi, kuma lalle “zan kakkãtse hannayenku da ƙafãfunku” [Sũrar Ta-Ha 20:71, ma'anar Alƙur'ãni ta Gummi] a tarnaƙi, hannu daga wani gẽfe da ƙafa daga gẽfe na dabam, kuma lalle zan tsĩre ku – ta daure jikunanku – a kututturan itãcen dabĩno, kuma lalle zã ku sani, yã ku masihirta, wãne ne a cikinmu, ni kõ Ubangijin Mũsã, mafi tsananin azãba ga ɗayan, kuma mafi wanzuwa a gare shi?",
+   "text": "Fir'auna ya ce wa masihirtan: Shin, kun gaskata Mũsã, kuma kuka bi shi, kuma kuka yarda masa tun kafin in yi muku izni da hakan? Lalle Mũsã, haƙĩƙa, shugabanku ne, “wanda ya sanar da ku sihirin” [Sũrar Ta-Ha 20:71, ma'anar Alƙur'ãni ta Gummi]; sabõda haka kuka bi shi, kuma lalle “zan kakkãtse hannayenku da ƙafãfunku” [Sũrar Ta-Ha 20:71, ma'anar Alƙur'ãni ta Gummi] a tarnaƙi, hannu daga wani gẽfe da ƙafa daga gẽfe na dabam, kuma lalle zan tsĩre ku – ta hanyar ɗaure jikunanku – a kututturan itãcen dabĩno, kuma lalle zã ku sani, yã ku masihirta, wãne ne a cikinmu, ni kõ Ubangijin Mũsã, mafi tsananin azãba fiye da ɗayan, kuma mafi wanzuwa a gare shi?",
    "backSentences": [
     "Pharaoh said to the magicians: did you believe Musa, and follow him, and acknowledge him before I gave you permission for that?",
     "Indeed Musa is your chief, “who taught you the magic” [Ta-Ha 20:71, Gummi's translation of the meanings];",
-    "so you followed him, and indeed “I will cut off your hands and your feet” [Ta-Ha 20:71, Gummi's translation of the meanings] on opposite sides, a hand from one side and a foot from the other, and indeed I will crucify you, by binding your bodies, on the trunks of the palm trees, and indeed you will know, O magicians, which of us, I or the Lord of Musa, is more severe in punishment to the other, and more enduring for him?"
+    "so you followed him, and indeed “I will cut off your hands and your feet” [Ta-Ha 20:71, Gummi's translation of the meanings] on opposite sides, a hand from one side and a foot from the other, and indeed I will crucify you, by binding your bodies, on the trunks of the palm trees, and indeed you will know, O magicians, which of us, I or the Lord of Musa, is more severe in punishment than the other, and more enduring for him?"
    ],
-   "backTranslation": "Pharaoh said to the magicians: did you believe Musa, and follow him, and acknowledge him before I gave you permission for that? Indeed Musa is your chief, “who taught you the magic” [Ta-Ha 20:71, Gummi's translation of the meanings]; so you followed him, and indeed “I will cut off your hands and your feet” [Ta-Ha 20:71, Gummi's translation of the meanings] on opposite sides, a hand from one side and a foot from the other, and indeed I will crucify you, by binding your bodies, on the trunks of the palm trees, and indeed you will know, O magicians, which of us, I or the Lord of Musa, is more severe in punishment to the other, and more enduring for him?",
+   "backTranslation": "Pharaoh said to the magicians: did you believe Musa, and follow him, and acknowledge him before I gave you permission for that? Indeed Musa is your chief, “who taught you the magic” [Ta-Ha 20:71, Gummi's translation of the meanings]; so you followed him, and indeed “I will cut off your hands and your feet” [Ta-Ha 20:71, Gummi's translation of the meanings] on opposite sides, a hand from one side and a foot from the other, and indeed I will crucify you, by binding your bodies, on the trunks of the palm trees, and indeed you will know, O magicians, which of us, I or the Lord of Musa, is more severe in punishment than the other, and more enduring for him?",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
@@ -2016,13 +2062,13 @@
    "id": "quran:20:72",
    "ar": "قال السحرة لفرعون: لن نفضلك، فنطيعك، ونتبع دينك، على ما جاءنا به موسى من البينات الدالة على صدقه ووجوب متابعته وطاعة ربه، ولن نُفَضِّل ربوبيتك المزعومة على ربوبية اللهِ الذي خلقنا، فافعل ما أنت فاعل بنا، إنما سلطانك في هذه الحياة الدنيا، وما تفعله بنا، ما هو إلا عذاب منتهٍ بانتهائها.",
    "sentences": [
-    "Masihirtan suka ce wa Fir'auna: Bã zã mu fĩfĩta ka ba, har mu bi ka, mu bi addininka, a kan abin da ya zo mana, wanda Mũsã ya zo da shi, na hujjõji mãsu nũni a kan gaskiyarsa da wajibcin bin sa da yin ɗã'a ga Ubangijinsa, kuma bã zã mu fĩfĩta ka ba, kai wanda kake riya cẽwa kai ubangiji ne, a kan Allah wanda Ya halitta mu; sai ka aikata abin da kake mai aikatãwa game da mu, kawai ikonka yanã cikin wannan rãyuwar dũniya, kuma abin da kake yi mana bã komai ba ne fãce azãba mai ƙarewa da ƙarewarta."
+    "Masihirtan suka ce wa Fir'auna: Bã zã mu fĩfĩta ka, mu yi maka ɗã'a, kuma mu bi addininka ba, a kan abin da Mũsã ya zo mana da shi na hujjõji mãsu nũni a kan gaskiyarsa da wajibcin bin sa da yin ɗã'a ga Ubangijinsa, kuma bã zã mu fĩfĩta ka ba, kai wanda kake riya cẽwa kai ubangiji ne, a kan Allah wanda Ya halitta mu; sai ka aikata abin da kake mai aikatãwa game da mu, kawai ikonka yanã cikin wannan rãyuwar dũniya, kuma abin da kake yi mana bã komai ba ne fãce azãba mai ƙarewa da ƙarewarta."
    ],
-   "text": "Masihirtan suka ce wa Fir'auna: Bã zã mu fĩfĩta ka ba, har mu bi ka, mu bi addininka, a kan abin da ya zo mana, wanda Mũsã ya zo da shi, na hujjõji mãsu nũni a kan gaskiyarsa da wajibcin bin sa da yin ɗã'a ga Ubangijinsa, kuma bã zã mu fĩfĩta ka ba, kai wanda kake riya cẽwa kai ubangiji ne, a kan Allah wanda Ya halitta mu; sai ka aikata abin da kake mai aikatãwa game da mu, kawai ikonka yanã cikin wannan rãyuwar dũniya, kuma abin da kake yi mana bã komai ba ne fãce azãba mai ƙarewa da ƙarewarta.",
+   "text": "Masihirtan suka ce wa Fir'auna: Bã zã mu fĩfĩta ka, mu yi maka ɗã'a, kuma mu bi addininka ba, a kan abin da Mũsã ya zo mana da shi na hujjõji mãsu nũni a kan gaskiyarsa da wajibcin bin sa da yin ɗã'a ga Ubangijinsa, kuma bã zã mu fĩfĩta ka ba, kai wanda kake riya cẽwa kai ubangiji ne, a kan Allah wanda Ya halitta mu; sai ka aikata abin da kake mai aikatãwa game da mu, kawai ikonka yanã cikin wannan rãyuwar dũniya, kuma abin da kake yi mana bã komai ba ne fãce azãba mai ƙarewa da ƙarewarta.",
    "backSentences": [
-    "The magicians said to Pharaoh: we will never prefer you, so that we follow you and follow your religion, over what has come to us, which Musa came with, of proofs pointing to his truthfulness and the obligation of following him and obeying his Lord, and we will not prefer you, who claim to be a lord, over Allah who created us; so do what you are going to do to us, your authority is only in this worldly life, and what you do to us is nothing but a punishment that ends with its end."
+    "The magicians said to Pharaoh: we will never prefer you, obey you and follow your religion, over what Musa has brought us of proofs pointing to his truthfulness and the obligation of following him and obeying his Lord, and we will not prefer you, who claim to be a lord, over Allah who created us; so do what you are going to do to us, your authority is only in this worldly life, and what you do to us is nothing but a punishment that ends with its end."
    ],
-   "backTranslation": "The magicians said to Pharaoh: we will never prefer you, so that we follow you and follow your religion, over what has come to us, which Musa came with, of proofs pointing to his truthfulness and the obligation of following him and obeying his Lord, and we will not prefer you, who claim to be a lord, over Allah who created us; so do what you are going to do to us, your authority is only in this worldly life, and what you do to us is nothing but a punishment that ends with its end.",
+   "backTranslation": "The magicians said to Pharaoh: we will never prefer you, obey you and follow your religion, over what Musa has brought us of proofs pointing to his truthfulness and the obligation of following him and obeying his Lord, and we will not prefer you, who claim to be a lord, over Allah who created us; so do what you are going to do to us, your authority is only in this worldly life, and what you do to us is nothing but a punishment that ends with its end.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -2041,9 +2087,9 @@
    "sentences": [
     "Lalle mũ mun yi ĩmãni da Ubangijinmu, kuma mun gaskata ManzonSa, kuma mun yi aiki da abin da ya zo da shi;",
     "dõmin Ubangijinmu Ya yi mana gãfara ga zunubanmu, “da abin da ka tĩlasta mu a kansa na sihiri” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] – wato aiki dõmin yãƙar Mũsã –.",
-    "“Kuma Allah ne Mafi alhẽri” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] a gare mu fiye da kai – yã kai Fir'auna – a sakamako ga wanda ya yi masa ɗã'a, “kuma Mafi wanzuwa” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] azãba ga wanda ya sãɓa masa kuma ya karya umurninSa."
+    "“Kuma Allah ne Mafi alhẽri” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] a gare mu fiye da kai – yã kai Fir'auna – a sakamako ga wanda ya yi Masa ɗã'a, “kuma Mafi wanzuwa” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] a azãba ga wanda ya sãɓa Masa kuma ya karya umurninSa."
    ],
-   "text": "Lalle mũ mun yi ĩmãni da Ubangijinmu, kuma mun gaskata ManzonSa, kuma mun yi aiki da abin da ya zo da shi; dõmin Ubangijinmu Ya yi mana gãfara ga zunubanmu, “da abin da ka tĩlasta mu a kansa na sihiri” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] – wato aiki dõmin yãƙar Mũsã –. “Kuma Allah ne Mafi alhẽri” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] a gare mu fiye da kai – yã kai Fir'auna – a sakamako ga wanda ya yi masa ɗã'a, “kuma Mafi wanzuwa” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] azãba ga wanda ya sãɓa masa kuma ya karya umurninSa.",
+   "text": "Lalle mũ mun yi ĩmãni da Ubangijinmu, kuma mun gaskata ManzonSa, kuma mun yi aiki da abin da ya zo da shi; dõmin Ubangijinmu Ya yi mana gãfara ga zunubanmu, “da abin da ka tĩlasta mu a kansa na sihiri” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] – wato aiki dõmin yãƙar Mũsã –. “Kuma Allah ne Mafi alhẽri” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] a gare mu fiye da kai – yã kai Fir'auna – a sakamako ga wanda ya yi Masa ɗã'a, “kuma Mafi wanzuwa” [Sũrar Ta-Ha 20:73, ma'anar Alƙur'ãni ta Gummi] a azãba ga wanda ya sãɓa Masa kuma ya karya umurninSa.",
    "backSentences": [
     "Indeed we have believed in our Lord, and we have confirmed His Messenger, and we have acted by what he brought;",
     "so that our Lord forgives us our sins, “and what you forced us to of magic” [Ta-Ha 20:73, Gummi's translation of the meanings] – that is, work to fight Musa –.",
@@ -2101,9 +2147,9 @@
    "id": "quran:20:75",
    "ar": "ومن يأت ربه مؤمنًا به قد عمل الأعمال الصالحة فله المنازل العالية في جنات الإقامة الدائمة، تجري من تحت أشجارها الأنهار ماكثين فيها أبدًا، وذلك النعيم المقيم ثواب من الله لمن طهَّر نفسه من الدنس والخبث والشرك، وعبد الله وحده فأطاعه واجتنب معاصيه، ولقي ربه لا يشرك بعبادته أحدًا من خلقه.",
    "sentences": [
-    "Kuma wanda ya zo wa Ubangijinsa yanã mũmini da shi, haƙĩƙa ya aikata ayyukan ƙwarai, to, yanã da darajõji masu girma a cikin gidãjen Aljannar zama na dindindin, kõguna sunã gudãna daga ƙarƙashin itãcensu, sunã zaune a cikinta har abada; kuma wannan ni'ima madawwamiya sakamako ne daga Allah ga wanda ya tsarkake ransa daga ƙazanta da mũnãnan abũbuwa da shirka, kuma ya bauta wa Allah Shi kaɗai ya yi masa ɗã'a, ya nisanci sãɓa masa, kuma ya gamu da Ubangijinsa bã ya haɗa kõwa a cikin bautarSa daga halittarSa."
+    "Kuma wanda ya zo wa Ubangijinsa yanã mũmini da Shi, haƙĩƙa ya aikata ayyukan ƙwarai, to, yanã da darajõji masu girma a cikin gidãjen Aljannar zama na dindindin, kõguna sunã gudãna daga ƙarƙashin itãcensu, sunã zaune a cikinsu har abada; kuma wannan ni'ima madawwamiya sakamako ne daga Allah ga wanda ya tsarkake ransa daga ƙazanta da mũnãnan abũbuwa da shirka, kuma ya bauta wa Allah Shi kaɗai ya yi Masa ɗã'a, ya nisanci sãɓa Masa, kuma ya gamu da Ubangijinsa bã ya haɗa kõwa a cikin bautarSa daga halittarSa."
    ],
-   "text": "Kuma wanda ya zo wa Ubangijinsa yanã mũmini da shi, haƙĩƙa ya aikata ayyukan ƙwarai, to, yanã da darajõji masu girma a cikin gidãjen Aljannar zama na dindindin, kõguna sunã gudãna daga ƙarƙashin itãcensu, sunã zaune a cikinta har abada; kuma wannan ni'ima madawwamiya sakamako ne daga Allah ga wanda ya tsarkake ransa daga ƙazanta da mũnãnan abũbuwa da shirka, kuma ya bauta wa Allah Shi kaɗai ya yi masa ɗã'a, ya nisanci sãɓa masa, kuma ya gamu da Ubangijinsa bã ya haɗa kõwa a cikin bautarSa daga halittarSa.",
+   "text": "Kuma wanda ya zo wa Ubangijinsa yanã mũmini da Shi, haƙĩƙa ya aikata ayyukan ƙwarai, to, yanã da darajõji masu girma a cikin gidãjen Aljannar zama na dindindin, kõguna sunã gudãna daga ƙarƙashin itãcensu, sunã zaune a cikinsu har abada; kuma wannan ni'ima madawwamiya sakamako ne daga Allah ga wanda ya tsarkake ransa daga ƙazanta da mũnãnan abũbuwa da shirka, kuma ya bauta wa Allah Shi kaɗai ya yi Masa ɗã'a, ya nisanci sãɓa Masa, kuma ya gamu da Ubangijinsa bã ya haɗa kõwa a cikin bautarSa daga halittarSa.",
    "backSentences": [
     "And whoever comes to his Lord a believer in Him, having done righteous deeds, he has high ranks in the gardens of Paradise of everlasting stay, rivers flow beneath its trees, they stay in it forever; and this lasting bliss is a reward from Allah for whoever purified his soul from filth and evil things and shirk, and worshipped Allah alone and obeyed Him, avoided disobeying Him, and met his Lord not associating anyone of His creation in His worship."
    ],
@@ -2122,9 +2168,9 @@
    "id": "quran:20:76",
    "ar": "ومن يأت ربه مؤمنًا به قد عمل الأعمال الصالحة فله المنازل العالية في جنات الإقامة الدائمة، تجري من تحت أشجارها الأنهار ماكثين فيها أبدًا، وذلك النعيم المقيم ثواب من الله لمن طهَّر نفسه من الدنس والخبث والشرك، وعبد الله وحده فأطاعه واجتنب معاصيه، ولقي ربه لا يشرك بعبادته أحدًا من خلقه.",
    "sentences": [
-    "Kuma wanda ya zo wa Ubangijinsa yanã mũmini da shi, haƙĩƙa ya aikata ayyukan ƙwarai, to, yanã da darajõji masu girma a cikin gidãjen Aljannar zama na dindindin, kõguna sunã gudãna daga ƙarƙashin itãcensu, sunã zaune a cikinta har abada; kuma wannan ni'ima madawwamiya sakamako ne daga Allah ga wanda ya tsarkake ransa daga ƙazanta da mũnãnan abũbuwa da shirka, kuma ya bauta wa Allah Shi kaɗai ya yi masa ɗã'a, ya nisanci sãɓa masa, kuma ya gamu da Ubangijinsa bã ya haɗa kõwa a cikin bautarSa daga halittarSa."
+    "Kuma wanda ya zo wa Ubangijinsa yanã mũmini da Shi, haƙĩƙa ya aikata ayyukan ƙwarai, to, yanã da darajõji masu girma a cikin gidãjen Aljannar zama na dindindin, kõguna sunã gudãna daga ƙarƙashin itãcensu, sunã zaune a cikinsu har abada; kuma wannan ni'ima madawwamiya sakamako ne daga Allah ga wanda ya tsarkake ransa daga ƙazanta da mũnãnan abũbuwa da shirka, kuma ya bauta wa Allah Shi kaɗai ya yi Masa ɗã'a, ya nisanci sãɓa Masa, kuma ya gamu da Ubangijinsa bã ya haɗa kõwa a cikin bautarSa daga halittarSa."
    ],
-   "text": "Kuma wanda ya zo wa Ubangijinsa yanã mũmini da shi, haƙĩƙa ya aikata ayyukan ƙwarai, to, yanã da darajõji masu girma a cikin gidãjen Aljannar zama na dindindin, kõguna sunã gudãna daga ƙarƙashin itãcensu, sunã zaune a cikinta har abada; kuma wannan ni'ima madawwamiya sakamako ne daga Allah ga wanda ya tsarkake ransa daga ƙazanta da mũnãnan abũbuwa da shirka, kuma ya bauta wa Allah Shi kaɗai ya yi masa ɗã'a, ya nisanci sãɓa masa, kuma ya gamu da Ubangijinsa bã ya haɗa kõwa a cikin bautarSa daga halittarSa.",
+   "text": "Kuma wanda ya zo wa Ubangijinsa yanã mũmini da Shi, haƙĩƙa ya aikata ayyukan ƙwarai, to, yanã da darajõji masu girma a cikin gidãjen Aljannar zama na dindindin, kõguna sunã gudãna daga ƙarƙashin itãcensu, sunã zaune a cikinsu har abada; kuma wannan ni'ima madawwamiya sakamako ne daga Allah ga wanda ya tsarkake ransa daga ƙazanta da mũnãnan abũbuwa da shirka, kuma ya bauta wa Allah Shi kaɗai ya yi Masa ɗã'a, ya nisanci sãɓa Masa, kuma ya gamu da Ubangijinsa bã ya haɗa kõwa a cikin bautarSa daga halittarSa.",
    "backSentences": [
     "And whoever comes to his Lord a believer in Him, having done righteous deeds, he has high ranks in the gardens of Paradise of everlasting stay, rivers flow beneath its trees, they stay in it forever; and this lasting bliss is a reward from Allah for whoever purified his soul from filth and evil things and shirk, and worshipped Allah alone and obeyed Him, avoided disobeying Him, and met his Lord not associating anyone of His creation in His worship."
    ],
@@ -2143,13 +2189,13 @@
    "id": "quran:20:77",
    "ar": "ولقد أوحينا إلى موسى: أن اخرُج ليلا بعبادي من بني إسرائيل من \"مصر\"، فاتِّخِذْ لهم في البحر طريقًا يابسًا، لا تخاف من فرعون وجنوده أن يلحقوكم فيدركوكم، ولا تخشى في البحر غرقًا.",
    "sentences": [
-    "Kuma lalle Mun yi wahayi zuwa ga Mũsã cẽwa: Ka fita da dare tãre da bãyiNa daga Banĩ Isrã'ĩla daga \"Misra\", sai ka dõka musu hanya a cikin tẽku tanã ƙẽƙasasshiya, kada ka ji tsõron Fir'auna da rundunarsa su riske ku su kãma ku, kuma kada ka ji tsõron nutsẽwa a cikin tẽku."
+    "Kuma lalle Mun yi wahayi zuwa ga Mũsã cẽwa: Ka fita da dare tãre da bãyiNa daga Banĩ Isrã'ĩla daga \"Masar\", sai ka yi musu hanya ƙẽƙasasshiya a cikin tẽku, bã ka jin tsõron Fir'auna da rundunarsa su riske ku su kãma ku, kuma bã ka jin tsõron nutsẽwa a cikin tẽku."
    ],
-   "text": "Kuma lalle Mun yi wahayi zuwa ga Mũsã cẽwa: Ka fita da dare tãre da bãyiNa daga Banĩ Isrã'ĩla daga \"Misra\", sai ka dõka musu hanya a cikin tẽku tanã ƙẽƙasasshiya, kada ka ji tsõron Fir'auna da rundunarsa su riske ku su kãma ku, kuma kada ka ji tsõron nutsẽwa a cikin tẽku.",
+   "text": "Kuma lalle Mun yi wahayi zuwa ga Mũsã cẽwa: Ka fita da dare tãre da bãyiNa daga Banĩ Isrã'ĩla daga \"Masar\", sai ka yi musu hanya ƙẽƙasasshiya a cikin tẽku, bã ka jin tsõron Fir'auna da rundunarsa su riske ku su kãma ku, kuma bã ka jin tsõron nutsẽwa a cikin tẽku.",
    "backSentences": [
-    "And We indeed revealed to Musa: go out by night with My servants from the Children of Israel from \"Egypt\", and make for them a dry path in the sea, do not fear Pharaoh and his soldiers catching up with you and overtaking you, and do not fear drowning in the sea."
+    "And We indeed revealed to Musa: go out by night with My servants from the Children of Israel from \"Egypt\", and make for them a dry path in the sea, you do not fear Pharaoh and his soldiers catching up with you and overtaking you, and you do not fear drowning in the sea."
    ],
-   "backTranslation": "And We indeed revealed to Musa: go out by night with My servants from the Children of Israel from \"Egypt\", and make for them a dry path in the sea, do not fear Pharaoh and his soldiers catching up with you and overtaking you, and do not fear drowning in the sea.",
+   "backTranslation": "And We indeed revealed to Musa: go out by night with My servants from the Children of Israel from \"Egypt\", and make for them a dry path in the sea, you do not fear Pharaoh and his soldiers catching up with you and overtaking you, and you do not fear drowning in the sea.",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
@@ -2163,13 +2209,13 @@
    "id": "quran:20:78",
    "ar": "فأسرى موسى ببني إسرائيل، وعبر بهم طريقًا في البحر، فأتبعهم فرعون بجنوده، فغمرهم من الماء ما لا يعلم كنهه إلا الله، فغرقوا جميعًا ونجا موسى وقومه.",
    "sentences": [
-    "Sai Mũsã ya yi tafiyar dare da Banĩ Isrã'ĩla, ya ƙẽtare da su hanya a cikin tẽku, sai Fir'auna ya bi su da rundunarsa, sai ruwa ya rufe su wanda bã wanda ya san yawansa fãce Allah, sai suka nutse dukansu, Mũsã da mutãnensa kuma suka tsira."
+    "Sai Mũsã ya yi tafiyar dare da Banĩ Isrã'ĩla, ya ƙẽtare da su hanya a cikin tẽku, sai Fir'auna ya bi su da rundunarsa, sai ruwan da bãbu wanda ya san yadda yake fãce Allah ya rufe su, sai suka nutse dukansu, Mũsã da mutãnensa kuma suka tsira."
    ],
-   "text": "Sai Mũsã ya yi tafiyar dare da Banĩ Isrã'ĩla, ya ƙẽtare da su hanya a cikin tẽku, sai Fir'auna ya bi su da rundunarsa, sai ruwa ya rufe su wanda bã wanda ya san yawansa fãce Allah, sai suka nutse dukansu, Mũsã da mutãnensa kuma suka tsira.",
+   "text": "Sai Mũsã ya yi tafiyar dare da Banĩ Isrã'ĩla, ya ƙẽtare da su hanya a cikin tẽku, sai Fir'auna ya bi su da rundunarsa, sai ruwan da bãbu wanda ya san yadda yake fãce Allah ya rufe su, sai suka nutse dukansu, Mũsã da mutãnensa kuma suka tsira.",
    "backSentences": [
-    "So Musa traveled by night with the Children of Israel, and crossed with them a path in the sea, and Pharaoh followed them with his soldiers, and the water covered them to an extent none knows except Allah, so they all drowned, and Musa and his people were saved."
+    "So Musa traveled by night with the Children of Israel, and crossed with them a path in the sea, and Pharaoh followed them with his soldiers, and water whose nature none knows except Allah covered them, so they all drowned, and Musa and his people were saved."
    ],
-   "backTranslation": "So Musa traveled by night with the Children of Israel, and crossed with them a path in the sea, and Pharaoh followed them with his soldiers, and the water covered them to an extent none knows except Allah, so they all drowned, and Musa and his people were saved.",
+   "backTranslation": "So Musa traveled by night with the Children of Israel, and crossed with them a path in the sea, and Pharaoh followed them with his soldiers, and water whose nature none knows except Allah covered them, so they all drowned, and Musa and his people were saved.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -2310,13 +2356,13 @@
    "id": "quran:20:85",
    "ar": "قال الله لموسى: فإنا قد ابتلينا قومك بعد فراقك إياهم بعبادة العجل، وإن السامري قد أضلهم.",
    "sentences": [
-    "Allah Ya ce wa Mũsã: To, lalle Mun jarrabi mutãnenka bãyan rabuwarka da su da bautar maraƙi, kuma Sãmiri yã ɓatar da su."
+    "Allah Ya ce wa Mũsã: To, lalle Mun jarrabi mutãnenka da bautar maraƙi bãyan rabuwarka da su, kuma Sãmiri yã ɓatar da su."
    ],
-   "text": "Allah Ya ce wa Mũsã: To, lalle Mun jarrabi mutãnenka bãyan rabuwarka da su da bautar maraƙi, kuma Sãmiri yã ɓatar da su.",
+   "text": "Allah Ya ce wa Mũsã: To, lalle Mun jarrabi mutãnenka da bautar maraƙi bãyan rabuwarka da su, kuma Sãmiri yã ɓatar da su.",
    "backSentences": [
-    "Allah said to Musa: so indeed We have tried your people after your separation from them with the worship of the calf, and the Samiri has led them astray."
+    "Allah said to Musa: so indeed We have tried your people with the worship of the calf after your separation from them, and the Samiri has led them astray."
    ],
-   "backTranslation": "Allah said to Musa: so indeed We have tried your people after your separation from them with the worship of the calf, and the Samiri has led them astray.",
+   "backTranslation": "Allah said to Musa: so indeed We have tried your people with the worship of the calf after your separation from them, and the Samiri has led them astray.",
    "glossaryTerms": [
     "m.allah",
     "m.musa"
@@ -2330,15 +2376,15 @@
    "id": "quran:20:86",
    "ar": "فرجع موسى إلى قومه غضبان عليهم حزينًا، وقال لهم: يا قوم ألم يَعِدْكم ربكم وعدًا حسنًا بإنزال التوراة؟ أفطال عليكم العهد واستبطأتم الوعد، أم أردتم أن تفعلوا فعلا يحل عليكم بسببه غضب من ربكم، فأخلفتم موعدي وعبدتم العجل، وتركتم الالتزام بأوامري؟",
    "sentences": [
-    "Sai Mũsã ya kõma zuwa ga mutãnensa yanã mai hushi a kansu, yanã mai baƙin ciki, kuma ya ce musu: “Yã mutãnẽna! shin, Ubangijinku bai yi muku wa'adi ba, wa'adi mai kyau” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] ta saukar da Attaura?",
-    "“Shin, lõkacin ya yi tsãwo a kanku ne” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] kuma kuka ga wa'adin yã yi jinkiri, ko “kõ kun yi nufi ne” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] ku aikata wani aiki wanda sabõdarsa “wani hushi ya sauka a kanku daga Ubangijinku” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi], “sabõda haka kuka sãɓã wa alkawarĩna” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] kuma kuka bauta wa maraƙi, kuma kuka bar riƙon umurnãna?"
+    "Sai Mũsã ya kõma zuwa ga mutãnensa yanã mai hushi a kansu, yanã mai baƙin ciki, kuma ya ce musu: “Yã mutãnẽna! shin, Ubangijinku bai yi muku wa'adi ba, wa'adi mai kyau” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] ta hanyar saukar da Attaura?",
+    "“Shin, lõkacin ya yi tsãwo a kanku ne” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] kuma kuka ga wa'adin yã yi jinkiri, “kõ kun yi nufi ne” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] ku aikata wani aiki wanda sabõdarsa “wani hushi ya sauka a kanku daga Ubangijinku” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi], “sabõda haka kuka sãɓã wa alkawarĩna” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] kuma kuka bauta wa maraƙi, kuma kuka bar riƙon umurnĩna?"
    ],
-   "text": "Sai Mũsã ya kõma zuwa ga mutãnensa yanã mai hushi a kansu, yanã mai baƙin ciki, kuma ya ce musu: “Yã mutãnẽna! shin, Ubangijinku bai yi muku wa'adi ba, wa'adi mai kyau” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] ta saukar da Attaura? “Shin, lõkacin ya yi tsãwo a kanku ne” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] kuma kuka ga wa'adin yã yi jinkiri, ko “kõ kun yi nufi ne” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] ku aikata wani aiki wanda sabõdarsa “wani hushi ya sauka a kanku daga Ubangijinku” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi], “sabõda haka kuka sãɓã wa alkawarĩna” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] kuma kuka bauta wa maraƙi, kuma kuka bar riƙon umurnãna?",
+   "text": "Sai Mũsã ya kõma zuwa ga mutãnensa yanã mai hushi a kansu, yanã mai baƙin ciki, kuma ya ce musu: “Yã mutãnẽna! shin, Ubangijinku bai yi muku wa'adi ba, wa'adi mai kyau” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] ta hanyar saukar da Attaura? “Shin, lõkacin ya yi tsãwo a kanku ne” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] kuma kuka ga wa'adin yã yi jinkiri, “kõ kun yi nufi ne” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] ku aikata wani aiki wanda sabõdarsa “wani hushi ya sauka a kanku daga Ubangijinku” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi], “sabõda haka kuka sãɓã wa alkawarĩna” [Sũrar Ta-Ha 20:86, ma'anar Alƙur'ãni ta Gummi] kuma kuka bauta wa maraƙi, kuma kuka bar riƙon umurnĩna?",
    "backSentences": [
     "So Musa returned to his people angry at them, grieved, and said to them: “O my people, has your Lord not made you a promise, a good promise” [Ta-Ha 20:86, Gummi's translation of the meanings] by sending down the Torah?",
-    "“Has the time grown long upon you” [Ta-Ha 20:86, Gummi's translation of the meanings] and you saw the promise delayed, or “or did you intend” [Ta-Ha 20:86, Gummi's translation of the meanings] to do a deed because of which “that wrath descend upon you from your Lord” [Ta-Ha 20:86, Gummi's translation of the meanings], “so you broke my promise” [Ta-Ha 20:86, Gummi's translation of the meanings] and you worshipped the calf, and abandoned adherence to my commands?"
+    "“Has the time grown long upon you” [Ta-Ha 20:86, Gummi's translation of the meanings] and you saw the promise delayed, “or did you intend” [Ta-Ha 20:86, Gummi's translation of the meanings] to do a deed because of which “that wrath descend upon you from your Lord” [Ta-Ha 20:86, Gummi's translation of the meanings], “so you broke my promise” [Ta-Ha 20:86, Gummi's translation of the meanings] and you worshipped the calf, and abandoned adherence to my commands?"
    ],
-   "backTranslation": "So Musa returned to his people angry at them, grieved, and said to them: “O my people, has your Lord not made you a promise, a good promise” [Ta-Ha 20:86, Gummi's translation of the meanings] by sending down the Torah? “Has the time grown long upon you” [Ta-Ha 20:86, Gummi's translation of the meanings] and you saw the promise delayed, or “or did you intend” [Ta-Ha 20:86, Gummi's translation of the meanings] to do a deed because of which “that wrath descend upon you from your Lord” [Ta-Ha 20:86, Gummi's translation of the meanings], “so you broke my promise” [Ta-Ha 20:86, Gummi's translation of the meanings] and you worshipped the calf, and abandoned adherence to my commands?",
+   "backTranslation": "So Musa returned to his people angry at them, grieved, and said to them: “O my people, has your Lord not made you a promise, a good promise” [Ta-Ha 20:86, Gummi's translation of the meanings] by sending down the Torah? “Has the time grown long upon you” [Ta-Ha 20:86, Gummi's translation of the meanings] and you saw the promise delayed, “or did you intend” [Ta-Ha 20:86, Gummi's translation of the meanings] to do a deed because of which “that wrath descend upon you from your Lord” [Ta-Ha 20:86, Gummi's translation of the meanings], “so you broke my promise” [Ta-Ha 20:86, Gummi's translation of the meanings] and you worshipped the calf, and abandoned adherence to my commands?",
    "glossaryTerms": [
     "m.musa",
     "m.rabb"
@@ -2428,9 +2474,9 @@
    "id": "quran:20:89",
    "ar": "أفلا يرى الذين عبدوا العجل أنه لا يكلمهم ابتداء، ولا يردُّ عليهم جوابًا، ولا يقدر على دفع ضرٍّ عنهم، ولا جلب نفع لهم؟",
    "sentences": [
-    "Shin, bã su ganin waɗanda suka bauta wa maraƙin cẽwa bã ya yi musu magana tun farko, kuma bã ya mayar musu da amsa, kuma bã ya iya kãre cũta daga gare su, kuma bã ya iya jawo amfãni a gare su?"
+    "Shin, waɗanda suka bauta wa maraƙin bã su ganin cẽwa bã ya yi musu magana tun farko, kuma bã ya mayar musu da amsa, kuma bã ya iya kãre cũta daga gare su, kuma bã ya iya jawo amfãni a gare su?"
    ],
-   "text": "Shin, bã su ganin waɗanda suka bauta wa maraƙin cẽwa bã ya yi musu magana tun farko, kuma bã ya mayar musu da amsa, kuma bã ya iya kãre cũta daga gare su, kuma bã ya iya jawo amfãni a gare su?",
+   "text": "Shin, waɗanda suka bauta wa maraƙin bã su ganin cẽwa bã ya yi musu magana tun farko, kuma bã ya mayar musu da amsa, kuma bã ya iya kãre cũta daga gare su, kuma bã ya iya jawo amfãni a gare su?",
    "backSentences": [
     "Do those who worshipped the calf not see that it does not speak to them at the outset, and does not return an answer to them, and cannot ward off harm from them, nor bring benefit to them?"
    ],
@@ -2446,9 +2492,9 @@
    "ar": "ولقد قال هارون لبني إسرائيل من قبل رجوع موسى إليهم: يا قوم إنما اختُبرتم بهذا العجل؛ ليظهر المؤمن منكم من الكافر، وإن ربكم الرحمن لا غيره فاتبعوني فيما أدعوكم إليه من عبادة الله، وأطيعوا أمري في اتباع شرعه.",
    "sentences": [
     "“Kuma, haƙĩƙa, Hãrũna yã ce musu daga gabãni” [Sũrar Ta-Ha 20:90, ma'anar Alƙur'ãni ta Gummi] – wato ga Banĩ Isrã'ĩla, kafin Mũsã ya dawo zuwa gare su – Yã mutãnẽna, an jarrabe ku kawai da wannan maraƙi;",
-    "dõmin mũmini daga cikinku ya bayyana daga kãfiri, kuma lalle Ubangijinku shi ne Mai rahama, bã waninsa ba, sai ku bi ni a cikin abin da nake kiran ku zuwa gare shi na bautar Allah, kuma ku yi ɗã'a ga umurnĩna a bin shari'arsa."
+    "dõmin mũmini daga cikinku ya bambanta da kãfiri, kuma lalle Ubangijinku Shi ne Mai rahama, bã waninSa ba, sai ku bi ni a cikin abin da nake kiran ku zuwa gare shi na bautar Allah, kuma ku yi ɗã'a ga umurnĩna a bin shari'arSa."
    ],
-   "text": "“Kuma, haƙĩƙa, Hãrũna yã ce musu daga gabãni” [Sũrar Ta-Ha 20:90, ma'anar Alƙur'ãni ta Gummi] – wato ga Banĩ Isrã'ĩla, kafin Mũsã ya dawo zuwa gare su – Yã mutãnẽna, an jarrabe ku kawai da wannan maraƙi; dõmin mũmini daga cikinku ya bayyana daga kãfiri, kuma lalle Ubangijinku shi ne Mai rahama, bã waninsa ba, sai ku bi ni a cikin abin da nake kiran ku zuwa gare shi na bautar Allah, kuma ku yi ɗã'a ga umurnĩna a bin shari'arsa.",
+   "text": "“Kuma, haƙĩƙa, Hãrũna yã ce musu daga gabãni” [Sũrar Ta-Ha 20:90, ma'anar Alƙur'ãni ta Gummi] – wato ga Banĩ Isrã'ĩla, kafin Mũsã ya dawo zuwa gare su – Yã mutãnẽna, an jarrabe ku kawai da wannan maraƙi; dõmin mũmini daga cikinku ya bambanta da kãfiri, kuma lalle Ubangijinku Shi ne Mai rahama, bã waninSa ba, sai ku bi ni a cikin abin da nake kiran ku zuwa gare shi na bautar Allah, kuma ku yi ɗã'a ga umurnĩna a bin shari'arSa.",
    "backSentences": [
     "“And, indeed, Harun said to them from before” [Ta-Ha 20:90, Gummi's translation of the meanings] – that is, to the Children of Israel, before Musa returned to them – O my people, you have only been tried by this calf;",
     "so that the believer among you becomes distinct from the disbeliever, and indeed your Lord is the Most Merciful, not any other, so follow me in what I call you to of the worship of Allah, and obey my command in following His law."
@@ -2481,15 +2527,15 @@
    "id": "quran:20:92",
    "ar": "قال موسى لأخيه هارون: أيُّ شيء منعك حين رأيتهم ضلُّوا عن دينهم أن لا تتبعني، فتلحق بي وتتركهم؟ أفعصيت أمري فيما أمرتك به من خلافتي والإصلاح بعدي؟",
    "sentences": [
-    "Mũsã ya ce wa ɗan'uwansa Hãrũna: Mẽne ne ya hana ka, a lõkacin da ka gan su sun ɓace daga addininsu, kada ka bi ni, har ka riske ni ka bar su?",
-    "Shin, ka sãɓã wa umurnĩna a cikin abin da na umurce ka da shi na zama halĩfata da gyãra bãyãna?"
+    "Mũsã ya ce wa ɗan'uwansa Hãrũna: Mẽne ne ya hana ka, a lõkacin da ka gan su sun ɓace daga addininsu, ka bi ni, har ka riske ni ka bar su?",
+    "Shin, ka sãɓã wa umurnĩna a cikin abin da na umurce ka da shi na maye gurbina da kuma gyãra a bãyãna?"
    ],
-   "text": "Mũsã ya ce wa ɗan'uwansa Hãrũna: Mẽne ne ya hana ka, a lõkacin da ka gan su sun ɓace daga addininsu, kada ka bi ni, har ka riske ni ka bar su? Shin, ka sãɓã wa umurnĩna a cikin abin da na umurce ka da shi na zama halĩfata da gyãra bãyãna?",
+   "text": "Mũsã ya ce wa ɗan'uwansa Hãrũna: Mẽne ne ya hana ka, a lõkacin da ka gan su sun ɓace daga addininsu, ka bi ni, har ka riske ni ka bar su? Shin, ka sãɓã wa umurnĩna a cikin abin da na umurce ka da shi na maye gurbina da kuma gyãra a bãyãna?",
    "backSentences": [
     "Musa said to his brother Harun: what prevented you, when you saw them gone astray from their religion, from following me, so that you would catch up with me and leave them?",
-    "Did you then disobey my command in what I commanded you of succeeding me and setting things right after me?"
+    "Did you then disobey my command in what I commanded you of taking my place and setting things right after me?"
    ],
-   "backTranslation": "Musa said to his brother Harun: what prevented you, when you saw them gone astray from their religion, from following me, so that you would catch up with me and leave them? Did you then disobey my command in what I commanded you of succeeding me and setting things right after me?",
+   "backTranslation": "Musa said to his brother Harun: what prevented you, when you saw them gone astray from their religion, from following me, so that you would catch up with me and leave them? Did you then disobey my command in what I commanded you of taking my place and setting things right after me?",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -2502,15 +2548,15 @@
    "id": "quran:20:93",
    "ar": "قال موسى لأخيه هارون: أيُّ شيء منعك حين رأيتهم ضلُّوا عن دينهم أن لا تتبعني، فتلحق بي وتتركهم؟ أفعصيت أمري فيما أمرتك به من خلافتي والإصلاح بعدي؟",
    "sentences": [
-    "Mũsã ya ce wa ɗan'uwansa Hãrũna: Mẽne ne ya hana ka, a lõkacin da ka gan su sun ɓace daga addininsu, kada ka bi ni, har ka riske ni ka bar su?",
-    "Shin, ka sãɓã wa umurnĩna a cikin abin da na umurce ka da shi na zama halĩfata da gyãra bãyãna?"
+    "Mũsã ya ce wa ɗan'uwansa Hãrũna: Mẽne ne ya hana ka, a lõkacin da ka gan su sun ɓace daga addininsu, ka bi ni, har ka riske ni ka bar su?",
+    "Shin, ka sãɓã wa umurnĩna a cikin abin da na umurce ka da shi na maye gurbina da kuma gyãra a bãyãna?"
    ],
-   "text": "Mũsã ya ce wa ɗan'uwansa Hãrũna: Mẽne ne ya hana ka, a lõkacin da ka gan su sun ɓace daga addininsu, kada ka bi ni, har ka riske ni ka bar su? Shin, ka sãɓã wa umurnĩna a cikin abin da na umurce ka da shi na zama halĩfata da gyãra bãyãna?",
+   "text": "Mũsã ya ce wa ɗan'uwansa Hãrũna: Mẽne ne ya hana ka, a lõkacin da ka gan su sun ɓace daga addininsu, ka bi ni, har ka riske ni ka bar su? Shin, ka sãɓã wa umurnĩna a cikin abin da na umurce ka da shi na maye gurbina da kuma gyãra a bãyãna?",
    "backSentences": [
     "Musa said to his brother Harun: what prevented you, when you saw them gone astray from their religion, from following me, so that you would catch up with me and leave them?",
-    "Did you then disobey my command in what I commanded you of succeeding me and setting things right after me?"
+    "Did you then disobey my command in what I commanded you of taking my place and setting things right after me?"
    ],
-   "backTranslation": "Musa said to his brother Harun: what prevented you, when you saw them gone astray from their religion, from following me, so that you would catch up with me and leave them? Did you then disobey my command in what I commanded you of succeeding me and setting things right after me?",
+   "backTranslation": "Musa said to his brother Harun: what prevented you, when you saw them gone astray from their religion, from following me, so that you would catch up with me and leave them? Did you then disobey my command in what I commanded you of taking my place and setting things right after me?",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -2523,9 +2569,9 @@
    "id": "quran:20:94",
    "ar": "ثم أخذ موسى بلحية هارون ورأسه يجرُّه إليه، فقال له هارون: يا ابن أمي لا تمسك بلحيتي ولا بشعر رأسي، إني خفتُ - إن تركتهم ولحقت بك - أن تقول: فرَّقت بين بني إسرائيل، ولم تحفظ وصيتي بحسن رعايتهم.",
    "sentences": [
-    "Sa'an nan Mũsã ya kãma gẽmũn Hãrũna da kansa yanã jan shi zuwa gare shi, sai Hãrũna ya ce masa: Yã ɗan'uwãna, kada ka riƙe gẽmũna kuma kada ka riƙe gashin kaina; lalle nĩ, na ji tsõro – idan na bar su na bi ka – “ka ce: Ka rarraba a tsakãnin Banĩ Isrã'ĩla” [Sũrar Ta-Ha 20:94, ma'anar Alƙur'ãni ta Gummi] kuma bã ka kiyaye wasiyyãta ta kyãwun kula da su ba."
+    "Sa'an nan Mũsã ya kãma gẽmũn Hãrũna da kansa yanã jan shi zuwa gare shi, sai Hãrũna ya ce masa: Yã ɗan'uwãna, kada ka riƙe gẽmũna kuma kada ka riƙe gashin kaina; lalle nĩ, nã ji tsõron – idan na bar su na bi ka – “ka ce: Ka rarraba a tsakãnin Banĩ Isrã'ĩla” [Sũrar Ta-Ha 20:94, ma'anar Alƙur'ãni ta Gummi] kuma ba ka kiyaye wasiyyãta ta kyãwun kula da su ba."
    ],
-   "text": "Sa'an nan Mũsã ya kãma gẽmũn Hãrũna da kansa yanã jan shi zuwa gare shi, sai Hãrũna ya ce masa: Yã ɗan'uwãna, kada ka riƙe gẽmũna kuma kada ka riƙe gashin kaina; lalle nĩ, na ji tsõro – idan na bar su na bi ka – “ka ce: Ka rarraba a tsakãnin Banĩ Isrã'ĩla” [Sũrar Ta-Ha 20:94, ma'anar Alƙur'ãni ta Gummi] kuma bã ka kiyaye wasiyyãta ta kyãwun kula da su ba.",
+   "text": "Sa'an nan Mũsã ya kãma gẽmũn Hãrũna da kansa yanã jan shi zuwa gare shi, sai Hãrũna ya ce masa: Yã ɗan'uwãna, kada ka riƙe gẽmũna kuma kada ka riƙe gashin kaina; lalle nĩ, nã ji tsõron – idan na bar su na bi ka – “ka ce: Ka rarraba a tsakãnin Banĩ Isrã'ĩla” [Sũrar Ta-Ha 20:94, ma'anar Alƙur'ãni ta Gummi] kuma ba ka kiyaye wasiyyãta ta kyãwun kula da su ba.",
    "backSentences": [
     "Then Musa took hold of Harun's beard and his head, pulling him to himself, and Harun said to him: O son of my mother, do not hold my beard and do not hold the hair of my head; indeed I feared, if I left them and followed you, that you would say “you say: you caused division among the Children of Israel” [Ta-Ha 20:94, Gummi's translation of the meanings] and that you did not keep my advice by taking good care of them."
    ],
@@ -2639,10 +2685,10 @@
    "id": "quran:20:102",
    "ar": "يوم يَنفُخ الملَكُ في \"القرن\" لصيحة البعث، ونسوق الكافرين ذلكم اليوم وهم زرق، تغيَّرت ألوانهم وعيونهم؛ من شدة الأحداث والأهوال.",
    "sentences": [
-    "A rãnar da malã'ika zai hũra a cikin \"ƙãho\" dõmin kururuwar tãyarwa, kuma Munã korar kãfirai a wannan rãnar sunã shũɗãyen idãnu, launukansu da idãnunsu sun jũya;",
+    "A rãnar da malã'ika zai hũra a cikin \"ƙãho\" dõmin kururuwar tãyarwa, kuma Munã korar kãfirai a wannan rãnar sunã mãsu shũɗãyen idãnu, launukansu da idãnunsu sun jũya;",
     "sabõda tsananin abũbuwan da suka auku da fargaba."
    ],
-   "text": "A rãnar da malã'ika zai hũra a cikin \"ƙãho\" dõmin kururuwar tãyarwa, kuma Munã korar kãfirai a wannan rãnar sunã shũɗãyen idãnu, launukansu da idãnunsu sun jũya; sabõda tsananin abũbuwan da suka auku da fargaba.",
+   "text": "A rãnar da malã'ika zai hũra a cikin \"ƙãho\" dõmin kururuwar tãyarwa, kuma Munã korar kãfirai a wannan rãnar sunã mãsu shũɗãyen idãnu, launukansu da idãnunsu sun jũya; sabõda tsananin abũbuwan da suka auku da fargaba.",
    "backSentences": [
     "On the day when the angel will blow into the \"horn\" for the cry of the resurrection, and We drive the disbelievers on that day while they are blue-eyed, their colors and their eyes changed;",
     "from the severity of the events and the terrors."
@@ -2702,13 +2748,13 @@
    "id": "quran:20:106",
    "ar": "فيترك الأرض حينئذ منبسطة مستوية ملساء لا نبات فيها، لا يرى الناظر إليها مِن استوائها مَيْلا ولا ارتفاعًا ولا انخفاضًا.",
    "sentences": [
-    "Sa'an nan Yã bar ƙasa a lõkacin nan shimfiɗaɗɗiya, daidaitacciya, mai santsi, bãbu tsiro a cikinta, mai kallon ta bã ya ganin karkata sabõda daidaitãwarta, kuma bã ya ganin tsayi kuma bã ya ganin ƙasƙanci."
+    "Sa'an nan Zai bar ƙasa a lõkacin nan shimfiɗaɗɗiya, daidaitacciya, mai santsi, bãbu tsiro a cikinta, mai kallon ta bã ya ganin karkata sabõda daidaitãwarta, kuma bã ya ganin tudu, kuma bã ya ganin kwari."
    ],
-   "text": "Sa'an nan Yã bar ƙasa a lõkacin nan shimfiɗaɗɗiya, daidaitacciya, mai santsi, bãbu tsiro a cikinta, mai kallon ta bã ya ganin karkata sabõda daidaitãwarta, kuma bã ya ganin tsayi kuma bã ya ganin ƙasƙanci.",
+   "text": "Sa'an nan Zai bar ƙasa a lõkacin nan shimfiɗaɗɗiya, daidaitacciya, mai santsi, bãbu tsiro a cikinta, mai kallon ta bã ya ganin karkata sabõda daidaitãwarta, kuma bã ya ganin tudu, kuma bã ya ganin kwari.",
    "backSentences": [
-    "Then He leaves the earth at that time spread out, level, smooth, with no plants in it, the one who looks at it does not see any bending because of its evenness, nor any height, nor any lowness."
+    "Then He will leave the earth at that time spread out, level, smooth, with no plants in it, the one who looks at it does not see any bending because of its evenness, nor any rise, nor any hollow."
    ],
-   "backTranslation": "Then He leaves the earth at that time spread out, level, smooth, with no plants in it, the one who looks at it does not see any bending because of its evenness, nor any height, nor any lowness.",
+   "backTranslation": "Then He will leave the earth at that time spread out, level, smooth, with no plants in it, the one who looks at it does not see any bending because of its evenness, nor any rise, nor any hollow.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -2719,13 +2765,13 @@
    "id": "quran:20:107",
    "ar": "فيترك الأرض حينئذ منبسطة مستوية ملساء لا نبات فيها، لا يرى الناظر إليها مِن استوائها مَيْلا ولا ارتفاعًا ولا انخفاضًا.",
    "sentences": [
-    "Sa'an nan Yã bar ƙasa a lõkacin nan shimfiɗaɗɗiya, daidaitacciya, mai santsi, bãbu tsiro a cikinta, mai kallon ta bã ya ganin karkata sabõda daidaitãwarta, kuma bã ya ganin tsayi kuma bã ya ganin ƙasƙanci."
+    "Sa'an nan Zai bar ƙasa a lõkacin nan shimfiɗaɗɗiya, daidaitacciya, mai santsi, bãbu tsiro a cikinta, mai kallon ta bã ya ganin karkata sabõda daidaitãwarta, kuma bã ya ganin tudu, kuma bã ya ganin kwari."
    ],
-   "text": "Sa'an nan Yã bar ƙasa a lõkacin nan shimfiɗaɗɗiya, daidaitacciya, mai santsi, bãbu tsiro a cikinta, mai kallon ta bã ya ganin karkata sabõda daidaitãwarta, kuma bã ya ganin tsayi kuma bã ya ganin ƙasƙanci.",
+   "text": "Sa'an nan Zai bar ƙasa a lõkacin nan shimfiɗaɗɗiya, daidaitacciya, mai santsi, bãbu tsiro a cikinta, mai kallon ta bã ya ganin karkata sabõda daidaitãwarta, kuma bã ya ganin tudu, kuma bã ya ganin kwari.",
    "backSentences": [
-    "Then He leaves the earth at that time spread out, level, smooth, with no plants in it, the one who looks at it does not see any bending because of its evenness, nor any height, nor any lowness."
+    "Then He will leave the earth at that time spread out, level, smooth, with no plants in it, the one who looks at it does not see any bending because of its evenness, nor any rise, nor any hollow."
    ],
-   "backTranslation": "Then He leaves the earth at that time spread out, level, smooth, with no plants in it, the one who looks at it does not see any bending because of its evenness, nor any height, nor any lowness.",
+   "backTranslation": "Then He will leave the earth at that time spread out, level, smooth, with no plants in it, the one who looks at it does not see any bending because of its evenness, nor any rise, nor any hollow.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -2845,13 +2891,13 @@
    "id": "quran:20:115",
    "ar": "ولقد وصينا آدم مِن قَبلِ أن يأكل من الشجرة، ألا يأكل منها، وقلنا له: إن إبليس عدو لك ولزوجك، فلا يخرجنكما من الجنة، فتشقى أنت وزوجك في الدنيا، فوسوس إليه الشيطان فأطاعه، ونسي آدم الوصية، ولم نجد له قوة في العزم يحفظ بها ما أُمر به.",
    "sentences": [
-    "Kuma lalle Mun yi wa Ãdamu wasiyya a gabãnin ya ci daga itãciyar, kada ya ci daga gare ta, kuma Muka ce masa: Lalle Iblĩsa maƙiyi “ne gare ka da kuma ga mãtarka, sabõda haka kada ya fitar da ku daga Aljanna har ku wahala” [Sũrar Ta-Ha 20:117, ma'anar Alƙur'ãni ta Gummi] kai da mãtarka a cikin dũniya, sai Shaiɗan ya yi waswãsi zuwa gare shi, sai ya yi masa ɗã'a, kuma Ãdamu ya manta da wasiyyar, kuma ba Mu sãmi a gare shi ƙarfin zũciya ba wanda zai kiyaye da shi abin da aka umurce shi da shi."
+    "Kuma lalle Mun yi wa Ãdamu wasiyya a gabãnin ya ci daga itãciyar, kada ya ci daga gare ta, kuma “Sai Muka ce: \"Ya Ãdamu! Lalle ne wannan maƙiyi ne gare ka da kuma ga mãtarka, sabõda haka kada ya fitar da ku daga Aljanna har ku wahala.\"” [Sũrar Ta-Ha 20:117, ma'anar Alƙur'ãni ta Gummi] – wato Iblĩsa, kuma wahalar a cikin dũniya ce –, sai Shaiɗan ya yi waswãsi zuwa gare shi, sai ya yi masa ɗã'a, kuma Ãdamu ya manta da wasiyyar, kuma ba Mu sãmi a gare shi ƙarfin zũciya ba wanda zai kiyaye da shi abin da aka umurce shi da shi."
    ],
-   "text": "Kuma lalle Mun yi wa Ãdamu wasiyya a gabãnin ya ci daga itãciyar, kada ya ci daga gare ta, kuma Muka ce masa: Lalle Iblĩsa maƙiyi “ne gare ka da kuma ga mãtarka, sabõda haka kada ya fitar da ku daga Aljanna har ku wahala” [Sũrar Ta-Ha 20:117, ma'anar Alƙur'ãni ta Gummi] kai da mãtarka a cikin dũniya, sai Shaiɗan ya yi waswãsi zuwa gare shi, sai ya yi masa ɗã'a, kuma Ãdamu ya manta da wasiyyar, kuma ba Mu sãmi a gare shi ƙarfin zũciya ba wanda zai kiyaye da shi abin da aka umurce shi da shi.",
+   "text": "Kuma lalle Mun yi wa Ãdamu wasiyya a gabãnin ya ci daga itãciyar, kada ya ci daga gare ta, kuma “Sai Muka ce: \"Ya Ãdamu! Lalle ne wannan maƙiyi ne gare ka da kuma ga mãtarka, sabõda haka kada ya fitar da ku daga Aljanna har ku wahala.\"” [Sũrar Ta-Ha 20:117, ma'anar Alƙur'ãni ta Gummi] – wato Iblĩsa, kuma wahalar a cikin dũniya ce –, sai Shaiɗan ya yi waswãsi zuwa gare shi, sai ya yi masa ɗã'a, kuma Ãdamu ya manta da wasiyyar, kuma ba Mu sãmi a gare shi ƙarfin zũciya ba wanda zai kiyaye da shi abin da aka umurce shi da shi.",
    "backSentences": [
-    "And We indeed gave Adam a command before he ate from the tree, not to eat from it, and We said to him: indeed Iblis is an enemy “is to you and to your wife, so let him not remove you from Paradise so that you suffer” [Ta-Ha 20:117, Gummi's translation of the meanings] you and your wife in this world, then Satan whispered to him, and he obeyed him, and Adam forgot the command, and We did not find in him strength of resolve with which he would keep what he was commanded."
+    "And We indeed gave Adam a command before he ate from the tree, not to eat from it, and “So We said, \"O Adam, indeed this is an enemy to you and to your wife. Then let him not remove you from Paradise so you would suffer.” [20:117, in the Sahih International translation] – that is, Iblis, and the suffering is in this world –, then Satan whispered to him, and he obeyed him, and Adam forgot the command, and We did not find in him strength of resolve with which he would keep what he was commanded."
    ],
-   "backTranslation": "And We indeed gave Adam a command before he ate from the tree, not to eat from it, and We said to him: indeed Iblis is an enemy “is to you and to your wife, so let him not remove you from Paradise so that you suffer” [Ta-Ha 20:117, Gummi's translation of the meanings] you and your wife in this world, then Satan whispered to him, and he obeyed him, and Adam forgot the command, and We did not find in him strength of resolve with which he would keep what he was commanded.",
+   "backTranslation": "And We indeed gave Adam a command before he ate from the tree, not to eat from it, and “So We said, \"O Adam, indeed this is an enemy to you and to your wife. Then let him not remove you from Paradise so you would suffer.” [20:117, in the Sahih International translation] – that is, Iblis, and the suffering is in this world –, then Satan whispered to him, and he obeyed him, and Adam forgot the command, and We did not find in him strength of resolve with which he would keep what he was commanded.",
    "glossaryTerms": [
     "m.dunya",
     "m.jannah",
@@ -2865,10 +2911,8 @@
      "aya": 117,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "ne gare ka da kuma ga mãtarka, sabõda haka kada ya fitar da ku daga Aljanna har ku wahala",
-     "ar": "لَّكَ وَلِزَوْجِكَ فَلَا يُخْرِجَنَّكُمَا مِنَ الْجَنَّةِ فَتَشْقَىٰ",
-     "span": true,
-     "edge": "عدو"
+     "text": "Sai Muka ce: \"Ya Ãdamu! Lalle ne wannan maƙiyi ne gare ka da kuma ga mãtarka, sabõda haka kada ya fitar da ku daga Aljanna har ku wahala.\"",
+     "ar": "فَقُلْنَا يَا آدَمُ إِنَّ هَٰذَا عَدُوٌّ لَّكَ وَلِزَوْجِكَ فَلَا يُخْرِجَنَّكُمَا مِنَ الْجَنَّةِ فَتَشْقَىٰ"
     }
    ],
    "mark": "machine",
@@ -2957,10 +3001,10 @@
    "id": "quran:20:121",
    "ar": "فأكل آدم وحواء من الشجرة التي نهاهما الله عنها، فانكشفت لهما عوراتهما، وكانت مستورةً عن أعينهما، فأخذا ينزعان من ورق أشجار الجنة ويلصقانه عليهما؛ ليسترا ما انكشف من عوراتهما، وخالف آدم أمر ربه، فغوى بالأكل من الشجرة التي نهاه الله عن الاقتراب منها.",
    "sentences": [
-    "Sai Ãdamu da Hawwa'u suka ci daga itãciyar da Allah Ya hana su daga gare ta, sai al'aurunsu suka bayyana a gare su, alhãli kuwa an ɓõye su daga idãnunsu, sai suka shiga sunã lulluɓãwa a jikinsu da ganyen itãcen Aljanna;",
+    "Sai Ãdamu da Hawwã'u suka ci daga itãciyar da Allah Ya hana su daga gare ta, sai al'aurunsu suka bayyana a gare su, alhãli kuwa an ɓõye su daga idãnunsu, sai suka shiga sunã lulluɓãwa a jikinsu da ganyen itãcen Aljanna;",
     "dõmin su rufe abin da ya bayyana daga al'aurunsu, kuma Ãdamu ya sãɓã wa umurnin Ubangijinsa, sai ya ɓace ta cin itãciyar da Allah Ya hana shi kusantar ta."
    ],
-   "text": "Sai Ãdamu da Hawwa'u suka ci daga itãciyar da Allah Ya hana su daga gare ta, sai al'aurunsu suka bayyana a gare su, alhãli kuwa an ɓõye su daga idãnunsu, sai suka shiga sunã lulluɓãwa a jikinsu da ganyen itãcen Aljanna; dõmin su rufe abin da ya bayyana daga al'aurunsu, kuma Ãdamu ya sãɓã wa umurnin Ubangijinsa, sai ya ɓace ta cin itãciyar da Allah Ya hana shi kusantar ta.",
+   "text": "Sai Ãdamu da Hawwã'u suka ci daga itãciyar da Allah Ya hana su daga gare ta, sai al'aurunsu suka bayyana a gare su, alhãli kuwa an ɓõye su daga idãnunsu, sai suka shiga sunã lulluɓãwa a jikinsu da ganyen itãcen Aljanna; dõmin su rufe abin da ya bayyana daga al'aurunsu, kuma Ãdamu ya sãɓã wa umurnin Ubangijinsa, sai ya ɓace ta cin itãciyar da Allah Ya hana shi kusantar ta.",
    "backSentences": [
     "So Adam and Hawwa ate from the tree that Allah had forbidden them, so their private parts appeared to them, while they had been covered from their eyes, so they began picking the leaves of the trees of Paradise and covering themselves with them;",
     "so as to cover what had appeared of their private parts, and Adam disobeyed the command of his Lord, and went astray by eating from the tree that Allah had forbidden him to approach."
@@ -2999,13 +3043,13 @@
    "id": "quran:20:123",
    "ar": "قال الله تعالى لآدم وحواء: اهبطا من الجنة إلى الأرض جميعًا مع إبليس، فأنتما وهو أعداء، فإن يأتكم مني هدى وبيان فمن اتبع هداي وبياني وعمل بهما فإنه يرشد في الدنيا، ويهتدي، ولا يشقى في الآخرة بعقاب الله.",
    "sentences": [
-    "Allah Maɗaukaki Ya ce wa Ãdamu da Hawwa'u: Ku sauka daga Aljanna zuwa ƙasa dukanku tãre da Iblĩsa, sabõda haka kũ biyu da shi maƙiyã ne, to, idan wata shiriya da bayãni daga gare Ni sun zo muku, to, wanda ya bi shiryarwãta da bayãniNa ya yi aiki da su, haƙĩƙa zai dace a dũniya, kuma ya shiryu, kuma bã zai wahala a Lãhira da uƙũbar Allah ba."
+    "Allah Maɗaukaki Ya ce wa Ãdamu da Hawwã'u: Ku sauka daga Aljanna zuwa ƙasa dukanku tãre da Iblĩsa, sabõda haka kũ biyu da shi maƙiyã ne, to, idan “shiriya ta je muku daga gare Ni” [Sũrar Al-Baqara 2:38, ma'anar Alƙur'ãni ta Gummi] tãre da bayãni, “to, wanda ya bi shiryarwãta” [Sũrar Ta-Ha 20:123, ma'anar Alƙur'ãni ta Gummi] da bayãniNa, kuma ya yi aiki da su, haƙĩƙa zai dace a dũniya, kuma ya shiryu, kuma bã zai wahala a Lãhira da uƙũbar Allah ba."
    ],
-   "text": "Allah Maɗaukaki Ya ce wa Ãdamu da Hawwa'u: Ku sauka daga Aljanna zuwa ƙasa dukanku tãre da Iblĩsa, sabõda haka kũ biyu da shi maƙiyã ne, to, idan wata shiriya da bayãni daga gare Ni sun zo muku, to, wanda ya bi shiryarwãta da bayãniNa ya yi aiki da su, haƙĩƙa zai dace a dũniya, kuma ya shiryu, kuma bã zai wahala a Lãhira da uƙũbar Allah ba.",
+   "text": "Allah Maɗaukaki Ya ce wa Ãdamu da Hawwã'u: Ku sauka daga Aljanna zuwa ƙasa dukanku tãre da Iblĩsa, sabõda haka kũ biyu da shi maƙiyã ne, to, idan “shiriya ta je muku daga gare Ni” [Sũrar Al-Baqara 2:38, ma'anar Alƙur'ãni ta Gummi] tãre da bayãni, “to, wanda ya bi shiryarwãta” [Sũrar Ta-Ha 20:123, ma'anar Alƙur'ãni ta Gummi] da bayãniNa, kuma ya yi aiki da su, haƙĩƙa zai dace a dũniya, kuma ya shiryu, kuma bã zai wahala a Lãhira da uƙũbar Allah ba.",
    "backSentences": [
-    "Allah, the Exalted, said to Adam and Hawwa: go down from Paradise to the earth all together with Iblis, for you two and he are enemies, so if guidance and clear explanation from Me come to you, then whoever follows My guidance and My explanation and acts by them, indeed he will be rightly directed in this world, and guided, and will not suffer in the Hereafter through the punishment of Allah."
+    "Allah, the Exalted, said to Adam and Hawwa: go down from Paradise to the earth all together with Iblis, for you two and he are enemies, so if “guidance has reached you from Me” [Al-Baqara 2:38, Gummi's translation of the meanings] with clear explanation, “so, the one who has followed My guiding” [Ta-Ha 20:123, Gummi's translation of the meanings] and My explanation, and acts by them, indeed he will be rightly directed in this world, and guided, and will not suffer in the Hereafter through the punishment of Allah."
    ],
-   "backTranslation": "Allah, the Exalted, said to Adam and Hawwa: go down from Paradise to the earth all together with Iblis, for you two and he are enemies, so if guidance and clear explanation from Me come to you, then whoever follows My guidance and My explanation and acts by them, indeed he will be rightly directed in this world, and guided, and will not suffer in the Hereafter through the punishment of Allah.",
+   "backTranslation": "Allah, the Exalted, said to Adam and Hawwa: go down from Paradise to the earth all together with Iblis, for you two and he are enemies, so if “guidance has reached you from Me” [Al-Baqara 2:38, Gummi's translation of the meanings] with clear explanation, “so, the one who has followed My guiding” [Ta-Ha 20:123, Gummi's translation of the meanings] and My explanation, and acts by them, indeed he will be rightly directed in this world, and guided, and will not suffer in the Hereafter through the punishment of Allah.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -3015,7 +3059,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:38",
+     "sura": 2,
+     "aya": 38,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "shiriya ta je muku daga gare Ni",
+     "ar": "يَأْتِيَنَّكُم مِّنِّي هُدًى",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "20:123",
+     "sura": 20,
+     "aya": 123,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "to, wanda ya bi shiryarwãta",
+     "ar": "فَمَنِ اتَّبَعَ هُدَايَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:20:125",
@@ -3098,32 +3166,56 @@
    "id": "quran:20:129",
    "ar": "ولولا كلمة سبقت من ربك وأجل مسمى عنده للازمهم الهلاك عاجلا، لأنهم يستحقونه؛ بسبب كفرهم.",
    "sentences": [
-    "Kuma ba dõmin wata kalma ta gabãta daga Ubangijinka ba, da kuma ajali wanda aka ambata a wurinSa, dã halaka ta lazimce su da sauri, dõmin sunã cancantar ta;",
+    "“Kuma bã dõmin wata kalma ba wadda ta gabãta daga Ubangijinka” [Sũrar Ta-Ha 20:129, ma'anar Alƙur'ãni ta Gummi], “da kuma ajali ambatacce” [Sũrar Ta-Ha 20:129, ma'anar Alƙur'ãni ta Gummi] a wurinSa, dã halaka ta lazimce su da sauri, dõmin sunã cancantar ta;",
     "sabõda kãfircinsu."
    ],
-   "text": "Kuma ba dõmin wata kalma ta gabãta daga Ubangijinka ba, da kuma ajali wanda aka ambata a wurinSa, dã halaka ta lazimce su da sauri, dõmin sunã cancantar ta; sabõda kãfircinsu.",
+   "text": "“Kuma bã dõmin wata kalma ba wadda ta gabãta daga Ubangijinka” [Sũrar Ta-Ha 20:129, ma'anar Alƙur'ãni ta Gummi], “da kuma ajali ambatacce” [Sũrar Ta-Ha 20:129, ma'anar Alƙur'ãni ta Gummi] a wurinSa, dã halaka ta lazimce su da sauri, dõmin sunã cancantar ta; sabõda kãfircinsu.",
    "backSentences": [
-    "And were it not for a word that preceded from your Lord, and a term appointed with Him, destruction would have clung to them quickly, because they deserve it;",
+    "“And were it not for a word that preceded from your Lord” [Ta-Ha 20:129, Gummi's translation of the meanings], “and a named term” [Ta-Ha 20:129, Gummi's translation of the meanings] with Him, destruction would have clung to them quickly, because they deserve it;",
     "because of their disbelief."
    ],
-   "backTranslation": "And were it not for a word that preceded from your Lord, and a term appointed with Him, destruction would have clung to them quickly, because they deserve it; because of their disbelief.",
+   "backTranslation": "“And were it not for a word that preceded from your Lord” [Ta-Ha 20:129, Gummi's translation of the meanings], “and a named term” [Ta-Ha 20:129, Gummi's translation of the meanings] with Him, destruction would have clung to them quickly, because they deserve it; because of their disbelief.",
    "glossaryTerms": [
     "m.rabb"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:129",
+     "sura": 20,
+     "aya": 129,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma bã dõmin wata kalma ba wadda ta gabãta daga Ubangijinka",
+     "ar": "وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِن رَّبِّكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "20:129",
+     "sura": 20,
+     "aya": 129,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "da kuma ajali ambatacce",
+     "ar": "وَأَجَلٌ مُّسَمًّى",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:20:131",
    "ar": "ولا تنظر إلى ما مَتَّعْنا به هؤلاء المشركين وأمثالهم من أنواع المتع، فإنها زينة زائلة في هذه الحياة الدنيا، متعناهم بها؛ لنبتليهم بها، ورزق ربك وثوابه خير لك مما متعناهم به وأدوم؛ حيث لا انقطاع له ولا نفاد.",
    "sentences": [
     "Kuma kada ka dũba zuwa ga abin da Muka jiyar da waɗannan mushirikai da mãsu kamarsu na iri-iri na jin dãɗi, dõmin shi ƙawa ne mai ƙarewa a cikin wannan rãyuwar dũniya, Mun jiyar da su dãɗi da shi;",
-    "dõmin Mu jarrabe su da shi, kuma arzikin Ubangijinka da sakamakonsa mafi alhẽri ne a gare ka daga abin da Muka jiyar da su dãɗi da shi, kuma ya fi dawwama;",
+    "dõmin Mu jarrabe su da shi, kuma arzikin Ubangijinka da sakamakonSa mafi alhẽri ne a gare ka daga abin da Muka jiyar da su dãɗi da shi, kuma ya fi dawwama;",
     "dõmin bãbu yankẽwa a gare shi, kuma bãbu ƙarẽwa."
    ],
-   "text": "Kuma kada ka dũba zuwa ga abin da Muka jiyar da waɗannan mushirikai da mãsu kamarsu na iri-iri na jin dãɗi, dõmin shi ƙawa ne mai ƙarewa a cikin wannan rãyuwar dũniya, Mun jiyar da su dãɗi da shi; dõmin Mu jarrabe su da shi, kuma arzikin Ubangijinka da sakamakonsa mafi alhẽri ne a gare ka daga abin da Muka jiyar da su dãɗi da shi, kuma ya fi dawwama; dõmin bãbu yankẽwa a gare shi, kuma bãbu ƙarẽwa.",
+   "text": "Kuma kada ka dũba zuwa ga abin da Muka jiyar da waɗannan mushirikai da mãsu kamarsu na iri-iri na jin dãɗi, dõmin shi ƙawa ne mai ƙarewa a cikin wannan rãyuwar dũniya, Mun jiyar da su dãɗi da shi; dõmin Mu jarrabe su da shi, kuma arzikin Ubangijinka da sakamakonSa mafi alhẽri ne a gare ka daga abin da Muka jiyar da su dãɗi da shi, kuma ya fi dawwama; dõmin bãbu yankẽwa a gare shi, kuma bãbu ƙarẽwa.",
    "backSentences": [
     "And do not look at what We have given these polytheists and the like of them to enjoy of various kinds of enjoyment, for it is an adornment that passes away in this worldly life, We gave them enjoyment with it;",
     "so that We test them with it, and the provision of your Lord and His reward is better for you than what We gave them to enjoy, and more lasting;",
@@ -3144,15 +3236,15 @@
    "id": "quran:20:132",
    "ar": "وَأْمُرْ - أيها النبي - أهلك بالصلاة، واصطبر على أدائها، لا نسألك مالا، نحن نرزقك ونعطيك. والعاقبة الصالحة في الدنيا والآخرة لأهل التقوى.",
    "sentences": [
-    "– Yã kai Annabi – “Kuma ka umurci iyãlanka da salla, kuma ka yi haƙuri a kanta” [Sũrar Ta-Ha 20:132, ma'anar Alƙur'ãni ta Gummi] – wato a kan aikata ta – “Bã Mu tambayar ka” [Sũrar Ta-Ha 20:132, ma'anar Alƙur'ãni ta Gummi] dũkiya; Mu ne Muke azurta ka, kuma Munã ba ka.",
+    "Yã kai Annabi, “Kuma ka umurci iyãlanka da salla, kuma ka yi haƙuri a kanta” [Sũrar Ta-Ha 20:132, ma'anar Alƙur'ãni ta Gummi] – wato a kan aikata ta – “Bã Mu tambayar ka” [Sũrar Ta-Ha 20:132, ma'anar Alƙur'ãni ta Gummi] dũkiya; Mu ne Muke azurta ka, kuma Munã ba ka.",
     "Kuma ãƙibar kirki a dũniya da Lãhira tanã ga mãsu taƙawa."
    ],
-   "text": "– Yã kai Annabi – “Kuma ka umurci iyãlanka da salla, kuma ka yi haƙuri a kanta” [Sũrar Ta-Ha 20:132, ma'anar Alƙur'ãni ta Gummi] – wato a kan aikata ta – “Bã Mu tambayar ka” [Sũrar Ta-Ha 20:132, ma'anar Alƙur'ãni ta Gummi] dũkiya; Mu ne Muke azurta ka, kuma Munã ba ka. Kuma ãƙibar kirki a dũniya da Lãhira tanã ga mãsu taƙawa.",
+   "text": "Yã kai Annabi, “Kuma ka umurci iyãlanka da salla, kuma ka yi haƙuri a kanta” [Sũrar Ta-Ha 20:132, ma'anar Alƙur'ãni ta Gummi] – wato a kan aikata ta – “Bã Mu tambayar ka” [Sũrar Ta-Ha 20:132, ma'anar Alƙur'ãni ta Gummi] dũkiya; Mu ne Muke azurta ka, kuma Munã ba ka. Kuma ãƙibar kirki a dũniya da Lãhira tanã ga mãsu taƙawa.",
    "backSentences": [
-    "– O Prophet – “And enjoin your family with prayer, and be patient upon it” [Ta-Ha 20:132, Gummi's translation of the meanings] – that is, upon performing it – “We do not ask you” [Ta-Ha 20:132, Gummi's translation of the meanings] any wealth; We are the ones who provide for you, and We give you.",
+    "O Prophet, “And enjoin your family with prayer, and be patient upon it” [Ta-Ha 20:132, Gummi's translation of the meanings] – that is, upon performing it – “We do not ask you” [Ta-Ha 20:132, Gummi's translation of the meanings] any wealth; We are the ones who provide for you, and We give you.",
     "And the good outcome in this world and the Hereafter is for the people of taqwa."
    ],
-   "backTranslation": "– O Prophet – “And enjoin your family with prayer, and be patient upon it” [Ta-Ha 20:132, Gummi's translation of the meanings] – that is, upon performing it – “We do not ask you” [Ta-Ha 20:132, Gummi's translation of the meanings] any wealth; We are the ones who provide for you, and We give you. And the good outcome in this world and the Hereafter is for the people of taqwa.",
+   "backTranslation": "O Prophet, “And enjoin your family with prayer, and be patient upon it” [Ta-Ha 20:132, Gummi's translation of the meanings] – that is, upon performing it – “We do not ask you” [Ta-Ha 20:132, Gummi's translation of the meanings] any wealth; We are the ones who provide for you, and We give you. And the good outcome in this world and the Hereafter is for the people of taqwa.",
    "glossaryTerms": [
     "m.akhirah",
     "m.dunya",
@@ -3193,13 +3285,13 @@
    "id": "quran:20:133",
    "ar": "وقال مكذبوك - أيها الرسول -: هلا تأتينا بعلامة من ربك تدلُّ على صدقك، أولم يأتهم هذا القرآن المصدق لما في الكتب السابقة من الحق؟",
    "sentences": [
-    "Kuma mãsu ƙaryatãwarka – yã kai Manzo – suka ce: Dõmin mẽ bã ya kãwo mana wata alãma daga Ubangijinka wadda take nũna gaskiyarka? Shin, kuma wannan Alƙur'ãni mai gaskatawa ga abin da yake a cikin littattafan da suka gabãta na gaskiya bai zo musu ba?"
+    "Kuma mãsu ƙaryatãwarka – yã kai Manzo – suka ce: Dõmin mẽ bã ka kãwo mana wata alãma daga Ubangijinka wadda take nũna gaskiyarka? Shin, kuma wannan Alƙur'ãni mai gaskatawa ga abin da yake a cikin littattafan da suka gabãta na gaskiya bai zo musu ba?"
    ],
-   "text": "Kuma mãsu ƙaryatãwarka – yã kai Manzo – suka ce: Dõmin mẽ bã ya kãwo mana wata alãma daga Ubangijinka wadda take nũna gaskiyarka? Shin, kuma wannan Alƙur'ãni mai gaskatawa ga abin da yake a cikin littattafan da suka gabãta na gaskiya bai zo musu ba?",
+   "text": "Kuma mãsu ƙaryatãwarka – yã kai Manzo – suka ce: Dõmin mẽ bã ka kãwo mana wata alãma daga Ubangijinka wadda take nũna gaskiyarka? Shin, kuma wannan Alƙur'ãni mai gaskatawa ga abin da yake a cikin littattafan da suka gabãta na gaskiya bai zo musu ba?",
    "backSentences": [
-    "And those who deny you, O Messenger, said: why does he not bring us a sign from your Lord that shows your truthfulness? And has this Quran, confirming what is in the former books of truth, not come to them?"
+    "And those who deny you, O Messenger, said: why do you not bring us a sign from your Lord that shows your truthfulness? And has this Quran, confirming what is in the former books of truth, not come to them?"
    ],
-   "backTranslation": "And those who deny you, O Messenger, said: why does he not bring us a sign from your Lord that shows your truthfulness? And has this Quran, confirming what is in the former books of truth, not come to them?",
+   "backTranslation": "And those who deny you, O Messenger, said: why do you not bring us a sign from your Lord that shows your truthfulness? And has this Quran, confirming what is in the former books of truth, not come to them?",
    "glossaryTerms": [
     "m.quran",
     "m.rabb",
@@ -3279,9 +3371,9 @@
    "id": "quran:20:135",
    "ar": "قل - أيها الرسول - لهؤلاء المشركين بالله: كل منا ومنكم منتظر دوائر الزمان، ولمن يكون النصر والفلاح، فانتظروا، فستعلمون: مَن أهل الطريق المستقيم، ومَن المهتدي للحق منا ومنكم؟",
    "sentences": [
-    "Ka ce – yã kai Manzo – wa waɗannan mushirikai da Allah: Kõwa daga cikinmu da kõwa daga cikinku yanã jiran jũyãwar zamãni, da wanda nasara da rabo zã su kasance a gare shi, sai ku yi jira, kuma zã ku san: wãne ne mai hanyar madaidaiciya, kuma wãne ne mai shiryuwa zuwa gaskiya daga cikinmu da daga cikinku?"
+    "Ka ce – yã kai Manzo – wa waɗannan mushirikai da Allah: Kõwa daga cikinmu da kõwa daga cikinku yanã jiran jũyãwar zãmani, da wanda nasara da rabo zã su kasance a gare shi, sai ku yi jira, kuma zã ku san: wãne ne mai hanya madaidaiciya, kuma wãne ne mai shiryuwa zuwa gaskiya daga cikinmu da daga cikinku?"
    ],
-   "text": "Ka ce – yã kai Manzo – wa waɗannan mushirikai da Allah: Kõwa daga cikinmu da kõwa daga cikinku yanã jiran jũyãwar zamãni, da wanda nasara da rabo zã su kasance a gare shi, sai ku yi jira, kuma zã ku san: wãne ne mai hanyar madaidaiciya, kuma wãne ne mai shiryuwa zuwa gaskiya daga cikinmu da daga cikinku?",
+   "text": "Ka ce – yã kai Manzo – wa waɗannan mushirikai da Allah: Kõwa daga cikinmu da kõwa daga cikinku yanã jiran jũyãwar zãmani, da wanda nasara da rabo zã su kasance a gare shi, sai ku yi jira, kuma zã ku san: wãne ne mai hanya madaidaiciya, kuma wãne ne mai shiryuwa zuwa gaskiya daga cikinmu da daga cikinku?",
    "backSentences": [
     "Say, O Messenger, to these who associate partners with Allah: each of us and each of you is awaiting the turns of time, and for whom victory and success will be, so wait, and you will know: who is on the straight way, and who is guided to the truth among us and among you?"
    ],
