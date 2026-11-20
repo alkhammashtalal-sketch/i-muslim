@@ -2426,6 +2426,8 @@
   "sources.sky-astronomy-engine.take": "Položaji Sunca i Mjeseca, mjesečeva mijena i zvjezdano vrijeme za nebo vašeg grada",
   "sources.sky-open-meteo.take": "Podaci o vremenu za vaše mjesto u „Izgledu vašeg dana“: oblaci, kiša i temperatura",
   "sources.sky-open-meteo.fetchedNote": "Najviše jednom na sat, sa zaokruženim položajem vašeg mjesta; čuva se na vašem uređaju; podaci se prilagođavaju za crtanje neba",
+  "sources.sky-cams.take": "Prašina pri tlu u „Izgledu vašeg dana“, putem Open-Meteo usluge kvaliteta zraka",
+  "sources.sky-cams.fetchedNote": "Najviše jednom na sat, sa zaokruženim položajem vašeg mjesta; čuva se na vašem uređaju; kad je ima mnogo, crta se kao prašina na nebu",
   "sources.art-cma-1924-746-1-b.take": "Pozadina dizajna kartica „Pozlata“ i „Zlatni listić“",
   "sources.art-cma-1924-746-1-a.take": "Pozadina dizajna kartica „Cvjetna pozlata“",
   "sources.art-alhambra-xlix.take": "Pozadina dizajna kartica „Zelidž“",

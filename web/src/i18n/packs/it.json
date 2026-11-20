@@ -2533,6 +2533,8 @@
   "sources.sky-astronomy-engine.take": "Le posizioni del Sole e della Luna, la fase lunare e il tempo siderale per il cielo della tua città",
   "sources.sky-open-meteo.take": "Dati meteo del tuo luogo in «L’aspetto della tua giornata»: nuvole, pioggia e temperatura",
   "sources.sky-open-meteo.fetchedNote": "Al massimo una volta all’ora, con la posizione del tuo luogo arrotondata; conservati sul tuo dispositivo; i loro dati sono adattati per disegnare il cielo",
+  "sources.sky-cams.take": "La polvere vicino al suolo in «L’aspetto della tua giornata», tramite il servizio di qualità dell’aria di Open-Meteo",
+  "sources.sky-cams.fetchedNote": "Al massimo una volta all’ora, con la posizione arrotondata del tuo luogo; conservato sul tuo dispositivo; quando è abbondante, disegnato come polvere nel cielo",
   "sources.art-cma-1924-746-1-b.take": "L’opera dietro i design delle schede “Miniatura” e “Foglia d’oro”",
   "sources.art-cma-1924-746-1-a.take": "L’opera dietro il design delle schede “Doratura floreale”",
   "sources.art-alhambra-xlix.take": "L’opera dietro il design delle schede “Zellige”",

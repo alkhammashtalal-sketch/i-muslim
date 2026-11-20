@@ -379,7 +379,7 @@ describe('the packages\' files and their sources', () => {
     expect(cdnFontUrl('v1', 604)).toBe('https://verses.quran.foundation/fonts/quran/hafs/v1/woff2/p604.woff2')
     expect(CDN_NAMES).toBe('https://verses.quran.foundation/fonts/quran/surah-names/v1/sura_names.woff2')
     const h = read('web/public/_headers')
-    expect(h).toContain("connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com;")
+    expect(h).toContain("connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com https://air-quality-api.open-meteo.com;")
     expect(h).toContain("font-src 'self';")
     expect(h).toMatch(/\/mushaf\/\*\n {2}Access-Control-Allow-Origin: \*/)
   })

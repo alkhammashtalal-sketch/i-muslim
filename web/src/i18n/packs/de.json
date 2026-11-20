@@ -2494,6 +2494,8 @@
   "sources.sky-astronomy-engine.take": "Die Positionen von Sonne und Mond, die Mondphase und die Sternzeit für den Himmel Ihrer Stadt",
   "sources.sky-open-meteo.take": "Wetterdaten für Ihren Ort in „Das Aussehen Ihres Tages“: Wolken, Regen und Temperatur",
   "sources.sky-open-meteo.fetchedNote": "Höchstens einmal pro Stunde, mit der gerundeten Position Ihres Ortes; auf Ihrem Gerät gespeichert; seine Daten werden zum Zeichnen des Himmels angepasst",
+  "sources.sky-cams.take": "Staub in Bodennähe in „Das Aussehen Ihres Tages“, über den Luftqualitätsdienst von Open-Meteo",
+  "sources.sky-cams.fetchedNote": "Höchstens einmal pro Stunde, mit der gerundeten Position Ihres Ortes; auf Ihrem Gerät gespeichert; bei viel Staub als Staub am Himmel gezeichnet",
   "sources.art-cma-1924-746-1-b.take": "Der Hintergrund der Kartendesigns „Illumination“ und „Blattgold“",
   "sources.art-cma-1924-746-1-a.take": "Der Hintergrund des Kartendesigns „Floraler Goldschmuck“",
   "sources.art-alhambra-xlix.take": "Der Hintergrund des Kartendesigns „Zellige“",

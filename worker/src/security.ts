@@ -17,7 +17,9 @@ const CSP = [
   // preview (Talal, 5 Nov 2026; web/src/quran/mushaf/cdn.ts). Fetched as bytes and loaded as FontFace from them, so
   // font-src stays 'self'.
   // The fourth: Open-Meteo, the sky's weather and temperature from the place's rounded position (sky-options-0072).
-  "connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com",
+  // The fifth: Open-Meteo's Air Quality API (CAMS dust near the surface) for the sky's dust look (add-on 0072-add229 §1.1;
+  // web/src/v2/home/sky/dust.ts).
+  "connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com https://air-quality-api.open-meteo.com",
   "manifest-src 'self'",
   "worker-src 'self'",
   "object-src 'none'",

@@ -6,10 +6,12 @@
 //   a day), and its data asks for a credit to CAMS (Copernicus) beside Open-Meteo.
 // - It is a second host: the app's CSP (connect-src) names api.open-meteo.com only, so turning this on also needs
 //   air-quality-api.open-meteo.com there, the credit on «المصادر والشكر», and docs/COMPONENTS.csv. Talal's word first.
-// While DUST_LOOK is false nothing here is called and nothing is fetched: the dust look is not shown.
+// Talal's word, 21 November 2026 00:03 (add-on 0072-add229 §1.1, answering decision 257(أ)): «تأثير الغبار في السماء
+// أضيفه ل 1.3». So DUST_LOOK is on, with air-quality-api.open-meteo.com in connect-src (web/public/_headers,
+// worker/src/security.ts, and the native builds from _headers), the CAMS credit on «المصادر والشكر», and COMPONENTS.csv.
 import { cacheStorage } from '../../../storage/device'
 
-export const DUST_LOOK = false
+export const DUST_LOOK = true
 export const AIR_QUALITY = 'https://air-quality-api.open-meteo.com/v1/air-quality'
 /** Dust near the surface from this much (µg/m³) draws the dust look: a proposal, about where visibility drops. */
 export const DUST_THRESHOLD = 200

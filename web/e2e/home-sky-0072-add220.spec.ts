@@ -29,7 +29,7 @@ const WX: Record<string, Wx> = {
   fog: { cloud: 100, precip: 0, code: 45, temp: 16 },
 }
 
-async function setup(page: Page, o: { at: string; wx?: Wx | 'after'; place?: object | null; look?: string; lang?: string; history?: string[] }) {
+async function setup(page: Page, o: { at: string; wx?: Wx | 'after'; dust?: number; place?: object | null; look?: string; lang?: string; history?: string[] }) {
   await page.clock.setFixedTime(new Date(o.at))
   const t0 = Date.parse(o.at) - 24 * 3600_000
   const time = Array.from({ length: 72 }, (_, i) => new Date(t0 + i * 3600_000).toISOString().slice(0, 13) + ':00')
@@ -45,6 +45,11 @@ async function setup(page: Page, o: { at: string; wx?: Wx | 'after'; place?: obj
   })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1|api\.open-meteo\.com)/, (r) => r.abort())
   await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
+  // the dust look (add229 §1.1): Open-Meteo's air quality (CAMS dust near the surface, µg/m³); registered last, so it
+  // answers before the abort above; with no `dust` it fails as before, and the sky is not dusty
+  await page.route('https://air-quality-api.open-meteo.com/**', (r) =>
+    o.dust == null ? r.abort() : r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ hourly: { time, dust: time.map(() => o.dust) } }) }),
+  )
   const place = o.place === undefined ? RIYADH : o.place
   await page.addInitScript(
     ([place, look, lang, history]) => {
@@ -146,6 +151,28 @@ const CASES: [string, keyof typeof AT, Wx | 'after'][] = [
   ['day-after', 'day', 'after'],
   ['night-rain', 'night', WX.rain],
 ]
+// the dust look (add229 §1.1, Talal 21 November 00:03): 600 µg/m³ near the surface, over a clear sky and over a few
+// clouds, at the day, the afternoon, Maghrib and night; the dark ink by day (DARK_INK), at 4.5:1 for the small text
+const DUST: [string, keyof typeof AT, Wx][] = [
+  ['day-dust', 'day', WX.clear],
+  ['day-dust-partly', 'day', WX.partly],
+  ['asr-dust', 'asr', WX.clear],
+  ['fajr-dust', 'fajr', WX.clear],
+  ['maghrib-dust', 'maghrib', WX.clear],
+  ['night-dust', 'night', WX.clear],
+]
+for (const [name, at, wx] of DUST)
+  test(`«السماء» ${name}: the dust look drawn, the date block at its contrast`, async ({ page }) => {
+    await setup(page, { at: AT[at], wx, dust: 600 })
+    await open(page)
+    await expect(page.locator('[data-testid=sky-weather-line]')).toBeVisible({ timeout: 15_000 })
+    await expect(page.locator('[data-testid=sky-full]')).toHaveAttribute('data-weather', 'dust', { timeout: 15_000 })
+    await page.waitForTimeout(400)
+    await shot(page, `sky-${name}`)
+    const rows = await contrast(page)
+    results[name] = rows
+    for (const r of rows) expect(r.worst, `${name}: «${r.t}» ${r.worst} < ${r.need}`).toBeGreaterThanOrEqual(r.need)
+  })
 for (const [name, at, wx] of CASES)
   test(`«السماء» ${name}: drawn, the date block over the veil, every line at its contrast`, async ({ page }) => {
     await setup(page, { at: AT[at], wx })

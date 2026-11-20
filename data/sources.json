@@ -1376,6 +1376,40 @@
    }
   },
   {
+   "id": "sky-cams",
+   "group": "tools",
+   "name": "Copernicus Atmosphere Monitoring Service (CAMS)",
+   "take": {
+    "ar": "الغبار قرب الأرض في «مظهر يومك»، عبر خدمة جودة الهواء من أوبن ميتيو",
+    "en": "Dust near the ground in «Your day’s look», through Open-Meteo’s air quality service",
+    "ur": "«آپ کے دن کی شکل» میں زمین کے قریب گرد و غبار، اوپن میٹیو کی ہوا کے معیار کی سروس کے ذریعے",
+    "id": "Debu di dekat permukaan tanah dalam «Tampilan hari Anda», melalui layanan kualitas udara Open-Meteo",
+    "ms": "Debu berhampiran permukaan tanah dalam «Rupa hari anda», melalui perkhidmatan kualiti udara Open-Meteo",
+    "tr": "«Gününüzün görünümü»nde yere yakın toz, Open-Meteo’nun hava kalitesi hizmeti aracılığıyla",
+    "fr": "La poussière près du sol dans «L’aspect de votre journée», via le service de qualité de l’air d’Open-Meteo",
+    "es": "El polvo cerca del suelo en «El aspecto de tu día», a través del servicio de calidad del aire de Open-Meteo",
+    "bn": "«আপনার দিনের রূপ»-এ মাটির কাছের ধূলিকণা, Open-Meteo-র বায়ুমান পরিষেবার মাধ্যমে",
+    "hi": "«आपके दिन का रूप» में ज़मीन के पास की धूल, Open-Meteo की वायु गुणवत्ता सेवा के ज़रिए"
+   },
+   "licence": {
+    "name": "Copernicus Licence",
+    "url": "https://object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/licenses/licence-to-use-copernicus-products/licence-to-use-copernicus-products_b4b9451f54cffa16ecef5c912c9cebd6979925a956e3fa677976e0cf198c2c18.pdf"
+   },
+   "site": "https://atmosphere.copernicus.eu/",
+   "fetchedNote": {
+    "ar": "كل ساعة على الأكثر، بموضع مكانك مقرّبًا، ويُحفظ على جهازك، ويُرسم غبارًا في السماء حين يكثر",
+    "en": "At most once an hour, with your place’s position, rounded; kept on your device; drawn as dust in the sky when there is much of it",
+    "ur": "زیادہ سے زیادہ ہر گھنٹے، آپ کی جگہ کے تقریبی مقام کے ساتھ؛ آپ کے آلے پر محفوظ؛ زیادہ ہو تو آسمان میں غبار کی صورت دکھایا جاتا ہے",
+    "id": "Paling sering sejam sekali, dengan posisi tempat Anda yang dibulatkan; disimpan di perangkat Anda; digambar sebagai debu di langit saat debunya banyak",
+    "ms": "Paling kerap sejam sekali, dengan kedudukan tempat anda yang dibundarkan; disimpan pada peranti anda; dilukis sebagai debu di langit apabila debunya banyak",
+    "tr": "En fazla saatte bir, bulunduğunuz yerin yuvarlanmış konumuyla; cihazınızda saklanır; toz yoğun olduğunda gökyüzünde toz olarak çizilir",
+    "fr": "Au plus une fois par heure, avec la position arrondie de votre lieu ; conservé sur votre appareil ; dessiné comme de la poussière dans le ciel quand elle est abondante",
+    "es": "Como mucho una vez por hora, con la posición redondeada de tu lugar; se guarda en tu dispositivo; se dibuja como polvo en el cielo cuando hay mucho",
+    "bn": "সর্বোচ্চ ঘণ্টায় একবার, আপনার স্থানের আনুমানিক অবস্থান দিয়ে; আপনার ডিভাইসে রাখা হয়; বেশি হলে আকাশে ধূলিরূপে আঁকা হয়",
+    "hi": "अधिकतम हर घंटे एक बार, आपकी जगह की अनुमानित स्थिति के साथ; आपके डिवाइस पर रखा जाता है; ज़्यादा होने पर आकाश में धूल के रूप में दिखाया जाता है"
+   }
+  },
+  {
    "id": "art-cma-1924-746-1-b",
    "group": "tools",
    "name": "Cleveland Museum of Art 1924.746.1.b",
