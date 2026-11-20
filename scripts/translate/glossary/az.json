@@ -1936,6 +1936,12 @@
    "translit": "Ibrāhīm",
    "render": "İbrahim",
    "back": "Ibrahim"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Yəqub",
+   "back": "Yaqub"
   }
  },
  "templates": {
