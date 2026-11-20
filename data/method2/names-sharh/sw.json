@@ -12512,7 +12512,7 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya22.html",
-      "tr": "Kisha alijisifu kwa elimu iliyoenea inayojumuisha, kwa yaliyofichika kwa viumbe na wanayoyashuhudia",
+      "tr": "Kisha akajieleza kwa sifa ya elimu iliyoenea inayojumuisha, kwa yaliyofichika kwa viumbe na wanayoyashuhudia",
       "quotes": []
      },
      "back": "Al-ʿĀlim knows the unseen and the witnessed: what is hidden from people and what they see.",
@@ -12521,7 +12521,12 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
-     "translatorBack": "Al-ʿĀlim knows the unseen and the witnessed: what is hidden from people and what they see."
+     "translatorBack": "Al-ʿĀlim knows the unseen and the witnessed: what is hidden from people and what they see.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «alijisifu» could read «He boasted»: «akajieleza kwa sifa» (as 44.meaning.0, the same text)"
+     }
     },
     {
      "id": "name-44.easy.1",
@@ -25405,12 +25410,13 @@
      "url": "https://shamela.ws/book/10090/30#p2",
      "tr": "Majina haya matukufu ni miongoni mwa majina yanayokabiliana ambayo haipasi kumsifu Mwenyezi Mungu kwayo ila kila moja pamoja na jingine, kwa sababu ukamilifu kamili unatokana na kukutana kwa sifa mbili, basi Yeye ndiye Al-Qābid wa riziki, roho na nafsi, na Al-Bāsit wa riziki, rehema na mioyo",
      "quotes": [],
-     "back": "These noble names are among the opposing names by which Allah must be praised only each one with the other, because absolute perfection comes from the combination of the two attributes, so He is Al-Qābid of provisions, spirits and souls, and Al-Bāsit of provisions, mercy and hearts",
+     "back": "These noble names are among the paired opposite names by which Allah should be praised only each with the other, because absolute perfection is in the meeting of the two attributes; so He is Al-Qābid of provisions, spirits and souls, and Al-Bāsit of provisions, mercy and hearts",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "These noble names are among the opposing names by which Allah must be praised only each one with the other, because absolute perfection comes from the combination of the two attributes, so He is Al-Qābid of provisions, spirits and souls, and Al-Bāsit of provisions, mercy and hearts"
     },
     {
      "id": "name-91.meaning.1",
@@ -25424,12 +25430,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/8290",
      "tr": "Yaani: kwamba Mwenyezi Mungu - Aliyetukuka - ndiye anayeshusha bei za vitu na kuzipandisha, na Yeye ndiye anayebana riziki kwa amtakaye na kuipanua kwa amtakaye",
      "quotes": [],
-     "back": "That is: that Allah - the Exalted - is the One who makes things cheap and makes them dear, and He is the One who tightens provision for whom He wills and expands it for whom He wills",
+     "back": "That is: Allah, the Exalted, is the One who makes things cheap and makes them dear, and He is the One who straitens provision for whom He wills and widens it for whom He wills",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "That is: that Allah - the Exalted - is the One who makes things cheap and makes them dear, and He is the One who tightens provision for whom He wills and expands it for whom He wills"
     },
     {
      "id": "name-91.easy.0",
@@ -25452,12 +25459,13 @@
       "tr": "Ambayo haipasi kumsifu Mwenyezi Mungu kwayo ila kila moja pamoja na jingine kwa sababu ukamilifu kamili unatokana na kukutana kwa sifa mbili",
       "quotes": []
      },
-     "back": "Al-Qābid Al-Bāsit are two names mentioned together, because perfection is in the combination of the two attributes.",
+     "back": "Al-Qābid Al-Bāsit are two names mentioned together, because perfection is in the meeting of the two attributes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Qābid Al-Bāsit are two names mentioned together, because perfection is in the combination of the two attributes."
     },
     {
      "id": "name-91.easy.1",
@@ -25480,12 +25488,13 @@
       "tr": "Na Yeye ndiye anayembana riziki amtakaye na kumpanulia amtakaye",
       "quotes": []
      },
-     "back": "So Allah tightens provision for whom He wills and expands it for whom He wills, by His wisdom.",
+     "back": "So Allah straitens provision for whom He wills and widens it for whom He wills, by His wisdom.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So Allah tightens provision for whom He wills and expands it for whom He wills, by His wisdom."
     },
     {
      "id": "name-91.easy.2",
@@ -25497,7 +25506,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Basi akikupanulia mshukuru kwa ulimi wako, moyo wako na kitendo chako, na akikubania jua kwamba ana hekima katika hilo.",
+     "tr": "Basi akikupanulia mshukuru kwa ulimi wako, moyo wako na kitendo chako, na akikubania riziki jua kwamba ana hekima katika hilo.",
      "quotes": [],
      "basis": {
       "ar": "فعلى العبد أن يعترف بحكمة الله، كما عليه أن يعترف بفضله ويشكره بلسانه وجنانه وأركانه.",
@@ -25508,12 +25517,18 @@
       "tr": "Basi inampasa mja akiri hekima ya Mwenyezi Mungu, kama inavyompasa akiri fadhila yake na kumshukuru kwa ulimi wake, moyo wake na viungo vyake.",
       "quotes": []
      },
-     "back": "So if He expands for you, thank Him with your tongue, your heart and your deed, and if He tightens, know that He has wisdom in that.",
+     "back": "So if He widens for you, thank Him with your tongue, your heart and your deeds, and if He straitens your provision, know that He has wisdom in that.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So if He expands for you, thank Him with your tongue, your heart and your deed, and if He tightens, know that He has wisdom in that.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «akikubania» (if He constricts you) for «ضيّق», the provision: «akikubania riziki»"
+     }
     },
     {
      "id": "name-91.deep.1",
@@ -25527,12 +25542,13 @@
      "url": "https://shamela.ws/book/10090/31#p2",
      "tr": "Na mambo haya yote ni kufuatia uadilifu wake, hekima yake na kusifiwa kwake",
      "quotes": [],
-     "back": "And all these matters follow from His justice, His wisdom and His being praised",
+     "back": "And all these matters follow His justice, His wisdom and His praiseworthiness",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And all these matters follow from His justice, His wisdom and His being praised"
     },
     {
      "id": "name-91.deep.2",
@@ -25546,12 +25562,13 @@
      "url": "https://shamela.ws/book/10090/31#p4",
      "tr": "Na hili linamwajibishia mja kusimamia tawhidi ya Mwenyezi Mungu, na kumtegemea Mola wake Mlezi katika kupata anachokipenda, na ajitahidi kutenda sababu zenye manufaa kwani hizo ndizo mahali pa hekima ya Mwenyezi Mungu",
      "quotes": [],
-     "back": "And this obliges the servant to uphold the tawhīd of Allah, and to rely on his Lord in obtaining what he loves, and to strive in taking the beneficial means for they are the place of the wisdom of Allah",
+     "back": "And this obliges the servant to uphold the oneness of Allah, to rely on his Lord in attaining what he loves, and to strive in doing the beneficial means, for they are the place of Allah's wisdom",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And this obliges the servant to uphold the tawhīd of Allah, and to rely on his Lord in obtaining what he loves, and to strive in taking the beneficial means for they are the place of the wisdom of Allah"
     },
     {
      "id": "name-91.deep.3",
@@ -25565,12 +25582,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/8290",
      "tr": "Al-Bāsit na Ar-Razzāq ni miongoni mwa majina ya Mwenyezi Mungu - Aliyetukuka - na Mwenyezi Mungu anasifiwa kwa kukunja na kukunjua.",
      "quotes": [],
-     "back": "Al-Bāsit and Ar-Razzāq are among the names of Allah - the Exalted - and Allah is described by contracting and expanding.",
+     "back": "Al-Bāsit and Ar-Razzāq are among the names of Allah, the Exalted, and Allah is described by withholding and extending.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Bāsit and Ar-Razzāq are among the names of Allah - the Exalted - and Allah is described by contracting and expanding."
     },
     {
      "id": "name-91.deep.5",
@@ -25592,12 +25610,18 @@
        "span": true
       }
      ],
-     "back": "«And Allah contracts and expands», that is: He expands provision for whom He wills and tightens it for whom He wills; so all disposal is in His two hands and the course of affairs returns to Him, so withholding does not expand provision, and spending does not tighten it",
+     "back": "«And Allah withholds and extends», that is: He widens provision for whom He wills and straitens it for whom He wills; so all disposal is in His two hands and the course of matters returns to Him; so holding back does not widen provision, and spending does not straiten it",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "«And Allah contracts and expands», that is: He expands provision for whom He wills and tightens it for whom He wills; so all disposal is in His two hands and the course of affairs returns to Him, so withholding does not expand provision, and spending does not tighten it",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «بيديه» stays literal, «katika mikono yake miwili» (in His two hands), as the scholar says it, not explained away"
+     }
     },
     {
      "id": "name-91.deep.6",
@@ -25617,15 +25641,21 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya245.html",
-      "tr": "Basi kuzuia hakupanui riziki, na kutoa hakuibani, na pamoja na hayo kutoa hakupotei kwa wahusika wake",
+      "tr": "Basi kuzuia hakupanui riziki, na kutoa hakuibani, na pamoja na hayo kutoa hakupotei kwa wanaotoa",
       "quotes": []
      },
-     "back": "So the one who spends in the way of Allah does not fear poverty; for withholding does not expand provision, and spending does not tighten it.",
+     "back": "So whoever spends in the way of Allah does not fear poverty; for holding back does not widen provision, and spending does not straiten it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So the one who spends in the way of Allah does not fear poverty; for withholding does not expand provision, and spending does not tighten it.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «kwa wahusika wake» (its people) left «على أهله» unclear: the spenders, «kwa wanaotoa» (as it)"
+     }
     },
     {
      "id": "name-91.deep.7",
@@ -25648,12 +25678,13 @@
       "tr": "Na kumtegemea Mola wake Mlezi katika kupata anachokipenda, na ajitahidi kutenda sababu zenye manufaa kwani hizo ndizo mahali pa hekima ya Mwenyezi Mungu",
       "quotes": []
      },
-     "back": "And the servant takes the beneficial means, and relies on his Lord for his provision.",
+     "back": "And the servant takes up the beneficial means, and relies on his Lord for his provision.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And the servant takes the beneficial means, and relies on his Lord for his provision."
     },
     {
      "id": "name-91.deep.8",
@@ -25675,11 +25706,12 @@
        "span": true
       }
      ],
+     "back": "And part of the completeness of their being most beautiful is that He is called upon only by them; that is why He said: «so call upon Him by them». And this covers the supplication of worship and the supplication of asking; so He is called upon in every need by the name that suits that need",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     }
    ]
   },
@@ -25700,12 +25732,13 @@
      "url": "https://shamela.ws/book/10090/115#p3",
      "tr": "Al-Muqaddim na Al-Muʾakhkhir ni miongoni mwa majina yake mazuri kabisa yanayooana na kukabiliana, ambayo hayatajwi moja peke yake kwa Mwenyezi Mungu ila likiambatana na jingine, kwani ukamilifu uko katika kukutana kwao; basi Yeye - Aliyetukuka - ni Al-Muqaddim kwa amtakaye na Al-Muʾakhkhir kwa amtakaye kwa hekima yake",
      "quotes": [],
-     "back": "Al-Muqaddim and Al-Muʾakhkhir are among His most beautiful names that are paired and opposing, of which one is not applied alone to Allah except joined with the other, for perfection is in their combination; so He - the Exalted - is Al-Muqaddim for whom He wills and Al-Muʾakhkhir for whom He wills by His wisdom",
+     "back": "Al-Muqaddim and Al-Muʾakhkhir are among His paired, opposite most beautiful names, of which one is not applied to Allah alone but joined to the other, for perfection is in their meeting; so He, the Exalted, is Al-Muqaddim for whom He wills and Al-Muʾakhkhir for whom He wills, by His wisdom",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Muqaddim and Al-Muʾakhkhir are among His most beautiful names that are paired and opposing, of which one is not applied alone to Allah except joined with the other, for perfection is in their combination; so He - the Exalted - is Al-Muqaddim for whom He wills and Al-Muʾakhkhir for whom He wills by His wisdom"
     },
     {
      "id": "name-92.meaning.1",
@@ -25717,7 +25750,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 5483",
      "url": "https://hadeethenc.com/ar/browse/hadith/5483",
-     "tr": "«wewe ndiye muwahishaji na wewe ndiye mcheleweshaji», unamtanguliza umtakaye miongoni mwa viumbe wako kwenye rehema yako kwa kumwezesha kwa unayoyaridhia, na wewe unamchelewesha umtakaye kwa hilo kwa kumwacha, basi hakuna wa kutanguliza ulichokichelewesha, wala hakuna wa kuchelewesha ulichokitanguliza katika mambo",
+     "tr": "«wewe ndiye muwahishaji na wewe ndiye mcheleweshaji», unamtanguliza umtakaye miongoni mwa viumbe wako kwenye rehema yako kwa kumwezesha kwa unayoyaridhia, na Wewe unamchelewesha umtakaye kutokana na hilo kwa kumwacha, basi hakuna wa kutanguliza ulichokichelewesha, wala hakuna wa kuchelewesha ulichokitanguliza katika mambo",
      "quotes": [
       {
        "kind": "human",
@@ -25726,12 +25759,18 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "«you are the One who hastens and you are the One who delays», You advance whom You will of Your creation toward Your mercy by enabling him to what You are pleased with, and You delay whom You will from that by forsaking him, so there is none to advance what You delayed, nor any to delay what You advanced of matters",
+     "back": "«You are the One who brings forward and You are the One who puts back»; You bring forward whom You will of Your creatures to Your mercy by enabling him to what pleases You, and You put back whom You will from that by forsaking him; so none can bring forward what You put back, nor put back what You bring forward of matters",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "«you are the One who hastens and you are the One who delays», You advance whom You will of Your creation toward Your mercy by enabling him to what You are pleased with, and You delay whom You will from that by forsaking him, so there is none to advance what You delayed, nor any to delay what You advanced of matters",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «kwa hilo» (by that) for «عن ذلك» (from that): «kutokana na hilo»; «Wewe» capitalised in our words as everywhere else. «أنت المقدم وأنت المؤخر» from HadeethEnc's Swahili of 5483 (ALSO), human text first"
+     }
     },
     {
      "id": "name-92.easy.0",
@@ -25754,12 +25793,13 @@
       "tr": "Basi Yeye - Aliyetukuka - ni Al-Muqaddim kwa amtakaye na Al-Muʾakhkhir kwa amtakaye kwa hekima yake",
       "quotes": []
      },
-     "back": "Al-Muqaddim Al-Muʾakhkhir are two names mentioned together: Allah advances whom He wills and delays whom He wills by His wisdom.",
+     "back": "Al-Muqaddim Al-Muʾakhkhir are two names mentioned together: Allah brings forward whom He wills and puts back whom He wills, by His wisdom.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Muqaddim Al-Muʾakhkhir are two names mentioned together: Allah advances whom He wills and delays whom He wills by His wisdom."
     },
     {
      "id": "name-92.easy.1",
@@ -25779,15 +25819,21 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص238",
       "url": "https://shamela.ws/book/10090/115#p4",
-      "tr": "Na kutanguliza huku huwa kwa kikoni (kawnī) kama kutanguliza baadhi ya viumbe juu ya wengine na kuchelewesha baadhi yao, na kama kutanguliza sababu juu ya yaliyosababishwa nazo",
+      "tr": "Na kutanguliza huku huwa kwa kiuumbaji (kawnī) kama kutanguliza baadhi ya viumbe juu ya wengine na kuchelewesha baadhi yao, na kama kutanguliza sababu juu ya yaliyosababishwa nazo",
       "quotes": []
      },
-     "back": "And of advancing there is what is in creation, like advancing the causes before their results.",
+     "back": "And among the bringing forward is what is in creation, such as putting causes before their results.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And of advancing there is what is in creation, like advancing the causes before their results.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «kikoni» is no Swahili word for «كونيا» (rule 3 of #148): «kiuumbaji (kawnī)»"
+     }
     },
     {
      "id": "name-92.easy.2",
@@ -25810,12 +25856,13 @@
       "tr": "Na huwa kisheria kama alivyowafadhilisha manabii juu ya viumbe, na akawafadhilisha baadhi yao juu ya wengine, na akawafadhilisha baadhi ya waja wake juu ya wengine, na akawatanguliza katika elimu, imani, kitendo na tabia",
       "quotes": []
      },
-     "back": "And of it there is what is in religion, like preferring the prophets, and advancing some servants in knowledge, faith and deed.",
+     "back": "And among it is what is in religion, such as preferring the prophets, and bringing some servants forward in knowledge, faith and deeds.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And of it there is what is in religion, like preferring the prophets, and advancing some servants in knowledge, faith and deed."
     },
     {
      "id": "name-92.deep.1",
@@ -25829,12 +25876,13 @@
      "url": "https://shamela.ws/book/10090/115#p5",
      "tr": "Na yote haya ni kufuatia hekima yake",
      "quotes": [],
-     "back": "And all this follows from His wisdom",
+     "back": "And all this follows His wisdom",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And all this follows from His wisdom"
     },
     {
      "id": "name-92.deep.2",
@@ -25846,14 +25894,20 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 5471",
      "url": "https://hadeethenc.com/ar/browse/hadith/5471",
-     "tr": "Kuomba msamaha baada ya utiifu kunaonyesha kwamba mja anapaswa kuwa kwa Mwenyezi Mungu si kwa kitendo chake, basi asidanganyike kwa alichotenda.",
+     "tr": "Kuomba msamaha baada ya utiifu kunaonyesha kwamba mja anapaswa kumtegemea Mwenyezi Mungu, si kitendo chake, basi asidanganyike kwa alichotenda.",
      "quotes": [],
-     "back": "Seeking forgiveness after obedience indicates that the servant should be by Allah and not by his deed, so he should not be deceived by what he did.",
+     "back": "Asking forgiveness after obedience shows that the servant should rely on Allah, not on his deed, so let him not be deluded by what he did.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Seeking forgiveness after obedience indicates that the servant should be by Allah and not by his deed, so he should not be deceived by what he did.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «kuwa kwa Mwenyezi Mungu si kwa kitendo chake» (to be with Allah, not with his deed) did not say «بالله لا بعمله», relying on Allah: «kumtegemea Mwenyezi Mungu, si kitendo chake» (as it)"
+     }
     },
     {
      "id": "name-92.deep.3",
@@ -25875,12 +25929,13 @@
        "span": true
       }
      ],
-     "back": "Allah - Glorified - raises whom He wills and lowers whom He wills, «He is not questioned about what He does».",
+     "back": "Allah, glory be to Him, raises whom He wills and lowers whom He wills, «He is not questioned about what He does».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Allah - Glorified - raises whom He wills and lowers whom He wills, «He is not questioned about what He does»."
     },
     {
      "id": "name-92.deep.4",
@@ -25894,12 +25949,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/5483",
      "tr": "Mwenyezi Mungu - Aliyetukuka - anamjua mwanadamu kuliko nafsi yake mwenyewe, basi inampasa akabidhi jambo lake kwa Mwenyezi Mungu; kwa sababu huenda akakosea naye hajui.",
      "quotes": [],
-     "back": "Allah - the Exalted - knows the human being better than he knows himself, so he must entrust his affair to Allah; because he may err without knowing.",
+     "back": "Allah, the Exalted, knows man better than he knows himself, so he should entrust his affair to Allah; because he may err without knowing.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Allah - the Exalted - knows the human being better than he knows himself, so he must entrust his affair to Allah; because he may err without knowing."
     },
     {
      "id": "name-92.deep.5",
@@ -25922,12 +25978,13 @@
       "tr": "Mwenyezi Mungu - Aliyetukuka - anamjua mwanadamu kuliko nafsi yake mwenyewe, basi inampasa akabidhi jambo lake kwa Mwenyezi Mungu",
       "quotes": []
      },
-     "back": "So if a good thing is delayed from you, ask Allah, and entrust your affair to Him, for He knows you better than yourself.",
+     "back": "So if some good is delayed for you, ask Allah, and entrust your affair to Him, for He knows you better than you know yourself.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So if a good thing is delayed from you, ask Allah, and entrust your affair to Him, for He knows you better than yourself."
     },
     {
      "id": "name-92.deep.7",
@@ -25941,12 +25998,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/5471",
      "tr": "Kupendekezwa kujikurubisha kwa Mwenyezi Mungu kwa dua hii kati ya tashahhud na salamu.",
      "quotes": [],
-     "back": "The recommendation to draw near to Allah by this supplication between the tashahhud and the salām.",
+     "back": "It is recommended to draw near to Allah with this supplication between the tashahhud and the salam.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "The recommendation to draw near to Allah by this supplication between the tashahhud and the salām."
     },
     {
      "id": "name-92.deep.8",
@@ -25968,11 +26026,12 @@
        "span": true
       }
      ],
+     "back": "And part of the completeness of their being most beautiful is that He is called upon only by them; that is why He said: «so call upon Him by them». And this covers the supplication of worship and the supplication of asking; so He is called upon in every need by the name that suits that need",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     }
    ]
   },
@@ -26004,12 +26063,18 @@
        }
       }
      ],
-     "back": "So He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You give and none can give what You withhold», so all interests and benefits are sought from Him, and desire for them is directed to Him, and He is the One who gives them to whom He wills and withholds them from whom He wills by His wisdom and His mercy",
+     "back": "So He is Al-Muʿtī, Al-Māniʿ: «لا مانع لما أعطى، ولا معطي لما منع» (English beside: none can withhold what You give and none can give what You withhold), so all benefits and good things are sought from Him, and to Him one turns in desire for them, and He is the One who gives them to whom He wills and withholds them from whom He wills by His wisdom and His mercy",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You give and none can give what You withhold», so all interests and benefits are sought from Him, and desire for them is directed to Him, and He is the One who gives them to whom He wills and withholds them from whom He wills by His wisdom and His mercy",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (point 2): HadeethEnc's Swahili of 65102 gives the words only in transliteration («laa maania limaa a'twaita…»), and 10924 (ALSO) has no Swahili, so the Arabic stands with HadeethEnc's English beside (#135 (ب)). The Arabic quote is the scholar's own third person, which our «Yeye» runs into without a frame; the English beside is HadeethEnc's translation of the hadith, verbatim and labelled, so its «You» is the hadith's own address and stays"
+     }
     },
     {
      "id": "name-93.meaning.1",
@@ -26023,12 +26088,13 @@
      "url": "https://shamela.ws/book/10090/109#p4",
      "tr": "Al-Muʿtī, Al-Māniʿ haya ni miongoni mwa majina yanayokabiliana ambayo haipasi kumsifu Mwenyezi Mungu kwayo ila kila moja miongoni mwao pamoja na jingine, kwa sababu ukamilifu kamili unatokana na kukutana kwa sifa mbili",
      "quotes": [],
-     "back": "Al-Muʿtī, Al-Māniʿ are among the opposing names by which Allah must be praised only each one of them with the other, because absolute perfection comes from the combination of the two attributes",
+     "back": "Al-Muʿtī, Al-Māniʿ: these are among the opposite names by which Allah should be praised only each with the other, because absolute perfection is in the meeting of the two attributes",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Muʿtī, Al-Māniʿ are among the opposing names by which Allah must be praised only each one of them with the other, because absolute perfection comes from the combination of the two attributes"
     },
     {
      "id": "name-93.meaning.2",
@@ -26046,8 +26112,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
     {
      "id": "name-93.easy.0",
@@ -26092,12 +26159,18 @@
        }
       ]
      },
-     "back": "Al-Muʿtī «none can withhold what You give and none can give what You withhold».",
+     "back": "Al-Muʿtī: «لا مانع لما أعطى، ولا معطي لما منع» (English beside).",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Muʿtī «none can withhold what You give and none can give what You withhold».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: 65102, the Arabic with HadeethEnc's English (as 93.meaning.0)"
+     }
     },
     {
      "id": "name-93.easy.1",
@@ -26120,12 +26193,13 @@
       "tr": "Basi maslahi yote na manufaa yote hutafutwa kutoka kwake, na kwake hupelekwa matamanio juu yake",
       "quotes": []
      },
-     "back": "So all benefits are sought from Him, and desire for them is directed to Him.",
+     "back": "So all benefits are sought from Him, and to Him one turns in desire for them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So all benefits are sought from Him, and desire for them is directed to Him."
     },
     {
      "id": "name-93.easy.2",
@@ -26148,12 +26222,13 @@
       "tr": "Naye ndiye anayezitoa kwa amtakaye na kuzizuia kwa amtakaye kwa hekima yake na rehema yake",
       "quotes": []
      },
-     "back": "And He gives whom He wills and withholds from whom He wills by His wisdom and His mercy.",
+     "back": "And He gives to whom He wills and withholds from whom He wills, by His wisdom and His mercy.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And He gives whom He wills and withholds from whom He wills by His wisdom and His mercy."
     },
     {
      "id": "name-93.deep.0",
@@ -26188,12 +26263,18 @@
        }
       }
      ],
-     "back": "And He - the Exalted - is Al-Māniʿ, Al-Muʿtī, so «none can give what You withhold» «none can withhold what You give»",
+     "back": "And He, the Exalted, is Al-Māniʿ, Al-Muʿtī, so «لا معطي لما منع» «ولا مانع لما أعطى» (English beside)",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And He - the Exalted - is Al-Māniʿ, Al-Muʿtī, so «none can give what You withhold» «none can withhold what You give»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: 65102, the Arabic with HadeethEnc's English (as 93.meaning.0); the second Arabic quote opens with its own «و»"
+     }
     },
     {
      "id": "name-93.deep.1",
@@ -26216,12 +26297,13 @@
       "tr": "Al-Muʿtī, Al-Māniʿ haya ni miongoni mwa majina yanayokabiliana ambayo haipasi kumsifu Mwenyezi Mungu kwayo ila kila moja miongoni mwao pamoja na jingine, kwa sababu ukamilifu kamili unatokana na kukutana kwa sifa mbili",
       "quotes": []
      },
-     "back": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposing names, and perfection is in their combination.",
+     "back": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposite names, and perfection is in their meeting.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposing names, and perfection is in their combination."
     },
     {
      "id": "name-93.deep.2",
@@ -26239,8 +26321,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So the servant must acknowledge the wisdom of Allah, as he must acknowledge His bounty and thank Him with his tongue, his heart and his limbs."
     },
     {
      "id": "name-93.deep.3",
@@ -26262,11 +26345,12 @@
        "span": true
       }
      ],
+     "back": "«Indeed You are the Bestower», that is: vast in gifts and endowments, abundant in kindness, whose generosity has covered all creatures.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     },
     {
      "id": "name-93.deep.4",
@@ -26278,13 +26362,19 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص220",
      "url": "https://shamela.ws/book/10090/92#p3",
-     "tr": "Na katika ukamilifu wa utajiri wake na ukarimu wake ni kwamba anawaamuru waja wake wamwombe, na anawaahidi kujibu maombi yao, na kuwasaidia kwa yote waliyoyakusudia, na huwapa katika fadhila yake walichokiomba na wasichokiomba",
+     "tr": "Na katika ukamilifu wa kujitosheleza kwake na ukarimu wake ni kwamba anawaamuru waja wake wamwombe, na anawaahidi kujibu maombi yao, na kuwasaidia kwa yote waliyoyakusudia, na huwapa katika fadhila yake walichokiomba na wasichokiomba",
      "quotes": [],
+     "back": "And part of the perfection of His self-sufficiency and His generosity is that He commands His servants to call on Him, promises to answer their prayers and help them in all they intend, and gives them of His bounty what they asked and what they did not ask",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «utajiri» (wealth) for «غناه»: «kujitosheleza» (as 51.deep.1, the same text)"
+     }
     },
     {
      "id": "name-93.deep.5",
@@ -26306,11 +26396,12 @@
        "span": true
       }
      ],
+     "back": "And part of the completeness of their being most beautiful is that He is called upon only by them; that is why He said: «so call upon Him by them». And this covers the supplication of worship and the supplication of asking; so He is called upon in every need by the name that suits that need",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     }
    ]
   },
@@ -26335,8 +26426,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
     {
      "id": "name-94.meaning.1",
@@ -26348,14 +26440,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص173",
      "url": "https://shamela.ws/book/10090/33#p2",
-     "tr": "Basi Yeye ndiye Mawlā wa mazuri, mwenye ihsani ya daima, mwenye zawadi pana",
+     "tr": "Basi Yeye ndiye mtoaji wa mazuri, mwenye ihsani ya daima, mwenye zawadi pana",
      "quotes": [],
-     "back": "So He is the Mawlā of the beautiful, of constant beneficence, of vast gifts",
+     "back": "So He is the Bestower of good, ever doing good, of vast endowments",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So He is the Mawlā of the beautiful, of constant beneficence, of vast gifts",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «Mawlā wa mazuri» read «مولي» as «مولى» (the Protector); «مولي الجميل» is the Bestower of good: «mtoaji wa mazuri», as 13.meaning.1 and 20.meaning.0 render the same words"
+     }
     },
     {
      "id": "name-94.meaning.2",
@@ -26367,13 +26465,19 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص173",
      "url": "https://shamela.ws/book/10090/33#p2",
-     "tr": "Sifa yake Al-Barr, na athari za sifa hii ni neema zote za dhahiri na za ndani",
+     "tr": "Sifa yake ni wema (al-birr), na athari za sifa hii ni neema zote za dhahiri na za ndani",
      "quotes": [],
+     "back": "His attribute is goodness (al-birr), and the effects of this attribute are all blessings, outward and inward",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «وصفه البر» is His attribute al-birr, not the Name (as 20.meaning.1)"
+     }
     },
     {
      "id": "name-94.easy.0",
@@ -26393,15 +26497,21 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص173",
       "url": "https://shamela.ws/book/10090/33#p2",
-      "tr": "Basi Yeye ndiye Mawlā wa mazuri, mwenye ihsani ya daima, mwenye zawadi pana",
+      "tr": "Basi Yeye ndiye mtoaji wa mazuri, mwenye ihsani ya daima, mwenye zawadi pana",
       "quotes": []
      },
-     "back": "Al-Mannān is of constant beneficence, abundant in giving.",
+     "back": "Al-Mannān is ever doing good, abundant in giving.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Mannān is of constant beneficence, abundant in giving.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «mtoaji wa mazuri» (as 94.meaning.1)"
+     }
     },
     {
      "id": "name-94.easy.1",
@@ -26424,12 +26534,13 @@
       "tr": "Kwa hivyo hakuna kiumbe kinachojitosheleza bila ihsani yake na wema wake hata kwa kupepesa jicho",
       "quotes": []
      },
-     "back": "And every blessing the servants have is from His bounty, and no one is independent of His beneficence.",
+     "back": "And every blessing the servants have is from His bounty, and no one can do without His kindness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And every blessing the servants have is from His bounty, and no one is independent of His beneficence."
     },
     {
      "id": "name-94.easy.2",
@@ -26452,12 +26563,13 @@
       "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr",
       "quotes": []
      },
-     "back": "And Ibn Uthaymin counted it among the names established by the Sunna.",
+     "back": "And Ibn Uthaymin counted it among the names established by the Sunnah.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And Ibn Uthaymin counted it among the names established by the Sunna."
     },
     {
      "id": "name-94.deep.0",
@@ -26471,12 +26583,13 @@
      "url": "https://shamela.ws/book/10090/20#p3",
      "tr": "Na katika makubwa aliyowakirimia ni kuwafahamisha majina yake mazuri kabisa na sifa zake za juu",
      "quotes": [],
-     "back": "And among the greatest of what He has been generous with them is making Himself known to them by His most beautiful names and His highest attributes",
+     "back": "And among the greatest things He has bestowed on them is making Himself known to them by His most beautiful names and His highest attributes",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And among the greatest of what He has been generous with them is making Himself known to them by His most beautiful names and His highest attributes"
     },
     {
      "id": "name-94.deep.1",
@@ -26490,11 +26603,12 @@
      "url": "https://shamela.ws/book/10090/34#p1",
      "tr": "Na rehema hii ya pekee ambayo manabii na wafuasi wao huiomba, inahitaji kuwezeshwa kwenye imani na elimu na matendo na kutengemaa kwa hali zote",
      "quotes": [],
+     "back": "And this particular mercy which the prophets and their followers ask for entails being enabled to faith, knowledge and deeds, and the setting right of all states",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     },
     {
      "id": "name-94.deep.2",
@@ -26508,12 +26622,13 @@
      "url": "https://shamela.ws/book/10090/92#p3",
      "tr": "Na huwapa katika fadhila yake waliyomwomba na wasiyomwomba",
      "quotes": [],
-     "back": "And He gives them of His bounty what they asked and what they did not ask",
+     "back": "And He gives them of His bounty what they asked Him and what they did not ask Him",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And He gives them of His bounty what they asked and what they did not ask"
     },
     {
      "id": "name-94.deep.3",
@@ -26525,7 +26640,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص190",
      "url": "https://shamela.ws/book/10090/55#p5",
-     "tr": "Basi kuhusu waja: «neema yoyote mliyo nayo inatoka kwa Mwenyezi Mungu», wala hakuna anayeondoa maovu ila Yeye, basi anastahili wamshukuru nyakati zote",
+     "tr": "Basi, kwa maneno ya Aya, «neema yoyote mliyo nayo inatoka kwa Mwenyezi Mungu», wala hakuna anayeondoa maovu ila Yeye, basi anastahili waja wamsifu nyakati zote",
      "quotes": [
       {
        "kind": "human",
@@ -26535,12 +26650,18 @@
        "span": true
       }
      ],
-     "back": "So as for the servants: «whatever blessing you have is from Allah», and none removes evils except Him, so He deserves that they praise Him at all times",
+     "back": "So, in the words of the ayah, «whatever blessing you have is from Allah», and none removes evils but He, so He deserves that the servants praise Him at all times",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So as for the servants: «whatever blessing you have is from Allah», and none removes evils except Him, so He deserves that they praise Him at all times",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «kuhusu waja:» before 16:53's «you»: «kwa maneno ya Aya» (as 29.deep.1, the same text); «يحمدوه» is praise, «wamsifu», not «wamshukuru» (thank)"
+     }
     },
     {
      "id": "name-94.deep.4",
@@ -26562,11 +26683,12 @@
        "span": true
       }
      ],
+     "back": "And part of the completeness of their being most beautiful is that He is called upon only by them; that is why He said: «so call upon Him by them». And this covers the supplication of worship and the supplication of asking; so He is called upon in every need by the name that suits that need",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     }
    ]
   },
@@ -26608,12 +26730,18 @@
        }
       }
      ],
-     "back": "«He is One», that is: Allah is one, He has no partner, «He loves odd numbers», that is: He prefers it in deeds and many acts of obedience",
+     "back": "«وهو وتر» (English beside: He is One), that is: Allah is One, without partner, «يحب الوتر» (English beside: He loves odd numbers), that is: He prefers it in deeds and in many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "«He is One», that is: Allah is one, He has no partner, «He loves odd numbers», that is: He prefers it in deeds and many acts of obedience",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وهو وتر» and «يحب الوتر» are 10416's words (decisions 166, 169), with no Swahili in HadeethEnc and no Swahili ALSO (11271 has none): the Arabic with HadeethEnc's English"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -26631,8 +26759,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
     {
      "id": "name-95.easy.0",
@@ -26655,12 +26784,13 @@
       "tr": "Yaani: Mwenyezi Mungu ni mmoja hana mshirika",
       "quotes": []
      },
-     "back": "Al-Witr is the One who has no partner.",
+     "back": "Al-Witr is Al-Wāhid, who has no partner.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Witr is the One who has no partner."
     },
     {
      "id": "name-95.easy.1",
@@ -26705,12 +26835,13 @@
        }
       ]
      },
-     "back": "And «He loves odd numbers» in many deeds and acts of obedience.",
+     "back": "And «يحب الوتر» (English beside: He loves odd numbers) in many deeds and acts of obedience.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And «He loves odd numbers» in many deeds and acts of obedience."
     },
     {
      "id": "name-95.easy.2",
@@ -26733,12 +26864,13 @@
       "tr": "Na katika hadithi hii kuna kuthibitisha majina haya, wala hamna ndani yake kukanusha mengine zaidi yake",
       "quotes": []
      },
-     "back": "And Allah has many names besides the ninety-nine, and the hadith does not negate what exceeds them.",
+     "back": "And Allah has many names besides the ninety-nine, and the hadith does not deny what exceeds them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And Allah has many names besides the ninety-nine, and the hadith does not negate what exceeds them."
     },
     {
      "id": "name-95.deep.1",
@@ -26752,12 +26884,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
      "tr": "Na kinachokusudiwa kwa kuhifadhi ni kusoma kwa moyo, na ikasemwa: maana yake ni kuyaamini, na kuyatendea kazi, na utiifu kwa maana ya kila jina miongoni mwake, na kumwomba Mwenyezi Mungu - Aliyetukuka - kwayo",
      "quotes": [],
-     "back": "And what is meant by memorizing is reciting by heart, and it was said: its meaning is believing in them, acting by them, and obedience according to the meaning of each name among them, and supplicating Allah - the Exalted - by them",
+     "back": "And what is meant by preserving is reciting by heart, and it was said: its meaning is believing in them, acting by them, obeying the meaning of each name among them, and calling on Allah, the Exalted, by them",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And what is meant by memorizing is reciting by heart, and it was said: its meaning is believing in them, acting by them, and obedience according to the meaning of each name among them, and supplicating Allah - the Exalted - by them"
     },
     {
      "id": "name-95.deep.2",
@@ -26771,11 +26904,12 @@
      "url": "https://shamela.ws/book/10090/23#p3",
      "tr": "Basi ni wajibu kwa waja kumpwekesha (tawhīd) kwa itikadi, kauli na kitendo, kwa kukiri ukamilifu wake kamili, na upweke wake katika Umoja, na kumpwekesha kwa aina za ibada",
      "quotes": [],
+     "back": "So the servants must single Him out (tawhid) in belief, word and deed, by acknowledging His absolute perfection, His uniqueness in oneness, and singling Him out with all kinds of worship",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     },
     {
      "id": "name-95.deep.3",
@@ -26789,12 +26923,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
      "tr": "Witr, nayo ni idadi isiyo ya jozi, imependelewa katika matendo na utiifu mwingi.",
      "quotes": [],
-     "back": "Witr, which is the odd number, is preferred in deeds and many acts of obedience.",
+     "back": "Witr, which is the odd number, is preferred in deeds and in many acts of obedience.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Witr, which is the odd number, is preferred in deeds and many acts of obedience."
     },
     {
      "id": "name-95.deep.4",
@@ -26816,11 +26951,12 @@
        "span": true
       }
      ],
+     "back": "And part of the completeness of their being most beautiful is that He is called upon only by them; that is why He said: «so call upon Him by them». And this covers the supplication of worship and the supplication of asking; so He is called upon in every need by the name that suits that need",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     }
    ]
   },
@@ -26852,11 +26988,17 @@
        }
       }
      ],
+     "back": "That is: among the names of Allah, the Exalted, are Al-Hayiyy, As-Sittīr; so He, glory be to Him, «يحب الحياء والستر» (English beside: He loves modesty and concealment)",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: 8292, the Arabic with HadeethEnc's English (#135 (ب))"
+     }
     },
     {
      "id": "name-96.meaning.1",
@@ -26877,12 +27019,13 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "And He is Al-Hayiyy, As-Sittīr: He loves people of modesty and concealment, «and whoever conceals a Muslim, Allah will conceal him in this world and the Hereafter»",
+     "back": "And He is Al-Hayiyy, As-Sittīr: He loves the people of modesty and covering, «and whoever covers a Muslim, Allah will cover him in this world and the Hereafter»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And He is Al-Hayiyy, As-Sittīr: He loves people of modesty and concealment, «and whoever conceals a Muslim, Allah will conceal him in this world and the Hereafter»"
     },
     {
      "id": "name-96.easy.0",
@@ -26905,12 +27048,13 @@
       "tr": "Basi humsitiri kwa sababu za usitiri azimiminazo kwake, na humsamehe, na humfutia dhambi",
       "quotes": []
      },
-     "back": "As-Sittīr conceals His servants and loves concealment.",
+     "back": "As-Sittīr covers His servants and loves covering.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "As-Sittīr conceals His servants and loves concealment."
     },
     {
      "id": "name-96.easy.1",
@@ -26947,12 +27091,13 @@
        }
       ]
      },
-     "back": "«and whoever conceals a Muslim, Allah will conceal him in this world and the Hereafter».",
+     "back": "«And whoever covers a Muslim, Allah will cover him in this world and the Hereafter».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "«and whoever conceals a Muslim, Allah will conceal him in this world and the Hereafter»."
     },
     {
      "id": "name-96.easy.2",
@@ -26972,15 +27117,21 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص193",
       "url": "https://shamela.ws/book/10090/58#p4",
-      "tr": "Na kwa sababu hiyo hapendi kutoka kwa mja wake akitenda maasi kuyatangaza, bali humtubia katika yaliyo kati yake naye wala hayaonyeshi kwa watu",
+      "tr": "Na kwa sababu hiyo huchukia mja wake akitenda maasi ayatangaze, bali amtubie katika yaliyo kati yake naye wala asiyaonyeshe kwa watu",
       "quotes": []
      },
-     "back": "So when a Muslim errs, he repents to Allah in what is between him and Him, and does not expose himself.",
+     "back": "So when the Muslim errs, he repents to Allah in what is between him and Him, and does not expose himself.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So when a Muslim errs, he repents to Allah in what is between him and Him, and does not expose himself.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «hapendi» (He does not love) for «يكره» put the negation of love for His dislike (#162: the attribute is not explained away): «huchukia»"
+     }
     },
     {
      "id": "name-96.deep.1",
@@ -26994,12 +27145,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/8292",
      "tr": "Basi haimpasi Muislamu kufunua uchi wake mbele ya watu anapooga, bali ni wajibu kwake ajisitiri",
      "quotes": [],
-     "back": "So it is not for a Muslim to uncover his private parts before people when he bathes, rather it is obligatory for him to cover himself",
+     "back": "So a Muslim should not uncover his nakedness before people when he bathes; rather he must cover himself",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So it is not for a Muslim to uncover his private parts before people when he bathes, rather it is obligatory for him to cover himself"
     },
     {
      "id": "name-96.deep.2",
@@ -27020,12 +27172,18 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "And that among the people He hates most is the one who spent the night disobedient, and Allah conceals him, «he wakes in the morning and removes the screen of Allah»",
+     "back": "And among the people most hateful to Him is one who spends the night in disobedience while Allah covers him, «then in the morning he removes the cover of Allah»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And that among the people He hates most is the one who spent the night disobedient, and Allah conceals him, «he wakes in the morning and removes the screen of Allah»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «أمقت» is «anaowachukia zaidi» (whom He hates most), as #162 rules; 3756's span is HadeethEnc's own Swahili"
+     }
     },
     {
      "id": "name-96.deep.3",
@@ -27039,11 +27197,12 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/8292",
      "tr": "Al-Hayiyy na As-Sittīr ni miongoni mwa majina mazuri kabisa.",
      "quotes": [],
+     "back": "Al-Hayiyy and As-Sittīr are among the most beautiful names.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     },
     {
      "id": "name-96.deep.4",
@@ -27057,12 +27216,13 @@
      "url": "https://shamela.ws/book/8874/20#p3",
      "tr": "Haya ndiyo tuliyoyachagua kwa kufuatilia: majina themanini na moja katika kitabu cha Mwenyezi Mungu - Aliyetukuka, na majina kumi na manane katika sunna ya Mtume wa Mwenyezi Mungu, rehema na amani ziwe juu yake",
      "quotes": [],
-     "back": "This is what we chose by tracing: eighty-one names in the Book of Allah - the Exalted, and eighteen names in the sunna of the Messenger of Allah, peace and blessings be upon him",
+     "back": "This is what we have chosen by tracing: eighty-one names in the Book of Allah, the Exalted, and eighteen names in the Sunnah of the Messenger of Allah, peace and blessings be upon him",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "This is what we chose by tracing: eighty-one names in the Book of Allah - the Exalted, and eighteen names in the sunna of the Messenger of Allah, peace and blessings be upon him"
     },
     {
      "id": "name-96.deep.5",
@@ -27074,7 +27234,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Na As-Sittīr hayumo katika orodha ya Ibn Uthaymin aliyoihesabu, na imethibiti kwa hadithi sahihi.",
+     "tr": "Na As-Sittīr halimo katika orodha ya Ibn Uthaymin aliyoihesabu, na limethibiti kwa hadithi sahihi.",
      "quotes": [],
      "basis": {
       "ar": "هذا ما اخترناه بالتتبع: واحد وثمانون اسما في كتاب الله تعالى، وثمانية عشر اسما في سنة رسول الله صلى الله عليه وسلم",
@@ -27085,12 +27245,18 @@
       "tr": "Haya ndiyo tuliyoyachagua kwa kufuatilia: majina themanini na moja katika kitabu cha Mwenyezi Mungu - Aliyetukuka, na majina kumi na manane katika sunna ya Mtume wa Mwenyezi Mungu, rehema na amani ziwe juu yake",
       "quotes": []
      },
-     "back": "And As-Sittīr is not in the list of Ibn Uthaymin that he counted, and it is established by a sound hadith.",
+     "back": "And As-Sittīr is not in Ibn Uthaymin's list that he counted, and it is established by an authentic hadith.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And As-Sittīr is not in the list of Ibn Uthaymin that he counted, and it is established by a sound hadith.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «hayumo … imethibiti» took a person's class and no subject for the name: «halimo … limethibiti» (jina)"
+     }
     },
     {
      "id": "name-96.deep.6",
@@ -27112,11 +27278,12 @@
        "span": true
       }
      ],
+     "back": "And part of the completeness of their being most beautiful is that He is called upon only by them; that is why He said: «so call upon Him by them». And this covers the supplication of worship and the supplication of asking; so He is called upon in every need by the name that suits that need",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     }
    ]
   },
@@ -27135,7 +27302,7 @@
      "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
      "ref": "ص16",
      "url": "https://shamela.ws/book/8874/20#p3",
-     "tr": "Na ingawa tuna kusitasita katika kuingiza (Al-Hafiyy), kwa sababu limekuja likiwa limefungwa tu katika kauli yake - Aliyetukuka - kuhusu Ibrahim: ﴿«Hakika Yeye ananihurumia sana»﴾",
+     "tr": "Na ingawa tuna kusitasita katika kuingiza (Al-Hafiyy), kwa sababu limekuja likiwa limefungamanishwa tu katika kauli yake - Aliyetukuka - kuhusu Ibrahim: «Hakika Yeye ananihurumia sana»",
      "quotes": [
       {
        "kind": "human",
@@ -27145,12 +27312,18 @@
        "span": true
       }
      ],
-     "back": "And although we hesitate in including (Al-Hafiyy), because it came only restricted in His saying - the Exalted - about Ibrahim: ﴿«Indeed, He is very merciful to me»﴾",
+     "back": "And though we have hesitation in including (Al-Hafiyy), because it came only qualified, in His saying, the Exalted, about Ibrahim: «Indeed He is ever gracious to me»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And although we hesitate in including (Al-Hafiyy), because it came only restricted in His saying - the Exalted - about Ibrahim: ﴿«Indeed, He is very merciful to me»﴾",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (point 3, 19:47): «ananihurumia sana» is Rowwad's for «حفيا», and it is the sense the scholar gives at once («رحيما رءوفا بحالي»), so the span says the run; the Arabic «﴿ ﴾» kept around our « » are taken out (none of the file's quotes has them), and «limefungwa» (closed) for «مقيدا» (qualified) is «limefungamanishwa»"
+     }
     },
     {
      "id": "name-97.meaning.1",
@@ -27172,12 +27345,13 @@
        "span": true
       }
      ],
-     "back": "«Indeed, He is very merciful to me», that is: merciful, compassionate about my state, caring for me",
+     "back": "«Indeed He is ever gracious to me», that is: merciful, kind towards my state, caring for me",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "«Indeed, He is very merciful to me», that is: merciful, compassionate about my state, caring for me"
     },
     {
      "id": "name-97.easy.0",
@@ -27189,7 +27363,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Hafiyy ni Ar-Rahīm, Ar-Raʾūf kwa mja wake, mwenye kumjali.",
+     "tr": "Al-Hafiyy ni mwenye rehema, mpole kwa mja wake, mwenye kumjali.",
      "quotes": [],
      "basis": {
       "ar": "أي: رحيما رءوفا بحالي، معتنيا بي",
@@ -27200,12 +27374,18 @@
       "tr": "Yaani: mwenye rehema, mpole kuhusu hali yangu, mwenye kunijali",
       "quotes": []
      },
-     "back": "Al-Hafiyy is Ar-Rahīm, Ar-Raʾūf to His servant, caring for him.",
+     "back": "Al-Hafiyy is merciful and kind to His servant, caring for him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Hafiyy is Ar-Rahīm, Ar-Raʾūf to His servant, caring for him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «الرحيم الرؤوف بعبده» describe Him here (as the basis says), not the Names Ar-Rahīm and Ar-Raʾūf (as it)"
+     }
     },
     {
      "id": "name-97.easy.1",
@@ -27228,12 +27408,13 @@
       "tr": "Yaani: sitaacha kukuombea kwa Mwenyezi Mungu uongofu na msamaha, kwa kwamba akuongoze kwa Uislamu ambao kwao hupatikana msamaha",
       "quotes": []
      },
-     "back": "Ibrahim, peace be upon him, said it while promising his father to supplicate Allah for him for guidance and forgiveness.",
+     "back": "Ibrahim, peace be upon him, said it while promising his father to ask Allah for guidance and forgiveness for him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Ibrahim, peace be upon him, said it while promising his father to supplicate Allah for him for guidance and forgiveness."
     },
     {
      "id": "name-97.easy.2",
@@ -27245,7 +27426,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Na Ibn Uthaymin ameliingiza katika majina kwa kusitasita, kwa sababu limekuja likiwa limefungwa katika aya hii.",
+     "tr": "Na Ibn Uthaymin ameliingiza katika majina kwa kusitasita, kwa sababu limekuja likiwa limefungamanishwa katika aya hii.",
      "quotes": [],
      "basis": {
       "ar": "وإن كان عندنا تردد في إدخال (الحفي)، لأنه إنما ورد مقيدًا",
@@ -27253,15 +27434,21 @@
       "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
       "ref": "ص16",
       "url": "https://shamela.ws/book/8874/20#p3",
-      "tr": "Na ingawa tuna kusitasita katika kuingiza (Al-Hafiyy), kwa sababu limekuja likiwa limefungwa tu",
+      "tr": "Na ingawa tuna kusitasita katika kuingiza (Al-Hafiyy), kwa sababu limekuja likiwa limefungamanishwa tu",
       "quotes": []
      },
-     "back": "And Ibn Uthaymin included it among the names with hesitation, because it came restricted in this verse.",
+     "back": "And Ibn Uthaymin counted it among the names with hesitation, because it came qualified in this ayah.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And Ibn Uthaymin included it among the names with hesitation, because it came restricted in this verse.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis: «limefungamanishwa» for «مقيدا» (as 97.meaning.0)"
+     }
     },
     {
      "id": "name-97.deep.1",
@@ -27275,12 +27462,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya47.html",
      "tr": "Basi al-Khalīl akamjibu jibu la waja wa Ar-Rahmān wakati wa kuhutubiwa na wajinga, wala hakumtukana, bali alisubiri, wala hakumlipa baba yake kwa asiyoyapenda",
      "quotes": [],
-     "back": "So al-Khalīl answered him with the answer of the servants of Ar-Rahmān when addressed by the ignorant, and did not insult him, but was patient, and did not repay his father with what he dislikes",
+     "back": "So al-Khalil answered him with the answer of the servants of Ar-Rahmān when the ignorant address them; he did not insult him, but was patient, and did not meet his father with what he dislikes",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So al-Khalīl answered him with the answer of the servants of Ar-Rahmān when addressed by the ignorant, and did not insult him, but was patient, and did not repay his father with what he dislikes",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «الخليل» is Ibrahim's epithet (COMMON_PERSON), «al-Khalīl», not a scholar"
+     }
     },
     {
      "id": "name-97.deep.2",
@@ -27294,12 +27487,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya47.html",
      "tr": "Na Mwenyezi Mungu ametuamuru kufuata mila ya Ibrahim; basi katika kufuata mila yake ni kushika njia yake katika kulingania kwa Mwenyezi Mungu, kwa njia ya elimu, hekima, upole na wepesi",
      "quotes": [],
-     "back": "And Allah commanded us to follow the creed of Ibrahim; so part of following his creed is to take his way in calling to Allah, by the way of knowledge, wisdom, gentleness and ease",
+     "back": "And Allah has commanded us to follow the way of Ibrahim; so part of following his way is walking his path in calling to Allah, by the way of knowledge, wisdom, gentleness and ease",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And Allah commanded us to follow the creed of Ibrahim; so part of following his creed is to take his way in calling to Allah, by the way of knowledge, wisdom, gentleness and ease"
     },
     {
      "id": "name-97.deep.3",
@@ -27322,12 +27516,13 @@
       "tr": "Na subira juu ya yale yanayompata mlinganiaji ya maudhi ya viumbe kwa kauli na kitendo, na kuyapokea hayo kwa kuachilia na kusamehe, bali kwa wema wa kauli na wa kitendo",
       "quotes": []
      },
-     "back": "So part of the effect of this name is that the believer meet people's harm with patience and pardon, indeed with goodness in word and deed.",
+     "back": "So among the effects of this name is that the believer meets people's harm with patience and pardon, and even with kindness in word and deed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So part of the effect of this name is that the believer meet people's harm with patience and pardon, indeed with goodness in word and deed."
     },
     {
      "id": "name-97.deep.4",
@@ -27349,11 +27544,12 @@
        "span": true
       }
      ],
+     "back": "And part of the completeness of their being most beautiful is that He is called upon only by them; that is why He said: «so call upon Him by them». And this covers the supplication of worship and the supplication of asking; so He is called upon in every need by the name that suits that need",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     }
    ]
   },
@@ -27374,12 +27570,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6326",
      "tr": "Basi katika majina yake - Aliyetukuka - ni Al-Muhsin, yaani Mwenye kutoa fadhila, Mneemeshaji, Mwenye rehema, Mwenye huruma; basi Yeye - Aliyetakasika - hupenda kutoa fadhila, kuneemesha, rehema na huruma katika kila kitu",
      "quotes": [],
-     "back": "So among His names - the Exalted - is Al-Muhsin, that is the Bestower of bounty, the Bestower of favors, the Merciful, the Compassionate; so He - Glorified - loves bestowing bounty, favoring, mercy and compassion in everything",
+     "back": "So among His names, the Exalted, is Al-Muhsin, that is, the Bestower of favour, the Giver of blessings, the Merciful, the Compassionate; so He, glory be to Him, loves favour, blessing, mercy and compassion in everything",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So among His names - the Exalted - is Al-Muhsin, that is the Bestower of bounty, the Bestower of favors, the Merciful, the Compassionate; so He - Glorified - loves bestowing bounty, favoring, mercy and compassion in everything"
     },
     {
      "id": "name-98.meaning.1",
@@ -27391,14 +27588,20 @@
      "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
      "ref": "ص16",
      "url": "https://shamela.ws/book/8874/20#p3",
-     "tr": "Na vivyo hivyo (Al-Muhsin) kwa sababu hatukuwapata wapokezi wake katika at-Tabarani, na Shaykh al-Islam ameutaja miongoni mwa majina",
+     "tr": "Na vivyo hivyo (Al-Muhsin) kwa sababu hatukuwapata wapokezi wake katika al-Tabarani, na Shaykh al-Islam amelitaja miongoni mwa majina",
      "quotes": [],
-     "back": "And likewise (Al-Muhsin) because we did not find its narrators in at-Tabarani, and Shaykh al-Islam mentioned it among the names",
+     "back": "And likewise (Al-Muhsin), because we did not find its narrators in al-Tabarani, and Shaykh al-Islam mentioned it among the names",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And likewise (Al-Muhsin) because we did not find its narrators in at-Tabarani, and Shaykh al-Islam mentioned it among the names",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «al-Tabarani» (not «at-Tabarani») and «Shaykh al-Islam» as the glossary now writes them (name.tabarani, the render of c.tabarani, and name.shaykhalislam added); «ameutaja» did not agree with the name: «amelitaja»"
+     }
     },
     {
      "id": "name-98.easy.0",
@@ -27410,7 +27613,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Muhsin ndiye mwenye kutoa fadhila, mwenye kuneemesha viumbe wake, Ar-Rahīm kwao.",
+     "tr": "Al-Muhsin ndiye mwenye kutoa fadhila, mwenye kuneemesha viumbe wake, mwenye rehema kwao.",
      "quotes": [],
      "basis": {
       "ar": "فمن أسمائه تعالى المحسن، أي المتفضِّل المنعم الرحيم الرؤوف",
@@ -27421,12 +27624,18 @@
       "tr": "Basi katika majina yake - Aliyetukuka - ni Al-Muhsin, yaani Mwenye kutoa fadhila, Mneemeshaji, Mwenye rehema, Mwenye huruma",
       "quotes": []
      },
-     "back": "Al-Muhsin is the Bestower of bounty, the Bestower of favors upon His creation, Ar-Rahīm to them.",
+     "back": "Al-Muhsin is the One who bestows favour, who blesses His creatures, merciful to them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Muhsin is the Bestower of bounty, the Bestower of favors upon His creation, Ar-Rahīm to them.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «الرحيم بهم» describes Him here, not the Name Ar-Rahīm (as 97.easy.0)"
+     }
     },
     {
      "id": "name-98.easy.1",
@@ -27449,12 +27658,13 @@
       "tr": "Vivyo hivyo mnapochinja wanyama, ni wajibu kwenu kuchinja kwa uzuri kwa kumstarehesha mchinjwa na kunoa kisu",
       "quotes": []
      },
-     "back": "And He - Glorified - loves excellence in everything, even in slaughtering an animal: by giving ease to the slaughtered animal and sharpening the knife.",
+     "back": "And He, glory be to Him, loves excellence in everything, even in slaughtering an animal: by giving the animal ease and sharpening the knife.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And He - Glorified - loves excellence in everything, even in slaughtering an animal: by giving ease to the slaughtered animal and sharpening the knife."
     },
     {
      "id": "name-98.easy.2",
@@ -27477,12 +27687,13 @@
       "tr": "Inapasa ihsani kwa viumbe wote na upole kwao na huruma juu yao.",
       "quotes": []
      },
-     "back": "So the Muslim does good to people, and is gentle with them, and perfects his work.",
+     "back": "So the Muslim does good to people, is gentle with them, and does his work with excellence.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So the Muslim does good to people, and is gentle with them, and perfects his work."
     },
     {
      "id": "name-98.deep.1",
@@ -27500,8 +27711,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Muhsin is among the most beautiful names."
     },
     {
      "id": "name-98.deep.2",
@@ -27513,14 +27725,20 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 6326",
      "url": "https://hadeethenc.com/ar/browse/hadith/6326",
-     "tr": "Ni wajibu ukamilifu katika kazi zote, lakini kila moja kwa kiasi chake.",
+     "tr": "Ni wajibu kukamilisha kazi zote, lakini kila moja kwa kiasi chake.",
      "quotes": [],
-     "back": "Perfection in all deeds is obligatory, but each according to its measure.",
+     "back": "It is obligatory to perfect all works, but each according to its measure.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Perfection in all deeds is obligatory, but each according to its measure.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «Ni wajibu ukamilifu katika kazi zote» had no verb: «Ni wajibu kukamilisha»"
+     }
     },
     {
      "id": "name-98.deep.3",
@@ -27534,12 +27752,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6326",
      "tr": "Inapasa ihsani kwa viumbe wote na upole kwao na huruma juu yao.",
      "quotes": [],
-     "back": "Excellence toward all creatures is due, and gentleness toward them and compassion for them.",
+     "back": "One should do good to all creatures, be gentle with them and have compassion on them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Excellence toward all creatures is due, and gentleness toward them and compassion for them."
     },
     {
      "id": "name-98.deep.4",
@@ -27561,11 +27780,12 @@
        "span": true
       }
      ],
+     "back": "And part of the completeness of their being most beautiful is that He is called upon only by them; that is why He said: «so call upon Him by them». And this covers the supplication of worship and the supplication of asking; so He is called upon in every need by the name that suits that need",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     }
    ]
   },
@@ -27597,12 +27817,18 @@
        }
       }
      ],
-     "back": "So He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You give and none can give what You withhold», so all interests and benefits are sought from Him, and desire for them is directed to Him, and He is the One who gives them to whom He wills and withholds them from whom He wills by His wisdom and His mercy",
+     "back": "So He is Al-Muʿtī, Al-Māniʿ: «لا مانع لما أعطى، ولا معطي لما منع» (English beside), so all benefits and good things are sought from Him, and to Him one turns in desire for them, and He is the One who gives them to whom He wills and withholds them from whom He wills by His wisdom and His mercy",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You give and none can give what You withhold», so all interests and benefits are sought from Him, and desire for them is directed to Him, and He is the One who gives them to whom He wills and withholds them from whom He wills by His wisdom and His mercy",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: 65102, the Arabic with HadeethEnc's English (as 93.meaning.0)"
+     }
     },
     {
      "id": "name-99.meaning.1",
@@ -27637,12 +27863,18 @@
        }
       }
      ],
-     "back": "And He - the Exalted - is Al-Māniʿ, Al-Muʿtī, so «none can give what You withhold» «none can withhold what You give»",
+     "back": "And He, the Exalted, is Al-Māniʿ, Al-Muʿtī, so «لا معطي لما منع» «ولا مانع لما أعطى» (English beside)",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And He - the Exalted - is Al-Māniʿ, Al-Muʿtī, so «none can give what You withhold» «none can withhold what You give»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: as 93.deep.0"
+     }
     },
     {
      "id": "name-99.meaning.2",
@@ -27667,12 +27899,18 @@
        }
       }
      ],
-     "back": "He - the Exalted - informs that what He willed came to be, and what He did not will did not come to be, and that He «none can withhold what You give and none can give what You withhold»",
+     "back": "He, the Exalted, tells that what He willed was, and what He did not will was not, and that He: «لا مانع لما أعطى، ولا معطي لما منع» (English beside)",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "He - the Exalted - informs that what He willed came to be, and what He did not will did not come to be, and that He «none can withhold what You give and none can give what You withhold»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: the Arabic quote is the scholar's own third person, which our «Yeye» runs into; the English beside is HadeethEnc's of 65102, its «You» the hadith's own (as 93.meaning.0)"
+     }
     },
     {
      "id": "name-99.easy.0",
@@ -27695,12 +27933,13 @@
       "tr": "Naye ndiye anayezitoa kwa amtakaye na kuzizuia kwa amtakaye kwa hekima yake na rehema yake",
       "quotes": []
      },
-     "back": "Al-Māniʿ withholds from whom He wills by His wisdom and His mercy, as He gives whom He wills.",
+     "back": "Al-Māniʿ withholds from whom He wills by His wisdom and His mercy, as He gives to whom He wills.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Al-Māniʿ withholds from whom He wills by His wisdom and His mercy, as He gives whom He wills."
     },
     {
      "id": "name-99.easy.1",
@@ -27744,12 +27983,13 @@
        }
       ]
      },
-     "back": "And what Allah has withheld, no one is able to give.",
+     "back": "And what Allah withholds, no one can give.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And what Allah has withheld, no one is able to give."
     },
     {
      "id": "name-99.easy.2",
@@ -27761,7 +28001,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Basi moyo hushikamana na Mwenyezi Mungu peke yake, hivyo hakuombwi wala hatarajiwi wala hakuogopwi ila Yeye.",
+     "tr": "Basi moyo hushikamana na Mwenyezi Mungu peke yake, hivyo haombwi wala hatarajiwi wala haogopwi yeyote ila Yeye.",
      "quotes": [],
      "basis": {
       "ar": "فهذا يوجب التعلق باللّه تعالى، والافتقار إليه من جميع الوجوه، وأن لا يدعى إلا هو، ولا يخاف ويرجى، إلا هو",
@@ -27772,12 +28012,18 @@
       "tr": "Basi hili linawajibisha kushikamana na Mwenyezi Mungu - Aliyetukuka - na kumhitajia kwa kila upande, na kwamba asiombwe ila Yeye, wala asiogopwe na kutarajiwa ila Yeye",
       "quotes": []
      },
-     "back": "So the heart attaches to Allah alone, so none is supplicated, nor hoped in, nor feared except Him.",
+     "back": "So the heart attaches itself to Allah alone, so none is called upon, hoped in or feared but He.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So the heart attaches to Allah alone, so none is supplicated, nor hoped in, nor feared except Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «hakuombwi … hatarajiwi … hakuogopwi» mixed the impersonal «ku-» with a person: «haombwi … hatarajiwi … haogopwi yeyote»"
+     }
     },
     {
      "id": "name-99.deep.0",
@@ -27791,12 +28037,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya2.html",
      "tr": "Kisha akataja upekee wake - Aliyetukuka - katika uendeshaji, kutoa na kunyima",
      "quotes": [],
-     "back": "Then He mentioned His uniqueness - the Exalted - in management, giving and withholding",
+     "back": "Then He mentioned His being alone, the Exalted, in management, giving and withholding",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "Then He mentioned His uniqueness - the Exalted - in management, giving and withholding"
     },
     {
      "id": "name-99.deep.1",
@@ -27819,12 +28066,13 @@
       "tr": "Al-Muʿtī, Al-Māniʿ haya ni miongoni mwa majina yanayokabiliana ambayo haipasi kumsifu Mwenyezi Mungu kwayo ila kila moja miongoni mwao pamoja na jingine, kwa sababu ukamilifu kamili unatokana na kukutana kwa sifa mbili",
       "quotes": []
      },
-     "back": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposing names, and perfection is in their combination.",
+     "back": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposite names, and perfection is in their meeting.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And as-Sa'di mentions that Al-Muʿtī and Al-Māniʿ are among the opposing names, and perfection is in their combination."
     },
     {
      "id": "name-99.deep.2",
@@ -27838,12 +28086,13 @@
      "url": "https://shamela.ws/book/10090/31#p2",
      "tr": "Na mambo haya yote ni kufuatia uadilifu wake, hekima yake na kusifiwa kwake, kwani ana hekima katika kumshusha amshushaye, na kumdhalilisha, na kumnyima, na hakuna hoja kwa yeyote juu ya Mwenyezi Mungu, kama alivyo na fadhila fiche juu ya yule aliyemuinua na kumpa na kumkunjulia mema.",
      "quotes": [],
-     "back": "And all these matters follow from His justice, His wisdom and His being praised, for He has wisdom in lowering whom He lowers, humbling him, and depriving him, and no one has a proof against Allah, as He has hidden bounty over the one He raised and gave and expanded goodness for.",
+     "back": "And all these matters follow His justice, His wisdom and His praiseworthiness, for He has wisdom in lowering whom He lowers, humbling him and depriving him, and no one has an argument against Allah, as He has hidden bounty upon whom He raised, gave and for whom He extends good things.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And all these matters follow from His justice, His wisdom and His being praised, for He has wisdom in lowering whom He lowers, humbling him, and depriving him, and no one has a proof against Allah, as He has hidden bounty over the one He raised and gave and expanded goodness for."
     },
     {
      "id": "name-99.deep.3",
@@ -27868,12 +28117,18 @@
        }
       }
      ],
-     "back": "«none can give what You withhold», that is: none to give the one You wanted to deprive of giving, by Your wisdom and Your justice",
+     "back": "«ولا معطي لما منعت» (English beside: none can give what You withhold), that is: none can give to whom You willed to deprive of giving, by Your wisdom and Your justice",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "«none can give what You withhold», that is: none to give the one You wanted to deprive of giving, by Your wisdom and Your justice",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: 65102, the Arabic with HadeethEnc's English; here the scholar's own words are the second person, as the English"
+     }
     },
     {
      "id": "name-99.deep.4",
@@ -27887,12 +28142,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/65102",
      "tr": "Na alichokikadiria Mwenyezi Mungu cha kutoa au kunyima hakuna anayekirudisha.",
      "quotes": [],
-     "back": "And what Allah has decreed of giving or withholding, none can repel it.",
+     "back": "And what Allah has decreed of giving or withholding, none can turn it back.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And what Allah has decreed of giving or withholding, none can repel it."
     },
     {
      "id": "name-99.deep.5",
@@ -27910,8 +28166,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "So the servant must acknowledge the wisdom of Allah, as he must acknowledge His bounty and thank Him with his tongue, his heart and his limbs."
     },
     {
      "id": "name-99.deep.6",
@@ -27925,12 +28182,13 @@
      "url": "https://shamela.ws/book/10090/31#p4",
      "tr": "Na hili linamwajibishia mja kusimamia tawhidi ya Mwenyezi Mungu, na kumtegemea Mola wake Mlezi katika kupata anachokipenda, na ajitahidi kutenda sababu zenye manufaa kwani hizo ndizo mahali pa hekima ya Mwenyezi Mungu",
      "quotes": [],
-     "back": "And this obliges the servant to uphold the tawhīd of Allah, and to rely on his Lord in obtaining what he loves, and to strive in taking the beneficial means for they are the place of the wisdom of Allah",
+     "back": "And this obliges the servant to uphold the oneness of Allah, to rely on his Lord in attaining what he loves, and to strive in doing the beneficial means, for they are the place of Allah's wisdom",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+     "translatorBack": "And this obliges the servant to uphold the tawhīd of Allah, and to rely on his Lord in obtaining what he loves, and to strive in taking the beneficial means for they are the place of the wisdom of Allah"
     },
     {
      "id": "name-99.deep.7",
@@ -27952,11 +28210,12 @@
        "span": true
       }
      ],
+     "back": "And part of the completeness of their being most beautiful is that He is called upon only by them; that is why He said: «so call upon Him by them». And this covers the supplication of worship and the supplication of asking; so He is called upon in every need by the name that suits that need",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20"
     }
    ]
   }

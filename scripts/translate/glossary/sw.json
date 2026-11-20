@@ -1497,6 +1497,9 @@
   },
   "name.abuwail": {
    "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
    "translit": "Abū Wāʾil",
    "render": "Abu Wa'il",
    "back": "Abu Wa'il",
@@ -1515,6 +1518,70 @@
    "render": "as-Suddi",
    "back": "as-Suddi",
    "how": "transliteration"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Mujahid",
+   "back": "Mujahid",
+   "how": "transliteration",
+   "note": "the Opus review of the Swahili names sharh (as ms, fr): on the names cards «مجاهد» as a whole word is only the Successor (55.meaning.2, 70.meaning.2)"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "Ibn Kathir",
+   "back": "Ibn Kathir",
+   "how": "transliteration",
+   "note": "the Opus review of the Swahili names sharh: a person the names cards name (the checker reads `ar`) (61.easy.2, 63.easy.2), as the file's `sources`"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "Ata",
+   "back": "Ata",
+   "how": "transliteration",
+   "note": "the Opus review of the Swahili names sharh: a person the names cards name (the checker reads `ar`) (70.meaning.2); «عطاء» as giving (99.deep.4) is COMMON_PERSON"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "Atiyyah",
+   "back": "Atiyyah",
+   "how": "transliteration",
+   "note": "the Opus review of the Swahili names sharh: a person the names cards name (the checker reads `ar`) (70.meaning.2)"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Shaqiq",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "note": "the Opus review of the Swahili names sharh: a person the names cards name (the checker reads `ar`): Shaqiq ibn Salamah (89.deep.2)"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "as-Sa'di",
+   "back": "as-Sa'di",
+   "how": "transliteration",
+   "note": "the Opus review of the Swahili names sharh: a person the names cards name (the checker reads `ar`) (93.deep.1, 99.deep.1), as the file's `sources`"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "al-Ṭabarānī",
+   "render": "al-Tabarani",
+   "back": "al-Tabarani",
+   "how": "transliteration",
+   "note": "the Opus review of the Swahili names sharh: a person the names cards name (the checker reads `ar`) (98.meaning.1); the render of c.tabarani"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "Shaykh al-Islam",
+   "back": "Shaykh al-Islam",
+   "how": "transliteration",
+   "note": "the Opus review of the Swahili names sharh: a person the names cards name (the checker reads `ar`) (98.meaning.1)"
   },
   "topic.tawbah": {
    "ar": "التوبة",
