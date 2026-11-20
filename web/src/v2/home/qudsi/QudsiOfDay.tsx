@@ -85,9 +85,9 @@ export function QudsiOfDay() {
       </span>
     )
     return tr ? (
-      <CompactCard seal={<SealQuote />} title={s.title} line={glimpse(tr.text, 60)} lineLang={tr.lang} sub={sub} testId="qudsi-compact" />
+      <CompactCard seal={<SealQuote />} title={s.title} line={glimpse(tr.text, 60)} lineLang={tr.lang} under={sub} testId="qudsi-compact" />
     ) : (
-      <CompactCard seal={<SealQuote />} title={s.title} line={item.narrator ?? glimpse(item.text, 48)} lineAr sub={sub} testId="qudsi-compact" />
+      <CompactCard seal={<SealQuote />} title={s.title} line={item.narrator ?? glimpse(item.text, 48)} lineAr under={sub} testId="qudsi-compact" />
     )
   }
   const explanation = (tr ?? (content === 'ar' ? he?.ar : null))?.explanation?.trim() || null

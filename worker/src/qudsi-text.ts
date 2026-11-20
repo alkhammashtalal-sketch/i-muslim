@@ -1,13 +1,13 @@
 // «الحديث القدسي لليوم» (add-on 0072-add225 §1, decision 251(أ)): what the card shows of a stored row, made from it by
 // rule, never written by a model.
-//   takhrijSaid  the takhrij in words by the key (config/qudsi-takhrij.json): «(خ، م)» → «متفق عليه», «(خ)» → «رواه
+//   takhrijSaid  the takhrij in words by the key (./qudsi-takhrij.ts): «(خ، م)» → «متفق عليه», «(خ)» → «رواه
 //                البخاري»; a takhrij the key does not hold whole stays as the book writes it.
 //   narratorLine the opening of the hadith up to its narrator («عَنْ أَبِي هُرَيْرَةَ رضي الله عنه»): the text's own
 //                words, up to the first word that begins the report («قال», «أن», «يقول», «عن النبي» …), a stray «(»
 //                (where the book's honorific stood, add-on 0072-add224), or after the honorific written out; the dashes
 //                around that honorific and a trailing comma or colon left out. Null where none is found in the first
 //                twelve words.
-import key from './config/qudsi-takhrij.json'
+import { TAKHRIJ_KEY as key } from './qudsi-takhrij'
 
 const symbolsOf = (takhrij: string): string[] | null => {
   const m = takhrij.trim().match(/^\(([^()]+)\)$/)

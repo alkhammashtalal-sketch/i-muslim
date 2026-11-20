@@ -2,13 +2,13 @@
 //   - no book name, author, Shamela link, chapter heading or footnote in the app: not in the card's code and strings in
 //     any language, nor in what the Worker sends;
 //   - the count line «حديث N من M» in every language;
-//   - the takhrij in words by the key, mechanically (worker/src/config/qudsi-takhrij.json): the book states no key of
+//   - the takhrij in words by the key, mechanically (worker/src/qudsi-takhrij.ts): the book states no key of
 //     its symbols, so the key holds Talal's two examples alone, and every other symbol the rows use is listed as left;
 //   - the narrator line the folded card shows, from the text's own words.
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import key from '../src/config/qudsi-takhrij.json'
+import { TAKHRIJ_KEY as key } from '../src/qudsi-takhrij'
 import { narratorLine, takhrijSaid } from '../src/qudsi-text'
 import { QUDSI } from '../../web/src/v2/home/qudsi/strings-qudsi'
 import { LANG_REGISTRY } from '../../shared/langs'
