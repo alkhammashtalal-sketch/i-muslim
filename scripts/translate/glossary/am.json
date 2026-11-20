@@ -1835,6 +1835,135 @@
    "back": "Ibn Abi Shaybah",
    "status": "draft",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md); render set to the glossary's own c.ibnabishaybah by the independent Opus review (2026-11-14)"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "ዒክሪማ",
+   "back": "ʿIkrimah",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (am), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.alitalhah": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "ዐሊይ ቢን አቢ ጦልሓ",
+   "back": "ʿAlī ibn Abī Ṭalḥah",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (am), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.wahbmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "ዋሕብ ቢን ሙነቢሕ",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (am), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "ሙጃሂድ",
+   "back": "Mujahid",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (am), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.dahhakshort": {
+   "ar": "الضحاك",
+   "translit": "aḍ-Ḍaḥḥāk",
+   "render": "አድ-ዶሓክ",
+   "back": "ad-Dahhak (ibn Muzahim)",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "the bare «الضحاك» of the tafsir on the names cards (61.meaning.2, 70.deep.x) is ad-Dahhak ibn Muzahim, who narrates from Ibn Abbas; not s.name.dahhak (ad-Dahhak ibn Abd ar-Rahman, a salaf name of another set). Rendered bare, as Ibn Kathir gives him (the independent Opus review, 2026-11-20: the draft's «ቢን ሙዛሒም» added a name the source does not say, as Ata and Atiyyah stand bare; ml renders him bare too); reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "ኢብኑ ዘይድ",
+   "back": "Ibn Zayd",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "«ابن زيد» in Ibn Kathir's tafsir (61.meaning.2, 70.meaning.2), as the other languages' glossaries have him; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "ሰዒድ ቢን ጁበይር",
+   "back": "Said ibn Jubayr",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "Sa'id ibn Jubayr, the Successor, in Ibn Kathir's list on 4:85 (70.meaning.2); reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "አስ-ሱዲይ",
+   "back": "as-Suddi",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "as-Suddi in Ibn Kathir's list on 4:85 (70.meaning.2); reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "ዐጧእ",
+   "back": "Ata",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "bare «عطاء» in Ibn Kathir's list on 4:85 (70.meaning.2); the source does not give his father's name; «عطاء» as giving (99.deep.4) is COMMON_PERSON; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "ዐጢያ",
+   "back": "Atiyyah",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "bare «عطية» in Ibn Kathir's list on 4:85 (70.meaning.2); the source does not give his father's name; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "መጦር አል-ወራቅ",
+   "back": "Matar al-Warraq",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "Matar al-Warraq in Ibn Kathir's list on 4:85 (70.meaning.2); reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "አል-አዕመሽ",
+   "back": "al-Amash",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "the tabi'i narrator in the isnad of the card of as-Samad (89.deep.2); reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "ሸቂቅ",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "Shaqiq ibn Salamah, in the same isnad; the Arabic reads «عن شقيق عن أبي وائل» and the translation follows the card as it is (Shaqiq ibn Salamah is known as Abu Wa'il); reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "አቡ ዋኢል",
+   "back": "Abu Wa'il",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "the same isnad; the genitive form as the card writes it; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-am-1.3-0072)",
+   "arForms": [
+    "أبي وائل"
+   ]
   }
  },
  "templates": {
