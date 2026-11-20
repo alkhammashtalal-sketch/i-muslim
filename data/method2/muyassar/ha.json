@@ -10,6 +10,289 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:27:38",
+   "ar": "قال سليمان مخاطبًا من سَخَّرهم الله له من الجن والإنس: أيُّكم يأتيني بسرير ملكها العظيم قبل أن يأتوني منقادين طائعين؟",
+   "sentences": [
+    "Sulaimãn ya ce yanã mai magana da waɗanda Allah Ya hõrẽ masa daga aljannu da mutãne: Wãne ne daga cikinku zai zo mini da gadon sarautarta mai girma a gabãnin su zo mini sunã mãsu sallamãwa, sunã mãsu ɗã'a?"
+   ],
+   "text": "Sulaimãn ya ce yanã mai magana da waɗanda Allah Ya hõrẽ masa daga aljannu da mutãne: Wãne ne daga cikinku zai zo mini da gadon sarautarta mai girma a gabãnin su zo mini sunã mãsu sallamãwa, sunã mãsu ɗã'a?",
+   "backSentences": [
+    "Solomon said, addressing those whom Allah had subjected to him from the jinn and mankind: Which of you will bring me the throne of her great kingdom before they come to me submitting, obedient?"
+   ],
+   "backTranslation": "Solomon said, addressing those whom Allah had subjected to him from the jinn and mankind: Which of you will bring me the throne of her great kingdom before they come to me submitting, obedient?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:39",
+   "ar": "قال مارد قويٌّ شديد من الجن: أنا آتيك به قبل أن تقوم من مجلسك هذا، وإني لقويٌّ على حَمْله، أمين على ما فيه، آتي به كما هو لا أُنقِص منه شيئًا ولا أبدله.",
+   "sentences": [
+    "Wani mai taurin kai mai ƙarfi, mai tsanani, daga aljannu ya ce: “Nĩ inã zo maka da shi a gabãnin ka tãshi” [Sũrar An-Naml 27:39, ma'anar Alƙur'ãni ta Gummi] daga wurin zamanka wannan, kuma lalle nĩ, a kan ɗaukarsa, mai ƙarfi ne, amintacce a kan abin da yake a cikinsa, inã zo da shi kamar yadda yake, bã zan rage kõme daga gare shi ba, kuma bã zan musanya shi ba."
+   ],
+   "text": "Wani mai taurin kai mai ƙarfi, mai tsanani, daga aljannu ya ce: “Nĩ inã zo maka da shi a gabãnin ka tãshi” [Sũrar An-Naml 27:39, ma'anar Alƙur'ãni ta Gummi] daga wurin zamanka wannan, kuma lalle nĩ, a kan ɗaukarsa, mai ƙarfi ne, amintacce a kan abin da yake a cikinsa, inã zo da shi kamar yadda yake, bã zan rage kõme daga gare shi ba, kuma bã zan musanya shi ba.",
+   "backSentences": [
+    "A strong, mighty rebellious one from among the jinn said: “Nĩ inã zo maka da shi a gabãnin ka tãshi” [Surah An-Naml 27:39, Gummi's translation of the meanings] from this seat of yours, and indeed I, for carrying it, am strong, trustworthy over what is in it; I will bring it just as it is, I will not reduce anything from it and I will not change it."
+   ],
+   "backTranslation": "A strong, mighty rebellious one from among the jinn said: “Nĩ inã zo maka da shi a gabãnin ka tãshi” [Surah An-Naml 27:39, Gummi's translation of the meanings] from this seat of yours, and indeed I, for carrying it, am strong, trustworthy over what is in it; I will bring it just as it is, I will not reduce anything from it and I will not change it.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:39",
+     "sura": 27,
+     "aya": 39,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Nĩ inã zo maka da shi a gabãnin ka tãshi",
+     "ar": "أَنَا آتِيكَ بِهِ قَبْلَ أَن تَقُومَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:41",
+   "ar": "قال سليمان لمن عنده: غيِّروا سرير ملكها الذي تجلس عليه إلى حال تنكره إذا رأته؛ لنرى أتهتدي إلى معرفته أم تكون من الذين لا يهتدون؟",
+   "sentences": [
+    "Sulaimãn ya ce wa wanda yake a wurinsa: Ku canza gadon sarautarta wanda take zama a kansa zuwa hãli wanda zã ta ƙi shi idan ta gan shi;",
+    "dõmin mu ga shin tanã shiryuwa zuwa ga saninsa, “kõ kuwa tanã kasancẽwa daga waɗanda bã su shiryuwa” [Sũrar An-Naml 27:41, ma'anar Alƙur'ãni ta Gummi]?"
+   ],
+   "text": "Sulaimãn ya ce wa wanda yake a wurinsa: Ku canza gadon sarautarta wanda take zama a kansa zuwa hãli wanda zã ta ƙi shi idan ta gan shi; dõmin mu ga shin tanã shiryuwa zuwa ga saninsa, “kõ kuwa tanã kasancẽwa daga waɗanda bã su shiryuwa” [Sũrar An-Naml 27:41, ma'anar Alƙur'ãni ta Gummi]?",
+   "backSentences": [
+    "Solomon said to those with him: Alter the throne of her kingdom on which she sits to a state that she will not recognise when she sees it;",
+    "so that we may see whether she will be guided to knowing it, “kõ kuwa tanã kasancẽwa daga waɗanda bã su shiryuwa” [Surah An-Naml 27:41, Gummi's translation of the meanings]?"
+   ],
+   "backTranslation": "Solomon said to those with him: Alter the throne of her kingdom on which she sits to a state that she will not recognise when she sees it; so that we may see whether she will be guided to knowing it, “kõ kuwa tanã kasancẽwa daga waɗanda bã su shiryuwa” [Surah An-Naml 27:41, Gummi's translation of the meanings]?",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:41",
+     "sura": 27,
+     "aya": 41,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kõ kuwa tanã kasancẽwa daga waɗanda bã su shiryuwa",
+     "ar": "أَمْ تَكُونُ مِنَ الَّذِينَ لَا يَهْتَدُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:42",
+   "ar": "فلما جاءت ملكة \"سبأ\" إلى سليمان في مجلسه قيل لها: أهكذا عرشك؟ قالت: إنه يشبهه. فظهر لسليمان أنها أصابت في جوابها، وقد علمت قدرة الله وصحة نبوة سليمان عليه السلام، فقال: وأوتينا العلم بالله وبقدرته مِن قبلها، وكنا منقادين لأمر الله متبعين لدين الاسلام.",
+   "sentences": [
+    "To, a lõkacin da sarauniyar Saba ta zo wurin Sulaimãn a majalisarsa, aka ce mata: Shin, haka gadon sarautarki yake?",
+    "Ta ce: Lalle shi yanã kama da shi.",
+    "Sai ya bayyana ga Sulaimãn cẽwa ta yi daidai a cikin jawãbinta, kuma ta san ikon Allah da gaskiyar Annabcin Sulaimãn – amincin Allah ya tabbata a gare shi –, sai ya ce: An bã mu ilmi game da Allah da ikonSa tun gabãninta, kuma mun kasance mãsu ɗã'a ga umurnin Allah, mãsu biyayya ga addinin Musulunci."
+   ],
+   "text": "To, a lõkacin da sarauniyar Saba ta zo wurin Sulaimãn a majalisarsa, aka ce mata: Shin, haka gadon sarautarki yake? Ta ce: Lalle shi yanã kama da shi. Sai ya bayyana ga Sulaimãn cẽwa ta yi daidai a cikin jawãbinta, kuma ta san ikon Allah da gaskiyar Annabcin Sulaimãn – amincin Allah ya tabbata a gare shi –, sai ya ce: An bã mu ilmi game da Allah da ikonSa tun gabãninta, kuma mun kasance mãsu ɗã'a ga umurnin Allah, mãsu biyayya ga addinin Musulunci.",
+   "backSentences": [
+    "So when the queen of Sheba came to Solomon in his assembly, it was said to her: Is this how your throne is?",
+    "She said: Indeed it resembles it.",
+    "It became clear to Solomon that she had been right in her answer, and she knew the power of Allah and the truth of the prophethood of Solomon – peace be upon him –, so he said: We were given knowledge of Allah and of His power before her, and we were obedient to the command of Allah, following the religion of Islam."
+   ],
+   "backTranslation": "So when the queen of Sheba came to Solomon in his assembly, it was said to her: Is this how your throne is? She said: Indeed it resembles it. It became clear to Solomon that she had been right in her answer, and she knew the power of Allah and the truth of the prophethood of Solomon – peace be upon him –, so he said: We were given knowledge of Allah and of His power before her, and we were obedient to the command of Allah, following the religion of Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:43",
+   "ar": "ومَنَعَها عن عبادة الله وحده ما كانت تعبده مِن دون الله تعالى، إنها كانت كافرة ونشأت بين قوم كافرين، واستمرت على دينهم، وإلا فلها من الذكاء والفطنة ما تعرف به الحق من الباطل، ولكن العقائد الباطلة تُذهب بصيرة القلب.",
+   "sentences": [
+    "Kuma abin da take bauta wa, baicin Allah Maɗaukaki, ya hana ta bautar Allah Shi kaɗai, lalle ita ta kasance kãfira, kuma ta tashi a cikin mutãne kãfirai, ta ci gaba a kan addininsu, in ba haka ba, tanã da hankali da basĩra wadda take sanin gaskiya daga ɓãtacce da ita, amma aƙĩda ɓãtacciya tanã ɗauke basĩrar zũciya."
+   ],
+   "text": "Kuma abin da take bauta wa, baicin Allah Maɗaukaki, ya hana ta bautar Allah Shi kaɗai, lalle ita ta kasance kãfira, kuma ta tashi a cikin mutãne kãfirai, ta ci gaba a kan addininsu, in ba haka ba, tanã da hankali da basĩra wadda take sanin gaskiya daga ɓãtacce da ita, amma aƙĩda ɓãtacciya tanã ɗauke basĩrar zũciya.",
+   "backSentences": [
+    "And what she used to worship, apart from Allah the Exalted, prevented her from worshipping Allah alone, indeed she was a disbeliever, and grew up among disbelieving people, and continued on their religion, otherwise she has the intelligence and discernment by which she knows the truth from falsehood, but a false belief takes away the insight of the heart."
+   ],
+   "backTranslation": "And what she used to worship, apart from Allah the Exalted, prevented her from worshipping Allah alone, indeed she was a disbeliever, and grew up among disbelieving people, and continued on their religion, otherwise she has the intelligence and discernment by which she knows the truth from falsehood, but a false belief takes away the insight of the heart.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:45",
+   "ar": "ولقد أرسلنا إلى ثمود أخاهم صالحًا: أن وحِّدوا الله، ولا تجعلوا معه إلهًا آخر، فلما أتاهم صالحٌ داعيًا إلى توحيد الله وعبادته وحده صار قومه فريقين: أحدهما مؤمن به، والآخر كافر بدعوته، وكل منهم يزعم أن الحق معه.",
+   "sentences": [
+    "“Kuma lalle ne, haƙĩƙa, mun aika zuwa Samũdãwa da ɗan'uwansu, Salihu” [Sũrar An-Naml 27:45, ma'anar Alƙur'ãni ta Gummi]: cẽwa ku kaɗaita Allah, kuma kada ku sanya wani abin bautãwa tãre da Shi, to, a lõkacin da Sãlihu ya zo musu yanã kira zuwa ga tauhidin Allah da bautarSa Shi kaɗai, mutãnensa suka zama ƙungiyõyi biyu: ɗayansu mai ĩmãni da shi, ɗayan kuma kãfiri da kiransa, kuma kõwanensu yanã da'awar gaskiya tanã tãre da shi."
+   ],
+   "text": "“Kuma lalle ne, haƙĩƙa, mun aika zuwa Samũdãwa da ɗan'uwansu, Salihu” [Sũrar An-Naml 27:45, ma'anar Alƙur'ãni ta Gummi]: cẽwa ku kaɗaita Allah, kuma kada ku sanya wani abin bautãwa tãre da Shi, to, a lõkacin da Sãlihu ya zo musu yanã kira zuwa ga tauhidin Allah da bautarSa Shi kaɗai, mutãnensa suka zama ƙungiyõyi biyu: ɗayansu mai ĩmãni da shi, ɗayan kuma kãfiri da kiransa, kuma kõwanensu yanã da'awar gaskiya tanã tãre da shi.",
+   "backSentences": [
+    "“Kuma lalle ne, haƙĩƙa, mun aika zuwa Samũdãwa da ɗan'uwansu, Salihu” [Surah An-Naml 27:45, Gummi's translation of the meanings]: saying: Declare the oneness of Allah, and do not set up any other deity alongside Him. So when Salih came to them calling to the oneness of Allah and worshipping Him alone, his people became two groups: one believing in him and the other disbelieving in his call, and each of them claims that the truth is with them."
+   ],
+   "backTranslation": "“Kuma lalle ne, haƙĩƙa, mun aika zuwa Samũdãwa da ɗan'uwansu, Salihu” [Surah An-Naml 27:45, Gummi's translation of the meanings]: saying: Declare the oneness of Allah, and do not set up any other deity alongside Him. So when Salih came to them calling to the oneness of Allah and worshipping Him alone, his people became two groups: one believing in him and the other disbelieving in his call, and each of them claims that the truth is with them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.thamud"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:45",
+     "sura": 27,
+     "aya": 45,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle ne, haƙĩƙa, mun aika zuwa Samũdãwa da ɗan'uwansu, Salihu",
+     "ar": "وَلَقَدْ أَرْسَلْنَا إِلَىٰ ثَمُودَ أَخَاهُمْ صَالِحًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:46",
+   "ar": "قال صالح للفريق الكافر: لِمَ تبادرون الكفر وعمل السيئات الذي يجلب لكم العذاب، وتؤخرون الإيمان وفِعْل الحسنات الذي يجلب لكم الثواب؟ هلا تطلبون المغفرة من الله ابتداء، وتتوبون إليه؛ رجاء أن ترحموا.",
+   "sentences": [
+    "Sãlihu ya ce wa ƙungiyar kãfirai: Don me kuke gaggãwar kãfirci da aikin mũnanãwa wanda yake jãwo muku azãba, kuma kuke jinkirta ĩmãni da aikin kyautatãwa wanda yake jãwo muku lãdã?",
+    "Wãne dalĩli ne bã ku nẽman gãfara a wurin Allah tun da fari, kuma ku tũba zuwa gare Shi;",
+    "bisa tsammãnin a yi muku rahama."
+   ],
+   "text": "Sãlihu ya ce wa ƙungiyar kãfirai: Don me kuke gaggãwar kãfirci da aikin mũnanãwa wanda yake jãwo muku azãba, kuma kuke jinkirta ĩmãni da aikin kyautatãwa wanda yake jãwo muku lãdã? Wãne dalĩli ne bã ku nẽman gãfara a wurin Allah tun da fari, kuma ku tũba zuwa gare Shi; bisa tsammãnin a yi muku rahama.",
+   "backSentences": [
+    "Salih said to the group of disbelievers: Why do you hasten to disbelief and the doing of evil deeds which brings punishment upon you, and delay faith and the doing of good deeds which brings reward to you?",
+    "Why do you not seek forgiveness from Allah at the outset, and repent to Him;",
+    "in the hope that you will be shown mercy."
+   ],
+   "backTranslation": "Salih said to the group of disbelievers: Why do you hasten to disbelief and the doing of evil deeds which brings punishment upon you, and delay faith and the doing of good deeds which brings reward to you? Why do you not seek forgiveness from Allah at the outset, and repent to Him; in the hope that you will be shown mercy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:47",
+   "ar": "قال قوم صالح له: تَشاءَمْنا بك وبمن معك ممن دخل في دينك، قال لهم صالح: ما أصابكم الله مِن خير أو شر فهو مقدِّره عليكم ومجازيكم به، بل أنتم قوم تُخْتَبرون بالسراء والضراء والخير والشر.",
+   "sentences": [
+    "Mutãnen Sãlihu suka ce masa: Mun yi shu'umci da kai da wanda yake tãre da kai daga wanda ya shiga addininka, Sãlihu ya ce musu: Abin da Allah Ya sanya ya sãme ku daga alhẽri kõ sharri, shĩ ne Yake ƙaddara shi a kanku, kuma Yake sãka muku da shi, ã'a, kũ mutãne ne waɗanda ake jarraba ku da sauƙi da tsanani da alhẽri da sharri."
+   ],
+   "text": "Mutãnen Sãlihu suka ce masa: Mun yi shu'umci da kai da wanda yake tãre da kai daga wanda ya shiga addininka, Sãlihu ya ce musu: Abin da Allah Ya sanya ya sãme ku daga alhẽri kõ sharri, shĩ ne Yake ƙaddara shi a kanku, kuma Yake sãka muku da shi, ã'a, kũ mutãne ne waɗanda ake jarraba ku da sauƙi da tsanani da alhẽri da sharri.",
+   "backSentences": [
+    "The people of Salih said to him: We have taken an ill omen from you and from the one who is with you, from whoever entered your religion, Salih said to them: Whatever of good or evil Allah has caused to befall you, it is He Who decrees it upon you and recompenses you for it, no, you are a people who are being tested with ease and hardship, good and evil."
+   ],
+   "backTranslation": "The people of Salih said to him: We have taken an ill omen from you and from the one who is with you, from whoever entered your religion, Salih said to them: Whatever of good or evil Allah has caused to befall you, it is He Who decrees it upon you and recompenses you for it, no, you are a people who are being tested with ease and hardship, good and evil.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:49",
+   "ar": "قال هؤلاء التسعة بعضهم لبعض: تقاسموا بالله بأن يحلف كل واحد للآخرين: لنأتينَّ صالحًا بغتة في الليل فنقتله ونقتل أهله، ثم لنقولَنَّ لوليِّ الدم مِن قرابته: ما حضرنا قتلهم، وإنا لصادقون فيما قلناه.",
+   "sentences": [
+    "Waɗannan tara suka ce, sãshensu ga sãshe: Ku yi rantsuwa da Allah, kõwa ya yi rantsuwa ga sauran: Lalle zã mu zo wa Sãlihu kwatsam da dare, mu kashe shi, mu kashe iyãlinsa, sa'an nan lalle mu ce wa waliyyin jini daga cikin danginsa: Ba mu halarci kashe su ba, kuma lalle mũ, haƙĩƙa, mãsu gaskiya ne a cikin abin da muka faɗa."
+   ],
+   "text": "Waɗannan tara suka ce, sãshensu ga sãshe: Ku yi rantsuwa da Allah, kõwa ya yi rantsuwa ga sauran: Lalle zã mu zo wa Sãlihu kwatsam da dare, mu kashe shi, mu kashe iyãlinsa, sa'an nan lalle mu ce wa waliyyin jini daga cikin danginsa: Ba mu halarci kashe su ba, kuma lalle mũ, haƙĩƙa, mãsu gaskiya ne a cikin abin da muka faɗa.",
+   "backSentences": [
+    "These nine said to one another: Swear by Allah, each of you swearing to the others: We will surely come to Salih suddenly by night, and kill him and kill his family, then we will surely say to the guardian of the blood from among his kin: We did not witness their killing, and we are truly truthful in what we said."
+   ],
+   "backTranslation": "These nine said to one another: Swear by Allah, each of you swearing to the others: We will surely come to Salih suddenly by night, and kill him and kill his family, then we will surely say to the guardian of the blood from among his kin: We did not witness their killing, and we are truly truthful in what we said.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:50",
+   "ar": "ودبَّروا هذه الحيلة لإهلاك صالح وأهله مكرًا منهم، فنصرنا نبينا صالحًا عليه السلام، وأخذناهم بالعقوبة على غِرَّة، وهم لا يتوقعون كيدنا لهم جزاءً على كيدهم.",
+   "sentences": [
+    "Kuma suka shirya wannan dabara dõmin halaka Sãlihu da iyãlinsa, mãkirci daga gare su, sai Muka taimaki Annabinmu Sãlihu – amincin Allah ya tabbata a gare shi –, kuma Muka kãmã su da uƙũba kwatsam alhãli sunã a gafala, bã su tsammãnin mãkircinMu a kansu, sakamako ga mãkircinsu."
+   ],
+   "text": "Kuma suka shirya wannan dabara dõmin halaka Sãlihu da iyãlinsa, mãkirci daga gare su, sai Muka taimaki Annabinmu Sãlihu – amincin Allah ya tabbata a gare shi –, kuma Muka kãmã su da uƙũba kwatsam alhãli sunã a gafala, bã su tsammãnin mãkircinMu a kansu, sakamako ga mãkircinsu.",
+   "backSentences": [
+    "And they devised this scheme to destroy Salih and his family, a plot from them, so We helped Our Prophet Salih – peace be upon him –, and We seized them with punishment suddenly while they were unaware, not expecting Our plot against them, a recompense for their plot."
+   ],
+   "backTranslation": "And they devised this scheme to destroy Salih and his family, a plot from them, so We helped Our Prophet Salih – peace be upon him –, and We seized them with punishment suddenly while they were unaware, not expecting Our plot against them, a recompense for their plot.",
+   "glossaryTerms": [
+    "m.as"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:51",
+   "ar": "فانظر -أيها الرسول- نظرة اعتبار إلى عاقبة غَدْر هؤلاء الرهط بنبيهم صالح؟ أنا أهلكناهم وقومهم أجمعين.",
+   "sentences": [
+    "To, ka dũbi – yã kai Manzo – ka ɗauki darasi daga ãƙibar cin amãnar waɗannan jama'a ga Annabinsu Sãlihu?",
+    "Cẽwa Mun hallaka su, su da mutãnensu baki ɗaya."
+   ],
+   "text": "To, ka dũbi – yã kai Manzo – ka ɗauki darasi daga ãƙibar cin amãnar waɗannan jama'a ga Annabinsu Sãlihu? Cẽwa Mun hallaka su, su da mutãnensu baki ɗaya.",
+   "backSentences": [
+    "So look – O Messenger – and take a lesson from the outcome of the treachery of these group toward their Prophet Salih?",
+    "That We destroyed them, they and their people entirely."
+   ],
+   "backTranslation": "So look – O Messenger – and take a lesson from the outcome of the treachery of these group toward their Prophet Salih? That We destroyed them, they and their people entirely.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:52",
+   "ar": "فتلك مساكنهم خالية ليس فيها منهم أحد، أهلكهم الله؛ بسبب ظلمهم لأنفسهم بالشرك، وتكذيب نبيهم. إن في ذلك التدمير والإهلاك لَعظة لقوم يعلمون ما فعلناه بهم، وهذه سنتنا فيمن يكذب المرسلين.",
+   "sentences": [
+    "To, waɗannan gidãjensu ne a kufai, bãbu kõwa daga cikinsu a cikinsu, Allah Ya halaka su;",
+    "sabõda sun zãlunci kansu da shirki, da ƙaryata Annabinsu.",
+    "Lalle a cikin wannan halaka da hallaka akwai wa'azi ga mutãne mãsu sani abin da Muka yi musu, kuma wannan hanyarMu ce ga wanda yake ƙaryata Manzanni."
+   ],
+   "text": "To, waɗannan gidãjensu ne a kufai, bãbu kõwa daga cikinsu a cikinsu, Allah Ya halaka su; sabõda sun zãlunci kansu da shirki, da ƙaryata Annabinsu. Lalle a cikin wannan halaka da hallaka akwai wa'azi ga mutãne mãsu sani abin da Muka yi musu, kuma wannan hanyarMu ce ga wanda yake ƙaryata Manzanni.",
+   "backSentences": [
+    "So these are their houses, desolate, with none of them in them; Allah destroyed them;",
+    "because they wronged themselves by associating others with Allah, and denying their Prophet.",
+    "Indeed in this destruction and annihilation there is an admonition for people who know what We did to them, and this is Our way with whoever denies the Messengers."
+   ],
+   "backTranslation": "So these are their houses, desolate, with none of them in them; Allah destroyed them; because they wronged themselves by associating others with Allah, and denying their Prophet. Indeed in this destruction and annihilation there is an admonition for people who know what We did to them, and this is Our way with whoever denies the Messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:27:53",
    "ar": "وأنجينا مما حلَّ بثمود من الهلاك صالحًا والمؤمنين به، الذين كانوا يتقون بإيمانهم عذاب الله.",
    "sentences": [
