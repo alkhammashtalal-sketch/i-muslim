@@ -83379,29 +83379,38 @@
    "id": "quran:57:5",
    "ar": "له ملك السموات والأرض، وإلى الله مصير أمور الخلائق في الآخرة، وسيجازيهم على أعمالهم.",
    "sentences": [
-    "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – isto é: a Ele é, na Outra Vida, o retorno dos assuntos das criaturas, e Ele os retribuirá pelas suas obras."
+    "“E dEle é a soberania dos céus e da terra” [57:5, tradução do significado, Nasr], e a Allah é, na Outra Vida, o retorno dos assuntos das criaturas, e Ele os retribuirá pelas suas obras."
    ],
-   "text": "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – isto é: a Ele é, na Outra Vida, o retorno dos assuntos das criaturas, e Ele os retribuirá pelas suas obras.",
+   "text": "“E dEle é a soberania dos céus e da terra” [57:5, tradução do significado, Nasr], e a Allah é, na Outra Vida, o retorno dos assuntos das criaturas, e Ele os retribuirá pelas suas obras.",
    "backSentences": [
-    "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – that is: to Him is, in the Hereafter, the return of the affairs of the creatures, and He will recompense them for their deeds."
+    "“His is the dominion of the heavens and the earth” [57:5, translation of the meaning, Nasr], and to Allah is, in the Hereafter, the return of the affairs of the creatures, and He will recompense them for their deeds."
    ],
-   "backTranslation": "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – that is: to Him is, in the Hereafter, the return of the affairs of the creatures, and He will recompense them for their deeds.",
+   "backTranslation": "“His is the dominion of the heavens and the earth” [57:5, translation of the meaning, Nasr], and to Allah is, in the Hereafter, the return of the affairs of the creatures, and He will recompense them for their deeds.",
    "glossaryTerms": [
-    "m.akhirah"
+    "m.akhirah",
+    "m.allah"
    ],
    "termExceptions": {
     "m.allah": "inside the ayah words kept in transliteration (decision 48), not translated"
    },
-   "partialQuotes": [
-    {
-     "ref": "57:5",
-     "ar": "له ملك السموات والأرض، وإلى الله"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "57:5",
+     "sura": 57,
+     "aya": 5,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E dEle é a soberania dos céus e da terra",
+     "ar": "لَّهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ",
+     "span": true,
+     "edge": "وإلى"
+    }
+   ]
   },
   {
    "id": "quran:57:6",
@@ -83510,27 +83519,34 @@
    "id": "quran:57:13",
    "ar": "يوم يقول المنافقون والمنافقات للذين آمنوا، وهم على الصراط: انتظرونا نستضئْ من نوركم، فتقول لهم الملائكة: ارجعوا وراءكم فاطلبوا نورًا (سخرية منهم)، فَفُصِل بينهم بسور له باب، باطنه مما يلي المؤمنين فيه الرحمة، وظاهره مما يلي المنافقين من جهته العذاب.",
    "sentences": [
-    "(yawma yaqulu l-munafiquna wa-l-munafiqatu li-lladhina amanu), estando eles sobre a Ponte: Esperai por nós, para que nos iluminemos com a vossa luz; e os anjos lhes dirão: Voltai para trás e buscai uma luz (zombando deles); então se interporá entre eles um muro com uma porta, cujo interior, do lado dos crentes, contém a misericórdia, e cujo exterior, do lado dos hipócritas, tem da sua parte o castigo."
+    "“Um dia, quando os hipócritas e as hipócritas disserem aos que creram” [57:13, tradução do significado, Nasr], estando eles sobre a Ponte: Esperai por nós, para que nos iluminemos com a vossa luz; e os anjos lhes dirão: Voltai para trás e buscai uma luz (zombando deles); então se interporá entre eles um muro com uma porta, cujo interior, do lado dos crentes, contém a misericórdia, e cujo exterior, do lado dos hipócritas, tem da sua parte o castigo."
    ],
-   "text": "(yawma yaqulu l-munafiquna wa-l-munafiqatu li-lladhina amanu), estando eles sobre a Ponte: Esperai por nós, para que nos iluminemos com a vossa luz; e os anjos lhes dirão: Voltai para trás e buscai uma luz (zombando deles); então se interporá entre eles um muro com uma porta, cujo interior, do lado dos crentes, contém a misericórdia, e cujo exterior, do lado dos hipócritas, tem da sua parte o castigo.",
+   "text": "“Um dia, quando os hipócritas e as hipócritas disserem aos que creram” [57:13, tradução do significado, Nasr], estando eles sobre a Ponte: Esperai por nós, para que nos iluminemos com a vossa luz; e os anjos lhes dirão: Voltai para trás e buscai uma luz (zombando deles); então se interporá entre eles um muro com uma porta, cujo interior, do lado dos crentes, contém a misericórdia, e cujo exterior, do lado dos hipócritas, tem da sua parte o castigo.",
    "backSentences": [
-    "(yawma yaqulu l-munafiquna wa-l-munafiqatu li-lladhina amanu), while they are on the Bridge: Wait for us, that we may take light from your light; and the angels say to them: Go back behind you and seek a light (in mockery of them); then a wall with a gate is set between them, whose inner side, the side next to the believers, has mercy in it, and whose outer side, the side next to the hypocrites, has the punishment on its side."
+    "“On the Day the hypocrite men and hypocrite women will say to those who believed” [57:13, translation of the meaning, Nasr], while they are on the Bridge: Wait for us, that we may take light from your light; and the angels say to them: Go back behind you and seek a light (in mockery of them); then a wall with a gate is set between them, whose inner side, the side next to the believers, has mercy in it, and whose outer side, the side next to the hypocrites, has the punishment on its side."
    ],
-   "backTranslation": "(yawma yaqulu l-munafiquna wa-l-munafiqatu li-lladhina amanu), while they are on the Bridge: Wait for us, that we may take light from your light; and the angels say to them: Go back behind you and seek a light (in mockery of them); then a wall with a gate is set between them, whose inner side, the side next to the believers, has mercy in it, and whose outer side, the side next to the hypocrites, has the punishment on its side.",
+   "backTranslation": "“On the Day the hypocrite men and hypocrite women will say to those who believed” [57:13, translation of the meaning, Nasr], while they are on the Bridge: Wait for us, that we may take light from your light; and the angels say to them: Go back behind you and seek a light (in mockery of them); then a wall with a gate is set between them, whose inner side, the side next to the believers, has mercy in it, and whose outer side, the side next to the hypocrites, has the punishment on its side.",
    "glossaryTerms": [
     "m.malaikah",
     "m.muminun"
    ],
-   "partialQuotes": [
-    {
-     "ref": "57:13",
-     "ar": "يوم يقول المنافقون والمنافقات للذين آمنوا"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "57:13",
+     "sura": 57,
+     "aya": 13,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Um dia, quando os hipócritas e as hipócritas disserem aos que creram",
+     "ar": "يَوْمَ يَقُولُ الْمُنَافِقُونَ وَالْمُنَافِقَاتُ لِلَّذِينَ آمَنُوا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:57:15",
@@ -83641,15 +83657,15 @@
    "id": "quran:57:20",
    "ar": "اعلموا -أيها الناس- أنما الحياة الدنيا لعب ولهو، تلعب بها الأبدان وتلهو بها القلوب، وزينة تتزينون بها، وتفاخر بينكم بمتاعها، وتكاثر بالعدد في الأموال والأولاد، مثلها كمثل مطر أعجب الزُّرَّاع نباته، ثم يهيج هذا النبات فييبس، فتراه مصفرًا بعد خضرته، ثم يكون فُتاتًا يابسًا متهشمًا، وفي الآخرة عذاب شديد للكفار ومغفرة من الله ورضوان لأهل الإيمان. وما الحياة الدنيا لمن عمل لها ناسيًا آخرته إلا متاع الغرور.",
    "sentences": [
-    "(i'lamu) – ó pessoas – (anna-ma l-hayatu d-dunya la'ibun wa-lahwun) – com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; e na Outra Vida há um castigo severo para os descrentes, e perdão de Allah e agrado para a gente da fé.",
+    "Ó pessoas, “Sabei que a vida terrena é, apenas, diversão e entretenimento” [57:20, tradução do significado, Nasr]: com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; e na Outra Vida há um castigo severo para os descrentes, e perdão de Allah e agrado para a gente da fé.",
     "E a vida mundana, para quem trabalha por ela esquecendo a sua Outra Vida, não é senão gozo ilusório."
    ],
-   "text": "(i'lamu) – ó pessoas – (anna-ma l-hayatu d-dunya la'ibun wa-lahwun) – com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; e na Outra Vida há um castigo severo para os descrentes, e perdão de Allah e agrado para a gente da fé. E a vida mundana, para quem trabalha por ela esquecendo a sua Outra Vida, não é senão gozo ilusório.",
+   "text": "Ó pessoas, “Sabei que a vida terrena é, apenas, diversão e entretenimento” [57:20, tradução do significado, Nasr]: com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; e na Outra Vida há um castigo severo para os descrentes, e perdão de Allah e agrado para a gente da fé. E a vida mundana, para quem trabalha por ela esquecendo a sua Outra Vida, não é senão gozo ilusório.",
    "backSentences": [
-    "(i'lamu) – O people – (anna-ma l-hayatu d-dunya la'ibun wa-lahwun) – with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; and in the Hereafter there is severe punishment for the disbelievers, and forgiveness from Allah and good pleasure for the people of faith.",
+    "O people, “Know that the life of this world is but play and amusement” [57:20, translation of the meaning, Nasr]: with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; and in the Hereafter there is severe punishment for the disbelievers, and forgiveness from Allah and good pleasure for the people of faith.",
     "And the life of this world, for whoever works for it forgetting his Hereafter, is nothing but the enjoyment of delusion."
    ],
-   "backTranslation": "(i'lamu) – O people – (anna-ma l-hayatu d-dunya la'ibun wa-lahwun) – with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; and in the Hereafter there is severe punishment for the disbelievers, and forgiveness from Allah and good pleasure for the people of faith. And the life of this world, for whoever works for it forgetting his Hereafter, is nothing but the enjoyment of delusion.",
+   "backTranslation": "O people, “Know that the life of this world is but play and amusement” [57:20, translation of the meaning, Nasr]: with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; and in the Hereafter there is severe punishment for the disbelievers, and forgiveness from Allah and good pleasure for the people of faith. And the life of this world, for whoever works for it forgetting his Hereafter, is nothing but the enjoyment of delusion.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -83657,54 +83673,76 @@
     "m.iman",
     "m.kuffar"
    ],
-   "partialQuotes": [
-    {
-     "ref": "57:20",
-     "ar": "اعلموا"
-    },
-    {
-     "ref": "57:20",
-     "ar": "أنما الحياة الدنيا لعب ولهو"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "57:20",
+     "sura": 57,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Sabei que a vida terrena é, apenas, diversão e entretenimento",
+     "ar": "اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:57:21",
    "ar": "سابقوا -أيها الناس- في السعي إلى أسباب المغفرة من التوبة النصوح والابتعاد عن المعاصي؛ لِتُجْزَوْا مغفرة من ربكم وجنة عرضها كعرض السماء والأرض، وهي مُعَدَّة للذين وحَّدوا الله واتَّبَعوا رسله، ذلك فضل الله الذي يؤتيه مَن يشاء مِن خلقه، فالجنة لا تُنال إلا برحمة الله وفضله، والعمل الصالح. والله ذو الفضل العظيم على عباده المؤمنين.",
    "sentences": [
     "Competi, ó pessoas, no esforço em direção às causas do perdão, o arrependimento sincero e o afastamento dos pecados;",
-    "para que sejais retribuídos com (maghfiratin min rabbikum wa-jannatin 'arduha ka-'ardi s-sama'i wa-l-ardi), preparado para os que proclamaram a unicidade de Allah e seguiram os Seus mensageiros; essa é a graça de Allah, que Ele concede a quem quer da Sua criação; o Paraíso não se alcança senão pela misericórdia de Allah e pela Sua graça, e pela boa obra.",
+    "para que sejais retribuídos com “um perdão de vosso Senhor” [57:21, tradução do significado, Nasr] e “um Paraíso, cuja amplidão é como a do céu e da terra, preparado” [57:21, tradução do significado, Nasr] para os que proclamaram a unicidade de Allah e seguiram os Seus mensageiros; essa é a graça de Allah, que Ele concede a quem quer da Sua criação; o Paraíso não se alcança senão pela misericórdia de Allah e pela Sua graça, e pela boa obra.",
     "E Allah é Possuidor de imensa graça sobre os Seus servos crentes."
    ],
-   "text": "Competi, ó pessoas, no esforço em direção às causas do perdão, o arrependimento sincero e o afastamento dos pecados; para que sejais retribuídos com (maghfiratin min rabbikum wa-jannatin 'arduha ka-'ardi s-sama'i wa-l-ardi), preparado para os que proclamaram a unicidade de Allah e seguiram os Seus mensageiros; essa é a graça de Allah, que Ele concede a quem quer da Sua criação; o Paraíso não se alcança senão pela misericórdia de Allah e pela Sua graça, e pela boa obra. E Allah é Possuidor de imensa graça sobre os Seus servos crentes.",
+   "text": "Competi, ó pessoas, no esforço em direção às causas do perdão, o arrependimento sincero e o afastamento dos pecados; para que sejais retribuídos com “um perdão de vosso Senhor” [57:21, tradução do significado, Nasr] e “um Paraíso, cuja amplidão é como a do céu e da terra, preparado” [57:21, tradução do significado, Nasr] para os que proclamaram a unicidade de Allah e seguiram os Seus mensageiros; essa é a graça de Allah, que Ele concede a quem quer da Sua criação; o Paraíso não se alcança senão pela misericórdia de Allah e pela Sua graça, e pela boa obra. E Allah é Possuidor de imensa graça sobre os Seus servos crentes.",
    "backSentences": [
     "Race, O people, in striving towards the means of forgiveness, of sincere repentance and keeping away from sins;",
-    "so that you may be recompensed with (maghfiratin min rabbikum wa-jannatin 'arduha ka-'ardi s-sama'i wa-l-ardi), prepared for those who affirmed the oneness of Allah and followed His messengers; that is the bounty of Allah which He gives to whom He wills of His creation; Paradise is not attained except by the mercy of Allah and His bounty, and righteous deeds.",
+    "so that you may be recompensed with “forgiveness from your Lord” [57:21, translation of the meaning, Nasr] and “a Garden whose width is like the width of the heaven and the earth, prepared” [57:21, translation of the meaning, Nasr] for those who affirmed the oneness of Allah and followed His messengers; that is the bounty of Allah which He gives to whom He wills of His creation; Paradise is not attained except by the mercy of Allah and His bounty, and righteous deeds.",
     "And Allah is the Owner of great bounty upon His believing servants."
    ],
-   "backTranslation": "Race, O people, in striving towards the means of forgiveness, of sincere repentance and keeping away from sins; so that you may be recompensed with (maghfiratin min rabbikum wa-jannatin 'arduha ka-'ardi s-sama'i wa-l-ardi), prepared for those who affirmed the oneness of Allah and followed His messengers; that is the bounty of Allah which He gives to whom He wills of His creation; Paradise is not attained except by the mercy of Allah and His bounty, and righteous deeds. And Allah is the Owner of great bounty upon His believing servants.",
+   "backTranslation": "Race, O people, in striving towards the means of forgiveness, of sincere repentance and keeping away from sins; so that you may be recompensed with “forgiveness from your Lord” [57:21, translation of the meaning, Nasr] and “a Garden whose width is like the width of the heaven and the earth, prepared” [57:21, translation of the meaning, Nasr] for those who affirmed the oneness of Allah and followed His messengers; that is the bounty of Allah which He gives to whom He wills of His creation; Paradise is not attained except by the mercy of Allah and His bounty, and righteous deeds. And Allah is the Owner of great bounty upon His believing servants.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
-    "m.muminun"
+    "m.muminun",
+    "m.rabb"
    ],
    "termExceptions": {
     "m.rabb": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "57:21",
-     "ar": "مغفرة من ربكم وجنة عرضها كعرض السماء والأرض"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "57:21",
+     "sura": 57,
+     "aya": 21,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "um perdão de vosso Senhor",
+     "ar": "مَغْفِرَةٍ مِّن رَّبِّكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "57:21",
+     "sura": 57,
+     "aya": 21,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "um Paraíso, cuja amplidão é como a do céu e da terra, preparado",
+     "ar": "وَجَنَّةٍ عَرْضُهَا كَعَرْضِ السَّمَاءِ وَالْأَرْضِ أُعِدَّتْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:57:23",
@@ -83782,33 +83820,52 @@
    "id": "quran:57:27",
    "ar": "ثم أتبعنا على آثار نوح وإبراهيم برسلنا الذين أرسلناهم بالبينات، وقفَّينا بعيسى ابن مريم، وآتيناه الإنجيل، وجعلنا في قلوب الذين اتبعوه على دينه لينًا وشفقة، فكانوا متوادِّين فيما بينهم، وابتدعوا رهبانية بالغلوِّ في العبادة ما فرضناها عليهم، بل هم الذين التزموا بها من تلقاء أنفسهم، قَصْدُهم بذلك رضا الله، فما قاموا بها حق القيام، فآتينا الذين آمنوا منهم بالله ورسله أجرهم حسب إيمانهم، وكثير منهم خارجون عن طاعة الله مكذبون بنبيه محمد صلى الله عليه وسلم.",
    "sentences": [
-    "Depois fizemos seguir, nas pegadas de Noé e de Abraão, os Nossos mensageiros que enviamos com as evidências, (wa-qaffayna bi-'isa bni maryama wa-ataynahu l-injila wa-ja'alna fi qulubi lladhina ttaba'uhu) na sua religião brandura e compaixão, e eram afetuosos entre si; e inventaram um monaquismo, pelo exagero na adoração, que não lhes prescrevemos; antes, foram eles que se obrigaram a ele por si mesmos, visando com isso o agrado de Allah, mas não o observaram como devia ser observado; então demos aos que dentre eles creram em Allah e nos Seus mensageiros a sua recompensa segundo a sua fé, e muitos deles se afastam da obediência a Allah, desmentindo o Seu Profeta Muhammad ﷺ."
+    "Depois fizemos seguir, nas pegadas de Noé e de Abraão, os Nossos mensageiros que enviamos com as evidências, “E fizemos seguir Jesus, filho de Maria” [57:27, tradução do significado, Nasr], e demos-lhe o Evangelho; “E fizemos, nos corações dos que o seguiram” [57:27, tradução do significado, Nasr], na sua religião, brandura e compaixão, e eram afetuosos entre si; e inventaram um monaquismo, pelo exagero na adoração, que não lhes prescrevemos; antes, foram eles que se obrigaram a ele por si mesmos, visando com isso o agrado de Allah, mas não o observaram como devia ser observado; então demos aos que dentre eles creram em Allah e nos Seus mensageiros a sua recompensa segundo a sua fé, e muitos deles se afastam da obediência a Allah, desmentindo o Seu Profeta Muhammad ﷺ."
    ],
-   "text": "Depois fizemos seguir, nas pegadas de Noé e de Abraão, os Nossos mensageiros que enviamos com as evidências, (wa-qaffayna bi-'isa bni maryama wa-ataynahu l-injila wa-ja'alna fi qulubi lladhina ttaba'uhu) na sua religião brandura e compaixão, e eram afetuosos entre si; e inventaram um monaquismo, pelo exagero na adoração, que não lhes prescrevemos; antes, foram eles que se obrigaram a ele por si mesmos, visando com isso o agrado de Allah, mas não o observaram como devia ser observado; então demos aos que dentre eles creram em Allah e nos Seus mensageiros a sua recompensa segundo a sua fé, e muitos deles se afastam da obediência a Allah, desmentindo o Seu Profeta Muhammad ﷺ.",
+   "text": "Depois fizemos seguir, nas pegadas de Noé e de Abraão, os Nossos mensageiros que enviamos com as evidências, “E fizemos seguir Jesus, filho de Maria” [57:27, tradução do significado, Nasr], e demos-lhe o Evangelho; “E fizemos, nos corações dos que o seguiram” [57:27, tradução do significado, Nasr], na sua religião, brandura e compaixão, e eram afetuosos entre si; e inventaram um monaquismo, pelo exagero na adoração, que não lhes prescrevemos; antes, foram eles que se obrigaram a ele por si mesmos, visando com isso o agrado de Allah, mas não o observaram como devia ser observado; então demos aos que dentre eles creram em Allah e nos Seus mensageiros a sua recompensa segundo a sua fé, e muitos deles se afastam da obediência a Allah, desmentindo o Seu Profeta Muhammad ﷺ.",
    "backSentences": [
-    "Then We sent after them, in the footsteps of Nuh and Ibrahim, Our messengers whom We sent with the clear proofs, (wa-qaffayna bi-'isa bni maryama wa-ataynahu l-injila wa-ja'alna fi qulubi lladhina ttaba'uhu) in his religion gentleness and compassion, so they were affectionate among themselves; and they innovated a monasticism by exaggeration in worship which We had not prescribed for them; rather, they themselves took it upon themselves of their own accord, intending by it the good pleasure of Allah, but they did not observe it as it should be observed; so We gave those of them who believed in Allah and His messengers their reward according to their faith, and many of them are departing from obedience to Allah, denying His Prophet Muhammad ﷺ."
+    "Then We sent after them, in the footsteps of Nuh and Ibrahim, Our messengers whom We sent with the clear proofs, “And We sent following them Jesus, son of Mary” [57:27, translation of the meaning, Nasr], and gave him the Gospel; “And We placed in the hearts of those who followed him” [57:27, translation of the meaning, Nasr], in his religion, gentleness and compassion, so they were affectionate among themselves; and they innovated a monasticism by exaggeration in worship which We had not prescribed for them; rather, they themselves took it upon themselves of their own accord, intending by it the good pleasure of Allah, but they did not observe it as it should be observed; so We gave those of them who believed in Allah and His messengers their reward according to their faith, and many of them are departing from obedience to Allah, denying His Prophet Muhammad ﷺ."
    ],
-   "backTranslation": "Then We sent after them, in the footsteps of Nuh and Ibrahim, Our messengers whom We sent with the clear proofs, (wa-qaffayna bi-'isa bni maryama wa-ataynahu l-injila wa-ja'alna fi qulubi lladhina ttaba'uhu) in his religion gentleness and compassion, so they were affectionate among themselves; and they innovated a monasticism by exaggeration in worship which We had not prescribed for them; rather, they themselves took it upon themselves of their own accord, intending by it the good pleasure of Allah, but they did not observe it as it should be observed; so We gave those of them who believed in Allah and His messengers their reward according to their faith, and many of them are departing from obedience to Allah, denying His Prophet Muhammad ﷺ.",
+   "backTranslation": "Then We sent after them, in the footsteps of Nuh and Ibrahim, Our messengers whom We sent with the clear proofs, “And We sent following them Jesus, son of Mary” [57:27, translation of the meaning, Nasr], and gave him the Gospel; “And We placed in the hearts of those who followed him” [57:27, translation of the meaning, Nasr], in his religion, gentleness and compassion, so they were affectionate among themselves; and they innovated a monasticism by exaggeration in worship which We had not prescribed for them; rather, they themselves took it upon themselves of their own accord, intending by it the good pleasure of Allah, but they did not observe it as it should be observed; so We gave those of them who believed in Allah and His messengers their reward according to their faith, and many of them are departing from obedience to Allah, denying His Prophet Muhammad ﷺ.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.ibrahim",
+    "m.isa",
     "m.nabi",
     "m.saw"
    ],
    "termExceptions": {
     "m.isa": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "57:27",
-     "ar": "وقفَّينا بعيسى ابن مريم، وآتيناه الإنجيل، وجعلنا في قلوب الذين اتبعوه"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "57:27",
+     "sura": 57,
+     "aya": 27,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E fizemos seguir Jesus, filho de Maria",
+     "ar": "وَقَفَّيْنَا بِعِيسَى ابْنِ مَرْيَمَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "57:27",
+     "sura": 57,
+     "aya": 27,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E fizemos, nos corações dos que o seguiram",
+     "ar": "وَجَعَلْنَا فِي قُلُوبِ الَّذِينَ اتَّبَعُوهُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:57:28",
@@ -83837,28 +83894,35 @@
    "ar": "أعطاكم الله تعالى ذلك كله؛ ليعلم أهل الكتاب الذين لم يؤمنوا بمحمد صلى الله عليه وسلم، أنهم لا يقدرون على شيء مِن فضل الله يكسبونه لأنفسهم أو يمنحونه لغيرهم، وأن الفضل كله بيد الله وحده يؤتيه مَن يشاء من عباده، والله ذو الفضل العظيم على خلقه.",
    "sentences": [
     "Allah, o Altíssimo, deu-vos tudo isso;",
-    "para que os Povos do Livro, que não creram em Muhammad ﷺ, saibam que não (yaqdiruna 'ala shay'in min fadli llahi), para obtê-la para si mesmos ou concedê-la a outros, e que toda a graça está na Mão de Allah somente; Ele a concede a quem quer dentre os Seus servos; e Allah é Possuidor de imensa graça sobre a Sua criação."
+    "para que os Povos do Livro, que não creram em Muhammad ﷺ, saibam “que nada podem sobre o favor de Allah” [57:29, tradução do significado, Nasr], para obtê-lo para si mesmos ou concedê-lo a outros, e que toda a graça está na Mão de Allah somente; Ele a concede a quem quer dentre os Seus servos; e Allah é Possuidor de imensa graça sobre a Sua criação."
    ],
-   "text": "Allah, o Altíssimo, deu-vos tudo isso; para que os Povos do Livro, que não creram em Muhammad ﷺ, saibam que não (yaqdiruna 'ala shay'in min fadli llahi), para obtê-la para si mesmos ou concedê-la a outros, e que toda a graça está na Mão de Allah somente; Ele a concede a quem quer dentre os Seus servos; e Allah é Possuidor de imensa graça sobre a Sua criação.",
+   "text": "Allah, o Altíssimo, deu-vos tudo isso; para que os Povos do Livro, que não creram em Muhammad ﷺ, saibam “que nada podem sobre o favor de Allah” [57:29, tradução do significado, Nasr], para obtê-lo para si mesmos ou concedê-lo a outros, e que toda a graça está na Mão de Allah somente; Ele a concede a quem quer dentre os Seus servos; e Allah é Possuidor de imensa graça sobre a Sua criação.",
    "backSentences": [
     "Allah the Exalted has given you all of that;",
-    "so that the People of the Book, who did not believe in Muhammad ﷺ, may know that they do not (yaqdiruna 'ala shay'in min fadli llahi), to earn it for themselves or grant it to others, and that all bounty is in the Hand of Allah alone; He gives it to whom He wills of His servants; and Allah is the Owner of great bounty upon His creation."
+    "so that the People of the Book, who did not believe in Muhammad ﷺ, may know “that they are not able to obtain anything of the bounty of Allah” [57:29, translation of the meaning, Nasr], to earn it for themselves or grant it to others, and that all bounty is in the Hand of Allah alone; He gives it to whom He wills of His servants; and Allah is the Owner of great bounty upon His creation."
    ],
-   "backTranslation": "Allah the Exalted has given you all of that; so that the People of the Book, who did not believe in Muhammad ﷺ, may know that they do not (yaqdiruna 'ala shay'in min fadli llahi), to earn it for themselves or grant it to others, and that all bounty is in the Hand of Allah alone; He gives it to whom He wills of His servants; and Allah is the Owner of great bounty upon His creation.",
+   "backTranslation": "Allah the Exalted has given you all of that; so that the People of the Book, who did not believe in Muhammad ﷺ, may know “that they are not able to obtain anything of the bounty of Allah” [57:29, translation of the meaning, Nasr], to earn it for themselves or grant it to others, and that all bounty is in the Hand of Allah alone; He gives it to whom He wills of His servants; and Allah is the Owner of great bounty upon His creation.",
    "glossaryTerms": [
     "m.allah",
     "m.saw"
    ],
-   "partialQuotes": [
-    {
-     "ref": "57:29",
-     "ar": "يقدرون على شيء مِن فضل الله"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "57:29",
+     "sura": 57,
+     "aya": 29,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "que nada podem sobre o favor de Allah",
+     "ar": "أَلَّا يَقْدِرُونَ عَلَىٰ شَيْءٍ مِّن فَضْلِ اللَّهِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:58:1",
@@ -83953,30 +84017,38 @@
    "ar": "ألم تعلم أن الله تعالى يعلم كل شيء في السموات والأرض؟ ما يتناجى ثلاثة مِن خلقه بحديث سرٍّ إلا هو رابعهم بعلمه وإحاطته، ولا خمسة إلا هو سادسهم، ولا أقلُّ من هذه الأعداد المذكورة ولا أكثرُ منها إلا هو معهم بعلمه في أيِّ مكان كانوا، لا يخفى عليه شيء من أمرهم، ثم يخبرهم تعالى يوم القيامة بما عملوا من خير وشر ويجازيهم عليه. إن الله بكل شيء عليم.",
    "sentences": [
     "Não sabes que Allah, o Altíssimo, sabe tudo o que há nos céus e na terra?",
-    "Não há três da Sua criação que conversem em segredo sem que Ele seja o quarto deles, pelo Seu conhecimento e pela Sua abrangência, (wa-la khamsatin illa huwa sadisuhum wa-la) menos do que estes números mencionados, nem mais do que eles, sem que Ele esteja com eles pelo Seu conhecimento, onde quer que estejam; nada do seu assunto Lhe é oculto; depois Ele, exaltado seja, informá-los-á, no Dia da Ressurreição, do que fizeram de bem e de mal, e retribuí-los-á por isso.",
+    "Não há três da Sua criação que conversem em segredo sem que Ele seja o quarto deles, pelo Seu conhecimento e pela Sua abrangência, “nem entre cinco, sem que Ele seja O sexto deles” [58:7, tradução do significado, Nasr], nem menos do que estes números mencionados, nem mais do que eles, sem que Ele esteja com eles pelo Seu conhecimento, onde quer que estejam; nada do seu assunto Lhe é oculto; depois Ele, exaltado seja, informá-los-á, no Dia da Ressurreição, do que fizeram de bem e de mal, e retribuí-los-á por isso.",
     "Allah é Conhecedor de todas as coisas."
    ],
-   "text": "Não sabes que Allah, o Altíssimo, sabe tudo o que há nos céus e na terra? Não há três da Sua criação que conversem em segredo sem que Ele seja o quarto deles, pelo Seu conhecimento e pela Sua abrangência, (wa-la khamsatin illa huwa sadisuhum wa-la) menos do que estes números mencionados, nem mais do que eles, sem que Ele esteja com eles pelo Seu conhecimento, onde quer que estejam; nada do seu assunto Lhe é oculto; depois Ele, exaltado seja, informá-los-á, no Dia da Ressurreição, do que fizeram de bem e de mal, e retribuí-los-á por isso. Allah é Conhecedor de todas as coisas.",
+   "text": "Não sabes que Allah, o Altíssimo, sabe tudo o que há nos céus e na terra? Não há três da Sua criação que conversem em segredo sem que Ele seja o quarto deles, pelo Seu conhecimento e pela Sua abrangência, “nem entre cinco, sem que Ele seja O sexto deles” [58:7, tradução do significado, Nasr], nem menos do que estes números mencionados, nem mais do que eles, sem que Ele esteja com eles pelo Seu conhecimento, onde quer que estejam; nada do seu assunto Lhe é oculto; depois Ele, exaltado seja, informá-los-á, no Dia da Ressurreição, do que fizeram de bem e de mal, e retribuí-los-á por isso. Allah é Conhecedor de todas as coisas.",
    "backSentences": [
     "Do you not know that Allah the Exalted knows everything in the heavens and the earth?",
-    "No three of His creation converse in secret talk but He is their fourth by His knowledge and encompassing, (wa-la khamsatin illa huwa sadisuhum wa-la) fewer than these mentioned numbers nor more than them but He is with them by His knowledge wherever they are; nothing of their affair is hidden from Him; then He, exalted be He, will inform them on the Day of Resurrection of what they did of good and evil and recompense them for it.",
+    "No three of His creation converse in secret talk but He is their fourth by His knowledge and encompassing, “nor of five but He is the sixth of them” [58:7, translation of the meaning, Nasr], nor fewer than these mentioned numbers nor more than them but He is with them by His knowledge wherever they are; nothing of their affair is hidden from Him; then He, exalted be He, will inform them on the Day of Resurrection of what they did of good and evil and recompense them for it.",
     "Allah knows all things."
    ],
-   "backTranslation": "Do you not know that Allah the Exalted knows everything in the heavens and the earth? No three of His creation converse in secret talk but He is their fourth by His knowledge and encompassing, (wa-la khamsatin illa huwa sadisuhum wa-la) fewer than these mentioned numbers nor more than them but He is with them by His knowledge wherever they are; nothing of their affair is hidden from Him; then He, exalted be He, will inform them on the Day of Resurrection of what they did of good and evil and recompense them for it. Allah knows all things.",
+   "backTranslation": "Do you not know that Allah the Exalted knows everything in the heavens and the earth? No three of His creation converse in secret talk but He is their fourth by His knowledge and encompassing, “nor of five but He is the sixth of them” [58:7, translation of the meaning, Nasr], nor fewer than these mentioned numbers nor more than them but He is with them by His knowledge wherever they are; nothing of their affair is hidden from Him; then He, exalted be He, will inform them on the Day of Resurrection of what they did of good and evil and recompense them for it. Allah knows all things.",
    "glossaryTerms": [
     "m.allah",
     "m.qiyamah"
    ],
-   "partialQuotes": [
-    {
-     "ref": "58:7",
-     "ar": "ولا خمسة إلا هو سادسهم، ولا"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "58:7",
+     "sura": 58,
+     "aya": 7,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "nem entre cinco, sem que Ele seja O sexto deles",
+     "ar": "وَلَا خَمْسَةٍ إِلَّا هُوَ سَادِسُهُمْ",
+     "span": true,
+     "edge": "ولا"
+    }
+   ]
   },
   {
    "id": "quran:58:9",
@@ -84117,30 +84189,37 @@
    "ar": "غلب عليهم الشيطان، واستولى عليهم، حتى تركوا أوامر الله والعمل بطاعته، أولئك حزب الشيطان وأتباعه. ألا إن حزب الشيطان هم الخاسرون في الدنيا والآخرة.",
    "sentences": [
     "Satã dominou-os e apoderou-se deles, até que deixaram as ordens de Allah e a prática da Sua obediência; esses são o partido de Satã e os seus seguidores.",
-    "(ala inna hizba sh-shaytani humu l-khasirun) neste mundo e na Outra Vida."
+    "“Ora, por certo, os do partido de Satã, são eles os perdedores” [58:19, tradução do significado, Nasr] neste mundo e na Outra Vida."
    ],
-   "text": "Satã dominou-os e apoderou-se deles, até que deixaram as ordens de Allah e a prática da Sua obediência; esses são o partido de Satã e os seus seguidores. (ala inna hizba sh-shaytani humu l-khasirun) neste mundo e na Outra Vida.",
+   "text": "Satã dominou-os e apoderou-se deles, até que deixaram as ordens de Allah e a prática da Sua obediência; esses são o partido de Satã e os seus seguidores. “Ora, por certo, os do partido de Satã, são eles os perdedores” [58:19, tradução do significado, Nasr] neste mundo e na Outra Vida.",
    "backSentences": [
     "Satan has overcome them and taken hold of them, until they abandoned the commands of Allah and acting in His obedience; those are the party of Satan and his followers.",
-    "(ala inna hizba sh-shaytani humu l-khasirun) in this world and the Hereafter."
+    "“Unquestionably, the party of Satan, they are the losers” [58:19, translation of the meaning, Nasr] in this world and the Hereafter."
    ],
-   "backTranslation": "Satan has overcome them and taken hold of them, until they abandoned the commands of Allah and acting in His obedience; those are the party of Satan and his followers. (ala inna hizba sh-shaytani humu l-khasirun) in this world and the Hereafter.",
+   "backTranslation": "Satan has overcome them and taken hold of them, until they abandoned the commands of Allah and acting in His obedience; those are the party of Satan and his followers. “Unquestionably, the party of Satan, they are the losers” [58:19, translation of the meaning, Nasr] in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.dunya",
     "m.shaytan"
    ],
-   "partialQuotes": [
-    {
-     "ref": "58:19",
-     "ar": "ألا إن حزب الشيطان هم الخاسرون"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "58:19",
+     "sura": 58,
+     "aya": 19,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Ora, por certo, os do partido de Satã, são eles os perdedores",
+     "ar": "أَلَا إِنَّ حِزْبَ الشَّيْطَانِ هُمُ الْخَاسِرُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:58:20",
@@ -84168,26 +84247,44 @@
    "id": "quran:59:1",
    "ar": "نزَّه الله عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو العزيز الذي لا يغالَب، الحكيم في قَدَره وتدبيره وصنعه وتشريعه، يضع الأمور في مواضعها.",
    "sentences": [
-    "Allah é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – que não é vencido, o Sábio no Seu decreto, na Sua gestão, na Sua obra e na Sua legislação, que põe as coisas nos seus devidos lugares."
+    "“O que há nos céus e o que há na terra glorificam a Allah” [59:1, tradução do significado, Nasr], declarando-O isento de tudo o que não Lhe convém; “E Ele é O Todo-Poderoso” [59:1, tradução do significado, Nasr], que não é vencido, o Sábio no Seu decreto, na Sua gestão, na Sua obra e na Sua legislação, que põe as coisas nos seus devidos lugares."
    ],
-   "text": "Allah é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – que não é vencido, o Sábio no Seu decreto, na Sua gestão, na Sua obra e na Sua legislação, que põe as coisas nos seus devidos lugares.",
+   "text": "“O que há nos céus e o que há na terra glorificam a Allah” [59:1, tradução do significado, Nasr], declarando-O isento de tudo o que não Lhe convém; “E Ele é O Todo-Poderoso” [59:1, tradução do significado, Nasr], que não é vencido, o Sábio no Seu decreto, na Sua gestão, na Sua obra e na Sua legislação, que põe as coisas nos seus devidos lugares.",
    "backSentences": [
-    "Allah is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places."
+    "“Whatever is in the heavens and whatever is on the earth glorifies Allah” [59:1, translation of the meaning, Nasr], declaring Him free of all that does not befit Him; “And He is the Exalted in Might” [59:1, translation of the meaning, Nasr], who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places."
    ],
-   "backTranslation": "Allah is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places.",
+   "backTranslation": "“Whatever is in the heavens and whatever is on the earth glorifies Allah” [59:1, translation of the meaning, Nasr], declaring Him free of all that does not befit Him; “And He is the Exalted in Might” [59:1, translation of the meaning, Nasr], who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "59:1",
-     "ar": "ما في السموات وما في الأرض، وهو العزيز"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "59:1",
+     "sura": 59,
+     "aya": 1,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "O que há nos céus e o que há na terra glorificam a Allah",
+     "ar": "سَبَّحَ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "59:1",
+     "sura": 59,
+     "aya": 1,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E Ele é O Todo-Poderoso",
+     "ar": "وَهُوَ الْعَزِيزُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:59:3",
