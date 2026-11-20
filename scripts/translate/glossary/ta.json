@@ -1996,6 +1996,37 @@
    "render": "அஸ்-ஸுத்தீ",
    "back": "as-Suddi",
    "note": "the tabi'i exegete; added for the names sharh (ta), method 2; pending the Opus review"
+  },
+  "name.alibntalhah": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "அலீ இப்னு அபீ தல்ஹா",
+   "back": "Ali ibn Abi Talhah",
+   "note": "added for the names sharh (ta), method 2; pending the Opus review. the tabi'i narrator from Ibn Abbas; not Ali ibn Abi Talib"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "அல்-அஃமஷ்",
+   "back": "al-A'mash",
+   "note": "added for the names sharh (ta), method 2; pending the Opus review. the tabi'i narrator, in the isnad of the card of as-Samad"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "ஷகீக்",
+   "back": "Shaqiq",
+   "note": "added for the names sharh (ta), method 2; pending the Opus review. Shaqiq ibn Salamah, in the same isnad; the Arabic reads «عن شقيق عن أبي وائل» and the translation follows the card as it is (Shaqiq ibn Salamah is known as Abu Wa'il)"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "அபூ வாயில்",
+   "back": "Abu Wa'il",
+   "note": "added for the names sharh (ta), method 2; pending the Opus review. the same isnad; the genitive form as the card writes it"
   }
  },
  "templates": {
