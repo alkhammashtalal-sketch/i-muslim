@@ -1863,6 +1863,62 @@
    "render": "ሙጃሂድ",
    "back": "Mujahid",
    "how": "transliteration"
+  },
+  "name.dahhakshort": {
+   "ar": "الضحاك",
+   "translit": "aḍ-Ḍaḥḥāk ibn Muzāḥim",
+   "render": "አድ-ዶሓክ ቢን ሙዛሒም",
+   "back": "ad-Dahhak ibn Muzahim",
+   "how": "transliteration",
+   "note": "the bare «الضحاك» of the tafsir on the names cards (61.meaning.2, 70.deep.x) is ad-Dahhak ibn Muzahim, who narrates from Ibn Abbas; not s.name.dahhak (ad-Dahhak ibn Abd ar-Rahman, a salaf name of another set)"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "ኢብኑ ዘይድ",
+   "back": "Ibn Zayd",
+   "how": "transliteration",
+   "note": "«ابن زيد» in Ibn Kathir's tafsir (61.meaning.2, 70.meaning.2), as the other languages' glossaries have him"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "ሰዒድ ቢን ጁበይር",
+   "back": "Said ibn Jubayr",
+   "how": "transliteration",
+   "note": "Sa'id ibn Jubayr, the Successor, in Ibn Kathir's list on 4:85 (70.meaning.2)"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "አስ-ሱዲይ",
+   "back": "as-Suddi",
+   "how": "transliteration",
+   "note": "as-Suddi in Ibn Kathir's list on 4:85 (70.meaning.2)"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "ዐጧእ",
+   "back": "Ata",
+   "how": "transliteration",
+   "note": "bare «عطاء» in Ibn Kathir's list on 4:85 (70.meaning.2); the source does not give his father's name; «عطاء» as giving (99.deep.4) is COMMON_PERSON"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "ዐጢያ",
+   "back": "Atiyyah",
+   "how": "transliteration",
+   "note": "bare «عطية» in Ibn Kathir's list on 4:85 (70.meaning.2); the source does not give his father's name"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "መጦር አል-ወራቅ",
+   "back": "Matar al-Warraq",
+   "how": "transliteration",
+   "note": "Matar al-Warraq in Ibn Kathir's list on 4:85 (70.meaning.2)"
   }
  },
  "templates": {
