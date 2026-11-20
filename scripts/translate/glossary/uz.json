@@ -1849,6 +1849,18 @@
    "translit": "Ibrāhīm",
    "render": "Иброҳим",
    "back": "Ibrahim"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Одам",
+   "back": "Adam"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Яъқуб",
+   "back": "Yaqub"
   }
  },
  "templates": {
