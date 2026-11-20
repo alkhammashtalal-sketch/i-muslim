@@ -2171,6 +2171,159 @@
    "how": "transliteration",
    "status": "draft",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "Ikrima",
+   "render": "Ikrima",
+   "back": "Ikrima",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 1-50, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.alibnabitalhah": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "Ali ibn Abi Talha",
+   "render": "Ali ibn Abi Talha",
+   "back": "Ali ibn Abi Talha",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 1-50, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathir",
+   "render": "Ibn Kathir",
+   "back": "Ibn Kathir",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 1-50, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Sa'di",
+   "render": "as-Sa'di",
+   "back": "as-Sa'di",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 1-50, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn Uthaimin",
+   "render": "Ibn Uthaimin",
+   "back": "Ibn Uthaimin",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 1-50, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.tabari": {
+   "ar": "الطبري",
+   "translit": "at-Tabari",
+   "render": "at-Tabari",
+   "back": "at-Tabari",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 1-50, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.wahbibnmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Wahb ibn Munabbih",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujahid",
+   "render": "Mujahid",
+   "back": "Mujahid",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "ad-Dahhak",
+   "render": "ad-Dahhak",
+   "back": "ad-Dahhak",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zayd",
+   "back": "Ibn Zayd",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "Ata'",
+   "render": "Ata'",
+   "back": "Ata'",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "Atiyyah",
+   "render": "Atiyyah",
+   "back": "Atiyyah",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Matar al-Warraq",
+   "render": "Matar al-Warraq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Sa'id ibn Jubayr",
+   "render": "Sa'id ibn Jubayr",
+   "back": "Sa'id ibn Jubayr",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddi",
+   "render": "as-Suddi",
+   "back": "as-Suddi",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-A'mash",
+   "render": "al-A'mash",
+   "back": "al-A'mash",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqiq",
+   "render": "Shaqiq",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abu Wa'il",
+   "render": "Abu Wa'il",
+   "back": "Abu Wa'il",
+   "how": "transliteration",
+   "note": "added for the names sharh (ha), cards 51-99, Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ha-1.3-0072): the Latin form as the other Hausa names write them, and as the reviewed items write it"
   }
  },
  "templates": {
@@ -2925,6 +3078,41 @@
     ],
     "back": "a mirage",
     "attested": "Gummi 24:39 «ƙawalwalniyã» (and its footnote «ƙawalwalniyar»); «ruɗin ido na hamada» is in neither Gummi nor HadeethEnc ha (review 01–09)"
+   }
+  }
+ },
+ "namesSharh": {
+  "about": "The fixed formulas of the full explanation of the Names in Hausa (data/method2/names-sharh/ha.json), each in HadeethEnc Hausa's own human wording, because the human source comes first (CLAUDE.md §1, rule 1; decisions-1.3 #228's rule: the source's most frequent form). «render» is the form written outside « » quotes; a quote keeps its source's wording. «hadeethenc» counts the occurrences in data/raw/hadeethenc-dl/ha/ha.csv.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "bless.prophet": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā llāhu ʿalayhi wa-sallam",
+    "render": "tsira da amincin Allah su tabbata agare shi",
+    "back": "may Allah's peace and blessings be upon him",
+    "hadeethenc": {
+     "arabic": "صلى الله عليه وسلم",
+     "usage": "tsira da amincin Allah su tabbata agare shi",
+     "n": 2057,
+     "note": "«a gare shi» (spaced) 1081 times, «agareshi» 44"
+    },
+    "status": "draft",
+    "note": "added for the names sharh (ha), cards 1-50: the blessing formulas as HadeethEnc Hausa writes them most often (decision 228's rule), counted in data/raw/hadeethenc-dl/ha/ha.csv; draft until the independent review; moved from `terms` (the grade-and-takhrij section, where the takhrij rows quote the formula inside a hadith's Arabic that stays as it is) to `namesSharh`, as the Somali glossary keeps its formulas, at the merge of the two ha reviews"
+   },
+   "bless.prophets": {
+    "ar": "عليه السلام",
+    "translit": "ʿalayhi s-salām",
+    "render": "aminci ya tabbata agare shi",
+    "back": "peace be upon him",
+    "hadeethenc": {
+     "arabic": "عليه السلام",
+     "usage": "aminci ya tabbata agare shi",
+     "n": 12,
+     "note": "the other common form «amincin Allah ya tabbata a gare shi» 5 times"
+    },
+    "status": "draft",
+    "note": "added for the names sharh (ha), cards 1-50: the blessing formulas as HadeethEnc Hausa writes them most often (decision 228's rule), counted in data/raw/hadeethenc-dl/ha/ha.csv; draft until the independent review; moved from `terms` (the grade-and-takhrij section, where the takhrij rows quote the formula inside a hadith's Arabic that stays as it is) to `namesSharh`, as the Somali glossary keeps its formulas, at the merge of the two ha reviews"
    }
   }
  }
