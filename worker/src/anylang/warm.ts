@@ -31,7 +31,7 @@
 //
 // The order of spending (add211 §2): phase 1, every language's interface; phase 2, the short content; only then the
 // on-demand long texts. The driver (scripts/anylang/warm.ts) runs phase «ui» over every language before «content». A
-// phase run to its end for a language is marked (anylang_warm_done, migration 0021), and once every listed language has
+// phase whole for a language (phaseWhole: every part and showable text kept) is marked (anylang_warm_done, migration 0021), and once every listed language has
 // passed both, the row «*»/«short»: the routes hold the long texts until then while anylang.json onDemandLong is
 // «after_warm» (spend.ts refusal).
 //
@@ -269,8 +269,36 @@ export async function contentUnit(env: Env, lang: string, at: number, call: Call
 export async function warmUnit(env: Env, lang: string, phase: 'ui' | 'content' | 'seal', at: number, call: Call, read: Reader = d1Reader(env), items?: readonly ShortItem[]): Promise<Unit> {
   if (phase === 'seal') return { did: 'seal', next: 0, done: true, pack: await sealPack(env, lang, read, items) }
   const unit = phase === 'ui' ? await uiUnit(env, lang, at, call) : await contentUnit(env, lang, at, call, read, items)
-  if (unit.done && !unit.refused) await markPassed(env, lang, phase)
+  if (unit.done && !unit.refused && (await phaseWhole(env, lang, phase, read, items))) await markPassed(env, lang, phase)
   return unit
+}
+
+/** True when the warm-up's `phase` of `lang` is whole, so it may be marked passed (the order of add-on 0072-add211 §2):
+ *  every interface part kept at this version; every short text kept with its slots, or one this language cannot show
+ *  (prepare null, as the walk skips it). A walk that reached its end past a part or text the models failed (held six
+ *  hours, made by a later run) or one another request held is not whole: the long texts keep waiting for it. Read once a
+ *  language's phase reaches its end, on the admin path alone: the parts by the key's prefix, the texts each by its key. */
+export async function phaseWhole(env: Env, lang: string, phase: 'ui' | 'content', read: Reader, items: readonly ShortItem[] = SHORT_ITEMS): Promise<boolean> {
+  try {
+    if (phase === 'ui') {
+      const rows = (await env.DB.prepare('SELECT part FROM anylang_ui WHERE lang = ? AND version = ?').bind(lang, UI_VERSION).all<{ part: number }>()).results ?? []
+      return rows.filter((r) => r.part >= 0 && r.part < UI_PARTS).length >= UI_PARTS
+    }
+    const stored = await storedTexts(env, items, lang)
+    for (let k = 0; k < items.length; k++) {
+      const it = items[k]
+      const got = stored[k]
+      if (got) {
+        if (it.kind === 'salaf') continue
+        const m = richMasked(it.kind, it.id)
+        if (m && sameSlots(got, m.masked)) continue
+      }
+      if (await prepare(it, lang, read)) return false
+    }
+    return true
+  } catch {
+    return false
+  }
 }
 
 /** The warm-up has run `phase` of `lang` to its end: marked (anylang_warm_done, by its key); and when every listed language

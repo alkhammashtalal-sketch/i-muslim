@@ -19,7 +19,7 @@ import rich from '../src/config/anylang-rich.json'
 import { LISTED_WORLD } from '../../shared/world-langs'
 import { handleAnylang } from '../src/anylang/routes'
 import { SHORT_ITEMS, type ShortItem } from '../src/anylang/pack'
-import { contentUnit, markPassed, uiUnit, warmCaller, warmReport, warmUnit } from '../src/anylang/warm'
+import { contentUnit, markPassed, prepare, uiUnit, warmCaller, warmReport, warmUnit } from '../src/anylang/warm'
 import { isLongText, LIFE_SCOPE, lifetimeReached, paidCall, record, refusal, warmRefusal, warmShortDone, WARM_SCOPE } from '../src/anylang/spend'
 import { richSource, type Reader } from '../src/anylang/rich'
 import { UI_PARTS, UI_ROWS, UI_VERSION, partRows } from '../src/anylang/ui'
@@ -444,5 +444,69 @@ describe('one total, one place', () => {
     expect(warm.calls).toBe(1)
     expect(lifeRow(db)!.calls).toBe(2)
     expect(lifeRow(db)!.usd).toBeGreaterThan(warm.usd)
+  })
+})
+
+// The independent review of d77d2d9c4 (decision 219 (ج)): what it found, held here.
+describe('review: a phase is passed only when it is whole, and no paid call escapes the total', () => {
+  it('the interface: a part the models failed, or one another request holds, leaves the phase unmarked; marked once every part is kept', async () => {
+    const { env, db } = envFor()
+    const put = db.prepare('INSERT INTO anylang_ui (lang, version, part, strings, stats, created) VALUES (?, ?, ?, ?, ?, ?)')
+    for (let p = 0; p < UI_PARTS - 1; p++) put.run(LANG, UI_VERSION, p, '{}', '{}', 'x')
+    // the last part fails (the reviewer names another language): the walk reaches its end, but the phase is not whole
+    say = 'xx'
+    expect(await warmUnit(env, LANG, 'ui', UI_PARTS - 1, warmCaller(env, spentRun()), reader)).toMatchObject({ did: 'ui', made: 0, done: true })
+    expect(db.prepare('SELECT phase FROM anylang_warm_done WHERE lang = ?').all(LANG)).toEqual([])
+    // the part held by another request (or still held after the failure): skipped as waiting, still not whole
+    expect(await warmUnit(env, LANG, 'ui', 0, warmCaller(env, spentRun()), reader)).toMatchObject({ done: true, waiting: 1 })
+    expect(db.prepare('SELECT phase FROM anylang_warm_done WHERE lang = ?').all(LANG)).toEqual([])
+    // made at last: marked
+    say = LANG
+    db.prepare('DELETE FROM anylang_pending').run()
+    expect(await warmUnit(env, LANG, 'ui', UI_PARTS - 1, warmCaller(env, spentRun()), reader)).toMatchObject({ did: 'ui', made: 1, done: true })
+    expect(db.prepare('SELECT phase FROM anylang_warm_done WHERE lang = ?').all(LANG)).toEqual([{ phase: 'ui' }])
+  })
+  it('the short content: a text the models failed leaves the phase unmarked; a text the language cannot show does not hold it', async () => {
+    const { env, db } = envFor()
+    // a reader with no human text: a rich text with an ayah or hadith run cannot be shown, so it is not the warm-up's
+    const none: Reader = { ayah: async () => null, hadith: async () => null }
+    let unshown: ShortItem | undefined
+    for (const it of SHORT_ITEMS.filter((x) => x.kind !== 'salaf')) if (!(await prepare(it, LANG, none))) { unshown = it; break }
+    expect(unshown).toBeTruthy()
+    const items: ShortItem[] = [{ kind: 'salaf', id: '46' }, unshown!]
+    say = 'xx'
+    expect(await warmUnit(env, LANG, 'content', 0, warmCaller(env, spentRun()), none, items)).toMatchObject({ did: 'content', made: 0, done: true, skipped: 1 })
+    expect(db.prepare('SELECT phase FROM anylang_warm_done WHERE lang = ?').all(LANG)).toEqual([])
+    say = LANG
+    db.prepare('DELETE FROM anylang_pending').run()
+    expect(await warmUnit(env, LANG, 'content', 0, warmCaller(env, spentRun()), none, items)).toMatchObject({ did: 'content', made: 1, done: true, skipped: 1 })
+    expect(db.prepare('SELECT phase FROM anylang_warm_done WHERE lang = ?').all(LANG)).toEqual([{ phase: 'content' }])
+  })
+  it('a call the Worker stopped waiting for (timeout) is counted at its ceiling: Workers AI may still run and bill it', async () => {
+    const { env, db } = envFor()
+    const was = cfg.timeoutMs
+    cfg.timeoutMs = 20
+    try {
+      const hung = { ...env, AI: { run: () => new Promise(() => undefined) } } as unknown as Env
+      const r = await paidCall(hung, cfg.translateModel, [{ role: 'user', content: 'x'.repeat(400) }])
+      expect(r).toMatchObject({ ok: false, error: 'timeout' })
+      const life = lifeRow(db)!
+      expect(life.calls).toBe(1)
+      const price = (cfg.prices as Record<string, { input: number; output: number }>)[cfg.translateModel]
+      expect(life.usd).toBeGreaterThanOrEqual((cfg.maxTokensPart * price.output) / 1e6)
+    } finally {
+      cfg.timeoutMs = was
+    }
+  })
+  it('a record that fails once is written again: the total never misses a call for one failed batch', async () => {
+    const { env, db } = envFor()
+    let fails = 1
+    const inner = env.DB
+    const flaky = {
+      prepare: (q: string) => inner.prepare(q),
+      batch: (s: D1PreparedStatement[]) => (fails-- > 0 ? Promise.reject(new Error('D1_ERROR: network')) : inner.batch(s)),
+    } as unknown as D1Database
+    await record({ ...env, DB: flaky } as Env, cfg.translateModel, { in: 1000, out: 1000 })
+    expect(lifeRow(db)?.calls).toBe(1)
   })
 })

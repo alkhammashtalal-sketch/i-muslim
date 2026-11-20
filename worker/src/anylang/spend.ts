@@ -76,8 +76,12 @@ export async function warmShortDone(env: Env): Promise<boolean> {
 export async function paidCall(env: Env, model: string, messages: ChatMessage[], also?: string): Promise<ModelReply> {
   if (await lifetimeReached(env)) return { ok: false, error: 'lifetime_cap', usage: { in: 0, out: 0 }, ms: 0, model }
   const r = await runModel(env.AI, model, messages)
-  await record(env, model, r.usage, also)
-  return r
+  // a call the Worker stopped waiting for (timeout) may still be run, and billed, by Workers AI with no usage seen here:
+  // counted at its ceiling (each character of the prompt a token in, maxTokensPart out), so the total errs above what was
+  // paid, never below
+  const usage = !r.ok && r.error === 'timeout' ? { in: messages.reduce((a, m) => a + m.content.length, 0), out: cfg.maxTokensPart } : r.usage
+  await record(env, model, usage, also)
+  return { ...r, usage }
 }
 
 export async function spentToday(env: Env): Promise<number | null> {
@@ -134,7 +138,9 @@ export async function record(env: Env, model: string, usage: Usage, also?: strin
     ]
     if (layer) stmts.push(env.DB.prepare(UPSERT).bind(WARM_TOTAL, LIFE_SCOPE, usage.in, usage.out, usd))
     if (also) for (const d of [day, WARM_TOTAL]) stmts.push(env.DB.prepare(UPSERT).bind(d, also, usage.in, usage.out, usd))
-    const rs = await env.DB.batch(stmts)
+    // written again once if the batch fails (the call is paid already): a failure that hid a commit counts it twice,
+    // which errs above the cap's total, never below
+    const rs = await env.DB.batch(stmts).catch(() => env.DB.batch(stmts))
     const row = rs[0]?.results?.[0] as { usd: number; alerted: string | null } | undefined
     if (row && !row.alerted && row.usd >= cfg.alertAt * cfg.dailyBudgetUsd) {
       const at = new Date().toISOString()
