@@ -15,17 +15,17 @@
    "sentences": [
     "Et de même que Nous avons révélé aux prophètes avant toi - ô Prophète - Nous t'avons révélé un Coran venant de Nous, tu ne savais pas avant lui ce qu'étaient les livres antérieurs ni la foi ni les lois divines.",
     "Mais Nous avons fait du Coran une lumière pour les gens, (nahdi bihi man nasha'u min 'ibadina) – Nous guidons – vers le droit chemin.",
-    "Et toi - ô Messager - tu guides et tu montres, avec la permission d'Allah, vers un droit chemin - qui est l'islam - le chemin d'Allah, à qui appartient la royauté de tout (ma fi s-samawati wama fi l-'ardi), sans associé en cela.",
+    "Et toi - ô Messager - tu guides et tu montres, avec la permission d'Allah, (ila siratin mustaqimin) - vers un droit chemin, qui est l'islam - (sirati Allahi lladhi lahu) - le chemin d'Allah, à qui appartient - la royauté de tout (ma fi s-samawati wama fi l-'ardi), sans associé en cela.",
     "Certes, c'est vers Allah - ô gens - que reviennent toutes vos affaires, bonnes ou mauvaises, et Il rétribuera chacun selon son œuvre : si c'est un bien, ce sera un bien, et si c'est un mal, ce sera un mal."
    ],
-   "text": "Et de même que Nous avons révélé aux prophètes avant toi - ô Prophète - Nous t'avons révélé un Coran venant de Nous, tu ne savais pas avant lui ce qu'étaient les livres antérieurs ni la foi ni les lois divines. Mais Nous avons fait du Coran une lumière pour les gens, (nahdi bihi man nasha'u min 'ibadina) – Nous guidons – vers le droit chemin. Et toi - ô Messager - tu guides et tu montres, avec la permission d'Allah, vers un droit chemin - qui est l'islam - le chemin d'Allah, à qui appartient la royauté de tout (ma fi s-samawati wama fi l-'ardi), sans associé en cela. Certes, c'est vers Allah - ô gens - que reviennent toutes vos affaires, bonnes ou mauvaises, et Il rétribuera chacun selon son œuvre : si c'est un bien, ce sera un bien, et si c'est un mal, ce sera un mal.",
+   "text": "Et de même que Nous avons révélé aux prophètes avant toi - ô Prophète - Nous t'avons révélé un Coran venant de Nous, tu ne savais pas avant lui ce qu'étaient les livres antérieurs ni la foi ni les lois divines. Mais Nous avons fait du Coran une lumière pour les gens, (nahdi bihi man nasha'u min 'ibadina) – Nous guidons – vers le droit chemin. Et toi - ô Messager - tu guides et tu montres, avec la permission d'Allah, (ila siratin mustaqimin) - vers un droit chemin, qui est l'islam - (sirati Allahi lladhi lahu) - le chemin d'Allah, à qui appartient - la royauté de tout (ma fi s-samawati wama fi l-'ardi), sans associé en cela. Certes, c'est vers Allah - ô gens - que reviennent toutes vos affaires, bonnes ou mauvaises, et Il rétribuera chacun selon son œuvre : si c'est un bien, ce sera un bien, et si c'est un mal, ce sera un mal.",
    "backSentences": [
     "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws?",
     "But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path.",
-    "And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that.",
+    "And you - O Messenger - indeed guide and direct, by Allah's permission, (ila siratin mustaqimin) - to a straight path, which is Islam - (sirati Allahi lladhi lahu) - the path of Allah, to Whom belongs - the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that.",
     "Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil."
    ],
-   "backTranslation": "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws? But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path. And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that. Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil.",
+   "backTranslation": "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws? But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path. And you - O Messenger - indeed guide and direct, by Allah's permission, (ila siratin mustaqimin) - to a straight path, which is Islam - (sirati Allahi lladhi lahu) - the path of Allah, to Whom belongs - the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that. Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -42,6 +42,14 @@
     {
      "ref": "42:53",
      "ar": "ما في السموات وما في الأرض"
+    },
+    {
+     "ref": "42:52",
+     "ar": "إلى صراط مستقيم"
+    },
+    {
+     "ref": "42:53",
+     "ar": "صراط الله الذي له"
     }
    ],
    "mark": "machine",

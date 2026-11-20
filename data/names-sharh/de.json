@@ -2588,12 +2588,12 @@
      }
     },
     "deep.1": {
-     "tr": "Er ist es, der – so die Worte des Verses – «euch (das) lehrt, was ihr nicht wusstet», und der sie zu dem befähigt hat, wozu sie zuvor nicht fähig waren.",
+     "tr": "Er ist es, der – so die Worte des Verses – «euch gelehrt hat, was ihr nicht wusstet», und der sie zu dem befähigt hat, wozu sie zuvor nicht fähig waren.",
      "quotes": [
       {
        "kind": "human",
-       "text": "euch (das) lehrt, was ihr nicht wusstet",
-       "source": "quran:2:151",
+       "text": "euch gelehrt hat, was ihr nicht wusstet",
+       "source": "quran:2:239",
        "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
       }
      ]
@@ -5824,7 +5824,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Al-Wāsiʿ ist der, dessen Eigenschaften und Attribute und das, was mit ihnen zusammenhängt, so weit sind, dass niemand das Lob auf Ihn aufzählen kann; vielmehr ist Er, wie Er Sich selbst gelobt hat, weit an Größe, Gewalt und Herrschaft, weit an Huld und Güte, groß an Freigebigkeit und Großzügigkeit"
+     "tr": "Al-Wāsiʿ ist der, dessen Eigenschaften und Attribute und das, was mit ihnen zusammenhängt, so weit sind, dass, in den Worten des Hadith, «Ich kann Dein Lob nicht ermessen, Du bist, wie Du Dich Selbst gelobt hast»; Er ist weit an Größe, Gewalt und Herrschaft, weit an Huld und Güte, groß an Freigebigkeit und Großzügigkeit",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ich kann Dein Lob nicht ermessen, Du bist, wie Du Dich Selbst gelobt hast",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Und Er, der Erhabene, ist weit an Huld und groß an Eigenschaften und kennt eure Geheimnisse und Absichten."

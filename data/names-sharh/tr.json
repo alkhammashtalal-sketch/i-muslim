@@ -2553,12 +2553,12 @@
      }
     },
     "deep.1": {
-     "tr": "Onlara «bilmediğiniz şeyleri öğreten» ve onları güç yetiremedikleri şeye güç yetirir kılan O'dur.",
+     "tr": "O’nun «daha önce bilmediğiniz şeyleri size öğrettiği» ayette bildirilir; onları güç yetiremedikleri şeye güç yetirir kılan da O’dur.",
      "quotes": [
       {
        "kind": "human",
-       "text": "bilmediğiniz şeyleri öğreten",
-       "source": "quran:2:151",
+       "text": "daha önce bilmediğiniz şeyleri size öğrettiği",
+       "source": "quran:2:239",
        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
       }
      ]
@@ -5780,7 +5780,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Al-Wāsiʿ, sıfatları ve vasıfları ve bunlarla ilgili olanlar o kadar geniş olan Zât'tır ki hiç kimse O'nu övmeyi sayamaz; bilakis O, kendini övdüğü gibidir: azameti, saltanatı ve mülkü geniş, fazlı ve ihsanı geniş, cömertliği ve keremi büyük"
+     "tr": "Al-Wāsiʿ, sıfatları ve vasıfları ve bunlarla ilgili olanlar o kadar geniş olan Zât’tır ki, hadisin sözleriyle, «Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim. Sen kendini nasıl övdüysen öylesin»; O, azameti, saltanatı ve mülkü geniş, fazlı ve ihsanı geniş, cömertliği ve keremi büyük olandır",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim. Sen kendini nasıl övdüysen öylesin",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Yüce Allah fazlı geniş ve sıfatları büyük olandır; sizin gizlilerinizi ve niyetlerinizi bilir."
