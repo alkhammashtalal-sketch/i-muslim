@@ -10,6 +10,188 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:30:1",
+   "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Alif Laam Meem) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Alif Laam Meem) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Alif Laam Meem) The discussion of the disjointed letters has preceded at the beginning of Surat al-Baqarah."
+   ],
+   "backTranslation": "(Alif Laam Meem) The discussion of the disjointed letters has preceded at the beginning of Surat al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:1",
+   "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Alif Laam Meem) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Alif Laam Meem) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Alif Laam Meem) The discussion of the disjointed letters has preceded at the beginning of Surat al-Baqarah."
+   ],
+   "backTranslation": "(Alif Laam Meem) The discussion of the disjointed letters has preceded at the beginning of Surat al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:2",
+   "ar": "هذه الآيات آيات القرآن ذي الحكمة البالغة.",
+   "sentences": [
+    "Waɗannan ãyõyi ãyõyin Alƙur'ãni ne mai cikakkiyar hikima."
+   ],
+   "text": "Waɗannan ãyõyi ãyõyin Alƙur'ãni ne mai cikakkiyar hikima.",
+   "backSentences": [
+    "These verses are the verses of the Quran, possessor of far-reaching wisdom."
+   ],
+   "backTranslation": "These verses are the verses of the Quran, possessor of far-reaching wisdom.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:3",
+   "ar": "هذه الآيات هدى ورحمة للذين أحسنوا العمل بما أنزل الله في القرآن، وما أمرهم به رسوله محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Waɗannan ãyõyi shiriya ne da rahama ga waɗanda suka kyautata aiki da abin da Allah Ya saukar a cikin Alƙur'ãni, da abin da ManzonSa Muhammadu ﷺ ya umurce su da shi."
+   ],
+   "text": "Waɗannan ãyõyi shiriya ne da rahama ga waɗanda suka kyautata aiki da abin da Allah Ya saukar a cikin Alƙur'ãni, da abin da ManzonSa Muhammadu ﷺ ya umurce su da shi.",
+   "backSentences": [
+    "These verses are guidance and mercy for those who do good deeds by what Allah sent down in the Quran, and what His Messenger Muhammad ﷺ commanded them."
+   ],
+   "backTranslation": "These verses are guidance and mercy for those who do good deeds by what Allah sent down in the Quran, and what His Messenger Muhammad ﷺ commanded them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:4",
+   "ar": "الذين يؤدون الصلاة كاملة في أوقاتها ويؤتون الزكاة المفروضة عليهم لمستحقيها، وهم بالبعث والجزاء في الدار الآخرة يوقنون.",
+   "sentences": [
+    "Waɗanda suke tsai da salla cikakkiya a lõkutanta, kuma sunã bãyar da zakka wadda aka wajabta musu ga wanda ya cancanta, kuma sũ, game da tãyarwa da sakamako a Gidan Lãhira, sunã yin yaƙĩni."
+   ],
+   "text": "Waɗanda suke tsai da salla cikakkiya a lõkutanta, kuma sunã bãyar da zakka wadda aka wajabta musu ga wanda ya cancanta, kuma sũ, game da tãyarwa da sakamako a Gidan Lãhira, sunã yin yaƙĩni.",
+   "backSentences": [
+    "Those who establish the prayer complete in its times, and give the zakah obligated upon them to those who deserve it, and they, regarding the resurrection and recompense in the Home of the Hereafter, are certain."
+   ],
+   "backTranslation": "Those who establish the prayer complete in its times, and give the zakah obligated upon them to those who deserve it, and they, regarding the resurrection and recompense in the Home of the Hereafter, are certain.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.bath",
+    "m.salah",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:5",
+   "ar": "أولئك المتصفون بالصفات السابقة على بيان مِن ربهم ونور، وأولئك هم الفائزون في الدنيا والآخرة.",
+   "sentences": [
+    "Waɗancan mãsu siffõfin da suka gabata sunã a kan bayãni daga Ubangijinsu da haske, kuma waɗannan sũ ne mãsu cin nasara a dũniya da Lãhira."
+   ],
+   "text": "Waɗancan mãsu siffõfin da suka gabata sunã a kan bayãni daga Ubangijinsu da haske, kuma waɗannan sũ ne mãsu cin nasara a dũniya da Lãhira.",
+   "backSentences": [
+    "Those who have the preceding attributes are upon clarity from their Lord and light, and those are the winners in the world and the Hereafter."
+   ],
+   "backTranslation": "Those who have the preceding attributes are upon clarity from their Lord and light, and those are the winners in the world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:7",
+   "ar": "وإذا تتلى عليه آيات القرآن أعرض عن طاعة الله، وتكبَّر غير معتبر، كأنه لم يسمع شيئًا، كأَنَّ في أذنيه صممًا، ومَن هذه حاله فبشِّره -أيها الرسول- بعذاب مؤلم موجع في النار يوم القيامة.",
+   "sentences": [
+    "Kuma idan aka karanta ãyõyin Alƙur'ãni a gare shi, sai ya jũya bãya daga ɗã'ar Allah, kuma ya yi girman kai bã ya karɓar wa'azi, kamar dai bai ji kõme ba, kamar dai akwai wanĩ danni a kunnuwansa, kuma wanda hãlinsa kenan, to, ka yi masa bushãra – yã kai Manzo – da azãba mai raɗaɗi, mai cũtarwa a cikin wuta a Rãnar Ƙiyãma."
+   ],
+   "text": "Kuma idan aka karanta ãyõyin Alƙur'ãni a gare shi, sai ya jũya bãya daga ɗã'ar Allah, kuma ya yi girman kai bã ya karɓar wa'azi, kamar dai bai ji kõme ba, kamar dai akwai wanĩ danni a kunnuwansa, kuma wanda hãlinsa kenan, to, ka yi masa bushãra – yã kai Manzo – da azãba mai raɗaɗi, mai cũtarwa a cikin wuta a Rãnar Ƙiyãma.",
+   "backSentences": [
+    "And when the verses of the Quran are recited to him, he turned away from obedience to Allah, and was arrogant, not taking admonition, as if he had not heard anything, as if there were a heaviness in his ears, and whoever's state this is, then give him tidings – O Messenger – of a painful punishment, a harmful one, in the Fire on the Day of Resurrection."
+   ],
+   "backTranslation": "And when the verses of the Quran are recited to him, he turned away from obedience to Allah, and was arrogant, not taking admonition, as if he had not heard anything, as if there were a heaviness in his ears, and whoever's state this is, then give him tidings – O Messenger – of a painful punishment, a harmful one, in the Fire on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar",
+    "m.qiyamah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:8",
+   "ar": "إن الذين آمنوا بالله ورسوله وعملوا الصالحات التي أُمروا بها، أولئك لهم نعيم مقيم في الجنات.",
+   "sentences": [
+    "Lalle waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka aikata ayyukan ƙwarai waɗanda aka umurce su da su, waɗannan sunã da ni'ima mai dawwama a cikin gidãjen Aljanna."
+   ],
+   "text": "Lalle waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka aikata ayyukan ƙwarai waɗanda aka umurce su da su, waɗannan sunã da ni'ima mai dawwama a cikin gidãjen Aljanna.",
+   "backSentences": [
+    "Indeed those who believed in Allah and His Messenger and did the righteous deeds that they were commanded, those have lasting bliss in the gardens of Paradise."
+   ],
+   "backTranslation": "Indeed those who believed in Allah and His Messenger and did the righteous deeds that they were commanded, those have lasting bliss in the gardens of Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:9",
+   "ar": "وحياتهم في تلك الجنات حياة أبديةٌ لا تنقطع ولا تزول، وعدهم الله بذلك وعدًا حقًا. وهو سبحانه لا يُخلف وعده، وهو العزيز في أمره، الحكيم في تدبيره.",
+   "sentences": [
+    "Rãyuwarsu a cikin waɗannan gidãjen Aljanna rãyuwa ce ta dawwama bã ta yankẽwa, kuma bã ta gushẽwa, Allah Ya yi musu alkawari da haka alkawari na gaskiya.",
+    "Kuma Shĩ – Mai tsarki – bã Ya sãɓa wa alkawarinSa, kuma Shĩ ne Mabuwãyi a cikin umurninSa, Mai hikima a cikin shirinSa."
+   ],
+   "text": "Rãyuwarsu a cikin waɗannan gidãjen Aljanna rãyuwa ce ta dawwama bã ta yankẽwa, kuma bã ta gushẽwa, Allah Ya yi musu alkawari da haka alkawari na gaskiya. Kuma Shĩ – Mai tsarki – bã Ya sãɓa wa alkawarinSa, kuma Shĩ ne Mabuwãyi a cikin umurninSa, Mai hikima a cikin shirinSa.",
+   "backSentences": [
+    "Their life in those gardens of Paradise is an eternal life that is not cut off and does not cease, Allah promised them that, a true promise.",
+    "And He – Glorified – does not break His promise, and He is the Almighty in His command, the Wise in His arrangement."
+   ],
+   "backTranslation": "Their life in those gardens of Paradise is an eternal life that is not cut off and does not cease, Allah promised them that, a true promise. And He – Glorified – does not break His promise, and He is the Almighty in His command, the Wise in His arrangement.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:31:10",
    "ar": "خلق الله السموات، ورفعها بغير عمد كما تشاهدونها، وألقى في الأرض جبالا ثابتة؛ لئلا تضطرب وتتحرك فتفسد حياتكم، ونشر في الأرض مختلف أنواع الدواب، وأنزلنا من السحاب مطرًا، فأنبتنا به من الأرض من كل زوج بهيج نافع حسن المنظر.",
    "sentences": [
