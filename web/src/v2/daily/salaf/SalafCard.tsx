@@ -24,7 +24,8 @@ import { AnyText } from '../../../anylang/AnyText'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
 import { salafDeck } from '../../cards/decks'
-import { CompactCard, isCompact, SealQuote, useCardView } from '../../home/yourday/Card'
+import { useCardView } from '../../home/yourday/Card'
+import { CardButton, OpenMark, wModeOf } from '../../home/wcard/WCard'
 import './salaf.css'
 import { OnceOpened, whenOnline } from '../../../lazy-screens'
 
@@ -259,11 +260,31 @@ export function SalafCard() {
   const inLang = trLang && card ? salafIn(m2, trLang, card.n) : null
   const deck = useMemo(() => (cards && card ? salafDeck(card, lang, TITLE) : null), [cards, card, lang])
   if (!card || !(salafShown(lang) || inLang)) return null
-  // «يومك» compact (add-on 0072-add161 §2): the topic and who said it, in the reader's words where reviewed, else the card's Arabic.
-  if (isCompact(view)) {
+  // «يومك» (add-on 0072-add220 §3): the paper card folded, «من أقوال السلف ✦ <who said it>» and its topic line, in the
+  // reader's words where reviewed, else the card's Arabic; open, its top over the card as it always was.
+  const mode = wModeOf(view)
+  if (mode === 'folded' || mode === 'preview' || mode === 'head') {
     const topic = inLang?.card?.topic
     const sayer = inLang?.card?.sayer
-    return <CompactCard seal={<SealQuote />} title={inLang ? inLang.labels.title : TITLE} line={topic ?? card.topic} lineAr={!topic} sub={sayer ?? salafAttribution(card)} subAr={!sayer} />
+    return (
+      <CardButton mode={mode} className="wc-text wc-salafcard" testId="wc-salaf" part={mode === 'head' ? 'top' : 'whole'}>
+        <span className="wc-row">
+          <span className="wc-headrow" style={{ flex: 1, minWidth: 0, justifyContent: 'flex-start', display: 'block' }}>
+            <span className="wc-h">{inLang ? inLang.labels.title : TITLE}</span>
+            <span className="wc-h" aria-hidden="true">{' ✦ '}</span>
+            <span className="wc-meta" lang={sayer ? trLang! : 'ar'} dir={sayer ? undefined : 'rtl'}>
+              {sayer ?? card.sayer}
+            </span>
+            {mode !== 'head' && (
+              <span className="wc-topic" lang={topic ? trLang! : 'ar'} dir={topic ? undefined : 'rtl'} data-testid="wc-salaf-topic">
+                {topic ?? card.topic}
+              </span>
+            )}
+          </span>
+          <OpenMark up={mode === 'head'} />
+        </span>
+      </CardButton>
+    )
   }
   const tr: CardTr | null = inLang ? { lang: trLang!, labels: inLang.labels, card: inLang.card, share: t.share, sourceName: HADITH[lang].sourceName } : null
   return (
