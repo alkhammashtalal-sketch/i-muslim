@@ -16946,6 +16946,773 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:104",
+   "ar": "ولا تضعفوا في طلب عدوكم وقتاله، إن تكونوا تتألمون من القتال وآثاره، فأعداؤكم كذلك يتألمون منه أشد الألم، ومع ذلك لا يكفون عن قتالكم، فأنتم أولى بذلك منهم، لما ترجونه من الثواب والنصر والتأييد، وهم لا يرجون ذلك. وكان الله عليمًا بكل أحوالكم، حكيمًا في أمره وتدبيره.",
+   "sentences": [
+    "Und werdet nicht schwach darin, euren Feind zu verfolgen und gegen ihn zu kämpfen; wenn ihr unter dem Kampf und seinen Folgen leidet, so leiden eure Feinde ebenso, und zwar aufs Schmerzlichste, und trotzdem lassen sie nicht davon ab, gegen euch zu kämpfen; ihr seid dessen mehr würdig als sie, wegen dessen, was ihr an Lohn, Sieg und Beistand erhofft, während sie dies nicht erhoffen.",
+    "Und Allah ist allwissend über alle eure Zustände, allweise in Seinem Befehl und Seiner Lenkung."
+   ],
+   "text": "Und werdet nicht schwach darin, euren Feind zu verfolgen und gegen ihn zu kämpfen; wenn ihr unter dem Kampf und seinen Folgen leidet, so leiden eure Feinde ebenso, und zwar aufs Schmerzlichste, und trotzdem lassen sie nicht davon ab, gegen euch zu kämpfen; ihr seid dessen mehr würdig als sie, wegen dessen, was ihr an Lohn, Sieg und Beistand erhofft, während sie dies nicht erhoffen. Und Allah ist allwissend über alle eure Zustände, allweise in Seinem Befehl und Seiner Lenkung.",
+   "backSentences": [
+    "And do not become weak in pursuing your enemy and fighting him; if you suffer from the fighting and its effects, your enemies suffer likewise, and most painfully, and nevertheless they do not stop fighting you; you are more deserving of that than they, because of what you hope for of reward, victory and support, while they do not hope for that.",
+    "And Allah is all-knowing of all your conditions, all-wise in His command and His direction."
+   ],
+   "backTranslation": "And do not become weak in pursuing your enemy and fighting him; if you suffer from the fighting and its effects, your enemies suffer likewise, and most painfully, and nevertheless they do not stop fighting you; you are more deserving of that than they, because of what you hope for of reward, victory and support, while they do not hope for that. And Allah is all-knowing of all your conditions, all-wise in His command and His direction.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:105",
+   "ar": "إنا أنزلنا إليك -أيها الرسول- القرآن مشتملا على الحق؛ لتفصل بين الناس جميعًا بما أوحى الله إليك، وبَصَّرك به، فلا تكن للذين يخونون أنفسهم -بكتمان الحق- مدافعًا عنهم بما أبدوه لك من القول المخالف للحقيقة.",
+   "sentences": [
+    "Wir haben dir - o Gesandter - den Koran hinabgesandt, der die Wahrheit enthält;",
+    "damit du zwischen allen Menschen richtest mit dem, was Allah dir eingegeben und dir einsichtig gemacht hat; so sei nicht für diejenigen, die sich selbst betrügen - indem sie die Wahrheit verbergen - ein Verteidiger gegen das, was sie dir an wahrheitswidrigen Worten vorgebracht haben."
+   ],
+   "text": "Wir haben dir - o Gesandter - den Koran hinabgesandt, der die Wahrheit enthält; damit du zwischen allen Menschen richtest mit dem, was Allah dir eingegeben und dir einsichtig gemacht hat; so sei nicht für diejenigen, die sich selbst betrügen - indem sie die Wahrheit verbergen - ein Verteidiger gegen das, was sie dir an wahrheitswidrigen Worten vorgebracht haben.",
+   "backSentences": [
+    "We have sent down to you - O Messenger - the Quran, which contains the truth;",
+    "so that you judge between all people by what Allah has revealed to you and made clear to you; so do not be, for those who betray themselves - by concealing the truth - a defender against what they have presented to you of words contrary to the truth."
+   ],
+   "backTranslation": "We have sent down to you - O Messenger - the Quran, which contains the truth; so that you judge between all people by what Allah has revealed to you and made clear to you; so do not be, for those who betray themselves - by concealing the truth - a defender against what they have presented to you of words contrary to the truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:106",
+   "ar": "واطلب من الله تعالى المغفرة في جميع أحوالك، إن الله تعالى كان غفورًا لمن يرجو فضله ونوال مغفرته، رحيمًا به.",
+   "sentences": [
+    "Und bitte Allah, den Erhabenen, um Vergebung in allen deinen Zuständen; Allah, der Erhabene, ist allvergebend gegenüber dem, der auf Seine Huld und das Erlangen Seiner Vergebung hofft, barmherzig mit ihm."
+   ],
+   "text": "Und bitte Allah, den Erhabenen, um Vergebung in allen deinen Zuständen; Allah, der Erhabene, ist allvergebend gegenüber dem, der auf Seine Huld und das Erlangen Seiner Vergebung hofft, barmherzig mit ihm.",
+   "backSentences": [
+    "And ask Allah, the Exalted, for forgiveness in all your conditions; Allah, the Exalted, is all-forgiving toward the one who hopes for His bounty and for attaining His forgiveness, merciful to him."
+   ],
+   "backTranslation": "And ask Allah, the Exalted, for forgiveness in all your conditions; Allah, the Exalted, is all-forgiving toward the one who hopes for His bounty and for attaining His forgiveness, merciful to him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:107",
+   "ar": "ولا تدافع عن الذين يخونون أنفسهم بمعصية الله. إن الله -سبحانه- لا يحب مَن عَظُمَتْ خيانته، وكثر ذنبه.",
+   "sentences": [
+    "Und verteidige nicht diejenigen, die sich selbst betrügen durch Ungehorsam gegenüber Allah.",
+    "Allah - gepriesen sei Er - liebt den nicht, dessen Verrat groß und dessen Sünde zahlreich geworden ist."
+   ],
+   "text": "Und verteidige nicht diejenigen, die sich selbst betrügen durch Ungehorsam gegenüber Allah. Allah - gepriesen sei Er - liebt den nicht, dessen Verrat groß und dessen Sünde zahlreich geworden ist.",
+   "backSentences": [
+    "And do not defend those who betray themselves by disobeying Allah.",
+    "Allah - glorified be He - does not love the one whose betrayal has become great and whose sin has become many."
+   ],
+   "backTranslation": "And do not defend those who betray themselves by disobeying Allah. Allah - glorified be He - does not love the one whose betrayal has become great and whose sin has become many.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:108",
+   "ar": "يستترون من الناس خوفًا من اطلاعهم على أعمالهم السيئة، ولا يستترون من الله تعالى ولا يستحيون منه، وهو عزَّ شأنه معهم بعلمه، مطلع عليهم حين يدبِّرون -ليلا- ما لا يرضى من القول، وكان الله -تعالى- محيطًا بجميع أقوالهم وأفعالهم، لا يخفى عليه منها شيء.",
+   "sentences": [
+    "Sie verbergen sich vor den Menschen aus Furcht, dass diese ihre schlechten Taten bemerken, aber sie verbergen sich nicht vor Allah, dem Erhabenen, und schämen sich nicht vor Ihm, obwohl Er, erhaben ist Seine Stellung, mit Seinem Wissen bei ihnen ist, über sie unterrichtet, „wenn sie an Worten aushecken, womit Er nicht zufrieden ist“ [4:108, Übersetzung der Bedeutungen von Rowwad] – nachts –, „Und Allah umfasst, was sie tun“ [4:108, Rowwad] – der Erhabene, über alle ihre Worte und Taten; nichts davon bleibt Ihm verborgen."
+   ],
+   "text": "Sie verbergen sich vor den Menschen aus Furcht, dass diese ihre schlechten Taten bemerken, aber sie verbergen sich nicht vor Allah, dem Erhabenen, und schämen sich nicht vor Ihm, obwohl Er, erhaben ist Seine Stellung, mit Seinem Wissen bei ihnen ist, über sie unterrichtet, „wenn sie an Worten aushecken, womit Er nicht zufrieden ist“ [4:108, Übersetzung der Bedeutungen von Rowwad] – nachts –, „Und Allah umfasst, was sie tun“ [4:108, Rowwad] – der Erhabene, über alle ihre Worte und Taten; nichts davon bleibt Ihm verborgen.",
+   "backSentences": [
+    "They hide from people out of fear that they notice their evil deeds, but they do not hide from Allah, the Exalted, and are not ashamed before Him, although He, exalted is His station, is with them by His knowledge, informed about them, \"when they plot at night words with which He is not pleased\" - at night -, \"And Allah encompasses what they do\" - the Exalted, all their words and deeds; nothing of them is hidden from Him."
+   ],
+   "backTranslation": "They hide from people out of fear that they notice their evil deeds, but they do not hide from Allah, the Exalted, and are not ashamed before Him, although He, exalted is His station, is with them by His knowledge, informed about them, \"when they plot at night words with which He is not pleased\" - at night -, \"And Allah encompasses what they do\" - the Exalted, all their words and deeds; nothing of them is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:108",
+     "sura": 4,
+     "aya": 108,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "wenn sie an Worten aushecken, womit Er nicht zufrieden ist",
+     "ar": "إذ يبيتون ما لا يرضى من القول",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:108",
+     "sura": 4,
+     "aya": 108,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und Allah umfasst, was sie tun",
+     "ar": "وكان الله بما يعملون محيطا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:109",
+   "ar": "ها أنتم -أيها المؤمنون- قد حاججتم عن هؤلاء الخائنين لأنفسهم في هذه الحياة الدنيا، فمن يحاجج الله تعالى عنهم يوم البعث والحساب؟ ومن ذا الذي يكون على هؤلاء الخائنين وكيلا يوم القيامة؟",
+   "sentences": [
+    "Seht, ihr da - o ihr Gläubigen - habt in diesem diesseitigen Leben zugunsten dieser, die sich selbst betrügen, gestritten; wer aber wird für sie mit Allah, dem Erhabenen, am Tag der Auferweckung und der Abrechnung streiten?",
+    "Und wer wird für diese Betrüger am Tag der Auferstehung ein Sachwalter sein?"
+   ],
+   "text": "Seht, ihr da - o ihr Gläubigen - habt in diesem diesseitigen Leben zugunsten dieser, die sich selbst betrügen, gestritten; wer aber wird für sie mit Allah, dem Erhabenen, am Tag der Auferweckung und der Abrechnung streiten? Und wer wird für diese Betrüger am Tag der Auferstehung ein Sachwalter sein?",
+   "backSentences": [
+    "Behold, you there - O believers - have argued in this worldly life on behalf of these who betray themselves; but who will argue for them with Allah, the Exalted, on the Day of Resurrection and Reckoning?",
+    "And who will be an advocate for these betrayers on the Day of Resurrection?"
+   ],
+   "backTranslation": "Behold, you there - O believers - have argued in this worldly life on behalf of these who betray themselves; but who will argue for them with Allah, the Exalted, on the Day of Resurrection and Reckoning? And who will be an advocate for these betrayers on the Day of Resurrection?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.hisab",
+    "m.muminun",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:110",
+   "ar": "ومن يُقْدِمْ على عمل سيِّئ قبيح، أو يظلم نفسه بارتكاب ما يخالف حكم الله وشرعه، ثم يرجع إلى الله نادمًا على ما عمل، راجيًا مغفرته وستر ذنبه، يجد الله تعالى غفورًا له، رحيمًا به.",
+   "sentences": [
+    "Und wer sich auf eine schlechte, hässliche Tat einlässt oder sich selbst Unrecht tut, indem er begeht, was dem Urteil Allahs und Seinem Gesetz widerspricht, dann zu Allah zurückkehrt, bereuend, was er getan hat, und auf Seine Vergebung und die Bedeckung seiner Sünde hoffend, der findet Allah, den Erhabenen, allvergebend gegenüber ihm, barmherzig mit ihm."
+   ],
+   "text": "Und wer sich auf eine schlechte, hässliche Tat einlässt oder sich selbst Unrecht tut, indem er begeht, was dem Urteil Allahs und Seinem Gesetz widerspricht, dann zu Allah zurückkehrt, bereuend, was er getan hat, und auf Seine Vergebung und die Bedeckung seiner Sünde hoffend, der findet Allah, den Erhabenen, allvergebend gegenüber ihm, barmherzig mit ihm.",
+   "backSentences": [
+    "And whoever engages in an evil, ugly deed or wrongs himself by committing what contradicts Allah's judgment and His law, then returns to Allah, regretting what he did and hoping for His forgiveness and the covering of his sin, will find Allah, the Exalted, all-forgiving toward him, merciful to him."
+   ],
+   "backTranslation": "And whoever engages in an evil, ugly deed or wrongs himself by committing what contradicts Allah's judgment and His law, then returns to Allah, regretting what he did and hoping for His forgiveness and the covering of his sin, will find Allah, the Exalted, all-forgiving toward him, merciful to him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:111",
+   "ar": "ومن يعمد إلى ارتكاب ذنب فإنما يضر بذلك نفسه وحدها، وكان الله تعالى عليمًا بحقيقة أمر عباده، حكيمًا فيما يقضي به بين خلقه.",
+   "sentences": [
+    "Und wer sich vorsätzlich auf eine Sünde einlässt, der schadet damit nur sich selbst allein; und Allah, der Erhabene, ist allwissend über die Wahrheit der Angelegenheit Seiner Diener, allweise in dem, was Er zwischen Seinen Geschöpfen entscheidet."
+   ],
+   "text": "Und wer sich vorsätzlich auf eine Sünde einlässt, der schadet damit nur sich selbst allein; und Allah, der Erhabene, ist allwissend über die Wahrheit der Angelegenheit Seiner Diener, allweise in dem, was Er zwischen Seinen Geschöpfen entscheidet.",
+   "backSentences": [
+    "And whoever deliberately commits a sin harms only himself alone by it; and Allah, the Exalted, is all-knowing of the truth of the affair of His servants, all-wise in what He decides between His creatures."
+   ],
+   "backTranslation": "And whoever deliberately commits a sin harms only himself alone by it; and Allah, the Exalted, is all-knowing of the truth of the affair of His servants, all-wise in what He decides between His creatures.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:112",
+   "ar": "ومن يعمل خطيئة بغير عمد، أو يرتكب ذنبًا متعمدًا ثم يقذف بما ارتكبه نفسًا بريئة لا جناية لها، فقد تحمَّل كذبًا وذنبًا بيّنا.",
+   "sentences": [
+    "Und wer unabsichtlich einen Fehler begeht oder absichtlich eine Sünde begeht und dann das, was er begangen hat, einer unschuldigen Seele vorwirft, die keine Schuld hat, der hat Verleumdung und eine deutliche Sünde auf sich geladen."
+   ],
+   "text": "Und wer unabsichtlich einen Fehler begeht oder absichtlich eine Sünde begeht und dann das, was er begangen hat, einer unschuldigen Seele vorwirft, die keine Schuld hat, der hat Verleumdung und eine deutliche Sünde auf sich geladen.",
+   "backSentences": [
+    "And whoever commits an error unintentionally or commits a sin intentionally and then throws what he committed at an innocent soul that has no guilt, has taken on slander and a clear sin."
+   ],
+   "backTranslation": "And whoever commits an error unintentionally or commits a sin intentionally and then throws what he committed at an innocent soul that has no guilt, has taken on slander and a clear sin.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:113",
+   "ar": "ولولا أن الله تعالى قد مَنَّ عليك -أيها الرسول- ورحمك بنعمة النبوة، فعصمك بتوفيقه بما أوحى إليك، لعزمت جماعة من الذين يخونون أنفسهم أن يُزِلُّوكَ عن طريق الحق، وما يُزِلُّونَ بذلك إلا أنفسهم، وما يقدرون على إيذائك لعصمة الله لك، وأنزل الله عليك القرآن والسنة المبينة له، وهداك إلى علم ما لم تكن تعلمه مِن قبل، وكان ما خصَّك الله به من فضلٍ أمرًا عظيمًا.",
+   "sentences": [
+    "Und wäre es nicht, dass Allah, der Erhabene, dir - o Gesandter - Huld erwiesen und Sich deiner mit der Gnade der Prophetenschaft erbarmt hätte, so dass Er dich durch Seinen Beistand bei dem bewahrte, was Er dir eingab, hätte eine Gruppe von denen, die sich selbst betrügen, beschlossen, dich vom Weg der Wahrheit abgleiten zu lassen, doch sie lassen dadurch nur sich selbst abgleiten, und sie können dir keinen Schaden zufügen wegen Allahs Bewahrung für dich; und Allah hat dir den Koran und die Sunna, die ihn erklärt, hinabgesandt und dich zum Wissen von dem geleitet, was du zuvor nicht wusstest, und das, womit Allah dich an Huld ausgezeichnet hat, war eine gewaltige Sache."
+   ],
+   "text": "Und wäre es nicht, dass Allah, der Erhabene, dir - o Gesandter - Huld erwiesen und Sich deiner mit der Gnade der Prophetenschaft erbarmt hätte, so dass Er dich durch Seinen Beistand bei dem bewahrte, was Er dir eingab, hätte eine Gruppe von denen, die sich selbst betrügen, beschlossen, dich vom Weg der Wahrheit abgleiten zu lassen, doch sie lassen dadurch nur sich selbst abgleiten, und sie können dir keinen Schaden zufügen wegen Allahs Bewahrung für dich; und Allah hat dir den Koran und die Sunna, die ihn erklärt, hinabgesandt und dich zum Wissen von dem geleitet, was du zuvor nicht wusstest, und das, womit Allah dich an Huld ausgezeichnet hat, war eine gewaltige Sache.",
+   "backSentences": [
+    "And were it not that Allah, the Exalted, had shown you - O Messenger - favour and had mercy on you with the grace of prophethood, so that He protected you through His support in what He revealed to you, a group of those who betray themselves would have resolved to make you slip from the path of truth, but they make only themselves slip by that, and they cannot harm you because of Allah's protection of you; and Allah has sent down to you the Quran and the Sunnah that explains it, and guided you to the knowledge of what you did not know before, and what Allah has distinguished you with of bounty was a mighty matter."
+   ],
+   "backTranslation": "And were it not that Allah, the Exalted, had shown you - O Messenger - favour and had mercy on you with the grace of prophethood, so that He protected you through His support in what He revealed to you, a group of those who betray themselves would have resolved to make you slip from the path of truth, but they make only themselves slip by that, and they cannot harm you because of Allah's protection of you; and Allah has sent down to you the Quran and the Sunnah that explains it, and guided you to the knowledge of what you did not know before, and what Allah has distinguished you with of bounty was a mighty matter.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:114",
+   "ar": "لا نفع في كثير من كلام الناس سرّاً فيما بينهم، إلا إذا كان حديثًا داعيًا إلى بذل المعروف من الصدقة، أو الكلمة الطيبة، أو التوفيق بين الناس، ومن يفعل تلك الأمور طلبًا لرضا الله تعالى راجيًا ثوابه، فسوف نؤتيه ثوابًا جزيلا واسعًا.",
+   "sentences": [
+    "Es liegt kein Nutzen in vielem von dem, was die Menschen heimlich untereinander reden, außer wenn es eine Rede ist, die dazu aufruft, Gutes zu tun, wie Almosen, ein gutes Wort oder die Aussöhnung unter den Menschen; und wer diese Dinge tut im Verlangen nach der Zufriedenheit Allahs, des Erhabenen, und auf Seinen Lohn hoffend, dem geben Wir bald reichlichen, weiten Lohn."
+   ],
+   "text": "Es liegt kein Nutzen in vielem von dem, was die Menschen heimlich untereinander reden, außer wenn es eine Rede ist, die dazu aufruft, Gutes zu tun, wie Almosen, ein gutes Wort oder die Aussöhnung unter den Menschen; und wer diese Dinge tut im Verlangen nach der Zufriedenheit Allahs, des Erhabenen, und auf Seinen Lohn hoffend, dem geben Wir bald reichlichen, weiten Lohn.",
+   "backSentences": [
+    "There is no benefit in much of what people say secretly among themselves, except when it is a speech that calls to doing good, such as almsgiving, a good word or reconciliation among people; and whoever does these things seeking the pleasure of Allah, the Exalted, and hoping for His reward, to him We will soon give abundant, wide reward."
+   ],
+   "backTranslation": "There is no benefit in much of what people say secretly among themselves, except when it is a speech that calls to doing good, such as almsgiving, a good word or reconciliation among people; and whoever does these things seeking the pleasure of Allah, the Exalted, and hoping for His reward, to him We will soon give abundant, wide reward.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:115",
+   "ar": "ومن يخالف الرسول صلى الله عليه وسلم من بعد ما ظهر له الحق، ويسلك طريقًا غير طريق المؤمنين، وما هم عليه من الحق، نتركه وما توجَّه إليه، فلا نوفقه للخير، وندخله نار جهنم يقاسي حرَّها، وبئس هذا المرجع والمآل.",
+   "sentences": [
+    "Und wer dem Gesandten ﷺ zuwiderhandelt, nachdem ihm die Wahrheit klargeworden ist, und einen anderen Weg einschlägt als den Weg der Gläubigen und dessen, was sie an Wahrheit haben, den überlassen Wir dem, wohin er sich gewandt hat, und verleihen ihm keinen Erfolg zum Guten, und lassen ihn in das Feuer der Hölle eingehen, dessen Hitze er erleidet, und wie schlimm sind diese Rückkehr und dieses Ende."
+   ],
+   "text": "Und wer dem Gesandten ﷺ zuwiderhandelt, nachdem ihm die Wahrheit klargeworden ist, und einen anderen Weg einschlägt als den Weg der Gläubigen und dessen, was sie an Wahrheit haben, den überlassen Wir dem, wohin er sich gewandt hat, und verleihen ihm keinen Erfolg zum Guten, und lassen ihn in das Feuer der Hölle eingehen, dessen Hitze er erleidet, und wie schlimm sind diese Rückkehr und dieses Ende.",
+   "backSentences": [
+    "And whoever opposes the Messenger ﷺ after the truth has become clear to him and takes a path other than the path of the believers and what they have of the truth, We leave him to what he has turned to, and grant him no success toward good, and make him enter the Fire of Hell, whose heat he suffers, and how evil are this return and this end."
+   ],
+   "backTranslation": "And whoever opposes the Messenger ﷺ after the truth has become clear to him and takes a path other than the path of the believers and what they have of the truth, We leave him to what he has turned to, and grant him no success toward good, and make him enter the Fire of Hell, whose heat he suffers, and how evil are this return and this end.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:116",
+   "ar": "إن الله تعالى لا يغفر أن يشرك به، ويغفر ما دون الشرك من الذنوب لمن يشاء من عباده. ومن يجعل لله تعالى الواحد الأحد شريكًا من خلقه، فقد بَعُدَ عن الحق بعدًا كبيرًا.",
+   "sentences": [
+    "„Wahrlich, Allah“ [4:116, Rowwad] – der Erhabene – „vergibt nicht, dass man Ihm (etwas) beigesellt“ [4:116, Rowwad], „Doch was außer diesem ist, vergibt Er, wem Er will“ [4:116, Rowwad] – was unterhalb des Götzendienstes liegt an Sünden –, von Seinen Dienern.",
+    "Und wer Allah, dem Erhabenen, dem Einen, dem Einzigen, einen Teilhaber aus Seinen Geschöpfen zur Seite stellt, der hat sich weit von der Wahrheit entfernt."
+   ],
+   "text": "„Wahrlich, Allah“ [4:116, Rowwad] – der Erhabene – „vergibt nicht, dass man Ihm (etwas) beigesellt“ [4:116, Rowwad], „Doch was außer diesem ist, vergibt Er, wem Er will“ [4:116, Rowwad] – was unterhalb des Götzendienstes liegt an Sünden –, von Seinen Dienern. Und wer Allah, dem Erhabenen, dem Einen, dem Einzigen, einen Teilhaber aus Seinen Geschöpfen zur Seite stellt, der hat sich weit von der Wahrheit entfernt.",
+   "backSentences": [
+    "\"Truly, Allah\" - the Exalted - \"does not forgive that partners be associated with Him\", \"but what is other than this, He forgives, whom He wills\" - what is below polytheism of sins -, of His servants.",
+    "And whoever sets up for Allah, the Exalted, the One, the Unique, a partner from among His creatures has strayed far from the truth."
+   ],
+   "backTranslation": "\"Truly, Allah\" - the Exalted - \"does not forgive that partners be associated with Him\", \"but what is other than this, He forgives, whom He wills\" - what is below polytheism of sins -, of His servants. And whoever sets up for Allah, the Exalted, the One, the Unique, a partner from among His creatures has strayed far from the truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:116",
+     "sura": 4,
+     "aya": 116,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Allah",
+     "ar": "إن الله",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:116",
+     "sura": 4,
+     "aya": 116,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "vergibt nicht, dass man Ihm (etwas) beigesellt",
+     "ar": "لا يغفر أن يشرك به",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:116",
+     "sura": 4,
+     "aya": 116,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Doch was außer diesem ist, vergibt Er, wem Er will",
+     "ar": "ويغفر ما دون ذلك لمن يشاء",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:117",
+   "ar": "ما يعبد المشركون من دون الله تعالى إلا أوثانًا لا تنفع ولا تضر، وما يعبدون إلا شيطانًا متمردًا على الله، بلغ في الفساد والإفساد حدّاً كبيرًا.",
+   "sentences": [
+    "Die Götzendiener beten anstelle von Allah, dem Erhabenen, nur Götzenbilder an, die weder nützen noch schaden, und sie beten nur einen Satan an, der sich gegen Allah auflehnt und im Unheil und Unheilstiften ein großes Maß erreicht hat."
+   ],
+   "text": "Die Götzendiener beten anstelle von Allah, dem Erhabenen, nur Götzenbilder an, die weder nützen noch schaden, und sie beten nur einen Satan an, der sich gegen Allah auflehnt und im Unheil und Unheilstiften ein großes Maß erreicht hat.",
+   "backSentences": [
+    "The polytheists worship instead of Allah, the Exalted, only idols that neither benefit nor harm, and they worship only a Satan who rebels against Allah and has reached a great degree in corruption and corrupting."
+   ],
+   "backTranslation": "The polytheists worship instead of Allah, the Exalted, only idols that neither benefit nor harm, and they worship only a Satan who rebels against Allah and has reached a great degree in corruption and corrupting.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:118",
+   "ar": "طرده الله تعالى من رحمته. وقال الشيطان: لأتخذن مِن عبادك جزءًا معلومًا في إغوائهم قولا وعملا.",
+   "sentences": [
+    "Allah, der Erhabene, hat ihn aus Seiner Barmherzigkeit verstoßen.",
+    "Und der Satan sagte: Ich werde ganz gewiss von Deinen Dienern einen bestimmten Anteil nehmen in ihrer Verführung durch Wort und Tat."
+   ],
+   "text": "Allah, der Erhabene, hat ihn aus Seiner Barmherzigkeit verstoßen. Und der Satan sagte: Ich werde ganz gewiss von Deinen Dienern einen bestimmten Anteil nehmen in ihrer Verführung durch Wort und Tat.",
+   "backSentences": [
+    "Allah, the Exalted, cast him out of His mercy.",
+    "And Satan said: I will surely take from Your servants a specified share in their seduction by word and deed."
+   ],
+   "backTranslation": "Allah, the Exalted, cast him out of His mercy. And Satan said: I will surely take from Your servants a specified share in their seduction by word and deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:119",
+   "ar": "ولأصرفَنَّ مَن تبعني منهم عن الحق، ولأعِدَنَّهم بالأماني الكاذبة، ولأدعونَّهم إلى تقطيع آذان الأنعام وتشقيقها لما أزينه لهم من الباطل، ولأدعونَّهم إلى تغيير خلق الله في الفطرة، وهيئة ما عليه الخلق. ومن يستجب للشيطان ويتخذه ناصرًا له من دون الله القوي العزيز، فقد هلك هلاكًا بيِّنًا.",
+   "sentences": [
+    "Und ich werde ganz gewiss den von ihnen, der mir folgt, von der Wahrheit abbringen und ihnen ganz gewiss falsche Wünsche versprechen und sie ganz gewiss dazu aufrufen, die Ohren des Viehs abzuschneiden und aufzuschlitzen wegen dessen, was ich ihnen an Falschem schön mache, und sie ganz gewiss dazu aufrufen, die Schöpfung Allahs in der natürlichen Veranlagung und der Gestalt, in der die Schöpfung ist, zu verändern.",
+    "Und wer auf den Satan hört und ihn anstelle von Allah, dem Starken, dem Allmächtigen, zum Helfer nimmt, der ist deutlich zugrunde gegangen."
+   ],
+   "text": "Und ich werde ganz gewiss den von ihnen, der mir folgt, von der Wahrheit abbringen und ihnen ganz gewiss falsche Wünsche versprechen und sie ganz gewiss dazu aufrufen, die Ohren des Viehs abzuschneiden und aufzuschlitzen wegen dessen, was ich ihnen an Falschem schön mache, und sie ganz gewiss dazu aufrufen, die Schöpfung Allahs in der natürlichen Veranlagung und der Gestalt, in der die Schöpfung ist, zu verändern. Und wer auf den Satan hört und ihn anstelle von Allah, dem Starken, dem Allmächtigen, zum Helfer nimmt, der ist deutlich zugrunde gegangen.",
+   "backSentences": [
+    "And I will surely turn away from the truth the one of them who follows me and surely promise them false wishes and surely call them to cut off the ears of the cattle and slit them because of what I make beautiful to them of falsehood, and surely call them to change the creation of Allah in the natural disposition and the form in which creation is.",
+    "And whoever listens to Satan and takes him instead of Allah, the Strong, the Almighty, as a helper has clearly perished."
+   ],
+   "backTranslation": "And I will surely turn away from the truth the one of them who follows me and surely promise them false wishes and surely call them to cut off the ears of the cattle and slit them because of what I make beautiful to them of falsehood, and surely call them to change the creation of Allah in the natural disposition and the form in which creation is. And whoever listens to Satan and takes him instead of Allah, the Strong, the Almighty, as a helper has clearly perished.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:120",
+   "ar": "يعد الشيطان أتباعه بالوعود الكاذبة، ويغريهم بالأماني الباطلة الخادعة، وما يَعِدهم إلا خديعة لا صحة لها، ولا دليل عليها.",
+   "sentences": [
+    "Der Satan verspricht seinen Anhängern falsche Versprechungen und verlockt sie mit nichtigen, täuschenden Wünschen, und was er ihnen verspricht, ist nur Täuschung ohne Wahrheit und ohne Beleg."
+   ],
+   "text": "Der Satan verspricht seinen Anhängern falsche Versprechungen und verlockt sie mit nichtigen, täuschenden Wünschen, und was er ihnen verspricht, ist nur Täuschung ohne Wahrheit und ohne Beleg.",
+   "backSentences": [
+    "Satan promises his followers false promises and entices them with vain, deceiving wishes, and what he promises them is only deception with no truth and no proof."
+   ],
+   "backTranslation": "Satan promises his followers false promises and entices them with vain, deceiving wishes, and what he promises them is only deception with no truth and no proof.",
+   "glossaryTerms": [
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:121",
+   "ar": "أولئك مآلهم جهنم، ولا يجدون عنها معدلا ولا ملجأً.",
+   "sentences": [
+    "Jene - ihr Ende ist die Hölle, und sie finden vor ihr weder Ausweichen noch Zuflucht."
+   ],
+   "text": "Jene - ihr Ende ist die Hölle, und sie finden vor ihr weder Ausweichen noch Zuflucht.",
+   "backSentences": [
+    "Those - their end is Hell, and they find no way around it and no refuge from it."
+   ],
+   "backTranslation": "Those - their end is Hell, and they find no way around it and no refuge from it.",
+   "glossaryTerms": [
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:122",
+   "ar": "والذين صَدَقوا في إيمانهم بالله تعالى، وأتبعوا الإيمان بالأعمال الصالحة سيدخلهم الله -بفضله- جنات تجري من تحت أشجارها الأنهار ماكثين فيها أبدًا، وعدا من الله تعالى الذي لا يخلف وعده. ولا أحد أصدق من الله تعالى في قوله ووعده.",
+   "sentences": [
+    "Und diejenigen, die in ihrem Glauben an Allah, den Erhabenen, aufrichtig waren und dem Glauben rechtschaffene Werke folgen ließen, die lässt Allah - durch Seine Huld - in Gärten eingehen, unter deren Bäumen Flüsse fließen, und sie bleiben darin ewig, als Versprechen von Allah, dem Erhabenen, der Sein Versprechen nicht bricht.",
+    "Und niemand ist wahrhaftiger als Allah, der Erhabene, in Seinem Wort und Seinem Versprechen."
+   ],
+   "text": "Und diejenigen, die in ihrem Glauben an Allah, den Erhabenen, aufrichtig waren und dem Glauben rechtschaffene Werke folgen ließen, die lässt Allah - durch Seine Huld - in Gärten eingehen, unter deren Bäumen Flüsse fließen, und sie bleiben darin ewig, als Versprechen von Allah, dem Erhabenen, der Sein Versprechen nicht bricht. Und niemand ist wahrhaftiger als Allah, der Erhabene, in Seinem Wort und Seinem Versprechen.",
+   "backSentences": [
+    "And those who were sincere in their faith in Allah, the Exalted, and followed faith with righteous deeds, Allah - by His bounty - admits into gardens beneath whose trees rivers flow, and they remain therein forever, as a promise from Allah, the Exalted, who does not break His promise.",
+    "And no one is more truthful than Allah, the Exalted, in His word and His promise."
+   ],
+   "backTranslation": "And those who were sincere in their faith in Allah, the Exalted, and followed faith with righteous deeds, Allah - by His bounty - admits into gardens beneath whose trees rivers flow, and they remain therein forever, as a promise from Allah, the Exalted, who does not break His promise. And no one is more truthful than Allah, the Exalted, in His word and His promise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:123",
+   "ar": "لا يُنال هذا الفضل العظيم بالأماني التي تتمنونها أيها المسلمون، ولا بأماني أهل الكتاب من اليهود والنصارى، وإنما يُنال بالإيمان الصادق بالله تعالى، وإحسان العمل الذي يرضيه. ومن يعمل عملا سيئًا يجز به، ولا يجد له سوى الله تعالى وليّاً يتولى أمره وشأنه، ولا نصيرًا ينصره، ويدفع عنه سوء العذاب.",
+   "sentences": [
+    "Diese gewaltige Huld wird nicht durch die Wünsche erlangt, die ihr wünscht - o ihr Muslime -, und nicht durch die Wünsche der Leute der Schrift unter den Juden und Christen, sondern sie wird erlangt durch den aufrichtigen Glauben an Allah, den Erhabenen, und das gute Tun, mit dem Er zufrieden ist.",
+    "Und wer eine schlechte Tat tut, dem wird dafür vergolten, und er findet für sich außer Allah, dem Erhabenen, keinen Schutzherrn, der sich seiner Angelegenheit annimmt, und keinen Helfer, der ihm hilft und von ihm die Übel der Strafe abwehrt."
+   ],
+   "text": "Diese gewaltige Huld wird nicht durch die Wünsche erlangt, die ihr wünscht - o ihr Muslime -, und nicht durch die Wünsche der Leute der Schrift unter den Juden und Christen, sondern sie wird erlangt durch den aufrichtigen Glauben an Allah, den Erhabenen, und das gute Tun, mit dem Er zufrieden ist. Und wer eine schlechte Tat tut, dem wird dafür vergolten, und er findet für sich außer Allah, dem Erhabenen, keinen Schutzherrn, der sich seiner Angelegenheit annimmt, und keinen Helfer, der ihm hilft und von ihm die Übel der Strafe abwehrt.",
+   "backSentences": [
+    "This mighty bounty is not attained through the wishes you wish - O Muslims - and not through the wishes of the People of the Scripture among the Jews and Christians, but it is attained through sincere faith in Allah, the Exalted, and good action with which He is pleased.",
+    "And whoever does an evil deed will be recompensed for it, and he finds for himself, other than Allah, the Exalted, no protector who takes charge of his affair and no helper who helps him and wards off from him the evils of the punishment."
+   ],
+   "backTranslation": "This mighty bounty is not attained through the wishes you wish - O Muslims - and not through the wishes of the People of the Scripture among the Jews and Christians, but it is attained through sincere faith in Allah, the Exalted, and good action with which He is pleased. And whoever does an evil deed will be recompensed for it, and he finds for himself, other than Allah, the Exalted, no protector who takes charge of his affair and no helper who helps him and wards off from him the evils of the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:124",
+   "ar": "ومن يعمل من الأعمال الصالحة من ذكر أو أنثى، وهو مؤمن بالله تعالى وبما أنزل من الحق، فأولئك يدخلهم الله الجنة دار النعيم المقيم، ولا يُنْقَصون من ثواب أعمالهم شيئًا، ولو كان مقدار النقرة في ظهر النواة.",
+   "sentences": [
+    "Und wer rechtschaffene Taten verrichtet, „sei es Mann oder Frau, und dabei gläubig ist“ [4:124, Übersetzung der Bedeutungen von Rowwad] – an Allah, den Erhabenen, und an das, was Er an Wahrheit herabgesandt hat –, jene lässt Allah in das Paradies eingehen, die Wohnstatt der beständigen Glückseligkeit, und ihnen wird vom Lohn ihrer Taten nichts verkürzt, auch nicht das Maß der Vertiefung auf dem Rücken des Dattelkerns."
+   ],
+   "text": "Und wer rechtschaffene Taten verrichtet, „sei es Mann oder Frau, und dabei gläubig ist“ [4:124, Übersetzung der Bedeutungen von Rowwad] – an Allah, den Erhabenen, und an das, was Er an Wahrheit herabgesandt hat –, jene lässt Allah in das Paradies eingehen, die Wohnstatt der beständigen Glückseligkeit, und ihnen wird vom Lohn ihrer Taten nichts verkürzt, auch nicht das Maß der Vertiefung auf dem Rücken des Dattelkerns.",
+   "backSentences": [
+    "And whoever performs righteous deeds, \"be it man or woman, and is a believer\" - in Allah, the Exalted, and in what He sent down of the truth -, those Allah admits into Paradise, the abode of lasting bliss, and nothing is diminished from the reward of their deeds, not even the measure of the depression on the back of the date stone."
+   ],
+   "backTranslation": "And whoever performs righteous deeds, \"be it man or woman, and is a believer\" - in Allah, the Exalted, and in what He sent down of the truth -, those Allah admits into Paradise, the abode of lasting bliss, and nothing is diminished from the reward of their deeds, not even the measure of the depression on the back of the date stone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:124",
+     "sura": 4,
+     "aya": 124,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "sei es Mann oder Frau, und dabei gläubig ist",
+     "ar": "من ذكر أو أنثى وهو مؤمن",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:125",
+   "ar": "لا أحد أحسن دينًا ممن انقاد بقلبه وسائر جوارحه لله تعالى وحده، وهو محسن، واتبع دين إبراهيم وشرعه، مائلا عن العقائد الفاسدة والشرائع الباطلة. وقد اصطفى الله إبراهيم -عليه الصلاة والسلام- واتخذه صفيّاً من بين سائر خلقه. وفي هذه الآية، إثبات صفة الخُلّة لله -تعالى- وهي أعلى مقامات المحبة، والاصطفاء.",
+   "sentences": [
+    "Niemand hat eine bessere Religion als der, der sich mit seinem Herzen und allen seinen Gliedern Allah, dem Erhabenen, allein unterwirft, und dabei Gutes tut, und der Religion Ibrahims und seinem Gesetz folgt, abgewandt von den verdorbenen Glaubenslehren und den falschen Gesetzen.",
+    "Und Allah hat sich Ibrahim - Segen und Friede seien auf ihm - erwählt und ihn unter allen Seinen Geschöpfen zum erwählten Freund genommen.",
+    "Und in diesem Vers liegt die Bestätigung der Eigenschaft der Khulla, der nahen Freundschaft, für Allah - den Erhabenen -, und sie ist die höchste Stufe der Liebe und der Erwählung."
+   ],
+   "text": "Niemand hat eine bessere Religion als der, der sich mit seinem Herzen und allen seinen Gliedern Allah, dem Erhabenen, allein unterwirft, und dabei Gutes tut, und der Religion Ibrahims und seinem Gesetz folgt, abgewandt von den verdorbenen Glaubenslehren und den falschen Gesetzen. Und Allah hat sich Ibrahim - Segen und Friede seien auf ihm - erwählt und ihn unter allen Seinen Geschöpfen zum erwählten Freund genommen. Und in diesem Vers liegt die Bestätigung der Eigenschaft der Khulla, der nahen Freundschaft, für Allah - den Erhabenen -, und sie ist die höchste Stufe der Liebe und der Erwählung.",
+   "backSentences": [
+    "No one has a better religion than the one who submits with his heart and all his limbs to Allah, the Exalted, alone, while doing good, and follows the religion of Ibrahim and his law, turned away from corrupt doctrines and false laws.",
+    "And Allah chose Ibrahim - blessings and peace be upon him - and took him as a chosen friend from among all His creatures.",
+    "And in this verse there is the affirmation of the attribute of khullah, close friendship, for Allah - the Exalted -, and it is the highest station of love and election."
+   ],
+   "backTranslation": "No one has a better religion than the one who submits with his heart and all his limbs to Allah, the Exalted, alone, while doing good, and follows the religion of Ibrahim and his law, turned away from corrupt doctrines and false laws. And Allah chose Ibrahim - blessings and peace be upon him - and took him as a chosen friend from among all His creatures. And in this verse there is the affirmation of the attribute of khullah, close friendship, for Allah - the Exalted -, and it is the highest station of love and election.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "termExceptions": {
+    "m.salah": "part of the blessing formula «عليه الصلاة والسلام» (Segen und Friede seien auf ihm), not the ritual prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:126",
+   "ar": "ولله جميع ما في هذا الكون من المخلوقات، فهي ملك له تعالى وحده. وكان الله تعالى بكل شيء محيطًا، لا يخفى عليه شيء من أمور خلقه.",
+   "sentences": [
+    "Und Allah gehört alles, was in diesem Universum an Geschöpfen ist; es ist allein Sein, des Erhabenen, Eigentum.",
+    "Und Allah, der Erhabene, umfasst alles; nichts von den Angelegenheiten Seiner Geschöpfe bleibt Ihm verborgen."
+   ],
+   "text": "Und Allah gehört alles, was in diesem Universum an Geschöpfen ist; es ist allein Sein, des Erhabenen, Eigentum. Und Allah, der Erhabene, umfasst alles; nichts von den Angelegenheiten Seiner Geschöpfe bleibt Ihm verborgen.",
+   "backSentences": [
+    "And to Allah belongs everything that is in this universe of creatures; it is the property of Him, the Exalted, alone.",
+    "And Allah, the Exalted, encompasses everything; nothing of the affairs of His creatures is hidden from Him."
+   ],
+   "backTranslation": "And to Allah belongs everything that is in this universe of creatures; it is the property of Him, the Exalted, alone. And Allah, the Exalted, encompasses everything; nothing of the affairs of His creatures is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:127",
+   "ar": "يطلب الناس منك -أيها النبي- أن تبين لهم ما أشكل عليهم فَهْمُه من قضايا النساء وأحكامهن، قل الله تعالى يبيِّن لكم أمورهن، وما يتلى عليكم في الكتاب في يتامى النساء اللاتي لا تعطونهن ما فرض الله تعالى لهن من المهر والميراث وغير ذلك من الحقوق، وتحبون نكاحهن أو ترغبون عن نكاحهن، ويبيِّن الله لكم أمر الضعفاء من الصغار، ووجوب القيام لليتامى بالعدل وترك الجور عليهم في حقوقهم. وما تفعلوا من خير فإن الله تعالى كان به عليمًا، لا يخفى عليه شيء منه ولا من غيره.",
+   "sentences": [
+    "Die Menschen bitten dich - o Prophet - zu erklären, was ihnen zu verstehen schwerfiel an den Angelegenheiten der Frauen und ihren Bestimmungen; sag: Allah, der Erhabene, erklärt euch ihre Angelegenheiten, „und was euch im Buch verlesen wird über die weiblichen Waisen, denen ihr nicht gebt, was ihnen zugesprochen wurde“ [4:127, Übersetzung der Bedeutungen von Rowwad] – an Brautgabe und Erbe und anderen Rechten –, und ihr liebt es, sie zu heiraten, oder wollt sie nicht heiraten, und Allah erklärt euch die Angelegenheit der Schwachen unter den Kindern und die Pflicht, den Waisen gegenüber Gerechtigkeit zu üben und ihnen in ihren Rechten kein Unrecht zu tun.",
+    "„Und was immer ihr an Gutem tut, so weiß Allah gewiss darüber Bescheid“ [4:127, Übersetzung der Bedeutungen von Rowwad] – der Erhabene; nichts davon und nichts anderes bleibt Ihm verborgen –."
+   ],
+   "text": "Die Menschen bitten dich - o Prophet - zu erklären, was ihnen zu verstehen schwerfiel an den Angelegenheiten der Frauen und ihren Bestimmungen; sag: Allah, der Erhabene, erklärt euch ihre Angelegenheiten, „und was euch im Buch verlesen wird über die weiblichen Waisen, denen ihr nicht gebt, was ihnen zugesprochen wurde“ [4:127, Übersetzung der Bedeutungen von Rowwad] – an Brautgabe und Erbe und anderen Rechten –, und ihr liebt es, sie zu heiraten, oder wollt sie nicht heiraten, und Allah erklärt euch die Angelegenheit der Schwachen unter den Kindern und die Pflicht, den Waisen gegenüber Gerechtigkeit zu üben und ihnen in ihren Rechten kein Unrecht zu tun. „Und was immer ihr an Gutem tut, so weiß Allah gewiss darüber Bescheid“ [4:127, Übersetzung der Bedeutungen von Rowwad] – der Erhabene; nichts davon und nichts anderes bleibt Ihm verborgen –.",
+   "backSentences": [
+    "People ask you - O Prophet - to explain what was hard for them to understand of the affairs of women and their rulings; say: Allah, the Exalted, explains to you their affairs, \"and what is recited to you in the Book about the female orphans, to whom you do not give what was allotted to them\" - of dowry and inheritance and other rights -, and you love to marry them or do not wish to marry them, and Allah explains to you the matter of the weak among the children and the duty to deal justly with the orphans and not to wrong them in their rights.",
+    "\"And whatever good you do, Allah certainly knows about it\" - the Exalted; nothing of it and nothing else is hidden from Him -."
+   ],
+   "backTranslation": "People ask you - O Prophet - to explain what was hard for them to understand of the affairs of women and their rulings; say: Allah, the Exalted, explains to you their affairs, \"and what is recited to you in the Book about the female orphans, to whom you do not give what was allotted to them\" - of dowry and inheritance and other rights -, and you love to marry them or do not wish to marry them, and Allah explains to you the matter of the weak among the children and the duty to deal justly with the orphans and not to wrong them in their rights. \"And whatever good you do, Allah certainly knows about it\" - the Exalted; nothing of it and nothing else is hidden from Him -.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:127",
+     "sura": 4,
+     "aya": 127,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "und was euch im Buch verlesen wird über die weiblichen Waisen, denen ihr nicht gebt, was ihnen zugesprochen wurde",
+     "ar": "وما يتلى عليكم في الكتاب في يتامى النساء اللاتي لا تؤتونهن ما كتب لهن",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:127",
+     "sura": 4,
+     "aya": 127,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und was immer ihr an Gutem tut, so weiß Allah gewiss darüber Bescheid",
+     "ar": "وما تفعلوا من خير فإن الله كان به عليما",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:128",
+   "ar": "وإن علمت امرأة من زوجها ترفعًا عنها، وتعاليًا عليها أو انصرافًا عنها فلا إثم عليهما أن يتصالحا على ما تطيب به نفوسهما من القسمة أو النفقة، والصلح أولى وأفضل. وجبلت النفوس على الشح والبخل. وإن تحسنوا معاملة زوجاتكم وتخافوا الله فيهن، فإن الله كان بما تعملون من ذلك وغيره عالمًا لا يخفى عليه شيء، وسيجازيكم على ذلك.",
+   "sentences": [
+    "Und wenn eine Frau bei ihrem Mann Überheblichkeit ihr gegenüber, Herablassung oder Abwendung von ihr bemerkt, so ist es keine Sünde für die beiden, sich zu versöhnen mit dem, womit ihre Seelen einverstanden sind an Aufteilung oder Unterhalt; und die Versöhnung ist besser und vorzüglicher.",
+    "Und die Seelen sind auf Geiz und Knauserigkeit angelegt.",
+    "Und wenn ihr eure Ehefrauen gut behandelt und Allah in Bezug auf sie fürchtet, so ist Allah wissend über das, was ihr davon und von anderem tut, nichts bleibt Ihm verborgen, und Er wird euch dafür vergelten."
+   ],
+   "text": "Und wenn eine Frau bei ihrem Mann Überheblichkeit ihr gegenüber, Herablassung oder Abwendung von ihr bemerkt, so ist es keine Sünde für die beiden, sich zu versöhnen mit dem, womit ihre Seelen einverstanden sind an Aufteilung oder Unterhalt; und die Versöhnung ist besser und vorzüglicher. Und die Seelen sind auf Geiz und Knauserigkeit angelegt. Und wenn ihr eure Ehefrauen gut behandelt und Allah in Bezug auf sie fürchtet, so ist Allah wissend über das, was ihr davon und von anderem tut, nichts bleibt Ihm verborgen, und Er wird euch dafür vergelten.",
+   "backSentences": [
+    "And if a woman notices in her husband arrogance toward her, condescension or turning away from her, there is no sin on the two of them in reconciling on what their souls agree to of division or maintenance; and reconciliation is better and more excellent.",
+    "And souls are disposed to stinginess and miserliness.",
+    "And if you treat your wives well and fear Allah regarding them, then Allah is knowing of what you do of that and of other things, nothing is hidden from Him, and He will recompense you for it."
+   ],
+   "backTranslation": "And if a woman notices in her husband arrogance toward her, condescension or turning away from her, there is no sin on the two of them in reconciling on what their souls agree to of division or maintenance; and reconciliation is better and more excellent. And souls are disposed to stinginess and miserliness. And if you treat your wives well and fear Allah regarding them, then Allah is knowing of what you do of that and of other things, nothing is hidden from Him, and He will recompense you for it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:129",
+   "ar": "ولن تقدروا -أيها الرجال- على تحقيق العدل التام بين النساء في المحبة وميل القلب، مهما بذلتم في ذلك من الجهد، فلا تعرضوا عن المرغوب عنها كل الإعراض، فتتركوها كالمرأة التي ليست بذات زوج ولا هي مطلقة فتأثموا. وإن تصلحوا أعمالكم فتعدلوا في قَسْمكم بين زوجاتكم، وتراقبوا الله تعالى وتخشوه فيهن، فإن الله تعالى كان غفورًا لعباده، رحيمًا بهم.",
+   "sentences": [
+    "Und ihr werdet - o ihr Männer - nicht imstande sein, vollkommene Gerechtigkeit zwischen den Frauen in der Liebe und der Neigung des Herzens zu erreichen, wie sehr ihr euch dabei auch anstrengt; so wendet euch nicht ganz von der ab, die ihr nicht begehrt, und lasst sie nicht wie eine Frau, die weder einen Ehemann hat noch geschieden ist, so dass ihr Sünde auf euch ladet.",
+    "Und wenn ihr eure Taten in Ordnung bringt und in eurer Aufteilung unter euren Ehefrauen gerecht seid und Allah, den Erhabenen, in Bezug auf sie beachtet und fürchtet, so ist Allah, der Erhabene, allvergebend gegenüber Seinen Dienern, barmherzig mit ihnen."
+   ],
+   "text": "Und ihr werdet - o ihr Männer - nicht imstande sein, vollkommene Gerechtigkeit zwischen den Frauen in der Liebe und der Neigung des Herzens zu erreichen, wie sehr ihr euch dabei auch anstrengt; so wendet euch nicht ganz von der ab, die ihr nicht begehrt, und lasst sie nicht wie eine Frau, die weder einen Ehemann hat noch geschieden ist, so dass ihr Sünde auf euch ladet. Und wenn ihr eure Taten in Ordnung bringt und in eurer Aufteilung unter euren Ehefrauen gerecht seid und Allah, den Erhabenen, in Bezug auf sie beachtet und fürchtet, so ist Allah, der Erhabene, allvergebend gegenüber Seinen Dienern, barmherzig mit ihnen.",
+   "backSentences": [
+    "And you will not be able - O men - to achieve complete justice between women in love and the inclination of the heart, however much effort you put into it; so do not turn away completely from the one you do not desire, leaving her like a woman who has neither a husband nor is divorced, so that you incur sin.",
+    "And if you set your deeds right and are just in your division among your wives and heed and fear Allah, the Exalted, regarding them, then Allah, the Exalted, is all-forgiving toward His servants, merciful to them."
+   ],
+   "backTranslation": "And you will not be able - O men - to achieve complete justice between women in love and the inclination of the heart, however much effort you put into it; so do not turn away completely from the one you do not desire, leaving her like a woman who has neither a husband nor is divorced, so that you incur sin. And if you set your deeds right and are just in your division among your wives and heed and fear Allah, the Exalted, regarding them, then Allah, the Exalted, is all-forgiving toward His servants, merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:130",
+   "ar": "وإن وقعت الفرقة بين الرجل وامرأته، فإن الله تعالى يغني كلا منهما من فضله وسعته؛ فإنه سبحانه وتعالى واسع الفضل والمنة، حكيم فيما يقضي به بين عباده.",
+   "sentences": [
+    "Und wenn die Trennung zwischen dem Mann und seiner Frau eintritt, so macht Allah, der Erhabene, jeden von beiden aus Seiner Huld und Seiner Fülle reich;",
+    "denn Er, gepriesen und erhaben sei Er, ist allumfassend an Huld und Gunst, allweise in dem, was Er zwischen Seinen Dienern entscheidet."
+   ],
+   "text": "Und wenn die Trennung zwischen dem Mann und seiner Frau eintritt, so macht Allah, der Erhabene, jeden von beiden aus Seiner Huld und Seiner Fülle reich; denn Er, gepriesen und erhaben sei Er, ist allumfassend an Huld und Gunst, allweise in dem, was Er zwischen Seinen Dienern entscheidet.",
+   "backSentences": [
+    "And if separation occurs between the man and his wife, then Allah, the Exalted, enriches each of the two from His bounty and His abundance;",
+    "for He, glorified and exalted be He, is all-encompassing in bounty and favour, all-wise in what He decides between His servants."
+   ],
+   "backTranslation": "And if separation occurs between the man and his wife, then Allah, the Exalted, enriches each of the two from His bounty and His abundance; for He, glorified and exalted be He, is all-encompassing in bounty and favour, all-wise in what He decides between His servants.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:131",
+   "ar": "ولله ملك ما في السموات وما في الأرض وما بينهما. ولقد عهدنا إلى الذين أُعطوا الكتاب من قبلكم من اليهود والنصارى، وعهدنا إليكم كذلك -يا أمة محمد- بتقوى الله تعالى، والقيام بأمره واجتناب نهيه، وبيَّنَّا لكم أنكم إن تجحدوا وحدانية الله تعالى وشرعه فإنه سبحانه غني عنكم؛ لأن له جميع ما في السموات والأرض. وكان الله غنيّاً عن خلقه، حميدًا في صفاته وأفعاله.",
+   "sentences": [
+    "„Und Allah gehört (alles), was in den Himmeln und was auf der Erde ist“ [4:131, Übersetzung der Bedeutungen von Rowwad] – die Herrschaft darüber –, und was zwischen beiden ist.",
+    "Und Wir haben denen, denen vor euch die Schrift gegeben wurde, unter den Juden und Christen, aufgetragen, und euch ebenso - o Gemeinschaft Muhammads - die Gottesfurcht vor Allah, dem Erhabenen, aufgetragen, nach Seinem Befehl zu handeln und Sein Verbot zu meiden, und Wir haben euch klargemacht, dass Er, gepriesen sei Er, euer nicht bedarf, wenn ihr die Einzigkeit Allahs, des Erhabenen, und Sein Gesetz leugnet;",
+    "denn Ihm gehört alles, was in den Himmeln und auf der Erde ist.",
+    "Und Allah ist Seinen Geschöpfen gegenüber unbedürftig, lobenswürdig in Seinen Eigenschaften und Taten."
+   ],
+   "text": "„Und Allah gehört (alles), was in den Himmeln und was auf der Erde ist“ [4:131, Übersetzung der Bedeutungen von Rowwad] – die Herrschaft darüber –, und was zwischen beiden ist. Und Wir haben denen, denen vor euch die Schrift gegeben wurde, unter den Juden und Christen, aufgetragen, und euch ebenso - o Gemeinschaft Muhammads - die Gottesfurcht vor Allah, dem Erhabenen, aufgetragen, nach Seinem Befehl zu handeln und Sein Verbot zu meiden, und Wir haben euch klargemacht, dass Er, gepriesen sei Er, euer nicht bedarf, wenn ihr die Einzigkeit Allahs, des Erhabenen, und Sein Gesetz leugnet; denn Ihm gehört alles, was in den Himmeln und auf der Erde ist. Und Allah ist Seinen Geschöpfen gegenüber unbedürftig, lobenswürdig in Seinen Eigenschaften und Taten.",
+   "backSentences": [
+    "\"And to Allah belongs (everything) that is in the heavens and what is on the earth\" - the dominion over it -, and what is between the two.",
+    "And We commanded those who were given the Scripture before you, among the Jews and Christians, and likewise you - O community of Muhammad - to be mindful of Allah, the Exalted, to act by His command and avoid His prohibition, and We made clear to you that He, glorified be He, has no need of you if you deny the oneness of Allah, the Exalted, and His law;",
+    "for to Him belongs everything that is in the heavens and on the earth.",
+    "And Allah is self-sufficient toward His creatures, praiseworthy in His attributes and deeds."
+   ],
+   "backTranslation": "\"And to Allah belongs (everything) that is in the heavens and what is on the earth\" - the dominion over it -, and what is between the two. And We commanded those who were given the Scripture before you, among the Jews and Christians, and likewise you - O community of Muhammad - to be mindful of Allah, the Exalted, to act by His command and avoid His prohibition, and We made clear to you that He, glorified be He, has no need of you if you deny the oneness of Allah, the Exalted, and His law; for to Him belongs everything that is in the heavens and on the earth. And Allah is self-sufficient toward His creatures, praiseworthy in His attributes and deeds.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:131",
+     "sura": 4,
+     "aya": 131,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und Allah gehört (alles), was in den Himmeln und was auf der Erde ist",
+     "ar": "ولله ما في السماوات وما في الأرض",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:132",
+   "ar": "ولله ملك ما في هذا الكون من الكائنات، وكفى به سبحانه قائمًا بشؤون خلقه حافظًا لها.",
+   "sentences": [
+    "Und Allah gehört die Herrschaft über das, was in diesem Universum an Geschöpfen ist, und Er genügt, gepriesen sei Er, als einer, der für die Angelegenheiten Seiner Geschöpfe sorgt und sie bewahrt."
+   ],
+   "text": "Und Allah gehört die Herrschaft über das, was in diesem Universum an Geschöpfen ist, und Er genügt, gepriesen sei Er, als einer, der für die Angelegenheiten Seiner Geschöpfe sorgt und sie bewahrt.",
+   "backSentences": [
+    "And to Allah belongs dominion over what is in this universe of beings, and He suffices, glorified be He, as one who takes care of the affairs of His creatures and preserves them."
+   ],
+   "backTranslation": "And to Allah belongs dominion over what is in this universe of beings, and He suffices, glorified be He, as one who takes care of the affairs of His creatures and preserves them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:133",
+   "ar": "إن يشأ الله يُهلكُّم أيها الناس، ويأت بقوم آخرين غيركم. وكان الله على ذلك قديرًا.",
+   "sentences": [
+    "„Wenn Er will“ [4:133, Rowwad] – Allah – „lässt Er euch vergehen, o ihr Menschen, und bringt andere“ [4:133, Rowwad] – ein Volk, nicht ihr –.",
+    "Und Allah ist dazu fähig."
+   ],
+   "text": "„Wenn Er will“ [4:133, Rowwad] – Allah – „lässt Er euch vergehen, o ihr Menschen, und bringt andere“ [4:133, Rowwad] – ein Volk, nicht ihr –. Und Allah ist dazu fähig.",
+   "backSentences": [
+    "\"If He wills\" - Allah - \"He makes you pass away, O people, and brings others\" - a people, not you -.",
+    "And Allah is able to do that."
+   ],
+   "backTranslation": "\"If He wills\" - Allah - \"He makes you pass away, O people, and brings others\" - a people, not you -. And Allah is able to do that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:133",
+     "sura": 4,
+     "aya": 133,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wenn Er will",
+     "ar": "إن يشأ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:133",
+     "sura": 4,
+     "aya": 133,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "lässt Er euch vergehen, o ihr Menschen, und bringt andere",
+     "ar": "يذهبكم أيها الناس ويأت بآخرين",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:5:6",
    "ar": "يا أيها الذين آمنوا إذا أردتم القيام إلى الصلاة، وأنتم على غير طهارة فاغسلوا وجوهكم وأيديكم مع المرافق (والمِرْفَق: المِفْصَل الذي بين الذراع والعَضُد) وامسحوا رؤوسكم، واغسلوا أرجلكم مع الكعبين (وهما: العظمان البارزان عند ملتقى الساق بالقدم). وإن أصابكم الحدث الأكبر فتطهروا بالاغتسال منه قبل الصلاة. فإن كنتم مرضى، أو على سفر في حال الصحة، أو قضى أحدكم حاجته، أو جامع زوجته فلم تجدوا ماء فاضربوا بأيديكم وجه الأرض، وامسحوا وجوهكم وأيديكم منه. ما يريد الله في أمر الطهارة أن يُضَيِّق عليكم، بل أباح التيمم توسعةً عليكم، ورحمة بكم، إذ جعله بديلا للماء في الطهارة، فكانت رخصة التيمُّم من تمام النعم التي تقتضي شكر المنعم؛ بطاعته فيما أمر وفيما نهى.",
    "sentences": [
