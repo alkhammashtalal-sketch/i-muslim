@@ -2250,7 +2250,21 @@
   "points.q": "Direção da qibla",
   "standIn": "O céu é calculado para Meca até você escolher a sua cidade.",
   "tempNow": "Temperatura agora {n}",
-  "failed": "Não foi possível mostrar o céu agora, por isso é mostrado o original."
+  "failed": "Não foi possível mostrar o céu agora, por isso é mostrado o original.",
+  "names.sky": "O céu",
+  "names.drawn": "O céu desenhado",
+  "prevLook": "Aparência anterior",
+  "backTo": "Voltar a ela",
+  "before": "Antes: {name}",
+  "changed": "Aparência alterada para “{name}”",
+  "undo": "Desfazer",
+  "wx.thunder": "Trovoada",
+  "wx.fog": "Nevoeiro",
+  "wx.after": "Depois da chuva",
+  "wx.dust": "Poeira",
+  "qiblaLabel": "A qibla",
+  "offline": "Você está offline; o que aparece está salvo no seu dispositivo",
+  "waitNet": "Aparecerá sozinho quando a conexão com a internet voltar."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

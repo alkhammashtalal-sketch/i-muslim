@@ -2173,7 +2173,21 @@
   "points.q": "Itọsọna Qibla",
   "standIn": "A ṣe iṣiro sanma fun Makkah titi ẹ o fi yan ilu yin.",
   "tempNow": "Iwọn ooru bayii {n}",
-  "failed": "A ko le fi sanma han nisinsinyi, nitori naa a fi atilẹba han."
+  "failed": "A ko le fi sanma han nisinsinyi, nitori naa a fi atilẹba han.",
+  "names.sky": "Ojú ọ̀run",
+  "names.drawn": "Ojú ọ̀run tí a yà",
+  "prevLook": "Ìrísí tó ṣáájú",
+  "backTo": "Padà sí i",
+  "before": "Ṣáájú rẹ̀: {name}",
+  "changed": "A ti yí ìrísí padà sí “{name}”",
+  "undo": "Fagilé",
+  "wx.thunder": "Ìjì àrá",
+  "wx.fog": "Ìkùukùu",
+  "wx.after": "Lẹ́yìn òjò",
+  "wx.dust": "Eruku",
+  "qiblaLabel": "Itọsọna Qibla",
+  "offline": "O kò sí lórí ayélujára; ohun tí o ń rí wà ní ìpamọ́ sórí ẹ̀rọ rẹ",
+  "waitNet": "Yóò fara hàn fúnra rẹ̀ nígbà tí ìsopọ̀ ayélujára bá padà."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

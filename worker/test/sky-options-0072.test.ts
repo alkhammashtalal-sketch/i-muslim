@@ -193,16 +193,17 @@ describe('the map’s gestures (improvement 9)', () => {
   })
 })
 
-describe('«مظهر يومك» (improvement 6): «الأصلي» by default, nothing of the sky in its path', () => {
-  it('the default and the stored values', () => {
-    expect(HOME_LOOK_DEFAULT).toBe('original')
-    expect(HOME_LOOKS).toEqual(['original', 'khalil', 'zaman', 'maghribi'])
-    expect(homeLookOf(undefined)).toBe('original')
-    expect(homeLookOf('')).toBe('original')
-    expect(homeLookOf('sky')).toBe('original')
+describe('«مظهر يومك» (improvement 6; since add-on 0072-add220 §4 «السماء» by default, add223 the six looks)', () => {
+  it('the default and the stored values: a reader on the old default (nothing stored) moves to «السماء», a chosen look stays', () => {
+    expect(HOME_LOOK_DEFAULT).toBe('sky')
+    expect(HOME_LOOKS).toEqual(['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi'])
+    expect(homeLookOf(undefined)).toBe('sky')
+    expect(homeLookOf('')).toBe('sky')
+    expect(homeLookOf('nope')).toBe('sky')
+    expect(homeLookOf('original')).toBe('original')
     expect(homeLookOf('zaman')).toBe('zaman')
   })
-  it('settings.ts: «الأصلي» when absent, read through homeLookOf, and not written when it is the default', () => {
+  it('settings.ts: «السماء» when absent, read through homeLookOf, and not written when it is the default', () => {
     const src = fs.readFileSync(path.join(WEB, 'src/settings.ts'), 'utf8')
     // the defaults' line stays as day-only-0043 holds it; `look` absent is «الأصلي»
     expect(src).toContain("const DEFAULTS: Settings = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' }")
@@ -213,7 +214,7 @@ describe('«مظهر يومك» (improvement 6): «الأصلي» by default, no
   })
   it('App.tsx imports the sky lazily and draws it only for a chosen option', () => {
     const app = fs.readFileSync(path.join(WEB, 'src/App.tsx'), 'utf8')
-    expect(app).toMatch(/const SkyTop = lazy\(\(\) => import\('\.\/v2\/home\/sky\/SkyTop'\)\)/)
+    expect(app).toMatch(/const SkyTop = lazy\(\(\) => import\('\.\/v2\/home\/sky\/HomeSky'\)\)/)
     expect(app).toMatch(/const look = homeLookOf\(settings\.look\)/)
     expect(app).toMatch(/look !== 'original' && \(/)
     expect(app).not.toMatch(/from '\.\/v2\/home\/sky\/(SkyTop|engine)/)
@@ -427,8 +428,9 @@ describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by de
   })
   it('kept with the settings: A is written, B (the default) is not; both directions survive a write and a read', () => {
     const base = { lang: 'ar' as const, fontSize: 'md' as const, simple: false, content: 'ar' }
-    // a user who never chose: exactly the settings as before (no `qibla`, no `look`)
-    expect(toStored({ ...base, look: 'original', qibla: 'B' })).toEqual(base)
+    // a user who never chose: exactly the settings as before (no `qibla`, no `look`); «الأصلي» chosen is now written
+    expect(toStored({ ...base, look: 'sky', qibla: 'B' })).toEqual(base)
+    expect(toStored({ ...base, look: 'original', qibla: 'B' })).toEqual({ ...base, look: 'original' })
     expect(toStored({ ...base, look: 'maghribi', qibla: 'B' })).toEqual({ ...base, look: 'maghribi' })
     expect(toStored({ ...base, look: 'maghribi', qibla: 'A' })).toEqual({ ...base, look: 'maghribi', qibla: 'A' })
     // B → A → B, through the stored JSON as the app reads it back after a restart
@@ -437,8 +439,8 @@ describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by de
     stored = JSON.parse(JSON.stringify(toStored({ ...base, look: 'khalil', qibla: qiblaOf(stored.qibla) === 'A' ? 'B' : 'A' })))
     expect(stored).not.toHaveProperty('qibla')
     expect(qiblaOf(stored.qibla)).toBe('B')
-    // the choice survives a change to «الأصلي» and back
-    expect(toStored({ ...base, look: 'original', qibla: 'A' })).toEqual({ ...base, qibla: 'A' })
+    // the choice survives a change to «السماء» and back
+    expect(toStored({ ...base, look: 'sky', qibla: 'A' })).toEqual({ ...base, qibla: 'A' })
   })
   it('settings.ts reads it through qiblaOf; App passes it to the sky; the sky draws what is chosen, not a device switch', () => {
     const src = fs.readFileSync(path.join(WEB, 'src/settings.ts'), 'utf8')
@@ -469,8 +471,10 @@ describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by de
   it('the picker: only on the looks that draw the qibla, a named radio group with a line on its purpose', () => {
     expect(drawsQibla('khalil')).toBe(true)
     expect(drawsQibla('maghribi')).toBe(true)
+    expect(drawsQibla('sky')).toBe(true)
     expect(drawsQibla('zaman')).toBe(false)
     expect(drawsQibla('original')).toBe(false)
+    expect(drawsQibla('drawn')).toBe(false)
     expect(lookSrc).toMatch(/onQibla && drawsQibla\(value\) && \(/)
     expect(lookSrc).toMatch(/role="radiogroup" aria-labelledby="set-qibla-mark" aria-describedby="set-qibla-hint"/)
     expect(lookSrc).toMatch(/<input type="radio" name="qibla-mark"/)

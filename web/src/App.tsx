@@ -74,9 +74,9 @@ const OfflineCard = lazy(whenOnline(() => import('./offline-search/OfflineCard')
 const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ default: m.NativeDevice })))
 // The judges' page (command 17) stays on the web build only: the store app (vite --mode native) does not carry it or
 // its data (reply 0042: no challenge leftovers in the app; its report links point to the repository).
-// «سماء» at the top of «يومك» (sky options): its code and files are loaded only when the reader chose one; «الأصلي»,
-// the default, loads none of it.
-const SkyTop = lazy(() => import('./v2/home/sky/SkyTop'))
+// The top of «يومك» for every look but «الأصلي»: «السماء» (the default since add-on 0072-add220 §4), «السماء
+// المرسومة» or an instrument, each loaded in its own chunk (HomeSky.tsx); «الأصلي» loads none of it.
+const SkyTop = lazy(() => import('./v2/home/sky/HomeSky'))
 const Verify = import.meta.env.MODE === 'native' ? null : lazy(() => import('./verify/Verify').then((m) => ({ default: m.Verify })))
 
 /** stage: what is under way while loading (add-on 0071-add4 §2): the search, then the texts in review. */

@@ -22,7 +22,7 @@ describe('in every build (add150 §5; the build switches removed, add158 §2.1)'
     expect(top).toContain('<button ref={el} type="button" className="sky-temp is-credit" style={style} aria-label={label} aria-haspopup="dialog" onClick={onCard} data-testid="sky-temp">')
     expect(top).not.toContain('href={OPEN_METEO_SITE}')
     const look = read('web/src/v2/home/sky/LookSettings.tsx')
-    expect(look).toContain('{value !== HOME_LOOK_DEFAULT && <WeatherSource lang={lang} />}')
+    expect(look).toContain('{changesSkyOnly(value) && <WeatherSource lang={lang} />}')
     // the control's own CSS touches only .is-credit: .sky-temp itself is as it was
     const css = read('web/src/v2/home/sky/sky-top.css')
     expect(css).toMatch(/\.sky-temp \{\n  position: absolute;\n  top: 12px;\n  right: 18px;\n  height: 22px;\n  padding: 0 7px;[\s\S]*?pointer-events: none;\n\}/)
