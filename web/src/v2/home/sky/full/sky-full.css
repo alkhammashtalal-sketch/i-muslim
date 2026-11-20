@@ -291,6 +291,13 @@
   font-size: 1rem;
   line-height: 1.6;
   margin-top: 8px !important;
+  /* low in the veil, the line keeps 4.5:1 on its own soft glass */
+  padding: 2px 14px;
+  border-radius: 14px;
+  background: rgba(20, 44, 96, 0.5);
+}
+.sky-full.ink-dark .sf-standin {
+  background: rgba(250, 248, 242, 0.6);
 }
 /* the pill: the white days, Maghrib's moment, «حدّد مدينتك» (44 px, on a darker glass) */
 .sf-pill {

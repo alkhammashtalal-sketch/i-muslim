@@ -215,7 +215,9 @@ test('no city: the sky for Makkah, the line and «حدّد مدينتك لموا
   await expect(page.locator('[data-testid=sky-set-city]')).toBeVisible()
   await expect(page.locator('[data-testid=sky-weather-line]')).toHaveCount(0)
   await shot(page, 'sky-nocity')
-  results.nocity = await contrast(page)
+  const rows = await contrast(page)
+  results.nocity = rows
+  for (const r of rows) expect(r.worst, `nocity: «${r.t}» ${r.worst} < ${r.need}`).toBeGreaterThanOrEqual(r.need)
 })
 
 test('offline: the chip', async ({ page, context }) => {
@@ -235,6 +237,7 @@ test('English: the page mirrored, the app’s own strings', async ({ page }) => 
   await expect(page.locator('[data-testid=sky-weather-line]')).toContainText('Clear')
   await shot(page, 'sky-english')
   results.english = await contrast(page)
+  for (const r of results.english as Awaited<ReturnType<typeof contrast>>) expect(r.worst, `english: «${r.t}» ${r.worst} < ${r.need}`).toBeGreaterThanOrEqual(r.need)
 })
 
 test('«السماء المرسومة»: its own sky under the same date block and veil', async ({ page }) => {
@@ -244,6 +247,7 @@ test('«السماء المرسومة»: its own sky under the same date block a
   await page.waitForTimeout(300)
   await shot(page, 'sky-drawn')
   results.drawn = await contrast(page)
+  for (const r of results.drawn as Awaited<ReturnType<typeof contrast>>) expect(r.worst, `drawn: «${r.t}» ${r.worst} < ${r.need}`).toBeGreaterThanOrEqual(r.need)
 })
 
 test('reduced motion: a still frame (nothing animates, no glass, no flash)', async ({ page }) => {
