@@ -1803,6 +1803,48 @@
    "translit": "Mujāhid",
    "render": "മുജാഹിദ്",
    "back": "Mujahid"
+  },
+  "name.dahhakshort": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "ദ്വഹ്ഹാക്",
+   "back": "al-Dahhak (ibn Muzahim)"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "ഇബ്നു സൈദ്",
+   "back": "Ibn Zayd"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "അത്വിയ്യ",
+   "back": "Atiyyah"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "മതർ അൽ-വർറാഖ്",
+   "back": "Matar al-Warraq"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "al-Suddī",
+   "render": "അസ്-സുദ്ദി",
+   "back": "al-Suddi"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "അത്വാഅ്",
+   "back": "Ata"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "സഈദ് ബ്നു ജുബൈർ",
+   "back": "Said ibn Jubayr"
   }
  },
  "templates": {
