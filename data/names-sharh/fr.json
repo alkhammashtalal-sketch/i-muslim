@@ -3883,7 +3883,7 @@
    }
   },
   "52": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Fattāh est Celui qui juge entre Ses serviteurs par Ses jugements légaux, Ses jugements du destin et Ses jugements de rétribution, qui par Sa bienveillance a ouvert la clairvoyance des véridiques, et a ouvert"
@@ -3912,28 +3912,6 @@
      "tr": "Et Il ouvre les cœurs à Sa connaissance et à Son amour, et ouvre à Ses serviteurs les portes de la miséricorde et de la subsistance.",
      "basis": {
       "tr": "leurs cœurs à Sa connaissance, à Son amour et au retour vers Lui, et a ouvert à Ses serviteurs les portes de la miséricorde et des subsistances variées"
-     }
-    },
-    "easy.2": {
-     "tr": "«Nul n’est en mesure de priver les hommes de ce qu’Allah, dans Sa miséricorde, a décidé de leur accorder»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Nul n’est en mesure de priver les hommes de ce qu’Allah, dans Sa miséricorde, a décidé de leur accorder",
-       "source": "quran:35:2",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ],
-     "basis": {
-      "tr": "Le Très-Haut a dit : «Nul n’est en mesure de priver les hommes de ce qu’Allah, dans Sa miséricorde, a décidé de leur accorder, de même que nul ne saurait leur accorder ce dont Il veut les priver»",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "Nul n’est en mesure de priver les hommes de ce qu’Allah, dans Sa miséricorde, a décidé de leur accorder, de même que nul ne saurait leur accorder ce dont Il veut les priver",
-        "source": "quran:35:2",
-        "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-       }
-      ]
      }
     },
     "deep.1": {

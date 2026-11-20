@@ -16606,12 +16606,13 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+          "status": "draft",
+          "reviewer": null,
           "translatorBack": "«Whatever favour Allah wills to give to mankind» then no one can hold it back.",
           "review": {
-            "status": "pass",
-            "fixed": false
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 195 sweep (card 52, 35:2), 2026-11-20",
+            "reason": "item and basis (decision 195): Rowwad's 35:2 «Bất cứ ân huệ nào mà Allah muốn ban cho nhân loại» renders «يفتح» (opens) «ban cho» (grant), and the opening is the very attribute this card's plain sentence and its basis show by this ayah, so the run loses what card 52 quotes it for; no span of 35:2 in this translation says «يفتح»; an ayah run has no fallback"
           }
         },
         {
