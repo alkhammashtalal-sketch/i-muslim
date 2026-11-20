@@ -5732,9 +5732,25 @@
      "tr": "A On – Uzvišeni – je širok u dobroti i u svojstvima, velik u njima, i dobro zna vaše tajne i vaše namjere."
     },
     "easy.0": {
-     "tr": "Al-Wāsiʿ ima prostrana svojstva, niko ne može izbrojati hvalu Njemu.",
+     "tr": "Al-Wāsiʿ ima tako prostrana svojstva da, riječima hadisa: «Ja ne umijem izraziti svoju hvalu prema Tebi».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ja ne umijem izraziti svoju hvalu prema Tebi",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Al-Wāsiʿ u svojstvima i atributima i njihovim vezama, tako da niko ne može izbrojati hvalu Njemu"
+      "tr": "Al-Wāsiʿ u svojstvima i atributima i njihovim vezama, tako da, riječima hadisa: «Ja ne umijem izraziti svoju hvalu prema Tebi»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Ja ne umijem izraziti svoju hvalu prema Tebi",
+        "source": "hadith:3566",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.1": {

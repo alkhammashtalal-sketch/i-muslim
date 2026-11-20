@@ -5819,9 +5819,33 @@
      "tr": "そして、至高なる御方は、恩寵と属性において広大で偉大であり、あなた方の胸の内と意図をご存知です。"
     },
     "easy.0": {
-     "tr": "アル・ワースィの属性は広大で、誰も御方への称賛を数え尽くすことができません。",
+     "tr": "アル・ワースィの属性は広大で、ハディースの言葉で言えば«لا يحصي أحد الثناء عليه»。",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصي أحد الثناء عليه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
-      "tr": "アル・ワースィは、属性と形容、そしてそれらに関わるものが広大な御方で、誰も御方への称賛を数え尽くすことができません"
+      "tr": "アル・ワースィは、属性と形容、そしてそれらに関わるものが広大な御方で、ハディースの言葉で言えば«لا يحصى أحد ثناء عليه»",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "لا يحصى أحد ثناء عليه",
+        "source": "hadith:3566",
+        "en": {
+         "text": "I cannot enumerate praise of you",
+         "source": "hadeethenc:3566",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      }
     },
     "easy.1": {

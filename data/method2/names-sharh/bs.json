@@ -7480,11 +7480,11 @@
      },
      "rewrittenByReviewer": true,
      "crossCheck": {
-       "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
-       "at": "2026-11-20",
-       "model": "claude-sonnet-5-5",
-       "result": "pass",
-       "note": "Decision 199 (ب) check: the run is HadeethEnc's own span of 8285 in the language, letter for letter in data/raw/hadeethenc/bs/8285.json, and says only «وقولك الحق»; the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates «قولك» or «الحق» outside the quote; 41:42 quote unchanged; grammar fine."
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Decision 199 (ب) check: the run is HadeethEnc's own span of 8285 in the language, letter for letter in data/raw/hadeethenc/bs/8285.json, and says only «وقولك الحق»; the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates «قولك» or «الحق» outside the quote; 41:42 quote unchanged; grammar fine."
      }
     },
     {
@@ -19408,7 +19408,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "item: Rowwad's «bdije» (watches over) for «مقيتا» is one of the three glosses the scholar gives in the same sentence («حفيظًا»), so it says what he reads in the run"
+      "note": "item: Rowwad's «bdije» (watches over) for «مقيتا» is one of the three glosses the scholar gives in the same sentence («حفيظًا»), so it says what he reads in the run; decision 211 (ب): passes, the quote holds the scholar’s own gloss in the same sentence (decision 199 (أ)): «bdije» (watches over) is his «حفيظًا» (keeping watch over these deeds)"
      }
     },
     {
@@ -21553,24 +21553,52 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Wāsiʿ ima prostrana svojstva, niko ne može izbrojati hvalu Njemu.",
-     "quotes": [],
+     "tr": "Al-Wāsiʿ ima tako prostrana svojstva da, riječima hadisa: «Ja ne umijem izraziti svoju hvalu prema Tebi».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ja ne umijem izraziti svoju hvalu prema Tebi",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
       "scholar": "عبد الرحمن بن ناصر السعدي",
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص242",
       "url": "https://shamela.ws/book/10090/119#p5",
-      "tr": "Al-Wāsiʿ u svojstvima i atributima i njihovim vezama, tako da niko ne može izbrojati hvalu Njemu",
-      "quotes": []
+      "tr": "Al-Wāsiʿ u svojstvima i atributima i njihovim vezama, tako da, riječima hadisa: «Ja ne umijem izraziti svoju hvalu prema Tebi»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Ja ne umijem izraziti svoju hvalu prema Tebi",
+        "source": "hadith:3566",
+        "translator": "HadeethEnc"
+       }
+      ],
+      "back": "Al-Wāsiʿ in attributes and qualities and their connections, so that, in the hadith’s words: «I am not able to express my praise of You»"
      },
-     "back": "Al-Wāsiʿ has vast attributes; no one can count the praise of Him.",
+     "back": "Al-Wāsiʿ has attributes so vast that, in the hadith’s words: «I am not able to express my praise of You».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
-     "translatorBack": "Al-Wāsiʿ has vast attributes, no one can count praise of Him."
+     "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); quoted in HadeethEnc's own text of 3566 in the language, the shortest verbatim span that says the first clause only (the basis stops before «بل», so the second clause is not in it); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Al-Wāsiʿ ima prostrana svojstva, niko ne može izbrojati hvalu Njemu.» / basis «Al-Wāsiʿ u svojstvima i atributima i njihovim vezama, tako da niko ne može izbrojati hvalu Njemu»"
+     },
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decisions 169, 211)",
+      "at": "2026-11-20",
+      "model": "sonnet",
+      "result": "pass",
+      "verdict": "pass",
+      "note": "The quote is HadeethEnc's own span of 3566 in this language, letter for letter (checked by string search in data/raw/hadeethenc); it says the inability to count/praise Him that the run says; nothing outside the quote translates «يحصي» or «ثناء»; our words (the Name Al-Wāsiʿ, His attributes so vast, the hadith frame) are correct and match the Arabic; the basis quotes the same span and matches the item."
+     }
     },
     {
      "id": "name-78.easy.1",

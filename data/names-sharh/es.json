@@ -5163,21 +5163,10 @@
    }
   },
   "70": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Muqīt es Aquel que hizo llegar a todo lo existente aquello de lo que se sustenta, y le hizo llegar sus sustentos y los dirigió como quiere con Su juicio y Su alabanza"
-    },
-    "meaning.1": {
-     "tr": "«Dios tiene poder sobre todas las cosas» es decir: testigo, guardián y quien pide cuentas sobre estas obras, así que retribuye a cada uno lo que merece.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Dios tiene poder sobre todas las cosas",
-       "source": "quran:4:85",
-       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
-      }
-     ]
     },
     "meaning.2": {
      "tr": "Dijeron Ibn Abbas, Ata, Atiyya, Qatada y Matar al-Warraq: muqīt significa: guardián. Y dijo Mujahid: testigo"
@@ -5791,9 +5780,33 @@
      "tr": "Y Él, el Altísimo, es vasto en favor y grande en atributos, y conoce sus secretos y sus intenciones."
     },
     "easy.0": {
-     "tr": "Al-Wāsiʿ: Sus atributos son vastos; nadie puede contar la alabanza que Le corresponde.",
+     "tr": "Al-Wāsiʿ: Sus atributos son tan vastos que, en las palabras del hadiz, «لا يحصي أحد الثناء عليه».",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصي أحد الثناء عليه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
-      "tr": "Al-Wāsiʿ es Aquel cuyos atributos y cualidades y lo relacionado con ellos son tan vastos que nadie puede contar la alabanza que Le corresponde"
+      "tr": "Al-Wāsiʿ es Aquel cuyos atributos y cualidades y lo relacionado con ellos son tan vastos que, en las palabras del hadiz, «لا يحصى أحد ثناء عليه»",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "لا يحصى أحد ثناء عليه",
+        "source": "hadith:3566",
+        "en": {
+         "text": "I cannot enumerate praise of you",
+         "source": "hadeethenc:3566",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      }
     },
     "easy.1": {
