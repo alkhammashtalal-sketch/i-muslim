@@ -159,15 +159,15 @@ button.wc {
 .wc-namesky .wc-skyline {
   margin-inline: auto;
 }
-/* The later-page header (sky 66 × s at the widget's scale, 80 px on the board): the title and its line centred, the
- * stars kept off their middle 60 %. */
+/* The later-page header (80 px on the board, tools/build.py line_sky; it grows with the reader's text): the title and
+ * its line centred, the stars kept off their middle 60 %. */
 .wc-linesky {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 2px;
-  min-height: calc(66px * var(--s) + 18px);
+  min-height: 5rem;
   padding: 10px 64px;
 }
 
@@ -221,6 +221,12 @@ button.wc {
   gap: 8px;
   min-width: 0;
 }
+/* the source beside the grade, and the name row's reference: Plex 13.5 px on the board (card_qudsi_collapsed,
+ * card_name_collapsed); the counts in a head row stay 13 px */
+.wc-grade .wc-meta,
+.wc-name-row .wc-meta {
+  font-size: 0.84375rem;
+}
 .wc-badge {
   display: inline-flex;
   align-items: center;
@@ -266,9 +272,10 @@ button.wc {
 .wc-ar.is-center {
   text-align: center;
 }
+/* folded, as on the board (tools/build.py card_text): Amiri 21 px, line-height 1.9 */
 .wc-ar.is-folded {
-  font-size: 1.25rem;
-  line-height: 1.75;
+  font-size: 1.3125rem;
+  line-height: 1.9;
 }
 .wc-plain {
   display: block;
@@ -454,6 +461,10 @@ button.wc {
 .wc-page .wc-plain,
 .wc-page .wc-tr {
   text-align: start;
+}
+/* the open name card's «الشاهد» and its reference: Plex 600 13.5 px on the board (Expanded, card_name_open) */
+.wc-page .wc-h {
+  font-size: 0.84375rem;
 }
 
 /* ── «الحديث القدسي لليوم» ── */
