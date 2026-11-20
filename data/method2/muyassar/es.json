@@ -81,17 +81,17 @@
    "sentences": [
     "Y así como inspiramos a los profetas antes de ti -oh Profeta-, te inspiramos a ti un Corán de Nuestra parte; no sabías antes de él qué eran los libros anteriores ni la fe ni las leyes divinas.",
     "Pero hicimos del Corán una luz para la gente, (nahdi bihi man nasha'u min 'ibadina) – guiamos – hacia el camino recto.",
-    "Y tú -oh Mensajero- ciertamente guías y diriges con permiso de Dios hacia un camino recto -que es el Islam-, el camino de Dios, a Quien pertenece el dominio de todo (ma fi s-samawati wama fi l-'ardi); no tiene asociado en ello.",
+    "Y tú -oh Mensajero- ciertamente guías y diriges con permiso de Dios (ila siratin mustaqimin) -hacia un camino recto, que es el Islam- (sirati Allahi lladhi lahu) -el camino de Dios, a Quien pertenece- el dominio de todo (ma fi s-samawati wama fi l-'ardi); no tiene asociado en ello.",
     "Ciertamente, a Dios -oh gente- retornan todos vuestros asuntos, tanto el bien como el mal, y Él recompensará a cada uno según su obra: si es bien, bien; y si es mal, mal."
    ],
-   "text": "Y así como inspiramos a los profetas antes de ti -oh Profeta-, te inspiramos a ti un Corán de Nuestra parte; no sabías antes de él qué eran los libros anteriores ni la fe ni las leyes divinas. Pero hicimos del Corán una luz para la gente, (nahdi bihi man nasha'u min 'ibadina) – guiamos – hacia el camino recto. Y tú -oh Mensajero- ciertamente guías y diriges con permiso de Dios hacia un camino recto -que es el Islam-, el camino de Dios, a Quien pertenece el dominio de todo (ma fi s-samawati wama fi l-'ardi); no tiene asociado en ello. Ciertamente, a Dios -oh gente- retornan todos vuestros asuntos, tanto el bien como el mal, y Él recompensará a cada uno según su obra: si es bien, bien; y si es mal, mal.",
+   "text": "Y así como inspiramos a los profetas antes de ti -oh Profeta-, te inspiramos a ti un Corán de Nuestra parte; no sabías antes de él qué eran los libros anteriores ni la fe ni las leyes divinas. Pero hicimos del Corán una luz para la gente, (nahdi bihi man nasha'u min 'ibadina) – guiamos – hacia el camino recto. Y tú -oh Mensajero- ciertamente guías y diriges con permiso de Dios (ila siratin mustaqimin) -hacia un camino recto, que es el Islam- (sirati Allahi lladhi lahu) -el camino de Dios, a Quien pertenece- el dominio de todo (ma fi s-samawati wama fi l-'ardi); no tiene asociado en ello. Ciertamente, a Dios -oh gente- retornan todos vuestros asuntos, tanto el bien como el mal, y Él recompensará a cada uno según su obra: si es bien, bien; y si es mal, mal.",
    "backSentences": [
     "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws?",
     "But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path.",
-    "And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that.",
+    "And you - O Messenger - indeed guide and direct, by Allah's permission, (ila siratin mustaqimin) - to a straight path, which is Islam - (sirati Allahi lladhi lahu) - the path of Allah, to Whom belongs - the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that.",
     "Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil."
    ],
-   "backTranslation": "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws? But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path. And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that. Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil.",
+   "backTranslation": "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws? But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path. And you - O Messenger - indeed guide and direct, by Allah's permission, (ila siratin mustaqimin) - to a straight path, which is Islam - (sirati Allahi lladhi lahu) - the path of Allah, to Whom belongs - the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that. Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -108,6 +108,14 @@
     {
      "ref": "42:53",
      "ar": "ما في السموات وما في الأرض"
+    },
+    {
+     "ref": "42:52",
+     "ar": "إلى صراط مستقيم"
+    },
+    {
+     "ref": "42:53",
+     "ar": "صراط الله الذي له"
     }
    ],
    "mark": "machine",

@@ -9472,7 +9472,13 @@
             "fixed": true,
             "note": "item: decision 181: Rowad’s 2:239 («…mtajeni Mwenyezi Mungu kama alivyowafunza yale ambayo hamkuwa mnayajua.») verbatim; Swahili has no plain «taught you» in it: «alivyowafunza» is the manner-relative («-vyo-», as/how He taught you), so «kama» stays in the span: it adds nothing «-vyo-» does not say and makes the clause whole; the subject «a-» is Allah, named before it in the ayah; the span is the shortest whole clause that says «علّم … ما لم … تعلمون». The draft’s frame «Yeye ndiye ambaye, kwa maneno ya Aya, «kama alivyowafunza…»» left «ambaye» (who) with no verb (He is the one who, as He taught you…); rewritten so the quote stands as what the ayah says of Him («Yeye ndiye ambaye Aya inasema juu yake:», He is the One of whom the ayah says), as the reviewed tr frames it («O’nun … ayette bildirilir»), and the second clause «na ndiye aliyewapa uwezo…» (and He is the One who gave them power) keeps the scholar’s third person («hawakuwa», they); for the Sonnet check (decision 169)"
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+            "at": "2026-11-20",
+            "result": "pass",
+            "note": "span verbatim from Rowad sw 2:239 (swahili_rwwad 1.0.5) and the shortest whole clause for «علمهم ما لم يكونوا يعلمون» (\"kama\" is the manner marker the clause needs); frame «Aya inasema juu yake» marks the second person as the ayah's and the rest stays in the scholar's third person (hawakuwa); «aliyewapa uwezo juu ya yale ambayo hawakuwa na uwezo nayo» = «وأقدرهم على ما لم يكونوا عليه قادرين», adds nothing, natural Swahili; back is fair."
+          }
         },
         {
           "id": "name-32.deep.2",
