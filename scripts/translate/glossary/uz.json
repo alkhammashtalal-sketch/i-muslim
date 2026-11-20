@@ -1861,6 +1861,12 @@
    "translit": "Yaʿqūb",
    "render": "Яъқуб",
    "back": "Yaqub"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "Исмоил",
+   "back": "Ismail"
   }
  },
  "templates": {
