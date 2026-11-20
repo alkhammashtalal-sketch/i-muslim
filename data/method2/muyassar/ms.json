@@ -40315,13 +40315,13 @@
    "id": "quran:11:123",
    "ar": "ولله سبحانه وتعالى علم كل ما غاب في السموات والأرض، وإليه يُرْجَع الأمر كله يوم القيامة، فاعبده -أيها النبي- وفوِّض أمرك إليه، وما ربك بغافل عما تعملون من الخير والشر، وسيجازي كلاًّ بعمله.",
    "sentences": [
-    "Dan bagi Allah, Yang Maha Suci lagi Maha Tinggi, ilmu tentang segala yang ghaib dalam (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), iaitu segala urusan dikembalikan pada Hari Kiamat, maka sembahlah Dia, wahai Nabi, dan serahkanlah urusanmu kepada-Nya, dan Tuhanmu tidaklah lalai daripada apa yang kamu kerjakan daripada kebaikan dan kejahatan, dan Dia akan membalas setiap orang dengan amalannya."
+    "Dan bagi Allah, Yang Maha Suci lagi Maha Tinggi, ilmu tentang segala yang ghaib dalam “langit dan bumi dan kepadaNyalah dikembalikan segala urusan” [Hud 11:123, terjemahan makna Basmeih] pada Hari Kiamat, maka sembahlah Dia, wahai Nabi, dan serahkanlah urusanmu kepada-Nya, dan Tuhanmu tidaklah lalai daripada apa yang kamu kerjakan daripada kebaikan dan kejahatan, dan Dia akan membalas setiap orang dengan amalannya."
    ],
-   "text": "Dan bagi Allah, Yang Maha Suci lagi Maha Tinggi, ilmu tentang segala yang ghaib dalam (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), iaitu segala urusan dikembalikan pada Hari Kiamat, maka sembahlah Dia, wahai Nabi, dan serahkanlah urusanmu kepada-Nya, dan Tuhanmu tidaklah lalai daripada apa yang kamu kerjakan daripada kebaikan dan kejahatan, dan Dia akan membalas setiap orang dengan amalannya.",
+   "text": "Dan bagi Allah, Yang Maha Suci lagi Maha Tinggi, ilmu tentang segala yang ghaib dalam “langit dan bumi dan kepadaNyalah dikembalikan segala urusan” [Hud 11:123, terjemahan makna Basmeih] pada Hari Kiamat, maka sembahlah Dia, wahai Nabi, dan serahkanlah urusanmu kepada-Nya, dan Tuhanmu tidaklah lalai daripada apa yang kamu kerjakan daripada kebaikan dan kejahatan, dan Dia akan membalas setiap orang dengan amalannya.",
    "backSentences": [
-    "And to Allah, the Glorified, the Exalted, belongs knowledge of everything unseen in (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), that is, all affairs are returned on the Day of Resurrection, so worship Him, O Prophet, and entrust your affair to Him, and your Lord is not unaware of what you do of good and evil, and He will recompense each according to his deeds."
+    "And to Allah, the Glorified, the Exalted, belongs knowledge of everything unseen in “the heavens and the earth, and to Him all affairs are returned” [Hud 11:123, translation of the meaning, Basmeih] on the Day of Resurrection, so worship Him, O Prophet, and entrust your affair to Him, and your Lord is not unaware of what you do of good and evil, and He will recompense each according to his deeds."
    ],
-   "backTranslation": "And to Allah, the Glorified, the Exalted, belongs knowledge of everything unseen in (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), that is, all affairs are returned on the Day of Resurrection, so worship Him, O Prophet, and entrust your affair to Him, and your Lord is not unaware of what you do of good and evil, and He will recompense each according to his deeds.",
+   "backTranslation": "And to Allah, the Glorified, the Exalted, belongs knowledge of everything unseen in “the heavens and the earth, and to Him all affairs are returned” [Hud 11:123, translation of the meaning, Basmeih] on the Day of Resurrection, so worship Him, O Prophet, and entrust your affair to Him, and your Lord is not unaware of what you do of good and evil, and He will recompense each according to his deeds.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
@@ -40329,16 +40329,23 @@
     "m.rabb",
     "m.subhanahu"
    ],
-   "partialQuotes": [
-    {
-     "ref": "11:123",
-     "ar": "السموات والأرض، وإليه يُرْجَع الأمر كله"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "11:123",
+     "sura": 11,
+     "aya": 123,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "langit dan bumi dan kepadaNyalah dikembalikan segala urusan",
+     "ar": "السَّمَاوَاتِ وَالْأَرْضِ وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:1",
@@ -40400,31 +40407,38 @@
    "id": "quran:12:4",
    "ar": "اذكر -أيها الرسول- لقومك قول يوسف لأبيه: إني رأيت في المنام أحد عشر كوكبًا، والشمس والقمر رأيتهم لي ساجدين. فكانت هذه الرؤيا بشرى لِمَا وصل إليه يوسف عليه السلام من علوِّ المنزلة في الدنيا والآخرة.",
    "sentences": [
-    "Ingatlah, wahai Rasul, kepada kaummu kata-kata Yusuf kepada bapanya: Sesungguhnya aku melihat dalam mimpi (ahada 'ashara kawkaban washshamsa walqamara ra'aytuhum li sajidina).",
+    "Ingatlah, wahai Rasul, kepada kaummu kata-kata Yusuf kepada bapanya: Sesungguhnya aku melihat dalam mimpi “sebelas bintang dan matahari serta bulan; aku melihat mereka tunduk memberi hormat kepadaku” [Yusuf 12:4, terjemahan makna Basmeih].",
     "Maka mimpi ini menjadi khabar gembira tentang apa yang dicapai oleh Yusuf alaihissalam daripada ketinggian kedudukan di dunia dan akhirat."
    ],
-   "text": "Ingatlah, wahai Rasul, kepada kaummu kata-kata Yusuf kepada bapanya: Sesungguhnya aku melihat dalam mimpi (ahada 'ashara kawkaban washshamsa walqamara ra'aytuhum li sajidina). Maka mimpi ini menjadi khabar gembira tentang apa yang dicapai oleh Yusuf alaihissalam daripada ketinggian kedudukan di dunia dan akhirat.",
+   "text": "Ingatlah, wahai Rasul, kepada kaummu kata-kata Yusuf kepada bapanya: Sesungguhnya aku melihat dalam mimpi “sebelas bintang dan matahari serta bulan; aku melihat mereka tunduk memberi hormat kepadaku” [Yusuf 12:4, terjemahan makna Basmeih]. Maka mimpi ini menjadi khabar gembira tentang apa yang dicapai oleh Yusuf alaihissalam daripada ketinggian kedudukan di dunia dan akhirat.",
    "backSentences": [
-    "Remember, O Messenger, to your people the words of Yusuf to his father: Indeed I saw in a dream (ahada 'ashara kawkaban washshamsa walqamara ra'aytuhum li sajidina).",
+    "Remember, O Messenger, to your people the words of Yusuf to his father: Indeed I saw in a dream “eleven stars and the sun and the moon; I saw them bowing in respect to me” [Yusuf 12:4, translation of the meaning, Basmeih].",
     "So this dream was glad tidings of what Yusuf, peace be upon him, attained of high standing in this world and the Hereafter."
    ],
-   "backTranslation": "Remember, O Messenger, to your people the words of Yusuf to his father: Indeed I saw in a dream (ahada 'ashara kawkaban washshamsa walqamara ra'aytuhum li sajidina). So this dream was glad tidings of what Yusuf, peace be upon him, attained of high standing in this world and the Hereafter.",
+   "backTranslation": "Remember, O Messenger, to your people the words of Yusuf to his father: Indeed I saw in a dream “eleven stars and the sun and the moon; I saw them bowing in respect to me” [Yusuf 12:4, translation of the meaning, Basmeih]. So this dream was glad tidings of what Yusuf, peace be upon him, attained of high standing in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.as",
     "m.dunya",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "12:4",
-     "ar": "أحد عشر كوكبًا، والشمس والقمر رأيتهم لي ساجدين"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:4",
+     "sura": 12,
+     "aya": 4,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sebelas bintang dan matahari serta bulan; aku melihat mereka tunduk memberi hormat kepadaku",
+     "ar": "أَحَدَ عَشَرَ كَوْكَبًا وَالشَّمْسَ وَالْقَمَرَ رَأَيْتُهُمْ لِي سَاجِدِينَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:5",
@@ -40449,29 +40463,36 @@
    "id": "quran:12:6",
    "ar": "وكما أراك ربك هذه الرؤيا فكذلك يصطفيك ويعلمك تفسير ما يراه الناس في منامهم من الرؤى مما تؤول إليه واقعًا، ويتم نعمته عليك وعلى آل يعقوب بالنبوة والرسالة، كما أتمها من قبل على أبويك إبراهيم وإسحاق بالنبوة والرسالة. إن ربك عليم بمن يصطفيه من عباده، حكيم في تدبير أمور خلقه.",
    "sentences": [
-    "Dan sebagaimana Tuhanmu memperlihatkan kepadamu mimpi ini, demikianlah Dia memilihmu dan mengajarkan kepadamu tafsiran apa yang dilihat oleh manusia dalam tidur mereka daripada mimpi-mimpi, apa yang akhirnya berlaku sebagai kenyataan, dan (wayutimmu ni'matahu 'alayka wa'ala ali ya'quba), iaitu Dia menyempurnakannya dengan kenabian dan kerasulan, sebagaimana Dia telah menyempurnakannya sebelum ini ke atas kedua leluhurmu Ibrahim dan Ishak dengan kenabian dan kerasulan.",
+    "Dan sebagaimana Tuhanmu memperlihatkan kepadamu mimpi ini, demikianlah Dia memilihmu dan mengajarkan kepadamu tafsiran apa yang dilihat oleh manusia dalam tidur mereka daripada mimpi-mimpi, apa yang akhirnya berlaku sebagai kenyataan, “serta akan menyempurnakan nikmatNya kepadamu dan kepada keluarga Yaakub” [Yusuf 12:6, terjemahan makna Basmeih] dengan kenabian dan kerasulan, sebagaimana Dia telah menyempurnakannya sebelum ini ke atas kedua leluhurmu Ibrahim dan Ishak dengan kenabian dan kerasulan.",
     "Sesungguhnya Tuhanmu Maha Mengetahui siapa yang Dia pilih daripada hamba-hamba-Nya, Maha Bijaksana dalam mentadbir urusan makhluk-Nya."
    ],
-   "text": "Dan sebagaimana Tuhanmu memperlihatkan kepadamu mimpi ini, demikianlah Dia memilihmu dan mengajarkan kepadamu tafsiran apa yang dilihat oleh manusia dalam tidur mereka daripada mimpi-mimpi, apa yang akhirnya berlaku sebagai kenyataan, dan (wayutimmu ni'matahu 'alayka wa'ala ali ya'quba), iaitu Dia menyempurnakannya dengan kenabian dan kerasulan, sebagaimana Dia telah menyempurnakannya sebelum ini ke atas kedua leluhurmu Ibrahim dan Ishak dengan kenabian dan kerasulan. Sesungguhnya Tuhanmu Maha Mengetahui siapa yang Dia pilih daripada hamba-hamba-Nya, Maha Bijaksana dalam mentadbir urusan makhluk-Nya.",
+   "text": "Dan sebagaimana Tuhanmu memperlihatkan kepadamu mimpi ini, demikianlah Dia memilihmu dan mengajarkan kepadamu tafsiran apa yang dilihat oleh manusia dalam tidur mereka daripada mimpi-mimpi, apa yang akhirnya berlaku sebagai kenyataan, “serta akan menyempurnakan nikmatNya kepadamu dan kepada keluarga Yaakub” [Yusuf 12:6, terjemahan makna Basmeih] dengan kenabian dan kerasulan, sebagaimana Dia telah menyempurnakannya sebelum ini ke atas kedua leluhurmu Ibrahim dan Ishak dengan kenabian dan kerasulan. Sesungguhnya Tuhanmu Maha Mengetahui siapa yang Dia pilih daripada hamba-hamba-Nya, Maha Bijaksana dalam mentadbir urusan makhluk-Nya.",
    "backSentences": [
-    "And as your Lord showed you this dream, so likewise He will choose you and teach you the interpretation of what people see in their sleep of dreams, of what they come to be in reality, and (wayutimmu ni'matahu 'alayka wa'ala ali ya'quba), that is, He completes it with prophethood and the message, as He completed it before upon your two forefathers Ibrahim and Ishaq with prophethood and the message.",
+    "And as your Lord showed you this dream, so likewise He will choose you and teach you the interpretation of what people see in their sleep of dreams, of what they come to be in reality, “and will complete His favour upon you and upon the family of Yaakub” [Yusuf 12:6, translation of the meaning, Basmeih] with prophethood and the message, as He completed it before upon your two forefathers Ibrahim and Ishaq with prophethood and the message.",
     "Indeed your Lord is All-Knowing of whom He chooses of His servants, Wise in managing the affairs of His creation."
    ],
-   "backTranslation": "And as your Lord showed you this dream, so likewise He will choose you and teach you the interpretation of what people see in their sleep of dreams, of what they come to be in reality, and (wayutimmu ni'matahu 'alayka wa'ala ali ya'quba), that is, He completes it with prophethood and the message, as He completed it before upon your two forefathers Ibrahim and Ishaq with prophethood and the message. Indeed your Lord is All-Knowing of whom He chooses of His servants, Wise in managing the affairs of His creation.",
+   "backTranslation": "And as your Lord showed you this dream, so likewise He will choose you and teach you the interpretation of what people see in their sleep of dreams, of what they come to be in reality, “and will complete His favour upon you and upon the family of Yaakub” [Yusuf 12:6, translation of the meaning, Basmeih] with prophethood and the message, as He completed it before upon your two forefathers Ibrahim and Ishaq with prophethood and the message. Indeed your Lord is All-Knowing of whom He chooses of His servants, Wise in managing the affairs of His creation.",
    "glossaryTerms": [
     "m.ibrahim",
     "m.rabb"
    ],
-   "partialQuotes": [
-    {
-     "ref": "12:6",
-     "ar": "ويتم نعمته عليك وعلى آل يعقوب"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:6",
+     "sura": 12,
+     "aya": 6,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "serta akan menyempurnakan nikmatNya kepadamu dan kepada keluarga Yaakub",
+     "ar": "وَيُتِمُّ نِعْمَتَهُ عَلَيْكَ وَعَلَىٰ آلِ يَعْقُوبَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:7",
@@ -40583,24 +40604,31 @@
    "id": "quran:12:13",
    "ar": "قال يعقوب: إني لَيؤلم نفسي مفارقته لي إذا ذهبتم به إلى المراعي، وأخشى أن يأكله الذئب، وأنتم عنه غافلون منشغلون.",
    "sentences": [
-    "Yaakub berkata: Sesungguhnya perpisahannya denganku benar-benar menyedihkan jiwaku apabila kamu membawanya ke padang ragut, dan aku bimbang (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), iaitu kamu sibuk."
+    "Yaakub berkata: Sesungguhnya perpisahannya denganku benar-benar menyedihkan jiwaku apabila kamu membawanya ke padang ragut, dan aku bimbang “ia akan dimakan oleh serigala, ketika kamu lalai dari mengawalnya” [Yusuf 12:13, terjemahan makna Basmeih] kerana kamu sibuk."
    ],
-   "text": "Yaakub berkata: Sesungguhnya perpisahannya denganku benar-benar menyedihkan jiwaku apabila kamu membawanya ke padang ragut, dan aku bimbang (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), iaitu kamu sibuk.",
+   "text": "Yaakub berkata: Sesungguhnya perpisahannya denganku benar-benar menyedihkan jiwaku apabila kamu membawanya ke padang ragut, dan aku bimbang “ia akan dimakan oleh serigala, ketika kamu lalai dari mengawalnya” [Yusuf 12:13, terjemahan makna Basmeih] kerana kamu sibuk.",
    "backSentences": [
-    "Yaqub said: Indeed his separation from me truly grieves my soul when you take him to the pastures, and I fear (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), that is, you are occupied."
+    "Yaqub said: Indeed his separation from me truly grieves my soul when you take him to the pastures, and I fear “that he will be eaten by a wolf while you are heedless of guarding him” [Yusuf 12:13, translation of the meaning, Basmeih] because you are occupied."
    ],
-   "backTranslation": "Yaqub said: Indeed his separation from me truly grieves my soul when you take him to the pastures, and I fear (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), that is, you are occupied.",
+   "backTranslation": "Yaqub said: Indeed his separation from me truly grieves my soul when you take him to the pastures, and I fear “that he will be eaten by a wolf while you are heedless of guarding him” [Yusuf 12:13, translation of the meaning, Basmeih] because you are occupied.",
    "glossaryTerms": [],
-   "partialQuotes": [
-    {
-     "ref": "12:13",
-     "ar": "أن يأكله الذئب، وأنتم عنه غافلون"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:13",
+     "sura": 12,
+     "aya": 13,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ia akan dimakan oleh serigala, ketika kamu lalai dari mengawalnya",
+     "ar": "أَن يَأْكُلَهُ الذِّئْبُ وَأَنتُمْ عَنْهُ غَافِلُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:14",
@@ -40977,24 +41005,31 @@
    "id": "quran:12:33",
    "ar": "قال يوسف مستعيذًا مِن شرهن ومكرهن: يا ربِّ السجنُ أحب إليَّ مما يدعونني إليه من عمل الفاحشة، وإن لم تدفع عني مكرهن أَمِلْ إليهن، وأكن من السفهاء الذين يرتكبون الإثم لجهلهم.",
    "sentences": [
-    "Yusuf berkata sambil memohon perlindungan daripada kejahatan dan tipu daya mereka: Wahai (rabbi s-sijnu ahabbu ilayya mimma yad'unani ilayhi), iaitu daripada melakukan perbuatan keji, dan jika Engkau tidak menolak daripadaku tipu daya mereka, aku akan cenderung kepada mereka dan aku termasuk orang bodoh yang melakukan dosa kerana kejahilan mereka."
+    "Yusuf berkata sambil memohon perlindungan daripada kejahatan dan tipu daya mereka: “Wahai Tuhanku! Aku lebih suka kepada penjara dari apa yang perempuan-perempuan itu ajak aku kepadanya” [Yusuf 12:33, terjemahan makna Basmeih], iaitu melakukan perbuatan keji, dan jika Engkau tidak menolak daripadaku tipu daya mereka, aku akan cenderung kepada mereka dan aku termasuk orang bodoh yang melakukan dosa kerana kejahilan mereka."
    ],
-   "text": "Yusuf berkata sambil memohon perlindungan daripada kejahatan dan tipu daya mereka: Wahai (rabbi s-sijnu ahabbu ilayya mimma yad'unani ilayhi), iaitu daripada melakukan perbuatan keji, dan jika Engkau tidak menolak daripadaku tipu daya mereka, aku akan cenderung kepada mereka dan aku termasuk orang bodoh yang melakukan dosa kerana kejahilan mereka.",
+   "text": "Yusuf berkata sambil memohon perlindungan daripada kejahatan dan tipu daya mereka: “Wahai Tuhanku! Aku lebih suka kepada penjara dari apa yang perempuan-perempuan itu ajak aku kepadanya” [Yusuf 12:33, terjemahan makna Basmeih], iaitu melakukan perbuatan keji, dan jika Engkau tidak menolak daripadaku tipu daya mereka, aku akan cenderung kepada mereka dan aku termasuk orang bodoh yang melakukan dosa kerana kejahilan mereka.",
    "backSentences": [
-    "Yusuf said, seeking refuge from their evil and scheming: O (rabbi s-sijnu ahabbu ilayya mimma yad'unani ilayhi), that is, from doing the indecent act, and if You do not repel from me their scheming, I will incline to them and be among the foolish who commit sin out of their ignorance."
+    "Yusuf said, seeking refuge from their evil and scheming: “O my Lord, prison is dearer to me than what those women invite me to” [Yusuf 12:33, translation of the meaning, Basmeih], that is, doing the indecent act, and if You do not repel from me their scheming, I will incline to them and be among the foolish who commit sin out of their ignorance."
    ],
-   "backTranslation": "Yusuf said, seeking refuge from their evil and scheming: O (rabbi s-sijnu ahabbu ilayya mimma yad'unani ilayhi), that is, from doing the indecent act, and if You do not repel from me their scheming, I will incline to them and be among the foolish who commit sin out of their ignorance.",
+   "backTranslation": "Yusuf said, seeking refuge from their evil and scheming: “O my Lord, prison is dearer to me than what those women invite me to” [Yusuf 12:33, translation of the meaning, Basmeih], that is, doing the indecent act, and if You do not repel from me their scheming, I will incline to them and be among the foolish who commit sin out of their ignorance.",
    "glossaryTerms": [],
-   "partialQuotes": [
-    {
-     "ref": "12:33",
-     "ar": "ربِّ السجنُ أحب إليَّ مما يدعونني إليه"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:33",
+     "sura": 12,
+     "aya": 33,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wahai Tuhanku! Aku lebih suka kepada penjara dari apa yang perempuan-perempuan itu ajak aku kepadanya",
+     "ar": "رَبِّ السِّجْنُ أَحَبُّ إِلَيَّ مِمَّا يَدْعُونَنِي إِلَيْهِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:34",
@@ -41040,26 +41075,33 @@
    "id": "quran:12:36",
    "ar": "ودخل السجن مع يوسف فَتَيان، قال أحدهما: إني رأيت في المنام أني أعصر عنبًا ليصير خمرًا، وقال الآخر: إني رأيت أني أحمل فوق رأسي خبزًا تأكل الطير منه، أخبرنا -يا يوسف -بتفسير ما رأينا، إنا نراك من الذين يحسنون في عبادتهم لله، ومعاملتهم لخلقه.",
    "sentences": [
-    "Dan masuklah ke penjara bersama Yusuf dua orang pemuda, salah seorang daripada keduanya berkata: Sesungguhnya aku melihat dalam mimpi bahawa aku memerah anggur supaya menjadi arak, dan yang seorang lagi berkata: Sesungguhnya aku bermimpi bahawa (ahmilu fawqa ra'si khubzan ta'kulu t-tayru minhu), beritahu kami, wahai Yusuf, tentang tafsiran apa yang kami lihat, sesungguhnya kami melihat engkau daripada orang yang berbuat baik dalam ibadah mereka kepada Allah dan dalam muamalah mereka dengan makhluk-Nya."
+    "Dan masuklah ke penjara bersama Yusuf dua orang pemuda, salah seorang daripada keduanya berkata: Sesungguhnya aku melihat dalam mimpi bahawa aku memerah anggur supaya menjadi arak, dan yang seorang lagi berkata: Sesungguhnya aku bermimpi bahawa aku “menjunjung roti atas kepalaku, yang sebahagiannya dimakan oleh burung” [Yusuf 12:36, terjemahan makna Basmeih]; beritahu kami, wahai Yusuf, tentang tafsiran apa yang kami lihat, sesungguhnya kami melihat engkau daripada orang yang berbuat baik dalam ibadah mereka kepada Allah dan dalam muamalah mereka dengan makhluk-Nya."
    ],
-   "text": "Dan masuklah ke penjara bersama Yusuf dua orang pemuda, salah seorang daripada keduanya berkata: Sesungguhnya aku melihat dalam mimpi bahawa aku memerah anggur supaya menjadi arak, dan yang seorang lagi berkata: Sesungguhnya aku bermimpi bahawa (ahmilu fawqa ra'si khubzan ta'kulu t-tayru minhu), beritahu kami, wahai Yusuf, tentang tafsiran apa yang kami lihat, sesungguhnya kami melihat engkau daripada orang yang berbuat baik dalam ibadah mereka kepada Allah dan dalam muamalah mereka dengan makhluk-Nya.",
+   "text": "Dan masuklah ke penjara bersama Yusuf dua orang pemuda, salah seorang daripada keduanya berkata: Sesungguhnya aku melihat dalam mimpi bahawa aku memerah anggur supaya menjadi arak, dan yang seorang lagi berkata: Sesungguhnya aku bermimpi bahawa aku “menjunjung roti atas kepalaku, yang sebahagiannya dimakan oleh burung” [Yusuf 12:36, terjemahan makna Basmeih]; beritahu kami, wahai Yusuf, tentang tafsiran apa yang kami lihat, sesungguhnya kami melihat engkau daripada orang yang berbuat baik dalam ibadah mereka kepada Allah dan dalam muamalah mereka dengan makhluk-Nya.",
    "backSentences": [
-    "And there entered the prison with Yusuf two young men, one of them said: Indeed I saw in a dream that I was pressing grapes to become wine, and the other said: Indeed I saw that (ahmilu fawqa ra'si khubzan ta'kulu t-tayru minhu), tell us, O Yusuf, the interpretation of what we saw, indeed we see you among those who do good in their worship of Allah and their dealings with His creation."
+    "And there entered the prison with Yusuf two young men, one of them said: Indeed I saw in a dream that I was pressing grapes to become wine, and the other said: Indeed I saw that I was “carrying bread on my head, part of which was eaten by birds” [Yusuf 12:36, translation of the meaning, Basmeih]; tell us, O Yusuf, the interpretation of what we saw, indeed we see you among those who do good in their worship of Allah and their dealings with His creation."
    ],
-   "backTranslation": "And there entered the prison with Yusuf two young men, one of them said: Indeed I saw in a dream that I was pressing grapes to become wine, and the other said: Indeed I saw that (ahmilu fawqa ra'si khubzan ta'kulu t-tayru minhu), tell us, O Yusuf, the interpretation of what we saw, indeed we see you among those who do good in their worship of Allah and their dealings with His creation.",
+   "backTranslation": "And there entered the prison with Yusuf two young men, one of them said: Indeed I saw in a dream that I was pressing grapes to become wine, and the other said: Indeed I saw that I was “carrying bread on my head, part of which was eaten by birds” [Yusuf 12:36, translation of the meaning, Basmeih]; tell us, O Yusuf, the interpretation of what we saw, indeed we see you among those who do good in their worship of Allah and their dealings with His creation.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "12:36",
-     "ar": "أحمل فوق رأسي خبزًا تأكل الطير منه"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:36",
+     "sura": 12,
+     "aya": 36,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "menjunjung roti atas kepalaku, yang sebahagiannya dimakan oleh burung",
+     "ar": "أَحْمِلُ فَوْقَ رَأْسِي خُبْزًا تَأْكُلُ الطَّيْرُ مِنْهُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:37",
@@ -41090,13 +41132,13 @@
    "id": "quran:12:38",
    "ar": "واتبعت دين آبائي إبراهيم وإسحاق ويعقوب فعبدت الله وحده، ما كان لنا أن نجعل لله شريكًا في عبادته، ذلك التوحيد بإفراد الله بالعبادة، مما تفضل الله به علينا وعلى الناس، ولكن أكثر الناس لا يشكرون الله على نعمة التوحيد والإيمان.",
    "sentences": [
-    "Dan aku mengikuti agama bapa-bapaku Ibrahim, Ishak dan Yaakub lalu aku menyembah Allah semata-mata, tidaklah patut bagi kami menjadikan sekutu bagi Allah dalam ibadah kepada-Nya, itulah tauhid dengan mengesakan Allah dalam ibadah, daripada apa yang Allah kurniakan ('alayna wa'ala n-nasi walakinna akthara n-nasi la yashkuruna), iaitu mereka tidak bersyukur kepada Allah atas nikmat tauhid dan iman."
+    "Dan aku mengikuti agama bapa-bapaku Ibrahim, Ishak dan Yaakub lalu aku menyembah Allah semata-mata, tidaklah patut bagi kami menjadikan sekutu bagi Allah dalam ibadah kepada-Nya, itulah tauhid dengan mengesakan Allah dalam ibadah, daripada apa yang Allah kurniakan “kepada kita dan kepada umat manusia. Tetapi kebanyakan manusia tidak bersyukur” [Yusuf 12:38, terjemahan makna Basmeih] kepada Allah atas nikmat tauhid dan iman."
    ],
-   "text": "Dan aku mengikuti agama bapa-bapaku Ibrahim, Ishak dan Yaakub lalu aku menyembah Allah semata-mata, tidaklah patut bagi kami menjadikan sekutu bagi Allah dalam ibadah kepada-Nya, itulah tauhid dengan mengesakan Allah dalam ibadah, daripada apa yang Allah kurniakan ('alayna wa'ala n-nasi walakinna akthara n-nasi la yashkuruna), iaitu mereka tidak bersyukur kepada Allah atas nikmat tauhid dan iman.",
+   "text": "Dan aku mengikuti agama bapa-bapaku Ibrahim, Ishak dan Yaakub lalu aku menyembah Allah semata-mata, tidaklah patut bagi kami menjadikan sekutu bagi Allah dalam ibadah kepada-Nya, itulah tauhid dengan mengesakan Allah dalam ibadah, daripada apa yang Allah kurniakan “kepada kita dan kepada umat manusia. Tetapi kebanyakan manusia tidak bersyukur” [Yusuf 12:38, terjemahan makna Basmeih] kepada Allah atas nikmat tauhid dan iman.",
    "backSentences": [
-    "And I followed the religion of my fathers Ibrahim, Ishaq and Yaqub so I worshipped Allah alone, it was not for us to make a partner for Allah in worship of Him, that is tawhid by singling out Allah in worship, of what Allah has graced ('alayna wa'ala n-nasi walakinna akthara n-nasi la yashkuruna), that is, they do not thank Allah for the blessing of tawhid and faith."
+    "And I followed the religion of my fathers Ibrahim, Ishaq and Yaqub so I worshipped Allah alone, it was not for us to make a partner for Allah in worship of Him, that is tawhid by singling out Allah in worship, of what Allah has graced “upon us and upon mankind. But most people are not grateful” [Yusuf 12:38, translation of the meaning, Basmeih] to Allah for the blessing of tawhid and faith."
    ],
-   "backTranslation": "And I followed the religion of my fathers Ibrahim, Ishaq and Yaqub so I worshipped Allah alone, it was not for us to make a partner for Allah in worship of Him, that is tawhid by singling out Allah in worship, of what Allah has graced ('alayna wa'ala n-nasi walakinna akthara n-nasi la yashkuruna), that is, they do not thank Allah for the blessing of tawhid and faith.",
+   "backTranslation": "And I followed the religion of my fathers Ibrahim, Ishaq and Yaqub so I worshipped Allah alone, it was not for us to make a partner for Allah in worship of Him, that is tawhid by singling out Allah in worship, of what Allah has graced “upon us and upon mankind. But most people are not grateful” [Yusuf 12:38, translation of the meaning, Basmeih] to Allah for the blessing of tawhid and faith.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -41104,16 +41146,23 @@
     "m.iman",
     "m.tawhid"
    ],
-   "partialQuotes": [
-    {
-     "ref": "12:38",
-     "ar": "علينا وعلى الناس، ولكن أكثر الناس لا يشكرون"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:38",
+     "sura": 12,
+     "aya": 38,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kepada kita dan kepada umat manusia. Tetapi kebanyakan manusia tidak bersyukur",
+     "ar": "عَلَيْنَا وَعَلَى النَّاسِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَشْكُرُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:39",
@@ -41157,24 +41206,31 @@
    "id": "quran:12:41",
    "ar": "يا صاحبيَّ في السجن، إليكما تفسيرَ رؤياكما: أما الذي رأى أنه يعصر العنب في رؤياه فإنه يخرج من السجن ويكون ساقي الخمر للملك، وأما الآخر الذي رأى أنه يحمل على رأسه خبزًا فإنه يُصْلب ويُتْرك، وتأكل الطير من رأسه، قُضي الأمر الذي فيه تستفتيان وفُرغ منه.",
    "sentences": [
-    "Wahai dua sahabatku dalam penjara, inilah tafsiran mimpi kamu berdua: adapun yang bermimpi bahawa dia memerah anggur dalam mimpinya maka dia akan keluar dari penjara dan menjadi penuang arak bagi raja, dan adapun seorang lagi yang bermimpi bahawa dia membawa roti di atas kepalanya maka dia akan disalib dan ditinggalkan, dan dimakan oleh (at-tayru min ra'sihi qudiya l-'amru lladhi fihi tastaftiyani), iaitu perkara itu telah selesai dan ditamatkan."
+    "Wahai dua sahabatku dalam penjara, inilah tafsiran mimpi kamu berdua: adapun yang bermimpi bahawa dia memerah anggur dalam mimpinya maka dia akan keluar dari penjara dan menjadi penuang arak bagi raja, dan adapun seorang lagi yang bermimpi bahawa dia membawa roti di atas kepalanya maka dia akan disalib dan ditinggalkan, dan “burung pula akan makan dari kepalanya. Telah selesailah (dan tetaplah berlakunya) perkara yang kamu tanyakan itu” [Yusuf 12:41, terjemahan makna Basmeih], iaitu telah ditamatkan."
    ],
-   "text": "Wahai dua sahabatku dalam penjara, inilah tafsiran mimpi kamu berdua: adapun yang bermimpi bahawa dia memerah anggur dalam mimpinya maka dia akan keluar dari penjara dan menjadi penuang arak bagi raja, dan adapun seorang lagi yang bermimpi bahawa dia membawa roti di atas kepalanya maka dia akan disalib dan ditinggalkan, dan dimakan oleh (at-tayru min ra'sihi qudiya l-'amru lladhi fihi tastaftiyani), iaitu perkara itu telah selesai dan ditamatkan.",
+   "text": "Wahai dua sahabatku dalam penjara, inilah tafsiran mimpi kamu berdua: adapun yang bermimpi bahawa dia memerah anggur dalam mimpinya maka dia akan keluar dari penjara dan menjadi penuang arak bagi raja, dan adapun seorang lagi yang bermimpi bahawa dia membawa roti di atas kepalanya maka dia akan disalib dan ditinggalkan, dan “burung pula akan makan dari kepalanya. Telah selesailah (dan tetaplah berlakunya) perkara yang kamu tanyakan itu” [Yusuf 12:41, terjemahan makna Basmeih], iaitu telah ditamatkan.",
    "backSentences": [
-    "O my two companions in prison, here is the interpretation of your dream: as for the one who dreamt that he was pressing grapes in his dream, he will leave prison and be the wine-server to the king, and as for the other who dreamt that he was carrying bread on his head, he will be crucified and left, and eaten by (at-tayru min ra'sihi qudiya l-'amru lladhi fihi tastaftiyani), that is, the matter has been settled and finished."
+    "O my two companions in prison, here is the interpretation of your dream: as for the one who dreamt that he was pressing grapes in his dream, he will leave prison and be the wine-server to the king, and as for the other who dreamt that he was carrying bread on his head, he will be crucified and left, and “the birds will eat from his head. The matter you asked about has been settled (and will surely come to pass)” [Yusuf 12:41, translation of the meaning, Basmeih], that is, it has been finished."
    ],
-   "backTranslation": "O my two companions in prison, here is the interpretation of your dream: as for the one who dreamt that he was pressing grapes in his dream, he will leave prison and be the wine-server to the king, and as for the other who dreamt that he was carrying bread on his head, he will be crucified and left, and eaten by (at-tayru min ra'sihi qudiya l-'amru lladhi fihi tastaftiyani), that is, the matter has been settled and finished.",
+   "backTranslation": "O my two companions in prison, here is the interpretation of your dream: as for the one who dreamt that he was pressing grapes in his dream, he will leave prison and be the wine-server to the king, and as for the other who dreamt that he was carrying bread on his head, he will be crucified and left, and “the birds will eat from his head. The matter you asked about has been settled (and will surely come to pass)” [Yusuf 12:41, translation of the meaning, Basmeih], that is, it has been finished.",
    "glossaryTerms": [],
-   "partialQuotes": [
-    {
-     "ref": "12:41",
-     "ar": "الطير من رأسه، قُضي الأمر الذي فيه تستفتيان"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:41",
+     "sura": 12,
+     "aya": 41,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "burung pula akan makan dari kepalanya. Telah selesailah (dan tetaplah berlakunya) perkara yang kamu tanyakan itu",
+     "ar": "الطَّيْرُ مِن رَّأْسِهِ ۚ قُضِيَ الْأَمْرُ الَّذِي فِيهِ تَسْتَفْتِيَانِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:42",
@@ -41668,31 +41724,44 @@
    "id": "quran:12:66",
    "ar": "قال لهم يعقوب: لن أتركه يذهب معكم حتى تتعهدوا وتحلفوا لي بالله أن تردوه إليَّ، إلا أن تُغْلبوا عليه فلا تستطيعوا تخليصه، فلما أعطَوْه عهد الله على ما طلب، قال يعقوب: الله على ما نقول وكيل، أي تكفينا شهادته علينا وحفظه لنا.",
    "sentences": [
-    "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, (qala) – Yaakub – (allahu 'ala ma naqulu wakilun), iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami."
+    "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, “berkatalah ia” – Yaakub –: “Allah jualah yang menjadi Saksi dan Pengawas atas apa yang kita semua katakan itu” [Yusuf 12:66, terjemahan makna Basmeih], iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami."
    ],
-   "text": "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, (qala) – Yaakub – (allahu 'ala ma naqulu wakilun), iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami.",
+   "text": "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, “berkatalah ia” – Yaakub –: “Allah jualah yang menjadi Saksi dan Pengawas atas apa yang kita semua katakan itu” [Yusuf 12:66, terjemahan makna Basmeih], iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami.",
    "backSentences": [
-    "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, (qala) – Yaqub – (allahu 'ala ma naqulu wakilun), that is, His witness over us and His protection of us suffice us."
+    "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, “he said” – Yaqub –: “Allah alone is Witness and Guardian over what we all say” [Yusuf 12:66, translation of the meaning, Basmeih], that is, His witness over us and His protection of us suffice us."
    ],
-   "backTranslation": "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, (qala) – Yaqub – (allahu 'ala ma naqulu wakilun), that is, His witness over us and His protection of us suffice us.",
+   "backTranslation": "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, “he said” – Yaqub –: “Allah alone is Witness and Guardian over what we all say” [Yusuf 12:66, translation of the meaning, Basmeih], that is, His witness over us and His protection of us suffice us.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "12:66",
-     "ar": "قال",
-     "at": 2
-    },
-    {
-     "ref": "12:66",
-     "ar": "الله على ما نقول وكيل"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:66",
+     "sura": 12,
+     "aya": 66,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "berkatalah ia",
+     "ar": "قَالَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "12:66",
+     "sura": 12,
+     "aya": 66,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah jualah yang menjadi Saksi dan Pengawas atas apa yang kita semua katakan itu",
+     "ar": "اللَّهُ عَلَىٰ مَا نَقُولُ وَكِيلٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:67",
@@ -41947,29 +42016,36 @@
    "id": "quran:12:80",
    "ar": "فلما يئسوا من إجابته إياهم لِمَا طلبوه انفردوا عن الناس، وأخذوا يتشاورون فيما بينهم، قال كبيرهم في السن: ألم تعلموا أن أباكم قد أخذ عليكم العهد المؤكد لتردُّنَّ أخاكم إلا أن تُغلبوا، ومن قبل هذا كان تقصيركم في يوسف وغدركم به؛ لذلك لن أفارق أرض \"مصر\" حتى يأذن لي أبي في مفارقتها، أو يقضي لي ربي بالخروج منها، وأتمكن مِن أَخْذِ أخي، والله خيرُ مَن حَكَمَ، وأعدل مَن فَصَلَ بين الناس.",
    "sentences": [
-    "Maka apabila mereka berputus asa daripada permintaan mereka diperkenankan, mereka memisahkan diri daripada orang ramai, dan mula berbincang sesama mereka, yang tertua antara mereka dari segi umur berkata: (alam ta'lamu anna abakum qad akhadha 'alaykum), iaitu tidakkah kamu tahu tentang perjanjian yang teguh bahawa kamu pasti akan mengembalikan saudara kamu kecuali jika kamu dikalahkan, dan sebelum ini ialah kecuaian kamu terhadap Yusuf dan pengkhianatan kamu terhadapnya;",
+    "Maka apabila mereka berputus asa daripada permintaan mereka diperkenankan, mereka memisahkan diri daripada orang ramai, dan mula berbincang sesama mereka, yang tertua antara mereka dari segi umur berkata: “Tidakkah kamu ketahui bahawa bapa kita telah mengambil janji dari kamu” [Yusuf 12:80, terjemahan makna Basmeih] yang teguh bahawa kamu pasti akan mengembalikan saudara kamu kecuali jika kamu dikalahkan, dan sebelum ini ialah kecuaian kamu terhadap Yusuf dan pengkhianatan kamu terhadapnya;",
     "oleh sebab itu aku tidak akan meninggalkan bumi Mesir sehingga bapaku mengizinkan aku meninggalkannya, atau Tuhanku memutuskan bagiku untuk keluar daripadanya, dan aku dapat mengambil saudaraku, dan Allah sebaik-baik hakim dan seadil-adil yang memutuskan antara manusia."
    ],
-   "text": "Maka apabila mereka berputus asa daripada permintaan mereka diperkenankan, mereka memisahkan diri daripada orang ramai, dan mula berbincang sesama mereka, yang tertua antara mereka dari segi umur berkata: (alam ta'lamu anna abakum qad akhadha 'alaykum), iaitu tidakkah kamu tahu tentang perjanjian yang teguh bahawa kamu pasti akan mengembalikan saudara kamu kecuali jika kamu dikalahkan, dan sebelum ini ialah kecuaian kamu terhadap Yusuf dan pengkhianatan kamu terhadapnya; oleh sebab itu aku tidak akan meninggalkan bumi Mesir sehingga bapaku mengizinkan aku meninggalkannya, atau Tuhanku memutuskan bagiku untuk keluar daripadanya, dan aku dapat mengambil saudaraku, dan Allah sebaik-baik hakim dan seadil-adil yang memutuskan antara manusia.",
+   "text": "Maka apabila mereka berputus asa daripada permintaan mereka diperkenankan, mereka memisahkan diri daripada orang ramai, dan mula berbincang sesama mereka, yang tertua antara mereka dari segi umur berkata: “Tidakkah kamu ketahui bahawa bapa kita telah mengambil janji dari kamu” [Yusuf 12:80, terjemahan makna Basmeih] yang teguh bahawa kamu pasti akan mengembalikan saudara kamu kecuali jika kamu dikalahkan, dan sebelum ini ialah kecuaian kamu terhadap Yusuf dan pengkhianatan kamu terhadapnya; oleh sebab itu aku tidak akan meninggalkan bumi Mesir sehingga bapaku mengizinkan aku meninggalkannya, atau Tuhanku memutuskan bagiku untuk keluar daripadanya, dan aku dapat mengambil saudaraku, dan Allah sebaik-baik hakim dan seadil-adil yang memutuskan antara manusia.",
    "backSentences": [
-    "So when they despaired of his granting them what they asked for, they separated from the people, and began consulting among themselves, the eldest of them in age said: (alam ta'lamu anna abakum qad akhadha 'alaykum), that is, do you not know of the firm covenant that you would surely return your brother unless you were overpowered, and before this was your shortcoming regarding Yusuf and your treachery toward him;",
+    "So when they despaired of his granting them what they asked for, they separated from the people, and began consulting among themselves, the eldest of them in age said: “Do you not know that our father took a promise from you” [Yusuf 12:80, translation of the meaning, Basmeih], a firm one, that you would surely return your brother unless you were overpowered, and before this was your shortcoming regarding Yusuf and your treachery toward him;",
     "therefore I will not leave the land of Egypt until my father permits me to leave it, or my Lord decrees that I leave it, and I am able to take my brother, and Allah is the best of judges and the most just in deciding between people."
    ],
-   "backTranslation": "So when they despaired of his granting them what they asked for, they separated from the people, and began consulting among themselves, the eldest of them in age said: (alam ta'lamu anna abakum qad akhadha 'alaykum), that is, do you not know of the firm covenant that you would surely return your brother unless you were overpowered, and before this was your shortcoming regarding Yusuf and your treachery toward him; therefore I will not leave the land of Egypt until my father permits me to leave it, or my Lord decrees that I leave it, and I am able to take my brother, and Allah is the best of judges and the most just in deciding between people.",
+   "backTranslation": "So when they despaired of his granting them what they asked for, they separated from the people, and began consulting among themselves, the eldest of them in age said: “Do you not know that our father took a promise from you” [Yusuf 12:80, translation of the meaning, Basmeih], a firm one, that you would surely return your brother unless you were overpowered, and before this was your shortcoming regarding Yusuf and your treachery toward him; therefore I will not leave the land of Egypt until my father permits me to leave it, or my Lord decrees that I leave it, and I am able to take my brother, and Allah is the best of judges and the most just in deciding between people.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
    ],
-   "partialQuotes": [
-    {
-     "ref": "12:80",
-     "ar": "ألم تعلموا أن أباكم قد أخذ عليكم"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:80",
+     "sura": 12,
+     "aya": 80,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Tidakkah kamu ketahui bahawa bapa kita telah mengambil janji dari kamu",
+     "ar": "أَلَمْ تَعْلَمُوا أَنَّ أَبَاكُمْ قَدْ أَخَذَ عَلَيْكُم",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:81",
@@ -42177,26 +42253,33 @@
    "id": "quran:12:92",
    "ar": "قال لهم يوسف: لا تأنيب عليكم اليوم، يغفر الله لكم، وهو أرحم الراحمين لمن تاب من ذنبه وأناب إلى طاعته.",
    "sentences": [
-    "Yusuf berkata kepada mereka: Tiada celaan ('alaykumu l-yawma yaghfiru Allahu lakum wahuwa arhamu r-rahimina), iaitu Dia paling mengasihani orang yang bertaubat daripada dosanya dan kembali kepada ketaatan-Nya."
+    "Yusuf berkata kepada mereka: “Kamu pada hari ini tidak akan ditempelak atau disalahkan (tentang perbuatan kamu yang telah terlanjur itu), semoga Allah mengampunkan dosa kamu, dan Dia lah jua Yang Maha Mengasihani daripada segala yang lain yang mengasihani” [Yusuf 12:92, terjemahan makna Basmeih], iaitu Dia paling mengasihani orang yang bertaubat daripada dosanya dan kembali kepada ketaatan-Nya."
    ],
-   "text": "Yusuf berkata kepada mereka: Tiada celaan ('alaykumu l-yawma yaghfiru Allahu lakum wahuwa arhamu r-rahimina), iaitu Dia paling mengasihani orang yang bertaubat daripada dosanya dan kembali kepada ketaatan-Nya.",
+   "text": "Yusuf berkata kepada mereka: “Kamu pada hari ini tidak akan ditempelak atau disalahkan (tentang perbuatan kamu yang telah terlanjur itu), semoga Allah mengampunkan dosa kamu, dan Dia lah jua Yang Maha Mengasihani daripada segala yang lain yang mengasihani” [Yusuf 12:92, terjemahan makna Basmeih], iaitu Dia paling mengasihani orang yang bertaubat daripada dosanya dan kembali kepada ketaatan-Nya.",
    "backSentences": [
-    "Yusuf said to them: There is no reproach ('alaykumu l-yawma yaghfiru Allahu lakum wahuwa arhamu r-rahimina), that is, He is the most merciful to the one who repents of his sin and returns to obedience to Him."
+    "Yusuf said to them: “Today you will not be reproached or blamed (for what you did in the past); may Allah forgive your sin, and He alone is the Most Merciful of all who show mercy” [Yusuf 12:92, translation of the meaning, Basmeih], that is, He is the most merciful to the one who repents of his sin and returns to obedience to Him."
    ],
-   "backTranslation": "Yusuf said to them: There is no reproach ('alaykumu l-yawma yaghfiru Allahu lakum wahuwa arhamu r-rahimina), that is, He is the most merciful to the one who repents of his sin and returns to obedience to Him.",
+   "backTranslation": "Yusuf said to them: “Today you will not be reproached or blamed (for what you did in the past); may Allah forgive your sin, and He alone is the Most Merciful of all who show mercy” [Yusuf 12:92, translation of the meaning, Basmeih], that is, He is the most merciful to the one who repents of his sin and returns to obedience to Him.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "12:92",
-     "ar": "عليكم اليوم، يغفر الله لكم، وهو أرحم الراحمين"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:92",
+     "sura": 12,
+     "aya": 92,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kamu pada hari ini tidak akan ditempelak atau disalahkan (tentang perbuatan kamu yang telah terlanjur itu), semoga Allah mengampunkan dosa kamu, dan Dia lah jua Yang Maha Mengasihani daripada segala yang lain yang mengasihani",
+     "ar": "عَلَيْكُمُ الْيَوْمَ ۖ يَغْفِرُ اللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ الرَّاحِمِينَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:93",
@@ -42219,24 +42302,31 @@
    "id": "quran:12:94",
    "ar": "ولما خرجت القافلة من أرض \"مصر\"، ومعهم القميص قال يعقوب لمن حضره: إني لأجد ريح يوسف لولا أن تسفهوني وتسخروا مني، وتزعموا أن هذا الكلام صدر مني من غير شعور.",
    "sentences": [
-    "Dan apabila kafilah itu keluar dari bumi Mesir sedangkan baju itu bersama mereka, Yaakub berkata kepada orang yang hadir di sisinya: (inni la'ajidu riha yusufa lawla an), iaitu kalaulah tidak kerana kamu menganggap aku bodoh dan mengejek aku, dan mendakwa bahawa kata-kata ini keluar daripada aku tanpa kesedaran."
+    "Dan apabila kafilah itu keluar dari bumi Mesir sedangkan baju itu bersama mereka, Yaakub berkata kepada orang yang hadir di sisinya: “Sesungguhnya aku ada terbau akan bau Yusuf. Jika kamu tidak” [Yusuf 12:94, terjemahan makna Basmeih] menganggap aku bodoh dan mengejek aku, dan mendakwa bahawa kata-kata ini keluar daripada aku tanpa kesedaran."
    ],
-   "text": "Dan apabila kafilah itu keluar dari bumi Mesir sedangkan baju itu bersama mereka, Yaakub berkata kepada orang yang hadir di sisinya: (inni la'ajidu riha yusufa lawla an), iaitu kalaulah tidak kerana kamu menganggap aku bodoh dan mengejek aku, dan mendakwa bahawa kata-kata ini keluar daripada aku tanpa kesedaran.",
+   "text": "Dan apabila kafilah itu keluar dari bumi Mesir sedangkan baju itu bersama mereka, Yaakub berkata kepada orang yang hadir di sisinya: “Sesungguhnya aku ada terbau akan bau Yusuf. Jika kamu tidak” [Yusuf 12:94, terjemahan makna Basmeih] menganggap aku bodoh dan mengejek aku, dan mendakwa bahawa kata-kata ini keluar daripada aku tanpa kesedaran.",
    "backSentences": [
-    "And when the caravan left the land of Egypt with the shirt among them, Yaqub said to those present with him: (inni la'ajidu riha yusufa lawla an), that is, were it not that you would think me foolish and mock me, and claim that these words came from me without awareness."
+    "And when the caravan left the land of Egypt with the shirt among them, Yaqub said to those present with him: “Indeed I smell the scent of Yusuf. If you did not” [Yusuf 12:94, translation of the meaning, Basmeih] think me foolish and mock me, and claim that these words came from me without awareness."
    ],
-   "backTranslation": "And when the caravan left the land of Egypt with the shirt among them, Yaqub said to those present with him: (inni la'ajidu riha yusufa lawla an), that is, were it not that you would think me foolish and mock me, and claim that these words came from me without awareness.",
+   "backTranslation": "And when the caravan left the land of Egypt with the shirt among them, Yaqub said to those present with him: “Indeed I smell the scent of Yusuf. If you did not” [Yusuf 12:94, translation of the meaning, Basmeih] think me foolish and mock me, and claim that these words came from me without awareness.",
    "glossaryTerms": [],
-   "partialQuotes": [
-    {
-     "ref": "12:94",
-     "ar": "إني لأجد ريح يوسف لولا أن"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:94",
+     "sura": 12,
+     "aya": 94,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sesungguhnya aku ada terbau akan bau Yusuf. Jika kamu tidak",
+     "ar": "إِنِّي لَأَجِدُ رِيحَ يُوسُفَ ۖ لَوْلَا أَن",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:95",
@@ -42259,26 +42349,33 @@
    "id": "quran:12:96",
    "ar": "فلما أن جاء من يُبشِّر يعقوب بأن يوسف حيٌّ، وطرح قميص يوسف على وجهه فعاد يعقوب مبصرًا، وعمَّه السرور فقال لمن عنده: ألـمْ أخبركم أني أعلم من الله ما لا تعلمونه من فضل الله ورحمته وكرمه؟",
    "sentences": [
-    "Maka apabila datang orang yang menyampaikan khabar gembira kepada Yaakub bahawa Yusuf masih hidup, dan baju Yusuf diletakkan di wajahnya lalu Yaakub dapat melihat semula, dan kegembiraan meliputinya, dia berkata kepada orang yang di sisinya: Tidakkah aku telah memberitahu kamu bahawa aku (a'lamu mina Allahi ma la), iaitu apa yang tidak kamu ketahui daripada kurnia Allah, rahmat-Nya dan kemurahan-Nya?"
+    "Maka apabila datang orang yang menyampaikan khabar gembira kepada Yaakub bahawa Yusuf masih hidup, dan baju Yusuf diletakkan di wajahnya lalu Yaakub dapat melihat semula, dan kegembiraan meliputinya, dia berkata kepada orang yang di sisinya: Tidakkah aku telah memberitahu kamu bahawa “sesungguhnya aku mengetahui (dengan perantaraan wahyu) dari Allah akan apa yang kamu tidak” [Yusuf 12:96, terjemahan makna Basmeih] ketahui daripada kurnia Allah, rahmat-Nya dan kemurahan-Nya?"
    ],
-   "text": "Maka apabila datang orang yang menyampaikan khabar gembira kepada Yaakub bahawa Yusuf masih hidup, dan baju Yusuf diletakkan di wajahnya lalu Yaakub dapat melihat semula, dan kegembiraan meliputinya, dia berkata kepada orang yang di sisinya: Tidakkah aku telah memberitahu kamu bahawa aku (a'lamu mina Allahi ma la), iaitu apa yang tidak kamu ketahui daripada kurnia Allah, rahmat-Nya dan kemurahan-Nya?",
+   "text": "Maka apabila datang orang yang menyampaikan khabar gembira kepada Yaakub bahawa Yusuf masih hidup, dan baju Yusuf diletakkan di wajahnya lalu Yaakub dapat melihat semula, dan kegembiraan meliputinya, dia berkata kepada orang yang di sisinya: Tidakkah aku telah memberitahu kamu bahawa “sesungguhnya aku mengetahui (dengan perantaraan wahyu) dari Allah akan apa yang kamu tidak” [Yusuf 12:96, terjemahan makna Basmeih] ketahui daripada kurnia Allah, rahmat-Nya dan kemurahan-Nya?",
    "backSentences": [
-    "So when the bearer of good news came to Yaqub that Yusuf was alive, and Yusuf's shirt was laid over his face and Yaqub could see again, and joy overcame him, he said to those with him: Did I not tell you that I (a'lamu mina Allahi ma la), that is, what you do not know of Allah's grace, His mercy and His generosity?"
+    "So when the bearer of good news came to Yaqub that Yusuf was alive, and Yusuf's shirt was laid over his face and Yaqub could see again, and joy overcame him, he said to those with him: Did I not tell you that “indeed I know (through revelation) from Allah what you do not” [Yusuf 12:96, translation of the meaning, Basmeih] know of Allah's grace, His mercy and His generosity?"
    ],
-   "backTranslation": "So when the bearer of good news came to Yaqub that Yusuf was alive, and Yusuf's shirt was laid over his face and Yaqub could see again, and joy overcame him, he said to those with him: Did I not tell you that I (a'lamu mina Allahi ma la), that is, what you do not know of Allah's grace, His mercy and His generosity?",
+   "backTranslation": "So when the bearer of good news came to Yaqub that Yusuf was alive, and Yusuf's shirt was laid over his face and Yaqub could see again, and joy overcame him, he said to those with him: Did I not tell you that “indeed I know (through revelation) from Allah what you do not” [Yusuf 12:96, translation of the meaning, Basmeih] know of Allah's grace, His mercy and His generosity?",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "12:96",
-     "ar": "أعلم من الله ما لا"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:96",
+     "sura": 12,
+     "aya": 96,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sesungguhnya aku mengetahui (dengan perantaraan wahyu) dari Allah akan apa yang kamu tidak",
+     "ar": "أَعْلَمُ مِنَ اللَّهِ مَا لَا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:97",
@@ -42344,38 +42441,52 @@
     "Dan dia mendudukkan bapanya dan ibunya di atas singgahsana kerajaannya di sisinya;",
     "sebagai penghormatan kepada keduanya, dan kedua ibu bapanya serta sebelas orang saudaranya memberi salam kepadanya dengan sujud kepadanya sebagai penghormatan dan pemuliaan, bukan ibadah dan ketundukan, dan itu harus dalam syariat mereka, tetapi diharamkan dalam syariat kita;",
     "bagi menutup jalan kepada syirik terhadap Allah.",
-    "Dan Yusuf berkata kepada bapanya: Sujud ini ialah tafsiran mimpiku yang aku ceritakan kepadamu dahulu semasa kecilku, sesungguhnya Tuhanku telah menjadikannya benar, dan Dia telah mengurniakan kepadaku apabila Dia mengeluarkan aku dari penjara, dan membawa kamu kepadaku dari desa, selepas syaitan merosakkan ikatan persaudaraan (bayni wabayna ikhwati).",
-    "(inna rabbi latifun) dalam pentadbiran-Nya bagi apa yang Dia kehendaki; sesungguhnya Dialah Yang Maha Mengetahui kepentingan hamba-hamba-Nya, lagi Maha Bijaksana dalam kata-kata dan perbuatan-Nya."
+    "Dan Yusuf berkata kepada bapanya: Sujud ini ialah tafsiran mimpiku yang aku ceritakan kepadamu dahulu semasa kecilku, sesungguhnya Tuhanku telah menjadikannya benar, dan Dia telah mengurniakan kepadaku apabila Dia mengeluarkan aku dari penjara, dan membawa kamu kepadaku dari desa, selepas syaitan merosakkan ikatan persaudaraan “antaraku dengan saudara-saudaraku” [Yusuf 12:100, terjemahan makna Basmeih].",
+    "“Sesungguhnya Tuhanku lemah-lembut tadbirNya” [Yusuf 12:100, terjemahan makna Basmeih] bagi apa yang Dia kehendaki; sesungguhnya Dialah Yang Maha Mengetahui kepentingan hamba-hamba-Nya, lagi Maha Bijaksana dalam kata-kata dan perbuatan-Nya."
    ],
-   "text": "Dan dia mendudukkan bapanya dan ibunya di atas singgahsana kerajaannya di sisinya; sebagai penghormatan kepada keduanya, dan kedua ibu bapanya serta sebelas orang saudaranya memberi salam kepadanya dengan sujud kepadanya sebagai penghormatan dan pemuliaan, bukan ibadah dan ketundukan, dan itu harus dalam syariat mereka, tetapi diharamkan dalam syariat kita; bagi menutup jalan kepada syirik terhadap Allah. Dan Yusuf berkata kepada bapanya: Sujud ini ialah tafsiran mimpiku yang aku ceritakan kepadamu dahulu semasa kecilku, sesungguhnya Tuhanku telah menjadikannya benar, dan Dia telah mengurniakan kepadaku apabila Dia mengeluarkan aku dari penjara, dan membawa kamu kepadaku dari desa, selepas syaitan merosakkan ikatan persaudaraan (bayni wabayna ikhwati). (inna rabbi latifun) dalam pentadbiran-Nya bagi apa yang Dia kehendaki; sesungguhnya Dialah Yang Maha Mengetahui kepentingan hamba-hamba-Nya, lagi Maha Bijaksana dalam kata-kata dan perbuatan-Nya.",
+   "text": "Dan dia mendudukkan bapanya dan ibunya di atas singgahsana kerajaannya di sisinya; sebagai penghormatan kepada keduanya, dan kedua ibu bapanya serta sebelas orang saudaranya memberi salam kepadanya dengan sujud kepadanya sebagai penghormatan dan pemuliaan, bukan ibadah dan ketundukan, dan itu harus dalam syariat mereka, tetapi diharamkan dalam syariat kita; bagi menutup jalan kepada syirik terhadap Allah. Dan Yusuf berkata kepada bapanya: Sujud ini ialah tafsiran mimpiku yang aku ceritakan kepadamu dahulu semasa kecilku, sesungguhnya Tuhanku telah menjadikannya benar, dan Dia telah mengurniakan kepadaku apabila Dia mengeluarkan aku dari penjara, dan membawa kamu kepadaku dari desa, selepas syaitan merosakkan ikatan persaudaraan “antaraku dengan saudara-saudaraku” [Yusuf 12:100, terjemahan makna Basmeih]. “Sesungguhnya Tuhanku lemah-lembut tadbirNya” [Yusuf 12:100, terjemahan makna Basmeih] bagi apa yang Dia kehendaki; sesungguhnya Dialah Yang Maha Mengetahui kepentingan hamba-hamba-Nya, lagi Maha Bijaksana dalam kata-kata dan perbuatan-Nya.",
    "backSentences": [
     "And he seated his father and mother on his royal throne beside him;",
     "as an honour to them, and his parents and his eleven brothers greeted him by prostrating to him as a greeting and honour, not as worship and submission, and that was permissible in their law, but it has become forbidden in our law;",
     "to close the way to associating others with Allah.",
-    "And Yusuf said to his father: This prostration is the interpretation of my dream which I related to you before in my childhood, my Lord has made it true, and He has been gracious to me when He brought me out of prison, and brought you to me from the desert, after Satan had spoiled the bond of brotherhood (bayni wabayna ikhwati).",
-    "(inna rabbi latifun) in His planning for what He wills; indeed He is the All-Knowing of the interests of His servants, the Wise in His words and deeds."
+    "And Yusuf said to his father: This prostration is the interpretation of my dream which I related to you before in my childhood, my Lord has made it true, and He has been gracious to me when He brought me out of prison, and brought you to me from the desert, after Satan had spoiled the bond of brotherhood “between me and my brothers” [Yusuf 12:100, translation of the meaning, Basmeih].",
+    "“Indeed my Lord is gentle in His planning” [Yusuf 12:100, translation of the meaning, Basmeih] for what He wills; indeed He is the All-Knowing of the interests of His servants, the Wise in His words and deeds."
    ],
-   "backTranslation": "And he seated his father and mother on his royal throne beside him; as an honour to them, and his parents and his eleven brothers greeted him by prostrating to him as a greeting and honour, not as worship and submission, and that was permissible in their law, but it has become forbidden in our law; to close the way to associating others with Allah. And Yusuf said to his father: This prostration is the interpretation of my dream which I related to you before in my childhood, my Lord has made it true, and He has been gracious to me when He brought me out of prison, and brought you to me from the desert, after Satan had spoiled the bond of brotherhood (bayni wabayna ikhwati). (inna rabbi latifun) in His planning for what He wills; indeed He is the All-Knowing of the interests of His servants, the Wise in His words and deeds.",
+   "backTranslation": "And he seated his father and mother on his royal throne beside him; as an honour to them, and his parents and his eleven brothers greeted him by prostrating to him as a greeting and honour, not as worship and submission, and that was permissible in their law, but it has become forbidden in our law; to close the way to associating others with Allah. And Yusuf said to his father: This prostration is the interpretation of my dream which I related to you before in my childhood, my Lord has made it true, and He has been gracious to me when He brought me out of prison, and brought you to me from the desert, after Satan had spoiled the bond of brotherhood “between me and my brothers” [Yusuf 12:100, translation of the meaning, Basmeih]. “Indeed my Lord is gentle in His planning” [Yusuf 12:100, translation of the meaning, Basmeih] for what He wills; indeed He is the All-Knowing of the interests of His servants, the Wise in His words and deeds.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.shaytan",
     "m.shirk"
    ],
-   "partialQuotes": [
-    {
-     "ref": "12:100",
-     "ar": "بيني وبين إخوتي"
-    },
-    {
-     "ref": "12:100",
-     "ar": "إن ربي لطيف"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "12:100",
+     "sura": 12,
+     "aya": 100,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "antaraku dengan saudara-saudaraku",
+     "ar": "بَيْنِي وَبَيْنَ إِخْوَتِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "12:100",
+     "sura": 12,
+     "aya": 100,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sesungguhnya Tuhanku lemah-lembut tadbirNya",
+     "ar": "إِنَّ رَبِّي لَطِيفٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:12:101",
@@ -42681,26 +42792,33 @@
    "id": "quran:13:4",
    "ar": "وفي الأرض قطع يجاور بعضها بعضًا، منها ما هو طيِّب يُنبتُ ما ينفع الناس، ومنها سَبِخة مِلْحة لا تُنبت شيئًا، وفي الأرض الطيبة بساتين من أعناب، وجعل فيها زروعًا مختلفة ونخيلا مجتمعًا في منبت واحد، وغير مجتمع فيه، كل ذلك في تربة واحدة، ويشرب من ماء واحد، ولكنه يختلف في الثمار والحجم والطعم وغير ذلك، فهذا حلو وهذا حامض، وبعضها أفضل من بعض في الأكل، إن في ذلك لَعلامات لمن كان له قلب يعقل عن الله تعالى أمره ونهيه.",
    "sentences": [
-    "Dan di bumi terdapat petak-petak tanah yang bersebelahan antara satu sama lain, antaranya ada yang baik yang menumbuhkan apa yang bermanfaat bagi manusia, dan antaranya ada tanah masin yang tandus yang tidak menumbuhkan sesuatu, dan di bumi yang baik terdapat kebun-kebun anggur, dan Dia menjadikan padanya tanaman yang berbeza-beza dan pokok kurma yang berkelompok pada satu tempat tumbuh, dan yang tidak berkelompok padanya, semua itu dalam tanah yang sama, dan disiram dengan air yang sama, tetapi berbeza dalam buahnya, saiznya, rasanya dan lain-lain, maka ini manis dan ini masam, dan sebahagiannya lebih baik daripada (ba'din fi l-'ukuli inna fi dhalika), iaitu terdapat tanda-tanda bagi sesiapa yang mempunyai hati yang memahami daripada Allah Taala perintah-Nya dan larangan-Nya."
+    "Dan di bumi terdapat petak-petak tanah yang bersebelahan antara satu sama lain, antaranya ada yang baik yang menumbuhkan apa yang bermanfaat bagi manusia, dan antaranya ada tanah masin yang tandus yang tidak menumbuhkan sesuatu, dan di bumi yang baik terdapat kebun-kebun anggur, dan Dia menjadikan padanya tanaman yang berbeza-beza dan pokok kurma yang berkelompok pada satu tempat tumbuh, dan yang tidak berkelompok padanya, semua itu dalam tanah yang sama, dan disiram dengan air yang sama, tetapi berbeza dalam buahnya, saiznya, rasanya dan lain-lain, maka ini manis dan ini masam, dan sebahagiannya lebih baik daripada “setengahnya yang lain (pada bentuk, rasa, dan baunya) Sesungguhnya yang demikian itu mengandungi” [ar-Ra'd 13:4, terjemahan makna Basmeih] tanda-tanda bagi sesiapa yang mempunyai hati yang memahami daripada Allah Taala perintah-Nya dan larangan-Nya."
    ],
-   "text": "Dan di bumi terdapat petak-petak tanah yang bersebelahan antara satu sama lain, antaranya ada yang baik yang menumbuhkan apa yang bermanfaat bagi manusia, dan antaranya ada tanah masin yang tandus yang tidak menumbuhkan sesuatu, dan di bumi yang baik terdapat kebun-kebun anggur, dan Dia menjadikan padanya tanaman yang berbeza-beza dan pokok kurma yang berkelompok pada satu tempat tumbuh, dan yang tidak berkelompok padanya, semua itu dalam tanah yang sama, dan disiram dengan air yang sama, tetapi berbeza dalam buahnya, saiznya, rasanya dan lain-lain, maka ini manis dan ini masam, dan sebahagiannya lebih baik daripada (ba'din fi l-'ukuli inna fi dhalika), iaitu terdapat tanda-tanda bagi sesiapa yang mempunyai hati yang memahami daripada Allah Taala perintah-Nya dan larangan-Nya.",
+   "text": "Dan di bumi terdapat petak-petak tanah yang bersebelahan antara satu sama lain, antaranya ada yang baik yang menumbuhkan apa yang bermanfaat bagi manusia, dan antaranya ada tanah masin yang tandus yang tidak menumbuhkan sesuatu, dan di bumi yang baik terdapat kebun-kebun anggur, dan Dia menjadikan padanya tanaman yang berbeza-beza dan pokok kurma yang berkelompok pada satu tempat tumbuh, dan yang tidak berkelompok padanya, semua itu dalam tanah yang sama, dan disiram dengan air yang sama, tetapi berbeza dalam buahnya, saiznya, rasanya dan lain-lain, maka ini manis dan ini masam, dan sebahagiannya lebih baik daripada “setengahnya yang lain (pada bentuk, rasa, dan baunya) Sesungguhnya yang demikian itu mengandungi” [ar-Ra'd 13:4, terjemahan makna Basmeih] tanda-tanda bagi sesiapa yang mempunyai hati yang memahami daripada Allah Taala perintah-Nya dan larangan-Nya.",
    "backSentences": [
-    "And on the earth there are adjoining plots, among them good ones that grow what benefits people, and among them salty barren ones that grow nothing, and in the good earth there are gardens of grapes, and He placed in it varied crops and date palms, clustered at one growing place and not clustered, all of that in one soil and watered with one water, yet differing in fruits, size, taste and other things, so this is sweet and this is sour, and some of them are better than (ba'din fi l-'ukuli inna fi dhalika), that is, there are signs for whoever has a heart that understands from Allah the Exalted His command and His prohibition."
+    "And on the earth there are adjoining plots, among them good ones that grow what benefits people, and among them salty barren ones that grow nothing, and in the good earth there are gardens of grapes, and He placed in it varied crops and date palms, clustered at one growing place and not clustered, all of that in one soil and watered with one water, yet differing in fruits, size, taste and other things, so this is sweet and this is sour, and some of them are better than “the others (in form, taste and smell). Indeed in that there are” [ar-Ra'd 13:4, translation of the meaning, Basmeih] signs for whoever has a heart that understands from Allah the Exalted His command and His prohibition."
    ],
-   "backTranslation": "And on the earth there are adjoining plots, among them good ones that grow what benefits people, and among them salty barren ones that grow nothing, and in the good earth there are gardens of grapes, and He placed in it varied crops and date palms, clustered at one growing place and not clustered, all of that in one soil and watered with one water, yet differing in fruits, size, taste and other things, so this is sweet and this is sour, and some of them are better than (ba'din fi l-'ukuli inna fi dhalika), that is, there are signs for whoever has a heart that understands from Allah the Exalted His command and His prohibition.",
+   "backTranslation": "And on the earth there are adjoining plots, among them good ones that grow what benefits people, and among them salty barren ones that grow nothing, and in the good earth there are gardens of grapes, and He placed in it varied crops and date palms, clustered at one growing place and not clustered, all of that in one soil and watered with one water, yet differing in fruits, size, taste and other things, so this is sweet and this is sour, and some of them are better than “the others (in form, taste and smell). Indeed in that there are” [ar-Ra'd 13:4, translation of the meaning, Basmeih] signs for whoever has a heart that understands from Allah the Exalted His command and His prohibition.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "13:4",
-     "ar": "بعض في الأكل، إن في ذلك"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "13:4",
+     "sura": 13,
+     "aya": 4,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "setengahnya yang lain (pada bentuk, rasa, dan baunya) Sesungguhnya yang demikian itu mengandungi",
+     "ar": "بَعْضٍ فِي الْأُكُلِ ۚ إِنَّ فِي ذَٰلِكَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:13:5",
@@ -42779,36 +42897,50 @@
    "id": "quran:13:8",
    "ar": "الله تعالى يعلم ما تحمل كلُّ أنثى في بطنها، أذكر هو أم أنثى؟ وشقي هو أم سعيد؟ ويعلم ما تنقصه الأرحام، فيسقط أو يولد قبل تسعة أشهر، وما يزيد حمله عليها. وكل شيء مقدَّر عند الله بمقدار من النقصان أو الزيادة لا يتجاوزه.",
    "sentences": [
-    "(allahu) – Yang Maha Tinggi – (ya'lamu ma tahmilu kullu untha) – Dia mengetahui apa yang dikandungnya – dalam perutnya, adakah ia jantan atau betina?",
+    "“Allah” – Yang Maha Tinggi – “mengetahui akan apa yang dikandung oleh tiap-tiap ibu” [ar-Ra'd 13:8, terjemahan makna Basmeih] dalam perutnya, adakah ia jantan atau betina?",
     "Dan adakah ia celaka atau bahagia?",
     "Dan Dia mengetahui apa yang dikurangkan oleh rahim, lalu ia gugur atau dilahirkan sebelum sembilan bulan, dan apa yang bertambah daripada kandungannya.",
     "Dan segala sesuatu ditentukan di sisi Allah dengan kadar daripada kekurangan atau penambahan yang tidak dilampauinya."
    ],
-   "text": "(allahu) – Yang Maha Tinggi – (ya'lamu ma tahmilu kullu untha) – Dia mengetahui apa yang dikandungnya – dalam perutnya, adakah ia jantan atau betina? Dan adakah ia celaka atau bahagia? Dan Dia mengetahui apa yang dikurangkan oleh rahim, lalu ia gugur atau dilahirkan sebelum sembilan bulan, dan apa yang bertambah daripada kandungannya. Dan segala sesuatu ditentukan di sisi Allah dengan kadar daripada kekurangan atau penambahan yang tidak dilampauinya.",
+   "text": "“Allah” – Yang Maha Tinggi – “mengetahui akan apa yang dikandung oleh tiap-tiap ibu” [ar-Ra'd 13:8, terjemahan makna Basmeih] dalam perutnya, adakah ia jantan atau betina? Dan adakah ia celaka atau bahagia? Dan Dia mengetahui apa yang dikurangkan oleh rahim, lalu ia gugur atau dilahirkan sebelum sembilan bulan, dan apa yang bertambah daripada kandungannya. Dan segala sesuatu ditentukan di sisi Allah dengan kadar daripada kekurangan atau penambahan yang tidak dilampauinya.",
    "backSentences": [
-    "(allahu) – the Exalted – (ya'lamu ma tahmilu kullu untha) – He knows what she carries – in her womb, is it male or female?",
+    "“Allah” – the Exalted – “knows what every mother carries” [ar-Ra'd 13:8, translation of the meaning, Basmeih] in her womb, is it male or female?",
     "And is it wretched or happy?",
     "And He knows what the wombs diminish, so it falls or is born before nine months, and what exceeds her pregnancy.",
     "And everything is determined with Allah by a measure of decrease or increase that it does not exceed."
    ],
-   "backTranslation": "(allahu) – the Exalted – (ya'lamu ma tahmilu kullu untha) – He knows what she carries – in her womb, is it male or female? And is it wretched or happy? And He knows what the wombs diminish, so it falls or is born before nine months, and what exceeds her pregnancy. And everything is determined with Allah by a measure of decrease or increase that it does not exceed.",
+   "backTranslation": "“Allah” – the Exalted – “knows what every mother carries” [ar-Ra'd 13:8, translation of the meaning, Basmeih] in her womb, is it male or female? And is it wretched or happy? And He knows what the wombs diminish, so it falls or is born before nine months, and what exceeds her pregnancy. And everything is determined with Allah by a measure of decrease or increase that it does not exceed.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "13:8",
-     "ar": "الله"
-    },
-    {
-     "ref": "13:8",
-     "ar": "يعلم ما تحمل كلُّ أنثى"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "13:8",
+     "sura": 13,
+     "aya": 8,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah",
+     "ar": "اللَّهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "13:8",
+     "sura": 13,
+     "aya": 8,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mengetahui akan apa yang dikandung oleh tiap-tiap ibu",
+     "ar": "يَعْلَمُ مَا تَحْمِلُ كُلُّ أُنثَىٰ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:13:9",
@@ -42850,31 +42982,38 @@
    "id": "quran:13:11",
    "ar": "لله تعالى ملائكة يتعاقبون على الإنسان من بين يديه ومن خلفه، يحفظونه بأمر الله ويحصون ما يصدر عنه من خير أو شر. إن الله سبحانه وتعالى لا يغيِّر نعمة أنعمها على قوم إلا إذا غيَّروا ما أمرهم به فعصوه. وإذا أراد الله بجماعةٍ بلاءً فلا مفرَّ منه، وليس لهم مِن دون الله مِن وال يتولى أمورهم، فيجلب لهم المحبوب، ويدفع عنهم المكروه.",
    "sentences": [
-    "Allah Taala mempunyai malaikat-malaikat yang datang silih berganti kepada manusia (min bayni yadayhi wamin khalfihi yahfazunahu) dengan perintah Allah dan mencatat apa yang terbit daripadanya daripada kebaikan atau kejahatan.",
+    "Allah Taala mempunyai malaikat-malaikat yang datang silih berganti kepada manusia “dari hadapannya dan dari belakangnya, yang mengawas dan menjaganya (dari sesuatu bahaya)” [ar-Ra'd 13:11, terjemahan makna Basmeih] dengan perintah Allah dan mencatat apa yang terbit daripadanya daripada kebaikan atau kejahatan.",
     "Sesungguhnya Allah, Maha Suci lagi Maha Tinggi, tidak mengubah nikmat yang telah Dia kurniakan kepada sesuatu kaum melainkan apabila mereka mengubah apa yang Dia perintahkan kepada mereka lalu mereka menderhakai-Nya.",
     "Dan apabila Allah menghendaki bencana bagi sesuatu kumpulan maka tiada jalan melepaskan diri daripadanya, dan tiada bagi mereka selain Allah sesiapa yang menjadi pelindung yang mengurus urusan mereka lalu mendatangkan kepada mereka apa yang disukai dan menolak daripada mereka apa yang dibenci."
    ],
-   "text": "Allah Taala mempunyai malaikat-malaikat yang datang silih berganti kepada manusia (min bayni yadayhi wamin khalfihi yahfazunahu) dengan perintah Allah dan mencatat apa yang terbit daripadanya daripada kebaikan atau kejahatan. Sesungguhnya Allah, Maha Suci lagi Maha Tinggi, tidak mengubah nikmat yang telah Dia kurniakan kepada sesuatu kaum melainkan apabila mereka mengubah apa yang Dia perintahkan kepada mereka lalu mereka menderhakai-Nya. Dan apabila Allah menghendaki bencana bagi sesuatu kumpulan maka tiada jalan melepaskan diri daripadanya, dan tiada bagi mereka selain Allah sesiapa yang menjadi pelindung yang mengurus urusan mereka lalu mendatangkan kepada mereka apa yang disukai dan menolak daripada mereka apa yang dibenci.",
+   "text": "Allah Taala mempunyai malaikat-malaikat yang datang silih berganti kepada manusia “dari hadapannya dan dari belakangnya, yang mengawas dan menjaganya (dari sesuatu bahaya)” [ar-Ra'd 13:11, terjemahan makna Basmeih] dengan perintah Allah dan mencatat apa yang terbit daripadanya daripada kebaikan atau kejahatan. Sesungguhnya Allah, Maha Suci lagi Maha Tinggi, tidak mengubah nikmat yang telah Dia kurniakan kepada sesuatu kaum melainkan apabila mereka mengubah apa yang Dia perintahkan kepada mereka lalu mereka menderhakai-Nya. Dan apabila Allah menghendaki bencana bagi sesuatu kumpulan maka tiada jalan melepaskan diri daripadanya, dan tiada bagi mereka selain Allah sesiapa yang menjadi pelindung yang mengurus urusan mereka lalu mendatangkan kepada mereka apa yang disukai dan menolak daripada mereka apa yang dibenci.",
    "backSentences": [
-    "Allah the Exalted has angels who come in succession to the human being (min bayni yadayhi wamin khalfihi yahfazunahu) by Allah's command and record what comes from him of good or evil.",
+    "Allah the Exalted has angels who come in succession to the human being “from in front of him and from behind him, who watch over and guard him (from any danger)” [ar-Ra'd 13:11, translation of the meaning, Basmeih] by Allah's command and record what comes from him of good or evil.",
     "Indeed Allah, the Glorified, the Exalted, does not change a favour He has bestowed on a people unless they change what He commanded them and so disobey Him.",
     "And when Allah wills a calamity for a group there is no escape from it, and they have besides Allah no protector to manage their affairs, bringing them what is liked and repelling from them what is disliked."
    ],
-   "backTranslation": "Allah the Exalted has angels who come in succession to the human being (min bayni yadayhi wamin khalfihi yahfazunahu) by Allah's command and record what comes from him of good or evil. Indeed Allah, the Glorified, the Exalted, does not change a favour He has bestowed on a people unless they change what He commanded them and so disobey Him. And when Allah wills a calamity for a group there is no escape from it, and they have besides Allah no protector to manage their affairs, bringing them what is liked and repelling from them what is disliked.",
+   "backTranslation": "Allah the Exalted has angels who come in succession to the human being “from in front of him and from behind him, who watch over and guard him (from any danger)” [ar-Ra'd 13:11, translation of the meaning, Basmeih] by Allah's command and record what comes from him of good or evil. Indeed Allah, the Glorified, the Exalted, does not change a favour He has bestowed on a people unless they change what He commanded them and so disobey Him. And when Allah wills a calamity for a group there is no escape from it, and they have besides Allah no protector to manage their affairs, bringing them what is liked and repelling from them what is disliked.",
    "glossaryTerms": [
     "m.allah",
     "m.subhanahu"
    ],
-   "partialQuotes": [
-    {
-     "ref": "13:11",
-     "ar": "من بين يديه ومن خلفه، يحفظونه"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "13:11",
+     "sura": 13,
+     "aya": 11,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dari hadapannya dan dari belakangnya, yang mengawas dan menjaganya (dari sesuatu bahaya)",
+     "ar": "مِّن بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِ يَحْفَظُونَهُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:13:12",
@@ -43311,16 +43450,16 @@
     "Allah Taala menjawab orang-orang kafir yang meminta diturunkan mukjizat yang dapat dirasai kepada Nabi ﷺ lalu berfirman kepada mereka: Dan sekiranya ada suatu al-Quran yang dibaca, lalu gunung-ganang beralih daripada tempatnya dengannya, atau bumi terbelah menjadi sungai-sungai dengannya, atau orang mati dihidupkan dengannya dan diajak bercakap, seperti yang mereka minta daripadamu, nescaya al-Quran inilah yang memiliki sifat itu tanpa yang lain, dan nescaya mereka tidak beriman kepadanya.",
     "Bahkan bagi Allah semata-mata segala urusan dalam mukjizat dan selainnya.",
     "Tidakkah orang-orang beriman mengetahui bahawa Allah sekiranya Dia menghendaki nescaya seluruh penduduk bumi beriman tanpa mukjizat?",
-    "Dan orang-orang kafir sentiasa ditimpa musibah kerana kekufuran mereka seperti pembunuhan dan tawanan dalam peperangan kaum Muslimin, atau musibah itu turun (qariban min darihim hatta ya'tiya wa'du Allahi) dengan kemenangan ke atas mereka, sesungguhnya Allah tidak mungkir janji."
+    "Dan orang-orang kafir sentiasa ditimpa musibah kerana kekufuran mereka seperti pembunuhan dan tawanan dalam peperangan kaum Muslimin, atau musibah itu turun “berhampiran dengan tempat tinggal mereka (lalu menjadikan mereka gempar kecemasan), sehinggalah datang janji Allah” [ar-Ra'd 13:31, terjemahan makna Basmeih] dengan kemenangan ke atas mereka, sesungguhnya Allah tidak mungkir janji."
    ],
-   "text": "Allah Taala menjawab orang-orang kafir yang meminta diturunkan mukjizat yang dapat dirasai kepada Nabi ﷺ lalu berfirman kepada mereka: Dan sekiranya ada suatu al-Quran yang dibaca, lalu gunung-ganang beralih daripada tempatnya dengannya, atau bumi terbelah menjadi sungai-sungai dengannya, atau orang mati dihidupkan dengannya dan diajak bercakap, seperti yang mereka minta daripadamu, nescaya al-Quran inilah yang memiliki sifat itu tanpa yang lain, dan nescaya mereka tidak beriman kepadanya. Bahkan bagi Allah semata-mata segala urusan dalam mukjizat dan selainnya. Tidakkah orang-orang beriman mengetahui bahawa Allah sekiranya Dia menghendaki nescaya seluruh penduduk bumi beriman tanpa mukjizat? Dan orang-orang kafir sentiasa ditimpa musibah kerana kekufuran mereka seperti pembunuhan dan tawanan dalam peperangan kaum Muslimin, atau musibah itu turun (qariban min darihim hatta ya'tiya wa'du Allahi) dengan kemenangan ke atas mereka, sesungguhnya Allah tidak mungkir janji.",
+   "text": "Allah Taala menjawab orang-orang kafir yang meminta diturunkan mukjizat yang dapat dirasai kepada Nabi ﷺ lalu berfirman kepada mereka: Dan sekiranya ada suatu al-Quran yang dibaca, lalu gunung-ganang beralih daripada tempatnya dengannya, atau bumi terbelah menjadi sungai-sungai dengannya, atau orang mati dihidupkan dengannya dan diajak bercakap, seperti yang mereka minta daripadamu, nescaya al-Quran inilah yang memiliki sifat itu tanpa yang lain, dan nescaya mereka tidak beriman kepadanya. Bahkan bagi Allah semata-mata segala urusan dalam mukjizat dan selainnya. Tidakkah orang-orang beriman mengetahui bahawa Allah sekiranya Dia menghendaki nescaya seluruh penduduk bumi beriman tanpa mukjizat? Dan orang-orang kafir sentiasa ditimpa musibah kerana kekufuran mereka seperti pembunuhan dan tawanan dalam peperangan kaum Muslimin, atau musibah itu turun “berhampiran dengan tempat tinggal mereka (lalu menjadikan mereka gempar kecemasan), sehinggalah datang janji Allah” [ar-Ra'd 13:31, terjemahan makna Basmeih] dengan kemenangan ke atas mereka, sesungguhnya Allah tidak mungkir janji.",
    "backSentences": [
     "Allah the Exalted replies to the disbelievers who asked for tangible miracles to be sent down to the Prophet ﷺ and says to them: And if there were a Quran that is recited by which the mountains were moved from their places, or the earth were split into rivers by it, or the dead were brought to life and spoken to by it, as they asked of you, it would be this Quran that has that quality and no other, and they would still not have believed in it.",
     "Rather, to Allah alone belongs the whole matter in miracles and other things.",
     "Do the believers not know that if Allah willed all the people of the earth would believe without a miracle?",
-    "And the disbelievers continue to be struck by a calamity because of their disbelief such as killing and capture in the Muslims' battles, or that calamity comes down (qariban min darihim hatta ya'tiya wa'du Allahi) with victory over them, indeed Allah does not fail in the promise."
+    "And the disbelievers continue to be struck by a calamity because of their disbelief such as killing and capture in the Muslims' battles, or that calamity comes down “near their dwellings (making them panic in alarm), until the promise of Allah comes” [ar-Ra'd 13:31, translation of the meaning, Basmeih] with victory over them, indeed Allah does not fail in the promise."
    ],
-   "backTranslation": "Allah the Exalted replies to the disbelievers who asked for tangible miracles to be sent down to the Prophet ﷺ and says to them: And if there were a Quran that is recited by which the mountains were moved from their places, or the earth were split into rivers by it, or the dead were brought to life and spoken to by it, as they asked of you, it would be this Quran that has that quality and no other, and they would still not have believed in it. Rather, to Allah alone belongs the whole matter in miracles and other things. Do the believers not know that if Allah willed all the people of the earth would believe without a miracle? And the disbelievers continue to be struck by a calamity because of their disbelief such as killing and capture in the Muslims' battles, or that calamity comes down (qariban min darihim hatta ya'tiya wa'du Allahi) with victory over them, indeed Allah does not fail in the promise.",
+   "backTranslation": "Allah the Exalted replies to the disbelievers who asked for tangible miracles to be sent down to the Prophet ﷺ and says to them: And if there were a Quran that is recited by which the mountains were moved from their places, or the earth were split into rivers by it, or the dead were brought to life and spoken to by it, as they asked of you, it would be this Quran that has that quality and no other, and they would still not have believed in it. Rather, to Allah alone belongs the whole matter in miracles and other things. Do the believers not know that if Allah willed all the people of the earth would believe without a miracle? And the disbelievers continue to be struck by a calamity because of their disbelief such as killing and capture in the Muslims' battles, or that calamity comes down “near their dwellings (making them panic in alarm), until the promise of Allah comes” [ar-Ra'd 13:31, translation of the meaning, Basmeih] with victory over them, indeed Allah does not fail in the promise.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -43329,16 +43468,23 @@
     "m.quran",
     "m.saw"
    ],
-   "partialQuotes": [
-    {
-     "ref": "13:31",
-     "ar": "قريبًا من دارهم، حتى يأتي وعد الله"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "13:31",
+     "sura": 13,
+     "aya": 31,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "berhampiran dengan tempat tinggal mereka (lalu menjadikan mereka gempar kecemasan), sehinggalah datang janji Allah",
+     "ar": "قَرِيبًا مِّن دَارِهِمْ حَتَّىٰ يَأْتِيَ وَعْدُ اللَّهِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:13:32",
@@ -43363,19 +43509,19 @@
    "id": "quran:13:33",
    "ar": "أفمن هو قائم على كل نفس يُحصي عليها ما تعمل، أحق أن يعبد، أم هذه المخلوقات العاجزة؟ وهم -من جهلهم- جعلوا لله شركاء مِن خَلْقه يعبدونهم، قل لهم -أيها الرسول-: اذكروا أسماءهم وصفاتهم، ولن يجدوا من صفاتهم ما يجعلهم أهلا للعبادة، أم تخبرون الله بشركاء في أرضه لا يعلمهم، أم تسمونهم شركاء بظاهر من اللفظ من غير أن يكون لهم حقيقة. بل حسَّن الشيطان للكفار قولهم الباطل وصدَّهم عن سبيل الله. ومَن لم يوفِّقه الله لهدايته فليس له أحد يهديه، ويوفقه إلى الحق والرشاد.",
    "sentences": [
-    "(afaman huwa qa'imun 'ala kulli nafsin) yang mencatat ke atasnya apa yang dilakukannya, adakah Dia lebih berhak disembah, atau makhluk-makhluk yang lemah ini?",
+    "Maka adakah Dia, “yang berkuasa mengawas, tiap-tiap diri” [ar-Ra'd 13:33, terjemahan makna Basmeih] dan yang mencatat ke atasnya apa yang dilakukannya, lebih berhak disembah, atau makhluk-makhluk yang lemah ini?",
     "Dan mereka, kerana kejahilan mereka, menjadikan bagi Allah sekutu-sekutu daripada makhluk-Nya yang mereka sembah, katakanlah kepada mereka, wahai Rasul: Sebutkan nama-nama dan sifat-sifat mereka, dan mereka tidak akan mendapati daripada sifat-sifat mereka sesuatu yang menjadikan mereka layak mendapat ibadah, atau adakah kamu memberitahu Allah tentang sekutu-sekutu di bumi-Nya yang tidak diketahui-Nya, atau kamu menamakan mereka sekutu dengan lafaz yang zahir tanpa mereka mempunyai hakikat.",
     "Bahkan syaitan telah menghiasi bagi orang-orang kafir ucapan mereka yang batil dan menghalang mereka daripada jalan Allah.",
     "Dan sesiapa yang Allah tidak memberi taufik kepada petunjuk-Nya maka tiada sesiapa yang akan memberinya petunjuk dan memberinya taufik kepada kebenaran dan kelurusan."
    ],
-   "text": "(afaman huwa qa'imun 'ala kulli nafsin) yang mencatat ke atasnya apa yang dilakukannya, adakah Dia lebih berhak disembah, atau makhluk-makhluk yang lemah ini? Dan mereka, kerana kejahilan mereka, menjadikan bagi Allah sekutu-sekutu daripada makhluk-Nya yang mereka sembah, katakanlah kepada mereka, wahai Rasul: Sebutkan nama-nama dan sifat-sifat mereka, dan mereka tidak akan mendapati daripada sifat-sifat mereka sesuatu yang menjadikan mereka layak mendapat ibadah, atau adakah kamu memberitahu Allah tentang sekutu-sekutu di bumi-Nya yang tidak diketahui-Nya, atau kamu menamakan mereka sekutu dengan lafaz yang zahir tanpa mereka mempunyai hakikat. Bahkan syaitan telah menghiasi bagi orang-orang kafir ucapan mereka yang batil dan menghalang mereka daripada jalan Allah. Dan sesiapa yang Allah tidak memberi taufik kepada petunjuk-Nya maka tiada sesiapa yang akan memberinya petunjuk dan memberinya taufik kepada kebenaran dan kelurusan.",
+   "text": "Maka adakah Dia, “yang berkuasa mengawas, tiap-tiap diri” [ar-Ra'd 13:33, terjemahan makna Basmeih] dan yang mencatat ke atasnya apa yang dilakukannya, lebih berhak disembah, atau makhluk-makhluk yang lemah ini? Dan mereka, kerana kejahilan mereka, menjadikan bagi Allah sekutu-sekutu daripada makhluk-Nya yang mereka sembah, katakanlah kepada mereka, wahai Rasul: Sebutkan nama-nama dan sifat-sifat mereka, dan mereka tidak akan mendapati daripada sifat-sifat mereka sesuatu yang menjadikan mereka layak mendapat ibadah, atau adakah kamu memberitahu Allah tentang sekutu-sekutu di bumi-Nya yang tidak diketahui-Nya, atau kamu menamakan mereka sekutu dengan lafaz yang zahir tanpa mereka mempunyai hakikat. Bahkan syaitan telah menghiasi bagi orang-orang kafir ucapan mereka yang batil dan menghalang mereka daripada jalan Allah. Dan sesiapa yang Allah tidak memberi taufik kepada petunjuk-Nya maka tiada sesiapa yang akan memberinya petunjuk dan memberinya taufik kepada kebenaran dan kelurusan.",
    "backSentences": [
-    "(afaman huwa qa'imun 'ala kulli nafsin) who records against it what it does, is He more deserving of worship, or these helpless creatures?",
+    "So is He, “who has power to watch over every self” [ar-Ra'd 13:33, translation of the meaning, Basmeih] and who records against it what it does, more deserving of worship, or these helpless creatures?",
     "And they, out of their ignorance, made partners for Allah from His creation whom they worship, say to them, O Messenger: Name them and their attributes, and they will not find among their attributes anything that makes them worthy of worship, or are you informing Allah of partners in His earth that He does not know, or do you call them partners by a mere outward word without their having any reality.",
     "Rather Satan made their false saying attractive to the disbelievers and turned them away from Allah's way.",
     "And whoever Allah does not grant success to His guidance, there is no one who will guide him and grant him success to the truth and right conduct."
    ],
-   "backTranslation": "(afaman huwa qa'imun 'ala kulli nafsin) who records against it what it does, is He more deserving of worship, or these helpless creatures? And they, out of their ignorance, made partners for Allah from His creation whom they worship, say to them, O Messenger: Name them and their attributes, and they will not find among their attributes anything that makes them worthy of worship, or are you informing Allah of partners in His earth that He does not know, or do you call them partners by a mere outward word without their having any reality. Rather Satan made their false saying attractive to the disbelievers and turned them away from Allah's way. And whoever Allah does not grant success to His guidance, there is no one who will guide him and grant him success to the truth and right conduct.",
+   "backTranslation": "So is He, “who has power to watch over every self” [ar-Ra'd 13:33, translation of the meaning, Basmeih] and who records against it what it does, more deserving of worship, or these helpless creatures? And they, out of their ignorance, made partners for Allah from His creation whom they worship, say to them, O Messenger: Name them and their attributes, and they will not find among their attributes anything that makes them worthy of worship, or are you informing Allah of partners in His earth that He does not know, or do you call them partners by a mere outward word without their having any reality. Rather Satan made their false saying attractive to the disbelievers and turned them away from Allah's way. And whoever Allah does not grant success to His guidance, there is no one who will guide him and grant him success to the truth and right conduct.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -43383,16 +43529,23 @@
     "m.rasul",
     "m.shaytan"
    ],
-   "partialQuotes": [
-    {
-     "ref": "13:33",
-     "ar": "أفمن هو قائم على كل نفس"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "13:33",
+     "sura": 13,
+     "aya": 33,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "yang berkuasa mengawas, tiap-tiap diri",
+     "ar": "قَائِمٌ عَلَىٰ كُلِّ نَفْسٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:13:34",
@@ -43551,33 +43704,40 @@
    "id": "quran:13:41",
    "ar": "أولم يبصر هؤلاء الكفار أنا نأتي الأرض ننقصها من أطرافها، وذلك بفتح المسلمين بلاد المشركين وإلحاقها ببلاد المسلمين؟ والله سبحانه يحكم لا معقِّب لحكمه وقضائه، وهو سريع الحساب، فلا يستعجلوا بالعذاب؛ فإن كل آت قريب.",
    "sentences": [
-    "Tidakkah orang-orang kafir ini melihat (anna na'ti l-'arda nanqusuha min atrafiha), dan itu ialah kaum Muslimin membuka negeri orang musyrik dan menggabungkannya dengan negeri kaum Muslimin?",
+    "Tidakkah orang-orang kafir ini melihat “bahawa kekuasaan kami sentiasa menakluk bumi (yang mereka diami) dengan menjadikan dia kurang sedikit demi sedikit” [ar-Ra'd 13:41, terjemahan makna Basmeih], dan itu ialah kaum Muslimin membuka negeri orang musyrik dan menggabungkannya dengan negeri kaum Muslimin?",
     "Dan Allah, Maha Suci Dia, menghukum, tiada yang dapat menyanggah hukum dan ketetapan-Nya, dan Dia cepat hisab-Nya, maka janganlah mereka meminta disegerakan azab;",
     "kerana setiap yang akan datang itu dekat."
    ],
-   "text": "Tidakkah orang-orang kafir ini melihat (anna na'ti l-'arda nanqusuha min atrafiha), dan itu ialah kaum Muslimin membuka negeri orang musyrik dan menggabungkannya dengan negeri kaum Muslimin? Dan Allah, Maha Suci Dia, menghukum, tiada yang dapat menyanggah hukum dan ketetapan-Nya, dan Dia cepat hisab-Nya, maka janganlah mereka meminta disegerakan azab; kerana setiap yang akan datang itu dekat.",
+   "text": "Tidakkah orang-orang kafir ini melihat “bahawa kekuasaan kami sentiasa menakluk bumi (yang mereka diami) dengan menjadikan dia kurang sedikit demi sedikit” [ar-Ra'd 13:41, terjemahan makna Basmeih], dan itu ialah kaum Muslimin membuka negeri orang musyrik dan menggabungkannya dengan negeri kaum Muslimin? Dan Allah, Maha Suci Dia, menghukum, tiada yang dapat menyanggah hukum dan ketetapan-Nya, dan Dia cepat hisab-Nya, maka janganlah mereka meminta disegerakan azab; kerana setiap yang akan datang itu dekat.",
    "backSentences": [
-    "Do these disbelievers not see (anna na'ti l-'arda nanqusuha min atrafiha), and that is the Muslims conquering the lands of the polytheists and joining them to the lands of the Muslims?",
+    "Do these disbelievers not see “that Our power is ever conquering the land (they live in), making it less little by little” [ar-Ra'd 13:41, translation of the meaning, Basmeih], and that is the Muslims conquering the lands of the polytheists and joining them to the lands of the Muslims?",
     "And Allah, glorified be He, judges, none can overturn His judgement and decree, and He is swift in reckoning, so let them not ask for the punishment to be hastened;",
     "for everything that is coming is near."
    ],
-   "backTranslation": "Do these disbelievers not see (anna na'ti l-'arda nanqusuha min atrafiha), and that is the Muslims conquering the lands of the polytheists and joining them to the lands of the Muslims? And Allah, glorified be He, judges, none can overturn His judgement and decree, and He is swift in reckoning, so let them not ask for the punishment to be hastened; for everything that is coming is near.",
+   "backTranslation": "Do these disbelievers not see “that Our power is ever conquering the land (they live in), making it less little by little” [ar-Ra'd 13:41, translation of the meaning, Basmeih], and that is the Muslims conquering the lands of the polytheists and joining them to the lands of the Muslims? And Allah, glorified be He, judges, none can overturn His judgement and decree, and He is swift in reckoning, so let them not ask for the punishment to be hastened; for everything that is coming is near.",
    "glossaryTerms": [
     "m.allah",
     "m.hisab",
     "m.kuffar",
     "m.mushrikun"
    ],
-   "partialQuotes": [
-    {
-     "ref": "13:41",
-     "ar": "أنا نأتي الأرض ننقصها من أطرافها"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "13:41",
+     "sura": 13,
+     "aya": 41,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bahawa kekuasaan kami sentiasa menakluk bumi (yang mereka diami) dengan menjadikan dia kurang sedikit demi sedikit",
+     "ar": "أَنَّا نَأْتِي الْأَرْضَ نَنقُصُهَا مِنْ أَطْرَافِهَا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:13:42",
@@ -43655,30 +43815,37 @@
    "id": "quran:14:2",
    "ar": "الله الذي له ما في السموات وما في الأرض، خلقًا وملكًا وتصرُّفًا, فهو الذي يجب أن تكون العبادة له وحده. وسوف يصيب الذين لم يؤمنوا بالله ولم يتبعوا رسله يوم القيامة هلاك وعذاب شديد.",
    "sentences": [
-    "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), dari segi penciptaan, pemilikan dan pentadbiran, maka Dialah yang wajib ibadah itu bagi-Nya semata-mata.",
+    "“Allah jua yang memiliki segala yang ada di langit serta yang ada di bumi” [Ibrahim 14:2, terjemahan makna Basmeih], dari segi penciptaan, pemilikan dan pentadbiran, maka Dialah yang wajib ibadah itu bagi-Nya semata-mata.",
     "Dan akan menimpa orang-orang yang tidak beriman kepada Allah dan tidak mengikuti para Rasul-Nya pada Hari Kiamat kebinasaan dan azab yang keras."
    ],
-   "text": "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), dari segi penciptaan, pemilikan dan pentadbiran, maka Dialah yang wajib ibadah itu bagi-Nya semata-mata. Dan akan menimpa orang-orang yang tidak beriman kepada Allah dan tidak mengikuti para Rasul-Nya pada Hari Kiamat kebinasaan dan azab yang keras.",
+   "text": "“Allah jua yang memiliki segala yang ada di langit serta yang ada di bumi” [Ibrahim 14:2, terjemahan makna Basmeih], dari segi penciptaan, pemilikan dan pentadbiran, maka Dialah yang wajib ibadah itu bagi-Nya semata-mata. Dan akan menimpa orang-orang yang tidak beriman kepada Allah dan tidak mengikuti para Rasul-Nya pada Hari Kiamat kebinasaan dan azab yang keras.",
    "backSentences": [
-    "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), in creation, ownership and disposal, so He is the One to whom worship must be for Him alone.",
+    "“Allah alone who owns all that is in the heavens and all that is on the earth” [Ibrahim 14:2, translation of the meaning, Basmeih], in creation, ownership and disposal, so He is the One to whom worship must be for Him alone.",
     "And there will befall those who did not believe in Allah and did not follow His Messengers on the Day of Resurrection destruction and severe punishment."
    ],
-   "backTranslation": "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), in creation, ownership and disposal, so He is the One to whom worship must be for Him alone. And there will befall those who did not believe in Allah and did not follow His Messengers on the Day of Resurrection destruction and severe punishment.",
+   "backTranslation": "“Allah alone who owns all that is in the heavens and all that is on the earth” [Ibrahim 14:2, translation of the meaning, Basmeih], in creation, ownership and disposal, so He is the One to whom worship must be for Him alone. And there will befall those who did not believe in Allah and did not follow His Messengers on the Day of Resurrection destruction and severe punishment.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.qiyamah"
    ],
-   "partialQuotes": [
-    {
-     "ref": "14:2",
-     "ar": "الله الذي له ما في السموات وما في الأرض"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "14:2",
+     "sura": 14,
+     "aya": 2,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah jua yang memiliki segala yang ada di langit serta yang ada di bumi",
+     "ar": "اللَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:14:3",
@@ -43819,28 +43986,35 @@
    "id": "quran:14:9",
    "ar": "ألم يأتكم -يا أمَّة محمد- خبر الأمم التي سبقتكم، قوم نوح وقوم هود وقوم صالح، والأمم التي بعدهم، لا يحصي عددهم إلا الله، جاءتهم رسلهم بالبراهين الواضحات، فعضُّوا أيديهم غيظًا واستنكافًا عن قَبول الإيمان، وقالوا لرسلهم: إنا لا نصدِّق بما جئتمونا به، وإنا لفي شكٍّ مما تدعوننا إليه من الإيمان والتوحيد موجب للريبة.",
    "sentences": [
-    "Tidakkah telah datang kepada kamu, wahai umat Muhammad, khabar umat-umat yang terdahulu daripada kamu, kaum Nuh, kaum Hud dan kaum Soleh, serta umat-umat selepas mereka, tiada yang menghitung bilangan mereka melainkan Allah, para Rasul mereka datang kepada mereka dengan bukti-bukti yang jelas, lalu mereka menggigit tangan mereka kerana marah dan enggan menerima iman, dan berkata kepada para Rasul mereka: Kami tidak membenarkan apa yang kamu bawa kepada kami (bihi wa'inna lafi shakkin mimma tad'unana ilayhi) daripada iman dan tauhid, yang menimbulkan keraguan."
+    "Tidakkah telah datang kepada kamu, wahai umat Muhammad, khabar umat-umat yang terdahulu daripada kamu, kaum Nuh, kaum Hud dan kaum Soleh, serta umat-umat selepas mereka, tiada yang menghitung bilangan mereka melainkan Allah, para Rasul mereka datang kepada mereka dengan bukti-bukti yang jelas, lalu mereka menggigit tangan mereka kerana marah dan enggan menerima iman, dan berkata kepada para Rasul mereka: Kami tidak membenarkan apa yang kamu bawa kepada kami, “dan sesungguhnya kami adalah dalam keadaan yang meragukan terhadap iman dan tauhid yang kamu ajak kami kepadanya” [Ibrahim 14:9, terjemahan makna Basmeih], yang menimbulkan keraguan."
    ],
-   "text": "Tidakkah telah datang kepada kamu, wahai umat Muhammad, khabar umat-umat yang terdahulu daripada kamu, kaum Nuh, kaum Hud dan kaum Soleh, serta umat-umat selepas mereka, tiada yang menghitung bilangan mereka melainkan Allah, para Rasul mereka datang kepada mereka dengan bukti-bukti yang jelas, lalu mereka menggigit tangan mereka kerana marah dan enggan menerima iman, dan berkata kepada para Rasul mereka: Kami tidak membenarkan apa yang kamu bawa kepada kami (bihi wa'inna lafi shakkin mimma tad'unana ilayhi) daripada iman dan tauhid, yang menimbulkan keraguan.",
+   "text": "Tidakkah telah datang kepada kamu, wahai umat Muhammad, khabar umat-umat yang terdahulu daripada kamu, kaum Nuh, kaum Hud dan kaum Soleh, serta umat-umat selepas mereka, tiada yang menghitung bilangan mereka melainkan Allah, para Rasul mereka datang kepada mereka dengan bukti-bukti yang jelas, lalu mereka menggigit tangan mereka kerana marah dan enggan menerima iman, dan berkata kepada para Rasul mereka: Kami tidak membenarkan apa yang kamu bawa kepada kami, “dan sesungguhnya kami adalah dalam keadaan yang meragukan terhadap iman dan tauhid yang kamu ajak kami kepadanya” [Ibrahim 14:9, terjemahan makna Basmeih], yang menimbulkan keraguan.",
    "backSentences": [
-    "Has the news not come to you, O nation of Muhammad, of the nations before you, the people of Nuh, the people of Hud and the people of Salih, and the nations after them, whose number none counts except Allah, their Messengers came to them with clear proofs, so they bit their hands out of rage and refusal to accept faith, and said to their Messengers: We do not believe what you have brought us (bihi wa'inna lafi shakkin mimma tad'unana ilayhi) of faith and tawhid, which causes suspicion."
+    "Has the news not come to you, O nation of Muhammad, of the nations before you, the people of Nuh, the people of Hud and the people of Salih, and the nations after them, whose number none counts except Allah, their Messengers came to them with clear proofs, so they bit their hands out of rage and refusal to accept faith, and said to their Messengers: We do not believe what you have brought us, “and indeed we are in a state of doubt about the faith and tawhid to which you invite us” [Ibrahim 14:9, translation of the meaning, Basmeih], which causes suspicion."
    ],
-   "backTranslation": "Has the news not come to you, O nation of Muhammad, of the nations before you, the people of Nuh, the people of Hud and the people of Salih, and the nations after them, whose number none counts except Allah, their Messengers came to them with clear proofs, so they bit their hands out of rage and refusal to accept faith, and said to their Messengers: We do not believe what you have brought us (bihi wa'inna lafi shakkin mimma tad'unana ilayhi) of faith and tawhid, which causes suspicion.",
+   "backTranslation": "Has the news not come to you, O nation of Muhammad, of the nations before you, the people of Nuh, the people of Hud and the people of Salih, and the nations after them, whose number none counts except Allah, their Messengers came to them with clear proofs, so they bit their hands out of rage and refusal to accept faith, and said to their Messengers: We do not believe what you have brought us, “and indeed we are in a state of doubt about the faith and tawhid to which you invite us” [Ibrahim 14:9, translation of the meaning, Basmeih], which causes suspicion.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
     "m.tawhid"
    ],
-   "partialQuotes": [
-    {
-     "ref": "14:9",
-     "ar": "به، وإنا لفي شكٍّ مما تدعوننا إليه"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "14:9",
+     "sura": 14,
+     "aya": 9,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan sesungguhnya kami adalah dalam keadaan yang meragukan terhadap iman dan tauhid yang kamu ajak kami kepadanya",
+     "ar": "وَإِنَّا لَفِي شَكٍّ مِّمَّا تَدْعُونَنَا إِلَيْهِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:14:10",
@@ -44440,34 +44614,41 @@
    "id": "quran:14:37",
    "ar": "ربنا إني أسكنت من ذريتي بوادٍ ليس فيه زرع ولا ماء بجوار بيتك المحرم، ربنا إنني فعلت ذلك بأمرك؛ لكي يؤدوا الصلاة بحدودها، فاجعل قلوب بعض خلقك تَنزع إليهم وتحنُّ، وارزقهم في هذا المكان من أنواع الثمار؛ لكي يشكروا لك على عظيم نعمك. فاستجاب الله دعاءه.",
    "sentences": [
-    "(rabbana inni askantu min dhurriyyati biwadin) – lembah – yang tiada tanaman dan tiada air, di sisi Rumah-Mu yang dihormati; wahai Tuhan kami, aku melakukan itu dengan perintah-Mu;",
+    "“Wahai Tuhan kami! Sesungguhnya aku telah menempatkan sebahagian dari zuriat keturunanku di sebuah lembah” [Ibrahim 14:37, terjemahan makna Basmeih] yang tiada tanaman dan tiada air, di sisi Rumah-Mu yang dihormati; wahai Tuhan kami, aku melakukan itu dengan perintah-Mu;",
     "supaya mereka mendirikan solat dengan sempurna, maka jadikanlah hati sebahagian makhluk-Mu cenderung dan rindu kepada mereka, dan kurniakanlah mereka rezeki di tempat ini daripada pelbagai jenis buah-buahan;",
     "supaya mereka bersyukur kepada-Mu atas nikmat-nikmat-Mu yang besar.",
     "Lalu Allah memperkenankan doanya."
    ],
-   "text": "(rabbana inni askantu min dhurriyyati biwadin) – lembah – yang tiada tanaman dan tiada air, di sisi Rumah-Mu yang dihormati; wahai Tuhan kami, aku melakukan itu dengan perintah-Mu; supaya mereka mendirikan solat dengan sempurna, maka jadikanlah hati sebahagian makhluk-Mu cenderung dan rindu kepada mereka, dan kurniakanlah mereka rezeki di tempat ini daripada pelbagai jenis buah-buahan; supaya mereka bersyukur kepada-Mu atas nikmat-nikmat-Mu yang besar. Lalu Allah memperkenankan doanya.",
+   "text": "“Wahai Tuhan kami! Sesungguhnya aku telah menempatkan sebahagian dari zuriat keturunanku di sebuah lembah” [Ibrahim 14:37, terjemahan makna Basmeih] yang tiada tanaman dan tiada air, di sisi Rumah-Mu yang dihormati; wahai Tuhan kami, aku melakukan itu dengan perintah-Mu; supaya mereka mendirikan solat dengan sempurna, maka jadikanlah hati sebahagian makhluk-Mu cenderung dan rindu kepada mereka, dan kurniakanlah mereka rezeki di tempat ini daripada pelbagai jenis buah-buahan; supaya mereka bersyukur kepada-Mu atas nikmat-nikmat-Mu yang besar. Lalu Allah memperkenankan doanya.",
    "backSentences": [
-    "(rabbana inni askantu min dhurriyyati biwadin) – a valley – with no crops and no water, beside Your Sacred House; our Lord, I did that by Your command;",
+    "“O our Lord, I have settled some of my descendants in a valley” [Ibrahim 14:37, translation of the meaning, Basmeih] with no crops and no water, beside Your Sacred House; our Lord, I did that by Your command;",
     "so that they establish the prayer completely; so make the hearts of some of Your creatures incline and yearn towards them, and provide for them in this place all kinds of fruits;",
     "so that they give thanks to You for Your great blessings.",
     "And Allah answered his supplication."
    ],
-   "backTranslation": "(rabbana inni askantu min dhurriyyati biwadin) – a valley – with no crops and no water, beside Your Sacred House; our Lord, I did that by Your command; so that they establish the prayer completely; so make the hearts of some of Your creatures incline and yearn towards them, and provide for them in this place all kinds of fruits; so that they give thanks to You for Your great blessings. And Allah answered his supplication.",
+   "backTranslation": "“O our Lord, I have settled some of my descendants in a valley” [Ibrahim 14:37, translation of the meaning, Basmeih] with no crops and no water, beside Your Sacred House; our Lord, I did that by Your command; so that they establish the prayer completely; so make the hearts of some of Your creatures incline and yearn towards them, and provide for them in this place all kinds of fruits; so that they give thanks to You for Your great blessings. And Allah answered his supplication.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.salah"
    ],
-   "partialQuotes": [
-    {
-     "ref": "14:37",
-     "ar": "ربنا إني أسكنت من ذريتي بوادٍ"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "14:37",
+     "sura": 14,
+     "aya": 37,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wahai Tuhan kami! Sesungguhnya aku telah menempatkan sebahagian dari zuriat keturunanku di sebuah lembah",
+     "ar": "رَّبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:14:38",
@@ -46323,24 +46504,31 @@
    "id": "quran:15:74",
    "ar": "فقلبنا قُراهم فجعلنا عاليها سافلها، وأمطرنا عليهم حجارة من طين متصلب متين.",
    "sentences": [
-    "Maka Kami membalikkan negeri-negeri mereka, (faja'alna 'aliyaha safilaha wa'amtarna 'alayhim hijaratan min) tanah liat yang keras lagi kukuh."
+    "Maka Kami membalikkan negeri-negeri mereka, Kami jadikan ia “tunggang-balik (tertimbus segala yang ada di muka buminya), dan kami hujani atasnya dengan batu dari” [al-Hijr 15:74, terjemahan makna Basmeih] tanah liat yang keras lagi kukuh."
    ],
-   "text": "Maka Kami membalikkan negeri-negeri mereka, (faja'alna 'aliyaha safilaha wa'amtarna 'alayhim hijaratan min) tanah liat yang keras lagi kukuh.",
+   "text": "Maka Kami membalikkan negeri-negeri mereka, Kami jadikan ia “tunggang-balik (tertimbus segala yang ada di muka buminya), dan kami hujani atasnya dengan batu dari” [al-Hijr 15:74, terjemahan makna Basmeih] tanah liat yang keras lagi kukuh.",
    "backSentences": [
-    "So We overturned their towns, (faja'alna 'aliyaha safilaha wa'amtarna 'alayhim hijaratan min) hardened solid clay."
+    "So We overturned their towns, We made them “upside down (all that was on its surface buried), and We rained upon it stones of” [al-Hijr 15:74, translation of the meaning, Basmeih] hardened solid clay."
    ],
-   "backTranslation": "So We overturned their towns, (faja'alna 'aliyaha safilaha wa'amtarna 'alayhim hijaratan min) hardened solid clay.",
+   "backTranslation": "So We overturned their towns, We made them “upside down (all that was on its surface buried), and We rained upon it stones of” [al-Hijr 15:74, translation of the meaning, Basmeih] hardened solid clay.",
    "glossaryTerms": [],
-   "partialQuotes": [
-    {
-     "ref": "15:74",
-     "ar": "فجعلنا عاليها سافلها، وأمطرنا عليهم حجارة من"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:74",
+     "sura": 15,
+     "aya": 74,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tunggang-balik (tertimbus segala yang ada di muka buminya), dan kami hujani atasnya dengan batu dari",
+     "ar": "عَالِيَهَا سَافِلَهَا وَأَمْطَرْنَا عَلَيْهِمْ حِجَارَةً مِّن",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:15:75",
@@ -46544,32 +46732,39 @@
    "id": "quran:15:85",
    "ar": "وما خلَقْنا السموات والأرض وما بينهما إلا بالحق دالتين على كمال خالقهما واقتداره، وأنه الذي لا تنبغي العبادة إلا له وحده لا شريك له. وإن الساعة التي تقوم فيها القيامة لآتية لا محالة؛ لتوفَّى كل نفس بما عملت، فاعف -أيها الرسول- عن المشركين، واصفح عنهم وتجاوز عما يفعلونه.",
    "sentences": [
-    "(wama khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), dalam keadaan keduanya menunjukkan kesempurnaan dan kekuasaan Pencipta keduanya, dan bahawa Dialah yang tidak patut ibadah melainkan kepada-Nya sahaja, tiada sekutu bagi-Nya.",
+    "Dan “tiadalah Kami mencipta langit dan bumi serta segala yang ada di antara keduanya itu, melainkan dengan cara yang sungguh layak dan berhikmat” [al-Hijr 15:85, terjemahan makna Basmeih], dalam keadaan keduanya menunjukkan kesempurnaan dan kekuasaan Pencipta keduanya, dan bahawa Dialah yang tidak patut ibadah melainkan kepada-Nya sahaja, tiada sekutu bagi-Nya.",
     "Dan sesungguhnya Saat yang berlaku padanya Hari Kiamat itu pasti akan datang;",
     "supaya setiap jiwa dibalas sepenuhnya dengan apa yang telah dikerjakannya, maka maafkanlah, wahai Rasul, orang-orang musyrik, dan berlapang dadalah terhadap mereka serta lupakan apa yang mereka lakukan."
    ],
-   "text": "(wama khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), dalam keadaan keduanya menunjukkan kesempurnaan dan kekuasaan Pencipta keduanya, dan bahawa Dialah yang tidak patut ibadah melainkan kepada-Nya sahaja, tiada sekutu bagi-Nya. Dan sesungguhnya Saat yang berlaku padanya Hari Kiamat itu pasti akan datang; supaya setiap jiwa dibalas sepenuhnya dengan apa yang telah dikerjakannya, maka maafkanlah, wahai Rasul, orang-orang musyrik, dan berlapang dadalah terhadap mereka serta lupakan apa yang mereka lakukan.",
+   "text": "Dan “tiadalah Kami mencipta langit dan bumi serta segala yang ada di antara keduanya itu, melainkan dengan cara yang sungguh layak dan berhikmat” [al-Hijr 15:85, terjemahan makna Basmeih], dalam keadaan keduanya menunjukkan kesempurnaan dan kekuasaan Pencipta keduanya, dan bahawa Dialah yang tidak patut ibadah melainkan kepada-Nya sahaja, tiada sekutu bagi-Nya. Dan sesungguhnya Saat yang berlaku padanya Hari Kiamat itu pasti akan datang; supaya setiap jiwa dibalas sepenuhnya dengan apa yang telah dikerjakannya, maka maafkanlah, wahai Rasul, orang-orang musyrik, dan berlapang dadalah terhadap mereka serta lupakan apa yang mereka lakukan.",
    "backSentences": [
-    "(wama khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), both showing the perfection and power of their Creator, and that He is the One to whom alone worship is due, with no partner.",
+    "And “We did not create the heavens and the earth and all that is between them except in a way that is truly fitting and wise” [al-Hijr 15:85, translation of the meaning, Basmeih], both showing the perfection and power of their Creator, and that He is the One to whom alone worship is due, with no partner.",
     "And indeed the Hour in which the Day of Resurrection takes place is bound to come;",
     "so that every soul is fully repaid for what it did; so pardon, O Messenger, the polytheists, and overlook them and forgive what they do."
    ],
-   "backTranslation": "(wama khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), both showing the perfection and power of their Creator, and that He is the One to whom alone worship is due, with no partner. And indeed the Hour in which the Day of Resurrection takes place is bound to come; so that every soul is fully repaid for what it did; so pardon, O Messenger, the polytheists, and overlook them and forgive what they do.",
+   "backTranslation": "And “We did not create the heavens and the earth and all that is between them except in a way that is truly fitting and wise” [al-Hijr 15:85, translation of the meaning, Basmeih], both showing the perfection and power of their Creator, and that He is the One to whom alone worship is due, with no partner. And indeed the Hour in which the Day of Resurrection takes place is bound to come; so that every soul is fully repaid for what it did; so pardon, O Messenger, the polytheists, and overlook them and forgive what they do.",
    "glossaryTerms": [
     "m.ibadah",
     "m.mushrikun",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "15:85",
-     "ar": "وما خلَقْنا السموات والأرض وما بينهما إلا بالحق"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:85",
+     "sura": 15,
+     "aya": 85,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tiadalah Kami mencipta langit dan bumi serta segala yang ada di antara keduanya itu, melainkan dengan cara yang sungguh layak dan berhikmat",
+     "ar": "وَمَا خَلَقْنَا السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا إِلَّا بِالْحَقِّ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:15:86",
@@ -46937,28 +47132,35 @@
    "id": "quran:16:2",
    "ar": "ينزِّل الله الملائكة بالوحي مِن أمره على مَن يشاء من عباده المرسلين: بأن خوِّفوا الناس من الشرك، وأنه لا معبود بحق إلا أنا، فاتقون بأداء فرائضي وإفرادي بالعبادة والإخلاص.",
    "sentences": [
-    "Allah menurunkan malaikat dengan wahyu (min amrihi 'ala man yasha'u min 'ibadihi) yang diutus sebagai rasul: iaitu agar kamu menakut-nakutkan manusia daripada syirik, dan bahawa tiada yang berhak disembah dengan sebenarnya melainkan Aku, maka bertakwalah kepada-Ku dengan menunaikan fardu-fardu-Ku dan mengesakan-Ku dalam ibadah dan keikhlasan."
+    "Allah menurunkan malaikat dengan wahyu “dengan perintahNya kepada sesiapa yang dikehendakiNya dari hamba-hambaNya” [an-Nahl 16:2, terjemahan makna Basmeih] yang diutus sebagai rasul: iaitu agar kamu menakut-nakutkan manusia daripada syirik, dan bahawa tiada yang berhak disembah dengan sebenarnya melainkan Aku, maka bertakwalah kepada-Ku dengan menunaikan fardu-fardu-Ku dan mengesakan-Ku dalam ibadah dan keikhlasan."
    ],
    "backSentences": [
-    "Allah sends down the angels with the revelation (min amrihi 'ala man yasha'u min 'ibadihi) who are sent as messengers: that you frighten people away from shirk, and that there is none truly worthy of worship except Me, so fear Me by performing My obligations and singling Me out in worship and sincerity."
+    "Allah sends down the angels with the revelation “by His command to whomever He wills of His servants” [an-Nahl 16:2, translation of the meaning, Basmeih] who are sent as messengers: that you frighten people away from shirk, and that there is none truly worthy of worship except Me, so fear Me by performing My obligations and singling Me out in worship and sincerity."
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null,
-   "text": "Allah menurunkan malaikat dengan wahyu (min amrihi 'ala man yasha'u min 'ibadihi) yang diutus sebagai rasul: iaitu agar kamu menakut-nakutkan manusia daripada syirik, dan bahawa tiada yang berhak disembah dengan sebenarnya melainkan Aku, maka bertakwalah kepada-Ku dengan menunaikan fardu-fardu-Ku dan mengesakan-Ku dalam ibadah dan keikhlasan.",
-   "backTranslation": "Allah sends down the angels with the revelation (min amrihi 'ala man yasha'u min 'ibadihi) who are sent as messengers: that you frighten people away from shirk, and that there is none truly worthy of worship except Me, so fear Me by performing My obligations and singling Me out in worship and sincerity.",
-   "partialQuotes": [
-    {
-     "ref": "16:2",
-     "ar": "مِن أمره على مَن يشاء من عباده"
-    }
-   ],
+   "text": "Allah menurunkan malaikat dengan wahyu “dengan perintahNya kepada sesiapa yang dikehendakiNya dari hamba-hambaNya” [an-Nahl 16:2, terjemahan makna Basmeih] yang diutus sebagai rasul: iaitu agar kamu menakut-nakutkan manusia daripada syirik, dan bahawa tiada yang berhak disembah dengan sebenarnya melainkan Aku, maka bertakwalah kepada-Ku dengan menunaikan fardu-fardu-Ku dan mengesakan-Ku dalam ibadah dan keikhlasan.",
+   "backTranslation": "Allah sends down the angels with the revelation “by His command to whomever He wills of His servants” [an-Nahl 16:2, translation of the meaning, Basmeih] who are sent as messengers: that you frighten people away from shirk, and that there is none truly worthy of worship except Me, so fear Me by performing My obligations and singling Me out in worship and sincerity.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.malaikah",
     "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:2",
+     "sura": 16,
+     "aya": 2,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dengan perintahNya kepada sesiapa yang dikehendakiNya dari hamba-hambaNya",
+     "ar": "مِنْ أَمْرِهِ عَلَىٰ مَن يَشَاءُ مِنْ عِبَادِهِ",
+     "span": true
+    }
    ]
   },
   {
@@ -47728,27 +47930,34 @@
    "id": "quran:16:38",
    "ar": "وحلف هؤلاء المشركون بالله أيمانًا مغلَّظة أن الله لا يبعث مَن يموت بعدما بَلِيَ وتفرَّق، بلى سيبعثهم الله حتمًا، وعدًا عليه حقًا، ولكن أكثر الناس لا يعلمون قدرة الله على البعث، فينكرونه.",
    "sentences": [
-    "Dan orang-orang musyrik ini bersumpah dengan nama Allah dengan sumpah yang bersungguh-sungguh bahawa Allah tidak akan membangkitkan orang yang mati selepas dia hancur dan bertaburan; sebenarnya Allah pasti akan membangkitkan mereka, (wa'dan 'alayhi haqqan walakinna akthara n-nasi la ya'lamuna), iaitu kebanyakan manusia tidak mengetahui kekuasaan Allah atas kebangkitan, lalu mereka mengingkarinya."
+    "Dan orang-orang musyrik ini bersumpah dengan nama Allah dengan sumpah yang bersungguh-sungguh bahawa Allah tidak akan membangkitkan orang yang mati selepas dia hancur dan bertaburan; sebenarnya Allah pasti akan membangkitkan mereka, sebagai janji atas-Nya yang “tetap benar; tetapi kebanyakan manusia tidak mengetahui” [an-Nahl 16:38, terjemahan makna Basmeih] kekuasaan Allah atas kebangkitan, lalu mereka mengingkarinya."
    ],
    "backSentences": [
-    "And these polytheists swore by Allah their strongest oaths that Allah will not raise whoever dies after he has decayed and been scattered; rather Allah will certainly raise them, (wa'dan 'alayhi haqqan walakinna akthara n-nasi la ya'lamuna), that is, most people do not know Allah's power over the resurrection, and so deny it."
+    "And these polytheists swore by Allah their strongest oaths that Allah will not raise whoever dies after he has decayed and been scattered; rather Allah will certainly raise them, as a promise binding on Him that “remains true; but most people do not know” [an-Nahl 16:38, translation of the meaning, Basmeih] Allah's power over the resurrection, and so deny it."
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null,
-   "text": "Dan orang-orang musyrik ini bersumpah dengan nama Allah dengan sumpah yang bersungguh-sungguh bahawa Allah tidak akan membangkitkan orang yang mati selepas dia hancur dan bertaburan; sebenarnya Allah pasti akan membangkitkan mereka, (wa'dan 'alayhi haqqan walakinna akthara n-nasi la ya'lamuna), iaitu kebanyakan manusia tidak mengetahui kekuasaan Allah atas kebangkitan, lalu mereka mengingkarinya.",
-   "backTranslation": "And these polytheists swore by Allah their strongest oaths that Allah will not raise whoever dies after he has decayed and been scattered; rather Allah will certainly raise them, (wa'dan 'alayhi haqqan walakinna akthara n-nasi la ya'lamuna), that is, most people do not know Allah's power over the resurrection, and so deny it.",
-   "partialQuotes": [
-    {
-     "ref": "16:38",
-     "ar": "وعدًا عليه حقًا، ولكن أكثر الناس لا يعلمون"
-    }
-   ],
+   "text": "Dan orang-orang musyrik ini bersumpah dengan nama Allah dengan sumpah yang bersungguh-sungguh bahawa Allah tidak akan membangkitkan orang yang mati selepas dia hancur dan bertaburan; sebenarnya Allah pasti akan membangkitkan mereka, sebagai janji atas-Nya yang “tetap benar; tetapi kebanyakan manusia tidak mengetahui” [an-Nahl 16:38, terjemahan makna Basmeih] kekuasaan Allah atas kebangkitan, lalu mereka mengingkarinya.",
+   "backTranslation": "And these polytheists swore by Allah their strongest oaths that Allah will not raise whoever dies after he has decayed and been scattered; rather Allah will certainly raise them, as a promise binding on Him that “remains true; but most people do not know” [an-Nahl 16:38, translation of the meaning, Basmeih] Allah's power over the resurrection, and so deny it.",
    "glossaryTerms": [
     "m.allah",
     "m.bath",
     "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:38",
+     "sura": 16,
+     "aya": 38,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tetap benar; tetapi kebanyakan manusia tidak mengetahui",
+     "ar": "حَقًّا وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ",
+     "span": true
+    }
    ]
   },
   {
@@ -47967,56 +48176,70 @@
    "id": "quran:16:48",
    "ar": "أَعَمِيَ هؤلاء الكفار، فلم ينظروا إلى ما خلق الله من شيء له ظل، كالجبال والأشجار، تميل ظلالها تارة يمينًا وتارة شمالا تبعًا لحركة الشمس نهارًا والقمر ليلا كلها خاضعة لعظمة ربها وجلاله، وهي تحت تسخيره وتدبيره وقهره؟",
    "sentences": [
-    "Adakah orang-orang kafir ini buta, lalu tidak memandang (ila ma khalaqa Allahu min shay'in), iaitu sesuatu yang mempunyai bayang-bayang, seperti gunung-ganang dan pokok-pokok, bayang-bayangnya condong sekali ke kanan dan sekali ke kiri mengikut pergerakan matahari pada siang hari dan bulan pada malam hari, semuanya tunduk kepada keagungan Tuhannya dan kemuliaan-Nya, dan ia berada di bawah penundukan, pengaturan dan kekuasaan-Nya?"
+    "Adakah orang-orang kafir ini buta, lalu tidak memandang kepada “segala yang telah dijadikan oleh Allah” [an-Nahl 16:48, terjemahan makna Basmeih], iaitu sesuatu yang mempunyai bayang-bayang, seperti gunung-ganang dan pokok-pokok, bayang-bayangnya condong sekali ke kanan dan sekali ke kiri mengikut pergerakan matahari pada siang hari dan bulan pada malam hari, semuanya tunduk kepada keagungan Tuhannya dan kemuliaan-Nya, dan ia berada di bawah penundukan, pengaturan dan kekuasaan-Nya?"
    ],
-   "text": "Adakah orang-orang kafir ini buta, lalu tidak memandang (ila ma khalaqa Allahu min shay'in), iaitu sesuatu yang mempunyai bayang-bayang, seperti gunung-ganang dan pokok-pokok, bayang-bayangnya condong sekali ke kanan dan sekali ke kiri mengikut pergerakan matahari pada siang hari dan bulan pada malam hari, semuanya tunduk kepada keagungan Tuhannya dan kemuliaan-Nya, dan ia berada di bawah penundukan, pengaturan dan kekuasaan-Nya?",
+   "text": "Adakah orang-orang kafir ini buta, lalu tidak memandang kepada “segala yang telah dijadikan oleh Allah” [an-Nahl 16:48, terjemahan makna Basmeih], iaitu sesuatu yang mempunyai bayang-bayang, seperti gunung-ganang dan pokok-pokok, bayang-bayangnya condong sekali ke kanan dan sekali ke kiri mengikut pergerakan matahari pada siang hari dan bulan pada malam hari, semuanya tunduk kepada keagungan Tuhannya dan kemuliaan-Nya, dan ia berada di bawah penundukan, pengaturan dan kekuasaan-Nya?",
    "backSentences": [
-    "Are these disbelievers blind, so that they did not look (ila ma khalaqa Allahu min shay'in), that is, something that has a shadow, such as mountains and trees, whose shadows incline now to the right and now to the left following the movement of the sun by day and the moon by night, all submissive to the greatness of their Lord and His majesty, and under His subjection, ordering and overpowering?"
+    "Are these disbelievers blind, so that they did not look at “all that Allah has made” [an-Nahl 16:48, translation of the meaning, Basmeih], that is, something that has a shadow, such as mountains and trees, whose shadows incline now to the right and now to the left following the movement of the sun by day and the moon by night, all submissive to the greatness of their Lord and His majesty, and under His subjection, ordering and overpowering?"
    ],
-   "backTranslation": "Are these disbelievers blind, so that they did not look (ila ma khalaqa Allahu min shay'in), that is, something that has a shadow, such as mountains and trees, whose shadows incline now to the right and now to the left following the movement of the sun by day and the moon by night, all submissive to the greatness of their Lord and His majesty, and under His subjection, ordering and overpowering?",
+   "backTranslation": "Are these disbelievers blind, so that they did not look at “all that Allah has made” [an-Nahl 16:48, translation of the meaning, Basmeih], that is, something that has a shadow, such as mountains and trees, whose shadows incline now to the right and now to the left following the movement of the sun by day and the moon by night, all submissive to the greatness of their Lord and His majesty, and under His subjection, ordering and overpowering?",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
     "m.rabb"
    ],
-   "partialQuotes": [
-    {
-     "ref": "16:48",
-     "ar": "إلى ما خلق الله من شيء"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:48",
+     "sura": 16,
+     "aya": 48,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "segala yang telah dijadikan oleh Allah",
+     "ar": "مَا خَلَقَ اللَّهُ مِن شَيْءٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:16:49",
    "ar": "ولله وحده يسجد كل ما في السموات وما في الأرض مِن دابة، والملائكة يسجدون لله، وهم لا يستكبرون عن عبادته. وخصَّهم بالذكر بعد العموم لفَضْلهم وشرفهم وكثرة عبادتهم.",
    "sentences": [
-    "Dan hanya kepada Allah sahaja bersujud segala (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu), dan para malaikat bersujud kepada Allah, sedangkan mereka tidak menyombongkan diri daripada menyembah-Nya.",
+    "Dan hanya kepada Allah sahaja bersujud “apa yang ada di langit dan yang ada di bumi, dari makhluk-makhluk yang bergerak serta malaikat” [an-Nahl 16:49, terjemahan makna Basmeih], dan para malaikat bersujud kepada Allah, sedangkan mereka tidak menyombongkan diri daripada menyembah-Nya.",
     "Dan Dia mengkhususkan mereka dengan sebutan selepas keumuman kerana kelebihan mereka, kemuliaan mereka dan banyaknya ibadah mereka."
    ],
-   "text": "Dan hanya kepada Allah sahaja bersujud segala (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu), dan para malaikat bersujud kepada Allah, sedangkan mereka tidak menyombongkan diri daripada menyembah-Nya. Dan Dia mengkhususkan mereka dengan sebutan selepas keumuman kerana kelebihan mereka, kemuliaan mereka dan banyaknya ibadah mereka.",
+   "text": "Dan hanya kepada Allah sahaja bersujud “apa yang ada di langit dan yang ada di bumi, dari makhluk-makhluk yang bergerak serta malaikat” [an-Nahl 16:49, terjemahan makna Basmeih], dan para malaikat bersujud kepada Allah, sedangkan mereka tidak menyombongkan diri daripada menyembah-Nya. Dan Dia mengkhususkan mereka dengan sebutan selepas keumuman kerana kelebihan mereka, kemuliaan mereka dan banyaknya ibadah mereka.",
    "backSentences": [
-    "And to Allah alone prostrates all (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu), and the angels prostrate to Allah, while they are not arrogant against worshipping Him.",
+    "And to Allah alone prostrates “what is in the heavens and what is on the earth, of moving creatures, and the angels” [an-Nahl 16:49, translation of the meaning, Basmeih], and the angels prostrate to Allah, while they are not arrogant against worshipping Him.",
     "And He singled them out by mention after the general, for their excellence, their honour and the abundance of their worship."
    ],
-   "backTranslation": "And to Allah alone prostrates all (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu), and the angels prostrate to Allah, while they are not arrogant against worshipping Him. And He singled them out by mention after the general, for their excellence, their honour and the abundance of their worship.",
+   "backTranslation": "And to Allah alone prostrates “what is in the heavens and what is on the earth, of moving creatures, and the angels” [an-Nahl 16:49, translation of the meaning, Basmeih], and the angels prostrate to Allah, while they are not arrogant against worshipping Him. And He singled them out by mention after the general, for their excellence, their honour and the abundance of their worship.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah"
    ],
-   "partialQuotes": [
-    {
-     "ref": "16:49",
-     "ar": "ما في السموات وما في الأرض مِن دابة، والملائكة"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:49",
+     "sura": 16,
+     "aya": 49,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "apa yang ada di langit dan yang ada di bumi, dari makhluk-makhluk yang bergerak serta malaikat",
+     "ar": "مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مِن دَابَّةٍ وَالْمَلَائِكَةُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:16:50",
@@ -48602,27 +48825,34 @@
    "ar": "ولله سبحانه وتعالى عِلْمُ ما غاب في السموات والأرض، وما شأن القيامة في سرعة مجيئها إلا كنظرة سريعة بالبصر، بل هو أسرع من ذلك. إن الله على كل شيء قدير.",
    "sentences": [
     "Dan bagi Allah Subhanahu wa Ta'ala ilmu tentang apa yang ghaib di langit dan di bumi, dan urusan Hari Kiamat dalam kecepatan kedatangannya tidak lain seperti sekilas pandangan mata, bahkan lebih cepat daripada itu.",
-    "(inna Allaha 'ala kulli shay'in qadirun)."
+    "“sesungguhnya Allah Maha Kuasa atas tiap-tiap sesuatu” [an-Nahl 16:77, terjemahan makna Basmeih]."
    ],
    "backSentences": [
     "And to Allah, glorified and exalted is He, belongs the knowledge of the unseen of the heavens and the earth, and the matter of the Hour in the swiftness of its coming is nothing but like a glance of the eye, rather it is faster than that.",
-    "(inna Allaha 'ala kulli shay'in qadirun)."
+    "“indeed Allah is All-Powerful over every thing” [an-Nahl 16:77, translation of the meaning, Basmeih]."
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null,
-   "text": "Dan bagi Allah Subhanahu wa Ta'ala ilmu tentang apa yang ghaib di langit dan di bumi, dan urusan Hari Kiamat dalam kecepatan kedatangannya tidak lain seperti sekilas pandangan mata, bahkan lebih cepat daripada itu. (inna Allaha 'ala kulli shay'in qadirun).",
-   "backTranslation": "And to Allah, glorified and exalted is He, belongs the knowledge of the unseen of the heavens and the earth, and the matter of the Hour in the swiftness of its coming is nothing but like a glance of the eye, rather it is faster than that. (inna Allaha 'ala kulli shay'in qadirun).",
-   "partialQuotes": [
-    {
-     "ref": "16:77",
-     "ar": "إن الله على كل شيء قدير"
-    }
-   ],
+   "text": "Dan bagi Allah Subhanahu wa Ta'ala ilmu tentang apa yang ghaib di langit dan di bumi, dan urusan Hari Kiamat dalam kecepatan kedatangannya tidak lain seperti sekilas pandangan mata, bahkan lebih cepat daripada itu. “sesungguhnya Allah Maha Kuasa atas tiap-tiap sesuatu” [an-Nahl 16:77, terjemahan makna Basmeih].",
+   "backTranslation": "And to Allah, glorified and exalted is He, belongs the knowledge of the unseen of the heavens and the earth, and the matter of the Hour in the swiftness of its coming is nothing but like a glance of the eye, rather it is faster than that. “indeed Allah is All-Powerful over every thing” [an-Nahl 16:77, translation of the meaning, Basmeih].",
    "glossaryTerms": [
     "m.allah",
     "m.subhanahu"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:77",
+     "sura": 16,
+     "aya": 77,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sesungguhnya Allah Maha Kuasa atas tiap-tiap sesuatu",
+     "ar": "إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
    ]
   },
   {
@@ -48797,28 +49027,46 @@
    "id": "quran:16:86",
    "ar": "وإذا أبصر المشركون يوم القيامة آلهتهم التي عبدوها مع الله، قالوا: ربنا هؤلاء شركاؤنا الذين كنا نعبدهم مِن دونك، فنطقَتِ الآلهة بتكذيب مَن عبدوها، وقالت: إنكم -أيها المشركون- لَكاذبون، حين جعلتمونا شركاء لله وعبدتمونا معه، فلم نأمركم بذلك، ولا زعمنا أننا مستحقون للألوهية، فاللوم عليكم.",
    "sentences": [
-    "Dan apabila orang-orang musyrik melihat pada Hari Kiamat tuhan-tuhan mereka yang mereka sembah bersama Allah, (qalu rabbana ha'ula'i shuraka'una lladhina kunna) menyembah mereka selain Engkau, lalu tuhan-tuhan itu bersuara mendustakan orang yang menyembahnya, dan berkata: Sesungguhnya kamu, wahai orang-orang musyrik, benar-benar pendusta, apabila kamu menjadikan kami sekutu bagi Allah dan menyembah kami bersama-Nya, maka kami tidak menyuruh kamu dengan demikian, dan kami tidak mendakwa bahawa kami berhak menjadi tuhan, maka celaan itu atas kamu."
+    "Dan apabila orang-orang musyrik melihat pada Hari Kiamat tuhan-tuhan mereka yang mereka sembah bersama Allah, “mereka berkata”: “Wahai Tuhan kami, inilah dia yang kami jadikan sekutu-sekutu (bagiMu), yang kami” [an-Nahl 16:86, terjemahan makna Basmeih] sembah selain Engkau, lalu tuhan-tuhan itu bersuara mendustakan orang yang menyembahnya, dan berkata: Sesungguhnya kamu, wahai orang-orang musyrik, benar-benar pendusta, apabila kamu menjadikan kami sekutu bagi Allah dan menyembah kami bersama-Nya, maka kami tidak menyuruh kamu dengan demikian, dan kami tidak mendakwa bahawa kami berhak menjadi tuhan, maka celaan itu atas kamu."
    ],
    "backSentences": [
-    "And when the polytheists see on the Day of Resurrection their gods that they worshipped alongside Allah, (qalu rabbana ha'ula'i shuraka'una lladhina kunna) worshipping them besides You, the gods spoke, denying those who worshipped them, and said: Indeed you, O polytheists, are liars, when you made us partners to Allah and worshipped us along with Him, for we did not command you to that, nor did we claim that we deserve divinity, so the blame is upon you."
+    "And when the polytheists see on the Day of Resurrection their gods that they worshipped alongside Allah, “they said”: “Our Lord, these are the ones we made partners (to You), whom we” [an-Nahl 16:86, translation of the meaning, Basmeih] worshipped besides You, the gods spoke, denying those who worshipped them, and said: Indeed you, O polytheists, are liars, when you made us partners to Allah and worshipped us along with Him, for we did not command you to that, nor did we claim that we deserve divinity, so the blame is upon you."
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null,
-   "text": "Dan apabila orang-orang musyrik melihat pada Hari Kiamat tuhan-tuhan mereka yang mereka sembah bersama Allah, (qalu rabbana ha'ula'i shuraka'una lladhina kunna) menyembah mereka selain Engkau, lalu tuhan-tuhan itu bersuara mendustakan orang yang menyembahnya, dan berkata: Sesungguhnya kamu, wahai orang-orang musyrik, benar-benar pendusta, apabila kamu menjadikan kami sekutu bagi Allah dan menyembah kami bersama-Nya, maka kami tidak menyuruh kamu dengan demikian, dan kami tidak mendakwa bahawa kami berhak menjadi tuhan, maka celaan itu atas kamu.",
-   "backTranslation": "And when the polytheists see on the Day of Resurrection their gods that they worshipped alongside Allah, (qalu rabbana ha'ula'i shuraka'una lladhina kunna) worshipping them besides You, the gods spoke, denying those who worshipped them, and said: Indeed you, O polytheists, are liars, when you made us partners to Allah and worshipped us along with Him, for we did not command you to that, nor did we claim that we deserve divinity, so the blame is upon you.",
-   "partialQuotes": [
-    {
-     "ref": "16:86",
-     "ar": "قالوا: ربنا هؤلاء شركاؤنا الذين كنا"
-    }
-   ],
+   "text": "Dan apabila orang-orang musyrik melihat pada Hari Kiamat tuhan-tuhan mereka yang mereka sembah bersama Allah, “mereka berkata”: “Wahai Tuhan kami, inilah dia yang kami jadikan sekutu-sekutu (bagiMu), yang kami” [an-Nahl 16:86, terjemahan makna Basmeih] sembah selain Engkau, lalu tuhan-tuhan itu bersuara mendustakan orang yang menyembahnya, dan berkata: Sesungguhnya kamu, wahai orang-orang musyrik, benar-benar pendusta, apabila kamu menjadikan kami sekutu bagi Allah dan menyembah kami bersama-Nya, maka kami tidak menyuruh kamu dengan demikian, dan kami tidak mendakwa bahawa kami berhak menjadi tuhan, maka celaan itu atas kamu.",
+   "backTranslation": "And when the polytheists see on the Day of Resurrection their gods that they worshipped alongside Allah, “they said”: “Our Lord, these are the ones we made partners (to You), whom we” [an-Nahl 16:86, translation of the meaning, Basmeih] worshipped besides You, the gods spoke, denying those who worshipped them, and said: Indeed you, O polytheists, are liars, when you made us partners to Allah and worshipped us along with Him, for we did not command you to that, nor did we claim that we deserve divinity, so the blame is upon you.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
     "m.qiyamah",
     "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:86",
+     "sura": 16,
+     "aya": 86,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mereka berkata",
+     "ar": "قَالُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "16:86",
+     "sura": 16,
+     "aya": 86,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wahai Tuhan kami, inilah dia yang kami jadikan sekutu-sekutu (bagiMu), yang kami",
+     "ar": "رَبَّنَا هَٰؤُلَاءِ شُرَكَاؤُنَا الَّذِينَ كُنَّا",
+     "span": true
+    }
    ]
   },
   {
@@ -48937,32 +49185,37 @@
    "id": "quran:16:92",
    "ar": "ولا ترجعوا في عهودكم، فيكون مَثَلكم مثل امرأة غزلت غَزْلا وأحكمته، ثم نقضته، تجعلون أيمانكم التي حلفتموها عند التعاهد خديعة لمن عاهدتموه، وتنقضون عهدكم إذا وجدتم جماعة أكثر مالا ومنفعة من الذين عاهدتموهم، إنما يختبركم الله بما أمركم به من الوفاء بالعهود وما نهاكم عنه مِن نقضها، وليبيِّن لكم يوم القيامة ما كنتم فيه تختلفون في الدنيا من الإيمان بالله ونبوة محمد صلى الله عليه وسلم.",
    "sentences": [
-    "Dan janganlah kamu menarik balik perjanjian kamu, sehingga kamu menjadi seperti seorang wanita yang memintal benang dan mengukuhkannya, kemudian membuka kembalinya, kamu menjadikan sumpah-sumpah kamu yang kamu bersumpah ketika berjanji sebagai tipu daya terhadap orang yang kamu berjanji dengannya, dan kamu membatalkan perjanjian kamu apabila kamu mendapati satu kumpulan yang lebih banyak harta dan manfaat daripada orang yang kamu berjanji dengan mereka; sesungguhnya Allah hanya menguji kamu dengan apa yang Dia perintahkan kepada kamu daripada menunaikan perjanjian dan apa yang Dia larang kamu daripada membatalkannya, dan supaya Dia menjelaskan (lakum yawma l-qiyamati ma kuntum fihi takhtalifuna) di dunia tentang iman kepada Allah dan kenabian Muhammad ﷺ."
+    "Dan janganlah kamu menarik balik perjanjian kamu, sehingga kamu menjadi seperti seorang wanita yang memintal benang dan mengukuhkannya, kemudian membuka kembalinya, kamu menjadikan sumpah-sumpah kamu yang kamu bersumpah ketika berjanji sebagai tipu daya terhadap orang yang kamu berjanji dengannya, dan kamu membatalkan perjanjian kamu apabila kamu mendapati satu kumpulan yang lebih banyak harta dan manfaat daripada orang yang kamu berjanji dengan mereka; sesungguhnya Allah hanya menguji kamu dengan apa yang Dia perintahkan kepada kamu daripada menunaikan perjanjian dan apa yang Dia larang kamu daripada membatalkannya, dan supaya Dia menjelaskan “kepada kamu, pada hari kiamat, apa yang kamu berselisihan padanya” [an-Nahl 16:92, terjemahan makna Basmeih] di dunia tentang iman kepada Allah dan kenabian Muhammad ﷺ."
    ],
-   "text": "Dan janganlah kamu menarik balik perjanjian kamu, sehingga kamu menjadi seperti seorang wanita yang memintal benang dan mengukuhkannya, kemudian membuka kembalinya, kamu menjadikan sumpah-sumpah kamu yang kamu bersumpah ketika berjanji sebagai tipu daya terhadap orang yang kamu berjanji dengannya, dan kamu membatalkan perjanjian kamu apabila kamu mendapati satu kumpulan yang lebih banyak harta dan manfaat daripada orang yang kamu berjanji dengan mereka; sesungguhnya Allah hanya menguji kamu dengan apa yang Dia perintahkan kepada kamu daripada menunaikan perjanjian dan apa yang Dia larang kamu daripada membatalkannya, dan supaya Dia menjelaskan (lakum yawma l-qiyamati ma kuntum fihi takhtalifuna) di dunia tentang iman kepada Allah dan kenabian Muhammad ﷺ.",
+   "text": "Dan janganlah kamu menarik balik perjanjian kamu, sehingga kamu menjadi seperti seorang wanita yang memintal benang dan mengukuhkannya, kemudian membuka kembalinya, kamu menjadikan sumpah-sumpah kamu yang kamu bersumpah ketika berjanji sebagai tipu daya terhadap orang yang kamu berjanji dengannya, dan kamu membatalkan perjanjian kamu apabila kamu mendapati satu kumpulan yang lebih banyak harta dan manfaat daripada orang yang kamu berjanji dengan mereka; sesungguhnya Allah hanya menguji kamu dengan apa yang Dia perintahkan kepada kamu daripada menunaikan perjanjian dan apa yang Dia larang kamu daripada membatalkannya, dan supaya Dia menjelaskan “kepada kamu, pada hari kiamat, apa yang kamu berselisihan padanya” [an-Nahl 16:92, terjemahan makna Basmeih] di dunia tentang iman kepada Allah dan kenabian Muhammad ﷺ.",
    "backSentences": [
-    "And do not go back on your covenants, so that you become like a woman who spun a thread and made it firm, then unravelled it, making your oaths that you swore at the covenant a deception against the one you covenanted with, and breaking your covenant when you find a group with more wealth and benefit than those you covenanted with; Allah only tests you by what He commanded you of fulfilling covenants and what He forbade you of breaking them, and so that He makes clear (lakum yawma l-qiyamati ma kuntum fihi takhtalifuna) in the world about faith in Allah and the prophethood of Muhammad ﷺ."
+    "And do not go back on your covenants, so that you become like a woman who spun a thread and made it firm, then unravelled it, making your oaths that you swore at the covenant a deception against the one you covenanted with, and breaking your covenant when you find a group with more wealth and benefit than those you covenanted with; Allah only tests you by what He commanded you of fulfilling covenants and what He forbade you of breaking them, and so that He makes clear “to you, on the Day of Resurrection, what you differed about” [an-Nahl 16:92, translation of the meaning, Basmeih] in the world about faith in Allah and the prophethood of Muhammad ﷺ."
    ],
-   "backTranslation": "And do not go back on your covenants, so that you become like a woman who spun a thread and made it firm, then unravelled it, making your oaths that you swore at the covenant a deception against the one you covenanted with, and breaking your covenant when you find a group with more wealth and benefit than those you covenanted with; Allah only tests you by what He commanded you of fulfilling covenants and what He forbade you of breaking them, and so that He makes clear (lakum yawma l-qiyamati ma kuntum fihi takhtalifuna) in the world about faith in Allah and the prophethood of Muhammad ﷺ.",
+   "backTranslation": "And do not go back on your covenants, so that you become like a woman who spun a thread and made it firm, then unravelled it, making your oaths that you swore at the covenant a deception against the one you covenanted with, and breaking your covenant when you find a group with more wealth and benefit than those you covenanted with; Allah only tests you by what He commanded you of fulfilling covenants and what He forbade you of breaking them, and so that He makes clear “to you, on the Day of Resurrection, what you differed about” [an-Nahl 16:92, translation of the meaning, Basmeih] in the world about faith in Allah and the prophethood of Muhammad ﷺ.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
     "m.iman",
+    "m.qiyamah",
     "m.saw"
-   ],
-   "termExceptions": {
-    "m.qiyamah": "inside the ayah words kept in transliteration (decision 64), not translated"
-   },
-   "partialQuotes": [
-    {
-     "ref": "16:92",
-     "ar": "لكم يوم القيامة ما كنتم فيه تختلفون"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:92",
+     "sura": 16,
+     "aya": 92,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kepada kamu, pada hari kiamat, apa yang kamu berselisihan padanya",
+     "ar": "لَكُمْ يَوْمَ الْقِيَامَةِ مَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:16:93",
@@ -49695,29 +49948,36 @@
    "ar": "ادعُ -أيها الرسول- أنت ومَنِ اتبعك إلى دين ربك وطريقه المستقيم، بالطريقة الحكيمة التي أوحاها الله إليك في الكتاب والسنة، وخاطِب الناس بالأسلوب المناسب لهم، وانصح لهم نصحًا حسنًا، يرغبهم في الخير، وينفرهم من الشر، وجادلهم بأحسن طرق المجادلة من الرفق واللين. فما عليك إلا البلاغ، وقد بلَّغْتَ، أما هدايتهم فعلى الله وحده، فهو أعلم بمن ضلَّ عن سبيله، وهو أعلم بالمهتدين.",
    "sentences": [
     "Serulah, wahai Rasul, engkau dan sesiapa yang mengikutimu kepada agama Tuhanmu dan jalan-Nya yang lurus, dengan cara yang bijaksana yang Allah wahyukan kepadamu dalam Kitab dan Sunnah, dan berbicaralah kepada manusia dengan gaya yang sesuai bagi mereka, dan nasihatilah mereka dengan nasihat yang baik, yang menggalakkan mereka kepada kebaikan dan menjauhkan mereka daripada kejahatan, dan berbahaslah dengan mereka dengan cara berbahas yang terbaik daripada kelembutan dan kelunakan.",
-    "Maka tiada ke atasmu melainkan penyampaian, dan engkau telah menyampaikan, adapun memberi petunjuk kepada mereka maka ia atas Allah semata-mata, (fahuwa a'lamu biman dalla 'an sabilihi wahuwa a'lamu bilmuhtadina)."
+    "Maka tiada ke atasmu melainkan penyampaian, dan engkau telah menyampaikan, adapun memberi petunjuk kepada mereka maka ia atas Allah semata-mata, maka “Dia lah jua yang lebih mengetahui akan orang yang sesat dari jalanNya, dan Dia lah jua yang lebih mengetahui akan orang-orang yang mendapat hidayah petunjuk” [an-Nahl 16:125, terjemahan makna Basmeih]."
    ],
-   "text": "Serulah, wahai Rasul, engkau dan sesiapa yang mengikutimu kepada agama Tuhanmu dan jalan-Nya yang lurus, dengan cara yang bijaksana yang Allah wahyukan kepadamu dalam Kitab dan Sunnah, dan berbicaralah kepada manusia dengan gaya yang sesuai bagi mereka, dan nasihatilah mereka dengan nasihat yang baik, yang menggalakkan mereka kepada kebaikan dan menjauhkan mereka daripada kejahatan, dan berbahaslah dengan mereka dengan cara berbahas yang terbaik daripada kelembutan dan kelunakan. Maka tiada ke atasmu melainkan penyampaian, dan engkau telah menyampaikan, adapun memberi petunjuk kepada mereka maka ia atas Allah semata-mata, (fahuwa a'lamu biman dalla 'an sabilihi wahuwa a'lamu bilmuhtadina).",
+   "text": "Serulah, wahai Rasul, engkau dan sesiapa yang mengikutimu kepada agama Tuhanmu dan jalan-Nya yang lurus, dengan cara yang bijaksana yang Allah wahyukan kepadamu dalam Kitab dan Sunnah, dan berbicaralah kepada manusia dengan gaya yang sesuai bagi mereka, dan nasihatilah mereka dengan nasihat yang baik, yang menggalakkan mereka kepada kebaikan dan menjauhkan mereka daripada kejahatan, dan berbahaslah dengan mereka dengan cara berbahas yang terbaik daripada kelembutan dan kelunakan. Maka tiada ke atasmu melainkan penyampaian, dan engkau telah menyampaikan, adapun memberi petunjuk kepada mereka maka ia atas Allah semata-mata, maka “Dia lah jua yang lebih mengetahui akan orang yang sesat dari jalanNya, dan Dia lah jua yang lebih mengetahui akan orang-orang yang mendapat hidayah petunjuk” [an-Nahl 16:125, terjemahan makna Basmeih].",
    "backSentences": [
     "Call, O Messenger, you and whoever follows you, to the religion of your Lord and His straight path, by the wise method that Allah revealed to you in the Book and the Sunnah, and address people in the manner suited to them, and advise them with good advice that makes them desire good and turns them away from evil, and debate with them in the best ways of debating, of gentleness and softness.",
-    "So you have only to convey, and you have conveyed; as for guiding them, it is upon Allah alone, (fahuwa a'lamu biman dalla 'an sabilihi wahuwa a'lamu bilmuhtadina)."
+    "So you have only to convey, and you have conveyed; as for guiding them, it is upon Allah alone, for “it is He alone who knows best who has strayed from His way, and it is He alone who knows best those who are guided” [an-Nahl 16:125, translation of the meaning, Basmeih]."
    ],
-   "backTranslation": "Call, O Messenger, you and whoever follows you, to the religion of your Lord and His straight path, by the wise method that Allah revealed to you in the Book and the Sunnah, and address people in the manner suited to them, and advise them with good advice that makes them desire good and turns them away from evil, and debate with them in the best ways of debating, of gentleness and softness. So you have only to convey, and you have conveyed; as for guiding them, it is upon Allah alone, (fahuwa a'lamu biman dalla 'an sabilihi wahuwa a'lamu bilmuhtadina).",
+   "backTranslation": "Call, O Messenger, you and whoever follows you, to the religion of your Lord and His straight path, by the wise method that Allah revealed to you in the Book and the Sunnah, and address people in the manner suited to them, and advise them with good advice that makes them desire good and turns them away from evil, and debate with them in the best ways of debating, of gentleness and softness. So you have only to convey, and you have conveyed; as for guiding them, it is upon Allah alone, for “it is He alone who knows best who has strayed from His way, and it is He alone who knows best those who are guided” [an-Nahl 16:125, translation of the meaning, Basmeih].",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "16:125",
-     "ar": "فهو أعلم بمن ضلَّ عن سبيله، وهو أعلم بالمهتدين"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:125",
+     "sura": 16,
+     "aya": 125,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dia lah jua yang lebih mengetahui akan orang yang sesat dari jalanNya, dan Dia lah jua yang lebih mengetahui akan orang-orang yang mendapat hidayah petunjuk",
+     "ar": "هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِ ۖ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:16:126",
@@ -50478,15 +50738,15 @@
    "id": "quran:17:33",
    "ar": "ولا تقتلوا النفس التي حرم الله قَتْلها إلا بالحق الشرعي كالقصاص أو رجم الزاني المحصن أو قتل المرتد. ومن قُتِل بغير حق شرعي فقد جعلنا لولي أمره مِن وارث أو حاكم حجة في طلب قَتْل قاتله أو الدية، ولا يصح لولي أمر المقتول أن يجاوز حدَّ الله في القصاص كأن يقتل بالواحد اثنين أو جماعة، أو يُمَثِّل بالقاتل، إن الله معين وليَّ المقتول على القاتل حتى يتمكن مِن قَتْله قصاصًا.",
    "sentences": [
-    "(wala taqtulu n-nafsa lati harrama Allahu) membunuhnya kecuali dengan alasan yang benar menurut syarak seperti kisas atau merejam penzina muhsan atau membunuh orang murtad.",
+    "“Dan janganlah kamu membunuh diri seseorang manusia yang diharamkan oleh Allah” [al-Isra' 17:33, terjemahan makna Basmeih] membunuhnya kecuali dengan alasan yang benar menurut syarak seperti kisas atau merejam penzina muhsan atau membunuh orang murtad.",
     "Dan sesiapa yang dibunuh tanpa alasan yang benar menurut syarak maka Kami telah menjadikan bagi walinya, daripada waris atau pemerintah, hujah dalam menuntut pembunuhan pembunuhnya atau diyat, dan tidak sah bagi wali orang yang dibunuh melampaui had Allah dalam kisas seperti dia membunuh dua orang atau satu kumpulan sebagai ganti seorang, atau mencincang pembunuh itu, sesungguhnya Allah membantu wali orang yang dibunuh terhadap pembunuh sehingga dia dapat membunuhnya sebagai kisas."
    ],
-   "text": "(wala taqtulu n-nafsa lati harrama Allahu) membunuhnya kecuali dengan alasan yang benar menurut syarak seperti kisas atau merejam penzina muhsan atau membunuh orang murtad. Dan sesiapa yang dibunuh tanpa alasan yang benar menurut syarak maka Kami telah menjadikan bagi walinya, daripada waris atau pemerintah, hujah dalam menuntut pembunuhan pembunuhnya atau diyat, dan tidak sah bagi wali orang yang dibunuh melampaui had Allah dalam kisas seperti dia membunuh dua orang atau satu kumpulan sebagai ganti seorang, atau mencincang pembunuh itu, sesungguhnya Allah membantu wali orang yang dibunuh terhadap pembunuh sehingga dia dapat membunuhnya sebagai kisas.",
+   "text": "“Dan janganlah kamu membunuh diri seseorang manusia yang diharamkan oleh Allah” [al-Isra' 17:33, terjemahan makna Basmeih] membunuhnya kecuali dengan alasan yang benar menurut syarak seperti kisas atau merejam penzina muhsan atau membunuh orang murtad. Dan sesiapa yang dibunuh tanpa alasan yang benar menurut syarak maka Kami telah menjadikan bagi walinya, daripada waris atau pemerintah, hujah dalam menuntut pembunuhan pembunuhnya atau diyat, dan tidak sah bagi wali orang yang dibunuh melampaui had Allah dalam kisas seperti dia membunuh dua orang atau satu kumpulan sebagai ganti seorang, atau mencincang pembunuh itu, sesungguhnya Allah membantu wali orang yang dibunuh terhadap pembunuh sehingga dia dapat membunuhnya sebagai kisas.",
    "backSentences": [
-    "(wala taqtulu n-nafsa lati harrama Allahu) to kill it except with a right recognised by the law, such as retaliation, stoning of the married adulterer, or killing the apostate.",
+    "“And do not kill a human being whom Allah has forbidden” [al-Isra' 17:33, translation of the meaning, Basmeih] to kill it except with a right recognised by the law, such as retaliation, stoning of the married adulterer, or killing the apostate.",
     "And whoever is killed without a lawful right, We have made for his guardian, of heir or ruler, a warrant in seeking the killing of his killer or the blood-money, and it is not valid for the guardian of the one killed to exceed Allah's limit in retaliation, such as killing two or a group for one, or mutilating the killer; Allah helps the guardian of the one killed against the killer until he is able to kill him in retaliation."
    ],
-   "backTranslation": "(wala taqtulu n-nafsa lati harrama Allahu) to kill it except with a right recognised by the law, such as retaliation, stoning of the married adulterer, or killing the apostate. And whoever is killed without a lawful right, We have made for his guardian, of heir or ruler, a warrant in seeking the killing of his killer or the blood-money, and it is not valid for the guardian of the one killed to exceed Allah's limit in retaliation, such as killing two or a group for one, or mutilating the killer; Allah helps the guardian of the one killed against the killer until he is able to kill him in retaliation.",
+   "backTranslation": "“And do not kill a human being whom Allah has forbidden” [al-Isra' 17:33, translation of the meaning, Basmeih] to kill it except with a right recognised by the law, such as retaliation, stoning of the married adulterer, or killing the apostate. And whoever is killed without a lawful right, We have made for his guardian, of heir or ruler, a warrant in seeking the killing of his killer or the blood-money, and it is not valid for the guardian of the one killed to exceed Allah's limit in retaliation, such as killing two or a group for one, or mutilating the killer; Allah helps the guardian of the one killed against the killer until he is able to kill him in retaliation.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -50494,10 +50754,17 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null,
-   "partialQuotes": [
+   "humanQuotes": [
     {
+     "kind": "ayah",
      "ref": "17:33",
-     "ar": "ولا تقتلوا النفس التي حرم الله"
+     "sura": 17,
+     "aya": 33,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dan janganlah kamu membunuh diri seseorang manusia yang diharamkan oleh Allah",
+     "ar": "وَلَا تَقْتُلُوا النَّفْسَ الَّتِي حَرَّمَ اللَّهُ",
+     "span": true
     }
    ]
   },
@@ -50736,15 +51003,15 @@
    "id": "quran:17:45",
    "ar": "وإذا قرأت القرآن فسمعه هؤلاء المشركون، جعلنا بينك وبين الذين لا يؤمنون بالآخرة حجابًا ساترًا يحجب عقولهم عن فَهْمِ القرآن؛ عقابًا لهم على كفرهم وإنكارهم.",
    "sentences": [
-    "Dan apabila engkau membaca al-Quran lalu orang-orang musyrik ini mendengarnya, (ja'alna baynaka wabayna ladhina la yu'minuna bil'akhirati hijaban), iaitu tabir yang menutup, yang menghalang akal mereka daripada memahami al-Quran;",
+    "Dan apabila engkau membaca al-Quran lalu orang-orang musyrik ini mendengarnya, (ja'alna baynaka wabayna ladhina la yu'minuna bil'akhirati hijaban) – Kami jadikan antaramu dengan orang-orang yang tidak beriman kepada hari akhirat itu dinding –, iaitu tabir yang menutup, yang menghalang akal mereka daripada memahami al-Quran;",
     "sebagai hukuman bagi mereka atas kekufuran dan pengingkaran mereka."
    ],
-   "text": "Dan apabila engkau membaca al-Quran lalu orang-orang musyrik ini mendengarnya, (ja'alna baynaka wabayna ladhina la yu'minuna bil'akhirati hijaban), iaitu tabir yang menutup, yang menghalang akal mereka daripada memahami al-Quran; sebagai hukuman bagi mereka atas kekufuran dan pengingkaran mereka.",
+   "text": "Dan apabila engkau membaca al-Quran lalu orang-orang musyrik ini mendengarnya, (ja'alna baynaka wabayna ladhina la yu'minuna bil'akhirati hijaban) – Kami jadikan antaramu dengan orang-orang yang tidak beriman kepada hari akhirat itu dinding –, iaitu tabir yang menutup, yang menghalang akal mereka daripada memahami al-Quran; sebagai hukuman bagi mereka atas kekufuran dan pengingkaran mereka.",
    "backSentences": [
-    "And when you recite the Quran and these polytheists hear it, (ja'alna baynaka wabayna ladhina la yu'minuna bil'akhirati hijaban), a veil that conceals, that bars their minds from understanding the Quran,",
+    "And when you recite the Quran and these polytheists hear it, (ja'alna baynaka wabayna ladhina la yu'minuna bil'akhirati hijaban) – We make between you and those who do not believe in the Hereafter a wall –, that is, a veil that conceals, that bars their minds from understanding the Quran,",
     "as punishment for them for their disbelief and denial."
    ],
-   "backTranslation": "And when you recite the Quran and these polytheists hear it, (ja'alna baynaka wabayna ladhina la yu'minuna bil'akhirati hijaban), a veil that conceals, that bars their minds from understanding the Quran, as punishment for them for their disbelief and denial.",
+   "backTranslation": "And when you recite the Quran and these polytheists hear it, (ja'alna baynaka wabayna ladhina la yu'minuna bil'akhirati hijaban) – We make between you and those who do not believe in the Hereafter a wall –, that is, a veil that conceals, that bars their minds from understanding the Quran, as punishment for them for their disbelief and denial.",
    "glossaryTerms": [
     "m.akhirah",
     "m.mushrikun",
