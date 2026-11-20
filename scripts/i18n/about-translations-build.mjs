@@ -94,7 +94,7 @@ export function parseMeaningSource(s) {
 /** The translator of each QuranEnc key and version as next holds it (data/processed/meanings*.jsonl, their first row). */
 function translators() {
   const out = new Map()
-  for (const f of ['meanings.jsonl', 'meanings-add60.jsonl', 'meanings-add158.jsonl']) {
+  for (const f of ['meanings.jsonl', 'meanings-add60.jsonl', 'meanings-add158.jsonl', 'meanings-add216.jsonl']) {
     const p = path.join(PROCESSED, f)
     if (!fs.existsSync(p)) continue
     for (const line of fs.readFileSync(p, 'utf8').split('\n')) {

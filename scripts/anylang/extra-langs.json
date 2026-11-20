@@ -108,6 +108,13 @@
     "rhg": "bn", "sat": "hi", "sd": "ur", "sg": "fr", "sk": "en", "sl": "en", "sn": "en", "snk": "fr", "st": "en", "swb": "fr",
     "ti": "am", "tk": "ru", "tmh": "fr", "tt": "ru", "uk": "en", "wo": "fr", "xh": "en", "yao": "sw", "zu": "en"
   },
+  "englishUi": {
+    "_about": "Add-on 0072-add216 §1 (Talal, 20 November 2026 16:22, «نعم»; decision 230 (أ) of 1.3): the 16 languages with a human translation of the meanings in QuranEnc whose machine interface failed the model quality test. They are listed (the picker) with the English interface: no pack, no warm-up, no on-demand route, no model call of the layer, not part of the $35 (shared/world-langs.ts isPaidWorldLang). Their religious content in the language itself where a human translation exists (QuranEnc's meanings; HadeethEnc and IslamHouse's Hisn al-Muslim where the app has them), else as any language without it. The value: the QuranEnc key the app serves for a language outside /translations/list, from the survey of add212–add213 (QuranEnc's home page, 20 November 2026; scripts/ingest/quranenc-fetch.mjs KEYS_216); null where the list itself has the language (KEYS_ADD60).",
+    "langs": {
+      "aa": null, "ak": null, "dag": "dagbani_ghatubo", "ff": null, "ilp": "iranun_sarro", "kbd": "circassian_rwwad", "ko": "korean_hamid", "lg": "luganda_foundation",
+      "ln": null, "luy": "luhya_center", "mdh": null, "mos": null, "nqo": null, "om": null, "rn": null, "yao": "yaw_silika"
+    }
+  },
   "excluded": {
     "_about": "Codes in the sources' lists that are not a language of their own, kept out of the list (no invented dialects).",
     "uzb": "IslamHouse's «الأوزبكية (اللاتينية)»: Uzbek (uz, ISO 639-1) in Latin letters, a script of the same language, not a separate language. Its IslamHouse count (133,926) is the site's whole catalogue, the answer for a code with no materials of its own."

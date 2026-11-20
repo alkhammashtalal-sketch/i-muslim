@@ -17,7 +17,7 @@ import { callLlm, llmMode, type ChatMessage } from './llm'
 import { MUYASSAR_NAME, MUYASSAR_URL } from './passage'
 import { d1Lookup, guardFreeText, logGuard } from './fatwa-guard'
 import { quotedSacredTexts } from '../../web/src/trust/sacred'
-import { isWorldLang, scriptShare, worldLang } from '../../shared/world-langs'
+import { isPaidWorldLang, isWorldLang, scriptShare, worldLang } from '../../shared/world-langs'
 import { worldEnglish } from '../../shared/world-names'
 import anylangCfg from './config/anylang.json'
 import { carriesAyah } from './anylang/content'
@@ -103,8 +103,9 @@ const TERMS: Record<string, string> = {
 }
 
 /** «اشرح لي بلغتي» is offered in the 32 (add-on 0072-add178 §3.8: «يعملان بلغته») and in every listed world language of
- *  the any-language layer (add-on 0072-add179 §1). */
-export const explainLangOk = (lang: unknown): lang is string => (EXPLAIN_LANGS as readonly unknown[]).includes(lang) || isWorldLang(lang)
+ *  the any-language layer (add-on 0072-add179 §1) but the 16 with the English interface (add-on 0072-add216 §1: no
+ *  model writes in a language whose machine interface failed the test; they read English's). */
+export const explainLangOk = (lang: unknown): lang is string => (EXPLAIN_LANGS as readonly unknown[]).includes(lang) || isPaidWorldLang(lang)
 /** The languages whose explanation is reviewed by another model before it is shown or kept (CLAUDE.md §1 method 2): the
  *  world languages, and the eight whose method-2 glossary no speaker has reviewed yet (decision 8). */
 export const needsReview = (lang: string): boolean => isWorldLang(lang) || (METHOD2_DRAFT_LANGS as readonly string[]).includes(lang)

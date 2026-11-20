@@ -8,10 +8,12 @@
 # Not a dependency of the repository: run in a throwaway environment,
 #   python3 -m venv /tmp/ih && /tmp/ih/bin/pip install pypdf python-docx
 #   /tmp/ih/bin/python -I scripts/ingest/islamhouse-hisn-text.py data/raw/staging-1.3/islamhouse-hisn
+# Languages named after the folder (add-on 0072-add216 §1: aa ilp kbd ko lg nqo om) are the only ones read.
 import sys, os, subprocess, json, glob
 from docx import Document
 from pypdf import PdfReader
 root = sys.argv[1]
+only = set(sys.argv[2:])
 def docx_text(p):
     d = Document(p)
     body = d.element.body
@@ -33,6 +35,7 @@ def docx_text(p):
 for f in sorted(glob.glob(os.path.join(root, '*', '*'))):
     ext = f.rsplit('.', 1)[-1].lower()
     if ext not in ('pdf', 'doc', 'docx'): continue
+    if only and os.path.basename(os.path.dirname(f)) not in only: continue
     out = f + '.txt'
     if os.path.exists(out): continue
     try:

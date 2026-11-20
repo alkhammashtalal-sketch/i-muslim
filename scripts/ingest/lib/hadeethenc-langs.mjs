@@ -10,3 +10,8 @@ export const MORE = ['fa', 'ps', 'ug', 'ku', 'zh', 'ta', 'ml', 'ff', 'ja', 'vi',
 // --langs am,yo,pt,it on 6 November 2026; its other eight (tl, ta, ml, ku, th, vi, ja, az) are in MORE already.
 export const LATER = ['de', 'so', 'sw', 'ha', 'ru', 'am', 'yo', 'pt', 'it']
 export const HADEETHENC_LANGS = [...TEN, ...MORE, ...LATER]
+// ADD216: six of the 16 languages with the English interface (add-on 0072-add216 §1, decision 235 (ب) of 1.3) that
+// HadeethEnc has (Fula, the seventh, is in MORE). Fetched with --langs ak,ln,mos,om,rn,yao on 20 November 2026 and built
+// apart (hadeethenc-build.mjs --add216 → data/processed/hadith-add216.jsonl and hadith_weak-add216.jsonl), so the
+// files the other languages use stay as they are.
+export const ADD216 = ['ak', 'ln', 'mos', 'om', 'rn', 'yao']

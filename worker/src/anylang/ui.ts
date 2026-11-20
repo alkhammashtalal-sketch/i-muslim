@@ -15,7 +15,7 @@
 import cfg from '../config/anylang.json'
 import source from '../config/anylang-ui-source.json'
 import type { Env } from '../index'
-import { isWorldLang, worldLang } from '../../../shared/world-langs'
+import { isPaidWorldLang, worldLang } from '../../../shared/world-langs'
 import { worldEnglish } from '../../../shared/world-names'
 import { glossaryFor, translateReviewed, type Call } from './method2'
 import { dropPending, holdPending, refusal, takePending } from './spend'
@@ -34,7 +34,7 @@ export async function handleUi(request: Request, env: Env, url: URL): Promise<Re
   if (url.pathname !== '/api/anylang/ui' || request.method !== 'GET') return null
   const lang = url.searchParams.get('lang') ?? ''
   const part = Number(url.searchParams.get('part') ?? '0')
-  if (!isWorldLang(lang) || !Number.isInteger(part) || part < 0 || part >= UI_PARTS) return json({ error: 'bad_input' }, 400)
+  if (!isPaidWorldLang(lang) || !Number.isInteger(part) || part < 0 || part >= UI_PARTS) return json({ error: 'bad_input' }, 400)
   const head = { lang, version: UI_VERSION, part, parts: UI_PARTS }
   let row: { strings: string } | null = null
   try {

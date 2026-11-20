@@ -8,6 +8,9 @@
 // MANIFEST.json: each item's id, page, translator, publisher, the attachment's update time (IslamHouse's version mark)
 // and size, the date read and sha256. Resumable: a file already there with its size is kept.
 //   node scripts/ingest/islamhouse-hisn-fetch.mjs [--meta-only]
+// Add-on 0072-add216 §1 (decision 235 (ب) of 1.3): named items of languages outside shared/langs.ts, alone, into their
+// own manifest, so the first run's MANIFEST.json and translations-2522.json stay as they are:
+//   node scripts/ingest/islamhouse-hisn-fetch.mjs --items 886880:aa,2332:ilp,… --manifest MANIFEST-add216.json
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -18,6 +21,15 @@ const OUT = path.join(ROOT, 'data/raw/staging-1.3/islamhouse-hisn')
 const API = 'https://api3.islamhouse.com/v3/paV29H2gm56kvLPy/main'
 const UA = 'Muslim-app/1.3 (i-muslim source fetch; +https://github.com/alkhammashtalal-sketch/i-muslim)'
 const META_ONLY = process.argv.includes('--meta-only')
+const arg = (k) => (process.argv.includes(`--${k}`) ? process.argv[process.argv.indexOf(`--${k}`) + 1] : undefined)
+const ITEMS = arg('items')?.split(',').map((x) => {
+  const [id, slang] = x.split(':')
+  if (!/^\d+$/.test(id) || !/^[a-z]{2,3}$/.test(slang ?? '')) throw new Error(`--items: «${x}» is not id:lang`)
+  return { id: Number(id), slang, case: 'add216' }
+})
+const MANIFEST_NAME = arg('manifest') ?? 'MANIFEST.json'
+if (!/^MANIFEST[\w-]*\.json$/.test(MANIFEST_NAME)) throw new Error(`--manifest: «${MANIFEST_NAME}» is not MANIFEST*.json`)
+if (ITEMS && MANIFEST_NAME === 'MANIFEST.json') throw new Error('--items needs its own --manifest, so MANIFEST.json stays as it is')
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 let last = 0
 async function get(url, binary = false) {
@@ -33,9 +45,12 @@ const sha = (b) => crypto.createHash('sha256').update(b).digest('hex')
 
 fs.mkdirSync(OUT, { recursive: true })
 const ours = new Set(ALL_LANGS)
-const trBody = await get(`${API}/get-item-translations/2522/ar/json`)
-fs.writeFileSync(path.join(OUT, 'translations-2522.json'), trBody)
-const list = JSON.parse(trBody)
+let list = []
+if (!ITEMS) {
+  const trBody = await get(`${API}/get-item-translations/2522/ar/json`)
+  fs.writeFileSync(path.join(OUT, 'translations-2522.json'), trBody)
+  list = JSON.parse(trBody)
+}
 const manifest = {
   about: 'IslamHouse API v3, Hisn al-Muslim (2522) and its translations in our languages; book files outside git. Decision 15 of 1.3.',
   api: `${API}/get-item/{id}/{lang}/json`,
@@ -44,7 +59,7 @@ const manifest = {
   items: [],
 }
 // the Arabic edition with the book's numbering, read for the numbers only (the Arabic shown is HadeethEnc's)
-const wanted = [{ id: 2522, slang: 'ar', case: 'published' }, ...list.filter((x) => ours.has(x.slang) && x.slang !== 'ar')]
+const wanted = ITEMS ?? [{ id: 2522, slang: 'ar', case: 'published' }, ...list.filter((x) => ours.has(x.slang) && x.slang !== 'ar')]
 const skipName = /cover|\.psd$|\.png$|\.jpe?g$/i
 // a book file over 62 MB is a scan of the printed book (bs 196.7 MB, ur 78.6 MB): not fetched
 const MB = (s) => {
@@ -92,5 +107,5 @@ for (const x of wanted) {
   manifest.items.push(entry)
   console.log(`${x.slang} ${x.id} ${entry.files.filter((r) => r.fetched).map((r) => `${r.name} (${r.size})`).join(', ') || '(no file)'}`)
 }
-fs.writeFileSync(path.join(OUT, 'MANIFEST.json'), JSON.stringify(manifest, null, 1) + '\n')
+fs.writeFileSync(path.join(OUT, MANIFEST_NAME), JSON.stringify(manifest, null, 1) + '\n')
 console.log(`${manifest.items.length} items; ${manifest.items.flatMap((i) => i.files).filter((f) => f.fetched).length} files`)

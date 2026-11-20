@@ -12,7 +12,7 @@ import cfg from '../src/config/anylang.json'
 import limits from '../src/config/limits.json'
 import rich from '../src/config/anylang-rich.json'
 import salaf from '../../data/salaf-daily.json'
-import { LISTED_WORLD, supportOf } from '../../shared/world-langs'
+import { PAID_WORLD, supportOf } from '../../shared/world-langs'
 import { handleAdmin } from '../src/admin'
 import { handleAnylang } from '../src/anylang/routes'
 import { chunksOf, PACK_FORMAT, richMasked, sealPack, SHORT_ITEMS, type ShortItem } from '../src/anylang/pack'
@@ -30,7 +30,7 @@ import { cacheStorage } from '../../web/src/storage/device'
 import { SqliteD1 } from './d1-sqlite'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
-const LANG = LISTED_WORLD.find((l) => l.script === 'Latn')!.code
+const LANG = PAID_WORLD.find((l) => l.script === 'Latn')!.code
 const riyadhDay = () => new Date(Date.now() + 3 * 3600_000).toISOString().slice(0, 10)
 const riyadhMonth = () => riyadhDay().slice(0, 7)
 
@@ -261,7 +261,7 @@ describe('the warm-up’s units (warm.ts): resumable, idempotent', () => {
     const n = prompts.length
     expect(await contentUnit(env, LANG, 0, warmCaller(env, spentRun()), reader, SAMPLE)).toMatchObject({ did: 'none', done: true })
     expect(prompts.length).toBe(n)
-    const other = LISTED_WORLD.find((l) => l.script === 'Latn' && l.code !== LANG)!.code
+    const other = PAID_WORLD.find((l) => l.script === 'Latn' && l.code !== LANG)!.code
     say = other
     await contentUnit(env, other, 0, warmCaller(env, spentRun()), reader, SAMPLE)
     expect(prompts.slice(n).filter((p) => p.text.includes('from Arabic into English'))).toHaveLength(0)

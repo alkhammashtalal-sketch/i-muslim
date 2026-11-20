@@ -47,6 +47,8 @@ export function firstRunLanguage(tags: readonly string[] | undefined, timeZone?:
   if (inArabRegion(tags, timeZone)) return { lang: 'ar', content: 'ar' }
   // A language with the translation of the meanings alone (add-on 0072-add60 §7) opens in it too: Talal, 1 November
   // 12:31 (add-on 0072-add62 §2): «جوال بلغة من الـ28 الجديدة يفتح المعاني بترجمة لغته، والإنجليزية لمن لا ترجمة له».
+  // The seven whose meanings came with add-on 0072-add216 §1 open the same way (decision 239 (أ) of 1.3): the English
+  // interface, and the content in the language itself (its meanings, hadith and Hisn al-Muslim where they exist).
   if (isServed(code)) return { lang: 'en', content: code }
   return { lang: 'en', content: 'en' }
 }

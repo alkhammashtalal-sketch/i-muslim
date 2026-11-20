@@ -1,0 +1,19 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "ilp",
+ "meaning": {
+  "source": "quranenc",
+  "key": "iranun_sarro",
+  "version": "1.0.1",
+  "translator": "Shaykh Abdulaziz Gru Alam Saro Mentang"
+ },
+ "tafsir": {
+  "source": "footnotes",
+  "ayat": 18
+ },
+ "saadi": null,
+ "hadith": null,
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

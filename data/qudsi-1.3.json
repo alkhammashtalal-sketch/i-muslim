@@ -1,0 +1,1558 @@
+{
+ "book": "الصحيح المسند من الأحاديث القدسية",
+ "author": "مصطفى العدوي",
+ "publisher": "دار الصحابة للتراث",
+ "shamela_book": 9230,
+ "shamela_author": 1026,
+ "url": "https://shamela.ws/book/9230",
+ "source": "ج (shamela.ws), added by Talal 20 November 2026 16:30 (add-on 0072-add218 §2, decision 231)",
+ "fetched_at": "2026-11-20T13:41:56Z",
+ "m": 164,
+ "count_rule": "the book's own numbering, 1…M with no gap and no repeat (add-on 0072-add218 §2)",
+ "_about": "The list without the texts (they stay in data/processed/qudsi-1.3.json, outside git, CLAUDE.md §7). Written by scripts/ingest/qudsi-build.mjs.",
+ "rows": [
+  {
+   "n": 1,
+   "grade": "صحيح",
+   "takhrij": "(خ، م)",
+   "page_num": 7,
+   "url": "https://shamela.ws/book/9230/4",
+   "hadeethenc": {
+    "id": "65120",
+    "how": "text: 43 rare shared word 4-grams, 91% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 2,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 13,
+   "url": "https://shamela.ws/book/9230/5",
+   "hadeethenc": null
+  },
+  {
+   "n": 3,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 15,
+   "url": "https://shamela.ws/book/9230/6",
+   "hadeethenc": null
+  },
+  {
+   "n": 4,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 15,
+   "url": "https://shamela.ws/book/9230/6",
+   "hadeethenc": {
+    "id": "65285",
+    "how": "text: 168 rare shared word 4-grams, 88% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 5,
+   "grade": "صحيح",
+   "takhrij": "(م, ن)",
+   "page_num": 18,
+   "url": "https://shamela.ws/book/9230/8",
+   "hadeethenc": {
+    "id": "8899",
+    "how": "text: 92 rare shared word 4-grams, 83% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 6,
+   "grade": "حسن",
+   "takhrij": "(م)",
+   "page_num": 22,
+   "url": "https://shamela.ws/book/9230/9",
+   "hadeethenc": {
+    "id": "3342",
+    "how": "text: 15 rare shared word 4-grams, 75% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 7,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 23,
+   "url": "https://shamela.ws/book/9230/10",
+   "hadeethenc": {
+    "id": "3381",
+    "how": "text: 35 rare shared word 4-grams, 83% of the shorter text; takhrij: both name أحمد; confirmed by the review"
+   }
+  },
+  {
+   "n": 8,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 24,
+   "url": "https://shamela.ws/book/9230/11",
+   "hadeethenc": {
+    "id": "66296",
+    "how": "text: 61 rare shared word 4-grams, 90% of the shorter text; takhrij: both name البخاري; confirmed by the review"
+   }
+  },
+  {
+   "n": 9,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 25,
+   "url": "https://shamela.ws/book/9230/12",
+   "hadeethenc": {
+    "id": "8315",
+    "how": "text: 37 rare shared word 4-grams, 82% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 10,
+   "grade": "صحيح",
+   "takhrij": "(خ, م, د, ن)",
+   "page_num": 26,
+   "url": "https://shamela.ws/book/9230/13",
+   "hadeethenc": {
+    "id": "65010",
+    "how": "text: 53 rare shared word 4-grams, 85% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 11,
+   "grade": "صحيح",
+   "takhrij": "(م, ن)",
+   "page_num": 29,
+   "url": "https://shamela.ws/book/9230/14",
+   "hadeethenc": null
+  },
+  {
+   "n": 12,
+   "grade": "صحيح",
+   "takhrij": "(م, حم, جه)",
+   "page_num": 30,
+   "url": "https://shamela.ws/book/9230/15",
+   "hadeethenc": {
+    "id": "65927",
+    "how": "text: 48 rare shared word 4-grams, 92% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 13,
+   "grade": "صحيح",
+   "takhrij": "(ن, جه)",
+   "page_num": 31,
+   "url": "https://shamela.ws/book/9230/16",
+   "hadeethenc": null
+  },
+  {
+   "n": 14,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 32,
+   "url": "https://shamela.ws/book/9230/17",
+   "hadeethenc": null
+  },
+  {
+   "n": 15,
+   "grade": "صحيح ٢",
+   "takhrij": "(ت, حم, جه)",
+   "page_num": 33,
+   "url": "https://shamela.ws/book/9230/18",
+   "hadeethenc": {
+    "id": "65033",
+    "how": "text: 88 rare shared word 4-grams, 83% of the shorter text; takhrij: both name الترمذي، ابن ماجه; confirmed by the review"
+   }
+  },
+  {
+   "n": 16,
+   "grade": "صحيح.",
+   "takhrij": "(م)",
+   "page_num": 34,
+   "url": "https://shamela.ws/book/9230/19",
+   "hadeethenc": null
+  },
+  {
+   "n": 17,
+   "grade": "حسن",
+   "takhrij": "(د)",
+   "page_num": 36,
+   "url": "https://shamela.ws/book/9230/20",
+   "hadeethenc": {
+    "id": "66389",
+    "how": "text: 75 rare shared word 4-grams, 91% of the shorter text; takhrij: both name أبو داود; confirmed by the review"
+   }
+  },
+  {
+   "n": 18,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 36,
+   "url": "https://shamela.ws/book/9230/20",
+   "hadeethenc": {
+    "id": "3415",
+    "how": "review: same hadith of Jundub («من ذا الذي يتألى علي»), both Muslim; HadeethEnc adds Abu Hurayra's wording after it"
+   }
+  },
+  {
+   "n": 19,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 37,
+   "url": "https://shamela.ws/book/9230/21",
+   "hadeethenc": null
+  },
+  {
+   "n": 20,
+   "grade": "حسن",
+   "takhrij": "(حم)",
+   "page_num": 41,
+   "url": "https://shamela.ws/book/9230/22",
+   "hadeethenc": null
+  },
+  {
+   "n": 21,
+   "grade": "صحيح",
+   "takhrij": "(خ, ن)",
+   "page_num": 42,
+   "url": "https://shamela.ws/book/9230/23",
+   "hadeethenc": null
+  },
+  {
+   "n": 22,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 42,
+   "url": "https://shamela.ws/book/9230/23",
+   "hadeethenc": null
+  },
+  {
+   "n": 23,
+   "grade": "صحيح",
+   "takhrij": "(خ, م, ن)",
+   "page_num": 43,
+   "url": "https://shamela.ws/book/9230/24",
+   "hadeethenc": null
+  },
+  {
+   "n": 24,
+   "grade": "صحيح",
+   "takhrij": "(خ, م, ت, جه)",
+   "page_num": 57,
+   "url": "https://shamela.ws/book/9230/25",
+   "hadeethenc": {
+    "id": "3636",
+    "how": "text: 20 rare shared word 4-grams, 41% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 25,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 57,
+   "url": "https://shamela.ws/book/9230/25",
+   "hadeethenc": {
+    "id": "8293",
+    "how": "text: 16 rare shared word 4-grams, 80% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 26,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 58,
+   "url": "https://shamela.ws/book/9230/26",
+   "hadeethenc": null
+  },
+  {
+   "n": 27,
+   "grade": "صحيح لغيره",
+   "takhrij": "(ك)",
+   "page_num": 58,
+   "url": "https://shamela.ws/book/9230/26",
+   "hadeethenc": null
+  },
+  {
+   "n": 28,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 59,
+   "url": "https://shamela.ws/book/9230/27",
+   "hadeethenc": {
+    "id": "8272",
+    "how": "text: 100 rare shared word 4-grams, 63% of the shorter text; takhrij: both name البخاري; confirmed by the review"
+   }
+  },
+  {
+   "n": 29,
+   "grade": "صحيح",
+   "takhrij": "(حم, جه)",
+   "page_num": 61,
+   "url": "https://shamela.ws/book/9230/29",
+   "hadeethenc": {
+    "id": "5522",
+    "how": "review: same hadith of Abu Hurayra («أنا مع عبدي … وتحركت بي شفتاه»), both name Ahmad and Ibn Majah"
+   }
+  },
+  {
+   "n": 30,
+   "grade": "صححه الشيخ الألباني",
+   "takhrij": "(جه, ت, عبد, حب)",
+   "page_num": 61,
+   "url": "https://shamela.ws/book/9230/29",
+   "hadeethenc": {
+    "id": "6273",
+    "how": "review: same hadith of Abu Hurayra and Abu Saʿid («صدق عبدي لا إله إلا أنا»), both name al-Tirmidhi and Ibn Majah; HadeethEnc's wording is al-Nawawi's"
+   }
+  },
+  {
+   "n": 31,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 63,
+   "url": "https://shamela.ws/book/9230/30",
+   "hadeethenc": {
+    "id": "4817",
+    "how": "review: same hadith of Abu Hurayra («أذنب عبد ذنبا … علم أن له ربا يغفر الذنب»), al-Bukhari and Muslim in both; the wording differs a little"
+   }
+  },
+  {
+   "n": 32,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 65,
+   "url": "https://shamela.ws/book/9230/31",
+   "hadeethenc": {
+    "id": "8305",
+    "how": "review: same hadith of Abu Saʿid («لا أبرح أغوي … لا أزال أغفر لهم»), both Ahmad; the wording differs a little"
+   }
+  },
+  {
+   "n": 33,
+   "grade": "صحيح",
+   "takhrij": "(د, ت, حم)",
+   "page_num": 65,
+   "url": "https://shamela.ws/book/9230/31",
+   "hadeethenc": {
+    "id": "5271",
+    "how": "text: 81 rare shared word 4-grams, 79% of the shorter text; takhrij: both name أبو داود، الترمذي، أحمد; confirmed by the review"
+   }
+  },
+  {
+   "n": 34,
+   "grade": "صحيح البخاري",
+   "takhrij": "(خ)",
+   "page_num": 66,
+   "url": "https://shamela.ws/book/9230/32",
+   "hadeethenc": null
+  },
+  {
+   "n": 35,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 68,
+   "url": "https://shamela.ws/book/9230/33",
+   "hadeethenc": {
+    "id": "10096",
+    "how": "text: 15 rare shared word 4-grams, 44% of the shorter text; takhrij: both name البخاري; confirmed by the review"
+   }
+  },
+  {
+   "n": 36,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 68,
+   "url": "https://shamela.ws/book/9230/33",
+   "hadeethenc": {
+    "id": "6458",
+    "how": "text: 62 rare shared word 4-grams, 91% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 37,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 70,
+   "url": "https://shamela.ws/book/9230/35",
+   "hadeethenc": {
+    "id": "5544",
+    "how": "text: 75 rare shared word 4-grams, 83% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 38,
+   "grade": "حسن لغيره",
+   "takhrij": "(حم)",
+   "page_num": 72,
+   "url": "https://shamela.ws/book/9230/36",
+   "hadeethenc": null
+  },
+  {
+   "n": 39,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 74,
+   "url": "https://shamela.ws/book/9230/37",
+   "hadeethenc": null
+  },
+  {
+   "n": 40,
+   "grade": "حسن",
+   "takhrij": "(حم)",
+   "page_num": 75,
+   "url": "https://shamela.ws/book/9230/38",
+   "hadeethenc": null
+  },
+  {
+   "n": 41,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 76,
+   "url": "https://shamela.ws/book/9230/39",
+   "hadeethenc": null
+  },
+  {
+   "n": 42,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 78,
+   "url": "https://shamela.ws/book/9230/40",
+   "hadeethenc": {
+    "id": "3707",
+    "how": "text: 27 rare shared word 4-grams, 71% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 43,
+   "grade": "حسن",
+   "takhrij": "(ن)",
+   "page_num": 78,
+   "url": "https://shamela.ws/book/9230/40",
+   "hadeethenc": null
+  },
+  {
+   "n": 44,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 79,
+   "url": "https://shamela.ws/book/9230/41",
+   "hadeethenc": {
+    "id": "6337",
+    "how": "text: 66 rare shared word 4-grams, 92% of the shorter text; takhrij: both name البخاري; confirmed by the review"
+   }
+  },
+  {
+   "n": 45,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 82,
+   "url": "https://shamela.ws/book/9230/43",
+   "hadeethenc": {
+    "id": "3369",
+    "how": "text: 12 rare shared word 4-grams, 63% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 46,
+   "grade": "صحيح بمجموع طرقه",
+   "takhrij": "(حم)",
+   "page_num": 84,
+   "url": "https://shamela.ws/book/9230/44",
+   "hadeethenc": null
+  },
+  {
+   "n": 47,
+   "grade": "حسن",
+   "takhrij": "(ت)",
+   "page_num": 85,
+   "url": "https://shamela.ws/book/9230/45",
+   "hadeethenc": {
+    "id": "3508",
+    "how": "text: 9 rare shared word 4-grams, 50% of the shorter text; takhrij: both name الترمذي; confirmed by the review"
+   }
+  },
+  {
+   "n": 48,
+   "grade": "حسن",
+   "takhrij": "(د, ت, ن, حم)",
+   "page_num": 86,
+   "url": "https://shamela.ws/book/9230/46",
+   "hadeethenc": {
+    "id": "65034",
+    "how": "review: same hadith of Abu Hurayra (Gabriel sent to look at Paradise and the Fire), Abu Dawud, al-Tirmidhi and al-Nasaʾi in both"
+   }
+  },
+  {
+   "n": 49,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 89,
+   "url": "https://shamela.ws/book/9230/47",
+   "hadeethenc": {
+    "id": "10404",
+    "how": "text: 14 rare shared word 4-grams, 67% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 50,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 92,
+   "url": "https://shamela.ws/book/9230/48",
+   "hadeethenc": {
+    "id": "8343",
+    "how": "text: 34 rare shared word 4-grams, 61% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 51,
+   "grade": "إسناده صحيح",
+   "takhrij": "(حب)",
+   "page_num": 93,
+   "url": "https://shamela.ws/book/9230/49",
+   "hadeethenc": null
+  },
+  {
+   "n": 52,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 94,
+   "url": "https://shamela.ws/book/9230/50",
+   "hadeethenc": {
+    "id": "65182",
+    "how": "text: 39 rare shared word 4-grams, 57% of the shorter text; takhrij: both name البخاري; confirmed by the review"
+   }
+  },
+  {
+   "n": 53,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 96,
+   "url": "https://shamela.ws/book/9230/51",
+   "hadeethenc": {
+    "id": "10405",
+    "how": "text: 75 rare shared word 4-grams, 73% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 54,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 97,
+   "url": "https://shamela.ws/book/9230/52",
+   "hadeethenc": {
+    "id": "66391",
+    "how": "text: 78 rare shared word 4-grams, 92% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 55,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 97,
+   "url": "https://shamela.ws/book/9230/52",
+   "hadeethenc": null
+  },
+  {
+   "n": 56,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 99,
+   "url": "https://shamela.ws/book/9230/54",
+   "hadeethenc": {
+    "id": "65456",
+    "how": "text: 10 rare shared word 4-grams, 59% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 57,
+   "grade": "صَحِيحٌ",
+   "takhrij": "(ت, م)",
+   "page_num": 101,
+   "url": "https://shamela.ws/book/9230/56",
+   "hadeethenc": null
+  },
+  {
+   "n": 58,
+   "grade": "صحيح",
+   "takhrij": "(م, ن, جه)",
+   "page_num": 103,
+   "url": "https://shamela.ws/book/9230/57",
+   "hadeethenc": {
+    "id": "65882",
+    "how": "text: 90 rare shared word 4-grams, 89% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 59,
+   "grade": "موقوف صحيح",
+   "takhrij": "(حب)",
+   "page_num": 103,
+   "url": "https://shamela.ws/book/9230/57",
+   "hadeethenc": null
+  },
+  {
+   "n": 60,
+   "grade": "صحيح",
+   "takhrij": "(ن, حم, ك)",
+   "page_num": 106,
+   "url": "https://shamela.ws/book/9230/58",
+   "hadeethenc": null
+  },
+  {
+   "n": 61,
+   "grade": "صحيح",
+   "takhrij": "(خ, م, ن, جه)",
+   "page_num": 107,
+   "url": "https://shamela.ws/book/9230/59",
+   "hadeethenc": {
+    "id": "2957",
+    "how": "review: same hadith of Abu Hurayra («انتدب الله لمن خرج في سبيله»), al-Bukhari and Muslim in both"
+   }
+  },
+  {
+   "n": 62,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 108,
+   "url": "https://shamela.ws/book/9230/60",
+   "hadeethenc": null
+  },
+  {
+   "n": 63,
+   "grade": "صحيح لغيره",
+   "takhrij": "(حم, ن)",
+   "page_num": 108,
+   "url": "https://shamela.ws/book/9230/60",
+   "hadeethenc": null
+  },
+  {
+   "n": 64,
+   "grade": "حسن",
+   "takhrij": "(د, حم)",
+   "page_num": 109,
+   "url": "https://shamela.ws/book/9230/61",
+   "hadeethenc": {
+    "id": "65286",
+    "how": "text: 61 rare shared word 4-grams, 84% of the shorter text; takhrij: both name أبو داود; confirmed by the review"
+   }
+  },
+  {
+   "n": 65,
+   "grade": "صحيح لشواهده",
+   "takhrij": "(ت, جه)",
+   "page_num": 110,
+   "url": "https://shamela.ws/book/9230/62",
+   "hadeethenc": null
+  },
+  {
+   "n": 66,
+   "grade": "صحيح",
+   "takhrij": "(حم, د)",
+   "page_num": 111,
+   "url": "https://shamela.ws/book/9230/63",
+   "hadeethenc": {
+    "id": "11212",
+    "how": "review: same long hadith of al-Baraʾ (the soul at death), Abu Dawud and Ahmad in both"
+   }
+  },
+  {
+   "n": 67,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 118,
+   "url": "https://shamela.ws/book/9230/67",
+   "hadeethenc": {
+    "id": "10409",
+    "how": "text: 177 rare shared word 4-grams, 99% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 68,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 119,
+   "url": "https://shamela.ws/book/9230/68",
+   "hadeethenc": {
+    "id": "8313",
+    "how": "text: 54 rare shared word 4-grams, 72% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 69,
+   "grade": "صحيح",
+   "takhrij": "(حم, م, جه)",
+   "page_num": 122,
+   "url": "https://shamela.ws/book/9230/70",
+   "hadeethenc": null
+  },
+  {
+   "n": 70,
+   "grade": "صحيح",
+   "takhrij": "(خ, م, ن)",
+   "page_num": 123,
+   "url": "https://shamela.ws/book/9230/71",
+   "hadeethenc": {
+    "id": "65029",
+    "how": "text: 102 rare shared word 4-grams, 94% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 71,
+   "grade": "صحيح",
+   "takhrij": "(م, د)",
+   "page_num": 124,
+   "url": "https://shamela.ws/book/9230/72",
+   "hadeethenc": {
+    "id": "10413",
+    "how": "text: 150 rare shared word 4-grams, 98% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 72,
+   "grade": "صحيح",
+   "takhrij": "(م, ن)",
+   "page_num": 125,
+   "url": "https://shamela.ws/book/9230/73",
+   "hadeethenc": {
+    "id": "65168",
+    "how": "text: 70 rare shared word 4-grams, 92% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 73,
+   "grade": "صحيح",
+   "takhrij": "(خ, م, جه)",
+   "page_num": 127,
+   "url": "https://shamela.ws/book/9230/75",
+   "hadeethenc": {
+    "id": "65028",
+    "how": "text: 13 rare shared word 4-grams, 72% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 74,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 127,
+   "url": "https://shamela.ws/book/9230/75",
+   "hadeethenc": null
+  },
+  {
+   "n": 75,
+   "grade": "صحيح",
+   "takhrij": "(م, جه, ن)",
+   "page_num": 127,
+   "url": "https://shamela.ws/book/9230/75",
+   "hadeethenc": null
+  },
+  {
+   "n": 76,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 129,
+   "url": "https://shamela.ws/book/9230/77",
+   "hadeethenc": null
+  },
+  {
+   "n": 77,
+   "grade": "صحيح",
+   "takhrij": "(ت)",
+   "page_num": 130,
+   "url": "https://shamela.ws/book/9230/78",
+   "hadeethenc": {
+    "id": "65353",
+    "how": "text: 21 rare shared word 4-grams, 81% of the shorter text; takhrij: both name الترمذي; confirmed by the review"
+   }
+  },
+  {
+   "n": 78,
+   "grade": "حسن",
+   "takhrij": "(ت)",
+   "page_num": 132,
+   "url": "https://shamela.ws/book/9230/79",
+   "hadeethenc": null
+  },
+  {
+   "n": 79,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 134,
+   "url": "https://shamela.ws/book/9230/80",
+   "hadeethenc": {
+    "id": "8301",
+    "how": "text: 423 rare shared word 4-grams, 96% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 80,
+   "grade": "موقوف صحيح",
+   "takhrij": "(م, حم)",
+   "page_num": 136,
+   "url": "https://shamela.ws/book/9230/82",
+   "hadeethenc": null
+  },
+  {
+   "n": 81,
+   "grade": "حسن",
+   "takhrij": "(طب)",
+   "page_num": 138,
+   "url": "https://shamela.ws/book/9230/84",
+   "hadeethenc": null
+  },
+  {
+   "n": 82,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 139,
+   "url": "https://shamela.ws/book/9230/85",
+   "hadeethenc": null
+  },
+  {
+   "n": 83,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 141,
+   "url": "https://shamela.ws/book/9230/86",
+   "hadeethenc": null
+  },
+  {
+   "n": 84,
+   "grade": "صحيح",
+   "takhrij": "(م, د)",
+   "page_num": 142,
+   "url": "https://shamela.ws/book/9230/87",
+   "hadeethenc": null
+  },
+  {
+   "n": 85,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 144,
+   "url": "https://shamela.ws/book/9230/88",
+   "hadeethenc": null
+  },
+  {
+   "n": 86,
+   "grade": "صحيح",
+   "takhrij": "(خ, ت, جه)",
+   "page_num": 146,
+   "url": "https://shamela.ws/book/9230/90",
+   "hadeethenc": {
+    "id": "65269",
+    "how": "text: 50 rare shared word 4-grams, 83% of the shorter text; takhrij: both name البخاري; confirmed by the review"
+   }
+  },
+  {
+   "n": 87,
+   "grade": "صحيح",
+   "takhrij": "(م, حم)",
+   "page_num": 146,
+   "url": "https://shamela.ws/book/9230/90",
+   "hadeethenc": {
+    "id": "6462",
+    "how": "text: 14 rare shared word 4-grams, 67% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 88,
+   "grade": "حسن",
+   "takhrij": "(ك)",
+   "page_num": 147,
+   "url": "https://shamela.ws/book/9230/91",
+   "hadeethenc": null
+  },
+  {
+   "n": 89,
+   "grade": "حسن",
+   "takhrij": "(طب)",
+   "page_num": 148,
+   "url": "https://shamela.ws/book/9230/92",
+   "hadeethenc": null
+  },
+  {
+   "n": 90,
+   "grade": "صحيح",
+   "takhrij": "(يع)",
+   "page_num": 149,
+   "url": "https://shamela.ws/book/9230/93",
+   "hadeethenc": null
+  },
+  {
+   "n": 91,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 150,
+   "url": "https://shamela.ws/book/9230/94",
+   "hadeethenc": null
+  },
+  {
+   "n": 92,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 150,
+   "url": "https://shamela.ws/book/9230/94",
+   "hadeethenc": {
+    "id": "3337",
+    "how": "text: 62 rare shared word 4-grams, 71% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 93,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 151,
+   "url": "https://shamela.ws/book/9230/95",
+   "hadeethenc": {
+    "id": "5457",
+    "how": "text: 50 rare shared word 4-grams, 66% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 94,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 153,
+   "url": "https://shamela.ws/book/9230/97",
+   "hadeethenc": null
+  },
+  {
+   "n": 95,
+   "grade": "صحيح",
+   "takhrij": "(حم, حب)",
+   "page_num": 154,
+   "url": "https://shamela.ws/book/9230/98",
+   "hadeethenc": null
+  },
+  {
+   "n": 96,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 155,
+   "url": "https://shamela.ws/book/9230/99",
+   "hadeethenc": null
+  },
+  {
+   "n": 97,
+   "grade": "حسن",
+   "takhrij": "(حم)",
+   "page_num": 156,
+   "url": "https://shamela.ws/book/9230/100",
+   "hadeethenc": null
+  },
+  {
+   "n": 98,
+   "grade": "صحيح",
+   "takhrij": "(خ, م, د)",
+   "page_num": 157,
+   "url": "https://shamela.ws/book/9230/101",
+   "hadeethenc": null
+  },
+  {
+   "n": 99,
+   "grade": "صحيح",
+   "takhrij": "(م, خ)",
+   "page_num": 159,
+   "url": "https://shamela.ws/book/9230/103",
+   "hadeethenc": {
+    "id": "66314",
+    "how": "text: 126 rare shared word 4-grams, 80% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 100,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 165,
+   "url": "https://shamela.ws/book/9230/106",
+   "hadeethenc": {
+    "id": "8288",
+    "how": "text: 22 rare shared word 4-grams, 88% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 101,
+   "grade": "حسن لغيره",
+   "takhrij": "(حب)",
+   "page_num": 166,
+   "url": "https://shamela.ws/book/9230/107",
+   "hadeethenc": null
+  },
+  {
+   "n": 102,
+   "grade": "صحيح لغيره",
+   "takhrij": "(حب)",
+   "page_num": 166,
+   "url": "https://shamela.ws/book/9230/107",
+   "hadeethenc": null
+  },
+  {
+   "n": 103,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 167,
+   "url": "https://shamela.ws/book/9230/108",
+   "hadeethenc": {
+    "id": "3546",
+    "how": "text: 11 rare shared word 4-grams, 61% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 104,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 170,
+   "url": "https://shamela.ws/book/9230/109",
+   "hadeethenc": {
+    "id": "3162",
+    "how": "text: 15 rare shared word 4-grams, 79% of the shorter text; takhrij: both name البخاري; confirmed by the review"
+   }
+  },
+  {
+   "n": 105,
+   "grade": "حسن",
+   "takhrij": "(حم)",
+   "page_num": 170,
+   "url": "https://shamela.ws/book/9230/109",
+   "hadeethenc": null
+  },
+  {
+   "n": 106,
+   "grade": "حسن",
+   "takhrij": "(جه)",
+   "page_num": 171,
+   "url": "https://shamela.ws/book/9230/110",
+   "hadeethenc": null
+  },
+  {
+   "n": 107,
+   "grade": "حسنه الشيخ الألباني",
+   "takhrij": "(ت, حب)",
+   "page_num": 172,
+   "url": "https://shamela.ws/book/9230/111",
+   "hadeethenc": null
+  },
+  {
+   "n": 108,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 173,
+   "url": "https://shamela.ws/book/9230/112",
+   "hadeethenc": {
+    "id": "5805",
+    "how": "text: 7 rare shared word 4-grams, 58% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 109,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 174,
+   "url": "https://shamela.ws/book/9230/113",
+   "hadeethenc": null
+  },
+  {
+   "n": 110,
+   "grade": "حسن",
+   "takhrij": "(حم)",
+   "page_num": 175,
+   "url": "https://shamela.ws/book/9230/114",
+   "hadeethenc": null
+  },
+  {
+   "n": 111,
+   "grade": "حسن",
+   "takhrij": "(جه, حم)",
+   "page_num": 175,
+   "url": "https://shamela.ws/book/9230/114",
+   "hadeethenc": null
+  },
+  {
+   "n": 112,
+   "grade": "صحيح",
+   "takhrij": "(حب, حم)",
+   "page_num": 177,
+   "url": "https://shamela.ws/book/9230/116",
+   "hadeethenc": null
+  },
+  {
+   "n": 113,
+   "grade": "صحيح",
+   "takhrij": "(خ, م, ت, جه, ن)",
+   "page_num": 178,
+   "url": "https://shamela.ws/book/9230/117",
+   "hadeethenc": {
+    "id": "10412",
+    "how": "text: 24 rare shared word 4-grams, 86% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 114,
+   "grade": "حسن",
+   "takhrij": "(حم, د)",
+   "page_num": 178,
+   "url": "https://shamela.ws/book/9230/117",
+   "hadeethenc": null
+  },
+  {
+   "n": 115,
+   "grade": "صحيح",
+   "takhrij": "(ن)",
+   "page_num": 180,
+   "url": "https://shamela.ws/book/9230/119",
+   "hadeethenc": null
+  },
+  {
+   "n": 116,
+   "grade": "صحيح",
+   "takhrij": "(د, ن)",
+   "page_num": 180,
+   "url": "https://shamela.ws/book/9230/119",
+   "hadeethenc": {
+    "id": "65390",
+    "how": "text: 16 rare shared word 4-grams, 47% of the shorter text; takhrij: both name أبو داود، النسائي; confirmed by the review"
+   }
+  },
+  {
+   "n": 117,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 181,
+   "url": "https://shamela.ws/book/9230/120",
+   "hadeethenc": {
+    "id": "65392",
+    "how": "text: 31 rare shared word 4-grams, 89% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 118,
+   "grade": "صحيح",
+   "takhrij": "(جه, حم)",
+   "page_num": 183,
+   "url": "https://shamela.ws/book/9230/122",
+   "hadeethenc": {
+    "id": "65412",
+    "how": "text: 45 rare shared word 4-grams, 94% of the shorter text; takhrij: both name ابن ماجه; confirmed by the review"
+   }
+  },
+  {
+   "n": 119,
+   "grade": "صحيح",
+   "takhrij": "(حم, د, حب)",
+   "page_num": 185,
+   "url": "https://shamela.ws/book/9230/123",
+   "hadeethenc": null
+  },
+  {
+   "n": 120,
+   "grade": "حسن",
+   "takhrij": "(ك)",
+   "page_num": 187,
+   "url": "https://shamela.ws/book/9230/124",
+   "hadeethenc": null
+  },
+  {
+   "n": 121,
+   "grade": "إسناده حسن",
+   "takhrij": "(حم)",
+   "page_num": 189,
+   "url": "https://shamela.ws/book/9230/125",
+   "hadeethenc": null
+  },
+  {
+   "n": 122,
+   "grade": "إسناده صحيح",
+   "takhrij": "(أبو نعيم)",
+   "page_num": 190,
+   "url": "https://shamela.ws/book/9230/126",
+   "hadeethenc": null
+  },
+  {
+   "n": 123,
+   "grade": "صحيح لغيره",
+   "takhrij": "(د, حم)",
+   "page_num": 192,
+   "url": "https://shamela.ws/book/9230/127",
+   "hadeethenc": {
+    "id": "5979",
+    "how": "text: 16 rare shared word 4-grams, 59% of the shorter text; takhrij: both name أبو داود، أحمد; confirmed by the review"
+   }
+  },
+  {
+   "n": 124,
+   "grade": "صحيح لغيره",
+   "takhrij": "(حب, ك, عا)",
+   "page_num": 194,
+   "url": "https://shamela.ws/book/9230/128",
+   "hadeethenc": {
+    "id": "65192",
+    "how": "review: same hadith of Abu Hurayra (Adam's sneeze and «السلام عليكم»), the same words; al-ʿAdawi cites Ibn Hibban, al-Hakim and Ibn Abi ʿAsim, HadeethEnc al-Tirmidhi: no collection in common"
+   }
+  },
+  {
+   "n": 125,
+   "grade": "صحيح",
+   "takhrij": "(حب)",
+   "page_num": 199,
+   "url": "https://shamela.ws/book/9230/129",
+   "hadeethenc": null
+  },
+  {
+   "n": 126,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 201,
+   "url": "https://shamela.ws/book/9230/130",
+   "hadeethenc": {
+    "id": "3556",
+    "how": "text: 20 rare shared word 4-grams, 59% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 127,
+   "grade": "صحيح",
+   "takhrij": "(م, خ)",
+   "page_num": 203,
+   "url": "https://shamela.ws/book/9230/132",
+   "hadeethenc": null
+  },
+  {
+   "n": 128,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 205,
+   "url": "https://shamela.ws/book/9230/134",
+   "hadeethenc": {
+    "id": "8304",
+    "how": "text: 39 rare shared word 4-grams, 43% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 129,
+   "grade": "صحيح",
+   "takhrij": "(م, خ)",
+   "page_num": 209,
+   "url": "https://shamela.ws/book/9230/136",
+   "hadeethenc": null
+  },
+  {
+   "n": 130,
+   "grade": "صحيح",
+   "takhrij": "(خ, ن)",
+   "page_num": 212,
+   "url": "https://shamela.ws/book/9230/138",
+   "hadeethenc": {
+    "id": "5774",
+    "how": "review: same hadith of Abu Hurayra (Ayyub and the golden locusts), both al-Bukhari"
+   }
+  },
+  {
+   "n": 131,
+   "grade": "إسناده صحيح",
+   "takhrij": "(حم, ن)",
+   "page_num": 217,
+   "url": "https://shamela.ws/book/9230/139",
+   "hadeethenc": null
+  },
+  {
+   "n": 132,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 220,
+   "url": "https://shamela.ws/book/9230/141",
+   "hadeethenc": null
+  },
+  {
+   "n": 133,
+   "grade": "حسن لغيره",
+   "takhrij": "(حم, هق, يع)",
+   "page_num": 223,
+   "url": "https://shamela.ws/book/9230/143",
+   "hadeethenc": {
+    "id": "11245",
+    "how": "review: same hadith of ʿAbd al-Rahman ibn ʿAwf (the long prostration), both Ahmad"
+   }
+  },
+  {
+   "n": 134,
+   "grade": "حسن",
+   "takhrij": "(جه, حب)",
+   "page_num": 225,
+   "url": "https://shamela.ws/book/9230/144",
+   "hadeethenc": null
+  },
+  {
+   "n": 135,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 226,
+   "url": "https://shamela.ws/book/9230/145",
+   "hadeethenc": {
+    "id": "65099",
+    "how": "text: 75 rare shared word 4-grams, 90% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 136,
+   "grade": "صحيح",
+   "takhrij": "(ت)",
+   "page_num": 230,
+   "url": "https://shamela.ws/book/9230/147",
+   "hadeethenc": {
+    "id": "6332",
+    "how": "text: 150 rare shared word 4-grams, 85% of the shorter text; takhrij: both name الترمذي; confirmed by the review"
+   }
+  },
+  {
+   "n": 137,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 232,
+   "url": "https://shamela.ws/book/9230/149",
+   "hadeethenc": {
+    "id": "8284",
+    "how": "text: 23 rare shared word 4-grams, 43% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 138,
+   "grade": "صحيح",
+   "takhrij": "(خ, ن)",
+   "page_num": 234,
+   "url": "https://shamela.ws/book/9230/150",
+   "hadeethenc": {
+    "id": "6327",
+    "how": "text: 45 rare shared word 4-grams, 90% of the shorter text; takhrij: both name البخاري; confirmed by the review"
+   }
+  },
+  {
+   "n": 139,
+   "grade": "صحيح",
+   "takhrij": "(م, د, ن)",
+   "page_num": 236,
+   "url": "https://shamela.ws/book/9230/151",
+   "hadeethenc": {
+    "id": "66284",
+    "how": "review: same hadith of Abu Hurayra («يؤذيني ابن آدم يسب الدهر»), Muslim in both"
+   }
+  },
+  {
+   "n": 140,
+   "grade": "صحيح",
+   "takhrij": "(م, جه, د)",
+   "page_num": 240,
+   "url": "https://shamela.ws/book/9230/152",
+   "hadeethenc": {
+    "id": "6107",
+    "how": "review: same hadith («العز إزاري والكبرياء ردائي»), Muslim in both; al-ʿAdawi gives Muslim's third-person wording from Abu Saʿid and Abu Hurayra, HadeethEnc al-Bukhari's in al-Adab al-Mufrad from Abu Hurayra and says Muslim's differs a little"
+   }
+  },
+  {
+   "n": 141,
+   "grade": "صحيح",
+   "takhrij": "(م, ت, جه)",
+   "page_num": 241,
+   "url": "https://shamela.ws/book/9230/153",
+   "hadeethenc": {
+    "id": "4810",
+    "how": "text: 150 rare shared word 4-grams, 100% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 142,
+   "grade": "حسن لغيره",
+   "takhrij": "(حم, بخ, عا, ك)",
+   "page_num": 242,
+   "url": "https://shamela.ws/book/9230/154",
+   "hadeethenc": {
+    "id": "8319",
+    "how": "text: 140 rare shared word 4-grams, 95% of the shorter text; takhrij: both name أحمد; confirmed by the review"
+   }
+  },
+  {
+   "n": 143,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 245,
+   "url": "https://shamela.ws/book/9230/155",
+   "hadeethenc": null
+  },
+  {
+   "n": 144,
+   "grade": "حسن",
+   "takhrij": "(حم)",
+   "page_num": 255,
+   "url": "https://shamela.ws/book/9230/156",
+   "hadeethenc": null
+  },
+  {
+   "n": 145,
+   "grade": "حسن",
+   "takhrij": "(حم, جه, ت)",
+   "page_num": 256,
+   "url": "https://shamela.ws/book/9230/157",
+   "hadeethenc": null
+  },
+  {
+   "n": 146,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 258,
+   "url": "https://shamela.ws/book/9230/158",
+   "hadeethenc": null
+  },
+  {
+   "n": 147,
+   "grade": "حسن لغيره",
+   "takhrij": "(حم)",
+   "page_num": 259,
+   "url": "https://shamela.ws/book/9230/159",
+   "hadeethenc": null
+  },
+  {
+   "n": 148,
+   "grade": "صحيح",
+   "takhrij": "(خ)",
+   "page_num": 262,
+   "url": "https://shamela.ws/book/9230/160",
+   "hadeethenc": {
+    "id": "66068",
+    "how": "text: 14 rare shared word 4-grams, 78% of the shorter text; takhrij: both name البخاري; confirmed by the review"
+   }
+  },
+  {
+   "n": 149,
+   "grade": "صحيح",
+   "takhrij": "(ت)",
+   "page_num": 263,
+   "url": "https://shamela.ws/book/9230/161",
+   "hadeethenc": null
+  },
+  {
+   "n": 150,
+   "grade": "صحيح",
+   "takhrij": "(حب)",
+   "page_num": 264,
+   "url": "https://shamela.ws/book/9230/162",
+   "hadeethenc": null
+  },
+  {
+   "n": 151,
+   "grade": "صحيح لغيره",
+   "takhrij": "(حم)",
+   "page_num": 265,
+   "url": "https://shamela.ws/book/9230/163",
+   "hadeethenc": {
+    "id": "65318",
+    "how": "text: 79 rare shared word 4-grams, 83% of the shorter text; takhrij: both name أحمد; confirmed by the review"
+   }
+  },
+  {
+   "n": 152,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 268,
+   "url": "https://shamela.ws/book/9230/164",
+   "hadeethenc": {
+    "id": "2981",
+    "how": "text: 27 rare shared word 4-grams, 84% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 153,
+   "grade": "صحيح لما بعده",
+   "takhrij": "(ن)",
+   "page_num": 270,
+   "url": "https://shamela.ws/book/9230/165",
+   "hadeethenc": null
+  },
+  {
+   "n": 154,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 272,
+   "url": "https://shamela.ws/book/9230/166",
+   "hadeethenc": null
+  },
+  {
+   "n": 155,
+   "grade": "صحيح",
+   "takhrij": "(خ, م, د, ن, جه)",
+   "page_num": 273,
+   "url": "https://shamela.ws/book/9230/167",
+   "hadeethenc": null
+  },
+  {
+   "n": 156,
+   "grade": "صحيح",
+   "takhrij": "(أوسط)",
+   "page_num": 275,
+   "url": "https://shamela.ws/book/9230/168",
+   "hadeethenc": null
+  },
+  {
+   "n": 157,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 276,
+   "url": "https://shamela.ws/book/9230/169",
+   "hadeethenc": null
+  },
+  {
+   "n": 158,
+   "grade": "حسن",
+   "takhrij": "(حم)",
+   "page_num": 276,
+   "url": "https://shamela.ws/book/9230/169",
+   "hadeethenc": null
+  },
+  {
+   "n": 159,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 277,
+   "url": "https://shamela.ws/book/9230/170",
+   "hadeethenc": null
+  },
+  {
+   "n": 160,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 278,
+   "url": "https://shamela.ws/book/9230/171",
+   "hadeethenc": null
+  },
+  {
+   "n": 161,
+   "grade": "صحيح",
+   "takhrij": "(خ, م)",
+   "page_num": 279,
+   "url": "https://shamela.ws/book/9230/172",
+   "hadeethenc": null
+  },
+  {
+   "n": 162,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 286,
+   "url": "https://shamela.ws/book/9230/173",
+   "hadeethenc": null
+  },
+  {
+   "n": 163,
+   "grade": "صحيح",
+   "takhrij": "(م)",
+   "page_num": 287,
+   "url": "https://shamela.ws/book/9230/174",
+   "hadeethenc": {
+    "id": "6380",
+    "how": "text: 390 rare shared word 4-grams, 88% of the shorter text; takhrij: both name مسلم; confirmed by the review"
+   }
+  },
+  {
+   "n": 164,
+   "grade": "صحيح",
+   "takhrij": "(حم)",
+   "page_num": 292,
+   "url": "https://shamela.ws/book/9230/179",
+   "hadeethenc": null
+  }
+ ]
+}

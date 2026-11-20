@@ -21,6 +21,7 @@ export const CARD_IDS = [
   'shortcuts',
   'ayah',
   'hadith',
+  'qudsi',
   'mawaqif',
   'ramadan',
   'name',
@@ -49,6 +50,9 @@ const DEFAULTS: Record<CardId, { on: boolean; size: Size }> = {
   shortcuts: { on: true, size: 'compact' },
   ayah: { on: true, size: 'compact' },
   hadith: { on: true, size: 'compact' },
+  // «الحديث القدسي لليوم» (add-ons 0072-add217, 0072-add218): shown, right after «حديث اليوم», in its family; an
+  // older layout gets it at this place.
+  qudsi: { on: true, size: 'compact' },
   mawaqif: { on: true, size: 'compact' },
   ramadan: { on: true, size: 'compact' },
   name: { on: true, size: 'compact' },

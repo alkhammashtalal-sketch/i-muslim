@@ -15,7 +15,7 @@
 import cfg from '../config/anylang.json'
 import salaf from '../../../data/salaf-daily.json'
 import type { Env } from '../index'
-import { isWorldLang, worldLang } from '../../../shared/world-langs'
+import { isPaidWorldLang, worldLang } from '../../../shared/world-langs'
 import { worldEnglish } from '../../../shared/world-names'
 import { splitPassage } from '../../../web/src/trust/sacred'
 import { glossaryFor, translateReviewed } from './method2'
@@ -76,7 +76,7 @@ export async function handleText(request: Request, env: Env, url: URL): Promise<
   const kind = body?.kind
   const id = typeof body?.id === 'string' ? body.id : ''
   const lang = typeof body?.lang === 'string' ? body.lang : ''
-  if (!isKind(kind) || !ID[kind].test(id) || !isWorldLang(lang)) return json({ error: 'bad_input' }, 400)
+  if (!isKind(kind) || !ID[kind].test(id) || !isPaidWorldLang(lang)) return json({ error: 'bad_input' }, 400)
   const head = { kind, id, lang }
   let hit: { text: string } | null = null
   try {

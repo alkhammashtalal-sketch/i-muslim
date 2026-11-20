@@ -20,7 +20,7 @@ store.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'ayah', last: { sura: 
 const disp = await import('../../web/src/quran/reader-display')
 const dl = await import('../../web/src/quran/downloads')
 const { DISPLAY } = await import('../../web/src/v2/reading/display-strings')
-const { KEYS, KEYS_ADD60 } = await import('../../scripts/ingest/quranenc-fetch.mjs')
+const { KEYS, KEYS_ADD60, KEYS_216 } = await import('../../scripts/ingest/quranenc-fetch.mjs')
 const { MEANING_LANGS } = await import('../src/meaning')
 const { CLOUD_KEYS } = await import('../../web/src/storage/cloud')
 
@@ -176,9 +176,9 @@ describe('§7 the translations of the meanings', () => {
     expect(Object.keys(add).filter((c) => c in (KEYS as Record<string, string>))).toEqual([])
     expect(new Set(Object.values(add)).size).toBe(28)
   })
-  it('the picker’s second group and the first run’s exception are exactly these 28 (web/src/v2/lang/served.ts)', async () => {
+  it('the picker’s second group and the first run’s exception are exactly these 28, and the seven of add216 (web/src/v2/lang/served.ts)', async () => {
     const { MEANINGS_ONLY } = await import('../../web/src/v2/lang/served')
-    expect([...MEANINGS_ONLY].sort()).toEqual(Object.keys(KEYS_ADD60).sort())
+    expect([...MEANINGS_ONLY].sort()).toEqual([...Object.keys(KEYS_ADD60), ...Object.keys(KEYS_216)].sort())
   })
   it('the edge cache of the reader moved to a new version, so nothing cached before their rows reached D1 is served', () => {
     // r5 for these rows; r6 since the Tamil meanings were corrected to QuranEnc 1.0.4 on next (add-on 0072-add158 §1.2);
@@ -188,8 +188,10 @@ describe('§7 the translations of the meanings', () => {
   })
   it('the worker serves them (QuranEnc’s own codes, two or three letters)', () => {
     for (const c of Object.keys(KEYS_ADD60)) expect(MEANING_LANGS as readonly string[], c).toContain(c)
-    // and Russian and Italian since add-on 0072-add158 §1.6 (their Rowad keys outside /translations/list)
-    expect(MEANING_LANGS).toHaveLength(59)
+    // and Russian and Italian since add-on 0072-add158 §1.6 (their Rowad keys outside /translations/list), and the seven
+    // of add-on 0072-add216 §1 (KEYS_216, also outside the list)
+    for (const c of Object.keys(KEYS_216)) expect(MEANING_LANGS as readonly string[], c).toContain(c)
+    expect(MEANING_LANGS).toHaveLength(66)
     for (const c of MEANING_LANGS) expect(c).toMatch(/^[a-z]{2,3}$/)
     expect(read('worker/src/reader.ts')).toContain('/^\\/api\\/meanings\\/([a-z]{2,3})\\/(\\d{1,3})$/')
   })

@@ -8,7 +8,7 @@ import { MushafAyah, SuraFrameHead } from '../../quran/mushaf-ayah/MushafAyah'
 import { useUthmaniSura } from '../../quran/uthmani'
 import { ListenAyah } from '../../listen/Listen'
 import { hadithPath, navigate, quranPath } from '../../quran/route'
-import { getToday, splitIntro, type HadithPair } from '../hadith/api'
+import { getToday, splitIntro, type DayPos, type HadithPair } from '../hadith/api'
 import { getSharhM2, type SharhFile } from '../hadith/sharh-m2'
 import { SharhM2 } from '../hadith/SharhM2'
 import { HADITH } from '../hadith/strings'
@@ -34,6 +34,7 @@ import { OnceOpened, whenOnline } from '../../lazy-screens'
 import { FAST } from '../daily/strings-fasting'
 import { hijriWritten } from '../daily/format'
 import { CompactCard, isCompact, SealBook, SealQuote, useCardView } from './yourday/Card'
+import { QUDSI } from './qudsi/strings-qudsi'
 import './home.css'
 
 // The fasting day's evidence loads when first opened (its hadiths and method 2 lines; add-on 0072-add160 §ب12).
@@ -285,7 +286,8 @@ export function AyahOfDay() {
   )
 }
 
-/** «حديث اليوم» (reply 0071 §3): the hadith (a part; the whole text on its page), its grade badge and attribution. In
+/** «حديث اليوم» (reply 0071 §3): the hadith (a part; the whole text on its page), its grade badge and attribution, and
+ *  its number in its own set, «N من M2» (add-on 0072-add217 §2; the ayah of the day is not numbered). In
  *  «يومك» compact: its title and the hadith's first words (add-on 0072-add177 §0).
  *  Outside Arabic (add-on 0072-add177 §2): the Worker chooses the day's hadith among those the reader can understand in
  *  the content language; the card shows HadeethEnc's own translation under the Arabic, or, where it has none, our
@@ -297,13 +299,19 @@ export function HadithOfDay() {
   const view = useCardView()
   const hadithTitle = useId()
   const [hadith, setHadith] = useState<HadithPair | null>(null)
+  // «N من M2» (add-on 0072-add217 §2): the day's hadith's place in its own set, from the Worker; absent before it
+  const [pos, setPos] = useState<DayPos | null>(null)
   // «معناه» in the content language, read only where HadeethEnc has no row in it: undefined while it is read.
   const [m2, setM2] = useState<{ id: string; file: SharhFile | null } | null>(null)
   useEffect(() => {
     let alive = true
     // HadeethEnc's row in the content language (reply 0033 §أ1); a language it has no rows in reads the Arabic alone.
     getToday(content).then(
-      (r) => alive && setHadith(r.hadith),
+      (r) => {
+        if (!alive) return
+        setHadith(r.hadith)
+        setPos(r.pos && r.pos.n > 0 && r.pos.m >= r.pos.n ? r.pos : null)
+      },
       () => undefined,
     )
     return () => {
@@ -339,6 +347,11 @@ export function HadithOfDay() {
       <h2 className="dc-title" id={hadithTitle}>
         {s.hadithDayTitle}
       </h2>
+      {pos && (
+        <p className="dc-place dc-count" data-testid="hadith-count">
+          {fmt(QUDSI[lang].of, { n: numFmt(lang)(pos.n), m: numFmt(lang)(pos.m) })}
+        </p>
+      )}
       {/* Named by what it shows, after «صفحة الحديث» (WCAG 2.5.3): the hadith in Arabic (lang, so the reader's own
           screen reader switches to an Arabic voice), its grade and its attribution. */}
       <a className="dc-zone dc-hadith" href={hadithPath(h.id)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(h.id)))}>

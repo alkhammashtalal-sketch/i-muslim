@@ -3052,5 +3052,10 @@
   "cancel": "Kanselahin",
   "failed": "Hindi natapos ang pagbura ngayon. Pakisubukang muli.",
   "later": "Hindi ma-load ang iyong data sa pagbukas na ito, kaya magagawa ang pagbura kapag binuksan mong muli ang app."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Ḥadīth Qudsī ng araw",
+  "of": "{n} sa {m}",
+  "source": "Al-Ṣaḥīḥ al-Musnad: ang mga tunay na Ḥadīth Qudsī, ni al-ʿAdawī"
  }
 }

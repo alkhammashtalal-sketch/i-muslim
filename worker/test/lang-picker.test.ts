@@ -12,7 +12,7 @@ import { BADGES, contentDir, contentFor, deviceLang, englishName, nativeName, se
 import { BADGES as RULE_BADGES, badgesOf, hadithFull, hadithPercent } from '../../scripts/daily/served-langs-rule.mjs'
 import { highlightOrWhole, highlightWords, searchLangs } from '../../web/src/v2/lang/search'
 import { MEANING_LANGS } from '../src/meaning'
-import { KEYS_ADD60 } from '../../scripts/ingest/quranenc-fetch.mjs'
+import { KEYS_216, KEYS_ADD60 } from '../../scripts/ingest/quranenc-fetch.mjs'
 import { HADITH_LANGS } from '../src/hadith'
 import { ML } from '../../web/src/quran/api'
 
@@ -21,12 +21,14 @@ const top = (q: string, ui: 'ar' | 'en' = 'ar') => searchLangs(q, ui)[0]?.row.co
 
 describe('served languages (data/served-langs.json)', () => {
   const codes = served.langs.map((l) => l.code)
-  it('are Arabic, English and every language with a human meaning translation served by meaning.ts: 61', () => {
+  it('are Arabic, English and every language with a human meaning translation served by meaning.ts: 68', () => {
     expect(codes.slice(0, 2)).toEqual(['ar', 'en'])
     expect(new Set(codes)).toEqual(new Set(['ar', 'en', ...MEANING_LANGS]))
     // 31, and QuranEnc's 28 other languages since add-on 0072-add60 §7, the African ones among them, and Russian and
-    // Italian since add-on 0072-add158 §1.6 (their Rowad keys outside /translations/list).
-    expect(codes.length).toBe(61)
+    // Italian since add-on 0072-add158 §1.6 (their Rowad keys outside /translations/list), and the seven of add-on
+    // 0072-add216 §1 (QuranEnc's keys outside the list, for languages with the English interface).
+    expect(codes.length).toBe(68)
+    for (const c of Object.keys(KEYS_216)) expect(codes, c).toContain(c)
     for (const c of ['ru', 'it']) expect(codes, c).toContain(c)
     for (const c of ['sw', 'so', 'am', 'ha', 'yo', 'om', 'rw', 'rn', 'ln', 'aa', 'ak', 'mos', 'nqo']) expect(codes, c).toContain(c)
   })
@@ -46,7 +48,8 @@ describe('served languages (data/served-langs.json)', () => {
     expect(by('full')).toContain('ar')
     // And QuranEnc's 28 other languages (add-on 0072-add60 §7): al-Mukhtasar is in none of them.
     // Russian has none in QuranEnc; Italian's, kept since reply 0031-add14, is shown since add-on 0072-add160 §أ1.
-    expect(by('no-tafsir')).toEqual(['en', 'ms', 'ur', 'ru', ...Object.keys(KEYS_ADD60)].sort())
+    // And the seven of add-on 0072-add216 §1: none either.
+    expect(by('no-tafsir')).toEqual(['en', 'ms', 'ur', 'ru', ...Object.keys(KEYS_ADD60), ...Object.keys(KEYS_216)].sort())
     // Malay, as in the reply: no translated tafsir, and some hadiths in Arabic.
     expect(served.langs.find((l) => l.code === 'ms')?.badges).toEqual(['no-tafsir', 'some-hadith-ar'])
   })
@@ -132,12 +135,14 @@ describe('names and order', () => {
     expect(names.slice(0, 3)).toEqual(['الأذربيجانية', 'الأردية', 'الأسامية'])
   })
   it('the device language is the first served one of navigator.languages', () => {
-    expect(deviceLang(['ko-KR', 'ar-SA', 'en'])).toBe('ar')
+    expect(deviceLang(['hu-HU', 'ar-SA', 'en'])).toBe('ar')
+    // Korean is served since add-on 0072-add216 §1 (korean_hamid)
+    expect(deviceLang(['ko-KR', 'ar-SA', 'en'])).toBe('ko')
     // Italian is served since add-on 0072-add158 §1.6
     expect(deviceLang(['it-IT', 'ar-SA', 'en'])).toBe('it')
     expect(deviceLang(['zh-Hans-CN'])).toBe('zh')
     expect(deviceLang(['fil-PH'])).toBe('tl')
-    expect(deviceLang(['ko', 'el'])).toBeNull()
+    expect(deviceLang(['hu', 'el'])).toBeNull()
     expect(deviceLang(['it', 'ru'])).toBe('it')
     // German is served since add-on 0072-add60 §7 (QuranEnc's german_rwwad), with the English interface.
     expect(deviceLang(['de-DE', 'it'])).toBe('de')

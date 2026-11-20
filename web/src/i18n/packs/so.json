@@ -3003,5 +3003,10 @@
   "cancel": "Jooji",
   "failed": "Tirtiridda hadda lama dhammaystiri karo. Fadlan isku day mar kale.",
   "later": "Xogtaada lama soo gelin karin furitaankan, sidaa darteed tirtiriddu waxay suurtagal noqonaysaa marka aad abka mar kale furto."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Xadiiska Qudsiga ee maalinta",
+  "of": "{n} ka mid ah {m}",
+  "source": "Al-Saxiix al-Musnad: xadiisyada qudsiga ah ee saxda ah, al-Cadawi"
  }
 }
