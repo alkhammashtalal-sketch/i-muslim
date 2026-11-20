@@ -5587,6 +5587,1346 @@
      "reviewer": null
     }
    ]
+  },
+  {
+   "id": "name-21.sharh",
+   "n": 21,
+   "name": "البصير",
+   "items": [
+    {
+     "id": "name-21.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "البصير الذي أحاط بصره بجميع المبصرات في أقطار الأرض والسماوات، حتى أخفى ما يكون فيها فيرى دبيب النملة السوداء على الصخرة الصماء في الليلة الظلماء",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص174",
+     "url": "https://shamela.ws/book/10090/35#p4",
+     "tr": "Al-Basīr waa kan araggiisu koobay waxa la arkikaro oo dhan xagagga dhulka iyo samooyinka, ilaa xataa waxa ugu qarsoon ee ku jira, wuuna arkaa dhaqdhaqaaqa quraanjada madow ee dhagax adag ku jirta habeenka mugdiga ah",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-21.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "وأيضاً سميع بصير بمن يستحق الجزاء بحسب حكمته، والمعنى الأخير يرجع إلى حكمته",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص175",
+     "url": "https://shamela.ws/book/10090/36#p1",
+     "tr": "Kaloo wuxuu yahay As-Samīʿ Al-Basīr kan istaahila abaalmarinta siday xikmaddiisu tahay, macnaha dambena wuxuu ku noqonayaa xikmaddiisa",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-21.meaning.2",
+     "tier": "meaning",
+     "i": 2,
+     "kind": "quote",
+     "ar": "ليس كمثله شيء أي: ليس يشبهه تعالى ولا يماثله شيء من مخلوقاته، لا في ذاته، ولا في أسمائه، ولا في صفاته، ولا في أفعاله",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya11.html",
+     "tr": "«Ma jiro wax la mid ah» waa: ma shabbahdo Tacaalaa, mana la mid ah wax ka mid ah makhluuqaadkiisa, dhaatigiisa ahaan, magacyadiisa ahaan, sifooyinkiisa ahaan, iyo falimihiisa ahaan",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ma jiro wax la mid ah",
+       "source": "quran:42:11",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-21.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "البصير يرى كل شيء، مهما صغر أو خفي، في الأرض والسماوات.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Al-Basīr wuxuu arkaa wax kasta, inkasta oo uu yaraado ama qarsoomo, dhulka iyo samooyinka.",
+     "quotes": [],
+     "basis": {
+      "ar": "البصير الذي أحاط بصره بجميع المبصرات في أقطار الأرض والسماوات",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص174",
+      "url": "https://shamela.ws/book/10090/35#p4",
+      "tr": "Al-Basīr waa kan araggiisu koobay waxa la arkikaro oo dhan xagagga dhulka iyo samooyinka",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-21.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "ويرى حتى ما يجري في القلوب من حركات وخواطر.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Wuxuuna arkaa xataa waxa ka dhaca quluubta ee dhaqdhaqaaqyada iyo fikradaha.",
+     "quotes": [],
+     "basis": {
+      "ar": "ويرى خيانات الأعين، وتقلبات الأجفان، وحركات الجنان",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص174",
+      "url": "https://shamela.ws/book/10090/35#p4",
+      "tr": "Wuxuuna arkaa khiyaanooyinka indhaha, rogrogista fatahaadka, iyo dhaqdhaqaaqa qalbiga",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-21.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "وبصره لا يشبه بصر المخلوقين، فليس كمثله شيء.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Araggiisuna ma ekeeyo araggii makhluuqaadka, «Ma jiro wax la mid ah».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ma jiro wax la mid ah",
+       "source": "quran:42:11",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "basis": {
+      "ar": "ليس يشبهه تعالى ولا يماثله شيء من مخلوقاته، لا في ذاته، ولا في أسمائه، ولا في صفاته، ولا في أفعاله",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya11.html",
+      "tr": "ma shabbahdo Tacaalaa, mana la mid ah wax ka mid ah makhluuqaadkiisa, dhaatigiisa ahaan, magacyadiisa ahaan, sifooyinkiisa ahaan, iyo falimihiisa ahaan",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-21.deep.1",
+     "tier": "deep",
+     "i": 1,
+     "kind": "quote",
+     "ar": "قال تعالى: الذي يراك حين تقوم وتقلبك في الساجدين إنه هو السميع العليم",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص174",
+     "url": "https://shamela.ws/book/10090/35#p4",
+     "tr": "Wuxuu Tacaalaa yidhi: «218. Ee ku arka markaad kaceyso .» «219. Iyo gad-gaddoonkaaga dhexdood kuwa u sujuuda (Alle).» «220. Hubaal (Alle) waa wax kasta Maqlaha, wax kasta Ogsoon.»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "218. Ee ku arka markaad kaceyso .",
+       "source": "quran:26:218",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)"
+      },
+      {
+       "kind": "human",
+       "text": "219. Iyo gad-gaddoonkaaga dhexdood kuwa u sujuuda (Alle).",
+       "source": "quran:26:219",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)"
+      },
+      {
+       "kind": "human",
+       "text": "220. Hubaal (Alle) waa wax kasta Maqlaha, wax kasta Ogsoon.",
+       "source": "quran:26:220",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)"
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "Whole ayahs 26:218-220 as QuranEnc has them; 26:218 and 26:219 hold footnote marks 17 and 18 (about praying at night and with the congregation), which the ayahs themselves say."
+    },
+    {
+     "id": "name-21.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "وكثيراً ما يقرن الله بين (السميع البصير)",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص175",
+     "url": "https://shamela.ws/book/10090/36#p2",
+     "tr": "Marar badan ayay Allaah isku xidhaa (As-Samīʿ iyo Al-Basīr)",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-21.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "وهذه الآية ونحوها، دليل لمذهب أهل السنة والجماعة، من إثبات الصفات، ونفي مماثلة المخلوقات",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya11.html",
+     "tr": "Aayaddan iyo kuwa la mid ah waa caddayn ku saabsan madhhabka Ahlus-Sunnah wal-Jamaaca, oo ah xaqiijinta sifooyinka iyo ka diidmada la mid noqoshada makhluuqaadka",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-21.deep.5",
+     "tier": "deep",
+     "i": 5,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kamaalka ahaanshaheeda kuwa quruxda badan waxaa ka mid ah in aan Isaga lagu baryin mooyee iyaga, sidaas darteed wuxuu yidhi: «Ee ku barya» kaasoo ka kooban baridda cibaadada iyo baridda weydiisashada, haddaba wax kasta oo la doonayo waxaa lagu bartaa magaca ku habboon waxa la doonayo.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ee ku barya",
+       "source": "quran:7:180",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
+  },
+  {
+   "id": "name-22.sharh",
+   "n": 22,
+   "name": "التواب",
+   "items": [
+    {
+     "id": "name-22.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "التواب الذي لم يزل يتوب على التائبين، ويغفر ذنوب المنيبين فكل من تاب إلى الله توبة نصوحا تاب الله عليه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص176",
+     "url": "https://shamela.ws/book/10090/37#p1",
+     "tr": "At-Tawwāb waa kan weligiis towbad-aqbalayay kuwa towbad keena, oo dhaafayay dembiyada kuwa u noqda, haddaba ku alla kii towbad keena: «U tawbad keena Alle tawbad san», Allaah wuu ka aqbalay towbadiisa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "U tawbad keena Alle tawbad san",
+       "source": "quran:66:8",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-22.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "إنه هو التواب لمن تاب إليه وأناب. وتوبته نوعان: توفيقه أولا، ثم قبوله للتوبة إذا اجتمعت شروطها ثانيا",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
+     "tr": "«waa Tawbad Aqbalaha» kan u towbad keenay oo u noqday. Towbaddiisuna waa laba nooc: guulaynta marka hore, kaddib aqbalaaddiisa towbadda haddii shuruudaheeda la isu geeyo marka labaad",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "waa Tawbad Aqbalaha",
+       "source": "quran:2:37",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-22.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "التواب يقبل توبة كل من رجع إليه صادقًا، مهما كان ذنبه.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "At-Tawwāb wuxuu aqbalaa towbadda qof kasta oo isaga u noqda si daacad ah, inkasta oo dembigiisu yahay.",
+     "quotes": [],
+     "basis": {
+      "ar": "فكل من تاب إلى الله توبة نصوحا تاب الله عليه",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص176",
+      "url": "https://shamela.ws/book/10090/37#p1",
+      "tr": "haddaba ku alla kii towbad keena: «U tawbad keena Alle tawbad san», Allaah wuu ka aqbalay towbadiisa",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "U tawbad keena Alle tawbad san",
+        "source": "quran:66:8",
+        "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+        "span": true
+       }
+      ]
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-22.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "وهو الذي يوفّق العبد أولًا إلى التوبة، ثم يقبلها منه.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Isagu waa kan addoonka u guulaysta towbadda marka hore, kaddibna ka aqbala.",
+     "quotes": [],
+     "basis": {
+      "ar": "وتوبته نوعان: توفيقه أولا، ثم قبوله للتوبة إذا اجتمعت شروطها ثانيا",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
+      "tr": "Towbaddiisuna waa laba nooc: guulaynta marka hore, kaddib aqbalaaddiisa towbadda haddii shuruudaheeda la isu geeyo marka labaad",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-22.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "وشروط التوبة: ترك الذنب، والندم عليه، والعزم على ألا يعود، وأن يعمل بدله عملًا صالحًا.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Shuruudaha towbadda: ka tegidda dembiga, calool-xumaanta ka qabta, go'aanka inaan dib loogu noqon, iyo inuu camal wanaagsan ku beddelo.",
+     "quotes": [],
+     "basis": {
+      "ar": "فيقوم بالتوبة وشروطها من الإقلاع عن المعاصي، والندم على فعلها، والعزم على أن لا يعود إليها، وإستبدالها بعمل صالح",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص176",
+      "url": "https://shamela.ws/book/10090/37#p3",
+      "tr": "Wuxuuna fuliyaa towbadda iyo shuruudaheeda oo ah ka joojinta caasinimada, calool-xumaanta falkeeda, go'aanka inaan dib loogu noqon, iyo ku beddelka camal wanaagsan",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-22.easy.3",
+     "tier": "easy",
+     "i": 3,
+     "kind": "simple",
+     "ar": "وكان النبي صلى الله عليه وسلم يكثر الاستغفار، تعليمًا لأمته.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Nabigu (nabadgelyo iyo ducaa korkiisa ha ahaato) wuxuu badiyi jiray istighfaarka, isagoo ummaddiisa baraya.",
+     "quotes": [],
+     "basis": {
+      "ar": "على أنه صلى الله عليه وسلم كان فعله ذلك تعليمًا لأمته، وإرشادًا لهم إلى طريق الاستغفار",
+      "scholar": "",
+      "book": "موسوعة الأحاديث النبوية",
+      "ref": "شرح الحديث 65925",
+      "url": "https://hadeethenc.com/ar/browse/hadith/65925",
+      "tr": "iyadoo uu falkiisa taas (nabadgelyo iyo ducaa korkiisa ha ahaato) ku sameeyay baridda ummaddiisa, iyo hagidda iyaga jidka istighfaarka",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-22.deep.1",
+     "tier": "deep",
+     "i": 1,
+     "kind": "quote",
+     "ar": "أحدهما: أنه يوقع في قلب عبده التوبة إليه، والإنابة إليه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص176",
+     "url": "https://shamela.ws/book/10090/37#p3",
+     "tr": "Midkood: inuu qalbiga addoonkiisa ku dhigo towbadda isaga, iyo noqoshada isaga",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-22.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "والثاني: توبته على عبده بقبولها وإجابتها، ومحو الذنوب بها فإن التوبة النصوح تجب ما قبلها",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص176",
+     "url": "https://shamela.ws/book/10090/37#p4",
+     "tr": "Kan labaad: towbadiisa addoonka oo ah aqbalaaddeeda iyo ajiibideeda, iyo tirtiridda dembiyada iyada, haddaba towbadda daacadda ah waxay baabbi'isaa waxa ka horreeyay",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-22.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "فتلقى آدم أي: تلقف وتلقن، وألهمه الله من ربه كلمات وهي قوله: ربنا ظلمنا أنفسنا الآية، فاعترف بذنبه وسأل الله مغفرته",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
+     "tr": "«Aadam ka helay» waa: wuu qaatay oo wuu barteen, Allaah wuxuu ilhaamiyay «Rabbigiis ereyo», kuwaas oo ah hadalkiisa: «Rabbigayow! Waxaan dulminnay nafahayaga» aayadda, markaas wuxuu qiray dembigiisa wuxuuna weydiistay Allaah dembi-dhaafkiisa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Aadam ka helay",
+       "source": "quran:2:37",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "Rabbigiis ereyo",
+       "source": "quran:2:37",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "Rabbigayow! Waxaan dulminnay nafahayaga",
+       "source": "quran:7:23",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "2:37: the runs «فتلقى آدم» and «من ربه كلمات» are separate quotes: QuranEnc's «Aadam ka helay Rabbigiis ereyo» is one phrase, so «ka helay» falls in the first span and «Rabbigiis ereyo» is the second."
+    },
+    {
+     "id": "name-22.deep.5",
+     "tier": "deep",
+     "i": 5,
+     "kind": "quote",
+     "ar": "استحباب كثرة الاستغفار، وذلك لأنه صلى الله عليه وسلم مع كونه مغفورًا له قطعًا، كان يستغفر في المجلس الواحد مائة مرة",
+     "scholar": "",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 65925",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65925",
+     "tr": "Waxaa la jecel yahay in istighfaarka la badiyo, sababtuna waa in Nabigu (nabadgelyo iyo ducaa korkiisa ha ahaato) inkastoo si hubaal ah loo dhaafay, uu hal fadhi ku istighfaari jiray boqol jeer",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-22.deep.6",
+     "tier": "deep",
+     "i": 6,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kamaalka ahaanshaheeda kuwa quruxda badan waxaa ka mid ah in aan Isaga lagu baryin mooyee iyaga, sidaas darteed wuxuu yidhi: «Ee ku barya» kaasoo ka kooban baridda cibaadada iyo baridda weydiisashada, haddaba wax kasta oo la doonayo waxaa lagu bartaa magaca ku habboon waxa la doonayo.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ee ku barya",
+       "source": "quran:7:180",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
+  },
+  {
+   "id": "name-23.sharh",
+   "n": 23,
+   "name": "الحافظ",
+   "items": [
+    {
+     "id": "name-23.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "والمعني الثاني: من معنيي الحفيظ: أنه تعالى الحافظ لعباده من جميع ما يكرهون",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص183",
+     "url": "https://shamela.ws/book/10090/47#p2",
+     "tr": "Macnaha labaad ee Al-Hafīz: inuu Tacaalaa yahay Al-Hāfiz addoommadiisa waxa ay neceb yihiin oo dhan",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-23.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "فاللَّه خير حافظا وهو أرحم الراحمين أي: يعلم حالي، وأرجو أن يرحمني، فيحفظه ويرده علي",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya64.html",
+     "tr": "«Alle baase ah Kan u Wanaagsan ilaaliye ahaan, Isagaana u Naxariis Badan inta naxariisata» waa: wuxuu yaqaan xaaladdayda, waxaan rajaynayaa inuu ii naxariisto, markaas wuu ilaaliyaa wuuna ii celiyaa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Alle baase ah Kan u Wanaagsan ilaaliye ahaan, Isagaana u Naxariis Badan inta naxariisata",
+       "source": "quran:12:64",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-23.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "الحافظ يحفظ عباده من كل ما يكرهون.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Al-Hāfiz wuxuu addoommadiisa ka ilaaliyaa wax kasta oo ay neceb yihiin.",
+     "quotes": [],
+     "basis": {
+      "ar": "أنه تعالى الحافظ لعباده من جميع ما يكرهون",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص183",
+      "url": "https://shamela.ws/book/10090/47#p2",
+      "tr": "inuu Tacaalaa yahay Al-Hāfiz addoommadiisa waxa ay neceb yihiin oo dhan",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-23.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "ولما خاف يعقوب عليه السلام على ابنه، لم يثق بوعود أبنائه، ووثق بحفظ الله.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Marka Yaqub (nabadgelyo korkiisa ha ahaato) uu u baqay ubadkiisa, ma aamini wacdiyada wiilashiisa, wuxuuna aamiday ilaalinta Allaah.",
+     "quotes": [],
+     "basis": {
+      "ar": "فلا أثق بالتزامكم وحفظكم، وإنما أثق بالله تعالى",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya64.html",
+      "tr": "Haddaba kuma aamino ballanqaadkiinna iyo ilaalintiinna, waxaan se ku aamina Allaah (Tacaalaa)",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-23.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "ومن حفظه للخلق أن جعل للإنسان ملائكة يدفعون عنه ما يضره.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Ilaalintiisa makhluuqaadka waxaa ka mid ah inuu aadmiga u yeelay malaa'ig ka difaaca waxa waxyeelaynaya.",
+     "quotes": [],
+     "basis": {
+      "ar": "وقد وكل بالآدمي حفظة من الملائكة الكرام يحفظونه من أمر الله، أي يدفعون عنه كل ما يضره",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص183",
+      "url": "https://shamela.ws/book/10090/47#p2",
+      "tr": "Wuxuuna aadmiga u daray ilaaliyayaal ka mid ah malaa'igta karimka ah «kuwaasoo ku ilaaaliya Amarka Alle», waa: waxay ka difaacaan wax kasta oo waxyeelaynaya",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "kuwaasoo ku ilaaaliya Amarka Alle",
+        "source": "quran:13:11",
+        "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+        "span": true
+       }
+      ]
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-23.deep.1",
+     "tier": "deep",
+     "i": 1,
+     "kind": "quote",
+     "ar": "وهو أرحم الراحمين أي: هو أرحم الراحمين بي، وسيرحم كبري وضعفي ووجدي بولدي، وأرجو من الله أن يرده علي، ويجمع شملي به",
+     "scholar": "ابن كثير",
+     "book": "تفسير القرآن العظيم",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya64.html",
+     "tr": "«Isagaana u Naxariis Badan inta naxariisata» waa: isagu aniga ayuu ugu naxariis badan yahay kuwa naxariista, wuxuuna u naxariisan doonaa da'daydii weynayd, tabardarradaydii iyo murugadayda ilmahayga, waxaanan Allaah ka rajaynayaa inuu ii celiyo, oo uu ii kulmiyo isaga",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Isagaana u Naxariis Badan inta naxariisata",
+       "source": "quran:12:64",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-23.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "فهو الذي يحفظ السماوات، والأرض أن تزولا، ويحفظ الخلائق بنعمه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص183",
+     "url": "https://shamela.ws/book/10090/47#p2",
+     "tr": "Haddaba isagu waa kan ilaaliya «samooyinka iyo arlada inay ka gilgashaan», wuxuuna ilaaliyaa makhluuqaadka nicmooyinkiisa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "samooyinka iyo arlada inay ka gilgashaan",
+       "source": "quran:35:41",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-23.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "وهذا عام في دفع جميع ما يضرهم في دينهم ودنياهم فعلى حسب ما عند العبد من الإيمان تكون مدافعة الله عنه بلطفه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص184",
+     "url": "https://shamela.ws/book/10090/48#p1",
+     "tr": "Kani waa guud ka difaacidda wax kasta oo waxyeelaynaya diintooda iyo adduunkooda, haddaba sida iimaanka addoonku leeyahay ayaa Allaah ugu difaacaa isaga roonaantiisa",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-23.deep.4",
+     "tier": "deep",
+     "i": 4,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kamaalka ahaanshaheeda kuwa quruxda badan waxaa ka mid ah in aan Isaga lagu baryin mooyee iyaga, sidaas darteed wuxuu yidhi: «Ee ku barya» kaasoo ka kooban baridda cibaadada iyo baridda weydiisashada, haddaba wax kasta oo la doonayo waxaa lagu bartaa magaca ku habboon waxa la doonayo.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ee ku barya",
+       "source": "quran:7:180",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
+  },
+  {
+   "id": "name-24.sharh",
+   "n": 24,
+   "name": "الحسيب",
+   "items": [
+    {
+     "id": "name-24.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "الحسيب: هو العليم بعباده، كافي المتوكلين، المجازي لعباده بالخير والشر بحسب حكمته وعلمه بدقيق اعمالهم وجليلها",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص182",
+     "url": "https://shamela.ws/book/10090/46#p3",
+     "tr": "Al-Hasīb: waa Al-ʿAlīm addoommadiisa, kan ku filaya kuwa talo saarta, kan abaalmariya addoommadiisa khayr iyo shar siday xikmaddiisa iyo ilmigiisa yaqaanka camalladooda yaryar iyo kuwooda waaweyn u tahay",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-24.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "والحسيب بمعنى الرقيب المحاسب لعباده المتولي جزاءهم بالعدل، وبالفضل، وبمعنى الكافي عبده همومه، وغمومه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص182",
+     "url": "https://shamela.ws/book/10090/46#p4",
+     "tr": "Al-Hasīb macnihiisu waa Ar-Raqīb, kan xisaabiya addoommadiisa, oo u hanuuniya abaalmarintooda caddaalad iyo fadli, iyo macnaha kan ku filaya addoonkiisa walwalkiisa iyo murugadiisa",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-24.meaning.2",
+     "tier": "meaning",
+     "i": 2,
+     "kind": "quote",
+     "ar": "إن الله كان على كل شيء حسيبا فيحفظ على العباد أعمالهم، حسنها وسيئها، صغيرها وكبيرها، ثم يجازيهم بما اقتضاه فضله وعدله وحكمه المحمود",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya86.html",
+     "tr": "«Hubaal, Alle waa wax kasta Xisaabiye»; wuxuu u ilaaliyaa addoommada camalladooda, kuwooda wanaagsan iyo kuwooda xun, kuwooda yaryar iyo kuwooda waaweyn, kaddibna wuxuu ku abaalmariyaa siday ku habboon tahay fadligiisa, caddaaladdiisa iyo xukunkiisa la ammaanay",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Hubaal, Alle waa wax kasta Xisaabiye",
+       "source": "quran:4:86",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "4:86: the span stops before QuranEnc's bracket «(Kaafiye)» (the Sufficient), which would add the second meaning of حسيب."
+    },
+    {
+     "id": "name-24.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "الحسيب يعلم أعمال عباده صغيرها وكبيرها، ويجازيهم عليها.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Al-Hasīb wuxuu yaqaan camalka addoommadiisa, kuwooda yaryar iyo kuwooda waaweyn, wuxuuna ku abaalmariyaa.",
+     "quotes": [],
+     "basis": {
+      "ar": "المجازي لعباده بالخير والشر بحسب حكمته وعلمه بدقيق اعمالهم وجليلها",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص182",
+      "url": "https://shamela.ws/book/10090/46#p3",
+      "tr": "kan abaalmariya addoommadiisa khayr iyo shar siday xikmaddiisa iyo ilmigiisa yaqaanka camalladooda yaryar iyo kuwooda waaweyn u tahay",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-24.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "وهو أيضًا الكافي: يكفي عبده همومه وغمومه.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Isagu waa kaloo Al-Kāfī: wuxuu ku filaa addoonkiisa walwalkiisa iyo murugadiisa.",
+     "quotes": [],
+     "basis": {
+      "ar": "وبمعنى الكافي عبده همومه، وغمومه",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص182",
+      "url": "https://shamela.ws/book/10090/46#p4",
+      "tr": "iyo macnaha kan ku filaya addoonkiisa walwalkiisa iyo murugadiisa",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-24.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "ومن توكل على الله كفاه أمور دينه ودنياه.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Ku alla kii Allaah talo saarta, wuxuu ku filayaa arrimaha diintiisa iyo adduunkiisa.",
+     "quotes": [],
+     "basis": {
+      "ar": "وأخص من ذلك أنه الحسيب للمتوكلين ﴿وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ﴾ أي كافيه أمور دينه ودنياه",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص182",
+      "url": "https://shamela.ws/book/10090/46#p4",
+      "tr": "Gaar ahaan intaas wuxuu yahay Al-Hasīb kuwa talo saarta: «Qofkii talo saarta Alle wuu ku filan yahay», waa: wuu ku filayaa arrimaha diintiisa iyo adduunkiisa",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Qofkii talo saarta Alle wuu ku filan yahay",
+        "source": "quran:65:3",
+        "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+        "span": true
+       }
+      ]
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-24.deep.1",
+     "tier": "deep",
+     "i": 1,
+     "kind": "quote",
+     "ar": "أي كافيك وكافي أتباعك، فكفاية الله لعبده بحسب ما قام به في متابعة الرسول ظاهراً وباطناً، وقيامه بعبودية الله تعالى",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص182",
+     "url": "https://shamela.ws/book/10090/46#p5",
+     "tr": "waa: wuu ku filan yahay adiga iyo kuwa ku raacay, haddaba ku filnaanshaha Allaah ee addoonkiisa waa sida uu ugu taagan yahay raacitaanka Rasuulka muuqda iyo qarsoon, iyo ka dhaqankiisa addoonnimada Allaah (Tacaalaa)",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-24.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "ثم أوعد تعالى وتوعد على فعل الحسنات والسيئات بقوله: إن الله كان على كل شيء حسيبا",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya86.html",
+     "tr": "Kaddib wuxuu Tacaalaa ballan qaaday oo uu ka digay falista xasanaadka iyo xumaanta hadalkiisa: «Hubaal, Alle waa wax kasta Xisaabiye»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Hubaal, Alle waa wax kasta Xisaabiye",
+       "source": "quran:4:86",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "4:86: the span stops before QuranEnc's bracket «(Kaafiye)»."
+    },
+    {
+     "id": "name-24.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "simple",
+     "ar": "فكلما زاد العبد اتباعًا للرسول صلى الله عليه وسلم وعبادة لله، زادت كفاية الله له.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Haddaba mar kasta oo addoonku badiyo raacitaanka Rasuulka (nabadgelyo iyo ducaa korkiisa ha ahaato) iyo cibaadada Allaah, waxay kordhisaa ku filnaanshaha Allaah ee uu u leeyahay.",
+     "quotes": [],
+     "basis": {
+      "ar": "فكفاية الله لعبده بحسب ما قام به في متابعة الرسول ظاهراً وباطناً، وقيامه بعبودية الله تعالى",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص182",
+      "url": "https://shamela.ws/book/10090/46#p5",
+      "tr": "Haddaba ku filnaanshaha Allaah ee addoonkiisa waa sida uu ugu taagan yahay raacitaanka Rasuulka muuqda iyo qarsoon, iyo ka dhaqankiisa addoonnimada Allaah (Tacaalaa)",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-24.deep.4",
+     "tier": "deep",
+     "i": 4,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kamaalka ahaanshaheeda kuwa quruxda badan waxaa ka mid ah in aan Isaga lagu baryin mooyee iyaga, sidaas darteed wuxuu yidhi: «Ee ku barya» kaasoo ka kooban baridda cibaadada iyo baridda weydiisashada, haddaba wax kasta oo la doonayo waxaa lagu bartaa magaca ku habboon waxa la doonayo.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ee ku barya",
+       "source": "quran:7:180",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
+  },
+  {
+   "id": "name-25.sharh",
+   "n": 25,
+   "name": "الحق",
+   "items": [
+    {
+     "id": "name-25.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "الحق: في ذاته، وصفاته، فهو واجب الوجود كامل الصفات والنعوت، وجوده من لوازم ذاته، ولا وجود لشيء من الأشياء إلا به.",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص184",
+     "url": "https://shamela.ws/book/10090/48#p3",
+     "tr": "Al-Haqq: dhaatigiisa iyo sifooyinkiisa ahaan, haddaba isagu waa Waajib al-Wujuud (kan jiritaankiisu hubaal yahay oo aan la ka maarmi karin), dhammaystiran sifooyinka iyo tilmaamaha, jiritaankiisuna wuxuu ka mid yahay waxa dhaatigiisa raaca, mana jiro jiritaan wax kasta oo ka mid ah waxyaalaha isaga mooyee.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-25.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "فقوله حق، وفعله حق، ولقاؤه حق، ورسوله حق، وكتبه حق، ودينه هو الحق، وعبادته وحده لا شريك له هي الحق، وكل شيء إليه فهو حق",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص184",
+     "url": "https://shamela.ws/book/10090/48#p6",
+     "tr": "Haddaba hadalkiisu waa xaq, falkiisu waa xaq, kulankiisu waa xaq, rasuulkiisu waa xaq, kutubtiisu waa xaq, diintiisuna waa xaqa, cibaadadiisa adigoo: «kaligiisna ah ee aan cidna shirko la ahayn», waa xaqa, wax kasta oo loo gudbo isaga waa xaq",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "kaligiisna ah ee aan cidna shirko la ahayn",
+       "source": "hadith:3417",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-25.meaning.2",
+     "tier": "meaning",
+     "i": 2,
+     "kind": "quote",
+     "ar": "بأن الله هو الحق أي: الثابت، الذي لا يزال ولا يزول، الأول الذي ليس قبله شيء، الآخر الذي ليس بعده شيء، كامل الأسماء والصفات، صادق الوعد",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
+     "tr": "«in Alle Xaq yahay» waa: kan ku ansaxay, kan aan baabba'in, Al-Awwal kan: «ليس قبله شيء», Al-Ākhir kan: «ليس بعده شيء», kan dhammaystiran magacyada iyo sifooyinka, run ka ah ballanka",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "in Alle Xaq yahay",
+       "source": "quran:22:6",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      },
+      {
+       "kind": "arabic",
+       "text": "ليس قبله شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "there is nothing before You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      },
+      {
+       "kind": "arabic",
+       "text": "ليس بعده شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "there is nothing after You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "22:6: the span «in Alle Xaq yahay» is QuranEnc's «that Allah is the Truth»; the human text has no word for «هو» (a copula)."
+    },
+    {
+     "id": "name-25.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "الله هو الحق: موجود لا يزول، كامل في صفاته، ولا يوجد شيء إلا به.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Allaah waa Al-Haqq: jira oo aan baabba'in, dhammaystiran sifooyinkiisa, mana jirto wax jira isaga mooyee.",
+     "quotes": [],
+     "basis": {
+      "ar": "فهو واجب الوجود كامل الصفات والنعوت، وجوده من لوازم ذاته، ولا وجود لشيء من الأشياء إلا به.",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص184",
+      "url": "https://shamela.ws/book/10090/48#p3",
+      "tr": "Haddaba isagu waa Waajib al-Wujuud (kan jiritaankiisu hubaal yahay oo aan la ka maarmi karin), dhammaystiran sifooyinka iyo tilmaamaha, jiritaankiisuna wuxuu ka mid yahay waxa dhaatigiisa raaca, mana jiro jiritaan wax kasta oo ka mid ah waxyaalaha isaga mooyee.",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-25.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "وقوله حق، ووعده حق، ولقاؤه حق، ودينه هو الحق.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Hadalkiisu waa xaq, ballanqaadkiisu waa xaq, kulankiisu waa xaq, diintiisuna waa xaqa.",
+     "quotes": [],
+     "basis": {
+      "ar": "فقوله حق، وفعله حق، ولقاؤه حق، ورسوله حق، وكتبه حق، ودينه هو الحق",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص184",
+      "url": "https://shamela.ws/book/10090/48#p6",
+      "tr": "Haddaba hadalkiisu waa xaq, falkiisu waa xaq, kulankiisu waa xaq, rasuulkiisu waa xaq, kutubtiisu waa xaq, diintiisuna waa xaqa",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-25.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "وكل ما يُعبد من دونه باطل، لأنه لا يملك ضرًّا ولا نفعًا.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Wax kasta oo la cibaadeeyo isaga ka sokow waa been, waayo ma haysto «dhib iyo dheef midna».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "dhib iyo dheef midna",
+       "source": "quran:5:76",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "basis": {
+      "ar": "وكل ما عبد من دونه تعالى فهو باطل; لأنه لا يملك ضرا ولا نفعا",
+      "scholar": "ابن كثير",
+      "book": "تفسير القرآن العظيم",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya62.html",
+      "tr": "Wax kasta oo la cibaadeeyo isaga Tacaalaa ka sokow waa been; waayo ma haysto «dhib iyo dheef midna»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "dhib iyo dheef midna",
+        "source": "quran:5:76",
+        "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+        "span": true
+       }
+      ]
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-25.deep.1",
+     "tier": "deep",
+     "i": 1,
+     "kind": "quote",
+     "ar": "فهو الذي لم يزل، ولا يزال بالجلال، والجمال، والكمال، موصوفاً.",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص184",
+     "url": "https://shamela.ws/book/10090/48#p4",
+     "tr": "Haddaba isagu waa kan weligiis iyo weli lagu sifeeyay haybad, quruxnimo iyo kamaal.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-25.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "وقولُك الحقُّ ما قلتَه فهو صدق وحق وعدل، لا يأتيه الباطل من بين يديه، ولا من خلفه",
+     "scholar": "",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 8285",
+     "url": "https://hadeethenc.com/ar/browse/hadith/8285",
+     "tr": "«وقولُك الحقُّ»: wixii aad tidhi waa run, xaq iyo caddaalad, «Baadil ugama yimaado hortiisa ama gadaashiisa»",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وقولُك الحقُّ",
+       "source": "hadith:8285",
+       "en": {
+        "text": "Your speech is the Truth",
+        "source": "hadeethenc:8285",
+        "translator": "HadeethEnc"
+       }
+      },
+      {
+       "kind": "human",
+       "text": "Baadil ugama yimaado hortiisa ama gadaashiisa",
+       "source": "quran:41:42",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "41:42: the span ends at footnote mark 15 (QuranEnc: nothing like it can be brought, nothing can be taken from it, and it is a Book Allah has guarded), which the ayah says. «وقولُك الحقُّ» is forced Arabic with HadeethEnc's English (8285 has no Somali)."
+    },
+    {
+     "id": "name-25.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "الحق اسم من أسمائه تعالى وصفة ومن صفاته.",
+     "scholar": "",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 8285",
+     "url": "https://hadeethenc.com/ar/browse/hadith/8285",
+     "tr": "Al-Haqq waa magac ka mid ah magacyadiisa Tacaalaa iyo sifo ka mid ah sifooyinkiisa.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-25.deep.5",
+     "tier": "deep",
+     "i": 5,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kamaalka ahaanshaheeda kuwa quruxda badan waxaa ka mid ah in aan Isaga lagu baryin mooyee iyaga, sidaas darteed wuxuu yidhi: «Ee ku barya» kaasoo ka kooban baridda cibaadada iyo baridda weydiisashada, haddaba wax kasta oo la doonayo waxaa lagu bartaa magaca ku habboon waxa la doonayo.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ee ku barya",
+       "source": "quran:7:180",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
   }
  ]
 }
