@@ -5039,6 +5039,129 @@
    "reviewer": null
   },
   {
+   "id": "quran:2:191",
+   "ar": "واقتلوا الذين يقاتلونكم من المشركين حيث وجدتموهم، وأخرجوهم من المكان الذي أخرجوكم منه وهو \"مكة\". والفتنة -وهي الكفر والشرك والصد عن الإسلام- أشد من قتلكم إياهم. ولا تبدؤوهم بالقتال عند المسجد الحرام تعظيمًا لحرماته حتى يبدؤوكم بالقتال فيه، فإن قاتلوكم في المسجد الحرام فاقتلوهم فيه. مثل ذلك الجزاء الرادع يكون جزاء الكافرين.",
+   "sentences": [
+    "Und tötet diejenigen von den Götzendienern, die euch bekämpfen, wo immer ihr sie findet, und vertreibt sie von dem Ort, aus dem sie euch vertrieben haben, und das ist „Mekka“.",
+    "Und die Versuchung - das ist der Unglaube, der Götzendienst und das Abhalten vom Islam - ist schlimmer als euer Töten von ihnen.",
+    "Und beginnt nicht den Kampf mit ihnen bei der Unantastbaren Moschee, aus Verehrung ihrer Unverletzlichkeit, bis sie euch darin den Kampf beginnen; wenn sie euch in der Unantastbaren Moschee bekämpfen, so tötet sie darin.",
+    "Ebenso ist die abschreckende Vergeltung, die die Vergeltung der Ungläubigen ist."
+   ],
+   "text": "Und tötet diejenigen von den Götzendienern, die euch bekämpfen, wo immer ihr sie findet, und vertreibt sie von dem Ort, aus dem sie euch vertrieben haben, und das ist „Mekka“. Und die Versuchung - das ist der Unglaube, der Götzendienst und das Abhalten vom Islam - ist schlimmer als euer Töten von ihnen. Und beginnt nicht den Kampf mit ihnen bei der Unantastbaren Moschee, aus Verehrung ihrer Unverletzlichkeit, bis sie euch darin den Kampf beginnen; wenn sie euch in der Unantastbaren Moschee bekämpfen, so tötet sie darin. Ebenso ist die abschreckende Vergeltung, die die Vergeltung der Ungläubigen ist.",
+   "backSentences": [
+    "And kill those of the polytheists who fight you, wherever you find them, and expel them from the place from which they expelled you, and that is \"Mecca\".",
+    "And the temptation - which is disbelief, idolatry and turning away from Islam - is worse than your killing of them.",
+    "And do not begin fighting with them at the Inviolable Mosque, out of reverence for its sanctity, until they begin fighting you in it; if they fight you in the Inviolable Mosque, then kill them in it.",
+    "Likewise is the deterrent recompense, which is the recompense of the disbelievers."
+   ],
+   "backTranslation": "And kill those of the polytheists who fight you, wherever you find them, and expel them from the place from which they expelled you, and that is \"Mecca\". And the temptation - which is disbelief, idolatry and turning away from Islam - is worse than your killing of them. And do not begin fighting with them at the Inviolable Mosque, out of reverence for its sanctity, until they begin fighting you in it; if they fight you in the Inviolable Mosque, then kill them in it. Likewise is the deterrent recompense, which is the recompense of the disbelievers.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.kuffar",
+    "m.makkah",
+    "m.mushrikun",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:192",
+   "ar": "فإن تركوا ما هم فيه من الكفر وقتالكم عند المسجد الحرام، ودخلوا في الإيمان، فإن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Wenn sie den Unglauben, in dem sie sind, und ihren Kampf bei der Unantastbaren Moschee lassen und in den Glauben eintreten, so ist Allah allvergebend gegenüber Seinen Dienern, barmherzig mit ihnen."
+   ],
+   "text": "Wenn sie den Unglauben, in dem sie sind, und ihren Kampf bei der Unantastbaren Moschee lassen und in den Glauben eintreten, so ist Allah allvergebend gegenüber Seinen Dienern, barmherzig mit ihnen.",
+   "backSentences": [
+    "If they leave the disbelief in which they are and their fighting at the Inviolable Mosque and enter into faith, then Allah is All-Forgiving to His servants, merciful to them."
+   ],
+   "backTranslation": "If they leave the disbelief in which they are and their fighting at the Inviolable Mosque and enter into faith, then Allah is All-Forgiving to His servants, merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:193",
+   "ar": "واستمروا- أيها المؤمنون- في قتال المشركين المعتدين، حتى لا تكون فتنة للمسلمين عن دينهم ولا شرك بالله، ويبقى الدين لله وحده خالصًا لا يُعْبَد معه غيره. فإن كفُّوا عن الكفر والقتال فكُفُّوا عنهم؛ فالعقوبة لا تكون إلا على المستمرين على كفرهم وعدوانهم.",
+   "sentences": [
+    "Und fahrt fort - o ihr Gläubigen - im Kampf gegen die angreifenden Götzendiener, bis es keine Versuchung für die Muslime von ihrer Religion mehr gibt und keinen Götzendienst gegenüber Allah und die Religion allein Allah rein bleibt, ohne dass neben Ihm ein anderer angebetet wird.",
+    "Wenn sie vom Unglauben und vom Kampf ablassen, so lasst von ihnen ab;",
+    "denn die Bestrafung richtet sich nur gegen die, die bei ihrem Unglauben und ihrer Feindseligkeit bleiben."
+   ],
+   "text": "Und fahrt fort - o ihr Gläubigen - im Kampf gegen die angreifenden Götzendiener, bis es keine Versuchung für die Muslime von ihrer Religion mehr gibt und keinen Götzendienst gegenüber Allah und die Religion allein Allah rein bleibt, ohne dass neben Ihm ein anderer angebetet wird. Wenn sie vom Unglauben und vom Kampf ablassen, so lasst von ihnen ab; denn die Bestrafung richtet sich nur gegen die, die bei ihrem Unglauben und ihrer Feindseligkeit bleiben.",
+   "backSentences": [
+    "And continue - O you believers - fighting the aggressing polytheists, until there is no temptation for the Muslims away from their religion and no idolatry toward Allah, and the religion remains for Allah alone, pure, with none besides Him worshipped with Him.",
+    "If they desist from disbelief and fighting, then desist from them;",
+    "for punishment is only against those who persist in their disbelief and hostility."
+   ],
+   "backTranslation": "And continue - O you believers - fighting the aggressing polytheists, until there is no temptation for the Muslims away from their religion and no idolatry toward Allah, and the religion remains for Allah alone, pure, with none besides Him worshipped with Him. If they desist from disbelief and fighting, then desist from them; for punishment is only against those who persist in their disbelief and hostility.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:194",
+   "ar": "قتالكم -أيها المؤمنون- للمشركين في الشهر الذي حرَّم الله القتال فيه هو جزاء لقتالهم لكم في الشهر الحرام. والذي يعتدي على ما حَرَّم الله من المكان والزمان، يعاقب بمثل فعله، ومن جنس عمله. فمن اعتدى عليكم بالقتال أو غيره فأنزلوا به عقوبة مماثلة لجنايته، ولا حرج عليكم في ذلك؛ لأنهم هم البادئون بالعدوان، وخافوا الله فلا تتجاوزوا المماثلة في العقوبة، واعلموا أن الله مع الذين يتقونه ويطيعونه بأداء فرائضه وتجنب محارمه.",
+   "sentences": [
+    "Euer Kampf - o ihr Gläubigen - gegen die Götzendiener in dem Monat, in dem Allah den Kampf untersagt hat, ist eine Vergeltung für ihren Kampf gegen euch im heiligen Monat.",
+    "Und wer sich an dem vergeht, was Allah an Ort und Zeit unantastbar gemacht hat, wird mit dem Gleichen seiner Tat bestraft und gemäß der Art seiner Tat.",
+    "Wer euch also mit Kampf oder anderem angreift, dem fügt eine Strafe zu, die seinem Vergehen entspricht, und es ist keine Sünde für euch darin;",
+    "denn sie sind es, die mit der Aggression begonnen haben, und fürchtet Allah und überschreitet nicht die Gleichheit der Strafe, und wisst, dass Allah mit denen ist, die Ihn fürchten und Ihm gehorchen, indem sie Seine Pflichten erfüllen und Seine Verbote meiden."
+   ],
+   "text": "Euer Kampf - o ihr Gläubigen - gegen die Götzendiener in dem Monat, in dem Allah den Kampf untersagt hat, ist eine Vergeltung für ihren Kampf gegen euch im heiligen Monat. Und wer sich an dem vergeht, was Allah an Ort und Zeit unantastbar gemacht hat, wird mit dem Gleichen seiner Tat bestraft und gemäß der Art seiner Tat. Wer euch also mit Kampf oder anderem angreift, dem fügt eine Strafe zu, die seinem Vergehen entspricht, und es ist keine Sünde für euch darin; denn sie sind es, die mit der Aggression begonnen haben, und fürchtet Allah und überschreitet nicht die Gleichheit der Strafe, und wisst, dass Allah mit denen ist, die Ihn fürchten und Ihm gehorchen, indem sie Seine Pflichten erfüllen und Seine Verbote meiden.",
+   "backSentences": [
+    "Your fighting - O you believers - against the polytheists in the month in which Allah has forbidden fighting is a recompense for their fighting you in the sacred month.",
+    "And whoever transgresses against what Allah has made inviolable of place and time is punished with the like of his deed and in accordance with the kind of his deed.",
+    "So whoever attacks you with fighting or otherwise, inflict on him a punishment equal to his offence, and there is no blame on you in that;",
+    "for they are the ones who began the aggression, and fear Allah and do not exceed equality in punishment, and know that Allah is with those who fear Him and obey Him, by fulfilling His obligations and avoiding His prohibitions."
+   ],
+   "backTranslation": "Your fighting - O you believers - against the polytheists in the month in which Allah has forbidden fighting is a recompense for their fighting you in the sacred month. And whoever transgresses against what Allah has made inviolable of place and time is punished with the like of his deed and in accordance with the kind of his deed. So whoever attacks you with fighting or otherwise, inflict on him a punishment equal to his offence, and there is no blame on you in that; for they are the ones who began the aggression, and fear Allah and do not exceed equality in punishment, and know that Allah is with those who fear Him and obey Him, by fulfilling His obligations and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:195",
+   "ar": "واستمروا- أيها المؤمنون- في إنفاق الأموال لنصرة دين الله تعالى، والجهاد في سبيله، ولا توقعوا أنفسكم في المهالك بترك الجهاد في سبيل الله، وعدم الإنفاق فيه، وأحسنوا في الانفاق والطاعة، واجعلوا عملكم كله خالصًا لوجه الله تعالى. إن الله يحب أهل الإخلاص والإحسان.",
+   "sentences": [
+    "Und fahrt fort - o ihr Gläubigen - mit dem Ausgeben von Besitz zur Unterstützung der Religion Allahs, des Erhabenen, und dem Einsatz auf Seinem Weg, und stürzt euch nicht selbst ins Verderben, indem ihr den Einsatz auf dem Weg Allahs und das Ausgeben dafür unterlasst, und tut Gutes im Ausgeben und Gehorsam, und macht all euer Tun rein für das Angesicht Allahs, des Erhabenen.",
+    "Wahrlich, Allah liebt die Leute der Aufrichtigkeit und des Gutestuns."
+   ],
+   "text": "Und fahrt fort - o ihr Gläubigen - mit dem Ausgeben von Besitz zur Unterstützung der Religion Allahs, des Erhabenen, und dem Einsatz auf Seinem Weg, und stürzt euch nicht selbst ins Verderben, indem ihr den Einsatz auf dem Weg Allahs und das Ausgeben dafür unterlasst, und tut Gutes im Ausgeben und Gehorsam, und macht all euer Tun rein für das Angesicht Allahs, des Erhabenen. Wahrlich, Allah liebt die Leute der Aufrichtigkeit und des Gutestuns.",
+   "backSentences": [
+    "And continue - O you believers - spending wealth in support of the religion of Allah, the Exalted, and striving in His way, and do not throw yourselves into destruction by abandoning striving in the way of Allah and not spending on it, and do good in spending and obedience, and make all your deeds pure for the Face of Allah, the Exalted.",
+    "Truly, Allah loves the people of sincerity and doing good."
+   ],
+   "backTranslation": "And continue - O you believers - spending wealth in support of the religion of Allah, the Exalted, and striving in His way, and do not throw yourselves into destruction by abandoning striving in the way of Allah and not spending on it, and do good in spending and obedience, and make all your deeds pure for the Face of Allah, the Exalted. Truly, Allah loves the people of sincerity and doing good.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:196",
    "ar": "وأدُّوا الحج والعمرة تامَّيْنِ، خالصين لوجه الله تعالى. فإن منعكم عن الذهاب لإتمامهما بعد الإحرام بهما مانع كالعدو والمرض، فالواجب عليكم ذَبْحُ ما تيسر لكم من الإبل أو البقر أو الغنم تقربًا إلى الله تعالى؛ لكي تَخْرُجوا من إحرامكم بحلق شعر الرأس أو تقصيره، ولا تحلقوا رؤوسكم إذا كنتم محصرين حتى ينحر المحصر هديه في الموضع الذي حُصر فيه ثم يحل من إحرامه، كما نحر النبي صلى الله عليه وسلم في \"الحديبية\" ثم حلق رأسه، وغير المحصر لا ينحر الهدي إلا في الحرم، الذي هو محله في يوم العيد، اليوم العاشر وما بعده من أيام التشريق. فمن كان منكم مريضًا، أو به أذى من رأسه يحتاج معه إلى الحلق -وهو مُحْرِم- حَلَق، وعليه فدية: بأن يصوم ثلاثة أيام، أو يتصدق على ستة مساكين لكل مسكين نصف صاع من طعام، أو يذبح شاة لفقراء الحرم. فإذا كنتم في أمن وصحَّة: فمن استمتع بالعمرة إلى الحج وذلك باستباحة ما حُرِّم عليه بسبب الإحرام بعد انتهاء عمرته، فعليه ذبح ما تيسر من الهدي، فمن لم يجد هَدْيًا يذبحه فعليه صيام ثلاثة أيام في أشهر الحج، وسبعة إذا فرغتم من أعمال الحج ورجعتم إلى أهليكم، تلك عشرة كاملة لا بد من صيامها. ذلك الهَدْيُ وما ترتب عليه من الصيام لمن لم يكن أهله من ساكني أرض الحرم، وخافوا الله تعالى وحافظوا على امتثال أوامره واجتناب نواهيه، واعلموا أن الله شديد العقاب لمن خالف أمره، وارتكب ما عنه زجر.",
    "sentences": [
@@ -5112,6 +5235,149 @@
    "reviewer": null
   },
   {
+   "id": "quran:2:198",
+   "ar": "ليس عليكم حرج في أن تطلبوا رزقًا من ربكم بالربح من التجارة في أيام الحج. فإذا دفعتم بعد غروب الشمس راجعين من \"عرفات\" -وهي المكان الذي يقف فيه الحجاج يوم التاسع من ذي الحجة- فاذكروا الله بالتسبيح والتلبية والدعاء عند المشعر الحرام -\"المزدلفة\"-، واذكروا الله على الوجه الصحيح الذي هداكم إليه، ولقد كنتم من قبل هذا الهدى في ضلال لا تعرفون معه الحق.",
+   "sentences": [
+    "Es ist keine Sünde für euch, von eurem Herrn Versorgung zu suchen durch Gewinn aus dem Handel in den Tagen des Hadsch.",
+    "Wenn ihr nach Sonnenuntergang von „Arafat“ zurückströmt - das ist der Ort, an dem die Pilger am neunten Tag des Dhu l-Hijjah stehen -, so gedenkt Allahs mit Lobpreis, Talbiya und Bittgebet bei der Heiligen Kultstätte - „Muzdalifa“ -, und gedenkt Allahs auf die richtige Weise, zu der Er euch rechtgeleitet hat, und ihr wart vor dieser Rechtleitung in Irrtum, in dem ihr die Wahrheit nicht erkanntet."
+   ],
+   "text": "Es ist keine Sünde für euch, von eurem Herrn Versorgung zu suchen durch Gewinn aus dem Handel in den Tagen des Hadsch. Wenn ihr nach Sonnenuntergang von „Arafat“ zurückströmt - das ist der Ort, an dem die Pilger am neunten Tag des Dhu l-Hijjah stehen -, so gedenkt Allahs mit Lobpreis, Talbiya und Bittgebet bei der Heiligen Kultstätte - „Muzdalifa“ -, und gedenkt Allahs auf die richtige Weise, zu der Er euch rechtgeleitet hat, und ihr wart vor dieser Rechtleitung in Irrtum, in dem ihr die Wahrheit nicht erkanntet.",
+   "backSentences": [
+    "There is no blame on you in seeking provision from your Lord through profit from trade in the days of Hajj.",
+    "When you pour forth after sunset returning from \"Arafat\" - which is the place where the pilgrims stand on the ninth day of Dhu l-Hijjah -, then remember Allah with glorification, talbiyah and supplication at the Sacred Monument - \"Muzdalifah\" -, and remember Allah in the right way to which He guided you, and before this guidance you were in error in which you did not know the truth."
+   ],
+   "backTranslation": "There is no blame on you in seeking provision from your Lord through profit from trade in the days of Hajj. When you pour forth after sunset returning from \"Arafat\" - which is the place where the pilgrims stand on the ninth day of Dhu l-Hijjah -, then remember Allah with glorification, talbiyah and supplication at the Sacred Monument - \"Muzdalifah\" -, and remember Allah in the right way to which He guided you, and before this guidance you were in error in which you did not know the truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hajj",
+    "m.huda",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:199",
+   "ar": "وليكن اندفاعكم من \"عرفات\" التي أفاض منها إبراهيم عليه السلام مخالفين بذلك من لا يقف بها من أهل الجاهلية، واسألوا الله أن يغفر لكم ذنوبكم. إن الله غفور لعباده المستغفرين التائبين، رحيم بهم.",
+   "sentences": [
+    "Und euer Strömen soll von „Arafat“ aus sein, von wo Ibrahim - Friede sei auf ihm - strömte, im Gegensatz zu denen aus der Zeit der Unwissenheit, die dort nicht stehen, und bittet Allah, euch eure Sünden zu vergeben.",
+    "Wahrlich, Allah ist allvergebend gegenüber Seinen Dienern, die um Vergebung bitten und bereuen, barmherzig mit ihnen."
+   ],
+   "text": "Und euer Strömen soll von „Arafat“ aus sein, von wo Ibrahim - Friede sei auf ihm - strömte, im Gegensatz zu denen aus der Zeit der Unwissenheit, die dort nicht stehen, und bittet Allah, euch eure Sünden zu vergeben. Wahrlich, Allah ist allvergebend gegenüber Seinen Dienern, die um Vergebung bitten und bereuen, barmherzig mit ihnen.",
+   "backSentences": [
+    "And let your pouring forth be from \"Arafat\", from which Ibrahim - peace be upon him - poured forth, in contrast to those of the time of ignorance who do not stand there, and ask Allah to forgive your sins.",
+    "Truly, Allah is All-Forgiving to His servants who ask forgiveness and repent, merciful to them."
+   ],
+   "backTranslation": "And let your pouring forth be from \"Arafat\", from which Ibrahim - peace be upon him - poured forth, in contrast to those of the time of ignorance who do not stand there, and ask Allah to forgive your sins. Truly, Allah is All-Forgiving to His servants who ask forgiveness and repent, merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:200",
+   "ar": "فإذا أتممتم عبادتكم، وفرغتم من أعمال الحج، فأكثروا من ذكر الله والثناء عليه، مثل ذكركم مفاخر آبائكم وأعظم من ذلك. فمن الناس فريق يجعل همه الدنيا فقط، فيدعو قائلا ربنا آتنا في الدنيا صحة، ومالا وأولادًا، وهؤلاء ليس لهم في الآخرة حظ ولا نصيب؛ لرغبتهم عنها وقَصْرِ هَمِّهم على الدنيا.",
+   "sentences": [
+    "Wenn ihr eure Anbetungshandlungen vollendet und die Riten des Hadsch beendet habt, so gedenkt Allahs und preist Ihn häufig, wie ihr der Ruhmestaten eurer Väter gedachtet, und noch mehr.",
+    "Unter den Menschen sind welche, die ihr Streben nur auf das Diesseits richten und flehen: Unser Herr, gib uns im Diesseits Gesundheit, Besitz und Kinder, und diese haben im Jenseits keinen Anteil und Teil;",
+    "wegen ihres Desinteresses daran und der Beschränkung ihres Strebens auf das Diesseits."
+   ],
+   "text": "Wenn ihr eure Anbetungshandlungen vollendet und die Riten des Hadsch beendet habt, so gedenkt Allahs und preist Ihn häufig, wie ihr der Ruhmestaten eurer Väter gedachtet, und noch mehr. Unter den Menschen sind welche, die ihr Streben nur auf das Diesseits richten und flehen: Unser Herr, gib uns im Diesseits Gesundheit, Besitz und Kinder, und diese haben im Jenseits keinen Anteil und Teil; wegen ihres Desinteresses daran und der Beschränkung ihres Strebens auf das Diesseits.",
+   "backSentences": [
+    "When you have completed your acts of worship and finished the rites of Hajj, then remember Allah and praise Him much, like your remembering the glories of your fathers, and more.",
+    "Among the people are those who direct their concern only to this world and plead: our Lord, give us in this world health, wealth and children, and these have no share and portion in the Hereafter;",
+    "because of their disinterest in it and the restriction of their concern to this world."
+   ],
+   "backTranslation": "When you have completed your acts of worship and finished the rites of Hajj, then remember Allah and praise Him much, like your remembering the glories of your fathers, and more. Among the people are those who direct their concern only to this world and plead: our Lord, give us in this world health, wealth and children, and these have no share and portion in the Hereafter; because of their disinterest in it and the restriction of their concern to this world.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.hajj",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:201",
+   "ar": "ومن الناس فريق مؤمن يقول في دعائه: ربنا آتنا في الدنيا عافية ورزقًا وعلمًا نافعًا، وعملا صالحًا، وغير ذلك من أمور الدين والدنيا، وفي الآخرة الجنة، واصرف عنَّا عذاب النار. وهذا الدعاء من أجمع الأدعية، ولهذا كان أكثر دعاء النبي صلى الله عليه وسلم، كما ثبت في الصحيحين.",
+   "sentences": [
+    "Und unter den Menschen sind gläubige, die in ihrem Bittgebet sagen: Unser Herr, gib uns im Diesseits Wohlergehen, Versorgung und nützliches Wissen und gute Tat und anderes an Angelegenheiten der Religion und des Diesseits, und im Jenseits das Paradies, und wende von uns die Strafe des Feuers ab.",
+    "Und dieses Bittgebet gehört zu den umfassendsten Bittgebeten, und deshalb gilt von ihm - wie in den beiden Sahih-Sammlungen festgestellt ist -: \"كان أكثر دعاء النبي\" (HadeethEnc 5502: https://hadeethenc.com/ar/browse/hadith/5502) ﷺ."
+   ],
+   "text": "Und unter den Menschen sind gläubige, die in ihrem Bittgebet sagen: Unser Herr, gib uns im Diesseits Wohlergehen, Versorgung und nützliches Wissen und gute Tat und anderes an Angelegenheiten der Religion und des Diesseits, und im Jenseits das Paradies, und wende von uns die Strafe des Feuers ab. Und dieses Bittgebet gehört zu den umfassendsten Bittgebeten, und deshalb gilt von ihm - wie in den beiden Sahih-Sammlungen festgestellt ist -: \"كان أكثر دعاء النبي\" (HadeethEnc 5502: https://hadeethenc.com/ar/browse/hadith/5502) ﷺ.",
+   "backSentences": [
+    "And among the people are believers who say in their supplication: our Lord, give us in this world well-being, provision and beneficial knowledge and good deed and other things of the affairs of religion and this world, and in the Hereafter Paradise, and turn away from us the punishment of the Fire.",
+    "And this supplication is among the most comprehensive supplications, and therefore it is said of it - as is established in the two Sahih collections -: \"[… kept in Arabic …]\" (HadeethEnc 5502) ﷺ."
+   ],
+   "backTranslation": "And among the people are believers who say in their supplication: our Lord, give us in this world well-being, provision and beneficial knowledge and good deed and other things of the affairs of religion and this world, and in the Hereafter Paradise, and turn away from us the punishment of the Fire. And this supplication is among the most comprehensive supplications, and therefore it is said of it - as is established in the two Sahih collections -: \"[… kept in Arabic …]\" (HadeethEnc 5502) ﷺ.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.jannah",
+    "m.nar",
+    "m.rabb",
+    "m.saw"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "كان أكثر دعاء النبي",
+     "source": "HadeethEnc",
+     "hadith": "5502",
+     "url": "https://hadeethenc.com/ar/browse/hadith/5502",
+     "ref": "HadeethEnc 5502 (متفق عليه, صحيح): the report of the Prophet's most frequent supplication, as the Muyassar refers to it"
+    }
+   ],
+   "hadithHuman": [
+    {
+     "kind": "hadith-human",
+     "hadith": "5502",
+     "lang": "de",
+     "ar": "كان أكثر دعاء النبي",
+     "text": "Das häufigste Bittgebet des Propheten",
+     "source": "HadeethEnc",
+     "url": "https://hadeethenc.com/de/browse/hadith/5502"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:202",
+   "ar": "أولئك الداعون بهذا الدعاء لهم ثواب عظيم بسبب ما كسبوه من الأعمال الصالحة. والله سريع الحساب، مُحْصٍ أعمال عباده، ومجازيهم بها.",
+   "sentences": [
+    "Jene, die dieses Bittgebet sprechen, haben großen Lohn wegen dessen, was sie an guten Werken erworben haben.",
+    "Und Allah ist schnell in der Abrechnung, Er zählt die Taten Seiner Diener auf und vergilt ihnen dafür."
+   ],
+   "text": "Jene, die dieses Bittgebet sprechen, haben großen Lohn wegen dessen, was sie an guten Werken erworben haben. Und Allah ist schnell in der Abrechnung, Er zählt die Taten Seiner Diener auf und vergilt ihnen dafür.",
+   "backSentences": [
+    "Those who say this supplication have a great reward because of what they earned of good deeds.",
+    "And Allah is swift in the reckoning, He counts the deeds of His servants and repays them for them."
+   ],
+   "backTranslation": "Those who say this supplication have a great reward because of what they earned of good deeds. And Allah is swift in the reckoning, He counts the deeds of His servants and repays them for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:203",
    "ar": "واذكروا الله تسبيحًا وتكبيرًا في أيام قلائل، وهي أيام التشريق: الحادي عشر والثاني عشر والثالث عشر من شهر ذي الحجة. فمن أراد التعجل وخرج من \"مِنى\" قبل غروب شمس اليوم الثاني عشر بعد رمي الجمار فلا ذنب عليه، ومن تأخر بأن بات بـ \"مِنى\" حتى يرمي الجمار في اليوم الثالث عشر فلا ذنب عليه، لمن اتقى الله في حجه. والتأخر أفضل؛ لأنه تزوُّد في العبادة واقتداء بفعل النبي صلى الله عليه وسلم. وخافوا الله- أيها المسلمون- وراقبوه في كل أعمالكم، واعلموا أنكم إليه وحده تُحْشَرون بعد موتكم للحساب والجزاء.",
    "sentences": [
@@ -5136,6 +5402,650 @@
     "m.ibadah",
     "m.nabi",
     "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:204",
+   "ar": "وبعض الناس من المنافقين يعجبك -أيها الرسول- كلامه الفصيح الذي يريد به حظًّا من حظوظ الدنيا لا الآخرة، ويحلف مستشهدًا بالله على ما في قلبه من محبة الإسلام، وفي هذا غاية الجرأة على الله، وهو شديد العداوة والخصومة للإسلام والمسلمين.",
+   "sentences": [
+    "Und mancher unter den Menschen, von den Heuchlern, gefällt dir - o Gesandter - mit seiner beredten Rede, mit der er einen Anteil an den Gütern des Diesseits will, nicht des Jenseits, und er schwört, Allah zum Zeugen nehmend, auf das, was in seinem Herzen an Liebe zum Islam ist, und darin liegt äußerste Dreistigkeit gegenüber Allah, und er ist der heftigste Feind und Streiter gegen den Islam und die Muslime."
+   ],
+   "text": "Und mancher unter den Menschen, von den Heuchlern, gefällt dir - o Gesandter - mit seiner beredten Rede, mit der er einen Anteil an den Gütern des Diesseits will, nicht des Jenseits, und er schwört, Allah zum Zeugen nehmend, auf das, was in seinem Herzen an Liebe zum Islam ist, und darin liegt äußerste Dreistigkeit gegenüber Allah, und er ist der heftigste Feind und Streiter gegen den Islam und die Muslime.",
+   "backSentences": [
+    "And some of the people, of the hypocrites, pleases you - O Messenger - with his eloquent speech, by which he wants a share of the goods of this world, not the Hereafter, and he swears, calling Allah to witness, to what is in his heart of love for Islam, and in this is utmost audacity toward Allah, and he is the fiercest enemy and adversary of Islam and the Muslims."
+   ],
+   "backTranslation": "And some of the people, of the hypocrites, pleases you - O Messenger - with his eloquent speech, by which he wants a share of the goods of this world, not the Hereafter, and he swears, calling Allah to witness, to what is in his heart of love for Islam, and in this is utmost audacity toward Allah, and he is the fiercest enemy and adversary of Islam and the Muslims.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:205",
+   "ar": "وإذا خرج من عندك أيها الرسول، جَدَّ ونَشِط في الأرض ليفسد فيها، ويتلف زروع الناس، ويقتل ماشيتهم. والله لا يحب الفساد.",
+   "sentences": [
+    "Und wenn er von dir weggeht, o Gesandter, bemüht er sich und eifert auf der Erde, um auf ihr Unheil zu stiften, die Saaten der Menschen zu vernichten und ihr Vieh zu töten.",
+    "Und Allah liebt das Unheil nicht."
+   ],
+   "text": "Und wenn er von dir weggeht, o Gesandter, bemüht er sich und eifert auf der Erde, um auf ihr Unheil zu stiften, die Saaten der Menschen zu vernichten und ihr Vieh zu töten. Und Allah liebt das Unheil nicht.",
+   "backSentences": [
+    "And when he leaves you, O Messenger, he strives and is zealous on the earth to spread corruption on it, destroy people's crops and kill their livestock.",
+    "And Allah does not love corruption."
+   ],
+   "backTranslation": "And when he leaves you, O Messenger, he strives and is zealous on the earth to spread corruption on it, destroy people's crops and kill their livestock. And Allah does not love corruption.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:206",
+   "ar": "وإذا نُصِح ذلك المنافق المفسد، وقيل له: اتق الله واحذر عقابه، وكُفَّ عن الفساد في الأرض، لم يقبل النصيحة، بل يحمله الكبر وحميَّة الجاهلية على مزيد من الآثام، فَحَسْبُه جهنم وكافيته عذابًا، ولبئس الفراش هي.",
+   "sentences": [
+    "Und wenn dieser unheilstiftende Heuchler ermahnt wird und ihm gesagt wird: Fürchte Allah und hüte dich vor Seiner Strafe und lass vom Unheil auf der Erde ab, nimmt er die Ermahnung nicht an, vielmehr treibt ihn Hochmut und der Stolz der Zeit der Unwissenheit zu mehr Sünden; so genügt ihm die Hölle und reicht als Strafe, und schlimm ist sie als Lager."
+   ],
+   "text": "Und wenn dieser unheilstiftende Heuchler ermahnt wird und ihm gesagt wird: Fürchte Allah und hüte dich vor Seiner Strafe und lass vom Unheil auf der Erde ab, nimmt er die Ermahnung nicht an, vielmehr treibt ihn Hochmut und der Stolz der Zeit der Unwissenheit zu mehr Sünden; so genügt ihm die Hölle und reicht als Strafe, und schlimm ist sie als Lager.",
+   "backSentences": [
+    "And when this corrupting hypocrite is advised and told: fear Allah and beware of His punishment and desist from corruption on the earth, he does not accept the advice, rather arrogance and the pride of the time of ignorance drive him to more sins; so Hell suffices him and is enough as a punishment, and evil it is as a resting place."
+   ],
+   "backTranslation": "And when this corrupting hypocrite is advised and told: fear Allah and beware of His punishment and desist from corruption on the earth, he does not accept the advice, rather arrogance and the pride of the time of ignorance drive him to more sins; so Hell suffices him and is enough as a punishment, and evil it is as a resting place.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:207",
+   "ar": "وبعض الناس يبيع نفسه طلبًا لرضا الله عنه، بالجهاد في سبيله، والتزام طاعته. والله رءوف بالعباد، يرحم عباده المؤمنين رحمة واسعة في عاجلهم وآجلهم، فيجازبهم أحسن الجزاء.",
+   "sentences": [
+    "Und mancher unter den Menschen verkauft sich selbst im Streben nach der Zufriedenheit Allahs mit ihm, durch den Einsatz auf Seinem Weg und das Festhalten am Gehorsam gegenüber Ihm.",
+    "Und Allah ist gnädig zu den Dienern, Er erbarmt Sich Seiner gläubigen Diener mit weitem Erbarmen in ihrem Diesseits und Jenseits und vergilt ihnen mit der besten Vergeltung."
+   ],
+   "text": "Und mancher unter den Menschen verkauft sich selbst im Streben nach der Zufriedenheit Allahs mit ihm, durch den Einsatz auf Seinem Weg und das Festhalten am Gehorsam gegenüber Ihm. Und Allah ist gnädig zu den Dienern, Er erbarmt Sich Seiner gläubigen Diener mit weitem Erbarmen in ihrem Diesseits und Jenseits und vergilt ihnen mit der besten Vergeltung.",
+   "backSentences": [
+    "And some of the people sell themselves in seeking Allah's pleasure with them, through striving in His way and holding to obedience to Him.",
+    "And Allah is gracious to the servants, He has mercy on His believing servants with wide mercy in their present and their future and repays them with the best recompense."
+   ],
+   "backTranslation": "And some of the people sell themselves in seeking Allah's pleasure with them, through striving in His way and holding to obedience to Him. And Allah is gracious to the servants, He has mercy on His believing servants with wide mercy in their present and their future and repays them with the best recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:208",
+   "ar": "يا أيها الذين آمنوا بالله ربًا وبمحمد نبيًا ورسولا وبالإسلام دينًا، ادخلوا في جميع شرائع الإسلام، عاملين بجميع أحكامه، ولا تتركوا منها شيئًا، ولا تتبعوا طرق الشيطان فيما يدعوكم إليه من المعاصي. إنه لكم عدو ظاهر العداوة فاحذروه.",
+   "sentences": [
+    "O ihr, die ihr an Allah als Herrn und an Muhammad als Propheten und Gesandten und an den Islam als Religion geglaubt habt, tretet in alle Gesetze des Islam ein, indem ihr nach allen seinen Bestimmungen handelt und nichts davon unterlasst, und folgt nicht den Wegen des Satans in dem, wozu er euch an Ungehorsam einlädt.",
+    "Er ist euch ein offenkundiger Feind, so hütet euch vor ihm."
+   ],
+   "text": "O ihr, die ihr an Allah als Herrn und an Muhammad als Propheten und Gesandten und an den Islam als Religion geglaubt habt, tretet in alle Gesetze des Islam ein, indem ihr nach allen seinen Bestimmungen handelt und nichts davon unterlasst, und folgt nicht den Wegen des Satans in dem, wozu er euch an Ungehorsam einlädt. Er ist euch ein offenkundiger Feind, so hütet euch vor ihm.",
+   "backSentences": [
+    "O you who have believed in Allah as Lord and in Muhammad as Prophet and Messenger and in Islam as religion, enter into all the laws of Islam, acting by all its rulings and leaving nothing of it, and do not follow the ways of Satan in what he invites you to of disobedience.",
+    "He is to you an open enemy, so beware of him."
+   ],
+   "backTranslation": "O you who have believed in Allah as Lord and in Muhammad as Prophet and Messenger and in Islam as religion, enter into all the laws of Islam, acting by all its rulings and leaving nothing of it, and do not follow the ways of Satan in what he invites you to of disobedience. He is to you an open enemy, so beware of him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:209",
+   "ar": "فإن انحرفتم عن طريق الحق، من بعد ما جاءتكم الحجج الواضحة من القرآن والسنة، فاعلموا أن الله عزيز في ملكه لا يفوته شيء، حكيم في أمره ونهيه، يضع كل شيء في موضعه المناسب له.",
+   "sentences": [
+    "Wenn ihr vom Weg der Wahrheit abweicht, nachdem die klaren Beweise aus dem Koran und der Sunna zu euch gekommen sind, so wisst, dass Allah allmächtig in Seiner Herrschaft ist, nichts entgeht Ihm, allweise in Seinem Befehl und Verbot, Er legt alles an seinen passenden Ort."
+   ],
+   "text": "Wenn ihr vom Weg der Wahrheit abweicht, nachdem die klaren Beweise aus dem Koran und der Sunna zu euch gekommen sind, so wisst, dass Allah allmächtig in Seiner Herrschaft ist, nichts entgeht Ihm, allweise in Seinem Befehl und Verbot, Er legt alles an seinen passenden Ort.",
+   "backSentences": [
+    "If you deviate from the path of truth after the clear proofs from the Quran and the Sunna have come to you, then know that Allah is All-Mighty in His dominion, nothing escapes Him, All-Wise in His command and prohibition, He places everything in its fitting place."
+   ],
+   "backTranslation": "If you deviate from the path of truth after the clear proofs from the Quran and the Sunna have come to you, then know that Allah is All-Mighty in His dominion, nothing escapes Him, All-Wise in His command and prohibition, He places everything in its fitting place.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:210",
+   "ar": "ما ينتظر هؤلاء المعاندون الكافرون بعد قيام الأدلة البينة إلا أن يأتيهم الله عز وجل على الوجه اللائق به سبحانه في ظُلَل من السحاب يوم القيامة؛ ليفصل بينهم بالقضاء العادل، وأن تأتي الملائكة، وحينئذ يقضي الله تعالى فيهم قضاءه. وإليه وحده ترجع أمور الخلائق جميعها.",
+   "sentences": [
+    "Diese halsstarrigen Ungläubigen erwarten nach dem Bestehen der klaren Beweise nichts anderes, als dass Allah, mächtig und erhaben, zu ihnen kommt, in der Weise, die Ihm - gepriesen sei Er - gebührt, in Schattendächern aus Wolken am Tag der Auferstehung;",
+    "um zwischen ihnen mit gerechtem Urteil zu entscheiden, und dass die Engel kommen, und dann fällt Allah, der Erhabene, über sie Sein Urteil.",
+    "Und zu Ihm allein kehren alle Angelegenheiten der Geschöpfe zurück."
+   ],
+   "text": "Diese halsstarrigen Ungläubigen erwarten nach dem Bestehen der klaren Beweise nichts anderes, als dass Allah, mächtig und erhaben, zu ihnen kommt, in der Weise, die Ihm - gepriesen sei Er - gebührt, in Schattendächern aus Wolken am Tag der Auferstehung; um zwischen ihnen mit gerechtem Urteil zu entscheiden, und dass die Engel kommen, und dann fällt Allah, der Erhabene, über sie Sein Urteil. Und zu Ihm allein kehren alle Angelegenheiten der Geschöpfe zurück.",
+   "backSentences": [
+    "These obstinate disbelievers expect nothing, after the clear proofs have been established, other than that Allah, mighty and exalted, comes to them, in the manner that befits Him - glorified is He -, in canopies of clouds on the Day of Resurrection;",
+    "to decide between them with just judgement, and that the angels come, and then Allah, the Exalted, passes His judgement upon them.",
+    "And to Him alone return all the affairs of the creatures."
+   ],
+   "backTranslation": "These obstinate disbelievers expect nothing, after the clear proofs have been established, other than that Allah, mighty and exalted, comes to them, in the manner that befits Him - glorified is He -, in canopies of clouds on the Day of Resurrection; to decide between them with just judgement, and that the angels come, and then Allah, the Exalted, passes His judgement upon them. And to Him alone return all the affairs of the creatures.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.malaikah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:211",
+   "ar": "سل -أيها الرسول- بني إسرائيل المعاندين لك: كم أعطيناهم من آيات واضحات في كتبهم تهديهم إلى الحق، فكفروا بها كلها، وأعرضوا عنها، وحَرَّفوها عن مواضعها. ومن يبدل نعمة الله -وهي دينه- ويكفر بها من بعد معرفتها، وقيام الحجة عليه بها، فإن الله تعالى شديد العقاب له.",
+   "sentences": [
+    "Frage - o Gesandter - die Kinder Israels, die sich dir widersetzen: Wie viele klare Zeichen haben Wir ihnen in ihren Büchern gegeben, die sie zur Wahrheit rechtleiten, und sie verleugneten sie alle und wandten sich von ihnen ab und verdrehten sie von ihren Stellen.",
+    "Und wer die Gnade Allahs - das ist Seine Religion - vertauscht und sie verleugnet, nachdem er sie erkannt hat und der Beweis dagegen ihm gegenüber erbracht wurde, so ist Allah, der Erhabene, streng in der Bestrafung ihm gegenüber."
+   ],
+   "text": "Frage - o Gesandter - die Kinder Israels, die sich dir widersetzen: Wie viele klare Zeichen haben Wir ihnen in ihren Büchern gegeben, die sie zur Wahrheit rechtleiten, und sie verleugneten sie alle und wandten sich von ihnen ab und verdrehten sie von ihren Stellen. Und wer die Gnade Allahs - das ist Seine Religion - vertauscht und sie verleugnet, nachdem er sie erkannt hat und der Beweis dagegen ihm gegenüber erbracht wurde, so ist Allah, der Erhabene, streng in der Bestrafung ihm gegenüber.",
+   "backSentences": [
+    "Ask - O Messenger - the Children of Israel who oppose you: how many clear signs We gave them in their books that guide them to the truth, and they denied them all and turned away from them and distorted them from their places.",
+    "And whoever exchanges the favour of Allah - which is His religion - and denies it after he knew it and the proof was established against him by it, then Allah, the Exalted, is severe in punishing him."
+   ],
+   "backTranslation": "Ask - O Messenger - the Children of Israel who oppose you: how many clear signs We gave them in their books that guide them to the truth, and they denied them all and turned away from them and distorted them from their places. And whoever exchanges the favour of Allah - which is His religion - and denies it after he knew it and the proof was established against him by it, then Allah, the Exalted, is severe in punishing him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:212",
+   "ar": "حُسِّن للذين جحدوا وحدانية الله الحياةُ الدنيا وما فيها من الشهوات والملذات، وهم يستهزئون بالمؤمنين. وهؤلاء الذين يخشون ربهم فوق جميع الكفار يوم القيامة؛ حيث يدخلهم الله أعلى درجات الجنة، وينزل الكافرين أسفل دركات النار. والله يرزق مَن يشاء مِن خلقه بغير حساب.",
+   "sentences": [
+    "Den Ungläubigen, die die Einheit Allahs leugneten, wurde das diesseitige Leben und seine Begierden und Genüsse ausgeschmückt, und sie machen sich über die Gläubigen lustig.",
+    "Und diese, die ihren Herrn fürchten, stehen am Tag der Auferstehung über allen Ungläubigen;",
+    "denn Allah führt sie in die höchsten Stufen des Paradieses und lässt die Ungläubigen in die untersten Stufen des Feuers hinab.",
+    "Und Allah versorgt, wen Er will von Seinen Geschöpfen, ohne Abrechnung."
+   ],
+   "text": "Den Ungläubigen, die die Einheit Allahs leugneten, wurde das diesseitige Leben und seine Begierden und Genüsse ausgeschmückt, und sie machen sich über die Gläubigen lustig. Und diese, die ihren Herrn fürchten, stehen am Tag der Auferstehung über allen Ungläubigen; denn Allah führt sie in die höchsten Stufen des Paradieses und lässt die Ungläubigen in die untersten Stufen des Feuers hinab. Und Allah versorgt, wen Er will von Seinen Geschöpfen, ohne Abrechnung.",
+   "backSentences": [
+    "For the disbelievers who denied the oneness of Allah, the life of this world and its desires and pleasures were made attractive, and they mock the believers.",
+    "And these who fear their Lord stand above all the disbelievers on the Day of Resurrection;",
+    "for Allah brings them into the highest levels of Paradise and sends the disbelievers down to the lowest levels of the Fire.",
+    "And Allah provides for whom He wills of His creation without reckoning."
+   ],
+   "backTranslation": "For the disbelievers who denied the oneness of Allah, the life of this world and its desires and pleasures were made attractive, and they mock the believers. And these who fear their Lord stand above all the disbelievers on the Day of Resurrection; for Allah brings them into the highest levels of Paradise and sends the disbelievers down to the lowest levels of the Fire. And Allah provides for whom He wills of His creation without reckoning.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jannah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nar",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:213",
+   "ar": "كان الناس جماعة واحدة، متفقين على الإيمان بالله ثم اختلفوا في دينهم، فبعث الله النبيين دعاة لدين الله، مبشرين مَن أطاع الله بالجنة، ومحذرين من كفر به وعصاه النار، وأنزل معهم الكتب السماوية بالحق الذي اشتملت عليه؛ ليحكموا بما فيها بين الناس فيما اختلفوا فيه، وما اخْتَلَف في أمر محمد صلى الله عليه وسلم وكتابه ظلمًا وحسدًا إلا الذين أعطاهم الله التوراة، وعرفوا ما فيها من الحجج والأحكام، فوفَّق الله المؤمنين بفضله إلى تمييز الحق من الباطل، ومعرفة ما اختلفوا فيه. والله يوفِّق من يشاء من عباده إلى طريق مستقيم.",
+   "sentences": [
+    "Die Menschen waren eine einzige Gemeinschaft, einig im Glauben an Allah, dann wurden sie uneins in ihrer Religion; da sandte Allah die Propheten als Rufer zur Religion Allahs, als Verkünder des Paradieses für den, der Allah gehorchte, und als Warner vor dem Feuer für den, der Ihn verleugnete und Ihm ungehorsam war, und Er sandte mit ihnen die himmlischen Bücher mit der Wahrheit hinab, die sie enthielten;",
+    "damit sie nach dem urteilen, was in ihnen steht, „zwischen den Menschen über das zu richten, worüber sie uneinig waren. Und nur diejenigen waren darüber uneinig“ [2:213, Übersetzung der Bedeutungen von Rowwad] - in der Sache Muhammads ﷺ und seines Buches aus Unrecht und Neid -, denen Allah die Tora gab und die erkannten, was in ihr an Beweisen und Bestimmungen steht; da verhalf Allah den Gläubigen durch Seine Huld zur Unterscheidung der Wahrheit vom Falschen und zur Erkenntnis dessen, worüber sie uneins waren.",
+    "Und Allah verhilft, wem Er will von Seinen Dienern, zu einem geraden Weg."
+   ],
+   "text": "Die Menschen waren eine einzige Gemeinschaft, einig im Glauben an Allah, dann wurden sie uneins in ihrer Religion; da sandte Allah die Propheten als Rufer zur Religion Allahs, als Verkünder des Paradieses für den, der Allah gehorchte, und als Warner vor dem Feuer für den, der Ihn verleugnete und Ihm ungehorsam war, und Er sandte mit ihnen die himmlischen Bücher mit der Wahrheit hinab, die sie enthielten; damit sie nach dem urteilen, was in ihnen steht, „zwischen den Menschen über das zu richten, worüber sie uneinig waren. Und nur diejenigen waren darüber uneinig“ [2:213, Übersetzung der Bedeutungen von Rowwad] - in der Sache Muhammads ﷺ und seines Buches aus Unrecht und Neid -, denen Allah die Tora gab und die erkannten, was in ihr an Beweisen und Bestimmungen steht; da verhalf Allah den Gläubigen durch Seine Huld zur Unterscheidung der Wahrheit vom Falschen und zur Erkenntnis dessen, worüber sie uneins waren. Und Allah verhilft, wem Er will von Seinen Dienern, zu einem geraden Weg.",
+   "backSentences": [
+    "The people were one community, united in faith in Allah, then they differed in their religion; so Allah sent the prophets as callers to the religion of Allah, as bearers of good news of Paradise for whoever obeyed Allah, and as warners of the Fire for whoever denied Him and disobeyed Him, and He sent down with them the heavenly books with the truth they contained;",
+    "so that they judge by what is in them, \"to judge between the people about that over which they differed. And only those differed about it\" [2:213, translation of the meanings by Rowwad] - in the matter of Muhammad ﷺ and his Book out of injustice and envy -, to whom Allah gave the Torah and who knew what is in it of proofs and rulings; then Allah, by His bounty, enabled the believers to distinguish truth from falsehood and to know that over which they differed.",
+    "And Allah enables whom He wills of His servants to a straight path."
+   ],
+   "backTranslation": "The people were one community, united in faith in Allah, then they differed in their religion; so Allah sent the prophets as callers to the religion of Allah, as bearers of good news of Paradise for whoever obeyed Allah, and as warners of the Fire for whoever denied Him and disobeyed Him, and He sent down with them the heavenly books with the truth they contained; so that they judge by what is in them, \"to judge between the people about that over which they differed. And only those differed about it\" [2:213, translation of the meanings by Rowwad] - in the matter of Muhammad ﷺ and his Book out of injustice and envy -, to whom Allah gave the Torah and who knew what is in it of proofs and rulings; then Allah, by His bounty, enabled the believers to distinguish truth from falsehood and to know that over which they differed. And Allah enables whom He wills of His servants to a straight path.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.muminun",
+    "m.nar",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:213",
+     "sura": 2,
+     "aya": 213,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "zwischen den Menschen über das zu richten, worüber sie uneinig waren. Und nur diejenigen waren darüber uneinig",
+     "ar": "بين الناس فيما اختلفوا فيه وما اختلف فيه إلا الذين",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:214",
+   "ar": "بل أظننتم -أيها المؤمنون- أن تدخلوا الجنة، ولمَّا يصبكم من الابتلاء مثل ما أصاب المؤمنين الذين مضوا من قبلكم: من الفقر والأمراض والخوف والرعب، وزُلزلوا بأنواع المخاوف، حتى قال رسولهم والمؤمنون معه -على سبيل الاستعجال للنصر من الله تعالى-: متى نصر الله؟ ألا إن نصر الله قريب من المؤمنين.",
+   "sentences": [
+    "Oder meint ihr - o ihr Gläubigen -, dass ihr das Paradies betretet, ohne dass euch an Prüfungen widerfahren ist, was den Gläubigen widerfuhr, die vor euch dahingingen: an Armut, Krankheiten, Furcht und Schrecken, und sie wurden mit allerlei Ängsten erschüttert, bis der Gesandte - im Drängen auf den Sieg von Allah, dem Erhabenen - und „diejenigen, die mit ihm glaubten, sagten: „Wann kommt Allahs Sieg?“",
+    "Wahrlich, Allahs Sieg ist ja nahe“ [2:214, Übersetzung der Bedeutungen von Rowwad] - den Gläubigen."
+   ],
+   "text": "Oder meint ihr - o ihr Gläubigen -, dass ihr das Paradies betretet, ohne dass euch an Prüfungen widerfahren ist, was den Gläubigen widerfuhr, die vor euch dahingingen: an Armut, Krankheiten, Furcht und Schrecken, und sie wurden mit allerlei Ängsten erschüttert, bis der Gesandte - im Drängen auf den Sieg von Allah, dem Erhabenen - und „diejenigen, die mit ihm glaubten, sagten: „Wann kommt Allahs Sieg?“ Wahrlich, Allahs Sieg ist ja nahe“ [2:214, Übersetzung der Bedeutungen von Rowwad] - den Gläubigen.",
+   "backSentences": [
+    "Or do you think - O you believers - that you will enter Paradise without there having come upon you of trials what came upon the believers who passed before you: of poverty, diseases, fear and terror, and they were shaken with all kinds of fears, until the Messenger - in urging for the victory from Allah, the Exalted - and \"those who believed with him said: \"When will Allah's victory come?\"",
+    "\"Truly, Allah's victory is near\" [2:214, translation of the meanings by Rowwad] - to the believers."
+   ],
+   "backTranslation": "Or do you think - O you believers - that you will enter Paradise without there having come upon you of trials what came upon the believers who passed before you: of poverty, diseases, fear and terror, and they were shaken with all kinds of fears, until the Messenger - in urging for the victory from Allah, the Exalted - and \"those who believed with him said: \"When will Allah's victory come?\" \"Truly, Allah's victory is near\" [2:214, translation of the meanings by Rowwad] - to the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:214",
+     "sura": 2,
+     "aya": 214,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "diejenigen, die mit ihm glaubten, sagten: „Wann kommt Allahs Sieg?“ Wahrlich, Allahs Sieg ist ja nahe",
+     "ar": "والذين آمنوا معه متى نصر الله ألا إن نصر الله قريب",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:215",
+   "ar": "يسألك أصحابك -أيها النبي- أي شيء ينفقون من أصناف أموالهم تقربًا إلى الله تعالى، وعلى مَن ينفقون؟ قل لهم: أنفقوا أيَّ خير يتيسر لكم من أصناف المال الحلال الطيب، واجعلوا نفقتكم للوالدين، والأقربين من أهلكم وذوي أرحامكم، واليتامى، والفقراء، والمسافر المحتاج الذي بَعُدَ عن أهله وماله. وما تفعلوا من خير فإن الله تعالى به عليم.",
+   "sentences": [
+    "Deine Gefährten fragen dich - o Prophet -, was sie von ihren Besitzarten ausgeben sollen in Annäherung an Allah, den Erhabenen, und für wen sie ausgeben sollen.",
+    "Sag zu ihnen: Gebt jedes Gute aus, das euch möglich ist, von den Arten des erlaubten, guten Besitzes, und macht euer Ausgeben für die Eltern, die nächsten Verwandten eurer Familie und Verwandtschaft, die Waisen, die Armen und den bedürftigen Reisenden, der fern von seiner Familie und seinem Besitz ist.",
+    "„Und was immer ihr an Gutem tut, so weiß Allah gewiss darüber Bescheid“ [2:215, Übersetzung der Bedeutungen von Rowwad] - Er, der Erhabene."
+   ],
+   "text": "Deine Gefährten fragen dich - o Prophet -, was sie von ihren Besitzarten ausgeben sollen in Annäherung an Allah, den Erhabenen, und für wen sie ausgeben sollen. Sag zu ihnen: Gebt jedes Gute aus, das euch möglich ist, von den Arten des erlaubten, guten Besitzes, und macht euer Ausgeben für die Eltern, die nächsten Verwandten eurer Familie und Verwandtschaft, die Waisen, die Armen und den bedürftigen Reisenden, der fern von seiner Familie und seinem Besitz ist. „Und was immer ihr an Gutem tut, so weiß Allah gewiss darüber Bescheid“ [2:215, Übersetzung der Bedeutungen von Rowwad] - Er, der Erhabene.",
+   "backSentences": [
+    "Your companions ask you - O Prophet - what they should spend of their kinds of wealth in drawing near to Allah, the Exalted, and for whom they should spend.",
+    "Say to them: spend any good that is possible for you, of the kinds of lawful, good wealth, and make your spending for the parents, the nearest relatives of your family and kin, the orphans, the poor and the needy traveller who is far from his family and his property.",
+    "\"And whatever good you do, Allah certainly knows about it\" [2:215, translation of the meanings by Rowwad] - He, the Exalted."
+   ],
+   "backTranslation": "Your companions ask you - O Prophet - what they should spend of their kinds of wealth in drawing near to Allah, the Exalted, and for whom they should spend. Say to them: spend any good that is possible for you, of the kinds of lawful, good wealth, and make your spending for the parents, the nearest relatives of your family and kin, the orphans, the poor and the needy traveller who is far from his family and his property. \"And whatever good you do, Allah certainly knows about it\" [2:215, translation of the meanings by Rowwad] - He, the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:215",
+     "sura": 2,
+     "aya": 215,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und was immer ihr an Gutem tut, so weiß Allah gewiss darüber Bescheid",
+     "ar": "وما تفعلوا من خير فإن الله به عليم",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:216",
+   "ar": "فرض الله عليكم -أيها المؤمنون- قتال الكفار، والقتال مكروه لكم من جهة الطبع؛ لمشقته وكثرة مخاطره، وقد تكرهون شيئًا وهو في حقيقته خير لكم، وقد تحبون شيئًا لما فيه من الراحة أو اللذة العاجلة، وهو شر لكم. والله تعالى يعلم ما هو خير لكم، وأنتم لا تعلمون ذلك. فبادروا إلى الجهاد في سبيله.",
+   "sentences": [
+    "Allah hat euch - o ihr Gläubigen - den Kampf gegen die Ungläubigen auferlegt, und der Kampf ist euch von der Natur her unlieb;",
+    "wegen seiner Mühsal und der Menge seiner Gefahren, und es kann sein, dass ihr etwas ablehnt, was in Wirklichkeit gut für euch ist, und es kann sein, dass ihr etwas liebt wegen der Ruhe oder des unmittelbaren Vergnügens darin, und es ist schlecht für euch.",
+    "Und Allah, der Erhabene, weiß, was gut für euch ist, und ihr wisst das nicht.",
+    "So eilt zum Einsatz auf Seinem Weg."
+   ],
+   "text": "Allah hat euch - o ihr Gläubigen - den Kampf gegen die Ungläubigen auferlegt, und der Kampf ist euch von der Natur her unlieb; wegen seiner Mühsal und der Menge seiner Gefahren, und es kann sein, dass ihr etwas ablehnt, was in Wirklichkeit gut für euch ist, und es kann sein, dass ihr etwas liebt wegen der Ruhe oder des unmittelbaren Vergnügens darin, und es ist schlecht für euch. Und Allah, der Erhabene, weiß, was gut für euch ist, und ihr wisst das nicht. So eilt zum Einsatz auf Seinem Weg.",
+   "backSentences": [
+    "Allah has made fighting the disbelievers obligatory on you - O you believers - and fighting is disliked by you by nature;",
+    "because of its hardship and the multitude of its dangers, and it may be that you dislike something that is in reality good for you, and it may be that you love something because of the comfort or immediate pleasure in it, and it is bad for you.",
+    "And Allah, the Exalted, knows what is good for you, and you do not know that.",
+    "So hasten to striving in His way."
+   ],
+   "backTranslation": "Allah has made fighting the disbelievers obligatory on you - O you believers - and fighting is disliked by you by nature; because of its hardship and the multitude of its dangers, and it may be that you dislike something that is in reality good for you, and it may be that you love something because of the comfort or immediate pleasure in it, and it is bad for you. And Allah, the Exalted, knows what is good for you, and you do not know that. So hasten to striving in His way.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:217",
+   "ar": "يسألك المشركون -أيها الرسول- عن الشهر الحرام: هل يحل فيه القتال؟ قل لهم: القتال في الشهر الحرام عظيم عند الله استحلاله وسفك الدماء فيه، ومَنْعكم الناس من دخول الإسلام بالتعذيب والتخويف، وجحودكم بالله وبرسوله وبدينه، ومَنْع المسلمين من دخول المسجد الحرام، وإخراج النبي والمهاجرين منه وهم أهله وأولياؤه، ذلك أكبر ذنبًا، وأعظم جرمًا عند الله من القتال في الشهر الحرام. والشرك الذي أنتم فيه أكبر وأشد من القتل في الشهر الحرام. وهؤلاء الكفار لم يرتدعوا عن جرائمهم، بل هم مستمرون عليها، ولا يزالون يقاتلونكم حتى يردوكم عن الإسلام إلى الكفر إن استطاعوا تحقيق ذلك. ومن أطاعهم منكم -أيها المسلمون- وارتدَّ عن دينه فمات على الكفر، فقد ذهب عمله في الدنيا والآخرة، وصار من الملازمين لنار جهنم لا يخرج منها أبدًا.",
+   "sentences": [
+    "Die Götzendiener fragen dich - o Gesandter - nach dem heiligen Monat: Ist der Kampf in ihm erlaubt?",
+    "Sag zu ihnen: Der Kampf im heiligen Monat ist schwerwiegend bei Allah, sein Für-erlaubt-Erklären und das Vergießen von Blut darin, und dass ihr die Menschen durch Folter und Einschüchterung vom Eintritt in den Islam abhaltet und Allah, Seinen Gesandten und Seine Religion verleugnet und die Muslime vom Betreten der Unantastbaren Moschee abhaltet und den Propheten und die Auswanderer daraus vertreibt, obwohl sie ihre Leute und Schutzfreunde sind; das ist größer an Sünde und schwerwiegender an Vergehen bei Allah als der Kampf im heiligen Monat.",
+    "Und der Götzendienst, in dem ihr seid, ist größer und schlimmer als das Töten im heiligen Monat.",
+    "Und diese Ungläubigen ließen nicht von ihren Verbrechen ab, vielmehr bleiben sie dabei, „Und sie werden nicht eher aufhören, gegen euch zu kämpfen, bis sie euch von eurer Religion abgekehrt haben“ [2:217, Übersetzung der Bedeutungen von Rowwad] - vom Islam zum Unglauben -, wenn sie es vermögen, das zu erreichen.",
+    "Und wer von euch - o ihr Muslime - ihnen gehorcht und sich von seiner Religion abwendet und im Unglauben stirbt, dessen Werk ist im Diesseits und im Jenseits verloren, und er gehört zu denen, die dem Feuer der Hölle ständig verbunden bleiben und nie daraus herauskommen."
+   ],
+   "text": "Die Götzendiener fragen dich - o Gesandter - nach dem heiligen Monat: Ist der Kampf in ihm erlaubt? Sag zu ihnen: Der Kampf im heiligen Monat ist schwerwiegend bei Allah, sein Für-erlaubt-Erklären und das Vergießen von Blut darin, und dass ihr die Menschen durch Folter und Einschüchterung vom Eintritt in den Islam abhaltet und Allah, Seinen Gesandten und Seine Religion verleugnet und die Muslime vom Betreten der Unantastbaren Moschee abhaltet und den Propheten und die Auswanderer daraus vertreibt, obwohl sie ihre Leute und Schutzfreunde sind; das ist größer an Sünde und schwerwiegender an Vergehen bei Allah als der Kampf im heiligen Monat. Und der Götzendienst, in dem ihr seid, ist größer und schlimmer als das Töten im heiligen Monat. Und diese Ungläubigen ließen nicht von ihren Verbrechen ab, vielmehr bleiben sie dabei, „Und sie werden nicht eher aufhören, gegen euch zu kämpfen, bis sie euch von eurer Religion abgekehrt haben“ [2:217, Übersetzung der Bedeutungen von Rowwad] - vom Islam zum Unglauben -, wenn sie es vermögen, das zu erreichen. Und wer von euch - o ihr Muslime - ihnen gehorcht und sich von seiner Religion abwendet und im Unglauben stirbt, dessen Werk ist im Diesseits und im Jenseits verloren, und er gehört zu denen, die dem Feuer der Hölle ständig verbunden bleiben und nie daraus herauskommen.",
+   "backSentences": [
+    "The polytheists ask you - O Messenger - about the sacred month: is fighting in it permitted?",
+    "Say to them: fighting in the sacred month is grave with Allah, regarding it as permitted and shedding blood in it, and that you keep people from entering Islam by torture and intimidation and deny Allah, His Messenger and His religion and keep the Muslims from entering the Inviolable Mosque and expel the Prophet and the emigrants from it, although they are its people and its friends; that is greater in sin and graver in offence with Allah than fighting in the sacred month.",
+    "And the idolatry in which you are is greater and worse than killing in the sacred month.",
+    "And these disbelievers did not desist from their crimes, rather they persist in them, \"And they will not cease fighting you until they turn you away from your religion\" [2:217, translation of the meanings by Rowwad] - from Islam to disbelief -, if they are able to achieve that.",
+    "And whoever of you - O you Muslims - obeys them and turns away from his religion and dies in disbelief, his work is lost in this world and the Hereafter, and he is among those who remain constantly bound to the fire of Hell and never come out of it."
+   ],
+   "backTranslation": "The polytheists ask you - O Messenger - about the sacred month: is fighting in it permitted? Say to them: fighting in the sacred month is grave with Allah, regarding it as permitted and shedding blood in it, and that you keep people from entering Islam by torture and intimidation and deny Allah, His Messenger and His religion and keep the Muslims from entering the Inviolable Mosque and expel the Prophet and the emigrants from it, although they are its people and its friends; that is greater in sin and graver in offence with Allah than fighting in the sacred month. And the idolatry in which you are is greater and worse than killing in the sacred month. And these disbelievers did not desist from their crimes, rather they persist in them, \"And they will not cease fighting you until they turn you away from your religion\" [2:217, translation of the meanings by Rowwad] - from Islam to disbelief -, if they are able to achieve that. And whoever of you - O you Muslims - obeys them and turns away from his religion and dies in disbelief, his work is lost in this world and the Hereafter, and he is among those who remain constantly bound to the fire of Hell and never come out of it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.islam",
+    "m.jahannam",
+    "m.kuffar",
+    "m.mushrikun",
+    "m.nabi",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:217",
+     "sura": 2,
+     "aya": 217,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und sie werden nicht eher aufhören, gegen euch zu kämpfen, bis sie euch von eurer Religion abgekehrt haben",
+     "ar": "ولا يزالون يقاتلونكم حتى يردوكم عن دينكم",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:218",
+   "ar": "إن الذين صَدَّقوا بالله ورسوله وعملوا بشرعه والذين تركوا ديارهم، وجاهدوا في سبيل الله، أولئك يطمعون في فضل الله وثوابه. والله غفور لذنوب عباده المؤمنين، رحيم بهم رحمة واسعة.",
+   "sentences": [
+    "Wahrlich, diejenigen, die an Allah und Seinen Gesandten geglaubt haben und nach Seinem Gesetz handelten, und die, die ihre Heimstätten verließen und auf dem Weg Allahs kämpften, jene erhoffen die Huld Allahs und Seinen Lohn.",
+    "Und Allah ist allvergebend gegenüber den Sünden Seiner gläubigen Diener, barmherzig mit ihnen mit weitem Erbarmen."
+   ],
+   "text": "Wahrlich, diejenigen, die an Allah und Seinen Gesandten geglaubt haben und nach Seinem Gesetz handelten, und die, die ihre Heimstätten verließen und auf dem Weg Allahs kämpften, jene erhoffen die Huld Allahs und Seinen Lohn. Und Allah ist allvergebend gegenüber den Sünden Seiner gläubigen Diener, barmherzig mit ihnen mit weitem Erbarmen.",
+   "backSentences": [
+    "Truly, those who believed in Allah and His Messenger and acted by His law, and those who left their homes and strove in the way of Allah, those hope for the bounty of Allah and His reward.",
+    "And Allah is All-Forgiving of the sins of His believing servants, merciful to them with wide mercy."
+   ],
+   "backTranslation": "Truly, those who believed in Allah and His Messenger and acted by His law, and those who left their homes and strove in the way of Allah, those hope for the bounty of Allah and His reward. And Allah is All-Forgiving of the sins of His believing servants, merciful to them with wide mercy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:219",
+   "ar": "يسألك المسلمون -أيها النبي- عن حكم تعاطي الخمر شربًا وبيعًا وشراءً، والخمر كل مسكر خامر العقل وغطاه مشروبًا كان أو مأكولا ويسألونك عن حكم القمار -وهو أَخْذُ المال أو إعطاؤه بالمقامرة وهي المغالبات التي فيها عوض من الطرفين-، قل لهم: في ذلك أضرار ومفاسد كثيرة في الدين والدنيا، والعقول والأموال، وفيهما منافع للناس من جهة كسب الأموال وغيرها، وإثمهما أكبر من نفعهما؛ إذ يصدَّان عن ذكر الله وعن الصلاة، ويوقعان العداوة والبغضاء بين الناس، ويتلفان المال. وكان هذا تمهيدًا لتحريمهما. ويسألونك عن القَدْر الذي ينفقونه من أموالهم تبرعًا وصدقة، قل لهم: أنفقوا القَدْر الذي يزيد على حاجتكم. مثل ذلك البيان الواضح يبيِّن الله لكم الآيات وأحكام الشريعة؛ لكي تتفكروا فيما ينفعكم في الدنيا والآخرة. ويسألونك -أيها النبي- عن اليتامى كيف يتصرفون معهم في معاشهم وأموالهم؟ قل لهم: إصلاحكم لهم خير، فافعلوا الأنفع لهم دائمًا، وإن تخالطوهم في سائر شؤون المعاش فهم إخوانكم في الدين. وعلى الأخ أن يرعى مصلحة أخيه. والله يعلم المضيع لأموال اليتامى من الحريص على إصلاحها. ولو شاء الله لضيَّق وشقَّ عليكم بتحريم المخالطة. إن الله عزيز في ملكه، حكيم في خلقه وتدبيره وتشريعه.",
+   "sentences": [
+    "Die Muslime fragen dich - o Prophet - nach dem Urteil über den Umgang mit Rauschtrank im Trinken, Verkaufen und Kaufen - und Rauschtrank ist alles Berauschende, das den Verstand bedeckt und verhüllt, sei es zu trinken oder zu essen - und sie fragen dich nach dem Urteil über das Glücksspiel - das ist das Nehmen oder Geben von Besitz durch das Wetten, und das sind die Wettkämpfe, bei denen es von beiden Seiten einen Einsatz gibt -, sag zu ihnen: In ihnen liegen viele Schäden und Verderbnisse in Religion und Diesseits, Verstand und Besitz, und in ihnen liegen Nutzen für die Menschen im Sinne des Erwerbs von Besitz und anderem, und ihre Sünde ist größer als ihr Nutzen;",
+    "denn sie halten vom Gedenken Allahs und vom Gebet ab, rufen Feindschaft und Hass unter den Menschen hervor und vernichten Besitz.",
+    "Und das war eine Vorbereitung auf ihr Verbot.",
+    "Und sie fragen dich nach dem Betrag, den sie von ihrem Besitz freiwillig und als Almosen ausgeben; sag zu ihnen: Gebt den Betrag aus, der über euren Bedarf hinausgeht.",
+    "Auf ebensolche klare Darlegung macht Allah euch die Zeichen und die Bestimmungen des Gesetzes klar;",
+    "damit ihr nachdenkt über das, was euch nützt, „über das Diesseits und das Jenseits“ [2:220, Übersetzung der Bedeutungen von Rowwad].",
+    "„Und sie fragen dich nach den Waisen“ [2:220, Übersetzung der Bedeutungen von Rowwad] - o Prophet -, wie sie mit ihnen in ihrem Lebensunterhalt und ihrem Besitz umgehen sollen.",
+    "Sag zu ihnen: Eure Besserung für sie ist gut, so tut immer das für sie Nützlichere, und wenn ihr euch in allen Angelegenheiten des Lebensunterhalts mit ihnen zusammentut, so sind sie eure Brüder in der Religion.",
+    "Und dem Bruder obliegt es, das Wohl seines Bruders zu wahren.",
+    "Und Allah kennt den, der den Besitz der Waisen vergeudet, vom dem, der darauf bedacht ist, ihn zu verbessern.",
+    "Und wenn Allah gewollt hätte, hätte Er es euch eng und schwer gemacht durch das Verbot des Zusammenlebens.",
+    "Wahrlich, Allah ist allmächtig in Seiner Herrschaft, allweise in Seiner Schöpfung, Seiner Lenkung und Seiner Gesetzgebung."
+   ],
+   "text": "Die Muslime fragen dich - o Prophet - nach dem Urteil über den Umgang mit Rauschtrank im Trinken, Verkaufen und Kaufen - und Rauschtrank ist alles Berauschende, das den Verstand bedeckt und verhüllt, sei es zu trinken oder zu essen - und sie fragen dich nach dem Urteil über das Glücksspiel - das ist das Nehmen oder Geben von Besitz durch das Wetten, und das sind die Wettkämpfe, bei denen es von beiden Seiten einen Einsatz gibt -, sag zu ihnen: In ihnen liegen viele Schäden und Verderbnisse in Religion und Diesseits, Verstand und Besitz, und in ihnen liegen Nutzen für die Menschen im Sinne des Erwerbs von Besitz und anderem, und ihre Sünde ist größer als ihr Nutzen; denn sie halten vom Gedenken Allahs und vom Gebet ab, rufen Feindschaft und Hass unter den Menschen hervor und vernichten Besitz. Und das war eine Vorbereitung auf ihr Verbot. Und sie fragen dich nach dem Betrag, den sie von ihrem Besitz freiwillig und als Almosen ausgeben; sag zu ihnen: Gebt den Betrag aus, der über euren Bedarf hinausgeht. Auf ebensolche klare Darlegung macht Allah euch die Zeichen und die Bestimmungen des Gesetzes klar; damit ihr nachdenkt über das, was euch nützt, „über das Diesseits und das Jenseits“ [2:220, Übersetzung der Bedeutungen von Rowwad]. „Und sie fragen dich nach den Waisen“ [2:220, Übersetzung der Bedeutungen von Rowwad] - o Prophet -, wie sie mit ihnen in ihrem Lebensunterhalt und ihrem Besitz umgehen sollen. Sag zu ihnen: Eure Besserung für sie ist gut, so tut immer das für sie Nützlichere, und wenn ihr euch in allen Angelegenheiten des Lebensunterhalts mit ihnen zusammentut, so sind sie eure Brüder in der Religion. Und dem Bruder obliegt es, das Wohl seines Bruders zu wahren. Und Allah kennt den, der den Besitz der Waisen vergeudet, vom dem, der darauf bedacht ist, ihn zu verbessern. Und wenn Allah gewollt hätte, hätte Er es euch eng und schwer gemacht durch das Verbot des Zusammenlebens. Wahrlich, Allah ist allmächtig in Seiner Herrschaft, allweise in Seiner Schöpfung, Seiner Lenkung und Seiner Gesetzgebung.",
+   "backSentences": [
+    "The Muslims ask you - O Prophet - about the ruling on dealing in intoxicating drink in drinking, selling and buying - and intoxicating drink is everything that intoxicates, covering and veiling the mind, whether drunk or eaten - and they ask you about the ruling on gambling - which is taking or giving wealth by wagering, and these are contests in which there is a stake from both sides -, say to them: in them are many harms and corruptions in religion and this world, mind and wealth, and in them are benefits for people in the sense of earning wealth and other things, and their sin is greater than their benefit;",
+    "for they keep from the remembrance of Allah and from prayer, cause enmity and hatred among people and destroy wealth.",
+    "And this was a preparation for their prohibition.",
+    "And they ask you about the amount they spend of their wealth voluntarily and as alms; say to them: spend the amount that exceeds your need.",
+    "In such clear exposition Allah makes the signs and the rulings of the law clear to you;",
+    "so that you reflect on what benefits you, \"about this world and the Hereafter\" [2:220, translation of the meanings by Rowwad].",
+    "\"And they ask you about the orphans\" [2:220, translation of the meanings by Rowwad] - O Prophet -, how they should deal with them in their livelihood and their property.",
+    "Say to them: your improvement for them is good, so always do what is more beneficial for them, and if you mix with them in all affairs of livelihood, they are your brothers in religion.",
+    "And it is for the brother to look after the interest of his brother.",
+    "And Allah knows the one who wastes the property of the orphans from the one who is keen to improve it.",
+    "And if Allah had willed, He would have made it narrow and hard for you by prohibiting mixing.",
+    "Truly, Allah is All-Mighty in His dominion, All-Wise in His creation, His direction and His legislation."
+   ],
+   "backTranslation": "The Muslims ask you - O Prophet - about the ruling on dealing in intoxicating drink in drinking, selling and buying - and intoxicating drink is everything that intoxicates, covering and veiling the mind, whether drunk or eaten - and they ask you about the ruling on gambling - which is taking or giving wealth by wagering, and these are contests in which there is a stake from both sides -, say to them: in them are many harms and corruptions in religion and this world, mind and wealth, and in them are benefits for people in the sense of earning wealth and other things, and their sin is greater than their benefit; for they keep from the remembrance of Allah and from prayer, cause enmity and hatred among people and destroy wealth. And this was a preparation for their prohibition. And they ask you about the amount they spend of their wealth voluntarily and as alms; say to them: spend the amount that exceeds your need. In such clear exposition Allah makes the signs and the rulings of the law clear to you; so that you reflect on what benefits you, \"about this world and the Hereafter\" [2:220, translation of the meanings by Rowwad]. \"And they ask you about the orphans\" [2:220, translation of the meanings by Rowwad] - O Prophet -, how they should deal with them in their livelihood and their property. Say to them: your improvement for them is good, so always do what is more beneficial for them, and if you mix with them in all affairs of livelihood, they are your brothers in religion. And it is for the brother to look after the interest of his brother. And Allah knows the one who wastes the property of the orphans from the one who is keen to improve it. And if Allah had willed, He would have made it narrow and hard for you by prohibiting mixing. Truly, Allah is All-Mighty in His dominion, All-Wise in His creation, His direction and His legislation.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.salah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:220",
+     "sura": 2,
+     "aya": 220,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "über das Diesseits und das Jenseits",
+     "ar": "في الدنيا والآخرة",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:220",
+     "sura": 2,
+     "aya": 220,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und sie fragen dich nach den Waisen",
+     "ar": "ويسألونك عن اليتامى",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:220",
+   "ar": "يسألك المسلمون -أيها النبي- عن حكم تعاطي الخمر شربًا وبيعًا وشراءً، والخمر كل مسكر خامر العقل وغطاه مشروبًا كان أو مأكولا ويسألونك عن حكم القمار -وهو أَخْذُ المال أو إعطاؤه بالمقامرة وهي المغالبات التي فيها عوض من الطرفين-، قل لهم: في ذلك أضرار ومفاسد كثيرة في الدين والدنيا، والعقول والأموال، وفيهما منافع للناس من جهة كسب الأموال وغيرها، وإثمهما أكبر من نفعهما؛ إذ يصدَّان عن ذكر الله وعن الصلاة، ويوقعان العداوة والبغضاء بين الناس، ويتلفان المال. وكان هذا تمهيدًا لتحريمهما. ويسألونك عن القَدْر الذي ينفقونه من أموالهم تبرعًا وصدقة، قل لهم: أنفقوا القَدْر الذي يزيد على حاجتكم. مثل ذلك البيان الواضح يبيِّن الله لكم الآيات وأحكام الشريعة؛ لكي تتفكروا فيما ينفعكم في الدنيا والآخرة. ويسألونك -أيها النبي- عن اليتامى كيف يتصرفون معهم في معاشهم وأموالهم؟ قل لهم: إصلاحكم لهم خير، فافعلوا الأنفع لهم دائمًا، وإن تخالطوهم في سائر شؤون المعاش فهم إخوانكم في الدين. وعلى الأخ أن يرعى مصلحة أخيه. والله يعلم المضيع لأموال اليتامى من الحريص على إصلاحها. ولو شاء الله لضيَّق وشقَّ عليكم بتحريم المخالطة. إن الله عزيز في ملكه، حكيم في خلقه وتدبيره وتشريعه.",
+   "sentences": [
+    "Die Muslime fragen dich - o Prophet - nach dem Urteil über den Umgang mit Rauschtrank im Trinken, Verkaufen und Kaufen - und Rauschtrank ist alles Berauschende, das den Verstand bedeckt und verhüllt, sei es zu trinken oder zu essen - und sie fragen dich nach dem Urteil über das Glücksspiel - das ist das Nehmen oder Geben von Besitz durch das Wetten, und das sind die Wettkämpfe, bei denen es von beiden Seiten einen Einsatz gibt -, sag zu ihnen: In ihnen liegen viele Schäden und Verderbnisse in Religion und Diesseits, Verstand und Besitz, und in ihnen liegen Nutzen für die Menschen im Sinne des Erwerbs von Besitz und anderem, und ihre Sünde ist größer als ihr Nutzen;",
+    "denn sie halten vom Gedenken Allahs und vom Gebet ab, rufen Feindschaft und Hass unter den Menschen hervor und vernichten Besitz.",
+    "Und das war eine Vorbereitung auf ihr Verbot.",
+    "Und sie fragen dich nach dem Betrag, den sie von ihrem Besitz freiwillig und als Almosen ausgeben; sag zu ihnen: Gebt den Betrag aus, der über euren Bedarf hinausgeht.",
+    "Auf ebensolche klare Darlegung macht Allah euch die Zeichen und die Bestimmungen des Gesetzes klar;",
+    "damit ihr nachdenkt über das, was euch nützt, „über das Diesseits und das Jenseits“ [2:220, Übersetzung der Bedeutungen von Rowwad].",
+    "„Und sie fragen dich nach den Waisen“ [2:220, Übersetzung der Bedeutungen von Rowwad] - o Prophet -, wie sie mit ihnen in ihrem Lebensunterhalt und ihrem Besitz umgehen sollen.",
+    "Sag zu ihnen: Eure Besserung für sie ist gut, so tut immer das für sie Nützlichere, und wenn ihr euch in allen Angelegenheiten des Lebensunterhalts mit ihnen zusammentut, so sind sie eure Brüder in der Religion.",
+    "Und dem Bruder obliegt es, das Wohl seines Bruders zu wahren.",
+    "Und Allah kennt den, der den Besitz der Waisen vergeudet, vom dem, der darauf bedacht ist, ihn zu verbessern.",
+    "Und wenn Allah gewollt hätte, hätte Er es euch eng und schwer gemacht durch das Verbot des Zusammenlebens.",
+    "Wahrlich, Allah ist allmächtig in Seiner Herrschaft, allweise in Seiner Schöpfung, Seiner Lenkung und Seiner Gesetzgebung."
+   ],
+   "text": "Die Muslime fragen dich - o Prophet - nach dem Urteil über den Umgang mit Rauschtrank im Trinken, Verkaufen und Kaufen - und Rauschtrank ist alles Berauschende, das den Verstand bedeckt und verhüllt, sei es zu trinken oder zu essen - und sie fragen dich nach dem Urteil über das Glücksspiel - das ist das Nehmen oder Geben von Besitz durch das Wetten, und das sind die Wettkämpfe, bei denen es von beiden Seiten einen Einsatz gibt -, sag zu ihnen: In ihnen liegen viele Schäden und Verderbnisse in Religion und Diesseits, Verstand und Besitz, und in ihnen liegen Nutzen für die Menschen im Sinne des Erwerbs von Besitz und anderem, und ihre Sünde ist größer als ihr Nutzen; denn sie halten vom Gedenken Allahs und vom Gebet ab, rufen Feindschaft und Hass unter den Menschen hervor und vernichten Besitz. Und das war eine Vorbereitung auf ihr Verbot. Und sie fragen dich nach dem Betrag, den sie von ihrem Besitz freiwillig und als Almosen ausgeben; sag zu ihnen: Gebt den Betrag aus, der über euren Bedarf hinausgeht. Auf ebensolche klare Darlegung macht Allah euch die Zeichen und die Bestimmungen des Gesetzes klar; damit ihr nachdenkt über das, was euch nützt, „über das Diesseits und das Jenseits“ [2:220, Übersetzung der Bedeutungen von Rowwad]. „Und sie fragen dich nach den Waisen“ [2:220, Übersetzung der Bedeutungen von Rowwad] - o Prophet -, wie sie mit ihnen in ihrem Lebensunterhalt und ihrem Besitz umgehen sollen. Sag zu ihnen: Eure Besserung für sie ist gut, so tut immer das für sie Nützlichere, und wenn ihr euch in allen Angelegenheiten des Lebensunterhalts mit ihnen zusammentut, so sind sie eure Brüder in der Religion. Und dem Bruder obliegt es, das Wohl seines Bruders zu wahren. Und Allah kennt den, der den Besitz der Waisen vergeudet, vom dem, der darauf bedacht ist, ihn zu verbessern. Und wenn Allah gewollt hätte, hätte Er es euch eng und schwer gemacht durch das Verbot des Zusammenlebens. Wahrlich, Allah ist allmächtig in Seiner Herrschaft, allweise in Seiner Schöpfung, Seiner Lenkung und Seiner Gesetzgebung.",
+   "backSentences": [
+    "The Muslims ask you - O Prophet - about the ruling on dealing in intoxicating drink in drinking, selling and buying - and intoxicating drink is everything that intoxicates, covering and veiling the mind, whether drunk or eaten - and they ask you about the ruling on gambling - which is taking or giving wealth by wagering, and these are contests in which there is a stake from both sides -, say to them: in them are many harms and corruptions in religion and this world, mind and wealth, and in them are benefits for people in the sense of earning wealth and other things, and their sin is greater than their benefit;",
+    "for they keep from the remembrance of Allah and from prayer, cause enmity and hatred among people and destroy wealth.",
+    "And this was a preparation for their prohibition.",
+    "And they ask you about the amount they spend of their wealth voluntarily and as alms; say to them: spend the amount that exceeds your need.",
+    "In such clear exposition Allah makes the signs and the rulings of the law clear to you;",
+    "so that you reflect on what benefits you, \"about this world and the Hereafter\" [2:220, translation of the meanings by Rowwad].",
+    "\"And they ask you about the orphans\" [2:220, translation of the meanings by Rowwad] - O Prophet -, how they should deal with them in their livelihood and their property.",
+    "Say to them: your improvement for them is good, so always do what is more beneficial for them, and if you mix with them in all affairs of livelihood, they are your brothers in religion.",
+    "And it is for the brother to look after the interest of his brother.",
+    "And Allah knows the one who wastes the property of the orphans from the one who is keen to improve it.",
+    "And if Allah had willed, He would have made it narrow and hard for you by prohibiting mixing.",
+    "Truly, Allah is All-Mighty in His dominion, All-Wise in His creation, His direction and His legislation."
+   ],
+   "backTranslation": "The Muslims ask you - O Prophet - about the ruling on dealing in intoxicating drink in drinking, selling and buying - and intoxicating drink is everything that intoxicates, covering and veiling the mind, whether drunk or eaten - and they ask you about the ruling on gambling - which is taking or giving wealth by wagering, and these are contests in which there is a stake from both sides -, say to them: in them are many harms and corruptions in religion and this world, mind and wealth, and in them are benefits for people in the sense of earning wealth and other things, and their sin is greater than their benefit; for they keep from the remembrance of Allah and from prayer, cause enmity and hatred among people and destroy wealth. And this was a preparation for their prohibition. And they ask you about the amount they spend of their wealth voluntarily and as alms; say to them: spend the amount that exceeds your need. In such clear exposition Allah makes the signs and the rulings of the law clear to you; so that you reflect on what benefits you, \"about this world and the Hereafter\" [2:220, translation of the meanings by Rowwad]. \"And they ask you about the orphans\" [2:220, translation of the meanings by Rowwad] - O Prophet -, how they should deal with them in their livelihood and their property. Say to them: your improvement for them is good, so always do what is more beneficial for them, and if you mix with them in all affairs of livelihood, they are your brothers in religion. And it is for the brother to look after the interest of his brother. And Allah knows the one who wastes the property of the orphans from the one who is keen to improve it. And if Allah had willed, He would have made it narrow and hard for you by prohibiting mixing. Truly, Allah is All-Mighty in His dominion, All-Wise in His creation, His direction and His legislation.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.salah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:220",
+     "sura": 2,
+     "aya": 220,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "über das Diesseits und das Jenseits",
+     "ar": "في الدنيا والآخرة",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:220",
+     "sura": 2,
+     "aya": 220,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und sie fragen dich nach den Waisen",
+     "ar": "ويسألونك عن اليتامى",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:221",
+   "ar": "ولا تتزوجوا -أيها المسلمون- المشركات عابدات الأوثان، حتى يدخلن في الإسلام. واعلموا أن امرأة مملوكة لا مال لها ولا حسب، مؤمنةً بالله، خير من امرأة مشركة، وإن أعجبتكم المشركة الحرة. ولا تُزَوِّجوا نساءكم المؤمنات -إماء أو حرائر- للمشركين حتى يؤمنوا بالله ورسوله. واعلموا أن عبدًا مؤمنًا مع فقره، خير من مشرك، وإن أعجبكم المشرك. أولئك المتصفون بالشرك رجالا ونساءً يدعون كل مَن يعاشرهم إلى ما يؤدي به إلى النار، والله سبحانه يدعو عباده إلى دينه الحق المؤدي بهم إلى الجنة ومغفرة ذنوبهم بإذنه، ويبين آياته وأحكامه للناس؛ لكي يتذكروا، فيعتبروا.",
+   "sentences": [
+    "Und heiratet - o ihr Muslime - nicht die götzendienerischen Frauen, die Götzenbilder anbeten, bis sie in den Islam eintreten.",
+    "Und wisst, dass eine besitzlose Sklavin ohne Vermögen und Abstammung, die an Allah glaubt, besser ist als eine götzendienerische Frau, auch wenn die freie Götzendienerin euch gefällt.",
+    "Und verheiratet eure gläubigen Frauen - Sklavinnen oder Freie - nicht an Götzendiener, bis sie an Allah und Seinen Gesandten glauben.",
+    "Und wisst, dass ein gläubiger Sklave bei seiner Armut besser ist als ein Götzendiener, auch wenn der Götzendiener euch gefällt.",
+    "Jene, die durch den Götzendienst gekennzeichnet sind, Männer wie Frauen, rufen jeden, der mit ihnen umgeht, zu dem, was ihn ins Feuer führt, und Allah - gepriesen sei Er - ruft Seine Diener zu Seiner wahren Religion, die sie ins Paradies und zur Vergebung ihrer Sünden führt, mit Seiner Erlaubnis, und macht Seine Zeichen und Bestimmungen den Menschen klar;",
+    "damit sie bedenken und sich Lehre nehmen."
+   ],
+   "text": "Und heiratet - o ihr Muslime - nicht die götzendienerischen Frauen, die Götzenbilder anbeten, bis sie in den Islam eintreten. Und wisst, dass eine besitzlose Sklavin ohne Vermögen und Abstammung, die an Allah glaubt, besser ist als eine götzendienerische Frau, auch wenn die freie Götzendienerin euch gefällt. Und verheiratet eure gläubigen Frauen - Sklavinnen oder Freie - nicht an Götzendiener, bis sie an Allah und Seinen Gesandten glauben. Und wisst, dass ein gläubiger Sklave bei seiner Armut besser ist als ein Götzendiener, auch wenn der Götzendiener euch gefällt. Jene, die durch den Götzendienst gekennzeichnet sind, Männer wie Frauen, rufen jeden, der mit ihnen umgeht, zu dem, was ihn ins Feuer führt, und Allah - gepriesen sei Er - ruft Seine Diener zu Seiner wahren Religion, die sie ins Paradies und zur Vergebung ihrer Sünden führt, mit Seiner Erlaubnis, und macht Seine Zeichen und Bestimmungen den Menschen klar; damit sie bedenken und sich Lehre nehmen.",
+   "backSentences": [
+    "And do not marry - O you Muslims - idolatrous women who worship idols, until they enter Islam.",
+    "And know that a slave woman without wealth or lineage who believes in Allah is better than an idolatrous woman, even if the free idolatress pleases you.",
+    "And do not marry your believing women - slaves or free - to idolaters, until they believe in Allah and His Messenger.",
+    "And know that a believing slave with his poverty is better than an idolater, even if the idolater pleases you.",
+    "Those marked by idolatry, men and women, call whoever associates with them to what leads him to the Fire, and Allah - glorified is He - calls His servants to His true religion that leads them to Paradise and to the forgiveness of their sins, by His permission, and makes His signs and rulings clear to people;",
+    "so that they reflect and take a lesson."
+   ],
+   "backTranslation": "And do not marry - O you Muslims - idolatrous women who worship idols, until they enter Islam. And know that a slave woman without wealth or lineage who believes in Allah is better than an idolatrous woman, even if the free idolatress pleases you. And do not marry your believing women - slaves or free - to idolaters, until they believe in Allah and His Messenger. And know that a believing slave with his poverty is better than an idolater, even if the idolater pleases you. Those marked by idolatry, men and women, call whoever associates with them to what leads him to the Fire, and Allah - glorified is He - calls His servants to His true religion that leads them to Paradise and to the forgiveness of their sins, by His permission, and makes His signs and rulings clear to people; so that they reflect and take a lesson.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.jannah",
+    "m.mushrikun",
+    "m.nar",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:222",
+   "ar": "ويسألونك عن الحيض- وهو الدم الذي يسيل من أرحام النساء جِبِلَّة في أوقات مخصوصة-، قل لهم -أيها النبي-: هو أذى مستقذر يضر من يَقْرَبُه، فاجتنبوا جماع النساء مدة الحيض حتى ينقطع الدم، فإذا انقطع الدم، واغتسلن، فجامعوهن في الموضع الذي أحلَّه الله لكم، وهو القبل لا الدبر. إن الله يحب عباده المكثرين من الاستغفار والتوبة، ويحب عباده المتطهرين الذين يبتعدون عن الفواحش والأقذار.",
+   "sentences": [
+    "Und sie fragen dich nach der Menstruation - das ist das Blut, das aus den Gebärmüttern der Frauen von Natur aus zu bestimmten Zeiten fließt -, sag zu ihnen - o Prophet: Sie ist ein unreines Leiden, das dem schadet, der ihr nahekommt, so meidet den Beischlaf mit Frauen während der Zeit der Menstruation, bis das Blut aufhört, und wenn das Blut aufgehört hat und sie die Ganzkörperwaschung vorgenommen haben, so verkehrt mit ihnen an der Stelle, die Allah euch erlaubt hat, und das ist die Scheide, nicht der After.",
+    "Wahrlich, Allah liebt Seine Diener, die oft um Vergebung bitten und bereuen, und liebt Seine Diener, die sich rein halten, die Schändliches und Schmutz meiden."
+   ],
+   "text": "Und sie fragen dich nach der Menstruation - das ist das Blut, das aus den Gebärmüttern der Frauen von Natur aus zu bestimmten Zeiten fließt -, sag zu ihnen - o Prophet: Sie ist ein unreines Leiden, das dem schadet, der ihr nahekommt, so meidet den Beischlaf mit Frauen während der Zeit der Menstruation, bis das Blut aufhört, und wenn das Blut aufgehört hat und sie die Ganzkörperwaschung vorgenommen haben, so verkehrt mit ihnen an der Stelle, die Allah euch erlaubt hat, und das ist die Scheide, nicht der After. Wahrlich, Allah liebt Seine Diener, die oft um Vergebung bitten und bereuen, und liebt Seine Diener, die sich rein halten, die Schändliches und Schmutz meiden.",
+   "backSentences": [
+    "And they ask you about menstruation - which is the blood that flows from the wombs of women naturally at specific times -, say to them - O Prophet: it is an impure harm that harms whoever approaches it, so avoid intercourse with women during the time of menstruation until the blood stops, and when the blood has stopped and they have performed the full wash, then have intercourse with them in the place that Allah has made lawful for you, and that is the vagina, not the anus.",
+    "Truly, Allah loves His servants who often ask forgiveness and repent, and loves His servants who keep themselves pure, who keep away from indecencies and filth."
+   ],
+   "backTranslation": "And they ask you about menstruation - which is the blood that flows from the wombs of women naturally at specific times -, say to them - O Prophet: it is an impure harm that harms whoever approaches it, so avoid intercourse with women during the time of menstruation until the blood stops, and when the blood has stopped and they have performed the full wash, then have intercourse with them in the place that Allah has made lawful for you, and that is the vagina, not the anus. Truly, Allah loves His servants who often ask forgiveness and repent, and loves His servants who keep themselves pure, who keep away from indecencies and filth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:223",
+   "ar": "نساؤكم موضع زرع لكم، تضعون النطفة في أرحامهن، فَيَخْرج منها الأولاد بمشيئة الله، فجامعوهن في محل الجماع فقط، وهو القبل بأي كيفية شئتم، وقَدِّموا لأنفسكم أعمالا صالحة بمراعاة أوامر الله، وخافوا الله، واعلموا أنكم ملاقوه للحساب يوم القيامة. وبشِّر المؤمنين -أيها النبي- بما يفرحهم ويسرُّهم من حسن الجزاء في الآخرة.",
+   "sentences": [
+    "Eure Frauen sind ein Saatfeld für euch, ihr legt den Samen in ihre Gebärmütter, und daraus kommen die Kinder mit dem Willen Allahs hervor; so verkehrt mit ihnen nur am Ort des Verkehrs, und das ist die Scheide, in jeder Weise, die ihr wollt, und schickt für euch selbst gute Werke voraus durch Beachtung der Befehle Allahs, und fürchtet Allah, und wisst, dass ihr Ihm zur Abrechnung am Tag der Auferstehung begegnen werdet.",
+    "Und verkünde den Gläubigen - o Prophet - das, was sie erfreut und beglückt, an guter Vergeltung im Jenseits."
+   ],
+   "text": "Eure Frauen sind ein Saatfeld für euch, ihr legt den Samen in ihre Gebärmütter, und daraus kommen die Kinder mit dem Willen Allahs hervor; so verkehrt mit ihnen nur am Ort des Verkehrs, und das ist die Scheide, in jeder Weise, die ihr wollt, und schickt für euch selbst gute Werke voraus durch Beachtung der Befehle Allahs, und fürchtet Allah, und wisst, dass ihr Ihm zur Abrechnung am Tag der Auferstehung begegnen werdet. Und verkünde den Gläubigen - o Prophet - das, was sie erfreut und beglückt, an guter Vergeltung im Jenseits.",
+   "backSentences": [
+    "Your women are a tilth for you, you place the seed in their wombs, and from it the children come forth by the will of Allah; so have intercourse with them only at the place of intercourse, and that is the vagina, in whatever manner you wish, and send ahead for yourselves good deeds by observing the commands of Allah, and fear Allah, and know that you will meet Him for the reckoning on the Day of Resurrection.",
+    "And give good news to the believers - O Prophet - of what pleases and delights them of good recompense in the Hereafter."
+   ],
+   "backTranslation": "Your women are a tilth for you, you place the seed in their wombs, and from it the children come forth by the will of Allah; so have intercourse with them only at the place of intercourse, and that is the vagina, in whatever manner you wish, and send ahead for yourselves good deeds by observing the commands of Allah, and fear Allah, and know that you will meet Him for the reckoning on the Day of Resurrection. And give good news to the believers - O Prophet - of what pleases and delights them of good recompense in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.hisab",
+    "m.muminun",
+    "m.nabi",
+    "m.qiyamah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
