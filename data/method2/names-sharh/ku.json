@@ -1136,6 +1136,13 @@
       "status": "pass",
       "fixed": true,
       "note": "a list of three Names, as en, de, ur and fa render it: «پزیشک (تەبیب)» read «الطيب» (the Good) as «الطبيب» (the physician), and «سەرۆک» made «السيد» a common noun; the Names are written in their Arabic form, as the ku file writes the Names | changes: item: «سەرۆک (سەید)،» → «السيد،»; «پزیشک (تەبیب)» → «الطيب» | rewritten by the reviewer: for the Sonnet check (decision 169)"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "A list of three Names in their Arabic form (السيد، الشافي، الطيب); «الطيب» is no longer read as the physician. Nothing translated, no quote needed. Basis, scholar and page match; the back is honest English. Non-blocking: the translatorNote still describes the old «پزیشک (تەبیب)» wording."
      }
     },
     {
@@ -2210,6 +2217,13 @@
       "status": "pass",
       "fixed": true,
       "note": "«الجبار للقلوب المنكسرة» is the One who mends them; «الجبار بۆ دڵە شکاوەکان» (Al-Jabbar for the broken hearts) left the mending unsaid; now a clause that says it, «الرؤوف» named beside «میهرەبان» | changes: item: «میهرەبان،» → «میهرەبان (الرؤوف)،»; «بۆ» → «کە»; «بۆ» → «»; «بۆ» → «»; «» → «چاک دەکاتەوە» | rewritten by the reviewer: for the Sonnet check (decision 169)"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "«الرؤوف» as «میهرەبان (الرؤوف)»; «الجبار» who mends («چاک دەکاتەوە») the broken hearts, the weak and unable, and whoever takes refuge in Him and turns to Him: the Arabic says all three objects, the verb and the subject (Allah) are not reversed, no negation lost. No ayah or hadith run in the item. The back is honest English."
      }
     },
     {
@@ -7613,6 +7627,13 @@
       "status": "pass",
       "fixed": true,
       "note": "2:37, the translator's split: the span «ئەمجا ئادەم» (then Adam) carried no verb, so «فتلقى» was said nowhere; Kurdish puts the verb last, so the shortest span that says the run is Bamoki's clause up to «وەرگرت» (received), and the words in it beyond the run are the very words the scholar quotes next, as fa passed this item; «من ربه كلمات» keeps its span, with Bamoki's bracket and its stray space as the source has them; «وألهمه الله» was «خوا وای لە دڵ خستە», now «خوا ئیلهامی بۆ کرد» (Allah inspired him); 7:23 as before | changes: item: «ئادەم»» → «ئادەم چەند ووتەیەکی (پاڕانەوەی ) لە پەروەردگارییەوە وەرگرت»»; «وای لە دڵ خستە» → «ئیلهامی بۆ کرد:»; «پەروەردگارییەوە»» → «پەروەردگارییەوە»،» | rewritten by the reviewer: for the Sonnet check (decision 169)"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Bamoki 2:37 clause up to «وەرگرت» and the clause «چەند ووتەیەکی … پەروەردگارییەوە», and 7:23 «ئەی پەروەردگارمان ئێمە ستەممان لەخۆمان کرد», are verbatim spans of QuranEnc kurdish_bamoki 1.1.1 (checked by substring, the bracket and its stray space kept). The glosses «وەریگرت و فێر بوو» (تلقف وتلقن), «ئیلهامی بۆ کرد» (ألهمه الله), «ئەوەش ئەم فەرمایشتەیە» (وهي قوله) say what the Arabic says; Adam is the subject and Allah the inspirer; no run word is translated outside a quote. Back honest. Non-blocking: the translatorNote describes the old three-span split."
      }
     },
     {
@@ -16342,7 +16363,14 @@
       "fixed": true,
       "note": "the conditional had no main clause in our words («لە فەرموودەکەدا ئەمە هاتووە:» broke it off); the hadith quote now stands as its answer, with «as came in the Qudsi hadith» after it, so the first person is plainly Allah's in the hadith"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Hadith 4810: the quote «ئەمه هیچ له موڵکی من كەم ناكات» is a verbatim span of HadeethEnc ku (spelling kept); first person kept in Allah's own words as the Qudsi hadith, then named «وەک لە فەرموودە قودسییەکەدا هاتووە» (decisions 114, 208, 211 (أ)). The conditional «ئەگەر … ببەخشێت» now has its answer; the negation is kept («كەم ناكات»). The giver is implicit (3rd person singular), as in the Arabic «أعطى». The basis (Saadi p.220, the Giver gave each what he asked and nothing lessened from His kingdom) matches. Back honest."
+     }
     },
     {
      "id": "name-51.deep.1",
@@ -16716,7 +16744,14 @@
       "fixed": true,
       "note": "«شەریعەتەکەی … دانا» made His law the subject that laid things down; the Arabic is «شرعه … جميع ما يحتاجه المكلفون» (He legislated all they need): now «هەموو ئەو شتانەی بە شەرع داناوە»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Says what the Arabic says: His opening by His religious ruling is that, on the tongues of His messengers, He has legislated all that the accountable (المكلفون) need, and by it they stay upright on the straight path; the subject and object of «شرعه … جميع ما يحتاجه» are no longer reversed. No negation or attribute lost; no quotes needed. The back is honest English."
+     }
     },
     {
      "id": "name-52.deep.2",
@@ -17398,7 +17433,14 @@
       "fixed": true,
       "note": "«هەموو بوونەوەرەکانی زاڵ کردووە» said He made all beings prevail; now «بەسەر … دا زاڵ بووە». The elliptical end is read as one clause, «دانت لقدرته ومشيئته مواد وعناصر العالم» (the materials and elements of the world yielded to His power and will), with «أو» kept as «یان»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "«قهر» as «زاڵ بووە» (He has prevailed over all beings), «ذلت» as «زەلیل بوون بۆی» (humbled before Him), «دانت لقدرته ومشيئته» as «ملکەچی توانا و ویستی بوون» (yielded to His power and will), «أو» kept as «یان». The reading of the elliptical end as materials and elements of the upper and lower world yielding to His power and will is a defensible reading of the Arabic. No attribute explained away; no quotes needed; the back is honest English."
+     }
     },
     {
      "id": "name-54.deep.5",
@@ -19972,7 +20014,14 @@
       "fixed": true,
       "note": "the second clause was garbled («تەنها بۆ گەورەیی ئەو شایستەی کیبریایە», only for His greatness is it worthy of grandeur); now jabarut and kibriya are the subjects, as «لا تليق الجبرية إلا له، ولا التكبر إلا لعظمته»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Jabarut («جەبەروت») and kibriya («کیبریا») are the subjects, each fitting Him alone, as «لا تليق الجبرية إلا له، ولا التكبر إلا لعظمته»; the exclusivity («تەنها») is kept in both clauses, and takabbur is read as His right, not the vice. No attribute explained away; no quotes needed; the back is honest English."
+     }
     },
     {
      "id": "name-63.easy.0",
@@ -23571,7 +23620,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
-     "tr": "المقدس ئەو کەسەی سەلامەتە لە هەموو عەیب و ئافەت و کەموکورتییەک، مەزنکراو و شکۆدارکراو",
+     "tr": "المقدس ئەو کەسەی سەلامەتە لە هەموو عەیب و ئافەت و کەموکورتییەک، بە گەورە ڕاگیراو و شکۆدارکراو",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -23581,8 +23630,8 @@
      "back": "Al-Muqaddas, the one safe from every fault, blight and deficiency, the Magnified, the Glorified",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "«المعظم» was «مەزنکراو» (made great); now «بە گەورە ڕاگیراو» (held great), as the 1–50 review corrected it on card 40 (40.meaning.0), because the passive «made great» says someone made Him great | changes: item: «مەزنکراو» → «بە گەورە ڕاگیراو»"
      }
     },
     {
@@ -24580,7 +24629,14 @@
       "fixed": true,
       "note": "ruling on 3566 (decision 216 (أ)): HadeethEnc ku «I can never describe and praise You in the way You have described and praised Yourself» does not leave the bare «I cannot praise You» that failed am: it bounds our praise by His own praise of Himself, which is the «as befits You» sense that passed tr, hi and ru, and it carries «كما أثنى على نفسه» word for word. So the run is quoted in HadeethEnc's words, in the second person as tr, hi, ru and ha (decisions 114, 211 (أ), 215), with «as the hadith says» before it (the source's double space kept)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Hadith 3566: the quote is a verbatim span of HadeethEnc ku (the source's double space kept) and carries «كما أثنى على نفسه» word for word, in the second person as in the hadith (decisions 114, 183, 211 (أ), 216 (أ)); it bounds our praise by His own praise of Himself, so the sense of «لا يحصى أحد ثناء عليه» is kept (unlike the bare «I cannot praise You» that failed in am). The Arabic «النعوت» is «وەسفەکان» (attributes), not names, and the other clauses (vast in greatness, authority, kingship, bounty, kindness) match. Back honest. Non-blocking: the translatorNote still says the run stays Arabic, which the item no longer does."
+     }
     },
     {
      "id": "name-78.meaning.1",
@@ -26475,7 +26531,14 @@
       "fixed": true,
       "note": "ruling on 6:114: the span keeps the question with its question word, as the Hausa fix. But «أحاكم إليه، وأتقيد بأوامره ونواهيه» were statements after it («حوکم بۆ ئەو دەبەم، و پابەند دەبم …», I take judgment to him and bind myself), so the speaker affirmed what the question denies; they now stay inside the question, about the other judge: «تا حوکمی بۆ ببەم و پابەندی فەرمان و قەدەغەکانی ببم؟»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Bamoki 6:114 «جا ئایا جگە لەخوا دادوەرێکی تر بۆ خۆم بڕیار بدەم؟» is a verbatim span with its question word, so the ayah stays a question; «تا حوکمی بۆ ببەم و پابەندی فەرمان و قەدەغەکانی ببم؟» keeps the scholar's relative clauses inside the question and about the other judge (so the speaker affirms nothing the question denies); «جگە لە خوا حوکمی لەسەر دراوە، حاکم نییە» says «غير الله محكوم عليه لا حاكم» with its negation. Back honest. Non-blocking: the translatorNote still quotes the old «حوکم بۆ ئەو دەبەم»."
+     }
     },
     {
      "id": "name-84.easy.0",
@@ -30619,7 +30682,14 @@
       "fixed": true,
       "note": "«لە ڕقلێبووترین خەڵکە لای ئەو ئەو کەسەی …» was garbled (a copula on «people» and no predicate); now «لە ڕقلێبووترینی خەڵک لای ئەو، ئەو کەسەیە کە …» (among the people most hateful to Him is the one who…); «أمقت» stays hatred (decision 162)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Hadith 3756: the quote «کە ڕۆژ بووەوە داپۆشین وسیتری خوای گەورەی لەسەر خۆی لابرد» is a verbatim span of HadeethEnc ku, standing for «فيصبح يكشف ستر الله عليه»; «أمقت» stays hatred (decision 162), and the sentence now has its predicate: among the people most hateful to Him is the one who spends the night in sin while Allah covers him. Subject and object as in the Arabic; back honest."
+     }
     },
     {
      "id": "name-96.deep.3",
@@ -30988,7 +31058,14 @@
       "fixed": true,
       "note": "«يقابل … بالصبر» was «بەرامبەر بکات» (make opposite); now «وەڵامی … بداتەوە» (answer); in the basis «الصفح» was «پەردەپۆشی» (covering), now «چاوپۆشی» (overlooking)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 114, 162, 183, 199, 208, 211, 216, 228, 243, 246)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The believer answers people's harm with patience (ئارامی) and pardon (لێبوردن), and even with kindness in word and deed: «يقابل … بالصبر والعفو، بل بالإحسان» is said with its subject and object the right way round. The basis (19:47, Saadi) matches: «الصفح والعفو» are «چاوپۆشی و لێبوردن». No quotes needed; back honest."
+     }
     },
     {
      "id": "name-97.deep.4",
