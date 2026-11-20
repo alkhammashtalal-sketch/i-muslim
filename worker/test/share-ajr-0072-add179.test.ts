@@ -21,9 +21,12 @@ const packOf = (l: string) => JSON.parse(read(`web/src/i18n/packs/${l}.json`)) a
 const words = (l: string): Record<string, string> => ((PACK_LANGS as readonly string[]).includes(l) ? packOf(l)[TABLE] : (HOME_CARDS as Record<string, Record<string, string>>)[l])
 
 describe('its place in «يومك»', () => {
-  it('a card of the layout, right after «من أقوال السلف», shown and folded by default; opened in place, not a tool card', () => {
+  it('a card of the layout, after the day’s texts, shown and folded by default; opened in place, not a tool card', () => {
+    // by default after «من أقوال السلف» and the cards add-on 0072-add220 §2 keeps with it («أذكار» right after it, then
+    // «رمضان» in its season): the first card after them
     const ids = CARD_IDS as readonly string[]
-    expect(ids.indexOf('shareAjr')).toBe(ids.indexOf('salaf') + 1)
+    for (const id of ['name', 'qudsi', 'ayah', 'hadith', 'salaf', 'mawaqif', 'ramadan']) expect(ids.indexOf('shareAjr'), id).toBeGreaterThan(ids.indexOf(id))
+    expect(ids.indexOf('shareAjr')).toBe(ids.indexOf('ramadan') + 1)
     expect(defaultLayout().cards.find((c) => c.id === 'shareAjr')).toEqual({ id: 'shareAjr', on: true, size: 'compact' })
     expect(TOOL_CARDS).not.toContain('shareAjr')
     // a reader's layout from before it comes back with it, in its place, shown
