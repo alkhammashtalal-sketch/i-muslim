@@ -1989,147 +1989,150 @@
    "translit": "ʿIkrima",
    "render": "عکرمه",
    "back": "Ikrimah",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.alibintalhah": {
    "ar": "علي بن أبي طلحة",
    "translit": "ʿAlī b. Abī Ṭalḥa",
    "render": "علي بن ابی طلحه",
    "back": "Ali ibn Abi Talhah",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072); the review keeps «ابی» (Persian ی): HadeethEnc's Pashto writes kunyas so («ابی سفیان»، «ابی العاص»), and with the final Pashto ي the names checker reads «بن ابي طلحه» as three Arabic words, because it matches «علي» (name.ali) first"
   },
   "name.ibrahim": {
    "ar": "إبراهيم",
    "translit": "Ibrāhīm",
    "render": "ابراهيم",
    "back": "Ibrahim",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.yaqub": {
    "ar": "يعقوب",
    "translit": "Yaʿqūb",
    "render": "یعقوب",
    "back": "Yaqub",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.adam": {
    "ar": "آدم",
    "translit": "Ādam",
    "render": "آدم",
    "back": "Adam",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.ismail": {
    "ar": "إسماعيل",
    "translit": "Ismāʿīl",
    "render": "اسماعيل",
    "back": "Ismail",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.wahb": {
    "ar": "وهب بن منبه",
    "translit": "Wahb b. Munabbih",
    "render": "وهب بن منبه",
    "back": "Wahb ibn Munabbih",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.mujahid": {
    "ar": "مجاهد",
    "translit": "Mujāhid",
    "render": "مجاهد",
    "back": "Mujahid",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.dahhakshort": {
    "ar": "الضحاك",
    "translit": "al-Ḍaḥḥāk",
    "render": "الضحاک",
    "back": "ad-Dahhak (ibn Muzahim)",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.ibnzayd": {
    "ar": "ابن زيد",
    "translit": "Ibn Zayd",
    "render": "ابن زید",
    "back": "Ibn Zayd",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.atiyyah": {
    "ar": "عطية",
    "translit": "ʿAṭiyya",
    "render": "عطیه",
    "back": "Atiyyah",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.matarwarraq": {
    "ar": "مطر الوراق",
    "translit": "Maṭar al-Warrāq",
    "render": "مطر الوراق",
    "back": "Matar al-Warraq",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.suddi": {
    "ar": "السدي",
    "translit": "al-Suddī",
    "render": "السدي",
    "back": "as-Suddi",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.ata": {
    "ar": "عطاء",
    "translit": "ʿAṭāʾ",
    "render": "عطاء",
    "back": "Ata",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.saidibnjubayr": {
    "ar": "سعيد بن جبير",
    "translit": "Saʿīd b. Jubayr",
    "render": "سعید بن جبیر",
    "back": "Said ibn Jubayr",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.zakariyya": {
    "ar": "زكريا",
    "translit": "Zakariyyā",
    "render": "زکریا",
    "back": "Zakariyya",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.ibnuthaymin": {
    "ar": "ابن عثيمين",
    "translit": "Ibn ʿUthaymīn",
    "render": "ابن عثیمین",
    "back": "Ibn Uthaymin",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.amash": {
    "ar": "الأعمش",
    "translit": "al-Aʿmash",
    "render": "الاعمش",
    "back": "al-Amash",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.shaqiq": {
    "ar": "شقيق",
    "translit": "Shaqīq",
    "render": "شقیق",
    "back": "Shaqiq",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.abuwail": {
    "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
    "translit": "Abū Wāʾil",
    "render": "ابو وائل",
    "back": "Abu Wail",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   },
   "name.saadi": {
    "ar": "السعدي",
    "translit": "al-Saʿdī",
    "render": "السعدي",
    "back": "as-Sa'di",
-   "note": "added for the names sharh (ps), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ps), Claude Sonnet, method 2; reviewed by an independent Opus review (claude-opus-5-5, 2026-11-20, names-sharh-ps-1.3-0072)"
   }
  },
  "templates": {
