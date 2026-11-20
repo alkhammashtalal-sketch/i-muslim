@@ -1755,6 +1755,174 @@
    "back": "Ibn Abi Shaybah",
    "status": "draft",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "ഇക്രിമ",
+   "back": "Ikrimah",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.alibintalhah": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "അലി ഇബ്നു അബീ ത്വൽഹ",
+   "back": "Ali ibn Abi Talhah",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "ഇബ്രാഹീം",
+   "back": "Ibrahim",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "യഅ്ഖൂബ്",
+   "back": "Yaqub",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "ആദം",
+   "back": "Adam",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "ഇസ്മാഈൽ",
+   "back": "Isma'il",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.wahb": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "വഹ്ബ് ബ്നു മുനബ്ബിഹ്",
+   "back": "Wahb ibn Munabbih",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "മുജാഹിദ്",
+   "back": "Mujahid",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.dahhakshort": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "ദ്വഹ്ഹാക്",
+   "back": "al-Dahhak (ibn Muzahim)",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072); the bare «الضحاك» of Ibn Kathir's tafsir (61.meaning.2 from Ibn Abbas, 70.deep.3 on «المقيت») is ad-Dahhak ibn Muzahim, the tafsir transmitter, as hi's note says; not s.name.dahhak (ad-Dahhak ibn Abd al-Rahman of the salaf cards), one rendering for the one Arabic word"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "ഇബ്നു സൈദ്",
+   "back": "Ibn Zayd",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "അത്വിയ്യ",
+   "back": "Atiyyah",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "മത്വർ അൽ-വർറാഖ്",
+   "back": "Matar al-Warraq",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072); the review: «ط» is «ത്വ», as in «അത്വാഅ്», «ത്വൽഹ» of this file"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "al-Suddī",
+   "render": "അസ്-സുദ്ദി",
+   "back": "al-Suddi",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "അത്വാഅ്",
+   "back": "Ata",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "സഈദ് ബ്നു ജുബൈർ",
+   "back": "Said ibn Jubayr",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "സകരിയ്യാ",
+   "back": "Zakariyya",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072); the review: «സകരിയ്യാ» with the long «ā», as Kunhi writes the prophet in 21:89 (decision 96: a prophet's name as the language's QuranEnc translator writes it)"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "ഇബ്നു ഉസൈമീൻ",
+   "back": "Ibn Uthaymin",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "അൽ-അഅ്മശ്",
+   "back": "al-A'mash",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "ശഖീഖ്",
+   "back": "Shaqiq (ibn Salamah)",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "അബൂ വാഇൽ",
+   "back": "Abu Wa'il",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "അസ്-സഅ്ദി",
+   "back": "al-Sa'di",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (ml), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-ml-1.3-0072)"
   }
  },
  "templates": {
