@@ -14576,7 +14576,13 @@
       "note": "item: the translator's fail overturned: Thai puts «จะรอดพ้นจากพระองค์ได้» (عنه) after the atom's weight, so the only span that says the whole run also carries 34:3's heavens, earth, smaller and greater; those are no claim new to the card: the basis beside it (Sa'di, with 10:61) says exactly them. Our «ไม่มีสิ่งใดเลือนหายไป», which said the run a second time, dropped. Sonnet check (decision 169)"
      },
      "translatorBack": "And He does not neglect, does not forget, and nothing is lost, {1}.",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span verbatim from Rowwad 34:3 (thai_rwwad 1.0.1); it cannot be shorter because Thai puts «จะรอดพ้นจากพระองค์ได้» after the heavens/earth/smaller/greater clause, and those words are the scholar's own basis (Sa'di 10:61) in the same card. Our words (ไม่ทรงเผลอ, ไม่ทรงลืม) follow the Arabic item, third person, no I or We, no run translated by us. Back fair."
+     }
     },
     {
      "id": "name-48.easy.2",
@@ -20723,7 +20729,13 @@
       "note": "item: the translator's fail not upheld on this card (as zh): Rowwad's «ณ ที่พระเจ้าผู้ทรงอานุภาพ» says «مقتدر», this card's Name, as «ผู้ทรงอานุภาพ»; «พระเจ้า» for «مليك» is glossed at once by Ibn Kathir's «الملك العظيم» («ราชาผู้ยิ่งใหญ่»), so the span says the run; the Arabic kept alone is replaced. On card 72, where «مليك» is the Name, the fail stands. Sonnet check (decision 169)"
      },
      "translatorBack": "{1} that is: with the great King, creator and determiner of all things, who is able over what He wills of what they ask and want.",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span verbatim from Rowwad 54:55, trimmed of the preceding clause. Rowwad's «พระเจ้า» for «مليك» is looser than Ibn Kathir's gloss, but our next words give «ราชาผู้ยิ่งใหญ่» at once, so it reads clearly. Our gloss follows the Arabic item word for word (creator, determiner, power over what they ask), nothing added. Back fair."
+     }
     },
     {
      "id": "name-69.meaning.1",
@@ -23021,7 +23033,13 @@
       "note": "item: the translator's fail overturned: Rowwad's 15:23 «เราเป็นผู้คงอยู่» (the ones who remain) is the meaning this very card gives al-Warith (Sa'di in 77.meaning.2: «خير الوارثين أي: خير الباقين»; 77.easy.0: «الوارث هو الباقي بعد فناء الخلق»), and Rowwad's bracket «(แต่เพียงผู้เดียว เป็นผู้ครอบครองทุกสิ่ง)» carries the inheriting of all things; so the span says the run (FORCE, decision 168), in the ayah's own first person, and the Arabic kept alone is replaced. Sonnet check (decision 169)"
      },
      "translatorBack": "{1} as He said: {2}",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Both spans verbatim (15:23 and whole 19:40 from Rowwad). «เราเป็นผู้คงอยู่» matches the card's own gloss of al-Warith (Sa'di 21:89 «الباقين»). The bracket «แต่เพียงผู้เดียว เป็นผู้ครอบครองทุกสิ่ง» adds a little (alone, all things) but it is Rowwad's own bracket, inseparable from the sentence, and Sa'di's own 15:23 gloss on the card says «وحده»; accepted. «เรา» appears only inside the ayah spans; our words use «พระองค์» only. Back fair."
+     }
     },
     {
      "id": "name-77.meaning.1",
@@ -23491,7 +23509,13 @@
       "note": "item: the translator's fail overturned (as fr and de on 4:130): in this ayah «واسعا» is the vastness He enriches the parted spouses from («من سعته»), and Sa'di's gloss in this very item opens «كثير الفضل»; Rowwad's «ทรงเปี่ยมล้นด้วยความมั่งมี» (overflowing in riches) says that sense, and the gloss after it at once widens it to vast mercy, so the span says the run here; the Arabic kept alone is replaced. Sonnet check (decision 169)"
      },
      "translatorBack": "{1} that is: of abundant bounty, wide mercy; His mercy and kindness reach wherever His knowledge reaches.",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span verbatim from Rowwad 4:130 and the shortest that says «واسعا». «ทรงเปี่ยมล้นด้วยความมั่งมี» narrows «vast» to riches, but the ayah is about enriching from His vastness and Sa'di's gloss that follows («كثير الفضل») is rendered faithfully and widens it. Our words follow the Arabic item exactly, third person. Back fair."
+     }
     },
     {
      "id": "name-78.deep.2",
