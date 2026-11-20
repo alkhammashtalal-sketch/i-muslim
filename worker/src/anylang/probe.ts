@@ -28,6 +28,8 @@ export async function handleProbe(request: Request, env: Env, url: URL): Promise
   const model = body?.model ?? (body?.task === 'back' ? cfg.reviewModel : cfg.translateModel)
   if (!models.includes(model)) return json({ ok: false, error: 'model not allowed' }, 400)
   if (items.length > 80) return json({ ok: false, error: 'too many items' }, 400)
+  // an interface string's Arabic never reaches a model (method2.ts masks it on the routes; this door has no mask)
+  if (body?.task === 'translate-ui' && items.some((x) => /\p{Script=Arabic}/u.test(x))) return json({ ok: false, error: 'arabic in an interface item' }, 400)
   const target = t && typeof t.code === 'string' && typeof t.english === 'string' && typeof t.script === 'string' ? t : null
   const messages =
     body?.task === 'ping'

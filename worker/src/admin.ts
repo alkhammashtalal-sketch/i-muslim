@@ -14,6 +14,7 @@ import { askGeneral, callLlm, listModels } from './llm'
 import { embed, retrieve, type Mode, type RetrieveOptions } from './retrieve'
 import { handleHadithGradeIndex, handleHadithIndex } from './hadith-index'
 import { handleFatwaIndex } from './fatwa-index'
+import { handleWarm } from './anylang/warm'
 
 const MAX_BATCH = 50
 
@@ -354,6 +355,8 @@ export async function handleAdmin(request: Request, env: Env, path: string): Pro
     '/api/admin/general': handleGeneral,
     '/api/admin/llm-probe': handleLlmProbe,
     '/api/admin/explain-sample': handleExplainSample,
+    // the language packs' one-time warm-up (add-on 0072-add210 §1; anylang/warm.ts), through its preview of env next
+    '/api/admin/anylang-warm': handleWarm,
   }
   const handler = routes[path]
   if (!handler) return null

@@ -50,6 +50,29 @@ export function chrf(hyp: string, ref: string, beta = 2, maxN = 6): number {
 export const placeholders = (s: string): string[] => (s.match(/\{[A-Za-z0-9_]+\}/g) ?? []).slice().sort()
 export const samePlaceholders = (src: string, out: string): boolean => placeholders(src).join('|') === placeholders(out).join('|')
 
+/** Every Arabic-script segment of an interface string (a word, or words with only spaces between them: «العلي العظيم»,
+ *  «ر ح م», ﷺ, ۩), with its marks. Never given to a model (CLAUDE.md §1, decision 114: words of a narration, of the
+ *  Mushaf, a name): each becomes a slot {ARn} and goes back verbatim after the translation (as content.ts withSlots). */
+const AR_SEG = /\p{Script=Arabic}[\p{Script=Arabic}\p{M}ـ‌‍]*(?:\s+\p{Script=Arabic}[\p{Script=Arabic}\p{M}ـ‌‍]*)*/gu
+export const AR_SLOT = /\{AR(\d+)\}/g
+export function maskArabic(s: string): { masked: string; segs: string[] } {
+  const segs: string[] = []
+  const masked = s.replace(AR_SEG, (m) => {
+    segs.push(m)
+    return `{AR${segs.length}}`
+  })
+  return { masked, segs }
+}
+/** The Arabic put back in its slots, or null when the slots are not each there exactly once (the string is then left
+ *  out, and the reader sees the English). */
+export function unmaskArabic(out: string, segs: readonly string[]): string | null {
+  const seen = new Map<number, number>()
+  for (const m of out.matchAll(AR_SLOT)) seen.set(Number(m[1]), (seen.get(Number(m[1])) ?? 0) + 1)
+  if (seen.size !== segs.length) return null
+  for (let n = 1; n <= segs.length; n++) if (seen.get(n) !== 1) return null
+  return out.replace(AR_SLOT, (_, n: string) => segs[Number(n) - 1])
+}
+
 const ARABIC = /\p{Script=Arabic}/u
 
 export type ItemProblem = 'empty' | 'placeholders' | 'script' | 'arabic_inside' | 'english_left' | 'too_long'
