@@ -15313,6 +15313,706 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:103",
+   "ar": "ثم بعثنا من بعد الرسل المتقدم ذِكْرهم موسى بن عمران بمعجزاتنا البينة إلى فرعون وقومه، فجحدوا وكفروا بها ظلمًا منهم وعنادًا، فانظر -أيها الرسول- متبصرًا كيف فعلنا بهم وأغرقناهم عن آخرهم بمرأى من موسى وقومه؟ وتلك نهاية المفسدين.",
+   "sentences": [
+    "Depois Nós enviámos, depois dos mensageiros antes mencionados, Moisés, filho de Imran, com os Nossos milagres evidentes, a Faraó e ao seu povo, e eles negaram-nos e descreram deles, por injustiça e obstinação; então olha – ó Mensageiro – com discernimento como procedemos com eles e os afogámos até ao último, à vista de Moisés e do seu povo?",
+    "E esse é o fim dos que corrompem."
+   ],
+   "text": "Depois Nós enviámos, depois dos mensageiros antes mencionados, Moisés, filho de Imran, com os Nossos milagres evidentes, a Faraó e ao seu povo, e eles negaram-nos e descreram deles, por injustiça e obstinação; então olha – ó Mensageiro – com discernimento como procedemos com eles e os afogámos até ao último, à vista de Moisés e do seu povo? E esse é o fim dos que corrompem.",
+   "backSentences": [
+    "Then We sent, after the messengers mentioned before, Moses, son of Imran, with Our clear miracles, to Pharaoh and his people, and they denied them and disbelieved in them, out of injustice and obstinacy; so look - O Messenger - with insight at how We dealt with them and drowned them to the last, before the eyes of Moses and his people?",
+    "And that is the end of those who corrupt."
+   ],
+   "backTranslation": "Then We sent, after the messengers mentioned before, Moses, son of Imran, with Our clear miracles, to Pharaoh and his people, and they denied them and disbelieved in them, out of injustice and obstinacy; so look - O Messenger - with insight at how We dealt with them and drowned them to the last, before the eyes of Moses and his people? And that is the end of those who corrupt.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:104",
+   "ar": "وقال موسى لفرعون محاورًا مبلِّغًا: إني رسولٌ من الله خالق الخلق أجمعين، ومدبِّر أحوالهم ومآلهم.",
+   "sentences": [
+    "E Moisés disse a Faraó, dialogando e transmitindo: sou um mensageiro de Allah, Criador de toda a criação, e Quem governa o seu estado e o seu destino final."
+   ],
+   "text": "E Moisés disse a Faraó, dialogando e transmitindo: sou um mensageiro de Allah, Criador de toda a criação, e Quem governa o seu estado e o seu destino final.",
+   "backSentences": [
+    "And Moses said to Pharaoh, conversing and conveying: I am a messenger from Allah, Creator of all creation, and the One who manages their state and their final destiny."
+   ],
+   "backTranslation": "And Moses said to Pharaoh, conversing and conveying: I am a messenger from Allah, Creator of all creation, and the One who manages their state and their final destiny.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:105",
+   "ar": "جدير بأن لا أقول على الله إلا الحق، وحريٌّ بي أن ألتزمه، قد جئتكم ببرهان وحجة باهرة من ربكم على صِدْق ما أذكره لكم، فأطلق -يا فرعون- معي بني إسرائيل مِن أَسْرك وقَهْرك، وخلِّ سبيلهم لعبادة الله.",
+   "sentences": [
+    "Sou digno de “não dizer de Allah senão a verdade” [7:105, tradução do significado, Nasr], e é-me próprio comprometer-me com isso; vim a vós com uma prova e uma evidência esplêndida da parte do vosso Senhor sobre a veracidade do que vos menciono; então liberta – ó Faraó – comigo os filhos de Israel do teu cativeiro e da tua opressão, e deixa o seu caminho livre para adorarem Allah."
+   ],
+   "text": "Sou digno de “não dizer de Allah senão a verdade” [7:105, tradução do significado, Nasr], e é-me próprio comprometer-me com isso; vim a vós com uma prova e uma evidência esplêndida da parte do vosso Senhor sobre a veracidade do que vos menciono; então liberta – ó Faraó – comigo os filhos de Israel do teu cativeiro e da tua opressão, e deixa o seu caminho livre para adorarem Allah.",
+   "backSentences": [
+    "I am worthy of \"not saying about Allah except the truth\", and it is fitting for me to adhere to it; I have come to you with a proof and a splendid evidence from your Lord of the truthfulness of what I mention to you; so release - O Pharaoh - with me the children of Israel from your captivity and your oppression, and let their way be free to worship Allah."
+   ],
+   "backTranslation": "I am worthy of \"not saying about Allah except the truth\", and it is fitting for me to adhere to it; I have come to you with a proof and a splendid evidence from your Lord of the truthfulness of what I mention to you; so release - O Pharaoh - with me the children of Israel from your captivity and your oppression, and let their way be free to worship Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:105",
+     "sura": 7,
+     "aya": 105,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "não dizer de Allah senão a verdade",
+     "ar": "لَّا أَقُولَ عَلَى اللَّهِ إِلَّا الْحَقَّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:106",
+   "ar": "قال فرعرن لموسى: إن كنتَ جئتَ بآية حسب زعمك فأتني بها، وأحضرها عندي؛ لتصحَّ دعواك ويثبت صدقك، إن كنت صادقًا فيما ادَّعيت أنك رسول رب العالمين.",
+   "sentences": [
+    "Disse Faraó a Moisés: se vieste com um sinal, segundo a tua alegação, então traze-mo e apresenta-mo diante de mim;",
+    "para que a tua alegação seja correta e a tua veracidade fique estabelecida, se és veraz no que alegaste, que és mensageiro do Senhor dos mundos."
+   ],
+   "text": "Disse Faraó a Moisés: se vieste com um sinal, segundo a tua alegação, então traze-mo e apresenta-mo diante de mim; para que a tua alegação seja correta e a tua veracidade fique estabelecida, se és veraz no que alegaste, que és mensageiro do Senhor dos mundos.",
+   "backSentences": [
+    "Pharaoh said to Moses: if you have come with a sign, according to your claim, then bring it to me and present it before me;",
+    "so that your claim be correct and your truthfulness be established, if you are truthful in what you claimed, that you are a messenger of the Lord of the worlds."
+   ],
+   "backTranslation": "Pharaoh said to Moses: if you have come with a sign, according to your claim, then bring it to me and present it before me; so that your claim be correct and your truthfulness be established, if you are truthful in what you claimed, that you are a messenger of the Lord of the worlds.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:107",
+   "ar": "فألقى موسى عصاه، فتحولت حيَّة عظيمة ظاهرة للعيان.",
+   "sentences": [
+    "Então Moisés lançou a sua vara, e esta transformou-se numa grande serpente, à vista de todos."
+   ],
+   "text": "Então Moisés lançou a sua vara, e esta transformou-se numa grande serpente, à vista de todos.",
+   "backSentences": [
+    "Then Moses threw his staff, and it turned into a great serpent, plain for all to see."
+   ],
+   "backTranslation": "Then Moses threw his staff, and it turned into a great serpent, plain for all to see.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:109",
+   "ar": "قال الأشراف من قوم فرعون: إن موسى لساحر يأخذ بأعين الناس بخداعه إياهم، حتى يخيل إليهم أن العصا حية، والشيء بخلاف ما هو عليه، وهو واسع العلم بالسحر ماهر به.",
+   "sentences": [
+    "Disseram os nobres do povo de Faraó: Moisés é um mágico que ilude os olhos das pessoas com o seu engano, de modo que lhes parece que a vara é uma serpente e que a coisa é o contrário do que é, e ele é de vasta ciência da magia e hábil nela."
+   ],
+   "text": "Disseram os nobres do povo de Faraó: Moisés é um mágico que ilude os olhos das pessoas com o seu engano, de modo que lhes parece que a vara é uma serpente e que a coisa é o contrário do que é, e ele é de vasta ciência da magia e hábil nela.",
+   "backSentences": [
+    "The nobles of the people of Pharaoh said: Moses is a magician who deludes the eyes of people with his trickery, so that it appears to them that the staff is a serpent and that the thing is the opposite of what it is, and he is of vast knowledge of magic and skilled in it."
+   ],
+   "backTranslation": "The nobles of the people of Pharaoh said: Moses is a magician who deludes the eyes of people with his trickery, so that it appears to them that the staff is a serpent and that the thing is the opposite of what it is, and he is of vast knowledge of magic and skilled in it.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:111",
+   "ar": "قال مَن حضر مناظرة موسى مِن سادة قوم فرعون وكبرائهم: أَخِّر موسى وأخاه هارون، وابعث في مدائن \"مصر\" وأقاليمها الشُّرَط.",
+   "sentences": [
+    "Disse quem assistiu ao debate de Moisés, dos chefes e dos grandes do povo de Faraó: adia Moisés e o seu irmão Aarão, e envia às cidades do Egito e às suas regiões os guardas."
+   ],
+   "text": "Disse quem assistiu ao debate de Moisés, dos chefes e dos grandes do povo de Faraó: adia Moisés e o seu irmão Aarão, e envia às cidades do Egito e às suas regiões os guardas.",
+   "backSentences": [
+    "Those who attended the debate of Moses, of the chiefs and elders of the people of Pharaoh, said: delay Moses and his brother Aaron, and send to the cities of Egypt and its regions the guards."
+   ],
+   "backTranslation": "Those who attended the debate of Moses, of the chiefs and elders of the people of Pharaoh, said: delay Moses and his brother Aaron, and send to the cities of Egypt and its regions the guards.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:112",
+   "ar": "ليجمعوا لك كل ساحر واسع العلم بالسحر.",
+   "sentences": [
+    "para que reúnam para ti todo mágico de vasta ciência da magia."
+   ],
+   "text": "para que reúnam para ti todo mágico de vasta ciência da magia.",
+   "backSentences": [
+    "so that they gather for you every magician of vast knowledge of magic."
+   ],
+   "backTranslation": "so that they gather for you every magician of vast knowledge of magic.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:113",
+   "ar": "وجاء السحرة فرعون قالوا: أئنَّ لنا لجائزة ومالا إن غَلَبْنا موسى؟",
+   "sentences": [
+    "E vieram os mágicos a Faraó, dizendo: teremos um prêmio e riquezas se vencermos Moisés?"
+   ],
+   "text": "E vieram os mágicos a Faraó, dizendo: teremos um prêmio e riquezas se vencermos Moisés?",
+   "backSentences": [
+    "And the magicians came to Pharaoh, saying: will we have a prize and wealth if we defeat Moses?"
+   ],
+   "backTranslation": "And the magicians came to Pharaoh, saying: will we have a prize and wealth if we defeat Moses?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:114",
+   "ar": "قال فرعون: نعم لكم الأجر والقرب مني إن غَلَبْتُموه.",
+   "sentences": [
+    "Disse Faraó: sim, tereis o prêmio e a proximidade de mim se o vencerdes."
+   ],
+   "text": "Disse Faraó: sim, tereis o prêmio e a proximidade de mim se o vencerdes.",
+   "backSentences": [
+    "Pharaoh said: yes, you will have the reward and nearness to me if you defeat him."
+   ],
+   "backTranslation": "Pharaoh said: yes, you will have the reward and nearness to me if you defeat him.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:115",
+   "ar": "قال سحرة فرعون لموسى على سبيل التكبر وعدم المبالاة: يا موسى اختر أن تُلقي عصاك أولا أو نُلقي نحن أولا.",
+   "sentences": [
+    "Disseram os mágicos de Faraó a Moisés, com soberba e displicência: ó Moisés, escolhe se lanças tu a tua vara primeiro ou lançamos nós primeiro."
+   ],
+   "text": "Disseram os mágicos de Faraó a Moisés, com soberba e displicência: ó Moisés, escolhe se lanças tu a tua vara primeiro ou lançamos nós primeiro.",
+   "backSentences": [
+    "The magicians of Pharaoh said to Moses, with arrogance and indifference: O Moses, choose whether you throw your staff first or we throw first."
+   ],
+   "backTranslation": "The magicians of Pharaoh said to Moses, with arrogance and indifference: O Moses, choose whether you throw your staff first or we throw first.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:117",
+   "ar": "وأوحى الله إلى عبده ورسوله موسى عليه السلام في ذلك الموقف العظيم الذي فرَّق الله فيه بين الحق والباطل، يأمره بأن يُلقي ما في يمينه وهي عصاه، فألقاها فإذا هي تبلع ما يلقونه، ويوهمون الناس أنه حق وهو باطل.",
+   "sentences": [
+    "E Allah revelou ao Seu servo e Mensageiro Moisés – que a paz esteja com ele – naquela grande situação em que Allah distinguiu entre a verdade e a falsidade, ordenando-lhe que lançasse o que tinha na sua mão direita, e era a sua vara; e ele lançou-a, e eis que ela engolia o que eles lançavam e faziam as pessoas imaginar que era verdade, quando era falsidade."
+   ],
+   "text": "E Allah revelou ao Seu servo e Mensageiro Moisés – que a paz esteja com ele – naquela grande situação em que Allah distinguiu entre a verdade e a falsidade, ordenando-lhe que lançasse o que tinha na sua mão direita, e era a sua vara; e ele lançou-a, e eis que ela engolia o que eles lançavam e faziam as pessoas imaginar que era verdade, quando era falsidade.",
+   "backSentences": [
+    "And Allah revealed to His servant and Messenger Moses - peace be upon him - in that great situation in which Allah distinguished between truth and falsehood, ordering him to throw what was in his right hand, and it was his staff; and he threw it, and it swallowed what they threw and made people imagine was true while it was false."
+   ],
+   "backTranslation": "And Allah revealed to His servant and Messenger Moses - peace be upon him - in that great situation in which Allah distinguished between truth and falsehood, ordering him to throw what was in his right hand, and it was his staff; and he threw it, and it swallowed what they threw and made people imagine was true while it was false.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:118",
+   "ar": "فظهر الحق واستبان لمن شهده وحضره في أمر موسى عليه السلام، وأنه رسول الله يدعو إلى الحق، وبطل الكذب الذي كانوا يعملونه.",
+   "sentences": [
+    "Então manifestou-se a verdade e tornou-se clara para quem a testemunhou e assistiu no assunto de Moisés – que a paz esteja com ele – e de que ele é o Mensageiro de Allah que chama à verdade, e caiu a falsidade que eles faziam."
+   ],
+   "text": "Então manifestou-se a verdade e tornou-se clara para quem a testemunhou e assistiu no assunto de Moisés – que a paz esteja com ele – e de que ele é o Mensageiro de Allah que chama à verdade, e caiu a falsidade que eles faziam.",
+   "backSentences": [
+    "Then the truth appeared and became clear to whoever witnessed and attended in the matter of Moses - peace be upon him - and that he is the Messenger of Allah who calls to the truth, and the falsehood they were doing fell."
+   ],
+   "backTranslation": "Then the truth appeared and became clear to whoever witnessed and attended in the matter of Moses - peace be upon him - and that he is the Messenger of Allah who calls to the truth, and the falsehood they were doing fell.",
+   "glossaryTerms": [
+    "m.as",
+    "m.musa",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:120",
+   "ar": "وخَرَّ السحرة سُجَّدًا على وجوههم لله رب العالمين لِمَا عاينوا من عظيم قدرة الله.",
+   "sentences": [
+    "E os mágicos caíram prostrados sobre os seus rostos diante de Allah, Senhor dos mundos, por terem visto o grande poder de Allah."
+   ],
+   "text": "E os mágicos caíram prostrados sobre os seus rostos diante de Allah, Senhor dos mundos, por terem visto o grande poder de Allah.",
+   "backSentences": [
+    "And the magicians fell down prostrate on their faces before Allah, Lord of the worlds, because of what they saw of the great power of Allah."
+   ],
+   "backTranslation": "And the magicians fell down prostrate on their faces before Allah, Lord of the worlds, because of what they saw of the great power of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:121",
+   "ar": "قالوا: آمنا برب العالمين.",
+   "sentences": [
+    "“Disseram: \"Cremos no Senhor dos mundos,” [7:121, tradução do significado, Nasr]."
+   ],
+   "text": "“Disseram: \"Cremos no Senhor dos mundos,” [7:121, tradução do significado, Nasr].",
+   "backSentences": [
+    "\"They said: 'We believe in the Lord of the worlds,\""
+   ],
+   "backTranslation": "\"They said: 'We believe in the Lord of the worlds,\"",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:121",
+     "sura": 7,
+     "aya": 121,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Disseram: \"Cremos no Senhor dos mundos,",
+     "ar": "قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:122",
+   "ar": "وهو رب موسى وهارون، وهو الذي يجب أن تصرف له العبادة وحده دون مَن سواه.",
+   "sentences": [
+    "E Ele é o Senhor de Moisés e de Aarão, e é Ele a Quem se deve dirigir a adoração somente, com exclusão de quem quer que seja além Dele."
+   ],
+   "text": "E Ele é o Senhor de Moisés e de Aarão, e é Ele a Quem se deve dirigir a adoração somente, com exclusão de quem quer que seja além Dele.",
+   "backSentences": [
+    "And He is the Lord of Moses and Aaron, and He is the One to whom worship must be directed alone, to the exclusion of anyone else besides Him."
+   ],
+   "backTranslation": "And He is the Lord of Moses and Aaron, and He is the One to whom worship must be directed alone, to the exclusion of anyone else besides Him.",
+   "glossaryTerms": [
+    "m.ibadah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:123",
+   "ar": "قال فرعون للسحرة: آمنتم بالله قبل أن آذن لكم بالإيمان به؟ إن إيمانكم بالله وتصديقكم لموسى وإقراركم بنبوته لحيلة احتلتموها أنتم وموسى؛ لتخرجوا أهل مدينتكم منها، وتكونوا المستأثرين بخيراتها، فسوف تعلمون -أيها السحرة- ما يحلُّ بكم من العذاب والنكال.",
+   "sentences": [
+    "Disse Faraó aos mágicos: credes em Allah antes que eu vos permita crer Nele?",
+    "Por certo, a vossa fé em Allah e a vossa aceitação de Moisés como verídico e o vosso reconhecimento da sua profecia são uma manha de que vos servistes, vós e Moisés;",
+    "para fazer sair os habitantes da vossa cidade dela e ficardes com os seus bens; logo sabereis – ó mágicos – o que vos sobrevirá do castigo e da punição exemplar."
+   ],
+   "text": "Disse Faraó aos mágicos: credes em Allah antes que eu vos permita crer Nele? Por certo, a vossa fé em Allah e a vossa aceitação de Moisés como verídico e o vosso reconhecimento da sua profecia são uma manha de que vos servistes, vós e Moisés; para fazer sair os habitantes da vossa cidade dela e ficardes com os seus bens; logo sabereis – ó mágicos – o que vos sobrevirá do castigo e da punição exemplar.",
+   "backSentences": [
+    "Pharaoh said to the magicians: do you believe in Allah before I permit you to believe in Him?",
+    "Indeed, your belief in Allah and your acceptance of Moses as truthful and your acknowledgement of his prophethood are a trick you devised, you and Moses;",
+    "to drive the people of your city out of it and to be the ones who take its good things for yourselves; soon you will know - O magicians - what will befall you of punishment and exemplary penalty."
+   ],
+   "backTranslation": "Pharaoh said to the magicians: do you believe in Allah before I permit you to believe in Him? Indeed, your belief in Allah and your acceptance of Moses as truthful and your acknowledgement of his prophethood are a trick you devised, you and Moses; to drive the people of your city out of it and to be the ones who take its good things for yourselves; soon you will know - O magicians - what will befall you of punishment and exemplary penalty.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:124",
+   "ar": "لأقطعنَّ أيديكم وأرجلكم -أيها السحرة- من خلاف: بقطع اليد اليمنى والرجل اليسرى، أو اليد اليسرى والرجل اليمنى، ثم لأعلقنَّكم جميعًا على جذوع النخل؛ تنكيلا بكم وإرهابًا للناس.",
+   "sentences": [
+    "Cortarei, em verdade, as vossas mãos e os vossos pés – ó mágicos – de lados opostos: cortando a mão direita e o pé esquerdo, ou a mão esquerda e o pé direito, e depois pendurar-vos-ei a todos nos troncos de palmeira;",
+    "como castigo exemplar para vós e intimidação para as pessoas."
+   ],
+   "text": "Cortarei, em verdade, as vossas mãos e os vossos pés – ó mágicos – de lados opostos: cortando a mão direita e o pé esquerdo, ou a mão esquerda e o pé direito, e depois pendurar-vos-ei a todos nos troncos de palmeira; como castigo exemplar para vós e intimidação para as pessoas.",
+   "backSentences": [
+    "I will surely cut off your hands and your feet - O magicians - from opposite sides: cutting off the right hand and the left foot, or the left hand and the right foot, and then I will hang you all on the trunks of palm trees;",
+    "as an exemplary punishment for you and intimidation for the people."
+   ],
+   "backTranslation": "I will surely cut off your hands and your feet - O magicians - from opposite sides: cutting off the right hand and the left foot, or the left hand and the right foot, and then I will hang you all on the trunks of palm trees; as an exemplary punishment for you and intimidation for the people.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:125",
+   "ar": "قال السحرة لفرعون: قد تحققنا أنَّا إلى الله راجعون، وأن عذابه أشد من عذابك، فلنصبرنَّ اليوم على عذابك؛ لِننجو من عذاب الله يوم القيامة.",
+   "sentences": [
+    "Disseram os mágicos a Faraó: certificámo-nos de que a Allah voltaremos, e de que o Seu castigo é mais severo do que o teu, então suportaremos hoje o teu castigo;",
+    "para nos salvarmos do castigo de Allah no Dia da Ressurreição."
+   ],
+   "text": "Disseram os mágicos a Faraó: certificámo-nos de que a Allah voltaremos, e de que o Seu castigo é mais severo do que o teu, então suportaremos hoje o teu castigo; para nos salvarmos do castigo de Allah no Dia da Ressurreição.",
+   "backSentences": [
+    "The magicians said to Pharaoh: we have become certain that to Allah we will return, and that His punishment is more severe than yours, so we will endure your punishment today;",
+    "so that we are saved from the punishment of Allah on the Day of Resurrection."
+   ],
+   "backTranslation": "The magicians said to Pharaoh: we have become certain that to Allah we will return, and that His punishment is more severe than yours, so we will endure your punishment today; so that we are saved from the punishment of Allah on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:126",
+   "ar": "ولستَ تعيب منا وتنكر -يا فرعون- إلا إيماننا وتصديقنا بحجج ربنا وأدلته التي جاء بها موسى ولا تقدر على مثلها أنت ولا أحد آخر سوى الله الذي له ملك السموات والأرض، ربنا أَفِضْ علينا صبرًا عظيمًا وثباتا عليه، وتوفَّنا منقادين لأمرك متبعين رسولك.",
+   "sentences": [
+    "E tu não censuras em nós nem reprovas – ó Faraó – senão a nossa fé e a nossa aceitação como verídicas das provas do nosso Senhor e das Suas evidências, que Moisés trouxe e de que nem tu nem outro além de Allah, a Quem pertence a soberania dos céus e da terra, sois capazes de algo semelhante; Senhor nosso, derrama sobre nós uma grande paciência e firmeza nela, e leva-nos à morte submissos à Tua ordem, seguindo o Teu Mensageiro."
+   ],
+   "text": "E tu não censuras em nós nem reprovas – ó Faraó – senão a nossa fé e a nossa aceitação como verídicas das provas do nosso Senhor e das Suas evidências, que Moisés trouxe e de que nem tu nem outro além de Allah, a Quem pertence a soberania dos céus e da terra, sois capazes de algo semelhante; Senhor nosso, derrama sobre nós uma grande paciência e firmeza nela, e leva-nos à morte submissos à Tua ordem, seguindo o Teu Mensageiro.",
+   "backSentences": [
+    "And you do not blame us or disapprove of us - O Pharaoh - except for our belief and our acceptance as true of the proofs of our Lord and His evidences, which Moses brought and the like of which neither you nor anyone else besides Allah, to whom belongs the dominion of the heavens and the earth, is able to do; our Lord, pour upon us great patience and firmness in it, and take us in death submitting to Your command, following Your Messenger."
+   ],
+   "backTranslation": "And you do not blame us or disapprove of us - O Pharaoh - except for our belief and our acceptance as true of the proofs of our Lord and His evidences, which Moses brought and the like of which neither you nor anyone else besides Allah, to whom belongs the dominion of the heavens and the earth, is able to do; our Lord, pour upon us great patience and firmness in it, and take us in death submitting to Your command, following Your Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:127",
+   "ar": "وقال السادة والكبراء من قوم فرعون لفرعون: أَتَدَعُ موسى وقومه من بني إسرائيل ليفسدوا الناس في أرض \"مصر\" بتغيير دينهم بعبادة الله وحده لا شريك له، وترك عبادتك وعبادة آلهتك؟ قال فرعون: سنُقَتِّل أبناء بني إسرائيل ونستبقي نساءهم أحياء للخدمة، وإنَّا عالون عليهم بقهر المُلْكِ والسلطان.",
+   "sentences": [
+    "E disseram os chefes e os grandes do povo de Faraó a Faraó: deixarás Moisés e o seu povo, dos filhos de Israel, corromper as pessoas na terra do Egito, mudando-lhes a religião para a adoração de Allah somente, sem associado, e abandonando a tua adoração e a adoração dos teus deuses?",
+    "Disse Faraó: mataremos os filhos dos filhos de Israel e deixaremos vivas as suas mulheres para o serviço, e somos superiores a eles pela força da soberania e do poder."
+   ],
+   "text": "E disseram os chefes e os grandes do povo de Faraó a Faraó: deixarás Moisés e o seu povo, dos filhos de Israel, corromper as pessoas na terra do Egito, mudando-lhes a religião para a adoração de Allah somente, sem associado, e abandonando a tua adoração e a adoração dos teus deuses? Disse Faraó: mataremos os filhos dos filhos de Israel e deixaremos vivas as suas mulheres para o serviço, e somos superiores a eles pela força da soberania e do poder.",
+   "backSentences": [
+    "And the chiefs and elders of the people of Pharaoh said to Pharaoh: will you leave Moses and his people, of the children of Israel, to corrupt the people in the land of Egypt, changing their religion to the worship of Allah alone, with no partner, and abandoning your worship and the worship of your gods?",
+    "Pharaoh said: we will kill the sons of the children of Israel and keep their women alive for service, and we are superior to them by the force of sovereignty and power."
+   ],
+   "backTranslation": "And the chiefs and elders of the people of Pharaoh said to Pharaoh: will you leave Moses and his people, of the children of Israel, to corrupt the people in the land of Egypt, changing their religion to the worship of Allah alone, with no partner, and abandoning your worship and the worship of your gods? Pharaoh said: we will kill the sons of the children of Israel and keep their women alive for service, and we are superior to them by the force of sovereignty and power.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:128",
+   "ar": "قال موسى لقومه -من بني إسرائيل-: استعينوا بالله على فرعون وقومه، واصبروا على ما نالكم من فرعون من المكاره في أنفسكم وأبنائكم. إن الأرض كلها لله يورثها من يشاء من عباده، والعاقبة المحمودة لمن اتقى الله ففعل أوامره واجتنب نواهيه.",
+   "sentences": [
+    "Disse Moisés ao seu povo – dos filhos de Israel –: pedi ajuda a Allah contra Faraó e o seu povo, e sede pacientes com o que vos sobreveio de Faraó de desagradáveis nas vossas pessoas e nos vossos filhos.",
+    "Por certo, a terra toda “é de Allah; Ele a faz herdar a quem quer, entre Seus servos. E o final feliz” [7:128, tradução do significado, Nasr] louvável pertence a quem teve temor a Allah, cumprindo as Suas ordens e evitando as Suas proibições."
+   ],
+   "text": "Disse Moisés ao seu povo – dos filhos de Israel –: pedi ajuda a Allah contra Faraó e o seu povo, e sede pacientes com o que vos sobreveio de Faraó de desagradáveis nas vossas pessoas e nos vossos filhos. Por certo, a terra toda “é de Allah; Ele a faz herdar a quem quer, entre Seus servos. E o final feliz” [7:128, tradução do significado, Nasr] louvável pertence a quem teve temor a Allah, cumprindo as Suas ordens e evitando as Suas proibições.",
+   "backSentences": [
+    "Moses said to his people - of the children of Israel: seek help from Allah against Pharaoh and his people, and be patient with what befell you from Pharaoh of unpleasant things in yourselves and your sons.",
+    "Indeed, the whole earth \"is of Allah; He makes whom He wills of His servants inherit it. And the good end\" - the praiseworthy one - belongs to whoever feared Allah, carrying out His commands and avoiding His prohibitions."
+   ],
+   "backTranslation": "Moses said to his people - of the children of Israel: seek help from Allah against Pharaoh and his people, and be patient with what befell you from Pharaoh of unpleasant things in yourselves and your sons. Indeed, the whole earth \"is of Allah; He makes whom He wills of His servants inherit it. And the good end\" - the praiseworthy one - belongs to whoever feared Allah, carrying out His commands and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:128",
+     "sura": 7,
+     "aya": 128,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "é de Allah; Ele a faz herdar a quem quer, entre Seus servos. E o final feliz",
+     "ar": "لِلَّهِ يُورِثُهَا مَن يَشَاءُ مِنْ عِبَادِهِ ۖ وَالْعَاقِبَةُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:130",
+   "ar": "ولقد ابتلينا فرعون وقومه بالقحط والجدب، ونَقْص ثمارهم وغَلاتهم؛ ليتذكروا، وينزجروا عن ضلالاتهم، ويفزعوا إلى ربهم بالتوبة.",
+   "sentences": [
+    "E Nós provámos Faraó e o seu povo com a seca e a esterilidade, e com a diminuição dos seus frutos e colheitas;",
+    "para que se lembrassem, se desviassem dos seus erros e recorressem ao seu Senhor com o arrependimento."
+   ],
+   "text": "E Nós provámos Faraó e o seu povo com a seca e a esterilidade, e com a diminuição dos seus frutos e colheitas; para que se lembrassem, se desviassem dos seus erros e recorressem ao seu Senhor com o arrependimento.",
+   "backSentences": [
+    "And We tested Pharaoh and his people with drought and barrenness, and with the diminishing of their fruits and harvests;",
+    "so that they would remember, desist from their errors and turn to their Lord in repentance."
+   ],
+   "backTranslation": "And We tested Pharaoh and his people with drought and barrenness, and with the diminishing of their fruits and harvests; so that they would remember, desist from their errors and turn to their Lord in repentance.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:132",
+   "ar": "وقال قوم فرعون لموسى: أي آية تأتِنا بها، ودلالة وحجة أقمتها لتصرفنا عما نحن عليه من دين فرعون، فما نحن لك بمصدِّقين.",
+   "sentences": [
+    "E disse o povo de Faraó a Moisés: qualquer sinal que nos tragas, e qualquer indício e prova que estabeleças para nos desviares do que estamos da religião de Faraó, não somos para ti crentes."
+   ],
+   "text": "E disse o povo de Faraó a Moisés: qualquer sinal que nos tragas, e qualquer indício e prova que estabeleças para nos desviares do que estamos da religião de Faraó, não somos para ti crentes.",
+   "backSentences": [
+    "And the people of Pharaoh said to Moses: whatever sign you bring us, and whatever indication and proof you establish to turn us away from what we are upon of the religion of Pharaoh, we are not believers for you."
+   ],
+   "backTranslation": "And the people of Pharaoh said to Moses: whatever sign you bring us, and whatever indication and proof you establish to turn us away from what we are upon of the religion of Pharaoh, we are not believers for you.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:134",
+   "ar": "ولما نزل العذاب على فرعون وقومه فزعوا إلى موسى وقالوا: يا موسى ادع لنا ربك بما أوحى به إليك مِن رَفْع العذاب بالتوبة، لئن رفعت عنا العذاب الذي نحن فيه لنصدِّقنَّ بما جئت به، ونتبع ما دعوت إليه، ولنطلقنَّ معك بني إسرائيل، فلا نمنعهم من أن يذهبوا حيث شاؤوا.",
+   "sentences": [
+    "E quando o castigo desceu sobre Faraó e o seu povo, recorreram a Moisés e “disseram: \"Ó Moisés! Suplica, por nós, a teu Senhor, pelo que” [7:134, tradução do significado, Nasr] te revelou, a remoção do castigo pelo arrependimento; se removeres de nós o castigo em que estamos, certamente acreditaremos no que trouxeste, e seguiremos aquilo a que chamaste, e certamente soltaremos contigo os filhos de Israel, e não os impediremos de irem aonde quiserem."
+   ],
+   "text": "E quando o castigo desceu sobre Faraó e o seu povo, recorreram a Moisés e “disseram: \"Ó Moisés! Suplica, por nós, a teu Senhor, pelo que” [7:134, tradução do significado, Nasr] te revelou, a remoção do castigo pelo arrependimento; se removeres de nós o castigo em que estamos, certamente acreditaremos no que trouxeste, e seguiremos aquilo a que chamaste, e certamente soltaremos contigo os filhos de Israel, e não os impediremos de irem aonde quiserem.",
+   "backSentences": [
+    "And when the punishment came down upon Pharaoh and his people, they turned to Moses and \"said: 'O Moses, supplicate for us your Lord, by what\" He revealed to you, of the removal of the punishment through repentance; if you remove from us the punishment we are in, we will surely believe what you brought, and follow what you called to, and we will surely release with you the children of Israel, and we will not prevent them from going wherever they wish."
+   ],
+   "backTranslation": "And when the punishment came down upon Pharaoh and his people, they turned to Moses and \"said: 'O Moses, supplicate for us your Lord, by what\" He revealed to you, of the removal of the punishment through repentance; if you remove from us the punishment we are in, we will surely believe what you brought, and follow what you called to, and we will surely release with you the children of Israel, and we will not prevent them from going wherever they wish.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:134",
+     "sura": 7,
+     "aya": 134,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "disseram: \"Ó Moisés! Suplica, por nós, a teu Senhor, pelo que",
+     "ar": "قَالُوا يَا مُوسَى ادْعُ لَنَا رَبَّكَ بِمَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:135",
+   "ar": "فلما رفع الله عنهم العذاب الذى أنزله بهم إلى أجلٍ هم بالغوه لا محالة فيعذبون فيه، لا ينفعهم ما تقدَّم لهم من الإمهال وكَشْفِ العذاب إلى حلوله، إذا هم ينقضون عهودهم التي عاهدوا عليها ربهم وموسى، ويقيمون على كفرهم وضلالهم.",
+   "sentences": [
+    "Então, quando Allah removeu deles o castigo que fizera descer sobre eles até um prazo que certamente alcançariam, e nele seriam castigados, não lhes aproveitou o que lhes havia sido concedido de dilação e de remoção do castigo até à sua chegada, eis que eles quebraram os pactos que tinham feito com o seu Senhor e com Moisés, e permaneceram na sua descrença e no seu extravio."
+   ],
+   "text": "Então, quando Allah removeu deles o castigo que fizera descer sobre eles até um prazo que certamente alcançariam, e nele seriam castigados, não lhes aproveitou o que lhes havia sido concedido de dilação e de remoção do castigo até à sua chegada, eis que eles quebraram os pactos que tinham feito com o seu Senhor e com Moisés, e permaneceram na sua descrença e no seu extravio.",
+   "backSentences": [
+    "Then, when Allah removed from them the punishment He had sent down upon them until a term which they would surely reach, and in it they would be punished, what had been granted them of respite and removal of the punishment until its arrival did not benefit them, behold they broke the covenants they had made with their Lord and with Moses, and remained in their disbelief and their error."
+   ],
+   "backTranslation": "Then, when Allah removed from them the punishment He had sent down upon them until a term which they would surely reach, and in it they would be punished, what had been granted them of respite and removal of the punishment until its arrival did not benefit them, behold they broke the covenants they had made with their Lord and with Moses, and remained in their disbelief and their error.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:136",
+   "ar": "فانتقمنا منهم حين جاء الأجل المحدد لإهلاكهم، وذلك بإحلال نقمتنا عليهم، وهي إغراقهم في البحر؛ بسبب تكذيبهم بالمعجزات التي ظهرت على يد موسى، وكانوا عن هذه المعجزات غافلين، وتلك الغفلة هي سبب التكذيب.",
+   "sentences": [
+    "Então Nós nos vingámos deles quando chegou o prazo fixado para os aniquilar, e isso foi fazendo cair sobre eles a Nossa vingança, que é afogá-los no mar;",
+    "por causa do seu desmentido dos milagres que apareceram pela mão de Moisés, e eram desatentos a estes milagres, e essa desatenção é a causa do desmentido."
+   ],
+   "text": "Então Nós nos vingámos deles quando chegou o prazo fixado para os aniquilar, e isso foi fazendo cair sobre eles a Nossa vingança, que é afogá-los no mar; por causa do seu desmentido dos milagres que apareceram pela mão de Moisés, e eram desatentos a estes milagres, e essa desatenção é a causa do desmentido.",
+   "backSentences": [
+    "Then We took vengeance on them when the term fixed for destroying them came, and that was by bringing Our vengeance down upon them, which is drowning them in the sea;",
+    "because of their denial of the miracles that appeared at the hand of Moses, and they were heedless of these miracles, and that heedlessness is the cause of the denial."
+   ],
+   "backTranslation": "Then We took vengeance on them when the term fixed for destroying them came, and that was by bringing Our vengeance down upon them, which is drowning them in the sea; because of their denial of the miracles that appeared at the hand of Moses, and they were heedless of these miracles, and that heedlessness is the cause of the denial.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:140",
+   "ar": "قال موسى لقومه: أغير الله أطلب لكم معبودًا تعبدونه من دونه، والله هو الذي خلقكم، وفضَّلكم على عالمي زمانكم بكثرة الأنبياء فيكم، وإهلاك عدوكم وما خصَّكم به من الآيات؟",
+   "sentences": [
+    "Disse Moisés ao seu povo: procuro eu para vós outro adorado que não Allah, para o adorardes em vez Dele, sendo que Allah é Quem vos criou, e vos preferiu aos habitantes do vosso tempo pela abundância de profetas entre vós, pela aniquilação do vosso inimigo e pelos sinais com que vos distinguiu?"
+   ],
+   "text": "Disse Moisés ao seu povo: procuro eu para vós outro adorado que não Allah, para o adorardes em vez Dele, sendo que Allah é Quem vos criou, e vos preferiu aos habitantes do vosso tempo pela abundância de profetas entre vós, pela aniquilação do vosso inimigo e pelos sinais com que vos distinguiu?",
+   "backSentences": [
+    "Moses said to his people: shall I seek for you another object of worship than Allah, to worship instead of Him, when Allah is the One who created you, and preferred you over the inhabitants of your time by the abundance of prophets among you, by the destruction of your enemy and by the signs with which He singled you out?"
+   ],
+   "backTranslation": "Moses said to his people: shall I seek for you another object of worship than Allah, to worship instead of Him, when Allah is the One who created you, and preferred you over the inhabitants of your time by the abundance of prophets among you, by the destruction of your enemy and by the signs with which He singled you out?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:141",
+   "ar": "واذكروا - يا بني إسرائيل - نِعَمنا عليكم إذ أنقذناكم من أَسْر فرعون وآله، وما كنتم فيه من الهوان والذلة من تذبيح أبنائكم واستبقاء نسائكم للخدمة، وفي حَمْلِكم على أقبح العذاب وأسوئه، ثم إنجائكم، اختبار من الله لكم ونعمة عظيمة.",
+   "sentences": [
+    "E lembrai-vos – ó filhos de Israel – das Nossas graças sobre vós, quando vos salvámos do cativeiro de Faraó e dos seus, e do que estáveis de humilhação e de vileza, de degolarem os vossos filhos e deixarem vivas as vossas mulheres para o serviço, e de vos submeterem ao pior e mais atroz castigo, e depois a vossa salvação: uma prova da parte de Allah para vós e uma grande graça."
+   ],
+   "text": "E lembrai-vos – ó filhos de Israel – das Nossas graças sobre vós, quando vos salvámos do cativeiro de Faraó e dos seus, e do que estáveis de humilhação e de vileza, de degolarem os vossos filhos e deixarem vivas as vossas mulheres para o serviço, e de vos submeterem ao pior e mais atroz castigo, e depois a vossa salvação: uma prova da parte de Allah para vós e uma grande graça.",
+   "backSentences": [
+    "And remember - O children of Israel - Our favours upon you, when We saved you from the captivity of Pharaoh and his people, and from what you were in of humiliation and abasement, of slaughtering your sons and keeping your women alive for service, and of subjecting you to the worst and most evil punishment, and then your salvation: a test from Allah for you and a great favour."
+   ],
+   "backTranslation": "And remember - O children of Israel - Our favours upon you, when We saved you from the captivity of Pharaoh and his people, and from what you were in of humiliation and abasement, of slaughtering your sons and keeping your women alive for service, and of subjecting you to the worst and most evil punishment, and then your salvation: a test from Allah for you and a great favour.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:142",
+   "ar": "وواعد الله سبحانه وتعالى موسى لمناجاة ربه ثلاثين ليلة، ثم زاده في الأجل بعد ذلك عشر ليال، فتمَّ ما وَقَّتَه الله لموسى لتكليمه أربعين ليلة. وقال موسى لأخيه هارون -حين أراد المضيَّ لمناجاة ربه-: كن خليفتي في قومي حتى أرجع، وأحمِلَهم على طاعة الله وعبادته، ولا تسلكْ طريق الذين يفسدون في الأرض.",
+   "sentences": [
+    "E Allah, o Altíssimo, marcou encontro com Moisés para a conversa com o seu Senhor por trinta noites, e depois aumentou-lhe o prazo em dez noites, e assim completou-se o que Allah fixou a Moisés para lhe falar “em quarenta noites” [7:142, tradução do significado, Nasr].",
+    "“E Moisés disse a seu irmão Aarão” [7:142, tradução do significado, Nasr] – quando quis partir para a conversa com o seu Senhor –: sê o meu sucessor entre o meu povo até que eu volte, e leve-os à obediência de Allah e à Sua adoração, e não sigas o caminho dos que corrompem na terra."
+   ],
+   "text": "E Allah, o Altíssimo, marcou encontro com Moisés para a conversa com o seu Senhor por trinta noites, e depois aumentou-lhe o prazo em dez noites, e assim completou-se o que Allah fixou a Moisés para lhe falar “em quarenta noites” [7:142, tradução do significado, Nasr]. “E Moisés disse a seu irmão Aarão” [7:142, tradução do significado, Nasr] – quando quis partir para a conversa com o seu Senhor –: sê o meu sucessor entre o meu povo até que eu volte, e leve-os à obediência de Allah e à Sua adoração, e não sigas o caminho dos que corrompem na terra.",
+   "backSentences": [
+    "And Allah, the Most High, appointed with Moses a meeting for the conversation with his Lord for thirty nights, and then increased the term by ten nights, and so what Allah appointed for Moses to speak to him was completed \"in forty nights\".",
+    "\"And Moses said to his brother Aaron\" - when he wanted to leave for the conversation with his Lord -: be my successor among my people until I return, and I lead them to obedience to Allah and His worship, and do not follow the way of those who corrupt on earth."
+   ],
+   "backTranslation": "And Allah, the Most High, appointed with Moses a meeting for the conversation with his Lord for thirty nights, and then increased the term by ten nights, and so what Allah appointed for Moses to speak to him was completed \"in forty nights\". \"And Moses said to his brother Aaron\" - when he wanted to leave for the conversation with his Lord -: be my successor among my people until I return, and I lead them to obedience to Allah and His worship, and do not follow the way of those who corrupt on earth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:142",
+     "sura": 7,
+     "aya": 142,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "em quarenta noites",
+     "ar": "أَرْبَعِينَ لَيْلَةً",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:142",
+     "sura": 7,
+     "aya": 142,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E Moisés disse a seu irmão Aarão",
+     "ar": "وَقَالَ مُوسَىٰ لِأَخِيهِ هَارُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:7:158",
    "ar": "قل -أيها الرسول- للناس كلهم: إني رسول الله إليكم جميعًا لا إلى بعضكم دون بعض، الذي له ملك السموات والأرض وما فيهما، لا ينبغي أن تكون الألوهية والعبادة إلا له جل ثناؤه، القادر على إيجاد الخلق وإفنائه وبعثه، فصدَّقوا بالله وأقرُّوا بوحدانيته، وصدَّقوا برسوله محمد صلى الله عليه وسلم النبي الأميِّ الذي يؤمن بالله وما أنزل إليه من ربه وما أنزل على النبيين من قبله، واتبعوا هذا الرسول، والتزموا العمل بما أمركم به من طاعة الله، رجاء أن توفقوا إلى الطريق المستقيم.",
    "sentences": [
