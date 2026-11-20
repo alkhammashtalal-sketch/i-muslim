@@ -23,6 +23,7 @@ import { KEYS, KEYS_216, KEYS_ADD60 } from '../../scripts/ingest/quranenc-fetch.
 import { activateWorld } from '../../web/src/anylang/overlay'
 import { contentDir, isServed, MEANINGS_ONLY, nativeName, servedRows, worldRows } from '../../web/src/v2/lang/served'
 import { searchLangs } from '../../web/src/v2/lang/search'
+import { hisnRow, type HisnFile } from '../../web/src/v2/daily/adhkar/hisn-model'
 import { ENGLISH_UI_216, firstRunLanguage } from '../../web/src/v2/lang/first-run'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -193,7 +194,24 @@ describe('the content: the language’s own human translation where there is one
   })
   it('Hisn al-Muslim: the language’s own file where one is built (data/hisn-meanings), else none', () => {
     const have = new Set(fs.readdirSync(path.join(ROOT, 'data/hisn-meanings')).map((f) => f.replace(/\.json$/, '')))
-    // none of the 16 has a built file yet (IslamHouse has items for aa, ilp, kbd, ko, lg, nqo, om: docs/languages-world.md)
-    for (const c of SIXTEEN) expect(have.has(c), c).toBe(false)
+    // decision 235 (ب): IslamHouse's items for aa, ilp, kbd, ko, lg, nqo and om, built by islamhouse-hisn-build.py
+    // --only; lg (a scan with no text layer) and nqo (N'Ko written with Arabic code points by a legacy font) stopped
+    const BUILT: Record<string, number> = { aa: 886880, ilp: 2332, kbd: 196561, ko: 2839838, om: 2819940 }
+    for (const c of SIXTEEN) expect(have.has(c), c).toBe(c in BUILT)
+    for (const [c, item] of Object.entries(BUILT)) {
+      const f = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hisn-meanings', `${c}.json`), 'utf8')) as HisnFile
+      expect(f.lang, c).toBe(c)
+      expect(f.source.item, c).toBe(item)
+      expect(f.source.url, c).toBe(`https://islamhouse.com/${c}/books/${item}/`)
+      expect(Object.keys(f.rows).length, c).toBeGreaterThan(10)
+      // the app reads the reader's content language's file: the language itself for the 16 (supportOf)
+      expect(supportOf(c), c).toBe(c)
+      expect(hisnRow(f, Object.keys(f.rows)[0])?.text, c).toBe(Object.values(f.rows)[0].text)
+    }
+    // where the edition numbers its adhkar as the Arabic original does, each row carries that number
+    for (const c of ['aa', 'ilp', 'ko', 'om']) {
+      const f = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hisn-meanings', `${c}.json`), 'utf8')) as HisnFile
+      for (const [k, r] of Object.entries(f.rows)) expect(r.hisn, `${c} ${k}`).toBeGreaterThan(0)
+    }
   })
 })

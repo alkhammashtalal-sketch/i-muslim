@@ -1,0 +1,100 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 886880, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "aa",
+ "source": {
+  "item": 886880,
+  "url": "https://islamhouse.com/aa/books/886880/",
+  "title": "cisnul muslim kitaaba",
+  "by": "daqwata kee tawqiyat catotta abah yan maktabaay rabwa xiqsittek madabah yan",
+  "file": "aa_hesn_Almoslem.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/aa/ih_books/single/aa_hesn_Almoslem.pdf",
+  "version": "2019-02-05",
+  "fetched": "2026-11-20"
+ },
+ "rows": {
+  "3518": {
+   "text": "Yi Rabbow koo kassitaah ku zikril koo faatitaamah yoo cat,kaadu ku qibaada meqe innal abaamah yoo cat.",
+   "hisn": 59
+  },
+  "3566": {
+   "text": "Yi Rabbow ku naqabuk ku kacanu maggansita. Ku digaalak ku qafuh koo maggansita, ku faylah ixxu (loowo) magacsa yi Rabbow, atu isi nafsi elle faylissennal.",
+   "hisn": 47
+  },
+  "3578": {
+   "text": "Yallih racmatak yexxeere sheytanak koo maggansita yi Rabbow.",
+   "hisn": 193
+  },
+  "4949": {
+   "text": "Yalli nee duudaah kaa , wakkilsitne meqeeh, elle kelteh meqe Rabbi kinni.",
+   "hisn": 128
+  },
+  "5431": {
+   "text": "Tamaaqo yoo yoskomeeh yoo yurzuqhe Rabbi fayla le, yi ceetal maleh, yi qande maleh iyya.",
+   "hisn": 180
+  },
+  "5473": {
+   "text": "Ni Rabbow ken focal koo hayne, ni Rabbow koo maggansitna ken sharrik.",
+   "hisn": 126
+  },
+  "5884": {
+   "text": "Yi Rabbow yoo duud ku calaalil ku caraamuk, yoo Gaddalis ku muxxoh kok kalih marak yi Rabbow.",
+   "hisn": 136
+  },
+  "65461": {
+   "text": "Yi Rabbow anu inni nafsi maggo dulmih udlume, yi Rabbow dambi cabtam matan koo akke waytek, dambi yoh cab koo le kabuk tan dambi cabtih, yoh racmat diggah yi Rabbow atu dambi cabti litooh, racmat litok.",
+   "hisn": 57
+  },
+  "65527": {
+   "text": "Yi Rabbow meqe roobuy nafqi le kaa ab.",
+   "hisn": 172
+  },
+  "8956": {
+   "text": "Yi Rabbow anu koo esserah kaat yan khayrii kee, kay addat yan khayri, kaa kah rubteh tan khayri inkih, yi Rabbow kaat yan sharrik,hinnay kay addat yan sharrii kee, kaa kah rubteh tan sharrik inkih koo maggansita.",
+   "hisn": 167
+  },
+  "mq:anger-0": {
+   "text": "Yallih racmatak yexxeere sheytanak koo maggansita yi Rabbow.",
+   "hisn": 193
+  },
+  "mq:calamity-0": {
+   "text": "Nanu Yallak nanno, nanu Yalla fan gacna, yi Rabbow yoo geyte masiibal galto yoh acuw, wohuk khayrih taysem yoo ciggiilis yi Rabbow iyyay.",
+   "hisn": 154
+  },
+  "mq:debt-0": {
+   "text": "Yi Rabbow yoo duud ku calaalil ku caraamuk, yoo Gaddalis ku muxxoh kok kalih marak yi Rabbow.",
+   "hisn": 136
+  },
+  "mq:fear-0": {
+   "text": "Ni Rabbow ken focal koo hayne, ni Rabbow koo maggansitna ken sharrik.",
+   "hisn": 126
+  },
+  "mq:food-2": {
+   "text": "Tamaaqo yoo yoskomeeh yoo yurzuqhe Rabbi fayla le, yi ceetal maleh, yi qande maleh iyya.",
+   "hisn": 180
+  },
+  "mq:food-7": {
+   "text": "Yi Rabbow keenih teceemit barkat keenih hayis, dambi. keenih cab, keenih racmat yi Rabbow.",
+   "hisn": 182
+  },
+  "mq:marriage-0": {
+   "text": "Yalli koh barkatoysay, Yalli kaa mol barkatoysay, Yalli sin fan maqaanel gaaboysay.",
+   "hisn": 190
+  },
+  "mq:rain-0": {
+   "text": "Yi Rabbow meqe roobuy nafqi le kaa ab.",
+   "hisn": 172
+  },
+  "mq:rain-1": {
+   "text": "Rob neh radeh nooqobeh Yallih muxxoo kee kay racmatah.",
+   "hisn": 173
+  },
+  "mq:sneeze-1": {
+   "text": "yalli tirri sin haay sin sorkocobbaxa yaymaaqay iyyan.",
+   "hisn": 189
+  },
+  "mq:wind-0": {
+   "text": "Yi Rabbow anu koo esserah kaat yan khayrii kee, kay addat yan khayri, kaa kah rubteh tan khayri inkih, yi Rabbow kaat yan sharrik,hinnay kay addat yan sharrii kee, kaa kah rubteh tan sharrik inkih koo maggansita.",
+   "hisn": 167
+  }
+ }
+}
