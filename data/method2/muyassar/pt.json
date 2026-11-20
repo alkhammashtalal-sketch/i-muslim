@@ -16915,17 +16915,17 @@
    "id": "quran:7:123",
    "ar": "قال فرعون للسحرة: آمنتم بالله قبل أن آذن لكم بالإيمان به؟ إن إيمانكم بالله وتصديقكم لموسى وإقراركم بنبوته لحيلة احتلتموها أنتم وموسى؛ لتخرجوا أهل مدينتكم منها، وتكونوا المستأثرين بخيراتها، فسوف تعلمون -أيها السحرة- ما يحلُّ بكم من العذاب والنكال.",
    "sentences": [
-    "“Faraó disse” [7:123, tradução do significado, Nasr] aos mágicos: “Credes nele, antes de eu vo-lo permitir?” [7:123, tradução do significado, Nasr] – isto é, em Allah –.",
+    "“Faraó disse” [7:123, tradução do significado, Nasr] aos mágicos: “Credes” [7:123, tradução do significado, Nasr] em Allah, “antes de eu vo-lo permitir?” [7:123, tradução do significado, Nasr]",
     "Por certo, a vossa fé em Allah e a vossa aceitação de Moisés como verídico e o vosso reconhecimento da sua profecia são uma manha de que vos servistes, vós e Moisés;",
     "para fazer sair os habitantes da vossa cidade dela e ficardes com os seus bens; logo sabereis – ó mágicos – o que vos sobrevirá do castigo e da punição exemplar."
    ],
-   "text": "“Faraó disse” [7:123, tradução do significado, Nasr] aos mágicos: “Credes nele, antes de eu vo-lo permitir?” [7:123, tradução do significado, Nasr] – isto é, em Allah –. Por certo, a vossa fé em Allah e a vossa aceitação de Moisés como verídico e o vosso reconhecimento da sua profecia são uma manha de que vos servistes, vós e Moisés; para fazer sair os habitantes da vossa cidade dela e ficardes com os seus bens; logo sabereis – ó mágicos – o que vos sobrevirá do castigo e da punição exemplar.",
+   "text": "“Faraó disse” [7:123, tradução do significado, Nasr] aos mágicos: “Credes” [7:123, tradução do significado, Nasr] em Allah, “antes de eu vo-lo permitir?” [7:123, tradução do significado, Nasr] Por certo, a vossa fé em Allah e a vossa aceitação de Moisés como verídico e o vosso reconhecimento da sua profecia são uma manha de que vos servistes, vós e Moisés; para fazer sair os habitantes da vossa cidade dela e ficardes com os seus bens; logo sabereis – ó mágicos – o que vos sobrevirá do castigo e da punição exemplar.",
    "backSentences": [
-    "“Pharaoh said” [7:123, translation of the meaning, Nasr] to the magicians: “Do you believe in him, before I permit it to you?” [7:123, translation of the meaning, Nasr] – that is, in Allah –.",
+    "“Pharaoh said” [7:123, translation of the meaning, Nasr] to the magicians: “Do you believe” [7:123, translation of the meaning, Nasr] in Allah, “before I permit it to you?” [7:123, translation of the meaning, Nasr]",
     "Indeed, your belief in Allah and your acceptance of Moses as truthful and your acknowledgement of his prophethood are a trick you devised, you and Moses;",
     "to drive the people of your city out of it and to be the ones who take its good things for yourselves; soon you will know - O magicians - what will befall you of punishment and exemplary penalty."
    ],
-   "backTranslation": "“Pharaoh said” [7:123, translation of the meaning, Nasr] to the magicians: “Do you believe in him, before I permit it to you?” [7:123, translation of the meaning, Nasr] – that is, in Allah –. Indeed, your belief in Allah and your acceptance of Moses as truthful and your acknowledgement of his prophethood are a trick you devised, you and Moses; to drive the people of your city out of it and to be the ones who take its good things for yourselves; soon you will know - O magicians - what will befall you of punishment and exemplary penalty.",
+   "backTranslation": "“Pharaoh said” [7:123, translation of the meaning, Nasr] to the magicians: “Do you believe” [7:123, translation of the meaning, Nasr] in Allah, “before I permit it to you?” [7:123, translation of the meaning, Nasr] Indeed, your belief in Allah and your acceptance of Moses as truthful and your acknowledgement of his prophethood are a trick you devised, you and Moses; to drive the people of your city out of it and to be the ones who take its good things for yourselves; soon you will know - O magicians - what will befall you of punishment and exemplary penalty.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -16955,8 +16955,19 @@
      "aya": 123,
      "sourceKey": "portuguese_nasr",
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
-     "text": "Credes nele, antes de eu vo-lo permitir?",
-     "ar": "آمَنتُم بِهِ قَبْلَ أَنْ آذَنَ لَكُمْ",
+     "text": "Credes",
+     "ar": "آمَنتُم",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:123",
+     "sura": 7,
+     "aya": 123,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "antes de eu vo-lo permitir?",
+     "ar": "قَبْلَ أَنْ آذَنَ لَكُمْ",
      "span": true
     }
    ]
@@ -36061,13 +36072,13 @@
    "id": "quran:18:82",
    "ar": "وأما الحائط الذي عدَّلتُ مَيْلَه حتى استوى فإنه كان لغلامين يتيمين في القرية التي فيها الجدار، وكان تحته كنز لهما من الذهب والفضة، وكان أبوهما رجلا صالحًا، فأراد ربك أن يكبَرا ويبلغا قوتهما، ويستخرجا كنزهما رحمة من ربك بهما، وما فعلتُ يا موسى جميع الذي رأيتَني فعلتُه عن أمري ومن تلقاء نفسي، وإنما فعلته عن أمر الله، ذلك الذي بَيَّنْتُ لك أسبابه هو عاقبة الأمور التي لم تستطع صبرًا على ترك السؤال عنها والإنكار عليَّ فيها.",
    "sentences": [
-    "Quanto ao muro cuja inclinação endireitei até ficar direito, pertencia a dois rapazes órfãos na povoação onde estava a parede, e debaixo dele havia um tesouro para eles, de ouro e prata, “e seu pai era íntegro: então, teu Senhor desejou que ambos atingissem sua força plena e fizessem sair seu tesouro, por misericórdia de teu Senhor” [18:82, tradução do significado, Nasr] – um homem justo; e que primeiro crescessem –, para com eles; e não fiz, ó Moisés, nada daquilo que me viste fazer por minha vontade e de mim mesmo, mas fi-lo por ordem de Allah; isto cujas razões te expliquei é o desfecho das coisas a respeito das quais não tiveste paciência para deixar de perguntar e de me censurar nelas."
+    "Quanto ao muro cuja inclinação endireitei até ficar direito, pertencia a dois rapazes órfãos na povoação onde estava a parede, e debaixo dele havia um tesouro para eles, de ouro e prata, “e seu pai era íntegro: então, teu Senhor desejou que ambos atingissem sua força plena e fizessem sair seu tesouro, por misericórdia de teu Senhor” [18:82, tradução do significado, Nasr] para com eles; e não fiz, ó Moisés, nada daquilo que me viste fazer por minha vontade e de mim mesmo, mas fi-lo por ordem de Allah; isto cujas razões te expliquei é o desfecho das coisas a respeito das quais não tiveste paciência para deixar de perguntar e de me censurar nelas."
    ],
-   "text": "Quanto ao muro cuja inclinação endireitei até ficar direito, pertencia a dois rapazes órfãos na povoação onde estava a parede, e debaixo dele havia um tesouro para eles, de ouro e prata, “e seu pai era íntegro: então, teu Senhor desejou que ambos atingissem sua força plena e fizessem sair seu tesouro, por misericórdia de teu Senhor” [18:82, tradução do significado, Nasr] – um homem justo; e que primeiro crescessem –, para com eles; e não fiz, ó Moisés, nada daquilo que me viste fazer por minha vontade e de mim mesmo, mas fi-lo por ordem de Allah; isto cujas razões te expliquei é o desfecho das coisas a respeito das quais não tiveste paciência para deixar de perguntar e de me censurar nelas.",
+   "text": "Quanto ao muro cuja inclinação endireitei até ficar direito, pertencia a dois rapazes órfãos na povoação onde estava a parede, e debaixo dele havia um tesouro para eles, de ouro e prata, “e seu pai era íntegro: então, teu Senhor desejou que ambos atingissem sua força plena e fizessem sair seu tesouro, por misericórdia de teu Senhor” [18:82, tradução do significado, Nasr] para com eles; e não fiz, ó Moisés, nada daquilo que me viste fazer por minha vontade e de mim mesmo, mas fi-lo por ordem de Allah; isto cujas razões te expliquei é o desfecho das coisas a respeito das quais não tiveste paciência para deixar de perguntar e de me censurar nelas.",
    "backSentences": [
-    "As for the wall whose lean I straightened until it was straight, it belonged to two orphan boys in the town where the wall stood, and beneath it there was a treasure for them, of gold and silver, “and their father was upright: so, your Lord wished that both should reach their full strength and bring out their treasure, as a mercy from your Lord” [18:82, translation of the meaning, Nasr] – a righteous man; and that they first grow up –, toward them; and I did not, O Moses, do any of what you saw me do of my own will and from myself, but I did it by Allah's command; this, whose reasons I have explained to you, is the outcome of the matters about which you did not have the patience to refrain from asking and from reproaching me for them."
+    "As for the wall whose lean I straightened until it was straight, it belonged to two orphan boys in the town where the wall stood, and beneath it there was a treasure for them, of gold and silver, “and their father was upright: so, your Lord wished that both should reach their full strength and bring out their treasure, as a mercy from your Lord” [18:82, translation of the meaning, Nasr] toward them; and I did not, O Moses, do any of what you saw me do of my own will and from myself, but I did it by Allah's command; this, whose reasons I have explained to you, is the outcome of the matters about which you did not have the patience to refrain from asking and from reproaching me for them."
    ],
-   "backTranslation": "As for the wall whose lean I straightened until it was straight, it belonged to two orphan boys in the town where the wall stood, and beneath it there was a treasure for them, of gold and silver, “and their father was upright: so, your Lord wished that both should reach their full strength and bring out their treasure, as a mercy from your Lord” [18:82, translation of the meaning, Nasr] – a righteous man; and that they first grow up –, toward them; and I did not, O Moses, do any of what you saw me do of my own will and from myself, but I did it by Allah's command; this, whose reasons I have explained to you, is the outcome of the matters about which you did not have the patience to refrain from asking and from reproaching me for them.",
+   "backTranslation": "As for the wall whose lean I straightened until it was straight, it belonged to two orphan boys in the town where the wall stood, and beneath it there was a treasure for them, of gold and silver, “and their father was upright: so, your Lord wished that both should reach their full strength and bring out their treasure, as a mercy from your Lord” [18:82, translation of the meaning, Nasr] toward them; and I did not, O Moses, do any of what you saw me do of my own will and from myself, but I did it by Allah's command; this, whose reasons I have explained to you, is the outcome of the matters about which you did not have the patience to refrain from asking and from reproaching me for them.",
    "glossaryTerms": [
     "m.allah",
     "m.musa",
