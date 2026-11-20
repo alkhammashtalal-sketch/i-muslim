@@ -2084,14 +2084,36 @@
    }
   },
   "26": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Kuma za su sani a wannan matsayi mai girma, «lalle Allah, Shi ne Gaskiya bayyananna», don haka su sani cewa Al-Haqq Al-Mubīn ya taƙaita ga Allah Maɗaukaki.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "lalle Allah, Shi ne Gaskiya bayyananna",
+       "source": "quran:24:25",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Kuma za su sani a ranar nan «lalle Allah, Shi ne Gaskiya», wanda Yake bayyana musu hakikanin abin da Yake yi musu alkawari a duniya na azaba",
      "quotes": [
       {
        "kind": "human",
        "text": "lalle Allah, Shi ne Gaskiya",
+       "source": "quran:24:25",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«sunã sanin (cẽwa) lalle Allah, Shi ne Gaskiya bayyananna» watau: alƙawarinsa da barazanarsa da hisabinsa shi ne adalci, wanda ba zalunci a cikinsa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "sunã sanin (cẽwa) lalle Allah, Shi ne Gaskiya bayyananna",
        "source": "quran:24:25",
        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
       }
