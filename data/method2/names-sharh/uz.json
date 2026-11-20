@@ -3759,7 +3759,13 @@
       "note": "item: our frame «Унинг ҳақида:» before 20:8 removed, the relative clause now carries the span (as ru, en); «ягоналик Унда мунҳасир бўлган» (confined in Him) is «фақат Унга хосдир», as the az review read «انحصرت فيه»"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": null
+     "crossCheck": {
+      "by": "claude-sonnet-5-5",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Sonnet check: Uzbek matches the Arabic, nothing added or dropped; «انحصرت فيه» kept strong as «фақат Унга хосдир». Both quotes (112:1, 20:8) found letter for letter in uzbek_rwwad; no frame word translates a quoted word."
+     }
     },
     {
      "id": "name-11.meaning.2",
@@ -11045,7 +11051,13 @@
       "note": "item: decision 181: 2:239, Allah the teacher; «қандоқ … бўлса» is the ayah's own «كما» and the shortest span with the verb; «У шундай Зотки: «…» —» left the quote dangling, the frame «оятда … дейилган» sets it apart and keeps our words in the scholar's third person (as az, ru, bs)"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": null
+     "crossCheck": {
+      "by": "claude-sonnet-5-5",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Sonnet check: Uzbek matches the Arabic; quote is a letter-for-letter span of uzbek_rwwad 2:239 (decision 181); frame «оятда ... дейилган» adds no claim beyond naming the ayah; the teaching and enabling both kept."
+     }
     },
     {
      "id": "name-32.deep.2",
@@ -24941,7 +24953,13 @@
       "note": "item: rewritten: the run of 19:40 was kept Arabic, and an ayah run is never left Arabic (no fallback, add178 §3); Rowwad's span, the shortest that says «يرث الأرض ومن عليها وإليه يرجعون», after the frame «хабар берди:», its «We» inside the quote only (decisions 114, 162; as az, fa, ru, bs)"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": null
+     "crossCheck": {
+      "by": "claude-sonnet-5-5",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Sonnet check: Uzbek matches the Arabic; quote is a letter-for-letter span of uzbek_rwwad 19:40; frame «хабар берди:» adds nothing; no attribute weakened («Бизгагина» is inside the quote)."
+     }
     },
     {
      "id": "name-77.meaning.2",
@@ -25020,7 +25038,13 @@
       "note": "basis: rewritten as 77.meaning.1: the 19:40 run was kept Arabic"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": null
+     "crossCheck": {
+      "by": "claude-sonnet-5-5",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Sonnet check: Uzbek says what the Arabic says (the remaining after creation passes; the earth and those on it return to Him); basis quote 19:40 found letter for letter in uzbek_rwwad; no quote in the item itself."
+     }
     },
     {
      "id": "name-77.easy.1",
@@ -25113,7 +25137,13 @@
       "note": "item: the 21:89 run was kept Arabic, and an ayah run is never left Arabic; Rowwad's «Ўзинг ворисларнинг энг яхшисисан», as 77.meaning.2 quotes it (as az, fa, ru)"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": null
+     "crossCheck": {
+      "by": "claude-sonnet-5-5",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Sonnet check: Uzbek matches the Arabic; quote «Ўзинг ворисларнинг энг яхшисисан» is letter for letter in uzbek_rwwad 21:89; frame says only that Zakariyya called on Him by this Name."
+     }
     },
     {
      "id": "name-77.deep.1",
@@ -27649,7 +27679,13 @@
       "note": "item and basis: decision 190: the run of 5499 cut to «يديه إليه أن يردّهما», the scholar's «خائبتين» ours («ноумид»); our «қўл чўзган» translated the hadith's «يديه» outside the quote, now only «مدّ» (чўзган) is ours (as fr, az); 5499 has no Uzbek and no ALSO, HadeethEnc's English beside"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": null
+     "crossCheck": {
+      "by": "claude-sonnet-5-5",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Sonnet check, decision 190: Arabic quote is exactly «يديه إليه أن يردّهما» and is in HadeethEnc ar 5499 (diacritics removed, shadda kept); no Uzbek exists, HadeethEnc English beside; only «чўзган» (for مدّ) and «ноумид» (for خائبتين) are ours, outside the quote. Basis quote «...صفراً» is the scholar own wording, unchanged, English beside."
+     }
     },
     {
      "id": "name-85.deep.1",
