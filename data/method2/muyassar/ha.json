@@ -10,6 +10,287 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:27:22",
+   "ar": "فمكث الهدهد زمنًا غير بعيد ثم حضر فعاتبه سليمان على مغيبه وتخلُّفه، فقال له الهدهد: علمت ما لم تعلمه من الأمر على وجه الإحاطة، وجئتك من مدينة \"سبأ\" بـ \"اليمن\" بخبر خطير الشأن، وأنا على يقين منه.",
+   "sentences": [
+    "Sai hudhudu ya zauna na lõkaci bã nĩsa ba, sa'an nan ya zo, sai Sulaimãn ya yi masa zargi a kan ɓacewarsa da jinkirinsa, sai hudhudu ya ce masa: Nã san wani abu wanda ba ka san shi ba na al'amari, da cikakken ilmi, kuma nã zo maka daga birnin Saba a Yemen da wani lãbari mai muhimmanci, kuma nĩ a kan tabbaci daga gare shi."
+   ],
+   "text": "Sai hudhudu ya zauna na lõkaci bã nĩsa ba, sa'an nan ya zo, sai Sulaimãn ya yi masa zargi a kan ɓacewarsa da jinkirinsa, sai hudhudu ya ce masa: Nã san wani abu wanda ba ka san shi ba na al'amari, da cikakken ilmi, kuma nã zo maka daga birnin Saba a Yemen da wani lãbari mai muhimmanci, kuma nĩ a kan tabbaci daga gare shi.",
+   "backSentences": [
+    "So the hoopoe stayed a time not far, then came, and Solomon rebuked him for his absence and his delay, and the hoopoe said to him: I know something of the matter that you do not know, by way of encompassing it, and I have come to you from the city of Sheba in Yemen with news of great importance, and I am certain of it."
+   ],
+   "backTranslation": "So the hoopoe stayed a time not far, then came, and Solomon rebuked him for his absence and his delay, and the hoopoe said to him: I know something of the matter that you do not know, by way of encompassing it, and I have come to you from the city of Sheba in Yemen with news of great importance, and I am certain of it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:23",
+   "ar": "إني وجدت امرأةً تحكم أهل \"سبأ\"، وأوتيت من كل شيء من أسباب الدنيا، ولها سرير عظيم القدر، تجلس عليه لإدارة ملكها.",
+   "sentences": [
+    "Lalle nĩ, nã iske wata mace tanã mulkin mutãnen Saba, kuma an bã ta daga kõwane abu na abũbuwan dũniya, kuma tanã mallakar gadon sarauta mai girman daraja, tanã zama a kansa dõmin gudãnar da mulkinta."
+   ],
+   "text": "Lalle nĩ, nã iske wata mace tanã mulkin mutãnen Saba, kuma an bã ta daga kõwane abu na abũbuwan dũniya, kuma tanã mallakar gadon sarauta mai girman daraja, tanã zama a kansa dõmin gudãnar da mulkinta.",
+   "backSentences": [
+    "Indeed I found a woman ruling the people of Sheba, and she has been given of everything of the means of this world, and she has a throne of great worth, she sits on it to run her kingdom."
+   ],
+   "backTranslation": "Indeed I found a woman ruling the people of Sheba, and she has been given of everything of the means of this world, and she has a throne of great worth, she sits on it to run her kingdom.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:24",
+   "ar": "وجدتُها هي وقومها يعبدون الشمس معرضين عن عبادة الله، وحسَّن لهم الشيطان أعمالهم السيئة التي كانوا يعملونها، فصرفهم عن الإيمان بالله وتوحيده، فهم لا يهتدون إلى الله وتوحيده وعبادته وحده.",
+   "sentences": [
+    "Nã iske ta tãre da mutãnenta, sunã bautar rãnã, sunã mãsu bijirewa daga bautar Allah, kuma Shaiɗan ya ƙawata musu ayyukansu mũnãnu waɗanda suka kasance sunã aikatãwa, sai ya kange su daga ĩmãni da Allah da tauhidinSa, sabõda haka bã su shiryuwa zuwa ga Allah da tauhidinSa da bautarSa Shi kaɗai."
+   ],
+   "text": "Nã iske ta tãre da mutãnenta, sunã bautar rãnã, sunã mãsu bijirewa daga bautar Allah, kuma Shaiɗan ya ƙawata musu ayyukansu mũnãnu waɗanda suka kasance sunã aikatãwa, sai ya kange su daga ĩmãni da Allah da tauhidinSa, sabõda haka bã su shiryuwa zuwa ga Allah da tauhidinSa da bautarSa Shi kaɗai.",
+   "backSentences": [
+    "I found her, she and her people, worshipping the sun, turning away from worshipping Allah, and Satan made their evil deeds that they used to do seem fair to them, and he turned them away from faith in Allah and His oneness, so they are not guided to Allah and His oneness and the worship of Him alone."
+   ],
+   "backTranslation": "I found her, she and her people, worshipping the sun, turning away from worshipping Allah, and Satan made their evil deeds that they used to do seem fair to them, and he turned them away from faith in Allah and His oneness, so they are not guided to Allah and His oneness and the worship of Him alone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:27",
+   "ar": "قال سليمان للهدهد: سنتأمل فيما جئتنا به من الخبر أصدقت في ذلك أم كنت من الكاذبين فيه؟ اذهب بكتابي هذا إلى أهل \"سبأ\" فأعطهم إياه، ثم تنحَّ عنهم قريبًا منهم بحيث تسمع كلامهم، فتأمل ما يتردد بينهم من الكلام.",
+   "sentences": [
+    "Sulaimãn ya ce wa hudhudu: Zã mu yi tunãni a kan abin da ka zo mana da shi na lãbari, shin kã yi gaskiya a cikin haka, kõ kuwa kanã daga cikin maƙaryata a cikinsa?",
+    "Ka tafi da wannan takardata zuwa ga mutãnen Saba, ka ba su ita, sa'an nan ka yi nĩsa daga gare su kusa da su ta yadda zã ka ji maganarsu, sai ka dũba abin da suke mayarwa a tsakãninsu na magana."
+   ],
+   "text": "Sulaimãn ya ce wa hudhudu: Zã mu yi tunãni a kan abin da ka zo mana da shi na lãbari, shin kã yi gaskiya a cikin haka, kõ kuwa kanã daga cikin maƙaryata a cikinsa? Ka tafi da wannan takardata zuwa ga mutãnen Saba, ka ba su ita, sa'an nan ka yi nĩsa daga gare su kusa da su ta yadda zã ka ji maganarsu, sai ka dũba abin da suke mayarwa a tsakãninsu na magana.",
+   "backSentences": [
+    "Solomon said to the hoopoe: We will consider the news you have come to us with, whether you have spoken the truth in that, or are among the liars in it?",
+    "Go with this letter of mine to the people of Sheba and give it to them, then withdraw from them, close to them so that you hear their speech, and consider what passes between them of speech."
+   ],
+   "backTranslation": "Solomon said to the hoopoe: We will consider the news you have come to us with, whether you have spoken the truth in that, or are among the liars in it? Go with this letter of mine to the people of Sheba and give it to them, then withdraw from them, close to them so that you hear their speech, and consider what passes between them of speech.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:28",
+   "ar": "قال سليمان للهدهد: سنتأمل فيما جئتنا به من الخبر أصدقت في ذلك أم كنت من الكاذبين فيه؟ اذهب بكتابي هذا إلى أهل \"سبأ\" فأعطهم إياه، ثم تنحَّ عنهم قريبًا منهم بحيث تسمع كلامهم، فتأمل ما يتردد بينهم من الكلام.",
+   "sentences": [
+    "Sulaimãn ya ce wa hudhudu: Zã mu yi tunãni a kan abin da ka zo mana da shi na lãbari, shin kã yi gaskiya a cikin haka, kõ kuwa kanã daga cikin maƙaryata a cikinsa?",
+    "Ka tafi da wannan takardata zuwa ga mutãnen Saba, ka ba su ita, sa'an nan ka yi nĩsa daga gare su kusa da su ta yadda zã ka ji maganarsu, sai ka dũba abin da suke mayarwa a tsakãninsu na magana."
+   ],
+   "text": "Sulaimãn ya ce wa hudhudu: Zã mu yi tunãni a kan abin da ka zo mana da shi na lãbari, shin kã yi gaskiya a cikin haka, kõ kuwa kanã daga cikin maƙaryata a cikinsa? Ka tafi da wannan takardata zuwa ga mutãnen Saba, ka ba su ita, sa'an nan ka yi nĩsa daga gare su kusa da su ta yadda zã ka ji maganarsu, sai ka dũba abin da suke mayarwa a tsakãninsu na magana.",
+   "backSentences": [
+    "Solomon said to the hoopoe: We will consider the news you have come to us with, whether you have spoken the truth in that, or are among the liars in it?",
+    "Go with this letter of mine to the people of Sheba and give it to them, then withdraw from them, close to them so that you hear their speech, and consider what passes between them of speech."
+   ],
+   "backTranslation": "Solomon said to the hoopoe: We will consider the news you have come to us with, whether you have spoken the truth in that, or are among the liars in it? Go with this letter of mine to the people of Sheba and give it to them, then withdraw from them, close to them so that you hear their speech, and consider what passes between them of speech.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:29",
+   "ar": "ذهب الهدهد وألقى الكتاب إلى الملكة فقرأته، فجمعت أشراف قومها، وسمعها تقول لهم: إني وصل إليَّ كتاب جليل المقدار من شخص عظيم الشأن.",
+   "sentences": [
+    "Hudhudu ya tafi, ya jẽfa takardar zuwa ga sarauniya, sai ta karanta ta, sai ta tãra manyan mutãnenta, kuma ya ji tanã ce musu: Lalle an kai mini takarda mai girma daga mutum mai girman al'amari."
+   ],
+   "text": "Hudhudu ya tafi, ya jẽfa takardar zuwa ga sarauniya, sai ta karanta ta, sai ta tãra manyan mutãnenta, kuma ya ji tanã ce musu: Lalle an kai mini takarda mai girma daga mutum mai girman al'amari.",
+   "backSentences": [
+    "The hoopoe went and cast the letter to the queen, and she read it, and she gathered the nobles of her people, and he heard her saying to them: Indeed a letter of great importance has reached me from a person of great standing."
+   ],
+   "backTranslation": "The hoopoe went and cast the letter to the queen, and she read it, and she gathered the nobles of her people, and he heard her saying to them: Indeed a letter of great importance has reached me from a person of great standing.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:30",
+   "ar": "ثم بيَّنت ما فيه فقالت: إنه من سليمان، وإنه مفتتح بـ \"بسم الله الرحمن الرحيم\" ألا تتكبروا ولا تتعاظموا عما دعوتكم إليه، وأقْبِلوا إليَّ منقادين لله بالوحدانية والطاعة مسلمين له.",
+   "sentences": [
+    "Sa'an nan ta bayyana abin da yake a cikinta, sai ta ce: Lalle ita ta fito daga Sulaimãn, kuma lalle a farkonta akwai “da sũnan Allah, Mai rahama, Mai jin ƙai” [Sũrar An-Naml 27:30, ma'anar Alƙur'ãni ta Gummi], cẽwa kada ku yi girman kai, kuma kada ku nũna ɗaukaka daga abin da na kirã ku zuwa gare shi, kuma ku nẽmo ni kunã mãsu sallamãwa ga Allah da tauhidi da ɗã'a, kunã mãsu miƙa wuya gare Shi."
+   ],
+   "text": "Sa'an nan ta bayyana abin da yake a cikinta, sai ta ce: Lalle ita ta fito daga Sulaimãn, kuma lalle a farkonta akwai “da sũnan Allah, Mai rahama, Mai jin ƙai” [Sũrar An-Naml 27:30, ma'anar Alƙur'ãni ta Gummi], cẽwa kada ku yi girman kai, kuma kada ku nũna ɗaukaka daga abin da na kirã ku zuwa gare shi, kuma ku nẽmo ni kunã mãsu sallamãwa ga Allah da tauhidi da ɗã'a, kunã mãsu miƙa wuya gare Shi.",
+   "backSentences": [
+    "Then she explained what was in it and said: Indeed it is from Solomon, and indeed at its beginning there is “da sũnan Allah, Mai rahama, Mai jin ƙai” [Surah An-Naml 27:30, Gummi's translation of the meanings], saying: Do not be arrogant, and do not show loftiness over what I called you to, and come to me submitting to Allah in oneness and obedience, submissive to Him."
+   ],
+   "backTranslation": "Then she explained what was in it and said: Indeed it is from Solomon, and indeed at its beginning there is “da sũnan Allah, Mai rahama, Mai jin ƙai” [Surah An-Naml 27:30, Gummi's translation of the meanings], saying: Do not be arrogant, and do not show loftiness over what I called you to, and come to me submitting to Allah in oneness and obedience, submissive to Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:30",
+     "sura": 27,
+     "aya": 30,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "da sũnan Allah, Mai rahama, Mai jin ƙai",
+     "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:31",
+   "ar": "ثم بيَّنت ما فيه فقالت: إنه من سليمان، وإنه مفتتح بـ \"بسم الله الرحمن الرحيم\" ألا تتكبروا ولا تتعاظموا عما دعوتكم إليه، وأقْبِلوا إليَّ منقادين لله بالوحدانية والطاعة مسلمين له.",
+   "sentences": [
+    "Sa'an nan ta bayyana abin da yake a cikinta, sai ta ce: Lalle ita ta fito daga Sulaimãn, kuma lalle a farkonta akwai “da sũnan Allah, Mai rahama, Mai jin ƙai” [Sũrar An-Naml 27:30, ma'anar Alƙur'ãni ta Gummi], cẽwa kada ku yi girman kai, kuma kada ku nũna ɗaukaka daga abin da na kirã ku zuwa gare shi, kuma ku nẽmo ni kunã mãsu sallamãwa ga Allah da tauhidi da ɗã'a, kunã mãsu miƙa wuya gare Shi."
+   ],
+   "text": "Sa'an nan ta bayyana abin da yake a cikinta, sai ta ce: Lalle ita ta fito daga Sulaimãn, kuma lalle a farkonta akwai “da sũnan Allah, Mai rahama, Mai jin ƙai” [Sũrar An-Naml 27:30, ma'anar Alƙur'ãni ta Gummi], cẽwa kada ku yi girman kai, kuma kada ku nũna ɗaukaka daga abin da na kirã ku zuwa gare shi, kuma ku nẽmo ni kunã mãsu sallamãwa ga Allah da tauhidi da ɗã'a, kunã mãsu miƙa wuya gare Shi.",
+   "backSentences": [
+    "Then she explained what was in it and said: Indeed it is from Solomon, and indeed at its beginning there is “da sũnan Allah, Mai rahama, Mai jin ƙai” [Surah An-Naml 27:30, Gummi's translation of the meanings], saying: Do not be arrogant, and do not show loftiness over what I called you to, and come to me submitting to Allah in oneness and obedience, submissive to Him."
+   ],
+   "backTranslation": "Then she explained what was in it and said: Indeed it is from Solomon, and indeed at its beginning there is “da sũnan Allah, Mai rahama, Mai jin ƙai” [Surah An-Naml 27:30, Gummi's translation of the meanings], saying: Do not be arrogant, and do not show loftiness over what I called you to, and come to me submitting to Allah in oneness and obedience, submissive to Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:30",
+     "sura": 27,
+     "aya": 30,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "da sũnan Allah, Mai rahama, Mai jin ƙai",
+     "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:33",
+   "ar": "قالوا مجيبين لها: نحن أصحاب قوة في العدد والعُدَّة وأصحاب النجدة والشجاعة في شدة الحرب، والأمر موكول إليكِ، وأنتِ صاحبة الرأي، فتأملي ماذا تأمريننا به؟ فنحن سامعون لأمرك مطيعون لك.",
+   "sentences": [
+    "Suka ce, sunã amsa mata: Mũ ma'abũta ƙarfi ne a cikin yawa da kayan yãƙi, kuma ma'abũta ƙarfin zũciya a cikin tsananin yãƙi, kuma al'amari an ɗõra shi a kanki, kuma ke ce mai shãwara, sabõda haka ki yi tunãni a kan abin da zã ki umurce mu da shi?",
+    "Sabõda haka mũ mãsu jin umurninki ne, mãsu ɗã'a gare ki."
+   ],
+   "text": "Suka ce, sunã amsa mata: Mũ ma'abũta ƙarfi ne a cikin yawa da kayan yãƙi, kuma ma'abũta ƙarfin zũciya a cikin tsananin yãƙi, kuma al'amari an ɗõra shi a kanki, kuma ke ce mai shãwara, sabõda haka ki yi tunãni a kan abin da zã ki umurce mu da shi? Sabõda haka mũ mãsu jin umurninki ne, mãsu ɗã'a gare ki.",
+   "backSentences": [
+    "They said, answering her: We are people of strength in numbers and equipment, and people of courage in the severity of war, and the matter is entrusted to you, and you are the one of opinion, so consider what you will command us.",
+    "So we are listening to your command, obedient to you."
+   ],
+   "backTranslation": "They said, answering her: We are people of strength in numbers and equipment, and people of courage in the severity of war, and the matter is entrusted to you, and you are the one of opinion, so consider what you will command us. So we are listening to your command, obedient to you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:34",
+   "ar": "قالت محذرةً لهم من مواجهة سليمان بالعداوة، ومبيِّنة لهم سوء مغبَّة القتال: إن الملوك إذا دخلوا بجيوشهم قريةً عنوةً وقهرًا خرَّبوها وصيَّروا أعزَّة أهلها أذلة، وقتلوا وأسروا، وهذه عادتهم المستمرة الثابتة لحمل الناس على أن يهابوهم. وإني مرسلة إلى سليمان وقومه بهديَّة مشتملة على نفائس الأموال أصانعه بها، ومنتظرة ما يرجع به الرسل.",
+   "sentences": [
+    "Ta ce tanã yi musu gargaɗi daga haɗuwa da Sulaimãn da ƙiyayya, kuma tanã bayyana musu mugunyar ãƙibar yãƙi: Lalle sarakuna idan sun shiga da rundunõninsu a cikin wata alƙarya da ƙarfi da tilas, sai su ɓãta ta, su mayar da manyan mutãnenta ƙasƙantattu, kuma su kashe, su kama, kuma wannan ita ce ɗabi'arsu mai ci gaba, tabbatacciya, dõmin su sa mutãne su ji tsõronsu.",
+    "Kuma lalle nĩ, inã aika kyauta zuwa ga Sulaimãn da mutãnensa, wadda take ƙunshe da dũkiya mai daraja, inã sassauta masa da ita, kuma mai jiran abin da manzanni zã su kõmo da shi."
+   ],
+   "text": "Ta ce tanã yi musu gargaɗi daga haɗuwa da Sulaimãn da ƙiyayya, kuma tanã bayyana musu mugunyar ãƙibar yãƙi: Lalle sarakuna idan sun shiga da rundunõninsu a cikin wata alƙarya da ƙarfi da tilas, sai su ɓãta ta, su mayar da manyan mutãnenta ƙasƙantattu, kuma su kashe, su kama, kuma wannan ita ce ɗabi'arsu mai ci gaba, tabbatacciya, dõmin su sa mutãne su ji tsõronsu. Kuma lalle nĩ, inã aika kyauta zuwa ga Sulaimãn da mutãnensa, wadda take ƙunshe da dũkiya mai daraja, inã sassauta masa da ita, kuma mai jiran abin da manzanni zã su kõmo da shi.",
+   "backSentences": [
+    "She said, warning them against confronting Solomon with hostility, and explaining to them the evil outcome of fighting: Indeed kings, when they enter a town with their armies by force and compulsion, ruin it and make the mighty of its people humbled, and kill and capture, and this is their continuing, established custom, to make people fear them.",
+    "And indeed I am sending to Solomon and his people a gift containing precious wealth, with which I will appease him, and waiting for what the messengers will return with."
+   ],
+   "backTranslation": "She said, warning them against confronting Solomon with hostility, and explaining to them the evil outcome of fighting: Indeed kings, when they enter a town with their armies by force and compulsion, ruin it and make the mighty of its people humbled, and kill and capture, and this is their continuing, established custom, to make people fear them. And indeed I am sending to Solomon and his people a gift containing precious wealth, with which I will appease him, and waiting for what the messengers will return with.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:35",
+   "ar": "قالت محذرةً لهم من مواجهة سليمان بالعداوة، ومبيِّنة لهم سوء مغبَّة القتال: إن الملوك إذا دخلوا بجيوشهم قريةً عنوةً وقهرًا خرَّبوها وصيَّروا أعزَّة أهلها أذلة، وقتلوا وأسروا، وهذه عادتهم المستمرة الثابتة لحمل الناس على أن يهابوهم. وإني مرسلة إلى سليمان وقومه بهديَّة مشتملة على نفائس الأموال أصانعه بها، ومنتظرة ما يرجع به الرسل.",
+   "sentences": [
+    "Ta ce tanã yi musu gargaɗi daga haɗuwa da Sulaimãn da ƙiyayya, kuma tanã bayyana musu mugunyar ãƙibar yãƙi: Lalle sarakuna idan sun shiga da rundunõninsu a cikin wata alƙarya da ƙarfi da tilas, sai su ɓãta ta, su mayar da manyan mutãnenta ƙasƙantattu, kuma su kashe, su kama, kuma wannan ita ce ɗabi'arsu mai ci gaba, tabbatacciya, dõmin su sa mutãne su ji tsõronsu.",
+    "Kuma lalle nĩ, inã aika kyauta zuwa ga Sulaimãn da mutãnensa, wadda take ƙunshe da dũkiya mai daraja, inã sassauta masa da ita, kuma mai jiran abin da manzanni zã su kõmo da shi."
+   ],
+   "text": "Ta ce tanã yi musu gargaɗi daga haɗuwa da Sulaimãn da ƙiyayya, kuma tanã bayyana musu mugunyar ãƙibar yãƙi: Lalle sarakuna idan sun shiga da rundunõninsu a cikin wata alƙarya da ƙarfi da tilas, sai su ɓãta ta, su mayar da manyan mutãnenta ƙasƙantattu, kuma su kashe, su kama, kuma wannan ita ce ɗabi'arsu mai ci gaba, tabbatacciya, dõmin su sa mutãne su ji tsõronsu. Kuma lalle nĩ, inã aika kyauta zuwa ga Sulaimãn da mutãnensa, wadda take ƙunshe da dũkiya mai daraja, inã sassauta masa da ita, kuma mai jiran abin da manzanni zã su kõmo da shi.",
+   "backSentences": [
+    "She said, warning them against confronting Solomon with hostility, and explaining to them the evil outcome of fighting: Indeed kings, when they enter a town with their armies by force and compulsion, ruin it and make the mighty of its people humbled, and kill and capture, and this is their continuing, established custom, to make people fear them.",
+    "And indeed I am sending to Solomon and his people a gift containing precious wealth, with which I will appease him, and waiting for what the messengers will return with."
+   ],
+   "backTranslation": "She said, warning them against confronting Solomon with hostility, and explaining to them the evil outcome of fighting: Indeed kings, when they enter a town with their armies by force and compulsion, ruin it and make the mighty of its people humbled, and kill and capture, and this is their continuing, established custom, to make people fear them. And indeed I am sending to Solomon and his people a gift containing precious wealth, with which I will appease him, and waiting for what the messengers will return with.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:36",
+   "ar": "فلمَّا جاء رسول الملكة بالهديَّة إلى سليمان، قال مستنكرًا ذلك متحدثًا بأَنْعُمِ الله عليه: أتمدونني بمالٍ تَرْضيةً لي؟ فما أعطاني الله من النبوة والملك والأموال الكثيرة خير وأفضل مما أعطاكم، بل أنتم الذين تفرحون بالهدية التي تُهدى إليكم؛ لأنكم أهل مفاخرة بالدنيا ومكاثرة بها.",
+   "sentences": [
+    "To, a lõkacin da manzon sarauniya ya zo wa Sulaimãn da kyauta, ya ce yanã mai ƙin wannan, yanã mai bayyana ni'imõmin Allah a kansa: Shin, kunã ƙãra mini dũkiya dõmin ku sãmi yardãta?",
+    "To, abin da Allah Ya bã ni na Annabci da mulki da dũkiya mai yawa, shĩ ne mafi alhẽri, kuma mafi falala daga abin da Ya bã ku, ã'a, kũ ne waɗanda kuke yin farin ciki da kyautar da ake kãwo muku;",
+    "dõmin kũ mutãnen alfahari ne da dũniya, da yin yawa da ita."
+   ],
+   "text": "To, a lõkacin da manzon sarauniya ya zo wa Sulaimãn da kyauta, ya ce yanã mai ƙin wannan, yanã mai bayyana ni'imõmin Allah a kansa: Shin, kunã ƙãra mini dũkiya dõmin ku sãmi yardãta? To, abin da Allah Ya bã ni na Annabci da mulki da dũkiya mai yawa, shĩ ne mafi alhẽri, kuma mafi falala daga abin da Ya bã ku, ã'a, kũ ne waɗanda kuke yin farin ciki da kyautar da ake kãwo muku; dõmin kũ mutãnen alfahari ne da dũniya, da yin yawa da ita.",
+   "backSentences": [
+    "So when the queen's messenger came to Solomon with the gift, he said, rejecting that, speaking of Allah's favours upon him: Will you add to me wealth so that you gain my approval?",
+    "What Allah gave me of prophethood, kingship and abundant wealth is better and more excellent than what He gave you; no, it is you who rejoice at the gift that is brought to you;",
+    "because you are people of boasting about this world and competing in multiplying in it."
+   ],
+   "backTranslation": "So when the queen's messenger came to Solomon with the gift, he said, rejecting that, speaking of Allah's favours upon him: Will you add to me wealth so that you gain my approval? What Allah gave me of prophethood, kingship and abundant wealth is better and more excellent than what He gave you; no, it is you who rejoice at the gift that is brought to you; because you are people of boasting about this world and competing in multiplying in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:37",
+   "ar": "وقال سليمان عليه السلام لرسول أهل \"سبأ\": ارجع إليهم، فوالله لنأتينَّهم بجنود لا طاقة لهم بمقاومتها ومقابلتها، ولنخرجنَّهم مِن أرضهم أذلة وهم صاغرون مهانون، إن لم ينقادوا لدين الله وحده، ويتركوا عبادة من سواه.",
+   "sentences": [
+    "Sulaimãn – amincin Allah ya tabbata a gare shi – ya ce wa manzon mutãnen Saba: Ka kõma zuwa gare su, kuma na rantse da Allah, lalle zã mu zo musu da rundunõni waɗanda bã su da tãɓukawa ga yãƙi da su kuma ga haɗuwa da su, kuma lalle zã mu fitar da su daga ƙasarsu sunã wulãkantattu, alhãli sũ ƙasƙantattu, idan ba su zama mãsu sallamãwa ga addinin Allah Shi kaɗai ba, kuma ba su bar bautar waninSa ba."
+   ],
+   "text": "Sulaimãn – amincin Allah ya tabbata a gare shi – ya ce wa manzon mutãnen Saba: Ka kõma zuwa gare su, kuma na rantse da Allah, lalle zã mu zo musu da rundunõni waɗanda bã su da tãɓukawa ga yãƙi da su kuma ga haɗuwa da su, kuma lalle zã mu fitar da su daga ƙasarsu sunã wulãkantattu, alhãli sũ ƙasƙantattu, idan ba su zama mãsu sallamãwa ga addinin Allah Shi kaɗai ba, kuma ba su bar bautar waninSa ba.",
+   "backSentences": [
+    "Solomon – peace be upon him – said to the messenger of the people of Sheba: Go back to them, and I swear by Allah, we will surely come to them with armies which they have no strength to withstand nor to meet, and we will surely drive them out of their land humiliated, while they are lowly, if they do not become submissive to the religion of Allah alone, and do not leave the worship of other than Him."
+   ],
+   "backTranslation": "Solomon – peace be upon him – said to the messenger of the people of Sheba: Go back to them, and I swear by Allah, we will surely come to them with armies which they have no strength to withstand nor to meet, and we will surely drive them out of their land humiliated, while they are lowly, if they do not become submissive to the religion of Allah alone, and do not leave the worship of other than Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:27:38",
    "ar": "قال سليمان مخاطبًا من سَخَّرهم الله له من الجن والإنس: أيُّكم يأتيني بسرير ملكها العظيم قبل أن يأتوني منقادين طائعين؟",
    "sentences": [
