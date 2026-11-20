@@ -186,6 +186,13 @@ export const FORCE = [
   // hadith «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك» (HadeethEnc 3566, Aisha; 65729, Ali, has no translation) in the third
   // person, which decision 114 counts as a run (no change of person cuts it); the finder misses it as the verbs' forms differ
   ['لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه', 'hadith:3566'],
+  // decision 211 (أ) (the Pashto review, 78.easy.0): the basis of 78.easy.0 cuts as-Saʿdī's sentence before «بل», so it holds
+  // only the first clause, «لا يحصى أحد ثناء عليه», 3566's «لا أحصي ثناء عليك» in the third person (decisions 114, 183); the
+  // longer run above does not reach it. The plain sentence of 78.easy.0 says it again with «ال» («لا يحصي أحد الثناء عليه»),
+  // which cuts no run either (#114). Written with the card's letters, as the ctx is matched byte for byte; in 78.meaning.0 the
+  // longer run above holds these words and keeps them
+  ['لا يحصى أحد ثناء عليه', 'hadith:3566'],
+  ['لا يحصي أحد الثناء عليه', 'hadith:3566'],
   // decision 199 (ب) (the Uzbek review, 25.deep.2): HadeethEnc's explanation of 8285 opens on «وقولُك الحقُّ», two words of the
   // night prayer's supplication in 8285 («أنت الحقُّ، وقولُك الحقُّ، ووعدُك الحقُّ…»), letter for letter once the vowel marks
   // are stripped. Two words are under RUN_MIN and HADITH_MIN, but they are the hadith's words and carry card 25's own Name

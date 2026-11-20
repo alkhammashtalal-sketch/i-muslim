@@ -5735,9 +5735,33 @@
      "tr": "O, uca Allah, fəzli və sifətləri geniş və böyük olandır, sirlərinizi və niyyətlərinizi biləndir."
     },
     "easy.0": {
-     "tr": "Al-Wāsiʿ sifətləri genişdir, heç kim Ona olan tərifi sayıb qurtara bilməz.",
+     "tr": "Al-Wāsiʿ sifətləri elə genişdir ki, hədisin sözləri ilə, «لا يحصي أحد الثناء عليه».",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصي أحد الثناء عليه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
-      "tr": "Al-Wāsiʿ: sifətləri, vəsfləri və onlarla bağlı olanlar elə genişdir ki, heç kim Ona olan sənanı sayıb qurtara bilməz"
+      "tr": "Al-Wāsiʿ: sifətləri, vəsfləri və onlarla bağlı olanlar elə genişdir ki, hədisin sözləri ilə, «لا يحصى أحد ثناء عليه»",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "لا يحصى أحد ثناء عليه",
+        "source": "hadith:3566",
+        "en": {
+         "text": "I cannot enumerate praise of you",
+         "source": "hadeethenc:3566",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      }
     },
     "easy.1": {

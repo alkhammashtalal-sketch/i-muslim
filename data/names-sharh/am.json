@@ -5719,9 +5719,33 @@
      "tr": "እርሱም ልዑሉ በችሮታና በባሕርያት ሰፊ፣ ታላቅ ነው፤ ምስጢራችሁንና ሐሳባችሁን ዐዋቂ ነው።"
     },
     "easy.0": {
-     "tr": "አል-ዋሲዕ ባሕርያቱ ሰፊ ናቸው፣ ማንም ምስጋናውን ሊቆጥር አይችልም።",
+     "tr": "አል-ዋሲዕ ባሕርያቱ ሰፊ ናቸው፣ ስለዚህ «لا يحصي أحد الثناء عليه»።",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصي أحد الثناء عليه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
-      "tr": "አል-ዋሲዕ በባሕርያት፣ በገጽታዎችና በተያያዦቻቸው ሰፊ የሆነ ነው፣ ማንም ምስጋናውን ሊቆጥር እስከማይችል ድረስ"
+      "tr": "አል-ዋሲዕ በባሕርያት፣ በገጽታዎችና በተያያዦቻቸው ሰፊ የሆነ ነው፣ ስለዚህ «لا يحصى أحد ثناء عليه»",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "لا يحصى أحد ثناء عليه",
+        "source": "hadith:3566",
+        "en": {
+         "text": "I cannot enumerate praise of you",
+         "source": "hadeethenc:3566",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      }
     },
     "easy.1": {

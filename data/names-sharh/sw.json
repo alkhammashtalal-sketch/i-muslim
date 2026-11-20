@@ -5866,9 +5866,25 @@
      "tr": "Na Yeye - Aliyetukuka - ni mwenye fadhila pana na sifa kuu, anajua siri zenu na nia zenu."
     },
     "easy.0": {
-     "tr": "Al-Wāsiʿ sifa zake ni pana, hakuna anayeweza kuhesabu kumsifu.",
+     "tr": "Al-Wāsiʿ sifa zake ni pana kiasi kwamba, kwa maneno ya hadithi, «siwezi kuzidhibiti sifa zako kwa idadi maalum».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "siwezi kuzidhibiti sifa zako kwa idadi maalum",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Al-Wāsiʿ katika sifa na vielezo vyake na yanayohusiana nayo, kwa namna ambayo hakuna anayeweza kuhesabu sifa juu yake"
+      "tr": "Al-Wāsiʿ katika sifa na vielezo vyake na yanayohusiana nayo, kwa namna ambayo, kwa maneno ya hadithi, «siwezi kuzidhibiti sifa zako kwa idadi maalum»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "siwezi kuzidhibiti sifa zako kwa idadi maalum",
+        "source": "hadith:3566",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.1": {

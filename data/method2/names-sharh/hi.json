@@ -19785,7 +19785,7 @@
           "back": "«And Allah is Witness and Guardian over everything», that is: witness, keeper and reckoner over these deeds, so He repays each what he deserves.",
           "review": {
             "status": "pass",
-            "note": "item: Omari's 4:85 «साक्षी व संरक्षक» (witness and guardian) is the sense the scholar's own «شاهدًا حفيظًا حسيبًا» gives «مقيتا» (unlike Basmeih's «Maha Kuasa», failed in ms); passed"
+            "note": "item: Omari's 4:85 «साक्षी व संरक्षक» (witness and guardian) is the sense the scholar's own «شاهدًا حفيظًا حسيبًا» gives «مقيتا» (unlike Basmeih's «Maha Kuasa», failed in ms); passed; decision 211 (ب): passes, the quote holds the scholar’s own gloss in the same sentence (decision 199 (أ)): «साक्षी व संरक्षक» (witness and guardian) is his «شاهدًا حفيظًا»"
           }
         },
         {
@@ -21972,24 +21972,44 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "अल-वासि के गुण विशाल हैं, कोई उसकी प्रशंसा गिन नहीं सकता।",
-          "quotes": [],
+          "tr": "अल-वासि के गुण इतने विशाल हैं कि हदीस के शब्दों में «मैं तेरी प्रशंसा अधिकार अनुसार नहीं कर सकता»।",
+          "quotes": [
+            {
+              "kind": "human",
+              "text": "मैं तेरी प्रशंसा अधिकार अनुसार नहीं कर सकता",
+              "source": "hadith:3566",
+              "translator": "HadeethEnc"
+            }
+          ],
           "basis": {
             "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
             "scholar": "عبد الرحمن بن ناصر السعدي",
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص242",
             "url": "https://shamela.ws/book/10090/119#p5",
-            "tr": "अल-वासि: जिसके गुण और विशेषताएँ और उनसे संबंधित बातें इतनी विशाल हैं कि कोई उसकी प्रशंसा गिन नहीं सकता",
-            "quotes": []
+            "tr": "अल-वासि: जिसके गुण और विशेषताएँ और उनसे संबंधित बातें इतनी विशाल हैं कि हदीस के शब्दों में «मैं तेरी प्रशंसा अधिकार अनुसार नहीं कर सकता»",
+            "quotes": [
+              {
+                "kind": "human",
+                "text": "मैं तेरी प्रशंसा अधिकार अनुसार नहीं कर सकता",
+                "source": "hadith:3566",
+                "translator": "HadeethEnc"
+              }
+            ],
+            "back": "Al-Wasi: the One whose attributes, qualities and what relates to them are so vast that, in the hadith’s words, «I cannot praise You as is Your due»"
           },
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
-          "translatorBack": "Al-Wasi's attributes are vast; none can count praise of Him.",
-          "back": "Al-Wasi': His attributes are vast; no one can count His praise."
+          "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
+          "back": "Al-Wasi’s attributes are so vast that, in the hadith’s words, «I cannot praise You as is Your due».",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); quoted in HadeethEnc's own text of 3566 in the language, the shortest verbatim span that says the first clause only (the basis stops before «بل», so the second clause is not in it); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «अल-वासि के गुण विशाल हैं, कोई उसकी प्रशंसा गिन नहीं सकता।» / basis «अल-वासि: जिसके गुण और विशेषताएँ और उनसे संबंधित बातें इतनी विशाल हैं कि कोई उसकी प्रशंसा गिन नहीं सकता»"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-78.easy.1",

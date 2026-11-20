@@ -18931,7 +18931,12 @@
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
           "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-          "back": "«And ever is Allah, over all things, a Keeper» that is: a witness, a guardian and a reckoner over these deeds, so He repays each what he deserves."
+          "back": "«And ever is Allah, over all things, a Keeper» that is: a witness, a guardian and a reckoner over these deeds, so He repays each what he deserves.",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "decision 211 (ب): passes, the quote holds the scholar’s own gloss in the same sentence (decision 199 (أ)): «veille à» (watches over, keeps) is his «حفيظًا»"
+          }
         },
         {
           "id": "name-70.meaning.2",
@@ -21084,24 +21089,52 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "Al-Wāsiʿ : Ses attributs sont vastes, nul ne peut dénombrer toute Sa louange.",
-          "quotes": [],
+          "tr": "Al-Wāsiʿ : Ses attributs sont si vastes que, selon les mots du hadith, «لا يحصي أحد الثناء عليه».",
+          "quotes": [
+            {
+              "kind": "arabic",
+              "text": "لا يحصي أحد الثناء عليه",
+              "source": "hadith:3566",
+              "en": {
+                "text": "I cannot enumerate praise of you",
+                "source": "hadeethenc:3566",
+                "translator": "HadeethEnc"
+              }
+            }
+          ],
           "basis": {
             "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
             "scholar": "عبد الرحمن بن ناصر السعدي",
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص242",
             "url": "https://shamela.ws/book/10090/119#p5",
-            "tr": "Al-Wāsiʿ est Celui dont les attributs, les qualités et ce qui s’y rapporte sont si vastes que nul ne peut dénombrer la louange qui Lui revient",
-            "quotes": [],
-            "back": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that no one can count praise of Him"
+            "tr": "Al-Wāsiʿ est Celui dont les attributs, les qualités et ce qui s’y rapporte sont si vastes que, selon les mots du hadith, «لا يحصى أحد ثناء عليه»",
+            "quotes": [
+              {
+                "kind": "arabic",
+                "text": "لا يحصى أحد ثناء عليه",
+                "source": "hadith:3566",
+                "en": {
+                  "text": "I cannot enumerate praise of you",
+                  "source": "hadeethenc:3566",
+                  "translator": "HadeethEnc"
+                }
+              }
+            ],
+            "back": "Al-Wāsiʿ is the One whose attributes, qualities and what relates to them are so vast that, in the words of the hadith, «لا يحصى أحد ثناء عليه» (HadeethEnc's English beside it: I cannot enumerate praise of you)"
           },
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-          "back": "Al-Wāsiʿ: His attributes are vast; no one can count all His praise."
+          "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
+          "back": "Al-Wāsiʿ: His attributes are so vast that, in the words of the hadith, «لا يحصي أحد الثناء عليه» (HadeethEnc's English beside it: I cannot enumerate praise of you).",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); kept Arabic with HadeethEnc's English «I cannot enumerate praise of you» beside (decision 208): HadeethEnc has no French of 3566, so the Arabic stays with the English beside (decisions 135 (ب), 208); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Al-Wāsiʿ : Ses attributs sont vastes, nul ne peut dénombrer toute Sa louange.» / basis «Al-Wāsiʿ est Celui dont les attributs, les qualités et ce qui s’y rapporte sont si vastes que nul ne peut dénombrer la louange qui Lui revient»"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-78.easy.1",

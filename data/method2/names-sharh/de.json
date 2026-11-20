@@ -20118,7 +20118,7 @@
           "review": {
             "status": "pass",
             "fixed": false,
-            "note": "item: Rowwad's 4:85 «Zeuge (und Bewahrer)» for «مقيتا» is the sense al-Sa'di gives it at once («شاهدا حفيظا»), so the span says his run (the Malay fail of #158 was Basmeih saying another sense)"
+            "note": "item: Rowwad's 4:85 «Zeuge (und Bewahrer)» for «مقيتا» is the sense al-Sa'di gives it at once («شاهدا حفيظا»), so the span says his run (the Malay fail of #158 was Basmeih saying another sense); decision 211 (ب): passes, the quote holds the scholar’s own gloss in the same sentence (decision 199 (أ)): «Zeuge (und Bewahrer)» is his «شاهدًا حفيظًا»"
           }
         },
         {
@@ -22392,24 +22392,44 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "Al-Wāsiʿ: Seine Eigenschaften sind weit; niemand kann das Lob auf Ihn aufzählen.",
-          "quotes": [],
+          "tr": "Al-Wāsiʿ: Seine Eigenschaften sind so weit, dass, in den Worten des Hadith, «Ich kann Dein Lob nicht ermessen».",
+          "quotes": [
+            {
+              "kind": "human",
+              "text": "Ich kann Dein Lob nicht ermessen",
+              "source": "hadith:3566",
+              "translator": "HadeethEnc"
+            }
+          ],
           "basis": {
             "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
             "scholar": "عبد الرحمن بن ناصر السعدي",
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص242",
             "url": "https://shamela.ws/book/10090/119#p5",
-            "tr": "Al-Wāsiʿ ist der, dessen Eigenschaften und Attribute und das, was mit ihnen zusammenhängt, so weit sind, dass niemand das Lob auf Ihn aufzählen kann",
-            "quotes": []
+            "tr": "Al-Wāsiʿ ist der, dessen Eigenschaften und Attribute und das, was mit ihnen zusammenhängt, so weit sind, dass, in den Worten des Hadith, «Ich kann Dein Lob nicht ermessen»",
+            "quotes": [
+              {
+                "kind": "human",
+                "text": "Ich kann Dein Lob nicht ermessen",
+                "source": "hadith:3566",
+                "translator": "HadeethEnc"
+              }
+            ],
+            "back": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that, in the hadith’s words, «I cannot measure Your praise»"
           },
-          "back": "Al-Wāsiʿ: His attributes are vast; no one can count the praise of Him.",
+          "back": "Al-Wāsiʿ: His attributes are so vast that, in the hadith’s words, «I cannot measure Your praise».",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-          "translatorBack": "Al-Wāsiʿ: His attributes are vast; no one can count all His praise."
+          "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); quoted in HadeethEnc's own text of 3566 in the language, the shortest verbatim span that says the first clause only (the basis stops before «بل», so the second clause is not in it); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Al-Wāsiʿ: Seine Eigenschaften sind weit; niemand kann das Lob auf Ihn aufzählen.» / basis «Al-Wāsiʿ ist der, dessen Eigenschaften und Attribute und das, was mit ihnen zusammenhängt, so weit sind, dass niemand das Lob auf Ihn aufzählen kann»"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-78.easy.1",

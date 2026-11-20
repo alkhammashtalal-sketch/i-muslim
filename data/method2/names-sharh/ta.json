@@ -22701,7 +22701,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "item (decision 199 (أ)): Omar's «கண்காணிப்பவன்» (watching over) for «مقيتا» is the scholar's own gloss in the same sentence («شاهدًا حفيظًا»), as uz «Шоҳид»"
+      "note": "item (decision 199 (أ)): Omar's «கண்காணிப்பவன்» (watching over) for «مقيتا» is the scholar's own gloss in the same sentence («شاهدًا حفيظًا»), as uz «Шоҳид»; decision 211 (ب): passes, the quote holds the scholar’s own gloss in the same sentence (decision 199 (أ)): «கண்காணிப்பவன்» (watching over) is his «شاهدًا حفيظًا … على هذه الأعمال»"
      }
     },
     {
@@ -25224,29 +25224,44 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "அல்-வாஸி; அவனுடைய பண்புகள் விசாலமானவை; அவனைப் புகழ்வதை எவராலும் எண்ணிக்கையிட முடியாது.",
-     "quotes": [],
+     "tr": "அல்-வாஸி; அவனுடைய பண்புகள் விசாலமானவை; அந்த அளவுக்கு, ஹதீஸின் வார்த்தைகளில்: «என்னால் உன்னைப் புகழ்ந்து முடிக்க முடியாது».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "என்னால் உன்னைப் புகழ்ந்து முடிக்க முடியாது",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
       "scholar": "عبد الرحمن بن ناصر السعدي",
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص242",
       "url": "https://shamela.ws/book/10090/119#p5",
-      "tr": "அல்-வாஸி: பண்புகள், வர்ணனைகள், அவற்றின் தொடர்புகளில் விசாலமானவன்; அதனால் எவராலும் அவனைப் புகழ்வதை எண்ணிக்கையிட முடியாது",
-      "quotes": []
+      "tr": "அல்-வாஸி: பண்புகள், வர்ணனைகள், அவற்றின் தொடர்புகளில் விசாலமானவன்; அந்த அளவுக்கு, ஹதீஸின் வார்த்தைகளில்: «என்னால் உன்னைப் புகழ்ந்து முடிக்க முடியாது»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "என்னால் உன்னைப் புகழ்ந்து முடிக்க முடியாது",
+        "source": "hadith:3566",
+        "translator": "HadeethEnc"
+       }
+      ],
+      "back": "Al-Wasi: vast in attributes, descriptions and what they bear on; to that extent, in the hadith’s words: «I cannot finish praising You»"
      },
-     "back": "Al-Wasi': His attributes are vast; no one can count His praise.",
+     "back": "Al-Wasi: His attributes are vast; to that extent, in the hadith’s words: «I cannot finish praising You».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
-     "translatorBack": "Al-Wasi'; His attributes are vast, and no one can enumerate praise of Him.",
+     "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
-     }
+      "fixed": true,
+      "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); quoted in HadeethEnc's own text of 3566 in the language, the shortest verbatim span that says the first clause only (the basis stops before «بل», so the second clause is not in it); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «அல்-வாஸி; அவனுடைய பண்புகள் விசாலமானவை; அவனைப் புகழ்வதை எவராலும் எண்ணிக்கையிட முடியாது.» / basis «அல்-வாஸி: பண்புகள், வர்ணனைகள், அவற்றின் தொடர்புகளில் விசாலமானவன்; அதனால் எவராலும் அவனைப் புகழ்வதை எண்ணிக்கையிட முடியாது»"
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-78.easy.1",

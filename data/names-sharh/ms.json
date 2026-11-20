@@ -5799,9 +5799,33 @@
      "tr": "Dan Dia - Taala - luas kurnia-Nya dan sifat-sifat-Nya lagi agung, Maha Mengetahui rahsia hati kamu dan niat kamu."
     },
     "easy.0": {
-     "tr": "Al-Wāsiʿ: sifat-sifat-Nya luas, tiada sesiapa dapat menghitung pujian kepada-Nya.",
+     "tr": "Al-Wāsiʿ: sifat-sifat-Nya begitu luas sehingga, dalam kata-kata hadis, «لا يحصي أحد الثناء عليه».",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصي أحد الثناء عليه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
-      "tr": "Al-Wāsiʿ pada sifat-sifat dan ciri-ciri-Nya serta perkara yang berkaitan dengannya, sehingga tiada sesiapa dapat menghitung pujian kepada-Nya"
+      "tr": "Al-Wāsiʿ pada sifat-sifat dan ciri-ciri-Nya serta perkara yang berkaitan dengannya, sehingga, dalam kata-kata hadis, «لا يحصى أحد ثناء عليه»",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "لا يحصى أحد ثناء عليه",
+        "source": "hadith:3566",
+        "en": {
+         "text": "I cannot enumerate praise of you",
+         "source": "hadeethenc:3566",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      }
     },
     "easy.1": {

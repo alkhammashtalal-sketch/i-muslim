@@ -21051,7 +21051,7 @@
           "review": {
             "status": "fail",
             "reviewer": "claude-opus-5-5, independent review (th), 2026-11-20",
-            "reason": "Confirmed (Opus review): the run is 4:85 «وكان الله على كل شيء مقيتا», a whole clause, and Rowwad gives مقيتا as «ผู้ทรงอำนาจ» (the Powerful), while Sa'di's gloss in this very item explains it as witness, keeper and reckoner; the span would say one meaning and the gloss another, and the Name Muqit as Sa'di explains it is not in the span (as ms, pt: decisions 158, 168)."
+            "reason": "Confirmed (Opus review): the run is 4:85 «وكان الله على كل شيء مقيتا», a whole clause, and Rowwad gives مقيتا as «ผู้ทรงอำนาจ» (the Powerful), while Sa'di's gloss in this very item explains it as witness, keeper and reckoner; the span would say one meaning and the gloss another, and the Name Muqit as Sa'di explains it is not in the span (as ms, pt: decisions 158, 168).; decision 211 (ب): the fail stands, the quote holds no word of the scholar’s gloss in the same sentence («شاهدًا حفيظًا حسيبًا … فيجازي»)"
           }
         },
         {
@@ -23421,27 +23421,44 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "อัล-วาสิอฺ คุณลักษณะของพระองค์กว้างขวาง ไม่มีผู้ใดนับการสรรเสริญพระองค์ได้",
-          "quotes": [],
+          "tr": "อัล-วาสิอฺ คุณลักษณะของพระองค์กว้างขวาง จนตามถ้อยคำของหะดีษ «ฉันไม่อาจคำนวณนับการสดุดีต่อพระองค์ได้»",
+          "quotes": [
+            {
+              "kind": "human",
+              "text": "ฉันไม่อาจคำนวณนับการสดุดีต่อพระองค์ได้",
+              "source": "hadith:3566",
+              "translator": "HadeethEnc"
+            }
+          ],
           "basis": {
             "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
             "scholar": "عبد الرحمن بن ناصر السعدي",
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص242",
             "url": "https://shamela.ws/book/10090/119#p5",
-            "tr": "อัล-วาสิอฺในคุณลักษณะและพระนามและสิ่งที่เกี่ยวเนื่องกับมัน จนไม่มีผู้ใดนับการสรรเสริญพระองค์ได้",
-            "quotes": []
+            "tr": "อัล-วาสิอฺในคุณลักษณะและพระนามและสิ่งที่เกี่ยวเนื่องกับมัน จนตามถ้อยคำของหะดีษ «ฉันไม่อาจคำนวณนับการสดุดีต่อพระองค์ได้»",
+            "quotes": [
+              {
+                "kind": "human",
+                "text": "ฉันไม่อาจคำนวณนับการสดุดีต่อพระองค์ได้",
+                "source": "hadith:3566",
+                "translator": "HadeethEnc"
+              }
+            ],
+            "back": "Al-Wāsiʿ in attributes, names and what relates to them, so that, according to the hadith’s words, «I cannot calculate and count the praise of You»"
           },
-          "back": "Al-Wasi: His attributes are vast; no one can count His praise.",
+          "back": "Al-Wāsiʿ: His attributes are vast, so that, according to the hadith’s words, «I cannot calculate and count the praise of You».",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (th), 2026-11-20",
-          "translatorBack": "Al-Wasi: His attributes are wide; no one can count praise of Him.",
+          "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
           "review": {
-            "status": "pass"
-          }
+            "status": "pass",
+            "fixed": true,
+            "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); quoted in HadeethEnc's own text of 3566 in the language, the shortest verbatim span that says the first clause only (the basis stops before «بل», so the second clause is not in it); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «อัล-วาสิอฺ คุณลักษณะของพระองค์กว้างขวาง ไม่มีผู้ใดนับการสรรเสริญพระองค์ได้» / basis «อัล-วาสิอฺในคุณลักษณะและพระนามและสิ่งที่เกี่ยวเนื่องกับมัน จนไม่มีผู้ใดนับการสรรเสริญพระองค์ได้»"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-78.easy.1",

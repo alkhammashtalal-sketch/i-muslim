@@ -20318,10 +20318,15 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
+          "status": "draft",
+          "reviewer": null,
           "translatorBack": "«And Allah has power over everything», that is: a witness, a guardian and a reckoner over these deeds, so He repays each what he deserves",
-          "back": "«And Allah the Exalted has power over everything», that is: witness, guardian and reckoner over these deeds, so He repays each with what he deserves."
+          "back": "«And Allah the Exalted has power over everything», that is: witness, guardian and reckoner over these deeds, so He repays each with what he deserves.",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 211 (ب), 2026-11-20",
+            "reason": "Junagarhi’s 4:85 «اور اللہ تعالیٰ ہر چیز پر قدرت رکھنے واﻻ ہے» («قدرت رکھنے والا»: having power over everything) for «وكان الله على كل شيء مقيتا», while the scholar’s «أي:» right after it says «شاهدًا حفيظًا حسيبًا» (witness, guardian, reckoner) and «فيجازي» (He repays): power (the reading of «قديرا», 70.deep.2) is not that, so in this sentence the span says another thing than the run; the whole clause is power only, no shorter span carries «مقيتا» without it, and an ayah run has no fallback (decision 152; as ms and pt 70.meaning.1) (before: passed by the language review)"
+          }
         },
         {
           "id": "name-70.meaning.2",
@@ -22608,24 +22613,44 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "الواسع: اس کی صفات وسیع ہیں، کوئی اس کی ثنا کا شمار نہیں کر سکتا۔",
-          "quotes": [],
+          "tr": "الواسع: اس کی صفات اتنی وسیع ہیں کہ حدیث کے الفاظ میں «میں تیری تعریف کا شمار نہیں کر سکتا»۔",
+          "quotes": [
+            {
+              "kind": "human",
+              "text": "میں تیری تعریف کا شمار نہیں کر سکتا",
+              "source": "hadith:3566",
+              "translator": "HadeethEnc"
+            }
+          ],
           "basis": {
             "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
             "scholar": "عبد الرحمن بن ناصر السعدي",
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص242",
             "url": "https://shamela.ws/book/10090/119#p5",
-            "tr": "الواسع وہ ہے جس کی صفات اور اوصاف اور ان سے متعلق چیزیں اتنی وسیع ہیں کہ کوئی اس کی ثنا کا شمار نہیں کر سکتا",
-            "quotes": []
+            "tr": "الواسع وہ ہے جس کی صفات اور اوصاف اور ان سے متعلق چیزیں اتنی وسیع ہیں کہ حدیث کے الفاظ میں «میں تیری تعریف کا شمار نہیں کر سکتا»",
+            "quotes": [
+              {
+                "kind": "human",
+                "text": "میں تیری تعریف کا شمار نہیں کر سکتا",
+                "source": "hadith:3566",
+                "translator": "HadeethEnc"
+              }
+            ],
+            "back": "Al-Wasi is the One whose attributes and qualities and what relates to them are so vast that, in the hadith’s words, «I cannot count Your praise»"
           },
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-          "translatorBack": "Al-Wasi: His attributes are vast; no one can count praise of Him.",
-          "back": "Al-Wasi: His attributes are vast; no one can count His praise."
+          "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
+          "back": "Al-Wasi: His attributes are so vast that, in the hadith’s words, «I cannot count Your praise».",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); quoted in HadeethEnc's own text of 3566 in the language, the shortest verbatim span that says the first clause only (the basis stops before «بل», so the second clause is not in it); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «الواسع: اس کی صفات وسیع ہیں، کوئی اس کی ثنا کا شمار نہیں کر سکتا۔» / basis «الواسع وہ ہے جس کی صفات اور اوصاف اور ان سے متعلق چیزیں اتنی وسیع ہیں کہ کوئی اس کی ثنا کا شمار نہیں کر سکتا»"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-78.easy.1",

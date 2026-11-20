@@ -18992,9 +18992,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "«Allah is All-Powerful over all things» that is: a witness, keeper and reckoner over these deeds, so He repays each according to his due."
+          "status": "draft",
+          "reviewer": null,
+          "back": "«Allah is All-Powerful over all things» that is: a witness, keeper and reckoner over these deeds, so He repays each according to his due.",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 211 (ب), 2026-11-20",
+            "reason": "the Ministry’s 4:85 «Allah Maha Kuasa atas segala sesuatu» (All-Powerful) for «وكان الله على كل شيء مقيتا», while the scholar’s «أي:» right after it says «شاهدًا حفيظًا حسيبًا» (witness, guardian, reckoner) and «فيجازي» (He repays): power (the reading of «قديرا», 70.deep.2) is not that, so in this sentence the span says another thing than the run; the whole clause is power only, no shorter span carries «مقيتا» without it, and an ayah run has no fallback (decision 152; as ms 70.meaning.1, Basmeih’s «Maha Kuasa») (before: passed by the language review)"
+          }
         },
         {
           "id": "name-70.meaning.2",
@@ -21167,24 +21172,44 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "Al-Wāsiʿ: sifat-sifat-Nya luas; tidak ada seorang pun yang mampu menghitung pujian kepada-Nya.",
-          "quotes": [],
+          "tr": "Al-Wāsiʿ: sifat-sifat-Nya begitu luas sehingga, dalam kata-kata hadis, «Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu».",
+          "quotes": [
+            {
+              "kind": "human",
+              "text": "Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu",
+              "source": "hadith:3566",
+              "translator": "HadeethEnc"
+            }
+          ],
           "basis": {
             "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
             "scholar": "عبد الرحمن بن ناصر السعدي",
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص242",
             "url": "https://shamela.ws/book/10090/119#p5",
-            "tr": "Al-Wāsiʿ adalah Dzat yang sifat-sifat dan julukan-Nya serta hal yang berkaitan dengannya begitu luas sehingga tidak seorang pun dapat menghitung pujian kepada-Nya",
-            "quotes": [],
-            "back": "Al-Wāsiʿ is the Being whose attributes, qualities and what relates to them are so vast that no one can count praise of Him"
+            "tr": "Al-Wāsiʿ adalah Dzat yang sifat-sifat dan julukan-Nya serta hal yang berkaitan dengannya begitu luas sehingga, dalam kata-kata hadis, «Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu»",
+            "quotes": [
+              {
+                "kind": "human",
+                "text": "Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu",
+                "source": "hadith:3566",
+                "translator": "HadeethEnc"
+              }
+            ],
+            "back": "Al-Wāsiʿ is the One whose attributes and epithets and what relates to them are so vast that, in the hadith’s words, «I am not able to count the praise and laudation of You»"
           },
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-          "back": "Al-Wāsiʿ: His attributes are vast; no one is able to count praise of Him."
+          "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
+          "back": "Al-Wāsiʿ: His attributes are so vast that, in the hadith’s words, «I am not able to count the praise and laudation of You».",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); quoted in HadeethEnc's own text of 3566 in the language, the shortest verbatim span that says the first clause only (the basis stops before «بل», so the second clause is not in it); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Al-Wāsiʿ: sifat-sifat-Nya luas; tidak ada seorang pun yang mampu menghitung pujian kepada-Nya.» / basis «Al-Wāsiʿ adalah Dzat yang sifat-sifat dan julukan-Nya serta hal yang berkaitan dengannya begitu luas sehingga tidak seorang pun dapat menghitung pujian kepada-Nya»"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-78.easy.1",
