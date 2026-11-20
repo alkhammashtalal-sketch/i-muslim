@@ -35,7 +35,7 @@ import { FAST } from '../daily/strings-fasting'
 import { hijriWritten } from '../daily/format'
 import { useCardView } from './yourday/Card'
 import { QUDSI } from './qudsi/strings-qudsi'
-import { Badge, CardBody, CardButton, FoldButton, HeadRow, OpenMark, Pill, wModeOf } from './wcard/WCard'
+import { Badge, CardBody, CardButton, FoldButton, HeadRow, OpenMark, Pill, useOnline, Waiting, wModeOf } from './wcard/WCard'
 import { countLine, foldedHadith, wholeAyah } from './wcard/wcard-model'
 import { glimpse } from './yourday/glimpse'
 import { HOME_CARDS } from './yourday/strings'
@@ -221,6 +221,8 @@ export function AyahOfDay() {
   const [now] = useState(() => new Date())
   const day = useMemo(() => dailyAyah(now.getTime()), [now])
   const [ayah, setAyah] = useState<PassageResponse | null>(null)
+  const [failed, setFailed] = useState(false)
+  const online = useOnline()
   // The Complex's sura (its title and the ayah's Uthmanic words), read once the ayah has come, so nothing of it is read
   // before the first screen: undefined while its file loads (four seconds at most), null where it is not here.
   const complex = useUthmaniSura(day?.sura ?? 1, 'hafs', !!day && !!ayah)
@@ -228,15 +230,17 @@ export function AyahOfDay() {
     let alive = true
     if (day) {
       // Outside Arabic the meaning in the reader's language comes with it, for «استمع للمعنى» (add-on 0072-add14 §4).
+      setFailed(false)
       getAyah(day.sura, day.aya, content).then(
         (p) => alive && setAyah(p),
-        () => undefined,
+        () => alive && setFailed(true),
       )
     }
     return () => {
       alive = false
     }
-  }, [content, day])
+    // asked again when the connection returns (add-on 0072-add223 «States»)
+  }, [content, day, online])
   const a = ayah?.ayah
   // The meaning the device voice may read outside Arabic: the reader's own (QuranEnc), else Sahih International.
   const meaning = lang !== 'ar' && ayah ? (ayah.meaning ? { text: ayah.meaning.text, lang: ayah.meaning.lang, ayah: ayah.text } : ayah.text_en ? { text: ayah.text_en, lang: 'en', ayah: ayah.text } : null) : null
@@ -247,7 +251,7 @@ export function AyahOfDay() {
     ? [lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya), type ? r[type] : null].filter(Boolean).join(' · ')
     : ''
   // The card waits for the Complex's file as it waits for the ayah, so the ayah never shows in one face and then another.
-  if (!a || !ayah || complex === undefined) return null
+  if (!a || !ayah || complex === undefined) return wModeOf(view) === 'folded' && !ayah ? <Waiting title={s.ayahDayTitle} failed={failed} online={online} /> : null
   // «يومك» (add-on 0072-add220 §3, add-on 0072-add223): the paper card, the whole ayah or nothing folded; open, the ayah,
   // «التفسير الميسر» from the ayah's own muyassar field (Plex 16; Amiri for the Quran only). A screen reader hears the
   // ayah's reference, never its words (CLAUDE.md §11).
@@ -333,6 +337,8 @@ export function HadithOfDay() {
   const [hadith, setHadith] = useState<HadithPair | null>(null)
   // «N من M2» (add-on 0072-add217 §2): the day's hadith's place in its own set, from the Worker; absent before it
   const [pos, setPos] = useState<DayPos | null>(null)
+  const [failed, setFailed] = useState(false)
+  const online = useOnline()
   // «معناه» in the content language, read only where HadeethEnc has no row in it: undefined while it is read.
   const [m2, setM2] = useState<{ id: string; file: SharhFile | null } | null>(null)
   useEffect(() => {
@@ -344,12 +350,13 @@ export function HadithOfDay() {
         setHadith(r.hadith)
         setPos(r.pos && r.pos.n > 0 && r.pos.m >= r.pos.n ? r.pos : null)
       },
-      () => undefined,
+      () => alive && setFailed(true),
     )
     return () => {
       alive = false
     }
-  }, [content])
+    // asked again when the connection returns (add-on 0072-add223 «States»)
+  }, [content, online])
   const h = hadith?.ar
   const tr = content !== 'ar' && hadith?.tr?.text?.trim() ? hadith.tr : null
   const needM2 = !!h && content !== 'ar' && !tr
@@ -361,7 +368,7 @@ export function HadithOfDay() {
     }
   }, [needM2, h, content])
   const split = h ? splitIntro(h) : null
-  if (!h || !split) return null
+  if (!h || !split) return !hadith && wModeOf(view) === 'folded' ? <Waiting title={s.hadithDayTitle} failed={failed} online={online} /> : null
   const m2File = needM2 ? (m2?.id === h.id ? m2.file : undefined) : null
   const m2Row = m2File?.rows.sharh ?? null
   // outside Arabic: nothing until the meaning is known, and nothing at all without one

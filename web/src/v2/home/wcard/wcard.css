@@ -777,3 +777,27 @@ a.wc {
   white-space: normal;
   overflow-wrap: anywhere;
 }
+
+/* ── Under the looks (add-on 0072-add220 §4, add-on 0072-add226 §1; the root's data-look from the sky, SkyFull.tsx) ──
+ * The dates sit in the sky under «السماء» and «السماء المرسومة»: the blue date card and its weekday line are not
+ * repeated under it. Under «الأصلي» and the instrument looks the card stays as it is. */
+:root[data-look='sky'] .day-date,
+:root[data-look='drawn'] .day-date,
+:root[data-look='sky'] .dd-under,
+:root[data-look='drawn'] .dd-under {
+  display: none;
+}
+/* At night the page turns night under the sky (the sky's own sheet); the cards keep their paper, and the few words of
+ * «يومك» on the page itself turn light: the circles' labels, «كل الاختصارات» and «أضف كرتًا». */
+:root[data-look-night] .sc-shortcuts.is-ringed .sc-label {
+  color: #e9dfc8;
+}
+:root[data-look-night] .yd-alltiles,
+:root[data-look-night] .yd-add {
+  color: #e2c27c;
+  border-color: rgba(226, 194, 124, 0.7);
+}
+/* the quiet card of a network card while offline, on the cards' paper */
+.wc.wc-quiet {
+  cursor: default;
+}

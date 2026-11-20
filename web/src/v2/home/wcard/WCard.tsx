@@ -16,6 +16,8 @@ import { useDaySky } from '../../daily/day-clock'
 import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type SkyClear, type SkyStar } from '../../daily/names/sky-stars'
 import { useCardView, type CardView } from '../yourday/Card'
 import { lightOf, type Light } from './wcard-model'
+import { CardSkeleton, OfflineNote, useOnline } from '../sky/full/states'
+import '../sky/full/sky-full.css'
 import './wcard.css'
 
 export type WMode = 'old' | 'folded' | 'head' | 'body' | 'preview'
@@ -251,3 +253,19 @@ export const CardBody = ({ className, children, testId, label }: { className?: s
     {children}
   </section>
 )
+
+/** A network card while its text has not come (add-on 0072-add223 «States», the sky's own pieces): offline, the quiet
+ *  card «يظهر وحده حين يعود الاتصال بالإنترنت.» under its title; loading, its skeleton; a server's error, nothing. The
+ *  card asks again by itself when the connection returns (`online` in its effect). */
+export function Waiting({ title, failed, online }: { title: string; failed: boolean; online: boolean }) {
+  const { lang } = useI18n()
+  if (failed && !online)
+    return (
+      <div className="wc wc-quiet" data-testid="wc-offline">
+        <OfflineNote lang={lang} title={title} />
+      </div>
+    )
+  if (failed) return null
+  return <CardSkeleton />
+}
+export { useOnline }
