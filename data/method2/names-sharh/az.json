@@ -4845,7 +4845,14 @@
       "fixed": true,
       "note": "item: «Bəndələrdə olanın - «…» - və … biləndə» left the clause without its verb's object; the same span of 16:53, in a sentence Azerbaijani allows"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span verbatim from Musayev az 16:53 (azeri_musayev), grep-confirmed in data/raw/quranenc; it says «ما بالعباد من نعمة فمن الله»; the rest (no creature benefits anyone) matches the Arabic, nothing added or weakened; back is fair."
+     }
     },
     {
      "id": "name-14.deep.5",
@@ -5838,7 +5845,14 @@
       "fixed": true,
       "note": "basis: «çünki Allah bütün sifətlərdə - «…» - O, …» had no predicate for «Allah»; the same span of 42:11 in a sentence that holds"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Arabic fully carried (no contradiction between Az-Zahir and Al-Batin; Al-Aliyy in His nearness, Al-Qarib in His highness); no quote in the item; the basis span (42:11) is verbatim from azeri_musayev, grep-confirmed; no attribute weakened."
+     }
     },
     {
      "id": "name-17.deep.2",
@@ -6002,7 +6016,14 @@
       "fixed": true,
       "note": "item: «çünki Allah bütün sifətlərdə - «…» - O, …» had no predicate for «Allah»; the same span of 42:11 in a sentence that holds"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span «Onun heç bir bənzəri yoxdur» verbatim from Musayev az 42:11, grep-confirmed; it says «ليس كمثله شيء»; the sentence now has its predicate and says what the Arabic says (في كل النعوت, العلي في دنوه القريب في علوه); nothing added."
+     }
     },
     {
      "id": "name-17.deep.9",
@@ -6225,7 +6246,14 @@
       "fixed": true,
       "note": "basis: «çünki Allah bütün sifətlərdə - «…» - O, …» had no predicate for «Allah»; the same span of 42:11 in a sentence that holds"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "faithful to the Arabic (with His highness near to His servants; no contradiction between Az-Zahir and Al-Batin); the basis span (42:11) is verbatim from azeri_musayev, grep-confirmed; frame adds no claim."
+     }
     },
     {
      "id": "name-18.deep.2",
@@ -9755,7 +9783,14 @@
       "fixed": true,
       "note": "item: «Bəndələrdə olan hər şey - «…» -» (everything in the servants) broke the sentence; the same span of 16:53, as 14.deep.3"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span verbatim from Musayev az 16:53, grep-confirmed; «Allah deserves praise at all times, extolling, thanks as many as the moments» = «يستحق ... بعدد اللحظات», and the warding off of evils is kept; nothing added or dropped."
+     }
     },
     {
      "id": "name-29.deep.2",
@@ -12829,7 +12864,14 @@
       "fixed": true,
       "note": "item: «daxili qoruyuculuq verər: …, və zahirini … qorumaq» left the two guardings of «أوجب له ذلك حراسة باطنه … وحفظ ظاهره» without one verb; «nifrət» for «يبغضه» is the hatred affirmed (decision 162)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "no quote; says both knowledge-encompassing (outward and inward), keeping it present in all states, the inward guarding from every thought/whisper Allah hates (nifrət = يبغضه, decision 162) and the outward from every word or deed that angers Allah; the two guardings share one verb; nothing added or weakened."
+     }
     },
     {
      "id": "name-39.deep.3",
@@ -16339,7 +16381,14 @@
       "note": "item: the fail reversed: Musayev's «(Özünə kömək edəcək)» (to help Him) in 17:111 spells out «ولي من الذل», an ally taken out of weakness, which is what the ayah says (al-Muyassar: «ليس بذليل فيحتاج إلى ولي»); it adds no claim; the second span, a relative clause, given its head «Zatdır» (as tr)"
      },
      "translatorBack": "Part of the perfection of His self-sufficiency is that «He has taken neither a wife nor a child» «with no partner in His dominion, in need of no friend (to help Him) out of weakness»",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "both spans verbatim from Musayev az (72:3 and 17:111), grep-confirmed; 72:3's «zövcə» is the ayah's own «صاحبة» that the scholar paraphrases as «صاحبا»; 17:111's «(Özünə kömək edəcək)» is the translator's own parenthesis, in his text, and renders «ولي من الذل»; the second span has its head «Zatdır»; no attribute weakened."
+     }
     },
     {
      "id": "name-51.deep.5",
@@ -20970,7 +21019,14 @@
       "fixed": true,
       "note": "item: 65:12's span is an accusative clause («that … encompasses») and stood with no verb; «bilirik» (as tr «bilinen Zât») gives it one, as the ayah's own «biləsiniz»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span «Allahın elminin hər şeyi əhatə etdiyini» verbatim from Musayev az 65:12, grep-confirmed; all four encompassings (knowledge, power, mercy, subduing) are kept; the frame verb «bilirik» is the one the ayah's accusative clause needs (the ayah's «biləsiniz»), it adds no attribute and weakens none; back is fair."
+     }
     },
     {
      "id": "name-67.meaning.1",
@@ -21045,7 +21101,14 @@
       "fixed": true,
       "note": "item and basis: 65:12's accusative span given its verb, as 67.meaning.0"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span verbatim from Musayev az 65:12, grep-confirmed (also in the basis); same four encompassings as the Arabic (علمًا وقدرةً ورحمةً وقهرًا); frame «bilirik» only as 67.meaning.0; nothing dropped."
+     }
     },
     {
      "id": "name-67.easy.1",
@@ -23091,7 +23154,14 @@
       "fixed": true,
       "note": "item: 65:12's accusative span stood with no verb after «ayədə deyildiyi kimi:»; given its verb, as 67.meaning.0"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span verbatim from Musayev az 65:12, grep-confirmed; «xəbərdar olan» = المطلع على خفايا الأمور وخبايا الصدور; «Onun barəsində ... bilirik» carries «أحاط بكل شيء علما» through the ayah's clause, adds no attribute."
+     }
     },
     {
      "id": "name-74.meaning.1",
@@ -23232,7 +23302,14 @@
       "fixed": true,
       "note": "item and basis: 65:12's accusative span stood alone with no verb; given its verb, as 67.meaning.0 (the ayah's own «biləsiniz»)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span verbatim from Musayev az 65:12, grep-confirmed (item and basis); says «أحاط بكل شيء علمًا» through the ayah's own words; frame «Biz ... bilirik» is the verb the clause needs; nothing weakened."
+     }
     },
     {
      "id": "name-74.deep.1",
@@ -26050,7 +26127,14 @@
       "fixed": true,
       "note": "item: 16:53: the spans cut to the runs: «Sizə verilən» is beyond «من نعمة فمنه» (as 14.deep.3); «… ancaq Ona yalvarırsınız» carried the ayah's «you» and doubled the scholar's «يتضرعون»; «bir bəla üz verdikdə, ancaq Ona» says «إذا مسهم الضر فإليه» and the scholar's verbs follow in his person"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "both spans verbatim from Musayev az 16:53 (cut to the runs «hər bir nemət Allahdandır» and «bir bəla üz verdikdə, ancaq Ona»), grep-confirmed; they say «ما بالعباد من نعمة فمنه» and «إذا مسهم الضر فإليه»; «qayıdırlar» and «yalvarırlar» = يرجعون / يتضرعون in the scholar's person; the generosity of Al-Jawad over the people of heaven and earth is kept; nothing added."
+     }
     },
     {
      "id": "name-83.deep.3",
@@ -26656,7 +26740,14 @@
       "fixed": true,
       "note": "item and basis: «ممن مدّ» (before the one who stretches out), outside the run, was missing, so the kept hadith words had no head; HadeethEnc has no Azerbaijani for 5499, so the Arabic with the English stands (point 5)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "fail",
+      "note": "the arabic quote «يديه إليه أن يردّهما خائبتين» (source hadith:5499) is not letter-for-letter the hadith: data/raw/hadeethenc/ar/5499.json ends «أن يردّهما صِفْرًا», «خائبتين» is not in it (the item's own basis quote has «صفراً»); HadeethEnc has no az for 5499, so the Arabic with the HadeethEnc en span must be exact. Also «uzadan kəsdən həya edir» leaves «مدّ يديه» without its object. Not fixed (decision 169)."
+     }
     },
     {
      "id": "name-85.deep.1",
@@ -27886,7 +27977,14 @@
       "fixed": true,
       "note": "item: «heç birini qoymayan, onunla vəsf olunmayan» said the opposite of «لم يبق صفة كمال إلا اتصف بها»: that He is not described by it; as 1.meaning.0"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "no quote; «kamal sifətlərindən heç birini əskik qoymayıb, hamısı ilə vəsf olunmuşdur» = «لم يبق صفة كمال إلا اتصف بها» (the fixed reading, not its opposite); الرب الكامل والسيد العظيم kept; nothing added or weakened."
+     }
     },
     {
      "id": "name-89.meaning.2",
