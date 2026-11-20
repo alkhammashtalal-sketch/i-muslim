@@ -10,6 +10,270 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:29:57",
+   "ar": "كل نفس حية ذائقة الموت، ثم إلينا ترجعون للحساب والجزاء.",
+   "sentences": [
+    "Kõwane rai mai rãyuwa mai ɗanɗanar mutuwa ne, sa'an nan zuwa gare Mu ake mayar da ku dõmin lissafi da sakamako."
+   ],
+   "text": "Kõwane rai mai rãyuwa mai ɗanɗanar mutuwa ne, sa'an nan zuwa gare Mu ake mayar da ku dõmin lissafi da sakamako.",
+   "backSentences": [
+    "Every living soul will taste death, then to Us you will be returned for the reckoning and the recompense."
+   ],
+   "backTranslation": "Every living soul will taste death, then to Us you will be returned for the reckoning and the recompense.",
+   "glossaryTerms": [
+    "m.hisab"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:58",
+   "ar": "والذين صدَّقوا بالله ورسوله وعملوا ما أُمروا به من الصالحات لننزلنَّهم من الجنة غرفًا عالية تجري من تحتها الأنهار، ماكثين فيها أبدًا، نِعْمَ جزاء العاملين بطاعة الله هذه الغرف في جنات النعيم.",
+   "sentences": [
+    "Kuma waɗanda suka gaskata da Allah da ManzonSa, kuma suka aikata abin da aka umurce su da shi na ayyukan ƙwarai, lalle zã Mu saukar da su daga Aljanna a gidãjen bẽne maɗaukaka, ƙoramu sunã gudãna daga ƙarƙashinsu, sunã madawwama a cikinsu har abada; madalla da sakamakon mãsu aiki da ɗã'ar Allah, waɗannan gidãje a cikin Aljannar ni'ima."
+   ],
+   "text": "Kuma waɗanda suka gaskata da Allah da ManzonSa, kuma suka aikata abin da aka umurce su da shi na ayyukan ƙwarai, lalle zã Mu saukar da su daga Aljanna a gidãjen bẽne maɗaukaka, ƙoramu sunã gudãna daga ƙarƙashinsu, sunã madawwama a cikinsu har abada; madalla da sakamakon mãsu aiki da ɗã'ar Allah, waɗannan gidãje a cikin Aljannar ni'ima.",
+   "backSentences": [
+    "And those who believed in Allah and His Messenger and did what they were commanded of righteous deeds, We will surely lodge them from Paradise in lofty mansions, rivers flowing beneath them, abiding therein forever; excellent is the reward of those who work in obedience to Allah, these mansions in the gardens of bliss."
+   ],
+   "backTranslation": "And those who believed in Allah and His Messenger and did what they were commanded of righteous deeds, We will surely lodge them from Paradise in lofty mansions, rivers flowing beneath them, abiding therein forever; excellent is the reward of those who work in obedience to Allah, these mansions in the gardens of bliss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:59",
+   "ar": "إن تلك الجنات المذكورة للمؤمنين الذين صبروا على عبادة الله، وتمسكوا بدينهم، وعلى الله يعتمدون في أرزاقهم وجهاد أعدائهم.",
+   "sentences": [
+    "Lalle waɗancan Aljannõni da aka ambata, na mũminai ne waɗanda suka yi haƙuri a kan bautar Allah, kuma suka riƙi addininsu, kuma ga Allah suke dõgara a cikin arzikinsu da jihãdin maƙiyansu."
+   ],
+   "text": "Lalle waɗancan Aljannõni da aka ambata, na mũminai ne waɗanda suka yi haƙuri a kan bautar Allah, kuma suka riƙi addininsu, kuma ga Allah suke dõgara a cikin arzikinsu da jihãdin maƙiyansu.",
+   "backSentences": [
+    "Indeed those gardens mentioned are for the believers who were patient in worshipping Allah, held fast to their religion, and rely upon Allah in their provision and in striving against their enemies."
+   ],
+   "backTranslation": "Indeed those gardens mentioned are for the believers who were patient in worshipping Allah, held fast to their religion, and rely upon Allah in their provision and in striving against their enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:62",
+   "ar": "الله سبحانه وتعالى يوسع الرزق لمن يشاء من خلقه، ويضيق على آخرين منهم؛ لعلمه بما يصلح عباده، إن الله بكل شيء من أحوالكم وأموركم عليم، لا يخفى عليه شيء.",
+   "sentences": [
+    "Allah – Mai tsarki, Maɗaukaki – Yanã shimfiɗa arziki ga wanda Yake so daga halittarSa, kuma Yanã ƙuntãtãwa ga waɗansu daga cikinsu;",
+    "Sabõda saninSa da abin da yake gyãra bãyinSa, lalle Allah, Masani ne ga dukan kõme na hãlõlinku da al'amuranku, bãbu wani abu da yake ɓõyuwa a gare Shi."
+   ],
+   "text": "Allah – Mai tsarki, Maɗaukaki – Yanã shimfiɗa arziki ga wanda Yake so daga halittarSa, kuma Yanã ƙuntãtãwa ga waɗansu daga cikinsu; Sabõda saninSa da abin da yake gyãra bãyinSa, lalle Allah, Masani ne ga dukan kõme na hãlõlinku da al'amuranku, bãbu wani abu da yake ɓõyuwa a gare Shi.",
+   "backSentences": [
+    "Allah – Glorified, Exalted – expands provision for whom He wills of His creation, and restricts it for others among them;",
+    "Because of His knowledge of what is good for His servants; indeed Allah is Knowing of all things of your states and affairs; nothing is hidden from Him."
+   ],
+   "backTranslation": "Allah – Glorified, Exalted – expands provision for whom He wills of His creation, and restricts it for others among them; Because of His knowledge of what is good for His servants; indeed Allah is Knowing of all things of your states and affairs; nothing is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:63",
+   "ar": "ولئن سألت -أيها الرسول- المشركين: مَنِ الذي نزَّل من السحاب ماء فأنبت به الأرض من بعد جفافها؟ ليقولُنَّ لك معترفين: الله وحده هو الذي نزَّل ذلك، قل: الحمد لله الذي أظهر حجتك عليهم، بل أكثرهم لا يعقلون ما ينفعهم ولا ما يضرهم، ولو عَقَلوا ما أشركوا مع الله غيره.",
+   "sentences": [
+    "Kuma lalle idan ka tambayi mushirikai – yã kai Manzo –: Wãne ne ya saukar da ruwa daga girgije, sai ya fitar da shũka a ƙasã game da shi a bãyan bushewarta?",
+    "Lalle sunã cẽwa maka, sunã tabbatarwa: Allah Shi kaɗai Shĩ ne Wanda Ya saukar da wannan; ka ce: Gõdiya tã tabbata ga Allah wanda Ya bayyana hujjarka a kansu; ã'a, mafi yawansu bã su hankalta abin da ke amfãnar su, kuma bã abin da ke cũtar su; kuma dã sun hankalta, dã ba su yi shirki da waninSa tãre da Allah ba."
+   ],
+   "text": "Kuma lalle idan ka tambayi mushirikai – yã kai Manzo –: Wãne ne ya saukar da ruwa daga girgije, sai ya fitar da shũka a ƙasã game da shi a bãyan bushewarta? Lalle sunã cẽwa maka, sunã tabbatarwa: Allah Shi kaɗai Shĩ ne Wanda Ya saukar da wannan; ka ce: Gõdiya tã tabbata ga Allah wanda Ya bayyana hujjarka a kansu; ã'a, mafi yawansu bã su hankalta abin da ke amfãnar su, kuma bã abin da ke cũtar su; kuma dã sun hankalta, dã ba su yi shirki da waninSa tãre da Allah ba.",
+   "backSentences": [
+    "And if you ask the polytheists – O Messenger –: Who sent down water from the clouds, so that it brought plants out of the earth by it after its dryness?",
+    "They will certainly say to you, affirming: Allah alone is the One who sent that down; say: Praise be to Allah who made your proof clear against them; rather, most of them do not understand what benefits them or what harms them; and had they understood, they would not have associated anything else with Allah."
+   ],
+   "backTranslation": "And if you ask the polytheists – O Messenger –: Who sent down water from the clouds, so that it brought plants out of the earth by it after its dryness? They will certainly say to you, affirming: Allah alone is the One who sent that down; say: Praise be to Allah who made your proof clear against them; rather, most of them do not understand what benefits them or what harms them; and had they understood, they would not have associated anything else with Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:64",
+   "ar": "وما هذه الحياة الدنيا إلا لهو ولعب، تلهو بها القلوب وتلعب بها الأبدان؛ بسبب ما فيها من الزينة والشهوات، ثم تزول سريعًا، وإن الدار الآخرة لهي الحياة الحقيقية الدائمة التي لا موت فيها، لو كان الناس يعلمون ذلك لما آثروا دار الفناء على دار البقاء.",
+   "sentences": [
+    "“Kuma wannan rãyuwa ta dũniya ba ta zamo ba, fãce abar shagala da wãsã” [Sũrar Al-Ankabut 29:64, ma'anar Alƙur'ãni ta Gummi], zukãta sunã shagala da ita, jikuna kuma sunã wãsã da ita;",
+    "Sabõda abin da yake a cikinta na ƙawa da sha'awõwi, sa'an nan tanã gushẽwa da sauri, kuma lalle gidan Lãhira, ita ce rãyuwa ta gaskiya mai dawwama wadda bãbu mutuwa a cikinta; dã mutãne sun kasance sunã sanin wannan, dã ba su fĩfĩta gidan gushewa a kan gidan dawwama ba."
+   ],
+   "text": "“Kuma wannan rãyuwa ta dũniya ba ta zamo ba, fãce abar shagala da wãsã” [Sũrar Al-Ankabut 29:64, ma'anar Alƙur'ãni ta Gummi], zukãta sunã shagala da ita, jikuna kuma sunã wãsã da ita; Sabõda abin da yake a cikinta na ƙawa da sha'awõwi, sa'an nan tanã gushẽwa da sauri, kuma lalle gidan Lãhira, ita ce rãyuwa ta gaskiya mai dawwama wadda bãbu mutuwa a cikinta; dã mutãne sun kasance sunã sanin wannan, dã ba su fĩfĩta gidan gushewa a kan gidan dawwama ba.",
+   "backSentences": [
+    "“Kuma wannan rãyuwa ta dũniya ba ta zamo ba, fãce abar shagala da wãsã” [Surah Al-Ankabut 29:64, Gummi's translation of the meanings], hearts are distracted by it and bodies play with it;",
+    "Because of the adornment and desires in it, then it quickly passes away, and indeed the home of the Hereafter, it is the true, lasting life in which there is no death; had people known this, they would not have preferred the home of perishing over the home of lasting."
+   ],
+   "backTranslation": "“Kuma wannan rãyuwa ta dũniya ba ta zamo ba, fãce abar shagala da wãsã” [Surah Al-Ankabut 29:64, Gummi's translation of the meanings], hearts are distracted by it and bodies play with it; Because of the adornment and desires in it, then it quickly passes away, and indeed the home of the Hereafter, it is the true, lasting life in which there is no death; had people known this, they would not have preferred the home of perishing over the home of lasting.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:64",
+     "sura": 29,
+     "aya": 64,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma wannan rãyuwa ta dũniya ba ta zamo ba, fãce abar shagala da wãsã",
+     "ar": "وَمَا هَٰذِهِ الْحَيَاةُ الدُّنْيَا إِلَّا لَهْوٌ وَلَعِبٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:65",
+   "ar": "فإذا ركب الكفار السفن في البحر، وخافوا الغرق، وحَّدوا الله، وأخلصوا له في الدعاء حال شدتهم، فلما نجَّاهم إلى البر، وزالت عنهم الشدة، عادوا إلى شركهم، إنهم بهذا يتناقضون، يوحِّدون الله ساعة الشدة، ويشركون به ساعة الرخاء. وشِرْكهم بعد نعمتنا عليهم بالنجاة من البحر؛ ليكونَ عاقبته الكفر بما أنعمنا عليهم في أنفسهم وأموالهم، وليكملوا تمتعهم في هذه الدنيا، فسوف يعلمون فساد عملهم، وما أعدَّه الله لهم من عذاب أليم يوم القيامة. وفي ذلك تهديد ووعيد لهم.",
+   "sentences": [
+    "To, idan kãfirai suka hau jirãgen ruwa a cikin tẽku, kuma suka ji tsõron nutsewa, sai su kaɗaita Allah, kuma su tsarkake addu'arsu gare Shi a lõkacin tsananinsu; to, a lõkacin da Ya tsĩrar da su zuwa tudu, kuma tsanani ya gushe daga gare su, sai su kõma zuwa ga shirkinsu, lalle sunã saɓani a cikin wannan, sunã kaɗaita Allah a lõkacin tsanani, kuma sunã yin shirki game da Shi a lõkacin sauƙi.",
+    "Kuma shirkinsu a bãyan ni'imarMu a gare su ta tsĩra daga tẽku;",
+    "Dõmin ƙarshensa ya zama kãfircẽwa ga abin da Muka yi musu ni'ima da shi a cikin kansu da dũkiyarsu, kuma dõmin su cika jin dãɗinsu a cikin wannan dũniya, to, zã su san ɓarnar aikinsu, da abin da Allah Ya yi musu tattalinsa na azãba mai raɗaɗi a Rãnar Ƙiyãma.",
+    "Kuma a cikin wannan akwai tsõratarwa da gargaɗi a gare su."
+   ],
+   "text": "To, idan kãfirai suka hau jirãgen ruwa a cikin tẽku, kuma suka ji tsõron nutsewa, sai su kaɗaita Allah, kuma su tsarkake addu'arsu gare Shi a lõkacin tsananinsu; to, a lõkacin da Ya tsĩrar da su zuwa tudu, kuma tsanani ya gushe daga gare su, sai su kõma zuwa ga shirkinsu, lalle sunã saɓani a cikin wannan, sunã kaɗaita Allah a lõkacin tsanani, kuma sunã yin shirki game da Shi a lõkacin sauƙi. Kuma shirkinsu a bãyan ni'imarMu a gare su ta tsĩra daga tẽku; Dõmin ƙarshensa ya zama kãfircẽwa ga abin da Muka yi musu ni'ima da shi a cikin kansu da dũkiyarsu, kuma dõmin su cika jin dãɗinsu a cikin wannan dũniya, to, zã su san ɓarnar aikinsu, da abin da Allah Ya yi musu tattalinsa na azãba mai raɗaɗi a Rãnar Ƙiyãma. Kuma a cikin wannan akwai tsõratarwa da gargaɗi a gare su.",
+   "backSentences": [
+    "So when the disbelievers board ships at sea and fear drowning, they declare Allah's oneness and make their supplication sincere to Him in their hardship; then when He delivers them to land and the hardship leaves them, they return to their shirk; indeed they contradict themselves in this, declaring Allah's oneness at the time of hardship and associating partners with Him at the time of ease.",
+    "And their shirk comes after our favour upon them of rescue from the sea;",
+    "So that its end is ingratitude for what We favoured them with in themselves and their wealth, and so that they complete their enjoyment in this world; so they will come to know the corruption of their deeds, and what Allah has prepared for them of painful punishment on the Day of Resurrection.",
+    "And in this there is a threat and a warning to them."
+   ],
+   "backTranslation": "So when the disbelievers board ships at sea and fear drowning, they declare Allah's oneness and make their supplication sincere to Him in their hardship; then when He delivers them to land and the hardship leaves them, they return to their shirk; indeed they contradict themselves in this, declaring Allah's oneness at the time of hardship and associating partners with Him at the time of ease. And their shirk comes after our favour upon them of rescue from the sea; So that its end is ingratitude for what We favoured them with in themselves and their wealth, and so that they complete their enjoyment in this world; so they will come to know the corruption of their deeds, and what Allah has prepared for them of painful punishment on the Day of Resurrection. And in this there is a threat and a warning to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:66",
+   "ar": "فإذا ركب الكفار السفن في البحر، وخافوا الغرق، وحَّدوا الله، وأخلصوا له في الدعاء حال شدتهم، فلما نجَّاهم إلى البر، وزالت عنهم الشدة، عادوا إلى شركهم، إنهم بهذا يتناقضون، يوحِّدون الله ساعة الشدة، ويشركون به ساعة الرخاء. وشِرْكهم بعد نعمتنا عليهم بالنجاة من البحر؛ ليكونَ عاقبته الكفر بما أنعمنا عليهم في أنفسهم وأموالهم، وليكملوا تمتعهم في هذه الدنيا، فسوف يعلمون فساد عملهم، وما أعدَّه الله لهم من عذاب أليم يوم القيامة. وفي ذلك تهديد ووعيد لهم.",
+   "sentences": [
+    "To, idan kãfirai suka hau jirãgen ruwa a cikin tẽku, kuma suka ji tsõron nutsewa, sai su kaɗaita Allah, kuma su tsarkake addu'arsu gare Shi a lõkacin tsananinsu; to, a lõkacin da Ya tsĩrar da su zuwa tudu, kuma tsanani ya gushe daga gare su, sai su kõma zuwa ga shirkinsu, lalle sunã saɓani a cikin wannan, sunã kaɗaita Allah a lõkacin tsanani, kuma sunã yin shirki game da Shi a lõkacin sauƙi.",
+    "Kuma shirkinsu a bãyan ni'imarMu a gare su ta tsĩra daga tẽku;",
+    "Dõmin ƙarshensa ya zama kãfircẽwa ga abin da Muka yi musu ni'ima da shi a cikin kansu da dũkiyarsu, kuma dõmin su cika jin dãɗinsu a cikin wannan dũniya, to, zã su san ɓarnar aikinsu, da abin da Allah Ya yi musu tattalinsa na azãba mai raɗaɗi a Rãnar Ƙiyãma.",
+    "Kuma a cikin wannan akwai tsõratarwa da gargaɗi a gare su."
+   ],
+   "text": "To, idan kãfirai suka hau jirãgen ruwa a cikin tẽku, kuma suka ji tsõron nutsewa, sai su kaɗaita Allah, kuma su tsarkake addu'arsu gare Shi a lõkacin tsananinsu; to, a lõkacin da Ya tsĩrar da su zuwa tudu, kuma tsanani ya gushe daga gare su, sai su kõma zuwa ga shirkinsu, lalle sunã saɓani a cikin wannan, sunã kaɗaita Allah a lõkacin tsanani, kuma sunã yin shirki game da Shi a lõkacin sauƙi. Kuma shirkinsu a bãyan ni'imarMu a gare su ta tsĩra daga tẽku; Dõmin ƙarshensa ya zama kãfircẽwa ga abin da Muka yi musu ni'ima da shi a cikin kansu da dũkiyarsu, kuma dõmin su cika jin dãɗinsu a cikin wannan dũniya, to, zã su san ɓarnar aikinsu, da abin da Allah Ya yi musu tattalinsa na azãba mai raɗaɗi a Rãnar Ƙiyãma. Kuma a cikin wannan akwai tsõratarwa da gargaɗi a gare su.",
+   "backSentences": [
+    "So when the disbelievers board ships at sea and fear drowning, they declare Allah's oneness and make their supplication sincere to Him in their hardship; then when He delivers them to land and the hardship leaves them, they return to their shirk; indeed they contradict themselves in this, declaring Allah's oneness at the time of hardship and associating partners with Him at the time of ease.",
+    "And their shirk comes after our favour upon them of rescue from the sea;",
+    "So that its end is ingratitude for what We favoured them with in themselves and their wealth, and so that they complete their enjoyment in this world; so they will come to know the corruption of their deeds, and what Allah has prepared for them of painful punishment on the Day of Resurrection.",
+    "And in this there is a threat and a warning to them."
+   ],
+   "backTranslation": "So when the disbelievers board ships at sea and fear drowning, they declare Allah's oneness and make their supplication sincere to Him in their hardship; then when He delivers them to land and the hardship leaves them, they return to their shirk; indeed they contradict themselves in this, declaring Allah's oneness at the time of hardship and associating partners with Him at the time of ease. And their shirk comes after our favour upon them of rescue from the sea; So that its end is ingratitude for what We favoured them with in themselves and their wealth, and so that they complete their enjoyment in this world; so they will come to know the corruption of their deeds, and what Allah has prepared for them of painful punishment on the Day of Resurrection. And in this there is a threat and a warning to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:67",
+   "ar": "أولم يشاهد كفار \"مكة\" أن الله جعل \"مكة\" لهم حَرَمًا آمنًا يأمن فيه أهله على أنفسهم وأموالهم، والناسُ مِن حولهم خارج الحرم، يُتَخَطَّفون غير آمنين؟ أفبالشرك يؤمنون، وبنعمة الله التي خصَّهم بها يكفرون، فلا يعبدونه وحده دون سواه؟",
+   "sentences": [
+    "Shin, kãfiran Makka ba su ga cẽwa Allah Ya sanya Makka a gare su Hurumi amintacce ba, mutãnensa sunã amintattu a cikinsa a kan kansu da dũkiyarsu, alhãli kuwa anã fisge mutãne a gẽfensu a wajen Hurumi, bã su amintattu?",
+    "Shin, da shirki suke yin ĩmãni, kuma da ni'imar Allah wadda Ya keɓe su da ita suke kãfirta, sabõda haka bã su bauta Masa Shi kaɗai, bã da waninSa ba?"
+   ],
+   "text": "Shin, kãfiran Makka ba su ga cẽwa Allah Ya sanya Makka a gare su Hurumi amintacce ba, mutãnensa sunã amintattu a cikinsa a kan kansu da dũkiyarsu, alhãli kuwa anã fisge mutãne a gẽfensu a wajen Hurumi, bã su amintattu? Shin, da shirki suke yin ĩmãni, kuma da ni'imar Allah wadda Ya keɓe su da ita suke kãfirta, sabõda haka bã su bauta Masa Shi kaɗai, bã da waninSa ba?",
+   "backSentences": [
+    "Have the disbelievers of Makkah not seen that Allah made Makkah for them a safe sanctuary, its people secure within it for their lives and their wealth, while people are snatched away around them outside the sanctuary, not secure?",
+    "Is it in shirk that they believe, and in the favour of Allah, with which He singled them out, that they disbelieve, so that they do not worship Him alone, and none besides Him?"
+   ],
+   "backTranslation": "Have the disbelievers of Makkah not seen that Allah made Makkah for them a safe sanctuary, its people secure within it for their lives and their wealth, while people are snatched away around them outside the sanctuary, not secure? Is it in shirk that they believe, and in the favour of Allah, with which He singled them out, that they disbelieve, so that they do not worship Him alone, and none besides Him?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:68",
+   "ar": "لا أحد أشد ظلمًا ممن كذَب على الله، فنسب ما هو عليه من الضلال والباطل إلى الله، أو كذَّب بالحق الذي بعث الله به رسوله محمدًا صلى الله عليه وسلم، إن في النار لمسكنًا لمن كفر بالله، وجحد توحيده وكذَّب رسوله محمدًا صلى الله عليه وسلم.",
+   "sentences": [
+    "Bãbu kõwa mafi zãlunci daga wanda ya yi ƙarya ga Allah, har ya jingina abin da yake a kansa na ɓata da ƙarya ga Allah, kõ kuma ya ƙaryata gaskiyar da Allah Ya aiko ManzonSa Muhammadu ﷺ da ita, lalle a cikin wuta akwai mazauni ga wanda ya kãfirta da Allah, kuma ya musunta tauhidinSa, kuma ya ƙaryata ManzonSa Muhammadu ﷺ."
+   ],
+   "text": "Bãbu kõwa mafi zãlunci daga wanda ya yi ƙarya ga Allah, har ya jingina abin da yake a kansa na ɓata da ƙarya ga Allah, kõ kuma ya ƙaryata gaskiyar da Allah Ya aiko ManzonSa Muhammadu ﷺ da ita, lalle a cikin wuta akwai mazauni ga wanda ya kãfirta da Allah, kuma ya musunta tauhidinSa, kuma ya ƙaryata ManzonSa Muhammadu ﷺ.",
+   "backSentences": [
+    "There is no one more unjust than one who lied against Allah, so that he attributed to Allah what he himself is upon of misguidance and falsehood, or denied the truth with which Allah sent His Messenger Muhammad ﷺ; surely in the Fire there is an abode for whoever disbelieved in Allah, denied His oneness, and denied His Messenger Muhammad ﷺ."
+   ],
+   "backTranslation": "There is no one more unjust than one who lied against Allah, so that he attributed to Allah what he himself is upon of misguidance and falsehood, or denied the truth with which Allah sent His Messenger Muhammad ﷺ; surely in the Fire there is an abode for whoever disbelieved in Allah, denied His oneness, and denied His Messenger Muhammad ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:69",
+   "ar": "والمؤمنون الذين جاهدوا أعداء الله، والنفس، والشيطان، وصبروا على الفتن والأذى في سبيل الله، سيهديهم الله سبل الخير، ويثبتهم على الصراط المستقيم، ومَن هذه صفته فهو محسن إلى نفسه وإلى غيره. وإن الله سبحانه وتعالى لمع مَن أحسن مِن خَلْقِه بالنصرة والتأييد والحفظ والهداية.",
+   "sentences": [
+    "Kuma mũminai waɗanda suka yi jihãdi a kan maƙiyan Allah, da kansu, da Shaiɗan, kuma suka yi haƙuri a kan fitinõni da cũtarwa a hanyar Allah, zã Allah Ya shiryar da su ga hanyõyin alhẽri, kuma Ya tabbatar da su a kan tafarki madaidaici, kuma wanda wannan ne siffarsa, to, shi mai kyautatãwa ne ga kansa da ga waninsa.",
+    "Kuma lalle Allah – Mai tsarki, Maɗaukaki – Yanã tãre da wanda ya kyautata daga halittarSa da taimako da ƙarfafawa da kiyayewa da shiriya."
+   ],
+   "text": "Kuma mũminai waɗanda suka yi jihãdi a kan maƙiyan Allah, da kansu, da Shaiɗan, kuma suka yi haƙuri a kan fitinõni da cũtarwa a hanyar Allah, zã Allah Ya shiryar da su ga hanyõyin alhẽri, kuma Ya tabbatar da su a kan tafarki madaidaici, kuma wanda wannan ne siffarsa, to, shi mai kyautatãwa ne ga kansa da ga waninsa. Kuma lalle Allah – Mai tsarki, Maɗaukaki – Yanã tãre da wanda ya kyautata daga halittarSa da taimako da ƙarfafawa da kiyayewa da shiriya.",
+   "backSentences": [
+    "And the believers who struggled against the enemies of Allah, and themselves, and Satan, and were patient through trials and harm in the way of Allah, Allah will guide them to the ways of good, and make them firm on the straight path, and whoever has this description is one who does good to himself and to others.",
+    "And indeed Allah – Glorified, Exalted – is with whoever does good among His creation, with help, strengthening, protection and guidance."
+   ],
+   "backTranslation": "And the believers who struggled against the enemies of Allah, and themselves, and Satan, and were patient through trials and harm in the way of Allah, Allah will guide them to the ways of good, and make them firm on the straight path, and whoever has this description is one who does good to himself and to others. And indeed Allah – Glorified, Exalted – is with whoever does good among His creation, with help, strengthening, protection and guidance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.shaytan",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:30:1",
    "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
