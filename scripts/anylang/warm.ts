@@ -1,21 +1,26 @@
 // The language packs' one-time warm-up, its driver (add-on 0072-add210 §1, decision 143 (1) and (3); the work itself is
 // worker/src/anylang/warm.ts). It asks POST /api/admin/anylang-warm one unit at a time, in three phases over the listed
-// world languages (shared/world-langs.ts LISTED_WORLD, the list's order):
-//   ui       every language's interface first (the $19 Talal planned), part by part;
-//   content  then the short content (the salaf sayings, the names' short meanings, the lessons, the adhkar's notes);
+// world languages (shared/world-langs.ts LISTED_WORLD, the list's order), in the order of spending of add-on 0072-add211 §2:
+//   ui       phase 1: every language's interface first (the $19 Talal planned), part by part;
+//   content  phase 2: then the short content (the salaf sayings, the names' short meanings, the lessons, the adhkar's notes);
 //   seal     then each language's pack, which the app downloads (GET /api/anylang/pack).
+// Once phases 1 and 2 have run to their end for every listed language, the Worker lets the on-demand long texts spend
+// (anylang.json onDemandLong «after_warm»; worker/src/anylang/warm.ts markPassed).
 // Resumable and idempotent: run the same command again and it goes on where the last run stopped (what is kept is never
 // made again). It stops at the first refusal, and says why:
+//   lifetime_cap the layer's lifetime $35 (anylang.json lifetimeUsd: the warm-up and the on-demand routes together) is
+//                reached: paid translation has stopped for good; nothing in the layer spends again without Talal's new
+//                written word, and the rest is the Claude Code work of add-on 0072-add212 §1;
 //   daily_cap    the warm-up's share of the layer's daily cap is spent: run it again after 00:00 Riyadh time;
-//   monthly_cap  the month's $50 less the reserve for «اسأل» is reached: wait for the next month, or Talal's word;
-//   warm_total   the warm-up's own ceiling (anylang.json warm.totalUsd) is reached: only Talal's word raises it;
+//   monthly_cap  the month's $50 less the reserve for «اسأل» ($40) is reached: wait for the next month, or Talal's word;
 // and at the first error. Every answer is appended to data/raw/anylang-warm/<day>.jsonl (outside git), with its cost and
 // the D1 rows it read and wrote; the end prints the sums and the Worker's own record of the real cost (--report).
 //
 // Through scripts/anylang/warm-next.sh, which starts the preview of env next and gives this its URL and one-time token:
 //   cd worker && WORKER_URL=http://127.0.0.1:<p> ADMIN_TOKEN=<one-time> npx vite-node ../scripts/anylang/warm.ts
 //     [--langs all|xx,yy] [--phase all|ui|content|seal] [--max-usd <this run's ceiling>] [--max-units <n>]
-//   ... --report          the real cost so far (spend_daily «anylang_warm») and the packs sealed; no model call
+//   ... --report          the real cost so far (the layer's lifetime total and the warm-up's own), what is still uncovered
+//                         by language and by phase, and the packs sealed; no model call
 //   ... --estimate        the expected cost from the measured tokens (scripts/anylang/cost-estimate.json and
 //                         cost-measured.json); no request at all
 import fs from 'node:fs'
@@ -98,7 +103,10 @@ export function estimate(langs: readonly string[]) {
     total: round(total),
     days: Math.ceil(total / Math.min(cfg.dailyBudgetUsd, cfg.warm.dailyUsd)),
     ceilings: cfg.warm,
-    within: total <= cfg.warm.totalUsd ? 'within warm.totalUsd' : `above warm.totalUsd: the run stops at $${cfg.warm.totalUsd} (the interface first), and the rest needs Talal's word`,
+    within:
+      total <= cfg.lifetimeUsd - cfg.lifetimeMarginUsd
+        ? `within the layer's lifetime $${cfg.lifetimeUsd} (what the warm-up leaves is for the on-demand routes)`
+        : `above the layer's lifetime $${cfg.lifetimeUsd}: the run stops there (the interface first, then the short content), and the rest is the Claude Code work of add212 §1`,
   }
 }
 const round = (x: number) => Math.round(x * 100) / 100
@@ -122,7 +130,8 @@ async function main() {
     console.log(JSON.stringify(await post({ report: true }), null, 1))
     return
   }
-  const maxUsd = Number(arg('--max-usd', String(cfg.warm.totalUsd)))
+  // this run's own ceiling; the Worker stops every run at the layer's lifetime cap whatever this says
+  const maxUsd = Number(arg('--max-usd', String(cfg.lifetimeUsd)))
   const maxUnits = Number(arg('--max-units', '100000'))
   const day = new Date().toISOString().slice(0, 10)
   const dir = path.join(ROOT, 'data/raw/anylang-warm')
@@ -175,15 +184,17 @@ async function main() {
   const NEXT: Record<string, string> = {
     daily_cap: 'the day’s share of the cap is spent: run the same command again after 00:00 Riyadh time',
     monthly_cap: 'the month’s budget less the reserve for «اسأل» is reached: wait for the next month, or ask Talal',
-    warm_total: 'the warm-up’s ceiling (anylang.json warm.totalUsd) is reached: only Talal’s word raises it',
-    no_table: 'migrations 0019 and 0020 are not applied on imuslim-next: they come with the 1.3 deploy',
+    lifetime_cap: 'the layer’s lifetime $35 (anylang.json lifetimeUsd) is reached: paid translation has stopped for good; only Talal’s new written word changes it, and what is left uncovered (--report) is the Claude Code work of add212 §1',
+    no_table: 'migrations 0019, 0020 and 0021 are not applied on imuslim-next: they come with the 1.3 deploy',
   }
   console.log(
     JSON.stringify(
       {
         stopped: stop ? (NEXT[stop] ?? stop) : 'done: every phase ran to its end',
         thisRun: { ...sum, usd: Math.round(sum.usd * 10_000) / 10_000, minutes: Math.round((Date.now() - t0) / 600) / 100 },
-        realCostSoFar: (report as Record<string, unknown>).total,
+        realCostSoFar: (report as Record<string, unknown>).lifetime,
+        warmUpOwn: (report as Record<string, unknown>).total,
+        uncovered: ((report as Record<string, unknown>).uncovered as { byPhase?: unknown } | undefined)?.byPhase,
         packs: ((report as Record<string, unknown>).packs as unknown[] | undefined)?.length ?? 0,
         ledger: path.relative(ROOT, ledger),
         heldForLater: sum.waiting ? `${sum.waiting} parts or texts were held (another request, or the models failed: six hours); a later run takes them` : null,

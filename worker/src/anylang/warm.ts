@@ -20,11 +20,20 @@
 // or part another request is making, or one the models failed on (held six hours, the routes' rule), is skipped and
 // counted as `waiting`, so a later run takes it.
 //
-// Money (decision 143 (3)): before each unit that calls a model, warmRefusal (spend.ts): the warm-up's share of the
-// layer's daily cap, the shared monthly budget less a reserve for «اسأل», and its own total ceiling (anylang.json warm).
-// Every call is recorded as any other (spend_daily «anylang» with its alert line, unchanged; usage_monthly) and also under
-// «anylang_warm», by day and in a running total: the real cost, read back by {report: true}. Each answer carries its own
-// cost and the D1 rows it read and wrote (CLAUDE.md §12).
+// Money (decision 143 (3), add-on 0072-add211 §2, add212 §1): before each unit that calls a model, warmRefusal (spend.ts):
+// the layer's lifetime cap of $35 (anylang.json lifetimeUsd, for the warm-up and the on-demand routes together; it
+// replaces the warm-up's own $25), the warm-up's share of the layer's daily cap, and the shared monthly budget less a
+// reserve for «اسأل» (a $40 line); and before each call the lifetime cap again (spend.ts paidCall), so no call is made
+// past it. Every call is recorded as any other (spend_daily «anylang» with its alert line, unchanged; usage_monthly; the
+// lifetime total «anylang_life») and also under «anylang_warm», by day and in a running total. {report: true} reads back
+// the real cost (the lifetime total and the warm-up's own) and what is still uncovered, by language and by phase. Each
+// answer carries its own cost and the D1 rows it read and wrote (CLAUDE.md §12).
+//
+// The order of spending (add211 §2): phase 1, every language's interface; phase 2, the short content; only then the
+// on-demand long texts. The driver (scripts/anylang/warm.ts) runs phase «ui» over every language before «content». A
+// phase run to its end for a language is marked (anylang_warm_done, migration 0021), and once every listed language has
+// passed both, the row «*»/«short»: the routes hold the long texts until then while anylang.json onDemandLong is
+// «after_warm» (spend.ts refusal).
 //
 // Never an ayah's or a hadith's own text (CLAUDE.md §1, §4): the interface is the app's English strings; a short text goes
 // to a model only as its slotted Arabic (pack.ts richMasked, content.ts withSlots), and only when sacredFree finds no
@@ -36,13 +45,13 @@ import { isWorldLang, LISTED_WORLD, supportOf, worldLang } from '../../../shared
 import { worldEnglish } from '../../../shared/world-names'
 import { carriesAyah, fillSlots, withSlots } from './content'
 import { glossaryFor, translateReviewed, type Call } from './method2'
-import { costUsd, runModel } from './models'
+import { costUsd } from './models'
 import { richMasked, salafArabic, sameSlots, sealPack, SHORT_ITEMS, shortKey, storedTexts, type ShortItem } from './pack'
 import { itemsOf, translateContentMessages } from './prompts'
 import { carriesArabic, d1Reader, fnv, quotesOf, type Reader, type Run } from './rich'
-import { dropPending, holdPending, record, takePending, WARM_SCOPE, warmRefusal, warmTotal } from './spend'
+import { dropPending, holdPending, lifetimeReached, lifetimeTotal, paidCall, takePending, WARM_SCOPE, warmRefusal, warmShortDone, warmTotal } from './spend'
 import { placeholders } from './text'
-import { makePart, UI_PARTS, UI_VERSION, uiKey } from './ui'
+import { makePart, UI_PARTS, UI_ROWS, UI_VERSION, uiKey } from './ui'
 
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8' } })
 const EN = { code: 'en', english: 'English', script: 'Latn' }
@@ -258,16 +267,35 @@ export async function contentUnit(env: Env, lang: string, at: number, call: Call
 
 /** One unit of the warm-up (the route's work; the tests call it with stubbed models). */
 export async function warmUnit(env: Env, lang: string, phase: 'ui' | 'content' | 'seal', at: number, call: Call, read: Reader = d1Reader(env), items?: readonly ShortItem[]): Promise<Unit> {
-  if (phase === 'ui') return uiUnit(env, lang, at, call)
-  if (phase === 'content') return contentUnit(env, lang, at, call, read, items)
-  return { did: 'seal', next: 0, done: true, pack: await sealPack(env, lang, read, items) }
+  if (phase === 'seal') return { did: 'seal', next: 0, done: true, pack: await sealPack(env, lang, read, items) }
+  const unit = phase === 'ui' ? await uiUnit(env, lang, at, call) : await contentUnit(env, lang, at, call, read, items)
+  if (unit.done && !unit.refused) await markPassed(env, lang, phase)
+  return unit
 }
 
-/** The model caller of the warm-up: method 2's own calls, each recorded under the layer's scope and the warm-up's. */
+/** The warm-up has run `phase` of `lang` to its end: marked (anylang_warm_done, by its key); and when every listed language
+ *  has passed «ui» and «content», the row «*»/«short» that lets the on-demand long texts spend (spend.ts refusal). Read
+ *  once a language and phase ends (at most twice the listed languages' rows, on the admin path alone). Before migration
+ *  0021 nothing is marked, and the long texts keep waiting. */
+export async function markPassed(env: Env, lang: string, phase: 'ui' | 'content'): Promise<void> {
+  try {
+    const at = new Date().toISOString()
+    await env.DB.prepare('INSERT OR IGNORE INTO anylang_warm_done (lang, phase, at) VALUES (?, ?, ?)').bind(lang, phase, at).run()
+    if (await warmShortDone(env)) return
+    const rows = (await env.DB.prepare("SELECT lang, phase FROM anylang_warm_done WHERE phase IN ('ui', 'content')").all<{ lang: string; phase: string }>()).results ?? []
+    const have = new Set(rows.map((r) => `${r.phase}:${r.lang}`))
+    if (LISTED_WORLD.every((l) => have.has(`ui:${l.code}`) && have.has(`content:${l.code}`)))
+      await env.DB.prepare('INSERT OR IGNORE INTO anylang_warm_done (lang, phase, at) VALUES (?, ?, ?)').bind('*', 'short', at).run()
+  } catch {
+    // the table is not there yet: nothing marked
+  }
+}
+
+/** The model caller of the warm-up: method 2's own calls, each refused past the lifetime cap and otherwise recorded under
+ *  the layer's scopes and the warm-up's (spend.ts paidCall). */
 export function warmCaller(env: Env, spent: { usd: number; calls: number; tokens_in: number; tokens_out: number }): Call {
   return async (model, messages) => {
-    const r = await runModel(env.AI, model, messages)
-    await record(env, model, r.usage, WARM_SCOPE)
+    const r = await paidCall(env, model, messages, WARM_SCOPE)
     spent.usd += costUsd(model, r.usage)
     spent.calls++
     spent.tokens_in += r.usage.in
@@ -276,23 +304,80 @@ export function warmCaller(env: Env, spent: { usd: number; calls: number; tokens
   }
 }
 
-/** The real cost so far (the warm-up's rows of spend_daily, by day and in total) and the packs sealed. */
+const r4 = (x: number) => Math.round(x * 10_000) / 10_000
+/** A short text's place in the report: its kind as the pack counts it. */
+const SHORT_KIND = { salaf: 'salaf', name: 'names', lesson: 'lessons', dhikr: 'adhkar' } as const
+
+/** The real cost so far and what is still uncovered (add-on 0072-add211 §2: «report the real amount spent and what was
+ *  left uncovered»):
+ *    lifetime   the layer's lifetime total (the warm-up and the on-demand routes), the cap, and what remains of it;
+ *    total      the warm-up's own share of it, and its days;
+ *    order      the switch (anylang.json onDemandLong) and when phases 1 and 2 were passed for every language;
+ *    uncovered  by phase (the sums) and by language: the interface's strings and parts not kept at the current version,
+ *               the short texts not kept (by kind), and the long texts kept so far on request (al-Muyassar, the creed
+ *               passages, the names' full explanation; these are not the warm-up's, and the rest of them is the Claude Code
+ *               work of add212 §1); and where the warm-up has passed each phase;
+ *    packs      the packs sealed.
+ *  Admin path alone, never a reader's: it reads every kept part's and text's key once (the answer's `d1` says how many
+ *  rows). A short text a language cannot show (a quote with no human text beside it) stays counted as uncovered. */
 export async function warmReport(env: Env) {
   const total = await warmTotal(env)
-  // two small tables, once (rows: the warm-up's days; the packs' first chunks): not on any reader's path
+  const life = await lifetimeTotal(env)
+  // the warm-up's days, the packs' first chunks, and the kept rows by language (each key read once)
   const days = (await env.DB.prepare("SELECT day, usd, calls, tokens_in, tokens_out FROM spend_daily WHERE scope = ? AND day != 'total' ORDER BY day").bind(WARM_SCOPE).all()).results ?? []
   const packs = (await env.DB.prepare('SELECT lang, version, chunks, bytes, counts, created FROM anylang_pack WHERE chunk = 0 ORDER BY lang').all<{ counts: string }>()).results ?? []
+  const parts = (await env.DB.prepare('SELECT lang, part, stats FROM anylang_ui WHERE version = ?').bind(UI_VERSION).all<{ lang: string; part: number; stats: string }>()).results ?? []
+  const texts = (await env.DB.prepare('SELECT kind, id, lang FROM anylang_text').all<{ kind: string; id: string; lang: string }>()).results ?? []
+  const passed = await env.DB.prepare('SELECT lang, phase, at FROM anylang_warm_done').all<{ lang: string; phase: string; at: string }>().then(
+    (r) => r.results ?? [],
+    () => [] as { lang: string; phase: string; at: string }[],
+  )
+  const shortIds = new Set(SHORT_ITEMS.map((it) => `${it.kind}:${it.id}`))
+  const shortOf = { salaf: 0, names: 0, lessons: 0, adhkar: 0 }
+  for (const it of SHORT_ITEMS) shortOf[SHORT_KIND[it.kind]]++
+  const byLang = LISTED_WORLD.map((l) => {
+    const mine = parts.filter((p) => p.lang === l.code)
+    // a part kept with some strings left out (the review failed them): those strings are uncovered too
+    const uiOk = mine.reduce((a, p) => a + ((JSON.parse(p.stats) as { ok?: number }).ok ?? 0), 0)
+    const kept = texts.filter((t) => t.lang === l.code)
+    const short = { salaf: 0, names: 0, lessons: 0, adhkar: 0 }
+    const long = { muyassar: 0, passage: 0, names: 0 }
+    for (const t of kept) {
+      if (shortIds.has(`${t.kind}:${t.id}`)) short[SHORT_KIND[t.kind as keyof typeof SHORT_KIND]]++
+      else if (t.kind === 'muyassar' || t.kind === 'passage') long[t.kind]++
+      else if (t.kind === 'name') long.names++
+    }
+    const shortHave = short.salaf + short.names + short.lessons + short.adhkar
+    const when = (phase: string) => passed.find((p) => p.lang === l.code && p.phase === phase)?.at ?? null
+    return {
+      lang: l.code,
+      ui: { partsMissing: UI_PARTS - mine.length, stringsMissing: UI_ROWS.length - uiOk, of: UI_ROWS.length },
+      short: { missing: SHORT_ITEMS.length - shortHave, of: SHORT_ITEMS.length, have: short },
+      long: { have: long },
+      passed: { ui: when('ui'), content: when('content') },
+    }
+  })
+  const sum = (f: (x: (typeof byLang)[number]) => number) => byLang.reduce((a, x) => a + f(x), 0)
   return {
-    total: { ...total, usd: Math.round(total.usd * 10_000) / 10_000 },
+    lifetime: { ...life, usd: r4(life.usd), capUsd: cfg.lifetimeUsd, remainingUsd: r4(Math.max(0, cfg.lifetimeUsd - life.usd)), refused: await lifetimeReached(env) },
+    total: { ...total, usd: r4(total.usd) },
     days,
+    order: { onDemandLong: cfg.onDemandLong, phases1and2Passed: passed.find((p) => p.lang === '*' && p.phase === 'short')?.at ?? null },
+    uncovered: {
+      byPhase: {
+        ui: { langsNotWhole: byLang.filter((x) => x.ui.stringsMissing > 0).length, partsMissing: sum((x) => x.ui.partsMissing), stringsMissing: sum((x) => x.ui.stringsMissing) },
+        short: { langsNotWhole: byLang.filter((x) => x.short.missing > 0).length, textsMissing: sum((x) => x.short.missing), of: shortOf },
+        long: { keptOnRequest: { muyassar: sum((x) => x.long.have.muyassar), passage: sum((x) => x.long.have.passage), names: sum((x) => x.long.have.names) } },
+      },
+      byLang,
+    },
     packs: packs.map((p) => ({ ...p, counts: JSON.parse(p.counts) as unknown })),
     langs: LISTED_WORLD.length,
-    ceilings: cfg.warm,
+    ceilings: { lifetimeUsd: cfg.lifetimeUsd, lifetimeMarginUsd: cfg.lifetimeMarginUsd, ...cfg.warm },
     dailyBudgetUsd: cfg.dailyBudgetUsd,
     refusal: await warmRefusal(env),
   }
 }
-
 export async function handleWarm(request: Request, env: Env): Promise<Response> {
   const body = (await request.json().catch(() => null)) as { lang?: unknown; phase?: unknown; at?: unknown; report?: unknown } | null
   const meter: Meter = { rows_read: 0, rows_written: 0 }

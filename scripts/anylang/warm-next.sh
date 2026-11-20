@@ -1,17 +1,20 @@
 #!/usr/bin/env bash
 # The language packs' one-time warm-up on env next (add-on 0072-add210 §1, decision 143 (1) and (3)). Paid: Workers AI
-# calls of the layer's two models, within the layer's daily cap and the shared monthly budget, and under the warm-up's own
-# ceiling (worker/src/config/anylang.json warm). Run by window 1 on Talal's order, after the 1.3 deploy on next (the
-# migrations 0019_anylang.sql and 0020_anylang_packs.sql applied, the Worker with GET /api/anylang/pack deployed):
+# calls of the layer's two models, within the layer's lifetime $35 (add-on 0072-add211 §2, the warm-up and the on-demand
+# routes together), its daily cap and the shared monthly budget (worker/src/config/anylang.json lifetimeUsd, warm). Run by
+# window 1 on Talal's order, after the 1.3 deploy on next (the migrations 0019_anylang.sql, 0020_anylang_packs.sql and
+# 0021_anylang_cap.sql applied, the Worker with GET /api/anylang/pack deployed):
 #
 #   scripts/anylang/warm-next.sh [--dry-run] [warm.ts options: --langs …, --phase …, --max-usd …, --max-units …]
-#   scripts/anylang/warm-next.sh --report     the real cost so far and the packs sealed (no model call)
+#   scripts/anylang/warm-next.sh --report     the real cost so far (the lifetime total of the $35, and the warm-up's
+#                                             own), what is still uncovered by language and by phase, and the packs
+#                                             sealed (no model call)
 #
 # Run from a checkout of the deployed commit, after `npm ci` in worker/ (the pinned wrangler), with FREEZE_NEXT moved
 # aside by window 1 (scripts/wr.sh refuses a remote dev on next while it exists) and put back after. Each step printed,
 # stopping at the first error, every wrangler call through scripts/wr.sh:
 #   (a) D1 imuslim-next's time-travel bookmark, recorded before any write;
-#   (b) the migrations on imuslim-next: 0019 and 0020 must be applied already (this script applies none);
+#   (b) the migrations on imuslim-next: 0019, 0020 and 0021 must be applied already (this script applies none);
 #   (c) a local preview of scripts/anylang/warm-preview.jsonc (the Worker's code with AI and D1 imuslim-next only) with a
 #       one-time admin token made here (no secret is created or read; next's public Worker keeps its admin routes
 #       closed), and scripts/anylang/warm.ts against it: the interface of every listed world language, then the short
@@ -66,13 +69,13 @@ else
 fi
 
 # (b) The migrations: none of the layer's may be pending (they come with the 1.3 deploy, not from here).
-step "(b) migrations on $DB (--env next): 0019 and 0020 applied"
+step "(b) migrations on $DB (--env next): 0019, 0020 and 0021 applied"
 if [ $DRY = 1 ]; then
   wr d1 migrations list "$DB" --remote --env next
 else
   wr d1 migrations list "$DB" --remote --env next | tee "$OUT/migrations-list.txt"
-  if grep -qE '0019_anylang\.sql|0020_anylang_packs\.sql' "$OUT/migrations-list.txt"; then
-    die "0019_anylang.sql or 0020_anylang_packs.sql is still pending on $DB: deploy 1.3 first (its migrations with it)"
+  if grep -qE '0019_anylang\.sql|0020_anylang_packs\.sql|0021_anylang_cap\.sql' "$OUT/migrations-list.txt"; then
+    die "0019_anylang.sql, 0020_anylang_packs.sql or 0021_anylang_cap.sql is still pending on $DB: deploy 1.3 first (its migrations with it)"
   fi
 fi
 

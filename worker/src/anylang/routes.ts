@@ -8,6 +8,12 @@
 //   POST /api/anylang/probe     the model quality test's door, in its local preview alone (probe.ts)
 // Before migration 0019 is applied all but the probe answer 200 with nothing made (status «capped»): the app shows the
 // English, never an error. The warm-up that fills the packs is an admin route (warm.ts, admin.ts).
+// Money (spend.ts): every model call of these routes and of the warm-up counts in one lifetime total, refused for good at
+// $35 (add-on 0072-add211 §2), besides the daily $3 and the shared $50 monthly budget; a refused request answers 200
+// «capped» with what is stored, else the English. The on-demand long texts wait for the warm-up's phases 1 and 2
+// (anylang.json onDemandLong). «اسأل» (/api/ask) is not part of this cap: it stays inside the $50 monthly budget. The
+// probe's door is a local quality-test preview with no D1: it cannot count in the total, so it is not run once the cap
+// is reached without Talal's word.
 import type { Env } from '../index'
 import { handleText } from './content'
 import { handlePack } from './pack'

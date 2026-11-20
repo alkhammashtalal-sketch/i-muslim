@@ -7,25 +7,78 @@
 //   - the per-device caps (the daily HMAC of limits.ts bump, scopes «anyui» and «anytext»);
 //   - every call also counts in usage_monthly, so the monthly budget of limits.json bounds the layer as well;
 //   - the one-time warm-up of the language packs (warm.ts, decision 143 (1) and (3)): its calls are recorded as any other
-//     (the day's row, so they count in the daily cap and may cross the alert line; the month's usage), and also under the
-//     scope «anylang_warm», by day and in one running total (day «total»), so its real cost is read back after the run.
-//     It is refused (warmRefusal) at its share of the daily cap, at the month's budget less a reserve for «اسأل», and at
-//     its own total ceiling (anylang.json warm).
+//     (the day's row, so they count in the daily cap and may cross the alert line; the month's usage; the lifetime total),
+//     and also under the scope «anylang_warm», by day and in one running total (day «total»), so its own real cost is read
+//     back after the run. It is refused (warmRefusal) at the layer's lifetime cap, at its share of the daily cap, and at
+//     the month's budget less a reserve for «اسأل» (anylang.json warm);
+//   - the layer's lifetime cap (add-on 0072-add211 §2, add212 §1: $35, anylang.json lifetimeUsd): every paid call of the
+//     layer, the warm-up's and the on-demand routes', is added to one running total (scope «anylang_life», day «total»),
+//     and none is made once that total has reached the cap (less lifetimeMarginUsd): checked before each request or unit
+//     (refusal, warmRefusal) and again right before each model call (paidCall). Permanent: nothing here lowers or resets
+//     the total. «اسأل» (/api/ask) is not part of this cap: it stays inside the $50 monthly budget of limits.json, and so
+//     does «اشرح لي بلغتي» (/api/explain), whose review call is recorded in the layer's day but not in the lifetime total;
+//   - the order of spending (anylang.json onDemandLong «after_warm»): the on-demand long texts (isLongText) wait until
+//     the warm-up has passed the interface and the short content of every listed language (warmShortDone).
 // A table missing (the migration not applied yet) makes the guard refuse a new call, never fail the request.
 import cfg from '../config/anylang.json'
 import limits from '../config/limits.json'
 import type { Env } from '../index'
 import { bump, overBudget, spentUsd } from '../limits'
 import { riyadhDay, riyadhMonth } from '../lib/keys.ts'
-import type { Usage } from '../llm'
-import { costUsd } from './models'
+import type { ChatMessage, Usage } from '../llm'
+import { costUsd, runModel, type ModelReply } from './models'
 
 export const SCOPE = 'anylang'
 /** The warm-up's own rows in spend_daily: one a Riyadh day, and its running total under the day WARM_TOTAL. */
 export const WARM_SCOPE = 'anylang_warm'
 export const WARM_TOTAL = 'total'
-export type Refusal = 'daily_cap' | 'monthly_cap' | 'device_cap' | 'no_table'
-export type WarmRefusal = 'daily_cap' | 'monthly_cap' | 'warm_total' | 'no_table'
+/** The layer's lifetime total: one row of spend_daily (day WARM_TOTAL), every paid call of the layer added to it. */
+export const LIFE_SCOPE = 'anylang_life'
+export type Refusal = 'lifetime_cap' | 'warm_first' | 'daily_cap' | 'monthly_cap' | 'device_cap' | 'no_table'
+export type WarmRefusal = 'lifetime_cap' | 'daily_cap' | 'monthly_cap' | 'no_table'
+export type Total = { usd: number; calls: number; tokens_in: number; tokens_out: number }
+
+/** The on-demand long texts (decision 143 (2)): al-Muyassar, the creed passages, and the names' full explanation (their
+ *  «easy» and «deep» tiers, and a short meaning's basis). Everything else the routes make (the interface, the salaf
+ *  sayings, the names' short meanings, the lessons, the adhkar's notes) is what the warm-up makes in its phases 1 and 2
+ *  (pack.ts SHORT_ITEMS; worker/test/anylang-cap35-1.3.test.ts holds the two lists to each other). */
+export const isLongText = (kind: string, id: string): boolean =>
+  kind === 'muyassar' || kind === 'passage' || (kind === 'name' && !/^\d{1,2}\.meaning\.\d{1,2}$/.test(id))
+
+const TOTAL_SQL = 'SELECT usd, calls, tokens_in, tokens_out FROM spend_daily WHERE day = ? AND scope = ?'
+/** The layer's lifetime total, read by its key. Throws when the table is not there (callers refuse then). */
+export async function lifetimeTotal(env: Env): Promise<Total> {
+  const row = await env.DB.prepare(TOTAL_SQL).bind(WARM_TOTAL, LIFE_SCOPE).first<Total>()
+  return row ?? { usd: 0, calls: 0, tokens_in: 0, tokens_out: 0 }
+}
+/** True once the lifetime total has reached the cap (less the margin), or when it cannot be read: no new paid call. */
+export async function lifetimeReached(env: Env): Promise<boolean> {
+  try {
+    return (await lifetimeTotal(env)).usd + cfg.lifetimeMarginUsd >= cfg.lifetimeUsd
+  } catch {
+    return true
+  }
+}
+
+/** True once the warm-up has passed phases 1 and 2 for every listed language (its row «*»/«short», migration 0021, read
+ *  by its key). False when the row or the table is not there. */
+export async function warmShortDone(env: Env): Promise<boolean> {
+  try {
+    return !!(await env.DB.prepare('SELECT at FROM anylang_warm_done WHERE lang = ? AND phase = ?').bind('*', 'short').first())
+  } catch {
+    return false
+  }
+}
+
+/** One paid call of the layer: refused with no call once the lifetime total has reached the cap (read right before the
+ *  call, by its key), else made and recorded (`also`: the warm-up's scope). Every model call of the layer goes through
+ *  here (method2.ts, content.ts, rich.ts, warm.ts), so none can pass the cap. */
+export async function paidCall(env: Env, model: string, messages: ChatMessage[], also?: string): Promise<ModelReply> {
+  if (await lifetimeReached(env)) return { ok: false, error: 'lifetime_cap', usage: { in: 0, out: 0 }, ms: 0, model }
+  const r = await runModel(env.AI, model, messages)
+  await record(env, model, r.usage, also)
+  return r
+}
 
 export async function spentToday(env: Env): Promise<number | null> {
   try {
@@ -36,8 +89,12 @@ export async function spentToday(env: Env): Promise<number | null> {
   }
 }
 
-/** Why a new translation is not made now, or null. `scope`: the per-device counter (anyui, anytext). */
-export async function refusal(env: Env, request: Request, scope: 'anyui' | 'anytext'): Promise<Refusal | null> {
+/** Why a new translation is not made now, or null. `scope`: the per-device counter (anyui, anytext). `long`: an on-demand
+ *  long text (isLongText), held while anylang.json onDemandLong is «after_warm» and the warm-up has not passed its phases
+ *  1 and 2. The lifetime cap first: it is permanent, and no device counter is used for a request it refuses. */
+export async function refusal(env: Env, request: Request, scope: 'anyui' | 'anytext', long = false): Promise<Refusal | null> {
+  if (await lifetimeReached(env)) return 'lifetime_cap'
+  if (long && cfg.onDemandLong !== 'open' && !(await warmShortDone(env))) return 'warm_first'
   const spent = await spentToday(env)
   if (spent === null) return 'no_table'
   if (spent >= cfg.dailyBudgetUsd) return 'daily_cap'
@@ -55,17 +112,19 @@ export async function refusal(env: Env, request: Request, scope: 'anyui' | 'anyt
   return null
 }
 
-/** Record one call: the day's row (and the alert line once), and the month's usage. `also`: a second scope the call is
- *  counted under besides (the warm-up's, WARM_SCOPE: its day's row and its running total; never an alert of its own). */
-export async function record(env: Env, model: string, usage: Usage, also?: string): Promise<void> {
+/** Record one call: the day's row (and the alert line once), the month's usage, and the layer's lifetime total. `also`: a
+ *  second scope the call is counted under besides (the warm-up's, WARM_SCOPE: its day's row and its running total; never
+ *  an alert of its own). `layer` false: a call that is not the layer's own (/api/explain's review of a world language's
+ *  explanation), counted in the day and the month as before but not in the lifetime total. */
+export async function record(env: Env, model: string, usage: Usage, also?: string, layer = true): Promise<void> {
   const usd = costUsd(model, usage)
   const day = riyadhDay()
   const UPSERT = `INSERT INTO spend_daily (day, scope, tokens_in, tokens_out, usd, calls) VALUES (?, ?, ?, ?, ?, 1)
        ON CONFLICT(day, scope) DO UPDATE SET tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out, usd = usd + excluded.usd, calls = calls + 1`
   try {
-    // One batch (one D1 transaction): the layer's day, the month's usage, and the warm-up's day and total are written
-    // together or not at all, so no failure can leave one line counted and another not (the month's budget or the
-    // warm-up's ceiling behind the day's cap). The alert line after, from the day's row the batch returned.
+    // One batch (one D1 transaction): the layer's day, the month's usage, the lifetime total, and the warm-up's day and
+    // total are written together or not at all, so no failure can leave one line counted and another not (the month's
+    // budget or the lifetime cap behind the day's cap). The alert line after, from the day's row the batch returned.
     const stmts = [
       env.DB.prepare(`${UPSERT}\n       RETURNING usd, alerted`).bind(day, SCOPE, usage.in, usage.out, usd),
       env.DB.prepare(
@@ -73,6 +132,7 @@ export async function record(env: Env, model: string, usage: Usage, also?: strin
        ON CONFLICT(month) DO UPDATE SET llm_calls = llm_calls + 1, tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out`,
       ).bind(riyadhMonth(), usage.in, usage.out),
     ]
+    if (layer) stmts.push(env.DB.prepare(UPSERT).bind(WARM_TOTAL, LIFE_SCOPE, usage.in, usage.out, usd))
     if (also) for (const d of [day, WARM_TOTAL]) stmts.push(env.DB.prepare(UPSERT).bind(d, also, usage.in, usage.out, usd))
     const rs = await env.DB.batch(stmts)
     const row = rs[0]?.results?.[0] as { usd: number; alerted: string | null } | undefined
@@ -86,34 +146,32 @@ export async function record(env: Env, model: string, usage: Usage, also?: strin
   }
 }
 
-/** Why the warm-up does not make its next unit now, or null (warm.ts; checked before each unit, so a run ends at most one
- *  unit past a line). Every read by its key:
+/** Why the warm-up does not make its next unit now, or null (warm.ts; checked before each unit, and the lifetime cap again
+ *  before each call, paidCall). Every read by its key:
+ *    lifetime_cap the layer's lifetime total has reached anylang.json lifetimeUsd ($35, less the margin): permanent;
  *    daily_cap    the layer's spend today (readers and warm-up together) has reached the warm-up's share of the daily cap
  *                 (anylang.json warm.dailyUsd, never above dailyBudgetUsd), so readers keep the rest of the day's cap;
  *    monthly_cap  this month's model spend (limits.json, «اسأل» and the layer together) has reached the monthly budget less
- *                 warm.monthReserveUsd, kept for «اسأل»;
- *    warm_total   the warm-up's own running total has reached warm.totalUsd, its ceiling for the whole run;
+ *                 warm.monthReserveUsd ($50 less $10: a $40 line), so «اسأل» keeps its $10;
  *    no_table     migration 0019 is not applied. */
 export async function warmRefusal(env: Env): Promise<WarmRefusal | null> {
   const w = cfg.warm
   try {
     const spent = await spentToday(env)
     if (spent === null) return 'no_table'
+    if ((await lifetimeTotal(env)).usd + cfg.lifetimeMarginUsd >= cfg.lifetimeUsd) return 'lifetime_cap'
     if (spent >= Math.min(cfg.dailyBudgetUsd, w.dailyUsd)) return 'daily_cap'
     const month = await env.DB.prepare('SELECT tokens_in, tokens_out FROM usage_monthly WHERE month = ?').bind(riyadhMonth()).first<{ tokens_in: number; tokens_out: number }>()
     if (spentUsd(month?.tokens_in ?? 0, month?.tokens_out ?? 0) >= limits.monthlyBudgetUsd - w.monthReserveUsd) return 'monthly_cap'
-    if ((await warmTotal(env)).usd >= w.totalUsd) return 'warm_total'
     return null
   } catch {
     return 'no_table'
   }
 }
 
-/** The warm-up's running total (its row under the day WARM_TOTAL), read by its key. */
-export async function warmTotal(env: Env): Promise<{ usd: number; calls: number; tokens_in: number; tokens_out: number }> {
-  const row = await env.DB.prepare('SELECT usd, calls, tokens_in, tokens_out FROM spend_daily WHERE day = ? AND scope = ?')
-    .bind(WARM_TOTAL, WARM_SCOPE)
-    .first<{ usd: number; calls: number; tokens_in: number; tokens_out: number }>()
+/** The warm-up's own running total (its row under the day WARM_TOTAL), read by its key: part of the lifetime total. */
+export async function warmTotal(env: Env): Promise<Total> {
+  const row = await env.DB.prepare(TOTAL_SQL).bind(WARM_TOTAL, WARM_SCOPE).first<Total>()
   return row ?? { usd: 0, calls: 0, tokens_in: 0, tokens_out: 0 }
 }
 

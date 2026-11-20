@@ -17,7 +17,7 @@ import { handleAdmin } from '../src/admin'
 import { handleAnylang } from '../src/anylang/routes'
 import { chunksOf, PACK_FORMAT, richMasked, sealPack, SHORT_ITEMS, type ShortItem } from '../src/anylang/pack'
 import { contentUnit, handleWarm, meteredDb, sacredFree, uiUnit, warmCaller, warmReport, type Meter } from '../src/anylang/warm'
-import { record, warmRefusal, WARM_SCOPE } from '../src/anylang/spend'
+import { LIFE_SCOPE, record, warmRefusal, WARM_SCOPE } from '../src/anylang/spend'
 import { UI_PARTS, UI_ROWS, UI_VERSION } from '../src/anylang/ui'
 import { maskArabic, unmaskArabic } from '../src/anylang/text'
 import type { Reader, Run } from '../src/anylang/rich'
@@ -34,12 +34,13 @@ const LANG = LISTED_WORLD.find((l) => l.script === 'Latn')!.code
 const riyadhDay = () => new Date(Date.now() + 3 * 3600_000).toISOString().slice(0, 10)
 const riyadhMonth = () => riyadhDay().slice(0, 7)
 
-// ---- a D1 of node:sqlite with the usage tables and migrations 0019 and 0020; every statement's SQL recorded
+// ---- a D1 of node:sqlite with the usage tables and migrations 0019, 0020 and 0021; every statement's SQL recorded
 function envFor(opts: { noPacks?: boolean; noLayer?: boolean } = {}) {
   const db = new DatabaseSync(':memory:')
   db.exec('CREATE TABLE usage_daily (day TEXT, ip_hash TEXT, count INTEGER, PRIMARY KEY (day, ip_hash)); CREATE TABLE usage_monthly (month TEXT PRIMARY KEY, llm_calls INTEGER, tokens_in INTEGER, tokens_out INTEGER);')
   if (!opts.noLayer) db.exec(fs.readFileSync(path.join(ROOT, 'worker/migrations/0019_anylang.sql'), 'utf8'))
   if (!opts.noPacks) db.exec(fs.readFileSync(path.join(ROOT, 'worker/migrations/0020_anylang_packs.sql'), 'utf8'))
+  if (!opts.noPacks) db.exec(fs.readFileSync(path.join(ROOT, 'worker/migrations/0021_anylang_cap.sql'), 'utf8'))
   const sql: string[] = []
   const d1 = new SqliteD1(db)
   const prepare = d1.prepare.bind(d1)
@@ -109,21 +110,22 @@ describe('the short content (pack.ts SHORT_ITEMS): decision 143 (1), never the l
   })
 })
 
-describe('the warm-up’s money lines (anylang.json warm, spend.ts warmRefusal): decision 143 (3)', () => {
-  it('its share of the day never above the layer’s daily cap; its ceiling Talal’s «about $25», inside the month’s $50 less the reserve', () => {
+describe('the warm-up’s money lines (anylang.json warm, spend.ts warmRefusal): decision 143 (3), add211 §2', () => {
+  it('its share of the day never above the layer’s daily cap; its ceiling the layer’s lifetime $35 (its own $25 gone), inside the month’s $50 less the reserve', () => {
     expect(cfg.warm.dailyUsd).toBeGreaterThan(0)
     expect(cfg.warm.dailyUsd).toBeLessThanOrEqual(cfg.dailyBudgetUsd)
-    expect(cfg.warm.totalUsd).toBeLessThanOrEqual(25)
-    expect(cfg.warm.totalUsd).toBeLessThanOrEqual(limits.monthlyBudgetUsd - cfg.warm.monthReserveUsd)
+    expect('totalUsd' in cfg.warm).toBe(false)
+    expect(cfg.lifetimeUsd).toBe(35)
+    expect(cfg.lifetimeUsd).toBeLessThanOrEqual(limits.monthlyBudgetUsd - cfg.warm.monthReserveUsd)
     expect(cfg.dailyBudgetUsd).toBe(3)
     expect(limits.monthlyBudgetUsd).toBe(50)
   })
-  it('refused at its daily share, at the month’s budget less the reserve, at its own total, and before the migration; no model called', async () => {
+  it('refused at its daily share, at the month’s budget less the reserve, at the layer’s lifetime cap, and before the migration; no model called', async () => {
     const cases: [string, (db: DatabaseSync) => void][] = [
       ['daily_cap', (db) => db.prepare('INSERT INTO spend_daily (day, scope, usd) VALUES (?, ?, ?)').run(riyadhDay(), 'anylang', cfg.warm.dailyUsd)],
       // the month's tokens at the budget less the reserve (limits.json prices: input and output)
       ['monthly_cap', (db) => db.prepare('INSERT INTO usage_monthly (month, llm_calls, tokens_in, tokens_out) VALUES (?, 1, 0, ?)').run(riyadhMonth(), Math.ceil(((limits.monthlyBudgetUsd - cfg.warm.monthReserveUsd) * 1e6) / 1.2))],
-      ['warm_total', (db) => db.prepare('INSERT INTO spend_daily (day, scope, usd) VALUES (?, ?, ?)').run('total', WARM_SCOPE, cfg.warm.totalUsd)],
+      ['lifetime_cap', (db) => db.prepare('INSERT INTO spend_daily (day, scope, usd) VALUES (?, ?, ?)').run('total', LIFE_SCOPE, cfg.lifetimeUsd)],
     ]
     for (const [why, seed] of cases) {
       const { env, db, prompts } = envFor()

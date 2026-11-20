@@ -31,10 +31,9 @@ import { isWorldLang, supportOf, worldLang } from '../../../shared/world-langs'
 import { worldEnglish } from '../../../shared/world-names'
 import { carriesAyah } from './content'
 import { glossaryFor, translateReviewed } from './method2'
-import { runModel } from './models'
-import { itemsOf, translateContentMessages } from './prompts'
-import { dropPending, holdPending, record, refusal, takePending } from './spend'
-import { placeholders } from './text'
+import { refEnglish } from './ref'
+import { dropPending, holdPending, isLongText, refusal, takePending } from './spend'
+import { fnv, placeholders } from './text'
 
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } })
 
@@ -59,15 +58,8 @@ export type RichQuote =
   | { kind: 'human'; text: string; source: string; translator: string; lang: string }
   | { kind: 'arabic'; text: string; source: string; beside: { text: string; source: string; translator: string; lang: string; whole: boolean } }
 
-/** FNV-1a, 32 bits, over the UTF-16 code units (scripts/anylang/rich-build.mjs fnv: the same). */
-export function fnv(s: string): string {
-  let h = 0x811c9dc5
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i)
-    h = Math.imul(h, 0x01000193) >>> 0
-  }
-  return h.toString(16).padStart(8, '0')
-}
+/** FNV-1a (text.ts; kept importable from here). */
+export { fnv }
 
 type QuotedItem = { kind: string; text?: string; quotes?: { text: string }[] }
 const QUOTED = (quotedData as unknown as { entries: Record<string, Record<string, QuotedItem[] | string>> }).entries
@@ -231,14 +223,14 @@ export async function handleRich(request: Request, env: Env, url: URL, read: Rea
     return json({ ...head, status: 'failed' })
   }
   try {
-    const refused = await refusal(env, request, 'anytext')
+    // a name's full explanation is a long text: it waits for the warm-up's phases 1 and 2 (anylang.json onDemandLong)
+    const refused = await refusal(env, request, 'anytext', isLongText(kind, id))
     if (refused) return json({ ...head, status: 'capped', why: refused })
     const w = worldLang(lang)!
     const target = { code: w.code, english: worldEnglish(w.code), script: w.script }
-    // the reviewer's own English of the Arabic (its slots kept): the reference the back-translation must agree with
-    const ref = await runModel(env.AI, cfg.reviewModel, translateContentMessages({ code: 'en', english: 'English', script: 'Latn' }, [masked]))
-    await record(env, cfg.reviewModel, ref.usage)
-    const refEn = ref.ok ? itemsOf(ref.raw, 1)?.[0] ?? null : null
+    // the reviewer's own English of the Arabic (its slots kept): the reference the back-translation must agree with,
+    // kept for every language (ref.ts: read first, made and kept once; the warm-up's own references read here too)
+    const refEn = await refEnglish(env, kind, id, masked)
     if (!refEn || placeholders(refEn).join('|') !== want) return failed()
     const glossary = await glossaryFor(env, target)
     const r = await translateReviewed(env, target, 'content', [masked], [refEn], glossary)
