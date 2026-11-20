@@ -59634,13 +59634,13 @@
    "id": "quran:20:94",
    "ar": "ثم أخذ موسى بلحية هارون ورأسه يجرُّه إليه، فقال له هارون: يا ابن أمي لا تمسك بلحيتي ولا بشعر رأسي، إني خفتُ - إن تركتهم ولحقت بك - أن تقول: فرَّقت بين بني إسرائيل، ولم تحفظ وصيتي بحسن رعايتهم.",
    "sentences": [
-    "Kemudian Musa memegang janggut Harun dan kepalanya menariknya kepadanya, lalu Harun berkata kepadanya: wahai anak ibuku, janganlah engkau memegang janggutku dan jangan rambut kepalaku, sesungguhnya aku takut, jika aku meninggalkan mereka dan menyusul engkau, “bahawa engkau akan berkata kepadaku” [Taha 20:94, terjemahan makna Basmeih]: (farraqta bayna bani isra'ila walam) – Engkau telah memecah-belahkan kaum Bani Israil sesama sendiri, dan engkau – tidak memelihara wasiatku dengan menjaga mereka sebaiknya."
+    "Kemudian Musa memegang janggut Harun dan kepalanya menariknya kepadanya, lalu Harun berkata kepadanya: wahai anak ibuku, janganlah engkau memegang janggutku dan jangan rambut kepalaku, sesungguhnya aku takut, jika aku meninggalkan mereka dan menyusul engkau, “bahawa engkau akan berkata kepadaku” [Taha 20:94, terjemahan makna Basmeih]: “Engkau telah memecah-belahkan” [Taha 20:94, terjemahan makna Basmeih] (bayna bani isra'ila), dan engkau tidak memelihara wasiatku dengan menjaga mereka sebaiknya."
    ],
-   "text": "Kemudian Musa memegang janggut Harun dan kepalanya menariknya kepadanya, lalu Harun berkata kepadanya: wahai anak ibuku, janganlah engkau memegang janggutku dan jangan rambut kepalaku, sesungguhnya aku takut, jika aku meninggalkan mereka dan menyusul engkau, “bahawa engkau akan berkata kepadaku” [Taha 20:94, terjemahan makna Basmeih]: (farraqta bayna bani isra'ila walam) – Engkau telah memecah-belahkan kaum Bani Israil sesama sendiri, dan engkau – tidak memelihara wasiatku dengan menjaga mereka sebaiknya.",
+   "text": "Kemudian Musa memegang janggut Harun dan kepalanya menariknya kepadanya, lalu Harun berkata kepadanya: wahai anak ibuku, janganlah engkau memegang janggutku dan jangan rambut kepalaku, sesungguhnya aku takut, jika aku meninggalkan mereka dan menyusul engkau, “bahawa engkau akan berkata kepadaku” [Taha 20:94, terjemahan makna Basmeih]: “Engkau telah memecah-belahkan” [Taha 20:94, terjemahan makna Basmeih] (bayna bani isra'ila), dan engkau tidak memelihara wasiatku dengan menjaga mereka sebaiknya.",
    "backSentences": [
-    "Then Musa took hold of Harun's beard and head, pulling him to him, and Harun said to him: son of my mother, do not seize my beard or the hair of my head; I feared, if I left them and joined you, “that you would say to me” [Taha 20:94, translation of the meaning, Basmeih]: (farraqta bayna bani isra'ila walam) – You have divided the Children of Israel among themselves, and you – did not keep my charge by caring for them well."
+    "Then Musa took hold of Harun's beard and head, pulling him to him, and Harun said to him: son of my mother, do not seize my beard or the hair of my head; I feared, if I left them and joined you, “that you would say to me” [Taha 20:94, translation of the meaning, Basmeih]: “You have divided” [Taha 20:94, translation of the meaning, Basmeih] (bayna bani isra'ila), and you did not keep my charge by caring for them well."
    ],
-   "backTranslation": "Then Musa took hold of Harun's beard and head, pulling him to him, and Harun said to him: son of my mother, do not seize my beard or the hair of my head; I feared, if I left them and joined you, “that you would say to me” [Taha 20:94, translation of the meaning, Basmeih]: (farraqta bayna bani isra'ila walam) – You have divided the Children of Israel among themselves, and you – did not keep my charge by caring for them well.",
+   "backTranslation": "Then Musa took hold of Harun's beard and head, pulling him to him, and Harun said to him: son of my mother, do not seize my beard or the hair of my head; I feared, if I left them and joined you, “that you would say to me” [Taha 20:94, translation of the meaning, Basmeih]: “You have divided” [Taha 20:94, translation of the meaning, Basmeih] (bayna bani isra'ila), and you did not keep my charge by caring for them well.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -59651,7 +59651,7 @@
    "partialQuotes": [
     {
      "ref": "20:94",
-     "ar": "فرَّقت بين بني إسرائيل، ولم"
+     "ar": "بين بني إسرائيل"
     }
    ],
    "humanQuotes": [
@@ -59664,6 +59664,17 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "bahawa engkau akan berkata kepadaku",
      "ar": "أَن تَقُولَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "20:94",
+     "sura": 20,
+     "aya": 94,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Engkau telah memecah-belahkan",
+     "ar": "فَرَّقْتَ",
      "span": true
     }
    ]
@@ -72714,20 +72725,20 @@
    "id": "quran:26:63",
    "ar": "فأوحينا إلى موسى أن اضرب بعصاك البحر، فضرب، فانفلق البحر إلى اثني عشر طريقًا بعدد قبائل بني إسرائيل، فكانت كل قطعة انفصلت من البحر كالجبل العظيم.",
    "sentences": [
-    "“Lalu Kami wahyukan kepada Nabi Musa” [asy-Syu'ara' 26:63, terjemahan makna Basmeih]: (ani drib bi'asaka l-bahra) – pukullah laut itu dengan tongkatmu –, lalu dia memukulnya, maka laut terbelah menjadi dua belas jalan menurut bilangan suku Bani Israil, lalu setiap bahagian yang terpisah daripada laut itu seperti gunung yang besar."
+    "“Lalu Kami wahyukan kepada Nabi Musa” [asy-Syu'ara' 26:63, terjemahan makna Basmeih]: (ani drib) “laut itu dengan tongkatmu” [asy-Syu'ara' 26:63, terjemahan makna Basmeih], lalu dia memukulnya, maka laut terbelah menjadi dua belas jalan menurut bilangan suku Bani Israil, lalu setiap bahagian yang terpisah daripada laut itu seperti gunung yang besar."
    ],
-   "text": "“Lalu Kami wahyukan kepada Nabi Musa” [asy-Syu'ara' 26:63, terjemahan makna Basmeih]: (ani drib bi'asaka l-bahra) – pukullah laut itu dengan tongkatmu –, lalu dia memukulnya, maka laut terbelah menjadi dua belas jalan menurut bilangan suku Bani Israil, lalu setiap bahagian yang terpisah daripada laut itu seperti gunung yang besar.",
+   "text": "“Lalu Kami wahyukan kepada Nabi Musa” [asy-Syu'ara' 26:63, terjemahan makna Basmeih]: (ani drib) “laut itu dengan tongkatmu” [asy-Syu'ara' 26:63, terjemahan makna Basmeih], lalu dia memukulnya, maka laut terbelah menjadi dua belas jalan menurut bilangan suku Bani Israil, lalu setiap bahagian yang terpisah daripada laut itu seperti gunung yang besar.",
    "backSentences": [
-    "“Then We revealed to the Prophet Musa” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih]: (ani drib bi'asaka l-bahra) – strike the sea with your staff –, and he struck, and the sea split into twelve paths according to the number of the tribes of the Children of Israel, and every portion that separated from the sea was like a huge mountain."
+    "“Then We revealed to the Prophet Musa” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih]: (ani drib) “the sea with your staff” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih], and he struck, and the sea split into twelve paths according to the number of the tribes of the Children of Israel, and every portion that separated from the sea was like a huge mountain."
    ],
-   "backTranslation": "“Then We revealed to the Prophet Musa” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih]: (ani drib bi'asaka l-bahra) – strike the sea with your staff –, and he struck, and the sea split into twelve paths according to the number of the tribes of the Children of Israel, and every portion that separated from the sea was like a huge mountain.",
+   "backTranslation": "“Then We revealed to the Prophet Musa” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih]: (ani drib) “the sea with your staff” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih], and he struck, and the sea split into twelve paths according to the number of the tribes of the Children of Israel, and every portion that separated from the sea was like a huge mountain.",
    "glossaryTerms": [
     "m.musa"
    ],
    "partialQuotes": [
     {
      "ref": "26:63",
-     "ar": "أن اضرب بعصاك البحر"
+     "ar": "أن اضرب"
     }
    ],
    "mark": "machine",
@@ -72744,6 +72755,17 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Lalu Kami wahyukan kepada Nabi Musa",
      "ar": "فَأَوْحَيْنَا إِلَىٰ مُوسَىٰ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:63",
+     "sura": 26,
+     "aya": 63,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "laut itu dengan tongkatmu",
+     "ar": "بِّعَصَاكَ الْبَحْرَ",
      "span": true
     }
    ]
@@ -111105,13 +111127,13 @@
    "id": "quran:45:10",
    "ar": "مِن أمام هؤلاء المستهزئين بآيات الله جهنم، ولا يغني عنهم ما كسبوا شيئًا من المال والولد، ولا آلهتُهم التي عبدوها مِن دون الله، ولهم عذاب عظيم مؤلم.",
    "sentences": [
-    "Di hadapan orang-orang yang memperolok-olokkan ayat-ayat Allah ini “ada neraka Jahannam (yang disediakan untuk mereka), dan apa jua yang mereka usahakan, tidak dapat” [al-Jathiyah 45:10, terjemahan makna Basmeih] menyelamatkan mereka sedikit pun, iaitu daripada harta dan anak, tidak juga tuhan-tuhan mereka yang mereka sembah selain Allah, dan bagi mereka azab yang besar lagi pedih."
+    "Di hadapan orang-orang yang memperolok-olokkan ayat-ayat Allah ini “ada neraka Jahannam (yang disediakan untuk mereka)” [al-Jathiyah 45:10, terjemahan makna Basmeih], (wala yughni 'anhum) “apa jua yang mereka usahakan” [al-Jathiyah 45:10, terjemahan makna Basmeih] sedikit pun, iaitu daripada harta dan anak, tidak juga tuhan-tuhan mereka yang mereka sembah selain Allah, dan bagi mereka azab yang besar lagi pedih."
    ],
-   "text": "Di hadapan orang-orang yang memperolok-olokkan ayat-ayat Allah ini “ada neraka Jahannam (yang disediakan untuk mereka), dan apa jua yang mereka usahakan, tidak dapat” [al-Jathiyah 45:10, terjemahan makna Basmeih] menyelamatkan mereka sedikit pun, iaitu daripada harta dan anak, tidak juga tuhan-tuhan mereka yang mereka sembah selain Allah, dan bagi mereka azab yang besar lagi pedih.",
+   "text": "Di hadapan orang-orang yang memperolok-olokkan ayat-ayat Allah ini “ada neraka Jahannam (yang disediakan untuk mereka)” [al-Jathiyah 45:10, terjemahan makna Basmeih], (wala yughni 'anhum) “apa jua yang mereka usahakan” [al-Jathiyah 45:10, terjemahan makna Basmeih] sedikit pun, iaitu daripada harta dan anak, tidak juga tuhan-tuhan mereka yang mereka sembah selain Allah, dan bagi mereka azab yang besar lagi pedih.",
    "backSentences": [
-    "Before these mockers of Allah's ayat “is the Fire of Jahannam (prepared for them), and whatever they earned cannot” [al-Jathiyah 45:10, translation of the meaning, Basmeih] save them at all, of wealth and children, nor do their gods that they worshipped besides Allah, and for them is a great, painful punishment."
+    "Before these mockers of Allah's ayat “is the Fire of Jahannam (prepared for them)” [al-Jathiyah 45:10, translation of the meaning, Basmeih], (wala yughni 'anhum) “whatever they earned” [al-Jathiyah 45:10, translation of the meaning, Basmeih] at all, of wealth and children, nor do their gods that they worshipped besides Allah, and for them is a great, painful punishment."
    ],
-   "backTranslation": "Before these mockers of Allah's ayat “is the Fire of Jahannam (prepared for them), and whatever they earned cannot” [al-Jathiyah 45:10, translation of the meaning, Basmeih] save them at all, of wealth and children, nor do their gods that they worshipped besides Allah, and for them is a great, painful punishment.",
+   "backTranslation": "Before these mockers of Allah's ayat “is the Fire of Jahannam (prepared for them)” [al-Jathiyah 45:10, translation of the meaning, Basmeih], (wala yughni 'anhum) “whatever they earned” [al-Jathiyah 45:10, translation of the meaning, Basmeih] at all, of wealth and children, nor do their gods that they worshipped besides Allah, and for them is a great, painful punishment.",
    "glossaryTerms": [
     "m.allah",
     "m.jahannam"
@@ -111128,9 +111150,26 @@
      "aya": 10,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "ada neraka Jahannam (yang disediakan untuk mereka), dan apa jua yang mereka usahakan, tidak dapat",
-     "ar": "جَهَنَّمُ ۖ وَلَا يُغْنِي عَنْهُم مَّا كَسَبُوا",
+     "text": "ada neraka Jahannam (yang disediakan untuk mereka)",
+     "ar": "جَهَنَّمُ",
      "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "45:10",
+     "sura": 45,
+     "aya": 10,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "apa jua yang mereka usahakan",
+     "ar": "مَّا كَسَبُوا",
+     "span": true
+    }
+   ],
+   "partialQuotes": [
+    {
+     "ref": "45:10",
+     "ar": "ولا يغني عنهم"
     }
    ]
   },
