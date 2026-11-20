@@ -223,14 +223,15 @@ export function CardButton({ mode, className, children, label, testId, part = 'w
   const head = mode === 'head'
   if (mode === 'preview')
     return (
-      <div className={`wc ${className}`} data-testid={testId}>
+      <div className={`wc yd-kc ${className}`} data-testid={testId}>
         {children}
       </div>
     )
   return (
     <button
       type="button"
-      className={`wc ${className}${head ? ' is-top' : ''}${part === 'top' ? ' is-part-top' : ''}`}
+      // `yd-kc`: still the frame's header for «يومك»'s own code and tests (its long press, its focus, its 44 px)
+      className={`wc yd-kc ${className}${head ? ' is-top' : ''}${part === 'top' ? ' is-part-top' : ''}`}
       aria-expanded={head}
       aria-controls={view?.controls}
       aria-label={label}

@@ -36,6 +36,21 @@
 button.wc {
   cursor: pointer;
 }
+/* the header of «يومك»'s frame keeps the compact card's class (yourday/Card.tsx): none of its box here */
+.wc.yd-kc,
+.v2-home .wc.yd-kc {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  align-items: normal;
+  border: 0;
+  border-radius: 28px;
+}
+.wc.yd-kc.is-top,
+.v2-home .wc.yd-kc.is-top {
+  border-radius: 28px 28px 0 0;
+  box-shadow: 0 1px 2px rgba(60, 40, 10, 0.18);
+}
 /* The inset frame: 1 px, #a77f33 at 0.6, inset 6. */
 .wc::after {
   content: '';
@@ -58,7 +73,8 @@ button.wc {
   border-radius: 28px 28px 0 0;
   box-shadow: 0 1px 2px rgba(60, 40, 10, 0.18);
 }
-.wc.is-top::after {
+.wc.is-top::after,
+.v2-home .wc.yd-kc.is-top::after {
   inset: 6px 6px 0;
   border-bottom: 0;
   border-radius: 22px 22px 0 0;
@@ -458,10 +474,12 @@ button.wc {
 }
 
 /* ── the text cards (آية اليوم، حديث اليوم، من أقوال السلف) ── */
-.wc-text {
+.wc-text,
+.v2-home .wc.yd-kc.wc-text {
   padding: 22px 26px 14px;
 }
-.wc-text.is-top {
+.wc-text.is-top,
+.v2-home .wc.yd-kc.wc-text.is-top {
   padding-bottom: 6px;
 }
 .wc-text.is-top .wc-row {
