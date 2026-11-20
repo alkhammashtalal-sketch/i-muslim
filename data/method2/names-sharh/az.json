@@ -8723,7 +8723,6 @@
        "span": true
       }
      ],
-     "back": "Al-Khabir Al-Alim is the One whose knowledge has encompassed the outward and the inward, secrets and the open, the necessary, the impossible and the possible, the upper and the lower world, the past, present and future: of things, «nothing is hidden from Allah»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -8750,12 +8749,16 @@
        "span": true
       }
      ],
-     "back": "«He is Subtle (compassionate toward His servants). (Of everything) Aware» - whose knowledge and awareness are so subtle that they have grasped secrets, inner thoughts and hidden things",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null
+     "reviewer": null,
+     "review": {
+      "status": "fail",
+      "reviewer": "drafter Sonnet 5.5",
+      "reason": "6:103 az span carries the translator bracket (qullarına qarşı şəfqətlidir), which adds a claim; no shorter contiguous span says both Latif and Khabir"
+     }
     },
     {
      "id": "name-32.easy.0",
@@ -8794,7 +8797,6 @@
        }
       ]
      },
-     "back": "Al-Khabir knows the outward and the hidden, the past, present and future, «nothing is hidden from Allah».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -8822,7 +8824,6 @@
       "tr": "Məxluqu yaradıb onu möhkəm və gözəl edən kəs onu necə bilməsin?",
       "quotes": []
      },
-     "back": "How could the One who created creation and made it firm not know what He created?",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -8850,7 +8851,6 @@
       "tr": "Məxluqatın elmləri genişliyinə və müxtəlifliyinə baxmayaraq Allahın elminə nisbət edildikdə yox olur və əriyib gedir",
       "quotes": []
      },
-     "back": "All of people's knowledge, when measured against Allah's knowledge, becomes nothing.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -8867,17 +8867,17 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "O elə Odur ki - «bilmədiklərinizi sizə öyrədən» - və onları əvvəllər gücləri çatmayan şeylərə qadir etdi.",
+     "tr": "Odur ki, ayənin sözləri ilə desək, «sizə bilmədiklərinizi necə öyrədibsə», və onları əvvəllər gücləri çatmayan şeylərə qadir etdi.",
      "quotes": [
       {
        "kind": "human",
-       "text": "bilmədiklərinizi sizə öyrədən",
-       "source": "quran:2:151",
+       "text": "sizə bilmədiklərinizi necə öyrədibsə",
+       "source": "quran:2:239",
        "translator": "Ali Khan Musayev (QuranEnc azeri_musayev 1.0.4)",
        "span": true
       }
      ],
-     "back": "He is the One - «who taught you what you did not know» - and enabled them to do what they were not able to do before.",
+     "back": "He is the One who, in the ayah's words, «as He taught you what you did not know», and enabled them to do what they were not able to do before.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -8896,7 +8896,6 @@
      "url": "https://shamela.ws/book/10090/62#p3",
      "tr": "Özünə nəsihət edən mömin üçün Allahın adlarını, sifətlərini və təqdisini tanımaq üçün gücü çatan qədər səy göstərməsi, bu məsələni özü üçün ən mühüm məsələ etməsi gərəkdir",
      "quotes": [],
-     "back": "The believer who is sincere to himself should spend all he is able in knowing Allah's names, attributes and sanctity, and make this question the most important of questions for himself",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -8915,7 +8914,6 @@
      "url": "https://shamela.ws/book/10090/62#p2",
      "tr": "Məsul olanların halını onları yaratdığı vaxtdan, onları öldürdükdən sonra və dirildəndən sonra bilir; elmi onların bütün əməllərini - xeyirlərini və şərlərini - əhatə etmişdir",
      "quotes": [],
-     "back": "He knows the conditions of those held responsible from when He created them, after He makes them die and after He gives them life; His knowledge has encompassed all their deeds, good and evil",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
