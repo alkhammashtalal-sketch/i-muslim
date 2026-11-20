@@ -1911,6 +1911,15 @@
    "render": "イブン・カスィール",
    "back": "Ibn Kathir",
    "how": "transliteration"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "シャイフ・アル＝イスラーム",
+   "back": "Shaykh al-Islam",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added by the independent Opus review of the names sharh (ja, 2026-11-20): card 98 (98.meaning.1) names him and the draft wrote «シャイフ・アル＝イスラーム» with no glossary entry; keyed «name.» so the person check reads it, as in fa, it and zh"
   }
  },
  "templates": {
