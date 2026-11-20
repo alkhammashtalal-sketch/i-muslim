@@ -159,15 +159,15 @@ button.wc {
 .wc-namesky .wc-skyline {
   margin-inline: auto;
 }
-/* The later-page header (sky 66 × s at the widget's scale, 80 px on the board): the title and its line centred, the
- * stars kept off their middle 60 %. */
+/* The later-page header (80 px on the board, tools/build.py line_sky; it grows with the reader's text): the title and
+ * its line centred, the stars kept off their middle 60 %. */
 .wc-linesky {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 2px;
-  min-height: calc(66px * var(--s) + 18px);
+  min-height: 5rem;
   padding: 10px 64px;
 }
 
