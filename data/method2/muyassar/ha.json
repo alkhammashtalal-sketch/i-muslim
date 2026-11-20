@@ -10,6 +10,1261 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:26:1",
+   "ar": "(طسم) سبق الكلام على الحروف المقطعة في أول سورة البقرة.",
+   "sentences": [
+    "(Ta Sin Mim) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Ta Sin Mim) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Ta Sin Mim) The discussion of the disjointed letters has preceded at the beginning of Surat al-Baqarah."
+   ],
+   "backTranslation": "(Ta Sin Mim) The discussion of the disjointed letters has preceded at the beginning of Surat al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:2",
+   "ar": "هذه آيات القرآن الموضِّح لكل شيء الفاصل بين الهدى والضلال.",
+   "sentences": [
+    "Waɗannan ãyõyin Alƙur'ãni ne mai bayyana kõme, mai rarrabẽwa tsakanin shiriya da ɓata."
+   ],
+   "text": "Waɗannan ãyõyin Alƙur'ãni ne mai bayyana kõme, mai rarrabẽwa tsakanin shiriya da ɓata.",
+   "backSentences": [
+    "These are the verses of the Quran, which makes everything clear, which separates guidance from error."
+   ],
+   "backTranslation": "These are the verses of the Quran, which makes everything clear, which separates guidance from error.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:4",
+   "ar": "إن نشأ ننزل على المكذبين من قومك من السماء معجزة مخوِّفة لهم تلجئهم إلى الإيمان، فتصير أعناقهم خاضعة ذليلة، ولكننا لم نشأ ذلك؛ فإن الإيمان النافع هو الإيمان بالغيب اختيارًا.",
+   "sentences": [
+    "Idan Mun so, zã Mu saukar wa mãsu ƙaryatãwa daga mutãnenka, daga sama, mu'ujiza mai tsõratarwa wadda zã ta tilasta musu zuwa ga ĩmãni, sai wuyõyinsu su zama mãsu ƙasƙantar da kai, mãsu wulãkanta, amma bã Mu son haka;",
+    "dõmin ĩmãnin da yake yin amfãni shi ne ĩmãni da gaibi da zãɓi."
+   ],
+   "text": "Idan Mun so, zã Mu saukar wa mãsu ƙaryatãwa daga mutãnenka, daga sama, mu'ujiza mai tsõratarwa wadda zã ta tilasta musu zuwa ga ĩmãni, sai wuyõyinsu su zama mãsu ƙasƙantar da kai, mãsu wulãkanta, amma bã Mu son haka; dõmin ĩmãnin da yake yin amfãni shi ne ĩmãni da gaibi da zãɓi.",
+   "backSentences": [
+    "If We wished, We would send down upon the deniers from among your people, from the sky, a frightening miracle that would compel them to faith, so their necks would become submissive, humbled, but We do not want that;",
+    "for the faith that benefits is faith in the unseen by choice."
+   ],
+   "backTranslation": "If We wished, We would send down upon the deniers from among your people, from the sky, a frightening miracle that would compel them to faith, so their necks would become submissive, humbled, but We do not want that; for the faith that benefits is faith in the unseen by choice.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:5",
+   "ar": "وما يجيء هؤلاء المشركين المكذبين مِن ذِكْرٍ من الرحمن مُحْدَث إنزاله، شيئًا بعد شيء، يأمرهم وينهاهم، ويذكرهم بالدين الحق إلا أعرضوا عنه، ولم يقبلوه.",
+   "sentences": [
+    "Kuma wata tunãtarwa daga Mai rahama, wadda ake saukar da ita sãbuwa, kaɗan bãyan kaɗan, tanã umurtar su kuma tanã hana su, kuma tanã tunãtar da su addinin gaskiya, ba ta jẽ wa waɗannan mushirikai mãsu ƙaryatãwa ba fãce sun yi bijirẽwa daga gare ta kuma ba su karɓe ta ba."
+   ],
+   "text": "Kuma wata tunãtarwa daga Mai rahama, wadda ake saukar da ita sãbuwa, kaɗan bãyan kaɗan, tanã umurtar su kuma tanã hana su, kuma tanã tunãtar da su addinin gaskiya, ba ta jẽ wa waɗannan mushirikai mãsu ƙaryatãwa ba fãce sun yi bijirẽwa daga gare ta kuma ba su karɓe ta ba.",
+   "backSentences": [
+    "And no reminder from the Most Merciful, sent down anew, little by little, commanding them and forbidding them and reminding them of the true religion, comes to these deniers among the polytheists except that they turned away from it and did not accept it."
+   ],
+   "backTranslation": "And no reminder from the Most Merciful, sent down anew, little by little, commanding them and forbidding them and reminding them of the true religion, comes to these deniers among the polytheists except that they turned away from it and did not accept it.",
+   "glossaryTerms": [
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:6",
+   "ar": "فقد كذَّبوا بالقرآن واستهزؤوا به، فسيأتيهم أخبار الأمر الذي كانوا يستهزئون به ويسخرون منه، وسيحلُّ بهم العذاب جزاء تمردهم على ربهم.",
+   "sentences": [
+    "To, lalle sun ƙaryata Alƙur'ãni kuma suka yi izgili da shi, sai lãbarin al'amarin da suka kasance sunã yi masa izgili da ba'a zã ya jẽ musu, kuma azãba zã ta sauka a kansu a matsayin sãkamakon tsaurin kansu ga Ubangijinsu."
+   ],
+   "text": "To, lalle sun ƙaryata Alƙur'ãni kuma suka yi izgili da shi, sai lãbarin al'amarin da suka kasance sunã yi masa izgili da ba'a zã ya jẽ musu, kuma azãba zã ta sauka a kansu a matsayin sãkamakon tsaurin kansu ga Ubangijinsu.",
+   "backSentences": [
+    "So indeed they denied the Quran and mocked it, so the news of the matter they used to mock and ridicule will come to them, and the punishment will befall them as recompense for their stubbornness against their Lord."
+   ],
+   "backTranslation": "So indeed they denied the Quran and mocked it, so the news of the matter they used to mock and ridicule will come to them, and the punishment will befall them as recompense for their stubbornness against their Lord.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:7",
+   "ar": "أكذبوا ولم ينظروا إلى الأرض التي أنبتنا فيها من كل نوع حسن نافع من النبات، لا يقدر على إنباته إلا رب العالمين؟ إن في إخراج النبات من الأرض لَدلالة واضحة على كمال قدرة الله، وما كان أكثر القوم مؤمنين. وإن ربك لهو العزيز على كل مخلوق، الرحيم الذي وسعت رحمته كل شيء.",
+   "sentences": [
+    "Shin, sun ƙaryata kuma ba su dũba zuwa ga ƙasa ba wadda Muka tsirar a cikinta daga kõwane nau'i mai kyau mai amfãni na tsirrai, bãbu mai iya tsirar da shi fãce Ubangijin halittu?",
+    "Lalle a cikin fitar da tsirrai daga ƙasa haƙĩƙa akwai dalĩli bayyananne a kan cikar ikon Allah, kuma mafi yawan mutãnen bã su kasance mũminai ba.",
+    "Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi a kan kõwace halitta, Mai jin ƙai wanda rahamarSa ta yalwata ga dukan kõme."
+   ],
+   "text": "Shin, sun ƙaryata kuma ba su dũba zuwa ga ƙasa ba wadda Muka tsirar a cikinta daga kõwane nau'i mai kyau mai amfãni na tsirrai, bãbu mai iya tsirar da shi fãce Ubangijin halittu? Lalle a cikin fitar da tsirrai daga ƙasa haƙĩƙa akwai dalĩli bayyananne a kan cikar ikon Allah, kuma mafi yawan mutãnen bã su kasance mũminai ba. Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi a kan kõwace halitta, Mai jin ƙai wanda rahamarSa ta yalwata ga dukan kõme.",
+   "backSentences": [
+    "Did they deny, and not look at the earth in which We caused to grow of every good, beneficial kind of plant, none able to make it grow except the Lord of the worlds?",
+    "Indeed in the bringing forth of plants from the earth there is a clear sign of the perfection of Allah's power, and most of the people were not believers.",
+    "And indeed your Lord truly is the Almighty over every creature, the Merciful Whose mercy has encompassed everything."
+   ],
+   "backTranslation": "Did they deny, and not look at the earth in which We caused to grow of every good, beneficial kind of plant, none able to make it grow except the Lord of the worlds? Indeed in the bringing forth of plants from the earth there is a clear sign of the perfection of Allah's power, and most of the people were not believers. And indeed your Lord truly is the Almighty over every creature, the Merciful Whose mercy has encompassed everything.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:8",
+   "ar": "أكذبوا ولم ينظروا إلى الأرض التي أنبتنا فيها من كل نوع حسن نافع من النبات، لا يقدر على إنباته إلا رب العالمين؟ إن في إخراج النبات من الأرض لَدلالة واضحة على كمال قدرة الله، وما كان أكثر القوم مؤمنين. وإن ربك لهو العزيز على كل مخلوق، الرحيم الذي وسعت رحمته كل شيء.",
+   "sentences": [
+    "Shin, sun ƙaryata kuma ba su dũba zuwa ga ƙasa ba wadda Muka tsirar a cikinta daga kõwane nau'i mai kyau mai amfãni na tsirrai, bãbu mai iya tsirar da shi fãce Ubangijin halittu?",
+    "Lalle a cikin fitar da tsirrai daga ƙasa haƙĩƙa akwai dalĩli bayyananne a kan cikar ikon Allah, kuma mafi yawan mutãnen bã su kasance mũminai ba.",
+    "Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi a kan kõwace halitta, Mai jin ƙai wanda rahamarSa ta yalwata ga dukan kõme."
+   ],
+   "text": "Shin, sun ƙaryata kuma ba su dũba zuwa ga ƙasa ba wadda Muka tsirar a cikinta daga kõwane nau'i mai kyau mai amfãni na tsirrai, bãbu mai iya tsirar da shi fãce Ubangijin halittu? Lalle a cikin fitar da tsirrai daga ƙasa haƙĩƙa akwai dalĩli bayyananne a kan cikar ikon Allah, kuma mafi yawan mutãnen bã su kasance mũminai ba. Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi a kan kõwace halitta, Mai jin ƙai wanda rahamarSa ta yalwata ga dukan kõme.",
+   "backSentences": [
+    "Did they deny, and not look at the earth in which We caused to grow of every good, beneficial kind of plant, none able to make it grow except the Lord of the worlds?",
+    "Indeed in the bringing forth of plants from the earth there is a clear sign of the perfection of Allah's power, and most of the people were not believers.",
+    "And indeed your Lord truly is the Almighty over every creature, the Merciful Whose mercy has encompassed everything."
+   ],
+   "backTranslation": "Did they deny, and not look at the earth in which We caused to grow of every good, beneficial kind of plant, none able to make it grow except the Lord of the worlds? Indeed in the bringing forth of plants from the earth there is a clear sign of the perfection of Allah's power, and most of the people were not believers. And indeed your Lord truly is the Almighty over every creature, the Merciful Whose mercy has encompassed everything.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:9",
+   "ar": "أكذبوا ولم ينظروا إلى الأرض التي أنبتنا فيها من كل نوع حسن نافع من النبات، لا يقدر على إنباته إلا رب العالمين؟ إن في إخراج النبات من الأرض لَدلالة واضحة على كمال قدرة الله، وما كان أكثر القوم مؤمنين. وإن ربك لهو العزيز على كل مخلوق، الرحيم الذي وسعت رحمته كل شيء.",
+   "sentences": [
+    "Shin, sun ƙaryata kuma ba su dũba zuwa ga ƙasa ba wadda Muka tsirar a cikinta daga kõwane nau'i mai kyau mai amfãni na tsirrai, bãbu mai iya tsirar da shi fãce Ubangijin halittu?",
+    "Lalle a cikin fitar da tsirrai daga ƙasa haƙĩƙa akwai dalĩli bayyananne a kan cikar ikon Allah, kuma mafi yawan mutãnen bã su kasance mũminai ba.",
+    "Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi a kan kõwace halitta, Mai jin ƙai wanda rahamarSa ta yalwata ga dukan kõme."
+   ],
+   "text": "Shin, sun ƙaryata kuma ba su dũba zuwa ga ƙasa ba wadda Muka tsirar a cikinta daga kõwane nau'i mai kyau mai amfãni na tsirrai, bãbu mai iya tsirar da shi fãce Ubangijin halittu? Lalle a cikin fitar da tsirrai daga ƙasa haƙĩƙa akwai dalĩli bayyananne a kan cikar ikon Allah, kuma mafi yawan mutãnen bã su kasance mũminai ba. Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi a kan kõwace halitta, Mai jin ƙai wanda rahamarSa ta yalwata ga dukan kõme.",
+   "backSentences": [
+    "Did they deny, and not look at the earth in which We caused to grow of every good, beneficial kind of plant, none able to make it grow except the Lord of the worlds?",
+    "Indeed in the bringing forth of plants from the earth there is a clear sign of the perfection of Allah's power, and most of the people were not believers.",
+    "And indeed your Lord truly is the Almighty over every creature, the Merciful Whose mercy has encompassed everything."
+   ],
+   "backTranslation": "Did they deny, and not look at the earth in which We caused to grow of every good, beneficial kind of plant, none able to make it grow except the Lord of the worlds? Indeed in the bringing forth of plants from the earth there is a clear sign of the perfection of Allah's power, and most of the people were not believers. And indeed your Lord truly is the Almighty over every creature, the Merciful Whose mercy has encompassed everything.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:10",
+   "ar": "واذكر - أيها الرسول - لقومك إذ نادى ربك موسى: أن ائت القوم الظالمين، قوم فرعون، وقل لهم: ألا يخافون عقاب الله تعالى، ويتركون ما هم عليه من الكفر والضلال؟",
+   "sentences": [
+    "Kuma ka ambata – yã kai Manzo – ga mutãnenka “Kuma a lõkacin da Ubangijinka Ya kirãyi Mũsã, \"Ka je wa mutãnen nan azzãlumai.” [Sũrar Ash-Shu'ara 26:10, ma'anar Alƙur'ãni ta Gummi] – mutãnen Fir'auna –, kuma ka ce musu: Shin, bã zã su ji tsõron azãbar Allah, Maɗaukaki, kuma su bar abin da suke a kansa na kãfirci da ɓata?"
+   ],
+   "text": "Kuma ka ambata – yã kai Manzo – ga mutãnenka “Kuma a lõkacin da Ubangijinka Ya kirãyi Mũsã, \"Ka je wa mutãnen nan azzãlumai.” [Sũrar Ash-Shu'ara 26:10, ma'anar Alƙur'ãni ta Gummi] – mutãnen Fir'auna –, kuma ka ce musu: Shin, bã zã su ji tsõron azãbar Allah, Maɗaukaki, kuma su bar abin da suke a kansa na kãfirci da ɓata?",
+   "backSentences": [
+    "And mention – O Messenger – to your people “And when your Lord called Musa, \"Go to these wrongdoing people.” [Ash-Shu'ara 26:10, Gummi's translation of the meanings] – the people of Pharaoh –, and say to them: Will they not fear the punishment of Allah, the Exalted, and leave what they are upon of disbelief and error?"
+   ],
+   "backTranslation": "And mention – O Messenger – to your people “And when your Lord called Musa, \"Go to these wrongdoing people.” [Ash-Shu'ara 26:10, Gummi's translation of the meanings] – the people of Pharaoh –, and say to them: Will they not fear the punishment of Allah, the Exalted, and leave what they are upon of disbelief and error?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:10",
+     "sura": 26,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma a lõkacin da Ubangijinka Ya kirãyi Mũsã, \"Ka je wa mutãnen nan azzãlumai.",
+     "ar": "وَإِذْ نَادَىٰ رَبُّكَ مُوسَىٰ أَنِ ائْتِ الْقَوْمَ الظَّالِمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:11",
+   "ar": "واذكر - أيها الرسول - لقومك إذ نادى ربك موسى: أن ائت القوم الظالمين، قوم فرعون، وقل لهم: ألا يخافون عقاب الله تعالى، ويتركون ما هم عليه من الكفر والضلال؟",
+   "sentences": [
+    "Kuma ka ambata – yã kai Manzo – ga mutãnenka “Kuma a lõkacin da Ubangijinka Ya kirãyi Mũsã, \"Ka je wa mutãnen nan azzãlumai.” [Sũrar Ash-Shu'ara 26:10, ma'anar Alƙur'ãni ta Gummi] – mutãnen Fir'auna –, kuma ka ce musu: Shin, bã zã su ji tsõron azãbar Allah, Maɗaukaki, kuma su bar abin da suke a kansa na kãfirci da ɓata?"
+   ],
+   "text": "Kuma ka ambata – yã kai Manzo – ga mutãnenka “Kuma a lõkacin da Ubangijinka Ya kirãyi Mũsã, \"Ka je wa mutãnen nan azzãlumai.” [Sũrar Ash-Shu'ara 26:10, ma'anar Alƙur'ãni ta Gummi] – mutãnen Fir'auna –, kuma ka ce musu: Shin, bã zã su ji tsõron azãbar Allah, Maɗaukaki, kuma su bar abin da suke a kansa na kãfirci da ɓata?",
+   "backSentences": [
+    "And mention – O Messenger – to your people “And when your Lord called Musa, \"Go to these wrongdoing people.” [Ash-Shu'ara 26:10, Gummi's translation of the meanings] – the people of Pharaoh –, and say to them: Will they not fear the punishment of Allah, the Exalted, and leave what they are upon of disbelief and error?"
+   ],
+   "backTranslation": "And mention – O Messenger – to your people “And when your Lord called Musa, \"Go to these wrongdoing people.” [Ash-Shu'ara 26:10, Gummi's translation of the meanings] – the people of Pharaoh –, and say to them: Will they not fear the punishment of Allah, the Exalted, and leave what they are upon of disbelief and error?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:10",
+     "sura": 26,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma a lõkacin da Ubangijinka Ya kirãyi Mũsã, \"Ka je wa mutãnen nan azzãlumai.",
+     "ar": "وَإِذْ نَادَىٰ رَبُّكَ مُوسَىٰ أَنِ ائْتِ الْقَوْمَ الظَّالِمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:12",
+   "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
+   "sentences": [
+    "“Ya ce: \"Ya Ubangijĩna, nĩ inã tsõron su ƙaryata ni.” [Sũrar Ash-Shu'ara 26:12, ma'anar Alƙur'ãni ta Gummi] – Mũsã ne ya ce haka, a cikin manzanci –, kuma baƙin ciki yanã cika ƙirjĩna sabõda ƙaryata ni da suke yi, “kuma harshẽna bã zai saku ba sabõda haka ka aika zuwa ga Harũna.” [Sũrar Ash-Shu'ara 26:13, ma'anar Alƙur'ãni ta Gummi] – da kira, Jibrĩlu da wahayi, ɗan'uwana –;",
+    "dõmin ya taimake ni.",
+    "Kuma sunã da laifi a kaina a kan kashe wani mutum daga cikinsu, shi ne ɗan Misra, sabõda haka inã tsõron su kashe ni da shi."
+   ],
+   "text": "“Ya ce: \"Ya Ubangijĩna, nĩ inã tsõron su ƙaryata ni.” [Sũrar Ash-Shu'ara 26:12, ma'anar Alƙur'ãni ta Gummi] – Mũsã ne ya ce haka, a cikin manzanci –, kuma baƙin ciki yanã cika ƙirjĩna sabõda ƙaryata ni da suke yi, “kuma harshẽna bã zai saku ba sabõda haka ka aika zuwa ga Harũna.” [Sũrar Ash-Shu'ara 26:13, ma'anar Alƙur'ãni ta Gummi] – da kira, Jibrĩlu da wahayi, ɗan'uwana –; dõmin ya taimake ni. Kuma sunã da laifi a kaina a kan kashe wani mutum daga cikinsu, shi ne ɗan Misra, sabõda haka inã tsõron su kashe ni da shi.",
+   "backSentences": [
+    "“He said: \"O my Lord, I fear that they will deny me.” [Ash-Shu'ara 26:12, Gummi's translation of the meanings] – it was Musa who said this, concerning the message –, and grief fills my chest because of their denying me, “and my tongue will not be loosed, so send to Harun.” [Ash-Shu'ara 26:13, Gummi's translation of the meanings] – with the call, Jibril with the revelation, my brother –;",
+    "so that he may help me.",
+    "And they have a charge against me for killing a man of theirs, who was an Egyptian, so I fear that they will kill me for him."
+   ],
+   "backTranslation": "“He said: \"O my Lord, I fear that they will deny me.” [Ash-Shu'ara 26:12, Gummi's translation of the meanings] – it was Musa who said this, concerning the message –, and grief fills my chest because of their denying me, “and my tongue will not be loosed, so send to Harun.” [Ash-Shu'ara 26:13, Gummi's translation of the meanings] – with the call, Jibril with the revelation, my brother –; so that he may help me. And they have a charge against me for killing a man of theirs, who was an Egyptian, so I fear that they will kill me for him.",
+   "glossaryTerms": [
+    "m.jibril",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:12",
+     "sura": 26,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ya ce: \"Ya Ubangijĩna, nĩ inã tsõron su ƙaryata ni.",
+     "ar": "قَالَ رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma harshẽna bã zai saku ba sabõda haka ka aika zuwa ga Harũna.",
+     "ar": "وَلَا يَنطَلِقُ لِسَانِي فَأَرْسِلْ إِلَىٰ هَارُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:14",
+   "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
+   "sentences": [
+    "“Ya ce: \"Ya Ubangijĩna, nĩ inã tsõron su ƙaryata ni.” [Sũrar Ash-Shu'ara 26:12, ma'anar Alƙur'ãni ta Gummi] – Mũsã ne ya ce haka, a cikin manzanci –, kuma baƙin ciki yanã cika ƙirjĩna sabõda ƙaryata ni da suke yi, “kuma harshẽna bã zai saku ba sabõda haka ka aika zuwa ga Harũna.” [Sũrar Ash-Shu'ara 26:13, ma'anar Alƙur'ãni ta Gummi] – da kira, Jibrĩlu da wahayi, ɗan'uwana –;",
+    "dõmin ya taimake ni.",
+    "Kuma sunã da laifi a kaina a kan kashe wani mutum daga cikinsu, shi ne ɗan Misra, sabõda haka inã tsõron su kashe ni da shi."
+   ],
+   "text": "“Ya ce: \"Ya Ubangijĩna, nĩ inã tsõron su ƙaryata ni.” [Sũrar Ash-Shu'ara 26:12, ma'anar Alƙur'ãni ta Gummi] – Mũsã ne ya ce haka, a cikin manzanci –, kuma baƙin ciki yanã cika ƙirjĩna sabõda ƙaryata ni da suke yi, “kuma harshẽna bã zai saku ba sabõda haka ka aika zuwa ga Harũna.” [Sũrar Ash-Shu'ara 26:13, ma'anar Alƙur'ãni ta Gummi] – da kira, Jibrĩlu da wahayi, ɗan'uwana –; dõmin ya taimake ni. Kuma sunã da laifi a kaina a kan kashe wani mutum daga cikinsu, shi ne ɗan Misra, sabõda haka inã tsõron su kashe ni da shi.",
+   "backSentences": [
+    "“He said: \"O my Lord, I fear that they will deny me.” [Ash-Shu'ara 26:12, Gummi's translation of the meanings] – it was Musa who said this, concerning the message –, and grief fills my chest because of their denying me, “and my tongue will not be loosed, so send to Harun.” [Ash-Shu'ara 26:13, Gummi's translation of the meanings] – with the call, Jibril with the revelation, my brother –;",
+    "so that he may help me.",
+    "And they have a charge against me for killing a man of theirs, who was an Egyptian, so I fear that they will kill me for him."
+   ],
+   "backTranslation": "“He said: \"O my Lord, I fear that they will deny me.” [Ash-Shu'ara 26:12, Gummi's translation of the meanings] – it was Musa who said this, concerning the message –, and grief fills my chest because of their denying me, “and my tongue will not be loosed, so send to Harun.” [Ash-Shu'ara 26:13, Gummi's translation of the meanings] – with the call, Jibril with the revelation, my brother –; so that he may help me. And they have a charge against me for killing a man of theirs, who was an Egyptian, so I fear that they will kill me for him.",
+   "glossaryTerms": [
+    "m.jibril",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:12",
+     "sura": 26,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ya ce: \"Ya Ubangijĩna, nĩ inã tsõron su ƙaryata ni.",
+     "ar": "قَالَ رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma harshẽna bã zai saku ba sabõda haka ka aika zuwa ga Harũna.",
+     "ar": "وَلَا يَنطَلِقُ لِسَانِي فَأَرْسِلْ إِلَىٰ هَارُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:15",
+   "ar": "قال الله لموسى: كلا لن يقتلوك، وقد أجبت طلبك في هارون، فاذهبا بالمعجزات الدالة على صدقكما، إنا معكم بالعلم والحفظ والنصرة مستمعون. فأتِيَا فرعون فقولا له: إنا مرسَلان إليك وإلى قومك من رب العالمين: أن اترك بني إسرائيل؛ ليذهبوا معنا.",
+   "sentences": [
+    "Allah Ya ce wa Mũsã: Kayya, bã zã su kashe ka ba, kuma haƙĩƙa Na amsa buƙatarka a game da Hãrũna, sabõda haka ku tafi, kũ biyu, da mu'ujizõji waɗanda suke nũna gaskiyarku, lalle Mũ, Munã tãre da ku da sani da tsarewa da taimako, Mãsu saurãre.",
+    "Sai ku zo wurin Fir'auna, sa'an nan ku ce masa: Lalle mu, an aiko mu zuwa gare ka da zuwa ga mutãnenka daga Ubangijin halittu: Ka bar Banĩ Isrã'ĩla;",
+    "dõmin su tafi tãre da mu."
+   ],
+   "text": "Allah Ya ce wa Mũsã: Kayya, bã zã su kashe ka ba, kuma haƙĩƙa Na amsa buƙatarka a game da Hãrũna, sabõda haka ku tafi, kũ biyu, da mu'ujizõji waɗanda suke nũna gaskiyarku, lalle Mũ, Munã tãre da ku da sani da tsarewa da taimako, Mãsu saurãre. Sai ku zo wurin Fir'auna, sa'an nan ku ce masa: Lalle mu, an aiko mu zuwa gare ka da zuwa ga mutãnenka daga Ubangijin halittu: Ka bar Banĩ Isrã'ĩla; dõmin su tafi tãre da mu.",
+   "backSentences": [
+    "Allah said to Musa: No, they will not kill you, and I have answered your request concerning Harun, so go, both of you, with the miracles that show your truthfulness, indeed We are with you with knowledge, protection and help, listening.",
+    "So go to Pharaoh, and then say to him: Indeed we, we have been sent to you and to your people from the Lord of the worlds: Let the Children of Israel go;",
+    "so that they may go with us."
+   ],
+   "backTranslation": "Allah said to Musa: No, they will not kill you, and I have answered your request concerning Harun, so go, both of you, with the miracles that show your truthfulness, indeed We are with you with knowledge, protection and help, listening. So go to Pharaoh, and then say to him: Indeed we, we have been sent to you and to your people from the Lord of the worlds: Let the Children of Israel go; so that they may go with us.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:16",
+   "ar": "قال الله لموسى: كلا لن يقتلوك، وقد أجبت طلبك في هارون، فاذهبا بالمعجزات الدالة على صدقكما، إنا معكم بالعلم والحفظ والنصرة مستمعون. فأتِيَا فرعون فقولا له: إنا مرسَلان إليك وإلى قومك من رب العالمين: أن اترك بني إسرائيل؛ ليذهبوا معنا.",
+   "sentences": [
+    "Allah Ya ce wa Mũsã: Kayya, bã zã su kashe ka ba, kuma haƙĩƙa Na amsa buƙatarka a game da Hãrũna, sabõda haka ku tafi, kũ biyu, da mu'ujizõji waɗanda suke nũna gaskiyarku, lalle Mũ, Munã tãre da ku da sani da tsarewa da taimako, Mãsu saurãre.",
+    "Sai ku zo wurin Fir'auna, sa'an nan ku ce masa: Lalle mu, an aiko mu zuwa gare ka da zuwa ga mutãnenka daga Ubangijin halittu: Ka bar Banĩ Isrã'ĩla;",
+    "dõmin su tafi tãre da mu."
+   ],
+   "text": "Allah Ya ce wa Mũsã: Kayya, bã zã su kashe ka ba, kuma haƙĩƙa Na amsa buƙatarka a game da Hãrũna, sabõda haka ku tafi, kũ biyu, da mu'ujizõji waɗanda suke nũna gaskiyarku, lalle Mũ, Munã tãre da ku da sani da tsarewa da taimako, Mãsu saurãre. Sai ku zo wurin Fir'auna, sa'an nan ku ce masa: Lalle mu, an aiko mu zuwa gare ka da zuwa ga mutãnenka daga Ubangijin halittu: Ka bar Banĩ Isrã'ĩla; dõmin su tafi tãre da mu.",
+   "backSentences": [
+    "Allah said to Musa: No, they will not kill you, and I have answered your request concerning Harun, so go, both of you, with the miracles that show your truthfulness, indeed We are with you with knowledge, protection and help, listening.",
+    "So go to Pharaoh, and then say to him: Indeed we, we have been sent to you and to your people from the Lord of the worlds: Let the Children of Israel go;",
+    "so that they may go with us."
+   ],
+   "backTranslation": "Allah said to Musa: No, they will not kill you, and I have answered your request concerning Harun, so go, both of you, with the miracles that show your truthfulness, indeed We are with you with knowledge, protection and help, listening. So go to Pharaoh, and then say to him: Indeed we, we have been sent to you and to your people from the Lord of the worlds: Let the Children of Israel go; so that they may go with us.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:17",
+   "ar": "قال الله لموسى: كلا لن يقتلوك، وقد أجبت طلبك في هارون، فاذهبا بالمعجزات الدالة على صدقكما، إنا معكم بالعلم والحفظ والنصرة مستمعون. فأتِيَا فرعون فقولا له: إنا مرسَلان إليك وإلى قومك من رب العالمين: أن اترك بني إسرائيل؛ ليذهبوا معنا.",
+   "sentences": [
+    "Allah Ya ce wa Mũsã: Kayya, bã zã su kashe ka ba, kuma haƙĩƙa Na amsa buƙatarka a game da Hãrũna, sabõda haka ku tafi, kũ biyu, da mu'ujizõji waɗanda suke nũna gaskiyarku, lalle Mũ, Munã tãre da ku da sani da tsarewa da taimako, Mãsu saurãre.",
+    "Sai ku zo wurin Fir'auna, sa'an nan ku ce masa: Lalle mu, an aiko mu zuwa gare ka da zuwa ga mutãnenka daga Ubangijin halittu: Ka bar Banĩ Isrã'ĩla;",
+    "dõmin su tafi tãre da mu."
+   ],
+   "text": "Allah Ya ce wa Mũsã: Kayya, bã zã su kashe ka ba, kuma haƙĩƙa Na amsa buƙatarka a game da Hãrũna, sabõda haka ku tafi, kũ biyu, da mu'ujizõji waɗanda suke nũna gaskiyarku, lalle Mũ, Munã tãre da ku da sani da tsarewa da taimako, Mãsu saurãre. Sai ku zo wurin Fir'auna, sa'an nan ku ce masa: Lalle mu, an aiko mu zuwa gare ka da zuwa ga mutãnenka daga Ubangijin halittu: Ka bar Banĩ Isrã'ĩla; dõmin su tafi tãre da mu.",
+   "backSentences": [
+    "Allah said to Musa: No, they will not kill you, and I have answered your request concerning Harun, so go, both of you, with the miracles that show your truthfulness, indeed We are with you with knowledge, protection and help, listening.",
+    "So go to Pharaoh, and then say to him: Indeed we, we have been sent to you and to your people from the Lord of the worlds: Let the Children of Israel go;",
+    "so that they may go with us."
+   ],
+   "backTranslation": "Allah said to Musa: No, they will not kill you, and I have answered your request concerning Harun, so go, both of you, with the miracles that show your truthfulness, indeed We are with you with knowledge, protection and help, listening. So go to Pharaoh, and then say to him: Indeed we, we have been sent to you and to your people from the Lord of the worlds: Let the Children of Israel go; so that they may go with us.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:18",
+   "ar": "قال فرعون لموسى ممتنًا عليه: ألم نُرَبِّك في منازلنا صغيرًا، ومكثت في رعايتنا سنين من عُمُرك وارتكبت جنايةً بقتلك رجلا من قومي حين ضربته ودفعته، وأنت من الجاحدين نعمتي المنكرين ربوبيتي؟",
+   "sentences": [
+    "Fir'auna ya ce wa Mũsã yanã tunãtar da shi ni'ima: Shin, ba mu yi rẽnonka ba a cikin gidãjenmu kanã jãrĩri, kuma ka zauna a cikin kulawarmu shẽkaru daga rãyuwarka, kuma ka aikata laifi da kashe wani mutum daga jama'ata a lõkacin da ka buge shi kuma ka tunkuɗe shi, alhãli kuwa kanã daga mãsu butulci da ni'imãta, mãsu ƙin yarda cẽwa nĩ ne Ubangijinku?"
+   ],
+   "text": "Fir'auna ya ce wa Mũsã yanã tunãtar da shi ni'ima: Shin, ba mu yi rẽnonka ba a cikin gidãjenmu kanã jãrĩri, kuma ka zauna a cikin kulawarmu shẽkaru daga rãyuwarka, kuma ka aikata laifi da kashe wani mutum daga jama'ata a lõkacin da ka buge shi kuma ka tunkuɗe shi, alhãli kuwa kanã daga mãsu butulci da ni'imãta, mãsu ƙin yarda cẽwa nĩ ne Ubangijinku?",
+   "backSentences": [
+    "Pharaoh said to Musa, reminding him of his favour: Did we not bring you up among us in our houses when you were an infant, and you stayed in our care for years of your life, and you committed a crime by killing a man from my people when you struck him and pushed him, while you were one of the ungrateful for my favour, who refuse to accept that I am your lord?"
+   ],
+   "backTranslation": "Pharaoh said to Musa, reminding him of his favour: Did we not bring you up among us in our houses when you were an infant, and you stayed in our care for years of your life, and you committed a crime by killing a man from my people when you struck him and pushed him, while you were one of the ungrateful for my favour, who refuse to accept that I am your lord?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:19",
+   "ar": "قال فرعون لموسى ممتنًا عليه: ألم نُرَبِّك في منازلنا صغيرًا، ومكثت في رعايتنا سنين من عُمُرك وارتكبت جنايةً بقتلك رجلا من قومي حين ضربته ودفعته، وأنت من الجاحدين نعمتي المنكرين ربوبيتي؟",
+   "sentences": [
+    "Fir'auna ya ce wa Mũsã yanã tunãtar da shi ni'ima: Shin, ba mu yi rẽnonka ba a cikin gidãjenmu kanã jãrĩri, kuma ka zauna a cikin kulawarmu shẽkaru daga rãyuwarka, kuma ka aikata laifi da kashe wani mutum daga jama'ata a lõkacin da ka buge shi kuma ka tunkuɗe shi, alhãli kuwa kanã daga mãsu butulci da ni'imãta, mãsu ƙin yarda cẽwa nĩ ne Ubangijinku?"
+   ],
+   "text": "Fir'auna ya ce wa Mũsã yanã tunãtar da shi ni'ima: Shin, ba mu yi rẽnonka ba a cikin gidãjenmu kanã jãrĩri, kuma ka zauna a cikin kulawarmu shẽkaru daga rãyuwarka, kuma ka aikata laifi da kashe wani mutum daga jama'ata a lõkacin da ka buge shi kuma ka tunkuɗe shi, alhãli kuwa kanã daga mãsu butulci da ni'imãta, mãsu ƙin yarda cẽwa nĩ ne Ubangijinku?",
+   "backSentences": [
+    "Pharaoh said to Musa, reminding him of his favour: Did we not bring you up among us in our houses when you were an infant, and you stayed in our care for years of your life, and you committed a crime by killing a man from my people when you struck him and pushed him, while you were one of the ungrateful for my favour, who refuse to accept that I am your lord?"
+   ],
+   "backTranslation": "Pharaoh said to Musa, reminding him of his favour: Did we not bring you up among us in our houses when you were an infant, and you stayed in our care for years of your life, and you committed a crime by killing a man from my people when you struck him and pushed him, while you were one of the ungrateful for my favour, who refuse to accept that I am your lord?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:20",
+   "ar": "قال موسى مجيبًا لفرعون: فعلتُ ما ذكرتَ قبل أن يوحي الله إلي، ويبعثني رسولا فخرجت من بينكم فارًّا إلى \"مدين\"، لـمَّا خفت أن تقتلوني بما فعلتُ من غير عَمْد، فوهب لي ربي تفضلا منه النبوة والعلم، وجعلني من المرسلين. وتلك التربية في بيتك تَعُدُّها نعمة منك عليَّ، وقد جعلت بني إسرائيل عبيدًا تذبح أبناءهم وتستحيي نساءهم؟",
+   "sentences": [
+    "Mũsã ya ce, yanã amsa wa Fir'auna: Na aikata abin da ka ambata a gabãnin Allah Ya yi mini wahayi, Ya aike ni manzo, sai na fita daga tsakãninku yanã gudu zuwa “Madyana”, a lõkacin da na ji tsõron ku kashe ni sabõda abin da na aikata bã da gangan ba, sai Ubangijina Ya ba ni annabci da ilmi da falalarSa, kuma Ya sanya ni daga Manzanni.",
+    "Kuma wannan renon a gidanka kanã ƙidãya shi ni'ima daga gare ka a kaina, alhãli kuwa ka sanya Banĩ Isrã'ĩla bãyi, kanã yanyanka ɗiyansu maza kuma kanã bar mãtansu da rai?"
+   ],
+   "text": "Mũsã ya ce, yanã amsa wa Fir'auna: Na aikata abin da ka ambata a gabãnin Allah Ya yi mini wahayi, Ya aike ni manzo, sai na fita daga tsakãninku yanã gudu zuwa “Madyana”, a lõkacin da na ji tsõron ku kashe ni sabõda abin da na aikata bã da gangan ba, sai Ubangijina Ya ba ni annabci da ilmi da falalarSa, kuma Ya sanya ni daga Manzanni. Kuma wannan renon a gidanka kanã ƙidãya shi ni'ima daga gare ka a kaina, alhãli kuwa ka sanya Banĩ Isrã'ĩla bãyi, kanã yanyanka ɗiyansu maza kuma kanã bar mãtansu da rai?",
+   "backSentences": [
+    "Musa said, answering Pharaoh: I did what you mentioned before Allah gave me revelation and sent me as a messenger, and I left from among you, fleeing to “Madyan”, when I feared that you would kill me for what I had done unintentionally, so my Lord, as a favour from Him, gave me prophethood and knowledge, and made me one of the messengers.",
+    "And that upbringing in your house you count as a favour from you to me, when you have made the Children of Israel slaves, killing their sons and sparing their women?"
+   ],
+   "backTranslation": "Musa said, answering Pharaoh: I did what you mentioned before Allah gave me revelation and sent me as a messenger, and I left from among you, fleeing to “Madyan”, when I feared that you would kill me for what I had done unintentionally, so my Lord, as a favour from Him, gave me prophethood and knowledge, and made me one of the messengers. And that upbringing in your house you count as a favour from you to me, when you have made the Children of Israel slaves, killing their sons and sparing their women?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:21",
+   "ar": "قال موسى مجيبًا لفرعون: فعلتُ ما ذكرتَ قبل أن يوحي الله إلي، ويبعثني رسولا فخرجت من بينكم فارًّا إلى \"مدين\"، لـمَّا خفت أن تقتلوني بما فعلتُ من غير عَمْد، فوهب لي ربي تفضلا منه النبوة والعلم، وجعلني من المرسلين. وتلك التربية في بيتك تَعُدُّها نعمة منك عليَّ، وقد جعلت بني إسرائيل عبيدًا تذبح أبناءهم وتستحيي نساءهم؟",
+   "sentences": [
+    "Mũsã ya ce, yanã amsa wa Fir'auna: Na aikata abin da ka ambata a gabãnin Allah Ya yi mini wahayi, Ya aike ni manzo, sai na fita daga tsakãninku yanã gudu zuwa “Madyana”, a lõkacin da na ji tsõron ku kashe ni sabõda abin da na aikata bã da gangan ba, sai Ubangijina Ya ba ni annabci da ilmi da falalarSa, kuma Ya sanya ni daga Manzanni.",
+    "Kuma wannan renon a gidanka kanã ƙidãya shi ni'ima daga gare ka a kaina, alhãli kuwa ka sanya Banĩ Isrã'ĩla bãyi, kanã yanyanka ɗiyansu maza kuma kanã bar mãtansu da rai?"
+   ],
+   "text": "Mũsã ya ce, yanã amsa wa Fir'auna: Na aikata abin da ka ambata a gabãnin Allah Ya yi mini wahayi, Ya aike ni manzo, sai na fita daga tsakãninku yanã gudu zuwa “Madyana”, a lõkacin da na ji tsõron ku kashe ni sabõda abin da na aikata bã da gangan ba, sai Ubangijina Ya ba ni annabci da ilmi da falalarSa, kuma Ya sanya ni daga Manzanni. Kuma wannan renon a gidanka kanã ƙidãya shi ni'ima daga gare ka a kaina, alhãli kuwa ka sanya Banĩ Isrã'ĩla bãyi, kanã yanyanka ɗiyansu maza kuma kanã bar mãtansu da rai?",
+   "backSentences": [
+    "Musa said, answering Pharaoh: I did what you mentioned before Allah gave me revelation and sent me as a messenger, and I left from among you, fleeing to “Madyan”, when I feared that you would kill me for what I had done unintentionally, so my Lord, as a favour from Him, gave me prophethood and knowledge, and made me one of the messengers.",
+    "And that upbringing in your house you count as a favour from you to me, when you have made the Children of Israel slaves, killing their sons and sparing their women?"
+   ],
+   "backTranslation": "Musa said, answering Pharaoh: I did what you mentioned before Allah gave me revelation and sent me as a messenger, and I left from among you, fleeing to “Madyan”, when I feared that you would kill me for what I had done unintentionally, so my Lord, as a favour from Him, gave me prophethood and knowledge, and made me one of the messengers. And that upbringing in your house you count as a favour from you to me, when you have made the Children of Israel slaves, killing their sons and sparing their women?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:22",
+   "ar": "قال موسى مجيبًا لفرعون: فعلتُ ما ذكرتَ قبل أن يوحي الله إلي، ويبعثني رسولا فخرجت من بينكم فارًّا إلى \"مدين\"، لـمَّا خفت أن تقتلوني بما فعلتُ من غير عَمْد، فوهب لي ربي تفضلا منه النبوة والعلم، وجعلني من المرسلين. وتلك التربية في بيتك تَعُدُّها نعمة منك عليَّ، وقد جعلت بني إسرائيل عبيدًا تذبح أبناءهم وتستحيي نساءهم؟",
+   "sentences": [
+    "Mũsã ya ce, yanã amsa wa Fir'auna: Na aikata abin da ka ambata a gabãnin Allah Ya yi mini wahayi, Ya aike ni manzo, sai na fita daga tsakãninku yanã gudu zuwa “Madyana”, a lõkacin da na ji tsõron ku kashe ni sabõda abin da na aikata bã da gangan ba, sai Ubangijina Ya ba ni annabci da ilmi da falalarSa, kuma Ya sanya ni daga Manzanni.",
+    "Kuma wannan renon a gidanka kanã ƙidãya shi ni'ima daga gare ka a kaina, alhãli kuwa ka sanya Banĩ Isrã'ĩla bãyi, kanã yanyanka ɗiyansu maza kuma kanã bar mãtansu da rai?"
+   ],
+   "text": "Mũsã ya ce, yanã amsa wa Fir'auna: Na aikata abin da ka ambata a gabãnin Allah Ya yi mini wahayi, Ya aike ni manzo, sai na fita daga tsakãninku yanã gudu zuwa “Madyana”, a lõkacin da na ji tsõron ku kashe ni sabõda abin da na aikata bã da gangan ba, sai Ubangijina Ya ba ni annabci da ilmi da falalarSa, kuma Ya sanya ni daga Manzanni. Kuma wannan renon a gidanka kanã ƙidãya shi ni'ima daga gare ka a kaina, alhãli kuwa ka sanya Banĩ Isrã'ĩla bãyi, kanã yanyanka ɗiyansu maza kuma kanã bar mãtansu da rai?",
+   "backSentences": [
+    "Musa said, answering Pharaoh: I did what you mentioned before Allah gave me revelation and sent me as a messenger, and I left from among you, fleeing to “Madyan”, when I feared that you would kill me for what I had done unintentionally, so my Lord, as a favour from Him, gave me prophethood and knowledge, and made me one of the messengers.",
+    "And that upbringing in your house you count as a favour from you to me, when you have made the Children of Israel slaves, killing their sons and sparing their women?"
+   ],
+   "backTranslation": "Musa said, answering Pharaoh: I did what you mentioned before Allah gave me revelation and sent me as a messenger, and I left from among you, fleeing to “Madyan”, when I feared that you would kill me for what I had done unintentionally, so my Lord, as a favour from Him, gave me prophethood and knowledge, and made me one of the messengers. And that upbringing in your house you count as a favour from you to me, when you have made the Children of Israel slaves, killing their sons and sparing their women?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:23",
+   "ar": "قال فرعون لموسى: وما رب العالمين الذي تدَّعي أنك رسوله؟",
+   "sentences": [
+    "“Fir'auna ya ce: \"Kuma mene ne Ubangijin halittu?\"” [Sũrar Ash-Shu'ara 26:23, ma'anar Alƙur'ãni ta Gummi] – ya ce wa Mũsã haka – wanda kake da'awar cẽwa kai ManzonSa ne?"
+   ],
+   "text": "“Fir'auna ya ce: \"Kuma mene ne Ubangijin halittu?\"” [Sũrar Ash-Shu'ara 26:23, ma'anar Alƙur'ãni ta Gummi] – ya ce wa Mũsã haka – wanda kake da'awar cẽwa kai ManzonSa ne?",
+   "backSentences": [
+    "“Pharaoh said: \"And what is the Lord of the worlds?\"” [Ash-Shu'ara 26:23, Gummi's translation of the meanings] – he said this to Musa – the One Whose Messenger you claim to be?"
+   ],
+   "backTranslation": "“Pharaoh said: \"And what is the Lord of the worlds?\"” [Ash-Shu'ara 26:23, Gummi's translation of the meanings] – he said this to Musa – the One Whose Messenger you claim to be?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:23",
+     "sura": 26,
+     "aya": 23,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Fir'auna ya ce: \"Kuma mene ne Ubangijin halittu?\"",
+     "ar": "قَالَ فِرْعَوْنُ وَمَا رَبُّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:24",
+   "ar": "قال موسى: هو مالك ومدبر السموات والأرض وما بينهما، إن كنتم موقنين بذلك، فآمِنوا.",
+   "sentences": [
+    "Mũsã ya ce: Shĩ ne Mamallaki kuma Mai tsara al'amarin “sammai da ƙasa da abin da yake a tsakãninsu, idan kun kasance mãsu ƙarfin ĩmãni.” [Sũrar Ash-Shu'ara 26:24, ma'anar Alƙur'ãni ta Gummi] – da wannan –, sai ku yi ĩmãni."
+   ],
+   "text": "Mũsã ya ce: Shĩ ne Mamallaki kuma Mai tsara al'amarin “sammai da ƙasa da abin da yake a tsakãninsu, idan kun kasance mãsu ƙarfin ĩmãni.” [Sũrar Ash-Shu'ara 26:24, ma'anar Alƙur'ãni ta Gummi] – da wannan –, sai ku yi ĩmãni.",
+   "backSentences": [
+    "Musa said: He is the Owner and Ruler of the affair of “the heavens and the earth and what is between them, if you are of those firm in faith.” [Ash-Shu'ara 26:24, Gummi's translation of the meanings] – in this –, so believe."
+   ],
+   "backTranslation": "Musa said: He is the Owner and Ruler of the affair of “the heavens and the earth and what is between them, if you are of those firm in faith.” [Ash-Shu'ara 26:24, Gummi's translation of the meanings] – in this –, so believe.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:24",
+     "sura": 26,
+     "aya": 24,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sammai da ƙasa da abin da yake a tsakãninsu, idan kun kasance mãsu ƙarfin ĩmãni.",
+     "ar": "السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا إِن كُنتُم مُّوقِنِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:25",
+   "ar": "قال فرعون لمن حوله مِن أشراف قومه: ألا تسمعون مقالة موسى العجيبة بوجود رب سواي؟",
+   "sentences": [
+    "Fir'auna ya ce wa waɗanda suke a gẽfensa daga manyan mutãnensa: Shin, bã zã ku saurãra ba ga maganar Mũsã mai ban mãmãki ta wanzuwar wani Ubangiji bã ni ba?"
+   ],
+   "text": "Fir'auna ya ce wa waɗanda suke a gẽfensa daga manyan mutãnensa: Shin, bã zã ku saurãra ba ga maganar Mũsã mai ban mãmãki ta wanzuwar wani Ubangiji bã ni ba?",
+   "backSentences": [
+    "Pharaoh said to those around him of the chiefs of his people: Will you not listen to the wondrous saying of Musa about the existence of a lord other than me?"
+   ],
+   "backTranslation": "Pharaoh said to those around him of the chiefs of his people: Will you not listen to the wondrous saying of Musa about the existence of a lord other than me?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:26",
+   "ar": "قال موسى: الرب الذي أدعوكم إليه هو الذي خلقكم وخلق آباءكم الأولين، فكيف تعبدون مَن هو مخلوق مثلكم، وله آباء قد فنوا كآبائكم؟",
+   "sentences": [
+    "Mũsã ya ce: Ubangijin da nake kiran ku zuwa gare Shi, Shĩ ne Wanda Ya halitta ku, kuma Ya halitta ubanninku na farko, to, yãya kuke bautã wa wanda aka halitta kamarku, kuma yanã da ubanni waɗanda suka shũɗe kamar ubanninku?"
+   ],
+   "text": "Mũsã ya ce: Ubangijin da nake kiran ku zuwa gare Shi, Shĩ ne Wanda Ya halitta ku, kuma Ya halitta ubanninku na farko, to, yãya kuke bautã wa wanda aka halitta kamarku, kuma yanã da ubanni waɗanda suka shũɗe kamar ubanninku?",
+   "backSentences": [
+    "Musa said: The Lord Whom I call you to is the One Who created you and created your earliest fathers, so how can you worship one who is created like you, and who has fathers who have passed away like your fathers?"
+   ],
+   "backTranslation": "Musa said: The Lord Whom I call you to is the One Who created you and created your earliest fathers, so how can you worship one who is created like you, and who has fathers who have passed away like your fathers?",
+   "glossaryTerms": [
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:27",
+   "ar": "قال فرعون لخاصته يستثير غضبهم؛ لتكذيب موسى إياه: إن رسولكم الذي أرسل إليكم لمجنون، يتكلم كلامًا لا يُعْقَل!",
+   "sentences": [
+    "Fir'auna ya ce wa muƙarrabansa yanã tãyar da fushinsu;",
+    "sabõda ƙaryata Mũsã gare shi: “Lalle ne Manzonku, wanda aka aiko zuwa gare ku, haƙi ƙa, mahaukaci ne.” [Sũrar Ash-Shu'ara 26:27, ma'anar Alƙur'ãni ta Gummi] yanã yin magana wadda hankali bã ya karɓar ta."
+   ],
+   "text": "Fir'auna ya ce wa muƙarrabansa yanã tãyar da fushinsu; sabõda ƙaryata Mũsã gare shi: “Lalle ne Manzonku, wanda aka aiko zuwa gare ku, haƙi ƙa, mahaukaci ne.” [Sũrar Ash-Shu'ara 26:27, ma'anar Alƙur'ãni ta Gummi] yanã yin magana wadda hankali bã ya karɓar ta.",
+   "backSentences": [
+    "Pharaoh said to his close ones, stirring up their anger;",
+    "because of Musa's denial of him: “Indeed your Messenger, who was sent to you, is surely mad.” [Ash-Shu'ara 26:27, Gummi's translation of the meanings] he speaks words that the mind does not accept."
+   ],
+   "backTranslation": "Pharaoh said to his close ones, stirring up their anger; because of Musa's denial of him: “Indeed your Messenger, who was sent to you, is surely mad.” [Ash-Shu'ara 26:27, Gummi's translation of the meanings] he speaks words that the mind does not accept.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:27",
+     "sura": 26,
+     "aya": 27,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne Manzonku, wanda aka aiko zuwa gare ku, haƙi ƙa, mahaukaci ne.",
+     "ar": "إِنَّ رَسُولَكُمُ الَّذِي أُرْسِلَ إِلَيْكُمْ لَمَجْنُونٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:28",
+   "ar": "قال موسى: رب المشرق والمغرب وما بينهما وما يكون فيهما من نور وظلمة، وهذا يستوجب الإيمان به وحده إن كنتم من أهل العقل والتدبر!",
+   "sentences": [
+    "“Ya ce: \"Ubangijin mafitar rãnã da maɓũyarta da abin dayake a tsakaninsu” [Sũrar Ash-Shu'ara 26:28, ma'anar Alƙur'ãni ta Gummi] – Mũsã ne ya ce –, da abin da yake kasancẽwa a cikinsu na haske da duhu, kuma wannan yanã wajabta ĩmãni da Shi kaɗai idan kun kasance daga ma'abũta hankali da tunãni."
+   ],
+   "text": "“Ya ce: \"Ubangijin mafitar rãnã da maɓũyarta da abin dayake a tsakaninsu” [Sũrar Ash-Shu'ara 26:28, ma'anar Alƙur'ãni ta Gummi] – Mũsã ne ya ce –, da abin da yake kasancẽwa a cikinsu na haske da duhu, kuma wannan yanã wajabta ĩmãni da Shi kaɗai idan kun kasance daga ma'abũta hankali da tunãni.",
+   "backSentences": [
+    "“He said: \"The Lord of the rising of the sun and its setting and of what is between them” [Ash-Shu'ara 26:28, Gummi's translation of the meanings] – it was Musa who said it –, and of what is in them of light and darkness, and this makes it necessary to believe in Him alone if you are among the people of reason and reflection."
+   ],
+   "backTranslation": "“He said: \"The Lord of the rising of the sun and its setting and of what is between them” [Ash-Shu'ara 26:28, Gummi's translation of the meanings] – it was Musa who said it –, and of what is in them of light and darkness, and this makes it necessary to believe in Him alone if you are among the people of reason and reflection.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:28",
+     "sura": 26,
+     "aya": 28,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ya ce: \"Ubangijin mafitar rãnã da maɓũyarta da abin dayake a tsakaninsu",
+     "ar": "قَالَ رَبُّ الْمَشْرِقِ وَالْمَغْرِبِ وَمَا بَيْنَهُمَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:29",
+   "ar": "قال فرعون لموسى مهددًا له: لئن اتخذت إلهًا غيري لأسجننك مع مَن سجنت.",
+   "sentences": [
+    "Fir'auna ya ce wa Mũsã yanã tsõratar da shi: Idan ka riƙi wani abin bautãwa wanin ni, haƙĩƙa zan ɗaure ka tãre da waɗanda na ɗaure."
+   ],
+   "text": "Fir'auna ya ce wa Mũsã yanã tsõratar da shi: Idan ka riƙi wani abin bautãwa wanin ni, haƙĩƙa zan ɗaure ka tãre da waɗanda na ɗaure.",
+   "backSentences": [
+    "Pharaoh said to Musa, threatening him: If you take a god other than me, I will surely imprison you with those I have imprisoned."
+   ],
+   "backTranslation": "Pharaoh said to Musa, threatening him: If you take a god other than me, I will surely imprison you with those I have imprisoned.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:30",
+   "ar": "قال موسى: أتجعلني من المسجونين، ولو جئتك ببرهان قاطع يتبين منه صدقي؟",
+   "sentences": [
+    "Mũsã ya ce: Shin, zã ka sanya ni daga waɗanda ake ɗaure, kõ dã nã zo maka da hujja bayyananna wadda gaskiyata take bayyana a cikinta?"
+   ],
+   "text": "Mũsã ya ce: Shin, zã ka sanya ni daga waɗanda ake ɗaure, kõ dã nã zo maka da hujja bayyananna wadda gaskiyata take bayyana a cikinta?",
+   "backSentences": [
+    "Musa said: Will you make me one of those imprisoned, even if I came to you with a decisive proof from which my truthfulness becomes clear?"
+   ],
+   "backTranslation": "Musa said: Will you make me one of those imprisoned, even if I came to you with a decisive proof from which my truthfulness becomes clear?",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:31",
+   "ar": "قال فرعون: فأت به إن كنت من الصادقين في دعواك.",
+   "sentences": [
+    "“Ya ce: \"To, ka zõ da shi idan ka kasance daga, mãsu gaskiya.\"” [Sũrar Ash-Shu'ara 26:31, ma'anar Alƙur'ãni ta Gummi] – Fir'auna ne ya ce haka –, a cikin da'awarka."
+   ],
+   "text": "“Ya ce: \"To, ka zõ da shi idan ka kasance daga, mãsu gaskiya.\"” [Sũrar Ash-Shu'ara 26:31, ma'anar Alƙur'ãni ta Gummi] – Fir'auna ne ya ce haka –, a cikin da'awarka.",
+   "backSentences": [
+    "“He said: \"Then bring it, if you are of the truthful, those.\"” [Ash-Shu'ara 26:31, Gummi's translation of the meanings] – it was Pharaoh who said this –, in your claim."
+   ],
+   "backTranslation": "“He said: \"Then bring it, if you are of the truthful, those.\"” [Ash-Shu'ara 26:31, Gummi's translation of the meanings] – it was Pharaoh who said this –, in your claim.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:31",
+     "sura": 26,
+     "aya": 31,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ya ce: \"To, ka zõ da shi idan ka kasance daga, mãsu gaskiya.\"",
+     "ar": "قَالَ فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:32",
+   "ar": "فألقى موسى عصاه فتحولت ثعبانًا حقيقيًا، ليس تمويهًا كما يفعل السحرة، وأخرج يده مِن جيبه فإذا هي بيضاء كالثلج من غير برص، تَبْهَر الناظرين.",
+   "sentences": [
+    "Sai Mũsã ya jẽfa sandarsa, sai ta jũya ta zama babban maciji na gaske, bã yaudãra ba kamar yadda masihirta suke yi, kuma ya fizge hannunsa daga wuyan rĩgarsa, sai ga shi fari kamar ƙanƙara bã tãre da kuturta ba, yanã ba mãsu kallo mãmãki."
+   ],
+   "text": "Sai Mũsã ya jẽfa sandarsa, sai ta jũya ta zama babban maciji na gaske, bã yaudãra ba kamar yadda masihirta suke yi, kuma ya fizge hannunsa daga wuyan rĩgarsa, sai ga shi fari kamar ƙanƙara bã tãre da kuturta ba, yanã ba mãsu kallo mãmãki.",
+   "backSentences": [
+    "So Musa threw his staff, and it turned into a real great snake, not deception as the magicians do, and he drew out his hand from the neck of his garment, and behold, it was white like snow without leprosy, giving the onlookers wonder."
+   ],
+   "backTranslation": "So Musa threw his staff, and it turned into a real great snake, not deception as the magicians do, and he drew out his hand from the neck of his garment, and behold, it was white like snow without leprosy, giving the onlookers wonder.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:33",
+   "ar": "فألقى موسى عصاه فتحولت ثعبانًا حقيقيًا، ليس تمويهًا كما يفعل السحرة، وأخرج يده مِن جيبه فإذا هي بيضاء كالثلج من غير برص، تَبْهَر الناظرين.",
+   "sentences": [
+    "Sai Mũsã ya jẽfa sandarsa, sai ta jũya ta zama babban maciji na gaske, bã yaudãra ba kamar yadda masihirta suke yi, kuma ya fizge hannunsa daga wuyan rĩgarsa, sai ga shi fari kamar ƙanƙara bã tãre da kuturta ba, yanã ba mãsu kallo mãmãki."
+   ],
+   "text": "Sai Mũsã ya jẽfa sandarsa, sai ta jũya ta zama babban maciji na gaske, bã yaudãra ba kamar yadda masihirta suke yi, kuma ya fizge hannunsa daga wuyan rĩgarsa, sai ga shi fari kamar ƙanƙara bã tãre da kuturta ba, yanã ba mãsu kallo mãmãki.",
+   "backSentences": [
+    "So Musa threw his staff, and it turned into a real great snake, not deception as the magicians do, and he drew out his hand from the neck of his garment, and behold, it was white like snow without leprosy, giving the onlookers wonder."
+   ],
+   "backTranslation": "So Musa threw his staff, and it turned into a real great snake, not deception as the magicians do, and he drew out his hand from the neck of his garment, and behold, it was white like snow without leprosy, giving the onlookers wonder.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:34",
+   "ar": "قال فرعون لأشراف قومه خشية أن يؤمنوا: إن موسى لَساحر ماهر، يريد أن يخرجكم بسحره من أرضكم، فأي شيء تشيرون به في شأنه أتبع رأيكم فيه؟",
+   "sentences": [
+    "Fir'auna ya ce wa mashãwartansa daga mutãnensa, sabõda tsõron su yi ĩmãni: Lalle Mũsã, haƙĩƙa, masihirci ne wanda ya ƙware, yanã son ya fitar da ku daga ƙasarku da sihirinsa, to, wane abu kuke yi mini shãwara da shi a kan al'amarinsa, in bi ra'ayinku a kansa?"
+   ],
+   "text": "Fir'auna ya ce wa mashãwartansa daga mutãnensa, sabõda tsõron su yi ĩmãni: Lalle Mũsã, haƙĩƙa, masihirci ne wanda ya ƙware, yanã son ya fitar da ku daga ƙasarku da sihirinsa, to, wane abu kuke yi mini shãwara da shi a kan al'amarinsa, in bi ra'ayinku a kansa?",
+   "backSentences": [
+    "Pharaoh said to the chiefs of his people, fearing that they would believe: Indeed Musa is truly a skilled magician, he wants to drive you out of your land with his magic, so what do you advise me regarding his affair, that I may follow your opinion about him?"
+   ],
+   "backTranslation": "Pharaoh said to the chiefs of his people, fearing that they would believe: Indeed Musa is truly a skilled magician, he wants to drive you out of your land with his magic, so what do you advise me regarding his affair, that I may follow your opinion about him?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:35",
+   "ar": "قال فرعون لأشراف قومه خشية أن يؤمنوا: إن موسى لَساحر ماهر، يريد أن يخرجكم بسحره من أرضكم، فأي شيء تشيرون به في شأنه أتبع رأيكم فيه؟",
+   "sentences": [
+    "Fir'auna ya ce wa mashãwartansa daga mutãnensa, sabõda tsõron su yi ĩmãni: Lalle Mũsã, haƙĩƙa, masihirci ne wanda ya ƙware, yanã son ya fitar da ku daga ƙasarku da sihirinsa, to, wane abu kuke yi mini shãwara da shi a kan al'amarinsa, in bi ra'ayinku a kansa?"
+   ],
+   "text": "Fir'auna ya ce wa mashãwartansa daga mutãnensa, sabõda tsõron su yi ĩmãni: Lalle Mũsã, haƙĩƙa, masihirci ne wanda ya ƙware, yanã son ya fitar da ku daga ƙasarku da sihirinsa, to, wane abu kuke yi mini shãwara da shi a kan al'amarinsa, in bi ra'ayinku a kansa?",
+   "backSentences": [
+    "Pharaoh said to the chiefs of his people, fearing that they would believe: Indeed Musa is truly a skilled magician, he wants to drive you out of your land with his magic, so what do you advise me regarding his affair, that I may follow your opinion about him?"
+   ],
+   "backTranslation": "Pharaoh said to the chiefs of his people, fearing that they would believe: Indeed Musa is truly a skilled magician, he wants to drive you out of your land with his magic, so what do you advise me regarding his affair, that I may follow your opinion about him?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:36",
+   "ar": "قال له قومه: أخِّر أمر موسى وهارون، وأرسِلْ في المدائن جندًا جامعين للسحرة، يأتوك بكلِّ مَن أجاد السحر، وتفوَّق في معرفته.",
+   "sentences": [
+    "Mutãnensa suka ce masa: Ka jinkirta al'amarin Mũsã da Hãrũna, kuma ka aika sojoji a cikin birãne sunã tãrãwa masihirta, su zo maka da kõwane wanda ya ƙware a sihiri, kuma ya fi sauran a sanin sa."
+   ],
+   "text": "Mutãnensa suka ce masa: Ka jinkirta al'amarin Mũsã da Hãrũna, kuma ka aika sojoji a cikin birãne sunã tãrãwa masihirta, su zo maka da kõwane wanda ya ƙware a sihiri, kuma ya fi sauran a sanin sa.",
+   "backSentences": [
+    "His people said to him: Delay the matter of Musa and Harun, and send soldiers into the cities gathering the magicians, to bring you everyone skilled in magic, and surpassing in knowledge of it."
+   ],
+   "backTranslation": "His people said to him: Delay the matter of Musa and Harun, and send soldiers into the cities gathering the magicians, to bring you everyone skilled in magic, and surpassing in knowledge of it.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:37",
+   "ar": "قال له قومه: أخِّر أمر موسى وهارون، وأرسِلْ في المدائن جندًا جامعين للسحرة، يأتوك بكلِّ مَن أجاد السحر، وتفوَّق في معرفته.",
+   "sentences": [
+    "Mutãnensa suka ce masa: Ka jinkirta al'amarin Mũsã da Hãrũna, kuma ka aika sojoji a cikin birãne sunã tãrãwa masihirta, su zo maka da kõwane wanda ya ƙware a sihiri, kuma ya fi sauran a sanin sa."
+   ],
+   "text": "Mutãnensa suka ce masa: Ka jinkirta al'amarin Mũsã da Hãrũna, kuma ka aika sojoji a cikin birãne sunã tãrãwa masihirta, su zo maka da kõwane wanda ya ƙware a sihiri, kuma ya fi sauran a sanin sa.",
+   "backSentences": [
+    "His people said to him: Delay the matter of Musa and Harun, and send soldiers into the cities gathering the magicians, to bring you everyone skilled in magic, and surpassing in knowledge of it."
+   ],
+   "backTranslation": "His people said to him: Delay the matter of Musa and Harun, and send soldiers into the cities gathering the magicians, to bring you everyone skilled in magic, and surpassing in knowledge of it.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:38",
+   "ar": "فَجُمع السحرة، وحُدِّد لهم وقت معلوم، هو وقت الضحى من يوم الزينة الذي يتفرغون فيه من أشغالهم، ويجتمعون ويتزيَّنون؛ وذلك للاجتماع بموسى. وحُثَّ الناس على الاجتماع؛ أملا في أن تكون الغلبة للسحرة.",
+   "sentences": [
+    "Sai aka tãra masihirta, kuma aka sanya musu lõkaci sananne, shi ne lõkacin hantsi a yinin ado wanda suke sãmun hutu a cikinsa daga ayyukansu, kuma su tãru, su yi ado;",
+    "kuma wannan dõmin haɗuwa da Mũsã.",
+    "Kuma aka ƙarfafa mutãne a kan tãruwa;",
+    "dõmin tsammãnin rinjãya ta kasance ga masihirta."
+   ],
+   "text": "Sai aka tãra masihirta, kuma aka sanya musu lõkaci sananne, shi ne lõkacin hantsi a yinin ado wanda suke sãmun hutu a cikinsa daga ayyukansu, kuma su tãru, su yi ado; kuma wannan dõmin haɗuwa da Mũsã. Kuma aka ƙarfafa mutãne a kan tãruwa; dõmin tsammãnin rinjãya ta kasance ga masihirta.",
+   "backSentences": [
+    "So the magicians were gathered, and a known time was fixed for them, which was the forenoon of the day of adornment on which they would be free from their work, and gather, and adorn themselves;",
+    "and that was for meeting Musa.",
+    "And the people were urged to gather;",
+    "in the hope that the victory would be for the magicians."
+   ],
+   "backTranslation": "So the magicians were gathered, and a known time was fixed for them, which was the forenoon of the day of adornment on which they would be free from their work, and gather, and adorn themselves; and that was for meeting Musa. And the people were urged to gather; in the hope that the victory would be for the magicians.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:39",
+   "ar": "فَجُمع السحرة، وحُدِّد لهم وقت معلوم، هو وقت الضحى من يوم الزينة الذي يتفرغون فيه من أشغالهم، ويجتمعون ويتزيَّنون؛ وذلك للاجتماع بموسى. وحُثَّ الناس على الاجتماع؛ أملا في أن تكون الغلبة للسحرة.",
+   "sentences": [
+    "Sai aka tãra masihirta, kuma aka sanya musu lõkaci sananne, shi ne lõkacin hantsi a yinin ado wanda suke sãmun hutu a cikinsa daga ayyukansu, kuma su tãru, su yi ado;",
+    "kuma wannan dõmin haɗuwa da Mũsã.",
+    "Kuma aka ƙarfafa mutãne a kan tãruwa;",
+    "dõmin tsammãnin rinjãya ta kasance ga masihirta."
+   ],
+   "text": "Sai aka tãra masihirta, kuma aka sanya musu lõkaci sananne, shi ne lõkacin hantsi a yinin ado wanda suke sãmun hutu a cikinsa daga ayyukansu, kuma su tãru, su yi ado; kuma wannan dõmin haɗuwa da Mũsã. Kuma aka ƙarfafa mutãne a kan tãruwa; dõmin tsammãnin rinjãya ta kasance ga masihirta.",
+   "backSentences": [
+    "So the magicians were gathered, and a known time was fixed for them, which was the forenoon of the day of adornment on which they would be free from their work, and gather, and adorn themselves;",
+    "and that was for meeting Musa.",
+    "And the people were urged to gather;",
+    "in the hope that the victory would be for the magicians."
+   ],
+   "backTranslation": "So the magicians were gathered, and a known time was fixed for them, which was the forenoon of the day of adornment on which they would be free from their work, and gather, and adorn themselves; and that was for meeting Musa. And the people were urged to gather; in the hope that the victory would be for the magicians.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:40",
+   "ar": "إننا نطمع أن تكون الغلبة للسحرة، فنثبت على ديننا.",
+   "sentences": [
+    "Lalle mu munã kwaɗayin cẽwa rinjãya ta kasance ga masihirta, sai mu tabbata a kan addininmu."
+   ],
+   "text": "Lalle mu munã kwaɗayin cẽwa rinjãya ta kasance ga masihirta, sai mu tabbata a kan addininmu.",
+   "backSentences": [
+    "Indeed we hope that the victory will be for the magicians, so that we remain firm in our religion."
+   ],
+   "backTranslation": "Indeed we hope that the victory will be for the magicians, so that we remain firm in our religion.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:41",
+   "ar": "فلما جاء السحرة فرعون قالوا له: أإن لنا لأجرًا مِن مال أو جاه، إنْ كنا نحن الغالبين لموسى؟",
+   "sentences": [
+    "To, lõkacin da masihirta suka zo wurin Fir'auna, suka ce masa: Shin, lalle munã da ijãra ta dũkiya kõ ta daraja, idan mun kasance mũ ne marinjãya a kan Mũsã?"
+   ],
+   "text": "To, lõkacin da masihirta suka zo wurin Fir'auna, suka ce masa: Shin, lalle munã da ijãra ta dũkiya kõ ta daraja, idan mun kasance mũ ne marinjãya a kan Mũsã?",
+   "backSentences": [
+    "Then, when the magicians came to Pharaoh, they said to him: Shall we indeed have a reward of wealth or of standing, if we are the victors over Musa?"
+   ],
+   "backTranslation": "Then, when the magicians came to Pharaoh, they said to him: Shall we indeed have a reward of wealth or of standing, if we are the victors over Musa?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:42",
+   "ar": "قال فرعون: نعم لكم عندي ما طلبتم مِن أجر، وإنكم حينئذ لمن المقربين لديَّ.",
+   "sentences": [
+    "Fir'auna ya ce: Na'am, kuna da a wurina abin da kuka nẽmi na sakamako, kuma lalle ku a lõkacin nan haƙĩƙa daga muƙarrabai ne a wurina."
+   ],
+   "text": "Fir'auna ya ce: Na'am, kuna da a wurina abin da kuka nẽmi na sakamako, kuma lalle ku a lõkacin nan haƙĩƙa daga muƙarrabai ne a wurina.",
+   "backSentences": [
+    "Pharaoh said: Yes, you have with me what you asked for of reward, and indeed you at that time will surely be among those brought near to me."
+   ],
+   "backTranslation": "Pharaoh said: Yes, you have with me what you asked for of reward, and indeed you at that time will surely be among those brought near to me.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:43",
+   "ar": "قال موسى للسحرة مريدًا إبطال سحرهم وإظهار أن ما جاء به ليس سحرًا: ألقوا ما تريدون إلقاءه من السحر.",
+   "sentences": [
+    "Mũsã ya ce wa masihirta, yanã nufin ɓãta sihirinsu da bayyana cẽwa abin da ya zo da shi bã sihiri ba ne: Ku jẽfa abin da kuke so ku jẽfa na sihiri."
+   ],
+   "text": "Mũsã ya ce wa masihirta, yanã nufin ɓãta sihirinsu da bayyana cẽwa abin da ya zo da shi bã sihiri ba ne: Ku jẽfa abin da kuke so ku jẽfa na sihiri.",
+   "backSentences": [
+    "Musa said to the magicians, intending to nullify their magic and to show that what he had come with was not magic: Throw what you wish to throw of magic."
+   ],
+   "backTranslation": "Musa said to the magicians, intending to nullify their magic and to show that what he had come with was not magic: Throw what you wish to throw of magic.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:44",
+   "ar": "فألقَوا حبالهم وعصيَّهم، وخُيِّل للناس أنها حيَّات تسعى، وأقسموا بعزة فرعون قائلين: إننا لنحن الغالبون.",
+   "sentences": [
+    "Sai suka jẽfa igiyõyinsu da sandunansu, kuma aka sanya wa mutãne tunãnin cẽwa sũ maciji ne sunã gudu, kuma suka yi rantsuwa da ɗaukakar Fir'auna, sunã cẽwa: Lalle mu, haƙĩƙa, mũ ne marinjãya."
+   ],
+   "text": "Sai suka jẽfa igiyõyinsu da sandunansu, kuma aka sanya wa mutãne tunãnin cẽwa sũ maciji ne sunã gudu, kuma suka yi rantsuwa da ɗaukakar Fir'auna, sunã cẽwa: Lalle mu, haƙĩƙa, mũ ne marinjãya.",
+   "backSentences": [
+    "So they threw their ropes and their staffs, and the people were made to imagine that they were serpents running, and they swore by the might of Pharaoh, saying: Indeed we, truly, we are the victors."
+   ],
+   "backTranslation": "So they threw their ropes and their staffs, and the people were made to imagine that they were serpents running, and they swore by the might of Pharaoh, saying: Indeed we, truly, we are the victors.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:45",
+   "ar": "فألقى موسى عصاه، فإذا هي حية عظيمة، تبتلع ما صدر منهم من إفك وتزوير.",
+   "sentences": [
+    "Sai Mũsã ya jẽfa sandarsa, sai ga ta wata babbar macijiya, tanã harhaɗe abin da ya fita daga gare su na ƙarya da ƙirƙira."
+   ],
+   "text": "Sai Mũsã ya jẽfa sandarsa, sai ga ta wata babbar macijiya, tanã harhaɗe abin da ya fita daga gare su na ƙarya da ƙirƙira.",
+   "backSentences": [
+    "So Musa threw his staff, and behold, it was a great serpent, swallowing up what came from them of falsehood and fabrication."
+   ],
+   "backTranslation": "So Musa threw his staff, and behold, it was a great serpent, swallowing up what came from them of falsehood and fabrication.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:46",
+   "ar": "فلما شاهدوا ذلك، وعلموا أنه ليس من تمويه السحرة، آمنوا بالله وسجدوا له، وقالوا: آمنَّا برب العالمين رب موسى وهارون.",
+   "sentences": [
+    "To, lõkacin da suka ga wannan, kuma suka san cẽwa bã daga yaudarar masihirta ba ne, sai suka yi ĩmãni da Allah kuma suka yi masa sujada, “Suka ce: \"Mun yi ĩmãni da Ubangijin halitta.\"” [Sũrar Ash-Shu'ara 26:47, ma'anar Alƙur'ãni ta Gummi] “\"Ubangijin Mũsa da Hãrũna.\"” [Sũrar Ash-Shu'ara 26:48, ma'anar Alƙur'ãni ta Gummi]."
+   ],
+   "text": "To, lõkacin da suka ga wannan, kuma suka san cẽwa bã daga yaudarar masihirta ba ne, sai suka yi ĩmãni da Allah kuma suka yi masa sujada, “Suka ce: \"Mun yi ĩmãni da Ubangijin halitta.\"” [Sũrar Ash-Shu'ara 26:47, ma'anar Alƙur'ãni ta Gummi] “\"Ubangijin Mũsa da Hãrũna.\"” [Sũrar Ash-Shu'ara 26:48, ma'anar Alƙur'ãni ta Gummi].",
+   "backSentences": [
+    "Then, when they saw that, and knew that it was not from the deception of the magicians, they believed in Allah and prostrated to Him, “They said: \"We have believed in the Lord of the worlds.\"” [Ash-Shu'ara 26:47, Gummi's translation of the meanings] “\"The Lord of Musa and Harun.\"” [Ash-Shu'ara 26:48, Gummi's translation of the meanings]."
+   ],
+   "backTranslation": "Then, when they saw that, and knew that it was not from the deception of the magicians, they believed in Allah and prostrated to Him, “They said: \"We have believed in the Lord of the worlds.\"” [Ash-Shu'ara 26:47, Gummi's translation of the meanings] “\"The Lord of Musa and Harun.\"” [Ash-Shu'ara 26:48, Gummi's translation of the meanings].",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:47",
+     "sura": 26,
+     "aya": 47,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Suka ce: \"Mun yi ĩmãni da Ubangijin halitta.\"",
+     "ar": "قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:48",
+     "sura": 26,
+     "aya": 48,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Ubangijin Mũsa da Hãrũna.\"",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:47",
+   "ar": "فلما شاهدوا ذلك، وعلموا أنه ليس من تمويه السحرة، آمنوا بالله وسجدوا له، وقالوا: آمنَّا برب العالمين رب موسى وهارون.",
+   "sentences": [
+    "To, lõkacin da suka ga wannan, kuma suka san cẽwa bã daga yaudarar masihirta ba ne, sai suka yi ĩmãni da Allah kuma suka yi masa sujada, “Suka ce: \"Mun yi ĩmãni da Ubangijin halitta.\"” [Sũrar Ash-Shu'ara 26:47, ma'anar Alƙur'ãni ta Gummi] “\"Ubangijin Mũsa da Hãrũna.\"” [Sũrar Ash-Shu'ara 26:48, ma'anar Alƙur'ãni ta Gummi]."
+   ],
+   "text": "To, lõkacin da suka ga wannan, kuma suka san cẽwa bã daga yaudarar masihirta ba ne, sai suka yi ĩmãni da Allah kuma suka yi masa sujada, “Suka ce: \"Mun yi ĩmãni da Ubangijin halitta.\"” [Sũrar Ash-Shu'ara 26:47, ma'anar Alƙur'ãni ta Gummi] “\"Ubangijin Mũsa da Hãrũna.\"” [Sũrar Ash-Shu'ara 26:48, ma'anar Alƙur'ãni ta Gummi].",
+   "backSentences": [
+    "Then, when they saw that, and knew that it was not from the deception of the magicians, they believed in Allah and prostrated to Him, “They said: \"We have believed in the Lord of the worlds.\"” [Ash-Shu'ara 26:47, Gummi's translation of the meanings] “\"The Lord of Musa and Harun.\"” [Ash-Shu'ara 26:48, Gummi's translation of the meanings]."
+   ],
+   "backTranslation": "Then, when they saw that, and knew that it was not from the deception of the magicians, they believed in Allah and prostrated to Him, “They said: \"We have believed in the Lord of the worlds.\"” [Ash-Shu'ara 26:47, Gummi's translation of the meanings] “\"The Lord of Musa and Harun.\"” [Ash-Shu'ara 26:48, Gummi's translation of the meanings].",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:47",
+     "sura": 26,
+     "aya": 47,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Suka ce: \"Mun yi ĩmãni da Ubangijin halitta.\"",
+     "ar": "قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:48",
+     "sura": 26,
+     "aya": 48,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Ubangijin Mũsa da Hãrũna.\"",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:48",
+   "ar": "فلما شاهدوا ذلك، وعلموا أنه ليس من تمويه السحرة، آمنوا بالله وسجدوا له، وقالوا: آمنَّا برب العالمين رب موسى وهارون.",
+   "sentences": [
+    "To, lõkacin da suka ga wannan, kuma suka san cẽwa bã daga yaudarar masihirta ba ne, sai suka yi ĩmãni da Allah kuma suka yi masa sujada, “Suka ce: \"Mun yi ĩmãni da Ubangijin halitta.\"” [Sũrar Ash-Shu'ara 26:47, ma'anar Alƙur'ãni ta Gummi] “\"Ubangijin Mũsa da Hãrũna.\"” [Sũrar Ash-Shu'ara 26:48, ma'anar Alƙur'ãni ta Gummi]."
+   ],
+   "text": "To, lõkacin da suka ga wannan, kuma suka san cẽwa bã daga yaudarar masihirta ba ne, sai suka yi ĩmãni da Allah kuma suka yi masa sujada, “Suka ce: \"Mun yi ĩmãni da Ubangijin halitta.\"” [Sũrar Ash-Shu'ara 26:47, ma'anar Alƙur'ãni ta Gummi] “\"Ubangijin Mũsa da Hãrũna.\"” [Sũrar Ash-Shu'ara 26:48, ma'anar Alƙur'ãni ta Gummi].",
+   "backSentences": [
+    "Then, when they saw that, and knew that it was not from the deception of the magicians, they believed in Allah and prostrated to Him, “They said: \"We have believed in the Lord of the worlds.\"” [Ash-Shu'ara 26:47, Gummi's translation of the meanings] “\"The Lord of Musa and Harun.\"” [Ash-Shu'ara 26:48, Gummi's translation of the meanings]."
+   ],
+   "backTranslation": "Then, when they saw that, and knew that it was not from the deception of the magicians, they believed in Allah and prostrated to Him, “They said: \"We have believed in the Lord of the worlds.\"” [Ash-Shu'ara 26:47, Gummi's translation of the meanings] “\"The Lord of Musa and Harun.\"” [Ash-Shu'ara 26:48, Gummi's translation of the meanings].",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:47",
+     "sura": 26,
+     "aya": 47,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Suka ce: \"Mun yi ĩmãni da Ubangijin halitta.\"",
+     "ar": "قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:48",
+     "sura": 26,
+     "aya": 48,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Ubangijin Mũsa da Hãrũna.\"",
+     "ar": "رَبِّ مُوسَىٰ وَهَارُونَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:49",
+   "ar": "قال فرعون للسحرة مستنكرًا: آمنتم لموسى بغير إذن مني، وقال موهمًا أنَّ فِعْل موسى سحر: إنه لكبيركم الذي علَّمكم السحر، فلسوف تعلمون ما ينزل بكم من عقاب: لأقطعنَّ أيديكم وأرجلكم من خلاف: بقطع اليد اليمنى والرجل اليسرى أو عكس ذلك، ولأصلبنَّكم أجمعين.",
+   "sentences": [
+    "Fir'auna ya ce wa masihirta yanã ƙin yarda: Kun yi ĩmãni da Mũsã bã da izni daga gare ni ba, kuma ya ce, yanã sanya musu tunãnin cẽwa aikin Mũsã sihiri ne: “Lalle ne shi, haƙĩƙa babbanku ne wanda ya kõya muku sihirin, to, zã ku sani.” [Sũrar Ash-Shu'ara 26:49, ma'anar Alƙur'ãni ta Gummi] – abin da zai sauka a kanku na uƙũba –: zan kakkãtse hannuwanku da kafãfunku a tarnaƙi: ta kakkãtse hannun dãma da kafar hagu kõ akasin haka, kuma haƙĩƙa zan tsĩrẽ ku gabã ɗaya."
+   ],
+   "text": "Fir'auna ya ce wa masihirta yanã ƙin yarda: Kun yi ĩmãni da Mũsã bã da izni daga gare ni ba, kuma ya ce, yanã sanya musu tunãnin cẽwa aikin Mũsã sihiri ne: “Lalle ne shi, haƙĩƙa babbanku ne wanda ya kõya muku sihirin, to, zã ku sani.” [Sũrar Ash-Shu'ara 26:49, ma'anar Alƙur'ãni ta Gummi] – abin da zai sauka a kanku na uƙũba –: zan kakkãtse hannuwanku da kafãfunku a tarnaƙi: ta kakkãtse hannun dãma da kafar hagu kõ akasin haka, kuma haƙĩƙa zan tsĩrẽ ku gabã ɗaya.",
+   "backSentences": [
+    "Pharaoh said to the magicians, disapproving: You believed in Musa without permission from me, and he said, giving them the impression that Musa's act was magic: “Indeed he, truly, is your chief who taught you the magic, so you will know.” [Ash-Shu'ara 26:49, Gummi's translation of the meanings] – what will befall you of punishment –: I will cut off your hands and your feet on opposite sides: by cutting off the right hand and the left foot or the reverse, and I will crucify you all together."
+   ],
+   "backTranslation": "Pharaoh said to the magicians, disapproving: You believed in Musa without permission from me, and he said, giving them the impression that Musa's act was magic: “Indeed he, truly, is your chief who taught you the magic, so you will know.” [Ash-Shu'ara 26:49, Gummi's translation of the meanings] – what will befall you of punishment –: I will cut off your hands and your feet on opposite sides: by cutting off the right hand and the left foot or the reverse, and I will crucify you all together.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:49",
+     "sura": 26,
+     "aya": 49,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne shi, haƙĩƙa babbanku ne wanda ya kõya muku sihirin, to, zã ku sani.",
+     "ar": "إِنَّهُ لَكَبِيرُكُمُ الَّذِي عَلَّمَكُمُ السِّحْرَ فَلَسَوْفَ تَعْلَمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:50",
+   "ar": "قال السحرة لفرعون: لا ضرر علينا فيما يلحقنا من عقاب الدنيا، إنا راجعون إلى ربنا فيعطينا النعيم المقيم. إنا نرجو أن يغفر لنا ربنا خطايانا من الشرك وغيره؛ لكوننا أول المؤمنين في قومك.",
+   "sentences": [
+    "Masihirta suka ce wa Fir'auna: Bãbu cũta a kanmu a cikin abin da zai sãme mu daga uƙũbar dũniya, lalle mu mãsu kõmãwa ne zuwa ga Ubangijinmu, sai Ya ba mu ni'ima mai dawwama.",
+    "Lalle mu munã kwaɗayin Ubangijinmu Ya gãfarta mana kurakuranmu na shirki da waninsa;",
+    "dõmin mun zama farkon mũminai a cikin mutãnenka."
+   ],
+   "text": "Masihirta suka ce wa Fir'auna: Bãbu cũta a kanmu a cikin abin da zai sãme mu daga uƙũbar dũniya, lalle mu mãsu kõmãwa ne zuwa ga Ubangijinmu, sai Ya ba mu ni'ima mai dawwama. Lalle mu munã kwaɗayin Ubangijinmu Ya gãfarta mana kurakuranmu na shirki da waninsa; dõmin mun zama farkon mũminai a cikin mutãnenka.",
+   "backSentences": [
+    "The magicians said to Pharaoh: There is no harm to us in what may befall us of the punishment of this world, indeed we are returning to our Lord, and He will give us lasting bliss.",
+    "Indeed we hope that our Lord will forgive us our faults of shirk and other than it;",
+    "because we have become the first of the believers among your people."
+   ],
+   "backTranslation": "The magicians said to Pharaoh: There is no harm to us in what may befall us of the punishment of this world, indeed we are returning to our Lord, and He will give us lasting bliss. Indeed we hope that our Lord will forgive us our faults of shirk and other than it; because we have become the first of the believers among your people.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.firawn",
+    "m.muminun",
+    "m.rabb",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:51",
+   "ar": "قال السحرة لفرعون: لا ضرر علينا فيما يلحقنا من عقاب الدنيا، إنا راجعون إلى ربنا فيعطينا النعيم المقيم. إنا نرجو أن يغفر لنا ربنا خطايانا من الشرك وغيره؛ لكوننا أول المؤمنين في قومك.",
+   "sentences": [
+    "Masihirta suka ce wa Fir'auna: Bãbu cũta a kanmu a cikin abin da zai sãme mu daga uƙũbar dũniya, lalle mu mãsu kõmãwa ne zuwa ga Ubangijinmu, sai Ya ba mu ni'ima mai dawwama.",
+    "Lalle mu munã kwaɗayin Ubangijinmu Ya gãfarta mana kurakuranmu na shirki da waninsa;",
+    "dõmin mun zama farkon mũminai a cikin mutãnenka."
+   ],
+   "text": "Masihirta suka ce wa Fir'auna: Bãbu cũta a kanmu a cikin abin da zai sãme mu daga uƙũbar dũniya, lalle mu mãsu kõmãwa ne zuwa ga Ubangijinmu, sai Ya ba mu ni'ima mai dawwama. Lalle mu munã kwaɗayin Ubangijinmu Ya gãfarta mana kurakuranmu na shirki da waninsa; dõmin mun zama farkon mũminai a cikin mutãnenka.",
+   "backSentences": [
+    "The magicians said to Pharaoh: There is no harm to us in what may befall us of the punishment of this world, indeed we are returning to our Lord, and He will give us lasting bliss.",
+    "Indeed we hope that our Lord will forgive us our faults of shirk and other than it;",
+    "because we have become the first of the believers among your people."
+   ],
+   "backTranslation": "The magicians said to Pharaoh: There is no harm to us in what may befall us of the punishment of this world, indeed we are returning to our Lord, and He will give us lasting bliss. Indeed we hope that our Lord will forgive us our faults of shirk and other than it; because we have become the first of the believers among your people.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.firawn",
+    "m.muminun",
+    "m.rabb",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:26:53",
    "ar": "فأرسل فرعون جنده- حين بلغه مسير بني إسرائيل- يجمعون جيشه من مدائن مملكته.",
    "sentences": [
