@@ -23,6 +23,7 @@ import { KEYS, KEYS_216, KEYS_ADD60 } from '../../scripts/ingest/quranenc-fetch.
 import { activateWorld } from '../../web/src/anylang/overlay'
 import { contentDir, isServed, MEANINGS_ONLY, nativeName, servedRows, worldRows } from '../../web/src/v2/lang/served'
 import { searchLangs } from '../../web/src/v2/lang/search'
+import { ENGLISH_UI_216, firstRunLanguage } from '../../web/src/v2/lang/first-run'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SIXTEEN = ['aa', 'ak', 'dag', 'ff', 'ilp', 'kbd', 'ko', 'lg', 'ln', 'luy', 'mdh', 'mos', 'nqo', 'om', 'rn', 'yao']
@@ -66,6 +67,14 @@ describe('the flag: listed with the English interface, no paid call (add216 §1)
     expect(Object.keys(k216).sort()).toEqual(['dag', 'ilp', 'kbd', 'ko', 'lg', 'luy', 'yao'])
     // Korean: the whole translation (korean_hamid), since Rowad's has no text for suras 14–35
     expect(k216.ko).toBe('korean_hamid')
+    // the first run (web/src/v2/lang/first-run.ts): these seven open in English, content and all; the nine of add60
+    // keep add-on 0072-add62 §2 (their meanings with the English interface)
+    expect([...ENGLISH_UI_216].sort()).toEqual(Object.keys(k216).sort())
+    for (const c of SIXTEEN) {
+      const want = ENGLISH_UI_216.has(c) || !isServed(c) ? { lang: 'en', content: 'en' } : { lang: 'en', content: c }
+      expect(firstRunLanguage([c === 'ko' ? 'ko-KR' : c], 'Europe/Amsterdam'), c).toEqual(want)
+      expect(firstRunLanguage([`${c}-SA`], 'Asia/Riyadh').lang, c).toBe('ar')
+    }
     for (const c of SIXTEEN) {
       const key = (extra.englishUi.langs as Record<string, string | null>)[c]
       expect(key ?? add60[c], c).toBeTruthy()
