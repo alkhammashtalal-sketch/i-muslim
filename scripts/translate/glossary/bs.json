@@ -2202,6 +2202,13 @@
    "render": "es-Suddi",
    "back": "as-Suddi",
    "how": "transliteration"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Zekerija",
+   "back": "Zakariyya",
+   "how": "transliteration"
   }
  },
  "templates": {
