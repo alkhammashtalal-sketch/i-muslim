@@ -1942,6 +1942,33 @@
    "translit": "Zakariyyā",
    "render": "Закариё",
    "back": "Zakariyya"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ибн Усаймин",
+   "back": "Ibn Uthaymin"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "Аъмаш",
+   "back": "al-A'mash"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Шақиқ",
+   "back": "Shaqiq"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "Абу Воил",
+   "back": "Abu Wa'il"
   }
  },
  "templates": {
