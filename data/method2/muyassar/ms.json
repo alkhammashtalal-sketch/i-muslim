@@ -8010,17 +8010,17 @@
    "sentences": [
     "Dia menurunkan al-Quran kepadamu dengan kebenaran yang tiada keraguan padanya, yang membenarkan kitab-kitab dan rasul-rasul sebelumnya; dan Dia menurunkan Taurat kepada Musa alaihissalam, dan Injil kepada Isa alaihissalam sebelum turunnya al-Quran;",
     "untuk memberi petunjuk kepada orang-orang yang bertakwa menuju iman serta kebaikan agama dan dunia mereka; dan Dia menurunkan apa yang membezakan antara yang benar dengan yang batil.",
-    "Dan orang-orang yang kufur terhadap ayat-ayat Allah yang diturunkan, bagi mereka azab yang besar.",
+    "Dan “orang-orang yang kufur ingkar akan ayat-ayat keterangan Allah itu” – yang diturunkan –, “bagi mereka azab seksa yang amat berat” [Ali 'Imran 3:4, terjemahan makna Basmeih].",
     "Dan Allah Maha Perkasa yang tidak dapat dikalahkan, lagi berhak membalas terhadap sesiapa yang menafikan hujah-hujah dan dalil-dalil-Nya serta keesaan-Nya dalam ketuhanan."
    ],
-   "text": "Dia menurunkan al-Quran kepadamu dengan kebenaran yang tiada keraguan padanya, yang membenarkan kitab-kitab dan rasul-rasul sebelumnya; dan Dia menurunkan Taurat kepada Musa alaihissalam, dan Injil kepada Isa alaihissalam sebelum turunnya al-Quran; untuk memberi petunjuk kepada orang-orang yang bertakwa menuju iman serta kebaikan agama dan dunia mereka; dan Dia menurunkan apa yang membezakan antara yang benar dengan yang batil. Dan orang-orang yang kufur terhadap ayat-ayat Allah yang diturunkan, bagi mereka azab yang besar. Dan Allah Maha Perkasa yang tidak dapat dikalahkan, lagi berhak membalas terhadap sesiapa yang menafikan hujah-hujah dan dalil-dalil-Nya serta keesaan-Nya dalam ketuhanan.",
+   "text": "Dia menurunkan al-Quran kepadamu dengan kebenaran yang tiada keraguan padanya, yang membenarkan kitab-kitab dan rasul-rasul sebelumnya; dan Dia menurunkan Taurat kepada Musa alaihissalam, dan Injil kepada Isa alaihissalam sebelum turunnya al-Quran; untuk memberi petunjuk kepada orang-orang yang bertakwa menuju iman serta kebaikan agama dan dunia mereka; dan Dia menurunkan apa yang membezakan antara yang benar dengan yang batil. Dan “orang-orang yang kufur ingkar akan ayat-ayat keterangan Allah itu” – yang diturunkan –, “bagi mereka azab seksa yang amat berat” [Ali 'Imran 3:4, terjemahan makna Basmeih]. Dan Allah Maha Perkasa yang tidak dapat dikalahkan, lagi berhak membalas terhadap sesiapa yang menafikan hujah-hujah dan dalil-dalil-Nya serta keesaan-Nya dalam ketuhanan.",
    "backSentences": [
     "He sent down the Quran to you with the truth in which there is no doubt, confirming the books and messengers before it; and He sent down the Torah to Moses, peace be upon him, and the Gospel to Jesus, peace be upon him, before the Quran was sent down;",
     "to guide the God-fearing to faith and to the good of their religion and their worldly life; and He sent down what distinguishes between the true and the false.",
-    "And those who disbelieved in the sent-down verses of Allah, for them is a great punishment.",
+    "And “those who disbelieve in the verses of evidence of Allah” – the sent-down ones –, “for them is a very severe punishment” [Ali 'Imran 3:4, translation of the meaning, Basmeih].",
     "And Allah is Almighty, who is not overcome, and entitled to requite whoever denies His proofs and evidences and His uniqueness in divinity."
    ],
-   "backTranslation": "He sent down the Quran to you with the truth in which there is no doubt, confirming the books and messengers before it; and He sent down the Torah to Moses, peace be upon him, and the Gospel to Jesus, peace be upon him, before the Quran was sent down; to guide the God-fearing to faith and to the good of their religion and their worldly life; and He sent down what distinguishes between the true and the false. And those who disbelieved in the sent-down verses of Allah, for them is a great punishment. And Allah is Almighty, who is not overcome, and entitled to requite whoever denies His proofs and evidences and His uniqueness in divinity.",
+   "backTranslation": "He sent down the Quran to you with the truth in which there is no doubt, confirming the books and messengers before it; and He sent down the Torah to Moses, peace be upon him, and the Gospel to Jesus, peace be upon him, before the Quran was sent down; to guide the God-fearing to faith and to the good of their religion and their worldly life; and He sent down what distinguishes between the true and the false. And “those who disbelieve in the verses of evidence of Allah” – the sent-down ones –, “for them is a very severe punishment” [Ali 'Imran 3:4, translation of the meaning, Basmeih]. And Allah is Almighty, who is not overcome, and entitled to requite whoever denies His proofs and evidences and His uniqueness in divinity.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
@@ -8033,7 +8033,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "orang-orang yang kufur ingkar akan ayat-ayat keterangan Allah itu",
+     "ar": "الَّذِينَ كَفَرُوا بِآيَاتِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bagi mereka azab seksa yang amat berat",
+     "ar": "لَهُمْ عَذَابٌ شَدِيدٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:4",
@@ -8041,17 +8065,17 @@
    "sentences": [
     "Dia menurunkan al-Quran kepadamu dengan kebenaran yang tiada keraguan padanya, yang membenarkan kitab-kitab dan rasul-rasul sebelumnya; dan Dia menurunkan Taurat kepada Musa alaihissalam, dan Injil kepada Isa alaihissalam sebelum turunnya al-Quran;",
     "untuk memberi petunjuk kepada orang-orang yang bertakwa menuju iman serta kebaikan agama dan dunia mereka; dan Dia menurunkan apa yang membezakan antara yang benar dengan yang batil.",
-    "Dan orang-orang yang kufur terhadap ayat-ayat Allah yang diturunkan, bagi mereka azab yang besar.",
+    "Dan “orang-orang yang kufur ingkar akan ayat-ayat keterangan Allah itu” – yang diturunkan –, “bagi mereka azab seksa yang amat berat” [Ali 'Imran 3:4, terjemahan makna Basmeih].",
     "Dan Allah Maha Perkasa yang tidak dapat dikalahkan, lagi berhak membalas terhadap sesiapa yang menafikan hujah-hujah dan dalil-dalil-Nya serta keesaan-Nya dalam ketuhanan."
    ],
-   "text": "Dia menurunkan al-Quran kepadamu dengan kebenaran yang tiada keraguan padanya, yang membenarkan kitab-kitab dan rasul-rasul sebelumnya; dan Dia menurunkan Taurat kepada Musa alaihissalam, dan Injil kepada Isa alaihissalam sebelum turunnya al-Quran; untuk memberi petunjuk kepada orang-orang yang bertakwa menuju iman serta kebaikan agama dan dunia mereka; dan Dia menurunkan apa yang membezakan antara yang benar dengan yang batil. Dan orang-orang yang kufur terhadap ayat-ayat Allah yang diturunkan, bagi mereka azab yang besar. Dan Allah Maha Perkasa yang tidak dapat dikalahkan, lagi berhak membalas terhadap sesiapa yang menafikan hujah-hujah dan dalil-dalil-Nya serta keesaan-Nya dalam ketuhanan.",
+   "text": "Dia menurunkan al-Quran kepadamu dengan kebenaran yang tiada keraguan padanya, yang membenarkan kitab-kitab dan rasul-rasul sebelumnya; dan Dia menurunkan Taurat kepada Musa alaihissalam, dan Injil kepada Isa alaihissalam sebelum turunnya al-Quran; untuk memberi petunjuk kepada orang-orang yang bertakwa menuju iman serta kebaikan agama dan dunia mereka; dan Dia menurunkan apa yang membezakan antara yang benar dengan yang batil. Dan “orang-orang yang kufur ingkar akan ayat-ayat keterangan Allah itu” – yang diturunkan –, “bagi mereka azab seksa yang amat berat” [Ali 'Imran 3:4, terjemahan makna Basmeih]. Dan Allah Maha Perkasa yang tidak dapat dikalahkan, lagi berhak membalas terhadap sesiapa yang menafikan hujah-hujah dan dalil-dalil-Nya serta keesaan-Nya dalam ketuhanan.",
    "backSentences": [
     "He sent down the Quran to you with the truth in which there is no doubt, confirming the books and messengers before it; and He sent down the Torah to Moses, peace be upon him, and the Gospel to Jesus, peace be upon him, before the Quran was sent down;",
     "to guide the God-fearing to faith and to the good of their religion and their worldly life; and He sent down what distinguishes between the true and the false.",
-    "And those who disbelieved in the sent-down verses of Allah, for them is a great punishment.",
+    "And “those who disbelieve in the verses of evidence of Allah” – the sent-down ones –, “for them is a very severe punishment” [Ali 'Imran 3:4, translation of the meaning, Basmeih].",
     "And Allah is Almighty, who is not overcome, and entitled to requite whoever denies His proofs and evidences and His uniqueness in divinity."
    ],
-   "backTranslation": "He sent down the Quran to you with the truth in which there is no doubt, confirming the books and messengers before it; and He sent down the Torah to Moses, peace be upon him, and the Gospel to Jesus, peace be upon him, before the Quran was sent down; to guide the God-fearing to faith and to the good of their religion and their worldly life; and He sent down what distinguishes between the true and the false. And those who disbelieved in the sent-down verses of Allah, for them is a great punishment. And Allah is Almighty, who is not overcome, and entitled to requite whoever denies His proofs and evidences and His uniqueness in divinity.",
+   "backTranslation": "He sent down the Quran to you with the truth in which there is no doubt, confirming the books and messengers before it; and He sent down the Torah to Moses, peace be upon him, and the Gospel to Jesus, peace be upon him, before the Quran was sent down; to guide the God-fearing to faith and to the good of their religion and their worldly life; and He sent down what distinguishes between the true and the false. And “those who disbelieve in the verses of evidence of Allah” – the sent-down ones –, “for them is a very severe punishment” [Ali 'Imran 3:4, translation of the meaning, Basmeih]. And Allah is Almighty, who is not overcome, and entitled to requite whoever denies His proofs and evidences and His uniqueness in divinity.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
@@ -8064,7 +8088,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "orang-orang yang kufur ingkar akan ayat-ayat keterangan Allah itu",
+     "ar": "الَّذِينَ كَفَرُوا بِآيَاتِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bagi mereka azab seksa yang amat berat",
+     "ar": "لَهُمْ عَذَابٌ شَدِيدٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:5",
@@ -8188,13 +8236,13 @@
    "id": "quran:3:10",
    "ar": "إن الذين جحدوا الدين الحق وأنكروه، لن تنفعهم أموالهم ولا أولادهم من عذاب الله شيئًا إن وقع بهم في الدنيا، ولن تدفعه عنهم في الآخرة، وهؤلاء هم حطب النار يوم القيامة.",
    "sentences": [
-    "Sesungguhnya orang-orang yang menolak agama yang benar dan mengingkarinya, harta dan anak-anak mereka sekali-kali tidak akan memberi manfaat kepada mereka daripada azab Allah walau sedikit pun jika ia menimpa mereka di dunia, dan tidak akan menolaknya daripada mereka di akhirat; dan mereka itulah kayu api neraka pada Hari Kiamat."
+    "Orang-orang yang menolak agama yang benar dan mengingkarinya: “Sebenarnya harta benda orang-orang kafir, dan juga anak-pinak mereka tidak sekali-kali akan menyelamatkan mereka dari (azab seksa) Allah sedikit juapun” [Ali 'Imran 3:10, terjemahan makna Basmeih] jika ia menimpa mereka di dunia, dan tidak akan menolaknya daripada mereka di akhirat; dan mereka itulah kayu api neraka pada Hari Kiamat."
    ],
-   "text": "Sesungguhnya orang-orang yang menolak agama yang benar dan mengingkarinya, harta dan anak-anak mereka sekali-kali tidak akan memberi manfaat kepada mereka daripada azab Allah walau sedikit pun jika ia menimpa mereka di dunia, dan tidak akan menolaknya daripada mereka di akhirat; dan mereka itulah kayu api neraka pada Hari Kiamat.",
+   "text": "Orang-orang yang menolak agama yang benar dan mengingkarinya: “Sebenarnya harta benda orang-orang kafir, dan juga anak-pinak mereka tidak sekali-kali akan menyelamatkan mereka dari (azab seksa) Allah sedikit juapun” [Ali 'Imran 3:10, terjemahan makna Basmeih] jika ia menimpa mereka di dunia, dan tidak akan menolaknya daripada mereka di akhirat; dan mereka itulah kayu api neraka pada Hari Kiamat.",
    "backSentences": [
-    "Indeed those who rejected the true religion and denied it, their wealth and their children will never benefit them against Allah's punishment in the least if it befalls them in the world, and will not ward it off from them in the hereafter; and they are the fuel of the Fire on the Day of Resurrection."
+    "Those who rejected the true religion and denied it: “Indeed the wealth of the disbelievers, and their children too, will never save them from (the punishment of) Allah in the least” [Ali 'Imran 3:10, translation of the meaning, Basmeih] if it befalls them in the world, and will not ward it off from them in the hereafter; and they are the fuel of the Fire on the Day of Resurrection."
    ],
-   "backTranslation": "Indeed those who rejected the true religion and denied it, their wealth and their children will never benefit them against Allah's punishment in the least if it befalls them in the world, and will not ward it off from them in the hereafter; and they are the fuel of the Fire on the Day of Resurrection.",
+   "backTranslation": "Those who rejected the true religion and denied it: “Indeed the wealth of the disbelievers, and their children too, will never save them from (the punishment of) Allah in the least” [Ali 'Imran 3:10, translation of the meaning, Basmeih] if it befalls them in the world, and will not ward it off from them in the hereafter; and they are the fuel of the Fire on the Day of Resurrection.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -8205,7 +8253,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:10",
+     "sura": 3,
+     "aya": 10,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sebenarnya harta benda orang-orang kafir, dan juga anak-pinak mereka tidak sekali-kali akan menyelamatkan mereka dari (azab seksa) Allah sedikit juapun",
+     "ar": "إِنَّ الَّذِينَ كَفَرُوا لَن تُغْنِيَ عَنْهُمْ أَمْوَالُهُمْ وَلَا أَوْلَادُهُم مِّنَ اللَّهِ شَيْئًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:11",
@@ -8678,15 +8739,15 @@
    "id": "quran:3:31",
    "ar": "قل -أيها الرسول-: إن كنتم تحبون الله حقا فاتبعوني وآمنوا بي ظاهرًا وباطنًا، يحببكم الله، ويمحُ ذنوبكم، فإنه غفور لذنوب عباده المؤمنين، رحيم بهم. وهذه الآية الكريمة حاكمة على كل من ادعى محبة الله -تعالى- وليس متبعًا لنبيه محمد صلى الله عيه وسلم حق الاتباع، مطيعًا له في أمره ونهيه، فإنه كاذب في دعواه حتى يتابع الرسول صلى الله عليه وسلم حق الاتباع.",
    "sentences": [
-    "Katakanlah – wahai Rasul –: jika kamu benar-benar mencintai Allah maka ikutilah aku dan berimanlah kepadaku secara zahir dan batin, nescaya Allah mencintai kamu, dan menghapuskan dosa-dosa kamu, kerana Dia Maha Pengampun terhadap dosa-dosa hamba-hamba-Nya yang beriman, Maha Penyayang terhadap mereka.",
+    "“Katakanlah (wahai Muhammad): \"Jika benar kamu mengasihi Allah maka ikutilah daku” – dan berimanlah kepadaku secara zahir dan batin –, “nescaya Allah mengasihi kamu” [Ali 'Imran 3:31, terjemahan makna Basmeih], dan menghapuskan dosa-dosa kamu, kerana Dia Maha Pengampun terhadap dosa-dosa hamba-hamba-Nya yang beriman, Maha Penyayang terhadap mereka.",
     "Dan ayat yang mulia ini menjadi hakim ke atas setiap orang yang mendakwa mencintai Allah – Taala – sedangkan dia tidak mengikuti Nabi-Nya Muhammad ﷺ dengan sebenar-benar ikutan, mentaatinya pada perintah dan larangannya, maka sesungguhnya dia berdusta dalam dakwaannya sehingga dia mengikuti Rasul ﷺ dengan sebenar-benar ikutan."
    ],
-   "text": "Katakanlah – wahai Rasul –: jika kamu benar-benar mencintai Allah maka ikutilah aku dan berimanlah kepadaku secara zahir dan batin, nescaya Allah mencintai kamu, dan menghapuskan dosa-dosa kamu, kerana Dia Maha Pengampun terhadap dosa-dosa hamba-hamba-Nya yang beriman, Maha Penyayang terhadap mereka. Dan ayat yang mulia ini menjadi hakim ke atas setiap orang yang mendakwa mencintai Allah – Taala – sedangkan dia tidak mengikuti Nabi-Nya Muhammad ﷺ dengan sebenar-benar ikutan, mentaatinya pada perintah dan larangannya, maka sesungguhnya dia berdusta dalam dakwaannya sehingga dia mengikuti Rasul ﷺ dengan sebenar-benar ikutan.",
+   "text": "“Katakanlah (wahai Muhammad): \"Jika benar kamu mengasihi Allah maka ikutilah daku” – dan berimanlah kepadaku secara zahir dan batin –, “nescaya Allah mengasihi kamu” [Ali 'Imran 3:31, terjemahan makna Basmeih], dan menghapuskan dosa-dosa kamu, kerana Dia Maha Pengampun terhadap dosa-dosa hamba-hamba-Nya yang beriman, Maha Penyayang terhadap mereka. Dan ayat yang mulia ini menjadi hakim ke atas setiap orang yang mendakwa mencintai Allah – Taala – sedangkan dia tidak mengikuti Nabi-Nya Muhammad ﷺ dengan sebenar-benar ikutan, mentaatinya pada perintah dan larangannya, maka sesungguhnya dia berdusta dalam dakwaannya sehingga dia mengikuti Rasul ﷺ dengan sebenar-benar ikutan.",
    "backSentences": [
-    "Say – O Messenger –: if you truly love Allah then follow me and believe in me outwardly and inwardly, Allah will love you, and erase your sins, for He is Forgiving of the sins of His believing servants, Merciful to them.",
+    "“Say (O Muhammad): \"If you truly love Allah, then follow me” – and believe in me outwardly and inwardly –, “Allah will love you” [Ali 'Imran 3:31, translation of the meaning, Basmeih], and erase your sins, for He is Forgiving of the sins of His believing servants, Merciful to them.",
     "And this noble verse is a judge over everyone who claims to love Allah – the Exalted – while not following His Prophet Muhammad ﷺ with true following, obeying him in his command and prohibition, for he is false in his claim until he follows the Messenger ﷺ with true following."
    ],
-   "backTranslation": "Say – O Messenger –: if you truly love Allah then follow me and believe in me outwardly and inwardly, Allah will love you, and erase your sins, for He is Forgiving of the sins of His believing servants, Merciful to them. And this noble verse is a judge over everyone who claims to love Allah – the Exalted – while not following His Prophet Muhammad ﷺ with true following, obeying him in his command and prohibition, for he is false in his claim until he follows the Messenger ﷺ with true following.",
+   "backTranslation": "“Say (O Muhammad): \"If you truly love Allah, then follow me” – and believe in me outwardly and inwardly –, “Allah will love you” [Ali 'Imran 3:31, translation of the meaning, Basmeih], and erase your sins, for He is Forgiving of the sins of His believing servants, Merciful to them. And this noble verse is a judge over everyone who claims to love Allah – the Exalted – while not following His Prophet Muhammad ﷺ with true following, obeying him in his command and prohibition, for he is false in his claim until he follows the Messenger ﷺ with true following.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -8697,7 +8758,34 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:31",
+     "sura": 3,
+     "aya": 31,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Katakanlah (wahai Muhammad): \"Jika benar kamu mengasihi Allah maka ikutilah daku",
+     "ar": "قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:31",
+     "sura": 3,
+     "aya": 31,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "nescaya Allah mengasihi kamu",
+     "ar": "يُحْبِبْكُمُ اللَّهُ",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.rasul": "inside the human translation quoted: Basmeih renders the vocative «أيها الرسول» as «(wahai Muhammad)»"
+   }
   },
   {
    "id": "quran:3:32",
@@ -8784,15 +8872,15 @@
    "sentences": [
     "Ingatlah – wahai Rasul – apa yang berlaku pada urusan Maryam, ibunya, dan anaknya Isa alaihissalam;",
     "untuk engkau menolak dengan itu orang-orang yang mendakwa ketuhanan Isa atau bahawa dia anak kepada Allah, Maha Suci Dia, apabila isteri Imran berkata ketika dia mengandung: wahai Tuhanku, sesungguhnya aku telah menjadikan untuk-Mu apa yang ada dalam perutku sebagai yang ikhlas untuk-Mu, untuk berkhidmat di \"Baitulmaqdis\", maka terimalah daripadaku;",
-    "sesungguhnya Engkau semata-mata Maha Mendengar doaku, Maha Mengetahui niatku."
+    "“sesungguhnya Engkaulah Yang Maha Mendengar” – semata-mata, akan doaku –, “lagi Maha Mengetahui” [Ali 'Imran 3:35, terjemahan makna Basmeih] – akan niatku –."
    ],
-   "text": "Ingatlah – wahai Rasul – apa yang berlaku pada urusan Maryam, ibunya, dan anaknya Isa alaihissalam; untuk engkau menolak dengan itu orang-orang yang mendakwa ketuhanan Isa atau bahawa dia anak kepada Allah, Maha Suci Dia, apabila isteri Imran berkata ketika dia mengandung: wahai Tuhanku, sesungguhnya aku telah menjadikan untuk-Mu apa yang ada dalam perutku sebagai yang ikhlas untuk-Mu, untuk berkhidmat di \"Baitulmaqdis\", maka terimalah daripadaku; sesungguhnya Engkau semata-mata Maha Mendengar doaku, Maha Mengetahui niatku.",
+   "text": "Ingatlah – wahai Rasul – apa yang berlaku pada urusan Maryam, ibunya, dan anaknya Isa alaihissalam; untuk engkau menolak dengan itu orang-orang yang mendakwa ketuhanan Isa atau bahawa dia anak kepada Allah, Maha Suci Dia, apabila isteri Imran berkata ketika dia mengandung: wahai Tuhanku, sesungguhnya aku telah menjadikan untuk-Mu apa yang ada dalam perutku sebagai yang ikhlas untuk-Mu, untuk berkhidmat di \"Baitulmaqdis\", maka terimalah daripadaku; “sesungguhnya Engkaulah Yang Maha Mendengar” – semata-mata, akan doaku –, “lagi Maha Mengetahui” [Ali 'Imran 3:35, terjemahan makna Basmeih] – akan niatku –.",
    "backSentences": [
     "Remember – O Messenger – what happened in the affair of Maryam, her mother, and her son Jesus, peace be upon him;",
     "so that you refute thereby those who claimed the divinity of Jesus or that he is Allah's son, glory be to Him, when the wife of Imran said as she conceived: my Lord, I have dedicated to You what is in my womb, sincerely for You, for the service of \"Bayt al-Maqdis\", so accept it from me;",
-    "indeed You alone are the Hearer of my supplication, the Knower of my intention."
+    "“indeed it is You who are the All-Hearing” – You alone, of my supplication –, “and All-Knowing” [Ali 'Imran 3:35, translation of the meaning, Basmeih] – of my intention –."
    ],
-   "backTranslation": "Remember – O Messenger – what happened in the affair of Maryam, her mother, and her son Jesus, peace be upon him; so that you refute thereby those who claimed the divinity of Jesus or that he is Allah's son, glory be to Him, when the wife of Imran said as she conceived: my Lord, I have dedicated to You what is in my womb, sincerely for You, for the service of \"Bayt al-Maqdis\", so accept it from me; indeed You alone are the Hearer of my supplication, the Knower of my intention.",
+   "backTranslation": "Remember – O Messenger – what happened in the affair of Maryam, her mother, and her son Jesus, peace be upon him; so that you refute thereby those who claimed the divinity of Jesus or that he is Allah's son, glory be to Him, when the wife of Imran said as she conceived: my Lord, I have dedicated to You what is in my womb, sincerely for You, for the service of \"Bayt al-Maqdis\", so accept it from me; “indeed it is You who are the All-Hearing” – You alone, of my supplication –, “and All-Knowing” [Ali 'Imran 3:35, translation of the meaning, Basmeih] – of my intention –.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
@@ -8802,7 +8890,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:35",
+     "sura": 3,
+     "aya": 35,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sesungguhnya Engkaulah Yang Maha Mendengar",
+     "ar": "إِنَّكَ أَنتَ السَّمِيعُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:35",
+     "sura": 3,
+     "aya": 35,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lagi Maha Mengetahui",
+     "ar": "الْعَلِيمُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:36",
@@ -8843,17 +8955,17 @@
    "id": "quran:3:37",
    "ar": "فاستجاب الله دعاءها وقبل منها نَذْرها أحسن قَبول، وتولَّى ابنتها مريم بالرعاية فأنبتها نباتًا حسنًا، ويسَّر الله لها زكريا عليه السلام كافلا فأسكنها في مكان عبادته، وكان كلَّما دخل عليها هذا المكان وجد عندها رزقًا هنيئًا معدّاً قال: يا مريم من أين لكِ هذا الرزق الطيب؟ قالت: هو رزق من عند الله. إن الله -بفضله- يرزق مَن يشاء مِن خلقه بغير حساب.",
    "sentences": [
-    "Maka Allah memperkenankan doanya dan menerima nazarnya dengan penerimaan yang sebaik-baiknya, dan menguruskan puterinya Maryam dengan penjagaan lalu menumbuhkannya dengan pertumbuhan yang baik, dan Allah memudahkan baginya Zakaria alaihissalam sebagai penjaga lalu dia menempatkannya di tempat ibadatnya, dan setiap kali dia masuk menemuinya di tempat ini dia mendapati di sisinya rezeki yang lazat yang telah tersedia, dia berkata: wahai Maryam, dari manakah engkau memperoleh rezeki yang baik ini?",
+    "Maka Allah memperkenankan doanya dan menerima nazarnya dengan penerimaan yang sebaik-baiknya, dan menguruskan puterinya Maryam dengan penjagaan lalu menumbuhkannya dengan pertumbuhan yang baik, dan Allah memudahkan baginya Zakaria alaihissalam sebagai penjaga lalu dia menempatkannya di tempat ibadatnya, dan setiap kali dia masuk menemuinya di tempat ini “ia dapati rezeki” – yang lazat lagi tersedia – di sisinya, “Nabi Zakaria bertanya:\" Wahai Maryam dari mana engkau dapati” [Ali 'Imran 3:37, terjemahan makna Basmeih] rezeki yang baik ini?",
     "Maryam menjawab: ia rezeki “dari Allah”.",
     "“sesungguhnya Allah” – dengan kurnia-Nya – “memberikan rezeki kepada sesiapa yang dikehendakiNya” [Ali 'Imran 3:37, terjemahan makna Basmeih] daripada makhluk-Nya tanpa hisab."
    ],
-   "text": "Maka Allah memperkenankan doanya dan menerima nazarnya dengan penerimaan yang sebaik-baiknya, dan menguruskan puterinya Maryam dengan penjagaan lalu menumbuhkannya dengan pertumbuhan yang baik, dan Allah memudahkan baginya Zakaria alaihissalam sebagai penjaga lalu dia menempatkannya di tempat ibadatnya, dan setiap kali dia masuk menemuinya di tempat ini dia mendapati di sisinya rezeki yang lazat yang telah tersedia, dia berkata: wahai Maryam, dari manakah engkau memperoleh rezeki yang baik ini? Maryam menjawab: ia rezeki “dari Allah”. “sesungguhnya Allah” – dengan kurnia-Nya – “memberikan rezeki kepada sesiapa yang dikehendakiNya” [Ali 'Imran 3:37, terjemahan makna Basmeih] daripada makhluk-Nya tanpa hisab.",
+   "text": "Maka Allah memperkenankan doanya dan menerima nazarnya dengan penerimaan yang sebaik-baiknya, dan menguruskan puterinya Maryam dengan penjagaan lalu menumbuhkannya dengan pertumbuhan yang baik, dan Allah memudahkan baginya Zakaria alaihissalam sebagai penjaga lalu dia menempatkannya di tempat ibadatnya, dan setiap kali dia masuk menemuinya di tempat ini “ia dapati rezeki” – yang lazat lagi tersedia – di sisinya, “Nabi Zakaria bertanya:\" Wahai Maryam dari mana engkau dapati” [Ali 'Imran 3:37, terjemahan makna Basmeih] rezeki yang baik ini? Maryam menjawab: ia rezeki “dari Allah”. “sesungguhnya Allah” – dengan kurnia-Nya – “memberikan rezeki kepada sesiapa yang dikehendakiNya” [Ali 'Imran 3:37, terjemahan makna Basmeih] daripada makhluk-Nya tanpa hisab.",
    "backSentences": [
-    "So Allah answered her prayer and accepted her vow in the best acceptance, and took her daughter Maryam in care and made her grow in a good growth, and Allah made it easy for her that Zechariah, peace be upon him, be her guardian and he lodged her in his place of worship, and whenever he entered upon her in this place he found with her pleasant provision ready, he said: O Maryam, from where do you get this good provision?",
+    "So Allah answered her prayer and accepted her vow in the best acceptance, and took her daughter Maryam in care and made her grow in a good growth, and Allah made it easy for her that Zechariah, peace be upon him, be her guardian and he lodged her in his place of worship, and whenever he entered upon her in this place “he found provision” – pleasant and ready – with her, “the Prophet Zakariyya asked:\" O Maryam, from where did you get” [Ali 'Imran 3:37, translation of the meaning, Basmeih] this good provision?",
     "Maryam replied: it is provision “from Allah”.",
     "“indeed Allah” – by His bounty – “gives provision to whomever He wills” [Ali 'Imran 3:37, translation of the meaning, Basmeih] of His creation without reckoning."
    ],
-   "backTranslation": "So Allah answered her prayer and accepted her vow in the best acceptance, and took her daughter Maryam in care and made her grow in a good growth, and Allah made it easy for her that Zechariah, peace be upon him, be her guardian and he lodged her in his place of worship, and whenever he entered upon her in this place he found with her pleasant provision ready, he said: O Maryam, from where do you get this good provision? Maryam replied: it is provision “from Allah”. “indeed Allah” – by His bounty – “gives provision to whomever He wills” [Ali 'Imran 3:37, translation of the meaning, Basmeih] of His creation without reckoning.",
+   "backTranslation": "So Allah answered her prayer and accepted her vow in the best acceptance, and took her daughter Maryam in care and made her grow in a good growth, and Allah made it easy for her that Zechariah, peace be upon him, be her guardian and he lodged her in his place of worship, and whenever he entered upon her in this place “he found provision” – pleasant and ready – with her, “the Prophet Zakariyya asked:\" O Maryam, from where did you get” [Ali 'Imran 3:37, translation of the meaning, Basmeih] this good provision? Maryam replied: it is provision “from Allah”. “indeed Allah” – by His bounty – “gives provision to whomever He wills” [Ali 'Imran 3:37, translation of the meaning, Basmeih] of His creation without reckoning.",
    "glossaryTerms": [
     "m.allah",
     "m.as"
@@ -8900,6 +9012,28 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "memberikan rezeki kepada sesiapa yang dikehendakiNya",
      "ar": "يَرْزُقُ مَن يَشَاءُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ia dapati rezeki",
+     "ar": "وَجَدَ عِندَهَا رِزْقًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Nabi Zakaria bertanya:\" Wahai Maryam dari mana engkau dapati",
+     "ar": "قَالَ يَا مَرْيَمُ أَنَّىٰ لَكِ",
      "span": true
     }
    ]
@@ -9195,15 +9329,15 @@
    "id": "quran:3:49",
    "ar": "ويجعله رسولا إلى بني إسرائيل، ويقول لهم: إني قد جئتكم بعلامة من ربكم تدلُّ على أني مرسل من الله، وهي أني أصنع لكم من الطين مثل شكل الطير، فأنفخ فيه فيكون طيرًا حقيقيا بإذن الله، وأَشفي مَن وُلِد أعمى، ومَن به برص، وأُحيي من كان ميتًا بإذن الله، وأخبركم بما تأكلون وتدَّخرون في بيوتكم من طعامكم. إن في هذه الأمور العظيمة التي ليست في قدرة البشر لدليلا على أني نبي الله ورسوله، إن كنتم مصدِّقين حجج الله وآياته، مقرِّين بتوحيده.",
    "sentences": [
-    "Dan Dia menjadikannya seorang rasul kepada Bani Israil, dan dia berkata kepada mereka: sesungguhnya aku telah datang kepada kamu dengan satu tanda daripada Tuhan kamu yang menunjukkan bahawa aku diutus oleh Allah, iaitu aku membuat untuk kamu daripada tanah liat seperti bentuk burung, lalu aku meniupnya maka ia menjadi burung yang sebenar dengan izin Allah, dan aku menyembuhkan orang yang dilahirkan buta dan orang yang berpenyakit sopak, dan aku menghidupkan orang yang telah mati dengan izin Allah, dan aku memberitahu kamu apa yang kamu makan dan simpan di rumah-rumah kamu daripada makanan kamu.",
+    "Dan Dia menjadikannya seorang rasul kepada Bani Israil, dan dia berkata kepada mereka: sesungguhnya aku telah datang kepada kamu dengan satu tanda daripada Tuhan kamu yang menunjukkan bahawa aku diutus oleh Allah, iaitu aku membuat untuk kamu daripada tanah liat “seperti bentuk burung, kemudian aku tiup padanya lalu menjadilah ia seekor burung (yang hidup) dengan izin Allah” [Ali 'Imran 3:49, terjemahan makna Basmeih], dan aku menyembuhkan orang yang dilahirkan buta dan orang yang berpenyakit sopak, dan aku menghidupkan orang yang telah mati dengan izin Allah, dan aku memberitahu kamu apa yang kamu makan dan simpan di rumah-rumah kamu daripada makanan kamu.",
     "Sesungguhnya dalam perkara-perkara besar ini yang bukan dalam kemampuan manusia terdapat bukti bahawa aku nabi Allah dan Rasul-Nya, jika kamu membenarkan hujah-hujah Allah dan ayat-ayat-Nya, mengakui keesaan-Nya."
    ],
-   "text": "Dan Dia menjadikannya seorang rasul kepada Bani Israil, dan dia berkata kepada mereka: sesungguhnya aku telah datang kepada kamu dengan satu tanda daripada Tuhan kamu yang menunjukkan bahawa aku diutus oleh Allah, iaitu aku membuat untuk kamu daripada tanah liat seperti bentuk burung, lalu aku meniupnya maka ia menjadi burung yang sebenar dengan izin Allah, dan aku menyembuhkan orang yang dilahirkan buta dan orang yang berpenyakit sopak, dan aku menghidupkan orang yang telah mati dengan izin Allah, dan aku memberitahu kamu apa yang kamu makan dan simpan di rumah-rumah kamu daripada makanan kamu. Sesungguhnya dalam perkara-perkara besar ini yang bukan dalam kemampuan manusia terdapat bukti bahawa aku nabi Allah dan Rasul-Nya, jika kamu membenarkan hujah-hujah Allah dan ayat-ayat-Nya, mengakui keesaan-Nya.",
+   "text": "Dan Dia menjadikannya seorang rasul kepada Bani Israil, dan dia berkata kepada mereka: sesungguhnya aku telah datang kepada kamu dengan satu tanda daripada Tuhan kamu yang menunjukkan bahawa aku diutus oleh Allah, iaitu aku membuat untuk kamu daripada tanah liat “seperti bentuk burung, kemudian aku tiup padanya lalu menjadilah ia seekor burung (yang hidup) dengan izin Allah” [Ali 'Imran 3:49, terjemahan makna Basmeih], dan aku menyembuhkan orang yang dilahirkan buta dan orang yang berpenyakit sopak, dan aku menghidupkan orang yang telah mati dengan izin Allah, dan aku memberitahu kamu apa yang kamu makan dan simpan di rumah-rumah kamu daripada makanan kamu. Sesungguhnya dalam perkara-perkara besar ini yang bukan dalam kemampuan manusia terdapat bukti bahawa aku nabi Allah dan Rasul-Nya, jika kamu membenarkan hujah-hujah Allah dan ayat-ayat-Nya, mengakui keesaan-Nya.",
    "backSentences": [
-    "And He makes him a messenger to the Children of Israel, and he says to them: I have come to you with a sign from your Lord showing that I am sent by Allah, namely that I make for you from clay the likeness of a bird, then I breathe into it and it becomes a real bird by Allah's permission, and I heal the one born blind and the leper, and I bring to life the one who was dead by Allah's permission, and I tell you what you eat and store in your houses of your food.",
+    "And He makes him a messenger to the Children of Israel, and he says to them: I have come to you with a sign from your Lord showing that I am sent by Allah, namely that I make for you from clay “like the shape of a bird, then I blow into it and it becomes a bird (a living one) by Allah's permission” [Ali 'Imran 3:49, translation of the meaning, Basmeih], and I heal the one born blind and the leper, and I bring to life the one who was dead by Allah's permission, and I tell you what you eat and store in your houses of your food.",
     "Indeed in these great matters that are not within human power is proof that I am Allah's prophet and His messenger, if you believe Allah's proofs and His verses, acknowledging His oneness."
    ],
-   "backTranslation": "And He makes him a messenger to the Children of Israel, and he says to them: I have come to you with a sign from your Lord showing that I am sent by Allah, namely that I make for you from clay the likeness of a bird, then I breathe into it and it becomes a real bird by Allah's permission, and I heal the one born blind and the leper, and I bring to life the one who was dead by Allah's permission, and I tell you what you eat and store in your houses of your food. Indeed in these great matters that are not within human power is proof that I am Allah's prophet and His messenger, if you believe Allah's proofs and His verses, acknowledging His oneness.",
+   "backTranslation": "And He makes him a messenger to the Children of Israel, and he says to them: I have come to you with a sign from your Lord showing that I am sent by Allah, namely that I make for you from clay “like the shape of a bird, then I blow into it and it becomes a bird (a living one) by Allah's permission” [Ali 'Imran 3:49, translation of the meaning, Basmeih], and I heal the one born blind and the leper, and I bring to life the one who was dead by Allah's permission, and I tell you what you eat and store in your houses of your food. Indeed in these great matters that are not within human power is proof that I am Allah's prophet and His messenger, if you believe Allah's proofs and His verses, acknowledging His oneness.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
@@ -9212,7 +9346,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:49",
+     "sura": 3,
+     "aya": 49,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "seperti bentuk burung, kemudian aku tiup padanya lalu menjadilah ia seekor burung (yang hidup) dengan izin Allah",
+     "ar": "كَهَيْئَةِ الطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًا بِإِذْنِ اللَّهِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:50",
@@ -9417,17 +9564,17 @@
    "id": "quran:3:59",
    "ar": "إنَّ خَلْقَ الله لعيسى من غير أب مثَلُه كمثل خلق الله لآدم من غير أب ولا أم، إذ خلقه من تراب الأرض، ثم قال له: \"كن بشرًا\" فكان. فدعوى إلهية عيسى لكونه خلق من غير أب دعوى باطلة؛ فآدم عليه السلام خلق من غير أب ولا أم، واتفق الجميع على أنه عَبْد من عباد الله.",
    "sentences": [
-    "Sesungguhnya penciptaan Allah akan Isa tanpa bapa, perumpamaannya seperti penciptaan Allah akan Adam tanpa bapa dan tanpa ibu, apabila Dia menciptakannya daripada tanah bumi, kemudian berfirman kepadanya: (Kun), iaitu: jadilah manusia, maka jadilah dia.",
+    "Sesungguhnya penciptaan Allah akan Isa tanpa bapa, perumpamaannya seperti penciptaan Allah akan Adam tanpa bapa dan tanpa ibu, apabila “Allah telah menciptakan Adam dari tanah” – bumi –, “lalu berfirman kepadanya” [Ali 'Imran 3:59, terjemahan makna Basmeih]: (Kun) – seorang manusia –, maka jadilah dia.",
     "Maka dakwaan ketuhanan Isa kerana dia dicipta tanpa bapa ialah dakwaan yang batil;",
     "kerana Adam alaihissalam dicipta tanpa bapa dan tanpa ibu, dan semua bersepakat bahawa dia salah seorang hamba daripada hamba-hamba Allah."
    ],
-   "text": "Sesungguhnya penciptaan Allah akan Isa tanpa bapa, perumpamaannya seperti penciptaan Allah akan Adam tanpa bapa dan tanpa ibu, apabila Dia menciptakannya daripada tanah bumi, kemudian berfirman kepadanya: (Kun), iaitu: jadilah manusia, maka jadilah dia. Maka dakwaan ketuhanan Isa kerana dia dicipta tanpa bapa ialah dakwaan yang batil; kerana Adam alaihissalam dicipta tanpa bapa dan tanpa ibu, dan semua bersepakat bahawa dia salah seorang hamba daripada hamba-hamba Allah.",
+   "text": "Sesungguhnya penciptaan Allah akan Isa tanpa bapa, perumpamaannya seperti penciptaan Allah akan Adam tanpa bapa dan tanpa ibu, apabila “Allah telah menciptakan Adam dari tanah” – bumi –, “lalu berfirman kepadanya” [Ali 'Imran 3:59, terjemahan makna Basmeih]: (Kun) – seorang manusia –, maka jadilah dia. Maka dakwaan ketuhanan Isa kerana dia dicipta tanpa bapa ialah dakwaan yang batil; kerana Adam alaihissalam dicipta tanpa bapa dan tanpa ibu, dan semua bersepakat bahawa dia salah seorang hamba daripada hamba-hamba Allah.",
    "backSentences": [
-    "Indeed Allah's creation of Jesus without a father is like Allah's creation of Adam without father or mother, when He created him from the dust of the earth, then said to him: (Kun), that is: be a human,, and he was.",
+    "Indeed Allah's creation of Jesus without a father is like Allah's creation of Adam without father or mother, when “Allah created Adam from dust” – of the earth –, “then said to him” [Ali 'Imran 3:59, translation of the meaning, Basmeih]: (Kun) – a human being –, and he was.",
     "So the claim of Jesus's divinity because he was created without a father is a false claim;",
     "for Adam, peace be upon him, was created without father or mother, and all agree that he is one of Allah's servants."
    ],
-   "backTranslation": "Indeed Allah's creation of Jesus without a father is like Allah's creation of Adam without father or mother, when He created him from the dust of the earth, then said to him: (Kun), that is: be a human,, and he was. So the claim of Jesus's divinity because he was created without a father is a false claim; for Adam, peace be upon him, was created without father or mother, and all agree that he is one of Allah's servants.",
+   "backTranslation": "Indeed Allah's creation of Jesus without a father is like Allah's creation of Adam without father or mother, when “Allah created Adam from dust” – of the earth –, “then said to him” [Ali 'Imran 3:59, translation of the meaning, Basmeih]: (Kun) – a human being –, and he was. So the claim of Jesus's divinity because he was created without a father is a false claim; for Adam, peace be upon him, was created without father or mother, and all agree that he is one of Allah's servants.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
@@ -9442,7 +9589,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:59",
+     "sura": 3,
+     "aya": 59,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah telah menciptakan Adam dari tanah",
+     "ar": "خَلَقَهُ مِن تُرَابٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:59",
+     "sura": 3,
+     "aya": 59,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lalu berfirman kepadanya",
+     "ar": "ثُمَّ قَالَ لَهُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:60",
@@ -9516,22 +9687,59 @@
    "id": "quran:3:62",
    "ar": "إن هذا الذي أنبأتك به من أمر عيسى لهو النبأ الحق الذي لا شك فيه، وما من معبود يستحق العبادة إلا الله وحده، وإن الله لهو العزيز في ملكه، الحكيم في تدبيره وفعله.",
    "sentences": [
-    "Sesungguhnya apa yang Aku khabarkan kepadamu tentang urusan Isa itulah berita yang benar yang tiada keraguan padanya, dan tiada yang berhak menerima ibadah melainkan Allah semata-mata, dan sesungguhnya Allah, Dialah Yang Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam pentadbiran dan perbuatan-Nya."
+    "Sesungguhnya apa yang Aku khabarkan kepadamu tentang urusan Isa itulah berita yang benar yang tiada keraguan padanya, “dan tiadalah Tuhan (yang berhak disembah) melainkan Allah” – semata-mata –; dan “sesungguhnya Allah, Dia lah jua Yang Maha Kuasa” – dalam kerajaan-Nya –, “lagi Maha Bijaksana” [Ali 'Imran 3:62, terjemahan makna Basmeih] – dalam pentadbiran dan perbuatan-Nya –."
    ],
-   "text": "Sesungguhnya apa yang Aku khabarkan kepadamu tentang urusan Isa itulah berita yang benar yang tiada keraguan padanya, dan tiada yang berhak menerima ibadah melainkan Allah semata-mata, dan sesungguhnya Allah, Dialah Yang Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam pentadbiran dan perbuatan-Nya.",
+   "text": "Sesungguhnya apa yang Aku khabarkan kepadamu tentang urusan Isa itulah berita yang benar yang tiada keraguan padanya, “dan tiadalah Tuhan (yang berhak disembah) melainkan Allah” – semata-mata –; dan “sesungguhnya Allah, Dia lah jua Yang Maha Kuasa” – dalam kerajaan-Nya –, “lagi Maha Bijaksana” [Ali 'Imran 3:62, terjemahan makna Basmeih] – dalam pentadbiran dan perbuatan-Nya –.",
    "backSentences": [
-    "Indeed what I told you about the affair of Jesus is the true news in which there is no doubt, and there is none entitled to worship except Allah alone, and indeed Allah, He is the Almighty in His kingdom, the Wise in His management and action."
+    "Indeed what I told you about the affair of Jesus is the true news in which there is no doubt, “and there is no god (worthy of worship) except Allah” – alone –; and “indeed Allah, He alone is the All-Powerful” – in His kingdom –, “and All-Wise” [Ali 'Imran 3:62, translation of the meaning, Basmeih] – in His management and action –."
    ],
-   "backTranslation": "Indeed what I told you about the affair of Jesus is the true news in which there is no doubt, and there is none entitled to worship except Allah alone, and indeed Allah, He is the Almighty in His kingdom, the Wise in His management and action.",
+   "backTranslation": "Indeed what I told you about the affair of Jesus is the true news in which there is no doubt, “and there is no god (worthy of worship) except Allah” – alone –; and “indeed Allah, He alone is the All-Powerful” – in His kingdom –, “and All-Wise” [Ali 'Imran 3:62, translation of the meaning, Basmeih] – in His management and action –.",
    "glossaryTerms": [
     "m.allah",
-    "m.ibadah",
     "m.isa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan tiadalah Tuhan (yang berhak disembah) melainkan Allah",
+     "ar": "وَمَا مِنْ إِلَٰهٍ إِلَّا اللَّهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sesungguhnya Allah, Dia lah jua Yang Maha Kuasa",
+     "ar": "وَإِنَّ اللَّهَ لَهُوَ الْعَزِيزُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lagi Maha Bijaksana",
+     "ar": "الْحَكِيمُ",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.ibadah": "inside the human translation quoted: the Muyassar's «يستحق العبادة» is said by Basmeih's own bracket «(yang berhak disembah)»"
+   }
   },
   {
    "id": "quran:3:63",
@@ -9902,14 +10110,14 @@
    "ar": "وإن مِن اليهود لَجماعةً يحرفون الكلام عن مواضعه، ويبدلون كلام الله؛ ليوهموا غيرهم أن هذا من الكلام المنزل، وهو التوراة، وما هو منها في شيء، ويقولون: هذا من عند الله أوحاه الله إلى نبيه موسى، وما هو من عند الله، وهم لأجل دنياهم يقولون على الله الكذب وهم يعلمون أنهم كاذبون.",
    "sentences": [
     "Dan sesungguhnya di kalangan orang Yahudi ada satu golongan yang memesongkan kata-kata daripada tempat-tempatnya, dan menukar kata-kata Allah;",
-    "supaya mereka menimbulkan sangkaan pada orang lain bahawa ini daripada kata-kata yang diturunkan, iaitu Taurat, padahal ia bukan sedikit pun daripadanya, dan mereka berkata: ini daripada sisi Allah, Allah mewahyukannya kepada Nabi-Nya Musa alaihissalam, padahal ia bukan daripada sisi Allah, dan kerana dunia mereka, mereka berkata dusta terhadap Allah sedang mereka tahu bahawa mereka pendusta."
+    "supaya mereka menimbulkan sangkaan pada orang lain bahawa ini daripada kata-kata yang diturunkan, iaitu Taurat, padahal ia bukan sedikit pun daripadanya, dan mereka berkata: ini daripada sisi Allah, Allah mewahyukannya kepada Nabi-Nya Musa alaihissalam, padahal ia bukan daripada sisi Allah, dan kerana dunia mereka, “mereka pula tergamak berkata dusta terhadap Allah sedang mereka mengetahui (bahawa mereka adalah berdusta)” [Ali 'Imran 3:78, terjemahan makna Basmeih]."
    ],
-   "text": "Dan sesungguhnya di kalangan orang Yahudi ada satu golongan yang memesongkan kata-kata daripada tempat-tempatnya, dan menukar kata-kata Allah; supaya mereka menimbulkan sangkaan pada orang lain bahawa ini daripada kata-kata yang diturunkan, iaitu Taurat, padahal ia bukan sedikit pun daripadanya, dan mereka berkata: ini daripada sisi Allah, Allah mewahyukannya kepada Nabi-Nya Musa alaihissalam, padahal ia bukan daripada sisi Allah, dan kerana dunia mereka, mereka berkata dusta terhadap Allah sedang mereka tahu bahawa mereka pendusta.",
+   "text": "Dan sesungguhnya di kalangan orang Yahudi ada satu golongan yang memesongkan kata-kata daripada tempat-tempatnya, dan menukar kata-kata Allah; supaya mereka menimbulkan sangkaan pada orang lain bahawa ini daripada kata-kata yang diturunkan, iaitu Taurat, padahal ia bukan sedikit pun daripadanya, dan mereka berkata: ini daripada sisi Allah, Allah mewahyukannya kepada Nabi-Nya Musa alaihissalam, padahal ia bukan daripada sisi Allah, dan kerana dunia mereka, “mereka pula tergamak berkata dusta terhadap Allah sedang mereka mengetahui (bahawa mereka adalah berdusta)” [Ali 'Imran 3:78, terjemahan makna Basmeih].",
    "backSentences": [
     "And indeed among the Jews there is a group who distort words from their places and change the words of Allah;",
-    "so that they make others suppose that this is from the revealed word, which is the Torah, while it is nothing of it, and they say: this is from Allah, Allah revealed it to His Prophet Musa, peace be upon him, while it is not from Allah, and for the sake of their worldly gain, they speak lies against Allah while they know that they are liars."
+    "so that they make others suppose that this is from the revealed word, which is the Torah, while it is nothing of it, and they say: this is from Allah, Allah revealed it to His Prophet Musa, peace be upon him, while it is not from Allah, and for the sake of their worldly gain, “they even dare to speak lies against Allah while they know (that they are lying)” [Ali 'Imran 3:78, translation of the meaning, Basmeih]."
    ],
-   "backTranslation": "And indeed among the Jews there is a group who distort words from their places and change the words of Allah; so that they make others suppose that this is from the revealed word, which is the Torah, while it is nothing of it, and they say: this is from Allah, Allah revealed it to His Prophet Musa, peace be upon him, while it is not from Allah, and for the sake of their worldly gain, they speak lies against Allah while they know that they are liars.",
+   "backTranslation": "And indeed among the Jews there is a group who distort words from their places and change the words of Allah; so that they make others suppose that this is from the revealed word, which is the Torah, while it is nothing of it, and they say: this is from Allah, Allah revealed it to His Prophet Musa, peace be upon him, while it is not from Allah, and for the sake of their worldly gain, “they even dare to speak lies against Allah while they know (that they are lying)” [Ali 'Imran 3:78, translation of the meaning, Basmeih].",
    "glossaryTerms": [
     "m.allah",
     "m.musa",
@@ -9918,7 +10126,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:78",
+     "sura": 3,
+     "aya": 78,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mereka pula tergamak berkata dusta terhadap Allah sedang mereka mengetahui (bahawa mereka adalah berdusta)",
+     "ar": "وَيَقُولُونَ عَلَى اللَّهِ الْكَذِبَ وَهُمْ يَعْلَمُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:79",
@@ -10162,13 +10383,13 @@
    "id": "quran:3:87",
    "ar": "أولئك الظالمون جزاؤهم أنَّ عليهم لعنة الله والملائكة والناسِ أجمعين، فهم مطرودون من رحمة الله.",
    "sentences": [
-    "Mereka yang zalim itu, “balasannya ialah bahawa mereka ditimpa laknat Allah dan malaikatNya sekalian orang-orang” [Ali 'Imran 3:87, terjemahan makna Basmeih], maka mereka dijauhkan daripada rahmat Allah."
+    "“Mereka itu balasannya ialah bahawa mereka ditimpa laknat Allah dan malaikatNya sekalian orang-orang” [Ali 'Imran 3:87, terjemahan makna Basmeih] – iaitu mereka yang zalim itu –, maka mereka dijauhkan daripada rahmat Allah."
    ],
-   "text": "Mereka yang zalim itu, “balasannya ialah bahawa mereka ditimpa laknat Allah dan malaikatNya sekalian orang-orang” [Ali 'Imran 3:87, terjemahan makna Basmeih], maka mereka dijauhkan daripada rahmat Allah.",
+   "text": "“Mereka itu balasannya ialah bahawa mereka ditimpa laknat Allah dan malaikatNya sekalian orang-orang” [Ali 'Imran 3:87, terjemahan makna Basmeih] – iaitu mereka yang zalim itu –, maka mereka dijauhkan daripada rahmat Allah.",
    "backSentences": [
-    "Those wrongdoers, “their recompense is that the curse of Allah and His angels and all people falls upon them” [Ali 'Imran 3:87, translation of the meaning, Basmeih], so they are driven away from the mercy of Allah."
+    "“Those, their recompense is that the curse of Allah and His angels and all people falls upon them” [Ali 'Imran 3:87, translation of the meaning, Basmeih] – that is, those wrongdoers –, so they are driven away from the mercy of Allah."
    ],
-   "backTranslation": "Those wrongdoers, “their recompense is that the curse of Allah and His angels and all people falls upon them” [Ali 'Imran 3:87, translation of the meaning, Basmeih], so they are driven away from the mercy of Allah.",
+   "backTranslation": "“Those, their recompense is that the curse of Allah and His angels and all people falls upon them” [Ali 'Imran 3:87, translation of the meaning, Basmeih] – that is, those wrongdoers –, so they are driven away from the mercy of Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah"
@@ -10185,8 +10406,8 @@
      "aya": 87,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "balasannya ialah bahawa mereka ditimpa laknat Allah dan malaikatNya sekalian orang-orang",
-     "ar": "جَزَاؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+     "text": "Mereka itu balasannya ialah bahawa mereka ditimpa laknat Allah dan malaikatNya sekalian orang-orang",
+     "ar": "أُولَٰئِكَ جَزَاؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
      "span": true
     }
    ]
@@ -10251,17 +10472,17 @@
    "id": "quran:3:91",
    "ar": "إن الذين جحدوا نبوة محمد صلى الله عليه وسلم، وماتوا على الكفر بالله ورسوله، فلن يُقبل من أحدهم يوم القيامة ملء الأرض ذهبًا؛ ليفتدي به نفسه من عذاب الله، ولو افتدى به نفسه فِعْلا. أولئك لهم عذاب موجع، وما لهم من أحد ينقذهم من عذاب الله.",
    "sentences": [
-    "Sesungguhnya orang-orang yang mengingkari kenabian Muhammad ﷺ, dan mati dalam kekufuran terhadap Allah dan Rasul-Nya, maka tidak akan diterima daripada seorang pun daripada mereka pada Hari Kiamat emas sepenuh bumi;",
+    "Sesungguhnya orang-orang yang mengingkari kenabian Muhammad ﷺ, dan mati dalam kekufuran terhadap Allah dan Rasul-Nya, “maka tidak sekali-kali akan diterima dari seseorang di antara mereka” – pada Hari Kiamat –: “emas sepenuh bumi” [Ali 'Imran 3:91, terjemahan makna Basmeih];",
     "untuk dia menebus dirinya dengannya daripada azab Allah, walaupun dia benar-benar menebus dirinya dengannya.",
     "Mereka itu bagi mereka azab yang pedih, dan mereka tiada seorang pun yang menyelamatkan mereka daripada azab Allah."
    ],
-   "text": "Sesungguhnya orang-orang yang mengingkari kenabian Muhammad ﷺ, dan mati dalam kekufuran terhadap Allah dan Rasul-Nya, maka tidak akan diterima daripada seorang pun daripada mereka pada Hari Kiamat emas sepenuh bumi; untuk dia menebus dirinya dengannya daripada azab Allah, walaupun dia benar-benar menebus dirinya dengannya. Mereka itu bagi mereka azab yang pedih, dan mereka tiada seorang pun yang menyelamatkan mereka daripada azab Allah.",
+   "text": "Sesungguhnya orang-orang yang mengingkari kenabian Muhammad ﷺ, dan mati dalam kekufuran terhadap Allah dan Rasul-Nya, “maka tidak sekali-kali akan diterima dari seseorang di antara mereka” – pada Hari Kiamat –: “emas sepenuh bumi” [Ali 'Imran 3:91, terjemahan makna Basmeih]; untuk dia menebus dirinya dengannya daripada azab Allah, walaupun dia benar-benar menebus dirinya dengannya. Mereka itu bagi mereka azab yang pedih, dan mereka tiada seorang pun yang menyelamatkan mereka daripada azab Allah.",
    "backSentences": [
-    "Indeed those who denied the prophethood of Muhammad ﷺ and died in disbelief in Allah and His Messenger, then there will not be accepted from any one of them on the Day of Resurrection the earth's fill of gold;",
+    "Indeed those who denied the prophethood of Muhammad ﷺ and died in disbelief in Allah and His Messenger, “then there will never be accepted from any one of them” – on the Day of Resurrection –: “the earth's fill of gold” [Ali 'Imran 3:91, translation of the meaning, Basmeih];",
     "that he might ransom himself with it from the punishment of Allah, even if he really ransomed himself with it.",
     "Those have a painful punishment, and they have no one who will rescue them from the punishment of Allah."
    ],
-   "backTranslation": "Indeed those who denied the prophethood of Muhammad ﷺ and died in disbelief in Allah and His Messenger, then there will not be accepted from any one of them on the Day of Resurrection the earth's fill of gold; that he might ransom himself with it from the punishment of Allah, even if he really ransomed himself with it. Those have a painful punishment, and they have no one who will rescue them from the punishment of Allah.",
+   "backTranslation": "Indeed those who denied the prophethood of Muhammad ﷺ and died in disbelief in Allah and His Messenger, “then there will never be accepted from any one of them” – on the Day of Resurrection –: “the earth's fill of gold” [Ali 'Imran 3:91, translation of the meaning, Basmeih]; that he might ransom himself with it from the punishment of Allah, even if he really ransomed himself with it. Those have a painful punishment, and they have no one who will rescue them from the punishment of Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.qiyamah",
@@ -10271,7 +10492,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "maka tidak sekali-kali akan diterima dari seseorang di antara mereka",
+     "ar": "فَلَن يُقْبَلَ مِنْ أَحَدِهِم",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:91",
+     "sura": 3,
+     "aya": 91,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "emas sepenuh bumi",
+     "ar": "مِّلْءُ الْأَرْضِ ذَهَبًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:92",
@@ -11274,23 +11519,60 @@
    "id": "quran:3:133",
    "ar": "وبادروا بطاعتكم لله ورسوله لاغتنام مغفرة عظيمة من ربكم وجنة واسعة، عرضها السموات والأرض، أعدها الله للمتقين.",
    "sentences": [
-    "Dan bersegeralah dengan ketaatan kamu kepada Allah dan Rasul-Nya untuk mendapat keampunan yang besar daripada Tuhan kamu dan syurga yang luas, lebarnya seluas langit dan bumi, yang disediakan Allah untuk orang-orang yang bertakwa."
+    "Dan bersegeralah dengan ketaatan kamu kepada Allah dan Rasul-Nya untuk mendapat “keampunan dari Tuhan kamu” – yang besar –, “dan (mendapat) Syurga” – yang luas –, “yang bidangnya seluas segala langit dan bumi, yang disediakan bagi orang-orang yang bertaqwa” [Ali 'Imran 3:133, terjemahan makna Basmeih]."
    ],
-   "text": "Dan bersegeralah dengan ketaatan kamu kepada Allah dan Rasul-Nya untuk mendapat keampunan yang besar daripada Tuhan kamu dan syurga yang luas, lebarnya seluas langit dan bumi, yang disediakan Allah untuk orang-orang yang bertakwa.",
+   "text": "Dan bersegeralah dengan ketaatan kamu kepada Allah dan Rasul-Nya untuk mendapat “keampunan dari Tuhan kamu” – yang besar –, “dan (mendapat) Syurga” – yang luas –, “yang bidangnya seluas segala langit dan bumi, yang disediakan bagi orang-orang yang bertaqwa” [Ali 'Imran 3:133, terjemahan makna Basmeih].",
    "backSentences": [
-    "And hasten, by your obedience to Allah and His Messenger, to seize a great forgiveness from your Lord and a vast Paradise, whose breadth is the heavens and the earth, which Allah has prepared for those who fear Him."
+    "And hasten, by your obedience to Allah and His Messenger, to seize “forgiveness from your Lord” – a great one –, “and (to gain) Paradise” – a vast one –, “whose breadth is as wide as all the heavens and the earth, prepared for those who are mindful of Allah” [Ali 'Imran 3:133, translation of the meaning, Basmeih]."
    ],
-   "backTranslation": "And hasten, by your obedience to Allah and His Messenger, to seize a great forgiveness from your Lord and a vast Paradise, whose breadth is the heavens and the earth, which Allah has prepared for those who fear Him.",
+   "backTranslation": "And hasten, by your obedience to Allah and His Messenger, to seize “forgiveness from your Lord” – a great one –, “and (to gain) Paradise” – a vast one –, “whose breadth is as wide as all the heavens and the earth, prepared for those who are mindful of Allah” [Ali 'Imran 3:133, translation of the meaning, Basmeih].",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
-    "m.rasul",
-    "m.taqwa"
+    "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:133",
+     "sura": 3,
+     "aya": 133,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "keampunan dari Tuhan kamu",
+     "ar": "مَغْفِرَةٍ مِّن رَّبِّكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:133",
+     "sura": 3,
+     "aya": 133,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan (mendapat) Syurga",
+     "ar": "وَجَنَّةٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:133",
+     "sura": 3,
+     "aya": 133,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "yang bidangnya seluas segala langit dan bumi, yang disediakan bagi orang-orang yang bertaqwa",
+     "ar": "عَرْضُهَا السَّمَاوَاتُ وَالْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.taqwa": "inside the human translation quoted: Basmeih renders «للمتقين» as «orang-orang yang bertaqwa»"
+   }
   },
   {
    "id": "quran:3:134",
@@ -11732,15 +12014,15 @@
    "sentences": [
     "Dan sesungguhnya Allah telah menunaikan kepada kamu apa yang dijanjikan-Nya berupa pertolongan, ketika kamu membunuh orang-orang kafir dalam peperangan \"Uhud\" dengan izin-Nya, sehingga apabila kamu menjadi pengecut, lemah untuk berperang dan berselisih: adakah kamu kekal di kedudukan kamu atau meninggalkannya untuk mengumpul harta rampasan bersama orang yang mengumpulnya?",
     "Dan kamu menderhaka kepada perintah Rasul kamu ketika dia memerintahkan kamu supaya tidak meninggalkan tempat kamu dalam apa jua keadaan, maka kekalahan menimpa kamu “sesudah Allah perlihatkan kepada kamu akan apa yang kamu sukai” [Ali 'Imran 3:152, terjemahan makna Basmeih], iaitu kemenangan, dan menjadi nyata bahawa di antara kamu ada yang mahukan harta rampasan, dan di antara kamu ada yang mencari akhirat dan pahalanya, kemudian Allah memalingkan muka kamu daripada musuh kamu;",
-    "supaya Dia menguji kamu, dan Allah telah mengetahui penyesalan dan taubat kamu lalu memaafkan kamu, dan Allah mempunyai kurnia yang besar terhadap orang-orang yang beriman."
+    "supaya Dia menguji kamu, dan Allah telah mengetahui penyesalan dan taubat kamu, lalu “Allah telah memaafkan kamu”, dan “Allah sentiasa melimpahkan kurniaNya kepada orang-orang yang beriman” [Ali 'Imran 3:152, terjemahan makna Basmeih]."
    ],
-   "text": "Dan sesungguhnya Allah telah menunaikan kepada kamu apa yang dijanjikan-Nya berupa pertolongan, ketika kamu membunuh orang-orang kafir dalam peperangan \"Uhud\" dengan izin-Nya, sehingga apabila kamu menjadi pengecut, lemah untuk berperang dan berselisih: adakah kamu kekal di kedudukan kamu atau meninggalkannya untuk mengumpul harta rampasan bersama orang yang mengumpulnya? Dan kamu menderhaka kepada perintah Rasul kamu ketika dia memerintahkan kamu supaya tidak meninggalkan tempat kamu dalam apa jua keadaan, maka kekalahan menimpa kamu “sesudah Allah perlihatkan kepada kamu akan apa yang kamu sukai” [Ali 'Imran 3:152, terjemahan makna Basmeih], iaitu kemenangan, dan menjadi nyata bahawa di antara kamu ada yang mahukan harta rampasan, dan di antara kamu ada yang mencari akhirat dan pahalanya, kemudian Allah memalingkan muka kamu daripada musuh kamu; supaya Dia menguji kamu, dan Allah telah mengetahui penyesalan dan taubat kamu lalu memaafkan kamu, dan Allah mempunyai kurnia yang besar terhadap orang-orang yang beriman.",
+   "text": "Dan sesungguhnya Allah telah menunaikan kepada kamu apa yang dijanjikan-Nya berupa pertolongan, ketika kamu membunuh orang-orang kafir dalam peperangan \"Uhud\" dengan izin-Nya, sehingga apabila kamu menjadi pengecut, lemah untuk berperang dan berselisih: adakah kamu kekal di kedudukan kamu atau meninggalkannya untuk mengumpul harta rampasan bersama orang yang mengumpulnya? Dan kamu menderhaka kepada perintah Rasul kamu ketika dia memerintahkan kamu supaya tidak meninggalkan tempat kamu dalam apa jua keadaan, maka kekalahan menimpa kamu “sesudah Allah perlihatkan kepada kamu akan apa yang kamu sukai” [Ali 'Imran 3:152, terjemahan makna Basmeih], iaitu kemenangan, dan menjadi nyata bahawa di antara kamu ada yang mahukan harta rampasan, dan di antara kamu ada yang mencari akhirat dan pahalanya, kemudian Allah memalingkan muka kamu daripada musuh kamu; supaya Dia menguji kamu, dan Allah telah mengetahui penyesalan dan taubat kamu, lalu “Allah telah memaafkan kamu”, dan “Allah sentiasa melimpahkan kurniaNya kepada orang-orang yang beriman” [Ali 'Imran 3:152, terjemahan makna Basmeih].",
    "backSentences": [
     "And indeed Allah fulfilled to you what He promised you of victory, when you were killing the disbelievers in the battle of \"Uhud\" by His permission, until you became cowardly, weak for fighting, and disputed: would you remain in your positions or leave them to gather the spoils with whoever was gathering them?",
     "And you disobeyed the command of your Messenger when he commanded you not to leave your places in any case, so defeat befell you \"after He had shown you that which you love\" [3:152, in the Sahih International translation], that is victory, and it became clear that among you are those who want the spoils, and among you are those who seek the Hereafter and its reward, then Allah turned your faces away from your enemy;",
-    "to test you, and Allah knew your regret and your repentance and so pardoned you, and Allah has great bounty upon the believers."
+    "to test you, and Allah knew your regret and your repentance, so “Allah has pardoned you”, and “Allah ever lavishes His bounty on the believers” [Ali 'Imran 3:152, translation of the meaning, Basmeih]."
    ],
-   "backTranslation": "And indeed Allah fulfilled to you what He promised you of victory, when you were killing the disbelievers in the battle of \"Uhud\" by His permission, until you became cowardly, weak for fighting, and disputed: would you remain in your positions or leave them to gather the spoils with whoever was gathering them? And you disobeyed the command of your Messenger when he commanded you not to leave your places in any case, so defeat befell you \"after He had shown you that which you love\" [3:152, in the Sahih International translation], that is victory, and it became clear that among you are those who want the spoils, and among you are those who seek the Hereafter and its reward, then Allah turned your faces away from your enemy; to test you, and Allah knew your regret and your repentance and so pardoned you, and Allah has great bounty upon the believers.",
+   "backTranslation": "And indeed Allah fulfilled to you what He promised you of victory, when you were killing the disbelievers in the battle of \"Uhud\" by His permission, until you became cowardly, weak for fighting, and disputed: would you remain in your positions or leave them to gather the spoils with whoever was gathering them? And you disobeyed the command of your Messenger when he commanded you not to leave your places in any case, so defeat befell you \"after He had shown you that which you love\" [3:152, in the Sahih International translation], that is victory, and it became clear that among you are those who want the spoils, and among you are those who seek the Hereafter and its reward, then Allah turned your faces away from your enemy; to test you, and Allah knew your regret and your repentance, so “Allah has pardoned you”, and “Allah ever lavishes His bounty on the believers” [Ali 'Imran 3:152, translation of the meaning, Basmeih].",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -11757,6 +12039,28 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "sesudah Allah perlihatkan kepada kamu akan apa yang kamu sukai",
      "ar": "مِّن بَعْدِ مَا أَرَاكُم مَّا تُحِبُّونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:152",
+     "sura": 3,
+     "aya": 152,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah telah memaafkan kamu",
+     "ar": "عَفَا عَنكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:152",
+     "sura": 3,
+     "aya": 152,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah sentiasa melimpahkan kurniaNya kepada orang-orang yang beriman",
+     "ar": "وَاللَّهُ ذُو فَضْلٍ عَلَى الْمُؤْمِنِينَ",
      "span": true
     }
    ],
@@ -12522,15 +12826,15 @@
    "id": "quran:3:181",
    "ar": "لقد سمع الله قول اليهود الذين قالوا: إن الله فقير إلينا يطلب منا أن نقرضه أموالا ونحن أغنياء. سنكتب هذا القول الذي قالوه، وسنكتب أنهم راضون بما كان مِن قَتْل آبائهم لأنبياء الله ظلمًا وعدوانًا، وسوف نؤاخذهم بذلك في الآخرة، ونقول لهم وهم في النار يعذبون: ذوقوا عذاب النار المحرقة.",
    "sentences": [
-    "Sesungguhnya Allah telah mendengar kata-kata orang-orang Yahudi yang berkata: Sesungguhnya Allah miskin dan memerlukan kami, Dia meminta kami meminjamkan harta kepada-Nya sedang kami kaya.",
+    "“Sesungguhnya Allah telah mendengar perkataan orang-orang (Yahudi) yang mengatakan: Bahawasanya Allah miskin” – dan memerlukan kami, Dia meminta kami meminjamkan harta kepada-Nya –, “dan kami ialah orang-orang kaya” [Ali 'Imran 3:181, terjemahan makna Basmeih].",
     "Kami akan menuliskan kata-kata yang mereka ucapkan ini, dan Kami akan menuliskan bahawa mereka reda dengan pembunuhan nenek moyang mereka terhadap nabi-nabi Allah secara zalim dan melampaui batas, dan Kami akan menghukum mereka dengannya di akhirat, dan Kami katakan kepada mereka ketika mereka diazab dalam neraka: Rasailah azab api yang membakar."
    ],
-   "text": "Sesungguhnya Allah telah mendengar kata-kata orang-orang Yahudi yang berkata: Sesungguhnya Allah miskin dan memerlukan kami, Dia meminta kami meminjamkan harta kepada-Nya sedang kami kaya. Kami akan menuliskan kata-kata yang mereka ucapkan ini, dan Kami akan menuliskan bahawa mereka reda dengan pembunuhan nenek moyang mereka terhadap nabi-nabi Allah secara zalim dan melampaui batas, dan Kami akan menghukum mereka dengannya di akhirat, dan Kami katakan kepada mereka ketika mereka diazab dalam neraka: Rasailah azab api yang membakar.",
+   "text": "“Sesungguhnya Allah telah mendengar perkataan orang-orang (Yahudi) yang mengatakan: Bahawasanya Allah miskin” – dan memerlukan kami, Dia meminta kami meminjamkan harta kepada-Nya –, “dan kami ialah orang-orang kaya” [Ali 'Imran 3:181, terjemahan makna Basmeih]. Kami akan menuliskan kata-kata yang mereka ucapkan ini, dan Kami akan menuliskan bahawa mereka reda dengan pembunuhan nenek moyang mereka terhadap nabi-nabi Allah secara zalim dan melampaui batas, dan Kami akan menghukum mereka dengannya di akhirat, dan Kami katakan kepada mereka ketika mereka diazab dalam neraka: Rasailah azab api yang membakar.",
    "backSentences": [
-    "Allah has heard the saying of the Jews who said: Allah is poor and needs us, He asks us to lend Him wealth while we are rich.",
+    "“Indeed Allah has heard the saying of those (Jews) who said: Indeed Allah is poor” – and needs us, He asks us to lend Him wealth –, “and we are the rich ones” [Ali 'Imran 3:181, translation of the meaning, Basmeih].",
     "We will write this saying that they said, and We will write that they were content with their forefathers' killing of Allah's prophets unjustly and in transgression, and We will take them to account for that in the Hereafter, and We will say to them while they are being punished in the Fire: Taste the punishment of the burning fire."
    ],
-   "backTranslation": "Allah has heard the saying of the Jews who said: Allah is poor and needs us, He asks us to lend Him wealth while we are rich. We will write this saying that they said, and We will write that they were content with their forefathers' killing of Allah's prophets unjustly and in transgression, and We will take them to account for that in the Hereafter, and We will say to them while they are being punished in the Fire: Taste the punishment of the burning fire.",
+   "backTranslation": "“Indeed Allah has heard the saying of those (Jews) who said: Indeed Allah is poor” – and needs us, He asks us to lend Him wealth –, “and we are the rich ones” [Ali 'Imran 3:181, translation of the meaning, Basmeih]. We will write this saying that they said, and We will write that they were content with their forefathers' killing of Allah's prophets unjustly and in transgression, and We will take them to account for that in the Hereafter, and We will say to them while they are being punished in the Fire: Taste the punishment of the burning fire.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -12539,7 +12843,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:181",
+     "sura": 3,
+     "aya": 181,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sesungguhnya Allah telah mendengar perkataan orang-orang (Yahudi) yang mengatakan: Bahawasanya Allah miskin",
+     "ar": "لَّقَدْ سَمِعَ اللَّهُ قَوْلَ الَّذِينَ قَالُوا إِنَّ اللَّهَ فَقِيرٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:181",
+     "sura": 3,
+     "aya": 181,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan kami ialah orang-orang kaya",
+     "ar": "وَنَحْنُ أَغْنِيَاءُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:182",
@@ -93349,15 +93677,15 @@
    "id": "quran:35:37",
    "ar": "وهؤلاء الكفار يَصْرُخون من شدة العذاب في نار جهنم مستغيثين: ربنا أخرجنا من نار جهنم، وردَّنا إلى الدنيا نعمل صالحًا غير الذي كنا نعمله في حياتنا الدنيا، فنؤمن بدل الكفر، فيقول لهم: أولم نُمْهلكم في الحياة قَدْرًا وافيًا من العُمُر، يتعظ فيه من اتعظ، وجاءكم النبي صلى الله عليه وسلم، ومع ذلك لم تتذكروا ولم تتعظوا؟ فذوقوا عذاب جهنم، فليس للكافرين من ناصر ينصرهم من عذاب الله.",
    "sentences": [
-    "Dan orang-orang kafir ini menjerit kerana beratnya azab dalam api Jahanam sambil memohon pertolongan: Wahai Tuhan kami, keluarkanlah kami daripada api Jahanam, dan kembalikanlah kami ke dunia, kami akan beramal soleh selain apa yang kami lakukan dalam kehidupan dunia kami, maka kami beriman sebagai ganti kekufuran, maka Dia berfirman kepada mereka: Bukankah Kami telah memberi kamu tempoh dalam kehidupan dengan umur yang mencukupi yang orang yang mahu mengambil pengajaran dapat mengambil pengajaran padanya, dan datang kepada kamu Nabi ﷺ, namun begitu kamu tidak mengingati dan tidak mengambil pengajaran?",
+    "Dan orang-orang kafir ini menjerit kerana beratnya azab dalam api Jahanam sambil memohon pertolongan: Wahai Tuhan kami, keluarkanlah kami daripada api Jahanam, dan kembalikanlah kami ke dunia, “kami akan mengerjakan amal-amal yang soleh, yang lain dari apa yang kami pernah kerjakan” [Fatir 35:37, terjemahan makna Basmeih] – dalam kehidupan dunia kami –, maka kami beriman sebagai ganti kekufuran, maka Dia berfirman kepada mereka: Bukankah Kami telah memberi kamu tempoh dalam kehidupan dengan umur yang mencukupi yang orang yang mahu mengambil pengajaran dapat mengambil pengajaran padanya, dan datang kepada kamu Nabi ﷺ, namun begitu kamu tidak mengingati dan tidak mengambil pengajaran?",
     "Maka rasailah azab Jahanam, maka orang-orang kafir tiada penolong yang menolong mereka daripada azab Allah."
    ],
-   "text": "Dan orang-orang kafir ini menjerit kerana beratnya azab dalam api Jahanam sambil memohon pertolongan: Wahai Tuhan kami, keluarkanlah kami daripada api Jahanam, dan kembalikanlah kami ke dunia, kami akan beramal soleh selain apa yang kami lakukan dalam kehidupan dunia kami, maka kami beriman sebagai ganti kekufuran, maka Dia berfirman kepada mereka: Bukankah Kami telah memberi kamu tempoh dalam kehidupan dengan umur yang mencukupi yang orang yang mahu mengambil pengajaran dapat mengambil pengajaran padanya, dan datang kepada kamu Nabi ﷺ, namun begitu kamu tidak mengingati dan tidak mengambil pengajaran? Maka rasailah azab Jahanam, maka orang-orang kafir tiada penolong yang menolong mereka daripada azab Allah.",
+   "text": "Dan orang-orang kafir ini menjerit kerana beratnya azab dalam api Jahanam sambil memohon pertolongan: Wahai Tuhan kami, keluarkanlah kami daripada api Jahanam, dan kembalikanlah kami ke dunia, “kami akan mengerjakan amal-amal yang soleh, yang lain dari apa yang kami pernah kerjakan” [Fatir 35:37, terjemahan makna Basmeih] – dalam kehidupan dunia kami –, maka kami beriman sebagai ganti kekufuran, maka Dia berfirman kepada mereka: Bukankah Kami telah memberi kamu tempoh dalam kehidupan dengan umur yang mencukupi yang orang yang mahu mengambil pengajaran dapat mengambil pengajaran padanya, dan datang kepada kamu Nabi ﷺ, namun begitu kamu tidak mengingati dan tidak mengambil pengajaran? Maka rasailah azab Jahanam, maka orang-orang kafir tiada penolong yang menolong mereka daripada azab Allah.",
    "backSentences": [
-    "And these disbelievers cry out from the severity of punishment in the fire of Hell seeking help: our Lord, bring us out of the fire of Hell, and return us to the world, we will do righteous deeds other than what we did in our worldly life, so we believe instead of disbelief, so He says to them: did We not give you respite in life of an ample length of life in which whoever wished to take heed could take heed, and the Prophet ﷺ came to you, yet you did not remember and did not take heed?",
+    "And these disbelievers cry out from the severity of punishment in the fire of Hell seeking help: our Lord, bring us out of the fire of Hell, and return us to the world, “we will do righteous deeds, other than what we used to do” [Fatir 35:37, translation of the meaning, Basmeih] – in our worldly life –, so we believe instead of disbelief, so He says to them: did We not give you respite in life of an ample length of life in which whoever wished to take heed could take heed, and the Prophet ﷺ came to you, yet you did not remember and did not take heed?",
     "So taste the punishment of Hell, for the disbelievers have no helper to help them against Allah's punishment."
    ],
-   "backTranslation": "And these disbelievers cry out from the severity of punishment in the fire of Hell seeking help: our Lord, bring us out of the fire of Hell, and return us to the world, we will do righteous deeds other than what we did in our worldly life, so we believe instead of disbelief, so He says to them: did We not give you respite in life of an ample length of life in which whoever wished to take heed could take heed, and the Prophet ﷺ came to you, yet you did not remember and did not take heed? So taste the punishment of Hell, for the disbelievers have no helper to help them against Allah's punishment.",
+   "backTranslation": "And these disbelievers cry out from the severity of punishment in the fire of Hell seeking help: our Lord, bring us out of the fire of Hell, and return us to the world, “we will do righteous deeds, other than what we used to do” [Fatir 35:37, translation of the meaning, Basmeih] – in our worldly life –, so we believe instead of disbelief, so He says to them: did We not give you respite in life of an ample length of life in which whoever wished to take heed could take heed, and the Prophet ﷺ came to you, yet you did not remember and did not take heed? So taste the punishment of Hell, for the disbelievers have no helper to help them against Allah's punishment.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -93370,7 +93698,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "35:37",
+     "sura": 35,
+     "aya": 37,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kami akan mengerjakan amal-amal yang soleh, yang lain dari apa yang kami pernah kerjakan",
+     "ar": "نَعْمَلْ صَالِحًا غَيْرَ الَّذِي كُنَّا نَعْمَلُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:35:38",
@@ -94483,22 +94824,46 @@
    "id": "quran:36:36",
    "ar": "تنزَّه الله العظيم الذي خلق الأصناف جميعها من أنواع نبات الأرض، ومن أنفسهم ذكورًا وإناثًا، ومما لا يعلمون من مخلوقات الله الأخرى. قد انفرد سبحانه بالخلق، فلا ينبغي أن يُشْرَك به غيره.",
    "sentences": [
-    "Maha Suci Allah Yang Maha Agung yang menciptakan semua jenis daripada pelbagai tumbuhan bumi, dan daripada diri mereka sendiri lelaki dan perempuan, dan daripada apa yang mereka tidak ketahui daripada makhluk-makhluk Allah yang lain.",
+    "Maha Suci Allah Yang Maha Agung yang menciptakan semua jenis “dari yang ditumbuhkan oleh bumi, atau dari diri mereka” – lelaki dan perempuan –, “ataupun dari apa yang mereka tidak mengetahuinya” [Yasin 36:36, terjemahan makna Basmeih] – daripada makhluk-makhluk Allah yang lain –.",
     "Dia Yang Maha Suci bersendirian dalam penciptaan, maka tidak patut disekutukan dengan-Nya yang lain."
    ],
-   "text": "Maha Suci Allah Yang Maha Agung yang menciptakan semua jenis daripada pelbagai tumbuhan bumi, dan daripada diri mereka sendiri lelaki dan perempuan, dan daripada apa yang mereka tidak ketahui daripada makhluk-makhluk Allah yang lain. Dia Yang Maha Suci bersendirian dalam penciptaan, maka tidak patut disekutukan dengan-Nya yang lain.",
+   "text": "Maha Suci Allah Yang Maha Agung yang menciptakan semua jenis “dari yang ditumbuhkan oleh bumi, atau dari diri mereka” – lelaki dan perempuan –, “ataupun dari apa yang mereka tidak mengetahuinya” [Yasin 36:36, terjemahan makna Basmeih] – daripada makhluk-makhluk Allah yang lain –. Dia Yang Maha Suci bersendirian dalam penciptaan, maka tidak patut disekutukan dengan-Nya yang lain.",
    "backSentences": [
-    "Exalted is Allah the Great who created all kinds of the various plants of the earth, and of themselves male and female, and of what they do not know of Allah's other creatures.",
+    "Exalted is Allah the Great who created all kinds “of what the earth grows, or of themselves” – male and female –, “or of what they do not know” [Yasin 36:36, translation of the meaning, Basmeih] – of Allah's other creatures –.",
     "He, the Glorified, is unique in creation, so it is not fitting that another be associated with Him."
    ],
-   "backTranslation": "Exalted is Allah the Great who created all kinds of the various plants of the earth, and of themselves male and female, and of what they do not know of Allah's other creatures. He, the Glorified, is unique in creation, so it is not fitting that another be associated with Him.",
+   "backTranslation": "Exalted is Allah the Great who created all kinds “of what the earth grows, or of themselves” – male and female –, “or of what they do not know” [Yasin 36:36, translation of the meaning, Basmeih] – of Allah's other creatures –. He, the Glorified, is unique in creation, so it is not fitting that another be associated with Him.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "36:36",
+     "sura": 36,
+     "aya": 36,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dari yang ditumbuhkan oleh bumi, atau dari diri mereka",
+     "ar": "مِمَّا تُنبِتُ الْأَرْضُ وَمِنْ أَنفُسِهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "36:36",
+     "sura": 36,
+     "aya": 36,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ataupun dari apa yang mereka tidak mengetahuinya",
+     "ar": "وَمِمَّا لَا يَعْلَمُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:36:37",
@@ -95334,20 +95699,44 @@
    "id": "quran:36:78",
    "ar": "وضرب لنا المنكر للبعث مثلا لا ينبغي ضربه، وهو قياس قدرة الخالق بقدرة المخلوق، ونسي ابتداء خلقه، قال: مَن يحيي العظام البالية المتفتتة؟",
    "sentences": [
-    "Dan orang yang mengingkari kebangkitan membuat perumpamaan untuk Kami yang tidak patut dibuat, iaitu menganalogikan kekuasaan Pencipta dengan kekuasaan makhluk, dan dia lupa permulaan penciptaannya, dia berkata: Siapakah yang menghidupkan tulang-tulang reput yang hancur?"
+    "Dan orang yang mengingkari kebangkitan membuat perumpamaan untuk Kami yang tidak patut dibuat, iaitu menganalogikan kekuasaan Pencipta dengan kekuasaan makhluk, “dan ia pula lupakan keadaan Kami menciptakannya” – iaitu permulaannya –, “sambil ia bertanya: \"Siapakah yang dapat menghidupkan tulang-tulang yang telah hancur seperti debu?\"” [Yasin 36:78, terjemahan makna Basmeih]"
    ],
-   "text": "Dan orang yang mengingkari kebangkitan membuat perumpamaan untuk Kami yang tidak patut dibuat, iaitu menganalogikan kekuasaan Pencipta dengan kekuasaan makhluk, dan dia lupa permulaan penciptaannya, dia berkata: Siapakah yang menghidupkan tulang-tulang reput yang hancur?",
+   "text": "Dan orang yang mengingkari kebangkitan membuat perumpamaan untuk Kami yang tidak patut dibuat, iaitu menganalogikan kekuasaan Pencipta dengan kekuasaan makhluk, “dan ia pula lupakan keadaan Kami menciptakannya” – iaitu permulaannya –, “sambil ia bertanya: \"Siapakah yang dapat menghidupkan tulang-tulang yang telah hancur seperti debu?\"” [Yasin 36:78, terjemahan makna Basmeih]",
    "backSentences": [
-    "And the one who denies the resurrection made for Us an example that should not be made, which is to measure the Creator's power by the creature's power, and he forgot the beginning of his creation, he said: who will give life to the decayed, crumbled bones?"
+    "And the one who denies the resurrection made for Us an example that should not be made, which is to measure the Creator's power by the creature's power, “and he forgot how We created him” – that is, its beginning –, “while he asked: \"Who can give life to bones that have crumbled like dust?\"” [Yasin 36:78, translation of the meaning, Basmeih]"
    ],
-   "backTranslation": "And the one who denies the resurrection made for Us an example that should not be made, which is to measure the Creator's power by the creature's power, and he forgot the beginning of his creation, he said: who will give life to the decayed, crumbled bones?",
+   "backTranslation": "And the one who denies the resurrection made for Us an example that should not be made, which is to measure the Creator's power by the creature's power, “and he forgot how We created him” – that is, its beginning –, “while he asked: \"Who can give life to bones that have crumbled like dust?\"” [Yasin 36:78, translation of the meaning, Basmeih]",
    "glossaryTerms": [
     "m.bath"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "36:78",
+     "sura": 36,
+     "aya": 78,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan ia pula lupakan keadaan Kami menciptakannya",
+     "ar": "وَنَسِيَ خَلْقَهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "36:78",
+     "sura": 36,
+     "aya": 78,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sambil ia bertanya: \"Siapakah yang dapat menghidupkan tulang-tulang yang telah hancur seperti debu?\"",
+     "ar": "قَالَ مَن يُحْيِي الْعِظَامَ وَهِيَ رَمِيمٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:36:79",
@@ -95370,15 +95759,15 @@
    "id": "quran:36:80",
    "ar": "الذي أخرج لكم من الشجر الأخضر الرطب نارًا محرقة، فإذا أنتم من الشجر توقدون النار، فهو القادر على إخراج الضد من الضد. وفي ذلك دليل على وحدانية الله وكمال قدرته، ومن ذلك إخراج الموتى من قبورهم أحياء.",
    "sentences": [
-    "Yang mengeluarkan untuk kamu daripada pokok yang hijau lagi basah api yang membakar, maka tiba-tiba kamu menyalakan api daripada pokok itu, maka Dialah yang berkuasa mengeluarkan yang berlawanan daripada yang berlawanan.",
+    "“\"Tuhan yang telah menjadikan api (boleh didapati) dari pohon-pohon yang hijau basah untuk kegunaan kamu, maka kamu pun selalu menyalakan api dari pohon-pohon itu\".” [Yasin 36:80, terjemahan makna Basmeih] – yang membakar –; maka Dialah yang berkuasa mengeluarkan yang berlawanan daripada yang berlawanan.",
     "Dan padanya terdapat dalil atas keesaan Allah dan kesempurnaan kekuasaan-Nya, dan antara itu ialah mengeluarkan orang-orang mati daripada kubur mereka dalam keadaan hidup."
    ],
-   "text": "Yang mengeluarkan untuk kamu daripada pokok yang hijau lagi basah api yang membakar, maka tiba-tiba kamu menyalakan api daripada pokok itu, maka Dialah yang berkuasa mengeluarkan yang berlawanan daripada yang berlawanan. Dan padanya terdapat dalil atas keesaan Allah dan kesempurnaan kekuasaan-Nya, dan antara itu ialah mengeluarkan orang-orang mati daripada kubur mereka dalam keadaan hidup.",
+   "text": "“\"Tuhan yang telah menjadikan api (boleh didapati) dari pohon-pohon yang hijau basah untuk kegunaan kamu, maka kamu pun selalu menyalakan api dari pohon-pohon itu\".” [Yasin 36:80, terjemahan makna Basmeih] – yang membakar –; maka Dialah yang berkuasa mengeluarkan yang berlawanan daripada yang berlawanan. Dan padanya terdapat dalil atas keesaan Allah dan kesempurnaan kekuasaan-Nya, dan antara itu ialah mengeluarkan orang-orang mati daripada kubur mereka dalam keadaan hidup.",
    "backSentences": [
-    "He who brings out for you from the green, moist tree a burning fire, so suddenly you kindle fire from the tree, so He is the One able to bring out the opposite from the opposite.",
+    "“[It is] He who made for you from the green tree, fire, and then from it you ignite.” [36:80, in the Sahih International translation] – a burning one –; so He is the One able to bring out the opposite from the opposite.",
     "And in that is evidence of Allah's oneness and the perfection of His power, and among that is bringing out the dead from their graves alive."
    ],
-   "backTranslation": "He who brings out for you from the green, moist tree a burning fire, so suddenly you kindle fire from the tree, so He is the One able to bring out the opposite from the opposite. And in that is evidence of Allah's oneness and the perfection of His power, and among that is bringing out the dead from their graves alive.",
+   "backTranslation": "“[It is] He who made for you from the green tree, fire, and then from it you ignite.” [36:80, in the Sahih International translation] – a burning one –; so He is the One able to bring out the opposite from the opposite. And in that is evidence of Allah's oneness and the perfection of His power, and among that is bringing out the dead from their graves alive.",
    "glossaryTerms": [
     "m.allah",
     "m.nar"
@@ -95386,7 +95775,19 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "36:80",
+     "sura": 36,
+     "aya": 80,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Tuhan yang telah menjadikan api (boleh didapati) dari pohon-pohon yang hijau basah untuk kegunaan kamu, maka kamu pun selalu menyalakan api dari pohon-pohon itu\".",
+     "ar": "الَّذِي جَعَلَ لَكُم مِّنَ الشَّجَرِ الْأَخْضَرِ نَارًا فَإِذَا أَنتُم مِّنْهُ تُوقِدُونَ"
+    }
+   ]
   },
   {
    "id": "quran:36:81",
@@ -96355,13 +96756,13 @@
    "id": "quran:37:42",
    "ar": "ذلك الرزق فواكه متنوعة، وهم مكرمون بكرامة الله لهم في جنات النعيم الدائم.",
    "sentences": [
-    "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka “Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.” [as-Saffat 37:43, terjemahan makna Basmeih], yang berpanjangan."
+    "Rezeki itu, “Iaitu buah-buahan” – pelbagai –, “serta mereka mendapat penghormatan” [as-Saffat 37:42, terjemahan makna Basmeih] dengan kemuliaan Allah “Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.” [as-Saffat 37:43, terjemahan makna Basmeih], yang berpanjangan."
    ],
-   "text": "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka “Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.” [as-Saffat 37:43, terjemahan makna Basmeih], yang berpanjangan.",
+   "text": "Rezeki itu, “Iaitu buah-buahan” – pelbagai –, “serta mereka mendapat penghormatan” [as-Saffat 37:42, terjemahan makna Basmeih] dengan kemuliaan Allah “Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.” [as-Saffat 37:43, terjemahan makna Basmeih], yang berpanjangan.",
    "backSentences": [
-    "That provision is various fruits, and they are honoured with Allah's honour toward them \"In gardens of pleasure\" [37:43, in the Sahih International translation], lasting."
+    "That provision, “namely fruits” – various –, “and they receive honour” [as-Saffat 37:42, translation of the meaning, Basmeih] with Allah's honour \"In gardens of pleasure\" [37:43, in the Sahih International translation], lasting."
    ],
-   "backTranslation": "That provision is various fruits, and they are honoured with Allah's honour toward them \"In gardens of pleasure\" [37:43, in the Sahih International translation], lasting.",
+   "backTranslation": "That provision, “namely fruits” – various –, “and they receive honour” [as-Saffat 37:42, translation of the meaning, Basmeih] with Allah's honour \"In gardens of pleasure\" [37:43, in the Sahih International translation], lasting.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -96379,6 +96780,28 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.",
      "ar": "فِي جَنَّاتِ النَّعِيمِ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "37:42",
+     "sura": 37,
+     "aya": 42,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Iaitu buah-buahan",
+     "ar": "فَوَاكِهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "37:42",
+     "sura": 37,
+     "aya": 42,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "serta mereka mendapat penghormatan",
+     "ar": "وَهُم مُّكْرَمُونَ",
+     "span": true
     }
    ]
   },
@@ -96386,13 +96809,13 @@
    "id": "quran:37:43",
    "ar": "ذلك الرزق فواكه متنوعة، وهم مكرمون بكرامة الله لهم في جنات النعيم الدائم.",
    "sentences": [
-    "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka “Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.” [as-Saffat 37:43, terjemahan makna Basmeih], yang berpanjangan."
+    "Rezeki itu, “Iaitu buah-buahan” – pelbagai –, “serta mereka mendapat penghormatan” [as-Saffat 37:42, terjemahan makna Basmeih] dengan kemuliaan Allah “Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.” [as-Saffat 37:43, terjemahan makna Basmeih], yang berpanjangan."
    ],
-   "text": "Rezeki itu ialah buah-buahan yang pelbagai, dan mereka dimuliakan dengan kemuliaan Allah kepada mereka “Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.” [as-Saffat 37:43, terjemahan makna Basmeih], yang berpanjangan.",
+   "text": "Rezeki itu, “Iaitu buah-buahan” – pelbagai –, “serta mereka mendapat penghormatan” [as-Saffat 37:42, terjemahan makna Basmeih] dengan kemuliaan Allah “Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.” [as-Saffat 37:43, terjemahan makna Basmeih], yang berpanjangan.",
    "backSentences": [
-    "That provision is various fruits, and they are honoured with Allah's honour toward them \"In gardens of pleasure\" [37:43, in the Sahih International translation], lasting."
+    "That provision, “namely fruits” – various –, “and they receive honour” [as-Saffat 37:42, translation of the meaning, Basmeih] with Allah's honour \"In gardens of pleasure\" [37:43, in the Sahih International translation], lasting."
    ],
-   "backTranslation": "That provision is various fruits, and they are honoured with Allah's honour toward them \"In gardens of pleasure\" [37:43, in the Sahih International translation], lasting.",
+   "backTranslation": "That provision, “namely fruits” – various –, “and they receive honour” [as-Saffat 37:42, translation of the meaning, Basmeih] with Allah's honour \"In gardens of pleasure\" [37:43, in the Sahih International translation], lasting.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -96410,6 +96833,28 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Di dalam syurga-syurga yang penuh melimpah dengan berjenis-jenis nikmat.",
      "ar": "فِي جَنَّاتِ النَّعِيمِ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "37:42",
+     "sura": 37,
+     "aya": 42,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Iaitu buah-buahan",
+     "ar": "فَوَاكِهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "37:42",
+     "sura": 37,
+     "aya": 42,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "serta mereka mendapat penghormatan",
+     "ar": "وَهُم مُّكْرَمُونَ",
+     "span": true
     }
    ]
   },
@@ -99434,13 +99879,13 @@
    "id": "quran:37:170",
    "ar": "فلما جاءهم ذكر الأولين، وعلم الآخرين، وأكمل الكتب، وأفضل الرسل، وهو محمد صلى الله عليه وسلم، كفروا به، فسوف يعلمون ما لهم من العذاب في الآخرة.",
    "sentences": [
-    "Maka apabila datang kepada mereka peringatan orang-orang terdahulu, ilmu orang-orang terkemudian, kitab yang paling sempurna dan rasul yang paling utama, iaitu Muhammad ﷺ, mereka kufur kepadanya, maka kelak mereka akan mengetahui azab yang bagi mereka di akhirat."
+    "Maka apabila datang kepada mereka peringatan orang-orang terdahulu, ilmu orang-orang terkemudian, kitab yang paling sempurna dan rasul yang paling utama, iaitu Muhammad ﷺ, “mereka mengingkarinya; oleh itu mereka akan mengetahui kelak” [as-Saffat 37:170, terjemahan makna Basmeih] – azab yang bagi mereka di akhirat –."
    ],
-   "text": "Maka apabila datang kepada mereka peringatan orang-orang terdahulu, ilmu orang-orang terkemudian, kitab yang paling sempurna dan rasul yang paling utama, iaitu Muhammad ﷺ, mereka kufur kepadanya, maka kelak mereka akan mengetahui azab yang bagi mereka di akhirat.",
+   "text": "Maka apabila datang kepada mereka peringatan orang-orang terdahulu, ilmu orang-orang terkemudian, kitab yang paling sempurna dan rasul yang paling utama, iaitu Muhammad ﷺ, “mereka mengingkarinya; oleh itu mereka akan mengetahui kelak” [as-Saffat 37:170, terjemahan makna Basmeih] – azab yang bagi mereka di akhirat –.",
    "backSentences": [
-    "So when there came to them the reminder of the earlier ones, the knowledge of the later ones, the most complete of books and the most excellent of messengers, who is Muhammad ﷺ, they disbelieved in him, so soon they will know the punishment that is for them in the Hereafter."
+    "So when there came to them the reminder of the earlier ones, the knowledge of the later ones, the most complete of books and the most excellent of messengers, who is Muhammad ﷺ, “they denied him; so they will come to know” [as-Saffat 37:170, translation of the meaning, Basmeih] – the punishment that is for them in the Hereafter –."
    ],
-   "backTranslation": "So when there came to them the reminder of the earlier ones, the knowledge of the later ones, the most complete of books and the most excellent of messengers, who is Muhammad ﷺ, they disbelieved in him, so soon they will know the punishment that is for them in the Hereafter.",
+   "backTranslation": "So when there came to them the reminder of the earlier ones, the knowledge of the later ones, the most complete of books and the most excellent of messengers, who is Muhammad ﷺ, “they denied him; so they will come to know” [as-Saffat 37:170, translation of the meaning, Basmeih] – the punishment that is for them in the Hereafter –.",
    "glossaryTerms": [
     "m.akhirah",
     "m.rasul",
@@ -99449,7 +99894,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:170",
+     "sura": 37,
+     "aya": 170,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mereka mengingkarinya; oleh itu mereka akan mengetahui kelak",
+     "ar": "فَكَفَرُوا بِهِ فَسَوْفَ يَعْلَمُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:37:171",
@@ -102225,13 +102683,13 @@
    "id": "quran:39:13",
    "ar": "قل -أيها الرسول- للناس: إني أخاف إن عصيت ربي فيما أمرني به من عبادته والإخلاص في طاعته عذاب يوم القيامة، ذلك اليوم الذي يعظم هوله.",
    "sentences": [
-    "Katakanlah, wahai Rasul, kepada manusia: Sesungguhnya aku takut, jika aku menderhaka kepada Tuhanku dalam apa yang Dia perintahkan kepadaku daripada beribadah kepada-Nya dan ikhlas dalam mentaati-Nya, azab hari Kiamat, hari yang kedahsyatannya besar."
+    "“Katakanlah lagi” – wahai Rasul, kepada manusia –: “\"Sesungguhnya aku takut - jika aku menderhaka kepada Tuhanku -” dalam apa yang Dia perintahkan kepadaku daripada beribadah kepada-Nya dan ikhlas dalam mentaati-Nya, “akan azab hari yang besar” [az-Zumar 39:13, terjemahan makna Basmeih] – iaitu hari Kiamat, hari yang kedahsyatannya besar –."
    ],
-   "text": "Katakanlah, wahai Rasul, kepada manusia: Sesungguhnya aku takut, jika aku menderhaka kepada Tuhanku dalam apa yang Dia perintahkan kepadaku daripada beribadah kepada-Nya dan ikhlas dalam mentaati-Nya, azab hari Kiamat, hari yang kedahsyatannya besar.",
+   "text": "“Katakanlah lagi” – wahai Rasul, kepada manusia –: “\"Sesungguhnya aku takut - jika aku menderhaka kepada Tuhanku -” dalam apa yang Dia perintahkan kepadaku daripada beribadah kepada-Nya dan ikhlas dalam mentaati-Nya, “akan azab hari yang besar” [az-Zumar 39:13, terjemahan makna Basmeih] – iaitu hari Kiamat, hari yang kedahsyatannya besar –.",
    "backSentences": [
-    "Say, O Messenger, to the people: indeed I fear, if I disobey my Lord in what He commanded me of worshipping Him and sincerity in obeying Him, the punishment of the Day of Resurrection, that day whose terror is great."
+    "“Say further” – O Messenger, to the people –: “\"Indeed I fear - if I disobey my Lord -” in what He commanded me of worshipping Him and sincerity in obeying Him, “the punishment of a great day” [az-Zumar 39:13, translation of the meaning, Basmeih] – that is, the Day of Resurrection, the day whose terror is great –."
    ],
-   "backTranslation": "Say, O Messenger, to the people: indeed I fear, if I disobey my Lord in what He commanded me of worshipping Him and sincerity in obeying Him, the punishment of the Day of Resurrection, that day whose terror is great.",
+   "backTranslation": "“Say further” – O Messenger, to the people –: “\"Indeed I fear - if I disobey my Lord -” in what He commanded me of worshipping Him and sincerity in obeying Him, “the punishment of a great day” [az-Zumar 39:13, translation of the meaning, Basmeih] – that is, the Day of Resurrection, the day whose terror is great –.",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb",
@@ -102240,7 +102698,42 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "39:13",
+     "sura": 39,
+     "aya": 13,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Katakanlah lagi",
+     "ar": "قُلْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:13",
+     "sura": 39,
+     "aya": 13,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Sesungguhnya aku takut - jika aku menderhaka kepada Tuhanku -",
+     "ar": "إِنِّي أَخَافُ إِنْ عَصَيْتُ رَبِّي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:13",
+     "sura": 39,
+     "aya": 13,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "akan azab hari yang besar",
+     "ar": "عَذَابَ يَوْمٍ عَظِيمٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:39:14",
@@ -102802,13 +103295,13 @@
    "id": "quran:39:30",
    "ar": "إنك -أيها الرسول- ميت وإنهم ميتون، ثم إنكم جميعًا- أيها الناس- يوم القيامة عند ربكم تتنازعون، فيحكم بينكم بالعدل والإنصاف.",
    "sentences": [
-    "“Sesungguhnya engkau” – wahai Rasul – “akan mati, dan sesungguhnya mereka juga akan mati” [az-Zumar 39:30, terjemahan makna Basmeih], kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan."
+    "“Sesungguhnya engkau” – wahai Rasul – “akan mati, dan sesungguhnya mereka juga akan mati” [az-Zumar 39:30, terjemahan makna Basmeih], “Kemudian, sesungguhnya kamu semua, pada hari kiamat, akan bertengkar berhujah di hadapan Tuhan kamu.” [az-Zumar 39:31, terjemahan makna Basmeih] – wahai manusia –, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan."
    ],
-   "text": "“Sesungguhnya engkau” – wahai Rasul – “akan mati, dan sesungguhnya mereka juga akan mati” [az-Zumar 39:30, terjemahan makna Basmeih], kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan.",
+   "text": "“Sesungguhnya engkau” – wahai Rasul – “akan mati, dan sesungguhnya mereka juga akan mati” [az-Zumar 39:30, terjemahan makna Basmeih], “Kemudian, sesungguhnya kamu semua, pada hari kiamat, akan bertengkar berhujah di hadapan Tuhan kamu.” [az-Zumar 39:31, terjemahan makna Basmeih] – wahai manusia –, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan.",
    "backSentences": [
-    "“Indeed you” – O Messenger – “will die, and indeed they too will die” [az-Zumar 39:30, translation of the meaning, Basmeih], then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness."
+    "“Indeed you” – O Messenger – “will die, and indeed they too will die” [az-Zumar 39:30, translation of the meaning, Basmeih], “Then indeed you, on the Day of Resurrection, before your Lord, will dispute.” [39:31, in the Sahih International translation] – O people –, and He will judge between you with justice and fairness."
    ],
-   "backTranslation": "“Indeed you” – O Messenger – “will die, and indeed they too will die” [az-Zumar 39:30, translation of the meaning, Basmeih], then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness.",
+   "backTranslation": "“Indeed you” – O Messenger – “will die, and indeed they too will die” [az-Zumar 39:30, translation of the meaning, Basmeih], “Then indeed you, on the Day of Resurrection, before your Lord, will dispute.” [39:31, in the Sahih International translation] – O people –, and He will judge between you with justice and fairness.",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb",
@@ -102840,6 +103333,16 @@
      "text": "akan mati, dan sesungguhnya mereka juga akan mati",
      "ar": "مَيِّتٌ وَإِنَّهُم مَّيِّتُونَ",
      "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:31",
+     "sura": 39,
+     "aya": 31,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kemudian, sesungguhnya kamu semua, pada hari kiamat, akan bertengkar berhujah di hadapan Tuhan kamu.",
+     "ar": "ثُمَّ إِنَّكُمْ يَوْمَ الْقِيَامَةِ عِندَ رَبِّكُمْ تَخْتَصِمُونَ"
     }
    ]
   },
@@ -102847,13 +103350,13 @@
    "id": "quran:39:31",
    "ar": "إنك -أيها الرسول- ميت وإنهم ميتون، ثم إنكم جميعًا- أيها الناس- يوم القيامة عند ربكم تتنازعون، فيحكم بينكم بالعدل والإنصاف.",
    "sentences": [
-    "“Sesungguhnya engkau” – wahai Rasul – “akan mati, dan sesungguhnya mereka juga akan mati” [az-Zumar 39:30, terjemahan makna Basmeih], kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan."
+    "“Sesungguhnya engkau” – wahai Rasul – “akan mati, dan sesungguhnya mereka juga akan mati” [az-Zumar 39:30, terjemahan makna Basmeih], “Kemudian, sesungguhnya kamu semua, pada hari kiamat, akan bertengkar berhujah di hadapan Tuhan kamu.” [az-Zumar 39:31, terjemahan makna Basmeih] – wahai manusia –, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan."
    ],
-   "text": "“Sesungguhnya engkau” – wahai Rasul – “akan mati, dan sesungguhnya mereka juga akan mati” [az-Zumar 39:30, terjemahan makna Basmeih], kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan.",
+   "text": "“Sesungguhnya engkau” – wahai Rasul – “akan mati, dan sesungguhnya mereka juga akan mati” [az-Zumar 39:30, terjemahan makna Basmeih], “Kemudian, sesungguhnya kamu semua, pada hari kiamat, akan bertengkar berhujah di hadapan Tuhan kamu.” [az-Zumar 39:31, terjemahan makna Basmeih] – wahai manusia –, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan.",
    "backSentences": [
-    "“Indeed you” – O Messenger – “will die, and indeed they too will die” [az-Zumar 39:30, translation of the meaning, Basmeih], then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness."
+    "“Indeed you” – O Messenger – “will die, and indeed they too will die” [az-Zumar 39:30, translation of the meaning, Basmeih], “Then indeed you, on the Day of Resurrection, before your Lord, will dispute.” [39:31, in the Sahih International translation] – O people –, and He will judge between you with justice and fairness."
    ],
-   "backTranslation": "“Indeed you” – O Messenger – “will die, and indeed they too will die” [az-Zumar 39:30, translation of the meaning, Basmeih], then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness.",
+   "backTranslation": "“Indeed you” – O Messenger – “will die, and indeed they too will die” [az-Zumar 39:30, translation of the meaning, Basmeih], “Then indeed you, on the Day of Resurrection, before your Lord, will dispute.” [39:31, in the Sahih International translation] – O people –, and He will judge between you with justice and fairness.",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb",
@@ -102885,6 +103388,16 @@
      "text": "akan mati, dan sesungguhnya mereka juga akan mati",
      "ar": "مَيِّتٌ وَإِنَّهُم مَّيِّتُونَ",
      "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:31",
+     "sura": 39,
+     "aya": 31,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kemudian, sesungguhnya kamu semua, pada hari kiamat, akan bertengkar berhujah di hadapan Tuhan kamu.",
+     "ar": "ثُمَّ إِنَّكُمْ يَوْمَ الْقِيَامَةِ عِندَ رَبِّكُمْ تَخْتَصِمُونَ"
     }
    ]
   },
@@ -103438,15 +103951,15 @@
    "id": "quran:39:53",
    "ar": "قل -أيها الرسول- لعبادي الذين تمادَوا في المعاصي، وأسرفوا على أنفسهم بإتيان ما تدعوهم إليه نفوسهم من الذنوب: لا تَيْئسوا من رحمة الله؛ لكثرة ذنوبكم، إن الله يغفر الذنوب جميعًا لمن تاب منها ورجع عنها مهما كانت، إنه هو الغفور لذنوب التائبين من عباده، الرحيم بهم.",
    "sentences": [
-    "Katakanlah, wahai Rasul, kepada hamba-hamba-Ku yang melampaui batas dalam maksiat dan berlebihan terhadap diri mereka dengan melakukan dosa yang diseru oleh diri mereka: Janganlah kamu berputus asa daripada rahmat Allah;",
-    "kerana banyaknya dosa kamu, sesungguhnya Allah mengampunkan semua dosa bagi sesiapa yang bertaubat daripadanya dan kembali daripadanya walau apa pun ia, sesungguhnya Dialah Yang Maha Pengampun bagi dosa orang-orang yang bertaubat daripada hamba-hamba-Nya, Maha Mengasihani mereka."
+    "Katakanlah, wahai Rasul, kepada hamba-hamba-Ku yang melampaui batas dalam maksiat dan berlebihan terhadap diri mereka dengan melakukan dosa yang diseru oleh diri mereka: “janganlah kamu berputus asa dari rahmat Allah” [az-Zumar 39:53, terjemahan makna Basmeih];",
+    "kerana banyaknya dosa kamu, “sesungguhnya Allah mengampunkan segala dosa” [az-Zumar 39:53, terjemahan makna Basmeih] bagi sesiapa yang bertaubat daripadanya dan kembali daripadanya walau apa pun ia, “sesungguhnya Dia lah jua Yang Maha Pengampun” bagi dosa orang-orang yang bertaubat daripada hamba-hamba-Nya, “lagi Maha Mengasihani” [az-Zumar 39:53, terjemahan makna Basmeih] mereka."
    ],
-   "text": "Katakanlah, wahai Rasul, kepada hamba-hamba-Ku yang melampaui batas dalam maksiat dan berlebihan terhadap diri mereka dengan melakukan dosa yang diseru oleh diri mereka: Janganlah kamu berputus asa daripada rahmat Allah; kerana banyaknya dosa kamu, sesungguhnya Allah mengampunkan semua dosa bagi sesiapa yang bertaubat daripadanya dan kembali daripadanya walau apa pun ia, sesungguhnya Dialah Yang Maha Pengampun bagi dosa orang-orang yang bertaubat daripada hamba-hamba-Nya, Maha Mengasihani mereka.",
+   "text": "Katakanlah, wahai Rasul, kepada hamba-hamba-Ku yang melampaui batas dalam maksiat dan berlebihan terhadap diri mereka dengan melakukan dosa yang diseru oleh diri mereka: “janganlah kamu berputus asa dari rahmat Allah” [az-Zumar 39:53, terjemahan makna Basmeih]; kerana banyaknya dosa kamu, “sesungguhnya Allah mengampunkan segala dosa” [az-Zumar 39:53, terjemahan makna Basmeih] bagi sesiapa yang bertaubat daripadanya dan kembali daripadanya walau apa pun ia, “sesungguhnya Dia lah jua Yang Maha Pengampun” bagi dosa orang-orang yang bertaubat daripada hamba-hamba-Nya, “lagi Maha Mengasihani” [az-Zumar 39:53, terjemahan makna Basmeih] mereka.",
    "backSentences": [
-    "Say, O Messenger, to My servants who persisted in disobedience and were excessive against themselves by committing the sins their souls call them to: do not despair of Allah's mercy;",
-    "because of the multitude of your sins, indeed Allah forgives all sins for whoever repents of them and returns from them whatever they may be, indeed He is the Forgiving of the sins of the repentant among His servants, the Merciful to them."
+    "Say, O Messenger, to My servants who persisted in disobedience and were excessive against themselves by committing the sins their souls call them to: “do not despair of the mercy of Allah” [az-Zumar 39:53, translation of the meaning, Basmeih];",
+    "because of the multitude of your sins, “indeed Allah forgives all sins” [az-Zumar 39:53, translation of the meaning, Basmeih] for whoever repents of them and returns from them whatever they may be, “indeed He alone is the All-Forgiving” of the sins of the repentant among His servants, “and Most Merciful” [az-Zumar 39:53, translation of the meaning, Basmeih] to them."
    ],
-   "backTranslation": "Say, O Messenger, to My servants who persisted in disobedience and were excessive against themselves by committing the sins their souls call them to: do not despair of Allah's mercy; because of the multitude of your sins, indeed Allah forgives all sins for whoever repents of them and returns from them whatever they may be, indeed He is the Forgiving of the sins of the repentant among His servants, the Merciful to them.",
+   "backTranslation": "Say, O Messenger, to My servants who persisted in disobedience and were excessive against themselves by committing the sins their souls call them to: “do not despair of the mercy of Allah” [az-Zumar 39:53, translation of the meaning, Basmeih]; because of the multitude of your sins, “indeed Allah forgives all sins” [az-Zumar 39:53, translation of the meaning, Basmeih] for whoever repents of them and returns from them whatever they may be, “indeed He alone is the All-Forgiving” of the sins of the repentant among His servants, “and Most Merciful” [az-Zumar 39:53, translation of the meaning, Basmeih] to them.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -103454,7 +103967,53 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "39:53",
+     "sura": 39,
+     "aya": 53,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sesungguhnya Allah mengampunkan segala dosa",
+     "ar": "إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:53",
+     "sura": 39,
+     "aya": 53,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sesungguhnya Dia lah jua Yang Maha Pengampun",
+     "ar": "إِنَّهُ هُوَ الْغَفُورُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:53",
+     "sura": 39,
+     "aya": 53,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lagi Maha Mengasihani",
+     "ar": "الرَّحِيمُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:53",
+     "sura": 39,
+     "aya": 53,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "janganlah kamu berputus asa dari rahmat Allah",
+     "ar": "لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:39:54",
@@ -104520,15 +105079,15 @@
    "sentences": [
     "Tidakkah orang-orang yang mendustakan risalahmu ini, wahai Rasul, berjalan di bumi lalu memerhatikan bagaimana akibat umat-umat terdahulu sebelum mereka?",
     "Mereka lebih dahsyat kekuasaannya daripada mereka dan lebih kekal kesan-kesannya di bumi, namun kekuatan dan besarnya tubuh mereka tidak memberi manfaat kepada mereka, lalu Allah menimpakan mereka dengan hukuman-Nya;",
-    "disebabkan kekufuran mereka dan usaha mereka melakukan dosa, dan tiada bagi mereka daripada azab Allah seorang pelindung yang melindungi mereka daripadanya lalu menolaknya daripada mereka."
+    "disebabkan kekufuran mereka dan usaha mereka melakukan dosa, “dan tiadalah bagi mereka sesiapapun yang dapat menyelamatkan mereka dari azab Allah” [Ghafir 40:21, terjemahan makna Basmeih], yang melindungi mereka daripadanya lalu menolaknya daripada mereka."
    ],
-   "text": "Tidakkah orang-orang yang mendustakan risalahmu ini, wahai Rasul, berjalan di bumi lalu memerhatikan bagaimana akibat umat-umat terdahulu sebelum mereka? Mereka lebih dahsyat kekuasaannya daripada mereka dan lebih kekal kesan-kesannya di bumi, namun kekuatan dan besarnya tubuh mereka tidak memberi manfaat kepada mereka, lalu Allah menimpakan mereka dengan hukuman-Nya; disebabkan kekufuran mereka dan usaha mereka melakukan dosa, dan tiada bagi mereka daripada azab Allah seorang pelindung yang melindungi mereka daripadanya lalu menolaknya daripada mereka.",
+   "text": "Tidakkah orang-orang yang mendustakan risalahmu ini, wahai Rasul, berjalan di bumi lalu memerhatikan bagaimana akibat umat-umat terdahulu sebelum mereka? Mereka lebih dahsyat kekuasaannya daripada mereka dan lebih kekal kesan-kesannya di bumi, namun kekuatan dan besarnya tubuh mereka tidak memberi manfaat kepada mereka, lalu Allah menimpakan mereka dengan hukuman-Nya; disebabkan kekufuran mereka dan usaha mereka melakukan dosa, “dan tiadalah bagi mereka sesiapapun yang dapat menyelamatkan mereka dari azab Allah” [Ghafir 40:21, terjemahan makna Basmeih], yang melindungi mereka daripadanya lalu menolaknya daripada mereka.",
    "backSentences": [
     "Have these who deny your message, O Messenger, not travelled in the earth to see how was the end of the earlier nations before them?",
     "They were more terrible in might than them and more lasting in traces on the earth, yet the strength of their power and the size of their bodies did not benefit them, so Allah seized them with His punishment;",
-    "because of their disbelief and their earning of sins, and they had no protector from Allah's punishment who would protect them from it and ward it off from them."
+    "because of their disbelief and their earning of sins, “and they had no one at all who could save them from the punishment of Allah” [Ghafir 40:21, translation of the meaning, Basmeih], who would protect them from it and ward it off from them."
    ],
-   "backTranslation": "Have these who deny your message, O Messenger, not travelled in the earth to see how was the end of the earlier nations before them? They were more terrible in might than them and more lasting in traces on the earth, yet the strength of their power and the size of their bodies did not benefit them, so Allah seized them with His punishment; because of their disbelief and their earning of sins, and they had no protector from Allah's punishment who would protect them from it and ward it off from them.",
+   "backTranslation": "Have these who deny your message, O Messenger, not travelled in the earth to see how was the end of the earlier nations before them? They were more terrible in might than them and more lasting in traces on the earth, yet the strength of their power and the size of their bodies did not benefit them, so Allah seized them with His punishment; because of their disbelief and their earning of sins, “and they had no one at all who could save them from the punishment of Allah” [Ghafir 40:21, translation of the meaning, Basmeih], who would protect them from it and ward it off from them.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -104536,7 +105095,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "40:21",
+     "sura": 40,
+     "aya": 21,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan tiadalah bagi mereka sesiapapun yang dapat menyelamatkan mereka dari azab Allah",
+     "ar": "وَمَا كَانَ لَهُم مِّنَ اللَّهِ مِن وَاقٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:40:22",
@@ -104677,15 +105249,15 @@
    "id": "quran:40:28",
    "ar": "وقال رجل مؤمن بالله من آل فرعون، يكتم إيمانه منكرًا على قومه: كيف تستحلون قَتْلَ رجل لا جرم له عندكم إلا أن يقول ربي الله، وقد جاءكم بالبراهين القاطعة مِن ربكم على صِدْق ما يقول؟ فإن يك موسى كاذبًا فإنَّ وبالَ كذبه عائد عليه وحده، وإن يك صادقًا لحقكم بعض الذي يتوعَّدكم به، إن الله لا يوفق للحق مَن هو متجاوز للحد، بترك الحق والإقبال على الباطل، كذَّاب بنسبته ما أسرف فيه إلى الله.",
    "sentences": [
-    "Dan seorang lelaki yang beriman kepada Allah daripada keluarga Firaun, yang menyembunyikan imannya, berkata sambil membantah kaumnya: Bagaimana kamu menghalalkan membunuh seorang lelaki yang tiada kesalahan di sisi kamu melainkan “kerana ia menegaskan”: “Tuhanku ialah Allah” … “sedang ia telah datang kepada kamu” [Ghafir 40:28, terjemahan makna Basmeih] dengan bukti-bukti yang tegas daripada Tuhan kamu atas kebenaran apa yang dia katakan?",
+    "Dan “berkatalah pula seorang lelaki yang beriman dari orang-orang Firaun yang menyembunyikan imannya” [Ghafir 40:28, terjemahan makna Basmeih] – kepada Allah –, sambil membantah kaumnya: Bagaimana kamu menghalalkan membunuh seorang lelaki yang tiada kesalahan di sisi kamu melainkan “kerana ia menegaskan”: “Tuhanku ialah Allah” … “sedang ia telah datang kepada kamu” [Ghafir 40:28, terjemahan makna Basmeih] dengan bukti-bukti yang tegas daripada Tuhan kamu atas kebenaran apa yang dia katakan?",
     "Maka jika Musa seorang pendusta maka akibat buruk dustanya kembali kepadanya seorang diri, dan jika dia benar nescaya menimpa kamu sebahagian daripada apa yang dia janjikan kepada kamu, sesungguhnya Allah tidak memberi taufik kepada kebenaran orang yang melampaui batas dengan meninggalkan kebenaran dan menghadap kepada kebatilan, lagi pendusta dengan menisbahkan kepada Allah apa yang dia berlebihan padanya."
    ],
-   "text": "Dan seorang lelaki yang beriman kepada Allah daripada keluarga Firaun, yang menyembunyikan imannya, berkata sambil membantah kaumnya: Bagaimana kamu menghalalkan membunuh seorang lelaki yang tiada kesalahan di sisi kamu melainkan “kerana ia menegaskan”: “Tuhanku ialah Allah” … “sedang ia telah datang kepada kamu” [Ghafir 40:28, terjemahan makna Basmeih] dengan bukti-bukti yang tegas daripada Tuhan kamu atas kebenaran apa yang dia katakan? Maka jika Musa seorang pendusta maka akibat buruk dustanya kembali kepadanya seorang diri, dan jika dia benar nescaya menimpa kamu sebahagian daripada apa yang dia janjikan kepada kamu, sesungguhnya Allah tidak memberi taufik kepada kebenaran orang yang melampaui batas dengan meninggalkan kebenaran dan menghadap kepada kebatilan, lagi pendusta dengan menisbahkan kepada Allah apa yang dia berlebihan padanya.",
+   "text": "Dan “berkatalah pula seorang lelaki yang beriman dari orang-orang Firaun yang menyembunyikan imannya” [Ghafir 40:28, terjemahan makna Basmeih] – kepada Allah –, sambil membantah kaumnya: Bagaimana kamu menghalalkan membunuh seorang lelaki yang tiada kesalahan di sisi kamu melainkan “kerana ia menegaskan”: “Tuhanku ialah Allah” … “sedang ia telah datang kepada kamu” [Ghafir 40:28, terjemahan makna Basmeih] dengan bukti-bukti yang tegas daripada Tuhan kamu atas kebenaran apa yang dia katakan? Maka jika Musa seorang pendusta maka akibat buruk dustanya kembali kepadanya seorang diri, dan jika dia benar nescaya menimpa kamu sebahagian daripada apa yang dia janjikan kepada kamu, sesungguhnya Allah tidak memberi taufik kepada kebenaran orang yang melampaui batas dengan meninggalkan kebenaran dan menghadap kepada kebatilan, lagi pendusta dengan menisbahkan kepada Allah apa yang dia berlebihan padanya.",
    "backSentences": [
-    "And a man who believed in Allah from the family of Pharaoh, concealing his faith, said, objecting to his people: how do you deem it lawful to kill a man who has no offence with you except “because he declares”: “My Lord is Allah” … “while he has come to you” [Ghafir 40:28, translation of the meaning, Basmeih] with decisive proofs from your Lord of the truth of what he says?",
+    "And “there spoke too a believing man of Pharaoh's people who concealed his faith” [Ghafir 40:28, translation of the meaning, Basmeih] – in Allah –, objecting to his people: how do you deem it lawful to kill a man who has no offence with you except “because he declares”: “My Lord is Allah” … “while he has come to you” [Ghafir 40:28, translation of the meaning, Basmeih] with decisive proofs from your Lord of the truth of what he says?",
     "So if Musa is a liar then the evil consequence of his lie returns upon him alone, and if he is truthful there will befall you some of what he promises you, indeed Allah does not grant success to the truth to one who transgresses the limit by leaving the truth and turning to falsehood, a liar by attributing to Allah what he was excessive in."
    ],
-   "backTranslation": "And a man who believed in Allah from the family of Pharaoh, concealing his faith, said, objecting to his people: how do you deem it lawful to kill a man who has no offence with you except “because he declares”: “My Lord is Allah” … “while he has come to you” [Ghafir 40:28, translation of the meaning, Basmeih] with decisive proofs from your Lord of the truth of what he says? So if Musa is a liar then the evil consequence of his lie returns upon him alone, and if he is truthful there will befall you some of what he promises you, indeed Allah does not grant success to the truth to one who transgresses the limit by leaving the truth and turning to falsehood, a liar by attributing to Allah what he was excessive in.",
+   "backTranslation": "And “there spoke too a believing man of Pharaoh's people who concealed his faith” [Ghafir 40:28, translation of the meaning, Basmeih] – in Allah –, objecting to his people: how do you deem it lawful to kill a man who has no offence with you except “because he declares”: “My Lord is Allah” … “while he has come to you” [Ghafir 40:28, translation of the meaning, Basmeih] with decisive proofs from your Lord of the truth of what he says? So if Musa is a liar then the evil consequence of his lie returns upon him alone, and if he is truthful there will befall you some of what he promises you, indeed Allah does not grant success to the truth to one who transgresses the limit by leaving the truth and turning to falsehood, a liar by attributing to Allah what he was excessive in.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -104728,6 +105300,17 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "sedang ia telah datang kepada kamu",
      "ar": "وَقَدْ جَاءَكُم",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "40:28",
+     "sura": 40,
+     "aya": 28,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "berkatalah pula seorang lelaki yang beriman dari orang-orang Firaun yang menyembunyikan imannya",
+     "ar": "وَقَالَ رَجُلٌ مُّؤْمِنٌ مِّنْ آلِ فِرْعَوْنَ يَكْتُمُ إِيمَانَهُ",
      "span": true
     }
    ]
@@ -104802,22 +105385,36 @@
    "id": "quran:40:32",
    "ar": "ويا قوم إني أخاف عليكم عقاب يوم القيامة، يوم ينادي فيه بعض الناس بعضًا؛ من هول الموقف ذلك اليوم.",
    "sentences": [
-    "Dan wahai kaumku, aku bimbang atas kamu hukuman Hari Kiamat, hari sebahagian manusia menyeru sebahagian yang lain;",
+    "Dan wahai kaumku, “Sesungguhnya aku bimbang kamu akan ditimpa azab seksa hari (kiamat) yang padanya masing-masing menjerit-jerit memanggil” [Ghafir 40:32, terjemahan makna Basmeih], iaitu hari sebahagian manusia menyeru sebahagian yang lain;",
     "kerana kedahsyatan keadaan hari itu."
    ],
-   "text": "Dan wahai kaumku, aku bimbang atas kamu hukuman Hari Kiamat, hari sebahagian manusia menyeru sebahagian yang lain; kerana kedahsyatan keadaan hari itu.",
+   "text": "Dan wahai kaumku, “Sesungguhnya aku bimbang kamu akan ditimpa azab seksa hari (kiamat) yang padanya masing-masing menjerit-jerit memanggil” [Ghafir 40:32, terjemahan makna Basmeih], iaitu hari sebahagian manusia menyeru sebahagian yang lain; kerana kedahsyatan keadaan hari itu.",
    "backSentences": [
-    "And O my people, I fear for you the punishment of the Day of Resurrection, the day some people call others;",
+    "And O my people, “Indeed I fear that you will be struck by the punishment of the day (of resurrection) on which everyone cries out calling” [Ghafir 40:32, translation of the meaning, Basmeih], that is, the day some people call others;",
     "because of the terror of the situation on that day."
    ],
-   "backTranslation": "And O my people, I fear for you the punishment of the Day of Resurrection, the day some people call others; because of the terror of the situation on that day.",
-   "glossaryTerms": [
-    "m.qiyamah"
-   ],
+   "backTranslation": "And O my people, “Indeed I fear that you will be struck by the punishment of the day (of resurrection) on which everyone cries out calling” [Ghafir 40:32, translation of the meaning, Basmeih], that is, the day some people call others; because of the terror of the situation on that day.",
+   "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "40:32",
+     "sura": 40,
+     "aya": 32,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sesungguhnya aku bimbang kamu akan ditimpa azab seksa hari (kiamat) yang padanya masing-masing menjerit-jerit memanggil",
+     "ar": "إِنِّي أَخَافُ عَلَيْكُمْ يَوْمَ التَّنَادِ",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.qiyamah": "inside the human translation quoted: Basmeih's bracket «hari (kiamat)» says the Muyassar's «يوم القيامة»"
+   }
   },
   {
    "id": "quran:40:33",
@@ -105142,17 +105739,17 @@
    "id": "quran:40:46",
    "ar": "لقد أصابهم الغرق أولا وهلكوا، ثم يُعذَّبون في قبورهم حيث النار، يُعرضون عليها صباحًا ومساء إلى وقت الحساب، ويوم تقوم الساعة يقال: أدخلوا آل فرعون النار؛ جزاء ما اقترفوه من أعمال السوء. وهذه الآية أصل في إثبات عذاب القبر.",
    "sentences": [
-    "Mereka telah ditimpa lemas dahulu lalu binasa, kemudian mereka diazab di dalam kubur mereka, iaitu dengan api yang mereka dihadapkan kepadanya pagi dan petang hingga waktu perhitungan, dan pada hari Saat berlaku dikatakan: Masukkanlah keluarga Firaun ke dalam neraka;",
+    "Mereka telah ditimpa lemas dahulu lalu binasa, kemudian mereka diazab di dalam kubur mereka, iaitu dengan api yang mereka dihadapkan kepadanya pagi dan petang hingga waktu perhitungan, “dan pada hari berlakunya kiamat” – dikatakan –: “\"Masukkanlah Firaun dan pengikut-pengikutnya” [Ghafir 40:46, terjemahan makna Basmeih] ke dalam neraka;",
     "sebagai balasan atas apa yang mereka lakukan daripada amalan buruk.",
     "Dan ayat ini asas dalam penetapan azab kubur."
    ],
-   "text": "Mereka telah ditimpa lemas dahulu lalu binasa, kemudian mereka diazab di dalam kubur mereka, iaitu dengan api yang mereka dihadapkan kepadanya pagi dan petang hingga waktu perhitungan, dan pada hari Saat berlaku dikatakan: Masukkanlah keluarga Firaun ke dalam neraka; sebagai balasan atas apa yang mereka lakukan daripada amalan buruk. Dan ayat ini asas dalam penetapan azab kubur.",
+   "text": "Mereka telah ditimpa lemas dahulu lalu binasa, kemudian mereka diazab di dalam kubur mereka, iaitu dengan api yang mereka dihadapkan kepadanya pagi dan petang hingga waktu perhitungan, “dan pada hari berlakunya kiamat” – dikatakan –: “\"Masukkanlah Firaun dan pengikut-pengikutnya” [Ghafir 40:46, terjemahan makna Basmeih] ke dalam neraka; sebagai balasan atas apa yang mereka lakukan daripada amalan buruk. Dan ayat ini asas dalam penetapan azab kubur.",
    "backSentences": [
-    "They were struck by drowning first and perished, then they are punished in their graves, that is, with the fire to which they are brought before morning and evening until the time of reckoning, and on the day the Hour occurs it is said: admit the family of Pharaoh into the Fire;",
+    "They were struck by drowning first and perished, then they are punished in their graves, that is, with the fire to which they are brought before morning and evening until the time of reckoning, “and on the day the Hour comes” – it will be said –: “\"Admit Pharaoh and his followers” [Ghafir 40:46, translation of the meaning, Basmeih] into the Fire;",
     "as recompense for the evil deeds they committed.",
     "And this ayah is a basis in the affirmation of the punishment of the grave."
    ],
-   "backTranslation": "They were struck by drowning first and perished, then they are punished in their graves, that is, with the fire to which they are brought before morning and evening until the time of reckoning, and on the day the Hour occurs it is said: admit the family of Pharaoh into the Fire; as recompense for the evil deeds they committed. And this ayah is a basis in the affirmation of the punishment of the grave.",
+   "backTranslation": "They were struck by drowning first and perished, then they are punished in their graves, that is, with the fire to which they are brought before morning and evening until the time of reckoning, “and on the day the Hour comes” – it will be said –: “\"Admit Pharaoh and his followers” [Ghafir 40:46, translation of the meaning, Basmeih] into the Fire; as recompense for the evil deeds they committed. And this ayah is a basis in the affirmation of the punishment of the grave.",
    "glossaryTerms": [
     "m.firawn",
     "m.hisab",
@@ -105161,7 +105758,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "40:46",
+     "sura": 40,
+     "aya": 46,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan pada hari berlakunya kiamat",
+     "ar": "وَيَوْمَ تَقُومُ السَّاعَةُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "40:46",
+     "sura": 40,
+     "aya": 46,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Masukkanlah Firaun dan pengikut-pengikutnya",
+     "ar": "أَدْخِلُوا آلَ فِرْعَوْنَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:40:47",
@@ -105556,16 +106177,16 @@
     "Allah sahajalah “yang menjadikan malam untuk kamu” [Ghafir 40:61, terjemahan makna Basmeih];",
     "“supaya kamu berehat padanya” [Ghafir 40:61, terjemahan makna Basmeih] dan memperoleh ketenangan kamu, dan siang yang terang;",
     "supaya kamu menguruskan padanya urusan kehidupan kamu.",
-    "Sesungguhnya Allah benar-benar memiliki kurnia yang besar ke atas manusia, tetapi kebanyakan mereka tidak bersyukur kepada-Nya dengan ketaatan dan mengikhlaskan ibadah."
+    "“Sesungguhnya Allah sentiasa melimpah-limpah kurniaNya kepada manusia seluruhnya” – yang besar –, “akan tetapi kebanyakan manusia tidak bersyukur” [Ghafir 40:61, terjemahan makna Basmeih] kepada-Nya dengan ketaatan dan mengikhlaskan ibadah."
    ],
-   "text": "Allah sahajalah “yang menjadikan malam untuk kamu” [Ghafir 40:61, terjemahan makna Basmeih]; “supaya kamu berehat padanya” [Ghafir 40:61, terjemahan makna Basmeih] dan memperoleh ketenangan kamu, dan siang yang terang; supaya kamu menguruskan padanya urusan kehidupan kamu. Sesungguhnya Allah benar-benar memiliki kurnia yang besar ke atas manusia, tetapi kebanyakan mereka tidak bersyukur kepada-Nya dengan ketaatan dan mengikhlaskan ibadah.",
+   "text": "Allah sahajalah “yang menjadikan malam untuk kamu” [Ghafir 40:61, terjemahan makna Basmeih]; “supaya kamu berehat padanya” [Ghafir 40:61, terjemahan makna Basmeih] dan memperoleh ketenangan kamu, dan siang yang terang; supaya kamu menguruskan padanya urusan kehidupan kamu. “Sesungguhnya Allah sentiasa melimpah-limpah kurniaNya kepada manusia seluruhnya” – yang besar –, “akan tetapi kebanyakan manusia tidak bersyukur” [Ghafir 40:61, terjemahan makna Basmeih] kepada-Nya dengan ketaatan dan mengikhlaskan ibadah.",
    "backSentences": [
     "Allah alone is “the One who made the night for you” [Ghafir 40:61, translation of the meaning, Basmeih];",
     "“so that you may rest in it” [Ghafir 40:61, translation of the meaning, Basmeih] and attain your repose, and the day bright;",
     "so that you manage in it the affairs of your livelihood.",
-    "Indeed Allah has great bounty upon people, but most of them do not thank Him with obedience and sincerity of worship."
+    "“Indeed Allah ever lavishes His bounty on all mankind” – a great one –, “but most of mankind do not give thanks” [Ghafir 40:61, translation of the meaning, Basmeih] to Him with obedience and sincerity of worship."
    ],
-   "backTranslation": "Allah alone is “the One who made the night for you” [Ghafir 40:61, translation of the meaning, Basmeih]; “so that you may rest in it” [Ghafir 40:61, translation of the meaning, Basmeih] and attain your repose, and the day bright; so that you manage in it the affairs of your livelihood. Indeed Allah has great bounty upon people, but most of them do not thank Him with obedience and sincerity of worship.",
+   "backTranslation": "Allah alone is “the One who made the night for you” [Ghafir 40:61, translation of the meaning, Basmeih]; “so that you may rest in it” [Ghafir 40:61, translation of the meaning, Basmeih] and attain your repose, and the day bright; so that you manage in it the affairs of your livelihood. “Indeed Allah ever lavishes His bounty on all mankind” – a great one –, “but most of mankind do not give thanks” [Ghafir 40:61, translation of the meaning, Basmeih] to Him with obedience and sincerity of worship.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
@@ -105595,6 +106216,28 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "supaya kamu berehat padanya",
      "ar": "لِتَسْكُنُوا فِيهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "40:61",
+     "sura": 40,
+     "aya": 61,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sesungguhnya Allah sentiasa melimpah-limpah kurniaNya kepada manusia seluruhnya",
+     "ar": "إِنَّ اللَّهَ لَذُو فَضْلٍ عَلَى النَّاسِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "40:61",
+     "sura": 40,
+     "aya": 61,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "akan tetapi kebanyakan manusia tidak bersyukur",
+     "ar": "وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَشْكُرُونَ",
      "span": true
     }
    ]
@@ -105979,17 +106622,17 @@
    "id": "quran:40:78",
    "ar": "ولقد أرسلنا مِن قبلك -أيها الرسول- رسلا كثيرين إلى قومهم يدعونهم، ويصبرون على أذاهم: منهم مَن قصصنا عليك خبرهم، ومنهم مَن لم نقصص عليك، وكلهم مأمورون بتبليغ وحي الله إليهم. وما كان لأحد منهم أن يأتي بآية من الآيات الحسية أو العقلية إلا بإذن الله ومشيئته، فإذا جاء أمر الله بعذاب المكذبين قُضِي بالعدل بين الرسل ومكذبيهم، وخسر هنالك المبطلون؛ لافترائهم على الله الكذب، وعبادتهم غيره.",
    "sentences": [
-    "Dan sesungguhnya Kami telah mengutus sebelummu, wahai Rasul, rasul-rasul yang banyak kepada kaum mereka yang menyeru mereka dan bersabar atas gangguan mereka: antara mereka ada yang Kami kisahkan kepadamu khabar mereka, dan antara mereka ada yang tidak Kami kisahkan kepadamu, dan kesemuanya diperintahkan menyampaikan wahyu Allah kepada mereka.",
+    "Dan sesungguhnya Kami telah mengutus sebelummu, wahai Rasul, rasul-rasul yang banyak kepada kaum mereka yang menyeru mereka dan bersabar atas gangguan mereka: “di antara mereka ada yang Kami ceritakan perihalnya kepadamu, dan ada pula di antaranya yang tidak Kami ceritakan kepada kamu” [Ghafir 40:78, terjemahan makna Basmeih], dan kesemuanya diperintahkan menyampaikan wahyu Allah kepada mereka.",
     "Dan tidak patut bagi seorang pun daripada mereka mendatangkan satu tanda daripada tanda-tanda yang bersifat inderawi atau akal melainkan dengan izin dan kehendak Allah, maka apabila datang perintah Allah tentang azab orang-orang yang mendustakan, diputuskan dengan adil antara rasul-rasul dan orang-orang yang mendustakan mereka, dan rugilah di sana orang-orang yang batil;",
     "kerana mereka mengada-adakan dusta terhadap Allah dan menyembah selain-Nya."
    ],
-   "text": "Dan sesungguhnya Kami telah mengutus sebelummu, wahai Rasul, rasul-rasul yang banyak kepada kaum mereka yang menyeru mereka dan bersabar atas gangguan mereka: antara mereka ada yang Kami kisahkan kepadamu khabar mereka, dan antara mereka ada yang tidak Kami kisahkan kepadamu, dan kesemuanya diperintahkan menyampaikan wahyu Allah kepada mereka. Dan tidak patut bagi seorang pun daripada mereka mendatangkan satu tanda daripada tanda-tanda yang bersifat inderawi atau akal melainkan dengan izin dan kehendak Allah, maka apabila datang perintah Allah tentang azab orang-orang yang mendustakan, diputuskan dengan adil antara rasul-rasul dan orang-orang yang mendustakan mereka, dan rugilah di sana orang-orang yang batil; kerana mereka mengada-adakan dusta terhadap Allah dan menyembah selain-Nya.",
+   "text": "Dan sesungguhnya Kami telah mengutus sebelummu, wahai Rasul, rasul-rasul yang banyak kepada kaum mereka yang menyeru mereka dan bersabar atas gangguan mereka: “di antara mereka ada yang Kami ceritakan perihalnya kepadamu, dan ada pula di antaranya yang tidak Kami ceritakan kepada kamu” [Ghafir 40:78, terjemahan makna Basmeih], dan kesemuanya diperintahkan menyampaikan wahyu Allah kepada mereka. Dan tidak patut bagi seorang pun daripada mereka mendatangkan satu tanda daripada tanda-tanda yang bersifat inderawi atau akal melainkan dengan izin dan kehendak Allah, maka apabila datang perintah Allah tentang azab orang-orang yang mendustakan, diputuskan dengan adil antara rasul-rasul dan orang-orang yang mendustakan mereka, dan rugilah di sana orang-orang yang batil; kerana mereka mengada-adakan dusta terhadap Allah dan menyembah selain-Nya.",
    "backSentences": [
-    "And indeed We sent before you, O Messenger, many messengers to their people who called them and were patient with their harm: among them are those whose account We related to you, and among them are those We did not relate to you, and all of them were commanded to convey Allah's revelation to them.",
+    "And indeed We sent before you, O Messenger, many messengers to their people who called them and were patient with their harm: “among them are those whose story We have told you, and among them are those whose story We have not told you” [Ghafir 40:78, translation of the meaning, Basmeih], and all of them were commanded to convey Allah's revelation to them.",
     "And it is not for any of them to bring a sign of the sensory or rational signs except by Allah's permission and will, so when Allah's command comes for the punishment of the deniers, judgment is made with justice between the messengers and their deniers, and the falsifiers lose out there;",
     "because of their fabrication of lies against Allah and their worship of others."
    ],
-   "backTranslation": "And indeed We sent before you, O Messenger, many messengers to their people who called them and were patient with their harm: among them are those whose account We related to you, and among them are those We did not relate to you, and all of them were commanded to convey Allah's revelation to them. And it is not for any of them to bring a sign of the sensory or rational signs except by Allah's permission and will, so when Allah's command comes for the punishment of the deniers, judgment is made with justice between the messengers and their deniers, and the falsifiers lose out there; because of their fabrication of lies against Allah and their worship of others.",
+   "backTranslation": "And indeed We sent before you, O Messenger, many messengers to their people who called them and were patient with their harm: “among them are those whose story We have told you, and among them are those whose story We have not told you” [Ghafir 40:78, translation of the meaning, Basmeih], and all of them were commanded to convey Allah's revelation to them. And it is not for any of them to bring a sign of the sensory or rational signs except by Allah's permission and will, so when Allah's command comes for the punishment of the deniers, judgment is made with justice between the messengers and their deniers, and the falsifiers lose out there; because of their fabrication of lies against Allah and their worship of others.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -105997,7 +106640,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "40:78",
+     "sura": 40,
+     "aya": 78,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "di antara mereka ada yang Kami ceritakan perihalnya kepadamu, dan ada pula di antaranya yang tidak Kami ceritakan kepada kamu",
+     "ar": "مِنْهُم مَّن قَصَصْنَا عَلَيْكَ وَمِنْهُم مَّن لَّمْ نَقْصُصْ عَلَيْكَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:40:79",
@@ -106065,21 +106721,34 @@
    "ar": "أفلم يَسِرْ هؤلاء المكذبون في الأرض ويتفكروا في مصارع الأمم المكذبة من قبلهم، كيف كانت عاقبتهم؟ وكانت هذه الأمم السابقة أكثر منهم عددًا وعدة وآثارًا في الأرض من الأبنية والمصانع والغراس وغير ذلك، فما أغنى عنهم ما كانوا يكسبونه حين حلَّ بهم بأس الله.",
    "sentences": [
     "Tidakkah orang-orang yang mendustakan ini berjalan di bumi dan memikirkan tempat-tempat binasa umat-umat yang mendustakan sebelum mereka, bagaimana akibat mereka?",
-    "Dan umat-umat terdahulu ini lebih ramai daripada mereka dari segi bilangan, kelengkapan dan kesan-kesan di bumi daripada binaan, kilang, tanaman dan lain-lain, maka tidak berguna bagi mereka apa yang mereka usahakan apabila datang kepada mereka kekerasan Allah."
+    "Dan umat-umat terdahulu ini lebih ramai daripada mereka dari segi bilangan, kelengkapan dan kesan-kesan di bumi daripada binaan, kilang, tanaman dan lain-lain, maka “apa yang telah diusahakan oleh orang-orang itu, tidak dapat menolongnya sedikitpun” [Ghafir 40:82, terjemahan makna Basmeih] apabila datang kepada mereka kekerasan Allah."
    ],
-   "text": "Tidakkah orang-orang yang mendustakan ini berjalan di bumi dan memikirkan tempat-tempat binasa umat-umat yang mendustakan sebelum mereka, bagaimana akibat mereka? Dan umat-umat terdahulu ini lebih ramai daripada mereka dari segi bilangan, kelengkapan dan kesan-kesan di bumi daripada binaan, kilang, tanaman dan lain-lain, maka tidak berguna bagi mereka apa yang mereka usahakan apabila datang kepada mereka kekerasan Allah.",
+   "text": "Tidakkah orang-orang yang mendustakan ini berjalan di bumi dan memikirkan tempat-tempat binasa umat-umat yang mendustakan sebelum mereka, bagaimana akibat mereka? Dan umat-umat terdahulu ini lebih ramai daripada mereka dari segi bilangan, kelengkapan dan kesan-kesan di bumi daripada binaan, kilang, tanaman dan lain-lain, maka “apa yang telah diusahakan oleh orang-orang itu, tidak dapat menolongnya sedikitpun” [Ghafir 40:82, terjemahan makna Basmeih] apabila datang kepada mereka kekerasan Allah.",
    "backSentences": [
     "Have these deniers not travelled in the earth and reflected on the places of ruin of the denying nations before them, how was their end?",
-    "And these earlier nations were more numerous than them in number, equipment and traces on the earth of buildings, factories, plantings and other things, so what they earned did not avail them when Allah's might came upon them."
+    "And these earlier nations were more numerous than them in number, equipment and traces on the earth of buildings, factories, plantings and other things, so “what those people had earned could not help them at all” [Ghafir 40:82, translation of the meaning, Basmeih] when Allah's might came upon them."
    ],
-   "backTranslation": "Have these deniers not travelled in the earth and reflected on the places of ruin of the denying nations before them, how was their end? And these earlier nations were more numerous than them in number, equipment and traces on the earth of buildings, factories, plantings and other things, so what they earned did not avail them when Allah's might came upon them.",
+   "backTranslation": "Have these deniers not travelled in the earth and reflected on the places of ruin of the denying nations before them, how was their end? And these earlier nations were more numerous than them in number, equipment and traces on the earth of buildings, factories, plantings and other things, so “what those people had earned could not help them at all” [Ghafir 40:82, translation of the meaning, Basmeih] when Allah's might came upon them.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "40:82",
+     "sura": 40,
+     "aya": 82,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "apa yang telah diusahakan oleh orang-orang itu, tidak dapat menolongnya sedikitpun",
+     "ar": "فَمَا أَغْنَىٰ عَنْهُم مَّا كَانُوا يَكْسِبُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:40:83",
@@ -106345,15 +107014,15 @@
    "id": "quran:41:9",
    "ar": "قل -أيها الرسول- لهؤلاء المشركين موبخًا لهم ومتعجبًا من فعلهم: أإنكم لتكفرون بالله الذي خلق الأرض في يومين اثنين، وتجعلون له نظراء وشركاء تعبدونهم معه؟ ذلك الخالق هو رب العالمين كلهم.",
    "sentences": [
-    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini sambil menegur mereka dan hairan terhadap perbuatan mereka: Adakah kamu benar-benar kufur kepada Allah yang menciptakan bumi dalam dua hari, dan kamu menjadikan bagi-Nya yang setara dan sekutu yang kamu sembah bersama-Nya?",
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini sambil menegur mereka dan hairan terhadap perbuatan mereka: Adakah kamu benar-benar kufur kepada Allah “yang menciptakan bumi dalam dua masa, dan kamu adakan sekutu-sekutu bagiNya” [Fussilat 41:9, terjemahan makna Basmeih] – iaitu yang setara yang kamu sembah bersama-Nya –?",
     "Pencipta itulah Tuhan sekalian alam semuanya."
    ],
-   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini sambil menegur mereka dan hairan terhadap perbuatan mereka: Adakah kamu benar-benar kufur kepada Allah yang menciptakan bumi dalam dua hari, dan kamu menjadikan bagi-Nya yang setara dan sekutu yang kamu sembah bersama-Nya? Pencipta itulah Tuhan sekalian alam semuanya.",
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini sambil menegur mereka dan hairan terhadap perbuatan mereka: Adakah kamu benar-benar kufur kepada Allah “yang menciptakan bumi dalam dua masa, dan kamu adakan sekutu-sekutu bagiNya” [Fussilat 41:9, terjemahan makna Basmeih] – iaitu yang setara yang kamu sembah bersama-Nya –? Pencipta itulah Tuhan sekalian alam semuanya.",
    "backSentences": [
-    "Say, O Messenger, to these polytheists, rebuking them and marvelling at their act: do you really disbelieve in Allah who created the earth in two days, and make for Him equals and partners whom you worship along with Him?",
+    "Say, O Messenger, to these polytheists, rebuking them and marvelling at their act: do you really disbelieve in Allah “who created the earth in two periods, and you set up partners to Him” [Fussilat 41:9, translation of the meaning, Basmeih] – that is, equals whom you worship along with Him –?",
     "That Creator is the Lord of all the worlds."
    ],
-   "backTranslation": "Say, O Messenger, to these polytheists, rebuking them and marvelling at their act: do you really disbelieve in Allah who created the earth in two days, and make for Him equals and partners whom you worship along with Him? That Creator is the Lord of all the worlds.",
+   "backTranslation": "Say, O Messenger, to these polytheists, rebuking them and marvelling at their act: do you really disbelieve in Allah “who created the earth in two periods, and you set up partners to Him” [Fussilat 41:9, translation of the meaning, Basmeih] – that is, equals whom you worship along with Him –? That Creator is the Lord of all the worlds.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
@@ -106362,7 +107031,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "41:9",
+     "sura": 41,
+     "aya": 9,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "yang menciptakan bumi dalam dua masa, dan kamu adakan sekutu-sekutu bagiNya",
+     "ar": "خَلَقَ الْأَرْضَ فِي يَوْمَيْنِ وَتَجْعَلُونَ لَهُ أَندَادًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:41:10",
@@ -106728,16 +107410,16 @@
    "ar": "وما كنتم تَسْتَخْفون عند ارتكابكم المعاصي؛ خوفًا من أن يشهد عليكم سمعكم ولا أبصاركم ولا جلودكم يوم القيامة، ولكن ظننتم بارتكابكم المعاصي أن الله لا يعلم كثيرًا من أعمالكم التي تعصون الله بها. وذلكم ظنكم السيِّئ الذي ظننتموه بربكم أهلككم، فأوردكم النار، فأصبحتم اليوم من الخاسرين الذين خسروا أنفسهم وأهليهم.",
    "sentences": [
     "Dan kamu tidak bersembunyi ketika kamu melakukan maksiat;",
-    "kerana takut “pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu” [Fussilat 41:22, terjemahan makna Basmeih] pada Hari Kiamat, tetapi kamu menyangka dengan melakukan maksiat bahawa Allah tidak mengetahui banyak amalan kamu yang kamu menderhaka kepada Allah dengannya.",
+    "kerana takut “pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu” [Fussilat 41:22, terjemahan makna Basmeih] pada Hari Kiamat, “akan tetapi kerana kamu menyangka” – dengan melakukan maksiat – “bahawa Allah tidak mengetahui kebanyakan dosa yang kamu lakukan” [Fussilat 41:22, terjemahan makna Basmeih], iaitu amalan yang kamu menderhaka kepada Allah dengannya.",
     "Dan itulah sangkaan buruk kamu yang kamu sangkakan terhadap Tuhan kamu yang membinasakan kamu, lalu memasukkan kamu ke dalam neraka, maka kamu hari ini menjadi daripada orang-orang yang rugi yang merugikan diri sendiri dan keluarga mereka."
    ],
-   "text": "Dan kamu tidak bersembunyi ketika kamu melakukan maksiat; kerana takut “pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu” [Fussilat 41:22, terjemahan makna Basmeih] pada Hari Kiamat, tetapi kamu menyangka dengan melakukan maksiat bahawa Allah tidak mengetahui banyak amalan kamu yang kamu menderhaka kepada Allah dengannya. Dan itulah sangkaan buruk kamu yang kamu sangkakan terhadap Tuhan kamu yang membinasakan kamu, lalu memasukkan kamu ke dalam neraka, maka kamu hari ini menjadi daripada orang-orang yang rugi yang merugikan diri sendiri dan keluarga mereka.",
+   "text": "Dan kamu tidak bersembunyi ketika kamu melakukan maksiat; kerana takut “pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu” [Fussilat 41:22, terjemahan makna Basmeih] pada Hari Kiamat, “akan tetapi kerana kamu menyangka” – dengan melakukan maksiat – “bahawa Allah tidak mengetahui kebanyakan dosa yang kamu lakukan” [Fussilat 41:22, terjemahan makna Basmeih], iaitu amalan yang kamu menderhaka kepada Allah dengannya. Dan itulah sangkaan buruk kamu yang kamu sangkakan terhadap Tuhan kamu yang membinasakan kamu, lalu memasukkan kamu ke dalam neraka, maka kamu hari ini menjadi daripada orang-orang yang rugi yang merugikan diri sendiri dan keluarga mereka.",
    "backSentences": [
     "And you were not concealing yourselves when you committed disobedience;",
-    "for fear that “your hearing and sight and the skins of your bodies bear witness against your sinful deeds” [Fussilat 41:22, translation of the meaning, Basmeih] on the Day of Resurrection, but you thought by committing disobedience that Allah does not know many of your deeds by which you disobeyed Allah.",
+    "for fear that “your hearing and sight and the skins of your bodies bear witness against your sinful deeds” [Fussilat 41:22, translation of the meaning, Basmeih] on the Day of Resurrection, “but because you thought” – by committing disobedience – “that Allah does not know most of the sins you commit” [Fussilat 41:22, translation of the meaning, Basmeih], that is, the deeds by which you disobey Allah.",
     "And that was your evil thought that you thought about your Lord that destroyed you, so He brought you to the Fire, so you today are among the losers who lost themselves and their families."
    ],
-   "backTranslation": "And you were not concealing yourselves when you committed disobedience; for fear that “your hearing and sight and the skins of your bodies bear witness against your sinful deeds” [Fussilat 41:22, translation of the meaning, Basmeih] on the Day of Resurrection, but you thought by committing disobedience that Allah does not know many of your deeds by which you disobeyed Allah. And that was your evil thought that you thought about your Lord that destroyed you, so He brought you to the Fire, so you today are among the losers who lost themselves and their families.",
+   "backTranslation": "And you were not concealing yourselves when you committed disobedience; for fear that “your hearing and sight and the skins of your bodies bear witness against your sinful deeds” [Fussilat 41:22, translation of the meaning, Basmeih] on the Day of Resurrection, “but because you thought” – by committing disobedience – “that Allah does not know most of the sins you commit” [Fussilat 41:22, translation of the meaning, Basmeih], that is, the deeds by which you disobey Allah. And that was your evil thought that you thought about your Lord that destroyed you, so He brought you to the Fire, so you today are among the losers who lost themselves and their families.",
    "glossaryTerms": [
     "m.allah",
     "m.nar",
@@ -106759,6 +107441,28 @@
      "text": "pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu",
      "ar": "يَشْهَدَ عَلَيْكُمْ سَمْعُكُمْ وَلَا أَبْصَارُكُمْ وَلَا جُلُودُكُمْ",
      "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "41:22",
+     "sura": 41,
+     "aya": 22,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "akan tetapi kerana kamu menyangka",
+     "ar": "وَلَٰكِن ظَنَنتُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "41:22",
+     "sura": 41,
+     "aya": 22,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bahawa Allah tidak mengetahui kebanyakan dosa yang kamu lakukan",
+     "ar": "أَنَّ اللَّهَ لَا يَعْلَمُ كَثِيرًا مِّمَّا تَعْمَلُونَ",
+     "span": true
     }
    ]
   },
@@ -106767,16 +107471,16 @@
    "ar": "وما كنتم تَسْتَخْفون عند ارتكابكم المعاصي؛ خوفًا من أن يشهد عليكم سمعكم ولا أبصاركم ولا جلودكم يوم القيامة، ولكن ظننتم بارتكابكم المعاصي أن الله لا يعلم كثيرًا من أعمالكم التي تعصون الله بها. وذلكم ظنكم السيِّئ الذي ظننتموه بربكم أهلككم، فأوردكم النار، فأصبحتم اليوم من الخاسرين الذين خسروا أنفسهم وأهليهم.",
    "sentences": [
     "Dan kamu tidak bersembunyi ketika kamu melakukan maksiat;",
-    "kerana takut “pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu” [Fussilat 41:22, terjemahan makna Basmeih] pada Hari Kiamat, tetapi kamu menyangka dengan melakukan maksiat bahawa Allah tidak mengetahui banyak amalan kamu yang kamu menderhaka kepada Allah dengannya.",
+    "kerana takut “pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu” [Fussilat 41:22, terjemahan makna Basmeih] pada Hari Kiamat, “akan tetapi kerana kamu menyangka” – dengan melakukan maksiat – “bahawa Allah tidak mengetahui kebanyakan dosa yang kamu lakukan” [Fussilat 41:22, terjemahan makna Basmeih], iaitu amalan yang kamu menderhaka kepada Allah dengannya.",
     "Dan itulah sangkaan buruk kamu yang kamu sangkakan terhadap Tuhan kamu yang membinasakan kamu, lalu memasukkan kamu ke dalam neraka, maka kamu hari ini menjadi daripada orang-orang yang rugi yang merugikan diri sendiri dan keluarga mereka."
    ],
-   "text": "Dan kamu tidak bersembunyi ketika kamu melakukan maksiat; kerana takut “pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu” [Fussilat 41:22, terjemahan makna Basmeih] pada Hari Kiamat, tetapi kamu menyangka dengan melakukan maksiat bahawa Allah tidak mengetahui banyak amalan kamu yang kamu menderhaka kepada Allah dengannya. Dan itulah sangkaan buruk kamu yang kamu sangkakan terhadap Tuhan kamu yang membinasakan kamu, lalu memasukkan kamu ke dalam neraka, maka kamu hari ini menjadi daripada orang-orang yang rugi yang merugikan diri sendiri dan keluarga mereka.",
+   "text": "Dan kamu tidak bersembunyi ketika kamu melakukan maksiat; kerana takut “pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu” [Fussilat 41:22, terjemahan makna Basmeih] pada Hari Kiamat, “akan tetapi kerana kamu menyangka” – dengan melakukan maksiat – “bahawa Allah tidak mengetahui kebanyakan dosa yang kamu lakukan” [Fussilat 41:22, terjemahan makna Basmeih], iaitu amalan yang kamu menderhaka kepada Allah dengannya. Dan itulah sangkaan buruk kamu yang kamu sangkakan terhadap Tuhan kamu yang membinasakan kamu, lalu memasukkan kamu ke dalam neraka, maka kamu hari ini menjadi daripada orang-orang yang rugi yang merugikan diri sendiri dan keluarga mereka.",
    "backSentences": [
     "And you were not concealing yourselves when you committed disobedience;",
-    "for fear that “your hearing and sight and the skins of your bodies bear witness against your sinful deeds” [Fussilat 41:22, translation of the meaning, Basmeih] on the Day of Resurrection, but you thought by committing disobedience that Allah does not know many of your deeds by which you disobeyed Allah.",
+    "for fear that “your hearing and sight and the skins of your bodies bear witness against your sinful deeds” [Fussilat 41:22, translation of the meaning, Basmeih] on the Day of Resurrection, “but because you thought” – by committing disobedience – “that Allah does not know most of the sins you commit” [Fussilat 41:22, translation of the meaning, Basmeih], that is, the deeds by which you disobey Allah.",
     "And that was your evil thought that you thought about your Lord that destroyed you, so He brought you to the Fire, so you today are among the losers who lost themselves and their families."
    ],
-   "backTranslation": "And you were not concealing yourselves when you committed disobedience; for fear that “your hearing and sight and the skins of your bodies bear witness against your sinful deeds” [Fussilat 41:22, translation of the meaning, Basmeih] on the Day of Resurrection, but you thought by committing disobedience that Allah does not know many of your deeds by which you disobeyed Allah. And that was your evil thought that you thought about your Lord that destroyed you, so He brought you to the Fire, so you today are among the losers who lost themselves and their families.",
+   "backTranslation": "And you were not concealing yourselves when you committed disobedience; for fear that “your hearing and sight and the skins of your bodies bear witness against your sinful deeds” [Fussilat 41:22, translation of the meaning, Basmeih] on the Day of Resurrection, “but because you thought” – by committing disobedience – “that Allah does not know most of the sins you commit” [Fussilat 41:22, translation of the meaning, Basmeih], that is, the deeds by which you disobey Allah. And that was your evil thought that you thought about your Lord that destroyed you, so He brought you to the Fire, so you today are among the losers who lost themselves and their families.",
    "glossaryTerms": [
     "m.allah",
     "m.nar",
@@ -106797,6 +107501,28 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "pendengaran dan penglihatan serta kulit-kulit badan kamu menjadi saksi terhadap perbuatan-perbuatan kamu yang berdosa itu",
      "ar": "يَشْهَدَ عَلَيْكُمْ سَمْعُكُمْ وَلَا أَبْصَارُكُمْ وَلَا جُلُودُكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "41:22",
+     "sura": 41,
+     "aya": 22,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "akan tetapi kerana kamu menyangka",
+     "ar": "وَلَٰكِن ظَنَنتُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "41:22",
+     "sura": 41,
+     "aya": 22,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bahawa Allah tidak mengetahui kebanyakan dosa yang kamu lakukan",
+     "ar": "أَنَّ اللَّهَ لَا يَعْلَمُ كَثِيرًا مِّمَّا تَعْمَلُونَ",
      "span": true
     }
    ]
@@ -107047,15 +107773,15 @@
    "id": "quran:41:33",
    "ar": "لا أحد أحسن قولا ممن دعا إلى توحيد الله وعبادته وحده وعمل صالحًا وقال: إنني من المسلمين المنقادين لأمر الله وشرعه. وفي الآية حث على الدعوة إلى الله سبحانه، وبيان فضل العلماء الداعين إليه على بصيرة، وَفْق ما جاء عن رسول الله محمد صلى الله عليه وسلم.",
    "sentences": [
-    "Tiada seorang pun yang lebih baik ucapannya daripada orang yang menyeru kepada tauhid Allah dan beribadah kepada-Nya sahaja, “serta ia sendiri mengerjakan amal yang soleh, sambil berkata”: “Sesungguhnya aku adalah dari orang-orang Islam” [Fussilat 41:33, terjemahan makna Basmeih] yang tunduk kepada perintah Allah dan syariat-Nya.",
+    "“tidak ada yang lebih baik perkataannya daripada orang yang menyeru kepada (mengesakan dan mematuhi perintah) Allah” [Fussilat 41:33, terjemahan makna Basmeih] – dan beribadah kepada-Nya sahaja –, “serta ia sendiri mengerjakan amal yang soleh, sambil berkata”: “Sesungguhnya aku adalah dari orang-orang Islam” [Fussilat 41:33, terjemahan makna Basmeih] yang tunduk kepada perintah Allah dan syariat-Nya.",
     "Dan pada ayat ini terdapat galakan kepada dakwah kepada Allah Yang Maha Suci, dan penjelasan kelebihan ulama yang menyeru kepada-Nya dengan bukti nyata, mengikut apa yang datang daripada Rasulullah Muhammad ﷺ."
    ],
-   "text": "Tiada seorang pun yang lebih baik ucapannya daripada orang yang menyeru kepada tauhid Allah dan beribadah kepada-Nya sahaja, “serta ia sendiri mengerjakan amal yang soleh, sambil berkata”: “Sesungguhnya aku adalah dari orang-orang Islam” [Fussilat 41:33, terjemahan makna Basmeih] yang tunduk kepada perintah Allah dan syariat-Nya. Dan pada ayat ini terdapat galakan kepada dakwah kepada Allah Yang Maha Suci, dan penjelasan kelebihan ulama yang menyeru kepada-Nya dengan bukti nyata, mengikut apa yang datang daripada Rasulullah Muhammad ﷺ.",
+   "text": "“tidak ada yang lebih baik perkataannya daripada orang yang menyeru kepada (mengesakan dan mematuhi perintah) Allah” [Fussilat 41:33, terjemahan makna Basmeih] – dan beribadah kepada-Nya sahaja –, “serta ia sendiri mengerjakan amal yang soleh, sambil berkata”: “Sesungguhnya aku adalah dari orang-orang Islam” [Fussilat 41:33, terjemahan makna Basmeih] yang tunduk kepada perintah Allah dan syariat-Nya. Dan pada ayat ini terdapat galakan kepada dakwah kepada Allah Yang Maha Suci, dan penjelasan kelebihan ulama yang menyeru kepada-Nya dengan bukti nyata, mengikut apa yang datang daripada Rasulullah Muhammad ﷺ.",
    "backSentences": [
-    "No one is better in speech than one who calls to Allah's tawhid and worship of Him alone, “and himself does righteous deeds, saying”: “Indeed I am of the Muslims” [Fussilat 41:33, translation of the meaning, Basmeih] who submit to Allah's command and law.",
+    "“there is none better in speech than one who calls to (affirming the oneness of and obeying the command of) Allah” [Fussilat 41:33, translation of the meaning, Basmeih] – and to worshipping Him alone –, “and himself does righteous deeds, saying”: “Indeed I am of the Muslims” [Fussilat 41:33, translation of the meaning, Basmeih] who submit to Allah's command and law.",
     "And in the ayah is encouragement to calling to Allah, the Glorified, and an explanation of the merit of the scholars who call to Him with clear insight, in accordance with what came from the Messenger of Allah Muhammad ﷺ."
    ],
-   "backTranslation": "No one is better in speech than one who calls to Allah's tawhid and worship of Him alone, “and himself does righteous deeds, saying”: “Indeed I am of the Muslims” [Fussilat 41:33, translation of the meaning, Basmeih] who submit to Allah's command and law. And in the ayah is encouragement to calling to Allah, the Glorified, and an explanation of the merit of the scholars who call to Him with clear insight, in accordance with what came from the Messenger of Allah Muhammad ﷺ.",
+   "backTranslation": "“there is none better in speech than one who calls to (affirming the oneness of and obeying the command of) Allah” [Fussilat 41:33, translation of the meaning, Basmeih] – and to worshipping Him alone –, “and himself does righteous deeds, saying”: “Indeed I am of the Muslims” [Fussilat 41:33, translation of the meaning, Basmeih] who submit to Allah's command and law. And in the ayah is encouragement to calling to Allah, the Glorified, and an explanation of the merit of the scholars who call to Him with clear insight, in accordance with what came from the Messenger of Allah Muhammad ﷺ.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul",
@@ -107086,6 +107812,17 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Sesungguhnya aku adalah dari orang-orang Islam",
      "ar": "إِنَّنِي مِنَ الْمُسْلِمِينَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "41:33",
+     "sura": 41,
+     "aya": 33,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tidak ada yang lebih baik perkataannya daripada orang yang menyeru kepada (mengesakan dan mematuhi perintah) Allah",
+     "ar": "وَمَنْ أَحْسَنُ قَوْلًا مِّمَّن دَعَا إِلَى اللَّهِ",
      "span": true
     }
    ]
@@ -107334,14 +108071,14 @@
    "ar": "ما يقول لك هؤلاء المشركون -أيها الرسول- إلا ما قد قاله مَن قبلهم مِنَ الأمم لرسلهم، فاصبر على ما ينالك في سبيل الدعوة إلى الله. إن ربك لذو مغفرة لذنوب التائبين، وذو عقاب لمن أصرَّ على كفره وتكذيبه.",
    "sentences": [
     "Tidaklah orang-orang musyrik ini berkata kepadamu, wahai Rasul, melainkan apa yang telah dikatakan oleh orang-orang sebelum mereka daripada umat-umat kepada rasul-rasul mereka, maka bersabarlah atas apa yang menimpa engkau dalam jalan dakwah kepada Allah.",
-    "Sesungguhnya Tuhanmu benar-benar pemilik keampunan bagi dosa orang-orang yang bertaubat, dan pemilik hukuman bagi orang yang berkeras atas kekufuran dan pendustaannya."
+    "“sesungguhnya Tuhanmu berkuasa penuh melimpahkan keampunanNya” – bagi dosa orang-orang yang bertaubat –, “dan berkuasa penuh menimpakan azab seksa yang tidak terperi sakitnya” [Fussilat 41:43, terjemahan makna Basmeih] – bagi orang yang berkeras atas kekufuran dan pendustaannya –."
    ],
-   "text": "Tidaklah orang-orang musyrik ini berkata kepadamu, wahai Rasul, melainkan apa yang telah dikatakan oleh orang-orang sebelum mereka daripada umat-umat kepada rasul-rasul mereka, maka bersabarlah atas apa yang menimpa engkau dalam jalan dakwah kepada Allah. Sesungguhnya Tuhanmu benar-benar pemilik keampunan bagi dosa orang-orang yang bertaubat, dan pemilik hukuman bagi orang yang berkeras atas kekufuran dan pendustaannya.",
+   "text": "Tidaklah orang-orang musyrik ini berkata kepadamu, wahai Rasul, melainkan apa yang telah dikatakan oleh orang-orang sebelum mereka daripada umat-umat kepada rasul-rasul mereka, maka bersabarlah atas apa yang menimpa engkau dalam jalan dakwah kepada Allah. “sesungguhnya Tuhanmu berkuasa penuh melimpahkan keampunanNya” – bagi dosa orang-orang yang bertaubat –, “dan berkuasa penuh menimpakan azab seksa yang tidak terperi sakitnya” [Fussilat 41:43, terjemahan makna Basmeih] – bagi orang yang berkeras atas kekufuran dan pendustaannya –.",
    "backSentences": [
     "These polytheists say to you, O Messenger, only what those before them of the nations said to their messengers, so be patient with what befalls you on the path of calling to Allah.",
-    "Indeed your Lord is the Owner of forgiveness for the sins of the repentant, and the Owner of punishment for whoever persists in his disbelief and denial."
+    "“indeed your Lord has full power to bestow His forgiveness” – for the sins of the repentant –, “and full power to inflict an indescribably painful punishment” [Fussilat 41:43, translation of the meaning, Basmeih] – on whoever persists in his disbelief and denial –."
    ],
-   "backTranslation": "These polytheists say to you, O Messenger, only what those before them of the nations said to their messengers, so be patient with what befalls you on the path of calling to Allah. Indeed your Lord is the Owner of forgiveness for the sins of the repentant, and the Owner of punishment for whoever persists in his disbelief and denial.",
+   "backTranslation": "These polytheists say to you, O Messenger, only what those before them of the nations said to their messengers, so be patient with what befalls you on the path of calling to Allah. “indeed your Lord has full power to bestow His forgiveness” – for the sins of the repentant –, “and full power to inflict an indescribably painful punishment” [Fussilat 41:43, translation of the meaning, Basmeih] – on whoever persists in his disbelief and denial –.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
@@ -107351,7 +108088,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "41:43",
+     "sura": 41,
+     "aya": 43,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sesungguhnya Tuhanmu berkuasa penuh melimpahkan keampunanNya",
+     "ar": "إِنَّ رَبَّكَ لَذُو مَغْفِرَةٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "41:43",
+     "sura": 41,
+     "aya": 43,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan berkuasa penuh menimpakan azab seksa yang tidak terperi sakitnya",
+     "ar": "وَذُو عِقَابٍ أَلِيمٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:41:44",
@@ -108122,22 +108883,46 @@
    "id": "quran:42:18",
    "ar": "يستعجل بمجيء الساعة الذين لا يؤمنون بها؛ تهكمًا واستهزاءً، والذين آمنوا بها خائفون من قيامها، ويعلمون أنها الحق الذي لا شك فيه. ألا إن الذين يخاصمون في قيام الساعة لفي ضلال بعيد عن الحق.",
    "sentences": [
-    "Orang-orang yang tidak beriman kepada Saat itu meminta disegerakan kedatangannya;",
-    "sebagai ejekan dan olok-olok, sedangkan orang-orang yang beriman kepadanya takut akan terjadinya, dan mengetahui bahawa ia kebenaran yang tiada syak padanya.",
+    "“Orang-orang yang tidak beriman kepada hari kiamat itu meminta (secara mengejek-ejek) supaya disegerakan kedatangannya” [asy-Syura 42:18, terjemahan makna Basmeih];",
+    "sebagai ejekan dan olok-olok, “dan (sebaliknya) orang-orang yang beriman merasa takut ngeri kepadanya serta mereka mengetahui dengan yakin bahawa ia adalah benar” [asy-Syura 42:18, terjemahan makna Basmeih], yang tiada syak padanya.",
     "Ketahuilah bahawa orang-orang yang bertengkar tentang terjadinya Saat itu benar-benar berada dalam kesesatan yang jauh daripada kebenaran."
    ],
-   "text": "Orang-orang yang tidak beriman kepada Saat itu meminta disegerakan kedatangannya; sebagai ejekan dan olok-olok, sedangkan orang-orang yang beriman kepadanya takut akan terjadinya, dan mengetahui bahawa ia kebenaran yang tiada syak padanya. Ketahuilah bahawa orang-orang yang bertengkar tentang terjadinya Saat itu benar-benar berada dalam kesesatan yang jauh daripada kebenaran.",
+   "text": "“Orang-orang yang tidak beriman kepada hari kiamat itu meminta (secara mengejek-ejek) supaya disegerakan kedatangannya” [asy-Syura 42:18, terjemahan makna Basmeih]; sebagai ejekan dan olok-olok, “dan (sebaliknya) orang-orang yang beriman merasa takut ngeri kepadanya serta mereka mengetahui dengan yakin bahawa ia adalah benar” [asy-Syura 42:18, terjemahan makna Basmeih], yang tiada syak padanya. Ketahuilah bahawa orang-orang yang bertengkar tentang terjadinya Saat itu benar-benar berada dalam kesesatan yang jauh daripada kebenaran.",
    "backSentences": [
-    "Those who do not believe in the Hour ask for its coming to be hastened;",
-    "as mockery and ridicule, while those who believe in it fear its occurrence and know that it is the truth in which there is no doubt.",
+    "“Those who do not believe in the Day of Resurrection ask (mockingly) for its coming to be hastened” [asy-Syura 42:18, translation of the meaning, Basmeih];",
+    "as mockery and ridicule, “and (on the contrary) those who believe are in dread of it and know with certainty that it is true” [asy-Syura 42:18, translation of the meaning, Basmeih], in which there is no doubt.",
     "Know that those who quarrel about the occurrence of the Hour are in a misguidance far from the truth."
    ],
-   "backTranslation": "Those who do not believe in the Hour ask for its coming to be hastened; as mockery and ridicule, while those who believe in it fear its occurrence and know that it is the truth in which there is no doubt. Know that those who quarrel about the occurrence of the Hour are in a misguidance far from the truth.",
+   "backTranslation": "“Those who do not believe in the Day of Resurrection ask (mockingly) for its coming to be hastened” [asy-Syura 42:18, translation of the meaning, Basmeih]; as mockery and ridicule, “and (on the contrary) those who believe are in dread of it and know with certainty that it is true” [asy-Syura 42:18, translation of the meaning, Basmeih], in which there is no doubt. Know that those who quarrel about the occurrence of the Hour are in a misguidance far from the truth.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "42:18",
+     "sura": 42,
+     "aya": 18,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Orang-orang yang tidak beriman kepada hari kiamat itu meminta (secara mengejek-ejek) supaya disegerakan kedatangannya",
+     "ar": "يَسْتَعْجِلُ بِهَا الَّذِينَ لَا يُؤْمِنُونَ بِهَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "42:18",
+     "sura": 42,
+     "aya": 18,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan (sebaliknya) orang-orang yang beriman merasa takut ngeri kepadanya serta mereka mengetahui dengan yakin bahawa ia adalah benar",
+     "ar": "وَالَّذِينَ آمَنُوا مُشْفِقُونَ مِنْهَا وَيَعْلَمُونَ أَنَّهَا الْحَقُّ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:42:19",
@@ -108559,13 +109344,13 @@
    "id": "quran:42:36",
    "ar": "فما أوتيتم- أيها الناس- من شيء من المال أو البنين وغير ذلك فهو متاع لكم في الحياة الدنيا، سُرعان ما يزول، وما عند الله تعالى من نعيم الجنة المقيم خير وأبقى للذين آمنوا بالله ورسله، وعلى ربهم يتوكلون.",
    "sentences": [
-    "Maka apa jua yang diberikan kepada kamu, wahai manusia, daripada harta atau anak-anak dan lain-lain, ia hanyalah kesenangan bagi kamu dalam kehidupan dunia yang cepat lenyap, dan apa yang ada di sisi Allah Taala daripada nikmat syurga yang kekal adalah lebih baik dan lebih kekal bagi orang-orang yang beriman kepada Allah dan rasul-rasul-Nya, dan kepada Tuhan mereka mereka bertawakal."
+    "Maka apa jua yang diberikan kepada kamu, wahai manusia, daripada harta atau anak-anak dan lain-lain, ia hanyalah kesenangan bagi kamu dalam kehidupan dunia yang cepat lenyap, dan “apa yang ada di sisi Allah” – Taala, daripada nikmat syurga yang kekal – “adalah lebih baik dan lebih kekal bagi orang-orang yang beriman” – kepada Allah dan rasul-rasul-Nya –, “dan yang berserah bulat-bulat kepada Tuhannya” [asy-Syura 42:36, terjemahan makna Basmeih]."
    ],
-   "text": "Maka apa jua yang diberikan kepada kamu, wahai manusia, daripada harta atau anak-anak dan lain-lain, ia hanyalah kesenangan bagi kamu dalam kehidupan dunia yang cepat lenyap, dan apa yang ada di sisi Allah Taala daripada nikmat syurga yang kekal adalah lebih baik dan lebih kekal bagi orang-orang yang beriman kepada Allah dan rasul-rasul-Nya, dan kepada Tuhan mereka mereka bertawakal.",
+   "text": "Maka apa jua yang diberikan kepada kamu, wahai manusia, daripada harta atau anak-anak dan lain-lain, ia hanyalah kesenangan bagi kamu dalam kehidupan dunia yang cepat lenyap, dan “apa yang ada di sisi Allah” – Taala, daripada nikmat syurga yang kekal – “adalah lebih baik dan lebih kekal bagi orang-orang yang beriman” – kepada Allah dan rasul-rasul-Nya –, “dan yang berserah bulat-bulat kepada Tuhannya” [asy-Syura 42:36, terjemahan makna Basmeih].",
    "backSentences": [
-    "So whatever you are given, O people, of wealth or children and other things is only enjoyment for you in worldly life, which quickly vanishes, and what is with Allah, the Exalted, of the lasting bliss of Paradise is better and more lasting for those who believe in Allah and His messengers, and in their Lord they place their trust."
+    "So whatever you are given, O people, of wealth or children and other things is only enjoyment for you in worldly life, which quickly vanishes, and “what is with Allah” – the Exalted, of the lasting bliss of Paradise – “is better and more lasting for those who believe” – in Allah and His messengers –, “and who wholly entrust themselves to their Lord” [asy-Syura 42:36, translation of the meaning, Basmeih]."
    ],
-   "backTranslation": "So whatever you are given, O people, of wealth or children and other things is only enjoyment for you in worldly life, which quickly vanishes, and what is with Allah, the Exalted, of the lasting bliss of Paradise is better and more lasting for those who believe in Allah and His messengers, and in their Lord they place their trust.",
+   "backTranslation": "So whatever you are given, O people, of wealth or children and other things is only enjoyment for you in worldly life, which quickly vanishes, and “what is with Allah” – the Exalted, of the lasting bliss of Paradise – “is better and more lasting for those who believe” – in Allah and His messengers –, “and who wholly entrust themselves to their Lord” [asy-Syura 42:36, translation of the meaning, Basmeih].",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -108575,7 +109360,42 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "42:36",
+     "sura": 42,
+     "aya": 36,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "apa yang ada di sisi Allah",
+     "ar": "وَمَا عِندَ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "42:36",
+     "sura": 42,
+     "aya": 36,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "adalah lebih baik dan lebih kekal bagi orang-orang yang beriman",
+     "ar": "خَيْرٌ وَأَبْقَىٰ لِلَّذِينَ آمَنُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "42:36",
+     "sura": 42,
+     "aya": 36,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dan yang berserah bulat-bulat kepada Tuhannya",
+     "ar": "وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:42:37",
