@@ -129,6 +129,14 @@ describe('A1 batch 32 (decision 156, triage §1.4): an edge particle that opens 
   })
 })
 
+/** The published rows in which decision 245 (b) brings out a run (scan-249-findings): 37:22–23, 21:98, 3:5 and 22:7, with or without «و»/«ف». */
+const KNOWN_245 = {
+  ms: ['10:30', '16:27', '16:28', '20:7', '37:161', '37:162', '37:163', '44:36'],
+  pt: ['10:30', '16:27', '16:28', '20:7', '37:162', '37:163'],
+  ur: ['37:161', '37:162'],
+  de: ['16:27', '16:28', '20:7', '37:161', '37:162', '37:163', '44:36'],
+}
+
 describe('A1 batch 33 (decision 163): a human quote covers the run by its `ar`, not by the whole ayah', () => {
   // made-up words stand for the ayah and the Muyassar (not source texts)
   const ayah = 'اول ثاني ثالث رابع خامس سادس سابع'
@@ -200,8 +208,33 @@ describe('A1 batch 33 (decision 163): a human quote covers the run by its `ar`, 
     const per = scanAll({ langs: ['ms', 'de', 'pt', 'ur'] })
     for (const l of ['ms', 'de', 'pt', 'ur']) {
       expect(per[l].noAr, l).toBe(0)
-      // ms 6:90 is the one known run of decision 156 left in a published file
-      expect(per[l].found.filter((f: { id: string }) => f.id !== 'quran:6:90'), l).toEqual([])
+      // ms 6:90 is the one known run of decision 156 left in a published file; and the runs decision 245 (b) brings out (a «و»/«ف» at the
+      // head of the run, scan-249-findings), which the next sweeps fix: they are listed by name, so that any other one still fails here
+      const known = new Set(['ms 6:90', ...KNOWN_245[l as keyof typeof KNOWN_245].map((a) => `${l} ${a}`)])
+      expect(per[l].found.filter((f: { id: string }) => !known.has(`${l} ${f.id.replace('quran:', '')}`)), l).toEqual([])
     }
+  })
+})
+
+describe('decision 245 (b): a «و»/«ف» at the head of the run is read without it against the whole Quran (as 201 (b) in the own scan)', () => {
+  // the source's text of 3:5 and 20:7 (source أ), and the Muyassar's for 20:7 (the Hausa batch 95 review)
+  const A35 = 'إِنَّ اللَّهَ لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ'
+  const A207 = 'وَإِن تَجْهَرْ بِالْقَوْلِ فَإِنَّهُ يَعْلَمُ السِّرَّ وَأَخْفَى'
+  const M207 = 'وإن تجهر - أيها الرسول - بالقول، فتعلنه أو تخفه، فإن الله لا يخفى عليه شيء، يعلم السر وما هو أخفى من السر مما تحدِّث به نفسك.'
+  const ix = quranRunIndex([{ sura: 3, aya: 5, text: A35 }, { sura: 20, aya: 7, text: A207 }])
+  const texts: Record<string, string> = { '3:5': A35, '20:7': A207 }
+  const q207 = { idx: ix, ayahText: (ref: string) => texts[ref], ownWordsOf: () => new Set(), ownSeqOf: () => [] }
+
+  it('20:7 «فإن الله لا يخفى عليه شيء» is 3:5 «إن الله لا يخفى عليه شيء»: six words, declared by a quote of 3:5', () => {
+    const runs = crossSuraRuns(M207, '20:7', ix)
+    expect(runs.map((r: { words: string[] }) => r.words.join(' '))).toEqual(['فإن الله لا يخفى عليه شيء'])
+    expect(runs[0].refs).toEqual(['3:5'])
+    expect(rowRuns({ id: 'quran:20:7', ar: M207, text: 'x' }, q207)).toHaveLength(1)
+    expect(rowRuns({ id: 'quran:20:7', ar: M207, text: 'x', humanQuotes: [{ kind: 'ayah', ref: '3:5', ar: 'إِنَّ اللَّهَ لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ', span: true }] }, q207)).toEqual([])
+  })
+
+  it('and the ayah\'s «وإن …» for the Muyassar\'s «إن …»: the index reads the key without its «و»', () => {
+    const runs = crossSuraRuns('قال: إن تجهر بالقول فإنه يعلم السر، ثم قال', '3:5', ix)
+    expect(runs.map((r: { words: string[] }) => r.words.join(' '))).toEqual(['إن تجهر بالقول فإنه يعلم السر'])
   })
 })
