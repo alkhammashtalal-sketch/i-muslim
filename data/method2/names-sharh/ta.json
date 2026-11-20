@@ -17886,13 +17886,19 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص208",
      "url": "https://shamela.ws/book/10090/77#p4",
-     "tr": "அவனுடைய மிக அழகிய பெயர்களில் அல்-குத்தூஸ், அஸ்-ஸலாம் உள்ளன; அதாவது: மகத்துவப்படுத்தப்பட்டவன், குறைகளின் எல்லாப் பண்புகளுக்கும் அப்பாற்பட்டவன், படைப்புகளில் எவரும் அவனுக்கு ஒப்பாவதற்கும் அப்பாற்பட்டவன்.",
+     "tr": "அவனுடைய பெயர்களில் அல்-குத்தூஸ், அஸ்-ஸலாம் உள்ளன; அதாவது: மகத்துவப்படுத்தப்பட்டவன், குறைகளின் எல்லாப் பண்புகளுக்கும் அப்பாற்பட்டவன், படைப்புகளில் எவரும் அவனுக்கு ஒப்பாவதற்கும் அப்பாற்பட்டவன்.",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Among His names are al-Quddus and as-Salam, that is: the One magnified, far above all attributes of deficiency, and above any of creation being like Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "as name-40.meaning.0: item: «ومن أسمائه» has no «الحسنى»; our «மிக அழகிய» taken out"
+     }
     },
     {
      "id": "name-55.meaning.1",
@@ -17906,12 +17912,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
      "tr": "ஏனெனில் அல்-குத்தூஸ் என்பது எல்லாக் குறைகளுக்கும் அப்பாற்பட்டவன் என்று அறிவிப்பதையும் (தன்ஸீஹ்), அல்லாஹ்வை அவனுடைய பண்புகளிலும் கம்பீரத்திலும் மகிமைப்படுத்துவதையும் சுட்டுகிறது.",
      "quotes": [],
-     "back": "Because al-Quddus indicates declaring Him far above every deficiency (tanzih), and magnifying Allah in His attributes and majesty.",
+     "back": "For al-Quddus points to declaring Him far above every deficiency (tanzih), and to magnifying Allah in His attributes and His majesty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Because al-Quddus indicates declaring Him far above every deficiency (tanzih), and magnifying Allah in His attributes and majesty.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-55.meaning.2",
@@ -17923,15 +17935,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "அல்-குத்தூஸ்: வஹ்ப் இப்னு முனப்பிஹ் கூறினார்: அதாவது தூய்மையானவன். முஜாஹித்தும் கதாதா இப்னு திஆமாவும் கூறினர்: அதாவது பரக்கத் மிக்கவன்",
+     "tr": "அல்-குத்தூஸ்: வஹ்ப் இப்னு முனப்பிஹ் கூறினார்: அதாவது தூய்மையானவன். முஜாஹித்தும் கதாதாவும் கூறினர்: அதாவது பரக்கத் மிக்கவன்",
      "quotes": [],
-     "back": "Al-Quddus: Wahb ibn Munabbih said: that is, the pure. Mujahid and Qatadah ibn Di'amah said: that is, the blessed",
+     "back": "Al-Quddus: Wahb ibn Munabbih said: that is, the Pure. Mujahid and Qatadah said: that is, the Blessed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "The persons: Wahb ibn Munabbih (the tabi'i of Yemen) and Mujahid ibn Jabr are the narrators of the tafsir of at-Tabari; the Qatadah here is the tabi'i Qatadah ibn Di'amah, written in full with his own glossary entry."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "The persons: Wahb ibn Munabbih (the tabi'i of Yemen) and Mujahid ibn Jabr are the narrators of the tafsir of at-Tabari; the Qatadah here is the tabi'i Qatadah ibn Di'amah, written in full with his own glossary entry.",
+     "translatorBack": "Al-Quddus: Wahb ibn Munabbih said: that is, the pure. Mujahid and Qatadah ibn Di'amah said: that is, the blessed",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the bare «قتادة» is written «கதாதா» as the glossary renders the tabi'i (name.qatadahtabii, decision 199 (ب)); «இப்னு திஆமா» was ours"
+     }
     },
     {
      "id": "name-55.easy.0",
@@ -17954,12 +17972,18 @@
       "tr": "ஏனெனில் அல்-குத்தூஸ் என்பது எல்லாக் குறைகளுக்கும் அப்பாற்பட்டவன் என்று அறிவிப்பதையும் (தன்ஸீஹ்), அல்லாஹ்வை அவனுடைய பண்புகளிலும் கம்பீரத்திலும் மகிமைப்படுத்துவதையும் சுட்டுகிறது.",
       "quotes": []
      },
-     "back": "Al-Quddus is declared far above every deficiency, and magnified in His attributes and majesty.",
+     "back": "Al-Quddus is declared far above every deficiency, magnified in His attributes and majesty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Quddus is declared far above every deficiency, and magnified in His attributes and majesty.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-55.easy.1",
@@ -17982,12 +18006,18 @@
       "tr": "மேலும் படைப்புகளில் எவரும் அவனுக்கு நிகராவதும்",
       "quotes": []
      },
-     "back": "None of His creation is like Him.",
+     "back": "None of His creatures is equal to Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "None of His creation is like Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-55.easy.2",
@@ -18010,12 +18040,18 @@
       "tr": "அடியான் தன் இறைவனைப் புகழ்ந்து ஸுப்ஹானல்லாஹ் (அல்லாஹ் குறைகளுக்கு அப்பாற்பட்டவன்) அல்லது தகத்தஸல்லாஹ் (அல்லாஹ் புனிதமானவன்) அல்லது தஆலல்லாஹ் (அல்லாஹ் உயர்ந்தவன்) என்பது போன்றவற்றைக் கூறினால், எல்லாக் குறைகளிலிருந்தும் அவன் விடுபட்டவன் என்றும், எல்லா நிறைவையும் உறுதிப்படுத்துவதாகவும் அவனைப் புகழ்பவராக இருக்கிறார்.",
       "quotes": []
      },
-     "back": "When the servant says «Subhan Allah» (Allah is far above every deficiency), he has praised Him as being free of every deficiency.",
+     "back": "When the servant says «subhan Allah» (Allah is above all deficiency), he has praised Him as free of every deficiency.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "When the servant says «Subhan Allah» (Allah is far above every deficiency), he has praised Him as being free of every deficiency.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-55.deep.1",
@@ -18029,12 +18065,18 @@
      "url": "https://shamela.ws/book/10090/77#p4",
      "tr": "அல்-குத்தூஸ், அஸ்-ஸலாமைப் போன்றது; இவ்விரண்டும் எல்லாக் குறைகளையும் எல்லா",
      "quotes": [],
-     "back": "Al-Quddus is like as-Salam; both negate every deficiency in every",
+     "back": "So al-Quddus is like as-Salam; both deny every deficiency in every",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Quddus is like as-Salam; both negate every deficiency in every",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-55.deep.2",
@@ -18048,12 +18090,18 @@
      "url": "https://shamela.ws/book/10090/78#p1",
      "tr": "வகையிலும் நீக்குகின்றன; மேலும் எல்லா வகையிலும் முற்றான நிறைவையும் உள்ளடக்குகின்றன; ஏனெனில் குறை நீங்கினால் நிறைவு முழுவதும் உறுதியாகிறது.",
      "quotes": [],
-     "back": "respect, and they include absolute perfection in every respect, because when deficiency is negated, all perfection is affirmed.",
+     "back": "respect; and both hold absolute perfection in every respect; for when deficiency is denied, all perfection is established.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "respect, and they include absolute perfection in every respect, because when deficiency is negated, all perfection is affirmed.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-55.deep.3",
@@ -18067,12 +18115,18 @@
      "url": "https://shamela.ws/book/10090/78#p2",
      "tr": "அதிலிருந்து அவன் அப்பாற்பட்டவன் என்று அறிவிப்பதன் முழுமையில், அவனுக்குக் கிப்ரியா (பேருயர்வு), மகத்துவம் ஆகிய பண்புகளை உறுதிப்படுத்துவதும் உண்டு.",
      "quotes": [],
-     "back": "Part of the completeness of declaring Him far above that is affirming for Him the attributes of kibriya' (supreme grandeur) and greatness.",
+     "back": "Of the completeness of declaring Him above that is affirming for Him the attributes of kibriya (supreme loftiness) and greatness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Part of the completeness of declaring Him far above that is affirming for Him the attributes of kibriya' (supreme grandeur) and greatness.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-55.deep.5",
@@ -18097,8 +18151,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -18119,12 +18179,18 @@
      "url": "https://shamela.ws/book/10090/96#p4",
      "tr": "அல்-கதீர்: ஆற்றலில் முழுமையானவன்; தன் ஆற்றலால் படைப்புகளை உருவாக்கினான், தன் ஆற்றலால் அவற்றை நிர்வகித்தான், தன் ஆற்றலால் அவற்றைச் சீராக்கி உறுதியாக அமைத்தான்; தன் ஆற்றலால் உயிர்ப்பிக்கிறான், மரணிக்கச் செய்கிறான், அடியார்களைக் கூலிக்காக எழுப்புகிறான்.",
      "quotes": [],
-     "back": "Al-Qadir: perfect in power; by His power He brought the existents into being, by His power He ordered them, by His power He fashioned them and made them firm; by His power He gives life and death and raises the servants for recompense.",
+     "back": "Al-Qadir: perfect in power; by His power He brought existing things into being, by His power He managed them, by His power He proportioned and perfected them; by His power He gives life and causes death, and raises the servants for recompense.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Qadir: perfect in power; by His power He brought the existents into being, by His power He ordered them, by His power He fashioned them and made them firm; by His power He gives life and death and raises the servants for recompense.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-56.meaning.1",
@@ -18146,12 +18212,18 @@
        "span": true
       }
      ],
-     "back": "«…»; so nothing makes Him unable; and among His power: when He wills something, He does it with no preventer or opposer.",
+     "back": "«Surely Allah has full power over all things»; so nothing renders Him unable; and of His power: when He wills a thing He does it with none to prevent or oppose.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "«…»; so nothing makes Him unable; and among His power: when He wills something, He does it with no preventer or opposer.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-56.easy.0",
@@ -18174,12 +18246,18 @@
       "tr": "அல்-கதீர்: ஆற்றலில் முழுமையானவன்; தன் ஆற்றலால் படைப்புகளை உருவாக்கினான், தன் ஆற்றலால் அவற்றை நிர்வகித்தான்",
       "quotes": []
      },
-     "back": "Al-Qadir is perfect in power: by it He brought the creatures into being and ordered them.",
+     "back": "Al-Qadir is perfect in power: by it He brought creatures into being and managed them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Qadir is perfect in power: by it He brought the creatures into being and ordered them.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-56.easy.1",
@@ -18218,12 +18296,18 @@
        }
       ]
      },
-     "back": "And «…».",
+     "back": "And «when He wills anything, His command is only that He says to it ‘Be’; and at once it is».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "And «…».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: the span carries Omar's «அவனது கட்டளை எல்லாம்» (إنما أمره), the ayah's own words; no span says the run without them (as 33.deep.3)"
+     }
     },
     {
      "id": "name-56.easy.2",
@@ -18250,8 +18334,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "By His power He turns hearts as He wills.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-56.deep.1",
@@ -18265,12 +18355,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya20.html",
      "tr": "இந்த வசனத்திலும் இதைப் போன்றவற்றிலும், தங்கள் செயல்கள் உயர்ந்தவனாகிய அல்லாஹ்வின் ஆற்றலுக்குள் அடங்காதவை என்று கூறும் கதரிய்யா பிரிவினருக்கு மறுப்பு உள்ளது.",
      "quotes": [],
-     "back": "In this ayah and its like is a refutation of the Qadariyyah, who say that their deeds do not fall within the power of Allah the Exalted.",
+     "back": "In this verse and the like is a refutation of the Qadariyyah, who say their acts are not within the power of Allah the Exalted.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "In this ayah and its like is a refutation of the Qadariyyah, who say that their deeds do not fall within the power of Allah the Exalted.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-56.deep.2",
@@ -18284,12 +18380,18 @@
      "url": "https://shamela.ws/book/10090/87#p1",
      "tr": "அவனுடைய இஸ்ஸத்தும் (வல்லமையும் கண்ணியமும்) ஆற்றலும், அவை இரண்டின் பரவலும் முழுமையடைவதில்: அவன் அடியார்களைப் படைத்தவனாக இருப்பதுபோலவே அவர்களுடைய செயல்களையும் படைத்தவன்.",
      "quotes": [],
-     "back": "Part of the completeness of His 'izzah (might and honour) and power and their reach: just as He is the Creator of the servants, He is the Creator of their deeds.",
+     "back": "Of the completeness and reach of His 'izzah (might and honour) and His power: as He is the creator of the servants, so He is the creator of their deeds.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Part of the completeness of His 'izzah (might and honour) and power and their reach: just as He is the Creator of the servants, He is the Creator of their deeds.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-56.deep.3",
@@ -18303,12 +18405,18 @@
      "url": "https://shamela.ws/book/10090/87#p3",
      "tr": "அவனுடைய ஆற்றல், கருணையின் அடையாளங்களில்: நரகவாசிகளுக்கும் சொர்க்கவாசிகளுக்கும் அவன் ஏற்படுத்துவது—தண்டனை வகைகளும், தொடர்ந்து வரும், அதிகமான, இடைவிடாத, நின்றுவிடாத, முடிவில்லாத இன்ப வகைகளும்.",
      "quotes": [],
-     "back": "Among the signs of His power and mercy is what He brings about for the people of the Fire and the people of Paradise: kinds of punishment, and kinds of continuous, abundant, successive bliss that neither ceases nor ends.",
+     "back": "Among the signs of His power and mercy: what He brings about for the people of the Fire and the people of Paradise — kinds of punishment, and kinds of bliss, lasting, abundant, unceasing, never cut off and never ending.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Among the signs of His power and mercy is what He brings about for the people of the Fire and the people of Paradise: kinds of punishment, and kinds of continuous, abundant, successive bliss that neither ceases nor ends.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-56.deep.5",
@@ -18333,8 +18441,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -18363,13 +18477,19 @@
        "span": true
       }
      ],
-     "back": "«…»; that is, He to whom all strength belongs, so that no creature has any ability or strength except through Him, and to whom all things submitted.",
+     "back": "«He alone is the Most Strong, the Almighty (over all)»; that is, He to whom all strength belongs, so that none of the creatures has might or strength except through Him, and to whom all things have yielded.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "42:19: Omar's «(யாவரையும்)» is kept inside the span, since no shorter span says both القوي and العزيز; the gloss agrees with the Arabic (the Mighty over all)."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "42:19: Omar's «(யாவரையும்)» is kept inside the span, since no shorter span says both القوي and العزيز; the gloss agrees with the Arabic (the Mighty over all).",
+     "translatorBack": "«…»; that is, He to whom all strength belongs, so that no creature has any ability or strength except through Him, and to whom all things submitted.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: Omar's 42:19 bracket «(யாவரையும்)» explains «العزيز», adding nothing (decision 191)"
+     }
     },
     {
      "id": "name-57.meaning.1",
@@ -18383,12 +18503,18 @@
      "url": "https://shamela.ws/book/10090/85#p7",
      "tr": "இஸ்ஸத்தின் மூன்று பொருள்களும் மகத்தான அல்லாஹ்வுக்கு முழுமையாக உள்ளன: வலிமையின் இஸ்ஸத்; அதை அவனுடைய",
      "quotes": [],
-     "back": "The three meanings of 'izzah are all complete for Allah the Great: the 'izzah of strength, indicated by His",
+     "back": "So the three meanings of 'izzah are all complete for Allah the Great: the might of strength, which His",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "The three meanings of 'izzah are all complete for Allah the Great: the 'izzah of strength, indicated by His",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-57.meaning.2",
@@ -18402,12 +18528,18 @@
      "url": "https://shamela.ws/book/10090/86#p1",
      "tr": "பெயர்களான அல்-கவிய், அல்-மதீன் சுட்டுகின்றன; அது அவனுடைய மகத்தான பண்பு; படைப்புகளின் வலிமை எவ்வளவு பெரிதாக இருந்தாலும் அது அவனுடைய வலிமையுடன் சேர்த்துக் கூறப்படாது.",
      "quotes": [],
-     "back": "names al-Qawiyy and al-Matin; it is His great attribute, to which the strength of creatures is not attributed however great it is.",
+     "back": "names al-Qawiyy and al-Matin point to; it is His great attribute, to which the strength of creatures, however great, is not to be likened.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "names al-Qawiyy and al-Matin; it is His great attribute, to which the strength of creatures is not attributed however great it is.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-57.easy.0",
@@ -18430,12 +18562,18 @@
       "tr": "எவனுக்கு வலிமை முழுவதும் உரியதோ, ஆகவே படைப்புகளில் எவருக்கும் அவனைக் கொண்டே தவிர வல்லமையும் வலிமையும் இல்லையோ அவன்",
       "quotes": []
      },
-     "back": "Al-Qawiyy: all strength belongs to Him, and no one has strength except through Him.",
+     "back": "Al-Qawiyy: all strength is His; none has strength except through Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Qawiyy: all strength belongs to Him, and no one has strength except through Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-57.easy.1",
@@ -18462,8 +18600,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "The strength of creatures, however great, is not measured against His strength.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-57.easy.2",
@@ -18486,12 +18630,18 @@
       "tr": "அவனுடைய ஆற்றல், வலிமையில்: அழிவு அவர்களைச் சிதைத்த பின்னர் இறந்தவர்களை அவன் எழுப்புவது.",
       "quotes": []
      },
-     "back": "Among His strength: He raises the dead after they were scattered.",
+     "back": "Of His strength: He raises the dead after they have been scattered.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Among His strength: He raises the dead after they were scattered.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-57.deep.1",
@@ -18513,12 +18663,18 @@
        "span": true
       }
      ],
-     "back": "«…» that is: He to whom all strength and power belong, by which He brought into being the great bodies, lower and upper.",
+     "back": "«Possessor of strength, the Firm», that is: He to whom all strength and power belong, by which He brought into being the great bodies, lower and upper.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "«…» that is: He to whom all strength and power belong, by which He brought into being the great bodies, lower and upper.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-57.deep.2",
@@ -18540,13 +18696,19 @@
        "span": true
       }
      ],
-     "back": "Among His strength and might: He «…»",
+     "back": "Of His strength and power: He «created the heavens and the earth and (all) that is between them in six days»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "25:59: Omar's «(எல்லா)வற்றையும்» only completes the grammar of «وما بينهما»; it adds no claim."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "25:59: Omar's «(எல்லா)வற்றையும்» only completes the grammar of «وما بينهما»; it adds no claim.",
+     "translatorBack": "Among His strength and might: He «…»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: Omar's 25:59 bracket explains, adding nothing (decision 191)"
+     }
     },
     {
      "id": "name-57.deep.3",
@@ -18560,12 +18722,18 @@
      "url": "https://shamela.ws/book/10090/86#p1",
      "tr": "அவற்றில் எந்த அசைபவரும் அசைய மாட்டார், எந்தச் செயல்படுபவரும் செயல்பட மாட்டார்—அவனுடைய வல்லமை, வலிமை, அனுமதியினால் அன்றி.",
      "quotes": [],
-     "back": "None of them that moves moves, and none that acts acts, except by His ability, strength and permission.",
+     "back": "None of them moves and none acts except by His might, His strength and His permission.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "None of them that moves moves, and none that acts acts, except by His ability, strength and permission.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-57.deep.4",
@@ -18590,8 +18758,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -18612,12 +18786,18 @@
      "url": "https://shamela.ws/book/10090/96#p6",
      "tr": "அல்-கஹ்ஹார்: மேலுலகம், கீழுலகம் அனைத்தையும் அடக்கி ஆள்பவன்; எல்லாவற்றையும் அடக்கி ஆள்பவன்; அவனுக்குப் படைப்புகள் பணிந்தன; அது அவனுடைய இஸ்ஸத் (வல்லமையும் கண்ணியமும்), அவனுடைய வலிமை, அவனுடைய ஆற்றலின் நிறைவு ஆகியவற்றால்.",
      "quotes": [],
-     "back": "Al-Qahhar: over the whole upper world and lower world, al-Qahhar over everything, to whom the creatures submitted, and that is through His 'izzah (might and honour), His strength and the perfection of His power.",
+     "back": "Al-Qahhar: subduer of the whole upper and lower world, subduer of all things, to whom the creatures have submitted; that is by His 'izzah (might and honour), His strength and the perfection of His power.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Qahhar: over the whole upper world and lower world, al-Qahhar over everything, to whom the creatures submitted, and that is through His 'izzah (might and honour), His strength and the perfection of His power.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-58.meaning.1",
@@ -18631,12 +18811,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya39.html",
      "tr": "அல்-கஹ்ஹார், எவனுடைய அடக்கியாளுதலுக்கும் அதிகாரத்திற்கும் எல்லாப் பொருட்களும் பணிந்தனவோ அவன்; ஆகவே அவன் நாடியது நடக்கிறது, அவன் நாடாதது நடப்பதில்லை.",
      "quotes": [],
-     "back": "Al-Qahhar, to whose subduing and authority all things submitted; so what He wills is, and what He does not will is not.",
+     "back": "Al-Qahhar, He to whose dominance and authority all things have yielded; so what He wills happens, and what He does not will does not happen.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Qahhar, to whose subduing and authority all things submitted; so what He wills is, and what He does not will is not.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-58.easy.0",
@@ -18659,12 +18845,18 @@
       "tr": "அவனே எல்லாப் படைப்புகளையும் அடக்கி ஆண்டவன்; எல்லாப் படைப்புகளும் அவனுக்குப் பணிந்தன",
       "quotes": []
      },
-     "back": "Al-Qahhar subdued everything, so the creatures submitted to Him.",
+     "back": "Al-Qahhar subdued everything, so creatures submitted to Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Qahhar subdued everything, so the creatures submitted to Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-58.easy.1",
@@ -18687,12 +18879,18 @@
       "tr": "எந்த அமைதியாக இருப்பவரும் அவனுடைய அனுமதியினால் அன்றி அமைதியாக இருக்க மாட்டார்; அவன் நாடியது நடக்கிறது, அவன் நாடாதது நடப்பதில்லை.",
       "quotes": []
      },
-     "back": "So nothing is still and nothing moves except by His permission; what He wills is, and what He does not will is not.",
+     "back": "So nothing rests and nothing moves except by His permission; what He wills happens, and what He does not will does not happen.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "So nothing is still and nothing moves except by His permission; what He wills is, and what He does not will is not.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-58.easy.2",
@@ -18715,12 +18913,18 @@
       "tr": "அதாவது: இயலாத, பலவீனமான கடவுள்கள்; அவை பயன் தரா, தீங்கு தரா, கொடுக்கா, தடுக்கா.",
       "quotes": []
      },
-     "back": "Everything worshipped besides Him is unable and weak; it neither benefits nor harms.",
+     "back": "Everything worshipped besides Him is helpless and weak; it neither benefits nor harms.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Everything worshipped besides Him is unable and weak; it neither benefits nor harms.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-58.deep.1",
@@ -18734,12 +18938,18 @@
      "url": "https://shamela.ws/book/10090/97#p1",
      "tr": "பின்னர், அவனுடைய அடக்கியாளுதல் அவனுடைய வாழ்வு, அவனுடைய இஸ்ஸத் (வல்லமையும் கண்ணியமும்), அவனுடைய ஆற்றலை உள்ளடக்கியது; ஆகவே அவனுடைய வாழ்வின் முழுமை, இஸ்ஸத்தின் வலிமை, ஆற்றலைக் கொண்டே தவிர படைப்புகள்மீதான அவனுடைய அடக்கியாளுதல் முழுமையடையாது.",
      "quotes": [],
-     "back": "Then His subduing necessitates His life, His 'izzah (might and honour) and His power; His subduing of the creation is complete only through the perfection of His life, the strength of His 'izzah and His power.",
+     "back": "Then His dominance entails His life, His 'izzah (might and honour) and His power; so His dominance over creation is complete only with the completeness of His life, the strength of His might and His power.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Then His subduing necessitates His life, His 'izzah (might and honour) and His power; His subduing of the creation is complete only through the perfection of His life, the strength of His 'izzah and His power.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-58.deep.2",
@@ -18753,12 +18963,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya39.html",
      "tr": "இந்த நிலையும் இந்தப் பண்பும் உடையவன், வெறும் பெயர்களாக மட்டுமே இருக்கும், நிறைவும் இல்லாத, செயல்களும் இல்லாத, பிரிந்து கிடக்கும் தெய்வங்களை விட மேலானவன் என்பது அறியப்பட்டதே.",
      "quotes": [],
-     "back": "It is known that the One of such a state and attribute is better than the scattered gods that are mere names, with no perfection and no deeds.",
+     "back": "It is known that He whose state and attribute this is is better than the scattered gods that are mere names, with no perfection and no acts.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "It is known that the One of such a state and attribute is better than the scattered gods that are mere names, with no perfection and no deeds.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-58.deep.3",
@@ -18780,13 +18996,19 @@
        "span": true
       }
      ],
-     "back": "All creation is in need of Allah and unable: «…»",
+     "back": "All creatures are in need of Allah and helpless: «they do not possess for themselves any power to do good or harm»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "13:16: the span is Omar's clause on the false gods, quoted as it is."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "13:16: the span is Omar's clause on the false gods, quoted as it is.",
+     "translatorBack": "All creation is in need of Allah and unable: «…»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-58.deep.4",
@@ -18811,8 +19033,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -18833,12 +19061,18 @@
      "url": "https://shamela.ws/book/10090/98#p7",
      "tr": "அல்-கபீர்: தன் தன்மையிலும் தன் பண்புகளிலும் கிப்ரியா (பேருயர்வு) உடையவன்; வானத்தினரின் இதயங்களிலும் பூமியினரின் இதயங்களிலும் கிப்ரியா உடையவன்.",
      "quotes": [],
-     "back": "Al-Kabir: He who has kibriya' (supreme grandeur) in His essence and attributes, and kibriya' in the hearts of the people of heaven and earth.",
+     "back": "Al-Kabir: who has kibriya (supreme loftiness) in His Self and His attributes, and kibriya in the hearts of the people of heaven and earth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Kabir: He who has kibriya' (supreme grandeur) in His essence and attributes, and kibriya' in the hearts of the people of heaven and earth.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-59.meaning.1",
@@ -18852,12 +19086,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura13-aya9.html",
      "tr": "தன் தன்மையிலும் தன் பெயர்களிலும் தன் பண்புகளிலும் அல்-கபீர்.",
      "quotes": [],
-     "back": "Al-Kabir in His essence, His names and His attributes.",
+     "back": "Al-Kabir in His Self, His names and His attributes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Kabir in His essence, His names and His attributes.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-59.meaning.2",
@@ -18871,12 +19111,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya62.html",
      "tr": "அல்-கபீர்; அவனை விடப் பெரியவர் எவரும் இல்லை.",
      "quotes": [],
-     "back": "Al-Kabir; there is none greater than Him.",
+     "back": "Al-Kabir; there is none greater than He.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Kabir; there is none greater than Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-59.easy.0",
@@ -18899,12 +19145,18 @@
       "tr": "அல்-கபீர்: தன் தன்மையிலும் தன் பண்புகளிலும் கிப்ரியா உடையவன்",
       "quotes": []
      },
-     "back": "Al-Kabir has kibriya' (supreme grandeur) in His essence and attributes.",
+     "back": "Al-Kabir has kibriya (supreme loftiness) in His Self and attributes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Kabir has kibriya' (supreme grandeur) in His essence and attributes.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-59.easy.1",
@@ -18927,12 +19179,18 @@
       "tr": "வானத்தினரின் இதயங்களிலும் பூமியினரின் இதயங்களிலும் அவனுக்கு கிப்ரியா உண்டு",
       "quotes": []
      },
-     "back": "And He has kibriya' (supreme grandeur) in the hearts of the people of heaven and earth.",
+     "back": "His is kibriya (supreme loftiness) in the hearts of the people of heaven and earth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "And He has kibriya' (supreme grandeur) in the hearts of the people of heaven and earth.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-59.easy.2",
@@ -18971,13 +19229,19 @@
        }
       ]
      },
-     "back": "Among His greatness: «…».",
+     "back": "Of His greatness: «the whole earth will be in His grip on the Day of Resurrection».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "39:67: Omar's «(அனைத்தும்)» in the second quote only says the heavens as a whole; it adds no claim. The word «பூமி» of the first part stands outside the quote, before it."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "39:67: Omar's «(அனைத்தும்)» in the second quote only says the heavens as a whole; it adds no claim. The word «பூமி» of the first part stands outside the quote, before it.",
+     "translatorBack": "Among His greatness: «…».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: «கைப்பிடி» (grip) and «வலக்கை» (right hand) affirm «قبضته» and «بيمينه» as said; Omar's «(அனைத்தும்)» explains (decision 191)"
+     }
     },
     {
      "id": "name-59.deep.1",
@@ -18999,13 +19263,19 @@
        "span": true
       }
      ],
-     "back": "Among His kibriya': «…»; and among His greatness and kibriya': the servants' forelocks are in His hand, so they act only by His will.",
+     "back": "Of His kibriya: «His Kursi — the footstool — is wider (larger) than the heavens and the earth»; of His greatness and kibriya: the forelocks of the servants are in His hand, so they act only by His will.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "2:255: Omar's text reads «குர்சிய் - பாதஸ்தலம்» and «(-பெரியதாக)»; no shorter human span says the run, so they stay inside it. Doubt for the review."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "2:255: Omar's text reads «குர்சிய் - பாதஸ்தலம்» and «(-பெரியதாக)»; no shorter human span says the run, so they stay inside it. Doubt for the review.",
+     "translatorBack": "Among His kibriya': «…»; and among His greatness and kibriya': the servants' forelocks are in His hand, so they act only by His will.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (point 3): Omar's «குர்சிய் - பாதஸ்தலம்» (the Kursi, the footstool) is al-Muyassar's own gloss of 2:255 («والكرسي: هو موضع قدمي الرب جل جلاله»), and «(-பெரியதாக)» explains «وسع»; both kept (decision 191)"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -19017,14 +19287,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص166",
      "url": "https://shamela.ws/book/10090/21#p3",
-     "tr": "அவனுடைய மகத்தான பெயரான அல்-கபீர் என்பதைப் போன்றது: தன் தன்மை, தன் பெயர்கள், தன் பண்புகளில் மகத்துவம், கிப்ரியாவின் எல்லாப் பொருள்களும் அவனுக்கு உரியன; தன் படைப்புகளில் தனிச்சிறப்பு பெற்றவர்களிடமிருந்து மகிமைப்படுத்தலின் எல்லாப் பொருள்களும் அவனுக்கு உரியன.",
+     "tr": "அல்-அஸீம், அல்-கபீர் என்ற அவனுடைய பெயரைப் போன்றது: தன் தன்மை, தன் பெயர்கள், தன் பண்புகளில் மகத்துவம், கிப்ரியாவின் எல்லாப் பொருள்களும் அவனுக்கு உரியன; தன் படைப்புகளில் தனிச்சிறப்பு பெற்றவர்களிடமிருந்து மகிமைப்படுத்தலின் எல்லாப் பொருள்களும் அவனுக்கு உரியன.",
      "quotes": [],
-     "back": "Like His great name al-Kabir, to whom belong all the meanings of greatness and kibriya' in His essence, names and attributes, and all the meanings of magnification from the chosen of His creation.",
+     "back": "Like His name al-Azim, al-Kabir: His are all the meanings of greatness and kibriya in His Self, names and attributes, and His are all the meanings of magnifying from the elect of His creation.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Like His great name al-Kabir, to whom belong all the meanings of greatness and kibriya' in His essence, names and attributes, and all the meanings of magnification from the chosen of His creation.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «اسمه العظيم الكبير» is the two Names, matched by «العظمة والكبرياء» after them, not «His great name al-Kabir»"
+     }
     },
     {
      "id": "name-59.deep.3",
@@ -19038,12 +19314,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura13-aya9.html",
      "tr": "அல்-முதஆல், தன் தன்மையாலும் ஆற்றலாலும் அடக்கியாளுதலாலும் தன் எல்லாப் படைப்புகளுக்கும் மேலாக உயர்ந்தவன்.",
      "quotes": [],
-     "back": "Al-Muta'al, exalted above all His creation by His essence, power and subduing.",
+     "back": "Al-Muta'al, exalted above all His creation by His Self, His power and His dominance.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Muta'al, exalted above all His creation by His essence, power and subduing.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-59.deep.4",
@@ -19060,8 +19342,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Those who know Him know that the greatness of everything, however sublime in description, vanishes beside the greatness of al-Aliyy al-Azim.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-59.deep.5",
@@ -19075,12 +19363,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya62.html",
      "tr": "ஆகவே எல்லாப் பொருளும் அவனுடைய அடக்கியாளுதல், அதிகாரம், மகத்துவத்தின் கீழ் உள்ளது; அவனைத் தவிர வணக்கத்திற்குரியவன் இல்லை, அவனன்றி இறைவன் இல்லை.",
      "quotes": [],
-     "back": "So everything is under His subduing, authority and greatness; there is no god but Him and no lord besides Him.",
+     "back": "So everything is under His dominance, authority and greatness; there is none worthy of worship but He, and no lord but He.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "So everything is under His subduing, authority and greatness; there is no god but Him and no lord besides Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-59.deep.6",
@@ -19102,13 +19396,19 @@
        "span": true
       }
      ],
-     "back": "The reality of kibriya', which «…»",
+     "back": "The reality of kibriya, «none (else) knows but He»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "6:59: Omar's «(யாரும்)» only completes the grammar of «إلا هو»; it adds no claim."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "6:59: Omar's «(யாரும்)» only completes the grammar of «إلا هو»; it adds no claim.",
+     "translatorBack": "The reality of kibriya', which «…»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: Omar's 6:59 bracket explains, adding nothing (decision 191)"
+     }
     },
     {
      "id": "name-59.deep.7",
@@ -19133,8 +19433,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -19155,12 +19461,18 @@
      "url": "https://shamela.ws/book/10090/99#p2",
      "tr": "அல்-கரீம்: நன்மை மிக்கவன்; அதனால் நன்றி செலுத்துபவரையும் நிராகரிப்பவரையும் அவன் சூழ்கிறான்; ஆனால் அவனுடைய அருட்கொடைகளுக்கு நன்றி செலுத்துவது அவை மேலும் கிடைக்க அழைக்கிறது; அவற்றை நிராகரிப்பது அவை அகன்று போக அழைக்கிறது.",
      "quotes": [],
-     "back": "Al-Karim: abundant in good, which He bestows on the grateful and the ungrateful; except that gratitude for His favours calls for more of them, and ingratitude for them calls for their removal.",
+     "back": "Al-Karim: abundant in good, with which He reaches the grateful and the ungrateful; but thanking His favours calls for more of them, and denying them calls for their removal.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Karim: abundant in good, which He bestows on the grateful and the ungrateful; except that gratitude for His favours calls for more of them, and ingratitude for them calls for their removal.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-60.meaning.1",
@@ -19174,12 +19486,18 @@
      "url": "https://shamela.ws/book/10090/33#p2",
      "tr": "அல்-பர், அல்-வஹ்ஹாப், அல்-கரீம்; எவன் எல்லாப் படைப்புகளையும் முழுமையாகத் தன் நன்மை, தன் நன்கொடைகள், தன் கொடையால் சூழ்ந்தானோ அவன்.",
      "quotes": [],
-     "back": "Al-Barr, al-Wahhab, al-Karim, who encompassed all creatures entirely with His goodness, His gifts and His generosity.",
+     "back": "Al-Barr, al-Wahhab, al-Karim; He who has embraced all creatures entirely with His goodness, His gifts and His generosity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Barr, al-Wahhab, al-Karim, who encompassed all creatures entirely with His goodness, His gifts and His generosity.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-60.easy.0",
@@ -19202,12 +19520,18 @@
       "tr": "அல்-கரீம்: நன்மை மிக்கவன்; அதனால் நன்றி செலுத்துபவரையும் நிராகரிப்பவரையும் அவன் சூழ்கிறான்",
       "quotes": []
      },
-     "back": "Al-Karim is abundant in good, which He bestows on the grateful and the ungrateful.",
+     "back": "Al-Karim is abundant in good, with which He reaches the grateful and the ungrateful.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Karim is abundant in good, which He bestows on the grateful and the ungrateful.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-60.easy.1",
@@ -19230,12 +19554,18 @@
       "tr": "ஆனால் அவனுடைய அருட்கொடைகளுக்கு நன்றி செலுத்துவது அவை மேலும் கிடைக்க அழைக்கிறது; அவற்றை நிராகரிப்பது அவை அகன்று போக அழைக்கிறது",
       "quotes": []
      },
-     "back": "Gratitude for His favours is a cause of their increase, and ingratitude for them a cause of their removal.",
+     "back": "Thanking His favours is a cause of their increase, and denying them a cause of their removal.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Gratitude for His favours is a cause of their increase, and ingratitude for them a cause of their removal.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-60.easy.2",
@@ -19247,7 +19577,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "மனிதன் தன் இறைவனின் கொடையால் ஏமாற்றமடைந்து அவனுக்கு மாறு செய்வது தகாது.",
+     "tr": "மனிதன் தன் இறைவனின் கொடையைக் கொண்டு ஏமாந்து அவனுக்கு மாறு செய்வது தகாது.",
      "quotes": [],
      "basis": {
       "ar": "بل المعنى في هذه الآية ما غرك يا ابن آدم بربك الكريم - أي العظيم حتى أقدمت على معصيته وقابلته بما لا يليق",
@@ -19255,7 +19585,7 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya6.html",
-      "tr": "மாறாக இந்த வசனத்தின் பொருள்: «உன்னை ஏமாற்றியது எது», ஆதம் வழித்தோன்றலே, «கண்ணியவானாகிய உன் இறைவன்» — அதாவது மகத்தானவன் — அவனுக்கு மாறு செய்யத் துணியும் அளவுக்கு, அவனுக்குத் தகாதவாறு அவனை எதிர்கொள்ளும் அளவுக்கு?",
+      "tr": "மாறாக இந்த வசனத்தின் பொருள்: «உன்னை ஏமாற்றியது எது», ஆதம் வழித்தோன்றலே, «கண்ணியவானாகிய உன் இறைவன் விஷயத்தில்» — அதாவது மகத்தானவன் — அவனுக்கு மாறு செய்யத் துணியும் அளவுக்கு, அவனுக்குத் தகாதவாறு அவனை எதிர்கொள்ளும் அளவுக்கு?",
       "quotes": [
        {
         "kind": "human",
@@ -19266,20 +19596,26 @@
        },
        {
         "kind": "human",
-        "text": "கண்ணியவானாகிய உன் இறைவன்",
+        "text": "கண்ணியவானாகிய உன் இறைவன் விஷயத்தில்",
         "source": "quran:82:6",
         "translator": "Omar Sharif (QuranEnc tamil_omar 1.0.4)",
         "span": true
        }
       ]
      },
-     "back": "It is not right for a person to be deceived by his Lord's generosity and disobey Him.",
+     "back": "It is not right for man to be deluded by his Lord's generosity and so disobey Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "82:6: Omar's «கண்ணியவானாகிய» is his rendering of الكريم; the scholar's own gloss «أي العظيم» follows in the same sentence and is translated (decision 199). Doubt for the review."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "82:6: Omar's «கண்ணியவானாகிய» is his rendering of الكريم; the scholar's own gloss «أي العظيم» follows in the same sentence and is translated (decision 199). Doubt for the review.",
+     "translatorBack": "It is not right for a person to be deceived by his Lord's generosity and disobey Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «يغترّ» is to be deluded («ஏமாந்து»), not «ஏமாற்றமடைந்து» (disappointed); basis: the span «கண்ணியவானாகிய உன் இறைவன்» without Omar's «விஷயத்தில்» (بـ, in the matter of) let the line read «what deceived you … your Lord»; the span now carries it, as Omar has it. Omar's «கண்ணியவான்» for «الكريم» meets the scholar's «أي العظيم» beside it (decision 199 (أ))"
+     }
     },
     {
      "id": "name-60.deep.1",
@@ -19293,12 +19629,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura82-aya6.html",
      "tr": "உயர்ந்தவன் தன் இறைவனின் உரிமையில் குறை செய்த, அவனுடைய கோபத்திற்குரியவற்றைச் செய்யத் துணிந்த மனிதனைக் கண்டித்துக் கூறுகிறான்",
      "quotes": [],
-     "back": "The Exalted says, rebuking the human who falls short in the right of his Lord and dares what angers Him",
+     "back": "The Exalted says, reproaching man who falls short in his Lord's right and dares what angers Him",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "The Exalted says, rebuking the human who falls short in the right of his Lord and dares what angers Him",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-60.deep.2",
@@ -19312,12 +19654,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya6.html",
      "tr": "இது ஓர் அச்சுறுத்தல்; சிலர் கற்பனை செய்வதுபோல பதிலுக்கு வழிகாட்டுதல் அல்ல.",
      "quotes": [],
-     "back": "This is a warning, not, as some people imagine, a guiding to the answer.",
+     "back": "This is a threat, not, as some people imagine, a guiding to the answer.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "This is a warning, not, as some people imagine, a guiding to the answer.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-60.deep.3",
@@ -19334,8 +19682,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "No creature can be free of need of His beneficence and goodness for the blink of an eye.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-60.deep.4",
@@ -19349,12 +19703,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura82-aya6.html",
      "tr": "அவனுடைய உரிமைகளில் நீ அலட்சியமாக இருந்ததாலா? அல்லது அவனுடைய தண்டனையை நீ இழிவாகக் கருதியதாலா? அல்லது அவனுடைய கூலியில் நீ நம்பிக்கை கொள்ளாததாலா?",
      "quotes": [],
-     "back": "Is it from your negligence of His rights? Or your belittling of His punishment? Or your lack of belief in His recompense?",
+     "back": "Was it from your making light of His rights? Or from your despising His punishment? Or from your not believing in His recompense?",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Is it from your negligence of His rights? Or your belittling of His punishment? Or your lack of belief in His recompense?",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-60.deep.5",
@@ -19371,8 +19731,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "These names show the vastness of His mercy, and His gifts with which He has filled all existence, as His wisdom requires.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-60.deep.6",
@@ -19397,8 +19763,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -19419,12 +19791,18 @@
      "url": "https://shamela.ws/book/10090/116#p9",
      "tr": "அல்-முமின்: தன்னைத் தானே நிறைவின் பண்புகளாலும், கம்பீரம், அழகின் நிறைவாலும் புகழ்ந்தவன்; தன் தூதர்களை அனுப்பி, தன் வேதங்களை அடையாளங்களுடனும் சான்றுகளுடனும் இறக்கியவன்; தன் தூதர்களை ஒவ்வொரு அடையாளத்தாலும் சான்றாலும் உண்மைப்படுத்தியவன்; அது அவர்களின் உண்மைக்கும் அவர்கள் கொண்டு வந்தவற்றின் சரித்தன்மைக்கும் சான்றாகும்.",
      "quotes": [],
-     "back": "Al-Mu'min: He who praised Himself with attributes of perfection and with the perfection of majesty and beauty; who sent His messengers and sent down His books with signs and proofs; and who confirmed His messengers with every sign and proof, which indicates their truthfulness and the soundness of what they brought.",
+     "back": "Al-Mu'min: who praised Himself with the attributes of perfection and the perfection of majesty and beauty; who sent His messengers and sent down His Books with signs and proofs, and confirmed His messengers with every sign and proof that shows their truthfulness and the soundness of what they brought.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Mu'min: He who praised Himself with attributes of perfection and with the perfection of majesty and beauty; who sent His messengers and sent down His books with signs and proofs; and who confirmed His messengers with every sign and proof, which indicates their truthfulness and the soundness of what they brought.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-61.meaning.1",
@@ -19438,12 +19816,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
      "tr": "அல்-முமின், அதாவது: தன் தூதர்களையும் நபிமார்களையும் அவர்கள் கொண்டு வந்தவற்றில் உண்மைப்படுத்துபவன்; தெளிவான அடையாளங்களாலும், உறுதியான சான்றுகளாலும், வெளிப்படையான ஆதாரங்களாலும்.",
      "quotes": [],
-     "back": "Al-Mu'min, that is: the one who confirms His messengers and prophets in what they brought, by clear signs, decisive proofs and manifest evidences.",
+     "back": "Al-Mu'min, that is: the One who confirms His messengers and prophets in what they brought, with clear signs, decisive proofs and plain arguments.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Mu'min, that is: the one who confirms His messengers and prophets in what they brought, by clear signs, decisive proofs and manifest evidences.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-61.meaning.2",
@@ -19457,12 +19841,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
      "tr": "அல்-முமின்: அள்-ளஹ்ஹாக் இப்னு அப்பாஸ் வழியாகக் கூறினார்: அதாவது தன் படைப்புகளுக்கு அவன் அநீதி இழைப்பதிலிருந்து அவர்களுக்குப் பாதுகாப்பை அளித்தான்.",
      "quotes": [],
-     "back": "Al-Mu'min: ad-Dahhak said, from Ibn Abbas: that is, He gave His creation security from His wronging them.",
+     "back": "Al-Mu'min: ad-Dahhak said, by way of Ibn Abbas: that is, He made His creatures safe from His wronging them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Mu'min: ad-Dahhak said, from Ibn Abbas: that is, He gave His creation security from His wronging them.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-61.easy.0",
@@ -19485,12 +19875,18 @@
       "tr": "அதாவது: தன் தூதர்களையும் நபிமார்களையும் அவர்கள் கொண்டு வந்தவற்றில் உண்மைப்படுத்துபவன்; தெளிவான அடையாளங்களாலும்",
       "quotes": []
      },
-     "back": "Al-Mu'min is He who confirmed His messengers with clear signs and proofs.",
+     "back": "Al-Mu'min is the One who confirmed His messengers with clear signs and proofs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Mu'min is He who confirmed His messengers with clear signs and proofs.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-61.easy.1",
@@ -19513,12 +19909,18 @@
       "tr": "அல்-முமின்: தன்னைத் தானே நிறைவின் பண்புகளாலும், கம்பீரம், அழகின் நிறைவாலும் புகழ்ந்தவன்",
       "quotes": []
      },
-     "back": "And He praised Himself with attributes of perfection, majesty and beauty.",
+     "back": "And He praised Himself with the attributes of perfection, majesty and beauty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "And He praised Himself with attributes of perfection, majesty and beauty.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-61.easy.2",
@@ -19541,12 +19943,18 @@
       "tr": "அள்-ளஹ்ஹாக் இப்னு அப்பாஸ் வழியாகக் கூறினார்: அதாவது தன் படைப்புகளுக்கு அவன் அநீதி இழைப்பதிலிருந்து அவர்களுக்குப் பாதுகாப்பை அளித்தான்",
       "quotes": []
      },
-     "back": "Ibn Kathir reported from Ibn Abbas that part of its meaning is: that He gave His creation security from His wronging them.",
+     "back": "Ibn Kathir reported by way of Ibn Abbas: among its meanings is that He made His creatures safe from His wronging them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Ibn Kathir reported from Ibn Abbas that part of its meaning is: that He gave His creation security from His wronging them.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-61.deep.1",
@@ -19558,15 +19966,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "கதாதா இப்னு திஆமா கூறினார்: தன் கூற்றால் அவன் நம்பிக்கை கொண்டான்: அது உண்மை. இப்னு ஸைத் கூறினார்: தன்மீதான நம்பிக்கையில் நம்பிக்கையாளர்களான தன் அடியார்களை அவன் உண்மைப்படுத்தினான்.",
+     "tr": "கதாதா கூறினார்: தன் கூற்று உண்மை என்று அவன் உண்மைப்படுத்தினான். இப்னு ஸைத் கூறினார்: தன்மீதான நம்பிக்கையில் நம்பிக்கையாளர்களான தன் அடியார்களை அவன் உண்மைப்படுத்தினான்.",
      "quotes": [],
-     "back": "Qatadah ibn Di'amah said: He believed by His saying that it is true. Ibn Zayd said: He confirmed His believing servants in their belief in Him.",
+     "back": "Qatadah said: He confirmed as true His word, that it is the truth. Ibn Zayd said: He confirmed His believing servants in their faith in Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "The Arabic «أمن بقوله: إنه حق» is translated as written (He believed by His saying that it is true), word for word; nothing is explained away."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "The Arabic «أمن بقوله: إنه حق» is translated as written (He believed by His saying that it is true), word for word; nothing is explained away.",
+     "translatorBack": "Qatadah ibn Di'amah said: He believed by His saying that it is true. Ibn Zayd said: He confirmed His believing servants in their belief in Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the bare «قتادة» is «கதாதா» (name.qatadahtabii); «أمن بقوله: إنه حق» is He confirmed His word as the truth, not «தன் கூற்றால் அவன் நம்பிக்கை கொண்டான்» (He believed by His word)"
+     }
     },
     {
      "id": "name-61.deep.2",
@@ -19578,14 +19992,20 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
-     "tr": "எல்லாக் குறைகளுக்கும், அநீதிக்கும், கொடுமைக்கும் அப்பாற்பட்டவன் என்று அறிவிக்கப்பட்டவன்.",
+     "tr": "எல்லாக் குறைகளுக்கும், அநீதிக்கும், கொடுமைக்கும் அப்பாற்பட்டவன்.",
      "quotes": [],
-     "back": "He who is declared far above all faults, injustice and tyranny.",
+     "back": "Far above all faults, injustice and oppression.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "He who is declared far above all faults, injustice and tyranny.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «المتنزه» is He who is far above, not «அப்பாற்பட்டவன் என்று அறிவிக்கப்பட்டவன்» (declared to be)"
+     }
     },
     {
      "id": "name-61.deep.3",
@@ -19599,12 +20019,18 @@
      "url": "https://shamela.ws/book/10090/116#p9",
      "tr": "தன் தூதர்களை அனுப்பி, தன் வேதங்களை அடையாளங்களுடனும் சான்றுகளுடனும் இறக்கியவன்",
      "quotes": [],
-     "back": "Who sent His messengers and sent down His books with signs and proofs",
+     "back": "Who sent His messengers and sent down His Books with signs and proofs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Who sent His messengers and sent down His books with signs and proofs",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-61.deep.4",
@@ -19629,8 +20055,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -19654,8 +20086,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Al-Muta'al, exalted above all His creation by His Self, His power and His dominance.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-62.meaning.1",
@@ -19672,8 +20110,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Among His most beautiful names are (al-Aliyy, al-A'la); this shows that all the meanings of height are established for Allah in every respect.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-62.meaning.2",
@@ -19685,15 +20129,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya62.html",
-     "tr": "மேலும் கூறப்பட்டது: அல்-கபீர், அல்-முதஆல்… ஆகவே எல்லாப் பொருளும் அவனுடைய அடக்கியாளுதல், அதிகாரம், மகத்துவத்தின் கீழ் உள்ளது.",
+     "tr": "மேலும் அவன் கூறினான்: அல்-கபீர், அல்-முதஆல்… ஆகவே எல்லாப் பொருளும் அவனுடைய அடக்கியாளுதல், அதிகாரம், மகத்துவத்தின் கீழ் உள்ளது.",
      "quotes": [],
-     "back": "And it was said: al-Kabir, al-Muta'al... so everything is under His subduing, authority and greatness.",
+     "back": "And He said: al-Kabir, al-Muta'al… so everything is under His dominance, authority and greatness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "«وقال» has no named speaker in the card; it is given in the passive («கூறப்பட்டது») so that no speaker is assumed."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "«وقال» has no named speaker in the card; it is given in the passive («கூறப்பட்டது») so that no speaker is assumed.",
+     "translatorBack": "And it was said: al-Kabir, al-Muta'al... so everything is under His subduing, authority and greatness.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (point 7): «وقال» had no speaker («மேலும் கூறப்பட்டது», it was said); the Exalted is the one who says it"
+     }
     },
     {
      "id": "name-62.easy.0",
@@ -19716,12 +20166,18 @@
       "tr": "அல்-முதஆல், தன் தன்மையாலும் ஆற்றலாலும் அடக்கியாளுதலாலும் தன் எல்லாப் படைப்புகளுக்கும் மேலாக உயர்ந்தவன்.",
       "quotes": []
      },
-     "back": "Al-Muta'al is high above all His creation by His essence, power and subduing.",
+     "back": "Al-Muta'al is exalted above all His creation by His Self, His power and His dominance.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Muta'al is high above all His creation by His essence, power and subduing.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-62.easy.1",
@@ -19744,12 +20200,18 @@
       "tr": "இது, உயர்வின் எல்லாப் பொருள்களும் எல்லா வகையிலும் அல்லாஹ்வுக்கு உறுதியாக உள்ளன என்பதைச் சுட்டுகிறது.",
       "quotes": []
      },
-     "back": "All the meanings of loftiness belong to Him: loftiness of essence, of rank and of subduing.",
+     "back": "All the meanings of height are His: the height of the Self, of rank and of dominance.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "All the meanings of loftiness belong to Him: loftiness of essence, of rank and of subduing.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-62.easy.2",
@@ -19776,8 +20238,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Creatures cannot encompass the meaning of even one of His attributes.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-62.deep.1",
@@ -19794,8 +20262,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "It is that He is risen over His Throne (istiwa), above all His creation, distinct from them; and with this He is aware of their states, witnessing them, managing their outward and inward affairs.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-62.deep.2",
@@ -19812,8 +20286,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "His is also the height of dominance; for He is al-Wahid al-Qahhar, who by His might and height subdues all creatures; their forelocks are in His hand.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-62.deep.3",
@@ -19830,8 +20310,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "He is al-Aliyy in His Self above His Throne; al-Aliyy in His subduing all creatures; al-Aliyy in rank, by the perfection of His attributes.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-62.deep.4",
@@ -19848,8 +20334,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Al-Kabir in His Self, His names and His attributes.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-62.deep.5",
@@ -19874,8 +20366,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -19896,12 +20394,18 @@
      "url": "https://shamela.ws/book/10090/110#p4",
      "tr": "அல்-முதகப்பிர்: தீமை, குறை, குற்றங்களுக்கு மேலாகத் தன்னை உயர்த்தியவன்; அவனுடைய மகத்துவம், கிப்ரியாவினால்.",
      "quotes": [],
-     "back": "Al-Mutakabbir: He who is exalted above evil, deficiency and faults, because of His greatness and kibriya'.",
+     "back": "Al-Mutakabbir: who holds Himself above evil, deficiency and faults, by His greatness and kibriya.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Mutakabbir: He who is exalted above evil, deficiency and faults, because of His greatness and kibriya'.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-63.meaning.1",
@@ -19918,8 +20422,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Al-Mutakabbir: the possessor of kibriya, that is, the supreme loftiness that is His alone, and of greatness; far above all faults, injustice and oppression.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-63.meaning.2",
@@ -19936,8 +20446,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Al-Jabbar, al-Mutakabbir, that is: compelling might and dominance befit none but Him, and pride befits none but His greatness.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-63.easy.0",
@@ -19960,12 +20476,18 @@
       "tr": "அல்-முதகப்பிர்: தீமை, குறை, குற்றங்களுக்கு மேலாகத் தன்னை உயர்த்தியவன்; அவனுடைய மகத்துவம், கிப்ரியாவினால்.",
       "quotes": []
      },
-     "back": "Al-Mutakabbir is declared far above all evil, deficiency and fault, because of His greatness and kibriya'.",
+     "back": "Al-Mutakabbir is declared far above every evil, deficiency and fault, by His greatness and kibriya.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Mutakabbir is declared far above all evil, deficiency and fault, because of His greatness and kibriya'.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-63.easy.1",
@@ -19988,12 +20510,18 @@
       "tr": "எவனுக்கன்றி ஜப்ரிய்யா (ஆதிக்க வல்லமை) தகாதோ, அவனுடைய மகத்துவத்திற்கன்றி தகப்புர் (தன்னை மேலாக உயர்த்துதல்) தகாதோ அவன்.",
       "quotes": []
      },
-     "back": "Kibriya' (supreme grandeur) befits Him alone.",
+     "back": "Kibriya (supreme loftiness) befits Him alone.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Kibriya' (supreme grandeur) befits Him alone.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-63.easy.2",
@@ -20005,7 +20533,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "இப்னு கஸீர் கதாதா இப்னு திஆமா வழியாக அறிவித்தார்: அல்-முதகப்பிர் எல்லாத் தீமைக்கும் மேலானவன்.",
+     "tr": "இப்னு கஸீர் கதாதா வழியாக அறிவித்தார்: அல்-முதகப்பிர் எல்லாத் தீமைக்கும் மேலானவன்.",
      "quotes": [],
      "basis": {
       "ar": "وقال قتادة: المتكبر: يعني عن كل سوء",
@@ -20013,15 +20541,21 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-      "tr": "கதாதா இப்னு திஆமா கூறினார்: அல்-முதகப்பிர்: அதாவது எல்லாத் தீமைக்கும் மேலானவன்",
+      "tr": "கதாதா கூறினார்: அல்-முதகப்பிர்: அதாவது எல்லாத் தீமைக்கும் மேலானவன்",
       "quotes": []
      },
-     "back": "Ibn Kathir reported from Qatadah ibn Di'amah: al-Mutakabbir is above all evil.",
+     "back": "Ibn Kathir reported by way of Qatadah: al-Mutakabbir is the One above every evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Ibn Kathir reported from Qatadah ibn Di'amah: al-Mutakabbir is above all evil.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis: the bare «قتادة» is «கதாதா» (name.qatadahtabii, decision 199 (ب)); «இப்னு திஆமா» was ours"
+     }
     },
     {
      "id": "name-63.deep.1",
@@ -20038,8 +20572,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "A fourth meaning may be intended: al-Mutakabbir, that is, the One who holds Himself far above every evil and deficiency, above being like anyone, and above having an equal, an opposite, a namesake or a partner in His particular qualities and His rights.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-63.deep.2",
@@ -20061,13 +20601,19 @@
        "span": true
       }
      ],
-     "back": "«…» This is a general declaration (tanzih) that He is far above everything with which the one who associated partners with Him and opposed Him described Him.",
+     "back": "«Allah is far exalted above the gods they associate with Him». This is a general declaration (tanzih) that He is far above all that those who associated partners with Him and opposed Him described Him with.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "52:43: Omar's «பரிசுத்தமானவன்» is his own word for سبحان, and stays as his; the scholar's «تنزيه» is given as declaring Him far above (a general declaration), not as cleansing. Doubt for the review."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "52:43: Omar's «பரிசுத்தமானவன்» is his own word for سبحان, and stays as his; the scholar's «تنزيه» is given as declaring Him far above (a general declaration), not as cleansing. Doubt for the review.",
+     "translatorBack": "«…» This is a general declaration (tanzih) that He is far above everything with which the one who associated partners with Him and opposed Him described Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-63.deep.3",
@@ -20084,8 +20630,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Al-Kabir: who has kibriya (supreme loftiness) in His Self and His attributes, and kibriya in the hearts of the people of heaven and earth.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-63.deep.4",
@@ -20110,8 +20662,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -20140,12 +20698,18 @@
        "span": true
       }
      ],
-     "back": "«…» that is: He to whom all strength and power belong, by which He brought into being the great bodies, lower and upper, and by which He acted in the outward and the inward.",
+     "back": "«Possessor of strength, the Firm», that is: He to whom all strength and power belong, by which He brought into being the great bodies, lower and upper, and by which He disposes of the outward and the inward.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "«…» that is: He to whom all strength and power belong, by which He brought into being the great bodies, lower and upper, and by which He acted in the outward and the inward.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-64.meaning.1",
@@ -20162,8 +20726,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "names al-Qawiyy and al-Matin point to; it is His great attribute, to which the strength of creatures, however great, is not to be likened.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-64.easy.0",
@@ -20186,12 +20756,18 @@
       "tr": "அதாவது: வலிமையும் ஆற்றலும் முழுவதும் எவனுக்கு உரியதோ அவன்",
       "quotes": []
      },
-     "back": "Al-Matin is intense in strength; all strength and power belong to Him.",
+     "back": "Al-Matin is intense in strength; all strength and power are His.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Matin is intense in strength; all strength and power belong to Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-64.easy.1",
@@ -20214,12 +20790,18 @@
       "tr": "தப்பியோடுபவர் எவரும் அவனை இயலாதவனாக்க முடியாது; எவரும் அவனுடைய அதிகாரத்தை விட்டு வெளியேற மாட்டார்",
       "quotes": []
      },
-     "back": "No fugitive can make Him unable, and no one leaves His authority.",
+     "back": "No fugitive can escape Him, and no one goes out of His authority.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "No fugitive can make Him unable, and no one leaves His authority.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-64.easy.2",
@@ -20242,12 +20824,18 @@
       "tr": "அவனுடைய வலிமையில்: தன் உணவை அவன் எல்லா உலகிற்கும் சேர்த்தது.",
       "quotes": []
      },
-     "back": "Among His strength: He brought His provision to all the worlds.",
+     "back": "Of His strength: He brought His provision to the whole world.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Among His strength: He brought His provision to all the worlds.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-64.deep.1",
@@ -20261,12 +20849,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
      "tr": "அவனுடைய ஆற்றல், வலிமையில்: அழிவு அவர்களைச் சிதைத்த பின்னும், காற்றுகள் அவர்களின் மண்ணை அடித்துச் சென்ற பின்னும், பறவைகளும் கொடிய விலங்குகளும் அவர்களை விழுங்கிய பின்னும் இறந்தவர்களை அவன் எழுப்புவது.",
      "quotes": [],
-     "back": "Among His power and strength: that He raises the dead after decay tore them apart, the winds scattered their dust, and the birds and beasts swallowed them.",
+     "back": "Of His power and strength: He raises the dead after decay has torn them apart, the winds have scattered their dust, and birds and beasts have swallowed them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Among His power and strength: that He raises the dead after decay tore them apart, the winds scattered their dust, and the birds and beasts swallowed them.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-64.deep.2",
@@ -20288,13 +20882,19 @@
        "span": true
       }
      ],
-     "back": "So none of them escapes Him, and He knows «…»; so far above every deficiency is al-Qawiyy, al-Matin.",
+     "back": "So none of them escapes Him; He knows «what the earth diminishes of them (of their bodies)»; so glory be to al-Qawiyy, al-Matin.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "50:4: Omar's «(ன் உடல்களி)» (their bodies) is kept inside the span, since no shorter span says «منهم»; it agrees with the sense of the ayah. His «நாம் அறிவோம்» (We) is outside the span. Doubt for the review."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "50:4: Omar's «(ன் உடல்களி)» (their bodies) is kept inside the span, since no shorter span says «منهم»; it agrees with the sense of the ayah. His «நாம் அறிவோம்» (We) is outside the span. Doubt for the review.",
+     "translatorBack": "So none of them escapes Him, and He knows «…»; so far above every deficiency is al-Qawiyy, al-Matin.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: Omar's 50:4 bracket explains, adding nothing (decision 191)"
+     }
     },
     {
      "id": "name-64.deep.3",
@@ -20308,12 +20908,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
      "tr": "அவனுடைய நாட்டம் எல்லாப் படைப்புகளிலும் நிறைவேறியது; ஆகவே அல்லாஹ் நாடியது நடக்கிறது, அவன் நாடாதது நடப்பதில்லை.",
      "quotes": [],
-     "back": "His will was carried out in all creatures; so what Allah wills is, and what He does not will is not.",
+     "back": "His will is carried out in all creatures; so what Allah wills happens, and what He does not will does not happen.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "His will was carried out in all creatures; so what Allah wills is, and what He does not will is not.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-64.deep.4",
@@ -20330,8 +20936,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "The meanings of these great names are close to one another; so the Exalted is perfect in strength, great in power, all-embracing in 'izzah (might and honour).",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-64.deep.5",
@@ -20356,8 +20968,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -20378,12 +20996,18 @@
      "url": "https://shamela.ws/book/10090/110#p7",
      "tr": "அவனுடைய பெயர்களில் அல்-முஜீப்; அழைப்பவர்களின் அழைப்புக்கும், கேட்பவர்களின் கோரிக்கைக்கும், அவனுக்கு இணங்கும் அவனுடைய அடியார்களுக்கும் பதிலளிப்பவன்; அவனுடைய பதிலளிப்பு இரு வகை.",
      "quotes": [],
-     "back": "Among His names is al-Mujib, who answers the call of those who call, the asking of those who ask and His responding servants; and His answering is of two kinds.",
+     "back": "Among His names is al-Mujib, who answers the call of those who call, the request of those who ask, and His servants who respond to Him; and His answering is of two kinds.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Among His names is al-Mujib, who answers the call of those who call, the asking of those who ask and His responding servants; and His answering is of two kinds.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-65.meaning.1",
@@ -20408,8 +21032,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "«Surely my Lord is very near, responsive», that is: near to whoever calls on Him with the call of asking or the call of worship; He answers him by giving him what he asked and accepting his worship.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-65.easy.0",
@@ -20432,12 +21062,18 @@
       "tr": "அவனுடைய பெயர்களில் அல்-முஜீப்; அழைப்பவர்களின் அழைப்புக்கும், கேட்பவர்களின் கோரிக்கைக்கும் பதிலளிப்பவன்",
       "quotes": []
      },
-     "back": "Al-Mujib answers the call of whoever called on Him and gives whoever asked Him.",
+     "back": "Al-Mujib answers the call of whoever calls on Him and gives to whoever asks Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Mujib answers the call of whoever called on Him and gives whoever asked Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-65.easy.1",
@@ -20460,12 +21096,18 @@
       "tr": "அவற்றில்: கடுமையிலும் பெரும் துயரிலும் விழுந்த நிர்ப்பந்தத்திற்குள்ளானவரின் பிரார்த்தனை; ஏனெனில் அல்லாஹ் அவருடைய பிரார்த்தனைக்குப் பதிலளிக்கிறான்.",
       "quotes": []
      },
-     "back": "And He answers the supplication of the distressed one whose affliction became severe.",
+     "back": "He answers the supplication of the one in distress whose grief has grown severe.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "And He answers the supplication of the distressed one whose affliction became severe.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-65.easy.2",
@@ -20488,12 +21130,18 @@
       "tr": "அவனுக்கு மிகவும் பிரியமான வழிகளைக் கொண்டு—அவனுடைய பெயர்கள், பண்புகள், அருட்கொடைகளிலிருந்து—அல்லாஹ்விடம் நெருக்கத்தைத் தேடுவது (தவஸ்ஸுல்)",
       "quotes": []
      },
-     "back": "Among the causes of being answered: seeking nearness to Allah (tawassul) through His names, attributes and favours.",
+     "back": "Among the causes of being answered: seeking nearness to Allah (tawassul) by His names, attributes and favours.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Among the causes of being answered: seeking nearness to Allah (tawassul) through His names, attributes and favours.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-65.deep.1",
@@ -20515,13 +21163,19 @@
        "span": true
       }
      ],
-     "back": "A general answering for everyone who called on Him, whether a supplication of worship or a supplication of asking; the Exalted said: «…»",
+     "back": "A general answering to all who call on Him with the call of worship or the call of asking; the Exalted said: «Your Lord says: “Call on Me! I will answer (your call) for you»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "40:60: the span keeps Omar's frame «உங்கள் இறைவன் கூறுகிறான்:», so Allah's «நான்» stands inside a quote after a colon; his «(உங்கள் பிரார்த்தனையை)» only supplies the object of «أستجب» and adds no claim."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "40:60: the span keeps Omar's frame «உங்கள் இறைவன் கூறுகிறான்:», so Allah's «நான்» stands inside a quote after a colon; his «(உங்கள் பிரார்த்தனையை)» only supplies the object of «أستجب» and adds no claim.",
+     "translatorBack": "A general answering for everyone who called on Him, whether a supplication of worship or a supplication of asking; the Exalted said: «…»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: Omar's 40:60 bracket explains, adding nothing (decision 191); his “ opens inside the span and closes after it, as in his text"
+     }
     },
     {
      "id": "name-65.deep.2",
@@ -20535,12 +21189,18 @@
      "url": "https://shamela.ws/book/10090/111#p2",
      "tr": "அதன் காரணம்: அல்லாஹ்விடம் கடும் தேவையுணர்வு, உள்ளம் உடைந்த பணிவின் வலிமை, படைப்புகளுடனான அவனுடைய பற்று அறுந்துபோதல்.",
      "quotes": [],
-     "back": "The cause of that is: intense neediness towards Allah, the strength of brokenness, and the cutting of his attachment to creatures.",
+     "back": "Its cause is intense need of Allah, the strength of a broken, humble heart, and the cutting off of his attachment to creatures.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "The cause of that is: intense neediness towards Allah, the strength of brokenness, and the cutting of his attachment to creatures.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-65.deep.3",
@@ -20554,12 +21214,18 @@
      "url": "https://shamela.ws/book/10090/111#p2",
      "tr": "அவ்வாறே நோயாளியின், அநீதி இழைக்கப்பட்டவரின், நோன்பாளியின், பெற்றோர் தம் பிள்ளைக்கு எதிராகவோ அவனுக்காகவோ செய்யும் பிரார்த்தனையும்; மேன்மைமிக்க நேரங்களிலும் நிலைகளிலும்.",
      "quotes": [],
-     "back": "Likewise the supplication of the sick, the wronged, the fasting, and a parent against or for his child, at noble times and in noble states.",
+     "back": "Likewise the supplication of the sick, the wronged, the fasting, and the parent against his child or for him; and at noble times and in noble states.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Likewise the supplication of the sick, the wronged, the fasting, and a parent against or for his child, at noble times and in noble states.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-65.deep.4",
@@ -20576,8 +21242,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "That is why His name al-Mujib is joined to His name al-Qarib.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-65.deep.5",
@@ -20602,8 +21274,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -20624,12 +21302,18 @@
      "url": "https://shamela.ws/book/10090/112#p3",
      "tr": "அல்-மஜீத்: மகத்தான மஜ்த் உடையவன்; மஜ்த் என்பது பண்புகளின் மகத்துவமும்",
      "quotes": [],
-     "back": "Al-Majid: He who has great majd, and majd is the greatness of attributes",
+     "back": "Al-Majid: who has great majd; majd is the greatness of the attributes",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Majid: He who has great majd, and majd is the greatness of attributes",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-66.meaning.1",
@@ -20641,23 +21325,29 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p1",
-     "tr": "அவற்றின் விசாலமும்; ஆகவே அவனுடைய ஒவ்வொரு பண்பும் மகத்தான நிலை உடையது: அவன் தன் அறிவில் நிறைவான அல்-அலீம்; அர்-ரஹீம், அவன் கூறுகிறான்: «என் கருணை ஒவ்வொரு பொருளுக்கும் விசாலமாக இருக்கிறது»; எதுவும் அவனை இயலாதவனாக்காத அல்-கதீர்.",
+     "tr": "அவற்றின் விசாலமும்; ஆகவே அவனுடைய ஒவ்வொரு பண்பும் மகத்தான நிலை உடையது: அவன் தன் அறிவில் நிறைவான அல்-அலீம்; அர்-ரஹீம், அவனுடைய கருணை «ஒவ்வொரு பொருளுக்கும் விசாலமாக இருக்கிறது»; எதுவும் அவனை இயலாதவனாக்காத அல்-கதீர்.",
      "quotes": [
       {
        "kind": "human",
-       "text": "என் கருணை ஒவ்வொரு பொருளுக்கும் விசாலமாக இருக்கிறது",
+       "text": "ஒவ்வொரு பொருளுக்கும் விசாலமாக இருக்கிறது",
        "source": "quran:7:156",
        "translator": "Omar Sharif (QuranEnc tamil_omar 1.0.4)",
        "span": true
       }
      ],
-     "back": "and their vastness; so every one of His attributes is of great standing: He is the Knowing, perfect in His knowledge; the Merciful, who says: «…»; the Able, whom nothing makes unable.",
+     "back": "and their vastness; so every one of His attributes is of great standing: He is al-Alim, perfect in His knowledge; ar-Rahim, whose mercy «is wide for every thing»; al-Qadir, whom nothing renders unable.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "7:156: the frame «அவன் கூறுகிறான்:» is ours so that Allah's «என்» stands inside a quote after a colon."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "7:156: the frame «அவன் கூறுகிறான்:» is ours so that Allah's «என்» stands inside a quote after a colon.",
+     "translatorBack": "and their vastness; so every one of His attributes is of great standing: He is the Knowing, perfect in His knowledge; the Merciful, who says: «…»; the Able, whom nothing makes unable.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: 7:156 FORCE (#162): «அவன் கூறுகிறான்: «என் கருணை…»» put the ayah's «رحمتي» under a frame the scholar does not say; the span without «என் கருணை» (as 1.deep.2)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -20671,12 +21361,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
      "tr": "மஜீத்; மஜ்த் என்பது பண்புகளின் மகத்துவமும் அவற்றின் விசாலமும்; ஆகவே நிறைவின் பண்புகள் அவனுக்கு உரியன; ஒவ்வொரு நிறைவுப் பண்பிலும் அதன் மிக நிறைவானதும் மிக முழுமையானதும் மிகப் பரந்ததும் அவனுக்கு உரியன.",
      "quotes": [],
-     "back": "Majid; majd is the greatness of attributes and their vastness; so the attributes of perfection are His, and of every attribute of perfection He has its most perfect, most complete and most comprehensive.",
+     "back": "Majid; majd is the greatness of the attributes and their vastness; so His are the attributes of perfection, and of every attribute of perfection His is the most perfect, most complete and most comprehensive.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Majid; majd is the greatness of attributes and their vastness; so the attributes of perfection are His, and of every attribute of perfection He has its most perfect, most complete and most comprehensive.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-66.easy.0",
@@ -20699,12 +21395,18 @@
       "tr": "அல்-மஜீத்: மகத்தான மஜ்த் உடையவன்; மஜ்த் என்பது பண்புகளின் மகத்துவமும்",
       "quotes": []
      },
-     "back": "Al-Majid has great majd, which is the greatness of attributes and their vastness.",
+     "back": "Al-Majid has great majd, which is the greatness of the attributes and their vastness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Majid has great majd, which is the greatness of attributes and their vastness.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-66.easy.1",
@@ -20732,24 +21434,30 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p1",
-      "tr": "அவன் தன் அறிவில் நிறைவான அல்-அலீம்; அர்-ரஹீம், அவன் கூறுகிறான்: «என் கருணை ஒவ்வொரு பொருளுக்கும் விசாலமாக இருக்கிறது»; எதுவும் அவனை இயலாதவனாக்காத அல்-கதீர்",
+      "tr": "அவன் தன் அறிவில் நிறைவான அல்-அலீம்; அர்-ரஹீம், அவனுடைய கருணை «ஒவ்வொரு பொருளுக்கும் விசாலமாக இருக்கிறது»; எதுவும் அவனை இயலாதவனாக்காத அல்-கதீர்",
       "quotes": [
        {
         "kind": "human",
-        "text": "என் கருணை ஒவ்வொரு பொருளுக்கும் விசாலமாக இருக்கிறது",
+        "text": "ஒவ்வொரு பொருளுக்கும் விசாலமாக இருக்கிறது",
         "source": "quran:7:156",
         "translator": "Omar Sharif (QuranEnc tamil_omar 1.0.4)",
         "span": true
        }
       ]
      },
-     "back": "Every attribute of His is great: His knowledge is perfect, His mercy: «…», and nothing makes His power unable.",
+     "back": "Every one of His attributes is great: His knowledge is perfect; His mercy «is wide for every thing»; nothing renders His power unable.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "7:156: the frame «அவன் கூறுகிறான்:» is ours so that Allah's «என்» stands inside a quote after a colon."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "7:156: the frame «அவன் கூறுகிறான்:» is ours so that Allah's «என்» stands inside a quote after a colon.",
+     "translatorBack": "Every attribute of His is great: His knowledge is perfect, His mercy: «…», and nothing makes His power unable.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: as 66.meaning.1"
+     }
     },
     {
      "id": "name-66.easy.2",
@@ -20772,12 +21480,18 @@
       "tr": "ஒவ்வொரு நிறைவுப் பண்பிலும் அதன் மிக நிறைவானதும் மிக முழுமையானதும் மிகப் பரந்ததும் அவனுக்கு உரியன.",
       "quotes": []
      },
-     "back": "And of every attribute of perfection He has its most perfect and most complete.",
+     "back": "Of every attribute of perfection, His is the most perfect and most complete.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "And of every attribute of perfection He has its most perfect and most complete.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-66.deep.1",
@@ -20799,13 +21513,19 @@
        "span": true
       }
      ],
-     "back": "«…» that is: praiseworthy in attributes, because His attributes are attributes of perfection; praiseworthy in deeds, because His deeds are kindness, generosity, goodness, wisdom, justice and equity.",
+     "back": "«Surely He is Most Praiseworthy, Most Glorious», that is: praiseworthy in attributes, for His attributes are attributes of perfection; praiseworthy in acts, for His acts are beneficence, bounty, goodness, wisdom, justice and equity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "11:73: Omar's «மகா கீர்த்தியாளன்» is his rendering of مجيد; the scholar gives the gloss of حميد only. Doubt for the review."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "11:73: Omar's «மகா கீர்த்தியாளன்» is his rendering of مجيد; the scholar gives the gloss of حميد only. Doubt for the review.",
+     "translatorBack": "«…» that is: praiseworthy in attributes, because His attributes are attributes of perfection; praiseworthy in deeds, because His deeds are kindness, generosity, goodness, wisdom, justice and equity.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-66.deep.2",
@@ -20819,12 +21539,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
      "tr": "அதாவது: அவனுடைய கருணையும், அவனுடைய நன்மையும், அவனுடைய பரக்கத்துகளும் தொடர்ந்து இருந்துகொண்டே இருக்கின்றன; அவை: அவனுடைய நன்மை, உபகாரத்திலிருந்து அதிகரிப்பதும், இறைவனிடமிருந்து வரும் நன்மை அடியான்மீது இறங்குவதும்.",
      "quotes": [],
-     "back": "That is: His mercy, His kindness and His blessings continue; they are: an increase of His good and kindness, and the divine good descending upon the servant.",
+     "back": "That is: His mercy, His beneficence and His blessings ever continue; and they are the increase of His good and beneficence, and the coming down of divine good upon the servant.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "That is: His mercy, His kindness and His blessings continue; they are: an increase of His good and kindness, and the divine good descending upon the servant.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-66.deep.3",
@@ -20838,12 +21564,18 @@
      "url": "https://shamela.ws/book/10090/21#p1",
      "tr": "அல்-ஹமீத், அல்-மஜீத் போன்றது; ஏனெனில் அல்-ஹமீத் என்பது உயர்ந்தவனாகிய அல்லாஹ்வின் எல்லாப் புகழ்களையும் நிறைவுகளையும் சுட்டிய பெயர்; அல்-மஜீத் என்பது மகத்துவம், கம்பீரத்தின் பண்புகளைச் சுட்டியது.",
      "quotes": [],
-     "back": "And like al-Hamid al-Majid: al-Hamid is the name that indicates all praises and perfections of Allah the Exalted, and al-Majid indicates the attributes of greatness and majesty.",
+     "back": "Like al-Hamid al-Majid: al-Hamid is the name that points to all praises and perfections of Allah the Exalted, and al-Majid is what points to the attributes of greatness and majesty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "And like al-Hamid al-Majid: al-Hamid is the name that indicates all praises and perfections of Allah the Exalted, and al-Majid indicates the attributes of greatness and majesty.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-66.deep.5",
@@ -20868,8 +21600,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -20898,13 +21636,19 @@
        "span": true
       }
      ],
-     "back": "Al-Muhit: «…»; and likewise by power, mercy and subduing.",
+     "back": "Al-Muhit: «He has encompassed all things in knowledge»; likewise (He encompasses) by power, mercy and dominance.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "65:12: Omar's «அறிவு ஞானத்தால்» is his compound for علما (knowledge); the sentence of the scholar goes on with power, mercy and subduing."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "65:12: Omar's «அறிவு ஞானத்தால்» is his compound for علما (knowledge); the sentence of the scholar goes on with power, mercy and subduing.",
+     "translatorBack": "Al-Muhit: «…»; and likewise by power, mercy and subduing.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-67.meaning.1",
@@ -20918,12 +21662,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya126.html",
      "tr": "இந்த மேன்மைமிகு வசனத்தில், உயர்ந்தவனாகிய அல்லாஹ் எல்லாப் பொருட்களையும் சூழ்ந்துள்ளான் என்பதன் விளக்கம் உள்ளது.",
      "quotes": [],
-     "back": "In this noble ayah is the explanation that Allah the Exalted encompasses all things.",
+     "back": "In this noble verse is the explanation that Allah the Exalted encompasses all things.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "In this noble ayah is the explanation that Allah the Exalted encompasses all things.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-67.easy.0",
@@ -20935,11 +21685,11 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "அல்-முஹீத்: «நிச்சயமாக அல்லாஹ் எல்லாப் பொருள்களையும் அறிவு ஞானத்தால் சூழ்ந்துள்ளான்»; ஆற்றலாலும், கருணையாலும், அடக்கியாளுதலாலும் (சூழ்ந்தவன்).",
+     "tr": "அல்-முஹீத்: «எல்லாப் பொருள்களையும் அறிவு ஞானத்தால் சூழ்ந்துள்ளான்»; ஆற்றலாலும், கருணையாலும், அடக்கியாளுதலாலும் (சூழ்ந்தவன்).",
      "quotes": [
       {
        "kind": "human",
-       "text": "நிச்சயமாக அல்லாஹ் எல்லாப் பொருள்களையும் அறிவு ஞானத்தால் சூழ்ந்துள்ளான்",
+       "text": "எல்லாப் பொருள்களையும் அறிவு ஞானத்தால் சூழ்ந்துள்ளான்",
        "source": "quran:65:12",
        "translator": "Omar Sharif (QuranEnc tamil_omar 1.0.4)",
        "span": true
@@ -20962,13 +21712,19 @@
        }
       ]
      },
-     "back": "Al-Muhit: «…»; and by power, mercy and subduing.",
+     "back": "Al-Muhit: «He has encompassed all things in knowledge»; (He encompasses) by power, mercy and dominance too.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "65:12: Omar's «அறிவு ஞானத்தால்» is his compound for علما (knowledge); the sentence goes on with power, mercy and subduing."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "65:12: Omar's «அறிவு ஞானத்தால்» is his compound for علما (knowledge); the sentence goes on with power, mercy and subduing.",
+     "translatorBack": "Al-Muhit: «…»; and by power, mercy and subduing.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the shortest span, as 67.meaning.0; Omar's «நிச்சயமாக அல்லாஹ்» is not in the plain sentence"
+     }
     },
     {
      "id": "name-67.easy.1",
@@ -20999,12 +21755,18 @@
       "tr": "அதாவது: அனைவரும் அவனுடைய உடைமையும் அடியார்களும்; அவர்கள் உடைமையாக்கப்பட்டவர்கள், அவனோ அவர்களை நிர்வகிப்பதில் தனித்தவனான உரிமையாளன்.",
       "quotes": []
      },
-     "back": "«…»; all of them are His possession and His servants.",
+     "back": "«To Allah belongs whatever is in the heavens and whatever is in the earth»; all of them are His possession and His servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "«…»; all of them are His possession and His servants.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-67.easy.2",
@@ -21031,8 +21793,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "His knowledge encompasses everything known, His sight everything seen, and His hearing everything heard.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-67.deep.1",
@@ -21046,12 +21814,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya126.html",
      "tr": "அவனுடைய நாட்டமும் ஆற்றலும் எல்லாப் படைப்புகளிலும் நிறைவேறின; அவனுடைய கருணை பூமியிலும் வானங்களிலும் உள்ளோரை உள்ளடக்கியது; தன் இஸ்ஸத்தாலும் (வல்லமையும் கண்ணியமும்) அடக்கியாளுதலாலும் ஒவ்வொரு படைப்பையும் அடக்கினான்; எல்லாப் பொருட்களும் அவனுக்குப் பணிந்தன.",
      "quotes": [],
-     "back": "His will and power were carried out in all existents; His mercy encompassed the people of the earth and the heavens; by His 'izzah (might and honour) and subduing He subdued every creature; and all things submitted to Him.",
+     "back": "His will and power are carried out in all that exists; His mercy has embraced the people of the earth and the heavens; by His might ('izzah) and dominance He has subdued every creature; and all things have yielded to Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "His will and power were carried out in all existents; His mercy encompassed the people of the earth and the heavens; by His 'izzah (might and honour) and subduing He subdued every creature; and all things submitted to Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-67.deep.2",
@@ -21076,8 +21850,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "And: «not the weight of a tiny ant in the earth or in the heaven is hidden from your Lord, nor anything smaller than that or greater»; and that He is not heedless and does not forget.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: Omar's «உம் இறைவனை விட்டு மறையாது» (is not hidden from your Lord) stands inside the run's words, so the span carries it; it is the ayah's own «وما يعزب عن ربك», which the scholar gives as «لا يعزب عنه»"
+     }
     },
     {
      "id": "name-67.deep.3",
@@ -21091,12 +21871,18 @@
      "url": "https://shamela.ws/book/10090/24#p3",
      "tr": "இதனுடன் அவன் அவர்களின் நிலைகளை அறிந்தவன், அவர்களைக் கவனித்துக்கொண்டிருப்பவன், அவர்களுடைய வெளிப்படையான, மறைவான விவகாரங்களை நிர்வகிப்பவன்.",
      "quotes": [],
-     "back": "With this He is aware of their states, witnessing them, ordering their outward and inward affairs.",
+     "back": "With this He is aware of their states, watching them, managing their outward and inward affairs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "With this He is aware of their states, witnessing them, ordering their outward and inward affairs.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-67.deep.4",
@@ -21108,14 +21894,20 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya20.html",
-     "tr": "உயர்ந்தவன் ஆற்றலாலும் அறிவாலும் அவர்களைச் சூழ்ந்தவன்; ஆகவே அவர்கள் அவனிடமிருந்து தப்ப முடியாது, அவனை இயலாதவனாக்க முடியாது; மாறாக அவர்களுடைய செயல்களை அவர்களுக்காகப் பாதுகாத்து வைக்கிறான், அவற்றுக்கு முழுமையான கூலி வழங்குகிறான்.",
+     "tr": "உயர்ந்தவன் ஆற்றலாலும் அறிவாலும் அவர்களைச் சூழ்ந்தவன்; ஆகவே அவர்கள் அவனிடமிருந்து தப்ப முடியாது, அவனை இயலாதவனாக்க முடியாது; மாறாக அவர்கள் மீது அவர்களுடைய செயல்களைப் பதிவுசெய்து பாதுகாத்து வைக்கிறான், அவற்றுக்கு முழுமையான கூலி வழங்குகிறான்.",
      "quotes": [],
-     "back": "The Exalted encompasses them by power and knowledge, so they cannot escape Him or make Him unable; rather He preserves their deeds for them and recompenses them for those deeds with the fullest recompense.",
+     "back": "He, the Exalted, encompasses them in power and knowledge; so they cannot escape Him or render Him unable; rather He keeps their deeds on record against them, and requites them for them with the fullest recompense.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "The Exalted encompasses them by power and knowledge, so they cannot escape Him or make Him unable; rather He preserves their deeds for them and recompenses them for those deeds with the fullest recompense.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «يحفظ عليهم أعمالهم» is keeping their deeds on record against them (decision 148 rule 3), not «அவர்களுக்காக» (for them)"
+     }
     },
     {
      "id": "name-67.deep.5",
@@ -21140,8 +21932,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -21165,8 +21963,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Al-Khaliq, al-Bari, al-Musawwir: who created all that exists, brought it forth, fashioned it in proportion by His wisdom, and gave it form by His praise and wisdom.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-68.meaning.1",
@@ -21178,15 +21982,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-     "tr": "ஆகவே கூறப்பட்டது: அல்-முஸவ்விர்; அதாவது: தான் உருவாக்க நாடியதை, தான் நாடிய வடிவில் நிறைவேற்றுபவன்.",
+     "tr": "ஆகவே அவன் கூறினான்: அல்-முஸவ்விர்; அதாவது: தான் உருவாக்க நாடியதை, தான் நாடிய வடிவில் நிறைவேற்றுபவன்.",
      "quotes": [],
-     "back": "Hence it was said: al-Musawwir, that is: He who carries out what He wills to bring into being in the form He wills.",
+     "back": "That is why He said: al-Musawwir; that is: who carries out what He wills to bring into being in the form He wills.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "«ولهذا قال» has no named speaker in the card; it is given in the passive («கூறப்பட்டது») so that no speaker is assumed."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "«ولهذا قال» has no named speaker in the card; it is given in the passive («கூறப்பட்டது») so that no speaker is assumed.",
+     "translatorBack": "Hence it was said: al-Musawwir, that is: He who carries out what He wills to bring into being in the form He wills.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (point 7): «ولهذا قال» had no speaker («ஆகவே கூறப்பட்டது», so it was said); the Exalted is the one who says it"
+     }
     },
     {
      "id": "name-68.meaning.2",
@@ -21200,12 +22010,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
      "tr": "வடிவம் அளிக்கப்பட்டவற்றுக்கெல்லாம் அல்-முஸவ்விர்.",
      "quotes": [],
-     "back": "Al-Musawwir of all that is shaped.",
+     "back": "Al-Musawwir of all that is given form.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Musawwir of all that is shaped.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-68.easy.0",
@@ -21232,8 +22048,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Musawwir gives every creature the form He willed for it.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-68.easy.1",
@@ -21256,12 +22078,18 @@
       "tr": "அவற்றை வடிவமைத்தான் தன் புகழுடனும் தன் ஞானத்துடனும்",
       "quotes": []
      },
-     "back": "He shaped the creatures with His praise and His wisdom.",
+     "back": "He gave form to creatures by His praise and His wisdom.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "He shaped the creatures with His praise and His wisdom.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-68.easy.2",
@@ -21273,7 +22101,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "«அவன் எதையும் நாடினால்», அது அவன் தேர்ந்தெடுக்கும் வடிவத்தில் ஆனது.",
+     "tr": "«அவன் எதையும் நாடினால்», அது அவன் தேர்ந்தெடுக்கும் வடிவத்தில் ஆகிவிடுகிறது.",
      "quotes": [
       {
        "kind": "human",
@@ -21300,13 +22128,19 @@
        }
       ]
      },
-     "back": "«…», it came to be in the form He chooses.",
+     "back": "«When He wills anything», it comes to be in the form He chooses.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "36:82: the span is the opening clause of Omar's sentence, which says «وإذا أراد شيئا»."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "36:82: the span is the opening clause of Omar's sentence, which says «وإذا أراد شيئا».",
+     "translatorBack": "«…», it came to be in the form He chooses.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «كان» after «إذا أراد» is it comes to be, not the past «ஆனது»; basis: the whole 36:82 carries «அவனது கட்டளை எல்லாம்» (as 33.deep.3)"
+     }
     },
     {
      "id": "name-68.deep.1",
@@ -21327,12 +22161,18 @@
        "translator": "Omar Sharif (QuranEnc tamil_omar 1.0.4)"
       }
      ],
-     "back": "Like His saying: «…»",
+     "back": "As His saying: «In whatever form He willed (to create you), He put you together (in it).»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Like His saying: «…»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: Omar's 82:8 brackets explain, adding nothing (decision 191)"
+     }
     },
     {
      "id": "name-68.deep.2",
@@ -21349,8 +22189,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "These names concern creating, managing and measuring out; in all of this Allah is alone, none shares it with Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-68.deep.3",
@@ -21367,8 +22213,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Of their beauty: Allah loves them, loves whoever loves them, and loves that His servants call on Him and ask Him by them.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-68.deep.4",
@@ -21385,8 +22237,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "He ever was and ever is upon this great attribute.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-68.deep.5",
@@ -21403,8 +22261,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Not everyone who measures out a thing and arranges it is able to carry it out and bring it into being, except Allah, the Mighty and Majestic.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-68.deep.6",
@@ -21429,8 +22293,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -21449,23 +22319,29 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-     "tr": "«பேராற்றலுடையவனான (மகா வல்லமைமிக்கவனான) பேரரசனுக்கு அருகில் இருப்பார்கள்» அதாவது: எல்லாப் பொருட்களையும் படைத்தவனும் அவற்றை நிர்ணயித்தவனுமான மகத்தான அரசனிடம்; அவன் அவர்கள் கேட்பவை, விரும்புவனவற்றில் தான் நாடியவற்றின்மீது ஆற்றலுடையவன்.",
+     "tr": "«பேராற்றலுடையவனான (மகா வல்லமைமிக்கவனான) பேரரசனுக்கு அருகில்» அதாவது: எல்லாப் பொருட்களையும் படைத்தவனும் அவற்றை நிர்ணயித்தவனுமான மகத்தான அரசனிடம்; அவன் அவர்கள் கேட்பவை, விரும்புவனவற்றில் தான் நாடியவற்றின்மீது ஆற்றலுடையவன்.",
      "quotes": [
       {
        "kind": "human",
-       "text": "பேராற்றலுடையவனான (மகா வல்லமைமிக்கவனான) பேரரசனுக்கு அருகில் இருப்பார்கள்",
+       "text": "பேராற்றலுடையவனான (மகா வல்லமைமிக்கவனான) பேரரசனுக்கு அருகில்",
        "source": "quran:54:55",
        "translator": "Omar Sharif (QuranEnc tamil_omar 1.0.4)",
        "span": true
       }
      ],
-     "back": "«…» that is: with the great King, the Creator and Determiner of all things; and He is able to do what He wills of what they ask and desire.",
+     "back": "«near the Sovereign, All-Powerful (Mighty in power)», that is: near the great King, creator of all things and their measurer; and He has power over whatever He wills of what they ask and want.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "54:55: the span keeps Omar's «(மகா வல்லமைமிக்கவனான)», a synonym of the word before it; it adds no claim."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "54:55: the span keeps Omar's «(மகா வல்லமைமிக்கவனான)», a synonym of the word before it; it adds no claim.",
+     "translatorBack": "«…» that is: with the great King, the Creator and Determiner of all things; and He is able to do what He wills of what they ask and desire.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span stops before Omar's «இருப்பார்கள்» (they will be), which the run «عند مليك مقتدر» does not say; his bracket explains «مقتدر» (decision 191)"
+     }
     },
     {
      "id": "name-69.meaning.1",
@@ -21482,8 +22358,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Al-Qadir: perfect in power; by His power He brought existing things into being, by His power He managed them, by His power He proportioned and perfected them.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-69.easy.0",
@@ -21514,12 +22396,18 @@
       "tr": "அவர்கள் கேட்பவை, விரும்புவனவற்றில் தான் நாடியவற்றின்மீது அவன் ஆற்றலுடையவன்",
       "quotes": []
      },
-     "back": "Al-Muqtadir is perfect in power; «…».",
+     "back": "Al-Muqtadir is perfect in power; «Allah does what He wills».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Muqtadir is perfect in power; «…».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-69.easy.1",
@@ -21550,17 +22438,18 @@
       "tr": "இதன் பின் அவர்களுடைய இறைவன் தன் கண்ணியம், தன் கொடையிலிருந்து அவர்களுக்கு வழங்குவதைப் பற்றியும், தன் நன்மை, தன் அருளுபகாரத்திலிருந்து அவர்களுக்கு அளிப்பதைப் பற்றியும் கேட்காதே.",
       "quotes": []
      },
-     "back": "And the people of Paradise are with Him «…»; He gives them from His honour and generosity.",
+     "back": "The people of Paradise are with Him «in an assembly of true speech (free of lies and sin)»; He gives them of His honour and bounty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
      "review": {
-      "status": "fail",
-      "reviewer": "ta translator, pending the Opus review",
-      "reason": "item: 54:55 «في مقعد صدق»: Omar's text turns the seat of truth into a gathering of true speech, with a bracket that adds a claim («(பொய்யும் பாவமுமற்ற)», free of lies and sin) and another before it; no span of the run is without them; an ayah run has no fallback."
-     }
+      "status": "pass",
+      "fixed": false,
+      "note": "item: the translator's fail reversed: Omar's 54:55 brackets give al-Muyassar's own reading of the ayah («في مجلس حق، لا لغو فيه ولا تأثيم»: an assembly of truth, with no idle talk or sin in it); «(பொய்யும் பாவமுமற்ற)», free of lies and sin, is its «ولا تأثيم», and «சபை» its «مجلس», so the bracket explains and adds no restriction (decision 191); the bracket «(வீண் பேச்சுகள் அற்ற)» stands before the span. No other language failed it"
+     },
+     "translatorBack": "And the people of Paradise are with Him «…»; He gives them from His honour and generosity."
     },
     {
      "id": "name-69.easy.2",
@@ -21583,12 +22472,18 @@
       "tr": "தன் ஆற்றலால் உயிர்ப்பிக்கிறான், மரணிக்கச் செய்கிறான், அடியார்களைக் கூலிக்காக எழுப்புகிறான்",
       "quotes": []
      },
-     "back": "By His power He gives life and death and raises the servants for recompense.",
+     "back": "By His power He gives life and causes death, and raises the servants for recompense.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "By His power He gives life and death and raises the servants for recompense.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-69.deep.1",
@@ -21610,17 +22505,18 @@
        "span": true
       }
      ],
-     "back": "«…» that is: in the abode of Allah's honour, His good pleasure, His bounty, His favour, His generosity and His kindness.",
+     "back": "«In an assembly of true speech (free of lies and sin)», that is: in the abode of Allah's honour, His good pleasure, His bounty, His favour, His generosity and His beneficence.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
      "review": {
-      "status": "fail",
-      "reviewer": "ta translator, pending the Opus review",
-      "reason": "item: 54:55 «في مقعد صدق»: Omar's text turns the seat of truth into a gathering of true speech, with a bracket that adds a claim («(பொய்யும் பாவமுமற்ற)», free of lies and sin) and another before it; no span of the run is without them; an ayah run has no fallback."
-     }
+      "status": "pass",
+      "fixed": false,
+      "note": "item: the translator's fail reversed, as 69.easy.1 (decision 191, al-Muyassar «في مجلس حق، لا لغو فيه ولا تأثيم»); Ibn Kathir's own gloss follows the quote"
+     },
+     "translatorBack": "«…» that is: in the abode of Allah's honour, His good pleasure, His bounty, His favour, His generosity and His kindness."
     },
     {
      "id": "name-69.deep.2",
@@ -21634,12 +22530,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya55.html",
      "tr": "அல்லாஹ் நம்மை அவர்களில் ஆக்குவானாக; நம்மிடம் உள்ள தீமையினால் அவனிடம் உள்ள நன்மையை நமக்கு மறுக்காமல் இருப்பானாக.",
      "quotes": [],
-     "back": "May Allah make us among them, and not deprive us of the good of what is with Him because of the evil of what is with us.",
+     "back": "May Allah make us among them, and not deprive us of the good that is with Him because of the evil that is with us.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "May Allah make us among them, and not deprive us of the good of what is with Him because of the evil of what is with us.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-69.deep.3",
@@ -21656,8 +22558,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "The meanings of these great names are close to one another; so the Exalted is perfect in strength, great in power, all-embracing in 'izzah (might and honour).",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-69.deep.4",
@@ -21682,8 +22590,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -21704,12 +22618,18 @@
      "url": "https://shamela.ws/book/10090/116#p3",
      "tr": "அல்-முகீத்: உணவு பெறப்படும் ஒவ்வொரு உயிருக்கும் அது உணவாகக் கொள்வதை அவன் சேர்த்தான்; அவற்றுக்கு அவற்றின் வாழ்வாதாரங்களைச் சேர்த்தான்; தன் தீர்ப்பாலும் தன் புகழாலும் தான் நாடியவாறு அவற்றைச் செலுத்தினான்.",
      "quotes": [],
-     "back": "Al-Muqit: He who brought to every existent what it feeds on, brought it its provisions, and directed it as He willed by His judgment and praise.",
+     "back": "Al-Muqit: who brought to every living thing that feeds what it feeds on, brought them their provisions, and turned them as He wills by His judgment and His praise.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Muqit: He who brought to every existent what it feeds on, brought it its provisions, and directed it as He willed by His judgment and praise.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-70.meaning.1",
@@ -21731,13 +22651,19 @@
        "span": true
       }
      ],
-     "back": "«…» that is: a witness, guardian and reckoner over these deeds, so He recompenses each as he deserves.",
+     "back": "«Allah is ever watching over all things», that is: witness, guardian and reckoner over these deeds; so He requites each as he deserves.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "4:85: Omar's «கண்காணிப்பவன்» is his rendering of مقيت; the scholar's own gloss «شاهدا حفيظا حسيبا» is in the same sentence and is translated beside it (decision 199)."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "4:85: Omar's «கண்காணிப்பவன்» is his rendering of مقيت; the scholar's own gloss «شاهدا حفيظا حسيبا» is in the same sentence and is translated beside it (decision 199).",
+     "translatorBack": "«…» that is: a witness, guardian and reckoner over these deeds, so He recompenses each as he deserves.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (decision 199 (أ)): Omar's «கண்காணிப்பவன்» (watching over) for «مقيتا» is the scholar's own gloss in the same sentence («شاهدًا حفيظًا»), as uz «Шоҳид»"
+     }
     },
     {
      "id": "name-70.meaning.2",
@@ -21749,15 +22675,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
-     "tr": "இப்னு அப்பாஸ், அதா, அதிய்யா, கதாதா இப்னு திஆமா, மதர் அல்-வர்ராக் கூறினர்: «முகீத்» அதாவது: காப்பவன். முஜாஹித் கூறினார்: சாட்சியாளன்.",
+     "tr": "இப்னு அப்பாஸ், அதா, அதிய்யா, கதாதா, மதர் அல்-வர்ராக் கூறினர்: முகீத் என்றால்: காப்பவன். முஜாஹித் கூறினார்: சாட்சியாளன்.",
      "quotes": [],
-     "back": "Ibn Abbas, Ata, Atiyyah, Qatadah ibn Di'amah and Matar al-Warraq said: muqit, that is: guardian. Mujahid said: witness.",
+     "back": "Ibn Abbas, Ata, Atiyyah, Qatadah and Matar al-Warraq said: muqit means guardian. Mujahid said: witness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "The persons are those of the tafsir of 4:85 as the card quotes it: Ibn Abbas, Ata, Atiyyah, Qatadah ibn Di'amah, Matar al-Warraq and Mujahid. Doubt for the review: the card does not say which Ata and which Atiyyah."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "The persons are those of the tafsir of 4:85 as the card quotes it: Ibn Abbas, Ata, Atiyyah, Qatadah ibn Di'amah, Matar al-Warraq and Mujahid. Doubt for the review: the card does not say which Ata and which Atiyyah.",
+     "translatorBack": "Ibn Abbas, Ata, Atiyyah, Qatadah ibn Di'amah and Matar al-Warraq said: muqit, that is: guardian. Mujahid said: witness.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (point 6): the bare «قتادة» is «கதாதா» (name.qatadahtabii, decision 199 (ب)); «عطاء» and «عطية» stay bare as Ibn Kathir names them («அதா», «அதிய்யா»): the card says no more of which Ata or Atiyyah, and we add nothing; «முகீத்» out of « », which mark human quotes"
+     }
     },
     {
      "id": "name-70.easy.0",
@@ -21784,8 +22716,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Muqit brought every creature its food and provision.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-70.easy.1",
@@ -21808,12 +22746,18 @@
       "tr": "அதாவது: இச்செயல்களுக்குச் சாட்சியாளனாக, காப்பவனாக, கணக்கெடுப்பவனாக",
       "quotes": []
      },
-     "back": "He is the Witness, Guardian and Reckoner over the deeds of the servants.",
+     "back": "He is the witness, guardian and reckoner over the deeds of the servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "He is the Witness, Guardian and Reckoner over the deeds of the servants.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-70.easy.2",
@@ -21836,12 +22780,18 @@
       "tr": "ஆகவே பிறருக்காகப் பரிந்துரைத்து நன்மையின் ஒரு விஷயத்தில் அவருடன் நின்றவர்... தன் முயற்சி, செயல், பயனுக்கேற்ப அவருடைய பரிந்துரையிலிருந்து அவருக்கு ஒரு பங்கு உண்டு... தீமையின் ஒரு விஷயத்தில் பிறருக்கு உதவியவர்மேல் பாவத்திலிருந்து ஒரு பங்கு உண்டு.",
       "quotes": []
      },
-     "back": "Whoever helped to good has a share of it, and whoever helped to evil bears a share of it.",
+     "back": "Whoever helps toward good has a share of it, and whoever helps toward evil bears a share of it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Whoever helped to good has a share of it, and whoever helped to evil bears a share of it.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-70.deep.1",
@@ -21870,13 +22820,19 @@
        "span": true
       }
      ],
-     "back": "In this is a great urging to cooperate, «…», and a great warning against cooperating, «…».",
+     "back": "In this is a great urging to cooperate «in righteousness and piety», and a great warning against cooperating «in sin and aggression».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "5:2: Omar's «அநியாயத்திற்கும்» is his rendering of العدوان."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "5:2: Omar's «அநியாயத்திற்கும்» is his rendering of العدوان.",
+     "translatorBack": "In this is a great urging to cooperate, «…», and a great warning against cooperating, «…».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-70.deep.2",
@@ -21890,12 +22846,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
      "tr": "ஸயீத் இப்னு ஜுபைர், அஸ்-ஸுத்தீ, இப்னு ஸைத் கூறினர்: ஆற்றலுடையவன்.",
      "quotes": [],
-     "back": "Sa'id ibn Jubayr, as-Suddi and Ibn Zayd said: the Able.",
+     "back": "Sa'id ibn Jubayr, as-Suddi and Ibn Zayd said: powerful.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Sa'id ibn Jubayr, as-Suddi and Ibn Zayd said: the Able.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-70.deep.3",
@@ -21909,12 +22871,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
      "tr": "அள்-ளஹ்ஹாக் கூறினார்: அல்-முகீத்: உணவளிப்பவன் (அர்-ரஸ்ஸாக்).",
      "quotes": [],
-     "back": "ad-Dahhak said: al-Muqit: the Provider (ar-Razzaq).",
+     "back": "Ad-Dahhak said: al-Muqit: the Provider (ar-Razzaq).",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "ad-Dahhak said: al-Muqit: the Provider (ar-Razzaq).",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-70.deep.4",
@@ -21936,12 +22904,18 @@
        "span": true
       }
      ],
-     "back": "«…» that is: whoever strove in a matter from which good resulted has a share of it.",
+     "back": "«Whoever intercedes with a good intercession will have a share of it», that is: whoever strives in a matter from which good results has a share of that.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "«…» that is: whoever strove in a matter from which good resulted has a share of it.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-70.deep.5",
@@ -21966,8 +22940,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -21988,12 +22968,18 @@
      "url": "https://shamela.ws/book/10090/108#p3",
      "tr": "அல்-மலிக், அல்-மாலிக்: எவனுக்கு ஆட்சி உரியதோ அவன்; ஆகவே அவன் ஒரு பண்பால் வர்ணிக்கப்படுபவன்",
      "quotes": [],
-     "back": "Al-Malik, al-Malik (the Owner): He to whom the dominion belongs; so He is described by an attribute",
+     "back": "Al-Malik, al-Malik (the Owner): He to whom dominion belongs; so He is described by the attribute",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Malik, al-Malik (the Owner): He to whom the dominion belongs; so He is described by an attribute",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-71.meaning.1",
@@ -22005,14 +22991,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص234",
      "url": "https://shamela.ws/book/10090/109#p1",
-     "tr": "ஆட்சி (அல்-மலிக்)—இவை மகத்துவம், கிப்ரியா (பேருயர்வு), அடக்கியாளுதல், நிர்வகித்தல் ஆகிய பண்புகள்; அவனுக்கே படைப்பு, கட்டளை, கூலி ஆகியவற்றில் முற்றான செயலாட்சி உரியது.",
+     "tr": "ஆட்சி (அல்-முல்க்)—இவை மகத்துவம், கிப்ரியா (பேருயர்வு), அடக்கியாளுதல், நிர்வகித்தல் ஆகிய பண்புகள்; அவனுக்கே படைப்பு, கட்டளை, கூலி ஆகியவற்றில் முற்றான செயலாட்சி உரியது.",
      "quotes": [],
-     "back": "dominion (al-Malik): these are attributes of greatness, kibriya', subduing and ordering; to Him belongs absolute disposal in creation, command and recompense.",
+     "back": "of kingship (al-mulk) — these are the attributes of greatness, kibriya, dominance and management; His is the absolute disposal in creation, command and recompense.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "dominion (al-Malik): these are attributes of greatness, kibriya', subduing and ordering; to Him belongs absolute disposal in creation, command and recompense.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «بصفة الملك» is kingship (al-mulk), the attribute (sharh-check COMMON_NOUN), not «(அல்-மலிக்)», the Name"
+     }
     },
     {
      "id": "name-71.meaning.2",
@@ -22034,13 +23026,19 @@
        "span": true
       }
      ],
-     "back": "«…» that is: the Owner of all things, who disposes of them with no preventer or opposer.",
+     "back": "«He alone is Allah. There is no god at all (truly worthy of worship) but He. (He alone is) the true King», that is: the owner of all things, who disposes of them with none to prevent or resist.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "59:23: the span keeps Omar's «(உண்மையில் வணங்கத்தகுதியான)» and «(அவன்தான்)», since no shorter span says «هو الله الذي لا إله إلا هو الملك»; they agree with the Arabic. «உண்மையான அரசன்» is his rendering of الملك."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "59:23: the span keeps Omar's «(உண்மையில் வணங்கத்தகுதியான)» and «(அவன்தான்)», since no shorter span says «هو الله الذي لا إله إلا هو الملك»; they agree with the Arabic. «உண்மையான அரசன்» is his rendering of الملك.",
+     "translatorBack": "«…» that is: the Owner of all things, who disposes of them with no preventer or opposer.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (point 3): Omar's 59:23 brackets supply and explain («إله» as the One worthy of worship, «(அவன்தான்)» the subject), adding nothing (decision 191)"
+     }
     },
     {
      "id": "name-71.easy.0",
@@ -22063,12 +23061,18 @@
       "tr": "படைப்பு, கட்டளை, கூலி ஆகியவற்றில் முற்றான செயலாட்சி எவனுக்கு உரியதோ அவன்",
       "quotes": []
      },
-     "back": "Al-Malik: all dominion belongs to Him; He disposes of His creation and His command as He wills.",
+     "back": "Al-Malik: all dominion is His; He disposes in His creation and His command as He wills.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Malik: all dominion belongs to Him; He disposes of His creation and His command as He wills.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-71.easy.1",
@@ -22088,15 +23092,21 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص234",
       "url": "https://shamela.ws/book/10090/109#p2",
-      "tr": "மேலுலகம், கீழுலகம் அனைத்தும் அவனுக்கு உரியன; அனைவரும் அடியார்கள், அவனுடைய உடைமைகள், அவனிடம் நிர்ப்பந்தத்தில் இருப்பவர்கள்.",
+      "tr": "மேலுலகம், கீழுலகம் அனைத்தும் அவனுக்கு உரியன; அனைவரும் அடியார்கள், அவனுடைய உடைமைகள், அவனிடம் கட்டாயத் தேவையில் இருப்பவர்கள்.",
       "quotes": []
      },
-     "back": "The whole world are His servants, in need of Him.",
+     "back": "The whole world is His servants, in need of Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "The whole world are His servants, in need of Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: follows the fix of the same Arabic in its own item"
+     }
     },
     {
      "id": "name-71.easy.2",
@@ -22119,12 +23129,18 @@
       "tr": "அவனே கட்டளையிடுபவன், தடுப்பவன், கண்ணியம் அளிப்பவன், இழிவுபடுத்துபவன்; தன் அடியார்களின் விவகாரங்களைத் தான் விரும்பியவாறு செலுத்துபவன், தான் நாடியவாறு அவர்களைப் புரட்டுபவன்.",
       "quotes": []
      },
-     "back": "He is the Commander and Forbidder; He honours whom He wills and humbles whom He wills.",
+     "back": "He is the One who commands and forbids; He honours whom He wills and abases whom He wills.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "He is the Commander and Forbidder; He honours whom He wills and humbles whom He wills.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-71.deep.1",
@@ -22138,12 +23154,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
      "tr": "பின்னர் அவன் தன் இறைத்தன்மையின் பொதுமையையும் அதில் தன் தனித்தன்மையையும், தானே எல்லா ஆட்சிப்பகுதிகளுக்கும் உரிமையாளன் என்பதையும் மீண்டும் குறிப்பிட்டான்; மேலுலகமும் கீழுலகமும் அவற்றின் மக்களும் அனைவரும் அல்லாஹ்வுக்கு உடைமையானவர்கள், தேவையுடையவர்கள், நிர்வகிக்கப்படுபவர்கள்.",
      "quotes": [],
-     "back": "Then He repeated the mention of the generality of His divinity and His uniqueness in it, and that He is the Owner of all realms; the upper and lower world and their people, all, are possessions of Allah, in need, and governed.",
+     "back": "Then He repeated the mention of the generality of His divinity and His being alone in it, and that He is the owner of all dominions; the upper and lower world and their people, all of them, are owned by Allah, in need, managed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Then He repeated the mention of the generality of His divinity and His uniqueness in it, and that He is the Owner of all realms; the upper and lower world and their people, all, are possessions of Allah, in need, and governed.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-71.deep.2",
@@ -22155,14 +23177,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص234",
      "url": "https://shamela.ws/book/10090/109#p2",
-     "tr": "மிக அழகிய பெயர்களில் அல்-அஸீஸ், அல்-ஜப்பார், அல்-முதகப்பிர், அல்-ஹகம், அல்-அத்ல் போன்றவற்றில் எது பெறத் தகுதியுடையதோ, அல்-மலிக்கின் பொருளிலிருந்து அது அவனுக்கு உண்டு.",
+     "tr": "மிக அழகிய பெயர்களில் அல்-அஸீஸ், அல்-ஜப்பார், அல்-முதகப்பிர், அல்-ஹகம், அல்-அத்ல் போன்றவை எதைப் பெறத் தகுதியுடையவையோ, ஆட்சியின் (அல்-முல்க்) பொருளிலிருந்து அது அவனுக்கு உண்டு.",
      "quotes": [],
-     "back": "And He has of the meaning of al-Malik what it deserves of the most beautiful names, such as al-'Aziz, al-Jabbar, al-Mutakabbir, al-Hakam and al-'Adl.",
+     "back": "And His, of the meaning of kingship (al-mulk), is what the most beautiful names deserve, like al-Aziz, al-Jabbar, al-Mutakabbir, al-Hakam, al-Adl.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "And He has of the meaning of al-Malik what it deserves of the most beautiful names, such as al-'Aziz, al-Jabbar, al-Mutakabbir, al-Hakam and al-'Adl.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «معنى الملك» is kingship (al-mulk, sharh-check COMMON_NOUN), not «அல்-மலிக்கின் பொருள்» (the meaning of the Name)"
+     }
     },
     {
      "id": "name-71.deep.4",
@@ -22187,8 +23215,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
@@ -22207,23 +23241,29 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-     "tr": "«பேராற்றலுடையவனான (மகா வல்லமைமிக்கவனான) பேரரசனுக்கு அருகில் இருப்பார்கள்» அதாவது: எல்லாப் பொருட்களையும் படைத்தவனும் அவற்றை நிர்ணயித்தவனுமான மகத்தான அரசனிடம்",
+     "tr": "«பேராற்றலுடையவனான (மகா வல்லமைமிக்கவனான) பேரரசனுக்கு அருகில்» அதாவது: எல்லாப் பொருட்களையும் படைத்தவனும் அவற்றை நிர்ணயித்தவனுமான மகத்தான அரசனிடம்",
      "quotes": [
       {
        "kind": "human",
-       "text": "பேராற்றலுடையவனான (மகா வல்லமைமிக்கவனான) பேரரசனுக்கு அருகில் இருப்பார்கள்",
+       "text": "பேராற்றலுடையவனான (மகா வல்லமைமிக்கவனான) பேரரசனுக்கு அருகில்",
        "source": "quran:54:55",
        "translator": "Omar Sharif (QuranEnc tamil_omar 1.0.4)",
        "span": true
       }
      ],
-     "back": "«…» that is: with the great King, the Creator and Determiner of all things",
+     "back": "«near the Sovereign, All-Powerful (Mighty in power)», that is: near the great King, creator of all things and their measurer",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "54:55: the span keeps Omar's «(மகா வல்லமைமிக்கவனான)», a synonym of the word before it; it adds no claim."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorNote": "54:55: the span keeps Omar's «(மகா வல்லமைமிக்கவனான)», a synonym of the word before it; it adds no claim.",
+     "translatorBack": "«…» that is: with the great King, the Creator and Determiner of all things",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: as 69.meaning.0, the span without Omar's «இருப்பார்கள்»"
+     }
     },
     {
      "id": "name-72.meaning.1",
@@ -22235,14 +23275,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص234",
      "url": "https://shamela.ws/book/10090/109#p1",
-     "tr": "ஆட்சி (அல்-மலிக்)—இவை மகத்துவம், கிப்ரியா (பேருயர்வு), அடக்கியாளுதல், நிர்வகித்தல் ஆகிய பண்புகள்; அவனுக்கே படைப்பு, கட்டளை, கூலி ஆகியவற்றில் முற்றான செயலாட்சி உரியது.",
+     "tr": "ஆட்சி (அல்-முல்க்)—இவை மகத்துவம், கிப்ரியா (பேருயர்வு), அடக்கியாளுதல், நிர்வகித்தல் ஆகிய பண்புகள்; அவனுக்கே படைப்பு, கட்டளை, கூலி ஆகியவற்றில் முற்றான செயலாட்சி உரியது.",
      "quotes": [],
-     "back": "dominion (al-Malik): these are attributes of greatness, kibriya', subduing and ordering; to Him belongs absolute disposal in creation, command and recompense.",
+     "back": "of kingship (al-mulk) — these are the attributes of greatness, kibriya, dominance and management; His is the absolute disposal in creation, command and recompense.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "dominion (al-Malik): these are attributes of greatness, kibriya', subduing and ordering; to Him belongs absolute disposal in creation, command and recompense.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "as name-71.meaning.1: item: «بصفة الملك» is kingship (al-mulk), the attribute (sharh-check COMMON_NOUN), not «(அல்-மலிக்)», the Name"
+     }
     },
     {
      "id": "name-72.easy.0",
@@ -22265,12 +23311,18 @@
       "tr": "அதாவது: எல்லாப் பொருட்களையும் படைத்தவனும் அவற்றை நிர்ணயித்தவனுமான மகத்தான அரசனிடம்",
       "quotes": []
      },
-     "back": "Al-Malik is the great King, the Creator and Determiner of all things.",
+     "back": "Al-Malik is the great King, creator of all things and their measurer.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Al-Malik is the great King, the Creator and Determiner of all things.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-72.easy.1",
@@ -22309,17 +23361,18 @@
        }
       ]
      },
-     "back": "The God-fearing are with Him «…», in the abode of His honour and good pleasure.",
+     "back": "The God-fearing are with Him «in an assembly of true speech (free of lies and sin)», in the abode of His honour and good pleasure.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
      "review": {
-      "status": "fail",
-      "reviewer": "ta translator, pending the Opus review",
-      "reason": "item: 54:55 «في مقعد صدق»: Omar's text turns the seat of truth into a gathering of true speech, with a bracket that adds a claim («(பொய்யும் பாவமுமற்ற)», free of lies and sin) and another before it; no span of the run is without them; an ayah run has no fallback."
-     }
+      "status": "pass",
+      "fixed": false,
+      "note": "item: the translator's fail reversed, as 69.easy.1 (decision 191, al-Muyassar «في مجلس حق، لا لغو فيه ولا تأثيم»)"
+     },
+     "translatorBack": "The God-fearing are with Him «…», in the abode of His honour and good pleasure."
     },
     {
      "id": "name-72.easy.2",
@@ -22342,12 +23395,18 @@
       "tr": "இதன் பின் அவர்களுடைய இறைவன் தன் கண்ணியம், தன் கொடையிலிருந்து அவர்களுக்கு வழங்குவதைப் பற்றியும், தன் நன்மை, தன் அருளுபகாரத்திலிருந்து அவர்களுக்கு அளிப்பதைப் பற்றியும் கேட்காதே.",
       "quotes": []
      },
-     "back": "Do not ask after this about what He gives them of His honour and generosity.",
+     "back": "Ask not, after this, about what He gives them of His honour and bounty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "Do not ask after this about what He gives them of His honour and generosity.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-72.deep.1",
@@ -22364,8 +23423,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "He has power over whatever He wills of what they ask and want.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-72.deep.2",
@@ -22377,14 +23442,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص234",
      "url": "https://shamela.ws/book/10090/109#p2",
-     "tr": "மேலுலகம், கீழுலகம் அனைத்தும் அவனுக்கு உரியன; அனைவரும் அடியார்கள், அவனுடைய உடைமைகள், அவனிடம் நிர்ப்பந்தத்தில் இருப்பவர்கள்.",
+     "tr": "மேலுலகம், கீழுலகம் அனைத்தும் அவனுக்கு உரியன; அனைவரும் அடியார்கள், அவனுடைய உடைமைகள், அவனிடம் கட்டாயத் தேவையில் இருப்பவர்கள்.",
      "quotes": [],
-     "back": "The whole upper and lower world is His; all are servants, His possessions, and compelled towards Him.",
+     "back": "His are the whole upper and lower world; all are servants, owned by Him, in dire need of Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "translatorBack": "The whole upper and lower world is His; all are servants, His possessions, and compelled towards Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and the basis of 71.easy.1: «مضطرون إليه» is in dire need of Him, not «நிர்ப்பந்தத்தில்» (under compulsion), as 50.deep.2"
+     }
     },
     {
      "id": "name-72.deep.3",
@@ -22401,8 +23472,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "May Allah make us among them, and not deprive us of the good that is with Him because of the evil that is with us.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     },
     {
      "id": "name-72.deep.5",
@@ -22427,8 +23504,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ta), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that He is called only by them. So He said: «So call Him by them». This includes the call of worship and the call of asking; so in every need He is called by the name that suits that need.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": null
+     }
     }
    ]
   },
