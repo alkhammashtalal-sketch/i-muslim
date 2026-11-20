@@ -221,6 +221,12 @@ button.wc {
   gap: 8px;
   min-width: 0;
 }
+/* the source beside the grade, and the name row's reference: Plex 13.5 px on the board (card_qudsi_collapsed,
+ * card_name_collapsed); the counts in a head row stay 13 px */
+.wc-grade .wc-meta,
+.wc-name-row .wc-meta {
+  font-size: 0.84375rem;
+}
 .wc-badge {
   display: inline-flex;
   align-items: center;
