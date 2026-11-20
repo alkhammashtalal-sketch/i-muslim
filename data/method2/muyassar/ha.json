@@ -10,6 +10,325 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:24:12",
+   "ar": "هلا ظن المؤمنون والمؤمنات بعضهم ببعض خيرًا عند سماعهم ذلك الإفك، وهو السلامة مما رموا به، وقالوا: هذا كذب ظاهر على عائشة رضي الله عنها.",
+   "sentences": [
+    "Don me, a lõkacin da suka ji wannan ƙiren ƙarya, mũminai maza da mũminai mãta ba su yi zaton alhẽri ba, sãshensu ga sãshe, wato kuɓuta daga abin da aka jifa su da shi, kuma suka ce: Wannan ƙarya ce bayyananna a kan A'isha, Allah Ya yarda da ita."
+   ],
+   "text": "Don me, a lõkacin da suka ji wannan ƙiren ƙarya, mũminai maza da mũminai mãta ba su yi zaton alhẽri ba, sãshensu ga sãshe, wato kuɓuta daga abin da aka jifa su da shi, kuma suka ce: Wannan ƙarya ce bayyananna a kan A'isha, Allah Ya yarda da ita.",
+   "backSentences": [
+    "Why, when they heard that lie, did the believing men and the believing women not think good of one another, that is, innocence from what they were accused of, and say: This is a clear lie against Aisha, may Allah be pleased with her."
+   ],
+   "backTranslation": "Why, when they heard that lie, did the believing men and the believing women not think good of one another, that is, innocence from what they were accused of, and say: This is a clear lie against Aisha, may Allah be pleased with her.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:13",
+   "ar": "هلا أتى القاذفون بأربعة شهود عدول على قولهم، فحين لم يفعلوا ذلك فأولئك هم الكاذبون عند الله.",
+   "sentences": [
+    "Don me mãsu ƙazafi ba su kãwo shaidu huɗu na ãdalci a kan maganarsu ba? To, a lõkacin da ba su yi haka ba, to, waɗannan sũ ne maƙaryata a wurin Allah."
+   ],
+   "text": "Don me mãsu ƙazafi ba su kãwo shaidu huɗu na ãdalci a kan maganarsu ba? To, a lõkacin da ba su yi haka ba, to, waɗannan sũ ne maƙaryata a wurin Allah.",
+   "backSentences": [
+    "Why did the accusers not bring four upright witnesses for their statement? So when they did not do that, then these are the liars in the sight of Allah."
+   ],
+   "backTranslation": "Why did the accusers not bring four upright witnesses for their statement? So when they did not do that, then these are the liars in the sight of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:14",
+   "ar": "ولولا فَضْلُ الله عليكم ورحمته لكم بحيث شملكم إحسانه في دينكم ودنياكم فلم يعجِّل عقوبتكم، وتاب على مَن تاب منكم، لأصابكم بسبب ما خضتم فيه عذاب عظيم.",
+   "sentences": [
+    "Kuma bã dõmin falalar Allah a kanku da rahamarSa a gare ku ba, ta yadda alherinSa ya shãfe ku a cikin addininku da dũniya, sabõda haka bai gaggauta muku uƙũba ba, kuma Ya karɓi tũba daga wanda ya tũba daga cikinku, dã azãba mai girma ta sãme ku, sabõda abin da kuka kũtsa a cikinsa."
+   ],
+   "text": "Kuma bã dõmin falalar Allah a kanku da rahamarSa a gare ku ba, ta yadda alherinSa ya shãfe ku a cikin addininku da dũniya, sabõda haka bai gaggauta muku uƙũba ba, kuma Ya karɓi tũba daga wanda ya tũba daga cikinku, dã azãba mai girma ta sãme ku, sabõda abin da kuka kũtsa a cikinsa.",
+   "backSentences": [
+    "And were it not for the bounty of Allah upon you and His mercy toward you, in that His kindness covered you in your religion and your world, so He did not hasten your punishment, and accepted the repentance of whoever repented among you, a great punishment would have struck you, because of what you plunged into."
+   ],
+   "backTranslation": "And were it not for the bounty of Allah upon you and His mercy toward you, in that His kindness covered you in your religion and your world, so He did not hasten your punishment, and accepted the repentance of whoever repented among you, a great punishment would have struck you, because of what you plunged into.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:15",
+   "ar": "حين تتلقفون الإفك وتتناقلونه بأفواهكم، وهو قول باطل، وليس عندكم به علم، وهما محظوران: التكلم بالباطل، والقول بلا علم، وتظنون ذلك شيئًا هيِّنًا، وهو عند الله عظيم. وفي هذا زجر بليغ عن التهاون في إشاعة الباطل.",
+   "sentences": [
+    "A lõkacin da kuke karɓar ƙiren ƙaryar, kuma kunã yãɗa ta da bakunanku, alhãli kuwa magana ce ta ƙarya, kuma bã ku da wani ilmi game da ita, kuma waɗannan abũbuwa biyu an haramta su: yin magana da ƙarya, da faɗar magana bã da ilmi ba, kuma kunã zaton wannan abu ne mai sauƙi, alhãli kuwa shi, a wurin Allah, babba ne.",
+    "Kuma a cikin wannan akwai hani mai ƙarfi daga rangwame a cikin yãɗa ƙarya."
+   ],
+   "text": "A lõkacin da kuke karɓar ƙiren ƙaryar, kuma kunã yãɗa ta da bakunanku, alhãli kuwa magana ce ta ƙarya, kuma bã ku da wani ilmi game da ita, kuma waɗannan abũbuwa biyu an haramta su: yin magana da ƙarya, da faɗar magana bã da ilmi ba, kuma kunã zaton wannan abu ne mai sauƙi, alhãli kuwa shi, a wurin Allah, babba ne. Kuma a cikin wannan akwai hani mai ƙarfi daga rangwame a cikin yãɗa ƙarya.",
+   "backSentences": [
+    "When you receive the lie and pass it on with your mouths, while it is a false statement, and you have no knowledge of it, and these two things are forbidden: speaking falsehood, and speaking without knowledge, and you think this a light matter, while it is, in the sight of Allah, great.",
+    "And in this is a strong prohibition against laxity in spreading falsehood."
+   ],
+   "backTranslation": "When you receive the lie and pass it on with your mouths, while it is a false statement, and you have no knowledge of it, and these two things are forbidden: speaking falsehood, and speaking without knowledge, and you think this a light matter, while it is, in the sight of Allah, great. And in this is a strong prohibition against laxity in spreading falsehood.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:16",
+   "ar": "وهلا قلتم عند سماعكم إياه: ما يَحِلُّ لنا الكلام بهذا الكذب، تنزيهًا لك - يارب - مِن قول ذلك على زوجة رسولك محمد صلى الله عليه وسلم، فهو كذب عظيم في الوزر واستحقاق الذنب.",
+   "sentences": [
+    "Don me ba ku ce ba, a lõkacin da kuka saurare shi: Bã ya halatta a gare mu mu yi magana da wannan ƙarya, tsarkake Ka, yã Ubangiji, daga faɗin haka a kan mãtar ManzonKa Muhammadu ﷺ, to, ita ƙarya ce mai girma a cikin zunubi da cancantar laifi."
+   ],
+   "text": "Don me ba ku ce ba, a lõkacin da kuka saurare shi: Bã ya halatta a gare mu mu yi magana da wannan ƙarya, tsarkake Ka, yã Ubangiji, daga faɗin haka a kan mãtar ManzonKa Muhammadu ﷺ, to, ita ƙarya ce mai girma a cikin zunubi da cancantar laifi.",
+   "backSentences": [
+    "Why did you not say, when you heard it: It is not permissible for us to speak with this lie, we declare You pure, O Lord, of saying that about the wife of Your Messenger Muhammad ﷺ, for it is a lie great in sin and in deserving blame."
+   ],
+   "backTranslation": "Why did you not say, when you heard it: It is not permissible for us to speak with this lie, we declare You pure, O Lord, of saying that about the wife of Your Messenger Muhammad ﷺ, for it is a lie great in sin and in deserving blame.",
+   "glossaryTerms": [
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:17",
+   "ar": "يذكِّركم الله وينهاكم أن تعودوا أبدًا لمثل هذا الفعل من الاتهام الكاذب، إن كنتم مؤمنين به.",
+   "sentences": [
+    "Allah Yanã tunãtar da ku, kuma Yanã hana ku ku kõma har abada ga irin wannan aiki na ƙazafin ƙarya, idan kun kasance mũminai da Shi."
+   ],
+   "text": "Allah Yanã tunãtar da ku, kuma Yanã hana ku ku kõma har abada ga irin wannan aiki na ƙazafin ƙarya, idan kun kasance mũminai da Shi.",
+   "backSentences": [
+    "Allah reminds you, and forbids you from ever returning to the like of this act of false accusation, if you are believers in Him."
+   ],
+   "backTranslation": "Allah reminds you, and forbids you from ever returning to the like of this act of false accusation, if you are believers in Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:18",
+   "ar": "ويبين الله لكم الآيات المشتملة على الأحكام الشرعية والمواعظ، والله عليم بأفعالكم، حكيم في شرعه وتدبيره.",
+   "sentences": [
+    "Kuma Allah Yanã bayyana muku ãyõyin da suka ƙunshi hukunce-hukuncen shari'a da wa'azi, kuma Allah Masani ne ga ayyukanku, Mai hikima a cikin shari'arSa da tsarinSa."
+   ],
+   "text": "Kuma Allah Yanã bayyana muku ãyõyin da suka ƙunshi hukunce-hukuncen shari'a da wa'azi, kuma Allah Masani ne ga ayyukanku, Mai hikima a cikin shari'arSa da tsarinSa.",
+   "backSentences": [
+    "And Allah explains to you the verses which contain the legal rulings and exhortations, and Allah is Knowing of your deeds, Wise in His law and His ordering."
+   ],
+   "backTranslation": "And Allah explains to you the verses which contain the legal rulings and exhortations, and Allah is Knowing of your deeds, Wise in His law and His ordering.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:19",
+   "ar": "إن الذين يحبون شيوع الفاحشة في المسلمين من قَذْف بالزنى أو أي قول سيِّئ لهم عذاب أليم في الدنيا بإقامة الحد عليهم، وغيره من البلايا الدنيوية، ولهم في الآخرة عذاب النار إن لم يتوبوا، والله- وحده- يعلم كذبهم، ويعلم مصالح عباده، وعواقب الأمور، وأنتم لا تعلمون ذلك.",
+   "sentences": [
+    "Lalle waɗanda suke son wãtsuwar alfãsha a cikin Musulmi, daga ƙazafi da zina kõ kuwa wata magana mũnanã, sunã da azãba mai raɗaɗi a dũniya, ta hanyar kafa hukunci a kansu, da waninsa na masĩfun dũniya, kuma sunã da azãbar wuta a Lãhira idan ba su tũba ba, kuma Allah – shi kaɗai – Yanã sanin ƙaryarsu, kuma Yanã sanin maslahõhin bãyinSa da ƙarshen al'amura, kuma kũ ba ku san wannan ba."
+   ],
+   "text": "Lalle waɗanda suke son wãtsuwar alfãsha a cikin Musulmi, daga ƙazafi da zina kõ kuwa wata magana mũnanã, sunã da azãba mai raɗaɗi a dũniya, ta hanyar kafa hukunci a kansu, da waninsa na masĩfun dũniya, kuma sunã da azãbar wuta a Lãhira idan ba su tũba ba, kuma Allah – shi kaɗai – Yanã sanin ƙaryarsu, kuma Yanã sanin maslahõhin bãyinSa da ƙarshen al'amura, kuma kũ ba ku san wannan ba.",
+   "backSentences": [
+    "Indeed those who love the spread of obscenity among the Muslims, of accusation of adultery or any evil saying, they have a painful punishment in the world, by the carrying out of the legal penalty upon them, and other worldly afflictions, and they have in the Hereafter the punishment of the Fire if they do not repent, and Allah – alone – knows their lying, and knows the interests of His servants and the outcomes of affairs, and you do not know that."
+   ],
+   "backTranslation": "Indeed those who love the spread of obscenity among the Muslims, of accusation of adultery or any evil saying, they have a painful punishment in the world, by the carrying out of the legal penalty upon them, and other worldly afflictions, and they have in the Hereafter the punishment of the Fire if they do not repent, and Allah – alone – knows their lying, and knows the interests of His servants and the outcomes of affairs, and you do not know that.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:20",
+   "ar": "ولولا فَضْلُ الله على مَن وقع في حديث الإفك ورحمته بهم، وأن الله يرحم عباده المؤمنين رحمة واسعة في عاجلهم وآجلهم، لما بيَّن هذه الأحكام والمواعظ، ولَعاجل مَن خالف أمره بالعقوبة.",
+   "sentences": [
+    "Kuma bã dõmin falalar Allah a kan wanda ya shiga cikin maganar ƙiren ƙarya da rahamarSa a gare su ba, kuma cẽwa Allah Yanã jin ƙan bãyinSa mũminai da rahama mai yawa a cikin dũniya da Lãhira, dã bai bayyana waɗannan hukunce-hukunce da wa'azi ba, kuma dã Ya gaggauta wa wanda ya sãɓa wa umurninSa da uƙũba."
+   ],
+   "text": "Kuma bã dõmin falalar Allah a kan wanda ya shiga cikin maganar ƙiren ƙarya da rahamarSa a gare su ba, kuma cẽwa Allah Yanã jin ƙan bãyinSa mũminai da rahama mai yawa a cikin dũniya da Lãhira, dã bai bayyana waɗannan hukunce-hukunce da wa'azi ba, kuma dã Ya gaggauta wa wanda ya sãɓa wa umurninSa da uƙũba.",
+   "backSentences": [
+    "And were it not for the bounty of Allah upon the one who fell into the talk of the lie and His mercy toward them, and that Allah has mercy on His believing servants with abundant mercy in their worldly and their afterlife, He would not have explained these rulings and exhortations, and He would have hastened punishment for whoever opposed His command."
+   ],
+   "backTranslation": "And were it not for the bounty of Allah upon the one who fell into the talk of the lie and His mercy toward them, and that Allah has mercy on His believing servants with abundant mercy in their worldly and their afterlife, He would not have explained these rulings and exhortations, and He would have hastened punishment for whoever opposed His command.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:21",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه لا تسلكوا طرق الشيطان، ومَن يسلك طرق الشيطان فإنه يأمره بقبيح الأفعال ومنكراتها، ولولا فَضْلُ الله على المؤمنين ورحمته بهم ما طَهُرَ منهم أحد أبدًا مِن دنس ذنبه، ولكن الله- بفضله- يطهر من يشاء. والله سميع لأقوالكم، عليم بنياتكم وأفعالكم.",
+   "sentences": [
+    "Yã ku waɗanda suka gaskata Allah da ManzonSa, kuma suka yi aiki da shari'arSa, kada ku bi hanyõyin Shaiɗan, kuma wanda ya bi hanyõyin Shaiɗan, to, lalle shĩ yanã umurtar mai bin sa da mũnanan ayyuka da abũbuwan ƙyama, kuma bã dõmin falalar Allah a kan mũminai da rahamarSa a gare su ba, dã bãbu wani daga cikinsu da zai tsarkaka har abada daga ƙazantar zunubinsa, amma Allah, da falalarSa, Yanã tsarkake wanda Yake so.",
+    "Kuma Allah Mai jĩ ne ga maganganunku, Masani ne ga niyya da ayyukanku."
+   ],
+   "text": "Yã ku waɗanda suka gaskata Allah da ManzonSa, kuma suka yi aiki da shari'arSa, kada ku bi hanyõyin Shaiɗan, kuma wanda ya bi hanyõyin Shaiɗan, to, lalle shĩ yanã umurtar mai bin sa da mũnanan ayyuka da abũbuwan ƙyama, kuma bã dõmin falalar Allah a kan mũminai da rahamarSa a gare su ba, dã bãbu wani daga cikinsu da zai tsarkaka har abada daga ƙazantar zunubinsa, amma Allah, da falalarSa, Yanã tsarkake wanda Yake so. Kuma Allah Mai jĩ ne ga maganganunku, Masani ne ga niyya da ayyukanku.",
+   "backSentences": [
+    "O you who have believed Allah and His Messenger, and acted by His law, do not follow the ways of the Devil, and whoever follows the ways of the Devil, then indeed he commands the one who follows him with evil deeds and abominations, and were it not for the bounty of Allah upon the believers and His mercy toward them, not one of them would ever be purified from the filth of his sin, but Allah, by His bounty, purifies whom He wills.",
+    "And Allah is Hearing of your sayings, Knowing of your intentions and your deeds."
+   ],
+   "backTranslation": "O you who have believed Allah and His Messenger, and acted by His law, do not follow the ways of the Devil, and whoever follows the ways of the Devil, then indeed he commands the one who follows him with evil deeds and abominations, and were it not for the bounty of Allah upon the believers and His mercy toward them, not one of them would ever be purified from the filth of his sin, but Allah, by His bounty, purifies whom He wills. And Allah is Hearing of your sayings, Knowing of your intentions and your deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:24",
+   "ar": "ذلك العذاب يوم القيامة يوم تشهد عليهم ألسنتهم بما نطقت، وتتكلم أيديهم وأرجلهم بما عملت.",
+   "sentences": [
+    "Wannan azãba ita ce a Rãnar Ƙiyãma, rãnar da harsunansu zã su yi shaida a kansu da abin da suka faɗa, kuma hannãyensu da ƙafãfunsu zã su yi magana da abin da suka aikata."
+   ],
+   "text": "Wannan azãba ita ce a Rãnar Ƙiyãma, rãnar da harsunansu zã su yi shaida a kansu da abin da suka faɗa, kuma hannãyensu da ƙafãfunsu zã su yi magana da abin da suka aikata.",
+   "backSentences": [
+    "That punishment is on the Day of Resurrection, the day when their tongues will bear witness against them to what they uttered, and their hands and their feet will speak of what they did."
+   ],
+   "backTranslation": "That punishment is on the Day of Resurrection, the day when their tongues will bear witness against them to what they uttered, and their hands and their feet will speak of what they did.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:25",
+   "ar": "في هذا اليوم يوفيهم الله جزاءهم كاملا على أعمالهم بالعدل، ويعلمون في ذلك الموقف العظيم أن الله هو الحق المبين الذي هو حق، ووعده حق، ووعيده حق، وكل شيء منه حق، الذي لا يظلم أحدًا مثقال ذرة.",
+   "sentences": [
+    "A cikin wannan yini Allah Yanã cika musu sakamakonsu cikakke a kan ayyukansu da ãdalci, “kuma sunã sanin (cẽwa) lalle Allah, Shi ne Gaskiya bayyananna” [Sũrar An-Nur 24:25, ma'anar Alƙur'ãni ta Gummi] – a cikin wannan babban matsayi – wanda Shi gaskiya ne, kuma wa'adinSa gaskiya ne, kuma gargaɗinSa gaskiya ne, kuma kõwane abu daga gare Shi gaskiya ne, wanda bã Ya zãluntar kõwa gwargwadon nauyin zarra."
+   ],
+   "text": "A cikin wannan yini Allah Yanã cika musu sakamakonsu cikakke a kan ayyukansu da ãdalci, “kuma sunã sanin (cẽwa) lalle Allah, Shi ne Gaskiya bayyananna” [Sũrar An-Nur 24:25, ma'anar Alƙur'ãni ta Gummi] – a cikin wannan babban matsayi – wanda Shi gaskiya ne, kuma wa'adinSa gaskiya ne, kuma gargaɗinSa gaskiya ne, kuma kõwane abu daga gare Shi gaskiya ne, wanda bã Ya zãluntar kõwa gwargwadon nauyin zarra.",
+   "backSentences": [
+    "On this day Allah will pay them their recompense in full for their deeds with justice, “and they know (that) indeed Allah, He is the Evident Truth” [Al-Nur 24:25, Gummi's translation of the meanings] – in that great standing – Who is truth, and His promise is truth, and His warning is truth, and everything from Him is truth, Who does not wrong anyone by the weight of an atom."
+   ],
+   "backTranslation": "On this day Allah will pay them their recompense in full for their deeds with justice, “and they know (that) indeed Allah, He is the Evident Truth” [Al-Nur 24:25, Gummi's translation of the meanings] – in that great standing – Who is truth, and His promise is truth, and His warning is truth, and everything from Him is truth, Who does not wrong anyone by the weight of an atom.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:25",
+     "sura": 24,
+     "aya": 25,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma sunã sanin (cẽwa) lalle Allah, Shi ne Gaskiya bayyananna",
+     "ar": "وَيَعْلَمُونَ أَنَّ اللَّهَ هُوَ الْحَقُّ الْمُبِينُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:28",
+   "ar": "فإن لم تجدوا في بيوت الآخرين أحدًا فلا تدخلوها حتى يوجد مَن يأذن لكم، فإن لم يأذن، بل قال لكم: ارجعوا فارجعوا، ولا تُلحُّوا، فإن الرجوع عندئذ أطهر لكم؛ لأن للإنسان أحوالا يكره اطلاع أحد عليها. والله بما تعملون عليم، فيجازي كل عامل بعمله.",
+   "sentences": [
+    "To, idan ba ku sãmi kõwa ba a cikin gidãjen waɗansu mutãne, to, kada ku shige su, har sai an sãmi wanda zai yi muku izni, to, idan bai yi izni ba, sai dai ya ce muku: Ku kõma, sai ku kõma, kuma kada ku dagewa, dõmin kõmãwa a lõkacin nan shĩ ne mafi tsabta a gare ku;",
+    "dõmin mutum yanã da hãlin da yake ƙin wani ya san shi.",
+    "Kuma Allah game da abin da kuke aikatãwa Masani ne, sai Ya sãka wa kõwane mai aiki da aikinsa."
+   ],
+   "text": "To, idan ba ku sãmi kõwa ba a cikin gidãjen waɗansu mutãne, to, kada ku shige su, har sai an sãmi wanda zai yi muku izni, to, idan bai yi izni ba, sai dai ya ce muku: Ku kõma, sai ku kõma, kuma kada ku dagewa, dõmin kõmãwa a lõkacin nan shĩ ne mafi tsabta a gare ku; dõmin mutum yanã da hãlin da yake ƙin wani ya san shi. Kuma Allah game da abin da kuke aikatãwa Masani ne, sai Ya sãka wa kõwane mai aiki da aikinsa.",
+   "backSentences": [
+    "So if you do not find anyone in the houses of others, then do not enter them, until someone is found who will give you permission, and if he does not give permission, but says to you: Go back, then go back, and do not insist, for going back at that time is purer for you;",
+    "because a person has conditions which he dislikes anyone to know of.",
+    "And Allah, about what you do, is Knowing, so He will requite every doer with his deed."
+   ],
+   "backTranslation": "So if you do not find anyone in the houses of others, then do not enter them, until someone is found who will give you permission, and if he does not give permission, but says to you: Go back, then go back, and do not insist, for going back at that time is purer for you; because a person has conditions which he dislikes anyone to know of. And Allah, about what you do, is Knowing, so He will requite every doer with his deed.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:29",
+   "ar": "لكن لا حرج عليكم أن تدخلوا بغير استئذان بيوتًا ليست مخصصة لسكنى أناس بذاتهم، بل ليتمتع بها مَن يحتاج إليها كالبيوت المُعَدَّة صدقة لابن السبيل في طرق المسافرين وغيرها من المرافق، ففيها منافع وحاجة لمن يدخلها، وفي الاستئذان مشقة. والله يعلم أحوالكم الظاهرة والخفية.",
+   "sentences": [
+    "Amma bãbu laifi a kanku ku shiga, bã tãre da neman izni ba, gidãje waɗanda ba a keɓe su dõmin zaman waɗansu mutãne ba, sai dai dõmin wanda yake bukatar su ya sãmi jin daɗi da su, kamar gidãjen da aka tanada a matsayin sadaka ga matafiyi a kan hanyõyin matafiya da waɗansu abũbuwan amfãni, to, a cikinsu akwai amfãni da bukata ga wanda yake shiga su, kuma a cikin neman izni akwai wahala.",
+    "Kuma Allah Yanã sanin hãlinku na bayyane da na ɓõye."
+   ],
+   "text": "Amma bãbu laifi a kanku ku shiga, bã tãre da neman izni ba, gidãje waɗanda ba a keɓe su dõmin zaman waɗansu mutãne ba, sai dai dõmin wanda yake bukatar su ya sãmi jin daɗi da su, kamar gidãjen da aka tanada a matsayin sadaka ga matafiyi a kan hanyõyin matafiya da waɗansu abũbuwan amfãni, to, a cikinsu akwai amfãni da bukata ga wanda yake shiga su, kuma a cikin neman izni akwai wahala. Kuma Allah Yanã sanin hãlinku na bayyane da na ɓõye.",
+   "backSentences": [
+    "But there is no blame on you that you enter, without asking permission, houses that are not set apart for the dwelling of particular people, but for whoever needs them to benefit from them, like the houses prepared as charity for the wayfarer on the roads of travellers and other facilities, so in them there are benefits and need for whoever enters them, and in asking permission there is hardship.",
+    "And Allah knows your outward and hidden conditions."
+   ],
+   "backTranslation": "But there is no blame on you that you enter, without asking permission, houses that are not set apart for the dwelling of particular people, but for whoever needs them to benefit from them, like the houses prepared as charity for the wayfarer on the roads of travellers and other facilities, so in them there are benefits and need for whoever enters them, and in asking permission there is hardship. And Allah knows your outward and hidden conditions.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:32",
+   "ar": "وزوِّجوا- أيها المؤمنون- مَن لا زوج له من الأحرار والحرائر والصالحين مِن عبيدكم وجواريكم، إن يكن الراغب في الزواج للعفة فقيرًا يغنه الله من واسع رزقه. والله واسع كثير الخير عظيم الفضل، عليم بأحوال عباده.",
+   "sentences": [
+    "Kuma ku aurar da – yã ku mũminai – wanda bã shi da miji kõ mãtã daga 'yantattu maza da mãtã, da sãlihai daga bãyinku maza da kuyanginku, idan mai son aure dõmin tsare mutunci ya kasance matalauci, Allah Zai wadãtar da shi daga wadatar arzikinSa.",
+    "Kuma Allah Mawadãci ne, mai yawan alheri, mai girman falala, Masani ne ga hãlin bãyinSa."
+   ],
+   "text": "Kuma ku aurar da – yã ku mũminai – wanda bã shi da miji kõ mãtã daga 'yantattu maza da mãtã, da sãlihai daga bãyinku maza da kuyanginku, idan mai son aure dõmin tsare mutunci ya kasance matalauci, Allah Zai wadãtar da shi daga wadatar arzikinSa. Kuma Allah Mawadãci ne, mai yawan alheri, mai girman falala, Masani ne ga hãlin bãyinSa.",
+   "backSentences": [
+    "And marry off – O believers – the one who has no spouse among the free men and women, and the righteous among your male servants and your slave women, if the one who wants to marry for chastity is poor, Allah will enrich him from His abundant provision.",
+    "And Allah is Self-Sufficient, abundant in good, great in bounty, Knowing of the condition of His servants."
+   ],
+   "backTranslation": "And marry off – O believers – the one who has no spouse among the free men and women, and the righteous among your male servants and your slave women, if the one who wants to marry for chastity is poor, Allah will enrich him from His abundant provision. And Allah is Self-Sufficient, abundant in good, great in bounty, Knowing of the condition of His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:24:34",
    "ar": "ولقد أنزلنا إليكم- أيها الناس- آيات القرآن دلالات واضحات على الحق، ومثلا من أخبار الأمم السابقة المؤمنين منهم والكافرين، وما جرى لهم وعليهم ما يكون مثلا وعبرة لكم، وموعظة يتعظ بها من يتقي الله ويَحْذَرُ عذابه.",
    "sentences": [
@@ -85,13 +404,13 @@
    "id": "quran:24:37",
    "ar": "رجال لا تشغلهم تجارة ولا بيع عن ذِكْرِ الله، وإقام الصلاة، وإيتاء الزكاة لمستحقيها، يخافون يوم القيامة الذي تتقلب فيه القلوب بين الرجاء في النجاة والخوف من الهلاك، وتتقلب فيه الأبصار تنظر إلى أي مصير تكون؟",
    "sentences": [
-    "Waɗansu maza, “wani fatauci bã ya shagaltar da su, kuma sayarwa bã ta shagaltar da su daga ambaton Allah, da tsai da salla da bãyar da zakka” [Sũrar An-Nur 24:37, ma'anar Alƙur'ãni ta Gummi] – ga mãsu cancanta – sunã tsõron Rãnar Ƙiyãma, wadda zukãta sunã jũyãwa a cikinta tsakanin fatan tsĩra da tsõron halaka, kuma gannai sunã jũyãwa a cikinta, sunã dũbãwa zuwa ga wane ƙarshe zai kasance?"
+    "Waɗansu maza, “wani fatauci bã ya shagaltar da su, kuma sayarwa bã ta shagaltar da su daga ambaton Allah, da tsai da salla da bãyar da zakka” [Sũrar An-Nur 24:37, ma'anar Alƙur'ãni ta Gummi] – ga mãsu cancanta – “sunã tsõron wani yini wanda zukãta sunã bibbirkita a cikinsa, da gannai” [Sũrar An-Nur 24:37, ma'anar Alƙur'ãni ta Gummi] – Rãnar Ƙiyãma, wadda zukãta ke jũyãwa a cikinta tsakanin fatan tsĩra da tsõron halaka, kuma gannai sunã jũyãwa a cikinta, sunã dũbãwa zuwa ga wane ƙarshe zai kasance?"
    ],
-   "text": "Waɗansu maza, “wani fatauci bã ya shagaltar da su, kuma sayarwa bã ta shagaltar da su daga ambaton Allah, da tsai da salla da bãyar da zakka” [Sũrar An-Nur 24:37, ma'anar Alƙur'ãni ta Gummi] – ga mãsu cancanta – sunã tsõron Rãnar Ƙiyãma, wadda zukãta sunã jũyãwa a cikinta tsakanin fatan tsĩra da tsõron halaka, kuma gannai sunã jũyãwa a cikinta, sunã dũbãwa zuwa ga wane ƙarshe zai kasance?",
+   "text": "Waɗansu maza, “wani fatauci bã ya shagaltar da su, kuma sayarwa bã ta shagaltar da su daga ambaton Allah, da tsai da salla da bãyar da zakka” [Sũrar An-Nur 24:37, ma'anar Alƙur'ãni ta Gummi] – ga mãsu cancanta – “sunã tsõron wani yini wanda zukãta sunã bibbirkita a cikinsa, da gannai” [Sũrar An-Nur 24:37, ma'anar Alƙur'ãni ta Gummi] – Rãnar Ƙiyãma, wadda zukãta ke jũyãwa a cikinta tsakanin fatan tsĩra da tsõron halaka, kuma gannai sunã jũyãwa a cikinta, sunã dũbãwa zuwa ga wane ƙarshe zai kasance?",
    "backSentences": [
-    "Some men, “whom neither trade distracts them, and selling does not distract them from the remembrance of Allah, and the establishing of prayer and giving of zakat” [Al-Nur 24:37, Gummi's translation of the meanings] – to those entitled – fear the Day of Resurrection, in which hearts turn about between hope of deliverance and fear of destruction, and eyes turn about in it, looking to what end it will be?"
+    "Some men, “whom neither trade distracts them, and selling does not distract them from the remembrance of Allah, and the establishing of prayer and giving of zakat” [Al-Nur 24:37, Gummi's translation of the meanings] – to those entitled – “they fear a day in which hearts are turned about, and eyes” [Al-Nur 24:37, Gummi's translation of the meanings] – the Day of Resurrection, in which hearts turn about between hope of deliverance and fear of destruction, and eyes turn about in it, looking to what end it will be?"
    ],
-   "backTranslation": "Some men, “whom neither trade distracts them, and selling does not distract them from the remembrance of Allah, and the establishing of prayer and giving of zakat” [Al-Nur 24:37, Gummi's translation of the meanings] – to those entitled – fear the Day of Resurrection, in which hearts turn about between hope of deliverance and fear of destruction, and eyes turn about in it, looking to what end it will be?",
+   "backTranslation": "Some men, “whom neither trade distracts them, and selling does not distract them from the remembrance of Allah, and the establishing of prayer and giving of zakat” [Al-Nur 24:37, Gummi's translation of the meanings] – to those entitled – “they fear a day in which hearts are turned about, and eyes” [Al-Nur 24:37, Gummi's translation of the meanings] – the Day of Resurrection, in which hearts turn about between hope of deliverance and fear of destruction, and eyes turn about in it, looking to what end it will be?",
    "glossaryTerms": [
     "m.allah",
     "m.qiyamah",
@@ -108,6 +427,17 @@
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "wani fatauci bã ya shagaltar da su, kuma sayarwa bã ta shagaltar da su daga ambaton Allah, da tsai da salla da bãyar da zakka",
      "ar": "لَّا تُلْهِيهِمْ تِجَارَةٌ وَلَا بَيْعٌ عَن ذِكْرِ اللَّهِ وَإِقَامِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "24:37",
+     "sura": 24,
+     "aya": 37,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sunã tsõron wani yini wanda zukãta sunã bibbirkita a cikinsa, da gannai",
+     "ar": "يَخَافُونَ يَوْمًا تَتَقَلَّبُ فِيهِ الْقُلُوبُ وَالْأَبْصَارُ",
      "span": true
     }
    ],
