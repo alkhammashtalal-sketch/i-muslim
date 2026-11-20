@@ -681,6 +681,8 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
 
   // 8. A new model call (reply 0037 §5): the global monthly budget in dollars, then 6 a minute and 60 a day per device
   // (limits.ts). Only the generated answer stops; the cache, the FAQ, referrals and apologies above keep working.
+  // «اسأل» is not part of the any-language layer's lifetime $35 (add-on 0072-add211 §2; anylang/spend.ts): its calls are
+  // never counted in that total nor refused by it, only by this $50 monthly budget.
   const refused = understood ? null : await refuse()
   if (refused) return error(lang, refused)
 

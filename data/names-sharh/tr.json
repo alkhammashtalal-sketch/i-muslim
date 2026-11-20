@@ -5788,9 +5788,25 @@
      "tr": "Yüce Allah fazlı geniş ve sıfatları büyük olandır; sizin gizlilerinizi ve niyetlerinizi bilir."
     },
     "easy.0": {
-     "tr": "Al-Wāsiʿ: O'nun sıfatları geniştir; hiç kimse O'na olan övgüyü sayamaz.",
+     "tr": "Al-Wāsiʿ: O'nun sıfatları o kadar geniştir ki, hadisin sözleriyle, «Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Al-Wāsiʿ, sıfatları ve vasıfları ve bunlarla ilgili olanlar o kadar geniş olan Zât'tır ki hiç kimse O'nu övmeyi sayamaz"
+      "tr": "Al-Wāsiʿ, sıfatları ve vasıfları ve bunlarla ilgili olanlar o kadar geniş olan Zât'tır ki, hadisin sözleriyle, «Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim",
+        "source": "hadith:3566",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.1": {

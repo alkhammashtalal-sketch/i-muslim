@@ -93,5 +93,15 @@ export function checkItem(out: unknown, opts: { src: string; english?: string; s
   return null
 }
 
+/** FNV-1a, 32 bits, over the UTF-16 code units (scripts/anylang/rich-build.mjs fnv: the same). */
+export function fnv(s: string): string {
+  let h = 0x811c9dc5
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i)
+    h = Math.imul(h, 0x01000193) >>> 0
+  }
+  return h.toString(16).padStart(8, '0')
+}
+
 /** The mean of a list (0 when empty). */
 export const mean = (xs: readonly number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0)
