@@ -23175,11 +23175,11 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "Ve O, «Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder».",
+          "tr": "Ve O, «Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten» hayâ eder.",
           "quotes": [
             {
               "kind": "human",
-              "text": "Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder",
+              "text": "Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten",
               "source": "hadith:5499",
               "translator": "HadeethEnc"
             }
@@ -23205,12 +23205,20 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "And He: «when a servant opens his hands to Him in prayer, He is shy to turn those hands back empty».",
+          "reviewer": "claude-opus-5-5, Opus review and rewrite (decision 190), 2026-11-20",
+          "back": "And He «when a servant opens his hands to Him in prayer, of turning those hands back empty» is shy.",
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item: the span already says «hayâ eder»: «uzatandan hayâ eder» after it said it twice | basis: as the item («ellerini … uzatandan» around the span removed)"
+            "note": "item: decision 190: the run now leaves «خائبتين» outside it, so «ويستحي ممن مدّ … خائبتين» is ours and the checker's proportion fails with only «Ve O,» outside the span; the span ends before «hayâ eder», which becomes ours for «يستحي». «el açıp» (HadeethEnc) says «ممن مدّ يديه», «boş çevirmekten» says «أن يردّهما» and the scholar's «خائبتين» (synonym of the hadith's «صفرا»), so nothing is said twice. Was: «Ve O, «Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder».» | before: item: the span already says «hayâ eder»: «uzatandan hayâ eder» after it said it twice | basis: as the item («ellerini … uzatandan» around the span removed)"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169, decision 190)",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Human span is letter for letter HadeethEnc 5499 tr («Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten»); ours is «Ve O,» and «hayâ eder» (يستحي); the span says ممن مدّ يديه / أن يردّهما / and the empty state (boş) once, so «خائبتين» (synonym of «صفرا») is not said twice; grammatical."
           }
         },
         {
