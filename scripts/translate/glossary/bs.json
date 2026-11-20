@@ -1410,9 +1410,10 @@
     "قتادة بن ملحان"
    ],
    "translit": "Qatādah",
-   "render": "Qatadah",
+   "render": "Katade",
    "back": "Qatadah",
-   "how": "transliteration"
+   "how": "transliteration",
+   "note": "Qatādah ibn Milḥān, a Companion (the grade/takhrij lines); its Arabic «قتادة» is also name.qatadahtabii's, and the person check reads both by that word, so the two share one rendering: «Katade», the usual Bosnian form (the Opus review of the Bosnian names sharh, 2026-11-20; it was «Qatadah», which no Bosnian data shows)"
   },
   "name.rabiah": {
    "ar": "ربيعة بن عامر",
@@ -2086,6 +2087,167 @@
    "how": "transliteration",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "Ikrima",
+   "back": "Ikrimah",
+   "how": "transliteration"
+  },
+  "name.alibiabitalha": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "Alija b. Ebi Talha",
+   "back": "Ali ibn Abi Talhah",
+   "how": "transliteration"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "arForms": [
+    "إبراهيم عليه السلام"
+   ],
+   "translit": "Ibrāhīm",
+   "render": "Ibrahim",
+   "back": "Ibrahim",
+   "how": "transliteration"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Adem",
+   "back": "Adam",
+   "how": "transliteration"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Jakub",
+   "back": "Jacob",
+   "how": "transliteration"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "Ismail",
+   "back": "Ismail",
+   "how": "transliteration"
+  },
+  "name.wahb": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Vehb b. Munebbih",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Mudžahid",
+   "back": "Mujahid",
+   "how": "transliteration"
+  },
+  "name.qatadahtabii": {
+   "ar": "قتادة",
+   "translit": "Qatādah",
+   "render": "Katade",
+   "back": "Qatadah (ibn Di'amah)",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "Qatādah ibn Diʿāmah as-Sadūsī, the tābiʿī of the tafsir: every «قتادة» of the names cards (55.meaning.2 with Mujāhid, 61.deep.1, 63.easy.2 and 70.meaning.2 in Ibn Kathir); not name.qatadah (Qatādah ibn Milḥān, a Companion); one Arabic word, so one rendering with it, «Katade», the usual Bosnian form beside «Mudžahid» (the Opus review of the Bosnian names sharh, 2026-11-20)"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "aḍ-Ḍaḥḥāk",
+   "render": "Ed-Dahhak",
+   "back": "ad-Dahhak",
+   "how": "transliteration"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zejd",
+   "back": "Ibn Zayd",
+   "how": "transliteration"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "Ata",
+   "back": "Ata",
+   "how": "transliteration"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "Atijje",
+   "back": "Atiyya",
+   "how": "transliteration"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Matar el-Verrak",
+   "back": "Matar al-Warraq",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "the Opus review of the Bosnian names sharh (names-sharh-bs-1.3-0072, 2026-11-20): a person the names cards name (70.meaning.2; the checker reads `ar`); the draft wrote «Mutarr al-Warraq», but the man is مطر الوراق, Matar al-Warraq (as the reviewed tl and az write him, name.matarwarraq); «el-Verrak» the usual Bosnian form of the nisba"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Seid b. Džubejr",
+   "back": "Said ibn Jubayr",
+   "how": "transliteration"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "es-Suddi",
+   "back": "as-Suddi",
+   "how": "transliteration"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Zekerija",
+   "back": "Zakariyya",
+   "how": "transliteration"
+  },
+  "name.aamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "El-E'meš",
+   "back": "al-A'mash",
+   "how": "transliteration"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Šekik",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "Shaqīq ibn Salamah: the Opus review of the Bosnian names sharh (2026-11-20, 89.deep.2): Shaqīq ibn Salamah is the man known as Abū Wāʾil (one man, شقيق أبو وائل); the card's Arabic, from Ibn Kathir, reads «عن شقيق عن أبي وائل», and the translation follows the Arabic as the card gives it (as en, de, ru, tr, az, tl), not correcting the scholar's text; raised for Talal"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "Ebu Vail",
+   "back": "Abu Wa'il",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "Abū Wāʾil: the Opus review of the Bosnian names sharh (2026-11-20, 89.deep.2): Shaqīq ibn Salamah is the man known as Abū Wāʾil (one man, شقيق أبو وائل); the card's Arabic, from Ibn Kathir, reads «عن شقيق عن أبي وائل», and the translation follows the Arabic as the card gives it (as en, de, ru, tr, az, tl), not correcting the scholar's text; raised for Talal"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ibn Usejmin",
+   "back": "Ibn Uthaymeen",
+   "how": "transliteration"
   }
  },
  "templates": {

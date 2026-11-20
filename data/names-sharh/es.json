@@ -3894,7 +3894,7 @@
    }
   },
   "52": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Fattāh: Aquel que juzga entre Sus siervos con Sus normas religiosas, Sus decretos del destino y Sus decretos de retribución, que con Su sutil bondad abrió la perspicacia de los veraces, y abrió"
@@ -3923,28 +3923,6 @@
      "tr": "Y abre los corazones para conocerLo y amarLo, y abre a Sus siervos las puertas de la misericordia y el sustento.",
      "basis": {
       "tr": "sus corazones para conocerLo, amarLo y volverse a Él, y abrió a Sus siervos las puertas de la misericordia y los sustentos variados"
-     }
-    },
-    "easy.2": {
-     "tr": "«Nada ni nadie puede impedir que una misericordia de Dios alcance a la gente».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Nada ni nadie puede impedir que una misericordia de Dios alcance a la gente",
-       "source": "quran:35:2",
-       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
-      }
-     ],
-     "basis": {
-      "tr": "Dijo el Altísimo: «Nada ni nadie puede impedir que una misericordia de Dios alcance a la gente»",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "Nada ni nadie puede impedir que una misericordia de Dios alcance a la gente",
-        "source": "quran:35:2",
-        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
-       }
-      ]
      }
     },
     "deep.1": {

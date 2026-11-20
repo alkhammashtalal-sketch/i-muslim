@@ -7536,9 +7536,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "They will know on that day «that it is Allah who is the perfect in justice», who makes clear to them the realities of the punishment He used to promise them in the world"
+          "status": "draft",
+          "reviewer": null,
+          "back": "They will know on that day «that it is Allah who is the perfect in justice», who makes clear to them the realities of the punishment He used to promise them in the world",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, independent review (en, decision 188), 2026-11-20",
+            "reason": "item: Sahih International's 24:25 «that it is Allah who is the perfect in justice» renders «الحق المبين» as one phrase and does not say «الحق» (the Truth) of this run of at-Tabari («أن الله هو الحق»): «perfect» stands for «المبين», which he does not say here (he puts «الذي يبين لهم» in its place and goes on with it), and «justice» is not «the Truth» whose clearing up the sentence goes on to describe (as Basmeih's «Maha Adil», ms 26; decision 152); no shorter span of 24:25 says «الحق» without it, and Sahih International is the app's English (CLAUDE.md §4); an ayah run has no fallback (as ru, de, ms, pt, az, tr 26; decision 188)"
+          }
         },
         {
           "id": "name-26.meaning.2",
@@ -7600,9 +7605,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "Al-Mubīn is the clear Truth; on the Day of Resurrection He shows people the reality of what He promised them."
+          "status": "draft",
+          "reviewer": null,
+          "back": "Al-Mubīn is the clear Truth; on the Day of Resurrection He shows people the reality of what He promised them.",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, independent review (en, decision 188), 2026-11-20",
+            "reason": "basis: at-Tabari's «أن الله هو الحق الذي يبين لهم» in Sahih International's 24:25 span «that it is Allah who is the perfect in justice», which does not say «الحق» and carries «perfect» for «المبين», a word his run does not say; no shorter span says «الحق» (decision 152), so the quote beside the plain sentence fails, and with it the item (as ru, de, ms, pt, az, tr 26; decision 188)"
+          }
         },
         {
           "id": "name-26.easy.1",
@@ -14359,9 +14369,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "«Whatever Allah grants to people of mercy - none can withhold it»."
+          "status": "draft",
+          "reviewer": null,
+          "back": "«Whatever Allah grants to people of mercy - none can withhold it».",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 195 sweep (card 52, 35:2), 2026-11-20",
+            "reason": "item and basis (decision 195): Sahih International's 35:2 «Whatever Allah grants to people of mercy» renders «يفتح» (opens) «grants», and the opening is the very attribute this card's plain sentence and its basis show by this ayah, so the run loses what card 52 quotes it for; no span of 35:2 in this translation says «يفتح»; an ayah run has no fallback"
+          }
         },
         {
           "id": "name-52.deep.1",

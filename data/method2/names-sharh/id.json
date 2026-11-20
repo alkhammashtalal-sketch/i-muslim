@@ -7498,11 +7498,11 @@
           "book": "جامع البيان عن تأويل آي القرآن",
           "ref": "",
           "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya25.html",
-          "tr": "Pada hari itu mereka mengetahui «bahwa Allah Mahabenar, Maha Menjelaskan», yang menjelaskan kepada mereka hakikat azab yang dahulu Dia janjikan kepada mereka di dunia",
+          "tr": "Pada hari itu mereka mengetahui «bahwa Allah Mahabenar», yang menjelaskan kepada mereka hakikat azab yang dahulu Dia janjikan kepada mereka di dunia",
           "quotes": [
             {
               "kind": "human",
-              "text": "bahwa Allah Mahabenar, Maha Menjelaskan",
+              "text": "bahwa Allah Mahabenar",
               "source": "quran:24:25",
               "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
               "span": true
@@ -7512,8 +7512,13 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "On that day they know «that Allah is the Truth, the One who makes clear», who makes clear to them the reality of the punishment He used to promise them in the world"
+          "reviewer": "claude-opus-5-5, independent review (id, decision 188), 2026-11-20",
+          "back": "On that day they know «that Allah is the Truth», who makes clear to them the reality of the punishment He used to promise them in the world",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: the 24:25 span «bahwa Allah Mahabenar, Maha Menjelaskan» carried «Maha Menjelaskan» (المبين), which this run of at-Tabari («أن الله هو الحق») does not say: he puts «الذي يبين لهم» in its place and goes on with it; cut to «bahwa Allah Mahabenar», a verbatim span of the Ministry's 24:25 ending at its comma, which says «الحق» alone (decision 188, as ru, de, ms, pt, az, tr 26 failed for want of such a span)"
+          }
         },
         {
           "id": "name-26.meaning.2",
@@ -7560,24 +7565,29 @@
             "book": "جامع البيان عن تأويل آي القرآن",
             "ref": "",
             "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya25.html",
-            "tr": "«bahwa Allah Mahabenar, Maha Menjelaskan», yang menjelaskan kepada mereka hakikat azab yang dahulu Dia janjikan kepada mereka di dunia",
+            "tr": "«bahwa Allah Mahabenar», yang menjelaskan kepada mereka hakikat azab yang dahulu Dia janjikan kepada mereka di dunia",
             "quotes": [
               {
                 "kind": "human",
-                "text": "bahwa Allah Mahabenar, Maha Menjelaskan",
+                "text": "bahwa Allah Mahabenar",
                 "source": "quran:24:25",
                 "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
                 "span": true
               }
             ],
-            "back": "«that Allah is the Truth, the One who makes clear», who makes clear to them the reality of the punishment He used to promise them in the world"
+            "back": "«that Allah is the Truth», who makes clear to them the reality of the punishment He used to promise them in the world"
           },
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "Al-Mubīn is the evident truth; on the Day of Resurrection He shows people the reality of what He promised them."
+          "reviewer": "claude-opus-5-5, independent review (id, decision 188), 2026-11-20",
+          "back": "Al-Mubīn is the evident truth; on the Day of Resurrection He shows people the reality of what He promised them.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "basis: the 24:25 span «bahwa Allah Mahabenar, Maha Menjelaskan» carried «Maha Menjelaskan» (المبين), which at-Tabari's «أن الله هو الحق الذي يبين لهم» does not say; cut to «bahwa Allah Mahabenar», a verbatim span ending at the Ministry's comma, which says «الحق» alone (decision 188)"
+          }
         },
         {
           "id": "name-26.easy.1",
@@ -14350,9 +14360,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "«Whatever of Allah’s mercy is bestowed on people, none can withhold it»."
+          "status": "draft",
+          "reviewer": null,
+          "back": "«Whatever of Allah’s mercy is bestowed on people, none can withhold it».",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 195 sweep (card 52, 35:2), 2026-11-20",
+            "reason": "item and basis (decision 195): the Ministry's 35:2 «rahmat Allah yang dianugerahkan kepada manusia» renders «يفتح» (opens) «dianugerahkan» (bestowed), and the opening is the very attribute this card's plain sentence and its basis show by this ayah, so the run loses what card 52 quotes it for; no span of 35:2 in this translation says «يفتح»; an ayah run has no fallback"
+          }
         },
         {
           "id": "name-52.deep.1",
