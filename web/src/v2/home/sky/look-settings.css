@@ -43,7 +43,19 @@
 .v2-look-default {
   font-size: 0.75rem;
   line-height: 1.4;
+  text-align: center;
   color: var(--muted);
+}
+/* the largest text (200 %): two previews to a row, so a one-word «الافتراضي» (it «Predefinito», ru «По умолчанию»,
+ * tr «Varsayılan») stays inside its look (add-on 0072-add230 §1). 16 rem is wider than the sheet on a phone at the
+ * default and «كبير» sizes, so they keep three to a row. */
+[data-testid='home-look-settings'] .v2-set-group {
+  container-type: inline-size;
+}
+@container (max-width: 16rem) {
+  .v2-looks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* «رمز القبلة» (Talal's consolidated decision 1.2): two choices on the compass looks, each over a small lapis tile with
