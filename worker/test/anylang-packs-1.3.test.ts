@@ -18,7 +18,8 @@ import { handleAnylang } from '../src/anylang/routes'
 import { chunksOf, PACK_FORMAT, richMasked, sealPack, SHORT_ITEMS, type ShortItem } from '../src/anylang/pack'
 import { contentUnit, handleWarm, meteredDb, sacredFree, uiUnit, warmCaller, warmReport, type Meter } from '../src/anylang/warm'
 import { record, warmRefusal, WARM_SCOPE } from '../src/anylang/spend'
-import { UI_PARTS, UI_VERSION } from '../src/anylang/ui'
+import { UI_PARTS, UI_ROWS, UI_VERSION } from '../src/anylang/ui'
+import { maskArabic, unmaskArabic } from '../src/anylang/text'
 import type { Reader, Run } from '../src/anylang/rich'
 import { applyPack, fetchPack, fetchWorld, parsePack, RECHECK_MS, type LangPack } from '../../web/src/anylang/pack-client'
 import { keptPack, packRich, packSalaf } from '../../web/src/anylang/pack-store'
@@ -276,6 +277,58 @@ describe('the warm-up’s units (warm.ts): resumable, idempotent', () => {
 })
 
 describe('never an ayah’s or a hadith’s own text to a model (CLAUDE.md §1, §4)', () => {
+  // an interface string with a narration's words in Arabic (web/src/lessons/tr/source.json#afd856c1), decision 114
+  const AR = /\p{Script=Arabic}/u
+  const AFD = UI_ROWS.findIndex((r) => r.k === 'afd856c1')
+  it('maskArabic: every Arabic-script segment a slot, put back verbatim; a slot lost or doubled is refused', () => {
+    expect(UI_ROWS[AFD].en).toContain('«العلي العظيم»')
+    const m = maskArabic(UI_ROWS[AFD].en)
+    expect(m).toEqual({ masked: 'Some narrations add: «{AR1}».', segs: ['العلي العظيم'] })
+    expect(maskArabic('Type a root in Arabic letters, e.g. ر ح م').segs).toEqual(['ر ح م'])
+    expect(maskArabic('the Prophet ﷺ and {topic}, then «عربي» or {code}')).toEqual({ masked: 'the Prophet {AR1} and {topic}, then «{AR2}» or {code}', segs: ['ﷺ', 'عربي'] })
+    expect(unmaskArabic('X «{AR1}».', m.segs)).toBe('X «العلي العظيم».')
+    expect(unmaskArabic('X «».', m.segs)).toBeNull()
+    expect(unmaskArabic('X «{AR1}» {AR1}.', m.segs)).toBeNull()
+    expect(unmaskArabic('X «{AR1}» {AR2}.', m.segs)).toBeNull()
+    // every interface string with Arabic in it has no Arabic left once masked
+    for (const r of UI_ROWS.filter((x) => AR.test(x.en))) expect(maskArabic(r.en).masked, r.k).not.toMatch(AR)
+  })
+  it('the interface part with afd856c1 (the warm-up and the parts route share makePart): its Arabic reaches no model, and comes back intact', async () => {
+    const { env, db, prompts } = envFor()
+    const part = Math.floor(AFD / cfg.uiPartSize)
+    const u = await uiUnit(env, LANG, part, warmCaller(env, spentRun()))
+    expect(u).toMatchObject({ did: 'ui', part, made: 1 })
+    expect(prompts.length).toBeGreaterThan(0)
+    for (const p of prompts) expect(p.text).not.toMatch(AR)
+    // the translate prompt carried the slot in its place
+    expect(prompts.some((p) => p.text.includes('Some narrations add: «{AR1}».'))).toBe(true)
+    const row = db.prepare('SELECT strings FROM anylang_ui WHERE lang = ? AND version = ? AND part = ?').get(LANG, UI_VERSION, part) as { strings: string }
+    const got = (JSON.parse(row.strings) as Record<string, Record<string, string>>)['web/src/lessons/tr/source.json']['afd856c1']
+    expect(got).toBe('emoS snoitarran dda: «العلي العظيم».')
+  })
+  it('a translation that loses the Arabic slot is left out (the English stays), never shown without it', async () => {
+    const { env, db } = envFor()
+    const part = Math.floor(AFD / cfg.uiPartSize)
+    const ai = env.AI as unknown as { run: (m: string, i: Record<string, unknown>) => Promise<unknown> }
+    const run = ai.run
+    // the translator drops {AR1} from every item that has it, both rounds
+    ai.run = async (m, i) => {
+      const r = (await run(m, i)) as { choices?: { message: { content: string } }[] }
+      if (r.choices) r.choices[0].message.content = r.choices[0].message.content.replace(/\{AR\d+\}/g, '')
+      return r
+    }
+    expect(await uiUnit(env, LANG, part, warmCaller(env, spentRun()))).toMatchObject({ did: 'ui', made: 1 })
+    const row = db.prepare('SELECT strings FROM anylang_ui WHERE lang = ? AND part = ?').get(LANG, part) as { strings: string }
+    expect((JSON.parse(row.strings) as Record<string, Record<string, string>>)['web/src/lessons/tr/source.json']?.['afd856c1']).toBeUndefined()
+  })
+  it('the probe’s door (local preview only) refuses an interface item with Arabic in it', async () => {
+    const { env, prompts } = envFor()
+    const penv = { ...env, ANYLANG_PROBE: 'on', ANYLANG_PROBE_TOKEN: 'p'.repeat(16) } as unknown as Env
+    const req = new Request('https://x/api/anylang/probe', { method: 'POST', headers: { 'x-probe-token': 'p'.repeat(16) }, body: JSON.stringify({ task: 'translate-ui', target: { code: LANG, english: 'X', script: 'Latn' }, items: [UI_ROWS[AFD].en] }) })
+    const r = await handleAnylang(req, penv, new URL(req.url))
+    expect(r?.status).toBe(400)
+    expect(prompts).toHaveLength(0)
+  })
   it('sacredFree: an ayah’s brackets, or a run’s words left in the text, stop it before any call', () => {
     expect(sacredFree('قال {Q1} أي العبادة', [{ t: 'وما خلقت الجن' }])).toBe(true)
     expect(sacredFree('قال ﴿وما خلقت الجن﴾', [])).toBe(false)

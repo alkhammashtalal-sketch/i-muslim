@@ -11,7 +11,7 @@ import type { Usage } from '../llm'
 import { runModel } from './models'
 import { BASE_TERMS, backMessages, glossaryMessages, itemsOf, sameLang, translateContentMessages, translateUiMessages, type GlossaryTerm, type Target } from './prompts'
 import { record } from './spend'
-import { checkItem, chrf } from './text'
+import { checkItem, chrf, maskArabic, unmaskArabic } from './text'
 
 /** The glossary's terms whose form must appear wherever the English names them (names, not common words). */
 const STRICT = new Set(['Allah', 'Quran', 'hadith', 'Sunnah', 'Islam', 'Muslim', 'zakah', 'Hajj', 'tafsir', 'fatwa'])
@@ -37,7 +37,12 @@ const caller = (env: Env): Call => async (model, messages) => {
 
 /** Translate and review a list: `srcs` the text given to the model (English for the interface, Arabic for content),
  *  `refs` the English each must mean (the source itself for the interface; the reviewed English, or null, for content). */
-export async function translateReviewed(env: Env, t: Target, kind: 'ui' | 'content', srcs: readonly string[], refs: readonly (string | null)[], glossary: readonly GlossaryTerm[], call: Call = caller(env)): Promise<Reviewed> {
+export async function translateReviewed(env: Env, t: Target, kind: 'ui' | 'content', srcIn: readonly string[], refIn: readonly (string | null)[], glossary: readonly GlossaryTerm[], call: Call = caller(env)): Promise<Reviewed> {
+  // An interface string's Arabic (a narration's words, ﷺ, a name) never reaches either model: it is a slot {ARn} in the
+  // source, the reference and the translation the reviewer reads, and goes back verbatim at the end (text.ts maskArabic).
+  const masks = kind === 'ui' ? srcIn.map(maskArabic) : null
+  const srcs = masks ? masks.map((m) => m.masked) : srcIn
+  const refs = masks ? refIn.map((r) => (r === null ? null : maskArabic(r).masked)) : refIn
   const out: (string | null)[] = srcs.map(() => null)
   const back: (string | null)[] = srcs.map(() => null)
   const score: (number | null)[] = srcs.map(() => null)
@@ -93,6 +98,17 @@ export async function translateReviewed(env: Env, t: Target, kind: 'ui' | 'conte
     })
     todo = todo.filter((i) => !passed.has(i))
   }
+  if (masks)
+    out.forEach((o, i) => {
+      if (o === null || !masks[i].segs.length) return
+      const whole = unmaskArabic(o, masks[i].segs)
+      // a slot lost or doubled: the string is left out (the English stays), never shown without its Arabic
+      if (whole === null) {
+        out[i] = null
+        back[i] = null
+        score[i] = null
+      } else out[i] = whole
+    })
   return { out, back, score, ident, retried, usage, calls, failed: out.some(Boolean) ? null : failed }
 }
 
