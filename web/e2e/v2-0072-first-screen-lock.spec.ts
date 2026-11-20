@@ -4,7 +4,8 @@ import { expect, test, type Page } from '@playwright/test'
 
 // The visual lock of the first thing the reader sees (add-on 0072-add28 §4, 0072-add29 §5; CLAUDE.md §8): the welcome
 // page, its language picker, and the first screen of «يومك» down to the blue date card, at the two phone sizes, against
-// reference images taken from build 17 (1071514), the build Talal approved. The run fails when one of them changes by
+// reference images taken from build 17 (1071514), the build Talal approved; since decision 260(أ) the first screen of
+// «يومك» ends at the foot of «السماء», the default top (its four references in first-screen-lock.json «home-1.3»). The run fails when one of them changes by
 // more than a small amount. The references in e2e/v2-0072-first-screen-lock.spec.ts-snapshots/ change only with an
 // approval line from the coordinator in relay, named in e2e/first-screen-lock.json (worker/test/first-screen-lock.test.ts
 // checks their hashes against it).
@@ -31,6 +32,21 @@ async function quiet(page: Page, seen: boolean) {
   else await page.addInitScript(() => localStorage.removeItem('muslim.welcome.v1'))
 }
 
+/** The top of «يومك» drawn, the end of its first screen: «السماء», the default look since add-on 0072-add220 §4, with the
+ *  dates in its sky (the blue date card is hidden under it, decision 257(ب)); its four references taken again under
+ *  decision 260(أ) (first-screen-lock.json «home-1.3»). Under «الأصلي» the blue date card stays the end. */
+async function topOf(page: Page) {
+  const sky = page.locator('[data-testid=sky-full]')
+  await sky.waitFor({ timeout: 15000 })
+  await page.waitForFunction(() => {
+    const c = document.querySelector<HTMLCanvasElement>('.sf-base')
+    return !!c && c.width > 200 && !document.querySelector('.sf-wait')
+  }, null, { timeout: 30000 })
+  await page.evaluate(() => document.fonts.ready)
+  await expect(page.locator('.day-date')).toBeHidden()
+  return sky
+}
+
 for (const [name, width, height, scale] of SIZES)
   test.describe(`the first screens on ${name}`, () => {
     test.use({ viewport: { width, height }, deviceScaleFactor: scale, storageState: { cookies: [], origins: [] } })
@@ -55,14 +71,14 @@ for (const [name, width, height, scale] of SIZES)
     })
 
     // Add-on 0072-add177 §0 (Talal, 15 November 20:44; the approval line in e2e/first-screen-lock.json, «قرار طلال 15/11
-    // 20:44 (0072-add177 §٠)»): every card of «يومك» folded. Above the blue date card nothing changes: the region is
-    // compared pixel by pixel with build 17's reference (the count of differing pixels, written to the run, at most the
-    // lock's own tolerance); the cards under it are the new reference, scrolled to the date card's foot.
-    test('«يومك» under the date card with every card folded, and above it build 17’s pixels (add177 §0)', async ({ page }) => {
+    // 20:44 (0072-add177 §٠)»): every card of «يومك» folded. Above the top's foot nothing changes: the region is compared
+    // pixel by pixel with the approved «today» reference (build 17's until decision 260(أ), the sky's since: the count
+    // of differing pixels, written to the run, at most the lock's own tolerance); the cards under it are the next
+    // reference, scrolled to the top's foot.
+    test('«يومك» under its top with every card folded, and above it the approved first screen’s pixels (add177 §0, decision 260(أ))', async ({ page }) => {
       await quiet(page, true)
       await page.goto('/?lang=ar')
-      const date = page.locator('.day-date')
-      await date.waitFor({ timeout: 15000 })
+      const date = await topOf(page)
       await page.clock.runFor(1500)
       const box = (await date.boundingBox())!
       const h = Math.min(height, Math.ceil(box.y + box.height))
@@ -85,13 +101,13 @@ for (const [name, width, height, scale] of SIZES)
         return { diff: d, total: p.length / 4, same: x.naturalWidth === y.naturalWidth && x.naturalHeight === y.naturalHeight }
       }, [`data:image/png;base64,${ref.toString('base64')}`, `data:image/png;base64,${shot.toString('base64')}`] as const)
       expect(same).toBe(true)
-      test.info().annotations.push({ type: 'pixels above the date card that differ from build 17', description: `${diff} of ${total}` })
-      console.log(`${name}: pixels above the date card that differ from build 17: ${diff} of ${total}`)
+      test.info().annotations.push({ type: 'pixels above the top’s foot that differ from the approved reference', description: `${diff} of ${total}` })
+      console.log(`${name}: pixels above the top's foot that differ from the approved reference: ${diff} of ${total}`)
       expect(diff / total).toBeLessThanOrEqual(DIFF.maxDiffPixelRatio)
       // the cards: each a folded line, none opened
       await expect(page.locator('.yd-body')).toHaveCount(0)
       await page.evaluate((y) => {
-        const s = document.querySelector('.day-date')!.closest('.scroll') as HTMLElement | null
+        const s = document.querySelector('[data-testid=sky-full]')!.closest('.scroll') as HTMLElement | null
         if (s) s.scrollTop += y
         else window.scrollBy(0, y)
       }, Math.floor(box.y + box.height))
@@ -99,11 +115,10 @@ for (const [name, width, height, scale] of SIZES)
       await expect(page).toHaveScreenshot(`today-cards-${name}.png`, DIFF)
     })
 
-    test('the first screen of «يومك» down to the blue date card, as in build 17', async ({ page }) => {
+    test('the first screen of «يومك» down to its top’s foot, as approved (build 17, then «السماء» by decision 260(أ))', async ({ page }) => {
       await quiet(page, true)
       await page.goto('/?lang=ar')
-      const date = page.locator('.day-date')
-      await date.waitFor({ timeout: 15000 })
+      const date = await topOf(page)
       await page.clock.runFor(1500)
       const box = (await date.boundingBox())!
       await expect(page).toHaveScreenshot(`today-${name}.png`, { ...DIFF, clip: { x: 0, y: 0, width, height: Math.min(height, Math.ceil(box.y + box.height)) } })

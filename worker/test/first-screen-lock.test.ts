@@ -19,6 +19,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   files: Record<string, string>
   add177?: { approval: string; relay: string; date: string; files: string[]; above: string }
   add179?: { approval: string; relay: string; date: string; words: string; files: string[]; above: string }
+  'home-1.3'?: { approval: string; date: string; relay: string[]; words: { date: string; words: string }[]; canvas: string; from: string; files: Record<string, string>; above: string }
 }
 
 describe('the first screens are locked to their approved references', () => {
@@ -61,6 +62,27 @@ describe('the first screens are locked to their approved references', () => {
     expect(LOCK.add179?.words).toMatch(/شاركهم الأجر/)
     expect(LOCK.add179?.files.sort()).toEqual(['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png'])
     expect(LOCK.add179?.above).toMatch(/0 of 267,520 pixels \(16 Pro Max\) and 0 of 211,125 \(SE\)/)
+  })
+  // Decision 260(أ) (Talal's approval of the new home, add-on 0072-add220 §0, 20 November 17:47, and his «نفذ», add-on
+  // 0072-add223, 18:14): «السماء» the default top, the four «يومك» references taken again; the welcome and the language
+  // picker untouched.
+  it('the new home (decision 260(أ)): the four «يومك» references under Talal’s words of 17:47 and 18:14, the welcome and language unchanged', () => {
+    const h = LOCK['home-1.3']!
+    expect(h.relay).toEqual(['relay/w1/0072-add220.md §0', 'relay/w1/0072-add223.md §0', 'relay/w1/0072-review-queue/decisions-1.3.md 260(أ)'])
+    expect(h.words).toEqual([
+      { date: '2026-11-20T17:47+03:00', words: 'صراحة بالنسبة لي أنا موافق' },
+      { date: '2026-11-20T18:14+03:00', words: 'نفذ' },
+    ])
+    expect(h.canvas).toBe('https://claude.ai/artifact/MmpPpPFMNRpHEGTSn9hKVV')
+    expect(h.from).toMatch(/^[0-9a-f]{7,}$/)
+    expect(h.date).toMatch(/^2026-11-2\dT\d\d:\d\d\+03:00$/)
+    expect(Object.keys(h.files).sort()).toEqual(['today-16promax-mobile-darwin.png', 'today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png', 'today-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(h.files)) expect(LOCK.files[f], f).toBe(hash)
+    // the welcome and the language picker: build 17's, untouched
+    expect(LOCK.files['welcome-16promax-mobile-darwin.png']).toBe('511a2ed6b6f5a6c397de809492c58e97c2b51709574f082f611dcd4f445d2d37')
+    expect(LOCK.files['welcome-se-mobile-darwin.png']).toBe('5ec61f3d8c5d4f9314f1917e31413ab83887491661a3d92e04bc7f2ae7d68e86')
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
   })
   it('the eight references (three screens of build 17 and the folded cards, two phones) are there, each with the hash the record approves', () => {
     const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.png')).sort()
