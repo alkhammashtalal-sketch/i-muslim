@@ -2793,5 +2793,42 @@
     "back": "the Glorified, the Exalted"
    }
   }
+ },
+ "namesSharh": {
+  "about": "The fixed formulas of the full explanation of the Names in Somali (data/method2/names-sharh/so.json), each in HadeethEnc Somali's own human wording, because the human source comes first (CLAUDE.md §1, rule 1; decisions-1.3 #227(ج)). «render» is the form written outside « » quotes; a quote keeps its source's wording. «forms» are HadeethEnc's other spellings of the same formula. «hadeethenc» counts the occurrences in data/raw/hadeethenc-dl/so/so.csv (v1.19.0: title, hadith_text, explanation, benefits).",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "ns.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "naxariis iyo nabadi korkiisa ha ahaatee",
+    "forms": [
+     "naxariis iyo nabadi korkiisa ha ahaate"
+    ],
+    "back": "(peace and blessings be upon him); literally «mercy and peace be upon him»",
+    "replaces": "nabadgelyo iyo ducaa korkiisa ha ahaato",
+    "hadeethenc": {
+     "usage": "naxariis iyo nabadi korkiisa ha ahaatee",
+     "n": 187,
+     "rows": 81,
+     "ids": [
+      "2753",
+      "2759",
+      "2945",
+      "2962",
+      "2969"
+     ],
+     "variants": {
+      "naxariis iyo nabadi korkiisa ha ahaate": 14,
+      "naxariis iyo Nabadi korkiisa ha ahaatee": 4,
+      "naxariis iyo nabdi korkiisa ha ahaatee": 3,
+      "naxariis iyo nabadi korkooda ha ahaatee (plural)": 1
+     },
+     "other": "HadeethEnc Somali's more frequent wording of the same formula is «nabadgelyo iyo naxariis Allaha siiyee» (872 occurrences, 291 rows); decision 227(ج) names «naxariis iyo nabadi korkiisa ha ahaatee»"
+    },
+    "note": "decision 227(ج), 20 November: the whole so names-sharh file; not changed inside « » quotes"
+   }
+  }
  }
 }
