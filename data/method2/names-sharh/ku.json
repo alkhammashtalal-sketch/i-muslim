@@ -2395,7 +2395,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص177",
      "url": "https://shamela.ws/book/10090/39#p4",
-     "tr": "و هەندێک جار واتایەکی چوارەمی لێ مەبەستە، ئەویش المتكبر، واتە بەرزتر و بەسەرتر لە هەموو خراپە و کەموکوڕی و لە هاوشێوەبوونی هیچ کەسێک، و لەوەی هاوتا یان دژ یان هاونا یان هاوبەشی هەبێت لە تایبەتمەندییەکانی و مافەکانیدا",
+     "tr": "و هەندێک جار واتایەکی چوارەمی لێ مەبەستە، ئەویش المتكبر، واتە بەرزتر و بەسەرتر لە هەموو خراپە و کەموکوڕی و لە هاوشێوەبوونی هیچ کەسێک، و لەوەی هاوتا یان دژ یان هاوناو یان هاوبەشی هەبێت لە تایبەتمەندییەکانی و مافەکانیدا",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -2406,7 +2406,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "changes: item: «هاوشێوەی» → «هاوشێوەبوونی»"
+      "note": "changes: item: «هاوشێوەی» → «هاوشێوەبوونی» | at the merge of the two ku reviews (2026-11-20): «هاونا» -> «هاوناو» (namesake, for «سمي»), as 63.deep.1, the same Arabic, was fixed by the 51-99 review"
      }
     },
     {
@@ -4171,7 +4171,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص168",
      "url": "https://shamela.ws/book/10090/24#p4",
-     "tr": "و بەرزیی زاڵبوونیشی هەیە چونکە ئەو الواحد و القهارە کە بە بەهێزی و بەرزی خۆی بەسەر هەموو دروستکراوەکاندا زاڵ بووە، جا پێشەوەی سەریان بە دەستی ئەوە",
+     "tr": "و بەرزیی زاڵبوونیشی هەیە چونکە ئەو الواحد و القهارە کە بە عیززەت و بەرزیی خۆی بەسەر هەموو دروستکراوەکاندا زاڵ بووە، جا پێشەسەریان بە دەستی ئەوە",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -4182,7 +4182,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "«قهر … الخلق كلهم» was «هەموو دروستکراوەکانی زاڵ کردووە» (made all creatures prevail), as in 7.meaning.2 | changes: item: «القهار ە» → «القهارە»; «» → «بەسەر»; «دروستکراوەکانی» → «دروستکراوەکاندا»; «کردووە،» → «بووە،»"
+      "note": "«قهر … الخلق كلهم» was «هەموو دروستکراوەکانی زاڵ کردووە» (made all creatures prevail), as in 7.meaning.2 | changes: item: «القهار ە» → «القهارە»; «» → «بەسەر»; «دروستکراوەکانی» → «دروستکراوەکاندا»; «کردووە،» → «بووە،» | at the merge of the two ku reviews (2026-11-20): as 62.deep.2, the same Arabic fixed by the 51-99 review: «بعزته» «بەهێزی» (strength) -> «عیززەت», «نواصيهم» «پێشەوەی سەریان» -> «پێشەسەریان» (forelocks, as 59.deep.1)"
      }
     },
     {
@@ -6540,18 +6540,18 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-     "tr": "و هەرکەسێک شتێک دیاری بکات و ڕێکی بخات توانای جێبەجێکردن و هێنانە بوونی نییە جگە لە خوای گەورە و بەڕێز (عز وجل)",
+     "tr": "و هەموو کەسێک کە شتێک دیاری بکات و ڕێکی بخات توانای جێبەجێکردن و هێنانە بوونی نییە، جگە لە خوای گەورە و بەڕێز (عز وجل)",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ku translator, method 2, from the Arabic)",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (ku), 2026-11-20",
-     "back": "And of those who measure and arrange a thing, none can carry it out and bring it into being but Allah, Mighty and Majestic.",
+     "back": "And not everyone who plans a thing and arranges it is able to carry it out and bring it into being, except God, Mighty and Majestic ('azza wa jall)",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): tr and back taken from 68.deep.5, the same Arabic fixed by the 51-99 review: «وليس كل من …» was «هەرکەسێک …» (anyone who), now «هەموو کەسێک … نییە» (not everyone who … can)"
      }
     },
     {
@@ -6564,18 +6564,18 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
-     "tr": "و لە جوانی ئەو ناوانە ئەوەیە کە خوا خۆشی دەوێن و ئەوەی خۆشی بوێن خۆشی دەوێت، و لە بەندەکانی خۆشی دەوێت کە بەوان بانگی بکەن و داوایان لێ بکەن",
+     "tr": "و لە جوانی ئەو ناوانە ئەوەیە کە خوا خۆشی دەوێن، و ئەو کەسەشی خۆش دەوێت کە ئەو ناوانەی خۆش بوێت، و لە بەندەکانی خۆشی دەوێت کە بەوان بانگی بکەن و داوای لێ بکەن",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ku translator, method 2, from the Arabic)",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (ku), 2026-11-20",
-     "back": "And of their beauty is that Allah loves them, loves whoever loves them, and loves that His servants call on Him and ask Him by them.",
+     "back": "And of their beauty is that God loves them, and loves whoever loves them, and loves that His servants call on Him and ask Him by them",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): tr and back taken from 68.deep.3, the same Arabic fixed by the 51-99 review: «ويحب من يحبها» made plain (He loves whoever loves them), «داوایان لێ بکەن» (ask them) -> «داوای لێ بکەن» (ask Him)"
      }
     },
     {
@@ -11007,18 +11007,18 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-     "tr": "و هەرکەسێک شتێک دیاری بکات و ڕێکی بخات توانای جێبەجێکردن و هێنانە بوونی نییە جگە لە خوای گەورە و بەڕێز (عز وجل)",
+     "tr": "و هەموو کەسێک کە شتێک دیاری بکات و ڕێکی بخات توانای جێبەجێکردن و هێنانە بوونی نییە، جگە لە خوای گەورە و بەڕێز (عز وجل)",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ku translator, method 2, from the Arabic)",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (ku), 2026-11-20",
-     "back": "And of those who measure and arrange a thing, none can carry it out and bring it into being but Allah, Mighty and Majestic.",
+     "back": "And not everyone who plans a thing and arranges it is able to carry it out and bring it into being, except God, Mighty and Majestic ('azza wa jall)",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): tr and back taken from 68.deep.5, the same Arabic fixed by the 51-99 review: «وليس كل من …» was «هەرکەسێک …» (anyone who), now «هەموو کەسێک … نییە» (not everyone who … can)"
      }
     },
     {
@@ -13178,7 +13178,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص209",
      "url": "https://shamela.ws/book/10090/78#p2",
-     "tr": "و ئەگەر بەندە ستایشی پەروەردگارەکەی بکات و بڵێت «سبحان الله» (خوا پاک و بێگەردە) یان «تقدس الله» (خوا پیرۆزە) یان «تعالى الله» (خوا بەرزە) و هاوشێوەی، ئەوا ستایشی خوای کردووە بە سەلامەتی لە هەموو کەموکوڕییەک و چەسپاندنی هەموو تەواوییەک",
+     "tr": "و ئەگەر بەندە ستایشی پەروەردگارەکەی بکات و بڵێت: سبحان الله (خوا پاک و بێگەردە)، یان تقدس الله (خوا پیرۆزە)، یان تعالى الله (خوا بەرزە) و هاوشێوەیان، ئەوا ستایشی خوای کردووە بە سەلامەتی لە هەموو کەموکوڕییەک و چەسپاندنی هەموو تەواوییەک",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -13186,11 +13186,11 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (ku), 2026-11-20",
      "translatorNote": "The three dhikr phrases are kept in Arabic between « » as fixed formulas, with «خوا» outside them.",
-     "back": "And if the servant praises his Lord and says «Subhan Allah» (Allah is pure and flawless) or «Taqaddasa Allah» (Allah is holy) or «Ta'ala Allah» (Allah is exalted) and the like, he has praised Allah with safety from every deficiency and the affirming of every perfection.",
+     "back": "And if the servant praises his Lord and says: Subhan Allah (Allah is pure and flawless), or Taqaddasa Allah (Allah is holy), or Ta'ala Allah (Allah is exalted), and the like, he has praised Allah with safety from every deficiency and the affirming of every perfection.",
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "the three dhikr formulas stay Arabic, as said in worship, and each now has its meaning beside it, so the reader is not left with Arabic alone | changes: item: «» → «(خوا پاک و بێگەردە)»; «» → «(خوا پیرۆزە)»; «» → «(خوا بەرزە)»"
+      "note": "the three dhikr formulas stay Arabic, as said in worship, and each now has its meaning beside it, so the reader is not left with Arabic alone | changes: item: «» → «(خوا پاک و بێگەردە)»; «» → «(خوا پیرۆزە)»; «» → «(خوا بەرزە)» | at the merge of the two ku reviews (2026-11-20): one text for the three places of this Arabic (40.deep.2, 88.deep.3, 55.easy.2 basis): the three formulas stay Arabic with no « » (they are not quotes; the 51-99 review), each with its meaning beside it (the 1-50 review), and «ونحوها» as «و هاوشێوەیان»"
      }
     },
     {
@@ -15329,7 +15329,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "و ناغافڵێت و لەبیری ناچێت، و «لەخوا گوم نابێ قورسایی گەردیلەیەک».",
+     "tr": "و غافڵ نابێت و لەبیری ناچێت، و «لەخوا گوم نابێ قورسایی گەردیلەیەک».",
      "quotes": [
       {
        "kind": "human",
@@ -15345,7 +15345,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص195",
       "url": "https://shamela.ws/book/10090/61#p3",
-      "tr": "و ئەوەی کە لێی ون نابێت «بەئەندازەی گەردیلەیەک نە لەزەوی و نە لەئاسماندا وە نەبچوکتر لەو گەردیلەیە و نە گەورەتر لەو (گەردیلەیە)»، و ناغافڵێت و لەبیری ناچێت",
+      "tr": "و ئەوەی کە لێی ون نابێت «بەئەندازەی گەردیلەیەک نە لەزەوی و نە لەئاسماندا وە نەبچوکتر لەو گەردیلەیە و نە گەورەتر لەو (گەردیلەیە)»، و غافڵ نابێت و لەبیری ناچێت",
       "quotes": [
        {
         "kind": "human",
@@ -15365,8 +15365,8 @@
      "back": "And He neither neglects nor forgets, and «not an atom's weight is hidden from Allah».",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": "34:3: Bamoki's «لەخوا گوم نابێ قورسایی گەردیلەیەک» says the run «عنه مثقال ذرة» with its verb, which is the scholar's own «لا يغيب»; basis 10:61: the span says «مثقال ذرة في الأرض … ولا أكبر» with Bamoki's bracket «(گەردیلەیە)», which names the atom (decision 191); «لا يعزب عنه» is outside the run and stays ours («لێی ون نابێت»)"
+      "fixed": true,
+      "note": "34:3: Bamoki's «لەخوا گوم نابێ قورسایی گەردیلەیەک» says the run «عنه مثقال ذرة» with its verb, which is the scholar's own «لا يغيب»; basis 10:61: the span says «مثقال ذرة في الأرض … ولا أكبر» with Bamoki's bracket «(گەردیلەیە)», which names the atom (decision 191); «لا يعزب عنه» is outside the run and stays ours («لێی ون نابێت») | at the merge of the two ku reviews (2026-11-20): «ناغافڵێت» is not a Kurdish verb; «غافڵ نابێت» (is not heedless), in the item and its basis, as 67.deep.2, the same Arabic as the basis, was fixed by the 51-99 review"
      }
     },
     {
@@ -16148,7 +16148,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص219",
      "url": "https://shamela.ws/book/10090/91#p7",
-     "tr": "جا ئەو الغني ە بە زاتی خۆی، ئەو کەسەی بێنیازیی تەواوی ڕەهای هەیە، لە هەموو ڕووەکانەوە و لە هەموو لایەنەکانەوە، لەبەر تەواوییەکەی و تەواوییی سیفەتەکانی.",
+     "tr": "جا ئەو الغني ە بە زاتی خۆی، ئەو کەسەی بێنیازیی تەواوی ڕەهای هەیە، لە هەموو ڕووەکانەوە و لە هەموو لایەنەکانەوە، لەبەر تەواوییەکەی و تەواویی سیفەتەکانی.",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -16158,8 +16158,8 @@
      "back": "So He is Al-Ghani in His own essence, the one who has complete, absolute richness in every respect and every consideration, because of His perfection and the perfection of His attributes.",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -16354,7 +16354,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص220",
      "url": "https://shamela.ws/book/10090/92#p3",
-     "tr": "و لە تەواوییی بێنیازی و کەرەمی ئەوە کە فەرمان بە بەندەکانی دەکات بانگی بکەن، و بەڵێنیان پێ دەدات وەڵامی بانگەکانیان بداتەوە و هەموو ئارەزووەکانیان بهێنێتە دی، و لە فەزڵی خۆی ئەوەیان پێ دەبەخشێت کە داوایان کردووە و ئەوەی داوایان نەکردووە",
+     "tr": "و لە تەواویی بێنیازی و کەرەمی ئەوە کە فەرمان بە بەندەکانی دەکات بانگی بکەن، و بەڵێنیان پێ دەدات وەڵامی بانگەکانیان بداتەوە و هەموو ئارەزووەکانیان بهێنێتە دی، و لە فەزڵی خۆی ئەوەیان پێ دەبەخشێت کە داوایان کردووە و ئەوەی داوایان نەکردووە",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -16364,8 +16364,8 @@
      "back": "And of the perfection of His richness and generosity is that He commands His servants to call on Him, and promises them to answer their supplications and to fulfil all their wishes, and gives them of His bounty what they asked and what they did not ask",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -16426,7 +16426,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص220",
      "url": "https://shamela.ws/book/10090/92#p4",
-     "tr": "و لە تەواوییی بێنیازییەکەی ئەوەیە کە «ھیچ ھاوسەر ومنداڵێکی بۆ خۆی دانەناوە» و «ھیچ ھاوبەشێکی نەبووە لە موڵک و پادشایەتیدا ھیچ دۆست و یارمەتیدەرێکی نەبووە لەبەر بێ دەسەڵاتی»",
+     "tr": "و لە تەواویی بێنیازییەکەی ئەوەیە کە «ھیچ ھاوسەر ومنداڵێکی بۆ خۆی دانەناوە» و «ھیچ ھاوبەشێکی نەبووە لە موڵک و پادشایەتیدا ھیچ دۆست و یارمەتیدەرێکی نەبووە لەبەر بێ دەسەڵاتی»",
      "quotes": [
       {
        "kind": "human",
@@ -16453,7 +16453,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "the two quotes stood side by side with no conjunction; «و» put between them (ours, outside the quotes)"
+      "note": "the two quotes stood side by side with no conjunction; «و» put between them (ours, outside the quotes) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -16466,7 +16466,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -16486,7 +16486,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote, so the next sentence does not run into it"
+      "note": "punctuation: a comma after the quote, so the next sentence does not run into it | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -16776,7 +16776,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -16796,7 +16796,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -17076,7 +17076,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -17096,7 +17096,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -17180,7 +17180,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص223",
      "url": "https://shamela.ws/book/10090/96#p6",
-     "tr": "القهار: بەسەر هەموو جیهانی سەرەوە و خوارەوەدا، القهار بەسەر هەموو شتێکدا، ئەو کەسەی دروستکراوەکان ملکەچ بوون بۆی، و ئەمەش لەبەر عیززەت و هێز و تەواوییی دەسەڵاتی",
+     "tr": "القهار: بەسەر هەموو جیهانی سەرەوە و خوارەوەدا، القهار بەسەر هەموو شتێکدا، ئەو کەسەی دروستکراوەکان ملکەچ بوون بۆی، و ئەمەش لەبەر عیززەت و هێز و تەواویی دەسەڵاتی",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -17191,7 +17191,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "«القهار بۆ …» (for) did not say whom He subdues; now «بەسەر … دا» (over)"
+      "note": "«القهار بۆ …» (for) did not say whom He subdues; now «بەسەر … دا» (over) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -17410,7 +17410,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -17430,7 +17430,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -17450,7 +17450,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص208",
      "url": "https://shamela.ws/book/10090/77#p4",
-     "tr": "و لە ناوەکانی ئەو: القدوس و السلام، واتە: مەزنکراو و پاک و بەرزە لە هەموو سیفەتەکانی کەموکوڕی و لەوەی هیچ کەسێک لە دروستکراوەکان هاوشێوەی بێت",
+     "tr": "و لە ناوەکانی ئەو: القدوس و السلام، واتە: بە گەورە ڕاگیراو و پاک و بەرزە لە هەموو سیفەتەکانی کەموکوڕی و لەوەی هیچ کەسێک لە دروستکراوەکان هاوشێوەی بێت",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -17458,11 +17458,11 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (ku 51-99), 2026-11-20",
      "translatorNote": "«المنزه عن» = «پاک و بەرزە لە» (pure and far above), not «free of» a past defect; «المعظم» = «مەزنکراو».",
-     "back": "And among His names are Al-Quddus and As-Salam, that is: the Magnified, pure and far above all attributes of deficiency and above any creature being like Him",
+     "back": "And among His names are Al-Quddus As-Salam, that is: the One held great, pure and far above all attributes of deficiency and above any of the creation being like Him.",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): as 40.meaning.0, the same Arabic fixed by the 1-50 review: «المعظم» «مەزنکراو» (made great) -> «بە گەورە ڕاگیراو» (held great); tr and back now word for word 40.meaning.0"
      }
     },
     {
@@ -17598,7 +17598,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص209",
       "url": "https://shamela.ws/book/10090/78#p2",
-      "tr": "و ئەگەر بەندە ستایشی پەروەردگارەکەی بکات و بڵێت: سبحان الله، یان تقدس الله، یان تعالى الله و هاوشێوەیان، ئەوا ستایشی خوای کردووە بە سەلامەتی لە هەموو کەموکوڕییەک و چەسپاندنی هەموو تەواوییەک",
+      "tr": "و ئەگەر بەندە ستایشی پەروەردگارەکەی بکات و بڵێت: سبحان الله (خوا پاک و بێگەردە)، یان تقدس الله (خوا پیرۆزە)، یان تعالى الله (خوا بەرزە) و هاوشێوەیان، ئەوا ستایشی خوای کردووە بە سەلامەتی لە هەموو کەموکوڕییەک و چەسپاندنی هەموو تەواوییەک",
       "quotes": []
      },
      "mark": "machine",
@@ -17611,7 +17611,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "the formula was a hybrid «سبحان خوا»; now the dhikr as said, «سبحان الله», with its sense «(پاکی بۆ خوا)» beside it, so «خوا» stands as the glossary writes Allah; in the basis the three formulas lose their non-quote « » (as 88.deep.3)"
+      "note": "the formula was a hybrid «سبحان خوا»; now the dhikr as said, «سبحان الله», with its sense «(پاکی بۆ خوا)» beside it, so «خوا» stands as the glossary writes Allah; in the basis the three formulas lose their non-quote « » (as 88.deep.3) | at the merge of the two ku reviews (2026-11-20): one text for the three places of this Arabic (40.deep.2, 88.deep.3, 55.easy.2 basis): the three formulas stay Arabic with no « » (they are not quotes; the 51-99 review), each with its meaning beside it (the 1-50 review), and «ونحوها» as «و هاوشێوەیان»"
      }
     },
     {
@@ -17648,7 +17648,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص209",
      "url": "https://shamela.ws/book/10090/78#p1",
-     "tr": "ڕووەکانەوە ڕەت دەکەنەوە، و تەواوییی ڕەها لە هەموو ڕووەکانەوە لەخۆ دەگرن، چونکە کاتێک کەموکورتی نەما تەواوییەکە هەمووی دەچەسپێت",
+     "tr": "ڕووەکانەوە ڕەت دەکەنەوە، و تەواویی ڕەها لە هەموو ڕووەکانەوە لەخۆ دەگرن، چونکە کاتێک کەموکورتی نەما تەواوییەکە هەمووی دەچەسپێت",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -17658,8 +17658,8 @@
      "back": "respect, and contain absolute perfection in every respect, for when deficiency is denied, all perfection is established",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -17672,7 +17672,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص209",
      "url": "https://shamela.ws/book/10090/78#p2",
-     "tr": "و لە تەواوییی پاک ڕاگرتنی لەوە، چەسپاندنی سیفەتەکانی گەورەیی و مەزنییە بۆی",
+     "tr": "و لە تەواویی پاک ڕاگرتنی لەوە، چەسپاندنی سیفەتەکانی گەورەیی و مەزنییە بۆی",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -17682,8 +17682,8 @@
      "back": "And of the completeness of declaring Him free of that is affirming the attributes of grandeur and greatness for Him",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -17696,7 +17696,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -17716,7 +17716,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -17933,7 +17933,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص216",
      "url": "https://shamela.ws/book/10090/87#p1",
-     "tr": "و لە تەواوییی عیززەت و تواناکەی و گشتگیریی هەردووکیان ئەوەیە کە وەک چۆن ئەو دروستکەری بەندەکانە، ئەوا دروستکەری کردەوەکانیانیشە",
+     "tr": "و لە تەواویی عیززەت و تواناکەی و گشتگیریی هەردووکیان ئەوەیە کە وەک چۆن ئەو دروستکەری بەندەکانە، ئەوا دروستکەری کردەوەکانیانیشە",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -17943,8 +17943,8 @@
      "back": "And of the completeness of His might and power and their all-embracing reach is that, just as He is the Creator of the servants, He is the Creator of their actions too",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -17981,7 +17981,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -18001,7 +18001,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -18290,7 +18290,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -18310,7 +18310,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -18330,7 +18330,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص223",
      "url": "https://shamela.ws/book/10090/96#p6",
-     "tr": "القهار: بەسەر هەموو جیهانی سەرەوە و خوارەوەدا، القهار بەسەر هەموو شتێکدا، ئەو کەسەی دروستکراوەکان ملکەچ بوون بۆی، و ئەمەش لەبەر عیززەت و هێز و تەواوییی دەسەڵاتی",
+     "tr": "القهار: بەسەر هەموو جیهانی سەرەوە و خوارەوەدا، القهار بەسەر هەموو شتێکدا، ئەو کەسەی دروستکراوەکان ملکەچ بوون بۆی، و ئەمەش لەبەر عیززەت و هێز و تەواویی دەسەڵاتی",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -18341,7 +18341,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "as 54.meaning.2: «بەسەر … دا» (over), not «بۆ» (for)"
+      "note": "as 54.meaning.2: «بەسەر … دا» (over), not «بۆ» (for) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -18557,7 +18557,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -18577,7 +18577,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -18949,7 +18949,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -18969,7 +18969,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -19250,18 +19250,18 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص173",
      "url": "https://shamela.ws/book/10090/33#p2",
-     "tr": "و ئەم ناوانە ئاماژەن بۆ فراوانیی ڕەحمەتی و بەخششەکانی کە بەپێی ئەوەی حیکمەتەکەی دەیخوازێت هەموو بوونیان پێ گرتووە.",
+     "tr": "و ئەم ناوانە ئاماژەن بۆ فراوانیی ڕەحمەتی و بەخششەکانی کە بەپێی ئەوەی حیکمەتەکەی دەیخوازێت هەموو بوونی پێ گرتۆتەوە.",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ku translator, method 2, from the Arabic)",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (ku 51-99), 2026-11-20",
-     "back": "And these names point to the vastness of His mercy and His gifts, with which He has embraced all existence according to what His wisdom requires.",
+     "back": "And these names show the vastness of His mercy and His gifts, with which He has embraced all existence, as His wisdom requires.",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): as 13.deep.1, the same Arabic fixed by the 1-50 review: «عم بها جميع الوجود» «بوونیان پێ گرتووە» (took their existence) -> «بوونی پێ گرتۆتەوە» (encompassed all existence); tr and back now word for word 13.deep.1"
      }
     },
     {
@@ -19274,7 +19274,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -19294,7 +19294,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -19314,7 +19314,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص239",
      "url": "https://shamela.ws/book/10090/116#p9",
-     "tr": "المؤمن ئەو کەسەی ستایشی خۆی کردووە بە سیفەتە تەواوەکان، و بە تەواوییی شکۆ و جوانی، ئەو کەسەی نێردراوەکانی ناردووە و کتێبەکانی دابەزاندووە بە نیشانە و بەڵگەکانەوە، و نێردراوەکانی ڕاستگۆ دانا بە هەموو نیشانە و بەڵگەیەک کە ئاماژەیە بۆ ڕاستگۆییان و دروستیی ئەوەی هێناویانە",
+     "tr": "المؤمن ئەو کەسەی ستایشی خۆی کردووە بە سیفەتە تەواوەکان، و بە تەواویی شکۆ و جوانی، ئەو کەسەی نێردراوەکانی ناردووە و کتێبەکانی دابەزاندووە بە نیشانە و بەڵگەکانەوە، و نێردراوەکانی ڕاستگۆ دانا بە هەموو نیشانە و بەڵگەیەک کە ئاماژەیە بۆ ڕاستگۆییان و دروستیی ئەوەی هێناویانە",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -19324,8 +19324,8 @@
      "back": "Al-Mu'min, the one who praised Himself with the attributes of perfection, and with perfect majesty and beauty, the one who sent His messengers and sent down His books with signs and proofs, and confirmed His messengers as truthful by every sign and proof that points to their truthfulness and to the soundness of what they brought",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -19428,7 +19428,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص239",
       "url": "https://shamela.ws/book/10090/116#p9",
-      "tr": "المؤمن ئەو کەسەی ستایشی خۆی کردووە بە سیفەتە تەواوەکان، و بە تەواوییی شکۆ و جوانی",
+      "tr": "المؤمن ئەو کەسەی ستایشی خۆی کردووە بە سیفەتە تەواوەکان، و بە تەواویی شکۆ و جوانی",
       "quotes": []
      },
      "mark": "machine",
@@ -19439,8 +19439,8 @@
      "back": "And He praised Himself with the attributes of perfection, majesty and beauty.",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی» in the basis, as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -19560,7 +19560,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -19580,7 +19580,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -19869,7 +19869,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -19889,7 +19889,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -20164,7 +20164,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -20184,7 +20184,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -20465,7 +20465,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -20485,7 +20485,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -20766,7 +20766,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -20786,7 +20786,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -21084,7 +21084,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -21104,7 +21104,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -21411,7 +21411,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -21431,7 +21431,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -21767,7 +21767,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -21787,7 +21787,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -22061,7 +22061,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -22081,7 +22081,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -22404,7 +22404,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -22424,7 +22424,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -22672,7 +22672,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -22692,7 +22692,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -22957,7 +22957,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -22977,7 +22977,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -23236,7 +23236,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -23256,7 +23256,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -23595,7 +23595,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -23615,7 +23615,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -23887,7 +23887,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -23907,7 +23907,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -24049,7 +24049,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص167",
       "url": "https://shamela.ws/book/10090/23#p3",
-      "tr": "جا پێویستە لەسەر بەندەکان ئەو بە یەکتا بزانن، بە باوەڕ و قسە و کردار، بەوەی دان بنێن بە تەواوییی ڕەهای ئەو و تاک و تەنهابوونی بە یەکتایی، و ئەو بە جۆرەکانی پەرستن تاک بکەنەوە",
+      "tr": "جا پێویستە لەسەر بەندەکان ئەو بە یەکتا بزانن، بە باوەڕ و قسە و کردار، بەوەی دان بنێن بە تەواویی ڕەهای ئەو و تاک و تەنهابوونی بە یەکتایی، و ئەو بە جۆرەکانی پەرستن تاک بکەنەوە",
       "quotes": []
      },
      "mark": "machine",
@@ -24061,7 +24061,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: «پێویستە لەسەر بەندەکان یەکتاپەرستی ئەو» had no verb for «توحيده»; now «ئەو بە یەکتا بزانن»"
+      "note": "basis: «پێویستە لەسەر بەندەکان یەکتاپەرستی ئەو» had no verb for «توحيده»; now «ئەو بە یەکتا بزانن» | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی» in the basis, as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -24170,7 +24170,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -24190,7 +24190,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -24519,7 +24519,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -24539,7 +24539,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -24819,7 +24819,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -24839,7 +24839,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -25103,7 +25103,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -25123,7 +25123,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -25387,7 +25387,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -25407,7 +25407,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -25706,18 +25706,18 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص173",
      "url": "https://shamela.ws/book/10090/33#p2",
-     "tr": "و ئەم ناوانە ئاماژەن بۆ فراوانیی ڕەحمەتی و بەخششەکانی کە بەپێی ئەوەی حیکمەتەکەی دەیخوازێت هەموو بوونیان پێ گرتووە.",
+     "tr": "و ئەم ناوانە ئاماژەن بۆ فراوانیی ڕەحمەتی و بەخششەکانی کە بەپێی ئەوەی حیکمەتەکەی دەیخوازێت هەموو بوونی پێ گرتۆتەوە.",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ku translator, method 2, from the Arabic)",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (ku 51-99), 2026-11-20",
-     "back": "And these names point to the vastness of His mercy and His gifts, with which He has embraced all existence according to what His wisdom requires.",
+     "back": "And these names show the vastness of His mercy and His gifts, with which He has embraced all existence, as His wisdom requires.",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): as 13.deep.1, the same Arabic fixed by the 1-50 review: «عم بها جميع الوجود» «بوونیان پێ گرتووە» (took their existence) -> «بوونی پێ گرتۆتەوە» (encompassed all existence); tr and back now word for word 13.deep.1"
      }
     },
     {
@@ -25730,7 +25730,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -25750,7 +25750,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -26038,7 +26038,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -26058,7 +26058,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -26380,7 +26380,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -26400,7 +26400,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -26691,7 +26691,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -26711,7 +26711,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -26915,7 +26915,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص193",
      "url": "https://shamela.ws/book/10090/58#p2",
-     "tr": "و پەروەردگار لەگەڵ تەواوییی بێنیازییەکەی لە هەموو دروستکراوەکان، لە کەرەمی ئەوە کە شەرم دەکات لە پەردەدڕین و ڕیسواکردنی و سزادانی، جا دایدەپۆشێت بەو هۆکارانەی داپۆشینی بۆ دەڕژێنێت، و لێی دەبورێت و لێی خۆش دەبێت",
+     "tr": "و پەروەردگار لەگەڵ تەواویی بێنیازییەکەی لە هەموو دروستکراوەکان، لە کەرەمی ئەوە کە شەرم دەکات لە پەردەدڕین و ڕیسواکردنی و سزادانی، جا دایدەپۆشێت بەو هۆکارانەی داپۆشینی بۆ دەڕژێنێت، و لێی دەبورێت و لێی خۆش دەبێت",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -26925,8 +26925,8 @@
      "back": "And the Lord, with His perfect freedom from need of all creation, out of His generosity is shy of exposing him, disgracing him and bringing punishment upon him, so He covers him with the means of covering He pours out for him, pardons him and forgives him",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -27059,7 +27059,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -27079,7 +27079,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -27372,7 +27372,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -27392,7 +27392,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -27681,7 +27681,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -27701,7 +27701,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -27975,7 +27975,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص209",
      "url": "https://shamela.ws/book/10090/78#p2",
-     "tr": "و ئەگەر بەندە ستایشی پەروەردگارەکەی بکات و بڵێت: سبحان الله، یان تقدس الله، یان تعالى الله و هاوشێوەیان، ئەوا ستایشی خوای کردووە بە سەلامەتی لە هەموو کەموکوڕییەک و چەسپاندنی هەموو تەواوییەک",
+     "tr": "و ئەگەر بەندە ستایشی پەروەردگارەکەی بکات و بڵێت: سبحان الله (خوا پاک و بێگەردە)، یان تقدس الله (خوا پیرۆزە)، یان تعالى الله (خوا بەرزە) و هاوشێوەیان، ئەوا ستایشی خوای کردووە بە سەلامەتی لە هەموو کەموکوڕییەک و چەسپاندنی هەموو تەواوییەک",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -27983,11 +27983,11 @@
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (ku 51-99), 2026-11-20",
      "translatorNote": "The three dhikr phrases are kept in Arabic between « » as fixed formulas, with «خوا» outside them.",
-     "back": "And if the servant, praising his Lord, says: Subhan Allah, or Taqaddas Allah, or Ta'ala Allah and the like, he has praised God as free of every deficiency and affirmed every perfection",
+     "back": "And if the servant praises his Lord and says: Subhan Allah (Allah is pure and flawless), or Taqaddasa Allah (Allah is holy), or Ta'ala Allah (Allah is exalted), and the like, he has praised Allah with safety from every deficiency and the affirming of every perfection.",
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "the three dhikr formulas stood between « » that are not quotes (the build reads « » as a quote); they stay Arabic after a colon, as the translator's last commit did elsewhere"
+      "note": "the three dhikr formulas stood between « » that are not quotes (the build reads « » as a quote); they stay Arabic after a colon, as the translator's last commit did elsewhere | at the merge of the two ku reviews (2026-11-20): one text for the three places of this Arabic (40.deep.2, 88.deep.3, 55.easy.2 basis): the three formulas stay Arabic with no « » (they are not quotes; the 51-99 review), each with its meaning beside it (the 1-50 review), and «ونحوها» as «و هاوشێوەیان»"
      }
     },
     {
@@ -28048,7 +28048,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -28068,7 +28068,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -28340,7 +28340,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -28360,7 +28360,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -28551,7 +28551,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 4316",
      "url": "https://hadeethenc.com/ar/browse/hadith/4316",
-     "tr": "تەواوییی خوای بەرز و گەورە لە زات و سیفەت و کردار و حوکمەکانیدا.",
+     "tr": "تەواویی خوای بەرز و گەورە لە زات و سیفەت و کردار و حوکمەکانیدا.",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -28561,8 +28561,8 @@
      "back": "The perfection of God, Mighty and Majestic, in His essence, His attributes, His acts and His rulings.",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -28647,7 +28647,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -28667,7 +28667,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -28687,7 +28687,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص171",
      "url": "https://shamela.ws/book/10090/30#p2",
-     "tr": "ئەم ناوە بەڕێزانە لە ناوە بەرامبەرەکانن کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواوییی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە، جا ئەو القابض ە کە ڕزق و ڕۆح و نەفسەکان دەگرێتەوە، و الباسط ە کە ڕزق و ڕەحمەت و دڵەکان فراوان دەکات",
+     "tr": "ئەم ناوە بەڕێزانە لە ناوە بەرامبەرەکانن کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواویی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە، جا ئەو القابض ە کە ڕزق و ڕۆح و نەفسەکان دەگرێتەوە، و الباسط ە کە ڕزق و ڕەحمەت و دڵەکان فراوان دەکات",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -28698,7 +28698,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "«القابض للأرزاق … والباسط للأرزاق» was «القابض ە بۆ ڕزقەکان» (Al-Qabid for provisions), which does not say what He does to them; now «کە … دەگرێتەوە» (who withholds) and «کە … فراوان دەکات» (who spreads wide)"
+      "note": "«القابض للأرزاق … والباسط للأرزاق» was «القابض ە بۆ ڕزقەکان» (Al-Qabid for provisions), which does not say what He does to them; now «کە … دەگرێتەوە» (who withholds) and «کە … فراوان دەکات» (who spreads wide) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -28743,7 +28743,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص171",
       "url": "https://shamela.ws/book/10090/30#p2",
-      "tr": "کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواوییی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە",
+      "tr": "کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواویی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە",
       "quotes": []
      },
      "mark": "machine",
@@ -28754,8 +28754,8 @@
      "back": "Al-Qabid and Al-Basit are two names mentioned together, because perfection is in the two attributes together.",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی» in the basis, as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -29005,7 +29005,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -29025,7 +29025,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -29362,7 +29362,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -29382,7 +29382,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -29434,7 +29434,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص234",
      "url": "https://shamela.ws/book/10090/109#p4",
-     "tr": "المعطي المانع ئەمانە لە ناوە بەرامبەرەکانن کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواوییی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە",
+     "tr": "المعطي المانع ئەمانە لە ناوە بەرامبەرەکانن کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواویی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -29444,8 +29444,8 @@
      "back": "Al-Mu'ti Al-Mani': these are among the paired names by which God should be praised only each with the other, because absolute perfection is in the two attributes together",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -29642,7 +29642,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص234",
       "url": "https://shamela.ws/book/10090/109#p4",
-      "tr": "المعطي المانع ئەمانە لە ناوە بەرامبەرەکانن کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواوییی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە",
+      "tr": "المعطي المانع ئەمانە لە ناوە بەرامبەرەکانن کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواویی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە",
       "quotes": []
      },
      "mark": "machine",
@@ -29654,8 +29654,8 @@
      "back": "And al-Sa'di mentions that Al-Mu'ti and Al-Mani' are among the paired names, and that perfection is in their being together.",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی» in the basis, as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -29725,7 +29725,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص220",
      "url": "https://shamela.ws/book/10090/92#p3",
-     "tr": "و لە تەواوییی بێنیازی و کەرەمی ئەوە کە فەرمان بە بەندەکانی دەکات بانگی بکەن، و بەڵێنیان پێ دەدات وەڵامی بانگەکانیان بداتەوە و هەموو ئارەزووەکانیان بهێنێتە دی، و لە فەزڵی خۆی ئەوەیان پێ دەبەخشێت کە داوایان کردووە و ئەوەی داوایان نەکردووە",
+     "tr": "و لە تەواویی بێنیازی و کەرەمی ئەوە کە فەرمان بە بەندەکانی دەکات بانگی بکەن، و بەڵێنیان پێ دەدات وەڵامی بانگەکانیان بداتەوە و هەموو ئارەزووەکانیان بهێنێتە دی، و لە فەزڵی خۆی ئەوەیان پێ دەبەخشێت کە داوایان کردووە و ئەوەی داوایان نەکردووە",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -29735,8 +29735,8 @@
      "back": "And of the perfection of His richness and generosity is that He commands His servants to call on Him, and promises them to answer their supplications and to fulfil all their wishes, and gives them of His bounty what they asked and what they did not ask",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -29749,7 +29749,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -29769,7 +29769,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -30067,7 +30067,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -30087,7 +30087,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -30308,7 +30308,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص167",
      "url": "https://shamela.ws/book/10090/23#p3",
-     "tr": "جا پێویستە لەسەر بەندەکان ئەو بە یەکتا بزانن، بە باوەڕ و قسە و کردار، بەوەی دان بنێن بە تەواوییی ڕەهای ئەو و تاک و تەنهابوونی بە یەکتایی، و ئەو بە جۆرەکانی پەرستن تاک بکەنەوە",
+     "tr": "جا پێویستە لەسەر بەندەکان ئەو بە یەکتا بزانن، بە باوەڕ و قسە و کردار، بەوەی دان بنێن بە تەواویی ڕەهای ئەو و تاک و تەنهابوونی بە یەکتایی، و ئەو بە جۆرەکانی پەرستن تاک بکەنەوە",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -30319,7 +30319,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "as 76.easy.2 basis: «پێویستە لەسەر بەندەکان یەکتاپەرستی ئەو» had no verb for «توحيده»; now «ئەو بە یەکتا بزانن»"
+      "note": "as 76.easy.2 basis: «پێویستە لەسەر بەندەکان یەکتاپەرستی ئەو» had no verb for «توحيده»; now «ئەو بە یەکتا بزانن» | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -30356,7 +30356,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -30376,7 +30376,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -30712,7 +30712,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -30732,7 +30732,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -31000,7 +31000,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -31020,7 +31020,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -31260,7 +31260,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -31280,7 +31280,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
@@ -31547,7 +31547,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص234",
       "url": "https://shamela.ws/book/10090/109#p4",
-      "tr": "المعطي المانع ئەمانە لە ناوە بەرامبەرەکانن کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواوییی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە",
+      "tr": "المعطي المانع ئەمانە لە ناوە بەرامبەرەکانن کە شایستە نییە خوا بەوان ستایش بکرێت مەگەر هەریەکێکیان لەگەڵ ئەوی تر، چونکە تەواویی ڕەها لە کۆبوونەوەی دوو سیفەتەکەوەیە",
       "quotes": []
      },
      "mark": "machine",
@@ -31559,8 +31559,8 @@
      "back": "And al-Sa'di mentions that Al-Mu'ti and Al-Mani' are among the paired names, and that perfection is in their being together.",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی» in the basis, as the 1-50 review wrote it in 1.deep.6 to 50"
      }
     },
     {
@@ -31701,7 +31701,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "یەکێک لە تەواوییی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
+     "tr": "یەکێک لە تەواویی جوانبوونی ئەو ناوانە ئەوەیە کە خوا تەنها بەوان بانگ دەکرێت، بۆیە فەرمووی: «ئێوەش بەو ناوانە بانگ و ھاواری لێ بکەن»، ئەمەش هەم دوعای پەرستن و هەم دوعای داواکردن دەگرێتەوە، بۆیە لە هەموو داواکارییەکدا بەو ناوەی لەگەڵ ئەو داواکارییەدا دەگونجێت بانگ دەکرێت",
      "quotes": [
       {
        "kind": "human",
@@ -31721,7 +31721,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "punctuation: a comma after the quote (as 51.deep.5)"
+      "note": "punctuation: a comma after the quote (as 51.deep.5) | at the merge of the two ku reviews (2026-11-20): spelling only: «تەواوییی» (three yehs) -> «تەواویی», as the 1-50 review wrote it in the 7:180 sentence shared with cards 1-50, 1.deep.6 to 50"
      }
     }
    ]
