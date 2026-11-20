@@ -2138,6 +2138,13 @@
    "render": "Jacob",
    "back": "Jacob",
    "how": "transliteration"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "Ismael",
+   "back": "Ishmael",
+   "how": "transliteration"
   }
  },
  "templates": {
