@@ -23339,18 +23339,22 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص242",
           "url": "https://shamela.ws/book/10090/119#p5",
-          "tr": "อัล-วาสิอฺในคุณลักษณะและพระนามและสิ่งที่เกี่ยวเนื่องกับมัน จนไม่มีผู้ใดนับการสรรเสริญพระองค์ได้ ทว่าพระองค์ทรงเป็นดังที่ทรงสรรเสริญพระองค์เอง ทรงกว้างขวางในความยิ่งใหญ่ อำนาจ และอาณาจักร ทรงกว้างขวางในความโปรดปรานและความกรุณา ทรงยิ่งใหญ่ในความเอื้อเฟื้อและความใจกว้าง",
-          "quotes": [],
-          "back": "Al-Wasi in attributes, names and what relates to them, so that no one can count His praise; rather He is as He praised Himself; vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility.",
+          "tr": "อัล-วาสิอฺในคุณลักษณะและพระนามและสิ่งที่เกี่ยวเนื่องกับมัน จนตามถ้อยคำของหะดีษ «ฉันไม่อาจคำนวณนับการสดุดีต่อพระองค์ได้ ดังที่พระองค์ทรงสดุดีพระองค์เอง» พระองค์ทรงกว้างขวางในความยิ่งใหญ่ อำนาจ และอาณาจักร ทรงกว้างขวางในความโปรดปรานและความกรุณา ทรงยิ่งใหญ่ในความเอื้อเฟื้อและความใจกว้าง",
+          "quotes": [
+            {
+              "kind": "human",
+              "text": "ฉันไม่อาจคำนวณนับการสดุดีต่อพระองค์ได้ ดังที่พระองค์ทรงสดุดีพระองค์เอง",
+              "source": "hadith:3566",
+              "translator": "HadeethEnc"
+            }
+          ],
+          "back": "Al-Wasi in attributes, names and what relates to them, so that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself» He is vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and open-handedness",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (th), 2026-11-20",
-          "translatorBack": "Al-Wasi in attributes and names and their connections, so no one can count praise of Him; rather He is as He praised Himself, wide in greatness, authority and dominion, wide in bounty and kindness, great in generosity and nobility.",
-          "review": {
-            "status": "pass"
-          }
+          "status": "draft",
+          "reviewer": null,
+          "translatorBack": "Al-Wasi in attributes, names and what relates to them, so that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself» He is vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and open-handedness"
         },
         {
           "id": "name-78.meaning.1",

@@ -24469,20 +24469,26 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص242",
           "url": "https://shamela.ws/book/10090/119#p5",
-          "tr": "アル・ワースィは、属性と形容、そしてそれらに関わるものが広大な御方で、誰も御方への称賛を数え尽くすことができず、むしろ、御方は御自身を称えられたとおりです。荘厳さ、権威、王権において広大で、恩寵と恩恵において広大で、気前のよさと寛大さにおいて偉大です。",
-          "quotes": [],
-          "back": "Al-Wasi: vast in attributes and qualities and what they bear on, so that no one can count His praise; rather He is as He praised Himself; vast in greatness, authority and dominion, vast in bounty and kindness, great in munificence and generosity.",
+          "tr": "アル・ワースィは、属性と形容、そしてそれらに関わるものが広大な御方で、ハディースの言葉で言えば«لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه»。御方は荘厳さ、権威、王権において広大で、恩寵と恩恵において広大で、気前のよさと寛大さにおいて偉大です。",
+          "quotes": [
+            {
+              "kind": "arabic",
+              "text": "لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه",
+              "source": "hadith:3566",
+              "en": {
+                "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+                "source": "hadeethenc:3566",
+                "translator": "HadeethEnc"
+              }
+            }
+          ],
+          "back": "Al-Wasi is the One vast in attributes and qualities and what relates to them, so that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself». He is vast in majesty, authority and kingship, vast in grace and favour, great in munificence and generosity.",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
-          "translatorBack": "Al-Wasi is vast in attributes and descriptions and what relates to them, such that no one can count praise of Him; rather, He is as He praised Himself: vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility.",
-          "review": {
-            "status": "pass",
-            "fixed": true,
-            "note": "item: «الجود» is munificence (気前のよさ, as 13.easy.0 writes it), not «寛容» (tolerance)"
-          }
+          "status": "draft",
+          "reviewer": null,
+          "translatorBack": "Al-Wasi is the One vast in attributes and qualities and what relates to them, so that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself». He is vast in majesty, authority and kingship, vast in grace and favour, great in munificence and generosity."
         },
         {
           "id": "name-78.meaning.1",
