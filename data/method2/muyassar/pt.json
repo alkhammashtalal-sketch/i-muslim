@@ -59932,9 +59932,9 @@
    "text": "Não percorreram os descrentes de Makkah “na terra, para olhar como foi o fim dos que foram antes deles” [35:44, tradução do significado, Nasr], tais como Ad, Thamud e os seus semelhantes, e que destruição os atingiu e que ruína às suas moradas, quando desmentiram os Mensageiros, e esses descrentes eram mais fortes em poder e violência do que os descrentes de Makkah? “E não é admissível que cousa alguma escape a Allah, nem nos céus nem na terra. Por certo, Ele é Onisciente” [35:44, tradução do significado, Nasr] das suas ações, Poderoso para os destruir.",
    "backSentences": [
     "Have the disbelievers of Makkah not traveled “in the land and seen how was the end of those before them” [35:44, translation of the meaning, Nasr], such as Ad, Thamud and their like, and what destruction struck them and what ruin their dwellings, when they called the messengers liars, and those disbelievers were stronger in power and might than the disbelievers of Makkah?",
-    "And “And it is not for Allah that anything should escape Him in the heavens or on the earth. Indeed, He is All-Knowing” [35:44, translation of the meaning, Nasr] of their actions, Powerful to destroy them."
+    "And “it is not for Allah that anything should escape Him in the heavens or on the earth. Indeed, He is All-Knowing” [35:44, translation of the meaning, Nasr] of their actions, Powerful to destroy them."
    ],
-   "backTranslation": "Have the disbelievers of Makkah not traveled “in the land and seen how was the end of those before them” [35:44, translation of the meaning, Nasr], such as Ad, Thamud and their like, and what destruction struck them and what ruin their dwellings, when they called the messengers liars, and those disbelievers were stronger in power and might than the disbelievers of Makkah? And “And it is not for Allah that anything should escape Him in the heavens or on the earth. Indeed, He is All-Knowing” [35:44, translation of the meaning, Nasr] of their actions, Powerful to destroy them.",
+   "backTranslation": "Have the disbelievers of Makkah not traveled “in the land and seen how was the end of those before them” [35:44, translation of the meaning, Nasr], such as Ad, Thamud and their like, and what destruction struck them and what ruin their dwellings, when they called the messengers liars, and those disbelievers were stronger in power and might than the disbelievers of Makkah? And “it is not for Allah that anything should escape Him in the heavens or on the earth. Indeed, He is All-Knowing” [35:44, translation of the meaning, Nasr] of their actions, Powerful to destroy them.",
    "glossaryTerms": [
     "m.allah",
     "m.makkah",
@@ -84999,58 +84999,72 @@
    "id": "quran:61:4",
    "ar": "إن الله يحب الذين يقاتلون في سبيله صفًا كأنهم بنيان متراص محكم لا ينفذ منه العدو. وفي الآية بيان فضل الجهاد والمجاهدين؛ لمحبة الله سبحانه لعباده المؤمنين إذا صفُّوا مواجهين لأعداء الله، يقاتلونهم في سبيله.",
    "sentences": [
-    "(inna llaha yuhibbu lladhina yuqatiluna fi sabilihi saffan ka-annahum bunyanun) compacta e sólida, pela qual o inimigo não penetra.",
+    "“Por certo, Allah ama os que combatem em Seu caminho, em fileira, como se fossem edificações ligadas por chumbo” [61:4, tradução do significado, Nasr], compactas e sólidas, pelas quais o inimigo não penetra.",
     "No versículo há o esclarecimento do mérito do jihad e dos que se esforçam;",
     "porque Allah, glorificado seja, ama os Seus servos crentes quando se alinham em fileiras diante dos inimigos de Allah, combatendo-os no Seu caminho."
    ],
-   "text": "(inna llaha yuhibbu lladhina yuqatiluna fi sabilihi saffan ka-annahum bunyanun) compacta e sólida, pela qual o inimigo não penetra. No versículo há o esclarecimento do mérito do jihad e dos que se esforçam; porque Allah, glorificado seja, ama os Seus servos crentes quando se alinham em fileiras diante dos inimigos de Allah, combatendo-os no Seu caminho.",
+   "text": "“Por certo, Allah ama os que combatem em Seu caminho, em fileira, como se fossem edificações ligadas por chumbo” [61:4, tradução do significado, Nasr], compactas e sólidas, pelas quais o inimigo não penetra. No versículo há o esclarecimento do mérito do jihad e dos que se esforçam; porque Allah, glorificado seja, ama os Seus servos crentes quando se alinham em fileiras diante dos inimigos de Allah, combatendo-os no Seu caminho.",
    "backSentences": [
-    "(inna llaha yuhibbu lladhina yuqatiluna fi sabilihi saffan ka-annahum bunyanun) firmly compacted through which the enemy cannot pass.",
+    "“Indeed, Allah loves those who fight in His cause in a row as though they are a structure joined firmly” [61:4, translation of the meaning, Nasr], compacted and solid, through which the enemy cannot pass.",
     "In the ayah is an explanation of the merit of jihad and of those who strive;",
     "because Allah, glorified be He, loves His believing servants when they line up facing the enemies of Allah, fighting them in His way."
    ],
-   "backTranslation": "(inna llaha yuhibbu lladhina yuqatiluna fi sabilihi saffan ka-annahum bunyanun) firmly compacted through which the enemy cannot pass. In the ayah is an explanation of the merit of jihad and of those who strive; because Allah, glorified be He, loves His believing servants when they line up facing the enemies of Allah, fighting them in His way.",
+   "backTranslation": "“Indeed, Allah loves those who fight in His cause in a row as though they are a structure joined firmly” [61:4, translation of the meaning, Nasr], compacted and solid, through which the enemy cannot pass. In the ayah is an explanation of the merit of jihad and of those who strive; because Allah, glorified be He, loves His believing servants when they line up facing the enemies of Allah, fighting them in His way.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun"
    ],
-   "partialQuotes": [
-    {
-     "ref": "61:4",
-     "ar": "إن الله يحب الذين يقاتلون في سبيله صفًا كأنهم بنيان"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "61:4",
+     "sura": 61,
+     "aya": 4,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Por certo, Allah ama os que combatem em Seu caminho, em fileira, como se fossem edificações ligadas por chumbo",
+     "ar": "إِنَّ اللَّهَ يُحِبُّ الَّذِينَ يُقَاتِلُونَ فِي سَبِيلِهِ صَفًّا كَأَنَّهُم بُنْيَانٌ مَّرْصُوصٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:61:6",
    "ar": "واذكر -أيها الرسول لقومك- حين قال عيسى ابن مريم لقومه: إني رسول الله إليكم، مصدِّقًا لما جاء قبلي من التوراة، وشاهدًا بصدق رسول يأتي من بعدي اسمه \"أحمد\"، وهو محمد صلى الله عليه وسلم، وداعيًا إلى التصديق به، فلما جاءهم محمد صلى الله عليه وسلم بالآيات الواضحات، قالوا: هـذا الذي جئتنا به سحر بيِّن.",
    "sentences": [
-    "E menciona, ó Mensageiro, ao teu povo, quando Jesus, filho de Maria, disse ao seu povo: (inni rasulu llahi ilaykum musaddiqan lima) veio antes de mim da Torá, e testemunhando a veracidade de um mensageiro que virá depois de mim, cujo nome é Ahmad, que é Muhammad ﷺ, e chamando a crer nele; e, quando Muhammad ﷺ lhes chegou com os sinais claros, disseram: Isto que nos trouxeste é magia evidente."
+    "E menciona, ó Mensageiro, ao teu povo, quando Jesus, filho de Maria, disse ao seu povo: “Por certo, sou para vós o Mensageiro de Allah, para confirmar a Torá, que havia antes de mim” [61:6, tradução do significado, Nasr], e testemunhando a veracidade de um mensageiro que virá depois de mim, cujo nome é Ahmad, que é Muhammad ﷺ, e chamando a crer nele; e, quando Muhammad ﷺ lhes chegou com os sinais claros, disseram: Isto que nos trouxeste é magia evidente."
    ],
-   "text": "E menciona, ó Mensageiro, ao teu povo, quando Jesus, filho de Maria, disse ao seu povo: (inni rasulu llahi ilaykum musaddiqan lima) veio antes de mim da Torá, e testemunhando a veracidade de um mensageiro que virá depois de mim, cujo nome é Ahmad, que é Muhammad ﷺ, e chamando a crer nele; e, quando Muhammad ﷺ lhes chegou com os sinais claros, disseram: Isto que nos trouxeste é magia evidente.",
+   "text": "E menciona, ó Mensageiro, ao teu povo, quando Jesus, filho de Maria, disse ao seu povo: “Por certo, sou para vós o Mensageiro de Allah, para confirmar a Torá, que havia antes de mim” [61:6, tradução do significado, Nasr], e testemunhando a veracidade de um mensageiro que virá depois de mim, cujo nome é Ahmad, que é Muhammad ﷺ, e chamando a crer nele; e, quando Muhammad ﷺ lhes chegou com os sinais claros, disseram: Isto que nos trouxeste é magia evidente.",
    "backSentences": [
-    "And mention, O Messenger, to your people, when 'Isa son of Maryam said to his people: (inni rasulu llahi ilaykum musaddiqan lima) came before me of the Torah, and bearing witness to the truthfulness of a messenger who will come after me whose name is Ahmad, who is Muhammad ﷺ, and calling to believing in him; then when Muhammad ﷺ came to them with the clear signs, they said: This which you have brought us is plain magic."
+    "And mention, O Messenger, to your people, when 'Isa son of Maryam said to his people: “Indeed, I am the messenger of Allah to you, confirming what came before me of the Torah” [61:6, translation of the meaning, Nasr], and bearing witness to the truthfulness of a messenger who will come after me whose name is Ahmad, who is Muhammad ﷺ, and calling to believing in him; then when Muhammad ﷺ came to them with the clear signs, they said: This which you have brought us is plain magic."
    ],
-   "backTranslation": "And mention, O Messenger, to your people, when 'Isa son of Maryam said to his people: (inni rasulu llahi ilaykum musaddiqan lima) came before me of the Torah, and bearing witness to the truthfulness of a messenger who will come after me whose name is Ahmad, who is Muhammad ﷺ, and calling to believing in him; then when Muhammad ﷺ came to them with the clear signs, they said: This which you have brought us is plain magic.",
+   "backTranslation": "And mention, O Messenger, to your people, when 'Isa son of Maryam said to his people: “Indeed, I am the messenger of Allah to you, confirming what came before me of the Torah” [61:6, translation of the meaning, Nasr], and bearing witness to the truthfulness of a messenger who will come after me whose name is Ahmad, who is Muhammad ﷺ, and calling to believing in him; then when Muhammad ﷺ came to them with the clear signs, they said: This which you have brought us is plain magic.",
    "glossaryTerms": [
     "m.isa",
     "m.rasul",
     "m.saw"
    ],
-   "partialQuotes": [
-    {
-     "ref": "61:6",
-     "ar": "إني رسول الله إليكم، مصدِّقًا لما"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "61:6",
+     "sura": 61,
+     "aya": 6,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Por certo, sou para vós o Mensageiro de Allah, para confirmar a Torá, que havia antes de mim",
+     "ar": "إِنِّي رَسُولُ اللَّهِ إِلَيْكُم مُّصَدِّقًا لِّمَا بَيْنَ يَدَيَّ مِنَ التَّوْرَاةِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:61:9",
@@ -85101,32 +85115,41 @@
    "id": "quran:61:11",
    "ar": "تداومون على إيمانكم بالله ورسوله، وتجاهدون في سبيل الله؛ لنصرة دينه بما تملكون من الأموال والأنفس، ذلك خير لكم من تجارة الدنيا، إن كنتم تعلمون مضارَّ الأشياء ومنافعها، فامتثلوا ذلك.",
    "sentences": [
-    "Perseverais na vossa fé (bi-llahi wa-rasulihi wa-tujahiduna fi sabili llahi);",
+    "É perseverardes na vossa fé “em Allah e em Seu Mensageiro, e lutardes no caminho de Allah” [61:11, tradução do significado, Nasr];",
     "para socorrer a Sua religião com o que possuís de bens e de vidas; isso é melhor para vós do que o comércio deste mundo, se conheceis os danos e os benefícios das coisas; cumpri-o, pois."
    ],
-   "text": "Perseverais na vossa fé (bi-llahi wa-rasulihi wa-tujahiduna fi sabili llahi); para socorrer a Sua religião com o que possuís de bens e de vidas; isso é melhor para vós do que o comércio deste mundo, se conheceis os danos e os benefícios das coisas; cumpri-o, pois.",
+   "text": "É perseverardes na vossa fé “em Allah e em Seu Mensageiro, e lutardes no caminho de Allah” [61:11, tradução do significado, Nasr]; para socorrer a Sua religião com o que possuís de bens e de vidas; isso é melhor para vós do que o comércio deste mundo, se conheceis os danos e os benefícios das coisas; cumpri-o, pois.",
    "backSentences": [
-    "You persist in your faith (bi-llahi wa-rasulihi wa-tujahiduna fi sabili llahi);",
+    "It is that you persist in your faith “in Allah and His Messenger and strive in the cause of Allah” [61:11, translation of the meaning, Nasr];",
     "to support His religion with what you own of wealth and lives; that is better for you than the trade of this world, if you know the harms and benefits of things; so carry it out."
    ],
-   "backTranslation": "You persist in your faith (bi-llahi wa-rasulihi wa-tujahiduna fi sabili llahi); to support His religion with what you own of wealth and lives; that is better for you than the trade of this world, if you know the harms and benefits of things; so carry it out.",
+   "backTranslation": "It is that you persist in your faith “in Allah and His Messenger and strive in the cause of Allah” [61:11, translation of the meaning, Nasr]; to support His religion with what you own of wealth and lives; that is better for you than the trade of this world, if you know the harms and benefits of things; so carry it out.",
    "glossaryTerms": [
-    "m.dunya"
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
    ],
    "termExceptions": {
     "m.rasul": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)",
     "m.allah": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "61:11",
-     "ar": "بالله ورسوله، وتجاهدون في سبيل الله"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "61:11",
+     "sura": 61,
+     "aya": 11,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "em Allah e em Seu Mensageiro, e lutardes no caminho de Allah",
+     "ar": "بِاللَّهِ وَرَسُولِهِ وَتُجَاهِدُونَ فِي سَبِيلِ اللَّهِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:61:12",
@@ -85186,26 +85209,33 @@
    "id": "quran:62:1",
    "ar": "ينزِّه الله تعالى عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو وحده المالك لكل شيء، المتصرف فيه بلا منازع، المنزَّه عن كل نقص، العزيز الذي لا يغالَب، الحكيم في تدبيره وصنعه.",
    "sentences": [
-    "Allah, o Altíssimo, é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi); e somente Ele é o Dono de todas as coisas, que delas dispõe sem rival, isento de toda imperfeição, o Poderoso, que não é vencido, o Sábio na Sua gestão e na Sua obra."
+    "“O que há nos céus e o que há na terra glorificam a Allah” [62:1, tradução do significado, Nasr], o Altíssimo, declarando-O isento de tudo o que não Lhe convém; e somente Ele é o Dono de todas as coisas, que delas dispõe sem rival, isento de toda imperfeição, o Poderoso, que não é vencido, o Sábio na Sua gestão e na Sua obra."
    ],
-   "text": "Allah, o Altíssimo, é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi); e somente Ele é o Dono de todas as coisas, que delas dispõe sem rival, isento de toda imperfeição, o Poderoso, que não é vencido, o Sábio na Sua gestão e na Sua obra.",
+   "text": "“O que há nos céus e o que há na terra glorificam a Allah” [62:1, tradução do significado, Nasr], o Altíssimo, declarando-O isento de tudo o que não Lhe convém; e somente Ele é o Dono de todas as coisas, que delas dispõe sem rival, isento de toda imperfeição, o Poderoso, que não é vencido, o Sábio na Sua gestão e na Sua obra.",
    "backSentences": [
-    "Allah the Exalted is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi); and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making."
+    "“Whatever is in the heavens and whatever is on the earth glorifies Allah” [62:1, translation of the meaning, Nasr], the Exalted, declaring Him free of all that does not befit Him; and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making."
    ],
-   "backTranslation": "Allah the Exalted is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi); and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making.",
+   "backTranslation": "“Whatever is in the heavens and whatever is on the earth glorifies Allah” [62:1, translation of the meaning, Nasr], the Exalted, declaring Him free of all that does not befit Him; and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "62:1",
-     "ar": "ما في السموات وما في الأرض"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "62:1",
+     "sura": 62,
+     "aya": 1,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "O que há nos céus e o que há na terra glorificam a Allah",
+     "ar": "يُسَبِّحُ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:62:4",
@@ -85237,27 +85267,34 @@
    "id": "quran:62:6",
    "ar": "قل -أيها الرسول- للذين تمسكوا بالملة اليهودية المحرَّفة: إن ادَّعيتم- كذبًا- أنكم أحباء الله دون غيركم من الناس، فتمنَّوا الموت إن كنتم صادقين في ادِّعائكم حب الله لكم.",
    "sentences": [
-    "Dize, ó Mensageiro, aos que se apegam ao credo judaico adulterado: Se pretendeis, mentindo, que sois os amados de Allah, à exclusão das demais (an-nasi fa-tamannaw l-mawta in kuntum sadiqina) na vossa pretensão de que Allah vos ama."
+    "Dize, ó Mensageiro, aos que se apegam ao credo judaico adulterado: Se pretendeis, mentindo, que sois os amados de Allah, “com exclusão de outros homens, anelai à morte, se sois verídicos” [62:6, tradução do significado, Nasr] na vossa pretensão de que Allah vos ama."
    ],
-   "text": "Dize, ó Mensageiro, aos que se apegam ao credo judaico adulterado: Se pretendeis, mentindo, que sois os amados de Allah, à exclusão das demais (an-nasi fa-tamannaw l-mawta in kuntum sadiqina) na vossa pretensão de que Allah vos ama.",
+   "text": "Dize, ó Mensageiro, aos que se apegam ao credo judaico adulterado: Se pretendeis, mentindo, que sois os amados de Allah, “com exclusão de outros homens, anelai à morte, se sois verídicos” [62:6, tradução do significado, Nasr] na vossa pretensão de que Allah vos ama.",
    "backSentences": [
-    "Say, O Messenger, to those who hold to the altered Jewish creed: If you claim, falsely, that you are the beloved of Allah to the exclusion of other (an-nasi fa-tamannaw l-mawta in kuntum sadiqina) in your claim that Allah loves you."
+    "Say, O Messenger, to those who hold to the altered Jewish creed: If you claim, falsely, that you are the beloved of Allah “to the exclusion of other people, then wish for death, if you are truthful” [62:6, translation of the meaning, Nasr] in your claim that Allah loves you."
    ],
-   "backTranslation": "Say, O Messenger, to those who hold to the altered Jewish creed: If you claim, falsely, that you are the beloved of Allah to the exclusion of other (an-nasi fa-tamannaw l-mawta in kuntum sadiqina) in your claim that Allah loves you.",
+   "backTranslation": "Say, O Messenger, to those who hold to the altered Jewish creed: If you claim, falsely, that you are the beloved of Allah “to the exclusion of other people, then wish for death, if you are truthful” [62:6, translation of the meaning, Nasr] in your claim that Allah loves you.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "62:6",
-     "ar": "الناس، فتمنَّوا الموت إن كنتم صادقين"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "62:6",
+     "sura": 62,
+     "aya": 6,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "com exclusão de outros homens, anelai à morte, se sois verídicos",
+     "ar": "مِن دُونِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ إِن كُنتُمْ صَادِقِينَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:62:7",
@@ -85332,27 +85369,45 @@
    "id": "quran:63:1",
    "ar": "إذا حضر مجلسك المنافقون -أيها الرسول- قالوا بألسنتهم، نشهد إنك لرسول الله، والله يعلم إنك لرسول الله، والله يشهد إن المنافقين لكاذبون فيما أظهروه من شهادتهم لك، وحلفوا عليه بألسنتهم، وأضمروا الكفر به.",
    "sentences": [
-    "Quando os hipócritas comparecem à tua assembleia, ó Mensageiro, dizem com as suas línguas: (nashhadu innaka la-rasulu llahi wa-llahu ya'lamu innaka) és o Seu Mensageiro, e Allah testemunha que os hipócritas são mentirosos no testemunho que manifestaram a teu favor e juraram com as suas línguas, enquanto ocultavam a descrença nele."
+    "Quando os hipócritas comparecem à tua assembleia, ó Mensageiro, dizem com as suas línguas: “Testemunhamos que, por certo, tu és O Mensageiro de Allah” [63:1, tradução do significado, Nasr]; “E Allah sabe que, por certo, tu és Seu Mensageiro” [63:1, tradução do significado, Nasr], e Allah testemunha que os hipócritas são mentirosos no testemunho que manifestaram a teu favor e juraram com as suas línguas, enquanto ocultavam a descrença nele."
    ],
-   "text": "Quando os hipócritas comparecem à tua assembleia, ó Mensageiro, dizem com as suas línguas: (nashhadu innaka la-rasulu llahi wa-llahu ya'lamu innaka) és o Seu Mensageiro, e Allah testemunha que os hipócritas são mentirosos no testemunho que manifestaram a teu favor e juraram com as suas línguas, enquanto ocultavam a descrença nele.",
+   "text": "Quando os hipócritas comparecem à tua assembleia, ó Mensageiro, dizem com as suas línguas: “Testemunhamos que, por certo, tu és O Mensageiro de Allah” [63:1, tradução do significado, Nasr]; “E Allah sabe que, por certo, tu és Seu Mensageiro” [63:1, tradução do significado, Nasr], e Allah testemunha que os hipócritas são mentirosos no testemunho que manifestaram a teu favor e juraram com as suas línguas, enquanto ocultavam a descrença nele.",
    "backSentences": [
-    "When the hypocrites attend your gathering, O Messenger, they say with their tongues: (nashhadu innaka la-rasulu llahi wa-llahu ya'lamu innaka) are His Messenger, and Allah bears witness that the hypocrites are liars in the testimony to you that they displayed and swore to with their tongues, while they concealed disbelief in it."
+    "When the hypocrites attend your gathering, O Messenger, they say with their tongues: “We testify that you are the Messenger of Allah” [63:1, translation of the meaning, Nasr]; “And Allah knows that you are His Messenger” [63:1, translation of the meaning, Nasr], and Allah bears witness that the hypocrites are liars in the testimony to you that they displayed and swore to with their tongues, while they concealed disbelief in it."
    ],
-   "backTranslation": "When the hypocrites attend your gathering, O Messenger, they say with their tongues: (nashhadu innaka la-rasulu llahi wa-llahu ya'lamu innaka) are His Messenger, and Allah bears witness that the hypocrites are liars in the testimony to you that they displayed and swore to with their tongues, while they concealed disbelief in it.",
+   "backTranslation": "When the hypocrites attend your gathering, O Messenger, they say with their tongues: “We testify that you are the Messenger of Allah” [63:1, translation of the meaning, Nasr]; “And Allah knows that you are His Messenger” [63:1, translation of the meaning, Nasr], and Allah bears witness that the hypocrites are liars in the testimony to you that they displayed and swore to with their tongues, while they concealed disbelief in it.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "63:1",
-     "ar": "نشهد إنك لرسول الله، والله يعلم إنك"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "63:1",
+     "sura": 63,
+     "aya": 1,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Testemunhamos que, por certo, tu és O Mensageiro de Allah",
+     "ar": "نَشْهَدُ إِنَّكَ لَرَسُولُ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "63:1",
+     "sura": 63,
+     "aya": 1,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E Allah sabe que, por certo, tu és Seu Mensageiro",
+     "ar": "وَاللَّهُ يَعْلَمُ إِنَّكَ لَرَسُولُهُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:63:2",
@@ -85489,51 +85544,66 @@
    "id": "quran:63:11",
    "ar": "ولن يؤخر الله نفسًا إذا جاء وقت موتها، وانقضى عمرها، والله سبحانه خبير بالذي تعملونه من خير وشر، وسيجازيكم على ذلك.",
    "sentences": [
-    "(wa-lan yu'akhkhira llahu nafsan idha ja'a) o momento da sua morte e findar a sua vida; e Allah, glorificado seja, é Conhecedor do que fazeis de bem e de mal, e Ele vos retribuirá por isso."
+    "“E Allah não concederá prazo a uma alma, quando seu termo chegar” [63:11, tradução do significado, Nasr] – o momento da sua morte – e findar a sua vida; e Allah, glorificado seja, é Conhecedor do que fazeis de bem e de mal, e Ele vos retribuirá por isso."
    ],
-   "text": "(wa-lan yu'akhkhira llahu nafsan idha ja'a) o momento da sua morte e findar a sua vida; e Allah, glorificado seja, é Conhecedor do que fazeis de bem e de mal, e Ele vos retribuirá por isso.",
+   "text": "“E Allah não concederá prazo a uma alma, quando seu termo chegar” [63:11, tradução do significado, Nasr] – o momento da sua morte – e findar a sua vida; e Allah, glorificado seja, é Conhecedor do que fazeis de bem e de mal, e Ele vos retribuirá por isso.",
    "backSentences": [
-    "(wa-lan yu'akhkhira llahu nafsan idha ja'a) the time of its death and its life has ended; and Allah, glorified be He, is All-Aware of what you do of good and evil, and He will recompense you for that."
+    "“And never will Allah delay a soul when its time has come” [63:11, translation of the meaning, Nasr] – the time of its death – and its life has ended; and Allah, glorified be He, is All-Aware of what you do of good and evil, and He will recompense you for that."
    ],
-   "backTranslation": "(wa-lan yu'akhkhira llahu nafsan idha ja'a) the time of its death and its life has ended; and Allah, glorified be He, is All-Aware of what you do of good and evil, and He will recompense you for that.",
+   "backTranslation": "“And never will Allah delay a soul when its time has come” [63:11, translation of the meaning, Nasr] – the time of its death – and its life has ended; and Allah, glorified be He, is All-Aware of what you do of good and evil, and He will recompense you for that.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "63:11",
-     "ar": "ولن يؤخر الله نفسًا إذا جاء"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "63:11",
+     "sura": 63,
+     "aya": 11,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E Allah não concederá prazo a uma alma, quando seu termo chegar",
+     "ar": "وَلَن يُؤَخِّرَ اللَّهُ نَفْسًا إِذَا جَاءَ أَجَلُهَا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:64:1",
    "ar": "ينزِّه الله عما لا يليق به كل ما في السموات وما في الأرض، له سبحانه التصرف المطلق في كل شيء، وله الثناء الحسن الجميل، وهو على كل شيء قدير.",
    "sentences": [
-    "Allah é declarado isento do que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi lahu) – isto é: a Ele, glorificado seja, pertence a disposição absoluta de todas as coisas, e a Ele pertence o louvor bom e belo, e Ele tem poder sobre todas as coisas."
+    "“O que há nos céus e o que há na terra glorificam a Allah” [64:1, tradução do significado, Nasr], declarando-O isento do que não Lhe convém; a Ele, glorificado seja, pertence a disposição absoluta de todas as coisas, e a Ele pertence o louvor bom e belo, e Ele tem poder sobre todas as coisas."
    ],
-   "text": "Allah é declarado isento do que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi lahu) – isto é: a Ele, glorificado seja, pertence a disposição absoluta de todas as coisas, e a Ele pertence o louvor bom e belo, e Ele tem poder sobre todas as coisas.",
+   "text": "“O que há nos céus e o que há na terra glorificam a Allah” [64:1, tradução do significado, Nasr], declarando-O isento do que não Lhe convém; a Ele, glorificado seja, pertence a disposição absoluta de todas as coisas, e a Ele pertence o louvor bom e belo, e Ele tem poder sobre todas as coisas.",
    "backSentences": [
-    "Allah is declared free of what does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi lahu) – that is: to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things."
+    "“Whatever is in the heavens and whatever is on the earth glorifies Allah” [64:1, translation of the meaning, Nasr], declaring Him free of what does not befit Him; to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things."
    ],
-   "backTranslation": "Allah is declared free of what does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi lahu) – that is: to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things.",
+   "backTranslation": "“Whatever is in the heavens and whatever is on the earth glorifies Allah” [64:1, translation of the meaning, Nasr], declaring Him free of what does not befit Him; to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "64:1",
-     "ar": "ما في السموات وما في الأرض، له"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "64:1",
+     "sura": 64,
+     "aya": 1,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "O que há nos céus e o que há na terra glorificam a Allah",
+     "ar": "يُسَبِّحُ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true,
+     "edge": "له"
+    }
+   ]
   },
   {
    "id": "quran:64:2",
@@ -85578,28 +85648,36 @@
    "id": "quran:64:4",
    "ar": "يعلم سبحانه وتعالى كل ما في السموات والأرض، ويعلم ما تخفونه -أيها الناس- فيما بينكم وما تظهرونه. والله عليم بما تضمره الصدور وما تخفيه النفوس.",
    "sentences": [
-    "Ele, glorificado e exaltado seja, sabe tudo (ma fi s-samawati wa-l-ardi wa-ya'lamu ma) – Ele sabe o que ocultais, ó gente, entre vós e o que manifestais.",
+    "Ele, glorificado e exaltado seja, sabe tudo “o que há nos céus e na terra. E sabe” [64:4, tradução do significado, Nasr] o que ocultais, ó gente, entre vós e o que manifestais.",
     "E Allah conhece o que os peitos encerram e o que as almas escondem."
    ],
-   "text": "Ele, glorificado e exaltado seja, sabe tudo (ma fi s-samawati wa-l-ardi wa-ya'lamu ma) – Ele sabe o que ocultais, ó gente, entre vós e o que manifestais. E Allah conhece o que os peitos encerram e o que as almas escondem.",
+   "text": "Ele, glorificado e exaltado seja, sabe tudo “o que há nos céus e na terra. E sabe” [64:4, tradução do significado, Nasr] o que ocultais, ó gente, entre vós e o que manifestais. E Allah conhece o que os peitos encerram e o que as almas escondem.",
    "backSentences": [
-    "He, glorified and exalted, knows everything (ma fi s-samawati wa-l-ardi wa-ya'lamu ma) – He knows what you conceal, O people, among yourselves and what you disclose.",
+    "He, glorified and exalted, knows everything “what is within the heavens and the earth. And He knows” [64:4, translation of the meaning, Nasr] what you conceal, O people, among yourselves and what you disclose.",
     "And Allah knows what the breasts hide and what the souls conceal."
    ],
-   "backTranslation": "He, glorified and exalted, knows everything (ma fi s-samawati wa-l-ardi wa-ya'lamu ma) – He knows what you conceal, O people, among yourselves and what you disclose. And Allah knows what the breasts hide and what the souls conceal.",
+   "backTranslation": "He, glorified and exalted, knows everything “what is within the heavens and the earth. And He knows” [64:4, translation of the meaning, Nasr] what you conceal, O people, among yourselves and what you disclose. And Allah knows what the breasts hide and what the souls conceal.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "64:4",
-     "ar": "ما في السموات والأرض، ويعلم ما"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "64:4",
+     "sura": 64,
+     "aya": 4,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "o que há nos céus e na terra. E sabe",
+     "ar": "مَا فِي السَّمَاوَاتِ وَالْأَرْضِ وَيَعْلَمُ",
+     "span": true,
+     "edge": "ما"
+    }
+   ]
   },
   {
    "id": "quran:64:7",
@@ -85825,63 +85903,77 @@
    "id": "quran:65:2",
    "ar": "فإذا قاربت المطلقات نهاية عدتهن فراجعوهن مع حسن المعاشرة، والإنفاق عليهن، أو فارقوهن مع إيفاء حقهن، دون المضارَّة لهن، وأشهدوا على الرجعة أو المفارقة رجلين عدلين منكم، وأدُّوا- أيها الشهود- الشهادة خالصة لله لا لشيء آخر، ذلك الذي أمركم الله به يوعظ به مَن كان يؤمن بالله واليوم الآخر. ومن يخف الله فيعمل بما أمره به، ويجتنب ما نهاه عنه، يجعل له مخرجًا من كل ضيق، وييسِّر له أسباب الرزق من حيث لا يخطر على باله، ولا يكون في حسبانه. ومن يتوكل على الله فهو كافيه ما أهمَّه في جميع أموره. إن الله بالغ أمره، لا يفوته شيء، ولا يعجزه مطلوب، قد جعل الله لكل شيء أجلا ينتهي إليه، وتقديرًا لا يجاوزه.",
    "sentences": [
-    "Quando, pois, as divorciadas se aproximarem do fim do seu período de espera, retomai-as com boa convivência e sustentando-as, ou separai-vos delas pagando-lhes integralmente o seu direito, sem as prejudicar; e tomai como testemunhas da retomada ou da separação dois homens justos dentre vós; e prestai, ó testemunhas, o testemunho puramente por Allah e por nada mais; isso que Allah vos ordenou (yu'azu bihi man kana yu'minu bi-llahi wa-l-yawmi l-akhiri).",
-    "(wa-man) teme a Allah, agindo segundo o que Ele lhe ordenou e evitando o que lhe proibiu, Ele lhe dará uma saída de toda aflição e lhe facilitará os meios do sustento de onde nunca lhe passaria pela mente nem estaria nos seus cálculos.",
+    "Quando, pois, as divorciadas se aproximarem do fim do seu período de espera, retomai-as com boa convivência e sustentando-as, ou separai-vos delas pagando-lhes integralmente o seu direito, sem as prejudicar; e tomai como testemunhas da retomada ou da separação dois homens justos dentre vós; e prestai, ó testemunhas, o testemunho puramente por Allah e por nada mais; isso que Allah vos ordenou é aquilo “com que é exortado quem crê em Allah e no Derradeiro Dia” [65:2, tradução do significado, Nasr].",
+    "E quem teme a Allah, agindo segundo o que Ele lhe ordenou e evitando o que lhe proibiu, Ele lhe dará uma saída de toda aflição e lhe facilitará os meios do sustento de onde nunca lhe passaria pela mente nem estaria nos seus cálculos.",
     "E quem confia em Allah, Ele lhe basta no que o preocupa em todos os seus assuntos.",
     "Allah cumpre o Seu desígnio; nada Lhe escapa e nenhum objetivo O torna incapaz; Allah fixou para cada coisa um termo em que finda e uma medida que não ultrapassa."
    ],
-   "text": "Quando, pois, as divorciadas se aproximarem do fim do seu período de espera, retomai-as com boa convivência e sustentando-as, ou separai-vos delas pagando-lhes integralmente o seu direito, sem as prejudicar; e tomai como testemunhas da retomada ou da separação dois homens justos dentre vós; e prestai, ó testemunhas, o testemunho puramente por Allah e por nada mais; isso que Allah vos ordenou (yu'azu bihi man kana yu'minu bi-llahi wa-l-yawmi l-akhiri). (wa-man) teme a Allah, agindo segundo o que Ele lhe ordenou e evitando o que lhe proibiu, Ele lhe dará uma saída de toda aflição e lhe facilitará os meios do sustento de onde nunca lhe passaria pela mente nem estaria nos seus cálculos. E quem confia em Allah, Ele lhe basta no que o preocupa em todos os seus assuntos. Allah cumpre o Seu desígnio; nada Lhe escapa e nenhum objetivo O torna incapaz; Allah fixou para cada coisa um termo em que finda e uma medida que não ultrapassa.",
+   "text": "Quando, pois, as divorciadas se aproximarem do fim do seu período de espera, retomai-as com boa convivência e sustentando-as, ou separai-vos delas pagando-lhes integralmente o seu direito, sem as prejudicar; e tomai como testemunhas da retomada ou da separação dois homens justos dentre vós; e prestai, ó testemunhas, o testemunho puramente por Allah e por nada mais; isso que Allah vos ordenou é aquilo “com que é exortado quem crê em Allah e no Derradeiro Dia” [65:2, tradução do significado, Nasr]. E quem teme a Allah, agindo segundo o que Ele lhe ordenou e evitando o que lhe proibiu, Ele lhe dará uma saída de toda aflição e lhe facilitará os meios do sustento de onde nunca lhe passaria pela mente nem estaria nos seus cálculos. E quem confia em Allah, Ele lhe basta no que o preocupa em todos os seus assuntos. Allah cumpre o Seu desígnio; nada Lhe escapa e nenhum objetivo O torna incapaz; Allah fixou para cada coisa um termo em que finda e uma medida que não ultrapassa.",
    "backSentences": [
-    "So when the divorced women approach the end of their waiting period, take them back with good companionship and spending on them, or part from them giving them their due in full, without harming them; and take as witnesses to the taking back or the parting two just men from among you; and give, O witnesses, the testimony purely for Allah and for nothing else; that which Allah has commanded you (yu'azu bihi man kana yu'minu bi-llahi wa-l-yawmi l-akhiri).",
-    "(wa-man) fears Allah, acting by what He commanded him and avoiding what He forbade him, He makes for him a way out of every difficulty, and makes easy for him the means of provision from where it never crosses his mind and is not in his reckoning.",
+    "So when the divorced women approach the end of their waiting period, take them back with good companionship and spending on them, or part from them giving them their due in full, without harming them; and take as witnesses to the taking back or the parting two just men from among you; and give, O witnesses, the testimony purely for Allah and for nothing else; that which Allah has commanded you is that “by which is admonished whoever believes in Allah and the Last Day” [65:2, translation of the meaning, Nasr].",
+    "And whoever fears Allah, acting by what He commanded him and avoiding what He forbade him, He makes for him a way out of every difficulty, and makes easy for him the means of provision from where it never crosses his mind and is not in his reckoning.",
     "And whoever relies on Allah, He is sufficient for him in what concerns him in all his affairs.",
     "Allah accomplishes His purpose; nothing escapes Him and no aim frustrates Him; Allah has set for everything a term at which it ends and a measure it does not exceed."
    ],
-   "backTranslation": "So when the divorced women approach the end of their waiting period, take them back with good companionship and spending on them, or part from them giving them their due in full, without harming them; and take as witnesses to the taking back or the parting two just men from among you; and give, O witnesses, the testimony purely for Allah and for nothing else; that which Allah has commanded you (yu'azu bihi man kana yu'minu bi-llahi wa-l-yawmi l-akhiri). (wa-man) fears Allah, acting by what He commanded him and avoiding what He forbade him, He makes for him a way out of every difficulty, and makes easy for him the means of provision from where it never crosses his mind and is not in his reckoning. And whoever relies on Allah, He is sufficient for him in what concerns him in all his affairs. Allah accomplishes His purpose; nothing escapes Him and no aim frustrates Him; Allah has set for everything a term at which it ends and a measure it does not exceed.",
+   "backTranslation": "So when the divorced women approach the end of their waiting period, take them back with good companionship and spending on them, or part from them giving them their due in full, without harming them; and take as witnesses to the taking back or the parting two just men from among you; and give, O witnesses, the testimony purely for Allah and for nothing else; that which Allah has commanded you is that “by which is admonished whoever believes in Allah and the Last Day” [65:2, translation of the meaning, Nasr]. And whoever fears Allah, acting by what He commanded him and avoiding what He forbade him, He makes for him a way out of every difficulty, and makes easy for him the means of provision from where it never crosses his mind and is not in his reckoning. And whoever relies on Allah, He is sufficient for him in what concerns him in all his affairs. Allah accomplishes His purpose; nothing escapes Him and no aim frustrates Him; Allah has set for everything a term at which it ends and a measure it does not exceed.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "65:2",
-     "ar": "يوعظ به مَن كان يؤمن بالله واليوم الآخر. ومن"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "65:2",
+     "sura": 65,
+     "aya": 2,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "com que é exortado quem crê em Allah e no Derradeiro Dia",
+     "ar": "يُوعَظُ بِهِ مَن كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:65:3",
    "ar": "فإذا قاربت المطلقات نهاية عدتهن فراجعوهن مع حسن المعاشرة، والإنفاق عليهن، أو فارقوهن مع إيفاء حقهن، دون المضارَّة لهن، وأشهدوا على الرجعة أو المفارقة رجلين عدلين منكم، وأدُّوا- أيها الشهود- الشهادة خالصة لله لا لشيء آخر، ذلك الذي أمركم الله به يوعظ به مَن كان يؤمن بالله واليوم الآخر. ومن يخف الله فيعمل بما أمره به، ويجتنب ما نهاه عنه، يجعل له مخرجًا من كل ضيق، وييسِّر له أسباب الرزق من حيث لا يخطر على باله، ولا يكون في حسبانه. ومن يتوكل على الله فهو كافيه ما أهمَّه في جميع أموره. إن الله بالغ أمره، لا يفوته شيء، ولا يعجزه مطلوب، قد جعل الله لكل شيء أجلا ينتهي إليه، وتقديرًا لا يجاوزه.",
    "sentences": [
-    "Quando, pois, as divorciadas se aproximarem do fim do seu período de espera, retomai-as com boa convivência e sustentando-as, ou separai-vos delas pagando-lhes integralmente o seu direito, sem as prejudicar; e tomai como testemunhas da retomada ou da separação dois homens justos dentre vós; e prestai, ó testemunhas, o testemunho puramente por Allah e por nada mais; isso que Allah vos ordenou (yu'azu bihi man kana yu'minu bi-llahi wa-l-yawmi l-akhiri).",
-    "(wa-man) teme a Allah, agindo segundo o que Ele lhe ordenou e evitando o que lhe proibiu, Ele lhe dará uma saída de toda aflição e lhe facilitará os meios do sustento de onde nunca lhe passaria pela mente nem estaria nos seus cálculos.",
+    "Quando, pois, as divorciadas se aproximarem do fim do seu período de espera, retomai-as com boa convivência e sustentando-as, ou separai-vos delas pagando-lhes integralmente o seu direito, sem as prejudicar; e tomai como testemunhas da retomada ou da separação dois homens justos dentre vós; e prestai, ó testemunhas, o testemunho puramente por Allah e por nada mais; isso que Allah vos ordenou é aquilo “com que é exortado quem crê em Allah e no Derradeiro Dia” [65:2, tradução do significado, Nasr].",
+    "E quem teme a Allah, agindo segundo o que Ele lhe ordenou e evitando o que lhe proibiu, Ele lhe dará uma saída de toda aflição e lhe facilitará os meios do sustento de onde nunca lhe passaria pela mente nem estaria nos seus cálculos.",
     "E quem confia em Allah, Ele lhe basta no que o preocupa em todos os seus assuntos.",
     "Allah cumpre o Seu desígnio; nada Lhe escapa e nenhum objetivo O torna incapaz; Allah fixou para cada coisa um termo em que finda e uma medida que não ultrapassa."
    ],
-   "text": "Quando, pois, as divorciadas se aproximarem do fim do seu período de espera, retomai-as com boa convivência e sustentando-as, ou separai-vos delas pagando-lhes integralmente o seu direito, sem as prejudicar; e tomai como testemunhas da retomada ou da separação dois homens justos dentre vós; e prestai, ó testemunhas, o testemunho puramente por Allah e por nada mais; isso que Allah vos ordenou (yu'azu bihi man kana yu'minu bi-llahi wa-l-yawmi l-akhiri). (wa-man) teme a Allah, agindo segundo o que Ele lhe ordenou e evitando o que lhe proibiu, Ele lhe dará uma saída de toda aflição e lhe facilitará os meios do sustento de onde nunca lhe passaria pela mente nem estaria nos seus cálculos. E quem confia em Allah, Ele lhe basta no que o preocupa em todos os seus assuntos. Allah cumpre o Seu desígnio; nada Lhe escapa e nenhum objetivo O torna incapaz; Allah fixou para cada coisa um termo em que finda e uma medida que não ultrapassa.",
+   "text": "Quando, pois, as divorciadas se aproximarem do fim do seu período de espera, retomai-as com boa convivência e sustentando-as, ou separai-vos delas pagando-lhes integralmente o seu direito, sem as prejudicar; e tomai como testemunhas da retomada ou da separação dois homens justos dentre vós; e prestai, ó testemunhas, o testemunho puramente por Allah e por nada mais; isso que Allah vos ordenou é aquilo “com que é exortado quem crê em Allah e no Derradeiro Dia” [65:2, tradução do significado, Nasr]. E quem teme a Allah, agindo segundo o que Ele lhe ordenou e evitando o que lhe proibiu, Ele lhe dará uma saída de toda aflição e lhe facilitará os meios do sustento de onde nunca lhe passaria pela mente nem estaria nos seus cálculos. E quem confia em Allah, Ele lhe basta no que o preocupa em todos os seus assuntos. Allah cumpre o Seu desígnio; nada Lhe escapa e nenhum objetivo O torna incapaz; Allah fixou para cada coisa um termo em que finda e uma medida que não ultrapassa.",
    "backSentences": [
-    "So when the divorced women approach the end of their waiting period, take them back with good companionship and spending on them, or part from them giving them their due in full, without harming them; and take as witnesses to the taking back or the parting two just men from among you; and give, O witnesses, the testimony purely for Allah and for nothing else; that which Allah has commanded you (yu'azu bihi man kana yu'minu bi-llahi wa-l-yawmi l-akhiri).",
-    "(wa-man) fears Allah, acting by what He commanded him and avoiding what He forbade him, He makes for him a way out of every difficulty, and makes easy for him the means of provision from where it never crosses his mind and is not in his reckoning.",
+    "So when the divorced women approach the end of their waiting period, take them back with good companionship and spending on them, or part from them giving them their due in full, without harming them; and take as witnesses to the taking back or the parting two just men from among you; and give, O witnesses, the testimony purely for Allah and for nothing else; that which Allah has commanded you is that “by which is admonished whoever believes in Allah and the Last Day” [65:2, translation of the meaning, Nasr].",
+    "And whoever fears Allah, acting by what He commanded him and avoiding what He forbade him, He makes for him a way out of every difficulty, and makes easy for him the means of provision from where it never crosses his mind and is not in his reckoning.",
     "And whoever relies on Allah, He is sufficient for him in what concerns him in all his affairs.",
     "Allah accomplishes His purpose; nothing escapes Him and no aim frustrates Him; Allah has set for everything a term at which it ends and a measure it does not exceed."
    ],
-   "backTranslation": "So when the divorced women approach the end of their waiting period, take them back with good companionship and spending on them, or part from them giving them their due in full, without harming them; and take as witnesses to the taking back or the parting two just men from among you; and give, O witnesses, the testimony purely for Allah and for nothing else; that which Allah has commanded you (yu'azu bihi man kana yu'minu bi-llahi wa-l-yawmi l-akhiri). (wa-man) fears Allah, acting by what He commanded him and avoiding what He forbade him, He makes for him a way out of every difficulty, and makes easy for him the means of provision from where it never crosses his mind and is not in his reckoning. And whoever relies on Allah, He is sufficient for him in what concerns him in all his affairs. Allah accomplishes His purpose; nothing escapes Him and no aim frustrates Him; Allah has set for everything a term at which it ends and a measure it does not exceed.",
+   "backTranslation": "So when the divorced women approach the end of their waiting period, take them back with good companionship and spending on them, or part from them giving them their due in full, without harming them; and take as witnesses to the taking back or the parting two just men from among you; and give, O witnesses, the testimony purely for Allah and for nothing else; that which Allah has commanded you is that “by which is admonished whoever believes in Allah and the Last Day” [65:2, translation of the meaning, Nasr]. And whoever fears Allah, acting by what He commanded him and avoiding what He forbade him, He makes for him a way out of every difficulty, and makes easy for him the means of provision from where it never crosses his mind and is not in his reckoning. And whoever relies on Allah, He is sufficient for him in what concerns him in all his affairs. Allah accomplishes His purpose; nothing escapes Him and no aim frustrates Him; Allah has set for everything a term at which it ends and a measure it does not exceed.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "65:2",
-     "ar": "يوعظ به مَن كان يؤمن بالله واليوم الآخر. ومن"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "65:2",
+     "sura": 65,
+     "aya": 2,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "com que é exortado quem crê em Allah e no Derradeiro Dia",
+     "ar": "يُوعَظُ بِهِ مَن كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:65:5",
@@ -86032,35 +86124,56 @@
    "ar": "الله وحده هو الذي خلق سبع سموات، وخلق سبعًا من الأرَضين، وأنزل الأمر مما أوحاه الله إلى رسله وما يدبِّر به خلقه بين السموات والأرض؛ لتعلموا- أيها الناس- أن الله على كل شيء قدير لا يعجزه شيء، وأن الله قد أحاط بكل شيء علمًا، فلا يخرج شيء عن علمه وقدرته.",
    "sentences": [
     "Somente Allah é Quem criou sete céus, e criou das terras sete, e faz descer a ordem, do que Allah revela aos Seus mensageiros e daquilo com que gere a Sua criação, entre os céus e a terra;",
-    "(li-ta'lamu) – ó gente – (anna llaha 'ala kulli shay'in qadirun), nada O torna incapaz, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), e nada sai do Seu conhecimento e do Seu poder."
+    "“para que saibais” [65:12, tradução do significado, Nasr] – ó gente – “que Allah, sobre todas as cousas, é Onipotente” [65:12, tradução do significado, Nasr], nada O torna incapaz, “e que Allah, com efeito, abarca todas as cousas, em ciência” [65:12, tradução do significado, Nasr], e nada sai do Seu conhecimento e do Seu poder."
    ],
-   "text": "Somente Allah é Quem criou sete céus, e criou das terras sete, e faz descer a ordem, do que Allah revela aos Seus mensageiros e daquilo com que gere a Sua criação, entre os céus e a terra; (li-ta'lamu) – ó gente – (anna llaha 'ala kulli shay'in qadirun), nada O torna incapaz, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), e nada sai do Seu conhecimento e do Seu poder.",
+   "text": "Somente Allah é Quem criou sete céus, e criou das terras sete, e faz descer a ordem, do que Allah revela aos Seus mensageiros e daquilo com que gere a Sua criação, entre os céus e a terra; “para que saibais” [65:12, tradução do significado, Nasr] – ó gente – “que Allah, sobre todas as cousas, é Onipotente” [65:12, tradução do significado, Nasr], nada O torna incapaz, “e que Allah, com efeito, abarca todas as cousas, em ciência” [65:12, tradução do significado, Nasr], e nada sai do Seu conhecimento e do Seu poder.",
    "backSentences": [
     "Allah alone is the One who created seven heavens and created of the earths seven, and sends down the command, of what Allah reveals to His messengers and that by which He manages His creation, between the heavens and the earth;",
-    "(li-ta'lamu) – o people – (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power."
+    "“that you may know” [65:12, translation of the meaning, Nasr] – O people – “that Allah is over all things competent” [65:12, translation of the meaning, Nasr], nothing frustrates Him, “and that Allah has encompassed all things in knowledge” [65:12, translation of the meaning, Nasr], so nothing goes beyond His knowledge and power."
    ],
-   "backTranslation": "Allah alone is the One who created seven heavens and created of the earths seven, and sends down the command, of what Allah reveals to His messengers and that by which He manages His creation, between the heavens and the earth; (li-ta'lamu) – o people – (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power.",
+   "backTranslation": "Allah alone is the One who created seven heavens and created of the earths seven, and sends down the command, of what Allah reveals to His messengers and that by which He manages His creation, between the heavens and the earth; “that you may know” [65:12, translation of the meaning, Nasr] – O people – “that Allah is over all things competent” [65:12, translation of the meaning, Nasr], nothing frustrates Him, “and that Allah has encompassed all things in knowledge” [65:12, translation of the meaning, Nasr], so nothing goes beyond His knowledge and power.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "65:12",
-     "ar": "لتعلموا"
-    },
-    {
-     "ref": "65:12",
-     "ar": "أن الله على كل شيء قدير"
-    },
-    {
-     "ref": "65:12",
-     "ar": "وأن الله قد أحاط بكل شيء علمًا"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "65:12",
+     "sura": 65,
+     "aya": 12,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "para que saibais",
+     "ar": "لِتَعْلَمُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "65:12",
+     "sura": 65,
+     "aya": 12,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "que Allah, sobre todas as cousas, é Onipotente",
+     "ar": "أَنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "65:12",
+     "sura": 65,
+     "aya": 12,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e que Allah, com efeito, abarca todas as cousas, em ciência",
+     "ar": "وَأَنَّ اللَّهَ قَدْ أَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:66:2",
