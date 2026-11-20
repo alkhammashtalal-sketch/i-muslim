@@ -1919,6 +1919,33 @@
    "back": "Matar al-Warraq",
    "how": "transliteration",
    "note": "Matar al-Warraq in Ibn Kathir's list on 4:85 (70.meaning.2)"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "አል-አዕመሽ",
+   "back": "al-Amash",
+   "how": "transliteration",
+   "note": "the tabi'i narrator in the isnad of the card of as-Samad (89.deep.2)"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "ሸቂቅ",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "note": "Shaqiq ibn Salamah, in the same isnad; the Arabic reads «عن شقيق عن أبي وائل» and the translation follows the card as it is (Shaqiq ibn Salamah is known as Abu Wa'il)"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "አቡ ዋኢል",
+   "back": "Abu Wa'il",
+   "how": "transliteration",
+   "note": "the same isnad; the genitive form as the card writes it",
+   "arForms": [
+    "أبي وائل"
+   ]
   }
  },
  "templates": {
