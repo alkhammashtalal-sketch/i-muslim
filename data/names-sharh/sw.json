@@ -2554,7 +2554,7 @@
    }
   },
   "32": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr, Al-ʿAlīm: ni yule ambaye elimu yake imezunguka yaliyo dhahiri na yaliyo ndani, siri na yaliyo wazi, yaliyo wajibu, yasiyowezekana na yanayowezekana; na ulimwengu wa juu na wa chini, na yaliyopita, yaliyopo na yajayo, «hakifichikani chochote kwake» miongoni mwa vitu",
@@ -2611,17 +2611,6 @@
      "basis": {
       "tr": "Na hakika elimu za viumbe, licha ya upana wake na utofauti wa aina zake, zikihusishwa na elimu ya Mwenyezi Mungu hufifia na kutoweka"
      }
-    },
-    "deep.1": {
-     "tr": "Basi Yeye ndiye ambaye, kwa maneno ya Aya, «anawafundisha ambayo hamkuwa mnayajua», na akawapa uwezo juu ya yale ambayo hawakuwa na uwezo nayo.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "anawafundisha ambayo hamkuwa mnayajua",
-       "source": "quran:2:151",
-       "translator": "Rowad Translation Center (QuranEnc swahili_rwwad 1.0.5)"
-      }
-     ]
     },
     "deep.2": {
      "tr": "Basi inampasa muumini anayeinasihi nafsi yake atumie kadiri ya uwezo wake katika kuyajua majina ya Mwenyezi Mungu na sifa zake na kumtakasa, na alifanye suala hili kuwa muhimu zaidi kwake kuliko masuala mengine"
@@ -5835,11 +5824,8 @@
    }
   },
   "78": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Al-Wāsiʿ katika sifa na vielezo vyake na yanayohusiana nayo, kwa namna ambayo hakuna anayeweza kuhesabu sifa juu yake, bali Yeye ni kama alivyoisifu nafsi yake, mwenye ukuu mpana, na mamlaka, na ufalme, mwenye fadhila pana, na ihsani, mkuu wa ukarimu na kutoa"
-    },
     "meaning.1": {
      "tr": "Na Yeye - Aliyetukuka - ni mwenye fadhila pana na sifa kuu, anajua siri zenu na nia zenu."
     },
