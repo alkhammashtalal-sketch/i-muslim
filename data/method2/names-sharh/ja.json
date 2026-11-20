@@ -10206,12 +10206,17 @@
      "url": "https://shamela.ws/book/10090/56#p4",
      "tr": "アル・カイユームとは、諸天と大地の者たちのために、彼らの采配と糧と、そのあらゆる状態を司る御方です。",
      "quotes": [],
-     "back": "Al-Qayyum is the One who, for the people of the heavens and the earth, takes charge of their management, their provisions and all their conditions.",
+     "back": "Al-Qayyum: the One who, for the people of the heavens and the earth, maintains their management, their provision and all their states.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qayyum is the One who, for the people of the heavens and the earth, takes charge of their management, their provisions and all their conditions.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-31.meaning.1",
@@ -10223,14 +10228,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص191",
      "url": "https://shamela.ws/book/10090/56#p5",
-     "tr": "アル・カイユームとは、カイユーミーヤを完全に備えた御方であり、御自身によって存立し、その属性は偉大で、すべての被造物から満ち足りておられ、大地も諸天も、その中の被造物も、御方によって成り立っています。",
+     "tr": "アル・カイユームとは、カイユーミーヤ（自ら存立し、他を存立させること）を完全に備えた御方であり、御自身によって存立し、その属性は偉大で、すべての被造物から満ち足りておられ、大地も諸天も、その中の被造物も、御方によって成り立っています。",
      "quotes": [],
-     "back": "Al-Qayyum is the One perfect in qayyumiyyah, who subsists by Himself, whose attributes are great, who is free of need of all His creatures, and by whom the earth, the heavens and the creatures in them are established.",
+     "back": "Al-Qayyum is the One perfect in qayyumiyyah (subsisting by Himself and making others subsist): He subsists by Himself, His attributes are great, He has no need of any of His creatures, and the earth, the heavens and the creatures in them subsist by Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qayyum is the One perfect in qayyumiyyah, who subsists by Himself, whose attributes are great, who is free of need of all His creatures, and by whom the earth, the heavens and the creatures in them are established.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the bare transliteration «カイユーミーヤ» says nothing to the reader; its sense, from 31.meaning.2 of this card, is set beside it"
+     }
     },
     {
      "id": "name-31.meaning.2",
@@ -10244,12 +10255,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya255.html",
      "tr": "アル・カイユームとは、御自身によって存立し、御自身以外のものを存立させる御方です。",
      "quotes": [],
-     "back": "Al-Qayyum is the One who subsists by Himself and establishes what is other than Him.",
+     "back": "Al-Qayyum is the One who subsists by Himself and makes others subsist.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qayyum is the One who subsists by Himself and establishes what is other than Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-31.easy.0",
@@ -10272,12 +10288,17 @@
       "tr": "御自身によって存立し、その属性は偉大で、そのすべての被造物を必要とされない御方。",
       "quotes": []
      },
-     "back": "Al-Qayyum subsists by Himself and has no need of anyone.",
+     "back": "Al-Qayyum subsists by Himself and needs no one. Basis: the One who subsists by Himself, whose attributes are great, and who has no need of any of His creatures.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qayyum subsists by Himself and has no need of anyone.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-31.easy.1",
@@ -10300,12 +10321,17 @@
       "tr": "アル・カイユームとは、諸天と大地の者たちのために、彼らの采配と糧と、そのあらゆる状態を司る御方です。",
       "quotes": []
      },
-     "back": "He is the One who takes charge of the management of creation, their provisions and all their conditions.",
+     "back": "He is the One who maintains the management of creation, their provision and all their states.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "He is the One who takes charge of the management of creation, their provisions and all their conditions.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-31.easy.2",
@@ -10328,12 +10354,17 @@
       "tr": "御方はあらゆる面でそれらを必要とされず、それらはあらゆる面で御方を必要としています。",
       "quotes": []
      },
-     "back": "All creation needs Him in everything, while He has no need of them.",
+     "back": "All creatures need Him in everything, and He has no need of them. Basis: He has no need of them in any respect, and they need Him in every respect.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "All creation needs Him in everything, while He has no need of them.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-31.deep.1",
@@ -10347,12 +10378,17 @@
      "url": "https://shamela.ws/book/10090/57#p1",
      "tr": "御方こそ、それらを存在させ、補給し、それらの存続と、良好さと、成り立ちに資するすべてのためにそれらを備えられた御方です。",
      "quotes": [],
-     "back": "He is the One who brought them into being, supplied them, and equipped them for everything in which their survival, their soundness and their establishment lie.",
+     "back": "He is the One who brought them into being, sustains them and prepared them for all that their continuance, soundness and subsistence require.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "He is the One who brought them into being, supplied them, and equipped them for everything in which their survival, their soundness and their establishment lie.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-31.deep.2",
@@ -10364,14 +10400,20 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya255.html",
-     "tr": "それは、諸世界の主が形容されているすべての御業を含意します。すなわち、御望みのことを行われること、すなわち御座に上がられること、降りられること、お話しになること、仰せになること、創造、糧を与えること、死なせること、生かすこと、そしてあらゆる種類の采配です。そのすべては、創造主のカイユーミーヤに含まれます。",
+     "tr": "それは、諸世界の主が形容されているすべての御業を含意します。すなわち、御望みのことを行われること、すなわち御座に上がられること、降りられること、お話しになること、仰せになること、創造、糧を与えること、死なせること、生かすこと、そしてあらゆる種類の采配です。そのすべては、創造主のカイユーミーヤ（存立させる働き）に含まれます。",
      "quotes": [],
-     "back": "That entails all the acts with which the Lord of the worlds is described: His doing what He wills, namely ascending over the Throne, descending, speaking, saying, creating, providing, causing death, giving life, and all kinds of management. All of that is included in the Creator's qayyumiyyah.",
+     "back": "That entails all the acts the Lord of the worlds is described by: doing what He wills, rising over the Throne, descending, speaking, saying, creating, providing, causing death, giving life and all kinds of management; all of that is included in the Creator's qayyumiyyah (making all subsist).",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "That entails all the acts with which the Lord of the worlds is described: His doing what He wills, namely ascending over the Throne, descending, speaking, saying, creating, providing, causing death, giving life, and all kinds of management. All of that is included in the Creator's qayyumiyyah.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «カイユーミーヤ» glossed as in 31.meaning.1"
+     }
     },
     {
      "id": "name-31.deep.3",
@@ -10385,12 +10427,17 @@
      "url": "https://shamela.ws/book/10090/57#p1",
      "tr": "また、御業の属性のすべて、栄光、偉大さ、荘厳さは、アル・カイユームというお名前に帰ります。",
      "quotes": [],
-     "back": "And all the attributes of action, glory, greatness and majesty return to His name al-Qayyum.",
+     "back": "And all the attributes of action, glory, greatness and majesty go back to His name Al-Qayyum.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And all the attributes of action, glory, greatness and majesty return to His name al-Qayyum.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-31.deep.5",
@@ -10402,11 +10449,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -10415,8 +10462,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6)"
+     }
     }
    ]
   },
@@ -10445,12 +10498,17 @@
        "span": true
       }
      ],
-     "back": "Al-Khabir, al-Alim is the One whose knowledge encompasses the outward and the inward, the secret and the open, the necessary, the impossible and the possible, the upper world and the lower, the past, the present and the future: {1}, in any thing.",
+     "back": "Al-Khabir, Al-Alim: the One whose knowledge encompasses the outward and the inward, the secret and the open, the necessary, the impossible and the possible, the upper and the lower world, the past, the present and the future; «nothing at all can hide from Him», in any matter.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Khabir, al-Alim is the One whose knowledge encompasses the outward and the inward, the secret and the open, the necessary, the impossible and the possible, the upper world and the lower, the past, the present and the future: {1}, in any thing.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-32.meaning.1",
@@ -10472,12 +10530,17 @@
        "span": true
       }
      ],
-     "back": "{1}, whose knowledge and awareness are subtle until He grasped the secret thoughts, the hearts and the hidden things.",
+     "back": "«He is the Subtle, the All-Aware»: whose knowledge and awareness are so fine that He perceives secrets, innermost thoughts and hidden things.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "{1}, whose knowledge and awareness are subtle until He grasped the secret thoughts, the hearts and the hidden things.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-32.easy.0",
@@ -10516,12 +10579,17 @@
        }
       ]
      },
-     "back": "Al-Khabir knows the outward and the hidden, the past, the present and the future. {1}.",
+     "back": "Al-Khabir knows the outward and the hidden, the past, the present and the future; «nothing at all can hide from Him». Basis: and the past, the present and the future; «nothing at all can hide from Him», in any matter.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Khabir knows the outward and the hidden, the past, the present and the future. {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-32.easy.1",
@@ -10544,12 +10612,17 @@
       "tr": "被造物を創造し、それを精巧にし、見事に造った御方が、どうしてそれを知らないことがあるでしょうか。",
       "quotes": []
      },
-     "back": "How could the One who created creation and perfected it not know what He created?",
+     "back": "How can the One who created creation and made it precise not know what He created? Basis: the One who created creation, made it precise and made it excellent, how can He not know it?",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "How could the One who created creation and perfected it not know what He created?",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-32.easy.2",
@@ -10572,12 +10645,17 @@
       "tr": "被造物の知識は、その広さと多様さにもかかわらず、アッラーの御知識に比べれば、衰え、消え失せます。",
       "quotes": []
      },
-     "back": "All the knowledge of people, when measured against Allah's knowledge, becomes nothing.",
+     "back": "All people's knowledge, measured against Allah's knowledge, becomes nothing. Basis: the knowledge of creatures, for all its breadth and variety, when set against Allah's knowledge, fades and vanishes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "All the knowledge of people, when measured against Allah's knowledge, becomes nothing.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-32.deep.1",
@@ -10589,26 +10667,29 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "御方こそ、«علمهم ما لم يكونوا يعلمون»、そして彼らが成し得なかったことを成し得るようにされた御方です。",
+     "tr": "御方こそ、アーヤの言葉で言えば«あなた方が知らなかったことを、あなた方に教示する»御方であり、彼らが成し得なかったことを成し得るようにされた御方です。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "علمهم ما لم يكونوا يعلمون",
-       "source": "quran:2:151"
+       "kind": "human",
+       "text": "あなた方が知らなかったことを、あなた方に教示する",
+       "source": "quran:2:151",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
-     "back": "He is the One who {1}, and who enabled them to do what they had been unable to do.",
+     "back": "He is the One who, in the ayah's words, «teaches you what you did not know», and who enabled them to do what they were not able to do.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
      "translatorNote": "Run 2:151 «علمهم ما لم يكونوا يعلمون» kept Arabic on purpose: QuranEnc ja (Saeed Sato) renders the ayah with the Messenger as the one who teaches (「あなた方に教示するのだ」), while the scholar says Allah taught them, so no span says the run without changing the teacher.",
      "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 2:151: the run «علمهم ما لم يكونوا يعلمون» is left in Arabic alone, and QuranEnc's Japanese of the ayah makes the Messenger the teacher (「あなた方に教示する」) while the scholar says Allah taught them; no span says the run without changing the teacher"
-     }
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the draft's fail is not upheld. The span «あなた方が知らなかったことを、あなた方に教示する» holds no subject («彼は», the Messenger in 2:151, stands before it, outside the span), so the scholar's subject, Allah, is ours, as in de, fa and it; «アーヤの言葉で言えば» marks the second person as the ayah's (#114 allows the person and tense change inside the quote); our words keep his «彼ら». The Arabic left alone is replaced"
+     },
+     "translatorBack": "He is the One who {1}, and who enabled them to do what they had been unable to do."
     },
     {
      "id": "name-32.deep.2",
@@ -10622,12 +10703,17 @@
      "url": "https://shamela.ws/book/10090/62#p3",
      "tr": "ゆえに、自分自身に誠実な信者は、アッラーのお名前と属性、そして御方の聖性を知るために、能力の限りを尽くし、この問題を自分にとって最も重要な問題とすべきです。",
      "quotes": [],
-     "back": "So the believer who is sincere to himself should spend what he is able in knowing Allah's Names, His attributes and His holiness, and make this matter the most important of matters to him.",
+     "back": "So the believer who is sincere to himself should spend all he can in knowing Allah's names and attributes and His holiness, and make this the most important matter for him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So the believer who is sincere to himself should spend what he is able in knowing Allah's Names, His attributes and His holiness, and make this matter the most important of matters to him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-32.deep.3",
@@ -10641,12 +10727,17 @@
      "url": "https://shamela.ws/book/10090/62#p2",
      "tr": "御方は、責務を負う者たちが創り出されたときから、彼らを死なせた後、そして彼らを生き返らせた後までの状態を知っておられます。その御知識は、善であれ悪であれ、彼らのすべての行いを包み込んでいます。",
      "quotes": [],
-     "back": "He knows the conditions of those held to account from when He brought them into being, after He causes them to die, and after He gives them life. His knowledge encompasses all their deeds, good and bad.",
+     "back": "He knows the states of those held responsible from when He created them, after He makes them die and after He brings them back to life; His knowledge encompasses all their deeds, good and evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "He knows the conditions of those held to account from when He brought them into being, after He causes them to die, and after He gives them life. His knowledge encompasses all their deeds, good and bad.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-32.deep.4",
@@ -10658,11 +10749,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -10671,8 +10762,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 31.deep.5)"
+     }
     }
    ]
   },
@@ -10693,12 +10790,17 @@
      "url": "https://shamela.ws/book/10090/28#p4",
      "tr": "アル・ハーリク、アル・バーリ、アル・ムサウウィルとは、存在するすべてのものを創造し、造り出し、御英知によって整え、御称賛と御英知によって形作られた御方です。",
      "quotes": [],
-     "back": "Al-Khaliq, al-Bari, al-Musawwir is the One who created all that exists, brought it forth, fashioned it with His wisdom, and gave it form by His praise and wisdom.",
+     "back": "Al-Khaliq, Al-Bari, Al-Musawwir: the One who created all existing things, brought them forth, fashioned them in balance by His wisdom and shaped them with His praise and wisdom.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Khaliq, al-Bari, al-Musawwir is the One who created all that exists, brought it forth, fashioned it with His wisdom, and gave it form by His praise and wisdom.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.meaning.1",
@@ -10712,12 +10814,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
      "tr": "ハルク（創造）とは、定めることです。そしてファルイとは、実行することです。",
      "quotes": [],
-     "back": "Khalq is determining, and fary is carrying out.",
+     "back": "Khalq (creation) is measuring out; and fary is carrying out.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Khalq is determining, and fary is carrying out.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.meaning.2",
@@ -10739,12 +10846,17 @@
        "span": true
       }
      ],
-     "back": "{1}, of all creatures.",
+     "back": "«He is Allah, the Creator», (the Creator) of all creatures.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "{1}, of all creatures.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.easy.0",
@@ -10767,12 +10879,17 @@
       "tr": "存在するすべてのものを創造し、造り出し、御英知によってそれらを整えられた御方。",
       "quotes": []
      },
-     "back": "Al-Khaliq is the One who created everything that exists and fashioned it with His wisdom.",
+     "back": "Al-Khaliq is the One who created all existing things and fashioned them by His wisdom. Basis: the One who created all existing things, brought them forth and fashioned them by His wisdom.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Khaliq is the One who created everything that exists and fashioned it with His wisdom.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.easy.1",
@@ -10795,12 +10912,17 @@
       "tr": "ハルク（創造）とは、定めることです。",
       "quotes": []
      },
-     "back": "Khalq, in its original meaning, is determining.",
+     "back": "Khalq (creation) in its root meaning is measuring out. Basis: khalq (creation) is measuring out.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Khalq, in its original meaning, is determining.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.easy.2",
@@ -10823,12 +10945,17 @@
       "tr": "そして、そのすべてについてアッラーは御一人であられ、そこにおいて参与する者は誰もいません。",
       "quotes": []
      },
-     "back": "No one shared with Him in creation and management.",
+     "back": "No one shared with Him in creating and managing. Basis: and that in all of it Allah alone is unique; no partner shares in it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "No one shared with Him in creation and management.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.deep.1",
@@ -10845,8 +10972,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Not everyone who measures out and arranges something can carry it out and bring it into existence, except Allah, the Mighty and Majestic.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.deep.2",
@@ -10863,8 +10995,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "He has always been and will always be described by this great attribute.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.deep.3",
@@ -10876,7 +11013,7 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-     "tr": "すなわち、御望みの属性と、お選びになる姿において、«かれが一事をお望みになった時、それに「あれ」と仰せられるだけで、それは存在する»御方、ということです。",
+     "tr": "すなわち、«かれが一事をお望みになった時、それに「あれ」と仰せられるだけで、それは存在する»御方、それも、御望みの様態と、お選びになる姿で、ということです。",
      "quotes": [
       {
        "kind": "human",
@@ -10886,12 +11023,18 @@
        "span": true
       }
      ],
-     "back": "That is: the One who, in the attribute He wills and the form He chooses, {1}.",
+     "back": "That is, the One who, «when He wills a thing, only says to it 'Be', and it is», and that in the manner He wills and the form He chooses.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "That is: the One who, in the attribute He wills and the form He chooses, {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «御望みの属性と、お選びになる姿において» stood before the quote, as if it described Him; «على الصفة التي يريد» is the manner in which the thing comes to be, so it follows the quote, and «الصفة» here is «様態» (manner), not «属性» (attribute)"
+     }
     },
     {
      "id": "name-33.deep.4",
@@ -10916,8 +11059,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "That all «who are in the heavens and the earth» need Him constantly, glorify Him with His praise and ask Him for their needs, and He gives them of His bounty and generosity what His mercy and wisdom require.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.deep.5",
@@ -10931,12 +11079,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
      "tr": "そのすべてが最も美しいものです、すなわち完全さの属性であり、それどころか、最も完全で最も偉大な属性を示し、その中のどれにも、いかなる面においても欠けるところはありません。",
      "quotes": [],
-     "back": "All of them are most beautiful, that is, attributes of perfection; rather, they point to the most perfect and greatest attributes, with no deficiency in any of them in any respect.",
+     "back": "All of them are most beautiful, that is, attributes of perfection; indeed they point to the most perfect and greatest attributes, with no deficiency in any of them in any way.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "All of them are most beautiful, that is, attributes of perfection; rather, they point to the most perfect and greatest attributes, with no deficiency in any of them in any respect.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-33.deep.7",
@@ -10948,11 +11101,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -10961,8 +11114,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 31.deep.5)"
+     }
     }
    ]
   },
@@ -10991,12 +11150,17 @@
        "span": true
       }
      ],
-     "back": "{1}. The Creator of every creature, the Knower of everything, so no one among all that His knowledge encompasses and His creation has reached, that is, all that exists, can make Him powerless.",
+     "back": "«Indeed your Lord is the Creator of all», (the Creator) of every creature, the One who knows all things; so no one of all that His knowledge encompasses and His creating reaches, which is all existing things, can thwart Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "{1}. The Creator of every creature, the Knower of everything, so no one among all that His knowledge encompasses and His creation has reached, that is, all that exists, can make Him powerless.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-34.meaning.1",
@@ -11010,12 +11174,17 @@
      "url": "https://shamela.ws/book/10090/28#p4",
      "tr": "存在するすべてのものを創造し、造り出し、御英知によって整え、御称賛と御英知によって形作られた御方。御方は、この偉大な属性において、常におられ、これからも常におられます。",
      "quotes": [],
-     "back": "The One who created all that exists, brought it forth, fashioned it with His wisdom and gave it form by His praise and wisdom. He has always been, and always will be, with this great attribute.",
+     "back": "The One who created all existing things, brought them forth, fashioned them in balance by His wisdom and shaped them with His praise and wisdom; He has always been and will always be described by this great attribute.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "The One who created all that exists, brought it forth, fashioned it with His wisdom and gave it form by His praise and wisdom. He has always been, and always will be, with this great attribute.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-34.easy.0",
@@ -11046,12 +11215,17 @@
        }
       ]
      },
-     "back": "Al-Khallaq is the Creator of every creature, abundant in creating.",
+     "back": "Al-Khallaq is the Creator of every creature, abundant in creating. Basis: «Indeed your Lord is the Creator of all», (the Creator) of every creature.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Khallaq is the Creator of every creature, abundant in creating.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-34.easy.1",
@@ -11074,12 +11248,17 @@
       "tr": "あらゆることをご存知の御方。それゆえ、御知識が包み込み、創造が及んだものすべての中で、誰も御方を無力にすることはありません。",
       "quotes": []
      },
-     "back": "His name al-Khallaq is paired with His knowledge of everything, so none of what He created can make Him powerless.",
+     "back": "His name Al-Khallaq is paired with His knowing all things, and no one He created can thwart Him. Basis: the One who knows all things; so no one of all that His knowledge encompasses and His creating reaches can thwart Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "His name al-Khallaq is paired with His knowledge of everything, so none of what He created can make Him powerless.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-34.easy.2",
@@ -11102,12 +11281,17 @@
       "tr": "御方は、これまでも今も、この偉大な属性にあられます。",
       "quotes": []
      },
-     "back": "He has always been a Creator and will always be.",
+     "back": "He has always been Creator and always will be. Basis: He has always been and will always be described by this great attribute.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "He has always been a Creator and will always be.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-34.easy.3",
@@ -11130,12 +11314,17 @@
       "tr": "これらのお名前は、創造と采配と定めに関わり、そしてそのすべてにおいて、アッラーのみが唯一であり、誰もそれにおいて御方に並びません。",
       "quotes": []
      },
-     "back": "Everything in existence was created by Allah, and no one shared with Him in creating it.",
+     "back": "Everything in existence Allah created; no one shared His creating with Him. Basis: these names concern creating, managing and measuring out, and in all of it Allah alone is unique; no one shares it with Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Everything in existence was created by Allah, and no one shared with Him in creating it.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-34.deep.1",
@@ -11147,7 +11336,7 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-     "tr": "すなわち、御望みの属性と、お選びになる姿において、«かれが一事をお望みになった時、それに「あれ」と仰せられるだけで、それは存在する»御方、ということです。",
+     "tr": "すなわち、«かれが一事をお望みになった時、それに「あれ」と仰せられるだけで、それは存在する»御方、それも、御望みの様態と、お選びになる姿で、ということです。",
      "quotes": [
       {
        "kind": "human",
@@ -11157,12 +11346,18 @@
        "span": true
       }
      ],
-     "back": "That is: the One who, in the attribute He wills and the form He chooses, {1}.",
+     "back": "That is, the One who, «when He wills a thing, only says to it 'Be', and it is», and that in the manner He wills and the form He chooses.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "That is: the One who, in the attribute He wills and the form He chooses, {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «御望みの属性と、お選びになる姿において» stood before the quote, as if it described Him; «على الصفة التي يريد» is the manner in which the thing comes to be, so it follows the quote, and «الصفة» here is «様態» (manner), not «属性» (attribute) (as 33.deep.3)"
+     }
     },
     {
      "id": "name-34.deep.2",
@@ -11179,8 +11374,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "These names concern creating, managing and measuring out, and in all of it Allah alone is unique; no one shares it with Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-34.deep.3",
@@ -11202,12 +11402,17 @@
        "span": true
       }
      ],
-     "back": "That is: all of {1} are in constant need of Him, glorify Him with His praise, and ask Him for their needs.",
+     "back": "That is, all «who are in the heavens and the earth» need Him constantly, glorify Him with His praise and ask Him for their needs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "That is: all of {1} are in constant need of Him, glorify Him with His praise, and ask Him for their needs.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-34.deep.4",
@@ -11219,11 +11424,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -11232,8 +11437,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 31.deep.5)"
+     }
     }
    ]
   },
@@ -11254,12 +11465,17 @@
      "url": "https://shamela.ws/book/10090/65#p6",
      "tr": "アッ・ラウーフとは、すなわち、そのしもべたちに対する哀れみが非常に強い御方です。しもべたちへの御方の哀れみと慈悲のうちに、御方が最初に彼らに授けた恩寵を、彼らのために完成させることがあります。",
      "quotes": [],
-     "back": "Ar-Rauf is the One whose compassion for His servants is very intense. Part of His compassion and mercy toward them is that He completes for them the favor with which He began.",
+     "back": "Ar-Ra'uf, that is, intensely compassionate toward His servants; part of His compassion and mercy toward them is that He completes for them the blessing with which He began them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Rauf is the One whose compassion for His servants is very intense. Part of His compassion and mercy toward them is that He completes for them the favor with which He began.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-35.meaning.1",
@@ -11281,12 +11497,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: very intense and great in mercy toward them. Part of His compassion and mercy toward them is that He completes for them the favor with which He began.",
+     "back": "«Indeed Allah is, to the people, Kind and Merciful», that is, intensely and greatly merciful toward them; part of His compassion and mercy toward them is that He completes for them the blessing with which He began them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "{1}, that is: very intense and great in mercy toward them. Part of His compassion and mercy toward them is that He completes for them the favor with which He began.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-35.easy.0",
@@ -11309,12 +11530,17 @@
       "tr": "アッ・ラウーフとは、すなわち、そのしもべたちに対する哀れみが非常に強い御方です。しもべたちへの御方の哀れみと慈悲のうちに、御方が最初に彼らに授けた恩寵を、彼らのために完成させることがあります。",
       "quotes": []
      },
-     "back": "Ar-Rauf is intense in mercy toward His servants and completes for them the favor He began.",
+     "back": "Ar-Ra'uf is intensely merciful toward His servants and completes for them the blessing He began.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Rauf is intense in mercy toward His servants and completes for them the favor He began.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-35.easy.1",
@@ -11337,12 +11563,17 @@
       "tr": "御方の哀れみのうちに、御自身の権利と御自身のしもべたちの権利を果たせるよう、彼らをお導きになることがあります。",
       "quotes": []
      },
-     "back": "Part of His compassion is that He guides them to fulfil His right and the rights of people.",
+     "back": "Part of His compassion is that He grants them success in fulfilling His rights and the rights of people. Basis: part of His compassion is His granting them success in fulfilling His rights and the rights of His servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Part of His compassion is that He guides them to fulfil His right and the rights of people.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-35.easy.2",
@@ -11365,12 +11596,17 @@
       "tr": "御方の哀れみと慈悲のうちに、しもべたちに警告し、迷妄と堕落を禁じられたことがあります。",
       "quotes": []
      },
-     "back": "Part of His compassion is that He warned them and forbade them from the paths of corruption, as a mercy to them.",
+     "back": "Part of His compassion is that He warned them and restrained them from the ways of corruption, out of mercy for them. Basis: part of His compassion and mercy is that He warned the servants and restrained them from error and corruption.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Part of His compassion is that He warned them and forbade them from the paths of corruption, as a mercy to them.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-35.deep.1",
@@ -11384,12 +11620,17 @@
      "url": "https://shamela.ws/book/10090/66#p2",
      "tr": "御方の哀れみと慈悲は、彼らが善いものを得られる道を彼らに容易にしました。そして御方の哀れみと慈悲は、彼らを好ましくないものへと至らせる道について、彼らに警告しました。",
      "quotes": [],
-     "back": "His compassion and mercy made easy for them the paths by which they obtain good things, and His compassion and mercy warned them of the paths that lead them to disliked things.",
+     "back": "His compassion and mercy made easy for them the ways by which they attain good things, and His compassion and mercy warned them against the ways that lead them to what is hateful.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "His compassion and mercy made easy for them the paths by which they obtain good things, and His compassion and mercy warned them of the paths that lead them to disliked things.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-35.deep.2",
@@ -11403,12 +11644,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya143.html",
      "tr": "その中には、カァバ神殿への向きの変更より前に亡くなった信者たちも含まれます。アッラーは彼らの信仰を無駄にはなさらないからです。",
      "quotes": [],
-     "back": "That includes the believers who died before the change of direction to the Kaaba, for Allah does not let their faith go to waste.",
+     "back": "Included in that are the believers who died before the change of direction to the Ka'bah, for Allah does not let their faith be lost.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "That includes the believers who died before the change of direction to the Kaaba, for Allah does not let their faith go to waste.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-35.deep.3",
@@ -11422,12 +11668,17 @@
      "url": "https://shamela.ws/book/10090/66#p2",
      "tr": "ゆえに私たちは至高なる御方に願います。御方が私たちに、正道を歩むことによって御方の善行を完成させて下さり、それを歩む者を地獄へ至らせる道から無事にして下さるように。",
      "quotes": [],
-     "back": "So we ask the Exalted to complete His kindness to us by our walking the straight path, and to keep us safe from the paths that lead whoever walks them to Hellfire.",
+     "back": "So we ask Him, the Exalted, to complete His kindness to us by our walking the straight path and being kept safe from the ways that lead those who walk them to Hellfire.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So we ask the Exalted to complete His kindness to us by our walking the straight path, and to keep us safe from the paths that lead whoever walks them to Hellfire.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-35.deep.5",
@@ -11439,11 +11690,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -11452,8 +11703,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 31.deep.5)"
+     }
     }
    ]
   },
@@ -11482,12 +11739,17 @@
        "span": true
       }
      ],
-     "back": "Ar-Rahman, ar-Rahim are two names indicating that the Exalted possesses vast and great mercy. That mercy is such that {1}, and it has reached every creature.",
+     "back": "Ar-Rahman, Ar-Rahim: two names showing that He, the Exalted, has vast, great mercy, which «extends to all things» and reaches every creature.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Rahman, ar-Rahim are two names indicating that the Exalted possesses vast and great mercy. That mercy is such that {1}, and it has reached every creature.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-36.meaning.1",
@@ -11509,12 +11771,17 @@
        "span": true
       }
      ],
-     "back": "Ar-Rahman, ar-Rahim are two names indicating that the Exalted possesses vast and great mercy. That mercy is such that {1}, it has reached every living being, and He prescribed it for the pious who follow His prophets and messengers.",
+     "back": "Ar-Rahman, Ar-Rahim: two names showing that He, the Exalted, has vast, great mercy, which «extends to all things» and reaches every living being, and which He has written for the God-fearing who follow His prophets and messengers.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Rahman, ar-Rahim are two names indicating that the Exalted possesses vast and great mercy. That mercy is such that {1}, it has reached every living being, and He prescribed it for the pious who follow His prophets and messengers.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-36.easy.0",
@@ -11545,12 +11812,17 @@
        }
       ]
      },
-     "back": "Ar-Rahman is the One whose mercy is vast and has reached every creature.",
+     "back": "Ar-Rahman: His mercy is vast and reaches every creature. Basis: the One of vast, great mercy, which «extends to all things» and reaches every creature.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Rahman is the One whose mercy is vast and has reached every creature.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-36.easy.1",
@@ -11573,12 +11845,17 @@
       "tr": "恩寵はすべて、御方の慈悲の表れです。",
       "quotes": []
      },
-     "back": "Every favor that people have is one of the effects of His mercy.",
+     "back": "Every blessing people have is one of the effects of His mercy. Basis: all blessings are among the effects of His mercy.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Every favor that people have is one of the effects of His mercy.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-36.easy.2",
@@ -11601,12 +11878,17 @@
       "tr": "それは、上の世界と下の世界とすべての被造物を満たし、現世と来世を包み込んでいます。",
       "quotes": []
      },
-     "back": "His mercy fills the heavens and the earth and encompasses this world and the Hereafter.",
+     "back": "His mercy has filled the heavens and the earth and encompasses this world and the hereafter. Basis: it has filled the upper and lower world and all creatures, and encompasses this world and the hereafter.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "His mercy fills the heavens and the earth and encompasses this world and the Hereafter.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-36.deep.1",
@@ -11620,12 +11902,17 @@
      "url": "https://shamela.ws/book/10090/70#p3",
      "tr": "それから、アッ・ラフマーン章を最初から最後まで熟考しなさい。それは至高なるアッラーの慈悲の説明と詳述にほかならないからです。",
      "quotes": [],
-     "back": "Then reflect on Surat ar-Rahman from its beginning to its end, for it is nothing but an explanation and detailing of the mercy of Allah the Exalted.",
+     "back": "Then reflect on Surat ar-Rahman from beginning to end, for it is an explanation and detailing of Allah the Exalted's mercy.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Then reflect on Surat ar-Rahman from its beginning to its end, for it is nothing but an explanation and detailing of the mercy of Allah the Exalted.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-36.deep.2",
@@ -11639,12 +11926,17 @@
      "url": "https://shamela.ws/book/10090/71#p4",
      "tr": "総じて、アッラーは御慈悲によって被造物を創造し、御慈悲によって彼らに使徒たちを遣わし、御慈悲によって彼らに命じ、禁じ、法を定められました。",
      "quotes": [],
-     "back": "In sum, Allah created creation by His mercy, sent them messengers by His mercy, and commanded them, forbade them and legislated laws for them by His mercy.",
+     "back": "In sum, Allah created creation by His mercy, sent them messengers by His mercy, and commanded them, forbade them and laid down laws for them by His mercy.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "In sum, Allah created creation by His mercy, sent them messengers by His mercy, and commanded them, forbade them and legislated laws for them by His mercy.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-36.deep.3",
@@ -11658,12 +11950,17 @@
      "url": "https://shamela.ws/book/10090/71#p4",
      "tr": "善行者で敬虔な者たちには、御方の慈悲のうち、十分な分け前と、あふれるほどの善があります。",
      "quotes": [],
-     "back": "The good-doing, God-fearing have a full share of His mercy and abundant good.",
+     "back": "And the God-fearing doers of good have of His mercy an ample share and abundant good.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "The good-doing, God-fearing have a full share of His mercy and abundant good.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-36.deep.4",
@@ -11677,12 +11974,17 @@
      "url": "https://shamela.ws/book/10090/70#p3",
      "tr": "それゆえ、その章を、アッラーが従順な者たちのために楽園に用意された、永続する完全な至福の言及で締めくくりました。それは至高なる御方の慈悲の表れです。",
      "quotes": [],
-     "back": "For this reason He closed it with the mention of what Allah prepared for the obedient in Paradise of lasting, complete bliss, which is an effect of the mercy of the Exalted.",
+     "back": "That is why it closed with mention of the lasting, perfect bliss Allah has prepared for the obedient in Paradise, which is an effect of His mercy, the Exalted.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "For this reason He closed it with the mention of what Allah prepared for the obedient in Paradise of lasting, complete bliss, which is an effect of the mercy of the Exalted.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-36.deep.6",
@@ -11694,11 +11996,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -11707,8 +12009,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 31.deep.5)"
+     }
     }
    ]
   },
@@ -11729,12 +12037,17 @@
      "url": "https://shamela.ws/book/10090/68#p3",
      "tr": "御方は、完全な慈悲を、預言者たちと使徒たちに従う敬虔な者たちのために定められました。彼らには、永遠の幸福につながる絶対的な慈悲があります。",
      "quotes": [],
-     "back": "He prescribed complete mercy for the pious who follow His prophets and messengers. These have absolute mercy connected to eternal happiness.",
+     "back": "And He has written perfect mercy for the God-fearing who follow His prophets and messengers; these have absolute mercy, joined to eternal happiness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "He prescribed complete mercy for the pious who follow His prophets and messengers. These have absolute mercy connected to eternal happiness.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-37.meaning.1",
@@ -11748,12 +12061,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya3.html",
      "tr": "彼らには絶対的な慈悲があり、それ以外の者たちにも、その分け前があります。",
      "quotes": [],
-     "back": "These have absolute mercy, and others have a share of it.",
+     "back": "These have absolute mercy, and those other than them have a share of it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "These have absolute mercy, and others have a share of it.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-37.easy.0",
@@ -11776,12 +12094,17 @@
       "tr": "御方は、完全な慈悲を、預言者たちと使徒たちに従う敬虔な者たちのために定められました。",
       "quotes": []
      },
-     "back": "Ar-Rahim shows mercy to His servants and prescribed complete mercy for whoever fears Him and follows His messengers.",
+     "back": "Ar-Rahim has mercy on His servants and has written perfect mercy for whoever fears Him and follows His messengers. Basis: and He has written perfect mercy for the God-fearing who follow His prophets and messengers.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Rahim shows mercy to His servants and prescribed complete mercy for whoever fears Him and follows His messengers.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-37.easy.1",
@@ -11804,12 +12127,17 @@
       "tr": "彼ら以外の者には、その分け前があります。",
       "quotes": []
      },
-     "back": "Others have a share of His mercy.",
+     "back": "And others have a share of His mercy. Basis: and those other than them have a share of it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Others have a share of His mercy.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-37.easy.2",
@@ -11846,12 +12174,17 @@
        }
       ]
      },
-     "back": "Whoever rejects mercy by denying it and turning away, {1}.",
+     "back": "Whoever rejects mercy by denying and turning away, «let him blame none but himself». Basis: because he is the one who pushed away this mercy and refused it, by denying the news and turning from the command; «let him blame none but himself».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Whoever rejects mercy by denying it and turning away, {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-37.deep.1",
@@ -11865,12 +12198,17 @@
      "url": "https://shamela.ws/book/10090/68#p5",
      "tr": "例えば、彼らは、御方がアッ・ラフマーン、アッ・ラヒームであり、御自身が形容されている偉大な慈悲、すなわち慈悲を受ける者に関わる慈悲をお持ちであると信じます。恩寵はすべて、御方の慈悲の表れだからです。",
      "quotes": [],
-     "back": "For example, they believe that He is ar-Rahman, ar-Rahim, who has the great mercy with which He is described, the mercy connected to the one shown mercy. For all favors are among the effects of His mercy.",
+     "back": "For example, they believe that He is Rahman and Rahim, possessing the great mercy He is described by, which reaches those shown mercy; for all blessings are among the effects of His mercy.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "For example, they believe that He is ar-Rahman, ar-Rahim, who has the great mercy with which He is described, the mercy connected to the one shown mercy. For all favors are among the effects of His mercy.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-37.deep.2",
@@ -11884,12 +12222,17 @@
      "url": "https://shamela.ws/book/10090/71#p4",
      "tr": "物事は御方の慈悲によらなければ良くならず、事柄は容易にならず、目的も、さまざまな願いも叶いません。そして御方の慈悲は、それよりも上であり、より偉大で、より高いのです。",
      "quotes": [],
-     "back": "Affairs do not become good, things do not become easy, and aims and all kinds of requests are not attained except by His mercy; and His mercy is above that, greater and higher.",
+     "back": "Nothing goes well, nothing becomes easy, and no aim or request is attained except by His mercy; and His mercy is above that, greater and higher.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Affairs do not become good, things do not become easy, and aims and all kinds of requests are not attained except by His mercy; and His mercy is above that, greater and higher.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-37.deep.3",
@@ -11903,12 +12246,17 @@
      "url": "https://shamela.ws/book/10090/70#p2",
      "tr": "そして、恩寵の根本と枝葉を示す蜜蜂章を唱えます。それはアッラーの慈悲のそよ風であり、その表れの一つです。",
      "quotes": [],
-     "back": "And he recites Surat an-Nahl, which points to the roots and branches of favors, which are a breeze and one of the effects of the mercy of Allah.",
+     "back": "And he recites Surat an-Nahl, which shows the roots and branches of the blessings, which are a breath and an effect of Allah's mercy.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And he recites Surat an-Nahl, which points to the roots and branches of favors, which are a breeze and one of the effects of the mercy of Allah.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-37.deep.5",
@@ -11920,11 +12268,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -11933,8 +12281,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 31.deep.5)"
+     }
     }
    ]
   },
@@ -11955,12 +12309,17 @@
      "url": "https://shamela.ws/book/10090/71#p6",
      "tr": "アッ・ラッザークは、すべての被造物に糧を授ける御方です。上の世界と下の世界に存在するもので、御方の糧を享受せず、御方の寛大さに包まれていないものは何一つありません。",
      "quotes": [],
-     "back": "Ar-Razzaq provides for all creatures. There is nothing existing in the upper world or the lower world that does not enjoy His provision and is not enveloped in His generosity.",
+     "back": "Ar-Razzaq of all creatures: nothing exists in the upper or the lower world but enjoys His provision and is immersed in His generosity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Razzaq provides for all creatures. There is nothing existing in the upper world or the lower world that does not enjoy His provision and is not enveloped in His generosity.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-38.meaning.1",
@@ -11972,7 +12331,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "«実にアッラー*こそは糧を授けられるお方»、すなわち、糧の豊かな御方、«ما من دابة في الأرض»。空においても同様です。«その糧がアッラー*に委ねられていないものはない。またかれは、それらの定住地と収容地をご存知である»",
+     "tr": "«実にアッラー*こそは糧を授けられるお方»、すなわち、糧の豊かな御方であり、«地上を歩くいかなる生き物でも»、また天にいるいかなる生き物でも、«その糧がアッラー*に委ねられていないものはない。またかれは、それらの定住地と収容地をご存知である»、という御方です。",
      "quotes": [
       {
        "kind": "human",
@@ -11982,9 +12341,11 @@
        "span": true
       },
       {
-       "kind": "arabic",
-       "text": "ما من دابة في الأرض",
-       "source": "quran:11:6"
+       "kind": "human",
+       "text": "地上を歩くいかなる生き物でも",
+       "source": "quran:11:6",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       },
       {
        "kind": "human",
@@ -11994,18 +12355,22 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: abundant in provision, {2}. Likewise in the sky. {3}",
+     "back": "«Indeed it is Allah who is the Provider», that is, abundant in provision, the One of whom it is true that «any creature that walks on the earth», and any in the heaven, «there is none whose provision does not rest with Allah; and He knows its dwelling place and its place of keeping».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
      "translatorNote": "Run {2} 11:6 «ما من دابة في الأرض» kept Arabic: the ja ayah is one negative sentence whose span {3} already says it («その糧がアッラー*に委ねられていないものはない»), and a split would lose «ما من». Decision 164: {3} holds footnote mark [1], a cross-reference on 「定住地と収容地」 (6:98 note); it agrees with the ayah.",
      "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 11:6: run {2} «ما من دابة في الأرض» is left in Arabic alone with nothing beside it (decision 145); the ja ayah is one negative sentence, and a span for the run alone would lose «ما من»"
-     }
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the draft's fail is not upheld. «地上を歩くいかなる生き物でも» says «ما من دابة في الأرض» («いかなる…でも» is «ما من»), and the negation it opens closes inside Saeed Sato's next span («…委ねられていないものはない»), which is quote 3; the scholar's «ولا في السماء» stands between them in our words. The Arabic left alone is replaced. Footnote (decision 164 (ج)): 11:6 [1] (inside quote 3): «この「定住地と収容地」については、家畜章98の訳注を参照。» (on «dwelling place and place of keeping», see the note on 6:98): a cross-reference; stays",
+      "footnotes": [
+       "11:6 [1]"
+      ]
+     },
+     "translatorBack": "{1}, that is: abundant in provision, {2}. Likewise in the sky. {3}"
     },
     {
      "id": "name-38.easy.0",
@@ -12028,12 +12393,17 @@
       "tr": "上の世界と下の世界に存在するもので、御方の糧を享受せず、御方の寛大さに包まれていないものは何一つありません。",
       "quotes": []
      },
-     "back": "Ar-Razzaq provides for all creatures. There is no creature that does not live from His provision.",
+     "back": "Ar-Razzaq provides for all creatures; no creature exists that does not live by His provision. Basis: nothing exists in the upper or the lower world but enjoys His provision and is immersed in His generosity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Razzaq provides for all creatures. There is no creature that does not live from His provision.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-38.easy.1",
@@ -12056,12 +12426,17 @@
       "tr": "それもまた二つの種類です。有益な諸知識と正しい信仰による心の糧です。",
       "quotes": []
      },
-     "back": "And the greatest provision is the provision of hearts with beneficial knowledge and sound faith.",
+     "back": "The greatest provision is the provision of hearts with beneficial knowledge and sound faith. Basis: it too is of two kinds: the provision of hearts with beneficial knowledge and sound faith.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And the greatest provision is the provision of hearts with beneficial knowledge and sound faith.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-38.easy.2",
@@ -12084,12 +12459,17 @@
       "tr": "第二の種類は、アッラーがそのしもべを、御自身のハラールなものによって御自身のハラームなものを必要としない者とし、御自身の恩恵によって御自身以外のものを必要としない者とすることです。",
       "quotes": []
      },
-     "back": "Part of His provision is that He makes His servant, by the lawful, free of need of the unlawful, and by His bounty free of need of anyone other than Him.",
+     "back": "Part of His provision is that He makes His servant need the lawful rather than the unlawful, and by His bounty need none but Him. Basis: the second kind: that Allah makes His servant, by what He made lawful, free of need for what He made unlawful, and by His bounty free of need for any other than Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Part of His provision is that He makes His servant, by the lawful, free of need of the unlawful, and by His bounty free of need of anyone other than Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-38.deep.1",
@@ -12103,12 +12483,17 @@
      "url": "https://shamela.ws/book/10090/72#p5",
      "tr": "アッラーがしもべに、有益な知識と、正しい信仰と、ハラールな糧と、御方が与えられたものに満足する心を授けたなら、その者の物事は完成し、宗教面と身体面の状態は正しくなります。",
      "quotes": [],
-     "back": "When Allah provides the servant with beneficial knowledge, sound faith, lawful provision and contentment with what Allah has given him of it, his affairs are complete and his religious and bodily conditions are upright.",
+     "back": "When Allah provides the servant with beneficial knowledge, sound faith, lawful provision and contentment with what Allah gave him of it, his affairs are complete and his religious and bodily states are set right.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "When Allah provides the servant with beneficial knowledge, sound faith, lawful provision and contentment with what Allah has given him of it, his affairs are complete and his religious and bodily conditions are upright.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-38.deep.2",
@@ -12122,12 +12507,17 @@
      "url": "https://shamela.ws/book/10090/73#p1",
      "tr": "しもべが自分の主に、糧を授けて下さるように願うとき、それによって望むのは、宗教と身体にとって有益な糧にほかなりません。",
      "quotes": [],
-     "back": "When the servant asks his Lord to provide for him, he wants by it nothing but provision beneficial in religion and body.",
+     "back": "When the servant asks his Lord to provide for him, he means only provision beneficial in religion and body.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "When the servant asks his Lord to provide for him, he wants by it nothing but provision beneficial in religion and body.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-38.deep.3",
@@ -12141,12 +12531,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
      "tr": "御方の力強さのうちに、その糧を全世界に届けられたことがあります。",
      "quotes": [],
-     "back": "Part of His strength is that He delivered His provision to the whole world.",
+     "back": "Part of His strength is that He has brought His provision to the whole world.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Part of His strength is that He delivered His provision to the whole world.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-38.deep.4",
@@ -12163,8 +12558,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "«Provide for me, O Razzaq, and be subtly kind to me, O Latif», and the like.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-38.deep.5",
@@ -12176,11 +12576,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -12189,8 +12589,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 31.deep.5)"
+     }
     }
    ]
   },
@@ -12211,12 +12617,17 @@
      "url": "https://shamela.ws/book/10090/76#p6",
      "tr": "アッ・ラキーブとアッ・シャヒードは、御方の最も美しいお名前の二つで、同義です。どちらも、アッラーの聴覚が聞こえるものすべてを、視覚が見えるものすべてを、そして御知識が明らかなものも隠れたものも含むすべての知られるものを包み込んでいることを示します。",
      "quotes": [],
-     "back": "Ar-Raqib and ash-Shahid are among His most beautiful names and are synonyms. Both indicate that Allah's hearing encompasses all that is heard, His sight all that is seen, and His knowledge all that is known, the evident and the hidden.",
+     "back": "Ar-Raqib and Ash-Shahid are among His most beautiful names and are synonyms; both show that Allah's hearing encompasses everything heard, His sight everything seen, and His knowledge everything known, clear and hidden.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Raqib and ash-Shahid are among His most beautiful names and are synonyms. Both indicate that Allah's hearing encompasses all that is heard, His sight all that is seen, and His knowledge all that is known, the evident and the hidden.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-39.meaning.1",
@@ -12238,12 +12649,17 @@
        "span": true
       }
      ],
-     "back": "Ar-Raqib is the One aware of what the chests conceal, {1}, who preserved creation and ran it in the best order and most complete management.",
+     "back": "Ar-Raqib: the One who sees what breasts conceal, «who maintains every soul for what it earns», who has preserved the creatures and made them run in the best order and the most perfect management.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Raqib is the One aware of what the chests conceal, {1}, who preserved creation and ran it in the best order and most complete management.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-39.meaning.2",
@@ -12257,12 +12673,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya1.html",
      "tr": "同様に、御方がアッ・ラキーブであるという知らせも、すなわち、しもべたちの動いているときも静止しているときも、密かなときも公のときも、そのあらゆる状態を見通しておられるということです。",
      "quotes": [],
-     "back": "Likewise the report that He is ar-Raqib, that is, aware of the servants in their movement and stillness, their secret and open, and all their conditions.",
+     "back": "Likewise the telling that He is Raqib, that is, He watches over the servants in their movement and stillness, their secret and their open, and all their states.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Likewise the report that He is ar-Raqib, that is, aware of the servants in their movement and stillness, their secret and open, and all their conditions.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-39.easy.0",
@@ -12293,12 +12714,17 @@
        }
       ]
      },
-     "back": "Ar-Raqib is aware of what is in the hearts and of everything people do.",
+     "back": "Ar-Raqib sees what is in hearts and everything people do. Basis: Ar-Raqib: the One who sees what breasts conceal, «who maintains every soul for what it earns».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Ar-Raqib is aware of what is in the hearts and of everything people do.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-39.easy.1",
@@ -12321,12 +12747,17 @@
       "tr": "御方は、思いの中に巡ったことと、まなざしが動いたことを見守る、アッ・ラキーブです。",
       "quotes": []
      },
-     "back": "He is watchful even over passing thoughts and the glances of the eyes.",
+     "back": "He watches even over passing thoughts and the glances of the eyes. Basis: He is the Watcher over what turns in the thoughts and what the glances move toward.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "He is watchful even over passing thoughts and the glances of the eyes.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-39.easy.2",
@@ -12349,12 +12780,17 @@
       "tr": "御方がそれらにおいて彼らを見守っておられることは、御方を意識して見守ること（ムラーカバ）と、御方への強い恥じらいを、御方への畏れを守り続けることによって求めます。",
       "quotes": []
      },
-     "back": "Knowing that brings shame before Him and awareness of Him.",
+     "back": "Knowing that brings modesty before Him and fear of Him. Basis: His watching over them in it requires watchfulness of Him and intense modesty before Him, by holding fast to fear of Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Knowing that brings shame before Him and awareness of Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-39.deep.1",
@@ -12368,12 +12804,17 @@
      "url": "https://shamela.ws/book/10090/77#p1",
      "tr": "それゆえ、心の行いの中で最も高いものの一つであるムラーカバとは、アッ・ラキーブ、アッ・シャヒードというお名前によってアッラーを崇拝することです。",
      "quotes": [],
-     "back": "For this reason muraqabah, which is among the highest deeds of the heart, is worshipping Allah by His names ar-Raqib, ash-Shahid.",
+     "back": "That is why watchfulness (muraqabah), among the highest acts of the heart, is worshipping Allah by His name Ar-Raqib, Ash-Shahid.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "For this reason muraqabah, which is among the highest deeds of the heart, is worshipping Allah by His names ar-Raqib, ash-Shahid.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-39.deep.2",
@@ -12387,12 +12828,18 @@
      "url": "https://shamela.ws/book/10090/77#p1",
      "tr": "それゆえ、しもべが、自分の外に現れる動きも内なる動きも、アッラーがその御知識で包み込んでおられると知り、この知識をあらゆる状態で心に留めたなら、それは彼に、アッラーが憎まれるあらゆる考えと思いつきから内面を守ること、そしてアッラーを激怒させるあらゆる言葉や行いから外面を守ることを、必然とします。",
      "quotes": [],
-     "back": "So when the servant knows that Allah has encompassed with His knowledge his outward and inward movements and keeps this knowledge present in all his states, that necessitates for him an inner guarding from every thought and notion Allah hates, and a guarding of his outward from every word or deed that angers Allah.",
+     "back": "When the servant knows that Allah's knowledge encompasses his outward and inward movements and keeps this knowledge present in all his states, it obliges him to guard his inner self from every thought and notion that Allah hates, and his outer self from every word or deed that angers Allah.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So when the servant knows that Allah has encompassed with His knowledge his outward and inward movements and keeps this knowledge present in all his states, that necessitates for him an inner guarding from every thought and notion Allah hates, and a guarding of his outward from every word or deed that angers Allah.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «憎まれる» (hates) for «يبغضه» keeps the attribute (decision 162), and «激怒させる» for «يسخط» is Saeed Sato's own word (47:28 «アッラー*を激怒させること»)"
+     }
     },
     {
      "id": "name-39.deep.3",
@@ -12415,12 +12862,17 @@
       "tr": "そして外面を、アッラーを激怒させるあらゆる言葉や行いから守り、イフサーンの境地によって崇拝を行います。",
       "quotes": []
      },
-     "back": "So the believer guards his heart, tongue and limbs, because he knows that Allah sees him.",
+     "back": "So the believer guards his heart, his tongue and his limbs, because he knows that Allah sees him. Basis: and his outer self from every word or deed that angers Allah, and he worships at the station of ihsan.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So the believer guards his heart, tongue and limbs, because he knows that Allah sees him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-39.deep.5",
@@ -12432,11 +12884,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -12445,8 +12897,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 31.deep.5)"
+     }
     }
    ]
   },
@@ -12467,12 +12925,17 @@
      "url": "https://shamela.ws/book/10090/77#p4",
      "tr": "御方のお名前には、アル・クッドゥース、アッ・サラームがあります。すなわち、あらゆる欠けた属性から、また被造物の誰かが御方に似ることから、崇められ、超越しておられる御方です。",
      "quotes": [],
-     "back": "Among His names are al-Quddus, as-Salam, that is, the One exalted and transcendent above all attributes of deficiency and above any of creation resembling Him.",
+     "back": "Among His names are Al-Quddus, As-Salam, that is, the Magnified, far above all attributes of deficiency and above any creature resembling Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Among His names are al-Quddus, as-Salam, that is, the One exalted and transcendent above all attributes of deficiency and above any of creation resembling Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-40.meaning.1",
@@ -12486,12 +12949,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
      "tr": "アル・クッドゥース、アッ・サラームとは、すなわち、聖なる御方、あらゆる欠陥と災厄と欠けたところから無傷であられる御方、崇められ、栄光を称えられる御方です。",
      "quotes": [],
-     "back": "Al-Quddus, as-Salam, that is, the Holy, free from every defect, affliction and deficiency, the Exalted, the Glorified.",
+     "back": "Al-Quddus, As-Salam, that is, the Holy, free of every defect, blight and deficiency, the Magnified, the Glorified.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Quddus, as-Salam, that is, the Holy, free from every defect, affliction and deficiency, the Exalted, the Glorified.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-40.meaning.2",
@@ -12505,12 +12973,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
      "tr": "アッ・サラームとは、すなわち、あらゆる欠陥と不完全さから無傷である御方であり、それは御本質も属性も御業も完全であることによってです。",
      "quotes": [],
-     "back": "As-Salam, that is, free from all defects and imperfections, by His perfection in His Essence, His attributes and His acts.",
+     "back": "As-Salam, that is, free of all defects and deficiencies, by His perfection in His essence, attributes and acts.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "As-Salam, that is, free from all defects and imperfections, by His perfection in His Essence, His attributes and His acts.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-40.easy.0",
@@ -12533,12 +13006,17 @@
       "tr": "すなわち、聖なる御方、あらゆる欠陥と災厄と欠けたところから無傷である御方。",
       "quotes": []
      },
-     "back": "As-Salam is the One free from every defect and deficiency.",
+     "back": "As-Salam is the One free of every defect and deficiency. Basis: that is, the Holy, free of every defect, blight and deficiency.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "As-Salam is the One free from every defect and deficiency.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-40.easy.1",
@@ -12561,12 +13039,17 @@
       "tr": "また、完全さの何一つにおいても、誰かが御方に近づくことも、似ることからも超越しておられる御方。",
       "quotes": []
      },
-     "back": "And none of His creation resembles Him in anything of His perfection.",
+     "back": "And none of His creation resembles Him in any of His perfection. Basis: and far above anyone approaching or resembling Him in any perfection.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And none of His creation resembles Him in anything of His perfection.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-40.easy.2",
@@ -12589,12 +13072,17 @@
       "tr": "欠けたところが否定されれば、完全さのすべてが確証されるからです。",
       "quotes": []
      },
-     "back": "Negating all deficiency from Him means affirming all perfection for Him.",
+     "back": "Denying every deficiency of Him means affirming all perfection for Him. Basis: because when deficiency is denied, all perfection is affirmed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Negating all deficiency from Him means affirming all perfection for Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-40.deep.1",
@@ -12608,12 +13096,17 @@
      "url": "https://shamela.ws/book/10090/78#p1",
      "tr": "御方は、聖なる御方、崇められる御方、あらゆる悪から超越しておられる御方、御方の被造物の誰かが似ることから、欠けたところから、御方の完全さに反するあらゆるものから無傷であられます。",
      "quotes": [],
-     "back": "He is the Holy, the Exalted, transcendent above every evil, free from any of His creation resembling Him, from deficiency and from everything contrary to His perfection.",
+     "back": "He is the Holy, the Magnified, far above every evil, free of resemblance to any of His creation, of deficiency, and of all that contradicts His perfection.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "He is the Holy, the Exalted, transcendent above every evil, free from any of His creation resembling Him, from deficiency and from everything contrary to His perfection.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-40.deep.2",
@@ -12627,12 +13120,17 @@
      "url": "https://shamela.ws/book/10090/78#p2",
      "tr": "しもべが、自分の主を称えて、「スブハーナッラー」、あるいは「アッラーは聖であられる」、あるいは「アッラーは至高であられる」などと言うとき、その者は御方を、あらゆる欠けたところから無傷であること、そしてすべての完全さを確証することによって称えていることになります。",
      "quotes": [],
-     "back": "When the servant, praising his Lord, says 'Subhan Allah', or 'Allah is holy', or 'Allah is exalted' and the like, he praises Him by freedom from all deficiency and the affirmation of all perfection.",
+     "back": "When the servant, praising his Lord, says «Subhan Allah», or «Holy is Allah», or «Exalted is Allah» and the like, he is praising Him as free of every deficiency and affirming every perfection.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "When the servant, praising his Lord, says 'Subhan Allah', or 'Allah is holy', or 'Allah is exalted' and the like, he praises Him by freedom from all deficiency and the affirmation of all perfection.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-40.deep.3",
@@ -12655,12 +13153,17 @@
       "tr": "その者は、御方を、あらゆる欠けたところから無傷であること、そしてすべての完全さを確証することによって称えています。",
       "quotes": []
      },
-     "back": "Tasbih is praise of Allah that He is free of all deficiency and perfect in everything.",
+     "back": "Tasbih is praising Allah as free of every deficiency and perfect in everything. Basis: he is praising Him as free of every deficiency and affirming every perfection.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Tasbih is praise of Allah that He is free of all deficiency and perfect in everything.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-40.deep.5",
@@ -12672,11 +13175,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -12685,8 +13188,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 31.deep.5)"
+     }
     }
    ]
   },
