@@ -2233,6 +2233,13 @@
    "render": "Ebu Vail",
    "back": "Abu Wa'il",
    "how": "transliteration"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ibn Usejmin",
+   "back": "Ibn Uthaymeen",
+   "how": "transliteration"
   }
  },
  "templates": {
