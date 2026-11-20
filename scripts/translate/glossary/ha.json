@@ -2253,6 +2253,42 @@
    },
    "status": "draft",
    "note": "added for the names sharh (ha), cards 1-50: the blessing formulas as HadeethEnc Hausa writes them most often (decision 228's rule), counted in data/raw/hadeethenc-dl/ha/ha.csv; draft until the independent review"
+  },
+  "name.wahbibnmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Wahb ibn Munabbih",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujahid",
+   "render": "Mujahid",
+   "back": "Mujahid",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "ad-Dahhak",
+   "render": "ad-Dahhak",
+   "back": "ad-Dahhak",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zayd",
+   "back": "Ibn Zayd",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
   }
  },
  "templates": {
