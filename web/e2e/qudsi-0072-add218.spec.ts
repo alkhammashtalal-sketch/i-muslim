@@ -5,13 +5,21 @@ import { QUDSI } from '../src/v2/home/qudsi/strings-qudsi'
 import { HADITH } from '../src/v2/hadith/strings'
 import { namesRoute } from './names-stub'
 import { numberLocale } from '../src/i18n/digits'
+import { HOME_CARDS } from '../src/v2/home/yourday/strings'
+import { NAME_DAY } from '../src/v2/daily/names/strings-name-day'
+import { narratorLine, takhrijSaid } from '../../worker/src/qudsi-text'
 
-// «الحديث القدسي لليوم» (add-ons 0072-add217, 0072-add218; decision 231) on a preview, in Arabic, English and Urdu (an
-// RTL language), on the phone's width:
-//   Q  the card folded by default under «حديث اليوم»; opened: «N من M — the book», the language's digits, the book's
-//      line linking to the hadith's Shamela page, the hadith whole as stored, the takhrij and grade as written, and
-//      HadeethEnc's explanation folded; outside Arabic HadeethEnc's own translation under the Arabic
+// «الحديث القدسي لليوم» (add-ons 0072-add217–add219, 0072-add225; decisions 231, 250, 251(أ)) on a preview, in Arabic,
+// English and Urdu (an RTL language), on the phone's width:
+//   Q  the card folded by default right after «اسم الله لليوم» (add-on 0072-add220 §2), its header the narrator line
+//      (outside Arabic the start of HadeethEnc's translation), then «حديث N من 164» with the grade and the takhrij in
+//      words; opened: the count line in the language's digits, the hadith whole as stored, the takhrij and grade, and
+//      «شارك»; no book, author or Shamela link anywhere (add-on 0072-add225 §1); HadeethEnc's explanation folded;
+//      outside Arabic HadeethEnc's own translation under the Arabic
 //   H  «حديث اليوم» opened: «N من M2», its own set's number, in the language's digits
+//   A  add-on 0072-add219: arranged in «رتّب يومك» by «أعلى / أسفل», kept after a reload; hidden from the long press's
+//      sheet and added back from «+ أضف كرتًا»; a layout saved by an earlier 1.3 build (the card after «حديث اليوم»)
+//      gets it right after «اسم الله لليوم»
 // The day's texts are the Worker's answers for the day, built from the real rows (data/processed/qudsi-1.3.json and
 // data/processed/hadith.jsonl, outside git) by the Worker's own rule (worker/src/config/qudsi-day.json).
 // SHOTS=dir saves each opened card.
@@ -27,7 +35,7 @@ test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 
 const SHOTS = process.env.SHOTS ?? ''
 const START = Date.parse('2026-11-25T09:00:00+03:00')
-type BookRow = { n: number; text: string; grade: string; takhrij: string; more?: { text: string; takhrij?: string; grade?: string }[]; page_num: number; url: string; hadeethenc: { id: string } | null }
+type BookRow = { n: number; text: string; grade: string; takhrij: string; more?: { text: string; takhrij?: string; grade?: string }[]; hadeethenc: { id: string } | null }
 const book = fs.existsSync(BOOK) ? (JSON.parse(fs.readFileSync(BOOK, 'utf8')) as { m: number; rows: BookRow[] }) : { m: 0, rows: [] }
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'worker/src/config/qudsi-day.json'), 'utf8')) as { m: number; epoch: string; langs: Record<string, number[]> }
 type HRow = { id: string; lang: string; title: string | null; hadeeth: string; attribution: string | null; grade: string | null; explanation: string | null; version?: string }
@@ -68,7 +76,9 @@ async function stub(page: Page) {
       const id = row.hadeethenc?.id
       const ar = id ? he.get(`${id}:ar`) : null
       const tr = id && lang !== 'ar' ? he.get(`${id}:${lang}`) : null
-      const item = { n, text: row.text, grade: row.grade, takhrij: row.takhrij, more: row.more ?? [], page_num: row.page_num, url: row.url }
+      // what the Worker sends (worker/src/qudsi.ts): no Shamela link nor page, the takhrij in words by the key
+      const more = (row.more ?? []).map((x) => (x.takhrij ? { ...x, takhrij: takhrijSaid(x.takhrij) } : x))
+      const item = { n, text: row.text, grade: row.grade, takhrij: takhrijSaid(row.takhrij), narrator: narratorLine(row.text), more }
       return r.fulfill({ json: { day: '2026-11-25', m: book.m, n, item, he: ar ? { ar: toHadith(ar), ...(tr ? { tr: toHadith(tr) } : {}) } : null } })
     }
     return r.fallback()
@@ -95,27 +105,40 @@ for (const lang of ['ar', 'en', 'ur'] as const)
     const row = book.rows[n - 1]
     const s = QUDSI[lang]
 
-    // the card right after «حديث اليوم», folded by default
+    // the card right after «اسم الله لليوم», then «آية اليوم» (add-on 0072-add220 §2), folded by default
     const order = await page.locator('.yd-frame').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
-    expect(order.indexOf('qudsi')).toBe(order.indexOf('hadith') + 1)
+    expect(order.indexOf('qudsi')).toBe(order.indexOf('name') + 1)
+    expect(order.indexOf('ayah')).toBe(order.indexOf('qudsi') + 1)
     const head = page.locator('.yd-frame[data-card="qudsi"] > .yd-kc')
     await expect(head).toBeVisible({ timeout: 15000 })
     await expect(head).toHaveAttribute('aria-expanded', 'false')
     await expect(head.locator('.yd-k1')).toHaveText(s.title)
+    const count = s.count.replace('{n}', digits(lang, n)).replace('{m}', digits(lang, book.m))
+    const said = takhrijSaid(row.takhrij)
+    // folded: the narrator line (outside Arabic the translation's first words), then the count, the grade, the takhrij
+    if (lang === 'ar') await expect(head.locator('.yd-k2')).toHaveText(narratorLine(row.text) ?? '')
+    const sub = head.getByTestId('qudsi-sub')
+    await expect(sub.locator('.qd-n')).toHaveText(count)
+    await expect(sub.locator('.qd-takhrij')).toHaveText(said)
+    await expect(sub.locator('.grade-text')).toHaveText(row.grade)
     await expect(page.locator('.yd-frame[data-card="qudsi"] [data-testid="qudsi-day"]')).toHaveCount(0)
     await head.click()
     await expect(head).toHaveAttribute('aria-expanded', 'true')
     const card = page.locator('.yd-frame[data-card="qudsi"] .yd-body [data-testid="qudsi-day"]')
     await expect(card).toBeVisible()
     await expect(card.locator('.dc-title')).toHaveText(s.title)
-    // «١٢ من ١٦٤ — the book», in the language's digits; the book's line links to the hadith's Shamela page
-    const of = s.of.replace('{n}', digits(lang, n)).replace('{m}', digits(lang, book.m))
-    await expect(card.getByTestId('qudsi-count')).toHaveText(`${of} — ${s.source}`)
-    await expect(card.getByTestId('qudsi-source')).toHaveAttribute('href', row.url)
-    // the hadith whole as stored (the line breaks between its paragraphs aside), the takhrij and grade as written
+    // «حديث ١٢ من ١٦٤», in the language's digits; no book, author or Shamela link (add-on 0072-add225 §1)
+    await expect(card.getByTestId('qudsi-count')).toHaveText(count)
+    await expect(page.locator('.yd-frame[data-card="qudsi"] a[href*="shamela"]')).toHaveCount(0)
+    expect(await page.locator('.yd-frame[data-card="qudsi"]').innerText()).not.toMatch(/العدوي|الصحيح المسند|Adawi|Musnad/)
+    // the hadith whole as stored (the line breaks between its paragraphs aside), the takhrij in words and the grade
     expect((await card.getByTestId('qudsi-text').innerText()).replace(/\s+/g, ' ').trim()).toBe(row.text.replace(/\s+/g, ' ').trim())
-    await expect(card.getByTestId('qudsi-grade')).toContainText(row.takhrij)
+    await expect(card.getByTestId('qudsi-grade')).toContainText(said)
     await expect(card.getByTestId('qudsi-grade')).toContainText(row.grade)
+    // «شارك», 44 px at least
+    const share = card.getByTestId('qudsi-share')
+    await expect(share).toHaveText(NAME_DAY[lang].share)
+    expect((await share.boundingBox())!.height).toBeGreaterThanOrEqual(44)
     const id = row.hadeethenc?.id
     if (lang !== 'ar') {
       // outside Arabic, HadeethEnc's own translation (the Worker gives only a hadith the reader can understand)
@@ -131,7 +154,10 @@ for (const lang of ['ar', 'en', 'ur'] as const)
       await expect(d.locator('.qd-sharh-text')).toBeVisible()
     }
     // no Latin letters inside the Arabic of the card's own lines in Arabic (CLAUDE.md §8)
-    if (lang === 'ar') expect(await card.getByTestId('qudsi-count').innerText()).not.toMatch(/[A-Za-z0-9]/)
+    if (lang === 'ar') {
+      expect(await card.getByTestId('qudsi-count').innerText()).not.toMatch(/[A-Za-z0-9]/)
+      expect(await sub.innerText()).not.toMatch(/[A-Za-z0-9]/)
+    }
     if (SHOTS) {
       fs.mkdirSync(SHOTS, { recursive: true })
       await card.screenshot({ path: path.join(SHOTS, `qudsi-${lang}.png`) })
@@ -151,3 +177,90 @@ for (const lang of ['ar', 'en', 'ur'] as const)
     await ah.click()
     await expect(page.locator('.yd-frame[data-card="ayah"] .yd-body [data-testid="hadith-count"], .yd-frame[data-card="ayah"] .yd-body [data-testid="qudsi-count"]')).toHaveCount(0)
   })
+
+// ---------- A: add-on 0072-add219 (the place since add-on 0072-add220 §2)
+const KEY = 'muslim.home.cards.v1'
+async function openHome(page: Page, layout: unknown = null) {
+  await page.clock.install({ time: new Date(START) })
+  await stub(page)
+  await page.addInitScript(
+    ([key, saved]) => {
+      localStorage.setItem('muslim.welcome.v1', '1')
+      localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
+      if (!sessionStorage.getItem('qd-seeded')) {
+        if (saved) localStorage.setItem(key as string, JSON.stringify(saved))
+        else localStorage.removeItem(key as string)
+        sessionStorage.setItem('qd-seeded', '1')
+      }
+    },
+    [KEY, layout] as const,
+  )
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/?lang=ar&theme=light')
+  await expect(page.locator('.day-date')).toBeVisible({ timeout: 15000 })
+  await expect(page.locator('.yd-frame[data-card="qudsi"] > .yd-kc')).toBeVisible({ timeout: 15000 })
+}
+const cardOrder = (page: Page) => page.locator('.yd-frame').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+const fillName = (t: string, name: string) => t.replace('{name}', name)
+
+test('A: arranged by «أعلى / أسفل», kept after a reload; hidden and added back', async ({ page }) => {
+  const H = HOME_CARDS.ar
+  const title = QUDSI.ar.title
+  await openHome(page)
+  const before = await cardOrder(page)
+  expect(before.indexOf('qudsi')).toBe(before.indexOf('name') + 1)
+  // «رتّب يومك»: the card is listed, and «أسفل» moves it below «آية اليوم» (the screen reader's way)
+  await page.getByTestId('yd-add').click()
+  await page.getByTestId('yd-open-arrange').click()
+  await expect(page.getByTestId('yd-arrange')).toBeVisible()
+  await expect(page.locator('.yd-rows[data-group="shown"] .yd-row[data-id="qudsi"]')).toHaveCount(1)
+  await page.getByRole('button', { name: fillName(H.down, title) }).click()
+  const rows = await page.locator('.yd-rows[data-group="shown"] .yd-row').evaluateAll((els) => els.map((e) => e.getAttribute('data-id')))
+  expect(rows.indexOf('qudsi')).toBe(rows.indexOf('ayah') + 1)
+  await page.locator('dialog[open] .sheet-head .icon-btn').click()
+  const moved = await cardOrder(page)
+  expect(moved.indexOf('qudsi')).toBe(moved.indexOf('ayah') + 1)
+  // reload: its place is kept
+  await page.reload()
+  await expect(page.locator('.yd-frame[data-card="qudsi"] > .yd-kc')).toBeVisible({ timeout: 15000 })
+  expect(await cardOrder(page)).toEqual(moved)
+  // the long press's sheet hides it; «+ أضف كرتًا» brings it back in its place
+  const head = page.locator('.yd-frame[data-card="qudsi"] > .yd-kc')
+  await head.scrollIntoViewIfNeeded()
+  const b = (await head.boundingBox())!
+  await page.mouse.move(b.x + b.width / 2, b.y + Math.min(30, b.height / 2))
+  await page.mouse.down()
+  await page.clock.runFor(700)
+  await page.mouse.up()
+  await page.getByTestId('yd-menu').getByRole('button', { name: H.hideThis }).click()
+  await expect(page.locator('.yd-frame[data-card="qudsi"]')).toHaveCount(0)
+  await page.getByTestId('yd-add').click()
+  await page.locator('.yd-addrow[data-id="qudsi"]').getByRole('button', { name: fillName(H.addNamed, title) }).click()
+  await page.locator('dialog[open] .sheet-head .icon-btn').click()
+  await expect(page.locator('.yd-frame[data-card="qudsi"] > .yd-kc')).toBeVisible()
+  expect(await cardOrder(page)).toEqual(moved)
+})
+
+test('A: «وسّع الكل» opens it with the others; «اختصر الكل» folds it', async ({ page }) => {
+  const H = HOME_CARDS.ar
+  await openHome(page)
+  await page.getByTestId('yd-add').click()
+  await page.getByTestId('yd-open-arrange').click()
+  await page.getByRole('button', { name: H.expandAll, exact: true }).click()
+  await page.locator('dialog[open] .sheet-head .icon-btn').click()
+  await expect(page.locator('.yd-frame[data-card="qudsi"] [data-testid="qudsi-day"]')).toBeVisible()
+  await expect(page.locator('.yd-frame[data-card="qudsi"] > .yd-kc')).toHaveCount(0)
+  await page.getByTestId('yd-add').click()
+  await page.getByTestId('yd-open-arrange').click()
+  await page.getByRole('button', { name: H.compactAll, exact: true }).click()
+  await page.locator('dialog[open] .sheet-head .icon-btn').click()
+  await expect(page.locator('.yd-frame[data-card="qudsi"] > .yd-kc')).toHaveAttribute('aria-expanded', 'false')
+})
+
+test('A: a layout saved by an earlier 1.3 build (the card after «حديث اليوم») gets it right after «اسم الله لليوم», the rest as saved', async ({ page }) => {
+  const saved = ['wird', 'shortcuts', 'hadith', 'ayah', 'qudsi', 'mawaqif', 'ramadan', 'name', 'salaf', 'shareAjr', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather']
+  await openHome(page, { cards: saved.map((id, k) => ({ id, on: k < 10, size: 'compact' })), tilesOff: [], v: 2 })
+  const order = await cardOrder(page)
+  const expected = ['shortcuts', 'hadith', 'ayah', 'mawaqif', 'ramadan', 'name', 'qudsi', 'salaf', 'shareAjr'].filter((id) => order.includes(id))
+  expect(order).toEqual(expected)
+})

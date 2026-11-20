@@ -40,10 +40,15 @@ const EXPANDED = {
   v: 2,
 }
 const SAMPLES = path.resolve(import.meta.dirname, '../../data/samples')
-/** The cards drawn by default on the fixed day: «رمضان» has its frame (out of season it draws nothing); «من أقوال
- *  السلف» is in the Arabic interface only; «وِردي اليوم» waits for the reading plan; «شاركهم الأجر» last (add-on
- *  0072-add179 §2), but in EXPANDED. */
-const DEFAULT_ORDER = (lang: string, share = true) => ['shortcuts', 'ayah', 'hadith', 'qudsi', 'mawaqif', 'ramadan', 'name', ...(lang === 'ar' ? ['salaf'] : []), ...(share ? ['shareAjr'] : [])]
+/** The cards drawn by default on the fixed day, in Talal's order (add-on 0072-add220 §2): «رمضان» has its frame (out
+ *  of season it draws nothing); «من أقوال السلف» in Arabic and in English too since its reviewed rows (add-on
+ *  0072-add163 §ب); «وِردي اليوم» waits for the reading plan; «شاركهم الأجر» last (add-on 0072-add179 §2). */
+const DEFAULT_ORDER = () => ['shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'salaf', 'mawaqif', 'ramadan', 'shareAjr']
+/** EXPANDED's own order, a reader's saved one: kept, with «الحديث القدسي لليوم» right after «اسم الله لليوم» (add-on
+ *  0072-add220 §2); «شاركهم الأجر» hidden. */
+const SAVED_ORDER = () => ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'qudsi', 'salaf']
+/** The reference build's words that Talal renamed since: «كتب العقيدة» → «مكتبة العقيدة» (add-on 0072-add220 §2). */
+const RENAMED = (line: string) => line.replace('كتبالعقيدة', 'مكتبةالعقيدة').replace('Books ofcreed', 'Library ofcreed')
 const COMBOS = [
   ['ar', 390],
   ['ar', 360],
@@ -201,13 +206,13 @@ for (const [lang, width] of COMBOS) {
       const now = await signature(page)
       const added = now.filter((s) => /\[yd-(add|live)\]/.test(s))
       expect(added).toHaveLength(2)
-      expect(now.filter((s) => !added.includes(s))).toEqual(ref.sections[`${lang}-${width}`])
+      expect(now.filter((s) => !added.includes(s))).toEqual(ref.sections[`${lang}-${width}`].map(RENAMED))
       // «+ أضف كرتًا» after the fixed sections, before the foot line
       const at = (re: RegExp) => now.findIndex((s) => re.test(s))
       expect(at(/\[yd-add\]/)).toBeGreaterThan(at(/home-sections/))
       expect(at(/\[yd-add\]/)).toBeLessThan(at(/home-footer/))
       await expect(page.locator('.yd-kc')).toHaveCount(0)
-      expect(await cardOrder(page)).toEqual(DEFAULT_ORDER(lang, false))
+      expect(await cardOrder(page)).toEqual(SAVED_ORDER())
       const add = page.getByTestId('yd-add')
       await expect(add).toHaveText(H.addCard)
       const box = (await add.boundingBox())!
@@ -291,7 +296,8 @@ for (const [lang, width] of COMBOS) {
       await row.getByRole('button', { name: fill(H.addNamed, { name: ayah }) }).click()
       await closeSheet(page)
       await expect(page.locator('.yd-frame[data-card="ayah"] > .yd-kc')).toBeVisible()
-      expect((await cardOrder(page)).slice(0, 3)).toEqual(['shortcuts', 'ayah', 'hadith'])
+      // back in its place (the default order, add-on 0072-add220 §2)
+      expect(await cardOrder(page)).toEqual(DEFAULT_ORDER())
       expect(await page.evaluate((k) => localStorage.getItem(k), KEY)).toBeNull()
     })
 
@@ -345,7 +351,7 @@ for (const [lang, width] of COMBOS) {
       // the default since add-on 0072-add177 §0: every card compact
       await expect(page.locator('.yd-frame[data-card="ayah"] > .yd-kc')).toBeVisible()
       await expect(page.locator('.dc-ayah-card')).toHaveCount(0)
-      expect(await cardOrder(page)).toEqual(DEFAULT_ORDER(lang))
+      expect(await cardOrder(page)).toEqual(DEFAULT_ORDER())
       expect(await page.evaluate((k) => localStorage.getItem(k), KEY)).toBeNull()
       await expect(page.locator('[data-testid="shortcuts"] .sc-tile[data-id="ask"]')).toHaveCount(1)
     })
