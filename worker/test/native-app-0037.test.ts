@@ -20,6 +20,7 @@ import { parseRoute } from '../../web/src/quran/route'
 import { hijriHref } from '../../web/src/v2/daily/store'
 import { hadithShareText } from '../../web/src/v2/hadith/api'
 import { HADITH } from '../../web/src/v2/hadith/strings'
+import { qudsiShareText } from '../../web/src/v2/home/qudsi/api'
 import { meaningSizes } from '../../web/scripts/native-offline-gen'
 import { APP_FILE_CACHE } from '../src/app-files'
 import worker, { type Env } from '../src/index'
@@ -67,7 +68,7 @@ describe('3. sharing from the app: the text with its reference, the app’s line
     // The web branch is as before: the caller's text and link.
     expect(src).toContain('await navigator.share(web)')
   })
-  it('the three callers give the app its text with its reference; the web keeps its text and link (the day card shares nothing since reply 0043 ب)', () => {
+  it('the four callers give the app its text with its reference; the web keeps its text and link (the day card shares nothing since reply 0043 ب)', () => {
     const calls = (f: string) => [...read(f).matchAll(/shareLink\((\{[^\n]*?\}), (\{[^\n]*?\})\)/g)].map((m) => [m[1], m[2]])
     expect(calls('web/src/quran/AyahSheet.tsx')).toEqual([['{ title: displayRef(p.ref, lang), text, url }', '{ text, lang }']])
     expect(read('web/src/quran/AyahSheet.tsx')).toContain('const text = `﴿${p.text}﴾ [${displayRef(p.ref, lang)}]`')
@@ -75,6 +76,9 @@ describe('3. sharing from the app: the text with its reference, the app’s line
     expect(read('web/src/library/SegmentSheet.tsx')).toContain('await navigator.clipboard.writeText(quoted(p))')
     expect(calls('web/src/v2/hadith/HadithPage.tsx')).toEqual([['{ text, url }', '{ text, lang }']])
     expect(read('web/src/v2/hadith/HadithPage.tsx')).toContain('const text = hadithShareText(h, s.sourceName)')
+    // «الحديث القدسي لليوم» (add-on 0072-add225 §1): the hadith with its takhrij and grade, and HadeethEnc's link
+    expect(calls('web/src/v2/home/qudsi/QudsiOfDay.tsx')).toEqual([['{ title: s.title, text, url }', '{ text, lang }']])
+    expect(read('web/src/v2/home/qudsi/QudsiOfDay.tsx')).toContain('const text = qudsiShareText(item, tr, heRow ? { name: h.sourceName, url: heRow.url } : null)')
     expect(read('web/src/v2/home/DayCard.tsx')).not.toMatch(/shareLink|dc-share|navigator\.share/)
     // No other caller.
     const users: string[] = []
@@ -86,7 +90,18 @@ describe('3. sharing from the app: the text with its reference, the app’s line
       }
     }
     walk(path.join(WEB, 'src'))
-    expect(users.sort()).toEqual(['library/SegmentSheet.tsx', 'native/share.ts', 'quran/AyahSheet.tsx', 'v2/hadith/HadithPage.tsx'])
+    expect(users.sort()).toEqual(['library/SegmentSheet.tsx', 'native/share.ts', 'quran/AyahSheet.tsx', 'v2/hadith/HadithPage.tsx', 'v2/home/qudsi/QudsiOfDay.tsx'])
+  })
+  it('the qudsi hadith: its text with its takhrij and grade, HadeethEnc’s link where it has it; no book; then the app’s line', () => {
+    const item = { text: 'عَنْ أَبِي هُرَيْرَةَ -رضي الله عنه- …', takhrij: 'متفق عليه', grade: 'صحيح', more: [{ text: 'وفي رواية …', takhrij: '(م)', grade: 'صحيح' }] }
+    const he = { name: HADITH.ar.sourceName, url: 'https://hadeethenc.com/ar/browse/hadith/4196' }
+    expect(qudsiShareText(item, null, he)).toBe(
+      'عَنْ أَبِي هُرَيْرَةَ -رضي الله عنه- …\nمتفق عليه — صحيح\n\nوفي رواية …\n(م) — صحيح\nموسوعة الأحاديث النبوية · https://hadeethenc.com/ar/browse/hadith/4196',
+    )
+    expect(qudsiShareText({ ...item, more: [] }, { text: 'Allah said…', grade: 'Authentic', attribution: 'Agreed upon' }, null)).toBe('عَنْ أَبِي هُرَيْرَةَ -رضي الله عنه- …\nمتفق عليه — صحيح\n\nAllah said…\nAuthentic · Agreed upon')
+    const shared = appShareText(qudsiShareText(item, null, he), 'ar')
+    expect(shared).not.toMatch(/workers\.dev|shamela|العدوي/)
+    expect(shared.split('\n').slice(-2)).toEqual(['من تطبيق مسلم', APP_STORE_URL])
   })
   it('the hadith: its text as the page shows it, with its reference and source', () => {
     const h = { text: 'إنما الأعمال بالنيات', grade: 'صحيح', attribution: 'متفق عليه', url: 'https://hadeethenc.com/ar/browse/hadith/4196' }

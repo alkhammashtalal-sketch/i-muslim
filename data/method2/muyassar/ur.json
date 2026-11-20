@@ -1841,22 +1841,47 @@
    "id": "quran:3:40",
    "ar": "قال زكريا فرحًا متعجبًا: ربِّ أنَّى يكون لي غلام مع أن الشيخوخة قد بلغت مني مبلغها، وامرأتي عقيم لا تلد؟ قال: كذلك يفعل الله ما يشاء من الأفعال العجيبة المخالفة للعادة.",
    "sentences": [
-    "زکریا نے خوشی اور تعجب سے کہا: اے میرے رب، میرے ہاں لڑکا کیسے ہوگا جبکہ بڑھاپا مجھ پر اپنی انتہا کو پہنچ چکا ہے، اور میری بیوی بانجھ ہے جو جنتی نہیں؟",
-    "فرمایا: اسی طرح اللہ جو چاہتا ہے وہ عجیب کام کرتا ہے جو عادت کے خلاف ہوتے ہیں۔"
+    "خوشی اور تعجب کے ساتھ [زکریا نے کہا اے پروردگار میرے ہاں لڑکا کیونکر پیدا ہوگا] (سورہ آل عمران 3:40)، جبکہ بڑھاپا مجھ پر اپنی انتہا کو پہنچ چکا ہے، اور میری بیوی بانجھ ہے جو جنتی نہیں؟",
+    "[خدا نے فرمایا اسی طرح خدا جو چاہتا ہے کرتا ہے] (سورہ آل عمران 3:40)، یعنی وہ عجیب کام جو عادت کے خلاف ہوتے ہیں۔"
    ],
-   "text": "زکریا نے خوشی اور تعجب سے کہا: اے میرے رب، میرے ہاں لڑکا کیسے ہوگا جبکہ بڑھاپا مجھ پر اپنی انتہا کو پہنچ چکا ہے، اور میری بیوی بانجھ ہے جو جنتی نہیں؟ فرمایا: اسی طرح اللہ جو چاہتا ہے وہ عجیب کام کرتا ہے جو عادت کے خلاف ہوتے ہیں۔",
+   "text": "خوشی اور تعجب کے ساتھ [زکریا نے کہا اے پروردگار میرے ہاں لڑکا کیونکر پیدا ہوگا] (سورہ آل عمران 3:40)، جبکہ بڑھاپا مجھ پر اپنی انتہا کو پہنچ چکا ہے، اور میری بیوی بانجھ ہے جو جنتی نہیں؟ [خدا نے فرمایا اسی طرح خدا جو چاہتا ہے کرتا ہے] (سورہ آل عمران 3:40)، یعنی وہ عجیب کام جو عادت کے خلاف ہوتے ہیں۔",
    "backSentences": [
-    "Zakariyya said in joy and astonishment: My Lord, how will I have a boy when old age has reached its extreme in me, and my wife is barren and does not bear?",
-    "He said: Likewise Allah does what He wills of astonishing acts that are contrary to custom."
+    "In joy and astonishment, “Zakariyya said, O Lord, how will a boy be born to me” [3:40, Jalandhry's translation of the meanings, here in English], when old age has reached its extreme in me, and my wife is barren and does not bear?",
+    "“God said, In this way God does what He wishes” [3:40, Jalandhry's translation of the meanings, here in English], that is, astonishing acts that are contrary to custom."
    ],
-   "backTranslation": "Zakariyya said in joy and astonishment: My Lord, how will I have a boy when old age has reached its extreme in me, and my wife is barren and does not bear? He said: Likewise Allah does what He wills of astonishing acts that are contrary to custom.",
-   "glossaryTerms": [
-    "m.allah"
-   ],
+   "backTranslation": "In joy and astonishment, “Zakariyya said, O Lord, how will a boy be born to me” [3:40, Jalandhry's translation of the meanings, here in English], when old age has reached its extreme in me, and my wife is barren and does not bear? “God said, In this way God does what He wishes” [3:40, Jalandhry's translation of the meanings, here in English], that is, astonishing acts that are contrary to custom.",
+   "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:40",
+     "sura": 3,
+     "aya": 40,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "زکریا نے کہا اے پروردگار میرے ہاں لڑکا کیونکر پیدا ہوگا",
+     "ar": "قَالَ رَبِّ أَنَّىٰ يَكُونُ لِي غُلَامٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:40",
+     "sura": 3,
+     "aya": 40,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "خدا نے فرمایا اسی طرح خدا جو چاہتا ہے کرتا ہے",
+     "ar": "قَالَ كَذَٰلِكَ اللَّهُ يَفْعَلُ مَا يَشَاءُ",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:3:43",
@@ -5808,20 +5833,33 @@
    "id": "quran:7:113",
    "ar": "وجاء السحرة فرعون قالوا: أئنَّ لنا لجائزة ومالا إن غَلَبْنا موسى؟",
    "sentences": [
-    "اور جادوگر فرعون کے پاس آئے، انہوں نے کہا: کیا اگر ہم نے موسیٰ پر غلبہ پا لیا تو ہمارے لیے واقعی انعام اور مال ہو گا؟"
+    "[اور جادوگر فرعون کے پاس آپہنچے اور کہنے لگے کہ اگر ہم جیت گئے تو ہمیں صلہ عطا کیا جائے] (سورہ اعراف 7:113) – یعنی انہوں نے پوچھا: کیا موسیٰ پر غلبہ پانے کی صورت میں واقعی انعام اور مال ملے گا؟ –"
    ],
    "backSentences": [
-    "And the magicians came to Pharaoh; they said: If we overcome Musa, will there truly be a reward and wealth for us?"
+    "“And the magicians came to Pharaoh and began to say that if we win, let us be given a reward” [7:113, Jalandhry's translation of the meanings, here in English] – that is, they asked: if they overcame Musa, would there truly be a reward and wealth? –"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null,
-   "text": "اور جادوگر فرعون کے پاس آئے، انہوں نے کہا: کیا اگر ہم نے موسیٰ پر غلبہ پا لیا تو ہمارے لیے واقعی انعام اور مال ہو گا؟",
-   "backTranslation": "And the magicians came to Pharaoh; they said: If we overcome Musa, will there truly be a reward and wealth for us?",
+   "text": "[اور جادوگر فرعون کے پاس آپہنچے اور کہنے لگے کہ اگر ہم جیت گئے تو ہمیں صلہ عطا کیا جائے] (سورہ اعراف 7:113) – یعنی انہوں نے پوچھا: کیا موسیٰ پر غلبہ پانے کی صورت میں واقعی انعام اور مال ملے گا؟ –",
+   "backTranslation": "“And the magicians came to Pharaoh and began to say that if we win, let us be given a reward” [7:113, Jalandhry's translation of the meanings, here in English] – that is, they asked: if they overcame Musa, would there truly be a reward and wealth? –",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:113",
+     "sura": 7,
+     "aya": 113,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور جادوگر فرعون کے پاس آپہنچے اور کہنے لگے کہ اگر ہم جیت گئے تو ہمیں صلہ عطا کیا جائے",
+     "ar": "وَجَاءَ السَّحَرَةُ فِرْعَوْنَ قَالُوا إِنَّ لَنَا لَأَجْرًا إِن كُنَّا نَحْنُ الْغَالِبِينَ",
+     "span": true
+    }
    ]
   },
   {
@@ -12264,22 +12302,35 @@
    "id": "quran:20:64",
    "ar": "فتجاذب السحرة أمرهم بينهم وتحادثوا سرًا، قالوا: إن موسى وهارون ساحران يريدان أن يخرجاكم من بلادكم بسحرهما، ويذهبا بطريقة السحر العظيمة التي أنتم عليها، فأحكموا كيدكم، واعزموا عليه من غير اختلاف بينكم، ثم ائتوا صفًا واحدًا، وألقوا ما في أيديكم مرة واحدة؛ لتَبْهَروا الأبصار، وتغلبوا سحر موسى وأخيه، وقد ظفر بحاجته اليوم مَن علا على صاحبه، فغلبه وقهره.",
    "sentences": [
-    "تو جادوگروں نے اپنے معاملے میں آپس میں کھینچا تانی کی اور چپکے چپکے بات کی، انہوں نے کہا: موسیٰ اور ہارون دو جادوگر ہیں جو چاہتے ہیں کہ تمہیں اپنے جادو سے تمہارے ملک سے نکال دیں، اور تمہارے اس عظیم جادو کے طریقے کو لے جائیں جس پر تم ہو، تو اپنی تدبیر پختہ کرو، اور بغیر آپس میں اختلاف کے اس پر عزم کرو، پھر ایک صف بن کر آؤ، اور جو تمہارے ہاتھوں میں ہے وہ ایک ہی بار ڈال دو؛",
+    "تو جادوگروں نے اپنے معاملے میں آپس میں کھینچا تانی کی اور چپکے چپکے بات کی، [کہنے لگے یہ دونوں جادوگر ہیں چاہتے ہیں کہ] (سورہ طٰہٰ 20:63) – یعنی موسیٰ اور ہارون – تمہیں اپنے جادو سے تمہارے ملک سے نکال دیں، اور تمہارے اس عظیم جادو کے طریقے کو لے جائیں جس پر تم ہو، تو اپنی تدبیر پختہ کرو، اور بغیر آپس میں اختلاف کے اس پر عزم کرو، پھر ایک صف بن کر آؤ، اور جو تمہارے ہاتھوں میں ہے وہ ایک ہی بار ڈال دو؛",
     "تاکہ تم نگاہوں کو خیرہ کر دو اور موسیٰ اور ان کے بھائی کے جادو پر غالب آؤ، اور آج وہی مراد کو پہنچا جو اپنے ساتھی پر بلند ہو گیا، تو اس پر غالب آ گیا اور اسے مغلوب کر دیا۔"
    ],
-   "text": "تو جادوگروں نے اپنے معاملے میں آپس میں کھینچا تانی کی اور چپکے چپکے بات کی، انہوں نے کہا: موسیٰ اور ہارون دو جادوگر ہیں جو چاہتے ہیں کہ تمہیں اپنے جادو سے تمہارے ملک سے نکال دیں، اور تمہارے اس عظیم جادو کے طریقے کو لے جائیں جس پر تم ہو، تو اپنی تدبیر پختہ کرو، اور بغیر آپس میں اختلاف کے اس پر عزم کرو، پھر ایک صف بن کر آؤ، اور جو تمہارے ہاتھوں میں ہے وہ ایک ہی بار ڈال دو؛ تاکہ تم نگاہوں کو خیرہ کر دو اور موسیٰ اور ان کے بھائی کے جادو پر غالب آؤ، اور آج وہی مراد کو پہنچا جو اپنے ساتھی پر بلند ہو گیا، تو اس پر غالب آ گیا اور اسے مغلوب کر دیا۔",
+   "text": "تو جادوگروں نے اپنے معاملے میں آپس میں کھینچا تانی کی اور چپکے چپکے بات کی، [کہنے لگے یہ دونوں جادوگر ہیں چاہتے ہیں کہ] (سورہ طٰہٰ 20:63) – یعنی موسیٰ اور ہارون – تمہیں اپنے جادو سے تمہارے ملک سے نکال دیں، اور تمہارے اس عظیم جادو کے طریقے کو لے جائیں جس پر تم ہو، تو اپنی تدبیر پختہ کرو، اور بغیر آپس میں اختلاف کے اس پر عزم کرو، پھر ایک صف بن کر آؤ، اور جو تمہارے ہاتھوں میں ہے وہ ایک ہی بار ڈال دو؛ تاکہ تم نگاہوں کو خیرہ کر دو اور موسیٰ اور ان کے بھائی کے جادو پر غالب آؤ، اور آج وہی مراد کو پہنچا جو اپنے ساتھی پر بلند ہو گیا، تو اس پر غالب آ گیا اور اسے مغلوب کر دیا۔",
    "backSentences": [
-    "The magicians tugged at one another among themselves over their affair and conferred secretly; they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and take away the great way of magic you are on; so make your plan firm, resolve on it without disagreement among you, then come as one rank and throw what is in your hands all at once;",
+    "The magicians tugged at one another among themselves over their affair and conferred secretly, “they began to say, these two are magicians, they want” [20:63, Jalandhry's translation of the meanings, here in English] – that is, Musa and Harun – to drive you out of your land with their magic and take away the great way of magic you are on; so make your plan firm, resolve on it without disagreement among you, then come as one rank and throw what is in your hands all at once;",
     "so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he who has risen above his companion, overcoming and subduing him, has attained his need."
    ],
-   "backTranslation": "The magicians tugged at one another among themselves over their affair and conferred secretly; they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and take away the great way of magic you are on; so make your plan firm, resolve on it without disagreement among you, then come as one rank and throw what is in your hands all at once; so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he who has risen above his companion, overcoming and subduing him, has attained his need.",
+   "backTranslation": "The magicians tugged at one another among themselves over their affair and conferred secretly, “they began to say, these two are magicians, they want” [20:63, Jalandhry's translation of the meanings, here in English] – that is, Musa and Harun – to drive you out of your land with their magic and take away the great way of magic you are on; so make your plan firm, resolve on it without disagreement among you, then come as one rank and throw what is in your hands all at once; so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he who has risen above his companion, overcoming and subduing him, has attained his need.",
    "glossaryTerms": [
     "m.musa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:63",
+     "sura": 20,
+     "aya": 63,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "کہنے لگے یہ دونوں جادوگر ہیں چاہتے ہیں کہ",
+     "ar": "قَالُوا إِنْ هَٰذَانِ لَسَاحِرَانِ يُرِيدَانِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:20:65",
@@ -12575,13 +12626,13 @@
    "id": "quran:20:123",
    "ar": "قال الله تعالى لآدم وحواء: اهبطا من الجنة إلى الأرض جميعًا مع إبليس، فأنتما وهو أعداء، فإن يأتكم مني هدى وبيان فمن اتبع هداي وبياني وعمل بهما فإنه يرشد في الدنيا، ويهتدي، ولا يشقى في الآخرة بعقاب الله.",
    "sentences": [
-    "اللہ تعالیٰ نے آدم اور حوا سے فرمایا: تم دونوں جنت سے زمین کی طرف سب اترو، ابلیس کے ساتھ، تو تم دونوں اور وہ دشمن ہو، پھر اگر تمہارے پاس میری طرف سے ہدایت اور بیان آئے تو جس نے میری ہدایت اور میرے بیان کی پیروی کی اور ان پر عمل کیا تو وہ دنیا میں راہ پاتا ہے اور ہدایت پاتا ہے، اور آخرت میں اللہ کے عذاب سے بدبخت نہیں ہوگا۔"
+    "اللہ تعالیٰ نے آدم اور حوا سے فرمایا: تم دونوں جنت سے زمین کی طرف سب اترو، ابلیس کے ساتھ، تو تم دونوں اور وہ دشمن ہو، [پھر اگر میری طرف سے تمہارے پاس ہدایت آئے] (سورہ طٰہٰ 20:123) – اور بیان –، [تو جو شخص میری ہدایت کی پیروی کرے گا] (سورہ طٰہٰ 20:123) – اور میرے بیان کی، اور ان پر عمل کرے گا –، تو وہ دنیا میں راہ پاتا ہے اور ہدایت پاتا ہے، اور آخرت میں اللہ کے عذاب سے بدبخت نہیں ہوگا۔"
    ],
-   "text": "اللہ تعالیٰ نے آدم اور حوا سے فرمایا: تم دونوں جنت سے زمین کی طرف سب اترو، ابلیس کے ساتھ، تو تم دونوں اور وہ دشمن ہو، پھر اگر تمہارے پاس میری طرف سے ہدایت اور بیان آئے تو جس نے میری ہدایت اور میرے بیان کی پیروی کی اور ان پر عمل کیا تو وہ دنیا میں راہ پاتا ہے اور ہدایت پاتا ہے، اور آخرت میں اللہ کے عذاب سے بدبخت نہیں ہوگا۔",
+   "text": "اللہ تعالیٰ نے آدم اور حوا سے فرمایا: تم دونوں جنت سے زمین کی طرف سب اترو، ابلیس کے ساتھ، تو تم دونوں اور وہ دشمن ہو، [پھر اگر میری طرف سے تمہارے پاس ہدایت آئے] (سورہ طٰہٰ 20:123) – اور بیان –، [تو جو شخص میری ہدایت کی پیروی کرے گا] (سورہ طٰہٰ 20:123) – اور میرے بیان کی، اور ان پر عمل کرے گا –، تو وہ دنیا میں راہ پاتا ہے اور ہدایت پاتا ہے، اور آخرت میں اللہ کے عذاب سے بدبخت نہیں ہوگا۔",
    "backSentences": [
-    "Allah the Exalted said to Adam and Hawwa: go down from Paradise to the earth, all together with Iblis; you two and he are enemies; if there comes to you from Me guidance and explanation, whoever follows My guidance and explanation and acts by them is directed in this world and guided, and will not be wretched in the Hereafter through Allah's punishment."
+    "Allah the Exalted said to Adam and Hawwa: go down from Paradise to the earth, all together with Iblis; you two and he are enemies; “then if guidance comes to you from My side” [20:123, Jalandhry's translation of the meanings, here in English] – and explanation –, “then whoever will follow My guidance” [20:123, Jalandhry's translation of the meanings, here in English] – and My explanation, and will act by them –, he is directed in this world and guided, and will not be wretched in the Hereafter through Allah's punishment."
    ],
-   "backTranslation": "Allah the Exalted said to Adam and Hawwa: go down from Paradise to the earth, all together with Iblis; you two and he are enemies; if there comes to you from Me guidance and explanation, whoever follows My guidance and explanation and acts by them is directed in this world and guided, and will not be wretched in the Hereafter through Allah's punishment.",
+   "backTranslation": "Allah the Exalted said to Adam and Hawwa: go down from Paradise to the earth, all together with Iblis; you two and he are enemies; “then if guidance comes to you from My side” [20:123, Jalandhry's translation of the meanings, here in English] – and explanation –, “then whoever will follow My guidance” [20:123, Jalandhry's translation of the meanings, here in English] – and My explanation, and will act by them –, he is directed in this world and guided, and will not be wretched in the Hereafter through Allah's punishment.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -12591,7 +12642,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:123",
+     "sura": 20,
+     "aya": 123,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "پھر اگر میری طرف سے تمہارے پاس ہدایت آئے",
+     "ar": "فَإِمَّا يَأْتِيَنَّكُم مِّنِّي هُدًى",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "20:123",
+     "sura": 20,
+     "aya": 123,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تو جو شخص میری ہدایت کی پیروی کرے گا",
+     "ar": "فَمَنِ اتَّبَعَ هُدَايَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:20:125",
@@ -12951,22 +13026,46 @@
    "id": "quran:21:74",
    "ar": "وآتينا لوطًا النبوة وفصل القضاء بين الخصوم وعلمًا بأمر الله ودينه، ونجيناه من قريته \"سدوم\" التي كان يعمل أهلها الخبائث. إنهم كانوا بسبب الخبائث والمنكرات التي يأتونها أهل سوء وقُبْح، خارجين عن طاعة الله.",
    "sentences": [
-    "اور ہم نے لوط کو نبوت اور جھگڑنے والوں کے درمیان فیصلہ کرنے کی قوت اور اللہ کے امر اور اس کے دین کا علم دیا، اور انہیں ان کی بستی «سدوم» سے نجات دی جس کے باشندے گندے کام کرتے تھے۔",
-    "وہ ان گندے اور برے کاموں کی وجہ سے جو وہ کرتے تھے برے اور بدکار لوگ تھے، اللہ کی اطاعت سے نکلے ہوئے۔"
+    "اور ہم نے لوط کو نبوت اور جھگڑنے والوں کے درمیان فیصلہ کرنے کی قوت اور اللہ کے امر اور اس کے دین کا علم دیا، [اور اس بستی سے جہاں کے لوگ گندے کام کیا کرتے تھے۔ بچا نکالا] (سورہ انبیاء 21:74) – یعنی ان کی بستی «سدوم» سے –۔",
+    "[بےشک وہ برے اور بدکردار لوگ تھے] (سورہ انبیاء 21:74) – ان گندے اور برے کاموں کی وجہ سے جو وہ کرتے تھے –، اللہ کی اطاعت سے نکلے ہوئے۔"
    ],
-   "text": "اور ہم نے لوط کو نبوت اور جھگڑنے والوں کے درمیان فیصلہ کرنے کی قوت اور اللہ کے امر اور اس کے دین کا علم دیا، اور انہیں ان کی بستی «سدوم» سے نجات دی جس کے باشندے گندے کام کرتے تھے۔ وہ ان گندے اور برے کاموں کی وجہ سے جو وہ کرتے تھے برے اور بدکار لوگ تھے، اللہ کی اطاعت سے نکلے ہوئے۔",
+   "text": "اور ہم نے لوط کو نبوت اور جھگڑنے والوں کے درمیان فیصلہ کرنے کی قوت اور اللہ کے امر اور اس کے دین کا علم دیا، [اور اس بستی سے جہاں کے لوگ گندے کام کیا کرتے تھے۔ بچا نکالا] (سورہ انبیاء 21:74) – یعنی ان کی بستی «سدوم» سے –۔ [بےشک وہ برے اور بدکردار لوگ تھے] (سورہ انبیاء 21:74) – ان گندے اور برے کاموں کی وجہ سے جو وہ کرتے تھے –، اللہ کی اطاعت سے نکلے ہوئے۔",
    "backSentences": [
-    "We gave Lut prophethood, judgement between disputants and knowledge of Allah's command and religion, and saved him from his town \"Sodom\" whose people did foul deeds.",
-    "Because of the foul and evil deeds they committed, they were evil, wicked people, departed from obedience to Allah."
+    "We gave Lut prophethood, judgement between disputants and knowledge of Allah's command and religion, “and from that town whose people used to do foul deeds, rescued [him]” [21:74, Jalandhry's translation of the meanings, here in English] – that is, from his town \"Sodom\" –.",
+    "“Indeed, they were evil and wicked people” [21:74, Jalandhry's translation of the meanings, here in English] – because of the foul and evil deeds they committed –, departed from obedience to Allah."
    ],
-   "backTranslation": "We gave Lut prophethood, judgement between disputants and knowledge of Allah's command and religion, and saved him from his town \"Sodom\" whose people did foul deeds. Because of the foul and evil deeds they committed, they were evil, wicked people, departed from obedience to Allah.",
+   "backTranslation": "We gave Lut prophethood, judgement between disputants and knowledge of Allah's command and religion, “and from that town whose people used to do foul deeds, rescued [him]” [21:74, Jalandhry's translation of the meanings, here in English] – that is, from his town \"Sodom\" –. “Indeed, they were evil and wicked people” [21:74, Jalandhry's translation of the meanings, here in English] – because of the foul and evil deeds they committed –, departed from obedience to Allah.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "21:74",
+     "sura": 21,
+     "aya": 74,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور اس بستی سے جہاں کے لوگ گندے کام کیا کرتے تھے۔ بچا نکالا",
+     "ar": "وَنَجَّيْنَاهُ مِنَ الْقَرْيَةِ الَّتِي كَانَت تَّعْمَلُ الْخَبَائِثَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "21:74",
+     "sura": 21,
+     "aya": 74,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "بےشک وہ برے اور بدکردار لوگ تھے",
+     "ar": "إِنَّهُمْ كَانُوا قَوْمَ سَوْءٍ فَاسِقِينَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:21:76",
@@ -25885,16 +25984,16 @@
    "ar": "فتحنا لك ذلك الفتح، ويسَّرناه لك؛ ليغفر الله لك ما تقدم من ذنبك وما تأخر؛ بسبب ما حصل من هذا الفتح من الطاعات الكثيرة وبما تحملته من المشقات، ويتم نعمته عليك بإظهار دينك ونصرك على أعدائك، ويرشدك طريقًا مستقيمًا من الدين لا عوج فيه، وينصرك الله نصرًا قويًّا لا يَضْعُف فيه الإسلام.",
    "sentences": [
     "ہم نے آپ کو وہ فتح دی اور اسے آپ کے لیے آسان کر دیا؛",
-    "تاکہ اللہ [تمہارے اگلے اور پچھلے گناہ] (سورہ فتح 48:2) معاف فرما دے؛",
+    "[تاکہ خدا تمہارے اگلے اور پچھلے گناہ بخش دے] (سورہ فتح 48:2)؛",
     "اس فتح سے حاصل ہونے والی بہت سی اطاعتوں اور آپ کی برداشت کی ہوئی مشقتوں کی وجہ سے، اور تاکہ وہ آپ کے دین کو غالب کر کے اور دشمنوں کے مقابلے میں آپ کی مدد کر کے آپ پر اپنی نعمت پوری کرے، اور آپ کو دین کے ایسے سیدھے راستے کی رہنمائی کرے جس میں کوئی ٹیڑھ نہیں، اور اللہ آپ کی ایسی زبردست مدد کرے جس میں اسلام کمزور نہ ہو۔"
    ],
-   "text": "ہم نے آپ کو وہ فتح دی اور اسے آپ کے لیے آسان کر دیا؛ تاکہ اللہ [تمہارے اگلے اور پچھلے گناہ] (سورہ فتح 48:2) معاف فرما دے؛ اس فتح سے حاصل ہونے والی بہت سی اطاعتوں اور آپ کی برداشت کی ہوئی مشقتوں کی وجہ سے، اور تاکہ وہ آپ کے دین کو غالب کر کے اور دشمنوں کے مقابلے میں آپ کی مدد کر کے آپ پر اپنی نعمت پوری کرے، اور آپ کو دین کے ایسے سیدھے راستے کی رہنمائی کرے جس میں کوئی ٹیڑھ نہیں، اور اللہ آپ کی ایسی زبردست مدد کرے جس میں اسلام کمزور نہ ہو۔",
+   "text": "ہم نے آپ کو وہ فتح دی اور اسے آپ کے لیے آسان کر دیا؛ [تاکہ خدا تمہارے اگلے اور پچھلے گناہ بخش دے] (سورہ فتح 48:2)؛ اس فتح سے حاصل ہونے والی بہت سی اطاعتوں اور آپ کی برداشت کی ہوئی مشقتوں کی وجہ سے، اور تاکہ وہ آپ کے دین کو غالب کر کے اور دشمنوں کے مقابلے میں آپ کی مدد کر کے آپ پر اپنی نعمت پوری کرے، اور آپ کو دین کے ایسے سیدھے راستے کی رہنمائی کرے جس میں کوئی ٹیڑھ نہیں، اور اللہ آپ کی ایسی زبردست مدد کرے جس میں اسلام کمزور نہ ہو۔",
    "backSentences": [
     "We granted you that victory and made it easy for you;",
-    "so that Allah may forgive you “your former and later sins” [48:2, Jalandhry's translation of the meanings, here in English];",
+    "“so that God may forgive your former and later sins” [48:2, Jalandhry's translation of the meanings, here in English];",
     "because of the many acts of obedience that came about through this victory and the hardships you endured, and so that He may complete His favour upon you by making your religion prevail and helping you against the enemies, and guide you to such a straight path of religion in which there is no crookedness, and that Allah may give you such mighty help in which Islam does not weaken."
    ],
-   "backTranslation": "We granted you that victory and made it easy for you; so that Allah may forgive you “your former and later sins” [48:2, Jalandhry's translation of the meanings, here in English]; because of the many acts of obedience that came about through this victory and the hardships you endured, and so that He may complete His favour upon you by making your religion prevail and helping you against the enemies, and guide you to such a straight path of religion in which there is no crookedness, and that Allah may give you such mighty help in which Islam does not weaken.",
+   "backTranslation": "We granted you that victory and made it easy for you; “so that God may forgive your former and later sins” [48:2, Jalandhry's translation of the meanings, here in English]; because of the many acts of obedience that came about through this victory and the hardships you endured, and so that He may complete His favour upon you by making your religion prevail and helping you against the enemies, and guide you to such a straight path of religion in which there is no crookedness, and that Allah may give you such mighty help in which Islam does not weaken.",
    "glossaryTerms": [
     "m.allah",
     "m.islam"
@@ -25911,11 +26010,14 @@
      "aya": 2,
      "sourceKey": "ur_jalandhry",
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "تمہارے اگلے اور پچھلے گناہ",
-     "ar": "مَا تَقَدَّمَ مِن ذَنبِكَ وَمَا تَأَخَّرَ",
+     "text": "تاکہ خدا تمہارے اگلے اور پچھلے گناہ بخش دے",
+     "ar": "لِّيَغْفِرَ لَكَ اللَّهُ مَا تَقَدَّمَ مِن ذَنبِكَ وَمَا تَأَخَّرَ",
      "span": true
     }
-   ]
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:48:8",
@@ -26022,13 +26124,13 @@
    "id": "quran:50:13",
    "ar": "كذَّبت قبل هؤلاء المشركين من قريش قومُ نوح وأصحاب البئر وثمود، وعاد وفرعون وقوم لوط، وأصحاب الأيكة قومُ شعيب، وقوم تُبَّع الحِمْيَري، كل هؤلاء الأقوام كذَّبوا رسلهم، فحق عليهم الوعيد الذي توعدهم الله به على كفرهم.",
    "sentences": [
-    "قریش کے ان مشرکوں سے پہلے یہ سب جھٹلا چکے ہیں: نوح کی قوم، کنویں والے اور ثمود، [اور عاد اور فرعون اور لوط کے بھائی] (سورہ ق 50:13) – یعنی ان کی قوم –، [اور بن کے رہنے والے] – جو شعیب کی قوم ہیں –، [اور تُبّع کی قوم] – جو حمیری تھا –، [(غرض) ان سب نے پیغمبروں کو جھٹلایا] (سورہ ق 50:14)، تو ان پر وہ وعید ثابت ہو گئی جس سے اللہ نے انہیں ان کے کفر پر ڈرایا تھا۔"
+    "قریش کے ان مشرکوں سے پہلے یہ سب جھٹلا چکے ہیں: نوح کی قوم، کنویں والے اور ثمود، [اور عاد اور فرعون اور لوط کے بھائی] (سورہ ق 50:13) – یعنی ان کی قوم –، [اور بن کے رہنے والے] – جو شعیب کی قوم ہیں –، [اور تُبّع کی قوم] – جو حمیری تھا –، [(غرض) ان سب نے پیغمبروں کو جھٹلایا تو ہمارا وعید (عذاب) بھی پورا ہو کر رہا] (سورہ ق 50:14) – یعنی ان پر، وہ جس سے اللہ نے انہیں ان کے کفر پر ڈرایا تھا –۔"
    ],
-   "text": "قریش کے ان مشرکوں سے پہلے یہ سب جھٹلا چکے ہیں: نوح کی قوم، کنویں والے اور ثمود، [اور عاد اور فرعون اور لوط کے بھائی] (سورہ ق 50:13) – یعنی ان کی قوم –، [اور بن کے رہنے والے] – جو شعیب کی قوم ہیں –، [اور تُبّع کی قوم] – جو حمیری تھا –، [(غرض) ان سب نے پیغمبروں کو جھٹلایا] (سورہ ق 50:14)، تو ان پر وہ وعید ثابت ہو گئی جس سے اللہ نے انہیں ان کے کفر پر ڈرایا تھا۔",
+   "text": "قریش کے ان مشرکوں سے پہلے یہ سب جھٹلا چکے ہیں: نوح کی قوم، کنویں والے اور ثمود، [اور عاد اور فرعون اور لوط کے بھائی] (سورہ ق 50:13) – یعنی ان کی قوم –، [اور بن کے رہنے والے] – جو شعیب کی قوم ہیں –، [اور تُبّع کی قوم] – جو حمیری تھا –، [(غرض) ان سب نے پیغمبروں کو جھٹلایا تو ہمارا وعید (عذاب) بھی پورا ہو کر رہا] (سورہ ق 50:14) – یعنی ان پر، وہ جس سے اللہ نے انہیں ان کے کفر پر ڈرایا تھا –۔",
    "backSentences": [
-    "Before these polytheists of Quraysh all these have denied: the people of Nuh, the companions of the well and Thamud, “And 'Aad and Pharaoh and the brothers of Lot” [50:13, in the Sahih International translation] – that is, his people –, “and the dwellers of the forest” – who are the people of Shu'ayb –, “and the nation of Tubba'” – who was the Himyarite –, “(in short) all of them denied the prophets” [50:14, Jalandhry's translation of the meanings, here in English], so the threat with which Allah threatened them for their disbelief came true upon them."
+    "Before these polytheists of Quraysh all these have denied: the people of Nuh, the companions of the well and Thamud, “And 'Aad and Pharaoh and the brothers of Lot” [50:13, in the Sahih International translation] – that is, his people –, “and the dwellers of the forest” – who are the people of Shu'ayb –, “and the nation of Tubba'” – who was the Himyarite –, “(in short) all of them denied the prophets, so My threat (punishment) too was fulfilled” [50:14, Jalandhry's translation of the meanings, here in English] – that is, upon them, the one with which Allah threatened them for their disbelief –."
    ],
-   "backTranslation": "Before these polytheists of Quraysh all these have denied: the people of Nuh, the companions of the well and Thamud, “And 'Aad and Pharaoh and the brothers of Lot” [50:13, in the Sahih International translation] – that is, his people –, “and the dwellers of the forest” – who are the people of Shu'ayb –, “and the nation of Tubba'” – who was the Himyarite –, “(in short) all of them denied the prophets” [50:14, Jalandhry's translation of the meanings, here in English], so the threat with which Allah threatened them for their disbelief came true upon them.",
+   "backTranslation": "Before these polytheists of Quraysh all these have denied: the people of Nuh, the companions of the well and Thamud, “And 'Aad and Pharaoh and the brothers of Lot” [50:13, in the Sahih International translation] – that is, his people –, “and the dwellers of the forest” – who are the people of Shu'ayb –, “and the nation of Tubba'” – who was the Himyarite –, “(in short) all of them denied the prophets, so My threat (punishment) too was fulfilled” [50:14, Jalandhry's translation of the meanings, here in English] – that is, upon them, the one with which Allah threatened them for their disbelief –.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -26080,8 +26182,8 @@
      "aya": 14,
      "sourceKey": "ur_jalandhry",
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "(غرض) ان سب نے پیغمبروں کو جھٹلایا",
-     "ar": "كُلٌّ كَذَّبَ الرُّسُلَ",
+     "text": "(غرض) ان سب نے پیغمبروں کو جھٹلایا تو ہمارا وعید (عذاب) بھی پورا ہو کر رہا",
+     "ar": "كُلٌّ كَذَّبَ الرُّسُلَ فَحَقَّ وَعِيدِ",
      "span": true
     },
     {
@@ -26835,17 +26937,17 @@
     "اور یقیناً محمد ﷺ نے جبریل کو ان کی اصلی صورت میں ایک اور بار [پرلی حد کی بیری کے پاس] (سورہ نجم 53:14) دیکھا، جو بیری کا ایک درخت ہے، اور وہ ساتویں آسمان میں ہے، \"ينتهي إليها ما يُعْرَج به من الأرض، وينتهي إليها ما يُهْبَط به من فوقها\" (HadeethEnc 66316: https://hadeethenc.com/ar/browse/hadith/66316)، [اسی کے پاس رہنے کی جنت ہے] (سورہ نجم 53:15)، یعنی وہ جنت جس کا متقیوں سے وعدہ کیا گیا ہے۔",
     "جب اس بیری کو اللہ کے امر میں سے ایک عظیم چیز ڈھانپ رہی تھی، جس کا وصف اللہ عزوجل کے سوا کوئی نہیں جانتا۔",
     "اور نبی ﷺ ثابت قدمی اور فرماں برداری کی عظیم صفت پر تھے، تو ان کی نگاہ نہ دائیں مڑی نہ بائیں، اور نہ اس سے آگے بڑھی جس کے دیکھنے کا انہیں حکم دیا گیا تھا۔",
-    "یقیناً محمد ﷺ نے معراج کی رات اپنے رب کی بڑی بڑی نشانیاں دیکھیں جو اللہ کی قدرت اور عظمت پر دلالت کرتی ہیں، جیسے جنت اور جہنم وغیرہ۔"
+    "[انہوں نے اپنے پروردگار (کی قدرت) کی کتنی ہی بڑی بڑی نشانیاں دیکھیں] (سورہ نجم 53:18) – یعنی محمد ﷺ نے معراج کی رات –، جو اللہ کی قدرت اور عظمت پر دلالت کرتی ہیں، جیسے جنت اور جہنم وغیرہ۔"
    ],
-   "text": "کیا تم محمد ﷺ کو جھٹلاتے ہو اور ان سے ان چیزوں پر جھگڑتے ہو جو وہ اپنے رب کی نشانیوں میں سے دیکھتے اور مشاہدہ کرتے ہیں؟ اور یقیناً محمد ﷺ نے جبریل کو ان کی اصلی صورت میں ایک اور بار [پرلی حد کی بیری کے پاس] (سورہ نجم 53:14) دیکھا، جو بیری کا ایک درخت ہے، اور وہ ساتویں آسمان میں ہے، \"ينتهي إليها ما يُعْرَج به من الأرض، وينتهي إليها ما يُهْبَط به من فوقها\" (HadeethEnc 66316: https://hadeethenc.com/ar/browse/hadith/66316)، [اسی کے پاس رہنے کی جنت ہے] (سورہ نجم 53:15)، یعنی وہ جنت جس کا متقیوں سے وعدہ کیا گیا ہے۔ جب اس بیری کو اللہ کے امر میں سے ایک عظیم چیز ڈھانپ رہی تھی، جس کا وصف اللہ عزوجل کے سوا کوئی نہیں جانتا۔ اور نبی ﷺ ثابت قدمی اور فرماں برداری کی عظیم صفت پر تھے، تو ان کی نگاہ نہ دائیں مڑی نہ بائیں، اور نہ اس سے آگے بڑھی جس کے دیکھنے کا انہیں حکم دیا گیا تھا۔ یقیناً محمد ﷺ نے معراج کی رات اپنے رب کی بڑی بڑی نشانیاں دیکھیں جو اللہ کی قدرت اور عظمت پر دلالت کرتی ہیں، جیسے جنت اور جہنم وغیرہ۔",
+   "text": "کیا تم محمد ﷺ کو جھٹلاتے ہو اور ان سے ان چیزوں پر جھگڑتے ہو جو وہ اپنے رب کی نشانیوں میں سے دیکھتے اور مشاہدہ کرتے ہیں؟ اور یقیناً محمد ﷺ نے جبریل کو ان کی اصلی صورت میں ایک اور بار [پرلی حد کی بیری کے پاس] (سورہ نجم 53:14) دیکھا، جو بیری کا ایک درخت ہے، اور وہ ساتویں آسمان میں ہے، \"ينتهي إليها ما يُعْرَج به من الأرض، وينتهي إليها ما يُهْبَط به من فوقها\" (HadeethEnc 66316: https://hadeethenc.com/ar/browse/hadith/66316)، [اسی کے پاس رہنے کی جنت ہے] (سورہ نجم 53:15)، یعنی وہ جنت جس کا متقیوں سے وعدہ کیا گیا ہے۔ جب اس بیری کو اللہ کے امر میں سے ایک عظیم چیز ڈھانپ رہی تھی، جس کا وصف اللہ عزوجل کے سوا کوئی نہیں جانتا۔ اور نبی ﷺ ثابت قدمی اور فرماں برداری کی عظیم صفت پر تھے، تو ان کی نگاہ نہ دائیں مڑی نہ بائیں، اور نہ اس سے آگے بڑھی جس کے دیکھنے کا انہیں حکم دیا گیا تھا۔ [انہوں نے اپنے پروردگار (کی قدرت) کی کتنی ہی بڑی بڑی نشانیاں دیکھیں] (سورہ نجم 53:18) – یعنی محمد ﷺ نے معراج کی رات –، جو اللہ کی قدرت اور عظمت پر دلالت کرتی ہیں، جیسے جنت اور جہنم وغیرہ۔",
    "backSentences": [
     "Do you deny Muhammad ﷺ and dispute with him about the signs of his Lord that he sees and witnesses?",
     "And Muhammad ﷺ certainly saw Jibril in his true form another time \"At the Lote Tree of the Utmost Boundary -\" [53:14, in the Sahih International translation], a lote tree, which is in the seventh heaven; \"[… kept in Arabic …]\" (HadeethEnc 66316); \"Near it is the Garden of Refuge -\" [53:15, in the Sahih International translation], that is, the Garden promised to the God-fearing.",
     "When there covered the lote tree, of the command of Allah, something tremendous, whose description none knows except Allah, Mighty and Majestic is He.",
     "And the Prophet ﷺ was of a tremendous quality of steadfastness and obedience, so his sight did not turn right or left, nor go beyond what he was commanded to see.",
-    "Muhammad ﷺ certainly saw, on the night of the Ascension, of the greatest signs of his Lord which point to the power and greatness of Allah, Paradise, the Fire and other things."
+    "“He certainly saw of the greatest signs of his Lord.” [53:18, in the Sahih International translation] – that is, Muhammad ﷺ, on the night of the Ascension –, which point to the power and greatness of Allah, Paradise, the Fire and other things."
    ],
-   "backTranslation": "Do you deny Muhammad ﷺ and dispute with him about the signs of his Lord that he sees and witnesses? And Muhammad ﷺ certainly saw Jibril in his true form another time \"At the Lote Tree of the Utmost Boundary -\" [53:14, in the Sahih International translation], a lote tree, which is in the seventh heaven; \"[… kept in Arabic …]\" (HadeethEnc 66316); \"Near it is the Garden of Refuge -\" [53:15, in the Sahih International translation], that is, the Garden promised to the God-fearing. When there covered the lote tree, of the command of Allah, something tremendous, whose description none knows except Allah, Mighty and Majestic is He. And the Prophet ﷺ was of a tremendous quality of steadfastness and obedience, so his sight did not turn right or left, nor go beyond what he was commanded to see. Muhammad ﷺ certainly saw, on the night of the Ascension, of the greatest signs of his Lord which point to the power and greatness of Allah, Paradise, the Fire and other things.",
+   "backTranslation": "Do you deny Muhammad ﷺ and dispute with him about the signs of his Lord that he sees and witnesses? And Muhammad ﷺ certainly saw Jibril in his true form another time \"At the Lote Tree of the Utmost Boundary -\" [53:14, in the Sahih International translation], a lote tree, which is in the seventh heaven; \"[… kept in Arabic …]\" (HadeethEnc 66316); \"Near it is the Garden of Refuge -\" [53:15, in the Sahih International translation], that is, the Garden promised to the God-fearing. When there covered the lote tree, of the command of Allah, something tremendous, whose description none knows except Allah, Mighty and Majestic is He. And the Prophet ﷺ was of a tremendous quality of steadfastness and obedience, so his sight did not turn right or left, nor go beyond what he was commanded to see. “He certainly saw of the greatest signs of his Lord.” [53:18, in the Sahih International translation] – that is, Muhammad ﷺ, on the night of the Ascension –, which point to the power and greatness of Allah, Paradise, the Fire and other things.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
@@ -26876,6 +26978,16 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "اسی کے پاس رہنے کی جنت ہے",
      "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "53:18",
+     "sura": 53,
+     "aya": 18,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "انہوں نے اپنے پروردگار (کی قدرت) کی کتنی ہی بڑی بڑی نشانیاں دیکھیں",
+     "ar": "لَقَدْ رَأَىٰ مِنْ آيَاتِ رَبِّهِ الْكُبْرَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -26901,17 +27013,17 @@
     "اور یقیناً محمد ﷺ نے جبریل کو ان کی اصلی صورت میں ایک اور بار [پرلی حد کی بیری کے پاس] (سورہ نجم 53:14) دیکھا، جو بیری کا ایک درخت ہے، اور وہ ساتویں آسمان میں ہے، \"ينتهي إليها ما يُعْرَج به من الأرض، وينتهي إليها ما يُهْبَط به من فوقها\" (HadeethEnc 66316: https://hadeethenc.com/ar/browse/hadith/66316)، [اسی کے پاس رہنے کی جنت ہے] (سورہ نجم 53:15)، یعنی وہ جنت جس کا متقیوں سے وعدہ کیا گیا ہے۔",
     "جب اس بیری کو اللہ کے امر میں سے ایک عظیم چیز ڈھانپ رہی تھی، جس کا وصف اللہ عزوجل کے سوا کوئی نہیں جانتا۔",
     "اور نبی ﷺ ثابت قدمی اور فرماں برداری کی عظیم صفت پر تھے، تو ان کی نگاہ نہ دائیں مڑی نہ بائیں، اور نہ اس سے آگے بڑھی جس کے دیکھنے کا انہیں حکم دیا گیا تھا۔",
-    "یقیناً محمد ﷺ نے معراج کی رات اپنے رب کی بڑی بڑی نشانیاں دیکھیں جو اللہ کی قدرت اور عظمت پر دلالت کرتی ہیں، جیسے جنت اور جہنم وغیرہ۔"
+    "[انہوں نے اپنے پروردگار (کی قدرت) کی کتنی ہی بڑی بڑی نشانیاں دیکھیں] (سورہ نجم 53:18) – یعنی محمد ﷺ نے معراج کی رات –، جو اللہ کی قدرت اور عظمت پر دلالت کرتی ہیں، جیسے جنت اور جہنم وغیرہ۔"
    ],
-   "text": "کیا تم محمد ﷺ کو جھٹلاتے ہو اور ان سے ان چیزوں پر جھگڑتے ہو جو وہ اپنے رب کی نشانیوں میں سے دیکھتے اور مشاہدہ کرتے ہیں؟ اور یقیناً محمد ﷺ نے جبریل کو ان کی اصلی صورت میں ایک اور بار [پرلی حد کی بیری کے پاس] (سورہ نجم 53:14) دیکھا، جو بیری کا ایک درخت ہے، اور وہ ساتویں آسمان میں ہے، \"ينتهي إليها ما يُعْرَج به من الأرض، وينتهي إليها ما يُهْبَط به من فوقها\" (HadeethEnc 66316: https://hadeethenc.com/ar/browse/hadith/66316)، [اسی کے پاس رہنے کی جنت ہے] (سورہ نجم 53:15)، یعنی وہ جنت جس کا متقیوں سے وعدہ کیا گیا ہے۔ جب اس بیری کو اللہ کے امر میں سے ایک عظیم چیز ڈھانپ رہی تھی، جس کا وصف اللہ عزوجل کے سوا کوئی نہیں جانتا۔ اور نبی ﷺ ثابت قدمی اور فرماں برداری کی عظیم صفت پر تھے، تو ان کی نگاہ نہ دائیں مڑی نہ بائیں، اور نہ اس سے آگے بڑھی جس کے دیکھنے کا انہیں حکم دیا گیا تھا۔ یقیناً محمد ﷺ نے معراج کی رات اپنے رب کی بڑی بڑی نشانیاں دیکھیں جو اللہ کی قدرت اور عظمت پر دلالت کرتی ہیں، جیسے جنت اور جہنم وغیرہ۔",
+   "text": "کیا تم محمد ﷺ کو جھٹلاتے ہو اور ان سے ان چیزوں پر جھگڑتے ہو جو وہ اپنے رب کی نشانیوں میں سے دیکھتے اور مشاہدہ کرتے ہیں؟ اور یقیناً محمد ﷺ نے جبریل کو ان کی اصلی صورت میں ایک اور بار [پرلی حد کی بیری کے پاس] (سورہ نجم 53:14) دیکھا، جو بیری کا ایک درخت ہے، اور وہ ساتویں آسمان میں ہے، \"ينتهي إليها ما يُعْرَج به من الأرض، وينتهي إليها ما يُهْبَط به من فوقها\" (HadeethEnc 66316: https://hadeethenc.com/ar/browse/hadith/66316)، [اسی کے پاس رہنے کی جنت ہے] (سورہ نجم 53:15)، یعنی وہ جنت جس کا متقیوں سے وعدہ کیا گیا ہے۔ جب اس بیری کو اللہ کے امر میں سے ایک عظیم چیز ڈھانپ رہی تھی، جس کا وصف اللہ عزوجل کے سوا کوئی نہیں جانتا۔ اور نبی ﷺ ثابت قدمی اور فرماں برداری کی عظیم صفت پر تھے، تو ان کی نگاہ نہ دائیں مڑی نہ بائیں، اور نہ اس سے آگے بڑھی جس کے دیکھنے کا انہیں حکم دیا گیا تھا۔ [انہوں نے اپنے پروردگار (کی قدرت) کی کتنی ہی بڑی بڑی نشانیاں دیکھیں] (سورہ نجم 53:18) – یعنی محمد ﷺ نے معراج کی رات –، جو اللہ کی قدرت اور عظمت پر دلالت کرتی ہیں، جیسے جنت اور جہنم وغیرہ۔",
    "backSentences": [
     "Do you deny Muhammad ﷺ and dispute with him about the signs of his Lord that he sees and witnesses?",
     "And Muhammad ﷺ certainly saw Jibril in his true form another time \"At the Lote Tree of the Utmost Boundary -\" [53:14, in the Sahih International translation], a lote tree, which is in the seventh heaven; \"[… kept in Arabic …]\" (HadeethEnc 66316); \"Near it is the Garden of Refuge -\" [53:15, in the Sahih International translation], that is, the Garden promised to the God-fearing.",
     "When there covered the lote tree, of the command of Allah, something tremendous, whose description none knows except Allah, Mighty and Majestic is He.",
     "And the Prophet ﷺ was of a tremendous quality of steadfastness and obedience, so his sight did not turn right or left, nor go beyond what he was commanded to see.",
-    "Muhammad ﷺ certainly saw, on the night of the Ascension, of the greatest signs of his Lord which point to the power and greatness of Allah, Paradise, the Fire and other things."
+    "“He certainly saw of the greatest signs of his Lord.” [53:18, in the Sahih International translation] – that is, Muhammad ﷺ, on the night of the Ascension –, which point to the power and greatness of Allah, Paradise, the Fire and other things."
    ],
-   "backTranslation": "Do you deny Muhammad ﷺ and dispute with him about the signs of his Lord that he sees and witnesses? And Muhammad ﷺ certainly saw Jibril in his true form another time \"At the Lote Tree of the Utmost Boundary -\" [53:14, in the Sahih International translation], a lote tree, which is in the seventh heaven; \"[… kept in Arabic …]\" (HadeethEnc 66316); \"Near it is the Garden of Refuge -\" [53:15, in the Sahih International translation], that is, the Garden promised to the God-fearing. When there covered the lote tree, of the command of Allah, something tremendous, whose description none knows except Allah, Mighty and Majestic is He. And the Prophet ﷺ was of a tremendous quality of steadfastness and obedience, so his sight did not turn right or left, nor go beyond what he was commanded to see. Muhammad ﷺ certainly saw, on the night of the Ascension, of the greatest signs of his Lord which point to the power and greatness of Allah, Paradise, the Fire and other things.",
+   "backTranslation": "Do you deny Muhammad ﷺ and dispute with him about the signs of his Lord that he sees and witnesses? And Muhammad ﷺ certainly saw Jibril in his true form another time \"At the Lote Tree of the Utmost Boundary -\" [53:14, in the Sahih International translation], a lote tree, which is in the seventh heaven; \"[… kept in Arabic …]\" (HadeethEnc 66316); \"Near it is the Garden of Refuge -\" [53:15, in the Sahih International translation], that is, the Garden promised to the God-fearing. When there covered the lote tree, of the command of Allah, something tremendous, whose description none knows except Allah, Mighty and Majestic is He. And the Prophet ﷺ was of a tremendous quality of steadfastness and obedience, so his sight did not turn right or left, nor go beyond what he was commanded to see. “He certainly saw of the greatest signs of his Lord.” [53:18, in the Sahih International translation] – that is, Muhammad ﷺ, on the night of the Ascension –, which point to the power and greatness of Allah, Paradise, the Fire and other things.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
@@ -26942,6 +27054,16 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "اسی کے پاس رہنے کی جنت ہے",
      "ar": "عِندَهَا جَنَّةُ الْمَأْوَىٰ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "53:18",
+     "sura": 53,
+     "aya": 18,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "انہوں نے اپنے پروردگار (کی قدرت) کی کتنی ہی بڑی بڑی نشانیاں دیکھیں",
+     "ar": "لَقَدْ رَأَىٰ مِنْ آيَاتِ رَبِّهِ الْكُبْرَىٰ"
     }
    ],
    "hadithQuotes": [
@@ -30273,16 +30395,16 @@
     "اللہ نے ان سرکش لوگوں کے لیے، جنہوں نے اس کے حکم اور اس کے رسولوں کے حکم کی مخالفت کی، نہایت سخت عذاب تیار کر رکھا ہے، تو اے سمجھ دار عقل والو، جو اللہ اور اس کے رسولوں کی تصدیق کر چکے ہو اور اس کی شریعت پر عمل کرتے ہو، اللہ سے ڈرو اور اس کی ناراضی سے بچو۔",
     "اے مومنو، اللہ نے تمہاری طرف ایک نصیحت نازل کی ہے جس کے ذریعے وہ تمہیں یاد دلاتا ہے اور تمہیں اللہ پر ایمان اور اس کی اطاعت پر عمل میں تمہارے حصے سے آگاہ کرتا ہے۔",
     "اور یہ نصیحت رسول ہیں جو تمہیں اللہ کی آیتیں پڑھ کر سناتے ہیں جو تمہارے لیے حق کو باطل سے واضح کرنے والی ہیں؛",
-    "تاکہ وہ ان لوگوں کو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی، اللہ کے حکم پر عمل کیا اور اس کی اطاعت کی، کفر کے اندھیروں سے ایمان کی روشنی کی طرف نکال لائیں، [اور جو شخص ایمان لائے گا اور عمل نیک کرے گا ان کو باغہائے بہشت میں داخل کرے گا جن کے] (سورہ طلاق 65:11) – درختوں کے – [نیچے نہریں بہہ رہیں ہیں ابد الاآباد ان میں رہیں گے] (سورہ طلاق 65:11)، اللہ نے نیک مومن کے لیے جنت میں بہترین روزی رکھی ہے۔"
+    "تاکہ وہ ان لوگوں کو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی، اللہ کے حکم پر عمل کیا اور اس کی اطاعت کی، کفر کے اندھیروں سے ایمان کی روشنی کی طرف نکال لائیں، [اور جو شخص ایمان لائے گا اور عمل نیک کرے گا ان کو باغہائے بہشت میں داخل کرے گا جن کے] (سورہ طلاق 65:11) – درختوں کے – [نیچے نہریں بہہ رہیں ہیں ابد الاآباد ان میں رہیں گے] (سورہ طلاق 65:11)، [خدا نے ان کو خوب رزق دیا ہے] (سورہ طلاق 65:11) – یعنی نیک مومن کو، جنت میں –۔"
    ],
-   "text": "اللہ نے ان سرکش لوگوں کے لیے، جنہوں نے اس کے حکم اور اس کے رسولوں کے حکم کی مخالفت کی، نہایت سخت عذاب تیار کر رکھا ہے، تو اے سمجھ دار عقل والو، جو اللہ اور اس کے رسولوں کی تصدیق کر چکے ہو اور اس کی شریعت پر عمل کرتے ہو، اللہ سے ڈرو اور اس کی ناراضی سے بچو۔ اے مومنو، اللہ نے تمہاری طرف ایک نصیحت نازل کی ہے جس کے ذریعے وہ تمہیں یاد دلاتا ہے اور تمہیں اللہ پر ایمان اور اس کی اطاعت پر عمل میں تمہارے حصے سے آگاہ کرتا ہے۔ اور یہ نصیحت رسول ہیں جو تمہیں اللہ کی آیتیں پڑھ کر سناتے ہیں جو تمہارے لیے حق کو باطل سے واضح کرنے والی ہیں؛ تاکہ وہ ان لوگوں کو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی، اللہ کے حکم پر عمل کیا اور اس کی اطاعت کی، کفر کے اندھیروں سے ایمان کی روشنی کی طرف نکال لائیں، [اور جو شخص ایمان لائے گا اور عمل نیک کرے گا ان کو باغہائے بہشت میں داخل کرے گا جن کے] (سورہ طلاق 65:11) – درختوں کے – [نیچے نہریں بہہ رہیں ہیں ابد الاآباد ان میں رہیں گے] (سورہ طلاق 65:11)، اللہ نے نیک مومن کے لیے جنت میں بہترین روزی رکھی ہے۔",
+   "text": "اللہ نے ان سرکش لوگوں کے لیے، جنہوں نے اس کے حکم اور اس کے رسولوں کے حکم کی مخالفت کی، نہایت سخت عذاب تیار کر رکھا ہے، تو اے سمجھ دار عقل والو، جو اللہ اور اس کے رسولوں کی تصدیق کر چکے ہو اور اس کی شریعت پر عمل کرتے ہو، اللہ سے ڈرو اور اس کی ناراضی سے بچو۔ اے مومنو، اللہ نے تمہاری طرف ایک نصیحت نازل کی ہے جس کے ذریعے وہ تمہیں یاد دلاتا ہے اور تمہیں اللہ پر ایمان اور اس کی اطاعت پر عمل میں تمہارے حصے سے آگاہ کرتا ہے۔ اور یہ نصیحت رسول ہیں جو تمہیں اللہ کی آیتیں پڑھ کر سناتے ہیں جو تمہارے لیے حق کو باطل سے واضح کرنے والی ہیں؛ تاکہ وہ ان لوگوں کو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی، اللہ کے حکم پر عمل کیا اور اس کی اطاعت کی، کفر کے اندھیروں سے ایمان کی روشنی کی طرف نکال لائیں، [اور جو شخص ایمان لائے گا اور عمل نیک کرے گا ان کو باغہائے بہشت میں داخل کرے گا جن کے] (سورہ طلاق 65:11) – درختوں کے – [نیچے نہریں بہہ رہیں ہیں ابد الاآباد ان میں رہیں گے] (سورہ طلاق 65:11)، [خدا نے ان کو خوب رزق دیا ہے] (سورہ طلاق 65:11) – یعنی نیک مومن کو، جنت میں –۔",
    "backSentences": [
     "Allah has prepared a most severe punishment for these rebellious people who opposed His command and the command of His messengers; so, O people of sound understanding, who have affirmed Allah and His messengers and act on His law, fear Allah and beware of His displeasure.",
     "O believers, Allah has sent down to you an admonition by which He reminds you and makes you aware of your share in faith in Allah and in acting on His obedience.",
     "And this admonition is the Messenger who recites to you the verses of Allah which make the truth clear from falsehood for you;",
-    "so that he may bring those who affirmed Allah and His Messenger, acted on the command of Allah and obeyed Him, out of the darknesses of disbelief into the light of faith; “and whoever believes and does good deeds, He will admit them to the gardens of Paradise beneath whose” [65:11, Jalandhry's translation of the meanings, here in English] – trees – “rivers are flowing; for ever and ever they will remain in them” [65:11, Jalandhry's translation of the meanings, here in English]; Allah has placed the best provision in Paradise for the righteous believer."
+    "so that he may bring those who affirmed Allah and His Messenger, acted on the command of Allah and obeyed Him, out of the darknesses of disbelief into the light of faith; “and whoever believes and does good deeds, He will admit them to the gardens of Paradise beneath whose” [65:11, Jalandhry's translation of the meanings, here in English] – trees – “rivers are flowing; for ever and ever they will remain in them” [65:11, Jalandhry's translation of the meanings, here in English], “God has given them excellent provision” [65:11, Jalandhry's translation of the meanings, here in English] – that is, the righteous believer, in Paradise –."
    ],
-   "backTranslation": "Allah has prepared a most severe punishment for these rebellious people who opposed His command and the command of His messengers; so, O people of sound understanding, who have affirmed Allah and His messengers and act on His law, fear Allah and beware of His displeasure. O believers, Allah has sent down to you an admonition by which He reminds you and makes you aware of your share in faith in Allah and in acting on His obedience. And this admonition is the Messenger who recites to you the verses of Allah which make the truth clear from falsehood for you; so that he may bring those who affirmed Allah and His Messenger, acted on the command of Allah and obeyed Him, out of the darknesses of disbelief into the light of faith; “and whoever believes and does good deeds, He will admit them to the gardens of Paradise beneath whose” [65:11, Jalandhry's translation of the meanings, here in English] – trees – “rivers are flowing; for ever and ever they will remain in them” [65:11, Jalandhry's translation of the meanings, here in English]; Allah has placed the best provision in Paradise for the righteous believer.",
+   "backTranslation": "Allah has prepared a most severe punishment for these rebellious people who opposed His command and the command of His messengers; so, O people of sound understanding, who have affirmed Allah and His messengers and act on His law, fear Allah and beware of His displeasure. O believers, Allah has sent down to you an admonition by which He reminds you and makes you aware of your share in faith in Allah and in acting on His obedience. And this admonition is the Messenger who recites to you the verses of Allah which make the truth clear from falsehood for you; so that he may bring those who affirmed Allah and His Messenger, acted on the command of Allah and obeyed Him, out of the darknesses of disbelief into the light of faith; “and whoever believes and does good deeds, He will admit them to the gardens of Paradise beneath whose” [65:11, Jalandhry's translation of the meanings, here in English] – trees – “rivers are flowing; for ever and ever they will remain in them” [65:11, Jalandhry's translation of the meanings, here in English], “God has given them excellent provision” [65:11, Jalandhry's translation of the meanings, here in English] – that is, the righteous believer, in Paradise –.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -30316,8 +30438,22 @@
      "text": "نیچے نہریں بہہ رہیں ہیں ابد الاآباد ان میں رہیں گے",
      "ar": "تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا",
      "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "65:11",
+     "sura": 65,
+     "aya": 11,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "خدا نے ان کو خوب رزق دیا ہے",
+     "ar": "قَدْ أَحْسَنَ اللَّهُ لَهُ رِزْقًا",
+     "span": true
     }
-   ]
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:66:7",
@@ -33790,20 +33926,32 @@
    "id": "quran:82:2",
    "ar": "إذا السماء انشقت، واختلَّ نظامها، وإذا الكواكب تساقطت، وإذا البحار فجَّر الله بعضها في بعض، فذهب ماؤها، وإذا القبور قُلِبت ببعث مَن كان فيها، حينئذ تعلم كلُّ نفس جميع أعمالها، ما تقدَّم منها، وما تأخر، وجوزيت بها.",
    "sentences": [
-    "جب آسمان پھٹ جائے گا اور اس کا نظام بگڑ جائے گا، اور جب ستارے جھڑ پڑیں گے، اور جب اللہ سمندروں کو ایک دوسرے میں پھاڑ کر ملا دے گا اور ان کا پانی جاتا رہے گا، اور جب قبریں ان میں موجود لوگوں کو دوبارہ اٹھانے کے لیے الٹ دی جائیں گی، تو اس وقت ہر جان اپنے تمام اعمال جان لے گی، جو اس نے پہلے کیے اور جو پیچھے چھوڑے، اور اسے ان کا بدلہ دیا جائے گا۔"
+    "جب آسمان پھٹ جائے گا اور اس کا نظام بگڑ جائے گا، اور جب ستارے جھڑ پڑیں گے، [اور جب دریا بہہ (کر ایک دوسرے سے مل) جائیں گے] (سورہ انفطار 82:3) – یعنی اللہ انہیں ایک دوسرے میں پھاڑ کر ملا دے گا اور ان کا پانی جاتا رہے گا –، اور جب قبریں ان میں موجود لوگوں کو دوبارہ اٹھانے کے لیے الٹ دی جائیں گی، تو اس وقت ہر جان اپنے تمام اعمال جان لے گی، جو اس نے پہلے کیے اور جو پیچھے چھوڑے، اور اسے ان کا بدلہ دیا جائے گا۔"
    ],
-   "text": "جب آسمان پھٹ جائے گا اور اس کا نظام بگڑ جائے گا، اور جب ستارے جھڑ پڑیں گے، اور جب اللہ سمندروں کو ایک دوسرے میں پھاڑ کر ملا دے گا اور ان کا پانی جاتا رہے گا، اور جب قبریں ان میں موجود لوگوں کو دوبارہ اٹھانے کے لیے الٹ دی جائیں گی، تو اس وقت ہر جان اپنے تمام اعمال جان لے گی، جو اس نے پہلے کیے اور جو پیچھے چھوڑے، اور اسے ان کا بدلہ دیا جائے گا۔",
+   "text": "جب آسمان پھٹ جائے گا اور اس کا نظام بگڑ جائے گا، اور جب ستارے جھڑ پڑیں گے، [اور جب دریا بہہ (کر ایک دوسرے سے مل) جائیں گے] (سورہ انفطار 82:3) – یعنی اللہ انہیں ایک دوسرے میں پھاڑ کر ملا دے گا اور ان کا پانی جاتا رہے گا –، اور جب قبریں ان میں موجود لوگوں کو دوبارہ اٹھانے کے لیے الٹ دی جائیں گی، تو اس وقت ہر جان اپنے تمام اعمال جان لے گی، جو اس نے پہلے کیے اور جو پیچھے چھوڑے، اور اسے ان کا بدلہ دیا جائے گا۔",
    "backSentences": [
-    "When the heaven splits apart and its order is disrupted, when the stars fall down, when Allah bursts the seas into one another and their water is gone, and when the graves are overturned to raise those in them, then every soul will know all its deeds, what it put forward and what it left behind, and will be recompensed for them."
+    "When the heaven splits apart and its order is disrupted, when the stars fall down, “And when the seas are erupted” [82:3, in the Sahih International translation] – that is, Allah bursts them into one another and their water is gone –, and when the graves are overturned to raise those in them, then every soul will know all its deeds, what it put forward and what it left behind, and will be recompensed for them."
    ],
-   "backTranslation": "When the heaven splits apart and its order is disrupted, when the stars fall down, when Allah bursts the seas into one another and their water is gone, and when the graves are overturned to raise those in them, then every soul will know all its deeds, what it put forward and what it left behind, and will be recompensed for them.",
+   "backTranslation": "When the heaven splits apart and its order is disrupted, when the stars fall down, “And when the seas are erupted” [82:3, in the Sahih International translation] – that is, Allah bursts them into one another and their water is gone –, and when the graves are overturned to raise those in them, then every soul will know all its deeds, what it put forward and what it left behind, and will be recompensed for them.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "82:3",
+     "sura": 82,
+     "aya": 3,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور جب دریا بہہ (کر ایک دوسرے سے مل) جائیں گے",
+     "ar": "وَإِذَا الْبِحَارُ فُجِّرَتْ"
+    }
+   ]
   },
   {
    "id": "quran:82:10",

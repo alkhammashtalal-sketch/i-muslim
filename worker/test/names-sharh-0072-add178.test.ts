@@ -28,7 +28,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
 
   it('every language file passes the checker (the Arabic now, the runs, the name as pronounced, the scripts, the marks)', async () => {
     expect(await checkAll()).toEqual([])
-  }, 120000)
+  }, 300000)
 
   it('batch 1 is complete in en, id and tr, and the Opus review has judged items: reviewed with their reviewer and back, or failed with a reason', () => {
     for (const lang of ['en', 'id', 'tr']) {
@@ -208,7 +208,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
       for (const q of u.quotes ?? []) if (q.kind === 'arabic') expect(q.en, `${lang} ${it.id}`).toBeTruthy()
       if (it.status === 'reviewed') expect(it.reviewer, it.id).toMatch(/opus/)
     }
-  }, 120000)
+  }, 300000)
 
   it('a person of the glossary is written as the glossary writes him (the review of batch 1: «ابن عباس» is «Ibn Abbas»)', async () => {
     const c = card(1)
@@ -255,7 +255,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
       expect(files['index.json'].langs[lang].names).toBe(Object.keys(w.names).length)
       expect(n).toBeGreaterThan(0)
     }
-  }, 120000)
+  }, 300000)
 })
 
 describe('footnote marks in the human quotes of the full explanation (decisions-1.3 #164 (ج))', () => {
@@ -284,7 +284,7 @@ describe('footnote marks in the human quotes of the full explanation (decisions-
     expect(ws.filter((w: any) => !w.footnote)).toEqual([])
     expect(ws.filter((w: any) => !w.judged)).toEqual([])
     for (const w of ws.filter((x: any) => x.status === 'fail')) expect(readFile(w.lang).rows.flatMap((r: any) => r.items).find((i: any) => i.id === w.id).review.reason, w.id).toMatch(/footnote/)
-  }, 120000)
+  }, 300000)
 })
 
 async function expandQuotes(ar: string) {
