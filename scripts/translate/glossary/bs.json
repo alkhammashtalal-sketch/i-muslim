@@ -2131,6 +2131,28 @@
    "render": "Ismail",
    "back": "Ismail",
    "how": "transliteration"
+  },
+  "name.wahb": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Vehb b. Munebbih",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Mudžahid",
+   "back": "Mujahid",
+   "how": "transliteration"
+  },
+  "name.qatadahtabii": {
+   "ar": "قتادة",
+   "translit": "Qatādah",
+   "render": "Qatadah",
+   "back": "Qatadah",
+   "how": "transliteration",
+   "note": "Qatādah ibn Diʿāmah al-Sadūsī, the tābiʿī who is quoted with Mujāhid (card 55); not name.qatadah (Qatādah ibn Milḥān, a Companion). Same rendering."
   }
  },
  "templates": {
