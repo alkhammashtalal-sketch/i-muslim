@@ -9252,12 +9252,12 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "He is the One «teaching you that which you did not know» and enabling them to do what they were not able to do.",
+     "tr": "He is the One who, in the ayah’s words, «taught you that which you did not [previously] know», and enabled them to do what they were not able to do.",
      "quotes": [
       {
        "kind": "human",
-       "text": "teaching you that which you did not know",
-       "source": "quran:2:151",
+       "text": "taught you that which you did not [previously] know",
+       "source": "quran:2:239",
        "translator": "Sahih International",
        "span": true
       }
@@ -9265,14 +9265,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "He is the One «teaching you that which you did not know» and enabling them to do what they were not able to do.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «who teaching» was ungrammatical: the sentence takes the span’s participle"
-     }
+     "status": "draft",
+     "reviewer": null,
+     "back": "He is the One who, in the ayah’s words, {taught you that which you did not [previously] know}, and enabled them to do what they were not able to do."
     },
     {
      "id": "name-32.deep.2",

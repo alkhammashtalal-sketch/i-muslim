@@ -9552,28 +9552,23 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "Egli è Colui che ha insegnato loro, con le parole del versetto, «tutto ciò che non sapevate», e li ha resi capaci di ciò di cui non erano capaci.",
+     "tr": "Egli è Colui che, con le parole del versetto, «vi ha insegnato ciò che ignoravate», e li ha resi capaci di ciò di cui non erano capaci.",
      "quotes": [
       {
        "kind": "human",
-       "text": "tutto ciò che non sapevate",
-       "source": "quran:2:151",
+       "text": "vi ha insegnato ciò che ignoravate",
+       "source": "quran:2:239",
        "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
        "span": true
       }
      ],
-     "back": "He is the One who taught them, in the words of the verse, «all that you did not know», and made them able to do what they were not able to do.",
+     "back": "He is the One who, in the words of the verse, {has taught you what you did not know}, and has made them capable of what they were not capable of.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19",
-     "translatorBack": "He is the One of whom the verse says: «teaches you all that you did not know», and He made them capable of what they were not capable of.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «vi insegna» is the Messenger's verb in 2:151, not the scholar's Allah «علمهم»: the span is cut to «tutto ciò che non sapevate» (the run); our words keep his «loro» and «con le parole del versetto» marks the verse's second person (as de); the frame «di cui il versetto dice:» removed"
-     }
+     "status": "draft",
+     "reviewer": null,
+     "translatorBack": "He is the One of whom the verse says: «teaches you all that you did not know», and He made them capable of what they were not capable of."
     },
     {
      "id": "name-32.deep.2",

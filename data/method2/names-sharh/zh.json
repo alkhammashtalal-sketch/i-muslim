@@ -9451,27 +9451,25 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "所以祂就是«将你们所不知道的教授你们»者，并使你们能够做你们原先无力做的事。",
+     "tr": "祂就是«علمهم ما لم يكونوا يعلمون»者，并使他们能够做他们原先无力做的事。",
      "quotes": [
       {
-       "kind": "human",
-       "text": "将你们所不知道的教授你们",
-       "source": "quran:2:151",
-       "translator": "Muhammad Makeen (QuranEnc chinese_makin 1.0.2)",
-       "span": true
+       "kind": "arabic",
+       "text": "علمهم ما لم يكونوا يعلمون",
+       "source": "quran:2:239"
       }
      ],
-     "back": "So He is the One who «teaches you what you did not know», and enables you to do what you were not able to do.",
+     "back": "He is the One who {taught them what they did not know}, and enabled them to do what they were previously unable to do.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (zh), 2026-11-20",
+     "status": "draft",
+     "reviewer": null,
      "translatorBack": "So He is the One who {taught you what you did not know}, and enabled them to do what they were not able to do.",
      "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: 2:151's span is in the second person; our clause after it said «他们» (them) in the same sentence; it follows the quote's person now (decision 152)"
+      "status": "fail",
+      "reason": "the human text of 2:239 (Makin) says «依安拉所教你们的礼仪而记念他，你们原当并不知晓»: Allah teaches «礼仪» (the rites) and «你们原当并不知晓» (you originally did not know) is a separate clause, so no span says «علّم … ما لم … تعلمون» as one run; an ayah run has no English fallback (decision 152)",
+      "reviewer": "force6 translator, pending the Opus review"
      }
     },
     {

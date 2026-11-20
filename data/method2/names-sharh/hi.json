@@ -9600,12 +9600,12 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "तो वही है जो «तुम्हें वह कुछ सिखाता है, जो तुम नहीं जानते थे», और तुम्हें उसमें सक्षम करता है जिसमें तुम सक्षम न थे।",
+     "tr": "वही है जिसने, आयत के शब्दों में, «तुम्हें सिखाया है, जो तुम नहीं जानते थे», और उन्हें उसमें सक्षम किया जिसमें वे सक्षम न थे।",
      "quotes": [
       {
        "kind": "human",
-       "text": "तुम्हें वह कुछ सिखाता है, जो तुम नहीं जानते थे",
-       "source": "quran:2:151",
+       "text": "तुम्हें सिखाया है, जो तुम नहीं जानते थे",
+       "source": "quran:2:239",
        "translator": "Azizul Haq Al-Omari (QuranEnc hindi_omari 1.1.5)",
        "span": true
       }
@@ -9613,15 +9613,10 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
+     "status": "draft",
+     "reviewer": null,
      "translatorBack": "So He is the One who taught you «what you did not know», and enabled you in what you were not able to do.",
-     "back": "So He is the One who «teaches you what you did not know», and enables you to do what you were not able to do.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the run «علمهم ما لم يكونوا يعلمون» has the verb; the span was «जो तुम नहीं जानते थे» completed by our «जिसने तुम्हें सिखाया» (decision 152): Omari's span with «सिखाता है»"
-     }
+     "back": "He is the One who, in the words of the ayah, {has taught you that which you did not know}, and made them capable in what they were not capable of."
     },
     {
      "id": "name-32.deep.2",

@@ -9382,12 +9382,12 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "Maka Dialah yang «mengajarkan kamu apa yang belum kamu ketahui», dan memampukan kamu melakukan apa yang tidak mampu kamu lakukan sebelumnya.",
+     "tr": "Dialah yang, menurut kata-kata ayat, «telah mengajar kamu apa yang kamu tidak mengetahuinya», dan memampukan mereka melakukan apa yang tidak mampu mereka lakukan sebelumnya.",
      "quotes": [
       {
        "kind": "human",
-       "text": "mengajarkan kamu apa yang belum kamu ketahui",
-       "source": "quran:2:151",
+       "text": "telah mengajar kamu apa yang kamu tidak mengetahuinya",
+       "source": "quran:2:239",
        "translator": "Basmeih",
        "span": true
       }
@@ -9395,9 +9395,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
-     "back": "So He is the One who «teaches you what you did not know», and enables you to do what you were not able to do before.",
+     "status": "draft",
+     "reviewer": null,
+     "back": "He is the One who, in the words of the ayah, {has taught you what you did not know}, and enabled them to do what they were previously unable to do.",
      "translatorBack": "So He is the one who «teaches you what you did not know», and empowers you to do what you were not able to do before."
     },
     {

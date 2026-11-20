@@ -9267,12 +9267,12 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "Onlara «bilmediğiniz şeyleri öğreten» ve onları güç yetiremedikleri şeye güç yetirir kılan O'dur.",
+     "tr": "Ayetin ifadesiyle, «daha önce bilmediğiniz şeyleri size öğrettiği» O’dur ve onları güç yetiremedikleri şeye güç yetirir kılan da O’dur.",
      "quotes": [
       {
        "kind": "human",
-       "text": "bilmediğiniz şeyleri öğreten",
-       "source": "quran:2:151",
+       "text": "daha önce bilmediğiniz şeyleri size öğrettiği",
+       "source": "quran:2:239",
        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
        "span": true
       }
@@ -9280,9 +9280,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "It is He who «teaches you the things you did not know» and makes them able to do what they could not."
+     "status": "draft",
+     "reviewer": null,
+     "back": "In the ayah’s words, He is the One who {taught you the things you did not know before}, and who enabled them to do what they were not able to do."
     },
     {
      "id": "name-32.deep.2",

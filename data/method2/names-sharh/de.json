@@ -9702,28 +9702,23 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "Er ist es, der – so die Worte des Verses – «euch (das) lehrt, was ihr nicht wusstet», und der sie zu dem befähigt hat, wozu sie zuvor nicht fähig waren.",
+     "tr": "Er ist es, der – so die Worte des Verses – «euch gelehrt hat, was ihr nicht wusstet», und der sie zu dem befähigt hat, wozu sie zuvor nicht fähig waren.",
      "quotes": [
       {
        "kind": "human",
-       "text": "euch (das) lehrt, was ihr nicht wusstet",
-       "source": "quran:2:151",
+       "text": "euch gelehrt hat, was ihr nicht wusstet",
+       "source": "quran:2:239",
        "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)",
        "span": true
       }
      ],
-     "back": "He is the One who – in the words of the verse – «teaches you (that) which you did not know», and who enabled them to do what they were not able to do before.",
+     "back": "He is the one who – in the words of the verse – {has taught you what you did not know}, and who has enabled them to do what they were not able to do before.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "He is the One «teaching you that which you did not know» and enabling them to do what they were not able to do.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the 2:151 span says «euch … ihr» where the scholar says «علمهم» (them); our words keep his «sie» (#114 allows the person change in the quote, not in our words), and «so die Worte des Verses» marks the second person as the verse's"
-     }
+     "status": "draft",
+     "reviewer": null,
+     "translatorBack": "He is the One «teaching you that which you did not know» and enabling them to do what they were not able to do."
     },
     {
      "id": "name-32.deep.2",

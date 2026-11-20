@@ -9126,12 +9126,12 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "Il est donc Celui qui s’est chargé «de vous enseigner ce que vous ignoriez» ; et Il les a rendus capables de ce dont ils n’étaient pas capables.",
+     "tr": "Il est Celui qui, selon les mots du verset, a «enseigné ce que vous ignoriez», et Il les a rendus capables de ce dont ils n’étaient pas capables.",
      "quotes": [
       {
        "kind": "human",
-       "text": "de vous enseigner ce que vous ignoriez",
-       "source": "quran:2:151",
+       "text": "enseigné ce que vous ignoriez",
+       "source": "quran:2:239",
        "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)",
        "span": true
       }
@@ -9139,14 +9139,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "He is thus the One who took it upon Himself «to teach you what you did not know»; and He made them able to do what they were not able to do.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «Celui qui fait cela :» before the span: the infinitive takes «s’est chargé», after the verse’s own «chargé de»"
-     }
+     "status": "draft",
+     "reviewer": null,
+     "back": "He is the One who, in the words of the verse, {taught what you did not know}, and He made them capable of what they were not capable of."
     },
     {
      "id": "name-32.deep.2",

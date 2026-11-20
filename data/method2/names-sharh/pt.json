@@ -9612,28 +9612,23 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "Ele é Aquele que «vos ensina o que não sabíeis» e vos deu capacidade para aquilo de que não éreis capazes.",
+     "tr": "Ele é Aquele que, nas palavras do versículo, «vos ensinou o que não sabíeis», e lhes deu capacidade para aquilo de que não eram capazes.",
      "quotes": [
       {
        "kind": "human",
-       "text": "vos ensina o que não sabíeis",
-       "source": "quran:2:151",
+       "text": "vos ensinou o que não sabíeis",
+       "source": "quran:2:239",
        "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
        "span": true
       }
      ],
-     "back": "He is the One who «teaches you what you did not know» and made you able to do what you were not able to do.",
+     "back": "He is the One who, in the words of the verse, {taught you what you did not know}, and gave them the ability to do what they were not able to do.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
-     "translatorBack": "He is the One who «teaches you what you did not know» and gave you ability for what you were not able to do.",
-     "review": {
-      "status": "pass",
-      "fixed": false,
-      "note": "item: our words after the span follow its second person (decision 152)"
-     }
+     "status": "draft",
+     "reviewer": null,
+     "translatorBack": "He is the One who «teaches you what you did not know» and gave you ability for what you were not able to do."
     },
     {
      "id": "name-32.deep.2",

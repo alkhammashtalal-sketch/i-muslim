@@ -9391,22 +9391,22 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "Él es Aquel que les enseñó «lo que ignoraban» y los hizo capaces de lo que no eran capaces.",
+     "tr": "Él es Aquel que, en palabras del versículo, «les enseñó lo que no sabían», y los hizo capaces de lo que no eran capaces.",
      "quotes": [
       {
        "kind": "human",
-       "text": "lo que ignoraban",
-       "source": "quran:2:151",
+       "text": "les enseñó lo que no sabían",
+       "source": "quran:2:239",
        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
        "span": true
       }
      ],
-     "back": "He is the One who taught them «what they did not know» and made them capable of what they were not capable of.",
+     "back": "He is the One who, in the words of the verse, {taught them what they did not know}, and made them able to do what they were not able to do.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
+     "status": "draft",
+     "reviewer": null,
      "translatorBack": "He is the One who taught them \"what they did not know\" and made them able to do what they were not able to do."
     },
     {

@@ -9426,27 +9426,25 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "তিনিই সেই সত্তা, যিনি তোমাদের «শিক্ষা দেবেন এমন বিষয় যা কখনো তোমরা জানতে না», এবং তোমাদের সক্ষম করেন সেসব বিষয়ে যাতে তোমরা সক্ষম ছিলে না।",
+     "tr": "তিনিই সেই সত্তা, যিনি «علمهم ما لم يكونوا يعلمون», এবং তাদের সক্ষম করেছেন সেসব বিষয়ে যাতে তারা সক্ষম ছিল না।",
      "quotes": [
       {
-       "kind": "human",
-       "text": "শিক্ষা দেবেন এমন বিষয় যা কখনো তোমরা জানতে না",
-       "source": "quran:2:151",
-       "translator": "Muhiuddin Khan",
-       "span": true
+       "kind": "arabic",
+       "text": "علمهم ما لم يكونوا يعلمون",
+       "source": "quran:2:239"
       }
      ],
-     "back": "He is the One who «will teach you what you never knew», and makes you able in what you were not able to do.",
+     "back": "He is the One who {taught them what they did not know}, and enabled them in what they were not able to do.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
+     "status": "draft",
+     "reviewer": null,
      "translatorBack": "He is the One who teaches you «such matters as you never knew», and enables you in what you were not able to do.",
      "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: 2:151's span «এমন বিষয় যা কখনো তোমরা জানতে না» left the run's «علمهم» (taught them) to our «শিক্ষা দেন»: the longer span «শিক্ষা দেবেন …» carries it (a change of tense does not cut a run, decision 114)"
+      "status": "fail",
+      "reason": "the human text of 2:239 (Rowwad) says «যেভাবে তোমাদের শেখানো হয়েছে, যা তোমরা ইতিপূর্বে জানতে না»: a passive that does not name Allah as the teacher, so no span says «علّم … ما لم … تعلمون» with Allah as the teacher; an ayah run has no English fallback (decision 152)",
+      "reviewer": "force6 translator, pending the Opus review"
      }
     },
     {

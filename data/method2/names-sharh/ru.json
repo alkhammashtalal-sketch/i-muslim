@@ -9345,22 +9345,22 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "Он — Тот, Кто «обучает вас тому, чего вы не знали», и сделал вас способными на то, на что вы не были способны.",
+     "tr": "Он — Тот, Кто, по словам аята, «научил вас тому, чего вы прежде не знали», и сделал их способными на то, на что они не были способны.",
      "quotes": [
       {
        "kind": "human",
-       "text": "обучает вас тому, чего вы не знали",
-       "source": "quran:2:151",
+       "text": "научил вас тому, чего вы прежде не знали",
+       "source": "quran:2:239",
        "translator": "Rowwad Translation Center (QuranEnc russian_rwwad 1.0.1)",
        "span": true
       }
      ],
-     "back": "He is the One who «teaches you what you did not know», and made you able to do what you were not able to do.",
+     "back": "He is the One who, in the words of the ayah, {taught you what you had not known before}, and made them able to do what they were not able to do.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
+     "status": "draft",
+     "reviewer": null,
      "translatorBack": "He is the One who teaches you what you did not know, and enabled you to do what you were not able to do."
     },
     {
