@@ -1975,6 +1975,27 @@
    "render": "கதாதா இப்னு திஆமா",
    "back": "Qatadah ibn Di'amah",
    "note": "the tabi'i, the mufassir of Basra (d. 117 AH); not Qatadah ibn Milhan the companion"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "இப்னு ஸைத்",
+   "back": "Ibn Zayd",
+   "note": "Abd al-Rahman ibn Zayd ibn Aslam, the exegete; added for the names sharh (ta), method 2; pending the Opus review"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "அதிய்யா",
+   "back": "Atiyyah",
+   "note": "the tabi'i exegete named with Ibn Abbas and Ata in the tafsir of 4:85; added for the names sharh (ta), method 2; pending the Opus review"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "al-Suddī",
+   "render": "அஸ்-ஸுத்தீ",
+   "back": "as-Suddi",
+   "note": "the tabi'i exegete; added for the names sharh (ta), method 2; pending the Opus review"
   }
  },
  "templates": {
