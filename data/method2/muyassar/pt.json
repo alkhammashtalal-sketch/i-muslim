@@ -84370,15 +84370,15 @@
    "id": "quran:59:10",
    "ar": "والذين جاؤوا من المؤمنين من بعد الأنصار والمهاجرين الأولين يقولون: ربنا اغفر لنا ذنوبنا، واغفر لإخواننا في الدين الذين سبقونا بالإيمان، ولا تجعل في قلوبنا حسدًا وحقدًا لأحد من أهل الإيمان، ربنا إنك رؤوف بعبادك، رحيم بهم. وفي الآية دلالة على أنه ينبغي للمسلم أن يذكر سلفه بخير، ويدعو لهم، وأن يحب صحابة رسول الله، صلى الله عليه وسلم، ويذكرهم بخير، ويترضى عنهم.",
    "sentences": [
-    "E os crentes que vieram depois dos Ansar e dos primeiros emigrantes dizem: Senhor nosso, perdoa-nos os nossos pecados e perdoa aos nossos irmãos na religião, (alladhina sabaquna bi-l-imani wa-la taj'al fi qulubina) inveja nem rancor contra nenhum da gente da fé; Senhor nosso, Tu és Compassivo para com os Teus servos, Misericordiador para com eles.",
+    "E os crentes que vieram depois dos Ansar e dos primeiros emigrantes dizem: Senhor nosso, perdoa-nos os nossos pecados e perdoa aos nossos irmãos na religião, “que se nos anteciparam, na Fé, e não faças existir, em nossos corações, ódio” [59:10, tradução do significado, Nasr] – inveja e rancor – contra nenhum da gente da fé; Senhor nosso, Tu és Compassivo para com os Teus servos, Misericordiador para com eles.",
     "No versículo há indicação de que o muçulmano deve mencionar os seus predecessores com o bem e suplicar por eles, e amar os companheiros do Mensageiro de Allah ﷺ, mencioná-los com o bem e pedir que Allah esteja satisfeito com eles."
    ],
-   "text": "E os crentes que vieram depois dos Ansar e dos primeiros emigrantes dizem: Senhor nosso, perdoa-nos os nossos pecados e perdoa aos nossos irmãos na religião, (alladhina sabaquna bi-l-imani wa-la taj'al fi qulubina) inveja nem rancor contra nenhum da gente da fé; Senhor nosso, Tu és Compassivo para com os Teus servos, Misericordiador para com eles. No versículo há indicação de que o muçulmano deve mencionar os seus predecessores com o bem e suplicar por eles, e amar os companheiros do Mensageiro de Allah ﷺ, mencioná-los com o bem e pedir que Allah esteja satisfeito com eles.",
+   "text": "E os crentes que vieram depois dos Ansar e dos primeiros emigrantes dizem: Senhor nosso, perdoa-nos os nossos pecados e perdoa aos nossos irmãos na religião, “que se nos anteciparam, na Fé, e não faças existir, em nossos corações, ódio” [59:10, tradução do significado, Nasr] – inveja e rancor – contra nenhum da gente da fé; Senhor nosso, Tu és Compassivo para com os Teus servos, Misericordiador para com eles. No versículo há indicação de que o muçulmano deve mencionar os seus predecessores com o bem e suplicar por eles, e amar os companheiros do Mensageiro de Allah ﷺ, mencioná-los com o bem e pedir que Allah esteja satisfeito com eles.",
    "backSentences": [
-    "And those of the believers who came after the Ansar and the first emigrants say: Our Lord, forgive us our sins and forgive our brothers in religion (alladhina sabaquna bi-l-imani wa-la taj'al fi qulubina) envy or rancour towards any of the people of faith; our Lord, You are Compassionate to Your servants, Mercy-Giver to them.",
+    "And those of the believers who came after the Ansar and the first emigrants say: Our Lord, forgive us our sins and forgive our brothers in religion, “who preceded us in faith, and put not in our hearts resentment” [59:10, translation of the meaning, Nasr] – envy and rancour – towards any of the people of faith; our Lord, You are Compassionate to Your servants, Mercy-Giver to them.",
     "In the ayah is evidence that the Muslim should mention his predecessors with good and supplicate for them, and love the companions of the Messenger of Allah ﷺ, mention them with good and ask Allah to be pleased with them."
    ],
-   "backTranslation": "And those of the believers who came after the Ansar and the first emigrants say: Our Lord, forgive us our sins and forgive our brothers in religion (alladhina sabaquna bi-l-imani wa-la taj'al fi qulubina) envy or rancour towards any of the people of faith; our Lord, You are Compassionate to Your servants, Mercy-Giver to them. In the ayah is evidence that the Muslim should mention his predecessors with good and supplicate for them, and love the companions of the Messenger of Allah ﷺ, mention them with good and ask Allah to be pleased with them.",
+   "backTranslation": "And those of the believers who came after the Ansar and the first emigrants say: Our Lord, forgive us our sins and forgive our brothers in religion, “who preceded us in faith, and put not in our hearts resentment” [59:10, translation of the meaning, Nasr] – envy and rancour – towards any of the people of faith; our Lord, You are Compassionate to Your servants, Mercy-Giver to them. In the ayah is evidence that the Muslim should mention his predecessors with good and supplicate for them, and love the companions of the Messenger of Allah ﷺ, mention them with good and ask Allah to be pleased with them.",
    "glossaryTerms": [
     "m.iman",
     "m.muminun",
@@ -84387,16 +84387,23 @@
     "m.rasul",
     "m.saw"
    ],
-   "partialQuotes": [
-    {
-     "ref": "59:10",
-     "ar": "الذين سبقونا بالإيمان، ولا تجعل في قلوبنا"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "59:10",
+     "sura": 59,
+     "aya": 10,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "que se nos anteciparam, na Fé, e não faças existir, em nossos corações, ódio",
+     "ar": "الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:59:14",
@@ -84423,29 +84430,36 @@
    "id": "quran:59:16",
    "ar": "ومثل هؤلاء المنافقين في إغراء اليهود على القتال ووَعْدهم بالنصر على رسول الله صلى الله عليه وسلم، كمثل الشيطان حين زيَّن للإنسان الكفر ودعاه إليه، فلما كفر قال: إني بريء منك، إني أخاف الله رب الخلق أجمعين.",
    "sentences": [
-    "E o exemplo destes hipócritas, ao incitarem os judeus ao combate e ao prometerem-lhes a vitória sobre o Mensageiro de Allah ﷺ, é como o exemplo de Satã, quando embelezou a descrença para o ser humano e o chamou a ela; (fa-lamma kafara qala inni bari'un minka inni akhafu llaha rabba) de toda a criação."
+    "E o exemplo destes hipócritas, ao incitarem os judeus ao combate e ao prometerem-lhes a vitória sobre o Mensageiro de Allah ﷺ, é como o exemplo de Satã, quando embelezou a descrença para o ser humano e o chamou a ela; “Então, quando renegou a Fé, disse aquele: \"Por certo, estou em rompimento contigo; por certo, temo a Allah, O Senhor dos mundos” [59:16, tradução do significado, Nasr]."
    ],
-   "text": "E o exemplo destes hipócritas, ao incitarem os judeus ao combate e ao prometerem-lhes a vitória sobre o Mensageiro de Allah ﷺ, é como o exemplo de Satã, quando embelezou a descrença para o ser humano e o chamou a ela; (fa-lamma kafara qala inni bari'un minka inni akhafu llaha rabba) de toda a criação.",
+   "text": "E o exemplo destes hipócritas, ao incitarem os judeus ao combate e ao prometerem-lhes a vitória sobre o Mensageiro de Allah ﷺ, é como o exemplo de Satã, quando embelezou a descrença para o ser humano e o chamou a ela; “Então, quando renegou a Fé, disse aquele: \"Por certo, estou em rompimento contigo; por certo, temo a Allah, O Senhor dos mundos” [59:16, tradução do significado, Nasr].",
    "backSentences": [
-    "And the likeness of these hypocrites, in inciting the Jews to fight and promising them victory against the Messenger of Allah ﷺ, is like the likeness of Satan when he made disbelief attractive to man and called him to it; (fa-lamma kafara qala inni bari'un minka inni akhafu llaha rabba) of all creation."
+    "And the likeness of these hypocrites, in inciting the Jews to fight and promising them victory against the Messenger of Allah ﷺ, is like the likeness of Satan when he made disbelief attractive to man and called him to it; “But when he disbelieved, he said: \"Indeed, I am disassociated from you; indeed, I fear Allah, Lord of the worlds” [59:16, translation of the meaning, Nasr]."
    ],
-   "backTranslation": "And the likeness of these hypocrites, in inciting the Jews to fight and promising them victory against the Messenger of Allah ﷺ, is like the likeness of Satan when he made disbelief attractive to man and called him to it; (fa-lamma kafara qala inni bari'un minka inni akhafu llaha rabba) of all creation.",
+   "backTranslation": "And the likeness of these hypocrites, in inciting the Jews to fight and promising them victory against the Messenger of Allah ﷺ, is like the likeness of Satan when he made disbelief attractive to man and called him to it; “But when he disbelieved, he said: \"Indeed, I am disassociated from you; indeed, I fear Allah, Lord of the worlds” [59:16, translation of the meaning, Nasr].",
    "glossaryTerms": [
     "m.allah",
     "m.rasul",
     "m.saw",
     "m.shaytan"
    ],
-   "partialQuotes": [
-    {
-     "ref": "59:16",
-     "ar": "فلما كفر قال: إني بريء منك، إني أخاف الله رب"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "59:16",
+     "sura": 59,
+     "aya": 16,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, quando renegou a Fé, disse aquele: \"Por certo, estou em rompimento contigo; por certo, temo a Allah, O Senhor dos mundos",
+     "ar": "فَلَمَّا كَفَرَ قَالَ إِنِّي بَرِيءٌ مِّنكَ إِنِّي أَخَافُ اللَّهَ رَبَّ الْعَالَمِينَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:59:17",
@@ -84514,41 +84528,51 @@
    "id": "quran:59:21",
    "ar": "لو أنزلنا هذا القرآن على جبل من الجبال، ففهم ما فيه مِن وعد ووعيد، لأبصَرْته على قوته وشدة صلابته وضخامته، خاضعًا ذليلا متشققًا من خشية الله تعالى. وتلك الأمثال نضربها، ونوضحها للناس؛ لعلهم يتفكرون في قدرة الله وعظمته. وفي الآية حث على تدبر القرآن، وتفهم معانيه، والعمل به.",
    "sentences": [
-    "(law anzalna hadha l-qur'ana 'ala jabalin) – sobre uma montanha – das montanhas, e ela compreendesse o que ele contém de promessa e de ameaça, tê-la-ias visto, apesar da sua força, da sua grande dureza e do seu volume, humilde, rebaixada e fendida (min khashyati llahi) – o Altíssimo –.",
-    "(wa-tilka l-amthalu nadribuha) – estes exemplos, propomo-los – e esclarecemo-los às pessoas;",
+    "“Se houvéssemos feito descer este Alcorão sobre uma montanha” [59:21, tradução do significado, Nasr], uma das montanhas, e ela compreendesse o que ele contém de promessa e de ameaça, tê-la-ias visto, apesar da sua força, da sua grande dureza e do seu volume, humilde, rebaixada e fendida por receio de Allah, o Altíssimo.",
+    "“E estes exemplos, propomo-los” [59:21, tradução do significado, Nasr] e esclarecemo-los às pessoas;",
     "para que reflitam no poder e na grandeza de Allah.",
     "No versículo há um incentivo a meditar no Alcorão, compreender os seus significados e agir segundo ele."
    ],
-   "text": "(law anzalna hadha l-qur'ana 'ala jabalin) – sobre uma montanha – das montanhas, e ela compreendesse o que ele contém de promessa e de ameaça, tê-la-ias visto, apesar da sua força, da sua grande dureza e do seu volume, humilde, rebaixada e fendida (min khashyati llahi) – o Altíssimo –. (wa-tilka l-amthalu nadribuha) – estes exemplos, propomo-los – e esclarecemo-los às pessoas; para que reflitam no poder e na grandeza de Allah. No versículo há um incentivo a meditar no Alcorão, compreender os seus significados e agir segundo ele.",
+   "text": "“Se houvéssemos feito descer este Alcorão sobre uma montanha” [59:21, tradução do significado, Nasr], uma das montanhas, e ela compreendesse o que ele contém de promessa e de ameaça, tê-la-ias visto, apesar da sua força, da sua grande dureza e do seu volume, humilde, rebaixada e fendida por receio de Allah, o Altíssimo. “E estes exemplos, propomo-los” [59:21, tradução do significado, Nasr] e esclarecemo-los às pessoas; para que reflitam no poder e na grandeza de Allah. No versículo há um incentivo a meditar no Alcorão, compreender os seus significados e agir segundo ele.",
    "backSentences": [
-    "(law anzalna hadha l-qur'ana 'ala jabalin) – upon a mountain – of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased and split apart (min khashyati llahi) – the Most High –.",
-    "(wa-tilka l-amthalu nadribuha) – these examples, we propose them – and we clarify them to the people;",
+    "“If We had sent down this Quran upon a mountain” [59:21, translation of the meaning, Nasr], one of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased and split apart from fear of Allah, the Most High.",
+    "“And these examples We present” [59:21, translation of the meaning, Nasr] and clarify them to the people;",
     "so that they may reflect on the power and greatness of Allah.",
     "In the ayah is an urging to reflect on the Quran, understand its meanings and act by it."
    ],
-   "backTranslation": "(law anzalna hadha l-qur'ana 'ala jabalin) – upon a mountain – of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased and split apart (min khashyati llahi) – the Most High –. (wa-tilka l-amthalu nadribuha) – these examples, we propose them – and we clarify them to the people; so that they may reflect on the power and greatness of Allah. In the ayah is an urging to reflect on the Quran, understand its meanings and act by it.",
+   "backTranslation": "“If We had sent down this Quran upon a mountain” [59:21, translation of the meaning, Nasr], one of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased and split apart from fear of Allah, the Most High. “And these examples We present” [59:21, translation of the meaning, Nasr] and clarify them to the people; so that they may reflect on the power and greatness of Allah. In the ayah is an urging to reflect on the Quran, understand its meanings and act by it.",
    "glossaryTerms": [
     "m.allah",
     "m.quran"
    ],
-   "partialQuotes": [
-    {
-     "ref": "59:21",
-     "ar": "لو أنزلنا هذا القرآن على جبل"
-    },
-    {
-     "ref": "59:21",
-     "ar": "من خشية الله"
-    },
-    {
-     "ref": "59:21",
-     "ar": "وتلك الأمثال نضربها"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "59:21",
+     "sura": 59,
+     "aya": 21,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Se houvéssemos feito descer este Alcorão sobre uma montanha",
+     "ar": "لَوْ أَنزَلْنَا هَٰذَا الْقُرْآنَ عَلَىٰ جَبَلٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "59:21",
+     "sura": 59,
+     "aya": 21,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E estes exemplos, propomo-los",
+     "ar": "وَتِلْكَ الْأَمْثَالُ نَضْرِبُهَا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:59:22",
@@ -84576,53 +84600,67 @@
    "id": "quran:59:23",
    "ar": "هو الله المعبود بحق، الذي لا إله إلا هو، الملك لجميع الأشياء، المتصرف فيها بلا ممانعة ولا مدافعة، المنزَّه عن كل نقص، الذي سلِم من كل عيب، المصدِّق رسله وأنبياءه بما أرسلهم به من الآيات البينات، الرقيب على كل خلقه في أعمالهم، العزيز الذي لا يغالَب، الجبار الذي قهر جميع العباد، وأذعن له سائر الخلق، المتكبِّر الذي له الكبرياء والعظمة. تنزَّه الله تعالى عن كل ما يشركونه به في عبادته.",
    "sentences": [
-    "Ele é Allah, o Adorado com verdade, (alladhi la ilaha illa huwa l-maliku) de todas as coisas, que dispõe delas sem impedimento nem oposição, o Santíssimo, isento de toda imperfeição, que está a salvo de todo defeito, Quem confirma os Seus mensageiros e profetas com os sinais evidentes com que os enviou, o Vigilante de toda a Sua criação nas suas obras, o Poderoso que não é vencido, o Irresistível, que subjugou todos os servos e a Quem toda a criação se submete, o Supremo em grandeza, a Quem pertencem a grandeza e a majestade.",
+    "Ele é Allah, o Adorado com verdade: “Não existe deus senão Ele, O Rei” [59:23, tradução do significado, Nasr] de todas as coisas, que dispõe delas sem impedimento nem oposição, o Santíssimo, isento de toda imperfeição, que está a salvo de todo defeito, Quem confirma os Seus mensageiros e profetas com os sinais evidentes com que os enviou, o Vigilante de toda a Sua criação nas suas obras, o Poderoso que não é vencido, o Irresistível, que subjugou todos os servos e a Quem toda a criação se submete, o Supremo em grandeza, a Quem pertencem a grandeza e a majestade.",
     "Allah, o Altíssimo, está acima de tudo o que Lhe associam na Sua adoração."
    ],
-   "text": "Ele é Allah, o Adorado com verdade, (alladhi la ilaha illa huwa l-maliku) de todas as coisas, que dispõe delas sem impedimento nem oposição, o Santíssimo, isento de toda imperfeição, que está a salvo de todo defeito, Quem confirma os Seus mensageiros e profetas com os sinais evidentes com que os enviou, o Vigilante de toda a Sua criação nas suas obras, o Poderoso que não é vencido, o Irresistível, que subjugou todos os servos e a Quem toda a criação se submete, o Supremo em grandeza, a Quem pertencem a grandeza e a majestade. Allah, o Altíssimo, está acima de tudo o que Lhe associam na Sua adoração.",
+   "text": "Ele é Allah, o Adorado com verdade: “Não existe deus senão Ele, O Rei” [59:23, tradução do significado, Nasr] de todas as coisas, que dispõe delas sem impedimento nem oposição, o Santíssimo, isento de toda imperfeição, que está a salvo de todo defeito, Quem confirma os Seus mensageiros e profetas com os sinais evidentes com que os enviou, o Vigilante de toda a Sua criação nas suas obras, o Poderoso que não é vencido, o Irresistível, que subjugou todos os servos e a Quem toda a criação se submete, o Supremo em grandeza, a Quem pertencem a grandeza e a majestade. Allah, o Altíssimo, está acima de tudo o que Lhe associam na Sua adoração.",
    "backSentences": [
-    "He is Allah, the One truly worshipped, (alladhi la ilaha illa huwa l-maliku) of all things, who disposes of them without hindrance or opposition, the Most Holy, free of every imperfection, who is safe from every defect, who confirms His messengers and prophets with the clear signs He sent them with, the Watcher over all His creation in their deeds, the Mighty who is not overcome, the Irresistible, who subdued all servants and to whom all creation yields, the Supreme in greatness, to whom belong grandeur and majesty.",
+    "He is Allah, the One truly: “There is no god but Him, the Sovereign” [59:23, translation of the meaning, Nasr] of all things, who disposes of them without hindrance or opposition, the Most Holy, free of every imperfection, who is safe from every defect, who confirms His messengers and prophets with the clear signs He sent them with, the Watcher over all His creation in their deeds, the Mighty who is not overcome, the Irresistible, who subdued all servants and to whom all creation yields, the Supreme in greatness, to whom belong grandeur and majesty.",
     "Allah the Exalted is far above all that they associate with Him in His worship."
    ],
-   "backTranslation": "He is Allah, the One truly worshipped, (alladhi la ilaha illa huwa l-maliku) of all things, who disposes of them without hindrance or opposition, the Most Holy, free of every imperfection, who is safe from every defect, who confirms His messengers and prophets with the clear signs He sent them with, the Watcher over all His creation in their deeds, the Mighty who is not overcome, the Irresistible, who subdued all servants and to whom all creation yields, the Supreme in greatness, to whom belong grandeur and majesty. Allah the Exalted is far above all that they associate with Him in His worship.",
+   "backTranslation": "He is Allah, the One truly: “There is no god but Him, the Sovereign” [59:23, translation of the meaning, Nasr] of all things, who disposes of them without hindrance or opposition, the Most Holy, free of every imperfection, who is safe from every defect, who confirms His messengers and prophets with the clear signs He sent them with, the Watcher over all His creation in their deeds, the Mighty who is not overcome, the Irresistible, who subdued all servants and to whom all creation yields, the Supreme in greatness, to whom belong grandeur and majesty. Allah the Exalted is far above all that they associate with Him in His worship.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "59:23",
-     "ar": "الذي لا إله إلا هو، الملك"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "59:23",
+     "sura": 59,
+     "aya": 23,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Não existe deus senão Ele, O Rei",
+     "ar": "لَا إِلَٰهَ إِلَّا هُوَ الْمَلِكُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:59:24",
    "ar": "هو الله سبحانه وتعالى الخالق المقدر للخلق، البارئ المنشئ الموجد لهم على مقتضى حكمته، المصوِّر خلقه كيف يشاء، له سبحانه الأسماء الحسنى والصفات العلى، يسبِّح له جميع ما في السموات والأرض، وهو العزيز شديد الانتقام مِن أعدائه، الحكيم في تدبيره أمور خلقه.",
    "sentences": [
-    "Ele é Allah, glorificado e exaltado seja, o Criador que determina a criação, o Iniciador que a produz e a traz à existência conforme a Sua sabedoria, o Formador que dá forma à Sua criação como quer; a Ele, glorificado seja, pertencem os mais belos nomes e os mais elevados atributos; glorifica-O tudo (ma fi s-samawati wa-l-ardi wa-huwa l-'azizu) – que é severo na retribuição contra os Seus inimigos, o Sábio na administração dos assuntos da Sua criação."
+    "Ele é Allah, glorificado e exaltado seja, o Criador que determina a criação, o Iniciador que a produz e a traz à existência conforme a Sua sabedoria, o Formador que dá forma à Sua criação como quer; a Ele, glorificado seja, pertencem os mais belos nomes e os mais elevados atributos; “O que há nos céus e na terra glorifica-O. E Ele é O Todo-Poderoso” [59:24, tradução do significado, Nasr], severo na vingança contra os Seus inimigos, o Sábio na administração dos assuntos da Sua criação."
    ],
-   "text": "Ele é Allah, glorificado e exaltado seja, o Criador que determina a criação, o Iniciador que a produz e a traz à existência conforme a Sua sabedoria, o Formador que dá forma à Sua criação como quer; a Ele, glorificado seja, pertencem os mais belos nomes e os mais elevados atributos; glorifica-O tudo (ma fi s-samawati wa-l-ardi wa-huwa l-'azizu) – que é severo na retribuição contra os Seus inimigos, o Sábio na administração dos assuntos da Sua criação.",
+   "text": "Ele é Allah, glorificado e exaltado seja, o Criador que determina a criação, o Iniciador que a produz e a traz à existência conforme a Sua sabedoria, o Formador que dá forma à Sua criação como quer; a Ele, glorificado seja, pertencem os mais belos nomes e os mais elevados atributos; “O que há nos céus e na terra glorifica-O. E Ele é O Todo-Poderoso” [59:24, tradução do significado, Nasr], severo na vingança contra os Seus inimigos, o Sábio na administração dos assuntos da Sua criação.",
    "backSentences": [
-    "He is Allah, glorified and exalted be He, the Creator who determines creation, the Originator who produces it and brings it into being according to His wisdom, the Fashioner who shapes His creation as He wills; to Him, glorified be He, belong the most beautiful names and the highest attributes; everything glorifies Him (ma fi s-samawati wa-l-ardi wa-huwa l-'azizu) – who is severe in retribution on His enemies, the Wise in managing the affairs of His creation."
+    "He is Allah, glorified and exalted be He, the Creator who determines creation, the Originator who produces it and brings it into being according to His wisdom, the Fashioner who shapes His creation as He wills; to Him, glorified be He, belong the most beautiful names and the highest attributes; “Whatever is in the heavens and the earth glorifies Him. And He is the Exalted in Might” [59:24, translation of the meaning, Nasr], severe in vengeance on His enemies, the Wise in managing the affairs of His creation."
    ],
-   "backTranslation": "He is Allah, glorified and exalted be He, the Creator who determines creation, the Originator who produces it and brings it into being according to His wisdom, the Fashioner who shapes His creation as He wills; to Him, glorified be He, belong the most beautiful names and the highest attributes; everything glorifies Him (ma fi s-samawati wa-l-ardi wa-huwa l-'azizu) – who is severe in retribution on His enemies, the Wise in managing the affairs of His creation.",
+   "backTranslation": "He is Allah, glorified and exalted be He, the Creator who determines creation, the Originator who produces it and brings it into being according to His wisdom, the Fashioner who shapes His creation as He wills; to Him, glorified be He, belong the most beautiful names and the highest attributes; “Whatever is in the heavens and the earth glorifies Him. And He is the Exalted in Might” [59:24, translation of the meaning, Nasr], severe in vengeance on His enemies, the Wise in managing the affairs of His creation.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "59:24",
-     "ar": "ما في السموات والأرض، وهو العزيز"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "59:24",
+     "sura": 59,
+     "aya": 24,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "O que há nos céus e na terra glorifica-O. E Ele é O Todo-Poderoso",
+     "ar": "يُسَبِّحُ لَهُ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ وَهُوَ الْعَزِيزُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:60:3",
@@ -84653,15 +84691,15 @@
    "id": "quran:60:4",
    "ar": "قد كانت لكم-أيها المؤمنون- قدوة حسنة في إبراهيم عليه السلام والذين معه من المؤمنين، حين قالوا لقومهم الكافرين بالله: إنا بريئون منكم وممَّا تعبدون من دون الله من الآلهة والأنداد، كفرنا بكم، وأنكرنا ما أنتم عليه من الكفر، وظهر بيننا وبينكم العداوة والبغضاء أبدًا ما دمتم على كفركم، حتى تؤمنوا بالله وحده، لكن لا يدخل في الاقتداء استغفار إبراهيم لأبيه؛ فإن ذلك إنما كان قبل أن يتبين لإبراهيم أن أباه عدو لله، فلما تبين له أنه عدو لله تبرأ منه، ربنا عليك اعتمدنا، وإليك رجعنا بالتوبة، وإليك المرجع يوم القيامة.",
    "sentences": [
-    "Tivestes, ó crentes, um belo exemplo em Abraão, que a paz esteja com ele, e nos crentes que estavam com ele, quando disseram ao seu povo, descrente em Allah: Estamos livres de (minkum wa-mimma ta'budun min duni llahi) dos deuses e rivais; renegamo-vos, e repudiamos a descrença em que estais, e surgiu entre nós e vós a inimizade e o ódio para sempre, enquanto permanecerdes na vossa descrença, até que creiais somente em Allah; mas não entra no seguimento do exemplo o pedido de perdão de Abraão pelo seu pai;",
+    "Tivestes, ó crentes, um belo exemplo em Abraão, que a paz esteja com ele, e nos crentes que estavam com ele, quando disseram ao seu povo, descrente em Allah: Estamos livres de vós e do que adorais em vez de Allah, dos deuses e rivais; renegamo-vos, e repudiamos a descrença em que estais, e surgiu entre nós e vós a inimizade e o ódio para sempre, enquanto permanecerdes na vossa descrença, até que creiais somente em Allah; mas não entra no seguimento do exemplo o pedido de perdão de Abraão pelo seu pai;",
     "pois isso foi apenas antes de se tornar claro para Abraão que o seu pai era inimigo de Allah; “Então, quando se tornou evidente, para ele que era inimigo de Allah, rompeu com ele” [9:114, tradução do significado, Nasr]; Senhor nosso, em Ti confiamos, e a Ti voltamos arrependidos, e a Ti é o retorno no Dia da Ressurreição."
    ],
-   "text": "Tivestes, ó crentes, um belo exemplo em Abraão, que a paz esteja com ele, e nos crentes que estavam com ele, quando disseram ao seu povo, descrente em Allah: Estamos livres de (minkum wa-mimma ta'budun min duni llahi) dos deuses e rivais; renegamo-vos, e repudiamos a descrença em que estais, e surgiu entre nós e vós a inimizade e o ódio para sempre, enquanto permanecerdes na vossa descrença, até que creiais somente em Allah; mas não entra no seguimento do exemplo o pedido de perdão de Abraão pelo seu pai; pois isso foi apenas antes de se tornar claro para Abraão que o seu pai era inimigo de Allah; “Então, quando se tornou evidente, para ele que era inimigo de Allah, rompeu com ele” [9:114, tradução do significado, Nasr]; Senhor nosso, em Ti confiamos, e a Ti voltamos arrependidos, e a Ti é o retorno no Dia da Ressurreição.",
+   "text": "Tivestes, ó crentes, um belo exemplo em Abraão, que a paz esteja com ele, e nos crentes que estavam com ele, quando disseram ao seu povo, descrente em Allah: Estamos livres de vós e do que adorais em vez de Allah, dos deuses e rivais; renegamo-vos, e repudiamos a descrença em que estais, e surgiu entre nós e vós a inimizade e o ódio para sempre, enquanto permanecerdes na vossa descrença, até que creiais somente em Allah; mas não entra no seguimento do exemplo o pedido de perdão de Abraão pelo seu pai; pois isso foi apenas antes de se tornar claro para Abraão que o seu pai era inimigo de Allah; “Então, quando se tornou evidente, para ele que era inimigo de Allah, rompeu com ele” [9:114, tradução do significado, Nasr]; Senhor nosso, em Ti confiamos, e a Ti voltamos arrependidos, e a Ti é o retorno no Dia da Ressurreição.",
    "backSentences": [
-    "There has been for you, O believers, a good example in Ibrahim, peace be upon him, and the believers who were with him, when they said to their people who disbelieved in Allah: We are free of (minkum wa-mimma ta'budun min duni llahi) of the gods and rivals; we have disbelieved in you and rejected the disbelief you are upon, and enmity and hatred have appeared between us and you forever as long as you remain in your disbelief, until you believe in Allah alone; but Ibrahim's seeking forgiveness for his father does not enter into the following of his example;",
+    "There has been for you, O believers, a good example in Ibrahim, peace be upon him, and the believers who were with him, when they said to their people who disbelieved in Allah: We are free of you and of what you worship besides Allah, of the gods and rivals; we have disbelieved in you and rejected the disbelief you are upon, and enmity and hatred have appeared between us and you forever as long as you remain in your disbelief, until you believe in Allah alone; but Ibrahim's seeking forgiveness for his father does not enter into the following of his example;",
     "for that was only before it became clear to Ibrahim that his father was an enemy of Allah; \"But when it became apparent to Abraham that his father was an enemy to Allah, he disassociated himself from him\" [9:114, in the Sahih International translation]; our Lord, upon You we have relied, and to You we have returned in repentance, and to You is the return on the Day of Resurrection."
    ],
-   "backTranslation": "There has been for you, O believers, a good example in Ibrahim, peace be upon him, and the believers who were with him, when they said to their people who disbelieved in Allah: We are free of (minkum wa-mimma ta'budun min duni llahi) of the gods and rivals; we have disbelieved in you and rejected the disbelief you are upon, and enmity and hatred have appeared between us and you forever as long as you remain in your disbelief, until you believe in Allah alone; but Ibrahim's seeking forgiveness for his father does not enter into the following of his example; for that was only before it became clear to Ibrahim that his father was an enemy of Allah; \"But when it became apparent to Abraham that his father was an enemy to Allah, he disassociated himself from him\" [9:114, in the Sahih International translation]; our Lord, upon You we have relied, and to You we have returned in repentance, and to You is the return on the Day of Resurrection.",
+   "backTranslation": "There has been for you, O believers, a good example in Ibrahim, peace be upon him, and the believers who were with him, when they said to their people who disbelieved in Allah: We are free of you and of what you worship besides Allah, of the gods and rivals; we have disbelieved in you and rejected the disbelief you are upon, and enmity and hatred have appeared between us and you forever as long as you remain in your disbelief, until you believe in Allah alone; but Ibrahim's seeking forgiveness for his father does not enter into the following of his example; for that was only before it became clear to Ibrahim that his father was an enemy of Allah; \"But when it became apparent to Abraham that his father was an enemy to Allah, he disassociated himself from him\" [9:114, in the Sahih International translation]; our Lord, upon You we have relied, and to You we have returned in repentance, and to You is the return on the Day of Resurrection.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
@@ -84670,12 +84708,6 @@
     "m.muminun",
     "m.qiyamah",
     "m.rabb"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "60:4",
-     "ar": "منكم وممَّا تعبدون من دون الله"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -84699,27 +84731,34 @@
    "id": "quran:60:5",
    "ar": "ربنا لا تجعلنا فتنة للذين كفروا بعذابك لنا أو تسلط الكافرين علينا فيفتنونا عن ديننا، أو يظهروا علينا فيُفتنوا بذلك، ويقولوا: لو كان هؤلاء على حق، ما أصابهم هذا العذاب، فيزدادوا كفرًا، واستر علينا ذنوبنا بعفوك عنها ربنا، إنك أنت العزيز الذي لا يغالَب، الحكيم في أقواله وأفعاله.",
    "sentences": [
-    "(rabbana la taj'alna fitnatan li-lladhina kafaru), castigando-nos ou dando poder aos descrentes sobre nós, de modo que nos desviem da nossa religião, ou que prevaleçam sobre nós e com isso se desviem, dizendo: Se estes estivessem com a verdade, não os teria atingido este castigo, e assim aumentem em descrença; e encobre os nossos pecados perdoando-os, Senhor nosso; Tu és o Poderoso que não é vencido, o Sábio nas Tuas palavras e nos Teus atos."
+    "“Senhor nosso! Não faças de nós vítimas da provação dos que renegam a Fé” [60:5, tradução do significado, Nasr], castigando-nos ou dando poder aos descrentes sobre nós, de modo que nos desviem da nossa religião, ou que prevaleçam sobre nós e com isso se desviem, dizendo: Se estes estivessem com a verdade, não os teria atingido este castigo, e assim aumentem em descrença; e encobre os nossos pecados perdoando-os, Senhor nosso; Tu és o Poderoso que não é vencido, o Sábio nas Tuas palavras e nos Teus atos."
    ],
-   "text": "(rabbana la taj'alna fitnatan li-lladhina kafaru), castigando-nos ou dando poder aos descrentes sobre nós, de modo que nos desviem da nossa religião, ou que prevaleçam sobre nós e com isso se desviem, dizendo: Se estes estivessem com a verdade, não os teria atingido este castigo, e assim aumentem em descrença; e encobre os nossos pecados perdoando-os, Senhor nosso; Tu és o Poderoso que não é vencido, o Sábio nas Tuas palavras e nos Teus atos.",
+   "text": "“Senhor nosso! Não faças de nós vítimas da provação dos que renegam a Fé” [60:5, tradução do significado, Nasr], castigando-nos ou dando poder aos descrentes sobre nós, de modo que nos desviem da nossa religião, ou que prevaleçam sobre nós e com isso se desviem, dizendo: Se estes estivessem com a verdade, não os teria atingido este castigo, e assim aumentem em descrença; e encobre os nossos pecados perdoando-os, Senhor nosso; Tu és o Poderoso que não é vencido, o Sábio nas Tuas palavras e nos Teus atos.",
    "backSentences": [
-    "(rabbana la taj'alna fitnatan li-lladhina kafaru), by punishing us or giving the disbelievers power over us so that they turn us from our religion, or prevail over us and are thereby led astray, saying: If these were on the truth, this punishment would not have struck them, and so increase in disbelief; and cover our sins by pardoning them, our Lord; You are the Mighty who is not overcome, the Wise in Your words and deeds."
+    "“Our Lord, make us not a trial for those who disbelieve” [60:5, translation of the meaning, Nasr], by punishing us or giving the disbelievers power over us so that they turn us from our religion, or prevail over us and are thereby led astray, saying: If these were on the truth, this punishment would not have struck them, and so increase in disbelief; and cover our sins by pardoning them, our Lord; You are the Mighty who is not overcome, the Wise in Your words and deeds."
    ],
-   "backTranslation": "(rabbana la taj'alna fitnatan li-lladhina kafaru), by punishing us or giving the disbelievers power over us so that they turn us from our religion, or prevail over us and are thereby led astray, saying: If these were on the truth, this punishment would not have struck them, and so increase in disbelief; and cover our sins by pardoning them, our Lord; You are the Mighty who is not overcome, the Wise in Your words and deeds.",
+   "backTranslation": "“Our Lord, make us not a trial for those who disbelieve” [60:5, translation of the meaning, Nasr], by punishing us or giving the disbelievers power over us so that they turn us from our religion, or prevail over us and are thereby led astray, saying: If these were on the truth, this punishment would not have struck them, and so increase in disbelief; and cover our sins by pardoning them, our Lord; You are the Mighty who is not overcome, the Wise in Your words and deeds.",
    "glossaryTerms": [
     "m.kuffar",
     "m.rabb"
    ],
-   "partialQuotes": [
-    {
-     "ref": "60:5",
-     "ar": "ربنا لا تجعلنا فتنة للذين كفروا"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "60:5",
+     "sura": 60,
+     "aya": 5,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Senhor nosso! Não faças de nós vítimas da provação dos que renegam a Fé",
+     "ar": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلَّذِينَ كَفَرُوا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:60:6",
@@ -84749,13 +84788,13 @@
    "id": "quran:60:7",
    "ar": "عسى الله أن يجعل بينكم- أيها المؤمنون- وبين الذين عاديتموهم من أقاربكم من المشركين محبة بعد البغضاء، وألفة بعد الشحناء بانشراح صدورهم للإسلام، والله قدير على كل شيء، والله غفور لعباده، رحيم بهم.",
    "sentences": [
-    "(asa llahu an yaj'ala baynakum) – ó crentes – (wa-bayna lladhina) – aqueles que – tomastes por inimigos entre os vossos parentes, os idólatras, possa Allah fazer nascer afeição depois do ódio e harmonia depois do rancor, pela abertura dos seus peitos ao Islam; e Allah tem poder sobre todas as coisas, e Allah é Perdoador para com os Seus servos, Misericordiador para com eles."
+    "Ó crentes, “Quiçá, Allah faça existir afeto entre vós e aqueles com quem vos inimizastes, dentre eles” [60:7, tradução do significado, Nasr] – os vossos parentes idólatras –: afeição depois do ódio e harmonia depois do rancor, pela abertura dos seus peitos ao Islam; e Allah tem poder sobre todas as coisas, e Allah é Perdoador para com os Seus servos, Misericordiador para com eles."
    ],
-   "text": "(asa llahu an yaj'ala baynakum) – ó crentes – (wa-bayna lladhina) – aqueles que – tomastes por inimigos entre os vossos parentes, os idólatras, possa Allah fazer nascer afeição depois do ódio e harmonia depois do rancor, pela abertura dos seus peitos ao Islam; e Allah tem poder sobre todas as coisas, e Allah é Perdoador para com os Seus servos, Misericordiador para com eles.",
+   "text": "Ó crentes, “Quiçá, Allah faça existir afeto entre vós e aqueles com quem vos inimizastes, dentre eles” [60:7, tradução do significado, Nasr] – os vossos parentes idólatras –: afeição depois do ódio e harmonia depois do rancor, pela abertura dos seus peitos ao Islam; e Allah tem poder sobre todas as coisas, e Allah é Perdoador para com os Seus servos, Misericordiador para com eles.",
    "backSentences": [
-    "(asa llahu an yaj'ala baynakum) – o believers – (wa-bayna lladhina) – those that – you took as enemies among your relatives, the idolaters, may Allah make affection arise after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiver to His servants, Mercy-Giver to them."
+    "O believers, “Perhaps Allah will put affection between you and those with whom you have been enemies among them” [60:7, translation of the meaning, Nasr] – your idolater relatives –: affection after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiver to His servants, Mercy-Giver to them."
    ],
-   "backTranslation": "(asa llahu an yaj'ala baynakum) – o believers – (wa-bayna lladhina) – those that – you took as enemies among your relatives, the idolaters, may Allah make affection arise after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiver to His servants, Mercy-Giver to them.",
+   "backTranslation": "O believers, “Perhaps Allah will put affection between you and those with whom you have been enemies among them” [60:7, translation of the meaning, Nasr] – your idolater relatives –: affection after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiver to His servants, Mercy-Giver to them.",
    "glossaryTerms": [
     "m.allah",
     "m.ghafur",
@@ -84764,84 +84803,115 @@
     "m.mushrikun",
     "m.rahim"
    ],
-   "partialQuotes": [
-    {
-     "ref": "60:7",
-     "ar": "عسى الله أن يجعل بينكم"
-    },
-    {
-     "ref": "60:7",
-     "ar": "وبين الذين"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "60:7",
+     "sura": 60,
+     "aya": 7,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Quiçá, Allah faça existir afeto entre vós e aqueles com quem vos inimizastes, dentre eles",
+     "ar": "عَسَى اللَّهُ أَن يَجْعَلَ بَيْنَكُمْ وَبَيْنَ الَّذِينَ عَادَيْتُم مِّنْهُم مَّوَدَّةً",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:60:8",
    "ar": "لا ينهاكم الله -أيها المؤمنون- عن الذين لم يقاتلوكم من الكفار بسبب الدين، ولم يخرجوكم من دياركم أن تكرموهم بالخير، وتعدلوا فيهم بإحسانكم إليهم وبرِّكم بهم. إن الله يحب الذين يعدلون في أقوالهم وأفعالهم.",
    "sentences": [
-    "(la yanhakumu llahu) – ó crentes – ('ani lladhina lam yuqatilukum) – dos descrentes, por causa (ad-dini wa-lam yukhrijukum min diyarikum an) os honrardes com o bem e de serdes justos com eles, pela vossa benevolência e bondade para com eles.",
+    "“Allah não vos coíbe” [60:8, tradução do significado, Nasr] – ó crentes – “para com os que não vos combateram, na religião, e não vos fizeram sair de vossos lares” [60:8, tradução do significado, Nasr], dentre os descrentes, de os honrardes com o bem e de serdes justos com eles, pela vossa benevolência e bondade para com eles.",
     "Allah ama os que são justos nas suas palavras e ações."
    ],
-   "text": "(la yanhakumu llahu) – ó crentes – ('ani lladhina lam yuqatilukum) – dos descrentes, por causa (ad-dini wa-lam yukhrijukum min diyarikum an) os honrardes com o bem e de serdes justos com eles, pela vossa benevolência e bondade para com eles. Allah ama os que são justos nas suas palavras e ações.",
+   "text": "“Allah não vos coíbe” [60:8, tradução do significado, Nasr] – ó crentes – “para com os que não vos combateram, na religião, e não vos fizeram sair de vossos lares” [60:8, tradução do significado, Nasr], dentre os descrentes, de os honrardes com o bem e de serdes justos com eles, pela vossa benevolência e bondade para com eles. Allah ama os que são justos nas suas palavras e ações.",
    "backSentences": [
-    "(la yanhakumu llahu) – O believers – ('ani lladhina lam yuqatilukum) – of the disbelievers, because of (ad-dini wa-lam yukhrijukum min diyarikum an) honouring them with good and dealing justly with them by your kindness to them and your goodness towards them.",
+    "“Allah does not forbid you” [60:8, translation of the meaning, Nasr] – O believers – “from those who do not fight you because of religion and do not expel you from your homes” [60:8, translation of the meaning, Nasr], among the disbelievers, from honouring them with good and dealing justly with them by your kindness to them and your goodness towards them.",
     "Allah loves those who are just in their words and deeds."
    ],
-   "backTranslation": "(la yanhakumu llahu) – O believers – ('ani lladhina lam yuqatilukum) – of the disbelievers, because of (ad-dini wa-lam yukhrijukum min diyarikum an) honouring them with good and dealing justly with them by your kindness to them and your goodness towards them. Allah loves those who are just in their words and deeds.",
+   "backTranslation": "“Allah does not forbid you” [60:8, translation of the meaning, Nasr] – O believers – “from those who do not fight you because of religion and do not expel you from your homes” [60:8, translation of the meaning, Nasr], among the disbelievers, from honouring them with good and dealing justly with them by your kindness to them and your goodness towards them. Allah loves those who are just in their words and deeds.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
     "m.muminun"
    ],
-   "partialQuotes": [
-    {
-     "ref": "60:8",
-     "ar": "الدين، ولم يخرجوكم من دياركم أن"
-    },
-    {
-     "ref": "60:8",
-     "ar": "لا ينهاكم الله"
-    },
-    {
-     "ref": "60:8",
-     "ar": "عن الذين لم يقاتلوكم"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "60:8",
+     "sura": 60,
+     "aya": 8,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Allah não vos coíbe",
+     "ar": "لَّا يَنْهَاكُمُ اللَّهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "60:8",
+     "sura": 60,
+     "aya": 8,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "para com os que não vos combateram, na religião, e não vos fizeram sair de vossos lares",
+     "ar": "عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:60:9",
    "ar": "إنما ينهاكم الله عن الذين قاتلوكم بسبب الدين وأخرجوكم من دياركم، وعاونوا الكفار على إخراجكم أن تولوهم بالنصرة والمودة، ومن يتخذهم أنصارًا على المؤمنين وأحبابًا، فأولئك هم الظالمون لأنفسهم، الخارجون عن حدود الله.",
    "sentences": [
-    "(innama yanhakumu llahu 'ani lladhina qatalukum) por causa da religião, vos expulsaram dos vossos lares e ajudaram os descrentes a expulsar-vos, de vos aliardes a eles com apoio e afeição; e quem os toma como apoiantes contra os crentes e como amados, esses são os injustos consigo mesmos, os que saem dos limites de Allah."
+    "“Apenas, Allah coíbe-vos” [60:9, tradução do significado, Nasr], quanto “aos que vos combateram, na religião e vos fizeram sair de vossos lares” [60:9, tradução do significado, Nasr], e ajudaram os descrentes a expulsar-vos, de vos aliardes a eles com apoio e afeição; e quem os toma como apoiantes contra os crentes e como amados, esses são os injustos consigo mesmos, os que saem dos limites de Allah."
    ],
-   "text": "(innama yanhakumu llahu 'ani lladhina qatalukum) por causa da religião, vos expulsaram dos vossos lares e ajudaram os descrentes a expulsar-vos, de vos aliardes a eles com apoio e afeição; e quem os toma como apoiantes contra os crentes e como amados, esses são os injustos consigo mesmos, os que saem dos limites de Allah.",
+   "text": "“Apenas, Allah coíbe-vos” [60:9, tradução do significado, Nasr], quanto “aos que vos combateram, na religião e vos fizeram sair de vossos lares” [60:9, tradução do significado, Nasr], e ajudaram os descrentes a expulsar-vos, de vos aliardes a eles com apoio e afeição; e quem os toma como apoiantes contra os crentes e como amados, esses são os injustos consigo mesmos, os que saem dos limites de Allah.",
    "backSentences": [
-    "(innama yanhakumu llahu 'ani lladhina qatalukum) because of religion, expelled you from your homes and helped the disbelievers to expel you, from allying with them in support and affection; and whoever takes them as supporters against the believers and as loved ones, those are the wrongdoers to themselves, who depart from the limits of Allah."
+    "“Allah only forbids you” [60:9, translation of the meaning, Nasr], regarding “those who fight you because of religion and expel you from your homes” [60:9, translation of the meaning, Nasr], and helped the disbelievers to expel you, from allying with them in support and affection; and whoever takes them as supporters against the believers and as loved ones, those are the wrongdoers to themselves, who depart from the limits of Allah."
    ],
-   "backTranslation": "(innama yanhakumu llahu 'ani lladhina qatalukum) because of religion, expelled you from your homes and helped the disbelievers to expel you, from allying with them in support and affection; and whoever takes them as supporters against the believers and as loved ones, those are the wrongdoers to themselves, who depart from the limits of Allah.",
+   "backTranslation": "“Allah only forbids you” [60:9, translation of the meaning, Nasr], regarding “those who fight you because of religion and expel you from your homes” [60:9, translation of the meaning, Nasr], and helped the disbelievers to expel you, from allying with them in support and affection; and whoever takes them as supporters against the believers and as loved ones, those are the wrongdoers to themselves, who depart from the limits of Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
     "m.muminun"
    ],
-   "partialQuotes": [
-    {
-     "ref": "60:9",
-     "ar": "إنما ينهاكم الله عن الذين قاتلوكم"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "60:9",
+     "sura": 60,
+     "aya": 9,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Apenas, Allah coíbe-vos",
+     "ar": "إِنَّمَا يَنْهَاكُمُ اللَّهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "60:9",
+     "sura": 60,
+     "aya": 9,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "aos que vos combateram, na religião e vos fizeram sair de vossos lares",
+     "ar": "الَّذِينَ قَاتَلُوكُمْ فِي الدِّينِ وَأَخْرَجُوكُم مِّن دِيَارِكُمْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:60:11",
@@ -84867,26 +84937,44 @@
    "id": "quran:61:1",
    "ar": "نزَّه الله عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو العزيز الذي لا يغالَب، الحكيم في أقواله وأفعاله.",
    "sentences": [
-    "Allah é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – que não é vencido, o Sábio nas Suas palavras e ações."
+    "“O que há nos céus e o que há na terra glorificam a Allah” [61:1, tradução do significado, Nasr], declarando-O isento de tudo o que não Lhe convém; “E Ele é O Todo-Poderoso” [61:1, tradução do significado, Nasr], que não é vencido, o Sábio nas Suas palavras e ações."
    ],
-   "text": "Allah é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – que não é vencido, o Sábio nas Suas palavras e ações.",
+   "text": "“O que há nos céus e o que há na terra glorificam a Allah” [61:1, tradução do significado, Nasr], declarando-O isento de tudo o que não Lhe convém; “E Ele é O Todo-Poderoso” [61:1, tradução do significado, Nasr], que não é vencido, o Sábio nas Suas palavras e ações.",
    "backSentences": [
-    "Allah is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – who is not overcome, the Wise in His words and deeds."
+    "“Whatever is in the heavens and whatever is on the earth glorifies Allah” [61:1, translation of the meaning, Nasr], declaring Him free of all that does not befit Him; “And He is the Exalted in Might” [61:1, translation of the meaning, Nasr], who is not overcome, the Wise in His words and deeds."
    ],
-   "backTranslation": "Allah is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – who is not overcome, the Wise in His words and deeds.",
+   "backTranslation": "“Whatever is in the heavens and whatever is on the earth glorifies Allah” [61:1, translation of the meaning, Nasr], declaring Him free of all that does not befit Him; “And He is the Exalted in Might” [61:1, translation of the meaning, Nasr], who is not overcome, the Wise in His words and deeds.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "61:1",
-     "ar": "ما في السموات وما في الأرض، وهو العزيز"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "61:1",
+     "sura": 61,
+     "aya": 1,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "O que há nos céus e o que há na terra glorificam a Allah",
+     "ar": "سَبَّحَ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "61:1",
+     "sura": 61,
+     "aya": 1,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E Ele é O Todo-Poderoso",
+     "ar": "وَهُوَ الْعَزِيزُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:61:3",
