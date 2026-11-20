@@ -16013,6 +16013,363 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:143",
+   "ar": "ولما جاء موسى في الوقت المحدد وهو تمام أربعين ليلة، وكلَّمه ربه بما كلَّمه من وحيه وأمره ونهيه، طمع في رؤية الله فطلب النظر إليه، قال الله له: لن تراني، أي لن تقدر على رؤيتي في الدنيا، ولكن انظر إلى الجبل، فإن استقر مكانه إذا تجلَّيتُ له فسوف تراني، فلما تجلَّى ربه للجبل جعله دكًّا مستويًا بالأرض، وسقط موسى مغشيًّا عليه، فلما أفاق من غشيته قال: تنزيهًا لك يا رب عما لا يليق بجلالك، إني تبت إليك من مسألتي إياك الرؤية في هذه الحياة الدنيا، وأنا أول المؤمنين بك من قومي.",
+   "sentences": [
+    "E quando Moisés veio no tempo marcado, que é a conclusão das quarenta noites, e o seu Senhor lhe falou com o que lhe falou da Sua revelação, da Sua ordem e da Sua proibição, desejou ver Allah e pediu para olhar para Ele; Allah disse-lhe: não Me verás, isto é, não poderás ver-Me neste mundo, “mas olha para a Montanha; se permanecer em seu lugar” [7:143, tradução do significado, Nasr] quando Eu Me manifestar a ela, “ver-Me-ás.\" E, quando seu Senhor se mostrou à Montanha, fê-la em pó” [7:143, tradução do significado, Nasr] nivelado com a terra, e Moisés caiu desfalecido; e quando voltou a si do seu desfalecimento, disse: exaltação seja a Ti, ó Senhor, acima do que não convém à Tua majestade; arrependi-me a Ti de Te ter pedido a visão nesta vida mundana, e sou o primeiro dos crentes em Ti dentre o meu povo."
+   ],
+   "text": "E quando Moisés veio no tempo marcado, que é a conclusão das quarenta noites, e o seu Senhor lhe falou com o que lhe falou da Sua revelação, da Sua ordem e da Sua proibição, desejou ver Allah e pediu para olhar para Ele; Allah disse-lhe: não Me verás, isto é, não poderás ver-Me neste mundo, “mas olha para a Montanha; se permanecer em seu lugar” [7:143, tradução do significado, Nasr] quando Eu Me manifestar a ela, “ver-Me-ás.\" E, quando seu Senhor se mostrou à Montanha, fê-la em pó” [7:143, tradução do significado, Nasr] nivelado com a terra, e Moisés caiu desfalecido; e quando voltou a si do seu desfalecimento, disse: exaltação seja a Ti, ó Senhor, acima do que não convém à Tua majestade; arrependi-me a Ti de Te ter pedido a visão nesta vida mundana, e sou o primeiro dos crentes em Ti dentre o meu povo.",
+   "backSentences": [
+    "And when Moses came at the appointed time, which is the completion of forty nights, and his Lord spoke to him with what He spoke of His revelation, His command and His prohibition, he desired to see Allah and asked to look at Him; Allah said to him: you will not see Me, that is, you will not be able to see Me in this world, \"but look at the mountain; if it remains in its place\" when I manifest Myself to it, \"you will see Me. And when his Lord manifested Himself to the mountain, He made it level dust\" flattened with the earth, and Moses fell down unconscious; and when he recovered from his swoon, he said: exaltation be to You, O Lord, above what does not befit Your majesty; I repent to You for having asked You for the vision in this worldly life, and I am the first of the believers in You from among my people."
+   ],
+   "backTranslation": "And when Moses came at the appointed time, which is the completion of forty nights, and his Lord spoke to him with what He spoke of His revelation, His command and His prohibition, he desired to see Allah and asked to look at Him; Allah said to him: you will not see Me, that is, you will not be able to see Me in this world, \"but look at the mountain; if it remains in its place\" when I manifest Myself to it, \"you will see Me. And when his Lord manifested Himself to the mountain, He made it level dust\" flattened with the earth, and Moses fell down unconscious; and when he recovered from his swoon, he said: exaltation be to You, O Lord, above what does not befit Your majesty; I repent to You for having asked You for the vision in this worldly life, and I am the first of the believers in You from among my people.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.muminun",
+    "m.musa",
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.dunya": "the word «الدنيا» is inside the human translation (Nasr) of 7:143 quoted verbatim, which does not render it"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:143",
+     "sura": 7,
+     "aya": 143,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "mas olha para a Montanha; se permanecer em seu lugar",
+     "ar": "وَلَٰكِنِ انظُرْ إِلَى الْجَبَلِ فَإِنِ اسْتَقَرَّ مَكَانَهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "7:143",
+     "sura": 7,
+     "aya": 143,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "ver-Me-ás.\" E, quando seu Senhor se mostrou à Montanha, fê-la em pó",
+     "ar": "فَسَوْفَ تَرَانِي ۚ فَلَمَّا تَجَلَّىٰ رَبُّهُ لِلْجَبَلِ جَعَلَهُ دَكًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:144",
+   "ar": "قال الله يا موسى: إني اخترتك على الناس برسالاتي إلى خلقي الذين أرسلتك إليهم وبكلامي إياك مِن غير وساطة، فخذ ما أعطيتك مِن أمري ونهيي، وتمسَّك به، واعمل به، وكن من الشاكرين لله تعالى على ما آتاك من رسالته، وخصَّك بكلامه.",
+   "sentences": [
+    "Disse Allah: ó Moisés, escolhi-te entre as pessoas para as Minhas mensagens à Minha criação, àqueles a quem te enviei, e para a Minha fala contigo sem intermediário; então toma o que te dei da Minha ordem e da Minha proibição, e agarra-te a isso e age segundo isso, e sê dos agradecidos a Allah, o Altíssimo, pelo que te concedeu da Sua mensagem e pelo que te distinguiu com a Sua fala."
+   ],
+   "text": "Disse Allah: ó Moisés, escolhi-te entre as pessoas para as Minhas mensagens à Minha criação, àqueles a quem te enviei, e para a Minha fala contigo sem intermediário; então toma o que te dei da Minha ordem e da Minha proibição, e agarra-te a isso e age segundo isso, e sê dos agradecidos a Allah, o Altíssimo, pelo que te concedeu da Sua mensagem e pelo que te distinguiu com a Sua fala.",
+   "backSentences": [
+    "Allah said: O Moses, I have chosen you above the people for My messages to My creation, those to whom I sent you, and for My speech with you without an intermediary; so take what I gave you of My command and My prohibition, and hold fast to it and act by it, and be among those who give thanks to Allah, the Most High, for what He gave you of His message and for distinguishing you with His speech."
+   ],
+   "backTranslation": "Allah said: O Moses, I have chosen you above the people for My messages to My creation, those to whom I sent you, and for My speech with you without an intermediary; so take what I gave you of My command and My prohibition, and hold fast to it and act by it, and be among those who give thanks to Allah, the Most High, for what He gave you of His message and for distinguishing you with His speech.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:145",
+   "ar": "وكتبنا لموسى في التوراة من كل ما يحتاج إليه في دينه من الأحكام، موعظة للازدجار والاعتبار وتفصيلا لتكاليف الحلال والحرام والأمر والنهي والقصص والعقائد والأخبار والمغيبات، قال الله له: فخذها بقوة، أي: خذ التوراة بجد واجتهاد، وأمر قومك يعملوا بما شرع الله فيها؛ فإن مَن أشرك منهم ومِن غيرهم فإني سأريه في الآخرة دار الفاسقين، وهي نار الله التي أعدَّها لأعدائه الخارجين عن طاعته.",
+   "sentences": [
+    "E Nós escrevemos para Moisés na Torá, de tudo de que precisa na sua religião de preceitos, uma exortação para a admoestação e para a lição, e uma exposição das obrigações do lícito e do ilícito, da ordem e da proibição, e das histórias, das crenças, das notícias e do invisível; Allah disse-lhe: toma-as com firmeza, isto é, toma a Torá com seriedade e empenho, e ordena ao teu povo que ponha em prática o que Allah legislou nela;",
+    "pois quem dentre eles e outros tiver cometido idolatria, Eu lhe farei ver na Outra Vida a morada dos perversos, e é o Fogo de Allah que Ele preparou para os Seus inimigos que saem da Sua obediência."
+   ],
+   "text": "E Nós escrevemos para Moisés na Torá, de tudo de que precisa na sua religião de preceitos, uma exortação para a admoestação e para a lição, e uma exposição das obrigações do lícito e do ilícito, da ordem e da proibição, e das histórias, das crenças, das notícias e do invisível; Allah disse-lhe: toma-as com firmeza, isto é, toma a Torá com seriedade e empenho, e ordena ao teu povo que ponha em prática o que Allah legislou nela; pois quem dentre eles e outros tiver cometido idolatria, Eu lhe farei ver na Outra Vida a morada dos perversos, e é o Fogo de Allah que Ele preparou para os Seus inimigos que saem da Sua obediência.",
+   "backSentences": [
+    "And We wrote for Moses in the Torah, of everything he needs in his religion of rulings, an exhortation for admonition and lesson and a detailing of the obligations of the lawful and the unlawful, of command and prohibition, and of stories, creeds, reports and the unseen; Allah said to him: take it with strength, that is, take the Torah with earnestness and effort, and order your people to act by what Allah legislated in it;",
+    "for whoever among them and others commits idolatry, I will make him see in the Other Life the abode of the wicked, and it is the Fire of Allah that He prepared for His enemies who depart from His obedience."
+   ],
+   "backTranslation": "And We wrote for Moses in the Torah, of everything he needs in his religion of rulings, an exhortation for admonition and lesson and a detailing of the obligations of the lawful and the unlawful, of command and prohibition, and of stories, creeds, reports and the unseen; Allah said to him: take it with strength, that is, take the Torah with earnestness and effort, and order your people to act by what Allah legislated in it; for whoever among them and others commits idolatry, I will make him see in the Other Life the abode of the wicked, and it is the Fire of Allah that He prepared for His enemies who depart from His obedience.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:146",
+   "ar": "سأصرف عن فَهْم الحجج والأدلة الدالة على عظمتي وشريعتي وأحكامي قلوب المتكبرين عن طاعتي، والمتكبرين على الناس بغير الحق، فلا يتبعون نبيًا ولا يصغون إليه لتكبرهم، وإنْ يَرَ هؤلاء المتكبرون عن الإيمان كل آية لا يؤمنوا بها لإعراضهم ومحادَّتهم لله ورسوله، وإن يروا طريق الصلاح لا يتخذوه طريقًا، وإن يروا طريق الضلال، أي الكفر يتخذوه طريقًا ودينًا؛ وذلك بسبب تكذيبهم بآيات الله وغفلتهم عن النظر فيها والتفكر في دلالاتها.",
+   "sentences": [
+    "Desviarei da compreensão das provas e dos indícios que apontam para a Minha grandeza, a Minha lei e os Meus preceitos os corações dos que se ensoberbecem diante da obediência a Mim, e dos que se ensoberbecem sobre as pessoas sem razão, de modo que não seguem um profeta nem o escutam, por causa da sua soberba; e se esses soberbos que rejeitam a fé virem todo sinal, não crerão nele, pela sua rejeição e hostilidade a Allah e ao Seu Mensageiro; e se virem o caminho da retidão, não o tomarão por caminho; e se virem o caminho do descaminho, isto é, a descrença, tomá-lo-ão por caminho e religião;",
+    "e isso por causa do seu desmentido dos sinais de Allah e da sua desatenção quanto a examiná-los e meditar sobre o que indicam."
+   ],
+   "text": "Desviarei da compreensão das provas e dos indícios que apontam para a Minha grandeza, a Minha lei e os Meus preceitos os corações dos que se ensoberbecem diante da obediência a Mim, e dos que se ensoberbecem sobre as pessoas sem razão, de modo que não seguem um profeta nem o escutam, por causa da sua soberba; e se esses soberbos que rejeitam a fé virem todo sinal, não crerão nele, pela sua rejeição e hostilidade a Allah e ao Seu Mensageiro; e se virem o caminho da retidão, não o tomarão por caminho; e se virem o caminho do descaminho, isto é, a descrença, tomá-lo-ão por caminho e religião; e isso por causa do seu desmentido dos sinais de Allah e da sua desatenção quanto a examiná-los e meditar sobre o que indicam.",
+   "backSentences": [
+    "I will turn away from understanding the proofs and indications pointing to My greatness, My law and My rulings the hearts of those who are arrogant toward obedience to Me, and those who are arrogant over people without right, so that they follow no prophet nor listen to him, because of their arrogance; and if these arrogant ones who reject faith see every sign, they will not believe in it, because of their rejection and hostility to Allah and His Messenger; and if they see the path of rectitude, they will not take it as a path; and if they see the path of error, that is, disbelief, they will take it as a path and a religion;",
+    "and that is because of their denial of the signs of Allah and their heedlessness in examining them and reflecting on what they indicate."
+   ],
+   "backTranslation": "I will turn away from understanding the proofs and indications pointing to My greatness, My law and My rulings the hearts of those who are arrogant toward obedience to Me, and those who are arrogant over people without right, so that they follow no prophet nor listen to him, because of their arrogance; and if these arrogant ones who reject faith see every sign, they will not believe in it, because of their rejection and hostility to Allah and His Messenger; and if they see the path of rectitude, they will not take it as a path; and if they see the path of error, that is, disbelief, they will take it as a path and a religion; and that is because of their denial of the signs of Allah and their heedlessness in examining them and reflecting on what they indicate.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:147",
+   "ar": "والذين كذَّبوا بآيات الله وحججه وبلقاء الله في الآخرة حبطت أعمالهم؛ بسبب فَقْدِ شرطها، وهو الإيمان بالله والتصديق بجزائه، ما يجزون في الآخرة إلا جزاء ما كانوا يعملونه في الدنيا من الكفر والمعاصي، وهو الخلود في النار.",
+   "sentences": [
+    "E os que desmentiram os sinais de Allah e as Suas provas e o encontro com Allah na Outra Vida, as suas obras ficaram sem valor;",
+    "por causa da falta da sua condição, que é a fé em Allah e a aceitação da Sua retribuição; só serão retribuídos na Outra Vida com a retribuição do que faziam neste mundo de descrença e desobediências, e é a permanência eterna no Fogo."
+   ],
+   "text": "E os que desmentiram os sinais de Allah e as Suas provas e o encontro com Allah na Outra Vida, as suas obras ficaram sem valor; por causa da falta da sua condição, que é a fé em Allah e a aceitação da Sua retribuição; só serão retribuídos na Outra Vida com a retribuição do que faziam neste mundo de descrença e desobediências, e é a permanência eterna no Fogo.",
+   "backSentences": [
+    "And those who denied the signs of Allah and His proofs and the meeting with Allah in the Other Life, their deeds have become void;",
+    "because of the loss of their condition, which is faith in Allah and acceptance of His recompense; they will only be recompensed in the Other Life with the recompense of what they did in this world of disbelief and disobedience, and that is eternal stay in the Fire."
+   ],
+   "backTranslation": "And those who denied the signs of Allah and His proofs and the meeting with Allah in the Other Life, their deeds have become void; because of the loss of their condition, which is faith in Allah and acceptance of His recompense; they will only be recompensed in the Other Life with the recompense of what they did in this world of disbelief and disobedience, and that is eternal stay in the Fire.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:148",
+   "ar": "واتخذ قوم موسى من بعد ما فارقهم ماضيًا لمناجاة ربه معبودًا مِن ذهبهم عِجلا جسدًا بلا روح، له صوت، ألم يعلموا أنه لا يكلمهم، ولا يرشدهم إلى خير؟ أَقْدَمُوا على ما أقدموا عليه من هذا الأمر الشنيع، وكانوا ظالمين لأنفسهم واضعين الشيء في غير موضعه.",
+   "sentences": [
+    "E o povo de Moisés tomou, depois de ele os ter deixado para ir à conversa com o seu Senhor, como adorado, do seu ouro, um bezerro, corpo sem alma, que tinha voz; não souberam que ele não lhes fala nem os guia a bem algum?",
+    "Lançaram-se ao que se lançaram deste assunto abominável, e foram injustos consigo mesmos, pondo a coisa fora do seu lugar."
+   ],
+   "text": "E o povo de Moisés tomou, depois de ele os ter deixado para ir à conversa com o seu Senhor, como adorado, do seu ouro, um bezerro, corpo sem alma, que tinha voz; não souberam que ele não lhes fala nem os guia a bem algum? Lançaram-se ao que se lançaram deste assunto abominável, e foram injustos consigo mesmos, pondo a coisa fora do seu lugar.",
+   "backSentences": [
+    "And the people of Moses took, after he left them to go to converse with his Lord, as an object of worship, from their gold, a calf, a body without a soul, that had a voice; did they not know that it does not speak to them nor guide them to any good?",
+    "They rushed into what they rushed into of this abominable matter, and they were unjust to themselves, putting the thing in other than its place."
+   ],
+   "backTranslation": "And the people of Moses took, after he left them to go to converse with his Lord, as an object of worship, from their gold, a calf, a body without a soul, that had a voice; did they not know that it does not speak to them nor guide them to any good? They rushed into what they rushed into of this abominable matter, and they were unjust to themselves, putting the thing in other than its place.",
+   "glossaryTerms": [
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:149",
+   "ar": "ولما ندم الذين عبدوا العجل مِن دون الله عند رجوع موسى إليهم، ورأوا أنهم قد ضلُّوا عن قصد السبيل، وذهبوا عن دين الله، أخذوا في الإقرار بالعبودية والاستغفار، فقالوا: لئن لم يرحمنا ربنا بقَبول توبتنا، ويستر بها ذنوبنا، لنكونن من الهالكين الذين ذهبت أعمالهم.",
+   "sentences": [
+    "E quando se arrependeram os que adoraram o bezerro em vez de Allah, quando Moisés voltou a eles, e viram que se haviam desviado do rumo do caminho e saído da religião de Allah, passaram a reconhecer a servidão e a pedir perdão, e disseram: se o nosso Senhor não tiver misericórdia de nós aceitando o nosso arrependimento e com ele encobrindo os nossos pecados, seremos dos destruídos, cujas obras se perderam."
+   ],
+   "text": "E quando se arrependeram os que adoraram o bezerro em vez de Allah, quando Moisés voltou a eles, e viram que se haviam desviado do rumo do caminho e saído da religião de Allah, passaram a reconhecer a servidão e a pedir perdão, e disseram: se o nosso Senhor não tiver misericórdia de nós aceitando o nosso arrependimento e com ele encobrindo os nossos pecados, seremos dos destruídos, cujas obras se perderam.",
+   "backSentences": [
+    "And when those who worshipped the calf instead of Allah repented, upon Moses returning to them, and saw that they had gone astray from the right course of the path and departed from the religion of Allah, they began to acknowledge servitude and seek forgiveness, and they said: if our Lord does not have mercy on us by accepting our repentance and with it covering our sins, we will be among the destroyed, whose deeds are lost."
+   ],
+   "backTranslation": "And when those who worshipped the calf instead of Allah repented, upon Moses returning to them, and saw that they had gone astray from the right course of the path and departed from the religion of Allah, they began to acknowledge servitude and seek forgiveness, and they said: if our Lord does not have mercy on us by accepting our repentance and with it covering our sins, we will be among the destroyed, whose deeds are lost.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:150",
+   "ar": "ولما رجع موسى إلى قومه مِن بني إسرائيل غضبان حزينًا؛ لأن الله قد أخبره أنه قد فُتِن قومه، وأن السامريَّ قد أضلَّهم، قال موسى: بئس الخلافة التي خلفتموني مِن بعدي، أعجلتم أَمْر ربكم؟ أي: أستعجلتم مجيئي إليكم وهو مقدَّر من الله تعالى؟ وألقى موسى ألواح التوراة غضبا على قومه الذين عبدوا العجل، وغضبًا على أخيه هارون، وأمسك برأس أخيه يجره إليه، قال هارون مستعطفًا: يا ابن أمي: إن القوم استذلوني وعدُّوني ضعيفًا وقاربوا أن يقتلوني، فلا تَسرَّ الأعداء بما تفعل بي، ولا تجعلني في غضبك مع القوم الذين خالفوا أمرك وعبدوا العجل.",
+   "sentences": [
+    "E quando Moisés voltou ao seu povo, dos filhos de Israel, irado e entristecido;",
+    "porque Allah lhe informara que o seu povo fora tentado e que o Samaritano os desencaminhara, Moisés disse: execrável é a sucessão com que “me sucedestes, em minha ausência. Quisestes apressar a ordem de vosso Senhor” [7:150, tradução do significado, Nasr]?",
+    "isto é: apressastes a minha vinda a vós, quando ela foi decretada por Allah, o Altíssimo?",
+    "E Moisés lançou as tábuas da Torá, por ira contra o seu povo que adorou o bezerro e por ira contra o seu irmão Aarão, e agarrou a cabeça do seu irmão, puxando-o para si; Aarão disse, implorando clemência: ó filho da minha mãe, o povo humilhou-me e considerou-me fraco e esteve quase a matar-me; então não alegres os inimigos com o que fazes comigo, e não me ponhas, na tua ira, com o povo que contrariou a tua ordem e adorou o bezerro."
+   ],
+   "text": "E quando Moisés voltou ao seu povo, dos filhos de Israel, irado e entristecido; porque Allah lhe informara que o seu povo fora tentado e que o Samaritano os desencaminhara, Moisés disse: execrável é a sucessão com que “me sucedestes, em minha ausência. Quisestes apressar a ordem de vosso Senhor” [7:150, tradução do significado, Nasr]? isto é: apressastes a minha vinda a vós, quando ela foi decretada por Allah, o Altíssimo? E Moisés lançou as tábuas da Torá, por ira contra o seu povo que adorou o bezerro e por ira contra o seu irmão Aarão, e agarrou a cabeça do seu irmão, puxando-o para si; Aarão disse, implorando clemência: ó filho da minha mãe, o povo humilhou-me e considerou-me fraco e esteve quase a matar-me; então não alegres os inimigos com o que fazes comigo, e não me ponhas, na tua ira, com o povo que contrariou a tua ordem e adorou o bezerro.",
+   "backSentences": [
+    "And when Moses returned to his people, of the children of Israel, angry and grieved;",
+    "because Allah had informed him that his people had been tried and that the Samaritan had led them astray, Moses said: evil is the succession with which \"you succeeded me, in my absence. Did you wish to hasten the command of your Lord\"?",
+    "that is: did you hasten my coming to you, when it was decreed by Allah, the Most High?",
+    "And Moses threw down the tablets of the Torah, in anger at his people who worshipped the calf and in anger at his brother Aaron, and seized his brother by the head, pulling him to him; Aaron said, pleading for mercy: O son of my mother, the people humiliated me and considered me weak and were about to kill me; so do not make the enemies rejoice at what you do to me, and do not put me, in your anger, with the people who opposed your command and worshipped the calf."
+   ],
+   "backTranslation": "And when Moses returned to his people, of the children of Israel, angry and grieved; because Allah had informed him that his people had been tried and that the Samaritan had led them astray, Moses said: evil is the succession with which \"you succeeded me, in my absence. Did you wish to hasten the command of your Lord\"? that is: did you hasten my coming to you, when it was decreed by Allah, the Most High? And Moses threw down the tablets of the Torah, in anger at his people who worshipped the calf and in anger at his brother Aaron, and seized his brother by the head, pulling him to him; Aaron said, pleading for mercy: O son of my mother, the people humiliated me and considered me weak and were about to kill me; so do not make the enemies rejoice at what you do to me, and do not put me, in your anger, with the people who opposed your command and worshipped the calf.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:150",
+     "sura": 7,
+     "aya": 150,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "me sucedestes, em minha ausência. Quisestes apressar a ordem de vosso Senhor",
+     "ar": "خَلَفْتُمُونِي مِن بَعْدِي ۖ أَعَجِلْتُمْ أَمْرَ رَبِّكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:151",
+   "ar": "قال موسى لما تبين له عذر أخيه، وعلم أنه لم يُفَرِّط فيما كان عليه من أمر الله: ربِّ اغفر لي غضبي، واغفر لأخي ما سبق بينه وبين بني إسرائيل، وأدخلنا في رحمتك الواسعة، فإنك أرحم بنا من كل راحم.",
+   "sentences": [
+    "Disse Moisés, quando lhe ficou claro o desculpar do seu irmão e soube que ele não tinha descurado do que lhe cabia da ordem de Allah: Senhor, perdoa-me a minha ira, e perdoa ao meu irmão o que se passou entre ele e os filhos de Israel, e faze-nos entrar na Tua ampla misericórdia, pois Tu és mais misericordioso para connosco do que todo misericordioso."
+   ],
+   "text": "Disse Moisés, quando lhe ficou claro o desculpar do seu irmão e soube que ele não tinha descurado do que lhe cabia da ordem de Allah: Senhor, perdoa-me a minha ira, e perdoa ao meu irmão o que se passou entre ele e os filhos de Israel, e faze-nos entrar na Tua ampla misericórdia, pois Tu és mais misericordioso para connosco do que todo misericordioso.",
+   "backSentences": [
+    "Moses said, when his brother's excuse became clear to him and he knew that he had not been negligent in what he was charged with of the command of Allah: Lord, forgive me my anger, and forgive my brother what passed between him and the children of Israel, and make us enter into Your vast mercy, for You are more merciful to us than every merciful one."
+   ],
+   "backTranslation": "Moses said, when his brother's excuse became clear to him and he knew that he had not been negligent in what he was charged with of the command of Allah: Lord, forgive me my anger, and forgive my brother what passed between him and the children of Israel, and make us enter into Your vast mercy, for You are more merciful to us than every merciful one.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:152",
+   "ar": "إن الذين اتخذوا العجل إلهًا سينالهم غضب شديد مِن ربهم وهوان في الحياة الدنيا؛ بسبب كفرهم بربهم، وكما فعلنا بهؤلاء نفعل بالمفترين المبتدعين في دين الله، فكل صاحب بدعة ذليل.",
+   "sentences": [
+    "Por certo, os que tomaram o bezerro por deus, atingi-los-á uma ira severa do seu Senhor e humilhação na vida mundana;",
+    "por causa da sua descrença no seu Senhor; e assim como fizemos a estes, fazemos aos forjadores, os inovadores na religião de Allah, pois todo inovador é humilhado."
+   ],
+   "text": "Por certo, os que tomaram o bezerro por deus, atingi-los-á uma ira severa do seu Senhor e humilhação na vida mundana; por causa da sua descrença no seu Senhor; e assim como fizemos a estes, fazemos aos forjadores, os inovadores na religião de Allah, pois todo inovador é humilhado.",
+   "backSentences": [
+    "Indeed, those who took the calf as a god, a severe wrath from their Lord and humiliation in the worldly life will befall them;",
+    "because of their disbelief in their Lord; and as We did to these, We do to the forgers, the innovators in the religion of Allah, for every innovator is humiliated."
+   ],
+   "backTranslation": "Indeed, those who took the calf as a god, a severe wrath from their Lord and humiliation in the worldly life will befall them; because of their disbelief in their Lord; and as We did to these, We do to the forgers, the innovators in the religion of Allah, for every innovator is humiliated.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:153",
+   "ar": "والذين عملوا السيئات من الكفر والمعاصي، ثم رجعوا مِن بعد فعلها إلى الإيمان والعمل الصالح، إن ربك من بعد التوبة النصوح لغفور لأعمالهم غير فاضحهم بها، رحيم بهم وبكل مَن كان مثلهم من التائبين.",
+   "sentences": [
+    "E os que cometeram más ações, de descrença e desobediências, e depois voltaram, depois de as terem cometido, à fé e à boa ação, por certo, o teu Senhor, depois do arrependimento sincero, é Perdoador das suas obras, sem os expor por elas, Misericordiador para com eles e para com todos os que forem como eles dentre os que se arrependem."
+   ],
+   "text": "E os que cometeram más ações, de descrença e desobediências, e depois voltaram, depois de as terem cometido, à fé e à boa ação, por certo, o teu Senhor, depois do arrependimento sincero, é Perdoador das suas obras, sem os expor por elas, Misericordiador para com eles e para com todos os que forem como eles dentre os que se arrependem.",
+   "backSentences": [
+    "And those who committed evil deeds, of disbelief and disobedience, and then returned, after committing them, to faith and righteous action, indeed your Lord, after sincere repentance, is Forgiving of their deeds, without exposing them for them, Merciful to them and to everyone who is like them among those who repent."
+   ],
+   "backTranslation": "And those who committed evil deeds, of disbelief and disobedience, and then returned, after committing them, to faith and righteous action, indeed your Lord, after sincere repentance, is Forgiving of their deeds, without exposing them for them, Merciful to them and to everyone who is like them among those who repent.",
+   "glossaryTerms": [
+    "m.ghafur",
+    "m.iman",
+    "m.rabb",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:154",
+   "ar": "ولما سكن عن موسى غضبه أخذ الألواح بعد أن ألقاها على الأرض، وفيها بيان للحق ورحمة للذين يخافون الله، ويخشون عقابه.",
+   "sentences": [
+    "E quando se acalmou a ira de Moisés, tomou as tábuas depois de as ter lançado ao chão, e nelas há um esclarecimento da verdade e misericórdia para os que temem a Allah e receiam o Seu castigo."
+   ],
+   "text": "E quando se acalmou a ira de Moisés, tomou as tábuas depois de as ter lançado ao chão, e nelas há um esclarecimento da verdade e misericórdia para os que temem a Allah e receiam o Seu castigo.",
+   "backSentences": [
+    "And when the anger of Moses subsided, he took the tablets after having thrown them on the ground, and in them is a clarification of the truth and mercy for those who fear Allah and dread His punishment."
+   ],
+   "backTranslation": "And when the anger of Moses subsided, he took the tablets after having thrown them on the ground, and in them is a clarification of the truth and mercy for those who fear Allah and dread His punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:155",
+   "ar": "واختار موسى من قومه سبعين رجلا مِن خيارهم، وخرج بهم إلى طور \"سيناء\" للوقت والأجل الذي واعده الله أن يلقاه فيه بهم للتوبة مما كان من سفهاء بني إسرائيل من عبادة العجل، فلما أتوا ذلك المكان قالوا: لن نؤمن لك -يا موسى- حتى نرى الله جهرة فإنك قد كلَّمته فأرِنَاهُ، فأخذتهم الزلزلة الشديدة فماتوا، فقام موسى يتضرع إلى الله ويقول: رب ماذا أقول لبني إسرائيل إذا أتيتُهم، وقد أهلكتَ خيارهم؟ لو شئت أهلكتهم جميعًا من قبل هذا الحال وأنا معهم، فإن ذلك أخف عليَّ، أتهلكنا بما فعله سفهاء الأحلام منا؟ ما هذه الفعلة التي فعلها قومي من عبادتهم العجل إلا ابتلاءٌ واختبارٌ، تضلُّ بها مَن تشاء مِن خلقك، وتهدي بها من تشاء هدايته، أنت وليُّنا وناصرنا، فاغفر ذنوبنا، وارحمنا برحمتك، وأنت خير مَن صفح عن جُرْم، وستر عن ذنب.",
+   "sentences": [
+    "E Moisés escolheu do seu povo setenta homens, dos melhores deles, e saiu com eles para o monte Sinai para o tempo e o prazo que Allah combinara para o encontrar nele com eles, para o arrependimento do que fizeram os insensatos dos filhos de Israel ao adorarem o bezerro; e quando chegaram àquele lugar, disseram: “Não creremos em ti” [2:55, tradução do significado, Nasr] – ó Moisés – “até que vejamos Allah, declaradamente” [2:55, tradução do significado, Nasr], porque tu Lhe falaste, então mostra-No a nós; então apanhou-os o terremoto violento e morreram, e Moisés pôs-se a suplicar a Allah, dizendo: Senhor, que direi aos filhos de Israel quando for ter com eles, depois de teres aniquilado os melhores deles?",
+    "Se quisesses, tê-los-ias aniquilado a todos antes desta situação, e eu com eles, pois isso seria mais leve para mim; aniquilas-nos pelo que fizeram os insensatos de entendimento dentre nós?",
+    "Esta ação que o meu povo fez, de adorarem o bezerro, não é senão uma provação e um teste, com que descaminhas quem queres da Tua criação e guias com ela quem queres guiar; Tu és o nosso Protetor e Socorredor; então perdoa os nossos pecados e tem misericórdia de nós com a Tua misericórdia, e Tu és o melhor de quem perdoou uma falta e encobriu um pecado."
+   ],
+   "text": "E Moisés escolheu do seu povo setenta homens, dos melhores deles, e saiu com eles para o monte Sinai para o tempo e o prazo que Allah combinara para o encontrar nele com eles, para o arrependimento do que fizeram os insensatos dos filhos de Israel ao adorarem o bezerro; e quando chegaram àquele lugar, disseram: “Não creremos em ti” [2:55, tradução do significado, Nasr] – ó Moisés – “até que vejamos Allah, declaradamente” [2:55, tradução do significado, Nasr], porque tu Lhe falaste, então mostra-No a nós; então apanhou-os o terremoto violento e morreram, e Moisés pôs-se a suplicar a Allah, dizendo: Senhor, que direi aos filhos de Israel quando for ter com eles, depois de teres aniquilado os melhores deles? Se quisesses, tê-los-ias aniquilado a todos antes desta situação, e eu com eles, pois isso seria mais leve para mim; aniquilas-nos pelo que fizeram os insensatos de entendimento dentre nós? Esta ação que o meu povo fez, de adorarem o bezerro, não é senão uma provação e um teste, com que descaminhas quem queres da Tua criação e guias com ela quem queres guiar; Tu és o nosso Protetor e Socorredor; então perdoa os nossos pecados e tem misericórdia de nós com a Tua misericórdia, e Tu és o melhor de quem perdoou uma falta e encobriu um pecado.",
+   "backSentences": [
+    "And Moses chose from his people seventy men, of the best of them, and went out with them to Mount Sinai for the time and term that Allah had appointed to meet him there with them, for repentance from what the foolish ones of the children of Israel did in worshipping the calf; and when they came to that place, they said: \"We will not believe in you\" - O Moses - \"until we see Allah, openly\", because you spoke to Him, so show Him to us; so the violent earthquake seized them and they died, and Moses stood supplicating to Allah, saying: Lord, what shall I say to the children of Israel when I come to them, after You have destroyed the best of them?",
+    "If You had willed, You would have destroyed them all before this situation, and me with them, for that would be lighter for me; do You destroy us for what the foolish of mind among us did?",
+    "This deed that my people did, of worshipping the calf, is nothing but a trial and a test, with which You lead astray whom You will of Your creation and guide with it whom You will to guide; You are our Protector and Supporter; so forgive our sins, and have mercy on us with Your mercy, and You are the best of those who overlooked a crime and covered a sin."
+   ],
+   "backTranslation": "And Moses chose from his people seventy men, of the best of them, and went out with them to Mount Sinai for the time and term that Allah had appointed to meet him there with them, for repentance from what the foolish ones of the children of Israel did in worshipping the calf; and when they came to that place, they said: \"We will not believe in you\" - O Moses - \"until we see Allah, openly\", because you spoke to Him, so show Him to us; so the violent earthquake seized them and they died, and Moses stood supplicating to Allah, saying: Lord, what shall I say to the children of Israel when I come to them, after You have destroyed the best of them? If You had willed, You would have destroyed them all before this situation, and me with them, for that would be lighter for me; do You destroy us for what the foolish of mind among us did? This deed that my people did, of worshipping the calf, is nothing but a trial and a test, with which You lead astray whom You will of Your creation and guide with it whom You will to guide; You are our Protector and Supporter; so forgive our sins, and have mercy on us with Your mercy, and You are the best of those who overlooked a crime and covered a sin.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:55",
+     "sura": 2,
+     "aya": 55,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Não creremos em ti",
+     "ar": "لَن نُّؤْمِنَ لَكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:55",
+     "sura": 2,
+     "aya": 55,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "até que vejamos Allah, declaradamente",
+     "ar": "حَتَّىٰ نَرَى اللَّهَ جَهْرَةً",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:7:158",
    "ar": "قل -أيها الرسول- للناس كلهم: إني رسول الله إليكم جميعًا لا إلى بعضكم دون بعض، الذي له ملك السموات والأرض وما فيهما، لا ينبغي أن تكون الألوهية والعبادة إلا له جل ثناؤه، القادر على إيجاد الخلق وإفنائه وبعثه، فصدَّقوا بالله وأقرُّوا بوحدانيته، وصدَّقوا برسوله محمد صلى الله عليه وسلم النبي الأميِّ الذي يؤمن بالله وما أنزل إليه من ربه وما أنزل على النبيين من قبله، واتبعوا هذا الرسول، والتزموا العمل بما أمركم به من طاعة الله، رجاء أن توفقوا إلى الطريق المستقيم.",
    "sentences": [
@@ -16030,6 +16387,382 @@
     "m.rabb",
     "m.rasul",
     "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:162",
+   "ar": "فغيَّر الذين كفروا بالله منهم ما أمرهم الله به من القول، ودخلوا الباب يزحفون على أستاههم، وقالوا: حبة في شعرة، فأرسلنا عليهم عذابًا من السماء، أهلكناهم به؛ بسبب ظلمهم وعصيانهم.",
+   "sentences": [
+    "Então os que descreram em Allah dentre eles mudaram o que Allah lhes ordenara de dizer, e entraram pela porta \"يزحفون على أستاههم، وقالوا: حبة في شعرة\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268); então enviámos-lhes do céu um castigo com que os aniquilámos;",
+    "por causa da sua injustiça e da sua desobediência."
+   ],
+   "text": "Então os que descreram em Allah dentre eles mudaram o que Allah lhes ordenara de dizer, e entraram pela porta \"يزحفون على أستاههم، وقالوا: حبة في شعرة\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268); então enviámos-lhes do céu um castigo com que os aniquilámos; por causa da sua injustiça e da sua desobediência.",
+   "backSentences": [
+    "Then those among them who disbelieved in Allah changed what Allah had ordered them to say, and entered the door as the words of the Prophet give it; so We sent upon them a punishment from heaven with which We destroyed them;",
+    "because of their injustice and their disobedience."
+   ],
+   "backTranslation": "Then those among them who disbelieved in Allah changed what Allah had ordered them to say, and entered the door as the words of the Prophet give it; so We sent upon them a punishment from heaven with which We destroyed them; because of their injustice and their disobedience.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "يزحفون على أستاههم، وقالوا: حبة في شعرة",
+     "source": "HadeethEnc",
+     "hadith": "65268",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65268",
+     "ref": "HadeethEnc 65268 (متفق عليه, صحيح): the Prophet's words, as the Muyassar gives them"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:165",
+   "ar": "فلما تركت الطائفة التي اعتدت في يوم السبت ما ذُكِّرت به، واستمرت على غيِّها واعتدائها فيه، ولم تستجب لما وَعَظَتْها به الطائفة الواعظة، أنجى الله الذين ينهون عن معصيته، وأخذ الذين اعتدَوْا في يوم السبت بعذاب أليم شديد؛ بسبب مخالفتهم أمر الله وخروجهم عن طاعته.",
+   "sentences": [
+    "Então, quando o grupo que transgrediu no sábado abandonou o de que fora lembrado, e persistiu no seu desvio e na sua transgressão, e não atendeu ao que o grupo admoestador lhe pregou, Allah salvou os que proíbem a Sua desobediência, e apanhou os que transgrediram no sábado com um castigo doloroso e severo;",
+    "por causa da sua contrariedade à ordem de Allah e da sua saída da Sua obediência."
+   ],
+   "text": "Então, quando o grupo que transgrediu no sábado abandonou o de que fora lembrado, e persistiu no seu desvio e na sua transgressão, e não atendeu ao que o grupo admoestador lhe pregou, Allah salvou os que proíbem a Sua desobediência, e apanhou os que transgrediram no sábado com um castigo doloroso e severo; por causa da sua contrariedade à ordem de Allah e da sua saída da Sua obediência.",
+   "backSentences": [
+    "So when the group that transgressed on the Sabbath abandoned what it had been reminded of, and persisted in its error and transgression in it, and did not respond to what the admonishing group preached to it, Allah saved those who forbid disobedience to Him, and seized those who transgressed on the Sabbath with a painful and severe punishment;",
+    "because of their opposition to the command of Allah and their departure from His obedience."
+   ],
+   "backTranslation": "So when the group that transgressed on the Sabbath abandoned what it had been reminded of, and persisted in its error and transgression in it, and did not respond to what the admonishing group preached to it, Allah saved those who forbid disobedience to Him, and seized those who transgressed on the Sabbath with a painful and severe punishment; because of their opposition to the command of Allah and their departure from His obedience.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:166",
+   "ar": "فلما تمردت تلك الطائفة، وتجاوزت ما نهاها الله عنه من عدم الصيد في يوم السبت، قال لهم الله: كونوا قردة خاسئين مبعدين من كل خير، فكانوا كذلك.",
+   "sentences": [
+    "Então, quando esse grupo se rebelou e transgrediu o que Allah lhe proibira, de não caçar no sábado, Allah disse-lhes: sede símios repelidos, afastados de todo bem; e assim foram."
+   ],
+   "text": "Então, quando esse grupo se rebelou e transgrediu o que Allah lhe proibira, de não caçar no sábado, Allah disse-lhes: sede símios repelidos, afastados de todo bem; e assim foram.",
+   "backSentences": [
+    "Then, when that group rebelled and transgressed what Allah had forbidden it, of not hunting on the Sabbath, Allah said to them: be apes, repelled, kept away from all good; and so they were."
+   ],
+   "backTranslation": "Then, when that group rebelled and transgressed what Allah had forbidden it, of not hunting on the Sabbath, Allah said to them: be apes, repelled, kept away from all good; and so they were.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:168",
+   "ar": "وفرَّقنا بني إسرائيل في الأرض جماعات، منهم القائمون بحقوق الله وحقوق عباده، ومنهم المقصِّرون الظالمون لأنفسهم، واختبرنا هؤلاء بالرخاء في العيش والسَّعَة في الرزق، واختبرناهم أيضًا بالشدة في العيش والمصائب والرزايا؛ رجاء أن يرجعوا إلى طاعة ربهم ويتوبوا من معاصيه.",
+   "sentences": [
+    "E Nós dispersámos os filhos de Israel pela terra em grupos, dentre eles os que cumprem os direitos de Allah e os direitos dos Seus servos, e dentre eles os negligentes, injustos para consigo mesmos, e provámos estes com a prosperidade na vida e a amplitude no sustento, e provámo-los também com a dificuldade na vida e as calamidades e desgraças;",
+    "na esperança de que voltassem à obediência ao seu Senhor e se arrependessem das Suas desobediências."
+   ],
+   "text": "E Nós dispersámos os filhos de Israel pela terra em grupos, dentre eles os que cumprem os direitos de Allah e os direitos dos Seus servos, e dentre eles os negligentes, injustos para consigo mesmos, e provámos estes com a prosperidade na vida e a amplitude no sustento, e provámo-los também com a dificuldade na vida e as calamidades e desgraças; na esperança de que voltassem à obediência ao seu Senhor e se arrependessem das Suas desobediências.",
+   "backSentences": [
+    "And We dispersed the children of Israel on the earth in groups, among them those who fulfil the rights of Allah and the rights of His servants, and among them the negligent, unjust to themselves, and We tested these with prosperity in life and ease in provision, and We tested them also with hardship in life and calamities and misfortunes;",
+    "hoping that they would return to obedience to their Lord and repent of disobeying Him."
+   ],
+   "backTranslation": "And We dispersed the children of Israel on the earth in groups, among them those who fulfil the rights of Allah and the rights of His servants, and among them the negligent, unjust to themselves, and We tested these with prosperity in life and ease in provision, and We tested them also with hardship in life and calamities and misfortunes; hoping that they would return to obedience to their Lord and repent of disobeying Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:170",
+   "ar": "والذين يتمسَّكون بالكتاب، ويعملون بما فيه من العقائد والأحكام، ويحافظون على الصلاة بحدودها، ولا يضيعون أوقاتها، فإن الله يثيبهم على أعمالهم الصالحة، ولا يضيعها.",
+   "sentences": [
+    "E os que se agarram ao Livro e agem segundo o que há nele de credos e preceitos, e mantêm a oração nos seus limites, sem perder os seus tempos, Allah recompensa-os pelas suas boas obras e não as perde."
+   ],
+   "text": "E os que se agarram ao Livro e agem segundo o que há nele de credos e preceitos, e mantêm a oração nos seus limites, sem perder os seus tempos, Allah recompensa-os pelas suas boas obras e não as perde.",
+   "backSentences": [
+    "And those who hold fast to the Book and act by what is in it of creeds and rulings, and keep up the prayer within its limits, not losing its times, Allah rewards them for their righteous deeds and does not lose them."
+   ],
+   "backTranslation": "And those who hold fast to the Book and act by what is in it of creeds and rulings, and keep up the prayer within its limits, not losing its times, Allah rewards them for their righteous deeds and does not lose them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:171",
+   "ar": "واذكر -أيها الرسول- إذ رفعنا الجبل فوق بني إسرائيل كأنه سحابة تظلهم، وأيقنوا أنه واقع بهم إن لم يقبلوا أحكام التوراة، وقلنا لهم: خذوا ما آتيناكم بقوة، أي اعملوا بما أعطيناكم باجتهاد منكم، واذكروا ما في كتابنا من العهود والمواثيق التي أخذناها عليكم بالعمل بما فيه؛ كي تتقوا ربكم فتنجوا من عقابه.",
+   "sentences": [
+    "E menciona – ó Mensageiro – quando Nós erguemos o monte por cima dos filhos de Israel, como se fosse uma nuvem a sombreá-los, e tiveram a certeza de que cairia sobre eles se não aceitassem os preceitos da Torá, e lhes dissemos: tomai o que vos concedemos com firmeza, isto é, agi com o que vos demos com empenho da vossa parte, e lembrai-vos do que há no Nosso Livro dos compromissos e pactos que tomámos de vós de agirdes com o que nele há;",
+    "para que sejais tementes ao vosso Senhor e assim vos salveis do Seu castigo."
+   ],
+   "text": "E menciona – ó Mensageiro – quando Nós erguemos o monte por cima dos filhos de Israel, como se fosse uma nuvem a sombreá-los, e tiveram a certeza de que cairia sobre eles se não aceitassem os preceitos da Torá, e lhes dissemos: tomai o que vos concedemos com firmeza, isto é, agi com o que vos demos com empenho da vossa parte, e lembrai-vos do que há no Nosso Livro dos compromissos e pactos que tomámos de vós de agirdes com o que nele há; para que sejais tementes ao vosso Senhor e assim vos salveis do Seu castigo.",
+   "backSentences": [
+    "And mention - O Messenger - when We raised the mountain above the children of Israel, as if it were a cloud shading them, and they were certain it would fall on them if they did not accept the rulings of the Torah, and We said to them: take what We gave you with strength, that is, act by what We gave you with effort on your part, and remember what is in Our Book of the commitments and covenants We took from you to act by what is in it;",
+    "so that you fear your Lord and are thus saved from His punishment."
+   ],
+   "backTranslation": "And mention - O Messenger - when We raised the mountain above the children of Israel, as if it were a cloud shading them, and they were certain it would fall on them if they did not accept the rulings of the Torah, and We said to them: take what We gave you with strength, that is, act by what We gave you with effort on your part, and remember what is in Our Book of the commitments and covenants We took from you to act by what is in it; so that you fear your Lord and are thus saved from His punishment.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:173",
+   "ar": "أو لئلا تقولوا: إنما أشرك آباؤنا من قبلنا ونقضوا العهد، فاقتدينا بهم من بعدهم، أفتعذبنا بما فعل الذين أبطلوا أعمالهم بجعلهم مع الله شريكا في العبادة؟",
+   "sentences": [
+    "Ou para não dizerdes: apenas os nossos pais cometeram idolatria antes de nós e quebraram o pacto, e nós seguimo-los depois deles; castigas-nos, pois, pelo que fizeram os que anularam as suas obras ao atribuírem a Allah um associado na adoração?"
+   ],
+   "text": "Ou para não dizerdes: apenas os nossos pais cometeram idolatria antes de nós e quebraram o pacto, e nós seguimo-los depois deles; castigas-nos, pois, pelo que fizeram os que anularam as suas obras ao atribuírem a Allah um associado na adoração?",
+   "backSentences": [
+    "Or lest you say: only our fathers committed idolatry before us and broke the covenant, and we followed them after them; will You then punish us for what was done by those who nullified their deeds by making a partner with Allah in worship?"
+   ],
+   "backTranslation": "Or lest you say: only our fathers committed idolatry before us and broke the covenant, and we followed them after them; will You then punish us for what was done by those who nullified their deeds by making a partner with Allah in worship?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:174",
+   "ar": "وكما فَصَّلْنا الآيات، وبيَّنَّا فيها ما فعلناه بالأمم السابقة، كذلك نفصِّل الآيات ونبيِّنها لقومك أيها الرسول؛ رجاء أن يرجعوا عن شركهم، وينيبوا إلى ربهم.",
+   "sentences": [
+    "E assim como detalhámos os sinais e esclarecemos neles o que fizemos às nações anteriores, assim detalhamos os sinais e esclarecemo-los ao teu povo, ó Mensageiro;",
+    "na esperança de que se afastem da sua idolatria e voltem ao seu Senhor."
+   ],
+   "text": "E assim como detalhámos os sinais e esclarecemos neles o que fizemos às nações anteriores, assim detalhamos os sinais e esclarecemo-los ao teu povo, ó Mensageiro; na esperança de que se afastem da sua idolatria e voltem ao seu Senhor.",
+   "backSentences": [
+    "And just as We detailed the signs and made clear in them what We did to the former nations, so We detail the signs and make them clear to your people, O Messenger;",
+    "hoping that they will turn away from their idolatry and return to their Lord."
+   ],
+   "backTranslation": "And just as We detailed the signs and made clear in them what We did to the former nations, so We detail the signs and make them clear to your people, O Messenger; hoping that they will turn away from their idolatry and return to their Lord.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:177",
+   "ar": "قَبُحَ مثلا مثلُ القوم الذين كذَّبوا بحجج الله وأدلته، فجحدوها، وأنفسهم كانوا يظلمونها؛ بسبب تكذيبهم بهذه الحجج والأدلة.",
+   "sentences": [
+    "Execrável como exemplo o exemplo do povo que desmentiu as provas de Allah e as Suas evidências, e as negou, e eram injustos para consigo mesmos;",
+    "por causa do seu desmentido destas provas e evidências."
+   ],
+   "text": "Execrável como exemplo o exemplo do povo que desmentiu as provas de Allah e as Suas evidências, e as negou, e eram injustos para consigo mesmos; por causa do seu desmentido destas provas e evidências.",
+   "backSentences": [
+    "Evil as an example is the example of the people who denied the proofs of Allah and His evidences, and rejected them, and they were wronging themselves;",
+    "because of their denial of these proofs and evidences."
+   ],
+   "backTranslation": "Evil as an example is the example of the people who denied the proofs of Allah and His evidences, and rejected them, and they were wronging themselves; because of their denial of these proofs and evidences.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:178",
+   "ar": "من يوفقه الله للإيمان به وطاعته فهو الموفَّق، ومن يخذله فلم يوفقه فهو الخاسر الهالك، فالهداية والإضلال من الله وحده.",
+   "sentences": [
+    "Quem Allah conduz ao êxito na fé nele e na obediência a Ele é o bem-sucedido, e quem Ele abandona, sem lhe conceder êxito, é o perdedor, o aniquilado; assim, a orientação e o descaminho são somente de Allah."
+   ],
+   "text": "Quem Allah conduz ao êxito na fé nele e na obediência a Ele é o bem-sucedido, e quem Ele abandona, sem lhe conceder êxito, é o perdedor, o aniquilado; assim, a orientação e o descaminho são somente de Allah.",
+   "backSentences": [
+    "Whom Allah grants success in faith in Him and obedience to Him is the one granted success, and whom He abandons, without granting him success, is the loser, the destroyed; thus guidance and misguidance are from Allah alone."
+   ],
+   "backTranslation": "Whom Allah grants success in faith in Him and obedience to Him is the one granted success, and whom He abandons, without granting him success, is the loser, the destroyed; thus guidance and misguidance are from Allah alone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:180",
+   "ar": "ولله سبحانه وتعالى الأسماء الحسنى، الدالة على كمال عظمته، وكل أسمائه حسن، فاطلبوا منه بأسمائه ما تريدون، واتركوا الذين يُغيِّرون في أسمائه بالزيادة أو النقصان أو التحريف، كأن يُسمَّى بها من لا يستحقها، كتسمية المشركين بها آلهتهم، أو أن يجعل لها معنى لم يُردْه الله ولا رسوله، فسوف يجزون جزاء أعمالهم السيئة التي كانوا يعملونها في الدنيا من الكفر بالله، والإلحاد في أسمائه وتكذيب رسوله.",
+   "sentences": [
+    "E a Allah, glorificado e exaltado seja, pertencem os mais belos nomes, que indicam a perfeição da Sua grandeza, e todos os Seus nomes são belos; então pedi-Lhe pelos Seus nomes o que quereis, e deixai os que alteram os Seus nomes, por acréscimo, diminuição ou deturpação, como dar esses nomes a quem não os merece, como os idólatras que os deram aos seus deuses, ou atribuir-lhes um significado que Allah e o Seu Mensageiro não quiseram; em breve serão retribuídos com a retribuição das suas más obras que faziam neste mundo, de descrença em Allah, de ateísmo nos Seus nomes e de desmentido do Seu Mensageiro."
+   ],
+   "text": "E a Allah, glorificado e exaltado seja, pertencem os mais belos nomes, que indicam a perfeição da Sua grandeza, e todos os Seus nomes são belos; então pedi-Lhe pelos Seus nomes o que quereis, e deixai os que alteram os Seus nomes, por acréscimo, diminuição ou deturpação, como dar esses nomes a quem não os merece, como os idólatras que os deram aos seus deuses, ou atribuir-lhes um significado que Allah e o Seu Mensageiro não quiseram; em breve serão retribuídos com a retribuição das suas más obras que faziam neste mundo, de descrença em Allah, de ateísmo nos Seus nomes e de desmentido do Seu Mensageiro.",
+   "backSentences": [
+    "And to Allah, glorified and exalted be He, belong the most beautiful names, which indicate the perfection of His greatness, and all His names are beautiful; so ask Him by His names for what you want, and leave those who alter His names, by addition, subtraction or distortion, such as giving these names to one who does not deserve them, like the idolaters who gave them to their gods, or attributing to them a meaning that Allah and His Messenger did not intend; soon they will be recompensed with the recompense of their evil deeds that they did in this world, of disbelief in Allah, of deviation in His names and of denying His Messenger."
+   ],
+   "backTranslation": "And to Allah, glorified and exalted be He, belong the most beautiful names, which indicate the perfection of His greatness, and all His names are beautiful; so ask Him by His names for what you want, and leave those who alter His names, by addition, subtraction or distortion, such as giving these names to one who does not deserve them, like the idolaters who gave them to their gods, or attributing to them a meaning that Allah and His Messenger did not intend; soon they will be recompensed with the recompense of their evil deeds that they did in this world, of disbelief in Allah, of deviation in His names and of denying His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:182",
+   "ar": "والذين كذَّبوا بآياتنا، فجحدوها، ولم يتذكروا بها، سنفتح لهم أبواب الرزق ووجوه المعاش في الدنيا، استدراجًا لهم حتى يغتروا بما هم فيه ويعتقدوا أنهم على شيء، ثم نعاقبهم على غِرَّة من حيث لا يعلمون. وهذه عقوبة من الله على التكذيب بحجج الله وآياته.",
+   "sentences": [
+    "E os que desmentiram os Nossos sinais, e os negaram, e não se lembraram por eles, abrir-lhes-emos as portas do sustento e os meios de vida neste mundo, como atração gradual, para que se iludam com o que estão e creiam estar em algo, e depois castigá-los-emos de surpresa, por onde não sabem.",
+    "E este é um castigo de Allah pelo desmentido das provas de Allah e dos Seus sinais."
+   ],
+   "text": "E os que desmentiram os Nossos sinais, e os negaram, e não se lembraram por eles, abrir-lhes-emos as portas do sustento e os meios de vida neste mundo, como atração gradual, para que se iludam com o que estão e creiam estar em algo, e depois castigá-los-emos de surpresa, por onde não sabem. E este é um castigo de Allah pelo desmentido das provas de Allah e dos Seus sinais.",
+   "backSentences": [
+    "And those who denied Our signs, and rejected them, and did not remember through them, We will open for them the doors of provision and the means of livelihood in this world, as a gradual drawing-in, so that they be deluded by what they are in and believe they are on something, and then We will punish them by surprise, from where they do not know.",
+    "And this is a punishment from Allah for denying the proofs of Allah and His signs."
+   ],
+   "backTranslation": "And those who denied Our signs, and rejected them, and did not remember through them, We will open for them the doors of provision and the means of livelihood in this world, as a gradual drawing-in, so that they be deluded by what they are in and believe they are on something, and then We will punish them by surprise, from where they do not know. And this is a punishment from Allah for denying the proofs of Allah and His signs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:183",
+   "ar": "وأمهل هؤلاء الذين كذبوا بآياتنا حتى يظنوا أنهم لا يعاقبون، فيزدادوا كفرًا وطغيانًا، وبذلك يتضاعف لهم العذاب. إن كيدي متين، أي: قوي شديد لا يُدْفع بقوة ولا بحيلة.",
+   "sentences": [
+    "E concedo dilação a estes que desmentiram os Nossos sinais, para que pensem que não serão castigados, e assim aumentem em descrença e tirania, e com isso se lhes multiplique o castigo.",
+    "Por certo, a Minha insídia é fortíssima, isto é, forte e severa, que não se repele com força nem com artimanha."
+   ],
+   "text": "E concedo dilação a estes que desmentiram os Nossos sinais, para que pensem que não serão castigados, e assim aumentem em descrença e tirania, e com isso se lhes multiplique o castigo. Por certo, a Minha insídia é fortíssima, isto é, forte e severa, que não se repele com força nem com artimanha.",
+   "backSentences": [
+    "And I grant respite to these who denied Our signs, so that they think they will not be punished, and thus increase in disbelief and tyranny, and with that the punishment is multiplied for them.",
+    "Indeed, My plan is most firm, that is, strong and severe, not repelled by force or by any scheme."
+   ],
+   "backTranslation": "And I grant respite to these who denied Our signs, so that they think they will not be punished, and thus increase in disbelief and tyranny, and with that the punishment is multiplied for them. Indeed, My plan is most firm, that is, strong and severe, not repelled by force or by any scheme.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:186",
+   "ar": "مَن يضلله الله عن طريق الرشاد فلا هادي له، ويتركُهم في كفرهم يتحيرون ويترددون.",
+   "sentences": [
+    "Quem Allah descaminha do caminho da retidão não tem guia, e deixa-os na sua descrença, perplexos e hesitantes."
+   ],
+   "text": "Quem Allah descaminha do caminho da retidão não tem guia, e deixa-os na sua descrença, perplexos e hesitantes.",
+   "backSentences": [
+    "Whom Allah leads astray from the path of rectitude has no guide, and He leaves them in their disbelief, perplexed and hesitant."
+   ],
+   "backTranslation": "Whom Allah leads astray from the path of rectitude has no guide, and He leaves them in their disbelief, perplexed and hesitant.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:188",
+   "ar": "قل -أيها الرسول-: لا أقدرُ على جَلْبِ خير لنفسي ولا دفع شر يحل بها إلا ما شاء الله، ولو كنت أعلم الغيب لفعلت الأسباب التي أعلم أنها تكثِّر لي المصالح والمنافع، ولاتَّقيتُ ما يكون من الشر قبل أن يقع، ما أنا إلا رسول الله أرسلني إليكم، أخوِّف من عقابه، وأبشر بثوابه قومًا يصدقون بأني رسول الله، ويعملون بشرعه.",
+   "sentences": [
+    "Dize – ó Mensageiro –: não consigo trazer bem para mim nem repelir o mal que me atinja, “exceto o que Allah quer. E se soubesse do Invisível” [7:188, tradução do significado, Nasr] eu teria feito as causas que sei que me multiplicam os interesses e benefícios, e ter-me-ia precavido do mal que há antes de acontecer; não sou senão o Mensageiro de Allah, que vos enviou a mim, advirto do Seu castigo e anuncio a Sua recompensa a um povo que crê que sou o Mensageiro de Allah e age segundo a Sua lei."
+   ],
+   "text": "Dize – ó Mensageiro –: não consigo trazer bem para mim nem repelir o mal que me atinja, “exceto o que Allah quer. E se soubesse do Invisível” [7:188, tradução do significado, Nasr] eu teria feito as causas que sei que me multiplicam os interesses e benefícios, e ter-me-ia precavido do mal que há antes de acontecer; não sou senão o Mensageiro de Allah, que vos enviou a mim, advirto do Seu castigo e anuncio a Sua recompensa a um povo que crê que sou o Mensageiro de Allah e age segundo a Sua lei.",
+   "backSentences": [
+    "Say - O Messenger -: I am not able to bring good for myself nor repel harm that befalls me, \"except what Allah wills. And if I had knowledge of the unseen\" I would have done the causes that I know multiply for me the interests and benefits, and I would have guarded against the evil that is before it happens; I am only the Messenger of Allah, who sent me to you, I warn of His punishment and give glad tidings of His reward to a people who believe that I am the Messenger of Allah and act by His law."
+   ],
+   "backTranslation": "Say - O Messenger -: I am not able to bring good for myself nor repel harm that befalls me, \"except what Allah wills. And if I had knowledge of the unseen\" I would have done the causes that I know multiply for me the interests and benefits, and I would have guarded against the evil that is before it happens; I am only the Messenger of Allah, who sent me to you, I warn of His punishment and give glad tidings of His reward to a people who believe that I am the Messenger of Allah and act by His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:188",
+     "sura": 7,
+     "aya": 188,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "exceto o que Allah quer. E se soubesse do Invisível",
+     "ar": "إِلَّا مَا شَاءَ اللَّهُ ۚ وَلَوْ كُنتُ أَعْلَمُ الْغَيْبَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:192",
+   "ar": "ولا تستطيع أن تنصر عابديها أو تدفع عن نفسها سوءًا، فإذا كانت لا تخلق شيئًا، بل هي مخلوقة، ولا تستطيع أن تدفع المكروه عمن يعبدها، ولا عن نفسها، فكيف تُتَّخذ مع الله آلهة؟ إنْ هذا إلا أظلم الظلم وأسفه السَّفَه.",
+   "sentences": [
+    "E não pode socorrer os que a adoram nem repelir de si mesma um mal; então, se não cria coisa alguma, antes é criada, e não pode repelir o desagradável de quem a adora nem de si mesma, como se tomam com Allah deuses?",
+    "Isto não é senão a mais injusta das injustiças e a mais insensata das insensatezes."
+   ],
+   "text": "E não pode socorrer os que a adoram nem repelir de si mesma um mal; então, se não cria coisa alguma, antes é criada, e não pode repelir o desagradável de quem a adora nem de si mesma, como se tomam com Allah deuses? Isto não é senão a mais injusta das injustiças e a mais insensata das insensatezes.",
+   "backSentences": [
+    "And it cannot help its worshippers or repel any harm from itself; so if it creates nothing, rather it is created, and cannot repel the unpleasant from whoever worships it nor from itself, how are gods taken alongside Allah?",
+    "This is nothing but the most unjust of injustices and the most foolish of follies."
+   ],
+   "backTranslation": "And it cannot help its worshippers or repel any harm from itself; so if it creates nothing, rather it is created, and cannot repel the unpleasant from whoever worships it nor from itself, how are gods taken alongside Allah? This is nothing but the most unjust of injustices and the most foolish of follies.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:194",
+   "ar": "إن الذين تعبدون من غير الله -أيها المشركون- هم مملوكون لربهم كما أنكم مملوكون لربكم، فإن كنتم كما تزعمون صادقين في أنها تستحق من العبادة شيئًا فادعوهم فليستجيبوا لكم، فإن استجابوا لكم وحصَّلوا مطلوبكم، وإلا تبين أنكم كاذبون مفترون على الله أعظم الفرية.",
+   "sentences": [
+    "Por certo, os que adorais em vez de Allah – ó idólatras – pertencem ao seu Senhor, como vós pertenceis ao vosso Senhor; então, se sois, como alegais, veracíssimos em que merecem algo da adoração, invocai-os para que vos atendam; se vos atenderem e vos derem o que buscais, é assim; e se não, ficará claro que sois mentirosos, forjadores contra Allah da maior calúnia."
+   ],
+   "text": "Por certo, os que adorais em vez de Allah – ó idólatras – pertencem ao seu Senhor, como vós pertenceis ao vosso Senhor; então, se sois, como alegais, veracíssimos em que merecem algo da adoração, invocai-os para que vos atendam; se vos atenderem e vos derem o que buscais, é assim; e se não, ficará claro que sois mentirosos, forjadores contra Allah da maior calúnia.",
+   "backSentences": [
+    "Indeed, those whom you worship instead of Allah - O idolaters - belong to their Lord as you belong to your Lord; so if you are, as you claim, truthful that they deserve something of worship, call upon them so that they respond to you; if they respond to you and give you what you seek, so be it; and if not, it will become clear that you are liars, forgers against Allah of the greatest slander."
+   ],
+   "backTranslation": "Indeed, those whom you worship instead of Allah - O idolaters - belong to their Lord as you belong to your Lord; so if you are, as you claim, truthful that they deserve something of worship, call upon them so that they respond to you; if they respond to you and give you what you seek, so be it; and if not, it will become clear that you are liars, forgers against Allah of the greatest slander.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rabb"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
