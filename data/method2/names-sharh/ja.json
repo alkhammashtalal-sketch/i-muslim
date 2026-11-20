@@ -16061,12 +16061,17 @@
      "url": "https://shamela.ws/book/10090/91#p7",
      "tr": "御方は御自身によって満ち足りておられる、アル・ガニイです。あらゆる面とあらゆる観点において、御方の完全さと属性の完全さゆえに、完全で絶対的な充足をお持ちです。",
      "quotes": [],
-     "back": "He is self-sufficient in Himself, al-Ghani, who has complete, absolute sufficiency in every respect and consideration, because of His perfection and the perfection of His attributes.",
+     "back": "He is Al-Ghaniyy, self-sufficient in Himself, who has complete, absolute self-sufficiency in every respect and consideration, because of His perfection and the perfection of His attributes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "He is self-sufficient in Himself, al-Ghani, who has complete, absolute sufficiency in every respect and consideration, because of His perfection and the perfection of His attributes.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-51.meaning.1",
@@ -16080,12 +16085,17 @@
      "url": "https://shamela.ws/book/10090/92#p1",
      "tr": "御方の充足は御方の本質に伴うものだからです。御方は、創造主、全能者、糧を与える御方、善を施す御方でしかあり得ないのと同じく、いかなる面においても誰をも必要とされません。",
      "quotes": [],
-     "back": "Because His sufficiency follows from His essence; just as He can only be creator, powerful, provider and benefactor, He needs no one in any respect.",
+     "back": "For His self-sufficiency belongs to His essence; just as He can only be Creator, All-Powerful, Provider and Benefactor, He needs no one in any way.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Because His sufficiency follows from His essence; just as He can only be creator, powerful, provider and benefactor, He needs no one in any respect.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-51.meaning.2",
@@ -16107,12 +16117,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: the One who has complete sufficiency in every respect, so He does not need what His creation needs and is not in want of anything that creation is in want of.",
+     "back": "«Allah is the Self-Sufficient, the Praiseworthy», that is, the One who has complete self-sufficiency in every respect; He does not need what His creation needs, nor lack anything creatures lack.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "{1}, that is: the One who has complete sufficiency in every respect, so He does not need what His creation needs and is not in want of anything that creation is in want of.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-51.easy.0",
@@ -16135,12 +16150,17 @@
       "tr": "ゆえに、いかなる面においても誰をも必要とされません。",
       "quotes": []
      },
-     "back": "Al-Ghani needs no one in anything, and His sufficiency is complete in every respect.",
+     "back": "Al-Ghaniyy needs no one in anything, and His self-sufficiency is complete in every respect. Basis: so He needs no one in any way.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Ghani needs no one in anything, and His sufficiency is complete in every respect.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-51.easy.1",
@@ -16179,12 +16199,17 @@
        }
       ]
      },
-     "back": "And in His hand are {1}, and this world and the next.",
+     "back": "And in His hand are «the treasures of the heavens and the earth», and this world and the hereafter are in His hand. Basis: He is Al-Ghaniyy, in whose hand are «the treasures of the heavens and the earth», and the treasures of this world and the hereafter too.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And in His hand are {1}, and this world and the next.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-51.easy.2",
@@ -16196,7 +16221,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "そして、被造物のすべてに、彼らが求めたものを与えられたとしても、ハディースには次のようにあります：«それがわが王権から何も差し引きはしない»。",
+     "tr": "そして、被造物のすべてに、彼らが求めたものを与えられたとしても、ハディースにあるとおり、«それがわが王権から何も差し引きはしない»のです。",
      "quotes": [
       {
        "kind": "human",
@@ -16214,13 +16239,19 @@
       "tr": "そして彼らの各人に、その求めたものと、その望みが及んだものを与えられましたが、それは御方の王権から、塵一粒の重さほども減らしませんでした。",
       "quotes": []
      },
-     "back": "And even if He gave all creation what they asked, the hadith says: {1}.",
+     "back": "And if He gave all creatures what they asked, as the hadith says, «that would not diminish My dominion in anything». Basis: and He gave each of them what he asked and what his hopes reached, and it did not diminish His dominion by an atom's weight.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Hadith 4810 re-told in the third person (decision 158): the span is the sentence about the most reckless heart, «ما نقص ذلك من ملكي شيئًا»; Allah's «わが» stands inside the quote after a colon frame."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorNote": "Hadith 4810 re-told in the third person (decision 158): the span is the sentence about the most reckless heart, «ما نقص ذلك من ملكي شيئًا»; Allah's «わが» stands inside the quote after a colon frame.",
+     "translatorBack": "And even if He gave all creation what they asked, the hadith says: {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the frame «ハディースには次のようにあります：» broke the conditional sentence; set as «ハディースにあるとおり、«…»のです», which still marks 4810's «わが» as the hadith's (decision 152)"
+     }
     },
     {
      "id": "name-51.deep.1",
@@ -16234,12 +16265,17 @@
      "url": "https://shamela.ws/book/10090/92#p3",
      "tr": "御方の充足と寛大さの完全さのうちに、御方がしもべたちに御方に祈るよう命じられ、彼らの祈りに応えることと、彼らのすべての望みを叶えることを約束され、彼らが求めたものも、求めなかったものも、御方の恩寵から与えられることがあります。",
      "quotes": [],
-     "back": "Part of the perfection of His sufficiency and generosity is that He commands His servants to call upon Him, promises to answer their calls and to fulfil all their wishes, and gives them from His bounty what they asked and what they did not ask.",
+     "back": "Part of the perfection of His self-sufficiency and generosity is that He commands His servants to call on Him, promises to answer their calls and grant all they wish, and gives them of His bounty what they asked and what they did not ask.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Part of the perfection of His sufficiency and generosity is that He commands His servants to call upon Him, promises to answer their calls and to fulfil all their wishes, and gives them from His bounty what they asked and what they did not ask.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-51.deep.2",
@@ -16253,12 +16289,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya15.html",
      "tr": "しかし、彼らのうち、導きを授かった者は、宗教と現世のあらゆる事柄において、あらゆる状況で自らの貧しさを見つめ続け、御方にへりくだり、一瞬たりとも自分自身に任せきりにされないよう御方に願います。",
      "quotes": [],
-     "back": "But the one among them who is granted success keeps witnessing his own poverty in every state of his religious and worldly affairs, humbles himself before Him, and asks Him not to leave him to himself for the blink of an eye.",
+     "back": "But the one among them granted success is he who keeps seeing his need in every state of his religion and his world, humbles himself before Him, and asks Him not to leave him to himself for the blink of an eye.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "But the one among them who is granted success keeps witnessing his own poverty in every state of his religious and worldly affairs, humbles himself before Him, and asks Him not to leave him to himself for the blink of an eye.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-51.deep.3",
@@ -16272,12 +16313,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya15.html",
      "tr": "ゆえに、このような者こそ、母が我が子に対するよりも慈悲深い、自らの主であり神である御方からの完全な助けにふさわしいのです。",
      "quotes": [],
-     "back": "So such a one is more deserving of complete help from his Lord and God, who is more merciful to him than a mother is to her child.",
+     "back": "Such a one is most worthy of complete help from his Lord and his God, who is more merciful to him than a mother to her child.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So such a one is more deserving of complete help from his Lord and God, who is more merciful to him than a mother is to her child.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-51.deep.4",
@@ -16306,13 +16352,22 @@
        "span": true
       }
      ],
-     "back": "And part of the perfection of His sufficiency is that {1}, and {2}.",
+     "back": "Part of the perfection of His self-sufficiency is that «He has taken neither a spouse nor a child», and that He has «no partner in the dominion, and no protector out of weakness».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Decision 164: run {2} 17:111 span holds footnote mark [1] (a note on 庇護者, that He needs no protector against humiliation), which agrees with the ayah. Run {1} 72:3 ends before its mark [1] (a grammar note)."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorNote": "Decision 164: run {2} 17:111 span holds footnote mark [1] (a note on 庇護者, that He needs no protector against humiliation), which agrees with the ayah. Run {1} 72:3 ends before its mark [1] (a grammar note).",
+     "translatorBack": "And part of the perfection of His sufficiency is that {1}, and {2}.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): 17:111 [1] (inside the second span): «屈辱から守ってくれる庇護者や、援助者など必要としない…» (He needs no protector against humiliation; He is free of it): an explanation that agrees; stays. 72:3's span ends before its mark",
+      "footnotes": [
+       "17:111 [1]"
+      ]
+     }
     },
     {
      "id": "name-51.deep.5",
@@ -16324,11 +16379,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -16337,8 +16392,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5)"
+     }
     }
    ]
   },
@@ -16359,12 +16420,17 @@
      "url": "https://shamela.ws/book/10090/92#p6",
      "tr": "アル・ファッターフは、御方のしもべたちの間を、御方の法規定、宿命規定、報いの規定によって裁かれる御方、その優しさによって誠実な者たちの洞察を開かれた御方、そして、",
      "quotes": [],
-     "back": "Al-Fattah is the One who judges between His servants by His legal rulings, His decree rulings and the rulings of recompense, who opened by His gentleness the insight of the truthful, and who opened",
+     "back": "Al-Fattah: the One who judges between His servants by His legal rulings, His decrees of destiny and the rulings of recompense; who by His kindness opened the insight of the truthful, and opened",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Fattah is the One who judges between His servants by His legal rulings, His decree rulings and the rulings of recompense, who opened by His gentleness the insight of the truthful, and who opened",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-52.meaning.1",
@@ -16378,12 +16444,17 @@
      "url": "https://shamela.ws/book/10090/93#p1",
      "tr": "彼らの心を、御方を知り、御方を愛し、御方に立ち返るために開かれ、しもべたちのために、慈悲と多様な糧の扉を開かれた御方。",
      "quotes": [],
-     "back": "their hearts to know Him, love Him and turn to Him, and opened for His servants the doors of mercy and varied provisions.",
+     "back": "their hearts to knowing Him, loving Him and turning to Him, and opened for His servants the doors of mercy and of varied provision.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "their hearts to know Him, love Him and turn to Him, and opened for His servants the doors of mercy and varied provisions.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-52.meaning.2",
@@ -16405,12 +16476,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: the just judge, who knows the realities of things.",
+     "back": "«And He is the Judge, the All-Knowing», that is, the just Judge who knows the realities of matters.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "{1}, that is: the just judge, who knows the realities of things.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-52.easy.0",
@@ -16433,12 +16509,17 @@
       "tr": "すなわち、私たちの間に裁定を下され、それによって、誠実な者と嘘をつく者、報奨に値する者と懲罰に値する者が明らかになるということです。",
       "quotes": []
      },
-     "back": "Al-Fattah judges between His servants with the truth.",
+     "back": "Al-Fattah judges between His servants with truth. Basis: that is, He judges between us with a judgment by which the truthful is made clear from the liar, and the one who deserves reward from the one who deserves punishment.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Fattah judges between His servants with the truth.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-52.easy.1",
@@ -16461,12 +16542,17 @@
       "tr": "彼らの心を、御方を知り、御方を愛し、御方に立ち返るために開かれ、しもべたちのために、慈悲と多様な糧の扉を開かれた御方。",
       "quotes": []
      },
-     "back": "And He opens hearts to know and love Him, and opens for His servants the doors of mercy and provision.",
+     "back": "And He opens hearts to knowing and loving Him, and opens for His servants the doors of mercy and provision.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And He opens hearts to know and love Him, and opens for His servants the doors of mercy and provision.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-52.easy.2",
@@ -16505,13 +16591,22 @@
        }
       ]
      },
-     "back": "{1}, no one can withhold it.",
+     "back": "«When Allah opens mercy to people», none can hold it back. Basis: He, the Exalted, said: «When Allah opens mercy to people, none can hold it back».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Decision 164: the span holds footnote mark [1], a note on 「ご慈悲」 (provision, rain, health, knowledge); it agrees. The span ends at «開き放てば» and our words continue «誰もそれを押し留めることはできません» for the rest of the run («فلا يمسكها أحد»). Decision 164: the span holds footnote mark [1], a note on 「ご慈悲」 (provision, rain, health, knowledge); it agrees."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorNote": "Decision 164: the span holds footnote mark [1], a note on 「ご慈悲」 (provision, rain, health, knowledge); it agrees. The span ends at «開き放てば» and our words continue «誰もそれを押し留めることはできません» for the rest of the run («فلا يمسكها أحد»). Decision 164: the span holds footnote mark [1], a note on 「ご慈悲」 (provision, rain, health, knowledge); it agrees.",
+     "translatorBack": "{1}, no one can withhold it.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): 35:2 [1] (inside the span, item and basis): «この「ご慈悲」とは、生活の糧、雨、健康、知識といった諸々の恩恵のこと» (this mercy is the blessings of provision, rain, health and knowledge): an explanation that agrees with the card (the doors of mercy and provision); stays",
+      "footnotes": [
+       "35:2 [1]"
+      ]
+     }
     },
     {
      "id": "name-52.deep.1",
@@ -16525,12 +16620,17 @@
      "url": "https://shamela.ws/book/10090/93#p5",
      "tr": "御方の宗教的な裁定による開きとは、御方が諸使徒の舌を通して、責務を負う者たちが必要とするすべてを御法として定められたことであり、それによって彼らは正しい道の上にまっすぐに歩みます。",
      "quotes": [],
-     "back": "His opening by His religious ruling is His legislating, upon the tongues of His messengers, everything that those held responsible need, by which they stay upright on the straight path.",
+     "back": "His opening by His religious judgment is His laying down, on the tongues of His messengers, all that those held responsible need, by which they keep upright on the straight path.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "His opening by His religious ruling is His legislating, upon the tongues of His messengers, everything that those held responsible need, by which they stay upright on the straight path.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-52.deep.2",
@@ -16544,12 +16644,17 @@
      "url": "https://shamela.ws/book/10090/93#p6",
      "tr": "それゆえ、至高なる主は、アル・ファッターフ、アル・アリームであり、御自身に従順なしもべたちのために、御方の寛大さと気前よさの宝庫を開かれる御方です。",
      "quotes": [],
-     "back": "So the Lord, the Exalted, is al-Fattah, al-Alim, who opens for His obedient servants the treasuries of His generosity and munificence.",
+     "back": "So the Lord, the Exalted, is Al-Fattah, Al-Alim, who opens for His obedient servants the treasures of His munificence and generosity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So the Lord, the Exalted, is al-Fattah, al-Alim, who opens for His obedient servants the treasuries of His generosity and munificence.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-52.deep.3",
@@ -16563,12 +16668,17 @@
      "url": "https://shamela.ws/book/10090/93#p1",
      "tr": "そして、彼らのために、現世と来世の善を得るための手段を整えられました。",
      "quotes": [],
-     "back": "And He arranged for them the means by which they attain the good of this world and the next.",
+     "back": "And He set out for them the means by which they attain the good of this world and the hereafter.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And He arranged for them the means by which they attain the good of this world and the next.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-52.deep.4",
@@ -16580,11 +16690,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -16593,8 +16703,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5) (as 51.deep.5)"
+     }
     }
    ]
   },
@@ -16615,12 +16731,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
      "tr": "すなわち、至高なる御方は、あらゆる方向からあなた方に懲罰を送ることがおできになります。",
      "quotes": [],
-     "back": "That is: He, the Exalted, is able to send the punishment upon you from every direction.",
+     "back": "That is, He, the Exalted, is able to send punishment upon you from every direction.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "That is: He, the Exalted, is able to send the punishment upon you from every direction.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-53.meaning.1",
@@ -16632,14 +16753,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص214",
      "url": "https://shamela.ws/book/10090/85#p5",
-     "tr": "これらの偉大なお名前は意味が近く、至高なる御方は、力において完全で、能力において偉大で、栄光において包括的な御方です。",
+     "tr": "これらの偉大なお名前は意味が近く、至高なる御方は、力において完全で、能力において偉大で、威力において包括的な御方です。",
      "quotes": [],
-     "back": "These great names are close in meaning: He, the Exalted, is perfect in strength, great in power and all-encompassing in might.",
+     "back": "The meanings of these great names are close: He, the Exalted, is perfect in strength, great in power, all-embracing in might.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "These great names are close in meaning: He, the Exalted, is perfect in strength, great in power and all-encompassing in might.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «العزة» is might (威力, as the card of العزيز writes it), not «栄光» (glory)"
+     }
     },
     {
      "id": "name-53.meaning.2",
@@ -16653,12 +16780,17 @@
      "url": "https://shamela.ws/book/10090/96#p4",
      "tr": "アル・カディールは、力において完全な御方です。その力によって存在するものを存在させ、その力によってそれらを取り仕切り、その力によってそれらを整え、確かなものとされました。",
      "quotes": [],
-     "back": "Al-Qadir is perfect in power: by His power He brought existing things into being, by His power He ordered them, and by His power He proportioned them and made them firm.",
+     "back": "Al-Qadir: perfect in power; by His power He brought existing things into being, by His power He manages them, and by His power He fashioned them and made them firm.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qadir is perfect in power: by His power He brought existing things into being, by His power He ordered them, and by His power He proportioned them and made them firm.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-53.easy.0",
@@ -16678,15 +16810,21 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص214",
       "url": "https://shamela.ws/book/10090/85#p5",
-      "tr": "至高なる御方は、力において完全で、能力において偉大で、栄光において包括的な御方です。",
+      "tr": "至高なる御方は、力において完全で、能力において偉大で、威力において包括的な御方です。",
       "quotes": []
      },
-     "back": "Al-Qadir is not made helpless by anything, and His power is complete.",
+     "back": "Al-Qadir is thwarted by nothing, and His power is perfect. Basis: He, the Exalted, is perfect in strength, great in power, all-embracing in might.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qadir is not made helpless by anything, and His power is complete.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «العزة» as in 53.meaning.1"
+     }
     },
     {
      "id": "name-53.easy.1",
@@ -16709,12 +16847,17 @@
       "tr": "しかし、御方の慈悲により、この共同体から、頭上からの石や小石の雨などの懲罰と、足元からの地に呑み込まれる懲罰を、取り除かれました。",
       "quotes": []
      },
-     "back": "Part of His mercy is that He lifted the punishment of extermination from this community despite being able to inflict it.",
+     "back": "Part of His mercy is that He lifted from this community the punishment of extermination, though He had power over it. Basis: but part of His mercy is that He lifted from this community punishment from above them, by stoning, pelting and the like, and from beneath their feet, by being swallowed by the earth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Part of His mercy is that He lifted the punishment of extermination from this community despite being able to inflict it.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-53.easy.2",
@@ -16737,12 +16880,17 @@
       "tr": "御方はそのすべてがおできになります。ですから、御方への不服従に居続けることを警戒しなさい。",
       "quotes": []
      },
-     "back": "So the servant should beware of persisting in sins.",
+     "back": "So let the servant beware of persisting in sins. Basis: He has power over all of that, so beware of persisting in disobedience to Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So the servant should beware of persisting in sins.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-53.deep.1",
@@ -16754,11 +16902,11 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص215",
      "url": "https://shamela.ws/book/10090/86#p1",
-     "tr": "アッラーが望まれたことは起こり、望まれなかったことは起こりません。«至高至大のアッラーの他に、いかなる権能も威力もなし»。",
+     "tr": "アッラーが望まれたことは起こり、望まれなかったことは起こりません。«アッラーの他に、いかなる権能も威力もなし»。",
      "quotes": [
       {
        "kind": "human",
-       "text": "至高至大のアッラーの他に、いかなる権能も威力もなし",
+       "text": "アッラーの他に、いかなる権能も威力もなし",
        "source": "hadith:6203",
        "translator": "HadeethEnc"
       }
@@ -16766,8 +16914,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "What Allah wills happens and what He does not will does not happen; «there is no might nor power except by Allah».",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: HadeethEnc's Japanese of 6203 reads «至高至大のアッラーの他に…», adding «至高至大» (al-Aliyy al-Azim), which neither 6203's Arabic nor the scholar says; the span starts at «アッラーの他に» (decision 157: no quote carries what the scholar does not say) (as 45.deep.2)"
+     }
     },
     {
      "id": "name-53.deep.2",
@@ -16781,12 +16935,17 @@
      "url": "https://shamela.ws/book/10090/87#p2",
      "tr": "御方の力の表れのうちに、御方が御自身の書の中で述べられた、数と備えが少ないにもかかわらず、御方の友たちが敵に対して勝利することがあります。",
      "quotes": [],
-     "back": "Among the signs of His power is what He mentioned in His Book: the victory of His friends over their enemies despite their small numbers and equipment.",
+     "back": "Among the effects of His power is what He mentioned in His Book of His close friends prevailing over their enemies despite their few numbers and equipment.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Among the signs of His power is what He mentioned in His Book: the victory of His friends over their enemies despite their small numbers and equipment.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-53.deep.3",
@@ -16814,7 +16973,12 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "translatorNote": "Run 6:65 «انظر كيف نصرف الآيات»: the only span carries Allah's «われら» inside the quote, so a colon frame (御言葉：) precedes it; the scholar's «ننوعها» is said in the third person in our words, not as «われら»."
+     "translatorNote": "Run 6:65 «انظر كيف نصرف الآيات»: the only span carries Allah's «われら» inside the quote, so a colon frame (御言葉：) precedes it; the scholar's «ننوعها» is said in the third person in our words, not as «われら».",
+     "review": {
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+      "reason": "6:65 «انظر كيف نصرف الآيات»: Saeed Sato puts «彼らが理解するようにと» (لعلهم يفقهون) inside the clause, between «見よ» and «われら*がいかに御徴を多彩に示すかを», so the only span that holds «انظر» carries a purpose clause the scholar does not say (decision 157, as zh 45.deep.4); the span without it leaves «انظر» to our words, which completes the quote with ours (decision 152); an ayah run has no English fallback"
+     }
     },
     {
      "id": "name-53.deep.4",
@@ -16826,11 +16990,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -16839,8 +17003,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5) (as 51.deep.5)"
+     }
     }
    ]
   },
@@ -16859,25 +17029,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya18.html",
-     "tr": "«وهو القاهر فوق عباده»。ゆえに、彼らのうちの誰も、御方の御意志なくしては、行動することも、動くことも、静止することもできません。",
+     "tr": "«かれはその僕たちの上に君臨される*お方»。ゆえに、彼らのうちの誰も、御方の御意志なくしては、行動することも、動くことも、静止することもできません。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو القاهر فوق عباده",
-       "source": "quran:6:18"
+       "kind": "human",
+       "text": "かれはその僕たちの上に君臨される*お方",
+       "source": "quran:6:18",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
-     "back": "{1}. So none of them can act, move or be still except by His will.",
+     "back": "«He is the One who reigns supreme over His servants»; so none of them acts, moves or rests except by His will.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
      "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 6:18: the only span that says «وهو القاهر فوق عباده» is «かれはその僕たちの上に君臨される*お方», which renders «القاهر» as 君臨される (reigns over) and loses «قهر» (subduing), so an attribute is swapped; no other span exists, and the run is left Arabic alone (decision 145). Doubt for the reviewer: the star is the translator's glossary mark"
-     }
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the draft's fail is not upheld. «君臨される*» is Saeed Sato's constant, starred word for «القاهر» (6:18, 6:61), as «君臨し給う*» is for «القهار» (12:39, 13:16, 14:48, 38:65, 39:4, 40:16); his word for «الملك» is another. Reigning supreme over His servants is the dominance the scholar then sets out (none acts or moves but by His will), so the human text says the name, not another attribute; the rule zh's review applied to Makin's constant «万能的» for «العزيز» (57.meaning.0), and decisions 151 and 172 (attributes in the human translation's wording). The Arabic left alone is replaced. A judgment call, reported to Talal"
+     },
+     "translatorBack": "{1}. So none of them can act, move or be still except by His will."
     },
     {
      "id": "name-54.meaning.1",
@@ -16889,25 +17062,28 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya18.html",
-     "tr": "«وهو القاهر فوق عباده»、すなわち、御方こそ、首が従い、傲慢な者たちが卑しめられ、顔々が屈し、あらゆるものを制し、被造物が服従した御方です。",
+     "tr": "«かれはその僕たちの上に君臨される*お方»、すなわち、御方こそ、首が従い、傲慢な者たちが卑しめられ、顔々が屈し、あらゆるものを制し、被造物が服従した御方です。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو القاهر فوق عباده",
-       "source": "quran:6:18"
+       "kind": "human",
+       "text": "かれはその僕たちの上に君臨される*お方",
+       "source": "quran:6:18",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
-     "back": "{1}, that is: He before whom necks submit, tyrants are humbled and faces are bowed, who subdued everything and to whom creatures submitted.",
+     "back": "«He is the One who reigns supreme over His servants», that is, He is the One to whom necks have submitted, before whom tyrants are abased and faces are humbled, who has subdued everything, and to whom creatures have yielded.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
      "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 6:18: the only span that says «وهو القاهر فوق عباده» is «かれはその僕たちの上に君臨される*お方», which renders «القاهر» as 君臨される (reigns over) and loses «قهر» (subduing), so an attribute is swapped; no other span exists, and the run is left Arabic alone (decision 145). Doubt for the reviewer: the star is the translator's glossary mark"
-     }
+      "status": "pass",
+      "fixed": true,
+      "note": "item: as 54.meaning.0: the draft's fail is not upheld; the scholar's gloss (subduing, submission) follows the span and agrees with it"
+     },
+     "translatorBack": "{1}, that is: He before whom necks submit, tyrants are humbled and faces are bowed, who subdued everything and to whom creatures submitted."
     },
     {
      "id": "name-54.meaning.2",
@@ -16919,14 +17095,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص223",
      "url": "https://shamela.ws/book/10090/96#p6",
-     "tr": "アル・カッハールは、上の世界と下の世界のすべてを、あらゆるものに対して制される御方であり、被造物は、御方の栄光と力、そして能力の完全さゆえに、御方に服しています。",
+     "tr": "アル・カッハールは、上の世界と下の世界のすべてを制し、あらゆるものを制される御方であり、被造物は、御方の威力と力、そして能力の完全さゆえに、御方に服しています。",
      "quotes": [],
-     "back": "Al-Qahhar is the One who subdues the entire upper and lower worlds, every thing, to whom the creatures submitted because of His might, His strength and the perfection of His ability.",
+     "back": "Al-Qahhar: the Subduer of the whole upper and lower world, Subduer of everything, to whom creatures have submitted because of His might, His strength and the perfection of His power.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qahhar is the One who subdues the entire upper and lower worlds, every thing, to whom the creatures submitted because of His might, His strength and the perfection of His ability.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «لعزته» set as «威力» (might), not «栄光»; and «…すべてを、あらゆるものに対して制される» was garbled; the two objects set as the Arabic has them"
+     }
     },
     {
      "id": "name-54.easy.0",
@@ -16949,12 +17131,17 @@
       "tr": "ゆえに、彼らのうちの誰も、御方の御意志なくしては、行動することも、動くことも、静止することもできません。",
       "quotes": []
      },
-     "back": "Nothing moves or is still except by the will of al-Qahir.",
+     "back": "Nothing moves or rests except by the will of Al-Qahir. Basis: so none of them acts, moves or rests except by His will.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Nothing moves or is still except by the will of al-Qahir.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-54.easy.1",
@@ -16977,12 +17164,17 @@
       "tr": "王たちやその他の者には、御方の王権と権威から出ることはできず、むしろ、彼らは取り仕切られ、制されています。",
       "quotes": []
      },
-     "back": "Kings and others do not go out of His dominion and authority.",
+     "back": "Kings and others do not leave His dominion and authority. Basis: kings and others cannot leave His dominion and authority; rather, they are managed and subdued.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Kings and others do not go out of His dominion and authority.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-54.easy.2",
@@ -17005,12 +17197,17 @@
       "tr": "御方がアル・カーヒルで、御方以外は制されているのですから、御方こそが崇拝にふさわしいのです。",
       "quotes": []
      },
-     "back": "So He alone deserves worship, because everything besides Him is subdued.",
+     "back": "So He alone deserves worship, because all besides Him are subdued. Basis: since He is Al-Qahir and all besides Him are subdued, He is the One who deserves worship.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So He alone deserves worship, because everything besides Him is subdued.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-54.deep.1",
@@ -17024,12 +17221,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya18.html",
      "tr": "そして、御方の威光の荘厳さ、偉大さ、荘厳、高さ、力の前に、あらゆるものはへりくだり、従い、御方の御前で、御方の裁定と制圧のもとに、小さくなりました。",
      "quotes": [],
-     "back": "And things humbled themselves before the grandeur of His majesty, His greatness, His magnificence, His highness and His power, and submitted and shrank before Him and under His rule and subduing.",
+     "back": "And things humbled themselves before the greatness of His majesty, His grandeur, greatness, highness and power, and submitted and dwindled before Him, under His judgment and subjugation.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And things humbled themselves before the grandeur of His majesty, His greatness, His magnificence, His highness and His power, and submitted and shrank before Him and under His rule and subduing.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-54.deep.2",
@@ -17051,13 +17253,18 @@
        "span": true
       }
      ],
-     "back": "All creatures are in need of Allah and helpless; they have {1}, nor any good or evil.",
+     "back": "All creatures are poor before Allah and helpless; they «possess for themselves neither benefit nor harm», nor good nor evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Run 13:16 «لا يملكون لأنفسهم نفعاً، ولا ضراً»: the span is the clause 「自分自身への益も害も有さない」; our words say «ولا خيراً، ولا شراً» after it."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorNote": "Run 13:16 «لا يملكون لأنفسهم نفعاً، ولا ضراً»: the span is the clause 「自分自身への益も害も有さない」; our words say «ولا خيراً، ولا شراً» after it.",
+     "translatorBack": "All creatures are in need of Allah and helpless; they have {1}, nor any good or evil.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-54.deep.3",
@@ -17071,12 +17278,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya18.html",
      "tr": "そして、御方は、命じられたことと禁じられたこと、報いられたことと罰せられたこと、創造されたことと定められたことにおいて、アル・ハキームです。",
      "quotes": [],
-     "back": "And He is wise in what He commanded and forbade, rewarded and punished, and in what He created and decreed.",
+     "back": "And He is Al-Hakim in what He commanded and forbade, rewarded and punished, and in what He created and decreed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And He is wise in what He commanded and forbade, rewarded and punished, and in what He created and decreed.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-54.deep.4",
@@ -17088,14 +17300,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص223",
      "url": "https://shamela.ws/book/10090/96#p7",
-     "tr": "御方こそ、すべての存在を制し、すべての被造物が御方に卑しめられた、あるいは従った御方であり、御方の力と御意志が、上の世界と下の世界の素材と要素を定めました。",
+     "tr": "御方こそ、すべての存在を制し、すべての被造物が御方の前に卑しめられ、あるいは、上の世界と下の世界の素材と要素が御方の力と御意志に従った御方です。",
      "quotes": [],
-     "back": "He is the One who subdued all beings, to whom all creatures were humbled or submitted, and by whose power and will the materials and elements of the upper and lower worlds came to be.",
+     "back": "He is the One who subdued all beings, before whom all creatures are abased, or rather to whose power and will the materials and elements of the upper and lower world have yielded.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "He is the One who subdued all beings, to whom all creatures were humbled or submitted, and by whose power and will the materials and elements of the upper and lower worlds came to be.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «御方の力と御意志が…素材と要素を定めました» (His power and will set the materials) inverted the Arabic: the materials and elements are the subject of «دانت»; set right"
+     }
     },
     {
      "id": "name-54.deep.5",
@@ -17107,11 +17325,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -17120,8 +17338,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5) (as 51.deep.5)"
+     }
     }
    ]
   },
@@ -17145,8 +17369,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Among His names are Al-Quddus, As-Salam, that is, the Magnified, far above all attributes of deficiency and above any creature resembling Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-55.meaning.1",
@@ -17160,12 +17389,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
      "tr": "アル・クッドゥースは、あらゆる欠如からの無縁さと、御方の属性と威光において御方を崇めることを示しているからです。",
      "quotes": [],
-     "back": "Because al-Quddus indicates freedom from every deficiency and the exaltation of Allah in His attributes and majesty.",
+     "back": "Because Al-Quddus shows being far above every deficiency, and the magnifying of Allah in His attributes and His majesty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Because al-Quddus indicates freedom from every deficiency and the exaltation of Allah in His attributes and majesty.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-55.meaning.2",
@@ -17179,12 +17413,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
      "tr": "アル・クッドゥース。ワフブ・ブン・ムナッビフは言いました：すなわち、清らかな御方。ムジャーヒドとカターダは言いました：すなわち、祝福された御方。",
      "quotes": [],
-     "back": "Al-Quddus. Wahb ibn Munabbih said: that is, the Pure. Mujahid and Qatadah said: that is, the Blessed.",
+     "back": "Al-Quddus: Wahb ibn Munabbih said: that is, the Pure. And Mujahid and Qatadah said: that is, the Blessed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Quddus. Wahb ibn Munabbih said: that is, the Pure. Mujahid and Qatadah said: that is, the Blessed.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-55.easy.0",
@@ -17207,12 +17446,17 @@
       "tr": "アル・クッドゥースは、あらゆる欠如からの無縁さと、御方の属性と威光において御方を崇めることを示しているからです。",
       "quotes": []
      },
-     "back": "Al-Quddus is free of every deficiency and exalted in His attributes and majesty.",
+     "back": "Al-Quddus is far above every deficiency, magnified in His attributes and majesty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Quddus is free of every deficiency and exalted in His attributes and majesty.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-55.easy.1",
@@ -17235,12 +17479,17 @@
       "tr": "そして、被造物の誰かが御方に似ること",
       "quotes": []
      },
-     "back": "And none of His creation resembles Him.",
+     "back": "And none of His creation resembles Him. Basis: and that any creature should resemble Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And none of His creation resembles Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-55.easy.2",
@@ -17263,12 +17512,17 @@
       "tr": "しもべが、自分の主を称えて、「スブハーナッラー」、あるいは「アッラーは聖であられる」、あるいは「アッラーは至高であられる」などと言うとき、その者は御方を、あらゆる欠けたところから無傷であること、そしてすべての完全さを確証することによって称えていることになります。",
       "quotes": []
      },
-     "back": "When the servant says: Glory be to Allah, he has praised Him for being free of every deficiency.",
+     "back": "When the servant says «Glory be to Allah», he has praised Him as free of every deficiency. Basis: when the servant, praising his Lord, says «Subhan Allah», or «Holy is Allah», or «Exalted is Allah» and the like, he is praising Him as free of every deficiency and affirming every perfection.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "When the servant says: Glory be to Allah, he has praised Him for being free of every deficiency.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-55.deep.1",
@@ -17282,12 +17536,17 @@
      "url": "https://shamela.ws/book/10090/77#p4",
      "tr": "アル・クッドゥースはアッ・サラームのように、二つとも、あらゆる",
      "quotes": [],
-     "back": "Al-Quddus is like as-Salam: both negate every deficiency in all",
+     "back": "Al-Quddus is like As-Salam: both deny every deficiency in all",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Quddus is like as-Salam: both negate every deficiency in all",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-55.deep.2",
@@ -17301,12 +17560,17 @@
      "url": "https://shamela.ws/book/10090/78#p1",
      "tr": "面から欠如を否定し、あらゆる面での絶対的な完全さを含みます。欠如が否定されれば、完全さのすべてが確かになるからです。",
      "quotes": [],
-     "back": "respects, and include absolute perfection in every respect, because when deficiency is negated, all perfection is established.",
+     "back": "respects, and include absolute perfection in all respects, for when deficiency is denied, all perfection is affirmed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "respects, and include absolute perfection in every respect, because when deficiency is negated, all perfection is established.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-55.deep.3",
@@ -17320,12 +17584,17 @@
      "url": "https://shamela.ws/book/10090/78#p2",
      "tr": "そして、そのようなことからの御方の無縁さの完全さのうちに、偉大さと荘厳さの属性を御方に確証することがあります。",
      "quotes": [],
-     "back": "And part of the completeness of His freedom from that is affirming for Him the attributes of grandeur and greatness.",
+     "back": "And part of the completeness of His being far above that is affirming for Him the attributes of grandeur and greatness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And part of the completeness of His freedom from that is affirming for Him the attributes of grandeur and greatness.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-55.deep.5",
@@ -17337,11 +17606,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -17350,8 +17619,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5) (as 51.deep.5)"
+     }
     }
    ]
   },
@@ -17372,12 +17647,17 @@
      "url": "https://shamela.ws/book/10090/96#p4",
      "tr": "アル・カディールは、力において完全な御方です。その力によって存在するものを存在させ、その力によってそれらを取り仕切り、その力によってそれらを整え、確かなものとされ、その力によって生かし、死なせ、しもべたちを報いのために復活させられます。",
      "quotes": [],
-     "back": "Al-Qadir is perfect in power: by His power He brought existing things into being, ordered them, proportioned them and made them firm, and by His power He gives life and death and resurrects the servants for recompense.",
+     "back": "Al-Qadir: perfect in power; by His power He brought existing things into being, by His power He manages them, by His power He fashioned them and made them firm, by His power He gives life and death and raises the servants for recompense.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qadir is perfect in power: by His power He brought existing things into being, ordered them, proportioned them and made them firm, and by His power He gives life and death and resurrects the servants for recompense.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-56.meaning.1",
@@ -17399,12 +17679,17 @@
        "span": true
       }
      ],
-     "back": "{1}. So nothing makes Him helpless, and part of His power is that when He wills something He does it, with no one preventing or opposing.",
+     "back": "«Indeed Allah has power over all things»; so nothing thwarts Him, and part of His power is that when He wills a thing He does it, with none to withhold or oppose.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "{1}. So nothing makes Him helpless, and part of His power is that when He wills something He does it, with no one preventing or opposing.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-56.easy.0",
@@ -17427,12 +17712,17 @@
       "tr": "アル・カディールは、力において完全な御方です。その力によって存在するものを存在させ、その力によってそれらを取り仕切りました。",
       "quotes": []
      },
-     "back": "Al-Qadir is perfect in power, by which He brought creatures into being and ordered them.",
+     "back": "Al-Qadir is perfect in power: by it He brought creatures into being and manages them. Basis: Al-Qadir: perfect in power; by His power He brought existing things into being and by His power He manages them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qadir is perfect in power, by which He brought creatures into being and ordered them.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-56.easy.1",
@@ -17471,12 +17761,17 @@
        }
       ]
      },
-     "back": "And {1}.",
+     "back": "And «when He wills a thing, He only says to it 'Be', and it is». Basis: the One who, «when He wills a thing, only says to it 'Be', and it is».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-56.easy.2",
@@ -17499,12 +17794,17 @@
       "tr": "また、その力によって、御方がお望みになり、意図されるままに、心を転じ、向かわせられます。",
       "quotes": []
      },
-     "back": "And by His power He turns hearts as He wills.",
+     "back": "And by His power He turns hearts as He wills. Basis: and by His power He turns hearts and directs them as He wills and intends.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And by His power He turns hearts as He wills.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-56.deep.1",
@@ -17518,12 +17818,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya20.html",
      "tr": "この節と、それに似たものの中に、自分たちの行いはアッラーの力の中に含まれないと主張するカダル派への反駁があります。",
      "quotes": [],
-     "back": "In this verse and its like is a refutation of the Qadariyyah, who say that their actions do not fall within the power of Allah, the Exalted.",
+     "back": "In this ayah and those like it is a refutation of the Qadariyyah, who say their deeds are not included in Allah the Exalted's power.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "In this verse and its like is a refutation of the Qadariyyah, who say that their actions do not fall within the power of Allah, the Exalted.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-56.deep.2",
@@ -17535,14 +17840,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص216",
      "url": "https://shamela.ws/book/10090/87#p1",
-     "tr": "そして、御方の栄光と力、そしてその両方の包括性の完全さのうちに、御方がしもべたちの創造主であるのと同じく、彼らの行いの創造主でもあることがあります。",
+     "tr": "そして、御方の威力と力、そしてその両方の包括性の完全さのうちに、御方がしもべたちの創造主であるのと同じく、彼らの行いの創造主でもあることがあります。",
      "quotes": [],
-     "back": "And part of the completeness of His might and power and their all-encompassing nature is that, as He is the creator of the servants, He is the creator of their deeds.",
+     "back": "Part of the completeness of His might and power and their all-embracing reach is that, just as He is the Creator of the servants, He is the Creator of their deeds.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And part of the completeness of His might and power and their all-encompassing nature is that, as He is the creator of the servants, He is the creator of their deeds.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «عزته» is His might (威力), not «栄光»"
+     }
     },
     {
      "id": "name-56.deep.3",
@@ -17556,12 +17867,17 @@
      "url": "https://shamela.ws/book/10090/87#p3",
      "tr": "また、御方の力と慈悲の表れのうちに、御方が火の民と楽園の民のために生じさせる、さまざまな種類の懲罰と、途切れることも尽きることもない、多く、絶え間なく続く種々の恩恵があります。",
      "quotes": [],
-     "back": "And among the signs of His power and mercy is what He brings about for the people of the Fire and the people of Paradise: the kinds of punishment and the varieties of abundant, continuous bliss that neither ceases nor ends.",
+     "back": "Among the effects of His power and mercy are the kinds of punishment He brings about for the people of the Fire, and the sorts of lasting, abundant, successive bliss for the people of Paradise, which neither ceases nor ends.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And among the signs of His power and mercy is what He brings about for the people of the Fire and the people of Paradise: the kinds of punishment and the varieties of abundant, continuous bliss that neither ceases nor ends.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-56.deep.5",
@@ -17573,11 +17889,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -17586,8 +17902,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5) (as 51.deep.5)"
+     }
     }
    ]
   },
@@ -17616,12 +17938,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: the One who has all strength, so no creature has any might or strength except by Him, and to whom all things submitted.",
+     "back": "«He is the Strong, the Almighty», that is, the One who has all strength; no creature has any might or power except by Him; to Him all things have yielded.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "{1}, that is: the One who has all strength, so no creature has any might or strength except by Him, and to whom all things submitted.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-57.meaning.1",
@@ -17633,14 +17960,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص214",
      "url": "https://shamela.ws/book/10090/85#p7",
-     "tr": "ゆえに、三つの栄光の意味は、そのすべてが偉大なるアッラーにとって完全です。力の栄光であり、それを示すのは、御方のお名前の",
+     "tr": "ゆえに、威力の三つの意味は、そのすべてが偉大なるアッラーにとって完全です。力の威力であり、それを示すのは、御方のお名前の",
      "quotes": [],
-     "back": "So the three meanings of might are all complete for Allah the Great: the might of strength, indicated by",
+     "back": "So the three meanings of might are all perfect for Allah, the Great: the might of strength, shown by His names",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So the three meanings of might are all complete for Allah the Great: the might of strength, indicated by",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «العزة» is might (威力), as the card of العزيز («力の威力、勝利の威力…») writes the same three meanings, not «栄光»"
+     }
     },
     {
      "id": "name-57.meaning.2",
@@ -17654,12 +17987,17 @@
      "url": "https://shamela.ws/book/10090/86#p1",
      "tr": "うちの、アル・カウィイ、アル・マティーンです。それは、御方の偉大な属性であり、被造物の力は、いかに大きくとも、それに並べられることはありません。",
      "quotes": [],
-     "back": "His names al-Qawi, al-Matin; it is His great attribute, to which the strength of creatures, however great, is not ascribed.",
+     "back": "Al-Qawiyy, Al-Matin; it is His great attribute, to which the strength of creatures, however great, is not to be compared.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "His names al-Qawi, al-Matin; it is His great attribute, to which the strength of creatures, however great, is not ascribed.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-57.easy.0",
@@ -17682,12 +18020,17 @@
       "tr": "あらゆる力をお持ちで、被造物の誰にも、御方によらずして力も権能もない御方。",
       "quotes": []
      },
-     "back": "Al-Qawi has all strength, and no one has strength except by Him.",
+     "back": "Al-Qawiyy has all strength, and no one has strength except by Him. Basis: the One who has all strength; no creature has any might or power except by Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qawi has all strength, and no one has strength except by Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-57.easy.1",
@@ -17710,12 +18053,17 @@
       "tr": "それは御方の偉大な属性であり、被造物の力は、いかに大きくとも、それに並べられることはありません。",
       "quotes": []
      },
-     "back": "The strength of creatures, however great, is not measured against His strength.",
+     "back": "The strength of creatures, however great, cannot be measured against His strength. Basis: it is His great attribute, to which the strength of creatures, however great, is not to be compared.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "The strength of creatures, however great, is not measured against His strength.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-57.easy.2",
@@ -17738,12 +18086,17 @@
       "tr": "御方の能力と力のうちに、朽ち果てが引き裂いた後の死者を蘇らせられることがあります。",
       "quotes": []
      },
-     "back": "Part of His strength is that He resurrects the dead after they were scattered.",
+     "back": "Part of His strength is that He raises the dead after they have been scattered. Basis: part of His power and strength is that He raises the dead after decay has torn them apart.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Part of His strength is that He resurrects the dead after they were scattered.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-57.deep.1",
@@ -17765,12 +18118,18 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: the One who has all strength and power, by which He brought into being the great bodies of the lower and the upper worlds.",
+     "back": "«Possessor of strength, the Firm», that is, the One who has all strength and power, by which He brought into being the great bodies, lower and upper.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "{1}, that is: the One who has all strength and power, by which He brought into being the great bodies of the lower and the upper worlds.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: 51:58's «強力さの主、力みなぎるお方» says strength (القوة) and firm strength (المتين), unlike zh's text, which failed"
+     }
     },
     {
      "id": "name-57.deep.2",
@@ -17792,13 +18151,22 @@
        "span": true
       }
      ],
-     "back": "Part of His strength and ability is this: {1}.",
+     "back": "Part of His strength and power is this: «He created the heavens and the earth and what is between them in six days».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Decision 164: the span ends at footnote mark [1], a cross-reference on the six days. It ends in the continuing form «お創りになり»; a colon frame precedes it and no word of ours finishes it."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorNote": "Decision 164: the span ends at footnote mark [1], a cross-reference on the six days. It ends in the continuing form «お創りになり»; a colon frame precedes it and no word of ours finishes it.",
+     "translatorBack": "Part of His strength and ability is this: {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): 25:59 [1] (the span ends at it): «「六日間での天地創造」については、詳細にされた章9－12とその訳注も参照。» (on the creation in six days, see 41:9–12): a cross-reference; stays",
+      "footnotes": [
+       "25:59 [1]"
+      ]
+     }
     },
     {
      "id": "name-57.deep.3",
@@ -17812,12 +18180,17 @@
      "url": "https://shamela.ws/book/10090/86#p1",
      "tr": "それらのうち、御方の力と能力とお許しによらずして、動く者は動かず、取り仕切る者は取り仕切りません。",
      "quotes": [],
-     "back": "None of them moves or governs except by His might, His strength and His permission.",
+     "back": "None of them moves and none acts except by His might, His strength and His permission.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "None of them moves or governs except by His might, His strength and His permission.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-57.deep.4",
@@ -17829,11 +18202,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -17842,8 +18215,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5) (as 51.deep.5)"
+     }
     }
    ]
   },
@@ -17862,14 +18241,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص223",
      "url": "https://shamela.ws/book/10090/96#p6",
-     "tr": "アル・カッハールは、上の世界と下の世界のすべてを、あらゆるものに対して制される御方であり、被造物は、御方の栄光と力、そして能力の完全さゆえに、御方に服しています。",
+     "tr": "アル・カッハールは、上の世界と下の世界のすべてを制し、あらゆるものを制される御方であり、被造物は、御方の威力と力、そして能力の完全さゆえに、御方に服しています。",
      "quotes": [],
-     "back": "Al-Qahhar is the One who subdues the entire upper and lower worlds, every thing, to whom the creatures submitted because of His might, His strength and the perfection of His ability.",
+     "back": "Al-Qahhar: the Subduer of the whole upper and lower world, Subduer of everything, to whom creatures have submitted because of His might, His strength and the perfection of His power.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qahhar is the One who subdues the entire upper and lower worlds, every thing, to whom the creatures submitted because of His might, His strength and the perfection of His ability.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «لعزته» set as «威力» (might), not «栄光»; and «…すべてを、あらゆるものに対して制される» was garbled; the two objects set as the Arabic has them (as 54.meaning.2)"
+     }
     },
     {
      "id": "name-58.meaning.1",
@@ -17883,12 +18268,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya39.html",
      "tr": "アル・カッハールは、あらゆるものが、御方の制圧と権威に従った御方です。御方がお望みになったことは起こり、お望みにならなかったことは起こりません。",
      "quotes": [],
-     "back": "Al-Qahhar is the One to whose subduing and authority all things yielded; what He wills is, and what He does not will is not.",
+     "back": "Al-Qahhar: the One to whose subjugation and authority all things have yielded; what He wills happens and what He does not will does not happen.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qahhar is the One to whose subduing and authority all things yielded; what He wills is, and what He does not will is not.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-58.easy.0",
@@ -17911,12 +18301,17 @@
       "tr": "御方こそ、すべての存在を制し、すべての被造物が御方に卑しめられた御方です。",
       "quotes": []
      },
-     "back": "Al-Qahhar subdued everything, so creatures submitted to Him.",
+     "back": "Al-Qahhar has subdued everything, and creatures have submitted to Him. Basis: He is the One who subdued all beings, before whom all creatures are abased.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Qahhar subdued everything, so creatures submitted to Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-58.easy.1",
@@ -17939,12 +18334,17 @@
       "tr": "静止する者は、御方のお許しによらずして静止せず、御方がお望みになったことは起こり、お望みにならなかったことは起こりません。",
       "quotes": []
      },
-     "back": "So nothing is still or moves except by His permission, and what He wills is, and what He does not will is not.",
+     "back": "So nothing rests or moves except by His permission; what He wills happens, and what He does not will does not happen. Basis: nothing rests except by His permission; what He wills happens and what He does not will does not happen.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "So nothing is still or moves except by His permission, and what He wills is, and what He does not will is not.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-58.easy.2",
@@ -17967,12 +18367,17 @@
       "tr": "すなわち、無力で弱い主たちで、益することも害することもなく、与えることも与えないこともありません。",
       "quotes": []
      },
-     "back": "And everything worshipped besides Him is helpless and weak, and neither benefits nor harms.",
+     "back": "Everything worshipped besides Him is helpless and weak, neither benefiting nor harming. Basis: that is, helpless, weak lords that neither benefit nor harm, neither give nor withhold.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And everything worshipped besides Him is helpless and weak, and neither benefits nor harms.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-58.deep.1",
@@ -17984,14 +18389,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص224",
      "url": "https://shamela.ws/book/10090/97#p1",
-     "tr": "そして、御方の制圧は、御方の生命、栄光、力を必然的に伴います。ゆえに、御方の生命の完全さ、栄光の力、能力なくしては、被造物に対する御方の制圧は成り立ちません。",
+     "tr": "そして、御方の制圧は、御方の生命、威力、力を必然的に伴います。ゆえに、御方の生命の完全さ、威力の強さ、能力なくしては、被造物に対する御方の制圧は成り立ちません。",
      "quotes": [],
-     "back": "Then His subduing necessarily entails His life, might and power; so His subduing of creation is complete only with the completeness of His life, the strength of His might and His ability.",
+     "back": "Moreover His subjugation entails His life, His might and His power; His subjugation of creation is complete only with the completeness of His life, the strength of His might and His power.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Then His subduing necessarily entails His life, might and power; so His subduing of creation is complete only with the completeness of His life, the strength of His might and His ability.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «عزته» is His might (威力), not «栄光», twice"
+     }
     },
     {
      "id": "name-58.deep.2",
@@ -18005,12 +18416,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya39.html",
      "tr": "このような御方であり、このように形容される御方が、名前だけにすぎず、完全さもなく、何の行いも持たない、ばらばらの神々よりも優れていることは、よく知られています。",
      "quotes": [],
-     "back": "It is well known that the One of this description and attribute is better than the scattered gods, which are mere names, with no perfection and no acts.",
+     "back": "It is known that the One of such state and description is better than scattered gods that are mere names, with no perfection and no acts.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "It is well known that the One of this description and attribute is better than the scattered gods, which are mere names, with no perfection and no acts.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-58.deep.3",
@@ -18032,13 +18448,18 @@
        "span": true
       }
      ],
-     "back": "All creatures are in need of Allah and helpless; they have {1}.",
+     "back": "All creatures are poor before Allah and helpless; they «possess for themselves neither benefit nor harm».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Run 13:16 «لا يملكون لأنفسهم نفعاً، ولا ضراً»: the span is the clause 「自分自身への益も害も有さない」."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorNote": "Run 13:16 «لا يملكون لأنفسهم نفعاً، ولا ضراً»: the span is the clause 「自分自身への益も害も有さない」.",
+     "translatorBack": "All creatures are in need of Allah and helpless; they have {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-58.deep.4",
@@ -18050,11 +18471,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -18063,8 +18484,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5) (as 51.deep.5)"
+     }
     }
    ]
   },
@@ -18088,8 +18515,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Al-Kabir: the One who has grandeur in His essence and His attributes, and grandeur in the hearts of the people of heaven and earth.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-59.meaning.1",
@@ -18106,8 +18538,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Al-Kabir, great in His essence, names and attributes.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-59.meaning.2",
@@ -18124,8 +18561,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Al-Kabir, than whom nothing is greater.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-59.easy.0",
@@ -18151,8 +18593,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Al-Kabir has grandeur in His essence and attributes. Basis: Al-Kabir: the One who has grandeur in His essence and His attributes.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-59.easy.1",
@@ -18178,8 +18625,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "And He has grandeur in the hearts of the people of heaven and earth. Basis: the same.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-59.easy.2",
@@ -18221,9 +18673,18 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Run 39:67 «جميعًا قبضته يوم القيامة»: the ja span begins with 復活の日 (the order differs from the Arabic) and holds 大地, so our words do not say «الأرض» again; mark [1] after the ayah is a cross-reference, outside the span. Run 39:67: the span begins with 復活の日, holds 大地 and 全て (the ayah's «جميعًا», which this run does not carry; no shorter span exists), and so our words do not say «الأرض» again. Decision 164: it ends at footnote mark [1], a cross-reference to 21:104."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorNote": "Run 39:67 «جميعًا قبضته يوم القيامة»: the ja span begins with 復活の日 (the order differs from the Arabic) and holds 大地, so our words do not say «الأرض» again; mark [1] after the ayah is a cross-reference, outside the span. Run 39:67: the span begins with 復活の日, holds 大地 and 全て (the ayah's «جميعًا», which this run does not carry; no shorter span exists), and so our words do not say «الأرض» again. Decision 164: it ends at footnote mark [1], a cross-reference to 21:104.",
+     "back": "Part of His greatness is this: «on the Day of Resurrection the whole earth will be within His grip». Basis: the One part of whose greatness and grandeur is this: «on the Day of Resurrection the whole earth will be within His grip, and the heavens folded in His right hand».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: the span holds «大地» (the scholar's «الأرض», just before the run) and «全て» (جميعًا); in the basis «全て» is a word the scholar does not say there, but it adds no meaning («the earth» is the whole earth), as decision 170 accepted «bagi mereka». Footnote (decision 164 (ج)): basis 39:67 [1] (the span ends at it): «同様のアーヤ*として、預言者*たち章104も参照。» (see 21:104): a cross-reference; stays",
+      "footnotes": [
+       "39:67 [1]"
+      ]
+     }
     },
     {
      "id": "name-59.deep.1",
@@ -18251,8 +18712,8 @@
      "reviewer": null,
      "review": {
       "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 2:255: the only span that says «كرسيه وسع السماوات والأرض» is «かれの玉座は、諸天と大地に広がり» (with footnote mark [3]), and 玉座 for the Kursi fails; the run is left Arabic alone (decision 145)"
+      "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+      "reason": "the draft's fail upheld, with the footnote's reason: Saeed Sato renders «كرسيه» in 2:255 as «玉座» (throne) and his footnote [3] on it says the Kursi is His footstool and not the Throne (御座). Without that footnote, which the screen does not show, «かれの玉座は、諸天と大地に広がり» reads as the Throne, so the note corrects the span's meaning and decision 164 (ج) cuts the span before the word, which leaves no span that says «كرسيه وسع السماوات والأرض» (#162, FORCE); as it and bn (decision 164); an ayah run has no English fallback (decision 152)"
      }
     },
     {
@@ -18270,8 +18731,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "And like His name Al-Azim, Al-Kabir, who has all the meanings of greatness and grandeur in His essence, names and attributes, and to whom belong all the meanings of magnifying from the elect of His creation.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-59.deep.3",
@@ -18285,12 +18751,18 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura13-aya9.html",
      "tr": "アル・ムタアールは、御方の本体と力と制圧によって、御方のすべての被造物の上に高くあられます。",
      "quotes": [],
-     "back": "Al-Mutaal is high above all His creation by His essence, His power and His subduing.",
+     "back": "Al-Muta'al, exalted above all His creation by His essence, His power and His subjugation.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Mutaal is high above all His creation by His essence, His power and His subduing.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (point 6): «المتعال» is set as the name «アル・ムタアール», as the shared text is in card 62, whose name it is; in card 59 it qualifies Al-Kabir in Sa'di's «الكبير المتعال» and the name check of card 59 does not touch it"
+     }
     },
     {
      "id": "name-59.deep.4",
@@ -18307,8 +18779,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Those who know know that the greatness of everything, however great in description, fades away beside the greatness of Al-Aliyy, Al-Azim.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-59.deep.5",
@@ -18325,8 +18802,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "So everything is under His subjugation, authority and greatness; there is no god but He and no lord besides Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-59.deep.6",
@@ -18351,9 +18833,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Run 6:59 «لا يعلمها إلا هو»: the span 「かれ（アッラー*）以外に知る者はない」 carries the translator's parenthesis naming «かれ» (no claim added); it is the relative clause on the key of the unseen."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorNote": "Run 6:59 «لا يعلمها إلا هو»: the span 「かれ（アッラー*）以外に知る者はない」 carries the translator's parenthesis naming «かれ» (no claim added); it is the relative clause on the key of the unseen.",
+     "back": "And the reality of grandeur, «which none knows but He (Allah)».",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-59.deep.7",
@@ -18365,11 +18852,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -18378,8 +18865,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5) (as 51.deep.5)"
+     }
     }
    ]
   },
@@ -18400,12 +18893,17 @@
      "url": "https://shamela.ws/book/10090/99#p2",
      "tr": "アル・カリームは、善に富む御方で、その善は感謝する者にも不信仰者にも及びます。ただし、御方の恩恵への感謝はその増加を呼び、その不信仰はその消失を呼びます。",
      "quotes": [],
-     "back": "Al-Karim is abundant in good, which covers the thankful and the unbelieving, except that thanks for His favours calls for more of them, and ingratitude for them calls for their loss.",
+     "back": "Al-Karim: abundant in good, with which He covers the grateful and the ungrateful; but thanks for His blessings calls for more of them, and ingratitude for them calls for their removal.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Karim is abundant in good, which covers the thankful and the unbelieving, except that thanks for His favours calls for more of them, and ingratitude for them calls for their loss.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-60.meaning.1",
@@ -18419,12 +18917,17 @@
      "url": "https://shamela.ws/book/10090/33#p2",
      "tr": "アル・バッル、アル・ワッハーブ、アル・カリームであり、その善行、その贈り物、その寛大さによって、存在するものすべてを包み込まれた御方です。",
      "quotes": [],
-     "back": "Al-Barr, al-Wahhab, al-Karim, who encompassed all beings with His righteousness, His gifts and His generosity.",
+     "back": "Al-Barr, Al-Wahhab, Al-Karim, who has encompassed all beings with His goodness, His gifts and His generosity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Barr, al-Wahhab, al-Karim, who encompassed all beings with His righteousness, His gifts and His generosity.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-60.easy.0",
@@ -18447,12 +18950,17 @@
       "tr": "アル・カリームは、善に富む御方で、その善は感謝する者にも不信仰者にも及びます。",
       "quotes": []
      },
-     "back": "Al-Karim is abundant in good, which covers the thankful and the unbelieving.",
+     "back": "Al-Karim is abundant in good, with which He covers the grateful and the ungrateful. Basis: the same.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Al-Karim is abundant in good, which covers the thankful and the unbelieving.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-60.easy.1",
@@ -18475,12 +18983,17 @@
       "tr": "ただし、御方の恩恵への感謝はその増加を呼び、その不信仰はその消失を呼びます。",
       "quotes": []
      },
-     "back": "And thanks for His favours is a cause of their increase, and ingratitude for them is a cause of their loss.",
+     "back": "Thanks for His blessings is a cause of their increase, and ingratitude a cause of their removal. Basis: but thanks for His blessings calls for more of them, and ingratitude calls for their removal.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "And thanks for His favours is a cause of their increase, and ingratitude for them is a cause of their loss.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-60.easy.2",
@@ -18518,13 +19031,22 @@
        }
       ]
      },
-     "back": "And it is not right for a person to be deceived by his Lord's generosity and so disobey Him.",
+     "back": "It is not right for a person to be deceived by his Lord's generosity and so disobey Him. Basis: rather, the meaning of this ayah is: «what has deceived you», son of Adam, concerning «your Lord, the Most Noble», that is, the Great, so that you dared to disobey Him and met Him with what is unbefitting.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Run {2} 82:6 «بربك الكريم»: the span 「貴い*お方であるあなたの主*」 says the words but not the preposition «ب»; the translator's parenthesis （への義務の遂行） lies outside the span. Run {1} ends before footnote mark [1], a note on the interpretations of «欺いたもの» (the Shaytan, ignorance)."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorNote": "Run {2} 82:6 «بربك الكريم»: the span 「貴い*お方であるあなたの主*」 says the words but not the preposition «ب»; the translator's parenthesis （への義務の遂行） lies outside the span. Run {1} ends before footnote mark [1], a note on the interpretations of «欺いたもの» (the Shaytan, ignorance).",
+     "translatorBack": "And it is not right for a person to be deceived by his Lord's generosity and so disobey Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "basis: «貴い*» is Saeed Sato's word for «الكريم» (as «最も貴い» for «الأكرم» in 96:3), and the scholar glosses it «العظيم», so the span says the run (unlike zh's «仁慈», which failed). Footnote (decision 164 (ج)): 82:6 [1] (the first span ends at it): «彼を「欺いたもの」の解釈には、「シャイターン*」「無知」といった諸説がある» (on what deceived him there are views: Satan, ignorance): it names views and neither restricts nor corrects the scholar's reading; stays",
+      "footnotes": [
+       "82:6 [1]"
+      ]
+     }
     },
     {
      "id": "name-60.deep.1",
@@ -18538,12 +19060,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura82-aya6.html",
      "tr": "至高なる御方は、主の御権利において怠り、御方が怒られることに大胆な人間を、咎めて言われます。",
      "quotes": [],
-     "back": "The Exalted says, rebuking the human being who falls short in the right of his Lord and is bold toward what angers Him.",
+     "back": "He, the Exalted, speaks reproaching the person who falls short in his Lord's right and is bold toward what angers Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "The Exalted says, rebuking the human being who falls short in the right of his Lord and is bold toward what angers Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-60.deep.2",
@@ -18557,12 +19084,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya6.html",
      "tr": "これは、一部の人々が思い込むような、答えへの導きではなく、警告です。",
      "quotes": [],
-     "back": "This is a threat, not as some people imagine, a guidance to the answer.",
+     "back": "This is a threat, not, as some people imagine, guidance to the answer.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "This is a threat, not as some people imagine, a guidance to the answer.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-60.deep.3",
@@ -18579,8 +19111,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "So no creature can do without His kindness and goodness for the blink of an eye.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-60.deep.4",
@@ -18594,12 +19131,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura82-aya6.html",
      "tr": "それは、御方の権利に対する、あなたの軽視によるのか。それとも、御方の懲罰に対する、あなたの蔑視によるのか。それとも、御方の報いに対する、あなたの信仰の欠如によるのか。",
      "quotes": [],
-     "back": "Is it from your taking His rights lightly? Or your despising His punishment? Or your lack of faith in His recompense?",
+     "back": "Was it your making light of His rights? Or your contempt for His punishment? Or your lack of faith in His recompense?",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "translatorBack": "Is it from your taking His rights lightly? Or your despising His punishment? Or your lack of faith in His recompense?",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-60.deep.5",
@@ -18616,8 +19158,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "These names show the vastness of His mercy and of His gifts, with which He has covered all existence as His wisdom requires.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-60.deep.6",
@@ -18629,11 +19176,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
-     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願する»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
+     "tr": "それらのお名前が最も美しいものであることの完全さの一つは、御方がそれらによってのみ祈願されるということです。それゆえ御方は言われました：«それによってかれに祈願するのだ»。これは崇拝としての祈願と請願としての祈願の両方を含み、あらゆる願い事において、その願い事にふさわしいお名前で御方に祈願するのです。",
      "quotes": [
       {
        "kind": "human",
-       "text": "それによってかれに祈願する",
+       "text": "それによってかれに祈願するのだ",
        "source": "quran:7:180",
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
        "span": true
@@ -18642,8 +19189,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "back": "Part of the perfection of their being most beautiful is that He is called upon by them alone; that is why He said: «so call upon Him by them». This includes the supplication of worship and the supplication of asking: in every request He is called upon by the name that fits that request.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span of 7:180 now keeps «のだ», Saeed Sato's imperative; «それによってかれに祈願する» alone reads as a statement, while the run is a command (as 1.deep.6) (as 41.deep.5) (as 50.deep.5) (as 51.deep.5)"
+     }
     }
    ]
   },
