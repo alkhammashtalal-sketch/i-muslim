@@ -1969,6 +1969,24 @@
    "translit": "Abū Wāʾil",
    "render": "Абу Воил",
    "back": "Abu Wa'il"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "ас-Саъдий",
+   "back": "as-Sa'di"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "aṭ-Ṭabarānī",
+   "render": "ат-Табароний",
+   "back": "at-Tabarani"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "Шайхулислом",
+   "back": "Shaykh al-Islam"
   }
  },
  "templates": {
