@@ -15,6 +15,7 @@ import type { Env } from '../src/index'
 import { meaningsOf } from '../src/meaning'
 import { handleReader } from '../src/reader'
 import { LANG_REGISTRY } from '../../shared/langs'
+import { meaningExcluded } from '../../shared/meaning-exclusions'
 import { tafsirPlace, translatorFootnotes } from '../../web/src/quran/tafsir-place'
 import served from '../../data/served-langs.json'
 // @ts-expect-error a plain .mjs script
@@ -96,6 +97,11 @@ describe('the tafsir place in the reader’s language (add-on 0072-add160 §أ1)
         for (const a of rows) {
           const m = got.get(`quran:${a.sura}:${a.aya}`)
           const fn = translatorFootnotes(m)
+          // a meaning hidden by shared/meaning-exclusions.json (decisions-1.3 #202 (ب)) takes its footnotes with it
+          if (meaningExcluded(code, Number(a.sura), Number(a.aya), key)) {
+            expect(m, `${code} ${a.sura}:${a.aya}`).toBeUndefined()
+            continue
+          }
           if (!a.footnotes?.trim()) {
             expect(fn, `${code} ${a.sura}:${a.aya}`).toBeNull()
             continue
@@ -110,7 +116,8 @@ describe('the tafsir place in the reader’s language (add-on 0072-add160 §أ1)
       counts[code] = shown
     }
     // the ayat whose barrier closes (scripts/audit/lang-barrier.mjs counts the same)
-    expect(counts).toEqual({ ur: 4813, ru: 73, sw: 55, ha: 1076, de: 28, so: 1137, am: 33, yo: 894, pt: 1972 })
+    // (ha 1,074: 27:48 and 27:54 carry a footnote and their meanings are hidden, decisions-1.3 #202 (ب))
+    expect(counts).toEqual({ ur: 4813, ru: 73, sw: 55, ha: 1074, de: 28, so: 1137, am: 33, yo: 894, pt: 1972 })
   }, 120_000)
 
   const SQL = path.join(PROCESSED, 'mokhtasar-qe.sql')

@@ -36,6 +36,7 @@ import { pathToFileURL } from 'node:url'
 // The Worker's own highlight rule (kept free of imports for Node's type stripping, as scripts/daily/adhkar-review.mjs
 // reads it): a dhikr of the other categories shows its Hisn al-Muslim meaning only under its highlighted box.
 import { highlightFor } from '../../worker/src/adhkar-rules.ts'
+import { MEANING_EXCLUSIONS, meaningExcluded } from '../index/meaning-exclusions.mjs'
 
 export const ROOT = path.resolve(import.meta.dirname, '../..')
 // PROCESSED_DIR=<dir> reads data/processed from another checkout (a worktree has none of its own).
@@ -313,10 +314,15 @@ export async function audit(opts = {}) {
 
   // == ayah: the meaning beside each ayah (web/src/v2/reading; worker/src/meaning.ts), and the word by word. ========
   // A language whose meanings are not all there shows Sahih International, labelled (shared/langs.ts `meanings`).
+  // The meanings hidden by shared/meaning-exclusions.json (decisions-1.3 #202 (ب): a row that belongs to another ayah)
+  // show Sahih International in their place, as a language with no translation does: English only, said in `via`.
+  const hiddenOf = (l) => (entry[l]?.meanings === 'quranenc' ? MEANING_EXCLUSIONS.filter((e) => e.lang === l && e.source_key === entry[l].quranenc).reduce((n, e) => n + e.ayat.length, 0) : 0)
   for (const l of NON_AR) {
-    const rows = Math.min(AYAT, l === 'en' ? served.quran.sahih_international : (servedOf[l]?.meanings?.rows ?? 0))
+    const hidden = l === 'en' ? 0 : hiddenOf(l)
+    const rows = Math.max(0, Math.min(AYAT, l === 'en' ? served.quran.sahih_international : (servedOf[l]?.meanings?.rows ?? 0)) - hidden)
     T.add(l, 'ayah', 'meaning', 'human', rows)
     T.add(l, 'ayah', 'meaning', l === 'en' ? 'arabicOnly' : 'englishOnly', AYAT - rows)
+    if (hidden) T.viaAdd(l, 'ayah.meaning:hidden-202', hidden)
     // the word by word (the word sheet, web/src/quran/word-meanings.ts; add-on 0072-add130 §1.3, item A7 of 1.3): QUL's
     // words in the language, or Quran Foundation's (Persian and Tamil, worker/src/qf-wbw.ts, read while the Worker's
     // QF_WBW is on). A language with neither shows no word meaning at all since add-on 0072-add177 §2 (Talal, 15 November
@@ -412,7 +418,9 @@ export async function audit(opts = {}) {
     T.add(l, 'tafsir', 'mukhtasar', 'human', n)
     // no al-Mukhtasar: the translator's footnotes where the shown QuranEnc translation has one on the ayah
     const fkey = !key && entry[l].meanings === 'quranenc' ? entry[l].quranenc : null
+    // the footnotes go with a hidden meaning (shared/meaning-exclusions.json; web/src/quran/tafsir-place.ts reads them from it)
     const own = fkey ? footnotedIn(path.join(QE, fkey)) : null
+    if (own) for (const a of [...own]) if (meaningExcluded({ lang: l, sura: Number(a.split(':')[0]), aya: Number(a.split(':')[1]), source_key: fkey })) own.delete(a)
     const other = !key && NOTES[l] ? footnotedIn(P(NOTES[l].staged)) : null
     if (NOTES[l] && !key && other === null) T.notes.push(`tafsir: ${NOTES[l].staged} absent; ${NOTES[l].key}'s footnotes not counted`)
     const sd = !key && saadiOf[l] ? saadiOf[l] : new Set()

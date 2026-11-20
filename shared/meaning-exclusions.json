@@ -1,0 +1,15 @@
+{
+ "_about": "Ayah meanings hidden from display although their source file has them (decisions-1.3 #202 (ب)): a row whose text belongs to another ayah. Hidden, never edited: data/raw and data/processed keep the source as received, and D1's rows stay. Each entry is matched by language, QuranEnc key and ayah; where it matches, the app shows what it shows for a language with no translation (Sahih International in English, beside the Arabic), and the translator's footnotes on that ayah go with the meaning. Read by worker/src/meaning.ts and worker/src/anylang/rich.ts (the Worker's reads), web/src/native/offline.ts (meanings already on a device), scripts/index/load-translations.mjs (what is loaded to D1), scripts/translate/check.mjs (a quote of the ayah's human meaning) and scripts/audit/lang-barrier.mjs (counted as English only). `version` is the edition the shift was read in: worker/test/meaning-exclusions-202.test.ts fails when data/processed holds another, so a new edition is checked again before the entry stays or goes. Undone by removing the entry.",
+ "entries": [
+  {
+   "lang": "ha",
+   "source": "quranenc.com (ط)",
+   "source_key": "hausa_gummi",
+   "version": "1.2.2",
+   "sura": 27,
+   "ayat": [48, 49, 50, 51, 52, 53, 54, 55],
+   "decision": "decisions-1.3 #202 (ب), 20 November 2026",
+   "why": "إزاحة ترقيم Gummi في ملف QuranEnc نفسه: المدخل 48 فيه ترجمة 48 و49 معًا، والمداخل 49–54 فيها معنى الآية التالية، والمدخل 55 ترجمة ثانية لـ55، ومن 56 تستقيم. عرض معنى آية تحت آية أخرى خطأ في نسبة الكلام إلى الله، فتُخفى وتظهر الإنجليزية مكانها، دون تعديل نص المصدر، حتى يصححه المصدر (والمراسلة إلى QuranEnc لطلال)."
+  }
+ ]
+}
