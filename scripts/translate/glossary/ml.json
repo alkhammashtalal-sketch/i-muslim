@@ -1791,6 +1791,18 @@
    "translit": "Ismāʿīl",
    "render": "ഇസ്മാഈൽ",
    "back": "Isma'il"
+  },
+  "name.wahb": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "വഹ്ബ് ബ്നു മുനബ്ബിഹ്",
+   "back": "Wahb ibn Munabbih"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "മുജാഹിദ്",
+   "back": "Mujahid"
   }
  },
  "templates": {
