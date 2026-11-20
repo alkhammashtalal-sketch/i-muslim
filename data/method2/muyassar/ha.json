@@ -10,6 +10,308 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:25:1",
+   "ar": "عَظُمَتْ بركات الله، وكثرت خيراته، وكملت أوصافه سبحانه وتعالى الذي نزَّل القرآن الفارق بين الحق والباطل على عبده محمد صلى الله عليه وسلم؛ ليكون رسولا للإنس والجن، مخوِّفًا لهم من عذاب الله.",
+   "sentences": [
+    "Albarkar Allah ta girma, kuma alherinSa ya yawaita, kuma siffõfinSa sun cika, Mai tsarki, Maɗaukaki, wanda Ya saukar da Alƙur'ãni mai rarrabẽwa tsakãnin gaskiya da ƙarya a kan bãwanSa Muhammadu ﷺ;",
+    "dõmin ya kasance Manzo ga mutãne da aljannu, yanã tsõratar da su daga azãbar Allah."
+   ],
+   "text": "Albarkar Allah ta girma, kuma alherinSa ya yawaita, kuma siffõfinSa sun cika, Mai tsarki, Maɗaukaki, wanda Ya saukar da Alƙur'ãni mai rarrabẽwa tsakãnin gaskiya da ƙarya a kan bãwanSa Muhammadu ﷺ; dõmin ya kasance Manzo ga mutãne da aljannu, yanã tsõratar da su daga azãbar Allah.",
+   "backSentences": [
+    "The blessing of Allah has become great, and His goodness has increased, and His attributes have become complete, the Glorified, the Exalted, who sent down the Quran that separates between truth and falsehood upon His servant Muhammad ﷺ;",
+    "so that he may be a messenger to humans and jinn, warning them of the punishment of Allah."
+   ],
+   "backTranslation": "The blessing of Allah has become great, and His goodness has increased, and His attributes have become complete, the Glorified, the Exalted, who sent down the Quran that separates between truth and falsehood upon His servant Muhammad ﷺ; so that he may be a messenger to humans and jinn, warning them of the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.saw",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:2",
+   "ar": "الذي له ملك السموات والأرض، ولم يتخذ ولدًا، ولم يكن له شريك في ملكه، وهو الذي خلق كل شيء، فسوَّاه على ما يناسبه من الخلق وَفْق ما تقتضيه حكمته دون نقص أو خلل.",
+   "sentences": [
+    "“wanda Yake da mulkin sammai da ƙasa kuma bai riƙi abin haihuwa ba, kuma abõkin tãrayya bai kasance a gare Shi ba a cikin mulkin Sa” [Sũrar Al-Furqan 25:2, ma'anar Alƙur'ãni ta Gummi], kuma Shĩ ne wanda “Ya halitta dukan kowane abu” [Sũrar Al-Furqan 25:2, ma'anar Alƙur'ãni ta Gummi], sai Ya daidaita shi a kan abin da ya dace da shi na halitta, bisa ga abin da hikimarSa ta ƙunsa, bã tare da gazawa kõ aibi."
+   ],
+   "text": "“wanda Yake da mulkin sammai da ƙasa kuma bai riƙi abin haihuwa ba, kuma abõkin tãrayya bai kasance a gare Shi ba a cikin mulkin Sa” [Sũrar Al-Furqan 25:2, ma'anar Alƙur'ãni ta Gummi], kuma Shĩ ne wanda “Ya halitta dukan kowane abu” [Sũrar Al-Furqan 25:2, ma'anar Alƙur'ãni ta Gummi], sai Ya daidaita shi a kan abin da ya dace da shi na halitta, bisa ga abin da hikimarSa ta ƙunsa, bã tare da gazawa kõ aibi.",
+   "backSentences": [
+    "“who has the dominion of the heavens and earth, and has not taken a child, and a partner has not been to Him in His dominion” [Al-Furqan 25:2, Gummi's translation of the meanings], and He is the One who “created each and every thing” [Al-Furqan 25:2, Gummi's translation of the meanings], then He set it right in what suits it of creation, according to what His wisdom requires, without deficiency or defect."
+   ],
+   "backTranslation": "“who has the dominion of the heavens and earth, and has not taken a child, and a partner has not been to Him in His dominion” [Al-Furqan 25:2, Gummi's translation of the meanings], and He is the One who “created each and every thing” [Al-Furqan 25:2, Gummi's translation of the meanings], then He set it right in what suits it of creation, according to what His wisdom requires, without deficiency or defect.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "25:2",
+     "sura": 25,
+     "aya": 2,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wanda Yake da mulkin sammai da ƙasa kuma bai riƙi abin haihuwa ba, kuma abõkin tãrayya bai kasance a gare Shi ba a cikin mulkin Sa",
+     "ar": "الَّذِي لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَلَمْ يَتَّخِذْ وَلَدًا وَلَمْ يَكُن لَّهُ شَرِيكٌ فِي الْمُلْكِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "25:2",
+     "sura": 25,
+     "aya": 2,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ya halitta dukan kowane abu",
+     "ar": "وَخَلَقَ كُلَّ شَيْءٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:3",
+   "ar": "واتخذ مشركو العرب معبودات من دون الله لا تستطيع خَلْق شيء، والله خلقها وخلقهم، ولا تملك لنفسها دَفْعَ ضر أو جلب نفع، ولا تستطيع إماتة حي أو إحياء ميت، أو بعث أحد من الأموات حيًا من قبره.",
+   "sentences": [
+    "Kuma mushirikan Larabawa suka riƙi abũbuwan bautawa baicin Allah, waɗanda bã su iya halittar kõme, alhãli Allah Shĩ ne Ya halitta su, Ya kuma halitta su, kuma bã su mallakar kãre cũta kõ jawo amfãni ga kansu, kuma bã su iya kashe mai rai kõ rãyar da matacce, kõ tãyar da wani daga cikin matattu rai daga kabarinsa."
+   ],
+   "text": "Kuma mushirikan Larabawa suka riƙi abũbuwan bautawa baicin Allah, waɗanda bã su iya halittar kõme, alhãli Allah Shĩ ne Ya halitta su, Ya kuma halitta su, kuma bã su mallakar kãre cũta kõ jawo amfãni ga kansu, kuma bã su iya kashe mai rai kõ rãyar da matacce, kõ tãyar da wani daga cikin matattu rai daga kabarinsa.",
+   "backSentences": [
+    "And the polytheists of the Arabs took gods besides Allah which are unable to create anything, while Allah created them and created them [the worshippers], and they do not possess warding off harm or bringing benefit for themselves, and are unable to cause a living one to die or to give life to the dead, or to raise anyone of the dead alive from his grave."
+   ],
+   "backTranslation": "And the polytheists of the Arabs took gods besides Allah which are unable to create anything, while Allah created them and created them [the worshippers], and they do not possess warding off harm or bringing benefit for themselves, and are unable to cause a living one to die or to give life to the dead, or to raise anyone of the dead alive from his grave.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:4",
+   "ar": "وقال الكافرون بالله: ما هذا القرآن إلا كذب وبهتان اختلقه محمد، وأعانه على ذلك أناس آخرون، فقد ارتكبوا ظلمًا فظيعًا، وأتوا زورًا شنيعًا؛ فالقرآن ليس مما يمكن لبشر أن يختلقه.",
+   "sentences": [
+    "Kuma kãfirai da Allah suka ce: Wannan Alƙur'ãni bã kõme ba ne fãce ƙarya da ƙirƙira wanda Muhammadu ya ƙirƙira, kuma waɗansu mutãne na dabam suka taimake shi a kan haka, to, lalle sun aikata zãlunci mai muni da ƙarya mai muni;",
+    "dõmin Alƙur'ãni bã daga abin da mutum zai iya ƙirƙira shi ba."
+   ],
+   "text": "Kuma kãfirai da Allah suka ce: Wannan Alƙur'ãni bã kõme ba ne fãce ƙarya da ƙirƙira wanda Muhammadu ya ƙirƙira, kuma waɗansu mutãne na dabam suka taimake shi a kan haka, to, lalle sun aikata zãlunci mai muni da ƙarya mai muni; dõmin Alƙur'ãni bã daga abin da mutum zai iya ƙirƙira shi ba.",
+   "backSentences": [
+    "And the disbelievers in Allah said: This Quran is nothing but a lie and a fabrication which Muhammad fabricated, and other people helped him in that, so indeed they have committed a terrible wrong and a terrible falsehood;",
+    "because the Quran is not among what a human being could fabricate."
+   ],
+   "backTranslation": "And the disbelievers in Allah said: This Quran is nothing but a lie and a fabrication which Muhammad fabricated, and other people helped him in that, so indeed they have committed a terrible wrong and a terrible falsehood; because the Quran is not among what a human being could fabricate.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:5",
+   "ar": "وقالوا عن القرآن: هو أحاديث الأولين المسطرة في كتبهم، استنسخها محمد، فهي تُقْرَأ عليه صباحًا ومساء.",
+   "sentences": [
+    "Kuma suka ce game da Alƙur'ãni: Shĩ labãrin mutãnen farko ne da aka rubũta a cikin littattafansu, Muhammadu ya rubũta su, sai ana karanta su a gare shi sãfe da yamma."
+   ],
+   "text": "Kuma suka ce game da Alƙur'ãni: Shĩ labãrin mutãnen farko ne da aka rubũta a cikin littattafansu, Muhammadu ya rubũta su, sai ana karanta su a gare shi sãfe da yamma.",
+   "backSentences": [
+    "And they said about the Quran: It is the tales of the earlier people, written in their books, Muhammad copied them, so they are recited to him morning and evening."
+   ],
+   "backTranslation": "And they said about the Quran: It is the tales of the earlier people, written in their books, Muhammad copied them, so they are recited to him morning and evening.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:6",
+   "ar": "قل - أيها الرسول - لهؤلاء الكفار: إن الذي أنزل القرآن هو الله الذي أحاط علمه بما في السموات والأرض، إنه كان غفورًا لمن تاب من الذنوب والمعاصي، رحيمًا بهم حيث لم يعاجلهم بالعقوبة.",
+   "sentences": [
+    "Ka ce – yã kai Manzo – wa waɗannan kãfirai: Lalle wanda Ya saukar da Alƙur'ãni, shi ne Allah, wanda iliminSa ya kewaye abin da ke “a cikin, sammai da ƙasane” [Sũrar Al-Furqan 25:6, ma'anar Alƙur'ãni ta Gummi], “Lalle ne shĩ Ya kasance Mai gãfara” [Sũrar Al-Furqan 25:6, ma'anar Alƙur'ãni ta Gummi] ga wanda ya tũba daga zunubai da sãɓo, Mai jin ƙai a gare su, dõmin bai gaggauta musu da uƙũba ba."
+   ],
+   "text": "Ka ce – yã kai Manzo – wa waɗannan kãfirai: Lalle wanda Ya saukar da Alƙur'ãni, shi ne Allah, wanda iliminSa ya kewaye abin da ke “a cikin, sammai da ƙasane” [Sũrar Al-Furqan 25:6, ma'anar Alƙur'ãni ta Gummi], “Lalle ne shĩ Ya kasance Mai gãfara” [Sũrar Al-Furqan 25:6, ma'anar Alƙur'ãni ta Gummi] ga wanda ya tũba daga zunubai da sãɓo, Mai jin ƙai a gare su, dõmin bai gaggauta musu da uƙũba ba.",
+   "backSentences": [
+    "Say – O Messenger – to these disbelievers: Indeed the One who sent down the Quran is Allah, whose knowledge encompasses what is “in, the heavens and the earth” [Al-Furqan 25:6, Gummi's translation of the meanings], “Indeed He was Forgiving” [Al-Furqan 25:6, Gummi's translation of the meanings] to whoever repented of sins and disobedience, Merciful to them, since He did not hasten punishment upon them."
+   ],
+   "backTranslation": "Say – O Messenger – to these disbelievers: Indeed the One who sent down the Quran is Allah, whose knowledge encompasses what is “in, the heavens and the earth” [Al-Furqan 25:6, Gummi's translation of the meanings], “Indeed He was Forgiving” [Al-Furqan 25:6, Gummi's translation of the meanings] to whoever repented of sins and disobedience, Merciful to them, since He did not hasten punishment upon them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.quran",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "25:6",
+     "sura": 25,
+     "aya": 6,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "a cikin, sammai da ƙasane",
+     "ar": "فِي السَّمَاوَاتِ وَالْأَرْضِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "25:6",
+     "sura": 25,
+     "aya": 6,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne shĩ Ya kasance Mai gãfara",
+     "ar": "إِنَّهُ كَانَ غَفُورًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:7",
+   "ar": "وقال المشركون: ما لهذا الذي يزعم أنه رسول الله (يعنون محمدًا صلى الله عليه وسلم) يأكل الطعام مثلنا، ويمشي في الأسواق لطلب الرزق؟ فهلا أرسل الله معه مَلَكًا يشهد على صدقه، أو يهبط عليه من السماء كنز من مال، أو تكون له حديقة عظيمة يأكل من ثمرها، وقال هؤلاء الظالمون المكذبون: ما تتبعون أيها المؤمنون إلا رجلا به سحر غلب على عقله.",
+   "sentences": [
+    "Kuma mushirikai suka ce: Mẽne ne ga wannan wanda yake riyãwar shi Manzon Allah ne (sunã nufin Muhammadu ﷺ), yanã cin abinci kamar mu, kuma yanã tafiya a cikin kasuwõyi dõmin neman arziki?",
+    "Don me Allah bai aiko malã'ika tãre da shi ba, ya yi shaida a kan gaskiyarsa, kõ kuwa wata taska ta saukar masa daga sama, kõ kuwa wata babbar gõna ta kasance a gare shi, yanã ci daga gare ta, kuma waɗannan azzãlumai mãsu ƙaryatãwa suka ce: Bã ku bin kõwa – yã ku mũminai – fãce wani mutum wanda sihiri yã rinjãye shi a kan hankalinsa."
+   ],
+   "text": "Kuma mushirikai suka ce: Mẽne ne ga wannan wanda yake riyãwar shi Manzon Allah ne (sunã nufin Muhammadu ﷺ), yanã cin abinci kamar mu, kuma yanã tafiya a cikin kasuwõyi dõmin neman arziki? Don me Allah bai aiko malã'ika tãre da shi ba, ya yi shaida a kan gaskiyarsa, kõ kuwa wata taska ta saukar masa daga sama, kõ kuwa wata babbar gõna ta kasance a gare shi, yanã ci daga gare ta, kuma waɗannan azzãlumai mãsu ƙaryatãwa suka ce: Bã ku bin kõwa – yã ku mũminai – fãce wani mutum wanda sihiri yã rinjãye shi a kan hankalinsa.",
+   "backSentences": [
+    "And the polytheists said: What is it with this one who claims he is the Messenger of Allah (they mean Muhammad ﷺ), who eats food like us, and walks in the markets to seek provision?",
+    "Why did Allah not send an angel with him, who would bear witness to his truthfulness, or a treasure be sent down to him from the sky, or a great garden be his, from which he eats, and these wrongdoing deniers said: You follow nobody – O believers – but a man whom magic has overcome in his mind."
+   ],
+   "backTranslation": "And the polytheists said: What is it with this one who claims he is the Messenger of Allah (they mean Muhammad ﷺ), who eats food like us, and walks in the markets to seek provision? Why did Allah not send an angel with him, who would bear witness to his truthfulness, or a treasure be sent down to him from the sky, or a great garden be his, from which he eats, and these wrongdoing deniers said: You follow nobody – O believers – but a man whom magic has overcome in his mind.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:8",
+   "ar": "وقال المشركون: ما لهذا الذي يزعم أنه رسول الله (يعنون محمدًا صلى الله عليه وسلم) يأكل الطعام مثلنا، ويمشي في الأسواق لطلب الرزق؟ فهلا أرسل الله معه مَلَكًا يشهد على صدقه، أو يهبط عليه من السماء كنز من مال، أو تكون له حديقة عظيمة يأكل من ثمرها، وقال هؤلاء الظالمون المكذبون: ما تتبعون أيها المؤمنون إلا رجلا به سحر غلب على عقله.",
+   "sentences": [
+    "Kuma mushirikai suka ce: Mẽne ne ga wannan wanda yake riyãwar shi Manzon Allah ne (sunã nufin Muhammadu ﷺ), yanã cin abinci kamar mu, kuma yanã tafiya a cikin kasuwõyi dõmin neman arziki?",
+    "Don me Allah bai aiko malã'ika tãre da shi ba, ya yi shaida a kan gaskiyarsa, kõ kuwa wata taska ta saukar masa daga sama, kõ kuwa wata babbar gõna ta kasance a gare shi, yanã ci daga gare ta, kuma waɗannan azzãlumai mãsu ƙaryatãwa suka ce: Bã ku bin kõwa – yã ku mũminai – fãce wani mutum wanda sihiri yã rinjãye shi a kan hankalinsa."
+   ],
+   "text": "Kuma mushirikai suka ce: Mẽne ne ga wannan wanda yake riyãwar shi Manzon Allah ne (sunã nufin Muhammadu ﷺ), yanã cin abinci kamar mu, kuma yanã tafiya a cikin kasuwõyi dõmin neman arziki? Don me Allah bai aiko malã'ika tãre da shi ba, ya yi shaida a kan gaskiyarsa, kõ kuwa wata taska ta saukar masa daga sama, kõ kuwa wata babbar gõna ta kasance a gare shi, yanã ci daga gare ta, kuma waɗannan azzãlumai mãsu ƙaryatãwa suka ce: Bã ku bin kõwa – yã ku mũminai – fãce wani mutum wanda sihiri yã rinjãye shi a kan hankalinsa.",
+   "backSentences": [
+    "And the polytheists said: What is it with this one who claims he is the Messenger of Allah (they mean Muhammad ﷺ), who eats food like us, and walks in the markets to seek provision?",
+    "Why did Allah not send an angel with him, who would bear witness to his truthfulness, or a treasure be sent down to him from the sky, or a great garden be his, from which he eats, and these wrongdoing deniers said: You follow nobody – O believers – but a man whom magic has overcome in his mind."
+   ],
+   "backTranslation": "And the polytheists said: What is it with this one who claims he is the Messenger of Allah (they mean Muhammad ﷺ), who eats food like us, and walks in the markets to seek provision? Why did Allah not send an angel with him, who would bear witness to his truthfulness, or a treasure be sent down to him from the sky, or a great garden be his, from which he eats, and these wrongdoing deniers said: You follow nobody – O believers – but a man whom magic has overcome in his mind.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:9",
+   "ar": "انظر - أيها الرسول - كيف قال المكذبون في حقك تلك الأقوال العجيبة التي تشبه -لغرابتها- الأمثال؛ ليتوصلوا إلى تكذيبك؟ فبَعُدوا بذلك عن الحق، فلا يجدون سبيلا إليه؛ ليصححوا ما قالوه فيك من الكذب والافتراء.",
+   "sentences": [
+    "Ka dũba – yã kai Manzo – yadda mãsu ƙaryatãwa suka yi magana game da kai, waɗannan maganganu na mãmãki waɗanda suke kama da misãlai sabõda baƙon su;",
+    "dõmin su kai ga ƙaryata ka?",
+    "Sai suka yi nĩsa da gaskiya sabõda haka, sai bã su sãmun wata hanya zuwa gare ta;",
+    "dõmin su gyãra abin da suka faɗa a kanka na ƙarya da ƙirƙira."
+   ],
+   "text": "Ka dũba – yã kai Manzo – yadda mãsu ƙaryatãwa suka yi magana game da kai, waɗannan maganganu na mãmãki waɗanda suke kama da misãlai sabõda baƙon su; dõmin su kai ga ƙaryata ka? Sai suka yi nĩsa da gaskiya sabõda haka, sai bã su sãmun wata hanya zuwa gare ta; dõmin su gyãra abin da suka faɗa a kanka na ƙarya da ƙirƙira.",
+   "backSentences": [
+    "Look – O Messenger – how the deniers spoke about you, those wondrous sayings that resemble – for their strangeness – comparisons;",
+    "so that they may arrive at denying you?",
+    "So they went far from the truth because of that, so they find no way to it;",
+    "so that they may correct what they said about you of falsehood and fabrication."
+   ],
+   "backTranslation": "Look – O Messenger – how the deniers spoke about you, those wondrous sayings that resemble – for their strangeness – comparisons; so that they may arrive at denying you? So they went far from the truth because of that, so they find no way to it; so that they may correct what they said about you of falsehood and fabrication.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:10",
+   "ar": "عَظُمَتْ بركات الله، وكَثُرَتْ خيراته، الذي إن شاء جعل لك - أيها الرسول - خيرًا مما تمنَّوه لك، فجعل لك في الدنيا حدائق كثيرة تتخللها الأنهار، وجعل لك فيها قصورًا عظيمة.",
+   "sentences": [
+    "Albarkar Allah ta girma, kuma alherinSa ya yawaita, “wanda idan Ya so, Yã sanya maka mafi alhẽri” [Sũrar Al-Furqan 25:10, ma'anar Alƙur'ãni ta Gummi] – yã kai Manzo – daga abin da suka yi fatan sa maka, sai Ya sanya maka a dũniya gõnaki masu yawa, ƙõramu na gudãna a tsakãninsu, kuma Ya sanya maka manyan gidãje a cikinsu."
+   ],
+   "text": "Albarkar Allah ta girma, kuma alherinSa ya yawaita, “wanda idan Ya so, Yã sanya maka mafi alhẽri” [Sũrar Al-Furqan 25:10, ma'anar Alƙur'ãni ta Gummi] – yã kai Manzo – daga abin da suka yi fatan sa maka, sai Ya sanya maka a dũniya gõnaki masu yawa, ƙõramu na gudãna a tsakãninsu, kuma Ya sanya maka manyan gidãje a cikinsu.",
+   "backSentences": [
+    "The blessing of Allah has become great, and His goodness has increased, “who, if He wills, made for you better” [Al-Furqan 25:10, Gummi's translation of the meanings] – O Messenger – than what they wished for you, so He made for you in the world many gardens with rivers running through them, and made for you great palaces in them."
+   ],
+   "backTranslation": "The blessing of Allah has become great, and His goodness has increased, “who, if He wills, made for you better” [Al-Furqan 25:10, Gummi's translation of the meanings] – O Messenger – than what they wished for you, so He made for you in the world many gardens with rivers running through them, and made for you great palaces in them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "25:10",
+     "sura": 25,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wanda idan Ya so, Yã sanya maka mafi alhẽri",
+     "ar": "الَّذِي إِن شَاءَ جَعَلَ لَكَ خَيْرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:11",
+   "ar": "وما كذبوك؛ لأنك تأكل الطعام، وتمشي في الأسواق، بل كذَّبوا بيوم القيامة وما فيه من جزاء، وأعتدنا لمن كذب بالساعة نارًا حارة تُسَعَّر بهم.",
+   "sentences": [
+    "Kuma bã su ƙaryata ka ba;",
+    "dõmin kanã cin abinci, kuma kanã tafiya a cikin kasuwõyi, sai dai sun ƙaryata Rãnar Ƙiyãma da abin da yake a cikinta na sakamako, kuma Mun yi tattalin wuta mai zãfi ga wanda ya ƙaryata Sã'a, wadda ake ƙõna su da ita."
+   ],
+   "text": "Kuma bã su ƙaryata ka ba; dõmin kanã cin abinci, kuma kanã tafiya a cikin kasuwõyi, sai dai sun ƙaryata Rãnar Ƙiyãma da abin da yake a cikinta na sakamako, kuma Mun yi tattalin wuta mai zãfi ga wanda ya ƙaryata Sã'a, wadda ake ƙõna su da ita.",
+   "backSentences": [
+    "And they did not deny you;",
+    "because you eat food and walk in the markets, but they denied the Day of Resurrection and what is in it of recompense, and We have prepared a burning fire for whoever denied the Hour, with which they are set ablaze."
+   ],
+   "backTranslation": "And they did not deny you; because you eat food and walk in the markets, but they denied the Day of Resurrection and what is in it of recompense, and We have prepared a burning fire for whoever denied the Hour, with which they are set ablaze.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:25:12",
    "ar": "إذا رأت النار هؤلاء المكذبين يوم القيامة من مكان بعيد، سمعوا صوت غليانها وزفيرها، من شدة تغيظها منهم.",
    "sentences": [
