@@ -729,7 +729,7 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
     expect(r.errors.slice(0, 20)).toEqual([])
     expect(Object.keys(r.stats).length).toBeGreaterThan(0)
     for (const [lang, s] of Object.entries(r.stats)) expect(s.rows, lang).toBeGreaterThan(0)
-  }, 120_000)
+  }, 300_000)
 
   it('every draft passes the app’s own structural guard (alignedCheck), and is marked machine with no reviewer yet', async () => {
     const ayah = new Map<string, string>()

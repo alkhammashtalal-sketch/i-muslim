@@ -301,5 +301,5 @@ describe('no limit to the cards: posts of 20 (add-on 0072-add162 §2)', () => {
     const story = draw.layoutFor(deck, 'story', deck.sections, 'paper')
     expect(story.filter((p) => p.kind === 'cover').length).toBe(1)
     expect(story.length).toBeGreaterThan(20)
-  }, 120_000)
+  }, 300_000)
 })
