@@ -26695,7 +26695,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Və O, «يديه إليه أن يردّهما» uzadan kəsdən həya edir, naümid.",
+     "tr": "Və O, «يديه إليه أن يردّهما» uzadan kəsin naümid qalmasından həya edir.",
      "quotes": [
       {
        "kind": "arabic",
@@ -26728,7 +26728,7 @@
        }
       ]
      },
-     "back": "And He, from the one who stretches out «يديه إليه أن يردّهما», is shy, [to send them back] disappointed (HadeethEnc's English beside it: «to let him go empty-handed when raising his hands to Him»).",
+     "back": "And He is shy of the one who stretches out «يديه إليه أن يردّهما» being left disappointed (HadeethEnc's English beside it: «to let him go empty-handed when raising his hands to Him»).",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -26738,15 +26738,14 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: decision 190: the FORCE run of 5499 is cut to «يديه إليه أن يردّهما» (HadeethEnc 5499 ends «أن يَرُدَّهُمَا صِفْرًا»; «خائبتين» is as-Saʿdī's synonym for «صفرا»). The hands and the returning stay in the hadith's letters with HadeethEnc's English beside; the az reviewer's redraft taken as it stands: our words are «uzadan kəsdən» (ممن مدّ), «həya edir» (يستحي) and «naümid» (the scholar's «خائبتين»); 5499 has no Azerbaijani in HadeethEnc and no ALSO (#135 (ب)). Supersedes the fail of 2026-11-20 (the kept run carried «خائبتين» as the hadith's). Was: «Və O, uzadan kəsdən həya edir: «يديه إليه أن يردّهما خائبتين».» | basis: «يديه إليه أن يردهما صفراً» is HadeethEnc 5499's own letters («يمد» before it is the scholar's, the hadith says «رفع»), kept as it stands"
+      "note": "item: decision 190: the FORCE run of 5499 is cut to «يديه إليه أن يردّهما» (HadeethEnc 5499 ends «أن يَرُدَّهُمَا صِفْرًا»; «خائبتين» is as-Saʿdī's synonym for «صفرا»). The hands and the returning stay in the hadith's letters with HadeethEnc's English beside; the az reviewer's redraft taken as it stands: our words are «uzadan kəsdən» (ممن مدّ), «həya edir» (يستحي) and «naümid» (the scholar's «خائبتين»); 5499 has no Azerbaijani in HadeethEnc and no ALSO (#135 (ب)). Supersedes the fail of 2026-11-20 (the kept run carried «خائبتين» as the hadith's). Was: «Və O, uzadan kəsdən həya edir: «يديه إليه أن يردّهما خائبتين».» | basis: «يديه إليه أن يردهما صفراً» is HadeethEnc 5499's own letters («يمد» before it is the scholar's, the hadith says «رفع»), kept as it stands | item, rework after the Sonnet fail of 86d28e6e1: «naümid» hung after «həya edir,» and read as said of the person or of God; now «uzadan kəsin naümid qalmasından həya edir» (He is shy of the stretcher's being left disappointed): «kəsin … qalmasından» ties the scholar's «خائبتين» to the one left disappointed and is the ablative object of «həya edir» (يستحي); no verb of returning of ours, «يردّهما» stays in the quote. Was: «Və O, «يديه إليه أن يردّهما» uzadan kəsdən həya edir, naümid.»"
      },
      "rewrittenByReviewer": true,
      "crossCheck": {
-       "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169, decision 190)",
-       "at": "2026-11-20",
-       "model": "claude-sonnet-5-5",
-       "result": "fail",
-       "note": "Quote exact, and no hadith word translated by us, but the grammar fails: the closing «naümid» hangs after «həya edir,» with nothing to attach to; it reads as describing the person (or God) rather than the returned hands, so «خائبتين» is not rendered clearly as the state of the hands. Needs a clause that ties it (e.g. a form saying the person is left disappointed) without translating «يردّهما». Not fixed here."
+      "by": "pending: other-model check of the Opus rewrite (decision 169, decision 190)",
+      "at": null,
+      "result": "pending",
+      "note": "awaits a new Sonnet check of the item after the Opus rework of 2026-11-20 (the Sonnet note of 86d28e6e1 is answered there)"
      }
     },
     {
