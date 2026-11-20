@@ -9448,7 +9448,13 @@
       "fixed": true,
       "note": "item: decision 181: the run «علمهم ما لم يكونوا يعلمون» quoted from the language’s human text of 2:239, where Allah is the teacher, not 2:151 (the Messenger ﷺ); the span is verbatim and the shortest that says «علّم … ما لم … تعلمون»; the teacher, outside the span, is named by our «He is the One who», as the scholar says; the «in the ayah’s words» frame keeps our words in the scholar’s third person («them»), the ayah’s «you» inside the quote only | the translator’s fail overruled: Muhiuddin Khan’s passive «তোমাদের শেখানো হয়েছে, যা তোমরা ইতিপূর্বে জানতে না» says «علّمكم ما لم تكونوا تعلمون» with the object; the teacher it leaves unnamed is named by our «যাঁর দ্বারা» (by whom), which is the scholar’s «فهو الذي», not words added to the quote; rewritten by the reviewer"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "span verbatim from Muhiuddin Khan bn 2:239; the passive says taught + what you did not know before; the teacher is named only by our 'যাঁর দ্বারা' = scholar's 'فهو الذي'; 'সত্তা' is a light rendering of 'الذي'; second clause faithful; back is fair"
+     }
     },
     {
      "id": "name-32.deep.2",

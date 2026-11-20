@@ -9289,7 +9289,13 @@
       "fixed": true,
       "note": "item: decision 181: the run «علمهم ما لم يكونوا يعلمون» quoted from the language’s human text of 2:239, where Allah is the teacher, not 2:151 (the Messenger ﷺ); the span is verbatim and the shortest that says «علّم … ما لم … تعلمون»; the teacher, outside the span, is named by our «He is the One who», as the scholar says; the «in the ayah’s words» frame keeps our words in the scholar’s third person («them»), the ayah’s «you» inside the quote only | Rowwad’s «öğrettiği» is an object participle: «… size öğrettiği O’dur» says «what He taught you is He» and is not Turkish (decision 148 rule 5); the span now stands as the nominal subject of «ayette bildirilir», with «O’nun» naming the teacher; rewritten by the reviewer"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "span verbatim from Rowwad turkish_rwwad 1.0.4 (2:239); says teaching + what you did not know (daha once is the translation's own wording, kept to stay grammatical); our words stay third person and add nothing beyond the scholar (teacher named by O'nun, second half by onlari ... O'dur); back is fair"
+     }
     },
     {
      "id": "name-32.deep.2",
