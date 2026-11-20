@@ -10,6 +10,357 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:24:49",
+   "ar": "وإن يكن الحق في جانبهم فإنهم يأتون إلى النبي عليه الصلاة والسلام طائعين منقادين لحكمه؛ لعلمهم أنه يقضي بالحق.",
+   "sentences": [
+    "Kuma idan gaskiya ta kasance a gefensu, to, lalle sunã zuwa ga Annabi, tsĩra da amincin Allah su tabbata a gare shi, sunã mãsu biyayya, mãsu bin hukuncinsa;",
+    "dõmin sun san cẽwa shi yanã yin hukunci da gaskiya."
+   ],
+   "text": "Kuma idan gaskiya ta kasance a gefensu, to, lalle sunã zuwa ga Annabi, tsĩra da amincin Allah su tabbata a gare shi, sunã mãsu biyayya, mãsu bin hukuncinsa; dõmin sun san cẽwa shi yanã yin hukunci da gaskiya.",
+   "backSentences": [
+    "And if the truth is on their side, then indeed they come to the Prophet, may Allah's peace and blessings be upon him, being obedient, following his judgement;",
+    "because they know that he judges with the truth."
+   ],
+   "backTranslation": "And if the truth is on their side, then indeed they come to the Prophet, may Allah's peace and blessings be upon him, being obedient, following his judgement; because they know that he judges with the truth.",
+   "glossaryTerms": [
+    "m.nabi"
+   ],
+   "termExceptions": {
+    "m.salah": "part of the fixed salutation «عليه الصلاة والسلام», not the prayer (salah)"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:50",
+   "ar": "أسَبَبُ الإعراض ما في قلوبهم من مرض النفاق، أم شكُّوا في نبوة محمد صلى الله عليه وسلم، أم السبب خوفهم أن يكون حكم الله ورسوله جائرًا؟ كلا إنهم لا يخافون جورًا، بل السبب أنهم هم الظالمون الفجرة.",
+   "sentences": [
+    "Shin, dalĩlin jũyãwar ita ce abin da yake a cikin zukãtansu na cũtar munãfunci, kõ kuwa sun yi shakka a cikin Annabcin Muhammadu ﷺ, kõ kuwa dalĩlin shĩ ne tsõronsu hukuncin Allah da na ManzonSa ya zama zãlunci?",
+    "Ã'a, lalle sũ bã sa tsõron zãlunci, sai dai dalĩlin shĩ ne sũ ne azzãlumai, mãsu fãsiƙanci."
+   ],
+   "text": "Shin, dalĩlin jũyãwar ita ce abin da yake a cikin zukãtansu na cũtar munãfunci, kõ kuwa sun yi shakka a cikin Annabcin Muhammadu ﷺ, kõ kuwa dalĩlin shĩ ne tsõronsu hukuncin Allah da na ManzonSa ya zama zãlunci? Ã'a, lalle sũ bã sa tsõron zãlunci, sai dai dalĩlin shĩ ne sũ ne azzãlumai, mãsu fãsiƙanci.",
+   "backSentences": [
+    "Is the reason for the turning away what is in their hearts of the disease of hypocrisy, or have they doubted the prophethood of Muhammad ﷺ, or is the reason their fear that the judgement of Allah and of His Messenger would be unjust?",
+    "No, indeed they do not fear injustice, rather the reason is that they themselves are the wrongdoers, the corrupt."
+   ],
+   "backTranslation": "Is the reason for the turning away what is in their hearts of the disease of hypocrisy, or have they doubted the prophethood of Muhammad ﷺ, or is the reason their fear that the judgement of Allah and of His Messenger would be unjust? No, indeed they do not fear injustice, rather the reason is that they themselves are the wrongdoers, the corrupt.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:51",
+   "ar": "أما المؤمنون حقا فدأبهم إذا دعوا إلى التحاكم في خصوماتهم إلى كتاب الله وحكم رسوله، أن يقبلوا الحكم ويقولوا: سمعنا ما قيل لنا وأطعنا مَن دعانا إلى ذلك، وأولئك هم المفلحون الفائزون بمطلوبهم في جنات النعيم.",
+   "sentences": [
+    "Kuma mũminai na gaskiya, to, al'amarinsu idan aka kira su zuwa ga yin hukunci a tsakãnin husũmarsu da littãfin Allah da hukuncin ManzonSa, shĩ ne su karɓi hukuncin kuma “su ce \"Mun ji, kuma mun yi ɗã'ã, Kuma waɗannan sũ ne mãsu cin nasara” [Sũrar An-Nur 24:51, ma'anar Alƙur'ãni ta Gummi] – wato mun saurari abin da aka faɗa mana, kuma mun yi biyayya ga wanda ya kira mu zuwa ga haka – mãsu sãmun abin da suke nẽma a cikin gidãjen ni'ima."
+   ],
+   "text": "Kuma mũminai na gaskiya, to, al'amarinsu idan aka kira su zuwa ga yin hukunci a tsakãnin husũmarsu da littãfin Allah da hukuncin ManzonSa, shĩ ne su karɓi hukuncin kuma “su ce \"Mun ji, kuma mun yi ɗã'ã, Kuma waɗannan sũ ne mãsu cin nasara” [Sũrar An-Nur 24:51, ma'anar Alƙur'ãni ta Gummi] – wato mun saurari abin da aka faɗa mana, kuma mun yi biyayya ga wanda ya kira mu zuwa ga haka – mãsu sãmun abin da suke nẽma a cikin gidãjen ni'ima.",
+   "backSentences": [
+    "And the believers in truth, their way when they are called to judgement in their disputes by the Book of Allah and the judgement of His Messenger, is that they accept the judgement and “say, “We heard, and we obeyed, And these are the successful” [Al-Nur 24:51, Gummi's translation of the meanings] – that is, we listened to what was said to us, and we obeyed the one who called us to that – attaining what they seek in the gardens of bliss."
+   ],
+   "backTranslation": "And the believers in truth, their way when they are called to judgement in their disputes by the Book of Allah and the judgement of His Messenger, is that they accept the judgement and “say, “We heard, and we obeyed, And these are the successful” [Al-Nur 24:51, Gummi's translation of the meanings] – that is, we listened to what was said to us, and we obeyed the one who called us to that – attaining what they seek in the gardens of bliss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:51",
+     "sura": 24,
+     "aya": 51,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "su ce \"Mun ji, kuma mun yi ɗã'ã, Kuma waɗannan sũ ne mãsu cin nasara",
+     "ar": "يَقُولُوا سَمِعْنَا وَأَطَعْنَا وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:52",
+   "ar": "ومن يطع الله ورسوله في الأمر والنهي، ويَخَفْ عواقب العصيان، ويحْذَر عذاب الله، فهؤلاء هم الفائزون بالنعيم في الجنة.",
+   "sentences": [
+    "Kuma wanda ya yi ɗã'ã ga Allah da ManzonSa a cikin umurni da hani, kuma ya ji tsõron sakamakon sãɓa, kuma ya yi hattara da azãbar Allah, to, waɗannan sũ ne mãsu babban rabo da ni'ima a cikin Aljanna."
+   ],
+   "text": "Kuma wanda ya yi ɗã'ã ga Allah da ManzonSa a cikin umurni da hani, kuma ya ji tsõron sakamakon sãɓa, kuma ya yi hattara da azãbar Allah, to, waɗannan sũ ne mãsu babban rabo da ni'ima a cikin Aljanna.",
+   "backSentences": [
+    "And whoever obeys Allah and His Messenger in command and prohibition, and fears the consequences of disobedience, and is wary of Allah's punishment, then these are the ones who gain great success with bliss in Paradise."
+   ],
+   "backTranslation": "And whoever obeys Allah and His Messenger in command and prohibition, and fears the consequences of disobedience, and is wary of Allah's punishment, then these are the ones who gain great success with bliss in Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:53",
+   "ar": "وأقسم المنافقون بالله تعالى غاية اجتهادهم في الأيمان المغلَّظة: لئن أمرتنا - أيها الرسول - بالخروج للجهاد معك لنخرجن، قل لهم: لا تحلفوا كذبًا، فطاعتكم معروفة بأنها باللسان فحسب، إن الله خبير بما تعملونه، وسيجازيكم عليه.",
+   "sentences": [
+    "Kuma munãfukai suka rantse da Allah Maɗaukaki iyãkar ƙõƙarinsu a cikin rantsuwõyi mãsu nauyi: Idan ka umurce mu – yã kai Manzo – da fita yãƙi tãre da kai, haƙĩƙa zã mu fita; ka ce musu: Kada ku yi rantsuwar ƙarya, dõmin biyayyarku an san ita ce ta harshe kawai; lalle Allah Mai ƙididdigewã ne ga abin da kuke aikatãwa, kuma zai sãka muku a kansa."
+   ],
+   "text": "Kuma munãfukai suka rantse da Allah Maɗaukaki iyãkar ƙõƙarinsu a cikin rantsuwõyi mãsu nauyi: Idan ka umurce mu – yã kai Manzo – da fita yãƙi tãre da kai, haƙĩƙa zã mu fita; ka ce musu: Kada ku yi rantsuwar ƙarya, dõmin biyayyarku an san ita ce ta harshe kawai; lalle Allah Mai ƙididdigewã ne ga abin da kuke aikatãwa, kuma zai sãka muku a kansa.",
+   "backSentences": [
+    "And the hypocrites swore by Allah, the Exalted, the utmost of their effort in heavy oaths: If you command us – O Messenger – to go out for fighting with you, we will surely go out; say to them: Do not swear a false oath, for your obedience is known to be of the tongue only; indeed Allah is Aware of what you do, and He will recompense you for it."
+   ],
+   "backTranslation": "And the hypocrites swore by Allah, the Exalted, the utmost of their effort in heavy oaths: If you command us – O Messenger – to go out for fighting with you, we will surely go out; say to them: Do not swear a false oath, for your obedience is known to be of the tongue only; indeed Allah is Aware of what you do, and He will recompense you for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:54",
+   "ar": "قل - أيها الرسول - للناس: أطيعوا الله وأطيعوا الرسول، فإن أعرضوا فإنما على الرسول فِعْلُ ما أُمر به من تبليغ الرسالة، وعلى الجميع فِعْلُ ما كُلِّفوه من الامتثال، وإن تطيعوه ترشدوا إلى الحق، وليس على الرسول إلا أن يبلغ رسالة ربه بلاغًا بينًا.",
+   "sentences": [
+    "Ka ce – yã kai Manzo – wa mutãne: Ku yi ɗã'ã ga Allah, kuma ku yi ɗã'ã ga Manzo; to, idan sun jũya, to, abin da aka umurce shi da shi na isar da saƙo shĩ ne a kan Manzo kawai, kuma abin da aka ɗora wa dukansu na yin biyayya shĩ ne a kansu, kuma idan kun yi masa ɗã'ã, zã ku shiryu zuwa ga gaskiya, kuma bãbu abin da yake a kan Manzo fãce ya isar da saƙon Ubangijinsa, isarwa bayyananna."
+   ],
+   "text": "Ka ce – yã kai Manzo – wa mutãne: Ku yi ɗã'ã ga Allah, kuma ku yi ɗã'ã ga Manzo; to, idan sun jũya, to, abin da aka umurce shi da shi na isar da saƙo shĩ ne a kan Manzo kawai, kuma abin da aka ɗora wa dukansu na yin biyayya shĩ ne a kansu, kuma idan kun yi masa ɗã'ã, zã ku shiryu zuwa ga gaskiya, kuma bãbu abin da yake a kan Manzo fãce ya isar da saƙon Ubangijinsa, isarwa bayyananna.",
+   "backSentences": [
+    "Say – O Messenger – to the people: Obey Allah, and obey the Messenger; so if they turn away, then what he was commanded with of conveying the message is on the Messenger only, and what was placed upon all of them of obedience is upon them, and if you obey him, you will be guided to the truth, and there is nothing upon the Messenger except that he convey the message of his Lord, a clear conveying."
+   ],
+   "backTranslation": "Say – O Messenger – to the people: Obey Allah, and obey the Messenger; so if they turn away, then what he was commanded with of conveying the message is on the Messenger only, and what was placed upon all of them of obedience is upon them, and if you obey him, you will be guided to the truth, and there is nothing upon the Messenger except that he convey the message of his Lord, a clear conveying.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:55",
+   "ar": "وعد الله بالنصر الذين آمنوا منكم وعملوا الأعمال الصالحة، بأن يورثهم أرض المشركين، ويجعلهم خلفاء فيها، مثلما فعل مع أسلافهم من المؤمنين بالله ورسله، وأن يجعل دينهم الذي ارتضاه لهم- وهو الإسلام- دينًا عزيزًا مكينًا، وأن يبدل حالهم من الخوف إلى الأمن، إذا عبدوا الله وحده، واستقاموا على طاعته، ولم يشركوا معه شيئًا، ومن كفر بعد ذلك الاستخلاف والأمن والتمكين والسلطنة التامة، وجحد نِعَم الله، فأولئك هم الخارجون عن طاعة الله.",
+   "sentences": [
+    "“Allah Ya yi wa'adi ga waɗanda suka yi ĩmãni daga gare. Ku, kuma suka aikata” [Sũrar An-Nur 24:55, ma'anar Alƙur'ãni ta Gummi] – da nasara – ayyuka na ƙwarai, dõmin Ya gãdar musu da ƙasar mushirikai, kuma Ya sanya su shugabanni a cikinta, kamar yadda Ya yi da magabatansu daga mũminai da Allah da manzanninSa, kuma Ya sanya addininsu, wanda Ya yarda musu da shi – shĩ ne Musulunci – addini mai ƙarfi, tabbatacce, kuma Ya musanya hãlinsu daga tsõro zuwa aminci, idan sun bauta wa Allah shi kaɗai, kuma suka tsaya a kan biyayyarSa, kuma ba su yi shirka da kõme tãre da Shi ba; “Kuma wanda ya kãfirta a bãyan wannan, to, waɗancan, su ne” [Sũrar An-Nur 24:55, ma'anar Alƙur'ãni ta Gummi] – shugabanci, da aminci, da tabbatarwa, da cikakken mulki, kuma ya musunta ni'imõmin Allah – waɗanda suka fita daga biyayya ga Allah."
+   ],
+   "text": "“Allah Ya yi wa'adi ga waɗanda suka yi ĩmãni daga gare. Ku, kuma suka aikata” [Sũrar An-Nur 24:55, ma'anar Alƙur'ãni ta Gummi] – da nasara – ayyuka na ƙwarai, dõmin Ya gãdar musu da ƙasar mushirikai, kuma Ya sanya su shugabanni a cikinta, kamar yadda Ya yi da magabatansu daga mũminai da Allah da manzanninSa, kuma Ya sanya addininsu, wanda Ya yarda musu da shi – shĩ ne Musulunci – addini mai ƙarfi, tabbatacce, kuma Ya musanya hãlinsu daga tsõro zuwa aminci, idan sun bauta wa Allah shi kaɗai, kuma suka tsaya a kan biyayyarSa, kuma ba su yi shirka da kõme tãre da Shi ba; “Kuma wanda ya kãfirta a bãyan wannan, to, waɗancan, su ne” [Sũrar An-Nur 24:55, ma'anar Alƙur'ãni ta Gummi] – shugabanci, da aminci, da tabbatarwa, da cikakken mulki, kuma ya musunta ni'imõmin Allah – waɗanda suka fita daga biyayya ga Allah.",
+   "backSentences": [
+    "“Allah has promised those who believed from among you. You, and did” [Al-Nur 24:55, Gummi's translation of the meanings] – with victory – righteous deeds, that He will make them inherit the land of the polytheists, and make them successors in it, as He did with their predecessors among those who believed in Allah and His messengers, and that He will make their religion, with which He is pleased for them – it is Islam – a strong, established religion, and will change their condition from fear to security, if they worship Allah alone, and remain firm upon obedience to Him, and do not associate anything with Him; “And whoever disbelieved after this, then those, they are” [Al-Nur 24:55, Gummi's translation of the meanings] – the succession, and the security, and the establishment, and the full authority, and who denied the favours of Allah – those who went out from obedience to Allah."
+   ],
+   "backTranslation": "“Allah has promised those who believed from among you. You, and did” [Al-Nur 24:55, Gummi's translation of the meanings] – with victory – righteous deeds, that He will make them inherit the land of the polytheists, and make them successors in it, as He did with their predecessors among those who believed in Allah and His messengers, and that He will make their religion, with which He is pleased for them – it is Islam – a strong, established religion, and will change their condition from fear to security, if they worship Allah alone, and remain firm upon obedience to Him, and do not associate anything with Him; “And whoever disbelieved after this, then those, they are” [Al-Nur 24:55, Gummi's translation of the meanings] – the succession, and the security, and the establishment, and the full authority, and who denied the favours of Allah – those who went out from obedience to Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:55",
+     "sura": 24,
+     "aya": 55,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah Ya yi wa'adi ga waɗanda suka yi ĩmãni daga gare. Ku, kuma suka aikata",
+     "ar": "وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَعَمِلُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "24:55",
+     "sura": 24,
+     "aya": 55,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma wanda ya kãfirta a bãyan wannan, to, waɗancan, su ne",
+     "ar": "وَمَن كَفَرَ بَعْدَ ذَٰلِكَ فَأُولَٰئِكَ هُمُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:56",
+   "ar": "وأقيموا الصلاة تامة، وآتوا الزكاة لمستحقيها، وأطيعوا الرسول صلى الله عليه وسلم؛ رجاء أن يرحمكم الله.",
+   "sentences": [
+    "“Kuma ku tsayar da salla, kuma ku bãyar da zakka, kuma ku yi ɗã'ã ga Manzo” [Sũrar An-Nur 24:56, ma'anar Alƙur'ãni ta Gummi] ﷺ – ta farko cikakkiya, ta biyu ga mãsu cancanta;",
+    "kunã fatan Allah Ya yi muku rahama."
+   ],
+   "text": "“Kuma ku tsayar da salla, kuma ku bãyar da zakka, kuma ku yi ɗã'ã ga Manzo” [Sũrar An-Nur 24:56, ma'anar Alƙur'ãni ta Gummi] ﷺ – ta farko cikakkiya, ta biyu ga mãsu cancanta; kunã fatan Allah Ya yi muku rahama.",
+   "backSentences": [
+    "“And establish the prayer, and give the zakat, and obey the Messenger” [Al-Nur 24:56, Gummi's translation of the meanings] ﷺ – the first complete, the second to those entitled;",
+    "hoping that Allah will have mercy on you."
+   ],
+   "backTranslation": "“And establish the prayer, and give the zakat, and obey the Messenger” [Al-Nur 24:56, Gummi's translation of the meanings] ﷺ – the first complete, the second to those entitled; hoping that Allah will have mercy on you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.salah",
+    "m.saw",
+    "m.zakah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:56",
+     "sura": 24,
+     "aya": 56,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ku tsayar da salla, kuma ku bãyar da zakka, kuma ku yi ɗã'ã ga Manzo",
+     "ar": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَأَطِيعُوا الرَّسُولَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:57",
+   "ar": "لا تظننَّ الذين كفروا معجزين الله في الأرض، بل هو قادر على إهلاكهم، ومرجعهم في الآخرة إلى النار، وقبُح هذا المرجع والمصير. وهو توجيه عام للأمّة، وإن كان الخطاب فيه للرسول صلى الله عليه وسلم.",
+   "sentences": [
+    "Kada kã yi zaton waɗanda suka kãfirta sunã mãsu buwãya wa Allah a cikin ƙasa, a'a, shĩ Mai ĩkon halaka su ne, kuma makõmarsu a Lãhira wuta ce, kuma wannan makõma da wurin kõmãwa sun yi mũnana.",
+    "Kuma wannan shiryarwa ce ta gaba ɗaya ga al'umma, kõ da yake an yi magana a cikinsa ga Manzo ﷺ."
+   ],
+   "text": "Kada kã yi zaton waɗanda suka kãfirta sunã mãsu buwãya wa Allah a cikin ƙasa, a'a, shĩ Mai ĩkon halaka su ne, kuma makõmarsu a Lãhira wuta ce, kuma wannan makõma da wurin kõmãwa sun yi mũnana. Kuma wannan shiryarwa ce ta gaba ɗaya ga al'umma, kõ da yake an yi magana a cikinsa ga Manzo ﷺ.",
+   "backSentences": [
+    "Do not think that those who disbelieved are escaping Allah in the earth, no, He is Able to destroy them, and their return in the Hereafter is the Fire, and this return and place of returning are evil.",
+    "And this is a general guidance for the nation, even though the address in it is to the Messenger ﷺ."
+   ],
+   "backTranslation": "Do not think that those who disbelieved are escaping Allah in the earth, no, He is Able to destroy them, and their return in the Hereafter is the Fire, and this return and place of returning are evil. And this is a general guidance for the nation, even though the address in it is to the Messenger ﷺ.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.nar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:59",
+   "ar": "وإذا بلغ الأطفال منكم سن الاحتلام والتكليف بالأحكام الشرعية، فعليهم أن يستأذنوا إذا أرادوا الدخول في كل الأوقات كما يستأذن الكبار، وكما يبيِّن الله آداب الاستئذان يبيِّن الله تعالى لكم آياته. والله عليم بما يصلح عباده، حكيم في تشريعه.",
+   "sentences": [
+    "Kuma idan yara daga cikinku suka kai shekarun mafarki da wajabcin hukunce-hukuncen shari'a, to, wajibi ne a kansu su nẽmi izni idan sun nufi shiga a dukan lõkuta kamar yadda manyan mutãne suke nẽman izni, kuma kamar yadda Allah Yake bayyana ladubban neman izni, – Maɗaukaki – “Allah Yake bayyana ãyõyin Sa a gare ku” [Sũrar An-Nur 24:59, ma'anar Alƙur'ãni ta Gummi].",
+    "“kuma Allah Masani ne, Mai hikima” [Sũrar An-Nur 24:59, ma'anar Alƙur'ãni ta Gummi] – game da abin da yake dacẽwa da bãyinSa, a cikin shari'arSa."
+   ],
+   "text": "Kuma idan yara daga cikinku suka kai shekarun mafarki da wajabcin hukunce-hukuncen shari'a, to, wajibi ne a kansu su nẽmi izni idan sun nufi shiga a dukan lõkuta kamar yadda manyan mutãne suke nẽman izni, kuma kamar yadda Allah Yake bayyana ladubban neman izni, – Maɗaukaki – “Allah Yake bayyana ãyõyin Sa a gare ku” [Sũrar An-Nur 24:59, ma'anar Alƙur'ãni ta Gummi]. “kuma Allah Masani ne, Mai hikima” [Sũrar An-Nur 24:59, ma'anar Alƙur'ãni ta Gummi] – game da abin da yake dacẽwa da bãyinSa, a cikin shari'arSa.",
+   "backSentences": [
+    "And when the children among you reach the age of dreaming and of being obliged by the legal rulings, then it is obligatory on them to ask permission when they intend to enter at all times as the adults ask permission, and as Allah explains the manners of asking permission, – the Exalted – “Allah is explaining His verses to you” [Al-Nur 24:59, Gummi's translation of the meanings].",
+    "“and Allah is Knowing, Wise” [Al-Nur 24:59, Gummi's translation of the meanings] – about what suits His servants, in His law."
+   ],
+   "backTranslation": "And when the children among you reach the age of dreaming and of being obliged by the legal rulings, then it is obligatory on them to ask permission when they intend to enter at all times as the adults ask permission, and as Allah explains the manners of asking permission, – the Exalted – “Allah is explaining His verses to you” [Al-Nur 24:59, Gummi's translation of the meanings]. “and Allah is Knowing, Wise” [Al-Nur 24:59, Gummi's translation of the meanings] – about what suits His servants, in His law.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:59",
+     "sura": 24,
+     "aya": 59,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allah Yake bayyana ãyõyin Sa a gare ku",
+     "ar": "يُبَيِّنُ اللَّهُ لَكُمْ آيَاتِهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "24:59",
+     "sura": 24,
+     "aya": 59,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma Allah Masani ne, Mai hikima",
+     "ar": "وَاللَّهُ عَلِيمٌ حَكِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:60",
+   "ar": "والعجائز من النساء اللاتي قعدن عن الاستمتاع والشهوة لكبرهن، فلا يطمعن في الرجال للزواج، ولا يطمع فيهن الرجال كذلك، فهؤلاء لا حرج عليهن أن يضعن بعض ثيابهن كالرداء الذي يكون فوق الثياب غير مظهرات ولا متعرضات للزينة، ولُبْسهن هذه الثياب - سترًا وتعففًا- أحسن لهن. والله سميع لأقوالكم، عليم بنياتكم وأعمالكم.",
+   "sentences": [
+    "Kuma tsõfaffi daga mãtã, waɗanda suka daina da sha'awa da jin daɗi sabõda tsufa, to, bã su kwaɗayin aure daga maza, kuma maza bã su kwaɗayi a gare su kamar haka, to, waɗannan bãbu laifi a kansu su ajiye wasu daga tufãfinsu, kamar mayãfi wanda yake a kan tufãfi, bã sunã mãsu bayyana ƙawa ba, kuma bã sunã mãsu nũna ta ba; kuma sanya waɗannan tufãfi, dõmin rufe jiki da tsare mutunci, shĩ ne mafi alhẽri a gare su.",
+    "Kuma Allah Mai jĩ ne ga maganganunku, Masani ne ga niyya da ayyukanku."
+   ],
+   "text": "Kuma tsõfaffi daga mãtã, waɗanda suka daina da sha'awa da jin daɗi sabõda tsufa, to, bã su kwaɗayin aure daga maza, kuma maza bã su kwaɗayi a gare su kamar haka, to, waɗannan bãbu laifi a kansu su ajiye wasu daga tufãfinsu, kamar mayãfi wanda yake a kan tufãfi, bã sunã mãsu bayyana ƙawa ba, kuma bã sunã mãsu nũna ta ba; kuma sanya waɗannan tufãfi, dõmin rufe jiki da tsare mutunci, shĩ ne mafi alhẽri a gare su. Kuma Allah Mai jĩ ne ga maganganunku, Masani ne ga niyya da ayyukanku.",
+   "backSentences": [
+    "And the old women among the women, who have ceased to have desire and enjoyment because of old age, so they have no yearning for marriage from men, and men have no yearning for them likewise, so for these there is no blame on them that they put down some of their clothes, like the cloak that is over the clothes, not being displayers of adornment, and not showing it; and their putting on these clothes, to cover the body and guard their dignity, is better for them.",
+    "And Allah is Hearing of your sayings, Knowing of your intentions and your deeds."
+   ],
+   "backTranslation": "And the old women among the women, who have ceased to have desire and enjoyment because of old age, so they have no yearning for marriage from men, and men have no yearning for them likewise, so for these there is no blame on them that they put down some of their clothes, like the cloak that is over the clothes, not being displayers of adornment, and not showing it; and their putting on these clothes, to cover the body and guard their dignity, is better for them. And Allah is Hearing of your sayings, Knowing of your intentions and your deeds.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:64",
+   "ar": "ألا إن لله ما في السموات والأرض خلقًا وملكًا وعبادة، قد أحاط علمه بجميع ما أنتم عليه، ويوم يرجع العباد إليه في الآخرة، يخبرهم بعملهم، ويجازيهم عليه، والله بكل شيء عليم، لا تخفى عليه أعمالهم وأحوالهم.",
+   "sentences": [
+    "To, “Lalle Allah ne Yake da mulkin abin da ke a cikin sammai da ƙasa” [Sũrar An-Nur 24:64, ma'anar Alƙur'ãni ta Gummi] a halitta, da mallaka, da bauta; haƙĩƙa iliminSa ya kewaye dukan abin da kuke a kansa, kuma a rãnar da bãyi zã su kõma zuwa gare Shi a Lãhira, Yanã bã su lãbãri game da aikinsu, kuma Yanã sãka musu a kansa, kuma Allah, ga dukan kõme, Masani ne, bãbu abin da yake ɓõyuwa a gare Shi daga ayyukansu da hãlinsu."
+   ],
+   "text": "To, “Lalle Allah ne Yake da mulkin abin da ke a cikin sammai da ƙasa” [Sũrar An-Nur 24:64, ma'anar Alƙur'ãni ta Gummi] a halitta, da mallaka, da bauta; haƙĩƙa iliminSa ya kewaye dukan abin da kuke a kansa, kuma a rãnar da bãyi zã su kõma zuwa gare Shi a Lãhira, Yanã bã su lãbãri game da aikinsu, kuma Yanã sãka musu a kansa, kuma Allah, ga dukan kõme, Masani ne, bãbu abin da yake ɓõyuwa a gare Shi daga ayyukansu da hãlinsu.",
+   "backSentences": [
+    "Behold, “Indeed it is Allah Who has the dominion of what is in the heavens and the earth” [Al-Nur 24:64, Gummi's translation of the meanings] in creation, and ownership, and worship; indeed His knowledge encompasses all that you are upon, and on the day when the servants will return to Him in the Hereafter, He gives them news of their deeds, and He recompenses them for it, and Allah is, of all things, Knowing, nothing is hidden from Him of their deeds and their conditions."
+   ],
+   "backTranslation": "Behold, “Indeed it is Allah Who has the dominion of what is in the heavens and the earth” [Al-Nur 24:64, Gummi's translation of the meanings] in creation, and ownership, and worship; indeed His knowledge encompasses all that you are upon, and on the day when the servants will return to Him in the Hereafter, He gives them news of their deeds, and He recompenses them for it, and Allah is, of all things, Knowing, nothing is hidden from Him of their deeds and their conditions.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:64",
+     "sura": 24,
+     "aya": 64,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle Allah ne Yake da mulkin abin da ke a cikin sammai da ƙasa",
+     "ar": "إِنَّ لِلَّهِ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:25:1",
    "ar": "عَظُمَتْ بركات الله، وكثرت خيراته، وكملت أوصافه سبحانه وتعالى الذي نزَّل القرآن الفارق بين الحق والباطل على عبده محمد صلى الله عليه وسلم؛ ليكون رسولا للإنس والجن، مخوِّفًا لهم من عذاب الله.",
    "sentences": [
