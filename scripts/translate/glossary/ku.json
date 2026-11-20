@@ -2106,6 +2106,46 @@
    "back": "Mujahid",
    "how": "arabic-script",
    "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.ataa": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "عەتا",
+   "back": "Ata",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "عەتییە",
+   "back": "Atiyyah",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.mattar": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "مەتەر ئەلوەڕڕاق",
+   "back": "Matar al-Warraq",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "سعید بن جبیر",
+   "back": "Said ibn Jubayr",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "al-Suddī",
+   "render": "السوددی",
+   "back": "al-Suddi",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
   }
  },
  "templates": {
