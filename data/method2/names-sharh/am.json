@@ -5532,7 +5532,14 @@
       "note": "basis: the translator's fail is lifted (as ml, ru, de, ur did with their oblique spans): Sadiq's 25:58 span «በማይሞተው ሕያው አምላክ» carries the preposition «በ», which our «እርሱም ይቀራል፦» (and He remains:) left hanging; «ቀሪነትም «…» የተወሰነ ነው» (remaining is confined to the Living God who does not die) takes the «በ» as its own and says what the scholar says after «all on earth perishes» (16.deep.3); «አምላክ» (God) in the span adds no claim. Rewritten frame: for the Sonnet check (decision 169)"
      },
      "translatorBack": "Al-Akhir is He: «ليس بعده شيء»; He remains and everything perishes.",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "fail",
+      "note": "Quote 25:58 «በማይሞተው ሕያው አምላክ» is letter for letter Sadiq. But the frame «ቀሪነትም … የተወሰነ ነው» (remaining is confined/limited to the Living) adds an exclusivity claim the Arabic «ويبقى الحي الذي لا يموت» does not make; it says only that the Living who does not die remains. Not fixed."
+     }
     },
     {
      "id": "name-16.easy.1",
@@ -6125,7 +6132,14 @@
       "note": "item: the translator's fail is lifted (decision 191): Sadiq's 20:5 bracket «(ለሱ ክብር በሚስማማ መልኩ)» (in a manner befitting His glory) adds no claim the text and the Muyassar do not say: the Muyassar on 20:5 reads «استواء يليق بجلاله وعظمته», and as-Sa'di himself, the scholar of this item, says there «استوى استواء يليق بجلاله»; decision 191 takes out only the bracket that adds what neither the text nor the Muyassar says; istiwa' is affirmed, not explained away. «… ተደላደለ» ነው» (a finite verb followed by «is») reframed as «እርሱ፦ «…»፤». For the Sonnet check (decision 169) | kibriya' «الكبرياء», left as «ኪብሪያ…» with no meaning, now glossed «(ልዕልና)» (loftiness), the word of the reviewed short meaning (46), never a word of arrogance"
      },
      "translatorBack": "He is the one who «has risen over the Throne (in a manner befitting His glory)», who has taken control of the dominion, and is described by all attributes of greatness and kibriya, majesty and beauty, and the utmost perfection.",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Quote 20:5 is letter for letter Sadiq, bracket included; the bracket matches the Muyassar and as-Sa'di on 20:5 and explains nothing away (decision 191); every attribute of the Arabic is carried, nothing added or dropped; frame «እርሱ፦ «…»፤» adds no claim and is not Allah's own voice; no word of ours translates inside the quote."
+     }
     },
     {
      "id": "name-17.deep.6",
@@ -12746,7 +12760,14 @@
       "fixed": true,
       "note": "item: the two runs of 11:6 were left in Arabic, and an ayah run is never left Arabic (add178 §3; the item would not show); Sadiq's 11:6 says both as two verbatim spans with no bracket, «ምግቧ በአላህ ላይ» (its sustenance is upon Allah) the ayah's own words, which the Muyassar reads as His taking it on of His bounty, nothing laid on Him; our «ያ …» frame removed. Rewritten in full: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "All three quotes (51:58, 11:6 twice) are contiguous letter for letter in Sadiq; «በሰማይም እንዲሁ» renders the scholar's own «ولا في السماء», not in the ayah; nothing added or dropped; no obligation said of Allah in our words; no word of ours translates inside a quote."
+     }
     },
     {
      "id": "name-38.easy.0",
@@ -15392,7 +15413,14 @@
       "note": "item: the translator's fail is lifted (point 1, as hi passed Omari's 4:99, which gives the certainty and no word for «عسى»): Sadiq's «ሊያደርግ ይሻል» is «He wills to pardon them», not a doubt, and it says what Ibn Kathir reads in the run, «يتجاوز عنهم … وعسى من الله موجبة», in the same sentence; our words after it now name the word, «“ዐሰ” (ምናልባት)», between “ ” (not « », the marks of a quote) and say that from Allah it shows certainty, no obligation said of Him. For the Sonnet check (decision 169)"
      },
      "translatorBack": "«As for those, Allah wishes to pardon them», that is: He overlooks them for leaving the migration, and «asa» from Allah is certain.",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "fail",
+      "note": "Quote 4:99 is letter for letter Sadiq and renders «عسى» as «ይሻል» (wills). Outside the quote, our own «“ዐሰ” (ምናልባት)» (perhaps) translates that very word «عسى» which sits inside the ayah run, rule 4, and contradicts the quote's rendering. «موجبة» weakened to «እርግጠኛ» (certain) is acceptable. Not fixed."
+     }
     },
     {
      "id": "name-47.easy.0",
@@ -27026,7 +27054,14 @@
       "fixed": true,
       "note": "item: «أحاكم إليه، وأتقيد بأوامره ونواهيه» describes the judge other than Allah that the ayah rejects (as ta found); the draft made it statements, «I go to him for judgement, I bind myself», which read as said of Allah; now part of the rhetorical question. For the Sonnet check (decision 169). 6:114's «I» is the Prophet's"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Quote 6:114 is letter for letter Sadiq; «ወደ እርሱ የምፋረድበትን፣ በትእዛዛቱና በክልከላዎቹም የምታሰርበትን?» continues the question about the judge other than Allah, so no statement is made of Allah; last sentence says what the Arabic says; nothing added or dropped; no word of ours translates inside the quote."
+     }
     },
     {
      "id": "name-84.easy.0",
