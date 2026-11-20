@@ -1102,7 +1102,8 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
      "status": "draft",
-     "reviewer": null
+     "reviewer": null,
+     "translatorNote": "The Arabic of the card reads «الطيب» (the good) and is translated as written, not corrected."
     },
     {
      "id": "name-4.deep.6",
@@ -2157,8 +2158,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
      "status": "draft",
-     "reviewer": null,
-     "translatorNote": "2:195's human text is the prohibition «do not cast your hands into destruction»; the scholar's «فتلقوا» follows «لا تيأسوا» as its result. The two prohibitions stand side by side in the translation, with nothing added."
+     "reviewer": null
     },
     {
      "id": "name-8.easy.1",
@@ -2201,7 +2201,8 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (ta translator, method 2, from the Arabic)",
      "status": "draft",
-     "reviewer": null
+     "reviewer": null,
+     "translatorNote": "2:195's human text is the prohibition «do not cast your hands into destruction»; the scholar's «فتلقوا» follows «لا تيأسوا» as its result. The two prohibitions stand side by side in the translation, with nothing added."
     },
     {
      "id": "name-8.easy.2",
