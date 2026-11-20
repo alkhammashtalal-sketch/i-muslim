@@ -814,6 +814,15 @@ export async function checkMuyassarRow(row, lang, ctx) {
       else err(msg)
     }
   }
+  // decision 177: six or more words of the explained ayah's own wording, or of the four ayat on each side, that the row does not declare
+  // (humanQuotes `ar`, partialQuotes, hadithQuotes, hadithExceptions, the Arabic bytes kept): a warning, with the language, the ayah, the run
+  // and whether the file is published (muyassar-own-scan.mjs)
+  if (qscan?.ayahText) {
+    const { ownAyahRuns } = await import('./muyassar-own-scan.mjs')
+    const pub = ctx.publishedText?.(row.id)
+    for (const r of ownAyahRuns({ id: row.id, ar: row.ar, text, partialQuotes: row.partialQuotes, humanQuotes: row.humanQuotes, hadithQuotes: row.hadithQuotes, hadithExceptions: row.hadithExceptions }, qscan))
+      warnings.push(`${where}: «${r.words.join(' ')}» (${r.words.length} words) is wording of ${r.refs.join(', ')} with no declared quote: quoted, never translated (decision 177) [${pub === text ? 'published' : 'not published'}]`)
+  }
   const arOut = withoutHadith(row.ar, hq6)
   const [lo, hi] = MUYASSAR_RATIO[lang] ?? [0.5, 3]
   // decision 47: the whole-text length ratio is the same length guard, read without the exempt quotes (and the quoted Arabic)
