@@ -5874,6 +5874,340 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:162",
+   "ar": "لا يستوي من كان قصده رضوان الله ومن هو مُكِبٌ على المعاصي، مسخط لربه، فاستحق بذلك سكن جهنم، وبئس المصير.",
+   "sentences": [
+    "Não são iguais aquele cuja intenção é o agrado de Allah e aquele que se entrega às desobediências, provocando a ira do seu Senhor, merecendo com isso a morada do Inferno; e que mau destino."
+   ],
+   "text": "Não são iguais aquele cuja intenção é o agrado de Allah e aquele que se entrega às desobediências, provocando a ira do seu Senhor, merecendo com isso a morada do Inferno; e que mau destino.",
+   "backSentences": [
+    "Not equal are the one whose intention is the pleasure of Allah and the one who is devoted to acts of disobedience, provoking the anger of his Lord, thereby deserving the dwelling of the Inferno; and what an evil destination."
+   ],
+   "backTranslation": "Not equal are the one whose intention is the pleasure of Allah and the one who is devoted to acts of disobedience, provoking the anger of his Lord, thereby deserving the dwelling of the Inferno; and what an evil destination.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:163",
+   "ar": "أصحاب الجنة المتبعون لما يرضي الله متفاوتون في الدرجات، وأصحاب النار المتبعون لما يسخط الله متفاوتون في الدركات، لا يستوون. والله بصير بأعمالهم لا يخفى عليه منها شيء.",
+   "sentences": [
+    "Os companheiros do Paraíso, que seguem o que agrada a Allah, diferem em graus, e os companheiros do Fogo, que seguem o que irrita Allah, diferem em profundidades; não são iguais.",
+    "E Allah é Onividente das suas obras; nada delas Lhe fica oculto."
+   ],
+   "text": "Os companheiros do Paraíso, que seguem o que agrada a Allah, diferem em graus, e os companheiros do Fogo, que seguem o que irrita Allah, diferem em profundidades; não são iguais. E Allah é Onividente das suas obras; nada delas Lhe fica oculto.",
+   "backSentences": [
+    "The companions of Paradise, who follow what pleases Allah, differ in degrees, and the companions of the Fire, who follow what angers Allah, differ in depths; they are not equal.",
+    "And Allah is All-Seeing of their deeds; nothing of them is hidden from Him."
+   ],
+   "backTranslation": "The companions of Paradise, who follow what pleases Allah, differ in degrees, and the companions of the Fire, who follow what angers Allah, differ in depths; they are not equal. And Allah is All-Seeing of their deeds; nothing of them is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:166",
+   "ar": "وما وقع بكم مِن جراح أو قتل في غزوة \"أُحد\" يوم التقى جَمْعُ المؤمنين وجمع المشركين فكان النصر للمؤمنين أولا ثم للمشركين ثانيًا، فذلك كله بقضاء الله وقدره، وليظهر ما علمه الله في الأزل؛ ليميز المؤمنين الصادقين منكم.",
+   "sentences": [
+    "E o que vos sobreveio de feridas ou morte na batalha de Uhud, no dia em que se encontraram o grupo dos crentes e o grupo dos idólatras, e a vitória foi primeiro dos crentes e depois dos idólatras, isso tudo foi pelo julgamento e decreto de Allah, e para que se manifeste o que Allah sabia desde a eternidade;",
+    "para distinguir os crentes sinceros dentre vós."
+   ],
+   "text": "E o que vos sobreveio de feridas ou morte na batalha de Uhud, no dia em que se encontraram o grupo dos crentes e o grupo dos idólatras, e a vitória foi primeiro dos crentes e depois dos idólatras, isso tudo foi pelo julgamento e decreto de Allah, e para que se manifeste o que Allah sabia desde a eternidade; para distinguir os crentes sinceros dentre vós.",
+   "backSentences": [
+    "And what befell you of wounds or killing at the battle of Uhud, on the day when the group of the believers and the group of the idolaters met, and the victory was first for the believers and then for the idolaters, all that was by the judgment and decree of Allah, and so that what Allah knew from eternity might be made manifest;",
+    "to distinguish the sincere believers among you."
+   ],
+   "backTranslation": "And what befell you of wounds or killing at the battle of Uhud, on the day when the group of the believers and the group of the idolaters met, and the victory was first for the believers and then for the idolaters, all that was by the judgment and decree of Allah, and so that what Allah knew from eternity might be made manifest; to distinguish the sincere believers among you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:167",
+   "ar": "وليعلم المنافقين الذين كشف الله ما في قلوبهم حين قال المؤمنون لهم: تعالوا قاتلوا معنا في سبيل الله، أو كونوا عونًا لنا بتكثيركم سوادنا، فقالوا: لو نعلم أنكم تقاتلون أحدًا لكنا معكم عليهم، هم للكفر في هذا اليوم أقرب منهم للإيمان؛ لأنهم يقولون بأفواههم ما ليس في قلوبهم. والله أعلم بما يُخفون في صدورهم.",
+   "sentences": [
+    "E para que conheça os hipócritas cujo íntimo Allah revelou quando os crentes lhes disseram: Vinde combater connosco no caminho de Allah, ou sede um reforço para nós aumentando o nosso número, e disseram: Se soubéssemos que combatíeis alguém, estaríamos convosco contra eles; eles estão, neste dia, mais próximos da descrença do que da fé;",
+    "porque (yaquluna bi-afwahihim ma laysa fi qulubihim)",
+    "(wa-llahu a'lamu bi-ma) – escondem nos seus peitos –."
+   ],
+   "text": "E para que conheça os hipócritas cujo íntimo Allah revelou quando os crentes lhes disseram: Vinde combater connosco no caminho de Allah, ou sede um reforço para nós aumentando o nosso número, e disseram: Se soubéssemos que combatíeis alguém, estaríamos convosco contra eles; eles estão, neste dia, mais próximos da descrença do que da fé; porque (yaquluna bi-afwahihim ma laysa fi qulubihim) (wa-llahu a'lamu bi-ma) – escondem nos seus peitos –.",
+   "backSentences": [
+    "And so that He may know the hypocrites whose inner state Allah disclosed when the believers said to them: Come fight with us in the way of Allah, or be a support for us by increasing our numbers, and they said: If we knew that you were fighting anyone, we would be with you against them; they are, on this day, nearer to disbelief than to faith;",
+    "because (yaquluna bi-afwahihim ma laysa fi qulubihim)",
+    "(wa-llahu a'lamu bi-ma) - they conceal in their breasts -."
+   ],
+   "backTranslation": "And so that He may know the hypocrites whose inner state Allah disclosed when the believers said to them: Come fight with us in the way of Allah, or be a support for us by increasing our numbers, and they said: If we knew that you were fighting anyone, we would be with you against them; they are, on this day, nearer to disbelief than to faith; because (yaquluna bi-afwahihim ma laysa fi qulubihim) (wa-llahu a'lamu bi-ma) - they conceal in their breasts -.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.muminun"
+   ],
+   "termExceptions": {
+    "m.allah": "the word «الله» is inside the ayah wording of 3:167 given in transliteration"
+   },
+   "partialQuotes": [
+    {
+     "ref": "3:167",
+     "ar": "يقولون بأفواههم ما ليس في قلوبهم"
+    },
+    {
+     "ref": "3:167",
+     "ar": "والله أعلم بما"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:168",
+   "ar": "هؤلاء المنافقون هم الذين قعدوا وقالوا لإخوانهم الذين أصيبوا مع المسلمين في حربهم المشركين يوم \"أُحد\": لو أطاعَنا هؤلاء ما قتلوا. قل لهم -أيها الرسول-: فادفعوا عن أنفسكم الموت إن كنتم صادقين في دعواكم أنهم لو أطاعوكم ما قتلوا، وأنكم قد نجوتم منه بقعودكم عن القتال.",
+   "sentences": [
+    "Estes hipócritas são os que ficaram e disseram aos seus irmãos que foram atingidos com os muçulmanos na sua guerra contra os idólatras no dia de Uhud: Se nos tivessem obedecido, não teriam sido mortos.",
+    "Diz-lhes – ó Mensageiro –: afastai então (an anfusikumu l-mawta in kuntum sadiqina) – na vossa alegação de que, se eles lhes tivessem obedecido, não teriam sido mortos, e de que vos salvastes dela por ficardes sem combater."
+   ],
+   "text": "Estes hipócritas são os que ficaram e disseram aos seus irmãos que foram atingidos com os muçulmanos na sua guerra contra os idólatras no dia de Uhud: Se nos tivessem obedecido, não teriam sido mortos. Diz-lhes – ó Mensageiro –: afastai então (an anfusikumu l-mawta in kuntum sadiqina) – na vossa alegação de que, se eles lhes tivessem obedecido, não teriam sido mortos, e de que vos salvastes dela por ficardes sem combater.",
+   "backSentences": [
+    "These hypocrites are those who stayed behind and said to their brothers who were struck with the Muslims in their war against the idolaters on the day of Uhud: If they had obeyed us, they would not have been killed.",
+    "Say to them – O Messenger –: then ward off (an anfusikumu l-mawta in kuntum sadiqina) - in your claim that, if they had obeyed you, they would not have been killed, and that you escaped it by staying out of the fighting."
+   ],
+   "backTranslation": "These hypocrites are those who stayed behind and said to their brothers who were struck with the Muslims in their war against the idolaters on the day of Uhud: If they had obeyed us, they would not have been killed. Say to them – O Messenger –: then ward off (an anfusikumu l-mawta in kuntum sadiqina) - in your claim that, if they had obeyed you, they would not have been killed, and that you escaped it by staying out of the fighting.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:168",
+     "ar": "عن أنفسكم الموت إن كنتم صادقين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:169",
+   "ar": "ولا تظنَّنَّ -أيها النبي- أن الذين قتلوا في سبيل الله أموات لا يُحِسُّون شيئًا، بل هم أحياء حياة برزخية في جوار ربهم الذي جاهدوا من أجله، وماتوا في سبيله، يجري عليهم رزقهم في الجنة، ويُنعَّمون.",
+   "sentences": [
+    "E não penses – ó Profeta – que (alladhina qutilu fi sabili llahi amwatan), sem sentirem nada; antes, estão vivos, numa vida do barzakh junto do seu Senhor, por Quem combateram e em cujo caminho morreram, sobre quem corre o seu sustento no Paraíso, e são agraciados."
+   ],
+   "text": "E não penses – ó Profeta – que (alladhina qutilu fi sabili llahi amwatan), sem sentirem nada; antes, estão vivos, numa vida do barzakh junto do seu Senhor, por Quem combateram e em cujo caminho morreram, sobre quem corre o seu sustento no Paraíso, e são agraciados.",
+   "backSentences": [
+    "And do not think – O Prophet – that (alladhina qutilu fi sabili llahi amwatan), feeling nothing; rather, they are alive, in a barzakh life with their Lord, for whom they fought and in whose way they died, their provision flowing to them in Paradise, and they are favored."
+   ],
+   "backTranslation": "And do not think – O Prophet – that (alladhina qutilu fi sabili llahi amwatan), feeling nothing; rather, they are alive, in a barzakh life with their Lord, for whom they fought and in whose way they died, their provision flowing to them in Paradise, and they are favored.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.allah": "the word «الله» is inside the ayah wording of 3:169 given in transliteration"
+   },
+   "partialQuotes": [
+    {
+     "ref": "3:169",
+     "ar": "الذين قتلوا في سبيل الله أموات"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:170",
+   "ar": "لقد عَمَّتهم السعادة حين مَنَّ الله عليهم، فأعطاهم مِن عظيم جوده وواسع كرمه من النعيم والرضا ما تَقَرُّ به أعينهم، وهم يفرحون بإخوانهم المجاهدين الذين فارقوهم وهم أحياء؛ ليفوزوا كما فازوا، لِعِلْمِهم أنهم سينالون من الخير الذي نالوه، إذا استشهدوا في سبيل الله مخلصين له، وأن لا خوف عليهم فيما يستقبلون من أمور الآخرة، ولا هم يحزنون على ما فاتهم من حظوظ الدنيا.",
+   "sentences": [
+    "A felicidade já os envolveu quando Allah os favoreceu, e lhes deu da Sua grande generosidade e vasta bondade de deleite e agrado o que lhes alegra os olhos, e regozijam-se pelos seus irmãos combatentes que deixaram para trás ainda vivos;",
+    "para que triunfem como eles triunfaram, por saberem que obterão o bem que eles obtiveram, se morrerem como mártires no caminho de Allah com sinceridade para Ele, e que não há medo sobre eles no que enfrentarão dos assuntos da Outra Vida, e que não se entristecerão pelo que lhes escapou das partes deste mundo."
+   ],
+   "text": "A felicidade já os envolveu quando Allah os favoreceu, e lhes deu da Sua grande generosidade e vasta bondade de deleite e agrado o que lhes alegra os olhos, e regozijam-se pelos seus irmãos combatentes que deixaram para trás ainda vivos; para que triunfem como eles triunfaram, por saberem que obterão o bem que eles obtiveram, se morrerem como mártires no caminho de Allah com sinceridade para Ele, e que não há medo sobre eles no que enfrentarão dos assuntos da Outra Vida, e que não se entristecerão pelo que lhes escapou das partes deste mundo.",
+   "backSentences": [
+    "Happiness has already enveloped them when Allah favored them, and gave them of His great generosity and vast bounty of delight and contentment what gladdens their eyes, and they rejoice for their brothers, the fighters, whom they left behind still alive;",
+    "so that they may triumph as they triumphed, knowing that they will obtain the good that they obtained, if they die as martyrs in the way of Allah, sincere to Him, and that there is no fear upon them in what they will face of the matters of the Other Life, and that they will not grieve over what escaped them of the shares of this world."
+   ],
+   "backTranslation": "Happiness has already enveloped them when Allah favored them, and gave them of His great generosity and vast bounty of delight and contentment what gladdens their eyes, and they rejoice for their brothers, the fighters, whom they left behind still alive; so that they may triumph as they triumphed, knowing that they will obtain the good that they obtained, if they die as martyrs in the way of Allah, sincere to Him, and that there is no fear upon them in what they will face of the matters of the Other Life, and that they will not grieve over what escaped them of the shares of this world.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:171",
+   "ar": "وإنهم في فرحة غامرة بما أُعطوا من نعم الله وجزيل عطائه، وأن الله لا يضيع أجر المؤمنين به، بل ينمِّيه ويزيده من فضله.",
+   "sentences": [
+    "E eles estão numa alegria transbordante pelo que lhes foi dado das graças de Allah e da Sua generosa dádiva, e que (wa-anna llaha la yudi'u ajra l-mu'minina) – nele –; antes, Ele o faz crescer e aumentar por Seu favor."
+   ],
+   "text": "E eles estão numa alegria transbordante pelo que lhes foi dado das graças de Allah e da Sua generosa dádiva, e que (wa-anna llaha la yudi'u ajra l-mu'minina) – nele –; antes, Ele o faz crescer e aumentar por Seu favor.",
+   "backSentences": [
+    "And they are in an overflowing joy at what they were given of the graces of Allah and His abundant gift, and that (wa-anna llaha la yudi'u ajra l-mu'minina) - in Him -; rather, He makes it grow and increases it by His favor."
+   ],
+   "backTranslation": "And they are in an overflowing joy at what they were given of the graces of Allah and His abundant gift, and that (wa-anna llaha la yudi'u ajra l-mu'minina) - in Him -; rather, He makes it grow and increases it by His favor.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.allah": "the word «الله» is inside the ayah wording of 3:171 given in transliteration",
+    "m.muminun": "the word «المؤمنين» is inside the ayah wording of 3:171 given in transliteration"
+   },
+   "partialQuotes": [
+    {
+     "ref": "3:171",
+     "ar": "وأن الله لا يضيع أجر المؤمنين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:174",
+   "ar": "فرجعوا من \"حمراء الأسد\" إلى \"المدينة\" بنعمة من الله بالثواب الجزيل وبفضل منه بالمنزلة العالية، وقد ازدادوا إيمانًا ويقينًا، وأذلوا أعداء الله، وفازوا بالسلامة من القتل والقتال، واتبعوا رضوان الله بطاعتهم له ولرسوله. والله ذو فضل عظيم عليهم وعلى غيرهم.",
+   "sentences": [
+    "E regressaram de Hamra al-Asad a Medina com uma graça de Allah, a grande recompensa, e um favor Seu, a elevada posição; aumentaram em fé e certeza, humilharam os inimigos de Allah, triunfaram com a salvação da morte e do combate, e seguiram o agrado de Allah com a sua obediência a Ele e ao Seu Mensageiro.",
+    "E Allah é Possuidor de um grande favor para com eles e para com outros."
+   ],
+   "text": "E regressaram de Hamra al-Asad a Medina com uma graça de Allah, a grande recompensa, e um favor Seu, a elevada posição; aumentaram em fé e certeza, humilharam os inimigos de Allah, triunfaram com a salvação da morte e do combate, e seguiram o agrado de Allah com a sua obediência a Ele e ao Seu Mensageiro. E Allah é Possuidor de um grande favor para com eles e para com outros.",
+   "backSentences": [
+    "And they returned from Hamra al-Asad to Medina with a grace from Allah, the great reward, and a favor from Him, the high rank; they increased in faith and certainty, humiliated the enemies of Allah, triumphed with safety from killing and fighting, and followed the pleasure of Allah with their obedience to Him and to His Messenger.",
+    "And Allah is Possessor of a great favor toward them and toward others."
+   ],
+   "backTranslation": "And they returned from Hamra al-Asad to Medina with a grace from Allah, the great reward, and a favor from Him, the high rank; they increased in faith and certainty, humiliated the enemies of Allah, triumphed with safety from killing and fighting, and followed the pleasure of Allah with their obedience to Him and to His Messenger. And Allah is Possessor of a great favor toward them and toward others.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:175",
+   "ar": "إنَّما المثبِّط لكم في ذلك هو الشيطان جاءكم يخوِّفكم أنصاره، فلا تخافوا المشركين؛ لأنّهم ضعاف لا ناصر لهم، وخافوني بالإقبال على طاعتي إن كنتم مصدِّقين بي، ومتبعين رسولي.",
+   "sentences": [
+    "O que vos faz vacilar nisso é apenas o Satã, que vem a vós intimidando-vos com os seus partidários; não temais, pois, os idólatras;",
+    "porque são fracos, sem ninguém que os socorra; e temei-Me aderindo à obediência a Mim, se sois crentes em Mim e seguidores do Meu Mensageiro."
+   ],
+   "text": "O que vos faz vacilar nisso é apenas o Satã, que vem a vós intimidando-vos com os seus partidários; não temais, pois, os idólatras; porque são fracos, sem ninguém que os socorra; e temei-Me aderindo à obediência a Mim, se sois crentes em Mim e seguidores do Meu Mensageiro.",
+   "backSentences": [
+    "What makes you waver in that is only Satan, who comes to you frightening you with his partisans; so do not fear the idolaters;",
+    "because they are weak, with no one to help them; and fear Me by adhering to obedience to Me, if you are believers in Me and followers of My Messenger."
+   ],
+   "backTranslation": "What makes you waver in that is only Satan, who comes to you frightening you with his partisans; so do not fear the idolaters; because they are weak, with no one to help them; and fear Me by adhering to obedience to Me, if you are believers in Me and followers of My Messenger.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:176",
+   "ar": "لا يُدْخِل الحزنَ إلى قلبك -أيها الرسول- هؤلاء الكفارُ بمسارعتهم في الجحود والضلال، إنهم بذلك لن يضروا الله، إنما يضرون أنفسهم بحرمانها حلاوة الإيمان وعظيم الثواب، يريد الله ألا يجعل لهم ثوابًا في الآخرة؛ لأنهم انصرفوا عن دعوة الحق، ولهم عذاب شديد.",
+   "sentences": [
+    "Que não te faça entrar a tristeza no coração – ó Mensageiro – estes descrentes pela sua pressa na negação e no extravio; com isso não prejudicarão Allah em nada, apenas prejudicam a si mesmos, privando-se da doçura da fé e da grande recompensa; Allah quer não lhes dar recompensa na Outra Vida;",
+    "porque se afastaram do chamamento da verdade, e terão um castigo severo."
+   ],
+   "text": "Que não te faça entrar a tristeza no coração – ó Mensageiro – estes descrentes pela sua pressa na negação e no extravio; com isso não prejudicarão Allah em nada, apenas prejudicam a si mesmos, privando-se da doçura da fé e da grande recompensa; Allah quer não lhes dar recompensa na Outra Vida; porque se afastaram do chamamento da verdade, e terão um castigo severo.",
+   "backSentences": [
+    "Let not these disbelievers bring sorrow into your heart – O Messenger – through their haste in denial and error; by that they will not harm Allah at all, they only harm themselves by depriving themselves of the sweetness of faith and the great reward; Allah wants not to give them a reward in the Other Life;",
+    "because they turned away from the call of truth, and they will have a severe punishment."
+   ],
+   "backTranslation": "Let not these disbelievers bring sorrow into your heart – O Messenger – through their haste in denial and error; by that they will not harm Allah at all, they only harm themselves by depriving themselves of the sweetness of faith and the great reward; Allah wants not to give them a reward in the Other Life; because they turned away from the call of truth, and they will have a severe punishment.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:177",
+   "ar": "إن الذين استبدلوا الكفر بالإيمان لن يضروا الله شيئًا، بل ضرر فِعْلِهم يعود على أنفسهم، ولهم في الآخرة عذاب موجع.",
+   "sentences": [
+    "Os que substituíram (al-kufra bi-l-imani lan yadurru llaha shay'an); antes, o dano do seu ato recai sobre eles mesmos, e terão na Outra Vida um castigo doloroso."
+   ],
+   "text": "Os que substituíram (al-kufra bi-l-imani lan yadurru llaha shay'an); antes, o dano do seu ato recai sobre eles mesmos, e terão na Outra Vida um castigo doloroso.",
+   "backSentences": [
+    "Those who exchanged (al-kufra bi-l-imani lan yadurru llaha shay'an); rather, the harm of their act falls upon themselves, and they will have in the Other Life a painful punishment."
+   ],
+   "backTranslation": "Those who exchanged (al-kufra bi-l-imani lan yadurru llaha shay'an); rather, the harm of their act falls upon themselves, and they will have in the Other Life a painful punishment.",
+   "glossaryTerms": [
+    "m.akhirah"
+   ],
+   "termExceptions": {
+    "m.allah": "the word «الله» is inside the ayah wording of 3:177 given in transliteration",
+    "m.iman": "the word «الإيمان» is inside the ayah wording of 3:177 given in transliteration"
+   },
+   "partialQuotes": [
+    {
+     "ref": "3:177",
+     "ar": "الكفر بالإيمان لن يضروا الله شيئًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:178",
+   "ar": "ولا يظننَّ الجاحدون أننا إذا أَطَلْنا أعمارهم، ومتعناهم بمُتع الدنيا، ولم تؤاخذهم بكفرهم وذنوبهم، أنهم قد نالوا بذلك خيرًا لأنفسهم، إنما نؤخر عذابهم وآجالهم؛ ليزدادوا ظلمًا وطغيانًا، ولهم عذاب يهينهم ويذلُّهم.",
+   "sentences": [
+    "E que os negadores não pensem que, se lhes alongarmos a vida e lhes dermos os gozos deste mundo e não os punirmos pela sua descrença e pelos seus pecados, obtiveram com isso algum bem para si; apenas adiamos o seu castigo e os seus termos;",
+    "para que aumentem em injustiça e transgressão, e terão um castigo que os humilha e os rebaixa."
+   ],
+   "text": "E que os negadores não pensem que, se lhes alongarmos a vida e lhes dermos os gozos deste mundo e não os punirmos pela sua descrença e pelos seus pecados, obtiveram com isso algum bem para si; apenas adiamos o seu castigo e os seus termos; para que aumentem em injustiça e transgressão, e terão um castigo que os humilha e os rebaixa.",
+   "backSentences": [
+    "And let the deniers not think that, if We prolong their lives and give them the enjoyments of this world and do not punish them for their disbelief and their sins, they have obtained some good for themselves by that; We only postpone their punishment and their terms;",
+    "so that they increase in wrongdoing and transgression, and they will have a punishment that humiliates them and lowers them."
+   ],
+   "backTranslation": "And let the deniers not think that, if We prolong their lives and give them the enjoyments of this world and do not punish them for their disbelief and their sins, they have obtained some good for themselves by that; We only postpone their punishment and their terms; so that they increase in wrongdoing and transgression, and they will have a punishment that humiliates them and lowers them.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:192",
    "ar": "يا ربنا نجِّنا من النار، فإنك -يا ألله- مَن تُدخِلْه النار بذنوبه فقد فضحته وأهنته، وما للمذنبين الظالمين لأنفسهم من أحد يدفع عنهم عقاب الله يوم القيامة.",
    "sentences": [
