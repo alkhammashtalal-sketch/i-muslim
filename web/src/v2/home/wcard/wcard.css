@@ -462,6 +462,10 @@ button.wc {
 .wc-page .wc-tr {
   text-align: start;
 }
+/* the open name card's «الشاهد» and its reference: Plex 600 13.5 px on the board (Expanded, card_name_open) */
+.wc-page .wc-h {
+  font-size: 0.84375rem;
+}
 
 /* ── «الحديث القدسي لليوم» ── */
 .wc-narr {
