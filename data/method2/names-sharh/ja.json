@@ -4445,7 +4445,8 @@
       "status": "pass",
       "fixed": true,
       "note": "item: the run of 96:5 was left in Arabic alone with no fail; quoted from Saeed Sato verbatim («人間に、彼が知らなかったことを教えて下さった», his parenthesis «（お方）» left out), set inside the sentence"
-     }
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-13.deep.1",
@@ -10695,7 +10696,8 @@
       "fixed": true,
       "note": "item: the draft's fail is not upheld. The span «あなた方が知らなかったことを、あなた方に教示する» holds no subject («彼は», the Messenger in 2:151, stands before it, outside the span), so the scholar's subject, Allah, is ours, as in de, fa and it; «アーヤの言葉で言えば» marks the second person as the ayah's (#114 allows the person and tense change inside the quote); our words keep his «彼ら». The Arabic left alone is replaced"
      },
-     "translatorBack": "He is the One who {1}, and who enabled them to do what they had been unable to do."
+     "translatorBack": "He is the One who {1}, and who enabled them to do what they had been unable to do.",
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-32.deep.2",
@@ -22547,7 +22549,8 @@
       "status": "pass",
       "fixed": true,
       "note": "item: «معنى الملك» is the meaning of kingship (al-mulk), not the name (COMMON_NOUN), and «ما يستحقه» was lost; set right"
-     }
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-71.deep.4",
