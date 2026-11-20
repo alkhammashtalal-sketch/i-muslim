@@ -13,9 +13,9 @@
    "id": "quran:32:1",
    "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
-    "(Alif Laam Meem) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Baƙara."
+    "(Alif Laam Meem) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
    ],
-   "text": "(Alif Laam Meem) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Baƙara.",
+   "text": "(Alif Laam Meem) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
    "backSentences": [
     "(Alif Laam Meem) The discussion of the disjointed letters has preceded at the beginning of Surat al-Baqarah."
    ],
@@ -272,9 +272,11 @@
     "m.huda",
     "m.iman",
     "m.jahannam",
-    "m.jannah",
     "m.mushrikun"
    ],
+   "termExceptions": {
+    "m.jannah": "«الجِنَّة» here is the jinn (Gummi 32:13 «aljannu»), not Paradise: «من الجِنَّة والناس أجمعين»"
+   },
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -9271,7 +9273,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Bãbu abĩn bautãwa fãce Kai. Tsarki ya tabbata a gare Ka. Lalle ne nĩ, na kasance daga azzãlumai.",
-     "ar": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ"
+     "ar": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+     "span": true
     }
    ],
    "mark": "machine",
@@ -9303,7 +9306,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Bãbu abĩn bautãwa fãce Kai. Tsarki ya tabbata a gare Ka. Lalle ne nĩ, na kasance daga azzãlumai.",
-     "ar": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ"
+     "ar": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+     "span": true
     }
    ],
    "mark": "machine",
@@ -10279,10 +10283,10 @@
    "id": "quran:38:1",
    "ar": "(ص) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة. يقسم الله سبحانه بالقرآن المشتمل على تذكير الناس بما هم عنه غافلون.",
    "sentences": [
-    "(Sãd) – An yi magana a kan haruffan da aka yanke a farkon Sũrar Al-Baƙara.",
+    "(Sãd) – An yi magana a kan haruffan da aka yanke a farkon Sũrar Al-Baqara.",
     "Allah – Mai tsarki – Yanã rantsuwa da Alƙur'ãni wanda yake ƙunshe da tunãtar da mutãne abin da suke gafala daga gare shi."
    ],
-   "text": "(Sãd) – An yi magana a kan haruffan da aka yanke a farkon Sũrar Al-Baƙara. Allah – Mai tsarki – Yanã rantsuwa da Alƙur'ãni wanda yake ƙunshe da tunãtar da mutãne abin da suke gafala daga gare shi.",
+   "text": "(Sãd) – An yi magana a kan haruffan da aka yanke a farkon Sũrar Al-Baqara. Allah – Mai tsarki – Yanã rantsuwa da Alƙur'ãni wanda yake ƙunshe da tunãtar da mutãne abin da suke gafala daga gare shi.",
    "backSentences": [
     "(Sad) – The discussion of the disconnected letters was given at the beginning of Surat Al-Baqarah.",
     "God – Glorified – swears by the Quran, which contains a reminder to people of what they are heedless of."
@@ -12837,7 +12841,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "kõ kuwa ya ce: \"An yi wahayi zuwa gare ni,\" alhãli kuwa ba a yi wahayin kõme ba zuwa gare shi",
-     "ar": "أَوْ قَالَ أُوحِيَ إِلَيَّ وَلَمْ يُوحَ إِلَيْهِ شَيْءٌ"
+     "ar": "أَوْ قَالَ أُوحِيَ إِلَيَّ وَلَمْ يُوحَ إِلَيْهِ شَيْءٌ",
+     "span": true
     }
    ]
   },
@@ -16044,7 +16049,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "wanda Ya halitta sammai da ƙasa a cikin kwãnaki shida",
-     "ar": "الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ"
+     "ar": "الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ",
+     "span": true
     }
    ]
   },
@@ -16674,13 +16680,13 @@
    "id": "quran:41:38",
    "ar": "فإن استكبر هؤلاء المشركون عن السجود لله، فإن الملائكة الذين عند ربك لا يستكبرون عن ذلك، بل يسبحون له، وينزِّهونه عن كل نقص بالليل والنهار، وهم لا يَفْتُرون عن ذلك، ولا يملون.",
    "sentences": [
-    "To, idan waɗannan mushirikai suka yi girman kai daga yin sujada ga Allah, to, lalle mala'iku “waɗanda ke wurin Ubangijinka bã su yin girman kai” [Sũrar Al-A'raf 7:206, ma'anar Alƙur'ãni ta Gummi] daga haka, sai dai sunã tasbĩhi a gare Shi, kuma sunã tsarkake Shi daga kõwane aibi dare da rãna, kuma bã su ƙõsãwa daga haka kuma bã su gundura."
+    "To, idan waɗannan mushirikai suka yi girman kai daga yin sujada ga Allah, to, lalle mala'iku “waɗanda ke wurin Ubangijinka bã su yin girman kai ga” [Sũrar Al-A'raf 7:206, ma'anar Alƙur'ãni ta Gummi] haka, sai dai sunã tasbĩhi a gare Shi, kuma sunã tsarkake Shi daga kõwane aibi dare da rãna, kuma bã su ƙõsãwa daga haka kuma bã su gundura."
    ],
-   "text": "To, idan waɗannan mushirikai suka yi girman kai daga yin sujada ga Allah, to, lalle mala'iku “waɗanda ke wurin Ubangijinka bã su yin girman kai” [Sũrar Al-A'raf 7:206, ma'anar Alƙur'ãni ta Gummi] daga haka, sai dai sunã tasbĩhi a gare Shi, kuma sunã tsarkake Shi daga kõwane aibi dare da rãna, kuma bã su ƙõsãwa daga haka kuma bã su gundura.",
+   "text": "To, idan waɗannan mushirikai suka yi girman kai daga yin sujada ga Allah, to, lalle mala'iku “waɗanda ke wurin Ubangijinka bã su yin girman kai ga” [Sũrar Al-A'raf 7:206, ma'anar Alƙur'ãni ta Gummi] haka, sai dai sunã tasbĩhi a gare Shi, kuma sunã tsarkake Shi daga kõwane aibi dare da rãna, kuma bã su ƙõsãwa daga haka kuma bã su gundura.",
    "backSentences": [
-    "So if these polytheists are too proud to prostrate to God, then indeed the angels “waɗanda ke wurin Ubangijinka bã su yin girman kai” [Al-A'raf 7:206, Gummi's translation of the meanings] for that, but rather glorify Him, and declare Him free of every deficiency by night and day, and they do not tire of that, nor grow weary."
+    "So if these polytheists are too proud to prostrate to God, then indeed the angels “waɗanda ke wurin Ubangijinka bã su yin girman kai ga” [Al-A'raf 7:206, Gummi's translation of the meanings] that, but rather glorify Him, and declare Him free of every deficiency by night and day, and they do not tire of that, nor grow weary."
    ],
-   "backTranslation": "So if these polytheists are too proud to prostrate to God, then indeed the angels “waɗanda ke wurin Ubangijinka bã su yin girman kai” [Al-A'raf 7:206, Gummi's translation of the meanings] for that, but rather glorify Him, and declare Him free of every deficiency by night and day, and they do not tire of that, nor grow weary.",
+   "backTranslation": "So if these polytheists are too proud to prostrate to God, then indeed the angels “waɗanda ke wurin Ubangijinka bã su yin girman kai ga” [Al-A'raf 7:206, Gummi's translation of the meanings] that, but rather glorify Him, and declare Him free of every deficiency by night and day, and they do not tire of that, nor grow weary.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah",
@@ -16699,8 +16705,9 @@
      "aya": 206,
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "waɗanda ke wurin Ubangijinka bã su yin girman kai",
-     "ar": "الَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ"
+     "text": "waɗanda ke wurin Ubangijinka bã su yin girman kai ga",
+     "ar": "الَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ عَنْ",
+     "span": true
     }
    ]
   },
@@ -17088,7 +17095,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "bãbu wani abin da ke ɓõyuwa gare Shi a cikin ƙasa, kuma bãbu a cikin sama",
-     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ"
+     "ar": "لَا يَخْفَىٰ عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+     "span": true
     }
    ]
   },
@@ -17335,7 +17343,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Ya halitta muku mãtan aure daga kanku, dõmin ku natsu zuwa gare ta, kuma Ya sanya",
-     "ar": "خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ"
+     "ar": "خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ",
+     "span": true
     }
    ]
   },
@@ -17414,7 +17423,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "a cikin rãyuwar duniya, kuma a Lãhira sunã da wata azãba",
-     "ar": "فِي الدُّنْيَا وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ"
+     "ar": "فِي الدُّنْيَا وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ",
+     "span": true
     }
    ]
   },
@@ -19007,7 +19017,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Shiryar da su bã ya a kanka, kuma amma Allah Shi ne Yake shiryar da wanda Yake so",
-     "ar": "لَّيْسَ عَلَيْكَ هُدَاهُمْ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ"
+     "ar": "لَّيْسَ عَلَيْكَ هُدَاهُمْ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ",
+     "span": true
     }
    ]
   },
@@ -23934,7 +23945,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "bã su samun wani masõyi dõmin kansu, baicin Allah",
-     "ar": "وَلَا يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا"
+     "ar": "وَلَا يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
+     "span": true
     }
    ]
   },
@@ -33514,7 +33526,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Kuma waɗanda suka yi ĩmãni da Allah da manzanninSa, kuma ba su rarrabe a tsakãnin kõwa ba daga gare su, waɗannan",
-     "ar": "وَالَّذِينَ آمَنُوا بِاللَّهِ وَرُسُلِهِ وَلَمْ يُفَرِّقُوا بَيْنَ أَحَدٍ مِّنْهُمْ أُولَٰئِكَ"
+     "ar": "وَالَّذِينَ آمَنُوا بِاللَّهِ وَرُسُلِهِ وَلَمْ يُفَرِّقُوا بَيْنَ أَحَدٍ مِّنْهُمْ أُولَٰئِكَ",
+     "span": true
     }
    ]
   },
@@ -34238,7 +34251,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "cikin tafarkin Allah. Waɗannan sũ ne mãsu gaskiya",
-     "ar": "فِي سَبِيلِ اللَّهِ أُولَٰئِكَ هُمُ الصَّادِقُونَ"
+     "ar": "فِي سَبِيلِ اللَّهِ أُولَٰئِكَ هُمُ الصَّادِقُونَ",
+     "span": true
     }
    ]
   },
@@ -34599,7 +34613,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "a lõkacin da ya bayyana a gare shi (Ibrãhĩm) cẽwa lalle ne shĩ (ubansa) maƙiyi ne ga Allah, sai ya barranta daga gare shi",
-     "ar": "فَلَمَّا تَبَيَّنَ لَهُ أَنَّهُ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ"
+     "ar": "فَلَمَّا تَبَيَّنَ لَهُ أَنَّهُ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ",
+     "span": true
     }
    ]
   },
@@ -35601,7 +35616,8 @@
      "sourceKey": "hausa_gummi",
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "a cikin rãyuwar duniya, kuma a Lãhira sunã da wata azãba",
-     "ar": "فِي الدُّنْيَا وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ"
+     "ar": "فِي الدُّنْيَا وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ",
+     "span": true
     }
    ]
   },
