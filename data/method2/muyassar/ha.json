@@ -17631,16 +17631,29 @@
    "id": "quran:42:25",
    "ar": "والله سبحانه وتعالى هو الذي يقبل التوبة عن عباده إذا رجعوا إلى توحيد الله وطاعته، ويعفو عن السيئات، ويعلم ما تصنعون من خير وشر، لا يخفى عليه شيء من ذلك، وهو مجازيكم به.",
    "sentences": [
-    "Kuma Allah, Mai tsarki, Maɗaukaki, Shĩ ne Wanda Yake karɓar tũba daga bãyinSa idan suka kõma zuwa ga tauhidin Allah da ɗã'arSa, kuma Yanã yãfe mũnanan ayyuka, kuma Yanã sanin abin da kuke aikatãwa na alheri da sharri, bãbu wani abu daga haka da yake ɓõyuwa gare Shi, kuma Shĩ ne Mai sãka muku da shi."
+    "Kuma Allah, Mai tsarki, Maɗaukaki, “Shi ne ke karɓar tũba daga bãyinSa” [Sũrar Ash-Shura 42:25, ma'anar Alƙur'ãni ta Gummi] idan suka kõma zuwa ga tauhidin Allah da ɗã'arSa, kuma Yanã yãfe mũnanan ayyuka, kuma Yanã sanin abin da kuke aikatãwa na alheri da sharri, bãbu wani abu daga haka da yake ɓõyuwa gare Shi, kuma Shĩ ne Mai sãka muku da shi."
    ],
-   "text": "Kuma Allah, Mai tsarki, Maɗaukaki, Shĩ ne Wanda Yake karɓar tũba daga bãyinSa idan suka kõma zuwa ga tauhidin Allah da ɗã'arSa, kuma Yanã yãfe mũnanan ayyuka, kuma Yanã sanin abin da kuke aikatãwa na alheri da sharri, bãbu wani abu daga haka da yake ɓõyuwa gare Shi, kuma Shĩ ne Mai sãka muku da shi.",
+   "text": "Kuma Allah, Mai tsarki, Maɗaukaki, “Shi ne ke karɓar tũba daga bãyinSa” [Sũrar Ash-Shura 42:25, ma'anar Alƙur'ãni ta Gummi] idan suka kõma zuwa ga tauhidin Allah da ɗã'arSa, kuma Yanã yãfe mũnanan ayyuka, kuma Yanã sanin abin da kuke aikatãwa na alheri da sharri, bãbu wani abu daga haka da yake ɓõyuwa gare Shi, kuma Shĩ ne Mai sãka muku da shi.",
    "backSentences": [
-    "And God, Glorified, Exalted, is the One who accepts repentance from His servants when they return to the oneness of God and obedience to Him, and pardons evil deeds, and knows what you do of good and evil, nothing of that is hidden from Him, and He is the one who will recompense you for it."
+    "And God, Glorified, Exalted, “Shi ne ke karɓar tũba daga bãyinSa” [Surah Ash-Shura 42:25, Gummi's translation of the meanings] when they return to the oneness of God and obedience to Him, and pardons evil deeds, and knows what you do of good and evil, nothing of that is hidden from Him, and He is the one who will recompense you for it."
    ],
-   "backTranslation": "And God, Glorified, Exalted, is the One who accepts repentance from His servants when they return to the oneness of God and obedience to Him, and pardons evil deeds, and knows what you do of good and evil, nothing of that is hidden from Him, and He is the one who will recompense you for it.",
+   "backTranslation": "And God, Glorified, Exalted, “Shi ne ke karɓar tũba daga bãyinSa” [Surah Ash-Shura 42:25, Gummi's translation of the meanings] when they return to the oneness of God and obedience to Him, and pardons evil deeds, and knows what you do of good and evil, nothing of that is hidden from Him, and He is the one who will recompense you for it.",
    "glossaryTerms": [
     "m.allah",
     "m.subhanahu"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "42:25",
+     "sura": 42,
+     "aya": 25,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Shi ne ke karɓar tũba daga bãyinSa",
+     "ar": "وَهُوَ الَّذِي يَقْبَلُ التَّوْبَةَ عَنْ عِبَادِهِ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -52374,24 +52387,37 @@
    "ar": "فأيُّ شيء يمنعهم من الإيمان بالله واليوم الآخر بعد ما وُضِّحت لهم الآيات؟ وما لهم إذا قرئ عليهم القرآن لا يسجدون لله، ولا يسلِّمُون بما جاء فيه؟ إنما سجية الذين كفروا التكذيب ومخالفة الحق. والله أعلم بما يكتمون في صدورهم من العناد مع علمهم بأن ما جاء به القرآن حق، فبشرهم -أيها الرسول- بأن الله- عز وجل- قد أعدَّ لهم عذابًا موجعًا، لكن الذين آمنوا بالله ورسوله وأدَّوْا ما فرضه الله عليهم، لهم أجر في الآخرة غير مقطوع ولا منقوص.",
    "sentences": [
     "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi?",
-    "Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
+    "Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
     "Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya.",
     "Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba."
    ],
-   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
+   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
    "backSentences": [
     "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them?",
-    "And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it?",
+    "And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it?",
     "Truly the nature of those who disbelieved is denial and opposing the truth.",
     "And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished."
    ],
-   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
+   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.iman",
     "m.quran",
     "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "84:21",
+     "sura": 84,
+     "aya": 21,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u",
+     "ar": "وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -52403,24 +52429,37 @@
    "ar": "فأيُّ شيء يمنعهم من الإيمان بالله واليوم الآخر بعد ما وُضِّحت لهم الآيات؟ وما لهم إذا قرئ عليهم القرآن لا يسجدون لله، ولا يسلِّمُون بما جاء فيه؟ إنما سجية الذين كفروا التكذيب ومخالفة الحق. والله أعلم بما يكتمون في صدورهم من العناد مع علمهم بأن ما جاء به القرآن حق، فبشرهم -أيها الرسول- بأن الله- عز وجل- قد أعدَّ لهم عذابًا موجعًا، لكن الذين آمنوا بالله ورسوله وأدَّوْا ما فرضه الله عليهم، لهم أجر في الآخرة غير مقطوع ولا منقوص.",
    "sentences": [
     "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi?",
-    "Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
+    "Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
     "Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya.",
     "Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba."
    ],
-   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
+   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
    "backSentences": [
     "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them?",
-    "And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it?",
+    "And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it?",
     "Truly the nature of those who disbelieved is denial and opposing the truth.",
     "And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished."
    ],
-   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
+   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.iman",
     "m.quran",
     "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "84:21",
+     "sura": 84,
+     "aya": 21,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u",
+     "ar": "وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -52432,24 +52471,37 @@
    "ar": "فأيُّ شيء يمنعهم من الإيمان بالله واليوم الآخر بعد ما وُضِّحت لهم الآيات؟ وما لهم إذا قرئ عليهم القرآن لا يسجدون لله، ولا يسلِّمُون بما جاء فيه؟ إنما سجية الذين كفروا التكذيب ومخالفة الحق. والله أعلم بما يكتمون في صدورهم من العناد مع علمهم بأن ما جاء به القرآن حق، فبشرهم -أيها الرسول- بأن الله- عز وجل- قد أعدَّ لهم عذابًا موجعًا، لكن الذين آمنوا بالله ورسوله وأدَّوْا ما فرضه الله عليهم، لهم أجر في الآخرة غير مقطوع ولا منقوص.",
    "sentences": [
     "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi?",
-    "Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
+    "Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
     "Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya.",
     "Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba."
    ],
-   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
+   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
    "backSentences": [
     "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them?",
-    "And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it?",
+    "And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it?",
     "Truly the nature of those who disbelieved is denial and opposing the truth.",
     "And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished."
    ],
-   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
+   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.iman",
     "m.quran",
     "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "84:21",
+     "sura": 84,
+     "aya": 21,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u",
+     "ar": "وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -52461,24 +52513,37 @@
    "ar": "فأيُّ شيء يمنعهم من الإيمان بالله واليوم الآخر بعد ما وُضِّحت لهم الآيات؟ وما لهم إذا قرئ عليهم القرآن لا يسجدون لله، ولا يسلِّمُون بما جاء فيه؟ إنما سجية الذين كفروا التكذيب ومخالفة الحق. والله أعلم بما يكتمون في صدورهم من العناد مع علمهم بأن ما جاء به القرآن حق، فبشرهم -أيها الرسول- بأن الله- عز وجل- قد أعدَّ لهم عذابًا موجعًا، لكن الذين آمنوا بالله ورسوله وأدَّوْا ما فرضه الله عليهم، لهم أجر في الآخرة غير مقطوع ولا منقوص.",
    "sentences": [
     "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi?",
-    "Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
+    "Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
     "Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya.",
     "Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba."
    ],
-   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
+   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
    "backSentences": [
     "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them?",
-    "And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it?",
+    "And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it?",
     "Truly the nature of those who disbelieved is denial and opposing the truth.",
     "And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished."
    ],
-   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
+   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.iman",
     "m.quran",
     "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "84:21",
+     "sura": 84,
+     "aya": 21,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u",
+     "ar": "وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -52490,24 +52555,37 @@
    "ar": "فأيُّ شيء يمنعهم من الإيمان بالله واليوم الآخر بعد ما وُضِّحت لهم الآيات؟ وما لهم إذا قرئ عليهم القرآن لا يسجدون لله، ولا يسلِّمُون بما جاء فيه؟ إنما سجية الذين كفروا التكذيب ومخالفة الحق. والله أعلم بما يكتمون في صدورهم من العناد مع علمهم بأن ما جاء به القرآن حق، فبشرهم -أيها الرسول- بأن الله- عز وجل- قد أعدَّ لهم عذابًا موجعًا، لكن الذين آمنوا بالله ورسوله وأدَّوْا ما فرضه الله عليهم، لهم أجر في الآخرة غير مقطوع ولا منقوص.",
    "sentences": [
     "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi?",
-    "Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
+    "Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
     "Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya.",
     "Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba."
    ],
-   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
+   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
    "backSentences": [
     "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them?",
-    "And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it?",
+    "And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it?",
     "Truly the nature of those who disbelieved is denial and opposing the truth.",
     "And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished."
    ],
-   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
+   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.iman",
     "m.quran",
     "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "84:21",
+     "sura": 84,
+     "aya": 21,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u",
+     "ar": "وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -52519,24 +52597,37 @@
    "ar": "فأيُّ شيء يمنعهم من الإيمان بالله واليوم الآخر بعد ما وُضِّحت لهم الآيات؟ وما لهم إذا قرئ عليهم القرآن لا يسجدون لله، ولا يسلِّمُون بما جاء فيه؟ إنما سجية الذين كفروا التكذيب ومخالفة الحق. والله أعلم بما يكتمون في صدورهم من العناد مع علمهم بأن ما جاء به القرآن حق، فبشرهم -أيها الرسول- بأن الله- عز وجل- قد أعدَّ لهم عذابًا موجعًا، لكن الذين آمنوا بالله ورسوله وأدَّوْا ما فرضه الله عليهم، لهم أجر في الآخرة غير مقطوع ولا منقوص.",
    "sentences": [
     "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi?",
-    "Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
+    "Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa?",
     "Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya.",
     "Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba."
    ],
-   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, idan aka karanta musu Alƙur'ãni ba sa yin sujada ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
+   "text": "To, wane abu ne ke hana su ĩmãni da Allah da Ranar Lãhira bayan an bayyana musu ayoyi? Kuma me ya same su, “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Sũrar Al-Inshiqaq 84:21, ma'anar Alƙur'ãni ta Gummi] ga Allah, kuma ba sa miƙa wuya ga abin da ke cikinsa? Hakika dabi'ar waɗanda suka kafirta ita ce ƙaryatawa da saɓa wa gaskiya. Kuma Allah ne Mafi sani da abin da suke ɓoyewa a cikin ƙirjinsu na taurin kai, tare da saninsu cewa abin da Alƙur'ãni ya zo da shi gaskiya ne, to ka yi musu bushara – ya kai Manzo – cewa Allah – Mai girma da ɗaukaka – Ya tanadar musu azaba mai raɗaɗi, amma waɗanda suka yi ĩmãni da Allah da ManzonSa kuma suka cika abin da Allah Ya farlanta musu, suna da lada a Lãhira wanda ba a yanke shi ba, ba kuma a rage shi ba.",
    "backSentences": [
     "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them?",
-    "And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it?",
+    "And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it?",
     "Truly the nature of those who disbelieved is denial and opposing the truth.",
     "And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished."
    ],
-   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that when the Quran is recited to them they do not prostrate to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
+   "backTranslation": "So what prevents them from believing in Allah and the Last Day after the signs have been made clear to them? And what is wrong with them that “idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u” [Surah Al-Inshiqaq 84:21, Gummi's translation of the meanings] to Allah and do not submit to what is in it? Truly the nature of those who disbelieved is denial and opposing the truth. And Allah knows best what they conceal in their chests of obstinacy while knowing that what the Quran came with is the truth, so give them tidings, O Messenger, that Allah, Mighty and Exalted, has prepared for them a painful punishment, but those who believed in Allah and His Messenger and performed what Allah made obligatory upon them, will have a reward in the Hereafter that is neither cut off nor diminished.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.iman",
     "m.quran",
     "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "84:21",
+     "sura": 84,
+     "aya": 21,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "idan an karanta Alkur'ãni a kansu, bã su yin tawãli'u",
+     "ar": "وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
