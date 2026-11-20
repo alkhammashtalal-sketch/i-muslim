@@ -9573,7 +9573,14 @@
             "fixed": true,
             "note": "item: decision 181: the run «علمهم ما لم يكونوا يعلمون» quoted from Rowwad's 2:239, where Allah is the teacher («…umalaala kayo kay Allāh gaya ng itinuro Niya sa inyo ng hindi ninyo noon nalalaman»), not 2:151 (the Messenger ﷺ); the span is verbatim and the shortest that says «علّم … ما لم … تعلمون», its subject «Niya» Allah; «gaya ng» (as) left out, it is the ayah's frame, not the run's. The draft's «Siya ang «nagtuturo…»» cannot take 2:239's «itinuro Niya» (He is the one «He taught»), so the frame is rewritten: «Kaya tungkol sa Kanya ay sinasabi ng talata:» (so of Him the ayah says), the ayah's «you» inside the quote only, and «at Siya ang nagbigay sa kanila…» keeps the scholar's third person and his «فهو الذي» for the second clause; for the Sonnet check (decision 169)"
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "span verbatim from Rowwad tl 2:239 (tagalog_rwwad), grep-confirmed in data/raw/quranenc; «itinuro Niya sa inyo ng hindi ninyo noon nalalaman» = «علمهم ما لم يكونوا يعلمون» with Allah as subject; frame «Kaya tungkol sa Kanya ay sinasabi ng talata» marks the second person as the ayah's, adds no claim; «Siya ang nagbigay sa kanila ng kakayahan sa hindi nila dating kayang gawin» = «أقدرهم على ما لم يكونوا عليه قادرين»; back is fair."
+          }
         },
         {
           "id": "name-32.deep.2",
@@ -21909,7 +21916,14 @@
             "fixed": true,
             "note": "item: decision 183: «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» retells 3566's «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك» in the third person (#114, FORCE); the draft translated it ourselves. HadeethEnc's Tagalog of 3566 says both halves, «Hindi ako nakabibilang ng pagbubunyi sa Iyo. Ikaw ay kung paanong nagbunyi Ka sa sarili Mo» (I cannot count praise of You. You are as You praised Yourself), a verbatim span, the shortest that says both; the frame «sa pananalita ng ḥadīth:» (in the hadith's words) marks it as the hadith's, its «ako»/«Ikaw» inside it only, our words in the scholar's third person; for the Sonnet check (decision 169)"
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "span verbatim from HadeethEnc tl 3566 (data/raw/hadeethenc/tl/3566.json), grep-confirmed; it says both halves of «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك»; frame «sa pananalita ng ḥadīth» marks it as the hadith's; the rest is faithful to the Arabic (الواسع الصفات والنعوت ... عظيم الجود والكرم), adds nothing; back is fair."
+          }
         },
         {
           "id": "name-78.meaning.1",
