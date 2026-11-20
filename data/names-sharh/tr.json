@@ -2089,21 +2089,10 @@
    }
   },
   "26": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Ve o büyük duruş yerinde bilirler: «Allah’ın apaçık hakkın ta kendisi olduğunu»; böylece apaçık hakkın, Al-Mubīn'in, Yüce Allah'a münhasır olduğunu bilirler.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah’ın apaçık hakkın ta kendisi olduğunu",
-       "source": "quran:24:25",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      }
-     ]
-    },
-    "meaning.1": {
-     "tr": "O gün «Allah’ın apaçık hakkın ta kendisi olduğunu» bilirler; O, dünyada kendilerine vaat ettiği azabın hakikatlerini onlara açıklar",
      "quotes": [
       {
        "kind": "human",
@@ -2123,20 +2112,6 @@
        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
       }
      ]
-    },
-    "easy.0": {
-     "tr": "Al-Mubīn apaçık haktır; kıyamet günü insanlara vaat ettiği şeyin hakikatini gösterir.",
-     "basis": {
-      "tr": "«Allah’ın apaçık hakkın ta kendisi olduğunu»; O, dünyada kendilerine vaat ettiği azabın hakikatlerini onlara açıklar",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "Allah’ın apaçık hakkın ta kendisi olduğunu",
-        "source": "quran:24:25",
-        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-       }
-      ]
-     }
     },
     "easy.1": {
      "tr": "O gün bilirler ki bütün hak yalnız Allah'tadır.",
@@ -4537,7 +4512,7 @@
    }
   },
   "61": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Muʾmin, kendisini kemal sıfatlarıyla ve celâl ve cemâlin kemaliyle öven, resûllerini gönderen ve kitaplarını âyetler ve deliller ile indiren, resûllerini her âyet ve delille tasdik eden, bunlar onların doğruluğuna ve getirdiklerinin sıhhatine delâlet eder"
@@ -4565,6 +4540,9 @@
      "basis": {
       "tr": "Dahhâk, İbn Abbâs'tan dedi ki: yani yarattıklarını kendisinin onlara zulmetmesinden emin kıldı"
      }
+    },
+    "deep.1": {
+     "tr": "Ve Katâde dedi ki: sözünün hak olduğunu tasdik etti. Ve İbn Zeyd dedi ki: mü'min kullarını O'na imanlarında tasdik etti"
     },
     "deep.2": {
      "tr": "Bütün ayıplardan, zulümden ve haksızlıktan münezzeh."
@@ -4641,7 +4619,7 @@
    }
   },
   "63": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Mutakabbir, azameti ve kibriyâsı sebebiyle kötülükten, noksandan ve ayıplardan yüce"
@@ -4662,6 +4640,12 @@
      "tr": "Ve kibriyâ yalnız O'na yaraşır.",
      "basis": {
       "tr": "cebr ancak O'na yakışır, kibriyâ ancak O'nun azametine lâyıktır"
+     }
+    },
+    "easy.2": {
+     "tr": "Ve İbn Kesîr, Katâde'den şunu nakletti: Al-Mutakabbir, her kötülükten yüce olandır.",
+     "basis": {
+      "tr": "Ve Katâde dedi ki: Al-Mutakabbir: yani her kötülükten yüce olan"
      }
     },
     "deep.1": {
