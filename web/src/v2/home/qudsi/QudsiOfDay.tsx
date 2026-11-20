@@ -1,37 +1,46 @@
-// «الحديث القدسي لليوم» (add-ons 0072-add217, 0072-add218; decision 231), a card of «يومك» in the family of «حديث اليوم»
-// (../DayCard.tsx HadithOfDay): compact by default (add-on 0072-add177 §0), its title and the hadith's first words; opened,
-//   - the number line «١٢ من ١٦٤ — الصحيح المسند من الأحاديث القدسية، للعدوي» in the language's digits, the book's line a
-//     link to the hadith's page on shamela.ws (add-on 0072-add218 §2);
-//   - the hadith whole, as al-ʿAdawi gives it (CLAUDE.md §3 rule 4), then his takhrij and grade as written (rule 10),
-//     and what the entry adds after it (another wording with its own grade line), in the book's order;
+// «الحديث القدسي لليوم» (add-ons 0072-add217–add219, 0072-add225; decisions 231, 251(أ)), a card of «يومك» in the
+// family of «حديث اليوم» (../DayCard.tsx HadithOfDay). No book anywhere (add-on 0072-add225 §1: no book name, author,
+// Shamela link, chapter heading or footnote).
+//   - folded by default (add-on 0072-add177 §0), it opens in place; its header: the title, the narrator line from the
+//     text («عَنْ أَبِي هُرَيْرَةَ رضي الله عنه»), then «حديث ١٢ من ١٦٤» in the language's digits with the grade badge
+//     and the takhrij in words. Outside Arabic the line is the start of HadeethEnc's own translation, and the grade has
+//     its wording in the language beside it;
+//   - opened: the count line, the hadith whole as stored (CLAUDE.md §3 rule 4: the cleaning Talal ordered is done in
+//     the data, scripts/ingest/qudsi-build.mjs), its grade and takhrij (rule 10), what the entry adds in the same way,
+//     then «شارك»;
 //   - outside Arabic, HadeethEnc's own translation of the same hadith in the reader's language (human, never a machine
 //     translation of the hadith, CLAUDE.md §4), with its grade and takhrij in that language; where it has none, our
 //     reviewed «معناه» (the standing rule, add-on 0072-add177 §2). The Worker gives no hadith the reader cannot
 //     understand, so a language never sees the Arabic alone;
-//   - HadeethEnc's explanation, where the review matched the hadith there, folded under «الشرح», with its source.
-// No share button: «حديث اليوم» has none either (reply 0043 ب); a share card for it would be new design (add-on
-// 0072-add217 §2 leaves it for later).
+//   - HadeethEnc's explanation, where the review matched the hadith there, folded under «الشرح», with its link.
+// «شارك» shares the text (the hadith, its grade and takhrij, and the translation where there is one) through the
+// system's sheet (../../../native/share.ts); with no sheet it is copied.
 import { useEffect, useId, useState } from 'react'
+import { webOrigin } from '../../../api/base'
 import { useI18n } from '../../../i18n'
+import { shareLink } from '../../../native/share'
 import { fmt, numFmt } from '../../../quran/format'
 import { GradeBadge } from '../../hadith/GradeBadge'
 import { getSharhM2, type SharhFile } from '../../hadith/sharh-m2'
 import { SharhM2 } from '../../hadith/SharhM2'
 import { HADITH } from '../../hadith/strings'
+import { NAME_DAY } from '../../daily/names/strings-name-day'
 import { contentDir } from '../../lang/served'
 import { CompactCard, isCompact, SealQuote, useCardView } from '../yourday/Card'
+import { glimpse } from '../yourday/glimpse'
 import { getQudsiToday, type QudsiDay } from './api'
 import { QUDSI } from './strings-qudsi'
 import './qudsi.css'
 
 export function QudsiOfDay() {
-  const { lang, content } = useI18n()
+  const { t, lang, content } = useI18n()
   const s = QUDSI[lang]
   const h = HADITH[lang]
   const view = useCardView()
   const titleId = useId()
   const [got, setGot] = useState<{ content: string; day: QudsiDay } | null>(null)
   const [m2, setM2] = useState<{ id: string; file: SharhFile | null } | null>(null)
+  const [copied, setCopied] = useState(false)
   useEffect(() => {
     let alive = true
     getQudsiToday(content).then(
@@ -59,26 +68,52 @@ export function QudsiOfDay() {
   const m2Row = m2File?.rows.sharh ?? null
   // outside Arabic: nothing until the meaning is known, and nothing at all without one
   if (content !== 'ar' && !tr && (m2File === undefined || !m2Row)) return null
-  if (isCompact(view))
-    return tr ? (
-      <CompactCard seal={<SealQuote />} title={s.title} glimpseOf={tr.text} lineLang={tr.lang} testId="qudsi-compact" />
-    ) : (
-      <CompactCard seal={<SealQuote />} title={s.title} glimpseOf={item.text} lineAr testId="qudsi-compact" />
-    )
   const num = numFmt(lang)
+  const count = fmt(s.count, { n: num(item.n), m: num(day.m) })
+  const badge = <GradeBadge h={{ grade: item.grade, class: 'sahih' }} alt={tr?.grade} altLang={tr?.lang} />
+
+  if (isCompact(view)) {
+    const sub = (
+      <span className="qd-sub" data-testid="qudsi-sub">
+        <span className="qd-n">{count}</span>
+        <span className="qd-said">
+          {badge}{' '}
+          <span className="qd-takhrij" lang="ar" dir="rtl">
+            {item.takhrij}
+          </span>
+        </span>
+      </span>
+    )
+    return tr ? (
+      <CompactCard seal={<SealQuote />} title={s.title} line={glimpse(tr.text, 60)} lineLang={tr.lang} under={sub} testId="qudsi-compact" />
+    ) : (
+      <CompactCard seal={<SealQuote />} title={s.title} line={item.narrator ?? glimpse(item.text, 48)} lineAr under={sub} testId="qudsi-compact" />
+    )
+  }
   const explanation = (tr ?? (content === 'ar' ? he?.ar : null))?.explanation?.trim() || null
   const heRow = tr ?? he?.ar ?? null
+  const share = async () => {
+    const lines = [item.text, `${item.takhrij} — ${item.grade}`]
+    for (const x of item.more) lines.push('', x.text, ...(x.grade ? [`${x.takhrij ?? ''} — ${x.grade}`.trim()] : []))
+    if (tr) lines.push('', tr.text, [tr.grade, tr.attribution].filter(Boolean).join(' · '))
+    const text = lines.join('\n').trim()
+    const url = heRow?.url ?? `${webOrigin()}/`
+    try {
+      if ((await shareLink({ title: s.title, text, url }, { text, lang })) === 'shared') return
+      await navigator.clipboard.writeText(`${text}\n${url}`)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2500)
+    } catch {
+      // closed by the reader
+    }
+  }
   return (
     <article className="dc-card dc-hadith-card qd-card" aria-labelledby={titleId} data-testid="qudsi-day" data-n={item.n}>
       <h2 className="dc-title" id={titleId}>
         {s.title}
       </h2>
       <p className="qd-count" data-testid="qudsi-count">
-        <span className="qd-n">{fmt(s.of, { n: num(item.n), m: num(day.m) })}</span>
-        {' — '}
-        <a className="qd-book" href={item.url} target="_blank" rel="noopener noreferrer" data-testid="qudsi-source">
-          {s.source}
-        </a>
+        <span className="qd-n">{count}</span>
       </p>
       <div className="qd-body">
         <p className="qd-text" lang="ar" dir="rtl" data-testid="qudsi-text">
@@ -131,6 +166,19 @@ export function QudsiOfDay() {
           </a>
         </details>
       )}
+      <div className="qd-actions">
+        <button type="button" className="qd-share" onClick={() => void share()} data-testid="qudsi-share">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+            <path d="M12 3v12" />
+            <path d="m7.5 7.5 4.5-4.5 4.5 4.5" />
+            <path d="M5 12v6.5A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V12" />
+          </svg>
+          <span>{NAME_DAY[lang].share}</span>
+        </button>
+        <span className="sr-only" aria-live="polite">
+          {copied ? t.copied : ''}
+        </span>
+      </div>
     </article>
   )
 }

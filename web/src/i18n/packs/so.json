@@ -98,7 +98,7 @@
   "features.names.text": "Magac ka mid ah Magacyada Alle maalin kasta bogga hore; kaarkiisu wuxuu furaa boggiisa iyo daliilkiisa Quraanka Kariimka ah ama Sunnada, halkaasna liiska dhammaan Magacyada Wanaagsan.",
   "features.salaf.name": "Hadallada Salafka",
   "features.salaf.text": "Bogga hore, interface-ka Carabiga oo keliya: hadal gaaban oo Salafka ah maalin kasta, erayadiisa laga soo qaatay kutubta qadiimka ah ee al-Maktaba al-Shamila, iyo cidda tiri, kitaabka, mujalladka iyo bogga, iyo xiriir bogga. Lama turjumo, sidaas darteed kama muuqdo luqadaha kale.",
-  "features.books.name": "Kutubta caqiidada",
+  "features.books.name": "Maktabadda caqiidada",
   "features.books.text": "al-Usul al-Thalatha, Shurut al-Salah, al-Qawa'id al-Arba' iyo Kitab al-Tawhid, sida ay ugu jiraan al-Maktaba al-Shamila, iyo xiriir bog kasta.",
   "features.starter.name": "Halkan ka bilow",
   "features.starter.text": "Kuwa cusub ee Islaamka: toban tallaabo oo gaagaaban, mid kastaa wuxuu leeyahay hal su'aal oo laga jawaabay ilaha la isku halleyn karo.",
@@ -303,7 +303,7 @@
   "openInMushaf": "Ku fur Musxafka",
   "muyassarSource": "Isha al-Tafsir al-Muyassar (faylka mashruuca) ↗",
   "tabQuran": "Quraanka Kariimka ah",
-  "tabBooks": "Kutubta caqiidada",
+  "tabBooks": "Maktabadda caqiidada",
   "bookMeta": "{c} cutub · {s} qaybood",
   "booksSourceNote": "Waxaa qoray Sheekh Muxammad ibn Cabdulwahaab, laga keenay al-Maktaba al-Shamila, isbeddel la'aan, iyo xiriir bog kasta.",
   "booksInArabic": "Kutubtan waxaa lagu muujiyaa Carabi, sida ay ugu jiraan ishooda.",
@@ -2167,7 +2167,7 @@
   "starterSub": "Waddada bilowga · toban tallaabo",
   "starterTitle": "Cusub ma u tahay Islaamka?\nHalkan ka bilow",
   "quran": "Quraanka\nKariimka ah",
-  "aqeedah": "Kutubta\ncaqiidada",
+  "aqeedah": "Maktabadda\ncaqiidada",
   "occ.label": "Munaasabad",
   "occ.names.ramadan": "Ramadaan",
   "occ.names.eid_fitr": "Ciidul Fidri",
@@ -3007,6 +3007,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Xadiiska Qudsiga ee maalinta",
   "of": "{n} ka mid ah {m}",
-  "source": "Al-Saxiix al-Musnad: xadiisyada qudsiga ah ee saxda ah, al-Cadawi"
+  "count": "Xadiiska {n} ee {m}"
  }
 }

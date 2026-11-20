@@ -200,7 +200,7 @@ const bn: Strings = {
 
   // Aqeedah library and starter path (command 10)
   tabQuran: "পবিত্র কুরআন",
-  tabBooks: "আকীদার কিতাব",
+  tabBooks: "আকীদার গ্রন্থাগার",
   bookMeta: "{c}টি অধ্যায় · {s}টি অংশ",
   booksSourceNote: "শাইখ মুহাম্মাদ ইবনে আব্দুল ওয়াহহাবের রচনা, আল-মাকতাবা আশ-শামিলা থেকে, অপরিবর্তিত, প্রতিটি পৃষ্ঠার লিংকসহ।",
   booksInArabic: "এই কিতাবগুলো তাদের উৎসের মতো আরবিতে দেখানো হয়েছে।",

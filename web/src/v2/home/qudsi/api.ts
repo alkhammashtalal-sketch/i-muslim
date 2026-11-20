@@ -4,9 +4,10 @@ import { api } from '../../../api/base'
 import type { Hadith } from '../../hadith/api'
 
 export type QudsiMore = { text: string; takhrij?: string; grade?: string }
-/** The book's row: the hadith as al-ʿAdawi gives it, his grade and takhrij as written, what the entry adds, the
- *  printed page and the Shamela link. */
-export type QudsiItem = { n: number; text: string; grade: string; takhrij: string; more: QudsiMore[]; page_num: number; url: string }
+/** The day's hadith, without the book (add-on 0072-add225 §1): its text, its grade as written, its takhrij in words where
+ *  the key holds it («متفق عليه»), its narrator line for the folded card («عَنْ أَبِي هُرَيْرَةَ رضي الله عنه»), or null,
+ *  and what the entry adds. */
+export type QudsiItem = { n: number; text: string; grade: string; takhrij: string; narrator: string | null; more: QudsiMore[] }
 /** `he`: HadeethEnc's rows of the same hadith (its explanation, and its human translation outside Arabic), or null. */
 export type QudsiDay = { day: string; m: number; n: number | null; item: QudsiItem | null; he: { ar: Hadith; tr?: Hadith } | null }
 

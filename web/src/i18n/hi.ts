@@ -200,7 +200,7 @@ const hi: Strings = {
 
   // Aqeedah library and starter path (command 10)
   tabQuran: "पवित्र क़ुरआन",
-  tabBooks: "अक़ीदा की किताबें",
+  tabBooks: "अक़ीदा का पुस्तकालय",
   bookMeta: "{c} अध्याय · {s} अंश",
   booksSourceNote: 'शैख़ मुहम्मद बिन अब्दुल वह्हाब की किताबें, अल-मकतबा अश-शामिला से, बिना बदलाव के, हर पृष्ठ के लिंक के साथ।',
   booksInArabic: "ये किताबें अपने स्रोत की तरह अरबी में दिखाई गई हैं।",
