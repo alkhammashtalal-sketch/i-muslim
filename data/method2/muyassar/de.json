@@ -22365,6 +22365,551 @@
    "reviewer": null
   },
   {
+   "id": "quran:5:101",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه لا تسألوا عن أشياء من أمور الدين لم تؤمروا فيها بشيء، كالسؤال عن الأمور غير الواقعة، أو التي يترتب عليها تشديدات في الشرع، ولو كُلِّفتموها لشقَّتْ عليكم، وإن تسألوا عنها في حياة رسول الله صلى الله عليه وسلم وحين نزول القرآن عليه تُبيَّن لكم، وقد تُكلَّفونها فتعجزون عنها، تركها الله معافيًا لعباده منها. والله غفور لعباده إذا تابوا، حليم عليهم فلا يعاقبهم وقد أنابوا إليه.",
+   "sentences": [
+    "O ihr, die ihr Allah und Seinem Gesandten geglaubt habt und nach Seinem Gesetz handelt, fragt nicht nach Dingen aus den Angelegenheiten der Religion, in denen euch nichts befohlen wurde, wie das Fragen nach Dingen, die nicht eingetreten sind, oder solchen, aus denen sich Verschärfungen im Gesetz ergeben; würden sie euch auferlegt, wären sie euch beschwerlich; und wenn ihr nach ihnen zu Lebzeiten des Gesandten Allahs ﷺ und während der Herabsendung des Koran auf ihn fragt, werden sie euch klargemacht, und möglicherweise werden sie euch auferlegt, und ihr vermögt sie nicht zu tragen; Allah hat sie unterlassen, um Seine Diener davon zu entlasten.",
+    "Und Allah ist allvergebend gegenüber Seinen Dienern, wenn sie bereuen, nachsichtig mit ihnen, sodass Er sie nicht bestraft, nachdem sie sich Ihm zugewandt haben."
+   ],
+   "text": "O ihr, die ihr Allah und Seinem Gesandten geglaubt habt und nach Seinem Gesetz handelt, fragt nicht nach Dingen aus den Angelegenheiten der Religion, in denen euch nichts befohlen wurde, wie das Fragen nach Dingen, die nicht eingetreten sind, oder solchen, aus denen sich Verschärfungen im Gesetz ergeben; würden sie euch auferlegt, wären sie euch beschwerlich; und wenn ihr nach ihnen zu Lebzeiten des Gesandten Allahs ﷺ und während der Herabsendung des Koran auf ihn fragt, werden sie euch klargemacht, und möglicherweise werden sie euch auferlegt, und ihr vermögt sie nicht zu tragen; Allah hat sie unterlassen, um Seine Diener davon zu entlasten. Und Allah ist allvergebend gegenüber Seinen Dienern, wenn sie bereuen, nachsichtig mit ihnen, sodass Er sie nicht bestraft, nachdem sie sich Ihm zugewandt haben.",
+   "backSentences": [
+    "O you who have believed Allah and His Messenger and act by His law, do not ask about things of the matters of the religion in which you were not commanded anything, such as asking about things that have not occurred, or those from which tightening in the law results; were they imposed on you, they would be burdensome for you; and if you ask about them during the lifetime of the Messenger of Allah ﷺ and during the sending down of the Quran upon him, they will be made clear to you, and perhaps they will be imposed on you and you will be unable to bear them; Allah left them out to relieve His servants of them.",
+    "And Allah is all-forgiving toward His servants when they repent, forbearing with them, so that He does not punish them after they have turned to Him."
+   ],
+   "backTranslation": "O you who have believed Allah and His Messenger and act by His law, do not ask about things of the matters of the religion in which you were not commanded anything, such as asking about things that have not occurred, or those from which tightening in the law results; were they imposed on you, they would be burdensome for you; and if you ask about them during the lifetime of the Messenger of Allah ﷺ and during the sending down of the Quran upon him, they will be made clear to you, and perhaps they will be imposed on you and you will be unable to bear them; Allah left them out to relieve His servants of them. And Allah is all-forgiving toward His servants when they repent, forbearing with them, so that He does not punish them after they have turned to Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:102",
+   "ar": "إن مثل تلك الأسئلة قد سألها قومٌ مِن قبلكم رسلَهم، فلما أُمِروا بها جحدوها، ولم ينفذوها، فاحذروا أن تكونوا مثلهم.",
+   "sentences": [
+    "Solche Fragen haben Leute vor euch ihren Gesandten gestellt; als ihnen dann dazu Befehle erteilt wurden, leugneten sie sie und führten sie nicht aus; so hütet euch, ihnen gleich zu sein."
+   ],
+   "text": "Solche Fragen haben Leute vor euch ihren Gesandten gestellt; als ihnen dann dazu Befehle erteilt wurden, leugneten sie sie und führten sie nicht aus; so hütet euch, ihnen gleich zu sein.",
+   "backSentences": [
+    "Such questions were asked by people before you of their messengers; when they were then given commands about them, they denied them and did not carry them out; so beware of being like them."
+   ],
+   "backTranslation": "Such questions were asked by people before you of their messengers; when they were then given commands about them, they denied them and did not carry them out; so beware of being like them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:103",
+   "ar": "ما شرع الله للمشركين ما ابتدعوه في بهيمة الأنعام مِن تَرْك الانتفاع ببعضها وجعلها للأصنام، وهي: البَحيرة التي تُقطع أذنها إذا ولدت عددًا من البطون، والسائبة وهي التي تُترك للأصنام، والوصيلة وهي التي تتصل ولادتها بأنثى بعد أنثى، والحامي وهو الذكر من الإبل إذا وُلد من صلبه عدد من الإبل، ولكن الكفار نسبوا ذلك إلى الله تعالى افتراء عليه، وأكثر الكافرين لا يميزون الحق من الباطل.",
+   "sentences": [
+    "Allah hat den Götzendienern nicht festgelegt, was sie beim Vieh erfunden haben - dass sie auf den Nutzen von einigen davon verzichten und sie für die Götzen bestimmen; das sind: die Bahirah, der man das Ohr abschneidet, wenn sie eine Anzahl Trächtigkeiten geboren hat, die Saibah, das ist die, die für die Götzen freigelassen wird, die Wasilah, das ist die, deren Geburt ein weibliches Tier an das andere reiht, und das Ham, das ist der männliche Kamelhengst, wenn von seinem Rücken eine Anzahl Kamele geboren wurde; aber die Ungläubigen haben das Allah, dem Erhabenen, zugeschrieben, als Erfindung gegen Ihn, und die meisten Ungläubigen unterscheiden die Wahrheit nicht vom Falschen."
+   ],
+   "text": "Allah hat den Götzendienern nicht festgelegt, was sie beim Vieh erfunden haben - dass sie auf den Nutzen von einigen davon verzichten und sie für die Götzen bestimmen; das sind: die Bahirah, der man das Ohr abschneidet, wenn sie eine Anzahl Trächtigkeiten geboren hat, die Saibah, das ist die, die für die Götzen freigelassen wird, die Wasilah, das ist die, deren Geburt ein weibliches Tier an das andere reiht, und das Ham, das ist der männliche Kamelhengst, wenn von seinem Rücken eine Anzahl Kamele geboren wurde; aber die Ungläubigen haben das Allah, dem Erhabenen, zugeschrieben, als Erfindung gegen Ihn, und die meisten Ungläubigen unterscheiden die Wahrheit nicht vom Falschen.",
+   "backSentences": [
+    "Allah did not lay down for the polytheists what they invented regarding livestock - that they forgo the benefit of some of them and designate them for the idols; these are: the Bahirah, whose ear is cut when she has borne a number of pregnancies, the Saibah, that is the one set free for the idols, the Wasilah, that is the one whose births link one female to the next, and the Ham, that is the male camel when a number of camels have been born from his loins; but the unbelievers ascribed that to Allah, the Exalted, as a fabrication against Him, and most of the unbelievers do not distinguish truth from falsehood."
+   ],
+   "backTranslation": "Allah did not lay down for the polytheists what they invented regarding livestock - that they forgo the benefit of some of them and designate them for the idols; these are: the Bahirah, whose ear is cut when she has borne a number of pregnancies, the Saibah, that is the one set free for the idols, the Wasilah, that is the one whose births link one female to the next, and the Ham, that is the male camel when a number of camels have been born from his loins; but the unbelievers ascribed that to Allah, the Exalted, as a fabrication against Him, and most of the unbelievers do not distinguish truth from falsehood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:104",
+   "ar": "وإذا قيل لهؤلاء الكفار المحرِّمين ما أحل الله: تعالوا إلى تنزيل الله وإلى رسوله ليتبين لكم الحلال والحرام، قالوا: يكفينا ما ورثناه عن آبائنا من قول وعمل، أيقولون ذلك ولو كان آباؤهم لا يعلمون شيئًا أي: لا يفهمون حقًّا ولا يعرفونه، ولا يهتدون إليه؟ فكيف يتبعونهم، والحالة هذه؟ فإنه لا يتبعهم إلا من هو أجهل منهم وأضل سبيلا.",
+   "sentences": [
+    "Und wenn zu diesen Ungläubigen, die verbieten, was Allah erlaubt hat, gesagt wird: Kommt zu dem, was Allah herabgesandt hat, und zu Seinem Gesandten, damit euch das Erlaubte und das Verbotene klar wird, sagen sie: Uns genügt, was wir von unseren Vätern an Wort und Tat geerbt haben - sagen sie das, selbst wenn ihre Väter nichts wussten, das heißt: keine Wahrheit begreifen und sie nicht kennen und nicht zu ihr rechtgeleitet sind?",
+    "Wie können sie ihnen dann folgen, wo es sich so verhält?",
+    "Denn ihnen folgt nur, wer unwissender ist als sie und weiter vom Weg abgeirrt."
+   ],
+   "text": "Und wenn zu diesen Ungläubigen, die verbieten, was Allah erlaubt hat, gesagt wird: Kommt zu dem, was Allah herabgesandt hat, und zu Seinem Gesandten, damit euch das Erlaubte und das Verbotene klar wird, sagen sie: Uns genügt, was wir von unseren Vätern an Wort und Tat geerbt haben - sagen sie das, selbst wenn ihre Väter nichts wussten, das heißt: keine Wahrheit begreifen und sie nicht kennen und nicht zu ihr rechtgeleitet sind? Wie können sie ihnen dann folgen, wo es sich so verhält? Denn ihnen folgt nur, wer unwissender ist als sie und weiter vom Weg abgeirrt.",
+   "backSentences": [
+    "And when it is said to these unbelievers who forbid what Allah has made lawful: Come to what Allah has sent down and to His Messenger, so that the lawful and the forbidden become clear to you, they say: What we inherited from our fathers of word and deed is enough for us - do they say that even if their fathers knew nothing, that is: do not grasp any truth and do not know it and are not guided to it?",
+    "How can they follow them, then, when this is the state of things?",
+    "For only one who is more ignorant than they and further astray from the way follows them."
+   ],
+   "backTranslation": "And when it is said to these unbelievers who forbid what Allah has made lawful: Come to what Allah has sent down and to His Messenger, so that the lawful and the forbidden become clear to you, they say: What we inherited from our fathers of word and deed is enough for us - do they say that even if their fathers knew nothing, that is: do not grasp any truth and do not know it and are not guided to it? How can they follow them, then, when this is the state of things? For only one who is more ignorant than they and further astray from the way follows them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:105",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه ألزموا أنفسكم بالعمل بطاعة الله واجتناب معصيته، وداوموا على ذلك وإن لم يستجب الناس لكم، فإذا فعلتم ذلك فلا يضركم ضلال مَن ضلَّ إذا لزمتم طريق الاستقامة، وأمرتم بالمعروف ونهيتم عن المنكر، إلى الله مرجعكم جميعًا في الآخرة، فيخبركم بأعمالكم، ويجازيكم عليها.",
+   "sentences": [
+    "O ihr, die ihr Allah und Seinem Gesandten geglaubt habt und nach Seinem Gesetz handelt, haltet euch selbst dazu an, Allah zu gehorchen und Seinen Ungehorsam zu meiden, und bleibt dabei, auch wenn die Menschen euch nicht entsprechen; wenn ihr das tut, schadet euch die Verirrung dessen nicht, der sich verirrt, solange ihr am Weg der Geradheit festhaltet und das Gute gebietet und das Verwerfliche verbietet; zu Allah ist eure Rückkehr, allesamt, im Jenseits; dann tut Er euch eure Taten kund und vergilt euch dafür."
+   ],
+   "text": "O ihr, die ihr Allah und Seinem Gesandten geglaubt habt und nach Seinem Gesetz handelt, haltet euch selbst dazu an, Allah zu gehorchen und Seinen Ungehorsam zu meiden, und bleibt dabei, auch wenn die Menschen euch nicht entsprechen; wenn ihr das tut, schadet euch die Verirrung dessen nicht, der sich verirrt, solange ihr am Weg der Geradheit festhaltet und das Gute gebietet und das Verwerfliche verbietet; zu Allah ist eure Rückkehr, allesamt, im Jenseits; dann tut Er euch eure Taten kund und vergilt euch dafür.",
+   "backSentences": [
+    "O you who have believed Allah and His Messenger and act by His law, hold yourselves to obeying Allah and avoiding disobedience to Him, and persist in that even if people do not respond to you; if you do that, the straying of one who strays will not harm you, as long as you hold to the path of uprightness and enjoin the good and forbid the wrong; to Allah is your return, all together, in the Hereafter; then He informs you of your deeds and recompenses you for them."
+   ],
+   "backTranslation": "O you who have believed Allah and His Messenger and act by His law, hold yourselves to obeying Allah and avoiding disobedience to Him, and persist in that even if people do not respond to you; if you do that, the straying of one who strays will not harm you, as long as you hold to the path of uprightness and enjoin the good and forbid the wrong; to Allah is your return, all together, in the Hereafter; then He informs you of your deeds and recompenses you for them.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:106",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه إذا قرب الموت من أحدكم، فلْيُشْهِد على وصيته اثنين أمينين من المسلمين أو آخرين من غير المسلمين عند الحاجة، وعدم وجود غيرهما من المسلمين، تُشهدونهما إن أنتم سافرتم في الأرض فحلَّ بكم الموت، وإن ارتبتم في شهادتهما فقفوهما من بعد الصلاة -أي صلاة المسلمين، وبخاصة صلاة العصر-، فيقسمان بالله قسمًا خالصًا لا يأخذان به عوضًا من الدنيا، ولا يحابيان به ذا قرابة منهما، ولا يكتمان به شهادة لله عندهما، وأنهما إن فَعَلا ذلك فهما من المذنبين.",
+   "sentences": [
+    "O ihr, die ihr Allah und Seinem Gesandten geglaubt habt und nach Seinem Gesetz handelt: Wenn der Tod einem von euch nahe ist, so soll er für sein Vermächtnis zwei vertrauenswürdige Zeugen aus den Muslimen nehmen, oder zwei andere, die keine Muslime sind, wenn Bedarf besteht und keine anderen Muslime zu finden sind; ihr nehmt sie zu Zeugen, wenn ihr auf Reisen im Land seid und euch der Tod ereilt; und wenn ihr an ihrer Aussage zweifelt, so haltet sie nach dem Gebet zurück - das ist das Gebet der Muslime, besonders das Nachmittagsgebet -; dann sollen die beiden bei Allah einen aufrichtigen Eid schwören, dass sie dafür keinen Gegenwert aus dem Diesseits nehmen und dabei keinen Verwandten begünstigen und kein Zeugnis für Allah, das bei ihnen liegt, verschweigen, und dass sie, wenn sie das täten, zu den Sündern gehören."
+   ],
+   "text": "O ihr, die ihr Allah und Seinem Gesandten geglaubt habt und nach Seinem Gesetz handelt: Wenn der Tod einem von euch nahe ist, so soll er für sein Vermächtnis zwei vertrauenswürdige Zeugen aus den Muslimen nehmen, oder zwei andere, die keine Muslime sind, wenn Bedarf besteht und keine anderen Muslime zu finden sind; ihr nehmt sie zu Zeugen, wenn ihr auf Reisen im Land seid und euch der Tod ereilt; und wenn ihr an ihrer Aussage zweifelt, so haltet sie nach dem Gebet zurück - das ist das Gebet der Muslime, besonders das Nachmittagsgebet -; dann sollen die beiden bei Allah einen aufrichtigen Eid schwören, dass sie dafür keinen Gegenwert aus dem Diesseits nehmen und dabei keinen Verwandten begünstigen und kein Zeugnis für Allah, das bei ihnen liegt, verschweigen, und dass sie, wenn sie das täten, zu den Sündern gehören.",
+   "backSentences": [
+    "O you who have believed Allah and His Messenger and act by His law: when death draws near to one of you, let him take as witnesses to his will two trustworthy ones from among the Muslims, or two others who are not Muslims, when there is need and no other Muslims can be found; you take them as witnesses if you are travelling in the land and death befalls you; and if you doubt their testimony, then detain them after the prayer - that is the prayer of the Muslims, especially the afternoon prayer -; then the two are to swear by Allah a sincere oath that they take no worldly price for it, show no favour to a relative with it, and conceal no testimony for Allah that is with them, and that if they were to do so they would be among the sinners."
+   ],
+   "backTranslation": "O you who have believed Allah and His Messenger and act by His law: when death draws near to one of you, let him take as witnesses to his will two trustworthy ones from among the Muslims, or two others who are not Muslims, when there is need and no other Muslims can be found; you take them as witnesses if you are travelling in the land and death befalls you; and if you doubt their testimony, then detain them after the prayer - that is the prayer of the Muslims, especially the afternoon prayer -; then the two are to swear by Allah a sincere oath that they take no worldly price for it, show no favour to a relative with it, and conceal no testimony for Allah that is with them, and that if they were to do so they would be among the sinners.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rasul",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:107",
+   "ar": "فإن اطلع أولياء الميت على أن الشاهدين المذكورين قد أثما بالخيانة في الشهادة أو الوصية فليقم مقامهما في الشهادة اثنان من أولياء الميت فيقسمان بالله: لَشهادتنا الصادقة أولى بالقبول من شهادتهما الكاذبة، وما تجاوزنا الحق في شهادتنا، إنا إن اعتدينا وشهدنا بغير الحق لمن الظالمين المتجاوزين حدود الله.",
+   "sentences": [
+    "Wenn die nächsten Angehörigen des Verstorbenen erfahren, dass die beiden genannten Zeugen sich durch Verrat im Zeugnis oder im Vermächtnis versündigt haben, so sollen an ihre Stelle im Zeugnis zwei von den nächsten Angehörigen des Verstorbenen treten, und sie schwören bei Allah: Unser wahrhaftiges Zeugnis ist eher der Annahme würdig als ihr verlogenes Zeugnis, und wir haben in unserem Zeugnis die Wahrheit nicht überschritten; wenn wir übergriffen und Unwahres bezeugten, wären wir gewiss unter den Ungerechten, die die Grenzen Allahs überschreiten."
+   ],
+   "text": "Wenn die nächsten Angehörigen des Verstorbenen erfahren, dass die beiden genannten Zeugen sich durch Verrat im Zeugnis oder im Vermächtnis versündigt haben, so sollen an ihre Stelle im Zeugnis zwei von den nächsten Angehörigen des Verstorbenen treten, und sie schwören bei Allah: Unser wahrhaftiges Zeugnis ist eher der Annahme würdig als ihr verlogenes Zeugnis, und wir haben in unserem Zeugnis die Wahrheit nicht überschritten; wenn wir übergriffen und Unwahres bezeugten, wären wir gewiss unter den Ungerechten, die die Grenzen Allahs überschreiten.",
+   "backSentences": [
+    "If the nearest relatives of the deceased learn that the two witnesses mentioned have sinned by betrayal in the testimony or in the will, then two of the nearest relatives of the deceased are to take their place in the testimony, and they swear by Allah: Our truthful testimony is more deserving of acceptance than their false testimony, and we have not exceeded the truth in our testimony; if we transgressed and testified to what is untrue, we would surely be among the wrongdoers who exceed the limits of Allah."
+   ],
+   "backTranslation": "If the nearest relatives of the deceased learn that the two witnesses mentioned have sinned by betrayal in the testimony or in the will, then two of the nearest relatives of the deceased are to take their place in the testimony, and they swear by Allah: Our truthful testimony is more deserving of acceptance than their false testimony, and we have not exceeded the truth in our testimony; if we transgressed and testified to what is untrue, we would surely be among the wrongdoers who exceed the limits of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:108",
+   "ar": "ذلك الحكم عند الارتياب في الشاهدين من الحلف بعد الصلاة وعدم قبول شهادتهما، أقرب إلى أن يأتوا بالشهادة على حقيقتها خوفًا من عذاب الآخرة، أو خشية من أن ترد اليمين الكاذبة من قِبَل أصحاب الحق بعد حلفهم، فيفتضح الكاذب الذي ردت يمينه في الدنيا وقت ظهور خيانته. وخافوا الله -أيها الناس- وراقبوه أن تحلفوا كذبًا، وأن تقتطعوا بأيمانكم مالا حرامًا، واسمعوا ما توعظون به. والله لا يهدي القوم الفاسقين الخارجين عن طاعته.",
+   "sentences": [
+    "Diese Regelung bei Zweifel an den beiden Zeugen - der Eid nach dem Gebet und die Nichtannahme ihrer Aussage - führt eher dazu, dass sie das Zeugnis der Wahrheit gemäß ablegen, aus Furcht vor der Strafe des Jenseits, oder aus Furcht davor, dass der falsche Eid von den Rechtsinhabern nach ihrem Schwören zurückgewiesen wird, sodass der Lügner, dessen Eid zurückgewiesen wurde, im Diesseits bloßgestellt wird, wenn sein Verrat sich zeigt.",
+    "Und fürchtet Allah - ihr Menschen - und seid Seiner bewusst, dass ihr nicht falsch schwört und euch mit euren Eiden kein verbotenes Vermögen aneignet; und hört, was euch ermahnend gesagt wird.",
+    "Und Allah leitet die Frevler nicht recht, die von Seinem Gehorsam abweichen."
+   ],
+   "text": "Diese Regelung bei Zweifel an den beiden Zeugen - der Eid nach dem Gebet und die Nichtannahme ihrer Aussage - führt eher dazu, dass sie das Zeugnis der Wahrheit gemäß ablegen, aus Furcht vor der Strafe des Jenseits, oder aus Furcht davor, dass der falsche Eid von den Rechtsinhabern nach ihrem Schwören zurückgewiesen wird, sodass der Lügner, dessen Eid zurückgewiesen wurde, im Diesseits bloßgestellt wird, wenn sein Verrat sich zeigt. Und fürchtet Allah - ihr Menschen - und seid Seiner bewusst, dass ihr nicht falsch schwört und euch mit euren Eiden kein verbotenes Vermögen aneignet; und hört, was euch ermahnend gesagt wird. Und Allah leitet die Frevler nicht recht, die von Seinem Gehorsam abweichen.",
+   "backSentences": [
+    "This ruling in case of doubt about the two witnesses - the oath after the prayer and the non-acceptance of their testimony - is closer to their giving the testimony as it truly is, out of fear of the punishment of the Hereafter, or out of fear that the false oath will be rejected by the rightful claimants after their swearing, so that the liar whose oath was rejected is exposed in this world when his betrayal appears.",
+    "And fear Allah - O people - and be mindful of Him, that you do not swear falsely and do not seize forbidden wealth by your oaths; and listen to what you are admonished with.",
+    "And Allah does not guide the transgressors who depart from obedience to Him."
+   ],
+   "backTranslation": "This ruling in case of doubt about the two witnesses - the oath after the prayer and the non-acceptance of their testimony - is closer to their giving the testimony as it truly is, out of fear of the punishment of the Hereafter, or out of fear that the false oath will be rejected by the rightful claimants after their swearing, so that the liar whose oath was rejected is exposed in this world when his betrayal appears. And fear Allah - O people - and be mindful of Him, that you do not swear falsely and do not seize forbidden wealth by your oaths; and listen to what you are admonished with. And Allah does not guide the transgressors who depart from obedience to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:109",
+   "ar": "واذكروا -أيها الناس- يوم القيامة يوم يجمع الله الرسل عليهم السلام، فيسألهم عن جواب أممهم لهم حينما دعوهم إلى التوحيد فيجيبون: لا علم لنا، فنحن لا نعلم ما في صدور الناس، ولا ما أحدثوا بعدنا. إنك أنت عليم بكل شيء مما ظهر وخفي.",
+   "sentences": [
+    "Und gedenkt - ihr Menschen - des Tages der Auferstehung, des Tages, an dem Allah die Gesandten - Friede sei auf ihnen - versammelt und sie nach der Antwort ihrer Gemeinschaften auf sie fragt, als sie sie zum Tauhid riefen, und sie antworten: Wir haben kein Wissen; wir wissen nicht, was in den Herzen der Menschen ist und nicht, was sie nach uns neu gemacht haben.",
+    "Du bist wissend über alles, was offenbar und was verborgen ist."
+   ],
+   "text": "Und gedenkt - ihr Menschen - des Tages der Auferstehung, des Tages, an dem Allah die Gesandten - Friede sei auf ihnen - versammelt und sie nach der Antwort ihrer Gemeinschaften auf sie fragt, als sie sie zum Tauhid riefen, und sie antworten: Wir haben kein Wissen; wir wissen nicht, was in den Herzen der Menschen ist und nicht, was sie nach uns neu gemacht haben. Du bist wissend über alles, was offenbar und was verborgen ist.",
+   "backSentences": [
+    "And remember - O people - the Day of Resurrection, the day on which Allah gathers the messengers - peace be upon them - and asks them about the answer of their communities to them when they called them to Tawhid, and they answer: We have no knowledge; we do not know what is in the hearts of people nor what they innovated after us.",
+    "You are knowing of everything, of what is apparent and what is hidden."
+   ],
+   "backTranslation": "And remember - O people - the Day of Resurrection, the day on which Allah gathers the messengers - peace be upon them - and asks them about the answer of their communities to them when they called them to Tawhid, and they answer: We have no knowledge; we do not know what is in the hearts of people nor what they innovated after us. You are knowing of everything, of what is apparent and what is hidden.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:110",
+   "ar": "إذ قال الله يوم القيامة: يا عيسى ابن مريم اذكر نعمتي عليك إذ خلقتك من غير أب، وعلى والدتك حيث اصطفيتها على نساء العالمين، وبرأتها مما نُسِب إليها، ومن هذه النعم على عيسى أنه قوَّاه وأعانه بجبريل عليه السلام، يكلم الناس وهو رضيع، ويدعوهم إلى الله وهو كبير بما أوحاه الله إليه من التوحيد، ومنها أن الله تعالى علَّمه الكتابة والخط بدون معلم، ووهبه قوة الفهم والإدراك، وعَلَّمه التوراة التي أنزلها على موسى عليه السلام، والإنجيل الذي أنزل عليه هداية للناس، ومن هذه النعم أنه يصوِّر من الطين كهيئة الطير فينفخ في تلك الهيئة، فتكون طيرًا بإذن الله، ومنها أنه يشفي الذي وُلِد أعمى فيبصر، ويشفي الأبرص، فيعود جلده سليمًا بإذن الله، ومنها أنه يدعو الله أن يحييَ الموتى فيقومون من قبورهم أحياء، وذلك كله بإرادة الله تعالى وإذنه، وهي معجزات باهرة تؤيد نبوة عيسى عليه السلام، ثم يذكِّره الله جل وعلا نعمته عليه إذ منع بني إسرائيل حين همُّوا بقتله، وقد جاءهم بالمعجزات الواضحة الدالة على نبوته، فقال الذين كفروا منهم: إنَّ ما جاء به عيسى من البينات سحر ظاهر.",
+   "sentences": [
+    "„Wenn Allah sagt“ [5:110, Rowwad] – am Tag der Auferstehung – „O 'Isa, Sohn Maryams, gedenke Meiner Gunstgabe dir“ [5:110, Rowwad], als Ich dich ohne Vater erschuf, und gegenüber deiner Mutter, als Ich sie vor den Frauen der Welten auserwählte und sie von dem freisprach, was ihr nachgesagt wurde; und zu diesen Gunsterweisen an 'Isa gehört, dass Er ihn stärkte und ihm mit Gabriel - Friede sei auf ihm - half, sodass er zu den Menschen als Säugling sprach und sie als Erwachsener zu Allah rief mit dem, was Allah ihm an Tauhid eingab; und dazu gehört, dass Allah, der Erhabene, ihn ohne Lehrer das Schreiben lehrte und ihm die Kraft des Verstehens und Begreifens schenkte und ihn die Tora lehrte, die Er auf Musa - Friede sei auf ihm - herabsandte, und das Evangelium, das Er auf ihn herabsandte als Rechtleitung für die Menschen; und zu diesen Gunsterweisen gehört, dass er aus Lehm eine Gestalt wie die eines Vogels formte und in diese Gestalt blies, sodass sie mit Allahs Erlaubnis ein Vogel wurde; und dazu gehört, dass er den Blindgeborenen heilte, sodass er sah, und den Weißgefleckten heilte, sodass seine Haut mit Allahs Erlaubnis wieder heil wurde; und dazu gehört, dass er Allah bat, die Toten lebendig zu machen, und sie aus ihren Gräbern lebendig aufstanden; und all das geschah nach dem Willen Allahs, des Erhabenen, und mit Seiner Erlaubnis, und es sind strahlende Wunder, die die Prophetenschaft 'Isas - Friede sei auf ihm - stützen; dann erinnert ihn Allah, der Erhabene und Hohe, an Seine Gunst an ihm, als Er die Kinder Israels abhielt, als sie vorhatten, ihn zu töten, obwohl er ihnen die klaren Wunder gebracht hatte, die auf seine Prophetenschaft hinweisen; da sagten die Ungläubigen unter ihnen: Was 'Isa an klaren Beweisen gebracht hat, ist offenkundige Zauberei."
+   ],
+   "text": "„Wenn Allah sagt“ [5:110, Rowwad] – am Tag der Auferstehung – „O 'Isa, Sohn Maryams, gedenke Meiner Gunstgabe dir“ [5:110, Rowwad], als Ich dich ohne Vater erschuf, und gegenüber deiner Mutter, als Ich sie vor den Frauen der Welten auserwählte und sie von dem freisprach, was ihr nachgesagt wurde; und zu diesen Gunsterweisen an 'Isa gehört, dass Er ihn stärkte und ihm mit Gabriel - Friede sei auf ihm - half, sodass er zu den Menschen als Säugling sprach und sie als Erwachsener zu Allah rief mit dem, was Allah ihm an Tauhid eingab; und dazu gehört, dass Allah, der Erhabene, ihn ohne Lehrer das Schreiben lehrte und ihm die Kraft des Verstehens und Begreifens schenkte und ihn die Tora lehrte, die Er auf Musa - Friede sei auf ihm - herabsandte, und das Evangelium, das Er auf ihn herabsandte als Rechtleitung für die Menschen; und zu diesen Gunsterweisen gehört, dass er aus Lehm eine Gestalt wie die eines Vogels formte und in diese Gestalt blies, sodass sie mit Allahs Erlaubnis ein Vogel wurde; und dazu gehört, dass er den Blindgeborenen heilte, sodass er sah, und den Weißgefleckten heilte, sodass seine Haut mit Allahs Erlaubnis wieder heil wurde; und dazu gehört, dass er Allah bat, die Toten lebendig zu machen, und sie aus ihren Gräbern lebendig aufstanden; und all das geschah nach dem Willen Allahs, des Erhabenen, und mit Seiner Erlaubnis, und es sind strahlende Wunder, die die Prophetenschaft 'Isas - Friede sei auf ihm - stützen; dann erinnert ihn Allah, der Erhabene und Hohe, an Seine Gunst an ihm, als Er die Kinder Israels abhielt, als sie vorhatten, ihn zu töten, obwohl er ihnen die klaren Wunder gebracht hatte, die auf seine Prophetenschaft hinweisen; da sagten die Ungläubigen unter ihnen: Was 'Isa an klaren Beweisen gebracht hat, ist offenkundige Zauberei.",
+   "backSentences": [
+    "\"When Allah says\" - on the Day of Resurrection - \"O 'Isa, son of Maryam, remember My favour to you\", when I created you without a father, and to your mother, when I chose her above the women of the worlds and cleared her of what was ascribed to her; and among these favours to 'Isa is that He strengthened him and helped him with Gabriel - peace be upon him - so that he spoke to people as an infant and called them to Allah as an adult with what Allah inspired him of Tawhid; and among them is that Allah, the Exalted, taught him writing without a teacher and gave him the power of understanding and comprehension and taught him the Torah that He sent down upon Musa - peace be upon him - and the Gospel that He sent down upon him as guidance for people; and among these favours is that he formed from clay a shape like that of a bird and blew into that shape, so that it became a bird by Allah's permission; and among them is that he healed the one born blind so that he saw, and healed the leper so that his skin became sound again by Allah's permission; and among them is that he asked Allah to bring the dead to life and they rose alive from their graves; and all that was by the will of Allah, the Exalted, and His permission, and these are brilliant miracles that support the prophethood of 'Isa - peace be upon him; then Allah, the Exalted and High, reminds him of His favour to him when He held back the Children of Israel when they intended to kill him, although he had brought them the clear miracles indicating his prophethood; then those among them who disbelieved said: What 'Isa brought of clear proofs is manifest sorcery."
+   ],
+   "backTranslation": "\"When Allah says\" - on the Day of Resurrection - \"O 'Isa, son of Maryam, remember My favour to you\", when I created you without a father, and to your mother, when I chose her above the women of the worlds and cleared her of what was ascribed to her; and among these favours to 'Isa is that He strengthened him and helped him with Gabriel - peace be upon him - so that he spoke to people as an infant and called them to Allah as an adult with what Allah inspired him of Tawhid; and among them is that Allah, the Exalted, taught him writing without a teacher and gave him the power of understanding and comprehension and taught him the Torah that He sent down upon Musa - peace be upon him - and the Gospel that He sent down upon him as guidance for people; and among these favours is that he formed from clay a shape like that of a bird and blew into that shape, so that it became a bird by Allah's permission; and among them is that he healed the one born blind so that he saw, and healed the leper so that his skin became sound again by Allah's permission; and among them is that he asked Allah to bring the dead to life and they rose alive from their graves; and all that was by the will of Allah, the Exalted, and His permission, and these are brilliant miracles that support the prophethood of 'Isa - peace be upon him; then Allah, the Exalted and High, reminds him of His favour to him when He held back the Children of Israel when they intended to kill him, although he had brought them the clear miracles indicating his prophethood; then those among them who disbelieved said: What 'Isa brought of clear proofs is manifest sorcery.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.jibril",
+    "m.musa",
+    "m.qiyamah",
+    "m.tawhid"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:110",
+     "sura": 5,
+     "aya": 110,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wenn Allah sagt",
+     "ar": "إذ قال الله",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:110",
+     "sura": 5,
+     "aya": 110,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "O 'Isa, Sohn Maryams, gedenke Meiner Gunstgabe dir",
+     "ar": "يا عيسى ابن مريم اذكر نعمتي عليك",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:111",
+   "ar": "واذكر نعمتي عليك، إذ ألهمتُ، وألقيتُ في قلوب جماعة من خلصائك أن يصدقوا بوحدانية الله تعالى ونبوتك، فقالوا: صدَّقنا يا ربنا، واشهد بأننا خاضعون لك منقادون لأمرك.",
+   "sentences": [
+    "Und gedenke Meiner Gunst an dir, als Ich in die Herzen einer Gruppe deiner Getreuen eingab und hineinlegte, dass sie an die Einzigkeit Allahs, des Erhabenen, und an deine Prophetenschaft glauben sollen; da sagten sie: Wir haben geglaubt, unser Herr, und bezeuge, dass wir Dir unterwürfig und Deinem Befehl folgsam sind."
+   ],
+   "text": "Und gedenke Meiner Gunst an dir, als Ich in die Herzen einer Gruppe deiner Getreuen eingab und hineinlegte, dass sie an die Einzigkeit Allahs, des Erhabenen, und an deine Prophetenschaft glauben sollen; da sagten sie: Wir haben geglaubt, unser Herr, und bezeuge, dass wir Dir unterwürfig und Deinem Befehl folgsam sind.",
+   "backSentences": [
+    "And remember My favour to you, when I inspired and cast into the hearts of a group of your close ones that they should believe in the oneness of Allah, the Exalted, and in your prophethood; then they said: We have believed, our Lord, and bear witness that we are submissive to You and obedient to Your command."
+   ],
+   "backTranslation": "And remember My favour to you, when I inspired and cast into the hearts of a group of your close ones that they should believe in the oneness of Allah, the Exalted, and in your prophethood; then they said: We have believed, our Lord, and bear witness that we are submissive to You and obedient to Your command.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:112",
+   "ar": "واذكر إذ قال الحواريون: يا عيسى ابن مريم هل يستطيع ربك إن سألته أن ينزل علينا مائدة طعام من السماء؟ فكان جوابه أن أمرهم بأن يتقوا عذاب الله تعالى، إن كانوا مؤمنين حقَّ الإيمان.",
+   "sentences": [
+    "Und gedenke, „als die Jünger sagten: ‚O 'Isa, Sohn Maryams, kann dein Herr“ [5:112, Rowwad] – wenn du Ihn bittest – „zu uns einen Tisch“ [5:112, Rowwad] – Speise – „vom Himmel herabsenden“ [5:112, Rowwad]?",
+    "Seine Antwort war, dass er ihnen befahl, die Strafe Allahs, des Erhabenen, zu fürchten, wenn sie wahrhaft gläubig sind."
+   ],
+   "text": "Und gedenke, „als die Jünger sagten: ‚O 'Isa, Sohn Maryams, kann dein Herr“ [5:112, Rowwad] – wenn du Ihn bittest – „zu uns einen Tisch“ [5:112, Rowwad] – Speise – „vom Himmel herabsenden“ [5:112, Rowwad]? Seine Antwort war, dass er ihnen befahl, die Strafe Allahs, des Erhabenen, zu fürchten, wenn sie wahrhaft gläubig sind.",
+   "backSentences": [
+    "And remember, \"when the disciples said: 'O 'Isa, son of Maryam, can your Lord\" - if you ask Him - \"to us a table\" - of food - \"send down from heaven\"?",
+    "His answer was that he commanded them to fear the punishment of Allah, the Exalted, if they are truly believers."
+   ],
+   "backTranslation": "And remember, \"when the disciples said: 'O 'Isa, son of Maryam, can your Lord\" - if you ask Him - \"to us a table\" - of food - \"send down from heaven\"? His answer was that he commanded them to fear the punishment of Allah, the Exalted, if they are truly believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.isa",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:112",
+     "sura": 5,
+     "aya": 112,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "als die Jünger sagten: ‚O 'Isa, Sohn Maryams, kann dein Herr",
+     "ar": "إذ قال الحواريون يا عيسى ابن مريم هل يستطيع ربك",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:112",
+     "sura": 5,
+     "aya": 112,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "zu uns einen Tisch",
+     "ar": "أن ينزل علينا مائدة",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:112",
+     "sura": 5,
+     "aya": 112,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "vom Himmel herabsenden",
+     "ar": "من السماء",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:113",
+   "ar": "قال الحواريون: نريد أن نأكل من المائدة وتسكن قلوبنا لرؤيتها، ونعلم يقينا صدقك في نبوتك، وأن نكون من الشاهدين على هذه الآية أن الله أنزلها حجة له علينا في توحيده وقدرته على ما يشاء، وحجة لك على صدقك في نبوتك.",
+   "sentences": [
+    "Die Jünger sagten: Wir wollen von dem Tisch essen, und unsere Herzen sollen bei seinem Anblick zur Ruhe kommen, und wir wollen mit Gewissheit um deine Wahrhaftigkeit in deiner Prophetenschaft wissen und zu denen gehören, die diesen Beweis bezeugen: dass Allah ihn herabsandte als Beweis für Ihn gegen uns in Seiner Einzigkeit und Seiner Macht über das, was Er will, und als Beweis für dich für deine Wahrhaftigkeit in deiner Prophetenschaft."
+   ],
+   "text": "Die Jünger sagten: Wir wollen von dem Tisch essen, und unsere Herzen sollen bei seinem Anblick zur Ruhe kommen, und wir wollen mit Gewissheit um deine Wahrhaftigkeit in deiner Prophetenschaft wissen und zu denen gehören, die diesen Beweis bezeugen: dass Allah ihn herabsandte als Beweis für Ihn gegen uns in Seiner Einzigkeit und Seiner Macht über das, was Er will, und als Beweis für dich für deine Wahrhaftigkeit in deiner Prophetenschaft.",
+   "backSentences": [
+    "The disciples said: We want to eat from the table, and our hearts to find rest at seeing it, and to know with certainty your truthfulness in your prophethood and to be among those who bear witness to this sign: that Allah sent it down as a proof for Him against us in His oneness and His power over what He wills, and as a proof for you of your truthfulness in your prophethood."
+   ],
+   "backTranslation": "The disciples said: We want to eat from the table, and our hearts to find rest at seeing it, and to know with certainty your truthfulness in your prophethood and to be among those who bear witness to this sign: that Allah sent it down as a proof for Him against us in His oneness and His power over what He wills, and as a proof for you of your truthfulness in your prophethood.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:114",
+   "ar": "أجاب عيسى ابن مريم طلب الحواريين فدعا ربه جل وعلا قائلا ربنا أنزل علينا مائدة طعام من السماء، نتخذ يوم نزولها عيدًا لنا، نعظمه نحن ومَن بعدنا، وتكون المائدة علامة وحجة منك يا ألله على وحدانيتك وعلى صدق نبوتي، وامنحنا من عطائك الجزيل، وأنت خير الرازقين.",
+   "sentences": [
+    "'Isa, der Sohn Maryams, antwortete auf die Bitte der Jünger und rief seinen Herrn, den Erhabenen und Hohen, an und sagte: „unser Herr, sende zu uns einen Tisch“ [5:114, Rowwad] – Speise – „vom Himmel herab“ [5:114, Rowwad]; wir machen den Tag ihres Herabkommens zu einem Fest für uns, das wir ehren, wir und die nach uns, und der Tisch soll ein Zeichen und ein Beweis von Dir sein, o Allah, für Deine Einzigkeit und für die Wahrhaftigkeit meiner Prophetenschaft; und gewähre uns von Deiner reichen Gabe, und Du bist der beste Versorger."
+   ],
+   "text": "'Isa, der Sohn Maryams, antwortete auf die Bitte der Jünger und rief seinen Herrn, den Erhabenen und Hohen, an und sagte: „unser Herr, sende zu uns einen Tisch“ [5:114, Rowwad] – Speise – „vom Himmel herab“ [5:114, Rowwad]; wir machen den Tag ihres Herabkommens zu einem Fest für uns, das wir ehren, wir und die nach uns, und der Tisch soll ein Zeichen und ein Beweis von Dir sein, o Allah, für Deine Einzigkeit und für die Wahrhaftigkeit meiner Prophetenschaft; und gewähre uns von Deiner reichen Gabe, und Du bist der beste Versorger.",
+   "backSentences": [
+    "'Isa, the son of Maryam, answered the request of the disciples and called on his Lord, the Exalted and High, saying: \"our Lord, send to us a table\" - of food - \"down from heaven\"; we take the day of its descent as a festival for us, which we honour, we and those after us, and the table is to be a sign and a proof from You, O Allah, of Your oneness and of the truthfulness of my prophethood; and grant us of Your abundant gift, and You are the best provider."
+   ],
+   "backTranslation": "'Isa, the son of Maryam, answered the request of the disciples and called on his Lord, the Exalted and High, saying: \"our Lord, send to us a table\" - of food - \"down from heaven\"; we take the day of its descent as a festival for us, which we honour, we and those after us, and the table is to be a sign and a proof from You, O Allah, of Your oneness and of the truthfulness of my prophethood; and grant us of Your abundant gift, and You are the best provider.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:114",
+     "sura": 5,
+     "aya": 114,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "unser Herr, sende zu uns einen Tisch",
+     "ar": "ربنا أنزل علينا مائدة",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:114",
+     "sura": 5,
+     "aya": 114,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "vom Himmel herab",
+     "ar": "من السماء",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:115",
+   "ar": "قال الله تعالى: إني منزل مائدة الطعام عليكم، فمن يجحد منكم وحدانيتي ونبوة عيسى عليه السلام بعد نزول المائدة فإني أعذبه عذابًا شديدًا، لا أعذبه أحدًا من العالمين. وقد نزلت المائدة كما وعد الله.",
+   "sentences": [
+    "Allah, der Erhabene, sagte: Ich sende den Tisch der Speise auf euch herab; wer von euch nach dem Herabkommen des Tisches Meine Einzigkeit und die Prophetenschaft 'Isas - Friede sei auf ihm - leugnet, „den werde Ich mit einer Strafe strafen“ [5:115, Rowwad] – einer schweren –, „mit der Ich“ [5:115, Rowwad] „niemanden“ [5:115, Rowwad] „der Weltenbewohner strafe“ [5:115, Rowwad].",
+    "Und der Tisch ist herabgekommen, wie Allah es versprochen hat."
+   ],
+   "text": "Allah, der Erhabene, sagte: Ich sende den Tisch der Speise auf euch herab; wer von euch nach dem Herabkommen des Tisches Meine Einzigkeit und die Prophetenschaft 'Isas - Friede sei auf ihm - leugnet, „den werde Ich mit einer Strafe strafen“ [5:115, Rowwad] – einer schweren –, „mit der Ich“ [5:115, Rowwad] „niemanden“ [5:115, Rowwad] „der Weltenbewohner strafe“ [5:115, Rowwad]. Und der Tisch ist herabgekommen, wie Allah es versprochen hat.",
+   "backSentences": [
+    "Allah, the Exalted, said: I send down the table of food upon you; whoever of you after the descent of the table denies My oneness and the prophethood of 'Isa - peace be upon him - \"him I will punish with a punishment\" - a severe one -, \"with which I\" \"no one\" \"of the inhabitants of the worlds punish\".",
+    "And the table came down, as Allah promised."
+   ],
+   "backTranslation": "Allah, the Exalted, said: I send down the table of food upon you; whoever of you after the descent of the table denies My oneness and the prophethood of 'Isa - peace be upon him - \"him I will punish with a punishment\" - a severe one -, \"with which I\" \"no one\" \"of the inhabitants of the worlds punish\". And the table came down, as Allah promised.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:115",
+     "sura": 5,
+     "aya": 115,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "den werde Ich mit einer Strafe strafen",
+     "ar": "فإني أعذبه عذابا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:115",
+     "sura": 5,
+     "aya": 115,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "mit der Ich",
+     "ar": "لا أعذبه",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:115",
+     "sura": 5,
+     "aya": 115,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "niemanden",
+     "ar": "أحدا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:115",
+     "sura": 5,
+     "aya": 115,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "der Weltenbewohner strafe",
+     "ar": "من العالمين",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:116",
+   "ar": "واذكر إذ قال الله تعالى يوم القيامة: يا عيسى ابن مريم أأنت قلت للناس اجعلوني وأمي معبودين من دون الله؟ فأجاب عيسى -منزِّهًا الله تعالى-: ما ينبغي لي أن أقول للناس غير الحق. إن كنتُ قلتُ هذا فقد علمتَه؛ لأنه لا يخفى عليك شيء، تعلم ما تضمره نفسي، ولا أعلم أنا ما في نفسك. إنك أنت عالمٌ بكل شيء مما ظهر أو خفي.",
+   "sentences": [
+    "„Und (gedenke,) als Allah sagte“ [5:116, Übersetzung der Bedeutungen von Rowwad] – der Erhabene, am Tag der Auferstehung – „O 'Isa, Sohn Maryams, bist du es, der zu den Menschen gesagt hat“ [5:116, Rowwad]: Macht mich und meine Mutter zu zwei Verehrten neben Allah?",
+    "Da antwortete 'Isa - indem er Allah, den Erhabenen, von jedem Mangel freisprach -: Es ziemt mir nicht, den Menschen etwas anderes als die Wahrheit zu sagen.",
+    "Wenn ich dies gesagt hätte, so hast Du es gewusst;",
+    "denn nichts bleibt Dir verborgen: Du weißt, was sich in „mir (selbst)“ [5:116, Rowwad] verbirgt, „aber ich weiß nicht, was in Dir (selbst) vorgeht“ [5:116, Rowwad].",
+    "„Wahrlich, Du bist ja“ [5:116, Rowwad] wissend über alles, was offenbar oder verborgen ist."
+   ],
+   "text": "„Und (gedenke,) als Allah sagte“ [5:116, Übersetzung der Bedeutungen von Rowwad] – der Erhabene, am Tag der Auferstehung – „O 'Isa, Sohn Maryams, bist du es, der zu den Menschen gesagt hat“ [5:116, Rowwad]: Macht mich und meine Mutter zu zwei Verehrten neben Allah? Da antwortete 'Isa - indem er Allah, den Erhabenen, von jedem Mangel freisprach -: Es ziemt mir nicht, den Menschen etwas anderes als die Wahrheit zu sagen. Wenn ich dies gesagt hätte, so hast Du es gewusst; denn nichts bleibt Dir verborgen: Du weißt, was sich in „mir (selbst)“ [5:116, Rowwad] verbirgt, „aber ich weiß nicht, was in Dir (selbst) vorgeht“ [5:116, Rowwad]. „Wahrlich, Du bist ja“ [5:116, Rowwad] wissend über alles, was offenbar oder verborgen ist.",
+   "backSentences": [
+    "\"And (remember) when Allah said\" - the Exalted, on the Day of Resurrection - \"O 'Isa, son of Maryam, is it you who said to the people\": Make me and my mother two objects of veneration besides Allah?",
+    "Then 'Isa answered - declaring Allah, the Exalted, free of every deficiency -: It is not fitting for me to say to the people anything other than the truth.",
+    "If I had said this, then You knew it;",
+    "for nothing is hidden from You: You know what is hidden in \"me (myself)\", \"but I do not know what is in You (Yourself)\".",
+    "\"Truly, You are\" knowing of everything, of what is apparent or hidden."
+   ],
+   "backTranslation": "\"And (remember) when Allah said\" - the Exalted, on the Day of Resurrection - \"O 'Isa, son of Maryam, is it you who said to the people\": Make me and my mother two objects of veneration besides Allah? Then 'Isa answered - declaring Allah, the Exalted, free of every deficiency -: It is not fitting for me to say to the people anything other than the truth. If I had said this, then You knew it; for nothing is hidden from You: You know what is hidden in \"me (myself)\", \"but I do not know what is in You (Yourself)\". \"Truly, You are\" knowing of everything, of what is apparent or hidden.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:116",
+     "sura": 5,
+     "aya": 116,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und (gedenke,) als Allah sagte",
+     "ar": "وإذ قال الله",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:116",
+     "sura": 5,
+     "aya": 116,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "O 'Isa, Sohn Maryams, bist du es, der zu den Menschen gesagt hat",
+     "ar": "يا عيسى ابن مريم أأنت قلت للناس",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:116",
+     "sura": 5,
+     "aya": 116,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "mir (selbst)",
+     "ar": "نفسي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:116",
+     "sura": 5,
+     "aya": 116,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "aber ich weiß nicht, was in Dir (selbst) vorgeht",
+     "ar": "ولا أعلم ما في نفسك",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:116",
+     "sura": 5,
+     "aya": 116,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du bist ja",
+     "ar": "إنك أنت",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:5:117",
    "ar": "قال عيسى عليه السلام: يا ربِّ ما قلتُ لهم إلا ما أوحيته إليَّ، وأمرتني بتبليغه من إفرادك بالتوحيد والعبادة، وكنتُ على ما يفعلونه -وأنا بين أظهرهم- شاهدًا عليهم وعلى أفعالهم وأقوالهم، فلما وفيتني أجلي على الأرض، ورفعتني إلى السماء حيًّا، كنت أنت المطَّلِع على سرائرهم، وأنت على كل شيء شهيد، لا تخفى عليك خافية في الأرض ولا في السماء.",
    "sentences": [
@@ -22380,6 +22925,106 @@
     "m.ibadah",
     "m.isa",
     "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:118",
+   "ar": "إنك يا ألله إن تعذبهم فإنهم عبادك -وأنت أعلم بأحوالهم-، تفعل بهم ما تشاء بعدلك، وإن تغفر برحمتك لمن أتى منهم بأسباب المغفرة، فإنك أنت العزيز الذي لا يغالَبُ، الحكيم في تدبيره وأمره. وهذه الآية ثناء على الله -تعالى- بحكمته وعدله، وكمال علمه.",
+   "sentences": [
+    "Du, o Allah, wenn Du sie strafst, dann sind sie Deine Diener - und Du weißt über ihre Zustände besser Bescheid -; Du tust mit ihnen, was Du willst, in Deiner Gerechtigkeit; und wenn Du aus Deiner Barmherzigkeit dem vergibst, der die Ursachen der Vergebung gebracht hat, so bist Du der Allmächtige, der nicht besiegt wird, der Allweise in Deiner Lenkung und Deinem Befehl.",
+    "Und dieser Vers ist ein Lobpreis auf Allah, den Erhabenen, für Seine Weisheit und Seine Gerechtigkeit und die Vollkommenheit Seines Wissens."
+   ],
+   "text": "Du, o Allah, wenn Du sie strafst, dann sind sie Deine Diener - und Du weißt über ihre Zustände besser Bescheid -; Du tust mit ihnen, was Du willst, in Deiner Gerechtigkeit; und wenn Du aus Deiner Barmherzigkeit dem vergibst, der die Ursachen der Vergebung gebracht hat, so bist Du der Allmächtige, der nicht besiegt wird, der Allweise in Deiner Lenkung und Deinem Befehl. Und dieser Vers ist ein Lobpreis auf Allah, den Erhabenen, für Seine Weisheit und Seine Gerechtigkeit und die Vollkommenheit Seines Wissens.",
+   "backSentences": [
+    "You, O Allah, if You punish them, then they are Your servants - and You know their states better -; You do with them what You will in Your justice; and if You forgive out of Your mercy the one who brought the causes of forgiveness, then You are the Almighty who is not overcome, the All-Wise in Your management and Your command.",
+    "And this verse is praise of Allah, the Exalted, for His wisdom and His justice and the perfection of His knowledge."
+   ],
+   "backTranslation": "You, O Allah, if You punish them, then they are Your servants - and You know their states better -; You do with them what You will in Your justice; and if You forgive out of Your mercy the one who brought the causes of forgiveness, then You are the Almighty who is not overcome, the All-Wise in Your management and Your command. And this verse is praise of Allah, the Exalted, for His wisdom and His justice and the perfection of His knowledge.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:119",
+   "ar": "قال الله تعالى لعيسى عليه السلام يوم القيامة: هذا يوم الجزاء الذي ينفع الموحدين توحيدهم ربهم، وانقيادهم لشرعه، وصدقهم في نياتهم وأقوالهم وأعمالهم، لهم جنات تجري من تحت قصورها الأنهار، ماكثين فيها أبدًا، رضي الله عنهم فقبل حسناتهم، ورضوا عنه بما أعطاهم من جزيل ثوابه. ذلك الجزاء والرضا منه عليهم هو الفوز العظيم.",
+   "sentences": [
+    "Allah, der Erhabene, sagte zu 'Isa - Friede sei auf ihm - am Tag der Auferstehung: Dies ist der Tag der Vergeltung, an dem denen, die den Tauhid bekennen, ihr Tauhid gegenüber ihrem Herrn nützt, und ihr Gehorsam gegenüber Seinem Gesetz, und ihre Wahrhaftigkeit in ihren Absichten, ihren Worten und ihren Taten; für sie sind Gärten, unter deren Palästen Bäche fließen, in denen sie ewig bleiben; Allah hat Wohlgefallen an ihnen und nahm ihre guten Taten an, und sie haben Wohlgefallen an Ihm durch das, was Er ihnen an reichem Lohn gegeben hat.",
+    "Diese Vergeltung und das Wohlgefallen von Ihm an ihnen ist der gewaltige Erfolg."
+   ],
+   "text": "Allah, der Erhabene, sagte zu 'Isa - Friede sei auf ihm - am Tag der Auferstehung: Dies ist der Tag der Vergeltung, an dem denen, die den Tauhid bekennen, ihr Tauhid gegenüber ihrem Herrn nützt, und ihr Gehorsam gegenüber Seinem Gesetz, und ihre Wahrhaftigkeit in ihren Absichten, ihren Worten und ihren Taten; für sie sind Gärten, unter deren Palästen Bäche fließen, in denen sie ewig bleiben; Allah hat Wohlgefallen an ihnen und nahm ihre guten Taten an, und sie haben Wohlgefallen an Ihm durch das, was Er ihnen an reichem Lohn gegeben hat. Diese Vergeltung und das Wohlgefallen von Ihm an ihnen ist der gewaltige Erfolg.",
+   "backSentences": [
+    "Allah, the Exalted, said to 'Isa - peace be upon him - on the Day of Resurrection: This is the day of recompense on which for those who affirm Tawhid their Tawhid towards their Lord benefits, and their submission to His law, and their truthfulness in their intentions, their words and their deeds; for them are gardens beneath whose palaces rivers flow, in which they remain forever; Allah is pleased with them and accepted their good deeds, and they are pleased with Him through what He gave them of abundant reward.",
+    "This recompense and His pleasure with them is the mighty success."
+   ],
+   "backTranslation": "Allah, the Exalted, said to 'Isa - peace be upon him - on the Day of Resurrection: This is the day of recompense on which for those who affirm Tawhid their Tawhid towards their Lord benefits, and their submission to His law, and their truthfulness in their intentions, their words and their deeds; for them are gardens beneath whose palaces rivers flow, in which they remain forever; Allah is pleased with them and accepted their good deeds, and they are pleased with Him through what He gave them of abundant reward. This recompense and His pleasure with them is the mighty success.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:120",
+   "ar": "لله وحده لا شريك له ملك السموات والأرض وما فيهن، وهو -سبحانه- على كل شيء قدير لا يعجزه شيء.",
+   "sentences": [
+    "Allah allein, der keinen Partner hat, gehört „die Herrschaft über die Himmel und die Erde und das, was in ihnen ist“ [5:120, Rowwad], „Und Er“ [5:120, Rowwad] - gepriesen sei Er - „hat zu allem die Macht“ [5:120, Rowwad], und nichts macht Ihn ohnmächtig."
+   ],
+   "text": "Allah allein, der keinen Partner hat, gehört „die Herrschaft über die Himmel und die Erde und das, was in ihnen ist“ [5:120, Rowwad], „Und Er“ [5:120, Rowwad] - gepriesen sei Er - „hat zu allem die Macht“ [5:120, Rowwad], und nichts macht Ihn ohnmächtig.",
+   "backSentences": [
+    "To Allah alone, who has no partner, belongs \"the dominion over the heavens and the earth and what is in them\", \"And He\" - glorified is He - \"has power over all things\", and nothing makes Him powerless."
+   ],
+   "backTranslation": "To Allah alone, who has no partner, belongs \"the dominion over the heavens and the earth and what is in them\", \"And He\" - glorified is He - \"has power over all things\", and nothing makes Him powerless.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:120",
+     "sura": 5,
+     "aya": 120,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "die Herrschaft über die Himmel und die Erde und das, was in ihnen ist",
+     "ar": "ملك السموات والأرض وما فيهن",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:120",
+     "sura": 5,
+     "aya": 120,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und Er",
+     "ar": "وهو",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:120",
+     "sura": 5,
+     "aya": 120,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "hat zu allem die Macht",
+     "ar": "على كل شيء قدير",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
