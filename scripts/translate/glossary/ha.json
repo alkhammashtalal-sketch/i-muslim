@@ -2289,6 +2289,51 @@
    "how": "transliteration",
    "status": "draft",
    "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "Ata'",
+   "render": "Ata'",
+   "back": "Ata'",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "Atiyyah",
+   "render": "Atiyyah",
+   "back": "Atiyyah",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Matar al-Warraq",
+   "render": "Matar al-Warraq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Sa'id ibn Jubayr",
+   "render": "Sa'id ibn Jubayr",
+   "back": "Sa'id ibn Jubayr",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddi",
+   "render": "as-Suddi",
+   "back": "as-Suddi",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
   }
  },
  "templates": {
