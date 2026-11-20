@@ -7528,9 +7528,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "And in that great standing they will know «that it is Allah who is the perfect in justice», so they will know that the manifest truth, Al-Mubīn, is confined to Allah, the Exalted."
+          "status": "draft",
+          "reviewer": null,
+          "back": "And in that great standing they will know «that it is Allah who is the perfect in justice», so they will know that the manifest truth, Al-Mubīn, is confined to Allah, the Exalted.",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, independent review (en, decision 248), 2026-11-20",
+            "reason": "item (decision 248 (ج)): Sahih International's 24:25 «that it is Allah who is the perfect in justice» does not say «الحق المبين» (the manifest Truth), and as-Sa'di's sentence glosses nothing as justice: it goes on «فيعلمون انحصار الحق المبين في الله تعالى» (so they know the manifest truth is confined to Allah), so the span says another thing than the run (decision 152), as Basmeih's «Maha Adil» in ms 26.meaning.0; no other span of 24:25 says «الحق»; an ayah run has no fallback; before: passed in batch 2 (claude-opus-5-5, 2026-11-19)"
+          }
         },
         {
           "id": "name-26.meaning.1",
@@ -7589,7 +7594,12 @@
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
           "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "«they will know that it is Allah who is the perfect in justice» that is: His promise, His warning and His reckoning are justice, in which there is no injustice"
+          "back": "«they will know that it is Allah who is the perfect in justice» that is: His promise, His warning and His reckoning are justice, in which there is no injustice",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "decision 248 (ج): Ibn Kathir himself glosses «الحق» by «العدل» in this same sentence («أي: وعده ووعيده وحسابه هو العدل، الذي لا جور فيه»), so the translator's «justice» for «الحق» is the scholar's own gloss and the quote says what he says (decision 199 (أ)): Sahih International's «the perfect in justice»; passed as before"
+          }
         },
         {
           "id": "name-26.easy.0",

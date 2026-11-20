@@ -2151,14 +2151,36 @@
    }
   },
   "26": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Waxay ogaanayaan goobtaas weyn «inuu Alle yahay Xaqa muuqda», haddaba waxay ogaanayaan in Al-Haqq Al-Mubīn ku koobnaaday Allaah (Tacaalaa).",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "inuu Alle yahay Xaqa muuqda",
+       "source": "quran:24:25",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Waxay ogaanayaan maalintaas «inuu Alle yahay Xaqa», kan iyaga u caddeeya xaqiiqooyinka waxa uu adduunka ugu goodin jiray oo cadaab ah",
      "quotes": [
       {
        "kind": "human",
        "text": "inuu Alle yahay Xaqa",
+       "source": "quran:24:25",
+       "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«waxayna ogaan inuu Alle yahay Xaqa muuqda» waa: ballankiisa, digniintiisa iyo xisaabtiisa waa caddaalad aan dulmi ku jirin",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "waxayna ogaan inuu Alle yahay Xaqa muuqda",
        "source": "quran:24:25",
        "translator": "Abdullah Hasan Yaqoub (QuranEnc somali_yacob 1.0.26)"
       }

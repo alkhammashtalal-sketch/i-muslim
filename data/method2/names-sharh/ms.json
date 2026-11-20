@@ -7672,13 +7672,13 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "draft",
-          "reviewer": null,
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (ms, decision 248), 2026-11-20",
           "back": "«and they will know that Allah is the Lord who is Most Just, clear in His justice», that is: His promise, His warning and His reckoning are justice with no injustice in it",
           "review": {
-            "status": "fail",
-            "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
-            "reason": "item: Basmeih's 24:25 «Tuhan Yang Maha Adil, lagi nyata keadilanNya» does not say «الحق المبين»; Ibn Kathir's «أي: … هو العدل» explains the Truth by justice, and with Basmeih's words the Name and that step are gone (decision 152); an ayah run has no fallback"
+            "status": "pass",
+            "fixed": false,
+            "note": "decision 248 (ج): Ibn Kathir himself glosses «الحق» by «العدل» in this same sentence («أي: وعده ووعيده وحسابه هو العدل، الذي لا جور فيه»), so the translator's «justice» for «الحق» is the scholar's own gloss and the quote says what he says (decision 199 (أ)): Basmeih's «Tuhan Yang Maha Adil, lagi nyata keadilanNya» (the Most Just, manifest in His justice); the quote is a verbatim span of Basmeih's 24:25 and «iaitu: janji-Nya, ancaman-Nya dan hisab-Nya ialah keadilan yang tiada kezaliman padanya» renders his «أي: …»; before (fail): item: Basmeih's 24:25 «Tuhan Yang Maha Adil, lagi nyata keadilanNya» does not say «الحق المبين»; Ibn Kathir's «أي: … هو العدل» explains the Truth by justice, and with Basmeih's words the Name and that step are gone (decision 152); an ayah run has no fallback"
           }
         },
         {
