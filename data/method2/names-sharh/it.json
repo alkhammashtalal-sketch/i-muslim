@@ -24252,11 +24252,11 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "E prova pudore verso chi ha steso «يديه إليه أن يردّهما خائبتين».",
+          "tr": "E prova pudore verso chi ha steso «يديه إليه أن يردّهما» deluse.",
           "quotes": [
             {
               "kind": "arabic",
-              "text": "يديه إليه أن يردّهما خائبتين",
+              "text": "يديه إليه أن يردّهما",
               "source": "hadith:5499",
               "en": {
                 "text": "to let him go empty-handed when raising his hands to Him",
@@ -24285,17 +24285,19 @@
               }
             ]
           },
-          "back": "And He is too modest towards one who has stretched out «يديه إليه أن يردّهما خائبتين» (with HadeethEnc's English: «to let him go empty-handed when raising his hands to Him»).",
+          "back": "And He feels modesty toward whoever has stretched out «يديه إليه أن يردّهما» disappointed (HadeethEnc's English beside it: «to let him go empty-handed when raising his hands to Him»).",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19",
+          "reviewer": "claude-opus-5-5, Opus review and rewrite (decision 190), 2026-11-20",
           "translatorBack": "And He is bashful toward whoever has stretched out {1}.",
           "review": {
             "status": "pass",
-            "note": "item: 5499 has no Italian in HadeethEnc and no ALSO: the Arabic with its English (#135 (ب))"
-          }
+            "fixed": true,
+            "note": "item: decision 190: the FORCE run of 5499 is cut to «يديه إليه أن يردّهما» (HadeethEnc 5499 ends «أن يَرُدَّهُمَا صِفْرًا»; «خائبتين» is as-Saʿdī's synonym for «صفرا»). The hands and the returning stay in the hadith's letters with HadeethEnc's English beside; our words are «prova pudore» (يستحي), «chi ha steso» (ممن مدّ) and «deluse» (the scholar's «خائبتين», feminine plural with the hands); 5499 has no Italian in HadeethEnc and no ALSO (#135 (ب)). Was: «E prova pudore verso chi ha steso «يديه إليه أن يردّهما خائبتين».» | basis: «يديه إليه أن يردهما صفراً» is HadeethEnc 5499's own letters («يمد» before it is the scholar's, the hadith says «رفع»), kept as it stands"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-85.deep.1",

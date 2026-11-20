@@ -74,7 +74,10 @@ export const FORCE = [
   ['إلى أضعاف كثيرة', 'hadith:4322'],
   ['أنَّ الله طيب', 'hadith:4316'],
   ['ولا حول ولا قوة إلا به', 'hadith:3504'],
-  ['يديه إليه أن يردّهما خائبتين', 'hadith:5499'],
+  // decision 190: 85.easy.2 «ويستحي ممن مدّ يديه إليه أن يردّهما خائبتين» retells HadeethEnc 5499 («يستحيي من عبده إذا رفع
+  // يديه إليه أن يردهما صفرا»); «خائبتين» is as-Saʿdī's synonym for «صفرا», not the hadith's word, so the run stops before it
+  // and the word is translated as the scholar's (#114: the synonyms the scholar puts in are ours to translate)
+  ['يديه إليه أن يردّهما', 'hadith:5499'],
   ['لا يقبل من العمل إلا ما كان خالصًا له', 'hadith:65107'],
   ['إذا أراد شيئا قال له: كن، فيكون', 'quran:36:82'],
   ['إذا أراد شيئًا قال له: كن، فيكون', 'quran:36:82'],

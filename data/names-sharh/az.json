@@ -6172,7 +6172,7 @@
    }
   },
   "85": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "yəni: uca Allahın adlarından biri Al-Hayiyy As-Sittīr; O, pak Zat «يحب الحياء والستر»",
@@ -6226,6 +6226,36 @@
      "tr": "Onun həyası Ona layiqdir, məxluqatın həyasına bənzəməz.",
      "basis": {
       "tr": "Uca Allahın həyası Ona layiq bir sifətdir, məxluqatın həyası kimi deyil"
+     }
+    },
+    "easy.2": {
+     "tr": "Və O, «يديه إليه أن يردّهما» uzadan kəsdən həya edir, naümid.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "يديه إليه أن يردّهما",
+       "source": "hadith:5499",
+       "en": {
+        "text": "to let him go empty-handed when raising his hands to Him",
+        "source": "hadeethenc:5499",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "basis": {
+      "tr": "Və uzadan kəsdən həya edən: «يديه إليه أن يردهما صفراً», bəndələrini Ona dua etməyə çağıran və onlara cavab verəcəyini vəd edəndir.",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "يديه إليه أن يردهما صفراً",
+        "source": "hadith:5499",
+        "en": {
+         "text": "to let him go empty-handed when raising his hands to Him",
+         "source": "hadeethenc:5499",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      }
     },
     "deep.1": {

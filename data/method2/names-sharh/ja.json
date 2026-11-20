@@ -26790,11 +26790,11 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "そして、御方は、手を伸ばした者を、«يديه إليه أن يردّهما خائبتين»、恥じらわれます。",
+          "tr": "そして御方は、«يديه إليه أن يردّهما»を伸ばした者に対し、失意のままとすることを恥じらわれます。",
           "quotes": [
             {
               "kind": "arabic",
-              "text": "يديه إليه أن يردّهما خائبتين",
+              "text": "يديه إليه أن يردّهما",
               "source": "hadith:5499",
               "en": {
                 "text": "to let him go empty-handed when raising his hands to Him",
@@ -26823,19 +26823,20 @@
               }
             ]
           },
-          "back": "And He is too modest toward whoever stretches out «يديه إليه أن يردّهما خائبتين» (HadeethEnc's English beside it: to let him go empty-handed when raising his hands to Him). Basis: and toward whoever stretches out «يديه إليه أن يردهما صفراً» (the same English beside it); He invites His servants to call on Him and promises them an answer.",
+          "back": "And He is shy, toward the one who has stretched out «يديه إليه أن يردّهما», of leaving [them] in disappointment (HadeethEnc's English beside it: «to let him go empty-handed when raising his hands to Him»).",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+          "reviewer": "claude-opus-5-5, Opus review and rewrite (decision 190), 2026-11-20",
           "translatorNote": "Hadith 5499 has no Japanese and no ALSO hadith: the Arabic stays.",
           "translatorBack": "And He is modest toward the one who extended {1}.",
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item and basis (point 1): 5499 has no Japanese and no ALSO hadith; its English added beside the Arabic, verbatim, as ms and it"
-          }
+            "note": "item: decision 190: the FORCE run of 5499 is cut to «يديه إليه أن يردّهما» (HadeethEnc 5499 ends «أن يَرُدَّهُمَا صِفْرًا»; «خائبتين» is as-Saʿdī's synonym for «صفرا»). The hands and the returning stay in the hadith's letters with HadeethEnc's English beside; our words are «恥じらわれます» (يستحي), «伸ばした者» (ممن مدّ, its object the quote, no «手» of ours for the hadith's «يديه») and «失意のまま» (the scholar's «خائبتين»); 5499 has no Japanese in HadeethEnc and no ALSO (#135 (ب)). Was: «そして、御方は、手を伸ばした者を、«يديه إليه أن يردّهما خائبتين»、恥じらわれます。» | basis: «يديه إليه أن يردهما صفراً» is HadeethEnc 5499's own letters («يمد» before it is the scholar's, the hadith says «رفع»), kept as it stands"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-85.deep.1",
