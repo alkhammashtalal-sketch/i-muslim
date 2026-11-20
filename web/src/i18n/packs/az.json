@@ -2981,5 +2981,10 @@
   "cancel": "Ləğv et",
   "failed": "Silmə indi tamamlana bilmədi. Yenidən cəhd edin.",
   "later": "Məlumatlarınız bu açılışda yüklənə bilmədi, ona görə silmə tətbiqi yenidən açanda mümkün olacaq."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Günün qüdsi hədisi",
+  "of": "{m} hədisdən {n}",
+  "source": "Əs-Səhih əl-Müsnəd: səhih qüdsi hədislər, əl-Ədəvi"
  }
 }

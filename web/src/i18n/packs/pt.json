@@ -3119,5 +3119,10 @@
   "cancel": "Cancelar",
   "failed": "Não foi possível concluir a exclusão agora. Tente de novo.",
   "later": "Não foi possível carregar seus dados nesta abertura, então apagar fica disponível quando você abrir o aplicativo de novo."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Hadith qudsi do dia",
+  "of": "{n} de {m}",
+  "source": "Al-Sahih al-Musnad: os hadiths qudsi autênticos, de al-Adawi"
  }
 }

@@ -1,7 +1,8 @@
 // HadeethEnc hadiths (source ب; reply 0032 B; migration 0008). Every read is by key or index (CLAUDE.md §12):
 //   GET /api/hadith/:id?lang=xx        → { ar: Hadith, tr?: Hadith }  (primary key (id, lang), one batch)
 //   GET /api/hadith/:id/same-topic     → { items: HadithBrief[] }     (hadith_categories by key, sahih only, ≤ 5)
-//   GET /api/today?lang=xx             → { day, hadith: { ar, tr? } | null }  (tier 1 by (lang, tier, seq))
+//   GET /api/today?lang=xx             → { day, hadith: { ar, tr? } | null, pos?: { n, m } }  (tier 1 by (lang, tier, seq);
+//                                         pos: «N من M2», its place in its own set, dayPos)
 //   GET /api/today/days?n=60[&lang=xx] → { from, days: [{ day, hadith: HadithBrief | null }] }  (the same hadithOfDay
 //                                         for each of the next n days: the widgets, reply 0046; with a language other
 //                                         than Arabic, each hadith also carries `tr`, HadeethEnc's own row in it, for
@@ -20,11 +21,14 @@ import { json, notFound } from './reader'
 // The ten, and the 21 content languages fetched in reply 0033-add2 §2 (scripts/ingest/lib/hadeethenc-langs.mjs), and
 // the later interface languages' nine (LATER there; add-on 0072-add158 §1.6: HadeethEnc taken as it is and linked;
 // their rows go to next by data/processed/hadith-langs-158.sql). A language whose rows are not in D1 yet answers with
-// the Arabic row alone, as a hadith without that translation does.
+// the Arabic row alone, as a hadith without that translation does. Then six of the 16 languages with the English
+// interface (add-on 0072-add216 §1, decision 235 (ب)), Fula being among the 21: their rows go to next by
+// data/processed/hadith-langs-add216.sql.
 export const HADITH_LANGS = [
   'ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi',
   'fa', 'ps', 'ug', 'ku', 'zh', 'ta', 'ml', 'ff', 'ja', 'vi', 'th', 'km', 'tl', 'bs', 'sr', 'az', 'uz', 'ky', 'si', 'te', 'as',
   'de', 'so', 'sw', 'ha', 'ru', 'am', 'yo', 'pt', 'it',
+  'ak', 'ln', 'mos', 'om', 'rn', 'yao',
 ] as const
 const LANG_SET = new Set<string>(HADITH_LANGS)
 const ID = /^\d{1,7}$/
@@ -202,6 +206,27 @@ export function daySeqIn(lang: string, now = Date.now()): number | null {
   return seqs.length ? seqs[dayIndex(now) % seqs.length] : null
 }
 
+/** The Arabic day list: every seq of hadith-day.json less the long and the excluded ones, in order. */
+const AR_SEQS = new Map<number, number[]>()
+export function daySeqsAr(n = Number((dayConfig as { tier1_ar?: number }).tier1_ar ?? 0)): number[] {
+  let got = AR_SEQS.get(n)
+  if (!got) AR_SEQS.set(n, (got = Array.from({ length: n }, (_, s) => s).filter((s) => !skipSeq(s))))
+  return got
+}
+
+/** «N من M2» (add-on 0072-add217 §2, add-on 0072-add218 §2): the day's hadith's place in the set it is drawn from, and
+ *  that set's size. In Arabic the seqs that can take a day (daySeq; a long one's day goes to another, which then
+ *  keeps its own number); in another language its own list (daySeqIn). Null when there is no list. */
+export function dayPos(lang: string, now = Date.now()): { n: number; m: number } | null {
+  const own = lang === 'ar' ? [] : daySeqsIn(lang)
+  if (own.length) return { n: (dayIndex(now) % own.length) + 1, m: own.length }
+  const n = Number((dayConfig as { tier1_ar?: number }).tier1_ar ?? 0)
+  if (!n) return null
+  const seqs = daySeqsAr(n)
+  const at = seqs.indexOf(daySeq(now, n))
+  return at >= 0 ? { n: at + 1, m: seqs.length } : null
+}
+
 /** The hadith of the day: tier 1 (agreed upon, or narrated by al-Bukhari or Muslim, and sahih) from the chapters of
  *  creed or virtues and manners (reply 0031-add16 §1), by seq; never one longer than one post of cards (daySeq).
  *  Outside Arabic, only one the reader can understand in the language (daySeqIn, add-on 0072-add177 §2): with
@@ -279,7 +304,9 @@ export async function handleHadith(request: Request, env: Env, url: URL): Promis
   const lang = langOf(url.searchParams.get('lang'))
   if (p === '/api/today') {
     const hadith = await hadithOfDay(env, lang).catch(() => null)
-    return json({ day: riyadhDay(), hadith }, 200, DAY_CACHE)
+    // its number in its own set, «N من M2» on the card (add-on 0072-add217 §2); absent with no hadith
+    const pos = hadith ? dayPos(lang) : null
+    return json({ day: riyadhDay(), hadith, ...(pos ? { pos } : {}) }, 200, DAY_CACHE)
   }
   if (p === '/api/today/days') {
     // The widgets show the hadith of each day while the app stays closed (reply 0046): the same function as the day card,

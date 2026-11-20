@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/aa.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/aa/aa_hesn_Almoslem.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 886880, https://islamhouse.com/aa/books/886880/.",
+ "lang": "aa",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/aa/aa_hesn_Almoslem.pdf.txt",
+ "rows": [
+  {
+   "key": "3518",
+   "text": "Yi Rabbow koo kassitaah ku zikril koo faatitaamah yoo cat,kaadu ku qibaada meqe innal abaamah yoo cat.",
+   "line": 821,
+   "arLine": 819
+  },
+  {
+   "key": "3566",
+   "text": "Yi Rabbow ku naqabuk ku kacanu maggansita. Ku digaalak ku qafuh koo maggansita, ku faylah ixxu (loowo) magacsa yi Rabbow, atu isi nafsi elle faylissennal.",
+   "line": 702,
+   "arLine": 699
+  },
+  {
+   "key": "3578",
+   "text": "Yallih racmatak yexxeere sheytanak koo maggansita yi Rabbow.",
+   "line": 2259,
+   "arLine": 2257
+  },
+  {
+   "key": "4949",
+   "text": "Yalli nee duudaah kaa , wakkilsitne meqeeh, elle kelteh meqe Rabbi kinni.",
+   "line": 1546,
+   "arLine": 1545
+  },
+  {
+   "key": "5431",
+   "text": "Tamaaqo yoo yoskomeeh yoo yurzuqhe Rabbi fayla le, yi ceetal maleh, yi qande maleh iyya.",
+   "line": 2100,
+   "arLine": 2098
+  },
+  {
+   "key": "5473",
+   "text": "Ni Rabbow ken focal koo hayne, ni Rabbow koo maggansitna ken sharrik.",
+   "line": 1540,
+   "arLine": 1538
+  },
+  {
+   "key": "5884",
+   "text": "Yi Rabbow yoo duud ku calaalil ku caraamuk, yoo Gaddalis ku muxxoh kok kalih marak yi Rabbow.",
+   "line": 1618,
+   "arLine": 1616
+  },
+  {
+   "key": "65461",
+   "text": "Yi Rabbow anu inni nafsi maggo dulmih udlume, yi Rabbow dambi cabtam matan koo akke waytek, dambi yoh cab koo le kabuk tan dambi cabtih, yoh racmat diggah yi Rabbow atu dambi cabti litooh, racmat litok.",
+   "line": 797,
+   "arLine": 795
+  },
+  {
+   "key": "65527",
+   "text": "Yi Rabbow meqe roobuy nafqi le kaa ab.",
+   "line": 2021,
+   "arLine": 2019
+  },
+  {
+   "key": "8956",
+   "text": "Yi Rabbow anu koo esserah kaat yan khayrii kee, kay addat yan khayri, kaa kah rubteh tan khayri inkih, yi Rabbow kaat yan sharrik,hinnay kay addat yan sharrii kee, kaa kah rubteh tan sharrik inkih koo maggansita.",
+   "line": 1979,
+   "arLine": 1977
+  },
+  {
+   "key": "mq:anger-0",
+   "text": "Yallih racmatak yexxeere sheytanak koo maggansita yi Rabbow.",
+   "line": 2259,
+   "arLine": 2257
+  },
+  {
+   "key": "mq:calamity-0",
+   "text": "Nanu Yallak nanno, nanu Yalla fan gacna, yi Rabbow yoo geyte masiibal galto yoh acuw, wohuk khayrih taysem yoo ciggiilis yi Rabbow iyyay.",
+   "line": 1825,
+   "arLine": 1823
+  },
+  {
+   "key": "mq:debt-0",
+   "text": "Yi Rabbow yoo duud ku calaalil ku caraamuk, yoo Gaddalis ku muxxoh kok kalih marak yi Rabbow.",
+   "line": 1618,
+   "arLine": 1616
+  },
+  {
+   "key": "mq:fear-0",
+   "text": "Ni Rabbow ken focal koo hayne, ni Rabbow koo maggansitna ken sharrik.",
+   "line": 1540,
+   "arLine": 1538
+  },
+  {
+   "key": "mq:food-2",
+   "text": "Tamaaqo yoo yoskomeeh yoo yurzuqhe Rabbi fayla le, yi ceetal maleh, yi qande maleh iyya.",
+   "line": 2100,
+   "arLine": 2098
+  },
+  {
+   "key": "mq:food-7",
+   "text": "Yi Rabbow keenih teceemit barkat keenih hayis, dambi. keenih cab, keenih racmat yi Rabbow.",
+   "line": 2121,
+   "arLine": 2119
+  },
+  {
+   "key": "mq:marriage-0",
+   "text": "Yalli koh barkatoysay, Yalli kaa mol barkatoysay, Yalli sin fan maqaanel gaaboysay.",
+   "line": 2214,
+   "arLine": 2212
+  },
+  {
+   "key": "mq:rain-0",
+   "text": "Yi Rabbow meqe roobuy nafqi le kaa ab.",
+   "line": 2021,
+   "arLine": 2019
+  },
+  {
+   "key": "mq:rain-1",
+   "text": "Rob neh radeh nooqobeh Yallih muxxoo kee kay racmatah.",
+   "line": 2036,
+   "arLine": 2034
+  },
+  {
+   "key": "mq:sneeze-1",
+   "text": "yalli tirri sin haay sin sorkocobbaxa yaymaaqay iyyan.",
+   "line": 2205,
+   "arLine": 2204
+  }
+ ]
+}

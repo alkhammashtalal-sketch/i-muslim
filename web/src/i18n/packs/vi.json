@@ -3058,5 +3058,10 @@
   "cancel": "Hủy",
   "failed": "Chưa thể hoàn tất việc xóa lúc này. Vui lòng thử lại.",
   "later": "Không thể tải dữ liệu của bạn trong lần mở này, nên bạn có thể xóa khi mở lại ứng dụng."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Hadith Qudsi trong ngày",
+  "of": "{n} trên {m}",
+  "source": "Al-Sahih al-Musnad: các Hadith Qudsi xác thực, của al-Adawi"
  }
 }

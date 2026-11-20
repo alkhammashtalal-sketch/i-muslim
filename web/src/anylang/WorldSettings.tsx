@@ -2,7 +2,7 @@
 //   - «لغة مساندة»: the language of the human translation of the meanings and the hadiths beside the Arabic (the app's
 //     content language; any served language), its nearest one by default (shared/world-langs.ts `support`);
 //   - the truthful line: the ayah's and the hadith's own text is never machine translated;
-//   - «ترجمة آلية — بلّغنا عن خطأ»: a short note, sent as a translation report (POST /api/report {kind: 'translation'},
+//   - «ترجمة آلية — بلّغنا عن خطأ» (not for the 16 with the English interface, add-on 0072-add216 §1): a short note, sent as a translation report (POST /api/report {kind: 'translation'},
 //     the existing route, with the language's code and nothing about the person).
 import { useMemo, useState } from 'react'
 import { useI18n } from '../i18n'
@@ -33,7 +33,8 @@ export function WorldSettings({ world, content, onSupport }: { world: string; co
       </label>
       <p className="v2-set-hint al-line">{anyText('supportHelp', lang)}</p>
       <p className="v2-set-hint al-line">{anyText('sacredLine', lang, { lang: nativeName(content) })}</p>
-      {!open ? (
+      {/* the 16 with the English interface (add-on 0072-add216 §1) have no machine translation to report */}
+      {w.englishUi ? null : !open ? (
         <button type="button" className="v2-set-row al-ask" onClick={() => setOpen(true)} data-testid="anylang-report">
           {anyText('mtReport', lang)}
         </button>

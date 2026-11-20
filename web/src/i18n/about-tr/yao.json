@@ -1,0 +1,23 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "yao",
+ "meaning": {
+  "source": "quranenc",
+  "key": "yaw_silika",
+  "version": "1.0.3",
+  "translator": "Muhammad ibn Abdulhamid Silika"
+ },
+ "tafsir": {
+  "source": "footnotes",
+  "ayat": 221
+ },
+ "saadi": null,
+ "hadith": {
+  "rows": 79,
+  "explained": 79,
+  "version": null
+ },
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

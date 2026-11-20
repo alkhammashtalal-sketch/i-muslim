@@ -105,7 +105,8 @@ describe('the screens that ask (only in a world language)', () => {
     }
     expect(read('web/src/lessons/views.js')).toMatch(/rich \? rich\(viewId\(place\.key, i,/)
     const host = read('web/src/lessons/lesson-host.tsx')
-    expect(host).toContain('const rich = world ? richSlot : undefined')
+    // add-on 0072-add216 §1 (decision 230 (أ)): a world language with the English interface has no slot (no overlay)
+    expect(host).toContain('const rich = isPaidWorldLang(world) ? richSlot : undefined')
     expect(host).toContain('<AnyRich route="lessons" id={x.spec.id} />')
   })
   it('the adhkar of situations: under the note, by the hisn key’s index', () => {

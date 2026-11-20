@@ -16,7 +16,7 @@ import type { Env } from '../src/index'
 import cfg from '../src/config/anylang.json'
 import limits from '../src/config/limits.json'
 import rich from '../src/config/anylang-rich.json'
-import { LISTED_WORLD } from '../../shared/world-langs'
+import { PAID_WORLD } from '../../shared/world-langs'
 import { handleAnylang } from '../src/anylang/routes'
 import { SHORT_ITEMS, type ShortItem } from '../src/anylang/pack'
 import { contentUnit, handleWarm, markPassed, phaseWhole, prepare, uiUnit, warmCaller, warmReport, warmUnit } from '../src/anylang/warm'
@@ -268,7 +268,7 @@ describe('the order of spending (anylang.json onDemandLong): phases 1 and 2 firs
     expect(db.prepare("SELECT count(*) AS n FROM anylang_warm_done WHERE phase = 'content'").get()).toEqual({ n: 0 })
     setLife(db, 0)
     // every language but the last: not yet
-    const codes = LISTED_WORLD.map((l) => l.code)
+    const codes = PAID_WORLD.map((l) => l.code)
     for (const c of codes) await markPassed(env, c, 'ui')
     for (const c of codes.slice(0, -1)) await markPassed(env, c, 'content')
     expect(await warmShortDone(env)).toBe(false)
@@ -419,9 +419,9 @@ describe('the report (warm.ts warmReport, warm-next.sh --report): the real cost 
     expect(mine.long.have).toEqual({ muyassar: 1, passage: 0, names: 0 })
     expect(mine.passed.ui).toBeTruthy()
     expect(mine.passed.content).toBeNull()
-    expect(rep.uncovered.byLang).toHaveLength(LISTED_WORLD.length)
-    expect(rep.uncovered.byPhase.ui.partsMissing).toBe(LISTED_WORLD.length * UI_PARTS - 1)
-    expect(rep.uncovered.byPhase.short.textsMissing).toBe(LISTED_WORLD.length * SHORT_ITEMS.length - 1)
+    expect(rep.uncovered.byLang).toHaveLength(PAID_WORLD.length)
+    expect(rep.uncovered.byPhase.ui.partsMissing).toBe(PAID_WORLD.length * UI_PARTS - 1)
+    expect(rep.uncovered.byPhase.short.textsMissing).toBe(PAID_WORLD.length * SHORT_ITEMS.length - 1)
     expect(rep.order).toMatchObject({ onDemandLong: 'after_warm', phases1and2Passed: 'x' })
     // at the cap the report says so
     setLife(db, cfg.lifetimeUsd)
@@ -582,7 +582,7 @@ describe('decision 220', () => {
     expect(await res.json()).toMatchObject({ ok: true, refused: 'ui_first' })
     expect(prompts).toHaveLength(0)
     // every language's interface passed: the row «*»/«ui» is written, read by its key, and the content goes
-    const codes = LISTED_WORLD.map((l) => l.code)
+    const codes = PAID_WORLD.map((l) => l.code)
     for (const c of codes.slice(0, -1)) await markPassed(env, c, 'ui')
     expect(db.prepare("SELECT lang FROM anylang_warm_done WHERE lang = '*' AND phase = 'ui'").all()).toEqual([])
     await markPassed(env, codes.at(-1)!, 'ui')

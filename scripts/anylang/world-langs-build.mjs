@@ -7,7 +7,9 @@
 //     B «القرآن والأساسيات» (QuranEnc alone), C «أي لغة» (neither);
 //   - then the real languages none of the three lists (scripts/anylang/extra-langs.json), tier C.
 // A language outside the 32 is listed (shown in the picker) only once it passed the model quality test
-// (scripts/anylang/quality-results.json, written by scripts/anylang/quality-test.mjs). Codes are ISO 639 (639-1 where
+// (scripts/anylang/quality-results.json, written by scripts/anylang/quality-test.mjs), or when it is one of the 16 of
+// add-on 0072-add216 §1 (extra-langs.json `englishUi`): listed with the English interface and no paid call of the layer
+// (`englishUi`), its QuranEnc key outside /translations/list taken from that block (the survey of add212–add213). Codes are ISO 639 (639-1 where
 // there is one, else 639-2/639-3), with no region or script subtag: no invented dialects.
 // For each language: its names (its own, English, Arabic), its script (ISO 15924) and direction, its digits (CLDR's
 // default numbering system for it, by Node's ICU; Latin digits where CLDR does not know it), the human translation of
@@ -108,6 +110,9 @@ function cldrName(locale, code) {
 const rows = []
 const seen = new Set()
 const excluded = new Set(Object.keys(extra.excluded).filter((k) => !k.startsWith('_')))
+// add-on 0072-add216 §1: code → the QuranEnc key outside the list (null: the list has it)
+const ENGLISH_UI = extra.englishUi?.langs ?? {}
+const isEnglishUi = (code) => Object.hasOwn(ENGLISH_UI, code)
 const fixes = extra.fixes ?? {}
 
 function qualityOf(code) {
@@ -137,6 +142,7 @@ for (const l of LANG_REGISTRY) {
     support: l.code,
     origin: 'app',
     quality: null,
+    englishUi: false,
     listed: true,
   })
   seen.add(l.code)
@@ -156,7 +162,8 @@ for (const code of [...sourceCodes, ...extra.langs.map((x) => x.code)]) {
   const ar = fx.ar ?? x?.ar ?? d?.ar ?? cldrName('ar', code) ?? english
   // the script the source itself writes the language's name in (IslamHouse's directory, HadeethEnc), else CLDR's
   const script = x?.script ?? scriptOfText(native) ?? cldrScript(code) ?? 'Latn'
-  const tier = qeBy.has(code) && heSet.has(code) ? 'A' : qeBy.has(code) ? 'B' : 'C'
+  const qeKeys = qeBy.get(code) ?? (ENGLISH_UI[code] ? [ENGLISH_UI[code]] : null)
+  const tier = qeKeys && heSet.has(code) ? 'A' : qeKeys ? 'B' : 'C'
   const meanings = servedSet.has(code)
   const support = meanings ? code : (x?.support ?? extra.support[code] ?? 'en')
   const q = qualityOf(code)
@@ -171,17 +178,24 @@ for (const code of [...sourceCodes, ...extra.langs.map((x) => x.code)]) {
     dir: RTL_SCRIPTS.has(script) ? 'rtl' : 'ltr',
     tag: code,
     numbering: numberingOf(code),
-    quranenc: qeBy.get(code) ?? null,
+    quranenc: qeKeys,
     meanings,
     hadeethenc: heSet.has(code),
     islamhouse: ihCount(code),
     support,
     origin: x ? 'extra' : 'sources',
     quality: q,
-    listed: q?.pass === true,
+    englishUi: isEnglishUi(code),
+    listed: q?.pass === true || isEnglishUi(code),
   })
 }
 
+for (const c of Object.keys(ENGLISH_UI)) {
+  const r = rows.find((x) => x.code === c)
+  if (!r || r.tier === 'reviewed') throw new Error(`englishUi ${c}: not a candidate of the list`)
+  if (!r.quranenc) throw new Error(`englishUi ${c}: no QuranEnc key`)
+  if (ENGLISH_UI[c] && qeBy.has(c)) throw new Error(`englishUi ${c}: the list has it; its key there, not ${ENGLISH_UI[c]}`)
+}
 for (const r of rows) {
   if (!/^[a-z]{2,3}$/.test(r.code)) throw new Error(`not an ISO 639 code: ${r.code}`)
   if (!servedSet.has(r.support)) throw new Error(`${r.code}: support language ${r.support} has no human meanings in the app`)
@@ -190,7 +204,7 @@ for (const r of rows) {
 const byTier = (t, listed) => rows.filter((r) => r.tier === t && (listed === undefined || r.listed === listed)).length
 const out = {
   _about:
-    'The any-language layer\'s list (add-on 0072-add179 §1, add-on 0072-add181): written by scripts/anylang/world-langs-build.mjs from the sources\' own lists (read 19 November 2026), scripts/anylang/extra-langs.json and the model quality test (scripts/anylang/quality-results.json). Read through shared/world-langs.ts. `listed`: shown in the picker (the 32 always; any other once it passed the test).',
+    'The any-language layer\'s list (add-on 0072-add179 §1, add-on 0072-add181): written by scripts/anylang/world-langs-build.mjs from the sources\' own lists (read 19 November 2026), scripts/anylang/extra-langs.json and the model quality test (scripts/anylang/quality-results.json). Read through shared/world-langs.ts. `listed`: shown in the picker (the 32 always; any other once it passed the test, or with the English interface, `englishUi`, add-on 0072-add216 §1).',
   read: path.basename(RAW),
   quality: quality.about ? { about: quality.about, threshold: quality.threshold ?? null, ran: quality.ran ?? null } : null,
   counts: {
@@ -203,6 +217,7 @@ const out = {
     listedC: byTier('C', true),
     candidates: rows.filter((r) => r.tier !== 'reviewed').length,
     listedBeyond32: rows.filter((r) => r.tier !== 'reviewed' && r.listed).length,
+    englishUi: rows.filter((r) => r.englishUi).length,
   },
   langs: rows,
 }
@@ -223,6 +238,7 @@ const slim = (r) => ({
   ...(r.numbering !== 'latn' ? { numbering: r.numbering } : {}),
   ...(r.dir !== 'ltr' ? { dir: r.dir } : {}),
   ...(r.islamhouse ? { ih: 1 } : {}),
+  ...(r.englishUi ? { eui: 1 } : {}),
 })
 fs.writeFileSync(path.join(ROOT, 'shared/world-langs-app.json'), JSON.stringify({ _about: 'scripts/anylang/world-langs-build.mjs: the languages a reader can choose, as shared/world-langs.ts reads them.', langs: listedRows.map(slim) }) + '\n')
 fs.writeFileSync(path.join(ROOT, 'shared/world-names.json'), JSON.stringify({ _about: 'scripts/anylang/world-langs-build.mjs: [English, Arabic] names of the languages a reader can choose.', names: Object.fromEntries(listedRows.map((r) => [r.code, [r.english, r.ar]])) }) + '\n')

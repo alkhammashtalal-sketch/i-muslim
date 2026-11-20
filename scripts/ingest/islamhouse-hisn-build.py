@@ -17,9 +17,13 @@
 # joined with spaces.
 #
 #   python3 scripts/ingest/islamhouse-hisn-build.py [--dump <lang>]
+# Add-on 0072-add216 §1 (decision 235 (ب) of 1.3): the editions of the languages with the English interface (ADD216
+# below), fetched into data/raw/staging-1.3/islamhouse-hisn/MANIFEST-add216.json, built alone, so the other languages'
+# files and report.json stay as they are; their report goes to report-add216.json:
+#   python3 scripts/ingest/islamhouse-hisn-build.py --only ilp,kbd,ko,om
 # Writes data/hisn-meanings/<lang>.json (what the app shows), data/samples/islamhouse-hisn/<lang>.json (up to 20 rows
 # with the staged file and line, for the unit test) and relay/w1/0072-review-queue/hisn-1.3/report.json.
-import json, os, re, sys
+import json, os, re, sys, unicodedata
 from collections import Counter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -374,6 +378,95 @@ LANGS = {
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }
 
+# Add-on 0072-add216 §1: the languages with the English interface whose Hisn al-Muslim IslamHouse has (items read 20
+# November 2026). Each dhikr is taken by its Arabic and, where the edition numbers its adhkar as the Arabic original
+# does, by its number too (add-on 0072-add178).
+#   pick 'para-quote': the first paragraph after the block that is not the transliteration or a lead-in; one opening
+#     with a quotation mark runs to the line that closes it; one without is taken only when it is the only paragraph
+#     before the next Arabic block (no second paragraph that could be its continuation).
+#   pick 'numbered-para': the paragraph that opens with the dhikr's number in the Arabic original («001.»), to the
+#     book's reference line («-…») or a blank line; its number must be one of the entry's.
+ADD216 = {
+    # Afar 886880 (PDF): «N- <Arabic>» in presentation forms (read as letters by NFKC), its words partly out of order, so
+    # only the adhkar whose Arabic still matches are taken; then «N= <meaning>» to a blank line; the block's number,
+    # the meaning's and the Arabic original's must agree. The PDF's footnotes are glyph names (/uni0628.init…), never
+    # taken. Words spaced by PDFKit where pypdf broke them («y i» → «yi»).
+    'aa': {'kit': True, 'item': 886880, 'file': 'aa_hesn_Almoslem.pdf', 'pick': 'numbered-para', 'nfkc': True, 'skeleton': True,
+           'num': r'^\s*(\d{1,3})\s*-', 'trnum': r'^(\d{1,3})\s*[=\-–]\s*(?=[A-Za-z])', 'blankEnds': True,
+           'end': r'^\d{1,3}\s*[-–]\s*/|.*(uni0|ni0)', 'skip': r'^\d{1,3}\s*$'},
+    # Iranun 2332 (DOC): «N- [Arabic]», then «N. “translation”»; the two numbers are the Arabic original's
+    'ilp': {'item': 2332, 'file': 'ir_Hisnul_Muslim.doc', 'pick': 'para-quote', 'num': r'^\u200e?\s*(\d{1,3})\s*-', 'trnum': r'^\u200e?\s*(\d{1,3})\s*\.\s*', 'strict': True},
+    # Circassian (Kabardian) 196561 (DOC): the Arabic in )…(, «И къеджэкIэр:» and the reading in (…), then «И мыхьэнэр:»
+    # and the meaning in "…"; not numbered. Some readings are in "…" too: the meaning is the paragraph after its label
+    # «И мыхьэнэр:» on a line of its own, and nothing else
+    'kbd': {'item': 196561, 'file': 'ci_hisn_muslim.doc', 'pick': 'para-quote', 'num': None, 'skip': r'^\(', 'quoted': True, 'after': r'^И мыхьэнэр\s*:\s*$'},
+    # Korean 2839838 (PDF): each Arabic line's words in visual order (read back to front), the Korean reading, then
+    # «001. …» to «-<who recorded it>»; Korean lines join with nothing (the text layer keeps the space at a word's end)
+    'ko': {'item': 2839838, 'file': 'ko-hisn-almuslim-in-korean.pdf', 'pick': 'numbered-para', 'rtlWords': True, 'skeleton': True, 'num': None,
+           'trnum': r'^(\d{3})\.\s*', 'sep': '', 'skip': r'^페이지 \d+ / \d+\s*$', 'end': r'^-', 'ratio': (0.15, 4)},
+    # Oromo 2819940 (DOCX): «N-(k) ((Arabic))», then the meaning, in “…” or a line alone
+    'om': {'item': 2819940, 'file': 'or_Hisnul_muslim.docx', 'pick': 'para-quote', 'num': r'^\s*(\d{1,3})\s*-', 'strict': True},
+}
+LANGS.update(ADD216)
+QOPEN, QCLOSE = '“"«', r'[”"»]\s*[.,;]?\s*(\(\s*\d{0,3}\s*\))?\s*$'
+
+
+def para_quote(cfg, lines, b, blocks_start, limit=40):
+    """Add-on 0072-add216 §1: the 'para-quote' and 'numbered-para' picks above. (line, text, number or None)."""
+    after, j = [], b['end'] + 1
+    while j < len(lines) and j not in blocks_start and len(after) < limit:
+        l = lines[j].strip()
+        if l and not PAGE.match(l) and not (cfg.get('skip') and re.match(cfg['skip'], l)):
+            after.append((j, l, lines[j]))
+        elif not l and cfg.get('blankEnds') and after:
+            # a blank line closes the paragraph (marked so numbered-para stops there)
+            after.append((j, '', ''))
+        j += 1
+    sep = cfg.get('sep', ' ')
+    if cfg['pick'] == 'numbered-para':
+        for k, (i, l, raw) in enumerate(after):
+            m = re.match(cfg['trnum'], l)
+            if not m:
+                continue
+            buf = [raw if sep == '' else l]
+            for _, l2, raw2 in after[k + 1:]:
+                if not l2 or re.match(cfg['end'], l2) or re.match(cfg['trnum'], l2):
+                    break
+                buf.append(raw2 if sep == '' else l2)
+            return i, sep.join(buf).strip(), int(m.group(1))
+        return None
+    armed = not cfg.get('after')
+    for k, (i, l, raw) in enumerate(after):
+        if not armed:
+            armed = bool(re.match(cfg['after'], l))
+            continue
+        if translit_score(l) >= 0.3 or (l.endswith(':') and len(l) < 60):
+            continue
+        num = None
+        head = l
+        if cfg.get('trnum'):
+            m = re.match(cfg['trnum'], l)
+            if not m:
+                return None
+            num = int(m.group(1))
+            head = l[m.end():]
+        if head[:1] in QOPEN:
+            buf = [l]
+            if not (re.search(QCLOSE, head) and len(head) > 2):
+                for _, l2, _r in after[k + 1:]:
+                    buf.append(l2)
+                    if re.search(QCLOSE, l2):
+                        break
+                else:
+                    return None
+            return i, sep.join(buf), num
+        if cfg.get('quoted'):
+            return None
+        if cfg.get('strict') and len(after) > k + 1:
+            return None
+        return i, l, num
+    return None
+
 
 def quote_before(lines, b, blocks):
     """add-on 0072-add178 §2: the Chinese «Message of The Two Holy Mosques» edition sets each dhikr's translation in
@@ -631,6 +724,13 @@ def build(lang, cfg, E, dump=False):
     conf = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocrm.conf.json'))) if cfg.get('ext') == '.ocrm.txt' else None
     USED.clear()
     lines = open(src).read().split('\n')
+    if cfg.get('nfkc'):
+        # add-on 0072-add216 §1: Arabic in presentation forms (ﻟﺒﺲ): the same letters by NFKC
+        lines = [unicodedata.normalize('NFKC', l) if AR.search(unicodedata.normalize('NFKC', l)) else l for l in lines]
+    if cfg.get('rtlWords'):
+        # add-on 0072-add216 §1: a text layer that writes each Arabic line's words in visual order (right to left
+        # read as left to right): the words of the line back in their order, the letters of each word untouched
+        lines = [' '.join(reversed(l.split())) if is_arabic_line(l) else l for l in lines]
     if cfg.get('reverse'):
         # the Swahili edition's text layer writes each Arabic line backwards (visual order): read it the right way
         lines = [l[::-1] if is_arabic_line(l) else l for l in lines]
@@ -653,6 +753,8 @@ def build(lang, cfg, E, dump=False):
         for b in hits:
             if cfg['pick'] == 'pdf-para':
                 t = pdf_para(cfg, lines, b, starts, cfg.get('limit', 40))
+            elif cfg['pick'] in ('para-quote', 'numbered-para'):
+                t = para_quote(cfg, lines, b, starts, cfg.get('limit', 40))
             elif cfg['pick'] == 'quote-before':
                 t = quote_before(lines, b, blocks)
             else:
@@ -667,7 +769,9 @@ def build(lang, cfg, E, dump=False):
             if dump:
                 print('  AMBIG', e['key'], [(b['start'], t[0]) for b, t in got])
             continue
-        b, (j, raw) = got[0]
+        b, tt = got[0]
+        j, raw = tt[0], tt[1]
+        tr_n = tt[2] if len(tt) > 2 else None
         text = clean(cfg, raw)
         if conf is not None:
             # decision 134: OCR by tesseract.js; a translation any of whose lines it was not sure of (a word ending in a letter
@@ -696,8 +800,18 @@ def build(lang, cfg, E, dump=False):
             misses['empty'] += 1
             continue
         n = None
+        if tr_n is not None:
+            # the translation's own number (add-on 0072-add216 §1): the Arabic original's
+            n = tr_n
+            if e['key'] in AR_MAP and n not in AR_MAP[e['key']]:
+                misses['number differs from the Arabic original'] += 1
+                continue
         if cfg.get('num'):
             m = re.match(cfg['num'], lines[b['start']].strip())
+            if tr_n is not None and (not m or int(m.group(1)) != tr_n):
+                # add-on 0072-add216 §1: the block's number and the meaning's are one
+                misses['number differs from the Arabic original'] += 1
+                continue
             n = int(m.group(1)) if m else None
             if n is not None and e['key'] in AR_MAP and n not in AR_MAP[e['key']]:
                 misses['number differs from the Arabic original'] += 1
@@ -737,11 +851,24 @@ if __name__ == '__main__':
         if ns:
             AR_MAP[e['key']] = ns
     dump = sys.argv[sys.argv.index('--dump') + 1] if '--dump' in sys.argv else None
+    only = set(sys.argv[sys.argv.index('--only') + 1].split(',')) if '--only' in sys.argv else None
     manifest = json.load(open(os.path.join(STAGE, 'MANIFEST.json')))
-    items = {(i['lang'], i['id']): i for i in manifest['items']}
+    items = {(i['lang'], i['id']): dict(i, fetched=manifest['fetched']) for i in manifest['items']}
+    # add-on 0072-add216 §1: the items fetched with --items into their own manifest
+    m216 = os.path.join(STAGE, 'MANIFEST-add216.json')
+    if os.path.exists(m216):
+        m2 = json.load(open(m216))
+        items.update({(i['lang'], i['id']): dict(i, fetched=m2['fetched']) for i in m2['items']})
+    if only:
+        manifest = m2
     report = {'built': manifest['fetched'], 'entries': len(E), 'langs': {}}
     for lang, cfg in LANGS.items():
         if dump and lang != dump:
+            continue
+        if only is not None and lang not in only:
+            continue
+        if only is None and not dump and lang in ADD216:
+            # built with --only, its report apart
             continue
         rows, misses = build(lang, cfg, E, dump=bool(dump))
         print(lang, len(rows), 'of', len(E), dict(misses))
@@ -759,7 +886,8 @@ if __name__ == '__main__':
         f = next(x for x in it['files'] if x['name'] == cfg['file'])
         staged = open(os.path.join(STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))).read()
         mark = re.search(r'\b([a-z]{2}\d+v[\d.]+\s*-\s*\d{2}/\d{2}/\d{4})', staged)
-        by = cfg.get('by') or (', '.join(it['translator']) if it['translator'] else next((x for x in it['publisher'] if x), None))
+        tr_names = [x for x in it['translator'] if x]
+        by = cfg.get('by') or (', '.join(tr_names) if tr_names else next((x for x in it['publisher'] if x), None))
         src = {
             'item': it['id'],
             'url': it['url'],
@@ -769,7 +897,7 @@ if __name__ == '__main__':
             'fileUrl': f['url'],
             # IslamHouse's version mark: the edition's own (risala «fr24v5.0 - 04/10/2026»), else the file's update date
             'version': mark.group(1) if mark else f['updated_at'][:10],
-            'fetched': manifest['fetched'],
+            'fetched': it['fetched'],
             **({'ocr': 'tesseract.js (tessdata_best) and macOS Vision, decision 134'} if cfg.get('ocr') else {}),
         }
         if cfg.get('ocr'):
@@ -802,5 +930,5 @@ if __name__ == '__main__':
                                  'unmatched': sorted(e['key'] for e in E if e['key'] not in rows and e['key'] in AR_MAP)}
     if not dump:
         os.makedirs(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3'), exist_ok=True)
-        with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3/report.json'), 'w') as fh:
+        with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', 'report-add216.json' if only else 'report.json'), 'w') as fh:
             json.dump(report, fh, ensure_ascii=False, indent=1); fh.write('\n')

@@ -81,8 +81,10 @@ describe('the first run\'s languages (the phone\'s)', () => {
     expect(firstRunLanguage(['am-ET'])).toEqual(own('am'))
   })
   it('anything else, or nothing: English', () => {
-    // a language neither built nor served (Korean): English; Italian is built since add-on 0072-add158 §1.6
-    expect(firstRunLanguage(['ko-KR'])).toEqual({ lang: 'en', content: 'en' })
+    // a language neither built nor served (Hebrew): English; Korean, served since add-on 0072-add216 §1: the English
+    // interface and Korean content (decision 239 (أ) of 1.3); Italian is built since add-on 0072-add158 §1.6
+    expect(firstRunLanguage(['he-IL'])).toEqual({ lang: 'en', content: 'en' })
+    expect(firstRunLanguage(['ko-KR'])).toEqual({ lang: 'en', content: 'ko' })
     expect(firstRunLanguage(['it-IT', 'ar'])).toEqual({ lang: 'it', content: 'it' })
     expect(firstRunLanguage([])).toEqual({ lang: 'en', content: 'en' })
     expect(firstRunLanguage(undefined)).toEqual({ lang: 'en', content: 'en' })

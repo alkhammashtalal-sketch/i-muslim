@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/ilp.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/ilp/ir_Hisnul_Muslim.doc.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2332, https://islamhouse.com/ilp/books/2332/.",
+ "lang": "ilp",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/ilp/ir_Hisnul_Muslim.doc.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "Ya Allah, na awatakonka ko manga dosako sa lagid o kiyapaka khawatana-angka ko pagulutan o subangan ago sudupan, ya Allah, na sotiyakongka ko manga dosako sa lagid o kapukha soti o nditarun a mapoti pho-on ko boring, ya Allah, na lalasangka rakun so manga dosako sa lagid o kapukhalalasa o ig a ilo agoso ig agoso namog.",
+   "line": 235,
+   "arLine": 234
+  },
+  {
+   "key": "3104",
+   "text": "Ya Allah, na awatakonka ko manga dosako sa lagid o kiyapaka khawatana-angka ko pagulutan o subangan ago sudupan, ya Allah, na sotiyakongka ko manga dosako sa lagid o kapukha soti o nditarun a mapoti pho-on ko boring, ya Allah, na lalasangka rakun so manga dosako sa lagid o kapukhalalasa o ig a ilo agoso ig agoso namog.",
+   "line": 235,
+   "arLine": 234
+  },
+  {
+   "key": "3492",
+   "text": "Pangninta a pakipuloto ruka o Allah so onot paratiyaya ago ma-apun Iyan so dosangka ago lubodun Iyan ruka so mapiya sa apiya anda kadun matago.",
+   "line": 1220,
+   "arLine": 1219
+  },
+  {
+   "key": "3504",
+   "text": "Puzagipo-on ako ko Ingaran o Allah, sa mizarakan ako ko Allah, go da a kapa-ar ago da a bagur arowar ko kapa-ar ago bagur o Allah.",
+   "line": 185,
+   "arLine": 184
+  },
+  {
+   "key": "3518",
+   "text": "Ya Allah, na tabangi akongka ko katatadmi Ruka, agoso kapuphanalamati Ruka, agoso kapiya a di-i Ruka kazo-a soata.",
+   "line": 360,
+   "arLine": 359
+  },
+  {
+   "key": "3578",
+   "text": "Mlindong ako ko Allah pho-on ko Shaitan  a puradiyamun.",
+   "line": 1110,
+   "arLine": 1109
+  },
+  {
+   "key": "4828",
+   "text": "So langowan o bantogan na ruk o Allah, a bantogan a madakul a mapiya, a mala i kabarakat, a di khagantiyan ko kapuphagupur Iyan, ago di ka puphalawan, ago da abadi maka phangangarongan ko Kadnan tano.",
+   "line": 1035,
+   "arLine": 1034
+  },
+  {
+   "key": "4949",
+   "text": "Sasana-an ami so Allah ka miyakapiyapiya a phanarigan.",
+   "line": 675,
+   "arLine": 674
+  },
+  {
+   "key": "5431",
+   "text": "So langowan o bantogan na ruk o Allah a piyakikan Iyan rakuna-i, ago inirizki Niyan rakun sa da abako ron ka paar ago da abako ron bagur.",
+   "line": 1031,
+   "arLine": 1030
+  },
+  {
+   "key": "5473",
+   "text": "Ya Allah, mata-an a sukami na pukulongun ami Suka ko ka phakabinasa iran na pakandodangka ko manga bakurung iran so ka phakabinasa iran, ago mulindong kami Ruka pho-on ko manga karataan iran.",
+   "line": 667,
+   "arLine": 666
+  },
+  {
+   "key": "5502",
+   "text": "Hay Kadnan ami a somisiyap rukami na buganka rukami si-i sa donya so mapiya ago si-i sa Akhirat so mapiya ago lupasa kamingka ko siksa ko Naraka.",
+   "line": 1339,
+   "arLine": 1337
+  },
+  {
+   "key": "5882",
+   "text": "Solangowan o bantogan na Ruk o Allah a piyakakangkami Niyan, ago piyakainomkami Niyan, ago inangkosangkami Niyan, ago piyakaapaskami Niyan, ka pirapira puman i taw a da a maangkoson, ago da a phakaapason.",
+   "line": 556,
+   "arLine": 555
+  },
+  {
+   "key": "5884",
+   "text": "Ya Allah, tiyokopunka rakun so hiyalalka sa ka pakawatan akun so hiyaramka, ago baloy akongka a sabap ko limo-oka a di akun makhinangulan so salakaw Ruka.",
+   "line": 736,
+   "arLine": 734
+  },
+  {
+   "key": "5932",
+   "text": "Mlindong ako ko manga kalima o Allah a manga tarotop pho-on ko karata-o nganinonganin a inadun Iyan.",
+   "line": 1236,
+   "arLine": 1235
+  },
+  {
+   "key": "6015",
+   "text": "Miyasoti-sotika ya Allah, ko langowan a Sipat a korang a di domadait ko kababaloyingka a Pusimba-an a Thitho ago Miyangadun, a Kadnan o manga Malaikat agoso Jibreel.",
+   "line": 263,
+   "arLine": 262
+  },
+  {
+   "key": "6034",
+   "text": "Sabap ko Ingaranka hay Kadnangko a somisiyap rakun na inibutad akun a kilid akun, ago sabap ko kaphakagagangka na pukhalukat akun, na obangka thangana so niyawako na kalimo-onka, na opuman obangka pagoyaga na siyapunkaon so isisiyapka ko manga oripunka a manga Salih.",
+   "line": 527,
+   "arLine": 526
+  },
+  {
+   "key": "6203",
+   "text": "Da a puzimba-an a thitho arowar ko Allah a Isa-isa a da a sakotowa Iyan, a khiruk ko Kadato, ago khiruk ko Bantogan, ago Sukaniyan na so langowan taman na ga-os Iyan, ago da a kapa-ar ago da a bhagur arowar ko kapa-ar ago bhagur o Allah, ago da a puzimba-an a thitho arowar ko Allah, ago da a puzimba-an ami arowar Rukaniyan, a khiruk ko limo ago khiruk ko kalbihan a tarotop, ago khiruk ko Bantogan a lubi a Mapiya, ago da a puzimba-an a thitho arowar ko Allah sa bobonayonun ami ron so manga okitokit ko kaoyagoyag sa dapiyapun di kha so-at so manga kapir.",
+   "line": 390,
+   "arLine": 389
+  },
+  {
+   "key": "65102",
+   "text": "Da a puzimba-an a thitho arowar ko Allah a Isa-isa a da a sakotowa Iyan, a khiruk ko Kadato, ago khiruk ko Bantogan, ago Sukaniyan na so langowan taman na ga-os Iyan, ya Allah, da a pha karun ko nganin san a inipamumugayingka, ago da a phakabugay ko nganin san a dingka imbugay, ago di phakanggay a gona ko kawasa so kakawasa-an iyan, ka aya mata-an a phakanggay ron a gona na so siyapkaon agoso miyanggalbuk iyan a mapiya ka si-i Ruka pho-on (ya Allah) so ontong agoso kakawasa-an.",
+   "line": 387,
+   "arLine": 386
+  },
+  {
+   "key": "65461",
+   "text": "Ya Allah, mata-an a sakun na thitho dun a miyalalim akun a ginawako sa madakul, ago da a phakarila ko manga dosa arowar Ruka na rila-i akongka sa rila a pho-on Ruka, ago kalimo-on akongka, ka mata-an a Suka i Pupuririla a Masalinggagaon.",
+   "line": 354,
+   "arLine": 353
+  },
+  {
+   "key": "65511",
+   "text": "Miyada so kawaw ago kiyatungawan so manga ogat, ago miyatangkud so balas o bugay so Allah.",
+   "line": 1002,
+   "arLine": 1001
+  }
+ ]
+}

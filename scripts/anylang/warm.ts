@@ -1,6 +1,6 @@
 // The language packs' one-time warm-up, its driver (add-on 0072-add210 §1, decision 143 (1) and (3); the work itself is
 // worker/src/anylang/warm.ts). It asks POST /api/admin/anylang-warm one unit at a time, in three phases over the listed
-// world languages (shared/world-langs.ts LISTED_WORLD, the list's order), in the order of spending of add-on 0072-add211 §2:
+// world languages (shared/world-langs.ts PAID_WORLD, the list's order, without the 16 of add-on 0072-add216 §1), in the order of spending of add-on 0072-add211 §2:
 //   ui       phase 1: every language's interface first (the $19 Talal planned), part by part;
 //   content  phase 2: then the short content (the salaf sayings, the names' short meanings, the lessons, the adhkar's notes);
 //   seal     then each language's pack, which the app downloads (GET /api/anylang/pack).
@@ -31,7 +31,7 @@ import cfg from '../../worker/src/config/anylang.json'
 import { withSlots } from '../../worker/src/anylang/content'
 import { richMasked, salafArabic, SHORT_ITEMS } from '../../worker/src/anylang/pack'
 import { UI_PARTS } from '../../worker/src/anylang/ui'
-import { LISTED_WORLD } from '../../shared/world-langs'
+import { PAID_WORLD } from '../../shared/world-langs'
 import est from './cost-estimate.json'
 import measured from './cost-measured.json'
 
@@ -43,8 +43,8 @@ const PHASES = ['ui', 'content', 'seal'] as const
 type Phase = (typeof PHASES)[number]
 
 const langsArg = arg('--langs', 'all')!
-const LANGS = langsArg === 'all' ? LISTED_WORLD.map((l) => l.code) : langsArg.split(',').map((s) => s.trim())
-for (const c of LANGS) if (!LISTED_WORLD.some((l) => l.code === c)) throw new Error(`${c}: not a listed world language`)
+const LANGS = langsArg === 'all' ? PAID_WORLD.map((l) => l.code) : langsArg.split(',').map((s) => s.trim())
+for (const c of LANGS) if (!PAID_WORLD.some((l) => l.code === c)) throw new Error(`${c}: not a listed world language of the layer's paid work (an English-interface one has none)`)
 const phaseArg = arg('--phase', 'all')!
 const RUN_PHASES: Phase[] = phaseArg === 'all' ? [...PHASES] : [phaseArg as Phase]
 if (!RUN_PHASES.every((p) => PHASES.includes(p))) throw new Error(`--phase: all, ui, content or seal`)
@@ -89,7 +89,7 @@ export function estimate(langs: readonly string[]) {
   let uiUsd = 0
   let contentUsd = 0
   for (const code of langs) {
-    const latin = LISTED_WORLD.find((l) => l.code === code)?.script === 'Latn'
+    const latin = PAID_WORLD.find((l) => l.code === code)?.script === 'Latn'
     uiUsd += latin ? ui.latin : (ui.khmer + ui.ethiopic) / 2
     contentUsd += contentLang(latin ? 'wo' : 'km')
   }

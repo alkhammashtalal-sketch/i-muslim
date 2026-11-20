@@ -31,7 +31,10 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 const P = path.join(ROOT, 'data/processed')
 const RAW = path.join(ROOT, 'data/raw/hadeethenc')
 const read = (f) => (fs.existsSync(path.join(P, f)) ? fs.readFileSync(path.join(P, f), 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [])
-const rows = [...read('hadith.jsonl'), ...read('hadith_weak.jsonl')]
+// Add-on 0072-add216 §1: the six languages of ADD216 (scripts/ingest/lib/hadeethenc-langs.mjs) are built into files of
+// their own (hadeethenc-build.mjs --add216) and read here with the rest; their rows go to next by
+//   node scripts/index/load-hadith.mjs --langs ak,ln,mos,om,rn,yao --out hadith-langs-add216.sql
+const rows = [...read('hadith.jsonl'), ...read('hadith_weak.jsonl'), ...read('hadith-add216.jsonl'), ...read('hadith_weak-add216.jsonl')]
 // --langs fa,ps,…: only those languages' rows, to data/processed/hadith-langs.sql (their quizzes computed as always,
 // from every row); hadith.sql, hadith-day.sql, hadith-quiz.sql and hadith-day.json are left as they are.
 const argv = process.argv.slice(2)

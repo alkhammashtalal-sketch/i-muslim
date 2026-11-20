@@ -27,7 +27,7 @@ import served from '../../../data/served-langs.json'
 import type { Env } from '../index'
 import { meaningLang } from '../meaning'
 import { meaningExcluded } from '../../../shared/meaning-exclusions'
-import { isWorldLang, supportOf, worldLang } from '../../../shared/world-langs'
+import { isPaidWorldLang, supportOf, worldLang } from '../../../shared/world-langs'
 import { worldEnglish } from '../../../shared/world-names'
 import { carriesAyah } from './content'
 import { glossaryFor, translateReviewed } from './method2'
@@ -188,7 +188,7 @@ export async function handleRich(request: Request, env: Env, url: URL, read: Rea
   const body = (await request.json().catch(() => null)) as { id?: unknown; lang?: unknown; support?: unknown } | null
   const id = typeof body?.id === 'string' ? body.id : ''
   const lang = typeof body?.lang === 'string' ? body.lang : ''
-  if (!ID[kind].test(id) || !isWorldLang(lang)) return json({ error: 'bad_input' }, 400)
+  if (!ID[kind].test(id) || !isPaidWorldLang(lang)) return json({ error: 'bad_input' }, 400)
   const support = typeof body?.support === 'string' && SUPPORT.has(body.support) ? body.support : supportOf(lang)
   const head = { kind, id, lang, support }
   const src = richSource(kind, id)

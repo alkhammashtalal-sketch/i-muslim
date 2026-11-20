@@ -60,7 +60,9 @@ export const quizLang = (contentLang: string) => contentLang
 /** The stored questions of the row in that language (one read by primary key). Nothing about an answer is sent. */
 export const getQuiz = (id: string, lang: string) =>
   once(`q:${id}:${lang}`, () => getJson<HadithQuiz>(api(`/api/hadith/${encodeURIComponent(id)}/quiz?lang=${lang}`)).then((r) => r.questions ?? []))
-export const getToday = (lang: string) => once(`t:${lang}`, () => getJson<{ day: string; hadith: HadithPair | null }>(api(`/api/today?lang=${lang}`)))
+/** `pos`: the day's hadith's place in its own set, «N من M2» (add-on 0072-add217 §2); absent from a server before it. */
+export type DayPos = { n: number; m: number }
+export const getToday = (lang: string) => once(`t:${lang}`, () => getJson<{ day: string; hadith: HadithPair | null; pos?: DayPos }>(api(`/api/today?lang=${lang}`)))
 /** The day's hadith when this visit already asked for it (the home page's «حديث اليوم»), with no request of its own. */
 export const knownToday = (lang: string) => memo.get(`t:${lang}`) as ReturnType<typeof getToday> | undefined
 /** «سبب النزول» under an ayah (reply 0036 §أ; worker/src/asbab.ts): the hadiths in their order, read by key. */
