@@ -18193,6 +18193,590 @@
    "reviewer": null
   },
   {
+   "id": "quran:9:20",
+   "ar": "الذين آمنوا بالله وتركوا دار الكفر قاصدين دار الإسلام، وبذلوا أموالهم وأنفسهم في الجهاد لإعلاء كلمة الله، هؤلاء أعظم درجه عند الله، وأولئك هم الفائزون برضوانه.",
+   "sentences": [
+    "Os que creram em Allah e deixaram a terra da descrença, dirigindo-se à terra do Islam, e gastaram os seus bens e as suas pessoas na luta para exaltar a palavra de Allah, estes têm “escalões mais elevados junto de Allah. E esses são os triunfadores” [9:20, tradução do significado, Nasr] com a Sua satisfação."
+   ],
+   "text": "Os que creram em Allah e deixaram a terra da descrença, dirigindo-se à terra do Islam, e gastaram os seus bens e as suas pessoas na luta para exaltar a palavra de Allah, estes têm “escalões mais elevados junto de Allah. E esses são os triunfadores” [9:20, tradução do significado, Nasr] com a Sua satisfação.",
+   "backSentences": [
+    "Those who believed in Allah and left the land of disbelief, heading to the land of Islam, and spent their wealth and themselves in fighting to exalt the word of Allah, these have \"higher ranks with Allah. And those are the triumphant\" with His pleasure."
+   ],
+   "backTranslation": "Those who believed in Allah and left the land of disbelief, heading to the land of Islam, and spent their wealth and themselves in fighting to exalt the word of Allah, these have \"higher ranks with Allah. And those are the triumphant\" with His pleasure.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:20",
+     "sura": 9,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "escalões mais elevados junto de Allah. E esses são os triunfadores",
+     "ar": "أَعْظَمُ دَرَجَةً عِندَ اللَّهِ ۚ وَأُولَٰئِكَ هُمُ الْفَائِزُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:21",
+   "ar": "إن هؤلاء المؤمنين المهاجرين لهم البشرى من ربهم بالرحمة الواسعة والرضوان الذي لا سخط بعده، ومصيرهم إلى جنات الخلد والنعيم الدائم.",
+   "sentences": [
+    "Por certo, estes crentes emigrantes têm a boa nova do seu Senhor, de misericórdia ampla e de satisfação depois da qual não há ira, e o seu destino são os Paraísos da eternidade e do deleite permanente."
+   ],
+   "text": "Por certo, estes crentes emigrantes têm a boa nova do seu Senhor, de misericórdia ampla e de satisfação depois da qual não há ira, e o seu destino são os Paraísos da eternidade e do deleite permanente.",
+   "backSentences": [
+    "Indeed, these emigrant believers have the glad tidings from their Lord, of vast mercy and of pleasure after which there is no wrath, and their destiny is the Gardens of eternity and of permanent bliss."
+   ],
+   "backTranslation": "Indeed, these emigrant believers have the glad tidings from their Lord, of vast mercy and of pleasure after which there is no wrath, and their destiny is the Gardens of eternity and of permanent bliss.",
+   "glossaryTerms": [
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:22",
+   "ar": "ماكثين في تلك الجنان لا نهاية لإقامتهم وتنعمهم، وذلك ثواب ما قدَّموه من الطاعات والعمل الصالح في حياتهم الدنيا. إن الله تعالى عنده أجر عظيم لمن آمن وعمل صالحا بامتثال أوامره واجتناب نواهيه.",
+   "sentences": [
+    "Permanecendo nesses Paraísos, sem fim para a sua estadia e o seu deleite, e isso é a recompensa do que apresentaram de obediências e boa ação na sua vida mundana.",
+    "Por certo, junto de Allah, o Altíssimo, há uma grande recompensa para quem creu e praticou o bem cumprindo as Suas ordens e evitando as Suas proibições."
+   ],
+   "text": "Permanecendo nesses Paraísos, sem fim para a sua estadia e o seu deleite, e isso é a recompensa do que apresentaram de obediências e boa ação na sua vida mundana. Por certo, junto de Allah, o Altíssimo, há uma grande recompensa para quem creu e praticou o bem cumprindo as Suas ordens e evitando as Suas proibições.",
+   "backSentences": [
+    "Remaining in those Gardens, with no end to their stay and their bliss, and that is the reward for what they presented of obedience and righteous deeds in their worldly life.",
+    "Indeed, with Allah, the Most High, there is a great reward for whoever believed and did good, by carrying out His commands and avoiding His prohibitions."
+   ],
+   "backTranslation": "Remaining in those Gardens, with no end to their stay and their bliss, and that is the reward for what they presented of obedience and righteous deeds in their worldly life. Indeed, with Allah, the Most High, there is a great reward for whoever believed and did good, by carrying out His commands and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:23",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه لا تتخذوا أقرباءكم -من الآباء والإخوان وغيرهم- أولياء، تفشون إليهم أسرار المسلمين، وتستشيرونهم في أموركم، ما داموا على الكفر معادين للإسلام. ومن يتخذهم أولياء ويُلْقِ إليهم المودة فقد عصى الله تعالى، وظلم نفسه ظلمًا عظيمًا.",
+   "sentences": [
+    "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, não tomeis os vossos parentes – dos pais, dos irmãos e outros – por aliados, divulgando-lhes os segredos dos muçulmanos e consultando-os nos vossos assuntos, enquanto persistirem na descrença, hostis ao Islam.",
+    "E quem os toma por aliados e lhes lança afeto, terá desobedecido a Allah, o Altíssimo, e terá sido injusto consigo mesmo com uma grande injustiça."
+   ],
+   "text": "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, não tomeis os vossos parentes – dos pais, dos irmãos e outros – por aliados, divulgando-lhes os segredos dos muçulmanos e consultando-os nos vossos assuntos, enquanto persistirem na descrença, hostis ao Islam. E quem os toma por aliados e lhes lança afeto, terá desobedecido a Allah, o Altíssimo, e terá sido injusto consigo mesmo com uma grande injustiça.",
+   "backSentences": [
+    "O you who believed in Allah and His Messenger and acted by His law, do not take your relatives - of fathers, brothers and others - as allies, disclosing to them the secrets of the Muslims and consulting them in your affairs, as long as they persist in disbelief, hostile to Islam.",
+    "And whoever takes them as allies and throws affection to them has disobeyed Allah, the Most High, and has wronged himself with a great wrong."
+   ],
+   "backTranslation": "O you who believed in Allah and His Messenger and acted by His law, do not take your relatives - of fathers, brothers and others - as allies, disclosing to them the secrets of the Muslims and consulting them in your affairs, as long as they persist in disbelief, hostile to Islam. And whoever takes them as allies and throws affection to them has disobeyed Allah, the Most High, and has wronged himself with a great wrong.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:24",
+   "ar": "قل -يا أيها الرسول- للمؤمنين: إن فَضَّلتم الآباء والأبناء والإخوان والزوجات والقرابات والأموال التي جمعتموها والتجارة التي تخافون عدم رواجها والبيوت الفارهة التي أقمتم فيها، إن فَضَّلتم ذلك على حب الله ورسوله والجهاد في سبيله فانتظروا عقاب الله ونكاله بكم. والله لا يوفق الخارجين عن طاعته.",
+   "sentences": [
+    "Dize – ó Mensageiro – aos crentes: se preferis os pais, os filhos, os irmãos, as esposas, os parentes, os bens que juntastes, o comércio cuja falta de circulação temeis e as casas luxuosas em que habitais, se preferis isso ao amor de Allah e do Seu Mensageiro e à luta no Seu caminho, esperai o castigo de Allah e a Sua punição exemplar sobre vós.",
+    "E Allah não conduz ao êxito os que saem da Sua obediência."
+   ],
+   "text": "Dize – ó Mensageiro – aos crentes: se preferis os pais, os filhos, os irmãos, as esposas, os parentes, os bens que juntastes, o comércio cuja falta de circulação temeis e as casas luxuosas em que habitais, se preferis isso ao amor de Allah e do Seu Mensageiro e à luta no Seu caminho, esperai o castigo de Allah e a Sua punição exemplar sobre vós. E Allah não conduz ao êxito os que saem da Sua obediência.",
+   "backSentences": [
+    "Say - O Messenger - to the believers: if you prefer fathers, sons, brothers, wives, relatives, the wealth you gathered, the trade whose lack of circulation you fear and the luxurious houses in which you dwell, if you prefer that to the love of Allah and His Messenger and fighting in His cause, wait for the punishment of Allah and His exemplary penalty upon you.",
+    "And Allah does not grant success to those who depart from His obedience."
+   ],
+   "backTranslation": "Say - O Messenger - to the believers: if you prefer fathers, sons, brothers, wives, relatives, the wealth you gathered, the trade whose lack of circulation you fear and the luxurious houses in which you dwell, if you prefer that to the love of Allah and His Messenger and fighting in His cause, wait for the punishment of Allah and His exemplary penalty upon you. And Allah does not grant success to those who depart from His obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:26",
+   "ar": "ثم أنزل الله الطمأنينة على رسوله وعلى المؤمنين فثبتوا، وأمدَّهم بجنود من الملائكة لم يروها، فنصرهم على عدوهم، وعذَّب الذين كفروا. وتلك عقوبة الله للصادِّين عن دينه، المكذِّبين لرسوله.",
+   "sentences": [
+    "Depois Allah fez descer a tranquilidade sobre o Seu Mensageiro e sobre os crentes, e eles mantiveram-se firmes, e reforçou-os com exércitos de anjos que não viram, e socorreu-os contra o seu inimigo, e castigou os que descreram.",
+    "E esse é o castigo de Allah para os que afastam da Sua religião, os que desmentem o Seu Mensageiro."
+   ],
+   "text": "Depois Allah fez descer a tranquilidade sobre o Seu Mensageiro e sobre os crentes, e eles mantiveram-se firmes, e reforçou-os com exércitos de anjos que não viram, e socorreu-os contra o seu inimigo, e castigou os que descreram. E esse é o castigo de Allah para os que afastam da Sua religião, os que desmentem o Seu Mensageiro.",
+   "backSentences": [
+    "Then Allah sent down tranquillity upon His Messenger and upon the believers, and they stood firm, and reinforced them with armies of angels they did not see, and supported them against their enemy, and punished those who disbelieved.",
+    "And that is the punishment of Allah for those who turn away from His religion, who deny His Messenger."
+   ],
+   "backTranslation": "Then Allah sent down tranquillity upon His Messenger and upon the believers, and they stood firm, and reinforced them with armies of angels they did not see, and supported them against their enemy, and punished those who disbelieved. And that is the punishment of Allah for those who turn away from His religion, who deny His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:27",
+   "ar": "ومن رجع عن كفره بعد ذلك ودخل الإسلام فإن الله يقبل توبة مَن يشاء منهم، فيغفر ذنبه. والله غفور رحيم.",
+   "sentences": [
+    "E quem voltar da sua descrença depois disso e entrar no Islam, Allah aceita o arrependimento de quem Ele quer dentre eles, e perdoa-lhe o pecado.",
+    "E Allah é Perdoador, Misericordiador."
+   ],
+   "text": "E quem voltar da sua descrença depois disso e entrar no Islam, Allah aceita o arrependimento de quem Ele quer dentre eles, e perdoa-lhe o pecado. E Allah é Perdoador, Misericordiador.",
+   "backSentences": [
+    "And whoever returns from his disbelief after that and enters Islam, Allah accepts the repentance of whom He wills among them, and forgives his sin.",
+    "And Allah is Forgiving, Merciful."
+   ],
+   "backTranslation": "And whoever returns from his disbelief after that and enters Islam, Allah accepts the repentance of whom He wills among them, and forgives his sin. And Allah is Forgiving, Merciful.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.islam",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:31",
+   "ar": "اتخذ اليهودُ والنصارى العلماءَ والعُبَّادَ أربابًا يُشَرِّعون لهم الأحكام، فيلتزمون بها ويتركون شرائع الله، واتخذوا المسيح عيسى ابن مريم إلهًا فعبدوه، وقد أمرهم الله بعبادته وحده دون غيره، فهو الإله الحق لا إله إلا هو. تنزَّه وتقدَّس عما يفتريه أهل الشرك والضلال.",
+   "sentences": [
+    "Tomaram os judeus e os cristãos os sábios e os devotos por senhores, que legislam para eles os preceitos, e eles os seguem e abandonam as leis de Allah, e tomaram o Messias Jesus, filho de Maria, por deus e adoraram-no, quando Allah lhes ordenou a Sua adoração somente e de nenhum outro, pois Ele é o Deus verdadeiro, não há deus senão Ele.",
+    "Ele está acima e é santificado do que forjam os adeptos da idolatria e do extravio."
+   ],
+   "text": "Tomaram os judeus e os cristãos os sábios e os devotos por senhores, que legislam para eles os preceitos, e eles os seguem e abandonam as leis de Allah, e tomaram o Messias Jesus, filho de Maria, por deus e adoraram-no, quando Allah lhes ordenou a Sua adoração somente e de nenhum outro, pois Ele é o Deus verdadeiro, não há deus senão Ele. Ele está acima e é santificado do que forjam os adeptos da idolatria e do extravio.",
+   "backSentences": [
+    "The Jews and the Christians took the scholars and the devout as lords, who legislate rulings for them, and they follow them and abandon the laws of Allah, and they took the Messiah Jesus, son of Mary, as a god and worshipped him, when Allah had ordered them to worship Him alone and no other, for He is the true God, there is no god but Him.",
+    "He is above and sanctified from what the people of idolatry and error fabricate."
+   ],
+   "backTranslation": "The Jews and the Christians took the scholars and the devout as lords, who legislate rulings for them, and they follow them and abandon the laws of Allah, and they took the Messiah Jesus, son of Mary, as a god and worshipped him, when Allah had ordered them to worship Him alone and no other, for He is the true God, there is no god but Him. He is above and sanctified from what the people of idolatry and error fabricate.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:33",
+   "ar": "هو الذي أرسل رسوله محمدًا صلى الله عليه وسلم بالقرآن ودين الإسلام؛ ليعليه على الأديان كلها، ولو كره المشركون دين الحق -الإسلام- وظهوره على الأديان.",
+   "sentences": [
+    "Ele é Quem enviou o Seu Mensageiro Muhammad ﷺ com o Alcorão e a religião do Islam;",
+    "para a fazer prevalecer sobre todas as religiões, ainda que os idólatras odeiem a religião da verdade – o Islam – e a sua prevalência sobre as religiões."
+   ],
+   "text": "Ele é Quem enviou o Seu Mensageiro Muhammad ﷺ com o Alcorão e a religião do Islam; para a fazer prevalecer sobre todas as religiões, ainda que os idólatras odeiem a religião da verdade – o Islam – e a sua prevalência sobre as religiões.",
+   "backSentences": [
+    "He is the One who sent His Messenger Muhammad ﷺ with the Quran and the religion of Islam;",
+    "to make it prevail over all religions, even if the idolaters hate the religion of truth - Islam - and its prevailing over the religions."
+   ],
+   "backTranslation": "He is the One who sent His Messenger Muhammad ﷺ with the Quran and the religion of Islam; to make it prevail over all religions, even if the idolaters hate the religion of truth - Islam - and its prevailing over the religions.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.mushrikun",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:34",
+   "ar": "يا أيها الذين صَدَّقوا الله ورسوله وعملوا بشرعه، إن كثيرًا من علماء أهل الكتاب وعُبَّادهم ليأخذون أموال الناس بغير حق كالرشوة وغيرها، ويمنعون الناس من الدخول في الإسلام، ويصدون عن سبيل الله. والذين يمسكون الأموال، ولا يؤدون زكاتها، ولا يُخْرجون منها الحقوق الواجبة، فبشِّرهم بعذاب موجع.",
+   "sentences": [
+    "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, por certo, muitos dos sábios das gentes do Livro e dos seus devotos tomam os bens das pessoas sem direito, como o suborno e outros, e impedem as pessoas de entrar no Islam, e afastam do caminho de Allah.",
+    "E os que retêm os bens e não pagam o seu zakat e não deles tiram os direitos obrigatórios, anuncia-lhes um castigo doloroso."
+   ],
+   "text": "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, por certo, muitos dos sábios das gentes do Livro e dos seus devotos tomam os bens das pessoas sem direito, como o suborno e outros, e impedem as pessoas de entrar no Islam, e afastam do caminho de Allah. E os que retêm os bens e não pagam o seu zakat e não deles tiram os direitos obrigatórios, anuncia-lhes um castigo doloroso.",
+   "backSentences": [
+    "O you who believed in Allah and His Messenger and acted by His law, indeed, many of the scholars of the People of the Book and their devout take people's wealth without right, such as bribery and other, and prevent people from entering Islam, and turn away from the path of Allah.",
+    "And those who hold back wealth and do not pay its zakat and do not take out of it the obligatory rights, give them tidings of a painful punishment."
+   ],
+   "backTranslation": "O you who believed in Allah and His Messenger and acted by His law, indeed, many of the scholars of the People of the Book and their devout take people's wealth without right, such as bribery and other, and prevent people from entering Islam, and turn away from the path of Allah. And those who hold back wealth and do not pay its zakat and do not take out of it the obligatory rights, give them tidings of a painful punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:35",
+   "ar": "يوم القيامة توضع قطع الذهب والفضة في النار، فإذا اشتدت حرارتها أُحرقت بها جباه أصحابها وجنوبهم وظهورهم. وقيل لهم توبيخًا: هذا مالكم الذي أمسكتموه ومنعتم منه حقوق الله، فذوقوا العذاب الموجع؛ بسبب كنزكم وإمساككم.",
+   "sentences": [
+    "No Dia da Ressurreição, os pedaços de ouro e prata serão postos no fogo, e quando o seu calor se intensificar, queimar-se-ão com eles as testas dos seus donos, os seus flancos e as suas costas.",
+    "E dir-se-lhes-á, em censura: este é o vosso dinheiro que retivestes e de que impedistes os direitos de Allah, então provai o castigo doloroso;",
+    "por causa do vosso entesouramento e da vossa retenção."
+   ],
+   "text": "No Dia da Ressurreição, os pedaços de ouro e prata serão postos no fogo, e quando o seu calor se intensificar, queimar-se-ão com eles as testas dos seus donos, os seus flancos e as suas costas. E dir-se-lhes-á, em censura: este é o vosso dinheiro que retivestes e de que impedistes os direitos de Allah, então provai o castigo doloroso; por causa do vosso entesouramento e da vossa retenção.",
+   "backSentences": [
+    "On the Day of Resurrection the pieces of gold and silver will be put in the fire, and when its heat intensifies, the foreheads of their owners, their sides and their backs will be burned with them.",
+    "And it will be said to them, in rebuke: this is your money that you held back and from which you prevented the rights of Allah, so taste the painful punishment;",
+    "because of your hoarding and your withholding."
+   ],
+   "backTranslation": "On the Day of Resurrection the pieces of gold and silver will be put in the fire, and when its heat intensifies, the foreheads of their owners, their sides and their backs will be burned with them. And it will be said to them, in rebuke: this is your money that you held back and from which you prevented the rights of Allah, so taste the painful punishment; because of your hoarding and your withholding.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:39",
+   "ar": "إن لا تنفروا أيها المؤمنون إلى قتال عدوكم ينزلِ الله عقوبته بكم، ويأت بقوم آخرين ينفرون إذ ا استُنْفروا، ويطيعون الله ورسوله، ولن تضروا الله شيئًا بتولِّيكم عن الجهاد، فهو الغني عنكم وأنتم الفقراء إليه. وما يريده الله يكون لا محالة. والله على كل شيء قدير من نصر دينه ونبيه دونكم.",
+   "sentences": [
+    "Se não sairdes – ó crentes – para combater o vosso inimigo, Allah fará cair o Seu castigo sobre vós, e trará outros povos que saem quando são convocados e obedecem a Allah e ao Seu Mensageiro, e não prejudicareis Allah em nada ao vos desviardes da luta, pois Ele é Bastante a Si mesmo, independente de vós, e vós sois os necessitados Dele.",
+    "E o que Allah quer acontece, sem dúvida.",
+    "E Allah é Onipotente sobre todas as coisas, de dar vitória à Sua religião e ao Seu Profeta sem vós."
+   ],
+   "text": "Se não sairdes – ó crentes – para combater o vosso inimigo, Allah fará cair o Seu castigo sobre vós, e trará outros povos que saem quando são convocados e obedecem a Allah e ao Seu Mensageiro, e não prejudicareis Allah em nada ao vos desviardes da luta, pois Ele é Bastante a Si mesmo, independente de vós, e vós sois os necessitados Dele. E o que Allah quer acontece, sem dúvida. E Allah é Onipotente sobre todas as coisas, de dar vitória à Sua religião e ao Seu Profeta sem vós.",
+   "backSentences": [
+    "If you do not go out - O believers - to fight your enemy, Allah will bring His punishment down upon you, and will bring other peoples who go out when called out and obey Allah and His Messenger, and you will not harm Allah in anything by turning away from fighting, for He is Self-Sufficient, independent of you, and you are the ones in need of Him.",
+    "And what Allah wills happens, without doubt.",
+    "And Allah is Omnipotent over all things, including giving victory to His religion and His Prophet without you."
+   ],
+   "backTranslation": "If you do not go out - O believers - to fight your enemy, Allah will bring His punishment down upon you, and will bring other peoples who go out when called out and obey Allah and His Messenger, and you will not harm Allah in anything by turning away from fighting, for He is Self-Sufficient, independent of you, and you are the ones in need of Him. And what Allah wills happens, without doubt. And Allah is Omnipotent over all things, including giving victory to His religion and His Prophet without you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:41",
+   "ar": "اخرجوا -أيها المؤمنون- للجهاد في سبيل الله شبابًا وشيوخًا في العسر واليسر، على أي حال كنتم، وأنفقوا أموالكم في سبيل الله، وقاتلوا بأيديكم لإعلاء كلمة الله، ذلك الخروج والبذل خير لكم في حالكم ومآلكم فافعلوا ذلك وانفروا واستجيبوا لله ورسوله.",
+   "sentences": [
+    "Saí – ó crentes – para a luta no caminho de Allah, jovens e anciãos, na dificuldade e na facilidade, em qualquer condição que estejais, e gastai os vossos bens no caminho de Allah, e combatei com as vossas mãos para exaltar a palavra de Allah; essa saída e esse dispêndio são melhores para vós na vossa condição presente e no vosso destino, então fazei-o, saí e respondei a Allah e ao Seu Mensageiro."
+   ],
+   "text": "Saí – ó crentes – para a luta no caminho de Allah, jovens e anciãos, na dificuldade e na facilidade, em qualquer condição que estejais, e gastai os vossos bens no caminho de Allah, e combatei com as vossas mãos para exaltar a palavra de Allah; essa saída e esse dispêndio são melhores para vós na vossa condição presente e no vosso destino, então fazei-o, saí e respondei a Allah e ao Seu Mensageiro.",
+   "backSentences": [
+    "Go out - O believers - for fighting in the cause of Allah, young and old, in hardship and ease, in whatever condition you are, and spend your wealth in the cause of Allah, and fight with your hands to exalt the word of Allah; that going out and spending is better for you in your present condition and your destiny, so do it, go out and respond to Allah and His Messenger."
+   ],
+   "backTranslation": "Go out - O believers - for fighting in the cause of Allah, young and old, in hardship and ease, in whatever condition you are, and spend your wealth in the cause of Allah, and fight with your hands to exalt the word of Allah; that going out and spending is better for you in your present condition and your destiny, so do it, go out and respond to Allah and His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:42",
+   "ar": "وبَّخ الله جلَّ جلاله جماعة من المنافقين استأذنوا رسول الله صلى الله عليه وسلم في التخلف عن غزوة (تبوك) مبينًا أنه لو كان خروجهم إلى غنيمة قريبة سهلة المنال لاتبعوك، ولكن لما دعوا إلى قتال الروم في أطراف بلاد (الشام) في وقت الحر تخاذلوا، وتخلفوا، وسيعتذرون لتخلفهم عن الخروج حالفين بأنهم لا يستطيعون ذلك، يهلكون أنفسهم بالكذب والنفاق، والله يعلم إنهم لكاذبون فيما يبدون لك من الأعذار.",
+   "sentences": [
+    "Allah, glorificado e exaltado seja, censurou um grupo dos hipócritas que pediram permissão ao Mensageiro de Allah ﷺ para ficarem para trás da expedição de Tabuk, esclarecendo que, se a sua saída fosse para um despojo próximo e de fácil alcance, ter-te-iam seguido, mas quando foram chamados a combater os romanos nos confins do país de Ash-Sham no tempo do calor, desanimaram e ficaram para trás, e desculpar-se-ão da sua ausência da saída, jurando que não podiam fazê-lo, aniquilando-se a si mesmos com a mentira e a hipocrisia, e Allah sabe que são mentirosos no que te mostram de desculpas."
+   ],
+   "text": "Allah, glorificado e exaltado seja, censurou um grupo dos hipócritas que pediram permissão ao Mensageiro de Allah ﷺ para ficarem para trás da expedição de Tabuk, esclarecendo que, se a sua saída fosse para um despojo próximo e de fácil alcance, ter-te-iam seguido, mas quando foram chamados a combater os romanos nos confins do país de Ash-Sham no tempo do calor, desanimaram e ficaram para trás, e desculpar-se-ão da sua ausência da saída, jurando que não podiam fazê-lo, aniquilando-se a si mesmos com a mentira e a hipocrisia, e Allah sabe que são mentirosos no que te mostram de desculpas.",
+   "backSentences": [
+    "Allah, glorified and exalted be He, rebuked a group of the hypocrites who asked permission of the Messenger of Allah ﷺ to stay behind from the expedition of Tabuk, making clear that if their going out were for a near booty easy to obtain, they would have followed you, but when they were called to fight the Romans on the edges of the land of Ash-Sham in the time of heat, they lost heart and stayed behind, and they will excuse their staying behind from going out, swearing that they could not do it, destroying themselves with lying and hypocrisy, and Allah knows that they are liars in what they show you of excuses."
+   ],
+   "backTranslation": "Allah, glorified and exalted be He, rebuked a group of the hypocrites who asked permission of the Messenger of Allah ﷺ to stay behind from the expedition of Tabuk, making clear that if their going out were for a near booty easy to obtain, they would have followed you, but when they were called to fight the Romans on the edges of the land of Ash-Sham in the time of heat, they lost heart and stayed behind, and they will excuse their staying behind from going out, swearing that they could not do it, destroying themselves with lying and hypocrisy, and Allah knows that they are liars in what they show you of excuses.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:44",
+   "ar": "ليس من شأن المؤمنين بالله ورسوله واليوم الآخر أن يستأذنوك -أيها النبي- في التخلف عن الجهاد في سبيل الله بالنفس والمال، وإنما هذا من شأن المنافقين. والله عليم بمن خافه فاتقاه بأداء فرائضه واجتناب نواهيه.",
+   "sentences": [
+    "Não é próprio dos crentes em Allah, no Seu Mensageiro e no Último Dia pedirem-te licença – ó Profeta – para ficarem para trás da luta no caminho de Allah com as suas pessoas e bens, e isso é antes próprio dos hipócritas.",
+    "E Allah é Onisciente de quem O temeu e foi temente a Ele cumprindo as Suas obrigações e evitando as Suas proibições."
+   ],
+   "text": "Não é próprio dos crentes em Allah, no Seu Mensageiro e no Último Dia pedirem-te licença – ó Profeta – para ficarem para trás da luta no caminho de Allah com as suas pessoas e bens, e isso é antes próprio dos hipócritas. E Allah é Onisciente de quem O temeu e foi temente a Ele cumprindo as Suas obrigações e evitando as Suas proibições.",
+   "backSentences": [
+    "It is not the way of those who believe in Allah, His Messenger and the Last Day to ask your leave - O Prophet - to stay behind from fighting in the cause of Allah with their persons and wealth, and this is rather the way of the hypocrites.",
+    "And Allah is All-Knowing of whoever feared Him and was God-fearing toward Him by fulfilling His obligations and avoiding His prohibitions."
+   ],
+   "backTranslation": "It is not the way of those who believe in Allah, His Messenger and the Last Day to ask your leave - O Prophet - to stay behind from fighting in the cause of Allah with their persons and wealth, and this is rather the way of the hypocrites. And Allah is All-Knowing of whoever feared Him and was God-fearing toward Him by fulfilling His obligations and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:45",
+   "ar": "إنما يطلب الإذن للتخلف عن الجهاد الذين لا يصدِّقون بالله ولا باليوم الآخر، ولا يعملون صالحًا، وشكَّتْ قلوبهم في صحة ما جئت به -أيها النبي- من الإسلام وشرائعه، فهم في شكهم يتحيَّرون.",
+   "sentences": [
+    "Apenas pedem licença para ficar para trás da luta os que não acreditam em Allah nem no Último Dia, nem praticam o bem, e cujos corações duvidaram da validade do que trouxeste – ó Profeta – do Islam e das suas leis, e estão na sua dúvida perplexos."
+   ],
+   "text": "Apenas pedem licença para ficar para trás da luta os que não acreditam em Allah nem no Último Dia, nem praticam o bem, e cujos corações duvidaram da validade do que trouxeste – ó Profeta – do Islam e das suas leis, e estão na sua dúvida perplexos.",
+   "backSentences": [
+    "Only those ask leave to stay behind from fighting who do not believe in Allah nor in the Last Day, and do no good, and whose hearts doubted the validity of what you brought - O Prophet - of Islam and its laws, and are bewildered in their doubt."
+   ],
+   "backTranslation": "Only those ask leave to stay behind from fighting who do not believe in Allah nor in the Last Day, and do no good, and whose hearts doubted the validity of what you brought - O Prophet - of Islam and its laws, and are bewildered in their doubt.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:46",
+   "ar": "ولو أراد المنافقون الخروج معك -أيها النبي- إلى الجهاد لتأهَّبوا له بالزاد والراحلة، ولكن الله كره خروجهم فثَقُلَ عليهم الخروج قضاء وقدرًا، وإن كان أمرهم به شرعا، وقيل لهم: تخلفوا مع القاعدين من المرضى والضعفاء والنساء والصبيان.",
+   "sentences": [
+    "E se os hipócritas tivessem querido sair contigo – ó Profeta – para a luta, ter-se-iam preparado para ela com provisões e montaria, mas Allah odiou a sua saída, de modo que a saída lhes pesou por decreto e destino, ainda que ordenada a eles pela lei; e foi-lhes dito: ficai com os que ficam, dos doentes, dos fracos, das mulheres e das crianças."
+   ],
+   "text": "E se os hipócritas tivessem querido sair contigo – ó Profeta – para a luta, ter-se-iam preparado para ela com provisões e montaria, mas Allah odiou a sua saída, de modo que a saída lhes pesou por decreto e destino, ainda que ordenada a eles pela lei; e foi-lhes dito: ficai com os que ficam, dos doentes, dos fracos, das mulheres e das crianças.",
+   "backSentences": [
+    "And if the hypocrites had wanted to go out with you - O Prophet - for the fighting, they would have prepared for it with provisions and a mount, but Allah hated their going out, so that going out became heavy for them by decree and destiny, although it was ordered to them by the law; and it was said to them: stay with those who stay, of the sick, the weak, the women and the children."
+   ],
+   "backTranslation": "And if the hypocrites had wanted to go out with you - O Prophet - for the fighting, they would have prepared for it with provisions and a mount, but Allah hated their going out, so that going out became heavy for them by decree and destiny, although it was ordered to them by the law; and it was said to them: stay with those who stay, of the sick, the weak, the women and the children.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:47",
+   "ar": "لو خرج المنافقون معكم -أيها المؤمنون- للجهاد لنشروا الاضطراب في الصفوف والشر والفساد، ولأسرعوا السير بينكم بالنميمة والبغضاء، يبغون فتنتكم بتثبيطكم عن الجهاد في سبيل الله، وفيكم -أيها المؤمنون- عيون لهم يسمعون أخباركم، وينقلونها إليهم. والله عليم بهؤلاء المنافقين الظالمين، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Se os hipócritas tivessem saído convosco – ó crentes – para a luta, teriam espalhado a perturbação nas fileiras e o mal e a corrupção, e teriam acelerado a marcha entre vós com a calúnia e o ódio, procurando a vossa sedição ao vos desencorajarem da luta no caminho de Allah, e há entre vós – ó crentes – espiões deles que ouvem as vossas notícias e lhas transmitem.",
+    "E Allah é Onisciente destes hipócritas injustos, e retribuí-los-á por isso."
+   ],
+   "text": "Se os hipócritas tivessem saído convosco – ó crentes – para a luta, teriam espalhado a perturbação nas fileiras e o mal e a corrupção, e teriam acelerado a marcha entre vós com a calúnia e o ódio, procurando a vossa sedição ao vos desencorajarem da luta no caminho de Allah, e há entre vós – ó crentes – espiões deles que ouvem as vossas notícias e lhas transmitem. E Allah é Onisciente destes hipócritas injustos, e retribuí-los-á por isso.",
+   "backSentences": [
+    "If the hypocrites had gone out with you - O believers - for the fighting, they would have spread disturbance in the ranks and evil and corruption, and would have hastened their march among you with slander and hatred, seeking your sedition by discouraging you from fighting in the cause of Allah, and there are among you - O believers - spies for them who hear your news and convey it to them.",
+    "And Allah is All-Knowing of these wrongdoing hypocrites, and will repay them for that."
+   ],
+   "backTranslation": "If the hypocrites had gone out with you - O believers - for the fighting, they would have spread disturbance in the ranks and evil and corruption, and would have hastened their march among you with slander and hatred, seeking your sedition by discouraging you from fighting in the cause of Allah, and there are among you - O believers - spies for them who hear your news and convey it to them. And Allah is All-Knowing of these wrongdoing hypocrites, and will repay them for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:48",
+   "ar": "لقد ابتغى المنافقون فتنة المؤمنين عن دينهم وصدهم عن سبيل الله من قبل غزوة (تبوك)، وكشف أمرهم، وصرَّفوا لك -أيها النبي- الأمور في إبطال ما جئت به، كما فعلوا يوم (أحد) ويوم (الخندق)، ودبَّروا لك الكيد حتى جاء النصر من عند الله، وأعز جنده ونصر دينه، وهم كارهون له.",
+   "sentences": [
+    "Os hipócritas procuraram a sedição dos crentes quanto à sua religião e o seu afastamento do caminho de Allah antes da expedição de Tabuk, e foram desmascarados, e viraram-te – ó Profeta – os assuntos para anular o que trouxeste, como fizeram no dia de Uhud e no dia do Fosso, e urdiram-te o ardil até que veio a vitória de Allah, e Ele honrou os Seus soldados e socorreu a Sua religião, enquanto eles o odiavam."
+   ],
+   "text": "Os hipócritas procuraram a sedição dos crentes quanto à sua religião e o seu afastamento do caminho de Allah antes da expedição de Tabuk, e foram desmascarados, e viraram-te – ó Profeta – os assuntos para anular o que trouxeste, como fizeram no dia de Uhud e no dia do Fosso, e urdiram-te o ardil até que veio a vitória de Allah, e Ele honrou os Seus soldados e socorreu a Sua religião, enquanto eles o odiavam.",
+   "backSentences": [
+    "The hypocrites sought the sedition of the believers away from their religion and their turning away from the path of Allah before the expedition of Tabuk, and were exposed, and turned the affairs over for you - O Prophet - to nullify what you brought, as they did on the day of Uhud and the day of the Trench, and plotted the scheme against you until the victory of Allah came, and He honoured His soldiers and aided His religion, while they hated it."
+   ],
+   "backTranslation": "The hypocrites sought the sedition of the believers away from their religion and their turning away from the path of Allah before the expedition of Tabuk, and were exposed, and turned the affairs over for you - O Prophet - to nullify what you brought, as they did on the day of Uhud and the day of the Trench, and plotted the scheme against you until the victory of Allah came, and He honoured His soldiers and aided His religion, while they hated it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:50",
+   "ar": "إن يصبك -أيها النبي- سرور وغنيمة يحزن المنافقون، وإن يلحق بك مكروه من هزيمة أو شدة يقولوا: نحن أصحاب رأي وتدبير قد احتطنا لأنفسنا بتخلفنا عن محمد، وينصرفوا وهم مسرورون بما صنعوا وبما أصابك من السوء.",
+   "sentences": [
+    "Se te atingir – ó Profeta – alegria e despojo, os hipócritas entristecem-se, e se te alcançar algo desagradável de derrota ou aperto, dizem: nós somos gente de opinião e planeamento que nos precavemos ao ficar atrás de Muhammad, e retiram-se, contentes com o que fizeram e com o mal que te atingiu."
+   ],
+   "text": "Se te atingir – ó Profeta – alegria e despojo, os hipócritas entristecem-se, e se te alcançar algo desagradável de derrota ou aperto, dizem: nós somos gente de opinião e planeamento que nos precavemos ao ficar atrás de Muhammad, e retiram-se, contentes com o que fizeram e com o mal que te atingiu.",
+   "backSentences": [
+    "If joy and booty reach you - O Prophet - the hypocrites grieve, and if something unpleasant of defeat or hardship overtakes you, they say: we are people of opinion and planning who took precaution for ourselves by staying behind from Muhammad, and they withdraw, glad at what they did and at the harm that struck you."
+   ],
+   "backTranslation": "If joy and booty reach you - O Prophet - the hypocrites grieve, and if something unpleasant of defeat or hardship overtakes you, they say: we are people of opinion and planning who took precaution for ourselves by staying behind from Muhammad, and they withdraw, glad at what they did and at the harm that struck you.",
+   "glossaryTerms": [
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:51",
+   "ar": "قل -أيها النبي- لهؤلاء المتخاذلين زجرًا لهم وتوبيخًا: لن يصيبنا إلا ما قدَّره الله علينا وكتبه في اللوح المحفوظ، هو ناصرنا على أعدائنا، وعلى الله، وحده فليعتمد المؤمنون به.",
+   "sentences": [
+    "Dize – ó Profeta – a estes hesitantes, em repreensão e censura: nada nos atingirá senão o que Allah decretou sobre nós e escreveu na Tábua Preservada; Ele é o nosso Socorredor contra os nossos inimigos, e em Allah somente que confiem os crentes Nele."
+   ],
+   "text": "Dize – ó Profeta – a estes hesitantes, em repreensão e censura: nada nos atingirá senão o que Allah decretou sobre nós e escreveu na Tábua Preservada; Ele é o nosso Socorredor contra os nossos inimigos, e em Allah somente que confiem os crentes Nele.",
+   "backSentences": [
+    "Say - O Prophet - to these hesitant ones, in rebuke and censure: nothing will befall us except what Allah decreed for us and wrote in the Preserved Tablet; He is our Supporter against our enemies, and in Allah alone let those who believe in Him put their trust."
+   ],
+   "backTranslation": "Say - O Prophet - to these hesitant ones, in rebuke and censure: nothing will befall us except what Allah decreed for us and wrote in the Preserved Tablet; He is our Supporter against our enemies, and in Allah alone let those who believe in Him put their trust.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:53",
+   "ar": "قل -أيها النبي- للمنافقين: أنفقوا أموالكم كيف شئتم، وعلى أي حال شئتم طائعين أو كارهين، لن يقبل الله منكم نفقاتكم؛ لأنكم قوم خارجون عن دين الله وطاعته.",
+   "sentences": [
+    "Dize – ó Profeta – aos hipócritas: gastai os vossos bens como quiserdes, e em qualquer condição que quiserdes, de bom ou de mau grado, Allah não aceitará de vós os vossos gastos;",
+    "porque sois um povo que saiu da religião de Allah e da Sua obediência."
+   ],
+   "text": "Dize – ó Profeta – aos hipócritas: gastai os vossos bens como quiserdes, e em qualquer condição que quiserdes, de bom ou de mau grado, Allah não aceitará de vós os vossos gastos; porque sois um povo que saiu da religião de Allah e da Sua obediência.",
+   "backSentences": [
+    "Say - O Prophet - to the hypocrites: spend your wealth however you wish, and in whatever condition you wish, willingly or unwillingly, Allah will not accept your spending from you;",
+    "because you are a people who have departed from the religion of Allah and His obedience."
+   ],
+   "backTranslation": "Say - O Prophet - to the hypocrites: spend your wealth however you wish, and in whatever condition you wish, willingly or unwillingly, Allah will not accept your spending from you; because you are a people who have departed from the religion of Allah and His obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:54",
+   "ar": "وسبب عدم قَبول نفقاتهم أنهم أضمروا الكفر بالله عز وجل وتكذيب رسوله محمد صلى الله عليه وسلم، ولا يأتون الصلاة إلا وهم متثاقلون، ولا ينفقون الأموال إلا وهم كارهون، فهم لا يرجون ثواب هذه الفرائض، ولا يخشون على تركها عقابًا بسبب كفرهم.",
+   "sentences": [
+    "E a causa de não serem aceitos os seus gastos é que ocultaram a descrença em Allah, o Poderoso e Majestoso, e o desmentido do Seu Mensageiro Muhammad ﷺ, e não vêm à oração senão enquanto preguiçosos, e não gastam os bens senão enquanto de mau grado, pois não esperam a recompensa destas obrigações nem receiam castigo por as abandonarem, por causa da sua descrença."
+   ],
+   "text": "E a causa de não serem aceitos os seus gastos é que ocultaram a descrença em Allah, o Poderoso e Majestoso, e o desmentido do Seu Mensageiro Muhammad ﷺ, e não vêm à oração senão enquanto preguiçosos, e não gastam os bens senão enquanto de mau grado, pois não esperam a recompensa destas obrigações nem receiam castigo por as abandonarem, por causa da sua descrença.",
+   "backSentences": [
+    "And the reason their spending is not accepted is that they concealed disbelief in Allah, the Mighty and Majestic, and denial of His Messenger Muhammad ﷺ, and they do not come to prayer except while sluggish, and do not spend money except while unwilling, for they do not hope for the reward of these obligations nor fear punishment for abandoning them, because of their disbelief."
+   ],
+   "backTranslation": "And the reason their spending is not accepted is that they concealed disbelief in Allah, the Mighty and Majestic, and denial of His Messenger Muhammad ﷺ, and they do not come to prayer except while sluggish, and do not spend money except while unwilling, for they do not hope for the reward of these obligations nor fear punishment for abandoning them, because of their disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.salah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:55",
+   "ar": "فلا تعجبك -أيها النبي- أموال هؤلاء المنافقين ولا أولادهم، إنما يريد الله أن يعذبهم بها في الحياة الدنيا بالتعب في تحصيلها وبالمصائب التي تقع فيها، حيث لا يحتسبون ذلك عند الله، وتخرج أنفسهم، فيموتوا على كفرهم بالله ورسوله.",
+   "sentences": [
+    "Então não te maravilhem – ó Profeta – os bens destes hipócritas nem os seus filhos; Allah apenas quer castigá-los com eles na vida mundana, com a fadiga em os obter e as calamidades que neles ocorrem, pois não as contam junto a Allah, e as suas almas saem e morrem na sua descrença em Allah e no Seu Mensageiro."
+   ],
+   "text": "Então não te maravilhem – ó Profeta – os bens destes hipócritas nem os seus filhos; Allah apenas quer castigá-los com eles na vida mundana, com a fadiga em os obter e as calamidades que neles ocorrem, pois não as contam junto a Allah, e as suas almas saem e morrem na sua descrença em Allah e no Seu Mensageiro.",
+   "backSentences": [
+    "So do not let the wealth of these hypocrites or their children amaze you - O Prophet; Allah only wants to punish them with it in the worldly life, with the toil of obtaining it and the calamities that occur in it, since they do not reckon that with Allah, and their souls depart and they die in their disbelief in Allah and His Messenger."
+   ],
+   "backTranslation": "So do not let the wealth of these hypocrites or their children amaze you - O Prophet; Allah only wants to punish them with it in the worldly life, with the toil of obtaining it and the calamities that occur in it, since they do not reckon that with Allah, and their souls depart and they die in their disbelief in Allah and His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:56",
+   "ar": "ويحلف هؤلاء المنافقون بالله لكم أيها المؤمنون كذبًا وباطلا إنهم لمنكم، وليسوا منكم، ولكنهم قوم يخافون فيحلفون تَقِيَّة لكم.",
+   "sentences": [
+    "E estes hipócritas juram por Allah a vós, ó crentes, com falsidade e mentira, que são dos vossos, e não são dos vossos, mas são um povo que tem medo e por isso jura por precaução diante de vós."
+   ],
+   "text": "E estes hipócritas juram por Allah a vós, ó crentes, com falsidade e mentira, que são dos vossos, e não são dos vossos, mas são um povo que tem medo e por isso jura por precaução diante de vós.",
+   "backSentences": [
+    "And these hypocrites swear by Allah to you, O believers, falsely and untruthfully, that they are of you, and they are not of you, but they are a people who fear and so swear out of caution before you."
+   ],
+   "backTranslation": "And these hypocrites swear by Allah to you, O believers, falsely and untruthfully, that they are of you, and they are not of you, but they are a people who fear and so swear out of caution before you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:57",
+   "ar": "لو يجد هؤلاء المنافقون مأمنًا وحصنًا يحفظهم، أو كهفًا في جبل يؤويهم، أو نفقًا في الأرض ينجيهم منكم، لانصرفوا إليه وهم يسرعون.",
+   "sentences": [
+    "Se estes hipócritas encontrassem um refúgio e uma fortaleza que os protegesse, ou uma gruta numa montanha que os abrigasse, ou um túnel na terra que os salvasse de vós, voltar-se-iam para ele, correndo."
+   ],
+   "text": "Se estes hipócritas encontrassem um refúgio e uma fortaleza que os protegesse, ou uma gruta numa montanha que os abrigasse, ou um túnel na terra que os salvasse de vós, voltar-se-iam para ele, correndo.",
+   "backSentences": [
+    "If these hypocrites found a refuge and a fortress that protected them, or a cave in a mountain that sheltered them, or a tunnel in the earth that saved them from you, they would turn to it, rushing."
+   ],
+   "backTranslation": "If these hypocrites found a refuge and a fortress that protected them, or a cave in a mountain that sheltered them, or a tunnel in the earth that saved them from you, they would turn to it, rushing.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:6",
    "ar": "إن في تعاقب الليل والنهار وما خلق الله في السموات والأرض من عجائب الخلق وما فيهما من إبداع ونظام، لأدلة وحججًا واضحة لقوم يخشون عقاب الله وسخطه وعذابه.",
    "sentences": [
