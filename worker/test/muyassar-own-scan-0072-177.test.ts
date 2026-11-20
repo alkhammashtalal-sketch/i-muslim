@@ -47,7 +47,8 @@ describe('decision 177: the explained ayah and the four on each side', () => {
   })
 
   it('is quiet when the row declares the run: humanQuotes `ar`, partialQuotes, hadithQuotes or the Arabic bytes kept', () => {
-    const ar = 'الذي له ملك ما في السموات وما في الأرض، والثناء التام'
+    // decision 224 (a): with «الذي له [ملك]» before them the six declared words leave «الذي له» undeclared, reported (below)
+    const ar = 'وملك ما في السموات وما في الأرض، والثناء التام'
     const span = 'ما في السموات وما في الأرض'
     expect(run(ar, 'quran:34:1', { humanQuotes: [{ kind: 'ayah', ref: '34:1', ar: 'مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ', span: true }] })).toEqual([])
     expect(run(ar, 'quran:34:1', { partialQuotes: [{ ref: '34:1', ar: span }] })).toEqual([])
@@ -55,6 +56,9 @@ describe('decision 177: the explained ayah and the four on each side', () => {
     expect(run(ar, 'quran:34:1', { text: `Er sagte: ${span}.` })).toEqual([])
     // a declaration of another words does not hide it
     expect(run(ar, 'quran:34:1', { partialQuotes: [{ ref: '34:1', ar: 'الحمد لله الذي له' }] })).toHaveLength(1)
+    const rest = run(`الذي له ملك ${span}، والثناء التام`, 'quran:34:1', { partialQuotes: [{ ref: '34:1', ar: span }] }) as unknown as Run[]
+    expect(rest.map((r) => r.text)).toEqual(['الذي له'])
+    expect(rest[0].why).toEqual(['partial'])
   })
 
   it('folds «السموات» and «السماوات» into one word, as the checker does', () => {
@@ -681,7 +685,7 @@ describe('decision 214 (d): an interjection, two inserted words and a sentence e
   it('de 5:100 «ولو أعجبك [-أيها الإنسان-] كثرة الخبيث [وعدد أهله]. فاتقوا الله»: six ayah words before the edge «يا»', () => {
     const r = scan214(A100, 'quran:5:100')
     expect(r).toHaveLength(1)
-    // the review counts six, «يا» out at the edge (decision 184); the scan has no edge rule for «يا» and counts it, and it is a run either way
+    // the review counts six, «يا» out at the edge (decisions 184, 222 (d)); the run's words still show it
     expect(r[0].text).toBe('ولو أعجبك أيها الإنسان كثرة الخبيث وعدد أهله فاتقوا الله يا')
     expect(r[0].words).toHaveLength(7)
     expect(r[0].inserted.map((g) => g.join(' '))).toContain('وعدد أهله')
@@ -695,5 +699,259 @@ describe('decision 214 (d): an interjection, two inserted words and a sentence e
     expect(scan214('قال سين صاد ضاد زيد. طاء ظاء عين ثم', 'quran:17:2')).toHaveLength(1)
     expect(scan214('قال سين صاد زيد. ضاد طاء ظاء عين ثم', 'quran:17:2')).toEqual([])
     expect(fake('قال غين فاء قاف زيد. كاف لام ميم ثم', 'quran:5:1')).toEqual([])
+  })
+})
+
+// Decisions 223 and 224. The ayat are the source's text (source أ), and the Muyassar's words are its text for them, whole or in excerpts (the
+// Hausa 91 review, the German batch 48 review and the fourth ms round); the declared quotes are the `ar` of the de rows of batch 48 as drafted
+// before the review fixed them (2a2886b83), of the de rows as published after it, and of the ms rows of round 4 (0781945f6). The ayah of 18:1 and
+// the words around it are made-up.
+const R224: Record<string, string> = {
+  '5:115': 'قَالَ اللَّهُ إِنِّي مُنَزِّلُهَا عَلَيْكُمْ ۖ فَمَن يَكْفُرْ بَعْدُ مِنكُمْ فَإِنِّي أُعَذِّبُهُ عَذَابًا لَّا أُعَذِّبُهُ أَحَدًا مِّنَ الْعَالَمِينَ',
+  '6:59': '۞ وَعِندَهُ مَفَاتِحُ الْغَيْبِ لَا يَعْلَمُهَا إِلَّا هُوَ ۚ وَيَعْلَمُ مَا فِي الْبَرِّ وَالْبَحْرِ ۚ وَمَا تَسْقُطُ مِن وَرَقَةٍ إِلَّا يَعْلَمُهَا وَلَا حَبَّةٍ فِي ظُلُمَاتِ الْأَرْضِ وَلَا رَطْبٍ وَلَا يَابِسٍ إِلَّا فِي كِتَابٍ مُّبِينٍ',
+  '6:62': 'ثُمَّ رُدُّوا إِلَى اللَّهِ مَوْلَاهُمُ الْحَقِّ ۚ أَلَا لَهُ الْحُكْمُ وَهُوَ أَسْرَعُ الْحَاسِبِينَ',
+  '6:84': 'وَوَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِ دَاوُودَ وَسُلَيْمَانَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَارُونَ ۚ وَكَذَٰلِكَ نَجْزِي الْمُحْسِنِينَ',
+  '6:85': 'وَزَكَرِيَّا وَيَحْيَىٰ وَعِيسَىٰ وَإِلْيَاسَ ۖ كُلٌّ مِّنَ الصَّالِحِينَ',
+  '6:89': 'أُولَٰئِكَ الَّذِينَ آتَيْنَاهُمُ الْكِتَابَ وَالْحُكْمَ وَالنُّبُوَّةَ ۚ فَإِن يَكْفُرْ بِهَا هَٰؤُلَاءِ فَقَدْ وَكَّلْنَا بِهَا قَوْمًا لَّيْسُوا بِهَا بِكَافِرِينَ',
+  '6:91': 'وَمَا قَدَرُوا اللَّهَ حَقَّ قَدْرِهِ إِذْ قَالُوا مَا أَنزَلَ اللَّهُ عَلَىٰ بَشَرٍ مِّن شَيْءٍ ۗ قُلْ مَنْ أَنزَلَ الْكِتَابَ الَّذِي جَاءَ بِهِ مُوسَىٰ نُورًا وَهُدًى لِّلنَّاسِ ۖ تَجْعَلُونَهُ قَرَاطِيسَ تُبْدُونَهَا وَتُخْفُونَ كَثِيرًا ۖ وَعُلِّمْتُم مَّا لَمْ تَعْلَمُوا أَنتُمْ وَلَا آبَاؤُكُمْ ۖ قُلِ اللَّهُ ۖ ثُمَّ ذَرْهُمْ فِي خَوْضِهِمْ يَلْعَبُونَ',
+  '6:110': 'وَنُقَلِّبُ أَفْئِدَتَهُمْ وَأَبْصَارَهُمْ كَمَا لَمْ يُؤْمِنُوا بِهِ أَوَّلَ مَرَّةٍ وَنَذَرُهُمْ فِي طُغْيَانِهِمْ يَعْمَهُونَ',
+  '6:130': 'يَا مَعْشَرَ الْجِنِّ وَالْإِنسِ أَلَمْ يَأْتِكُمْ رُسُلٌ مِّنكُمْ يَقُصُّونَ عَلَيْكُمْ آيَاتِي وَيُنذِرُونَكُمْ لِقَاءَ يَوْمِكُمْ هَٰذَا ۚ قَالُوا شَهِدْنَا عَلَىٰ أَنفُسِنَا ۖ وَغَرَّتْهُمُ الْحَيَاةُ الدُّنْيَا وَشَهِدُوا عَلَىٰ أَنفُسِهِمْ أَنَّهُمْ كَانُوا كَافِرِينَ',
+  '23:40': 'قَالَ عَمَّا قَلِيلٍ لَّيُصْبِحُنَّ نَادِمِينَ',
+  '57:20': 'اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌ بَيْنَكُمْ وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ ۖ كَمَثَلِ غَيْثٍ أَعْجَبَ الْكُفَّارَ نَبَاتُهُ ثُمَّ يَهِيجُ فَتَرَاهُ مُصْفَرًّا ثُمَّ يَكُونُ حُطَامًا ۖ وَفِي الْآخِرَةِ عَذَابٌ شَدِيدٌ وَمَغْفِرَةٌ مِّنَ اللَّهِ وَرِضْوَانٌ ۚ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ',
+  '23:64': 'حَتَّىٰ إِذَا أَخَذْنَا مُتْرَفِيهِم بِالْعَذَابِ إِذَا هُمْ يَجْأَرُونَ',
+  '23:95': 'وَإِنَّا عَلَىٰ أَن نُّرِيَكَ مَا نَعِدُهُمْ لَقَادِرُونَ',
+  '23:103': 'وَمَنْ خَفَّتْ مَوَازِينُهُ فَأُولَٰئِكَ الَّذِينَ خَسِرُوا أَنفُسَهُمْ فِي جَهَنَّمَ خَالِدُونَ',
+  '18:1': 'الف باء جيم دال هاء راء وقد زاي سين',
+  '19:1': 'سين صاد ضاد طاء',
+}
+const r224 = { ayahText: (ref: string) => R224[ref] }
+type Run224 = Run & { undeclared?: string[] }
+const scan224 = (ar: string, id: string, extra: Record<string, unknown> = {}) => ownAyahRuns({ id, ar, text: 'Text.', ...extra }, r224) as Run224[]
+const hq224 = (ref: string, ...ars: string[]) => ({ humanQuotes: ars.map((ar) => ({ kind: 'ayah', ref, ar, span: true })) })
+const M62 = 'ثم أعيد هؤلاء المتوفون إلى الله تعالى مولاهم الحق. ألا له القضاء والفصل يوم القيامة بين عباده وهو أسرع الحاسبين.'
+const M84 = 'ومننَّا على إبراهيم عليه السلام بأن رزقناه إسحاق ابنًا ويعقوب حفيدًا، ووفَّقنا كلا منهما لسبيل الرشاد، وكذلك وفَّقنا للحق نوحًا -من قبل إبراهيم وإسحاق ويعقوب- وكذلك وفَّقنا للحق من ذرية نوح داود وسليمان وأيوب ويوسف وموسى وهارون عليهم السلام، وكما جزينا هؤلاء الأنبياء لإحسانهم نجزي كل محسن.'
+const M130 = 'قال هؤلاء المشركون من الإنس والجن: شَهِدْنا على أنفسنا بأن رسلك قد بلغونا آياتك، وأنذرونا لقاء يومنا هذا، فكذبناهم، وخدعت هؤلاء المشركين زينةُ الحياة الدنيا، وشهدوا على أنفسهم أنهم كانوا جاحدين وحدانية الله تعالى ومكذبين لرسله عليهم السلام.'
+
+describe('decision 223 (a): a whole ayah the Muyassar restates in another order', () => {
+  const M95 = 'وإننا لَقادرون على أن نريك ما نَعِدُهم من العذاب.'
+  it('23:95 «وإننا لقادرون على أن نريك ما نعدهم» for «وإنا على أن نريك ما نعدهم لقادرون»: reported as a whole ayah', () => {
+    const r = scan224(M95, 'quran:23:95')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('وإننا لقادرون على أن نريك ما نعدهم')
+    expect(r[0].refs).toEqual(['23:95 (own)'])
+    expect(r[0].why.sort()).toEqual(['reordered', 'whole'])
+    expect(r[0].undeclared).toBeUndefined()
+  })
+
+  it('declared whole (the ms row of round 4 quotes the ayah), it is quiet; a quote of a part leaves the rest undeclared', () => {
+    expect(scan224(M95, 'quran:23:95', hq224('23:95', 'وَإِنَّا عَلَىٰ أَن نُّرِيَكَ مَا نَعِدُهُمْ لَقَادِرُونَ'))).toEqual([])
+    const part = scan224(M95, 'quran:23:95', hq224('23:95', 'على أن نريك ما نعدهم'))
+    expect(part).toHaveLength(1)
+    expect(part[0].undeclared).toEqual(['وإنا', 'لقادرون'])
+  })
+
+  it('more than one moved word, a missing word, or a word between is no restatement', () => {
+    expect(scan224('وإننا لقادرون على نريك أن ما نعدهم من العذاب.', 'quran:23:95')).toEqual([])
+    expect(scan224('وإننا لقادرون على أن نريك ما من العذاب.', 'quran:23:95')).toEqual([])
+    // with a word between, the six words after «لقادرون حقا» are a run of decision 201 (c), not a reordering
+    expect(scan224('وإننا لقادرون حقا على أن نريك ما نعدهم من العذاب.', 'quran:23:95').map((r) => r.why)).toEqual([['inserted']])
+    // the same order is the whole ayah of decision 206 (b), not a reordering
+    expect(scan224('قال: وإننا على أن نريك ما نعدهم لقادرون', 'quran:23:95')[0].why).not.toContain('reordered')
+  })
+})
+
+describe('decision 223 (b): a «و» the Muyassar adds after an inserted word folds', () => {
+  const M103 = 'ومن قَلَّتْ حسناته في الميزان، ورجحت سيئاته، وأعظمها الشرك، فأولئك هم الذين خابوا وخسروا أنفسهم، في نار جهنم خالدون.'
+  it('23:103 «فأولئك [هم] الذين [خابوا] وخسروا أنفسهم في [نار] جهنم خالدون»: seven ayah words', () => {
+    const r = scan224(M103, 'quran:23:103')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('فأولئك هم الذين خابوا وخسروا أنفسهم في نار جهنم خالدون')
+    expect(r[0].words).toHaveLength(7)
+    expect(r[0].inserted).toEqual([['هم'], ['خابوا'], ['نار']])
+    expect(r[0].why).toContain('conj-after')
+    // the ms row of round 4 declares it
+    expect(scan224(M103, 'quran:23:103', hq224('23:103', 'فَأُولَٰئِكَ الَّذِينَ', 'خَسِرُوا أَنفُسَهُمْ فِي جَهَنَّمَ خَالِدُونَ'))).toEqual([])
+  })
+
+  it('with no inserted word before it an added «و» inside a run is still a difference', () => {
+    expect(scan224('قال: فأولئك الذين وخسروا أنفسهم في جهنم خالدون', 'quran:23:103')).toEqual([])
+  })
+})
+
+describe('decision 224 (a): a run is covered only when every ayah word of it is declared', () => {
+  it('de 6:62 as drafted: «إلى الله مولاهم الحق» quoted, «ألا له» after the stop translated: reported', () => {
+    const r = scan224(M62, 'quran:6:62', hq224('6:62', 'إلى الله مولاهم الحق'))
+    expect(r.map((x) => x.text)).toEqual(['ألا له'])
+    expect(r[0].why).toContain('partial')
+    // as published after the review, quiet
+    expect(scan224(M62, 'quran:6:62', hq224('6:62', 'إلى الله مولاهم الحق', 'ألا له الحكم'))).toEqual([])
+  })
+
+  it('de 6:84 as drafted: «من ذرية نوح» translated before the quoted names', () => {
+    const r = scan224(M84, 'quran:6:84', hq224('6:84', 'داود وسليمان وأيوب ويوسف وموسى وهارون'))
+    expect(r.map((x) => x.text)).toEqual(['من ذرية'])
+    expect(scan224(M84, 'quran:6:84', hq224('6:84', 'ومن ذريته داود وسليمان وأيوب ويوسف وموسى وهارون'))).toEqual([])
+  })
+
+  it('de 6:130 as drafted: «الحياة الدنيا» and «كانوا» on the two sides of the quote', () => {
+    const r = scan224(M130, 'quran:6:130', hq224('6:130', 'وشهدوا على أنفسهم أنهم'))
+    expect(r.map((x) => x.text)).toEqual(['الحياة الدنيا', 'كانوا'])
+    expect(scan224(M130, 'quran:6:130', hq224('6:130', 'وغرتهم الحياة الدنيا وشهدوا على أنفسهم أنهم كانوا كافرين'))).toEqual([])
+  })
+
+  it('the declared span covers the run\'s edge only with its own first (or last) words: de 57:20 «أنما الحياة الدنيا لعب ولهو» does not cover a later «وما الحياة الدنيا»', () => {
+    const M20 = 'وفي الآخرة عذاب شديد للكفار ومغفرة من الله ورضوان لأهل الإيمان. وما الحياة الدنيا لمن عمل لها ناسيًا آخرته إلا متاع الغرور.'
+    const r = scan224(M20, 'quran:57:20', { partialQuotes: [{ ref: '57:20', ar: 'أنما الحياة الدنيا لعب ولهو' }] })
+    expect(r.map((x) => x.text)).toEqual(['وفي الآخرة عذاب شديد للكفار ومغفرة من الله ورضوان لأهل الإيمان وما الحياة الدنيا'])
+  })
+
+  it('decision 71 stands: one or two words after a stop, when the other side reaches six, stay translated', () => {
+    const pq = { partialQuotes: [{ ref: '18:1', ar: 'الف باء جيم دال هاء راء' }] }
+    expect(scan224('قال الف باء جيم دال هاء راء. وقد زاي فعل', 'quran:18:1', pq)).toEqual([])
+    // with no stop the same words are one sentence: reported
+    expect(scan224('قال الف باء جيم دال هاء راء وقد زاي فعل', 'quran:18:1', pq).map((x) => x.text)).toEqual(['وقد زاي'])
+  })
+
+  it('an excluded edge is still left out of the remainder (decision 184): a trailing particle opening the Muyassar\'s clause', () => {
+    expect(scan224('قال الف باء جيم دال هاء راء وقد فعل', 'quran:18:1', { partialQuotes: [{ ref: '18:1', ar: 'الف باء جيم دال هاء راء' }] })).toEqual([])
+  })
+})
+
+describe('decision 224 (b): the folds the scan missed in batch 48', () => {
+  it('6:91 «ما لم تعلموه أنتم ولا آباؤكم، قل: الله»: «تعلموه» for «تعلموا» (the pronoun takes the place of the separating alif)', () => {
+    const r = scan224('وعلَّمكم الله معشر العرب بالقرآنِ -الذي أنزله عليكم، فيه خبر مَن قبلكم ومَن بعدكم، وما يكون بعد موتكم- ما لم تعلموه أنتم ولا آباؤكم، قل: الله هو الذي أنزله', 'quran:6:91')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('ما لم تعلموه أنتم ولا آباؤكم قل الله')
+    expect(r[0].why).toEqual(['pronoun'])
+  })
+
+  it('6:110 «كما لم يؤمنوا ب[ه→آيات القرآن] [عند نزولها] أول مرة»: a preposition with its pronoun, the noun joined to it', () => {
+    const r = scan224('ونقلب أفئدتهم وأبصارهم، فنحول بينها وبين الانتفاع بآيات الله، فلا يؤمنون بها كما لم يؤمنوا بآيات القرآن عند نزولها أول مرة، ونتركهم في تمرُّدهم على الله متحيِّرين', 'quran:6:110')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('كما لم يؤمنوا بآيات القرآن عند نزولها أول مرة')
+    expect(r[0].words).toHaveLength(6)
+    expect(r[0].why).toContain('referent')
+    // a joined preposition with another pronoun, or a bare preposition with its pronoun the Muyassar adds, still cuts
+    expect(scan224('فلا يؤمنون كما لم يؤمنوا بهم عند نزولها أول مرة', 'quran:6:110')).toEqual([])
+  })
+
+  it('6:84 «من ذرية نوح» for «ومن ذريته»: a noun with its pronoun (214 (c), already folded by its open taa)', () => {
+    const r = scan224(M84, 'quran:6:84')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('من ذرية نوح داود وسليمان وأيوب ويوسف وموسى وهارون')
+    expect(r[0].why).toContain('referent')
+  })
+
+  it('6:85 «… وإلياس، وكل [هؤلاء الأنبياء] عليهم السلام من الصالحين»: two inserted words beside a blessing, «و» where the ayah pauses', () => {
+    const M85 = 'وكذلك هدينا زكريا ويحيى وعيسى وإلياس، وكل هؤلاء الأنبياء عليهم السلام من الصالحين.'
+    const r = scan224(M85, 'quran:6:85')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('زكريا ويحيى وعيسى وإلياس وكل هؤلاء الأنبياء من الصالحين')
+    expect(r[0].words).toHaveLength(7)
+    expect(r[0].inserted).toEqual([['هؤلاء', 'الأنبياء']])
+    expect(r[0].why).toContain('conj-pause')
+    // the de row as published declares it
+    expect(scan224(M85, 'quran:6:85', hq224('6:85', 'وزكريا ويحيى وعيسى وإلياس كل من الصالحين'))).toEqual([])
+    // where the ayah does not pause an added «و» is still a difference (6:85's «ويحيى» for a made-up «يحيى» stays cut, 11:3 above)
+    expect(scan224('قال سين صاد وضاد طاء ثم', 'quran:19:1')).toEqual([])
+  })
+
+  it('6:89 «فقد وكلنا بها قوما [آخرين] -أي: المهاجرين … القيامة- ليسوا بها بكافرين»: one word beside a long dashed interjection', () => {
+    const M89 = 'فإن يجحد -أيها الرسول- بآيات هذا القرآن الكفارُ من قومك، فقد وكلنا بها قومًا آخرين -أي: المهاجرين والأنصار وأتباعهم إلى يوم القيامة- ليسوا بها بكافرين، بل مؤمنون بها، عاملون بما تدل عليه.'
+    const r = scan224(M89, 'quran:6:89')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('فقد وكلنا بها قوما آخرين ليسوا بها بكافرين')
+    expect(r[0].words).toHaveLength(7)
+    expect(scan224(M89, 'quran:6:89', hq224('6:89', 'فقد وكلنا بها قوما', 'ليسوا بها بكافرين'))).toEqual([])
+  })
+})
+
+describe('decision 224 (c): a gloss «أي: …» of one or two words between two adjacent ayah words does not cut', () => {
+  it('6:59 «وعند[ه→الله] -جل وعلا- مفاتح الغيب أي: خزائن الغيب، لا يعلمها إلا هو»: seven ayah words', () => {
+    const M59 = 'وعند الله -جل وعلا- مفاتح الغيب أي: خزائن الغيب، لا يعلمها إلا هو، ومنها: علم الساعة، ونزول الغيث، وما في الأرحام، والكسب في المستقبل، ومكان موت الإنسان، ويعلم كل ما في البر والبحر، وما تسقط من ورقة من نبتة إلا يعلمها'
+    const r = scan224(M59, 'quran:6:59')
+    expect(r.map((x) => x.text)).toEqual(['وعند الله مفاتح الغيب أي خزائن الغيب لا يعلمها إلا هو', 'ويعلم كل ما في البر والبحر وما تسقط من ورقة'])
+    expect(r[0].words).toHaveLength(7)
+    expect(r[0].why).toContain('gloss')
+    expect(r[0].why).toContain('referent')
+    // the de row as published quotes the second run only: the first stays reported
+    expect(scan224(M59, 'quran:6:59', hq224('6:59', 'ويعلم', 'ما في البر والبحر وما تسقط من ورقة', 'إلا يعلمها')).map((x) => x.text)).toEqual(['وعند الله مفاتح الغيب أي خزائن الغيب لا يعلمها إلا هو'])
+  })
+
+  it('a longer gloss cuts', () => {
+    expect(scan224('وعند الله مفاتح الغيب أي خزائن الغيب كلها، لا يعلمها إلا هو، ومنها', 'quran:6:59')).toEqual([])
+  })
+})
+
+describe('decision 223 (5:115): a conditional or relative «من» opening the Muyassar\'s clause drops from a run\'s last edge', () => {
+  const M115 = 'قال الله تعالى: إني منزل مائدة الطعام عليكم، فمن يجحد منكم وحدانيتي ونبوة عيسى عليه السلام بعد نزول المائدة فإني أعذبه عذابًا شديدًا، لا أعذبه أحدًا من العالمين. وقد نزلت المائدة كما وعد الله.'
+  it('«قال الله إني منزل[ها→مائدة الطعام] عليكم، فمن يجحد»: five ayah words, no run', () => {
+    expect(scan224(M115, 'quran:5:115').map((x) => x.text)).toEqual(['فإني أعذبه عذابا شديدا لا أعذبه أحدا من العالمين'])
+    // the ms row of round 4 quotes the other run: quiet
+    expect(scan224(M115, 'quran:5:115', hq224('5:115', 'فَإِنِّي أُعَذِّبُهُ عَذَابًا', 'لَّا أُعَذِّبُهُ أَحَدًا مِّنَ الْعَالَمِينَ'))).toEqual([])
+  })
+})
+
+// Decision 229, from the Hausa 92 review: the ayat are the source's text (source أ) and the Muyassar's words its text for them.
+describe('decision 229: a naming word before two inserted words, and a pronoun moved to «ال»', () => {
+  it('(b) 23:40 «وقال [الله مجيبًا لدعوته]: عمّا قليل ليصبحنّ نادمين»: «الله» is transparent before the two-word limit, a whole ayah', () => {
+    const M40 = 'وقال الله مجيبًا لدعوته: عمَّا قليل ليصبحُنَّ نادمين، أي: بعد زمن قريب سيصير هؤلاء المكذبون نادمين.'
+    const r = scan224(M40, 'quran:23:40')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('وقال الله مجيبا لدعوته عما قليل ليصبحن نادمين')
+    expect(r[0].inserted).toEqual([['الله', 'مجيبا', 'لدعوته']])
+    expect(r[0].why).toContain('whole')
+    expect(r[0].why).toContain('naming')
+    // three words with no naming word still cut, and so does a preposition after «الله» (decision 115, 2:30 «قال [الله لهم]»)
+    expect(scan224('وقال الملك مجيبًا لدعوته: عمَّا قليل ليصبحُنَّ نادمين، أي', 'quran:23:40')).toEqual([])
+    expect(scan224('وقال الله لهم مجيبًا: عمَّا قليل ليصبحُنَّ نادمين، أي', 'quran:23:40')).toEqual([])
+  })
+
+  it('23:64 «حتى إذا أخذنا [المترفين وأهل البطر منهم] [بعذابنا] إذا هم»: the pronoun moved to «ال» and back, seven ayah words', () => {
+    const M64 = 'حتى إذا أخذنا المترفين وأهل البطر منهم بعذابنا، إذا هم يرفعون أصواتهم يتضرعون مستغيثين.'
+    const r = scan224(M64, 'quran:23:64')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('حتى إذا أخذنا المترفين وأهل البطر منهم بعذابنا إذا هم')
+    expect(r[0].words).toHaveLength(7)
+    expect(r[0].why).toContain('moved')
+    // the inserted words without the pronoun's «منهم» are three words, and cut
+    expect(scan224('حتى إذا أخذنا المترفين وأهل البطر والغنى بعذابنا، إذا هم يرفعون', 'quran:23:64')).toEqual([])
+  })
+})
+
+// Decision 232: the ayat are the source's text (source أ) and the Muyassar's words its text for them; the declared quotes are the `ar` of the
+// published ms rows (0781945f6).
+const R232: Record<string, string> = {
+  '2:244': 'وَقَاتِلُوا فِي سَبِيلِ اللَّهِ وَاعْلَمُوا أَنَّ اللَّهَ سَمِيعٌ عَلِيمٌ',
+  '2:262': 'الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ ثُمَّ لَا يُتْبِعُونَ مَا أَنفَقُوا مَنًّا وَلَا أَذًى ۙ لَّهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ',
+  '12:90': 'قَالُوا أَإِنَّكَ لَأَنتَ يُوسُفُ ۖ قَالَ أَنَا يُوسُفُ وَهَٰذَا أَخِي ۖ قَدْ مَنَّ اللَّهُ عَلَيْنَا ۖ إِنَّهُ مَن يَتَّقِ وَيَصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',
+}
+const r232 = { ayahText: (ref: string) => R232[ref] }
+const scan232 = (ar: string, id: string, extra: Record<string, unknown> = {}, exempt?: Run[]) => ownAyahRuns({ id, ar, text: 'Text.', ...extra }, r232, MIN_OWN_RUN, exempt ? { exempt } : {}) as Run[]
+const hq232 = (ref: string, ...ars: string[]) => ({ humanQuotes: ars.map((ar) => ({ kind: 'ayah', ref, ar, span: true })) })
+
+describe('decision 232: the one-word rest of a run quoted in part', () => {
+  it('(a) a speech verb before the quote stays translated, and is listed apart as \'partial-exempt\' (ms 12:90 «قالوا»، «قال»)', () => {
+    const M90 = 'قالوا: أإنَّك لأنت يوسف؟ قال: نعم أنا يوسف، وهذا شقيقي، قد تفضَّل الله علينا، فجمع بيننا بعد الفرقة'
+    const exempt: Run[] = []
+    expect(scan232(M90, 'quran:12:90', hq232('12:90', 'أَإِنَّكَ لَأَنتَ يُوسُفُ', 'أَنَا يُوسُفُ وَهَٰذَا'), exempt)).toEqual([])
+    expect(exempt.map((r) => r.text)).toEqual(['قالوا', 'قال'])
+    expect(exempt.every((r) => r.why.includes('partial-exempt'))).toBe(true)
+  })
+
+  it('(a) a bare particle or preposition at the run\'s edge stays translated (ms 2:262 «ما أنفقوا من [الخيرات]»)', () => {
+    const exempt: Run[] = []
+    const M262 = 'الذين يخرجون أموالهم في الجهاد وأنواع الخير، ثم لا يتبعون ما أنفقوا من الخيرات مَنّاً على مَن أعطَوه'
+    expect(scan232(M262, 'quran:2:262', hq232('2:262', 'ثُمَّ لَا يُتْبِعُونَ مَا أَنفَقُوا'), exempt)).toEqual([])
+    expect(exempt.map((r) => r.text)).toEqual(['من'])
+  })
+
+  it('(b) «الله» alone is still reported (ms 2:244), and so are a non-speech verb and two words (de 6:130, 6:62)', () => {
+    const exempt: Run[] = []
+    const M244 = 'وقاتلوا -أيها المسلمون- الكفار لنصرة دين الله، واعلموا أن الله سميع لأقوالكم، عليم بنيَّاتكم وأعمالكم.'
+    expect(scan232(M244, 'quran:2:244', hq232('2:244', 'وَاعْلَمُوا أَنَّ اللَّهَ سَمِيعٌ', 'عَلِيمٌ'), exempt).map((r) => r.text)).toEqual(['الله'])
+    expect(exempt).toEqual([])
+    expect(scan224(M130, 'quran:6:130', hq224('6:130', 'وشهدوا على أنفسهم أنهم')).map((x) => x.text)).toEqual(['الحياة الدنيا', 'كانوا'])
+    expect(scan224(M62, 'quran:6:62', hq224('6:62', 'إلى الله مولاهم الحق')).map((x) => x.text)).toEqual(['ألا له'])
   })
 })
