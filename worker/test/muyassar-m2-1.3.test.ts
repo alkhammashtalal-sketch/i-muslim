@@ -22,7 +22,7 @@ import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translat
 // @ts-expect-error a plain .mjs script
 import { buildRow } from '../../scripts/translate/muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
-import { BACKLOG_144, batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
+import { BACKLOG_144, SCAN_207, batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck, languageCheck } from '../src/explain'
 import { meaningOf } from '../../web/src/v2/cards/decks'
 import { hadithHumanOf } from '../../web/src/quran/reviewed'
@@ -817,6 +817,34 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
           const [, s, a] = id.split(':')
           expect(fs.existsSync(path.join(ROOT, `web/public/explain/${lang}/${s}_${a}.json`)), `${lang} ${id} has its 1.2 file`).toBe(true)
         }
+  })
+  it('decision 207 (ب): SCAN_207 names the published ur files of the scan 204 that a shown tafsir kept out of the scope; each has its row, and its file is that row', async () => {
+    expect(SCAN_207).toEqual({ ur: ['quran:33:40', 'quran:24:56'] })
+    expect(BACKLOG_144.ur).toHaveLength(6)
+    const s = (await scopeOf('ur')) as { ids: string[]; tafsirShown: string[]; alreadyReviewed: string[] }
+    for (const id of SCAN_207.ur) {
+      expect(BACKLOG_144.ur).not.toContain(id)
+      expect(s.ids, id).toContain(id)
+      expect(s.tafsirShown).not.toContain(id)
+    }
+    if (!DATA) return
+    const rows = new Map((read('data/method2/muyassar/ur.json') as { rows: Row[] }).rows.map((r) => [r.id, r]))
+    for (const id of SCAN_207.ur) {
+      const row = rows.get(id) as Row & { humanQuotes?: { sourceKey: string; ar?: string }[] }
+      expect(row, `${id} has its row`).toBeTruthy()
+      // the run is quoted from Jalandhry (decision 69), each span naming its Arabic (decision 163)
+      expect(row.humanQuotes?.length, id).toBeGreaterThan(0)
+      for (const q of row.humanQuotes ?? []) {
+        expect(q.sourceKey).toBe('ur_jalandhry')
+        expect(q.ar).toBeTruthy()
+      }
+      const [, su, a] = id.split(':')
+      const file = read(`web/public/explain/ur/${su}_${a}.json`) as { id: string; lang: string; text: string; sentences: string[]; label: string }
+      const sentences = row.sentences.map((x: string) => x.trim())
+      expect([file.id, file.lang, file.label], id).toEqual([id, 'ur', 'reviewed-mt'])
+      expect(file.sentences, `${id}: the published file is its row`).toEqual(sentences)
+      expect(file.text).toBe(sentences.join(' '))
+    }
   })
   it('decision 147: the seven languages are in MUYASSAR_LANGS by a named list, bn and hi read as Urdu does (Arabic bytes, no Latin letter, the hadith reference aside)', async () => {
     for (const l of MUYASSAR_BACKLOG_LANGS) {
