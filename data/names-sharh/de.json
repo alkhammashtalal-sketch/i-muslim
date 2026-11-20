@@ -5848,9 +5848,25 @@
      "tr": "Und Er, der Erhabene, ist weit an Huld und groß an Eigenschaften und kennt eure Geheimnisse und Absichten."
     },
     "easy.0": {
-     "tr": "Al-Wāsiʿ: Seine Eigenschaften sind weit; niemand kann das Lob auf Ihn aufzählen.",
+     "tr": "Al-Wāsiʿ: Seine Eigenschaften sind so weit, dass, in den Worten des Hadith, «Ich kann Dein Lob nicht ermessen».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ich kann Dein Lob nicht ermessen",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Al-Wāsiʿ ist der, dessen Eigenschaften und Attribute und das, was mit ihnen zusammenhängt, so weit sind, dass niemand das Lob auf Ihn aufzählen kann"
+      "tr": "Al-Wāsiʿ ist der, dessen Eigenschaften und Attribute und das, was mit ihnen zusammenhängt, so weit sind, dass, in den Worten des Hadith, «Ich kann Dein Lob nicht ermessen»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Ich kann Dein Lob nicht ermessen",
+        "source": "hadith:3566",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.1": {

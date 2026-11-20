@@ -5141,21 +5141,10 @@
    }
   },
   "70": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Muqīt adalah Dzat yang menyampaikan kepada setiap yang ada apa yang menjadi makanannya, menyampaikan kepada mereka rezeki mereka dan mengarahkan mereka sebagaimana Dia kehendaki dengan hukum dan puji-Nya"
-    },
-    "meaning.1": {
-     "tr": "«Allah Maha Kuasa atas segala sesuatu» yaitu: saksi, penjaga dan penghisab atas amal-amal ini, maka Dia membalas masing-masing sesuai haknya.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah Maha Kuasa atas segala sesuatu",
-       "source": "quran:4:85",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ]
     },
     "meaning.2": {
      "tr": "Ibnu Abbas, Atha', Athiyyah, Qatadah dan Mathar al-Warraq berkata: muqit artinya: penjaga. Dan Mujahid berkata: saksi"
@@ -5765,9 +5754,25 @@
      "tr": "Dia Ta'ala luas karunia-Nya dan agung sifat-sifat-Nya, mengetahui isi hati dan niat kalian."
     },
     "easy.0": {
-     "tr": "Al-Wāsiʿ: sifat-sifat-Nya luas; tidak ada seorang pun yang mampu menghitung pujian kepada-Nya.",
+     "tr": "Al-Wāsiʿ: sifat-sifat-Nya begitu luas sehingga, dalam kata-kata hadis, «Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Al-Wāsiʿ adalah Dzat yang sifat-sifat dan julukan-Nya serta hal yang berkaitan dengannya begitu luas sehingga tidak seorang pun dapat menghitung pujian kepada-Nya"
+      "tr": "Al-Wāsiʿ adalah Dzat yang sifat-sifat dan julukan-Nya serta hal yang berkaitan dengannya begitu luas sehingga, dalam kata-kata hadis, «Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu",
+        "source": "hadith:3566",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.1": {

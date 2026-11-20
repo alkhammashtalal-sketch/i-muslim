@@ -5787,9 +5787,25 @@
      "tr": "At Siya, ang Kataas-taasan, ay malawak sa biyaya at mga katangian, dakila ang mga ito, nakaaalam sa mga lihim ninyo at mga layunin ninyo."
     },
     "easy.0": {
-     "tr": "Ang Al-Wāsiʿ ay malawak ang mga katangian Niya; walang sinumang makapagbibilang ng papuri sa Kanya.",
+     "tr": "Ang Al-Wāsiʿ ay malawak ang mga katangian Niya, na anupa't, sa pananalita ng ḥadīth: «Hindi ako nakabibilang ng pagbubunyi sa Iyo».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Hindi ako nakabibilang ng pagbubunyi sa Iyo",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Ang Al-Wāsiʿ sa mga katangian at mga paglalarawan at sa mga kaugnay nito, na anupa't walang sinumang makapagbibilang ng papuri sa Kanya"
+      "tr": "Ang Al-Wāsiʿ sa mga katangian at mga paglalarawan at sa mga kaugnay nito, na anupa't, sa pananalita ng ḥadīth: «Hindi ako nakabibilang ng pagbubunyi sa Iyo»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Hindi ako nakabibilang ng pagbubunyi sa Iyo",
+        "source": "hadith:3566",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.1": {

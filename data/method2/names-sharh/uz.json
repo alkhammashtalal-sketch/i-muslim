@@ -8846,11 +8846,11 @@
      },
      "rewrittenByReviewer": true,
      "crossCheck": {
-       "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
-       "at": "2026-11-20",
-       "model": "claude-sonnet-5-5",
-       "result": "pass",
-       "note": "Decision 199 (ب) check: the run is the Arabic «وقولُك الحقُّ» exactly (no human 8285 text in the language in data/raw); the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates the run; 41:42 quote unchanged; grammar fine."
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Decision 199 (ب) check: the run is the Arabic «وقولُك الحقُّ» exactly (no human 8285 text in the language in data/raw); the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates the run; 41:42 quote unchanged; grammar fine."
      }
     },
     {
@@ -22785,7 +22785,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "item: the translator's fail is lifted: Rowwad's 4:85 «Шоҳид» for «مقيتا» is the first of the scholar's own three glosses in the same sentence («شاهدًا حفيظًا حسيبًا»), so the span says what he reads in the run (as az, tr, bs; ms failed on Basmeih's «Maha Kuasa», not among his glosses)"
+      "note": "item: the translator's fail is lifted: Rowwad's 4:85 «Шоҳид» for «مقيتا» is the first of the scholar's own three glosses in the same sentence («شاهدًا حفيظًا حسيبًا»), so the span says what he reads in the run (as az, tr, bs; ms failed on Basmeih's «Maha Kuasa», not among his glosses); decision 211 (ب): passes, the quote holds the scholar’s own gloss in the same sentence (decision 199 (أ)): «Шоҳид» is his «شاهدًا»"
      },
      "translatorBack": "\"Allah is Witness over everything\", that is: witness, preserver and reckoner over these deeds, so He recompenses each as he deserves."
     },
@@ -25350,28 +25350,59 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ал-Восиъ — сифатлари кенг Зот; ҳеч ким Унга айтиладиган санони санаб тугата олмайди.",
-     "quotes": [],
+     "tr": "Ал-Восиъ — сифатлари шундай кенг Зотки, ҳадис сўзлари билан айтганда, «لا يحصي أحد الثناء عليه».",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصي أحد الثناء عليه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
       "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
       "scholar": "عبد الرحمن بن ناصر السعدي",
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص242",
       "url": "https://shamela.ws/book/10090/119#p5",
-      "tr": "Ал-Восиъ — сифатлари, васфлари ва уларнинг тааллуқларида шундай кенг Зотки, ҳеч ким Унга айтиладиган санони санаб тугата олмайди",
-      "quotes": []
+      "tr": "Ал-Восиъ — сифатлари, васфлари ва уларнинг тааллуқларида шундай кенг Зотки, ҳадис сўзлари билан айтганда, «لا يحصى أحد ثناء عليه»",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "لا يحصى أحد ثناء عليه",
+        "source": "hadith:3566",
+        "en": {
+         "text": "I cannot enumerate praise of you",
+         "source": "hadeethenc:3566",
+         "translator": "HadeethEnc"
+        }
+       }
+      ],
+      "back": "Al-Wasi': the Being so vast in His attributes, qualities and what relates to them that, in the hadith's words, «لا يحصى أحد ثناء عليه» (HadeethEnc's English beside it: I cannot enumerate praise of you)"
      },
-     "back": "Al-Wasi' is the One whose attributes are vast; no one can count the praise due to Him.",
+     "back": "Al-Wasi': the Being whose attributes are so vast that, in the hadith's words, «لا يحصي أحد الثناء عليه» (HadeethEnc's English beside it: I cannot enumerate praise of you).",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (uz), 2026-11-20",
-     "translatorBack": "Al-Wasi: wide in attributes; no one can count the praise due to Him.",
+     "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": null
+      "fixed": true,
+      "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); kept Arabic with HadeethEnc's English «I cannot enumerate praise of you» beside (decision 208): HadeethEnc has no Uzbek of 3566, so the Arabic stays with the English beside (decisions 135 (ب), 208); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Ал-Восиъ — сифатлари кенг Зот; ҳеч ким Унга айтиладиган санони санаб тугата олмайди.» / basis «Ал-Восиъ — сифатлари, васфлари ва уларнинг тааллуқларида шундай кенг Зотки, ҳеч ким Унга айтиладиган санони санаб тугата олмайди»"
+     },
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decisions 169, 211)",
+      "at": "2026-11-20",
+      "model": "sonnet",
+      "result": "pass",
+      "verdict": "pass",
+      "note": "Arabic run kept: HadeethEnc has no 3566 text in this language, so the Arabic «لا يحصي أحد الثناء عليه» stays with HadeethEnc's English beside it, verbatim («I cannot enumerate praise of you»); the run is not translated outside the quote; our words say the Arabic (attributes so vast), the Name and its attribute are kept, Allah's pronouns are correct, and the basis matches the item."
      }
     },
     {

@@ -21,7 +21,7 @@
 // to each other in one ayah (decisions 198 (b), 200 (a), 201 (c), 203 (b); counted by the ayah words only), an undashed vocative there
 // («أيها الناس», decision 196), the ayat of the whole sura, not four on each side (decision 196), and a pronoun it restores on the ayah's word
 // («تعبده» for «تعبد», decision 203 (a)). What an insertion may not be: a particle or preposition (decision 115), a relative noun (202 (c)), a
-// word across a stop or an ayah's end, a word at a run's edge (200 (b)), or more than one in three ayah words (the Muyassar's restatement).
+// word across a stop or an ayah's end, or a word at a run's edge (200 (b)). More than one in three ayah words was a cut too, until decision 210.
 //
 // Decision 206: (a) «ألا» and «أفلا» that open a clause of the Muyassar's own (its verb and object) drop from a run's last word, as decision 184's
 // particles do (26:124 «إذ قال لهم أخوهم هود: ألا تخشون …» is five words). (b) A whole ayah of three words or more (MIN_WHOLE) that the
@@ -30,6 +30,21 @@
 // Its `why` says 'whole'. Decision 207 (a): a preposition joined to its noun («بالله ورسوله», «للناس», «بهذا», pt 27:15) between two
 // words next to each other in the ayah is an inserted word like any other (at most two, the structure unchanged); at a run's edge it is the
 // Muyassar's own and the run ends before it (decisions 115, 200 (b)). A bare preposition, alone or with its pronoun («لهم», «به»), still cuts.
+//
+// Decision 210: past INSERT_RATIO (more than one inserted word for three ayah words) the insertions no longer cut a run; each is still at most
+// two words that leave the structure unchanged, and the run is reported whole with `why` 'chain', a warning the reviewer judges (de 3:179
+// «وإن تؤمنوا [إيمانا صادقا] وتتقوا [ربكم بطاعته] فلكم أجر عظيم»). A «و» the Muyassar writes for the ayah's «ف», or «ف» for its «و», at a
+// word's start does not cut a run either, at its first word or inside it (de 4:3 «وانكحوا ما طاب لكم من النساء»): `why` 'waw-fa'.
+// Decision 212: (a) a bare adverb with its pronoun («لديهم», «معه») cuts as a preposition with its pronoun does («لهم», decision 115);
+// (c) «ما أنا» opening the Muyassar's clause drops from a run's last words as «ونحن» does (decision 184).
+// Decision 214: (a) a preposition with its pronoun that completes the inserted word before it («بقوم [خير منهم] يحبهم», 5:54; «حجة [يعتذرون
+// بها] بعد», 4:165) is part of that insertion and does not cut; one the Muyassar inserts alone, or first, still does (decision 115). (b) The
+// interrogative hamza the Muyassar moves off the ayah's «أولو», «أولم», «أفلا» («أيقولون ذلك ولو كان آباؤهم …», 5:104) folds as «و»/«ف» do
+// (201 (b)), anywhere in a run: `why` 'hamza'. (c), with decision 218 (a): the ayah's word whose attached pronoun the Muyassar replaces by the
+// noun it names, one or two words («تحت[ها] [قصورها]», 5:12; «في[ها] [بيوت الآخرين]», 24:28), keeps the run whole: `why` 'referent'; a longer
+// phrase, a relative clause (24:20 «على[كم] [من وقع في حديث الإفك]»), or no noun at all still cut. (d) Inserted words may end at a full stop
+// where the ayah itself pauses (its «ۚ», «ۖ» …), so an interjection, two inserted words and a sentence edge together no longer hide a run
+// (5:100 «ولو أعجبك -أيها الإنسان- كثرة الخبيث وعدد أهله. فاتقوا الله»); elsewhere a stop still cuts them.
 import fs from 'node:fs'
 import { arWords, ayahWordsOf, foldWord, MUYASSAR_LANGS } from './check.mjs'
 import { wordsOf, BREAK, BLESSING, GLORY, keptIn } from './muyassar-hadith-scan.mjs'
@@ -107,8 +122,25 @@ const restored = (m, t) => {
   const suf = m.w.slice(t.w.length)
   return PRONOUN.test(suf) && PRONOUN.exec(suf)[0] === suf
 }
+/** Decisions 214 (c) and 218 (a): the ayah's word is the Muyassar's with an attached pronoun, whose referent the Muyassar names in the inserted
+ *  words after it («تحت» for «تحتها», «في» for «فيها», «على» for «عليكم», «رحمة» for «رحمته»). The noun after it is checked in wordingRuns. */
+const referent = (m, t) => {
+  if (m.w.length < 2 || t.w.length <= m.w.length) return false
+  for (const base of [m.w.replace(/ى$/, 'ي'), /ة$/.test(m.raw) ? `${m.w.slice(0, -1)}ت` : null]) {
+    if (!base || !t.w.startsWith(base)) continue
+    const suf = t.w.slice(base.length)
+    if (PRONOUN.test(suf) && PRONOUN.exec(suf)[0] === suf) return true
+  }
+  return false
+}
+/** Decision 214 (b): the ayah's interrogative hamza on «و»/«ف» and a particle («أولو», «أولم», «أفلا», «أفمن» …), which the Muyassar moves to a
+ *  word of its own («أيقولون ذلك ولو كان …»): the rest is the Muyassar's word. */
+const HAMZA_Q = /^أ([وف](?:لو|لم|لا|لما|لن|من|ما|إن|إذا|ليس|كلما))$/
+const movedHamza = (m, t) => HAMZA_Q.exec(t.w)?.[1] === m.w
 /** «و»/«ف» at the head of one of two words only: the rest is the other word (the checker's headConj, decisions 92 and 178). */
 const conjOnly = (a, b) => /^[وف]/.test(a) && a.length >= 3 && a.slice(1) === b
+/** Decision 210: the other of «و»/«ف» at a word's start («وانكحوا» for the ayah's «فانكحوا»). */
+const swapWawFa = (w) => (/^[وف]/.test(w) && w.length >= 3 ? (w[0] === 'و' ? 'ف' : 'و') + w.slice(1) : null)
 /** What the Muyassar inserts and that changes the structure, so the words are its own and the run is cut: a particle or a preposition (decision 115:
  *  «إن», «لهم», «قد»; «عن الهدى», «له موسى»), a relative noun (decision 202 (c): «ومن [الذي] يرزقكم»), or a conjunction or explaining particle
  *  that opens a clause of its own («كما», «أي», «بل», «ثم»). A noun, a name, an adjective or a word with a preposition joined to it does not
@@ -118,16 +150,31 @@ const GAP_PARTICLE = /^[وف]?(?:كما|أي|بل|ثم|أو|حتى|لكن|كي|�
 const JOINED_PARTICLE = /^[وف]?[بلك]?(?:[إأ]ن(?:ه|ها|هم|هما|هن|ك|كم|كما|كن|نا|ني)?|ما|من)$/
 // Decision 207 (a): none of these patterns reads a preposition joined to a noun («بالله», «للناس», «بهذا», «بالبعث»), so such a word is an
 // inserted word, not a cut; the joined particles («بما», «لمن», «بأن») and the bare preposition with its pronoun («لهم», «به») still cut.
-const cutsGap = (gap) => gap.some((w) => RELATIVE.test(w) || BARE_PARTICLE.test(w) || EDGE_PARTICLE.test(w) || PREPOSITION.test(w) || PREPOSITION_MORE.test(w) || GAP_PARTICLE.test(w) || JOINED_PARTICLE.test(w))
+// Decision 212 (a): a bare adverb with its pronoun («لديهم», «معه», «عندنا») cuts as «لهم» does.
+const ADVERB_PRONOUN = /^[وف]?(?:لدي|لدى|لدن|عند|مع|بين|قبل|بعد|فوق|تحت|دون|حول|خلف|وراء|أمام)(?:ه|ها|هم|هما|هن|ك|كم|كما|كن|نا|ي|ني)$/
+const cutsWord = (w) => RELATIVE.test(w) || BARE_PARTICLE.test(w) || EDGE_PARTICLE.test(w) || PREPOSITION.test(w) || PREPOSITION_MORE.test(w) || GAP_PARTICLE.test(w) || JOINED_PARTICLE.test(w) || ADVERB_PRONOUN.test(w)
+/** Decision 214 (a): a preposition with its pronoun (not a bare one, nor one with «و»/«ف»), the complement of an inserted word before it. */
+const COMPLEMENT = /^(?:فيه|فيها|فيهم|فيكم|منه|منها|منهم|منكم|عنه|عنها|عنهم|عنكم|عليه|عليها|عليهم|عليكم|علينا|إليه|إليها|إليهم|إليكم|إلينا|له|لها|لهم|لكم|لنا|لك|به|بها|بهم|بكم|بنا|بك|لي|بي|مني|عني|علي|إلي|فينا|منا|عنا|لهما|بهما|منهما|عنهما|عليهما|إليهما|فيهما)$/
+// decision 214 (a): «[خير منهم]», «[يعتذرون بها]»: the second of two inserted words, a preposition with its pronoun after a word that does not cut,
+// completes that word; alone («[لهم]») or first («[لهم خير]») it is the Muyassar's own construction and cuts (decision 115), and so it does after
+// a word with «و»/«ف», which opens a clause of the Muyassar's («علما [فعملا به] وقالا», 27:15), and after «الله» named as the speaker, where it
+// hangs on the ayah's verb before them («قال [الله لهم] إني أعلم», 2:30)
+const cutsGap = (gap) => gap.some((w, k) => cutsWord(w) && !(gap.length === 2 && k === 1 && COMPLEMENT.test(w) && !cutsWord(gap[0]) && !/^[وف]/.test(gap[0]) && gap[0] !== 'الله'))
 /** Decision 196: a vocative the Muyassar sets inside the ayah's words with no dashes («فاستمعوا له أيها الناس وأنصتوا», 7:204): «يا»,
  *  «أيها»/«أيتها», or both, and the one word called. */
 const VOCATIVE = /^(?:يا (?:أيها |أيتها )?|أيها |أيتها )\S+$/
 /** Decisions 198 (b), 200 (a), 201 (c), 203 (b): at most two words the Muyassar inserts between two words that are next to each other in one ayah,
  *  without changing the structure, do not cut a run; it is counted by the ayah's words only. */
 export const MAX_INSERTED = 2
-/** At most one inserted word for every INSERT_RATIO ayah words in a run (vocatives aside); past it, the insertions cut. */
+/** At most one inserted word for every INSERT_RATIO ayah words in a run (vocatives aside). Decision 210: past it the insertions no longer cut;
+ *  the run is reported whole with `why` 'chain' (a warning: the Muyassar's restatement, 5:45, or a real chained run, 3:179). */
 export const INSERT_RATIO = 3
 
+/** Decision 210: the inserted words (vocatives aside) are more than one for every INSERT_RATIO ayah words. */
+const chained = (gaps, ayahWords) => gaps.filter((g) => !VOCATIVE.test(g.join(' '))).reduce((a, g) => a + g.length, 0) * INSERT_RATIO > ayahWords
+
+/** The ayah's pause marks (small high letters U+06D6–U+06DC); «۞» is no pause. */
+const PAUSE = /^[\u06D6-\u06DC]+$/
 const tokenCache = new Map()
 /** The sura's words in order, one token per word of the ayah text: { raw, w, aya }, and an index of their loose keys. */
 function suraTokens(sura, near) {
@@ -135,11 +182,17 @@ function suraTokens(sura, near) {
   let t = tokenCache.get(ck)
   if (t) return t
   const toks = []
-  for (const x of near)
+  for (const x of near) {
+    // decision 214 (d): `pause` marks a word that follows a pause mark of the ayah inside it («ۚ», «ۖ» …)
+    let pause = false
     for (const m of String(x.text).matchAll(/\S+/g)) {
       const w = foldWord(arWords(m[0]).join(' '))
-      if (w) toks.push({ raw: m[0], w, aya: x.aya })
+      if (w) {
+        toks.push({ raw: m[0], w, aya: x.aya, ...(pause && toks.length && toks[toks.length - 1].aya === x.aya ? { pause: true } : {}) })
+        pause = false
+      } else if (PAUSE.test(m[0])) pause = true
     }
+  }
   const at = new Map()
   toks.forEach((tk, i) => {
     const k = looseKey(tk.w)
@@ -154,7 +207,9 @@ function suraTokens(sura, near) {
 
 const eqCache = new Map()
 /** How the Muyassar's word m stands for the ayah's token t: 'same' (the checker's folds), 'conj' (decisions 92 and 178: «و»/«ف» at the head of
- *  one of them, the run's first word only), 'pronoun' (decision 203 (a)), or false. */
+ *  one of them, the run's first word only), 'wawfa' (decision 210: «و» for the ayah's «ف» or the other way round, anywhere in a run),
+ *  'pronoun' (decision 203 (a)), 'hamza' (decision 214 (b)), 'referent' (decisions 214 (c), 218 (a): the caller checks the noun after it), or
+ *  false. */
 function wordEq(m, t, first) {
   if (m.w === t.w) return 'same'
   const k = `${m.raw}\u0000${t.raw}`
@@ -163,7 +218,14 @@ function wordEq(m, t, first) {
     r = false
     const conj = conjOnly(m.w, t.w) || conjOnly(t.w, m.w)
     if (conj || looseKey(m.w) === looseKey(t.w)) if (ayahWordsOf(m.raw, `${t.raw} ${SENTINEL}`) !== null) r = conj ? 'conj' : 'same'
+    const sw = swapWawFa(m.w)
+    if (!r && sw && /^[وف]/.test(t.w) && t.w[0] !== m.w[0] && looseKey(sw) === looseKey(t.w)) {
+      const sraw = swapWawFa(m.raw)
+      if (sw === t.w || (sraw && ayahWordsOf(sraw, `${t.raw} ${SENTINEL}`) !== null)) r = 'wawfa'
+    }
     if (!r && restored(m, t)) r = 'pronoun'
+    if (!r && movedHamza(m, t)) r = 'hamza'
+    if (!r && referent(m, t)) r = 'referent'
     if (eqCache.size > 200000) eqCache.clear()
     eqCache.set(k, r)
   }
@@ -186,7 +248,8 @@ function anLaStep(ws, raw, a, toks, p) {
 /** The runs of 6+ ayah words of `ar` that are wording of the ayat in `near` (the sura: decision 196), before any declaration is read:
  *  [{ words, ayah, text, inserted, why, before, after, refs }]. words: the Muyassar's words that are the ayah's (the count of the run); ayah: the
  *  ayah's words they stand for, one for one; text: the run as the Muyassar writes it, inserted words included; inserted: [[words …]] the gaps;
- *  why: what the scan before decision 201 (b) could not read in it ('conj', 'inserted', 'vocative', 'pronoun', 'distance'); before/after: the
+ *  why: what the scan before decision 201 (b) could not read in it ('conj', 'inserted', 'vocative', 'pronoun', 'distance'), and decision 210's
+ *  'chain' (inserted words past INSERT_RATIO) and 'waw-fa'; before/after: the
  *  Muyassar's word on each side, BREAK at a full stop, null at the end; refs: "34:1 (own)", "34:2 (±1)".
  *  A full stop (review of decision 177, on decisions 101 and 106) cuts a run only where the ayah does not go on across it: the words on its two
  *  sides must be next to each other in one ayah. So a run the Muyassar carries over a stop inside one ayah is one run (39:9 «… رحمة ربه؟
@@ -217,7 +280,8 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN, { ratio = true } = 
       if (g === 0) {
         if (stops.has(i) && !sameAyah) return null
       } else {
-        if (!sameAyah || anyStop(a + 1, i)) break
+        // decision 214 (d): the inserted words may end at a full stop where the ayah pauses (5:100 «… كثرة الخبيث [وعدد أهله]. فاتقوا الله»)
+        if (!sameAyah || anyStop(a + 1, i - 1) || (stops.has(i) && !toks[p].pause)) break
         const gap = ws.slice(a + 1, i)
         const voc = VOCATIVE.test(gap.join(' '))
         if (g > MAX_INSERTED && !voc) continue
@@ -226,16 +290,25 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN, { ratio = true } = 
       const gap = g ? ws.slice(a + 1, i) : null
       const why = g ? (VOCATIVE.test(gap.join(' ')) ? 'vocative' : 'inserted') : null
       const kind = wordEq(M[i], toks[p], false)
-      if (kind) return { idx: [i], tix: [p], e: p + 1, gap, why, kind }
+      if (kind && (kind !== 'referent' || named(i, p + 1))) return { idx: [i], tix: [p], e: p + 1, gap, why, kind }
       const al = anLaStep(ws, raw, i, toks, p)
       if (al) return { idx: Array.from({ length: al.b - i }, (_, k) => i + k), tix: Array.from({ length: al.e - p }, (_, k) => p + k), e: al.e, gap, why, kind: 'same' }
     }
     return null
   }
+  // decisions 214 (c), 218 (a): the ayah's pronoun on the word the Muyassar wrote at i is named by one or two inserted words next, after which the
+  // ayah goes on (the gap's rules are a run's: no particle, preposition or relative noun); with no noun there the word is the Muyassar's own
+  const named = (i, p) => {
+    const nx = step(i, p)
+    return !!nx && nx.why === 'inserted'
+  }
   const starts = (i) => {
     const w = ws[i]
     const keys = new Set([looseKey(w)])
     if (/^[وف]/.test(w) && w.length >= 3) keys.add(looseKey(w.slice(1)))
+    if (swapWawFa(w)) keys.add(looseKey(swapWawFa(w)))
+    // decision 214 (b): the ayah's «أولو» for the Muyassar's «ولو»
+    keys.add(looseKey(`أ${w}`))
     keys.add(looseKey(`و${w}`))
     keys.add(looseKey(`ف${w}`))
     for (let l = 1; l <= 3 && w.length - l >= 3; l++) keys.add(looseKey(w.slice(0, -l)))
@@ -251,7 +324,7 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN, { ratio = true } = 
       if (seen.has(`${i},${p}`)) continue
       let first = null
       const kind0 = wordEq(M[i], toks[p], true)
-      if (kind0) first = { idx: [i], tix: [p], e: p + 1, kind: kind0 }
+      if (kind0 && (kind0 !== 'referent' || named(i, p + 1))) first = { idx: [i], tix: [p], e: p + 1, kind: kind0 }
       else {
         const al = anLaStep(ws, raw, i, toks, p)
         if (al) first = { idx: Array.from({ length: al.b - i }, (_, k) => i + k), tix: Array.from({ length: al.e - p }, (_, k) => p + k), e: al.e, kind: 'same' }
@@ -268,32 +341,51 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN, { ratio = true } = 
       for (const pr of pairs) seen.add(`${pr.idx[0]},${pr.tix[0]}`)
       const count = (ps) => ps.reduce((a, pr) => a + pr.idx.length, 0)
       if (count(pairs) < n) continue
-      // the Muyassar weaving its own words all through the ayah's (5:45 «النفس [تقتل] بالنفس والعين [تفقأ] بالعين …») is its restatement, not
-      // words inserted in a run: past one inserted word in three ayah words, every insertion cuts (a vocative is not counted)
+      // decision 210: the Muyassar weaving its own words all through the ayah's (5:45 «النفس [تقتل] بالنفس والعين [تفقأ] بالعين …») may be its
+      // restatement, or a real run with its words chained in (3:179 «وإن تؤمنوا [إيمانا صادقا] وتتقوا [ربكم بطاعته] فلكم أجر عظيم»): past one
+      // inserted word in three ayah words (a vocative is not counted) the run is no longer cut, and is reported whole as a 'chain' for the reviewer.
+      // Its pieces cut at each insertion (the reading before decision 210) are kept aside for when another reading of these words stands (below)
       const ins = pairs.reduce((a, pr) => a + (pr.why === 'inserted' ? pr.gap.length : 0), 0)
-      const parts = [[]]
-      for (const pr of pairs) {
-        if (ratio && ins * INSERT_RATIO > count(pairs) && pr.why === 'inserted') parts.push([])
-        parts[parts.length - 1].push(pr)
-      }
-      for (const part of parts) {
-        if (count(part) < n) continue
+      const entry = (part, chain) => {
         const p0 = part[0]
         const why = new Set()
         if (p0 === first && first.kind === 'conj') why.add('conj')
+        if (chain) why.add('chain')
         for (const pr of part) {
           if (pr.kind === 'pronoun') why.add('pronoun')
+          if (pr.kind === 'wawfa') why.add('waw-fa')
+          if (pr.kind === 'hamza') why.add('hamza')
+          if (pr.kind === 'referent') why.add('referent')
           if (pr.why && pr !== p0) why.add(pr.why)
         }
         const idx = part.flatMap((pr) => pr.idx)
-        found.push({ pairs: part.map((pr, k) => (k === 0 ? { ...pr, gap: null, why: null } : pr)), idx, lo: idx[0], hi: idx[idx.length - 1], why })
+        return { pairs: part.map((pr, k) => (k === 0 ? { ...pr, gap: null, why: null } : pr)), idx, lo: idx[0], hi: idx[idx.length - 1], why, chain }
       }
+      if (!(ratio && ins * INSERT_RATIO > count(pairs))) {
+        found.push(entry(pairs, false))
+        continue
+      }
+      const pieces = [[]]
+      for (const pr of pairs) {
+        if (pr.why === 'inserted') pieces.push([])
+        pieces[pieces.length - 1].push(pr)
+      }
+      found.push({ ...entry(pairs, true), pieces: pieces.filter((pc) => count(pc) >= n).map((pc) => entry(pc, false)) })
     }
   }
+  // decision 210: a chain whose inserted words another reading takes as the ayah's own words (54:9 «قبل قومك -أيها الرسول- قوم نوح»: «قومك»
+  // for the ayah's «قوم», then «[قوم] نوح …», where «قوم نوح …» is read straight) is the worse reading of those words: its pieces stand instead
+  const readBy = new Set(found.filter((r) => !r.chain).flatMap((r) => r.idx))
+  const chosen = found.flatMap((r) => {
+    if (!r.chain) return [r]
+    const own = new Set(r.idx)
+    for (let i = r.lo; i <= r.hi; i++) if (!own.has(i) && readBy.has(i)) return r.pieces
+    return [r]
+  })
   // the same words read again in another ayah (12:96 «أعلم من الله ما لا تعلمون», and 12:86 «وأعلم …») add nothing: the first reading, the
   // nearest to the explained ayah, stands
   const kept = []
-  for (const r of found) {
+  for (const r of chosen) {
     const set = new Set(r.idx)
     if (!kept.some((k) => r.idx.every((i) => k.set.has(i)))) kept.push({ ...r, set })
   }
@@ -313,6 +405,9 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN, { ratio = true } = 
     const ayahOf = new Map()
     const why = new Set()
     const pronounAt = new Set()
+    const wawFaAt = new Set()
+    const hamzaAt = new Set()
+    const referentAt = new Set()
     const labels = []
     const label = (a) => (dOf.get(a) === 0 ? `${sura}:${a} (own)` : `${sura}:${a} (±${dOf.get(a)})`)
     let near0 = false
@@ -320,6 +415,9 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN, { ratio = true } = 
       const ayat = new Set()
       for (const pr of r.pairs) {
         if (pr.kind === 'pronoun') for (const i of pr.idx) pronounAt.add(i)
+        if (pr.kind === 'wawfa') for (const i of pr.idx) wawFaAt.add(i)
+        if (pr.kind === 'hamza') for (const i of pr.idx) hamzaAt.add(i)
+        if (pr.kind === 'referent') for (const i of pr.idx) referentAt.add(i)
         const aw = pr.tix.map((t) => toks[t].w).join(' ')
         pr.idx.forEach((i, k) => {
           if (!ayahOf.has(i)) ayahOf.set(i, k === 0 ? aw : '')
@@ -340,6 +438,12 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN, { ratio = true } = 
     why.delete('vocative')
     for (const gap of inserted) why.add(VOCATIVE.test(gap.join(' ')) ? 'vocative' : 'inserted')
     if (![...idx].some((i) => pronounAt.has(i))) why.delete('pronoun')
+    if (![...idx].some((i) => wawFaAt.has(i))) why.delete('waw-fa')
+    if (![...idx].some((i) => hamzaAt.has(i))) why.delete('hamza')
+    if (![...idx].some((i) => referentAt.has(i))) why.delete('referent')
+    // decision 210: the chain is read again on the merged run's own insertions
+    why.delete('chain')
+    if (ratio && chained(inserted, idx.length)) why.add('chain')
     // decision 196: no ayah within four of the explained ones has these words, so the scan before could not see them
     if (!near0) {
       why.add('distance')
@@ -358,6 +462,9 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN, { ratio = true } = 
       text: raw.slice(lo, hi + 1).join(' '),
       raws: raw.slice(lo, hi + 1),
       pronounAt: [...pronounAt],
+      wawFaAt: [...wawFaAt],
+      hamzaAt: [...hamzaAt],
+      referentAt: [...referentAt],
       full: ws.slice(lo, hi + 1),
       inserted,
       why: [...why],
@@ -423,6 +530,9 @@ const particle = (w) => EDGE_PARTICLE.test(w ?? '') || BARE_PARTICLE.test(w ?? '
  *  Muyassar word is not the ayah's next word (else the run would go on). A particle that ends the text opens no clause, and the run stands. */
 const TRAIL_PRONOUN = /^[وف](?:نحن|أنتم|أنتن|أنت|أنا|هن|هما|أنتما)$/
 const trailOut = (w, after) => (particle(w) || TRAIL_PRONOUN.test(w ?? '')) && after != null && after !== BREAK
+/** Decision 212 (c): «ما أنا» (and «وما أنا», «فما أنا») opening the Muyassar's clause at the run's end drops whole, as «ونحن» does: two words. */
+const trailMaAna = (words, after) => words.length >= 2 && /^[وف]?ما$/.test(words[words.length - 2]) && words[words.length - 1] === 'أنا' && after != null && after !== BREAK
+const trailCount = (words, after) => (trailMaAna(words, after) ? 2 : trailOut(words[words.length - 1], after) ? 1 : 0)
 /** Decision 182 on the leading edge (the reviews' reading of decision 173 there, 2:220 and 34:12): the mirror of a particle that opens the
  *  Muyassar's next clause is a preposition governed by the Muyassar's word before it, whose head stands outside the run: 2:220 «في» of
  *  «فيما ينفعكم» (decision 179), 34:12 «من الجن» of «وسخرنا له», 33:53 «لكم» of «وما ينبغي». A word at the start of the text or of a sentence
@@ -437,7 +547,7 @@ const leadOut = (w, before) => PREPOSITION.test(w ?? '') && before != null && be
 /** The run's words that are the ayah's wording once its excluded edges are left out: under `n` is no run (decision 173: six words whose sixth
  *  opens the Muyassar's clause are five; 33:53 «لكم أن تؤذوا رسول الله ولا أن», both edges out, is five). `before`/`after` undefined: that
  *  edge touches a declared word of the ayah, so it is the ayah's and stays. */
-const tooShort = (words, n, before, after) => words.length - (leadOut(words[0], before) ? 1 : 0) - (trailOut(words[words.length - 1], after) ? 1 : 0) < n
+const tooShort = (words, n, before, after) => words.length - (leadOut(words[0], before) ? 1 : 0) - trailCount(words, after) < n
 
 /** The words of `run` that a declared span covers: the whole run (as decision 156 reads a quote), or the stretches of 3+ words it shares with one. */
 function coverage(run, spans, text, n) {
@@ -485,6 +595,8 @@ function runCoverage(run, spans, text, n) {
 const wordingCache = new WeakMap()
 /** The words i0..j-1 of a run, with the Muyassar's text they stand in (inserted words included) and what the scan before decision 201 (b) could
  *  not read in them. */
+// Decision 210: a piece of a chain keeps 'chain' while it holds an inserted word (the run was found because the ratio no longer cuts: 12:100
+// «لطيف [التدبير] لما يشاء إنه هو العليم [بمصالح عباده] الحكيم», «لطيف» declared, is past the ratio whole, not in its undeclared piece).
 function piece(run, i0, j) {
   const words = run.words.slice(i0, j)
   if (!run.idx) return { words, refs: run.refs, text: words.join(' '), inserted: [], why: [] }
@@ -492,7 +604,7 @@ function piece(run, i0, j) {
   const inserted = []
   for (let k = 1; k < idx.length; k++) if (idx[k] > idx[k - 1] + 1) inserted.push(run.full.slice(idx[k - 1] + 1 - run.idx[0], idx[k] - run.idx[0]))
   const why = run.why.filter((w) =>
-    w === 'conj' ? i0 === 0 : w === 'pronoun' ? idx.some((i) => run.pronounAt.includes(i)) : w === 'inserted' ? inserted.some((g) => !VOCATIVE.test(g.join(' '))) : w === 'vocative' ? inserted.some((g) => VOCATIVE.test(g.join(' '))) : true,
+    w === 'conj' ? i0 === 0 : w === 'pronoun' ? idx.some((i) => run.pronounAt.includes(i)) : w === 'waw-fa' ? idx.some((i) => (run.wawFaAt ?? []).includes(i)) : w === 'hamza' ? idx.some((i) => (run.hamzaAt ?? []).includes(i)) : w === 'referent' ? idx.some((i) => (run.referentAt ?? []).includes(i)) : w === 'chain' ? inserted.some((g) => !VOCATIVE.test(g.join(' '))) : w === 'inserted' ? inserted.some((g) => !VOCATIVE.test(g.join(' '))) : w === 'vocative' ? inserted.some((g) => VOCATIVE.test(g.join(' '))) : true,
   )
   return { words, refs: run.refs, text: run.raws.slice(idx[0] - run.idx[0], idx[idx.length - 1] - run.idx[0] + 1).join(' '), inserted, why }
 }

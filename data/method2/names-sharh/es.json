@@ -19439,9 +19439,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-          "translatorBack": "\"God has power over all things\", that is: a witness, a guardian and one who takes account of these deeds, so He repays each what he deserves."
+          "status": "draft",
+          "reviewer": null,
+          "translatorBack": "\"God has power over all things\", that is: a witness, a guardian and one who takes account of these deeds, so He repays each what he deserves.",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 211 (ب), 2026-11-20",
+            "reason": "Isa Garcia’s 4:85 «Dios tiene poder sobre todas las cosas» (God has power over all things) for «وكان الله على كل شيء مقيتا», while the scholar’s «أي:» right after it says «شاهدًا حفيظًا حسيبًا» (witness, guardian, reckoner) and «فيجازي» (He repays): power (the reading of «قديرا», 70.deep.2) is not that, so in this sentence the span says another thing than the run; the whole clause is power only, no shorter span carries «مقيتا» without it, and an ayah run has no fallback (decision 152; as ms and pt 70.meaning.1) (before: passed by the language review)"
+          }
         },
         {
           "id": "name-70.meaning.2",
@@ -21620,25 +21625,60 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "Al-Wāsiʿ: Sus atributos son vastos; nadie puede contar la alabanza que Le corresponde.",
-          "quotes": [],
+          "tr": "Al-Wāsiʿ: Sus atributos son tan vastos que, en las palabras del hadiz, «لا يحصي أحد الثناء عليه».",
+          "quotes": [
+            {
+              "kind": "arabic",
+              "text": "لا يحصي أحد الثناء عليه",
+              "source": "hadith:3566",
+              "en": {
+                "text": "I cannot enumerate praise of you",
+                "source": "hadeethenc:3566",
+                "translator": "HadeethEnc"
+              }
+            }
+          ],
           "basis": {
             "ar": "الواسع الصفات والنعوت ومتعلقاتها بحيث لا يحصى أحد ثناء عليه",
             "scholar": "عبد الرحمن بن ناصر السعدي",
             "book": "تفسير أسماء الله الحسنى",
             "ref": "ص242",
             "url": "https://shamela.ws/book/10090/119#p5",
-            "tr": "Al-Wāsiʿ es Aquel cuyos atributos y cualidades y lo relacionado con ellos son tan vastos que nadie puede contar la alabanza que Le corresponde",
-            "quotes": [],
-            "back": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that no one can count the praise due to Him"
+            "tr": "Al-Wāsiʿ es Aquel cuyos atributos y cualidades y lo relacionado con ellos son tan vastos que, en las palabras del hadiz, «لا يحصى أحد ثناء عليه»",
+            "quotes": [
+              {
+                "kind": "arabic",
+                "text": "لا يحصى أحد ثناء عليه",
+                "source": "hadith:3566",
+                "en": {
+                  "text": "I cannot enumerate praise of you",
+                  "source": "hadeethenc:3566",
+                  "translator": "HadeethEnc"
+                }
+              }
+            ],
+            "back": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that, in the words of the hadith, «لا يحصى أحد ثناء عليه» (HadeethEnc's English beside it: I cannot enumerate praise of you)"
           },
-          "back": "Al-Wāsiʿ: His attributes are vast; no one can count the praise due to Him.",
+          "back": "Al-Wāsiʿ: His attributes are so vast that, in the words of the hadith, «لا يحصي أحد الثناء عليه» (HadeethEnc's English beside it: I cannot enumerate praise of you).",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-          "translatorBack": "Al-Wasi': His attributes are vast; no one can count the praise due to Him."
+          "reviewer": "claude-opus-5-5, decision 211 (أ) redraft, 2026-11-20",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); kept Arabic with HadeethEnc's English «I cannot enumerate praise of you» beside (decision 208): HadeethEnc’s Spanish «No tengo capacidad de alabarte la cantidad de veces que tus favores merecen» adds «tus favores» (Your favours), the translator’s, not in «لا أحصي ثناء عليك», and narrows a sentence about His attributes to favours; so the Arabic stays with the English beside (as 78.meaning.0); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Al-Wāsiʿ: Sus atributos son vastos; nadie puede contar la alabanza que Le corresponde.» / basis «Al-Wāsiʿ es Aquel cuyos atributos y cualidades y lo relacionado con ellos son tan vastos que nadie puede contar la alabanza que Le corresponde»"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decisions 169, 211)",
+            "at": "2026-11-20",
+            "model": "sonnet",
+            "result": "fail",
+            "verdict": "fail",
+            "note": "FAIL: the Arabic run is kept, but HadeethEnc's Spanish has a span that says it (contiguous «No tengo capacidad de alabarte», or with «la cantidad de veces que tus favores merecen»); spans of the same force are quoted in tr, hi, zh, bs, ru, so by decision 211 the item should quote it. Our words, the Arabic run and HadeethEnc's English beside it are otherwise correct; basis matches the item. For the Opus reviewer to rule."
+          }
         },
         {
           "id": "name-78.easy.1",

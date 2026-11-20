@@ -19,9 +19,8 @@ import { isWorldLang, worldLang } from '../../../shared/world-langs'
 import { worldEnglish } from '../../../shared/world-names'
 import { splitPassage } from '../../../web/src/trust/sacred'
 import { glossaryFor, translateReviewed } from './method2'
-import { runModel } from './models'
-import { translateContentMessages, itemsOf } from './prompts'
-import { dropPending, holdPending, record, refusal, takePending } from './spend'
+import { refEnglish } from './ref'
+import { dropPending, failedOut, holdPending, isLongText, noteFailed, refusal, takePending } from './spend'
 
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } })
 
@@ -88,10 +87,14 @@ export async function handleText(request: Request, env: Env, url: URL): Promise<
   if (hit) return json({ ...head, status: 'stored', text: hit.text })
 
   const key = `text:${kind}:${id}:${lang}`
+  // failed twice already (or its count unreadable): held for good, never paid for again (decision 220 (ج))
+  const gone = await failedOut(env, key)
+  if (gone) return json({ ...head, status: gone === 'failed_twice' ? 'unavailable' : 'capped', why: gone })
   if (!(await takePending(env, key))) return json({ ...head, status: 'pending' })
   let held = false
   const failed = async () => {
     held = true
+    await noteFailed(env, key)
     await holdPending(env, key)
     return json({ ...head, status: 'failed' })
   }
@@ -100,14 +103,14 @@ export async function handleText(request: Request, env: Env, url: URL): Promise<
     if (!src || src.ar.length > cfg.contentMaxChars) return json({ ...head, status: 'unavailable' })
     const slots = withSlots(src.ar, kind)
     if (!slots) return json({ ...head, status: 'unavailable' })
-    const refused = await refusal(env, request, 'anytext')
+    // al-Muyassar and a creed passage are long texts: they wait for the warm-up's phases 1 and 2 (anylang.json onDemandLong)
+    const refused = await refusal(env, request, 'anytext', isLongText(kind, id))
     if (refused) return json({ ...head, status: 'capped', why: refused })
     const w = worldLang(lang)!
     const target = { code: w.code, english: worldEnglish(w.code), script: w.script }
-    // the reviewer's own English of the Arabic: the reference the back-translation must agree with
-    const ref = await runModel(env.AI, cfg.reviewModel, translateContentMessages({ code: 'en', english: 'English', script: 'Latn' }, [slots.masked]))
-    await record(env, cfg.reviewModel, ref.usage)
-    const refEn = ref.ok ? itemsOf(ref.raw, 1)?.[0] ?? null : null
+    // the reviewer's own English of the Arabic: the reference the back-translation must agree with, kept for every
+    // language (ref.ts: read first, made and kept once)
+    const refEn = await refEnglish(env, kind, id, slots.masked)
     if (!refEn) return failed()
     const glossary = await glossaryFor(env, target)
     const r = await translateReviewed(env, target, 'content', [slots.masked], [refEn], glossary)

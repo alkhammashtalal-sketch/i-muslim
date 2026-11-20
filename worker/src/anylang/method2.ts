@@ -4,13 +4,14 @@
 // glossary's names kept); then another model reviews (reviewModel) in a fresh call that sees only the translation: it
 // names the language and translates it back into English, and the back-translation must score chrF ≥ itemPass against
 // the English (a short label: ≥ 0.2, chrF being loose on two words). A string that fails is translated once more;
-// failing again it is left out, and the reader sees the English. Each call is recorded (spend.ts).
+// failing again it is left out, and the reader sees the English. Each call is recorded, and none is made past the
+// layer's lifetime cap (spend.ts paidCall).
 import cfg from '../config/anylang.json'
 import type { Env } from '../index'
 import type { Usage } from '../llm'
 import { runModel } from './models'
 import { BASE_TERMS, backMessages, glossaryMessages, itemsOf, sameLang, translateContentMessages, translateUiMessages, type GlossaryTerm, type Target } from './prompts'
-import { record } from './spend'
+import { paidCall } from './spend'
 import { checkItem, chrf, maskArabic, unmaskArabic } from './text'
 
 /** The glossary's terms whose form must appear wherever the English names them (names, not common words). */
@@ -29,11 +30,8 @@ export const passScore = (en: string) => (short(en) ? 0.2 : cfg.itemPass)
 export type Reviewed = { out: (string | null)[]; back: (string | null)[]; score: (number | null)[]; ident: string | null; retried: number; usage: Usage; calls: number; failed: string | null }
 
 export type Call = (model: string, messages: Parameters<typeof runModel>[2]) => ReturnType<typeof runModel>
-const caller = (env: Env): Call => async (model, messages) => {
-  const r = await runModel(env.AI, model, messages)
-  await record(env, model, r.usage)
-  return r
-}
+// every call through paidCall (spend.ts): refused with no call once the layer's lifetime cap is reached, else recorded
+const caller = (env: Env): Call => (model, messages) => paidCall(env, model, messages)
 
 /** Translate and review a list: `srcs` the text given to the model (English for the interface, Arabic for content),
  *  `refs` the English each must mean (the source itself for the interface; the reviewed English, or null, for content). */
