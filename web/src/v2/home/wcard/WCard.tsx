@@ -17,7 +17,6 @@ import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type Sky
 import { useCardView, type CardView } from '../yourday/Card'
 import { lightOf, type Light } from './wcard-model'
 import { CardSkeleton, OfflineNote, useOnline } from '../sky/full/states'
-import '../sky/full/sky-full.css'
 import './wcard.css'
 
 export type WMode = 'old' | 'folded' | 'head' | 'body' | 'preview'

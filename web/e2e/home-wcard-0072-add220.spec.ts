@@ -158,17 +158,19 @@ async function measure(page: Page, box: Locator, where: string, lang: string, sc
   // the box's picture in slices of the screen's height, each with where the box's top stood in it
   const VH = page.viewportSize()!.height
   const slices: { top: number; src: string }[] = []
-  for (let y0 = 0; ; y0 += VH - 200) {
+  for (let y0 = 0; ; y0 += VH - 400) {
     const top = await box.evaluate((root, y) => {
       const sc = (root.closest('.scroll') as HTMLElement | null) ?? (document.scrollingElement as HTMLElement)
-      sc.scrollTop += root.getBoundingClientRect().top + y
+      // the box's slice a little under the screen's top, clear of the app's header (sticky over the page)
+      sc.scrollTop += root.getBoundingClientRect().top + y - 160
       return root.getBoundingClientRect().top
     }, y0)
     await page.waitForTimeout(120)
     const bb = (await box.boundingBox())!
     const shot = await page.screenshot({ clip: { x: bb.x, y: 0, width: bb.width, height: VH }, animations: 'disabled', scale: 'css' })
     slices.push({ top, src: `data:image/png;base64,${shot.toString('base64')}` })
-    if (y0 + VH - 200 >= found.height || top + found.height <= VH) break
+    if (process.env.WC_SLICES) fs.writeFileSync(path.join(process.env.WC_SLICES, `${where.replace(/\s/g, '-')}-${lang}-${scale.replace('%', '')}-${y0}.png`), shot)
+    if (y0 + VH - 400 >= found.height || top + found.height <= VH) break
   }
   const contrast = await page.evaluate(
     async ([slices, texts]) => {
@@ -189,7 +191,7 @@ async function measure(page: Page, box: Locator, where: string, lang: string, sc
         const [r, gg, b] = o.color.match(/[\d.]+/g)!.map(Number)
         const lt = lum(r, gg, b)
         // the slice that holds the whole line
-        const p = pics.find((q) => q.top + o.y >= 0 && q.top + o.y + o.h <= q.c.height)
+        const p = pics.find((q) => q.top + o.y >= 120 && q.top + o.y + o.h <= q.c.height)
         if (!p) return []
         const { c, g } = p
         const x0 = Math.max(0, Math.floor(o.x)), y0 = Math.max(0, Math.floor(p.top + o.y))
@@ -231,7 +233,8 @@ for (const lang of LANGS)
       // tall, so an open card is whole on the screen when its ground is read (the page scrolls inside .scroll)
       await page.setViewportSize({ width: 390, height: 9000 })
       await page.goto(`/?lang=${lang}&theme=light`)
-      await expect(page.locator('.day-date')).toBeVisible({ timeout: 15000 })
+      // the home drawn (the date card is the sky's under «السماء», add-on 0072-add220 §4)
+      await expect(page.locator('.v2-home')).toBeVisible({ timeout: 15000 })
       const tag = `${lang}-${scale.replace('%', '')}`
       const bad: string[] = []
       const check = (g: Gate) => {
@@ -243,6 +246,10 @@ for (const lang of LANGS)
       // sources have nothing in shows no card, add-on 0072-add177 §2), so in the 32 they are measured where shown
       await expect(page.locator('.yd-frame[data-card="name"] > [data-yd-head]')).toBeVisible({ timeout: 15000 })
       await page.waitForTimeout(2500)
+      // under «السماء» and «السماء المرسومة» the dates are the sky's: the blue date card is not repeated
+      const look = await page.evaluate(() => document.documentElement.dataset.look ?? '')
+      test.info().annotations.push({ type: 'look', description: look || 'original' })
+      if (look === 'sky' || look === 'drawn') await expect(page.locator('.day-date')).toBeHidden()
       const shown: string[] = []
       for (const id of CARDS) {
         const frame = page.locator(`.yd-frame[data-card="${id}"]`)
