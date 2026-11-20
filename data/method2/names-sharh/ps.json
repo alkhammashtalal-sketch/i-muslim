@@ -4083,7 +4083,12 @@
       {
        "kind": "arabic",
        "text": "أنت الأول فليس قبلك شيء",
-       "source": "hadith:6335"
+       "source": "hadith:6335",
+       "en": {
+        "text": "You are the First, there is nothing before You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
       }
      ],
      "back": "The Prophet (peace and blessings upon him) explained it fully and clearly, saying: {1}",
