@@ -10,6 +10,334 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:29:23",
+   "ar": "والذين جحدوا حُجج الله وأنكروا أدلته، ولقاءه يوم القيامة، أولئك ليس لهم مطمع في رحمتي لَمَّا عاينوا ما أُعِدَّ لهم من العذاب، وأولئك لهم عذاب مؤلم موجع.",
+   "sentences": [
+    "Kuma waɗanda suka musunta hujjõjin Allah, kuma suka ƙaryata dalĩlanSa, da gamuwa da Shi a Rãnar Ƙiyãma, waɗannan bã su da wani ɗammãni a cikin rahamaTa, a lõkacin da suka ga abin da aka tanadar musu na azãba, kuma waɗannan sunã da azãba mai raɗaɗi, mai cũtarwa."
+   ],
+   "text": "Kuma waɗanda suka musunta hujjõjin Allah, kuma suka ƙaryata dalĩlanSa, da gamuwa da Shi a Rãnar Ƙiyãma, waɗannan bã su da wani ɗammãni a cikin rahamaTa, a lõkacin da suka ga abin da aka tanadar musu na azãba, kuma waɗannan sunã da azãba mai raɗaɗi, mai cũtarwa.",
+   "backSentences": [
+    "And those who denied Allah's evidences, and rejected His proofs, and the meeting with Him on the Day of Resurrection, those have no hope in My mercy, when they saw what has been prepared for them of punishment, and those have a painful, hurting punishment."
+   ],
+   "backTranslation": "And those who denied Allah's evidences, and rejected His proofs, and the meeting with Him on the Day of Resurrection, those have no hope in My mercy, when they saw what has been prepared for them of punishment, and those have a painful, hurting punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:24",
+   "ar": "فلم يكن جواب قوم إبراهيم له إلا أن قال بعضهم لبعض: اقتلوه أو حرِّقوه بالنار، فألقوه فيها، فأنجاه الله منها، وجعلها عليه بردًا وسلامًا، إن في إنجائنا لإبراهيم من النار لأدلة وحججًا لقوم يصدِّقون الله ويعملون بشرعه.",
+   "sentences": [
+    "Sai jawãbin mutãnen Ibrãhĩm gare shi bai kasance ba fãce sãshinsu ya ce wa sãshi: Ku kashe shi, kõ ku ƙõnã shi da wutã, sai suka jẽfa shi a cikinta, sai Allah Ya tsĩrar da shi daga gare ta, kuma Ya mayar da ita sanyi da aminci a kansa, lalle a cikin tsĩrar da Muka yi wa Ibrãhĩm daga wutã akwai dalĩlai da hujjõji ga mutãne waɗanda ke gaskata Allah kuma sunã aiki da shari'arSa."
+   ],
+   "text": "Sai jawãbin mutãnen Ibrãhĩm gare shi bai kasance ba fãce sãshinsu ya ce wa sãshi: Ku kashe shi, kõ ku ƙõnã shi da wutã, sai suka jẽfa shi a cikinta, sai Allah Ya tsĩrar da shi daga gare ta, kuma Ya mayar da ita sanyi da aminci a kansa, lalle a cikin tsĩrar da Muka yi wa Ibrãhĩm daga wutã akwai dalĩlai da hujjõji ga mutãne waɗanda ke gaskata Allah kuma sunã aiki da shari'arSa.",
+   "backSentences": [
+    "Then the answer of Abraham's people to him was only that some of them said to others: Kill him, or burn him with fire, so they threw him into it, and Allah saved him from it, and made it coolness and safety upon him, indeed in Our saving Abraham from the fire there are proofs and evidences for people who believe Allah and act by His law."
+   ],
+   "backTranslation": "Then the answer of Abraham's people to him was only that some of them said to others: Kill him, or burn him with fire, so they threw him into it, and Allah saved him from it, and made it coolness and safety upon him, indeed in Our saving Abraham from the fire there are proofs and evidences for people who believe Allah and act by His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:25",
+   "ar": "وقال إبراهيم لقومه: يا قوم إنما عبدتم من دون الله آلهة باطلة، اتخذتموها مودة بينكم في الحياة الدنيا، تتحابون على عبادتها، وتتوادون على خدمتها، ثم يوم القيامة، يتبرأ بعضكم من بعض، ويلعن بعضكم بعضًا، ومصيركم جميعًا النار، وليس لكم ناصر يمنعكم من دخولها.",
+   "sentences": [
+    "Kuma Ibrãhĩm ya ce wa mutãnensa: Yã mutãnena, kawai kun bautã waɗansu abũbuwan bautãwa na ƙarya baicin Allah, kun riƙe su sõyayya a tsakãninku a cikin rãyuwar dũniya, kunã son jũna a kan bautarsu, kuma kunã yin sõyayya a kan hidimarsu, sa'an nan a Rãnar Ƙiyãma, sãshinku zai barrantar da kansa daga sãshi, kuma sãshinku zai la'ani sãshi, kuma makõmarku gabã ɗaya ita ce wutã, kuma bã ku da wani mataimaki da zai hana ku shigarta."
+   ],
+   "text": "Kuma Ibrãhĩm ya ce wa mutãnensa: Yã mutãnena, kawai kun bautã waɗansu abũbuwan bautãwa na ƙarya baicin Allah, kun riƙe su sõyayya a tsakãninku a cikin rãyuwar dũniya, kunã son jũna a kan bautarsu, kuma kunã yin sõyayya a kan hidimarsu, sa'an nan a Rãnar Ƙiyãma, sãshinku zai barrantar da kansa daga sãshi, kuma sãshinku zai la'ani sãshi, kuma makõmarku gabã ɗaya ita ce wutã, kuma bã ku da wani mataimaki da zai hana ku shigarta.",
+   "backSentences": [
+    "And Abraham said to his people: O my people, you have only worshipped false gods besides Allah, you took them as love between you in the life of this world, you love one another over worshipping them, and you love one another over serving them, then on the Day of Resurrection some of you will disown others, and some of you will curse others, and your destination all together is the Fire, and you have no helper who would prevent you from entering it."
+   ],
+   "backTranslation": "And Abraham said to his people: O my people, you have only worshipped false gods besides Allah, you took them as love between you in the life of this world, you love one another over worshipping them, and you love one another over serving them, then on the Day of Resurrection some of you will disown others, and some of you will curse others, and your destination all together is the Fire, and you have no helper who would prevent you from entering it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.ibrahim",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:26",
+   "ar": "فصدَّق لوطٌ إبراهيمَ وتبع ملته. وقال إبراهيم: إني تارك دار قومي إلى الأرض المباركة وهي \"الشام\"، إن الله هو العزيز الذي لا يُغَالَب، الحكيم في تدبيره.",
+   "sentences": [
+    "Sai Lũɗu ya gaskata Ibrãhĩm, kuma ya bi addininsa.",
+    "Kuma Ibrãhĩm ya ce: Lalle nĩ mai bar gidan mutãnena ne zuwa ƙasa mai albarka, ita ce Shãm, lalle Allah Shĩ ne Mabuwãyi wanda bã a rinjãyarSa, Mai hikima a cikin gudanar da al'amarinSa."
+   ],
+   "text": "Sai Lũɗu ya gaskata Ibrãhĩm, kuma ya bi addininsa. Kuma Ibrãhĩm ya ce: Lalle nĩ mai bar gidan mutãnena ne zuwa ƙasa mai albarka, ita ce Shãm, lalle Allah Shĩ ne Mabuwãyi wanda bã a rinjãyarSa, Mai hikima a cikin gudanar da al'amarinSa.",
+   "backSentences": [
+    "So Lot believed Abraham and followed his religion.",
+    "And Abraham said: I am leaving the home of my people for the blessed land, which is al-Sham; Allah is the Almighty who is not overcome, the Wise in His planning."
+   ],
+   "backTranslation": "So Lot believed Abraham and followed his religion. And Abraham said: I am leaving the home of my people for the blessed land, which is al-Sham; Allah is the Almighty who is not overcome, the Wise in His planning.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:27",
+   "ar": "ووهبنا له إسحاق ولدًا، ويعقوب من بعده وَلَدَ وَلَدٍ، وجعلنا في ذريته الأنبياء والكتب، وأعطيناه ثواب بلائه فينا، في الدنيا الذكر الحسن والولد الصالح، وإنه في الآخرة لمن الصالحين.",
+   "sentences": [
+    "Kuma Mun ba shi Ishãƙa ɗa, da Ya'aƙũba daga bayansa, ɗan ɗa, kuma Mun sanya annabãwa da littattafai a cikin zuriyarsa, kuma Mun ba shi sakamakon jarrabãwar da ya sha dõmin Mu, a dũniya kyakkyawar ambato da ɗa na kirki, kuma lalle shi a Lãhira yanã daga mutãnen kirki."
+   ],
+   "text": "Kuma Mun ba shi Ishãƙa ɗa, da Ya'aƙũba daga bayansa, ɗan ɗa, kuma Mun sanya annabãwa da littattafai a cikin zuriyarsa, kuma Mun ba shi sakamakon jarrabãwar da ya sha dõmin Mu, a dũniya kyakkyawar ambato da ɗa na kirki, kuma lalle shi a Lãhira yanã daga mutãnen kirki.",
+   "backSentences": [
+    "And We granted him Isaac as a son, and Jacob after him, a grandson, and We placed prophets and books in his offspring, and We gave him the reward of his trial for Us, in this world a good mention and a righteous child, and indeed he in the Hereafter is among the righteous."
+   ],
+   "backTranslation": "And We granted him Isaac as a son, and Jacob after him, a grandson, and We placed prophets and books in his offspring, and We gave him the reward of his trial for Us, in this world a good mention and a righteous child, and indeed he in the Hereafter is among the righteous.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:28",
+   "ar": "واذكر -أيها الرسول- لوطًا حين قال لقومه: إنكم لتأتون الفعلة القبيحة، ما تَقَدَّمكم بفعلها أحد من العالمين، أإنكم لتأتون الرجال في أدبارهم، وتقطعون على المسافرين طرقهم بفعلكم الخبيث، وتأتون في مجالسكم الأعمال المنكرة كالسخرية من الناس، وحذف المارة، وإيذائهم بما لا يليق من الأقوال والأفعال؟ وفي هذا إعلام بأنه لا يجوز أن يجتمع الناس على المنكر مما نهى الله ورسوله عنه. فلم يكن جواب قوم لوط له إلا أن قالوا: جئنا بعذاب الله إن كنت من الصادقين فيما تقول، والمنجزين لما تَعِد.",
+   "sentences": [
+    "Kuma ka tuna – yã kai Manzo – Lũɗu a lõkacin da ya ce wa mutãnensa: Lalle kũ, haƙĩƙa kunã jẽ wa mummunan aiki, wanda wani bai riga ku yin sa ba daga tãlikai, ashe, lalle kũ kunã jẽ wa maza ta bãya, kuma kunã yin fashin hanya ga matafiya da mummunan aikinku, kuma kunã aikata a cikin majalisarku abubuwan da ba su dace ba, kamar yin izgili ga mutãne, da jifan mãsu wucẽwa, da cũtar da su da abin da bai dace ba na magana da aiki?",
+    "Kuma a cikin wannan akwai sanarwa cẽwa bã ya halatta mutãne su haɗu a kan abin da ba shi da kyau na abin da Allah da ManzonSa suka hana.",
+    "Sai jawãbin mutãnen Lũɗu gare shi bai kasance ba fãce suka ce: “Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya” [Sũrar Al-Ankabut 29:29, ma'anar Alƙur'ãni ta Gummi] a cikin abin da kake fãɗa, kuma mai cika abin da kake yi musu wa'adi da shi."
+   ],
+   "text": "Kuma ka tuna – yã kai Manzo – Lũɗu a lõkacin da ya ce wa mutãnensa: Lalle kũ, haƙĩƙa kunã jẽ wa mummunan aiki, wanda wani bai riga ku yin sa ba daga tãlikai, ashe, lalle kũ kunã jẽ wa maza ta bãya, kuma kunã yin fashin hanya ga matafiya da mummunan aikinku, kuma kunã aikata a cikin majalisarku abubuwan da ba su dace ba, kamar yin izgili ga mutãne, da jifan mãsu wucẽwa, da cũtar da su da abin da bai dace ba na magana da aiki? Kuma a cikin wannan akwai sanarwa cẽwa bã ya halatta mutãne su haɗu a kan abin da ba shi da kyau na abin da Allah da ManzonSa suka hana. Sai jawãbin mutãnen Lũɗu gare shi bai kasance ba fãce suka ce: “Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya” [Sũrar Al-Ankabut 29:29, ma'anar Alƙur'ãni ta Gummi] a cikin abin da kake fãɗa, kuma mai cika abin da kake yi musu wa'adi da shi.",
+   "backSentences": [
+    "And remember – O Messenger – Lot when he said to his people: Indeed you, you come to an evil deed that no one before you has done among the worlds, you indeed come to men from behind, and you cut the road for travellers with your evil deed, and you do in your gatherings improper things, such as mocking people, and pelting passers-by, and harming them with what is not fitting of words and deeds?",
+    "And in this is an announcement that it is not permissible for people to gather upon the wrong that Allah and His Messenger forbade.",
+    "Then the answer of Lot's people to him was only that they said: “Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya” [Surah Al-Ankabut 29:29, Gummi's translation of the meanings] in what you say, and one who fulfils what you promise them."
+   ],
+   "backTranslation": "And remember – O Messenger – Lot when he said to his people: Indeed you, you come to an evil deed that no one before you has done among the worlds, you indeed come to men from behind, and you cut the road for travellers with your evil deed, and you do in your gatherings improper things, such as mocking people, and pelting passers-by, and harming them with what is not fitting of words and deeds? And in this is an announcement that it is not permissible for people to gather upon the wrong that Allah and His Messenger forbade. Then the answer of Lot's people to him was only that they said: “Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya” [Surah Al-Ankabut 29:29, Gummi's translation of the meanings] in what you say, and one who fulfils what you promise them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:29",
+     "sura": 29,
+     "aya": 29,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya",
+     "ar": "ائْتِنَا بِعَذَابِ اللَّهِ إِن كُنتَ مِنَ الصَّادِقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:29",
+   "ar": "واذكر -أيها الرسول- لوطًا حين قال لقومه: إنكم لتأتون الفعلة القبيحة، ما تَقَدَّمكم بفعلها أحد من العالمين، أإنكم لتأتون الرجال في أدبارهم، وتقطعون على المسافرين طرقهم بفعلكم الخبيث، وتأتون في مجالسكم الأعمال المنكرة كالسخرية من الناس، وحذف المارة، وإيذائهم بما لا يليق من الأقوال والأفعال؟ وفي هذا إعلام بأنه لا يجوز أن يجتمع الناس على المنكر مما نهى الله ورسوله عنه. فلم يكن جواب قوم لوط له إلا أن قالوا: جئنا بعذاب الله إن كنت من الصادقين فيما تقول، والمنجزين لما تَعِد.",
+   "sentences": [
+    "Kuma ka tuna – yã kai Manzo – Lũɗu a lõkacin da ya ce wa mutãnensa: Lalle kũ, haƙĩƙa kunã jẽ wa mummunan aiki, wanda wani bai riga ku yin sa ba daga tãlikai, ashe, lalle kũ kunã jẽ wa maza ta bãya, kuma kunã yin fashin hanya ga matafiya da mummunan aikinku, kuma kunã aikata a cikin majalisarku abubuwan da ba su dace ba, kamar yin izgili ga mutãne, da jifan mãsu wucẽwa, da cũtar da su da abin da bai dace ba na magana da aiki?",
+    "Kuma a cikin wannan akwai sanarwa cẽwa bã ya halatta mutãne su haɗu a kan abin da ba shi da kyau na abin da Allah da ManzonSa suka hana.",
+    "Sai jawãbin mutãnen Lũɗu gare shi bai kasance ba fãce suka ce: “Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya” [Sũrar Al-Ankabut 29:29, ma'anar Alƙur'ãni ta Gummi] a cikin abin da kake fãɗa, kuma mai cika abin da kake yi musu wa'adi da shi."
+   ],
+   "text": "Kuma ka tuna – yã kai Manzo – Lũɗu a lõkacin da ya ce wa mutãnensa: Lalle kũ, haƙĩƙa kunã jẽ wa mummunan aiki, wanda wani bai riga ku yin sa ba daga tãlikai, ashe, lalle kũ kunã jẽ wa maza ta bãya, kuma kunã yin fashin hanya ga matafiya da mummunan aikinku, kuma kunã aikata a cikin majalisarku abubuwan da ba su dace ba, kamar yin izgili ga mutãne, da jifan mãsu wucẽwa, da cũtar da su da abin da bai dace ba na magana da aiki? Kuma a cikin wannan akwai sanarwa cẽwa bã ya halatta mutãne su haɗu a kan abin da ba shi da kyau na abin da Allah da ManzonSa suka hana. Sai jawãbin mutãnen Lũɗu gare shi bai kasance ba fãce suka ce: “Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya” [Sũrar Al-Ankabut 29:29, ma'anar Alƙur'ãni ta Gummi] a cikin abin da kake fãɗa, kuma mai cika abin da kake yi musu wa'adi da shi.",
+   "backSentences": [
+    "And remember – O Messenger – Lot when he said to his people: Indeed you, you come to an evil deed that no one before you has done among the worlds, you indeed come to men from behind, and you cut the road for travellers with your evil deed, and you do in your gatherings improper things, such as mocking people, and pelting passers-by, and harming them with what is not fitting of words and deeds?",
+    "And in this is an announcement that it is not permissible for people to gather upon the wrong that Allah and His Messenger forbade.",
+    "Then the answer of Lot's people to him was only that they said: “Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya” [Surah Al-Ankabut 29:29, Gummi's translation of the meanings] in what you say, and one who fulfils what you promise them."
+   ],
+   "backTranslation": "And remember – O Messenger – Lot when he said to his people: Indeed you, you come to an evil deed that no one before you has done among the worlds, you indeed come to men from behind, and you cut the road for travellers with your evil deed, and you do in your gatherings improper things, such as mocking people, and pelting passers-by, and harming them with what is not fitting of words and deeds? And in this is an announcement that it is not permissible for people to gather upon the wrong that Allah and His Messenger forbade. Then the answer of Lot's people to him was only that they said: “Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya” [Surah Al-Ankabut 29:29, Gummi's translation of the meanings] in what you say, and one who fulfils what you promise them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:29",
+     "sura": 29,
+     "aya": 29,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ka zo mana da azãbar Allah, idan ka kasance daga mãsu gaskiya",
+     "ar": "ائْتِنَا بِعَذَابِ اللَّهِ إِن كُنتَ مِنَ الصَّادِقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:30",
+   "ar": "قال: رب انصرني على القوم المفسدين بإنزال العذاب عليهم؛ حيث ابتدعوا الفاحشة وأصرُّوا عليها، فاستجاب الله دعاءه.",
+   "sentences": [
+    "“Ya ce: \"Ya Ubangijĩna! Ka taimake ni a kan mutãnen nan maɓarnata.\"” [Sũrar Al-Ankabut 29:30, ma'anar Alƙur'ãni ta Gummi] – Lũɗu ya yi addu'a ta saukar da azãba a kansu;",
+    "Dõmin sun ƙirƙiri alfãsha, kuma suka dage a kanta, sai Allah Ya karɓi addu'arsa."
+   ],
+   "text": "“Ya ce: \"Ya Ubangijĩna! Ka taimake ni a kan mutãnen nan maɓarnata.\"” [Sũrar Al-Ankabut 29:30, ma'anar Alƙur'ãni ta Gummi] – Lũɗu ya yi addu'a ta saukar da azãba a kansu; Dõmin sun ƙirƙiri alfãsha, kuma suka dage a kanta, sai Allah Ya karɓi addu'arsa.",
+   "backSentences": [
+    "“He said: O my Lord, help me against the corrupting people.” [Surah Al-Ankabut 29:30, Gummi's translation of the meanings] – Lot prayed for punishment to come down on them;",
+    "Because they invented the indecency and persisted in it, so Allah answered his prayer."
+   ],
+   "backTranslation": "“He said: O my Lord, help me against the corrupting people.” [Surah Al-Ankabut 29:30, Gummi's translation of the meanings] – Lot prayed for punishment to come down on them; Because they invented the indecency and persisted in it, so Allah answered his prayer.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:30",
+     "sura": 29,
+     "aya": 30,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ya ce: \"Ya Ubangijĩna! Ka taimake ni a kan mutãnen nan maɓarnata.\"",
+     "ar": "قَالَ رَبِّ انصُرْنِي عَلَى الْقَوْمِ الْمُفْسِدِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:31",
+   "ar": "ولما جاءت الملائكة إبراهيم بالخبر السارِّ من الله بإسحاق، ومن وراء إسحاق ولده يعقوب، قالت الملائكة لإبراهيم: إنا مهلكو أهل قرية قوم لوط، وهي \"سدوم\"؛ إنَّ أهلها كانوا ظالمي أنفسهم بمعصيتهم لله.",
+   "sentences": [
+    "Kuma a lõkacin da Mala'iku suka je wa Ibrãhĩm da bushãra mai daɗi daga Allah game da Ishãƙa, kuma bayan Ishãƙa ɗansa Ya'aƙũba, Mala'iku suka ce wa Ibrãhĩm: Lalle mũ mãsu halaka mutãnen alƙaryar mutãnen Lũɗu ne, ita ce Sadũm;",
+    "Lalle mutãnenta sun kasance mãsu zãlunta kansu sabõda sãɓa wa Allah da suka yi."
+   ],
+   "text": "Kuma a lõkacin da Mala'iku suka je wa Ibrãhĩm da bushãra mai daɗi daga Allah game da Ishãƙa, kuma bayan Ishãƙa ɗansa Ya'aƙũba, Mala'iku suka ce wa Ibrãhĩm: Lalle mũ mãsu halaka mutãnen alƙaryar mutãnen Lũɗu ne, ita ce Sadũm; Lalle mutãnenta sun kasance mãsu zãlunta kansu sabõda sãɓa wa Allah da suka yi.",
+   "backSentences": [
+    "And when the angels came to Abraham with the glad tidings from Allah about Isaac, and after Isaac his son Jacob, the angels said to Abraham: We are the destroyers of the people of the town of Lot's people, it is Sodom;",
+    "Its people were wronging themselves by disobeying Allah."
+   ],
+   "backTranslation": "And when the angels came to Abraham with the glad tidings from Allah about Isaac, and after Isaac his son Jacob, the angels said to Abraham: We are the destroyers of the people of the town of Lot's people, it is Sodom; Its people were wronging themselves by disobeying Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:32",
+   "ar": "قال إبراهيم للملائكة: إنَّ فيها لوطًا وليس من الظالمين، فقالت الملائكة له: نحن أعلم بمن فيها، لننجِّينَّه وأهله من الهلاك الذي سينزل بأهل قريته إلا امرأته كانت من الباقين الهالكين.",
+   "sentences": [
+    "Ibrãhĩm ya ce wa Mala'iku: Lalle a cikinta akwai Lũɗu, kuma bã shi daga mãsu zãlunci, sai Mala'iku suka ce masa: “Mũ ne mafiya sani ga waɗanda suke a cikinta, lalle munã tsĩrar da shi da mutãnensa” [Sũrar Al-Ankabut 29:32, ma'anar Alƙur'ãni ta Gummi] daga halakar da za ta sauka a kan mutãnen alƙaryar, fãce mãtarsa, ta kasance daga waɗanda suka rage, mãsu halaka."
+   ],
+   "text": "Ibrãhĩm ya ce wa Mala'iku: Lalle a cikinta akwai Lũɗu, kuma bã shi daga mãsu zãlunci, sai Mala'iku suka ce masa: “Mũ ne mafiya sani ga waɗanda suke a cikinta, lalle munã tsĩrar da shi da mutãnensa” [Sũrar Al-Ankabut 29:32, ma'anar Alƙur'ãni ta Gummi] daga halakar da za ta sauka a kan mutãnen alƙaryar, fãce mãtarsa, ta kasance daga waɗanda suka rage, mãsu halaka.",
+   "backSentences": [
+    "Abraham said to the angels: In it is Lot, and he is not among the wrongdoers, so the angels said to him: “Mũ ne mafiya sani ga waɗanda suke a cikinta, lalle munã tsĩrar da shi da mutãnensa” [Surah Al-Ankabut 29:32, Gummi's translation of the meanings] from the destruction that will come down upon the people of his town, except his wife, who was among those who remained, the perishing."
+   ],
+   "backTranslation": "Abraham said to the angels: In it is Lot, and he is not among the wrongdoers, so the angels said to him: “Mũ ne mafiya sani ga waɗanda suke a cikinta, lalle munã tsĩrar da shi da mutãnensa” [Surah Al-Ankabut 29:32, Gummi's translation of the meanings] from the destruction that will come down upon the people of his town, except his wife, who was among those who remained, the perishing.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:32",
+     "sura": 29,
+     "aya": 32,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Mũ ne mafiya sani ga waɗanda suke a cikinta, lalle munã tsĩrar da shi da mutãnensa",
+     "ar": "نَحْنُ أَعْلَمُ بِمَن فِيهَا ۖ لَنُنَجِّيَنَّهُ وَأَهْلَهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:33",
+   "ar": "ولما جاءت الملائكة لوطًا ساءه ذلك؛ لأنه ظنهم ضيوفًا من البشر، وحزن بسبب وجودهم؛ لعلمه خبث فعل قومه، وقالوا له: لا تَخَفْ علينا لن يصل إلينا قومك، ولا تحزن مما أخبرناك مِن أنا مهلكوهم، إنَّا منجُّوك من العذاب النازل بقومك ومنجُّو أهلك معك إلا أمرأتك، فإنها هالكة فيمن يهلك مِن قومها.",
+   "sentences": [
+    "Kuma a lõkacin da Mala'iku suka je wa Lũɗu, hakan ya ɓãta masa rai;",
+    "Dõmin ya yi zaton su bãƙi ne daga mutãne, kuma ya yi baƙin ciki sabõda su;",
+    "Sabõda saninsa da mũnin aikin mutãnensa, kuma suka ce masa: Kada ka ji tsõro a kanmu, mutãnenka bã zã su isa gare mu ba, kuma kada ka yi baƙin ciki sabõda abin da muka gaya maka cẽwa mu mãsu halaka su ne, lalle mu mãsu tsĩrar da kai ne daga azãbar da ke sauka a kan mutãnenka, da mãsu tsĩrar da iyãlanka tãre da kai, fãce mãtarka, to, lalle ita mai halaka ce a cikin waɗanda ke halaka daga mutãnenta."
+   ],
+   "text": "Kuma a lõkacin da Mala'iku suka je wa Lũɗu, hakan ya ɓãta masa rai; Dõmin ya yi zaton su bãƙi ne daga mutãne, kuma ya yi baƙin ciki sabõda su; Sabõda saninsa da mũnin aikin mutãnensa, kuma suka ce masa: Kada ka ji tsõro a kanmu, mutãnenka bã zã su isa gare mu ba, kuma kada ka yi baƙin ciki sabõda abin da muka gaya maka cẽwa mu mãsu halaka su ne, lalle mu mãsu tsĩrar da kai ne daga azãbar da ke sauka a kan mutãnenka, da mãsu tsĩrar da iyãlanka tãre da kai, fãce mãtarka, to, lalle ita mai halaka ce a cikin waɗanda ke halaka daga mutãnenta.",
+   "backSentences": [
+    "And when the angels came to Lot, that distressed him;",
+    "Because he thought them to be guests from among people, and he grieved because of their presence;",
+    "Because he knew the evil of his people's deed, and they said to him: Do not fear for us, your people will not reach us, and do not grieve over what we told you, that we are going to destroy them, we are the ones who will save you from the punishment coming down upon your people, and those who will save your family with you, except your wife, for she is one who perishes among those who perish of her people."
+   ],
+   "backTranslation": "And when the angels came to Lot, that distressed him; Because he thought them to be guests from among people, and he grieved because of their presence; Because he knew the evil of his people's deed, and they said to him: Do not fear for us, your people will not reach us, and do not grieve over what we told you, that we are going to destroy them, we are the ones who will save you from the punishment coming down upon your people, and those who will save your family with you, except your wife, for she is one who perishes among those who perish of her people.",
+   "glossaryTerms": [
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:34",
+   "ar": "إنا منزلون على أهل هذه القرية عذابًا من السماء؛ بسبب معصيتهم لله وارتكابهم الفاحشة.",
+   "sentences": [
+    "“Lalle mũ, mãsu saukar da azãba ne daga sama a kan mutãnen wannan alƙarya” [Sũrar Al-Ankabut 29:34, ma'anar Alƙur'ãni ta Gummi];",
+    "Sabõda sãɓa wa Allah da suka yi, da aikata alfãsha."
+   ],
+   "text": "“Lalle mũ, mãsu saukar da azãba ne daga sama a kan mutãnen wannan alƙarya” [Sũrar Al-Ankabut 29:34, ma'anar Alƙur'ãni ta Gummi]; Sabõda sãɓa wa Allah da suka yi, da aikata alfãsha.",
+   "backSentences": [
+    "“Lalle mũ, mãsu saukar da azãba ne daga sama a kan mutãnen wannan alƙarya” [Surah Al-Ankabut 29:34, Gummi's translation of the meanings];",
+    "Because of their disobedience to Allah and their committing the indecency."
+   ],
+   "backTranslation": "“Lalle mũ, mãsu saukar da azãba ne daga sama a kan mutãnen wannan alƙarya” [Surah Al-Ankabut 29:34, Gummi's translation of the meanings]; Because of their disobedience to Allah and their committing the indecency.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:34",
+     "sura": 29,
+     "aya": 34,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle mũ, mãsu saukar da azãba ne daga sama a kan mutãnen wannan alƙarya",
+     "ar": "إِنَّا مُنزِلُونَ عَلَىٰ أَهْلِ هَٰذِهِ الْقَرْيَةِ رِجْزًا مِّنَ السَّمَاءِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:29:35",
    "ar": "ولقد أبقينا مِن ديار قوم لوط آثارًا بينة لقوم يعقلون العبر، فينتفعون بها.",
    "sentences": [
