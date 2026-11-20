@@ -2146,7 +2146,21 @@
   "points.q": "Mwelekeo wa Kibla",
   "standIn": "Anga limekokotolewa kwa Makka hadi utakapochagua mji wako.",
   "tempNow": "Joto sasa {n}",
-  "failed": "Anga halikuweza kuonyeshwa sasa, hivyo la asili limeonyeshwa."
+  "failed": "Anga halikuweza kuonyeshwa sasa, hivyo la asili limeonyeshwa.",
+  "names.sky": "Anga",
+  "names.drawn": "Anga lililochorwa",
+  "prevLook": "Mwonekano uliopita",
+  "backTo": "Rudi kwake",
+  "before": "Kabla yake: {name}",
+  "changed": "Mwonekano umebadilishwa kuwa “{name}”",
+  "undo": "Tendua",
+  "wx.thunder": "Radi na umeme",
+  "wx.fog": "Ukungu",
+  "wx.after": "Baada ya mvua",
+  "wx.dust": "Vumbi",
+  "qiblaLabel": "Kibla",
+  "offline": "Uko nje ya mtandao; kinachoonyeshwa kimehifadhiwa kwenye kifaa chako",
+  "waitNet": "Kitaonekana chenyewe muunganisho wa intaneti utakaporudi."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

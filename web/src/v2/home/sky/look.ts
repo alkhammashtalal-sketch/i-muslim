@@ -1,13 +1,40 @@
-// «مظهر يومك» (relay/w1/0072-talal-sky-options.md, improvement 6): the top of «يومك» as it is («الأصلي», the default,
-// unchanged to the pixel) or one of the three «سماء» instruments. Kept with the other settings (imuslim.settings.v1,
-// web/src/settings.ts), so it travels with them to iCloud and the backup file. Tiny on purpose: the default path loads
-// nothing of the sky but this file.
-export const HOME_LOOKS = ['original', 'khalil', 'zaman', 'maghribi'] as const
+// «مظهر يومك»: the top of «يومك». Kept with the other settings (imuslim.settings.v1, web/src/settings.ts), so it travels
+// with them to iCloud and the backup file. Tiny on purpose: the settings and the app read only this file.
+// - add-on 0072-add220 §4 and add221 §2: «السماء» (the real sky, full width, no instrument ring) is the new default.
+// - add222 §1 (a standing rule): no look is ever removed. «الأصلي» (today's home), «السماء المرسومة» (the earlier drawn
+//   design, add226 §1) and the three «سماء» instruments stay choices. A reader who chose a look keeps it; only a reader
+//   on the old default (nothing stored: «الأصلي» was never written while it was the default) moves to «السماء».
+// - add223 «مظهر يومك» and «تراجع»: the six in this order, and the last three looks the reader left (`lookHistory`), so
+//   «الشكل السابق» and the toast's «تراجع» can bring one back in one tap.
+export const HOME_LOOKS = ['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi'] as const
 export type HomeLook = (typeof HOME_LOOKS)[number]
-export const HOME_LOOK_DEFAULT: HomeLook = 'original'
+export const HOME_LOOK_DEFAULT: HomeLook = 'sky'
 export const isHomeLook = (x: unknown): x is HomeLook => typeof x === 'string' && (HOME_LOOKS as readonly string[]).includes(x)
-/** A stored value → the look; anything unknown (an older app, a typo, nothing) is «الأصلي». */
+/** A stored value → the look; anything unknown (an older app, a typo, nothing) is the default, «السماء». */
 export const homeLookOf = (x: unknown): HomeLook => (isHomeLook(x) ? x : HOME_LOOK_DEFAULT)
+/** The three looks drawn by the instruments' engine (their window and ring). */
+export type InstrumentLook = 'khalil' | 'zaman' | 'maghribi'
+export const isInstrument = (look: HomeLook): look is InstrumentLook => look === 'khalil' || look === 'zaman' || look === 'maghribi'
+/** add226 §1: every look but «الأصلي» changes the sky alone; under it the newest prayer card, «يومك», cards and veil. */
+export const changesSkyOnly = (look: HomeLook) => look !== 'original'
+
+/** How many earlier looks are kept (add222 §2: «the last three looks»). */
+export const LOOK_HISTORY_MAX = 3
+/** A stored history → the looks it names, newest first, known looks only, no repeats, at most three. */
+export function lookHistoryOf(x: unknown): HomeLook[] {
+  if (!Array.isArray(x)) return []
+  const out: HomeLook[] = []
+  for (const v of x) if (isHomeLook(v) && !out.includes(v)) out.push(v)
+  return out.slice(0, LOOK_HISTORY_MAX)
+}
+/** The settings' change when the reader picks `next` while on `current` with `history`: the look left goes first in
+ *  the history (the one picked leaves it), so «ارجع إليه» always names the look just before this one. Choosing the
+ *  look already on changes nothing. */
+export function lookChange(current: HomeLook, history: readonly HomeLook[], next: HomeLook): { look: HomeLook; lookHistory: HomeLook[] } | null {
+  if (next === current) return null
+  const h = [current, ...history.filter((x) => x !== current && x !== next)].slice(0, LOOK_HISTORY_MAX)
+  return { look: next, lookHistory: h }
+}
 
 // The qibla's mark on the compass looks (Talal's consolidated decision 1.2, 4 November 17:50): B, the flat seal, for
 // everyone by default; A, the cube, the person's own choice in «مظهر يومك». Kept with the other settings on the device
@@ -17,5 +44,6 @@ export type QiblaStyle = (typeof QIBLA_STYLES)[number]
 export const QIBLA_DEFAULT: QiblaStyle = 'B'
 /** A stored value → the style; anything unknown or absent is B. */
 export const qiblaOf = (x: unknown): QiblaStyle => (x === 'A' || x === 'B' ? x : QIBLA_DEFAULT)
-/** The looks that draw the qibla (the compass ring of options 1 and 3; Muhammad Zaman's ring has none). */
-export const drawsQibla = (look: HomeLook) => look === 'khalil' || look === 'maghribi'
+/** The looks that draw the qibla: the compass ring of options 1 and 3, and «السماء» on its horizon at night (add223
+ *  NightHome; Muhammad Zaman's ring has none). */
+export const drawsQibla = (look: HomeLook) => look === 'khalil' || look === 'maghribi' || look === 'sky'

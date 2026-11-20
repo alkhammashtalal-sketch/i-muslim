@@ -2155,7 +2155,21 @@
   "points.q": "Inda alƙibla take",
   "standIn": "Ana lissafa sararin sama don Makka har sai ka zaɓi garinka.",
   "tempNow": "Zafin yanayi yanzu {n}",
-  "failed": "Ba a iya nuna sararin sama yanzu ba, don haka ana nuna na asali."
+  "failed": "Ba a iya nuna sararin sama yanzu ba, don haka ana nuna na asali.",
+  "names.sky": "Sararin sama",
+  "names.drawn": "Sararin sama da aka zana",
+  "prevLook": "Siffar da ta gabata",
+  "backTo": "Koma gare ta",
+  "before": "Kafin ita: {name}",
+  "changed": "An canza siffa zuwa “{name}”",
+  "undo": "Soke",
+  "wx.thunder": "Tsawa da walƙiya",
+  "wx.fog": "Hazo",
+  "wx.after": "Bayan ruwan sama",
+  "wx.dust": "Ƙura",
+  "qiblaLabel": "Alƙibla",
+  "offline": "Ba ku da haɗin intanet; abin da ake nunawa an adana shi a na’urarku",
+  "waitNet": "Zai bayyana da kansa idan haɗin intanet ya dawo."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

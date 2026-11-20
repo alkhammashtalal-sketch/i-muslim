@@ -2187,7 +2187,21 @@
   "points.q": "Direksiyon ng qiblah",
   "standIn": "Kinakalkula ang langit para sa Makkah hanggang piliin mo ang lungsod mo.",
   "tempNow": "Temperatura ngayon {n}",
-  "failed": "Hindi maipakita ang langit ngayon, kaya ipinapakita ang orihinal."
+  "failed": "Hindi maipakita ang langit ngayon, kaya ipinapakita ang orihinal.",
+  "names.sky": "Ang langit",
+  "names.drawn": "Ang iginuhit na langit",
+  "prevLook": "Nakaraang anyo",
+  "backTo": "Bumalik dito",
+  "before": "Bago iyon: {name}",
+  "changed": "Pinalitan ang anyo ng “{name}”",
+  "undo": "I-undo",
+  "wx.thunder": "Bagyong may kulog",
+  "wx.fog": "Hamog",
+  "wx.after": "Pagkatapos ng ulan",
+  "wx.dust": "Alikabok",
+  "qiblaLabel": "Qiblah",
+  "offline": "Offline ka; ang nakikita mo ay naka-save sa iyong device",
+  "waitNet": "Kusang lalabas kapag bumalik ang koneksyon sa internet."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

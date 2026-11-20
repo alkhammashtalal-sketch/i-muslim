@@ -2069,7 +2069,21 @@
   "points.q": "朝向方向",
   "standIn": "在您选择城市之前，天空按麦加计算。",
   "tempNow": "当前气温 {n}",
-  "failed": "目前无法显示天空，因此显示原版。"
+  "failed": "目前无法显示天空，因此显示原版。",
+  "names.sky": "天空",
+  "names.drawn": "手绘天空",
+  "prevLook": "上一个外观",
+  "backTo": "恢复它",
+  "before": "再之前：{name}",
+  "changed": "外观已改为“{name}”",
+  "undo": "撤销",
+  "wx.thunder": "雷暴",
+  "wx.fog": "雾",
+  "wx.after": "雨后",
+  "wx.dust": "沙尘",
+  "qiblaLabel": "朝向",
+  "offline": "你已离线，显示的内容保存在你的设备上",
+  "waitNet": "网络恢复后会自动显示。"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",
