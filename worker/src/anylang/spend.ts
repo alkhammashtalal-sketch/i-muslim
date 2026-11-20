@@ -60,33 +60,27 @@ export async function refusal(env: Env, request: Request, scope: 'anyui' | 'anyt
 export async function record(env: Env, model: string, usage: Usage, also?: string): Promise<void> {
   const usd = costUsd(model, usage)
   const day = riyadhDay()
+  const UPSERT = `INSERT INTO spend_daily (day, scope, tokens_in, tokens_out, usd, calls) VALUES (?, ?, ?, ?, ?, 1)
+       ON CONFLICT(day, scope) DO UPDATE SET tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out, usd = usd + excluded.usd, calls = calls + 1`
   try {
-    const row = await env.DB.prepare(
-      `INSERT INTO spend_daily (day, scope, tokens_in, tokens_out, usd, calls) VALUES (?, ?, ?, ?, ?, 1)
-       ON CONFLICT(day, scope) DO UPDATE SET tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out, usd = usd + excluded.usd, calls = calls + 1
-       RETURNING usd, alerted`,
-    )
-      .bind(day, SCOPE, usage.in, usage.out, usd)
-      .first<{ usd: number; alerted: string | null }>()
+    // One batch (one D1 transaction): the layer's day, the month's usage, and the warm-up's day and total are written
+    // together or not at all, so no failure can leave one line counted and another not (the month's budget or the
+    // warm-up's ceiling behind the day's cap). The alert line after, from the day's row the batch returned.
+    const stmts = [
+      env.DB.prepare(`${UPSERT}\n       RETURNING usd, alerted`).bind(day, SCOPE, usage.in, usage.out, usd),
+      env.DB.prepare(
+        `INSERT INTO usage_monthly (month, llm_calls, tokens_in, tokens_out) VALUES (?, 1, ?, ?)
+       ON CONFLICT(month) DO UPDATE SET llm_calls = llm_calls + 1, tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out`,
+      ).bind(riyadhMonth(), usage.in, usage.out),
+    ]
+    if (also) for (const d of [day, WARM_TOTAL]) stmts.push(env.DB.prepare(UPSERT).bind(d, also, usage.in, usage.out, usd))
+    const rs = await env.DB.batch(stmts)
+    const row = rs[0]?.results?.[0] as { usd: number; alerted: string | null } | undefined
     if (row && !row.alerted && row.usd >= cfg.alertAt * cfg.dailyBudgetUsd) {
       const at = new Date().toISOString()
       const won = await env.DB.prepare('UPDATE spend_daily SET alerted = ? WHERE day = ? AND scope = ? AND alerted IS NULL').bind(at, day, SCOPE).run()
       if (won.meta?.changes) console.log(JSON.stringify({ evt: 'anylang_spend_alert', day, usd: Math.round(row.usd * 100) / 100, cap: cfg.dailyBudgetUsd, at: cfg.alertAt }))
     }
-    await env.DB.prepare(
-      `INSERT INTO usage_monthly (month, llm_calls, tokens_in, tokens_out) VALUES (?, 1, ?, ?)
-       ON CONFLICT(month) DO UPDATE SET llm_calls = llm_calls + 1, tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out`,
-    )
-      .bind(riyadhMonth(), usage.in, usage.out)
-      .run()
-    if (also)
-      for (const d of [day, WARM_TOTAL])
-        await env.DB.prepare(
-          `INSERT INTO spend_daily (day, scope, tokens_in, tokens_out, usd, calls) VALUES (?, ?, ?, ?, ?, 1)
-           ON CONFLICT(day, scope) DO UPDATE SET tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out, usd = usd + excluded.usd, calls = calls + 1`,
-        )
-          .bind(d, also, usage.in, usage.out, usd)
-          .run()
   } catch (e) {
     console.log(JSON.stringify({ evt: 'anylang_spend_record_failed', error: String(e instanceof Error ? e.message : e).slice(0, 120) }))
   }

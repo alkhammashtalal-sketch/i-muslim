@@ -166,6 +166,44 @@ describe('the warm-up’s money lines (anylang.json warm, spend.ts warmRefusal):
     expect(total.usd).toBeCloseTo(layer.usd - (cfg.dailyBudgetUsd * cfg.alertAt - 0.0001), 9)
     expect((db.prepare('SELECT llm_calls FROM usage_monthly').get() as { llm_calls: number }).llm_calls).toBe(2)
   })
+  it('a call’s rows are written together or not at all: a failed alert line never skips the month; a failed warm-up row leaves no line half counted', async () => {
+    const { env, db } = envFor()
+    // D1's batch is one transaction; the test adapter's is not, so it is made one here
+    const d1 = env.DB as unknown as { batch: (s: { all: () => Promise<unknown> }[]) => Promise<unknown[]> }
+    d1.batch = async (stmts) => {
+      db.exec('BEGIN')
+      try {
+        const rs: unknown[] = []
+        for (const s of stmts) rs.push(await s.all())
+        db.exec('COMMIT')
+        return rs
+      } catch (e) {
+        db.exec('ROLLBACK')
+        throw e
+      }
+    }
+    const logs: string[] = []
+    const log = console.log
+    console.log = (s: string) => void logs.push(String(s))
+    try {
+      // (1) the alert line fails: the day and the month are still counted
+      db.exec("CREATE TRIGGER no_alert BEFORE UPDATE OF alerted ON spend_daily BEGIN SELECT RAISE(ABORT, 'alert down'); END;")
+      db.prepare('INSERT INTO spend_daily (day, scope, usd) VALUES (?, ?, ?)').run(riyadhDay(), 'anylang', cfg.dailyBudgetUsd * cfg.alertAt)
+      await record(env, cfg.translateModel, { in: 1000, out: 1000 }, WARM_SCOPE)
+      expect((db.prepare('SELECT llm_calls FROM usage_monthly').get() as { llm_calls: number } | undefined)?.llm_calls).toBe(1)
+      expect((db.prepare("SELECT calls FROM spend_daily WHERE day = 'total' AND scope = ?").get(WARM_SCOPE) as { calls: number }).calls).toBe(1)
+      db.exec('DROP TRIGGER no_alert')
+      // (2) the warm-up's total cannot be written: nothing of this call is counted anywhere, and it is logged
+      db.exec(`CREATE TRIGGER no_total BEFORE UPDATE ON spend_daily WHEN NEW.day = 'total' BEGIN SELECT RAISE(ABORT, 'total down'); END;`)
+      const before = db.prepare('SELECT day, scope, calls, usd FROM spend_daily ORDER BY day, scope').all()
+      await record(env, cfg.translateModel, { in: 1000, out: 1000 }, WARM_SCOPE)
+      expect(db.prepare('SELECT day, scope, calls, usd FROM spend_daily ORDER BY day, scope').all()).toEqual(before)
+      expect((db.prepare('SELECT llm_calls FROM usage_monthly').get() as { llm_calls: number }).llm_calls).toBe(1)
+    } finally {
+      console.log = log
+    }
+    expect(logs.filter((l) => l.includes('"evt":"anylang_spend_record_failed"'))).toHaveLength(2)
+  })
 })
 
 describe('the warm-up’s units (warm.ts): resumable, idempotent', () => {
