@@ -26838,10 +26838,11 @@
           },
           "rewrittenByReviewer": true,
           "crossCheck": {
-            "by": "pending: other-model check of the Opus rewrite (decision 169, decision 190)",
-            "at": null,
-            "result": "pending",
-            "note": "awaits a new Sonnet check of the basis (the item passed in 86d28e6e1) after the Opus rework of 2026-11-20 (the Sonnet note of 86d28e6e1 is answered there)"
+            "by": "claude-sonnet-5-5, other-model check of the Opus rework (decision 169, decision 190)",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Quote «يديه إليه أن يردهما صفراً» matches HadeethEnc 5499 ar letter for letter (diacritics aside). Says وممن يمد يديه… with the quote as object of 伸ばす者 (no 手 of ours); ويدعو عباده إلى دعائه = しもべたちを…祈りに招き, ويعدهم بالإجابة = 応えを約束されます; nothing added. Grammar fine; the opening «…者に対して。» is a fragment but mirrors the elliptical Arabic واو + جار ومجرور, acceptable."
           }
         },
         {
