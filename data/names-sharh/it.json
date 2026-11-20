@@ -3940,7 +3940,7 @@
    }
   },
   "52": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Fattāh: Colui che giudica tra i Suoi servi, con i Suoi giudizi legislativi, i Suoi giudizi decretativi e i giudizi della retribuzione, che ha aperto con la Sua benevolenza le intuizioni dei veritieri, e ha aperto"
@@ -3969,28 +3969,6 @@
      "tr": "E apre i cuori alla Sua conoscenza e al Suo amore, e apre ai Suoi servi le porte della misericordia e del sostentamento.",
      "basis": {
       "tr": "i loro cuori alla Sua conoscenza, al Suo amore e al ritorno a Lui, e ha aperto ai Suoi servi le porte della misericordia e dei sostentamenti vari."
-     }
-    },
-    "easy.2": {
-     "tr": "«Le Grazie che Allāh dona agli uomini non possono essere trattenute da nessuno».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Le Grazie che Allāh dona agli uomini non possono essere trattenute da nessuno",
-       "source": "quran:35:2",
-       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
-      }
-     ],
-     "basis": {
-      "tr": "L'Altissimo ha detto: «Le Grazie che Allāh dona agli uomini non possono essere trattenute da nessuno»",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "Le Grazie che Allāh dona agli uomini non possono essere trattenute da nessuno",
-        "source": "quran:35:2",
-        "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
-       }
-      ]
      }
     },
     "deep.1": {

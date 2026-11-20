@@ -3872,7 +3872,7 @@
    }
   },
   "52": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Fattāh adalah Dzat yang memutuskan perkara di antara hamba-hamba-Nya dengan hukum-hukum syar'i-Nya, hukum-hukum takdir-Nya dan hukum-hukum balasan-Nya, yang dengan kelembutan-Nya membuka mata hati orang-orang yang jujur, dan membuka"
@@ -3901,28 +3901,6 @@
      "tr": "Dia membuka hati untuk mengenal-Nya dan mencintai-Nya, dan membuka bagi hamba-hamba-Nya pintu rahmat dan rezeki.",
      "basis": {
       "tr": "hati mereka untuk mengenal-Nya, mencintai-Nya dan kembali kepada-Nya, serta membuka bagi hamba-hamba-Nya pintu-pintu rahmat dan berbagai rezeki"
-     }
-    },
-    "easy.2": {
-     "tr": "«Apa saja di antara rahmat Allah yang dianugerahkan kepada manusia, maka tidak ada yang dapat menahannya».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Apa saja di antara rahmat Allah yang dianugerahkan kepada manusia, maka tidak ada yang dapat menahannya",
-       "source": "quran:35:2",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ],
-     "basis": {
-      "tr": "Allah Ta'ala berfirman: «Apa saja di antara rahmat Allah yang dianugerahkan kepada manusia, maka tidak ada yang dapat menahannya; dan apa saja yang ditahan-Nya maka tidak ada yang sanggup untuk melepaskannya setelah itu»",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "Apa saja di antara rahmat Allah yang dianugerahkan kepada manusia, maka tidak ada yang dapat menahannya; dan apa saja yang ditahan-Nya maka tidak ada yang sanggup untuk melepaskannya setelah itu",
-        "source": "quran:35:2",
-        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-       }
-      ]
      }
     },
     "deep.1": {

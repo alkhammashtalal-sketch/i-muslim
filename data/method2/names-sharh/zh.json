@@ -14782,13 +14782,13 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (zh), 2026-11-20",
+          "status": "draft",
+          "reviewer": null,
           "translatorBack": "{whatever mercy Allah grants you, none can hold it back}; no one can withhold it.",
           "review": {
-            "status": "pass",
-            "fixed": true,
-            "note": "basis: the brackets «﴿ ﴾» left around our « » taken out"
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 195 sweep (card 52, 35:2), 2026-11-20",
+            "reason": "item and basis (decision 195): Makeen's 35:2 «无论安拉赏赐你们什么恩惠» renders «يفتح» (opens) «赏赐» (bestow), and the opening is the very attribute this card's plain sentence and its basis show by this ayah, so the run loses what card 52 quotes it for; no span of 35:2 in this translation says «يفتح»; an ayah run has no fallback"
           }
         },
         {
