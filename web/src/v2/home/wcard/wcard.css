@@ -266,9 +266,10 @@ button.wc {
 .wc-ar.is-center {
   text-align: center;
 }
+/* folded, as on the board (tools/build.py card_text): Amiri 21 px, line-height 1.9 */
 .wc-ar.is-folded {
-  font-size: 1.25rem;
-  line-height: 1.75;
+  font-size: 1.3125rem;
+  line-height: 1.9;
 }
 .wc-plain {
   display: block;
