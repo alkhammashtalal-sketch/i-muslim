@@ -7655,6 +7655,303 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:87",
+   "ar": "الله وحده المتفرد بالألوهية لجميع الخلق، ليجمعنكم يوم القيامة، الذي لا شك فيه، للحساب والجزاء. ولا أحد أصدق من الله حديثًا فيما أخبر به.",
+   "sentences": [
+    "Somente Allah é Aquele que é único na divindade sobre toda a criação; Ele vos reunirá no Dia da Ressurreição, sobre o qual não há dúvida, para o ajuste de contas e a retribuição.",
+    "E ninguém é mais veraz do que Allah em fala, naquilo de que informou."
+   ],
+   "text": "Somente Allah é Aquele que é único na divindade sobre toda a criação; Ele vos reunirá no Dia da Ressurreição, sobre o qual não há dúvida, para o ajuste de contas e a retribuição. E ninguém é mais veraz do que Allah em fala, naquilo de que informou.",
+   "backSentences": [
+    "Allah alone is the One unique in divinity over all creation; He will gather you on the Day of Resurrection, about which there is no doubt, for the reckoning and recompense.",
+    "And no one is more truthful than Allah in speech, in what He has informed."
+   ],
+   "backTranslation": "Allah alone is the One unique in divinity over all creation; He will gather you on the Day of Resurrection, about which there is no doubt, for the reckoning and recompense. And no one is more truthful than Allah in speech, in what He has informed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:89",
+   "ar": "تمنَّى المنافقون لكم أيها المؤمنون، لو تنكرون حقيقة ما آمنت به قلوبكم، مثلما أنكروه بقلوبهم، فتكونون معهم في الإنكار سواء، فلا تتخذوا منهم أصفياء لكم، حتى يهاجروا في سبيل الله، برهانًا على صدق إيمانهم، فإن أعرضوا عما دعوا إليه، فخذوهم أينما كانوا واقتلوهم، ولا تتخذوا منهم وليّاً من دون الله ولا نصيرًا تستنصرونه به.",
+   "sentences": [
+    "Os hipócritas desejaram para vós, ó crentes, que negásseis a verdade daquilo em que os vossos corações creram, assim como eles a negaram com os seus corações, de modo que fôsseis iguais a eles na negação; então não tomeis deles amigos íntimos, até que emigrem no caminho de Allah, como prova da veracidade da sua fé; e se se afastarem do que foram chamados, prendei-os onde quer que estejam e matai-os, e não tomeis deles protetor, além de Allah, nem socorredor a quem peçais socorro."
+   ],
+   "text": "Os hipócritas desejaram para vós, ó crentes, que negásseis a verdade daquilo em que os vossos corações creram, assim como eles a negaram com os seus corações, de modo que fôsseis iguais a eles na negação; então não tomeis deles amigos íntimos, até que emigrem no caminho de Allah, como prova da veracidade da sua fé; e se se afastarem do que foram chamados, prendei-os onde quer que estejam e matai-os, e não tomeis deles protetor, além de Allah, nem socorredor a quem peçais socorro.",
+   "backSentences": [
+    "The hypocrites wished for you, O believers, that you would deny the truth of what your hearts believed, just as they denied it with their hearts, so that you would be equal with them in denial; so do not take close friends from them, until they emigrate in the way of Allah, as proof of the truth of their faith; and if they turn away from what they were called to, seize them wherever they are and kill them, and do not take from them a protector, besides Allah, nor a helper whose help you seek."
+   ],
+   "backTranslation": "The hypocrites wished for you, O believers, that you would deny the truth of what your hearts believed, just as they denied it with their hearts, so that you would be equal with them in denial; so do not take close friends from them, until they emigrate in the way of Allah, as proof of the truth of their faith; and if they turn away from what they were called to, seize them wherever they are and kill them, and do not take from them a protector, besides Allah, nor a helper whose help you seek.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:90",
+   "ar": "لكن الذين يتصلون بقوم بينكم وبينهم عهد وميثاق فلا تقاتلوهم، وكذلك الذين أتَوا إليكم وقد ضاقت صدورهم وكرهوا أن يقاتلوكم، كما كرهوا أن يقاتلوا قومهم، فلم يكونوا معكم ولا مع قومهم، فلا تقاتلوهم، ولو شاء الله تعالى لسلَّطهم عليكم، فلقاتلوكم مع أعدائكم من المشركين، ولكن الله تعالى صرفهم عنكم بفضله وقدرته، فإن تركوكم فلم يقاتلوكم، وانقادوا اليكم مستسلمين، فليس لكم عليهم من طريق لقتالهم.",
+   "sentences": [
+    "Mas aqueles que se ligam a um povo entre o qual e vós há pacto e aliança, não os combatais; e do mesmo modo os que vieram a vós com o peito constrangido e relutaram em combater-vos, assim como relutaram em combater o seu povo, de modo que não estiveram nem convosco nem com o seu povo, não os combatais; e “se Allah quisesse, haver-Ihes-ia dado poder sobre vós, e eles vos haveriam combatido” [4:90, tradução do significado, Nasr] – Exaltado seja Ele –, junto com os vossos inimigos dentre os idólatras; mas Allah, Exaltado seja, afastou-os de vós pelo Seu favor e pelo Seu poder; então, se vos deixarem e não vos combaterem, e se submeterem a vós, rendidos, não tendes contra eles caminho para os combater."
+   ],
+   "text": "Mas aqueles que se ligam a um povo entre o qual e vós há pacto e aliança, não os combatais; e do mesmo modo os que vieram a vós com o peito constrangido e relutaram em combater-vos, assim como relutaram em combater o seu povo, de modo que não estiveram nem convosco nem com o seu povo, não os combatais; e “se Allah quisesse, haver-Ihes-ia dado poder sobre vós, e eles vos haveriam combatido” [4:90, tradução do significado, Nasr] – Exaltado seja Ele –, junto com os vossos inimigos dentre os idólatras; mas Allah, Exaltado seja, afastou-os de vós pelo Seu favor e pelo Seu poder; então, se vos deixarem e não vos combaterem, e se submeterem a vós, rendidos, não tendes contra eles caminho para os combater.",
+   "backSentences": [
+    "But those who connect with a people between whom and you there is a pact and covenant, do not fight them; and likewise those who came to you with constricted chests and were reluctant to fight you, as they were reluctant to fight their own people, so that they were neither with you nor with their people, do not fight them; and \"if Allah had willed, He would have given them power over you, and they would have fought you\" [4:90, translation of the meaning, Nasr] - Exalted be He -, together with your enemies among the polytheists; but Allah, Exalted be He, turned them away from you by His favour and His power; so if they leave you and do not fight you, and submit to you, surrendering, you have no way against them to fight them."
+   ],
+   "backTranslation": "But those who connect with a people between whom and you there is a pact and covenant, do not fight them; and likewise those who came to you with constricted chests and were reluctant to fight you, as they were reluctant to fight their own people, so that they were neither with you nor with their people, do not fight them; and \"if Allah had willed, He would have given them power over you, and they would have fought you\" [4:90, translation of the meaning, Nasr] - Exalted be He -, together with your enemies among the polytheists; but Allah, Exalted be He, turned them away from you by His favour and His power; so if they leave you and do not fight you, and submit to you, surrendering, you have no way against them to fight them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:90",
+     "sura": 4,
+     "aya": 90,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "se Allah quisesse, haver-Ihes-ia dado poder sobre vós, e eles vos haveriam combatido",
+     "ar": "وَلَوْ شَاءَ اللَّهُ لَسَلَّطَهُمْ عَلَيْكُمْ فَلَقَاتَلُوكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:93",
+   "ar": "ومن يَعْتَدِ على مؤمن فيقتله عن عمد بغير حق فعاقبته جهنم، خالدًا فيها مع سخط الله تعالى عليه وطَرْدِهِ من رحمته، إن جازاه على ذنبه وأعدَّ الله له أشد العذاب بسبب ما ارتكبه من هذه الجناية العظيمة. ولكنه سبحانه يعفو ويتفضل على أهل الإيمان فلا يجازيهم بالخلود في جهنم.",
+   "sentences": [
+    "E quem agredir um crente e o matar deliberadamente, sem direito, a sua consequência é o Inferno, nele permanecendo, com a ira de Allah, Exaltado seja, sobre ele e o seu afastamento da Sua misericórdia, se o retribuir pelo seu pecado, e Allah lhe preparou o mais severo castigo, por causa desse grave crime que cometeu.",
+    "Mas Ele, glorificado seja, perdoa e concede favor aos que têm fé, e não os retribui com a permanência eterna no Inferno."
+   ],
+   "text": "E quem agredir um crente e o matar deliberadamente, sem direito, a sua consequência é o Inferno, nele permanecendo, com a ira de Allah, Exaltado seja, sobre ele e o seu afastamento da Sua misericórdia, se o retribuir pelo seu pecado, e Allah lhe preparou o mais severo castigo, por causa desse grave crime que cometeu. Mas Ele, glorificado seja, perdoa e concede favor aos que têm fé, e não os retribui com a permanência eterna no Inferno.",
+   "backSentences": [
+    "And whoever attacks a believer and kills him deliberately, without right, his consequence is Hell, remaining in it, with the wrath of Allah, Exalted be He, upon him and his removal from His mercy, if He repays him for his sin, and Allah has prepared for him the severest punishment, because of this grave crime he committed.",
+    "But He, glorified be He, pardons and bestows favour on the people of faith, and does not repay them with eternal stay in Hell."
+   ],
+   "backTranslation": "And whoever attacks a believer and kills him deliberately, without right, his consequence is Hell, remaining in it, with the wrath of Allah, Exalted be He, upon him and his removal from His mercy, if He repays him for his sin, and Allah has prepared for him the severest punishment, because of this grave crime he committed. But He, glorified be He, pardons and bestows favour on the people of faith, and does not repay them with eternal stay in Hell.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:95",
+   "ar": "لا يتساوى المتخلفون عن الجهاد في سبيل الله -غير أصحاب الأعذار منهم- والمجاهدون في سبيل الله، بأموالهم وأنفسهم، فضَّل الله تعالى المجاهدين على القاعدين، ورفع منزلتهم درجة عالية في الجنة، وقد وعد الله كلا من المجاهدين بأموالهم وأنفسهم والقاعدين من أهل الأعذار الجنة لِما بذلوا وضحَّوا في سبيل الحق، وفضَّل الله تعالى المجاهدين على القاعدين ثوابًا جزيلا.",
+   "sentences": [
+    "Não se igualam os que ficam para trás do combate no caminho de Allah – exceto os que têm escusas dentre eles – “e os lutadores no caminho de Allah, com suas riquezas e com si mesmos” [4:95, tradução do significado, Nasr]; “Allah prefere os lutadores” [4:95, tradução do significado, Nasr] – Exaltado seja Ele – sobre os que ficam, e elevou a sua posição a um alto grau no Paraíso; e Allah prometeu a ambos, aos que combatem com as suas riquezas e consigo mesmos e aos que ficam por terem escusas, o Paraíso, pelo que dispensaram e sacrificaram na causa da verdade; e Allah, Exaltado seja, preferiu os lutadores aos que ficam, com abundante recompensa."
+   ],
+   "text": "Não se igualam os que ficam para trás do combate no caminho de Allah – exceto os que têm escusas dentre eles – “e os lutadores no caminho de Allah, com suas riquezas e com si mesmos” [4:95, tradução do significado, Nasr]; “Allah prefere os lutadores” [4:95, tradução do significado, Nasr] – Exaltado seja Ele – sobre os que ficam, e elevou a sua posição a um alto grau no Paraíso; e Allah prometeu a ambos, aos que combatem com as suas riquezas e consigo mesmos e aos que ficam por terem escusas, o Paraíso, pelo que dispensaram e sacrificaram na causa da verdade; e Allah, Exaltado seja, preferiu os lutadores aos que ficam, com abundante recompensa.",
+   "backSentences": [
+    "Those who lag behind from fighting in the way of Allah - except those with excuses among them - are not equal to \"and the fighters in the way of Allah, with their wealth and with themselves\" [4:95, translation of the meaning, Nasr]; \"Allah prefers the fighters\" [4:95, translation of the meaning, Nasr] - Exalted be He - over those who stay behind, and raised their station to a high degree in Paradise; and Allah promised both, those who fight with their wealth and themselves and those who stay behind having excuses, Paradise, for what they gave and sacrificed in the cause of truth; and Allah, Exalted be He, preferred the fighters over those who stay behind, with abundant reward."
+   ],
+   "backTranslation": "Those who lag behind from fighting in the way of Allah - except those with excuses among them - are not equal to \"and the fighters in the way of Allah, with their wealth and with themselves\" [4:95, translation of the meaning, Nasr]; \"Allah prefers the fighters\" [4:95, translation of the meaning, Nasr] - Exalted be He - over those who stay behind, and raised their station to a high degree in Paradise; and Allah promised both, those who fight with their wealth and themselves and those who stay behind having excuses, Paradise, for what they gave and sacrificed in the cause of truth; and Allah, Exalted be He, preferred the fighters over those who stay behind, with abundant reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:95",
+     "sura": 4,
+     "aya": 95,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e os lutadores no caminho de Allah, com suas riquezas e com si mesmos",
+     "ar": "وَالْمُجَاهِدُونَ فِي سَبِيلِ اللَّهِ بِأَمْوَالِهِمْ وَأَنفُسِهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "4:95",
+     "sura": 4,
+     "aya": 95,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Allah prefere os lutadores",
+     "ar": "فَضَّلَ اللَّهُ الْمُجَاهِدِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:96",
+   "ar": "هذا الثواب الجزيل منازل عالية في الجنات من الله تعالى لخاصة عباده المجاهدين في سبيله، ومغفرة لذنوبهم ورحمة واسعة ينعمون فيها. وكان الله غفورًا لمن تاب إليه وأناب، رحيمًا بأهل طاعته، المجاهدين في سبيله.",
+   "sentences": [
+    "Essa recompensa abundante são moradas elevadas nos jardins, da parte de Allah, Exaltado seja, para os Seus servos eleitos que combatem no Seu caminho, e perdão para os seus pecados e uma ampla misericórdia em que gozam deleite.",
+    "E Allah é Perdoador para quem se volta arrependido para Ele, Misericordiador para com os que Lhe obedecem, os que combatem no Seu caminho."
+   ],
+   "text": "Essa recompensa abundante são moradas elevadas nos jardins, da parte de Allah, Exaltado seja, para os Seus servos eleitos que combatem no Seu caminho, e perdão para os seus pecados e uma ampla misericórdia em que gozam deleite. E Allah é Perdoador para quem se volta arrependido para Ele, Misericordiador para com os que Lhe obedecem, os que combatem no Seu caminho.",
+   "backSentences": [
+    "This abundant reward is high stations in the gardens, from Allah, Exalted be He, for His chosen servants who fight in His way, and forgiveness for their sins and a wide mercy in which they enjoy delight.",
+    "And Allah is Forgiving to whoever turns to Him repentant, Merciful to the people of His obedience, those who fight in His way."
+   ],
+   "backTranslation": "This abundant reward is high stations in the gardens, from Allah, Exalted be He, for His chosen servants who fight in His way, and forgiveness for their sins and a wide mercy in which they enjoy delight. And Allah is Forgiving to whoever turns to Him repentant, Merciful to the people of His obedience, those who fight in His way.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:97",
+   "ar": "إن الذين توفَّاهم الملائكة وقد ظلموا أنفسهم بقعودهم في دار الكفر وترك الهجرة، تقول لهم الملائكة توبيخًا لهم: في أي شيء كنتم من أمر دينكم؟ فيقولون: كنا ضعفاء في أرضنا، عاجزين عن دفع الظلم والقهر عنا، فيقولون لهم توبيخا: ألم تكن أرض الله واسعة فتخرجوا من أرضكم إلى أرض أخرى بحيث تأمنون على دينكم؟ فأولئك مثواهم النار، وقبح هذا المرجع والمآب.",
+   "sentences": [
+    "Por certo, aqueles a quem os anjos recolhem as almas, tendo sido injustos consigo mesmos por permanecerem na terra da descrença e abandonarem a emigração, os anjos lhes dizem, em repreensão: Em que situação estáveis quanto à vossa religião?",
+    "E dizem: Éramos fracos na nossa terra, incapazes de repelir a injustiça e a opressão de nós; então lhes dizem, em repreensão: Não era a terra de Allah vasta, de modo que saísseis da vossa terra para outra terra em que estivésseis seguros quanto à vossa religião?",
+    "Esses têm por morada o Fogo, e quão feio é esse destino e retorno."
+   ],
+   "text": "Por certo, aqueles a quem os anjos recolhem as almas, tendo sido injustos consigo mesmos por permanecerem na terra da descrença e abandonarem a emigração, os anjos lhes dizem, em repreensão: Em que situação estáveis quanto à vossa religião? E dizem: Éramos fracos na nossa terra, incapazes de repelir a injustiça e a opressão de nós; então lhes dizem, em repreensão: Não era a terra de Allah vasta, de modo que saísseis da vossa terra para outra terra em que estivésseis seguros quanto à vossa religião? Esses têm por morada o Fogo, e quão feio é esse destino e retorno.",
+   "backSentences": [
+    "Indeed, those whose souls the angels take, having wronged themselves by staying in the land of disbelief and abandoning emigration, the angels say to them, in rebuke: In what condition were you regarding your religion?",
+    "And they say: We were weak in our land, incapable of repelling injustice and oppression from us; then they say to them, in rebuke: Was the land of Allah not vast, so that you could leave your land for another land in which you would be safe regarding your religion?",
+    "Those have the Fire as their abode, and how ugly is this destination and return."
+   ],
+   "backTranslation": "Indeed, those whose souls the angels take, having wronged themselves by staying in the land of disbelief and abandoning emigration, the angels say to them, in rebuke: In what condition were you regarding your religion? And they say: We were weak in our land, incapable of repelling injustice and oppression from us; then they say to them, in rebuke: Was the land of Allah not vast, so that you could leave your land for another land in which you would be safe regarding your religion? Those have the Fire as their abode, and how ugly is this destination and return.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:98",
+   "ar": "ويعذر من ذاك المصير العجزة من الرجال والنساء والصغار الذين لا يقدرون على دفع القهر والظلم عنهم، ولا يعرفون طريقًا يخلصهم مما هم فيه من المعاناة.",
+   "sentences": [
+    "E são escusados desse destino os incapazes, dentre homens, mulheres e crianças, que não conseguem repelir a opressão e a injustiça de si e não conhecem caminho que os livre do sofrimento em que estão."
+   ],
+   "text": "E são escusados desse destino os incapazes, dentre homens, mulheres e crianças, que não conseguem repelir a opressão e a injustiça de si e não conhecem caminho que os livre do sofrimento em que estão.",
+   "backSentences": [
+    "And excused from that destination are the incapable, among men, women and children, who cannot repel oppression and injustice from themselves and do not know a way that would free them from the suffering they are in."
+   ],
+   "backTranslation": "And excused from that destination are the incapable, among men, women and children, who cannot repel oppression and injustice from themselves and do not know a way that would free them from the suffering they are in.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:99",
+   "ar": "فهؤلاء الضعفاء هم الذين يُرجى لهم من الله تعالى العفو؛ لعلمه تعالى بحقيقة أمرهم. وكان الله عفوًا غفورًا.",
+   "sentences": [
+    "Estes fracos são aqueles para quem se espera, da parte de Allah, Exaltado seja, o perdão;",
+    "pelo conhecimento d'Ele, Exaltado seja, da verdade da sua situação.",
+    "E Allah é Indulgente, Perdoador."
+   ],
+   "text": "Estes fracos são aqueles para quem se espera, da parte de Allah, Exaltado seja, o perdão; pelo conhecimento d'Ele, Exaltado seja, da verdade da sua situação. E Allah é Indulgente, Perdoador.",
+   "backSentences": [
+    "These weak ones are those for whom pardon is hoped from Allah, Exalted be He;",
+    "because of His knowledge, Exalted be He, of the truth of their situation.",
+    "And Allah is Pardoning, Forgiving."
+   ],
+   "backTranslation": "These weak ones are those for whom pardon is hoped from Allah, Exalted be He; because of His knowledge, Exalted be He, of the truth of their situation. And Allah is Pardoning, Forgiving.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:101",
+   "ar": "وإذا سافرتم -أيها المؤمنون- في أرض الله، فلا حرج ولا إثم عليكم في قصر الصلاة إن خفتم من عدوان الكفار عليكم في حال صلاتكم، وكانت غالب أسفار المسلمين في بدء الإسلام مخوفة، والقصر رخصة في السفر حال الأمن أو الخوف. إن الكافرين مجاهرون لكم بعداوتهم، فاحذروهم.",
+   "sentences": [
+    "E quando viajardes – ó crentes – pela terra de Allah, não há constrangimento nem culpa sobre vós em encurtar a oração, se temerdes a agressão dos descrentes contra vós durante a vossa oração; e a maior parte das viagens dos muçulmanos no início do Islam era temerosa, sendo o encurtamento uma concessão na viagem, em segurança ou em temor.",
+    "Por certo, os descrentes vos manifestam abertamente a sua inimizade; guardai-vos deles."
+   ],
+   "text": "E quando viajardes – ó crentes – pela terra de Allah, não há constrangimento nem culpa sobre vós em encurtar a oração, se temerdes a agressão dos descrentes contra vós durante a vossa oração; e a maior parte das viagens dos muçulmanos no início do Islam era temerosa, sendo o encurtamento uma concessão na viagem, em segurança ou em temor. Por certo, os descrentes vos manifestam abertamente a sua inimizade; guardai-vos deles.",
+   "backSentences": [
+    "And when you travel - O believers - in the land of Allah, there is no constraint or sin on you in shortening the prayer, if you fear the aggression of the disbelievers against you during your prayer; and most of the travels of the Muslims at the beginning of Islam were fearful, the shortening being a concession in travel, in safety or in fear.",
+    "Indeed, the disbelievers openly show you their enmity; beware of them."
+   ],
+   "backTranslation": "And when you travel - O believers - in the land of Allah, there is no constraint or sin on you in shortening the prayer, if you fear the aggression of the disbelievers against you during your prayer; and most of the travels of the Muslims at the beginning of Islam were fearful, the shortening being a concession in travel, in safety or in fear. Indeed, the disbelievers openly show you their enmity; beware of them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.kuffar",
+    "m.muminun",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:102",
+   "ar": "وإذا كنت -أيها النبي- في ساحة القتال، فأردت أن تصلي بهم، فلتقم جماعة منهم معك للصلاة، وليأخذوا سلاحهم، فإذا سجد هؤلاء فلتكن الجماعة الأخرى من خلفكم في مواجهة عدوكم، وتتم الجماعة الأولى ركعتهم الثانية ويُسلِّمون، ثم تأتي الجماعة الأخرى التي لم تبدأ الصلاة فليأتموا بك في ركعتهم الأولى، ثم يكملوا بأنفسهم ركعتهم الثانية، وليحذروا مِن عدوهم وليأخذوا أسلحتهم. ودَّ الجاحدون لدين الله أن تغفُلوا عن سلاحكم وزادكم؛ ليحملوا عليكم حملة واحدة فيقضوا عليكم، ولا إثم عليكم حينئذ إن كان بكم أذى من مطر، أو كنتم في حال مرض، أن تتركوا أسلحتكم، مع أخذ الحذر. إن الله تعالى أعدَّ للجاحدين لدينه عذابًا يهينهم، ويخزيهم.",
+   "sentences": [
+    "E quando estiveres – ó Profeta – no campo de batalha e quiseres orar com eles, que um grupo deles se levante contigo para a oração e tome as suas armas; e quando estes se prosternarem, que o outro grupo fique atrás de vós, de frente para o vosso inimigo; e o primeiro grupo completa a sua segunda unidade e dá a saudação final; depois vem o outro grupo, que não começou a oração, e que o siga na sua primeira unidade, e então completem por si mesmos a sua segunda unidade, e que se acautelem do seu inimigo e tomem as suas armas.",
+    "Os que negam a religião de Allah desejam que vos descuideis das vossas armas e da vossa provisão;",
+    "para que se lancem sobre vós de uma só vez e vos eliminem; e não há culpa sobre vós então, “se sois molestados pela chuva ou estais enfermos” [4:102, tradução do significado, Nasr], em deixardes as vossas armas, tomando precaução.",
+    "Por certo, Allah, Exaltado seja, preparou para os que negam a Sua religião um castigo que os humilha e os desonra."
+   ],
+   "text": "E quando estiveres – ó Profeta – no campo de batalha e quiseres orar com eles, que um grupo deles se levante contigo para a oração e tome as suas armas; e quando estes se prosternarem, que o outro grupo fique atrás de vós, de frente para o vosso inimigo; e o primeiro grupo completa a sua segunda unidade e dá a saudação final; depois vem o outro grupo, que não começou a oração, e que o siga na sua primeira unidade, e então completem por si mesmos a sua segunda unidade, e que se acautelem do seu inimigo e tomem as suas armas. Os que negam a religião de Allah desejam que vos descuideis das vossas armas e da vossa provisão; para que se lancem sobre vós de uma só vez e vos eliminem; e não há culpa sobre vós então, “se sois molestados pela chuva ou estais enfermos” [4:102, tradução do significado, Nasr], em deixardes as vossas armas, tomando precaução. Por certo, Allah, Exaltado seja, preparou para os que negam a Sua religião um castigo que os humilha e os desonra.",
+   "backSentences": [
+    "And when you are - O Prophet - on the battlefield and wish to pray with them, let a group of them stand with you for prayer and take their weapons; and when these prostrate, let the other group be behind you, facing your enemy; and the first group completes its second unit and gives the final salutation; then the other group comes, which has not begun the prayer, and let it follow him in its first unit, and then complete by themselves their second unit, and let them be wary of their enemy and take their weapons.",
+    "Those who deny the religion of Allah wish that you would be neglectful of your weapons and your provisions;",
+    "so that they may attack you in one onslaught and finish you off; and there is no sin on you then, \"if you are troubled by rain or are ill\" [4:102, translation of the meaning, Nasr], in laying down your weapons, while taking precaution.",
+    "Indeed, Allah, Exalted be He, has prepared for those who deny His religion a punishment that humiliates and disgraces them."
+   ],
+   "backTranslation": "And when you are - O Prophet - on the battlefield and wish to pray with them, let a group of them stand with you for prayer and take their weapons; and when these prostrate, let the other group be behind you, facing your enemy; and the first group completes its second unit and gives the final salutation; then the other group comes, which has not begun the prayer, and let it follow him in its first unit, and then complete by themselves their second unit, and let them be wary of their enemy and take their weapons. Those who deny the religion of Allah wish that you would be neglectful of your weapons and your provisions; so that they may attack you in one onslaught and finish you off; and there is no sin on you then, \"if you are troubled by rain or are ill\" [4:102, translation of the meaning, Nasr], in laying down your weapons, while taking precaution. Indeed, Allah, Exalted be He, has prepared for those who deny His religion a punishment that humiliates and disgraces them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.salah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:102",
+     "sura": 4,
+     "aya": 102,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "se sois molestados pela chuva ou estais enfermos",
+     "ar": "إِن كَانَ بِكُمْ أَذًى مِّن مَّطَرٍ أَوْ كُنتُم مَّرْضَىٰ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:4:103",
    "ar": "فإذا أدَّيتم الصلاة، فأديموا ذكر الله في جميع أحوالكم، فإذا زال الخوف فأدُّوا الصلاة كاملة، ولا تفرِّطوا فيها فإنها واجبة في أوقات معلومة في الشرع.",
    "sentences": [
@@ -7668,6 +7965,361 @@
    "glossaryTerms": [
     "m.allah",
     "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:104",
+   "ar": "ولا تضعفوا في طلب عدوكم وقتاله، إن تكونوا تتألمون من القتال وآثاره، فأعداؤكم كذلك يتألمون منه أشد الألم، ومع ذلك لا يكفون عن قتالكم، فأنتم أولى بذلك منهم، لما ترجونه من الثواب والنصر والتأييد، وهم لا يرجون ذلك. وكان الله عليمًا بكل أحوالكم، حكيمًا في أمره وتدبيره.",
+   "sentences": [
+    "E não vos debiliteis na busca do vosso inimigo e no seu combate; se sofreis com o combate e os seus efeitos, os vossos inimigos também sofrem com ele a dor mais intensa, e mesmo assim não deixam de vos combater; vós sois mais dignos disso do que eles, pelo que esperais de recompensa, vitória e apoio, e eles não esperam isso.",
+    "E Allah é Onisciente de todas as vossas condições, Sábio na Sua ordem e na Sua condução."
+   ],
+   "text": "E não vos debiliteis na busca do vosso inimigo e no seu combate; se sofreis com o combate e os seus efeitos, os vossos inimigos também sofrem com ele a dor mais intensa, e mesmo assim não deixam de vos combater; vós sois mais dignos disso do que eles, pelo que esperais de recompensa, vitória e apoio, e eles não esperam isso. E Allah é Onisciente de todas as vossas condições, Sábio na Sua ordem e na Sua condução.",
+   "backSentences": [
+    "And do not weaken in seeking your enemy and fighting him; if you suffer from the fighting and its effects, your enemies likewise suffer from it the most intense pain, and yet they do not cease fighting you; you are worthier of that than they, for what you hope of reward, victory and support, and they do not hope for that.",
+    "And Allah is All-Knowing of all your conditions, Wise in His command and governance."
+   ],
+   "backTranslation": "And do not weaken in seeking your enemy and fighting him; if you suffer from the fighting and its effects, your enemies likewise suffer from it the most intense pain, and yet they do not cease fighting you; you are worthier of that than they, for what you hope of reward, victory and support, and they do not hope for that. And Allah is All-Knowing of all your conditions, Wise in His command and governance.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:106",
+   "ar": "واطلب من الله تعالى المغفرة في جميع أحوالك، إن الله تعالى كان غفورًا لمن يرجو فضله ونوال مغفرته، رحيمًا به.",
+   "sentences": [
+    "E pede a Allah, Exaltado seja, o perdão em todas as tuas condições; por certo, Allah, Exaltado seja, é Perdoador para quem espera o Seu favor e a obtenção do Seu perdão, Misericordiador para com ele."
+   ],
+   "text": "E pede a Allah, Exaltado seja, o perdão em todas as tuas condições; por certo, Allah, Exaltado seja, é Perdoador para quem espera o Seu favor e a obtenção do Seu perdão, Misericordiador para com ele.",
+   "backSentences": [
+    "And ask Allah, Exalted be He, for forgiveness in all your conditions; indeed, Allah, Exalted be He, is Forgiving to whoever hopes for His favour and the attainment of His forgiveness, Merciful to him."
+   ],
+   "backTranslation": "And ask Allah, Exalted be He, for forgiveness in all your conditions; indeed, Allah, Exalted be He, is Forgiving to whoever hopes for His favour and the attainment of His forgiveness, Merciful to him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:107",
+   "ar": "ولا تدافع عن الذين يخونون أنفسهم بمعصية الله. إن الله -سبحانه- لا يحب مَن عَظُمَتْ خيانته، وكثر ذنبه.",
+   "sentences": [
+    "E não defendas os que traem a si mesmos pela desobediência a Allah.",
+    "Por certo, Allah – glorificado seja – não ama quem se agravou a traição e se multiplicou o pecado."
+   ],
+   "text": "E não defendas os que traem a si mesmos pela desobediência a Allah. Por certo, Allah – glorificado seja – não ama quem se agravou a traição e se multiplicou o pecado.",
+   "backSentences": [
+    "And do not defend those who betray themselves by disobeying Allah.",
+    "Indeed, Allah - glorified be He - does not love one whose betrayal has grown great and whose sin has multiplied."
+   ],
+   "backTranslation": "And do not defend those who betray themselves by disobeying Allah. Indeed, Allah - glorified be He - does not love one whose betrayal has grown great and whose sin has multiplied.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:108",
+   "ar": "يستترون من الناس خوفًا من اطلاعهم على أعمالهم السيئة، ولا يستترون من الله تعالى ولا يستحيون منه، وهو عزَّ شأنه معهم بعلمه، مطلع عليهم حين يدبِّرون -ليلا- ما لا يرضى من القول، وكان الله -تعالى- محيطًا بجميع أقوالهم وأفعالهم، لا يخفى عليه منها شيء.",
+   "sentences": [
+    "Escondem-se das pessoas por medo de que vejam as suas más obras, e não se escondem de Allah, Exaltado seja, nem têm vergonha d'Ele, e Ele, exaltada seja a Sua condição, está com eles pelo Seu conhecimento, ciente deles quando tramam – de noite – “o que Lhe não agrada do dito” [4:108, tradução do significado, Nasr]; e Allah – Exaltado seja – abrange todas as suas palavras e ações, nada delas Lhe fica oculto."
+   ],
+   "text": "Escondem-se das pessoas por medo de que vejam as suas más obras, e não se escondem de Allah, Exaltado seja, nem têm vergonha d'Ele, e Ele, exaltada seja a Sua condição, está com eles pelo Seu conhecimento, ciente deles quando tramam – de noite – “o que Lhe não agrada do dito” [4:108, tradução do significado, Nasr]; e Allah – Exaltado seja – abrange todas as suas palavras e ações, nada delas Lhe fica oculto.",
+   "backSentences": [
+    "They hide from people for fear that they will see their evil deeds, and do not hide from Allah, Exalted be He, nor are ashamed before Him, and He, exalted be His station, is with them by His knowledge, aware of them when they plot - at night - \"what is not pleasing to Him of speech\" [4:108, translation of the meaning, Nasr]; and Allah - Exalted be He - encompasses all their words and deeds, nothing of them is hidden from Him."
+   ],
+   "backTranslation": "They hide from people for fear that they will see their evil deeds, and do not hide from Allah, Exalted be He, nor are ashamed before Him, and He, exalted be His station, is with them by His knowledge, aware of them when they plot - at night - \"what is not pleasing to Him of speech\" [4:108, translation of the meaning, Nasr]; and Allah - Exalted be He - encompasses all their words and deeds, nothing of them is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:108",
+     "sura": 4,
+     "aya": 108,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "o que Lhe não agrada do dito",
+     "ar": "مَا لَا يَرْضَىٰ مِنَ الْقَوْلِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:109",
+   "ar": "ها أنتم -أيها المؤمنون- قد حاججتم عن هؤلاء الخائنين لأنفسهم في هذه الحياة الدنيا، فمن يحاجج الله تعالى عنهم يوم البعث والحساب؟ ومن ذا الذي يكون على هؤلاء الخائنين وكيلا يوم القيامة؟",
+   "sentences": [
+    "Eis que vós – ó crentes – argumentastes em favor destes que traem a si mesmos nesta vida do mundo; quem, então, argumentará com Allah, Exaltado seja, em favor deles no Dia da Ressurreição e do ajuste de contas?",
+    "E quem será, sobre estes traidores, um defensor no Dia da Ressurreição?"
+   ],
+   "text": "Eis que vós – ó crentes – argumentastes em favor destes que traem a si mesmos nesta vida do mundo; quem, então, argumentará com Allah, Exaltado seja, em favor deles no Dia da Ressurreição e do ajuste de contas? E quem será, sobre estes traidores, um defensor no Dia da Ressurreição?",
+   "backSentences": [
+    "Here you - O believers - have argued on behalf of these who betray themselves in this life of the world; who, then, will argue with Allah, Exalted be He, on their behalf on the Day of Resurrection and of the reckoning?",
+    "And who will be, over these betrayers, a defender on the Day of Resurrection?"
+   ],
+   "backTranslation": "Here you - O believers - have argued on behalf of these who betray themselves in this life of the world; who, then, will argue with Allah, Exalted be He, on their behalf on the Day of Resurrection and of the reckoning? And who will be, over these betrayers, a defender on the Day of Resurrection?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.hisab",
+    "m.muminun",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:110",
+   "ar": "ومن يُقْدِمْ على عمل سيِّئ قبيح، أو يظلم نفسه بارتكاب ما يخالف حكم الله وشرعه، ثم يرجع إلى الله نادمًا على ما عمل، راجيًا مغفرته وستر ذنبه، يجد الله تعالى غفورًا له، رحيمًا به.",
+   "sentences": [
+    "E quem se lançar a uma má obra feia, ou for injusto consigo mesmo cometendo o que contraria o julgamento de Allah e a Sua lei, e depois retornar a Allah, arrependido do que fez, esperando o Seu perdão e a ocultação do seu pecado, achará Allah, Exaltado seja, Perdoador para com ele, Misericordiador para com ele."
+   ],
+   "text": "E quem se lançar a uma má obra feia, ou for injusto consigo mesmo cometendo o que contraria o julgamento de Allah e a Sua lei, e depois retornar a Allah, arrependido do que fez, esperando o Seu perdão e a ocultação do seu pecado, achará Allah, Exaltado seja, Perdoador para com ele, Misericordiador para com ele.",
+   "backSentences": [
+    "And whoever plunges into an ugly evil deed, or wrongs himself by committing what contradicts the ruling of Allah and His law, and then returns to Allah, regretful of what he did, hoping for His forgiveness and the covering of his sin, will find Allah, Exalted be He, Forgiving to him, Merciful to him."
+   ],
+   "backTranslation": "And whoever plunges into an ugly evil deed, or wrongs himself by committing what contradicts the ruling of Allah and His law, and then returns to Allah, regretful of what he did, hoping for His forgiveness and the covering of his sin, will find Allah, Exalted be He, Forgiving to him, Merciful to him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:111",
+   "ar": "ومن يعمد إلى ارتكاب ذنب فإنما يضر بذلك نفسه وحدها، وكان الله تعالى عليمًا بحقيقة أمر عباده، حكيمًا فيما يقضي به بين خلقه.",
+   "sentences": [
+    "E quem se dispuser a cometer um pecado, apenas prejudica com isso a si mesmo; e Allah, Exaltado seja, é Onisciente quanto à verdade do assunto dos Seus servos, Sábio no que decide entre as Suas criaturas."
+   ],
+   "text": "E quem se dispuser a cometer um pecado, apenas prejudica com isso a si mesmo; e Allah, Exaltado seja, é Onisciente quanto à verdade do assunto dos Seus servos, Sábio no que decide entre as Suas criaturas.",
+   "backSentences": [
+    "And whoever sets out to commit a sin only harms himself alone by it; and Allah, Exalted be He, is All-Knowing of the truth of the affair of His servants, Wise in what He decides between His creation."
+   ],
+   "backTranslation": "And whoever sets out to commit a sin only harms himself alone by it; and Allah, Exalted be He, is All-Knowing of the truth of the affair of His servants, Wise in what He decides between His creation.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:112",
+   "ar": "ومن يعمل خطيئة بغير عمد، أو يرتكب ذنبًا متعمدًا ثم يقذف بما ارتكبه نفسًا بريئة لا جناية لها، فقد تحمَّل كذبًا وذنبًا بيّنا.",
+   "sentences": [
+    "E quem comete um erro sem intenção, ou comete um pecado deliberadamente e depois lança o que cometeu sobre uma alma inocente, que não tem culpa, carregou uma mentira e um pecado evidente."
+   ],
+   "text": "E quem comete um erro sem intenção, ou comete um pecado deliberadamente e depois lança o que cometeu sobre uma alma inocente, que não tem culpa, carregou uma mentira e um pecado evidente.",
+   "backSentences": [
+    "And whoever commits an error unintentionally, or commits a sin deliberately and then throws what he committed onto an innocent soul that has no guilt, has borne a lie and a clear sin."
+   ],
+   "backTranslation": "And whoever commits an error unintentionally, or commits a sin deliberately and then throws what he committed onto an innocent soul that has no guilt, has borne a lie and a clear sin.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:114",
+   "ar": "لا نفع في كثير من كلام الناس سرّاً فيما بينهم، إلا إذا كان حديثًا داعيًا إلى بذل المعروف من الصدقة، أو الكلمة الطيبة، أو التوفيق بين الناس، ومن يفعل تلك الأمور طلبًا لرضا الله تعالى راجيًا ثوابه، فسوف نؤتيه ثوابًا جزيلا واسعًا.",
+   "sentences": [
+    "Não há proveito em muito do que as pessoas dizem em segredo entre si, a não ser que seja uma conversa que convide a dar o que é benéfico, de caridade, ou a boa palavra, ou a conciliação entre as pessoas; e quem fizer essas coisas buscando a satisfação de Allah, Exaltado seja, esperando a Sua recompensa, Nós lhe daremos uma recompensa abundante e vasta."
+   ],
+   "text": "Não há proveito em muito do que as pessoas dizem em segredo entre si, a não ser que seja uma conversa que convide a dar o que é benéfico, de caridade, ou a boa palavra, ou a conciliação entre as pessoas; e quem fizer essas coisas buscando a satisfação de Allah, Exaltado seja, esperando a Sua recompensa, Nós lhe daremos uma recompensa abundante e vasta.",
+   "backSentences": [
+    "There is no benefit in much of what people say in secret among themselves, unless it is a conversation that calls to giving what is beneficial, of charity, or the good word, or reconciliation between people; and whoever does those things seeking the pleasure of Allah, Exalted be He, hoping for His reward, We will give him an abundant and vast reward."
+   ],
+   "backTranslation": "There is no benefit in much of what people say in secret among themselves, unless it is a conversation that calls to giving what is beneficial, of charity, or the good word, or reconciliation between people; and whoever does those things seeking the pleasure of Allah, Exalted be He, hoping for His reward, We will give him an abundant and vast reward.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:116",
+   "ar": "إن الله تعالى لا يغفر أن يشرك به، ويغفر ما دون الشرك من الذنوب لمن يشاء من عباده. ومن يجعل لله تعالى الواحد الأحد شريكًا من خلقه، فقد بَعُدَ عن الحق بعدًا كبيرًا.",
+   "sentences": [
+    "Por certo, Allah, Exaltado seja, “não perdoa que Lhe associem outra divindade, e perdoa” [4:116, tradução do significado, Nasr] o que é menor do que a idolatria, dos pecados, a quem Ele quer dentre os Seus servos.",
+    "E quem atribuir a Allah, Exaltado seja, o Único, o Uno, um associado dentre as Suas criaturas, afastou-se da verdade com um grande afastamento."
+   ],
+   "text": "Por certo, Allah, Exaltado seja, “não perdoa que Lhe associem outra divindade, e perdoa” [4:116, tradução do significado, Nasr] o que é menor do que a idolatria, dos pecados, a quem Ele quer dentre os Seus servos. E quem atribuir a Allah, Exaltado seja, o Único, o Uno, um associado dentre as Suas criaturas, afastou-se da verdade com um grande afastamento.",
+   "backSentences": [
+    "Indeed, Allah, Exalted be He, \"does not forgive that others be associated with Him, and forgives\" [4:116, translation of the meaning, Nasr] what is less than idolatry, of sins, to whom He wills among His servants.",
+    "And whoever attributes to Allah, Exalted be He, the One, the Unique, a partner from among His creatures has gone far from the truth with a great distance."
+   ],
+   "backTranslation": "Indeed, Allah, Exalted be He, \"does not forgive that others be associated with Him, and forgives\" [4:116, translation of the meaning, Nasr] what is less than idolatry, of sins, to whom He wills among His servants. And whoever attributes to Allah, Exalted be He, the One, the Unique, a partner from among His creatures has gone far from the truth with a great distance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:116",
+     "sura": 4,
+     "aya": 116,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "não perdoa que Lhe associem outra divindade, e perdoa",
+     "ar": "لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:117",
+   "ar": "ما يعبد المشركون من دون الله تعالى إلا أوثانًا لا تنفع ولا تضر، وما يعبدون إلا شيطانًا متمردًا على الله، بلغ في الفساد والإفساد حدّاً كبيرًا.",
+   "sentences": [
+    "Os idólatras não adoram, além de Allah, Exaltado seja, senão ídolos que não beneficiam nem prejudicam, e não adoram senão um Satã rebelde contra Allah, que alcançou grande grau de corrupção e de corromper."
+   ],
+   "text": "Os idólatras não adoram, além de Allah, Exaltado seja, senão ídolos que não beneficiam nem prejudicam, e não adoram senão um Satã rebelde contra Allah, que alcançou grande grau de corrupção e de corromper.",
+   "backSentences": [
+    "The polytheists worship, besides Allah, Exalted be He, only idols that neither benefit nor harm, and worship only a Satan rebellious against Allah, who has reached a great degree of corruption and of corrupting."
+   ],
+   "backTranslation": "The polytheists worship, besides Allah, Exalted be He, only idols that neither benefit nor harm, and worship only a Satan rebellious against Allah, who has reached a great degree of corruption and of corrupting.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:118",
+   "ar": "طرده الله تعالى من رحمته. وقال الشيطان: لأتخذن مِن عبادك جزءًا معلومًا في إغوائهم قولا وعملا.",
+   "sentences": [
+    "Allah, Exaltado seja, afastou-o da Sua misericórdia.",
+    "E disse Satã: Tomarei dos Teus servos uma parte determinada, na sua sedução, em palavra e em ação."
+   ],
+   "text": "Allah, Exaltado seja, afastou-o da Sua misericórdia. E disse Satã: Tomarei dos Teus servos uma parte determinada, na sua sedução, em palavra e em ação.",
+   "backSentences": [
+    "Allah, Exalted be He, drove him away from His mercy.",
+    "And Satan said: I will take from Your servants a determined portion, in their seduction, in word and deed."
+   ],
+   "backTranslation": "Allah, Exalted be He, drove him away from His mercy. And Satan said: I will take from Your servants a determined portion, in their seduction, in word and deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:120",
+   "ar": "يعد الشيطان أتباعه بالوعود الكاذبة، ويغريهم بالأماني الباطلة الخادعة، وما يَعِدهم إلا خديعة لا صحة لها، ولا دليل عليها.",
+   "sentences": [
+    "Satã promete aos seus seguidores promessas falsas e os seduz com esperanças vãs e enganosas, e não lhes promete senão engano, sem validade e sem prova."
+   ],
+   "text": "Satã promete aos seus seguidores promessas falsas e os seduz com esperanças vãs e enganosas, e não lhes promete senão engano, sem validade e sem prova.",
+   "backSentences": [
+    "Satan promises his followers false promises and tempts them with vain and deceptive hopes, and promises them only deception, without validity and without proof."
+   ],
+   "backTranslation": "Satan promises his followers false promises and tempts them with vain and deceptive hopes, and promises them only deception, without validity and without proof.",
+   "glossaryTerms": [
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:121",
+   "ar": "أولئك مآلهم جهنم، ولا يجدون عنها معدلا ولا ملجأً.",
+   "sentences": [
+    "Esses têm o seu destino no Inferno, e não encontram dele desvio nem refúgio."
+   ],
+   "text": "Esses têm o seu destino no Inferno, e não encontram dele desvio nem refúgio.",
+   "backSentences": [
+    "Those have their destination in Hell, and find from it neither deviation nor refuge."
+   ],
+   "backTranslation": "Those have their destination in Hell, and find from it neither deviation nor refuge.",
+   "glossaryTerms": [
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:122",
+   "ar": "والذين صَدَقوا في إيمانهم بالله تعالى، وأتبعوا الإيمان بالأعمال الصالحة سيدخلهم الله -بفضله- جنات تجري من تحت أشجارها الأنهار ماكثين فيها أبدًا، وعدا من الله تعالى الذي لا يخلف وعده. ولا أحد أصدق من الله تعالى في قوله ووعده.",
+   "sentences": [
+    "E os que foram sinceros na sua fé em Allah, Exaltado seja, e fizeram seguir a fé de obras íntegras, Allah – por Seu favor – os fará entrar em jardins sob cujas árvores correm os rios, onde permanecerão para sempre, como promessa de Allah, Exaltado seja, que não falta à Sua promessa.",
+    "E ninguém é mais veraz do que Allah, Exaltado seja, na Sua palavra e na Sua promessa."
+   ],
+   "text": "E os que foram sinceros na sua fé em Allah, Exaltado seja, e fizeram seguir a fé de obras íntegras, Allah – por Seu favor – os fará entrar em jardins sob cujas árvores correm os rios, onde permanecerão para sempre, como promessa de Allah, Exaltado seja, que não falta à Sua promessa. E ninguém é mais veraz do que Allah, Exaltado seja, na Sua palavra e na Sua promessa.",
+   "backSentences": [
+    "And those who were sincere in their faith in Allah, Exalted be He, and followed faith with righteous deeds, Allah - by His favour - will admit them to gardens beneath whose trees rivers flow, where they will remain forever, as a promise of Allah, Exalted be He, who does not break His promise.",
+    "And no one is more truthful than Allah, Exalted be He, in His word and His promise."
+   ],
+   "backTranslation": "And those who were sincere in their faith in Allah, Exalted be He, and followed faith with righteous deeds, Allah - by His favour - will admit them to gardens beneath whose trees rivers flow, where they will remain forever, as a promise of Allah, Exalted be He, who does not break His promise. And no one is more truthful than Allah, Exalted be He, in His word and His promise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:126",
+   "ar": "ولله جميع ما في هذا الكون من المخلوقات، فهي ملك له تعالى وحده. وكان الله تعالى بكل شيء محيطًا، لا يخفى عليه شيء من أمور خلقه.",
+   "sentences": [
+    "E de Allah é tudo o que há neste universo de criaturas; são propriedade somente d'Ele, Exaltado seja.",
+    "E Allah, Exaltado seja, abrange todas as coisas; nada dos assuntos das Suas criaturas Lhe fica oculto."
+   ],
+   "text": "E de Allah é tudo o que há neste universo de criaturas; são propriedade somente d'Ele, Exaltado seja. E Allah, Exaltado seja, abrange todas as coisas; nada dos assuntos das Suas criaturas Lhe fica oculto.",
+   "backSentences": [
+    "And to Allah belongs everything in this universe of creatures; they are the property of Him alone, Exalted be He.",
+    "And Allah, Exalted be He, encompasses all things; nothing of the affairs of His creatures is hidden from Him."
+   ],
+   "backTranslation": "And to Allah belongs everything in this universe of creatures; they are the property of Him alone, Exalted be He. And Allah, Exalted be He, encompasses all things; nothing of the affairs of His creatures is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
