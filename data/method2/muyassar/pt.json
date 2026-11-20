@@ -11677,6 +11677,780 @@
    "reviewer": null
   },
   {
+   "id": "quran:6:40",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أخبروني إن جاءكم عذاب الله في الدنيا أو جاءتكم الساعة التي تبعثون فيها: أغير الله تدعون هناك لكشف ما نزل بكم من البلاء، إن كتم محقين في زعمكم أن آلهتكم التي تعبدونها من دون الله تنفع أو تضر؟",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes idólatras: dizei-me, se vos chegasse o castigo de Allah neste mundo ou vos chegasse a Hora em que sereis ressuscitados: invocareis ali outro que não Allah para remover a aflição que vos sobreveio, se sois verdadeiros na vossa alegação de que os vossos deuses que adorais fora de Allah beneficiam ou prejudicam?"
+   ],
+   "text": "Dize – ó Mensageiro – a estes idólatras: dizei-me, se vos chegasse o castigo de Allah neste mundo ou vos chegasse a Hora em que sereis ressuscitados: invocareis ali outro que não Allah para remover a aflição que vos sobreveio, se sois verdadeiros na vossa alegação de que os vossos deuses que adorais fora de Allah beneficiam ou prejudicam?",
+   "backSentences": [
+    "Say - O Messenger - to these polytheists: tell me, if the punishment of Allah came to you in this world or the Hour came to you in which you will be resurrected: would you call upon other than Allah there to remove the affliction that befell you, if you are truthful in your claim that your gods whom you worship besides Allah benefit or harm?"
+   ],
+   "backTranslation": "Say - O Messenger - to these polytheists: tell me, if the punishment of Allah came to you in this world or the Hour came to you in which you will be resurrected: would you call upon other than Allah there to remove the affliction that befell you, if you are truthful in your claim that your gods whom you worship besides Allah benefit or harm?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:42",
+   "ar": "ولقد بعثنا -أيها الرسول- إلى جماعات من الناس من قبلك رسلا يدعونهم إلى الله تعالى، فكذَّبوهم، فابتليناهم في أموالهم بشدة الفقر وضيق المعيشة، وابتليناهم في أجسامهم بالأمراض والآلام؛ رجاء أن يتذللوا لربهم، ويخضعوا له وحده بالعبادة.",
+   "sentences": [
+    "E com efeito, enviámos – ó Mensageiro – a grupos de pessoas antes de ti mensageiros que as chamavam a Allah, o Altíssimo, e eles desmentiram-nos; então pusemo-los à prova nos seus bens com a severidade da pobreza e o aperto da vida, e pusemo-los à prova nos seus corpos com doenças e dores;",
+    "na esperança de que se humilhassem diante do seu Senhor e se submetessem só a Ele na adoração."
+   ],
+   "text": "E com efeito, enviámos – ó Mensageiro – a grupos de pessoas antes de ti mensageiros que as chamavam a Allah, o Altíssimo, e eles desmentiram-nos; então pusemo-los à prova nos seus bens com a severidade da pobreza e o aperto da vida, e pusemo-los à prova nos seus corpos com doenças e dores; na esperança de que se humilhassem diante do seu Senhor e se submetessem só a Ele na adoração.",
+   "backSentences": [
+    "And indeed, We sent - O Messenger - to groups of people before you messengers who called them to Allah, Exalted be He, and they denied them; so We tested them in their wealth with the severity of poverty and hardship of life, and We tested them in their bodies with illnesses and pains;",
+    "in the hope that they would humble themselves before their Lord and submit to Him alone in worship."
+   ],
+   "backTranslation": "And indeed, We sent - O Messenger - to groups of people before you messengers who called them to Allah, Exalted be He, and they denied them; so We tested them in their wealth with the severity of poverty and hardship of life, and We tested them in their bodies with illnesses and pains; in the hope that they would humble themselves before their Lord and submit to Him alone in worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:43",
+   "ar": "فهلا إذ جاء هذه الأمم المكذبة بلاؤنا تذللوا لنا، ولكن قست قلوبهم، وزيَّن لهم الشيطان ما كانوا يعملون من المعاصي، ويأتون من الشرك.",
+   "sentences": [
+    "Que tivessem, quando chegou a estas nações desmentidoras a Nossa provação, se humilhado diante de Nós; “Mas seus corações se endureceram, e Satã aformoseou, para eles, o que faziam” [6:43, tradução do significado, Nasr] de pecados, e cometem de idolatria."
+   ],
+   "text": "Que tivessem, quando chegou a estas nações desmentidoras a Nossa provação, se humilhado diante de Nós; “Mas seus corações se endureceram, e Satã aformoseou, para eles, o que faziam” [6:43, tradução do significado, Nasr] de pecados, e cometem de idolatria.",
+   "backSentences": [
+    "If only, when Our trial came to these denying nations, they had humbled themselves before Us; \"But their hearts hardened, and Satan made attractive to them what they used to do\" of sins, and they commit of idolatry."
+   ],
+   "backTranslation": "If only, when Our trial came to these denying nations, they had humbled themselves before Us; \"But their hearts hardened, and Satan made attractive to them what they used to do\" of sins, and they commit of idolatry.",
+   "glossaryTerms": [
+    "m.shaytan",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "6:43",
+     "sura": 6,
+     "aya": 43,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Mas seus corações se endureceram, e Satã aformoseou, para eles, o que faziam",
+     "ar": "وَلَٰكِن قَسَتْ قُلُوبُهُمْ وَزَيَّنَ لَهُمُ الشَّيْطَانُ مَا كَانُوا يَعْمَلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:44",
+   "ar": "فلما تركوا العمل بأوامر الله تعالى معرضين عنها، فتحنا عليهم أبواب كل شيء من الرزق فأبدلناهم بالبأساء رخاءً في العيش، وبالضراء صحة في الأجسام؛ استدراجا منا لهم، حتى إذا بطروا، وأعجبوا بما أعطيناهم من الخير والنعمة أخذناهم بالعذاب فجأة، فإذا هم آيسون منقطعون من كل خير.",
+   "sentences": [
+    "Quando deixaram de agir segundo as ordens de Allah, o Altíssimo, afastando-se delas, abrimos sobre eles as portas de todas as coisas do sustento, e trocámos-lhes a adversidade por folga na vida e o infortúnio por saúde nos corpos;",
+    "como atração gradual da Nossa parte, até que, quando se tornaram insolentes e se orgulharam do bem e da graça que lhes demos, apanhámo-los com o castigo de repente, e eis que ficaram desesperados, cortados de todo o bem."
+   ],
+   "text": "Quando deixaram de agir segundo as ordens de Allah, o Altíssimo, afastando-se delas, abrimos sobre eles as portas de todas as coisas do sustento, e trocámos-lhes a adversidade por folga na vida e o infortúnio por saúde nos corpos; como atração gradual da Nossa parte, até que, quando se tornaram insolentes e se orgulharam do bem e da graça que lhes demos, apanhámo-los com o castigo de repente, e eis que ficaram desesperados, cortados de todo o bem.",
+   "backSentences": [
+    "When they abandoned acting by the commands of Allah, Exalted be He, turning away from them, We opened upon them the doors of everything of provision, and We replaced for them hardship with ease of life and affliction with health in their bodies;",
+    "as a gradual drawing-in from Us, until, when they became insolent and prided themselves on the good and the favor that We gave them, We seized them with the punishment suddenly, and behold, they were despairing, cut off from all good."
+   ],
+   "backTranslation": "When they abandoned acting by the commands of Allah, Exalted be He, turning away from them, We opened upon them the doors of everything of provision, and We replaced for them hardship with ease of life and affliction with health in their bodies; as a gradual drawing-in from Us, until, when they became insolent and prided themselves on the good and the favor that We gave them, We seized them with the punishment suddenly, and behold, they were despairing, cut off from all good.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:45",
+   "ar": "فاستؤصل هؤلاء القوم وأُهلكوا إذ كفروا بالله وكذَّبوا رسله، فلم يبق منهم أحد. والشكر والثناء لله تعالى -خالق كل شيء ومالكه- على نصرة أوليائه وهلاك أعدائه.",
+   "sentences": [
+    "Então estes foram extirpados e aniquilados por terem descrido de Allah e desmentido os Seus mensageiros, e não restou deles ninguém.",
+    "E o agradecimento e o louvor a Allah, o Altíssimo – Criador de todas as coisas e seu dono – pelo auxílio aos Seus aliados e a destruição dos Seus inimigos."
+   ],
+   "text": "Então estes foram extirpados e aniquilados por terem descrido de Allah e desmentido os Seus mensageiros, e não restou deles ninguém. E o agradecimento e o louvor a Allah, o Altíssimo – Criador de todas as coisas e seu dono – pelo auxílio aos Seus aliados e a destruição dos Seus inimigos.",
+   "backSentences": [
+    "So these people were uprooted and destroyed because they disbelieved in Allah and denied His messengers, and none of them remained.",
+    "And thanks and praise to Allah, Exalted be He - Creator of all things and their owner - for the help of His allies and the destruction of His enemies."
+   ],
+   "backTranslation": "So these people were uprooted and destroyed because they disbelieved in Allah and denied His messengers, and none of them remained. And thanks and praise to Allah, Exalted be He - Creator of all things and their owner - for the help of His allies and the destruction of His enemies.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:46",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أخبروني إن أذهب الله سمعكم فأصمَّكم، وذهب بأبصاركم فأعماكم، وطبع على قلوبكم فأصبحتم لا تفقهون قولا أيُّ إله غير الله جل وعلا يقدر على ردِّ ذلك لكم؟! انظر -أيها الرسول- كيف ننوِّع لهم الحجج، ثم هم بعد ذلك يعرضون عن التذكر والاعتبار؟",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes idólatras: dizei-me, se Allah vos tirasse o ouvido e vos ensurdecesse, e vos levasse a vista e vos cegasse, e selasse os vossos corações, de modo que não compreendêsseis palavra alguma, que divindade, além de Allah, glorificado e exaltado seja, seria capaz de vo-los devolver?",
+    "Vê – ó Mensageiro – como variamos para eles as provas, e depois, apesar disso, eles se afastam da reflexão e do aprendizado?"
+   ],
+   "text": "Dize – ó Mensageiro – a estes idólatras: dizei-me, se Allah vos tirasse o ouvido e vos ensurdecesse, e vos levasse a vista e vos cegasse, e selasse os vossos corações, de modo que não compreendêsseis palavra alguma, que divindade, além de Allah, glorificado e exaltado seja, seria capaz de vo-los devolver? Vê – ó Mensageiro – como variamos para eles as provas, e depois, apesar disso, eles se afastam da reflexão e do aprendizado?",
+   "backSentences": [
+    "Say - O Messenger - to these polytheists: tell me, if Allah took away your hearing and made you deaf, and took your sight and made you blind, and sealed your hearts, so that you did not understand any word, which deity besides Allah, glorified and exalted be He, would be able to restore it to you?",
+    "See - O Messenger - how We vary the proofs for them, and then, after that, they turn away from reflection and taking heed?"
+   ],
+   "backTranslation": "Say - O Messenger - to these polytheists: tell me, if Allah took away your hearing and made you deaf, and took your sight and made you blind, and sealed your hearts, so that you did not understand any word, which deity besides Allah, glorified and exalted be He, would be able to restore it to you? See - O Messenger - how We vary the proofs for them, and then, after that, they turn away from reflection and taking heed?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:47",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أخبروني إن نزل بكم عقاب الله فجأة وأنتم لا تشعرون به، أو ظاهرًا عِيانًا وأنتم تنظرون إليه: هل يُهلك إلا القوم الظالمون الذين تجاوزوا الحد، بصرفهم العبادة لغير الله تعالى وبتكذيبهم رسله؟",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes idólatras: dizei-me, se o castigo de Allah vos sobreviesse de repente, sem que o sentísseis, ou às claras, enquanto o olhais: acaso é aniquilado senão o povo injusto, que ultrapassou o limite ao dirigir a adoração a outro que não Allah, o Altíssimo, e ao desmentir os Seus mensageiros?"
+   ],
+   "text": "Dize – ó Mensageiro – a estes idólatras: dizei-me, se o castigo de Allah vos sobreviesse de repente, sem que o sentísseis, ou às claras, enquanto o olhais: acaso é aniquilado senão o povo injusto, que ultrapassou o limite ao dirigir a adoração a outro que não Allah, o Altíssimo, e ao desmentir os Seus mensageiros?",
+   "backSentences": [
+    "Say - O Messenger - to these polytheists: tell me, if the punishment of Allah came upon you suddenly, without your sensing it, or openly, while you look at it: is anyone destroyed except the wrongdoing people, who exceeded the limit by directing worship to other than Allah, Exalted be He, and by denying His messengers?"
+   ],
+   "backTranslation": "Say - O Messenger - to these polytheists: tell me, if the punishment of Allah came upon you suddenly, without your sensing it, or openly, while you look at it: is anyone destroyed except the wrongdoing people, who exceeded the limit by directing worship to other than Allah, Exalted be He, and by denying His messengers?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:48",
+   "ar": "وما نرسل رسلنا إلا مبشرين أهل طاعتنا بالنعيم المقيم، ومنذرين أهل المعصية بالعذاب الأليم، فمن آمن وصدَّق الرسل وعمل صالحًا فأولئك لا يخافون عند لقاء ربهم، ولا يحزنون على شيء فاتهم من حظوظ الدنيا.",
+   "sentences": [
+    "E não enviamos os Nossos mensageiros senão como alvissareiros aos que Nos obedecem, com a delícia permanente, e como admoestadores aos que Nos desobedecem, com o castigo doloroso; então, quem crê, dá crédito aos mensageiros e pratica o bem, esses não temem ao encontrar o seu Senhor e não se entristecem por algo que lhes escapou das porções do mundo."
+   ],
+   "text": "E não enviamos os Nossos mensageiros senão como alvissareiros aos que Nos obedecem, com a delícia permanente, e como admoestadores aos que Nos desobedecem, com o castigo doloroso; então, quem crê, dá crédito aos mensageiros e pratica o bem, esses não temem ao encontrar o seu Senhor e não se entristecem por algo que lhes escapou das porções do mundo.",
+   "backSentences": [
+    "And We do not send Our messengers except as bearers of good news to those who obey Us, with lasting bliss, and as warners to those who disobey Us, with painful punishment; so whoever believes, believes the messengers and does righteous deeds, those do not fear when meeting their Lord and do not grieve over anything that escaped them of the shares of this world."
+   ],
+   "backTranslation": "And We do not send Our messengers except as bearers of good news to those who obey Us, with lasting bliss, and as warners to those who disobey Us, with painful punishment; so whoever believes, believes the messengers and does righteous deeds, those do not fear when meeting their Lord and do not grieve over anything that escaped them of the shares of this world.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:49",
+   "ar": "والذين كذَّبوا بآياتنا من القرآن والمعجزات فأولئك يصيبهم العذاب يوم القيامة، بسبب كفرهم وخروجهم عن طاعة الله تعالى.",
+   "sentences": [
+    "E os que desmentiram os Nossos sinais do Alcorão e dos milagres, esses serão atingidos pelo castigo no Dia da Ressurreição, por causa da sua descrença e da sua saída da obediência a Allah, o Altíssimo."
+   ],
+   "text": "E os que desmentiram os Nossos sinais do Alcorão e dos milagres, esses serão atingidos pelo castigo no Dia da Ressurreição, por causa da sua descrença e da sua saída da obediência a Allah, o Altíssimo.",
+   "backSentences": [
+    "And those who denied Our signs of the Quran and the miracles, those will be afflicted by the punishment on the Day of Resurrection, because of their disbelief and their departure from the obedience of Allah, Exalted be He."
+   ],
+   "backTranslation": "And those who denied Our signs of the Quran and the miracles, those will be afflicted by the punishment on the Day of Resurrection, because of their disbelief and their departure from the obedience of Allah, Exalted be He.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:50",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: إني لا أدَّعي أني أملك خزائن السموات والأرض، فأتصرف فيها، ولا أدَّعي أني أعلم الغيب، ولا أدَّعي أني ملك، وإنما أنا رسول من عند الله، أتبع ما يوحى إليَّ، وأبلِّغ وحيه إلى الناس، قل -أيها الرسول- لهؤلاء المشركين: هل يستوي الكافر الذي عَمِي عن آيات الله تعالى فلم يؤمن بها والمؤمن الذي أبصر آيات الله فآمن بها؟ أفلا تتفكرون في آيات الله؛ لتبصروا الحق فتؤمنوا به؟",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes idólatras: por certo, não alego possuir os tesouros dos céus e da terra, de modo a dispor deles, nem alego conhecer o invisível, nem alego ser um anjo; sou apenas um mensageiro da parte de Allah, sigo o que me é revelado e transmito a Sua revelação aos homens; dize – ó Mensageiro – a estes idólatras: acaso se iguala o descrente, que se cegou para os sinais de Allah, o Altíssimo, e não creu neles, e o crente, que viu os sinais de Allah e creu neles?",
+    "Acaso não refletis nos sinais de Allah;",
+    "para que vejais a verdade e creiais nela?"
+   ],
+   "text": "Dize – ó Mensageiro – a estes idólatras: por certo, não alego possuir os tesouros dos céus e da terra, de modo a dispor deles, nem alego conhecer o invisível, nem alego ser um anjo; sou apenas um mensageiro da parte de Allah, sigo o que me é revelado e transmito a Sua revelação aos homens; dize – ó Mensageiro – a estes idólatras: acaso se iguala o descrente, que se cegou para os sinais de Allah, o Altíssimo, e não creu neles, e o crente, que viu os sinais de Allah e creu neles? Acaso não refletis nos sinais de Allah; para que vejais a verdade e creiais nela?",
+   "backSentences": [
+    "Say - O Messenger - to these polytheists: indeed, I do not claim to possess the treasuries of the heavens and the earth, so as to dispose of them, nor do I claim to know the unseen, nor do I claim to be an angel; I am only a messenger from Allah, I follow what is revealed to me and I convey His revelation to people; say - O Messenger - to these polytheists: is the disbeliever, who went blind to the signs of Allah, Exalted be He, and did not believe in them, equal to the believer, who saw the signs of Allah and believed in them?",
+    "Do you not reflect on the signs of Allah;",
+    "so that you may see the truth and believe in it?"
+   ],
+   "backTranslation": "Say - O Messenger - to these polytheists: indeed, I do not claim to possess the treasuries of the heavens and the earth, so as to dispose of them, nor do I claim to know the unseen, nor do I claim to be an angel; I am only a messenger from Allah, I follow what is revealed to me and I convey His revelation to people; say - O Messenger - to these polytheists: is the disbeliever, who went blind to the signs of Allah, Exalted be He, and did not believe in them, equal to the believer, who saw the signs of Allah and believed in them? Do you not reflect on the signs of Allah; so that you may see the truth and believe in it?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:54",
+   "ar": "وإذا جاءك -أيها النبي- الذين صَدَّقوا بآيات الله الشاهدة على صدقك من القرآن وغيره مستفتين عن التوبة من ذنوبهم السابقة، فأكرِمْهم بردِّ السلام عليهم، وبَشِّرهم برحمة الله الواسعة؛ فإنه جلَّ وعلا قد كتب على نفسه الرحمة بعباده تفضلا أنه من اقترف ذنبًا بجهالة منه لعاقبتها وإيجابها لسخط الله -فكل عاص لله مخطئًا أو متعمدًا فهو جاهل بهذا الاعتبار وإن كان عالمًا بالتحريم- ثم تاب من بعده وداوم على العمل الصالح، فإنه تعالى يغفر ذنبه، فهو غفور لعباده التائبين، رحيم بهم.",
+   "sentences": [
+    "E quando vierem a ti – ó Profeta – os que acreditaram nos sinais de Allah que testemunham a tua veracidade, do Alcorão e de outros, a pedir consulta sobre o arrependimento dos seus pecados anteriores, honra-os respondendo à sua saudação e anuncia-lhes a vasta misericórdia de Allah;",
+    "pois Ele, glorificado e exaltado seja, prescreveu a Si mesmo a misericórdia para com os Seus servos, por generosidade: que quem comete um pecado por ignorância dele – pois todo desobediente a Allah, por engano ou deliberadamente, é ignorante neste sentido, ainda que conheça a proibição, quanto à sua consequência e ao fato de acarretar a ira de Allah –, e depois se arrepende e persiste na boa ação, então Ele, o Altíssimo, perdoa o seu pecado; pois Ele é Perdoador para com os Seus servos que se arrependem, Misericordiador para com eles."
+   ],
+   "text": "E quando vierem a ti – ó Profeta – os que acreditaram nos sinais de Allah que testemunham a tua veracidade, do Alcorão e de outros, a pedir consulta sobre o arrependimento dos seus pecados anteriores, honra-os respondendo à sua saudação e anuncia-lhes a vasta misericórdia de Allah; pois Ele, glorificado e exaltado seja, prescreveu a Si mesmo a misericórdia para com os Seus servos, por generosidade: que quem comete um pecado por ignorância dele – pois todo desobediente a Allah, por engano ou deliberadamente, é ignorante neste sentido, ainda que conheça a proibição, quanto à sua consequência e ao fato de acarretar a ira de Allah –, e depois se arrepende e persiste na boa ação, então Ele, o Altíssimo, perdoa o seu pecado; pois Ele é Perdoador para com os Seus servos que se arrependem, Misericordiador para com eles.",
+   "backSentences": [
+    "And when there come to you - O Prophet - those who believed in the signs of Allah that testify to your truthfulness, of the Quran and other, asking for a ruling on repentance from their earlier sins, honor them by returning their greeting and give them the good news of the vast mercy of Allah;",
+    "for He, glorified and exalted be He, has prescribed mercy for Himself toward His servants, out of generosity: that whoever commits a sin out of ignorance of it - for every disobedient person to Allah, by mistake or deliberately, is ignorant in this sense, even if he knows the prohibition, regarding its consequence and its entailing the anger of Allah -, and then repents after it and persists in righteous deeds, then He, Exalted be He, forgives his sin; for He is Forgiving to His servants who repent, Merciful to them."
+   ],
+   "backTranslation": "And when there come to you - O Prophet - those who believed in the signs of Allah that testify to your truthfulness, of the Quran and other, asking for a ruling on repentance from their earlier sins, honor them by returning their greeting and give them the good news of the vast mercy of Allah; for He, glorified and exalted be He, has prescribed mercy for Himself toward His servants, out of generosity: that whoever commits a sin out of ignorance of it - for every disobedient person to Allah, by mistake or deliberately, is ignorant in this sense, even if he knows the prohibition, regarding its consequence and its entailing the anger of Allah -, and then repents after it and persists in righteous deeds, then He, Exalted be He, forgives his sin; for He is Forgiving to His servants who repent, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.nabi",
+    "m.quran",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:55",
+   "ar": "ومثل هذا البيان الذي بيَّنَّاه لك -أيها الرسول- نبيِّن الحجج الواضحة على كل حق ينكره أهل الباطل؛ ليتبين الحق، وليظهر طريق أهل الباطل المخالفين للرسل.",
+   "sentences": [
+    "E à semelhança desta explicação que te demos – ó Mensageiro –, esclarecemos as provas manifestas de toda verdade que os adeptos da falsidade negam;",
+    "para que a verdade se torne clara e se evidencie o caminho dos adeptos da falsidade que contrariam os mensageiros."
+   ],
+   "text": "E à semelhança desta explicação que te demos – ó Mensageiro –, esclarecemos as provas manifestas de toda verdade que os adeptos da falsidade negam; para que a verdade se torne clara e se evidencie o caminho dos adeptos da falsidade que contrariam os mensageiros.",
+   "backSentences": [
+    "And like this explanation that We gave you - O Messenger -, We make clear the manifest proofs of every truth that the people of falsehood deny;",
+    "so that the truth becomes clear, and the way of the people of falsehood who oppose the messengers becomes evident."
+   ],
+   "backTranslation": "And like this explanation that We gave you - O Messenger -, We make clear the manifest proofs of every truth that the people of falsehood deny; so that the truth becomes clear, and the way of the people of falsehood who oppose the messengers becomes evident.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:56",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: إن الله عز وجل نهاني أن أعبد الأوثان التي تعبدونها من دونه، وقل لهم: لا أتبع أهواءكم قد ضللت عن الصراط المستقيم إن اتبعت أهواءَكم، وما أنا من المهتدين.",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes idólatras: por certo, Allah, glorificado e exaltado seja, proibiu-me de adorar os ídolos que adorais fora d'Ele; e dize-lhes: não sigo as vossas paixões; ter-me-ia extraviado do caminho reto se seguisse as vossas paixões, e não seria dos guiados."
+   ],
+   "text": "Dize – ó Mensageiro – a estes idólatras: por certo, Allah, glorificado e exaltado seja, proibiu-me de adorar os ídolos que adorais fora d'Ele; e dize-lhes: não sigo as vossas paixões; ter-me-ia extraviado do caminho reto se seguisse as vossas paixões, e não seria dos guiados.",
+   "backSentences": [
+    "Say - O Messenger - to these polytheists: indeed, Allah, glorified and exalted be He, forbade me to worship the idols that you worship besides Him; and say to them: I do not follow your desires; I would have strayed from the straight path if I followed your desires, and I would not be of the guided."
+   ],
+   "backTranslation": "Say - O Messenger - to these polytheists: indeed, Allah, glorified and exalted be He, forbade me to worship the idols that you worship besides Him; and say to them: I do not follow your desires; I would have strayed from the straight path if I followed your desires, and I would not be of the guided.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:58",
+   "ar": "قل -أيها الرسول-: لو أنني أملك إنزال العذاب الذي تستعجلونه لأنزلته بكم، وقضي الأمر بيني وبينكم، ولكن ذلك إلى الله تعالى، وهو أعلم بالظالمين الذين تجاوزوا حدَّهم فأشركوا معه غيره.",
+   "sentences": [
+    "Dize – ó Mensageiro –: se eu possuísse o poder de fazer descer o castigo que apressais, tê-lo-ia feito descer sobre vós, e estaria decidido o assunto entre mim e vós; mas isso compete a Allah, o Altíssimo, e Ele é o mais Conhecedor dos injustos que ultrapassaram o seu limite e associaram a Ele outro."
+   ],
+   "text": "Dize – ó Mensageiro –: se eu possuísse o poder de fazer descer o castigo que apressais, tê-lo-ia feito descer sobre vós, e estaria decidido o assunto entre mim e vós; mas isso compete a Allah, o Altíssimo, e Ele é o mais Conhecedor dos injustos que ultrapassaram o seu limite e associaram a Ele outro.",
+   "backSentences": [
+    "Say - O Messenger -: if I possessed the power to send down the punishment that you hasten, I would have sent it down upon you, and the matter between me and you would have been decided; but that is for Allah, Exalted be He, and He is the Most Knowing of the wrongdoers who exceeded their limit and associated another with Him."
+   ],
+   "backTranslation": "Say - O Messenger -: if I possessed the power to send down the punishment that you hasten, I would have sent it down upon you, and the matter between me and you would have been decided; but that is for Allah, Exalted be He, and He is the Most Knowing of the wrongdoers who exceeded their limit and associated another with Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:61",
+   "ar": "والله تعالى هو القاهر فوق عباده، فوقية مطلقة من كل وجه، تليق بجلاله سبحانه وتعالى. كل شيء خاضع لجلاله وعظمته، ويرسل على عباده ملائكة، يحفظون أعمالهم ويُحْصونها، حتى إذا نزل الموت بأحدهم قبض روحَه مَلكُ الموت وأعوانه، وهم لا يضيعون ما أُمروا به.",
+   "sentences": [
+    "E Allah, o Altíssimo, é o Dominador sobre os Seus servos, com uma superioridade absoluta em todos os aspetos, que convém à Sua majestade, glorificado e exaltado seja.",
+    "Tudo está submisso à Sua majestade e grandeza, e Ele envia sobre os Seus servos anjos que guardam as suas obras e as registam, até que, quando a morte chega a um deles, o Anjo da Morte e os seus auxiliares lhe recolhem a alma, e eles não negligenciam o que lhes foi ordenado."
+   ],
+   "text": "E Allah, o Altíssimo, é o Dominador sobre os Seus servos, com uma superioridade absoluta em todos os aspetos, que convém à Sua majestade, glorificado e exaltado seja. Tudo está submisso à Sua majestade e grandeza, e Ele envia sobre os Seus servos anjos que guardam as suas obras e as registam, até que, quando a morte chega a um deles, o Anjo da Morte e os seus auxiliares lhe recolhem a alma, e eles não negligenciam o que lhes foi ordenado.",
+   "backSentences": [
+    "And Allah, Exalted be He, is the Dominant over His servants, with an absolute superiority in every respect, befitting His majesty, glorified and exalted be He.",
+    "Everything is submissive to His majesty and greatness, and He sends over His servants angels who guard their deeds and record them, until, when death comes to one of them, the Angel of Death and his helpers take his soul, and they do not neglect what they were commanded."
+   ],
+   "backTranslation": "And Allah, Exalted be He, is the Dominant over His servants, with an absolute superiority in every respect, befitting His majesty, glorified and exalted be He. Everything is submissive to His majesty and greatness, and He sends over His servants angels who guard their deeds and record them, until, when death comes to one of them, the Angel of Death and his helpers take his soul, and they do not neglect what they were commanded.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:62",
+   "ar": "ثم أعيد هؤلاء المتوفون إلى الله تعالى مولاهم الحق. ألا له القضاء والفصل يوم القيامة بين عباده وهو أسرع الحاسبين.",
+   "sentences": [
+    "Depois, estes que morreram “serão levados a Allah, seu Verdadeiro Protetor” [6:62, tradução do significado, Nasr] – o Altíssimo.",
+    "“Ora, dEle é o julgamento” [6:62, tradução do significado, Nasr] – a decisão e o veredito no Dia da Ressurreição entre os Seus servos –, “e Ele é O mais Destro no ajuste de contas” [6:62, tradução do significado, Nasr]."
+   ],
+   "text": "Depois, estes que morreram “serão levados a Allah, seu Verdadeiro Protetor” [6:62, tradução do significado, Nasr] – o Altíssimo. “Ora, dEle é o julgamento” [6:62, tradução do significado, Nasr] – a decisão e o veredito no Dia da Ressurreição entre os Seus servos –, “e Ele é O mais Destro no ajuste de contas” [6:62, tradução do significado, Nasr].",
+   "backSentences": [
+    "Then these who died \"will be taken to Allah, their True Protector\" - Exalted be He.",
+    "\"Indeed, His is the judgment\" - the decision and the verdict on the Day of Resurrection among His servants -, \"and He is the Swiftest in the reckoning\"."
+   ],
+   "backTranslation": "Then these who died \"will be taken to Allah, their True Protector\" - Exalted be He. \"Indeed, His is the judgment\" - the decision and the verdict on the Day of Resurrection among His servants -, \"and He is the Swiftest in the reckoning\".",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "6:62",
+     "sura": 6,
+     "aya": 62,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "serão levados a Allah, seu Verdadeiro Protetor",
+     "ar": "رُدُّوا إِلَى اللَّهِ مَوْلَاهُمُ الْحَقِّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "6:62",
+     "sura": 6,
+     "aya": 62,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Ora, dEle é o julgamento",
+     "ar": "أَلَا لَهُ الْحُكْمُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "6:62",
+     "sura": 6,
+     "aya": 62,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e Ele é O mais Destro no ajuste de contas",
+     "ar": "وَهُوَ أَسْرَعُ الْحَاسِبِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:63",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: من ينقذكم من مخاوف ظلمات البر والبحر؟ أليس هو الله تعالى الذي تدعونه في الشدائد متذللين جهرًا وسرًّا؟ تقولون: لئن أنجانا ربنا من هذه المخاوف لنكونن من الشاكرين بعبادته عز وجل وحده لا شريك له.",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes idólatras: quem vos salva dos medos das trevas da terra e do mar?",
+    "Não é Allah, o Altíssimo, Aquele que invocais nas aflições, humildes, em voz alta e em segredo?",
+    "Dizeis: se o nosso Senhor nos salvar destes medos, seremos dos agradecidos, pela Sua adoração, glorificado e exaltado seja, só Ele, sem associado."
+   ],
+   "text": "Dize – ó Mensageiro – a estes idólatras: quem vos salva dos medos das trevas da terra e do mar? Não é Allah, o Altíssimo, Aquele que invocais nas aflições, humildes, em voz alta e em segredo? Dizeis: se o nosso Senhor nos salvar destes medos, seremos dos agradecidos, pela Sua adoração, glorificado e exaltado seja, só Ele, sem associado.",
+   "backSentences": [
+    "Say - O Messenger - to these polytheists: who saves you from the fears of the darknesses of land and sea?",
+    "Is it not Allah, Exalted be He, whom you call upon in hardships, humbly, openly and secretly?",
+    "You say: if our Lord saves us from these fears, we will be of the grateful, by worshipping Him, glorified and exalted be He, alone, with no partner."
+   ],
+   "backTranslation": "Say - O Messenger - to these polytheists: who saves you from the fears of the darknesses of land and sea? Is it not Allah, Exalted be He, whom you call upon in hardships, humbly, openly and secretly? You say: if our Lord saves us from these fears, we will be of the grateful, by worshipping Him, glorified and exalted be He, alone, with no partner.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:64",
+   "ar": "قل لهم -أيها الرسول-: الله وحده هو الذي ينقذكم من هذه المخاوف ومن كل شدة، ثم أنتم بعد ذلك تشركون معه في العبادة غيره.",
+   "sentences": [
+    "Dize-lhes – ó Mensageiro –: Allah, só Ele, é Quem vos salva destes medos e de toda aflição; depois, vós, apesar disso, associais a Ele outro na adoração."
+   ],
+   "text": "Dize-lhes – ó Mensageiro –: Allah, só Ele, é Quem vos salva destes medos e de toda aflição; depois, vós, apesar disso, associais a Ele outro na adoração.",
+   "backSentences": [
+    "Say to them - O Messenger -: Allah alone is the One who saves you from these fears and from every hardship; then you, after that, associate another with Him in worship."
+   ],
+   "backTranslation": "Say to them - O Messenger -: Allah alone is the One who saves you from these fears and from every hardship; then you, after that, associate another with Him in worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:67",
+   "ar": "لكل خبر قرار يستقر عنده، ونهاية ينتهي إليها، فيتبيَّن الحق من الباطل، وسوف تعلمون -أيها الكفار- عاقبة أمركم عند حلول عذاب الله بكم.",
+   "sentences": [
+    "Toda notícia tem um assentamento em que se estabelece e um fim a que chega, e então a verdade se distingue da falsidade; e sabereis – ó descrentes – o desfecho da vossa situação quando o castigo de Allah vos sobrevier."
+   ],
+   "text": "Toda notícia tem um assentamento em que se estabelece e um fim a que chega, e então a verdade se distingue da falsidade; e sabereis – ó descrentes – o desfecho da vossa situação quando o castigo de Allah vos sobrevier.",
+   "backSentences": [
+    "Every piece of news has a settling place at which it settles and an end to which it comes, and then truth is distinguished from falsehood; and you will know - O disbelievers - the outcome of your affair when the punishment of Allah befalls you."
+   ],
+   "backTranslation": "Every piece of news has a settling place at which it settles and an end to which it comes, and then truth is distinguished from falsehood; and you will know - O disbelievers - the outcome of your affair when the punishment of Allah befalls you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:68",
+   "ar": "وإذا رأيت -أيها الرسول- المشركين الذين يتكلمون في آيات القرآن بالباطل والاستهزاء، فابتعد عنهم حتى يأخذوا في حديث آخر، وإن أنساك الشيطان هذا الأمر فلا تقعد بعد تذكرك مع القوم المعتدين، الذين تكلموا في آيات الله بالباطل.",
+   "sentences": [
+    "E quando vires – ó Mensageiro – os idólatras que falam dos versículos do Alcorão com falsidade e zombaria, afasta-te deles até que passem a outro assunto; e se Satã te fizer esquecer esta ordem, não te sentes, depois de te lembrares, com o povo transgressor, que falou dos sinais de Allah com falsidade."
+   ],
+   "text": "E quando vires – ó Mensageiro – os idólatras que falam dos versículos do Alcorão com falsidade e zombaria, afasta-te deles até que passem a outro assunto; e se Satã te fizer esquecer esta ordem, não te sentes, depois de te lembrares, com o povo transgressor, que falou dos sinais de Allah com falsidade.",
+   "backSentences": [
+    "And when you see - O Messenger - the polytheists who speak about the verses of the Quran with falsehood and mockery, move away from them until they get into another topic; and if Satan makes you forget this command, do not sit, after you remember, with the transgressing people, who spoke about the signs of Allah with falsehood."
+   ],
+   "backTranslation": "And when you see - O Messenger - the polytheists who speak about the verses of the Quran with falsehood and mockery, move away from them until they get into another topic; and if Satan makes you forget this command, do not sit, after you remember, with the transgressing people, who spoke about the signs of Allah with falsehood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.quran",
+    "m.rasul",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:71",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أنعبد من دون الله تعالى أوثانًا لا تنفع ولا تضر؟ ونرجع إلى الكفر بعد هداية الله تعالى لنا إلى الإسلام، فنشبه -في رجوعنا إلى الكفر- مَن فسد عقله باستهواء الشياطين له، فَضَلَّ في الأرض، وله رفقة عقلاء مؤمنون يدعونه إلى الطريق الصحيح الذي هم عليه فيأبى. قل -أيها الرسول- لهؤلاء المشركين: إنَّ هدى الله الذي بعثني به هو الهدى الحق، وأُمِرنا جميعًا لنسلم لله تعالى رب العالمين بعبادته وحده لا شريك له، فهو رب كل شيء ومالكه.",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes idólatras: adoraremos, fora de Allah, o Altíssimo, ídolos que não beneficiam nem prejudicam?",
+    "E voltaremos à descrença depois de Allah, o Altíssimo, nos ter guiado ao Islam, assemelhando-nos – no nosso retorno à descrença – a quem perdeu a razão por os Satãs o terem seduzido, e se extraviou na terra, tendo companheiros sensatos e crentes que o chamam ao caminho correto em que eles estão, e ele recusa?",
+    "Dize – ó Mensageiro – a estes idólatras: por certo, a orientação de Allah com a qual fui enviado é a orientação verdadeira, e foi-nos ordenado a todos que nos submetamos a Allah, o Altíssimo, Senhor dos mundos, adorando-O só a Ele, sem associado; pois Ele é o Senhor de todas as coisas e o seu dono."
+   ],
+   "text": "Dize – ó Mensageiro – a estes idólatras: adoraremos, fora de Allah, o Altíssimo, ídolos que não beneficiam nem prejudicam? E voltaremos à descrença depois de Allah, o Altíssimo, nos ter guiado ao Islam, assemelhando-nos – no nosso retorno à descrença – a quem perdeu a razão por os Satãs o terem seduzido, e se extraviou na terra, tendo companheiros sensatos e crentes que o chamam ao caminho correto em que eles estão, e ele recusa? Dize – ó Mensageiro – a estes idólatras: por certo, a orientação de Allah com a qual fui enviado é a orientação verdadeira, e foi-nos ordenado a todos que nos submetamos a Allah, o Altíssimo, Senhor dos mundos, adorando-O só a Ele, sem associado; pois Ele é o Senhor de todas as coisas e o seu dono.",
+   "backSentences": [
+    "Say - O Messenger - to these polytheists: shall we worship, besides Allah, Exalted be He, idols that neither benefit nor harm?",
+    "And shall we return to disbelief after Allah, Exalted be He, guided us to Islam, resembling - in our return to disbelief - one whose reason was ruined by the Satans seducing him, and he strayed in the land, having sensible, believing companions who call him to the correct path they are on, and he refuses?",
+    "Say - O Messenger - to these polytheists: indeed, the guidance of Allah with which I was sent is the true guidance, and we were all commanded to submit to Allah, Exalted be He, Lord of the worlds, by worshipping Him alone, with no partner; for He is the Lord of everything and its owner."
+   ],
+   "backTranslation": "Say - O Messenger - to these polytheists: shall we worship, besides Allah, Exalted be He, idols that neither benefit nor harm? And shall we return to disbelief after Allah, Exalted be He, guided us to Islam, resembling - in our return to disbelief - one whose reason was ruined by the Satans seducing him, and he strayed in the land, having sensible, believing companions who call him to the correct path they are on, and he refuses? Say - O Messenger - to these polytheists: indeed, the guidance of Allah with which I was sent is the true guidance, and we were all commanded to submit to Allah, Exalted be He, Lord of the worlds, by worshipping Him alone, with no partner; for He is the Lord of everything and its owner.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.islam",
+    "m.mushrikun",
+    "m.rasul",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:72",
+   "ar": "وكذلك أُمرنا بأن نقيم الصلاة كاملة، وأن نخشاه بفعل أوامره واجتناب نواهيه. وهو -جل وعلا- الذي إليه تُحْشَرُ جميع الخلائق يوم القيامة.",
+   "sentences": [
+    "E assim nos foi ordenado cumprir a oração por inteiro e temê-Lo, cumprindo as Suas ordens e evitando as Suas proibições.",
+    "E é Ele – glorificado e exaltado seja – Aquele a Quem todas as criaturas serão reunidas no Dia da Ressurreição."
+   ],
+   "text": "E assim nos foi ordenado cumprir a oração por inteiro e temê-Lo, cumprindo as Suas ordens e evitando as Suas proibições. E é Ele – glorificado e exaltado seja – Aquele a Quem todas as criaturas serão reunidas no Dia da Ressurreição.",
+   "backSentences": [
+    "And likewise we were commanded to perform the prayer fully and to fear Him, by doing His commands and avoiding His prohibitions.",
+    "And He - glorified and exalted be He - is the One to whom all creatures will be gathered on the Day of Resurrection."
+   ],
+   "backTranslation": "And likewise we were commanded to perform the prayer fully and to fear Him, by doing His commands and avoiding His prohibitions. And He - glorified and exalted be He - is the One to whom all creatures will be gathered on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:73",
+   "ar": "والله سبحانه هو الذي خلق السموات والأرض بالحق، واذكر -أيها الرسول- يوم القيامة إذ يقول الله: \"كن\"، فيكون عن أمره كلمح البصر أو هو أقرب، قوله هو الحق الكامل، وله الملك سبحانه وحده، يوم ينفخ المَلَك في \"القرن\" النفخة الثانية التي تكون بها عودة الأرواح إلى الأجسام. وهو سبحانه الذي يعلم ما غاب عن حواسكم -أيها الناس - وما تشاهدونه، وهو الحكيم الذي يضع الأمور في مواضعها، الخبير بأمور خلقه. والله تعالى هو الذي يختص بهذه الأمور وغيرها بدءًا ونهاية، نشأة ومصيرًا، وهو وحده الذي يجب على العباد الانقياد لشرعه، والتسليم لحكمه، والتطلع لرضوانه ومغفرته.",
+   "sentences": [
+    "Allah, glorificado seja: “E Ele é Quem criou os céus e a terra, com a verdade” [6:73, tradução do significado, Nasr]; e lembra – ó Mensageiro – o Dia da Ressurreição, quando Allah diz: (Kun), e então é, por ordem d'Ele, num piscar de olhos ou ainda mais depressa; a Sua palavra é a verdade perfeita, e só a Ele pertence a soberania, glorificado seja, no dia em que o anjo soprar na «Trombeta» o segundo sopro, com o qual as almas voltam aos corpos.",
+    "E Ele, glorificado seja, é Quem sabe o que está oculto aos vossos sentidos – ó pessoas – e o que contemplais, e Ele é o Sábio, que põe as coisas nos seus lugares, o Conhecedor das questões das Suas criaturas.",
+    "E Allah, o Altíssimo, é Quem tem a exclusividade destas questões e de outras, do princípio ao fim, da criação ao destino; e só a Ele devem os servos submissão à Sua lei, entrega ao Seu juízo e aspiração ao Seu agrado e ao Seu perdão."
+   ],
+   "text": "Allah, glorificado seja: “E Ele é Quem criou os céus e a terra, com a verdade” [6:73, tradução do significado, Nasr]; e lembra – ó Mensageiro – o Dia da Ressurreição, quando Allah diz: (Kun), e então é, por ordem d'Ele, num piscar de olhos ou ainda mais depressa; a Sua palavra é a verdade perfeita, e só a Ele pertence a soberania, glorificado seja, no dia em que o anjo soprar na «Trombeta» o segundo sopro, com o qual as almas voltam aos corpos. E Ele, glorificado seja, é Quem sabe o que está oculto aos vossos sentidos – ó pessoas – e o que contemplais, e Ele é o Sábio, que põe as coisas nos seus lugares, o Conhecedor das questões das Suas criaturas. E Allah, o Altíssimo, é Quem tem a exclusividade destas questões e de outras, do princípio ao fim, da criação ao destino; e só a Ele devem os servos submissão à Sua lei, entrega ao Seu juízo e aspiração ao Seu agrado e ao Seu perdão.",
+   "backSentences": [
+    "Allah, glorified be He: \"And He is the One who created the heavens and the earth, with the truth\"; and remember - O Messenger - the Day of Resurrection, when Allah says: (Kun), and then it is, by His command, in the blink of an eye or even faster; His word is the perfect truth, and to Him alone belongs the sovereignty, glorified be He, on the day when the angel blows into the \"Trumpet\" the second blast, by which the souls return to the bodies.",
+    "And He, glorified be He, is the One who knows what is hidden from your senses - O people - and what you witness, and He is the Wise, who puts things in their places, the Aware of the affairs of His creatures.",
+    "And Allah, Exalted be He, is the One who has exclusive command of these matters and others, from beginning to end, from creation to destiny; and to Him alone the servants owe submission to His law, surrender to His judgment and aspiration to His pleasure and His forgiveness."
+   ],
+   "backTranslation": "Allah, glorified be He: \"And He is the One who created the heavens and the earth, with the truth\"; and remember - O Messenger - the Day of Resurrection, when Allah says: (Kun), and then it is, by His command, in the blink of an eye or even faster; His word is the perfect truth, and to Him alone belongs the sovereignty, glorified be He, on the day when the angel blows into the \"Trumpet\" the second blast, by which the souls return to the bodies. And He, glorified be He, is the One who knows what is hidden from your senses - O people - and what you witness, and He is the Wise, who puts things in their places, the Aware of the affairs of His creatures. And Allah, Exalted be He, is the One who has exclusive command of these matters and others, from beginning to end, from creation to destiny; and to Him alone the servants owe submission to His law, surrender to His judgment and aspiration to His pleasure and His forgiveness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "6:73",
+     "sura": 6,
+     "aya": 73,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E Ele é Quem criou os céus e a terra, com a verdade",
+     "ar": "وَهُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ بِالْحَقِّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:75",
+   "ar": "وكما هدينا إبراهيم عليه السلام إلى الحق في أمر العبادة نُريه ما تحتوي عليه السموات والأرض من ملك عظيم، وقدرة باهرة، ليكون من الراسخين في الإيمان.",
+   "sentences": [
+    "E assim como guiámos Abraão, que a paz esteja com ele, à verdade quanto à adoração, mostramos-lhe o que os céus e a terra encerram de grandioso domínio e poder deslumbrante, para que fosse dos firmes na fé."
+   ],
+   "text": "E assim como guiámos Abraão, que a paz esteja com ele, à verdade quanto à adoração, mostramos-lhe o que os céus e a terra encerram de grandioso domínio e poder deslumbrante, para que fosse dos firmes na fé.",
+   "backSentences": [
+    "And just as We guided Abraham, peace be upon him, to the truth regarding worship, We show him what the heavens and the earth contain of great dominion and dazzling power, so that he be among the firm in faith."
+   ],
+   "backTranslation": "And just as We guided Abraham, peace be upon him, to the truth regarding worship, We show him what the heavens and the earth contain of great dominion and dazzling power, so that he be among the firm in faith.",
+   "glossaryTerms": [
+    "m.as",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:76",
+   "ar": "فلما أظلم على إبراهيم عليه السلام الليل وغطَّاه ناظر قومه؛ ليثبت لهم أن دينهم باطل، وكانوا يعبدون النجوم. رأى إبراهيم عليه السلام كوكبًا، فقال -مستدرجا قومه لإلزامهم بالتوحيد-: هذا ربي، فلما غاب الكوكب، قال: لا أحب الآلهة التي تغيب.",
+   "sentences": [
+    "Então, quando a noite escureceu sobre Abraão, que a paz esteja com ele, e o cobriu, aos olhos do seu povo;",
+    "para provar-lhes que a sua religião era falsa, e eles adoravam as estrelas.",
+    "Abraão, que a paz esteja com ele, viu uma estrela e disse – atraindo o seu povo para os obrigar à unicidade –: este é o meu Senhor; e quando a estrela se pôs, disse: não amo os deuses que se põem."
+   ],
+   "text": "Então, quando a noite escureceu sobre Abraão, que a paz esteja com ele, e o cobriu, aos olhos do seu povo; para provar-lhes que a sua religião era falsa, e eles adoravam as estrelas. Abraão, que a paz esteja com ele, viu uma estrela e disse – atraindo o seu povo para os obrigar à unicidade –: este é o meu Senhor; e quando a estrela se pôs, disse: não amo os deuses que se põem.",
+   "backSentences": [
+    "Then, when the night darkened over Abraham, peace be upon him, and covered him, in the sight of his people;",
+    "to prove to them that their religion was false, and they were worshipping the stars.",
+    "Abraham, peace be upon him, saw a star and said - drawing in his people to bind them to oneness -: this is my Lord; and when the star set, he said: I do not love the gods that set."
+   ],
+   "backTranslation": "Then, when the night darkened over Abraham, peace be upon him, and covered him, in the sight of his people; to prove to them that their religion was false, and they were worshipping the stars. Abraham, peace be upon him, saw a star and said - drawing in his people to bind them to oneness -: this is my Lord; and when the star set, he said: I do not love the gods that set.",
+   "glossaryTerms": [
+    "m.as",
+    "m.ibrahim",
+    "m.rabb",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:77",
+   "ar": "فلما رأى إبراهيم القمر طالعًا قال لقومه -على سبيل استدراج الخصم-: هذا ربي، فلما غاب، قال -مفتقرا إلى هداية ربه-: لئن لم يوفقني ربي إلى الصواب في توحيده، لأكونن من القوم الضالين عن سواء السبيل بعبادة غير الله تعالى.",
+   "sentences": [
+    "Quando Abraão viu a lua surgir, disse ao seu povo – à maneira de atrair o adversário –: este é o meu Senhor; e quando se pôs, disse – carente da orientação do seu Senhor –: se o meu Senhor não me conceder êxito no acerto da Sua unicidade, serei dos povos extraviados do caminho reto por adorarem outro que não Allah, o Altíssimo."
+   ],
+   "text": "Quando Abraão viu a lua surgir, disse ao seu povo – à maneira de atrair o adversário –: este é o meu Senhor; e quando se pôs, disse – carente da orientação do seu Senhor –: se o meu Senhor não me conceder êxito no acerto da Sua unicidade, serei dos povos extraviados do caminho reto por adorarem outro que não Allah, o Altíssimo.",
+   "backSentences": [
+    "When Abraham saw the moon rising, he said to his people - in the manner of drawing in the adversary -: this is my Lord; and when it set, he said - in need of the guidance of his Lord -: if my Lord does not grant me success in the right way of His oneness, I will be of the peoples astray from the straight path by worshipping other than Allah, Exalted be He."
+   ],
+   "backTranslation": "When Abraham saw the moon rising, he said to his people - in the manner of drawing in the adversary -: this is my Lord; and when it set, he said - in need of the guidance of his Lord -: if my Lord does not grant me success in the right way of His oneness, I will be of the peoples astray from the straight path by worshipping other than Allah, Exalted be He.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:78",
+   "ar": "فلما رأى الشمس طالعة قال لقومه: هذا ربي، هذا أكبر من الكوكب والقمر، فلما غابت، قال لقومه: إني بريء مما تشركون من عبادة الأوثان والنجوم والأصنام التي تعبدونها من دون الله تعالى.",
+   "sentences": [
+    "Quando viu o sol nascer, disse ao seu povo: este é o meu Senhor, este é maior do que a estrela e a lua; e quando se pôs, disse ao seu povo: por certo, estou isento do que associais, da adoração de ídolos, estrelas e estátuas que adorais fora de Allah, o Altíssimo."
+   ],
+   "text": "Quando viu o sol nascer, disse ao seu povo: este é o meu Senhor, este é maior do que a estrela e a lua; e quando se pôs, disse ao seu povo: por certo, estou isento do que associais, da adoração de ídolos, estrelas e estátuas que adorais fora de Allah, o Altíssimo.",
+   "backSentences": [
+    "When he saw the sun rising, he said to his people: this is my Lord, this is greater than the star and the moon; and when it set, he said to his people: indeed, I am free of what you associate, of the worship of idols, stars and statues that you worship besides Allah, Exalted be He."
+   ],
+   "backTranslation": "When he saw the sun rising, he said to his people: this is my Lord, this is greater than the star and the moon; and when it set, he said to his people: indeed, I am free of what you associate, of the worship of idols, stars and statues that you worship besides Allah, Exalted be He.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:79",
+   "ar": "إني توجَّهت بوجهي في العبادة لله عز وجل وحده، فهو الذي خلق السموات والأرض، مائلا عن الشرك إلى التوحيد، وما أنا من المشركين مع الله غيره.",
+   "sentences": [
+    "Por certo, voltei o meu rosto, na adoração, para Allah, glorificado e exaltado seja, só a Ele; é Ele Quem criou os céus e a terra; inclinado da idolatria para a unicidade, e não sou dos idólatras que associam a Allah outro."
+   ],
+   "text": "Por certo, voltei o meu rosto, na adoração, para Allah, glorificado e exaltado seja, só a Ele; é Ele Quem criou os céus e a terra; inclinado da idolatria para a unicidade, e não sou dos idólatras que associam a Allah outro.",
+   "backSentences": [
+    "Indeed, I have turned my face, in worship, to Allah, glorified and exalted be He, alone; it is He who created the heavens and the earth; inclining from idolatry to oneness, and I am not of the polytheists who associate another with Allah."
+   ],
+   "backTranslation": "Indeed, I have turned my face, in worship, to Allah, glorified and exalted be He, alone; it is He who created the heavens and the earth; inclining from idolatry to oneness, and I am not of the polytheists who associate another with Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.shirk",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:80",
+   "ar": "وجادله قومه في توحيد الله تعالى قال: أتجادلونني في توحيدي لله بالعبادة، وقد وفقني إلى معرفة وحدانيته، فإن كنتم تخوفونني بآلهتكم أن توقع بي ضررًا فإنني لا أرهبها فلن تضرني، إلا أن يشاء ربي شيئًا. وسع ربي كل شيء علمًا. أفلا تتذكرون فتعلموا أنه وحده المعبود المستحق للعبودية؟",
+   "sentences": [
+    "E o seu povo discutiu com ele sobre a unicidade de Allah, o Altíssimo; ele disse: discutis comigo sobre a minha unicidade de Allah na adoração, quando Ele me guiou ao conhecimento da Sua unicidade? Se me ameaçais com os vossos deuses, de que me causem dano, eu não os temo, e não me prejudicarão, “exceto se meu Senhor quiser algo de mal para mim” [6:80, tradução do significado, Nasr].",
+    "“Meu senhor abrange todas as cousas em ciência” [6:80, tradução do significado, Nasr].",
+    "“Então, não meditais” [6:80, tradução do significado, Nasr] para saberdes que só Ele é o adorado que merece a servidão?"
+   ],
+   "text": "E o seu povo discutiu com ele sobre a unicidade de Allah, o Altíssimo; ele disse: discutis comigo sobre a minha unicidade de Allah na adoração, quando Ele me guiou ao conhecimento da Sua unicidade? Se me ameaçais com os vossos deuses, de que me causem dano, eu não os temo, e não me prejudicarão, “exceto se meu Senhor quiser algo de mal para mim” [6:80, tradução do significado, Nasr]. “Meu senhor abrange todas as cousas em ciência” [6:80, tradução do significado, Nasr]. “Então, não meditais” [6:80, tradução do significado, Nasr] para saberdes que só Ele é o adorado que merece a servidão?",
+   "backSentences": [
+    "And his people argued with him about the oneness of Allah, Exalted be He; he said: do you argue with me about my oneness of Allah in worship, when He has guided me to the knowledge of His oneness? If you frighten me with your gods, that they will cause me harm, I do not fear them, and they will not harm me, \"except if my Lord wishes something bad for me\".",
+    "\"My lord encompasses all things in knowledge\".",
+    "\"Then, do you not reflect\" so that you know that He alone is the worshipped one who deserves servitude?"
+   ],
+   "backTranslation": "And his people argued with him about the oneness of Allah, Exalted be He; he said: do you argue with me about my oneness of Allah in worship, when He has guided me to the knowledge of His oneness? If you frighten me with your gods, that they will cause me harm, I do not fear them, and they will not harm me, \"except if my Lord wishes something bad for me\". \"My lord encompasses all things in knowledge\". \"Then, do you not reflect\" so that you know that He alone is the worshipped one who deserves servitude?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "6:80",
+     "sura": 6,
+     "aya": 80,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "exceto se meu Senhor quiser algo de mal para mim",
+     "ar": "إِلَّا أَن يَشَاءَ رَبِّي شَيْئًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "6:80",
+     "sura": 6,
+     "aya": 80,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Meu senhor abrange todas as cousas em ciência",
+     "ar": "وَسِعَ رَبِّي كُلَّ شَيْءٍ عِلْمًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "6:80",
+     "sura": 6,
+     "aya": 80,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, não meditais",
+     "ar": "أَفَلَا تَتَذَكَّرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:81",
+   "ar": "وكيف أخاف أوثانكم وأنتم لا تخافون ربي الذي خلقكم، وخلق أوثانكم التي أشركتموها معه في العبادة، من غير حجة لكم على ذلك؟ فأي الفريقين: فريق المشركين وفريق الموحدين أحق بالطمأنينة والسلامة والأمن من عذاب الله؟ إن كنتم تعلمون صدق ما أقول فأخبروني.",
+   "sentences": [
+    "E como temeria eu os vossos ídolos, quando vós não temeis o meu Senhor, que vos criou e criou os vossos ídolos que Lhe associastes na adoração, sem que tenhais prova para isso?",
+    "Qual dos dois grupos – o grupo dos idólatras e o grupo dos que afirmam a unicidade – é mais digno de tranquilidade, segurança e salvaguarda do castigo de Allah?",
+    "Se sabeis a veracidade do que digo, informai-me."
+   ],
+   "text": "E como temeria eu os vossos ídolos, quando vós não temeis o meu Senhor, que vos criou e criou os vossos ídolos que Lhe associastes na adoração, sem que tenhais prova para isso? Qual dos dois grupos – o grupo dos idólatras e o grupo dos que afirmam a unicidade – é mais digno de tranquilidade, segurança e salvaguarda do castigo de Allah? Se sabeis a veracidade do que digo, informai-me.",
+   "backSentences": [
+    "And how would I fear your idols, when you do not fear my Lord, who created you and created your idols that you associated with Him in worship, with no proof for you of that?",
+    "Which of the two groups - the group of the polytheists and the group of those who affirm oneness - is more worthy of tranquility, safety and security from the punishment of Allah?",
+    "If you know the truth of what I say, inform me."
+   ],
+   "backTranslation": "And how would I fear your idols, when you do not fear my Lord, who created you and created your idols that you associated with Him in worship, with no proof for you of that? Which of the two groups - the group of the polytheists and the group of those who affirm oneness - is more worthy of tranquility, safety and security from the punishment of Allah? If you know the truth of what I say, inform me.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:6:103",
    "ar": "لا ترى اللهَ الأبصارُ في الدنيا، أما في الدار الآخرة فإن المؤمنين يرون ربهم بغير إحاطة، وهو سبحانه يدرك الأبصار ويحيط بها، ويعلمها على ما هي عليه، وهو اللطيف بأوليائه الذي يعلم دقائق الأشياء، الخبير الذي يعلم بواطنها.",
    "sentences": [
