@@ -797,7 +797,14 @@
       "fixed": true,
       "note": "item: «واللطف من أوصافه تعالى» is the attribute lutf, not the Name «அல்-லதீஃப்», and «تعالى» was left out"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span «அவர்கள் அறியாத விதத்தில்» verbatim from Omar tamil_omar 7:182, grep-confirmed; it says «من حيث لا يعلمون»; «ولا يحتسبون» is ours outside the run; «تعالى» and «وخصوصا المؤمنين» are carried; nothing added or weakened."
+     }
     },
     {
      "id": "name-3.easy.0",
@@ -941,7 +948,14 @@
       "fixed": true,
       "note": "item: «هي اللطف» is the attribute lutf, not «லதீஃப்»; «تولني ولاية خاصة» is take me in Your special charge, not «ஏற்றுக்கொள்» (accept)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "no quote in the item; lutf is the attribute (not the Name), the two supplications and «تولني ولاية خاصة … الظاهرة والباطنة» are all carried; nothing added or weakened."
+     }
     },
     {
      "id": "name-3.deep.2",
@@ -7551,7 +7565,14 @@
       "fixed": true,
       "note": "item and basis of 22.easy.0: the imperative span put the scholar's description under a frame he does not say («என்ற கட்டளைப்படி», according to the command); the span «… அல்லாஹ்வின் பக்கம்» says «إلى الله توبة نصوحا», and «திரும்பிய» is the scholar's «تاب», outside the run; the bracket «(திருந்தி)» kept (decision 191)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span verbatim from Omar tamil_omar 66:8 (with his bracket «(திருந்தி)», decision 191), grep-confirmed; it says «إلى الله توبة نصوحا»; «تاب» is ours outside the run; «لم يزل» and «تاب الله عليه» carried; nothing added or weakened."
+     }
     },
     {
      "id": "name-22.meaning.1",
@@ -8816,7 +8837,14 @@
       "reason": "item: the fail stands for 41:42 «لا يأتيه الباطل من بين يديه ولا من خلفه»: Omar renders «الباطل» (falsehood) as «பொய்யர்கள்» (liars), a person where the explainer says what is said is free of falsehood (al-Muyassar: «لا يأتيه الباطل من أي ناحية»); it is the subject of his only rendering, so no span says the run, and an ayah run has no fallback. Redrafted for decision 199 (ب) all the same, ready if the 41:42 judgment changes: «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285, which has no Tamil text, so the words stay Arabic with HadeethEnc's English «Your speech is the Truth» beside them (decision 135 (ب)), and our «நீ கூறிய கூற்றே உண்மை» before them taken out"
      },
      "rewrittenByReviewer": true,
-     "translatorBack": "Your word is the truth: what You said is true, right and just: «Falsehood cannot come to it from before it or from behind it»."
+     "translatorBack": "Your word is the truth: what You said is true, right and just: «Falsehood cannot come to it from before it or from behind it».",
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "fail",
+      "note": "41:42 is verbatim from Omar (tamil_omar), grep-confirmed, and «وقولُك الحقُّ» is the hadith 8285's own letters with HadeethEnc's English «Your speech is the Truth» beside it; but the ayah span renders «الباطل» as «பொய்யர்கள்» (liars, persons) where the Arabic says falsehood cannot come to it, so the item says something other than its Arabic, and no other span says the run. Not fixed."
+     }
     },
     {
      "id": "name-25.deep.3",
@@ -19984,7 +20012,14 @@
       "fixed": true,
       "note": "item: the bare «قتادة» is «கதாதா» (name.qatadahtabii); «أمن بقوله: إنه حق» is He confirmed His word as the truth, not «தன் கூற்றால் அவன் நம்பிக்கை கொண்டான்» (He believed by His word)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "no quote in the item; both sayings are carried (Ibn Zayd's in full); «أمن بقوله: إنه حق» is rendered as He confirmed His word as true, as in hi and bs, and not as «believed», so the pronoun of «إنه» is read as His word, a reading the reviewer chose; no attribute is weakened; «கதாதா» as in the glossary."
+     }
     },
     {
      "id": "name-61.deep.2",
@@ -27066,7 +27101,14 @@
       "fixed": true,
       "note": "item: «أحاكم إليه، وأتقيد بأوامره ونواهيه» describes the judge other than Allah the ayah rejects; the draft made it «I go to Him alone for judgment»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span verbatim from Omar tamil_omar 6:114, grep-confirmed; it says «أفغير الله أبتغي حكما»; the rest («أحاكم إليه، وأتقيد بأوامره ونواهيه»; other than Allah is judged, not judge) matches the Arabic with nothing added or dropped; the span's «நான்» is the Prophet's by the ayah, accepted."
+     }
     },
     {
      "id": "name-84.easy.0",
@@ -27518,7 +27560,14 @@
       "fixed": true,
       "note": "item and basis (point 5, decision 190): the run is «يديه إليه أن يردّهما»; HadeethEnc's Tamil 5499 says it as «தன்னிடம் பிரார்திப்பதற்காக உயர்த்திய கைகளை … திருப்பி விடுவதை», and its «வெறுமையாக» (the hadith's «صفرا») says the scholar's synonym «خائبتين», so our «அவ்விரண்டையும் ஏமாற்றமடைந்தவையாக» said it twice and is taken out; our «தன் கைகளை அவனிடம் நீட்டியவர் விஷயத்தில்» translated the run's «يديه إليه» outside the quote and is taken out too; our words are «அவன் … வெட்கப்படுகிறான்» (يستحي) alone (as bs, hi)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span verbatim from HadeethEnc ta 5499, grep-confirmed; it says «يديه إليه أن يردّهما» and its «வெறுமையாக» covers «خائبتين» (decision 190); our words are «அவன் … வெட்கப்படுகிறான்» (يستحي) alone, so no word outside translates a word inside; basis carries the same span; nothing added or weakened."
+     }
     },
     {
      "id": "name-85.deep.1",
@@ -31350,7 +31399,14 @@
       "fixed": true,
       "note": "item (point 5): HadeethEnc's Tamil 3756 says the run as a condition («… வெளிப்படுத்துவானாகில்», if he exposes) with «இப்படி» (thus) inside it, and no span with the verb leaves «இப்படி» out; the sentence now takes the condition as HadeethEnc puts it, so the quote no longer hangs at its end; «இப்படி» stays, pointing to the act of exposing; «أمقت» is hatred («மிக வெறுக்கத்தக்க», decision 162)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "span verbatim from HadeethEnc ta 3756, grep-confirmed; it says «فيصبح يكشف ستر الله عليه»; the frame says «بات عاصيا، والله يستره» and «أمقت الناس إليه» as the Arabic does, nothing added; the condition form and the «இப்படி» inside the span are HadeethEnc's own wording, accepted."
+     }
     },
     {
      "id": "name-96.deep.3",
