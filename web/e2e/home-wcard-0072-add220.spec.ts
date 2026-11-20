@@ -94,9 +94,16 @@ async function setup(page: Page, scale: string) {
 
 type Gate = { lang: string; scale: string; where: string; clipped: string[]; small: string[]; contrast: { t: string; fs: number; cr: number; need: number }[] }
 const gates: Gate[] = []
+/** The tallest screen a picture is taken of (Chrome's capture stops near 16 384 device pixels; the phone's scale is 2). */
+const VIEW_MAX = 7000
 
 /** The gates inside one box: clipped text, small buttons, and every text's contrast on its own ground. */
 async function measure(page: Page, box: Locator, where: string, lang: string, scale: string) {
+  // as much of the box on the screen as a picture can hold (a long hadith at 200 % in Malayalam is 16 000 px tall:
+  // its ground is then read in slices)
+  const vp = page.viewportSize()!
+  const tall = (await box.boundingBox())?.height ?? 0
+  if (tall + 400 > vp.height) await page.setViewportSize({ width: vp.width, height: Math.min(VIEW_MAX, Math.ceil(tall + 800)) })
   await box.scrollIntoViewIfNeeded()
   await page.clock.runFor(400)
   // the box settled (its texts loaded, its fonts drawn): the same size twice
@@ -144,25 +151,48 @@ async function measure(page: Page, box: Locator, where: string, lang: string, sc
       const r = b.getBoundingClientRect()
       if (r.width && (r.width < 44 - 0.5 || r.height < 44 - 0.5)) small.push(`${b.textContent!.trim().slice(0, 16) || b.getAttribute('aria-label')} ${Math.round(r.width)}×${Math.round(r.height)}`)
     }
-    return { clipped, small, texts }
+    return { clipped, small, texts, height: r0.height }
   })
   // the ground under each text: the texts made transparent, the box's picture read pixel by pixel
   await page.addStyleTag({ content: 'nav.v2-nav, header.topbar, .topbar { visibility: hidden !important } [data-measure], [data-measure] * { color: transparent !important; text-shadow: none !important; -webkit-text-fill-color: transparent !important } [data-measure] *::selection { background: none }' })
-  const shot = await box.screenshot({ animations: 'disabled', scale: 'css' })
+  // the box's picture in slices of the screen's height, each with where the box's top stood in it
+  const VH = page.viewportSize()!.height
+  const slices: { top: number; src: string }[] = []
+  for (let y0 = 0; ; y0 += VH - 200) {
+    const top = await box.evaluate((root, y) => {
+      const sc = (root.closest('.scroll') as HTMLElement | null) ?? (document.scrollingElement as HTMLElement)
+      sc.scrollTop += root.getBoundingClientRect().top + y
+      return root.getBoundingClientRect().top
+    }, y0)
+    await page.waitForTimeout(120)
+    const bb = (await box.boundingBox())!
+    const shot = await page.screenshot({ clip: { x: bb.x, y: 0, width: bb.width, height: VH }, animations: 'disabled', scale: 'css' })
+    slices.push({ top, src: `data:image/png;base64,${shot.toString('base64')}` })
+    if (y0 + VH - 200 >= found.height || top + found.height <= VH) break
+  }
   const contrast = await page.evaluate(
-    async ([src, texts]) => {
-      const im = await new Promise<HTMLImageElement>((ok) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, src }))
-      const c = Object.assign(document.createElement('canvas'), { width: im.naturalWidth, height: im.naturalHeight })
-      const g = c.getContext('2d')!
-      g.drawImage(im, 0, 0)
+    async ([slices, texts]) => {
+      const pics = await Promise.all(
+        slices.map(async (sl) => {
+          const im = await new Promise<HTMLImageElement>((ok) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, src: sl.src }))
+          const c = Object.assign(document.createElement('canvas'), { width: im.naturalWidth, height: im.naturalHeight })
+          const g = c.getContext('2d')!
+          g.drawImage(im, 0, 0)
+          return { top: sl.top, c, g }
+        }),
+      )
       const lum = (r: number, gg: number, b: number) => {
         const f = (v: number) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
         return 0.2126 * f(r) + 0.7152 * f(gg) + 0.0722 * f(b)
       }
-      return texts.map((o) => {
+      return texts.flatMap((o) => {
         const [r, gg, b] = o.color.match(/[\d.]+/g)!.map(Number)
         const lt = lum(r, gg, b)
-        const x0 = Math.max(0, Math.floor(o.x)), y0 = Math.max(0, Math.floor(o.y))
+        // the slice that holds the whole line
+        const p = pics.find((q) => q.top + o.y >= 0 && q.top + o.y + o.h <= q.c.height)
+        if (!p) return []
+        const { c, g } = p
+        const x0 = Math.max(0, Math.floor(o.x)), y0 = Math.max(0, Math.floor(p.top + o.y))
         const w = Math.max(1, Math.min(c.width - x0, Math.ceil(o.w))), h = Math.max(1, Math.min(c.height - y0, Math.ceil(o.h)))
         const d = g.getImageData(x0, y0, w, h).data
         const ls: number[] = []
@@ -172,10 +202,10 @@ async function measure(page: Page, box: Locator, where: string, lang: string, sc
         const bg = lt > 0.4 ? ls[Math.floor(ls.length * 0.9)] : ls[Math.floor(ls.length * 0.1)]
         const cr = (Math.max(lt, bg) + 0.05) / (Math.min(lt, bg) + 0.05)
         const large = o.fs >= 24 || (o.fs >= 18.66 && o.fw >= 700)
-        return { t: o.t, fs: o.fs, cr: Math.round(cr * 100) / 100, need: large ? 3 : 4.5 }
+        return [{ t: o.t, fs: o.fs, cr: Math.round(cr * 100) / 100, need: large ? 3 : 4.5 }]
       })
     },
-    [`data:image/png;base64,${shot.toString('base64')}`, found.texts] as const,
+    [slices, found.texts] as const,
   )
   await page.evaluate(() => {
     document.querySelectorAll('style').forEach((s) => s.textContent?.startsWith('nav.v2-nav, header.topbar') && s.remove())
@@ -199,7 +229,7 @@ for (const lang of LANGS)
     test(`the cards from the widget's pieces, folded and open: ${lang} at ${scale}`, async ({ page }) => {
       await setup(page, scale)
       // tall, so an open card is whole on the screen when its ground is read (the page scrolls inside .scroll)
-      await page.setViewportSize({ width: 390, height: 4200 })
+      await page.setViewportSize({ width: 390, height: 9000 })
       await page.goto(`/?lang=${lang}&theme=light`)
       await expect(page.locator('.day-date')).toBeVisible({ timeout: 15000 })
       const tag = `${lang}-${scale.replace('%', '')}`
