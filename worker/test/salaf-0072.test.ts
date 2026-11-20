@@ -179,12 +179,14 @@ describe('«من أقوال السلف»: the card', () => {
     // and in a world language (add-on 0072-add179 §1): its support language's card, or English's, so it never vanishes
     expect(src).toContain("const trLang = lang !== 'ar' && SALAF_LANGS.has(content) ? content : world && SALAF_LANGS.has('en') ? 'en' : null")
     expect(src).toContain('if (!card || !(salafShown(lang) || inLang)) return null')
-    // On the home page under «يومك», after «اسم من أسماء الله»: a card of «يومك» since add-on 0072-add161 §2 (its
-    // default place in the layout, right after the Name).
+    // On the home page under «يومك»: a card of «يومك» since add-on 0072-add161 §2. Its default place since add-on
+    // 0072-add220 §2: the last of the day's texts, after «اسم الله لليوم» → «الحديث القدسي لليوم» → «آية اليوم» →
+    // «حديث اليوم», and right before «أذكار».
     const slots = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/yourday/YourDay.tsx'), 'utf8')
     expect(slots.indexOf('<SalafCard />')).toBeGreaterThan(slots.indexOf('<NameOfDay />'))
     const ids = CARD_IDS as readonly string[]
-    expect(ids.indexOf('salaf')).toBe(ids.indexOf('name') + 1)
+    const day = ['name', 'qudsi', 'ayah', 'hadith', 'salaf', 'mawaqif'].map((id) => ids.indexOf(id))
+    expect(day.every((at, k) => at >= 0 && (k === 0 || at === day[k - 1] + 1)), String(ids)).toBe(true)
   })
 
   it('«قال فلان» or «يُروى عن فلان», «الكتاب» with its volume and page, and the link opening outside', () => {

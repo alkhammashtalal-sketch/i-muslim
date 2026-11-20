@@ -13,8 +13,9 @@
 //     reviewed «معناه» (the standing rule, add-on 0072-add177 §2). The Worker gives no hadith the reader cannot
 //     understand, so a language never sees the Arabic alone;
 //   - HadeethEnc's explanation, where the review matched the hadith there, folded under «الشرح», with its link.
-// «شارك» shares the text (the hadith, its grade and takhrij, and the translation where there is one) through the
-// system's sheet (../../../native/share.ts); with no sheet it is copied.
+// «شارك» shares the text with its reference (./api.ts qudsiShareText: the hadith, its takhrij and grade, the translation
+// where there is one, and HadeethEnc's name and link where it has the hadith) through the system's sheet
+// (../../../native/share.ts: in the app, then the app's line and the App Store link); with no sheet it is copied.
 import { useEffect, useId, useState } from 'react'
 import { webOrigin } from '../../../api/base'
 import { useI18n } from '../../../i18n'
@@ -28,7 +29,7 @@ import { NAME_DAY } from '../../daily/names/strings-name-day'
 import { contentDir } from '../../lang/served'
 import { CompactCard, isCompact, SealQuote, useCardView } from '../yourday/Card'
 import { glimpse } from '../yourday/glimpse'
-import { getQudsiToday, type QudsiDay } from './api'
+import { getQudsiToday, qudsiShareText, type QudsiDay } from './api'
 import { QUDSI } from './strings-qudsi'
 import './qudsi.css'
 
@@ -93,10 +94,7 @@ export function QudsiOfDay() {
   const explanation = (tr ?? (content === 'ar' ? he?.ar : null))?.explanation?.trim() || null
   const heRow = tr ?? he?.ar ?? null
   const share = async () => {
-    const lines = [item.text, `${item.takhrij} — ${item.grade}`]
-    for (const x of item.more) lines.push('', x.text, ...(x.grade ? [`${x.takhrij ?? ''} — ${x.grade}`.trim()] : []))
-    if (tr) lines.push('', tr.text, [tr.grade, tr.attribution].filter(Boolean).join(' · '))
-    const text = lines.join('\n').trim()
+    const text = qudsiShareText(item, tr, heRow ? { name: h.sourceName, url: heRow.url } : null)
     const url = heRow?.url ?? `${webOrigin()}/`
     try {
       if ((await shareLink({ title: s.title, text, url }, { text, lang })) === 'shared') return
