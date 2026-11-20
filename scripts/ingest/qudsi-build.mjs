@@ -20,7 +20,10 @@
 //     point (U+FD41–FD44, the ligatures «رضي الله عنه/عنها/عنهم/عنهما»). The book's 180 saved pages carry none: where
 //     the honorific stood, they have a plain «(» (U+0028), and Shamela's colouring span «c2» that starts at it is the
 //     colouring of bracketed text (all 397 such spans start with «(»), not a font. So no page shows which honorific it
-//     was, the «(» stays (never guessed), and each row keeping one is listed (`strays`, in data/qudsi-1.3.json);
+//     was. Talal's choice (add-on 0072-add227 §2.2): the stray «(» is removed, nothing put in its place (never a
+//     guessed honorific), with the space it leaves doubled made one; each row is listed (`removed`, in
+//     data/qudsi-1.3.json). The rows where what the check finds is an ayah's bracket (KEEP: 3, 4, 58, 65, 93, each
+//     read) keep it as the page has it, listed apart (`kept`);
 //   - no space before a mark of punctuation («)) .» → «)).»).
 //
 // The HadeethEnc match (add-on 0072-add218 §2: «by text and takhrij»): Arabic text with the marks, tatweel, hamza forms
@@ -66,6 +69,26 @@ export function strays(t) {
     if (t[i] !== '(' || t[i - 1] === '(' || t[i + 1] === '(') continue
     const next = t.slice(i + 1, i + 24).replace(DIAC, '').replace(/^[\s:]+/, '')
     if (/^(?:[وف]?(?:قال|أن|عن)|يقول|يحدث|حدثه|رفعه|سمع|،)/.test(next)) out.push({ at: i, after: t.slice(0, i).trim().split(/\s+/).slice(-4).join(' ') })
+  }
+  return out
+}
+
+/** The rows whose found «(» are an ayah's own brackets, read one by one (add-on 0072-add227 §2.2): kept as written.
+ *  3 and 4 (al-Baqara 284–286 quoted with «قال: قد فعلت» / «نعم» between its parts), 58 (Al Imran 169), 65 and 93. */
+export const KEEP = new Set([3, 4, 58, 65, 93])
+/** The text without its stray «(» (add-on 0072-add227 §2.2): each one `strays` finds taken out, nothing in its place,
+ *  and a space left doubled by it made one. Nothing else changes. */
+export function unstray(t) {
+  const at = new Set(strays(t).map((x) => x.at))
+  if (!at.size) return t
+  let out = ''
+  for (let i = 0; i < t.length; i++) {
+    if (!at.has(i)) {
+      out += t[i]
+      continue
+    }
+    // the space before and the space after the bracket would meet: keep one
+    if (out.endsWith(' ') && t[i + 1] === ' ') i++
   }
   return out
 }
@@ -339,9 +362,22 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     m: rows.length,
     count_rule: "the book's own numbering, 1…M with no gap and no repeat (add-on 0072-add218 §2)",
   }
-  const full = rows.map((r) => ({
+  // add-on 0072-add227 §2.2: the stray «(» removed, the KEEP rows' ayah brackets kept; what was found, by the words
+  // before it (the list in git names no text, CLAUDE.md §7)
+  const strayOf = (r) => [
+    ...strays(r.text).map((x) => ({ in: 'text', after: x.after })),
+    ...(r.more ?? []).flatMap((m, k) => strays(m.text).map((x) => ({ in: `more.${k}`, after: x.after }))),
+  ]
+  // tidied again: a stray before a colon («هُرَيْرَةَ (: سَمِعْتُ») leaves no space before it (add-on 0072-add225 §1)
+  const clean = (n, t) => (KEEP.has(n) ? t : tidy(unstray(t)))
+  const found = new Map()
+  const full = rows.map((r) => {
+    const before = { text: tidy(r.text.join('\n')), more: r.more.map((m) => ({ text: tidy(m.text) })) }
+    const st = strayOf(before)
+    if (st.length) found.set(r.n, st)
+    return {
     n: r.n,
-    text: tidy(r.text.join('\n')),
+    text: clean(r.n, before.text),
     grade: r.grade,
     takhrij: r.takhrij,
     heading: r.heading,
@@ -349,20 +385,18 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     page_num: r.page_num,
     pages: r.pages,
     url: `https://shamela.ws/book/${BOOK}/${r.page_id}`,
-    more: r.more.length ? r.more.map((m) => ({ ...m, text: tidy(m.text) })) : undefined,
+    more: r.more.length ? r.more.map((m) => ({ ...m, text: clean(r.n, tidy(m.text)) })) : undefined,
     notes: r.notes,
     hadeethenc: r.hadeethenc,
     nearest: r.nearest,
-  }))
+  }
+  })
   fs.writeFileSync(path.join(ROOT, 'data/processed/qudsi-1.3.json'), JSON.stringify({ ...meta, rows: full }, null, 1) + '\n')
-  // add-on 0072-add224: the rows that keep a «(» where the honorific stood, the page not showing which it was
-  const strayOf = (r) => [
-    ...strays(r.text).map((x) => ({ in: 'text', after: x.after })),
-    ...(r.more ?? []).flatMap((m, k) => strays(m.text).map((x) => ({ in: `more.${k}`, after: x.after }))),
-  ]
+  // the rows whose stray «(» was removed (`removed`) and the KEEP rows' ayah brackets (`kept`)
   const list = full.map((r) => {
-    const st = strayOf(r)
-    return { n: r.n, grade: r.grade, takhrij: r.takhrij, page_num: r.page_num, url: r.url, hadeethenc: r.hadeethenc ? { id: r.hadeethenc.id, how: r.hadeethenc.how } : null, ...(st.length ? { strays: st } : {}) }
+    const st = found.get(r.n) ?? []
+    const key = KEEP.has(r.n) ? 'kept' : 'removed'
+    return { n: r.n, grade: r.grade, takhrij: r.takhrij, page_num: r.page_num, url: r.url, hadeethenc: r.hadeethenc ? { id: r.hadeethenc.id, how: r.hadeethenc.how } : null, ...(st.length ? { [key]: st } : {}) }
   })
   fs.writeFileSync(
     path.join(ROOT, 'data/qudsi-1.3.json'),
@@ -373,9 +407,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     JSON.stringify({ ...meta, _about: `The first 20 rows of data/processed/qudsi-1.3.json, whole (CLAUDE.md §7), from «${BOOK_TITLE}» لـ${BOOK_AUTHOR}، دار الصحابة للتراث، via al-Maktaba al-Shamila (shamela.ws/book/${BOOK}).`, rows: full.slice(0, 20) }, null, 1) + '\n',
   )
   const matched = full.filter((r) => r.hadeethenc).length
-  const left = list.filter((r) => r.strays)
+  const gone = list.filter((r) => r.removed)
+  const kept = list.filter((r) => r.kept)
   const cps = pages.reduce((a, p) => a + (JSON.stringify([...p.paras, ...p.notes.values()]).match(/رضي الله عنه/g) ?? []).length, 0)
-  console.log(`honorifics: «رضي الله عنه…» unvocalised on the pages ${cps} times; a «(» left where the page does not show which: ${left.reduce((a, r) => a + r.strays.length, 0)} in ${left.length} rows`)
+  console.log(`honorifics: «رضي الله عنه…» unvocalised on the pages ${cps} times; the stray «(» removed: ${gone.reduce((a, r) => a + r.removed.length, 0)} in ${gone.length} rows; ayah brackets kept: ${kept.reduce((a, r) => a + r.kept.length, 0)} in rows ${kept.map((r) => r.n).join(', ')}`)
   for (const l of log) console.log(`note: ${l}`)
   console.log(`qudsi: M = ${full.length} (pages ${pages.length}); HadeethEnc matches ${matched}`)
 }
