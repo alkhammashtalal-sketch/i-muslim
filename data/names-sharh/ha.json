@@ -1,0 +1,3719 @@
+{
+ "lang": "ha",
+ "tag": "ha",
+ "label": "ترجمة آلية",
+ "sources": {
+  "عبد الرحمن بن ناصر السعدي": "Abdurrahman ɗan Nasir as-Sa'di",
+  "تفسير أسماء الله الحسنى": "Tafsirin Sunayen Allah Mafi Kyau",
+  "تيسير الكريم الرحمن في تفسير كلام المنان": "Taisir al-Karim ar-Rahman fi Tafsir Kalam al-Mannan",
+  "ابن كثير": "Ibn Kathir",
+  "تفسير القرآن العظيم": "Tafsirin Alƙur'ani Mai Girma",
+  "شارح موسوعة الأحاديث النبوية": "Mai bayani na Ƙamus ɗin Hadisan Annabi",
+  "موسوعة الأحاديث النبوية": "Ƙamus ɗin Hadisan Annabi",
+  "محمد بن صالح العثيمين": "Muhammad ɗan Salih al-Uthaimin",
+  "القواعد المثلى في صفات الله وأسمائه الحسنى": "Ƙa'idodi Mafi Kyau game da Siffofin Allah da Sunayensa Mafi Kyau",
+  "ابن جرير الطبري": "Ibn Jarir at-Tabari",
+  "جامع البيان عن تأويل آي القرآن": "Jami' al-Bayan an Ta'wil Ay al-Qur'an"
+ },
+ "names": {
+  "51": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Shi ne Al-Ghaniyy da Zatinsa, wanda Yake da cikakkiyar wadata mara ƙaidi, ta kowace fuska da kowane la'akari, saboda cikarsa da cikar siffofinsa."
+    },
+    "meaning.1": {
+     "tr": "Domin wadatarsa tana daga abin da Zatinsa ke wajabtawa, kamar yadda ba Ya zama sai Mahalicci, Mai iko, Mai arzuta, Mai kyautatawa, don haka ba Ya buƙatar kowa ta kowace fuska."
+    },
+    "meaning.2": {
+     "tr": "«kuma Allah, Shĩ ne Mawadãci, Gõdadde» watau: Wanda Yake da cikakkiyar wadata ta kowace fuska, don haka ba Ya buƙatar abin da halittarSa ke buƙata, kuma ba Ya talauce ga komai daga abin da halitta ke talaucewa gare shi",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "kuma Allah, Shĩ ne Mawadãci, Gõdadde",
+       "source": "quran:35:15",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Ghaniyy ba Ya buƙatar kowa a cikin komai, kuma wadatarsa cikakkiya ce ta kowace fuska.",
+     "basis": {
+      "tr": "Don haka ba Ya buƙatar kowa ta kowace fuska."
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma a hannunSa «taskõkin sammai da ƙasa» suke, da na duniya da na lahira.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "taskõkin sammai da ƙasa",
+       "source": "quran:63:7",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Shi ne Al-Ghaniyy wanda a hannunSa «taskõkin sammai da ƙasa» suke, da taskokin duniya da na lahira",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "taskõkin sammai da ƙasa",
+        "source": "quran:63:7",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Ko da Ya ba halitta dukansu abin da suka roƙa, «hakan ba zai rage wani abu daga mulkina ba».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "hakan ba zai rage wani abu daga mulkina ba",
+       "source": "hadith:4810",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "Sai Ya ba kowannensu abin da ya roƙa, kuma abin da burinsa ya kai, ba abin da ya ragu daga mulkinSa ko da nauyin zarra."
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma daga cikar wadatarsa da karamcinsa akwai cewa Yana umartar bayinsa da su roƙe Shi, kuma Yana yi musu alkawarin amsa addu'o'insu, da biya musu dukan bukatunsu, kuma Yana ba su daga falalarSa abin da suka roƙa da abin da ba su roƙa ba."
+    },
+    "deep.2": {
+     "tr": "Amma wanda aka dace daga cikinsu, wanda bai gushe yana ganin talaucinsa a kowane hali na al'amuran addininsa da duniyarsa ba, yana kuma ƙasƙantar da kai gare Shi, yana roƙon Sa kada Ya bar shi ga kansa ko da kiftawar ido."
+    },
+    "deep.3": {
+     "tr": "To wannan shi ne mafi cancanta ga cikakken taimako daga Ubangijinsa da abin bautarsa, wanda Ya fi masa rahama fiye da uwa ga ɗanta."
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar wadatarsa akwai cewa Shi, «bai riƙi mãta ba, kuma bai riƙi ɗã ba», «abõkin tãrayya bai kasance a gare Shi ba a cikin mulkinSa, kuma wani masõyi sabõda wulãkancin bai kasance a gare Shi ba».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "bai riƙi mãta ba, kuma bai riƙi ɗã ba",
+       "source": "quran:72:3",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      },
+      {
+       "kind": "human",
+       "text": "abõkin tãrayya bai kasance a gare Shi ba a cikin mulkinSa, kuma wani masõyi sabõda wulãkancin bai kasance a gare Shi ba",
+       "source": "quran:17:111",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "52": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Fattāh: wanda Yake yin hukunci tsakanin bayinsa, da hukunce-hukuncensa na shari'a, da na ƙaddara, da na sakamako, wanda Ya buɗe da tausayinsa basirar masu gaskiya, kuma Ya buɗe"
+    },
+    "meaning.1": {
+     "tr": "zukatansu zuwa saninsa, da son sa, da komawa gare Shi, kuma Ya buɗe wa bayinsa ƙofofin rahama da arziƙi iri-iri"
+    },
+    "meaning.2": {
+     "tr": "«Shĩ ne Mahukunci, Masani» watau: mai hukunci mai adalci wanda ya san hakikanin al'amura",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Shĩ ne Mahukunci, Masani",
+       "source": "quran:34:26",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Fattāh Yana yin hukunci tsakanin bayinsa da gaskiya.",
+     "basis": {
+      "tr": "Watau: Yana yin hukunci tsakaninmu, hukuncin da mai gaskiya zai bayyana da shi daga maƙaryaci, da wanda ya cancanci lada daga wanda ya cancanci azaba"
+     }
+    },
+    "easy.1": {
+     "tr": "Yana buɗe zukata zuwa saninsa da son sa, kuma Yana buɗe wa bayinsa ƙofofin rahama da arziƙi.",
+     "basis": {
+      "tr": "zukatansu zuwa saninsa, da son sa, da komawa gare Shi, kuma Ya buɗe wa bayinsa ƙofofin rahama da arziƙi iri-iri"
+     }
+    },
+    "easy.2": {
+     "tr": "«Abin da Allah Ya buɗa wa mutãne daga rahama», to, babu wanda zai riƙe ta.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Abin da Allah Ya buɗa wa mutãne daga rahama",
+       "source": "quran:35:2",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Maɗaukaki Ya ce: «Abin da Allah Ya buɗa wa mutãne daga rahama, to, bãbu mai riƙewa a gare shi»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Abin da Allah Ya buɗa wa mutãne daga rahama, to, bãbu mai riƙewa a gare shi",
+        "source": "quran:35:2",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "To buɗewarsa da hukuncinsa na addini ita ce shar'antawarsa, ta harsunan manzanninsa, dukan abin da waɗanda aka ɗora musu nauyin shari'a ke buƙata, kuma suke daidaita da shi a kan hanya madaidaiciya"
+    },
+    "deep.2": {
+     "tr": "To Ubangiji Maɗaukaki shi ne Al-Fattāh Al-ʿAlīm wanda Yake buɗe wa bayinsa masu biyayya taskokin kyautarSa da karamcinsa"
+    },
+    "deep.3": {
+     "tr": "Kuma Ya shirya musu hanyoyin da za su samu alherin duniya da na lahira da su"
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "53": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Watau: Shi Maɗaukaki Mai iko ne a kan aiko muku da azaba daga kowane ɓangare."
+    },
+    "meaning.1": {
+     "tr": "Waɗannan sunaye masu girma ma'anoninsu kusa-kusa suke, don haka Shi Maɗaukaki cikakke ne a ƙarfi, mai girma a iko, mai ʿizza mai game komai."
+    },
+    "meaning.2": {
+     "tr": "Al-Qadīr: cikakke a iko, da ikonsa Ya samar da abubuwan da ke akwai, da ikonsa Ya tsara su, da ikonsa Ya daidaita su kuma Ya ƙulla su da kyau"
+    },
+    "easy.0": {
+     "tr": "Al-Qādir babu abin da ya gagare Shi, kuma ikonsa cikakke ne.",
+     "basis": {
+      "tr": "Shi Maɗaukaki cikakke ne a ƙarfi, mai girma a iko, mai ʿizza mai game komai"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma daga rahamarsa akwai cewa Ya ɗaga wa wannan al'umma azabar kakkaɓewa duk da ikonsa a kanta.",
+     "basis": {
+      "tr": "Amma daga rahamarsa, Ya ɗaga wa wannan al'umma azaba daga samansu ta hanyar jifa da duwatsu da makamantansu, da daga ƙarƙashin ƙafafunsu ta hanyar nutsewa cikin ƙasa."
+     }
+    },
+    "easy.2": {
+     "tr": "Don haka bawa ya yi hattara da dawwama a kan saɓo.",
+     "basis": {
+      "tr": "Shi Mai iko ne a kan dukan hakan, don haka ku yi hattara da dawwama a kan saɓa masa"
+     }
+    },
+    "deep.1": {
+     "tr": "To abin da Allah Ya so ya kasance, kuma abin da bai so ba bai kasance ba, «Ba dabara ba ƙarfi sai da Allah»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ba dabara ba ƙarfi sai da Allah",
+       "source": "hadith:6203",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Kuma daga tasirin ikonsa abin da Ya ambata a littafinSa na taimakon masoyansa duk da ƙarancin adadinsu da kayan yaƙinsu a kan abokan gabansu"
+    },
+    "deep.3": {
+     "tr": "«Ka dũba yadda Muke sarrafa ãyõyi» watau: Yana bambanta su, kuma Yana zuwa da su ta fuskoki da yawa, kuma dukansu suna nuni ga gaskiya.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ka dũba yadda Muke sarrafa ãyõyi",
+       "source": "quran:6:65",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "54": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«Shĩ ne mai Tanƙwasa a kan bayin Sa» don haka babu mai aiki daga cikinsu da zai yi aiki, kuma babu mai motsi da zai motsa, kuma babu mai natsuwa da zai natsu, sai da nufinSa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Shĩ ne mai Tanƙwasa a kan bayin Sa",
+       "source": "quran:6:18",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«Shĩ ne mai Tanƙwasa a kan bayin Sa» watau: Shi ne wanda wuyoyi suka sunkuya masa, kuma masu jabaruti suka ƙasƙanta masa, kuma fuskoki suka yi ƙasa gare Shi, kuma Ya tanƙwasa kowane abu, kuma halittu suka yi biyayya gare Shi",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Shĩ ne mai Tanƙwasa a kan bayin Sa",
+       "source": "quran:6:18",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "Al-Qahhār ga dukan duniyar sama da ta ƙasa, Al-Qahhār ga kowane abu wanda halittu suka sunkuya masa, kuma hakan saboda ʿizzarSa da ƙarfinSa da cikar ikonSa"
+    },
+    "easy.0": {
+     "tr": "Al-Qāhir ba abin da ke motsi kuma ba abin da ke natsuwa sai da nufinSa.",
+     "basis": {
+      "tr": "Don haka babu mai aiki daga cikinsu da zai yi aiki, kuma babu mai motsi da zai motsa, kuma babu mai natsuwa da zai natsu, sai da nufinSa"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma sarakuna da waɗansunsu ba sa fita daga mulkinSa da sarautarSa.",
+     "basis": {
+      "tr": "Kuma sarakuna da waɗansunsu ba za su iya fita daga mulkinSa da sarautarSa ba, a'a, su ana tafiyar da su ne, kuma an tanƙwasa su"
+     }
+    },
+    "easy.2": {
+     "tr": "Shi kaɗai ne ya cancanci bauta, domin wanin sa an tanƙwasa shi.",
+     "basis": {
+      "tr": "Idan Shi ne Al-Qāhir kuma wanin sa an tanƙwasa shi, to Shi ne wanda ya cancanci bauta."
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma abubuwa sun ƙasƙantar da kansu ga girman ɗaukakarSa da kibriyainSa da girmanSa da ɗaukakarSa da ikonSa, sun miƙa wuya kuma sun ƙanƙance a gabanSa da ƙarƙashin hukuncinSa da rinjayensa"
+    },
+    "deep.2": {
+     "tr": "Kuma dukan halittu masu bukata ne ga Allah, marasa iyawa, «waɗanda ba su mallaka wa kansu wani amfãni ba kuma haka bã su tũre wata cũta», kuma ba su mallaki alheri ba, kuma ba sharri ba",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "waɗanda ba su mallaka wa kansu wani amfãni ba kuma haka bã su tũre wata cũta",
+       "source": "quran:13:16",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Kuma Shi ne Al-Hakīm a abin da Ya umarta kuma Ya hana, da Ya saka wa da lada, kuma Ya yi azaba, da kuma a abin da Ya halitta kuma Ya ƙaddara."
+    },
+    "deep.4": {
+     "tr": "Kuma Shi ne wanda Ya tanƙwasa dukan halittu, kuma dukan abubuwan da aka halitta sun ƙasƙanta masa, ko kuma kayan tushe da sinadaran duniyar sama da ta ƙasa sun yi biyayya ga ikonSa da nufinSa"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "55": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Kuma daga sunayenSa akwai Al-Quddūs, As-Salām, watau: wanda ake girmamawa, wanda Ya tsarkaka daga dukan siffofin kasawa, kuma daga cewa wani daga halitta ya yi kama da Shi"
+    },
+    "meaning.1": {
+     "tr": "Domin Al-Quddūs yana nuna tsarkake Shi daga kowane aibi, da girmama Allah a siffofinsa da ɗaukakarSa."
+    },
+    "meaning.2": {
+     "tr": "Al-Quddūs, Wahb ibn Munabbih ya ce: watau Mai tsarki. Mujahid da Qatadah kuma sun ce: watau Mai albarka"
+    },
+    "easy.0": {
+     "tr": "Al-Quddūs Ya tsarkaka daga kowane aibi, ana girmama Shi a siffofinSa da ɗaukakarSa.",
+     "basis": {
+      "tr": "Domin Al-Quddūs yana nuna tsarkake Shi daga kowane aibi, da girmama Allah a siffofinsa da ɗaukakarSa."
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma babu wani daga halittarSa da ya yi kama da Shi.",
+     "basis": {
+      "tr": "Kuma daga cewa wani daga halitta ya yi kama da Shi"
+     }
+    },
+    "easy.2": {
+     "tr": "Idan bawa ya ce: Tsarki ya tabbata ga Allah, to ya yabe Shi da kasancewarSa kuɓutacce daga kowane aibi.",
+     "basis": {
+      "tr": "Kuma idan bawa ya ce yana yabon Ubangijinsa: Subhana Allah ko Taqaddasa Allah ko Ta'ala Allah da makamantansu, to ya yi yabo gare Shi da kuɓutarSa daga kowane aibi da tabbatar da dukan kamala"
+     }
+    },
+    "deep.1": {
+     "tr": "Al-Quddūs kamar As-Salām ne, dukansu biyu suna kore kowane aibi ta dukan"
+    },
+    "deep.2": {
+     "tr": "fuskoki, kuma suna ƙunshe cikakken kamala ta kowace fuska, domin idan aibi ya kau, to kamala gaba ɗaya ta tabbata"
+    },
+    "deep.3": {
+     "tr": "Kuma daga cikar tsarkake Shi daga hakan akwai tabbatar da siffofin kibriya da girma gare Shi"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "56": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Qadīr: cikakke a iko, da ikonsa Ya samar da abubuwan da ke akwai, da ikonsa Ya tsara su, da ikonsa Ya daidaita su kuma Ya ƙulla su da kyau, da ikonsa Yana rayarwa kuma Yana kashewa, kuma Yana tayar da bayi domin sakamako"
+    },
+    "meaning.1": {
+     "tr": "«Lalle ne Allah a kan dukan kõme Mai ĩkon yi ne», don haka babu abin da ya gagare Shi, kuma daga ikonsa akwai cewa idan Ya so wani abu, Ya aikata shi ba tare da mai hanawa ko mai sabawa ba.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lalle ne Allah a kan dukan kõme Mai ĩkon yi ne",
+       "source": "quran:2:20",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Qadīr cikakke ne a iko: da ita Ya samar da halittu kuma Ya tsara su.",
+     "basis": {
+      "tr": "Al-Qadīr: cikakke a iko, da ikonsa Ya samar da abubuwan da ke akwai, da ikonsa Ya tsara su"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma «idan Yã yi nufin wani abu sai Ya ce masa kawai, \"Ka kasance,\" sai yana kasancewa».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "idan Yã yi nufin wani abu sai Ya ce masa kawai, \"Ka kasance,\" sai yana kasancewa",
+       "source": "quran:36:82",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Wanda «idan Yã yi nufin wani abu sai Ya ce masa kawai, \"Ka kasance,\" sai yana kasancewa»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "idan Yã yi nufin wani abu sai Ya ce masa kawai, \"Ka kasance,\" sai yana kasancewa",
+        "source": "quran:36:82",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma da ikonsa Yana jujjuya zukata yadda Ya so.",
+     "basis": {
+      "tr": "Kuma da ikonsa Yana jujjuya zukata kuma Yana juya su a kan abin da Ya so kuma Ya yi nufi"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma a cikin wannan aya da makamantanta akwai martani ga Al-Qadariyya waɗanda ke cewa ayyukansu ba sa shiga cikin ikon Allah Maɗaukaki"
+    },
+    "deep.2": {
+     "tr": "Kuma daga cikar ʿizzarSa da ikonsa da kewayensu akwai cewa kamar yadda Shi ne Mahaliccin bayi, to Shi ne Mahaliccin ayyukansu"
+    },
+    "deep.3": {
+     "tr": "Kuma daga tasirin ikonsa da rahamarsa abin da Yake samarwa ga mazaunan wuta da mazaunan Aljanna, na nau'o'in uƙuba, da iri-iri na ni'ima mai ci gaba, mai yawa, mai jere, wadda ba ta yankewa kuma ba ta ƙarewa"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "57": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«Shĩ ne Maiƙarfi, Mabuwãyi» wanda Yake da dukan ƙarfi, don haka babu dabara babu ƙarfi ga wani daga halitta sai da Shi, wanda dukan abubuwa suka yi biyayya gare Shi.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Shĩ ne Maiƙarfi, Mabuwãyi",
+       "source": "quran:42:19",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "To ma'anonin ʿizza uku dukansu cikakku ne ga Allah Al-ʿAzīm: ʿizzar ƙarfi, wadda ke nuni a kanta daga"
+    },
+    "meaning.2": {
+     "tr": "sunayenSa Al-Qawiyy Al-Matīn, kuma ita ce siffarSa mai girma wadda ba a danganta ƙarfin halittu gare ta ba, komai girmansa"
+    },
+    "easy.0": {
+     "tr": "Al-Qawiyy Yana da dukan ƙarfi, kuma babu ƙarfi ga wani sai da Shi.",
+     "basis": {
+      "tr": "Wanda Yake da dukan ƙarfi, don haka babu dabara babu ƙarfi ga wani daga halitta sai da Shi"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma ƙarfin halittu komai girmansa ba a auna shi da ƙarfinSa.",
+     "basis": {
+      "tr": "Kuma ita ce siffarSa mai girma wadda ba a danganta ƙarfin halittu gare ta ba, komai girmansa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma daga ƙarfinsa akwai cewa Yana tayar da matattu bayan sun watse.",
+     "basis": {
+      "tr": "Kuma daga ikonsa da ƙarfinsa, cewa Yana tayar da matattu bayan ruɓewa ta wargaza su"
+     }
+    },
+    "deep.1": {
+     "tr": "«Mai ĩkon yi, Mai cikakken ƙarfi» watau: wanda Yake da dukan ƙarfi da ikon yi, wanda da su Ya samar da manyan halittun ƙasa da na sama",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Mai ĩkon yi, Mai cikakken ƙarfi",
+       "source": "quran:51:58",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "To daga ƙarfinsa da ikonsa akwai cewa Shi «Ya halitta sammai da ƙasa da abin da yake a tsakãninsu, a cikin kwãnuka shida»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ya halitta sammai da ƙasa da abin da yake a tsakãninsu, a cikin kwãnuka shida",
+       "source": "quran:25:59",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Babu mai motsi daga cikinsu da zai motsa kuma babu mai aiki da zai yi aiki sai da dabararSa da ƙarfinSa da izninSa"
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "58": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Qahhār ga dukan duniyar sama da ta ƙasa, Al-Qahhār ga kowane abu wanda halittu suka sunkuya masa, kuma hakan saboda ʿizzarSa da ƙarfinSa da cikar ikonSa"
+    },
+    "meaning.1": {
+     "tr": "Al-Qahhār wanda abubuwa suka yi biyayya ga tanƙwasawarSa da sarautarSa, don haka abin da Ya so ya kasance, kuma abin da bai so ba bai kasance ba"
+    },
+    "easy.0": {
+     "tr": "Al-Qahhār Ya tanƙwasa kowane abu, don haka halittu suka sunkuya masa.",
+     "basis": {
+      "tr": "Kuma Shi ne wanda Ya tanƙwasa dukan halittu, kuma dukan abubuwan da aka halitta sun ƙasƙanta masa"
+     }
+    },
+    "easy.1": {
+     "tr": "Don haka babu abin da ke natsuwa kuma babu abin da ke motsi sai da izninSa, kuma abin da Ya so ya kasance, kuma abin da bai so ba bai kasance ba.",
+     "basis": {
+      "tr": "kuma babu mai natsuwa da zai natsu sai da izninSa, kuma abin da Ya so ya kasance, kuma abin da bai so ba bai kasance ba"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma duk abin da ake bauta masa baicin Shi marar iyawa ne, mai rauni, ba ya amfanarwa kuma ba ya cutarwa.",
+     "basis": {
+      "tr": "Watau: iyayengiji marasa iyawa, raunana, waɗanda ba sa amfanarwa kuma ba sa cutarwa, kuma ba sa bayarwa kuma ba sa hanawa"
+     }
+    },
+    "deep.1": {
+     "tr": "Sa'an nan lalle tanƙwasawarSa tana wajabtawa rayuwarSa da ʿizzarSa da ikonsa, don haka tanƙwasawarSa ga halitta ba ta cika sai da cikar rayuwarSa, da ƙarfin ʿizzarSa, da iyawarSa"
+    },
+    "deep.2": {
+     "tr": "Kuma an sani cewa wanda wannan ne halinsa da siffarSa ya fi abubuwan bauta daban-daban waɗanda kawai suna ne, ba su da kamala kuma ba su da wani aiki."
+    },
+    "deep.3": {
+     "tr": "Kuma dukan halittu masu bukata ne ga Allah, marasa iyawa, «waɗanda ba su mallaka wa kansu wani amfãni ba kuma haka bã su tũre wata cũta»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "waɗanda ba su mallaka wa kansu wani amfãni ba kuma haka bã su tũre wata cũta",
+       "source": "quran:13:16",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "59": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Kabīr: wanda Yake da kibriya a ZatinSa da siffofinSa, kuma Yana da kibriya a zukatan mazaunan sama da ƙasa"
+    },
+    "meaning.1": {
+     "tr": "Al-Kabīr a ZatinSa da sunayenSa da siffofinSa"
+    },
+    "meaning.2": {
+     "tr": "Al-Kabīr wanda babu mafi girma fiye da Shi"
+    },
+    "easy.0": {
+     "tr": "Al-Kabīr Yana da kibriya a ZatinSa da siffofinSa.",
+     "basis": {
+      "tr": "Al-Kabīr: wanda Yake da kibriya a ZatinSa da siffofinSa"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Yana da kibriya a zukatan mazaunan sama da ƙasa.",
+     "basis": {
+      "tr": "Kuma Yana da kibriya a zukatan mazaunan sama da ƙasa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma daga girmanSa akwai cewa ƙasa «duka damƙarSa ce, a Rãnar ¡iyãma».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "duka damƙarSa ce, a Rãnar ¡iyãma",
+       "source": "quran:39:67",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Wanda daga girmanSa da kibriyainSa akwai cewa ƙasa «damƙarSa ce, a Rãnar ¡iyãma, kuma sammai abũbuwan naɗewa ne ga dãmanSa»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "damƙarSa ce, a Rãnar ¡iyãma, kuma sammai abũbuwan naɗewa ne ga dãmanSa",
+        "source": "quran:39:67",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma daga kibriyainSa akwai cewa «KursiyyunSa ya yalwaci sammai da ƙasa», kuma daga girmanSa da kibriyainSa akwai cewa goshin bayi a hannunSa yake, don haka ba sa aiki sai da nufinSa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "KursiyyunSa ya yalwaci sammai da ƙasa",
+       "source": "quran:2:255",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Kamar sunansa Al-ʿAzīm Al-Kabīr wanda Yake da dukan ma'anonin girma da kibriya a ZatinSa da sunayenSa da siffofinSa, kuma Yana da dukan ma'anonin girmamawa daga zaɓaɓɓun halittarSa."
+    },
+    "deep.3": {
+     "tr": "Al-Mutaʿāl wanda Ya ɗaukaka a kan dukan halittarSa da ZatinSa da ikonsa da tanƙwasawarSa."
+    },
+    "deep.4": {
+     "tr": "Kuma masana suna sanin cewa girman kowane abu, ko da ya yi girma a siffa, to yana ɓacewa a gefen girman Al-ʿAliyy Al-ʿAzīm"
+    },
+    "deep.5": {
+     "tr": "Don haka kowane abu yana ƙarƙashin tanƙwasawarSa da sarautarSa da girmanSa, babu abin bauta sai Shi, kuma babu Ubangiji wanin Shi"
+    },
+    "deep.6": {
+     "tr": "Kuma hakikanin kibriya wadda «babu wanda yake sanin su fãce Shi»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "babu wanda yake sanin su fãce Shi",
+       "source": "quran:6:59",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.7": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "60": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Karīm: Mai yawan alheri wanda Yake game mai godiya da kafiri da shi, sai dai godiya ga ni'imominSa tana kira ga ƙari daga gare su, kuma kafircewa musu tana kira ga ɓacewarsu"
+    },
+    "meaning.1": {
+     "tr": "Al-Barr Al-Wahhāb Al-Karīm wanda Ya game dukan halittu gaba ɗaya da kyautatawarSa, da kyaututtukanSa, da karamcinSa"
+    },
+    "easy.0": {
+     "tr": "Al-Karīm Mai yawan alheri ne, Yana game mai godiya da kafiri da shi.",
+     "basis": {
+      "tr": "Al-Karīm: Mai yawan alheri, Yana game mai godiya da kafiri da shi"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma godiya ga ni'imominSa sababi ne na ƙaruwarsu, kuma kafircewa musu sababi ne na ɓacewarsu.",
+     "basis": {
+      "tr": "Sai dai godiya ga ni'imominSa tana kira ga ƙari daga gare su, kuma kafircewa musu tana kira ga ɓacewarsu"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma bai dace ba mutum ya ruɗu da karamcin Ubangijinsa har ya saɓa masa.",
+     "basis": {
+      "tr": "Sai dai ma'anar wannan aya ita ce: «Mẽ ya rũɗe ka» ya kai ɗan Adam «game da Ubangijinka, Mai karamci» - watau Mai girma - har ka yi gangancin saɓa masa kuma ka yi masa abin da bai dace ba",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Mẽ ya rũɗe ka",
+        "source": "quran:82:6",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       },
+       {
+        "kind": "human",
+        "text": "game da Ubangijinka, Mai karamci",
+        "source": "quran:82:6",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Maɗaukaki Yana cewa Yana tsawata wa mutum wanda ya yi sakaci a haƙƙin Ubangijinsa, mai gangancin yin abubuwan da ke fusata Shi"
+    },
+    "deep.2": {
+     "tr": "Wannan barazana ce, ba kamar yadda wasu mutane ke tsammani ba cewa shiriya ce zuwa ga amsa"
+    },
+    "deep.3": {
+     "tr": "Don haka ba wata halitta da ke wadatar da kanta daga kyautatawarSa da albarkarSa ko da kiftawar ido"
+    },
+    "deep.4": {
+     "tr": "Ko raina haƙƙoƙinsa ne daga gare ka? Ko wulaƙanta azabarSa ne daga gare ka? Ko rashin imani da sakamakonsa ne daga gare ka?"
+    },
+    "deep.5": {
+     "tr": "Kuma waɗannan sunaye suna nuna faɗin rahamarSa, da kyaututtukanSa waɗanda Ya game dukan samuwa da su gwargwadon abin da hikimarSa ta buƙata."
+    },
+    "deep.6": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "61": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Muʾmin wanda Ya yabi kansa da siffofin kamala, da cikar ɗaukaka da kyau, wanda Ya aiko manzanninsa kuma Ya saukar da littattafansa da ayoyi da hujjoji, kuma Ya gaskata manzanninsa da kowace aya da hujja, wadda ke nuni ga gaskiyarsu da ingancin abin da suka zo da shi"
+    },
+    "meaning.1": {
+     "tr": "Al-Muʾmin watau: Mai gaskata manzanninsa da annabawansa a abin da suka zo da shi, da ayoyi bayyanannu, da hujjoji masu yankewa, da dalilai bayyanannu."
+    },
+    "meaning.2": {
+     "tr": "Al-Muʾmin, ya ce ad-Dahhak daga Ibn Abbas: watau Ya ba halittarSa aminci daga cewa zai zalunce su"
+    },
+    "easy.0": {
+     "tr": "Al-Muʾmin shi ne wanda Ya gaskata manzanninsa da ayoyi da hujjoji bayyanannu.",
+     "basis": {
+      "tr": "Watau: Mai gaskata manzanninsa da annabawansa a abin da suka zo da shi, da ayoyi bayyanannu"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Ya yabi kansa da siffofin kamala da ɗaukaka da kyau.",
+     "basis": {
+      "tr": "Al-Muʾmin wanda Ya yabi kansa da siffofin kamala, da cikar ɗaukaka da kyau"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Ibn Kathir ya ruwaito daga Ibn Abbas cewa daga ma'anarsa: cewa Ya ba halittarSa aminci daga cewa zai zalunce su.",
+     "basis": {
+      "tr": "Ya ce ad-Dahhak daga Ibn Abbas: watau Ya ba halittarSa aminci daga cewa zai zalunce su"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma Qatadah ya ce: Ya tabbatar da gaskiya ta hanyar maganarSa: cewa gaskiya ne. Ibn Zayd kuma ya ce: Ya gaskata bayinsa muminai a imaninsu da Shi"
+    },
+    "deep.2": {
+     "tr": "Wanda Ya tsarkaka daga dukan aibobi da zalunci da danniya."
+    },
+    "deep.3": {
+     "tr": "Wanda Ya aiko manzanninsa kuma Ya saukar da littattafansa da ayoyi da hujjoji"
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "62": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Mutaʿāl wanda Ya ɗaukaka a kan dukan halittarSa da ZatinSa da ikonsa da tanƙwasawarSa."
+    },
+    "meaning.1": {
+     "tr": "Daga sunayenSa mafi kyau akwai (Al-ʿAliyy Al-Aʿlā) kuma wannan yana nuna cewa dukan ma'anonin ɗaukaka tabbatattu ne ga Allah ta kowace fuska"
+    },
+    "meaning.2": {
+     "tr": "Kuma Ya ce: Al-Kabīr Al-Mutaʿāl… don haka kowane abu yana ƙarƙashin tanƙwasawarSa da sarautarSa da girmanSa"
+    },
+    "easy.0": {
+     "tr": "Al-Mutaʿāl Maɗaukaki ne a kan dukan halittarSa da ZatinSa da ikonsa da tanƙwasawarSa.",
+     "basis": {
+      "tr": "Al-Mutaʿāl wanda Ya ɗaukaka a kan dukan halittarSa da ZatinSa da ikonsa da tanƙwasawarSa."
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Yana da dukan ma'anonin ɗaukaka: ɗaukakar Zati, da daraja, da tanƙwasawa.",
+     "basis": {
+      "tr": "Kuma hakan yana nuni ga cewa dukan ma'anonin ɗaukaka tabbatattu ne ga Allah ta kowace fuska"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma halitta ba ta iya kewaye ma'anar siffa ɗaya daga siffofinSa.",
+     "basis": {
+      "tr": "A'a, dukan halittu ba sa iya kewaye wasu daga ma'anonin siffa ɗaya daga siffofinSa"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma shi ne cewa Ya daidaita a kan Al'arshinSa, a saman dukan halittarSa, Ya rabu da su, kuma tare da haka Yana sanin halayensu, Yana shaida su, Yana tafiyar da al'amuransu na sarari da na ɓoye"
+    },
+    "deep.2": {
+     "tr": "Kuma Yana da ɗaukakar rinjaye, domin Shi ne Al-Wāhid Al-Qahhār wanda Ya rinjayi dukan halitta da ʿizzarSa da ɗaukakarSa, don haka goshinsu a hannunSa yake"
+    },
+    "deep.3": {
+     "tr": "Kuma Shi ne Al-ʿAliyy a Zatinsa a saman Al'arshinSa, Al-ʿAliyy a rinjayensa ga dukan halittu, Al-ʿAliyy a darajarsa saboda cikar siffofinsa"
+    },
+    "deep.4": {
+     "tr": "Al-Kabīr a ZatinSa da sunayenSa da siffofinSa"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "63": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Mutakabbir: wanda Ya ɗaukaka daga mugunta, da rashi, da aibobi, saboda girmanSa da kibriyainSa"
+    },
+    "meaning.1": {
+     "tr": "Al-Mutakabbir wanda Yake da ɗaukaka da girma, wanda Ya tsarkaka daga dukan aibu da zalunci da rashin adalci."
+    },
+    "meaning.2": {
+     "tr": "Al-Jabbār Al-Mutakabbir watau: wanda jabaruti ba ya dacewa da kowa sai Shi, kuma takabbur ba ya dacewa sai ga girmanSa"
+    },
+    "easy.0": {
+     "tr": "Al-Mutakabbir Ya tsarkaka daga kowace mugunta da rashi da aibi, saboda girmanSa da kibriyainSa.",
+     "basis": {
+      "tr": "Al-Mutakabbir: wanda Ya ɗaukaka daga mugunta, da rashi, da aibobi, saboda girmanSa da kibriyainSa"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma kibriya ba ta dace da kowa ba sai da Shi Shi kaɗai.",
+     "basis": {
+      "tr": "Wanda jabaruti ba ya dace da kowa sai da Shi, kuma takabbur ba ya dace sai ga girmanSa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Ibn Kathir ya ruwaito daga Qatadah: Al-Mutakabbir daga kowace mugunta.",
+     "basis": {
+      "tr": "Kuma Qatadah ya ce: Al-Mutakabbir: yana nufin daga kowace mugunta"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma ana iya nufin da shi ma'ana ta huɗu, ita ce Al-Mutakabbir daga kowane mummunan abu da kasawa, da kamance wani, da cewa Ya kasance yana da tamka ko kishiya ko mai suna ɗaya da Shi ko abokin tarayya a keɓantattun siffofinSa da haƙƙoƙinSa"
+    },
+    "deep.2": {
+     "tr": "«Tsarki ya tabbata ga Allah daga abin da suke yi na shirki» kuma wannan tsarkakewa ce ta gaba ɗaya daga duk abin da wanda ya yi shirki da Shi ya kuma yi masa tsayayya ya siffanta Shi da shi.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Tsarki ya tabbata ga Allah daga abin da suke yi na shirki",
+       "source": "quran:52:43",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Al-Kabīr: wanda Yake da kibriya a ZatinSa da siffofinSa, kuma Yana da kibriya a zukatan mazaunan sama da ƙasa"
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "64": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«Mai ĩkon yi, Mai cikakken ƙarfi» watau: wanda Yake da dukan ƙarfi da ikon yi, wanda da su Ya samar da manyan halittun ƙasa da na sama, kuma da su Yake tafiyar da al'amura a bayyane da a ɓoye",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Mai ĩkon yi, Mai cikakken ƙarfi",
+       "source": "quran:51:58",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "sunayenSa Al-Qawiyy Al-Matīn, kuma ita ce siffarSa mai girma wadda ba a danganta ƙarfin halittu gare ta ba, komai girmansa"
+    },
+    "easy.0": {
+     "tr": "Al-Matīn mai tsananin ƙarfi, Yana da dukan ƙarfi da iko.",
+     "basis": {
+      "tr": "Watau: wanda Yake da dukan ƙarfi da iko"
+     }
+    },
+    "easy.1": {
+     "tr": "Babu mai gudu da zai gagare Shi, kuma babu wanda yake fita daga sarautarSa.",
+     "basis": {
+      "tr": "Kuma babu mai gudu da zai gagare Shi, kuma babu wanda yake fita daga sarautarSa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma daga ƙarfinsa akwai cewa Ya isar da arzikinsa ga dukan duniya.",
+     "basis": {
+      "tr": "Kuma daga ƙarfinsa akwai cewa Ya isar da arzikinsa ga dukan duniya"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma daga ikonsa da ƙarfinsa, cewa Yana tayar da matattu bayan ruɓewa ta wargaza su, kuma iska ta kwashe ƙurar jikinsu, kuma tsuntsaye da dabbobin daji suka haɗiye su"
+    },
+    "deep.2": {
+     "tr": "Don haka ba ɗaya daga cikinsu da zai kuɓuce masa, kuma Yana sanin «abin da ƙasã ke ragẽwo daga gare su», to tsarki ya tabbata ga Al-Qawiyy Al-Matīn.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "abin da ƙasã ke ragẽwo daga gare su",
+       "source": "quran:50:4",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Kuma nufinSa ya tabbata a kan dukan halittu, don haka abin da Allah Ya so ya kasance, kuma abin da bai so ba bai kasance ba"
+    },
+    "deep.4": {
+     "tr": "Waɗannan sunaye masu girma ma'anoninsu kusa-kusa suke, don haka Shi Maɗaukaki cikakke ne a ƙarfi, mai girma a iko, mai ʿizza mai game komai."
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "65": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Daga sunayenSa akwai Al-Mujīb ga kiran masu kira, da roƙon masu roƙo, da bayinsa masu amsawa, kuma amsarSa iri biyu ce"
+    },
+    "meaning.1": {
+     "tr": "«Lalle Ubangijina Makusanci ne Mai karɓãwa» watau: Makusanci ga wanda ya yi masa addu'ar roƙo ko addu'ar ibada, Yana amsa masa ta hanyar ba shi abin da ya roƙa, da karɓar ibadarsa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lalle Ubangijina Makusanci ne Mai karɓãwa",
+       "source": "quran:11:61",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Mujīb Yana amsa kiran wanda ya kira Shi, kuma Yana ba wanda ya roƙe Shi.",
+     "basis": {
+      "tr": "Daga sunayenSa akwai Al-Mujīb ga kiran masu kira, da roƙon masu roƙo"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Yana amsa addu'ar wanda ya shiga tsanani, wanda baƙin cikinsa ya tsananta.",
+     "basis": {
+      "tr": "Daga cikinsu akwai addu'ar wanda ya shiga tsanani da baƙin ciki mai girma, don lalle Allah Yana amsa addu'arsa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma daga sababan amsawa: neman kusanci zuwa ga Allah da sunayenSa da siffofinSa da ni'imominSa.",
+     "basis": {
+      "tr": "Da neman kusanci zuwa ga Allah da mafi soyuwar hanyoyi gare Shi na sunayenSa da siffofinSa da ni'imominSa"
+     }
+    },
+    "deep.1": {
+     "tr": "Amsa ce ta gaba ɗaya ga duk wanda ya roƙe Shi, ko addu'ar bauta ce ko addu'ar roƙo. Maɗaukaki Ya ce: «Kuma Ubangijinku ya ce: \"Ku kira Ni in karɓa muku.»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kuma Ubangijinku ya ce: \"Ku kira Ni in karɓa muku.",
+       "source": "quran:40:60",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Kuma sababin hakan shi ne tsananin bukatar Allah, da ƙarfin karaya, da yanke dogararsa ga halittu."
+    },
+    "deep.3": {
+     "tr": "Haka nan addu'ar mara lafiya, da wanda aka zalunta, da mai azumi, da uba a kan ɗansa, ko dominsa, a lokuta da yanayi masu daraja."
+    },
+    "deep.4": {
+     "tr": "Don haka ana haɗa sunanSa Al-Qarīb da sunanSa Al-Mujīb"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "66": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Majīd wanda Yake da ɗaukaka mai girma (al-majd), kuma al-majd shi ne girman siffofi,"
+    },
+    "meaning.1": {
+     "tr": "da yalwarsu, don haka kowace siffa daga siffofinSa matsayinta mai girma ne, to Shi ne Al-ʿAlīm cikakke a iliminSa, Ar-Rahīm wanda rahamarSa «ta yalwaci dukan kõme», Al-Qadīr wanda babu abin da ya gagare Shi",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ta yalwaci dukan kõme",
+       "source": "quran:7:156",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "Majīd, kuma al-majd shi ne girman siffofi da yalwarsu, don haka Yana da siffofin kamala, kuma Yana da daga kowace siffar kamala mafi kamalarta da mafi cikarta da mafi gamammenta."
+    },
+    "easy.0": {
+     "tr": "Al-Majīd Yana da al-majd mai girma, wato girman siffofi da yalwarsu.",
+     "basis": {
+      "tr": "Al-Majīd wanda Yake da ɗaukaka mai girma (al-majd), kuma al-majd shi ne girman siffofi,"
+     }
+    },
+    "easy.1": {
+     "tr": "Don haka kowace siffa daga siffofinSa mai girma ce: iliminSa cikakke ne, kuma rahamarSa «ta yalwaci dukan kõme», kuma babu abin da zai gagari ikonsa.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ta yalwaci dukan kõme",
+       "source": "quran:7:156",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Don haka Shi ne Al-ʿAlīm cikakke a iliminSa, Ar-Rahīm wanda rahamarSa «ta yalwaci dukan kõme», Al-Qadīr wanda babu abin da ya gagare Shi",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "ta yalwaci dukan kõme",
+        "source": "quran:7:156",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Yana da daga kowace siffar kamala mafi kamalarta da mafi cikarta.",
+     "basis": {
+      "tr": "Kuma Yana da daga kowace siffar kamala mafi kamalarta da mafi cikarta da mafi gamammenta."
+     }
+    },
+    "deep.1": {
+     "tr": "«Lalle ne Shĩ abin gõdewa ne, Mai girma» watau: abin yabo a siffofinSa, domin siffofinSa siffofin kamala ne, abin yabo a ayyukanSa domin ayyukanSa kyautatawa ne, da karimci, da alheri, da hikima, da adalci, da daidaito.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lalle ne Shĩ abin gõdewa ne, Mai girma",
+       "source": "quran:11:73",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Watau: rahamarSa da kyautatawarSa da albarkarSa ba su gushe ba, kuma ita ce: ƙari daga alherinSa da kyautatawarSa, da saukar alherin Ubangiji a kan bawa"
+    },
+    "deep.3": {
+     "tr": "Kamar Al-Hamīd Al-Majīd, don lalle Al-Hamīd sunan da ke nuni ga dukan yabo da kamalai ga Allah Maɗaukaki, kuma Al-Majīd wanda ke nuni ga siffofin girma da ɗaukaka"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "67": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Muhīt: «Ya kẽwaye ga dukan kõme da sani», da iko, da rahama, da tanƙwasawa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ya kẽwaye ga dukan kõme da sani",
+       "source": "quran:65:12",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Kuma wannan aya mai karamci a cikinta akwai bayani kan kewayen Allah Maɗaukaki ga dukan abubuwa"
+    },
+    "easy.0": {
+     "tr": "Al-Muhīt «Ya kẽwaye ga dukan kõme da sani» da iko da rahama da tanƙwasawa.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ya kẽwaye ga dukan kõme da sani",
+       "source": "quran:65:12",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Al-Muhīt: «Ya kẽwaye ga dukan kõme da sani», da iko, da rahama, da tanƙwasawa",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Ya kẽwaye ga dukan kõme da sani",
+        "source": "quran:65:12",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "«Kuma abin da ke cikin sammai da abin da ke cikin ƙasa na Allah ne», dukansu mallakarSa ne da bayinsa.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kuma abin da ke cikin sammai da abin da ke cikin ƙasa na Allah ne",
+       "source": "quran:3:109",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Watau: dukansu mallakarSa ne da bayinsa, don haka su ne waɗanda ake mallaka kuma Shi ne Mai mallaka wanda Ya kaɗaita da tsara al'amuransu"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma iliminSa ya kewaye kowane abin da ake sani, da ganinSa ga kowane abin da ake gani, da jinSa ga kowane abin da ake ji.",
+     "basis": {
+      "tr": "Kuma iliminSa ya kewaye dukan abubuwan da ake sani, da ganinSa dukan abubuwan da ake gani, da jinSa dukan abubuwan da ake ji"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma nufinSa da ikonsa sun tabbata a kan dukan abubuwan da ke akwai, kuma rahamarSa ta yalwaci mazaunan ƙasa da sammai, kuma Ya tanƙwasa kowace halitta da ʿizzarSa da tanƙwasawarSa, kuma dukan abubuwa sun yi biyayya gare Shi."
+    },
+    "deep.2": {
+     "tr": "Kuma cewa «wani ma'aunin zarra bã zai yi nĩsa ba daga Ubangijinka a cikin ƙasa, haka kuma a cikin sama, kuma bãbu wanda yake mafi ƙaranci daga haka, kuma bãbu mafi girma», kuma cewa ba Ya gafala, ba Ya manta",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "wani ma'aunin zarra bã zai yi nĩsa ba daga Ubangijinka a cikin ƙasa, haka kuma a cikin sama, kuma bãbu wanda yake mafi ƙaranci daga haka, kuma bãbu mafi girma",
+       "source": "quran:10:61",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Kuma Shi tare da wannan Yana sane da halayensu, Yana ganin su, Yana tafiyar da al'amuransu na bayyane da na ɓoye"
+    },
+    "deep.4": {
+     "tr": "Kuma Shi Maɗaukaki Yana kewaye da su, da iko da ilimi, don haka ba sa kuɓuce masa kuma ba sa gagare Shi, a'a, Yana adana ayyukansu a kansu, kuma Yana saka musu da su da cikakken sakamako."
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "68": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Khāliq, Al-Bāriʾ, Al-Musawwir, wanda Ya halicci dukan abubuwan da ke akwai Ya samar da su, Ya daidaita su da hikimarSa, Ya sura su da yabonSa da hikimarSa"
+    },
+    "meaning.1": {
+     "tr": "Saboda haka Ya ce: Al-Musawwir watau: wanda Yake aiwatar da abin da Yake son samar da shi a kan siffar da Yake so"
+    },
+    "meaning.2": {
+     "tr": "Al-Musawwir na abubuwan da aka sura"
+    },
+    "easy.0": {
+     "tr": "Al-Musawwir Yana ba kowace halitta surarta wadda Ya so mata.",
+     "basis": {
+      "tr": "Watau: wanda Yake aiwatar da abin da Yake son samar da shi a kan siffar da Yake so"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Ya sura halittu da yabonSa da hikimarSa.",
+     "basis": {
+      "tr": "Kuma Ya sura su da yabonSa da hikimarSa"
+     }
+    },
+    "easy.2": {
+     "tr": "«idan Yã yi nufin wani abu», to yana kasancewa a kan surar da Ya zaɓa.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "idan Yã yi nufin wani abu",
+       "source": "quran:36:82",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Wanda «idan Yã yi nufin wani abu sai Ya ce masa kawai, \"Ka kasance,\" sai yana kasancewa» a kan siffar da Yake so, da surar da Ya zaɓa",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "idan Yã yi nufin wani abu sai Ya ce masa kawai, \"Ka kasance,\" sai yana kasancewa",
+        "source": "quran:36:82",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Kamar maganarSa: «A cikin kõwace irin sũra Ya so Ya ginã ka a kanta.»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "A cikin kõwace irin sũra Ya so Ya ginã ka a kanta.",
+       "source": "quran:82:8",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Kuma waɗannan sunaye suna da alaƙa da halitta da tafiyar da al'amura da ƙiyastawa, kuma dukan hakan Allah Ya keɓanta da shi, babu mai tarayya da Shi a ciki"
+    },
+    "deep.3": {
+     "tr": "Kuma daga kyawunsu akwai cewa Allah Yana son su, Yana son wanda ke son su, Yana son bayinSa su yi masa addu'a su roƙe Shi da su"
+    },
+    "deep.4": {
+     "tr": "Kuma Shi bai gushe ba kuma ba zai gushe ba a kan wannan siffa mai girma"
+    },
+    "deep.5": {
+     "tr": "Kuma ba kowane wanda ya ƙiyasta wani abu ya tsara shi yake iya aiwatar da shi da samar da shi ba sai Allah Maɗaukaki Mai girma"
+    },
+    "deep.6": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "69": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«wurin Mai ikon yi, Mai iya zartaswa» watau: a wurin Sarki mai girma, Mahaliccin kowane abu kuma Mai ƙaddara su, kuma Shi Mai iko ne a kan abin da Ya so na abin da suke nema da abin da suke so",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "wurin Mai ikon yi, Mai iya zartaswa",
+       "source": "quran:54:55",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Al-Qadīr: cikakke a iko, da ikonsa Ya samar da abubuwan da ke akwai, da ikonsa Ya tsara su, da ikonsa Ya daidaita su kuma Ya ƙulla su da kyau"
+    },
+    "easy.0": {
+     "tr": "Al-Muqtadir cikakke ne a iko, «Allah yana aikata abin da Yake so».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah yana aikata abin da Yake so",
+       "source": "quran:3:40",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Kuma Shi Mai iko ne a kan abin da Ya so na abin da suke nema da abin da suke so"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma mutanen Aljanna a wurinsa suna «cikin mazaunin gaskiya», Yana ba su daga karamcinsa da kyautarsa.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "cikin mazaunin gaskiya",
+       "source": "quran:54:55",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Kada ka tambaya bayan wannan abin da Ubangijinsu Yake ba su daga karamcinsa da kyautarsa, kuma Yake taimaka musu da shi daga kyautatawarSa da falalarSa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma da ikonsa Yana rayarwa kuma Yana kashewa, kuma Yana tayar da bayi domin sakamako.",
+     "basis": {
+      "tr": "Kuma da ikonsa Yana rayarwa kuma Yana kashewa, kuma Yana tayar da bayi domin sakamako"
+     }
+    },
+    "deep.1": {
+     "tr": "«A cikin mazaunin gaskiya» watau: a gidan karamcin Allah da yardarSa da falalarSa da ni'imarSa da kyautarSa da kyautatawarSa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "A cikin mazaunin gaskiya",
+       "source": "quran:54:55",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Allah Ya sa mu cikinsu, kuma kada Ya hana mu alherin abin da Yake da shi saboda sharrin abin da muke da shi."
+    },
+    "deep.3": {
+     "tr": "Waɗannan sunaye masu girma ma'anoninsu kusa-kusa suke, don haka Shi Maɗaukaki cikakke ne a ƙarfi, mai girma a iko, mai ʿizza mai game komai."
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "70": {
+   "complete": false,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Muqīt wanda Ya isar wa kowane abin da ke akwai abin da yake ciyuwa da shi, kuma Ya isar musu da arzikinsu kuma Ya juya su yadda Ya so da hukuncinSa da yabonSa"
+    },
+    "meaning.2": {
+     "tr": "Ibn Abbas, Ata', Atiyyah, Qatadah da Matar al-Warraq sun ce: muqītan watau: mai kiyayewa. Kuma Mujahid ya ce: mai shaida"
+    },
+    "easy.0": {
+     "tr": "Al-Muqīt Ya isar wa kowace halitta abincinta da arzikinta.",
+     "basis": {
+      "tr": "Al-Muqīt wanda Ya isar wa kowane abin da ke akwai abin da yake ciyuwa da shi, kuma Ya isar musu da arzikinsu"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Shi ne Mai shaida, Mai kiyayewa, Mai hisabi a kan ayyukan bayi.",
+     "basis": {
+      "tr": "Watau: mai shaida, mai kiyayewa, mai hisabi a kan waɗannan ayyuka"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma wanda ya taimaka a kan alheri yana da rabo daga cikinsa, kuma wanda ya taimaka a kan sharri yana da laifi daga cikinsa.",
+     "basis": {
+      "tr": "Don haka wanda ya yi roƙon alheri ga waninsa kuma ya tsaya tare da shi a kan wani al'amari na alheri... yana da rabo daga roƙonsa gwargwadon ƙoƙarinsa da aikinsa da amfaninsa... kuma wanda ya taimaki waninsa a kan wani al'amari na sharri yana da rabo na zunubi a kansa"
+     }
+    },
+    "deep.1": {
+     "tr": "To a cikin wannan akwai ƙarfafawa mai girma a kan taimakekeniya «a kan aikin ƙwarai da taƙawa», da hani mai girma daga taimakekeniya «a kan zunubi da zãlunci»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "a kan aikin ƙwarai da taƙawa",
+       "source": "quran:5:2",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      },
+      {
+       "kind": "human",
+       "text": "a kan zunubi da zãlunci",
+       "source": "quran:5:2",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Sa'id ibn Jubayr da as-Suddi da Ibn Zayd sun ce: mai iko"
+    },
+    "deep.3": {
+     "tr": "Kuma ad-Dahhak ya ce: Al-Muqīt: Ar-Razzāq"
+    },
+    "deep.4": {
+     "tr": "«Wanda ya yi cẽto, cẽto mai kyau, zai sãmi rabo daga gare shi» watau: wanda ya yi ƙoƙari a wani al'amari, sai wani alheri ya biyo bayansa, yana da rabo daga hakan",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Wanda ya yi cẽto, cẽto mai kyau, zai sãmi rabo daga gare shi",
+       "source": "quran:4:85",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "71": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Malik Al-Mālik: wanda Yake da mulki, don haka Shi ne wanda aka siffanta da siffa"
+    },
+    "meaning.1": {
+     "tr": "Mulki, kuma su ne siffofin girma da kibriya da tanƙwasawa da tsarawa, wanda Yake da cikakken ikon yin hukunci a halitta da umarni da sakamako"
+    },
+    "meaning.2": {
+     "tr": "«Shĩ ne Allah, wanda bãbu abin bautãwa fãce shi, Mai mulki» watau: Mai mallakar dukan abubuwa, Mai aiwatar da hukunci a kansu ba tare da mai hanawa ko mai tsayayya ba",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Shĩ ne Allah, wanda bãbu abin bautãwa fãce shi, Mai mulki",
+       "source": "quran:59:23",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Malik Yana da dukan mulki, Yana aiwatar da hukunci a halittarSa da umarninSa yadda Ya so.",
+     "basis": {
+      "tr": "Wanda Yake da cikakken ikon yin hukunci a halitta da umarni da sakamako"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma dukan talikai bayinsa ne, masu buƙatar Sa.",
+     "basis": {
+      "tr": "Kuma duniyar sama da ta ƙasa gaba ɗayansu nasa ne, dukansu bayi ne, kuma mallakarSa ne, kuma suna matuƙar bukatar Sa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Shi ne Mai umarni, Mai hani, Yana ɗaukaka wanda Ya so kuma Yana ƙasƙantar da wanda Ya so.",
+     "basis": {
+      "tr": "Kuma Shi ne Mai umarni, Mai hani, Mai ɗaukakawa, Mai ƙasƙantarwa, wanda Yake tafiyar da al'amuran bayinsa yadda Yake so, kuma Yana juya su yadda Ya so"
+     }
+    },
+    "deep.1": {
+     "tr": "Sa'an nan Ya sake ambaton cewa uluhiyyarSa ta gama kuma Ya kaɗaita da ita, kuma cewa Shi ne Mai mallakar dukan masarautu, don haka duniyar sama da ta ƙasa da mazaunanta, dukansu, mallakar Allah ne, matalauta ne, ana tsara al'amuransu."
+    },
+    "deep.2": {
+     "tr": "Kuma Yana da daga ma'anar mulki abin da ya cancanta na sunaye mafi kyau kamar Al-ʿAzīz, Al-Jabbār, Al-Mutakabbir, Al-Hakam, Al-ʿAdl"
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "72": {
+   "complete": false,
+   "items": {
+    "meaning.1": {
+     "tr": "Mulki, kuma su ne siffofin girma da kibriya da tanƙwasawa da tsarawa, wanda Yake da cikakken ikon yin hukunci a halitta da umarni da sakamako"
+    },
+    "easy.0": {
+     "tr": "Al-Malīk shi ne Sarki mai girma, Mahaliccin dukan abubuwa kuma Mai ƙaddara su.",
+     "basis": {
+      "tr": "Watau: a wurin Sarki mai girma, Mahaliccin dukan abubuwa kuma Mai ƙaddara su"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma masu taƙawa a wurinsa suna «cikin mazaunin gaskiya», a gidan karamcinsa da yardarSa.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "cikin mazaunin gaskiya",
+       "source": "quran:54:55",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "«A cikin mazaunin gaskiya» watau: a gidan karamcin Allah da yardarSa da falalarSa da ni'imarSa da kyautarSa da kyautatawarSa",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "A cikin mazaunin gaskiya",
+        "source": "quran:54:55",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Kada ka tambaya bayan wannan abin da Yake ba su daga karamcinsa da kyautarsa.",
+     "basis": {
+      "tr": "Kada ka tambaya bayan wannan abin da Ubangijinsu Yake ba su daga karamcinsa da kyautarsa, kuma Yake taimaka musu da shi daga kyautatawarSa da falalarSa"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma Shi Mai iko ne a kan abin da Ya so na abin da suke nema da abin da suke so"
+    },
+    "deep.2": {
+     "tr": "Kuma duniyar sama da ta ƙasa gaba ɗayansu nasa ne, dukansu bayi ne, kuma mallakarSa ne, kuma suna matuƙar bukatar Sa"
+    },
+    "deep.3": {
+     "tr": "Allah Ya sa mu cikinsu, kuma kada Ya hana mu alherin abin da Yake da shi saboda sharrin abin da muke da shi."
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "73": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Sa'an nan Ya ba da labari cewa Shi ne Majiɓincinsu kuma Mai taimakonsu, don haka a cikinsa akwai ba su labarin hakan, da bushara cewa zai kula da al'amuransu da tausayinsa, kuma zai kiyaye su daga nau'o'in sharri."
+    },
+    "meaning.1": {
+     "tr": "Sa'an nan Ya umarce su da biyayya gare Shi da riƙe Shi Majiɓinci, da neman taimako da Shi, da dogara a gare Shi, sai Ya ce: «Ã'a, Allah ne Majiɓincinku kuma ShĨ ne Mafi alhẽrin matai maka.»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ã'a, Allah ne Majiɓincinku kuma ShĨ ne Mafi alhẽrin matai maka.",
+       "source": "quran:3:150",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Mawlā Yana kula da al'amuran bayinsa muminai da tausayinsa, kuma Yana taimakon su.",
+     "basis": {
+      "tr": "Sa'an nan Ya ba da labari cewa Shi ne Majiɓincinsu kuma Mai taimakonsu, don haka a cikinsa akwai ba su labarin hakan, da bushara cewa zai kula da al'amuransu da tausayinsa"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Yana kiyaye su daga nau'o'in sharri.",
+     "basis": {
+      "tr": "Kuma Yana tsare su daga nau'o'in sharri."
+     }
+    },
+    "easy.2": {
+     "tr": "Sai mumini ya yi masa biyayya, ya nemi taimakonsa, ya dogara a gare Shi.",
+     "basis": {
+      "tr": "Sa'an nan Ya umarce su da biyayya gare Shi da riƙe Shi Majiɓinci, da neman taimako da Shi, da dogara a gare Shi"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma wanda Ya kula da masoyansa, sai Ya sauƙaƙa musu zuwa ga sauƙi, kuma Ya nisantar da su daga tsanani, kuma Ya isar musu a al'amuransu. To wanda ya riƙe Shi wakili, Ya isar masa."
+    },
+    "deep.2": {
+     "tr": "Kuma Shi ne Al-Waliyy wanda Yake kula da bayinsa da nau'o'in tsarawa, kuma Yake ɗaukar nauyin tsayuwa a kan maslahar addininsu da duniyarsu."
+    },
+    "deep.3": {
+     "tr": "Kuma daga tausayinsa ga bayinsa muminai akwai cewa Yana kula da su da tausayinsa, «Yana fitar da su daga duffai zuwa ga haske»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yana fitar da su daga duffai zuwa ga haske",
+       "source": "quran:2:257",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "74": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Muhaymin: Wanda Yake sane da ɓoyayyun al'amura da asirin ƙirji, wanda «Ya kẽwaye ga dukan kõme da sani»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ya kẽwaye ga dukan kõme da sani",
+       "source": "quran:65:12",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Al-Muhaymin, Ibn Abbas da fiye da mutum ɗaya sun ce: watau Mai shaida a kan halittarSa game da ayyukansu, a ma'ana: Shi ne Mai sa ido a kansu"
+    },
+    "easy.0": {
+     "tr": "Al-Muhaymin Yana sane da ɓoyayyun al'amura da abin da ƙirji ke ɓoyewa.",
+     "basis": {
+      "tr": "Al-Muhaymin: Wanda Yake sane da ɓoyayyun al'amura da asirin ƙirji"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Shi ne Mai shaida a kan ayyukan halittarSa, Mai sa ido a kansu.",
+     "basis": {
+      "tr": "Watau Mai shaida a kan halittarSa game da ayyukansu, a ma'ana: Shi ne Mai sa ido a kansu"
+     }
+    },
+    "easy.2": {
+     "tr": "«haƙĩƙa Ya kẽwaye ga dukan kõme da sani».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "haƙĩƙa Ya kẽwaye ga dukan kõme da sani",
+       "source": "quran:65:12",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Wanda «Ya kẽwaye ga dukan kõme da sani»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Ya kẽwaye ga dukan kõme da sani",
+        "source": "quran:65:12",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Kamar maganarSa: «kuma a kan kõme Allah Halartacce ne»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "kuma a kan kõme Allah Halartacce ne",
+       "source": "quran:58:6",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Da kuma maganarSa: «wanda shĩ Yake tsaye a kan kõwane rai game da abin da ya tanada»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "wanda shĩ Yake tsaye a kan kõwane rai game da abin da ya tanada",
+       "source": "quran:13:33",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "To idan bawa ya san cewa motsinsa na bayyane da na ɓoye Allah Ya kewaye iliminsu, kuma ya riƙa tuna wannan ilimi a kowane halinsa, hakan zai haifar masa da tsaron zuci daga kowane tunani da kutsen zuciya da Allah ke ƙi"
+    },
+    "deep.4": {
+     "tr": "Kuma Ar-Raqīb shi ne wanda ke sanin abin da ƙirji suka ɓoye, «shĩ Yake tsaye a kan kõwane rai game da abin da ya tanada»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "shĩ Yake tsaye a kan kõwane rai game da abin da ya tanada",
+       "source": "quran:13:33",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Mai tsarki, Wanda Yake kuɓutacce daga kowane aibi da cuta da rashi, Wanda ake girmamawa, Wanda ake ɗaukakawa"
+    },
+    "deep.6": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "75": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Kuma mai taimako wanda Yake taimakon ka a kan abokan gabanka kuma Yake kare maka kowane abin ƙi a al'amarin addini da duniya, don haka ka wadata da Shi kuma ka dogara a gare Shi."
+    },
+    "meaning.1": {
+     "tr": "Watau: ga wanda ya bi ManzonSa, kuma ya yi imani da littafinSa kuma ya gaskata shi kuma ya bi shi, to lalle Allah Shi ne Mai shiryar da shi kuma Mai taimakonsa a duniya da lahira."
+    },
+    "easy.0": {
+     "tr": "An-Nasīr Yana taimakon bayinsa a kan abokan gabansu, kuma Yana kare su daga kowane abin ƙi.",
+     "basis": {
+      "tr": "Yana taimakon ka a kan abokan gabanka kuma Yana kare maka kowane abin ƙi a al'amarin addini da duniya"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma wanda ya bi ManzonSa kuma ya yi imani da littafinSa, to Allah Shi ne Mai taimakonsa a duniya da lahira.",
+     "basis": {
+      "tr": "Ga wanda ya bi ManzonSa, kuma ya yi imani da littafinSa kuma ya gaskata shi kuma ya bi shi, to lalle Allah Shi ne Mai shiryar da shi kuma Mai taimakonsa a duniya da lahira."
+     }
+    },
+    "easy.2": {
+     "tr": "Sai mumini ya wadata da taimakonsa, kuma ya dogara a gare Shi.",
+     "basis": {
+      "tr": "To ka wadata da Shi kuma ka dogara a gare Shi."
+     }
+    },
+    "deep.1": {
+     "tr": "«Ubangijinka Ya isa ga zama Mai Shiryarwa» Yana shiryar da kai, sai abin da kake nema da maslahar addininka da duniyarka su samu a gare ka.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ubangijinka Ya isa ga zama Mai Shiryarwa",
+       "source": "quran:25:31",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Kuma daga tasirin ikonsa abin da Ya ambata a littafinSa na taimakon masoyansa duk da ƙarancin adadinsu da kayan yaƙinsu a kan abokan gabansu"
+    },
+    "deep.3": {
+     "tr": "bushara cewa zai kula da al'amuransu da tausayinsa, kuma zai kiyaye su daga nau'o'in sharri"
+    },
+    "deep.4": {
+     "tr": "Domin mushrikai sun kasance suna hana mutane bin Alƙur'ani, don kada wani ya shiryu da shi, kuma don hanyarsu ta rinjayi hanyar Alƙur'ani"
+    },
+    "deep.6": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "76": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Wāhid Al-Ahad shi ne wanda Ya kaɗaita da dukan kamala, kuma Ya keɓanta da kowace kamala, da girma, da ɗaukaka, da kyau, da yabo, da hikima, da rahama, da waɗansu siffofin kamala, don haka ba Shi da kwatankwaci ko tamka a cikinsu"
+    },
+    "meaning.1": {
+     "tr": "Al-Wāhid a ZatinSa da siffofinSa da ayyukanSa, don haka babu abokin tarayya gare Shi a komai daga hakan."
+    },
+    "easy.0": {
+     "tr": "Al-Wāhid Ya kaɗaita a ZatinSa da siffofinSa da ayyukanSa, babu abokin tarayya gare Shi.",
+     "basis": {
+      "tr": "Al-Wāhid a ZatinSa da siffofinSa da ayyukanSa, don haka babu abokin tarayya gare Shi a komai daga hakan."
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Ya kaɗaita da kowace kamala, babu mai kama da Shi kuma babu makamancinSa.",
+     "basis": {
+      "tr": "Kuma Ya kaɗaita da kowace kamala"
+     }
+    },
+    "easy.2": {
+     "tr": "Don haka a kaɗaita Shi da bauta Shi kaɗai, a cikin aƙida da magana da aiki.",
+     "basis": {
+      "tr": "Don haka wajibi ne ga bayi su kaɗaita Shi, a cikin aƙida, da magana, da aiki, ta hanyar yarda da cikakkiyar kamalarSa, da kaɗaitakarSa da wahdaniyya, kuma su kaɗaita Shi da nau'o'in bauta"
+     }
+    },
+    "deep.1": {
+     "tr": "Iyayengiji marasa iyawa, raunana, waɗanda ba sa amfanarwa kuma ba sa cutarwa, kuma ba sa bayarwa kuma ba sa hanawa, kuma su rarrabe ne tsakanin bishiyoyi da duwatsu da mala'iku da matattu"
+    },
+    "deep.2": {
+     "tr": "Kuma an sani cewa wanda wannan ne halinsa da siffarSa ya fi abubuwan bauta daban-daban waɗanda kawai suna ne, ba su da kamala kuma ba su da wani aiki."
+    },
+    "deep.3": {
+     "tr": "Maimakon haka, Shi ne Allah, Al-Wāhid, Al-Ahad, Al-Fard, As-Samad, wanda babu abin bauta sai Shi"
+    },
+    "deep.4": {
+     "tr": "Mai kaɗaituwa, Wanda Ya kaɗaita a ZatinSa, da sunayenSa, da siffofinSa, da ayyukanSa"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "77": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«kuma Mũ ne magada», kamar maganarSa: «Lalle ne Mũ, Mũ ne ke gãdon ƙasa da wanda yake a kanta, kuma zuwa gare Mu ake mayar da su.»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "kuma Mũ ne magada",
+       "source": "quran:15:23",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      },
+      {
+       "kind": "human",
+       "text": "Lalle ne Mũ, Mũ ne ke gãdon ƙasa da wanda yake a kanta, kuma zuwa gare Mu ake mayar da su.",
+       "source": "quran:19:40",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Kuma Ya ba da labari, Shi Maɗaukaki, cewa: «Mũ ne ke gãdon ƙasa da wanda yake a kanta, kuma zuwa gare Mu ake mayar da su».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Mũ ne ke gãdon ƙasa da wanda yake a kanta, kuma zuwa gare Mu ake mayar da su",
+       "source": "quran:19:40",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«Kai ne Mafi alhẽrin mãsu gãdo» watau: mafi alherin waɗanda suka rage, kuma mafi alherin wanda zai maye gurbina da alheri",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kai ne Mafi alhẽrin mãsu gãdo",
+       "source": "quran:21:89",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Wārith shi ne Mai wanzuwa bayan halakar halitta, ƙasa da wanda ke kanta suna komawa gare Shi.",
+     "basis": {
+      "tr": "Kuma Ya ba da labari, Shi Maɗaukaki, cewa: «Mũ ne ke gãdon ƙasa da wanda yake a kanta, kuma zuwa gare Mu ake mayar da su».",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Mũ ne ke gãdon ƙasa da wanda yake a kanta, kuma zuwa gare Mu ake mayar da su",
+        "source": "quran:19:40",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Shi ne wanda Yake rayar da halitta kuma Yake kashe su.",
+     "basis": {
+      "tr": "Watau: Shi ne «Shi kadai baShi da abokin tarayya» wanda Yake rayar da halitta daga rashi bayan da «bai kasance kõme ba wanda ake ambata», kuma Yake kashe su a lokutansu da Ya ƙaddara",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Shi kadai baShi da abokin tarayya",
+        "source": "hadith:3417",
+        "translator": "HadeethEnc"
+       },
+       {
+        "kind": "human",
+        "text": "bai kasance kõme ba wanda ake ambata",
+        "source": "quran:76:1",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Zakariyya, aminci ya tabbata agare shi, ya kira Shi da wannan suna: «Kai ne Mafi alhẽrin mãsu gãdo».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kai ne Mafi alhẽrin mãsu gãdo",
+       "source": "quran:21:89",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Watau: mafi alherin waɗanda suka rage, kuma mafi alherin wanda zai maye gurbina da alheri, kuma Kai ne mafi jin ƙai ga bayinKa fiye da ni"
+     }
+    },
+    "deep.1": {
+     "tr": "Bayar da labari ne game da ikonsa Maɗaukaki a kan fara halitta da maido da ita, kuma cewa Shi ne wanda Ya raya halitta daga rashi, sa'an nan Yana kashe su, sa'an nan Yana tayar da su dukansu domin Ranar Taruwa."
+    },
+    "deep.2": {
+     "tr": "Cewa lokacin da ajalinsa ya kusa, ya ji tsoron kada wani ya tsaya a matsayinsa bayansa a kiran zuwa ga Allah da yi wa bayin Allah nasiha"
+    },
+    "deep.3": {
+     "tr": "Kuma hakan ba shi da wuya, kuma ba ya gagarar Allah"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "78": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Wāsiʿ mai yalwar siffofi da bayanan siffa da abubuwan da suka danganta da su, ta yadda «ba zan iya ƙididdige yabo gareKa ba kamar yadda Ka yabi kanKa», mai yalwar girma da sarauta da mulki, mai yalwar falala da kyautatawa, mai girman karimci da kyauta",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba zan iya ƙididdige yabo gareKa ba kamar yadda Ka yabi kanKa",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Kuma Shi Maɗaukaki mai yalwar falala ne, kuma siffofinSa masu girma, Masani ga asirinku da niyyoyinku."
+    },
+    "easy.0": {
+     "tr": "Al-Wāsiʿ siffofinSa masu yalwa ne, «ba zan iya ƙididdige yabo gareKa ba».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba zan iya ƙididdige yabo gareKa ba",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "Al-Wāsiʿ mai yalwar siffofi da bayanan siffa da abubuwan da suka danganta da su, ta yadda «ba zan iya ƙididdige yabo gareKa ba»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "ba zan iya ƙididdige yabo gareKa ba",
+        "source": "hadith:3566",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma falalarSa mai yalwa ce, kuma kyautarSa da karamcinsa manya ne.",
+     "basis": {
+      "tr": "Mai yalwar falala da kyautatawa, mai girman karimci da kyauta"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma daga yalwarSa akwai cewa Ya sauƙaƙa wa bayinsa a al'amarin alƙibla kuma Ya karɓa daga gare su.",
+     "basis": {
+      "tr": "To daga yalwarSa da iliminSa, Ya yalwata muku al'amari, kuma Ya karɓa daga gare ku abin da aka umarta, don haka yabo da godiya nasa ne."
+     }
+    },
+    "deep.1": {
+     "tr": "«Kuma Allah Yã kasance Mayalwaci» watau: mai yawan falala, mai yalwar rahama, rahamarSa da kyautatawarSa sun isa ga inda iliminSa ya isa.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kuma Allah Yã kasance Mayalwaci",
+       "source": "quran:4:130",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Mai yalwar falala, mai girman kyautatawa, Masani ga abin da ke fita daga gare ku na kashe kuɗi, ƙaramin sa da babba, a ɓoye da a bayyane, don haka Yana saka muku da shi daga yalwarSa da falalarSa da kyautatawarSa"
+    },
+    "deep.3": {
+     "tr": "Kuma a kowane hali, babu inda ya fuskanta daga fuskoki da ya fita daga mulkin Ubangijinsa."
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "79": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Wadūd shi ne Mai ƙauna wanda ake ƙauna, a ma'anar wādd da mawdūd, don haka Shi ne wanda Yake ƙaunar annabawansa da manzanninsa da mabiyansu kuma suna ƙaunarsa, don haka Shi ne mafi soyuwa a gare su fiye da kowane abu"
+    },
+    "meaning.1": {
+     "tr": "Al-Wadūd wanda masoyansa ke ƙaunarsa da ƙauna wadda babu abin da yake kama da ita"
+    },
+    "easy.0": {
+     "tr": "Al-Wadūd Yana ƙaunar annabawansa da masoyansa, kuma su suna ƙaunarsa fiye da kowane abu.",
+     "basis": {
+      "tr": "To Shi ne wanda Yake ƙaunar annabawansa da manzanninsa da mabiyansu kuma suna ƙaunarsa, don haka Shi ne mafi soyuwa a gare su fiye da kowane abu"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma mawadda ita ce ƙauna tsattsarka.",
+     "basis": {
+      "tr": "Kuma mawadda ita ce ƙauna tsattsarka"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma wanda ya tuba zuwa gare Shi, Yana gafarta masa kuma Yana ƙaunarsa.",
+     "basis": {
+      "tr": "Domin hakan ya nuna cewa masu zunubai idan sun tuba zuwa ga Allah kuma suka komo, Yana gafarta musu zunubansu kuma Yana ƙaunarsu"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma wannan shi ne farilla kuma wajibi: ƙaunar Allah ta kasance a zuciyar bawa ta riga kowace ƙauna, ta rinjayi kowace ƙauna"
+    },
+    "deep.2": {
+     "tr": "Kuma ƙaunar Allah ita ce ruhin ayyuka, kuma dukan bauta ta bayyane da ta ɓoye ta samo asali daga ƙaunar Allah"
+    },
+    "deep.3": {
+     "tr": "To ƙaunar bawa ga Ubangijinsa an kewaye ta da ƙauna biyu daga Ubangijinsa"
+    },
+    "deep.4": {
+     "tr": "Saboda haka ƙaunarSa ta zama tushen bauta, kuma ita ce ƙaunar da ke gaban dukan ƙaunace-ƙaunace kuma ta rinjaye su"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "80": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Kuma Shi ne Al-Waliyy wanda Yake kula da bayinsa da nau'o'in tsarawa, kuma Yake ɗaukar nauyin tsayuwa a kan maslahar addininsu da duniyarsu."
+    },
+    "meaning.1": {
+     "tr": "Kuma wanda Ya jiɓinci masoyanSa, sai Ya sauƙaƙa musu zuwa ga sauƙi, Ya nisantar da su daga tsanani, Ya isar musu a al'amuransu"
+    },
+    "easy.0": {
+     "tr": "Al-Waliyy Yana kula da al'amuran bayinsa, kuma Yana ɗaukar nauyin maslahar addininsu da duniyarsu.",
+     "basis": {
+      "tr": "Wanda Yake kula da bayinsa da nau'o'in tsarawa, kuma Yake ɗaukar nauyin tsayuwa a kan maslahar addininsu da duniyarsu."
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Yana sauƙaƙa wa masoyansa zuwa ga alheri, kuma Yana nisantar da su daga tsanani.",
+     "basis": {
+      "tr": "Sai Ya sauƙaƙa musu zuwa ga sauƙi kuma Ya nisantar da su daga tsanani"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma daga kulawarSa akwai cewa Yana saukar da ruwan sama bayan mutane sun yanke ƙauna.",
+     "basis": {
+      "tr": "«Shĩ ne ke sassaukar da girgije (ruwa)» watau: ruwan sama mai yawa wanda da shi Yake ba ƙasashe da bayi ruwan sama, «a bãyan sun yanke ƙauna»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Shĩ ne ke sassaukar da girgije (ruwa)",
+        "source": "quran:42:28",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       },
+       {
+        "kind": "human",
+        "text": "a bãyan sun yanke ƙauna",
+        "source": "quran:42:28",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Al-Hamīd a kulawarSa da tsarawarSa, Al-Hamīd a kan abin da Yake da shi na kamala, da abin da Ya isar wa halittarSa na nau'o'in falala."
+    },
+    "deep.2": {
+     "tr": "Kuma daga tausayinsa ga bayinsa muminai akwai cewa Yana kula da su da tausayinsa, «Yana fitar da su daga duffai zuwa ga haske» daga duhun jahilci, da kafirci, da bidi'a, da saɓo zuwa hasken ilimi da imani da biyayya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yana fitar da su daga duffai zuwa ga haske",
+       "source": "quran:2:257",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Da bushara cewa zai kula da al'amuransu da tausayinsa, kuma zai kiyaye su daga nau'o'in sharri."
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "81": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«Lalle ne, Kai, Kai ne Mai yawan kyauta» watau: mai yalwar baiwa da kyaututtuka, mai yawan kyautatawa wanda karimcinKa ya game dukan halittu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lalle ne, Kai, Kai ne Mai yawan kyauta",
+       "source": "quran:3:8",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Daga sunayenSa Maɗaukaki: Al-Barr, Al-Wahhāb, Al-Karīm wanda Ya game dukan halittu gaba ɗaya da kyautatawarSa da kyaututtukanSa da karamcinSa"
+    },
+    "easy.0": {
+     "tr": "Al-Wahhāb mai yalwar bayarwa ne, mai yawan kyaututtuka.",
+     "basis": {
+      "tr": "Mai yalwar baiwa da kyaututtuka, mai yawan kyautatawa"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma karimcinsa ya game dukan halittu.",
+     "basis": {
+      "tr": "Wanda karimcinKa ya game dukan halittu."
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma «matabbata a cikin ilmi» suna roƙon Sa Ya ba su rahama da za ta datar da su ga alheri kuma ta tsare su daga sharri.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "matabbata a cikin ilmi",
+       "source": "quran:3:7",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "«kuma Ka bã mu rahama daga gunKa» watau: rahama mai girma da Za Ka datar da mu da ita ga alheri kuma Ka tsare mu da ita daga abubuwan ƙi",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "kuma Ka bã mu rahama daga gunKa",
+        "source": "quran:3:8",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "«Yã Ubangijinmu! Kada Ka karkatar da zukãtanmu bãyan har Kã shiryar da mu» watau: kada Ka karkatar da su daga gaskiya saboda jahilci da taurinkai daga gare mu, a'a, Ka sa mu madaidaita, masu shiryarwa, shiryayyu",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yã Ubangijinmu! Kada Ka karkatar da zukãtanmu bãyan har Kã shiryar da mu",
+       "source": "quran:3:8",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Kuma mai yalwar baiwa, siffarSa ita ce kyautatawa (al-birr) kuma tasirin wannan siffa su ne dukan ni'imomi na bayyane da na ɓoye"
+    },
+    "deep.3": {
+     "tr": "Don haka Ka tabbatar da mu a kan shiryarKa, kuma Ka kare mu daga abin da Ka jarraba masu karkacewa da shi"
+    },
+    "deep.4": {
+     "tr": "Don haka ba wata halitta da ke wadatar da kanta daga kyautatawarSa da albarkarSa ko da kiftawar ido"
+    },
+    "deep.5": {
+     "tr": "Kuma waɗannan sunaye suna nuna faɗin rahamarSa, da kyaututtukanSa waɗanda Ya game dukan samuwa da su gwargwadon abin da hikimarSa ta buƙata."
+    },
+    "deep.7": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "82": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Jamīl shi ne wanda Yake da siffofin kyau da kyautatawa, domin Shi kyakkyawa ne a ZatinSa, da sunayenSa, da siffofinSa, da ayyukanSa, don haka ba zai yiwu wata halitta ta bayyana wani sashi na kyawun ZatinSa ba"
+    },
+    "meaning.1": {
+     "tr": "Kyakkyawa ne a ZatinSa, kyakkyawa a ayyukanSa, kyakkyawa a siffofinSa. Duk abin da ya fito daga Allah Maɗaukaki Mai girma, to kyakkyawa ne, ba mummuna ba ne."
+    },
+    "easy.0": {
+     "tr": "Al-Jamīl kyakkyawa ne a ZatinSa da sunayenSa da siffofinSa da ayyukanSa.",
+     "basis": {
+      "tr": "Domin Shi kyakkyawa ne a ZatinSa, da sunayenSa, da siffofinSa, da ayyukanSa"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma sunayenSa dukansu mafi kyau ne, mafi kyawun sunaye kuma mafi ƙayatarwa.",
+     "basis": {
+      "tr": "Haka nan Shi kyakkyawa ne a sunayenSa, domin dukansu mafi kyau ne, har ma mafi kyawun sunaye ba tare da ƙaidi ba kuma mafi ƙayatarwa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Yana son mutum ya yi ado a tufafinsa da jikinsa da al'amuransa.",
+     "basis": {
+      "tr": "Watau Yana son ado, a ma'anar cewa Yana son mutum ya yi ado a tufafinsa da takalminsa da jikinsa da dukan al'amuransa"
+     }
+    },
+    "deep.1": {
+     "tr": "Haka nan ayyukanSa dukansu kyawawa ne, domin suna juyawa tsakanin ayyukan kyautatawa da alheri waɗanda ake yabo a kansu kuma ake godewa, da ayyukan adalci waɗanda ake yabo a kansu saboda daidaitonsu da hikima da yabo"
+    },
+    "deep.2": {
+     "tr": "Kuma bauta da sunanSa Al-Jamīl tana wajabta son Sa, da bauta masa, kuma bawa ya ba Shi tsattsarkar"
+    },
+    "deep.3": {
+     "tr": "ƙauna, da tsarkin soyayya, ta yadda zuciya za ta yi ninƙaya a lambunan saninsa da filayen kyawunsa"
+    },
+    "deep.4": {
+     "tr": "Kyau idan bai kasance ta hanyar fahariya da girman kai da alfahari ba, ba ya shiga cikin girman kai."
+    },
+    "deep.5": {
+     "tr": "To wanda Ya ba su ji, da gani, da rai, da ilimi, da iko, da kyau, Shi ne Ya fi su cancanta da hakan."
+    },
+    "deep.6": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "83": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Jawād: yana nufin cewa Shi Maɗaukaki Mai karimci ne mara ƙaidi wanda Ya game dukan halittu da karimcinsa, kuma Ya cika su da falalarSa, da karamcinsa, da ni'imominSa iri-iri"
+    },
+    "meaning.1": {
+     "tr": "Al-Jamīl, Al-Jawād, Al-Hakam"
+    },
+    "easy.0": {
+     "tr": "Al-Jawād karimcinsa ya game dukan halittu, kuma Ya cika su da falalarSa da ni'imominSa.",
+     "basis": {
+      "tr": "Wanda Ya game dukan halittu da karimcinsa, kuma Ya cika su da falalarSa, da karamcinsa, da ni'imominSa iri-iri"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma wanda ya roƙe Shi, Yana ba shi abin da ya roƙa.",
+     "basis": {
+      "tr": "To wanda ya roƙi Allah, Ya ba shi roƙonsa, kuma Ya ba shi abin da ya nema, domin Shi ne Al-Barr, Ar-Rahīm"
+     }
+    },
+    "easy.2": {
+     "tr": "Ibn Uthaimin ya tabbatar da shi a cikin littafin Ƙa'idodi Mafi Kyau, kuma a ƙidaya shi suna akwai saɓani tsakanin malamai.",
+     "basis": {
+      "tr": "Al-Jamīl, Al-Jawād, Al-Hakam"
+     }
+    },
+    "easy.3": {
+     "tr": "Kuma mutane suna bambanta a karimcinSa gare su gwargwadon tsayuwarsu a bautarSa da bin su ga Annabi, tsira da amincin Allah su tabbata agare shi.",
+     "basis": {
+      "tr": "Amma bayi suna bambanta a yalwar karimci a kansu gwargwadon abin da Allah Ya yi musu falala da shi na sababai masu jawo karimcinsa da karamcinsa, kuma mafi girmansu cikar bautar Allah"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma daga karimcinSa mai yalwa abin da Ya tanadar wa masoyansa a gidan ni'ima"
+    },
+    "deep.2": {
+     "tr": "Kuma Al-Jawād wanda Ya game mazaunan sama da ƙasa da karimcinsa, don haka abin da ke ga bayi «na ni'ima, to, daga Allah ne», kuma Shi ne wanda «idan cũta ta shãfeku, to, zuwa gare Shi», suna komawa, kuma da Shi suke roƙo cikin ƙasƙantar da kai",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "na ni'ima, to, daga Allah ne",
+       "source": "quran:16:53",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      },
+      {
+       "kind": "human",
+       "text": "idan cũta ta shãfeku, to, zuwa gare Shi",
+       "source": "quran:16:53",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "«Lalle ne, Kai, Kai ne Mai yawan kyauta» watau: mai yalwar baiwa da kyaututtuka, mai yawan kyautatawa wanda karimcinKa ya game dukan halittu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lalle ne, Kai, Kai ne Mai yawan kyauta",
+       "source": "quran:3:8",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Domin Shi Maɗaukaki shi ne Al-Jawād mara ƙaidi wanda ba Shi da iyaka ga karimcinsa da karamcinsa, kuma Yana son karimci ga bayinsa, kuma daga mafi girman abin da Ya yi musu karimci da shi akwai sanar da su KanSa da sunayenSa mafi kyau da siffofinSa maɗaukaka."
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "84": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Kuma daga sunayenSa akwai Al-Hakam Al-ʿAdl wanda Yake yin hukunci tsakanin bayinsa a duniya da lahira da adalcinsa da daidaitonsa, «Allah bã Ya zãluncin gwargwadon nauyin zarra», kuma ba Ya ɗora wa kowa laifin wani",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah bã Ya zãluncin gwargwadon nauyin zarra",
+       "source": "quran:4:40",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«Shin fa, wanin Allah nake nẽma ya zama mai hukunci» watau: wanda zan kai shari'a gare shi, kuma in kame kaina da umarninsa da haninsa? Domin wanin Allah ana yin hukunci a kansa ne, ba shi ne mai hukunci ba.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Shin fa, wanin Allah nake nẽma ya zama mai hukunci",
+       "source": "quran:6:114",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Hakam Yana yin hukunci tsakanin bayinsa da adalci, don haka ba Ya zalunci kowa gwargwadon nauyin zarra.",
+     "basis": {
+      "tr": "Wanda Yake yin hukunci tsakanin bayinsa a duniya da lahira da adalcinsa da daidaitonsa, «Allah bã Ya zãluncin gwargwadon nauyin zarra»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Allah bã Ya zãluncin gwargwadon nauyin zarra",
+        "source": "quran:4:40",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Yana isar da kowane hakki ga mai shi.",
+     "basis": {
+      "tr": "Kuma Yana biyan hakkoki ga masu su, don haka ba Ya bar mai hakki ba sai hakkinsa ya isa gare shi."
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma ba a kai hukunci sai gare Shi, domin hukuncin halitta akwai rashi a cikinsa.",
+     "basis": {
+      "tr": "Kuma kowane tsari da hukunci na halitta yana ƙunshe da rashi, da aibi, da danniya, kuma wanda ya wajaba a riƙe shi mai hukunci Shi ne Allah Shi kaɗai"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma Al-Hakam Al-ʿAdl wanda hukunci a kowane abu gare Shi yake, sai Maɗaukaki Ya yi hukunci da shari'arSa"
+    },
+    "deep.2": {
+     "tr": "Kuma halittu suna yabon Sa a kan hukuncinSa har ma waɗanda Ya yi hukunci a kansu da azaba suna yarda masa da adalci, kuma cewa bai zalunce su ba gwargwadon nauyin zarra"
+    },
+    "deep.3": {
+     "tr": "Sa'an nan Ya ba su labari cewa hukunci da aiwatarwa da nufi da mulki gaba ɗayansu na Allah ne"
+    },
+    "deep.4": {
+     "tr": "Domin hukunci na Allah ne shi kaɗai, don haka Shi ne wanda Yake yin umarni kuma Yake hani, kuma Yake shar'anta shari'o'i, kuma Yake kafa hukunce-hukunce"
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "85": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Watau: lalle daga sunayen Allah Maɗaukaki akwai Al-Hayiyy, As-Sittīr, don haka Shi, tsarki ya tabbata a gare Shi, «yana son Kunya da Suturtawa»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "yana son Kunya da Suturtawa",
+       "source": "hadith:8292",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Kuma wannan yana daga rahamarSa, da karamcinsa, da kamalarSa, da haƙurinsa cewa bawa yana yin saɓo a fili duk da tsananin bukatarsa gare Shi"
+    },
+    "easy.0": {
+     "tr": "Al-Hayiyy «yana son Kunya da Suturtawa».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "yana son Kunya da Suturtawa",
+       "source": "hadith:8292",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "To Shi, tsarki ya tabbata a gare Shi, «yana son Kunya da Suturtawa»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "yana son Kunya da Suturtawa",
+        "source": "hadith:8292",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma kunyarSa ta dace da Shi, ba ta kama da kunyar halittu ba.",
+     "basis": {
+      "tr": "Kuma kunyarSa Maɗaukaki siffa ce da ta dace da Shi, ba ta zama kamar kunyar halittu ba"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Yana jin kunyar wanda ya miƙa «hannayensa zuwa gare Shi Ya dawo da su» a wofi.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "hannayensa zuwa gare Shi Ya dawo da su",
+       "source": "hadith:5499",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "Kuma daga wanda ya miƙa «hannayensa zuwa gare Shi Ya dawo da su babu komai», kuma Yana kiran bayinsa zuwa roƙonsa, kuma Yana yi musu alkawarin amsa.",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "hannayensa zuwa gare Shi Ya dawo da su babu komai",
+        "source": "hadith:5499",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma Ubangiji tare da cikar wadatarsa daga dukan halitta, daga karamcinsa Yana jin kunyar tona asirinsa, da kunyatar da shi, da saukar da uƙuba a kansa, sai Ya suturta shi da sababan suturtawa da Yake zubo masa, kuma Yana yafe masa, kuma Yana gafarta masa"
+    },
+    "deep.2": {
+     "tr": "Kuma Shi ne Al-Hayiyy, As-Sittīr: Yana son masu kunya da masu suturtawa"
+    },
+    "deep.3": {
+     "tr": "Kuma Maɗaukaki Yana jin kunyar azabtar da wanda ya yi furfura a cikin Musulunci."
+    },
+    "deep.4": {
+     "tr": "To Shi Yana jawo ƙaunar bayinsa gare Shi da ni'imomi, su kuma suna jawo ƙinSa a kansu da saɓo"
+    },
+    "deep.5": {
+     "tr": "Al-Hayiyy da As-Sittīr daga sunaye mafi kyau ne."
+    },
+    "deep.6": {
+     "tr": "Wajibcin suturta kai a lokacin wanka."
+    },
+    "deep.7": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "86": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Kuma Ar-Rabb shi ne wanda Yake renon dukan bayinsa da tsarawa da iri-iri na ni'imomi."
+    },
+    "meaning.1": {
+     "tr": "Kuma mafi keɓantacce daga wannan shi ne renonsa ga zaɓaɓɓunsa ta hanyar gyara zukatansu da rayukansu da halayensu, kuma saboda haka roƙonsu gare Shi da wannan suna mai ɗaukaka ya yawaita domin suna neman wannan renon na musamman daga gare Shi"
+    },
+    "meaning.2": {
+     "tr": "«Ubangijin halittu» Ar-Rabb, shi ne Mai renon dukan talikai - su ne wanin Allah - da halittarsu, da shirya musu kayan aiki, da yi musu ni'imomi masu girma",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ubangijin halittu",
+       "source": "quran:1:2",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Ar-Rabb Yana renon bayinsa da tsarawarSa da ni'imominSa.",
+     "basis": {
+      "tr": "Kuma Ar-Rabb shi ne wanda Yake renon dukan bayinsa da tsarawa da iri-iri na ni'imomi."
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Yana renon masoyansa renon na musamman ta hanyar gyara zukatansu da halayensu, saboda haka addu'ar annabawa tana yawaita da maganarsu: Ya Ubangiji.",
+     "basis": {
+      "tr": "Kuma mafi keɓantacce daga wannan shi ne renonsa ga zaɓaɓɓunsa ta hanyar gyara zukatansu da rayukansu da halayensu, kuma saboda haka roƙonsu gare Shi da wannan suna mai ɗaukaka ya yawaita"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma ana girmama Ar-Rabb a ruku'u da faɗin: «سبحان ربي العظيم».",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "سبحان ربي العظيم",
+       "source": "hadith:3727",
+       "en": {
+        "text": "Glory be to our Lord, the Most Great",
+        "source": "hadeethenc:3727",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "basis": {
+      "tr": "Kuma maganarsa: «amma a Ruku'u ku girmama Allah», watau ku ce: «سبحان ربي العظيم»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "amma a Ruku'u ku girmama Allah",
+        "source": "hadith:10922",
+        "translator": "HadeethEnc"
+       },
+       {
+        "kind": "arabic",
+        "text": "سبحان ربي العظيم",
+        "source": "hadith:3727",
+        "en": {
+         "text": "Glory be to our Lord, the Most Great",
+         "source": "hadeethenc:3727",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
+     }
+    },
+    "deep.2": {
+     "tr": "Kuma renon Maɗaukaki ga halittarSa iri biyu ne: na gama gari da na musamman. Na gama gari: shi ne halittarSa ga halittu, da arzurta su, da shiryar da su zuwa ga abin da ke da maslahar su"
+    },
+    "deep.3": {
+     "tr": "Na musamman kuma: renonSa ga masoyansa, sai Ya rene su da imani, kuma Ya datar da su gare shi, kuma Ya kammala musu shi"
+    },
+    "deep.4": {
+     "tr": "Kuma su suna gode Masa a kan hakan da tsarkake dukan ibada gare Shi Shi kaɗai"
+    },
+    "deep.6": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "87": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Kuma daga sunayenSa akwai Ar-Rafīq a ayyukanSa da shari'arSa"
+    },
+    "meaning.1": {
+     "tr": "To Allah Maɗaukaki mai tausasawa (rafīq) ne a ayyukanSa: Ya halicci dukan halittu a hankali, kaɗan-kaɗan gwargwadon hikimarSa da tausasawarSa, duk da cewa Shi Mai iko ne a kan halittarsu lokaci ɗaya kuma a daƙiƙa ɗaya"
+    },
+    "meaning.2": {
+     "tr": "Kuma cewa Allah mai tausasawa ne, mai tausayi ga bayinsa, «Yana nufin sauƙi gare ku, kuma ba Ya nufin tsanani gare ku», don haka ba Ya ɗora musu fiye da ƙarfinsu",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yana nufin sauƙi gare ku, kuma ba Ya nufin tsanani gare ku",
+       "source": "quran:2:185",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Ar-Rafīq mai tausasawa ne ga bayinsa, «Yana nufin sauƙi gare ku», kuma ba Ya ɗora musu fiye da ƙarfinsu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yana nufin sauƙi gare ku",
+       "source": "quran:2:185",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ],
+     "basis": {
+      "tr": "«Yana nufin sauƙi gare ku, kuma ba Ya nufin tsanani gare ku», don haka ba Ya ɗora musu fiye da ƙarfinsu",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Yana nufin sauƙi gare ku, kuma ba Ya nufin tsanani gare ku",
+        "source": "quran:2:185",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Yana son bawansa ya zama mai taushin hali, ba mai kaushin hali ba kuma ba mai ƙeƙashewar zuciya ba.",
+     "basis": {
+      "tr": "Kuma Yana son bawansa ya siffantu da taushin hali da ɗaukar abu mai sauƙi; don haka kada ya zama mai kaushin hali kuma kada ya zama mai ƙeƙashewar zuciya"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma tausasawa ba ta nufin barin tsayuwar daka, kuma ba ta nufin ɓata dama.",
+     "basis": {
+      "tr": "Kuma tausasawa daga bawa ba ta sabawa tsayuwar daka, don haka ya zama mai tausasawa a al'amuransa, mai natsuwa, tare da haka kuma ba ya rasa dama idan ta bayyana"
+     }
+    },
+    "deep.1": {
+     "tr": "Haka nan wanda halitta suka cutar da shi da munanan kalamai, shi kuma ya kiyaye harshensa daga zagin su, kuma ya kare kansa da tausasawa da taushi, to wani abu na cutarsu zai kau masa wanda ba zai kau ba idan ya mayar musu da irin maganarsu da ayyukansu"
+    },
+    "deep.2": {
+     "tr": "Kuma wanda ya yi tunani a kan abin da shari'arSa ta ƙunsa na tausasawa, da shar'anta hukunce-hukunce kaɗan-kaɗan, da gudanarsu ta hanyar yalwa da sauƙi"
+    },
+    "deep.3": {
+     "tr": "Kuma cewa Allah Maɗaukaki Yana ba da a kan tausasawa da taushi a duniya yabo mai kyau da cimma buƙatu da sauƙaƙa manufofi, kuma a lahira lada mai yawa"
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "88": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Kuma As-Subbūh daga sunayen Allah mafi kyau ne, watau wanda ake yi wa tasbihi."
+    },
+    "meaning.1": {
+     "tr": "Yana nufin: Kai ne As-Subbūh, Al-Quddūs, kuma wannan ƙari ne a ƙarfafa tsarkakewa"
+    },
+    "meaning.2": {
+     "tr": "Ar-Rabb, Ar-Rafīq, As-Subbūh, As-Sayyid"
+    },
+    "easy.0": {
+     "tr": "As-Subbūh shi ne wanda ake yi wa tasbihi kuma ake tsarkake Shi daga kowane rashi.",
+     "basis": {
+      "tr": "Kuma As-Subbūh daga sunayen Allah mafi kyau ne, watau wanda ake yi wa tasbihi."
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Annabi, tsira da amincin Allah su tabbata agare shi, ya kasance «يقول في ركوعه وسجوده: سبوح قدوس رب الملائكة والروح».",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "يقول في ركوعه وسجوده: سبوح قدوس رب الملائكة والروح",
+       "source": "hadith:6015",
+       "en": {
+        "text": "in his bowing and prostration: \"You are the Most Glorious, the Most Holy, and the lord of the angels and of the Spirit.\"",
+        "source": "hadeethenc:6015",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "basis": {
+      "tr": "Annabi, tsira da amincin Allah su tabbata agare shi, ya kasance «يقول في ركوعه وسجوده: سبوح قدوس رب الملائكة والروح»",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "يقول في ركوعه وسجوده: سبوح قدوس رب الملائكة والروح",
+        "source": "hadith:6015",
+        "en": {
+         "text": "in his bowing and prostration: \"You are the Most Glorious, the Most Holy, and the lord of the angels and of the Spirit.\"",
+         "source": "hadeethenc:6015",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma ana son musulmi ya yawaita faɗinta a ruku'insa da sujadarsa.",
+     "basis": {
+      "tr": "To ya dace ga mutum ya yawaita a ruku'insa da sujadarsa daga faɗin: «سبوح قدوس رب الملائكة والروح»",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "سبوح قدوس رب الملائكة والروح",
+        "source": "hadith:6015",
+        "en": {
+         "text": "\"You are the Most Glorious, the Most Holy, and the lord of the angels and of the Spirit.\"",
+         "source": "hadeethenc:6015",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "As-Subbūh Al-Quddūs daga sunayen Allah Maɗaukaki ne."
+    },
+    "deep.2": {
+     "tr": "Al-Quddūs daga sunayen Allah mafi kyau ne, kuma an samo shi daga qaddasa, a ma'anar: ya tsarkake Shi kuma ya nisanta Shi daga mugunta tare da ɗaukakawa da girmamawa."
+    },
+    "deep.3": {
+     "tr": "Kuma idan bawa ya ce yana yabon Ubangijinsa: Subhana Allah ko Taqaddasa Allah ko Ta'ala Allah da makamantansu, to ya yi yabo gare Shi da kuɓutarSa daga kowane aibi da tabbatar da dukan kamala"
+    },
+    "deep.4": {
+     "tr": "Maɗaukaki Yana umartar da tsarkake Shi wanda ya ƙunshi ambaton Sa da bauta masa, da sunkuyawa ga ɗaukakarSa, da ƙasƙantar da kai ga girmanSa"
+    },
+    "deep.5": {
+     "tr": "Son roƙon Allah da siffofinSa maɗaukaka masu nuni ga kamalarSa da ɗaukakarSa."
+    },
+    "deep.7": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "89": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Sai ya ce musu, tsira da amincin Allah su tabbata agare shi: «Shugaba Shi ne Allah» don haka Yana da cikakken shugabanci a kan halittarSa, kuma su bayinsa ne.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Shugaba Shi ne Allah",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "As-Samad: watau Ar-Rabb mai cikakke da As-Sayyid, mai girma, wanda ba wata siffar kamala da ta rage sai Ya siffantu da ita"
+    },
+    "meaning.2": {
+     "tr": "Ali ibn Abi Talha ya ce, daga Ibn Abbas: Shi ne As-Sayyid wanda Ya cika a shugabancinsa"
+    },
+    "easy.0": {
+     "tr": "As-Sayyid shi ne Allah, Yana da cikakken shugabanci a kan halittarSa, kuma su bayinsa ne.",
+     "basis": {
+      "tr": "Don haka Yana da cikakken shugabanci a kan halittarSa, kuma su bayinsa ne."
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Annabi, tsira da amincin Allah su tabbata agare shi, ya hana wuce gona da iri a yabon sa, domin kiyaye tauhidi.",
+     "basis": {
+      "tr": "Kiyaye tauhidi daga abin da ke ɓata shi na maganganu da ayyuka."
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma As-Sayyid wanda Ya cika a shugabancinsa shi ne As-Samad wanda ake nufa a buƙatu.",
+     "basis": {
+      "tr": "Shi ne As-Sayyid wanda Ya cika a shugabancinsa, kuma mai daraja wanda Ya cika a darajarsa"
+     }
+    },
+    "deep.1": {
+     "tr": "Hani daga wuce gona da iri a yabo, domin yana daga hanyoyin shiga na Shaiɗan."
+    },
+    "deep.2": {
+     "tr": "Kuma al-A'mash ya ce, daga Shaqiq, daga Abu Wa'il: As-Samad shi ne As-Sayyid wanda shugabancinsa ya kai ƙarshe"
+    },
+    "deep.3": {
+     "tr": "Kuma Shi ne wanda ake nufa zuwa gare Shi, wanda ake nema gare Shi a dukan buƙatu da masifu"
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "90": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Annabi, tsira da amincin Allah su tabbata agare shi, ya ba da labari cewa «Lallai Allah Mai tsarki ne», Al-Quddūs, wanda Ya tsarkaka daga rashi da aibobi kuma mai siffantuwa da kamalai",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lallai Allah Mai tsarki ne",
+       "source": "hadith:4316",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Kuma ba Ya karɓar ayyuka da maganganu da aƙidu sai abin da ya zama mai tsarki, kuma shi ne wanda aka yi shi tsantsa don Allah, mai dacewa da shiriyar Annabi, tsira da amincin Allah su tabbata agare shi"
+    },
+    "easy.0": {
+     "tr": "At-Tayyib Ya tsarkaka daga kowane rashi da aibi, mai siffantuwa da kamala.",
+     "basis": {
+      "tr": "«Lallai Allah Mai tsarki ne», Al-Quddūs, wanda Ya tsarkaka daga rashi da aibobi kuma mai siffantuwa da kamalai",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Lallai Allah Mai tsarki ne",
+        "source": "hadith:4316",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma «ba Ya karɓar aiki sai wanda ya zama abin tsarkakewa, kuma aka nufi fuskar Allah da shi», kuma mai dacewa da shiriyar annabinsa.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba Ya karɓar aiki sai wanda ya zama abin tsarkakewa, kuma aka nufi fuskar Allah da shi",
+       "source": "hadith:65107",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "Sai abin da ya zama mai tsarki, kuma shi ne wanda aka yi shi tsantsa don Allah, mai dacewa da shiriyar Annabi, tsira da amincin Allah su tabbata agare shi"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma daga mafi girman abin da ke tsarkake aiki: abinci ya zama halal.",
+     "basis": {
+      "tr": "Kuma daga mafi girman abin da ake samun tsarkin ayyuka ga mumini da shi: tsarkin abincinsa, da ya kasance daga halal"
+     }
+    },
+    "deep.1": {
+     "tr": "Kamalar Allah Maɗaukaki Mai girma a ZatinSa da siffofinSa da ayyukanSa da hukunce-hukuncensa."
+    },
+    "deep.2": {
+     "tr": "Daga abubuwan da ke hana amsa addu'a: cin haram."
+    },
+    "deep.3": {
+     "tr": "Umarni da tsantsar aiki don Allah Maɗaukaki Mai girma, da bin Annabi, tsira da amincin Allah su tabbata agare shi."
+    },
+    "deep.4": {
+     "tr": "Kuma nau'i na biyu: Allah Ya wadatar da bawansa da halalinSa daga haraminSa, da falalarSa daga waninSa."
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "91": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Waɗannan sunaye masu karamci daga sunayen da ke gaba da juna ne waɗanda bai kamata a yabi Allah da su ba sai kowanne tare da ɗayan domin cikakkiyar kamala tana daga haɗuwar siffofin biyu, don haka Shi ne Al-Qābid ga arziƙi da rayuka da ruhohi, kuma Al-Bāsit ga arziƙi da rahama da zukata"
+    },
+    "meaning.1": {
+     "tr": "Watau: lalle Allah Maɗaukaki Shi ne wanda Yake sauƙaƙa farashin kayayyaki kuma Yake daɗa musu tsada, kuma Shi ne wanda Yake ƙuntata arziƙi ga wanda Ya so kuma Yake yalwata shi ga wanda Ya so"
+    },
+    "easy.0": {
+     "tr": "Al-Qābid Al-Bāsit sunaye biyu ne da ake ambatonsu tare, domin kamala tana cikin haɗuwar siffofin biyu.",
+     "basis": {
+      "tr": "Waɗanda bai kamata a yabi Allah da su ba sai kowanne tare da ɗayan domin cikakkiyar kamala tana daga haɗuwar siffofin biyu"
+     }
+    },
+    "easy.1": {
+     "tr": "To Allah Yana ƙuntata arziƙi ga wanda Ya so kuma Yana yalwata shi ga wanda Ya so, da hikimarSa.",
+     "basis": {
+      "tr": "Kuma Shi ne wanda Yake ƙuntata arziƙi ga wanda Ya so kuma Yake yalwata shi ga wanda Ya so"
+     }
+    },
+    "easy.2": {
+     "tr": "Idan Ya yalwata maka, to ka gode masa da harshenka da zuciyarka da aikinka, kuma idan Ya ƙuntata, to ka sani cewa Yana da hikima a cikin hakan.",
+     "basis": {
+      "tr": "To wajibi ne ga bawa ya yarda da hikimar Allah, kamar yadda wajibi ne ya yarda da falalarSa kuma ya gode masa da harshensa da zuciyarsa da gaɓoɓinsa."
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma waɗannan al'amura gaba ɗayansu suna bin adalcinSa da hikimarSa da yabonSa"
+    },
+    "deep.2": {
+     "tr": "Kuma wannan yana wajabta wa bawa tsayuwa a kan tauhidin Allah, da dogara ga Ubangijinsa wajen samun abin da yake so, kuma ya yi ƙoƙari wajen aikata sababai masu amfani domin su ne wurin hikimar Allah"
+    },
+    "deep.3": {
+     "tr": "Al-Bāsit da Ar-Razzāq daga sunayen Allah Maɗaukaki ne, kuma ana siffanta Allah da damƙewa da shimfiɗawa."
+    },
+    "deep.5": {
+     "tr": "«Allah Shi ne ke damƙewa, kuma yana shimfiɗawa» watau: Yana yalwata arziƙi ga wanda Ya so kuma Yana riƙe shi daga wanda Ya so, don haka aiwatarwa duka a hannayenSa yake kuma tushen al'amura yana komawa gare Shi, don haka riƙewa ba ya shimfiɗa arziƙi, kuma ciyarwa ba ta damƙe shi",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah Shi ne ke damƙewa, kuma yana shimfiɗawa",
+       "source": "quran:2:245",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.6": {
+     "tr": "Don haka mai ciyarwa a hanyar Allah ba ya tsoron talauci, domin riƙewa ba ya yalwata arziƙi, kuma ciyarwa ba ta ƙuntata shi.",
+     "basis": {
+      "tr": "Riƙewa ba ya shimfiɗa arziƙi, kuma ciyarwa ba ta damƙe shi, kuma tare da haka ciyarwa ba ta ɓace ga masu ita ba"
+     }
+    },
+    "deep.7": {
+     "tr": "Kuma bawa ya ɗauki sababai masu amfani, kuma ya dogara ga Ubangijinsa a cikin arzikinsa.",
+     "basis": {
+      "tr": "Da dogara ga Ubangijinsa wajen samun abin da yake so, kuma ya yi ƙoƙari wajen aikata sababai masu amfani domin su ne wurin hikimar Allah"
+     }
+    },
+    "deep.8": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "92": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Muqaddim da Al-Muʾakhkhir daga sunayenSa mafi kyau ne guda biyu masu gaba da juna waɗanda ba a kiran ɗaya shi kaɗai ga Allah sai tare da ɗayan domin kamala tana daga haɗuwarsu, don haka Shi Maɗaukaki Al-Muqaddim ne ga wanda Ya so kuma Al-Muʾakhkhir ne ga wanda Ya so da hikimarSa"
+    },
+    "meaning.1": {
+     "tr": "«kaine Mai gabatarwa kuma Kaine Mai jinkirtarwa» Kana gabatar da wanda Ka so daga halittarKa zuwa rahamarKa da datarwarKa ga abin da Ka yarda da shi, kuma Kai Kana jinkirtar da wanda Ka so daga hakan da barin sa da Ka yi ba tare da taimako ba, don haka babu mai gabatar da abin da Ka jinkirtar, kuma babu mai jinkirtarwa ga abin da Ka gabatar na al'amura",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "kaine Mai gabatarwa kuma Kaine Mai jinkirtarwa",
+       "source": "hadith:5483",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Muqaddim Al-Muʾakhkhir sunaye biyu ne da ake ambatonsu tare: Allah Yana gabatar da wanda Ya so kuma Yana jinkirtar da wanda Ya so da hikimarSa.",
+     "basis": {
+      "tr": "To Shi Maɗaukaki Al-Muqaddim ne ga wanda Ya so kuma Al-Muʾakhkhir ne ga wanda Ya so da hikimarSa"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma daga gabatarwa akwai abin da ke cikin halitta, kamar gabatar da sababai a kan sakamakonsu.",
+     "basis": {
+      "tr": "Kuma wannan gabatarwa tana kasancewa ta halitta (kawni), kamar gabatar da wasu halittu a kan wasu da jinkirtar da wasu a kan wasu, da kamar gabatar da sababai a kan abubuwan da suke haifarwa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma daga cikinsa akwai abin da ke cikin addini, kamar fifita annabawa, da gabatar da wasu bayi a cikin ilimi da imani da aiki.",
+     "basis": {
+      "tr": "Kuma yana kasancewa na shari'a kamar yadda Ya fifita annabawa a kan halitta, kuma Ya fifita wasunsu a kan wasu, kuma Ya fifita wasu daga bayinsa a kan wasu, kuma Ya gabatar da su a cikin ilimi, da imani, da aiki, da halaye"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma dukan wannan yana bin hikimarSa"
+    },
+    "deep.2": {
+     "tr": "Neman gafara bayan biyayya yana nuna cewa bawa ya dace ya dogara ga Allah ba ga aikinsa ba, don haka kada ya ruɗu da abin da ya aikata."
+    },
+    "deep.3": {
+     "tr": "Allah, tsarki ya tabbata a gare Shi, Yana ɗaukaka wanda Ya so kuma Yana ƙasƙantar da wanda Ya so, «Bã a tambayar Sa ga abin da Yake aikatãwa».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bã a tambayar Sa ga abin da Yake aikatãwa",
+       "source": "quran:21:23",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Allah Maɗaukaki Ya fi sanin mutum fiye da kansa, don haka wajibi ne a kansa ya miƙa al'amarinsa ga Allah; domin yana iya yin kuskure alhali bai sani ba."
+    },
+    "deep.5": {
+     "tr": "Idan wani alheri ya jinkirta maka, to ka roƙi Allah, kuma ka miƙa al'amarinka gare Shi, domin Shi Ya fi sanin ka fiye da kanka.",
+     "basis": {
+      "tr": "Allah Maɗaukaki Ya fi sanin mutum fiye da kansa, don haka wajibi ne a kansa ya miƙa al'amarinsa ga Allah"
+     }
+    },
+    "deep.7": {
+     "tr": "Son kusantar Allah da wannan addu'a tsakanin tashahhud da taslim."
+    },
+    "deep.8": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "93": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "To Shi ne Al-Muʿtī, Al-Māniʿ: «ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana», don haka ana neman dukan maslahohi da amfani daga gare Shi, kuma ana sha'awar su a wurinsa, kuma Shi ne wanda Yake ba da su ga wanda Ya so kuma Yake hana su ga wanda Ya so da hikimarSa da rahamarSa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Al-Muʿtī Al-Māniʿ waɗannan daga sunayen da ke gaba da juna ne waɗanda bai kamata a yabi Allah da su ba sai kowanne tare da ɗayan domin cikakkiyar kamala tana daga haɗuwar siffofin biyu"
+    },
+    "meaning.2": {
+     "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
+    },
+    "easy.0": {
+     "tr": "Al-Muʿtī «ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "«ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana",
+        "source": "hadith:65102",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Don haka ana neman dukan amfani daga gare Shi, kuma ana sha'awar su a wurinsa.",
+     "basis": {
+      "tr": "Don haka ana neman dukan maslahohi da amfani daga gare Shi, kuma ana sha'awar su a wurinsa"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Yana ba wanda Ya so kuma Yana hana wanda Ya so da hikimarSa da rahamarSa.",
+     "basis": {
+      "tr": "Kuma Shi ne wanda Yake ba da su ga wanda Ya so kuma Yake hana su ga wanda Ya so da hikimarSa da rahamarSa"
+     }
+    },
+    "deep.0": {
+     "tr": "Kuma Shi Maɗaukaki Al-Māniʿ ne, Al-Muʿtī, don haka «ba mai bayar da abin da Ka hana», kuma «ba mai hana abin da Ka bayar»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba mai bayar da abin da Ka hana",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "ba mai hana abin da Ka bayar",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "deep.1": {
+     "tr": "Kuma as-Sa'di yana ambaton cewa Al-Muʿtī da Al-Māniʿ daga sunayen da ke gaba da juna ne, kuma kamala tana cikin haɗuwarsu.",
+     "basis": {
+      "tr": "Al-Muʿtī Al-Māniʿ waɗannan daga sunayen da ke gaba da juna ne waɗanda bai kamata a yabi Allah da su ba sai kowanne tare da ɗayan domin cikakkiyar kamala tana daga haɗuwar siffofin biyu"
+     }
+    },
+    "deep.2": {
+     "tr": "To wajibi ne ga bawa ya yarda da hikimar Allah, kamar yadda wajibi ne ya yarda da falalarSa kuma ya gode masa da harshensa da zuciyarsa da gaɓoɓinsa."
+    },
+    "deep.3": {
+     "tr": "«Lalle ne, Kai, Kai ne Mai yawan kyauta» watau: mai yalwar baiwa da kyaututtuka, mai yawan kyautatawa wanda karimcinKa ya game dukan halittu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lalle ne, Kai, Kai ne Mai yawan kyauta",
+       "source": "quran:3:8",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar wadatarsa da karamcinsa akwai cewa Yana umartar bayinsa da su roƙe Shi, kuma Yana yi musu alkawarin amsa addu'o'insu, da biya musu dukan bukatunsu, kuma Yana ba su daga falalarSa abin da suka roƙa da abin da ba su roƙa ba."
+    },
+    "deep.5": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "94": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
+    },
+    "meaning.1": {
+     "tr": "To Shi ne mai ba da ni'ima mai kyau, mai dawwamar kyautatawa, kuma mai yalwar baiwa"
+    },
+    "meaning.2": {
+     "tr": "SiffarSa ita ce kyautatawa (al-birr), kuma tasirin wannan siffa su ne dukan ni'imomi bayyanannu da ɓoyayyu"
+    },
+    "easy.0": {
+     "tr": "Al-Mannān mai dawwamar kyautatawa ne, mai yawan bayarwa.",
+     "basis": {
+      "tr": "To Shi ne mai ba da ni'ima mai kyau, mai dawwamar kyautatawa, kuma mai yalwar baiwa"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma kowace ni'ima a wurin bayi tana daga falalarSa, kuma babu wanda zai wadata daga kyautatawarSa.",
+     "basis": {
+      "tr": "Don haka ba wata halitta da ke wadatar da kanta daga kyautatawarSa da albarkarSa ko da kiftawar ido"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Ibn Uthaimin ya ƙidaya shi daga sunayen da suka tabbata da sunna.",
+     "basis": {
+      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
+     }
+    },
+    "deep.0": {
+     "tr": "Kuma daga mafi girman abin da Ya yi musu karimci da shi akwai sanar da su KanSa da sunayenSa mafi kyau da siffofinSa maɗaukaka"
+    },
+    "deep.1": {
+     "tr": "Kuma wannan rahama ta musamman da annabawa da mabiyansu ke nema, tana ƙunshe da datarwa zuwa ga imani da ilimi da aiki da kyautatuwar dukan halaye"
+    },
+    "deep.2": {
+     "tr": "Kuma Yana ba su daga falalarSa abin da suka roƙa da abin da ba su roƙa ba"
+    },
+    "deep.3": {
+     "tr": "To abin da ke ga bayi «na ni'ima, to, daga Allah ne», kuma babu mai kawar da sharruka sai Shi, don haka Ya cancanta su yabe Shi a dukan lokuta",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "na ni'ima, to, daga Allah ne",
+       "source": "quran:16:53",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "95": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«shi xaya ne» watau: Allah ɗaya ne, ba Shi da abokin tarayya, «yana son kaxaitawa» yana nufin: Yana fifita shi a cikin ayyuka da yawa na ɗa'a",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "shi xaya ne",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "yana son kaxaitawa",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
+    },
+    "easy.0": {
+     "tr": "Al-Witr shi ne Ɗaya wanda ba Shi da abokin tarayya.",
+     "basis": {
+      "tr": "Watau: Allah ɗaya ne, ba Shi da abokin tarayya"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma «yana son kaxaitawa» a cikin ayyuka da yawa da ɗa'o'i.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "yana son kaxaitawa",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "«yana son kaxaitawa» yana nufin: Yana fifita shi a cikin ayyuka da yawa na ɗa'a",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "yana son kaxaitawa",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Allah Yana da sunaye da yawa baicin casa'in da tara, kuma hadisin ba ya musun abin da ya fi su.",
+     "basis": {
+      "tr": "Kuma a cikin wannan hadisi akwai tabbatar da waɗannan sunaye, kuma babu a cikinsa musun abin da ba su ba na ƙari a kansu"
+     }
+    },
+    "deep.1": {
+     "tr": "Kuma abin da ake nufi da haddace shi ne karantawa daga zuciya, kuma an ce: ma'anarsa shi ne imani da su, da aiki da su, da biyayya a ma'anar kowane suna daga cikinsu, da roƙon Allah Maɗaukaki da su"
+    },
+    "deep.2": {
+     "tr": "Don haka wajibi ne ga bayi su kaɗaita Shi, a cikin aƙida, da magana, da aiki, ta hanyar yarda da cikakkiyar kamalarSa, da kaɗaitakarSa da wahdaniyya, kuma su kaɗaita Shi da nau'o'in bauta"
+    },
+    "deep.3": {
+     "tr": "Witr shi ne lamba marar ma'aurata, abin da aka fifita a cikin ayyuka da ɗa'o'i da yawa."
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "96": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Watau: lalle daga sunayen Allah Maɗaukaki akwai Al-Hayiyy, As-Sittīr, don haka Shi, tsarki ya tabbata a gare Shi, «yana son Kunya da Suturtawa»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "yana son Kunya da Suturtawa",
+       "source": "hadith:8292",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Kuma Shi ne Al-Hayiyy, As-Sittīr: Yana son masu kunya da suturtawa, «wanda ya suturta wani musulmi Allah Zai suturta shi a duniya da lahira»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "wanda ya suturta wani musulmi Allah Zai suturta shi a duniya da lahira",
+       "source": "hadith:4801",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "As-Sittīr Yana suturta bayinsa kuma Yana son suturtawa.",
+     "basis": {
+      "tr": "Sai Ya suturta shi da sababan suturtawa da Yake zubo masa, kuma Yana yafe masa, kuma Yana gafarta masa"
+     }
+    },
+    "easy.1": {
+     "tr": "«wanda ya suturta wani musulmi Allah Zai suturta shi a duniya da lahira».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "wanda ya suturta wani musulmi Allah Zai suturta shi a duniya da lahira",
+       "source": "hadith:4801",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "«wanda ya suturta wani musulmi Allah Zai suturta shi a duniya da lahira»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "wanda ya suturta wani musulmi Allah Zai suturta shi a duniya da lahira",
+        "source": "hadith:4801",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Idan musulmi ya yi kuskure, ya tuba zuwa ga Allah a tsakaninsa da Shi, kuma kada ya kunyata kansa.",
+     "basis": {
+      "tr": "Saboda haka Yana ƙin bawansa ya yaɗa saɓo idan ya aikata shi, a'a, ya tuba zuwa gare Shi a tsakaninsa da Shi kuma kada ya bayyana shi ga mutane"
+     }
+    },
+    "deep.1": {
+     "tr": "Don haka bai kamata musulmi ya bayyana tsiraicinsa a gaban mutane idan ya yi wanka ba, a'a, wajibi ne a kansa ya suturta kansa"
+    },
+    "deep.2": {
+     "tr": "Kuma lalle daga cikin mutanen da Ya fi ƙi akwai wanda ya kwana yana saɓo, alhali Allah Yana suturta shi, «ya wayi gari yana tona asirin da Allah Ya rufa masa»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ya wayi gari yana tona asirin da Allah Ya rufa masa",
+       "source": "hadith:3756",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Al-Hayiyy da As-Sittīr daga sunaye mafi kyau ne."
+    },
+    "deep.4": {
+     "tr": "Wannan shi ne abin da muka zaɓa ta hanyar bincike: sunaye tamanin da ɗaya a littafin Allah Maɗaukaki, da sunaye goma sha takwas a sunnar Manzon Allah, tsira da amincin Allah su tabbata agare shi"
+    },
+    "deep.5": {
+     "tr": "Kuma As-Sittīr ba ya cikin jerin Ibn Uthaimin wanda ya ƙidaya, kuma ya tabbata da hadisi ingantacce.",
+     "basis": {
+      "tr": "Wannan shi ne abin da muka zaɓa ta hanyar bincike: sunaye tamanin da ɗaya a littafin Allah Maɗaukaki, da sunaye goma sha takwas a sunnar Manzon Allah, tsira da amincin Allah su tabbata agare shi"
+     }
+    },
+    "deep.6": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "97": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Kuma ko da yake muna da shakku a shigar da (Al-Hafiyy), domin ya zo ne ƙaƙƙade a maganar Maɗaukaki game da Ibrahim: «Lalle Shi Ya kasance Mai girmamãwa gare ni»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lalle Shi Ya kasance Mai girmamãwa gare ni",
+       "source": "quran:19:47",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«Lalle Shi Ya kasance Mai girmamãwa gare ni» watau: mai jin ƙai, mai tausayi ga halina, mai kulawa da ni",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lalle Shi Ya kasance Mai girmamãwa gare ni",
+       "source": "quran:19:47",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Hafiyy shi ne Mai jin ƙai, Mai tausayi ga bawansa, Mai kulawa da shi.",
+     "basis": {
+      "tr": "Watau: mai jin ƙai, mai tausayi ga halina, mai kulawa da ni"
+     }
+    },
+    "easy.1": {
+     "tr": "Ibrahim, aminci ya tabbata agare shi, ya faɗe ta yana yi wa mahaifinsa alkawari cewa zai roƙi Allah Ya ba shi shiriya da gafara.",
+     "basis": {
+      "tr": "Watau: ba zan daina roƙon Allah gare ka da shiriya da gafara ba, Ya shiryar da kai zuwa ga Musulunci wanda ake samun gafara da shi"
+     }
+    },
+    "easy.2": {
+     "tr": "Kuma Ibn Uthaimin ya ƙidaye shi cikin sunaye tare da shakku, domin ya zo ƙaƙƙade a wannan aya.",
+     "basis": {
+      "tr": "Kuma ko da yake muna da shakku a shigar da (Al-Hafiyy), domin ya zo ne ƙaƙƙade kawai"
+     }
+    },
+    "deep.1": {
+     "tr": "Sai Al-Khalīl ya amsa masa amsar bayin Ar-Rahmān a lokacin da jahilai ke yi musu magana, bai zage shi ba, a'a, ya yi haƙuri, kuma bai yi wa mahaifinsa abin da yake ƙi ba"
+    },
+    "deep.2": {
+     "tr": "Kuma Allah Ya umarce mu da bin addinin Ibrahim, to daga bin addininsa akwai bin hanyarsa a kiran zuwa ga Allah, ta hanyar ilimi da hikima da taushi da sauƙi"
+    },
+    "deep.3": {
+     "tr": "Don haka daga tasirin wannan suna akwai mumini ya mayar da cutar mutane da haƙuri da afuwa, a'a, da kyautatawa a magana da aiki.",
+     "basis": {
+      "tr": "Da haƙuri a kan abin da ke samun mai kira na cutar halitta da magana da aiki, da mayar da hakan da gafartawa da afuwa, a'a, da kyautatawa ta magana da ta aiki"
+     }
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "98": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "To daga sunayenSa Maɗaukaki akwai Al-Muhsin, watau mai yin falala, mai yin ni'ima, mai jin ƙai, mai tausayi, don haka Shi, tsarki ya tabbata a gare Shi, Yana son yin falala da ni'ima da rahama da tausayi a kowane abu"
+    },
+    "meaning.1": {
+     "tr": "Haka nan (Al-Muhsin) domin ba mu sami masu ruwayarsa a cikin at-Tabarani ba, kuma Shaikhul Islam ya ambace shi daga sunaye"
+    },
+    "easy.0": {
+     "tr": "Al-Muhsin shi ne mai yin falala, mai yin ni'ima ga halittarSa, Mai jin ƙai gare su.",
+     "basis": {
+      "tr": "To daga sunayenSa Maɗaukaki akwai Al-Muhsin, watau mai yin falala, mai yin ni'ima, mai jin ƙai, mai tausayi"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma Yana son, tsarki ya tabbata a gare Shi, kyautatawa a kowane abu, har ma a yanka dabba: ta hanyar sauƙaƙa wa abin yankan da kaifafa wuƙa.",
+     "basis": {
+      "tr": "Haka nan idan kun yanka dabbobi wajibi ne a kanku ku kyautata yankansu ta hanyar sauƙaƙa wa abin yankan da kaifafa wuƙa"
+     }
+    },
+    "easy.2": {
+     "tr": "Don haka musulmi ya kyautata wa mutane, ya tausasa musu, kuma ya inganta aikinsa.",
+     "basis": {
+      "tr": "Ya dace a kyautata wa dukan halitta kuma a tausasa musu kuma a ji tausayinsu."
+     }
+    },
+    "deep.1": {
+     "tr": "Al-Muhsin daga sunaye mafi kyau ne."
+    },
+    "deep.2": {
+     "tr": "Wajibi ne a inganta a dukan ayyuka, amma kowanne gwargwadon yadda yake."
+    },
+    "deep.3": {
+     "tr": "Ya dace a kyautata wa dukan halitta kuma a tausasa musu kuma a ji tausayinsu."
+    },
+    "deep.4": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  },
+  "99": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "To Shi ne Al-Muʿtī, Al-Māniʿ: «ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana», don haka ana neman dukan maslahohi da amfani daga gare Shi, kuma ana sha'awar su a wurinsa, kuma Shi ne wanda Yake ba da su ga wanda Ya so kuma Yake hana su ga wanda Ya so da hikimarSa da rahamarSa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Kuma Shi Maɗaukaki Al-Māniʿ ne, Al-Muʿtī, don haka «ba mai bayar da abin da Ka hana», kuma «ba mai hana abin da Ka bayar»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba mai bayar da abin da Ka hana",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "ba mai hana abin da Ka bayar",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "Maɗaukaki Yana ba da labari cewa abin da Ya so ya kasance, kuma abin da bai so ba bai kasance ba, kuma cewa: «ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba mai hana abin da Ka bayar, ba mai bayar da abin da Ka hana",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Māniʿ Yana hana wanda Ya so da hikimarSa da rahamarSa, kamar yadda Yake ba wanda Ya so.",
+     "basis": {
+      "tr": "Kuma Shi ne wanda Yake ba da su ga wanda Ya so kuma Yake hana su ga wanda Ya so da hikimarSa da rahamarSa"
+     }
+    },
+    "easy.1": {
+     "tr": "Kuma abin da Allah Ya hana, babu wanda zai iya bayar da shi.",
+     "basis": {
+      "tr": "Don haka «ba mai bayar da abin da Ka hana», kuma «ba mai hana abin da Ka bayar»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "ba mai bayar da abin da Ka hana",
+        "source": "hadith:65102",
+        "translator": "HadeethEnc"
+       },
+       {
+        "kind": "human",
+        "text": "ba mai hana abin da Ka bayar",
+        "source": "hadith:65102",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Sai zuciya ta rataya ga Allah Shi kaɗai, don haka ba a roƙon kowa, ba a fata ga kowa, ba a tsoron kowa sai Shi.",
+     "basis": {
+      "tr": "Kuma wannan yana wajabta rataya ga Allah Maɗaukaki, da bukatar Sa ta kowace fuska, kuma kada a roƙi kowa sai Shi, kuma kada a ji tsoro kuma a yi fata sai ga Shi"
+     }
+    },
+    "deep.0": {
+     "tr": "Sa'an nan Ya ambaci kaɗaitakarSa Maɗaukaki da tsarawa da bayarwa da hanawa"
+    },
+    "deep.1": {
+     "tr": "Kuma as-Sa'di yana ambaton cewa Al-Muʿtī da Al-Māniʿ daga sunayen da ke gaba da juna ne, kuma kamala tana cikin haɗuwarsu.",
+     "basis": {
+      "tr": "Al-Muʿtī Al-Māniʿ waɗannan daga sunayen da ke gaba da juna ne waɗanda bai kamata a yabi Allah da su ba sai kowanne tare da ɗayan domin cikakkiyar kamala tana daga haɗuwar siffofin biyu"
+     }
+    },
+    "deep.2": {
+     "tr": "Kuma waɗannan al'amura gaba ɗayansu suna bin adalcinSa da hikimarSa da yabonSa, domin Yana da hikima a ƙasƙantar da wanda Ya ƙasƙantar, da wulaƙanta shi, da hana shi, kuma babu hujja ga kowa a kan Allah, kamar yadda Yake da falala ta ɓoye ga wanda Ya ɗaukaka kuma Ya ba shi kuma Ya shimfiɗa masa alheri."
+    },
+    "deep.3": {
+     "tr": "«ba mai bayar da abin da Ka hana» watau: babu mai bayarwa ga wanda Ka yi nufin hana masa bayarwa da hikimarKa da adalcinKa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ba mai bayar da abin da Ka hana",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Kuma abin da Allah Ya ƙaddara na bayarwa ko hanawa babu mai mayar da shi"
+    },
+    "deep.5": {
+     "tr": "To wajibi ne ga bawa ya yarda da hikimar Allah, kamar yadda wajibi ne ya yarda da falalarSa kuma ya gode masa da harshensa da zuciyarsa da gaɓoɓinsa."
+    },
+    "deep.6": {
+     "tr": "Kuma wannan yana wajabta wa bawa tsayuwa a kan tauhidin Allah, da dogara ga Ubangijinsa wajen samun abin da yake so, kuma ya yi ƙoƙari wajen aikata sababai masu amfani domin su ne wurin hikimar Allah"
+    },
+    "deep.7": {
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
