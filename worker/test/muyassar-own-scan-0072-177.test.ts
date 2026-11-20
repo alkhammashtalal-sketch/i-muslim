@@ -19,6 +19,9 @@ const AYAT: Record<string, string> = {
   '5:4': 'نون هاء',
   '5:5': 'حاء خاء ذال رام شين ثاء',
   '5:6': 'تاء راء مين نيم جيم همز',
+  '6:1': 'سين نِعْمَتَ عين فاء قاف كاف لام ميم',
+  '6:10': 'باء عِبَادِ جيم دال هاء راء زاي',
+  '6:20': 'طاء أَن لَّا تاء ثاء خاء ذال',
 }
 const q = { ayahText: (ref: string) => AYAT[ref] }
 const run = (ar: string, id: string, extra: Record<string, unknown> = {}) => ownAyahRuns({ id, ar, text: 'Text.', ...extra }, q) as { words: string[]; refs: string[] }[]
@@ -49,6 +52,12 @@ describe('decision 177: the explained ayah and the four on each side', () => {
       expect(found).toHaveLength(1)
       expect(found[0].words).toHaveLength(6)
     }
+  })
+
+  it("the checker's folds reach the run: the open taa (decision 99), the dropped final «ي» (77), «ألا» for «أن لا» (107)", () => {
+    expect(run('قال نعمة عين فاء قاف كاف لام ثم', 'quran:6:1')[0].words).toHaveLength(6)
+    expect(run('قال عبادي جيم دال هاء راء زاي ثم', 'quran:6:10')[0].words).toHaveLength(6)
+    expect(run('قال طاء ألا تاء ثاء خاء ذال ثم', 'quran:6:20')[0].words).toHaveLength(6)
   })
 
   it('five words are no run; seven are one', () => {
@@ -82,16 +91,56 @@ describe('decision 177: the explained ayah and the four on each side', () => {
     expect(run('قال غين فاء قاف كاف لام ميم ثم', 'quran:5:1', { partialQuotes: [{ ref: '5:3', ar: 'غين فاء قاف كاف لام ميم' }] })).toEqual([])
   })
 
-  it('a full stop cuts a run (53:29 «… إلا الحياة الدنيا. ذلك …»), a comma does not', () => {
-    expect(run('قال غين فاء قاف كاف لام. ميم ثم', 'quran:5:1')).toEqual([])
+  it('a full stop inside one ayah does not cut a run (decisions 101, 106: 39:9, 2:214, 2:261); a comma never does', () => {
+    // 5:3 «غين فاء قاف كاف لام ميم»: the stop falls between two words of one ayah, so the six words are one run
+    const across = run('قال غين فاء قاف كاف لام. ميم ثم', 'quran:5:1')
+    expect(across).toHaveLength(1)
+    expect(across[0].words.join(' ')).toBe('غين فاء قاف كاف لام ميم')
+    // two words, a question mark, four words (39:9: neither side reaches six)
+    expect(run('قال غين فاء؟ قاف كاف لام ميم ثم', 'quran:5:1')[0].words).toHaveLength(6)
     expect(run('قال غين فاء قاف كاف لام، ميم ثم', 'quran:5:1')).toHaveLength(1)
   })
 
-  it('a run that crosses two ayat is read as one, and a break (a blessing) cuts it', () => {
+  it('a full stop at an ayah end cuts the run (53:29 «… إلا الحياة الدنيا. ذلك الذي …», «ذلك» of 53:30)', () => {
+    // 5:5 ends «… شين ثاء» and 5:6 begins «تاء راء»: five words of 5:5, a stop, the next ayah's first word, then the Muyassar's own
+    expect(run('قال خاء ذال رام شين ثاء. تاء قال', 'quran:5:5')).toEqual([])
+    // with no stop the same words are one run across the two ayat
+    expect(run('قال خاء ذال رام شين ثاء تاء قال', 'quran:5:5')[0].words).toHaveLength(6)
+    // six words on one side of the stop stay a run of their own, and the stop is not crossed
+    const left = run('قال حاء خاء ذال رام شين ثاء. تاء راء قال', 'quran:5:5')
+    expect(left).toHaveLength(1)
+    expect(left[0].words.join(' ')).toBe('حاء خاء ذال رام شين ثاء')
+  })
+
+  it('decision 101: an interjection between two dashes does not cut a run', () => {
+    const found = run('قال غين فاء قاف -أيها الرسول- كاف لام ميم ثم', 'quran:5:1')
+    expect(found).toHaveLength(1)
+    expect(found[0].words.join(' ')).toBe('غين فاء قاف كاف لام ميم')
+    // declared, it is quiet
+    expect(run('قال غين فاء قاف -أيها الرسول- كاف لام ميم ثم', 'quran:5:1', { partialQuotes: [{ ref: '5:3', ar: 'غين فاء قاف' }, { ref: '5:3', ar: 'كاف لام ميم' }] })).toEqual([])
+  })
+
+  it('decision 173 (b): a sixth-place particle followed by the ayah\'s own next word (declared) is not dropped', () => {
+    // «باء … راء وقد» is uncovered, and «وقد» hangs on the ayah's «زاي», which the row quotes: the six words stand
+    const found = run('قال باء جيم دال هاء راء وقد زاي ثم', 'quran:1:1', { partialQuotes: [{ ref: '1:1', ar: 'زاي' }] })
+    expect(found).toHaveLength(1)
+    expect(found[0].words.join(' ')).toBe('باء جيم دال هاء راء وقد')
+  })
+
+  it('a run that crosses two ayat is read as one', () => {
     expect(wordingRuns('هاء وقد زاي ثم', 1, [], 6)).toEqual([])
     const crossing = run('قال نون هاء حاء خاء ذال رام', 'quran:5:4')
     expect(crossing[0].words.join(' ')).toBe('نون هاء حاء خاء ذال رام')
-    expect(run('قال نون هاء صلى الله عليه وسلم حاء خاء ذال رام', 'quran:5:4')).toEqual([])
+  })
+
+  it('decision 115: a formula of blessing or glorifying between the ayah\'s words does not cut the run (5:75 «… مريم عليه السلام إلا رسول»)', () => {
+    for (const f of ['عليه السلام', 'صلى الله عليه وسلم', 'عز وجل']) {
+      const found = run(`قال نون هاء ${f} حاء خاء ذال رام`, 'quran:5:4')
+      expect(found).toHaveLength(1)
+      expect(found[0].words.join(' ')).toBe('نون هاء حاء خاء ذال رام')
+    }
+    // the formula still is no ayah word: five words around it are no run
+    expect(run('قال نون هاء عليه السلام حاء خاء ثم', 'quran:5:4')).toEqual([])
   })
 
   it('declaredSpans reads the braces of the Muyassar and the marked spans only when the row names a partial quote by its ref', () => {

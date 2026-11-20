@@ -41,7 +41,7 @@ export function windowEdits(run, seq) {
 }
 /** Review 31 (decision 101): the Muyassar's interjection between two dashes («لن نؤمن لك -يا موسى- حتى نرى الله جهرة», 7:155
  *  against 2:55) does not cut a run: the text is read a second time without it. */
-const withoutInterjections = (ar) => String(ar ?? '').replace(/-\s*[^-\n]{1,40}?\s*-/g, ' ')
+export const withoutInterjections = (ar) => String(ar ?? '').replace(/-\s*[^-\n]{1,40}?\s*-/g, ' ')
 
 /** The Quran's 6-word keys: Map key → Set of "s:a" where the key starts (a key runs on across the ayat of a sura). rows: [{ sura, aya, text }]. */
 export function quranRunIndex(rows, n = MIN_QURAN_RUN) {
