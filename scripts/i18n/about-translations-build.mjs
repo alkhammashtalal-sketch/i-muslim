@@ -25,6 +25,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { audit } from '../audit/lang-barrier.mjs'
+import { meaningExcluded } from '../index/meaning-exclusions.mjs'
 
 export const ROOT = path.resolve(import.meta.dirname, '../..')
 export const OUT_DIR = path.join(ROOT, 'web/src/i18n/about-tr')
@@ -106,12 +107,12 @@ function translators() {
 }
 
 /** Non-empty `field`s in data/raw/<dir>/<n>.json (QuranEnc's files), as the audit counts them; null without the files. */
-function countRaw(dir, field) {
+function countRaw(dir, field, skip = () => false) {
   const d = path.join(RAW, dir)
   if (!fs.existsSync(d)) return null
   let n = 0
   for (const f of fs.readdirSync(d).filter((x) => /^\d{1,3}\.json$/.test(x)))
-    for (const a of readJson(path.join(d, f)).result ?? []) if (typeof a[field] === 'string' && a[field].trim() && a[field] !== 'None') n++
+    for (const a of readJson(path.join(d, f)).result ?? []) if (typeof a[field] === 'string' && a[field].trim() && a[field] !== 'None' && !skip(a)) n++
   return n
 }
 
@@ -150,7 +151,8 @@ export async function build(auditResult) {
     else if (code === 'en') tafsir = { source: 'ibn-kathir-en', ayat: AYAT }
     else if (l.mukhtasar) tafsir = { source: 'mukhtasar', key: l.mukhtasar, ayat: Math.min(AYAT, countRaw(`quranenc-mokhtasar/${l.mukhtasar}`, 'translation') ?? AYAT) }
     else if (meaning.source === 'quranenc') {
-      const n = countRaw(`quranenc/${meaning.key}`, 'footnotes') ?? 0
+      // the footnotes go with a meaning shared/meaning-exclusions.json hides (decisions-1.3 #202 (ب)), as the audit counts them
+      const n = countRaw(`quranenc/${meaning.key}`, 'footnotes', (a) => meaningExcluded({ lang: code, sura: Number(a.sura), aya: Number(a.aya), source_key: meaning.key })) ?? 0
       if (n) tafsir = { source: 'footnotes', ayat: Math.min(AYAT, n) }
     }
     // al-Saʿdi in the language, in the same place (web/src/quran/tafsir-place.ts)

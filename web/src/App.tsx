@@ -31,7 +31,8 @@ import { launchWelcome, markWelcomeSeen, WELCOME_EVENT } from './v2/welcome/seen
 import { followPhoneTextSize } from './text-size'
 import { LangPicker } from './v2/lang/LangPicker'
 import { activateWorld, applyRoot, worldDigitsOn } from './anylang/overlay'
-import { dropOthers, fetchParts, progressOf } from './anylang/ui-pack'
+import { dropOthers, progressOf } from './anylang/ui-pack'
+import { fetchWorld } from './anylang/pack-client'
 import { isWorldLang, LISTED_WORLD, supportOf, worldLang } from '../../shared/world-langs'
 import { IcGlobeSmall } from './v2/lang/icons'
 import { isServed, shortNativeName, uiLangFor } from './v2/lang/served'
@@ -168,12 +169,14 @@ export default function App() {
       live = false
     }
   }, [lang])
-  // Its interface from the Worker, part by part, after the first screen (never waited for); each part drawn as it comes.
+  // Its pack from the Worker first (anylang/pack-client.ts, add-on 0072-add210 §1: the interface and the short content in
+  // one download, no model call), then only the interface parts it lacks, part by part; after the first screen (never
+  // waited for), each drawn as it comes.
   useEffect(() => {
     if (!world) return
     let live = true
     dropOthers(world, LISTED_WORLD.map((l) => l.code))
-    void fetchParts(world, () => !live, { onPart: () => live && setPackGen(packGeneration()) })
+    void fetchWorld(world, () => !live, { onDraw: () => live && setPackGen(packGeneration()) })
     return () => {
       live = false
     }

@@ -9,7 +9,7 @@
  },
  "tafsir": {
   "source": "footnotes",
-  "ayat": 1076
+  "ayat": 1074
  },
  "saadi": null,
  "hadith": {
@@ -18,12 +18,12 @@
   "version": null
  },
  "wbw": null,
- "muyassarMt": 2671,
+ "muyassarMt": 2703,
  "audit": {
   "meaning": {
-   "human": 6236,
+   "human": 6228,
    "machine": 0,
-   "englishOnly": 0,
+   "englishOnly": 8,
    "arabicOnly": 0,
    "absent": 0
   },
@@ -35,9 +35,9 @@
    "absent": 6236
   },
   "tafsir": {
-   "human": 1076,
-   "machine": 2671,
-   "englishOnly": 2489,
+   "human": 1074,
+   "machine": 2703,
+   "englishOnly": 2459,
    "arabicOnly": 0,
    "absent": 0
   },

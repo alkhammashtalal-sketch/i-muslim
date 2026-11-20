@@ -1,8 +1,9 @@
+// Unused since add-on 0072-add209: public/_redirects («/get / 302») replaced it, and site/wrangler.jsonc has no Worker code.
 // The site's one piece of Worker code: the stable link printed in every QR code (add-on 0072-add40 §2, «the redirect in
 // the Worker, on one path»; add-on 0072-add81 §2.1):
 //   https://i-muslim-site.alkhammashtalal.workers.dev/get
-// site/wrangler.jsonc runs it first for /get alone (assets.run_worker_first); every other path is the static files, as
-// before, and never reaches this code.
+// site/wrangler.jsonc ran it first for /get alone (assets.run_worker_first) until add209; every other path was the
+// static files and never reached this code.
 //   - iPhone, iPad, iPod: 302 to the App Store.
 //   - Android: 302 to the Play Store once PLAY_STORE_URL (site/src/stores.js) is set; until then the download page, 200,
 //     whose Play Store button is disabled and reads «بلاي ستور: قيد الاختبار».
@@ -11,7 +12,7 @@
 // language is Arabic, or when it sends none; English for every other language (web/src/v2/site/links.ts sitePage does
 // the same for the app's links). ?lang=ar or ?lang=en, the pages' own language link, chooses the page outright and shows
 // it on every device. Nothing about the visitor is kept or logged.
-// Tested by worker/test/site-get-0072.test.ts; served the same way locally by site/scripts/serve.mjs.
+// Its module is still tested by worker/test/site-get-0072.test.ts.
 import { APP_STORE_URL, PLAY_STORE_URL } from './stores.js'
 
 export const GET_PATH = '/get'
@@ -19,7 +20,7 @@ export const GET_PATH = '/get'
 /** public/_headers' rule for /* (the test checks they agree): a response made here does not pass through that file. */
 export const SITE_HEADERS = {
   'Content-Security-Policy':
-    "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://i-muslim-next.alkhammashtalal.workers.dev; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+    "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://i-muslim-next.alkhammashtalal.workers.dev; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
   'X-Content-Type-Options': 'nosniff',
   'Referrer-Policy': 'no-referrer',
   'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()',

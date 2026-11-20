@@ -1,22 +1,18 @@
 // The site (reply 0033 §ج, as changed by add-on 0033-add1 §5): a separate Worker at
-// https://i-muslim-site.alkhammashtalal.workers.dev that serves the files in public/ with the headers in public/_headers,
-// plus one path of Worker code: /get, the stable link of every QR code (add-on 0072-add40 §2, add-on 0072-add81 §2),
-// in src/get.js. No database, no vector index, no cron, no custom route, no secret, no variable.
+// https://i-muslim-site.alkhammashtalal.workers.dev that serves the files in public/ with the headers in public/_headers
+// and the redirects in public/_redirects, static files only (add-on 0072-add209 §3). /get, the stable link of every QR
+// code, is now the rule «/get / 302» in public/_redirects; the old Worker code for it (src/get.js) stays in the repo,
+// unused. No Worker code, no database, no vector index, no cron, no custom route, no secret, no variable.
 // scripts/wr.sh lets a deploy through only for this name and this shape (worker/test/site.test.ts, wr-guard.test.ts).
 // Run wrangler from worker/, where it is installed (4.147.0); from the root, npx would fetch an unpinned one:
 //   cd worker && bash ../scripts/wr.sh deploy -c ../site/wrangler.jsonc --dry-run
 {
   "$schema": "../worker/node_modules/wrangler/config-schema.json",
   "name": "i-muslim-site",
-  "main": "src/get.js",
   "compatibility_date": "2026-10-01",
   "assets": {
     "directory": "./public",
-    // The static files, for src/get.js (env.ASSETS): the download page it serves is get.html or en/get.html.
-    "binding": "ASSETS",
-    // Only /get runs the Worker code; every other request is the static files alone, as before.
-    "run_worker_first": ["/get"],
-    // /privacy serves privacy.html, /en/ serves en/index.html; /privacy.html and /privacy/ redirect to /privacy.
+    // / serves index.html, /privacy serves privacy.html; /privacy.html and /privacy/ redirect to /privacy.
     "html_handling": "auto-trailing-slash",
     // An unknown path gets the nearest 404.html (en/404.html under /en/) with status 404.
     "not_found_handling": "404-page"

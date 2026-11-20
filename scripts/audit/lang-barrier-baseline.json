@@ -352,6 +352,22 @@
    "was": 139,
    "now": 152,
    "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "ha",
+   "kind": "ayah",
+   "count": "englishOnly",
+   "was": 0,
+   "now": 8,
+   "why": "Decisions-1.3 #202 (ب): QuranEnc's own Hausa file (hausa_gummi 1.2.2) is shifted at 27:48–55 (entry 48 holds 48 and 49, entries 49–54 the next ayah's meaning, entry 55 a second translation of 55), so the reader showed another ayah's meaning under these eight. They are hidden by shared/meaning-exclusions.json and Sahih International shows in their place, as for a language with no translation: a true English-only count, not a regression of the data. The 8 ayat 27:48–55; back to 0 when QuranEnc corrects the file and the entry is removed."
+  },
+  {
+   "lang": "ha",
+   "kind": "tafsir",
+   "count": "englishOnly",
+   "was": 2457,
+   "now": 2459,
+   "why": "Decisions-1.3 #202 (ب): QuranEnc's own Hausa file (hausa_gummi 1.2.2) is shifted at 27:48–55 (entry 48 holds 48 and 49, entries 49–54 the next ayah's meaning, entry 55 a second translation of 55), so the reader showed another ayah's meaning under these eight. They are hidden by shared/meaning-exclusions.json and Sahih International shows in their place, as for a language with no translation: a true English-only count, not a regression of the data. The translator's footnotes go with the hidden meaning (web/src/quran/tafsir-place.ts reads them from it): entries 48 and 54 carry one, so those two ayat show the English Ibn Kathir in the tafsir's place."
   }
  ],
  "written": "2026-11-11",
@@ -1731,13 +1747,13 @@
   },
   "ha": {
    "ayah": {
-    "englishOnly": 0,
+    "englishOnly": 8,
     "arabicOnly": 0,
     "absent": 6236,
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 2489,
+    "englishOnly": 2459,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1835,7 +1851,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 1596,
+    "englishOnly": 1328,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
