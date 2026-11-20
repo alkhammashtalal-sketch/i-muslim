@@ -8,6 +8,7 @@ import { api } from '../api/base'
 import { afterMs } from './timeout'
 import { registerPack, type Pack } from '../i18n/pack-core'
 import { cacheStorage } from '../storage/device'
+import { dropPack } from './pack-store'
 
 // A cache, not the person's data (storage/device.ts cacheStorage: localStorage only, never in the backup or iCloud): the
 // Worker keeps the parts for everyone, so a reclaimed copy is asked again. The choice itself is in the settings.
@@ -62,6 +63,16 @@ export function progressOf(code: string, s?: PackStore | null): { have: number; 
   return st ? { have: Object.keys(st.parts).length, total: st.total } : null
 }
 
+/** Parts that came another way (the language's pack, pack-client.ts), kept and registered as if asked one by one: a
+ *  version other than the one kept starts afresh, as fetchParts does. */
+export function storeParts(code: string, version: string, total: number, parts: Record<string, Record<string, Record<string, string>>>, s: PackStore | null = store()): number {
+  const old = readStored(code, s)
+  const st: Stored = { version, total, parts: { ...(old && old.version === version ? old.parts : {}), ...parts } }
+  write(code, st, s)
+  registerPack(code, packOf(st))
+  return Object.keys(st.parts).length
+}
+
 let running: string | null = null
 /** Asks the Worker for the parts not stored yet, one at a time, registering each as it comes. `stop()` true ends it
  *  (another language was chosen). Resolves with the number of parts added. */
@@ -113,7 +124,11 @@ export async function fetchParts(
   }
 }
 
-/** Removes the stored interface of the languages not chosen (one language's pack is kept on the device). */
+/** Removes the stored interface and short content of the languages not chosen (one language's pack is kept on the device). */
 export function dropOthers(keep: string | null, codes: readonly string[], s: PackStore | null = store()) {
-  for (const c of codes) if (c !== keep) s?.removeItem?.(KEY(c))
+  for (const c of codes)
+    if (c !== keep) {
+      s?.removeItem?.(KEY(c))
+      dropPack(c, s)
+    }
 }

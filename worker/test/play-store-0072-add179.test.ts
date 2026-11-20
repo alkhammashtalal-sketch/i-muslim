@@ -55,8 +55,9 @@ describe('the grep: no «Google Play» or «جوجل بلاي» shown anywhere',
     expect(hits(walk('site/src', (f) => /\.(js|mjs|ts)$/.test(f)), OLD_SHOWN, uncommented)).toEqual([])
     expect(hits(walk('site/scripts', (f) => /\.(js|mjs|ts)$/.test(f)), OLD_SHOWN, uncommented)).toEqual([])
     expect(walk('site/public', (f) => BADGE.test(path.basename(f)))).toEqual([])
-    // no image on any page stands for a store: the two stores are the site's own pills, words alone
-    for (const f of walk('site/public', (f) => f.endsWith('.html'))) expect(read(f).match(/<img\b[^>]*(play|badge|store)[^>]*>/gi), f).toBeNull()
+    // no image on any page stands for a store: the two stores are the site's own pills, words alone (the home page of
+    // add-on 0072-add209 carries a QR code of the App Store link, class "qr", a code and not a badge)
+    for (const f of walk('site/public', (f) => f.endsWith('.html'))) expect(read(f).replace(/<img class="qr" src="img\/qr-appstore\.svg"[^>]*>/g, '').match(/<img\b[^>]*(play|badge|store)[^>]*>/gi), f).toBeNull()
   })
 
   it('the Play Store button of the site, both shapes, both languages: the site’s pill with «بلاي ستور» / «Play Store»', () => {
@@ -71,7 +72,11 @@ describe('the grep: no «Google Play» or «جوجل بلاي» shown anywhere',
       expect(b).not.toMatch(/<img|<svg|background-image/)
       expect(b.replace(/href="[^"]*"|data-store="[^"]*"/g, '')).not.toMatch(OLD)
     }
-    for (const f of ['index.html', 'get.html']) expect(read(`site/public/${f}`)).toContain('حمّله من آب ستور')
+    expect(read('site/public/get.html')).toContain('حمّله من آب ستور')
+    // The home page of add-on 0072-add209: «حمّله من» over the App Store's name, and «بلاي ستور» «قيد الاختبار».
+    const home = read('site/public/index.html')
+    expect(home).toContain('<small data-t="as_small">حمّله من</small><b>App Store</b>')
+    expect(home).toContain('<small data-t="play_state">قيد الاختبار</small><b data-t="play">بلاي ستور</b>')
   })
 
   it('the app: every interface string in the 32 languages, the packs and the data files they translate', async () => {
