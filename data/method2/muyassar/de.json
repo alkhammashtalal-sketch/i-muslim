@@ -20039,6 +20039,441 @@
    "reviewer": null
   },
   {
+   "id": "quran:5:21",
+   "ar": "يا قوم ادخلوا الأرض المقدسة -أي المطهرة، وهي \"بيت المقدس\" وما حولها- التي وعد الله أن تدخلوها وتقاتلوا مَن فيها من الكفار، ولا ترجعوا عن قتال الجبارين، فتخسروا خير الدنيا وخير الآخرة.",
+   "sentences": [
+    "„O mein Volk, tretet in das geheiligte Land ein“ [5:21, Übersetzung der Bedeutungen von Rowwad] – das heißt das gereinigte, und das ist Bait al-Maqdis und seine Umgebung –, das Allah euch verheißen hat, dass ihr es betretet und gegen die Ungläubigen kämpft, die darin sind, und kehrt nicht vom Kampf gegen die Übermächtigen zurück, sonst verliert ihr das Gute des Diesseits und das Gute des Jenseits."
+   ],
+   "text": "„O mein Volk, tretet in das geheiligte Land ein“ [5:21, Übersetzung der Bedeutungen von Rowwad] – das heißt das gereinigte, und das ist Bait al-Maqdis und seine Umgebung –, das Allah euch verheißen hat, dass ihr es betretet und gegen die Ungläubigen kämpft, die darin sind, und kehrt nicht vom Kampf gegen die Übermächtigen zurück, sonst verliert ihr das Gute des Diesseits und das Gute des Jenseits.",
+   "backSentences": [
+    "\"O my people, enter the sacred land\" - that is the purified one, and that is Bait al-Maqdis and its surroundings -, which Allah has promised you that you will enter and fight the unbelievers who are in it, and do not turn back from fighting the mighty ones, or you lose the good of this world and the good of the Hereafter."
+   ],
+   "backTranslation": "\"O my people, enter the sacred land\" - that is the purified one, and that is Bait al-Maqdis and its surroundings -, which Allah has promised you that you will enter and fight the unbelievers who are in it, and do not turn back from fighting the mighty ones, or you lose the good of this world and the good of the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:21",
+     "sura": 5,
+     "aya": 21,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "O mein Volk, tretet in das geheiligte Land ein",
+     "ar": "يا قوم ادخلوا الأرض المقدسة",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:22",
+   "ar": "قالوا: يا موسى، إن فيها قومًا أشداء أقوياء، لا طاقة لنا بحربهم، وإنَّا لن نستطيع دخولها وهم فيها، فإن يخرجوا منها فإنَّا داخلون.",
+   "sentences": [
+    "„Sie sagten: „O Musa, in ihm ist ein übermächtiges Volk“ [5:22, Übersetzung der Bedeutungen von Rowwad] – starke, kräftige Männer –, wir haben keine Kraft, gegen sie Krieg zu führen, und wir werden es nicht betreten können, solange sie darin sind; wenn sie aber daraus ausziehen, dann ziehen wir ein."
+   ],
+   "text": "„Sie sagten: „O Musa, in ihm ist ein übermächtiges Volk“ [5:22, Übersetzung der Bedeutungen von Rowwad] – starke, kräftige Männer –, wir haben keine Kraft, gegen sie Krieg zu führen, und wir werden es nicht betreten können, solange sie darin sind; wenn sie aber daraus ausziehen, dann ziehen wir ein.",
+   "backSentences": [
+    "\"They said: 'O Musa, in it is a mighty people\" - strong, powerful men -, we have no strength to wage war against them, and we will not be able to enter it while they are in it; but if they go out of it, then we will go in."
+   ],
+   "backTranslation": "\"They said: 'O Musa, in it is a mighty people\" - strong, powerful men -, we have no strength to wage war against them, and we will not be able to enter it while they are in it; but if they go out of it, then we will go in.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:22",
+     "sura": 5,
+     "aya": 22,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Sie sagten: „O Musa, in ihm ist ein übermächtiges Volk",
+     "ar": "قالوا يا موسى إن فيها قوما جبارين",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:23",
+   "ar": "قال رجلان من الذين يخشون الله تعالى، أنعم الله عليهما بطاعته وطاعة نبيِّه، لبني إسرائيل: ادخلوا على هؤلاء الجبارين باب مدينتهم، أخْذًا بالأسباب، فإذا دخلتم الباب غلبتموهم، وعلى الله وحده فتوكَّلوا، إن كنتم مُصدِّقين رسوله فيما جاءكم به، عاملين بشرعه.",
+   "sentences": [
+    "Zwei Männer von denen, die Allah, den Erhabenen, fürchten, denen Allah die Gnade des Gehorsams gegen Ihn und Seinen Propheten zuteilwerden ließ, sagten zu den Kindern Israils: Tretet auf diese Übermächtigen zu, durch das Tor ihrer Stadt, indem ihr die Mittel ergreift; wenn ihr durch das Tor eingetreten seid, werdet ihr sie besiegen; und verlasst euch allein auf Allah, wenn ihr Seinem Gesandten in dem glaubt, was er euch gebracht hat, und nach Seinem Gesetz handelt."
+   ],
+   "text": "Zwei Männer von denen, die Allah, den Erhabenen, fürchten, denen Allah die Gnade des Gehorsams gegen Ihn und Seinen Propheten zuteilwerden ließ, sagten zu den Kindern Israils: Tretet auf diese Übermächtigen zu, durch das Tor ihrer Stadt, indem ihr die Mittel ergreift; wenn ihr durch das Tor eingetreten seid, werdet ihr sie besiegen; und verlasst euch allein auf Allah, wenn ihr Seinem Gesandten in dem glaubt, was er euch gebracht hat, und nach Seinem Gesetz handelt.",
+   "backSentences": [
+    "Two men of those who fear Allah, the Exalted, upon whom Allah bestowed the grace of obedience to Him and His Prophet, said to the Children of Israel: Advance on these mighty ones, through the gate of their city, by taking the means; when you have entered through the gate, you will defeat them; and rely on Allah alone, if you believe His Messenger in what he has brought you and act by His law."
+   ],
+   "backTranslation": "Two men of those who fear Allah, the Exalted, upon whom Allah bestowed the grace of obedience to Him and His Prophet, said to the Children of Israel: Advance on these mighty ones, through the gate of their city, by taking the means; when you have entered through the gate, you will defeat them; and rely on Allah alone, if you believe His Messenger in what he has brought you and act by His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:24",
+   "ar": "قال قوم موسى له: إنا لن ندخل المدينة أبدًا ما دام الجبارون فيها، فاذهب أنت وربك فقاتلاهم، أما نحن فقاعدون هاهنا ولن نقاتلهم. وهذا إصرارٌ منهم على مخالفة موسى عليه السلام.",
+   "sentences": [
+    "Das Volk Musas sagte zu ihm: Wir werden die Stadt niemals betreten, solange die Übermächtigen darin sind; so geh du und dein Herr und kämpft gegen sie; wir aber bleiben hier sitzen und werden nicht gegen sie kämpfen.",
+    "Und das ist ein Beharren von ihnen darauf, Musa - Friede sei auf ihm - zu widersprechen."
+   ],
+   "text": "Das Volk Musas sagte zu ihm: Wir werden die Stadt niemals betreten, solange die Übermächtigen darin sind; so geh du und dein Herr und kämpft gegen sie; wir aber bleiben hier sitzen und werden nicht gegen sie kämpfen. Und das ist ein Beharren von ihnen darauf, Musa - Friede sei auf ihm - zu widersprechen.",
+   "backSentences": [
+    "The people of Musa said to him: We will never enter the city as long as the mighty ones are in it; so go, you and your Lord, and fight them; we, however, will stay sitting here and will not fight them.",
+    "And that is their persistence in contradicting Musa - peace be upon him."
+   ],
+   "backTranslation": "The people of Musa said to him: We will never enter the city as long as the mighty ones are in it; so go, you and your Lord, and fight them; we, however, will stay sitting here and will not fight them. And that is their persistence in contradicting Musa - peace be upon him.",
+   "glossaryTerms": [
+    "m.as",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:25",
+   "ar": "توجَّه موسى إلى ربه داعيًا: إني لا أقدر إلا على نفسي وأخي، فاحكم بيننا وبين القوم الفاسقين.",
+   "sentences": [
+    "Musa wandte sich an seinen Herrn und flehte: Ich vermag nichts außer über mich selbst und meinen Bruder, so richte zwischen uns und dem Volk der Frevler."
+   ],
+   "text": "Musa wandte sich an seinen Herrn und flehte: Ich vermag nichts außer über mich selbst und meinen Bruder, so richte zwischen uns und dem Volk der Frevler.",
+   "backSentences": [
+    "Musa turned to his Lord, supplicating: I have power over nothing except myself and my brother, so judge between us and the people of the transgressors."
+   ],
+   "backTranslation": "Musa turned to his Lord, supplicating: I have power over nothing except myself and my brother, so judge between us and the people of the transgressors.",
+   "glossaryTerms": [
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:26",
+   "ar": "قال الله لنبيه موسى عليه السلام: إن الأرض المقدَّسة محرَّم على هؤلاء اليهود دخولها أربعين سنة، يتيهون في الأرض حائرين، فلا تأسف -يا موسى- على القوم الخارجين عن طاعتي.",
+   "sentences": [
+    "Allah sagte zu Seinem Propheten Musa - Friede sei auf ihm: „Wahrlich, so soll es ihnen für vierzig Jahre verwehrt sein, (während derer) sie auf der Erde umherirren“ [5:26, Übersetzung der Bedeutungen von Rowwad] – gemeint ist: das heilige Land, das Betreten durch diese Juden; ratlos –; so sei nicht betrübt - o Musa - über das Volk, das aus dem Gehorsam gegen Mich ausgetreten ist."
+   ],
+   "text": "Allah sagte zu Seinem Propheten Musa - Friede sei auf ihm: „Wahrlich, so soll es ihnen für vierzig Jahre verwehrt sein, (während derer) sie auf der Erde umherirren“ [5:26, Übersetzung der Bedeutungen von Rowwad] – gemeint ist: das heilige Land, das Betreten durch diese Juden; ratlos –; so sei nicht betrübt - o Musa - über das Volk, das aus dem Gehorsam gegen Mich ausgetreten ist.",
+   "backSentences": [
+    "Allah said to His prophet Musa - peace be upon him: \"Truly, so it shall be forbidden to them for forty years, (during which) they wander about on the earth\" - meaning: the sacred land, its entering by these Jews; perplexed -; so do not grieve - O Musa - over the people who have left obedience to Me."
+   ],
+   "backTranslation": "Allah said to His prophet Musa - peace be upon him: \"Truly, so it shall be forbidden to them for forty years, (during which) they wander about on the earth\" - meaning: the sacred land, its entering by these Jews; perplexed -; so do not grieve - O Musa - over the people who have left obedience to Me.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:26",
+     "sura": 5,
+     "aya": 26,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, so soll es ihnen für vierzig Jahre verwehrt sein, (während derer) sie auf der Erde umherirren",
+     "ar": "فإنها محرمة عليهم أربعين سنة يتيهون في الأرض",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:27",
+   "ar": "واقصص -أيها الرسول- على بني إسرائيل خَبَر ابنَيْ آدم قابيل وهابيل، وهو خبرٌ حقٌ: حين قَدَّم كلٌّ منهما قربانًا -وهو ما يُتَقرَّب به إلى الله تعالى - فتقبَّل الله قُربان هابيل؛ لأنه كان تقيًّا، ولم يتقبَّل قُربان قابيل؛ لأنه لم يكن تقيًّا، فحسد قابيلُ أخاه، وقال: لأقتلنَّك، فَردَّ هابيل: إنما يتقبل الله ممن يخشونه.",
+   "sentences": [
+    "Und erzähle - o Gesandter - den Kindern Israils die Geschichte der beiden Söhne Adams, Qabil und Habil, die wahr ist: Als jeder von ihnen eine Opfergabe darbrachte - das ist das, womit man sich Allah, dem Erhabenen, nähert -, da nahm Allah die Opfergabe Habils an;",
+    "weil er gottesfürchtig war, und die Opfergabe Qabils nahm Er nicht an;",
+    "weil er nicht gottesfürchtig war; da beneidete Qabil seinen Bruder und sagte: Ich werde dich töten, worauf Habil entgegnete: Allah nimmt nur von denen an, die Ihn fürchten."
+   ],
+   "text": "Und erzähle - o Gesandter - den Kindern Israils die Geschichte der beiden Söhne Adams, Qabil und Habil, die wahr ist: Als jeder von ihnen eine Opfergabe darbrachte - das ist das, womit man sich Allah, dem Erhabenen, nähert -, da nahm Allah die Opfergabe Habils an; weil er gottesfürchtig war, und die Opfergabe Qabils nahm Er nicht an; weil er nicht gottesfürchtig war; da beneidete Qabil seinen Bruder und sagte: Ich werde dich töten, worauf Habil entgegnete: Allah nimmt nur von denen an, die Ihn fürchten.",
+   "backSentences": [
+    "And tell - O Messenger - the Children of Israel the story of the two sons of Adam, Qabil and Habil, which is true: when each of them offered an offering - that is, that by which one draws near to Allah, the Exalted -, Allah accepted the offering of Habil;",
+    "because he was God-fearing, and He did not accept the offering of Qabil;",
+    "because he was not God-fearing; so Qabil envied his brother and said: I will kill you, whereupon Habil replied: Allah accepts only from those who fear Him."
+   ],
+   "backTranslation": "And tell - O Messenger - the Children of Israel the story of the two sons of Adam, Qabil and Habil, which is true: when each of them offered an offering - that is, that by which one draws near to Allah, the Exalted -, Allah accepted the offering of Habil; because he was God-fearing, and He did not accept the offering of Qabil; because he was not God-fearing; so Qabil envied his brother and said: I will kill you, whereupon Habil replied: Allah accepts only from those who fear Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:28",
+   "ar": "وقال هابيلُ واعظًا أخاه: لَئنْ مَدَدْتَ إليَّ يدكَ لتقتُلني لا تَجِدُ مني مثل فعْلك، وإني أخشى الله ربَّ الخلائق أجمعين.",
+   "sentences": [
+    "Habil sagte, seinen Bruder ermahnend: Wenn du deine Hand zu mir ausstreckst, um mich zu töten, wirst du von mir nichts Gleiches wie dein Tun erfahren, denn ich fürchte Allah, den Herrn aller Geschöpfe."
+   ],
+   "text": "Habil sagte, seinen Bruder ermahnend: Wenn du deine Hand zu mir ausstreckst, um mich zu töten, wirst du von mir nichts Gleiches wie dein Tun erfahren, denn ich fürchte Allah, den Herrn aller Geschöpfe.",
+   "backSentences": [
+    "Habil said, admonishing his brother: If you stretch out your hand to me to kill me, you will not find from me the like of your deed, for I fear Allah, the Lord of all creatures."
+   ],
+   "backTranslation": "Habil said, admonishing his brother: If you stretch out your hand to me to kill me, you will not find from me the like of your deed, for I fear Allah, the Lord of all creatures.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:29",
+   "ar": "إني أريد أن ترجع حاملا إثم قَتْلي، وإثمك الذي عليك قبل ذلك، فتكون من أهل النار وملازميها، وذلك جزاء المعتدين.",
+   "sentences": [
+    "Ich will, dass du mit der Last der Sünde meiner Tötung und deiner Sünde, die schon vorher auf dir lag, zurückkehrst und zu den Bewohnern des Feuers gehörst, die es beständig bewohnen; und das ist der Lohn derer, die Übertretung begehen."
+   ],
+   "text": "Ich will, dass du mit der Last der Sünde meiner Tötung und deiner Sünde, die schon vorher auf dir lag, zurückkehrst und zu den Bewohnern des Feuers gehörst, die es beständig bewohnen; und das ist der Lohn derer, die Übertretung begehen.",
+   "backSentences": [
+    "I want you to return bearing the burden of the sin of killing me and your sin that was upon you before that, and to be among the inhabitants of the Fire, who dwell in it continually; and that is the recompense of the transgressors."
+   ],
+   "backTranslation": "I want you to return bearing the burden of the sin of killing me and your sin that was upon you before that, and to be among the inhabitants of the Fire, who dwell in it continually; and that is the recompense of the transgressors.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:30",
+   "ar": "فَزَيَّنت لقابيلَ نفسُه أن يقتل أخاه، فقتله، فأصبح من الخاسرين الذين باعوا آخرتهم بدنياهم.",
+   "sentences": [
+    "Da redete Qabil sich selbst ein, seinen Bruder zu töten; so tötete er ihn und wurde zu einem der Verlierer, die ihr Jenseits gegen ihr Diesseits verkauft haben."
+   ],
+   "text": "Da redete Qabil sich selbst ein, seinen Bruder zu töten; so tötete er ihn und wurde zu einem der Verlierer, die ihr Jenseits gegen ihr Diesseits verkauft haben.",
+   "backSentences": [
+    "Then Qabil's own soul made it seem fair to him to kill his brother; so he killed him and became one of the losers who sold their Hereafter for their worldly life."
+   ],
+   "backTranslation": "Then Qabil's own soul made it seem fair to him to kill his brother; so he killed him and became one of the losers who sold their Hereafter for their worldly life.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:31",
+   "ar": "لما قتل قابيلُ أخاه لم يعرف ما يصنع بجسده، فأرسل الله غرابًا يحفر حفرةً في الأرض ليدفن فيها غرابًا مَيِّتًا؛ ليدل قابيل كيف يدفن جُثمان أخيه؟ فتعجَّب قابيل، وقال: أعجزتُ أن أصنع مثل صنيع هذا الغراب فأستُرَ عورة أخي؟ فدَفَنَ قابيل أخاه، فعاقبه الله بالندامة بعد أن رجع بالخسران.",
+   "sentences": [
+    "Als Qabil seinen Bruder getötet hatte, wusste er nicht, was er mit dessen Körper tun sollte; da sandte Allah einen Raben, der eine Grube in die Erde grub, um darin einen toten Raben zu begraben,",
+    "um Qabil zu zeigen, wie er den Leichnam seines Bruders begraben soll.",
+    "Da wunderte sich Qabil und sagte: War ich unfähig, zu tun wie dieser Rabe, sodass ich die Blöße meines Bruders bedecke?",
+    "Da begrub Qabil seinen Bruder, und Allah strafte ihn mit Reue, nachdem er mit Verlust zurückgekehrt war."
+   ],
+   "text": "Als Qabil seinen Bruder getötet hatte, wusste er nicht, was er mit dessen Körper tun sollte; da sandte Allah einen Raben, der eine Grube in die Erde grub, um darin einen toten Raben zu begraben, um Qabil zu zeigen, wie er den Leichnam seines Bruders begraben soll. Da wunderte sich Qabil und sagte: War ich unfähig, zu tun wie dieser Rabe, sodass ich die Blöße meines Bruders bedecke? Da begrub Qabil seinen Bruder, und Allah strafte ihn mit Reue, nachdem er mit Verlust zurückgekehrt war.",
+   "backSentences": [
+    "When Qabil had killed his brother, he did not know what to do with his body; so Allah sent a raven, which dug a hole in the ground to bury a dead raven in it,",
+    "to show Qabil how he should bury the corpse of his brother.",
+    "Qabil was amazed and said: Was I unable to do like this raven, so that I might cover the nakedness of my brother?",
+    "So Qabil buried his brother, and Allah punished him with remorse after he had returned with loss."
+   ],
+   "backTranslation": "When Qabil had killed his brother, he did not know what to do with his body; so Allah sent a raven, which dug a hole in the ground to bury a dead raven in it, to show Qabil how he should bury the corpse of his brother. Qabil was amazed and said: Was I unable to do like this raven, so that I might cover the nakedness of my brother? So Qabil buried his brother, and Allah punished him with remorse after he had returned with loss.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:32",
+   "ar": "بسبب جناية القتل هذه شَرَعْنا لبني اسرائيل أنه من قتل نفسا بغير سبب من قصاص، أو فساد في الأرض بأي نوع من أنواع الفساد، الموجب للقتل كالشرك والمحاربة فكأنما قتل الناس جميعًا فيما استوجب من عظيم العقوبة من الله، وأنه من امتنع عن قَتْل نفس حرَّمها الله فكأنما أحيا الناس جميعًا؛ فالحفاظ على حرمة إنسان واحد حفاظ على حرمات الناس كلهم. ولقد أتت بني إسرائيل رسلُنا بالحجج والدلائل على صحة ما دعَوهم إليه من الإيمان بربهم، وأداء ما فُرِضَ عليهم، ثم إن كثيرًا منهم بعد مجيء الرسل إليهم لمتجاوزون حدود الله بارتكاب محارم الله وترك أوامره.",
+   "sentences": [
+    "Wegen dieses Verbrechens des Tötens haben Wir den Kindern Israils als Gesetz gegeben: „Wer eine Seele tötet, ohne (dass sie) einen Mord (begangen) oder auf der Erde Unheil gestiftet (hat)“ [5:32, Übersetzung der Bedeutungen von Rowwad] – nämlich ohne Rechtsgrund der Vergeltung, oder Verderben in irgendeiner Art von Verderben, die den Tod erfordert wie Götzendienst und Kriegführung –, „so ist es, als ob er alle Menschen getötet hätte“ [5:32, Rowwad] – in dem, was er an gewaltiger Strafe von Allah verdient –, und wer davon absieht, eine Seele zu töten, die Allah unantastbar gemacht hat, „so ist es, als ob er alle Menschen am Leben erhält“ [5:32, Rowwad];",
+    "denn die Wahrung der Unantastbarkeit eines einzigen Menschen ist die Wahrung der Unantastbarkeit aller Menschen.",
+    "Und Unsere Gesandten kamen wahrlich zu den Kindern Israils mit Beweisen und Zeichen für die Richtigkeit dessen, wozu sie sie aufriefen, nämlich den Glauben an ihren Herrn und die Erfüllung dessen, was ihnen auferlegt wurde; danach aber überschreiten viele von ihnen nach der Ankunft der Gesandten die Grenzen Allahs, indem sie das von Allah Verbotene begehen und Seine Gebote unterlassen."
+   ],
+   "text": "Wegen dieses Verbrechens des Tötens haben Wir den Kindern Israils als Gesetz gegeben: „Wer eine Seele tötet, ohne (dass sie) einen Mord (begangen) oder auf der Erde Unheil gestiftet (hat)“ [5:32, Übersetzung der Bedeutungen von Rowwad] – nämlich ohne Rechtsgrund der Vergeltung, oder Verderben in irgendeiner Art von Verderben, die den Tod erfordert wie Götzendienst und Kriegführung –, „so ist es, als ob er alle Menschen getötet hätte“ [5:32, Rowwad] – in dem, was er an gewaltiger Strafe von Allah verdient –, und wer davon absieht, eine Seele zu töten, die Allah unantastbar gemacht hat, „so ist es, als ob er alle Menschen am Leben erhält“ [5:32, Rowwad]; denn die Wahrung der Unantastbarkeit eines einzigen Menschen ist die Wahrung der Unantastbarkeit aller Menschen. Und Unsere Gesandten kamen wahrlich zu den Kindern Israils mit Beweisen und Zeichen für die Richtigkeit dessen, wozu sie sie aufriefen, nämlich den Glauben an ihren Herrn und die Erfüllung dessen, was ihnen auferlegt wurde; danach aber überschreiten viele von ihnen nach der Ankunft der Gesandten die Grenzen Allahs, indem sie das von Allah Verbotene begehen und Seine Gebote unterlassen.",
+   "backSentences": [
+    "Because of this crime of killing We laid down as law for the Children of Israel: \"Whoever kills a soul, other than for a (murdered) soul or for corruption in the land\" - namely without a legal ground of retaliation, or corruption in any kind of corruption that requires death such as idolatry and waging war -, \"it is as if he had killed all of mankind\" - in the great punishment from Allah that he deserves -, and whoever refrains from killing a soul that Allah has made inviolable, \"it is as if he had kept all of mankind alive\";",
+    "for preserving the inviolability of a single human being is preserving the inviolability of all people.",
+    "And Our messengers came to the Children of Israel with proofs and signs for the correctness of what they called them to, namely belief in their Lord and the fulfilment of what was imposed on them; but after that, many of them, after the coming of the messengers to them, exceed the limits of Allah by committing what Allah has forbidden and neglecting His commands."
+   ],
+   "backTranslation": "Because of this crime of killing We laid down as law for the Children of Israel: \"Whoever kills a soul, other than for a (murdered) soul or for corruption in the land\" - namely without a legal ground of retaliation, or corruption in any kind of corruption that requires death such as idolatry and waging war -, \"it is as if he had killed all of mankind\" - in the great punishment from Allah that he deserves -, and whoever refrains from killing a soul that Allah has made inviolable, \"it is as if he had kept all of mankind alive\"; for preserving the inviolability of a single human being is preserving the inviolability of all people. And Our messengers came to the Children of Israel with proofs and signs for the correctness of what they called them to, namely belief in their Lord and the fulfilment of what was imposed on them; but after that, many of them, after the coming of the messengers to them, exceed the limits of Allah by committing what Allah has forbidden and neglecting His commands.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rabb",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:32",
+     "sura": 5,
+     "aya": 32,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wer eine Seele tötet, ohne (dass sie) einen Mord (begangen) oder auf der Erde Unheil gestiftet (hat)",
+     "ar": "من قتل نفسا بغير نفس أو فساد في الأرض",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:32",
+     "sura": 5,
+     "aya": 32,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "so ist es, als ob er alle Menschen getötet hätte",
+     "ar": "فكأنما قتل الناس جميعا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:32",
+     "sura": 5,
+     "aya": 32,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "so ist es, als ob er alle Menschen am Leben erhält",
+     "ar": "فكأنما أحيا الناس جميعا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:33",
+   "ar": "إنما جزاء الذين يحاربون الله، ويبارزونه بالعداوة، ويعتدون على أحكامه، وعلى أحكام رسوله، ويفسدون في الأرض بقتل الأنفس، وسلب الأموال، أن يُقَتَّلوا، أو يُصَلَّبوا مع القتل (والصلب: أن يُشَدَّ الجاني على خشبة) أو تُقْطَع يدُ المحارب اليمنى ورجله اليسرى، فإن لم يَتُبْ تُقطعْ يدُه اليسرى ورجلُه اليمنى، أو يُنفَوا إلى بلد غير بلدهم، ويُحبسوا في سجن ذلك البلد حتى تَظهر توبتُهم. وهذا الجزاء الذي أعدَّه الله للمحاربين هو ذلّ في الدنيا، ولهم في الآخرة عذاب شديد إن لم يتوبوا.",
+   "sentences": [
+    "Die Vergeltung derer, die gegen Allah Krieg führen und Ihm mit Feindschaft den Kampf ansagen und sich an Seinen Bestimmungen und den Bestimmungen Seines Gesandten vergreifen und auf der Erde Verderben stiften durch das Töten von Menschen und das Rauben von Besitz, ist, dass sie getötet werden oder zusätzlich zur Tötung gekreuzigt werden (und das Kreuzigen: dass der Täter an ein Holz gebunden wird) oder dass dem Kriegführenden die rechte Hand und der linke Fuß abgeschnitten werden - und wenn er nicht bereut, werden seine linke Hand und sein rechter Fuß abgeschnitten - oder dass sie in ein anderes Land als ihr Land verbannt und im Gefängnis dieses Landes festgehalten werden, bis ihre Reue offenbar wird.",
+    "Und diese Vergeltung, die Allah für die Kriegführenden bereitet hat, ist Erniedrigung „im Diesseits, und im Jenseits gibt es für sie“ [5:33, Übersetzung der Bedeutungen von Rowwad] – eine harte – „Strafe“ [5:33, Rowwad], wenn sie nicht bereuen."
+   ],
+   "text": "Die Vergeltung derer, die gegen Allah Krieg führen und Ihm mit Feindschaft den Kampf ansagen und sich an Seinen Bestimmungen und den Bestimmungen Seines Gesandten vergreifen und auf der Erde Verderben stiften durch das Töten von Menschen und das Rauben von Besitz, ist, dass sie getötet werden oder zusätzlich zur Tötung gekreuzigt werden (und das Kreuzigen: dass der Täter an ein Holz gebunden wird) oder dass dem Kriegführenden die rechte Hand und der linke Fuß abgeschnitten werden - und wenn er nicht bereut, werden seine linke Hand und sein rechter Fuß abgeschnitten - oder dass sie in ein anderes Land als ihr Land verbannt und im Gefängnis dieses Landes festgehalten werden, bis ihre Reue offenbar wird. Und diese Vergeltung, die Allah für die Kriegführenden bereitet hat, ist Erniedrigung „im Diesseits, und im Jenseits gibt es für sie“ [5:33, Übersetzung der Bedeutungen von Rowwad] – eine harte – „Strafe“ [5:33, Rowwad], wenn sie nicht bereuen.",
+   "backSentences": [
+    "The recompense of those who wage war against Allah and declare war on Him with enmity and violate His rulings and the rulings of His Messenger and spread corruption on the earth by killing people and robbing property, is that they be killed or, in addition to the killing, crucified (and crucifying: that the offender is bound to a piece of wood) or that the right hand and the left foot of the warrior be cut off - and if he does not repent, his left hand and his right foot are cut off - or that they be banished to a country other than their own and held in the prison of that country until their repentance becomes evident.",
+    "And this recompense that Allah has prepared for the warriors is humiliation \"in this world, and in the Hereafter there is for them\" - a severe - \"punishment\", if they do not repent."
+   ],
+   "backTranslation": "The recompense of those who wage war against Allah and declare war on Him with enmity and violate His rulings and the rulings of His Messenger and spread corruption on the earth by killing people and robbing property, is that they be killed or, in addition to the killing, crucified (and crucifying: that the offender is bound to a piece of wood) or that the right hand and the left foot of the warrior be cut off - and if he does not repent, his left hand and his right foot are cut off - or that they be banished to a country other than their own and held in the prison of that country until their repentance becomes evident. And this recompense that Allah has prepared for the warriors is humiliation \"in this world, and in the Hereafter there is for them\" - a severe - \"punishment\", if they do not repent.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:33",
+     "sura": 5,
+     "aya": 33,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "im Diesseits, und im Jenseits gibt es für sie",
+     "ar": "في الدنيا ولهم في الآخرة",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:33",
+     "sura": 5,
+     "aya": 33,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Strafe",
+     "ar": "عذاب",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:34",
+   "ar": "لكن مَن أتى من المحاربين من قبل أن تقدروا عليهم وجاء طائعًا نادمًا فإنه يسقط عنه ما كان لله، فاعلموا -أيها المؤمنون- أن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Ausgenommen aber ist der von den Kriegführenden, der kommt, bevor ihr Macht über sie erlangt, gehorsam und reuig: dann entfällt von ihm, was Allah zusteht; „So wisset“ [5:34, Übersetzung der Bedeutungen von Rowwad] – o ihr Gläubigen –, „dass Allah allvergebend“ [5:34, Rowwad] – gegenüber Seinen Dienern – „und barmherzig“ [5:34, Rowwad] – ihnen gegenüber."
+   ],
+   "text": "Ausgenommen aber ist der von den Kriegführenden, der kommt, bevor ihr Macht über sie erlangt, gehorsam und reuig: dann entfällt von ihm, was Allah zusteht; „So wisset“ [5:34, Übersetzung der Bedeutungen von Rowwad] – o ihr Gläubigen –, „dass Allah allvergebend“ [5:34, Rowwad] – gegenüber Seinen Dienern – „und barmherzig“ [5:34, Rowwad] – ihnen gegenüber.",
+   "backSentences": [
+    "But excepted is the one of the warriors who comes before you gain power over them, obedient and repentant: then what is due to Allah falls away from him; \"so know\" - O believers -, \"that Allah is all-forgiving\" - towards His servants - \"and merciful\" - towards them."
+   ],
+   "backTranslation": "But excepted is the one of the warriors who comes before you gain power over them, obedient and repentant: then what is due to Allah falls away from him; \"so know\" - O believers -, \"that Allah is all-forgiving\" - towards His servants - \"and merciful\" - towards them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:34",
+     "sura": 5,
+     "aya": 34,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "So wisset",
+     "ar": "فاعلموا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:34",
+     "sura": 5,
+     "aya": 34,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "dass Allah allvergebend",
+     "ar": "أن الله غفور",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:34",
+     "sura": 5,
+     "aya": 34,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "und barmherzig",
+     "ar": "رحيم",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:5:95",
    "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه لا تقتلوا صيد البر، وأنتم محرمون بحج أو عمرة، أو كنتم داخل الحرم ومَن قتل أيَّ نوعٍ من صيد البرِّ متعمدًا فجزاء ذلك أن يذبح مثل ذلك الصيد من بهيمة الأنعام: الإبل أو البقر أو الغنم، بعد أن يُقَدِّره اثنان عدلان، وأن يهديه لفقراء الحرم، أو أن يشتري بقيمة مثله طعامًا يهديه لفقراء الحرم لكل مسكين نصف صاع، أو يصوم بدلا من ذلك يوما عن كل نصف صاع من ذلك الطعام، فَرَضَ الله عليه هذا الجزاء؛ ليلقى بإيجاب الجزاء المذكور عاقبة فِعْله. والذين وقعوا في شيء من ذلك قبل التحريم فإن الله تعالى قد عفا عنهم، ومَن عاد إلى المخالفة متعمدًا بعد التحريم، فإنه مُعَرَّض لانتقام الله منه. والله تعالى عزيز قويٌّ منيع في سلطانه، ومِن عزته أنه ينتقم ممن عصاه إذا أراد، لا يمنعه من ذلك مانع.",
    "sentences": [
