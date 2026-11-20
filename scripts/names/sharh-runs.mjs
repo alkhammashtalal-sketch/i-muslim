@@ -179,6 +179,10 @@ export const FORCE = [
   // not one of the Names (the card's Name is «الرب», the word his gloss opens with), so the Names exception does not reach it.
   // The ctx leaves 31.deep.2's «اتصف بها رب العالمين», the scholar's own epithet inside his sentence
   ['رب العالمين', 'quran:1:2', 'رب العالمين الرب'],
+  // decisions-1.3 #183 (the Swahili review, 78.meaning.0): as-Saʿdī's «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» retells the
+  // hadith «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك» (HadeethEnc 3566, Aisha; 65729, Ali, has no translation) in the third
+  // person, which decision 114 counts as a run (no change of person cuts it); the finder misses it as the verbs' forms differ
+  ['لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه', 'hadith:3566'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
