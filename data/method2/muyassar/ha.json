@@ -10,6 +10,250 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:28:12",
+   "ar": "وحرمنا على موسى المراضع أن يرتضع منهن مِن قبل أن نردَّه إلى أمه، فقالت أخته: هل أدلكم على أهل بيت يحسنون تربيته وإرضاعه، وهم مشفقون عليه؟ فأجابوها إلى ذلك.",
+   "sentences": [
+    "Kuma Muka haramta wa Mũsã mãsu shãyarwa, kada ya sha mãma daga gare su a gabãnin Mu mayar da shi zuwa ga uwarsa, kuma 'yar'uwarsa, “sai ta ce: \"Kõ in nũnamuku mutãnen wani gida” [Sũrar Al-Qasas 28:12, ma'anar Alƙur'ãni ta Gummi] mãsu kyautata renonsa da shãyar da shi, alhãli kuwa sũ mãsu tausayi ne a gare shi?",
+    "Sai suka amsa mata zuwa ga haka."
+   ],
+   "text": "Kuma Muka haramta wa Mũsã mãsu shãyarwa, kada ya sha mãma daga gare su a gabãnin Mu mayar da shi zuwa ga uwarsa, kuma 'yar'uwarsa, “sai ta ce: \"Kõ in nũnamuku mutãnen wani gida” [Sũrar Al-Qasas 28:12, ma'anar Alƙur'ãni ta Gummi] mãsu kyautata renonsa da shãyar da shi, alhãli kuwa sũ mãsu tausayi ne a gare shi? Sai suka amsa mata zuwa ga haka.",
+   "backSentences": [
+    "And We forbade Musa the wet nurses, that he nurse from them before We returned him to his mother, and his sister, “sai ta ce: \"Kõ in nũnamuku mutãnen wani gida” [Surah Al-Qasas 28:12, Gummi's translation of the meanings] who do well in raising him and nursing him, while they are compassionate toward him?",
+    "So they responded to her to that."
+   ],
+   "backTranslation": "And We forbade Musa the wet nurses, that he nurse from them before We returned him to his mother, and his sister, “sai ta ce: \"Kõ in nũnamuku mutãnen wani gida” [Surah Al-Qasas 28:12, Gummi's translation of the meanings] who do well in raising him and nursing him, while they are compassionate toward him? So they responded to her to that.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "28:12",
+     "sura": 28,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sai ta ce: \"Kõ in nũnamuku mutãnen wani gida",
+     "ar": "فَقَالَتْ هَلْ أَدُلُّكُمْ عَلَىٰ أَهْلِ بَيْتٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:13",
+   "ar": "فرددنا موسى إلى أمه؛ كي تقرَّ عينها به، ووفينا إليها بالوعد؛ إذ رجع إليها سليمًا مِن قتل فرعون، ولا تحزنَ على فراقه، ولتعلم أن وعد الله حق فيما وعدها مِن ردِّه إليها وجعله من المرسلين. إن الله لا يخلف وعده، ولكن أكثر المشركين لا يعلمون أن وعد الله حق.",
+   "sentences": [
+    "Sai Muka mayar da Mũsã zuwa ga uwarsa;",
+    "dõmin idanunta su yi sanyi da shi, kuma Muka cika mata wa'adi;",
+    "a lõkacin da ya kõma gare ta lãfiyayye daga kisan Fir'auna, kuma kada ta yi baƙin ciki a kan rabuwa da shi, kuma dõmin ta san cẽwa lalle wa'adin Allah gaskiya ne a cikin abin da Ya yi mata wa'adi na mayar da shi zuwa gare ta da sanya shi daga cikin Manzanni.",
+    "Lalle Allah bã Ya sãɓa wa'adinSa, amma kuma mafi yawan mushirikai ba su sani ba cẽwa wa'adin Allah gaskiya ne."
+   ],
+   "text": "Sai Muka mayar da Mũsã zuwa ga uwarsa; dõmin idanunta su yi sanyi da shi, kuma Muka cika mata wa'adi; a lõkacin da ya kõma gare ta lãfiyayye daga kisan Fir'auna, kuma kada ta yi baƙin ciki a kan rabuwa da shi, kuma dõmin ta san cẽwa lalle wa'adin Allah gaskiya ne a cikin abin da Ya yi mata wa'adi na mayar da shi zuwa gare ta da sanya shi daga cikin Manzanni. Lalle Allah bã Ya sãɓa wa'adinSa, amma kuma mafi yawan mushirikai ba su sani ba cẽwa wa'adin Allah gaskiya ne.",
+   "backSentences": [
+    "So We returned Musa to his mother;",
+    "so that her eye may be cooled by him, and We fulfilled the promise to her;",
+    "when he returned to her safe from Pharaoh's killing, and so that she not grieve over parting from him, and so that she may know that the promise of Allah is true in what He promised her of returning him to her and making him among the Messengers.",
+    "Indeed Allah does not break His promise, but most of the polytheists do not know that the promise of Allah is true."
+   ],
+   "backTranslation": "So We returned Musa to his mother; so that her eye may be cooled by him, and We fulfilled the promise to her; when he returned to her safe from Pharaoh's killing, and so that she not grieve over parting from him, and so that she may know that the promise of Allah is true in what He promised her of returning him to her and making him among the Messengers. Indeed Allah does not break His promise, but most of the polytheists do not know that the promise of Allah is true.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:15",
+   "ar": "ودخل موسى المدينة مستخفيًا وقت غفلة أهلها، فوجد فيها رجلين يقتتلان: أحدهما من قوم موسى من بني إسرائيل، والآخر من قوم فرعون، فطلب الذي من قوم موسى النصر على الذي من عدوه، فضربه موسى بجُمْع كفِّه فمات، قال موسى حين قتله: هذا من نزغ الشيطان، بأن هيَّج غضبي، حتى ضربت هذا فهلك، إن الشيطان عدو لابن آدم، مضل عن سبيل الرشاد، ظاهر العداوة. وهذا العمل من موسى عليه السلام كان قبل النبوة.",
+   "sentences": [
+    "Kuma Mũsã ya shiga birnin yanã ɓõyẽwa a lõkacin shagalar mutãnensa, sai ya sãmu a cikinsa waɗansu maza biyu sunã faɗa: ɗayansu daga mutãnen Mũsã na Banĩ Isrã'ĩla, kuma ɗayan daga mutãnen Fir'auna, sai wanda yake daga mutãnen Mũsã ya nẽmi ãgaji a kan wanda yake daga maƙiyinsa, sai Mũsã ya yi masa ƙulli da hannunsa, sai ya mutu, Mũsã ya ce a lõkacin da ya kashe shi: Wannan daga aikin Shaiɗan ne, dõmin ya tãyar mini da fushi har na bugi wannan, sai ya halaka, lalle ne Shaiɗan maƙiyi ne ga ɗan Ãdamu, mai ɓatarwa daga hanyar shiriya, bayyananne a ƙiyayya.",
+    "Kuma wannan aiki daga Mũsã – amincin Allah ya tabbata a gare shi – ya kasance a gabãnin annabci."
+   ],
+   "text": "Kuma Mũsã ya shiga birnin yanã ɓõyẽwa a lõkacin shagalar mutãnensa, sai ya sãmu a cikinsa waɗansu maza biyu sunã faɗa: ɗayansu daga mutãnen Mũsã na Banĩ Isrã'ĩla, kuma ɗayan daga mutãnen Fir'auna, sai wanda yake daga mutãnen Mũsã ya nẽmi ãgaji a kan wanda yake daga maƙiyinsa, sai Mũsã ya yi masa ƙulli da hannunsa, sai ya mutu, Mũsã ya ce a lõkacin da ya kashe shi: Wannan daga aikin Shaiɗan ne, dõmin ya tãyar mini da fushi har na bugi wannan, sai ya halaka, lalle ne Shaiɗan maƙiyi ne ga ɗan Ãdamu, mai ɓatarwa daga hanyar shiriya, bayyananne a ƙiyayya. Kuma wannan aiki daga Mũsã – amincin Allah ya tabbata a gare shi – ya kasance a gabãnin annabci.",
+   "backSentences": [
+    "And Musa entered the city hiding himself at a time of heedlessness of its people, and found in it two men fighting: one of them from the people of Musa of the Children of Israel, and the other from the people of Pharaoh, so the one from the people of Musa sought help against the one from his enemy, so Musa struck him with his hand, and he died, Musa said when he killed him: This is from the work of Shaytan, for he stirred up anger in me until I struck this one, and he perished, indeed Shaytan is an enemy to the son of Adam, misleading from the path of right guidance, plain in hatred.",
+    "And this deed of Musa – peace of Allah be upon him – was before prophethood."
+   ],
+   "backTranslation": "And Musa entered the city hiding himself at a time of heedlessness of its people, and found in it two men fighting: one of them from the people of Musa of the Children of Israel, and the other from the people of Pharaoh, so the one from the people of Musa sought help against the one from his enemy, so Musa struck him with his hand, and he died, Musa said when he killed him: This is from the work of Shaytan, for he stirred up anger in me until I struck this one, and he perished, indeed Shaytan is an enemy to the son of Adam, misleading from the path of right guidance, plain in hatred. And this deed of Musa – peace of Allah be upon him – was before prophethood.",
+   "glossaryTerms": [
+    "m.as",
+    "m.firawn",
+    "m.musa",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:16",
+   "ar": "قال موسى: رب إني ظلمت نفسي بقتل النفس التي لم تأمرني بقتلها فاغفر لي ذلك الذنب، فغفر الله له. إن الله غفور لذنوب عباده، رحيم بهم.",
+   "sentences": [
+    "Mũsã ya ce: Yã Ubangijĩna, lalle nĩ, nã zãlunci kaina, ta hanyar kashe rai wanda ba Ka umurce ni da kashe shi ba, sabõda haka Ka yi mini gãfara ga wancan laifi, sai Allah Ya yi masa gãfara.",
+    "Lalle Allah Mai yawan gãfara ne ga laifuffukan bãyinSa, Mai jin ƙai ne a gare su."
+   ],
+   "text": "Mũsã ya ce: Yã Ubangijĩna, lalle nĩ, nã zãlunci kaina, ta hanyar kashe rai wanda ba Ka umurce ni da kashe shi ba, sabõda haka Ka yi mini gãfara ga wancan laifi, sai Allah Ya yi masa gãfara. Lalle Allah Mai yawan gãfara ne ga laifuffukan bãyinSa, Mai jin ƙai ne a gare su.",
+   "backSentences": [
+    "Musa said: My Lord, indeed I wronged myself, by killing a soul whom You did not command me to kill, so forgive me that sin, so Allah forgave him.",
+    "Indeed Allah is Most Forgiving of the sins of His servants, Merciful to them."
+   ],
+   "backTranslation": "Musa said: My Lord, indeed I wronged myself, by killing a soul whom You did not command me to kill, so forgive me that sin, so Allah forgave him. Indeed Allah is Most Forgiving of the sins of His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:17",
+   "ar": "قال موسى: ربِّ بما أنعمت عليَّ بالتوبة والمغفرة والنعم الكثيرة، فلن أكون معينًا لأحد على معصيته وإجرامه.",
+   "sentences": [
+    "Mũsã ya ce: Yã Ubangijĩna, sabõda abin da Ka yi ni'ima da shi a kaina na tũba da gãfara da ni'imõmi mãsu yawa, sabõda haka bã zan kasance mai taimako ga kõwa a kan sãɓãwarsa da laifinsa ba."
+   ],
+   "text": "Mũsã ya ce: Yã Ubangijĩna, sabõda abin da Ka yi ni'ima da shi a kaina na tũba da gãfara da ni'imõmi mãsu yawa, sabõda haka bã zan kasance mai taimako ga kõwa a kan sãɓãwarsa da laifinsa ba.",
+   "backSentences": [
+    "Musa said: My Lord, because of what You have favoured me with of repentance and forgiveness and many blessings, I will never be a helper to anyone against his disobedience and his crime."
+   ],
+   "backTranslation": "Musa said: My Lord, because of what You have favoured me with of repentance and forgiveness and many blessings, I will never be a helper to anyone against his disobedience and his crime.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:18",
+   "ar": "فأصبح موسى في مدينة فرعون خائفًا يترقب الأخبار مما يتحدث به الناس في أمره وأمر قتيله، فرأى صاحبه بالأمس يقاتل قبطيًا آخر، ويطلب منه النصر، قال له موسى: إنك لكثير الغَواية ظاهر الضلال.",
+   "sentences": [
+    "Sai Mũsã ya wãyi gari a cikin birnin Fir'auna yanã mai tsõro, yanã sauna ga lãbãrai daga abin da mutãne suke magana da shi game da al'amarinsa da al'amarin wanda ya kashe, sai ya ga abõkinsa na jiya yanã yãƙi da wani daga mutãnen Masar kuma, kuma yanã nẽman ãgajinsa, Mũsã ya ce masa: Lalle kai, haƙĩƙa, ɓatacce ne mai yawa, bayyananne a ɓata."
+   ],
+   "text": "Sai Mũsã ya wãyi gari a cikin birnin Fir'auna yanã mai tsõro, yanã sauna ga lãbãrai daga abin da mutãne suke magana da shi game da al'amarinsa da al'amarin wanda ya kashe, sai ya ga abõkinsa na jiya yanã yãƙi da wani daga mutãnen Masar kuma, kuma yanã nẽman ãgajinsa, Mũsã ya ce masa: Lalle kai, haƙĩƙa, ɓatacce ne mai yawa, bayyananne a ɓata.",
+   "backSentences": [
+    "So Musa woke up in the city of Pharaoh fearful, watching for news of what the people were saying about his affair and the affair of the one he killed, and he saw his companion of yesterday fighting another man of the Egyptians, and seeking his help, Musa said to him: Indeed you, truly, are greatly astray, plainly in error."
+   ],
+   "backTranslation": "So Musa woke up in the city of Pharaoh fearful, watching for news of what the people were saying about his affair and the affair of the one he killed, and he saw his companion of yesterday fighting another man of the Egyptians, and seeking his help, Musa said to him: Indeed you, truly, are greatly astray, plainly in error.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:20",
+   "ar": "وجاء رجل من آخر المدينة يسعى، قال يا موسى: إن أشراف قوم فرعون يتآمرون بقتلك، ويتشاورون، فاخرج من هذه المدينة، إني لك من الناصحين المشفقين عليك.",
+   "sentences": [
+    "Wani mutum kuma ya zo daga ƙarshen birnin yanã taliya da gaggãwa, ya ce: Yã Mũsã, lalle shũgabannin mutãnen Fir'auna sunã yin shãwara game da kashe ka, kuma sunã yin shãwara a tsakãninsu, sabõda haka ka fita daga wannan birnin, lalle nĩ, inã daga cikin mãsu nasĩha, mãsu tausayi gare ka."
+   ],
+   "text": "Wani mutum kuma ya zo daga ƙarshen birnin yanã taliya da gaggãwa, ya ce: Yã Mũsã, lalle shũgabannin mutãnen Fir'auna sunã yin shãwara game da kashe ka, kuma sunã yin shãwara a tsakãninsu, sabõda haka ka fita daga wannan birnin, lalle nĩ, inã daga cikin mãsu nasĩha, mãsu tausayi gare ka.",
+   "backSentences": [
+    "And a man came from the far end of the city running, he said: O Musa, indeed the nobles of the people of Pharaoh are consulting about killing you, and are consulting among themselves, so leave this city, indeed I am among the advisers, those compassionate toward you."
+   ],
+   "backTranslation": "And a man came from the far end of the city running, he said: O Musa, indeed the nobles of the people of Pharaoh are consulting about killing you, and are consulting among themselves, so leave this city, indeed I am among the advisers, those compassionate toward you.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:22",
+   "ar": "ولما قصد موسى بلاد \"مدين\" وخرج من سلطان فرعون قال: عسى ربي أن يرشدني خير طريق إلى \"مدين\".",
+   "sentences": [
+    "Kuma a lõkacin da Mũsã ya nufi ƙasar “Madyana” kuma ya fita daga ikon Fir'auna, ya ce: Inã fatan Ubangijina Ya shiryar da ni mafi alhẽrin hanya zuwa “Madyana”."
+   ],
+   "text": "Kuma a lõkacin da Mũsã ya nufi ƙasar “Madyana” kuma ya fita daga ikon Fir'auna, ya ce: Inã fatan Ubangijina Ya shiryar da ni mafi alhẽrin hanya zuwa “Madyana”.",
+   "backSentences": [
+    "And when Musa headed for the land of “Madyan” and left the authority of Pharaoh, he said: I hope my Lord will guide me to the best road to “Madyan”."
+   ],
+   "backTranslation": "And when Musa headed for the land of “Madyan” and left the authority of Pharaoh, he said: I hope my Lord will guide me to the best road to “Madyan”.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:24",
+   "ar": "فسقى موسى للمرأتين ماشيتهما، ثم تولى إلى ظل شجرة فاستظلَّ بها وقال: رب إني مفتقر إلى ما تسوقه إليَّ مِن أي خير كان، كالطعام. وكان قد اشتد به الجوع.",
+   "sentences": [
+    "Sai Mũsã ya shãyar wa mãtan biyun dabbõbinsu, sa'an nan ya jũya zuwa inuwar itãciya, ya yi inuwa da ita, ya ce: Yã Ubangijĩna, lalle nĩ, mai bukãta ne ga abin da Kake kãwo mini daga kõwane alhẽri, kamar abinci.",
+    "Kuma yunwa ta yi masa tsanani."
+   ],
+   "text": "Sai Mũsã ya shãyar wa mãtan biyun dabbõbinsu, sa'an nan ya jũya zuwa inuwar itãciya, ya yi inuwa da ita, ya ce: Yã Ubangijĩna, lalle nĩ, mai bukãta ne ga abin da Kake kãwo mini daga kõwane alhẽri, kamar abinci. Kuma yunwa ta yi masa tsanani.",
+   "backSentences": [
+    "So Musa watered their animals for the two women, then he turned to the shade of a tree, and took shade by it, and said: My Lord, indeed I am in need of what You bring me of any good, such as food.",
+    "And hunger had become severe upon him."
+   ],
+   "backTranslation": "So Musa watered their animals for the two women, then he turned to the shade of a tree, and took shade by it, and said: My Lord, indeed I am in need of what You bring me of any good, such as food. And hunger had become severe upon him.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:25",
+   "ar": "فجاءت إحدى المرأتين اللتين سقى لهما تسير إليه في حياء، قالت: إن أبي يدعوك ليعطيك أجر ما سقيت لنا، فمضى موسى معها إلى أبيها، فلما جاء أباها وقصَّ عليه قصصه مع فرعون وقومه، قال له أبوها: لا تَخَفْ نجوت من القوم الظالمين، وهم فرعون وقومه؛ إذ لا سلطان لهم بأرضنا.",
+   "sentences": [
+    "Sai ɗaya daga cikin mãtan biyu waɗanda ya shãyar musu ta zo masa, tanã tafiya da kunya, ta ce: Lalle ubãna yanã kiran ka dõmin ya sãka maka ijãrar abin da ka shãyar sabõda mu, sai Mũsã ya tafi tãre da ita zuwa ga ubanta, to, a lõkacin da ya zo wurin ubanta, kuma ya ba shi lãbãrinsa da Fir'auna da mutãnensa, ubanta ya ce masa: “Kada ka ji tsõro, kã tsĩra daga mutãne azzãlumai” [Sũrar Al-Qasas 28:25, ma'anar Alƙur'ãni ta Gummi], su ne Fir'auna da mutãnensa;",
+    "dõmin bãbu wani ikon sarauta a gare su a ƙasarmu."
+   ],
+   "text": "Sai ɗaya daga cikin mãtan biyu waɗanda ya shãyar musu ta zo masa, tanã tafiya da kunya, ta ce: Lalle ubãna yanã kiran ka dõmin ya sãka maka ijãrar abin da ka shãyar sabõda mu, sai Mũsã ya tafi tãre da ita zuwa ga ubanta, to, a lõkacin da ya zo wurin ubanta, kuma ya ba shi lãbãrinsa da Fir'auna da mutãnensa, ubanta ya ce masa: “Kada ka ji tsõro, kã tsĩra daga mutãne azzãlumai” [Sũrar Al-Qasas 28:25, ma'anar Alƙur'ãni ta Gummi], su ne Fir'auna da mutãnensa; dõmin bãbu wani ikon sarauta a gare su a ƙasarmu.",
+   "backSentences": [
+    "So one of the two women for whom he had watered came to him, walking with shyness, she said: Indeed my father is calling you so that he may repay you the wage for what you watered for us, so Musa went with her to her father, and when he came to her father, and told him his story with Pharaoh and his people, her father said to him: “Kada ka ji tsõro, kã tsĩra daga mutãne azzãlumai” [Surah Al-Qasas 28:25, Gummi's translation of the meanings], they are Pharaoh and his people;",
+    "because they have no authority over our land."
+   ],
+   "backTranslation": "So one of the two women for whom he had watered came to him, walking with shyness, she said: Indeed my father is calling you so that he may repay you the wage for what you watered for us, so Musa went with her to her father, and when he came to her father, and told him his story with Pharaoh and his people, her father said to him: “Kada ka ji tsõro, kã tsĩra daga mutãne azzãlumai” [Surah Al-Qasas 28:25, Gummi's translation of the meanings], they are Pharaoh and his people; because they have no authority over our land.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "28:25",
+     "sura": 28,
+     "aya": 25,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kada ka ji tsõro, kã tsĩra daga mutãne azzãlumai",
+     "ar": "لَا تَخَفْ نَجَوْتَ مِنَ الْقَوْمِ الظَّالِمِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:28:27",
    "ar": "قال الشيخ لموسى: إني أريد أن أزوِّجك إحدى ابنتيَّ هاتين، على أن تكون أجيرًا لي في رعي ماشيتي ثماني سنين مقابل ذلك، فإن أكملت عشر سنين فإحسان من عندك، وما أريد أن أشق عليك بجعلها عشرا، ستجدني إن شاء الله من الصالحين في حسن الصحبة والوفاء بما قلتُ.",
    "sentences": [
