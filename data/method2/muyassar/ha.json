@@ -10,6 +10,737 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:27:1",
+   "ar": "(طس) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Ta Sin) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Ta Sin) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Ta Sin) The discussion of the disconnected letters has already preceded, at the beginning of Surat Al-Baqarah."
+   ],
+   "backTranslation": "(Ta Sin) The discussion of the disconnected letters has already preceded, at the beginning of Surat Al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:2",
+   "ar": "وهي آيات ترشد إلى طريق الفوز في الدنيا والآخرة، وتبشر بحسن الثواب للمؤمنين الذين صَدَّقوا بها، واهتدَوْا بهديها، الذين يقيمون الصلوات الخمس كاملة الأركان، مستوفية الشروط، ويؤدون الزكاة المفروضة لمستحقيها، وهم يوقنون بالحياة الآخرة، وما فيها مِن ثواب وعقاب.",
+   "sentences": [
+    "Kuma su ãyõyi ne waɗanda suke shiryarwa zuwa hanyar cin nasara a dũniya da Lãhira, kuma sunã bãyar da bushãra ga kyakkyawan lãda ga mũminai waɗanda suka gaskata da su, kuma suka shiryu da shiriyarsu, waɗanda suke tsayar da salloli biyar cikakkun rukunõninsu, cikakkun sharuɗɗa, kuma suke bãyar da zakka wadda aka farlanta ga waɗanda suka cancanta, kuma sũ sunã yin yaƙĩni da rãyuwar Lãhira da abin da yake a cikinta na lãda da uƙũba."
+   ],
+   "text": "Kuma su ãyõyi ne waɗanda suke shiryarwa zuwa hanyar cin nasara a dũniya da Lãhira, kuma sunã bãyar da bushãra ga kyakkyawan lãda ga mũminai waɗanda suka gaskata da su, kuma suka shiryu da shiriyarsu, waɗanda suke tsayar da salloli biyar cikakkun rukunõninsu, cikakkun sharuɗɗa, kuma suke bãyar da zakka wadda aka farlanta ga waɗanda suka cancanta, kuma sũ sunã yin yaƙĩni da rãyuwar Lãhira da abin da yake a cikinta na lãda da uƙũba.",
+   "backSentences": [
+    "And they are verses that guide to the path of success in this world and the Hereafter, and give glad tidings of a good reward to the believers who believed in them and were guided by their guidance, who establish the five prayers complete in their pillars, fulfilling the conditions, and pay the obligatory zakah to those who deserve it, and they are certain of the life of the Hereafter and what is in it of reward and punishment."
+   ],
+   "backTranslation": "And they are verses that guide to the path of success in this world and the Hereafter, and give glad tidings of a good reward to the believers who believed in them and were guided by their guidance, who establish the five prayers complete in their pillars, fulfilling the conditions, and pay the obligatory zakah to those who deserve it, and they are certain of the life of the Hereafter and what is in it of reward and punishment.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.muminun",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:3",
+   "ar": "وهي آيات ترشد إلى طريق الفوز في الدنيا والآخرة، وتبشر بحسن الثواب للمؤمنين الذين صَدَّقوا بها، واهتدَوْا بهديها، الذين يقيمون الصلوات الخمس كاملة الأركان، مستوفية الشروط، ويؤدون الزكاة المفروضة لمستحقيها، وهم يوقنون بالحياة الآخرة، وما فيها مِن ثواب وعقاب.",
+   "sentences": [
+    "Kuma su ãyõyi ne waɗanda suke shiryarwa zuwa hanyar cin nasara a dũniya da Lãhira, kuma sunã bãyar da bushãra ga kyakkyawan lãda ga mũminai waɗanda suka gaskata da su, kuma suka shiryu da shiriyarsu, waɗanda suke tsayar da salloli biyar cikakkun rukunõninsu, cikakkun sharuɗɗa, kuma suke bãyar da zakka wadda aka farlanta ga waɗanda suka cancanta, kuma sũ sunã yin yaƙĩni da rãyuwar Lãhira da abin da yake a cikinta na lãda da uƙũba."
+   ],
+   "text": "Kuma su ãyõyi ne waɗanda suke shiryarwa zuwa hanyar cin nasara a dũniya da Lãhira, kuma sunã bãyar da bushãra ga kyakkyawan lãda ga mũminai waɗanda suka gaskata da su, kuma suka shiryu da shiriyarsu, waɗanda suke tsayar da salloli biyar cikakkun rukunõninsu, cikakkun sharuɗɗa, kuma suke bãyar da zakka wadda aka farlanta ga waɗanda suka cancanta, kuma sũ sunã yin yaƙĩni da rãyuwar Lãhira da abin da yake a cikinta na lãda da uƙũba.",
+   "backSentences": [
+    "And they are verses that guide to the path of success in this world and the Hereafter, and give glad tidings of a good reward to the believers who believed in them and were guided by their guidance, who establish the five prayers complete in their pillars, fulfilling the conditions, and pay the obligatory zakah to those who deserve it, and they are certain of the life of the Hereafter and what is in it of reward and punishment."
+   ],
+   "backTranslation": "And they are verses that guide to the path of success in this world and the Hereafter, and give glad tidings of a good reward to the believers who believed in them and were guided by their guidance, who establish the five prayers complete in their pillars, fulfilling the conditions, and pay the obligatory zakah to those who deserve it, and they are certain of the life of the Hereafter and what is in it of reward and punishment.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.muminun",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:4",
+   "ar": "إن الذين لا يُصَدِّقون بالدار الآخرة، ولا يعملون لها حسَّنَّا لهم أعمالهم السيئة، فرأوها حسنة، فهم يترددون فيها متحيِّرين. أولئك الذين لهم العذاب السيِّئ في الدنيا قتلا وأَسْرًا وذُلا وهزيمةً، وهم في الآخرة أشد الناس خسرانًا.",
+   "sentences": [
+    "Lalle waɗanda bã su yin ĩmãni da Lãhira, kuma bã su yin aiki dõminta, Mun ƙawãta musu ayyukansu mũnãnu, sai suka gan su kyawawa, sabõda haka sunã ɗimuwa a cikinsu, sunã mãsu rikicewa.",
+    "Waɗannan ne waɗanda suke da mugunyar azãba a dũniya, kisa da kamu da wulãkanci da shan kashi, kuma sũ a Lãhira sũ ne mafi tsananin hasãra a cikin mutãne."
+   ],
+   "text": "Lalle waɗanda bã su yin ĩmãni da Lãhira, kuma bã su yin aiki dõminta, Mun ƙawãta musu ayyukansu mũnãnu, sai suka gan su kyawawa, sabõda haka sunã ɗimuwa a cikinsu, sunã mãsu rikicewa. Waɗannan ne waɗanda suke da mugunyar azãba a dũniya, kisa da kamu da wulãkanci da shan kashi, kuma sũ a Lãhira sũ ne mafi tsananin hasãra a cikin mutãne.",
+   "backSentences": [
+    "Indeed those who do not believe in the Hereafter, and do not work for it, We made their evil deeds appear fair to them, so they saw them as good, so they are bewildered in them, confused.",
+    "Those are the ones who have the evil punishment in this world, killing, capture, humiliation and defeat, and in the Hereafter they are the greatest losers among people."
+   ],
+   "backTranslation": "Indeed those who do not believe in the Hereafter, and do not work for it, We made their evil deeds appear fair to them, so they saw them as good, so they are bewildered in them, confused. Those are the ones who have the evil punishment in this world, killing, capture, humiliation and defeat, and in the Hereafter they are the greatest losers among people.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:5",
+   "ar": "إن الذين لا يُصَدِّقون بالدار الآخرة، ولا يعملون لها حسَّنَّا لهم أعمالهم السيئة، فرأوها حسنة، فهم يترددون فيها متحيِّرين. أولئك الذين لهم العذاب السيِّئ في الدنيا قتلا وأَسْرًا وذُلا وهزيمةً، وهم في الآخرة أشد الناس خسرانًا.",
+   "sentences": [
+    "Lalle waɗanda bã su yin ĩmãni da Lãhira, kuma bã su yin aiki dõminta, Mun ƙawãta musu ayyukansu mũnãnu, sai suka gan su kyawawa, sabõda haka sunã ɗimuwa a cikinsu, sunã mãsu rikicewa.",
+    "Waɗannan ne waɗanda suke da mugunyar azãba a dũniya, kisa da kamu da wulãkanci da shan kashi, kuma sũ a Lãhira sũ ne mafi tsananin hasãra a cikin mutãne."
+   ],
+   "text": "Lalle waɗanda bã su yin ĩmãni da Lãhira, kuma bã su yin aiki dõminta, Mun ƙawãta musu ayyukansu mũnãnu, sai suka gan su kyawawa, sabõda haka sunã ɗimuwa a cikinsu, sunã mãsu rikicewa. Waɗannan ne waɗanda suke da mugunyar azãba a dũniya, kisa da kamu da wulãkanci da shan kashi, kuma sũ a Lãhira sũ ne mafi tsananin hasãra a cikin mutãne.",
+   "backSentences": [
+    "Indeed those who do not believe in the Hereafter, and do not work for it, We made their evil deeds appear fair to them, so they saw them as good, so they are bewildered in them, confused.",
+    "Those are the ones who have the evil punishment in this world, killing, capture, humiliation and defeat, and in the Hereafter they are the greatest losers among people."
+   ],
+   "backTranslation": "Indeed those who do not believe in the Hereafter, and do not work for it, We made their evil deeds appear fair to them, so they saw them as good, so they are bewildered in them, confused. Those are the ones who have the evil punishment in this world, killing, capture, humiliation and defeat, and in the Hereafter they are the greatest losers among people.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:7",
+   "ar": "اذكر قصة موسى حين قال لأهله في مسيره من \"مدين\" إلى \"مصر\": إني أبصَرْتُ نارًا سآتيكم منها بخبر يدلنا على الطريق، أو آتيكم بشعلة نار؛ كي تستدفئوا بها من البرد.",
+   "sentences": [
+    "Ka tuna lãbarin Mũsã a lõkacin da ya ce wa iyãlinsa a tafiyarsa daga Madyana zuwa Masar: Lalle nĩ, nã ga wuta, zan kãwo muku lãbari daga gare ta wanda zai nũna mana hanya, kõ kuwa in zo muku da tartsatsin wuta;",
+    "dõmin ku ji ɗumi da ita daga sanyi."
+   ],
+   "text": "Ka tuna lãbarin Mũsã a lõkacin da ya ce wa iyãlinsa a tafiyarsa daga Madyana zuwa Masar: Lalle nĩ, nã ga wuta, zan kãwo muku lãbari daga gare ta wanda zai nũna mana hanya, kõ kuwa in zo muku da tartsatsin wuta; dõmin ku ji ɗumi da ita daga sanyi.",
+   "backSentences": [
+    "Remember the story of Moses when he said to his family on his journey from Madyan to Egypt: Indeed I saw a fire, I will come to you from it with news that will show us the way, or I will come to you with a spark of fire;",
+    "so that you may warm yourselves by it from the cold."
+   ],
+   "backTranslation": "Remember the story of Moses when he said to his family on his journey from Madyan to Egypt: Indeed I saw a fire, I will come to you from it with news that will show us the way, or I will come to you with a spark of fire; so that you may warm yourselves by it from the cold.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:8",
+   "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
+   "sentences": [
+    "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba.",
+    "Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa.",
+    "Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini;",
+    "dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi."
+   ],
+   "text": "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba. Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa. Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini; dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi.",
+   "backSentences": [
+    "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him.",
+    "O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation.",
+    "And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood;",
+    "to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him."
+   ],
+   "backTranslation": "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him. O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation. And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood; to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.ibadah",
+    "m.malaikah",
+    "m.musa",
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:10",
+     "sura": 27,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na",
+     "ar": "لَا تَخَفْ إِنِّي لَا يَخَافُ لَدَيَّ الْمُرْسَلُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari",
+     "ar": "وَأَدْخِلْ يَدَكَ فِي جَيْبِكَ تَخْرُجْ بَيْضَاءَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bãbu wata cũta",
+     "ar": "مِنْ غَيْرِ سُوءٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:9",
+   "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
+   "sentences": [
+    "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba.",
+    "Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa.",
+    "Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini;",
+    "dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi."
+   ],
+   "text": "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba. Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa. Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini; dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi.",
+   "backSentences": [
+    "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him.",
+    "O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation.",
+    "And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood;",
+    "to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him."
+   ],
+   "backTranslation": "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him. O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation. And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood; to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.ibadah",
+    "m.malaikah",
+    "m.musa",
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:10",
+     "sura": 27,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na",
+     "ar": "لَا تَخَفْ إِنِّي لَا يَخَافُ لَدَيَّ الْمُرْسَلُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari",
+     "ar": "وَأَدْخِلْ يَدَكَ فِي جَيْبِكَ تَخْرُجْ بَيْضَاءَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bãbu wata cũta",
+     "ar": "مِنْ غَيْرِ سُوءٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:10",
+   "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
+   "sentences": [
+    "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba.",
+    "Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa.",
+    "Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini;",
+    "dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi."
+   ],
+   "text": "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba. Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa. Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini; dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi.",
+   "backSentences": [
+    "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him.",
+    "O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation.",
+    "And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood;",
+    "to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him."
+   ],
+   "backTranslation": "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him. O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation. And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood; to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.ibadah",
+    "m.malaikah",
+    "m.musa",
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:10",
+     "sura": 27,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na",
+     "ar": "لَا تَخَفْ إِنِّي لَا يَخَافُ لَدَيَّ الْمُرْسَلُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari",
+     "ar": "وَأَدْخِلْ يَدَكَ فِي جَيْبِكَ تَخْرُجْ بَيْضَاءَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bãbu wata cũta",
+     "ar": "مِنْ غَيْرِ سُوءٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:11",
+   "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
+   "sentences": [
+    "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba.",
+    "Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa.",
+    "Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini;",
+    "dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi."
+   ],
+   "text": "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba. Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa. Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini; dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi.",
+   "backSentences": [
+    "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him.",
+    "O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation.",
+    "And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood;",
+    "to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him."
+   ],
+   "backTranslation": "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him. O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation. And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood; to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.ibadah",
+    "m.malaikah",
+    "m.musa",
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:10",
+     "sura": 27,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na",
+     "ar": "لَا تَخَفْ إِنِّي لَا يَخَافُ لَدَيَّ الْمُرْسَلُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari",
+     "ar": "وَأَدْخِلْ يَدَكَ فِي جَيْبِكَ تَخْرُجْ بَيْضَاءَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bãbu wata cũta",
+     "ar": "مِنْ غَيْرِ سُوءٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:12",
+   "ar": "فلما جاء موسى النارَ ناداه الله وأخبره أن هذا مكانٌ قدَّسه الله وباركه فجعله موضعًا لتكليم موسى وإرساله، وأن الله بارك مَن في النار ومَن حولها مِنَ الملائكة، وتنزيهًا لله رب الخلائق عما لا يليق به. يا موسى إنه أنا الله المستحق للعبادة وحدي، العزيز الغالب في انتقامي من أعدائي، الحكيم في تدبير خلقي. وألق عصاك فألقاها فصارت حية، فلما رآها تتحرك في خفة تَحَرُّكَ الحية السريعة ولَّى هاربًا ولم يرجع إليها، فطمأنه الله بقوله: يا موسى لا تَخَفْ، إني لا يخاف لديَّ من أرسلتهم برسالتي، لكن مَن تجاوز الحدَّ بذنب، ثم تاب فبدَّل حُسْن التوبة بعد قبح الذنب، فإني غفور له رحيم به، فلا ييئس أحدٌ من رحمة الله ومغفرته. وأدخل يدك في جيبك تخرج بيضاء كالثلج من غير بَرَص في جملة تسع معجزات، وهي مع اليد: العصا، والسنون، ونقص الثمرات، والطوفان، والجراد، والقُمَّل، والضفادع، والدم؛ لتأييدك في رسالتك إلى فرعون وقومه، إنهم كانوا قومًا خارجين عن أمر الله كافرين به.",
+   "sentences": [
+    "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba.",
+    "Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa.",
+    "Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini;",
+    "dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi."
+   ],
+   "text": "Sa'an nan lõkacin da Mũsã ya zo wurin wutar, Allah Ya kirã shi, kuma Ya sanar da shi cẽwa wannan wuri ne wanda Allah Ya tsarkake shi, kuma Ya yi masa albarka, sai Ya sanya shi wurin yin magana da Mũsã da manzancinsa, kuma cẽwa Allah Ya yi albarka ga wanda yake a cikin wutar da wanda yake a gẽfenta daga mala'iku, kuma tsarkakẽwa ga Allah Ubangijin halittu daga abin da bai dace da Shi ba. Yã Mũsã, lalle shi, Nĩ ne Allah, Wanda Ya cancanci bauta Ni kaɗai, Mabuwãyi, Mai rinjãye a cikin yin azãbar rãmuwa daga maƙiyãNa, Mai hikima a cikin tsara halittãTa. Kuma ka jẽfa sandarka, sai ya jẽfa ta, sai ta zama macijiya, to, da ya gan ta tanã motsi da sauƙi kamar macijiya mai gaggãwa, ya jũya yanã gudu bai kõma gare ta ba, sai Allah Ya kwantar masa da hankali da faɗinSa: Yã Mũsã, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Sũrar An-Naml 27:10, ma'anar Alƙur'ãni ta Gummi] – wato waɗanda Na aika da manzancinNa –, sai dai wanda ya wuce iyaka da laifi, sa'an nan ya tũba, sai ya musanya kyau da tũba a bãyan mũnin laifi, sai lalle Nĩ Mai gãfara ne a gare shi, Mai jin ƙai a gare shi, sabõda haka kada kõwa ya yanke ƙauna daga rahamar Allah da gãfararSa. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] kamar ƙanƙara, “bãbu wata cũta” [Sũrar An-Naml 27:12, ma'anar Alƙur'ãni ta Gummi] wato kuturta, a cikin jimlar mu'ujizõji tara, wato tãre da hannu: sanda, da shẽkaru na fari, da ƙarancin 'ya'yan itãce, ambaliya, fãra, ƙwarƙwata, kwãɗi, jini; dõmin ƙarfafa ka a cikin manzancinka wurin Fir'auna da jama'arsa, lalle sũ sun kasance mutãne mãsu fita daga umurnin Allah, kãfirai ne da Shi.",
+   "backSentences": [
+    "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him.",
+    "O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation.",
+    "And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness.",
+    "“Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood;",
+    "to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him."
+   ],
+   "backTranslation": "Then when Moses came to the fire, Allah called him and informed him that this is a place that Allah has sanctified and blessed, and made it a place for speaking to Moses and sending him, and that Allah blessed whoever is in the fire and whoever is around it of the angels, and glorification of Allah, Lord of the creation, above what is not fitting for Him. O Moses, indeed He, I am Allah, Who deserves worship, I alone, the Almighty, Who prevails in carrying out My retribution against My enemies, the Wise in the ordering of My creation. And throw your staff, so he threw it, and it became a snake, and when he saw it moving swiftly like the movement of a quick snake, he turned away fleeing and did not return to it, so Allah calmed him with His saying: O Moses, “Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na” [Surah An-Naml 27:10, Gummi's translation of the meanings] – that is, those I sent with My message –, except one who transgressed with a sin, then repented, so he exchanged goodness for the evil of the sin, then indeed I am Forgiving to him, Merciful to him, so let no one despair of the mercy of Allah and His forgiveness. “Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari” [Surah An-Naml 27:12, Gummi's translation of the meanings] like snow, “bãbu wata cũta” [Surah An-Naml 27:12, Gummi's translation of the meanings] that is leprosy, among nine miracles, that is with the hand: the staff, the years of drought, the lack of fruits, the flood, the locusts, the lice, the frogs, the blood; to support you in your mission to Pharaoh and his people, indeed they were a people departing from the command of Allah, disbelieving in Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.ibadah",
+    "m.malaikah",
+    "m.musa",
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:10",
+     "sura": 27,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kada ka ji tsõro lalle Ni, Manzanni bã sujin tsõro a wuri Na",
+     "ar": "لَا تَخَفْ إِنِّي لَا يَخَافُ لَدَيَّ الْمُرْسَلُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari",
+     "ar": "وَأَدْخِلْ يَدَكَ فِي جَيْبِكَ تَخْرُجْ بَيْضَاءَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:12",
+     "sura": 27,
+     "aya": 12,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "bãbu wata cũta",
+     "ar": "مِنْ غَيْرِ سُوءٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:13",
+   "ar": "فلما جاءتهم هذه المعجزات ظاهرة بيِّنة يبصر بها مَن نظر إليها حقيقةَ ما دلت عليه، قالوا: هذا سحرٌ واضحٌ بيِّن.",
+   "sentences": [
+    "To, a lõkacin da waɗannan mu'ujizõji suka zo musu bayyanannu, wanda wanda ya dũba su yanã ganin gaskiyar abin da suke nũnãwa da su, suka ce: Wannan sihiri ne a fili, bayyananne."
+   ],
+   "text": "To, a lõkacin da waɗannan mu'ujizõji suka zo musu bayyanannu, wanda wanda ya dũba su yanã ganin gaskiyar abin da suke nũnãwa da su, suka ce: Wannan sihiri ne a fili, bayyananne.",
+   "backSentences": [
+    "So when these miracles came to them manifest, by which whoever looked at them sees the truth of what they indicate, they said: This is plain magic, clear."
+   ],
+   "backTranslation": "So when these miracles came to them manifest, by which whoever looked at them sees the truth of what they indicate, they said: This is plain magic, clear.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:14",
+   "ar": "وكذَّبوا بالمعجزات التسع الواضحة الدلالة على صدق موسى في نبوته وصدق دعوته، وأنكروا بألسنتهم أن تكون من عند الله، وقد استيقنوها في قلوبهم اعتداءً على الحق وتكبرًا على الاعتراف به، فانظر -أيها الرسول- كيف كان مصير الذين كفروا بآيات الله وأفسدوا في الأرض، إذ أغرقهم الله في البحر؟ وفي ذلك عبرة لمن يعتبر.",
+   "sentences": [
+    "Kuma suka ƙaryata mu'ujizõji tara waɗanda dalĩlinsu a kan gaskiyar Mũsã a cikin Annabcinsa da gaskiyar kiransa yake bayyananne, kuma suka musunta da harsunansu cẽwa sun kasance daga wurin Allah, alhãli kuwa zukãtansu sun tabbatar da su, dõmin zãlunci a kan gaskiya da girman kai a kan amincẽwa da ita, sai ka dũbi – yã kai Manzo – yadda ãƙibar waɗanda suka kãfirta da ãyõyin Allah kuma suka yi ɓarna a cikin ƙasa ta kasance, a lõkacin da Allah Ya nutsar da su a tẽku?",
+    "Kuma a cikin wannan akwai darasi ga wanda yake ɗaukar darasi."
+   ],
+   "text": "Kuma suka ƙaryata mu'ujizõji tara waɗanda dalĩlinsu a kan gaskiyar Mũsã a cikin Annabcinsa da gaskiyar kiransa yake bayyananne, kuma suka musunta da harsunansu cẽwa sun kasance daga wurin Allah, alhãli kuwa zukãtansu sun tabbatar da su, dõmin zãlunci a kan gaskiya da girman kai a kan amincẽwa da ita, sai ka dũbi – yã kai Manzo – yadda ãƙibar waɗanda suka kãfirta da ãyõyin Allah kuma suka yi ɓarna a cikin ƙasa ta kasance, a lõkacin da Allah Ya nutsar da su a tẽku? Kuma a cikin wannan akwai darasi ga wanda yake ɗaukar darasi.",
+   "backSentences": [
+    "And they denied the nine miracles whose evidence of the truth of Moses in his prophethood and the truth of his call is clear, and denied with their tongues that they were from Allah, while their hearts were certain of them, out of wrongdoing against the truth and arrogance against acknowledging it, so look – O Messenger – at how the outcome was for those who disbelieved in the signs of Allah and spread corruption in the earth, when Allah drowned them in the sea?",
+    "And in that there is a lesson for whoever takes a lesson."
+   ],
+   "backTranslation": "And they denied the nine miracles whose evidence of the truth of Moses in his prophethood and the truth of his call is clear, and denied with their tongues that they were from Allah, while their hearts were certain of them, out of wrongdoing against the truth and arrogance against acknowledging it, so look – O Messenger – at how the outcome was for those who disbelieved in the signs of Allah and spread corruption in the earth, when Allah drowned them in the sea? And in that there is a lesson for whoever takes a lesson.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:16",
+   "ar": "وورث سليمان أباه داود في النبوة والعلم والملك، وقال سليمان لقومه: يا أيها الناس عُلِّمنا وفُهِّمنا كلام الطير، وأُعطينا مِن كل شيء تدعو إليه الحاجة، إن هذا الذي أعطانا الله تعالى إياه لهو الفضل الواضح الذي يُمَيِّزنا على مَن سوانا.",
+   "sentences": [
+    "Kuma Sulaimãn ya gãji ubansa Dãwũda a Annabci da ilmi da mulki, kuma Sulaimãn ya ce wa mutãnensa: Yã ku mutãne, an bã mu ilmi da fahimta game da maganar tsuntsãye, an kuma bã mu daga dukan abin da bukãta take kira zuwa gare shi, lalle wannan wanda Allah Maɗaukaki Ya bã mu shi, haƙĩƙa shi ne falala bayyananna wadda take bambanta mu a kan waɗanda bã mu ba."
+   ],
+   "text": "Kuma Sulaimãn ya gãji ubansa Dãwũda a Annabci da ilmi da mulki, kuma Sulaimãn ya ce wa mutãnensa: Yã ku mutãne, an bã mu ilmi da fahimta game da maganar tsuntsãye, an kuma bã mu daga dukan abin da bukãta take kira zuwa gare shi, lalle wannan wanda Allah Maɗaukaki Ya bã mu shi, haƙĩƙa shi ne falala bayyananna wadda take bambanta mu a kan waɗanda bã mu ba.",
+   "backSentences": [
+    "And Solomon inherited his father David in prophethood, knowledge and kingship, and Solomon said to his people: O people, we have been taught, and made to understand, the speech of birds, and we have been given of everything that need calls for; indeed this which Allah the Exalted gave us is the clear favour that distinguishes us over those other than us."
+   ],
+   "backTranslation": "And Solomon inherited his father David in prophethood, knowledge and kingship, and Solomon said to his people: O people, we have been taught, and made to understand, the speech of birds, and we have been given of everything that need calls for; indeed this which Allah the Exalted gave us is the clear favour that distinguishes us over those other than us.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:17",
+   "ar": "وجُمِع لسليمان جنوده من الجن والإنس والطير في مسيرة لهم، فهم على كثرتهم لم يكونوا مهمَلين، بل كان على كل جنس من يَرُدُّ أولهم على آخرهم؛ كي يقفوا جميعًا منتظمين.",
+   "sentences": [
+    "Kuma aka tattara “dõmin Sulaimãn, rundunõninsa, daga aljannu da mutãne da tsuntsãye” [Sũrar An-Naml 27:17, ma'anar Alƙur'ãni ta Gummi] a cikin tafiyarsu, sai sũ, a kan yawansu, ba a bar su a watse ba, a'a, a kan kõwane jinsi akwai wanda yake mayar da farkonsu zuwa ƙarshensu;",
+    "dõmin su tsaya duka a jere."
+   ],
+   "text": "Kuma aka tattara “dõmin Sulaimãn, rundunõninsa, daga aljannu da mutãne da tsuntsãye” [Sũrar An-Naml 27:17, ma'anar Alƙur'ãni ta Gummi] a cikin tafiyarsu, sai sũ, a kan yawansu, ba a bar su a watse ba, a'a, a kan kõwane jinsi akwai wanda yake mayar da farkonsu zuwa ƙarshensu; dõmin su tsaya duka a jere.",
+   "backSentences": [
+    "And were gathered “dõmin Sulaimãn, rundunõninsa, daga aljannu da mutãne da tsuntsãye” [Surah An-Naml 27:17, Gummi's translation of the meanings] on their march, and they, despite their numbers, were not left scattered, rather over every kind there was one who would turn back the first of them onto the last of them;",
+    "so that they would all stand in order."
+   ],
+   "backTranslation": "And were gathered “dõmin Sulaimãn, rundunõninsa, daga aljannu da mutãne da tsuntsãye” [Surah An-Naml 27:17, Gummi's translation of the meanings] on their march, and they, despite their numbers, were not left scattered, rather over every kind there was one who would turn back the first of them onto the last of them; so that they would all stand in order.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:17",
+     "sura": 27,
+     "aya": 17,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dõmin Sulaimãn, rundunõninsa, daga aljannu da mutãne da tsuntsãye",
+     "ar": "لِسُلَيْمَانَ جُنُودُهُ مِنَ الْجِنِّ وَالْإِنسِ وَالطَّيْرِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:18",
+   "ar": "حتى إذا بلغوا وادي النمل قالت نملة: يا أيها النمل ادخلوا مساكنكم لا يهلكنَّكم سليمان وجنوده، وهم لا يعلمون بذلك. فتبسم ضاحكًا من قول هذه النملة لفهمها واهتدائها إلى تحذير النمل، واستشعر نعمة الله عليه، فتوجَّه إليه داعيًا: ربِّ ألْهِمْني، ووفقني، أن أشكر نعمتك التي أنعمت عليَّ وعلى والديَّ، وأن أعمل عملا صالحًا ترضاه مني، وأدخلني برحمتك في نعيم جنتك مع عبادك الصالحين الذين ارتضيت أعمالهم.",
+   "sentences": [
+    "Har a lõkacin da suka isa “rãfin turũruwa wata turũruwa ta ce” [Sũrar An-Naml 27:18, ma'anar Alƙur'ãni ta Gummi]: Yã kũ jama'ar turũruwa, “Ku shiga gidãjenku” [Sũrar An-Naml 27:18, ma'anar Alƙur'ãni ta Gummi], kada Sulaimãn da rundunõninsa su hallaka ku, alhãli sũ bã su sani ba a kan haka.",
+    "Sai ya yi murmushi yanã dãriya sabõda maganar wannan turũruwa dõmin fahimtarta da shiryuwarta zuwa gargaɗin turũruwa, kuma ya ji ni'imar Allah a kansa, sai ya fuskanci Allah yanã mai addu'a: Yã Ubangijĩna, Ka cũsa mini, kuma Ka ba ni nasara, “in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi” [Sũrar An-Naml 27:19, ma'anar Alƙur'ãni ta Gummi], daga gare ni, “kuma Ka shigar da ni, sabõda rahamarKa, a cikin” [Sũrar An-Naml 27:19, ma'anar Alƙur'ãni ta Gummi] ni'imar AljannarKa tãre da bãyinKa sãlihai waɗanda Ka yarda da ayyukansu."
+   ],
+   "text": "Har a lõkacin da suka isa “rãfin turũruwa wata turũruwa ta ce” [Sũrar An-Naml 27:18, ma'anar Alƙur'ãni ta Gummi]: Yã kũ jama'ar turũruwa, “Ku shiga gidãjenku” [Sũrar An-Naml 27:18, ma'anar Alƙur'ãni ta Gummi], kada Sulaimãn da rundunõninsa su hallaka ku, alhãli sũ bã su sani ba a kan haka. Sai ya yi murmushi yanã dãriya sabõda maganar wannan turũruwa dõmin fahimtarta da shiryuwarta zuwa gargaɗin turũruwa, kuma ya ji ni'imar Allah a kansa, sai ya fuskanci Allah yanã mai addu'a: Yã Ubangijĩna, Ka cũsa mini, kuma Ka ba ni nasara, “in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi” [Sũrar An-Naml 27:19, ma'anar Alƙur'ãni ta Gummi], daga gare ni, “kuma Ka shigar da ni, sabõda rahamarKa, a cikin” [Sũrar An-Naml 27:19, ma'anar Alƙur'ãni ta Gummi] ni'imar AljannarKa tãre da bãyinKa sãlihai waɗanda Ka yarda da ayyukansu.",
+   "backSentences": [
+    "Until, when they reached “rãfin turũruwa wata turũruwa ta ce” [Surah An-Naml 27:18, Gummi's translation of the meanings]: O community of ants, “Ku shiga gidãjenku” [Surah An-Naml 27:18, Gummi's translation of the meanings], lest Solomon and his armies destroy you, while they do not know of that.",
+    "So he smiled laughing at the speech of this ant for her understanding and her being guided to warning the ants, and he sensed the favour of Allah upon him, so he turned to Him in supplication: O my Lord, inspire me, and grant me success, “in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi” [Surah An-Naml 27:19, Gummi's translation of the meanings], from me, “kuma Ka shigar da ni, sabõda rahamarKa, a cikin” [Surah An-Naml 27:19, Gummi's translation of the meanings] the bliss of Your Paradise with Your righteous servants whose deeds You have been pleased with."
+   ],
+   "backTranslation": "Until, when they reached “rãfin turũruwa wata turũruwa ta ce” [Surah An-Naml 27:18, Gummi's translation of the meanings]: O community of ants, “Ku shiga gidãjenku” [Surah An-Naml 27:18, Gummi's translation of the meanings], lest Solomon and his armies destroy you, while they do not know of that. So he smiled laughing at the speech of this ant for her understanding and her being guided to warning the ants, and he sensed the favour of Allah upon him, so he turned to Him in supplication: O my Lord, inspire me, and grant me success, “in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi” [Surah An-Naml 27:19, Gummi's translation of the meanings], from me, “kuma Ka shigar da ni, sabõda rahamarKa, a cikin” [Surah An-Naml 27:19, Gummi's translation of the meanings] the bliss of Your Paradise with Your righteous servants whose deeds You have been pleased with.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:18",
+     "sura": 27,
+     "aya": 18,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "rãfin turũruwa wata turũruwa ta ce",
+     "ar": "وَادِ النَّمْلِ قَالَتْ نَمْلَةٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:18",
+     "sura": 27,
+     "aya": 18,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ku shiga gidãjenku",
+     "ar": "ادْخُلُوا مَسَاكِنَكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:19",
+     "sura": 27,
+     "aya": 19,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi",
+     "ar": "أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:19",
+     "sura": 27,
+     "aya": 19,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma Ka shigar da ni, sabõda rahamarKa, a cikin",
+     "ar": "وَأَدْخِلْنِي بِرَحْمَتِكَ فِي",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:19",
+   "ar": "حتى إذا بلغوا وادي النمل قالت نملة: يا أيها النمل ادخلوا مساكنكم لا يهلكنَّكم سليمان وجنوده، وهم لا يعلمون بذلك. فتبسم ضاحكًا من قول هذه النملة لفهمها واهتدائها إلى تحذير النمل، واستشعر نعمة الله عليه، فتوجَّه إليه داعيًا: ربِّ ألْهِمْني، ووفقني، أن أشكر نعمتك التي أنعمت عليَّ وعلى والديَّ، وأن أعمل عملا صالحًا ترضاه مني، وأدخلني برحمتك في نعيم جنتك مع عبادك الصالحين الذين ارتضيت أعمالهم.",
+   "sentences": [
+    "Har a lõkacin da suka isa “rãfin turũruwa wata turũruwa ta ce” [Sũrar An-Naml 27:18, ma'anar Alƙur'ãni ta Gummi]: Yã kũ jama'ar turũruwa, “Ku shiga gidãjenku” [Sũrar An-Naml 27:18, ma'anar Alƙur'ãni ta Gummi], kada Sulaimãn da rundunõninsa su hallaka ku, alhãli sũ bã su sani ba a kan haka.",
+    "Sai ya yi murmushi yanã dãriya sabõda maganar wannan turũruwa dõmin fahimtarta da shiryuwarta zuwa gargaɗin turũruwa, kuma ya ji ni'imar Allah a kansa, sai ya fuskanci Allah yanã mai addu'a: Yã Ubangijĩna, Ka cũsa mini, kuma Ka ba ni nasara, “in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi” [Sũrar An-Naml 27:19, ma'anar Alƙur'ãni ta Gummi], daga gare ni, “kuma Ka shigar da ni, sabõda rahamarKa, a cikin” [Sũrar An-Naml 27:19, ma'anar Alƙur'ãni ta Gummi] ni'imar AljannarKa tãre da bãyinKa sãlihai waɗanda Ka yarda da ayyukansu."
+   ],
+   "text": "Har a lõkacin da suka isa “rãfin turũruwa wata turũruwa ta ce” [Sũrar An-Naml 27:18, ma'anar Alƙur'ãni ta Gummi]: Yã kũ jama'ar turũruwa, “Ku shiga gidãjenku” [Sũrar An-Naml 27:18, ma'anar Alƙur'ãni ta Gummi], kada Sulaimãn da rundunõninsa su hallaka ku, alhãli sũ bã su sani ba a kan haka. Sai ya yi murmushi yanã dãriya sabõda maganar wannan turũruwa dõmin fahimtarta da shiryuwarta zuwa gargaɗin turũruwa, kuma ya ji ni'imar Allah a kansa, sai ya fuskanci Allah yanã mai addu'a: Yã Ubangijĩna, Ka cũsa mini, kuma Ka ba ni nasara, “in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi” [Sũrar An-Naml 27:19, ma'anar Alƙur'ãni ta Gummi], daga gare ni, “kuma Ka shigar da ni, sabõda rahamarKa, a cikin” [Sũrar An-Naml 27:19, ma'anar Alƙur'ãni ta Gummi] ni'imar AljannarKa tãre da bãyinKa sãlihai waɗanda Ka yarda da ayyukansu.",
+   "backSentences": [
+    "Until, when they reached “rãfin turũruwa wata turũruwa ta ce” [Surah An-Naml 27:18, Gummi's translation of the meanings]: O community of ants, “Ku shiga gidãjenku” [Surah An-Naml 27:18, Gummi's translation of the meanings], lest Solomon and his armies destroy you, while they do not know of that.",
+    "So he smiled laughing at the speech of this ant for her understanding and her being guided to warning the ants, and he sensed the favour of Allah upon him, so he turned to Him in supplication: O my Lord, inspire me, and grant me success, “in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi” [Surah An-Naml 27:19, Gummi's translation of the meanings], from me, “kuma Ka shigar da ni, sabõda rahamarKa, a cikin” [Surah An-Naml 27:19, Gummi's translation of the meanings] the bliss of Your Paradise with Your righteous servants whose deeds You have been pleased with."
+   ],
+   "backTranslation": "Until, when they reached “rãfin turũruwa wata turũruwa ta ce” [Surah An-Naml 27:18, Gummi's translation of the meanings]: O community of ants, “Ku shiga gidãjenku” [Surah An-Naml 27:18, Gummi's translation of the meanings], lest Solomon and his armies destroy you, while they do not know of that. So he smiled laughing at the speech of this ant for her understanding and her being guided to warning the ants, and he sensed the favour of Allah upon him, so he turned to Him in supplication: O my Lord, inspire me, and grant me success, “in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi” [Surah An-Naml 27:19, Gummi's translation of the meanings], from me, “kuma Ka shigar da ni, sabõda rahamarKa, a cikin” [Surah An-Naml 27:19, Gummi's translation of the meanings] the bliss of Your Paradise with Your righteous servants whose deeds You have been pleased with.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:18",
+     "sura": 27,
+     "aya": 18,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "rãfin turũruwa wata turũruwa ta ce",
+     "ar": "وَادِ النَّمْلِ قَالَتْ نَمْلَةٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:18",
+     "sura": 27,
+     "aya": 18,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ku shiga gidãjenku",
+     "ar": "ادْخُلُوا مَسَاكِنَكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:19",
+     "sura": 27,
+     "aya": 19,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "in gõde wa ni'imarKa wadda Ka ni'imta ta a gare ni da kuma ga mahaifãna biyu, kuma in aikata aiki na ƙwarai, wanda Kake yarda da shi",
+     "ar": "أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:19",
+     "sura": 27,
+     "aya": 19,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma Ka shigar da ni, sabõda rahamarKa, a cikin",
+     "ar": "وَأَدْخِلْنِي بِرَحْمَتِكَ فِي",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:27:21",
+   "ar": "وتفقد سليمان حال الطير المسخرة له وحال ما غاب منها، وكان عنده هدهد متميز معروف فلم يجده، فقال: ما لي لا أرى الهدهد الذي أعهده؟ أسَتَره ساتر عني، أم أنه كان من الغائبين عني، فلم أره لغيبته؟ فلما ظهر أنه غائب قال: لأعذبنَّ هذا الهدهد عذابًا شديدًا لغيابه تأديبًا له، أو لأذبحنَّه عقوبة على ما فعل حيث أخلَّ بما سُخِّر له، أو ليأتينِّي بحجة ظاهرة، فيها عذر لغيبته.",
+   "sentences": [
+    "Sulaimãn ya binciki hãlin tsuntsãye waɗanda aka hõrẽ masa da hãlin abin da ya ɓace daga cikinsu, kuma yanã da wani hudhudu na musamman, sananne, a wurinsa, sai bai sãme shi ba, “sai ya ce” [Sũrar An-Naml 27:20, ma'anar Alƙur'ãni ta Gummi]: “Me ya kãre ni bã ni ganin hudhudu” [Sũrar An-Naml 27:20, ma'anar Alƙur'ãni ta Gummi] wanda nake sani?",
+    "Shin, wani mai rufẽwa ne ya rufe shi daga gare ni, kõ kuwa ya kasance daga waɗanda suka ɓace daga gare ni, sai ban gan shi ba sabõda ɓacewarsa?",
+    "To, a lõkacin da ya bayyana cẽwa ya ɓace, ya ce: Lalle zã ni azabta wannan hudhudu da azãba mai tsanani sabõda ɓacewarsa, dõmin ladabtarwa a gare shi, kõ lalle in yanka shi, uƙũba a kan abin da ya aikata, dõmin ya kãsa yin abin da aka hõrẽ shi dõminsa, kõ kuwa ya kãwo mini hujja bayyananniya, a cikinta akwai uzuri ga ɓacewarsa."
+   ],
+   "text": "Sulaimãn ya binciki hãlin tsuntsãye waɗanda aka hõrẽ masa da hãlin abin da ya ɓace daga cikinsu, kuma yanã da wani hudhudu na musamman, sananne, a wurinsa, sai bai sãme shi ba, “sai ya ce” [Sũrar An-Naml 27:20, ma'anar Alƙur'ãni ta Gummi]: “Me ya kãre ni bã ni ganin hudhudu” [Sũrar An-Naml 27:20, ma'anar Alƙur'ãni ta Gummi] wanda nake sani? Shin, wani mai rufẽwa ne ya rufe shi daga gare ni, kõ kuwa ya kasance daga waɗanda suka ɓace daga gare ni, sai ban gan shi ba sabõda ɓacewarsa? To, a lõkacin da ya bayyana cẽwa ya ɓace, ya ce: Lalle zã ni azabta wannan hudhudu da azãba mai tsanani sabõda ɓacewarsa, dõmin ladabtarwa a gare shi, kõ lalle in yanka shi, uƙũba a kan abin da ya aikata, dõmin ya kãsa yin abin da aka hõrẽ shi dõminsa, kõ kuwa ya kãwo mini hujja bayyananniya, a cikinta akwai uzuri ga ɓacewarsa.",
+   "backSentences": [
+    "Solomon inspected the state of the birds that were subjected to him and the state of those that were absent from them, and he had a distinguished, well-known hoopoe with him, and he did not find it, so “sai ya ce” [Surah An-Naml 27:20, Gummi's translation of the meanings]: “Me ya kãre ni bã ni ganin hudhudu” [Surah An-Naml 27:20, Gummi's translation of the meanings] that I know?",
+    "Has something screened it from me, or is it among those absent from me, so that I did not see it because of its absence?",
+    "So when it became clear that it was absent, he said: I will surely punish this hoopoe with a severe punishment for its absence, as discipline for it, or I will surely slaughter it, a penalty for what it did, since it failed in what it was made subject to, or it will bring me a clear proof, in which there is an excuse for its absence."
+   ],
+   "backTranslation": "Solomon inspected the state of the birds that were subjected to him and the state of those that were absent from them, and he had a distinguished, well-known hoopoe with him, and he did not find it, so “sai ya ce” [Surah An-Naml 27:20, Gummi's translation of the meanings]: “Me ya kãre ni bã ni ganin hudhudu” [Surah An-Naml 27:20, Gummi's translation of the meanings] that I know? Has something screened it from me, or is it among those absent from me, so that I did not see it because of its absence? So when it became clear that it was absent, he said: I will surely punish this hoopoe with a severe punishment for its absence, as discipline for it, or I will surely slaughter it, a penalty for what it did, since it failed in what it was made subject to, or it will bring me a clear proof, in which there is an excuse for its absence.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "27:20",
+     "sura": 27,
+     "aya": 20,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sai ya ce",
+     "ar": "فَقَالَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "27:20",
+     "sura": 27,
+     "aya": 20,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Me ya kãre ni bã ni ganin hudhudu",
+     "ar": "مَا لِيَ لَا أَرَى الْهُدْهُدَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:27:22",
    "ar": "فمكث الهدهد زمنًا غير بعيد ثم حضر فعاتبه سليمان على مغيبه وتخلُّفه، فقال له الهدهد: علمت ما لم تعلمه من الأمر على وجه الإحاطة، وجئتك من مدينة \"سبأ\" بـ \"اليمن\" بخبر خطير الشأن، وأنا على يقين منه.",
    "sentences": [
@@ -513,9 +1244,9 @@
    "id": "quran:27:50",
    "ar": "ودبَّروا هذه الحيلة لإهلاك صالح وأهله مكرًا منهم، فنصرنا نبينا صالحًا عليه السلام، وأخذناهم بالعقوبة على غِرَّة، وهم لا يتوقعون كيدنا لهم جزاءً على كيدهم.",
    "sentences": [
-    "Kuma suka shirya wannan dabara dõmin halaka Sãlihu da iyãlinsa, mãkirci daga gare su, sai Muka taimaki Annabinmu Sãlihu – amincin Allah ya tabbata a gare shi –, kuma Muka kãmã su da uƙũba kwatsam alhãli sunã a gafala, bã su tsammãnin mãkircinMu a kansu, sakamako ga mãkircinsu."
+    "Kuma suka shirya wannan dabara dõmin halaka Sãlihu da iyãlinsa, mãkirci daga gare su, sai Muka taimaki Annabinmu Sãlihu – amincin Allah ya tabbata a gare shi –, kuma Muka kãmã su da uƙũba kwatsam alhãli sunã a gafala, bã su yin tsammãnin mãkircinMu a kansu, sakamako ga mãkircinsu."
    ],
-   "text": "Kuma suka shirya wannan dabara dõmin halaka Sãlihu da iyãlinsa, mãkirci daga gare su, sai Muka taimaki Annabinmu Sãlihu – amincin Allah ya tabbata a gare shi –, kuma Muka kãmã su da uƙũba kwatsam alhãli sunã a gafala, bã su tsammãnin mãkircinMu a kansu, sakamako ga mãkircinsu.",
+   "text": "Kuma suka shirya wannan dabara dõmin halaka Sãlihu da iyãlinsa, mãkirci daga gare su, sai Muka taimaki Annabinmu Sãlihu – amincin Allah ya tabbata a gare shi –, kuma Muka kãmã su da uƙũba kwatsam alhãli sunã a gafala, bã su yin tsammãnin mãkircinMu a kansu, sakamako ga mãkircinsu.",
    "backSentences": [
     "And they devised this scheme to destroy Salih and his family, a plot from them, so We helped Our Prophet Salih – peace be upon him –, and We seized them with punishment suddenly while they were unaware, not expecting Our plot against them, a recompense for their plot."
    ],
