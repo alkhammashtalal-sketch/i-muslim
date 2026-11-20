@@ -72715,21 +72715,15 @@
    "id": "quran:26:63",
    "ar": "فأوحينا إلى موسى أن اضرب بعصاك البحر، فضرب، فانفلق البحر إلى اثني عشر طريقًا بعدد قبائل بني إسرائيل، فكانت كل قطعة انفصلت من البحر كالجبل العظيم.",
    "sentences": [
-    "“Lalu Kami wahyukan kepada Nabi Musa” [asy-Syu'ara' 26:63, terjemahan makna Basmeih]: (ani drib) “laut itu dengan tongkatmu” [asy-Syu'ara' 26:63, terjemahan makna Basmeih], lalu dia memukulnya, maka laut terbelah menjadi dua belas jalan menurut bilangan suku Bani Israil, lalu setiap bahagian yang terpisah daripada laut itu seperti gunung yang besar."
+    "“Lalu Kami wahyukan kepada Nabi Musa”: “Pukulah laut itu dengan tongkatmu” [asy-Syu'ara' 26:63, terjemahan makna Basmeih], lalu dia memukulnya, maka laut terbelah menjadi dua belas jalan menurut bilangan suku Bani Israil, lalu setiap bahagian yang terpisah daripada laut itu seperti gunung yang besar."
    ],
-   "text": "“Lalu Kami wahyukan kepada Nabi Musa” [asy-Syu'ara' 26:63, terjemahan makna Basmeih]: (ani drib) “laut itu dengan tongkatmu” [asy-Syu'ara' 26:63, terjemahan makna Basmeih], lalu dia memukulnya, maka laut terbelah menjadi dua belas jalan menurut bilangan suku Bani Israil, lalu setiap bahagian yang terpisah daripada laut itu seperti gunung yang besar.",
+   "text": "“Lalu Kami wahyukan kepada Nabi Musa”: “Pukulah laut itu dengan tongkatmu” [asy-Syu'ara' 26:63, terjemahan makna Basmeih], lalu dia memukulnya, maka laut terbelah menjadi dua belas jalan menurut bilangan suku Bani Israil, lalu setiap bahagian yang terpisah daripada laut itu seperti gunung yang besar.",
    "backSentences": [
-    "“Then We revealed to the Prophet Musa” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih]: (ani drib) “the sea with your staff” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih], and he struck, and the sea split into twelve paths according to the number of the tribes of the Children of Israel, and every portion that separated from the sea was like a huge mountain."
+    "“Then We revealed to the Prophet Musa”: “Strike the sea with your staff” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih], and he struck, and the sea split into twelve paths according to the number of the tribes of the Children of Israel, and every portion that separated from the sea was like a huge mountain."
    ],
-   "backTranslation": "“Then We revealed to the Prophet Musa” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih]: (ani drib) “the sea with your staff” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih], and he struck, and the sea split into twelve paths according to the number of the tribes of the Children of Israel, and every portion that separated from the sea was like a huge mountain.",
+   "backTranslation": "“Then We revealed to the Prophet Musa”: “Strike the sea with your staff” [asy-Syu'ara' 26:63, translation of the meaning, Basmeih], and he struck, and the sea split into twelve paths according to the number of the tribes of the Children of Israel, and every portion that separated from the sea was like a huge mountain.",
    "glossaryTerms": [
     "m.musa"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "26:63",
-     "ar": "أن اضرب"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -72754,8 +72748,8 @@
      "aya": 63,
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "laut itu dengan tongkatmu",
-     "ar": "بِّعَصَاكَ الْبَحْرَ",
+     "text": "Pukulah laut itu dengan tongkatmu",
+     "ar": "أَنِ اضْرِب بِّعَصَاكَ الْبَحْرَ",
      "span": true
     }
    ]
@@ -104943,15 +104937,15 @@
    "id": "quran:41:29",
    "ar": "وقال الذين كفروا بالله ورسوله، وهم في النار: ربنا أرنا اللذَين أضلانا من خلقك من الجن والإنس نجعلهما تحت أقدامنا؛ ليكونا في الدرك الأسفل من النار.",
    "sentences": [
-    "Dan orang-orang yang kafir kepada Allah dan Rasul-Nya, sedang mereka di dalam neraka, berkata: Wahai Tuhan kami, perlihatkanlah kepada kami dua yang menyesatkan kami daripada makhluk-Mu “dari jin dan manusia, untuk kami meletakkan mereka di bawah tapak kaki kami” [Fussilat 41:29, terjemahan makna Basmeih];",
+    "Dan orang-orang yang kafir kepada Allah dan Rasul-Nya, sedang mereka di dalam neraka, berkata: Wahai Tuhan kami, “Perlihatkanlah kepada kami dua golongan yang telah menyesatkan kami” – daripada makhluk-Mu – “dari jin dan manusia, untuk kami meletakkan mereka di bawah tapak kaki kami” [Fussilat 41:29, terjemahan makna Basmeih];",
     "supaya keduanya berada di tingkat yang paling bawah daripada neraka."
    ],
-   "text": "Dan orang-orang yang kafir kepada Allah dan Rasul-Nya, sedang mereka di dalam neraka, berkata: Wahai Tuhan kami, perlihatkanlah kepada kami dua yang menyesatkan kami daripada makhluk-Mu “dari jin dan manusia, untuk kami meletakkan mereka di bawah tapak kaki kami” [Fussilat 41:29, terjemahan makna Basmeih]; supaya keduanya berada di tingkat yang paling bawah daripada neraka.",
+   "text": "Dan orang-orang yang kafir kepada Allah dan Rasul-Nya, sedang mereka di dalam neraka, berkata: Wahai Tuhan kami, “Perlihatkanlah kepada kami dua golongan yang telah menyesatkan kami” – daripada makhluk-Mu – “dari jin dan manusia, untuk kami meletakkan mereka di bawah tapak kaki kami” [Fussilat 41:29, terjemahan makna Basmeih]; supaya keduanya berada di tingkat yang paling bawah daripada neraka.",
    "backSentences": [
-    "And those who disbelieved in Allah and His Messenger, while in the Fire, said: our Lord, show us the two who led us astray from Your creation “of the jinn and mankind, so that we may put them beneath our feet” [Fussilat 41:29, translation of the meaning, Basmeih];",
+    "And those who disbelieved in Allah and His Messenger, while in the Fire, said: our Lord, “Show us the two groups who led us astray” – from Your creation – “of the jinn and mankind, so that we may put them beneath our feet” [Fussilat 41:29, translation of the meaning, Basmeih];",
     "so that the two are in the lowest depth of the Fire."
    ],
-   "backTranslation": "And those who disbelieved in Allah and His Messenger, while in the Fire, said: our Lord, show us the two who led us astray from Your creation “of the jinn and mankind, so that we may put them beneath our feet” [Fussilat 41:29, translation of the meaning, Basmeih]; so that the two are in the lowest depth of the Fire.",
+   "backTranslation": "And those who disbelieved in Allah and His Messenger, while in the Fire, said: our Lord, “Show us the two groups who led us astray” – from Your creation – “of the jinn and mankind, so that we may put them beneath our feet” [Fussilat 41:29, translation of the meaning, Basmeih]; so that the two are in the lowest depth of the Fire.",
    "glossaryTerms": [
     "m.allah",
     "m.nar",
@@ -104963,6 +104957,17 @@
    "status": "draft",
    "reviewer": null,
    "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "41:29",
+     "sura": 41,
+     "aya": 29,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Perlihatkanlah kepada kami dua golongan yang telah menyesatkan kami",
+     "ar": "أَرِنَا اللَّذَيْنِ أَضَلَّانَا",
+     "span": true
+    },
     {
      "kind": "ayah",
      "ref": "41:29",
