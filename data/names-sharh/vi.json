@@ -2535,7 +2535,7 @@
    }
   },
   "32": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr Al-ʿAlīm: là Đấng mà tri thức bao trùm các điều hiển lộ và các điều ẩn kín, các bí mật và các điều công khai, các điều tất yếu, các điều bất khả và các điều khả dĩ; bao trùm cõi trên và cõi dưới, quá khứ, hiện tại và tương lai, nên «không có bất cứ thứ gì ở trên trái đất cũng như ở trên trời có thể ẩn khuất khỏi Allah»",
@@ -2592,17 +2592,6 @@
      "basis": {
       "tr": "Và quả thật tri thức của các tạo vật, dù rộng lớn và muôn dạng, khi được so với tri thức của Allah thì tan biến và mất hút"
      }
-    },
-    "deep.1": {
-     "tr": "Chính Ngài là Đấng mà: «dạy các ngươi những điều các ngươi chưa từng biết», và làm cho họ có khả năng làm điều họ vốn không có khả năng làm.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "dạy các ngươi những điều các ngươi chưa từng biết",
-       "source": "quran:2:151",
-       "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)"
-      }
-     ]
     },
     "deep.2": {
      "tr": "Vì vậy người có đức tin biết lo cho bản thân nên dốc hết sức mình trong khả năng để hiểu biết các tên gọi và thuộc tính của Allah và sự thánh hóa Ngài, và làm vấn đề này là vấn đề quan trọng nhất đối với mình"
@@ -5810,7 +5799,19 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Al-Wāsiʿ về các thuộc tính, các phẩm tính và những gì liên quan đến chúng, đến mức không ai kể xiết lời ca ngợi Ngài; mà Ngài đúng như Ngài đã ca ngợi chính Ngài, rộng lớn về sự vĩ đại, quyền thế và vương quyền, rộng lớn về ân sủng và ân đức, vĩ đại về sự quảng đại và hào phóng"
+     "tr": "Al-Wāsiʿ về các thuộc tính, các phẩm tính và những gì liên quan đến chúng, đến mức, theo lời của hadith, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه»; Ngài rộng lớn về sự vĩ đại, quyền thế và vương quyền, rộng lớn về ân sủng và ân đức, vĩ đại về sự quảng đại và hào phóng",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Và Ngài, Đấng Tối Cao, rộng lớn về ân sủng, và vĩ đại về các thuộc tính, biết rõ điều thầm kín và ý định của các bạn."

@@ -25,13 +25,17 @@
    "names": 99,
    "complete": 99
   },
+  "sw": {
+   "names": 99,
+   "complete": 98
+  },
   "de": {
    "names": 99,
    "complete": 98
   },
   "vi": {
    "names": 99,
-   "complete": 95
+   "complete": 94
   },
   "pt": {
    "names": 99,
@@ -63,11 +67,11 @@
   },
   "zh": {
    "names": 99,
-   "complete": 93
+   "complete": 92
   },
   "ja": {
    "names": 99,
-   "complete": 93
+   "complete": 94
   },
   "th": {
    "names": 99,
