@@ -5777,8 +5777,19 @@
    }
   },
   "78": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Wāsiʿ, sıfatları ve vasıfları ve bunlarla ilgili olanlar o kadar geniş olan Zât’tır ki, hadisin sözleriyle, «Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim. Sen kendini nasıl övdüysen öylesin»; O, azameti, saltanatı ve mülkü geniş, fazlı ve ihsanı geniş, cömertliği ve keremi büyük olandır",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim. Sen kendini nasıl övdüysen öylesin",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Yüce Allah fazlı geniş ve sıfatları büyük olandır; sizin gizlilerinizi ve niyetlerinizi bilir."
     },

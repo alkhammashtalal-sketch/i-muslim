@@ -5768,8 +5768,23 @@
    }
   },
   "78": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Wāsiʿ pada sifat-sifat dan ciri-ciri-Nya serta perkara yang berkaitan dengannya, sehingga, dalam kata-kata hadis, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه»; Dia luas keagungan, kekuasaan dan kerajaan-Nya, luas kurnia dan kebaikan-Nya, agung kedermawanan dan kemurahan-Nya",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Dan Dia - Taala - luas kurnia-Nya dan sifat-sifat-Nya lagi agung, Maha Mengetahui rahsia hati kamu dan niat kamu."
     },

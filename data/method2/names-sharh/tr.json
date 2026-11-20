@@ -21218,10 +21218,15 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "draft",
-          "reviewer": null,
-          "back": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is the One vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility",
-          "translatorBack": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is the One vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility"
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (decision 183, force6), 2026-11-20",
+          "back": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that, in the words of the hadith, «I am unable to laud (praise) You as You deserve. You are however You have praised Yourself»; He is the One vast in greatness, sovereignty and dominion, vast in bounty and kindness, great in generosity and nobility",
+          "translatorBack": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is the One vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item: decision 183: the span of HadeethEnc 3566 in the language is verbatim and the shortest that says both halves of «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك» («I am unable to laud (praise) You as You deserve. You are however You have praised Yourself»): the inability to count His praise and that He is as He praised Himself; «lâyık olduğun şekilde sena etmekten acizim» is the inability to encompass His praise, its «(övmekten)» the translator’s, verbatim; «Sen kendini nasıl övdüysen öylesin» the «You are as…»; the «in the hadith’s words» frame marks the quote as the hadith’s; its «I»/«You» stay inside it (decision 114: no change of person cuts the run) and our words keep the scholar’s third person"
+          }
         },
         {
           "id": "name-78.meaning.1",

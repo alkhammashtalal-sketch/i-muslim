@@ -24290,10 +24290,15 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "draft",
-          "reviewer": null,
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (decision 183, force6), 2026-11-20",
           "translatorBack": "Al-Wasi: vast in attributes and characteristics and their connections, so that, in the hadith’s phrasing, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, sovereignty and kingship, vast in bounty and beneficence, great in giving and generosity",
-          "back": "Al-Wasi: vast in attributes and characteristics and their connections, so that, in the hadith’s phrasing, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, sovereignty and kingship, vast in bounty and beneficence, great in giving and generosity"
+          "back": "Al-Wāsiʿ: vast in attributes and qualities and their connections, so that, in the hadith’s phrasing, «I have not the power or ability to render Your praise [as is due]; You are as You have praised Yourself»; He is vast in greatness, sovereignty and kingship, vast in bounty and beneficence, great in giving and generosity",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item: decision 183: the span of HadeethEnc 3566 in the language is verbatim and the shortest that says both halves of «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك» («I have not the power or ability to render Your praise [as is due]; You are as You have praised Yourself»): the inability to count His praise and that He is as He praised Himself; the translator’s «[چنانکه شایسته است]» is inside the span, verbatim, and says what «لا أحصي» means (praise beyond my reach); «تو چنان هستی که…» is the «You are as…»; the «in the hadith’s words» frame marks the quote as the hadith’s; its «I»/«You» stay inside it (decision 114: no change of person cuts the run) and our words keep the scholar’s third person"
+          }
         },
         {
           "id": "name-78.meaning.1",

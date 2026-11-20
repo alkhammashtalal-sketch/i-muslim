@@ -9450,7 +9450,7 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص195",
           "url": "https://shamela.ws/book/10090/61#p4",
-          "tr": "Yeye ndiye ambaye, kwa maneno ya Aya, «kama alivyowafunza yale ambayo hamkuwa mnayajua», na akawapa uwezo juu ya yale ambayo hawakuwa na uwezo nayo.",
+          "tr": "Yeye ndiye ambaye Aya inasema juu yake: «kama alivyowafunza yale ambayo hamkuwa mnayajua»; na ndiye aliyewapa uwezo juu ya yale ambayo hawakuwa na uwezo nayo.",
           "quotes": [
             {
               "kind": "human",
@@ -9460,13 +9460,19 @@
               "span": true
             }
           ],
-          "back": "He is the One who, in the ayah’s words, «as He taught you what you did not know», and gave them power over what they had no power over.",
+          "back": "He is the One of whom the ayah says: «as He taught you what you did not know»; and He is the One who gave them power over what they had no power over.",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "draft",
-          "reviewer": null,
-          "translatorBack": "He is the One who, in the ayah’s words, «as He taught you what you did not know», and gave them power over what they had no power over."
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (decision 181, force6), 2026-11-20",
+          "translatorBack": "He is the One who, in the ayah’s words, «as He taught you what you did not know», and gave them power over what they had no power over.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: decision 181: Rowad’s 2:239 («…mtajeni Mwenyezi Mungu kama alivyowafunza yale ambayo hamkuwa mnayajua.») verbatim; Swahili has no plain «taught you» in it: «alivyowafunza» is the manner-relative («-vyo-», as/how He taught you), so «kama» stays in the span: it adds nothing «-vyo-» does not say and makes the clause whole; the subject «a-» is Allah, named before it in the ayah; the span is the shortest whole clause that says «علّم … ما لم … تعلمون». The draft’s frame «Yeye ndiye ambaye, kwa maneno ya Aya, «kama alivyowafunza…»» left «ambaye» (who) with no verb (He is the one who, as He taught you…); rewritten so the quote stands as what the ayah says of Him («Yeye ndiye ambaye Aya inasema juu yake:», He is the One of whom the ayah says), as the reviewed tr frames it («O’nun … ayette bildirilir»), and the second clause «na ndiye aliyewapa uwezo…» (and He is the One who gave them power) keeps the scholar’s third person («hawakuwa», they); for the Sonnet check (decision 169)"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-32.deep.2",
@@ -21771,22 +21777,31 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص242",
           "url": "https://shamela.ws/book/10090/119#p5",
-          "tr": "Al-Wāsiʿ katika sifa na vielezo vyake na yanayohusiana nayo, kwa namna ambayo, kwa maneno ya hadithi, «siwezi kuzidhibiti sifa zako kwa idadi maalum kama ambavyo wewe ulivyoisifu nafsi yako»; Yeye ni mwenye ukuu mpana, na mamlaka, na ufalme, mwenye fadhila pana, na ihsani, mkuu wa ukarimu na kutoa",
+          "tr": "Al-Wāsiʿ katika sifa na vielezo vyake na yanayohusiana nayo, kwa namna ambayo, kwa maneno ya hadithi, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه»; Yeye ni mwenye ukuu mpana, na mamlaka, na ufalme, mwenye fadhila pana, na ihsani, mkuu wa ukarimu na kutoa",
           "quotes": [
             {
-              "kind": "human",
-              "text": "siwezi kuzidhibiti sifa zako kwa idadi maalum kama ambavyo wewe ulivyoisifu nafsi yako",
+              "kind": "arabic",
+              "text": "لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه",
               "source": "hadith:3566",
-              "translator": "HadeethEnc"
+              "en": {
+                "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+                "source": "hadeethenc:3566",
+                "translator": "HadeethEnc"
+              }
             }
           ],
-          "back": "Al-Wāsiʿ in His attributes and qualities and what relates to them, so that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is of vast greatness, and authority, and dominion, of vast bounty, and ihsan, great in generosity and giving",
+          "back": "Al-Wāsiʿ in His attributes and qualities and what relates to them, in such a way that, in the hadith’s words, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» (HadeethEnc's English beside it: I cannot enumerate praise of you; You are as You have praised Yourself); He is of vast greatness, and authority, and dominion, of vast bounty, and ihsan, great in generosity and giving",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "draft",
-          "reviewer": null,
-          "translatorBack": "Al-Wāsiʿ in His attributes and qualities and what relates to them, so that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is of vast greatness, and authority, and dominion, of vast bounty, and ihsan, great in generosity and giving"
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (decision 183, force6), 2026-11-20",
+          "translatorBack": "Al-Wāsiʿ in His attributes and qualities and what relates to them, so that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is of vast greatness, and authority, and dominion, of vast bounty, and ihsan, great in generosity and giving",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: decision 183: the draft’s span of HadeethEnc 3566 in Swahili, «siwezi kuzidhibiti sifa zako kwa idadi maalum kama ambavyo wewe ulivyoisifu nafsi yako», is verbatim but says «I cannot capture Your praises in a set number, the way You praised Yourself»: «kama ambavyo … ulivyoisifu» hangs on the counting, with no «You are», so «أنت كما أثنيت على نفسك» (the scholar’s «بل هو كما أثنى على نفسه») is not in it; no span of the Swahili says it, a half span would leave the run half untranslated (decision 114), and no ALSO hadith says these words (65729 is Arabic only); so the run stays Arabic with HadeethEnc’s English beside (decision 135 (ب), as decision 161 did for hi 6335); the frame and our words unchanged"
+          }
         },
         {
           "id": "name-78.meaning.1",

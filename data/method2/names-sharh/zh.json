@@ -21731,13 +21731,18 @@
               "translator": "HadeethEnc"
             }
           ],
-          "back": "Al-Wasi: His attributes and descriptions and related matters are so vast that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, authority and sovereignty, vast in grace and good deeds, great in generosity and bestowal",
+          "back": "Al-Wāsiʿ: His attributes and descriptions and what relates to them are vast, so that, in the words of the hadith, «I cannot praise You fully; You are just as You have praised Yourself»; His greatness, authority and sovereignty are vast, His grace and good deeds vast, His generosity and bestowal immense",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "draft",
-          "reviewer": null,
-          "translatorBack": "Al-Wasi: His attributes and descriptions and related matters are so vast that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, authority and sovereignty, vast in grace and good deeds, great in generosity and bestowal"
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (decision 183, force6), 2026-11-20",
+          "translatorBack": "Al-Wasi: His attributes and descriptions and related matters are so vast that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, authority and sovereignty, vast in grace and good deeds, great in generosity and bestowal",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item: decision 183: the span of HadeethEnc 3566 in the language is verbatim and the shortest that says both halves of «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك» («I cannot praise You fully; You are just as You have praised Yourself»): the inability to count His praise and that He is as He praised Himself; «我无法完全赞颂你» is the inability to encompass His praise, «你正如你对自己所赞颂的那样» the «You are as…»; the «in the hadith’s words» frame marks the quote as the hadith’s; its «I»/«You» stay inside it (decision 114: no change of person cuts the run) and our words keep the scholar’s third person"
+          }
         },
         {
           "id": "name-78.meaning.1",

@@ -229,7 +229,10 @@ export const ALSO = new Map([
   // حمده» and 6203 the hawqala, so Urdu quotes them in Urdu, not Arabic with the English beside (decision 135 (ب) is the
   // last resort, CLAUDE.md §1)
   ['سمع الله لمن حمده', ['65101']],
-  ['ولا حول ولا قوة إلا به', ['6203']],
+  // decision 183: 6112 («لا حول ولا قوة إلا بالله العزيز الحكيم») is added as decision 183 orders; its «إلا بالله» is the
+  // same words as 3504's and 6203's (the run's «إلا به» is the scholar's pronoun for Allah). It changes no item today: every
+  // language with 6112 has 6203 too, its Thai adds «by Allah's permission» as 6203's does, and its Vietnamese transliterates
+  ['ولا حول ولا قوة إلا به', ['6203', '6112']],
   // the Bengali review: HadeethEnc's Bengali of 5471 gives «তুমি আদি, তুমিই অন্ত» (You are the First, the Last) for «أنت المقدم
   // وأنت المؤخر», another meaning; 8280 (the same supplication of Ali, Muslim) and 5483 (Abu Musa) translate the words
   ['أنت المقدم وأنت المؤخر', ['8280', '5483']],

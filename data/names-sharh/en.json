@@ -5786,8 +5786,19 @@
    }
   },
   "78": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that, in the hadith’s words, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "He, the Exalted, is vast in bounty and great in attributes, and knows your inner thoughts and intentions."
     },

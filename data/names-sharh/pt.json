@@ -5793,8 +5793,19 @@
    }
   },
   "78": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Wāsiʿ nos atributos e nas qualificações e no que se relaciona com eles, de modo que, nas palavras do hadith, «Não posso enumerar louvores a Ti; Tu és como louvaste a Ti mesmo»; Ele é vasto em grandeza, autoridade e soberania, vasto em graça e benevolência, grande em generosidade e liberalidade",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Não posso enumerar louvores a Ti; Tu és como louvaste a Ti mesmo",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "E Ele, o Altíssimo, é vasto em graça e grande em atributos, ciente dos vossos segredos e intenções."
     },

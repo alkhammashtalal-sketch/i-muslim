@@ -5764,8 +5764,19 @@
    }
   },
   "78": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Wāsiʿ adalah Dzat yang sifat-sifat dan julukan-Nya serta hal yang berkaitan dengannya begitu luas sehingga, dalam kata-kata hadis, «Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu, Engkau adalah sebagaimana yang Engkau sanjungkan kepada diri-Mu sendiri»; Dia luas keagungan, kekuasaan dan kerajaan-Nya, luas karunia dan kebaikan-Nya, besar kedermawanan dan kemurahan-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Aku tidak mampu menghitung pujian dan sanjungan kepada-Mu, Engkau adalah sebagaimana yang Engkau sanjungkan kepada diri-Mu sendiri",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Dia Ta'ala luas karunia-Nya dan agung sifat-sifat-Nya, mengetahui isi hati dan niat kalian."
     },

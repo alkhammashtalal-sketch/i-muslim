@@ -5790,8 +5790,23 @@
    }
   },
   "78": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Wāsiʿ negli attributi e nelle qualità e in ciò che ad esse si riferisce, tanto che, con le parole del hadith, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه»; Egli è ampio nella grandezza, nell’autorità e nel dominio, ampio nel favore e nel beneficio, grande nella munificenza e nella generosità",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Ed Egli, l'Altissimo, è ampio nel favore e negli attributi, che sono grandi, conoscitore dei vostri segreti e delle vostre intenzioni."
     },

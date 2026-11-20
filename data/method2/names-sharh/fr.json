@@ -21021,10 +21021,15 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "draft",
-          "reviewer": null,
-          "back": "Al-Wāsiʿ is the One whose attributes, qualities and what relates to them are so vast that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, authority and kingship, vast in favour and beneficence, great in generosity and nobility",
-          "translatorBack": "Al-Wāsiʿ is the One whose attributes, qualities and what relates to them are so vast that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, authority and kingship, vast in favour and beneficence, great in generosity and nobility"
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (decision 183, force6), 2026-11-20",
+          "back": "Al-Wāsiʿ is the One whose attributes, qualities and what relates to them are so vast that, in the words of the hadith, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» (HadeethEnc's English beside it: I cannot enumerate praise of you; You are as You have praised Yourself); He is vast in greatness, authority and royalty, vast in favour and beneficence, great in generosity and nobility",
+          "translatorBack": "Al-Wāsiʿ is the One whose attributes, qualities and what relates to them are so vast that, in the words of the hadith, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, authority and kingship, vast in favour and beneficence, great in generosity and nobility",
+          "review": {
+            "status": "pass",
+            "fixed": false,
+            "note": "item: decision 183: 3566 has no French in HadeethEnc, and no ALSO hadith says these words (65729, Ali’s, is Arabic only), so the scholar’s run stays Arabic with HadeethEnc’s English beside, verbatim (decision 135 (ب)); the «in the hadith’s words» frame marks the quote as the hadith’s; its «I»/«You» stay inside it (decision 114: no change of person cuts the run) and our words keep the scholar’s third person"
+          }
         },
         {
           "id": "name-78.meaning.1",

@@ -5786,8 +5786,23 @@
    }
   },
   "78": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Wāsiʿ es Aquel cuyos atributos y cualidades y lo relacionado con ellos son tan vastos que, en las palabras del hadiz, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه»; Él es vasto en grandeza, autoridad y dominio, vasto en favor y bondad, grande en generosidad y nobleza",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Y Él, el Altísimo, es vasto en favor y grande en atributos, y conoce sus secretos y sus intenciones."
     },
