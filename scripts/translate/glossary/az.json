@@ -1918,6 +1918,225 @@
    "how": "transliteration",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "İkrimə",
+   "back": "Ikrimah",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form"
+  },
+  "name.alibnabitalhah": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "Ali ibn Əbu Talhə",
+   "back": "Ali ibn Abi Talhah",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "İbrahim",
+   "back": "Ibrahim",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the prophet's name as Musayev writes it, rule 2 of decision 148"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Yəqub",
+   "back": "Yaqub",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the prophet's name as Musayev writes it, rule 2 of decision 148"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Adəm",
+   "back": "Adam",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the prophet's name as Musayev writes it (QuranEnc azeri_musayev), rule 2 of decision 148"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "İsmail",
+   "back": "Ismail",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the prophet's name as Musayev writes it (14:39 «İsmaili»), rule 2 of decision 148"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Zəkəriyyə",
+   "back": "Zakariyya",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the prophet's name in its usual Azerbaijani form, rule 2 of decision 148"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "Əbu Vail",
+   "back": "Abu Wail",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form; «أبي وائل» after «عن» (decision 181 arForms)"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "əl-Əməş",
+   "back": "al-Amash",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the article written as «əs-Sə'di», «ət-Təbərani» write it"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Şəqiq",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "İbn Zeyd",
+   "back": "Ibn Zayd",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; «İbn» as «İbn Abbas» writes it"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "İbn Useymin",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "İbn Kəsir",
+   "back": "Ibn Kathir",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "əs-Süddi",
+   "back": "as-Suddi",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the article written as «əs-Sə'di» writes it"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "əs-Sə'di",
+   "back": "as-Sadi",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "aḍ-Ḍaḥḥāk",
+   "render": "əd-Dəhhak",
+   "back": "ad-Dahhak",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the article written as «əs-Sə'di» writes it"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "aṭ-Ṭabarānī",
+   "render": "ət-Təbərani",
+   "back": "at-Tabarani",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the same rendering as the takhrij term c.tabarani"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Səid ibn Cübeyr",
+   "back": "Said ibn Jubayr",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; «ibn» inside the name as «Ali ibn Əbu Talhə» writes it"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "Şeyxülislam",
+   "back": "Shaykh al-Islam",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the epithet of Ibn Taymiyyah in its Azerbaijani form"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "Əta",
+   "back": "Ata",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the scholar, not «عطاء» (giving): COMMON_PERSON skips it where it is the word (99.deep.4)"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "Ətiyyə",
+   "back": "Atiyyah",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Mücahid",
+   "back": "Mujahid",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Mətər əl-Vərraq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; the usual Azerbaijani form"
+  },
+  "name.wahbmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Vəhb ibn Münəbbih",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (az), method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-az-1.3-0072); keyed «name.» so the person check reads it; «ibn» inside the name as «Ali ibn Əbu Talhə» writes it"
   }
  },
  "templates": {
