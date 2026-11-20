@@ -3434,7 +3434,14 @@
       "fixed": true,
       "note": "item: the translator's doubt on 13:16: the run is «نفعًا ولا ضرًّا» alone, and the draft translated it in our words («mallaka wani amfani ko cuta») before quoting a span that added «wa kansu» (for themselves), which narrows the card's sentence; the span is now «wani amfãni ba kuma haka bã su tũre wata cũta» (any benefit, nor do they ward off any harm), closing our own «ba su mallaka» (يملك is ours), as the Somali review cut it. changes: item: «wani» → «»; «mallaka wani amfani ko cuta, wato su «ba» → «mallakar haka: dukkan halittu baicin Shi ba»; «wa kansu wani» → ««wani»; «a rataya ga Shi kaɗai» → «»; «fata.» → «fata a rataya su ga Shi kaɗai.» | item quotes: quran:13:16 «wani amfãni ba kuma haka bã su tũre wata cũta» rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Span of Gummi 13:16 verbatim; it renders «نفعًا ولا ضرًّا». The sentence says none besides Him owns benefit or harm, and love, fear and hope go to Him alone; no word of the run is translated outside the quote. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-10.deep.1",
@@ -6335,7 +6342,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص170",
      "url": "https://shamela.ws/book/10090/28#p4",
-     "tr": "Al-Khāliq, Al-Bāriʾ, Al-Muṣawwir, wanda Ya halicci dukan abubuwan da ke akwai Ya samar da su, Ya daidaita su da hikimarSa, Ya sura su da yabonSa da hikimarSa, kuma bai gushe ba kuma ba zai gushe ba a kan wannan siffa mai girma",
+     "tr": "Al-Khāliq, Al-Bāriʾ, Al-Musawwir, wanda Ya halicci dukan abubuwan da ke akwai Ya samar da su, Ya daidaita su da hikimarSa, Ya sura su da yabonSa da hikimarSa, kuma bai gushe ba kuma ba zai gushe ba a kan wannan siffa mai girma",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -6346,7 +6353,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": null
+      "note": "spelling aligned at the merge: «Al-Muṣawwir» -> «Al-Musawwir», as data/names-pron.json writes it and card 68's reviewer passed (decision 227(ب), as for Somali); nothing else changed"
      }
     },
     {
@@ -6383,7 +6390,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
-     "tr": "«Shĩ ne Allah, Mai halitta» ga dukan halittu, Al-Bāriʾ ga waɗanda aka samar, Al-Muṣawwir ga waɗanda aka sura, kuma waɗannan sunaye suna da alaƙa da halitta da tafiyar da al'amura da ƙiyastawa, kuma dukan hakan Allah Ya keɓanta da shi, babu mai tarayya a ciki",
+     "tr": "«Shĩ ne Allah, Mai halitta» ga dukan halittu, Al-Bāriʾ ga waɗanda aka samar, Al-Musawwir ga waɗanda aka sura, kuma waɗannan sunaye suna da alaƙa da halitta da tafiyar da al'amura da ƙiyastawa, kuma dukan hakan Allah Ya keɓanta da shi, babu mai tarayya a ciki",
      "quotes": [
       {
        "kind": "human",
@@ -6403,7 +6410,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: the translator's note: Gummi's 59:24 gives al-Bari' «Mai ginãwa»; the run is «هو الله الخالق» alone and the span ends at «Mai halitta»; kept. changes: item: «ya» → «Ya»"
+      "note": "item: the translator's note: Gummi's 59:24 gives al-Bari' «Mai ginãwa»; the run is «هو الله الخالق» alone and the span ends at «Mai halitta»; kept. changes: item: «ya» → «Ya» | spelling aligned at the merge: «Al-Muṣawwir» -> «Al-Musawwir», as data/names-pron.json writes it and card 68's reviewer passed (decision 227(ب), as for Somali); nothing else changed"
      }
     },
     {
@@ -6671,7 +6678,14 @@
       "fixed": true,
       "note": "item and the bases of 20.easy.0 and 20.easy.1: «وصفه البر» is His attribute al-birr, not the Name (sharh-check COMMON_NOUN), and «SiffarSa Al-Barr» made it the Name; بره «albarkarSa» (His blessing) now «alherinSa» (His goodness); لا يستغني مخلوق عن «ba wata halitta da ke wadatar da kanta daga» (an Arabism) now «babu wata halitta da ba ta buƙatar» (no creature but needs). changes: item: «Al-Barr,» → «ita ce kyautatawa (al-birr),»; «ba» → «babu»; «ke wadatar da kanta daga» → «ba ta buƙatar»; «albarkarSa» → «alherinSa»; «» → «na» rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. «وصفه البر» is His attribute al-birr, not the Name; «لا يستغني مخلوق عن» = no creature but needs; the Hausa says what the Arabic says. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-20.meaning.2",
@@ -7350,7 +7364,14 @@
       "fixed": true,
       "note": "item and basis 22.easy.1: توبته «tubanSa» (His repentance) and توفيقه «daidaita shi» (straightening him); now «tawbarSa (komowarSa ga bawa)» (His turning to the servant), «Ya ba shi dacewa ga tuba» (He grants him success to repent), «Ya karɓi tubar» (He accepts the repentance). changes: item: «tubanSa» → «tawbarSa (komowarSa ga bawa)»; «ne: daidaita» → «ce: na farko Ya ba»; «da farko, sannan karɓar tuba» → «dacewa ga tuba, na biyu Ya karɓi tubar»; «taru a karo na biyu» → «cika» rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The 2:37 span is a verbatim part of Gummi's ayah and renders «إنه هو التواب»; the two kinds of His tawba (granting success, then acceptance) are as in the Arabic. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-22.easy.0",
@@ -12241,7 +12262,14 @@
       "fixed": true,
       "note": "item: «ba abubuwa suka yi daɗi ba …» (not Hausa word order) now «al'amura ba su yi daɗi ba … sai da rahamarSa». changes: item: «» → «al'amura»; «abubuwa suka» → «su»; «» → «abubuwa»; «abubuwa suka» → «su»; «ba» → «»; «suka» → «ba su»; «ba» → «ba,»; «rahamarsa,» → «rahamarSa,»; «rahamarsa» → «rahamarSa» rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. The three negations are all «except by His mercy» as in the Arabic, and «His mercy is above that» is kept. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-37.deep.3",
@@ -12478,7 +12506,14 @@
       "fixed": true,
       "note": "item and basis: أغناه عن «Ya wadata … daga» (an Arabism, 'enriched from', which reads as 'enriched with the unlawful') now «… har ba ya buƙatar» (so that he needs not). changes: item: «arzikinsa» → «arzikinSa»; «Ya wadata bawansa» → «Yana wadatar da bawanSa»; «daga» → «har ba ya buƙatar»; «falalarsa daga waninsa.» → «falalarSa har ba ya buƙatar waninSa.» | basis: «wadata bawansa» → «wadatar»; «halalinsa daga haraminsa,» → «bawanSa»; «falalarsa daga waninsa.» → «halalinSa har ba ya buƙatar haraminSa, da falalarSa har ba ya buƙatar waninSa.» rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. «يغني عبده بالحلال عن الحرام، وبفضله عمن سواه» says what the Arabic says (so that he has no need of the unlawful / of any other). Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-38.deep.1",
@@ -12851,7 +12886,14 @@
       "fixed": true,
       "note": "item: «Allah ya kewaye iliminsa da motsinsa» made the servant's knowledge what Allah encompassed; now «Ya kewaye motsinsa … da iliminSa» (encompassed his movements with His knowledge), أحاط الله بعلمها; حراسة باطنه «tsaro na ɓoye» (a hidden guarding) now «tsare zuciyarsa» (guarding his inner self); وهاجس «zuciya» (heart) now «waswasi» (whisper); يبغضه الله «Allah Yake ƙi» (Allah hates), not a negated love (decision 162). changes: item: «ya» → «Ya»; «iliminsa da» → «»; «ɓoye,» → «ɓoye da iliminSa,»; «tsaro na ɓoye» → «tsare zuciyarsa»; «zuciya» → «waswasi»; «ke» → «Yake» rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. Allah encompasses the servant's movements with His knowledge, as in the Arabic; subject and object right. Minor: the back says «inner self» for «zuciyarsa» (his heart), a gloss of «باطنة», not a fault. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-39.deep.3",
@@ -14385,7 +14427,14 @@
       "fixed": true,
       "note": "item: عز كل شيء «ya yi ʿizza ga kowane abu» (did 'izza to everything) now «Ya buwayi kowane abu» (overpowered everything); فلا ينال جنابه «ba a riske tsarinsa» (his protection is not reached) now «ba a iya riskar darajarSa» (His majesty cannot be reached). changes: item: «ya yi ʿizza ga» → «Ya buwayi»; «sai» → «»; «abubuwa» → «abubuwa,»; «riske tsarinsa» → «iya riskar darajarSa»; «ʿizzarsa» → «ʿizzarSa»; «girmansa» → «girmanSa»; «jabarutinsa» → «jabarutinSa»; «kibriyainsa» → «kibiriya'inSa» rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. «عز كل شيء فقهره» = overpowered everything; «لا ينال جنابه» = His majesty cannot be reached; the Name stays «Al-ʿAzīz». Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-45.easy.0",
@@ -14460,7 +14509,14 @@
       "fixed": true,
       "note": "basis: the translator's doubt on 4810: this third-person re-telling is the run decision 158 forced so that it be re-done «in every language with the human quote of HadeethEnc»; HadeethEnc's Hausa says it: «ba za ku iya cutar da ni ba, ballantana ku cuceni, ba za ku iya amfanata ba, ballantana ku  anfanar da Ni» (you cannot harm Me, let alone hurt Me; you cannot benefit Me, let alone profit Me), so it replaces the Arabic with the English; a change of person does not cut the run (decision 114); the source's double space and its spellings «cuceni», «anfanar» stay letter for letter (a spelling, not a wrong word: decision 192). Item: the subject is right (no one harms Him). changes: item: «Zatinsa,» → «ZatinSa,» | basis: «Zatinsa,» → «ZatinSa,»; ««ولا يبلغ العباد ضرة فيضرونه، ولا نفعه فينفعونه»» → ««ba za ku iya cutar da ni ba, ballantana ku cuceni, ba za ku iya amfanata ba, ballantana ku anfanar da Ni»» | basis quotes: hadith:4810 «ba za ku iya cutar da ni ba, ballantana ku cuceni, ba za ku iya amfanata ba, ballantana ku  anfanar da Ni» rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Basis: the hadith 4810 span is a verbatim part of HadeethEnc Hausa (double space and spellings as the source), kept per decision 158 for the changed person (114). Item: no one harms or benefits Him, as the Arabic. Minor: the translatorNote says the run stays Arabic (208) while the text carries HadeethEnc's quote as 158 decided; the note is stale, the text is right. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-45.easy.2",
@@ -14694,7 +14750,14 @@
       "fixed": true,
       "note": "item: the relative clause put its subject after the verb («wanda ke ƙanƙancewa … ƙarfin masu ƙarfi»), which reads as Allah shrinking; reordered so the might of the mighty and the kings' noses shrink before Him. changes: item: «ke ƙanƙancewa» → «»; «girmansa» → «girmanSa»; «ƙarfi,» → «ƙarfi ke ƙanƙancewa,»; «» → «a gefen ɗaukakarSa»; «na ƙanƙancewa a gefen ɗaukakarsa» → «ke ƙanƙanta» rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. The might of the mighty and the kings' noses shrink before Him: the subject is right (not Allah shrinking). Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-46.easy.0",
@@ -19783,7 +19846,14 @@
       "fixed": true,
       "note": "item: «wanda ba ya dacewa da ikon rinjaye sai Shi» (who does not suit might except Him) had the subject wrong; now «jabaruti ba ya dacewa da kowa sai Shi» (jabarut befits none but Him), as the basis of 63.easy.1"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. «jabaruti ba ya dacewa da kowa sai Shi» = «لا تليق الجبرية إلا له», and pride befits none but His greatness; the negations and exceptions are as the Arabic. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-63.easy.0",
@@ -26103,7 +26173,14 @@
       "fixed": true,
       "note": "item: the span began after Gummi's «Shin fa,», the question mark of the ayah, so it read «I seek other than Allah as a judge», the question made a statement (as the Somali review found in the same item); the span now starts at «Shin fa,», which is the run's «أ». And the gloss «أحاكم إليه، وأتقيد بأوامره ونواهيه» is about that other judge, not Allah: «gare Shi» / «umarninSa» -> «gare shi» / «umarninsa», a question"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The 6:114 span is a verbatim part of Gummi and starts at «Shin fa,», so the question stays a question; the gloss (the other judge) and «غير الله محكوم عليه لا حاكم» are as the Arabic. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-84.easy.0",
@@ -26616,7 +26693,14 @@
       "fixed": true,
       "note": "item: «يتبغضون إليه بالمعاصي» (they make themselves hateful to Him by sins) was «suna nuna ƙi gare Shi» (they show hatred toward Him): -> «suna jawo ƙinSa a kansu»; and «يتحبب إليهم» -> «Yana jawo ƙaunar bayinsa gare Shi» (He draws His servants' love to Himself)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. He draws His servants' love with favours and they draw His dislike on themselves by sins, as the Arabic. Minor: «bayinsa» (His servants) is lower-case where the file writes Allah's pronoun with a capital («bayinSa»); the meaning is not affected. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-85.deep.5",
@@ -27229,7 +27313,14 @@
       "fixed": true,
       "note": "item: «اندفع عنه … ما لا يندفع بمقابلتهم» (there is warded off from him what would not be warded off by answering them in kind) was «abin da ya kau … bai kau ba da mayar musu» (what was warded off was not warded off by answering): -> «wani abu … zai kau masa wanda ba zai kau ba idan ya mayar musu …»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. The conditional (whoever answers ill with gentleness is spared what answering in kind would not spare) says what the Arabic says; the back is honest. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-87.deep.2",
@@ -30155,7 +30246,14 @@
       "fixed": true,
       "note": "item: «من أمقت الناس إليه» (among the most hateful of people to Him) was «daga mafi zama abin ƙi ga mutane a wurinsa» (garbled, «most hated by people»): -> «daga cikin mutanen da Ya fi ƙi»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The 3756 span is a verbatim part of HadeethEnc Hausa and renders «فيصبح يكشف ستر الله عليه»; no other run word is translated outside it; «أمقت الناس إليه» = those He hates most. Checked against the Arabic, its basis and the human texts: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Hausa."
+     }
     },
     {
      "id": "name-96.deep.3",
