@@ -1925,6 +1925,93 @@
    "translit": "Yaʿqūb",
    "render": "ยะอ์กูบ",
    "back": "Yaqub"
+  },
+  "name.wahbmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "วะฮ์บ์ บิน มุนับบิฮ์",
+   "back": "Wahb ibn Munabbih",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "aḍ-Ḍaḥḥāk",
+   "render": "อัฎ-เฎาะห์หาก",
+   "back": "ad-Dahhak",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "อิบนุซัยด์",
+   "back": "Ibn Zayd",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157); Zayd as Rowwad writes it (33:37 «ซัยด์»)"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "อะฏออ์",
+   "back": "Ata",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157); «من عطاء أو منع» (card 99) is giving, not Ata: COMMON_PERSON"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "อะฏียะฮ์",
+   "back": "Atiyyah",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "มะฏ็อร อัล-วัรร็อก",
+   "back": "Matar al-Warraq",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "อัล-อะอ์มัช",
+   "back": "al-A'mash",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "ชะกีก",
+   "back": "Shaqiq",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "อบูวาอิล",
+   "back": "Abu Wa'il",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157); the checker reads only `ar`; «أبي وائل» (card 89) checked by hand"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "สะอีด บิน ญุบัยร์",
+   "back": "Sa'id ibn Jubayr",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "อัส-สุดดีย์",
+   "back": "as-Suddi",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "aṭ-Ṭabarānī",
+   "render": "อัฏ-เฏาะบะรอนีย์",
+   "back": "at-Tabarani",
+   "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
   }
  },
  "templates": {
