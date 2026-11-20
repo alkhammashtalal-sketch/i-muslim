@@ -46,9 +46,11 @@ export type SceneInput = {
 export type SceneOut = { view: View; hits: Hit[]; moon: { x: number; y: number; r: number } | null; b: Bodies; R: number; Rin: number; labels: { n: [number, number]; s: [number, number]; e: [number, number]; w: [number, number]; q: [number, number] | [number, number, number] } | null }
 
 export const COMPASS = { R: 156, RIN: 132 }
+/** The instruments' window: a circle or Zaman's ellipse (never the full sky's rectangle). */
+export type WindowView = View & { clip: { r: number } | { a: number; b: number; th: number } }
 export const ZAMAN_RO = 109
 
-function windowSky(g: CanvasRenderingContext2D, v: View, L: SceneLook, w?: SceneInput['weather']) {
+function windowSky(g: CanvasRenderingContext2D, v: WindowView, L: SceneLook, w?: SceneInput['weather']) {
   const r = 'r' in v.clip ? v.clip.r : Math.max(v.clip.a, v.clip.b)
   g.save(); clipPath(g, v); g.clip()
   const sk = g.createRadialGradient(v.cx, v.cy, 0, v.cx, v.cy, r)
@@ -232,7 +234,7 @@ function clouds(g: CanvasRenderingContext2D, d: SkyData, s: SceneInput, L: Scene
 }
 
 /** The instrument's geometry and the view inside its window, for this moment. */
-export function geometry(d: SkyData, s: SceneInput): { view: View; R: number; Rin: number; working: boolean; b: Bodies } {
+export function geometry(d: SkyData, s: SceneInput): { view: WindowView; R: number; Rin: number; working: boolean; b: Bodies } {
   const at = s.at, b = bodies(at, s.place), lst = lstDeg(at, s.place.lng), prec = precessor(at)
   const k = s.k ?? 1, ox = s.ox ?? 0, oy = s.oy ?? 0
   if (s.instrument === 'zaman') {

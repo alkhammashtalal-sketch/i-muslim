@@ -2116,7 +2116,21 @@
   "points.q": "Qiblə istiqaməti",
   "standIn": "Şəhərinizi seçənədək səma Məkkə üçün hesablanır.",
   "tempNow": "İndiki temperatur {n}",
-  "failed": "Səmanı indi göstərmək mümkün olmadı, ona görə də orijinal göstərilir."
+  "failed": "Səmanı indi göstərmək mümkün olmadı, ona görə də orijinal göstərilir.",
+  "names.sky": "Səma",
+  "names.drawn": "Çəkilmiş səma",
+  "prevLook": "Əvvəlki görünüş",
+  "backTo": "Ona qayıt",
+  "before": "Ondan əvvəl: {name}",
+  "changed": "Görünüş «{name}» olaraq dəyişdi",
+  "undo": "Geri al",
+  "wx.thunder": "İldırımlı tufan",
+  "wx.fog": "Duman",
+  "wx.after": "Yağışdan sonra",
+  "wx.dust": "Toz",
+  "qiblaLabel": "Qiblə",
+  "offline": "Siz oflaynsınız; göstərilənlər cihazınızda saxlanılıb",
+  "waitNet": "İnternet bağlantısı bərpa olunanda özü görünəcək."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

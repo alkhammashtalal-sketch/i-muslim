@@ -2197,7 +2197,21 @@
   "points.q": "Hướng Qiblah",
   "standIn": "Bầu trời được tính cho Makkah cho đến khi bạn chọn thành phố của mình.",
   "tempNow": "Nhiệt độ hiện tại {n}",
-  "failed": "Hiện không thể hiển thị bầu trời, nên hiển thị bản nguyên bản."
+  "failed": "Hiện không thể hiển thị bầu trời, nên hiển thị bản nguyên bản.",
+  "names.sky": "Bầu trời",
+  "names.drawn": "Bầu trời vẽ tay",
+  "prevLook": "Giao diện trước",
+  "backTo": "Quay lại",
+  "before": "Trước đó: {name}",
+  "changed": "Đã đổi giao diện sang “{name}”",
+  "undo": "Hoàn tác",
+  "wx.thunder": "Dông bão",
+  "wx.fog": "Sương mù",
+  "wx.after": "Sau mưa",
+  "wx.dust": "Bụi",
+  "qiblaLabel": "Qiblah",
+  "offline": "Bạn đang ngoại tuyến; nội dung hiển thị được lưu trên thiết bị của bạn",
+  "waitNet": "Sẽ tự hiện khi có kết nối internet trở lại."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

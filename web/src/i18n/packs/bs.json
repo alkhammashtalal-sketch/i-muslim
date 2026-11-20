@@ -2134,7 +2134,21 @@
   "points.q": "Smjer kible",
   "standIn": "Nebo je izračunato za Mekku dok ne izaberete svoj grad.",
   "tempNow": "Temperatura sada {n}",
-  "failed": "Nebo se sada nije moglo prikazati, pa je prikazan izvorni izgled."
+  "failed": "Nebo se sada nije moglo prikazati, pa je prikazan izvorni izgled.",
+  "names.sky": "Nebo",
+  "names.drawn": "Nacrtano nebo",
+  "prevLook": "Prethodni izgled",
+  "backTo": "Vrati se na njega",
+  "before": "Prije toga: {name}",
+  "changed": "Izgled promijenjen u „{name}“",
+  "undo": "Poništi",
+  "wx.thunder": "Grmljavina",
+  "wx.fog": "Magla",
+  "wx.after": "Nakon kiše",
+  "wx.dust": "Prašina",
+  "qiblaLabel": "Kibla",
+  "offline": "Niste povezani; prikazano je sačuvano na vašem uređaju",
+  "waitNet": "Pojavit će se samo kad se internetska veza vrati."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

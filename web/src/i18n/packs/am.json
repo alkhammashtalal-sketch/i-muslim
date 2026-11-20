@@ -2093,7 +2093,21 @@
   "points.q": "የቂብላ አቅጣጫ",
   "standIn": "ከተማዎን እስኪመርጡ ድረስ ሰማዩ ለመካ ይሰላል።",
   "tempNow": "የአሁኑ የሙቀት መጠን {n}",
-  "failed": "ሰማዩ አሁን ሊታይ አልቻለም፤ ስለዚህ የመጀመሪያው ይታያል።"
+  "failed": "ሰማዩ አሁን ሊታይ አልቻለም፤ ስለዚህ የመጀመሪያው ይታያል።",
+  "names.sky": "ሰማይ",
+  "names.drawn": "የተሳለ ሰማይ",
+  "prevLook": "ቀዳሚው ገጽታ",
+  "backTo": "ወደ እሱ ተመለስ",
+  "before": "ከእሱ በፊት፦ {name}",
+  "changed": "ገጽታው ወደ «{name}» ተቀይሯል",
+  "undo": "ቀልብስ",
+  "wx.thunder": "ነጎድጓድ",
+  "wx.fog": "ጭጋግ",
+  "wx.after": "ከዝናብ በኋላ",
+  "wx.dust": "አቧራ",
+  "qiblaLabel": "ቂብላ",
+  "offline": "ከመስመር ውጭ ነዎት፤ የሚታየው በመሣሪያዎ ላይ የተቀመጠ ነው",
+  "waitNet": "የበይነመረብ ግንኙነት ሲመለስ በራሱ ይታያል።"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

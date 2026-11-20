@@ -1,7 +1,7 @@
-/* «مظهر يومك» (sky options, improvement 6): four previews side by side, as «أيقونة التطبيق». */
+/* «مظهر يومك» (add223 «Looks»): six previews, three to a row, as the board. */
 .v2-looks {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 6px;
   padding: 14px 8px 12px;
 }
@@ -120,5 +120,131 @@
 @media (prefers-reduced-motion: reduce) {
   .v2-qibla-tile {
     transition: none;
+  }
+}
+
+/* «الشكل السابق» (add222 §2): the look before this one, its name, «وقبله: …», and «ارجع إليه» (44 px) */
+.v2-look-prev {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 10px;
+  padding: 12px 14px;
+  border: 1px solid rgba(167, 127, 51, 0.55);
+  border-radius: 18px;
+  background: var(--card, #f8f2e4);
+}
+.v2-look-prev img {
+  flex: none;
+  width: 36px;
+  height: 52px;
+  border-radius: 6px;
+  outline: 1px solid var(--border);
+}
+.v2-look-prev-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.v2-look-prev-title {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.v2-look-prev-name {
+  font-weight: 700;
+  color: var(--ink, #1b3466);
+  overflow-wrap: anywhere;
+}
+.v2-look-prev-before {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.v2-look-back {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  max-width: 50%;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 160, 78, 0.9);
+  background: #13306b;
+  color: #f3ead6;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+[dir='rtl'] .v2-look-back svg {
+  transform: scaleX(-1);
+}
+
+/* the toast after a change (add223 «Undo»): fixed above the bottom bar, the interface's column wide, 8 s, a polite
+ * status; «تراجع» 44 px high; in and out at 150 ms, none with reduced motion */
+.look-toast {
+  position: fixed;
+  z-index: 60;
+  left: 50%;
+  bottom: calc(env(safe-area-inset-bottom) + var(--v2-nav-h, 64px) + 18px);
+  transform: translateX(-50%);
+  width: min(calc(100% - 28px), 460px);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px 10px 18px;
+  border-radius: 22px;
+  border: 1px solid rgba(201, 160, 78, 0.55);
+  background: #1b2a52;
+  color: #f7f1e3;
+  box-shadow: 0 18px 34px -18px rgba(10, 20, 45, 0.8);
+  font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  animation: look-toast-in 150ms ease-out;
+}
+.look-toast[dir='rtl'] {
+  padding: 10px 18px 10px 12px;
+}
+.look-toast-text {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.look-toast-undo {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid #e2c27c;
+  background: transparent;
+  color: #e2c27c;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.look-toast[dir='rtl'] .look-toast-undo svg {
+  transform: scaleX(-1);
+}
+@keyframes look-toast-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .look-toast {
+    animation: none;
   }
 }
