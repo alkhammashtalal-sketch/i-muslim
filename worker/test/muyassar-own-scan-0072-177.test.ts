@@ -30,6 +30,7 @@ const AYAT: Record<string, string> = {
   '9:1': 'سين صاد ضاد طاء ظاء التي عين',
   '9:10': 'سين صاد ضاد طاء ظاء ونحن عين',
   '6:20': 'طاء أَن لَّا تاء ثاء خاء ذال',
+  '15:1': 'سين صاد ضاد طاء ظاء ما أنا عين',
 }
 const q = { ayahText: (ref: string) => AYAT[ref] }
 const run = (ar: string, id: string, extra: Record<string, unknown> = {}) => ownAyahRuns({ id, ar, text: 'Text.', ...extra }, q) as { words: string[]; refs: string[] }[]
@@ -233,6 +234,9 @@ const REAL: Record<string, string> = {
   '27:64': 'أَمَّن يَبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ وَمَن يَرْزُقُكُم مِّنَ السَّمَاءِ وَالْأَرْضِ',
   '13:27': 'قُلْ إِنَّ اللَّهَ يُضِلُّ مَن يَشَاءُ وَيَهْدِي إِلَيْهِ مَنْ أَنَابَ',
   '5:45': 'وَكَتَبْنَا عَلَيْهِمْ فِيهَا أَنَّ النَّفْسَ بِالنَّفْسِ وَالْعَيْنَ بِالْعَيْنِ وَالْأَنفَ بِالْأَنفِ وَالْأُذُنَ بِالْأُذُنِ وَالسِّنَّ بِالسِّنِّ وَالْجُرُوحَ قِصَاصٌ',
+  '3:179': 'مَّا كَانَ اللَّهُ لِيَذَرَ الْمُؤْمِنِينَ عَلَىٰ مَا أَنتُمْ عَلَيْهِ حَتَّىٰ يَمِيزَ الْخَبِيثَ مِنَ الطَّيِّبِ ۗ وَمَا كَانَ اللَّهُ لِيُطْلِعَكُمْ عَلَى الْغَيْبِ وَلَٰكِنَّ اللَّهَ يَجْتَبِي مِن رُّسُلِهِ مَن يَشَاءُ ۖ فَآمِنُوا بِاللَّهِ وَرُسُلِهِ ۚ وَإِن تُؤْمِنُوا وَتَتَّقُوا فَلَكُمْ أَجْرٌ عَظِيمٌ',
+  '4:3': 'وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا فِي الْيَتَامَىٰ فَانكِحُوا مَا طَابَ لَكُم مِّنَ النِّسَاءِ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً أَوْ مَا مَلَكَتْ أَيْمَانُكُمْ ۚ ذَٰلِكَ أَدْنَىٰ أَلَّا تَعُولُوا',
+  '54:9': 'كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ فَكَذَّبُوا عَبْدَنَا وَقَالُوا مَجْنُونٌ وَازْدُجِرَ',
   '6:137': 'وَكَذَٰلِكَ زَيَّنَ لِكَثِيرٍ مِّنَ الْمُشْرِكِينَ قَتْلَ أَوْلَادِهِمْ شُرَكَاؤُهُمْ لِيُرْدُوهُمْ',
   '6:151': 'وَلَا تَقْتُلُوا النَّفْسَ الَّتِي حَرَّمَ اللَّهُ إِلَّا بِالْحَقِّ ۚ ذَٰلِكُمْ وَصَّاكُم بِهِ لَعَلَّكُمْ تَعْقِلُونَ',
 }
@@ -289,8 +293,11 @@ describe('decision 201 (b): the runs the scan did not see', () => {
     expect(fake('قال نون هاء زيد حاء خاء ذال رام', 'quran:5:4')).toEqual([])
     expect(scan('قل لهم: إن الله يضل مَن يشاء من المعاندين عن الهداية', 'quran:13:27')).toEqual([])
     expect(scan('واسألهم من الذي ينشئ الخلق ثم يعيده، ومَن الذي يرزقكم من السماء بإنزال المطر', 'quran:27:64')).toEqual([])
-    // the Muyassar weaving its words all through the ayah's (5:45 «النفس [تقتل] بالنفس، والعين [تفقأ] بالعين …») is its restatement
-    expect(scan('وفرضنا عليهم في التوراة أن النفس تُقْتَل بالنفس، والعين تُفْقَأ بالعين، والأنف يُجْدَع بالأنف، والأذُن تُقْطع بالأذُن، والسنَّ تُقْلَعُ بالسنِّ', 'quran:5:45')).toEqual([])
+    // the Muyassar weaving its words all through the ayah's (5:45 «النفس [تقتل] بالنفس، والعين [تفقأ] بالعين …») was silenced here by the
+    // one-in-three ratio; decision 210 reports it whole as a 'chain', a warning the reviewer judges (see the decision 210 tests below)
+    const r45 = scan('وفرضنا عليهم في التوراة أن النفس تُقْتَل بالنفس، والعين تُفْقَأ بالعين، والأنف يُجْدَع بالأنف، والأذُن تُقْطع بالأذُن، والسنَّ تُقْلَعُ بالسنِّ', 'quran:5:45')
+    expect(r45).toHaveLength(1)
+    expect(r45[0].why).toContain('chain')
   })
 
   it('an undashed vocative inside a run does not cut it (decision 196: 7:204 «فاستمعوا له أيها الناس وأنصتوا»)', () => {
@@ -479,5 +486,70 @@ describe('decision 207 (a): a preposition joined to its noun between two adjacen
     expect(scan206('وقالا الحمد لله الذي فضلنا به على كثير من عباده المؤمنين', 'quran:27:15')).toEqual([])
     // 200 (b): five ayah words, then «بهذا» at the edge with the Muyassar's own word after it
     expect(scan206('وقالا الحمد لله الذي فضلنا بهذا العلم', 'quran:27:15')).toEqual([])
+  })
+})
+
+// Decisions 210 and 212. 3:179 and 4:3 are the source's text (source أ) with excerpts of the Muyassar's text for them (de 3:179, de 4:3 and 54:9); the
+// ayah of 15:1 and the words around it are made-up.
+describe('decision 210: inserted words past the one-in-three ratio, and «و» for the ayah\'s «ف»', () => {
+  it('de 3:179 «وإن تؤمنوا [إيمانا صادقا] وتتقوا [ربكم بطاعته] فلكم أجر عظيم»: reported whole, with `why` \'chain\'', () => {
+    const r = scan('فآمنوا بالله ورسوله، وإن تؤمنوا إيمانًا صادقًا وتتقوا ربكم بطاعته، فلكم أجر عظيم عند الله.', 'quran:3:179')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('وإن تؤمنوا إيمانا صادقا وتتقوا ربكم بطاعته فلكم أجر عظيم')
+    expect(r[0].words).toHaveLength(6)
+    expect(r[0].inserted).toEqual([['إيمانا', 'صادقا'], ['ربكم', 'بطاعته']])
+    expect(r[0].why.sort()).toEqual(['chain', 'inserted'])
+    // under the ratio a run is no chain
+    expect(fake('قال غين فاء قاف زيد كاف لام ميم ثم', 'quran:5:1')[0].why).toEqual(['inserted'])
+    // each insertion is still at most two words that leave the structure unchanged: three words, or a particle, cut as before
+    expect(scan('وإن تؤمنوا إيمانًا صادقًا حقًا وتتقوا ربكم بطاعته، فلكم أجر عظيم عند الله.', 'quran:3:179')).toEqual([])
+    expect(scan('وإن تؤمنوا إيمانًا صادقًا وتتقوا لهم، فلكم أجر عظيم عند الله.', 'quran:3:179')).toEqual([])
+    // a chain whose inserted word another reading takes as the ayah's (54:9 «قومك [قوم] نوح …» beside «قوم نوح …») is the worse reading: the
+    // straight run stands, as before decision 210
+    const r9 = scan('كذَّبت قبل قومك -أيها الرسول- قوم نوح فكذَّبوا عبدنا نوحًا، وقالوا: هو مجنون، وانتهروه', 'quran:54:9')
+    expect(r9.map((r) => r.text)).toEqual(['قوم نوح فكذبوا عبدنا نوحا وقالوا هو مجنون'])
+    expect(r9[0].why).toEqual(['inserted'])
+    // the undeclared piece of a chain keeps the label while it holds an inserted word, though it is under the ratio alone (12:100)
+    const ar = 'قال الف زيد عمرو باء جيم بكر خالد دال هاء راء وقد زاي ثم'
+    expect((fake(ar, 'quran:1:1')[0] as Run).why.sort()).toEqual(['chain', 'inserted'])
+    const piece = ownAyahRuns({ id: 'quran:1:1', ar, text: 'T.', partialQuotes: [{ ref: '1:1', ar: 'الف' }] }, q) as Run[]
+    expect(piece.map((r) => r.text)).toEqual(['باء جيم بكر خالد دال هاء راء وقد زاي'])
+    expect(piece[0].why.sort()).toEqual(['chain', 'inserted'])
+    // declared on its sides, it is quiet
+    const pq = ['وإن تؤمنوا', 'وتتقوا', 'فلكم أجر عظيم'].map((ar) => ({ ref: '3:179', ar }))
+    expect(scan('وإن تؤمنوا إيمانًا صادقًا وتتقوا ربكم بطاعته، فلكم أجر عظيم عند الله.', 'quran:3:179', { partialQuotes: pq })).toEqual([])
+  })
+
+  it('de 4:3 «فاتركوهن وانكحوا ما طاب لكم من النساء» for the ayah\'s «فانكحوا»: a run, with `why` \'waw-fa\'', () => {
+    const r = scan('وإن خفتم ألا تعدلوا في يتامى النساء اللاتي تحت أيديكم، فاتركوهن وانكحوا ما طاب لكم من النساء من غيرهن', 'quran:4:3')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('وانكحوا ما طاب لكم من النساء')
+    expect(r[0].why).toEqual(['waw-fa'])
+    // inside a run too: «ف» written for the ayah's «و» does not cut it
+    const inside = scan('قال: ما طاب لكم من النساء مثنى فثلاث ورباع', 'quran:4:3')
+    expect(inside).toHaveLength(1)
+    expect(inside[0].text).toBe('ما طاب لكم من النساء مثنى فثلاث ورباع')
+    expect(inside[0].why).toEqual(['waw-fa'])
+    // an added «و» inside a run is still a difference (decision 201 (b)), and the swap is only of «و» and «ف»
+    expect(fake('قال غين وفاء قاف كاف لام ميم ثم', 'quran:5:1')).toEqual([])
+  })
+})
+
+describe('decision 212: a bare adverb with its pronoun cuts; «ما أنا» drops from a run\'s end', () => {
+  it('(a) «لديهم», «معه» between two adjacent ayah words cut the run as «لهم» does (decision 115)', () => {
+    for (const w of ['لديهم', 'معه', 'عندنا']) expect(fake(`قال غين فاء قاف ${w} كاف لام ميم ثم`, 'quran:5:1')).toEqual([])
+    expect(fake('قال غين فاء قاف لهم كاف لام ميم ثم', 'quran:5:1')).toEqual([])
+    // a noun is still an inserted word, and a bare adverb at the leading edge still stays (decision 182, 33:5 «عند»)
+    expect(fake('قال غين فاء قاف زيد كاف لام ميم ثم', 'quran:5:1')).toHaveLength(1)
+    expect(run('قال عند الف باء جيم دال هاء', 'quran:7:2')).toHaveLength(1)
+  })
+
+  it('(c) «ما أنا» opening the Muyassar\'s clause at the run\'s end drops, both words, as «ونحن» does (decision 184)', () => {
+    // seven words, «ما أنا» out: five, no run
+    expect(run('قال سين صاد ضاد طاء ظاء ما أنا بقائل', 'quran:15:1')).toEqual([])
+    expect(run('قال سين صاد ضاد طاء ظاء وما أنا بقائل', 'quran:15:1')).toEqual([])
+    // at the end of the text it opens no clause, and followed by the ayah's own next word it is the ayah's: the run stands
+    expect(run('قال سين صاد ضاد طاء ظاء ما أنا', 'quran:15:1')[0].words).toHaveLength(7)
+    expect(run('قال سين صاد ضاد طاء ظاء ما أنا عين ثم', 'quran:15:1')[0].words).toHaveLength(8)
   })
 })
