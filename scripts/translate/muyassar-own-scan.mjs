@@ -161,17 +161,24 @@ const BARE_PARTICLE = /^(?:قد|إن|ان|أن|لقد|لا|لم|لن|ما|إذ|�
 /** Decision 180: a relative noun («الذين», «التي» …) that heads a clause of the Muyassar's own is read as the particles are. */
 const RELATIVE = /^[وف]?(?:الذي|الذين|التي|اللاتي|اللائي|اللذان|اللذين|اللتان|اللتين)$/
 const particle = (w) => EDGE_PARTICLE.test(w ?? '') || BARE_PARTICLE.test(w ?? '') || RELATIVE.test(w ?? '')
-/** Decision 173 on a run read: exactly six words whose sixth is a particle are five words and the opening of a clause of the Muyassar's own.
- *  The run is exactly six because the next Muyassar word is not the ayah's next word: the verb or the predicate that the particle opens is the
- *  Muyassar's. A particle that ends the text opens no clause, and the run stands. */
-const dropped173 = (words, n, after) => words.length === n && particle(words[words.length - 1]) && after != null && after !== BREAK
-/** Decision 182: the same test at the leading edge, mirrored: exactly six words whose first is a particle joined to the Muyassar's clause
- *  before it (the checker's «ثم», «و»/«ف» on a particle: 33:53 «ولا أن», 2:262 «ثم لا») or a relative noun (decision 180), with a word of the
- *  Muyassar's own before it, which the five words of the ayah then complete. A word at the start of the text or of a sentence opens no
- *  clause of the Muyassar's, and the run stands. A bare particle or an adverb at the leading edge («قد» of 60:1, «إذا» of 84:21, «ما» of
- *  34:1 «ما في السموات …», «عند» of 33:5) heads the ayah's own clause, whose verb or predicate is the ayah's: not excluded. */
-const leadingEdge = (w) => EDGE_PARTICLE.test(w ?? '') || RELATIVE.test(w ?? '')
-const droppedLead182 = (words, n, before) => words.length === n && leadingEdge(words[0]) && before != null && before !== BREAK
+/** Decision 173 (b) on the trailing edge: a particle (or «و»/«ف» on a subject pronoun: the checker's «وهم», and «ونحن» of 3:84 «… منهم،
+ *  ونحن لله وحده منقادون») that opens a clause of the Muyassar's own is not the ayah's wording. It opens the Muyassar's clause when the next
+ *  Muyassar word is not the ayah's next word (else the run would go on). A particle that ends the text opens no clause, and the run stands. */
+const TRAIL_PRONOUN = /^[وف](?:نحن|أنتم|أنتن|أنت|أنا|هن|هما|أنتما)$/
+const trailOut = (w, after) => (particle(w) || TRAIL_PRONOUN.test(w ?? '')) && after != null && after !== BREAK
+/** Decision 182 on the leading edge (the reviews' reading of decision 173 there, 2:220 and 34:12): the mirror of a particle that opens the
+ *  Muyassar's next clause is a preposition governed by the Muyassar's word before it, whose head stands outside the run: 2:220 «في» of
+ *  «فيما ينفعكم» (decision 179), 34:12 «من الجن» of «وسخرنا له», 33:53 «لكم» of «وما ينبغي». A word at the start of the text or of a sentence
+ *  has no such head, and stays. A particle at the leading edge, bare or joined («قد» of 60:1, «إذا» of 84:21, «ما» of 34:1, «ولا» of 3:84,
+ *  «ثم لا» of 2:262), and a relative noun there, head the ayah's words that follow them, whose verb is the ayah's: they stay (decision 173 (b),
+ *  decision 180 (b)). An adverb stays too (33:5 «عند», decision 182). Only a bare preposition is read so: with «و»/«ف» its head is not
+ *  known from the word before. */
+const PREPOSITION = /^(?:في|فيه|فيها|فيهم|فيكم|من|منه|منها|منهم|منكم|عن|عنه|عنها|عنهم|عنكم|على|عليه|عليها|عليهم|عليكم|علينا|إلى|إليه|إليها|إليهم|إليكم|إلينا|له|لها|لهم|لكم|لنا|لك|به|بها|بهم|بكم|بنا|بك)$/
+const leadOut = (w, before) => PREPOSITION.test(w ?? '') && before != null && before !== BREAK
+/** The run's words that are the ayah's wording once its excluded edges are left out: under `n` is no run (decision 173: six words whose sixth
+ *  opens the Muyassar's clause are five; 33:53 «لكم أن تؤذوا رسول الله ولا أن», both edges out, is five). `before`/`after` undefined: that
+ *  edge touches a declared word of the ayah, so it is the ayah's and stays. */
+const tooShort = (words, n, before, after) => words.length - (leadOut(words[0], before) ? 1 : 0) - (trailOut(words[words.length - 1], after) ? 1 : 0) < n
 
 /** The words of `run` that a declared span covers: the whole run (as decision 156 reads a quote), or the stretches of 3+ words it shares with one. */
 function coverage(run, spans, text, n) {
@@ -216,7 +223,7 @@ export function ownAyahRuns(row, q, n = MIN_OWN_RUN) {
   const spans = declaredSpans(row, q.ayahText)
   const out = []
   for (const run of runs) {
-    if (dropped173(run.words, n, run.after) || droppedLead182(run.words, n, run.before)) continue
+    if (tooShort(run.words, n, run.before, run.after)) continue
     const cov = coverage(run, spans, row.text ?? '', n)
     if (cov === null) continue
     for (let i = 0; i < run.words.length; ) {
@@ -229,8 +236,8 @@ export function ownAyahRuns(row, q, n = MIN_OWN_RUN) {
       while (j < run.words.length && !cov[j]) j++
       const words = run.words.slice(i, j)
       i = j
-      // decision 173 (b): a particle followed by the run's own next word (declared, so covered) hangs on the ayah's verb: the words stand
-      if (words.length >= n && !(j === run.words.length && dropped173(words, n, run.after)) && !(i0 === 0 && droppedLead182(words, n, run.before))) out.push({ words, refs: run.refs })
+      // decision 173 (b): an edge word next to the run's own declared words (covered) hangs on the ayah's wording: it stands
+      if (words.length >= n && !tooShort(words, n, i0 === 0 ? run.before : undefined, j === run.words.length ? run.after : undefined)) out.push({ words, refs: run.refs })
     }
   }
   return out
