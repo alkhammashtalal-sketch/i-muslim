@@ -3529,7 +3529,7 @@
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: Onaj koji je oduvijek, i dalje će biti, poznat po brisanju grijeha, a opisan oprostom i previđanjem prema Svojim robovima."
     },
     "meaning.1": {
-     "tr": "«Allah će njima oprostiti», to jest: prijeći će preko njihova propusta, ostavljanja hidžre; a riječ ajeta „ʿasā“ (možda), kada dolazi od Allaha, znači sigurnost.",
+     "tr": "«Allah će njima oprostiti», to jest: prijeći će preko njihova propusta, ostavljanja hidžre; a riječ ajeta „ʿasā“, kada dolazi od Allaha, znači da će se to sigurno dogoditi.",
      "quotes": [
       {
        "kind": "human",
@@ -4342,7 +4342,7 @@
    }
   },
   "59": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Kabīr: Onaj kome pripada veličanstvenost (kibrijā) u Njegovoj Biti i Njegovim svojstvima, i kome pripada veličanstvenost u srcima stanovnika nebesa i zemlje"
@@ -4409,17 +4409,6 @@
     },
     "deep.5": {
      "tr": "Pa je sve pod Njegovom nadmoći, Njegovom vlašću i Njegovom veličinom; nema boga osim Njega i nema gospodara mimo Njega"
-    },
-    "deep.6": {
-     "tr": "A stvarnosti veličanstvenosti (kibrijā) takve su da: «samo ih On zna»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "samo ih On zna",
-       "source": "quran:6:59",
-       "translator": "Rowwad Translation Centre (QuranEnc bosnian_rwwad 2.0.4)"
-      }
-     ]
     },
     "deep.7": {
      "tr": "Dio potpunosti njihove ljepote jest to što se Allah ne zaziva osim njima; zato je rekao: «vi Ga zovite tim imenima». To obuhvata i dovu ibadeta i dovu traženja: u svakoj potrebi zaziva se onim imenom koje odgovara toj potrebi.",

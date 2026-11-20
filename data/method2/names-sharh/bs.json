@@ -13120,7 +13120,7 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya99.html",
-     "tr": "«Allah će njima oprostiti», to jest: prijeći će preko njihova propusta, ostavljanja hidžre; a riječ ajeta „ʿasā“ (možda), kada dolazi od Allaha, znači sigurnost.",
+     "tr": "«Allah će njima oprostiti», to jest: prijeći će preko njihova propusta, ostavljanja hidžre; a riječ ajeta „ʿasā“, kada dolazi od Allaha, znači da će se to sigurno dogoditi.",
      "quotes": [
       {
        "kind": "human",
@@ -13130,7 +13130,7 @@
        "span": true
       }
      ],
-     "back": "«Allah will forgive them», that is: He will overlook their failing, the leaving of the hijrah; and the ayah's word ʿasā (perhaps), when it comes from Allah, means certainty.",
+     "back": "«Allah will forgive them», that is: He will overlook their failing, the leaving of the hijrah; and the ayah's word ʿasā, when it comes from Allah, means that it will certainly happen.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
@@ -13140,16 +13140,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item (point 2): the translator's fail reversed and our words rewritten. Rowwad's 4:99 «Allah će njima oprostiti» gives the certainty that Ibn Kathir's own «وعسى من الله موجبة» in the same sentence says the word carries; our words now name the ayah's word with its meaning («„ʿasā“ (možda)») so the reader sees what the scholar comments on, as the reviewed hi does, and as es and fr passed with certain renderings; «preći će preko njih» could read «will step over them» (as pt was fixed for): «prijeći će preko njihova propusta»; for the Sonnet check (decision 169)"
+      "note": "item (point 2): the translator's fail reversed and our words rewritten. Rowwad's 4:99 «Allah će njima oprostiti» gives the certainty that Ibn Kathir's own «وعسى من الله موجبة» in the same sentence says the word carries; our words name the ayah's word and say what the scholar says of it, «kada dolazi od Allaha, znači da će se to sigurno dogoditi» (from Allah it is certain to happen), as hi, es and fr passed with certain renderings; «preći će preko njih» could read «will step over them» (as pt was fixed for): «prijeći će preko njihova propusta». After the Sonnet check (d1f2b840a, fail: the gloss «(možda)» translated the ayah's «عسى» as «perhaps», against the scholar's «موجبة» and Rowwad's «će»): «(možda)» dropped and «znači sigurnost» made «znači da će se to sigurno dogoditi»; for a second Sonnet check (decision 169)"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": {
-      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
-      "at": "2026-11-20",
-      "model": "claude-sonnet-5-5",
-      "result": "fail",
-      "note": "Span «Allah će njima oprostiti» is verbatim from Rowwad 4:99 and «prijeći će preko njihova propusta, ostavljanja hidžre» is faithful. Fails rule 4 and no-added-claim: our gloss «ʿasā (možda)» translates the ayah word «عسى» (inside the quoted source) as «perhaps», which the Arabic never says (it says «وعسى من الله موجبة») and which contradicts Rowwad's «će» certainty. Remove the «(možda)» gloss."
-     }
+     "crossCheck": "pending"
     },
     {
      "id": "name-47.easy.0",
@@ -16581,7 +16575,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "A stvarnosti veličanstvenosti (kibrijā) takve su da: «samo ih On zna»",
+     "tr": "A stvarnost veličanstvenosti (kibrijā), o kojoj važi: «samo ih On zna»",
      "quotes": [
       {
        "kind": "human",
@@ -16591,26 +16585,19 @@
        "span": true
       }
      ],
-     "back": "And the realities of supreme greatness (kibriya) are such that: «only He knows them»",
+     "back": "And the reality of grandeur (kibriyā), of which it holds: «only He knows them»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
-     "translatorBack": "And the reality of grandeur (kibriyā), of which it holds: «only He knows them»",
+     "status": "draft",
+     "reviewer": null,
      "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item (point 2): the translator's fail reversed and our words rewritten. Rowwad's 6:59 «samo ih On zna» is plural (the keys of the unseen); our words now take its plural, «stvarnosti veličanstvenosti» (the realities of supreme greatness), so «ih» has its referent, as the reviewed sw and tl did with theirs; the claim (none but He knows the reality of His supreme greatness) is the scholar's; for the Sonnet check (decision 169)"
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+      "reason": "item (point 2): the translator's fail confirmed after the Sonnet check (d1f2b840a). The run «لا يعلمها إلا هو» is 6:59, where «ها» is the keys of the unseen; Rowwad's only Bosnian for it, «samo ih On zna», carries the plural «ih»; every span of 6:59 that says «لا … إلا هو» holds it, and «On zna» alone drops the exception and the object. On this card the pronoun is the singular «حقيقة الكبرياء»: my rewrite («stvarnosti veličanstvenosti … takve su da:») changed the scholar's singular to a plural and added a clause to feed the borrowed «ih», so the span about the keys was made to speak of the Kibriya. No span says the run, and an ayah run has no Arabic-with-English fallback (decision 152); as the reviewed th failed the same run. The draft's text is restored and stays hidden"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": {
-      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
-      "at": "2026-11-20",
-      "model": "claude-sonnet-5-5",
-      "result": "fail",
-      "note": "Span «samo ih On zna» is verbatim from Rowwad 6:59 (plural «ih», the keys of the unseen). Fails fidelity: the Arabic «وحقيقة الكبرياء» is singular and our «stvarnosti veličanstvenosti» (plural «realities») changes its number to feed the borrowed plural «ih»; the frame «takve su da:» also adds a clause, and the span, about the keys of the unseen, is made to say the reality of the Kibriya. Needs a different span or Arabic left standing."
-     }
+     "crossCheck": "pending"
     },
     {
      "id": "name-59.deep.7",
