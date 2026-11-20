@@ -3007,6 +3007,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Xadiiska Qudsiga ee maalinta",
   "of": "{n} ka mid ah {m}",
-  "source": "Al-Saxiix al-Musnad: xadiisyada qudsiga ah ee saxda ah, al-Cadawi"
+  "count": "Xadiiska {n} ee {m}"
  }
 }

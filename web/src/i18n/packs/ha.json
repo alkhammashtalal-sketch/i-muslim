@@ -3024,6 +3024,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadisin Ƙudusi na yini",
   "of": "{n} cikin {m}",
-  "source": "Al-Sahih al-Musnad: ingantattun Hadisan Ƙudusi, na al-Adawi"
+  "count": "Hadisi na {n} cikin {m}"
  }
 }

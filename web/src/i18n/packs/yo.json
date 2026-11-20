@@ -3038,6 +3038,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadiisi Qudsi ti oni",
   "of": "{n} nínú {m}",
-  "source": "Al-Sahih al-Musnad: àwọn Hadiisi Qudsi tí ó jẹ́ òtítọ́, láti ọwọ́ al-Adawi"
+  "count": "Hadiisi {n} nínú {m}"
  }
 }

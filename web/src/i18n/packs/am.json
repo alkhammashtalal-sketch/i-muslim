@@ -2962,6 +2962,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "የዕለቱ ቁድሲ ሐዲሥ",
   "of": "ከ{m} ውስጥ {n}",
-  "source": "አስ-ሶሒሕ አል-ሙስነድ፦ ትክክለኛ ቁድሲ ሐዲሦች፣ በአል-ዐደዊ"
+  "count": "ሐዲሥ {n} ከ{m}"
  }
 }

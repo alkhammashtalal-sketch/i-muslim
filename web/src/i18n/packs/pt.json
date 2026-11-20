@@ -3123,6 +3123,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadith qudsi do dia",
   "of": "{n} de {m}",
-  "source": "Al-Sahih al-Musnad: os hadiths qudsi autênticos, de al-Adawi"
+  "count": "Hadith {n} de {m}"
  }
 }

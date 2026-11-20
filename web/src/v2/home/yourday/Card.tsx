@@ -62,7 +62,7 @@ export function CompactCard({ seal, title, line, lineAr, sub, subAr, href, daily
   const view = useCardView()
   // A card that opens in place (not a link, not still): one line, the header of the card (add-on 0072-add177 §0).
   if (!href && !still)
-    return <HeaderCard seal={seal} title={title} line={glimpseOf ? glimpse(glimpseOf, glimpseRoom(title)) : line} lineAr={lineAr} lineLang={lineLang} lineSay={lineSay} large={large} testId={testId} view={view} sealClass={sealClass} />
+    return <HeaderCard seal={seal} title={title} line={glimpseOf ? glimpse(glimpseOf, glimpseRoom(title)) : line} lineAr={lineAr} lineLang={lineLang} lineSay={lineSay} sub={sub} large={large} testId={testId} view={view} sealClass={sealClass} />
   const cls = `yd-kc${large ? ' is-large' : ''}`
   const body = (
     <>
@@ -115,7 +115,7 @@ export function CompactCard({ seal, title, line, lineAr, sub, subAr, href, daily
 
 /** The one-line header of a card that opens in place: the title and the glimpse on one line (wrapping only when the
  *  reader's text size needs it), and the arrow that turns. */
-function HeaderCard({ seal, title, line, lineAr, lineLang, lineSay, large, testId, view, sealClass }: Pick<Props, 'seal' | 'title' | 'line' | 'lineAr' | 'lineLang' | 'lineSay' | 'large' | 'testId' | 'sealClass'> & { view: CardView | null }) {
+function HeaderCard({ seal, title, line, lineAr, lineLang, lineSay, sub, large, testId, view, sealClass }: Pick<Props, 'seal' | 'title' | 'line' | 'lineAr' | 'lineLang' | 'lineSay' | 'sub' | 'large' | 'testId' | 'sealClass'> & { view: CardView | null }) {
   const expanded = !!view?.expanded
   const lg = lineAr ? 'ar' : lineLang
   return (
@@ -140,6 +140,8 @@ function HeaderCard({ seal, title, line, lineAr, lineLang, lineSay, large, testI
           </span>
         )}
         {lineSay && <span className="sr-only">{lineSay}</span>}
+        {/* a row of its own under the line (the qudsi card's count, grade and takhrij, add-on 0072-add225 §1) */}
+        {sub != null && sub !== '' && <span className="yd-k3 yd-k3-row">{sub}</span>}
       </span>
       <span className="yd-go yd-turn" aria-hidden="true">
         <IcUp />

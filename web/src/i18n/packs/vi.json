@@ -3062,6 +3062,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadith Qudsi trong ngày",
   "of": "{n} trên {m}",
-  "source": "Al-Sahih al-Musnad: các Hadith Qudsi xác thực, của al-Adawi"
+  "count": "Hadith {n} trên {m}"
  }
 }

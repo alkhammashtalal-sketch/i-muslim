@@ -2934,6 +2934,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "每日神圣圣训",
   "of": "第{n}则（共{m}则）",
-  "source": "《正确连传的神圣圣训》，阿德维著"
+  "count": "第{n}则圣训（共{m}则）"
  }
 }

@@ -3007,6 +3007,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadis kudsi dana",
   "of": "{n} od {m}",
-  "source": "Es-Sahih el-Musned: vjerodostojni kudsi hadisi, od el-Adevija"
+  "count": "Hadis {n} od {m}"
  }
 }

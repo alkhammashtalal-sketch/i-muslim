@@ -3015,6 +3015,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadithi Qudsi ya siku",
   "of": "{n} kati ya {m}",
-  "source": "Al-Sahih al-Musnad: Hadithi Qudsi sahihi, ya al-Adawi"
+  "count": "Hadithi ya {n} kati ya {m}"
  }
 }
