@@ -285,9 +285,9 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya2.html",
-     "tr": "Alija b. Ebi Talha je od Ibn Abbasa prenio: to je Vladar koji je savršen u Svojoj vladavini, Plemeniti koji je savršen u Svojoj plemenitosti, i Veličanstveni koji je savršen u Svojoj veličini.",
+     "tr": "Alija b. Ebi Talha je od Ibn Abbasa prenio: to je Vladar koji je savršen u Svojoj vrhovnosti, Plemeniti koji je savršen u Svojoj plemenitosti, i Veličanstveni koji je savršen u Svojoj veličini.",
      "quotes": [],
-     "back": "Ali ibn Abi Talhah narrated from Ibn Abbas: He is the Master who is perfect in His mastery, the Noble who is perfect in His nobility, and the Magnificent who is perfect in His greatness.",
+     "back": "Ali ibn Abi Talhah narrated from Ibn Abbas: He is the Master who is perfect in His supremacy, the Noble who is perfect in His nobility, and the Magnificent who is perfect in His greatness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
@@ -297,7 +297,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: «plemenitstvu» is not a Bosnian noun: «plemenitosti»; the pronouns for Allah capitalised throughout («Svojoj»), as the third clause already had them"
+      "note": "item: «plemenitstvu» is not a Bosnian noun: «plemenitosti»; the pronouns for Allah capitalised throughout («Svojoj»), as the third clause already had them; «سؤدده» is «vrhovnost», as card 89 writes the same words of Ibn Kathir (point 5: «السيد» «Vladar», «السؤدد» «vrhovnost» on every card)"
      }
     },
     {
@@ -19629,8 +19629,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Malik, Al-Mālik: the One to whom belongs dominion (mulk), so He is described by the attribute"
     },
     {
      "id": "name-71.meaning.1",
@@ -19644,12 +19645,13 @@
      "url": "https://shamela.ws/book/10090/109#p1",
      "tr": "Vlast (mulk), a to su svojstva veličine, veličanstvenosti, nadmoći i upravljanja; Onaj kome pripada apsolutno raspolaganje u stvaranju, naređivanju i uzvraćanju",
      "quotes": [],
-     "back": "Dominion (mulk), and these are the attributes of greatness, grandeur, overpowering and management; the One to whom belongs absolute disposal in creating, commanding and recompensing",
+     "back": "of dominion (mulk), and these are the attributes of greatness, supreme greatness, dominance and management; the One to whom belongs absolute disposal in creation, command and recompense",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Dominion (mulk), and these are the attributes of greatness, grandeur, overpowering and management; the One to whom belongs absolute disposal in creating, commanding and recompensing"
     },
     {
      "id": "name-71.meaning.2",
@@ -19671,12 +19673,13 @@
        "span": true
       }
      ],
-     "back": "«He is Allah, other than whom there is no god, the Sovereign», that is: the Owner of all things who disposes of them without any obstruction or resistance.",
+     "back": "«He is Allah, besides whom there is no other god, the Sovereign», that is: the Owner of all things who disposes of them without any obstacle or resistance.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "«He is Allah, other than whom there is no god, the Sovereign», that is: the Owner of all things who disposes of them without any obstruction or resistance."
     },
     {
      "id": "name-71.easy.0",
@@ -19703,8 +19706,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Malik has all dominion: He disposes of His creation and His command as He wills."
     },
     {
      "id": "name-71.easy.1",
@@ -19727,12 +19731,13 @@
       "tr": "I Njemu pripada sav gornji i donji svijet, svi su robovi, u Njegovu vlasništvu i nužno upućeni na Njega",
       "quotes": []
      },
-     "back": "And the whole world are His servants, who have need of Him.",
+     "back": "And the whole world are His servants, who are in need of Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And the whole world are His servants, who have need of Him."
     },
     {
      "id": "name-71.easy.2",
@@ -19759,8 +19764,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He is the One who commands and forbids, gives honour and might to whom He wills and humbles whom He wills."
     },
     {
      "id": "name-71.deep.1",
@@ -19774,12 +19780,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
      "tr": "Zatim je ponovio spominjanje općenitosti Njegove božanstvenosti i Njegove jedinosti u njoj, i da je On Vlasnik svih vlasništava; pa su gornji i donji svijet i njihovi stanovnici, svi, u vlasništvu Allaha, potrebiti, njima se upravlja.",
      "quotes": [],
-     "back": "Then He repeated the mention of the generality of His divinity and His singularity in it, and that He is the Owner of all possessions; so the upper and lower world and their inhabitants, all, are the possession of Allah, in need, managed.",
+     "back": "Then He repeated the mention of the generality of His divinity and His being alone in it, and that He is the Owner of all possessions; so the upper and lower world and their dwellers, all of them, are owned by Allah, needy, managed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Then He repeated the mention of the generality of His divinity and His singularity in it, and that He is the Owner of all possessions; so the upper and lower world and their inhabitants, all, are the possession of Allah, in need, managed."
     },
     {
      "id": "name-71.deep.2",
@@ -19793,12 +19800,13 @@
      "url": "https://shamela.ws/book/10090/109#p2",
      "tr": "I Njemu od značenja vlasti (mulk) pripadaju najljepša imena koja ono zaslužuje, kao Al-ʿAzīz, Al-Jabbār, Al-Mutakabbir, Al-Hakam, Al-ʿAdl",
      "quotes": [],
-     "back": "And to Him, of the meaning of dominion (mulk), belong the most beautiful names that it deserves, such as Al-ʿAzīz, Al-Jabbār, Al-Mutakabbir, Al-Hakam, Al-ʿAdl",
+     "back": "And to Him, from the meaning of dominion (mulk), belong the most beautiful names it merits, such as Al-ʿAzīz, Al-Jabbār, Al-Mutakabbir, Al-Hakam, Al-ʿAdl",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And to Him, of the meaning of dominion (mulk), belong the most beautiful names that it deserves, such as Al-ʿAzīz, Al-Jabbār, Al-Mutakabbir, Al-Hakam, Al-ʿAdl"
     },
     {
      "id": "name-71.deep.4",
@@ -19823,8 +19831,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -19853,12 +19862,13 @@
        "span": true
       }
      ],
-     "back": "«with a Sovereign Absolutely Powerful», that is: with the great Sovereign, the Creator of all things and the One who determines them.",
+     "back": "«with the absolutely Powerful Sovereign», that is: with the great Sovereign, the Creator of all things and the One who measures them out.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "«with a Sovereign Absolutely Powerful», that is: with the great Sovereign, the Creator of all things and the One who determines them."
     },
     {
      "id": "name-72.meaning.1",
@@ -19872,12 +19882,13 @@
      "url": "https://shamela.ws/book/10090/109#p1",
      "tr": "Vlast (mulk), a to su svojstva veličine, veličanstvenosti, nadmoći i upravljanja; Onaj kome pripada apsolutno raspolaganje u stvaranju, naređivanju i uzvraćanju",
      "quotes": [],
-     "back": "Dominion (mulk), and these are the attributes of greatness, grandeur, overpowering and management; the One to whom belongs absolute disposal in creating, commanding and recompensing",
+     "back": "of dominion (mulk), and these are the attributes of greatness, supreme greatness, dominance and management; the One to whom belongs absolute disposal in creation, command and recompense",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Dominion (mulk), and these are the attributes of greatness, grandeur, overpowering and management; the One to whom belongs absolute disposal in creating, commanding and recompensing"
     },
     {
      "id": "name-72.easy.0",
@@ -19900,12 +19911,13 @@
       "tr": "to jest: kod velikog Vladara, Stvoritelja svih stvari i Onoga koji ih određuje",
       "quotes": []
      },
-     "back": "Al-Malīk is the great Sovereign, the Creator of all things and the One who determines them.",
+     "back": "Al-Malīk is the great Sovereign, the Creator of all things and the One who measures them out.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Malīk is the great Sovereign, the Creator of all things and the One who determines them."
     },
     {
      "id": "name-72.easy.1",
@@ -19944,12 +19956,13 @@
        }
       ]
      },
-     "back": "And the God-fearing are with Him «in a place of Truth», in the abode of His generosity and His good pleasure.",
+     "back": "And the God-fearing are with Him «in the seat of Truth», in the abode of His honour and His good pleasure.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And the God-fearing are with Him «in a place of Truth», in the abode of His generosity and His good pleasure."
     },
     {
      "id": "name-72.easy.2",
@@ -19972,12 +19985,13 @@
       "tr": "Pa ne pitaj nakon ovoga o onome što im njihov Gospodar daje od Svoje plemenitosti i darežljivosti i čime ih opskrbljuje od Svoga dobročinstva i milosti.",
       "quotes": []
      },
-     "back": "So do not ask after this about what He gives them of His generosity and bounty.",
+     "back": "So do not ask, after this, about what He gives them of His generosity and munificence.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "So do not ask after this about what He gives them of His generosity and bounty."
     },
     {
      "id": "name-72.deep.1",
@@ -19994,8 +20008,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And He has power over what He wills of what they ask and desire"
     },
     {
      "id": "name-72.deep.2",
@@ -20009,12 +20024,13 @@
      "url": "https://shamela.ws/book/10090/109#p2",
      "tr": "I Njemu pripada sav gornji i donji svijet, svi su robovi, u Njegovu vlasništvu i nužno upućeni na Njega",
      "quotes": [],
-     "back": "And to Him belongs the whole upper and lower world, all are servants, in His possession and necessarily dependent on Him",
+     "back": "And to Him belongs all the upper and lower world; all are servants, owned by Him and in dire need of Him",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And to Him belongs the whole upper and lower world, all are servants, in His possession and necessarily dependent on Him"
     },
     {
      "id": "name-72.deep.3",
@@ -20031,8 +20047,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "May Allah make us among them and not deprive us of the good that is with Him because of the evil that is with us."
     },
     {
      "id": "name-72.deep.5",
@@ -20057,8 +20074,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -20079,12 +20097,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya150.html",
      "tr": "Zatim je obavijestio da je On njihov zaštitnik i njihov pomagač; u tome je obavijest njima o tome i radosna vijest da će On preuzeti njihove poslove Svojom dobrotom i zaštititi ih od raznih vrsta zla.",
      "quotes": [],
-     "back": "Then He informed that He is their protector and their helper; in it is a report to them of that and good news that He will take charge of their affairs by His kindness and shield them from various kinds of evil.",
+     "back": "Then He informed that He is their protector and their helper; in this is a notice to them of that and glad tidings that He will take charge of their affairs by His kindness and protect them from all kinds of evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Then He informed that He is their protector and their helper; in it is a report to them of that and good news that He will take charge of their affairs by His kindness and shield them from various kinds of evil."
     },
     {
      "id": "name-73.meaning.1",
@@ -20105,12 +20124,13 @@
        "translator": "Rowwad Translation Centre (QuranEnc bosnian_rwwad 2.0.4)"
       }
      ],
-     "back": "Then He commanded them to obey Him and to be loyal to Him, to seek His help and to rely on Him, so He said: {1}",
+     "back": "Then He commanded them to obey Him and be loyal to Him, to seek help from Him and to rely on Him, and said: «But only Allah is your protector, and He is the best of helpers.»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Then He commanded them to obey Him and to be loyal to Him, to seek His help and to rely on Him, so He said: {1}"
     },
     {
      "id": "name-73.easy.0",
@@ -20137,8 +20157,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Mawlā takes charge of the affairs of His believing servants by His kindness and helps them."
     },
     {
      "id": "name-73.easy.1",
@@ -20161,12 +20182,13 @@
       "tr": "I štiti ih od raznih vrsta zla.",
       "quotes": []
      },
-     "back": "And He guards them from various kinds of evil.",
+     "back": "And He guards them from all kinds of evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He guards them from various kinds of evil."
     },
     {
      "id": "name-73.easy.2",
@@ -20178,7 +20200,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Pa mu vjernik biva pokoran, traži pomoć od Njega i oslanja se na Njega.",
+     "tr": "Pa Mu vjernik biva pokoran, traži pomoć od Njega i oslanja se na Njega.",
      "quotes": [],
      "basis": {
       "ar": "ثم أمرهم بطاعته وموالاته، والاستعانة به، والتوكل عليه",
@@ -20189,12 +20211,18 @@
       "tr": "Zatim im je naredio da Mu budu pokorni i odani, da traže pomoć od Njega i da se oslone na Njega",
       "quotes": []
      },
-     "back": "So the believer obeys Him, seeks His help and relies on Him.",
+     "back": "So the believer obeys Him, seeks help from Him and relies on Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "So the believer obeys Him, seeks His help and relies on Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the pronoun for Allah capitalised («Mu»)"
+     }
     },
     {
      "id": "name-73.deep.1",
@@ -20208,12 +20236,13 @@
      "url": "https://shamela.ws/book/10090/122#p2",
      "tr": "I Onaj koji je preuzeo brigu o Svojim štićenicima, pa im je olakšao put ka lakoći, udaljio ih od teškoće i bio im dovoljan u poslovima. Ko Ga uzme za zastupnika, On mu bude dovoljan.",
      "quotes": [],
-     "back": "And the One who took charge of His friends, so He eased for them the path to ease, kept them away from hardship and sufficed them in their affairs. Whoever takes Him as a representative, He suffices him.",
+     "back": "And the One who has taken charge of His friends, so He eased for them the way to ease, kept them from hardship and sufficed them in their affairs. Whoever takes Him as trustee, He suffices him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And the One who took charge of His friends, so He eased for them the path to ease, kept them away from hardship and sufficed them in their affairs. Whoever takes Him as a representative, He suffices him."
     },
     {
      "id": "name-73.deep.2",
@@ -20227,12 +20256,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya28.html",
      "tr": "A On je Al-Waliyy, Onaj koji preuzima brigu o Svojim robovima raznim vrstama upravljanja i preuzima da se stara o dobrobiti njihove vjere i dunjaluka.",
      "quotes": [],
-     "back": "And He is Al-Waliyy, the One who takes charge of His servants by various kinds of management and takes charge of caring for the welfare of their religion and this world.",
+     "back": "And He is Al-Waliyy, the One who takes charge of His servants with kinds of management and takes it upon Himself to look after the welfare of their religion and their world.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He is Al-Waliyy, the One who takes charge of His servants by various kinds of management and takes charge of caring for the welfare of their religion and this world."
     },
     {
      "id": "name-73.deep.3",
@@ -20254,12 +20284,13 @@
        "span": true
       }
      ],
-     "back": "And part of His kindness to His believing servants is that He protects them by His kindness: «He brings them out from the darknesses into the light»",
+     "back": "And part of His kindness to His believing servants is that He protects them by His kindness: «He brings them out of the darknesses into the light»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And part of His kindness to His believing servants is that He protects them by His kindness: «He brings them out from the darknesses into the light»"
     },
     {
      "id": "name-73.deep.5",
@@ -20284,8 +20315,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -20314,12 +20346,13 @@
        "span": true
       }
      ],
-     "back": "Al-Muhaymin: the One who is aware of the hidden things and the secrets of the breasts, of whom it holds: «Allah encompasses everything with His knowledge»",
+     "back": "Al-Muhaymin: the One who is aware of the hidden things of matters and the secrets of the breasts, of whom it holds: «Allah encompasses everything with His knowledge»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Muhaymin: the One who is aware of the hidden things and the secrets of the breasts, of whom it holds: «Allah encompasses everything with His knowledge»"
     },
     {
      "id": "name-74.meaning.1",
@@ -20333,12 +20366,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
      "tr": "Al-Muhaymin: rekao je Ibn Abbas i više njih: to jest: svjedok nad Svojim stvorenjima za njihova djela, u značenju: On je nadzornik (raqīb) nad njima.",
      "quotes": [],
-     "back": "Al-Muhaymin: Ibn Abbas and more than one said: that is: a witness over His creation for their deeds, in the sense: He is a watcher (raqīb) over them.",
+     "back": "Al-Muhaymin: Ibn Abbas and more than one said: that is, the witness over His creatures for their deeds, in the meaning: He is the watcher (raqīb) over them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Muhaymin: Ibn Abbas and more than one said: that is: a witness over His creation for their deeds, in the sense: He is a watcher (raqīb) over them."
     },
     {
      "id": "name-74.easy.0",
@@ -20361,12 +20395,13 @@
       "tr": "Al-Muhaymin: Onaj koji je upućen u skrivenosti stvari i tajne prsa",
       "quotes": []
      },
-     "back": "Al-Muhaymin is aware of the hidden things and of what the breasts conceal.",
+     "back": "Al-Muhaymin is aware of the hidden things of matters and of what the breasts conceal.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Muhaymin is aware of the hidden things and of what the breasts conceal."
     },
     {
      "id": "name-74.easy.1",
@@ -20389,12 +20424,13 @@
       "tr": "to jest: svjedok nad Svojim stvorenjima za njihova djela, u značenju: On je nadzornik (raqīb) nad njima",
       "quotes": []
      },
-     "back": "And He is a witness over the deeds of His creation, a watcher over them.",
+     "back": "And He is witness over the deeds of His creatures, watcher over them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He is a witness over the deeds of His creation, a watcher over them."
     },
     {
      "id": "name-74.easy.2",
@@ -20437,8 +20473,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "«Allah encompasses everything with His knowledge»."
     },
     {
      "id": "name-74.deep.1",
@@ -20460,12 +20497,13 @@
        "span": true
       }
      ],
-     "back": "As in His words: «Allah is a witness over everything»",
+     "back": "As in His words: «Allah is witness over everything»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "As in His words: «Allah is a witness over everything»"
     },
     {
      "id": "name-74.deep.2",
@@ -20487,13 +20525,14 @@
        "span": true
       }
      ],
-     "back": "And His words: «Is then the One who watches over every one, whatever he does»",
+     "back": "And His words: «Is then He who watches over every soul, whatever it does»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Rowwad's 13:33 renders «قائم على كل نفس» as «nad svakim bdi» (watches over)."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "Rowwad's 13:33 renders «قائم على كل نفس» as «nad svakim bdi» (watches over).",
+     "translatorBack": "And His words: «Is then the One who watches over every one, whatever he does»"
     },
     {
      "id": "name-74.deep.3",
@@ -20507,12 +20546,13 @@
      "url": "https://shamela.ws/book/10090/77#p1",
      "tr": "Pa kada rob zna da je Allah obuhvatio znanjem njegove vanjske i unutarnje pokrete i u svim stanjima ima to znanje pred sobom, to mu donosi unutarnju stražu od svake misli i nagovora koje Allah mrzi",
      "quotes": [],
-     "back": "So when the servant knows that Allah has encompassed with knowledge his outward and inward movements and keeps this knowledge before him in all his states, that brings him an inward guard against every thought and whisper that Allah hates",
+     "back": "So when the servant knows that Allah has encompassed by His knowledge his outward and inward movements, and keeps this knowledge before him in all states, it brings him an inner guard against every thought and whisper that Allah hates",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "So when the servant knows that Allah has encompassed with knowledge his outward and inward movements and keeps this knowledge before him in all his states, that brings him an inward guard against every thought and whisper that Allah hates"
     },
     {
      "id": "name-74.deep.4",
@@ -20537,8 +20577,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And Ar-Raqīb is the One who is aware of what the breasts conceal, «the One who watches over every soul, whatever it does»"
     },
     {
      "id": "name-74.deep.5",
@@ -20550,14 +20591,20 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
-     "tr": "Sveti, slobodan od svake mane, nesreće i nedostatka, Onaj koji se veliča i slavi",
+     "tr": "Sveti, slobodan od svake mane, nesreće i nedostatka, Onaj koga se veliča i slavi",
      "quotes": [],
-     "back": "Holy, free of every defect, calamity and deficiency, the One who is magnified and glorified",
+     "back": "the Holy, free of every flaw, affliction and deficiency, the One who is magnified and glorified",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Holy, free of every defect, calamity and deficiency, the One who is magnified and glorified",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «Onaj koji se veliča i slavi» can read «who magnifies and glorifies Himself» (decision 148 rule 4): «Onaj koga se veliča i slavi», as 40.meaning.1"
+     }
     },
     {
      "id": "name-74.deep.6",
@@ -20582,8 +20629,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -20604,12 +20652,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura25-aya31.html",
      "tr": "I pomagač koji te pomaže protiv tvojih neprijatelja i otklanja od tebe svaku neugodnost u stvari vjere i dunjaluka, pa se zadovolji Njime i osloni se na Njega.",
      "quotes": [],
-     "back": "And a helper who helps you against your enemies and wards off from you every unpleasantness in the matter of religion and this world, so be content with Him and rely on Him.",
+     "back": "And a helper who helps you against your enemies and wards off from you every hardship in the matter of religion and the world, so be content with Him and rely on Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And a helper who helps you against your enemies and wards off from you every unpleasantness in the matter of religion and this world, so be content with Him and rely on Him."
     },
     {
      "id": "name-75.meaning.1",
@@ -20623,12 +20672,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura25-aya31.html",
      "tr": "to jest: onome ko slijedi Njegova Poslanika, vjeruje u Njegovu Knjigu, potvrdi je istinitom i slijedi je, jer je Allah njegov vodič i njegov pomagač na dunjaluku i ahiretu.",
      "quotes": [],
-     "back": "that is: to whoever follows His Messenger, believes in His Book, affirms it as true and follows it, for Allah is his guide and his helper in this world and the hereafter.",
+     "back": "that is: to whoever follows His Messenger, believes in His Book, holds it true and follows it, for Allah is his guide and his helper in this world and the hereafter.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "that is: to whoever follows His Messenger, believes in His Book, affirms it as true and follows it, for Allah is his guide and his helper in this world and the hereafter."
     },
     {
      "id": "name-75.easy.0",
@@ -20651,12 +20701,13 @@
       "tr": "pomaže te protiv tvojih neprijatelja i otklanja od tebe svaku neugodnost u stvari vjere i dunjaluka",
       "quotes": []
      },
-     "back": "An-Nasīr helps His servants against their enemies and wards off from them every unpleasantness.",
+     "back": "An-Nasīr helps His servants against their enemies and wards off from them every hardship.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "An-Nasīr helps His servants against their enemies and wards off from them every unpleasantness."
     },
     {
      "id": "name-75.easy.1",
@@ -20683,8 +20734,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And whoever follows His Messenger and believes in His Book, Allah is his helper in this world and the hereafter."
     },
     {
      "id": "name-75.easy.2",
@@ -20711,8 +20763,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "So the believer is content with His help and relies on Him."
     },
     {
      "id": "name-75.deep.1",
@@ -20734,13 +20787,14 @@
        "span": true
       }
      ],
-     "back": "«for you your Lord is sufficient as a guide» – He guides you, so you attain what you seek and the good of your religion and this world.",
+     "back": "«your Lord is sufficient for you as a guide»: He guides you, so you attain what you seek and the good of your religion and your world.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "The span begins at «tebi je» of Rowwad's «A tebi je Gospodar tvoj dovoljan kao vodič i kao pomagač»; «kao pomagač» is left out as it is not in the run."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "The span begins at «tebi je» of Rowwad's «A tebi je Gospodar tvoj dovoljan kao vodič i kao pomagač»; «kao pomagač» is left out as it is not in the run.",
+     "translatorBack": "«for you your Lord is sufficient as a guide» – He guides you, so you attain what you seek and the good of your religion and this world."
     },
     {
      "id": "name-75.deep.2",
@@ -20757,8 +20811,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And among the traces of His power is what He mentioned in His Book: the help of His friends, despite their small number and little equipment, against their enemies"
     },
     {
      "id": "name-75.deep.3",
@@ -20772,12 +20827,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya150.html",
      "tr": "radosna vijest da će On preuzeti njihove poslove Svojom dobrotom i zaštititi ih od raznih vrsta zla",
      "quotes": [],
-     "back": "good news that He will take charge of their affairs by His kindness and shield them from various kinds of evil",
+     "back": "glad tidings that He will take charge of their affairs by His kindness and protect them from all kinds of evil",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "good news that He will take charge of their affairs by His kindness and shield them from various kinds of evil"
     },
     {
      "id": "name-75.deep.4",
@@ -20791,12 +20847,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura25-aya31.html",
      "tr": "Jer su mnogobošci odvraćali ljude od slijeđenja Kur'ana, da se niko ne bi njime uputio i da bi njihov način nadvladao način Kur'ana.",
      "quotes": [],
-     "back": "For the polytheists used to turn people away from following the Qur'an, so that no one would be guided by it, and so that their way would prevail over the way of the Qur'an.",
+     "back": "For the idolaters used to turn people away from following the Qur'an, so that no one would be guided by it and so that their way would prevail over the way of the Qur'an.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "For the polytheists used to turn people away from following the Qur'an, so that no one would be guided by it, and so that their way would prevail over the way of the Qur'an."
     },
     {
      "id": "name-75.deep.6",
@@ -20821,8 +20878,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -20846,8 +20904,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Al-Wāhid, Al-Ahad is the One who is unique in all perfections and alone in every perfection, glory, majesty, beauty, praise, wisdom, mercy and the other attributes of perfection, so He has no equal and no like in them."
     },
     {
      "id": "name-76.meaning.1",
@@ -20861,12 +20920,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya39.html",
      "tr": "Al-Wāhid je jedini u Svojoj Biti, Svojim svojstvima i Svojim djelima, pa Mu u ničemu od toga nema ortaka.",
      "quotes": [],
-     "back": "Al-Wāhid is unique in His Essence, His attributes and His acts, so He has no partner in any of that.",
+     "back": "Al-Wāhid is the only One in His Essence, His attributes and His acts, so He has no partner in any of that.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Wāhid is unique in His Essence, His attributes and His acts, so He has no partner in any of that."
     },
     {
      "id": "name-76.easy.0",
@@ -20889,12 +20949,13 @@
       "tr": "Al-Wāhid je jedini u Svojoj Biti, Svojim svojstvima i Svojim djelima, pa Mu u ničemu od toga nema ortaka.",
       "quotes": []
      },
-     "back": "Al-Wāhid is singular in His Essence, His attributes and His acts, He has no partner.",
+     "back": "Al-Wāhid is unique in His Essence, His attributes and His acts; He has no partner.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Wāhid is singular in His Essence, His attributes and His acts, He has no partner."
     },
     {
      "id": "name-76.easy.1",
@@ -20917,12 +20978,13 @@
       "tr": "i jedinstven u svakom savršenstvu",
       "quotes": []
      },
-     "back": "And He is singular in every perfection, there is nothing like Him and no equal.",
+     "back": "And He is unique in every perfection; He has neither like nor equal.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He is singular in every perfection, there is nothing like Him and no equal."
     },
     {
      "id": "name-76.easy.2",
@@ -20945,12 +21007,13 @@
       "tr": "Pa je robovima obavezno da Ga priznaju jedinim (tevhid): uvjerenjem, riječju i djelom, tako što će priznati Njegovo apsolutno savršenstvo i Njegovu jedinost, i odvojiti za Njega sve vrste ibadeta.",
       "quotes": []
      },
-     "back": "So worship is devoted to Him alone: in belief, word and deed.",
+     "back": "So worship is devoted to Him alone: by conviction, word and deed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "So worship is devoted to Him alone: in belief, word and deed."
     },
     {
      "id": "name-76.deep.1",
@@ -20964,12 +21027,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya39.html",
      "tr": "gospodari koji su nemoćni i slabi, ne koriste i ne štete, ne daju i ne uskraćuju, a razasuti su između drveća, kamenja, meleka i mrtvih",
      "quotes": [],
-     "back": "lords who are powerless and weak, who neither benefit nor harm, neither give nor withhold, and they are scattered among trees, stones, angels and the dead",
+     "back": "lords that are powerless and weak, neither benefit nor harm, neither give nor withhold, and they are scattered among trees, stones, angels and the dead",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "lords who are powerless and weak, who neither benefit nor harm, neither give nor withhold, and they are scattered among trees, stones, angels and the dead"
     },
     {
      "id": "name-76.deep.2",
@@ -20986,8 +21050,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And it is known that the One whose state and attribute are such is better than the various gods, which are mere names, having neither perfection nor deeds."
     },
     {
      "id": "name-76.deep.3",
@@ -21001,12 +21066,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya163.html",
      "tr": "Nego On je Allah, Al-Wāhid, Al-Ahad, Al-Fard, As-Samad, osim Koga nema boga",
      "quotes": [],
-     "back": "Rather He is Allah, Al-Wāhid, Al-Ahad, Al-Fard, As-Samad, other than whom there is no god",
+     "back": "Rather, He is Allah, Al-Wāhid, Al-Ahad, Al-Fard, As-Samad, besides whom there is no god",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Rather He is Allah, Al-Wāhid, Al-Ahad, Al-Fard, As-Samad, other than whom there is no god"
     },
     {
      "id": "name-76.deep.4",
@@ -21020,12 +21086,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
      "tr": "Jedinstven, izdvojen u Svojoj Biti, Svojim imenima, Svojim svojstvima i Svojim djelima",
      "quotes": [],
-     "back": "Singular, set apart in His Essence, His names, His attributes and His acts",
+     "back": "Unique, set apart in His Essence, His names, His attributes and His acts",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Singular, set apart in His Essence, His names, His attributes and His acts"
     },
     {
      "id": "name-76.deep.5",
@@ -21050,8 +21117,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -21089,9 +21157,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Rowwad's 15:23 renders «ونحن الوارثون» as «samo Mi sve nasljeđujemo» (only We inherit everything), adding «samo» and «sve»; Allah's «We» stays inside the quote."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "Rowwad's 15:23 renders «ونحن الوارثون» as «samo Mi sve nasljeđujemo» (only We inherit everything), adding «samo» and «sve»; Allah's «We» stays inside the quote.",
+     "back": "«only We inherit everything», as in His words: «We shall inherit the earth and those who live on it, and to Us they will be returned.»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (decision 168): «ونحن الوارثون» is FORCE and quoted from Rowwad's 15:23, its «Mi» inside the quote only, with «kao u Njegovim riječima» naming the speaker right after; 19:40 whole"
+     }
     },
     {
      "id": "name-77.meaning.1",
@@ -21103,7 +21177,7 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura15-aya23.html",
-     "tr": "I obavijestio je da – On, Uzvišeni: «Mi ćemo Zemlju i one koji žive na njoj naslijediti i Nama će se oni vratiti».",
+     "tr": "I On, Uzvišeni, obavijestio je: «Mi ćemo Zemlju i one koji žive na njoj naslijediti i Nama će se oni vratiti».",
      "quotes": [
       {
        "kind": "human",
@@ -21113,12 +21187,18 @@
        "span": true
       }
      ],
-     "back": "And He informed that – He, the Exalted: «We will inherit the earth and those who live on it, and to Us they will return».",
+     "back": "And He, the Exalted, informed: «We shall inherit the earth and those who live on it, and to Us they will be returned».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He informed that – He, the Exalted: «We will inherit the earth and those who live on it, and to Us they will return».",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «I obavijestio je da – On, Uzvišeni: «…»» (He informed that – He, the Exalted: …) broke off its «da»; the frame is now «I On, Uzvišeni, obavijestio je:», the ayah's «Mi» inside the quote only"
+     }
     },
     {
      "id": "name-77.meaning.2",
@@ -21143,8 +21223,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "«You are the best Inheritor», that is: the best of those who remain and the best of those who succeed me in good."
     },
     {
      "id": "name-77.easy.0",
@@ -21164,7 +21245,7 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura15-aya23.html",
-      "tr": "I obavijestio je da – On, Uzvišeni: «Mi ćemo Zemlju i one koji žive na njoj naslijediti i Nama će se oni vratiti».",
+      "tr": "I On, Uzvišeni, obavijestio je: «Mi ćemo Zemlju i one koji žive na njoj naslijediti i Nama će se oni vratiti».",
       "quotes": [
        {
         "kind": "human",
@@ -21178,8 +21259,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Al-Wārith is the One who remains after the creatures perish; to Him return the earth and those on it.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: the frame as 77.meaning.1"
+     }
     },
     {
      "id": "name-77.easy.1",
@@ -21199,7 +21286,7 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-      "tr": "to jest: On je «samo Allah Bog koji nema sudruga», Onaj koji oživljava stvorenja iz nepostojanja nakon što: «nije bio spomena vrijedan», i usmrćuje ih u njihovim rokovima koje je odredio.",
+      "tr": "to jest: On je Onaj o kome se svjedoči da je «samo Allah Bog koji nema sudruga», Onaj koji oživljava stvorenja iz nepostojanja nakon što: «nije bio spomena vrijedan», i usmrćuje ih u njihovim rokovima koje je odredio.",
       "quotes": [
        {
         "kind": "human",
@@ -21219,8 +21306,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And He is the One who gives life to the creatures and causes them to die.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «On je «samo Allah Bog koji nema sudruga»» (He is «only Allah God who has no partner») could not stand: 3417's span carries «Allah Bog» with the run's «وحده لا شريك له»; the frame «On je Onaj o kome se svjedoči da je» (He is the One of whom it is testified that) is the hadith's own testimony, and the span stays verbatim"
+     }
     },
     {
      "id": "name-77.easy.2",
@@ -21254,8 +21347,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And Zakariyya, peace be upon him, called on Him by this name: «You are the best Inheritor»."
     },
     {
      "id": "name-77.deep.1",
@@ -21272,8 +21366,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "A notice of His power, the Exalted, to begin creation and repeat it, and that He is the One who gave life to the creatures from non-existence, then causes them to die, then resurrects them all for the Day of Gathering."
     },
     {
      "id": "name-77.deep.2",
@@ -21290,8 +21385,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "That, when the end of his life drew near, he feared that no one after him would take his place in calling to Allah and advising Allah's servants"
     },
     {
      "id": "name-77.deep.3",
@@ -21308,8 +21404,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And that is neither hard nor impossible for Allah"
     },
     {
      "id": "name-77.deep.5",
@@ -21334,8 +21431,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -21354,7 +21452,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص242",
      "url": "https://shamela.ws/book/10090/119#p5",
-     "tr": "Al-Wāsiʿ u svojstvima i atributima i njihovim vezama, tako da: «Ja ne umijem izraziti svoju hvalu prema Tebi, Ti si onakav kako si Sebe pohvalio», širok u veličini, vlasti i kraljevstvu, širok u dobroti i dobročinstvu, velik u darežljivosti i plemenitosti",
+     "tr": "Al-Wāsiʿ u svojstvima i atributima i njihovim vezama, tako da, riječima hadisa: «Ja ne umijem izraziti svoju hvalu prema Tebi, Ti si onakav kako si Sebe pohvalio», širok u veličini, vlasti i kraljevstvu, širok u dobroti i dobročinstvu, velik u darežljivosti i plemenitosti",
      "quotes": [
       {
        "kind": "human",
@@ -21363,13 +21461,19 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "Al-Wāsiʿ in attributes and qualities and what they relate to, such that: «I cannot express my praise of You, You are as You have praised Yourself», vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility",
+     "back": "Al-Wāsiʿ in attributes and qualities and what relates to them, so that, in the hadith's words: «I cannot express my praise of You; You are as You have praised Yourself», vast in greatness, authority and dominion, vast in grace and kindness, great in munificence and generosity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "The run is quoted from HadeethEnc's Bosnian 3566, whose «Ja ne umijem izraziti ... Ti si onakav kako si Sebe pohvalio» is the Prophet's own words in the first person, the hadith's wording changed in person (decision 183)."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "The run is quoted from HadeethEnc's Bosnian 3566, whose «Ja ne umijem izraziti ... Ti si onakav kako si Sebe pohvalio» is the Prophet's own words in the first person, the hadith's wording changed in person (decision 183).",
+     "translatorBack": "Al-Wāsiʿ in attributes and qualities and what they relate to, such that: «I cannot express my praise of You, You are as You have praised Yourself», vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (point 4, decision 183): 3566's span is verbatim and says both halves of «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك», which the scholar retells in the third person; its first and second person are the Prophet's ﷺ, so the frame «riječima hadisa» (in the hadith's words) now names whose «Ja» it is, as en, de, ru and tl do"
+     }
     },
     {
      "id": "name-78.meaning.1",
@@ -21383,12 +21487,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya115.html",
      "tr": "A On – Uzvišeni – je širok u dobroti i u svojstvima, velik u njima, i dobro zna vaše tajne i vaše namjere.",
      "quotes": [],
-     "back": "And He – the Exalted – is vast in bounty and in attributes, great in them, and knows well your secrets and your intentions.",
+     "back": "And He, the Exalted, is vast in grace and in attributes, great in them, and knows well your secrets and your intentions.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He – the Exalted – is vast in bounty and in attributes, great in them, and knows well your secrets and your intentions."
     },
     {
      "id": "name-78.easy.0",
@@ -21411,12 +21516,13 @@
       "tr": "Al-Wāsiʿ u svojstvima i atributima i njihovim vezama, tako da niko ne može izbrojati hvalu Njemu",
       "quotes": []
      },
-     "back": "Al-Wāsiʿ has vast attributes, no one can count praise of Him.",
+     "back": "Al-Wāsiʿ has vast attributes; no one can count the praise of Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Wāsiʿ has vast attributes, no one can count praise of Him."
     },
     {
      "id": "name-78.easy.1",
@@ -21439,12 +21545,13 @@
       "tr": "širok u dobroti i dobročinstvu, velik u darežljivosti i plemenitosti",
       "quotes": []
      },
-     "back": "And His bounty is vast, and His generosity and nobility are great.",
+     "back": "And His grace is vast, and His munificence and generosity are great.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And His bounty is vast, and His generosity and nobility are great."
     },
     {
      "id": "name-78.easy.2",
@@ -21467,12 +21574,13 @@
       "tr": "Pa je od Njegove prostranosti i Njegova znanja to što vam je proširio stvar i prihvatio od vas ono što vam je naređeno; pa Njemu pripadaju hvala i zahvalnost.",
       "quotes": []
      },
-     "back": "And part of His vastness is that He gave His servants breadth in the matter of the qibla and accepted from them.",
+     "back": "And part of His vastness is that He gave His servants latitude in the matter of the qiblah and accepted from them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And part of His vastness is that He gave His servants breadth in the matter of the qibla and accepted from them."
     },
     {
      "id": "name-78.deep.1",
@@ -21494,13 +21602,19 @@
        "span": true
       }
      ],
-     "back": "«Allah is immeasurably generous», that is: abundant in bounty, vast in mercy; His mercy and kindness reach as far as His knowledge reaches.",
+     "back": "«Allah is immeasurably generous», that is: abundant in grace, vast in mercy; His mercy and kindness reach wherever His knowledge reaches.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "Rowwad's 4:130 renders «واسعا» (vast) as «neizmjerno darežljiv» (immeasurably generous), which the scholar's gloss in the same item, «كثير الفضل واسع الرحمة», also gives."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "Rowwad's 4:130 renders «واسعا» (vast) as «neizmjerno darežljiv» (immeasurably generous), which the scholar's gloss in the same item, «كثير الفضل واسع الرحمة», also gives.",
+     "translatorBack": "«Allah is immeasurably generous», that is: abundant in bounty, vast in mercy; His mercy and kindness reach as far as His knowledge reaches.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (point 3): Rowwad's 4:130 «neizmjerno darežljiv» (immeasurably generous) for «واسعا» is the scholar's own gloss in the same sentence, «كثير الفضل», so it says what he reads in the run"
+     }
     },
     {
      "id": "name-78.deep.2",
@@ -21514,12 +21628,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya268.html",
      "tr": "Širok u dobroti, velik u dobročinstvu, dobro znajući ono što od vas dolazi od udjeljivanja, malo i mnogo, tajno i javno, pa vam za to uzvraća iz Svoje prostranosti, Svoje dobrote i Svoga dobročinstva.",
      "quotes": [],
-     "back": "Vast in bounty, great in kindness, knowing well what comes from you of spending, little and much, secret and open, so He repays you for it out of His vastness, His bounty and His kindness.",
+     "back": "Vast in grace, great in kindness, knowing well what comes from you of spending, little and much, secret and open, so He repays you for it out of His vastness, His grace and His kindness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Vast in bounty, great in kindness, knowing well what comes from you of spending, little and much, secret and open, so He repays you for it out of His vastness, His bounty and His kindness."
     },
     {
      "id": "name-78.deep.3",
@@ -21533,12 +21648,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya115.html",
      "tr": "U svakom slučaju, ma kojoj se strani okrenuo, ona nije izvan vlasništva njegova Gospodara.",
      "quotes": [],
-     "back": "In any case, whichever direction he faces is not outside his Lord's possession.",
+     "back": "In any case, whichever direction he turned to, it is not outside the dominion of his Lord.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "In any case, whichever direction he faces is not outside his Lord's possession."
     },
     {
      "id": "name-78.deep.4",
@@ -21563,8 +21679,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -21585,12 +21702,13 @@
      "url": "https://shamela.ws/book/10090/119#p7",
      "tr": "Al-Wadūd je Onaj koji voli i koga se voli, u značenju wādd (onaj koji voli) i mawdūd (voljeni); pa On voli Svoje vjerovjesnike, Svoje poslanike i njihove sljedbenike, i oni vole Njega, pa im je On draži od svega.",
      "quotes": [],
-     "back": "Al-Wadūd is the One who loves and is loved, in the sense of wādd (loving) and mawdūd (beloved); so He loves His prophets, His messengers and their followers, and they love Him, so He is dearer to them than everything.",
+     "back": "Al-Wadūd is the One who loves and is loved, in the meaning of wādd (one who loves) and mawdūd (beloved); so He loves His prophets, His messengers and their followers, and they love Him, so He is dearer to them than everything.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Wadūd is the One who loves and is loved, in the sense of wādd (loving) and mawdūd (beloved); so He loves His prophets, His messengers and their followers, and they love Him, so He is dearer to them than everything."
     },
     {
      "id": "name-79.meaning.1",
@@ -21604,12 +21722,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura85-aya14.html",
      "tr": "Al-Wadūd, kojega Njegovi ljubitelji vole ljubavlju kojoj ništa nije nalik",
      "quotes": [],
-     "back": "Al-Wadūd, whom His lovers love with a love that nothing resembles",
+     "back": "Al-Wadūd, whom His lovers love with a love to which nothing is similar",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Wadūd, whom His lovers love with a love that nothing resembles"
     },
     {
      "id": "name-79.easy.0",
@@ -21636,8 +21755,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Wadūd loves His prophets and His friends, and they love Him more than everything."
     },
     {
      "id": "name-79.easy.1",
@@ -21660,12 +21780,13 @@
       "tr": "A mawadda (naklonost) je čista ljubav",
       "quotes": []
      },
-     "back": "And mawadda (affection) is pure love.",
+     "back": "And mawaddah (affection) is pure love.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And mawadda (affection) is pure love."
     },
     {
      "id": "name-79.easy.2",
@@ -21692,8 +21813,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And whoever repents to Him, He forgives him and loves him."
     },
     {
      "id": "name-79.deep.1",
@@ -21707,12 +21829,13 @@
      "url": "https://shamela.ws/book/10090/120#p1",
      "tr": "A to je obaveza i dužnost: da ljubav prema Allahu u srcu roba prethodi svakoj ljubavi i nadvlada svaku ljubav",
      "quotes": [],
-     "back": "And this is the obligation and duty: that love of Allah in the servant's heart precede every love and overcome every love",
+     "back": "And this is the obligation and the duty: that love of Allah in the servant's heart precede every love and prevail over every love",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And this is the obligation and duty: that love of Allah in the servant's heart precede every love and overcome every love"
     },
     {
      "id": "name-79.deep.2",
@@ -21726,12 +21849,13 @@
      "url": "https://shamela.ws/book/10090/120#p2",
      "tr": "A ljubav prema Allahu je duša djela, i sav ibadet, vanjski i unutarnji, proizlazi iz ljubavi prema Allahu",
      "quotes": [],
-     "back": "And love of Allah is the soul of deeds, and all worship, outward and inward, arises from love of Allah",
+     "back": "And love of Allah is the soul of deeds, and all worship, outward and inward, springs from love of Allah",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And love of Allah is the soul of deeds, and all worship, outward and inward, arises from love of Allah"
     },
     {
      "id": "name-79.deep.3",
@@ -21749,8 +21873,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "So the servant's love for his Lord is surrounded by two loves from his Lord"
     },
     {
      "id": "name-79.deep.4",
@@ -21764,12 +21889,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura85-aya14.html",
      "tr": "Zato je ljubav prema Njemu temelj ibadeta, a to je ljubav koja prethodi svim ljubavima i nadvladava ih",
      "quotes": [],
-     "back": "For this reason love of Him is the root of worship, and it is the love that precedes all loves and overcomes them",
+     "back": "That is why love of Him is the foundation of worship, and it is the love that precedes all loves and prevails over them",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "For this reason love of Him is the root of worship, and it is the love that precedes all loves and overcomes them"
     },
     {
      "id": "name-79.deep.5",
@@ -21794,8 +21920,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -21816,12 +21943,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya28.html",
      "tr": "A On je Al-Waliyy, Onaj koji preuzima brigu o Svojim robovima raznim vrstama upravljanja i preuzima da se stara o dobrobiti njihove vjere i dunjaluka.",
      "quotes": [],
-     "back": "And He is Al-Waliyy, the One who takes charge of His servants by various kinds of management and takes charge of caring for the welfare of their religion and this world.",
+     "back": "And He is Al-Waliyy, the One who takes charge of His servants with kinds of management and takes it upon Himself to look after the welfare of their religion and their world.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He is Al-Waliyy, the One who takes charge of His servants by various kinds of management and takes charge of caring for the welfare of their religion and this world."
     },
     {
      "id": "name-80.meaning.1",
@@ -21838,8 +21966,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "and the One who has taken charge of His friends, so He eased for them the way to ease, kept them from hardship and sufficed them in their affairs."
     },
     {
      "id": "name-80.easy.0",
@@ -21862,12 +21991,13 @@
       "tr": "Onaj koji preuzima brigu o Svojim robovima raznim vrstama upravljanja, i stara se o dobrobiti njihove vjere i dunjaluka.",
       "quotes": []
      },
-     "back": "Al-Waliyy takes charge of the affairs of His servants and cares for the welfare of their religion and this world.",
+     "back": "Al-Waliyy takes charge of the affairs of His servants and looks after the welfare of their religion and their world.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Waliyy takes charge of the affairs of His servants and cares for the welfare of their religion and this world."
     },
     {
      "id": "name-80.easy.1",
@@ -21890,12 +22020,13 @@
       "tr": "pa im je olakšao put ka lakoći i udaljio ih od teškoće",
       "quotes": []
      },
-     "back": "And He eases good for His friends and keeps them from hardship.",
+     "back": "And He makes good easy for His friends and keeps them from hardship.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He eases good for His friends and keeps them from hardship."
     },
     {
      "id": "name-80.easy.2",
@@ -21937,8 +22068,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And part of His guardianship is that He sends down rain after people have lost hope."
     },
     {
      "id": "name-80.deep.1",
@@ -21952,12 +22084,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya28.html",
      "tr": "Al-Hamīd u Svojoj zaštiti i upravljanju, Al-Hamīd zbog savršenstva koje ima i zbog raznih vrsta dobrote koje je dostavio Svojim stvorenjima.",
      "quotes": [],
-     "back": "Al-Hamīd in His guardianship and management, Al-Hamīd for the perfection He has and for the various kinds of bounty He delivered to His creation.",
+     "back": "Al-Hamīd in His guardianship and management, Al-Hamīd for the perfection He has and for the kinds of grace He has brought to His creatures.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Hamīd in His guardianship and management, Al-Hamīd for the perfection He has and for the various kinds of bounty He delivered to His creation."
     },
     {
      "id": "name-80.deep.2",
@@ -21979,12 +22112,13 @@
        "span": true
       }
      ],
-     "back": "And part of His kindness to His believing servants is that He protects them by His kindness: «He brings them out from the darknesses into the light» – from the darkness of ignorance, disbelief, innovations and disobedience to the light of knowledge, faith and obedience",
+     "back": "And part of His kindness to His believing servants is that He protects them by His kindness: «He brings them out of the darknesses into the light», from the darknesses of ignorance, disbelief, innovations and disobedience to the light of knowledge, faith and obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And part of His kindness to His believing servants is that He protects them by His kindness: «He brings them out from the darknesses into the light» – from the darkness of ignorance, disbelief, innovations and disobedience to the light of knowledge, faith and obedience"
     },
     {
      "id": "name-80.deep.3",
@@ -21998,12 +22132,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya150.html",
      "tr": "I radosna vijest da će preuzeti njihove poslove Svojom dobrotom i zaštititi ih od raznih vrsta zla.",
      "quotes": [],
-     "back": "And good news that He will take charge of their affairs by His kindness and shield them from various kinds of evil.",
+     "back": "And glad tidings that He will take charge of their affairs by His kindness and protect them from all kinds of evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And good news that He will take charge of their affairs by His kindness and shield them from various kinds of evil."
     },
     {
      "id": "name-80.deep.5",
@@ -22028,8 +22163,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -22058,12 +22194,13 @@
        "span": true
       }
      ],
-     "back": "«You are, indeed, the One who gives abundantly», that is: vast in gifts and bestowals, abundant in kindness, You whose generosity has encompassed all beings.",
+     "back": "«You are truly the One who gives abundantly», that is: vast in gifts and grants, abundant in kindness, You whose munificence has embraced all beings.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "«You are, indeed, the One who gives abundantly», that is: vast in gifts and bestowals, abundant in kindness, You whose generosity has encompassed all beings."
     },
     {
      "id": "name-81.meaning.1",
@@ -22077,12 +22214,13 @@
      "url": "https://shamela.ws/book/10090/33#p2",
      "tr": "Među Njegovim imenima, Uzvišenog: Al-Barr, Al-Wahhāb, Al-Karīm, koji je obuhvatio sva bića u cjelini Svojom dobrotom, Svojim darovima i Svojom plemenitošću",
      "quotes": [],
-     "back": "Among His names, the Exalted: Al-Barr, Al-Wahhāb, Al-Karīm, who embraced all beings entirely with His goodness, His gifts and His generosity",
+     "back": "Among His names, the Exalted: Al-Barr, Al-Wahhāb, Al-Karīm, who has embraced all beings entirely with His goodness, His gifts and His generosity",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Among His names, the Exalted: Al-Barr, Al-Wahhāb, Al-Karīm, who embraced all beings entirely with His goodness, His gifts and His generosity"
     },
     {
      "id": "name-81.easy.0",
@@ -22109,8 +22247,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Wahhāb has wide giving and many gifts."
     },
     {
      "id": "name-81.easy.1",
@@ -22133,12 +22272,13 @@
       "tr": "Ti čija je darežljivost obuhvatila sva bića.",
       "quotes": []
      },
-     "back": "And His generosity has encompassed all creatures.",
+     "back": "And His munificence has embraced all creatures.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And His generosity has encompassed all creatures."
     },
     {
      "id": "name-81.easy.2",
@@ -22177,12 +22317,13 @@
        }
       ]
      },
-     "back": "And they ask Him, those «who are deeply grounded in knowledge», to grant them a mercy that gives them success in good and shields them from evil.",
+     "back": "And those «who are firmly grounded in knowledge» ask Him to grant them mercy that will give them success in good and keep them from evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And they ask Him, those «who are deeply grounded in knowledge», to grant them a mercy that gives them success in good and shields them from evil."
     },
     {
      "id": "name-81.deep.1",
@@ -22204,12 +22345,13 @@
        "span": true
       }
      ],
-     "back": "«Our Lord, do not turn our hearts away after You have guided us», that is: do not incline them away from the truth through ignorance and obstinacy on our part, but make us upright, guides and guided.",
+     "back": "«Our Lord, do not let our hearts deviate after You have guided us», that is: do not incline them away from the truth through ignorance and stubbornness on our part, but make us upright, guides and rightly guided.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "«Our Lord, do not turn our hearts away after You have guided us», that is: do not incline them away from the truth through ignorance and obstinacy on our part, but make us upright, guides and guided."
     },
     {
      "id": "name-81.deep.2",
@@ -22223,12 +22365,13 @@
      "url": "https://shamela.ws/book/10090/33#p2",
      "tr": "I prostran u darovima; Njegovo svojstvo je dobrota (birr), a tragovi tog svojstva su sve blagodati, vanjske i unutarnje.",
      "quotes": [],
-     "back": "And vast in gifts; His attribute is goodness (birr), and the traces of this attribute are all blessings, outward and inward.",
+     "back": "And vast in gifts; His attribute is goodness (birr), and the traces of that attribute are all blessings, outward and inward.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And vast in gifts; His attribute is goodness (birr), and the traces of this attribute are all blessings, outward and inward."
     },
     {
      "id": "name-81.deep.3",
@@ -22242,12 +22385,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
      "tr": "Pa nas učvrsti na Svojoj uputi i poštedi nas onoga čime si iskušao one koji skreću.",
      "quotes": [],
-     "back": "So make us firm on Your guidance and spare us what You tested those who deviate with.",
+     "back": "So make us firm on Your guidance and spare us what You tried those who deviate with.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "So make us firm on Your guidance and spare us what You tested those who deviate with."
     },
     {
      "id": "name-81.deep.4",
@@ -22264,8 +22408,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "so no creature can do without His kindness and goodness for the blink of an eye"
     },
     {
      "id": "name-81.deep.5",
@@ -22282,8 +22427,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "These names point to the breadth of His mercy and His gifts with which He has embraced all existence, according to what His wisdom requires."
     },
     {
      "id": "name-81.deep.7",
@@ -22308,8 +22454,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -22334,8 +22481,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Jamīl is the One who has the qualities of beauty and kindness; for He is beautiful in His Essence, His names, His attributes and His acts, so no creature can express even part of the beauty of His Essence."
     },
     {
      "id": "name-82.meaning.1",
@@ -22349,12 +22497,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6209",
      "tr": "Lijep u Svojoj Biti, lijep u Svojim djelima, lijep u Svojim svojstvima; sve što dolazi od Allaha, Uzvišenog i Veličanstvenog, lijepo je, a nije ružno.",
      "quotes": [],
-     "back": "Beautiful in His Essence, beautiful in His acts, beautiful in His attributes; everything that proceeds from Allah, the Exalted and Majestic, is beautiful and not ugly.",
+     "back": "Beautiful in His Essence, beautiful in His acts, beautiful in His attributes; everything that comes from Allah, the Exalted and Majestic, is beautiful and not ugly.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Beautiful in His Essence, beautiful in His acts, beautiful in His attributes; everything that proceeds from Allah, the Exalted and Majestic, is beautiful and not ugly."
     },
     {
      "id": "name-82.easy.0",
@@ -22381,8 +22530,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Jamīl is beautiful in His Essence, His names, His attributes and His acts."
     },
     {
      "id": "name-82.easy.1",
@@ -22394,7 +22544,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "A sva Njegova imena su najljepša, najbolja i najljepša od imena.",
+     "tr": "A sva Njegova imena su najljepša, najbolja i najkrasnija od imena.",
      "quotes": [],
      "basis": {
       "ar": "وكذلك هو جميل في أسمائه، فإنها كلها حسنى بل أحسن الأسماء على الإطلاق وأجملها",
@@ -22402,15 +22552,21 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص178",
       "url": "https://shamela.ws/book/10090/41#p5",
-      "tr": "I tako je lijep u Svojim imenima, jer su sva najljepša, štaviše najbolja i najljepša od svih imena, apsolutno.",
+      "tr": "I tako je lijep u Svojim imenima, jer su sva najljepša, štaviše najbolja i najkrasnija od svih imena, apsolutno.",
       "quotes": []
      },
-     "back": "And all His names are most beautiful, the best and the most beautiful of names.",
+     "back": "And all His names are most beautiful, the best and the loveliest of names.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And all His names are most beautiful, the best and the most beautiful of names.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis: «najljepša … najljepša» said one word twice for «حسنى … وأجملها»: «najkrasnija» for «أجملها»"
+     }
     },
     {
      "id": "name-82.easy.2",
@@ -22433,12 +22589,13 @@
       "tr": "to jest: voli uljepšavanje, u smislu da voli da se čovjek uljepšava u svojoj odjeći, svojoj obući, svom tijelu i u svim svojim poslovima",
       "quotes": []
      },
-     "back": "And He loves that a person adorn himself in his clothes, his body and his affairs.",
+     "back": "And He loves that a person beautify himself in his clothing, his body and his affairs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He loves that a person adorn himself in his clothes, his body and his affairs."
     },
     {
      "id": "name-82.deep.1",
@@ -22450,14 +22607,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص179",
      "url": "https://shamela.ws/book/10090/42#p2",
-     "tr": "I tako su sva Njegova djela lijepa, jer se kreću između djela dobrote i dobročinstva, za koja se hvali, slavi i zahvaljuje Mu, i djela pravde, za koja se hvali zbog njihove usklađenosti s mudrošću i hvale.",
+     "tr": "I tako su sva Njegova djela lijepa, jer se kreću između djela dobrote i dobročinstva, za koja je hvaljen i slavljen i za koja Mu se zahvaljuje, i djela pravde, za koja je hvaljen zbog njihove usklađenosti s mudrošću i hvalom.",
      "quotes": [],
-     "back": "And likewise all His acts are beautiful, for they revolve between acts of goodness and kindness, for which He is praised, extolled and thanked, and acts of justice, for which He is praised because of their conformity to wisdom and praise.",
+     "back": "And so all His acts are beautiful, for they turn between acts of goodness and kindness, for which He is praised and glorified and for which He is thanked, and acts of justice, for which He is praised because of their accord with wisdom and praise.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And likewise all His acts are beautiful, for they revolve between acts of goodness and kindness, for which He is praised, extolled and thanked, and acts of justice, for which He is praised because of their conformity to wisdom and praise.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «za koja se hvali» reads «for which He boasts», a word with a bad sense said of Allah (decision 148 rule 4): «za koja je hvaljen»; «s mudrošću i hvale» had the wrong case: «hvalom»"
+     }
     },
     {
      "id": "name-82.deep.2",
@@ -22471,12 +22634,13 @@
      "url": "https://shamela.ws/book/10090/43#p7",
      "tr": "A ibadet putem Njegova imena Al-Jamīl povlači ljubav prema Njemu, obožavanje (te'alluh) Njega i da rob za Njega uloži čistu",
      "quotes": [],
-     "back": "And worship by His name Al-Jamīl entails love of Him, adoration (taʾalluh) of Him and that the servant devote to Him pure",
+     "back": "And worship by His name Al-Jamīl entails love of Him, devotion (taʾalluh) to Him, and that the servant give to Him pure",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And worship by His name Al-Jamīl entails love of Him, adoration (taʾalluh) of Him and that the servant devote to Him pure"
     },
     {
      "id": "name-82.deep.3",
@@ -22490,12 +22654,13 @@
      "url": "https://shamela.ws/book/10090/44#p1",
      "tr": "ljubav i bistrinu naklonosti, tako da srce pliva u vrtovima spoznaje Njega i poljima Njegove ljepote.",
      "quotes": [],
-     "back": "love and the clarity of affection, so that the heart swims in the gardens of knowing Him and the fields of His beauty.",
+     "back": "love and clear affection, so that the heart swims in the gardens of knowing Him and the fields of His beauty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "love and the clarity of affection, so that the heart swims in the gardens of knowing Him and the fields of His beauty."
     },
     {
      "id": "name-82.deep.4",
@@ -22509,12 +22674,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6209",
      "tr": "Ljepota, kada nije radi hvalisanja, oholosti i razmetanja, ne spada u oholost (kibr).",
      "quotes": [],
-     "back": "Beauty, when it is not for boasting, pride and showing off, does not enter into arrogance (kibr).",
+     "back": "Beauty, when it is not for boasting, arrogance and showing off, does not fall under arrogance (kibr).",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Beauty, when it is not for boasting, pride and showing off, does not enter into arrogance (kibr)."
     },
     {
      "id": "name-82.deep.5",
@@ -22532,8 +22698,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "So the One who gave them hearing, sight, life, knowledge, power and beauty is more deserving of that than they."
     },
     {
      "id": "name-82.deep.6",
@@ -22558,8 +22725,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -22580,12 +22748,13 @@
      "url": "https://shamela.ws/book/10090/45#p3",
      "tr": "Al-Jawād: to znači da je On, Uzvišeni, apsolutni Al-Jawād, koji je Svojom darežljivošću obuhvatio sva bića i ispunio ih Svojom dobrotom, plemenitošću i raznovrsnim blagodatima.",
      "quotes": [],
-     "back": "Al-Jawād: it means that He, the Exalted, is the absolute Al-Jawād, who has encompassed all beings with His generosity and filled them with His bounty, nobility and various blessings.",
+     "back": "Al-Jawād: it means that He, the Exalted, is the absolute Al-Jawād, who has embraced all beings with His munificence and filled them with His grace, generosity and varied blessings.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Jawād: it means that He, the Exalted, is the absolute Al-Jawād, who has encompassed all beings with His generosity and filled them with His bounty, nobility and various blessings."
     },
     {
      "id": "name-83.meaning.1",
@@ -22603,8 +22772,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Jamīl, Al-Jawād, Al-Hakam"
     },
     {
      "id": "name-83.easy.0",
@@ -22627,12 +22797,13 @@
       "tr": "Onaj koji je Svojom darežljivošću obuhvatio sva bića i ispunio ih Svojom dobrotom, plemenitošću i raznovrsnim blagodatima",
       "quotes": []
      },
-     "back": "Al-Jawād has encompassed all creatures with His generosity and filled them with His bounty and blessings.",
+     "back": "Al-Jawād has embraced all creatures with His munificence and filled them with His grace and blessings.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Jawād has encompassed all creatures with His generosity and filled them with His bounty and blessings."
     },
     {
      "id": "name-83.easy.1",
@@ -22659,8 +22830,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And whoever asks Him, He gives him what he asked."
     },
     {
      "id": "name-83.easy.2",
@@ -22683,12 +22855,13 @@
       "tr": "Al-Jamīl, Al-Jawād, Al-Hakam",
       "quotes": []
      },
-     "back": "Ibn Uthaymeen affirmed it in al-Qawaʿid al-Muthla, and there is a difference among the people of knowledge over counting it as a name.",
+     "back": "Ibn Uthaymeen affirmed it in the book Al-Qawaid al-Muthla, and there is disagreement among scholars about counting it among the names.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Ibn Uthaymeen affirmed it in al-Qawaʿid al-Muthla, and there is a difference among the people of knowledge over counting it as a name."
     },
     {
      "id": "name-83.easy.3",
@@ -22711,12 +22884,13 @@
       "tr": "Ali se robovi razlikuju u izlijevanju darežljivosti na njih prema onome čime im je Allah darovao od uzroka koji pozivaju na Njegovu darežljivost i plemenitost, a najveći od njih je upotpunjenje ibadeta Allahu",
       "quotes": []
      },
-     "back": "And people differ in His generosity toward them according to how they carry out their worship of Him and follow the Prophet, peace and blessings of Allah be upon him.",
+     "back": "And people differ in His munificence towards them according to how far they fulfil worship of Him and follow the Prophet, peace and blessings be upon him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And people differ in His generosity toward them according to how they carry out their worship of Him and follow the Prophet, peace and blessings of Allah be upon him."
     },
     {
      "id": "name-83.deep.1",
@@ -22730,12 +22904,13 @@
      "url": "https://shamela.ws/book/10090/45#p4",
      "tr": "A dio Njegove prostrane darežljivosti je ono što je pripremio Svojim štićenicima u domu blagodati",
      "quotes": [],
-     "back": "And part of His vast generosity is what He has prepared for His friends in the abode of bliss",
+     "back": "And part of His vast munificence is what He has prepared for His friends in the abode of bliss",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And part of His vast generosity is what He has prepared for His friends in the abode of bliss"
     },
     {
      "id": "name-83.deep.2",
@@ -22764,12 +22939,13 @@
        "span": true
       }
      ],
-     "back": "And Al-Jawād is the One who has encompassed the inhabitants of the heavens and the earth with His generosity; so whatever blessing the servants have: «From Allah is every blessing», and He is the One to whom they return: «as soon as some hardship befalls you, you cry aloud to Him for help again», and before whom they plead.",
+     "back": "And Al-Jawād is the One who has embraced the dwellers of the heavens and the earth with His munificence; so whatever blessing the servants have: «Every blessing is from Allah», and He is the One to whom they return: «as soon as some hardship befalls you, again you cry aloud to Him for help», and before Him they humbly entreat.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And Al-Jawād is the One who has encompassed the inhabitants of the heavens and the earth with His generosity; so whatever blessing the servants have: «From Allah is every blessing», and He is the One to whom they return: «as soon as some hardship befalls you, you cry aloud to Him for help again», and before whom they plead."
     },
     {
      "id": "name-83.deep.3",
@@ -22791,12 +22967,13 @@
        "span": true
       }
      ],
-     "back": "«You are, indeed, the One who gives abundantly», that is: vast in gifts and bestowals, abundant in kindness, You whose generosity has encompassed all beings.",
+     "back": "«You are truly the One who gives abundantly», that is: vast in gifts and grants, abundant in kindness, You whose munificence has embraced all beings.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "«You are, indeed, the One who gives abundantly», that is: vast in gifts and bestowals, abundant in kindness, You whose generosity has encompassed all beings."
     },
     {
      "id": "name-83.deep.4",
@@ -22810,12 +22987,13 @@
      "url": "https://shamela.ws/book/10090/20#p3",
      "tr": "Jer On, Uzvišeni, je apsolutni Al-Jawād, čijoj darežljivosti i plemenitosti nema kraja, i voli darežljivost prema Svojim robovima; a među najvećim onim čime im je podario jest Njegovo upoznavanje njih sa Sobom Svojim najljepšim imenima i Svojim uzvišenim svojstvima.",
      "quotes": [],
-     "back": "For He, the Exalted, is the absolute Al-Jawād, whose generosity and nobility have no end, and He loves generosity toward His servants; and among the greatest of what He has bestowed on them is His making Himself known to them by His most beautiful names and His loftiest attributes.",
+     "back": "For He, the Exalted, is the absolute Al-Jawād, whose munificence and generosity have no end, and He loves munificence towards His servants; and among the greatest things He has granted them is His making Himself known to them by His most beautiful names and His lofty attributes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "For He, the Exalted, is the absolute Al-Jawād, whose generosity and nobility have no end, and He loves generosity toward His servants; and among the greatest of what He has bestowed on them is His making Himself known to them by His most beautiful names and His loftiest attributes."
     },
     {
      "id": "name-83.deep.5",
@@ -22840,8 +23018,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -22870,12 +23049,13 @@
        "span": true
       }
      ],
-     "back": "And among His names are Al-Hakam, Al-ʿAdl, the One who judges between His servants in this world and the hereafter by His justice and fairness: «does not do even a speck of injustice», and does not load anyone with another's burden.",
+     "back": "And among His names are Al-Hakam, Al-ʿAdl, the One who judges among His servants in this world and the hereafter by His justice and equity: «He does not do even an atom's weight of injustice», and He loads no one with the burden of another.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And among His names are Al-Hakam, Al-ʿAdl, the One who judges between His servants in this world and the hereafter by His justice and fairness: «does not do even a speck of injustice», and does not load anyone with another's burden."
     },
     {
      "id": "name-84.meaning.1",
@@ -22897,12 +23077,13 @@
        "span": true
       }
      ],
-     "back": "«Shall I seek another judge besides Allah»: that I refer judgement to Him and hold to His commands and prohibitions. For that which is other than Allah is judged, not a judge.",
+     "back": "«Shall I seek another judge besides Allah»: to turn to Him for judgement and to hold to His commands and prohibitions. For whoever is other than Allah is one judged over, not a judge.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "«Shall I seek another judge besides Allah»: that I refer judgement to Him and hold to His commands and prohibitions. For that which is other than Allah is judged, not a judge."
     },
     {
      "id": "name-84.easy.0",
@@ -22933,12 +23114,13 @@
        }
       ]
      },
-     "back": "Al-Hakam judges between His servants with justice, so He wrongs no one by even the weight of a speck.",
+     "back": "Al-Hakam judges among His servants with justice, so He wrongs no one even by the weight of an atom.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Hakam judges between His servants with justice, so He wrongs no one by even the weight of a speck."
     },
     {
      "id": "name-84.easy.1",
@@ -22965,8 +23147,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He delivers every right to its owner."
     },
     {
      "id": "name-84.easy.2",
@@ -22989,12 +23172,13 @@
       "tr": "A svako upravljanje i sud stvorenja sadrži nedostatak, manu i nepravdu, a ono što treba uzeti za sudiju jest samo Allah.",
       "quotes": []
      },
-     "back": "And judgement is sought only from Him, because the judgement of a creature has a deficiency.",
+     "back": "And judgement is sought from Him alone, because the judgement of a creature has deficiency.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And judgement is sought only from Him, because the judgement of a creature has a deficiency."
     },
     {
      "id": "name-84.deep.1",
@@ -23012,8 +23196,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And Al-Hakam, Al-ʿAdl, the One to whom belongs judgement in everything, so He judges, the Exalted, by His law"
     },
     {
      "id": "name-84.deep.2",
@@ -23027,12 +23212,13 @@
      "url": "https://shamela.ws/book/10090/49#p5",
      "tr": "I stvorenja Mu zahvaljuju za Njegov sud, čak i oni kojima je presudio kaznu priznaju Mu pravdu i da im nije učinio nepravdu ni za težinu trunke.",
      "quotes": [],
-     "back": "And creatures praise Him for His judgement, even those on whom He decreed punishment acknowledge His justice and that He did not wrong them by even the weight of a speck.",
+     "back": "And the creatures thank Him for His judgement, even those He sentenced to punishment acknowledge His justice and that He did not wrong them by an atom's weight.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And creatures praise Him for His judgement, even those on whom He decreed punishment acknowledge His justice and that He did not wrong them by even the weight of a speck."
     },
     {
      "id": "name-84.deep.3",
@@ -23044,14 +23230,20 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya40.html",
-     "tr": "Zatim im je obavijestio da pripadaju Allahu sud (hukm), raspolaganje, volja i vlast, sve.",
+     "tr": "Zatim ih je obavijestio da pripadaju Allahu sud (hukm), raspolaganje, volja i vlast, sve.",
      "quotes": [],
-     "back": "Then He informed them that judgement (hukm), disposal, will and dominion all belong to Allah.",
+     "back": "Then He informed them that judgement (hukm), disposal, will and dominion belong to Allah, all of it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Then He informed them that judgement (hukm), disposal, will and dominion all belong to Allah.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «obavijestiti» takes the accusative: «ih je obavijestio»"
+     }
     },
     {
      "id": "name-84.deep.4",
@@ -23065,12 +23257,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya40.html",
      "tr": "Jer sud pripada samo Allahu, pa je On Taj koji naređuje i zabranjuje, propisuje propise i uspostavlja odredbe.",
      "quotes": [],
-     "back": "For judgement belongs to Allah alone, so He is the One who commands and forbids, legislates laws and establishes rulings.",
+     "back": "For judgement belongs to Allah alone, so He is the One who commands and forbids, prescribes the laws and lays down the rulings.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "For judgement belongs to Allah alone, so He is the One who commands and forbids, legislates laws and establishes rulings."
     },
     {
      "id": "name-84.deep.5",
@@ -23095,8 +23288,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -23115,7 +23309,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 8292",
      "url": "https://hadeethenc.com/ar/browse/hadith/8292",
-     "tr": "to jest: među imenima Allaha, Uzvišenog, su Al-Hayiyy, As-Sittīr, pa je On, slavljen neka je: «Voli stidljivost i pokrivanje»",
+     "tr": "to jest: među imenima Allaha, Uzvišenog, su Al-Hayiyy, As-Sittīr, pa On, slavljen neka je: «Voli stidljivost i pokrivanje»",
      "quotes": [
       {
        "kind": "human",
@@ -23127,8 +23321,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "that is: among the names of Allah, the Exalted, are Al-Hayiyy, As-Sittīr, so He, glory be to Him: «loves modesty and covering»",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «pa je On … : «Voli…»» (so He is: «loves…») had a «je» with no complement; HadeethEnc's 8292 span verbatim"
+     }
     },
     {
      "id": "name-85.meaning.1",
@@ -23145,8 +23345,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And this is of His mercy, generosity, perfection and forbearance: that the servant openly commits sins despite his great need of Him."
     },
     {
      "id": "name-85.easy.0",
@@ -23173,7 +23374,7 @@
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 8292",
       "url": "https://hadeethenc.com/ar/browse/hadith/8292",
-      "tr": "Pa je On, slavljen neka je: «Voli stidljivost i pokrivanje»",
+      "tr": "Pa On, slavljen neka je: «Voli stidljivost i pokrivanje»",
       "quotes": [
        {
         "kind": "human",
@@ -23186,8 +23387,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Al-Hayiyy: «He loves modesty and covering».",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «Pa je On … : «Voli…»» had a «je» with no complement, as 85.meaning.0"
+     }
     },
     {
      "id": "name-85.easy.1",
@@ -23213,8 +23420,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And His modesty befits Him; it does not resemble the modesty of creatures."
     },
     {
      "id": "name-85.easy.2",
@@ -23226,7 +23434,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "I stidi se onoga ko «ruke roba koje Mu podigne, tražeći nešto, vrati prazne».",
+     "tr": "I stidi se da «ruke roba koje Mu podigne, tražeći nešto, vrati prazne».",
      "quotes": [
       {
        "kind": "human",
@@ -23241,7 +23449,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص193",
       "url": "https://shamela.ws/book/10090/58#p3",
-      "tr": "A od onoga ko pruža «ruke roba koje Mu podigne, tražeći nešto, vrati prazne», i poziva Svoje robove da Ga mole, i obećava im odgovor.",
+      "tr": "I stidi se da «ruke roba koje Mu podigne, tražeći nešto, vrati prazne», i poziva Svoje robove da Ga mole, i obećava im odgovor.",
       "quotes": [
        {
         "kind": "human",
@@ -23251,17 +23459,19 @@
        }
       ]
      },
-     "back": "And He is shy of one who extends «the hands of a servant that he raises to Him, asking for something, returns them empty».",
+     "back": "And He is shy to «return empty the hands of the servant which he raises to Him, asking something».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He is shy of one who extends «the hands of a servant that he raises to Him, asking for something, returns them empty».",
      "review": {
-      "status": "fail",
-      "reviewer": "bs translator, pending the Opus review",
-      "reason": "item: awaits decision 190: the run «يديه إليه أن يردّهما خائبتين» is being cut to «يديه إليه أن يردّهما» in another branch; HadeethEnc's Bosnian 5499 says «vrati prazne» for the hadith's «صفرًا», and no span of it says «خائبتين»; the draft below quotes that span and is to be redone when the run is cut"
-     }
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis (point 2, decision 190): the run is now «يديه إليه أن يردّهما», the scholar's «خائبتين» outside it. HadeethEnc's Bosnian 5499 says «Stidi se da ruke roba koje Mu podigne, tražeći nešto, vrati prazne»: the span «ruke roba koje Mu podigne, tražeći nešto, vrati prazne» says the run (the hands raised to Him, His returning them), and its «prazne» (the hadith's «صفرًا») says the scholar's synonym «خائبتين», so nothing is said twice and no word of ours stands inside the quote, as the reviewed tr («boş çevirmekten»), de («leer») and en («empty-handed») do; «ممن مدّ يديه» is the span's «ruke roba koje Mu podigne», «يستحي» is our «stidi se»; the draft's frame «stidi se onoga ko «…vrati prazne»» (He is shy of the one who «…He returns empty») was broken and is now «stidi se da «…»», HadeethEnc's own construction; the basis (the uncut run «…أن يردهما صفراً») takes the same span and frame, «stidi se» supplying the verb its «وممن» hangs on; the translator's fail is lifted; for the Sonnet check (decisions 169, 190)"
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-85.deep.1",
@@ -23275,12 +23485,13 @@
      "url": "https://shamela.ws/book/10090/58#p2",
      "tr": "A Gospodar, uz savršenstvo Svoje neovisnosti od svih stvorenja, iz Svoje plemenitosti se stidi toga da ga razotkrije, osramoti i da na njega spusti kaznu, pa ga pokriva onim što mu izlije od uzroka pokrivanja, i prelazi preko toga, i oprašta mu.",
      "quotes": [],
-     "back": "And the Lord, with the perfection of His independence of all creatures, out of His generosity is shy of exposing him, disgracing him and sending punishment upon him, so He covers him with what He pours out for him of the means of covering, and pardons him, and forgives him.",
+     "back": "And the Lord, with the perfection of His independence of all creatures, out of His generosity is shy to expose him, disgrace him and bring punishment upon him, so He covers him with what He pours on him of the means of covering, and passes over it, and forgives him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And the Lord, with the perfection of His independence of all creatures, out of His generosity is shy of exposing him, disgracing him and sending punishment upon him, so He covers him with what He pours out for him of the means of covering, and pardons him, and forgives him."
     },
     {
      "id": "name-85.deep.2",
@@ -23297,8 +23508,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And He is Al-Hayiyy, As-Sittīr: He loves the people of modesty and covering"
     },
     {
      "id": "name-85.deep.3",
@@ -23315,8 +23527,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And He, the Exalted, is shy to punish one who has grown grey in Islam."
     },
     {
      "id": "name-85.deep.4",
@@ -23333,8 +23546,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "So He endears Himself to His servants with blessings, while they make themselves hateful to Him with sins."
     },
     {
      "id": "name-85.deep.5",
@@ -23351,8 +23565,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Al-Hayiyy and As-Sittīr are among the most beautiful names."
     },
     {
      "id": "name-85.deep.6",
@@ -23369,8 +23584,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "The obligation to cover oneself when bathing."
     },
     {
      "id": "name-85.deep.7",
@@ -23395,8 +23611,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -23417,12 +23634,13 @@
      "url": "https://shamela.ws/book/10090/66#p6",
      "tr": "A Ar-Rabb je Onaj koji odgaja sve Svoje robove upravljanjem i raznim vrstama blagodati.",
      "quotes": [],
-     "back": "And Ar-Rabb is the One who nurtures all His servants by management and kinds of blessings.",
+     "back": "And Ar-Rabb is the One who nurtures all His servants with management and kinds of blessings.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And Ar-Rabb is the One who nurtures all His servants by management and kinds of blessings."
     },
     {
      "id": "name-86.meaning.1",
@@ -23436,12 +23654,13 @@
      "url": "https://shamela.ws/book/10090/66#p7",
      "tr": "A posebnije od toga je Njegovo odgajanje Njegovih odabranika popravljanjem njihovih srca, duša i ćudi; i zato je njihova dova Njemu ovim uzvišenim imenom česta, jer od Njega traže ovo posebno odgajanje.",
      "quotes": [],
-     "back": "And more specific than this is His nurturing of His chosen ones by setting right their hearts, souls and characters; and so their supplication to Him by this exalted name is frequent, because they ask of Him this special nurturing.",
+     "back": "And more special than this is His nurturing of His chosen ones by setting right their hearts, souls and characters; and that is why their supplication to Him by this majestic name is frequent, for they ask Him for this special nurturing.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And more specific than this is His nurturing of His chosen ones by setting right their hearts, souls and characters; and so their supplication to Him by this exalted name is frequent, because they ask of Him this special nurturing."
     },
     {
      "id": "name-86.meaning.2",
@@ -23463,12 +23682,13 @@
        "span": true
       }
      ],
-     "back": "«Lord of all the worlds»: Ar-Rabb is the One who nurtures all the worlds – and they are everything other than Allah – by creating them, preparing instruments for them and bestowing great blessings upon them.",
+     "back": "«Lord of all the worlds»: Ar-Rabb is the One who nurtures all the worlds, and they are all besides Allah, by creating them, preparing the means for them and bestowing great blessings on them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "«Lord of all the worlds»: Ar-Rabb is the One who nurtures all the worlds – and they are everything other than Allah – by creating them, preparing instruments for them and bestowing great blessings upon them."
     },
     {
      "id": "name-86.easy.0",
@@ -23495,8 +23715,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Ar-Rabb nurtures His servants by His management and His blessings."
     },
     {
      "id": "name-86.easy.1",
@@ -23519,12 +23740,13 @@
       "tr": "A posebnije od toga je Njegovo odgajanje Njegovih odabranika popravljanjem njihovih srca, duša i ćudi; i zato je njihova dova Njemu ovim uzvišenim imenom česta",
       "quotes": []
      },
-     "back": "And He nurtures His friends with a special nurturing by setting right their hearts and characters; for this reason the supplication of the prophets is frequent in their saying: „Lord“.",
+     "back": "And He nurtures His friends with a special nurturing by setting right their hearts and characters; that is why the supplication of the prophets is frequent in their words: \"My Lord\".",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He nurtures His friends with a special nurturing by setting right their hearts and characters; for this reason the supplication of the prophets is frequent in their saying: „Lord“."
     },
     {
      "id": "name-86.easy.2",
@@ -23536,7 +23758,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "I Ar-Rabb se veliča na ruku'u riječima: «سبحان ربي العظيم».",
+     "tr": "I na ruku'u Ar-Rabb biva veličan riječima: «سبحان ربي العظيم».",
      "quotes": [
       {
        "kind": "arabic",
@@ -23575,13 +23797,19 @@
        }
       ]
      },
-     "back": "And the Lord is magnified in bowing with the words: {1}.",
+     "back": "And in bowing (ruku) Ar-Rabb is magnified with the words: «سبحان ربي العظيم».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "HadeethEnc's Bosnian 3727 gives «سبحان ربي العظيم» only as a transliteration, so the words stay Arabic with HadeethEnc's English beside (no ALSO hadith carries them)."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "HadeethEnc's Bosnian 3727 gives «سبحان ربي العظيم» only as a transliteration, so the words stay Arabic with HadeethEnc's English beside (no ALSO hadith carries them).",
+     "translatorBack": "And the Lord is magnified in bowing with the words: {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (point 4): «Ar-Rabb se veliča» can read «Ar-Rabb magnifies Himself» (decision 148 rule 4): «Ar-Rabb biva veličan» (is magnified); 3727 stays Arabic with HadeethEnc's English beside it, as HadeethEnc's Bosnian 3727 gives the words only in transliteration and no ALSO hadith carries them (decision 135 ب)"
+     }
     },
     {
      "id": "name-86.deep.2",
@@ -23595,12 +23823,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya2.html",
      "tr": "A Njegovo odgajanje, Uzvišenog, Svojih stvorenja je dvije vrste: opće i posebno. Opće je: Njegovo stvaranje stvorenja, njihova opskrba i njihovo upućivanje na ono u čemu je njihova dobrobit.",
      "quotes": [],
-     "back": "And His nurturing, the Exalted, of His creation is of two kinds: general and special. The general is: His creating of creatures, their provision and their guidance to what is for their benefit.",
+     "back": "And His nurturing, the Exalted, of His creatures is of two kinds: general and special. The general is: His creating the creatures, providing for them and guiding them to what holds their welfare.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And His nurturing, the Exalted, of His creation is of two kinds: general and special. The general is: His creating of creatures, their provision and their guidance to what is for their benefit."
     },
     {
      "id": "name-86.deep.3",
@@ -23614,12 +23843,13 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya2.html",
      "tr": "A posebno je: Njegovo odgajanje Njegovih štićenika; pa ih odgaja imanom, daje im uspjeh u njemu i upotpunjuje im ga.",
      "quotes": [],
-     "back": "And the special is: His nurturing of His friends; so He nurtures them with faith, grants them success in it and perfects it for them.",
+     "back": "And the special is: His nurturing of His friends; so He nurtures them with faith, grants them success in it and completes it for them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And the special is: His nurturing of His friends; so He nurtures them with faith, grants them success in it and perfects it for them."
     },
     {
      "id": "name-86.deep.4",
@@ -23637,8 +23867,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And they thank Him for that by devoting all worship sincerely to Him alone."
     },
     {
      "id": "name-86.deep.6",
@@ -23663,8 +23894,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -23689,8 +23921,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And among His names is Ar-Rafīq in His acts and His law"
     },
     {
      "id": "name-87.meaning.1",
@@ -23704,12 +23937,13 @@
      "url": "https://shamela.ws/book/10090/75#p4",
      "tr": "Allah, Uzvišeni, je blag (rafīq) u Svojim djelima: stvorio je sva stvorenja postupno, malo po malo, prema Svojoj mudrosti i blagosti (rifq), iako ima moć da ih stvori odjednom i u jednom trenu.",
      "quotes": [],
-     "back": "Allah, the Exalted, is gentle (rafīq) in His acts: He created all creatures gradually, little by little, according to His wisdom and gentleness (rifq), although He has the power to create them all at once and in a single moment.",
+     "back": "Allah, the Exalted, is gentle (rafīq) in His acts: He created all creatures gradually, little by little, according to His wisdom and gentleness (rifq), although He has the power to create them at once and in a single moment.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Allah, the Exalted, is gentle (rafīq) in His acts: He created all creatures gradually, little by little, according to His wisdom and gentleness (rifq), although He has the power to create them all at once and in a single moment."
     },
     {
      "id": "name-87.meaning.2",
@@ -23731,12 +23965,13 @@
        "span": true
       }
      ],
-     "back": "And that Allah is gentle and kind to His servants: «wants ease for you and does not want hardship for you», so He does not burden them beyond their capacity.",
+     "back": "And that Allah is gentle and kind to His servants: «He wants ease for you and does not want hardship for you», so He does not burden them beyond their capacity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And that Allah is gentle and kind to His servants: «wants ease for you and does not want hardship for you», so He does not burden them beyond their capacity."
     },
     {
      "id": "name-87.easy.0",
@@ -23775,12 +24010,13 @@
        }
       ]
      },
-     "back": "Ar-Rafīq is gentle to His servants: «wants ease for you», and does not burden them beyond their capacity.",
+     "back": "Ar-Rafīq is gentle with His servants: «He wants ease for you», and does not burden them beyond their capacity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Ar-Rafīq is gentle to His servants: «wants ease for you», and does not burden them beyond their capacity."
     },
     {
      "id": "name-87.easy.1",
@@ -23792,7 +24028,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "I voli da njegov rob bude blage naravi, ne grub ni tvrd.",
+     "tr": "I voli da Njegov rob bude blage naravi, ne grub ni tvrd.",
      "quotes": [],
      "basis": {
       "ar": "ويحب أن يتصف عبده بلين الجانب والأخذ بالسهل؛ فلا يكون فظًّا ولا غليظًا",
@@ -23803,12 +24039,18 @@
       "tr": "I voli da se Njegov rob odlikuje blagošću naravi i biranjem lakšeg; pa da ne bude grub ni tvrd.",
       "quotes": []
      },
-     "back": "And He loves that His servant be gentle in disposition, neither harsh nor hard.",
+     "back": "And He loves that His servant be of gentle character, neither harsh nor hard.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He loves that His servant be gentle in disposition, neither harsh nor hard.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the pronoun for Allah capitalised («Njegov»), as the basis has it"
+     }
     },
     {
      "id": "name-87.easy.2",
@@ -23835,8 +24077,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And gentleness does not mean abandoning resolve or missing opportunities."
     },
     {
      "id": "name-87.deep.1",
@@ -23850,12 +24093,13 @@
      "url": "https://shamela.ws/book/10090/76#p2",
      "tr": "I tako, ko je od stvorenja povrijeđen ružnim riječima, pa sačuva svoj jezik od vrijeđanja njih i brani se blago i nježno, od njega se otkloni njihova uvreda u mjeri u kojoj se ne otklanja uzvraćanjem njima istim riječima i djelima.",
      "quotes": [],
-     "back": "And likewise whoever is harmed by creatures with ugly words and keeps his tongue from insulting them and defends himself gently and softly, their harm is warded off from him to a degree that is not warded off by retaliating with the like of their words and deeds.",
+     "back": "And likewise, whoever is hurt by creatures with ugly words, and guards his tongue from insulting them and defends himself gently and softly, the harm from them is warded off from him to a degree that is not warded off by answering them with words and deeds like theirs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And likewise whoever is harmed by creatures with ugly words and keeps his tongue from insulting them and defends himself gently and softly, their harm is warded off from him to a degree that is not warded off by retaliating with the like of their words and deeds."
     },
     {
      "id": "name-87.deep.2",
@@ -23869,12 +24113,13 @@
      "url": "https://shamela.ws/book/10090/76#p3",
      "tr": "A ko razmisli o onome što Njegov šerijat sadrži od blagosti, o propisivanju propisa postupno, malo po malo, i njihovu tijeku u širini i lakoći",
      "quotes": [],
-     "back": "And whoever reflects on what His law contains of gentleness, on the legislating of rulings gradually, little by little, and their running in breadth and ease",
+     "back": "And whoever reflects on the gentleness His law contains, on the prescribing of rulings gradually, little by little, and their running in breadth and ease",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And whoever reflects on what His law contains of gentleness, on the legislating of rulings gradually, little by little, and their running in breadth and ease"
     },
     {
      "id": "name-87.deep.3",
@@ -23888,12 +24133,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/5797",
      "tr": "I da Allah, Uzvišeni, za blagost i nježnost daje na dunjaluku lijepu pohvalu, postizanje ciljeva i olakšanje namjera, a na ahiretu veliku nagradu.",
      "quotes": [],
-     "back": "And that Allah, the Exalted, gives for gentleness and softness in this world beautiful praise, the attainment of goals and the facilitation of aims, and in the hereafter a great reward.",
+     "back": "And that Allah, the Exalted, gives for gentleness and softness in this world fine praise, the attainment of aims and the easing of purposes, and in the hereafter an abundant reward.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And that Allah, the Exalted, gives for gentleness and softness in this world beautiful praise, the attainment of goals and the facilitation of aims, and in the hereafter a great reward."
     },
     {
      "id": "name-87.deep.4",
@@ -23918,8 +24164,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -23940,12 +24187,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6015",
      "tr": "A As-Subbūh je među najljepšim Allahovim imenima, to jest: Onaj koga se slavi (tesbih).",
      "quotes": [],
-     "back": "And As-Subbūh is among Allah's most beautiful names, that is: the One who is glorified (tasbīh).",
+     "back": "And As-Subbūh is among the most beautiful names of Allah, that is: the One who is glorified (tasbih).",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And As-Subbūh is among Allah's most beautiful names, that is: the One who is glorified (tasbīh)."
     },
     {
      "id": "name-88.meaning.1",
@@ -23959,12 +24207,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6015",
      "tr": "to jest: Ti si Subbūh, Quddūs, a to je pojačanje u uzdizanju Allaha iznad svakog nedostatka (tenzih)",
      "quotes": [],
-     "back": "that is: You are Subbūh, Quddūs, and this is an intensification in declaring Allah far above every deficiency (tanzīh)",
+     "back": "that is: You are Subbūh, Quddūs, and this is an intensifying in exalting Allah above every deficiency (tanzih)",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "that is: You are Subbūh, Quddūs, and this is an intensification in declaring Allah far above every deficiency (tanzīh)"
     },
     {
      "id": "name-88.meaning.2",
@@ -23982,8 +24231,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Ar-Rabb, Ar-Rafīq, As-Subbūh, As-Sayyid"
     },
     {
      "id": "name-88.easy.0",
@@ -24006,12 +24256,13 @@
       "tr": "A As-Subbūh je među najljepšim Allahovim imenima, to jest: Onaj koga se slavi (tesbih).",
       "quotes": []
      },
-     "back": "As-Subbūh is the One who is glorified (tasbīh) and declared far above every deficiency.",
+     "back": "As-Subbūh is the One who is glorified (tasbih) and exalted above every deficiency.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "As-Subbūh is the One who is glorified (tasbīh) and declared far above every deficiency."
     },
     {
      "id": "name-88.easy.1",
@@ -24048,13 +24299,19 @@
        }
       ]
      },
-     "back": "And the Prophet, peace and blessings of Allah be upon him, «used to recite in his bowing and prostration: \"Subbuhun Kuddusun, Rabbul-melaiketi ver-ruh (Holy and Glorified, Lord of the angels and of Jibril)\"».",
+     "back": "And the Prophet, peace and blessings be upon him, «in bowing and in prostration would recite: \"Subbuhun Kuddusun, Rabbul-melaiketi ver-ruh (Holy and Glorified, Lord of the angels and of Jibril).\"».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "«Džibrila» is HadeethEnc's own translation of «الروح» in the bracket after the transliteration of 6015."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "«Džibrila» is HadeethEnc's own translation of «الروح» in the bracket after the transliteration of 6015.",
+     "translatorBack": "And the Prophet, peace and blessings of Allah be upon him, «used to recite in his bowing and prostration: \"Subbuhun Kuddusun, Rabbul-melaiketi ver-ruh (Holy and Glorified, Lord of the angels and of Jibril)\"».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (point 4): «Džibrila» (Jibril) for «الروح» is HadeethEnc's own translation inside its own Bosnian 6015, verbatim, and HadeethEnc's Arabic explanation of the hadith says the same, as the Filipino review passed; not our gloss"
+     }
     },
     {
      "id": "name-88.easy.2",
@@ -24084,12 +24341,18 @@
        }
       ]
      },
-     "back": "And it is a sunna for the Muslim to say it often in his bowing and prostration.",
+     "back": "And it is sunnah for the Muslim to say it often in his bowing and prostration.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And it is a sunna for the Muslim to say it often in his bowing and prostration.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "basis (point 4): «Džibrila» is HadeethEnc's own, as 88.easy.1"
+     }
     },
     {
      "id": "name-88.deep.1",
@@ -24107,8 +24370,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "As-Subbūh, Al-Quddūs are among the names of Allah, the Exalted."
     },
     {
      "id": "name-88.deep.2",
@@ -24122,12 +24386,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6015",
      "tr": "Al-Quddūs je među najljepšim Allahovim imenima, a izvedeno je od qaddasa, u značenju: uzdigao Ga je iznad i udaljio od zla, uz veličanje i poštovanje.",
      "quotes": [],
-     "back": "Al-Quddūs is among Allah's most beautiful names, and it is derived from qaddasa, in the sense: he declared Him above and far from evil, with magnification and reverence.",
+     "back": "Al-Quddūs is among the most beautiful names of Allah, and it is derived from qaddasa, meaning: he exalted Him above and kept Him far from evil, with reverence and magnifying.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Al-Quddūs is among Allah's most beautiful names, and it is derived from qaddasa, in the sense: he declared Him above and far from evil, with magnification and reverence."
     },
     {
      "id": "name-88.deep.3",
@@ -24144,8 +24409,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And when the servant, praising his Lord, says \"Glory be to Allah\" or \"Holy is Allah\" or \"Exalted is Allah\" and the like, he praises Him as free of every deficiency and affirms every perfection."
     },
     {
      "id": "name-88.deep.4",
@@ -24162,8 +24428,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "The Exalted commands that He be glorified (tasbih), which includes remembering Him and worship, submission before His majesty and humble surrender to His greatness."
     },
     {
      "id": "name-88.deep.5",
@@ -24177,12 +24444,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6015",
      "tr": "Pohvalnost (mustehab) dove Allahu Njegovim uzvišenim svojstvima koja ukazuju na Njegovo savršenstvo i veličanstvo.",
      "quotes": [],
-     "back": "The desirability of supplicating Allah by His loftiest attributes that indicate His perfection and majesty.",
+     "back": "The commendability (mustahabb) of supplicating Allah by His lofty attributes that point to His perfection and majesty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "The desirability of supplicating Allah by His loftiest attributes that indicate His perfection and majesty."
     },
     {
      "id": "name-88.deep.7",
@@ -24207,8 +24475,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -24236,13 +24505,19 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "So he said to them, peace and blessings of Allah be upon him: «The Master is Allah» – so to Him belongs complete supremacy over His creation and they are His servants.",
+     "back": "So he, peace and blessings be upon him, said to them: «The Lord is Allah», so to Him belongs complete supremacy over His creatures, and they are His servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "«Gospodar» is HadeethEnc's word for «السيد» in 3389; cards 1.meaning.0 and 1.deep.4 write the same Arabic word «Vladar», to be unified by the reviewer."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "«Gospodar» is HadeethEnc's word for «السيد» in 3389; cards 1.meaning.0 and 1.deep.4 write the same Arabic word «Vladar», to be unified by the reviewer.",
+     "translatorBack": "So he said to them, peace and blessings of Allah be upon him: «The Master is Allah» – so to Him belongs complete supremacy over His creation and they are His servants.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (point 5): «Gospodar» is HadeethEnc's own word for «السيد» inside its 3389 quote and stays; in our own words «السيد» is now «Vladar» on every card (1.meaning.0, 1.deep.4, 4.meaning.2, 89), because «Gospodar» is the file's and Rowwad's word for «الرب», and 1.meaning.0, 89.meaning.1 and 88.meaning.2 set الرب and السيد side by side; «السؤدد» is «vrhovnost» throughout"
+     }
     },
     {
      "id": "name-89.meaning.1",
@@ -24254,14 +24529,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص212",
      "url": "https://shamela.ws/book/10090/83#p3",
-     "tr": "As-Samad, to jest: savršeni Gospodar i gospodar (sayyid), Veliki, za kojeg nije ostalo svojstvo savršenstva a da njime nije opisan",
+     "tr": "As-Samad, to jest: savršeni Gospodar i As-Sayyid (Vladar), Veliki, za kojeg nije ostalo svojstvo savršenstva a da njime nije opisan",
      "quotes": [],
-     "back": "As-Samad, that is: the perfect Lord and master (sayyid), the Great, for whom no attribute of perfection remained without His being described by it",
+     "back": "As-Samad, that is: the perfect Lord and As-Sayyid (the Master), the Great, for whom there remained no attribute of perfection by which He is not described",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "As-Samad, that is: the perfect Lord and master (sayyid), the Great, for whom no attribute of perfection remained without His being described by it",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (point 5): «الرب … والسيد» were «Gospodar i gospodar (sayyid)», one word for two; «السيد» is «As-Sayyid (Vladar)», the card's name with the file's one word for it, as 1.meaning.0 («Gospodar i Vladar»)"
+     }
     },
     {
      "id": "name-89.meaning.2",
@@ -24273,14 +24554,20 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya2.html",
-     "tr": "Rekao je Alija b. Ebi Talha, prenoseći od Ibn Abbasa: to je As-Sayyid (gospodar) koji je savršen u svojoj vrhovnosti",
+     "tr": "Rekao je Alija b. Ebi Talha, prenoseći od Ibn Abbasa: to je As-Sayyid (Vladar) koji je savršen u Svojoj vrhovnosti",
      "quotes": [],
-     "back": "ʿAli b. Abi Talha said, transmitting from Ibn Abbas: he is the master (sayyid) who is perfect in his supremacy",
+     "back": "Ali ibn Abi Talhah said, narrating from Ibn Abbas: He is As-Sayyid (the Master) who is perfect in His supremacy",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "ʿAli b. Abi Talha said, transmitting from Ibn Abbas: he is the master (sayyid) who is perfect in his supremacy",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (point 5): «السيد» is «Vladar» in our words, as card 1; the pronoun for Allah capitalised"
+     }
     },
     {
      "id": "name-89.easy.0",
@@ -24303,12 +24590,13 @@
       "tr": "Pa Njemu pripada potpuna vrhovnost nad Njegovim stvorenjima i oni su Njegovi robovi.",
       "quotes": []
      },
-     "back": "As-Sayyid is Allah, to Him belongs complete supremacy over His creation, and they are His servants.",
+     "back": "As-Sayyid is Allah; to Him belongs complete supremacy over His creatures, and they are His servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "As-Sayyid is Allah, to Him belongs complete supremacy over His creation, and they are His servants."
     },
     {
      "id": "name-89.easy.1",
@@ -24331,12 +24619,13 @@
       "tr": "Zaštita tevhida od onoga što ga narušava od riječi i djela.",
       "quotes": []
      },
-     "back": "And the Prophet, peace and blessings of Allah be upon him, forbade exaggeration in praising him, to protect tawhid.",
+     "back": "And the Prophet, peace and blessings be upon him, forbade exaggeration in praising him, to protect tawhid.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And the Prophet, peace and blessings of Allah be upon him, forbade exaggeration in praising him, to protect tawhid."
     },
     {
      "id": "name-89.easy.2",
@@ -24348,7 +24637,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "A gospodar savršen u svojoj vrhovnosti je As-Samad, kome se ljudi obraćaju u potrebama.",
+     "tr": "I As-Sayyid, savršen u Svojoj vrhovnosti, jest As-Samad, kome se ljudi obraćaju u potrebama.",
      "quotes": [],
      "basis": {
       "ar": "هو السيد الذي قد كمل في سؤدده، والشريف الذي قد كمل في شرفه",
@@ -24356,15 +24645,21 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya2.html",
-      "tr": "To je As-Sayyid (gospodar) koji je savršen u svojoj vrhovnosti, i plemeniti koji je savršen u svojoj plemenitosti",
+      "tr": "To je As-Sayyid (Vladar) koji je savršen u Svojoj vrhovnosti, i Plemeniti koji je savršen u Svojoj plemenitosti",
       "quotes": []
      },
-     "back": "And the master perfect in his supremacy is As-Samad, to whom people turn in their needs.",
+     "back": "And As-Sayyid, perfect in His supremacy, is As-Samad, to whom people turn in their needs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And the master perfect in his supremacy is As-Samad, to whom people turn in their needs.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis (point 5): «السيد» is the card's name «As-Sayyid», with «Vladar» as the file's word for it; the pronouns for Allah capitalised; the basis as 1.deep.4"
+     }
     },
     {
      "id": "name-89.deep.1",
@@ -24378,12 +24673,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
      "tr": "Zabrana pretjerivanja u hvali, jer je to jedan od šejtanovih ulaza.",
      "quotes": [],
-     "back": "The prohibition of exaggeration in praise, for it is among the entrances of the devil.",
+     "back": "The prohibition of exaggeration in praise, for it is one of Satan's entrances.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "The prohibition of exaggeration in praise, for it is among the entrances of the devil."
     },
     {
      "id": "name-89.deep.2",
@@ -24395,15 +24691,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya2.html",
-     "tr": "A rekao je El-E'meš, od Šekika, od Ebu Vaila: As-Samad je As-Sayyid (gospodar) čija je vrhovnost dosegla vrhunac",
+     "tr": "A rekao je El-E'meš, od Šekika, od Ebu Vaila: As-Samad je As-Sayyid (Vladar) čija je vrhovnost dosegla vrhunac",
      "quotes": [],
-     "back": "And al-Aʿmash said, from Shaqiq, from Abu Wa'il: As-Samad is the master whose supremacy has reached its utmost",
+     "back": "And al-A'mash said, from Shaqiq, from Abu Wa'il: As-Samad is As-Sayyid (the Master) whose supremacy has reached its utmost",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "«شقيق» and «أبو وائل» are written as two names, as the Arabic gives them (name.shaqiq, name.abuwail); they may be one man (Shaqīq ibn Salamah, Abū Wāʾil)."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "«شقيق» and «أبو وائل» are written as two names, as the Arabic gives them (name.shaqiq, name.abuwail); they may be one man (Shaqīq ibn Salamah, Abū Wāʾil).",
+     "translatorBack": "And al-Aʿmash said, from Shaqiq, from Abu Wa'il: As-Samad is the master whose supremacy has reached its utmost",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (points 1 and 5): «السيد» is «Vladar» in our words; the chain is written as the card's Arabic gives it, «عن شقيق عن أبي وائل», two names, as the reviewed en, de, ru, tr, az and tl do: Shaqiq ibn Salamah is the man known as Abu Wa'il, but the card's text (Ibn Kathir) has «عن» between the two, and our translation does not correct the scholar's text (for Talal and the shari'ah reviewer, not ours to change)"
+     }
     },
     {
      "id": "name-89.deep.3",
@@ -24417,12 +24719,13 @@
      "url": "https://shamela.ws/book/10090/83#p3",
      "tr": "A On je Onaj kome se okreće, Onaj koji se traži u svim potrebama i nevoljama",
      "quotes": [],
-     "back": "And He is the One to whom people turn, the One sought in all needs and hardships",
+     "back": "And He is the One turned to, the One sought in all needs and calamities",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He is the One to whom people turn, the One sought in all needs and hardships"
     },
     {
      "id": "name-89.deep.4",
@@ -24447,8 +24750,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
@@ -24476,13 +24780,19 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "The Prophet, peace and blessings of Allah be upon him, informed: «Allah is good» – He is Holy, exalted above deficiencies and defects and described by perfections.",
+     "back": "The Prophet, peace and blessings be upon him, informed: «Allah is good», He is Holy, exalted above deficiencies and faults and described by perfections.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null,
-     "translatorNote": "HadeethEnc's Bosnian 4316 says «Allah je dobar» for «أنَّ الله طيب» (it has no word for pure)."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorNote": "HadeethEnc's Bosnian 4316 says «Allah je dobar» for «أنَّ الله طيب» (it has no word for pure).",
+     "translatorBack": "The Prophet, peace and blessings of Allah be upon him, informed: «Allah is good» – He is Holy, exalted above deficiencies and defects and described by perfections.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item (point 3): «Allah je dobar» is HadeethEnc's own Bosnian for «إنَّ الله طيب» in 4316, verbatim; the scholar's own words after it say the rest («قدوس منزه … متصف بالكمالات»)"
+     }
     },
     {
      "id": "name-90.meaning.1",
@@ -24496,12 +24806,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/4316",
      "tr": "I ne prima od djela, riječi i uvjerenja osim onoga što je dobro, a to je ono što je iskreno radi Allaha, u skladu s uputom Poslanika, sallallahu alejhi ve sellem",
      "quotes": [],
-     "back": "And He accepts of deeds, words and beliefs only what is good, and that is what is sincere for Allah, in accordance with the guidance of the Prophet, peace and blessings of Allah be upon him",
+     "back": "And He accepts of deeds, words and beliefs only what is good, and that is what is sincere for Allah, in accordance with the guidance of the Prophet, peace and blessings be upon him",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And He accepts of deeds, words and beliefs only what is good, and that is what is sincere for Allah, in accordance with the guidance of the Prophet, peace and blessings of Allah be upon him"
     },
     {
      "id": "name-90.easy.0",
@@ -24531,12 +24842,13 @@
        }
       ]
      },
-     "back": "At-Tayyib is exalted above every deficiency and defect, described by perfection.",
+     "back": "At-Tayyib is exalted above every deficiency and fault, described by perfection.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "At-Tayyib is exalted above every deficiency and defect, described by perfection."
     },
     {
      "id": "name-90.easy.1",
@@ -24548,7 +24860,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "I da: «Allah prima samo iskrena djela», u skladu s uputom Njegova vjerovjesnika.",
+     "tr": "I, riječima hadisa: «Allah prima samo iskrena djela», i to u skladu s uputom Njegova Vjerovjesnika.",
      "quotes": [
       {
        "kind": "human",
@@ -24566,12 +24878,18 @@
       "tr": "osim onoga što je dobro, a to je ono što je iskreno radi Allaha, u skladu s uputom Poslanika, sallallahu alejhi ve sellem",
       "quotes": []
      },
-     "back": "And that: «Allah accepts only sincere deeds», in accordance with the guidance of His prophet.",
+     "back": "And, in the hadith's words: «Allah accepts only sincere deeds», and that in accordance with the guidance of His Prophet.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And that: «Allah accepts only sincere deeds», in accordance with the guidance of His prophet.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «I da: «…»» (And that: …) hung on nothing: «I, riječima hadisa:», as the reviewed languages frame a hadith span; «Vjerovjesnika» capitalised for the Prophet ﷺ"
+     }
     },
     {
      "id": "name-90.easy.2",
@@ -24594,12 +24912,13 @@
       "tr": "A među najvećim onim čime vjerniku djela postanu dobra je dobrota njegove hrane, i da bude od halala",
       "quotes": []
      },
-     "back": "And among the greatest of what makes a deed good is: that the food be halal.",
+     "back": "And among the greatest things by which a deed becomes good is: that the food be halal.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "And among the greatest of what makes a deed good is: that the food be halal."
     },
     {
      "id": "name-90.deep.1",
@@ -24617,8 +24936,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "The perfection of Allah, the Exalted and Majestic, in His Essence, His attributes, His acts and His rulings."
     },
     {
      "id": "name-90.deep.2",
@@ -24632,12 +24952,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/4316",
      "tr": "Među preprekama odgovora na dovu je jedenje harama.",
      "quotes": [],
-     "back": "Among the obstacles to the answering of supplication is eating what is forbidden.",
+     "back": "Among the obstacles to a supplication being answered is eating what is haram.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "Among the obstacles to the answering of supplication is eating what is forbidden."
     },
     {
      "id": "name-90.deep.3",
@@ -24651,12 +24972,13 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/4316",
      "tr": "Naredba da se djelo čini iskreno radi Allaha, Uzvišenog i Veličanstvenog, i da se slijedi Poslanik, sallallahu alejhi ve sellem.",
      "quotes": [],
-     "back": "The command to do the deed sincerely for Allah, the Exalted and Majestic, and to follow the Prophet, peace and blessings of Allah be upon him.",
+     "back": "The command to do deeds sincerely for Allah, the Exalted and Majestic, and to follow the Prophet, peace and blessings be upon him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "translatorBack": "The command to do the deed sincerely for Allah, the Exalted and Majestic, and to follow the Prophet, peace and blessings of Allah be upon him."
     },
     {
      "id": "name-90.deep.4",
@@ -24673,8 +24995,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "And the second kind: that Allah makes His servant independent through His lawful of His unlawful, and through His grace of all besides Him."
     },
     {
      "id": "name-90.deep.5",
@@ -24699,8 +25022,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "back": "Part of the completeness of their being most beautiful is that Allah is called upon only by them; that is why He said: «call upon Him by these names». This covers both the supplication of worship and the supplication of asking: in every need He is called upon by the name that suits that need."
     }
    ]
   },
