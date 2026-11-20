@@ -248,6 +248,254 @@
    "reviewer": null
   },
   {
+   "id": "quran:33:12",
+   "ar": "وإذ يقول المنافقون والذين في قلوبهم شك، وهم ضعفاء الإيمان: ما وعدنا الله ورسوله من النصر والتمكين إلا باطلا من القول وغرورًا، فلا تصدقوه.",
+   "sentences": [
+    "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) – a lõkacin da munãfukai da waɗanda akwai shakka a cikin zukãtansu ke cẽwa –, kuma sũ rãunanan ĩmãni ne: Allah da ManzonSa ba su yi mana wa'adin nasara da mulki ba fãce maganar ƙarya da rũɗi, sabõda haka kada ku gaskata shi."
+   ],
+   "text": "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) – a lõkacin da munãfukai da waɗanda akwai shakka a cikin zukãtansu ke cẽwa –, kuma sũ rãunanan ĩmãni ne: Allah da ManzonSa ba su yi mana wa'adin nasara da mulki ba fãce maganar ƙarya da rũɗi, sabõda haka kada ku gaskata shi.",
+   "backSentences": [
+    "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) – when the hypocrites and those in whose hearts there is doubt say –, and they are weak in faith: Allah and His Messenger have promised us nothing of victory and establishment except false speech and delusion, so do not believe it."
+   ],
+   "backTranslation": "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) – when the hypocrites and those in whose hearts there is doubt say –, and they are weak in faith: Allah and His Messenger have promised us nothing of victory and establishment except false speech and delusion, so do not believe it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:12",
+     "ar": "وإذ يقول المنافقون والذين في قلوبهم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:14",
+   "ar": "ولو دخل جيش الأحزاب \"المدينة\" من جوانبها، ثم سئل هؤلاء المنافقون الشرك بالله والرجوع عن الإسلام، لأجابوا إلى ذلك مبادرين، وما تأخروا عن الشرك إلا يسيرًا.",
+   "sentences": [
+    "Kuma dã rundunõnin Ahzãb sun shiga Madĩna daga sasanninta, sa'an nan aka tambayi waɗannan munãfukai shirka da Allah da komãwa daga Musulunci, lalle dã sun amsa haka sunã gaggãwa, kuma dã ba su yi jinkirin shirka ba fãce kaɗan."
+   ],
+   "text": "Kuma dã rundunõnin Ahzãb sun shiga Madĩna daga sasanninta, sa'an nan aka tambayi waɗannan munãfukai shirka da Allah da komãwa daga Musulunci, lalle dã sun amsa haka sunã gaggãwa, kuma dã ba su yi jinkirin shirka ba fãce kaɗan.",
+   "backSentences": [
+    "And if the armies of the confederates had entered Madinah from its sides, then these hypocrites had been asked for shirk with Allah and turning back from Islam, they would have answered that hastening, and they would not have delayed the shirk except a little."
+   ],
+   "backTranslation": "And if the armies of the confederates had entered Madinah from its sides, then these hypocrites had been asked for shirk with Allah and turning back from Islam, they would have answered that hastening, and they would not have delayed the shirk except a little.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:15",
+   "ar": "ولقد كان هؤلاء المنافقون عاهدوا الله على يد رسوله من قبل غزوة الخندق، لا يفرُّون إن شهدوا الحرب، ولا يتأخرون إذا دعوا إلى الجهاد، ولكنهم خانوا عهدهم، وسيحاسبهم الله على ذلك، ويسألهم عن ذلك العهد، وكان عهد الله مسؤولا عنه، محاسَبًا عليه.",
+   "sentences": [
+    "Kuma lalle waɗannan munãfukai sun yi wa Allah alkawari a hannun ManzonSa a gabãnin yãƙin rami, cẽwa bã zã su gudu ba idan sun halarci yãƙi, kuma bã zã su yi jinkiri ba idan aka kira su zuwa jihãdi, amma suka ci amanar alkawarinsu, kuma Allah zai yi musu hisãbi a kan haka, kuma zai tambaye su game da wannan alkawari, kuma alkawarin Allah ya kasance abin tambaya, abin yin hisãbi a kansa."
+   ],
+   "text": "Kuma lalle waɗannan munãfukai sun yi wa Allah alkawari a hannun ManzonSa a gabãnin yãƙin rami, cẽwa bã zã su gudu ba idan sun halarci yãƙi, kuma bã zã su yi jinkiri ba idan aka kira su zuwa jihãdi, amma suka ci amanar alkawarinsu, kuma Allah zai yi musu hisãbi a kan haka, kuma zai tambaye su game da wannan alkawari, kuma alkawarin Allah ya kasance abin tambaya, abin yin hisãbi a kansa.",
+   "backSentences": [
+    "And indeed these hypocrites had made a covenant with Allah at the hand of His Messenger before the battle of the trench, that they would not flee if they witnessed the war, and would not hold back when called to jihad, but they betrayed their covenant, and Allah will take them to account for that, and will ask them about that covenant, and the covenant of Allah was something asked about, something to be held to account for."
+   ],
+   "backTranslation": "And indeed these hypocrites had made a covenant with Allah at the hand of His Messenger before the battle of the trench, that they would not flee if they witnessed the war, and would not hold back when called to jihad, but they betrayed their covenant, and Allah will take them to account for that, and will ask them about that covenant, and the covenant of Allah was something asked about, something to be held to account for.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:16",
+   "ar": "قل -أيها النبي- لهؤلاء المنافقين: لن ينفعكم الفرار من المعركة خوفًا من الموت أو القتل؛ فإن ذلك لا يؤخر آجالكم، وإن فررتم فلن تتمتعوا في هذه الدنيا إلا بقدر أعماركم المحدودة، وهو زمن يسير جدًا بالنسبة إلى الآخرة.",
+   "sentences": [
+    "Ka ce – yã kai Annabi – ga waɗannan munãfukai: Gudu daga yãƙi sabõda tsõron mutuwa kõ kisa bã zai amfãne ku ba;",
+    "dõmin haka bã ya jinkirta lõkacin mutuwarku, kuma idan kun gudu bã zã ku ji dãɗi a cikin wannan dũniya ba fãce gwargwadon iyakar rãyuwarku, kuma shi lõkaci ne ƙarami ƙwarai idan aka kwatanta da Lãhira."
+   ],
+   "text": "Ka ce – yã kai Annabi – ga waɗannan munãfukai: Gudu daga yãƙi sabõda tsõron mutuwa kõ kisa bã zai amfãne ku ba; dõmin haka bã ya jinkirta lõkacin mutuwarku, kuma idan kun gudu bã zã ku ji dãɗi a cikin wannan dũniya ba fãce gwargwadon iyakar rãyuwarku, kuma shi lõkaci ne ƙarami ƙwarai idan aka kwatanta da Lãhira.",
+   "backSentences": [
+    "Say – O Prophet – to these hypocrites: Fleeing from the battle out of fear of death or killing will not benefit you;",
+    "for that does not delay your appointed times, and if you flee you will not enjoy this world except for the measure of your limited lives, and that is a very short time compared to the Hereafter."
+   ],
+   "backTranslation": "Say – O Prophet – to these hypocrites: Fleeing from the battle out of fear of death or killing will not benefit you; for that does not delay your appointed times, and if you flee you will not enjoy this world except for the measure of your limited lives, and that is a very short time compared to the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:17",
+   "ar": "قل -أيها النبي- لهم: مَن ذا الذي يمنعكم من الله، أو يجيركم مِن عذابه، إن أراد بكم سوءًا، أو أراد بكم رحمة، فإنه المعطي المانع الضارُّ النافع؟ ولا يجد هؤلاء المنافقون لهم من دون الله وليًّا يواليهم، ولا نصيرًا ينصرهم.",
+   "sentences": [
+    "Ka ce – yã kai Annabi – musu: Wãne ne wanda yake tsare ku daga Allah, kõ Ya kãre ku daga azãbarSa, (in arada bikum su'an aw arada bikum rahmatan) – idan Ya yi nufin wata cũta game da ku kõ Ya yi nufin rahama gare ku –, dõmin Shĩ ne Mai bãyarwa, Mai hanãwa, Mai cũtarwa, Mai amfãnarwa?",
+    "Kuma waɗannan munãfukai bã zã su sãmar wa kansu wani majiɓinci ba, banda Allah, wanda zai kula da su, kuma bã zã su sãmar wa kansu wani mataimaki wanda zai taimake su ba."
+   ],
+   "text": "Ka ce – yã kai Annabi – musu: Wãne ne wanda yake tsare ku daga Allah, kõ Ya kãre ku daga azãbarSa, (in arada bikum su'an aw arada bikum rahmatan) – idan Ya yi nufin wata cũta game da ku kõ Ya yi nufin rahama gare ku –, dõmin Shĩ ne Mai bãyarwa, Mai hanãwa, Mai cũtarwa, Mai amfãnarwa? Kuma waɗannan munãfukai bã zã su sãmar wa kansu wani majiɓinci ba, banda Allah, wanda zai kula da su, kuma bã zã su sãmar wa kansu wani mataimaki wanda zai taimake su ba.",
+   "backSentences": [
+    "Say – O Prophet – to them: Who is it that protects you from Allah, or shelters you from His punishment, (in arada bikum su'an aw arada bikum rahmatan) – if He intends harm for you or intends mercy for you –, for He is the Giver, the Withholder, the Harmer, the Benefiter?",
+    "And these hypocrites will not find for themselves any protector besides Allah who will take charge of them, and they will not find for themselves any helper who will help them."
+   ],
+   "backTranslation": "Say – O Prophet – to them: Who is it that protects you from Allah, or shelters you from His punishment, (in arada bikum su'an aw arada bikum rahmatan) – if He intends harm for you or intends mercy for you –, for He is the Giver, the Withholder, the Harmer, the Benefiter? And these hypocrites will not find for themselves any protector besides Allah who will take charge of them, and they will not find for themselves any helper who will help them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:17",
+     "ar": "إن أراد بكم سوءًا، أو أراد بكم رحمة"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:18",
+   "ar": "إن الله يعلم المثبطين عن الجهاد في سبيل الله، والقائلين لإخوانهم: تعالوا وانضموا إلينا، واتركوا محمدًا، فلا تشهدوا معه قتالا؛ فإنا نخاف عليكم الهلاك بهلاكه، وهم مع تخذيلهم هذا لا يأتون القتال إلا نادرًا؛ رياء وسمعة وخوف الفضيحة.",
+   "sentences": [
+    "Lalle Allah Ya san mãsu hana mutãne fita zuwa jihãdi a hanyar Allah, da mãsu cẽwa ga 'yan'uwansu: Ku zo wurinmu, kuma ku haɗu da mu, kuma ku bar Muhammadu, kada ku halarci yãƙi tãre da shi;",
+    "dõmin mũ munã jin tsõron halaka ta same ku da halakarsa, kuma sũ, tãre da wannan hanãwa da suke yi, bã su zuwa yãƙi fãce kaɗan;",
+    "sabõda riya da jin sũna da tsõron kunya."
+   ],
+   "text": "Lalle Allah Ya san mãsu hana mutãne fita zuwa jihãdi a hanyar Allah, da mãsu cẽwa ga 'yan'uwansu: Ku zo wurinmu, kuma ku haɗu da mu, kuma ku bar Muhammadu, kada ku halarci yãƙi tãre da shi; dõmin mũ munã jin tsõron halaka ta same ku da halakarsa, kuma sũ, tãre da wannan hanãwa da suke yi, bã su zuwa yãƙi fãce kaɗan; sabõda riya da jin sũna da tsõron kunya.",
+   "backSentences": [
+    "Indeed Allah knows those who hinder from jihad in the way of Allah, and those who say to their brothers: Come to us and join us, and leave Muhammad, do not witness fighting with him;",
+    "for we fear destruction will befall you with his destruction, and they, with this discouraging of theirs, do not come to fight except rarely;",
+    "out of showing off and seeking reputation and fear of disgrace."
+   ],
+   "backTranslation": "Indeed Allah knows those who hinder from jihad in the way of Allah, and those who say to their brothers: Come to us and join us, and leave Muhammad, do not witness fighting with him; for we fear destruction will befall you with his destruction, and they, with this discouraging of theirs, do not come to fight except rarely; out of showing off and seeking reputation and fear of disgrace.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:19",
+   "ar": "بُخَلاء عليكم -أيها المؤمنون- بالمال والنفس والجهد والمودة لما في نفوسهم من العداوة والحقد؛ حبًا في الحياة وكراهة للموت، فإذا حضر القتال خافوا الهلاك ورأيتهم ينظرون إليك، تدور أعينهم لذهاب عقولهم؛ خوفًا من القتل وفرارًا منه كدوران عين مَن حضره الموت، فإذا انتهت الحرب وذهب الرعب رموكم بألسنة حداد مؤذية، وتراهم عند قسمة الغنائم بخلاء وحسدة، أولئك لم يؤمنوا بقلوبهم، فأذهب الله ثواب أعمالهم، وكان ذلك على الله يسيرًا.",
+   "sentences": [
+    "Sunã mãsu rõwa gare ku – yã ku mũminai – da dũkiya da rai da ƙoƙari da ƙauna, sabõda abin da ke a cikin zukãtansu na ƙiyayya da ƙullata;",
+    "sabõda son rãyuwa da ƙin mutuwa, sa'an nan idan yãƙi ya halarta sai su ji tsõron halaka, kuma ka gan su sunã kallo zuwa gare ka, idãnunsu sunã kẽwaya sabõda ɓacẽwar hankulansu;",
+    "sabõda tsõron kisa da gudunsa kamar jujjuyãwar idon wanda mutuwa ta halarce shi, sa'an nan idan yãƙi ya ƙare kuma tsõro ya tafi, sai su yi muku miyãgun maganganu da harsuna mãsu kaifi mãsu cũtarwa, kuma ka gan su a lõkacin rabon ganĩma sunã mãsu rõwa da hasada, waɗannan ba su yi ĩmãni da zukãtansu ba, kuma Allah Ya ɓãta lãdar (a'malahum wa-kana dhalika 'ala llahi yasira) – ayyukansu, kuma wannan ya kasance mai sauƙi ga Allah –."
+   ],
+   "text": "Sunã mãsu rõwa gare ku – yã ku mũminai – da dũkiya da rai da ƙoƙari da ƙauna, sabõda abin da ke a cikin zukãtansu na ƙiyayya da ƙullata; sabõda son rãyuwa da ƙin mutuwa, sa'an nan idan yãƙi ya halarta sai su ji tsõron halaka, kuma ka gan su sunã kallo zuwa gare ka, idãnunsu sunã kẽwaya sabõda ɓacẽwar hankulansu; sabõda tsõron kisa da gudunsa kamar jujjuyãwar idon wanda mutuwa ta halarce shi, sa'an nan idan yãƙi ya ƙare kuma tsõro ya tafi, sai su yi muku miyãgun maganganu da harsuna mãsu kaifi mãsu cũtarwa, kuma ka gan su a lõkacin rabon ganĩma sunã mãsu rõwa da hasada, waɗannan ba su yi ĩmãni da zukãtansu ba, kuma Allah Ya ɓãta lãdar (a'malahum wa-kana dhalika 'ala llahi yasira) – ayyukansu, kuma wannan ya kasance mai sauƙi ga Allah –.",
+   "backSentences": [
+    "They are miserly toward you – O believers – with wealth and self and effort and affection, because of the enmity and hatred in their hearts;",
+    "out of love of life and dislike of death, then when fighting arrives they fear destruction, and you see them looking at you, their eyes revolving because of the loss of their minds;",
+    "out of fear of being killed and fleeing from it like the revolving of the eye of one whom death has come to, then when the war ends and the terror is gone they lash you with sharp, hurtful tongues, and you see them at the division of the spoils miserly and envious, those did not believe with their hearts, and Allah has made void the reward of (a'malahum wa-kana dhalika 'ala llahi yasira) – their deeds, and that was easy for Allah –."
+   ],
+   "backTranslation": "They are miserly toward you – O believers – with wealth and self and effort and affection, because of the enmity and hatred in their hearts; out of love of life and dislike of death, then when fighting arrives they fear destruction, and you see them looking at you, their eyes revolving because of the loss of their minds; out of fear of being killed and fleeing from it like the revolving of the eye of one whom death has come to, then when the war ends and the terror is gone they lash you with sharp, hurtful tongues, and you see them at the division of the spoils miserly and envious, those did not believe with their hearts, and Allah has made void the reward of (a'malahum wa-kana dhalika 'ala llahi yasira) – their deeds, and that was easy for Allah –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:19",
+     "ar": "أعمالهم، وكان ذلك على الله يسيرًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:20",
+   "ar": "يظن المنافقون أن الأحزاب الذين هزمهم الله تعالى شر هزيمة لم يذهبوا؛ ذلك من شدة الخوف والجبن، ولو عاد الأحزاب إلى \"المدينة\" لتمنَّى أولئك المنافقون أنهم كانوا غائبين عن \"المدينة\" بين أعراب البادية، يستخبرون عن أخباركم ويسألون عن أنبائكم، ولو كانوا فيكم ما قاتلوا معكم إلا قليلا لكثرة جبنهم وذلتهم وضعف يقينهم.",
+   "sentences": [
+    "Munãfukai sunã zaton Ahzãb, waɗanda Allah Maɗaukaki Ya rinjãye su rinjãya mafi muni, ba su tafi ba;",
+    "wannan daga tsananin tsõro da raunin zũciya ne, kuma dã Ahzãb sun kõma Madĩna, lalle dã waɗannan munãfukai sun yi gũrin dã sun kasance ba su a Madĩna, a cikin ƙauyãwa na karkara, sunã neman lãbãranku (wa-yas'aluna 'an anba'ikum wa-law kanu fikum ma qatalu) – sunã tambayar lãbãranku. Kuma kõ dã sun kasance a cikinku, bã zã su yi yãƙi tãre da ku ba –, fãce kaɗan, sabõda yawan tsõronsu da wulãƙanci da raunin yaƙini."
+   ],
+   "text": "Munãfukai sunã zaton Ahzãb, waɗanda Allah Maɗaukaki Ya rinjãye su rinjãya mafi muni, ba su tafi ba; wannan daga tsananin tsõro da raunin zũciya ne, kuma dã Ahzãb sun kõma Madĩna, lalle dã waɗannan munãfukai sun yi gũrin dã sun kasance ba su a Madĩna, a cikin ƙauyãwa na karkara, sunã neman lãbãranku (wa-yas'aluna 'an anba'ikum wa-law kanu fikum ma qatalu) – sunã tambayar lãbãranku. Kuma kõ dã sun kasance a cikinku, bã zã su yi yãƙi tãre da ku ba –, fãce kaɗan, sabõda yawan tsõronsu da wulãƙanci da raunin yaƙini.",
+   "backSentences": [
+    "The hypocrites think that the confederates, whom Allah the Exalted defeated with the worst defeat, have not gone;",
+    "that is from the intensity of fear and weakness of heart, and if the confederates returned to Madinah, those hypocrites would wish that they were absent from Madinah among the Bedouins of the desert, seeking news of you (wa-yas'aluna 'an anba'ikum wa-law kanu fikum ma qatalu) – asking about your news. And even if they were among you, they would not fight with you –, except a little, because of the abundance of their fear and their abasement and weakness of their certainty."
+   ],
+   "backTranslation": "The hypocrites think that the confederates, whom Allah the Exalted defeated with the worst defeat, have not gone; that is from the intensity of fear and weakness of heart, and if the confederates returned to Madinah, those hypocrites would wish that they were absent from Madinah among the Bedouins of the desert, seeking news of you (wa-yas'aluna 'an anba'ikum wa-law kanu fikum ma qatalu) – asking about your news. And even if they were among you, they would not fight with you –, except a little, because of the abundance of their fear and their abasement and weakness of their certainty.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:20",
+     "ar": "ويسألون عن أنبائكم، ولو كانوا فيكم ما قاتلوا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:21",
+   "ar": "لقد كان لكم -أيها المؤمنون- في أقوال رسول الله صلى الله عليه وسلم وأفعاله وأحواله قدوة حسنة تتأسون بها، فالزموا سنته، فإنما يسلكها ويتأسى بها مَن كان يرجو الله واليوم الآخر، وأكثرَ مِن ذكر الله واستغفاره، وشكره في كل حال.",
+   "sentences": [
+    "Lalle abin kõyi mai kyau ya kasance gare ku – yã ku mũminai – a cikin maganganun Manzon Allah ﷺ da ayyukansa da halayensa, wanda kuke yin kõyi da shi, sabõda haka ku riƙi sunnarsa, dõmin wanda yake fãtan rahamar Allah da Rãnar Lãhira ne kawai yake bin hanyarta kuma yake yin kõyi da ita, kuma ya yawaita ambaton Allah da neman gãfararSa da gõdẽwa gare Shi a kõwane hãli."
+   ],
+   "text": "Lalle abin kõyi mai kyau ya kasance gare ku – yã ku mũminai – a cikin maganganun Manzon Allah ﷺ da ayyukansa da halayensa, wanda kuke yin kõyi da shi, sabõda haka ku riƙi sunnarsa, dõmin wanda yake fãtan rahamar Allah da Rãnar Lãhira ne kawai yake bin hanyarta kuma yake yin kõyi da ita, kuma ya yawaita ambaton Allah da neman gãfararSa da gõdẽwa gare Shi a kõwane hãli.",
+   "backSentences": [
+    "Indeed there was for you – O believers – in the sayings of the Messenger of Allah ﷺ and his deeds and his states a good example which you follow, so hold to his Sunnah, for only one who hopes for the mercy of Allah and the Last Day follows its path and takes it as an example, and who remembers Allah much and seeks His forgiveness and thanks Him in every state."
+   ],
+   "backTranslation": "Indeed there was for you – O believers – in the sayings of the Messenger of Allah ﷺ and his deeds and his states a good example which you follow, so hold to his Sunnah, for only one who hopes for the mercy of Allah and the Last Day follows its path and takes it as an example, and who remembers Allah much and seeks His forgiveness and thanks Him in every state.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:22",
+   "ar": "ولمَّا شاهد المؤمنون الأحزاب الذين تحزَّبوا حول \"المدينة\" وأحاطوا بها، تذكروا أن موعد النصر قد قرب، فقالوا: هذا ما وعدنا الله ورسوله، من الابتلاء والمحنة والنصر، فأنجز الله وعده، وصدق رسوله فيما بشَّر به، وما زادهم النظر إلى الأحزاب إلا إيمانًا بالله وتسليمًا لقضائه وانقيادًا لأمره.",
+   "sentences": [
+    "Kuma a lõkacin da mũminai suka ga Ahzãb waɗanda suka tãru a kewayen Madĩna kuma suka kewaye ta, sai suka tuna cẽwa lõkacin nasara yã kusa, (fa-qalu hadha ma wa'adana llahu wa-rasuluhu) – sai suka ce: Wannan ne abin da Allah da ManzonSa suka yi mana wa'adi –, na jarrabãwa da fitina da nasara, sai Allah Ya cika wa'adinSa, kuma ManzonSa ya yi gaskiya a cikin abin da ya yi bushãra da shi, kuma kallon Ahzãb bai ƙãra musu kõme ba fãce ĩmãni da Allah da sallamãwa ga hukuncinSa da biyayya ga umurninSa."
+   ],
+   "text": "Kuma a lõkacin da mũminai suka ga Ahzãb waɗanda suka tãru a kewayen Madĩna kuma suka kewaye ta, sai suka tuna cẽwa lõkacin nasara yã kusa, (fa-qalu hadha ma wa'adana llahu wa-rasuluhu) – sai suka ce: Wannan ne abin da Allah da ManzonSa suka yi mana wa'adi –, na jarrabãwa da fitina da nasara, sai Allah Ya cika wa'adinSa, kuma ManzonSa ya yi gaskiya a cikin abin da ya yi bushãra da shi, kuma kallon Ahzãb bai ƙãra musu kõme ba fãce ĩmãni da Allah da sallamãwa ga hukuncinSa da biyayya ga umurninSa.",
+   "backSentences": [
+    "And when the believers saw the confederates who had gathered around Madinah and surrounded it, they remembered that the time of victory had drawn near, (fa-qalu hadha ma wa'adana llahu wa-rasuluhu) – so they said: This is what Allah and His Messenger promised us –, of trial and hardship and victory, so Allah fulfilled His promise, and His Messenger was truthful in what he gave glad tidings of, and looking at the confederates increased them in nothing except faith in Allah and submission to His decree and obedience to His command."
+   ],
+   "backTranslation": "And when the believers saw the confederates who had gathered around Madinah and surrounded it, they remembered that the time of victory had drawn near, (fa-qalu hadha ma wa'adana llahu wa-rasuluhu) – so they said: This is what Allah and His Messenger promised us –, of trial and hardship and victory, so Allah fulfilled His promise, and His Messenger was truthful in what he gave glad tidings of, and looking at the confederates increased them in nothing except faith in Allah and submission to His decree and obedience to His command.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:22",
+     "ar": "فقالوا: هذا ما وعدنا الله ورسوله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:33:40",
    "ar": "ما كان محمد أبًا لأحد من رجالكم، ولكنه رسول الله وخاتم النبيين، فلا نبوة بعده إلى يوم القيامة. وكان الله بكل شيء من أعمالكم عليمًا، لا يخفى عليه شيء.",
    "sentences": [
