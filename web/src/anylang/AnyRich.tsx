@@ -10,12 +10,14 @@ import { useEffect, useState } from 'react'
 import { useI18n } from '../i18n'
 import { getExplainStatus } from '../quran/api'
 import { contentDir, nativeName } from '../v2/lang/served'
-import { worldLang } from '../../../shared/world-langs'
+import { isPaidWorldLang, worldLang } from '../../../shared/world-langs'
 import { anyText } from './overlay'
 import { askRich, keptRich, richPieces, type RichDone, type RichRoute } from './rich-client'
 
 export function AnyRich({ route, id }: { route: RichRoute; id: string }) {
-  const { lang, world, content, packGen } = useI18n()
+  const { lang, world: chosen, content, packGen } = useI18n()
+  // none for the 16 with the English interface (add-on 0072-add216 §1): no machine text, no request
+  const world = isPaidWorldLang(chosen) ? chosen : null
   const [got, setGot] = useState<RichDone | null>(() => (world ? keptRich(route, id, world, content) : null))
   const [state, setState] = useState<'idle' | 'busy' | 'later' | 'none'>('idle')
   const [served, setServed] = useState(false)

@@ -6,6 +6,7 @@ import { fmt } from '../quran/format'
 import './trust.css'
 import { ListenText } from '../listen/Listen'
 import { explainOffered, METHOD2_DRAFT_LANGS } from '../../../shared/langs'
+import { isPaidWorldLang } from '../../../shared/world-langs'
 
 type Props = {
   /** Passage id: an ayah (explained from al-Muyassar) or a book passage (explained from its own text). */
@@ -27,7 +28,8 @@ export function ExplainBox({ id, sourceName, sourceUrl }: Props) {
   const [anylang, setAnylang] = useState(false)
   // a world language (add-on 0072-add179 §1): asked in it once the Worker says it explains in the world languages, else
   // in English (the interface's carrier), as before
-  const asked = world && anylang ? world : lang
+  // (not one of the 16 with the English interface, add-on 0072-add216 §1: English's explanation for them)
+  const asked = world && anylang && isPaidWorldLang(world) ? world : lang
   const [state, setState] = useState<{ key: string; r: ExplainResult | 'loading' } | null>(null)
   const key = `${id}|${asked}`
 

@@ -17,6 +17,7 @@ import type { LessonLangData } from './reader-lang'
 import { useI18n } from '../i18n'
 import { quranEncUrl } from '../quran/meaning-credit'
 import { langEntry } from '../../../shared/langs'
+import { isPaidWorldLang } from '../../../shared/world-langs'
 import { hasRoute } from './registry'
 import { ListenAyah, ListenText } from '../listen/Listen'
 import { MushafAyah } from '../quran/mushaf-ayah/MushafAyah'
@@ -256,7 +257,7 @@ export function LessonHost({
     })
     return el
   }, [])
-  const rich = world ? richSlot : undefined
+  const rich = isPaidWorldLang(world) ? richSlot : undefined
   const mounted = useRef<MountedLesson | null>(null)
   const [deck, setDeck] = useState<Deck | Promise<Deck | null> | null>(null)
   const title = LESSONS[id]?.title[lang] ?? ''

@@ -39,6 +39,8 @@ const MEANINGS = PROC('meanings.jsonl')
 const MEANINGS_ADD60 = PROC('meanings-add60.jsonl')
 // Russian and Italian (add-on 0072-add158 §1.6: QuranEnc's keys outside /translations/list, taken as they are)
 const MEANINGS_ADD158 = PROC('meanings-add158.jsonl')
+// the seven of the 16 with the English interface that had none (add-on 0072-add216 §1: QuranEnc's keys outside the list)
+const MEANINGS_ADD216 = PROC('meanings-add216.jsonl')
 const HADITH = PROC('hadith.jsonl')
 const HADITH_WEAK = PROC('hadith_weak.jsonl')
 const MOKHTASAR = P('data/raw/quranenc-mokhtasar')
@@ -100,6 +102,7 @@ for await (const r of (async function* () {
   yield* lines(MEANINGS)
   if (fs.existsSync(MEANINGS_ADD60)) yield* lines(MEANINGS_ADD60)
   if (fs.existsSync(MEANINGS_ADD158)) yield* lines(MEANINGS_ADD158)
+  if (fs.existsSync(MEANINGS_ADD216)) yield* lines(MEANINGS_ADD216)
 })()) {
   if (!String(r.text ?? '').trim()) continue
   const m = meanings.get(r.lang) ?? { rows: 0, source_key: r.source_key ?? null, translator: r.translator ?? null, version: r.version ?? null, sample: [] }
@@ -151,6 +154,15 @@ const QURANENC_NAMES = {
   rn: { ar: 'الكيروندية' },
   nqo: { ar: 'الإنكو' },
   mdh: { self: 'Maguindanaon', ar: 'المجندناو', en: 'Maguindanaon', ur: 'مجندناو', id: 'Maguindanao', ms: 'Maguindanaon', tr: 'Mecindanao', fr: 'maguindanaon', es: 'magindánao', bn: 'মিন্দানাও', hi: 'मगिंदनाओ' },
+  // add-on 0072-add216 §1: the seven with QuranEnc's keys outside the list. CLDR has no Dagbani or Iranun, Yao in two
+  // of the ten, and no own name of Circassian or Yao; the own names and the Arabic ones as the sources write them
+  // (shared/world-langs.json, from IslamHouse's directory), the rest CLDR's where it has them.
+  dag: { self: 'Dagbanli', ar: 'الدغبانية', en: 'Dagbani', ur: 'داگبانی', id: 'Dagbani', ms: 'Dagbani', tr: 'Dagbani', fr: 'dagbani', es: 'dagbani', bn: 'ডাগবানি', hi: 'दगबानी' },
+  ilp: { self: 'Iranun', ar: 'الإيرانونية', en: 'Iranun', ur: 'ایرانون', id: 'Iranun', ms: 'Iranun', tr: 'Iranun', fr: 'iranun', es: 'iranun', bn: 'ইরানুন', hi: 'इरानुन' },
+  kbd: { self: 'Адыгэбзэ', ar: 'الشركسية', en: 'Circassian' },
+  lg: { ar: 'اللوغندية' },
+  luy: { ar: 'اللوهيا' },
+  yao: { self: 'Ciyaawo', ar: 'الياؤو', ur: 'یاؤ', ms: 'Yao' },
 }
 const nameIn = (locale, code) => {
   const given = QURANENC_NAMES[code]?.[locale === code ? 'self' : locale]

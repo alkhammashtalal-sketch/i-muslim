@@ -1,6 +1,7 @@
 // A world language's static pack (add-on 0072-add210 §1, decision 143 (1)): its interface and its short content in one
 // JSON the app downloads once when the reader picks the language, with no model call (web/src/anylang/pack-client.ts).
-// The 32 stay inside the app as today; this is for the listed languages beyond them (shared/world-langs.ts isWorldLang).
+// The 32 stay inside the app as today; this is for the listed languages beyond them (shared/world-langs.ts
+// isPaidWorldLang: not the 16 of add-on 0072-add216 §1, whose interface stays English and who have no pack).
 //
 // The short content (SHORT_ITEMS): the salaf sayings («من أقوال السلف», data/salaf-daily.json), the names' short meanings
 // (the «meaning» tier of config/anylang-rich.json; «easy» and «deep» are the full explanation, on request, §2), the
@@ -22,7 +23,7 @@ import cfg from '../config/anylang.json'
 import rich from '../config/anylang-rich.json'
 import salaf from '../../../data/salaf-daily.json'
 import type { Env } from '../index'
-import { isWorldLang, supportOf } from '../../../shared/world-langs'
+import { isPaidWorldLang, supportOf } from '../../../shared/world-langs'
 import { fillRich, fnv, maskRuns, MARK, quotesOf, richSource, type Reader, type RichKind, type RichQuote } from './rich'
 import { placeholders } from './text'
 import { UI_PARTS, UI_VERSION, type Strings } from './ui'
@@ -173,7 +174,7 @@ const json = (data: unknown, status = 200) => new Response(JSON.stringify(data),
 export async function handlePack(request: Request, env: Env, url: URL): Promise<Response | null> {
   if (url.pathname !== '/api/anylang/pack' || request.method !== 'GET') return null
   const lang = url.searchParams.get('lang') ?? ''
-  if (!isWorldLang(lang)) return json({ error: 'bad_input' }, 400)
+  if (!isPaidWorldLang(lang)) return json({ error: 'bad_input' }, 400)
   const have = url.searchParams.get('have')
   try {
     if (have) {

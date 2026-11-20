@@ -38,8 +38,26 @@ export const KEYS_ADD60 = {
 // (/translation/sura) and its home page lists them with their version and date, though /translations/list does not;
 // their version, date and title are read from that page (https://quranenc.com/en/home), one request.
 export const KEYS_158 = { ru: 'russian_rwwad', it: 'italian_rwwad' }
+// Add-on 0072-add216 §1 (Talal, 20 November 2026 16:22, «نعم»; decision 230 (أ) of 1.3): the seven languages of the 16
+// added with an English interface whose meanings the app did not have, by the keys of the survey of add212–add213
+// (docs/languages-world.md §1, QuranEnc's home page read 20 November 2026). Each is outside /translations/list and served
+// by /translation/sura (200, seven ayat for al-Fatiha in the survey), read as KEYS_158 are. One key per language.
+// Korean has two: the Rowad Translation Center's (korean_rwwad 1.0.11, fetched 20 November 2026) has no text for suras
+// 14 to 35 (1,955 ayat empty), so Korean takes korean_hamid, whole, rather than the rule of KEYS_ADD60 (Rowad's first).
+// Circassian's only key (circassian_rwwad 1.0.1) has text for suras 1 to 3 alone (640 ayat): it is taken as it is
+// (PARTIAL_216), the other ayat showing what a language without a translation shows. Built apart
+// (data/processed/meanings-add216.jsonl, quranenc-build.mjs --add216).
+export const KEYS_216 = {
+  dag: 'dagbani_ghatubo', ilp: 'iranun_sarro', kbd: 'circassian_rwwad', ko: 'korean_hamid', lg: 'luganda_foundation', luy: 'luhya_center', yao: 'yaw_silika',
+}
+/** The keys of KEYS_216 QuranEnc serves in part: their empty ayat are left out of the build, the rest checked. */
+export const PARTIAL_216 = { circassian_rwwad: 640 }
+/** The decision each key outside the list is taken by (MANIFEST.json). */
+const OFF_LIST = { ...Object.fromEntries(Object.values(KEYS_158).map((k) => [k, 'add-on 0072-add158 §1.6'])), ...Object.fromEntries(Object.values(KEYS_216).map((k) => [k, 'add-on 0072-add216 §1'])) }
+const OFF_LIST_LANG = { ...KEYS_158, ...KEYS_216 }
 const HOME = 'https://quranenc.com/en/home'
-/** A key's card on QuranEnc's home page: «29/03/2026 - V1.0.1», its title, then its «Browse Translation» link. */
+/** A key's card on QuranEnc's home page: «29/03/2026 - V1.0.1», its title, its «Translated by …» line, then its
+ *  «Browse Translation» link. `by`: that line's name (add216: Iranun's title names no translator), else null. */
 export function homeCard(html, key) {
   const at = html.indexOf(`/browse/${key}"`)
   if (at < 0) return null
@@ -48,7 +66,9 @@ export function homeCard(html, key) {
   const ts = [...before.matchAll(/<h2 class="fs16[^"]*">\s*([^<]*?)\s*<\/h2>/g)]
   if (!vs.length || !ts.length) return null
   const [, d, m, y, version] = vs[vs.length - 1]
-  return { version, date: `${y}-${m}-${d}`, title: ts[ts.length - 1][1].trim() }
+  const tail = before.slice(before.lastIndexOf('</h2>'))
+  const by = /<small>\s*Translated by\s+([^<]*?)\s*<\/small>/.exec(tail)?.[1]?.trim() || null
+  return { version, date: `${y}-${m}-${d}`, title: ts[ts.length - 1][1].trim(), by }
 }
 const PACE_MS = 1000
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -83,15 +103,15 @@ if (process.argv[1] && import.meta.filename === path.resolve(process.argv[1])) {
   if (missing.length) throw new Error(`keys not in /translations/list: ${missing.join(', ')} (stop: no substitute is chosen)`)
   // add-on 0072-add158 §1.6: the keys outside the list, by their card on the home page (one request, when needed)
   let home = null
-  for (const key of Object.values(KEYS_158)) {
+  for (const key of Object.keys(OFF_LIST)) {
     if (byKey.has(key)) continue
     home ??= await get(HOME)
     const c = homeCard(home, key)
     if (!c) throw new Error(`${key}: no card on ${HOME} (stop: no substitute is chosen)`)
-    byKey.set(key, { key, version: c.version, last_update: Math.floor(Date.parse(`${c.date}T00:00:00Z`) / 1000), title: c.title, language_iso_code: Object.entries(KEYS_158).find(([, k]) => k === key)[0], listed: false, read_from: HOME })
+    byKey.set(key, { key, version: c.version, last_update: Math.floor(Date.parse(`${c.date}T00:00:00Z`) / 1000), title: c.title, ...(c.by ? { translated_by: c.by } : {}), language_iso_code: Object.entries(OFF_LIST_LANG).find(([, k]) => k === key)[0], listed: false, read_from: HOME })
   }
   for (const key of UPDATE) if (!before.keys?.[key]) throw new Error(`--update ${key}: not fetched before`)
-  for (const [lang, key] of Object.entries({ ...KEYS, ...KEYS_ADD60, ...KEYS_158 })) {
+  for (const [lang, key] of Object.entries({ ...KEYS, ...KEYS_ADD60, ...KEYS_158, ...KEYS_216 })) {
     const t = byKey.get(key)
     const old = before.keys?.[key]
     if (UPDATE.has(key)) {
@@ -111,7 +131,7 @@ if (process.argv[1] && import.meta.filename === path.resolve(process.argv[1])) {
       const kept = old && Array.from({ length: 114 }, (_, i) => before.files?.[`${key}/${i + 1}.json`]).every(Boolean)
       if (kept) continue
     }
-    manifest.keys[key] = { lang, version: t.version, last_update: t.last_update, title: t.title, language_iso_code: t.language_iso_code, fetched_at: new Date().toISOString(), ...(t.listed === false ? { listed: false, read_from: t.read_from, decision: 'add-on 0072-add158 §1.6' } : {}), ...(UPDATE.has(key) ? { previous: old.version } : {}) }
+    manifest.keys[key] = { lang, version: t.version, last_update: t.last_update, title: t.title, language_iso_code: t.language_iso_code, fetched_at: new Date().toISOString(), ...(t.listed === false ? { listed: false, read_from: t.read_from, ...(t.translated_by ? { translated_by: t.translated_by } : {}), decision: OFF_LIST[key] } : {}), ...(UPDATE.has(key) ? { previous: old.version } : {}) }
     fs.mkdirSync(path.join(RAW, key), { recursive: true })
     for (let s = 1; s <= 114; s++) {
       const f = path.join(RAW, key, `${s}.json`)

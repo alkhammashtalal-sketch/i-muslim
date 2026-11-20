@@ -147,8 +147,9 @@ describe('the tafsir place in the reader’s language (add-on 0072-add160 §أ1)
     // al-Mukhtasar: every language that had it has the same key, and Italian is added
     const now = Object.fromEntries(served.langs.filter((l) => typeof l.mukhtasar === 'string' && l.code !== 'ar').map((l) => [l.code, l.mukhtasar]))
     expect(now).toEqual({ ...MUKHTASAR_AT_1_2, it: 'italian_mokhtasar' })
-    // the meanings: every language still has all 6,236 ayat
-    for (const l of served.langs) expect(l.meanings.rows, l.code).toBe(6236)
+    // the meanings: every language still has all 6,236 ayat; Circassian, added by add-on 0072-add216 §1, has what QuranEnc
+    // has so far (suras 1–3, PARTIAL_216 in scripts/ingest/quranenc-fetch.mjs)
+    for (const l of served.langs) expect(l.meanings.rows, l.code).toBe(l.code === 'kbd' ? 640 : 6236)
     // the route serves every language it served then, and Italian
     const db = new DatabaseSync(':memory:')
     db.exec(MIG('0010_tafsir_translations.sql'))

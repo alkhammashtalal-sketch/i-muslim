@@ -7,7 +7,7 @@ import { DatabaseSync } from 'node:sqlite'
 import { describe, expect, it } from 'vitest'
 import type { Env } from '../src/index'
 import { LANG_REGISTRY } from '../../shared/langs'
-import { isWorldLang, LISTED_WORLD, WORLD_LANGS as APP_LANGS, scriptShare, supportOf, tierOf, type WorldLangFull } from '../../shared/world-langs'
+import { isWorldLang, LISTED_WORLD, PAID_WORLD, WORLD_LANGS as APP_LANGS, scriptShare, supportOf, tierOf, type WorldLangFull } from '../../shared/world-langs'
 import full from '../../shared/world-langs.json'
 import appFile from '../../shared/world-langs-app.json'
 import { WORLD_NAMES } from '../../shared/world-names'
@@ -67,15 +67,15 @@ describe('the world list (shared/world-langs.json)', () => {
     expect(WORLD_LANGS.find((l) => l.code === 'ne')?.numbering).toBe('deva')
     expect(WORLD_LANGS.find((l) => l.code === 'my')?.numbering).toBe('mymr')
   })
-  it('listed beyond the 32 only when the model quality test passed it; the app’s file holds the listed ones alone', () => {
-    for (const l of WORLD_LANGS.slice(32)) expect(l.listed, l.code).toBe(l.quality?.pass === true)
+  it('listed beyond the 32 only when the model quality test passed it, or with the English interface (add216); the app’s file holds the listed ones alone', () => {
+    for (const l of WORLD_LANGS.slice(32)) expect(l.listed, l.code).toBe(l.quality?.pass === true || l.englishUi)
     expect(APP_LANGS.map((l) => l.code)).toEqual(WORLD_LANGS.filter((l) => l.listed).map((l) => l.code))
     // the app's file holds what the first screen needs; the names apart (world-names.json), for each language it holds
     expect(appFile.langs.length).toBe(APP_LANGS.length)
     for (const l of WORLD_LANGS.filter((x) => x.listed)) {
       expect(WORLD_NAMES[l.code], l.code).toEqual([l.english, l.ar])
       const a = APP_LANGS.find((x) => x.code === l.code)!
-      expect({ tag: a.tag, dir: a.dir, numbering: a.numbering, script: a.script, support: a.support, tier: a.tier, ih: a.islamhouse }, l.code).toEqual({ tag: l.tag, dir: l.dir, numbering: l.numbering, script: l.script, support: l.support, tier: l.tier, ih: !!l.islamhouse })
+      expect({ tag: a.tag, dir: a.dir, numbering: a.numbering, script: a.script, support: a.support, tier: a.tier, ih: a.islamhouse, eui: a.englishUi }, l.code).toEqual({ tag: l.tag, dir: l.dir, numbering: l.numbering, script: l.script, support: l.support, tier: l.tier, ih: !!l.islamhouse, eui: l.englishUi })
     }
     for (const l of LISTED_WORLD) expect(isWorldLang(l.code)).toBe(true)
     expect(isWorldLang('ar')).toBe(false)
@@ -184,7 +184,7 @@ const getUi = async (env: Env, q: string) => {
 }
 
 describe('GET /api/anylang/ui (ui.ts)', () => {
-  const lang = LISTED_WORLD.find((l) => l.script === 'Latn')?.code
+  const lang = PAID_WORLD.find((l) => l.script === 'Latn')?.code
   it('the source: every row a table id, a key and its English; parts of anylang.json uiPartSize', () => {
     expect(source.rows.length).toBeGreaterThan(2000)
     for (const r of source.rows) expect(typeof r.t === 'string' && typeof r.k === 'string' && r.en.trim().length > 0, `${r.t} ${r.k}`).toBe(true)
@@ -236,7 +236,7 @@ const postText = async (env: Env, body: unknown) => {
   return { status: res.status, body: (await res.json()) as { status: string; text?: string } }
 }
 describe('POST /api/anylang/text (content.ts)', () => {
-  const lang = LISTED_WORLD.find((l) => l.script === 'Latn')?.code
+  const lang = PAID_WORLD.find((l) => l.script === 'Latn')?.code
   it('refuses the ayah and the hadith themselves, any kind but the three, and a code the reader cannot choose', async () => {
     const { env } = envFor()
     for (const body of [{ kind: 'ayah', id: 'quran:2:255', lang }, { kind: 'hadith', id: '4560', lang }, { kind: 'muyassar', id: 'quran:2:255', lang: 'fr' }, { kind: 'salaf', id: 'x', lang }])
