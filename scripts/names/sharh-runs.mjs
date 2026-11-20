@@ -92,7 +92,7 @@ export const FORCE = [
   ['من نعمة فمن الله', 'quran:16:53'],
   ['من نعمة، فمن الله', 'quran:16:53'],
   ['ولا يسأل سبحانه عما يفعل', 'quran:21:23'],
-  ['علمهم ما لم يكونوا يعلمون', 'quran:2:151'],
+  ['علمهم ما لم يكونوا يعلمون', 'quran:2:239'], // decision 181: not 2:151 «ويعلمكم ما لم تكونوا تعلمون» (the teacher there is the Messenger ﷺ); in 2:239 «كما علمكم ما لم تكونوا تعلمون» the teacher is Allah, as in the scholar's «فهو الذي علمهم»
   ['لا يعلمها إلا هو', 'quran:6:59'],
   ['لم يتخذ صاحباً ولا ولداً', 'quran:72:3'],
   ['لم يكونوا شيئا مذكورا', 'quran:76:1'],
@@ -179,6 +179,10 @@ export const FORCE = [
   // not one of the Names (the card's Name is «الرب», the word his gloss opens with), so the Names exception does not reach it.
   // The ctx leaves 31.deep.2's «اتصف بها رب العالمين», the scholar's own epithet inside his sentence
   ['رب العالمين', 'quran:1:2', 'رب العالمين الرب'],
+  // decisions-1.3 #183 (the Swahili review, 78.meaning.0): as-Saʿdī's «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» retells the
+  // hadith «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك» (HadeethEnc 3566, Aisha; 65729, Ali, has no translation) in the third
+  // person, which decision 114 counts as a run (no change of person cuts it); the finder misses it as the verbs' forms differ
+  ['لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه', 'hadith:3566'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
@@ -215,7 +219,7 @@ export const ALSO = new Map([
   ['لا معطي لما منع', ['10924']],
   ['ولا مانع لما أعطى', ['10924']],
   ['ولا معطي لما منعت', ['10924']],
-  ['وحده لا شريك له', ['6203', '6112']],
+  ['وحده لا شريك له', ['6203', '6112', '3417']], // decision 181: 3417's Arabic holds «وحده لا شريك له»
   // decision 166 (10.deep.3): the scholar's «لا إله إلا الله، وحده لا شريك له» is the whole of 3008's words and of every hadith
   // below, whose human text in a language may translate it where 3008's does not (6203 first: the one decision 166 names)
   ['لا إله إلا الله، وحده لا شريك له', ['6203', '6112', '3417', '5517', '6003', '6272', '6273', '10622', '10948', '65102', '65725']],
@@ -225,7 +229,10 @@ export const ALSO = new Map([
   // حمده» and 6203 the hawqala, so Urdu quotes them in Urdu, not Arabic with the English beside (decision 135 (ب) is the
   // last resort, CLAUDE.md §1)
   ['سمع الله لمن حمده', ['65101']],
-  ['ولا حول ولا قوة إلا به', ['6203']],
+  // decision 183: 6112 («لا حول ولا قوة إلا بالله العزيز الحكيم») is added as decision 183 orders; its «إلا بالله» is the
+  // same words as 3504's and 6203's (the run's «إلا به» is the scholar's pronoun for Allah). It changes no item today: every
+  // language with 6112 has 6203 too, its Thai adds «by Allah's permission» as 6203's does, and its Vietnamese transliterates
+  ['ولا حول ولا قوة إلا به', ['6203', '6112']],
   // the Bengali review: HadeethEnc's Bengali of 5471 gives «তুমি আদি, তুমিই অন্ত» (You are the First, the Last) for «أنت المقدم
   // وأنت المؤخر», another meaning; 8280 (the same supplication of Ali, Muslim) and 5483 (Abu Musa) translate the words
   ['أنت المقدم وأنت المؤخر', ['8280', '5483']],

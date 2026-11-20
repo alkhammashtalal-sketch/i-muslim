@@ -1,7 +1,7 @@
 // Add-on 0072-add178 §3.4 (tier 3 of the Beautiful Names, decision 39): the full explanation of each name in the reader's
 // language by method 2, checked by scripts/names/sharh-check.mjs and read by the app through scripts/names/sharh-build.mjs.
 import { describe, expect, it } from 'vitest'
-import { checkAll, expand, failed, footnoteText, footnoteWarnings, humanOf, itemFaults, marksOfSpan, readFile, runsFor, scope, shownOf, stats, textId, unitFaults, COMMON_PERSON, LANGS } from '../../scripts/names/sharh-check.mjs'
+import { persons, checkAll, expand, failed, footnoteText, footnoteWarnings, humanOf, itemFaults, marksOfSpan, readFile, runsFor, scope, shownOf, stats, textId, unitFaults, COMMON_PERSON, LANGS } from '../../scripts/names/sharh-check.mjs'
 import { runsOf, contentWords, ALSO, FORCE, NOT_QUOTE, norm } from '../../scripts/names/sharh-runs.mjs'
 import { buildAll, showable, webOf } from '../../scripts/names/sharh-build.mjs'
 
@@ -10,6 +10,13 @@ const sc = scope()
 const card = (n: number): Card => sc.names.find((c: Card) => c.n === n)!
 
 describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4)', () => {
+  it('the person check reads a glossary entry’s arForms too (decision 181): «أبي وائل» is the person «أبو وائل»', () => {
+    const en = persons('en')
+    const forms = en.filter(([ar]: [string, string]) => ar === 'أبي هريرة')
+    expect(forms).toEqual([['أبي هريرة', 'Abu Hurayrah']])
+    expect(en.some(([ar, r]: [string, string]) => ar === 'أبو هريرة' && r === 'Abu Hurayrah')).toBe(true)
+  })
+
   it('the scope is every quote and plain sentence of the 99 cards, with its basis; ayah and hadith items are not ours to translate', () => {
     expect(sc.names).toHaveLength(99)
     const items = sc.names.flatMap((c: Card) => c.items)
