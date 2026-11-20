@@ -8956,7 +8956,7 @@
      "review": {
       "status": "fail",
       "reviewer": "claude-opus-5-5, independent review (ml), 2026-11-20",
-      "reason": "item: the fail stands (decision 188): Kunhi's 24:25 «അല്ലാഹു തന്നെയാണ് പ്രത്യക്ഷമായ സത്യമെന്ന്» carries «പ്രത്യക്ഷമായ» (manifest, «المبين»), which Ibn Kathir's run «أن الله هو الحق» does not say, putting «الذي يبين لهم» in its place; no contiguous span says «الحق» without it; an ayah run has no fallback (as tr, az, de, ru, ms, pt, uz)"
+      "reason": "item: the fail stands (decision 188): Kunhi's 24:25 «അല്ലാഹു തന്നെയാണ് പ്രത്യക്ഷമായ സത്യമെന്ന്» carries «പ്രത്യക്ഷമായ» (manifest, «المبين»), which at-Tabari's run «أن الله هو الحق» does not say, putting «الذي يبين لهم» in its place; no contiguous span says «الحق» without it; an ayah run has no fallback (as tr, az, de, ru, ms, pt, uz)"
      },
      "translatorBack": "On that day they will know {1} — the One who makes clear to them the realities of the punishment He used to promise them in the world."
     },

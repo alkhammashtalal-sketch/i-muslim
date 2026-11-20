@@ -8776,13 +8776,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (so), 2026-11-20",
      "back": "They will know in that great standing «that Allah is the manifest Truth», so they will know that Al-Haqq Al-Mubin is confined to Allaah (Exalted is He).",
      "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review (so), 2026-11-20",
-      "reason": "item: 24:25 «أن الله هو الحق المبين»: Yacob's «inuu Alle yahay Xaqa muuqda» renders المبين «muuqda» (visible, apparent), the sense for which de «offenkundige», pt «evidente» and am failed the same two items of card 26 (decisions 166, 168); the scholar's sentence glosses nothing that says it; the run includes «المبين», so no span stops before it, and an ayah run has no fallback"
+      "status": "pass",
+      "fixed": false,
+      "note": "decision 246 (أ): restored; as-Sa'di himself says «المبين» here («أن الله هو الحق المبين، فيعلمون انحصار الحق المبين»), so Yacob's span «inuu Alle yahay Xaqa muuqda» (المبين «muuqda», manifest) says what his run says; the earlier fail rested on «المبين» alone (decision 188 governs only at-Tabari's «أن الله هو الحق», 26.meaning.1 and 26.easy.0); the quote is a verbatim span of Yacob's 24:25 and the words around it render the sentence; before (fail): item: 24:25 «أن الله هو الحق المبين»: Yacob's «inuu Alle yahay Xaqa muuqda» renders المبين «muuqda» (visible, apparent), the sense for which de «offenkundige», pt «evidente» and am failed the same two items of card 26 (decisions 166, 168); the scholar's sentence glosses nothing that says it; the run includes «المبين», so no span stops before it, and an ayah run has no fallback"
      }
     },
     {
@@ -8841,13 +8841,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (so translator, method 2, from the Arabic)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (so), 2026-11-20",
      "back": "«and they will know that Allah is the manifest Truth» means: His promise, His threat and His reckoning are justice with no wrong in them",
      "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review (so), 2026-11-20",
-      "reason": "item: 24:25 «ويعلمون أن الله هو الحق المبين»: the same «Xaqa muuqda» for المبين (visible), as 26.meaning.0; Ibn Kathir's gloss after it (His promise, threat and reckoning are justice) does not say it; no shorter span carries المبين; an ayah run has no fallback"
+      "status": "pass",
+      "fixed": false,
+      "note": "decision 246 (أ): restored; Ibn Kathir himself says «المبين» here («ويعلمون أن الله هو الحق المبين»), so Yacob's span «waxayna ogaan inuu Alle yahay Xaqa muuqda» says what his run says; the earlier fail rested on «المبين» alone; the quote is a verbatim span of Yacob's 24:25 and «waa: …» renders his «أي: وعده ووعيده وحسابه هو العدل، الذي لا جور فيه»; before (fail): item: 24:25 «ويعلمون أن الله هو الحق المبين»: the same «Xaqa muuqda» for المبين (visible), as 26.meaning.0; Ibn Kathir's gloss after it (His promise, threat and reckoning are justice) does not say it; no shorter span carries المبين; an ayah run has no fallback"
      }
     },
     {
