@@ -10,6 +10,341 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:25:25",
+   "ar": "واذكر - أيها الرسول - ذلك اليوم الذي تتشقق فيه السماء، ويظهر من فتحاتها السحاب الأبيض الرقيق، وينزل الله ملائكة السموات يومئذ، فيحيطون بالخلائق في المحشر، ويأتي الله تبارك وتعالى لفصل القضاء بين العباد، إتيانًا يليق بجلاله.",
+   "sentences": [
+    "Kuma ka tuna – yã kai Manzo – wannan yini wanda sama take tsattsãgewa a cikinsa, kuma farin girgije mai taushi yanã bayyana daga cikin tsattsãgewarta, kuma Allah Yanã saukar da mala'ikun sammai a wannan rãnar, sai su kewaye halittu a wurin tãyarwa, kuma Allah – Mai albarka, Maɗaukaki – Yanã zuwa dõmin yanke hukunci a tsakãnin bãyi, zuwa wanda ya dace da girmanSa."
+   ],
+   "text": "Kuma ka tuna – yã kai Manzo – wannan yini wanda sama take tsattsãgewa a cikinsa, kuma farin girgije mai taushi yanã bayyana daga cikin tsattsãgewarta, kuma Allah Yanã saukar da mala'ikun sammai a wannan rãnar, sai su kewaye halittu a wurin tãyarwa, kuma Allah – Mai albarka, Maɗaukaki – Yanã zuwa dõmin yanke hukunci a tsakãnin bãyi, zuwa wanda ya dace da girmanSa.",
+   "backSentences": [
+    "And remember – O Messenger – that day in which the sky splits, and from its splits white thin cloud appears, and Allah sends down the angels of the heavens on that day, so they surround the creatures at the place of gathering, and Allah – Glorified, Exalted – comes to judge between the servants, a coming that befits His majesty."
+   ],
+   "backTranslation": "And remember – O Messenger – that day in which the sky splits, and from its splits white thin cloud appears, and Allah sends down the angels of the heavens on that day, so they surround the creatures at the place of gathering, and Allah – Glorified, Exalted – comes to judge between the servants, a coming that befits His majesty.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.tabaraka"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:26",
+   "ar": "المُلْك الحق في هذا اليوم للرحمن وحده دون مَن سواه، وكان هذا اليوم صعبًا شديدًا على الكافرين، لما ينالهم من العقاب والعذاب الأليم.",
+   "sentences": [
+    "Mulki na gaskiya a wannan yini yanã ga Mai rahama kaɗai bã waninSa ba, kuma wannan yini ya kasance mai tsanani mai ƙarfi a kan kãfirai, sabõda abin da zai sãme su na uƙũba da azãba mai raɗaɗi."
+   ],
+   "text": "Mulki na gaskiya a wannan yini yanã ga Mai rahama kaɗai bã waninSa ba, kuma wannan yini ya kasance mai tsanani mai ƙarfi a kan kãfirai, sabõda abin da zai sãme su na uƙũba da azãba mai raɗaɗi.",
+   "backSentences": [
+    "The true sovereignty on this day is for the Most Merciful alone and none other than Him, and this day was severe and hard upon the disbelievers, because of what will befall them of punishment and painful torment."
+   ],
+   "backTranslation": "The true sovereignty on this day is for the Most Merciful alone and none other than Him, and this day was severe and hard upon the disbelievers, because of what will befall them of punishment and painful torment.",
+   "glossaryTerms": [
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:27",
+   "ar": "واذكر - أيها الرسول - يوم يَعَضُّ الظالم لنفسه على يديه ندمًا وتحسرًا قائلا يا ليتني صاحبت رسول الله محمدًا صلى الله عليه وسلم واتبعته في اتخاذ الإسلام طريقًا إلى الجنة، ويتحسَّر قائلا يا ليتني لم أتخذ الكافر فلانًا صديقًا أتبعه وأوده. لقد أضلَّني هذا الصديق عن القرآن بعد إذ جاءني. وكان الشيطان الرجيم خذولا للإنسان دائمًا. وفي هذه الآيات التحذير من مصاحبة قرين السوء؛ فإنه قد يكون سببًا لإدخال قرينه النار.",
+   "sentences": [
+    "Kuma ka tuna – yã kai Manzo – rãnar da azzãlumi zai cĩzo hannayensa sabõda nadãma da baƙin ciki, yanã cẽwa: Dã a ce dai na yi tãre da Manzon Allah Muhammadu ﷺ, na bi shi wajen riƙon Musulunci hanya zuwa Aljanna, kuma yanã nadãma yanã cẽwa: Dã a ce dai ban riƙi kãfirin nan wãne masõyi ba, da zan bi shi, kuma in so shi.",
+    "Lalle wannan masõyi yã ɓatar da ni daga Alƙur'ãni, “a bãyan (Tunãwar) ta je mini” [Sũrar Al-Furqan 25:29, ma'anar Alƙur'ãni ta Gummi].",
+    "Kuma Shaiɗan, wanda aka kõra, ya kasance mai zumɓulẽwa ga mutum kullum.",
+    "Kuma a cikin waɗannan ãyõyi akwai gargaɗi daga zama tãre da abõkin mũnana;",
+    "dõmin lalle shi yanã iya kasancẽwa dalĩlin shigar da abõkinsa Wuta."
+   ],
+   "text": "Kuma ka tuna – yã kai Manzo – rãnar da azzãlumi zai cĩzo hannayensa sabõda nadãma da baƙin ciki, yanã cẽwa: Dã a ce dai na yi tãre da Manzon Allah Muhammadu ﷺ, na bi shi wajen riƙon Musulunci hanya zuwa Aljanna, kuma yanã nadãma yanã cẽwa: Dã a ce dai ban riƙi kãfirin nan wãne masõyi ba, da zan bi shi, kuma in so shi. Lalle wannan masõyi yã ɓatar da ni daga Alƙur'ãni, “a bãyan (Tunãwar) ta je mini” [Sũrar Al-Furqan 25:29, ma'anar Alƙur'ãni ta Gummi]. Kuma Shaiɗan, wanda aka kõra, ya kasance mai zumɓulẽwa ga mutum kullum. Kuma a cikin waɗannan ãyõyi akwai gargaɗi daga zama tãre da abõkin mũnana; dõmin lalle shi yanã iya kasancẽwa dalĩlin shigar da abõkinsa Wuta.",
+   "backSentences": [
+    "And remember – O Messenger – the day when the wrongdoer will bite his hands out of regret and grief, saying: If only I had been with the Messenger of Allah Muhammad ﷺ, and followed him in taking Islam as a path to Paradise, and he regrets, saying: If only I had not taken that disbeliever so-and-so as a friend, that I followed him and loved him.",
+    "Indeed this friend led me astray from the Quran, “after (the Reminder) had come to me” [Al-Furqan 25:29, Gummi's translation of the meanings].",
+    "And Satan, the cast out, was always a deserter to man.",
+    "And in these ayat is a warning against befriending an evil companion;",
+    "because he may be a cause of his companion's entry into the Fire."
+   ],
+   "backTranslation": "And remember – O Messenger – the day when the wrongdoer will bite his hands out of regret and grief, saying: If only I had been with the Messenger of Allah Muhammad ﷺ, and followed him in taking Islam as a path to Paradise, and he regrets, saying: If only I had not taken that disbeliever so-and-so as a friend, that I followed him and loved him. Indeed this friend led me astray from the Quran, “after (the Reminder) had come to me” [Al-Furqan 25:29, Gummi's translation of the meanings]. And Satan, the cast out, was always a deserter to man. And in these ayat is a warning against befriending an evil companion; because he may be a cause of his companion's entry into the Fire.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.jannah",
+    "m.nar",
+    "m.quran",
+    "m.rasul",
+    "m.saw",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "25:29",
+     "sura": 25,
+     "aya": 29,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "a bãyan (Tunãwar) ta je mini",
+     "ar": "بَعْدَ إِذْ جَاءَنِي",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:28",
+   "ar": "واذكر - أيها الرسول - يوم يَعَضُّ الظالم لنفسه على يديه ندمًا وتحسرًا قائلا يا ليتني صاحبت رسول الله محمدًا صلى الله عليه وسلم واتبعته في اتخاذ الإسلام طريقًا إلى الجنة، ويتحسَّر قائلا يا ليتني لم أتخذ الكافر فلانًا صديقًا أتبعه وأوده. لقد أضلَّني هذا الصديق عن القرآن بعد إذ جاءني. وكان الشيطان الرجيم خذولا للإنسان دائمًا. وفي هذه الآيات التحذير من مصاحبة قرين السوء؛ فإنه قد يكون سببًا لإدخال قرينه النار.",
+   "sentences": [
+    "Kuma ka tuna – yã kai Manzo – rãnar da azzãlumi zai cĩzo hannayensa sabõda nadãma da baƙin ciki, yanã cẽwa: Dã a ce dai na yi tãre da Manzon Allah Muhammadu ﷺ, na bi shi wajen riƙon Musulunci hanya zuwa Aljanna, kuma yanã nadãma yanã cẽwa: Dã a ce dai ban riƙi kãfirin nan wãne masõyi ba, da zan bi shi, kuma in so shi.",
+    "Lalle wannan masõyi yã ɓatar da ni daga Alƙur'ãni, “a bãyan (Tunãwar) ta je mini” [Sũrar Al-Furqan 25:29, ma'anar Alƙur'ãni ta Gummi].",
+    "Kuma Shaiɗan, wanda aka kõra, ya kasance mai zumɓulẽwa ga mutum kullum.",
+    "Kuma a cikin waɗannan ãyõyi akwai gargaɗi daga zama tãre da abõkin mũnana;",
+    "dõmin lalle shi yanã iya kasancẽwa dalĩlin shigar da abõkinsa Wuta."
+   ],
+   "text": "Kuma ka tuna – yã kai Manzo – rãnar da azzãlumi zai cĩzo hannayensa sabõda nadãma da baƙin ciki, yanã cẽwa: Dã a ce dai na yi tãre da Manzon Allah Muhammadu ﷺ, na bi shi wajen riƙon Musulunci hanya zuwa Aljanna, kuma yanã nadãma yanã cẽwa: Dã a ce dai ban riƙi kãfirin nan wãne masõyi ba, da zan bi shi, kuma in so shi. Lalle wannan masõyi yã ɓatar da ni daga Alƙur'ãni, “a bãyan (Tunãwar) ta je mini” [Sũrar Al-Furqan 25:29, ma'anar Alƙur'ãni ta Gummi]. Kuma Shaiɗan, wanda aka kõra, ya kasance mai zumɓulẽwa ga mutum kullum. Kuma a cikin waɗannan ãyõyi akwai gargaɗi daga zama tãre da abõkin mũnana; dõmin lalle shi yanã iya kasancẽwa dalĩlin shigar da abõkinsa Wuta.",
+   "backSentences": [
+    "And remember – O Messenger – the day when the wrongdoer will bite his hands out of regret and grief, saying: If only I had been with the Messenger of Allah Muhammad ﷺ, and followed him in taking Islam as a path to Paradise, and he regrets, saying: If only I had not taken that disbeliever so-and-so as a friend, that I followed him and loved him.",
+    "Indeed this friend led me astray from the Quran, “after (the Reminder) had come to me” [Al-Furqan 25:29, Gummi's translation of the meanings].",
+    "And Satan, the cast out, was always a deserter to man.",
+    "And in these ayat is a warning against befriending an evil companion;",
+    "because he may be a cause of his companion's entry into the Fire."
+   ],
+   "backTranslation": "And remember – O Messenger – the day when the wrongdoer will bite his hands out of regret and grief, saying: If only I had been with the Messenger of Allah Muhammad ﷺ, and followed him in taking Islam as a path to Paradise, and he regrets, saying: If only I had not taken that disbeliever so-and-so as a friend, that I followed him and loved him. Indeed this friend led me astray from the Quran, “after (the Reminder) had come to me” [Al-Furqan 25:29, Gummi's translation of the meanings]. And Satan, the cast out, was always a deserter to man. And in these ayat is a warning against befriending an evil companion; because he may be a cause of his companion's entry into the Fire.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.jannah",
+    "m.nar",
+    "m.quran",
+    "m.rasul",
+    "m.saw",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "25:29",
+     "sura": 25,
+     "aya": 29,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "a bãyan (Tunãwar) ta je mini",
+     "ar": "بَعْدَ إِذْ جَاءَنِي",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:29",
+   "ar": "واذكر - أيها الرسول - يوم يَعَضُّ الظالم لنفسه على يديه ندمًا وتحسرًا قائلا يا ليتني صاحبت رسول الله محمدًا صلى الله عليه وسلم واتبعته في اتخاذ الإسلام طريقًا إلى الجنة، ويتحسَّر قائلا يا ليتني لم أتخذ الكافر فلانًا صديقًا أتبعه وأوده. لقد أضلَّني هذا الصديق عن القرآن بعد إذ جاءني. وكان الشيطان الرجيم خذولا للإنسان دائمًا. وفي هذه الآيات التحذير من مصاحبة قرين السوء؛ فإنه قد يكون سببًا لإدخال قرينه النار.",
+   "sentences": [
+    "Kuma ka tuna – yã kai Manzo – rãnar da azzãlumi zai cĩzo hannayensa sabõda nadãma da baƙin ciki, yanã cẽwa: Dã a ce dai na yi tãre da Manzon Allah Muhammadu ﷺ, na bi shi wajen riƙon Musulunci hanya zuwa Aljanna, kuma yanã nadãma yanã cẽwa: Dã a ce dai ban riƙi kãfirin nan wãne masõyi ba, da zan bi shi, kuma in so shi.",
+    "Lalle wannan masõyi yã ɓatar da ni daga Alƙur'ãni, “a bãyan (Tunãwar) ta je mini” [Sũrar Al-Furqan 25:29, ma'anar Alƙur'ãni ta Gummi].",
+    "Kuma Shaiɗan, wanda aka kõra, ya kasance mai zumɓulẽwa ga mutum kullum.",
+    "Kuma a cikin waɗannan ãyõyi akwai gargaɗi daga zama tãre da abõkin mũnana;",
+    "dõmin lalle shi yanã iya kasancẽwa dalĩlin shigar da abõkinsa Wuta."
+   ],
+   "text": "Kuma ka tuna – yã kai Manzo – rãnar da azzãlumi zai cĩzo hannayensa sabõda nadãma da baƙin ciki, yanã cẽwa: Dã a ce dai na yi tãre da Manzon Allah Muhammadu ﷺ, na bi shi wajen riƙon Musulunci hanya zuwa Aljanna, kuma yanã nadãma yanã cẽwa: Dã a ce dai ban riƙi kãfirin nan wãne masõyi ba, da zan bi shi, kuma in so shi. Lalle wannan masõyi yã ɓatar da ni daga Alƙur'ãni, “a bãyan (Tunãwar) ta je mini” [Sũrar Al-Furqan 25:29, ma'anar Alƙur'ãni ta Gummi]. Kuma Shaiɗan, wanda aka kõra, ya kasance mai zumɓulẽwa ga mutum kullum. Kuma a cikin waɗannan ãyõyi akwai gargaɗi daga zama tãre da abõkin mũnana; dõmin lalle shi yanã iya kasancẽwa dalĩlin shigar da abõkinsa Wuta.",
+   "backSentences": [
+    "And remember – O Messenger – the day when the wrongdoer will bite his hands out of regret and grief, saying: If only I had been with the Messenger of Allah Muhammad ﷺ, and followed him in taking Islam as a path to Paradise, and he regrets, saying: If only I had not taken that disbeliever so-and-so as a friend, that I followed him and loved him.",
+    "Indeed this friend led me astray from the Quran, “after (the Reminder) had come to me” [Al-Furqan 25:29, Gummi's translation of the meanings].",
+    "And Satan, the cast out, was always a deserter to man.",
+    "And in these ayat is a warning against befriending an evil companion;",
+    "because he may be a cause of his companion's entry into the Fire."
+   ],
+   "backTranslation": "And remember – O Messenger – the day when the wrongdoer will bite his hands out of regret and grief, saying: If only I had been with the Messenger of Allah Muhammad ﷺ, and followed him in taking Islam as a path to Paradise, and he regrets, saying: If only I had not taken that disbeliever so-and-so as a friend, that I followed him and loved him. Indeed this friend led me astray from the Quran, “after (the Reminder) had come to me” [Al-Furqan 25:29, Gummi's translation of the meanings]. And Satan, the cast out, was always a deserter to man. And in these ayat is a warning against befriending an evil companion; because he may be a cause of his companion's entry into the Fire.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.jannah",
+    "m.nar",
+    "m.quran",
+    "m.rasul",
+    "m.saw",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "25:29",
+     "sura": 25,
+     "aya": 29,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "a bãyan (Tunãwar) ta je mini",
+     "ar": "بَعْدَ إِذْ جَاءَنِي",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:30",
+   "ar": "وقال الرسول شاكيًا ما صنع قومه: يا ربِّ إن قومي تركوا هذا القرآن وهجروه، متمادين في إعراضهم عنه وتَرْكِ تدبُّره والعمل به وتبليغه. وفي الآية تخويف عظيم لمن هجر القرآن فلم يعمل به.",
+   "sentences": [
+    "Kuma Manzo ya ce yanã kai kuka game da abin da mutãnensa suka aikata: Yã Ubangijĩna, lalle mutãnena sun bar wannan Alƙur'ãni, sun kuma ƙaurace masa, sunã dagewa a cikin jũya bayansu daga gare shi da barin yin tunãni a cikinsa da aiki da shi da isar da shi.",
+    "Kuma a cikin ãyar akwai babban abin tsõratarwa ga wanda ya ƙaurace wa Alƙur'ãni, bai yi aiki da shi ba."
+   ],
+   "text": "Kuma Manzo ya ce yanã kai kuka game da abin da mutãnensa suka aikata: Yã Ubangijĩna, lalle mutãnena sun bar wannan Alƙur'ãni, sun kuma ƙaurace masa, sunã dagewa a cikin jũya bayansu daga gare shi da barin yin tunãni a cikinsa da aiki da shi da isar da shi. Kuma a cikin ãyar akwai babban abin tsõratarwa ga wanda ya ƙaurace wa Alƙur'ãni, bai yi aiki da shi ba.",
+   "backSentences": [
+    "And the Messenger said, complaining of what his people had done: My Lord, indeed my people have left this Quran, and shunned it, persisting in turning away from it and in leaving reflection upon it, acting by it and conveying it.",
+    "And in the ayah is a great warning for whoever shunned the Quran and did not act by it."
+   ],
+   "backTranslation": "And the Messenger said, complaining of what his people had done: My Lord, indeed my people have left this Quran, and shunned it, persisting in turning away from it and in leaving reflection upon it, acting by it and conveying it. And in the ayah is a great warning for whoever shunned the Quran and did not act by it.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:31",
+   "ar": "وكما جعلنا لك - أيها الرسول - أعداء من مجرمي قومك، جعلنا لكل نبيٍّ من الأنبياء عدوًا من مجرمي قومه، فاصبر كما صبروا. وكفى بربك هاديًا ومرشدًا ومعينًا يعينك على أعدائك. وفي هذا تسلية لنبيه محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Kuma kamar yadda Muka sanya maka – yã kai Manzo – maƙiya daga mãsu laifi na mutãnenka, Muka sanya wa kõwane Annabi daga Annabãwa maƙiyi daga mãsu laifi na mutãnensa, sai ka yi haƙuri kamar yadda suka yi haƙuri.",
+    "Kuma Ubangijinka Ya isa Mai shiryarwa, kuma Mai nũna hanya, kuma Mai taimako, Yanã taimakon ka a kan maƙiyanka.",
+    "Kuma a cikin wannan akwai ƙarfafa zũciya ga Annabinsa Muhammadu ﷺ."
+   ],
+   "text": "Kuma kamar yadda Muka sanya maka – yã kai Manzo – maƙiya daga mãsu laifi na mutãnenka, Muka sanya wa kõwane Annabi daga Annabãwa maƙiyi daga mãsu laifi na mutãnensa, sai ka yi haƙuri kamar yadda suka yi haƙuri. Kuma Ubangijinka Ya isa Mai shiryarwa, kuma Mai nũna hanya, kuma Mai taimako, Yanã taimakon ka a kan maƙiyanka. Kuma a cikin wannan akwai ƙarfafa zũciya ga Annabinsa Muhammadu ﷺ.",
+   "backSentences": [
+    "And just as We made for you – O Messenger – enemies from among the criminals of your people, We made for every prophet among the prophets an enemy from among the criminals of his people, so be patient as they were patient.",
+    "And your Lord is sufficient as a Guide, and One Who shows the way, and a Helper, helping you against your enemies.",
+    "And in this is a strengthening of the heart of His Prophet Muhammad ﷺ."
+   ],
+   "backTranslation": "And just as We made for you – O Messenger – enemies from among the criminals of your people, We made for every prophet among the prophets an enemy from among the criminals of his people, so be patient as they were patient. And your Lord is sufficient as a Guide, and One Who shows the way, and a Helper, helping you against your enemies. And in this is a strengthening of the heart of His Prophet Muhammad ﷺ.",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:32",
+   "ar": "وقال الذين كفروا: هلا أنزل القرآن على محمد جملة واحدة كالتوراة والإنجيل والزبور! قال الله سبحانه وتعالى: كذلك أنزلناه مفرقًا؛ لنقوِّي به قلبك وتزداد به طمأنينة، فتعيه وتحمله، وبيَّنَّاه في تثبت ومُهْلَة.",
+   "sentences": [
+    "Kuma waɗanda suka kãfirta suka ce: Don me ba a saukar da Alƙur'ãni a kan Muhammadu jimla guda ba, kamar Attaura da Injĩla da Zabũra.",
+    "Allah – Mai tsarki, Maɗaukaki – Ya ce: Kamar haka Muka saukar da shi a rarrabe;",
+    "dõmin Mu ƙarfafa zũciyarka da shi, kuma ka ƙãra natsuwa da shi, sai ka fahimce shi kuma ka ɗauke shi, kuma Mun bayyana shi a cikin natsuwa da jinkiri."
+   ],
+   "text": "Kuma waɗanda suka kãfirta suka ce: Don me ba a saukar da Alƙur'ãni a kan Muhammadu jimla guda ba, kamar Attaura da Injĩla da Zabũra. Allah – Mai tsarki, Maɗaukaki – Ya ce: Kamar haka Muka saukar da shi a rarrabe; dõmin Mu ƙarfafa zũciyarka da shi, kuma ka ƙãra natsuwa da shi, sai ka fahimce shi kuma ka ɗauke shi, kuma Mun bayyana shi a cikin natsuwa da jinkiri.",
+   "backSentences": [
+    "And those who disbelieved said: Why was the Quran not sent down upon Muhammad all at once, like the Torah, the Gospel and the Psalms.",
+    "Allah – Glorified, Exalted – said: Thus We sent it down in parts;",
+    "so that We strengthen your heart with it, and your tranquillity increases through it, so that you understand it and carry it, and We made it clear in steadiness and gradual pace."
+   ],
+   "backTranslation": "And those who disbelieved said: Why was the Quran not sent down upon Muhammad all at once, like the Torah, the Gospel and the Psalms. Allah – Glorified, Exalted – said: Thus We sent it down in parts; so that We strengthen your heart with it, and your tranquillity increases through it, so that you understand it and carry it, and We made it clear in steadiness and gradual pace.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:33",
+   "ar": "ولا يأتيك - أيها الرسول - المشركون بحجة أو شبهة إلا جئناك بالجواب الحق وبأحسن بيان له.",
+   "sentences": [
+    "Kuma mushirikai bã zã su zo maka da wata hujja kõ wani misãli na shakka ba – yã kai Manzo – fãce Mun zo maka da amsa ta gaskiya da mafi kyaun bayãni gare ta."
+   ],
+   "text": "Kuma mushirikai bã zã su zo maka da wata hujja kõ wani misãli na shakka ba – yã kai Manzo – fãce Mun zo maka da amsa ta gaskiya da mafi kyaun bayãni gare ta.",
+   "backSentences": [
+    "And the polytheists will not come to you – O Messenger – with any argument or doubtful example except that We come to you with the true answer and the best explanation of it."
+   ],
+   "backTranslation": "And the polytheists will not come to you – O Messenger – with any argument or doubtful example except that We come to you with the true answer and the best explanation of it.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:34",
+   "ar": "أولئك الكفار هم الذين يُسحبون على وجوههم إلى جهنم، وأولئك هم شر الناس منزلة، وأبعدهم طريقًا عن الحق.",
+   "sentences": [
+    "Waɗannan kãfirai sũ ne waɗanda ake jan su a kan fuskõkinsu zuwa Jahannama, kuma waɗannan sũ ne mafi sharrin mutãne a matsayi, kuma mafi nĩsan hanya daga gaskiya."
+   ],
+   "text": "Waɗannan kãfirai sũ ne waɗanda ake jan su a kan fuskõkinsu zuwa Jahannama, kuma waɗannan sũ ne mafi sharrin mutãne a matsayi, kuma mafi nĩsan hanya daga gaskiya.",
+   "backSentences": [
+    "These disbelievers are those who are dragged on their faces into Hell, and these are the worst of people in position, and the furthest in way from the truth."
+   ],
+   "backTranslation": "These disbelievers are those who are dragged on their faces into Hell, and these are the worst of people in position, and the furthest in way from the truth.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:35",
+   "ar": "ولقد آتينا موسى التوراة، وجعلنا معه أخاه هارون معينًا له، فقلنا لهما: اذهبا إلى فرعون وقومه الذين كذَّبوا بدلائل ربوبيتنا وألوهيتنا، فذهبا إليهم، فدَعَواهم إلى الإيمان بالله وطاعته وعدم الإشراك به، فكذَّبوهما، فأهلكناهم إهلاكًا عظيمًا.",
+   "sentences": [
+    "Kuma lalle Mun bai wa Mũsã Attaura, kuma Muka sanya ɗan'uwansa Hãrũna tãre da shi mai taimakonsa, sai Muka ce musu: Ku tafi zuwa ga Fir'auna da mutãnensa waɗanda suka ƙaryata dalĩlan da suke nũna cẽwa Mũ ne Ubangiji kuma abin bautawa, sai suka tafi zuwa gare su, sai suka kira su zuwa ga yin ĩmãni da Allah da ɗã'arSa da barin shirka da Shi, sai suka ƙaryata su, sai Muka halaka su, halakãwa mai girma."
+   ],
+   "text": "Kuma lalle Mun bai wa Mũsã Attaura, kuma Muka sanya ɗan'uwansa Hãrũna tãre da shi mai taimakonsa, sai Muka ce musu: Ku tafi zuwa ga Fir'auna da mutãnensa waɗanda suka ƙaryata dalĩlan da suke nũna cẽwa Mũ ne Ubangiji kuma abin bautawa, sai suka tafi zuwa gare su, sai suka kira su zuwa ga yin ĩmãni da Allah da ɗã'arSa da barin shirka da Shi, sai suka ƙaryata su, sai Muka halaka su, halakãwa mai girma.",
+   "backSentences": [
+    "And indeed We gave Musa the Torah, and We appointed his brother Harun with him as his helper, and We said to them: Go to Pharaoh and his people who denied the proofs that show that We are the Lord and the One worthy of worship, so they went to them, and called them to believe in Allah, to obey Him, and to leave associating anything with Him, but they denied them, so We destroyed them, a great destruction."
+   ],
+   "backTranslation": "And indeed We gave Musa the Torah, and We appointed his brother Harun with him as his helper, and We said to them: Go to Pharaoh and his people who denied the proofs that show that We are the Lord and the One worthy of worship, so they went to them, and called them to believe in Allah, to obey Him, and to leave associating anything with Him, but they denied them, so We destroyed them, a great destruction.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:25:36",
+   "ar": "ولقد آتينا موسى التوراة، وجعلنا معه أخاه هارون معينًا له، فقلنا لهما: اذهبا إلى فرعون وقومه الذين كذَّبوا بدلائل ربوبيتنا وألوهيتنا، فذهبا إليهم، فدَعَواهم إلى الإيمان بالله وطاعته وعدم الإشراك به، فكذَّبوهما، فأهلكناهم إهلاكًا عظيمًا.",
+   "sentences": [
+    "Kuma lalle Mun bai wa Mũsã Attaura, kuma Muka sanya ɗan'uwansa Hãrũna tãre da shi mai taimakonsa, sai Muka ce musu: Ku tafi zuwa ga Fir'auna da mutãnensa waɗanda suka ƙaryata dalĩlan da suke nũna cẽwa Mũ ne Ubangiji kuma abin bautawa, sai suka tafi zuwa gare su, sai suka kira su zuwa ga yin ĩmãni da Allah da ɗã'arSa da barin shirka da Shi, sai suka ƙaryata su, sai Muka halaka su, halakãwa mai girma."
+   ],
+   "text": "Kuma lalle Mun bai wa Mũsã Attaura, kuma Muka sanya ɗan'uwansa Hãrũna tãre da shi mai taimakonsa, sai Muka ce musu: Ku tafi zuwa ga Fir'auna da mutãnensa waɗanda suka ƙaryata dalĩlan da suke nũna cẽwa Mũ ne Ubangiji kuma abin bautawa, sai suka tafi zuwa gare su, sai suka kira su zuwa ga yin ĩmãni da Allah da ɗã'arSa da barin shirka da Shi, sai suka ƙaryata su, sai Muka halaka su, halakãwa mai girma.",
+   "backSentences": [
+    "And indeed We gave Musa the Torah, and We appointed his brother Harun with him as his helper, and We said to them: Go to Pharaoh and his people who denied the proofs that show that We are the Lord and the One worthy of worship, so they went to them, and called them to believe in Allah, to obey Him, and to leave associating anything with Him, but they denied them, so We destroyed them, a great destruction."
+   ],
+   "backTranslation": "And indeed We gave Musa the Torah, and We appointed his brother Harun with him as his helper, and We said to them: Go to Pharaoh and his people who denied the proofs that show that We are the Lord and the One worthy of worship, so they went to them, and called them to believe in Allah, to obey Him, and to leave associating anything with Him, but they denied them, so We destroyed them, a great destruction.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:25:37",
    "ar": "وأغرقنا قوم نوح بالطوفان حين كذَّبوه. ومن كذب رسولا فقد كذب الرسل جميعًا. وجعلنا إغراقهم للناس عبرة، وجعلنا لهم ولمن سلك سبيلهم في التكذيب يوم القيامة عذابًا موجعًا.",
    "sentences": [
