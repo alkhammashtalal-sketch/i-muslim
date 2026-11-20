@@ -1,0 +1,829 @@
+/* «يومك»'s cards from the widget's pieces (add-on 0072-add220 §3; relay/w1/home-design/tools/build.py). Sizes in rem
+ * so the reader's text size grows them (16 px = 1rem at the default size); the boxes grow with their text, nothing is
+ * clipped. Every ink measured on its own ground as tools/audit2.py does (e2e/home-wcard-0072-add220.spec.ts: the text
+ * made transparent, the worst tenth of the ground under its ink): at least 4.88:1 for every small text of the cards in
+ * ar, en and ur at 100 % and 200 % (the heads #77581c, the badge #2f6b4a on #dcefe3, the sky's gold lines on their
+ * veil). The paper and the sky keep their colours at night and in a dark theme (the cards keep
+ * their paper, add-on 0072-add223 §2). Nothing moves but three stars' twinkle and the arrow's turn, none with reduced
+ * motion. */
+.wc {
+  --wc-paper: #f1e6cc;
+  --wc-ink: #2a1e14;
+  --wc-text: #2b2113;
+  --wc-head: #77581c;
+  --wc-muted: #5f5242;
+  --wc-lapis: #13306b;
+  --wc-name-ink: #1b3466;
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--wc-paper) url('/art/paper.png') center / 320px;
+  box-shadow:
+    0 1px 2px rgba(60, 40, 10, 0.18),
+    0 18px 34px -20px rgba(20, 28, 60, 0.55);
+  color: var(--wc-ink);
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+button.wc {
+  cursor: pointer;
+}
+/* the header of «يومك»'s frame keeps the compact card's class (yourday/Card.tsx): none of its box here */
+.wc.yd-kc,
+.v2-home .wc.yd-kc {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  align-items: normal;
+  border: 0;
+  border-radius: 28px;
+}
+.wc.yd-kc.is-top,
+.v2-home .wc.yd-kc.is-top {
+  border-radius: 28px 28px 0 0;
+  box-shadow: 0 1px 2px rgba(60, 40, 10, 0.18);
+}
+/* The inset frame: 1 px, #a77f33 at 0.6, inset 6. */
+.wc::after {
+  content: '';
+  position: absolute;
+  z-index: 5;
+  inset: 6px;
+  border: 1px solid rgba(167, 127, 51, 0.6);
+  border-radius: 22px;
+  pointer-events: none;
+}
+.wc:focus-visible,
+.wc-pill:focus-visible,
+.wc-fold:focus-visible,
+.wc-link:focus-visible {
+  outline: 2px solid var(--focus, #1e3a6b);
+  outline-offset: 3px;
+}
+/* Open: the top (the card's toggle) and the body under it are one card, the frame running from one into the other. */
+.wc.is-top {
+  border-radius: 28px 28px 0 0;
+  box-shadow: 0 1px 2px rgba(60, 40, 10, 0.18);
+}
+.wc.is-top::after,
+.v2-home .wc.yd-kc.is-top::after {
+  inset: 6px 6px 0;
+  border-bottom: 0;
+  border-radius: 22px 22px 0 0;
+}
+.wc-bottom {
+  margin-top: -10px;
+  border-radius: 0 0 28px 28px;
+}
+.wc-bottom::after {
+  inset: 0 6px 6px;
+  border-top: 0;
+  border-radius: 0 0 22px 22px;
+}
+
+/* ── The sky ── */
+.wc-sky {
+  --s: 0.94;
+  position: relative;
+  isolation: isolate;
+  display: block;
+  overflow: hidden;
+  background: #1a2e55 url('/art/sky-lapis.png') center / cover no-repeat;
+  text-align: center;
+}
+.wc-stars,
+.wc-light {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.wc-sky > :where(:not(.wc-stars):not(.wc-light)) {
+  position: relative;
+}
+@keyframes wc-twinkle {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.86);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+.wc-tw {
+  animation: wc-twinkle 4.6s ease-in-out infinite;
+}
+.wc-gold {
+  display: block;
+  height: 3px;
+  background: linear-gradient(90deg, #a77f33, #f0d58f 50%, #a77f33);
+}
+.wc-skytitle {
+  display: block;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.35;
+  color: #f3ead6;
+}
+.wc-skyline {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #e2c27c;
+}
+/* The veil behind a small line on the sky (add-on 0072-add220 §4's veil, at a line's size): a soft darker sky, so the
+ * gold keeps 4.5:1 where the time's light and the shamsa's halo brighten the lapis. */
+.wc-skyline.is-veiled,
+.wc-namesky .wc-skyline,
+.wc-qudsicard .wc-skyline,
+.wc-prayer-top .wc-skyline {
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 999px;
+  background: rgba(12, 24, 62, 0.42);
+  box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.42);
+}
+.wc-namesky .wc-skyline {
+  margin-inline: auto;
+}
+/* The later-page header (sky 66 × s at the widget's scale, 80 px on the board): the title and its line centred, the
+ * stars kept off their middle 60 %. */
+.wc-linesky {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: calc(66px * var(--s) + 18px);
+  padding: 10px 64px;
+}
+
+/* ── The paper's pieces ── */
+.wc-pad {
+  display: block;
+  padding: 14px 24px 14px;
+}
+.wc-headrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 12px;
+}
+.wc-h {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--wc-head);
+}
+.wc-meta {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--wc-muted);
+}
+.wc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.wc-row > .wc-headrow {
+  flex: 1;
+  min-width: 0;
+  justify-content: flex-start;
+}
+.wc-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 8px;
+}
+.wc-grade {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.wc-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 11px;
+  border-radius: 999px;
+  background: #dcefe3;
+  border: 1px solid #a9d4b8;
+  color: #2f6b4a;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.wc-open {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(167, 127, 51, 0.55);
+  background: rgba(255, 255, 255, 0.35);
+  color: var(--wc-head);
+}
+.wc-open.is-sky {
+  border-color: rgba(226, 194, 124, 0.6);
+  background: rgba(10, 22, 64, 0.25);
+  color: #e2c27c;
+}
+.wc-open svg {
+  transition: transform 0.15s ease-out;
+}
+/* Text from the sources: Amiri, right to left in every interface. */
+.wc-ar {
+  display: block;
+  margin: 10px 0 0;
+  font-family: var(--font-text);
+  font-size: 1.3125rem;
+  line-height: 1.95;
+  color: var(--wc-text);
+}
+.wc-ar.is-center {
+  text-align: center;
+}
+.wc-ar.is-folded {
+  font-size: 1.25rem;
+  line-height: 1.75;
+}
+.wc-plain {
+  display: block;
+  margin: 6px 0 0;
+  font-size: 1rem;
+  line-height: 1.95;
+  color: var(--wc-ink);
+}
+.wc-tr {
+  display: block;
+  margin: 10px 0 0;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--wc-ink);
+}
+.wc-src {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--wc-muted);
+}
+.wc-note {
+  display: block;
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--wc-muted);
+}
+.wc-rule {
+  display: block;
+  height: 1px;
+  margin: 14px 0 12px;
+  background: linear-gradient(90deg, transparent, #c9a04e 20%, #c9a04e 80%, transparent);
+}
+.wc-link {
+  color: var(--wc-head);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.wc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+}
+.wc-actions-end {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-inline-start: auto;
+}
+.wc-pill {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 160, 78, 0.9);
+  background: transparent;
+  color: var(--wc-lapis);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+}
+.wc-pill.is-filled {
+  background: var(--wc-lapis);
+  color: #f3ead6;
+}
+/* «التالي»'s chevron points to the reading's end: left in Arabic, right otherwise (WCard.tsx ChevronNext). */
+.wc-flip.is-ltr {
+  transform: scaleX(-1);
+}
+.wc-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.wc-dots > span {
+  width: 6px;
+  height: 6px;
+  border-radius: 6px;
+  background: rgba(107, 90, 69, 0.4);
+}
+.wc-dots > span.is-cur {
+  width: 14px;
+  background: var(--wc-head);
+}
+.wc-fold {
+  appearance: none;
+  display: inline-flex;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* ── «اسم الله لليوم» (the large widget's first page) ── */
+.wc-namesky {
+  padding: calc(4px * var(--s)) 0 calc(14px * var(--s) + 8px);
+}
+.wc-shamsa {
+  position: relative;
+  display: block;
+  width: calc(146px * var(--s));
+  height: calc(146px * var(--s));
+  margin: 0 auto;
+}
+/* The picture whole, melting into the sky by the widget's own radial mask (ShamsaName.fade). */
+.wc-shamsa-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image: radial-gradient(closest-side, #000 0, #000 68%, rgba(0, 0, 0, 0.8) 78%, rgba(0, 0, 0, 0.45) 88%, rgba(0, 0, 0, 0.15) 95%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 0, #000 68%, rgba(0, 0, 0, 0.8) 78%, rgba(0, 0, 0, 0.45) 88%, rgba(0, 0, 0, 0.15) 95%, transparent 100%);
+  user-select: none;
+  -webkit-user-select: none;
+}
+/* NameInDisc: the disc is 300/660 of the picture; the name in a square of 0.84 of it, shrunk to fit, never cut. */
+.wc-disc {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(146px * var(--s) * 300 / 660 * 0.84);
+  height: calc(146px * var(--s) * 300 / 660 * 0.84);
+  transform: translate(-50%, -50%);
+}
+.wc-name {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--wc-name-ink);
+  white-space: nowrap;
+  overflow-wrap: normal;
+  text-align: center;
+}
+.wc-namesky .wc-skyline {
+  margin-top: 1px;
+  padding: 0 16px;
+  font-size: 0.84375rem;
+}
+.wc-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 22px 14px;
+}
+.wc-name-row .wc-headrow {
+  justify-content: flex-start;
+}
+.wc-namesky.is-open {
+  padding-inline: 60px;
+}
+.wc-skyfold {
+  position: absolute;
+  z-index: 6;
+  top: 14px;
+  inset-inline-end: 14px;
+}
+.wc-page {
+  display: block;
+  padding: 14px 24px 18px;
+  text-align: center;
+}
+.wc-page .wc-plain,
+.wc-page .wc-tr {
+  text-align: start;
+}
+
+/* ── «الحديث القدسي لليوم» ── */
+.wc-narr {
+  display: block;
+  font-family: var(--font-text);
+  font-size: 1.25rem;
+  line-height: 1.7;
+  color: var(--wc-text);
+  text-align: center;
+}
+.wc-narr-head {
+  display: block;
+  font-size: 0.84375rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--wc-head);
+  text-align: center;
+}
+
+/* ── the text cards (آية اليوم، حديث اليوم، من أقوال السلف) ── */
+.wc-text,
+.v2-home .wc.yd-kc.wc-text {
+  padding: 22px 26px 14px;
+}
+.wc-text.is-top,
+.v2-home .wc.yd-kc.wc-text.is-top {
+  padding-bottom: 6px;
+}
+.wc-text.is-top .wc-row {
+  align-items: flex-start;
+}
+.wc-bottom.wc-text {
+  padding-top: 0;
+  padding-bottom: 18px;
+}
+.wc-topic {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-text);
+  font-size: 1.4375rem;
+  line-height: 1.5;
+  color: var(--wc-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wc-tw {
+    animation: none;
+  }
+  .wc-open svg {
+    transition: none;
+  }
+}
+
+/* ── The four circles (ShamsaRing.tsx; board «الرئيسية الجديدة», build.py `tile`): a lapis disc of 76 px with the
+ *    widget's rays and rings in gold, the parchment disc at 0.6 of it, the icon in lapis. The grid of «يومك» drawn on the
+ *    page's paper, as the board, its labels in the text ink. ── */
+.wc-ring {
+  position: relative;
+  flex: none;
+  display: block;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #1a2e55 url('/art/sky-lapis.png') center / 240px;
+  box-shadow: 0 10px 16px -10px rgba(14, 27, 54, 0.7);
+}
+.wc-ring-art {
+  position: absolute;
+  inset: 0;
+}
+.wc-ring-disc {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  border-radius: 50%;
+  background: #f1e6cc url('/art/paper.png') center / 320px;
+  color: #1b3466;
+}
+.wc-ring-disc svg {
+  width: 24px;
+  height: 24px;
+  color: #1b3466;
+  stroke: currentColor;
+}
+.wc-ring-disc .sc-allah {
+  color: #1b3466;
+}
+.wc-allah {
+  margin-top: -3px;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 1;
+  color: #1b3466;
+}
+.sc-shortcuts.yd-kgrid.is-ringed {
+  padding: 4px 8px 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+.sc-shortcuts.is-ringed .sc-tile {
+  min-height: 0;
+  gap: 8px;
+  padding: 2px 0 6px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  box-shadow: none;
+}
+.sc-shortcuts.is-ringed .sc-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* ── «مسار البداية» (board: lapis 168 px, its text at the reading's start, the shamsa 140 px with «١٠» at its end) ── */
+.wc-starter {
+  grid-column: 1 / -1;
+}
+.wc-startersky {
+  min-height: 168px;
+  text-align: start;
+}
+.wc-starter-in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  min-height: 168px;
+  padding: 14px 28px 14px 18px;
+}
+[dir='ltr'] .wc-starter-in {
+  padding: 14px 18px 14px 28px;
+}
+.wc-starter-tx {
+  flex: 1 1 10rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.wc-starter-title {
+  max-width: 100%;
+  margin-top: 4px;
+  /* a word longer than the line (Tamil, Malayalam at the largest size) breaks inside itself, never past the card */
+  overflow-wrap: anywhere;
+  font-size: min(1.75rem, 42px);
+  line-height: 1.3;
+}
+.wc-starter-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  margin-top: 10px;
+  padding: 4px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(226, 194, 124, 0.8);
+  color: #f3ead6;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.wc-starter-shamsa {
+  position: relative;
+  flex: none;
+  width: min(140px, 34vw);
+  aspect-ratio: 1;
+  margin-inline-start: auto;
+}
+.wc-starter-shamsa img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image: radial-gradient(closest-side, #000 0, #000 68%, rgba(0, 0, 0, 0.8) 78%, rgba(0, 0, 0, 0.45) 88%, rgba(0, 0, 0, 0.15) 95%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 0, #000 68%, rgba(0, 0, 0, 0.8) 78%, rgba(0, 0, 0, 0.45) 88%, rgba(0, 0, 0, 0.15) 95%, transparent 100%);
+}
+.wc-starter-shamsa > span {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1;
+  color: #1b3466;
+}
+
+/* ── The prayer card (PrayerCard.tsx; board: lapis 150 px, the five prayers on the paper) ── */
+.wc-prayersky {
+  text-align: start;
+}
+.wc-prayer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 16px;
+  min-height: 150px;
+  padding: 14px 30px;
+}
+.wc-prayer-now,
+.wc-prayer-left {
+  display: flex;
+  flex-direction: column;
+}
+.wc-prayer-left {
+  align-items: flex-end;
+  text-align: end;
+}
+.wc-prayer-name {
+  /* the display sizes grow with the reader's text up to 150 % (as the app's other display numbers) */
+  font-size: min(2.625rem, 63px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #f3ead6;
+}
+.wc-prayer-at {
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: #dfe6f5;
+}
+.wc-prayer-count {
+  font-size: min(2.75rem, 66px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.5px;
+  color: #f1d391;
+  font-variant-numeric: tabular-nums;
+}
+.wc-prayer-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 14px 16px 16px;
+  text-align: center;
+}
+.wc-prayer-col,
+.wc-prayer-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 0;
+  /* never narrower than its longest word: the row wraps instead («அதிகாலை 4:54» at the largest size) */
+  min-width: min-content;
+  padding: 6px 0;
+}
+.wc-prayer-chip {
+  flex: 1.75 1 0;
+  min-width: max(6rem, min-content);
+  padding: 6px 4px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #ecd08e, #c9a04e);
+  box-shadow: 0 8px 14px -10px rgba(120, 90, 40, 0.9);
+  color: #3b2c17;
+}
+.wc-col-name {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #5f5242;
+}
+.wc-col-at {
+  margin-top: 1px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #1b3466;
+}
+.wc-chip-name {
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.wc-chip-sunan {
+  margin-top: 1px;
+  font-size: 0.71875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+a.wc {
+  color: var(--wc-ink);
+}
+
+/* The head of «يومك» over the circles: «رتّب» wraps under the title before it runs past the page (Tamil, Malayalam). */
+.sc-shortcuts.is-ringed .sc-head {
+  flex-wrap: wrap;
+}
+.sc-shortcuts.is-ringed .sc-arrange {
+  max-width: 100%;
+  margin-inline-end: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+/* «استمع» and its meaning's pill under the open ayah: they wrap, their words too, inside the card. */
+.wc-ayahcard .wc-actions-end {
+  min-width: 0;
+  max-width: 100%;
+}
+.wc-ayahcard .dc-listen,
+.wc-ayahcard .hear-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  max-width: 100%;
+  min-width: 0;
+}
+.wc-ayahcard .hear-row button,
+.wc-ayahcard .hear-label {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* ── Under the looks (add-on 0072-add220 §4, add-on 0072-add226 §1; the root's data-look from the sky, SkyFull.tsx) ──
+ * The dates sit in the sky under «السماء» and «السماء المرسومة»: the blue date card and its weekday line are not
+ * repeated under it. Under «الأصلي» and the instrument looks the card stays as it is. */
+:root[data-look='sky'] .day-date,
+:root[data-look='drawn'] .day-date,
+:root[data-look='sky'] .dd-under,
+:root[data-look='drawn'] .dd-under {
+  display: none;
+}
+/* At night the page turns night under the sky (the sky's own sheet); the cards keep their paper, and the few words of
+ * «يومك» on the page itself turn light: the circles' labels, «كل الاختصارات» and «أضف كرتًا». */
+:root[data-look-night] .sc-shortcuts.is-ringed .sc-label {
+  color: #e9dfc8;
+}
+:root[data-look-night] .yd-alltiles,
+:root[data-look-night] .yd-add {
+  color: #e2c27c;
+  border-color: rgba(226, 194, 124, 0.7);
+}
+/* the quiet card of a network card while offline, on the cards' paper */
+.wc.wc-quiet {
+  cursor: default;
+}
+/* The sky's own sheet styles these two (sky-full.css, in its lazy chunk); under «الأصلي» it is not loaded, so the
+ * quiet card and the skeleton keep a form of their own here (not importing that sheet: it reorders the night page's). */
+.wc-quiet .sf-offnote {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 22px;
+  color: #77581c;
+}
+.wc-quiet .sf-offnote-title {
+  margin: 0;
+  font-weight: 700;
+}
+.wc-quiet .sf-offnote-line {
+  margin: 2px 0 0;
+  color: #2b2113;
+  line-height: 1.6;
+}
+.yd-frame > .sf-skel-card {
+  display: block;
+  min-height: 120px;
+  border-radius: 28px;
+  background: #f1e6cc;
+  box-shadow: inset 0 0 0 1px rgba(167, 127, 51, 0.45);
+}

@@ -8,7 +8,8 @@ import { SKY_TEXT } from '../src/v2/home/sky/strings'
 // the sky behind it (relay/w1/home-design/tools/audit2.py's measure: the text made transparent, the background's 90th
 // percentile of luminance under each line for the white ink, its 10th for the dark ink; 4.5:1 small, 3:1 large), the
 // buttons at least 44 × 44, no clipped line, a still frame with reduced motion, the glass stopped off screen.
-//   vite dev, then: BASE_URL=http://127.0.0.1:<port> [SKY_SHOTS=<dir>] npx playwright test e2e/home-sky-0072-add220.spec.ts --project mobile
+//   vite dev, or the native build (npm run build:native, then vite preview: its CSP is kept, bypassCSP false), then:
+//   BASE_URL=http://127.0.0.1:<port> [SKY_SHOTS=<dir>] npx playwright test e2e/home-sky-0072-add220.spec.ts --project mobile
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: false })
 test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
 
@@ -87,7 +88,14 @@ async function contrast(page: Page) {
       return { t: (e.textContent ?? '').trim().slice(0, 30), x: r.left, y: r.top, w: r.width, h: r.height, fs: parseFloat(cs.fontSize), fw: Number(cs.fontWeight), color: cs.color, own: e.matches('.sf-pill, .sf-offline') }
     }),
   )
-  await page.addStyleTag({ content: '.sf-date, .sf-date * { color: transparent !important; text-shadow: none !important; } .sf-date svg { visibility: hidden }' })
+  // the text made transparent by a constructed style sheet (CSSOM): the native build's CSP (style-src 'self', no
+  // 'unsafe-inline') refuses the <style> element page.addStyleTag writes, and it is never loosened for a test; a sheet
+  // made in script is no inline style, so the same measure runs on the web and the native build
+  await page.evaluate((css) => {
+    const sheet = new CSSStyleSheet()
+    sheet.replaceSync(css)
+    document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet]
+  }, '.sf-date, .sf-date * { color: transparent !important; text-shadow: none !important; } .sf-date svg { visibility: hidden }')
   await page.waitForTimeout(150)
   const png = (await page.screenshot({ animations: 'disabled', scale: 'css' })).toString('base64')
   const rows = await page.evaluate(
@@ -308,7 +316,8 @@ test('«مظهر يومك»: six looks, «الشكل السابق» with «ار�
 
 test('loading: the skeleton while the sky’s files come', async ({ page }) => {
   await setup(page, { at: AT.day, wx: WX.clear })
-  await page.route('**/v2/home/sky/full/SkyFull.tsx*', async (r) => {
+  // the sky's own module held back: vite dev's source file, or the build's chunk (assets/SkyFull-<hash>.js)
+  await page.route(/\/(?:v2\/home\/sky\/full\/SkyFull\.tsx|assets\/SkyFull-[\w-]+\.js)(?:\?|$)/, async (r) => {
     await new Promise((ok) => setTimeout(ok, 1500))
     return r.continue()
   })

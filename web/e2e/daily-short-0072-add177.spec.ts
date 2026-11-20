@@ -3,13 +3,16 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { HOME } from '../src/v2/home/strings'
 import { HOME_CARDS } from '../src/v2/home/yourday/strings'
+import { LAYOUT_VERSION } from '../src/v2/home/yourday/model'
 import { namesRoute } from './names-stub'
 
 // Add-on 0072-add177 §0 (Talal, 15 November 20:44): every card of «يومك» compact, for new and existing readers. A card
-// that opens in place is one line, its title and a glimpse (the first words of the ayah or hadith in Arabic, with «…»;
-// the name itself), and that line is the card's header: a button with aria-expanded and «مطوي / موسّع» said in the
-// reader's language; a tap opens the card under it and a second folds it, the focus staying on the header; Enter and
-// Space too; 180 ms, none with reduced motion. «وسّع الكل / اختصر الكل» kept. On a preview (never a deployed link):
+// that opens in place is folded, and its folded card is the card's header: a button with aria-expanded, its state said
+// by the screen reader; a tap opens the card under it and a second folds it, the focus staying on the header; Enter and
+// Space too; 180 ms, none with reduced motion. «وسّع الكل / اختصر الكل» kept. Since add-on 0072-add220 §3 (decision
+// 260(ج)) the folded card is the widget's paper card: its title, then the whole ayah or nothing (never cut), the
+// hadith's matn as one whole sentence (outside Arabic the first words of HadeethEnc's translation). On a preview
+// (never a deployed link):
 //   npx vite preview --port 5232 && BASE_URL=http://localhost:5232 npx playwright test e2e/daily-short-0072-add177.spec.ts --project=mobile
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
@@ -67,62 +70,67 @@ async function setup(page: Page, o: { layout?: unknown; reduce?: boolean } = {})
 async function open(page: Page, lang: string) {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto(`/?lang=${lang}&theme=light`)
-  await expect(page.locator('.day-date')).toBeVisible({ timeout: 15000 })
-  await expect(page.locator('[data-card="ayah"] .yd-kc')).toBeVisible()
-  await expect(page.locator('[data-card="hadith"] .yd-kc')).toBeVisible()
+  // the home drawn (under «السماء», the default look, the date is the sky's: add-on 0072-add220 §4)
+  await expect(page.locator('.v2-home')).toBeVisible({ timeout: 15000 })
+  await expect(page.locator('[data-card="ayah"] > [data-yd-head]')).toBeVisible({ timeout: 15000 })
+  await expect(page.locator('[data-card="hadith"] > [data-yd-head]')).toBeVisible()
   await page.clock.runFor(500)
 }
 
-const head = (page: Page, id: string) => page.locator(`.yd-frame[data-card="${id}"] > .yd-kc`)
+const head = (page: Page, id: string) => page.locator(`.yd-frame[data-card="${id}"] > [data-yd-head]`)
+const norm = (t: string) => t.replace(/\s+/g, ' ').trim()
 const stored = (page: Page) => page.evaluate((k) => localStorage.getItem(k), KEY)
 
 for (const lang of ['ar', 'en'] as const) {
   const H = HOME_CARDS[lang]
   test.describe(`${lang}`, () => {
-    test('a new reader: every card folded, one line each, nothing stored', async ({ page }) => {
+    test('a new reader: every card folded, nothing stored', async ({ page }) => {
       await setup(page)
       await open(page, lang)
       // the sections of «يومك» under the date card, each folded; no card body drawn
       await expect(page.locator('.yd-body')).toHaveCount(0)
-      await expect(page.locator('.dc-ayah-card, .dc-hadith-card, .nc')).toHaveCount(0)
+      await expect(page.locator('.dc-ayah-card, .dc-hadith-card, .nc, .wc-bottom')).toHaveCount(0)
       await expect(page.locator('.yd-kgrid')).toBeVisible()
       for (const id of ['ayah', 'hadith']) {
         const b = head(page, id)
         await expect(b, id).toBeVisible()
         await expect(b).toHaveAttribute('aria-expanded', 'false')
-        // one line: the title and the glimpse side by side, the header 56 px and no taller than a line of text allows
+        await expect(b).toHaveAttribute('data-state', 'folded')
+        // the widget's folded paper card (add-on 0072-add220 §3): its title on top, 44 px at least, inside the screen
+        await expect(b).toHaveClass(/\bwc\b/)
         const box = (await b.boundingBox())!
         expect(box.height, id).toBeGreaterThanOrEqual(44)
-        expect(box.height, id).toBeLessThan(80)
-        const t = (await b.locator('.yd-k1').boundingBox())!
-        const g = (await b.locator('.yd-k2').boundingBox())!
-        expect(Math.abs(t.y + t.height / 2 - (g.y + g.height / 2)), id).toBeLessThan(14)
+        expect(box.x + box.width, id).toBeLessThanOrEqual(390)
+        const t = (await b.locator('.wc-headrow .wc-h').boundingBox())!
+        expect(t.y, id).toBeLessThan(box.y + 60)
       }
       expect(await stored(page)).toBeNull()
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390)
     })
 
-    test('the glimpse: the ayah’s and the hadith’s first whole words in Arabic with «…»; the name itself', async ({ page }) => {
+    test('folded: the whole ayah or nothing, never cut; the hadith’s matn whole (outside Arabic its translation’s first words)', async ({ page }) => {
       await setup(page)
       await open(page, lang)
-      const ayah = head(page, 'ayah').locator('.yd-k2')
-      await expect(ayah).toHaveAttribute('lang', 'ar')
-      // the ayah's words are not read by the machine voice (CLAUDE.md §11): hidden from screen readers, its reference said
-      await expect(ayah).toHaveAttribute('aria-hidden', 'true')
-      const at = (await ayah.textContent())!
-      const text = String(q.text)
-      expect(at.endsWith('…') || at === text).toBe(true)
-      const a = at.replace(/…$/, '')
-      expect(text.startsWith(a)).toBe(true)
-      if (at.endsWith('…')) expect(text[a.length]).toMatch(/\s/)
+      const ayah = head(page, 'ayah').getByTestId('wc-ayah-text')
+      const text = norm(String(q.text))
+      if (await ayah.count()) {
+        await expect(ayah).toHaveAttribute('lang', 'ar')
+        // the ayah's words are not read by the machine voice (CLAUDE.md §11): hidden from screen readers, its reference said
+        await expect(ayah).toHaveAttribute('aria-hidden', 'true')
+        // the whole ayah, letter for letter, in its ornate brackets: never a part of it (add-on 0072-add220 §3)
+        expect(norm((await ayah.textContent())!)).toBe(`﴿${text}﴾`)
+      }
       // the hadith: outside Arabic the first words of HadeethEnc's translation (the lead's decision), else the Arabic
-      const hd = (await head(page, 'hadith').locator('.yd-k2').textContent())!
-      const body = lang === 'ar' ? String(h.hadeeth) : EN_TEXT
-      const hb = hd.replace(/…$/, '')
-      expect(body.startsWith(hb)).toBe(true)
-      await expect(head(page, 'hadith').locator('.yd-k2')).toHaveAttribute('lang', lang)
-      await expect(head(page, 'ayah').locator('.yd-k1')).toHaveText(HOME[lang].ayahDayTitle)
-      await expect(head(page, 'hadith').locator('.yd-k1')).toHaveText(HOME[lang].hadithDayTitle)
+      // matn as one whole sentence, a piece of the stored text letter for letter
+      const hd = head(page, 'hadith').getByTestId('wc-hadith-text')
+      const got = norm((await hd.textContent())!)
+      if (lang === 'ar') {
+        expect(norm(String(h.hadeeth))).toContain(got)
+        expect(got).not.toMatch(/…$/)
+      } else expect(EN_TEXT.startsWith(got.replace(/…$/, ''))).toBe(true)
+      await expect(hd).toHaveAttribute('lang', lang)
+      await expect(head(page, 'ayah').locator('.wc-headrow .wc-h')).toHaveText(HOME[lang].ayahDayTitle)
+      await expect(head(page, 'hadith').locator('.wc-headrow .wc-h')).toHaveText(HOME[lang].hadithDayTitle)
     })
 
     test('a tap opens the card under its line and a second folds it; the focus stays on the header', async ({ page }) => {
@@ -131,7 +139,7 @@ for (const lang of ['ar', 'en'] as const) {
       const b = head(page, 'ayah')
       await b.click()
       const body = page.locator('.yd-frame[data-card="ayah"] .yd-body')
-      await expect(body.locator('.dc-ayah-card')).toBeVisible()
+      await expect(body.getByTestId('wc-ayah-body')).toBeVisible()
       await expect(b).toHaveAttribute('aria-expanded', 'true')
       // aria-controls names the card's body
       expect(await body.getAttribute('id')).toBe(await b.getAttribute('aria-controls'))
@@ -152,7 +160,7 @@ for (const lang of ['ar', 'en'] as const) {
       const b = head(page, 'hadith')
       await b.focus()
       await page.keyboard.press('Enter')
-      await expect(page.locator('.yd-frame[data-card="hadith"] .yd-body .dc-hadith-card')).toBeVisible()
+      await expect(page.locator('.yd-frame[data-card="hadith"] .yd-body [data-testid="wc-hadith-body"]')).toBeVisible()
       await expect(b).toHaveAttribute('aria-expanded', 'true')
       await expect(b).toBeFocused()
       await page.keyboard.press('Space')
@@ -181,9 +189,9 @@ for (const lang of ['ar', 'en'] as const) {
       await open(page, lang)
       await head(page, 'hadith').click()
       const body = page.locator('.yd-frame[data-card="hadith"] .yd-body')
-      await expect(body.locator('.dc-hadith-card')).toBeVisible()
+      await expect(body.getByTestId('wc-hadith-body')).toBeVisible()
       expect(await body.evaluate((e) => getComputedStyle(e).animationName)).toBe('none')
-      expect(await head(page, 'hadith').locator('.yd-turn svg').evaluate((e) => getComputedStyle(e).transitionDuration)).toBe('0s')
+      expect(await head(page, 'hadith').locator('.wc-open svg').evaluate((e) => getComputedStyle(e).transitionDuration)).toBe('0s')
     })
 
     test('an existing reader whose cards were expanded: folded too, the order and the hidden cards kept', async ({ page }) => {
@@ -208,7 +216,8 @@ for (const lang of ['ar', 'en'] as const) {
       await page.locator('dialog[open] .sheet-head .icon-btn').click()
       await expect(page.locator('.dc-ayah-card')).toBeVisible()
       await expect(page.locator('[data-card="ayah"] .yd-kc')).toHaveCount(0)
-      expect(JSON.parse((await stored(page))!).v).toBe(2)
+      // the layout's current version (model.ts LAYOUT_VERSION: 3 since the qudsi card's place, add-on 0072-add220 §2)
+      expect(JSON.parse((await stored(page))!).v).toBe(LAYOUT_VERSION)
       await page.reload()
       await expect(page.locator('.dc-ayah-card')).toBeVisible({ timeout: 15000 })
       await page.getByTestId('yd-add').click()

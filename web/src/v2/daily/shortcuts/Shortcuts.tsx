@@ -31,6 +31,8 @@ import { SHORTCUTS } from './strings-shortcuts'
 import './shortcuts.css'
 import { focusAsk } from '../../home/focus-ask'
 import { isCompact, useCardView } from '../../home/yourday/Card'
+import { AllahWord, ShamsaRing } from '../../home/wcard/ShamsaRing'
+import '../../home/wcard/wcard.css'
 import { setTile } from '../../home/yourday/model'
 import { setLayout, useLayout } from '../../home/yourday/store'
 import { HOME_CARDS } from '../../home/yourday/strings'
@@ -244,7 +246,7 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
 
   const t = TODAY[lang]
   return (
-    <section ref={sectionRef} className={`dt-today sc-shortcuts is-${look} at-${at}${isCompact(view) ? ' yd-kgrid' : ''}`} aria-labelledby="sc-h" data-testid="shortcuts" data-look={look}>
+    <section ref={sectionRef} className={`dt-today sc-shortcuts is-${look} at-${at}${isCompact(view) ? ' yd-kgrid' : ''}${view ? ' is-ringed' : ''}`} aria-labelledby="sc-h" data-testid="shortcuts" data-look={look}>
       <div className="sc-head">
         <h2 id="sc-h">{t.todayTitle}</h2>
         <button ref={doneRef} type="button" className="sc-arrange" onClick={() => setArranging((a) => !a)} aria-controls="sc-body" data-testid="shortcuts-arrange">
@@ -260,9 +262,14 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
               const maps = id === 'mosques' && isAndroid()
               const inner = (
                 <>
-                  <span className="sc-ic" aria-hidden="true">
-                    <ShortcutMark id={id} look={look} />
-                  </span>
+                  {/* In «يومك» the four circles from the widget's ShamsaRings (add-on 0072-add220 §3). */}
+                  {view ? (
+                    <ShamsaRing>{id === 'names' ? <AllahWord /> : <ShortcutMark id={id} look="line" />}</ShamsaRing>
+                  ) : (
+                    <span className="sc-ic" aria-hidden="true">
+                      <ShortcutMark id={id} look={look} />
+                    </span>
+                  )}
                   <span className="sc-label">{label}</span>
                   {maps && <span className="dt-tool-note">{ANDROID[lang].mapsNote}</span>}
                 </>

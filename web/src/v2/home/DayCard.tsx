@@ -33,8 +33,14 @@ import { FastMark } from '../daily/FastMark'
 import { OnceOpened, whenOnline } from '../../lazy-screens'
 import { FAST } from '../daily/strings-fasting'
 import { hijriWritten } from '../daily/format'
-import { CompactCard, isCompact, SealBook, SealQuote, useCardView } from './yourday/Card'
+import { useCardView } from './yourday/Card'
 import { QUDSI } from './qudsi/strings-qudsi'
+import { Badge, CardBody, CardButton, FoldButton, HeadRow, OpenMark, Pill, useOnline, Waiting, wModeOf } from './wcard/WCard'
+import { countLine, foldedHadith, wholeAyah } from './wcard/wcard-model'
+import { glimpse } from './yourday/glimpse'
+import { HOME_CARDS } from './yourday/strings'
+import { sepOf } from '../daily/arabic-marks'
+import { isWeak } from '../hadith/api'
 import './home.css'
 
 // The fasting day's evidence loads when first opened (its hadiths and method 2 lines; add-on 0072-add160 §ب12).
@@ -215,6 +221,8 @@ export function AyahOfDay() {
   const [now] = useState(() => new Date())
   const day = useMemo(() => dailyAyah(now.getTime()), [now])
   const [ayah, setAyah] = useState<PassageResponse | null>(null)
+  const [failed, setFailed] = useState(false)
+  const online = useOnline()
   // The Complex's sura (its title and the ayah's Uthmanic words), read once the ayah has come, so nothing of it is read
   // before the first screen: undefined while its file loads (four seconds at most), null where it is not here.
   const complex = useUthmaniSura(day?.sura ?? 1, 'hafs', !!day && !!ayah)
@@ -222,15 +230,17 @@ export function AyahOfDay() {
     let alive = true
     if (day) {
       // Outside Arabic the meaning in the reader's language comes with it, for «استمع للمعنى» (add-on 0072-add14 §4).
+      setFailed(false)
       getAyah(day.sura, day.aya, content).then(
         (p) => alive && setAyah(p),
-        () => undefined,
+        () => alive && setFailed(true),
       )
     }
     return () => {
       alive = false
     }
-  }, [content, day])
+    // asked again when the connection returns (add-on 0072-add223 «States»)
+  }, [content, day, online])
   const a = ayah?.ayah
   // The meaning the device voice may read outside Arabic: the reader's own (QuranEnc), else Sahih International.
   const meaning = lang !== 'ar' && ayah ? (ayah.meaning ? { text: ayah.meaning.text, lang: ayah.meaning.lang, ayah: ayah.text } : ayah.text_en ? { text: ayah.text_en, lang: 'en', ayah: ayah.text } : null) : null
@@ -241,10 +251,36 @@ export function AyahOfDay() {
     ? [lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya), type ? r[type] : null].filter(Boolean).join(' · ')
     : ''
   // The card waits for the Complex's file as it waits for the ayah, so the ayah never shows in one face and then another.
-  if (!a || !ayah || complex === undefined) return null
-  // Folded (add-on 0072-add177 §0): the title and the ayah's first words in Arabic with «…»; a screen reader hears its
-  // reference instead (the ayah's words are not read by the machine voice, CLAUDE.md §11).
-  if (isCompact(view)) return <CompactCard seal={<SealBook />} title={s.ayahDayTitle} glimpseOf={ayah.text} lineAr lineSay={refLine} />
+  if (!a || !ayah || complex === undefined) return wModeOf(view) === 'folded' && !ayah ? <Waiting title={s.ayahDayTitle} failed={failed} online={online} /> : null
+  // «يومك» (add-on 0072-add220 §3, add-on 0072-add223): the paper card, the whole ayah or nothing folded; open, the ayah,
+  // «التفسير الميسر» from the ayah's own muyassar field (Plex 16; Amiri for the Quran only). A screen reader hears the
+  // ayah's reference, never its words (CLAUDE.md §11).
+  const mode = wModeOf(view)
+  if (mode !== 'old') {
+    const meta = `${lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) })}${sepOf(lang)}${lang === 'ar' ? arabicDigits(a.aya) : num(a.aya)}`
+    if (mode === 'body') return <AyahBody ayah={ayah} refLine={refLine} meta={meta} meaning={meaning} />
+    const whole = mode === 'head' ? null : wholeAyah(ayah.text)
+    return (
+      <CardButton mode={mode} className="wc-text wc-ayahcard" testId="wc-ayah" part={mode === 'head' ? 'top' : 'whole'}>
+        <span className="wc-row">
+          <HeadRow label={s.ayahDayTitle} meta={meta} />
+          {mode === 'head' && <OpenMark up />}
+        </span>
+        <span className="sr-only">{refLine}</span>
+        {whole && (
+          <span className="wc-ar is-center is-folded" lang="ar" dir="rtl" aria-hidden="true" data-testid="wc-ayah-text">
+            ﴿{whole}﴾
+          </span>
+        )}
+        {mode !== 'head' && (
+          <span className="wc-foot">
+            <span />
+            <OpenMark />
+          </span>
+        )}
+      </CardButton>
+    )
+  }
   const suraName = lang === 'ar' ? `سورة ${a.suraName.replace(/^سورة /, '')}` : fmt(t.suraNum, { n: num(a.sura) })
   const page = pageOf(a.sura, a.aya)
   return (
@@ -301,6 +337,8 @@ export function HadithOfDay() {
   const [hadith, setHadith] = useState<HadithPair | null>(null)
   // «N من M2» (add-on 0072-add217 §2): the day's hadith's place in its own set, from the Worker; absent before it
   const [pos, setPos] = useState<DayPos | null>(null)
+  const [failed, setFailed] = useState(false)
+  const online = useOnline()
   // «معناه» in the content language, read only where HadeethEnc has no row in it: undefined while it is read.
   const [m2, setM2] = useState<{ id: string; file: SharhFile | null } | null>(null)
   useEffect(() => {
@@ -312,12 +350,13 @@ export function HadithOfDay() {
         setHadith(r.hadith)
         setPos(r.pos && r.pos.n > 0 && r.pos.m >= r.pos.n ? r.pos : null)
       },
-      () => undefined,
+      () => alive && setFailed(true),
     )
     return () => {
       alive = false
     }
-  }, [content])
+    // asked again when the connection returns (add-on 0072-add223 «States»)
+  }, [content, online])
   const h = hadith?.ar
   const tr = content !== 'ar' && hadith?.tr?.text?.trim() ? hadith.tr : null
   const needM2 = !!h && content !== 'ar' && !tr
@@ -329,19 +368,51 @@ export function HadithOfDay() {
     }
   }, [needM2, h, content])
   const split = h ? splitIntro(h) : null
-  if (!h || !split) return null
+  if (!h || !split) return !hadith && wModeOf(view) === 'folded' ? <Waiting title={s.hadithDayTitle} failed={failed} online={online} /> : null
   const m2File = needM2 ? (m2?.id === h.id ? m2.file : undefined) : null
   const m2Row = m2File?.rows.sharh ?? null
   // outside Arabic: nothing until the meaning is known, and nothing at all without one
   if (needM2 && (m2File === undefined || !m2Row)) return null
-  // Folded (add-on 0072-add177 §0): the title and the hadith's first words with «…»: outside Arabic HadeethEnc's own
-  // translation where it has one (the lead's decision on the review), else the Arabic.
-  if (isCompact(view))
-    return tr ? (
-      <CompactCard seal={<SealQuote />} title={s.hadithDayTitle} glimpseOf={tr.text} lineLang={tr.lang} />
-    ) : (
-      <CompactCard seal={<SealQuote />} title={s.hadithDayTitle} glimpseOf={split.body} lineAr />
+  // «يومك» (add-on 0072-add220 §3): the paper card, «N من M2» from the data; folded, the matn as one whole sentence (outside
+  // Arabic HadeethEnc's own translation, its first words), its grade badge and attribution; open, the hadith whole.
+  const mode = wModeOf(view)
+  if (mode !== 'old') {
+    const count = pos ? countLine(QUDSI[lang].of, pos.n, pos.m, numFmt(lang)) : null
+    if (mode === 'body') return <HadithBody h={h} split={split} tr={tr} m2={m2File && m2Row ? { file: m2File, row: m2Row } : null} />
+    const head = mode === 'head'
+    return (
+      <CardButton mode={mode} className="wc-text wc-hadithcard" testId="wc-hadith" part={head ? 'top' : 'whole'}>
+        <span className="wc-row">
+          <HeadRow label={s.hadithDayTitle} meta={count ?? undefined} />
+          {head && <OpenMark up />}
+        </span>
+        {!head && (
+          <>
+            {tr ? (
+              <span className="wc-tr" lang={tr.lang} dir={contentDir(tr.lang)} data-testid="wc-hadith-text">
+                {glimpse(tr.text, 90)}
+              </span>
+            ) : (
+              <span className="wc-ar is-folded" lang="ar" dir="rtl" data-testid="wc-hadith-text">
+                {foldedHadith(split.body)}
+              </span>
+            )}
+            <span className="wc-foot">
+              <span className="wc-grade">
+                {h.grade && (isWeak(h) ? <GradeBadge h={h} /> : <Badge lang="ar">{h.grade}</Badge>)}
+                {h.attribution && (
+                  <span className="wc-meta" lang="ar" dir="rtl">
+                    {h.attribution}
+                  </span>
+                )}
+              </span>
+              <OpenMark />
+            </span>
+          </>
+        )}
+      </CardButton>
     )
+  }
   return (
     <article className="dc-card dc-hadith-card" aria-labelledby={hadithTitle}>
       <h2 className="dc-title" id={hadithTitle}>
@@ -391,5 +462,106 @@ export function HadithOfDay() {
         </div>
       )}
     </article>
+  )
+}
+
+type HadithRow = NonNullable<HadithPair['tr']>
+
+/** «آية اليوم» open in «يومك» (add-on 0072-add223 «AyahShare»): the ayah whole, then «التفسير الميسر» from the ayah's own
+ *  muyassar field in Plex 16, its source; outside Arabic the ayah's meaning in the reader's language from our sources
+ *  above it (the Muyassar in Arabic is the ayah page's, one tap away). «استمع», «التفسير» and the fold at the foot. */
+function AyahBody({ ayah, refLine, meta, meaning }: { ayah: PassageResponse; refLine: string; meta: string; meaning: { text: string; lang: string; ayah: string } | null }) {
+  const { t, lang } = useI18n()
+  const r = useReadingStrings()
+  const s = HOME[lang]
+  const H = HOME_CARDS[lang]
+  const a = ayah.ayah!
+  const muyassar = ayah.tafsir?.find((x) => x.key === 'muyassar' && !x.empty && x.text)
+  return (
+    <CardBody className="wc-text wc-ayahcard" testId="wc-ayah-body" label={s.ayahDayTitle}>
+      <a className="wc-zone" href={quranPath(a.sura, a.aya)} aria-label={fmt(s.ayahPage, { ref: refLine })} onClick={(e) => (e.preventDefault(), navigate(quranPath(a.sura, a.aya)))} style={{ display: 'block', color: 'inherit', textDecoration: 'none' }}>
+        <span className="wc-ar is-center" lang="ar" dir="rtl" aria-hidden="true" style={{ fontSize: '1.375rem' }} data-testid="wc-ayah-whole">
+          ﴿{ayah.text}﴾
+        </span>
+        <span className="wc-meta" style={{ display: 'block', textAlign: 'center' }} aria-hidden="true">
+          {meta}
+        </span>
+      </a>
+      {meaning && (
+        <>
+          <span className="wc-rule" />
+          <span className="wc-h">{meaning.lang === lang ? t.meaningMine : t.meaningAyah}</span>
+          <span className="wc-plain" lang={meaning.lang} dir="auto">
+            {meaning.text}
+          </span>
+        </>
+      )}
+      {lang === 'ar' && muyassar && (
+        <>
+          <span className="wc-rule" />
+          <span className="wc-h">{r.srcMuyassar}</span>
+          {(muyassar.paragraphs?.length ? muyassar.paragraphs : [muyassar.text]).map((p, i) => (
+            <span key={i} className="wc-plain" lang="ar" dir="rtl" data-testid="wc-ayah-muyassar">
+              {p}
+            </span>
+          ))}
+          <span className="wc-src">{`${r.srcMuyassar}${sepOf(lang)}${r.srcKsu}`}</span>
+        </>
+      )}
+      <span className="wc-actions">
+        <span className="wc-actions-end" style={{ marginInlineStart: 0, flexWrap: 'wrap' }}>
+          <ListenAyah id={ayah.id} meaning={meaning} className="dc-listen" />
+          <Pill onClick={() => navigate(quranPath(a.sura, a.aya))}>
+            <IconBook />
+            {s.tafsir}
+          </Pill>
+        </span>
+        <FoldButton label={fmt(H.fold, { name: s.ayahDayTitle })} />
+      </span>
+    </CardBody>
+  )
+}
+
+/** «حديث اليوم» open in «يومك»: the hadith whole, its grade and attribution, its source, HadeethEnc's translation (or
+ *  our reviewed «معناه»), and its page («صفحة الحديث», where it is shared, reply 0043 ب). */
+function HadithBody({ h, split, tr, m2 }: { h: HadithPair['ar']; split: { intro: string | null; body: string }; tr: HadithRow | null; m2: { file: SharhFile; row: NonNullable<SharhFile['rows']['sharh']> } | null }) {
+  const { lang } = useI18n()
+  const s = HOME[lang]
+  const H = HOME_CARDS[lang]
+  const hs = HADITH[lang]
+  return (
+    <CardBody className="wc-text wc-hadithcard" testId="wc-hadith-body" label={s.hadithDayTitle}>
+      <span className="wc-ar" lang="ar" dir="rtl" data-hadith={h.id}>
+        {split.intro ? `${split.intro} ${split.body}` : split.body}
+      </span>
+      <span className="wc-grade" style={{ marginTop: 10 }}>
+        {h.grade && (isWeak(h) ? <GradeBadge h={h} /> : <Badge lang="ar">{h.grade}</Badge>)}
+        {h.attribution && (
+          <span className="wc-meta" lang="ar" dir="rtl">
+            {h.attribution}
+          </span>
+        )}
+      </span>
+      <span className="wc-src">{hs.sourceName}</span>
+      {tr && (
+        <span className="wc-tr" style={{ display: 'block' }} data-testid="day-hadith-tr">
+          <span className="wc-h" style={{ display: 'block' }}>
+            {hs.translation}
+          </span>
+          <span lang={tr.lang} dir={contentDir(tr.lang)} style={{ display: 'block' }}>
+            {tr.text}
+          </span>
+        </span>
+      )}
+      {!tr && m2 && (
+        <span className="dc-hadith-tr" style={{ display: 'block' }} data-testid="day-hadith-m2">
+          <SharhM2 file={m2.file} row={m2.row} field="sharh" withSource />
+        </span>
+      )}
+      <span className="wc-actions">
+        <Pill onClick={() => navigate(hadithPath(h.id))}>{s.hadithPage}</Pill>
+        <FoldButton label={fmt(H.fold, { name: s.hadithDayTitle })} />
+      </span>
+    </CardBody>
   )
 }

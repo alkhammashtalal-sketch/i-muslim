@@ -44,6 +44,7 @@ import { iosStatusBar } from './native/status-bar'
 import { launchReady } from './native/launch'
 import { installMediaSession } from './quran/media-session'
 import { useBarAutoHide } from './v2/nav/useBarAutoHide'
+import { fitBar } from './v2/nav/bar-fit'
 import { OnceOpened, warmScreens, whenOnline } from './lazy-screens'
 
 // Inside the iOS/Android app only (reply 0033 §ب3): local alerts, a tapped alert's page, the meanings kept offline.
@@ -483,16 +484,8 @@ export default function App() {
     const shell = nav?.closest<HTMLElement>('.shell')
     if (!nav || !shell || typeof ResizeObserver !== 'function') return
     const set = () => {
-      // A label of one word wider than the bar leaves it (Malayalam «ആപ്പിനെക്കുറിച്ച്» at the largest text on 320,
-      // visual-158): measured in the bar's own layout, the longest label is then marked to break inside its word
-      // (v2-shell.css), the others kept whole. Data attributes, which React leaves as they are.
-      delete nav.dataset.tight
-      for (const a of nav.querySelectorAll<HTMLElement>('a[data-long]')) delete a.dataset.long
-      if (nav.scrollWidth > nav.clientWidth + 1) {
-        const items = [...nav.querySelectorAll<HTMLElement>('a')]
-        const long = items.reduce((m, a) => (a.scrollWidth > m.scrollWidth ? a : m), items[0])
-        if (long) (nav.dataset.tight = ''), (long.dataset.long = '')
-      }
+      // Each label on one line (add-on 0072-add226 §2): when the three do not fit, they shrink together (v2/nav/bar-fit.ts).
+      fitBar(nav)
       const h = Math.ceil(nav.getBoundingClientRect().height)
       if (h > 0 && shell.style.getPropertyValue('--v2-nav-h') !== `${h}px`) shell.style.setProperty('--v2-nav-h', `${h}px`)
     }

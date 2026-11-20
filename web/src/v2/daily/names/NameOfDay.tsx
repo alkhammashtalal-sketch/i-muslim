@@ -11,8 +11,9 @@ import { getNameDay, getNameEntry, riyadhDate, type NameDay, type NameEntryDay, 
 import { NameCard } from './NameCard'
 import { loadMeaningHadith, loadParts, type Loaded } from './NameEntry'
 import type { ToolHadith } from '../api'
-import { CompactCard, isCompact, SealShamsa, useCardView } from '../../home/yourday/Card'
-import { NAME_DAY } from './strings-name-day'
+import { useCardView } from '../../home/yourday/Card'
+import { wModeOf } from '../../home/wcard/WCard'
+import { NamePagesBody, NameTop } from './NameWCard'
 
 /** The home's first text: the evidence (the ayah, else the hadith), else the first dua the entry lists. */
 const first = (ps: NamePart[]) => ps.slice(0, 1)
@@ -45,8 +46,11 @@ export function NameOfDay() {
   const cur = got?.key === key ? got : null
   if (!cur?.d || !cur.lead.length) return null
   const { d, near } = cur
-  // «يومك» compact (add-on 0072-add161 §2): the title and the name; the card whole once opened.
-  if (isCompact(view)) return <CompactCard seal={<SealShamsa />} title={NAME_DAY[lang].title} line={d.entry.name} lineAr />
+  // «يومك» (add-on 0072-add220 §3): the large widget's first page folded, its pages open (NameWCard.tsx); outside
+  // «يومك», and at the expanded size, the whole card as before.
+  const mode = wModeOf(view)
+  if (mode === 'folded' || mode === 'preview' || mode === 'head') return <NameTop d={d} mode={mode} />
+  if (mode === 'body') return <NamePagesBody d={d} />
   return (
     <NameCard
       mode="home"

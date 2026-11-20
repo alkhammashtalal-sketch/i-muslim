@@ -30,13 +30,16 @@ describe('layout fixes found in the languages beyond the first three', () => {
     const strut = rule(css, '.tool-seg button::before')
     expect(strut).toMatch(/content: '';\s+display: block;\s+width: 20px;\s+height: 0;/)
   })
-  it('the floating bar breaks its longest one-word label where the three cannot fit (Malayalam «About» at «كبير» on 320)', () => {
+  it('the floating bar keeps each label on one line and shrinks the three together where they cannot fit (add-on 0072-add226 §2, in place of breaking the longest one)', () => {
     const app = read('src/App.tsx')
-    expect(app).toContain('if (nav.scrollWidth > nav.clientWidth + 1) {')
-    expect(app).toContain("(nav.dataset.tight = ''), (long.dataset.long = '')")
+    expect(app).toContain('fitBar(nav)')
+    expect(app).not.toContain('dataset.tight')
     const css = read('src/styles/v2-shell.css')
-    expect(rule(css, '.v2-nav[data-tight] a')).toMatch(/flex: none;\s+width: min-content;/)
-    expect(rule(css, '.v2-nav[data-tight] a[data-long]')).toMatch(/flex: 1 1 auto;\s+width: auto;\s+min-width: 0;[\s\S]*word-break: break-word;\s+overflow-wrap: anywhere;/)
+    const a = rule(css, '.v2-nav a')
+    expect(a).toMatch(/white-space: nowrap;/)
+    expect(a).toMatch(/padding: 0 14px;/)
+    expect(css).not.toContain('[data-tight]')
+    expect(read('src/v2/nav/bar-fit.ts')).toContain("a.style.setProperty('font-size', `${next}px`)")
   })
   it('a meaning and the starter’s stories line break a word longer than the line (Malayalam at «كبير» on 320)', () => {
     expect(rule(read('src/styles/app.css'), '.translation')).toMatch(/overflow-wrap: break-word;/)

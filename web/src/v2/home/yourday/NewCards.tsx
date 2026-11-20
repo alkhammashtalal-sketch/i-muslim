@@ -21,6 +21,7 @@ import { TODAY } from '../../daily/strings-today'
 import { creditText, OPEN_METEO_SITE } from '../sky/weather-credit'
 import { weatherNow, type WeatherNow } from '../sky/weather'
 import { CompactCard, SealWeather, useCardView } from './Card'
+import { PrayerCard } from '../wcard/PrayerCard'
 import { HOME_CARDS } from './strings'
 
 const TIMES = '/today/times'
@@ -37,11 +38,14 @@ export function NextPrayerCard() {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const H = HOME_CARDS[lang]
-  const large = useLarge()
+  const view = useCardView()
+  const large = !!view && !view.compact
   const { now, place, prefs, today } = useDayLine()
   const placeName = usePlaceName(place)
   const state = useMemo(() => (place && today ? prayerState(place, now, prefs, today) : null), [place, now, prefs, today])
   if (!place || !state) return <CompactCard seal={<IcClock size={22} />} title={H.nextPrayer} line={s.setCity} href={TIMES} large={large} testId="yd-nextPrayer" />
+  // The widget's prayer card (add-on 0072-add220 §3); the line below as before outside «يومك».
+  if (view) return <PrayerCard today={state.today} next={state.next} now={now} timeZone={place.timeZone} testId="yd-nextPrayer" />
   const at = timeOf(state.next.at, lang, place.timeZone)
   const when = fill(s.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang, s) })
   return (

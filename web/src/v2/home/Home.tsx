@@ -7,9 +7,9 @@ import { DayCards } from './DayCard'
 import { YourDay, YourDayFoot } from './yourday/YourDay'
 import { HOME } from './strings'
 import './home.css'
-import { Rose } from '../../components/Ornaments'
-
-const IconStarter = () => <Rose size={34} />
+import { numFmt } from '../../quran/format'
+import { SHAMSA_SRC } from '../daily/names/NameCard'
+import { ChevronNext, WSky } from './wcard/WCard'
 function IconQuran() {
   return (
     <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
@@ -40,6 +40,8 @@ const lines = (s: string) =>
 export function Home({ onStarter, children }: { onStarter: () => void; children?: ReactNode }) {
   const { t, lang } = useI18n()
   const s = HOME[lang]
+  // «جديد على الإسلام؟» and «ابدأ من هنا»: the string's own two lines
+  const starter = s.starterTitle.split('\n')
   return (
     <div className="v2-home">
       <ShortcutsSlot at="cards" />
@@ -47,16 +49,35 @@ export function Home({ onStarter, children }: { onStarter: () => void; children?
       {/* «يومك» as cards in the reader's order (add-on 0072-add161 §2): by default the page as it was. */}
       <YourDay />
       <div className="home-sections">
-        <button type="button" className="home-tile is-starter" onClick={onStarter} aria-haspopup="dialog">
-          <span className="tile-glow tint-gold" aria-hidden="true" />
-          <span className="tile-in">
-            <span className="tile-icon">
-              <IconStarter />
+        {/* «مسار البداية» (add-on 0072-add220 §3): one composition on the lapis, the stars of seed 41 off the text and
+            the shamsa; the text at the reading's start, the shamsa with «١٠» at its end, nothing over another. */}
+        <button type="button" className="wc wc-starter" onClick={onStarter} aria-haspopup="dialog" data-testid="home-starter">
+          <WSky
+            as="span"
+            seed={41}
+            clear={[
+              { x: 0, y: 0, w: 0.62, h: 1 },
+              { x: 0.6, y: 0, w: 0.4, h: 1, oval: true },
+            ]}
+            className="wc-startersky"
+          >
+            <span className="wc-starter-in">
+              <span className="wc-starter-tx">
+                <span className="wc-skyline">{s.starterSub}</span>
+                <span className="wc-skytitle wc-starter-title">{starter[0]}</span>
+                {starter[1] && (
+                  <span className="wc-starter-go">
+                    {starter[1]}
+                    <ChevronNext />
+                  </span>
+                )}
+              </span>
+              <span className="wc-starter-shamsa" aria-hidden="true">
+                <img src={SHAMSA_SRC} alt="" width={660} height={660} decoding="async" draggable={false} />
+                <span>{numFmt(lang)(10)}</span>
+              </span>
             </span>
-            <span className="tile-gap" />
-            <span className="tile-sub">{s.starterSub}</span>
-            <span className="tile-title">{lines(s.starterTitle)}</span>
-          </span>
+          </WSky>
         </button>
         <a className="home-tile" href="/quran" onClick={(e) => (e.preventDefault(), navigate('/quran'))}>
           <span className="tile-glow tint-blue" aria-hidden="true" />
