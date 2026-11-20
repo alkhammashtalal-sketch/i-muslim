@@ -1940,6 +1940,20 @@
    "render": "இப்ராஹீம்",
    "back": "Ibrahim",
    "note": "added for the names sharh (ta), Claude Sonnet, method 2; the prophet, as QuranEnc Tamil writes him; pending the Opus review"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "ஆதம்",
+   "back": "Adam",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review; the first man and prophet, Adam, peace be upon him (2:37, 7:23)"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "யஃகூப்",
+   "back": "Yaqub",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review; the prophet Yaqub (Jacob), son of Ishaq, peace be upon him, father of Yusuf (12:64)"
   }
  },
  "templates": {
