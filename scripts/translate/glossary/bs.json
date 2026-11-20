@@ -2110,6 +2110,20 @@
    "render": "Ibrahim",
    "back": "Ibrahim",
    "how": "transliteration"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Adem",
+   "back": "Adam",
+   "how": "transliteration"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Jakub",
+   "back": "Jacob",
+   "how": "transliteration"
   }
  },
  "templates": {
