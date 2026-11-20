@@ -7,7 +7,7 @@
   },
   "id": {
    "names": 99,
-   "complete": 97
+   "complete": 96
   },
   "ms": {
    "names": 99,
@@ -23,7 +23,7 @@
   },
   "es": {
    "names": 99,
-   "complete": 98
+   "complete": 97
   },
   "sw": {
    "names": 99,
@@ -75,7 +75,7 @@
   },
   "ur": {
    "names": 99,
-   "complete": 99
+   "complete": 98
   },
   "fa": {
    "names": 99,
@@ -104,6 +104,10 @@
   "ml": {
    "names": 99,
    "complete": 93
+  },
+  "am": {
+   "names": 99,
+   "complete": 87
   }
  }
 }

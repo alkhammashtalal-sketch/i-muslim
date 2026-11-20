@@ -9875,20 +9875,44 @@
    "id": "quran:17:61",
    "ar": "واذكر قولنا للملائكة: اسجدوا لآدم تحية وتكريمًا، فسجدوا جميعًا إلا إبليس، استكبر وامتنع عن السجود قائلا على سبيل الإنكار والاستكبار: أأسجد لهذا الضعيف، المخلوق من الطين؟",
    "sentences": [
-    "اور ہمارا وہ فرمان یاد کیجیے جو ہم نے فرشتوں سے کہا: آدم کو سلام و اکرام کے طور پر سجدہ کرو، تو سب نے سجدہ کیا سوائے ابلیس کے، اس نے تکبر کیا اور سجدے سے انکار کر دیا، انکار اور تکبر کے طور پر کہتے ہوئے: کیا میں اس کمزور کو سجدہ کروں جو مٹی سے پیدا کیا گیا ہے؟"
+    "اور یاد کیجیے [اور جب ہم نے فرشتوں سے کہا کہ آدم کو سجدہ کرو] – سلام و اکرام کے طور پر –، [تو سب نے سجدہ کیا مگر ابلیس نے نہ کیا] (سورہ بنی اسرائیل 17:61)، اس نے تکبر کیا اور سجدے سے انکار کر دیا، انکار اور تکبر کے طور پر کہتے ہوئے: کیا میں اس کمزور کو سجدہ کروں جو مٹی سے پیدا کیا گیا ہے؟"
    ],
-   "text": "اور ہمارا وہ فرمان یاد کیجیے جو ہم نے فرشتوں سے کہا: آدم کو سلام و اکرام کے طور پر سجدہ کرو، تو سب نے سجدہ کیا سوائے ابلیس کے، اس نے تکبر کیا اور سجدے سے انکار کر دیا، انکار اور تکبر کے طور پر کہتے ہوئے: کیا میں اس کمزور کو سجدہ کروں جو مٹی سے پیدا کیا گیا ہے؟",
+   "text": "اور یاد کیجیے [اور جب ہم نے فرشتوں سے کہا کہ آدم کو سجدہ کرو] – سلام و اکرام کے طور پر –، [تو سب نے سجدہ کیا مگر ابلیس نے نہ کیا] (سورہ بنی اسرائیل 17:61)، اس نے تکبر کیا اور سجدے سے انکار کر دیا، انکار اور تکبر کے طور پر کہتے ہوئے: کیا میں اس کمزور کو سجدہ کروں جو مٹی سے پیدا کیا گیا ہے؟",
    "backSentences": [
-    "And remember Our saying to the angels: prostrate to Adam as a greeting and honour, so they all prostrated except Iblis, who was arrogant and refused to prostrate, saying by way of denial and arrogance: shall I prostrate to this weak one, created from clay?"
+    "And remember “and when We said to the angels: prostrate to Adam” – as a greeting and honour –, “then all prostrated, but Iblis did not” [17:61, Jalandhry's translation of the meanings, here in English], who was arrogant and refused to prostrate, saying by way of denial and arrogance: shall I prostrate to this weak one, created from clay?"
    ],
-   "backTranslation": "And remember Our saying to the angels: prostrate to Adam as a greeting and honour, so they all prostrated except Iblis, who was arrogant and refused to prostrate, saying by way of denial and arrogance: shall I prostrate to this weak one, created from clay?",
+   "backTranslation": "And remember “and when We said to the angels: prostrate to Adam” – as a greeting and honour –, “then all prostrated, but Iblis did not” [17:61, Jalandhry's translation of the meanings, here in English], who was arrogant and refused to prostrate, saying by way of denial and arrogance: shall I prostrate to this weak one, created from clay?",
    "glossaryTerms": [
     "m.malaikah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "17:61",
+     "sura": 17,
+     "aya": 61,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور جب ہم نے فرشتوں سے کہا کہ آدم کو سجدہ کرو",
+     "ar": "وَإِذْ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "17:61",
+     "sura": 17,
+     "aya": 61,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تو سب نے سجدہ کیا مگر ابلیس نے نہ کیا",
+     "ar": "فَسَجَدُوا إِلَّا إِبْلِيسَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:17:63",
@@ -12634,13 +12658,13 @@
    "id": "quran:21:76",
    "ar": "واذكر - أيها الرسول - نوحا حين نادى ربه مِن قبلك ومِن قبل إبراهيم ولوط، فاستجبنا له دعاءه، فنجيناه وأهله المؤمنين به من الغم الشديد.",
    "sentences": [
-    "اور اے رسول، نوح کو یاد کیجیے جب انہوں نے آپ سے پہلے اور ابراہیم اور لوط سے پہلے اپنے رب کو پکارا، تو ہم نے ان کی دعا قبول کی اور انہیں اور ان کے مومن گھر والوں کو سخت غم سے نجات دی۔"
+    "اور اے رسول، نوح کو یاد کیجیے [جب (اس سے) پیشتر انہوں نے ہم کو پکارا] – یعنی اپنے رب کو، آپ سے اور ابراہیم اور لوط سے –، [تو ہم نے ان کی دعا قبول فرمائی اور ان کو اور ان کے ساتھیوں کو بڑی گھبراہٹ سے نجات دی] (سورہ انبیاء 21:76) – یعنی ان میں سے جو مومن تھے –۔"
    ],
-   "text": "اور اے رسول، نوح کو یاد کیجیے جب انہوں نے آپ سے پہلے اور ابراہیم اور لوط سے پہلے اپنے رب کو پکارا، تو ہم نے ان کی دعا قبول کی اور انہیں اور ان کے مومن گھر والوں کو سخت غم سے نجات دی۔",
+   "text": "اور اے رسول، نوح کو یاد کیجیے [جب (اس سے) پیشتر انہوں نے ہم کو پکارا] – یعنی اپنے رب کو، آپ سے اور ابراہیم اور لوط سے –، [تو ہم نے ان کی دعا قبول فرمائی اور ان کو اور ان کے ساتھیوں کو بڑی گھبراہٹ سے نجات دی] (سورہ انبیاء 21:76) – یعنی ان میں سے جو مومن تھے –۔",
    "backSentences": [
-    "And remember, O Messenger, Nuh when he called on his Lord before you and before Ibrahim and Lut, so We answered his prayer and saved him and his believing family from the severe distress."
+    "And O Messenger, remember Nuh “when, before (that), he called on Us” – that is, his Lord, than you and than Ibrahim and Lut –, “then We accepted his prayer and delivered him and his companions from the great distress” [21:76, Jalandhry's translation of the meanings, here in English] – that is, those of them who were believers –."
    ],
-   "backTranslation": "And remember, O Messenger, Nuh when he called on his Lord before you and before Ibrahim and Lut, so We answered his prayer and saved him and his believing family from the severe distress.",
+   "backTranslation": "And O Messenger, remember Nuh “when, before (that), he called on Us” – that is, his Lord, than you and than Ibrahim and Lut –, “then We accepted his prayer and delivered him and his companions from the great distress” [21:76, Jalandhry's translation of the meanings, here in English] – that is, those of them who were believers –.",
    "glossaryTerms": [
     "m.ibrahim",
     "m.muminun",
@@ -12650,7 +12674,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "21:76",
+     "sura": 21,
+     "aya": 76,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جب (اس سے) پیشتر انہوں نے ہم کو پکارا",
+     "ar": "إِذْ نَادَىٰ مِن قَبْلُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "21:76",
+     "sura": 21,
+     "aya": 76,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تو ہم نے ان کی دعا قبول فرمائی اور ان کو اور ان کے ساتھیوں کو بڑی گھبراہٹ سے نجات دی",
+     "ar": "فَاسْتَجَبْنَا لَهُ فَنَجَّيْنَاهُ وَأَهْلَهُ مِنَ الْكَرْبِ الْعَظِيمِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:21:77",
@@ -15250,17 +15298,17 @@
    "id": "quran:26:12",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "موسیٰ – [انہوں نے کہا کہ میرے پروردگار میں ڈرتا ہوں کہ یہ مجھے جھوٹا سمجھیں] (سورہ شعراء 26:12) – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛",
+    "موسیٰ – [انہوں نے کہا کہ میرے پروردگار میں ڈرتا ہوں کہ یہ مجھے جھوٹا سمجھیں] (سورہ شعراء 26:12) – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، [اور میری زبان رکتی ہے] – دعوت میں –، [تو ہارون کو حکم بھیج کہ میرے ساتھ چلیں] (سورہ شعراء 26:13) – جبریل کے ذریعے وحی کی صورت میں، اور وہ میرے بھائی ہیں –؛",
     "تاکہ وہ میری مدد کریں۔",
     "اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔"
    ],
-   "text": "موسیٰ – [انہوں نے کہا کہ میرے پروردگار میں ڈرتا ہوں کہ یہ مجھے جھوٹا سمجھیں] (سورہ شعراء 26:12) – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛ تاکہ وہ میری مدد کریں۔ اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔",
+   "text": "موسیٰ – [انہوں نے کہا کہ میرے پروردگار میں ڈرتا ہوں کہ یہ مجھے جھوٹا سمجھیں] (سورہ شعراء 26:12) – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، [اور میری زبان رکتی ہے] – دعوت میں –، [تو ہارون کو حکم بھیج کہ میرے ساتھ چلیں] (سورہ شعراء 26:13) – جبریل کے ذریعے وحی کی صورت میں، اور وہ میرے بھائی ہیں –؛ تاکہ وہ میری مدد کریں۔ اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔",
    "backSentences": [
-    "Musa – “he said: my Lord, I fear that these will take me for a liar” [26:12, Jalandhry's translation of the meanings, here in English] – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
+    "Musa – “He said, \"My Lord, indeed I fear that they will deny me” [26:12, in the Sahih International translation] – in the message, and my chest will be filled with grief at their denying me, “and my tongue halts” – in the call –, “so send to Harun the command that he go with me” [26:13, Jalandhry's translation of the meanings, here in English] – through Jibril, in the form of revelation; and he is my brother –;",
     "that he may help me.",
     "And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him."
    ],
-   "backTranslation": "Musa – “he said: my Lord, I fear that these will take me for a liar” [26:12, Jalandhry's translation of the meanings, here in English] – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
+   "backTranslation": "Musa – “He said, \"My Lord, indeed I fear that they will deny me” [26:12, in the Sahih International translation] – in the message, and my chest will be filled with grief at their denying me, “and my tongue halts” – in the call –, “so send to Harun the command that he go with me” [26:13, Jalandhry's translation of the meanings, here in English] – through Jibril, in the form of revelation; and he is my brother –; that he may help me. And they have a charge against me, of killing a man of theirs, the Copt, so I fear that they will kill me for him.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
@@ -15279,6 +15327,28 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "انہوں نے کہا کہ میرے پروردگار میں ڈرتا ہوں کہ یہ مجھے جھوٹا سمجھیں",
      "ar": "قَالَ رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور میری زبان رکتی ہے",
+     "ar": "وَلَا يَنطَلِقُ لِسَانِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تو ہارون کو حکم بھیج کہ میرے ساتھ چلیں",
+     "ar": "فَأَرْسِلْ إِلَىٰ هَارُونَ",
+     "span": true
     }
    ]
   },
@@ -19404,22 +19474,70 @@
    "id": "quran:35:36",
    "ar": "والذين كفروا بالله ورسوله لهم نار جهنم الموقدة، لا يُقْضى عليهم بالموت، فيموتوا ويستريحوا، ولا يُخَفَّف عنهم مِن عذابها، ومثل ذلك الجزاء يجزي الله كلَّ متمادٍ في الكفر مُصِرٍّ عليه.",
    "sentences": [
-    "اور جنہوں نے اللہ اور اس کے رسول کا انکار کیا ان کے لیے جہنم کی بھڑکتی ہوئی آگ ہے، ان پر موت کا فیصلہ نہیں کیا جائے گا کہ وہ مر جائیں اور آرام پا لیں، اور نہ اس کے عذاب میں سے ان کا کچھ ہلکا کیا جائے گا، اور اسی طرح اللہ ہر اس شخص کو بدلہ دیتا ہے جو کفر میں حد سے بڑھنے والا اور اس پر اڑا رہنے والا ہو۔"
+    "[اور جن لوگوں نے کفر کیا] – اللہ اور اس کے رسول کا – [ان کے لئے دوزخ کی آگ ہے] – بھڑکتی ہوئی –، [نہ انہیں موت آئے گی کہ مرجائیں] – اور آرام پا لیں –، [اور نہ ان کا عذاب ہی ان سے ہلکا کیا جائے گا] (سورہ فاطر 35:36)، اور اسی طرح اللہ ہر اس شخص کو بدلہ دیتا ہے جو کفر میں حد سے بڑھنے والا اور اس پر اڑا رہنے والا ہو۔"
    ],
-   "text": "اور جنہوں نے اللہ اور اس کے رسول کا انکار کیا ان کے لیے جہنم کی بھڑکتی ہوئی آگ ہے، ان پر موت کا فیصلہ نہیں کیا جائے گا کہ وہ مر جائیں اور آرام پا لیں، اور نہ اس کے عذاب میں سے ان کا کچھ ہلکا کیا جائے گا، اور اسی طرح اللہ ہر اس شخص کو بدلہ دیتا ہے جو کفر میں حد سے بڑھنے والا اور اس پر اڑا رہنے والا ہو۔",
+   "text": "[اور جن لوگوں نے کفر کیا] – اللہ اور اس کے رسول کا – [ان کے لئے دوزخ کی آگ ہے] – بھڑکتی ہوئی –، [نہ انہیں موت آئے گی کہ مرجائیں] – اور آرام پا لیں –، [اور نہ ان کا عذاب ہی ان سے ہلکا کیا جائے گا] (سورہ فاطر 35:36)، اور اسی طرح اللہ ہر اس شخص کو بدلہ دیتا ہے جو کفر میں حد سے بڑھنے والا اور اس پر اڑا رہنے والا ہو۔",
    "backSentences": [
-    "And those who disbelieved in Allah and His Messenger have the blazing fire of Hell; death will not be decreed for them so that they die and rest, nor will any of its punishment be lightened for them, and in the same way Allah recompenses everyone who goes to extremes in disbelief and persists in it."
+    "“And those who disbelieved” – in Allah and His Messenger – “for them is the fire of Hell” – blazing –, “death will not come to them that they should die” – and rest –, “nor will their torment be lightened from them” [35:36, Jalandhry's translation of the meanings, here in English], and in the same way Allah recompenses everyone who goes to extremes in disbelief and persists in it."
    ],
-   "backTranslation": "And those who disbelieved in Allah and His Messenger have the blazing fire of Hell; death will not be decreed for them so that they die and rest, nor will any of its punishment be lightened for them, and in the same way Allah recompenses everyone who goes to extremes in disbelief and persists in it.",
+   "backTranslation": "“And those who disbelieved” – in Allah and His Messenger – “for them is the fire of Hell” – blazing –, “death will not come to them that they should die” – and rest –, “nor will their torment be lightened from them” [35:36, Jalandhry's translation of the meanings, here in English], and in the same way Allah recompenses everyone who goes to extremes in disbelief and persists in it.",
    "glossaryTerms": [
     "m.allah",
-    "m.jahannam",
     "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "35:36",
+     "sura": 35,
+     "aya": 36,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور جن لوگوں نے کفر کیا",
+     "ar": "وَالَّذِينَ كَفَرُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "35:36",
+     "sura": 35,
+     "aya": 36,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ان کے لئے دوزخ کی آگ ہے",
+     "ar": "لَهُمْ نَارُ جَهَنَّمَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "35:36",
+     "sura": 35,
+     "aya": 36,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "نہ انہیں موت آئے گی کہ مرجائیں",
+     "ar": "لَا يُقْضَىٰ عَلَيْهِمْ فَيَمُوتُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "35:36",
+     "sura": 35,
+     "aya": 36,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور نہ ان کا عذاب ہی ان سے ہلکا کیا جائے گا",
+     "ar": "وَلَا يُخَفَّفُ عَنْهُم مِّنْ عَذَابِهَا",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.jahannam": "«جهنم» is inside the human translation (Jalandhry) of 35:36 quoted verbatim, which renders it «دوزخ»"
+   }
   },
   {
    "id": "quran:35:44",
@@ -25232,13 +25350,13 @@
    "id": "quran:50:13",
    "ar": "كذَّبت قبل هؤلاء المشركين من قريش قومُ نوح وأصحاب البئر وثمود، وعاد وفرعون وقوم لوط، وأصحاب الأيكة قومُ شعيب، وقوم تُبَّع الحِمْيَري، كل هؤلاء الأقوام كذَّبوا رسلهم، فحق عليهم الوعيد الذي توعدهم الله به على كفرهم.",
    "sentences": [
-    "قریش کے ان مشرکوں سے پہلے نوح کی قوم نے، کنویں والوں نے اور ثمود نے، اور عاد نے، فرعون نے اور لوط کی قوم نے، اور ایکہ والوں یعنی شعیب کی قوم نے، اور تبع حمیری کی قوم نے جھٹلایا، ان سب قوموں نے اپنے رسولوں کو جھٹلایا، تو ان پر وہ وعید ثابت ہو گئی جس سے اللہ نے انہیں ان کے کفر پر ڈرایا تھا۔"
+    "قریش کے ان مشرکوں سے پہلے یہ سب جھٹلا چکے ہیں: نوح کی قوم، کنویں والے اور ثمود، [اور عاد اور فرعون اور لوط کے بھائی] (سورہ ق 50:13) – یعنی ان کی قوم –، [اور بن کے رہنے والے] – جو شعیب کی قوم ہیں –، [اور تُبّع کی قوم] – جو حمیری تھا –، [(غرض) ان سب نے پیغمبروں کو جھٹلایا] (سورہ ق 50:14)، تو ان پر وہ وعید ثابت ہو گئی جس سے اللہ نے انہیں ان کے کفر پر ڈرایا تھا۔"
    ],
-   "text": "قریش کے ان مشرکوں سے پہلے نوح کی قوم نے، کنویں والوں نے اور ثمود نے، اور عاد نے، فرعون نے اور لوط کی قوم نے، اور ایکہ والوں یعنی شعیب کی قوم نے، اور تبع حمیری کی قوم نے جھٹلایا، ان سب قوموں نے اپنے رسولوں کو جھٹلایا، تو ان پر وہ وعید ثابت ہو گئی جس سے اللہ نے انہیں ان کے کفر پر ڈرایا تھا۔",
+   "text": "قریش کے ان مشرکوں سے پہلے یہ سب جھٹلا چکے ہیں: نوح کی قوم، کنویں والے اور ثمود، [اور عاد اور فرعون اور لوط کے بھائی] (سورہ ق 50:13) – یعنی ان کی قوم –، [اور بن کے رہنے والے] – جو شعیب کی قوم ہیں –، [اور تُبّع کی قوم] – جو حمیری تھا –، [(غرض) ان سب نے پیغمبروں کو جھٹلایا] (سورہ ق 50:14)، تو ان پر وہ وعید ثابت ہو گئی جس سے اللہ نے انہیں ان کے کفر پر ڈرایا تھا۔",
    "backSentences": [
-    "Before these polytheists of Quraysh, the people of Nuh denied, and the companions of the well, and Thamud, and 'Ad and Pharaoh and the people of Lut, and the companions of the thicket, the people of Shu'ayb, and the people of Tubba' the Himyarite; all these peoples denied their messengers, so the threat with which Allah threatened them for their disbelief came true upon them."
+    "Before these polytheists of Quraysh all these have denied: the people of Nuh, the companions of the well and Thamud, “And 'Aad and Pharaoh and the brothers of Lot” [50:13, in the Sahih International translation] – that is, his people –, “and the dwellers of the forest” – who are the people of Shu'ayb –, “and the people of Tubba'” – who was the Himyarite –, “(in short) all of them denied the prophets” [50:14, Jalandhry's translation of the meanings, here in English], so the threat with which Allah threatened them for their disbelief came true upon them."
    ],
-   "backTranslation": "Before these polytheists of Quraysh, the people of Nuh denied, and the companions of the well, and Thamud, and 'Ad and Pharaoh and the people of Lut, and the companions of the thicket, the people of Shu'ayb, and the people of Tubba' the Himyarite; all these peoples denied their messengers, so the threat with which Allah threatened them for their disbelief came true upon them.",
+   "backTranslation": "Before these polytheists of Quraysh all these have denied: the people of Nuh, the companions of the well and Thamud, “And 'Aad and Pharaoh and the brothers of Lot” [50:13, in the Sahih International translation] – that is, his people –, “and the dwellers of the forest” – who are the people of Shu'ayb –, “and the people of Tubba'” – who was the Himyarite –, “(in short) all of them denied the prophets” [50:14, Jalandhry's translation of the meanings, here in English], so the threat with which Allah threatened them for their disbelief came true upon them.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -25249,7 +25367,52 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "50:13",
+     "sura": 50,
+     "aya": 13,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور عاد اور فرعون اور لوط کے بھائی",
+     "ar": "وَعَادٌ وَفِرْعَوْنُ وَإِخْوَانُ لُوطٍ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "50:14",
+     "sura": 50,
+     "aya": 14,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور بن کے رہنے والے",
+     "ar": "وَأَصْحَابُ الْأَيْكَةِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "50:14",
+     "sura": 50,
+     "aya": 14,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور تُبّع کی قوم",
+     "ar": "وَقَوْمُ تُبَّعٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "50:14",
+     "sura": 50,
+     "aya": 14,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "(غرض) ان سب نے پیغمبروں کو جھٹلایا",
+     "ar": "كُلٌّ كَذَّبَ الرُّسُلَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:50:17",
@@ -35137,13 +35300,13 @@
    "id": "quran:106:3",
    "ar": "فليشكروا، وليعبدوا رب هذا البيت -وهو الكعبة- الذي شرفوا به، وليوحدوه ويخلصوا له العبادة.",
    "sentences": [
-    "پس انہیں چاہیے کہ شکر کریں، اور اس گھر کے رب کی عبادت کریں، اور وہ کعبہ ہے، جس سے انہیں عزت ملی، اور اسے یکتا مانیں اور اسی کے لیے عبادت کو خالص کریں۔"
+    "پس وہ شکر کریں، اور [لوگوں کو چاہیئے کہ (اس نعمت کے شکر میں) اس گھر کے مالک کی عبادت کریں] (سورہ قریش 106:3)، اور وہ کعبہ ہے، جس سے انہیں عزت ملی، اور اسے یکتا مانیں اور اسی کے لیے عبادت کو خالص کریں۔"
    ],
-   "text": "پس انہیں چاہیے کہ شکر کریں، اور اس گھر کے رب کی عبادت کریں، اور وہ کعبہ ہے، جس سے انہیں عزت ملی، اور اسے یکتا مانیں اور اسی کے لیے عبادت کو خالص کریں۔",
+   "text": "پس وہ شکر کریں، اور [لوگوں کو چاہیئے کہ (اس نعمت کے شکر میں) اس گھر کے مالک کی عبادت کریں] (سورہ قریش 106:3)، اور وہ کعبہ ہے، جس سے انہیں عزت ملی، اور اسے یکتا مانیں اور اسی کے لیے عبادت کو خالص کریں۔",
    "backSentences": [
-    "So let them give thanks and worship the Lord of this House, the Ka'bah, through which they were honoured, affirm His oneness and make worship sincerely His."
+    "So let them give thanks, and “Let them worship the Lord of this House,” [106:3, in the Sahih International translation] and it is the Ka'bah, through which they were honoured, and let them affirm His oneness and make worship sincerely His."
    ],
-   "backTranslation": "So let them give thanks and worship the Lord of this House, the Ka'bah, through which they were honoured, affirm His oneness and make worship sincerely His.",
+   "backTranslation": "So let them give thanks, and “Let them worship the Lord of this House,” [106:3, in the Sahih International translation] and it is the Ka'bah, through which they were honoured, and let them affirm His oneness and make worship sincerely His.",
    "glossaryTerms": [
     "m.ibadah",
     "m.kabah"
@@ -35151,7 +35314,19 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "106:3",
+     "sura": 106,
+     "aya": 3,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "لوگوں کو چاہیئے کہ (اس نعمت کے شکر میں) اس گھر کے مالک کی عبادت کریں",
+     "ar": "فَلْيَعْبُدُوا رَبَّ هَٰذَا الْبَيْتِ"
+    }
+   ]
   },
   {
    "id": "quran:107:4",
