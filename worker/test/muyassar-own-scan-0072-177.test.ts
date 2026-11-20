@@ -5,7 +5,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { ownAyahRuns, neighbourhood, wordingRuns, declaredSpans, OWN_RADIUS, MIN_OWN_RUN } from '../../scripts/translate/muyassar-own-scan.mjs'
+import { ownAyahRuns, neighbourhood, wordingRuns, wholeAyahRuns, declaredSpans, OWN_RADIUS, MIN_OWN_RUN, MIN_WHOLE } from '../../scripts/translate/muyassar-own-scan.mjs'
 // @ts-expect-error a plain .mjs script
 import { checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms } from '../../scripts/translate/check.mjs'
 
@@ -331,5 +331,153 @@ describe('decision 201 (b): the runs the scan did not see', () => {
     // a particle opening the Muyassar's clause at the trailing edge, after five ayah words with one inserted: no run
     expect(fake('قال باء جيم زيد دال هاء راء وقد فعل', 'quran:1:1')).toEqual([])
     expect(fake('قال باء جيم زيد دال هاء راء وقد زاي', 'quran:1:1')[0].words).toHaveLength(7)
+  })
+})
+
+// Decisions 206 and 207. The ayat of 26 and 27:15 are the source's text (source أ), and the Muyassar's words are its text for those ayat, whole or
+// in excerpts (the Hausa 77–79 review, and pt 27:15 of the decision 204 review); the ayat of suras 10–14 are made-up.
+const R206: Record<string, string> = {
+  '26:124': 'إِذْ قَالَ لَهُمْ أَخُوهُمْ هُودٌ أَلَا تَتَّقُونَ',
+  '26:125': 'إِنِّي لَكُمْ رَسُولٌ أَمِينٌ',
+  '26:126': 'فَاتَّقُوا اللَّهَ وَأَطِيعُونِ',
+  '26:127': 'وَمَا أَسْأَلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ إِنْ أَجْرِيَ إِلَّا عَلَىٰ رَبِّ الْعَالَمِينَ',
+  '26:137': 'إِنْ هَٰذَا إِلَّا خُلُقُ الْأَوَّلِينَ',
+  '26:138': 'وَمَا نَحْنُ بِمُعَذَّبِينَ',
+  '26:139': 'فَكَذَّبُوهُ فَأَهْلَكْنَاهُمْ ۗ إِنَّ فِي ذَٰلِكَ لَآيَةً ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ',
+  '26:142': 'إِذْ قَالَ لَهُمْ أَخُوهُمْ صَالِحٌ أَلَا تَتَّقُونَ',
+  '26:143': 'إِنِّي لَكُمْ رَسُولٌ أَمِينٌ',
+  '26:217': 'وَتَوَكَّلْ عَلَى الْعَزِيزِ الرَّحِيمِ',
+  '26:218': 'الَّذِي يَرَاكَ حِينَ تَقُومُ',
+  '26:219': 'وَتَقَلُّبَكَ فِي السَّاجِدِينَ',
+  '26:225': 'أَلَمْ تَرَ أَنَّهُمْ فِي كُلِّ وَادٍ يَهِيمُونَ',
+  '26:226': 'وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ',
+  '27:15': 'وَلَقَدْ آتَيْنَا دَاوُودَ وَسُلَيْمَانَ عِلْمًا ۖ وَقَالَا الْحَمْدُ لِلَّهِ الَّذِي فَضَّلَنَا عَلَىٰ كَثِيرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِينَ',
+  '10:1': 'سين صاد ضاد طاء ظاء أفلا عين',
+  '11:1': 'سين ۖ صاد ضاد',
+  '11:2': 'طاء ظاء عين غين',
+  '11:3': 'حاء خاء دال راء زاي كاف',
+  '12:1': 'سين صاد ضاد',
+  '12:6': 'طاء ظاء عين',
+  '13:1': 'في طاء ظاء عين',
+  '13:2': 'طاء ظاء عين ألا',
+  '14:1': 'طاء ظاء عين',
+  '14:2': 'ملء حشو سطر',
+  '14:3': 'طاء ظاء عين',
+}
+for (let k = 2; k <= 5; k++) R206[`12:${k}`] = `ملء${k} حشو${k} سطر${k} زيد${k}`
+const r206 = { ayahText: (ref: string) => R206[ref] }
+const scan206 = (ar: string, id: string, extra: Record<string, unknown> = {}) => ownAyahRuns({ id, ar, text: 'Text.', ...extra }, r206) as Run[]
+const M124 = 'إذ قال لهم أخوهم هود: ألا تخشون الله فتخلصوا له العبادة؟ إني مرسَل إليكم لهدايتكم وإرشادكم، حفيظ على رسالة الله، أبلِّغها لكم كما أمرني ربي، فخافوا عقاب الله وأطيعوني فيما جئتكم به من عند الله. وما أطلب منكم على إرشادكم إلى التوحيد أيَّ نوع من أنواع الأجر، ما أجري إلا على رب العالمين.'
+
+describe('decision 206 (a): «ألا» and «أفلا» opening the Muyassar\'s clause drop from a run\'s last word', () => {
+  it('26:124–127 «إذ قال لهم أخوهم هود: ألا تخشون …», and 26:142 «… أخوهم صالح ألا تخشون»: five words, no run', () => {
+    for (const id of ['quran:26:124', 'quran:26:125', 'quran:26:126', 'quran:26:127']) expect(scan206(M124, id)).toEqual([])
+    expect(scan206('إذ قال لهم أخوهم صالح: ألا تخشون عقاب الله، فتُفرِدونه بالعبادة؟', 'quran:26:142')).toEqual([])
+    // followed by the ayah's own next word, «ألا» is the ayah's and the run stands (the whole ayah, seven words)
+    expect(scan206('إذ قال لهم أخوهم صالح: ألا تتقون الله', 'quran:26:142')[0].words).toHaveLength(7)
+  })
+
+  it('«أفلا» as well; inside a run it stays («تعبدونها من دون الله أفلا تعقلون», 21:66)', () => {
+    expect(scan206('قال سين صاد ضاد طاء ظاء أفلا تتفكرون', 'quran:10:1')).toEqual([])
+    expect(scan206('قال سين صاد ضاد طاء ظاء أفلا عين ثم', 'quran:10:1')[0].words).toHaveLength(7)
+  })
+})
+
+describe('decision 206 (b): a whole ayah of three words or more that the Muyassar restates', () => {
+  it('the Hausa 77–79 rows: 26:138 «وما نحن بمعذبين», 26:218 «الذي يراك حين تقوم», 26:226 «وأنهم يقولون ما لا يفعلون»', () => {
+    expect(MIN_WHOLE).toBe(3)
+    const r138 = scan206('وقالوا: ما هذا الذي نحن عليه إلا دين الأولين وعاداتهم، وما نحن بمعذبين على ما نفعل مما حَذَّرْتنا منه من العذاب.', 'quran:26:138')
+    expect(r138).toHaveLength(1)
+    expect(r138[0].text).toBe('وما نحن بمعذبين')
+    expect(r138[0].refs).toEqual(['26:138 (own)'])
+    expect(r138[0].why).toEqual(['whole'])
+    // the row of 26:137 shares the text: 26:138 is its neighbour
+    expect(scan206('وقالوا: ما هذا الذي نحن عليه إلا دين الأولين وعاداتهم، وما نحن بمعذبين على ما نفعل.', 'quran:26:137')[0].refs).toEqual(['26:138 (±1)'])
+    const r218 = scan206('وفَوِّضْ أمرك إلى الله العزيز الذي لا يغالَب ولا يُقْهَر، الرحيم الذي لا يخذل أولياءه، وهو الذي يراك حين تقوم للصلاة وحدك في جوف الليل', 'quran:26:218')
+    expect(r218.map((r) => r.text)).toEqual(['الذي يراك حين تقوم'])
+    const r226 = scan206('ألم تر - أيها النبي - أنهم يذهبون كالهائم على وجهه، وأنهم يقولون ما لا يفعلون، يبالغون في مدح أهل الباطل', 'quran:26:226')
+    expect(r226.map((r) => r.text)).toEqual(['وأنهم يقولون ما لا يفعلون'])
+    expect(r226[0].words).toHaveLength(5)
+  })
+
+  it('a three-word ayah the Muyassar does not restate whole is quiet (26:126 «فاتقوا الله وأطيعون» for «فخافوا عقاب الله وأطيعوني»)', () => {
+    expect(scan206(M124, 'quran:26:126')).toEqual([])
+    // two of its three words are no whole ayah either
+    expect(scan206('قال سين صاد ثم', 'quran:12:1')).toEqual([])
+    expect(scan206('قال سين صاد زيد ثم', 'quran:12:1')).toEqual([])
+  })
+
+  it('up to two inserted words, under the same rules: a particle or preposition cuts, three words cut, a stop cuts', () => {
+    expect(scan206('قال سين زيد صاد ضاد ثم', 'quran:12:1')[0].inserted).toEqual([['زيد']])
+    expect(scan206('قال سين زيد عمرو صاد ضاد ثم', 'quran:12:1')[0].text).toBe('سين زيد عمرو صاد ضاد')
+    expect(scan206('قال سين زيد صاد عمرو ضاد ثم', 'quran:12:1')).toHaveLength(1)
+    expect(scan206('قال سين زيد صاد عمرو ضاد بكر ثم', 'quran:12:1')[0].words).toHaveLength(3)
+    expect(scan206('قال سين زيد عمرو بكر صاد ضاد ثم', 'quran:12:1')).toEqual([])
+    expect(scan206('قال سين زيد صاد عمرو بكر ضاد ثم', 'quran:12:1')).toEqual([])
+    expect(scan206('قال سين لهم صاد ضاد ثم', 'quran:12:1')).toEqual([])
+    expect(scan206('قال سين قد صاد ضاد ثم', 'quran:12:1')).toEqual([])
+    expect(scan206('قال سين زيد. صاد ضاد ثم', 'quran:12:1')).toEqual([])
+    // two shorter runs that touch are not one whole ayah when «و» differs between them (6:85 «… وإلياس، وكل هؤلاء الأنبياء من الصالحين»)
+    expect(scan206('قال حاء خاء دال وراء زاي كاف ثم', 'quran:11:3')).toEqual([])
+    expect(scan206('قال حاء خاء دال راء زاي كاف ثم', 'quran:11:3')).toHaveLength(1)
+    expect(scan206('قال وطاء ظاء عين غين ثم', 'quran:11:2')[0].why).toEqual(['conj', 'whole'])
+  })
+
+  it('the ayah\'s stop marks are no words; its edges are read as a run\'s (decisions 182, 184, 206 (a))', () => {
+    expect(scan206('قال سين صاد ضاد ثم', 'quran:11:1')[0].text).toBe('سين صاد ضاد')
+    // a leading preposition governed by the Muyassar's word before it is the Muyassar's: the ayah is not restated whole
+    expect(scan206('قال في طاء ظاء عين', 'quran:13:1')).toEqual([])
+    expect(scan206('في طاء ظاء عين', 'quran:13:1')[0].words).toHaveLength(4)
+    // a trailing «ألا» that opens the Muyassar's clause, likewise
+    expect(scan206('قال طاء ظاء عين ألا تخشون', 'quran:13:2')).toEqual([])
+    expect(scan206('قال طاء ظاء عين ألا', 'quran:13:2')[0].words).toHaveLength(4)
+  })
+
+  it('read among the explained ayat and the four on each side, not farther (12:6 is five from 12:1)', () => {
+    expect(scan206('قال طاء ظاء عين ثم', 'quran:12:2')[0].refs).toEqual(['12:6 (±4)'])
+    expect(scan206('قال طاء ظاء عين ثم', 'quran:12:1')).toEqual([])
+    expect(wholeAyahRuns('قال طاء ظاء عين ثم', 12, neighbourhood('quran:12:1', r206, Infinity))).toEqual([])
+  })
+
+  it('declared, it is quiet: an `ar` that says it (the human text\'s footnote mark does not matter, decision 74), a partial quote, the Arabic bytes kept', () => {
+    const ar = 'وقالوا: وما نحن بمعذبين على ما نفعل.'
+    expect(scan206(ar, 'quran:26:138', { humanQuotes: [{ kind: 'ayah', ref: '26:138', ar: 'وَمَا نَحْنُ بِمُعَذَّبِينَ', text: 'E não seremos castigados.[1]', span: true }] })).toEqual([])
+    expect(scan206(ar, 'quran:26:138', { partialQuotes: [{ ref: '26:138', ar: 'وما نحن بمعذبين' }] })).toEqual([])
+    expect(scan206(ar, 'quran:26:138', { text: 'انہوں نے کہا: وما نحن بمعذبين' })).toEqual([])
+    // a quote of other words does not hide it
+    expect(scan206(ar, 'quran:26:138', { partialQuotes: [{ ref: '26:137', ar: 'إن هذا إلا خلق الأولين' }] })).toHaveLength(1)
+    // a quote of a part of it leaves the rest undeclared, and the run says which words (ms 3:87 quotes all but «أولئك»)
+    const part = scan206('قال طاء ظاء عين غين ثم', 'quran:11:2', { partialQuotes: [{ ref: '11:2', ar: 'ظاء عين غين' }] }) as (Run & { undeclared?: string[] })[]
+    expect(part).toHaveLength(1)
+    expect(part[0].undeclared).toEqual(['طاء'])
+    expect((scan206(ar, 'quran:26:138')[0] as Run & { undeclared?: string[] }).undeclared).toBeUndefined()
+  })
+
+  it('two ayat with the same words: the nearer one names the run (109:3 and 109:5)', () => {
+    expect(scan206('قال طاء ظاء عين ثم', 'quran:14:3')[0].refs).toEqual(['14:3 (own)'])
+  })
+
+  it('a whole ayah inside a run of six or more is that run, reported once', () => {
+    const found = scan206('قال إذ قال لهم أخوهم صالح ألا تتقون ثم', 'quran:26:142')
+    expect(found).toHaveLength(1)
+    expect(found[0].why).toEqual([])
+  })
+})
+
+describe('decision 207 (a): a preposition joined to its noun between two adjacent ayah words is an inserted word', () => {
+  it('pt 27:15 «… الذي فضلنا بهذا على كثير من عباده المؤمنين»: one run of ten ayah words', () => {
+    const r = scan206('ولقد آتينا داود وسليمان علمًا فعملا به، وقالا الحمد لله الذي فضَّلنا بهذا على كثير من عباده المؤمنين. وفي الآية دليل على شرف العلم، وارتفاع أهله.', 'quran:27:15')
+    expect(r).toHaveLength(1)
+    expect(r[0].text).toBe('وقالا الحمد لله الذي فضلنا بهذا على كثير من عباده المؤمنين')
+    expect(r[0].words).toHaveLength(10)
+    expect(r[0].inserted).toEqual([['بهذا']])
+  })
+
+  it('two joined words («بالله ورسوله») do not cut; a bare preposition with its pronoun («به») does, and at the run\'s edge the phrase is the Muyassar\'s', () => {
+    expect(fake('قال غين فاء قاف بالله ورسوله كاف لام ميم ثم', 'quran:5:1')[0].inserted).toEqual([['بالله', 'ورسوله']])
+    expect(fake('قال غين فاء قاف للناس كاف لام ميم ثم', 'quran:5:1')[0].inserted).toEqual([['للناس']])
+    expect(scan206('وقالا الحمد لله الذي فضلنا به على كثير من عباده المؤمنين', 'quran:27:15')).toEqual([])
+    // 200 (b): five ayah words, then «بهذا» at the edge with the Muyassar's own word after it
+    expect(scan206('وقالا الحمد لله الذي فضلنا بهذا العلم', 'quran:27:15')).toEqual([])
   })
 })
