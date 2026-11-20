@@ -1985,6 +1985,180 @@
    "how": "transliteration",
    "status": "draft",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "name.wahb": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Wahb ibn Munabbih",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujahid",
+   "render": "Mujahid",
+   "back": "Mujahid",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "ad-Dahhak",
+   "render": "ad-Dahhak",
+   "back": "ad-Dahhak",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "Ata",
+   "render": "Ata",
+   "back": "Ata",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "Atiyyah",
+   "render": "Atiyyah",
+   "back": "Atiyyah",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.matar": {
+   "ar": "مطر الوراق",
+   "translit": "Matar al-Warraq",
+   "render": "Matar al-Warraq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Sa'id ibn Jubayr",
+   "render": "Sa'id ibn Jubayr",
+   "back": "Sa'id ibn Jubayr",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddi",
+   "render": "as-Suddi",
+   "back": "as-Suddi",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zayd",
+   "back": "Ibn Zayd",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-A'mash",
+   "render": "al-A'mash",
+   "back": "al-A'mash",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqiq",
+   "render": "Shaqiq",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abu Wa'il",
+   "render": "Abu Wa'il",
+   "back": "Abu Wa'il",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyya",
+   "render": "Zakariyya",
+   "back": "Zakariyya",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathir",
+   "render": "Ibn Kathir",
+   "back": "Ibn Kathir",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn Uthaymin",
+   "render": "Ibn Uthaymin",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Sa'di",
+   "render": "as-Sa'di",
+   "back": "as-Sa'di",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.khalil": {
+   "ar": "الخليل",
+   "translit": "al-Khalil",
+   "render": "al-Khalil",
+   "back": "al-Khalil",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islam",
+   "render": "Shaykh al-Islam",
+   "back": "Shaykh al-Islam",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "at-Tabarani",
+   "render": "at-Tabarani",
+   "back": "at-Tabarani",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (so), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Somali names write them"
   }
  },
  "templates": {
