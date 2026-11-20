@@ -1405,15 +1405,12 @@
    "back": "Hafsah"
   },
   "name.qatadah": {
-   "ar": "قتادة",
-   "arForms": [
-    "قتادة بن ملحان"
-   ],
-   "translit": "Qatādah",
+   "ar": "قتادة بن ملحان",
+   "translit": "Qatādah ibn Milḥān",
    "render": "Katade",
    "back": "Qatadah",
    "how": "transliteration",
-   "note": "Qatādah ibn Milḥān, a Companion (the grade/takhrij lines); its Arabic «قتادة» is also name.qatadahtabii's, and the person check reads both by that word, so the two share one rendering: «Katade», the usual Bosnian form (the Opus review of the Bosnian names sharh, 2026-11-20; it was «Qatadah», which no Bosnian data shows)"
+   "note": "Qatādah ibn Milḥān, a Companion: the grade and takhrij lines of HadeethEnc 10108 («حديث قتادة صحيح»، «حديث قتادة بن ملحان رواه …»; the grammar's key «qatadah» reads both). Keyed by his full name alone: the bare «قتادة» of the names cards' tafsir is the tābiʿī Qatādah ibn Diʿāmah (name.qatadahtabii), so «قتادة بن ملحان» is not a form of the bare word (decision 199 (ب)). One Arabic name, one rendering with him; «Katade», the usual Bosnian form (the Opus review of the Bosnian names sharh, 2026-11-20)"
   },
   "name.rabiah": {
    "ar": "ربيعة بن عامر",

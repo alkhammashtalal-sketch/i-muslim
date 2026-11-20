@@ -3,6 +3,7 @@
 // which and why). Storage, network and the app's files come in as dependencies (web/src/native/boot.ts gives the real
 // ones), so worker/test/native-device.test.ts runs all of it with fakes.
 import type { Meaning } from '../../../shared/api'
+import { meaningExcluded } from '../../../shared/meaning-exclusions'
 import {
   adhkarLang,
   asbabFrom,
@@ -82,6 +83,16 @@ export const editionOf = (m: SuraMeanings) => {
   return first ? [first.translator, first.source_key ?? '', first.version ?? ''].join('|') : ''
 }
 
+/** A sura's downloaded meanings without the ones shared/meaning-exclusions.json hides (decisions-1.3 #202 (ب)). */
+export function withoutExcluded(m: SuraMeanings | null): SuraMeanings | null {
+  if (!m) return m
+  const drop = Object.keys(m.meanings).filter((a) => meaningExcluded(m.lang, m.sura, Number(a), (m.meanings[a] as Meaning).source_key))
+  if (!drop.length) return m
+  const meanings = { ...m.meanings }
+  for (const a of drop) delete meanings[a]
+  return { ...m, meanings }
+}
+
 export function createOffline(d: OfflineDeps) {
   const now = d.now ?? Date.now
   const timeoutMs = d.timeoutMs ?? 8000
@@ -108,7 +119,9 @@ export function createOffline(d: OfflineDeps) {
     const key = `${lang}/${n}`
     let p = meaningMemo.get(key)
     if (!p) {
-      p = d.kv.get(`meanings/${lang}/${n}.json`).then((s) => parse<SuraMeanings>(s), () => null)
+      // A meaning hidden since it was downloaded (shared/meaning-exclusions.json, decisions-1.3 #202 (ب)) is not shown
+      // from the device's copy either: the ayah then reads as the Worker now serves it.
+      p = d.kv.get(`meanings/${lang}/${n}.json`).then((s) => withoutExcluded(parse<SuraMeanings>(s)), () => null)
       meaningMemo.set(key, p)
     }
     return p

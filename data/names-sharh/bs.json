@@ -2062,8 +2062,14 @@
      "tr": "On je Onaj koji je oduvijek, i ostat će, opisan veličanstvom, ljepotom i savršenstvom."
     },
     "deep.2": {
-     "tr": "Tvoja riječ je istina: ono što si rekao je iskrenost, istina i pravda, «laž joj ne može prići ni sprijeda ni ozada»",
+     "tr": "«Tvoje riječi su istina»: ono što si rekao je iskrenost, istina i pravda, «laž joj ne može prići ni sprijeda ni ozada»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Tvoje riječi su istina",
+       "source": "hadith:8285",
+       "translator": "HadeethEnc"
+      },
       {
        "kind": "human",
        "text": "laž joj ne može prići ni sprijeda ni ozada",

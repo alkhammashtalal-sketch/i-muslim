@@ -61,11 +61,15 @@ describe('the language-barrier audit (add-on 0072-add160)', () => {
     for (const c of Object.values(r.rows.en)) expect(c.englishOnly).toBe(0)
   })
 
-  it('the meanings of the ayat are human in all 31 other languages (QuranEnc and the Ayat archive)', () => {
+  it('the meanings of the ayat are human in all 31 other languages (QuranEnc and the Ayat archive), but those hidden', () => {
+    // shared/meaning-exclusions.json (decisions-1.3 #202 (ب)): Hausa 27:48–55 shows Sahih International, said in `via`
+    const hidden: Record<string, number> = { ha: 8 }
     for (const l of r.langs.filter((x) => x !== 'ar')) {
       const m = r.rows[l].ayah.fields.meaning
       expect(m.total, l).toBe(6236)
-      expect(m.human, l).toBe(6236)
+      expect(m.human, l).toBe(6236 - (hidden[l] ?? 0))
+      expect(m.englishOnly, l).toBe(hidden[l] ?? 0)
+      expect(r.via[l]?.['ayah.meaning:hidden-202'] ?? 0, l).toBe(hidden[l] ?? 0)
     }
   })
 

@@ -13,8 +13,13 @@
 //
 // Russian and Italian alone (add-on 0072-add158 §1.6; data/processed/meanings-add158.jsonl), 12,472 new rows:
 //   node scripts/index/load-translations.mjs --add158   writes data/processed/ayah_translations-add158.sql
+//
+// The rows of shared/meaning-exclusions.json (decisions-1.3 #202 (ب): a meaning that belongs to another ayah) are left
+// out of the SQL; the .jsonl stays as the source gave it. Rows already on a D1 are not deleted: the Worker does not
+// serve them (worker/src/meaning.ts).
 import fs from 'node:fs';
 import path from 'node:path';
+import { meaningExcluded } from './meaning-exclusions.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const ADD60 = process.argv.includes('--add60');
@@ -23,7 +28,9 @@ const PART = ADD60 ? '-add60' : ADD158 ? '-add158' : '';
 const MEANINGS = path.join(ROOT, PART ? `data/processed/meanings${PART}.jsonl` : 'data/processed/meanings.jsonl');
 if (PART && !fs.existsSync(MEANINGS)) throw new Error(`data/processed/meanings${PART}.jsonl is missing: run scripts/ingest/quranenc-build.mjs`);
 const v7 = fs.existsSync(MEANINGS);
-const rows = fs.readFileSync(v7 ? MEANINGS : path.join(ROOT, 'data/processed/ayah_translations.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+const read = fs.readFileSync(v7 ? MEANINGS : path.join(ROOT, 'data/processed/ayah_translations.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+const rows = read.filter((r) => !meaningExcluded(r));
+if (rows.length < read.length) console.log(`${read.length - rows.length} rows left out by shared/meaning-exclusions.json`);
 const n = (x) => (x == null ? 'NULL' : q(x));
 const q = (s) => `'${String(s).replace(/'/g, "''")}'`;
 const out = [];

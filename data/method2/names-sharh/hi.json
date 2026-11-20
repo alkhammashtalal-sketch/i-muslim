@@ -7709,8 +7709,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "और तेरा कथन सत्य है: जो तूने कहा वह सच, सत्य और न्याय है, «झूठ न इसके आगे से आ सकता है और न इसके पीछे से»",
+          "tr": "और «तेरी बात सत्य है»: जो तूने कहा वह सच, सत्य और न्याय है, «झूठ न इसके आगे से आ सकता है और न इसके पीछे से»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "तेरी बात सत्य है",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "झूठ न इसके आगे से आ सकता है और न इसके पीछे से",
@@ -7723,13 +7729,21 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; English reviewed file as pivot)",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (hi), 2026-11-19",
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
           "translatorBack": "And Your word is the truth; what You said is honesty, truth and justice, «falsehood cannot come to it from before it nor from behind it»",
-          "back": "And Your word is the truth: what You said is truthful, true and just, «falsehood cannot come to it from before it or from behind it»",
+          "back": "And «Your word is true»: what You said is true, truth and justice, «falsehood cannot come to it from before it nor from behind it»",
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item (flag 6): «الحق» here is said of His word, a common noun; the COMMON_NOUN entry of the ms review is now on this branch (sharh-check.mjs), so the plain word, not «(अल-हक़्क़)»"
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («तेरी बात सत्य है»), our «… is the truth» before the colon taken out; the rest as reviewed | earlier review: item (flag 6): «الحق» here is said of His word, a common noun; the COMMON_NOUN entry of the ms review is now on this branch (sharh-check.mjs), so the plain word, not «(अल-हक़्क़)»"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is HadeethEnc's own span of 8285 in the language, letter for letter in data/raw/hadeethenc/hi/8285.json, and says only «وقولك الحق»; the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates «قولك» or «الحق» outside the quote; 41:42 quote unchanged; grammar fine."
           }
         },
         {

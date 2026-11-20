@@ -8556,8 +8556,18 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 8285",
      "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-     "tr": "Sənin sözün haqdır, dediyin doğruluq, haqq və ədalətdir, «Batil ona nə önündən, nə də arxasından gələ bilməz»",
+     "tr": "«وقولُك الحقُّ»: Sənin dediyin doğruluq, haqq və ədalətdir, «Batil ona nə önündən, nə də arxasından gələ bilməz»",
      "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وقولُك الحقُّ",
+       "source": "hadith:8285",
+       "en": {
+        "text": "Your speech is the Truth",
+        "source": "hadeethenc:8285",
+        "translator": "HadeethEnc"
+       }
+      },
       {
        "kind": "human",
        "text": "Batil ona nə önündən, nə də arxasından gələ bilməz",
@@ -8566,16 +8576,25 @@
        "span": true
       }
      ],
-     "back": "Your word is the truth; what You said is truthfulness, truth and justice, «Falsehood cannot come to it from before it or from behind it»",
+     "back": "«وقولُك الحقُّ» (Your speech is the Truth): what You said is truthfulness, truth and justice, «Falsehood cannot come to it from before it or from behind it»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (az), 2026-11-20",
+     "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
      "translatorBack": "Your word is true, what you said is truth, right and justice, «falsehood cannot come to it from before it or from behind it»",
      "review": {
       "status": "pass",
-      "fixed": false
+      "fixed": true,
+      "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; HadeethEnc has no text of 8285 in the language, so the words stay Arabic with HadeethEnc's English «Your speech is the Truth» beside (decision 135 (ب)); our «… is the truth» before the colon taken out; the rest as reviewed"
+     },
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+       "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+       "at": "2026-11-20",
+       "model": "claude-sonnet-5-5",
+       "result": "pass",
+       "note": "Decision 199 (ب) check: the run is the Arabic «وقولُك الحقُّ» exactly (no human 8285 text in the language in data/raw); the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates the run; 41:42 quote unchanged; grammar fine."
      }
     },
     {

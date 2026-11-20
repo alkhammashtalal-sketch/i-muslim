@@ -7578,8 +7578,18 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "E la Tua parola è la verità: ciò che hai detto è veridico, vero e giusto, «in ogni sua parte inaccessibile al falso»",
+          "tr": "«وقولُك الحقُّ»: ciò che hai detto è veridico, vero e giusto, «in ogni sua parte inaccessibile al falso»",
           "quotes": [
+            {
+              "kind": "arabic",
+              "text": "وقولُك الحقُّ",
+              "source": "hadith:8285",
+              "en": {
+                "text": "Your speech is the Truth",
+                "source": "hadeethenc:8285",
+                "translator": "HadeethEnc"
+              }
+            },
             {
               "kind": "human",
               "text": "in ogni sua parte inaccessibile al falso",
@@ -7588,13 +7598,26 @@
               "span": true
             }
           ],
-          "back": "And Your word is the truth: what You have said is truthful, true and just, «in every part inaccessible to falsehood»",
+          "back": "«وقولُك الحقُّ» (Your speech is the Truth): what You have said is truthful, true and just, «in every part of it inaccessible to falsehood»",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19",
-          "translatorBack": "And Your word is the truth: what You have said is truthful, true and just, «in every part inaccessible to falsehood»"
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "translatorBack": "And Your word is the truth: what You have said is truthful, true and just, «in every part inaccessible to falsehood»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; HadeethEnc has no text of 8285 in the language, so the words stay Arabic with HadeethEnc's English «Your speech is the Truth» beside (decision 135 (ب)); our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is the Arabic «وقولُك الحقُّ» exactly (no human 8285 text in the language in data/raw); the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates the run; 41:42 quote unchanged; grammar fine."
+          }
         },
         {
           "id": "name-25.deep.3",
