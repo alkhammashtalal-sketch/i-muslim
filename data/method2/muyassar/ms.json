@@ -6681,20 +6681,35 @@
    "id": "quran:2:251",
    "ar": "فهزموهم بإذن الله، وقتل داود -عليه السلام- جالوتَ قائدَ الجبابرة، وأعطى الله عز وجل داود بعد ذلك الملك والنبوة في بني إسرائيل، وعَلَّمه مما يشاء من العلوم. ولولا أن يدفع الله ببعض الناس -وهم أهل الطاعة له والإيمان به- بعضًا، وهم أهل المعصية لله والشرك به، لفسدت الأرض بغلبة الكفر، وتمكُّن الطغيان، وأهل المعاصي، ولكن الله ذو فضل على المخلوقين جميعًا.",
    "sentences": [
-    "Maka mereka mengalahkan mereka dengan izin Allah, dan Daud alaihissalam membunuh Jalut, ketua para penindas, dan selepas itu Allah Azza wa Jalla memberikan kepada Daud kerajaan dan kenabian dalam kalangan Bani Israil, dan mengajarkannya sebahagian daripada ilmu yang Dia kehendaki.",
+    "“Oleh sebab itu, mereka dapat mengalahkan tentera Jalut dengan izin Allah, dan Nabi Daud (yang turut serta dalam tentera Talut) membunuh Jalut” [al-Baqarah 2:251, terjemahan makna Basmeih], ketua para penindas, dan selepas itu Allah Azza wa Jalla memberikan kepada Daud kerajaan dan kenabian dalam kalangan Bani Israil, dan mengajarkannya sebahagian daripada ilmu yang Dia kehendaki.",
     "Dan sekiranya Allah tidak menolak, dengan perantaraan sebahagian manusia -iaitu orang-orang yang taat kepada-Nya dan beriman kepada-Nya-, sebahagian yang lain, iaitu orang-orang yang menderhakai Allah dan melakukan syirik terhadap-Nya, nescaya binasalah bumi dengan kemenangan kekufuran, penguasaan kezaliman dan orang-orang yang bermaksiat, tetapi Allah memiliki kurnia ke atas semua makhluk."
    ],
-   "text": "Maka mereka mengalahkan mereka dengan izin Allah, dan Daud alaihissalam membunuh Jalut, ketua para penindas, dan selepas itu Allah Azza wa Jalla memberikan kepada Daud kerajaan dan kenabian dalam kalangan Bani Israil, dan mengajarkannya sebahagian daripada ilmu yang Dia kehendaki. Dan sekiranya Allah tidak menolak, dengan perantaraan sebahagian manusia -iaitu orang-orang yang taat kepada-Nya dan beriman kepada-Nya-, sebahagian yang lain, iaitu orang-orang yang menderhakai Allah dan melakukan syirik terhadap-Nya, nescaya binasalah bumi dengan kemenangan kekufuran, penguasaan kezaliman dan orang-orang yang bermaksiat, tetapi Allah memiliki kurnia ke atas semua makhluk.",
+   "text": "“Oleh sebab itu, mereka dapat mengalahkan tentera Jalut dengan izin Allah, dan Nabi Daud (yang turut serta dalam tentera Talut) membunuh Jalut” [al-Baqarah 2:251, terjemahan makna Basmeih], ketua para penindas, dan selepas itu Allah Azza wa Jalla memberikan kepada Daud kerajaan dan kenabian dalam kalangan Bani Israil, dan mengajarkannya sebahagian daripada ilmu yang Dia kehendaki. Dan sekiranya Allah tidak menolak, dengan perantaraan sebahagian manusia -iaitu orang-orang yang taat kepada-Nya dan beriman kepada-Nya-, sebahagian yang lain, iaitu orang-orang yang menderhakai Allah dan melakukan syirik terhadap-Nya, nescaya binasalah bumi dengan kemenangan kekufuran, penguasaan kezaliman dan orang-orang yang bermaksiat, tetapi Allah memiliki kurnia ke atas semua makhluk.",
    "backSentences": [
-    "So they defeated them by Allah's permission, and Daud, peace be upon him, killed Jalut, the leader of the tyrants, and after that Allah, Mighty and Majestic, gave Daud kingship and prophethood among the Children of Israel, and taught him some of the knowledge He willed.",
+    "Therefore, they were able to defeat the army of Jalut with Allah's permission, and Prophet Daud (who took part in the army of Talut) killed Jalut, the leader of the tyrants, and after that Allah, Mighty and Majestic, gave Daud kingdom and prophethood among the Children of Israel, and taught him some of the knowledge that He wills.",
     "And were it not that Allah repels, by means of some people -the people obedient to Him and believing in Him-, others, the people disobedient to Allah and associating partners with Him, the earth would be corrupted by the triumph of disbelief, the dominance of tyranny and the people of disobedience, but Allah has bounty upon all creatures."
    ],
-   "backTranslation": "So they defeated them by Allah's permission, and Daud, peace be upon him, killed Jalut, the leader of the tyrants, and after that Allah, Mighty and Majestic, gave Daud kingship and prophethood among the Children of Israel, and taught him some of the knowledge He willed. And were it not that Allah repels, by means of some people -the people obedient to Him and believing in Him-, others, the people disobedient to Allah and associating partners with Him, the earth would be corrupted by the triumph of disbelief, the dominance of tyranny and the people of disobedience, but Allah has bounty upon all creatures.",
+   "backTranslation": "Therefore, they were able to defeat the army of Jalut with Allah's permission, and Prophet Daud (who took part in the army of Talut) killed Jalut, the leader of the tyrants, and after that Allah, Mighty and Majestic, gave Daud kingdom and prophethood among the Children of Israel, and taught him some of the knowledge that He wills. And were it not that Allah repels, by means of some people -the people obedient to Him and believing in Him-, others, the people disobedient to Allah and associating partners with Him, the earth would be corrupted by the triumph of disbelief, the dominance of tyranny and the people of disobedience, but Allah has bounty upon all creatures.",
    "glossaryTerms": [
     "m.allah",
-    "m.as",
     "m.iman",
     "m.shirk"
+   ],
+   "termExceptions": {
+    "m.as": "the blessing after Daud stands inside the ayah wording quoted from Basmeih (decision 101: an interjection between the ayah's words), which is not cut"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:251",
+     "sura": 2,
+     "aya": 251,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Oleh sebab itu, mereka dapat mengalahkan tentera Jalut dengan izin Allah, dan Nabi Daud (yang turut serta dalam tentera Talut) membunuh Jalut",
+     "ar": "فَهَزَمُوهُم بِإِذْنِ اللَّهِ وَقَتَلَ دَاوُودُ جَالُوتَ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -16035,17 +16050,29 @@
    "id": "quran:4:159",
    "ar": "وإنه لا يبقى أحدٌ من أهل الكتاب بعد نزول عيسى آخر الزمان إلا آمن به قبل موته عليه السلام، ويوم القيامة يكون عيسى -عليه السلام- شهيدًا بتكذيب مَن كذَّبه، وتصديق مَن صدَّقه.",
    "sentences": [
-    "Dan sesungguhnya tidak ada seorang pun daripada Ahli Kitab yang tinggal selepas turunnya Isa pada akhir zaman melainkan beriman kepadanya sebelum wafatnya alaihissalam, dan pada Hari Kiamat Isa – alaihissalam – menjadi saksi atas pendustaan orang yang mendustakannya dan pembenaran orang yang membenarkannya."
+    "Dan sesungguhnya tidak ada seorang pun daripada Ahli Kitab yang tinggal selepas turunnya Isa pada akhir zaman melainkan beriman (bihi qabla mawtihi) alaihissalam, (wa-yawma l-qiyamati yakunu) Isa – alaihissalam – saksi atas pendustaan orang yang mendustakannya dan pembenaran orang yang membenarkannya."
    ],
-   "text": "Dan sesungguhnya tidak ada seorang pun daripada Ahli Kitab yang tinggal selepas turunnya Isa pada akhir zaman melainkan beriman kepadanya sebelum wafatnya alaihissalam, dan pada Hari Kiamat Isa – alaihissalam – menjadi saksi atas pendustaan orang yang mendustakannya dan pembenaran orang yang membenarkannya.",
+   "text": "Dan sesungguhnya tidak ada seorang pun daripada Ahli Kitab yang tinggal selepas turunnya Isa pada akhir zaman melainkan beriman (bihi qabla mawtihi) alaihissalam, (wa-yawma l-qiyamati yakunu) Isa – alaihissalam – saksi atas pendustaan orang yang mendustakannya dan pembenaran orang yang membenarkannya.",
    "backSentences": [
-    "And indeed none of the People of the Book will remain after the descent of Isa at the end of time except that he will believe in him before his death, peace be upon him, and on the Day of Resurrection Isa – peace be upon him – will be a witness to the denial of whoever denied him and the belief of whoever believed him."
+    "And indeed there will remain no one of the People of the Book after the descent of Jesus at the end of time except that he believes (bihi qabla mawtihi) peace be upon him, (wa-yawma l-qiyamati yakunu) Jesus - peace be upon him - a witness to the denial of those who denied him and the affirmation of those who affirmed him."
    ],
-   "backTranslation": "And indeed none of the People of the Book will remain after the descent of Isa at the end of time except that he will believe in him before his death, peace be upon him, and on the Day of Resurrection Isa – peace be upon him – will be a witness to the denial of whoever denied him and the belief of whoever believed him.",
+   "backTranslation": "And indeed there will remain no one of the People of the Book after the descent of Jesus at the end of time except that he believes (bihi qabla mawtihi) peace be upon him, (wa-yawma l-qiyamati yakunu) Jesus - peace be upon him - a witness to the denial of those who denied him and the affirmation of those who affirmed him.",
    "glossaryTerms": [
     "m.as",
-    "m.isa",
-    "m.qiyamah"
+    "m.isa"
+   ],
+   "termExceptions": {
+    "m.qiyamah": "«يوم القيامة» is the ayah's own wording (4:159), given in the transliteration (wa-yawma l-qiyamati yakunu)"
+   },
+   "partialQuotes": [
+    {
+     "ref": "4:159",
+     "ar": "به قبل موته"
+    },
+    {
+     "ref": "4:159",
+     "ar": "ويوم القيامة يكون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -18364,24 +18391,48 @@
    "id": "quran:5:75",
    "ar": "ما المسيح ابن مريم عليه السلام إلا رسولٌ كمن تقدمه من الرسل، وأُمُّه قد صَدَّقت تصديقًا جازمًا علمًا وعملا وهما كغيرهما من البشر يحتاجان إلى الطعام، ولا يكون إلهًا مَن يحتاج الى الطعام ليعيش. فتأمَّل -أيها الرسول- حال هؤلاء الكفار. لقد وضحنا العلاماتِ الدالةَ على وحدانيتنا، وبُطلان ما يَدَّعونه في أنبياء الله. ثم هم مع ذلك يَضِلُّون عن الحق الذي نَهديهم إليه، ثم انظر كيف يُصرفون عن الحق بعد هذا البيان؟",
    "sentences": [
-    "Al-Masih Ibni Maryam alaihissalam tidak lain hanyalah seorang rasul seperti rasul-rasul yang terdahulu daripadanya, dan ibunya telah membenarkan dengan pembenaran yang tegas dari segi ilmu dan amalan, dan kedua-duanya seperti manusia yang lain memerlukan makanan, dan bukanlah tuhan orang yang memerlukan makanan untuk hidup.",
+    "“Tiadalah Al-Masih Ibni Maryam itu” [al-Ma'idah 5:75, terjemahan makna Basmeih] alaihissalam “melainkan seorang Rasul” [al-Ma'idah 5:75, terjemahan makna Basmeih] seperti rasul-rasul yang terdahulu daripadanya, dan ibunya telah membenarkan dengan pembenaran yang tegas dari segi ilmu dan amalan, dan kedua-duanya seperti manusia yang lain memerlukan makanan, dan bukanlah tuhan orang yang memerlukan makanan untuk hidup.",
     "Maka perhatikanlah, wahai Rasul, keadaan orang-orang kafir ini.",
     "Sesungguhnya Kami telah menjelaskan tanda-tanda yang menunjukkan keesaan Kami, dan kebatilan apa yang mereka dakwa tentang nabi-nabi Allah.",
     "Kemudian mereka dengan itu tetap sesat daripada kebenaran yang Kami tunjukkan kepada mereka, kemudian lihatlah bagaimana mereka dipalingkan daripada kebenaran selepas penjelasan ini?"
    ],
-   "text": "Al-Masih Ibni Maryam alaihissalam tidak lain hanyalah seorang rasul seperti rasul-rasul yang terdahulu daripadanya, dan ibunya telah membenarkan dengan pembenaran yang tegas dari segi ilmu dan amalan, dan kedua-duanya seperti manusia yang lain memerlukan makanan, dan bukanlah tuhan orang yang memerlukan makanan untuk hidup. Maka perhatikanlah, wahai Rasul, keadaan orang-orang kafir ini. Sesungguhnya Kami telah menjelaskan tanda-tanda yang menunjukkan keesaan Kami, dan kebatilan apa yang mereka dakwa tentang nabi-nabi Allah. Kemudian mereka dengan itu tetap sesat daripada kebenaran yang Kami tunjukkan kepada mereka, kemudian lihatlah bagaimana mereka dipalingkan daripada kebenaran selepas penjelasan ini?",
+   "text": "“Tiadalah Al-Masih Ibni Maryam itu” [al-Ma'idah 5:75, terjemahan makna Basmeih] alaihissalam “melainkan seorang Rasul” [al-Ma'idah 5:75, terjemahan makna Basmeih] seperti rasul-rasul yang terdahulu daripadanya, dan ibunya telah membenarkan dengan pembenaran yang tegas dari segi ilmu dan amalan, dan kedua-duanya seperti manusia yang lain memerlukan makanan, dan bukanlah tuhan orang yang memerlukan makanan untuk hidup. Maka perhatikanlah, wahai Rasul, keadaan orang-orang kafir ini. Sesungguhnya Kami telah menjelaskan tanda-tanda yang menunjukkan keesaan Kami, dan kebatilan apa yang mereka dakwa tentang nabi-nabi Allah. Kemudian mereka dengan itu tetap sesat daripada kebenaran yang Kami tunjukkan kepada mereka, kemudian lihatlah bagaimana mereka dipalingkan daripada kebenaran selepas penjelasan ini?",
    "backSentences": [
-    "The Messiah son of Maryam, peace be upon him, is nothing but a messenger like the messengers who preceded him, and his mother affirmed with firm affirmation in knowledge and deed, and the two of them, like other humans, need food, and one who needs food to live cannot be a god.",
+    "\"The Messiah son of Mary is not\" [al-Ma'idah 5:75, meaning translation Basmeih] peace be upon him \"but a Messenger\" [al-Ma'idah 5:75, meaning translation Basmeih] like the messengers who came before him, and his mother had believed with firm belief in knowledge and deed, and both of them, like other humans, needed food, and one who needs food to live is not a god.",
     "So consider, O Messenger, the state of these disbelievers.",
     "We have made clear the signs that point to Our oneness, and the falsehood of what they claim about the prophets of Allah.",
     "Then despite that they stray from the truth that We guide them to, then see how they are turned away from the truth after this clarification?"
    ],
-   "backTranslation": "The Messiah son of Maryam, peace be upon him, is nothing but a messenger like the messengers who preceded him, and his mother affirmed with firm affirmation in knowledge and deed, and the two of them, like other humans, need food, and one who needs food to live cannot be a god. So consider, O Messenger, the state of these disbelievers. We have made clear the signs that point to Our oneness, and the falsehood of what they claim about the prophets of Allah. Then despite that they stray from the truth that We guide them to, then see how they are turned away from the truth after this clarification?",
+   "backTranslation": "\"The Messiah son of Mary is not\" [al-Ma'idah 5:75, meaning translation Basmeih] peace be upon him \"but a Messenger\" [al-Ma'idah 5:75, meaning translation Basmeih] like the messengers who came before him, and his mother had believed with firm belief in knowledge and deed, and both of them, like other humans, needed food, and one who needs food to live is not a god. So consider, O Messenger, the state of these disbelievers. We have made clear the signs that point to Our oneness, and the falsehood of what they claim about the prophets of Allah. Then despite that they stray from the truth that We guide them to, then see how they are turned away from the truth after this clarification?",
    "glossaryTerms": [
     "m.allah",
     "m.as",
     "m.kuffar",
     "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:75",
+     "sura": 5,
+     "aya": 75,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Tiadalah Al-Masih Ibni Maryam itu",
+     "ar": "مَّا الْمَسِيحُ ابْنُ مَرْيَمَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:75",
+     "sura": 5,
+     "aya": 75,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "melainkan seorang Rasul",
+     "ar": "إِلَّا رَسُولٌ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -76548,16 +76599,26 @@
    "id": "quran:28:33",
    "ar": "قال موسى: ربِّ إني قتلت من قوم فرعون نفسًا فأخاف أن يقتلوني، وأخي هارون هو أفصح مني نطقًا، فأرسله معي عونًا يصدقني، ويبين لهم عني ما أخاطبهم به، إني أخاف أن يكذبوني في قولي لهم: إني أُرسلت إليهم.",
    "sentences": [
-    "Musa berkata: Wahai Tuhanku, sesungguhnya aku telah membunuh seorang manusia daripada kaum Firaun maka aku takut mereka akan membunuhku, dan saudaraku Harun lebih fasih daripadaku dalam berkata-kata, maka utuskanlah dia bersamaku sebagai pembantu yang membenarkan aku dan menerangkan kepada mereka daripadaku apa yang aku bicarakan kepada mereka, sesungguhnya aku takut mereka mendustakan aku dalam kata-kataku kepada mereka: Aku telah diutus kepada kamu."
+    "Musa berkata: Wahai Tuhanku, sesungguhnya aku telah membunuh daripada kaum Firaun (nafsan fa-akhafu an yaqtuluni) (wa-akhi harunu huwa afsahu minni) – dalam berkata-kata –, maka utuskanlah dia bersamaku sebagai pembantu yang membenarkan aku dan menerangkan kepada mereka daripadaku apa yang aku bicarakan kepada mereka, sesungguhnya aku takut mereka mendustakan aku dalam kata-kataku kepada mereka: Aku telah diutus kepada kamu."
    ],
-   "text": "Musa berkata: Wahai Tuhanku, sesungguhnya aku telah membunuh seorang manusia daripada kaum Firaun maka aku takut mereka akan membunuhku, dan saudaraku Harun lebih fasih daripadaku dalam berkata-kata, maka utuskanlah dia bersamaku sebagai pembantu yang membenarkan aku dan menerangkan kepada mereka daripadaku apa yang aku bicarakan kepada mereka, sesungguhnya aku takut mereka mendustakan aku dalam kata-kataku kepada mereka: Aku telah diutus kepada kamu.",
+   "text": "Musa berkata: Wahai Tuhanku, sesungguhnya aku telah membunuh daripada kaum Firaun (nafsan fa-akhafu an yaqtuluni) (wa-akhi harunu huwa afsahu minni) – dalam berkata-kata –, maka utuskanlah dia bersamaku sebagai pembantu yang membenarkan aku dan menerangkan kepada mereka daripadaku apa yang aku bicarakan kepada mereka, sesungguhnya aku takut mereka mendustakan aku dalam kata-kataku kepada mereka: Aku telah diutus kepada kamu.",
    "backSentences": [
-    "Musa said: My Lord, I killed a person from Firaun's people so I fear they will kill me, and my brother Harun is more eloquent than I in speech, so send him with me as a helper who confirms me and makes clear to them from me what I address them with, indeed I fear they will deny me in my saying to them: I have been sent to you."
+    "Musa said: My Lord, I killed from the people of Pharaoh (nafsan fa-akhafu an yaqtuluni) (wa-akhi harunu huwa afsahu minni) - in speech -, so send him with me as a helper who confirms me and explains to them from me what I address them with; I fear that they will call me a liar in my saying to them: I have been sent to you."
    ],
-   "backTranslation": "Musa said: My Lord, I killed a person from Firaun's people so I fear they will kill me, and my brother Harun is more eloquent than I in speech, so send him with me as a helper who confirms me and makes clear to them from me what I address them with, indeed I fear they will deny me in my saying to them: I have been sent to you.",
+   "backTranslation": "Musa said: My Lord, I killed from the people of Pharaoh (nafsan fa-akhafu an yaqtuluni) (wa-akhi harunu huwa afsahu minni) - in speech -, so send him with me as a helper who confirms me and explains to them from me what I address them with; I fear that they will call me a liar in my saying to them: I have been sent to you.",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "28:33",
+     "ar": "نفسًا فأخاف أن يقتلوني"
+    },
+    {
+     "ref": "28:34",
+     "ar": "وأخي هارون هو أفصح مني"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -76568,16 +76629,26 @@
    "id": "quran:28:34",
    "ar": "قال موسى: ربِّ إني قتلت من قوم فرعون نفسًا فأخاف أن يقتلوني، وأخي هارون هو أفصح مني نطقًا، فأرسله معي عونًا يصدقني، ويبين لهم عني ما أخاطبهم به، إني أخاف أن يكذبوني في قولي لهم: إني أُرسلت إليهم.",
    "sentences": [
-    "Musa berkata: Wahai Tuhanku, sesungguhnya aku telah membunuh seorang manusia daripada kaum Firaun maka aku takut mereka akan membunuhku, dan saudaraku Harun lebih fasih daripadaku dalam berkata-kata, maka utuskanlah dia bersamaku sebagai pembantu yang membenarkan aku dan menerangkan kepada mereka daripadaku apa yang aku bicarakan kepada mereka, sesungguhnya aku takut mereka mendustakan aku dalam kata-kataku kepada mereka: Aku telah diutus kepada kamu."
+    "Musa berkata: Wahai Tuhanku, sesungguhnya aku telah membunuh daripada kaum Firaun (nafsan fa-akhafu an yaqtuluni) (wa-akhi harunu huwa afsahu minni) – dalam berkata-kata –, maka utuskanlah dia bersamaku sebagai pembantu yang membenarkan aku dan menerangkan kepada mereka daripadaku apa yang aku bicarakan kepada mereka, sesungguhnya aku takut mereka mendustakan aku dalam kata-kataku kepada mereka: Aku telah diutus kepada kamu."
    ],
-   "text": "Musa berkata: Wahai Tuhanku, sesungguhnya aku telah membunuh seorang manusia daripada kaum Firaun maka aku takut mereka akan membunuhku, dan saudaraku Harun lebih fasih daripadaku dalam berkata-kata, maka utuskanlah dia bersamaku sebagai pembantu yang membenarkan aku dan menerangkan kepada mereka daripadaku apa yang aku bicarakan kepada mereka, sesungguhnya aku takut mereka mendustakan aku dalam kata-kataku kepada mereka: Aku telah diutus kepada kamu.",
+   "text": "Musa berkata: Wahai Tuhanku, sesungguhnya aku telah membunuh daripada kaum Firaun (nafsan fa-akhafu an yaqtuluni) (wa-akhi harunu huwa afsahu minni) – dalam berkata-kata –, maka utuskanlah dia bersamaku sebagai pembantu yang membenarkan aku dan menerangkan kepada mereka daripadaku apa yang aku bicarakan kepada mereka, sesungguhnya aku takut mereka mendustakan aku dalam kata-kataku kepada mereka: Aku telah diutus kepada kamu.",
    "backSentences": [
-    "Musa said: My Lord, I killed a person from Firaun's people so I fear they will kill me, and my brother Harun is more eloquent than I in speech, so send him with me as a helper who confirms me and makes clear to them from me what I address them with, indeed I fear they will deny me in my saying to them: I have been sent to you."
+    "Musa said: My Lord, I killed from the people of Pharaoh (nafsan fa-akhafu an yaqtuluni) (wa-akhi harunu huwa afsahu minni) - in speech -, so send him with me as a helper who confirms me and explains to them from me what I address them with; I fear that they will call me a liar in my saying to them: I have been sent to you."
    ],
-   "backTranslation": "Musa said: My Lord, I killed a person from Firaun's people so I fear they will kill me, and my brother Harun is more eloquent than I in speech, so send him with me as a helper who confirms me and makes clear to them from me what I address them with, indeed I fear they will deny me in my saying to them: I have been sent to you.",
+   "backTranslation": "Musa said: My Lord, I killed from the people of Pharaoh (nafsan fa-akhafu an yaqtuluni) (wa-akhi harunu huwa afsahu minni) - in speech -, so send him with me as a helper who confirms me and explains to them from me what I address them with; I fear that they will call me a liar in my saying to them: I have been sent to you.",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "28:33",
+     "ar": "نفسًا فأخاف أن يقتلوني"
+    },
+    {
+     "ref": "28:34",
+     "ar": "وأخي هارون هو أفصح مني"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -94966,18 +95037,18 @@
    "ar": "والذين اجتنبوا طاعة الشيطان وعبادة غير الله، وتابوا إلى الله بعبادته وإخلاص الدين له، لهم البشرى في الحياة الدنيا بالثناء الحسن والتوفيق من الله، وفي الآخرة رضوان الله والنعيم الدائم في الجنة. فبشِّر -أيها النبي- عبادي الذين يستمعون القول فيتبعون أرشده. وأحسن الكلام وأرشده كلام الله ثم كلام رسوله. أولئك هم الذين وفقهم الله للرشاد والسداد، وهداهم لأحسن الأخلاق والأعمال، وأولئك هم أصحاب العقول السليمة.",
    "sentences": [
     "Dan orang-orang yang menjauhi ketaatan kepada syaitan dan ibadah kepada selain Allah, dan bertaubat kepada Allah dengan beribadah kepada-Nya dan mengikhlaskan agama kepada-Nya, bagi mereka berita gembira dalam kehidupan dunia dengan pujian yang baik dan taufik daripada Allah, dan di akhirat keredaan Allah dan nikmat yang kekal di syurga.",
-    "Maka berilah khabar gembira, wahai Nabi, kepada hamba-hamba-Ku yang mendengar ucapan lalu mengikuti yang paling benar.",
+    "“oleh itu gembirakanlah hamba-hambaKu” [az-Zumar 39:17, terjemahan makna Basmeih] – wahai Nabi – “Yang berusaha mendengar perkataan-perkataan yang sampai kepadanya lalu mereka memilih dan menurut akan yang sebaik-baiknya” [az-Zumar 39:18, terjemahan makna Basmeih], iaitu yang paling benar daripadanya.",
     "Dan sebaik-baik ucapan dan yang paling benar ialah ucapan Allah kemudian ucapan Rasul-Nya.",
     "Mereka itulah orang-orang yang Allah beri taufik kepada kebenaran dan ketepatan, dan memberi mereka petunjuk kepada akhlak dan amalan yang terbaik, dan mereka itulah orang-orang yang berakal sejahtera."
    ],
-   "text": "Dan orang-orang yang menjauhi ketaatan kepada syaitan dan ibadah kepada selain Allah, dan bertaubat kepada Allah dengan beribadah kepada-Nya dan mengikhlaskan agama kepada-Nya, bagi mereka berita gembira dalam kehidupan dunia dengan pujian yang baik dan taufik daripada Allah, dan di akhirat keredaan Allah dan nikmat yang kekal di syurga. Maka berilah khabar gembira, wahai Nabi, kepada hamba-hamba-Ku yang mendengar ucapan lalu mengikuti yang paling benar. Dan sebaik-baik ucapan dan yang paling benar ialah ucapan Allah kemudian ucapan Rasul-Nya. Mereka itulah orang-orang yang Allah beri taufik kepada kebenaran dan ketepatan, dan memberi mereka petunjuk kepada akhlak dan amalan yang terbaik, dan mereka itulah orang-orang yang berakal sejahtera.",
+   "text": "Dan orang-orang yang menjauhi ketaatan kepada syaitan dan ibadah kepada selain Allah, dan bertaubat kepada Allah dengan beribadah kepada-Nya dan mengikhlaskan agama kepada-Nya, bagi mereka berita gembira dalam kehidupan dunia dengan pujian yang baik dan taufik daripada Allah, dan di akhirat keredaan Allah dan nikmat yang kekal di syurga. “oleh itu gembirakanlah hamba-hambaKu” [az-Zumar 39:17, terjemahan makna Basmeih] – wahai Nabi – “Yang berusaha mendengar perkataan-perkataan yang sampai kepadanya lalu mereka memilih dan menurut akan yang sebaik-baiknya” [az-Zumar 39:18, terjemahan makna Basmeih], iaitu yang paling benar daripadanya. Dan sebaik-baik ucapan dan yang paling benar ialah ucapan Allah kemudian ucapan Rasul-Nya. Mereka itulah orang-orang yang Allah beri taufik kepada kebenaran dan ketepatan, dan memberi mereka petunjuk kepada akhlak dan amalan yang terbaik, dan mereka itulah orang-orang yang berakal sejahtera.",
    "backSentences": [
     "And those who avoided obedience to Satan and the worship of other than Allah, and repented to Allah by worshipping Him and making religion sincere for Him, for them is good news in worldly life of good praise and success from Allah, and in the Hereafter Allah's pleasure and lasting bliss in Paradise.",
-    "So give good news, O Prophet, to My servants who listen to the speech and then follow the most rightly guided of it.",
+    "So give good news to My servants - O Prophet - those who listen to the speech and then follow the best of it, that is, the most rightly guided of it.",
     "And the best and most rightly guided speech is the speech of Allah, then the speech of His Messenger.",
     "These are the ones whom Allah granted success to rectitude and soundness and guided to the best conduct and deeds, and these are the ones of sound minds."
    ],
-   "backTranslation": "And those who avoided obedience to Satan and the worship of other than Allah, and repented to Allah by worshipping Him and making religion sincere for Him, for them is good news in worldly life of good praise and success from Allah, and in the Hereafter Allah's pleasure and lasting bliss in Paradise. So give good news, O Prophet, to My servants who listen to the speech and then follow the most rightly guided of it. And the best and most rightly guided speech is the speech of Allah, then the speech of His Messenger. These are the ones whom Allah granted success to rectitude and soundness and guided to the best conduct and deeds, and these are the ones of sound minds.",
+   "backTranslation": "And those who avoided obedience to Satan and the worship of other than Allah, and repented to Allah by worshipping Him and making religion sincere for Him, for them is good news in worldly life of good praise and success from Allah, and in the Hereafter Allah's pleasure and lasting bliss in Paradise. So give good news to My servants - O Prophet - those who listen to the speech and then follow the best of it, that is, the most rightly guided of it. And the best and most rightly guided speech is the speech of Allah, then the speech of His Messenger. These are the ones whom Allah granted success to rectitude and soundness and guided to the best conduct and deeds, and these are the ones of sound minds.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -94986,6 +95057,30 @@
     "m.nabi",
     "m.rasul",
     "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "39:17",
+     "sura": 39,
+     "aya": 17,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oleh itu gembirakanlah hamba-hambaKu",
+     "ar": "فَبَشِّرْ عِبَادِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:18",
+     "sura": 39,
+     "aya": 18,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yang berusaha mendengar perkataan-perkataan yang sampai kepadanya lalu mereka memilih dan menurut akan yang sebaik-baiknya",
+     "ar": "الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -94997,18 +95092,18 @@
    "ar": "والذين اجتنبوا طاعة الشيطان وعبادة غير الله، وتابوا إلى الله بعبادته وإخلاص الدين له، لهم البشرى في الحياة الدنيا بالثناء الحسن والتوفيق من الله، وفي الآخرة رضوان الله والنعيم الدائم في الجنة. فبشِّر -أيها النبي- عبادي الذين يستمعون القول فيتبعون أرشده. وأحسن الكلام وأرشده كلام الله ثم كلام رسوله. أولئك هم الذين وفقهم الله للرشاد والسداد، وهداهم لأحسن الأخلاق والأعمال، وأولئك هم أصحاب العقول السليمة.",
    "sentences": [
     "Dan orang-orang yang menjauhi ketaatan kepada syaitan dan ibadah kepada selain Allah, dan bertaubat kepada Allah dengan beribadah kepada-Nya dan mengikhlaskan agama kepada-Nya, bagi mereka berita gembira dalam kehidupan dunia dengan pujian yang baik dan taufik daripada Allah, dan di akhirat keredaan Allah dan nikmat yang kekal di syurga.",
-    "Maka berilah khabar gembira, wahai Nabi, kepada hamba-hamba-Ku yang mendengar ucapan lalu mengikuti yang paling benar.",
+    "“oleh itu gembirakanlah hamba-hambaKu” [az-Zumar 39:17, terjemahan makna Basmeih] – wahai Nabi – “Yang berusaha mendengar perkataan-perkataan yang sampai kepadanya lalu mereka memilih dan menurut akan yang sebaik-baiknya” [az-Zumar 39:18, terjemahan makna Basmeih], iaitu yang paling benar daripadanya.",
     "Dan sebaik-baik ucapan dan yang paling benar ialah ucapan Allah kemudian ucapan Rasul-Nya.",
     "Mereka itulah orang-orang yang Allah beri taufik kepada kebenaran dan ketepatan, dan memberi mereka petunjuk kepada akhlak dan amalan yang terbaik, dan mereka itulah orang-orang yang berakal sejahtera."
    ],
-   "text": "Dan orang-orang yang menjauhi ketaatan kepada syaitan dan ibadah kepada selain Allah, dan bertaubat kepada Allah dengan beribadah kepada-Nya dan mengikhlaskan agama kepada-Nya, bagi mereka berita gembira dalam kehidupan dunia dengan pujian yang baik dan taufik daripada Allah, dan di akhirat keredaan Allah dan nikmat yang kekal di syurga. Maka berilah khabar gembira, wahai Nabi, kepada hamba-hamba-Ku yang mendengar ucapan lalu mengikuti yang paling benar. Dan sebaik-baik ucapan dan yang paling benar ialah ucapan Allah kemudian ucapan Rasul-Nya. Mereka itulah orang-orang yang Allah beri taufik kepada kebenaran dan ketepatan, dan memberi mereka petunjuk kepada akhlak dan amalan yang terbaik, dan mereka itulah orang-orang yang berakal sejahtera.",
+   "text": "Dan orang-orang yang menjauhi ketaatan kepada syaitan dan ibadah kepada selain Allah, dan bertaubat kepada Allah dengan beribadah kepada-Nya dan mengikhlaskan agama kepada-Nya, bagi mereka berita gembira dalam kehidupan dunia dengan pujian yang baik dan taufik daripada Allah, dan di akhirat keredaan Allah dan nikmat yang kekal di syurga. “oleh itu gembirakanlah hamba-hambaKu” [az-Zumar 39:17, terjemahan makna Basmeih] – wahai Nabi – “Yang berusaha mendengar perkataan-perkataan yang sampai kepadanya lalu mereka memilih dan menurut akan yang sebaik-baiknya” [az-Zumar 39:18, terjemahan makna Basmeih], iaitu yang paling benar daripadanya. Dan sebaik-baik ucapan dan yang paling benar ialah ucapan Allah kemudian ucapan Rasul-Nya. Mereka itulah orang-orang yang Allah beri taufik kepada kebenaran dan ketepatan, dan memberi mereka petunjuk kepada akhlak dan amalan yang terbaik, dan mereka itulah orang-orang yang berakal sejahtera.",
    "backSentences": [
     "And those who avoided obedience to Satan and the worship of other than Allah, and repented to Allah by worshipping Him and making religion sincere for Him, for them is good news in worldly life of good praise and success from Allah, and in the Hereafter Allah's pleasure and lasting bliss in Paradise.",
-    "So give good news, O Prophet, to My servants who listen to the speech and then follow the most rightly guided of it.",
+    "So give good news to My servants - O Prophet - those who listen to the speech and then follow the best of it, that is, the most rightly guided of it.",
     "And the best and most rightly guided speech is the speech of Allah, then the speech of His Messenger.",
     "These are the ones whom Allah granted success to rectitude and soundness and guided to the best conduct and deeds, and these are the ones of sound minds."
    ],
-   "backTranslation": "And those who avoided obedience to Satan and the worship of other than Allah, and repented to Allah by worshipping Him and making religion sincere for Him, for them is good news in worldly life of good praise and success from Allah, and in the Hereafter Allah's pleasure and lasting bliss in Paradise. So give good news, O Prophet, to My servants who listen to the speech and then follow the most rightly guided of it. And the best and most rightly guided speech is the speech of Allah, then the speech of His Messenger. These are the ones whom Allah granted success to rectitude and soundness and guided to the best conduct and deeds, and these are the ones of sound minds.",
+   "backTranslation": "And those who avoided obedience to Satan and the worship of other than Allah, and repented to Allah by worshipping Him and making religion sincere for Him, for them is good news in worldly life of good praise and success from Allah, and in the Hereafter Allah's pleasure and lasting bliss in Paradise. So give good news to My servants - O Prophet - those who listen to the speech and then follow the best of it, that is, the most rightly guided of it. And the best and most rightly guided speech is the speech of Allah, then the speech of His Messenger. These are the ones whom Allah granted success to rectitude and soundness and guided to the best conduct and deeds, and these are the ones of sound minds.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -95017,6 +95112,30 @@
     "m.nabi",
     "m.rasul",
     "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "39:17",
+     "sura": 39,
+     "aya": 17,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oleh itu gembirakanlah hamba-hambaKu",
+     "ar": "فَبَشِّرْ عِبَادِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:18",
+     "sura": 39,
+     "aya": 18,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yang berusaha mendengar perkataan-perkataan yang sampai kepadanya lalu mereka memilih dan menurut akan yang sebaik-baiknya",
+     "ar": "الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
