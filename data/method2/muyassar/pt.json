@@ -74172,32 +74172,41 @@
    "id": "quran:46:13",
    "ar": "إن الذين قالوا: ربنا الله، ثم استقاموا على الإيمان به، فلا خوف عليهم من فزع يوم القيامة وأهواله، ولا هم يحزنون على ما خلَّفوا وراءهم بعد مماتهم من حظوظ الدنيا.",
    "sentences": [
-    "(inna lladhina qalu rabbuna llahu thumma staqamu) na fé n'Ele, não haverá temor por eles do pavor do Dia da Ressurreição e dos seus horrores, nem se entristecerão pelo que deixaram para trás, depois da sua morte, dos quinhões do mundo."
+    "“Por certo, os que dizem: \"Nosso Senhor é Allah\", em seguida, são retos” [46:13, tradução do significado, Nasr] na fé n'Ele, não haverá temor por eles do pavor do Dia da Ressurreição e dos seus horrores, nem se entristecerão pelo que deixaram para trás, depois da sua morte, dos quinhões do mundo."
    ],
-   "text": "(inna lladhina qalu rabbuna llahu thumma staqamu) na fé n'Ele, não haverá temor por eles do pavor do Dia da Ressurreição e dos seus horrores, nem se entristecerão pelo que deixaram para trás, depois da sua morte, dos quinhões do mundo.",
+   "text": "“Por certo, os que dizem: \"Nosso Senhor é Allah\", em seguida, são retos” [46:13, tradução do significado, Nasr] na fé n'Ele, não haverá temor por eles do pavor do Dia da Ressurreição e dos seus horrores, nem se entristecerão pelo que deixaram para trás, depois da sua morte, dos quinhões do mundo.",
    "backSentences": [
-    "(inna lladhina qalu rabbuna llahu thumma staqamu) in faith in Him, there will be no fear upon them from the terror of the Day of Resurrection and its horrors, nor will they grieve over what they left behind them after their death of the portions of this world."
+    "“Indeed, those who have said: \"Our Lord is Allah\", and then remained upright” [46:13, translation of the meaning, Nasr] in faith in Him, there will be no fear upon them from the terror of the Day of Resurrection and its horrors, nor will they grieve over what they left behind them after their death of the portions of this world."
    ],
-   "backTranslation": "(inna lladhina qalu rabbuna llahu thumma staqamu) in faith in Him, there will be no fear upon them from the terror of the Day of Resurrection and its horrors, nor will they grieve over what they left behind them after their death of the portions of this world.",
+   "backTranslation": "“Indeed, those who have said: \"Our Lord is Allah\", and then remained upright” [46:13, translation of the meaning, Nasr] in faith in Him, there will be no fear upon them from the terror of the Day of Resurrection and its horrors, nor will they grieve over what they left behind them after their death of the portions of this world.",
    "glossaryTerms": [
+    "m.allah",
     "m.dunya",
     "m.iman",
-    "m.qiyamah"
+    "m.qiyamah",
+    "m.rabb"
    ],
    "termExceptions": {
     "m.rabb": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)",
     "m.allah": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "46:13",
-     "ar": "إن الذين قالوا: ربنا الله، ثم استقاموا"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "46:13",
+     "sura": 46,
+     "aya": 13,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Por certo, os que dizem: \"Nosso Senhor é Allah\", em seguida, são retos",
+     "ar": "إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:46:14",
@@ -74247,15 +74256,15 @@
    "id": "quran:46:20",
    "ar": "ويوم يعرض الذين كفروا على النار للعذاب، فيقال لهم توبيخًا: لقد أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها، فاليوم - أيها الكفار- تُجْزَون عذاب الخزي والهوان في النار؛ بما كنتم تتكبرون في الأرض بغير الحق، وبما كنتم تخرجون عن طاعة الله.",
    "sentences": [
-    "E (wa-yawma yu'radu lladhina kafaru 'ala n-nari) para o castigo, ser-lhes-á dito em repreensão: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma) – ó descrentes – (tujzawna 'adhaba) – castigo da ignomínia e da humilhação no Fogo;",
-    "por vos ensoberbecerdes (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) e vos afastardes da obediência a Allah."
+    "“E, um dia, quando os que renegam a Fé forem expostos ao Fogo” [46:20, tradução do significado, Nasr] para o castigo, ser-lhes-á dito em repreensão: “Fizestes irem-se vossas boas cousas, em vossa vida terrena e, com elas, vos deliciastes. Então, hoje” [46:20, tradução do significado, Nasr] – ó descrentes – “sereis recompensados com o castigo da vileza” [46:20, tradução do significado, Nasr], da ignomínia e da humilhação, no Fogo;",
+    "por vos ensoberbecerdes “na terra, sem razão” [46:20, tradução do significado, Nasr] e por vos afastardes da obediência a Allah."
    ],
-   "text": "E (wa-yawma yu'radu lladhina kafaru 'ala n-nari) para o castigo, ser-lhes-á dito em repreensão: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma) – ó descrentes – (tujzawna 'adhaba) – castigo da ignomínia e da humilhação no Fogo; por vos ensoberbecerdes (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) e vos afastardes da obediência a Allah.",
+   "text": "“E, um dia, quando os que renegam a Fé forem expostos ao Fogo” [46:20, tradução do significado, Nasr] para o castigo, ser-lhes-á dito em repreensão: “Fizestes irem-se vossas boas cousas, em vossa vida terrena e, com elas, vos deliciastes. Então, hoje” [46:20, tradução do significado, Nasr] – ó descrentes – “sereis recompensados com o castigo da vileza” [46:20, tradução do significado, Nasr], da ignomínia e da humilhação, no Fogo; por vos ensoberbecerdes “na terra, sem razão” [46:20, tradução do significado, Nasr] e por vos afastardes da obediência a Allah.",
    "backSentences": [
-    "And (wa-yawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma) – O disbelievers – (tujzawna 'adhaba) – punishment of disgrace and humiliation in the Fire;",
-    "because you were arrogant (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) and departed from obedience to Allah."
+    "“And the Day those who disbelieved are exposed to the Fire” [46:20, translation of the meaning, Nasr] for punishment, it will be said to them in rebuke: “You exhausted your good things in your worldly life and enjoyed them. So this Day” [46:20, translation of the meaning, Nasr] – O disbelievers – “you will be recompensed with the punishment of humiliation” [46:20, translation of the meaning, Nasr], of disgrace and humiliation, in the Fire;",
+    "because you were arrogant “in the land without right” [46:20, translation of the meaning, Nasr] and because you departed from obedience to Allah."
    ],
-   "backTranslation": "And (wa-yawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: (adhhabtum tayyibatikum fi hayatikumu d-dunya wa-stamta'tum biha fa-l-yawma) – O disbelievers – (tujzawna 'adhaba) – punishment of disgrace and humiliation in the Fire; because you were arrogant (fi l-ardi bi-ghayri l-haqqi wa-bi-ma kuntum) and departed from obedience to Allah.",
+   "backTranslation": "“And the Day those who disbelieved are exposed to the Fire” [46:20, translation of the meaning, Nasr] for punishment, it will be said to them in rebuke: “You exhausted your good things in your worldly life and enjoyed them. So this Day” [46:20, translation of the meaning, Nasr] – O disbelievers – “you will be recompensed with the punishment of humiliation” [46:20, translation of the meaning, Nasr], of disgrace and humiliation, in the Fire; because you were arrogant “in the land without right” [46:20, translation of the meaning, Nasr] and because you departed from obedience to Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -74264,28 +74273,56 @@
    "termExceptions": {
     "m.dunya": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "46:20",
-     "ar": "أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها، فاليوم"
-    },
-    {
-     "ref": "46:20",
-     "ar": "ويوم يعرض الذين كفروا على النار"
-    },
-    {
-     "ref": "46:20",
-     "ar": "في الأرض بغير الحق، وبما كنتم"
-    },
-    {
-     "ref": "46:20",
-     "ar": "تُجْزَون عذاب"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "46:20",
+     "sura": 46,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E, um dia, quando os que renegam a Fé forem expostos ao Fogo",
+     "ar": "وَيَوْمَ يُعْرَضُ الَّذِينَ كَفَرُوا عَلَى النَّارِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "46:20",
+     "sura": 46,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Fizestes irem-se vossas boas cousas, em vossa vida terrena e, com elas, vos deliciastes. Então, hoje",
+     "ar": "أَذْهَبْتُمْ طَيِّبَاتِكُمْ فِي حَيَاتِكُمُ الدُّنْيَا وَاسْتَمْتَعْتُم بِهَا فَالْيَوْمَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "46:20",
+     "sura": 46,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "sereis recompensados com o castigo da vileza",
+     "ar": "تُجْزَوْنَ عَذَابَ الْهُونِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "46:20",
+     "sura": 46,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "na terra, sem razão",
+     "ar": "فِي الْأَرْضِ بِغَيْرِ الْحَقِّ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:46:25",
@@ -74357,29 +74394,37 @@
    "id": "quran:46:30",
    "ar": "قالوا: يا قومنا إنا سمعنا كتابًا أنزل من بعد موسى، مصدقًا لما قبله من كتب الله التي أنزلها على رسله، يهدي إلى الحق والصواب، وإلى طريق صحيح مستقيم.",
    "sentences": [
-    "(qalu ya qawmana inna sami'na kitaban unzila min ba'di musa musaddiqan lima) aquilo que o precede, dos Livros de Allah, que Ele revelou aos Seus mensageiros, e que guia à verdade e ao acerto, e a um caminho correto e reto."
+    "“Disseram: \"Ó nosso povo! Por certo, ouvimos um Livro, que foi descido depois de Moisés, que confirma o que havia antes dele” [46:30, tradução do significado, Nasr], dos Livros de Allah, que Ele revelou aos Seus mensageiros, e que guia à verdade e ao acerto, e a um caminho correto e reto."
    ],
-   "text": "(qalu ya qawmana inna sami'na kitaban unzila min ba'di musa musaddiqan lima) aquilo que o precede, dos Livros de Allah, que Ele revelou aos Seus mensageiros, e que guia à verdade e ao acerto, e a um caminho correto e reto.",
+   "text": "“Disseram: \"Ó nosso povo! Por certo, ouvimos um Livro, que foi descido depois de Moisés, que confirma o que havia antes dele” [46:30, tradução do significado, Nasr], dos Livros de Allah, que Ele revelou aos Seus mensageiros, e que guia à verdade e ao acerto, e a um caminho correto e reto.",
    "backSentences": [
-    "(qalu ya qawmana inna sami'na kitaban unzila min ba'di musa musaddiqan lima) what precedes it, of the Books of Allah which He sent down upon His messengers, guiding to the truth and to what is right, and to a sound, straight path."
+    "“They said: \"O our people, indeed we have heard a Book revealed after Moses confirming what was before it” [46:30, translation of the meaning, Nasr], of the Books of Allah which He sent down upon His messengers, guiding to the truth and to what is right, and to a sound, straight path."
    ],
-   "backTranslation": "(qalu ya qawmana inna sami'na kitaban unzila min ba'di musa musaddiqan lima) what precedes it, of the Books of Allah which He sent down upon His messengers, guiding to the truth and to what is right, and to a sound, straight path.",
+   "backTranslation": "“They said: \"O our people, indeed we have heard a Book revealed after Moses confirming what was before it” [46:30, translation of the meaning, Nasr], of the Books of Allah which He sent down upon His messengers, guiding to the truth and to what is right, and to a sound, straight path.",
    "glossaryTerms": [
-    "m.allah"
+    "m.allah",
+    "m.musa"
    ],
    "termExceptions": {
     "m.musa": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "46:30",
-     "ar": "قالوا: يا قومنا إنا سمعنا كتابًا أنزل من بعد موسى، مصدقًا لما"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "46:30",
+     "sura": 46,
+     "aya": 30,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Disseram: \"Ó nosso povo! Por certo, ouvimos um Livro, que foi descido depois de Moisés, que confirma o que havia antes dele",
+     "ar": "قَالُوا يَا قَوْمَنَا إِنَّا سَمِعْنَا كِتَابًا أُنزِلَ مِن بَعْدِ مُوسَىٰ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:46:32",
@@ -74405,28 +74450,35 @@
    "id": "quran:46:33",
    "ar": "أغَفَلوا ولم يعلموا أنَّ الله الذي خلق السموات والأرض على غير مثال سبق، ولم يعجز عن خلقهن، قادر على إحياء الموتى الذين خلقهم أوّلا؟ بلى، ذلك أمر يسير على الله تعالى الذي لا يعجزه شيء، إنه على كل شيء قدير.",
    "sentences": [
-    "Acaso estão desatentos e não sabem (anna llaha lladhi khalaqa s-samawati wa-l-arda) – sem modelo anterior, e Ele não Se fatigou com a sua criação –, que Ele é capaz de dar vida aos mortos que criou da primeira vez?",
+    "Acaso estão desatentos e não sabem “que Allah, Que criou os céus e a terra” [46:33, tradução do significado, Nasr] sem modelo anterior, e não Se fatigou com a sua criação, é capaz de dar vida aos mortos que criou da primeira vez?",
     "Sim, isso é algo fácil para Allah, o Altíssimo, a Quem nada torna incapaz; Ele tem poder sobre todas as coisas."
    ],
-   "text": "Acaso estão desatentos e não sabem (anna llaha lladhi khalaqa s-samawati wa-l-arda) – sem modelo anterior, e Ele não Se fatigou com a sua criação –, que Ele é capaz de dar vida aos mortos que criou da primeira vez? Sim, isso é algo fácil para Allah, o Altíssimo, a Quem nada torna incapaz; Ele tem poder sobre todas as coisas.",
+   "text": "Acaso estão desatentos e não sabem “que Allah, Que criou os céus e a terra” [46:33, tradução do significado, Nasr] sem modelo anterior, e não Se fatigou com a sua criação, é capaz de dar vida aos mortos que criou da primeira vez? Sim, isso é algo fácil para Allah, o Altíssimo, a Quem nada torna incapaz; Ele tem poder sobre todas as coisas.",
    "backSentences": [
-    "Are they heedless and do they not know (anna llaha lladhi khalaqa s-samawati wa-l-arda) – without any previous model, and He was not wearied by their creation –, that He is able to give life to the dead whom He created the first time?",
+    "Are they heedless and do they not know “that Allah, who created the heavens and the earth” [46:33, translation of the meaning, Nasr] without any previous model, and was not wearied by their creation, is able to give life to the dead whom He created the first time?",
     "Yes indeed, that is an easy matter for Allah the Exalted, whom nothing can render incapable; He has power over all things."
    ],
-   "backTranslation": "Are they heedless and do they not know (anna llaha lladhi khalaqa s-samawati wa-l-arda) – without any previous model, and He was not wearied by their creation –, that He is able to give life to the dead whom He created the first time? Yes indeed, that is an easy matter for Allah the Exalted, whom nothing can render incapable; He has power over all things.",
+   "backTranslation": "Are they heedless and do they not know “that Allah, who created the heavens and the earth” [46:33, translation of the meaning, Nasr] without any previous model, and was not wearied by their creation, is able to give life to the dead whom He created the first time? Yes indeed, that is an easy matter for Allah the Exalted, whom nothing can render incapable; He has power over all things.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "46:33",
-     "ar": "أنَّ الله الذي خلق السموات والأرض"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "46:33",
+     "sura": 46,
+     "aya": 33,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "que Allah, Que criou os céus e a terra",
+     "ar": "أَنَّ اللَّهَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:46:34",
@@ -74632,29 +74684,36 @@
    "id": "quran:47:15",
    "ar": "صفة الجنة التي وعدها الله المتقين: فيها أنهارٌ عظيمة من ماء غير متغيِّر، وأنهار من لبن لم يتغيَّر طعمه، وأنهار من خمر يتلذذ به الشاربون، وأنهار من عسل قد صُفِّي من القذى، ولهؤلاء المتقين في هذه الجنة جميع الثمرات من مختلف الفواكه وغيرها، وأعظم من ذلك السَّتر والتجاوزُ عن ذنوبهم، هل مَن هو في هذه الجنة كمَن هو ماكث في النار لا يخرج منها، وسُقوا ماء تناهى في شدة حره فقطَّع أمعاءهم؟",
    "sentences": [
-    "A descrição do Paraíso que Allah prometeu aos tementes a Allah: nele há rios imensos de água que não se altera, (wa-anharun min labanin lam yataghayyar ta'muhu wa-anharun min khamrin) deleitoso para os que bebem, e rios de mel purificado de impurezas; e estes tementes têm neste Paraíso todos os frutos de variadas frutas e outros, e maior do que isso é o encobrimento e o perdão dos seus pecados; será quem está neste Paraíso como quem permanece no Fogo, sem dele sair, e a quem se dá de beber água de extremo calor, que lhes despedaça os intestinos?"
+    "A descrição do Paraíso que Allah prometeu aos tementes a Allah: nele há rios imensos de água que não se altera, “e rios de leite, cujo sabor não se altera, e rios de vinho, deleitoso para quem o bebe” [47:15, tradução do significado, Nasr], e rios de mel purificado de impurezas; e estes tementes têm neste Paraíso todos os frutos de variadas frutas e outros, e maior do que isso é o encobrimento e o perdão dos seus pecados; será quem está neste Paraíso como quem permanece no Fogo, sem dele sair, e a quem se dá de beber água de extremo calor, que lhes despedaça os intestinos?"
    ],
-   "text": "A descrição do Paraíso que Allah prometeu aos tementes a Allah: nele há rios imensos de água que não se altera, (wa-anharun min labanin lam yataghayyar ta'muhu wa-anharun min khamrin) deleitoso para os que bebem, e rios de mel purificado de impurezas; e estes tementes têm neste Paraíso todos os frutos de variadas frutas e outros, e maior do que isso é o encobrimento e o perdão dos seus pecados; será quem está neste Paraíso como quem permanece no Fogo, sem dele sair, e a quem se dá de beber água de extremo calor, que lhes despedaça os intestinos?",
+   "text": "A descrição do Paraíso que Allah prometeu aos tementes a Allah: nele há rios imensos de água que não se altera, “e rios de leite, cujo sabor não se altera, e rios de vinho, deleitoso para quem o bebe” [47:15, tradução do significado, Nasr], e rios de mel purificado de impurezas; e estes tementes têm neste Paraíso todos os frutos de variadas frutas e outros, e maior do que isso é o encobrimento e o perdão dos seus pecados; será quem está neste Paraíso como quem permanece no Fogo, sem dele sair, e a quem se dá de beber água de extremo calor, que lhes despedaça os intestinos?",
    "backSentences": [
-    "The description of the Paradise which Allah has promised the God-fearing: in it are great rivers of water that does not change, (wa-anharun min labanin lam yataghayyar ta'muhu wa-anharun min khamrin) delightful to the drinkers, and rivers of honey purified of impurities; and for these God-fearing ones in this Paradise are all fruits of various kinds and others, and greater than that is the covering and pardoning of their sins; is one who is in this Paradise like one who remains in the Fire, never coming out of it, and they are given to drink water extreme in its heat, which tears apart their intestines?"
+    "The description of the Paradise which Allah has promised the God-fearing: in it are great rivers of water that does not change, “and rivers of milk the taste of which never changes, and rivers of wine delicious to those who drink” [47:15, translation of the meaning, Nasr], and rivers of honey purified of impurities; and for these God-fearing ones in this Paradise are all fruits of various kinds and others, and greater than that is the covering and pardoning of their sins; is one who is in this Paradise like one who remains in the Fire, never coming out of it, and they are given to drink water extreme in its heat, which tears apart their intestines?"
    ],
-   "backTranslation": "The description of the Paradise which Allah has promised the God-fearing: in it are great rivers of water that does not change, (wa-anharun min labanin lam yataghayyar ta'muhu wa-anharun min khamrin) delightful to the drinkers, and rivers of honey purified of impurities; and for these God-fearing ones in this Paradise are all fruits of various kinds and others, and greater than that is the covering and pardoning of their sins; is one who is in this Paradise like one who remains in the Fire, never coming out of it, and they are given to drink water extreme in its heat, which tears apart their intestines?",
+   "backTranslation": "The description of the Paradise which Allah has promised the God-fearing: in it are great rivers of water that does not change, “and rivers of milk the taste of which never changes, and rivers of wine delicious to those who drink” [47:15, translation of the meaning, Nasr], and rivers of honey purified of impurities; and for these God-fearing ones in this Paradise are all fruits of various kinds and others, and greater than that is the covering and pardoning of their sins; is one who is in this Paradise like one who remains in the Fire, never coming out of it, and they are given to drink water extreme in its heat, which tears apart their intestines?",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
     "m.nar",
     "m.taqwa"
    ],
-   "partialQuotes": [
-    {
-     "ref": "47:15",
-     "ar": "وأنهار من لبن لم يتغيَّر طعمه، وأنهار من خمر"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "47:15",
+     "sura": 47,
+     "aya": 15,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e rios de leite, cujo sabor não se altera, e rios de vinho, deleitoso para quem o bebe",
+     "ar": "وَأَنْهَارٌ مِّن لَّبَنٍ لَّمْ يَتَغَيَّرْ طَعْمُهُ وَأَنْهَارٌ مِّنْ خَمْرٍ لَّذَّةٍ لِّلشَّارِبِينَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:47:17",
@@ -74947,59 +75006,74 @@
    "id": "quran:47:38",
    "ar": "ها أنتم -أيها المؤمنون- تُدْعَون إلى النفقة في جهاد أعداء الله ونصرة دينه، فمنكم مَن يَبْخَلُ بالنفقة في سبيل الله، ومَن يَبْخَلْ فإنما يبخل عن نفسه، والله تعالى هو الغنيُّ عنكم وأنتم الفقراء إليه، وإن تتولوا عن الإيمان بالله وامتثال أمره يهلكُّم، ويأت بقوم آخرين، ثم لا يكونوا أمثالكم في التولي عن أمر الله، بل يطيعونه ويطيعون رسوله، ويجاهدون في سبيله بأموالهم وأنفسهم.",
    "sentences": [
-    "Eis-vos, ó crentes, chamados a despender no combate aos inimigos de Allah e no socorro da Sua religião; e dentre vós há quem seja avarento em despender no caminho de Allah; (wa-man yabkhal fa-innama yabkhalu 'an nafsihi wa-llahu), o Altíssimo, é o Rico, que não necessita de vós, e vós sois os necessitados d'Ele; e se vos afastardes da fé em Allah e do cumprimento da Sua ordem, Ele vos aniquilará e trará outro povo, que depois não será como vós no afastamento da ordem de Allah; antes, obedecer-Lhe-ão e obedecerão ao Seu Mensageiro, e lutarão no Seu caminho com os seus bens e as suas pessoas."
+    "Eis-vos, ó crentes, chamados a despender no combate aos inimigos de Allah e no socorro da Sua religião; e dentre vós há quem seja avarento em despender no caminho de Allah; “E quem se mostra avaro se mostra avaro, apenas, em prejuízo de si mesmo” [47:38, tradução do significado, Nasr]; e Allah, o Altíssimo, é o Rico, que não necessita de vós, e vós sois os necessitados d'Ele; e se vos afastardes da fé em Allah e do cumprimento da Sua ordem, Ele vos aniquilará e trará outro povo, que depois não será como vós no afastamento da ordem de Allah; antes, obedecer-Lhe-ão e obedecerão ao Seu Mensageiro, e lutarão no Seu caminho com os seus bens e as suas pessoas."
    ],
-   "text": "Eis-vos, ó crentes, chamados a despender no combate aos inimigos de Allah e no socorro da Sua religião; e dentre vós há quem seja avarento em despender no caminho de Allah; (wa-man yabkhal fa-innama yabkhalu 'an nafsihi wa-llahu), o Altíssimo, é o Rico, que não necessita de vós, e vós sois os necessitados d'Ele; e se vos afastardes da fé em Allah e do cumprimento da Sua ordem, Ele vos aniquilará e trará outro povo, que depois não será como vós no afastamento da ordem de Allah; antes, obedecer-Lhe-ão e obedecerão ao Seu Mensageiro, e lutarão no Seu caminho com os seus bens e as suas pessoas.",
+   "text": "Eis-vos, ó crentes, chamados a despender no combate aos inimigos de Allah e no socorro da Sua religião; e dentre vós há quem seja avarento em despender no caminho de Allah; “E quem se mostra avaro se mostra avaro, apenas, em prejuízo de si mesmo” [47:38, tradução do significado, Nasr]; e Allah, o Altíssimo, é o Rico, que não necessita de vós, e vós sois os necessitados d'Ele; e se vos afastardes da fé em Allah e do cumprimento da Sua ordem, Ele vos aniquilará e trará outro povo, que depois não será como vós no afastamento da ordem de Allah; antes, obedecer-Lhe-ão e obedecerão ao Seu Mensageiro, e lutarão no Seu caminho com os seus bens e as suas pessoas.",
    "backSentences": [
-    "Here you are, O believers, being called to spend in striving against the enemies of Allah and in supporting His religion; yet among you are those who are stingy in spending in the way of Allah; (wa-man yabkhal fa-innama yabkhalu 'an nafsihi wa-llahu) the Exalted is the Rich, free of need of you, and you are the poor in need of Him; and if you turn away from faith in Allah and compliance with His command, He will destroy you and bring another people, who then will not be like you in turning away from the command of Allah; rather they will obey Him and obey His Messenger, and strive in His way with their wealth and their lives."
+    "Here you are, O believers, being called to spend in striving against the enemies of Allah and in supporting His religion; yet among you are those who are stingy in spending in the way of Allah; “And whoever is stingy is only stingy against himself” [47:38, translation of the meaning, Nasr]; and Allah, the Exalted, is the Rich, free of need of you, and you are the poor in need of Him; and if you turn away from faith in Allah and compliance with His command, He will destroy you and bring another people, who then will not be like you in turning away from the command of Allah; rather they will obey Him and obey His Messenger, and strive in His way with their wealth and their lives."
    ],
-   "backTranslation": "Here you are, O believers, being called to spend in striving against the enemies of Allah and in supporting His religion; yet among you are those who are stingy in spending in the way of Allah; (wa-man yabkhal fa-innama yabkhalu 'an nafsihi wa-llahu) the Exalted is the Rich, free of need of you, and you are the poor in need of Him; and if you turn away from faith in Allah and compliance with His command, He will destroy you and bring another people, who then will not be like you in turning away from the command of Allah; rather they will obey Him and obey His Messenger, and strive in His way with their wealth and their lives.",
+   "backTranslation": "Here you are, O believers, being called to spend in striving against the enemies of Allah and in supporting His religion; yet among you are those who are stingy in spending in the way of Allah; “And whoever is stingy is only stingy against himself” [47:38, translation of the meaning, Nasr]; and Allah, the Exalted, is the Rich, free of need of you, and you are the poor in need of Him; and if you turn away from faith in Allah and compliance with His command, He will destroy you and bring another people, who then will not be like you in turning away from the command of Allah; rather they will obey Him and obey His Messenger, and strive in His way with their wealth and their lives.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
     "m.muminun",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "47:38",
-     "ar": "ومَن يَبْخَلْ فإنما يبخل عن نفسه، والله"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "47:38",
+     "sura": 47,
+     "aya": 38,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E quem se mostra avaro se mostra avaro, apenas, em prejuízo de si mesmo",
+     "ar": "وَمَن يَبْخَلْ فَإِنَّمَا يَبْخَلُ عَن نَّفْسِهِ",
+     "span": true,
+     "edge": "والله"
+    }
+   ]
   },
   {
    "id": "quran:48:3",
    "ar": "فتحنا لك ذلك الفتح، ويسَّرناه لك؛ ليغفر الله لك ما تقدم من ذنبك وما تأخر؛ بسبب ما حصل من هذا الفتح من الطاعات الكثيرة وبما تحملته من المشقات، ويتم نعمته عليك بإظهار دينك ونصرك على أعدائك، ويرشدك طريقًا مستقيمًا من الدين لا عوج فيه، وينصرك الله نصرًا قويًّا لا يَضْعُف فيه الإسلام.",
    "sentences": [
     "Concedemos-te essa vitória e facilitamo-la para ti;",
-    "para que Allah te perdoe (ma taqaddama min dhanbika wa-ma ta'akhkhara);",
+    "para que Allah te perdoe “o que se antecipou de teu delito e o que se atrasou” [48:2, tradução do significado, Nasr];",
     "por causa das muitas obediências que resultaram desta vitória e das dificuldades que suportaste, e para que complete a Sua graça sobre ti, fazendo prevalecer a tua religião e socorrendo-te contra os teus inimigos, e te guie por um caminho reto da religião, sem tortuosidade, e para que Allah te socorra com um socorro forte, no qual o Islam não se enfraquece."
    ],
-   "text": "Concedemos-te essa vitória e facilitamo-la para ti; para que Allah te perdoe (ma taqaddama min dhanbika wa-ma ta'akhkhara); por causa das muitas obediências que resultaram desta vitória e das dificuldades que suportaste, e para que complete a Sua graça sobre ti, fazendo prevalecer a tua religião e socorrendo-te contra os teus inimigos, e te guie por um caminho reto da religião, sem tortuosidade, e para que Allah te socorra com um socorro forte, no qual o Islam não se enfraquece.",
+   "text": "Concedemos-te essa vitória e facilitamo-la para ti; para que Allah te perdoe “o que se antecipou de teu delito e o que se atrasou” [48:2, tradução do significado, Nasr]; por causa das muitas obediências que resultaram desta vitória e das dificuldades que suportaste, e para que complete a Sua graça sobre ti, fazendo prevalecer a tua religião e socorrendo-te contra os teus inimigos, e te guie por um caminho reto da religião, sem tortuosidade, e para que Allah te socorra com um socorro forte, no qual o Islam não se enfraquece.",
    "backSentences": [
     "We granted you that victory and made it easy for you;",
-    "so that Allah may forgive you (ma taqaddama min dhanbika wa-ma ta'akhkhara);",
+    "so that Allah may forgive you “what preceded of your sin and what will follow” [48:2, translation of the meaning, Nasr];",
     "because of the many acts of obedience that came about through this victory and the hardships you bore, and so that He may complete His favour upon you by making your religion prevail and supporting you against your enemies, and guide you to a straight path of religion with no crookedness in it, and that Allah may support you with a mighty support in which Islam does not weaken."
    ],
-   "backTranslation": "We granted you that victory and made it easy for you; so that Allah may forgive you (ma taqaddama min dhanbika wa-ma ta'akhkhara); because of the many acts of obedience that came about through this victory and the hardships you bore, and so that He may complete His favour upon you by making your religion prevail and supporting you against your enemies, and guide you to a straight path of religion with no crookedness in it, and that Allah may support you with a mighty support in which Islam does not weaken.",
+   "backTranslation": "We granted you that victory and made it easy for you; so that Allah may forgive you “what preceded of your sin and what will follow” [48:2, translation of the meaning, Nasr]; because of the many acts of obedience that came about through this victory and the hardships you bore, and so that He may complete His favour upon you by making your religion prevail and supporting you against your enemies, and guide you to a straight path of religion with no crookedness in it, and that Allah may support you with a mighty support in which Islam does not weaken.",
    "glossaryTerms": [
     "m.allah",
     "m.islam"
    ],
-   "partialQuotes": [
-    {
-     "ref": "48:2",
-     "ar": "ما تقدم من ذنبك وما تأخر"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "48:2",
+     "sura": 48,
+     "aya": 2,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "o que se antecipou de teu delito e o que se atrasou",
+     "ar": "مَا تَقَدَّمَ مِن ذَنبِكَ وَمَا تَأَخَّرَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:48:4",
@@ -75032,33 +75106,37 @@
    "id": "quran:48:5",
    "ar": "ليدخل الله المؤمنين والمؤمنات جنات تجري مِن تحت أشجارها وقصورها الأنهار، ماكثين فيها أبدًا، ويمحو عنهم سيِّئ ما عملوا، فلا يعاقبهم عليه، وكان ذلك الجزاء عند الله نجاة من كل غم، وظَفَرًا بكل مطلوب.",
    "sentences": [
-    "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – jardins abaixo de cujas árvores e palácios correm os rios – neles permanecendo para sempre, e para que Ele apague deles o mal do que fizeram, e não os castigue por isso; e essa retribuição é, junto de Allah, salvação de toda aflição e conquista de todo objetivo."
+    "“Para que Ele fizesse os crentes e as crentes entrar em Jardins, abaixo dos quais correm os rios” [48:5, tradução do significado, Nasr] – Ele, Allah –, abaixo das suas árvores e dos seus palácios, neles permanecendo para sempre, e para que Ele apague deles o mal do que fizeram, e não os castigue por isso; e essa retribuição é, junto de Allah, salvação de toda aflição e conquista de todo objetivo."
    ],
-   "text": "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – jardins abaixo de cujas árvores e palácios correm os rios – neles permanecendo para sempre, e para que Ele apague deles o mal do que fizeram, e não os castigue por isso; e essa retribuição é, junto de Allah, salvação de toda aflição e conquista de todo objetivo.",
+   "text": "“Para que Ele fizesse os crentes e as crentes entrar em Jardins, abaixo dos quais correm os rios” [48:5, tradução do significado, Nasr] – Ele, Allah –, abaixo das suas árvores e dos seus palácios, neles permanecendo para sempre, e para que Ele apague deles o mal do que fizeram, e não os castigue por isso; e essa retribuição é, junto de Allah, salvação de toda aflição e conquista de todo objetivo.",
    "backSentences": [
-    "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – gardens beneath whose trees and palaces the rivers flow – abiding in them forever, and so that He erases from them the evil of what they did, and does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim."
+    "“That He may admit the believing men and the believing women to gardens beneath which rivers flow” [48:5, translation of the meaning, Nasr] – He, Allah –, beneath their trees and palaces, abiding in them forever, and so that He erases from them the evil of what they did, and does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim."
    ],
-   "backTranslation": "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – gardens beneath whose trees and palaces the rivers flow – abiding in them forever, and so that He erases from them the evil of what they did, and does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim.",
+   "backTranslation": "“That He may admit the believing men and the believing women to gardens beneath which rivers flow” [48:5, translation of the meaning, Nasr] – He, Allah –, beneath their trees and palaces, abiding in them forever, and so that He erases from them the evil of what they did, and does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim.",
    "glossaryTerms": [
-    "m.allah"
+    "m.allah",
+    "m.muminun"
    ],
    "termExceptions": {
     "m.muminun": "inside the ayah words kept in transliteration (decision 48), not translated"
    },
-   "partialQuotes": [
-    {
-     "ref": "48:5",
-     "ar": "ليدخل"
-    },
-    {
-     "ref": "48:5",
-     "ar": "المؤمنين والمؤمنات جنات تجري مِن"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "48:5",
+     "sura": 48,
+     "aya": 5,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Para que Ele fizesse os crentes e as crentes entrar em Jardins, abaixo dos quais correm os rios",
+     "ar": "لِّيُدْخِلَ الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ جَنَّاتٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:48:7",
@@ -75180,30 +75258,37 @@
    "sentences": [
     "Não há pecado para o cego dentre vós, ó pessoas, nem pecado para o coxo, nem pecado para o doente, em deixar de participar do jihad com os crentes;",
     "pela incapacidade deles.",
-    "(wa-man yuti'i llaha wa-rasulahu yudkhilhu jannatin tajri min) debaixo das suas árvores e palácios, os rios; e quem desobedece a Allah e ao Seu Mensageiro, e deixa de participar do jihad com os crentes, Ele o castigará com um castigo doloroso e pungente."
+    "“E a quem obedece a Allah e a Seu Mensageiro, Ele o fará entrar em Jardins, abaixo dos quais correm os rios” [48:17, tradução do significado, Nasr], debaixo das suas árvores e palácios; e quem desobedece a Allah e ao Seu Mensageiro, e deixa de participar do jihad com os crentes, Ele o castigará com um castigo doloroso e pungente."
    ],
-   "text": "Não há pecado para o cego dentre vós, ó pessoas, nem pecado para o coxo, nem pecado para o doente, em deixar de participar do jihad com os crentes; pela incapacidade deles. (wa-man yuti'i llaha wa-rasulahu yudkhilhu jannatin tajri min) debaixo das suas árvores e palácios, os rios; e quem desobedece a Allah e ao Seu Mensageiro, e deixa de participar do jihad com os crentes, Ele o castigará com um castigo doloroso e pungente.",
+   "text": "Não há pecado para o cego dentre vós, ó pessoas, nem pecado para o coxo, nem pecado para o doente, em deixar de participar do jihad com os crentes; pela incapacidade deles. “E a quem obedece a Allah e a Seu Mensageiro, Ele o fará entrar em Jardins, abaixo dos quais correm os rios” [48:17, tradução do significado, Nasr], debaixo das suas árvores e palácios; e quem desobedece a Allah e ao Seu Mensageiro, e deixa de participar do jihad com os crentes, Ele o castigará com um castigo doloroso e pungente.",
    "backSentences": [
     "There is no sin upon the blind among you, O people, nor sin upon the lame, nor sin upon the sick, in staying behind from jihad with the believers;",
     "because of their inability.",
-    "(wa-man yuti'i llaha wa-rasulahu yudkhilhu jannatin tajri min) beneath its trees and palaces, the rivers; and whoever disobeys Allah and His Messenger and stays behind from jihad with the believers, He will punish him with a painful, agonizing punishment."
+    "“And whoever obeys Allah and His Messenger, He will admit him to gardens beneath which rivers flow” [48:17, translation of the meaning, Nasr], beneath their trees and palaces; and whoever disobeys Allah and His Messenger and stays behind from jihad with the believers, He will punish him with a painful, agonizing punishment."
    ],
-   "backTranslation": "There is no sin upon the blind among you, O people, nor sin upon the lame, nor sin upon the sick, in staying behind from jihad with the believers; because of their inability. (wa-man yuti'i llaha wa-rasulahu yudkhilhu jannatin tajri min) beneath its trees and palaces, the rivers; and whoever disobeys Allah and His Messenger and stays behind from jihad with the believers, He will punish him with a painful, agonizing punishment.",
+   "backTranslation": "There is no sin upon the blind among you, O people, nor sin upon the lame, nor sin upon the sick, in staying behind from jihad with the believers; because of their inability. “And whoever obeys Allah and His Messenger, He will admit him to gardens beneath which rivers flow” [48:17, translation of the meaning, Nasr], beneath their trees and palaces; and whoever disobeys Allah and His Messenger and stays behind from jihad with the believers, He will punish him with a painful, agonizing punishment.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "48:17",
-     "ar": "ومن يطع الله ورسوله يدخله جنات تجري مِن"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "48:17",
+     "sura": 48,
+     "aya": 17,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E a quem obedece a Allah e a Seu Mensageiro, Ele o fará entrar em Jardins, abaixo dos quais correm os rios",
+     "ar": "وَمَن يُطِعِ اللَّهَ وَرَسُولَهُ يُدْخِلْهُ جَنَّاتٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:48:18",
@@ -75259,27 +75344,21 @@
    "sentences": [
     "Allah prometeu-vos muitos despojos que tomareis nos seus tempos, que Allah vos determinou, e antecipou-vos os despojos de Khaybar, e conteve de vós as mãos das pessoas, e não vos atingiu mal algum do que os vossos inimigos vos tinham reservado de guerra e combate, nem de atacarem os que deixastes para trás em Madinah; e para que a derrota deles, a vossa salvação e os vossos despojos sejam um sinal com que tireis lição e pelo qual deduzais que Allah é o vosso Protetor e Auxiliador; e Ele vos guia a um caminho reto, sem tortuosidade.",
     "E Allah prometeu-vos outros despojos que não pudestes obter; Allah, glorificado e exaltado seja, é capaz de obtê-los, e estão sob a Sua gestão e o Seu domínio, e Ele vo-los prometeu, e o que Ele prometeu há de acontecer necessariamente.",
-    "(wa-kana llahu 'ala kulli shay'in qadiran); nada O torna incapaz.",
+    "“E Allah, sobre todas as cousas, é Onipotente” [33:27, tradução do significado, Nasr]; nada O torna incapaz.",
     "E se os descrentes de Quraich vos tivessem combatido em Makkah, teriam sido derrotados por vós e vos teriam voltado as costas, como faz o derrotado no combate; depois “e não encontrarão, para si, além de Allah, protetor nem socorredor” [4:173, tradução do significado, Nasr] – um protetor que os apoiasse na guerra contra vós, e um auxiliador que os ajudasse a combater-vos."
    ],
-   "text": "Allah prometeu-vos muitos despojos que tomareis nos seus tempos, que Allah vos determinou, e antecipou-vos os despojos de Khaybar, e conteve de vós as mãos das pessoas, e não vos atingiu mal algum do que os vossos inimigos vos tinham reservado de guerra e combate, nem de atacarem os que deixastes para trás em Madinah; e para que a derrota deles, a vossa salvação e os vossos despojos sejam um sinal com que tireis lição e pelo qual deduzais que Allah é o vosso Protetor e Auxiliador; e Ele vos guia a um caminho reto, sem tortuosidade. E Allah prometeu-vos outros despojos que não pudestes obter; Allah, glorificado e exaltado seja, é capaz de obtê-los, e estão sob a Sua gestão e o Seu domínio, e Ele vo-los prometeu, e o que Ele prometeu há de acontecer necessariamente. (wa-kana llahu 'ala kulli shay'in qadiran); nada O torna incapaz. E se os descrentes de Quraich vos tivessem combatido em Makkah, teriam sido derrotados por vós e vos teriam voltado as costas, como faz o derrotado no combate; depois “e não encontrarão, para si, além de Allah, protetor nem socorredor” [4:173, tradução do significado, Nasr] – um protetor que os apoiasse na guerra contra vós, e um auxiliador que os ajudasse a combater-vos.",
+   "text": "Allah prometeu-vos muitos despojos que tomareis nos seus tempos, que Allah vos determinou, e antecipou-vos os despojos de Khaybar, e conteve de vós as mãos das pessoas, e não vos atingiu mal algum do que os vossos inimigos vos tinham reservado de guerra e combate, nem de atacarem os que deixastes para trás em Madinah; e para que a derrota deles, a vossa salvação e os vossos despojos sejam um sinal com que tireis lição e pelo qual deduzais que Allah é o vosso Protetor e Auxiliador; e Ele vos guia a um caminho reto, sem tortuosidade. E Allah prometeu-vos outros despojos que não pudestes obter; Allah, glorificado e exaltado seja, é capaz de obtê-los, e estão sob a Sua gestão e o Seu domínio, e Ele vo-los prometeu, e o que Ele prometeu há de acontecer necessariamente. “E Allah, sobre todas as cousas, é Onipotente” [33:27, tradução do significado, Nasr]; nada O torna incapaz. E se os descrentes de Quraich vos tivessem combatido em Makkah, teriam sido derrotados por vós e vos teriam voltado as costas, como faz o derrotado no combate; depois “e não encontrarão, para si, além de Allah, protetor nem socorredor” [4:173, tradução do significado, Nasr] – um protetor que os apoiasse na guerra contra vós, e um auxiliador que os ajudasse a combater-vos.",
    "backSentences": [
     "Allah has promised you many spoils which you will take at their times that Allah has decreed for you, and He hastened for you the spoils of Khaybar, and restrained the hands of people from you, so no harm reached you of the warfare and fighting your enemies had concealed for you, nor of their attacking those you left behind in Madinah; and so that their defeat, your safety and your spoils may be a sign from which you take a lesson and by which you infer that Allah is your Protector and Helper; and He guides you to a straight path with no crookedness in it.",
     "And Allah has promised you other spoils which you have not been able to take; Allah, glorified and exalted is He, is able to take them, and they are under His management and dominion, and He has promised them to you, and what He has promised must come about.",
-    "(wa-kana llahu 'ala kulli shay'in qadiran); nothing renders Him incapable.",
+    "“And Allah is ever, over all things, competent” [33:27, translation of the meaning, Nasr]; nothing renders Him incapable.",
     "And if the disbelievers of Quraysh had fought you at Makkah, they would have been defeated before you and turned their backs to you, as one defeated in fighting does; then \"and they will not find for themselves besides Allah any protector or helper\" [4:173, in the Sahih International translation] – a protector to ally with them in their war against you, and a helper to assist them in fighting you."
    ],
-   "backTranslation": "Allah has promised you many spoils which you will take at their times that Allah has decreed for you, and He hastened for you the spoils of Khaybar, and restrained the hands of people from you, so no harm reached you of the warfare and fighting your enemies had concealed for you, nor of their attacking those you left behind in Madinah; and so that their defeat, your safety and your spoils may be a sign from which you take a lesson and by which you infer that Allah is your Protector and Helper; and He guides you to a straight path with no crookedness in it. And Allah has promised you other spoils which you have not been able to take; Allah, glorified and exalted is He, is able to take them, and they are under His management and dominion, and He has promised them to you, and what He has promised must come about. (wa-kana llahu 'ala kulli shay'in qadiran); nothing renders Him incapable. And if the disbelievers of Quraysh had fought you at Makkah, they would have been defeated before you and turned their backs to you, as one defeated in fighting does; then \"and they will not find for themselves besides Allah any protector or helper\" [4:173, in the Sahih International translation] – a protector to ally with them in their war against you, and a helper to assist them in fighting you.",
+   "backTranslation": "Allah has promised you many spoils which you will take at their times that Allah has decreed for you, and He hastened for you the spoils of Khaybar, and restrained the hands of people from you, so no harm reached you of the warfare and fighting your enemies had concealed for you, nor of their attacking those you left behind in Madinah; and so that their defeat, your safety and your spoils may be a sign from which you take a lesson and by which you infer that Allah is your Protector and Helper; and He guides you to a straight path with no crookedness in it. And Allah has promised you other spoils which you have not been able to take; Allah, glorified and exalted is He, is able to take them, and they are under His management and dominion, and He has promised them to you, and what He has promised must come about. “And Allah is ever, over all things, competent” [33:27, translation of the meaning, Nasr]; nothing renders Him incapable. And if the disbelievers of Quraysh had fought you at Makkah, they would have been defeated before you and turned their backs to you, as one defeated in fighting does; then \"and they will not find for themselves besides Allah any protector or helper\" [4:173, in the Sahih International translation] – a protector to ally with them in their war against you, and a helper to assist them in fighting you.",
    "glossaryTerms": [
     "m.allah",
     "m.makkah",
     "m.quraysh"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "48:21",
-     "ar": "وكان الله على كل شيء قديرًا"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -75295,6 +75374,17 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "e não encontrarão, para si, além de Allah, protetor nem socorredor",
      "ar": "وَلَا يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا وَلَا نَصِيرًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "33:27",
+     "sura": 33,
+     "aya": 27,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E Allah, sobre todas as cousas, é Onipotente",
+     "ar": "وَكَانَ اللَّهُ عَلَىٰ كُلِّ شَيْءٍ قَدِيرًا",
      "span": true
     }
    ]
@@ -75347,63 +75437,79 @@
    "id": "quran:49:2",
    "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، لا ترفعوا أصواتكم فوق صوت النبي عند مخاطبتكم له، ولا تجهروا بمناداته كما يجهر بعضكم لبعض، وميِّزوه في خطابه كما تميَّز عن غيره في اصطفائه لحمل رسالة ربه، ووجوب الإيمان به، ومحبته وطاعته والاقتداء به؛ خشية أن تبطل أعمالكم، وأنتم لا تشعرون، ولا تُحِسُّون بذلك.",
    "sentences": [
-    "Ó vós que crestes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, (la tarfa'u aswatakum fawqa sawti n-nabiyyi) quando vos dirigirdes a ele, nem o chameis em voz alta como alguns de vós chamam em voz alta a outros; distingui-o no trato com ele, assim como ele se distingue dos demais por ter sido escolhido para levar a mensagem do seu Senhor, e pela obrigação de crer nele, amá-lo, obedecer-lhe e seguir o seu exemplo;",
+    "Ó vós que crestes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, “Não eleveis vossas vozes acima da voz do Profeta” [49:2, tradução do significado, Nasr] quando vos dirigirdes a ele, nem o chameis em voz alta como alguns de vós chamam em voz alta a outros; distingui-o no trato com ele, assim como ele se distingue dos demais por ter sido escolhido para levar a mensagem do seu Senhor, e pela obrigação de crer nele, amá-lo, obedecer-lhe e seguir o seu exemplo;",
     "por receio de que as vossas obras se anulem sem que o percebais nem o sintais."
    ],
-   "text": "Ó vós que crestes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, (la tarfa'u aswatakum fawqa sawti n-nabiyyi) quando vos dirigirdes a ele, nem o chameis em voz alta como alguns de vós chamam em voz alta a outros; distingui-o no trato com ele, assim como ele se distingue dos demais por ter sido escolhido para levar a mensagem do seu Senhor, e pela obrigação de crer nele, amá-lo, obedecer-lhe e seguir o seu exemplo; por receio de que as vossas obras se anulem sem que o percebais nem o sintais.",
+   "text": "Ó vós que crestes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, “Não eleveis vossas vozes acima da voz do Profeta” [49:2, tradução do significado, Nasr] quando vos dirigirdes a ele, nem o chameis em voz alta como alguns de vós chamam em voz alta a outros; distingui-o no trato com ele, assim como ele se distingue dos demais por ter sido escolhido para levar a mensagem do seu Senhor, e pela obrigação de crer nele, amá-lo, obedecer-lhe e seguir o seu exemplo; por receio de que as vossas obras se anulem sem que o percebais nem o sintais.",
    "backSentences": [
-    "O you who believed Allah and His Messenger and acted by His law, (la tarfa'u aswatakum fawqa sawti n-nabiyyi) when you address him, and do not call him loudly as some of you call loudly to others; distinguish him in addressing him, just as he is distinguished from others in being chosen to carry the message of his Lord, and in the obligation of believing in him, loving him, obeying him and following his example;",
+    "O you who believed Allah and His Messenger and acted by His law, “Do not raise your voices above the voice of the Prophet” [49:2, translation of the meaning, Nasr] when you address him, and do not call him loudly as some of you call loudly to others; distinguish him in addressing him, just as he is distinguished from others in being chosen to carry the message of his Lord, and in the obligation of believing in him, loving him, obeying him and following his example;",
     "for fear that your deeds become void while you do not perceive or sense it."
    ],
-   "backTranslation": "O you who believed Allah and His Messenger and acted by His law, (la tarfa'u aswatakum fawqa sawti n-nabiyyi) when you address him, and do not call him loudly as some of you call loudly to others; distinguish him in addressing him, just as he is distinguished from others in being chosen to carry the message of his Lord, and in the obligation of believing in him, loving him, obeying him and following his example; for fear that your deeds become void while you do not perceive or sense it.",
+   "backTranslation": "O you who believed Allah and His Messenger and acted by His law, “Do not raise your voices above the voice of the Prophet” [49:2, translation of the meaning, Nasr] when you address him, and do not call him loudly as some of you call loudly to others; distinguish him in addressing him, just as he is distinguished from others in being chosen to carry the message of his Lord, and in the obligation of believing in him, loving him, obeying him and following his example; for fear that your deeds become void while you do not perceive or sense it.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
+    "m.nabi",
     "m.rabb",
     "m.rasul"
    ],
    "termExceptions": {
     "m.nabi": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "49:2",
-     "ar": "لا ترفعوا أصواتكم فوق صوت النبي"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "49:2",
+     "sura": 49,
+     "aya": 2,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Não eleveis vossas vozes acima da voz do Profeta",
+     "ar": "لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:49:3",
    "ar": "إن الذين يَخْفِضون أصواتهم عند رسول الله أولئك الذين اختبر الله قلوبهم، وأخلصها لتقواه، لهم من الله مغفرة لذنوبهم وثواب جزيل، وهو الجنة.",
    "sentences": [
-    "Por certo, os que baixam (aswatahum 'inda rasuli llahi ula'ika lladhina) cujos corações Allah provou e purificou para o temor a Ele; terão de Allah perdão dos seus pecados e uma recompensa abundante, que é o Paraíso."
+    "Por certo, os que baixam “suas vozes diante do Mensageiro de Allah, esses são aqueles cujos corações Allah pôs à prova” [49:3, tradução do significado, Nasr] e purificou para o temor a Ele; terão de Allah perdão dos seus pecados e uma recompensa abundante, que é o Paraíso."
    ],
-   "text": "Por certo, os que baixam (aswatahum 'inda rasuli llahi ula'ika lladhina) cujos corações Allah provou e purificou para o temor a Ele; terão de Allah perdão dos seus pecados e uma recompensa abundante, que é o Paraíso.",
+   "text": "Por certo, os que baixam “suas vozes diante do Mensageiro de Allah, esses são aqueles cujos corações Allah pôs à prova” [49:3, tradução do significado, Nasr] e purificou para o temor a Ele; terão de Allah perdão dos seus pecados e uma recompensa abundante, que é o Paraíso.",
    "backSentences": [
-    "Indeed those who lower (aswatahum 'inda rasuli llahi ula'ika lladhina) whose hearts Allah has tested and made sincere for fearing Him; for them from Allah is forgiveness of their sins and an abundant reward, which is Paradise."
+    "Indeed those who lower “their voices before the Messenger of Allah, those are the ones whose hearts Allah has tested” [49:3, translation of the meaning, Nasr] and made sincere for fearing Him; for them from Allah is forgiveness of their sins and an abundant reward, which is Paradise."
    ],
-   "backTranslation": "Indeed those who lower (aswatahum 'inda rasuli llahi ula'ika lladhina) whose hearts Allah has tested and made sincere for fearing Him; for them from Allah is forgiveness of their sins and an abundant reward, which is Paradise.",
+   "backTranslation": "Indeed those who lower “their voices before the Messenger of Allah, those are the ones whose hearts Allah has tested” [49:3, translation of the meaning, Nasr] and made sincere for fearing Him; for them from Allah is forgiveness of their sins and an abundant reward, which is Paradise.",
    "glossaryTerms": [
     "m.allah",
-    "m.jannah"
+    "m.jannah",
+    "m.rasul"
    ],
    "termExceptions": {
     "m.rasul": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "49:3",
-     "ar": "أصواتهم عند رسول الله أولئك الذين"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "49:3",
+     "sura": 49,
+     "aya": 3,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "suas vozes diante do Mensageiro de Allah, esses são aqueles cujos corações Allah pôs à prova",
+     "ar": "أَصْوَاتَهُمْ عِندَ رَسُولِ اللَّهِ أُولَٰئِكَ الَّذِينَ امْتَحَنَ اللَّهُ قُلُوبَهُمْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:49:4",
