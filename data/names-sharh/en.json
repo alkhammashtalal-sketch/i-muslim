@@ -3869,7 +3869,7 @@
    }
   },
   "52": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Fattāh is the One who judges between His servants by His legal rulings, His rulings of destiny and His rulings of recompense, who by His gentleness opened the insight of the truthful, and opened"
@@ -3898,28 +3898,6 @@
      "tr": "He opens hearts to knowing Him and loving Him, and opens to His servants the doors of mercy and provision.",
      "basis": {
       "tr": "their hearts to knowing Him, loving Him and turning to Him, and opened to His servants the doors of mercy and varied provisions"
-     }
-    },
-    "easy.2": {
-     "tr": "«Whatever Allah grants to people of mercy - none can withhold it».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Whatever Allah grants to people of mercy - none can withhold it",
-       "source": "quran:35:2",
-       "translator": "Sahih International"
-      }
-     ],
-     "basis": {
-      "tr": "The Exalted said: «Whatever Allah grants to people of mercy - none can withhold it; and whatever He withholds - none can release it thereafter»",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "Whatever Allah grants to people of mercy - none can withhold it; and whatever He withholds - none can release it thereafter",
-        "source": "quran:35:2",
-        "translator": "Sahih International"
-       }
-      ]
      }
     },
     "deep.1": {

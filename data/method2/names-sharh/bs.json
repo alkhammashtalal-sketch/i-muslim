@@ -14609,14 +14609,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
+     "status": "draft",
+     "reviewer": null,
      "translatorNote": "Rowwad's 35:2 renders «يفتح» (opens) as «podari» (bestows); the span stops before «niko ne može uskratiti», and «niko ne može zadržati» is ours for «يمسكها أحد».",
      "translatorBack": "«The mercy that Allah bestows on people» no one can withhold.",
      "review": {
-      "status": "pass",
-      "fixed": false,
-      "note": "item and basis (point 3): Rowwad's 35:2 «podari» (grants) for «يفتح» passes, as the reviewed en («grants»), id, it, fr, vi and zh («赏赐») passed theirs: mercy that Allah opens to people is mercy He grants them, nothing is added or swapped, and the card's own opening is said in our words in 52.easy.1 («otvara … vrata milosti»); the reviewed az failed its «bəxş etdiyi» on the same point, so the two reviews differ (for Talal); the span stops before «niko ne može uskratiti», and «niko ne može zadržati» is the plain sentence's own «فلا يمسكها أحد» in our words"
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, decision 195 sweep (card 52, 35:2), 2026-11-20",
+      "reason": "item and basis (decision 195): Rowwad's 35:2 «Milost koju Allah podari ljudima» renders «يفتح» (opens) «podari» (grants), and the opening is the very attribute this card's plain sentence and its basis show by this ayah, so the run loses what card 52 quotes it for; no span of 35:2 in this translation says «يفتح»; an ayah run has no fallback"
      }
     },
     {

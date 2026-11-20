@@ -14369,9 +14369,14 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "«Whatever Allah grants to people of mercy - none can withhold it»."
+          "status": "draft",
+          "reviewer": null,
+          "back": "«Whatever Allah grants to people of mercy - none can withhold it».",
+          "review": {
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, decision 195 sweep (card 52, 35:2), 2026-11-20",
+            "reason": "item and basis (decision 195): Sahih International's 35:2 «Whatever Allah grants to people of mercy» renders «يفتح» (opens) «grants», and the opening is the very attribute this card's plain sentence and its basis show by this ayah, so the run loses what card 52 quotes it for; no span of 35:2 in this translation says «يفتح»; an ayah run has no fallback"
+          }
         },
         {
           "id": "name-52.deep.1",
