@@ -161,13 +161,14 @@ describe('the list: the book’s own count, and no full text in git (CLAUDE.md �
 })
 
 describe('the card in «يومك»', () => {
-  it('right after «حديث اليوم», shown and compact by default; an older layout gets it at that place', () => {
+  it('right after «اسم الله لليوم» (add-on 0072-add220 §2, in place of add219’s «after حديث اليوم»), shown and compact by default; an older layout gets it at that place', () => {
     const ids = CARD_IDS as readonly string[]
-    expect(ids.indexOf('qudsi')).toBe(ids.indexOf('hadith') + 1)
+    expect(ids.indexOf('qudsi')).toBe(ids.indexOf('name') + 1)
     expect(defaultLayout().cards.find((c) => c.id === 'qudsi')).toEqual({ id: 'qudsi', on: true, size: 'compact' })
-    const older = normalizeLayout({ cards: [{ id: 'hadith', on: true, size: 'compact' }, { id: 'ayah', on: true, size: 'compact' }], tilesOff: [], v: 2 })
+    const older = normalizeLayout({ cards: [{ id: 'hadith', on: true, size: 'compact' }, { id: 'qudsi', on: true, size: 'compact' }, { id: 'name', on: true, size: 'compact' }], tilesOff: [], v: 2 })
     const o = older.cards.map((c) => c.id)
-    expect(o.indexOf('qudsi')).toBe(o.indexOf('hadith') + 1)
+    expect(o.indexOf('qudsi')).toBe(o.indexOf('name') + 1)
+    expect(o.indexOf('hadith')).toBeLessThan(o.indexOf('name'))
     expect(read('web/src/v2/home/yourday/YourDay.tsx')).toMatch(/case 'qudsi':\s+return <QudsiOfDay \/>/)
     expect(read('web/src/v2/home/yourday/names.ts')).toMatch(/case 'qudsi':\s+return QUDSI\[lang\]\.title/)
   })
