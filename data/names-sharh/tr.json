@@ -2494,7 +2494,7 @@
    }
   },
   "32": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr, Al-ʿAlīm, ilmi zâhirleri ve bâtınları, gizliyi ve açığı, vâcibleri, müstahilleri ve mümkünleri, yukarı ve aşağı âlemi, geçmişi, şimdiyi ve geleceği kuşatan Zât'tır; bu yüzden eşyadan «hiçbir şey gizli kalmaz»",
@@ -2551,6 +2551,17 @@
      "basis": {
       "tr": "Yaratılmışların ilimleri, genişliğine ve çeşitliliğine rağmen, Allah'ın ilmine nispet edildiğinde erir ve yok olur"
      }
+    },
+    "deep.1": {
+     "tr": "O’nun «daha önce bilmediğiniz şeyleri size öğrettiği» ayette bildirilir; onları güç yetiremedikleri şeye güç yetirir kılan da O’dur.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "daha önce bilmediğiniz şeyleri size öğrettiği",
+       "source": "quran:2:239",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Nefsine nasihat eden mü'minin, gücü yettiğince Allah'ın isimlerini ve sıfatlarını bilmeye ve O'nu takdis etmeye gayret göstermesi ve bu meseleyi yanında en önemli mesele yapması gerekir"

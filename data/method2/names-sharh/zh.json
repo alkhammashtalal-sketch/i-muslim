@@ -9459,7 +9459,7 @@
        "source": "quran:2:239"
       }
      ],
-     "back": "He is the One who {taught them what they did not know}, and enabled them to do what they were previously unable to do.",
+     "back": "He is the One who «علمهم ما لم يكونوا يعلمون» [taught them what they did not know], and enabled them to do what they were previously unable to do.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -9468,8 +9468,8 @@
      "translatorBack": "So He is the One who {taught you what you did not know}, and enabled them to do what they were not able to do.",
      "review": {
       "status": "fail",
-      "reason": "the human text of 2:239 (Makin) says «依安拉所教你们的礼仪而记念他，你们原当并不知晓»: Allah teaches «礼仪» (the rites) and «你们原当并不知晓» (you originally did not know) is a separate clause, so no span says «علّم … ما لم … تعلمون» as one run; an ayah run has no English fallback (decision 152)",
-      "reviewer": "force6 translator, pending the Opus review"
+      "reason": "the translator’s fail upheld (decision 181): Makin’s 2:239 «当依安拉所教你们的礼仪而记念他，你们原当并不知晓» makes the object «礼仪» (the rites) and «你们原当并不知晓» a separate clause after «而记念他», so no contiguous span says «علّم … ما لم … تعلمون»; 2:151 «并将你们所不知道的教授你们» says the words, but its teacher is the Messenger ﷺ, which decision 181 set aside; an ayah run has no English beside it in the checker (decision 135 (ب) is for hadith); the item stays hidden in zh",
+      "reviewer": "claude-opus-5-5, independent review (decision 181, force6), 2026-11-20"
      }
     },
     {

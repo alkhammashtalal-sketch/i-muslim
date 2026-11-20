@@ -2472,7 +2472,7 @@
    }
   },
   "32": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr, Al-ʿAlīm adalah Dzat yang ilmu-Nya meliputi yang lahir dan yang batin, yang rahasia dan yang terang-terangan, yang wajib, yang mustahil dan yang mungkin, alam atas dan alam bawah, masa lalu, sekarang dan yang akan datang, maka dari segala sesuatu, «Bagi Allah tidak ada sesuatu pun yang tersembunyi»",
@@ -2529,6 +2529,17 @@
      "basis": {
       "tr": "Ilmu seluruh makhluk, dengan segala keluasan dan ragamnya, apabila dinisbatkan kepada ilmu Allah, akan sirna dan lenyap"
      }
+    },
+    "deep.1": {
+     "tr": "Dialah yang, dengan kata-kata ayat, «telah mengajarkan kepadamu apa yang tidak kamu ketahui», dan memampukan mereka atas apa yang sebelumnya tidak mereka mampu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "telah mengajarkan kepadamu apa yang tidak kamu ketahui",
+       "source": "quran:2:239",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Seorang mukmin yang tulus kepada dirinya sepatutnya mencurahkan semampunya dalam mengenal nama-nama dan sifat-sifat Allah serta menyucikan-Nya, dan menjadikan masalah ini yang terpenting baginya"

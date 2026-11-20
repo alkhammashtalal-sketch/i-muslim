@@ -9267,7 +9267,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "Ayetin ifadesiyle, «daha önce bilmediğiniz şeyleri size öğrettiği» O’dur ve onları güç yetiremedikleri şeye güç yetirir kılan da O’dur.",
+     "tr": "O’nun «daha önce bilmediğiniz şeyleri size öğrettiği» ayette bildirilir; onları güç yetiremedikleri şeye güç yetirir kılan da O’dur.",
      "quotes": [
       {
        "kind": "human",
@@ -9280,9 +9280,16 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "In the ayah’s words, He is the One who {taught you the things you did not know before}, and who enabled them to do what they were not able to do."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 181, force6), 2026-11-20",
+     "back": "That He «taught you the things you did not know before» is stated in the ayah; and it is He, too, who made them able to do what they could not do.",
+     "translatorBack": "In the ayah’s words, He is the One who {taught you the things you did not know before}, and who enabled them to do what they were not able to do.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 181: the run «علمهم ما لم يكونوا يعلمون» quoted from the language’s human text of 2:239, where Allah is the teacher, not 2:151 (the Messenger ﷺ); the span is verbatim and the shortest that says «علّم … ما لم … تعلمون»; the teacher, outside the span, is named by our «He is the One who», as the scholar says; the «in the ayah’s words» frame keeps our words in the scholar’s third person («them»), the ayah’s «you» inside the quote only | Rowwad’s «öğrettiği» is an object participle: «… size öğrettiği O’dur» says «what He taught you is He» and is not Turkish (decision 148 rule 5); the span now stands as the nominal subject of «ayette bildirilir», with «O’nun» naming the teacher; rewritten by the reviewer"
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-32.deep.2",

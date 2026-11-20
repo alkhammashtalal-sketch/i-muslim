@@ -9830,10 +9830,18 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 181, force6), 2026-11-20",
      "translatorBack": "He is the One who «teaches the things of which you were ignorant», and He enabled you to do what you were not able to do.",
-     "back": "He is the One who, in the words of the ayah, {taught you that which you did not know}, and gave them power over what they were not able to do."
+     "back": "He is the One who, in the words of the ayah, «gave you the teaching of that which you did not know», and He gave them power over the things they had no power over.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: decision 181: the run «علمهم ما لم يكونوا يعلمون» quoted from the language’s human text of 2:239, where Allah is the teacher, not 2:151 (the Messenger ﷺ); the span is verbatim and the shortest that says «علّم … ما لم … تعلمون»; the teacher, outside the span, is named by our «He is the One who», as the scholar says; the «in the ayah’s words» frame keeps our words in the scholar’s third person («them»), the ayah’s «you» inside the quote only | footnote (decision 164 (ج)): 2:239 [1] (the span ends at it): Junagarhi’s «that is, in fear of the enemy pray however you can, walking or riding; when the fear is gone, pray as you were taught»: a note on the ayah’s setting (the prayer of fear, then of safety), agreeing with al-Muyassar; it neither restricts nor corrects «taught you what you did not know», so the quote stands",
+      "footnotes": [
+       "2:239 [1]"
+      ]
+     }
     },
     {
      "id": "name-32.deep.2",

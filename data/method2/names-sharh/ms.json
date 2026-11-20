@@ -9395,10 +9395,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
-     "back": "He is the One who, in the words of the ayah, {has taught you what you did not know}, and enabled them to do what they were previously unable to do.",
-     "translatorBack": "So He is the one who «teaches you what you did not know», and empowers you to do what you were not able to do before."
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 181, force6), 2026-11-20",
+     "back": "He is the One who, in the words of the ayah, «has taught you what you did not know», and enabled them to do what they had not been able to do before.",
+     "translatorBack": "So He is the one who «teaches you what you did not know», and empowers you to do what you were not able to do before.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: decision 181: the run «علمهم ما لم يكونوا يعلمون» quoted from the language’s human text of 2:239, where Allah is the teacher, not 2:151 (the Messenger ﷺ); the span is verbatim and the shortest that says «علّم … ما لم … تعلمون»; the teacher, outside the span, is named by our «He is the One who», as the scholar says; the «in the ayah’s words» frame keeps our words in the scholar’s third person («them»), the ayah’s «you» inside the quote only"
+     }
     },
     {
      "id": "name-32.deep.2",

@@ -9426,26 +9426,29 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p4",
-     "tr": "তিনিই সেই সত্তা, যিনি «علمهم ما لم يكونوا يعلمون», এবং তাদের সক্ষম করেছেন সেসব বিষয়ে যাতে তারা সক্ষম ছিল না।",
+     "tr": "তিনিই সেই সত্তা, যাঁর দ্বারা, আয়াতের ভাষায়, «তোমাদের শেখানো হয়েছে, যা তোমরা ইতিপূর্বে জানতে না», এবং যিনি তাদের সক্ষম করেছেন সেসব বিষয়ে যাতে তারা সক্ষম ছিল না।",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "علمهم ما لم يكونوا يعلمون",
-       "source": "quran:2:239"
+       "kind": "human",
+       "text": "তোমাদের শেখানো হয়েছে, যা তোমরা ইতিপূর্বে জানতে না",
+       "source": "quran:2:239",
+       "translator": "Muhiuddin Khan",
+       "span": true
       }
      ],
-     "back": "He is the One who {taught them what they did not know}, and enabled them in what they were not able to do.",
+     "back": "He is the One by whom, in the words of the ayah, «you have been taught what you did not know before», and who made them able in the matters in which they were not able.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 181, force6), 2026-11-20",
      "translatorBack": "He is the One who teaches you «such matters as you never knew», and enables you in what you were not able to do.",
      "review": {
-      "status": "fail",
-      "reason": "the human text of 2:239 (Rowwad) says «যেভাবে তোমাদের শেখানো হয়েছে, যা তোমরা ইতিপূর্বে জানতে না»: a passive that does not name Allah as the teacher, so no span says «علّم … ما لم … تعلمون» with Allah as the teacher; an ayah run has no English fallback (decision 152)",
-      "reviewer": "force6 translator, pending the Opus review"
-     }
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 181: the run «علمهم ما لم يكونوا يعلمون» quoted from the language’s human text of 2:239, where Allah is the teacher, not 2:151 (the Messenger ﷺ); the span is verbatim and the shortest that says «علّم … ما لم … تعلمون»; the teacher, outside the span, is named by our «He is the One who», as the scholar says; the «in the ayah’s words» frame keeps our words in the scholar’s third person («them»), the ayah’s «you» inside the quote only | the translator’s fail overruled: Muhiuddin Khan’s passive «তোমাদের শেখানো হয়েছে, যা তোমরা ইতিপূর্বে জানতে না» says «علّمكم ما لم تكونوا تعلمون» with the object; the teacher it leaves unnamed is named by our «যাঁর দ্বারা» (by whom), which is the scholar’s «فهو الذي», not words added to the quote; rewritten by the reviewer"
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-32.deep.2",
