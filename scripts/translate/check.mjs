@@ -580,10 +580,19 @@ export function ayahWordsOf(span, ayah) {
     const p = anOf(two)
     return p !== undefined && next?.w === 'لا' && allaOf(one) === p
   }
+  // Review 44–46 (33:50, as decision 92 in «معناه»): the «و» or «ف» at the head of the span's FIRST word only, on either side.
+  // The Muyassar moves the ayah's conjunction onto its own clause («وأبحنا لك الزواج من بنات عمك» for the ayah's «وَبَنَاتِ
+  // عَمِّكَ»), or puts its own before the ayah's word («ضرره وكفره ولا يزيد» for «كُفْرُهُ وَلَا يَزِيدُ», 35:39); the word is the
+  // ayah's either way. What is left must be two letters or more. Inside the span, «و» and «ف» stay differences.
+  const headConj = (t, w) => [t.w, w.w].some((a, k) => { const b = k ? t.w : w.w; return /^[وف]/.test(a) && a.length >= 3 && a.slice(1) === b })
   // the end (exclusive) in toks of a match of want[j..] from toks[i], or -1
   const from = (i, j) => {
     if (j === want.length) return i
     if (i >= toks.length) return -1
+    if (j === 0 && headConj(toks[i], want[0])) {
+      const e = from(i + 1, 1)
+      if (e >= 0) return e
+    }
     if (same(toks[i], want[j])) {
       const e = from(i + 1, j + 1)
       if (e >= 0) return e
