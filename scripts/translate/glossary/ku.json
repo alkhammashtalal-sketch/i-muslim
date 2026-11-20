@@ -1417,10 +1417,10 @@
   "name.qatadahtabii": {
    "ar": "قتادة",
    "translit": "Qatādah",
-   "render": "قتاده",
+   "render": "قەتادە",
    "back": "Qatadah (ibn Di'amah, the tabi'i)",
    "how": "arabic-script",
-   "note": "Qatādah ibn Diʿāmah as-Sadūsī, the tābiʿī of the tafsir: every bare «قتادة» of the names cards (55.meaning.2 with Mujāhid, 61.deep.1, 63.easy.2 and 70.meaning.2 in Ibn Kathir); not name.qatadah (Qatādah ibn Milḥān, a Companion), decision 199 (ب); the same rendering as before, one Arabic word"
+   "note": "Qatādah ibn Diʿāmah as-Sadūsī, the tābiʿī of the tafsir: every bare «قتادة» of the names cards (55.meaning.2 with Mujāhid, 61.deep.1, 63.easy.2 and 70.meaning.2 in Ibn Kathir); not name.qatadah (Qatādah ibn Milḥān, a Companion), decision 199 (ب); the same rendering as before, one Arabic word; rendered «قەتادە» as HadeethEnc ku writes him (14 uses), by the Opus review of ku 51-99 (2026-11-20), the only cards that name him (55, 61, 63, 70)"
   },
   "name.rabiah": {
    "ar": "ربيعة بن عامر",
@@ -2078,18 +2078,18 @@
   "name.wahbibnmunabbih": {
    "ar": "وهب بن منبه",
    "translit": "Wahb ibn Munabbih",
-   "render": "وەهب کوڕی مونەببیه",
+   "render": "وەهبی کوڕی مونەببیه",
    "back": "Wahb ibn Munabbih",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.dahhaktabii": {
    "ar": "الضحاك",
    "translit": "al-Ḍaḥḥāk",
-   "render": "الضحاک",
+   "render": "زەحاک",
    "back": "al-Dahhak",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.ibnzayd": {
    "ar": "ابن زيد",
@@ -2097,15 +2097,15 @@
    "render": "ئیبنو زەید",
    "back": "Ibn Zayd",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.mujahidtabii": {
    "ar": "مجاهد",
    "translit": "Mujāhid",
-   "render": "مجاهد",
+   "render": "موجاهید",
    "back": "Mujahid",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.ataa": {
    "ar": "عطاء",
@@ -2113,7 +2113,7 @@
    "render": "عەتا",
    "back": "Ata",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.atiyyah": {
    "ar": "عطية",
@@ -2121,31 +2121,31 @@
    "render": "عەتییە",
    "back": "Atiyyah",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.mattar": {
    "ar": "مطر الوراق",
    "translit": "Maṭar al-Warrāq",
-   "render": "مەتەر ئەلوەڕڕاق",
+   "render": "مەتەری وەڕڕاق",
    "back": "Matar al-Warraq",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.saidibnjubayr": {
    "ar": "سعيد بن جبير",
    "translit": "Saʿīd ibn Jubayr",
-   "render": "سعید بن جبیر",
+   "render": "سەعیدی کوڕی جوبەیر",
    "back": "Said ibn Jubayr",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.suddi": {
    "ar": "السدي",
    "translit": "al-Suddī",
-   "render": "السوددی",
+   "render": "سوددی",
    "back": "al-Suddi",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.ibnuthaymin": {
    "ar": "ابن عثيمين",
@@ -2153,15 +2153,15 @@
    "render": "ئیبن عوسەیمین",
    "back": "Ibn Uthaymin",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.alamash": {
    "ar": "الأعمش",
    "translit": "al-Aʿmash",
-   "render": "ئەلئەعمەش",
+   "render": "ئەعمەش",
    "back": "al-A'mash",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.shaqiq": {
    "ar": "شقيق",
@@ -2169,7 +2169,7 @@
    "render": "شەقیق",
    "back": "Shaqiq",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.abuwail": {
    "ar": "أبو وائل",
@@ -2180,7 +2180,7 @@
    "arForms": [
     "أبي وائل"
    ],
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   },
   "name.saadi": {
    "ar": "السعدي",
@@ -2188,7 +2188,7 @@
    "render": "سەعدی",
    "back": "al-Sa'di",
    "how": "arabic-script",
-   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet; reviewed by Opus (ku 51-99, 2026-11-20): written in Kurdish spelling as HadeethEnc ku writes names (e.g. «سەعیدی کوڕی جوبەیر», «ئەعمەش», «عەتا», «شەقیق», «ئیبن عوسەیمین», «زەحاک»), with the izafe before «کوڕی» and a nisba"
   }
  },
  "templates": {
