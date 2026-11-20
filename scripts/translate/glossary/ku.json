@@ -2074,6 +2074,32 @@
    "render": "عەلی کوڕی ئەبی تەلحە",
    "back": "Ali ibn Abi Talhah",
    "how": "arabic-script"
+  },
+  "bless.prophet": {
+   "ar": "صلى الله عليه وسلم",
+   "translit": "ṣallā llāhu ʿalayhi wa-sallam",
+   "render": "-صلى اللە علیە وسلم-",
+   "back": "peace and blessings of Allah be upon him",
+   "how": "arabic-script",
+   "hadeethenc": {
+    "arabic": "صلى الله عليه وسلم",
+    "usage": "-صلى اللە علیە وسلم-",
+    "n": 2422,
+    "note": "HadeethEnc Kurdish's commonest form for the Prophet (2,422 uses; «-صلى الله علیه وسلم-» 195, «-صلى الله عليه وسلم-» 66, «-صلی الله علیه وسلم-» 16, «-صلی اللە علیە وسلم-» 4), written with the dashes as there; used in the full explanation of the Names (data/method2/names-sharh/ku.json)"
+   }
+  },
+  "bless.other": {
+   "ar": "عليه السلام",
+   "translit": "ʿalayhi s-salām",
+   "render": "-علیه السلام-",
+   "back": "peace be upon him",
+   "how": "arabic-script",
+   "hadeethenc": {
+    "arabic": "عليه السلام",
+    "usage": "-علیه السلام-",
+    "n": 24,
+    "note": "HadeethEnc Kurdish's form for a prophet other than Muhammad (24 uses, against «علیهم السلام» 1 and «علیهم الصلاة والسلام» 1)"
+   }
   }
  },
  "templates": {
