@@ -331,14 +331,14 @@
    "ar": "ربكم الذي جعل لكم الأرض بساطًا؛ لتسهل حياتكم عليها، والسماء محكمة البناء، وأنزل المطر من السحاب فأخرج لكم به من ألوان الثمرات وأنواع النبات رزقًا لكم، فلا تجعلوا لله نظراء في العبادة، وأنتم تعلمون تفرُّده بالخلق والرزق، واستحقاقِه العبودية.",
    "sentences": [
     "O vosso Senhor é Quem fez para vós a terra como um tapete estendido;",
-    "para que a vossa vida nela seja fácil, e fez o céu de construção sólida, e fez descer a chuva das nuvens e fez sair com ela, de entre os frutos de várias cores e espécies de plantas, sustento para vós; portanto, não atribuais a Allah semelhantes na adoração, quando sabeis que só Ele criou e provê e que só Ele merece a servidão."
+    "para que a vossa vida nela seja fácil, e fez o céu de construção sólida, e fez descer a chuva das nuvens, “com que fez sair, dos frutos” – de várias cores, e espécies de plantas –, “sustento para vós” [2:22, tradução do significado, Nasr]; “Então, não façais semelhantes a Allah” – na adoração –, “enquanto sabeis” [2:22, tradução do significado, Nasr] que só Ele criou e provê e que só Ele merece a servidão."
    ],
-   "text": "O vosso Senhor é Quem fez para vós a terra como um tapete estendido; para que a vossa vida nela seja fácil, e fez o céu de construção sólida, e fez descer a chuva das nuvens e fez sair com ela, de entre os frutos de várias cores e espécies de plantas, sustento para vós; portanto, não atribuais a Allah semelhantes na adoração, quando sabeis que só Ele criou e provê e que só Ele merece a servidão.",
+   "text": "O vosso Senhor é Quem fez para vós a terra como um tapete estendido; para que a vossa vida nela seja fácil, e fez o céu de construção sólida, e fez descer a chuva das nuvens, “com que fez sair, dos frutos” – de várias cores, e espécies de plantas –, “sustento para vós” [2:22, tradução do significado, Nasr]; “Então, não façais semelhantes a Allah” – na adoração –, “enquanto sabeis” [2:22, tradução do significado, Nasr] que só Ele criou e provê e que só Ele merece a servidão.",
    "backSentences": [
     "Your Lord is the One who made the earth a spread-out carpet for you;",
-    "so that your life on it may be easy, and made the sky firmly built, and sent down rain from the clouds and brought forth with it, of the fruits of various colours and kinds of plants, provision for you; so do not set up equals to Allah in worship, when you know that He alone created and provides and that He alone deserves servitude."
+    "so that your life on it may be easy, and made the sky firmly built, and sent down rain from the clouds, “with which He brought forth, of the fruits” – of various colours, and kinds of plants –, “provision for you” [2:22, translation of the meaning, Nasr]; “So, do not make equals to Allah” – in worship –, “while you know” [2:22, translation of the meaning, Nasr] that He alone created and provides and that He alone deserves servitude."
    ],
-   "backTranslation": "Your Lord is the One who made the earth a spread-out carpet for you; so that your life on it may be easy, and made the sky firmly built, and sent down rain from the clouds and brought forth with it, of the fruits of various colours and kinds of plants, provision for you; so do not set up equals to Allah in worship, when you know that He alone created and provides and that He alone deserves servitude.",
+   "backTranslation": "Your Lord is the One who made the earth a spread-out carpet for you; so that your life on it may be easy, and made the sky firmly built, and sent down rain from the clouds, “with which He brought forth, of the fruits” – of various colours, and kinds of plants –, “provision for you” [2:22, translation of the meaning, Nasr]; “So, do not make equals to Allah” – in worship –, “while you know” [2:22, translation of the meaning, Nasr] that He alone created and provides and that He alone deserves servitude.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -347,7 +347,53 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:22",
+     "sura": 2,
+     "aya": 22,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "com que fez sair, dos frutos",
+     "ar": "فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:22",
+     "sura": 2,
+     "aya": 22,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "sustento para vós",
+     "ar": "رِزْقًا لَّكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:22",
+     "sura": 2,
+     "aya": 22,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, não façais semelhantes a Allah",
+     "ar": "فَلَا تَجْعَلُوا لِلَّهِ أَندَادًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:22",
+     "sura": 2,
+     "aya": 22,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "enquanto sabeis",
+     "ar": "وَأَنتُمْ تَعْلَمُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:2:25",
@@ -32441,20 +32487,55 @@
    "id": "quran:17:61",
    "ar": "واذكر قولنا للملائكة: اسجدوا لآدم تحية وتكريمًا، فسجدوا جميعًا إلا إبليس، استكبر وامتنع عن السجود قائلا على سبيل الإنكار والاستكبار: أأسجد لهذا الضعيف، المخلوق من الطين؟",
    "sentences": [
-    "E lembra-te da Nossa palavra aos anjos: Prostrai-vos diante de Adão, como saudação e honra; e prostraram-se todos, exceto Iblis, que se ensoberbeceu e recusou prostrar-se, dizendo, por rejeição e soberba: Prostrar-me-ei a este fraco, criado de barro?"
+    "E lembra-te “quando dissemos aos anjos: \"Prosternai-vos diante de Adão\"” – como saudação e honra –; “então, prosternaram-se” – todos –, “exceto Iblis” [17:61, tradução do significado, Nasr], que se ensoberbeceu e recusou prostrar-se, dizendo, por rejeição e soberba: Prostrar-me-ei a este fraco, criado de barro?"
    ],
-   "text": "E lembra-te da Nossa palavra aos anjos: Prostrai-vos diante de Adão, como saudação e honra; e prostraram-se todos, exceto Iblis, que se ensoberbeceu e recusou prostrar-se, dizendo, por rejeição e soberba: Prostrar-me-ei a este fraco, criado de barro?",
+   "text": "E lembra-te “quando dissemos aos anjos: \"Prosternai-vos diante de Adão\"” – como saudação e honra –; “então, prosternaram-se” – todos –, “exceto Iblis” [17:61, tradução do significado, Nasr], que se ensoberbeceu e recusou prostrar-se, dizendo, por rejeição e soberba: Prostrar-me-ei a este fraco, criado de barro?",
    "backSentences": [
-    "And remember Our word to the angels: Prostrate before Adam, as a greeting and honour; and they all prostrated, except Iblis, who was arrogant and refused to prostrate, saying, out of rejection and arrogance: Shall I prostrate to this weak one, created of clay?"
+    "And remember “when We said to the angels: \"Prostrate before Adam\"” – as a greeting and honour –; “then they prostrated” – all of them –, “except Iblis” [17:61, translation of the meaning, Nasr], who was arrogant and refused to prostrate, saying, out of rejection and arrogance: Shall I prostrate to this weak one, created of clay?"
    ],
-   "backTranslation": "And remember Our word to the angels: Prostrate before Adam, as a greeting and honour; and they all prostrated, except Iblis, who was arrogant and refused to prostrate, saying, out of rejection and arrogance: Shall I prostrate to this weak one, created of clay?",
+   "backTranslation": "And remember “when We said to the angels: \"Prostrate before Adam\"” – as a greeting and honour –; “then they prostrated” – all of them –, “except Iblis” [17:61, translation of the meaning, Nasr], who was arrogant and refused to prostrate, saying, out of rejection and arrogance: Shall I prostrate to this weak one, created of clay?",
    "glossaryTerms": [
     "m.malaikah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "17:61",
+     "sura": 17,
+     "aya": 61,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "quando dissemos aos anjos: \"Prosternai-vos diante de Adão\"",
+     "ar": "وَإِذْ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "17:61",
+     "sura": 17,
+     "aya": 61,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "então, prosternaram-se",
+     "ar": "فَسَجَدُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "17:61",
+     "sura": 17,
+     "aya": 61,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "exceto Iblis",
+     "ar": "إِلَّا إِبْلِيسَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:17:63",
@@ -38488,20 +38569,55 @@
    "id": "quran:20:112",
    "ar": "ومن يعمل صالحات الأعمال وهو مؤمن بربه، فلا يخاف ظلمًا بزيادة سيئاته، ولا هضمًا بنقص حسناته.",
    "sentences": [
-    "E quem pratica boas ações, sendo crente no seu Senhor, não receia injustiça por aumento das suas más ações, nem diminuição por redução das suas boas ações."
+    "“E quem faz as boas obras, sendo crente” – no seu Senhor –, “não temerá injustiça” – por aumento das suas más ações –, “nem opressão” [20:112, tradução do significado, Nasr] – por redução das suas boas ações –."
    ],
-   "text": "E quem pratica boas ações, sendo crente no seu Senhor, não receia injustiça por aumento das suas más ações, nem diminuição por redução das suas boas ações.",
+   "text": "“E quem faz as boas obras, sendo crente” – no seu Senhor –, “não temerá injustiça” – por aumento das suas más ações –, “nem opressão” [20:112, tradução do significado, Nasr] – por redução das suas boas ações –.",
    "backSentences": [
-    "And whoever does good deeds while being a believer in his Lord does not fear injustice through an increase of his bad deeds, nor a diminution through a reduction of his good deeds."
+    "“And whoever does good works, being a believer” – in his Lord –, “will not fear injustice” – through an increase of his bad deeds –, “nor oppression” [20:112, translation of the meaning, Nasr] – through a reduction of his good deeds –."
    ],
-   "backTranslation": "And whoever does good deeds while being a believer in his Lord does not fear injustice through an increase of his bad deeds, nor a diminution through a reduction of his good deeds.",
+   "backTranslation": "“And whoever does good works, being a believer” – in his Lord –, “will not fear injustice” – through an increase of his bad deeds –, “nor oppression” [20:112, translation of the meaning, Nasr] – through a reduction of his good deeds –.",
    "glossaryTerms": [
     "m.rabb"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:112",
+     "sura": 20,
+     "aya": 112,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E quem faz as boas obras, sendo crente",
+     "ar": "وَمَن يَعْمَلْ مِنَ الصَّالِحَاتِ وَهُوَ مُؤْمِنٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "20:112",
+     "sura": 20,
+     "aya": 112,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "não temerá injustiça",
+     "ar": "فَلَا يَخَافُ ظُلْمًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "20:112",
+     "sura": 20,
+     "aya": 112,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "nem opressão",
+     "ar": "وَلَا هَضْمًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:20:115",
@@ -41502,20 +41618,44 @@
    "id": "quran:22:61",
    "ar": "ذلك الذي شرع لكم تلك الأحكام العادلة هو الحق، وهو القادر على ما يشاء، ومِن قدرته أنه يدخل ما ينقص من ساعات الليل في ساعات النهار، ويدخل ما انتقص من ساعات النهار في ساعات الليل، وأن الله سميع لكل صوت، بصير بكل فعل، لا يخفى عليه شيء.",
    "sentences": [
-    "Aquele que vos prescreveu essas disposições justas é a verdade, e tem poder sobre o que quer, e entre o Seu poder está que faz entrar o que diminui das horas da noite nas horas do dia e o que diminui das horas do dia nas horas da noite, e que Allah ouve toda a voz, vê toda a ação, e nada Lhe é oculto."
+    "Aquele que vos prescreveu essas disposições justas é a verdade, e tem poder sobre o que quer, e entre o Seu poder está que “Allah insere a noite no dia e insere o dia na noite” – isto é, o que diminui das horas de um nas horas do outro –, e que “Allah é Oniouvinte, Onividente” [22:61, tradução do significado, Nasr] – de toda a voz e de toda a ação –, e nada Lhe é oculto."
    ],
-   "text": "Aquele que vos prescreveu essas disposições justas é a verdade, e tem poder sobre o que quer, e entre o Seu poder está que faz entrar o que diminui das horas da noite nas horas do dia e o que diminui das horas do dia nas horas da noite, e que Allah ouve toda a voz, vê toda a ação, e nada Lhe é oculto.",
+   "text": "Aquele que vos prescreveu essas disposições justas é a verdade, e tem poder sobre o que quer, e entre o Seu poder está que “Allah insere a noite no dia e insere o dia na noite” – isto é, o que diminui das horas de um nas horas do outro –, e que “Allah é Oniouvinte, Onividente” [22:61, tradução do significado, Nasr] – de toda a voz e de toda a ação –, e nada Lhe é oculto.",
    "backSentences": [
-    "He who prescribed for you these just provisions is the truth, and has power over what He wills, and among His power is that He makes what diminishes of the hours of the night enter the hours of the day and what diminishes of the hours of the day the hours of the night, and that Allah hears every voice, sees every action, and nothing is hidden from Him."
+    "He who prescribed for you these just provisions is the truth, and has power over what He wills, and among His power is that “Allah inserts the night into the day and inserts the day into the night” – that is, what diminishes of the hours of one into the hours of the other –, and that “Allah is All-Hearing, All-Seeing” [22:61, translation of the meaning, Nasr] – of every voice and every action –, and nothing is hidden from Him."
    ],
-   "backTranslation": "He who prescribed for you these just provisions is the truth, and has power over what He wills, and among His power is that He makes what diminishes of the hours of the night enter the hours of the day and what diminishes of the hours of the day the hours of the night, and that Allah hears every voice, sees every action, and nothing is hidden from Him.",
+   "backTranslation": "He who prescribed for you these just provisions is the truth, and has power over what He wills, and among His power is that “Allah inserts the night into the day and inserts the day into the night” – that is, what diminishes of the hours of one into the hours of the other –, and that “Allah is All-Hearing, All-Seeing” [22:61, translation of the meaning, Nasr] – of every voice and every action –, and nothing is hidden from Him.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "22:61",
+     "sura": 22,
+     "aya": 61,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Allah insere a noite no dia e insere o dia na noite",
+     "ar": "اللَّهَ يُولِجُ اللَّيْلَ فِي النَّهَارِ وَيُولِجُ النَّهَارَ فِي اللَّيْلِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "22:61",
+     "sura": 22,
+     "aya": 61,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Allah é Oniouvinte, Onividente",
+     "ar": "اللَّهَ سَمِيعٌ بَصِيرٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:22:62",
@@ -43164,18 +43304,53 @@
    "id": "quran:23:78",
    "ar": "وهو الذي أنشأ لكم السمع لإدراك المسموعات، والأبصار لإدراك المرئيات، والأفئدة لتفقهوا بها، ومع ذلك فشكركم لهذه النعم المتوالية عليكم قليل لا يُذْكَر.",
    "sentences": [
-    "E Ele é Quem criou para vós a audição, para perceber o que se ouve, e a vista, para perceber o que se vê, e os corações, para que compreendais com eles, e, apesar disso, o vosso agradecimento por estas graças sucessivas é pouco, que não merece menção."
+    "“E Ele é Quem vos criou o ouvido” – para perceber o que se ouve –, “e as vistas” – para perceber o que se vê –, “e os corações” [23:78, tradução do significado, Nasr], para que compreendais com eles, e, apesar disso, o vosso agradecimento por estas graças sucessivas é pouco, que não merece menção."
    ],
-   "text": "E Ele é Quem criou para vós a audição, para perceber o que se ouve, e a vista, para perceber o que se vê, e os corações, para que compreendais com eles, e, apesar disso, o vosso agradecimento por estas graças sucessivas é pouco, que não merece menção.",
+   "text": "“E Ele é Quem vos criou o ouvido” – para perceber o que se ouve –, “e as vistas” – para perceber o que se vê –, “e os corações” [23:78, tradução do significado, Nasr], para que compreendais com eles, e, apesar disso, o vosso agradecimento por estas graças sucessivas é pouco, que não merece menção.",
    "backSentences": [
-    "And He is the One who created for you hearing, to perceive what is heard, and sight, to perceive what is seen, and hearts, so that you understand with them, and, despite that, your thanks for these successive graces is little, not worth mention."
+    "“And He is the One who created for you the hearing” – to perceive what is heard –, “and the sight” – to perceive what is seen –, “and the hearts” [23:78, translation of the meaning, Nasr], so that you understand with them, and, despite that, your thanks for these successive graces is little, not worth mention."
    ],
-   "backTranslation": "And He is the One who created for you hearing, to perceive what is heard, and sight, to perceive what is seen, and hearts, so that you understand with them, and, despite that, your thanks for these successive graces is little, not worth mention.",
+   "backTranslation": "“And He is the One who created for you the hearing” – to perceive what is heard –, “and the sight” – to perceive what is seen –, “and the hearts” [23:78, translation of the meaning, Nasr], so that you understand with them, and, despite that, your thanks for these successive graces is little, not worth mention.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "23:78",
+     "sura": 23,
+     "aya": 78,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E Ele é Quem vos criou o ouvido",
+     "ar": "وَهُوَ الَّذِي أَنشَأَ لَكُمُ السَّمْعَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "23:78",
+     "sura": 23,
+     "aya": 78,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e as vistas",
+     "ar": "وَالْأَبْصَارَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "23:78",
+     "sura": 23,
+     "aya": 78,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e os corações",
+     "ar": "وَالْأَفْئِدَةَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:23:79",
@@ -44322,24 +44497,37 @@
    "id": "quran:24:28",
    "ar": "فإن لم تجدوا في بيوت الآخرين أحدًا فلا تدخلوها حتى يوجد مَن يأذن لكم، فإن لم يأذن، بل قال لكم: ارجعوا فارجعوا، ولا تُلحُّوا، فإن الرجوع عندئذ أطهر لكم؛ لأن للإنسان أحوالا يكره اطلاع أحد عليها. والله بما تعملون عليم، فيجازي كل عامل بعمله.",
    "sentences": [
-    "Se não encontrardes ninguém nas casas de outros, não entreis nelas até que haja quem vos autorize, e se não autorizar, mas vos disser: Voltai, então voltai e não insistais, pois voltar é então mais puro para vós;",
+    "“E, se ninguém encontrais nelas, não entreis nelas” [24:28, tradução do significado, Nasr] – isto é, as casas de outros – até que haja quem vos autorize, e se não autorizar, mas vos disser: Voltai, então voltai e não insistais, pois voltar é então mais puro para vós;",
     "porque o ser humano tem situações de que não gosta que ninguém tome conhecimento.",
     "E Allah é conhecedor do que fazeis, e retribui a cada agente segundo a sua ação."
    ],
-   "text": "Se não encontrardes ninguém nas casas de outros, não entreis nelas até que haja quem vos autorize, e se não autorizar, mas vos disser: Voltai, então voltai e não insistais, pois voltar é então mais puro para vós; porque o ser humano tem situações de que não gosta que ninguém tome conhecimento. E Allah é conhecedor do que fazeis, e retribui a cada agente segundo a sua ação.",
+   "text": "“E, se ninguém encontrais nelas, não entreis nelas” [24:28, tradução do significado, Nasr] – isto é, as casas de outros – até que haja quem vos autorize, e se não autorizar, mas vos disser: Voltai, então voltai e não insistais, pois voltar é então mais puro para vós; porque o ser humano tem situações de que não gosta que ninguém tome conhecimento. E Allah é conhecedor do que fazeis, e retribui a cada agente segundo a sua ação.",
    "backSentences": [
-    "If you find no one in the houses of others, do not enter them until there is someone who authorises you, and if he does not authorise, but says to you: Go back, then go back and do not insist, for going back is then purer for you;",
+    "“And, if you find no one in them, do not enter them” [24:28, translation of the meaning, Nasr] – that is, the houses of others – until there is someone who authorises you, and if he does not authorise, but says to you: Go back, then go back and do not insist, for going back is then purer for you;",
     "because the human being has situations of which he does not like anyone to take notice.",
     "And Allah is aware of what you do, and repays each doer according to his action."
    ],
-   "backTranslation": "If you find no one in the houses of others, do not enter them until there is someone who authorises you, and if he does not authorise, but says to you: Go back, then go back and do not insist, for going back is then purer for you; because the human being has situations of which he does not like anyone to take notice. And Allah is aware of what you do, and repays each doer according to his action.",
+   "backTranslation": "“And, if you find no one in them, do not enter them” [24:28, translation of the meaning, Nasr] – that is, the houses of others – until there is someone who authorises you, and if he does not authorise, but says to you: Go back, then go back and do not insist, for going back is then purer for you; because the human being has situations of which he does not like anyone to take notice. And Allah is aware of what you do, and repays each doer according to his action.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:28",
+     "sura": 24,
+     "aya": 28,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E, se ninguém encontrais nelas, não entreis nelas",
+     "ar": "فَإِن لَّمْ تَجِدُوا فِيهَا أَحَدًا فَلَا تَدْخُلُوهَا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:24:32",
@@ -46836,17 +47024,17 @@
    "id": "quran:26:12",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão;",
+    "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, “e minha língua não se solta” – no apelo –; “Então, envia a Aarão” [26:13, tradução do significado, Nasr] – isto é, Gabriel com a revelação; ele é meu irmão –;",
     "para que me auxilie.",
     "E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso."
    ],
-   "text": "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
+   "text": "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, “e minha língua não se solta” – no apelo –; “Então, envia a Aarão” [26:13, tradução do significado, Nasr] – isto é, Gabriel com a revelação; ele é meu irmão –; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
    "backSentences": [
-    "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron;",
+    "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, “and my tongue does not loosen” – in the call –; “So, send to Aaron” [26:13, translation of the meaning, Nasr] – that is, Gabriel with the revelation; he is my brother –;",
     "so that he may help me.",
     "And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it."
    ],
-   "backTranslation": "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
+   "backTranslation": "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, “and my tongue does not loosen” – in the call –; “So, send to Aaron” [26:13, translation of the meaning, Nasr] – that is, Gabriel with the revelation; he is my brother –; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
@@ -46865,6 +47053,28 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Disse: \"Senhor meu, por certo, temo que me desmintam.\"",
      "ar": "قَالَ رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e minha língua não se solta",
+     "ar": "وَلَا يَنطَلِقُ لِسَانِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, envia a Aarão",
+     "ar": "فَأَرْسِلْ إِلَىٰ هَارُونَ",
+     "span": true
     }
    ]
   },
@@ -46872,17 +47082,17 @@
    "id": "quran:26:13",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão;",
+    "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, “e minha língua não se solta” – no apelo –; “Então, envia a Aarão” [26:13, tradução do significado, Nasr] – isto é, Gabriel com a revelação; ele é meu irmão –;",
     "para que me auxilie.",
     "E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso."
    ],
-   "text": "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
+   "text": "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, “e minha língua não se solta” – no apelo –; “Então, envia a Aarão” [26:13, tradução do significado, Nasr] – isto é, Gabriel com a revelação; ele é meu irmão –; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
    "backSentences": [
-    "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron;",
+    "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, “and my tongue does not loosen” – in the call –; “So, send to Aaron” [26:13, translation of the meaning, Nasr] – that is, Gabriel with the revelation; he is my brother –;",
     "so that he may help me.",
     "And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it."
    ],
-   "backTranslation": "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
+   "backTranslation": "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, “and my tongue does not loosen” – in the call –; “So, send to Aaron” [26:13, translation of the meaning, Nasr] – that is, Gabriel with the revelation; he is my brother –; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
@@ -46901,6 +47111,28 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Disse: \"Senhor meu, por certo, temo que me desmintam.\"",
      "ar": "قَالَ رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e minha língua não se solta",
+     "ar": "وَلَا يَنطَلِقُ لِسَانِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, envia a Aarão",
+     "ar": "فَأَرْسِلْ إِلَىٰ هَارُونَ",
+     "span": true
     }
    ]
   },
@@ -46908,17 +47140,17 @@
    "id": "quran:26:14",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão;",
+    "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, “e minha língua não se solta” – no apelo –; “Então, envia a Aarão” [26:13, tradução do significado, Nasr] – isto é, Gabriel com a revelação; ele é meu irmão –;",
     "para que me auxilie.",
     "E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso."
    ],
-   "text": "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
+   "text": "“Disse: \"Senhor meu, por certo, temo que me desmintam.\"” [26:12, tradução do significado, Nasr] – isto é, Moisés; na mensagem –, e que o meu peito se encha de angústia pelo seu desmentido a mim, “e minha língua não se solta” – no apelo –; “Então, envia a Aarão” [26:13, tradução do significado, Nasr] – isto é, Gabriel com a revelação; ele é meu irmão –; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
    "backSentences": [
-    "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron;",
+    "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, “and my tongue does not loosen” – in the call –; “So, send to Aaron” [26:13, translation of the meaning, Nasr] – that is, Gabriel with the revelation; he is my brother –;",
     "so that he may help me.",
     "And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it."
    ],
-   "backTranslation": "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
+   "backTranslation": "\"He said, \"My Lord, indeed I fear that they will deny me\" [26:12, in the Sahih International translation] – that is, Moses; in the message –, and that my chest will fill with distress at their denial of me, “and my tongue does not loosen” – in the call –; “So, send to Aaron” [26:13, translation of the meaning, Nasr] – that is, Gabriel with the revelation; he is my brother –; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
@@ -46937,6 +47169,28 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Disse: \"Senhor meu, por certo, temo que me desmintam.\"",
      "ar": "قَالَ رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ"
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e minha língua não se solta",
+     "ar": "وَلَا يَنطَلِقُ لِسَانِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "26:13",
+     "sura": 26,
+     "aya": 13,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, envia a Aarão",
+     "ar": "فَأَرْسِلْ إِلَىٰ هَارُونَ",
+     "span": true
     }
    ]
   },
@@ -57562,15 +57816,15 @@
    "id": "quran:30:45",
    "ar": "ليجزي الله الذين آمنوا بالله ورسوله وعملوا الصالحات من فضله وإحسانه. إنه لا يحب الكافرين لسخطه وغضبه عليهم.",
    "sentences": [
-    "Para que Allah retribua aos que creram em Allah e no Seu Mensageiro e praticaram o bem, da Sua graça e da Sua bondade.",
+    "“Para que Allah recompense os que crêem” – em Allah e no Seu Mensageiro – “e fazem as boas obras, com Seu favor” [30:45, tradução do significado, Nasr] e com a Sua bondade.",
     "Certamente Ele não ama os descrentes, por causa do Seu desagrado e da Sua ira contra eles."
    ],
-   "text": "Para que Allah retribua aos que creram em Allah e no Seu Mensageiro e praticaram o bem, da Sua graça e da Sua bondade. Certamente Ele não ama os descrentes, por causa do Seu desagrado e da Sua ira contra eles.",
+   "text": "“Para que Allah recompense os que crêem” – em Allah e no Seu Mensageiro – “e fazem as boas obras, com Seu favor” [30:45, tradução do significado, Nasr] e com a Sua bondade. Certamente Ele não ama os descrentes, por causa do Seu desagrado e da Sua ira contra eles.",
    "backSentences": [
-    "So that Allah repays those who believed in Allah and His Messenger and did righteous deeds from His bounty and kindness.",
+    "“So that Allah may reward those who believe” – in Allah and His Messenger – “and do good works, with His favour” [30:45, translation of the meaning, Nasr] and with His kindness.",
     "Surely He does not love the disbelievers, because of His displeasure and anger toward them."
    ],
-   "backTranslation": "So that Allah repays those who believed in Allah and His Messenger and did righteous deeds from His bounty and kindness. Surely He does not love the disbelievers, because of His displeasure and anger toward them.",
+   "backTranslation": "“So that Allah may reward those who believe” – in Allah and His Messenger – “and do good works, with His favour” [30:45, translation of the meaning, Nasr] and with His kindness. Surely He does not love the disbelievers, because of His displeasure and anger toward them.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -57579,7 +57833,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "30:45",
+     "sura": 30,
+     "aya": 45,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Para que Allah recompense os que crêem",
+     "ar": "لِيَجْزِيَ الَّذِينَ آمَنُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "30:45",
+     "sura": 30,
+     "aya": 45,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e fazem as boas obras, com Seu favor",
+     "ar": "وَعَمِلُوا الصَّالِحَاتِ مِن فَضْلِهِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:30:46",
@@ -61906,22 +62184,70 @@
    "id": "quran:35:36",
    "ar": "والذين كفروا بالله ورسوله لهم نار جهنم الموقدة، لا يُقْضى عليهم بالموت، فيموتوا ويستريحوا، ولا يُخَفَّف عنهم مِن عذابها، ومثل ذلك الجزاء يجزي الله كلَّ متمادٍ في الكفر مُصِرٍّ عليه.",
    "sentences": [
-    "E os que não creram em Allah e no Seu Mensageiro têm o fogo aceso do Inferno, não é decretada sobre eles a morte, de modo que morram e descansem, e nada do seu castigo lhes é aliviado, e com tal retribuição retribui Allah todo aquele que persiste na descrença e insiste nela."
+    "“E os que renegam a Fé” – em Allah e no Seu Mensageiro – “terão o Fogo da Geena” – aceso –; “não se lhes porá termo à vida para que eles morram” – e descansem –; “e nada se lhes aliviará do castigo” [35:36, tradução do significado, Nasr], e com tal retribuição retribui Allah todo aquele que persiste na descrença e insiste nela."
    ],
-   "text": "E os que não creram em Allah e no Seu Mensageiro têm o fogo aceso do Inferno, não é decretada sobre eles a morte, de modo que morram e descansem, e nada do seu castigo lhes é aliviado, e com tal retribuição retribui Allah todo aquele que persiste na descrença e insiste nela.",
+   "text": "“E os que renegam a Fé” – em Allah e no Seu Mensageiro – “terão o Fogo da Geena” – aceso –; “não se lhes porá termo à vida para que eles morram” – e descansem –; “e nada se lhes aliviará do castigo” [35:36, tradução do significado, Nasr], e com tal retribuição retribui Allah todo aquele que persiste na descrença e insiste nela.",
    "backSentences": [
-    "And those who did not believe in Allah and His Messenger have the kindled fire of Hell, death is not decreed upon them so that they die and rest, and nothing of its punishment is lightened for them, and with such recompense Allah repays everyone who persists in disbelief and insists on it."
+    "“And those who deny the Faith” – in Allah and His Messenger – “will have the Fire of Gehenna” – kindled –; “no end will be put to their life so that they die” – and rest –; “and nothing of the punishment will be lightened for them” [35:36, translation of the meaning, Nasr], and with such recompense Allah repays everyone who persists in disbelief and insists on it."
    ],
-   "backTranslation": "And those who did not believe in Allah and His Messenger have the kindled fire of Hell, death is not decreed upon them so that they die and rest, and nothing of its punishment is lightened for them, and with such recompense Allah repays everyone who persists in disbelief and insists on it.",
+   "backTranslation": "“And those who deny the Faith” – in Allah and His Messenger – “will have the Fire of Gehenna” – kindled –; “no end will be put to their life so that they die” – and rest –; “and nothing of the punishment will be lightened for them” [35:36, translation of the meaning, Nasr], and with such recompense Allah repays everyone who persists in disbelief and insists on it.",
    "glossaryTerms": [
     "m.allah",
-    "m.jahannam",
     "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "35:36",
+     "sura": 35,
+     "aya": 36,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E os que renegam a Fé",
+     "ar": "وَالَّذِينَ كَفَرُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "35:36",
+     "sura": 35,
+     "aya": 36,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "terão o Fogo da Geena",
+     "ar": "لَهُمْ نَارُ جَهَنَّمَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "35:36",
+     "sura": 35,
+     "aya": 36,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "não se lhes porá termo à vida para que eles morram",
+     "ar": "لَا يُقْضَىٰ عَلَيْهِمْ فَيَمُوتُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "35:36",
+     "sura": 35,
+     "aya": 36,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e nada se lhes aliviará do castigo",
+     "ar": "وَلَا يُخَفَّفُ عَنْهُم مِّنْ عَذَابِهَا",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.jahannam": "«جهنم» is inside the human translation (Nasr) of 35:36 quoted verbatim, which renders it «Geena»"
+   }
   },
   {
    "id": "quran:35:38",
@@ -65238,20 +65564,32 @@
    "id": "quran:37:101",
    "ar": "فأجبنا له دعوته، وبشَّرناه بغلام حليم، أي: يكون حليمًا في كبره، وهو إسماعيل.",
    "sentences": [
-    "Então atendemos o seu pedido e anunciámos-lhe um rapaz clemente, isto é: será clemente quando for adulto, e este é Ismael."
+    "Atendemos, então, o seu pedido: “Então, alvissaramo-lhe um filho clemente.” [37:101, tradução do significado, Nasr], isto é: será clemente quando for adulto, e este é Ismael."
    ],
-   "text": "Então atendemos o seu pedido e anunciámos-lhe um rapaz clemente, isto é: será clemente quando for adulto, e este é Ismael.",
+   "text": "Atendemos, então, o seu pedido: “Então, alvissaramo-lhe um filho clemente.” [37:101, tradução do significado, Nasr], isto é: será clemente quando for adulto, e este é Ismael.",
    "backSentences": [
-    "So We answered his prayer and gave him the good news of a forbearing boy, that is: he will be forbearing when he is grown, and that is Ismail."
+    "So We answered his prayer: “So We gave him good tidings of a forbearing boy.” [37:101, in the Sahih International translation], that is: he will be forbearing when he is grown, and that is Ismail."
    ],
-   "backTranslation": "So We answered his prayer and gave him the good news of a forbearing boy, that is: he will be forbearing when he is grown, and that is Ismail.",
+   "backTranslation": "So We answered his prayer: “So We gave him good tidings of a forbearing boy.” [37:101, in the Sahih International translation], that is: he will be forbearing when he is grown, and that is Ismail.",
    "glossaryTerms": [
     "m.halim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:101",
+     "sura": 37,
+     "aya": 101,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, alvissaramo-lhe um filho clemente.",
+     "ar": "فَبَشَّرْنَاهُ بِغُلَامٍ حَلِيمٍ"
+    }
+   ]
   },
   {
    "id": "quran:37:103",
@@ -71316,16 +71654,16 @@
    "ar": "ولقد أرسلنا مِن قبلك -أيها الرسول- رسلا كثيرين إلى قومهم يدعونهم، ويصبرون على أذاهم: منهم مَن قصصنا عليك خبرهم، ومنهم مَن لم نقصص عليك، وكلهم مأمورون بتبليغ وحي الله إليهم. وما كان لأحد منهم أن يأتي بآية من الآيات الحسية أو العقلية إلا بإذن الله ومشيئته، فإذا جاء أمر الله بعذاب المكذبين قُضِي بالعدل بين الرسل ومكذبيهم، وخسر هنالك المبطلون؛ لافترائهم على الله الكذب، وعبادتهم غيره.",
    "sentences": [
     "E enviámos antes de ti, ó Mensageiro, muitos Mensageiros ao seu povo, que os chamaram e suportaram pacientemente o seu mal: “Dentre eles, há os de que te fizemos menção, e, dentre eles, há os de que não te fizemos menção” [40:78, tradução do significado, Nasr] – isto é, do seu relato –, e todos foram encarregados de transmitir a revelação de Allah.",
-    "E a nenhum deles cabia trazer um sinal, dos sinais sensíveis ou racionais, senão com a permissão de Allah e a Sua vontade; e quando vem a ordem de Allah de castigar os desmentidores, decide-se com justiça entre os Mensageiros e os seus desmentidores, e aí perdem os defensores da falsidade;",
+    "E a nenhum deles cabia trazer um sinal, dos sinais sensíveis ou racionais, “senão com a permissão de Allah” – e a Sua vontade –; “Então, quando chegar a ordem de Allah” – de castigar os desmentidores –, “arbitrar-se-á com a justiça” – entre os Mensageiros e os seus desmentidores –, “e, aí, os defensores da falsidade perder-se-ão” [40:78, tradução do significado, Nasr];",
     "por causa da sua invenção de mentira contra Allah e da sua adoração de outro que não Ele."
    ],
-   "text": "E enviámos antes de ti, ó Mensageiro, muitos Mensageiros ao seu povo, que os chamaram e suportaram pacientemente o seu mal: “Dentre eles, há os de que te fizemos menção, e, dentre eles, há os de que não te fizemos menção” [40:78, tradução do significado, Nasr] – isto é, do seu relato –, e todos foram encarregados de transmitir a revelação de Allah. E a nenhum deles cabia trazer um sinal, dos sinais sensíveis ou racionais, senão com a permissão de Allah e a Sua vontade; e quando vem a ordem de Allah de castigar os desmentidores, decide-se com justiça entre os Mensageiros e os seus desmentidores, e aí perdem os defensores da falsidade; por causa da sua invenção de mentira contra Allah e da sua adoração de outro que não Ele.",
+   "text": "E enviámos antes de ti, ó Mensageiro, muitos Mensageiros ao seu povo, que os chamaram e suportaram pacientemente o seu mal: “Dentre eles, há os de que te fizemos menção, e, dentre eles, há os de que não te fizemos menção” [40:78, tradução do significado, Nasr] – isto é, do seu relato –, e todos foram encarregados de transmitir a revelação de Allah. E a nenhum deles cabia trazer um sinal, dos sinais sensíveis ou racionais, “senão com a permissão de Allah” – e a Sua vontade –; “Então, quando chegar a ordem de Allah” – de castigar os desmentidores –, “arbitrar-se-á com a justiça” – entre os Mensageiros e os seus desmentidores –, “e, aí, os defensores da falsidade perder-se-ão” [40:78, tradução do significado, Nasr]; por causa da sua invenção de mentira contra Allah e da sua adoração de outro que não Ele.",
    "backSentences": [
     "And We sent before you, O Messenger, many messengers to their people who called them and bore their harm patiently: “among them are those We have mentioned to you, and among them are those We have not mentioned to you” [40:78, translation of the meaning, Nasr] – that is, their account –, and all were commissioned to convey Allah's revelation to them.",
-    "And it was not for any of them to bring a sign of the sensory or rational signs except with Allah's permission and will; and when Allah's command comes to punish the deniers, it is decided with justice between the messengers and their deniers, and there the upholders of falsehood lose;",
+    "And it was not for any of them to bring a sign of the sensory or rational signs “except with the permission of Allah” – and His will –; “Then, when the command of Allah comes” – to punish the deniers –, “it will be judged with justice” – between the messengers and their deniers –, “and, there, the upholders of falsehood will be lost” [40:78, translation of the meaning, Nasr];",
     "because of their inventing lies against Allah and their worship of other than Him."
    ],
-   "backTranslation": "And We sent before you, O Messenger, many messengers to their people who called them and bore their harm patiently: “among them are those We have mentioned to you, and among them are those We have not mentioned to you” [40:78, translation of the meaning, Nasr] – that is, their account –, and all were commissioned to convey Allah's revelation to them. And it was not for any of them to bring a sign of the sensory or rational signs except with Allah's permission and will; and when Allah's command comes to punish the deniers, it is decided with justice between the messengers and their deniers, and there the upholders of falsehood lose; because of their inventing lies against Allah and their worship of other than Him.",
+   "backTranslation": "And We sent before you, O Messenger, many messengers to their people who called them and bore their harm patiently: “among them are those We have mentioned to you, and among them are those We have not mentioned to you” [40:78, translation of the meaning, Nasr] – that is, their account –, and all were commissioned to convey Allah's revelation to them. And it was not for any of them to bring a sign of the sensory or rational signs “except with the permission of Allah” – and His will –; “Then, when the command of Allah comes” – to punish the deniers –, “it will be judged with justice” – between the messengers and their deniers –, “and, there, the upholders of falsehood will be lost” [40:78, translation of the meaning, Nasr]; because of their inventing lies against Allah and their worship of other than Him.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -71344,6 +71682,50 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Dentre eles, há os de que te fizemos menção, e, dentre eles, há os de que não te fizemos menção",
      "ar": "مِنْهُم مَّن قَصَصْنَا عَلَيْكَ وَمِنْهُم مَّن لَّمْ نَقْصُصْ عَلَيْكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "40:78",
+     "sura": 40,
+     "aya": 78,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "senão com a permissão de Allah",
+     "ar": "إِلَّا بِإِذْنِ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "40:78",
+     "sura": 40,
+     "aya": 78,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, quando chegar a ordem de Allah",
+     "ar": "فَإِذَا جَاءَ أَمْرُ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "40:78",
+     "sura": 40,
+     "aya": 78,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "arbitrar-se-á com a justiça",
+     "ar": "قُضِيَ بِالْحَقِّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "40:78",
+     "sura": 40,
+     "aya": 78,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e, aí, os defensores da falsidade perder-se-ão",
+     "ar": "وَخَسِرَ هُنَالِكَ الْمُبْطِلُونَ",
      "span": true
     }
    ]
@@ -72710,13 +73092,13 @@
    "id": "quran:42:15",
    "ar": "فإلى ذلك الدين القيِّم الذي شرعه الله للأنبياء ووصَّاهم به، فادع -أيها الرسول- عباد الله، واستقم كما أمرك الله، ولا تتبع أهواء الذين شكُّوا في الحق وانحرفوا عن الدين، وقل: صدَّقت بجميع الكتب المنزلة من السماء على الأنبياء، وأمرني ربي أن أعدل بينكم في الحكم، الله ربنا وربكم، لنا ثواب أعمالنا الصالحة، ولكم جزاء أعمالكم السيئة، لا خصومة ولا جدال بيننا وبينكم بعدما تبين الحق، الله يجمع بيننا وبينكم يوم القيامة، فيقضي بيننا بالحق فيما اختلفنا فيه، وإليه المرجع والمآب، فيجازي كلا بما يستحق.",
    "sentences": [
-    "Chama, pois, ó Mensageiro, os servos de Allah a essa religião reta que Allah estabeleceu para os profetas e que lhes recomendou, e mantém-te firme como Allah te ordenou, e não sigas os desejos daqueles que duvidaram da verdade e se desviaram da religião, e diz: Creio em todos os livros revelados do céu aos profetas, e o meu Senhor ordenou-me que seja justo entre vós no julgamento; Allah é o nosso Senhor e o vosso Senhor, a nós pertence a recompensa das nossas boas obras e a vós a retribuição das vossas más obras, não há disputa nem discussão entre nós e vós depois de a verdade se ter tornado clara; Allah reunir-nos-á a nós e a vós no Dia da Ressurreição e decidirá entre nós com a verdade naquilo em que divergíamos, e a Ele é o regresso e o retorno, e Ele retribui a cada um conforme merece."
+    "Chama, pois, ó Mensageiro, os servos de Allah a essa religião reta que Allah estabeleceu para os profetas e que lhes recomendou, e mantém-te firme como Allah te ordenou, e não sigas os desejos daqueles que duvidaram da verdade e se desviaram da religião, e diz: Creio em todos os livros revelados do céu aos profetas, e o meu Senhor ordenou-me que seja justo entre vós no julgamento; “Allah é nosso Senhor e vosso Senhor”, “A nós, nossas obras” – isto é, a recompensa das boas –, “e a vós, vossas obras” [42:15, tradução do significado, Nasr] – isto é, a retribuição das más –, não há disputa nem discussão entre nós e vós depois de a verdade se ter tornado clara; Allah reunir-nos-á a nós e a vós no Dia da Ressurreição e decidirá entre nós com a verdade naquilo em que divergíamos, e a Ele é o regresso e o retorno, e Ele retribui a cada um conforme merece."
    ],
-   "text": "Chama, pois, ó Mensageiro, os servos de Allah a essa religião reta que Allah estabeleceu para os profetas e que lhes recomendou, e mantém-te firme como Allah te ordenou, e não sigas os desejos daqueles que duvidaram da verdade e se desviaram da religião, e diz: Creio em todos os livros revelados do céu aos profetas, e o meu Senhor ordenou-me que seja justo entre vós no julgamento; Allah é o nosso Senhor e o vosso Senhor, a nós pertence a recompensa das nossas boas obras e a vós a retribuição das vossas más obras, não há disputa nem discussão entre nós e vós depois de a verdade se ter tornado clara; Allah reunir-nos-á a nós e a vós no Dia da Ressurreição e decidirá entre nós com a verdade naquilo em que divergíamos, e a Ele é o regresso e o retorno, e Ele retribui a cada um conforme merece.",
+   "text": "Chama, pois, ó Mensageiro, os servos de Allah a essa religião reta que Allah estabeleceu para os profetas e que lhes recomendou, e mantém-te firme como Allah te ordenou, e não sigas os desejos daqueles que duvidaram da verdade e se desviaram da religião, e diz: Creio em todos os livros revelados do céu aos profetas, e o meu Senhor ordenou-me que seja justo entre vós no julgamento; “Allah é nosso Senhor e vosso Senhor”, “A nós, nossas obras” – isto é, a recompensa das boas –, “e a vós, vossas obras” [42:15, tradução do significado, Nasr] – isto é, a retribuição das más –, não há disputa nem discussão entre nós e vós depois de a verdade se ter tornado clara; Allah reunir-nos-á a nós e a vós no Dia da Ressurreição e decidirá entre nós com a verdade naquilo em que divergíamos, e a Ele é o regresso e o retorno, e Ele retribui a cada um conforme merece.",
    "backSentences": [
-    "So call, O Messenger, the servants of Allah to that upright religion that Allah laid down for the prophets and charged them with, and stand firm as Allah has commanded you, and do not follow the desires of those who doubted the truth and deviated from the religion, and say: I believe in all the books sent down from heaven to the prophets, and my Lord has commanded me to be just between you in judgment; Allah is our Lord and your Lord, ours is the reward of our good deeds and yours the recompense of your bad deeds, there is no quarrel or dispute between us and you now that the truth has become clear; Allah will gather us and you on the Day of Resurrection and decide between us with the truth in what we differed about, and to Him is the return and the homecoming, and He repays each according to what he deserves."
+    "So call, O Messenger, the servants of Allah to that upright religion that Allah laid down for the prophets and charged them with, and stand firm as Allah has commanded you, and do not follow the desires of those who doubted the truth and deviated from the religion, and say: I believe in all the books sent down from heaven to the prophets, and my Lord has commanded me to be just between you in judgment; “Allah is our Lord and your Lord”, “To us, our deeds” – that is, the reward of the good ones –, “and to you, your deeds” [42:15, translation of the meaning, Nasr] – that is, the recompense of the bad ones –, there is no quarrel or dispute between us and you now that the truth has become clear; Allah will gather us and you on the Day of Resurrection and decide between us with the truth in what we differed about, and to Him is the return and the homecoming, and He repays each according to what he deserves."
    ],
-   "backTranslation": "So call, O Messenger, the servants of Allah to that upright religion that Allah laid down for the prophets and charged them with, and stand firm as Allah has commanded you, and do not follow the desires of those who doubted the truth and deviated from the religion, and say: I believe in all the books sent down from heaven to the prophets, and my Lord has commanded me to be just between you in judgment; Allah is our Lord and your Lord, ours is the reward of our good deeds and yours the recompense of your bad deeds, there is no quarrel or dispute between us and you now that the truth has become clear; Allah will gather us and you on the Day of Resurrection and decide between us with the truth in what we differed about, and to Him is the return and the homecoming, and He repays each according to what he deserves.",
+   "backTranslation": "So call, O Messenger, the servants of Allah to that upright religion that Allah laid down for the prophets and charged them with, and stand firm as Allah has commanded you, and do not follow the desires of those who doubted the truth and deviated from the religion, and say: I believe in all the books sent down from heaven to the prophets, and my Lord has commanded me to be just between you in judgment; “Allah is our Lord and your Lord”, “To us, our deeds” – that is, the reward of the good ones –, “and to you, your deeds” [42:15, translation of the meaning, Nasr] – that is, the recompense of the bad ones –, there is no quarrel or dispute between us and you now that the truth has become clear; Allah will gather us and you on the Day of Resurrection and decide between us with the truth in what we differed about, and to Him is the return and the homecoming, and He repays each according to what he deserves.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
@@ -72727,7 +73109,42 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "42:15",
+     "sura": 42,
+     "aya": 15,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Allah é nosso Senhor e vosso Senhor",
+     "ar": "اللَّهُ رَبُّنَا وَرَبُّكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "42:15",
+     "sura": 42,
+     "aya": 15,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "A nós, nossas obras",
+     "ar": "لَنَا أَعْمَالُنَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "42:15",
+     "sura": 42,
+     "aya": 15,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e a vós, vossas obras",
+     "ar": "وَلَكُمْ أَعْمَالُكُمْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:42:16",
@@ -77962,15 +78379,15 @@
    "id": "quran:48:14",
    "ar": "ولله ملك السموات والأرض وما فيهما، يتجاوز برحمته عمن يشاء فيستر ذنبه، ويعذِّب بعدله من يشاء. وكان الله سبحانه وتعالى غفورًا لمن تاب إليه، رحيمًا به.",
    "sentences": [
-    "E a Allah pertence a soberania dos céus e da terra e do que há neles; pela Sua misericórdia perdoa a quem quer e encobre o seu pecado, e pela Sua justiça castiga a quem quer.",
-    "E Allah, glorificado e exaltado seja, é Perdoador para quem se volta arrependido a Ele, Misericordiador para com ele."
+    "E a Allah pertence a soberania dos céus e da terra e do que há neles; “Ele perdoa a quem quer” – pela Sua misericórdia, e encobre o seu pecado –, “e castiga a quem quer” [48:14, tradução do significado, Nasr] – pela Sua justiça –.",
+    "“E Allah é Perdoador” [48:14, tradução do significado, Nasr] – glorificado e exaltado seja – para quem se volta arrependido a Ele, Misericordiador para com ele."
    ],
-   "text": "E a Allah pertence a soberania dos céus e da terra e do que há neles; pela Sua misericórdia perdoa a quem quer e encobre o seu pecado, e pela Sua justiça castiga a quem quer. E Allah, glorificado e exaltado seja, é Perdoador para quem se volta arrependido a Ele, Misericordiador para com ele.",
+   "text": "E a Allah pertence a soberania dos céus e da terra e do que há neles; “Ele perdoa a quem quer” – pela Sua misericórdia, e encobre o seu pecado –, “e castiga a quem quer” [48:14, tradução do significado, Nasr] – pela Sua justiça –. “E Allah é Perdoador” [48:14, tradução do significado, Nasr] – glorificado e exaltado seja – para quem se volta arrependido a Ele, Misericordiador para com ele.",
    "backSentences": [
-    "And to Allah belongs the dominion of the heavens and the earth and what is in them; by His mercy He pardons whom He wills and covers his sin, and by His justice He punishes whom He wills.",
-    "And Allah, glorified and exalted is He, is Forgiver to whoever repents to Him, Mercy-Giver to him."
+    "And to Allah belongs the dominion of the heavens and the earth and what is in them; “He forgives whom He wills” – by His mercy, and covers his sin –, “and punishes whom He wills” [48:14, translation of the meaning, Nasr] – by His justice –.",
+    "“And Allah is Forgiver” [48:14, translation of the meaning, Nasr] – glorified and exalted is He – to whoever repents to Him, Mercy-Giver to him."
    ],
-   "backTranslation": "And to Allah belongs the dominion of the heavens and the earth and what is in them; by His mercy He pardons whom He wills and covers his sin, and by His justice He punishes whom He wills. And Allah, glorified and exalted is He, is Forgiver to whoever repents to Him, Mercy-Giver to him.",
+   "backTranslation": "And to Allah belongs the dominion of the heavens and the earth and what is in them; “He forgives whom He wills” – by His mercy, and covers his sin –, “and punishes whom He wills” [48:14, translation of the meaning, Nasr] – by His justice –. “And Allah is Forgiver” [48:14, translation of the meaning, Nasr] – glorified and exalted is He – to whoever repents to Him, Mercy-Giver to him.",
    "glossaryTerms": [
     "m.allah",
     "m.ghafur",
@@ -77979,7 +78396,42 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "48:14",
+     "sura": 48,
+     "aya": 14,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Ele perdoa a quem quer",
+     "ar": "يَغْفِرُ لِمَن يَشَاءُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "48:14",
+     "sura": 48,
+     "aya": 14,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e castiga a quem quer",
+     "ar": "وَيُعَذِّبُ مَن يَشَاءُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "48:14",
+     "sura": 48,
+     "aya": 14,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E Allah é Perdoador",
+     "ar": "وَكَانَ اللَّهُ غَفُورًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:48:17",
@@ -78648,13 +79100,13 @@
    "id": "quran:50:13",
    "ar": "كذَّبت قبل هؤلاء المشركين من قريش قومُ نوح وأصحاب البئر وثمود، وعاد وفرعون وقوم لوط، وأصحاب الأيكة قومُ شعيب، وقوم تُبَّع الحِمْيَري، كل هؤلاء الأقوام كذَّبوا رسلهم، فحق عليهم الوعيد الذي توعدهم الله به على كفرهم.",
    "sentences": [
-    "Antes destes idólatras de Quraich desmentiram o povo de Noé, os companheiros do poço e Thamud, e Ad, Faraó e o povo de Lot, e os companheiros do bosque, o povo de Chuaib, e o povo de Tubba', o himiarita; todos estes povos desmentiram os seus mensageiros, e cumpriu-se sobre eles a ameaça com que Allah os ameaçara pela sua descrença."
+    "Antes destes idólatras de Quraich desmentiram o povo de Noé, os companheiros do poço e Thamud, e Ad, Faraó e “os irmãos de Lot” [50:13, tradução do significado, Nasr] – isto é, o seu povo –, e “os habitantes de” Al-Aykah – o povo de Chuaib –, “e o povo de” Tubba – o himiarita –; “Todos desmentiram aos Mensageiros” [50:14, tradução do significado, Nasr], isto é, estes povos aos que lhes foram enviados, e cumpriu-se sobre eles a ameaça com que Allah os ameaçara pela sua descrença."
    ],
-   "text": "Antes destes idólatras de Quraich desmentiram o povo de Noé, os companheiros do poço e Thamud, e Ad, Faraó e o povo de Lot, e os companheiros do bosque, o povo de Chuaib, e o povo de Tubba', o himiarita; todos estes povos desmentiram os seus mensageiros, e cumpriu-se sobre eles a ameaça com que Allah os ameaçara pela sua descrença.",
+   "text": "Antes destes idólatras de Quraich desmentiram o povo de Noé, os companheiros do poço e Thamud, e Ad, Faraó e “os irmãos de Lot” [50:13, tradução do significado, Nasr] – isto é, o seu povo –, e “os habitantes de” Al-Aykah – o povo de Chuaib –, “e o povo de” Tubba – o himiarita –; “Todos desmentiram aos Mensageiros” [50:14, tradução do significado, Nasr], isto é, estes povos aos que lhes foram enviados, e cumpriu-se sobre eles a ameaça com que Allah os ameaçara pela sua descrença.",
    "backSentences": [
-    "Before these polytheists of Quraysh, the people of Nuh denied, and the companions of the well, and Thamud, and 'Ad and Pharaoh and the people of Lut, and the companions of the thicket, the people of Shu'ayb, and the people of Tubba' the Himyarite; all these peoples denied their messengers, so the threat with which Allah threatened them for their disbelief came true upon them."
+    "Before these polytheists of Quraysh, the people of Nuh denied, and the companions of the well, and Thamud, and 'Ad, Pharaoh and “the brothers of Lot” [50:13, translation of the meaning, Nasr] – that is, his people –, and “the inhabitants of” Al-Aykah – the people of Shu'ayb –, “and the people of” Tubba – the Himyarite –; “All denied the Messengers” [50:14, translation of the meaning, Nasr], that is, these peoples, the ones sent to them, so the threat with which Allah threatened them for their disbelief came true upon them."
    ],
-   "backTranslation": "Before these polytheists of Quraysh, the people of Nuh denied, and the companions of the well, and Thamud, and 'Ad and Pharaoh and the people of Lut, and the companions of the thicket, the people of Shu'ayb, and the people of Tubba' the Himyarite; all these peoples denied their messengers, so the threat with which Allah threatened them for their disbelief came true upon them.",
+   "backTranslation": "Before these polytheists of Quraysh, the people of Nuh denied, and the companions of the well, and Thamud, and 'Ad, Pharaoh and “the brothers of Lot” [50:13, translation of the meaning, Nasr] – that is, his people –, and “the inhabitants of” Al-Aykah – the people of Shu'ayb –, “and the people of” Tubba – the Himyarite –; “All denied the Messengers” [50:14, translation of the meaning, Nasr], that is, these peoples, the ones sent to them, so the threat with which Allah threatened them for their disbelief came true upon them.",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
@@ -78665,7 +79117,53 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "50:13",
+     "sura": 50,
+     "aya": 13,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "os irmãos de Lot",
+     "ar": "وَإِخْوَانُ لُوطٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "50:14",
+     "sura": 50,
+     "aya": 14,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "os habitantes de",
+     "ar": "وَأَصْحَابُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "50:14",
+     "sura": 50,
+     "aya": 14,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e o povo de",
+     "ar": "وَقَوْمُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "50:14",
+     "sura": 50,
+     "aya": 14,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Todos desmentiram aos Mensageiros",
+     "ar": "كُلٌّ كَذَّبَ الرُّسُلَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:50:18",
@@ -86847,15 +87345,15 @@
    "id": "quran:57:20",
    "ar": "اعلموا -أيها الناس- أنما الحياة الدنيا لعب ولهو، تلعب بها الأبدان وتلهو بها القلوب، وزينة تتزينون بها، وتفاخر بينكم بمتاعها، وتكاثر بالعدد في الأموال والأولاد، مثلها كمثل مطر أعجب الزُّرَّاع نباته، ثم يهيج هذا النبات فييبس، فتراه مصفرًا بعد خضرته، ثم يكون فُتاتًا يابسًا متهشمًا، وفي الآخرة عذاب شديد للكفار ومغفرة من الله ورضوان لأهل الإيمان. وما الحياة الدنيا لمن عمل لها ناسيًا آخرته إلا متاع الغرور.",
    "sentences": [
-    "Ó pessoas, “Sabei que a vida terrena é, apenas, diversão e entretenimento” [57:20, tradução do significado, Nasr]: com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; “E, na Derradeira Vida, haverá veemente castigo” [57:20, tradução do significado, Nasr] – para os descrentes –, “e perdão de Allah, e agrado” [57:20, tradução do significado, Nasr] – para a gente da fé –.",
+    "Ó pessoas, “Sabei que a vida terrena é, apenas, diversão e entretenimento” [57:20, tradução do significado, Nasr]: com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, “e vanglória, entre vós” – com os seus gozos –, “e ostentação acerca das riquezas e dos filhos” – em número –; “Ela é como chuva” [57:20, tradução do significado, Nasr] cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; “E, na Derradeira Vida, haverá veemente castigo” [57:20, tradução do significado, Nasr] – para os descrentes –, “e perdão de Allah, e agrado” [57:20, tradução do significado, Nasr] – para a gente da fé –.",
     "E a vida mundana, para quem trabalha por ela esquecendo a sua Outra Vida, não é senão gozo ilusório."
    ],
-   "text": "Ó pessoas, “Sabei que a vida terrena é, apenas, diversão e entretenimento” [57:20, tradução do significado, Nasr]: com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, e vanglória entre vós com os seus gozos, e rivalidade em número de riquezas e filhos; a sua semelhança é a de uma chuva cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; “E, na Derradeira Vida, haverá veemente castigo” [57:20, tradução do significado, Nasr] – para os descrentes –, “e perdão de Allah, e agrado” [57:20, tradução do significado, Nasr] – para a gente da fé –. E a vida mundana, para quem trabalha por ela esquecendo a sua Outra Vida, não é senão gozo ilusório.",
+   "text": "Ó pessoas, “Sabei que a vida terrena é, apenas, diversão e entretenimento” [57:20, tradução do significado, Nasr]: com ela brincam os corpos e os corações se distraem, e adorno com que vos adornais, “e vanglória, entre vós” – com os seus gozos –, “e ostentação acerca das riquezas e dos filhos” – em número –; “Ela é como chuva” [57:20, tradução do significado, Nasr] cuja vegetação agrada aos lavradores, depois essa vegetação murcha e seca, e a vês amarelada depois de verde, depois torna-se em migalhas secas e quebradiças; “E, na Derradeira Vida, haverá veemente castigo” [57:20, tradução do significado, Nasr] – para os descrentes –, “e perdão de Allah, e agrado” [57:20, tradução do significado, Nasr] – para a gente da fé –. E a vida mundana, para quem trabalha por ela esquecendo a sua Outra Vida, não é senão gozo ilusório.",
    "backSentences": [
-    "O people, “Know that the life of this world is but play and amusement” [57:20, translation of the meaning, Nasr]: with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; “And, in the Last Life, there will be vehement punishment” [57:20, translation of the meaning, Nasr] – for the disbelievers –, “and forgiveness from Allah, and good pleasure” [57:20, translation of the meaning, Nasr] – for the people of faith –.",
+    "O people, “Know that the life of this world is but play and amusement” [57:20, translation of the meaning, Nasr]: with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, “and boasting, among you” – of its enjoyments –, “and ostentation about wealth and children” – in number –; “It is like rain” [57:20, translation of the meaning, Nasr] whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; “And, in the Last Life, there will be vehement punishment” [57:20, translation of the meaning, Nasr] – for the disbelievers –, “and forgiveness from Allah, and good pleasure” [57:20, translation of the meaning, Nasr] – for the people of faith –.",
     "And the life of this world, for whoever works for it forgetting his Hereafter, is nothing but the enjoyment of delusion."
    ],
-   "backTranslation": "O people, “Know that the life of this world is but play and amusement” [57:20, translation of the meaning, Nasr]: with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, and boasting among you of its enjoyments, and rivalry in number in wealth and children; its likeness is that of rain whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; “And, in the Last Life, there will be vehement punishment” [57:20, translation of the meaning, Nasr] – for the disbelievers –, “and forgiveness from Allah, and good pleasure” [57:20, translation of the meaning, Nasr] – for the people of faith –. And the life of this world, for whoever works for it forgetting his Hereafter, is nothing but the enjoyment of delusion.",
+   "backTranslation": "O people, “Know that the life of this world is but play and amusement” [57:20, translation of the meaning, Nasr]: with it the bodies play and hearts are distracted, and adornment with which you adorn yourselves, “and boasting, among you” – of its enjoyments –, “and ostentation about wealth and children” – in number –; “It is like rain” [57:20, translation of the meaning, Nasr] whose vegetation pleases the farmers, then this vegetation withers and dries, and you see it turned yellow after its greenness, then it becomes dry, broken crumbs; “And, in the Last Life, there will be vehement punishment” [57:20, translation of the meaning, Nasr] – for the disbelievers –, “and forgiveness from Allah, and good pleasure” [57:20, translation of the meaning, Nasr] – for the people of faith –. And the life of this world, for whoever works for it forgetting his Hereafter, is nothing but the enjoyment of delusion.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -86877,6 +87375,39 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Sabei que a vida terrena é, apenas, diversão e entretenimento",
      "ar": "اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "57:20",
+     "sura": 57,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e vanglória, entre vós",
+     "ar": "وَتَفَاخُرٌ بَيْنَكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "57:20",
+     "sura": 57,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e ostentação acerca das riquezas e dos filhos",
+     "ar": "وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "57:20",
+     "sura": 57,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Ela é como chuva",
+     "ar": "كَمَثَلِ غَيْثٍ",
      "span": true
     },
     {
@@ -87032,13 +87563,13 @@
    "id": "quran:57:27",
    "ar": "ثم أتبعنا على آثار نوح وإبراهيم برسلنا الذين أرسلناهم بالبينات، وقفَّينا بعيسى ابن مريم، وآتيناه الإنجيل، وجعلنا في قلوب الذين اتبعوه على دينه لينًا وشفقة، فكانوا متوادِّين فيما بينهم، وابتدعوا رهبانية بالغلوِّ في العبادة ما فرضناها عليهم، بل هم الذين التزموا بها من تلقاء أنفسهم، قَصْدُهم بذلك رضا الله، فما قاموا بها حق القيام، فآتينا الذين آمنوا منهم بالله ورسله أجرهم حسب إيمانهم، وكثير منهم خارجون عن طاعة الله مكذبون بنبيه محمد صلى الله عليه وسلم.",
    "sentences": [
-    "Depois fizemos seguir, nas pegadas de Noé e de Abraão, os Nossos mensageiros que enviamos com as evidências, “E fizemos seguir Jesus, filho de Maria” [57:27, tradução do significado, Nasr], e demos-lhe o Evangelho; “E fizemos, nos corações dos que o seguiram” [57:27, tradução do significado, Nasr], na sua religião, brandura e compaixão, e eram afetuosos entre si; e inventaram um monaquismo, pelo exagero na adoração, que não lhes prescrevemos; antes, foram eles que se obrigaram a ele por si mesmos, visando com isso o agrado de Allah, mas não o observaram como devia ser observado; então demos aos que dentre eles creram em Allah e nos Seus mensageiros a sua recompensa segundo a sua fé, e muitos deles se afastam da obediência a Allah, desmentindo o Seu Profeta Muhammad ﷺ."
+    "Depois fizemos seguir, nas pegadas de Noé e de Abraão, os Nossos mensageiros que enviamos com as evidências, “E fizemos seguir Jesus, filho de Maria” [57:27, tradução do significado, Nasr], e demos-lhe o Evangelho; “E fizemos, nos corações dos que o seguiram” [57:27, tradução do significado, Nasr], na sua religião, brandura e compaixão, e eram afetuosos entre si; e inventaram um monaquismo, pelo exagero na adoração, que não lhes prescrevemos; antes, foram eles que se obrigaram a ele por si mesmos, visando com isso o agrado de Allah, mas não o observaram como devia ser observado; “Então, concedemos aos que creram” – em Allah e nos Seus mensageiros –, “dentre eles, seu prêmio” – segundo a sua fé –, “E muitos deles” [57:27, tradução do significado, Nasr] se afastam da obediência a Allah, desmentindo o Seu Profeta Muhammad ﷺ."
    ],
-   "text": "Depois fizemos seguir, nas pegadas de Noé e de Abraão, os Nossos mensageiros que enviamos com as evidências, “E fizemos seguir Jesus, filho de Maria” [57:27, tradução do significado, Nasr], e demos-lhe o Evangelho; “E fizemos, nos corações dos que o seguiram” [57:27, tradução do significado, Nasr], na sua religião, brandura e compaixão, e eram afetuosos entre si; e inventaram um monaquismo, pelo exagero na adoração, que não lhes prescrevemos; antes, foram eles que se obrigaram a ele por si mesmos, visando com isso o agrado de Allah, mas não o observaram como devia ser observado; então demos aos que dentre eles creram em Allah e nos Seus mensageiros a sua recompensa segundo a sua fé, e muitos deles se afastam da obediência a Allah, desmentindo o Seu Profeta Muhammad ﷺ.",
+   "text": "Depois fizemos seguir, nas pegadas de Noé e de Abraão, os Nossos mensageiros que enviamos com as evidências, “E fizemos seguir Jesus, filho de Maria” [57:27, tradução do significado, Nasr], e demos-lhe o Evangelho; “E fizemos, nos corações dos que o seguiram” [57:27, tradução do significado, Nasr], na sua religião, brandura e compaixão, e eram afetuosos entre si; e inventaram um monaquismo, pelo exagero na adoração, que não lhes prescrevemos; antes, foram eles que se obrigaram a ele por si mesmos, visando com isso o agrado de Allah, mas não o observaram como devia ser observado; “Então, concedemos aos que creram” – em Allah e nos Seus mensageiros –, “dentre eles, seu prêmio” – segundo a sua fé –, “E muitos deles” [57:27, tradução do significado, Nasr] se afastam da obediência a Allah, desmentindo o Seu Profeta Muhammad ﷺ.",
    "backSentences": [
-    "Then We sent after them, in the footsteps of Nuh and Ibrahim, Our messengers whom We sent with the clear proofs, “And We sent following them Jesus, son of Mary” [57:27, translation of the meaning, Nasr], and gave him the Gospel; “And We placed in the hearts of those who followed him” [57:27, translation of the meaning, Nasr], in his religion, gentleness and compassion, so they were affectionate among themselves; and they innovated a monasticism by exaggeration in worship which We had not prescribed for them; rather, they themselves took it upon themselves of their own accord, intending by it the good pleasure of Allah, but they did not observe it as it should be observed; so We gave those of them who believed in Allah and His messengers their reward according to their faith, and many of them are departing from obedience to Allah, denying His Prophet Muhammad ﷺ."
+    "Then We sent after them, in the footsteps of Nuh and Ibrahim, Our messengers whom We sent with the clear proofs, “And We sent following them Jesus, son of Mary” [57:27, translation of the meaning, Nasr], and gave him the Gospel; “And We placed in the hearts of those who followed him” [57:27, translation of the meaning, Nasr], in his religion, gentleness and compassion, so they were affectionate among themselves; and they innovated a monasticism by exaggeration in worship which We had not prescribed for them; rather, they themselves took it upon themselves of their own accord, intending by it the good pleasure of Allah, but they did not observe it as it should be observed; “Then, We granted to those who believed” – in Allah and His messengers –, “among them, their prize” – according to their faith –, “And many of them” [57:27, translation of the meaning, Nasr] depart from obedience to Allah, denying His Prophet Muhammad ﷺ."
    ],
-   "backTranslation": "Then We sent after them, in the footsteps of Nuh and Ibrahim, Our messengers whom We sent with the clear proofs, “And We sent following them Jesus, son of Mary” [57:27, translation of the meaning, Nasr], and gave him the Gospel; “And We placed in the hearts of those who followed him” [57:27, translation of the meaning, Nasr], in his religion, gentleness and compassion, so they were affectionate among themselves; and they innovated a monasticism by exaggeration in worship which We had not prescribed for them; rather, they themselves took it upon themselves of their own accord, intending by it the good pleasure of Allah, but they did not observe it as it should be observed; so We gave those of them who believed in Allah and His messengers their reward according to their faith, and many of them are departing from obedience to Allah, denying His Prophet Muhammad ﷺ.",
+   "backTranslation": "Then We sent after them, in the footsteps of Nuh and Ibrahim, Our messengers whom We sent with the clear proofs, “And We sent following them Jesus, son of Mary” [57:27, translation of the meaning, Nasr], and gave him the Gospel; “And We placed in the hearts of those who followed him” [57:27, translation of the meaning, Nasr], in his religion, gentleness and compassion, so they were affectionate among themselves; and they innovated a monasticism by exaggeration in worship which We had not prescribed for them; rather, they themselves took it upon themselves of their own accord, intending by it the good pleasure of Allah, but they did not observe it as it should be observed; “Then, We granted to those who believed” – in Allah and His messengers –, “among them, their prize” – according to their faith –, “And many of them” [57:27, translation of the meaning, Nasr] depart from obedience to Allah, denying His Prophet Muhammad ﷺ.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -87075,6 +87606,39 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "E fizemos, nos corações dos que o seguiram",
      "ar": "وَجَعَلْنَا فِي قُلُوبِ الَّذِينَ اتَّبَعُوهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "57:27",
+     "sura": 57,
+     "aya": 27,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, concedemos aos que creram",
+     "ar": "فَآتَيْنَا الَّذِينَ آمَنُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "57:27",
+     "sura": 57,
+     "aya": 27,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "dentre eles, seu prêmio",
+     "ar": "مِنْهُمْ أَجْرَهُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "57:27",
+     "sura": 57,
+     "aya": 27,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E muitos deles",
+     "ar": "وَكَثِيرٌ مِّنْهُمْ",
      "span": true
     }
    ]
@@ -90256,20 +90820,20 @@
     "“Por certo, Ele, de todas as cousas, é Onividente” [67:19, tradução do significado, Nasr]; não se vê na Sua criação falha nem desproporção.",
     "Antes, quem é este que, segundo a vossa pretensão, ó descrentes, é uma hoste para vós que vos socorre, além do Misericordioso, se Ele vos quiser um mal?",
     "Os descrentes, nesta sua pretensão, não estão senão em engano e descaminho vindos de Satã.",
-    "Antes, quem é este pretenso provedor que vos sustentaria, se Allah retivesse o Seu sustento e vo-lo negasse?",
+    "Antes, “quem é este que vos dará sustento, se Ele retém Seu sustento” [67:21, tradução do significado, Nasr] – isto é, Allah – e vo-lo nega, este pretenso provedor?",
     "Antes, os descrentes persistem na sua transgressão e no seu descaminho, com obstinação, soberba e aversão à verdade; não a ouvem e não a seguem."
    ],
-   "text": "Acaso estes descrentes foram negligentes e não olharam para as aves acima deles, estendendo as asas ao voar pelo ar e, por vezes, recolhendo-as junto aos seus flancos? Nada as impede de cair, então, “senão O Misericordioso” [67:19, tradução do significado, Nasr]. “Por certo, Ele, de todas as cousas, é Onividente” [67:19, tradução do significado, Nasr]; não se vê na Sua criação falha nem desproporção. Antes, quem é este que, segundo a vossa pretensão, ó descrentes, é uma hoste para vós que vos socorre, além do Misericordioso, se Ele vos quiser um mal? Os descrentes, nesta sua pretensão, não estão senão em engano e descaminho vindos de Satã. Antes, quem é este pretenso provedor que vos sustentaria, se Allah retivesse o Seu sustento e vo-lo negasse? Antes, os descrentes persistem na sua transgressão e no seu descaminho, com obstinação, soberba e aversão à verdade; não a ouvem e não a seguem.",
+   "text": "Acaso estes descrentes foram negligentes e não olharam para as aves acima deles, estendendo as asas ao voar pelo ar e, por vezes, recolhendo-as junto aos seus flancos? Nada as impede de cair, então, “senão O Misericordioso” [67:19, tradução do significado, Nasr]. “Por certo, Ele, de todas as cousas, é Onividente” [67:19, tradução do significado, Nasr]; não se vê na Sua criação falha nem desproporção. Antes, quem é este que, segundo a vossa pretensão, ó descrentes, é uma hoste para vós que vos socorre, além do Misericordioso, se Ele vos quiser um mal? Os descrentes, nesta sua pretensão, não estão senão em engano e descaminho vindos de Satã. Antes, “quem é este que vos dará sustento, se Ele retém Seu sustento” [67:21, tradução do significado, Nasr] – isto é, Allah – e vo-lo nega, este pretenso provedor? Antes, os descrentes persistem na sua transgressão e no seu descaminho, com obstinação, soberba e aversão à verdade; não a ouvem e não a seguem.",
    "backSentences": [
     "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides?",
     "Nothing holds them from falling then “except the Most Merciful” [67:19, translation of the meaning, Nasr].",
     "“Indeed, He is, of all things, Seeing” [67:19, translation of the meaning, Nasr]; no flaw or discrepancy is seen in His creation.",
     "Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you?",
     "The disbelievers in this claim of theirs are only in delusion and misguidance from Satan.",
-    "Rather, who is this claimed provider who would provide for you if Allah withheld His provision and kept it from you?",
+    "Rather, “who is this that will give you sustenance, if He withholds His sustenance” [67:21, translation of the meaning, Nasr] – that is, Allah – and denies it to you, this claimed provider?",
     "Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it."
    ],
-   "backTranslation": "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides? Nothing holds them from falling then “except the Most Merciful” [67:19, translation of the meaning, Nasr]. “Indeed, He is, of all things, Seeing” [67:19, translation of the meaning, Nasr]; no flaw or discrepancy is seen in His creation. Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you? The disbelievers in this claim of theirs are only in delusion and misguidance from Satan. Rather, who is this claimed provider who would provide for you if Allah withheld His provision and kept it from you? Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it.",
+   "backTranslation": "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides? Nothing holds them from falling then “except the Most Merciful” [67:19, translation of the meaning, Nasr]. “Indeed, He is, of all things, Seeing” [67:19, translation of the meaning, Nasr]; no flaw or discrepancy is seen in His creation. Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you? The disbelievers in this claim of theirs are only in delusion and misguidance from Satan. Rather, “who is this that will give you sustenance, if He withholds His sustenance” [67:21, translation of the meaning, Nasr] – that is, Allah – and denies it to you, this claimed provider? Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -90301,6 +90865,17 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Por certo, Ele, de todas as cousas, é Onividente",
      "ar": "إِنَّهُ بِكُلِّ شَيْءٍ بَصِيرٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "67:21",
+     "sura": 67,
+     "aya": 21,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "quem é este que vos dará sustento, se Ele retém Seu sustento",
+     "ar": "أَمَّنْ هَٰذَا الَّذِي يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُ",
      "span": true
     }
    ]
@@ -90314,20 +90889,20 @@
     "“Por certo, Ele, de todas as cousas, é Onividente” [67:19, tradução do significado, Nasr]; não se vê na Sua criação falha nem desproporção.",
     "Antes, quem é este que, segundo a vossa pretensão, ó descrentes, é uma hoste para vós que vos socorre, além do Misericordioso, se Ele vos quiser um mal?",
     "Os descrentes, nesta sua pretensão, não estão senão em engano e descaminho vindos de Satã.",
-    "Antes, quem é este pretenso provedor que vos sustentaria, se Allah retivesse o Seu sustento e vo-lo negasse?",
+    "Antes, “quem é este que vos dará sustento, se Ele retém Seu sustento” [67:21, tradução do significado, Nasr] – isto é, Allah – e vo-lo nega, este pretenso provedor?",
     "Antes, os descrentes persistem na sua transgressão e no seu descaminho, com obstinação, soberba e aversão à verdade; não a ouvem e não a seguem."
    ],
-   "text": "Acaso estes descrentes foram negligentes e não olharam para as aves acima deles, estendendo as asas ao voar pelo ar e, por vezes, recolhendo-as junto aos seus flancos? Nada as impede de cair, então, “senão O Misericordioso” [67:19, tradução do significado, Nasr]. “Por certo, Ele, de todas as cousas, é Onividente” [67:19, tradução do significado, Nasr]; não se vê na Sua criação falha nem desproporção. Antes, quem é este que, segundo a vossa pretensão, ó descrentes, é uma hoste para vós que vos socorre, além do Misericordioso, se Ele vos quiser um mal? Os descrentes, nesta sua pretensão, não estão senão em engano e descaminho vindos de Satã. Antes, quem é este pretenso provedor que vos sustentaria, se Allah retivesse o Seu sustento e vo-lo negasse? Antes, os descrentes persistem na sua transgressão e no seu descaminho, com obstinação, soberba e aversão à verdade; não a ouvem e não a seguem.",
+   "text": "Acaso estes descrentes foram negligentes e não olharam para as aves acima deles, estendendo as asas ao voar pelo ar e, por vezes, recolhendo-as junto aos seus flancos? Nada as impede de cair, então, “senão O Misericordioso” [67:19, tradução do significado, Nasr]. “Por certo, Ele, de todas as cousas, é Onividente” [67:19, tradução do significado, Nasr]; não se vê na Sua criação falha nem desproporção. Antes, quem é este que, segundo a vossa pretensão, ó descrentes, é uma hoste para vós que vos socorre, além do Misericordioso, se Ele vos quiser um mal? Os descrentes, nesta sua pretensão, não estão senão em engano e descaminho vindos de Satã. Antes, “quem é este que vos dará sustento, se Ele retém Seu sustento” [67:21, tradução do significado, Nasr] – isto é, Allah – e vo-lo nega, este pretenso provedor? Antes, os descrentes persistem na sua transgressão e no seu descaminho, com obstinação, soberba e aversão à verdade; não a ouvem e não a seguem.",
    "backSentences": [
     "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides?",
     "Nothing holds them from falling then “except the Most Merciful” [67:19, translation of the meaning, Nasr].",
     "“Indeed, He is, of all things, Seeing” [67:19, translation of the meaning, Nasr]; no flaw or discrepancy is seen in His creation.",
     "Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you?",
     "The disbelievers in this claim of theirs are only in delusion and misguidance from Satan.",
-    "Rather, who is this claimed provider who would provide for you if Allah withheld His provision and kept it from you?",
+    "Rather, “who is this that will give you sustenance, if He withholds His sustenance” [67:21, translation of the meaning, Nasr] – that is, Allah – and denies it to you, this claimed provider?",
     "Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it."
    ],
-   "backTranslation": "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides? Nothing holds them from falling then “except the Most Merciful” [67:19, translation of the meaning, Nasr]. “Indeed, He is, of all things, Seeing” [67:19, translation of the meaning, Nasr]; no flaw or discrepancy is seen in His creation. Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you? The disbelievers in this claim of theirs are only in delusion and misguidance from Satan. Rather, who is this claimed provider who would provide for you if Allah withheld His provision and kept it from you? Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it.",
+   "backTranslation": "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides? Nothing holds them from falling then “except the Most Merciful” [67:19, translation of the meaning, Nasr]. “Indeed, He is, of all things, Seeing” [67:19, translation of the meaning, Nasr]; no flaw or discrepancy is seen in His creation. Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you? The disbelievers in this claim of theirs are only in delusion and misguidance from Satan. Rather, “who is this that will give you sustenance, if He withholds His sustenance” [67:21, translation of the meaning, Nasr] – that is, Allah – and denies it to you, this claimed provider? Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -90359,6 +90934,17 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Por certo, Ele, de todas as cousas, é Onividente",
      "ar": "إِنَّهُ بِكُلِّ شَيْءٍ بَصِيرٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "67:21",
+     "sura": 67,
+     "aya": 21,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "quem é este que vos dará sustento, se Ele retém Seu sustento",
+     "ar": "أَمَّنْ هَٰذَا الَّذِي يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُ",
      "span": true
     }
    ]
@@ -90372,20 +90958,20 @@
     "“Por certo, Ele, de todas as cousas, é Onividente” [67:19, tradução do significado, Nasr]; não se vê na Sua criação falha nem desproporção.",
     "Antes, quem é este que, segundo a vossa pretensão, ó descrentes, é uma hoste para vós que vos socorre, além do Misericordioso, se Ele vos quiser um mal?",
     "Os descrentes, nesta sua pretensão, não estão senão em engano e descaminho vindos de Satã.",
-    "Antes, quem é este pretenso provedor que vos sustentaria, se Allah retivesse o Seu sustento e vo-lo negasse?",
+    "Antes, “quem é este que vos dará sustento, se Ele retém Seu sustento” [67:21, tradução do significado, Nasr] – isto é, Allah – e vo-lo nega, este pretenso provedor?",
     "Antes, os descrentes persistem na sua transgressão e no seu descaminho, com obstinação, soberba e aversão à verdade; não a ouvem e não a seguem."
    ],
-   "text": "Acaso estes descrentes foram negligentes e não olharam para as aves acima deles, estendendo as asas ao voar pelo ar e, por vezes, recolhendo-as junto aos seus flancos? Nada as impede de cair, então, “senão O Misericordioso” [67:19, tradução do significado, Nasr]. “Por certo, Ele, de todas as cousas, é Onividente” [67:19, tradução do significado, Nasr]; não se vê na Sua criação falha nem desproporção. Antes, quem é este que, segundo a vossa pretensão, ó descrentes, é uma hoste para vós que vos socorre, além do Misericordioso, se Ele vos quiser um mal? Os descrentes, nesta sua pretensão, não estão senão em engano e descaminho vindos de Satã. Antes, quem é este pretenso provedor que vos sustentaria, se Allah retivesse o Seu sustento e vo-lo negasse? Antes, os descrentes persistem na sua transgressão e no seu descaminho, com obstinação, soberba e aversão à verdade; não a ouvem e não a seguem.",
+   "text": "Acaso estes descrentes foram negligentes e não olharam para as aves acima deles, estendendo as asas ao voar pelo ar e, por vezes, recolhendo-as junto aos seus flancos? Nada as impede de cair, então, “senão O Misericordioso” [67:19, tradução do significado, Nasr]. “Por certo, Ele, de todas as cousas, é Onividente” [67:19, tradução do significado, Nasr]; não se vê na Sua criação falha nem desproporção. Antes, quem é este que, segundo a vossa pretensão, ó descrentes, é uma hoste para vós que vos socorre, além do Misericordioso, se Ele vos quiser um mal? Os descrentes, nesta sua pretensão, não estão senão em engano e descaminho vindos de Satã. Antes, “quem é este que vos dará sustento, se Ele retém Seu sustento” [67:21, tradução do significado, Nasr] – isto é, Allah – e vo-lo nega, este pretenso provedor? Antes, os descrentes persistem na sua transgressão e no seu descaminho, com obstinação, soberba e aversão à verdade; não a ouvem e não a seguem.",
    "backSentences": [
     "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides?",
     "Nothing holds them from falling then “except the Most Merciful” [67:19, translation of the meaning, Nasr].",
     "“Indeed, He is, of all things, Seeing” [67:19, translation of the meaning, Nasr]; no flaw or discrepancy is seen in His creation.",
     "Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you?",
     "The disbelievers in this claim of theirs are only in delusion and misguidance from Satan.",
-    "Rather, who is this claimed provider who would provide for you if Allah withheld His provision and kept it from you?",
+    "Rather, “who is this that will give you sustenance, if He withholds His sustenance” [67:21, translation of the meaning, Nasr] – that is, Allah – and denies it to you, this claimed provider?",
     "Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it."
    ],
-   "backTranslation": "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides? Nothing holds them from falling then “except the Most Merciful” [67:19, translation of the meaning, Nasr]. “Indeed, He is, of all things, Seeing” [67:19, translation of the meaning, Nasr]; no flaw or discrepancy is seen in His creation. Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you? The disbelievers in this claim of theirs are only in delusion and misguidance from Satan. Rather, who is this claimed provider who would provide for you if Allah withheld His provision and kept it from you? Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it.",
+   "backTranslation": "Have these disbelievers been heedless and not looked at the birds above them, spreading their wings as they fly in the air, and at times folding them to their sides? Nothing holds them from falling then “except the Most Merciful” [67:19, translation of the meaning, Nasr]. “Indeed, He is, of all things, Seeing” [67:19, translation of the meaning, Nasr]; no flaw or discrepancy is seen in His creation. Rather, who is this who, as you claim, O disbelievers, is a party for you that helps you, other than the Most Merciful, if He wills harm for you? The disbelievers in this claim of theirs are only in delusion and misguidance from Satan. Rather, “who is this that will give you sustenance, if He withholds His sustenance” [67:21, translation of the meaning, Nasr] – that is, Allah – and denies it to you, this claimed provider? Rather, the disbelievers persist in their transgression and misguidance, in obstinacy, arrogance and aversion to the truth; they do not listen to it and do not follow it.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -90417,6 +91003,17 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "Por certo, Ele, de todas as cousas, é Onividente",
      "ar": "إِنَّهُ بِكُلِّ شَيْءٍ بَصِيرٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "67:21",
+     "sura": 67,
+     "aya": 21,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "quem é este que vos dará sustento, se Ele retém Seu sustento",
+     "ar": "أَمَّنْ هَٰذَا الَّذِي يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُ",
      "span": true
     }
    ]
@@ -108319,13 +108916,13 @@
    "id": "quran:106:3",
    "ar": "فليشكروا، وليعبدوا رب هذا البيت -وهو الكعبة- الذي شرفوا به، وليوحدوه ويخلصوا له العبادة.",
    "sentences": [
-    "Que agradeçam, então, e adorem o Senhor desta Casa, que é a Caaba, pela qual foram honrados; que O unifiquem e Lhe dediquem sinceramente a adoração."
+    "Que agradeçam; “Que eles adorem, então, o Senhor desta Casa,” [106:3, tradução do significado, Nasr] que é a Caaba, pela qual foram honrados; que O unifiquem e Lhe dediquem sinceramente a adoração."
    ],
-   "text": "Que agradeçam, então, e adorem o Senhor desta Casa, que é a Caaba, pela qual foram honrados; que O unifiquem e Lhe dediquem sinceramente a adoração.",
+   "text": "Que agradeçam; “Que eles adorem, então, o Senhor desta Casa,” [106:3, tradução do significado, Nasr] que é a Caaba, pela qual foram honrados; que O unifiquem e Lhe dediquem sinceramente a adoração.",
    "backSentences": [
-    "So let them give thanks and worship the Lord of this House, the Ka'bah, through which they were honoured; let them affirm His oneness and devote worship sincerely to Him."
+    "Let them give thanks; “Let them worship the Lord of this House,” [106:3, in the Sahih International translation] which is the Ka'bah, through which they were honoured; let them affirm His oneness and devote worship sincerely to Him."
    ],
-   "backTranslation": "So let them give thanks and worship the Lord of this House, the Ka'bah, through which they were honoured; let them affirm His oneness and devote worship sincerely to Him.",
+   "backTranslation": "Let them give thanks; “Let them worship the Lord of this House,” [106:3, in the Sahih International translation] which is the Ka'bah, through which they were honoured; let them affirm His oneness and devote worship sincerely to Him.",
    "glossaryTerms": [
     "m.ibadah",
     "m.kabah"
@@ -108333,7 +108930,19 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "106:3",
+     "sura": 106,
+     "aya": 3,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Que eles adorem, então, o Senhor desta Casa,",
+     "ar": "فَلْيَعْبُدُوا رَبَّ هَٰذَا الْبَيْتِ"
+    }
+   ]
   },
   {
    "id": "quran:106:4",
