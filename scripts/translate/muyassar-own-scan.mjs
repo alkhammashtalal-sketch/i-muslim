@@ -50,7 +50,8 @@
 // (not «ف») the Muyassar adds on the ayah's word after an inserted word folds as at a run's start (23:103 «الذين [خابوا] وخسروا»): `why` 'conj-after'.
 // And (5:115) «فمن»/«ومن», conditional or relative, opening the Muyassar's clause drops from a run's last edge (decision 184).
 // Decision 224: (a) a run is covered only when every ayah word of it is declared: the rest is reported however short (decision 106), with
-// `why` 'partial', save one or two words past a stop when the other side reaches six (decision 71); an edge the row declares stays (6:62
+// `why` 'partial', save one or two words past a stop when the other side reaches six (decision 71), and (decision 232) one word that is a
+// speech verb bringing in the quote or a bare particle at the run's edge ('partial-exempt', kept apart in `exempt`); an edge the row declares stays (6:62
 // «إلى الله مولاهم الحق. ألا له»). (b) «تعلموه» for «تعلموا» ('pronoun'); a joined preposition whose pronoun the Muyassar names by its noun
 // (6:110 «ب[ه→آيات] القرآن»: 'referent', the noun's complement may stand before the inserted words); «و» the Muyassar adds where the ayah
 // pauses (6:85 «وإلياس ۖ وكل [هؤلاء الأنبياء] من الصالحين»: 'conj-pause'); a dashed interjection of any length (6:89). (c) A gloss «أي: …»
@@ -799,8 +800,18 @@ function piece(run, i0, j) {
   return { words, refs: run.refs, text: run.raws.slice(idx[0] - run.idx[0], idx[idx.length - 1] - run.idx[0] + 1).join(' '), inserted, why }
 }
 
-/** One row's uncovered runs: row = { id, ar, text, partialQuotes?, humanQuotes?, hadithQuotes?, hadithExceptions? }; q as loadQuran gives. */
-export function ownAyahRuns(row, q, n = MIN_OWN_RUN) {
+/** Decision 232 (a): a speech verb that brings in the quote («قال», «قالوا», «قل», with «و»/«ف»), and a bare particle or preposition (alone or
+ *  with its pronoun; not a relative noun, which is a noun, nor an adverb). */
+const SPEECH_VERB = /^[وف]?(?:قال|قالا|قالت|قالوا|قل|قولوا)$/
+const BARE_EDGE = /^[وف]?(?:من|في|عن|على|إلى|أو|يا|ثم|بل|حتى|كما|لكن)$/
+const bareParticle = (w) => !RELATIVE.test(w) && (BARE_PARTICLE.test(w) || EDGE_PARTICLE.test(w) || PREPOSITION.test(w) || PREPOSITION_MORE.test(w) || GAP_PARTICLE.test(w) || JOINED_PARTICLE.test(w) || BARE_EDGE.test(w))
+/** Decision 232 (a): the one-word undeclared rest i0..j-1 of a run that stays translated: a speech verb with the run's declared words after it,
+ *  or a bare particle or preposition at the run's edge. (b) A noun («الله», «لله») or another verb, and two words or more, are reported. */
+const exemptRest = (run, i0, j) => j - i0 === 1 && ((SPEECH_VERB.test(run.words[i0]) && j < run.words.length) || ((i0 === 0 || j === run.words.length) && bareParticle(run.words[i0])))
+
+/** One row's uncovered runs: row = { id, ar, text, partialQuotes?, humanQuotes?, hadithQuotes?, hadithExceptions? }; q as loadQuran gives.
+ *  opts.exempt: an array that receives the rests decision 232 (a) leaves translated, with `why` 'partial-exempt' (kept apart, not reported). */
+export function ownAyahRuns(row, q, n = MIN_OWN_RUN, opts = {}) {
   const sura = Number(/^quran:(\d+):/.exec(row.id)?.[1])
   let cache = wordingCache.get(q)
   if (!cache) wordingCache.set(q, (cache = new Map()))
@@ -854,7 +865,8 @@ export function ownAyahRuns(row, q, n = MIN_OWN_RUN) {
       // (decision 184); save one or two words past a stop, when the other side reaches six (decision 71)
       if (!some || tooShort(words, 1, lead, trail) || pastStop(run, i0, j, n)) continue
       const p = piece(run, i0, j)
-      out.push({ ...p, why: [...p.why, 'partial'] })
+      if (exemptRest(run, i0, j)) opts.exempt?.push({ ...p, why: [...p.why, 'partial-exempt'] })
+      else out.push({ ...p, why: [...p.why, 'partial'] })
     }
   }
   // decision 206 (b): a whole ayah restated and not declared in full, unless the runs reported above already hold its undeclared words. Its edges
@@ -882,13 +894,16 @@ export function scanOwn({ langs = MUYASSAR_LANGS, quran = loadQuran(), root = P(
   const per = {}
   for (const lang of langs) {
     const found = []
+    const exempted = []
     let n = 0
     for (const row of rowsOf(lang, quran.muyassar, root)) {
       n++
-      const runs = ownAyahRuns(row, quran)
+      const exempt = []
+      const runs = ownAyahRuns(row, quran, MIN_OWN_RUN, { exempt })
+      if (exempt.length) exempted.push({ id: row.id, where: row.where, runs: exempt.map((r) => ({ run: r.text, words: r.words.length, refs: r.refs, why: r.why })) })
       if (runs.length) found.push({ id: row.id, where: row.where, runs: runs.map((r) => ({ run: r.text, words: r.words.length, refs: r.refs, inserted: r.inserted.map((g) => g.join(' ')), why: r.why, ...(r.undeclared ? { undeclared: r.undeclared } : {}) })) })
     }
-    per[lang] = { scanned: n, found }
+    per[lang] = { scanned: n, found, exempt: exempted }
   }
   return per
 }

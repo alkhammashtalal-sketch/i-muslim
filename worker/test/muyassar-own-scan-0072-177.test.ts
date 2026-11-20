@@ -918,3 +918,40 @@ describe('decision 229: a naming word before two inserted words, and a pronoun m
     expect(scan224('حتى إذا أخذنا المترفين وأهل البطر والغنى بعذابنا، إذا هم يرفعون', 'quran:23:64')).toEqual([])
   })
 })
+
+// Decision 232: the ayat are the source's text (source أ) and the Muyassar's words its text for them; the declared quotes are the `ar` of the
+// published ms rows (0781945f6).
+const R232: Record<string, string> = {
+  '2:244': 'وَقَاتِلُوا فِي سَبِيلِ اللَّهِ وَاعْلَمُوا أَنَّ اللَّهَ سَمِيعٌ عَلِيمٌ',
+  '2:262': 'الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ ثُمَّ لَا يُتْبِعُونَ مَا أَنفَقُوا مَنًّا وَلَا أَذًى ۙ لَّهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ',
+  '12:90': 'قَالُوا أَإِنَّكَ لَأَنتَ يُوسُفُ ۖ قَالَ أَنَا يُوسُفُ وَهَٰذَا أَخِي ۖ قَدْ مَنَّ اللَّهُ عَلَيْنَا ۖ إِنَّهُ مَن يَتَّقِ وَيَصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',
+}
+const r232 = { ayahText: (ref: string) => R232[ref] }
+const scan232 = (ar: string, id: string, extra: Record<string, unknown> = {}, exempt?: Run[]) => ownAyahRuns({ id, ar, text: 'Text.', ...extra }, r232, MIN_OWN_RUN, exempt ? { exempt } : {}) as Run[]
+const hq232 = (ref: string, ...ars: string[]) => ({ humanQuotes: ars.map((ar) => ({ kind: 'ayah', ref, ar, span: true })) })
+
+describe('decision 232: the one-word rest of a run quoted in part', () => {
+  it('(a) a speech verb before the quote stays translated, and is listed apart as \'partial-exempt\' (ms 12:90 «قالوا»، «قال»)', () => {
+    const M90 = 'قالوا: أإنَّك لأنت يوسف؟ قال: نعم أنا يوسف، وهذا شقيقي، قد تفضَّل الله علينا، فجمع بيننا بعد الفرقة'
+    const exempt: Run[] = []
+    expect(scan232(M90, 'quran:12:90', hq232('12:90', 'أَإِنَّكَ لَأَنتَ يُوسُفُ', 'أَنَا يُوسُفُ وَهَٰذَا'), exempt)).toEqual([])
+    expect(exempt.map((r) => r.text)).toEqual(['قالوا', 'قال'])
+    expect(exempt.every((r) => r.why.includes('partial-exempt'))).toBe(true)
+  })
+
+  it('(a) a bare particle or preposition at the run\'s edge stays translated (ms 2:262 «ما أنفقوا من [الخيرات]»)', () => {
+    const exempt: Run[] = []
+    const M262 = 'الذين يخرجون أموالهم في الجهاد وأنواع الخير، ثم لا يتبعون ما أنفقوا من الخيرات مَنّاً على مَن أعطَوه'
+    expect(scan232(M262, 'quran:2:262', hq232('2:262', 'ثُمَّ لَا يُتْبِعُونَ مَا أَنفَقُوا'), exempt)).toEqual([])
+    expect(exempt.map((r) => r.text)).toEqual(['من'])
+  })
+
+  it('(b) «الله» alone is still reported (ms 2:244), and so are a non-speech verb and two words (de 6:130, 6:62)', () => {
+    const exempt: Run[] = []
+    const M244 = 'وقاتلوا -أيها المسلمون- الكفار لنصرة دين الله، واعلموا أن الله سميع لأقوالكم، عليم بنيَّاتكم وأعمالكم.'
+    expect(scan232(M244, 'quran:2:244', hq232('2:244', 'وَاعْلَمُوا أَنَّ اللَّهَ سَمِيعٌ', 'عَلِيمٌ'), exempt).map((r) => r.text)).toEqual(['الله'])
+    expect(exempt).toEqual([])
+    expect(scan224(M130, 'quran:6:130', hq224('6:130', 'وشهدوا على أنفسهم أنهم')).map((x) => x.text)).toEqual(['الحياة الدنيا', 'كانوا'])
+    expect(scan224(M62, 'quran:6:62', hq224('6:62', 'إلى الله مولاهم الحق')).map((x) => x.text)).toEqual(['ألا له'])
+  })
+})
