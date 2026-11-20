@@ -2100,8 +2100,18 @@
      "tr": "Egli è Colui che non ha mai cessato, e non cessa, di essere descritto con la maestà, la bellezza e la perfezione."
     },
     "deep.2": {
-     "tr": "E la Tua parola è la verità: ciò che hai detto è veridico, vero e giusto, «in ogni sua parte inaccessibile al falso»",
+     "tr": "«وقولُك الحقُّ»: ciò che hai detto è veridico, vero e giusto, «in ogni sua parte inaccessibile al falso»",
      "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وقولُك الحقُّ",
+       "source": "hadith:8285",
+       "en": {
+        "text": "Your speech is the Truth",
+        "source": "hadeethenc:8285",
+        "translator": "HadeethEnc"
+       }
+      },
       {
        "kind": "human",
        "text": "in ogni sua parte inaccessibile al falso",

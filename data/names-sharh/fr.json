@@ -2051,8 +2051,14 @@
      "tr": "Il est Celui qui n’a cessé et ne cesse d’être qualifié de majesté, de beauté et de perfection."
     },
     "deep.2": {
-     "tr": "Et Ta parole est Al-Haqq : ce que Tu as dit est véridique, vrai et juste, «inaccessible au faux, d’où qu’il vienne»",
+     "tr": "Et «Ta Parole est la vérité» : ce que Tu as dit est véridique, vrai et juste, «inaccessible au faux, d’où qu’il vienne»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Ta Parole est la vérité",
+       "source": "hadith:8285",
+       "translator": "HadeethEnc"
+      },
       {
        "kind": "human",
        "text": "inaccessible au faux, d’où qu’il vienne",

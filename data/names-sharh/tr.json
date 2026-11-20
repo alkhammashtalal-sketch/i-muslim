@@ -2062,8 +2062,18 @@
      "tr": "O, hep celâl, cemâl ve kemalle vasıflanmış olandır, hep öyle kalacaktır."
     },
     "deep.2": {
-     "tr": "Senin sözün Al-Haqq'tır: söylediğin doğru, hak ve adildir, «Önünden de, arkasından da batıl ona erişemez»",
+     "tr": "«وقولُك الحقُّ»: Söylediğin doğru, hak ve adildir, «Önünden de, arkasından da batıl ona erişemez»",
      "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وقولُك الحقُّ",
+       "source": "hadith:8285",
+       "en": {
+        "text": "Your speech is the Truth",
+        "source": "hadeethenc:8285",
+        "translator": "HadeethEnc"
+       }
+      },
       {
        "kind": "human",
        "text": "Önünden de, arkasından da batıl ona erişemez",

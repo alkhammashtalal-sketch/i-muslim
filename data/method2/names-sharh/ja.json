@@ -8524,8 +8524,18 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "あなたの言葉こそまことであり、あなたが仰せになったことは、真実であり、まことであり、公正であり、«その前からも、その後ろからも、虚妄が訪れることがない»。",
+          "tr": "«وقولُك الحقُّ»：あなたが仰せになったことは、真実であり、まことであり、公正であり、«その前からも、その後ろからも、虚妄が訪れることがない»。",
           "quotes": [
+            {
+              "kind": "arabic",
+              "text": "وقولُك الحقُّ",
+              "source": "hadith:8285",
+              "en": {
+                "text": "Your speech is the Truth",
+                "source": "hadeethenc:8285",
+                "translator": "HadeethEnc"
+              }
+            },
             {
               "kind": "human",
               "text": "その前からも、その後ろからも、虚妄が訪れることがない",
@@ -8534,22 +8544,23 @@
               "span": true
             }
           ],
-          "back": "Your word is the truth: what You have said is true, right and just; «falsehood does not come to it from before it or from behind it».",
+          "back": "«وقولُك الحقُّ» (Your speech is the Truth): what You have said is truthfulness, truth and justice, «falsehood does not come to it from before it or from behind it».",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
           "translatorNote": "Decision 164: the span (41:42) ends at footnote mark [1]: the Quran is guarded by Allah and nothing is added or removed; see 15:9.",
           "translatorBack": "Your word is the truth; what You have said is truthful, true and just, {1}.",
           "review": {
             "status": "pass",
-            "fixed": false,
-            "note": "footnote (decision 164 (ج)): 41:42 [1] (the span ends at it): «クルアーン*はアッラー*によって守られた啓典であり、そこに新たな削除や付け加えが及ぶことはない…» (the Quran is a Book Allah preserves, nothing removed or added): an explanation that agrees; stays",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; HadeethEnc has no text of 8285 in the language, so the words stay Arabic with HadeethEnc's English «Your speech is the Truth» beside (decision 135 (ب)); our «… is the truth» before the colon taken out; the rest as reviewed | earlier review: footnote (decision 164 (ج)): 41:42 [1] (the span ends at it): «クルアーン*はアッラー*によって守られた啓典であり、そこに新たな削除や付け加えが及ぶことはない…» (the Quran is a Book Allah preserves, nothing removed or added): an explanation that agrees; stays",
             "footnotes": [
               "41:42 [1]"
             ]
-          }
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-25.deep.3",

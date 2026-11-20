@@ -7386,8 +7386,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "Firman-Mu adalah Al-Haqq: apa yang Engkau katakan adalah benar, lurus dan adil, «tidak akan didatangi oleh kebatilan baik dari depan maupun dari belakang»",
+          "tr": "Dan «firman-Mu pasti benar»: apa yang Engkau katakan adalah benar, lurus dan adil, «tidak akan didatangi oleh kebatilan baik dari depan maupun dari belakang»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "firman-Mu pasti benar",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "tidak akan didatangi oleh kebatilan baik dari depan maupun dari belakang",
@@ -7400,8 +7406,14 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "Your word is Al-Haqq: what You said is true, upright and just, «falsehood will not come to it from before nor from behind»"
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "back": "And «Your word is surely true»: what You say is true, straight and just, «falsehood will not come to it, from the front or from behind»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («firman-Mu pasti benar»), our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-25.deep.3",
