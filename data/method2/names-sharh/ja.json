@@ -4446,7 +4446,13 @@
       "fixed": true,
       "note": "item: the run of 96:5 was left in Arabic alone with no fail; quoted from Saeed Sato verbatim («人間に、彼が知らなかったことを教えて下さった», his parenthesis «（お方）» left out), set inside the sentence"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span is Saeed Sato ja 96:5 verbatim minus his parenthesis （お方）, the whole short ayah, which is the run; the frame 御方の寛大さの一つは is faithful to «ومن كرمه»; no self-translation; back faithful (its Basis line is the card's Ibn Kathir 96:3 context)."
+     }
     },
     {
      "id": "name-13.deep.1",
@@ -10688,8 +10694,8 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ja), 2026-11-20",
+     "status": "draft",
+     "reviewer": null,
      "translatorNote": "Run 2:151 «علمهم ما لم يكونوا يعلمون» kept Arabic on purpose: QuranEnc ja (Saeed Sato) renders the ayah with the Messenger as the one who teaches (「あなた方に教示するのだ」), while the scholar says Allah taught them, so no span says the run without changing the teacher.",
      "review": {
       "status": "pass",
@@ -10697,7 +10703,13 @@
       "note": "item: the draft's fail is not upheld. The span «あなた方が知らなかったことを、あなた方に教示する» holds no subject («彼は», the Messenger in 2:151, stands before it, outside the span), so the scholar's subject, Allah, is ours, as in de, fa and it; «アーヤの言葉で言えば» marks the second person as the ayah's (#114 allows the person and tense change inside the quote); our words keep his «彼ら». The Arabic left alone is replaced"
      },
      "translatorBack": "He is the One who {1}, and who enabled them to do what they had been unable to do.",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "issue",
+      "note": "Span is verbatim from ja 2:151 and our words are faithful and natural, but in 2:151 the teacher is the Messenger («彼は…教える»), while the scholar says Allah taught them; the item attributes that ayah's words to Allah. Suggest the Opus/owner consider ja 2:239 («かれが、（以前）あなた方が知らなかったことを、あなた方に教えて下さったように»), whose teacher is Allah, span 「あなた方が知らなかったことを、あなた方に教えて下さった」. Not rewritten, per instruction."
+     }
     },
     {
      "id": "name-32.deep.2",
@@ -22550,7 +22562,13 @@
       "fixed": true,
       "note": "item: «معنى الملك» is the meaning of kingship (al-mulk), not the name (COMMON_NOUN), and «ما يستحقه» was lost; set right"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "No quote run (a list of names, no ayah/hadith run), so no spans; our words faithful to «من معنى الملك ما يستحقه من الأسماء الحسنى» (mulk as meaning, ما يستحقه kept as ふさわしい), five names kept in order, no I/We; back fair."
+     }
     },
     {
      "id": "name-71.deep.4",
@@ -26182,7 +26200,13 @@
       "fixed": true,
       "note": "item: rewritten around the same two spans: «では、しもべたちに関して» (well then) misread «فما»; the clause after the second span ran «御方こそ…戻り…彼らは懇願する御方» with two persons; our words now follow the quote's person (decision 152) and «يرجعون» is ours (the scholar's verb, not 16:53's «تجأرون», which the span stops before)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Both spans verbatim from Saeed Sato ja 16:53 (asterisk kept), shortest for the two runs; our words (the Jawad frame, 立ち返り for the scholar's يرجعون, 懇願する) stay in the scholar's third person, add nothing, no divine I/We; back is fair."
+     }
     },
     {
      "id": "name-83.deep.3",
