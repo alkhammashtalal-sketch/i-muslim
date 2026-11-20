@@ -10,6 +10,287 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:29:12",
+   "ar": "وقال الذين جحدوا وحدانية الله من قريش، ولم يؤمنوا بوعيد الله ووعده، للذين صدَّقوا الله منهم وعملوا بشرعه: اتركوا دين محمد، واتبعوا ديننا، فإنا نتحمل آثام خطاياكم، وليسوا بحاملين من آثامهم من شيء، إنهم لكاذبون فيما قالوا.",
+   "sentences": [
+    "Kuma waɗanda suka musunta kaɗaitakar Allah daga Ƙuraishãwa, kuma ba su yi ĩmãni da gargaɗin Allah da wa'adinSa ba, suka ce wa waɗanda suka gaskata Allah daga cikinsu, kuma sunã aiki da shari'arSa: Ku bar addinin Muhammadu, ku bi addininmu, to, lalle mũ zã mu ɗauki zunuban laifuffukanku, alhãli kuwa bã su ɗaukar kõme daga zunubansu, lalle sũ maƙaryata ne a cikin abin da suka faɗa."
+   ],
+   "text": "Kuma waɗanda suka musunta kaɗaitakar Allah daga Ƙuraishãwa, kuma ba su yi ĩmãni da gargaɗin Allah da wa'adinSa ba, suka ce wa waɗanda suka gaskata Allah daga cikinsu, kuma sunã aiki da shari'arSa: Ku bar addinin Muhammadu, ku bi addininmu, to, lalle mũ zã mu ɗauki zunuban laifuffukanku, alhãli kuwa bã su ɗaukar kõme daga zunubansu, lalle sũ maƙaryata ne a cikin abin da suka faɗa.",
+   "backSentences": [
+    "And those who denied the oneness of Allah from the Quraysh, and did not believe in Allah's warning and His promise, said to those who believed Allah among them, and act by His law: Leave the religion of Muhammad and follow our religion, and we will carry the sins of your offences, while they do not carry anything of their sins, they are liars in what they said."
+   ],
+   "backTranslation": "And those who denied the oneness of Allah from the Quraysh, and did not believe in Allah's warning and His promise, said to those who believed Allah among them, and act by His law: Leave the religion of Muhammad and follow our religion, and we will carry the sins of your offences, while they do not carry anything of their sins, they are liars in what they said.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quraysh"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:13",
+   "ar": "وليحملَنَّ هؤلاء المشركون أوزار أنفسهم وآثامها، وأوزار مَن أضلوا وصدُّوا عن سبيل الله مع أوزارهم، دون أن ينقص من أوزار تابعيهم شيء، وليُسألُنَّ يوم القيامة عما كانوا يختلقونه من الأكاذيب.",
+   "sentences": [
+    "Kuma lalle waɗannan mushirikai zã su ɗauki nauyin laifuffukansu da zunubansu, da nauyin laifuffukan waɗanda suka ɓatar, kuma suka kange daga hanyar Allah, tãre da nauyin laifuffukansu, bã tare da an rage kõme daga nauyin laifuffukan mabiyansu ba, kuma lalle zã a tambaye su a Rãnar Ƙiyãma game da abin da suka kasance sunã ƙirƙira na ƙarya."
+   ],
+   "text": "Kuma lalle waɗannan mushirikai zã su ɗauki nauyin laifuffukansu da zunubansu, da nauyin laifuffukan waɗanda suka ɓatar, kuma suka kange daga hanyar Allah, tãre da nauyin laifuffukansu, bã tare da an rage kõme daga nauyin laifuffukan mabiyansu ba, kuma lalle zã a tambaye su a Rãnar Ƙiyãma game da abin da suka kasance sunã ƙirƙira na ƙarya.",
+   "backSentences": [
+    "And these polytheists will carry the burdens of their own sins and wrongdoings, and the burdens of those they misled and turned away from the path of Allah, along with their own burdens, without anything being reduced from the burdens of their followers, and they will be asked on the Day of Resurrection about what they used to fabricate of falsehood."
+   ],
+   "backTranslation": "And these polytheists will carry the burdens of their own sins and wrongdoings, and the burdens of those they misled and turned away from the path of Allah, along with their own burdens, without anything being reduced from the burdens of their followers, and they will be asked on the Day of Resurrection about what they used to fabricate of falsehood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:14",
+   "ar": "ولقد أرسلنا نوحًا إلى قومه فمكث فيهم ألف سنة إلا خمسين عامًا، يدعوهم إلى التوحيد وينهاهم عن الشرك، فلم يستجيبوا له، فأهلكهم الله بالطوفان، وهم ظالمون لأنفسهم بكفرهم وطغيانهم.",
+   "sentences": [
+    "Kuma haƙĩƙa Mun aika Nũhu zuwa ga mutãnensa, “sai ya zauna a cikinsu shẽkara dubu fãce shẽkara hamsin” [Sũrar Al-Ankabut 29:14, ma'anar Alƙur'ãni ta Gummi], yanã kiran su zuwa ga tauhidi, kuma yanã hana su shirki, kuma ba su amsa masa ba, sai Allah Ya halaka su da cikowar ruwa, alhãli kuwa sũ mãsu zãluntar kansu ne sabõda kãfircinsu da ƙetare iyãkarsu."
+   ],
+   "text": "Kuma haƙĩƙa Mun aika Nũhu zuwa ga mutãnensa, “sai ya zauna a cikinsu shẽkara dubu fãce shẽkara hamsin” [Sũrar Al-Ankabut 29:14, ma'anar Alƙur'ãni ta Gummi], yanã kiran su zuwa ga tauhidi, kuma yanã hana su shirki, kuma ba su amsa masa ba, sai Allah Ya halaka su da cikowar ruwa, alhãli kuwa sũ mãsu zãluntar kansu ne sabõda kãfircinsu da ƙetare iyãkarsu.",
+   "backSentences": [
+    "And We indeed sent Noah to his people, “sai ya zauna a cikinsu shẽkara dubu fãce shẽkara hamsin” [Surah Al-Ankabut 29:14, Gummi's translation of the meanings], calling them to tawhid and forbidding them shirk, but they did not accept his call, so Allah destroyed them with the flooding of water, while they were wronging themselves by their disbelief and their transgression."
+   ],
+   "backTranslation": "And We indeed sent Noah to his people, “sai ya zauna a cikinsu shẽkara dubu fãce shẽkara hamsin” [Surah Al-Ankabut 29:14, Gummi's translation of the meanings], calling them to tawhid and forbidding them shirk, but they did not accept his call, so Allah destroyed them with the flooding of water, while they were wronging themselves by their disbelief and their transgression.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk",
+    "m.tawhid"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:14",
+     "sura": 29,
+     "aya": 14,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sai ya zauna a cikinsu shẽkara dubu fãce shẽkara hamsin",
+     "ar": "فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:15",
+   "ar": "فأنجينا نوحًا ومَن تبعه ممن كان معه في السفينة، وجعلنا ذلك عبرة وعظة للعالمين.",
+   "sentences": [
+    "Sai Muka tsĩrar da Nũhu da waɗanda suka bi shi daga waɗanda suke tãre da shi a cikin jirgin, kuma Muka sanya wannan abin izina da wa'azi ga tãlikai."
+   ],
+   "text": "Sai Muka tsĩrar da Nũhu da waɗanda suka bi shi daga waɗanda suke tãre da shi a cikin jirgin, kuma Muka sanya wannan abin izina da wa'azi ga tãlikai.",
+   "backSentences": [
+    "So We saved Noah and those who followed him of those who were with him in the ship, and We made this a lesson and an admonition for the worlds."
+   ],
+   "backTranslation": "So We saved Noah and those who followed him of those who were with him in the ship, and We made this a lesson and an admonition for the worlds.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:16",
+   "ar": "واذكر -أيها الرسول- إبراهيم عليه السلام حين دعا قومه: أن أخلصوا العبادة لله وحده، واتقوا سخطه بأداء فرائضه واجتناب معاصيه، ذلكم خير لكم، إن كنتم تعلمون ما هو خير لكم مما هو شر لكم.",
+   "sentences": [
+    "Kuma ka tuna – yã kai Manzo – Ibrãhĩm, amincin Allah ya tabbata a gare shi, a lõkacin da ya kira mutãnensa: Ku keɓe bauta ga Allah Shi kaɗai, kuma ku ji tsõron fushinSa ta yin farillansa da nisantar sãɓa Masa: “Wannan Shĩ ne alhẽri a gare ku idan kun kasance kunã sani” [Sũrar Al-Ankabut 29:16, ma'anar Alƙur'ãni ta Gummi], kunã sanin abin da yake alhẽri a gare ku daga abin da yake mũnana a gare ku."
+   ],
+   "text": "Kuma ka tuna – yã kai Manzo – Ibrãhĩm, amincin Allah ya tabbata a gare shi, a lõkacin da ya kira mutãnensa: Ku keɓe bauta ga Allah Shi kaɗai, kuma ku ji tsõron fushinSa ta yin farillansa da nisantar sãɓa Masa: “Wannan Shĩ ne alhẽri a gare ku idan kun kasance kunã sani” [Sũrar Al-Ankabut 29:16, ma'anar Alƙur'ãni ta Gummi], kunã sanin abin da yake alhẽri a gare ku daga abin da yake mũnana a gare ku.",
+   "backSentences": [
+    "And remember – O Messenger – Abraham, peace of Allah be upon him, when he called his people: Devote worship to Allah alone, and fear His wrath by performing His obligations and avoiding disobeying Him: “Wannan Shĩ ne alhẽri a gare ku idan kun kasance kunã sani” [Surah Al-Ankabut 29:16, Gummi's translation of the meanings], you know what is better for you from what is worse for you."
+   ],
+   "backTranslation": "And remember – O Messenger – Abraham, peace of Allah be upon him, when he called his people: Devote worship to Allah alone, and fear His wrath by performing His obligations and avoiding disobeying Him: “Wannan Shĩ ne alhẽri a gare ku idan kun kasance kunã sani” [Surah Al-Ankabut 29:16, Gummi's translation of the meanings], you know what is better for you from what is worse for you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:16",
+     "sura": 29,
+     "aya": 16,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Wannan Shĩ ne alhẽri a gare ku idan kun kasance kunã sani",
+     "ar": "ذَٰلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:17",
+   "ar": "ما تعبدون -أيها القوم- مِن دون الله إلا أصنامًا، وتفترون كذبًا بتسميتكم إياها آلهة، إنَّ أوثانكم التي تعبدونها من دون الله لا تقدر أن ترزقكم شيئًا، فالتمسوا عند الله الرزق لا من عند أوثانكم، وأخلصوا له العبادة والشكر على رزقه إياكم، إلى الله تُردُّون من بعد مماتكم، فيجازيكم على ما عملتم.",
+   "sentences": [
+    "Ba ku bautã wa, baicin Allah – yã ku mutãne – fãce gumãka, kuma kunã ƙirƙirar ƙarya da sanya su sũnan abũbuwan bautãwa, lalle gumãkanku waɗanda kuke bautã wa baicin Allah bã su iya arzuta ku da kõme ba, sabõda haka ku nẽmi arziki a wurin Allah, bã a wurin gumãkanku ba, kuma ku keɓe Masa bauta da gõdiya a kan arzuta ku da Ya yi, zuwa ga Allah ake mayar da ku bayan mutuwarku, sai Ya sãka muku a kan abin da kuka aikata."
+   ],
+   "text": "Ba ku bautã wa, baicin Allah – yã ku mutãne – fãce gumãka, kuma kunã ƙirƙirar ƙarya da sanya su sũnan abũbuwan bautãwa, lalle gumãkanku waɗanda kuke bautã wa baicin Allah bã su iya arzuta ku da kõme ba, sabõda haka ku nẽmi arziki a wurin Allah, bã a wurin gumãkanku ba, kuma ku keɓe Masa bauta da gõdiya a kan arzuta ku da Ya yi, zuwa ga Allah ake mayar da ku bayan mutuwarku, sai Ya sãka muku a kan abin da kuka aikata.",
+   "backSentences": [
+    "You do not worship, besides Allah – O people – except idols, and you fabricate a lie by naming them gods, indeed your idols which you worship besides Allah cannot provide you with anything, so seek provision from Allah, not from your idols, and devote worship and thanks to Him for His providing for you, to Allah you are returned after your death, and He rewards you for what you did."
+   ],
+   "backTranslation": "You do not worship, besides Allah – O people – except idols, and you fabricate a lie by naming them gods, indeed your idols which you worship besides Allah cannot provide you with anything, so seek provision from Allah, not from your idols, and devote worship and thanks to Him for His providing for you, to Allah you are returned after your death, and He rewards you for what you did.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:18",
+   "ar": "وإن تكذِّبوا - أيها الناس- رسولنا محمدًا صلى الله عليه وسلم فيما دعاكم إليه من عبادة الله وحده، فقد كذبت جماعات من قبلكم رسلها فيما دعتهم إليه من الحق، فحل بهم سخط الله، وما على الرَّسول محمد إلا أن يبلغكم عن الله رسالته البلاغ الواضح، وقد فَعَل.",
+   "sentences": [
+    "Kuma idan kun ƙaryata – yã ku mutãne – Manzonmu Muhammadu ﷺ a cikin abin da ya kira ku zuwa gare shi na bautar Allah Shi kaɗai, to, lalle gungu-gungu a gabãninku sun ƙaryata manzanninsu a cikin abin da suka kira su zuwa gare shi na gaskiya, sai fushin Allah ya sauka a kansu, kuma bãbu abin da ke kan Manzo Muhammadu fãce ya iyar muku da saƙon Allah, iyarwa bayyananna, kuma haƙĩƙa ya yi hakan."
+   ],
+   "text": "Kuma idan kun ƙaryata – yã ku mutãne – Manzonmu Muhammadu ﷺ a cikin abin da ya kira ku zuwa gare shi na bautar Allah Shi kaɗai, to, lalle gungu-gungu a gabãninku sun ƙaryata manzanninsu a cikin abin da suka kira su zuwa gare shi na gaskiya, sai fushin Allah ya sauka a kansu, kuma bãbu abin da ke kan Manzo Muhammadu fãce ya iyar muku da saƙon Allah, iyarwa bayyananna, kuma haƙĩƙa ya yi hakan.",
+   "backSentences": [
+    "And if you deny – O people – our Messenger Muhammad ﷺ in what he called you to of worshipping Allah alone, then groups before you denied their messengers in what they called them to of the truth, so the wrath of Allah came down upon them, and nothing is on the Messenger Muhammad except that he conveys to you Allah's message, a clear conveying, and he has indeed done so."
+   ],
+   "backTranslation": "And if you deny – O people – our Messenger Muhammad ﷺ in what he called you to of worshipping Allah alone, then groups before you denied their messengers in what they called them to of the truth, so the wrath of Allah came down upon them, and nothing is on the Messenger Muhammad except that he conveys to you Allah's message, a clear conveying, and he has indeed done so.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:20",
+   "ar": "قل -أيها الرسول- لمنكري البعث بعد الممات: سيروا في الأرض، فانظروا كيف أنشأ الله الخلق، ولم يتعذر عليه إنشاؤه مبتدَأً؟ فكذلك لا يتعذر عليه إعادة إنشائه النشأة الآخرة. إن الله على كل شيء قدير، لا يعجزه شيء أراده.",
+   "sentences": [
+    "Ka ce – yã kai Manzo – ga waɗanda ke musunta tãyar da su bayan mutuwa: Ku yi tafiya a cikin ƙasa, sai ku dũba yadda Allah Ya ƙãga halitta, kuma bai yi Masa wuya ba ƙãga ta daga farko?",
+    "To, kamar haka bã ya wuya a gare Shi sake ƙãga ta: “Yanã ƙãga wata halittar mayarwa” [Sũrar Al-Ankabut 29:20, ma'anar Alƙur'ãni ta Gummi].",
+    "“Lalle Allah Mai ikon yi ne a kan kõme” [Sũrar Al-Ankabut 29:20, ma'anar Alƙur'ãni ta Gummi], bã abin da zai gajiyar da Shi na abin da Ya yi nufi."
+   ],
+   "text": "Ka ce – yã kai Manzo – ga waɗanda ke musunta tãyar da su bayan mutuwa: Ku yi tafiya a cikin ƙasa, sai ku dũba yadda Allah Ya ƙãga halitta, kuma bai yi Masa wuya ba ƙãga ta daga farko? To, kamar haka bã ya wuya a gare Shi sake ƙãga ta: “Yanã ƙãga wata halittar mayarwa” [Sũrar Al-Ankabut 29:20, ma'anar Alƙur'ãni ta Gummi]. “Lalle Allah Mai ikon yi ne a kan kõme” [Sũrar Al-Ankabut 29:20, ma'anar Alƙur'ãni ta Gummi], bã abin da zai gajiyar da Shi na abin da Ya yi nufi.",
+   "backSentences": [
+    "Say – O Messenger – to those who deny being raised after death: Travel through the earth, and look at how Allah began creation, and it was not hard for Him to originate it at the start?",
+    "So likewise it is not hard for Him to originate it again: “Yanã ƙãga wata halittar mayarwa” [Surah Al-Ankabut 29:20, Gummi's translation of the meanings].",
+    "“Lalle Allah Mai ikon yi ne a kan kõme” [Surah Al-Ankabut 29:20, Gummi's translation of the meanings], nothing can tire Him of what He intends."
+   ],
+   "backTranslation": "Say – O Messenger – to those who deny being raised after death: Travel through the earth, and look at how Allah began creation, and it was not hard for Him to originate it at the start? So likewise it is not hard for Him to originate it again: “Yanã ƙãga wata halittar mayarwa” [Surah Al-Ankabut 29:20, Gummi's translation of the meanings]. “Lalle Allah Mai ikon yi ne a kan kõme” [Surah Al-Ankabut 29:20, Gummi's translation of the meanings], nothing can tire Him of what He intends.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.rasul"
+   ],
+   "termExceptions": {
+    "m.akhirah": "«الآخرة» is inside «النشأة الآخرة», which the row quotes in Gummi's words (wata halittar mayarwa)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:20",
+     "sura": 29,
+     "aya": 20,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yanã ƙãga wata halittar mayarwa",
+     "ar": "يُنشِئُ النَّشْأَةَ الْآخِرَةَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "29:20",
+     "sura": 29,
+     "aya": 20,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle Allah Mai ikon yi ne a kan kõme",
+     "ar": "إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:21",
+   "ar": "يعذب مَن يشاء مِن خلقه على ما أسلف مِن جرمه في أيام حياته، ويرحم مَن يشاء منهم ممن تاب وآمن وعمل صالحًا، وإليه ترجعون، فيجازيكم بما عملتم.",
+   "sentences": [
+    "Yanã azabta wanda Ya so daga halittarSa a kan abin da ya gabãtar na laifinsa a cikin kwãnakin rãyuwarsa, kuma Yanã jin ƙan wanda Ya so daga cikinsu, daga wanda ya tũba, kuma ya yi ĩmãni, kuma ya aikata aiki na ƙwarai, kuma zuwa gare Shi ake mayar da ku, sai Ya sãka muku da abin da kuka aikata."
+   ],
+   "text": "Yanã azabta wanda Ya so daga halittarSa a kan abin da ya gabãtar na laifinsa a cikin kwãnakin rãyuwarsa, kuma Yanã jin ƙan wanda Ya so daga cikinsu, daga wanda ya tũba, kuma ya yi ĩmãni, kuma ya aikata aiki na ƙwarai, kuma zuwa gare Shi ake mayar da ku, sai Ya sãka muku da abin da kuka aikata.",
+   "backSentences": [
+    "He punishes whom He wills of His creation for what he sent ahead of his offence in the days of his life, and has mercy on whom He wills among them, from one who repented and believed and did righteous work, and to Him you are returned, so He rewards you for what you did."
+   ],
+   "backTranslation": "He punishes whom He wills of His creation for what he sent ahead of his offence in the days of his life, and has mercy on whom He wills among them, from one who repented and believed and did righteous work, and to Him you are returned, so He rewards you for what you did.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:29:22",
+   "ar": "وما أنتم -أيها الناس- بمعجزي الله في الأرض ولا في السماء إن عصيتموه، وما كان لكم من دون الله مِن وليٍّ يلي أموركم، ولا نصير ينصركم من الله إن أراد بكم سوءًا.",
+   "sentences": [
+    "Kuma ba ku zamo mãsu buwãya ga Allah ba a cikin ƙasã, bã kuma a cikin sama, idan kun sãɓa Masa, “kuma bã ku da wani majiɓinci wanda ba Allah ba” [Sũrar Al-Ankabut 29:22, ma'anar Alƙur'ãni ta Gummi] wanda ke gudanar da al'amuranku, kuma bã wani mataimaki da zai taimake ku “daga Allah, idan Yã yi nufin wata cũta game da ku” [Sũrar Al-Ahzab 33:17, ma'anar Alƙur'ãni ta Gummi]."
+   ],
+   "text": "Kuma ba ku zamo mãsu buwãya ga Allah ba a cikin ƙasã, bã kuma a cikin sama, idan kun sãɓa Masa, “kuma bã ku da wani majiɓinci wanda ba Allah ba” [Sũrar Al-Ankabut 29:22, ma'anar Alƙur'ãni ta Gummi] wanda ke gudanar da al'amuranku, kuma bã wani mataimaki da zai taimake ku “daga Allah, idan Yã yi nufin wata cũta game da ku” [Sũrar Al-Ahzab 33:17, ma'anar Alƙur'ãni ta Gummi].",
+   "backSentences": [
+    "And you are not able to frustrate Allah in the earth, nor in the heaven, if you disobey Him, “kuma bã ku da wani majiɓinci wanda ba Allah ba” [Surah Al-Ankabut 29:22, Gummi's translation of the meanings] who manages your affairs, and no helper who would help you “daga Allah, idan Yã yi nufin wata cũta game da ku” [Surah Al-Ahzab 33:17, Gummi's translation of the meanings]."
+   ],
+   "backTranslation": "And you are not able to frustrate Allah in the earth, nor in the heaven, if you disobey Him, “kuma bã ku da wani majiɓinci wanda ba Allah ba” [Surah Al-Ankabut 29:22, Gummi's translation of the meanings] who manages your affairs, and no helper who would help you “daga Allah, idan Yã yi nufin wata cũta game da ku” [Surah Al-Ahzab 33:17, Gummi's translation of the meanings].",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:22",
+     "sura": 29,
+     "aya": 22,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma bã ku da wani majiɓinci wanda ba Allah ba",
+     "ar": "وَمَا لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "33:17",
+     "sura": 33,
+     "aya": 17,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "daga Allah, idan Yã yi nufin wata cũta game da ku",
+     "ar": "مِّنَ اللَّهِ إِنْ أَرَادَ بِكُمْ سُوءًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:29:23",
    "ar": "والذين جحدوا حُجج الله وأنكروا أدلته، ولقاءه يوم القيامة، أولئك ليس لهم مطمع في رحمتي لَمَّا عاينوا ما أُعِدَّ لهم من العذاب، وأولئك لهم عذاب مؤلم موجع.",
    "sentences": [
