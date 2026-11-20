@@ -239,13 +239,13 @@
    "id": "quran:2:46",
    "ar": "الذين يخشون الله ويرجون ما عنده، ويوقنون أنهم ملاقو ربِّهم جلَّ وعلا بعد الموت، وأنهم إليه راجعون يوم القيامة للحساب والجزاء.",
    "sentences": [
-    "وہ لوگ جو اللہ سے ڈرتے ہیں اور اس چیز کی امید رکھتے ہیں جو اس کے پاس ہے، اور یقین رکھتے ہیں کہ وہ موت کے بعد اپنے رب، جو بزرگ و برتر ہے، سے ملنے والے ہیں، اور یہ کہ وہ قیامت کے دن حساب اور جزا کے لیے اسی کی طرف لوٹنے والے ہیں۔"
+    "وہ لوگ جو اللہ سے ڈرتے ہیں اور اس چیز کی امید رکھتے ہیں جو اس کے پاس ہے، اور یقین رکھتے ہیں کہ [وہ اپنے پروردگار سے ملنے والے ہیں] (سورہ بقرہ 2:46) – جو بزرگ و برتر ہے، موت کے بعد – [اور اس کی طرف لوٹ کر جانے والے ہیں] (سورہ بقرہ 2:46)، قیامت کے دن، حساب اور جزا کے لیے۔"
    ],
-   "text": "وہ لوگ جو اللہ سے ڈرتے ہیں اور اس چیز کی امید رکھتے ہیں جو اس کے پاس ہے، اور یقین رکھتے ہیں کہ وہ موت کے بعد اپنے رب، جو بزرگ و برتر ہے، سے ملنے والے ہیں، اور یہ کہ وہ قیامت کے دن حساب اور جزا کے لیے اسی کی طرف لوٹنے والے ہیں۔",
+   "text": "وہ لوگ جو اللہ سے ڈرتے ہیں اور اس چیز کی امید رکھتے ہیں جو اس کے پاس ہے، اور یقین رکھتے ہیں کہ [وہ اپنے پروردگار سے ملنے والے ہیں] (سورہ بقرہ 2:46) – جو بزرگ و برتر ہے، موت کے بعد – [اور اس کی طرف لوٹ کر جانے والے ہیں] (سورہ بقرہ 2:46)، قیامت کے دن، حساب اور جزا کے لیے۔",
    "backSentences": [
-    "Those who fear Allah and hope for what is with Him, and are certain that they will meet their Lord, the Majestic and Exalted, after death, and that they are returning to Him on the Day of Resurrection for reckoning and recompense."
+    "Those who fear Allah and hope for what is with Him, and are certain that “they are going to meet their Lord” [2:46, Jalandhry's translation of the meanings, here in English] – exalted and majestic is He, after death – “and are going to return to Him” [2:46, Jalandhry's translation of the meanings, here in English], on the Day of Resurrection, for the reckoning and the recompense."
    ],
-   "backTranslation": "Those who fear Allah and hope for what is with Him, and are certain that they will meet their Lord, the Majestic and Exalted, after death, and that they are returning to Him on the Day of Resurrection for reckoning and recompense.",
+   "backTranslation": "Those who fear Allah and hope for what is with Him, and are certain that “they are going to meet their Lord” [2:46, Jalandhry's translation of the meanings, here in English] – exalted and majestic is He, after death – “and are going to return to Him” [2:46, Jalandhry's translation of the meanings, here in English], on the Day of Resurrection, for the reckoning and the recompense.",
    "glossaryTerms": [
     "m.allah",
     "m.hisab",
@@ -255,7 +255,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:46",
+     "sura": 2,
+     "aya": 46,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "وہ اپنے پروردگار سے ملنے والے ہیں",
+     "ar": "أَنَّهُم مُّلَاقُو رَبِّهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:46",
+     "sura": 2,
+     "aya": 46,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور اس کی طرف لوٹ کر جانے والے ہیں",
+     "ar": "وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:2:48",
@@ -1530,16 +1554,15 @@
    "id": "quran:3:10",
    "ar": "إن الذين جحدوا الدين الحق وأنكروه، لن تنفعهم أموالهم ولا أولادهم من عذاب الله شيئًا إن وقع بهم في الدنيا، ولن تدفعه عنهم في الآخرة، وهؤلاء هم حطب النار يوم القيامة.",
    "sentences": [
-    "بے شک جنہوں نے سچے دین کا انکار کیا اور اسے جھٹلایا، ان کے مال اور اولاد انہیں اللہ کے عذاب سے کچھ بھی فائدہ نہ دیں گے اگر وہ دنیا میں ان پر آ پڑے، اور آخرت میں بھی اسے ان سے نہ ہٹا سکیں گے، اور یہی لوگ قیامت کے دن آگ کا ایندھن ہیں۔"
+    "بے شک جنہوں نے سچے دین کا انکار کیا اور اسے جھٹلایا، [نہ تو ان کا مال ہی خدا (کے عذاب) سے ان کو بچا سکے گا اور نہ ان کی اولاد ہی (کچھ کام آئے گی)] (سورہ آل عمران 3:10)، اگر وہ عذاب دنیا میں ان پر آ پڑے، اور آخرت میں بھی وہ اسے ان سے نہ ہٹا سکیں گے، اور یہی لوگ قیامت کے دن آگ کا ایندھن ہیں۔"
    ],
-   "text": "بے شک جنہوں نے سچے دین کا انکار کیا اور اسے جھٹلایا، ان کے مال اور اولاد انہیں اللہ کے عذاب سے کچھ بھی فائدہ نہ دیں گے اگر وہ دنیا میں ان پر آ پڑے، اور آخرت میں بھی اسے ان سے نہ ہٹا سکیں گے، اور یہی لوگ قیامت کے دن آگ کا ایندھن ہیں۔",
+   "text": "بے شک جنہوں نے سچے دین کا انکار کیا اور اسے جھٹلایا، [نہ تو ان کا مال ہی خدا (کے عذاب) سے ان کو بچا سکے گا اور نہ ان کی اولاد ہی (کچھ کام آئے گی)] (سورہ آل عمران 3:10)، اگر وہ عذاب دنیا میں ان پر آ پڑے، اور آخرت میں بھی وہ اسے ان سے نہ ہٹا سکیں گے، اور یہی لوگ قیامت کے دن آگ کا ایندھن ہیں۔",
    "backSentences": [
-    "Indeed those who rejected the true religion and denied it, their wealth and their children will not avail them anything against Allah's punishment if it befalls them in this world, and will not ward it off from them in the Hereafter either, and these are the fuel of the Fire on the Day of Resurrection."
+    "Indeed those who rejected the true religion and denied it, “neither their wealth will save them from God (’s punishment), nor will their children (be of any use)” [3:10, Jalandhry's translation of the meanings, here in English], if that punishment befalls them in this world, and in the Hereafter too they will not ward it off from them, and these are the fuel of the Fire on the Day of Resurrection."
    ],
-   "backTranslation": "Indeed those who rejected the true religion and denied it, their wealth and their children will not avail them anything against Allah's punishment if it befalls them in this world, and will not ward it off from them in the Hereafter either, and these are the fuel of the Fire on the Day of Resurrection.",
+   "backTranslation": "Indeed those who rejected the true religion and denied it, “neither their wealth will save them from God (’s punishment), nor will their children (be of any use)” [3:10, Jalandhry's translation of the meanings, here in English], if that punishment befalls them in this world, and in the Hereafter too they will not ward it off from them, and these are the fuel of the Fire on the Day of Resurrection.",
    "glossaryTerms": [
     "m.akhirah",
-    "m.allah",
     "m.dunya",
     "m.nar",
     "m.qiyamah"
@@ -1547,7 +1570,23 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:10",
+     "sura": 3,
+     "aya": 10,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "نہ تو ان کا مال ہی خدا (کے عذاب) سے ان کو بچا سکے گا اور نہ ان کی اولاد ہی (کچھ کام آئے گی)",
+     "ar": "لَن تُغْنِيَ عَنْهُمْ أَمْوَالُهُمْ وَلَا أَوْلَادُهُم مِّنَ اللَّهِ شَيْئًا",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:3:11",
@@ -1860,17 +1899,17 @@
    "id": "quran:3:59",
    "ar": "إنَّ خَلْقَ الله لعيسى من غير أب مثَلُه كمثل خلق الله لآدم من غير أب ولا أم، إذ خلقه من تراب الأرض، ثم قال له: \"كن بشرًا\" فكان. فدعوى إلهية عيسى لكونه خلق من غير أب دعوى باطلة؛ فآدم عليه السلام خلق من غير أب ولا أم، واتفق الجميع على أنه عَبْد من عباد الله.",
    "sentences": [
-    "بے شک اللہ کا عیسیٰ کو بغیر باپ کے پیدا کرنا اس کی مثال اللہ کے آدم کو بغیر باپ اور ماں کے پیدا کرنے جیسی ہے، جب اللہ نے [مٹی سے ان کا قالب بنایا] (سورہ آل عمران 3:59) – زمین کی مٹی سے – [پھر فرمایا کہ] (كُن)، یعنی: بشر ہو جا، تو وہ ہو گیا۔",
+    "بے شک اللہ کا عیسیٰ کو بغیر باپ کے پیدا کرنا اس کی مثال اللہ کے آدم کو بغیر باپ اور ماں کے پیدا کرنے جیسی ہے، جب اللہ نے [مٹی سے ان کا قالب بنایا] (سورہ آل عمران 3:59) – زمین کی مٹی سے – [پھر فرمایا کہ] (كُن) – بشر –، تو وہ ہو گیا۔",
     "پس عیسیٰ کی الوہیت کا دعویٰ اس بنا پر کہ وہ بغیر باپ کے پیدا ہوئے باطل دعویٰ ہے؛",
     "کیونکہ آدم علیہ السلام بغیر باپ اور ماں کے پیدا ہوئے، اور سب اس پر متفق ہیں کہ وہ اللہ کے بندوں میں سے ایک بندے ہیں۔"
    ],
-   "text": "بے شک اللہ کا عیسیٰ کو بغیر باپ کے پیدا کرنا اس کی مثال اللہ کے آدم کو بغیر باپ اور ماں کے پیدا کرنے جیسی ہے، جب اللہ نے [مٹی سے ان کا قالب بنایا] (سورہ آل عمران 3:59) – زمین کی مٹی سے – [پھر فرمایا کہ] (كُن)، یعنی: بشر ہو جا، تو وہ ہو گیا۔ پس عیسیٰ کی الوہیت کا دعویٰ اس بنا پر کہ وہ بغیر باپ کے پیدا ہوئے باطل دعویٰ ہے؛ کیونکہ آدم علیہ السلام بغیر باپ اور ماں کے پیدا ہوئے، اور سب اس پر متفق ہیں کہ وہ اللہ کے بندوں میں سے ایک بندے ہیں۔",
+   "text": "بے شک اللہ کا عیسیٰ کو بغیر باپ کے پیدا کرنا اس کی مثال اللہ کے آدم کو بغیر باپ اور ماں کے پیدا کرنے جیسی ہے، جب اللہ نے [مٹی سے ان کا قالب بنایا] (سورہ آل عمران 3:59) – زمین کی مٹی سے – [پھر فرمایا کہ] (كُن) – بشر –، تو وہ ہو گیا۔ پس عیسیٰ کی الوہیت کا دعویٰ اس بنا پر کہ وہ بغیر باپ کے پیدا ہوئے باطل دعویٰ ہے؛ کیونکہ آدم علیہ السلام بغیر باپ اور ماں کے پیدا ہوئے، اور سب اس پر متفق ہیں کہ وہ اللہ کے بندوں میں سے ایک بندے ہیں۔",
    "backSentences": [
-    "Indeed Allah's creation of Isa without a father is like Allah's creation of Adam without a father or mother, when Allah “made his form from clay” [3:59, Jalandhry's translation of the meanings, here in English] – from the soil of the earth – “then said”: (Kun), that is: be a human being, and he was.",
+    "Indeed Allah's creation of Isa without a father is like Allah's creation of Adam without a father or mother, when Allah “made his form from clay” [3:59, Jalandhry's translation of the meanings, here in English] – from the soil of the earth – “then said”: (Kun) – a human being –, and he was.",
     "So the claim of the divinity of Isa because he was created without a father is a false claim;",
     "because Adam, peace be upon him, was created without a father or mother, and everyone agrees that he is a servant among Allah's servants."
    ],
-   "backTranslation": "Indeed Allah's creation of Isa without a father is like Allah's creation of Adam without a father or mother, when Allah “made his form from clay” [3:59, Jalandhry's translation of the meanings, here in English] – from the soil of the earth – “then said”: (Kun), that is: be a human being, and he was. So the claim of the divinity of Isa because he was created without a father is a false claim; because Adam, peace be upon him, was created without a father or mother, and everyone agrees that he is a servant among Allah's servants.",
+   "backTranslation": "Indeed Allah's creation of Isa without a father is like Allah's creation of Adam without a father or mother, when Allah “made his form from clay” [3:59, Jalandhry's translation of the meanings, here in English] – from the soil of the earth – “then said”: (Kun) – a human being –, and he was. So the claim of the divinity of Isa because he was created without a father is a false claim; because Adam, peace be upon him, was created without a father or mother, and everyone agrees that he is a servant among Allah's servants.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
@@ -1937,22 +1976,59 @@
    "id": "quran:3:62",
    "ar": "إن هذا الذي أنبأتك به من أمر عيسى لهو النبأ الحق الذي لا شك فيه، وما من معبود يستحق العبادة إلا الله وحده، وإن الله لهو العزيز في ملكه، الحكيم في تدبيره وفعله.",
    "sentences": [
-    "بے شک عیسیٰ کے معاملے کی جو خبر میں نے آپ کو دی ہے وہی سچی خبر ہے جس میں کوئی شک نہیں، اور کوئی معبود نہیں جو عبادت کا مستحق ہو سوائے اللہ اکیلے کے، اور بے شک اللہ ہی اپنی بادشاہی میں غالب، اپنی تدبیر اور فعل میں حکمت والا ہے۔"
+    "بے شک عیسیٰ کے معاملے کی جو خبر میں نے آپ کو دی ہے وہی سچی خبر ہے جس میں کوئی شک نہیں، [اور خدا کے سوا کوئی معبود نہیں] (سورہ آل عمران 3:62) – یعنی عبادت کا مستحق، وہ اکیلا ہے –، [اور بیشک خدا غالب] (سورہ آل عمران 3:62) – اپنی بادشاہی میں – [اور صاحبِ حکمت ہے] (سورہ آل عمران 3:62)، اپنی تدبیر اور فعل میں۔"
    ],
-   "text": "بے شک عیسیٰ کے معاملے کی جو خبر میں نے آپ کو دی ہے وہی سچی خبر ہے جس میں کوئی شک نہیں، اور کوئی معبود نہیں جو عبادت کا مستحق ہو سوائے اللہ اکیلے کے، اور بے شک اللہ ہی اپنی بادشاہی میں غالب، اپنی تدبیر اور فعل میں حکمت والا ہے۔",
+   "text": "بے شک عیسیٰ کے معاملے کی جو خبر میں نے آپ کو دی ہے وہی سچی خبر ہے جس میں کوئی شک نہیں، [اور خدا کے سوا کوئی معبود نہیں] (سورہ آل عمران 3:62) – یعنی عبادت کا مستحق، وہ اکیلا ہے –، [اور بیشک خدا غالب] (سورہ آل عمران 3:62) – اپنی بادشاہی میں – [اور صاحبِ حکمت ہے] (سورہ آل عمران 3:62)، اپنی تدبیر اور فعل میں۔",
    "backSentences": [
-    "Indeed this account of the matter of Isa that I have told you is the true account in which there is no doubt, and there is no god who deserves worship except Allah alone, and indeed Allah is the Almighty in His dominion, the Wise in His management and action."
+    "Indeed this account of the matter of Isa that I have told you is the true account in which there is no doubt, “and there is no god besides God” [3:62, Jalandhry's translation of the meanings, here in English] – that is, deserving worship, He alone –, “and indeed God is Mighty” [3:62, Jalandhry's translation of the meanings, here in English] – in His dominion – “and Wise” [3:62, Jalandhry's translation of the meanings, here in English], in His management and action."
    ],
-   "backTranslation": "Indeed this account of the matter of Isa that I have told you is the true account in which there is no doubt, and there is no god who deserves worship except Allah alone, and indeed Allah is the Almighty in His dominion, the Wise in His management and action.",
+   "backTranslation": "Indeed this account of the matter of Isa that I have told you is the true account in which there is no doubt, “and there is no god besides God” [3:62, Jalandhry's translation of the meanings, here in English] – that is, deserving worship, He alone –, “and indeed God is Mighty” [3:62, Jalandhry's translation of the meanings, here in English] – in His dominion – “and Wise” [3:62, Jalandhry's translation of the meanings, here in English], in His management and action.",
    "glossaryTerms": [
-    "m.allah",
     "m.ibadah",
     "m.isa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور خدا کے سوا کوئی معبود نہیں",
+     "ar": "وَمَا مِنْ إِلَٰهٍ إِلَّا اللَّهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور بیشک خدا غالب",
+     "ar": "وَإِنَّ اللَّهَ لَهُوَ الْعَزِيزُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور صاحبِ حکمت ہے",
+     "ar": "الْحَكِيمُ",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:3:63",
@@ -1972,6 +2048,45 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:85",
+   "ar": "ومن يطلب دينًا غير دين الإسلام الذي هو الاستسلام لله بالتوحيد والانقياد له بالطاعة، والعبودية، ولرسوله النبي الخاتم محمد صلى الله عليه وسلم بالإيمان به وبمتابعته ومحبته ظاهرًا وباطنًا، فلن يُقبل منه ذلك، وهو في الآخرة من الخاسرين الذين بخسوا أنفسهم حظوظها.",
+   "sentences": [
+    "اور جو شخص اسلام کے دین کے علاوہ کوئی اور دین طلب کرے، جو کہ اللہ کے سامنے توحید کے ساتھ سر تسلیم خم کرنا، اس کی اطاعت اور بندگی میں جھکنا، اور اس کے رسول، خاتم الانبیاء محمد صلی اللہ علیہ وسلم پر ایمان لانا، ان کی پیروی اور ان سے ظاہری اور باطنی محبت کرنا ہے، تو [وہ اس سے ہرگز قبول نہیں کیا جائے گا اور ایسا شخص آخرت میں نقصان اٹھانے والوں میں ہوگا] (سورہ آل عمران 3:85)، جنہوں نے اپنے آپ کو ان کے حصوں سے محروم کیا۔"
+   ],
+   "text": "اور جو شخص اسلام کے دین کے علاوہ کوئی اور دین طلب کرے، جو کہ اللہ کے سامنے توحید کے ساتھ سر تسلیم خم کرنا، اس کی اطاعت اور بندگی میں جھکنا، اور اس کے رسول، خاتم الانبیاء محمد صلی اللہ علیہ وسلم پر ایمان لانا، ان کی پیروی اور ان سے ظاہری اور باطنی محبت کرنا ہے، تو [وہ اس سے ہرگز قبول نہیں کیا جائے گا اور ایسا شخص آخرت میں نقصان اٹھانے والوں میں ہوگا] (سورہ آل عمران 3:85)، جنہوں نے اپنے آپ کو ان کے حصوں سے محروم کیا۔",
+   "backSentences": [
+    "And whoever seeks a religion other than the religion of Islam, which is submission to Allah with tawhid, yielding to Him in obedience and servitude, and faith in His Messenger, the Seal of the Prophets, Muhammad ﷺ, following him and loving him outwardly and inwardly, then “it will never be accepted from him, and such a person will be among the losers in the Hereafter” [3:85, Jalandhry's translation of the meanings, here in English], who deprived themselves of their shares."
+   ],
+   "backTranslation": "And whoever seeks a religion other than the religion of Islam, which is submission to Allah with tawhid, yielding to Him in obedience and servitude, and faith in His Messenger, the Seal of the Prophets, Muhammad ﷺ, following him and loving him outwardly and inwardly, then “it will never be accepted from him, and such a person will be among the losers in the Hereafter” [3:85, Jalandhry's translation of the meanings, here in English], who deprived themselves of their shares.",
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:85",
+     "sura": 3,
+     "aya": 85,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "وہ اس سے ہرگز قبول نہیں کیا جائے گا اور ایسا شخص آخرت میں نقصان اٹھانے والوں میں ہوگا",
+     "ar": "فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِي الْآخِرَةِ مِنَ الْخَاسِرِينَ",
+     "span": true
+    }
+   ],
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi",
+    "m.rasul",
+    "m.saw",
+    "m.tawhid"
+   ]
   },
   {
    "id": "quran:3:86",
@@ -4169,13 +4284,13 @@
    "id": "quran:5:92",
    "ar": "وامتثلوا -أيها المسلمون- طاعة الله وطاعة رسوله محمد صلى الله عليه وسلم في كل ما تفعلون وتتركون، واتقوا الله وراقبوه في ذلك، فإن أعرضتم عن الامتثال فعملتم ما نهيتم عنه، فاعلموا أنما على رسولنا محمد صلى الله عليه وسلم البلاغ المبين.",
    "sentences": [
-    "اور اے مسلمانو، اللہ کی اطاعت اور اس کے رسول محمد ﷺ کی اطاعت اپنے ہر کرنے اور چھوڑنے کے کام میں اختیار کرو، اور اس بارے میں اللہ سے ڈرو اور اس کی نگرانی کا خیال رکھو، پھر اگر تم نے عمل کرنے سے منہ موڑا اور وہ کام کیا جس سے تمہیں روکا گیا تھا تو جان لو کہ ہمارے رسول محمد ﷺ پر تو صرف واضح طور پر پہنچا دینا ہے۔"
+    "اور اے مسلمانو، اللہ کی اطاعت اور اس کے رسول محمد ﷺ کی اطاعت اپنے ہر کرنے اور چھوڑنے کے کام میں اختیار کرو، اور اس بارے میں اللہ سے ڈرو اور اس کی نگرانی کا خیال رکھو، پھر اگر تم نے عمل کرنے سے منہ موڑا اور وہ کام کیا جس سے تمہیں روکا گیا تھا [تو جان رکھو کہ ہمارے پیغمبر] (سورہ مائدہ 5:92) – محمد ﷺ – [کے ذمے تو صرف پیغام کا کھول کر پہنچا دینا ہے] (سورہ مائدہ 5:92)۔"
    ],
-   "text": "اور اے مسلمانو، اللہ کی اطاعت اور اس کے رسول محمد ﷺ کی اطاعت اپنے ہر کرنے اور چھوڑنے کے کام میں اختیار کرو، اور اس بارے میں اللہ سے ڈرو اور اس کی نگرانی کا خیال رکھو، پھر اگر تم نے عمل کرنے سے منہ موڑا اور وہ کام کیا جس سے تمہیں روکا گیا تھا تو جان لو کہ ہمارے رسول محمد ﷺ پر تو صرف واضح طور پر پہنچا دینا ہے۔",
+   "text": "اور اے مسلمانو، اللہ کی اطاعت اور اس کے رسول محمد ﷺ کی اطاعت اپنے ہر کرنے اور چھوڑنے کے کام میں اختیار کرو، اور اس بارے میں اللہ سے ڈرو اور اس کی نگرانی کا خیال رکھو، پھر اگر تم نے عمل کرنے سے منہ موڑا اور وہ کام کیا جس سے تمہیں روکا گیا تھا [تو جان رکھو کہ ہمارے پیغمبر] (سورہ مائدہ 5:92) – محمد ﷺ – [کے ذمے تو صرف پیغام کا کھول کر پہنچا دینا ہے] (سورہ مائدہ 5:92)۔",
    "backSentences": [
-    "And, O Muslims, adopt obedience to Allah and obedience to His Messenger Muhammad ﷺ in everything you do and leave, and fear Allah and be mindful of Him in that, and if you turn away from acting and do what you were forbidden, then know that upon our Messenger Muhammad ﷺ is only the clear conveying."
+    "And, O Muslims, adopt obedience to Allah and obedience to His Messenger Muhammad ﷺ in everything you do and leave, and fear Allah and be mindful of Him in that, and if you turn away from acting and do what you were forbidden, “then know that our Messenger” [5:92, Jalandhry's translation of the meanings, here in English] – Muhammad ﷺ – “has only the duty of conveying the message clearly” [5:92, Jalandhry's translation of the meanings, here in English]."
    ],
-   "backTranslation": "And, O Muslims, adopt obedience to Allah and obedience to His Messenger Muhammad ﷺ in everything you do and leave, and fear Allah and be mindful of Him in that, and if you turn away from acting and do what you were forbidden, then know that upon our Messenger Muhammad ﷺ is only the clear conveying.",
+   "backTranslation": "And, O Muslims, adopt obedience to Allah and obedience to His Messenger Muhammad ﷺ in everything you do and leave, and fear Allah and be mindful of Him in that, and if you turn away from acting and do what you were forbidden, “then know that our Messenger” [5:92, Jalandhry's translation of the meanings, here in English] – Muhammad ﷺ – “has only the duty of conveying the message clearly” [5:92, Jalandhry's translation of the meanings, here in English].",
    "glossaryTerms": [
     "m.allah",
     "m.rasul",
@@ -4184,7 +4299,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:92",
+     "sura": 5,
+     "aya": 92,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تو جان رکھو کہ ہمارے پیغمبر",
+     "ar": "فَاعْلَمُوا أَنَّمَا عَلَىٰ رَسُولِنَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:92",
+     "sura": 5,
+     "aya": 92,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "کے ذمے تو صرف پیغام کا کھول کر پہنچا دینا ہے",
+     "ar": "الْبَلَاغُ الْمُبِينُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:5:98",
@@ -4536,25 +4675,40 @@
    "sentences": [
     "اے رسول، ان مشرکوں سے کہہ دیں: خشکی اور سمندر کی تاریکیوں کے خوفوں سے کون تمہیں بچاتا ہے؟",
     "کیا وہ اللہ تعالیٰ نہیں ہے جسے تم مصیبتوں میں عاجزی کے ساتھ اونچی آواز میں اور چپکے چپکے پکارتے ہو؟",
-    "تم کہتے ہو: اگر ہمارے رب نے ہمیں ان خوفوں سے بچا لیا تو ہم ضرور شکر کرنے والوں میں سے ہوں گے، اس عز و جل کی تنہا عبادت کر کے جس کا کوئی شریک نہیں۔"
+    "تم کہتے ہو: [اگر خدا ہم کو اس (تنگی) سے نجات بخشے تو ہم اس کے بہت شکر گزار ہوں] (سورہ انعام 6:63)، یعنی مذکورہ خوفوں سے، اور یہ شکر اس عز و جل کی تنہا عبادت سے ہوگا جس کا کوئی شریک نہیں۔"
    ],
-   "text": "اے رسول، ان مشرکوں سے کہہ دیں: خشکی اور سمندر کی تاریکیوں کے خوفوں سے کون تمہیں بچاتا ہے؟ کیا وہ اللہ تعالیٰ نہیں ہے جسے تم مصیبتوں میں عاجزی کے ساتھ اونچی آواز میں اور چپکے چپکے پکارتے ہو؟ تم کہتے ہو: اگر ہمارے رب نے ہمیں ان خوفوں سے بچا لیا تو ہم ضرور شکر کرنے والوں میں سے ہوں گے، اس عز و جل کی تنہا عبادت کر کے جس کا کوئی شریک نہیں۔",
+   "text": "اے رسول، ان مشرکوں سے کہہ دیں: خشکی اور سمندر کی تاریکیوں کے خوفوں سے کون تمہیں بچاتا ہے؟ کیا وہ اللہ تعالیٰ نہیں ہے جسے تم مصیبتوں میں عاجزی کے ساتھ اونچی آواز میں اور چپکے چپکے پکارتے ہو؟ تم کہتے ہو: [اگر خدا ہم کو اس (تنگی) سے نجات بخشے تو ہم اس کے بہت شکر گزار ہوں] (سورہ انعام 6:63)، یعنی مذکورہ خوفوں سے، اور یہ شکر اس عز و جل کی تنہا عبادت سے ہوگا جس کا کوئی شریک نہیں۔",
    "backSentences": [
     "O Messenger, say to these polytheists: Who saves you from the fears of the darkness of land and sea?",
     "Is it not Allah the Exalted whom you call on in hardships, humbly, openly and secretly?",
-    "You say: If our Lord saves us from these fears we will surely be among the grateful, by worshipping Him alone, mighty and exalted, who has no partner."
+    "You say: “If God delivers us from this (hardship), we will be very grateful to Him” [6:63, Jalandhry's translation of the meanings, here in English], that is, from the fears mentioned, and this gratitude will be by worshipping Him alone, mighty and exalted, who has no partner."
    ],
-   "backTranslation": "O Messenger, say to these polytheists: Who saves you from the fears of the darkness of land and sea? Is it not Allah the Exalted whom you call on in hardships, humbly, openly and secretly? You say: If our Lord saves us from these fears we will surely be among the grateful, by worshipping Him alone, mighty and exalted, who has no partner.",
+   "backTranslation": "O Messenger, say to these polytheists: Who saves you from the fears of the darkness of land and sea? Is it not Allah the Exalted whom you call on in hardships, humbly, openly and secretly? You say: “If God delivers us from this (hardship), we will be very grateful to Him” [6:63, Jalandhry's translation of the meanings, here in English], that is, from the fears mentioned, and this gratitude will be by worshipping Him alone, mighty and exalted, who has no partner.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
-    "m.rabb",
     "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "6:63",
+     "sura": 6,
+     "aya": 63,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اگر خدا ہم کو اس (تنگی) سے نجات بخشے تو ہم اس کے بہت شکر گزار ہوں",
+     "ar": "لَّئِنْ أَنجَانَا مِنْ هَٰذِهِ لَنَكُونَنَّ مِنَ الشَّاكِرِينَ",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:6:64",
@@ -6027,16 +6181,16 @@
    "ar": "يا معشر المؤمنين قاتلوا أعداء الله يعذبهم عز وجل بأيديكم، ويذلهم بالهزيمة والخزي، وينصركم عليهم، ويُعْلِ كلمته، ويشف بهزيمتهم صدوركم التي طالما لحق بها الحزن والغم من كيد هؤلاء المشركين، ويُذْهِب عن قلوب المؤمنين الغيظ. ومن تاب من هؤلاء المعاندين فإن الله يتوب على من يشاء. والله عليم بصدق توبة التائب، حكيم في تدبيره وصنعه ووَضْع تشريعاته لعباده.",
    "sentences": [
     "اے مومنوں کی جماعت، اللہ کے دشمنوں سے لڑو، وہ عز و جل انہیں تمہارے ہاتھوں سے عذاب دے گا، شکست اور رسوائی سے انہیں ذلیل کرے گا، تمہیں ان پر فتح دے گا، اپنا کلمہ بلند کرے گا، اور ان کی شکست سے تمہارے ان سینوں کو شفا دے گا جنہیں ان مشرکوں کی چال سے طویل عرصے تک غم اور رنج پہنچتا رہا، اور مومنوں کے دلوں سے غصہ دور کر دے گا۔",
-    "اور ان ضدی لوگوں میں سے جو توبہ کرے تو اللہ جس کی چاہے توبہ قبول کرتا ہے۔",
-    "اور اللہ توبہ کرنے والے کی توبہ کی سچائی کو جاننے والا ہے، اپنی تدبیر اور تخلیق اور اپنے بندوں کے لیے احکام مقرر کرنے میں حکمت والا ہے۔"
+    "اور ان ضدی لوگوں میں سے جو توبہ کرے تو اللہ توبہ قبول فرماتا ہے، [جس پر چاہے گا] (سورہ توبہ 9:15)۔",
+    "[اور خدا سب کچھ جانتا] (سورہ توبہ 9:15) ہے، یعنی توبہ کرنے والے کی توبہ کی سچائی کو، اور اپنی تدبیر اور تخلیق اور اپنے بندوں کے لیے احکام مقرر کرنے میں حکمت والا ہے۔"
    ],
-   "text": "اے مومنوں کی جماعت، اللہ کے دشمنوں سے لڑو، وہ عز و جل انہیں تمہارے ہاتھوں سے عذاب دے گا، شکست اور رسوائی سے انہیں ذلیل کرے گا، تمہیں ان پر فتح دے گا، اپنا کلمہ بلند کرے گا، اور ان کی شکست سے تمہارے ان سینوں کو شفا دے گا جنہیں ان مشرکوں کی چال سے طویل عرصے تک غم اور رنج پہنچتا رہا، اور مومنوں کے دلوں سے غصہ دور کر دے گا۔ اور ان ضدی لوگوں میں سے جو توبہ کرے تو اللہ جس کی چاہے توبہ قبول کرتا ہے۔ اور اللہ توبہ کرنے والے کی توبہ کی سچائی کو جاننے والا ہے، اپنی تدبیر اور تخلیق اور اپنے بندوں کے لیے احکام مقرر کرنے میں حکمت والا ہے۔",
+   "text": "اے مومنوں کی جماعت، اللہ کے دشمنوں سے لڑو، وہ عز و جل انہیں تمہارے ہاتھوں سے عذاب دے گا، شکست اور رسوائی سے انہیں ذلیل کرے گا، تمہیں ان پر فتح دے گا، اپنا کلمہ بلند کرے گا، اور ان کی شکست سے تمہارے ان سینوں کو شفا دے گا جنہیں ان مشرکوں کی چال سے طویل عرصے تک غم اور رنج پہنچتا رہا، اور مومنوں کے دلوں سے غصہ دور کر دے گا۔ اور ان ضدی لوگوں میں سے جو توبہ کرے تو اللہ توبہ قبول فرماتا ہے، [جس پر چاہے گا] (سورہ توبہ 9:15)۔ [اور خدا سب کچھ جانتا] (سورہ توبہ 9:15) ہے، یعنی توبہ کرنے والے کی توبہ کی سچائی کو، اور اپنی تدبیر اور تخلیق اور اپنے بندوں کے لیے احکام مقرر کرنے میں حکمت والا ہے۔",
    "backSentences": [
     "O company of believers, fight Allah's enemies, He, the Mighty and Majestic, will punish them by your hands, humble them with defeat and disgrace, give you victory over them, raise His word, and heal with their defeat your chests that were long afflicted with grief and distress by the scheming of these polytheists, and remove rage from the hearts of the believers.",
-    "And whoever of these obstinate ones repents, Allah accepts the repentance of whom He wills.",
-    "And Allah is Knowing of the sincerity of the repenter's repentance, Wise in His management and creation and in laying down His laws for His servants."
+    "And whoever of these obstinate ones repents, Allah accepts repentance, “of whom He will” [9:15, Jalandhry's translation of the meanings, here in English].",
+    "“And God knows everything” [9:15, Jalandhry's translation of the meanings, here in English], that is, the sincerity of the repenter's repentance, and He is Wise in His management and creation and in laying down His laws for His servants."
    ],
-   "backTranslation": "O company of believers, fight Allah's enemies, He, the Mighty and Majestic, will punish them by your hands, humble them with defeat and disgrace, give you victory over them, raise His word, and heal with their defeat your chests that were long afflicted with grief and distress by the scheming of these polytheists, and remove rage from the hearts of the believers. And whoever of these obstinate ones repents, Allah accepts the repentance of whom He wills. And Allah is Knowing of the sincerity of the repenter's repentance, Wise in His management and creation and in laying down His laws for His servants.",
+   "backTranslation": "O company of believers, fight Allah's enemies, He, the Mighty and Majestic, will punish them by your hands, humble them with defeat and disgrace, give you victory over them, raise His word, and heal with their defeat your chests that were long afflicted with grief and distress by the scheming of these polytheists, and remove rage from the hearts of the believers. And whoever of these obstinate ones repents, Allah accepts repentance, “of whom He will” [9:15, Jalandhry's translation of the meanings, here in English]. “And God knows everything” [9:15, Jalandhry's translation of the meanings, here in English], that is, the sincerity of the repenter's repentance, and He is Wise in His management and creation and in laying down His laws for His servants.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -6045,7 +6199,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:15",
+     "sura": 9,
+     "aya": 15,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جس پر چاہے گا",
+     "ar": "عَلَىٰ مَن يَشَاءُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:15",
+     "sura": 9,
+     "aya": 15,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور خدا سب کچھ جانتا",
+     "ar": "وَاللَّهُ عَلِيمٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:9:20",
@@ -12270,22 +12448,37 @@
    "ar": "قال إبراهيم محقِّرًا لشأن الأصنام: كيف تعبدون أصنامًا لا تنفع إذا عُبدت، ولا تضرُّ إذا تُركت؟ قبحًا لكم ولآلهتكم التي تعبدونها من دون الله تعالى، أفلا تعقلون فتدركون سوء ما أنتم عليه؟",
    "sentences": [
     "ابراہیم نے بتوں کی شان کو حقیر کرتے ہوئے کہا: تم ایسے بتوں کی عبادت کیسے کرتے ہو جو عبادت کیے جانے پر نفع نہیں دیتے اور چھوڑ دیے جانے پر نقصان نہیں دیتے؟",
-    "تم پر تف ہے اور تمہارے ان معبودوں پر جن کی تم اللہ تعالیٰ کے سوا عبادت کرتے ہو، تو کیا تم نہیں سمجھتے کہ تم جس حال میں ہو اس کی برائی کو جان لو؟"
+    "تم پر تف ہے اور تمہارے معبودوں پر، [جن کو تم خدا کے سوا پوجتے ہو ان پر بھی کیا تم عقل نہیں رکھتے] (سورہ انبیاء 21:67) کہ جس حال میں تم ہو اس کی برائی کو جان لو؟"
    ],
-   "text": "ابراہیم نے بتوں کی شان کو حقیر کرتے ہوئے کہا: تم ایسے بتوں کی عبادت کیسے کرتے ہو جو عبادت کیے جانے پر نفع نہیں دیتے اور چھوڑ دیے جانے پر نقصان نہیں دیتے؟ تم پر تف ہے اور تمہارے ان معبودوں پر جن کی تم اللہ تعالیٰ کے سوا عبادت کرتے ہو، تو کیا تم نہیں سمجھتے کہ تم جس حال میں ہو اس کی برائی کو جان لو؟",
+   "text": "ابراہیم نے بتوں کی شان کو حقیر کرتے ہوئے کہا: تم ایسے بتوں کی عبادت کیسے کرتے ہو جو عبادت کیے جانے پر نفع نہیں دیتے اور چھوڑ دیے جانے پر نقصان نہیں دیتے؟ تم پر تف ہے اور تمہارے معبودوں پر، [جن کو تم خدا کے سوا پوجتے ہو ان پر بھی کیا تم عقل نہیں رکھتے] (سورہ انبیاء 21:67) کہ جس حال میں تم ہو اس کی برائی کو جان لو؟",
    "backSentences": [
     "Ibrahim said, belittling the idols: how do you worship idols that do not benefit when worshipped and do not harm when left?",
-    "Shame on you and on your gods that you worship besides Allah the Exalted; do you not understand, so that you grasp the evil of what you are in?"
+    "Shame on you and on your gods, “those whom you worship besides God, on them too; do you not have sense” [21:67, Jalandhry's translation of the meanings, here in English], so that you would realize the evil of the state you are in?"
    ],
-   "backTranslation": "Ibrahim said, belittling the idols: how do you worship idols that do not benefit when worshipped and do not harm when left? Shame on you and on your gods that you worship besides Allah the Exalted; do you not understand, so that you grasp the evil of what you are in?",
+   "backTranslation": "Ibrahim said, belittling the idols: how do you worship idols that do not benefit when worshipped and do not harm when left? Shame on you and on your gods, “those whom you worship besides God, on them too; do you not have sense” [21:67, Jalandhry's translation of the meanings, here in English], so that you would realize the evil of the state you are in?",
    "glossaryTerms": [
-    "m.allah",
     "m.ibrahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "21:67",
+     "sura": 21,
+     "aya": 67,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جن کو تم خدا کے سوا پوجتے ہو ان پر بھی کیا تم عقل نہیں رکھتے",
+     "ar": "وَلِمَا تَعْبُدُونَ مِن دُونِ اللَّهِ ۖ أَفَلَا تَعْقِلُونَ",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:21:69",
@@ -12416,18 +12609,31 @@
    "id": "quran:21:77",
    "ar": "ونصرناه مِن كيد القوم الذين كذَّبوا بآياتنا الدالة على صدقه، إنهم كانوا أهل قُبْح، فأغرقناهم بالطوفان أجمعين.",
    "sentences": [
-    "اور ہم نے ان لوگوں کی چال کے مقابلے میں ان کی مدد کی جنہوں نے ان کی سچائی پر دلالت کرنے والی ہماری آیات کو جھٹلایا، وہ بُرے لوگ تھے، تو ہم نے ان سب کو طوفان سے غرق کر دیا۔"
+    "[اور جو لوگ ہماری آیتوں کی تکذیب کرتے تھے ان پر نصرت بخشی] (سورہ انبیاء 21:77) – ان کی چال کے مقابلے میں، جبکہ وہ ان کی سچائی پر دلالت کرتی تھیں –؛ وہ بُرے لوگ تھے، تو ہم نے ان سب کو طوفان سے غرق کر دیا۔"
    ],
-   "text": "اور ہم نے ان لوگوں کی چال کے مقابلے میں ان کی مدد کی جنہوں نے ان کی سچائی پر دلالت کرنے والی ہماری آیات کو جھٹلایا، وہ بُرے لوگ تھے، تو ہم نے ان سب کو طوفان سے غرق کر دیا۔",
+   "text": "[اور جو لوگ ہماری آیتوں کی تکذیب کرتے تھے ان پر نصرت بخشی] (سورہ انبیاء 21:77) – ان کی چال کے مقابلے میں، جبکہ وہ ان کی سچائی پر دلالت کرتی تھیں –؛ وہ بُرے لوگ تھے، تو ہم نے ان سب کو طوفان سے غرق کر دیا۔",
    "backSentences": [
-    "We helped him in the face of the plot of the people who denied Our verses that indicate his truthfulness; they were evil people, so We drowned them all with the flood."
+    "“And those people who denied Our signs, over them [We] granted victory” [21:77, Jalandhry's translation of the meanings, here in English] – against their plot, while those signs indicated his truthfulness –; they were evil people, so We drowned them all with the flood."
    ],
-   "backTranslation": "We helped him in the face of the plot of the people who denied Our verses that indicate his truthfulness; they were evil people, so We drowned them all with the flood.",
+   "backTranslation": "“And those people who denied Our signs, over them [We] granted victory” [21:77, Jalandhry's translation of the meanings, here in English] – against their plot, while those signs indicated his truthfulness –; they were evil people, so We drowned them all with the flood.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "21:77",
+     "sura": 21,
+     "aya": 77,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور جو لوگ ہماری آیتوں کی تکذیب کرتے تھے ان پر نصرت بخشی",
+     "ar": "وَنَصَرْنَاهُ مِنَ الْقَوْمِ الَّذِينَ كَذَّبُوا بِآيَاتِنَا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:21:78",
@@ -14186,15 +14392,15 @@
    "id": "quran:24:48",
    "ar": "وإذا دُعوا في خصوماتهم إلى ما في كتاب الله وإلى رسوله؛ ليَحكُم بينهم، إذا فريق منهم معرض لا يقبل حكم الله وحكم رسوله، مع أنه الحق الذي لا شك فيه.",
    "sentences": [
-    "اور جب انہیں ان کے جھگڑوں میں اللہ کی کتاب اور اس کے رسول کی طرف بلایا جاتا ہے؛",
-    "تاکہ وہ ان کے درمیان فیصلہ کرے، تو ان میں سے ایک گروہ منہ پھیر لیتا ہے، اللہ کے حکم اور اس کے رسول کے حکم کو قبول نہیں کرتا، حالانکہ وہ ایسا حق ہے جس میں کوئی شک نہیں۔"
+    "[اور جب ان کو خدا اور اس کے رسول کی طرف بلایا جاتا ہے] (سورہ نور 24:48)، یعنی اپنے جھگڑوں میں، اور مراد اللہ کی کتاب کا حکم ہے؛",
+    "[تاکہ (رسول خدا) ان کا قضیہ چکا دیں تو ان میں سے ایک فرقہ منہ پھیر لیتا ہے] (سورہ نور 24:48)، اللہ کے حکم اور اس کے رسول کے حکم کو قبول نہیں کرتا، حالانکہ وہ ایسا حق ہے جس میں کوئی شک نہیں۔"
    ],
-   "text": "اور جب انہیں ان کے جھگڑوں میں اللہ کی کتاب اور اس کے رسول کی طرف بلایا جاتا ہے؛ تاکہ وہ ان کے درمیان فیصلہ کرے، تو ان میں سے ایک گروہ منہ پھیر لیتا ہے، اللہ کے حکم اور اس کے رسول کے حکم کو قبول نہیں کرتا، حالانکہ وہ ایسا حق ہے جس میں کوئی شک نہیں۔",
+   "text": "[اور جب ان کو خدا اور اس کے رسول کی طرف بلایا جاتا ہے] (سورہ نور 24:48)، یعنی اپنے جھگڑوں میں، اور مراد اللہ کی کتاب کا حکم ہے؛ [تاکہ (رسول خدا) ان کا قضیہ چکا دیں تو ان میں سے ایک فرقہ منہ پھیر لیتا ہے] (سورہ نور 24:48)، اللہ کے حکم اور اس کے رسول کے حکم کو قبول نہیں کرتا، حالانکہ وہ ایسا حق ہے جس میں کوئی شک نہیں۔",
    "backSentences": [
-    "And when they are called, in their disputes, to what is in Allah's Book and to His Messenger;",
-    "that he may judge between them, a party of them turns away, not accepting the ruling of Allah and the ruling of His Messenger, although it is the truth in which there is no doubt."
+    "“And when they are called to God and His Messenger” [24:48, Jalandhry's translation of the meanings, here in English], that is, in their disputes, and what is meant is the judgement of Allah's Book;",
+    "“so that (the Messenger of God) may settle their case, then a party of them turns away” [24:48, Jalandhry's translation of the meanings, here in English], not accepting the judgement of Allah and the judgement of His Messenger, though it is the truth in which there is no doubt."
    ],
-   "backTranslation": "And when they are called, in their disputes, to what is in Allah's Book and to His Messenger; that he may judge between them, a party of them turns away, not accepting the ruling of Allah and the ruling of His Messenger, although it is the truth in which there is no doubt.",
+   "backTranslation": "“And when they are called to God and His Messenger” [24:48, Jalandhry's translation of the meanings, here in English], that is, in their disputes, and what is meant is the judgement of Allah's Book; “so that (the Messenger of God) may settle their case, then a party of them turns away” [24:48, Jalandhry's translation of the meanings, here in English], not accepting the judgement of Allah and the judgement of His Messenger, though it is the truth in which there is no doubt.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -14202,7 +14408,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:48",
+     "sura": 24,
+     "aya": 48,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور جب ان کو خدا اور اس کے رسول کی طرف بلایا جاتا ہے",
+     "ar": "وَإِذَا دُعُوا إِلَى اللَّهِ وَرَسُولِهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "24:48",
+     "sura": 24,
+     "aya": 48,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تاکہ (رسول خدا) ان کا قضیہ چکا دیں تو ان میں سے ایک فرقہ منہ پھیر لیتا ہے",
+     "ar": "لِيَحْكُمَ بَيْنَهُمْ إِذَا فَرِيقٌ مِّنْهُم مُّعْرِضُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:25:5",
@@ -14266,20 +14496,20 @@
    "ar": "واذكر - أيها الرسول - يوم يَعَضُّ الظالم لنفسه على يديه ندمًا وتحسرًا قائلا يا ليتني صاحبت رسول الله محمدًا صلى الله عليه وسلم واتبعته في اتخاذ الإسلام طريقًا إلى الجنة، ويتحسَّر قائلا يا ليتني لم أتخذ الكافر فلانًا صديقًا أتبعه وأوده. لقد أضلَّني هذا الصديق عن القرآن بعد إذ جاءني. وكان الشيطان الرجيم خذولا للإنسان دائمًا. وفي هذه الآيات التحذير من مصاحبة قرين السوء؛ فإنه قد يكون سببًا لإدخال قرينه النار.",
    "sentences": [
     "اے رسول، اس دن کو یاد کیجیے جب اپنے آپ پر ظلم کرنے والا ندامت اور حسرت سے اپنے ہاتھوں کو کاٹے گا اور کہے گا: کاش میں نے اللہ کے رسول محمد ﷺ کا ساتھ اختیار کیا ہوتا اور اسلام کو جنت کا راستہ بنانے میں ان کی پیروی کی ہوتی، اور حسرت سے کہے گا: کاش میں نے فلاں کافر کو دوست نہ بنایا ہوتا کہ میں اس کی پیروی کرتا اور اس سے محبت رکھتا۔",
-    "اس دوست نے مجھے قرآن سے گمراہ کر دیا، اس کے بعد کہ وہ میرے پاس آ چکا تھا۔",
-    "اور شیطان مردود انسان کو ہمیشہ بے یار و مددگار چھوڑ دینے والا ہے۔",
+    "[اس نے مجھ کو (کتاب) نصیحت کے میرے پاس آنے کے بعد بہکا دیا] (سورہ فرقان 25:29)، یعنی اس دوست نے، اور مراد قرآن ہے۔",
+    "[اور شیطان] (سورہ فرقان 25:29) – مردود – [انسان کو وقت پر دغا دینے والا ہے] (سورہ فرقان 25:29)، اور ہمیشہ ایسا ہی کرتا ہے۔",
     "ان آیات میں برے ساتھی کی صحبت سے خبردار کیا گیا ہے؛",
     "کیونکہ وہ اپنے ساتھی کے آگ میں داخل ہونے کا سبب بن سکتا ہے۔"
    ],
-   "text": "اے رسول، اس دن کو یاد کیجیے جب اپنے آپ پر ظلم کرنے والا ندامت اور حسرت سے اپنے ہاتھوں کو کاٹے گا اور کہے گا: کاش میں نے اللہ کے رسول محمد ﷺ کا ساتھ اختیار کیا ہوتا اور اسلام کو جنت کا راستہ بنانے میں ان کی پیروی کی ہوتی، اور حسرت سے کہے گا: کاش میں نے فلاں کافر کو دوست نہ بنایا ہوتا کہ میں اس کی پیروی کرتا اور اس سے محبت رکھتا۔ اس دوست نے مجھے قرآن سے گمراہ کر دیا، اس کے بعد کہ وہ میرے پاس آ چکا تھا۔ اور شیطان مردود انسان کو ہمیشہ بے یار و مددگار چھوڑ دینے والا ہے۔ ان آیات میں برے ساتھی کی صحبت سے خبردار کیا گیا ہے؛ کیونکہ وہ اپنے ساتھی کے آگ میں داخل ہونے کا سبب بن سکتا ہے۔",
+   "text": "اے رسول، اس دن کو یاد کیجیے جب اپنے آپ پر ظلم کرنے والا ندامت اور حسرت سے اپنے ہاتھوں کو کاٹے گا اور کہے گا: کاش میں نے اللہ کے رسول محمد ﷺ کا ساتھ اختیار کیا ہوتا اور اسلام کو جنت کا راستہ بنانے میں ان کی پیروی کی ہوتی، اور حسرت سے کہے گا: کاش میں نے فلاں کافر کو دوست نہ بنایا ہوتا کہ میں اس کی پیروی کرتا اور اس سے محبت رکھتا۔ [اس نے مجھ کو (کتاب) نصیحت کے میرے پاس آنے کے بعد بہکا دیا] (سورہ فرقان 25:29)، یعنی اس دوست نے، اور مراد قرآن ہے۔ [اور شیطان] (سورہ فرقان 25:29) – مردود – [انسان کو وقت پر دغا دینے والا ہے] (سورہ فرقان 25:29)، اور ہمیشہ ایسا ہی کرتا ہے۔ ان آیات میں برے ساتھی کی صحبت سے خبردار کیا گیا ہے؛ کیونکہ وہ اپنے ساتھی کے آگ میں داخل ہونے کا سبب بن سکتا ہے۔",
    "backSentences": [
     "O Messenger, remember the day when the one who wronged himself will bite his hands in regret and anguish and say: if only I had accompanied the Messenger of Allah Muhammad ﷺ and followed him in taking Islam as the way to Paradise; and he will say in anguish: if only I had not taken so-and-so the disbeliever as a friend whom I followed and loved.",
-    "This friend led me astray from the Quran after it had come to me.",
-    "And the accursed Satan is always one who abandons the human being.",
+    "“He led me astray from the (Book of) admonition after it had come to me” [25:29, Jalandhry's translation of the meanings, here in English], that is, this friend did, and what is meant is the Qur'an.",
+    "“And Satan” [25:29, Jalandhry's translation of the meanings, here in English] – the accursed – “is a betrayer of man at the moment of need” [25:29, Jalandhry's translation of the meanings, here in English], and he always does so.",
     "In these verses is a warning against keeping company with an evil companion;",
     "for he may be a cause of his companion's entering the Fire."
    ],
-   "backTranslation": "O Messenger, remember the day when the one who wronged himself will bite his hands in regret and anguish and say: if only I had accompanied the Messenger of Allah Muhammad ﷺ and followed him in taking Islam as the way to Paradise; and he will say in anguish: if only I had not taken so-and-so the disbeliever as a friend whom I followed and loved. This friend led me astray from the Quran after it had come to me. And the accursed Satan is always one who abandons the human being. In these verses is a warning against keeping company with an evil companion; for he may be a cause of his companion's entering the Fire.",
+   "backTranslation": "O Messenger, remember the day when the one who wronged himself will bite his hands in regret and anguish and say: if only I had accompanied the Messenger of Allah Muhammad ﷺ and followed him in taking Islam as the way to Paradise; and he will say in anguish: if only I had not taken so-and-so the disbeliever as a friend whom I followed and loved. “He led me astray from the (Book of) admonition after it had come to me” [25:29, Jalandhry's translation of the meanings, here in English], that is, this friend did, and what is meant is the Qur'an. “And Satan” [25:29, Jalandhry's translation of the meanings, here in English] – the accursed – “is a betrayer of man at the moment of need” [25:29, Jalandhry's translation of the meanings, here in English], and he always does so. In these verses is a warning against keeping company with an evil companion; for he may be a cause of his companion's entering the Fire.",
    "glossaryTerms": [
     "m.islam",
     "m.jannah",
@@ -14292,27 +14522,62 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "25:29",
+     "sura": 25,
+     "aya": 29,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اس نے مجھ کو (کتاب) نصیحت کے میرے پاس آنے کے بعد بہکا دیا",
+     "ar": "لَّقَدْ أَضَلَّنِي عَنِ الذِّكْرِ بَعْدَ إِذْ جَاءَنِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "25:29",
+     "sura": 25,
+     "aya": 29,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور شیطان",
+     "ar": "وَكَانَ الشَّيْطَانُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "25:29",
+     "sura": 25,
+     "aya": 29,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "انسان کو وقت پر دغا دینے والا ہے",
+     "ar": "لِلْإِنسَانِ خَذُولًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:25:29",
    "ar": "واذكر - أيها الرسول - يوم يَعَضُّ الظالم لنفسه على يديه ندمًا وتحسرًا قائلا يا ليتني صاحبت رسول الله محمدًا صلى الله عليه وسلم واتبعته في اتخاذ الإسلام طريقًا إلى الجنة، ويتحسَّر قائلا يا ليتني لم أتخذ الكافر فلانًا صديقًا أتبعه وأوده. لقد أضلَّني هذا الصديق عن القرآن بعد إذ جاءني. وكان الشيطان الرجيم خذولا للإنسان دائمًا. وفي هذه الآيات التحذير من مصاحبة قرين السوء؛ فإنه قد يكون سببًا لإدخال قرينه النار.",
    "sentences": [
     "اے رسول، اس دن کو یاد کیجیے جب اپنے آپ پر ظلم کرنے والا ندامت اور حسرت سے اپنے ہاتھوں کو کاٹے گا اور کہے گا: کاش میں نے اللہ کے رسول محمد ﷺ کا ساتھ اختیار کیا ہوتا اور اسلام کو جنت کا راستہ بنانے میں ان کی پیروی کی ہوتی، اور حسرت سے کہے گا: کاش میں نے فلاں کافر کو دوست نہ بنایا ہوتا کہ میں اس کی پیروی کرتا اور اس سے محبت رکھتا۔",
-    "اس دوست نے مجھے قرآن سے گمراہ کر دیا، اس کے بعد کہ وہ میرے پاس آ چکا تھا۔",
-    "اور شیطان مردود انسان کو ہمیشہ بے یار و مددگار چھوڑ دینے والا ہے۔",
+    "[اس نے مجھ کو (کتاب) نصیحت کے میرے پاس آنے کے بعد بہکا دیا] (سورہ فرقان 25:29)، یعنی اس دوست نے، اور مراد قرآن ہے۔",
+    "[اور شیطان] (سورہ فرقان 25:29) – مردود – [انسان کو وقت پر دغا دینے والا ہے] (سورہ فرقان 25:29)، اور ہمیشہ ایسا ہی کرتا ہے۔",
     "ان آیات میں برے ساتھی کی صحبت سے خبردار کیا گیا ہے؛",
     "کیونکہ وہ اپنے ساتھی کے آگ میں داخل ہونے کا سبب بن سکتا ہے۔"
    ],
-   "text": "اے رسول، اس دن کو یاد کیجیے جب اپنے آپ پر ظلم کرنے والا ندامت اور حسرت سے اپنے ہاتھوں کو کاٹے گا اور کہے گا: کاش میں نے اللہ کے رسول محمد ﷺ کا ساتھ اختیار کیا ہوتا اور اسلام کو جنت کا راستہ بنانے میں ان کی پیروی کی ہوتی، اور حسرت سے کہے گا: کاش میں نے فلاں کافر کو دوست نہ بنایا ہوتا کہ میں اس کی پیروی کرتا اور اس سے محبت رکھتا۔ اس دوست نے مجھے قرآن سے گمراہ کر دیا، اس کے بعد کہ وہ میرے پاس آ چکا تھا۔ اور شیطان مردود انسان کو ہمیشہ بے یار و مددگار چھوڑ دینے والا ہے۔ ان آیات میں برے ساتھی کی صحبت سے خبردار کیا گیا ہے؛ کیونکہ وہ اپنے ساتھی کے آگ میں داخل ہونے کا سبب بن سکتا ہے۔",
+   "text": "اے رسول، اس دن کو یاد کیجیے جب اپنے آپ پر ظلم کرنے والا ندامت اور حسرت سے اپنے ہاتھوں کو کاٹے گا اور کہے گا: کاش میں نے اللہ کے رسول محمد ﷺ کا ساتھ اختیار کیا ہوتا اور اسلام کو جنت کا راستہ بنانے میں ان کی پیروی کی ہوتی، اور حسرت سے کہے گا: کاش میں نے فلاں کافر کو دوست نہ بنایا ہوتا کہ میں اس کی پیروی کرتا اور اس سے محبت رکھتا۔ [اس نے مجھ کو (کتاب) نصیحت کے میرے پاس آنے کے بعد بہکا دیا] (سورہ فرقان 25:29)، یعنی اس دوست نے، اور مراد قرآن ہے۔ [اور شیطان] (سورہ فرقان 25:29) – مردود – [انسان کو وقت پر دغا دینے والا ہے] (سورہ فرقان 25:29)، اور ہمیشہ ایسا ہی کرتا ہے۔ ان آیات میں برے ساتھی کی صحبت سے خبردار کیا گیا ہے؛ کیونکہ وہ اپنے ساتھی کے آگ میں داخل ہونے کا سبب بن سکتا ہے۔",
    "backSentences": [
     "O Messenger, remember the day when the one who wronged himself will bite his hands in regret and anguish and say: if only I had accompanied the Messenger of Allah Muhammad ﷺ and followed him in taking Islam as the way to Paradise; and he will say in anguish: if only I had not taken so-and-so the disbeliever as a friend whom I followed and loved.",
-    "This friend led me astray from the Quran after it had come to me.",
-    "And the accursed Satan is always one who abandons the human being.",
+    "“He led me astray from the (Book of) admonition after it had come to me” [25:29, Jalandhry's translation of the meanings, here in English], that is, this friend did, and what is meant is the Qur'an.",
+    "“And Satan” [25:29, Jalandhry's translation of the meanings, here in English] – the accursed – “is a betrayer of man at the moment of need” [25:29, Jalandhry's translation of the meanings, here in English], and he always does so.",
     "In these verses is a warning against keeping company with an evil companion;",
     "for he may be a cause of his companion's entering the Fire."
    ],
-   "backTranslation": "O Messenger, remember the day when the one who wronged himself will bite his hands in regret and anguish and say: if only I had accompanied the Messenger of Allah Muhammad ﷺ and followed him in taking Islam as the way to Paradise; and he will say in anguish: if only I had not taken so-and-so the disbeliever as a friend whom I followed and loved. This friend led me astray from the Quran after it had come to me. And the accursed Satan is always one who abandons the human being. In these verses is a warning against keeping company with an evil companion; for he may be a cause of his companion's entering the Fire.",
+   "backTranslation": "O Messenger, remember the day when the one who wronged himself will bite his hands in regret and anguish and say: if only I had accompanied the Messenger of Allah Muhammad ﷺ and followed him in taking Islam as the way to Paradise; and he will say in anguish: if only I had not taken so-and-so the disbeliever as a friend whom I followed and loved. “He led me astray from the (Book of) admonition after it had come to me” [25:29, Jalandhry's translation of the meanings, here in English], that is, this friend did, and what is meant is the Qur'an. “And Satan” [25:29, Jalandhry's translation of the meanings, here in English] – the accursed – “is a betrayer of man at the moment of need” [25:29, Jalandhry's translation of the meanings, here in English], and he always does so. In these verses is a warning against keeping company with an evil companion; for he may be a cause of his companion's entering the Fire.",
    "glossaryTerms": [
     "m.islam",
     "m.jannah",
@@ -14325,7 +14590,42 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "25:29",
+     "sura": 25,
+     "aya": 29,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اس نے مجھ کو (کتاب) نصیحت کے میرے پاس آنے کے بعد بہکا دیا",
+     "ar": "لَّقَدْ أَضَلَّنِي عَنِ الذِّكْرِ بَعْدَ إِذْ جَاءَنِي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "25:29",
+     "sura": 25,
+     "aya": 29,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور شیطان",
+     "ar": "وَكَانَ الشَّيْطَانُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "25:29",
+     "sura": 25,
+     "aya": 29,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "انسان کو وقت پر دغا دینے والا ہے",
+     "ar": "لِلْإِنسَانِ خَذُولًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:25:34",
@@ -18351,14 +18651,14 @@
    "ar": "إن الله طرد الكافرين من رحمته في الدنيا والآخرة، وأعدَّ لهم في الآخرة نارًا موقدة شديدة الحرارة، ماكثين فيها أبدًا، لا يجدون وليًّا يتولاهم ويدافع عنهم، ولا نصيرًا ينصرهم، فيخرجهم من النار. يوم تُقَلَّب وجوه الكافرين في النار يقولون نادمين متحيِّرين: يا ليتنا أطعنا الله وأطعنا رسوله في الدنيا، فكنا من أهل الجنة.",
    "sentences": [
     "بے شک اللہ نے کافروں کو دنیا اور آخرت میں اپنی رحمت سے دور کر دیا، اور ان کے لیے آخرت میں بھڑکتی ہوئی سخت گرم آگ تیار کی ہے، وہ اس میں ہمیشہ رہیں گے، نہ انہیں کوئی دوست ملے گا جو انہیں سنبھالے اور ان کی طرف سے دفاع کرے، اور نہ کوئی مددگار جو ان کی مدد کرے اور انہیں آگ سے نکال لے۔",
-    "جس دن کافروں کے چہرے آگ میں الٹے پلٹے جائیں گے وہ شرمندہ اور حیران ہو کر کہیں گے: کاش ہم دنیا میں اللہ کی اطاعت کرتے اور اس کے رسول کی اطاعت کرتے، تو ہم جنت والوں میں سے ہوتے۔"
+    "[جس دن ان کے منہ آگ میں الٹائے جائیں گے کہیں] (سورہ احزاب 33:66) – یعنی کافر، شرمندہ اور حیران ہو کر –: [اے کاش ہم خدا کی فرمانبرداری کرتے اور رسول (خدا) کا حکم مانتے] (سورہ احزاب 33:66)، دنیا میں، تو ہم جنت والوں میں سے ہوتے۔"
    ],
-   "text": "بے شک اللہ نے کافروں کو دنیا اور آخرت میں اپنی رحمت سے دور کر دیا، اور ان کے لیے آخرت میں بھڑکتی ہوئی سخت گرم آگ تیار کی ہے، وہ اس میں ہمیشہ رہیں گے، نہ انہیں کوئی دوست ملے گا جو انہیں سنبھالے اور ان کی طرف سے دفاع کرے، اور نہ کوئی مددگار جو ان کی مدد کرے اور انہیں آگ سے نکال لے۔ جس دن کافروں کے چہرے آگ میں الٹے پلٹے جائیں گے وہ شرمندہ اور حیران ہو کر کہیں گے: کاش ہم دنیا میں اللہ کی اطاعت کرتے اور اس کے رسول کی اطاعت کرتے، تو ہم جنت والوں میں سے ہوتے۔",
+   "text": "بے شک اللہ نے کافروں کو دنیا اور آخرت میں اپنی رحمت سے دور کر دیا، اور ان کے لیے آخرت میں بھڑکتی ہوئی سخت گرم آگ تیار کی ہے، وہ اس میں ہمیشہ رہیں گے، نہ انہیں کوئی دوست ملے گا جو انہیں سنبھالے اور ان کی طرف سے دفاع کرے، اور نہ کوئی مددگار جو ان کی مدد کرے اور انہیں آگ سے نکال لے۔ [جس دن ان کے منہ آگ میں الٹائے جائیں گے کہیں] (سورہ احزاب 33:66) – یعنی کافر، شرمندہ اور حیران ہو کر –: [اے کاش ہم خدا کی فرمانبرداری کرتے اور رسول (خدا) کا حکم مانتے] (سورہ احزاب 33:66)، دنیا میں، تو ہم جنت والوں میں سے ہوتے۔",
    "backSentences": [
     "Indeed Allah has driven the disbelievers away from His mercy in the world and the Hereafter, and prepared for them in the Hereafter a blazing, intensely hot fire, abiding in it forever; they will find no ally to take charge of them and defend them, and no helper to help them and bring them out of the Fire.",
-    "On the day the faces of the disbelievers are turned about in the Fire, they will say, ashamed and bewildered: if only we had obeyed Allah and obeyed His Messenger in the world, we would have been among the people of Paradise."
+    "“On the day their faces are turned over in the Fire, they will say” [33:66, Jalandhry's translation of the meanings, here in English] – that is, the disbelievers, remorseful and bewildered –: “O would that we had obeyed God and obeyed the Messenger (of God)” [33:66, Jalandhry's translation of the meanings, here in English], in the world, then we would have been among the people of Paradise."
    ],
-   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in the world and the Hereafter, and prepared for them in the Hereafter a blazing, intensely hot fire, abiding in it forever; they will find no ally to take charge of them and defend them, and no helper to help them and bring them out of the Fire. On the day the faces of the disbelievers are turned about in the Fire, they will say, ashamed and bewildered: if only we had obeyed Allah and obeyed His Messenger in the world, we would have been among the people of Paradise.",
+   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in the world and the Hereafter, and prepared for them in the Hereafter a blazing, intensely hot fire, abiding in it forever; they will find no ally to take charge of them and defend them, and no helper to help them and bring them out of the Fire. “On the day their faces are turned over in the Fire, they will say” [33:66, Jalandhry's translation of the meanings, here in English] – that is, the disbelievers, remorseful and bewildered –: “O would that we had obeyed God and obeyed the Messenger (of God)” [33:66, Jalandhry's translation of the meanings, here in English], in the world, then we would have been among the people of Paradise.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -18371,21 +18671,45 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "33:66",
+     "sura": 33,
+     "aya": 66,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جس دن ان کے منہ آگ میں الٹائے جائیں گے کہیں",
+     "ar": "يَوْمَ تُقَلَّبُ وُجُوهُهُمْ فِي النَّارِ يَقُولُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "33:66",
+     "sura": 33,
+     "aya": 66,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اے کاش ہم خدا کی فرمانبرداری کرتے اور رسول (خدا) کا حکم مانتے",
+     "ar": "يَا لَيْتَنَا أَطَعْنَا اللَّهَ وَأَطَعْنَا الرَّسُولَا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:33:65",
    "ar": "إن الله طرد الكافرين من رحمته في الدنيا والآخرة، وأعدَّ لهم في الآخرة نارًا موقدة شديدة الحرارة، ماكثين فيها أبدًا، لا يجدون وليًّا يتولاهم ويدافع عنهم، ولا نصيرًا ينصرهم، فيخرجهم من النار. يوم تُقَلَّب وجوه الكافرين في النار يقولون نادمين متحيِّرين: يا ليتنا أطعنا الله وأطعنا رسوله في الدنيا، فكنا من أهل الجنة.",
    "sentences": [
     "بے شک اللہ نے کافروں کو دنیا اور آخرت میں اپنی رحمت سے دور کر دیا، اور ان کے لیے آخرت میں بھڑکتی ہوئی سخت گرم آگ تیار کی ہے، وہ اس میں ہمیشہ رہیں گے، نہ انہیں کوئی دوست ملے گا جو انہیں سنبھالے اور ان کی طرف سے دفاع کرے، اور نہ کوئی مددگار جو ان کی مدد کرے اور انہیں آگ سے نکال لے۔",
-    "جس دن کافروں کے چہرے آگ میں الٹے پلٹے جائیں گے وہ شرمندہ اور حیران ہو کر کہیں گے: کاش ہم دنیا میں اللہ کی اطاعت کرتے اور اس کے رسول کی اطاعت کرتے، تو ہم جنت والوں میں سے ہوتے۔"
+    "[جس دن ان کے منہ آگ میں الٹائے جائیں گے کہیں] (سورہ احزاب 33:66) – یعنی کافر، شرمندہ اور حیران ہو کر –: [اے کاش ہم خدا کی فرمانبرداری کرتے اور رسول (خدا) کا حکم مانتے] (سورہ احزاب 33:66)، دنیا میں، تو ہم جنت والوں میں سے ہوتے۔"
    ],
-   "text": "بے شک اللہ نے کافروں کو دنیا اور آخرت میں اپنی رحمت سے دور کر دیا، اور ان کے لیے آخرت میں بھڑکتی ہوئی سخت گرم آگ تیار کی ہے، وہ اس میں ہمیشہ رہیں گے، نہ انہیں کوئی دوست ملے گا جو انہیں سنبھالے اور ان کی طرف سے دفاع کرے، اور نہ کوئی مددگار جو ان کی مدد کرے اور انہیں آگ سے نکال لے۔ جس دن کافروں کے چہرے آگ میں الٹے پلٹے جائیں گے وہ شرمندہ اور حیران ہو کر کہیں گے: کاش ہم دنیا میں اللہ کی اطاعت کرتے اور اس کے رسول کی اطاعت کرتے، تو ہم جنت والوں میں سے ہوتے۔",
+   "text": "بے شک اللہ نے کافروں کو دنیا اور آخرت میں اپنی رحمت سے دور کر دیا، اور ان کے لیے آخرت میں بھڑکتی ہوئی سخت گرم آگ تیار کی ہے، وہ اس میں ہمیشہ رہیں گے، نہ انہیں کوئی دوست ملے گا جو انہیں سنبھالے اور ان کی طرف سے دفاع کرے، اور نہ کوئی مددگار جو ان کی مدد کرے اور انہیں آگ سے نکال لے۔ [جس دن ان کے منہ آگ میں الٹائے جائیں گے کہیں] (سورہ احزاب 33:66) – یعنی کافر، شرمندہ اور حیران ہو کر –: [اے کاش ہم خدا کی فرمانبرداری کرتے اور رسول (خدا) کا حکم مانتے] (سورہ احزاب 33:66)، دنیا میں، تو ہم جنت والوں میں سے ہوتے۔",
    "backSentences": [
     "Indeed Allah has driven the disbelievers away from His mercy in the world and the Hereafter, and prepared for them in the Hereafter a blazing, intensely hot fire, abiding in it forever; they will find no ally to take charge of them and defend them, and no helper to help them and bring them out of the Fire.",
-    "On the day the faces of the disbelievers are turned about in the Fire, they will say, ashamed and bewildered: if only we had obeyed Allah and obeyed His Messenger in the world, we would have been among the people of Paradise."
+    "“On the day their faces are turned over in the Fire, they will say” [33:66, Jalandhry's translation of the meanings, here in English] – that is, the disbelievers, remorseful and bewildered –: “O would that we had obeyed God and obeyed the Messenger (of God)” [33:66, Jalandhry's translation of the meanings, here in English], in the world, then we would have been among the people of Paradise."
    ],
-   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in the world and the Hereafter, and prepared for them in the Hereafter a blazing, intensely hot fire, abiding in it forever; they will find no ally to take charge of them and defend them, and no helper to help them and bring them out of the Fire. On the day the faces of the disbelievers are turned about in the Fire, they will say, ashamed and bewildered: if only we had obeyed Allah and obeyed His Messenger in the world, we would have been among the people of Paradise.",
+   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in the world and the Hereafter, and prepared for them in the Hereafter a blazing, intensely hot fire, abiding in it forever; they will find no ally to take charge of them and defend them, and no helper to help them and bring them out of the Fire. “On the day their faces are turned over in the Fire, they will say” [33:66, Jalandhry's translation of the meanings, here in English] – that is, the disbelievers, remorseful and bewildered –: “O would that we had obeyed God and obeyed the Messenger (of God)” [33:66, Jalandhry's translation of the meanings, here in English], in the world, then we would have been among the people of Paradise.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -18398,21 +18722,45 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "33:66",
+     "sura": 33,
+     "aya": 66,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جس دن ان کے منہ آگ میں الٹائے جائیں گے کہیں",
+     "ar": "يَوْمَ تُقَلَّبُ وُجُوهُهُمْ فِي النَّارِ يَقُولُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "33:66",
+     "sura": 33,
+     "aya": 66,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اے کاش ہم خدا کی فرمانبرداری کرتے اور رسول (خدا) کا حکم مانتے",
+     "ar": "يَا لَيْتَنَا أَطَعْنَا اللَّهَ وَأَطَعْنَا الرَّسُولَا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:33:66",
    "ar": "إن الله طرد الكافرين من رحمته في الدنيا والآخرة، وأعدَّ لهم في الآخرة نارًا موقدة شديدة الحرارة، ماكثين فيها أبدًا، لا يجدون وليًّا يتولاهم ويدافع عنهم، ولا نصيرًا ينصرهم، فيخرجهم من النار. يوم تُقَلَّب وجوه الكافرين في النار يقولون نادمين متحيِّرين: يا ليتنا أطعنا الله وأطعنا رسوله في الدنيا، فكنا من أهل الجنة.",
    "sentences": [
     "بے شک اللہ نے کافروں کو دنیا اور آخرت میں اپنی رحمت سے دور کر دیا، اور ان کے لیے آخرت میں بھڑکتی ہوئی سخت گرم آگ تیار کی ہے، وہ اس میں ہمیشہ رہیں گے، نہ انہیں کوئی دوست ملے گا جو انہیں سنبھالے اور ان کی طرف سے دفاع کرے، اور نہ کوئی مددگار جو ان کی مدد کرے اور انہیں آگ سے نکال لے۔",
-    "جس دن کافروں کے چہرے آگ میں الٹے پلٹے جائیں گے وہ شرمندہ اور حیران ہو کر کہیں گے: کاش ہم دنیا میں اللہ کی اطاعت کرتے اور اس کے رسول کی اطاعت کرتے، تو ہم جنت والوں میں سے ہوتے۔"
+    "[جس دن ان کے منہ آگ میں الٹائے جائیں گے کہیں] (سورہ احزاب 33:66) – یعنی کافر، شرمندہ اور حیران ہو کر –: [اے کاش ہم خدا کی فرمانبرداری کرتے اور رسول (خدا) کا حکم مانتے] (سورہ احزاب 33:66)، دنیا میں، تو ہم جنت والوں میں سے ہوتے۔"
    ],
-   "text": "بے شک اللہ نے کافروں کو دنیا اور آخرت میں اپنی رحمت سے دور کر دیا، اور ان کے لیے آخرت میں بھڑکتی ہوئی سخت گرم آگ تیار کی ہے، وہ اس میں ہمیشہ رہیں گے، نہ انہیں کوئی دوست ملے گا جو انہیں سنبھالے اور ان کی طرف سے دفاع کرے، اور نہ کوئی مددگار جو ان کی مدد کرے اور انہیں آگ سے نکال لے۔ جس دن کافروں کے چہرے آگ میں الٹے پلٹے جائیں گے وہ شرمندہ اور حیران ہو کر کہیں گے: کاش ہم دنیا میں اللہ کی اطاعت کرتے اور اس کے رسول کی اطاعت کرتے، تو ہم جنت والوں میں سے ہوتے۔",
+   "text": "بے شک اللہ نے کافروں کو دنیا اور آخرت میں اپنی رحمت سے دور کر دیا، اور ان کے لیے آخرت میں بھڑکتی ہوئی سخت گرم آگ تیار کی ہے، وہ اس میں ہمیشہ رہیں گے، نہ انہیں کوئی دوست ملے گا جو انہیں سنبھالے اور ان کی طرف سے دفاع کرے، اور نہ کوئی مددگار جو ان کی مدد کرے اور انہیں آگ سے نکال لے۔ [جس دن ان کے منہ آگ میں الٹائے جائیں گے کہیں] (سورہ احزاب 33:66) – یعنی کافر، شرمندہ اور حیران ہو کر –: [اے کاش ہم خدا کی فرمانبرداری کرتے اور رسول (خدا) کا حکم مانتے] (سورہ احزاب 33:66)، دنیا میں، تو ہم جنت والوں میں سے ہوتے۔",
    "backSentences": [
     "Indeed Allah has driven the disbelievers away from His mercy in the world and the Hereafter, and prepared for them in the Hereafter a blazing, intensely hot fire, abiding in it forever; they will find no ally to take charge of them and defend them, and no helper to help them and bring them out of the Fire.",
-    "On the day the faces of the disbelievers are turned about in the Fire, they will say, ashamed and bewildered: if only we had obeyed Allah and obeyed His Messenger in the world, we would have been among the people of Paradise."
+    "“On the day their faces are turned over in the Fire, they will say” [33:66, Jalandhry's translation of the meanings, here in English] – that is, the disbelievers, remorseful and bewildered –: “O would that we had obeyed God and obeyed the Messenger (of God)” [33:66, Jalandhry's translation of the meanings, here in English], in the world, then we would have been among the people of Paradise."
    ],
-   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in the world and the Hereafter, and prepared for them in the Hereafter a blazing, intensely hot fire, abiding in it forever; they will find no ally to take charge of them and defend them, and no helper to help them and bring them out of the Fire. On the day the faces of the disbelievers are turned about in the Fire, they will say, ashamed and bewildered: if only we had obeyed Allah and obeyed His Messenger in the world, we would have been among the people of Paradise.",
+   "backTranslation": "Indeed Allah has driven the disbelievers away from His mercy in the world and the Hereafter, and prepared for them in the Hereafter a blazing, intensely hot fire, abiding in it forever; they will find no ally to take charge of them and defend them, and no helper to help them and bring them out of the Fire. “On the day their faces are turned over in the Fire, they will say” [33:66, Jalandhry's translation of the meanings, here in English] – that is, the disbelievers, remorseful and bewildered –: “O would that we had obeyed God and obeyed the Messenger (of God)” [33:66, Jalandhry's translation of the meanings, here in English], in the world, then we would have been among the people of Paradise.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -18425,7 +18773,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "33:66",
+     "sura": 33,
+     "aya": 66,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جس دن ان کے منہ آگ میں الٹائے جائیں گے کہیں",
+     "ar": "يَوْمَ تُقَلَّبُ وُجُوهُهُمْ فِي النَّارِ يَقُولُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "33:66",
+     "sura": 33,
+     "aya": 66,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اے کاش ہم خدا کی فرمانبرداری کرتے اور رسول (خدا) کا حکم مانتے",
+     "ar": "يَا لَيْتَنَا أَطَعْنَا اللَّهَ وَأَطَعْنَا الرَّسُولَا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:33:68",
@@ -18461,15 +18833,15 @@
    "id": "quran:34:17",
    "ar": "فأعرضوا عن أمر الله وشكره وكذبوا الرسل، فأرسلنا عليهم السيل الجارف الشديد الذي خرَّب السد وأغرق البساتين، وبدَّلناهم بجنتيهم المثمرتين جنتين ذواتَيْ أكل خمط، وهو الثمر المر الكريه الطعم، وأثْل وهو شجر شبيه بالطَّرْفاء لا ثمر له، وقليل من شجر النَّبْق كثير الشوك. ذلك التبديل من خير إلى شر بسبب كفرهم، وعدم شكرهم نِعَمَ الله، وما نعاقب بهذا العقاب الشديد إلا الجَحود المبالغ في الكفر، يجازى بفعله مثلا بمثل.",
    "sentences": [
-    "پس انہوں نے اللہ کے حکم اور اس کے شکر سے منہ موڑا اور رسولوں کو جھٹلایا، تو ہم نے ان پر بہا لے جانے والا سخت سیلاب بھیجا جس نے بند کو ویران کر دیا اور باغات کو غرق کر دیا، اور ہم نے ان کے دو پھل دار باغوں کو دو ایسے باغوں سے بدل دیا جن کے پھل کڑوے اور بدمزہ تھے، یعنی کڑوا اور ناپسندیدہ ذائقے والا پھل، اور اثل، جو جھاؤ سے ملتا جلتا ایسا درخت ہے جس کا کوئی پھل نہیں، اور بیری کے درخت میں سے تھوڑا سا جس میں بہت کانٹے ہوتے ہیں۔",
+    "پس انہوں نے اللہ کے حکم اور اس کے شکر سے منہ موڑا اور رسولوں کو جھٹلایا، تو ہم نے ان پر بہا لے جانے والا سخت سیلاب بھیجا جس نے بند کو ویران کر دیا اور باغات کو غرق کر دیا، [اور انہیں ان کے باغوں کے بدلے] (سورہ سبا 34:16) – جو پھل دار تھے – [دو ایسے باغ دیئے جن کے میوے بدمزہ تھے] (سورہ سبا 34:16)، یعنی کڑوا اور ناپسندیدہ ذائقے والا پھل، اور اثل، جو جھاؤ سے ملتا جلتا ایسا درخت ہے جس کا کوئی پھل نہیں، اور بیری کے درخت میں سے تھوڑا سا جس میں بہت کانٹے ہوتے ہیں۔",
     "یہ بھلائی سے برائی میں بدل جانا ان کے کفر اور اللہ کی نعمتوں کا شکر نہ کرنے کی وجہ سے تھا، اور ہم اس سخت سزا سے صرف بہت انکار کرنے والے اور کفر میں حد سے بڑھنے والے کو سزا دیتے ہیں، اسے اس کے عمل کا بدلہ برابر برابر دیا جاتا ہے۔"
    ],
-   "text": "پس انہوں نے اللہ کے حکم اور اس کے شکر سے منہ موڑا اور رسولوں کو جھٹلایا، تو ہم نے ان پر بہا لے جانے والا سخت سیلاب بھیجا جس نے بند کو ویران کر دیا اور باغات کو غرق کر دیا، اور ہم نے ان کے دو پھل دار باغوں کو دو ایسے باغوں سے بدل دیا جن کے پھل کڑوے اور بدمزہ تھے، یعنی کڑوا اور ناپسندیدہ ذائقے والا پھل، اور اثل، جو جھاؤ سے ملتا جلتا ایسا درخت ہے جس کا کوئی پھل نہیں، اور بیری کے درخت میں سے تھوڑا سا جس میں بہت کانٹے ہوتے ہیں۔ یہ بھلائی سے برائی میں بدل جانا ان کے کفر اور اللہ کی نعمتوں کا شکر نہ کرنے کی وجہ سے تھا، اور ہم اس سخت سزا سے صرف بہت انکار کرنے والے اور کفر میں حد سے بڑھنے والے کو سزا دیتے ہیں، اسے اس کے عمل کا بدلہ برابر برابر دیا جاتا ہے۔",
+   "text": "پس انہوں نے اللہ کے حکم اور اس کے شکر سے منہ موڑا اور رسولوں کو جھٹلایا، تو ہم نے ان پر بہا لے جانے والا سخت سیلاب بھیجا جس نے بند کو ویران کر دیا اور باغات کو غرق کر دیا، [اور انہیں ان کے باغوں کے بدلے] (سورہ سبا 34:16) – جو پھل دار تھے – [دو ایسے باغ دیئے جن کے میوے بدمزہ تھے] (سورہ سبا 34:16)، یعنی کڑوا اور ناپسندیدہ ذائقے والا پھل، اور اثل، جو جھاؤ سے ملتا جلتا ایسا درخت ہے جس کا کوئی پھل نہیں، اور بیری کے درخت میں سے تھوڑا سا جس میں بہت کانٹے ہوتے ہیں۔ یہ بھلائی سے برائی میں بدل جانا ان کے کفر اور اللہ کی نعمتوں کا شکر نہ کرنے کی وجہ سے تھا، اور ہم اس سخت سزا سے صرف بہت انکار کرنے والے اور کفر میں حد سے بڑھنے والے کو سزا دیتے ہیں، اسے اس کے عمل کا بدلہ برابر برابر دیا جاتا ہے۔",
    "backSentences": [
-    "So they turned away from Allah's command and from thanking Him and denied the messengers, so We sent upon them the sweeping, severe flood that ruined the dam and drowned the orchards, and We replaced their two fruit-bearing gardens with two gardens of bitter, unpleasant-tasting fruit, that is, bitter fruit of loathsome taste, and athl, which is a tree resembling the tamarisk that has no fruit, and a little of the lote tree, which is very thorny.",
+    "So they turned away from Allah's command and from thanking Him and denied the messengers, so We sent upon them the sweeping, severe flood that ruined the dam and drowned the orchards, “and in exchange for their gardens” [34:16, Jalandhry's translation of the meanings, here in English] – which were fruit-bearing – “gave them two gardens whose fruits were bitter” [34:16, Jalandhry's translation of the meanings, here in English], that is, bitter fruit of loathsome taste, and athl, which is a tree resembling the tamarisk that has no fruit, and a little of the lote tree, which is very thorny.",
     "That change from good to evil was because of their disbelief and their lack of thanks for Allah's blessings, and We punish with this severe punishment only the one who persistently denies and goes to extremes in disbelief; he is recompensed for his deed like for like."
    ],
-   "backTranslation": "So they turned away from Allah's command and from thanking Him and denied the messengers, so We sent upon them the sweeping, severe flood that ruined the dam and drowned the orchards, and We replaced their two fruit-bearing gardens with two gardens of bitter, unpleasant-tasting fruit, that is, bitter fruit of loathsome taste, and athl, which is a tree resembling the tamarisk that has no fruit, and a little of the lote tree, which is very thorny. That change from good to evil was because of their disbelief and their lack of thanks for Allah's blessings, and We punish with this severe punishment only the one who persistently denies and goes to extremes in disbelief; he is recompensed for his deed like for like.",
+   "backTranslation": "So they turned away from Allah's command and from thanking Him and denied the messengers, so We sent upon them the sweeping, severe flood that ruined the dam and drowned the orchards, “and in exchange for their gardens” [34:16, Jalandhry's translation of the meanings, here in English] – which were fruit-bearing – “gave them two gardens whose fruits were bitter” [34:16, Jalandhry's translation of the meanings, here in English], that is, bitter fruit of loathsome taste, and athl, which is a tree resembling the tamarisk that has no fruit, and a little of the lote tree, which is very thorny. That change from good to evil was because of their disbelief and their lack of thanks for Allah's blessings, and We punish with this severe punishment only the one who persistently denies and goes to extremes in disbelief; he is recompensed for his deed like for like.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -18477,7 +18849,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "34:16",
+     "sura": 34,
+     "aya": 16,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور انہیں ان کے باغوں کے بدلے",
+     "ar": "وَبَدَّلْنَاهُم بِجَنَّتَيْهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "34:16",
+     "sura": 34,
+     "aya": 16,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "دو ایسے باغ دیئے جن کے میوے بدمزہ تھے",
+     "ar": "جَنَّتَيْنِ ذَوَاتَيْ أُكُلٍ خَمْطٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:34:20",
@@ -19221,20 +19617,44 @@
    "id": "quran:36:78",
    "ar": "وضرب لنا المنكر للبعث مثلا لا ينبغي ضربه، وهو قياس قدرة الخالق بقدرة المخلوق، ونسي ابتداء خلقه، قال: مَن يحيي العظام البالية المتفتتة؟",
    "sentences": [
-    "اور دوبارہ اٹھائے جانے کا انکار کرنے والے نے ہمارے لیے ایک ایسی مثال بیان کی جو بیان کرنا مناسب نہ تھا، اور وہ خالق کی قدرت کو مخلوق کی قدرت پر قیاس کرنا ہے، اور وہ اپنی پیدائش کی ابتدا بھول گیا، اس نے کہا: بوسیدہ بکھری ہوئی ہڈیوں کو کون زندہ کرے گا؟"
+    "اور دوبارہ اٹھائے جانے کا انکار کرنے والے نے ہمارے لیے ایک ایسی مثال بیان کی جو بیان کرنا مناسب نہ تھا، اور وہ خالق کی قدرت کو مخلوق کی قدرت پر قیاس کرنا ہے، اور وہ [اپنی پیدائش کو بھول گیا] (سورہ یس 36:78) – یعنی اس کی ابتدا –، [کہنے لگا کہ (جب) ہڈیاں بوسیدہ ہوجائیں گی تو ان کو کون زندہ کرے گا] (سورہ یس 36:78)، یعنی جب وہ بکھر چکی ہوں؟"
    ],
-   "text": "اور دوبارہ اٹھائے جانے کا انکار کرنے والے نے ہمارے لیے ایک ایسی مثال بیان کی جو بیان کرنا مناسب نہ تھا، اور وہ خالق کی قدرت کو مخلوق کی قدرت پر قیاس کرنا ہے، اور وہ اپنی پیدائش کی ابتدا بھول گیا، اس نے کہا: بوسیدہ بکھری ہوئی ہڈیوں کو کون زندہ کرے گا؟",
+   "text": "اور دوبارہ اٹھائے جانے کا انکار کرنے والے نے ہمارے لیے ایک ایسی مثال بیان کی جو بیان کرنا مناسب نہ تھا، اور وہ خالق کی قدرت کو مخلوق کی قدرت پر قیاس کرنا ہے، اور وہ [اپنی پیدائش کو بھول گیا] (سورہ یس 36:78) – یعنی اس کی ابتدا –، [کہنے لگا کہ (جب) ہڈیاں بوسیدہ ہوجائیں گی تو ان کو کون زندہ کرے گا] (سورہ یس 36:78)، یعنی جب وہ بکھر چکی ہوں؟",
    "backSentences": [
-    "And the one who denies the raising of the dead made for Us an example that should not be made, which is to measure the Creator's power by the creature's power, and he forgot the beginning of his creation; he said: who will give life to the decayed, crumbled bones?"
+    "And the one who denies the raising of the dead made for Us an example that should not be made, which is to measure the Creator's power by the creature's power, and he “forgot his own creation” [36:78, Jalandhry's translation of the meanings, here in English] – that is, its beginning –, “he began to say: (when) the bones have decayed, who will give them life” [36:78, Jalandhry's translation of the meanings, here in English], that is, when they have crumbled?"
    ],
-   "backTranslation": "And the one who denies the raising of the dead made for Us an example that should not be made, which is to measure the Creator's power by the creature's power, and he forgot the beginning of his creation; he said: who will give life to the decayed, crumbled bones?",
+   "backTranslation": "And the one who denies the raising of the dead made for Us an example that should not be made, which is to measure the Creator's power by the creature's power, and he “forgot his own creation” [36:78, Jalandhry's translation of the meanings, here in English] – that is, its beginning –, “he began to say: (when) the bones have decayed, who will give them life” [36:78, Jalandhry's translation of the meanings, here in English], that is, when they have crumbled?",
    "glossaryTerms": [
     "m.bath"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "36:78",
+     "sura": 36,
+     "aya": 78,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اپنی پیدائش کو بھول گیا",
+     "ar": "وَنَسِيَ خَلْقَهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "36:78",
+     "sura": 36,
+     "aya": 78,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "کہنے لگا کہ (جب) ہڈیاں بوسیدہ ہوجائیں گی تو ان کو کون زندہ کرے گا",
+     "ar": "قَالَ مَن يُحْيِي الْعِظَامَ وَهِيَ رَمِيمٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:37:1",
@@ -21832,13 +22252,13 @@
    "id": "quran:39:30",
    "ar": "إنك -أيها الرسول- ميت وإنهم ميتون، ثم إنكم جميعًا- أيها الناس- يوم القيامة عند ربكم تتنازعون، فيحكم بينكم بالعدل والإنصاف.",
    "sentences": [
-    "اے رسول، [تم بھی مر جاؤ گے اور یہ بھی مر جائیں گے] (سورہ زمر 39:30)، پھر تم سب، اے لوگو، قیامت کے دن اپنے رب کے پاس جھگڑو گے، تو وہ تمہارے درمیان عدل اور انصاف کے ساتھ فیصلہ کرے گا۔"
+    "اے رسول، [تم بھی مر جاؤ گے اور یہ بھی مر جائیں گے] (سورہ زمر 39:30)، اے لوگو، [پھر تم سب قیامت کے دن اپنے پروردگار کے سامنے جھگڑو گے] (سورہ زمر 39:31)، تو وہ تمہارے درمیان عدل اور انصاف کے ساتھ فیصلہ کرے گا۔"
    ],
-   "text": "اے رسول، [تم بھی مر جاؤ گے اور یہ بھی مر جائیں گے] (سورہ زمر 39:30)، پھر تم سب، اے لوگو، قیامت کے دن اپنے رب کے پاس جھگڑو گے، تو وہ تمہارے درمیان عدل اور انصاف کے ساتھ فیصلہ کرے گا۔",
+   "text": "اے رسول، [تم بھی مر جاؤ گے اور یہ بھی مر جائیں گے] (سورہ زمر 39:30)، اے لوگو، [پھر تم سب قیامت کے دن اپنے پروردگار کے سامنے جھگڑو گے] (سورہ زمر 39:31)، تو وہ تمہارے درمیان عدل اور انصاف کے ساتھ فیصلہ کرے گا۔",
    "backSentences": [
-    "O Messenger, “you too will die, and they too will die” [39:30, Jalandhry's translation of the meanings, here in English]; then all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness."
+    "O people, “then all of you will dispute before your Lord on the Day of Resurrection” [39:31, Jalandhry's translation of the meanings, here in English],"
    ],
-   "backTranslation": "O Messenger, “you too will die, and they too will die” [39:30, Jalandhry's translation of the meanings, here in English]; then all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness.",
+   "backTranslation": "O people, “then all of you will dispute before your Lord on the Day of Resurrection” [39:31, Jalandhry's translation of the meanings, here in English],",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb",
@@ -21858,6 +22278,17 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "تم بھی مر جاؤ گے اور یہ بھی مر جائیں گے",
      "ar": "إِنَّكَ مَيِّتٌ وَإِنَّهُم مَّيِّتُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "39:31",
+     "sura": 39,
+     "aya": 31,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "پھر تم سب قیامت کے دن اپنے پروردگار کے سامنے جھگڑو گے",
+     "ar": "ثُمَّ إِنَّكُمْ يَوْمَ الْقِيَامَةِ عِندَ رَبِّكُمْ تَخْتَصِمُونَ",
      "span": true
     }
    ]
@@ -22561,13 +22992,13 @@
    "id": "quran:42:42",
    "ar": "إنما المؤاخذة على الذين يتعدَّون على الناس ظلمًا وعدوانًا، ويتجاوزون الحدَّ الذي أباحه لهم ربهم إلى ما لم يأذن لهم فيه، فيفسدون في الأرض بغير الحق، أولئك لهم يوم القيامة عذاب مؤلم موجع.",
    "sentences": [
-    "مؤاخذہ تو صرف ان لوگوں پر ہے جو لوگوں پر ظلم اور زیادتی کرتے ہیں، اور اس حد سے بڑھ جاتے ہیں جو ان کے رب نے ان کے لیے جائز کی تھی، اس چیز کی طرف جس کی اس نے انہیں اجازت نہیں دی، پس وہ زمین میں ناحق فساد کرتے ہیں، ایسے ہی لوگوں کے لیے قیامت کے دن دردناک اور تکلیف دینے والا عذاب ہے۔"
+    "مؤاخذہ تو صرف ان لوگوں پر ہے جو لوگوں پر ظلم اور زیادتی کرتے ہیں، اور اس حد سے بڑھ جاتے ہیں جو ان کے رب نے ان کے لیے جائز کی تھی، اس چیز کی طرف جس کی اس نے انہیں اجازت نہیں دی، پس وہ [ملک میں ناحق فساد پھیلاتے ہیں] (سورہ شوریٰ 42:42)؛ [یہی لوگ ہیں جن کو تکلیف دینے والا عذاب ہوگا] (سورہ شوریٰ 42:42)، قیامت کے دن، سخت درد کے ساتھ۔"
    ],
-   "text": "مؤاخذہ تو صرف ان لوگوں پر ہے جو لوگوں پر ظلم اور زیادتی کرتے ہیں، اور اس حد سے بڑھ جاتے ہیں جو ان کے رب نے ان کے لیے جائز کی تھی، اس چیز کی طرف جس کی اس نے انہیں اجازت نہیں دی، پس وہ زمین میں ناحق فساد کرتے ہیں، ایسے ہی لوگوں کے لیے قیامت کے دن دردناک اور تکلیف دینے والا عذاب ہے۔",
+   "text": "مؤاخذہ تو صرف ان لوگوں پر ہے جو لوگوں پر ظلم اور زیادتی کرتے ہیں، اور اس حد سے بڑھ جاتے ہیں جو ان کے رب نے ان کے لیے جائز کی تھی، اس چیز کی طرف جس کی اس نے انہیں اجازت نہیں دی، پس وہ [ملک میں ناحق فساد پھیلاتے ہیں] (سورہ شوریٰ 42:42)؛ [یہی لوگ ہیں جن کو تکلیف دینے والا عذاب ہوگا] (سورہ شوریٰ 42:42)، قیامت کے دن، سخت درد کے ساتھ۔",
    "backSentences": [
-    "Blame is only upon those who wrong people with injustice and aggression, and exceed the limit their Lord made lawful for them to what He did not permit them, so they spread corruption in the land without right; for such people, on the Day of Resurrection, there is a painful, afflicting punishment."
+    "Blame is only upon those who wrong people with injustice and aggression, and exceed the limit their Lord made lawful for them to what He did not permit them, so they “spread corruption in the land without right” [42:42, Jalandhry's translation of the meanings, here in English]; “these are the people who will have a painful punishment” [42:42, Jalandhry's translation of the meanings, here in English], on the Day of Resurrection, with severe pain."
    ],
-   "backTranslation": "Blame is only upon those who wrong people with injustice and aggression, and exceed the limit their Lord made lawful for them to what He did not permit them, so they spread corruption in the land without right; for such people, on the Day of Resurrection, there is a painful, afflicting punishment.",
+   "backTranslation": "Blame is only upon those who wrong people with injustice and aggression, and exceed the limit their Lord made lawful for them to what He did not permit them, so they “spread corruption in the land without right” [42:42, Jalandhry's translation of the meanings, here in English]; “these are the people who will have a painful punishment” [42:42, Jalandhry's translation of the meanings, here in English], on the Day of Resurrection, with severe pain.",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb"
@@ -22575,7 +23006,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "42:42",
+     "sura": 42,
+     "aya": 42,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ملک میں ناحق فساد پھیلاتے ہیں",
+     "ar": "وَيَبْغُونَ فِي الْأَرْضِ بِغَيْرِ الْحَقِّ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "42:42",
+     "sura": 42,
+     "aya": 42,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "یہی لوگ ہیں جن کو تکلیف دینے والا عذاب ہوگا",
+     "ar": "أُولَٰئِكَ لَهُمْ عَذَابٌ أَلِيمٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:42:43",
@@ -23088,13 +23543,13 @@
    "id": "quran:43:64",
    "ar": "إن الله سبحانه وتعالى هو ربي وربكم جميعًا فاعبدوه وحده، ولا تشركوا به شيئًا، هذا الذي أمرتكم به من تقوى الله وإفراده بالألوهية هو الطريق المستقيم، وهو دين الله الحق الذي لا يقبل من أحد سواه.",
    "sentences": [
-    "بے شک پاک اور بلند اللہ ہی میرا رب اور تم سب کا رب ہے، پس تم اسی کی عبادت کرو اور اس کے ساتھ کسی چیز کو شریک نہ ٹھہراؤ؛ یہ جس کا میں نے تمہیں حکم دیا، یعنی اللہ کا تقویٰ اور اسے الوہیت میں یکتا ماننا، یہی سیدھا راستہ ہے اور یہی اللہ کا سچا دین ہے جس کے سوا کسی سے کوئی دین قبول نہیں کیا جاتا۔"
+    "[کچھ شک نہیں کہ خدا ہی میرا اور تمہارا پروردگار ہے] (سورہ زخرف 43:64) – وہ پاک اور بلند ہے، اور یہ سب کے لیے ہے – [پس اسی کی عبادت کرو] (سورہ زخرف 43:64)، کسی اور کی نہیں، اور اس کے ساتھ کسی چیز کو شریک نہ ٹھہراؤ؛ یہ جس کا میں نے تمہیں حکم دیا، یعنی اللہ کا تقویٰ اور اسے الوہیت میں یکتا ماننا، یہی سیدھا راستہ ہے اور یہی اللہ کا سچا دین ہے جس کے سوا کسی سے کوئی دین قبول نہیں کیا جاتا۔"
    ],
-   "text": "بے شک پاک اور بلند اللہ ہی میرا رب اور تم سب کا رب ہے، پس تم اسی کی عبادت کرو اور اس کے ساتھ کسی چیز کو شریک نہ ٹھہراؤ؛ یہ جس کا میں نے تمہیں حکم دیا، یعنی اللہ کا تقویٰ اور اسے الوہیت میں یکتا ماننا، یہی سیدھا راستہ ہے اور یہی اللہ کا سچا دین ہے جس کے سوا کسی سے کوئی دین قبول نہیں کیا جاتا۔",
+   "text": "[کچھ شک نہیں کہ خدا ہی میرا اور تمہارا پروردگار ہے] (سورہ زخرف 43:64) – وہ پاک اور بلند ہے، اور یہ سب کے لیے ہے – [پس اسی کی عبادت کرو] (سورہ زخرف 43:64)، کسی اور کی نہیں، اور اس کے ساتھ کسی چیز کو شریک نہ ٹھہراؤ؛ یہ جس کا میں نے تمہیں حکم دیا، یعنی اللہ کا تقویٰ اور اسے الوہیت میں یکتا ماننا، یہی سیدھا راستہ ہے اور یہی اللہ کا سچا دین ہے جس کے سوا کسی سے کوئی دین قبول نہیں کیا جاتا۔",
    "backSentences": [
-    "Indeed Allah, the Glorified, the Exalted, is my Lord and the Lord of you all, so worship Him alone and associate nothing with Him; this that I commanded you, namely fear of Allah and singling Him out in divinity, is the straight path and it is Allah's true religion, from which no one is accepted other than it."
+    "“There is no doubt that God alone is my Lord and your Lord” [43:64, Jalandhry's translation of the meanings, here in English] – glorified and exalted is He, and this is for all – “so worship Him alone” [43:64, Jalandhry's translation of the meanings, here in English], and none other, and associate nothing with Him; this that I commanded you, namely fear of Allah and singling Him out in divinity, is the straight path and it is Allah's true religion, from which no one is accepted other than it."
    ],
-   "backTranslation": "Indeed Allah, the Glorified, the Exalted, is my Lord and the Lord of you all, so worship Him alone and associate nothing with Him; this that I commanded you, namely fear of Allah and singling Him out in divinity, is the straight path and it is Allah's true religion, from which no one is accepted other than it.",
+   "backTranslation": "“There is no doubt that God alone is my Lord and your Lord” [43:64, Jalandhry's translation of the meanings, here in English] – glorified and exalted is He, and this is for all – “so worship Him alone” [43:64, Jalandhry's translation of the meanings, here in English], and none other, and associate nothing with Him; this that I commanded you, namely fear of Allah and singling Him out in divinity, is the straight path and it is Allah's true religion, from which no one is accepted other than it.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
@@ -23102,7 +23557,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "43:64",
+     "sura": 43,
+     "aya": 64,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "کچھ شک نہیں کہ خدا ہی میرا اور تمہارا پروردگار ہے",
+     "ar": "إِنَّ اللَّهَ هُوَ رَبِّي وَرَبُّكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "43:64",
+     "sura": 43,
+     "aya": 64,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "پس اسی کی عبادت کرو",
+     "ar": "فَاعْبُدُوهُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:43:66",
@@ -23858,13 +24337,13 @@
    "id": "quran:45:19",
    "ar": "إن هؤلاء المشركين بربهم الذين يدعونك إلى اتباع أهوائهم لن يغنوا عنك -أيها الرسول- من عقاب الله شيئًا إن اتبعت أهواءهم، وإن الظالمين المتجاوزين حدود الله من المنافقين واليهود وغيرهم بعضهم أنصار بعض على المؤمنين بالله وأهل طاعته، والله ناصر المتقين ربَّهم بأداء فرائضه واجتناب نواهيه.",
    "sentences": [
-    "بے شک یہ مشرک جو اپنے رب کے ساتھ شرک کرتے ہیں اور آپ کو اپنی خواہشوں کی پیروی کی طرف بلاتے ہیں، اگر آپ نے ان کی خواہشوں کی پیروی کی تو، اے رسول، وہ آپ کو اللہ کی سزا سے ذرا بھی نہ بچا سکیں گے؛ اور بے شک ظالم، جو اللہ کی حدوں سے تجاوز کرنے والے ہیں، یعنی منافق اور یہودی اور ان کے سوا، ان میں سے بعض دوسروں کے مددگار ہیں اللہ پر ایمان والوں اور اس کی اطاعت کرنے والوں کے خلاف، اور اللہ اپنے رب کا تقویٰ رکھنے والوں کا مددگار ہے، اس کے فرائض ادا کر کے اور اس کی ممنوعات سے بچ کر۔"
+    "بے شک یہ مشرک جو اپنے رب کے ساتھ شرک کرتے ہیں اور آپ کو اپنی خواہشوں کی پیروی کی طرف بلاتے ہیں، اگر آپ نے ان کی خواہشوں کی پیروی کی تو، اے رسول، وہ [خدا کے سامنے تمہارے کسی کام نہیں آئیں گے] (سورہ جاثیہ 45:19) – یعنی اس کی سزا سے بچانے میں –؛ اور بے شک ظالم، جو اللہ کی حدوں سے تجاوز کرنے والے ہیں، یعنی منافق اور یہودی اور ان کے سوا، ان میں سے بعض دوسروں کے مددگار ہیں اللہ پر ایمان والوں اور اس کی اطاعت کرنے والوں کے خلاف، اور اللہ اپنے رب کا تقویٰ رکھنے والوں کا مددگار ہے، اس کے فرائض ادا کر کے اور اس کی ممنوعات سے بچ کر۔"
    ],
-   "text": "بے شک یہ مشرک جو اپنے رب کے ساتھ شرک کرتے ہیں اور آپ کو اپنی خواہشوں کی پیروی کی طرف بلاتے ہیں، اگر آپ نے ان کی خواہشوں کی پیروی کی تو، اے رسول، وہ آپ کو اللہ کی سزا سے ذرا بھی نہ بچا سکیں گے؛ اور بے شک ظالم، جو اللہ کی حدوں سے تجاوز کرنے والے ہیں، یعنی منافق اور یہودی اور ان کے سوا، ان میں سے بعض دوسروں کے مددگار ہیں اللہ پر ایمان والوں اور اس کی اطاعت کرنے والوں کے خلاف، اور اللہ اپنے رب کا تقویٰ رکھنے والوں کا مددگار ہے، اس کے فرائض ادا کر کے اور اس کی ممنوعات سے بچ کر۔",
+   "text": "بے شک یہ مشرک جو اپنے رب کے ساتھ شرک کرتے ہیں اور آپ کو اپنی خواہشوں کی پیروی کی طرف بلاتے ہیں، اگر آپ نے ان کی خواہشوں کی پیروی کی تو، اے رسول، وہ [خدا کے سامنے تمہارے کسی کام نہیں آئیں گے] (سورہ جاثیہ 45:19) – یعنی اس کی سزا سے بچانے میں –؛ اور بے شک ظالم، جو اللہ کی حدوں سے تجاوز کرنے والے ہیں، یعنی منافق اور یہودی اور ان کے سوا، ان میں سے بعض دوسروں کے مددگار ہیں اللہ پر ایمان والوں اور اس کی اطاعت کرنے والوں کے خلاف، اور اللہ اپنے رب کا تقویٰ رکھنے والوں کا مددگار ہے، اس کے فرائض ادا کر کے اور اس کی ممنوعات سے بچ کر۔",
    "backSentences": [
-    "Indeed these polytheists who associate others with their Lord and call you to follow their desires will not avail you anything against Allah's punishment, O Messenger, if you follow their desires; and indeed the wrongdoers who transgress Allah's limits, namely the hypocrites, the Jews and others, some of them are supporters of others against those who believe in Allah and those who obey Him, and Allah is the supporter of those who have fear of their Lord, by performing His obligations and avoiding His prohibitions."
+    "Indeed these polytheists who associate others with their Lord and call you to follow their desires, if you follow their desires, O Messenger, “they will be of no use to you at all before God” [45:19, Jalandhry's translation of the meanings, here in English] – that is, in saving you from His punishment –; and indeed the wrongdoers who transgress Allah's limits, namely the hypocrites, the Jews and others, some of them are supporters of others against those who believe in Allah and those who obey Him, and Allah is the supporter of those who have fear of their Lord, by performing His obligations and avoiding His prohibitions."
    ],
-   "backTranslation": "Indeed these polytheists who associate others with their Lord and call you to follow their desires will not avail you anything against Allah's punishment, O Messenger, if you follow their desires; and indeed the wrongdoers who transgress Allah's limits, namely the hypocrites, the Jews and others, some of them are supporters of others against those who believe in Allah and those who obey Him, and Allah is the supporter of those who have fear of their Lord, by performing His obligations and avoiding His prohibitions.",
+   "backTranslation": "Indeed these polytheists who associate others with their Lord and call you to follow their desires, if you follow their desires, O Messenger, “they will be of no use to you at all before God” [45:19, Jalandhry's translation of the meanings, here in English] – that is, in saving you from His punishment –; and indeed the wrongdoers who transgress Allah's limits, namely the hypocrites, the Jews and others, some of them are supporters of others against those who believe in Allah and those who obey Him, and Allah is the supporter of those who have fear of their Lord, by performing His obligations and avoiding His prohibitions.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
@@ -23876,7 +24355,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "45:19",
+     "sura": 45,
+     "aya": 19,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "خدا کے سامنے تمہارے کسی کام نہیں آئیں گے",
+     "ar": "لَن يُغْنُوا عَنكَ مِنَ اللَّهِ شَيْئًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:45:26",
@@ -24560,20 +25052,44 @@
    "id": "quran:50:38",
    "ar": "ولقد خلقنا السموات السبع والأرض وما بينهما من أصناف المخلوقات في ستة أيام، وما أصابنا من ذلك الخلق تعب ولا نَصَب. وفي هذه القدرة العظيمة دليل على قدرته -سبحانه - على إحياء الموتى من باب أولى.",
    "sentences": [
-    "اور یقیناً ہم نے ساتوں آسمانوں اور زمین کو اور ان کے درمیان کی طرح طرح کی مخلوقات کو چھ دنوں میں پیدا کیا، اور اس پیدائش سے ہمیں کوئی تھکن اور مشقت نہیں پہنچی۔",
+    "[اور ہم نے آسمانوں] (سورہ ق 50:38) – ساتوں – [اور زمین کو اور جو (مخلوقات) ان میں ہے سب کو چھ دن میں بنا دیا] (سورہ ق 50:38)، یعنی طرح طرح کی مخلوقات، اور اس پیدائش سے ہمیں کوئی تھکن اور مشقت نہیں پہنچی۔",
     "اور اس عظیم قدرت میں اس پاک ذات کی مُردوں کو زندہ کرنے کی قدرت پر بدرجہ اولیٰ دلیل ہے۔"
    ],
-   "text": "اور یقیناً ہم نے ساتوں آسمانوں اور زمین کو اور ان کے درمیان کی طرح طرح کی مخلوقات کو چھ دنوں میں پیدا کیا، اور اس پیدائش سے ہمیں کوئی تھکن اور مشقت نہیں پہنچی۔ اور اس عظیم قدرت میں اس پاک ذات کی مُردوں کو زندہ کرنے کی قدرت پر بدرجہ اولیٰ دلیل ہے۔",
+   "text": "[اور ہم نے آسمانوں] (سورہ ق 50:38) – ساتوں – [اور زمین کو اور جو (مخلوقات) ان میں ہے سب کو چھ دن میں بنا دیا] (سورہ ق 50:38)، یعنی طرح طرح کی مخلوقات، اور اس پیدائش سے ہمیں کوئی تھکن اور مشقت نہیں پہنچی۔ اور اس عظیم قدرت میں اس پاک ذات کی مُردوں کو زندہ کرنے کی قدرت پر بدرجہ اولیٰ دلیل ہے۔",
    "backSentences": [
-    "And We have created the seven heavens and the earth and the kinds of creatures between them in six days, and no tiredness or fatigue touched Us from that creation.",
+    "“And We ... the heavens” [50:38, Jalandhry's translation of the meanings, here in English] – the seven – “and the earth and whatever (creatures) are in them, all, We made in six days” [50:38, Jalandhry's translation of the meanings, here in English], that is, creatures of many kinds, and no tiredness or fatigue touched Us from that creation.",
     "In this tremendous power is evidence, all the more so, of His power, glorified is He, to give life to the dead."
    ],
-   "backTranslation": "And We have created the seven heavens and the earth and the kinds of creatures between them in six days, and no tiredness or fatigue touched Us from that creation. In this tremendous power is evidence, all the more so, of His power, glorified is He, to give life to the dead.",
+   "backTranslation": "“And We ... the heavens” [50:38, Jalandhry's translation of the meanings, here in English] – the seven – “and the earth and whatever (creatures) are in them, all, We made in six days” [50:38, Jalandhry's translation of the meanings, here in English], that is, creatures of many kinds, and no tiredness or fatigue touched Us from that creation. In this tremendous power is evidence, all the more so, of His power, glorified is He, to give life to the dead.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "50:38",
+     "sura": 50,
+     "aya": 38,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور ہم نے آسمانوں",
+     "ar": "وَلَقَدْ خَلَقْنَا السَّمَاوَاتِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "50:38",
+     "sura": 50,
+     "aya": 38,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور زمین کو اور جو (مخلوقات) ان میں ہے سب کو چھ دن میں بنا دیا",
+     "ar": "وَالْأَرْضَ وَمَا بَيْنَهُمَا فِي سِتَّةِ أَيَّامٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:51:5",
@@ -27566,20 +28082,32 @@
    "id": "quran:56:91",
    "ar": "وأما إن كان الميت من أصحاب اليمين، فيقال له: سلامة لك وأمن؛ لكونك من أصحاب اليمين.",
    "sentences": [
-    "اور اگر مرنے والا دائیں ہاتھ والوں میں سے ہو، تو اس سے کہا جائے گا: تمہارے لیے سلامتی اور امن ہے؛",
+    "[اور اگر وہ دائیں ہاتھ والوں میں سے ہے] (سورہ واقعہ 56:90) – یعنی مرنے والا –، تو اس سے کہا جائے گا: تمہارے لیے سلامتی اور امن ہے؛",
     "کیونکہ تم دائیں ہاتھ والوں میں سے ہو۔"
    ],
-   "text": "اور اگر مرنے والا دائیں ہاتھ والوں میں سے ہو، تو اس سے کہا جائے گا: تمہارے لیے سلامتی اور امن ہے؛ کیونکہ تم دائیں ہاتھ والوں میں سے ہو۔",
+   "text": "[اور اگر وہ دائیں ہاتھ والوں میں سے ہے] (سورہ واقعہ 56:90) – یعنی مرنے والا –، تو اس سے کہا جائے گا: تمہارے لیے سلامتی اور امن ہے؛ کیونکہ تم دائیں ہاتھ والوں میں سے ہو۔",
    "backSentences": [
-    "And as for if the deceased is among the companions of the right, it is said to him: Safety and security for you;",
+    "“And if he is of the people of the right” [56:90, Jalandhry's translation of the meanings, here in English] – that is, the dead person –, it will be said to him: peace and safety be yours;",
     "because you are among the companions of the right."
    ],
-   "backTranslation": "And as for if the deceased is among the companions of the right, it is said to him: Safety and security for you; because you are among the companions of the right.",
+   "backTranslation": "“And if he is of the people of the right” [56:90, Jalandhry's translation of the meanings, here in English] – that is, the dead person –, it will be said to him: peace and safety be yours; because you are among the companions of the right.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "56:90",
+     "sura": 56,
+     "aya": 90,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور اگر وہ دائیں ہاتھ والوں میں سے ہے",
+     "ar": "وَأَمَّا إِن كَانَ مِنْ أَصْحَابِ الْيَمِينِ"
+    }
+   ]
   },
   {
    "id": "quran:56:93",
@@ -27696,15 +28224,15 @@
    "id": "quran:57:9",
    "ar": "هو الذي ينزل على عبده محمد صلى الله عليه وسلم آيات مفصلات واضحات من القرآن؛ ليخرجكم بذلك من ظلمة الكفر إلى نور الإيمان، إن الله بكم في إخراجكم من الظلمات إلى النور لِيَرْحمكم رحمة واسعة في عاجلكم وآجلكم، فيجازيكم أحسن الجزاء.",
    "sentences": [
-    "وہی ہے جو اپنے بندے محمد ﷺ پر قرآن کی تفصیل والی واضح آیتیں نازل کرتا ہے؛",
+    "[وہی تو ہے جو اپنے بندے پر واضح (المطالب) آیتیں نازل کرتا ہے] (سورہ حدید 57:9)، یعنی محمد ﷺ پر، قرآن میں سے، تفصیل کے ساتھ؛",
     "تاکہ اس کے ذریعے تمہیں کفر کے اندھیرے سے ایمان کی روشنی کی طرف نکالے، بے شک اللہ تمہیں اندھیروں سے روشنی کی طرف نکالنے میں تم پر دنیا اور آخرت میں وسیع رحمت فرماتا ہے، پھر تمہیں بہترین بدلہ دے گا۔"
    ],
-   "text": "وہی ہے جو اپنے بندے محمد ﷺ پر قرآن کی تفصیل والی واضح آیتیں نازل کرتا ہے؛ تاکہ اس کے ذریعے تمہیں کفر کے اندھیرے سے ایمان کی روشنی کی طرف نکالے، بے شک اللہ تمہیں اندھیروں سے روشنی کی طرف نکالنے میں تم پر دنیا اور آخرت میں وسیع رحمت فرماتا ہے، پھر تمہیں بہترین بدلہ دے گا۔",
+   "text": "[وہی تو ہے جو اپنے بندے پر واضح (المطالب) آیتیں نازل کرتا ہے] (سورہ حدید 57:9)، یعنی محمد ﷺ پر، قرآن میں سے، تفصیل کے ساتھ؛ تاکہ اس کے ذریعے تمہیں کفر کے اندھیرے سے ایمان کی روشنی کی طرف نکالے، بے شک اللہ تمہیں اندھیروں سے روشنی کی طرف نکالنے میں تم پر دنیا اور آخرت میں وسیع رحمت فرماتا ہے، پھر تمہیں بہترین بدلہ دے گا۔",
    "backSentences": [
-    "He is the One who sends down upon His servant Muhammad ﷺ detailed, clear verses of the Quran;",
+    "“He it is who sends down upon His servant clear (in meaning) verses” [57:9, Jalandhry's translation of the meanings, here in English], that is, upon Muhammad ﷺ, from the Qur'an, in detail;",
     "to bring you out thereby from the darkness of disbelief to the light of faith; indeed Allah, in bringing you out of the darknesses into the light, surely has mercy on you with a vast mercy in your immediate life and the life to come, and He will recompense you with the best recompense."
    ],
-   "backTranslation": "He is the One who sends down upon His servant Muhammad ﷺ detailed, clear verses of the Quran; to bring you out thereby from the darkness of disbelief to the light of faith; indeed Allah, in bringing you out of the darknesses into the light, surely has mercy on you with a vast mercy in your immediate life and the life to come, and He will recompense you with the best recompense.",
+   "backTranslation": "“He it is who sends down upon His servant clear (in meaning) verses” [57:9, Jalandhry's translation of the meanings, here in English], that is, upon Muhammad ﷺ, from the Qur'an, in detail; to bring you out thereby from the darkness of disbelief to the light of faith; indeed Allah, in bringing you out of the darknesses into the light, surely has mercy on you with a vast mercy in your immediate life and the life to come, and He will recompense you with the best recompense.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -27714,7 +28242,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "57:9",
+     "sura": 57,
+     "aya": 9,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "وہی تو ہے جو اپنے بندے پر واضح (المطالب) آیتیں نازل کرتا ہے",
+     "ar": "هُوَ الَّذِي يُنَزِّلُ عَلَىٰ عَبْدِهِ آيَاتٍ بَيِّنَاتٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:57:17",
@@ -27786,15 +28327,15 @@
    "id": "quran:58:17",
    "ar": "لن تدفع عن المنافقين أموالهم ولا أولادهم مِن عذاب الله شيئًا، أولئك أهل النار يدخلونها فيبقون فيها أبدا، لا يخرجون منها. وهذا الجزاء يعم كلَّ من صدَّ عن دين الله بقوله أو فعله.",
    "sentences": [
-    "منافقوں کے مال اور ان کی اولاد اللہ کے عذاب سے انہیں کچھ بھی نہ بچا سکیں گے، یہی لوگ جہنم والے ہیں، اس میں داخل ہوں گے اور ہمیشہ اسی میں رہیں گے، اس سے نکلیں گے نہیں۔",
+    "منافقوں کا حال یہ ہے کہ [خدا کے (عذاب کے) سامنے نہ تو ان کا مال ہی کچھ کام آئے گا اور نہ اولاد ہی (کچھ فائدہ دے گی)] (سورہ مجادلہ 58:17)، [یہ لوگ اہل دوزخ ہیں] (سورہ مجادلہ 58:17)، اس میں داخل ہوں گے اور ہمیشہ اسی میں رہیں گے، اس سے نکلیں گے نہیں۔",
     "اور یہ بدلہ ہر اس شخص کو شامل ہے جو اپنے قول یا عمل سے اللہ کے دین سے روکے۔"
    ],
-   "text": "منافقوں کے مال اور ان کی اولاد اللہ کے عذاب سے انہیں کچھ بھی نہ بچا سکیں گے، یہی لوگ جہنم والے ہیں، اس میں داخل ہوں گے اور ہمیشہ اسی میں رہیں گے، اس سے نکلیں گے نہیں۔ اور یہ بدلہ ہر اس شخص کو شامل ہے جو اپنے قول یا عمل سے اللہ کے دین سے روکے۔",
+   "text": "منافقوں کا حال یہ ہے کہ [خدا کے (عذاب کے) سامنے نہ تو ان کا مال ہی کچھ کام آئے گا اور نہ اولاد ہی (کچھ فائدہ دے گی)] (سورہ مجادلہ 58:17)، [یہ لوگ اہل دوزخ ہیں] (سورہ مجادلہ 58:17)، اس میں داخل ہوں گے اور ہمیشہ اسی میں رہیں گے، اس سے نکلیں گے نہیں۔ اور یہ بدلہ ہر اس شخص کو شامل ہے جو اپنے قول یا عمل سے اللہ کے دین سے روکے۔",
    "backSentences": [
-    "The wealth and children of the hypocrites will not save them at all from the punishment of Allah; these are the people of Hell, they will enter it and remain in it forever; they will not come out of it.",
+    "As for the hypocrites, “before (the punishment of) God neither their wealth will be of any use nor their children (of any benefit)” [58:17, Jalandhry's translation of the meanings, here in English], “these are the people of Hell” [58:17, Jalandhry's translation of the meanings, here in English]; they will enter it and remain in it forever; they will not come out of it.",
     "And this recompense includes everyone who hinders from the religion of Allah by his word or deed."
    ],
-   "backTranslation": "The wealth and children of the hypocrites will not save them at all from the punishment of Allah; these are the people of Hell, they will enter it and remain in it forever; they will not come out of it. And this recompense includes everyone who hinders from the religion of Allah by his word or deed.",
+   "backTranslation": "As for the hypocrites, “before (the punishment of) God neither their wealth will be of any use nor their children (of any benefit)” [58:17, Jalandhry's translation of the meanings, here in English], “these are the people of Hell” [58:17, Jalandhry's translation of the meanings, here in English]; they will enter it and remain in it forever; they will not come out of it. And this recompense includes everyone who hinders from the religion of Allah by his word or deed.",
    "glossaryTerms": [
     "m.allah",
     "m.nar"
@@ -27802,7 +28343,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "58:17",
+     "sura": 58,
+     "aya": 17,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "خدا کے (عذاب کے) سامنے نہ تو ان کا مال ہی کچھ کام آئے گا اور نہ اولاد ہی (کچھ فائدہ دے گی)",
+     "ar": "لَّن تُغْنِيَ عَنْهُمْ أَمْوَالُهُمْ وَلَا أَوْلَادُهُم مِّنَ اللَّهِ شَيْئًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "58:17",
+     "sura": 58,
+     "aya": 17,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "یہ لوگ اہل دوزخ ہیں",
+     "ar": "أُولَٰئِكَ أَصْحَابُ النَّارِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:59:1",
@@ -27861,21 +28426,21 @@
    "id": "quran:59:7",
    "ar": "ما أفاءه الله على رسوله من أموال مشركي أهل القرى من غير ركوب خيل ولا إبل فلله ولرسوله، يُصْرف في مصالح المسلمين العامة، ولذي قرابة رسول الله صلى الله عليه وسلم، واليتامى، وهم الأطفال الفقراء الذين مات آباؤهم، والمساكين، وهم أهل الحاجة والفقر، وابن السبيل، وهو الغريب المسافر الذي نَفِدت نفقته وانقطع عنه ماله؛ وذلك حتى لا يكون المال ملكًا متداولا بين الأغنياء وحدهم، ويحرم منه الفقراء والمساكين. وما أعطاكم الرسول من مال، أو شرعه لكم مِن شرع، فخذوه، وما نهاكم عن أَخْذه أو فِعْله فانتهوا عنه، واتقوا الله بامتثال أوامره وترك نواهيه. إن الله شديد العقاب لمن عصاه وخالف أمره ونهيه. والآية أصل في وجوب العمل بالسنة: قولا أو فعلا أو تقريرًا.",
    "sentences": [
-    "اللہ نے بستیوں والے مشرکوں کے مال میں سے جو کچھ گھوڑے اور اونٹ دوڑائے بغیر اپنے رسول کو بطور فے دلوایا وہ اللہ اور اس کے رسول کا ہے، جو مسلمانوں کی عام مصلحتوں میں خرچ ہو گا، اور رسول اللہ ﷺ کے قرابت داروں کا، اور یتیموں کا، یعنی وہ غریب بچے جن کے باپ مر چکے ہوں، اور مسکینوں کا، یعنی حاجت مند اور فقیر لوگ، اور مسافر کا، یعنی وہ پردیسی مسافر جس کا خرچ ختم ہو گیا ہو اور اس کا مال اس سے کٹ گیا ہو؛",
+    "[جو مال خدا نے اپنے پیغمبر کو دیہات والوں سے دلوایا ہے] (سورہ حشر 59:7) – یعنی وہاں کے مشرکوں کے مال میں سے، بطور فے، گھوڑے اور اونٹ دوڑائے بغیر – وہ اللہ اور اس کے رسول کا ہے، جو مسلمانوں کی عام مصلحتوں میں خرچ ہو گا، اور رسول اللہ ﷺ کے قرابت داروں کا، اور یتیموں کا، یعنی وہ غریب بچے جن کے باپ مر چکے ہوں، اور مسکینوں کا، یعنی حاجت مند اور فقیر لوگ، اور مسافر کا، یعنی وہ پردیسی مسافر جس کا خرچ ختم ہو گیا ہو اور اس کا مال اس سے کٹ گیا ہو؛",
     "اور یہ اس لیے کہ مال صرف مال داروں کے درمیان گردش کرنے والی ملکیت نہ بن جائے اور فقیر اور مسکین اس سے محروم رہیں۔",
     "اور رسول تمہیں جو مال دیں، یا تمہارے لیے جو شریعت مقرر کریں، اسے لے لو، اور جس کے لینے یا کرنے سے تمہیں منع کریں اس سے رک جاؤ، اور اللہ کے احکام کی تعمیل اور اس کی ممانعتوں کو چھوڑ کر اللہ سے ڈرو۔",
     "بے شک اللہ اس کو سخت سزا دینے والا ہے جو اس کی نافرمانی کرے اور اس کے حکم اور ممانعت کی خلاف ورزی کرے۔",
     "اور یہ آیت سنت پر عمل کے واجب ہونے کی بنیاد ہے: خواہ قول ہو، فعل ہو یا تقریر۔"
    ],
-   "text": "اللہ نے بستیوں والے مشرکوں کے مال میں سے جو کچھ گھوڑے اور اونٹ دوڑائے بغیر اپنے رسول کو بطور فے دلوایا وہ اللہ اور اس کے رسول کا ہے، جو مسلمانوں کی عام مصلحتوں میں خرچ ہو گا، اور رسول اللہ ﷺ کے قرابت داروں کا، اور یتیموں کا، یعنی وہ غریب بچے جن کے باپ مر چکے ہوں، اور مسکینوں کا، یعنی حاجت مند اور فقیر لوگ، اور مسافر کا، یعنی وہ پردیسی مسافر جس کا خرچ ختم ہو گیا ہو اور اس کا مال اس سے کٹ گیا ہو؛ اور یہ اس لیے کہ مال صرف مال داروں کے درمیان گردش کرنے والی ملکیت نہ بن جائے اور فقیر اور مسکین اس سے محروم رہیں۔ اور رسول تمہیں جو مال دیں، یا تمہارے لیے جو شریعت مقرر کریں، اسے لے لو، اور جس کے لینے یا کرنے سے تمہیں منع کریں اس سے رک جاؤ، اور اللہ کے احکام کی تعمیل اور اس کی ممانعتوں کو چھوڑ کر اللہ سے ڈرو۔ بے شک اللہ اس کو سخت سزا دینے والا ہے جو اس کی نافرمانی کرے اور اس کے حکم اور ممانعت کی خلاف ورزی کرے۔ اور یہ آیت سنت پر عمل کے واجب ہونے کی بنیاد ہے: خواہ قول ہو، فعل ہو یا تقریر۔",
+   "text": "[جو مال خدا نے اپنے پیغمبر کو دیہات والوں سے دلوایا ہے] (سورہ حشر 59:7) – یعنی وہاں کے مشرکوں کے مال میں سے، بطور فے، گھوڑے اور اونٹ دوڑائے بغیر – وہ اللہ اور اس کے رسول کا ہے، جو مسلمانوں کی عام مصلحتوں میں خرچ ہو گا، اور رسول اللہ ﷺ کے قرابت داروں کا، اور یتیموں کا، یعنی وہ غریب بچے جن کے باپ مر چکے ہوں، اور مسکینوں کا، یعنی حاجت مند اور فقیر لوگ، اور مسافر کا، یعنی وہ پردیسی مسافر جس کا خرچ ختم ہو گیا ہو اور اس کا مال اس سے کٹ گیا ہو؛ اور یہ اس لیے کہ مال صرف مال داروں کے درمیان گردش کرنے والی ملکیت نہ بن جائے اور فقیر اور مسکین اس سے محروم رہیں۔ اور رسول تمہیں جو مال دیں، یا تمہارے لیے جو شریعت مقرر کریں، اسے لے لو، اور جس کے لینے یا کرنے سے تمہیں منع کریں اس سے رک جاؤ، اور اللہ کے احکام کی تعمیل اور اس کی ممانعتوں کو چھوڑ کر اللہ سے ڈرو۔ بے شک اللہ اس کو سخت سزا دینے والا ہے جو اس کی نافرمانی کرے اور اس کے حکم اور ممانعت کی خلاف ورزی کرے۔ اور یہ آیت سنت پر عمل کے واجب ہونے کی بنیاد ہے: خواہ قول ہو، فعل ہو یا تقریر۔",
    "backSentences": [
-    "What Allah gave His Messenger as fay' from the wealth of the idolaters of the towns, without running horses or camels, belongs to Allah and His Messenger, to be spent on the general interests of the Muslims, and to the relatives of the Messenger of Allah ﷺ, and to the orphans, that is the poor children whose fathers have died, and to the needy, that is the people in want and poverty, and to the traveller, that is the stranger on a journey whose expenses have run out and whose wealth has been cut off from him;",
+    "“The wealth that God has given His Messenger from the people of the villages” [59:7, Jalandhry's translation of the meanings, here in English] – that is, from the wealth of the idolaters there, as fay', without running horses or camels – belongs to Allah and His Messenger, to be spent on the general interests of the Muslims, and to the relatives of the Messenger of Allah ﷺ, and to the orphans, that is the poor children whose fathers have died, and to the needy, that is the people in want and poverty, and to the traveller, that is the stranger on a journey whose expenses have run out and whose wealth has been cut off from him;",
     "and this is so that wealth does not become property circulating only among the wealthy while the poor and needy remain deprived of it.",
     "And whatever wealth the Messenger gives you, or law he lays down for you, take it, and whatever he forbids you from taking or doing, stop from it; and fear Allah by complying with His commands and leaving His prohibitions.",
     "Surely Allah is severe in punishing the one who disobeys Him and violates His command and prohibition.",
     "And this ayah is the foundation of the obligation to act on the Sunnah: whether word, deed or tacit approval."
    ],
-   "backTranslation": "What Allah gave His Messenger as fay' from the wealth of the idolaters of the towns, without running horses or camels, belongs to Allah and His Messenger, to be spent on the general interests of the Muslims, and to the relatives of the Messenger of Allah ﷺ, and to the orphans, that is the poor children whose fathers have died, and to the needy, that is the people in want and poverty, and to the traveller, that is the stranger on a journey whose expenses have run out and whose wealth has been cut off from him; and this is so that wealth does not become property circulating only among the wealthy while the poor and needy remain deprived of it. And whatever wealth the Messenger gives you, or law he lays down for you, take it, and whatever he forbids you from taking or doing, stop from it; and fear Allah by complying with His commands and leaving His prohibitions. Surely Allah is severe in punishing the one who disobeys Him and violates His command and prohibition. And this ayah is the foundation of the obligation to act on the Sunnah: whether word, deed or tacit approval.",
+   "backTranslation": "“The wealth that God has given His Messenger from the people of the villages” [59:7, Jalandhry's translation of the meanings, here in English] – that is, from the wealth of the idolaters there, as fay', without running horses or camels – belongs to Allah and His Messenger, to be spent on the general interests of the Muslims, and to the relatives of the Messenger of Allah ﷺ, and to the orphans, that is the poor children whose fathers have died, and to the needy, that is the people in want and poverty, and to the traveller, that is the stranger on a journey whose expenses have run out and whose wealth has been cut off from him; and this is so that wealth does not become property circulating only among the wealthy while the poor and needy remain deprived of it. And whatever wealth the Messenger gives you, or law he lays down for you, take it, and whatever he forbids you from taking or doing, stop from it; and fear Allah by complying with His commands and leaving His prohibitions. Surely Allah is severe in punishing the one who disobeys Him and violates His command and prohibition. And this ayah is the foundation of the obligation to act on the Sunnah: whether word, deed or tacit approval.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul",
@@ -27884,7 +28449,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "59:7",
+     "sura": 59,
+     "aya": 7,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جو مال خدا نے اپنے پیغمبر کو دیہات والوں سے دلوایا ہے",
+     "ar": "مَّا أَفَاءَ اللَّهُ عَلَىٰ رَسُولِهِ مِنْ أَهْلِ الْقُرَىٰ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:59:23",
@@ -28224,16 +28802,16 @@
     "اللہ نے ان سرکش لوگوں کے لیے، جنہوں نے اس کے حکم اور اس کے رسولوں کے حکم کی مخالفت کی، نہایت سخت عذاب تیار کر رکھا ہے، تو اے سمجھ دار عقل والو، جو اللہ اور اس کے رسولوں کی تصدیق کر چکے ہو اور اس کی شریعت پر عمل کرتے ہو، اللہ سے ڈرو اور اس کی ناراضی سے بچو۔",
     "اے مومنو، اللہ نے تمہاری طرف ایک نصیحت نازل کی ہے جس کے ذریعے وہ تمہیں یاد دلاتا ہے اور تمہیں اللہ پر ایمان اور اس کی اطاعت پر عمل میں تمہارے حصے سے آگاہ کرتا ہے۔",
     "اور یہ نصیحت رسول ہیں جو تمہیں اللہ کی آیتیں پڑھ کر سناتے ہیں جو تمہارے لیے حق کو باطل سے واضح کرنے والی ہیں؛",
-    "تاکہ وہ ان لوگوں کو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی، اللہ کے حکم پر عمل کیا اور اس کی اطاعت کی، کفر کے اندھیروں سے ایمان کی روشنی کی طرف نکال لائیں، اور جو اللہ پر ایمان لائے اور نیک عمل کرے وہ اسے ایسی جنتوں میں داخل کرے گا جن کے درختوں کے نیچے نہریں بہتی ہیں، ان میں ہمیشہ رہیں گے، اللہ نے نیک مومن کے لیے جنت میں بہترین روزی رکھی ہے۔"
+    "تاکہ وہ ان لوگوں کو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی، اللہ کے حکم پر عمل کیا اور اس کی اطاعت کی، کفر کے اندھیروں سے ایمان کی روشنی کی طرف نکال لائیں، [اور جو شخص ایمان لائے گا اور عمل نیک کرے گا ان کو باغہائے بہشت میں داخل کرے گا جن کے] (سورہ طلاق 65:11) – درختوں کے – [نیچے نہریں بہہ رہیں ہیں ابد الاآباد ان میں رہیں گے] (سورہ طلاق 65:11)، اللہ نے نیک مومن کے لیے جنت میں بہترین روزی رکھی ہے۔"
    ],
-   "text": "اللہ نے ان سرکش لوگوں کے لیے، جنہوں نے اس کے حکم اور اس کے رسولوں کے حکم کی مخالفت کی، نہایت سخت عذاب تیار کر رکھا ہے، تو اے سمجھ دار عقل والو، جو اللہ اور اس کے رسولوں کی تصدیق کر چکے ہو اور اس کی شریعت پر عمل کرتے ہو، اللہ سے ڈرو اور اس کی ناراضی سے بچو۔ اے مومنو، اللہ نے تمہاری طرف ایک نصیحت نازل کی ہے جس کے ذریعے وہ تمہیں یاد دلاتا ہے اور تمہیں اللہ پر ایمان اور اس کی اطاعت پر عمل میں تمہارے حصے سے آگاہ کرتا ہے۔ اور یہ نصیحت رسول ہیں جو تمہیں اللہ کی آیتیں پڑھ کر سناتے ہیں جو تمہارے لیے حق کو باطل سے واضح کرنے والی ہیں؛ تاکہ وہ ان لوگوں کو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی، اللہ کے حکم پر عمل کیا اور اس کی اطاعت کی، کفر کے اندھیروں سے ایمان کی روشنی کی طرف نکال لائیں، اور جو اللہ پر ایمان لائے اور نیک عمل کرے وہ اسے ایسی جنتوں میں داخل کرے گا جن کے درختوں کے نیچے نہریں بہتی ہیں، ان میں ہمیشہ رہیں گے، اللہ نے نیک مومن کے لیے جنت میں بہترین روزی رکھی ہے۔",
+   "text": "اللہ نے ان سرکش لوگوں کے لیے، جنہوں نے اس کے حکم اور اس کے رسولوں کے حکم کی مخالفت کی، نہایت سخت عذاب تیار کر رکھا ہے، تو اے سمجھ دار عقل والو، جو اللہ اور اس کے رسولوں کی تصدیق کر چکے ہو اور اس کی شریعت پر عمل کرتے ہو، اللہ سے ڈرو اور اس کی ناراضی سے بچو۔ اے مومنو، اللہ نے تمہاری طرف ایک نصیحت نازل کی ہے جس کے ذریعے وہ تمہیں یاد دلاتا ہے اور تمہیں اللہ پر ایمان اور اس کی اطاعت پر عمل میں تمہارے حصے سے آگاہ کرتا ہے۔ اور یہ نصیحت رسول ہیں جو تمہیں اللہ کی آیتیں پڑھ کر سناتے ہیں جو تمہارے لیے حق کو باطل سے واضح کرنے والی ہیں؛ تاکہ وہ ان لوگوں کو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی، اللہ کے حکم پر عمل کیا اور اس کی اطاعت کی، کفر کے اندھیروں سے ایمان کی روشنی کی طرف نکال لائیں، [اور جو شخص ایمان لائے گا اور عمل نیک کرے گا ان کو باغہائے بہشت میں داخل کرے گا جن کے] (سورہ طلاق 65:11) – درختوں کے – [نیچے نہریں بہہ رہیں ہیں ابد الاآباد ان میں رہیں گے] (سورہ طلاق 65:11)، اللہ نے نیک مومن کے لیے جنت میں بہترین روزی رکھی ہے۔",
    "backSentences": [
     "Allah has prepared a most severe punishment for these rebellious people who opposed His command and the command of His messengers; so, O people of sound understanding, who have affirmed Allah and His messengers and act on His law, fear Allah and beware of His displeasure.",
     "O believers, Allah has sent down to you an admonition by which He reminds you and makes you aware of your share in faith in Allah and in acting on His obedience.",
     "And this admonition is the Messenger who recites to you the verses of Allah which make the truth clear from falsehood for you;",
-    "so that he may bring those who affirmed Allah and His Messenger, acted on the command of Allah and obeyed Him, out of the darknesses of disbelief into the light of faith; and whoever believes in Allah and does good deeds, He will admit him to gardens beneath whose trees rivers flow, they will remain in them forever; Allah has placed the best provision in Paradise for the righteous believer."
+    "so that he may bring those who affirmed Allah and His Messenger, acted on the command of Allah and obeyed Him, out of the darknesses of disbelief into the light of faith; “and whoever believes and does good deeds, He will admit them to the gardens of Paradise beneath whose” [65:11, Jalandhry's translation of the meanings, here in English] – trees – “rivers are flowing; for ever and ever they will remain in them” [65:11, Jalandhry's translation of the meanings, here in English]; Allah has placed the best provision in Paradise for the righteous believer."
    ],
-   "backTranslation": "Allah has prepared a most severe punishment for these rebellious people who opposed His command and the command of His messengers; so, O people of sound understanding, who have affirmed Allah and His messengers and act on His law, fear Allah and beware of His displeasure. O believers, Allah has sent down to you an admonition by which He reminds you and makes you aware of your share in faith in Allah and in acting on His obedience. And this admonition is the Messenger who recites to you the verses of Allah which make the truth clear from falsehood for you; so that he may bring those who affirmed Allah and His Messenger, acted on the command of Allah and obeyed Him, out of the darknesses of disbelief into the light of faith; and whoever believes in Allah and does good deeds, He will admit him to gardens beneath whose trees rivers flow, they will remain in them forever; Allah has placed the best provision in Paradise for the righteous believer.",
+   "backTranslation": "Allah has prepared a most severe punishment for these rebellious people who opposed His command and the command of His messengers; so, O people of sound understanding, who have affirmed Allah and His messengers and act on His law, fear Allah and beware of His displeasure. O believers, Allah has sent down to you an admonition by which He reminds you and makes you aware of your share in faith in Allah and in acting on His obedience. And this admonition is the Messenger who recites to you the verses of Allah which make the truth clear from falsehood for you; so that he may bring those who affirmed Allah and His Messenger, acted on the command of Allah and obeyed Him, out of the darknesses of disbelief into the light of faith; “and whoever believes and does good deeds, He will admit them to the gardens of Paradise beneath whose” [65:11, Jalandhry's translation of the meanings, here in English] – trees – “rivers are flowing; for ever and ever they will remain in them” [65:11, Jalandhry's translation of the meanings, here in English]; Allah has placed the best provision in Paradise for the righteous believer.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -28244,7 +28822,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "65:11",
+     "sura": 65,
+     "aya": 11,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور جو شخص ایمان لائے گا اور عمل نیک کرے گا ان کو باغہائے بہشت میں داخل کرے گا جن کے",
+     "ar": "وَمَن يُؤْمِن بِاللَّهِ وَيَعْمَلْ صَالِحًا يُدْخِلْهُ جَنَّاتٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "65:11",
+     "sura": 65,
+     "aya": 11,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "نیچے نہریں بہہ رہیں ہیں ابد الاآباد ان میں رہیں گے",
+     "ar": "تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:66:7",
@@ -32449,13 +33051,13 @@
    "id": "quran:85:11",
    "ar": "إن الذين صدَّقوا الله ورسوله وعملوا الأعمال الصالحات، لهم جنات تجري من تحت قصورها الأنهار، ذلك الفوز العظيم.",
    "sentences": [
-    "بے شک جن لوگوں نے اللہ اور اس کے رسول کی تصدیق کی اور نیک اعمال کیے، ان کے لیے ایسے باغات ہیں جن کے محلوں کے نیچے نہریں بہتی ہیں، یہی بڑی کامیابی ہے۔"
+    "بے شک جن لوگوں نے اللہ اور اس کے رسول کی تصدیق کی [اور نیک کام کرتے رہے ان کے لیے باغات ہیں جن کے] (سورہ بروج 85:11) – محلوں کے – [نیچے نہریں بہہ رہی ہیں] (سورہ بروج 85:11)، یہی بڑی کامیابی ہے۔"
    ],
-   "text": "بے شک جن لوگوں نے اللہ اور اس کے رسول کی تصدیق کی اور نیک اعمال کیے، ان کے لیے ایسے باغات ہیں جن کے محلوں کے نیچے نہریں بہتی ہیں، یہی بڑی کامیابی ہے۔",
+   "text": "بے شک جن لوگوں نے اللہ اور اس کے رسول کی تصدیق کی [اور نیک کام کرتے رہے ان کے لیے باغات ہیں جن کے] (سورہ بروج 85:11) – محلوں کے – [نیچے نہریں بہہ رہی ہیں] (سورہ بروج 85:11)، یہی بڑی کامیابی ہے۔",
    "backSentences": [
-    "Truly those who believed Allah and His Messenger and did righteous deeds will have gardens beneath whose palaces rivers flow; that is the great success."
+    "Truly those who believed Allah and His Messenger “and kept doing good deeds, for them are gardens beneath whose” [85:11, Jalandhry's translation of the meanings, here in English] – palaces – “rivers are flowing” [85:11, Jalandhry's translation of the meanings, here in English]; that is the great success."
    ],
-   "backTranslation": "Truly those who believed Allah and His Messenger and did righteous deeds will have gardens beneath whose palaces rivers flow; that is the great success.",
+   "backTranslation": "Truly those who believed Allah and His Messenger “and kept doing good deeds, for them are gardens beneath whose” [85:11, Jalandhry's translation of the meanings, here in English] – palaces – “rivers are flowing” [85:11, Jalandhry's translation of the meanings, here in English]; that is the great success.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -32463,7 +33065,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "85:11",
+     "sura": 85,
+     "aya": 11,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور نیک کام کرتے رہے ان کے لیے باغات ہیں جن کے",
+     "ar": "وَعَمِلُوا الصَّالِحَاتِ لَهُمْ جَنَّاتٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "85:11",
+     "sura": 85,
+     "aya": 11,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "نیچے نہریں بہہ رہی ہیں",
+     "ar": "تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:85:14",
