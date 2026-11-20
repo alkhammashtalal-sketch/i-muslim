@@ -427,10 +427,10 @@ describe('the privacy policy', () => {
   const en = visibleText(read('en/privacy.html'))
 
   it('carries its date of last update', () => {
-    // The 1.2 text (add-on 0072-add158 §3.4), the same day in all ten pages.
-    for (const p of POLICY) expect(read(p.file), p.file).toMatch(/<time datetime="2026-11-08">/)
-    expect(ar).toContain('آخر تحديث: ٨ نوفمبر ٢٠٢٦')
-    expect(en).toContain('Last updated: 8 November 2026')
+    // The 1.3 text (the sky as the default look, and its dust), the same day in all ten pages.
+    for (const p of POLICY) expect(read(p.file), p.file).toMatch(/<time datetime="2026-11-21">/)
+    expect(ar).toContain('آخر تحديث: ٢١ نوفمبر ٢٠٢٦')
+    expect(en).toContain('Last updated: 21 November 2026')
   })
 
   it('names, in both languages, what part ب of reply 0033 asks for', () => {
@@ -499,7 +499,19 @@ describe('the privacy policy in the ten interface languages (add-on 0072-add158 
       expect(visibleText(html), p.file).toMatch(/90|٩٠|۹۰|৯০/)
     }
     // The hosts by name where the script allows Latin (the Arabic-script pages describe them without the host names).
-    for (const p of POLICY.filter((x) => x.lang !== 'ar' && x.lang !== 'ur')) for (const host of ['verses.quran.foundation', 'download.quranicaudio.com']) expect(visibleText(read(p.file)), `${p.file} ${host}`).toContain(host)
+    for (const p of POLICY.filter((x) => x.lang !== 'ar' && x.lang !== 'ur')) for (const host of ['verses.quran.foundation', 'download.quranicaudio.com', 'air-quality-api.open-meteo.com']) expect(visibleText(read(p.file)), `${p.file} ${host}`).toContain(host)
+  })
+
+  it('1.3: the sky is the default look, so no page says the weather goes only with a look other than «Original», and each names the dust', () => {
+    const look = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/sky/look.ts'), 'utf8')
+    expect(look).toContain("export const HOME_LOOK_DEFAULT: HomeLook = 'sky'")
+    const dust = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/sky/dust.ts'), 'utf8')
+    expect(dust).toContain("export const AIR_QUALITY = 'https://air-quality-api.open-meteo.com/v1/air-quality'")
+    expect(dust).toContain('const round1 = (x: number) => Math.round(x * 10) / 10')
+    expect(visibleText(read('privacy.html'))).not.toContain('إن اخترت مظهرًا غير «الأصلي»')
+    expect(visibleText(read('en/privacy.html'))).not.toContain('if you choose a look other than «Original»')
+    const DUST: Record<string, RegExp> = { ar: /غبار/, en: /dust/, ur: /گرد و غبار/, id: /debu/, ms: /debu/, tr: /toz/, fr: /poussière/, es: /polvo/, bn: /ধুলা/, hi: /धूल/ }
+    for (const p of POLICY) expect(visibleText(read(p.file)), p.file).toMatch(DUST[p.lang])
   })
 
   it('no page keeps the old claim that the location stays on the device, now that an approximate area leaves it for the weather', () => {
