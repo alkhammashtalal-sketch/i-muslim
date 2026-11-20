@@ -125,15 +125,15 @@
    "id": "quran:2:32",
    "ar": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، الحكيم في تدبيرك.",
    "sentences": [
-    "فرشتوں نے کہا: اے ہمارے رب، ہم تیری پاکی بیان کرتے ہیں، ہمیں کوئی علم نہیں سوائے اس کے جو تو نے ہمیں سکھایا ہے۔",
-    "بے شک تو ہی اکیلا اپنی مخلوق کے احوال کو خوب جاننے والا اور اپنی تدبیر میں حکمت والا ہے۔"
+    "فرشتوں نے کہا: اے ہمارے رب، ہم تیری پاکی بیان کرتے ہیں، [جتنا علم تو نے ہمیں بخشا ہے، اس کے سوا ہمیں کچھ معلوم نہیں] (سورہ بقرہ 2:32)۔",
+    "[بے شک تو دانا] – اکیلا، اپنی مخلوق کے احوال کا – اور اپنی تدبیر میں [حکمت والا ہے] (سورہ بقرہ 2:32)۔"
    ],
-   "text": "فرشتوں نے کہا: اے ہمارے رب، ہم تیری پاکی بیان کرتے ہیں، ہمیں کوئی علم نہیں سوائے اس کے جو تو نے ہمیں سکھایا ہے۔ بے شک تو ہی اکیلا اپنی مخلوق کے احوال کو خوب جاننے والا اور اپنی تدبیر میں حکمت والا ہے۔",
+   "text": "فرشتوں نے کہا: اے ہمارے رب، ہم تیری پاکی بیان کرتے ہیں، [جتنا علم تو نے ہمیں بخشا ہے، اس کے سوا ہمیں کچھ معلوم نہیں] (سورہ بقرہ 2:32)۔ [بے شک تو دانا] – اکیلا، اپنی مخلوق کے احوال کا – اور اپنی تدبیر میں [حکمت والا ہے] (سورہ بقرہ 2:32)۔",
    "backSentences": [
-    "The angels said: Our Lord, we declare Your purity; we have no knowledge except what You have taught us.",
-    "Truly You alone fully know the affairs of Your creation, and are Wise in how You dispose of them."
+    "The angels said: Our Lord, we declare Your purity; “whatever knowledge You have granted us, apart from that we know nothing” [2:32, Jalandhry's translation of the meanings, here in English].",
+    "“Truly You are knowing” – alone, of the affairs of Your creation – and in Your governance “are wise” [2:32, Jalandhry's translation of the meanings, here in English]."
    ],
-   "backTranslation": "The angels said: Our Lord, we declare Your purity; we have no knowledge except what You have taught us. Truly You alone fully know the affairs of Your creation, and are Wise in how You dispose of them.",
+   "backTranslation": "The angels said: Our Lord, we declare Your purity; “whatever knowledge You have granted us, apart from that we know nothing” [2:32, Jalandhry's translation of the meanings, here in English]. “Truly You are knowing” – alone, of the affairs of Your creation – and in Your governance “are wise” [2:32, Jalandhry's translation of the meanings, here in English].",
    "glossaryTerms": [
     "m.malaikah",
     "m.rabb"
@@ -141,7 +141,42 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:32",
+     "sura": 2,
+     "aya": 32,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جتنا علم تو نے ہمیں بخشا ہے، اس کے سوا ہمیں کچھ معلوم نہیں",
+     "ar": "لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:32",
+     "sura": 2,
+     "aya": 32,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "بے شک تو دانا",
+     "ar": "إِنَّكَ أَنتَ الْعَلِيمُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:32",
+     "sura": 2,
+     "aya": 32,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "حکمت والا ہے",
+     "ar": "الْحَكِيمُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:2:38",
@@ -2467,18 +2502,16 @@
    "id": "quran:3:129",
    "ar": "ولله وحده ما في السموات وما في الأرض، يغفر لمن يشاء من عباده برحمته، ويعذب من يشاء بعدله. والله غفور لذنوب عباده، رحيم بهم.",
    "sentences": [
-    "[اور جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے سب خدا ہی کا ہے وہ جسے چاہے بخش دے] (سورہ آل عمران 3:129)، اپنے بندوں میں سے، اپنی رحمت سے، اور جسے چاہے اپنے عدل سے عذاب دیتا ہے۔",
-    "اور اللہ اپنے بندوں کے گناہوں کو بخشنے والا، ان پر رحم کرنے والا ہے۔"
+    "[اور جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے سب خدا ہی کا ہے وہ جسے چاہے بخش دے] (سورہ آل عمران 3:129)، اپنے بندوں میں سے، اپنی رحمت سے، [اور جسے چاہے عذاب کرے] (سورہ آل عمران 3:129)، اپنے عدل سے۔",
+    "[اور خدا] – اپنے بندوں کے گناہوں کو – [بخشنے والا] – اور ان پر – [مہربان ہے] (سورہ آل عمران 3:129)۔"
    ],
-   "text": "[اور جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے سب خدا ہی کا ہے وہ جسے چاہے بخش دے] (سورہ آل عمران 3:129)، اپنے بندوں میں سے، اپنی رحمت سے، اور جسے چاہے اپنے عدل سے عذاب دیتا ہے۔ اور اللہ اپنے بندوں کے گناہوں کو بخشنے والا، ان پر رحم کرنے والا ہے۔",
+   "text": "[اور جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے سب خدا ہی کا ہے وہ جسے چاہے بخش دے] (سورہ آل عمران 3:129)، اپنے بندوں میں سے، اپنی رحمت سے، [اور جسے چاہے عذاب کرے] (سورہ آل عمران 3:129)، اپنے عدل سے۔ [اور خدا] – اپنے بندوں کے گناہوں کو – [بخشنے والا] – اور ان پر – [مہربان ہے] (سورہ آل عمران 3:129)۔",
    "backSentences": [
-    "“And whatever is in the heavens and whatever is in the earth all belongs to God alone; He forgives whom He wills” [3:129, Jalandhry's translation of the meanings, here in English], of His servants, by His mercy, and punishes whom He wills by His justice.",
-    "And Allah is Forgiving of the sins of His servants, Merciful to them."
+    "“And whatever is in the heavens and whatever is in the earth all belongs to God alone; He forgives whom He wills” [3:129, Jalandhry's translation of the meanings, here in English], of His servants, by His mercy, “and whomever He pleases He punishes” [3:129, Jalandhry's translation of the meanings, here in English], by His justice.",
+    "“And God” – of the sins of His servants – “is forgiving” – and to them – “kind” [3:129, Jalandhry's translation of the meanings, here in English]."
    ],
-   "backTranslation": "“And whatever is in the heavens and whatever is in the earth all belongs to God alone; He forgives whom He wills” [3:129, Jalandhry's translation of the meanings, here in English], of His servants, by His mercy, and punishes whom He wills by His justice. And Allah is Forgiving of the sins of His servants, Merciful to them.",
-   "glossaryTerms": [
-    "m.allah"
-   ],
+   "backTranslation": "“And whatever is in the heavens and whatever is in the earth all belongs to God alone; He forgives whom He wills” [3:129, Jalandhry's translation of the meanings, here in English], of His servants, by His mercy, “and whomever He pleases He punishes” [3:129, Jalandhry's translation of the meanings, here in English], by His justice. “And God” – of the sins of His servants – “is forgiving” – and to them – “kind” [3:129, Jalandhry's translation of the meanings, here in English].",
+   "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -2494,8 +2527,55 @@
      "text": "اور جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے سب خدا ہی کا ہے وہ جسے چاہے بخش دے",
      "ar": "وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۚ يَغْفِرُ لِمَن يَشَاءُ",
      "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:129",
+     "sura": 3,
+     "aya": 129,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور جسے چاہے عذاب کرے",
+     "ar": "وَيُعَذِّبُ مَن يَشَاءُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:129",
+     "sura": 3,
+     "aya": 129,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور خدا",
+     "ar": "وَاللَّهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:129",
+     "sura": 3,
+     "aya": 129,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "بخشنے والا",
+     "ar": "غَفُورٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:129",
+     "sura": 3,
+     "aya": 129,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "مہربان ہے",
+     "ar": "رَّحِيمٌ",
+     "span": true
     }
-   ]
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:3:131",
@@ -2686,15 +2766,15 @@
    "id": "quran:3:160",
    "ar": "إن يمددكم الله بنصره ومعونته فلا أحد يستطيع أن يغلبكم، وإن يخذلكم فمن هذا الذي يستطيع أن ينصركم من بعد خذلانه لكم؟ وعلى الله وحده فليتوكل المؤمنون.",
    "sentences": [
-    "اگر اللہ اپنی نصرت اور مدد سے تمہیں سہارا دے تو کوئی تم پر غالب نہیں آ سکتا، اور اگر وہ تمہیں بے سہارا چھوڑ دے تو وہ کون ہے جو اس کے تمہیں بے سہارا چھوڑنے کے بعد تمہاری مدد کر سکے؟",
-    "اور مومنوں کو تنہا اللہ ہی پر بھروسا کرنا چاہیے۔"
+    "اگر اللہ اپنی نصرت اور مدد سے تمہیں سہارا دے تو کوئی تم پر غالب نہیں آ سکتا، اور اگر وہ تمہیں بے سہارا چھوڑ دے تو وہ کون ہے جو اس کے تمہیں بے سہارا چھوڑنے کے بعد اس کی طاقت رکھے کہ [تمہاری مدد کرے] (سورہ آل عمران 3:160)؟",
+    "[اور مومنوں کو چاہیئے کہ خدا ہی پر بھروسا رکھیں] (سورہ آل عمران 3:160)۔"
    ],
-   "text": "اگر اللہ اپنی نصرت اور مدد سے تمہیں سہارا دے تو کوئی تم پر غالب نہیں آ سکتا، اور اگر وہ تمہیں بے سہارا چھوڑ دے تو وہ کون ہے جو اس کے تمہیں بے سہارا چھوڑنے کے بعد تمہاری مدد کر سکے؟ اور مومنوں کو تنہا اللہ ہی پر بھروسا کرنا چاہیے۔",
+   "text": "اگر اللہ اپنی نصرت اور مدد سے تمہیں سہارا دے تو کوئی تم پر غالب نہیں آ سکتا، اور اگر وہ تمہیں بے سہارا چھوڑ دے تو وہ کون ہے جو اس کے تمہیں بے سہارا چھوڑنے کے بعد اس کی طاقت رکھے کہ [تمہاری مدد کرے] (سورہ آل عمران 3:160)؟ [اور مومنوں کو چاہیئے کہ خدا ہی پر بھروسا رکھیں] (سورہ آل عمران 3:160)۔",
    "backSentences": [
-    "If Allah supports you with His victory and help, no one can overcome you, and if He forsakes you, who is it that can help you after His forsaking you?",
-    "And the believers should rely on Allah alone."
+    "If Allah supports you with His victory and help, no one can overcome you, and if He forsakes you, who is it who, after His forsaking you, has the power to “help you” [3:160, Jalandhry's translation of the meanings, here in English]?",
+    "“And the believers ought to keep their trust in God alone” [3:160, Jalandhry's translation of the meanings, here in English]."
    ],
-   "backTranslation": "If Allah supports you with His victory and help, no one can overcome you, and if He forsakes you, who is it that can help you after His forsaking you? And the believers should rely on Allah alone.",
+   "backTranslation": "If Allah supports you with His victory and help, no one can overcome you, and if He forsakes you, who is it who, after His forsaking you, has the power to “help you” [3:160, Jalandhry's translation of the meanings, here in English]? “And the believers ought to keep their trust in God alone” [3:160, Jalandhry's translation of the meanings, here in English].",
    "glossaryTerms": [
     "m.allah",
     "m.muminun"
@@ -2702,7 +2782,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:160",
+     "sura": 3,
+     "aya": 160,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تمہاری مدد کرے",
+     "ar": "يَنصُرْكُمُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:160",
+     "sura": 3,
+     "aya": 160,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور مومنوں کو چاہیئے کہ خدا ہی پر بھروسا رکھیں",
+     "ar": "وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:162",
@@ -4382,17 +4486,17 @@
    "id": "quran:5:104",
    "ar": "وإذا قيل لهؤلاء الكفار المحرِّمين ما أحل الله: تعالوا إلى تنزيل الله وإلى رسوله ليتبين لكم الحلال والحرام، قالوا: يكفينا ما ورثناه عن آبائنا من قول وعمل، أيقولون ذلك ولو كان آباؤهم لا يعلمون شيئًا أي: لا يفهمون حقًّا ولا يعرفونه، ولا يهتدون إليه؟ فكيف يتبعونهم، والحالة هذه؟ فإنه لا يتبعهم إلا من هو أجهل منهم وأضل سبيلا.",
    "sentences": [
-    "اور جب ان کافروں سے جو اللہ کے حلال کیے ہوئے کو حرام ٹھہراتے ہیں کہا جاتا ہے: اللہ کی نازل کردہ کتاب اور اس کے رسول کی طرف آؤ تاکہ تمہارے لیے حلال اور حرام واضح ہو جائے، تو کہتے ہیں: ہمارے لیے وہی کافی ہے جو ہم نے اپنے باپ دادا سے قول اور عمل میں پایا، کیا وہ یہ کہتے ہیں چاہے ان کے باپ دادا کچھ نہ جانتے ہوں، یعنی نہ حق کو سمجھتے ہوں نہ اسے پہچانتے ہوں اور نہ اس کی طرف ہدایت پاتے ہوں؟",
+    "اور جب ان کافروں سے جو اللہ کے حلال کیے ہوئے کو حرام ٹھہراتے ہیں کہا جاتا ہے: اللہ کی نازل کردہ کتاب اور اس کے رسول کی طرف آؤ تاکہ تمہارے لیے حلال اور حرام واضح ہو جائے، تو کہتے ہیں: ہمارے لیے وہی کافی ہے جو ہم نے اپنے باپ دادا سے قول اور عمل میں پایا، کیا وہ یہ کہتے ہیں، [بھلا اگر ان کے باپ دادا نہ تو کچھ جانتے ہوں] (سورہ مائدہ 5:104)، یعنی نہ حق کو سمجھتے ہوں نہ اسے پہچانتے ہوں، [اور نہ سیدھے رستے پر ہوں] (سورہ مائدہ 5:104)، یعنی حق کی طرف؟",
     "تو وہ ان کی پیروی کیسے کرتے ہیں جبکہ یہ حال ہے؟",
     "کیونکہ ان کی پیروی وہی کرتا ہے جو ان سے بڑھ کر جاہل اور راہ سے زیادہ بھٹکا ہوا ہو۔"
    ],
-   "text": "اور جب ان کافروں سے جو اللہ کے حلال کیے ہوئے کو حرام ٹھہراتے ہیں کہا جاتا ہے: اللہ کی نازل کردہ کتاب اور اس کے رسول کی طرف آؤ تاکہ تمہارے لیے حلال اور حرام واضح ہو جائے، تو کہتے ہیں: ہمارے لیے وہی کافی ہے جو ہم نے اپنے باپ دادا سے قول اور عمل میں پایا، کیا وہ یہ کہتے ہیں چاہے ان کے باپ دادا کچھ نہ جانتے ہوں، یعنی نہ حق کو سمجھتے ہوں نہ اسے پہچانتے ہوں اور نہ اس کی طرف ہدایت پاتے ہوں؟ تو وہ ان کی پیروی کیسے کرتے ہیں جبکہ یہ حال ہے؟ کیونکہ ان کی پیروی وہی کرتا ہے جو ان سے بڑھ کر جاہل اور راہ سے زیادہ بھٹکا ہوا ہو۔",
+   "text": "اور جب ان کافروں سے جو اللہ کے حلال کیے ہوئے کو حرام ٹھہراتے ہیں کہا جاتا ہے: اللہ کی نازل کردہ کتاب اور اس کے رسول کی طرف آؤ تاکہ تمہارے لیے حلال اور حرام واضح ہو جائے، تو کہتے ہیں: ہمارے لیے وہی کافی ہے جو ہم نے اپنے باپ دادا سے قول اور عمل میں پایا، کیا وہ یہ کہتے ہیں، [بھلا اگر ان کے باپ دادا نہ تو کچھ جانتے ہوں] (سورہ مائدہ 5:104)، یعنی نہ حق کو سمجھتے ہوں نہ اسے پہچانتے ہوں، [اور نہ سیدھے رستے پر ہوں] (سورہ مائدہ 5:104)، یعنی حق کی طرف؟ تو وہ ان کی پیروی کیسے کرتے ہیں جبکہ یہ حال ہے؟ کیونکہ ان کی پیروی وہی کرتا ہے جو ان سے بڑھ کر جاہل اور راہ سے زیادہ بھٹکا ہوا ہو۔",
    "backSentences": [
-    "And when it is said to these disbelievers who forbid what Allah made lawful: Come to what Allah sent down and to His Messenger so that the lawful and unlawful become clear to you, they say: What we inherited from our fathers of word and deed is enough for us, do they say that even if their fathers knew nothing, that is, did not understand the truth nor know it nor were guided to it?",
+    "And when it is said to these disbelievers who forbid what Allah made lawful: Come to what Allah sent down and to His Messenger so that the lawful and unlawful become clear to you, they say: What we inherited from our fathers of word and deed is enough for us, do they say that, “what then if their fathers neither knew anything” [5:104, Jalandhry's translation of the meanings, here in English], that is, did not understand the truth nor know it, “and were not on the straight path” [5:104, Jalandhry's translation of the meanings, here in English], that is, toward the truth?",
     "So how do they follow them, in this state?",
     "For none follows them except one who is more ignorant than they and further astray in path."
    ],
-   "backTranslation": "And when it is said to these disbelievers who forbid what Allah made lawful: Come to what Allah sent down and to His Messenger so that the lawful and unlawful become clear to you, they say: What we inherited from our fathers of word and deed is enough for us, do they say that even if their fathers knew nothing, that is, did not understand the truth nor know it nor were guided to it? So how do they follow them, in this state? For none follows them except one who is more ignorant than they and further astray in path.",
+   "backTranslation": "And when it is said to these disbelievers who forbid what Allah made lawful: Come to what Allah sent down and to His Messenger so that the lawful and unlawful become clear to you, they say: What we inherited from our fathers of word and deed is enough for us, do they say that, “what then if their fathers neither knew anything” [5:104, Jalandhry's translation of the meanings, here in English], that is, did not understand the truth nor know it, “and were not on the straight path” [5:104, Jalandhry's translation of the meanings, here in English], that is, toward the truth? So how do they follow them, in this state? For none follows them except one who is more ignorant than they and further astray in path.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
@@ -4401,7 +4505,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:104",
+     "sura": 5,
+     "aya": 104,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "بھلا اگر ان کے باپ دادا نہ تو کچھ جانتے ہوں",
+     "ar": "أَوَلَوْ كَانَ آبَاؤُهُمْ لَا يَعْلَمُونَ شَيْئًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:104",
+     "sura": 5,
+     "aya": 104,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور نہ سیدھے رستے پر ہوں",
+     "ar": "وَلَا يَهْتَدُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:5:113",
@@ -8178,13 +8306,13 @@
    "id": "quran:15:14",
    "ar": "ولو فتحنا على كفار \"مكة\" بابًا من السماء فاستمروا صاعدين فيه حتى يشاهدوا ما في السماء من عجائب ملكوت الله، لما صدَّقوا، ولقالوا: سُحِرَتْ أبصارنا، حتى رأينا ما لم نرَ، وما نحن إلا مسحورون في عقولنا من محمد.",
    "sentences": [
-    "اور اگر ہم «مکہ» کے کافروں پر آسمان کا کوئی دروازہ کھول دیتے اور وہ اس میں چڑھتے ہی چلے جاتے یہاں تک کہ آسمان میں اللہ کی بادشاہی کے عجائبات اپنی آنکھوں سے دیکھ لیتے، تب بھی وہ تصدیق نہ کرتے، اور کہتے: ہماری نگاہوں پر جادو کر دیا گیا ہے، یہاں تک کہ ہم نے وہ دیکھا جو ہم نے نہیں دیکھا تھا، اور ہم تو محمد کی طرف سے اپنی عقلوں میں جادو کیے ہوئے لوگ ہی ہیں۔"
+    "[اوراگر ہم آسمان کا کوئی دروازہ اُن پر کھول دیں] (سورہ حجر 15:14) – یعنی «مکہ» کے کافر – اور وہ اس میں چڑھتے ہی چلے جائیں یہاں تک کہ آسمان میں اللہ کی بادشاہی کے عجائبات اپنی آنکھوں سے دیکھ لیں، تب بھی وہ تصدیق نہ کریں گے، اور کہیں گے: ہماری نگاہوں پر جادو کر دیا گیا ہے، یہاں تک کہ ہم نے وہ دیکھا جو ہم نے نہیں دیکھا تھا، اور ہم تو محمد کی طرف سے اپنی عقلوں میں جادو کیے ہوئے لوگ ہی ہیں۔"
    ],
-   "text": "اور اگر ہم «مکہ» کے کافروں پر آسمان کا کوئی دروازہ کھول دیتے اور وہ اس میں چڑھتے ہی چلے جاتے یہاں تک کہ آسمان میں اللہ کی بادشاہی کے عجائبات اپنی آنکھوں سے دیکھ لیتے، تب بھی وہ تصدیق نہ کرتے، اور کہتے: ہماری نگاہوں پر جادو کر دیا گیا ہے، یہاں تک کہ ہم نے وہ دیکھا جو ہم نے نہیں دیکھا تھا، اور ہم تو محمد کی طرف سے اپنی عقلوں میں جادو کیے ہوئے لوگ ہی ہیں۔",
+   "text": "[اوراگر ہم آسمان کا کوئی دروازہ اُن پر کھول دیں] (سورہ حجر 15:14) – یعنی «مکہ» کے کافر – اور وہ اس میں چڑھتے ہی چلے جائیں یہاں تک کہ آسمان میں اللہ کی بادشاہی کے عجائبات اپنی آنکھوں سے دیکھ لیں، تب بھی وہ تصدیق نہ کریں گے، اور کہیں گے: ہماری نگاہوں پر جادو کر دیا گیا ہے، یہاں تک کہ ہم نے وہ دیکھا جو ہم نے نہیں دیکھا تھا، اور ہم تو محمد کی طرف سے اپنی عقلوں میں جادو کیے ہوئے لوگ ہی ہیں۔",
    "backSentences": [
-    "And if We opened to the disbelievers of Makkah a door from the heaven and they kept ascending through it until they saw with their own eyes the wonders of Allah's dominion in the heaven, they would still not believe, and would say: our sight has been bewitched, until we saw what we had not seen, and we are only people bewitched in our minds by Muhammad."
+    "“And if We open some door of the sky upon them” [15:14, Jalandhry's translation of the meanings, here in English] – that is, the disbelievers of «Makkah» – and they keep ascending through it until they see with their own eyes the wonders of Allah's dominion in the heaven, even then they would not believe, and would say: our sight has been bewitched, until we saw what we had not seen, and we are only people bewitched in our minds by Muhammad."
    ],
-   "backTranslation": "And if We opened to the disbelievers of Makkah a door from the heaven and they kept ascending through it until they saw with their own eyes the wonders of Allah's dominion in the heaven, they would still not believe, and would say: our sight has been bewitched, until we saw what we had not seen, and we are only people bewitched in our minds by Muhammad.",
+   "backTranslation": "“And if We open some door of the sky upon them” [15:14, Jalandhry's translation of the meanings, here in English] – that is, the disbelievers of «Makkah» – and they keep ascending through it until they see with their own eyes the wonders of Allah's dominion in the heaven, even then they would not believe, and would say: our sight has been bewitched, until we saw what we had not seen, and we are only people bewitched in our minds by Muhammad.",
    "glossaryTerms": [
     "m.allah",
     "m.makkah"
@@ -8192,7 +8320,20 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:14",
+     "sura": 15,
+     "aya": 14,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اوراگر ہم آسمان کا کوئی دروازہ اُن پر کھول دیں",
+     "ar": "وَلَوْ فَتَحْنَا عَلَيْهِم بَابًا مِّنَ السَّمَاءِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:15:23",
@@ -9148,13 +9289,13 @@
    "id": "quran:16:31",
    "ar": "جنات إقامة لهم، يستقرون فيها، لا يخرجون منها أبدًا، تجري من تحت أشجارها وقصورها الأنهار، لهم فيها كل ما تشتهيه أنفسهم، بمثل هذا الجزاء الطيب يجزي الله أهل خشيته وتقواه الذين تقبض الملائكةُ أرواحَهم، وقلوبُهم طاهرة من الكفر، تقول الملائكة لهم: سلام عليكم، تحية خاصة لكم وسلامة من كل آفة، ادخلوا الجنة بما كنتم تعملون من الإيمان بالله والانقياد لأمره.",
    "sentences": [
-    "ان کے لیے ہمیشہ رہنے کے باغات ہیں، جن میں وہ ٹھہریں گے، اس سے کبھی نہیں نکلیں گے، ان کے درختوں اور محلات کے نیچے سے نہریں بہتی ہیں، ان کے لیے اس میں وہ سب کچھ ہے جو ان کے دل چاہیں، اسی طرح کی اچھی جزا اللہ اپنے خوف اور تقویٰ والوں کو دیتا ہے جن کی روحیں فرشتے قبض کرتے ہیں اس حال میں کہ ان کے دل کفر سے پاک ہوتے ہیں، فرشتے ان سے کہتے ہیں: تم پر سلام ہو، یہ تمہارے لیے خاص تحیت اور ہر آفت سے سلامتی ہے، جنت میں داخل ہو جاؤ اپنے ان اعمال کی وجہ سے جو تم کرتے تھے، یعنی اللہ پر ایمان اور اس کے حکم کی فرماں برداری۔"
+    "ان کے لیے ہمیشہ رہنے کے باغات ہیں، جن میں وہ ٹھہریں گے، اس سے کبھی نہیں نکلیں گے، [ان کے نیچے نہریں بہہ رہی ہیں] – یعنی ان کے درختوں اور محلات کے –، [وہاں جو چاہیں گے ان کے لیے میسر ہوگا] (سورہ نحل 16:31) – یعنی ہر چیز جس کی ان کے دل خواہش کریں –، اسی طرح کی اچھی جزا اللہ اپنے خوف اور تقویٰ والوں کو دیتا ہے جن کی روحیں فرشتے قبض کرتے ہیں اس حال میں کہ ان کے دل کفر سے پاک ہوتے ہیں، فرشتے ان سے کہتے ہیں: تم پر سلام ہو، یہ تمہارے لیے خاص تحیت اور ہر آفت سے سلامتی ہے، جنت میں داخل ہو جاؤ اپنے ان اعمال کی وجہ سے جو تم کرتے تھے، یعنی اللہ پر ایمان اور اس کے حکم کی فرماں برداری۔"
    ],
-   "text": "ان کے لیے ہمیشہ رہنے کے باغات ہیں، جن میں وہ ٹھہریں گے، اس سے کبھی نہیں نکلیں گے، ان کے درختوں اور محلات کے نیچے سے نہریں بہتی ہیں، ان کے لیے اس میں وہ سب کچھ ہے جو ان کے دل چاہیں، اسی طرح کی اچھی جزا اللہ اپنے خوف اور تقویٰ والوں کو دیتا ہے جن کی روحیں فرشتے قبض کرتے ہیں اس حال میں کہ ان کے دل کفر سے پاک ہوتے ہیں، فرشتے ان سے کہتے ہیں: تم پر سلام ہو، یہ تمہارے لیے خاص تحیت اور ہر آفت سے سلامتی ہے، جنت میں داخل ہو جاؤ اپنے ان اعمال کی وجہ سے جو تم کرتے تھے، یعنی اللہ پر ایمان اور اس کے حکم کی فرماں برداری۔",
+   "text": "ان کے لیے ہمیشہ رہنے کے باغات ہیں، جن میں وہ ٹھہریں گے، اس سے کبھی نہیں نکلیں گے، [ان کے نیچے نہریں بہہ رہی ہیں] – یعنی ان کے درختوں اور محلات کے –، [وہاں جو چاہیں گے ان کے لیے میسر ہوگا] (سورہ نحل 16:31) – یعنی ہر چیز جس کی ان کے دل خواہش کریں –، اسی طرح کی اچھی جزا اللہ اپنے خوف اور تقویٰ والوں کو دیتا ہے جن کی روحیں فرشتے قبض کرتے ہیں اس حال میں کہ ان کے دل کفر سے پاک ہوتے ہیں، فرشتے ان سے کہتے ہیں: تم پر سلام ہو، یہ تمہارے لیے خاص تحیت اور ہر آفت سے سلامتی ہے، جنت میں داخل ہو جاؤ اپنے ان اعمال کی وجہ سے جو تم کرتے تھے، یعنی اللہ پر ایمان اور اس کے حکم کی فرماں برداری۔",
    "backSentences": [
-    "For them are gardens of residence, in which they will stay and never leave, rivers flowing beneath their trees and palaces, and they have in it everything their souls desire; with such good recompense Allah repays those who fear Him and are mindful of Him, whose souls the angels take while their hearts are pure of disbelief; the angels say to them: peace be upon you, a special greeting for you and safety from every affliction, enter Paradise for what you used to do of believing in Allah and submitting to His command."
+    "For them are gardens of residence, in which they will stay and never leave, “beneath them rivers are flowing” – that is, of their trees and palaces –, “there, whatever they wish will be available to them” [16:31, Jalandhry's translation of the meanings, here in English] – that is, everything their souls desire –, with such good recompense Allah repays those who fear Him and are mindful of Him, whose souls the angels take while their hearts are pure of disbelief; the angels say to them: peace be upon you, a special greeting for you and safety from every affliction, enter Paradise for what you used to do of believing in Allah and submitting to His command."
    ],
-   "backTranslation": "For them are gardens of residence, in which they will stay and never leave, rivers flowing beneath their trees and palaces, and they have in it everything their souls desire; with such good recompense Allah repays those who fear Him and are mindful of Him, whose souls the angels take while their hearts are pure of disbelief; the angels say to them: peace be upon you, a special greeting for you and safety from every affliction, enter Paradise for what you used to do of believing in Allah and submitting to His command.",
+   "backTranslation": "For them are gardens of residence, in which they will stay and never leave, “beneath them rivers are flowing” – that is, of their trees and palaces –, “there, whatever they wish will be available to them” [16:31, Jalandhry's translation of the meanings, here in English] – that is, everything their souls desire –, with such good recompense Allah repays those who fear Him and are mindful of Him, whose souls the angels take while their hearts are pure of disbelief; the angels say to them: peace be upon you, a special greeting for you and safety from every affliction, enter Paradise for what you used to do of believing in Allah and submitting to His command.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -9164,7 +9305,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:31",
+     "sura": 16,
+     "aya": 31,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ان کے نیچے نہریں بہہ رہی ہیں",
+     "ar": "تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "16:31",
+     "sura": 16,
+     "aya": 31,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "وہاں جو چاہیں گے ان کے لیے میسر ہوگا",
+     "ar": "لَهُمْ فِيهَا مَا يَشَاءُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:16:42",
@@ -9549,13 +9714,13 @@
    "id": "quran:16:119",
    "ar": "ثم إن ربك للذين فعلوا المعاصي في حال جهلهم لعاقبتها وإيجابها لسخط الله -فكل عاص لله مخطئًا أو متعمدًا فهو جاهل بهذا الاعتبار وإن كان عالمًا بالتحريم-، ثم رجعوا إلى الله عمَّا كانوا عليه من الذنوب، وأصلحوا نفوسهم وأعمالهم، إن ربك -مِن بعد توبتهم وإصلاحهم- لَغفور لهم، رحيم بهم.",
    "sentences": [
-    "پھر آپ کا رب ان لوگوں کے لیے جنہوں نے اس حال میں گناہ کیے کہ وہ ان کے انجام اور اس کے اللہ کی ناراضی کو واجب کرنے سے ناواقف تھے، اور ہر اللہ کا نافرمان خواہ بھول کر ہو یا جان بوجھ کر اس اعتبار سے ناواقف ہے اگرچہ وہ حرمت کو جانتا ہو، پھر وہ اپنے ان گناہوں سے اللہ کی طرف لوٹ آئے جن پر وہ تھے، اور اپنے نفسوں اور اعمال کی اصلاح کر لی، تو آپ کا رب ان کی توبہ اور اصلاح کے بعد ضرور ان کو بخشنے والا، ان پر رحم کرنے والا ہے۔"
+    "پھر آپ کا رب ان لوگوں کے لیے جنہوں نے اس حال میں گناہ کیے کہ وہ ان کے انجام اور اس کے اللہ کی ناراضی کو واجب کرنے سے ناواقف تھے، اور ہر اللہ کا نافرمان خواہ بھول کر ہو یا جان بوجھ کر اس اعتبار سے ناواقف ہے اگرچہ وہ حرمت کو جانتا ہو، پھر وہ اپنے ان گناہوں سے اللہ کی طرف لوٹ آئے جن پر وہ تھے، [اور نیکوکار ہوگئے] – اپنے نفسوں اور اعمال میں –، [تو تمہارا پروردگار (ان کو) توبہ کرنے اور نیکوکار ہوجانے کے بعد بخشنے والا اور ان پر رحمت کرنے والا ہے] (سورہ نحل 16:119)۔"
    ],
-   "text": "پھر آپ کا رب ان لوگوں کے لیے جنہوں نے اس حال میں گناہ کیے کہ وہ ان کے انجام اور اس کے اللہ کی ناراضی کو واجب کرنے سے ناواقف تھے، اور ہر اللہ کا نافرمان خواہ بھول کر ہو یا جان بوجھ کر اس اعتبار سے ناواقف ہے اگرچہ وہ حرمت کو جانتا ہو، پھر وہ اپنے ان گناہوں سے اللہ کی طرف لوٹ آئے جن پر وہ تھے، اور اپنے نفسوں اور اعمال کی اصلاح کر لی، تو آپ کا رب ان کی توبہ اور اصلاح کے بعد ضرور ان کو بخشنے والا، ان پر رحم کرنے والا ہے۔",
+   "text": "پھر آپ کا رب ان لوگوں کے لیے جنہوں نے اس حال میں گناہ کیے کہ وہ ان کے انجام اور اس کے اللہ کی ناراضی کو واجب کرنے سے ناواقف تھے، اور ہر اللہ کا نافرمان خواہ بھول کر ہو یا جان بوجھ کر اس اعتبار سے ناواقف ہے اگرچہ وہ حرمت کو جانتا ہو، پھر وہ اپنے ان گناہوں سے اللہ کی طرف لوٹ آئے جن پر وہ تھے، [اور نیکوکار ہوگئے] – اپنے نفسوں اور اعمال میں –، [تو تمہارا پروردگار (ان کو) توبہ کرنے اور نیکوکار ہوجانے کے بعد بخشنے والا اور ان پر رحمت کرنے والا ہے] (سورہ نحل 16:119)۔",
    "backSentences": [
-    "Then your Lord, for those who committed sins in a state of ignorance of their outcome and of its bringing Allah's displeasure, and every disobedient person to Allah, whether mistaken or deliberate, is ignorant in this respect even if he knows the prohibition, then they returned to Allah from the sins they were in and set right their selves and deeds, your Lord, after their repentance and reform, is surely Forgiving to them, Merciful to them."
+    "Then your Lord, for those who committed sins in a state of ignorance of their outcome and of its bringing Allah's displeasure, and every disobedient person to Allah, whether mistaken or deliberate, is ignorant in this respect even if he knows the prohibition, then they returned to Allah from the sins they were in, “and became righteous” – in their selves and deeds –, “then your Lord is, (to them), after repenting and becoming righteous, forgiving and showing mercy to them” [16:119, Jalandhry's translation of the meanings, here in English]."
    ],
-   "backTranslation": "Then your Lord, for those who committed sins in a state of ignorance of their outcome and of its bringing Allah's displeasure, and every disobedient person to Allah, whether mistaken or deliberate, is ignorant in this respect even if he knows the prohibition, then they returned to Allah from the sins they were in and set right their selves and deeds, your Lord, after their repentance and reform, is surely Forgiving to them, Merciful to them.",
+   "backTranslation": "Then your Lord, for those who committed sins in a state of ignorance of their outcome and of its bringing Allah's displeasure, and every disobedient person to Allah, whether mistaken or deliberate, is ignorant in this respect even if he knows the prohibition, then they returned to Allah from the sins they were in, “and became righteous” – in their selves and deeds –, “then your Lord is, (to them), after repenting and becoming righteous, forgiving and showing mercy to them” [16:119, Jalandhry's translation of the meanings, here in English].",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
@@ -9563,7 +9728,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "16:119",
+     "sura": 16,
+     "aya": 119,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور نیکوکار ہوگئے",
+     "ar": "وَأَصْلَحُوا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "16:119",
+     "sura": 16,
+     "aya": 119,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تو تمہارا پروردگار (ان کو) توبہ کرنے اور نیکوکار ہوجانے کے بعد بخشنے والا اور ان پر رحمت کرنے والا ہے",
+     "ar": "إِنَّ رَبَّكَ مِن بَعْدِهَا لَغَفُورٌ رَّحِيمٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:16:121",
@@ -14068,18 +14257,30 @@
    "id": "quran:23:95",
    "ar": "وإننا لَقادرون على أن نريك ما نَعِدُهم من العذاب.",
    "sentences": [
-    "اور ہم یقیناً اس پر قادر ہیں کہ آپ کو وہ عذاب دکھا دیں جس کا ہم ان سے وعدہ کرتے ہیں۔"
+    "[اور جو وعدہ ہم ان سے کر رہے ہیں ہم تم کو دکھا کر ان پر نازل کرنے پر قادر ہیں] (سورہ مؤمنون 23:95)، یعنی عذاب۔"
    ],
-   "text": "اور ہم یقیناً اس پر قادر ہیں کہ آپ کو وہ عذاب دکھا دیں جس کا ہم ان سے وعدہ کرتے ہیں۔",
+   "text": "[اور جو وعدہ ہم ان سے کر رہے ہیں ہم تم کو دکھا کر ان پر نازل کرنے پر قادر ہیں] (سورہ مؤمنون 23:95)، یعنی عذاب۔",
    "backSentences": [
-    "And We are able to show you the punishment We promise them."
+    "“And indeed, We are able to show you what We have promised them.” [23:95, in the Sahih International translation], that is, the punishment."
    ],
-   "backTranslation": "And We are able to show you the punishment We promise them.",
+   "backTranslation": "“And indeed, We are able to show you what We have promised them.” [23:95, in the Sahih International translation], that is, the punishment.",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "23:95",
+     "sura": 23,
+     "aya": 95,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور جو وعدہ ہم ان سے کر رہے ہیں ہم تم کو دکھا کر ان پر نازل کرنے پر قادر ہیں",
+     "ar": "وَإِنَّا عَلَىٰ أَن نُّرِيَكَ مَا نَعِدُهُمْ لَقَادِرُونَ"
+    }
+   ]
   },
   {
    "id": "quran:23:99",
@@ -14126,33 +14327,59 @@
    "id": "quran:23:103",
    "ar": "ومن قَلَّتْ حسناته في الميزان، ورجحت سيئاته، وأعظمها الشرك، فأولئك هم الذين خابوا وخسروا أنفسهم، في نار جهنم خالدون.",
    "sentences": [
-    "اور جس کی نیکیاں ترازو میں کم ہوئیں اور اس کی برائیاں بھاری ہوئیں، جن میں سب سے بڑی شرک ہے، تو یہی لوگ ہیں جو ناکام ہوئے اور اپنے آپ کو خسارے میں ڈالا، جہنم کی آگ میں ہمیشہ رہنے والے ہیں۔"
+    "اور جس کی نیکیاں ترازو میں کم ہوئیں اور اس کی برائیاں بھاری ہوئیں، جن میں سب سے بڑی شرک ہے، [وہ لوگ ہیں جنہوں نے] – ناکامی اٹھائی اور – [اپنے تئیں خسارے میں ڈالا، ہمیشہ دوزخ میں رہیں گے] (سورہ مؤمنون 23:103)۔"
    ],
-   "text": "اور جس کی نیکیاں ترازو میں کم ہوئیں اور اس کی برائیاں بھاری ہوئیں، جن میں سب سے بڑی شرک ہے، تو یہی لوگ ہیں جو ناکام ہوئے اور اپنے آپ کو خسارے میں ڈالا، جہنم کی آگ میں ہمیشہ رہنے والے ہیں۔",
+   "text": "اور جس کی نیکیاں ترازو میں کم ہوئیں اور اس کی برائیاں بھاری ہوئیں، جن میں سب سے بڑی شرک ہے، [وہ لوگ ہیں جنہوں نے] – ناکامی اٹھائی اور – [اپنے تئیں خسارے میں ڈالا، ہمیشہ دوزخ میں رہیں گے] (سورہ مؤمنون 23:103)۔",
    "backSentences": [
-    "And whoever's good deeds are few in the scale and whose evil deeds outweigh, the greatest being shirk, those are the ones who failed and lost themselves, remaining forever in the fire of Hell."
+    "And whoever's good deeds are few in the scale and whose evil deeds outweigh, the greatest being shirk, “they are the people who” – failed and – “put themselves into loss; they will remain in Hell forever” [23:103, Jalandhry's translation of the meanings, here in English]."
    ],
-   "backTranslation": "And whoever's good deeds are few in the scale and whose evil deeds outweigh, the greatest being shirk, those are the ones who failed and lost themselves, remaining forever in the fire of Hell.",
+   "backTranslation": "And whoever's good deeds are few in the scale and whose evil deeds outweigh, the greatest being shirk, “they are the people who” – failed and – “put themselves into loss; they will remain in Hell forever” [23:103, Jalandhry's translation of the meanings, here in English].",
    "glossaryTerms": [
-    "m.jahannam",
     "m.shirk"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "23:103",
+     "sura": 23,
+     "aya": 103,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "وہ لوگ ہیں جنہوں نے",
+     "ar": "فَأُولَٰئِكَ الَّذِينَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "23:103",
+     "sura": 23,
+     "aya": 103,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اپنے تئیں خسارے میں ڈالا، ہمیشہ دوزخ میں رہیں گے",
+     "ar": "خَسِرُوا أَنفُسَهُمْ فِي جَهَنَّمَ خَالِدُونَ",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.jahannam": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:23:105",
    "ar": "يقال لهم: ألم تكن آيات القرآن تتلى عليكم في الدنيا، فكنتم بها تكذبون؟",
    "sentences": [
-    "ان سے کہا جائے گا: کیا دنیا میں قرآن کی آیات تم پر پڑھی نہیں جاتی تھیں تو تم انہیں جھٹلاتے تھے؟"
+    "ان سے کہا جائے گا: [کیا تم کو میری آیتیں پڑھ کر نہیں سنائی جاتیں تھیں] – یعنی قرآن کی، دنیا میں – [تم ان کو سنتے تھے (اور) جھٹلاتے تھے] (سورہ مؤمنون 23:105)؟"
    ],
-   "text": "ان سے کہا جائے گا: کیا دنیا میں قرآن کی آیات تم پر پڑھی نہیں جاتی تھیں تو تم انہیں جھٹلاتے تھے؟",
+   "text": "ان سے کہا جائے گا: [کیا تم کو میری آیتیں پڑھ کر نہیں سنائی جاتیں تھیں] – یعنی قرآن کی، دنیا میں – [تم ان کو سنتے تھے (اور) جھٹلاتے تھے] (سورہ مؤمنون 23:105)؟",
    "backSentences": [
-    "It will be said to them: were the verses of the Quran not recited to you in this world, and you used to deny them?"
+    "It will be said to them: “were My verses not recited to you” – that is, of the Quran, in this world – “you used to hear them (and) deny them” [23:105, Jalandhry's translation of the meanings, here in English]?"
    ],
-   "backTranslation": "It will be said to them: were the verses of the Quran not recited to you in this world, and you used to deny them?",
+   "backTranslation": "It will be said to them: “were My verses not recited to you” – that is, of the Quran, in this world – “you used to hear them (and) deny them” [23:105, Jalandhry's translation of the meanings, here in English]?",
    "glossaryTerms": [
     "m.dunya",
     "m.quran"
@@ -14160,7 +14387,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "23:105",
+     "sura": 23,
+     "aya": 105,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "کیا تم کو میری آیتیں پڑھ کر نہیں سنائی جاتیں تھیں",
+     "ar": "أَلَمْ تَكُنْ آيَاتِي تُتْلَىٰ عَلَيْكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "23:105",
+     "sura": 23,
+     "aya": 105,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تم ان کو سنتے تھے (اور) جھٹلاتے تھے",
+     "ar": "فَكُنتُم بِهَا تُكَذِّبُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:23:107",
@@ -14466,24 +14717,48 @@
    "id": "quran:24:28",
    "ar": "فإن لم تجدوا في بيوت الآخرين أحدًا فلا تدخلوها حتى يوجد مَن يأذن لكم، فإن لم يأذن، بل قال لكم: ارجعوا فارجعوا، ولا تُلحُّوا، فإن الرجوع عندئذ أطهر لكم؛ لأن للإنسان أحوالا يكره اطلاع أحد عليها. والله بما تعملون عليم، فيجازي كل عامل بعمله.",
    "sentences": [
-    "پھر اگر تم دوسروں کے گھروں میں کوئی نہ پاؤ تو ان میں داخل نہ ہو جب تک کوئی ایسا نہ پایا جائے جو تمہیں اجازت دے، پھر اگر وہ اجازت نہ دے بلکہ تم سے کہے: لوٹ جاؤ تو لوٹ جاؤ اور اصرار نہ کرو، کیونکہ اس وقت لوٹ جانا تمہارے لیے زیادہ پاکیزہ ہے؛",
+    "[اگر تم گھر میں کسی کو موجود نہ پاؤ] – یعنی دوسروں کے گھر – [تو جب تک تم کو اجازت نہ دی جائے اس میں مت داخل ہو] (سورہ نور 24:28)، یعنی اجازت دینے والا کوئی شخص وہاں موجود ہو، پھر اگر وہ اجازت نہ دے بلکہ تم سے کہے: لوٹ جاؤ تو لوٹ جاؤ اور اصرار نہ کرو، کیونکہ اس وقت لوٹ جانا تمہارے لیے زیادہ پاکیزہ ہے؛",
     "اس لیے کہ انسان کی کچھ حالتیں ہوتی ہیں جن پر کسی کا مطلع ہونا وہ ناپسند کرتا ہے۔",
     "اور اللہ تمہارے اعمال کو جاننے والا ہے، تو ہر عمل کرنے والے کو اس کے عمل کا بدلہ دے گا۔"
    ],
-   "text": "پھر اگر تم دوسروں کے گھروں میں کوئی نہ پاؤ تو ان میں داخل نہ ہو جب تک کوئی ایسا نہ پایا جائے جو تمہیں اجازت دے، پھر اگر وہ اجازت نہ دے بلکہ تم سے کہے: لوٹ جاؤ تو لوٹ جاؤ اور اصرار نہ کرو، کیونکہ اس وقت لوٹ جانا تمہارے لیے زیادہ پاکیزہ ہے؛ اس لیے کہ انسان کی کچھ حالتیں ہوتی ہیں جن پر کسی کا مطلع ہونا وہ ناپسند کرتا ہے۔ اور اللہ تمہارے اعمال کو جاننے والا ہے، تو ہر عمل کرنے والے کو اس کے عمل کا بدلہ دے گا۔",
+   "text": "[اگر تم گھر میں کسی کو موجود نہ پاؤ] – یعنی دوسروں کے گھر – [تو جب تک تم کو اجازت نہ دی جائے اس میں مت داخل ہو] (سورہ نور 24:28)، یعنی اجازت دینے والا کوئی شخص وہاں موجود ہو، پھر اگر وہ اجازت نہ دے بلکہ تم سے کہے: لوٹ جاؤ تو لوٹ جاؤ اور اصرار نہ کرو، کیونکہ اس وقت لوٹ جانا تمہارے لیے زیادہ پاکیزہ ہے؛ اس لیے کہ انسان کی کچھ حالتیں ہوتی ہیں جن پر کسی کا مطلع ہونا وہ ناپسند کرتا ہے۔ اور اللہ تمہارے اعمال کو جاننے والا ہے، تو ہر عمل کرنے والے کو اس کے عمل کا بدلہ دے گا۔",
    "backSentences": [
-    "If you do not find anyone in the houses of others, do not enter them until someone is found who permits you; and if he does not permit but says to you: go back, then go back and do not insist, for going back then is purer for you;",
+    "“If you do not find anyone present in the house” – that is, the houses of others – “then do not enter it until permission is given to you” [24:28, Jalandhry's translation of the meanings, here in English], that is, until someone who gives permission is present there; and if he does not permit but says to you: go back, then go back and do not insist, for going back then is purer for you;",
     "because a person has states of which he dislikes anyone to be aware.",
     "And Allah is Knowing of what you do, so He will recompense every doer according to his deed."
    ],
-   "backTranslation": "If you do not find anyone in the houses of others, do not enter them until someone is found who permits you; and if he does not permit but says to you: go back, then go back and do not insist, for going back then is purer for you; because a person has states of which he dislikes anyone to be aware. And Allah is Knowing of what you do, so He will recompense every doer according to his deed.",
+   "backTranslation": "“If you do not find anyone present in the house” – that is, the houses of others – “then do not enter it until permission is given to you” [24:28, Jalandhry's translation of the meanings, here in English], that is, until someone who gives permission is present there; and if he does not permit but says to you: go back, then go back and do not insist, for going back then is purer for you; because a person has states of which he dislikes anyone to be aware. And Allah is Knowing of what you do, so He will recompense every doer according to his deed.",
    "glossaryTerms": [
     "m.allah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:28",
+     "sura": 24,
+     "aya": 28,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اگر تم گھر میں کسی کو موجود نہ پاؤ",
+     "ar": "فَإِن لَّمْ تَجِدُوا فِيهَا أَحَدًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "24:28",
+     "sura": 24,
+     "aya": 28,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تو جب تک تم کو اجازت نہ دی جائے اس میں مت داخل ہو",
+     "ar": "فَلَا تَدْخُلُوهَا حَتَّىٰ يُؤْذَنَ لَكُمْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:24:34",
@@ -18953,21 +19228,69 @@
    "id": "quran:33:63",
    "ar": "يسألك الناس -أيها الرسول- عن وقت القيامة استبعادًا وتكذيبًا، قل لهم: إنما علم الساعة عند الله، وما يدريك -أيها الرسول- لعل زمانها قريب؟",
    "sentences": [
-    "لوگ آپ سے، اے رسول، قیامت کے وقت کے بارے میں پوچھتے ہیں، اسے بعید سمجھتے اور جھٹلاتے ہوئے؛ ان سے کہہ دیجیے: اس گھڑی کا علم تو صرف اللہ کے پاس ہے، اور آپ کو، اے رسول، کیا خبر کہ شاید اس کا وقت قریب ہو؟"
+    "لوگ آپ سے، اے رسول، قیامت کے وقت کے بارے میں پوچھتے ہیں، اسے بعید سمجھتے اور جھٹلاتے ہوئے؛ ان سے کہہ دیجیے: [اس کا علم] – یعنی قیامت کی گھڑی کا – [خدا ہی کو ہے]، [اور تمہیں کیا معلوم ہے] – اے رسول – [شاید قیامت قریب ہی آگئی ہو] (سورہ احزاب 33:63)؟"
    ],
-   "text": "لوگ آپ سے، اے رسول، قیامت کے وقت کے بارے میں پوچھتے ہیں، اسے بعید سمجھتے اور جھٹلاتے ہوئے؛ ان سے کہہ دیجیے: اس گھڑی کا علم تو صرف اللہ کے پاس ہے، اور آپ کو، اے رسول، کیا خبر کہ شاید اس کا وقت قریب ہو؟",
+   "text": "لوگ آپ سے، اے رسول، قیامت کے وقت کے بارے میں پوچھتے ہیں، اسے بعید سمجھتے اور جھٹلاتے ہوئے؛ ان سے کہہ دیجیے: [اس کا علم] – یعنی قیامت کی گھڑی کا – [خدا ہی کو ہے]، [اور تمہیں کیا معلوم ہے] – اے رسول – [شاید قیامت قریب ہی آگئی ہو] (سورہ احزاب 33:63)؟",
    "backSentences": [
-    "People ask you, O Messenger, about the time of the Resurrection, thinking it far off and denying it; say to them: the knowledge of the Hour is only with Allah, and what do you know, O Messenger, perhaps its time is near?"
+    "People ask you, O Messenger, about the time of the Resurrection, thinking it far off and denying it; say to them: “the knowledge of it” – that is, of the Hour – “is with God alone”, “and what do you know” – O Messenger – “perhaps the Resurrection has come near” [33:63, Jalandhry's translation of the meanings, here in English]?"
    ],
-   "backTranslation": "People ask you, O Messenger, about the time of the Resurrection, thinking it far off and denying it; say to them: the knowledge of the Hour is only with Allah, and what do you know, O Messenger, perhaps its time is near?",
+   "backTranslation": "People ask you, O Messenger, about the time of the Resurrection, thinking it far off and denying it; say to them: “the knowledge of it” – that is, of the Hour – “is with God alone”, “and what do you know” – O Messenger – “perhaps the Resurrection has come near” [33:63, Jalandhry's translation of the meanings, here in English]?",
    "glossaryTerms": [
-    "m.allah",
     "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "33:63",
+     "sura": 33,
+     "aya": 63,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اس کا علم",
+     "ar": "إِنَّمَا عِلْمُهَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "33:63",
+     "sura": 33,
+     "aya": 63,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "خدا ہی کو ہے",
+     "ar": "عِندَ اللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "33:63",
+     "sura": 33,
+     "aya": 63,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور تمہیں کیا معلوم ہے",
+     "ar": "وَمَا يُدْرِيكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "33:63",
+     "sura": 33,
+     "aya": 63,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "شاید قیامت قریب ہی آگئی ہو",
+     "ar": "لَعَلَّ السَّاعَةَ تَكُونُ قَرِيبًا",
+     "span": true
+    }
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah's human translation (Jalandhry, source أ) quoted verbatim (decisions 65, 185)"
+   }
   },
   {
    "id": "quran:33:64",
@@ -21275,16 +21598,16 @@
     "اور ہم نے الیاس کے لیے ان کے بعد آنے والی قوموں میں اچھا ذکر باقی رکھا۔",
     "اللہ کی طرف سے سلام ہے اور الیاس کی تعریف ہے۔",
     "اور جس طرح ہم نے الیاس کو ان کی اطاعت پر اچھا بدلہ دیا، اسی طرح ہم اپنے مومن بندوں میں سے نیکی کرنے والوں کو بدلہ دیتے ہیں۔",
-    "بے شک وہ اللہ کے ان مومن بندوں میں سے تھے جو اس کے لیے مخلص ہیں اور اس کے احکام پر عمل کرنے والے ہیں۔"
+    "[بےشک وہ ہمارے مومن بندوں میں سے تھے] (سورہ صافات 37:132) – یعنی اللہ کے – جو اس کے لیے مخلص ہیں اور اس کے احکام پر عمل کرنے والے ہیں۔"
    ],
-   "text": "اور ہم نے الیاس کے لیے ان کے بعد آنے والی قوموں میں اچھا ذکر باقی رکھا۔ اللہ کی طرف سے سلام ہے اور الیاس کی تعریف ہے۔ اور جس طرح ہم نے الیاس کو ان کی اطاعت پر اچھا بدلہ دیا، اسی طرح ہم اپنے مومن بندوں میں سے نیکی کرنے والوں کو بدلہ دیتے ہیں۔ بے شک وہ اللہ کے ان مومن بندوں میں سے تھے جو اس کے لیے مخلص ہیں اور اس کے احکام پر عمل کرنے والے ہیں۔",
+   "text": "اور ہم نے الیاس کے لیے ان کے بعد آنے والی قوموں میں اچھا ذکر باقی رکھا۔ اللہ کی طرف سے سلام ہے اور الیاس کی تعریف ہے۔ اور جس طرح ہم نے الیاس کو ان کی اطاعت پر اچھا بدلہ دیا، اسی طرح ہم اپنے مومن بندوں میں سے نیکی کرنے والوں کو بدلہ دیتے ہیں۔ [بےشک وہ ہمارے مومن بندوں میں سے تھے] (سورہ صافات 37:132) – یعنی اللہ کے – جو اس کے لیے مخلص ہیں اور اس کے احکام پر عمل کرنے والے ہیں۔",
    "backSentences": [
     "And We kept for Ilyas a good mention among the nations after him.",
     "A greeting from Allah and praise for Ilyas.",
     "And just as We gave Ilyas a good reward for his obedience, We reward those who do good among Our believing servants.",
-    "Indeed he was among Allah's believing servants who are sincere to Him and act on His commands."
+    "“Indeed, he was of Our believing servants.” [37:132, in the Sahih International translation] – that is, Allah's – who are sincere to Him and act on His commands."
    ],
-   "backTranslation": "And We kept for Ilyas a good mention among the nations after him. A greeting from Allah and praise for Ilyas. And just as We gave Ilyas a good reward for his obedience, We reward those who do good among Our believing servants. Indeed he was among Allah's believing servants who are sincere to Him and act on His commands.",
+   "backTranslation": "And We kept for Ilyas a good mention among the nations after him. A greeting from Allah and praise for Ilyas. And just as We gave Ilyas a good reward for his obedience, We reward those who do good among Our believing servants. “Indeed, he was of Our believing servants.” [37:132, in the Sahih International translation] – that is, Allah's – who are sincere to Him and act on His commands.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun"
@@ -21292,7 +21615,19 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:132",
+     "sura": 37,
+     "aya": 132,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "بےشک وہ ہمارے مومن بندوں میں سے تھے",
+     "ar": "إِنَّهُ مِنْ عِبَادِنَا الْمُؤْمِنِينَ"
+    }
+   ]
   },
   {
    "id": "quran:37:131",
@@ -21301,16 +21636,16 @@
     "اور ہم نے الیاس کے لیے ان کے بعد آنے والی قوموں میں اچھا ذکر باقی رکھا۔",
     "اللہ کی طرف سے سلام ہے اور الیاس کی تعریف ہے۔",
     "اور جس طرح ہم نے الیاس کو ان کی اطاعت پر اچھا بدلہ دیا، اسی طرح ہم اپنے مومن بندوں میں سے نیکی کرنے والوں کو بدلہ دیتے ہیں۔",
-    "بے شک وہ اللہ کے ان مومن بندوں میں سے تھے جو اس کے لیے مخلص ہیں اور اس کے احکام پر عمل کرنے والے ہیں۔"
+    "[بےشک وہ ہمارے مومن بندوں میں سے تھے] (سورہ صافات 37:132) – یعنی اللہ کے – جو اس کے لیے مخلص ہیں اور اس کے احکام پر عمل کرنے والے ہیں۔"
    ],
-   "text": "اور ہم نے الیاس کے لیے ان کے بعد آنے والی قوموں میں اچھا ذکر باقی رکھا۔ اللہ کی طرف سے سلام ہے اور الیاس کی تعریف ہے۔ اور جس طرح ہم نے الیاس کو ان کی اطاعت پر اچھا بدلہ دیا، اسی طرح ہم اپنے مومن بندوں میں سے نیکی کرنے والوں کو بدلہ دیتے ہیں۔ بے شک وہ اللہ کے ان مومن بندوں میں سے تھے جو اس کے لیے مخلص ہیں اور اس کے احکام پر عمل کرنے والے ہیں۔",
+   "text": "اور ہم نے الیاس کے لیے ان کے بعد آنے والی قوموں میں اچھا ذکر باقی رکھا۔ اللہ کی طرف سے سلام ہے اور الیاس کی تعریف ہے۔ اور جس طرح ہم نے الیاس کو ان کی اطاعت پر اچھا بدلہ دیا، اسی طرح ہم اپنے مومن بندوں میں سے نیکی کرنے والوں کو بدلہ دیتے ہیں۔ [بےشک وہ ہمارے مومن بندوں میں سے تھے] (سورہ صافات 37:132) – یعنی اللہ کے – جو اس کے لیے مخلص ہیں اور اس کے احکام پر عمل کرنے والے ہیں۔",
    "backSentences": [
     "And We kept for Ilyas a good mention among the nations after him.",
     "A greeting from Allah and praise for Ilyas.",
     "And just as We gave Ilyas a good reward for his obedience, We reward those who do good among Our believing servants.",
-    "Indeed he was among Allah's believing servants who are sincere to Him and act on His commands."
+    "“Indeed, he was of Our believing servants.” [37:132, in the Sahih International translation] – that is, Allah's – who are sincere to Him and act on His commands."
    ],
-   "backTranslation": "And We kept for Ilyas a good mention among the nations after him. A greeting from Allah and praise for Ilyas. And just as We gave Ilyas a good reward for his obedience, We reward those who do good among Our believing servants. Indeed he was among Allah's believing servants who are sincere to Him and act on His commands.",
+   "backTranslation": "And We kept for Ilyas a good mention among the nations after him. A greeting from Allah and praise for Ilyas. And just as We gave Ilyas a good reward for his obedience, We reward those who do good among Our believing servants. “Indeed, he was of Our believing servants.” [37:132, in the Sahih International translation] – that is, Allah's – who are sincere to Him and act on His commands.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun"
@@ -21318,7 +21653,19 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:132",
+     "sura": 37,
+     "aya": 132,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "بےشک وہ ہمارے مومن بندوں میں سے تھے",
+     "ar": "إِنَّهُ مِنْ عِبَادِنَا الْمُؤْمِنِينَ"
+    }
+   ]
   },
   {
    "id": "quran:37:133",
@@ -23211,13 +23558,13 @@
    "id": "quran:41:32",
    "ar": "وتقول لهم الملائكة: نحن أنصاركم في الحياة الدنيا، نسددكم ونحفظكم بأمر الله، وكذلك نكون معكم في الآخرة، ولكم في الجنة كل ما تشتهيه أنفسكم مما تختارونه، وتَقَرُّ به أعينكم، ومهما طلبتم من شيء وجدتموه بين أيديكم ضيافة وإنعامًا لكم مِن غفور لذنوبكم، رحيم بكم.",
    "sentences": [
-    "اور فرشتے ان سے کہتے ہیں: ہم دنیا کی زندگی میں تمہارے مددگار ہیں، اللہ کے حکم سے تمہیں سیدھی راہ پر رکھتے اور تمہاری حفاظت کرتے ہیں، اور اسی طرح آخرت میں بھی تمہارے ساتھ ہوں گے، اور تمہارے لیے جنت میں وہ سب کچھ ہے جس کی تمہارے دل خواہش کریں، جسے تم چن لو اور جس سے تمہاری آنکھیں ٹھنڈی ہوں، اور تم جو چیز بھی مانگو گے اسے اپنے سامنے پاؤ گے، تمہاری مہمانی اور انعام کے طور پر، اس کی طرف سے جو تمہارے گناہوں کو بخشنے والا اور تم پر رحم کرنے والا ہے۔"
+    "اور فرشتے ان سے کہتے ہیں: ہم دنیا کی زندگی میں تمہارے مددگار ہیں، اللہ کے حکم سے تمہیں سیدھی راہ پر رکھتے اور تمہاری حفاظت کرتے ہیں، اور اسی طرح [آخرت میں بھی] (سورہ فصلت 41:31) تمہارے ساتھ ہوں گے، [اور وہاں] – یعنی جنت – [جس (نعمت) کو تمہارا جی چاہے گا تم کو (ملے گی)] (سورہ فصلت 41:31)، جسے تم چن لو اور جس سے تمہاری آنکھیں ٹھنڈی ہوں، اور تم جو چیز بھی مانگو گے اسے اپنے سامنے پاؤ گے، تمہاری مہمانی اور انعام کے طور پر، اس کی طرف سے جو تمہارے گناہوں کو بخشنے والا اور تم پر رحم کرنے والا ہے۔"
    ],
-   "text": "اور فرشتے ان سے کہتے ہیں: ہم دنیا کی زندگی میں تمہارے مددگار ہیں، اللہ کے حکم سے تمہیں سیدھی راہ پر رکھتے اور تمہاری حفاظت کرتے ہیں، اور اسی طرح آخرت میں بھی تمہارے ساتھ ہوں گے، اور تمہارے لیے جنت میں وہ سب کچھ ہے جس کی تمہارے دل خواہش کریں، جسے تم چن لو اور جس سے تمہاری آنکھیں ٹھنڈی ہوں، اور تم جو چیز بھی مانگو گے اسے اپنے سامنے پاؤ گے، تمہاری مہمانی اور انعام کے طور پر، اس کی طرف سے جو تمہارے گناہوں کو بخشنے والا اور تم پر رحم کرنے والا ہے۔",
+   "text": "اور فرشتے ان سے کہتے ہیں: ہم دنیا کی زندگی میں تمہارے مددگار ہیں، اللہ کے حکم سے تمہیں سیدھی راہ پر رکھتے اور تمہاری حفاظت کرتے ہیں، اور اسی طرح [آخرت میں بھی] (سورہ فصلت 41:31) تمہارے ساتھ ہوں گے، [اور وہاں] – یعنی جنت – [جس (نعمت) کو تمہارا جی چاہے گا تم کو (ملے گی)] (سورہ فصلت 41:31)، جسے تم چن لو اور جس سے تمہاری آنکھیں ٹھنڈی ہوں، اور تم جو چیز بھی مانگو گے اسے اپنے سامنے پاؤ گے، تمہاری مہمانی اور انعام کے طور پر، اس کی طرف سے جو تمہارے گناہوں کو بخشنے والا اور تم پر رحم کرنے والا ہے۔",
    "backSentences": [
-    "And the angels say to them: we are your helpers in worldly life, we guide you aright and protect you by Allah's command, and likewise we will be with you in the Hereafter, and for you in Paradise is everything your souls desire, which you choose and with which your eyes are cooled, and whatever you ask for you will find before you, as hospitality and bounty for you, from the One who forgives your sins and is merciful to you."
+    "And the angels say to them: we are your helpers in worldly life, we guide you aright and protect you by Allah's command, and likewise “in the Hereafter too” [41:31, Jalandhry's translation of the meanings, here in English] we will be with you, “and there” – that is, Paradise – “whatever (blessing) your heart desires, (you will get)” [41:31, Jalandhry's translation of the meanings, here in English], which you choose and with which your eyes are cooled, and whatever you ask for you will find before you, as hospitality and bounty for you, from the One who forgives your sins and is merciful to you."
    ],
-   "backTranslation": "And the angels say to them: we are your helpers in worldly life, we guide you aright and protect you by Allah's command, and likewise we will be with you in the Hereafter, and for you in Paradise is everything your souls desire, which you choose and with which your eyes are cooled, and whatever you ask for you will find before you, as hospitality and bounty for you, from the One who forgives your sins and is merciful to you.",
+   "backTranslation": "And the angels say to them: we are your helpers in worldly life, we guide you aright and protect you by Allah's command, and likewise “in the Hereafter too” [41:31, Jalandhry's translation of the meanings, here in English] we will be with you, “and there” – that is, Paradise – “whatever (blessing) your heart desires, (you will get)” [41:31, Jalandhry's translation of the meanings, here in English], which you choose and with which your eyes are cooled, and whatever you ask for you will find before you, as hospitality and bounty for you, from the One who forgives your sins and is merciful to you.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -23228,7 +23575,42 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "41:31",
+     "sura": 41,
+     "aya": 31,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "آخرت میں بھی",
+     "ar": "وَفِي الْآخِرَةِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "41:31",
+     "sura": 41,
+     "aya": 31,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور وہاں",
+     "ar": "وَلَكُمْ فِيهَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "41:31",
+     "sura": 41,
+     "aya": 31,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جس (نعمت) کو تمہارا جی چاہے گا تم کو (ملے گی)",
+     "ar": "مَا تَشْتَهِي أَنفُسُكُمْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:41:38",
@@ -24209,12 +24591,12 @@
     "اس رات میں لوح محفوظ سے فرشتوں میں سے لکھنے والوں کی طرف ہر محکم معاملے کا فیصلہ کیا جاتا اور اسے الگ الگ کیا جاتا ہے، یعنی اس سال کی موتیں اور رزق، اور اس کے سوا جو اس سال میں اس کے آخر تک ہوگا، نہ اسے بدلا جاتا ہے نہ تبدیل کیا جاتا ہے۔",
     "یہ حکمت والا معاملہ ہماری طرف سے ایک معاملہ ہے، پس جو کچھ ہوتا ہے اور جسے اللہ تعالیٰ مقدر کرتا ہے اور جو وحی کرتا ہے وہ سب اس کے حکم، اس کی اجازت اور اس کے علم سے ہے۔",
     "ہم لوگوں کی طرف رسول بھیجنے والے تھے، محمد اور ان سے پہلے رسولوں کو؛",
-    "یہ آپ کے رب کی طرف سے رحمت ہے، اے رسول، ان لوگوں پر جن کی طرف رسول بھیجے گئے۔",
-    "بے شک وہی سننے والا ہے جو تمام آوازیں سنتا ہے، اپنی مخلوق کے تمام ظاہری اور باطنی معاملات کو جاننے والا ہے۔",
+    "یہ [تمہارے پروردگار کی رحمت ہے] (سورہ دخان 44:6) – اے رسول، ان لوگوں پر جن کی طرف رسول بھیجے گئے –۔",
+    "[وہ تو سننے والا] – جو تمام آوازیں سنتا ہے، اور اپنی مخلوق کے تمام ظاہری اور باطنی معاملات کو – [جاننے والا ہے] (سورہ دخان 44:6)۔",
     "آسمانوں اور زمین اور ان دونوں کے درمیان کی تمام چیزوں کا پیدا کرنے والا؛ اگر تم اس پر یقین رکھتے ہو تو جان لو کہ مخلوقات کا رب ہی ان کا سچا معبود ہے۔",
     "اس کے سوا کوئی عبادت کے لائق معبود نہیں، وہ اکیلا ہے اس کا کوئی شریک نہیں، [(وہی) جِلاتا ہے اور (وہی) مارتا ہے۔ وہی تمہارا اور تمہارے باپ دادا کا پروردگار ہے] (سورہ دخان 44:8)، پس تم اسی کی عبادت کرو، اپنے ان معبودوں کی نہیں جو نہ نقصان پر قدرت رکھتے ہیں نہ نفع پر۔"
    ],
-   "text": "اللہ تعالیٰ نے اس قرآن کی قسم کھائی جو لفظ اور معنی کے اعتبار سے واضح ہے۔ [ہم نے اس کو مبارک رات میں نازل فرمایا] (سورہ دخان 44:3)، یعنی شب قدر میں، جو بہت سی بھلائیوں والی ہے، اور وہ رمضان میں ہے۔ ہم لوگوں کو اس چیز سے ڈرانے والے تھے جو ان کے لیے نفع مند اور نقصان دہ ہے، اور یہ رسولوں کو بھیج کر اور کتابیں نازل کر کے ہوا؛ تاکہ اللہ کی حجت اس کے بندوں پر قائم ہو۔ اس رات میں لوح محفوظ سے فرشتوں میں سے لکھنے والوں کی طرف ہر محکم معاملے کا فیصلہ کیا جاتا اور اسے الگ الگ کیا جاتا ہے، یعنی اس سال کی موتیں اور رزق، اور اس کے سوا جو اس سال میں اس کے آخر تک ہوگا، نہ اسے بدلا جاتا ہے نہ تبدیل کیا جاتا ہے۔ یہ حکمت والا معاملہ ہماری طرف سے ایک معاملہ ہے، پس جو کچھ ہوتا ہے اور جسے اللہ تعالیٰ مقدر کرتا ہے اور جو وحی کرتا ہے وہ سب اس کے حکم، اس کی اجازت اور اس کے علم سے ہے۔ ہم لوگوں کی طرف رسول بھیجنے والے تھے، محمد اور ان سے پہلے رسولوں کو؛ یہ آپ کے رب کی طرف سے رحمت ہے، اے رسول، ان لوگوں پر جن کی طرف رسول بھیجے گئے۔ بے شک وہی سننے والا ہے جو تمام آوازیں سنتا ہے، اپنی مخلوق کے تمام ظاہری اور باطنی معاملات کو جاننے والا ہے۔ آسمانوں اور زمین اور ان دونوں کے درمیان کی تمام چیزوں کا پیدا کرنے والا؛ اگر تم اس پر یقین رکھتے ہو تو جان لو کہ مخلوقات کا رب ہی ان کا سچا معبود ہے۔ اس کے سوا کوئی عبادت کے لائق معبود نہیں، وہ اکیلا ہے اس کا کوئی شریک نہیں، [(وہی) جِلاتا ہے اور (وہی) مارتا ہے۔ وہی تمہارا اور تمہارے باپ دادا کا پروردگار ہے] (سورہ دخان 44:8)، پس تم اسی کی عبادت کرو، اپنے ان معبودوں کی نہیں جو نہ نقصان پر قدرت رکھتے ہیں نہ نفع پر۔",
+   "text": "اللہ تعالیٰ نے اس قرآن کی قسم کھائی جو لفظ اور معنی کے اعتبار سے واضح ہے۔ [ہم نے اس کو مبارک رات میں نازل فرمایا] (سورہ دخان 44:3)، یعنی شب قدر میں، جو بہت سی بھلائیوں والی ہے، اور وہ رمضان میں ہے۔ ہم لوگوں کو اس چیز سے ڈرانے والے تھے جو ان کے لیے نفع مند اور نقصان دہ ہے، اور یہ رسولوں کو بھیج کر اور کتابیں نازل کر کے ہوا؛ تاکہ اللہ کی حجت اس کے بندوں پر قائم ہو۔ اس رات میں لوح محفوظ سے فرشتوں میں سے لکھنے والوں کی طرف ہر محکم معاملے کا فیصلہ کیا جاتا اور اسے الگ الگ کیا جاتا ہے، یعنی اس سال کی موتیں اور رزق، اور اس کے سوا جو اس سال میں اس کے آخر تک ہوگا، نہ اسے بدلا جاتا ہے نہ تبدیل کیا جاتا ہے۔ یہ حکمت والا معاملہ ہماری طرف سے ایک معاملہ ہے، پس جو کچھ ہوتا ہے اور جسے اللہ تعالیٰ مقدر کرتا ہے اور جو وحی کرتا ہے وہ سب اس کے حکم، اس کی اجازت اور اس کے علم سے ہے۔ ہم لوگوں کی طرف رسول بھیجنے والے تھے، محمد اور ان سے پہلے رسولوں کو؛ یہ [تمہارے پروردگار کی رحمت ہے] (سورہ دخان 44:6) – اے رسول، ان لوگوں پر جن کی طرف رسول بھیجے گئے –۔ [وہ تو سننے والا] – جو تمام آوازیں سنتا ہے، اور اپنی مخلوق کے تمام ظاہری اور باطنی معاملات کو – [جاننے والا ہے] (سورہ دخان 44:6)۔ آسمانوں اور زمین اور ان دونوں کے درمیان کی تمام چیزوں کا پیدا کرنے والا؛ اگر تم اس پر یقین رکھتے ہو تو جان لو کہ مخلوقات کا رب ہی ان کا سچا معبود ہے۔ اس کے سوا کوئی عبادت کے لائق معبود نہیں، وہ اکیلا ہے اس کا کوئی شریک نہیں، [(وہی) جِلاتا ہے اور (وہی) مارتا ہے۔ وہی تمہارا اور تمہارے باپ دادا کا پروردگار ہے] (سورہ دخان 44:8)، پس تم اسی کی عبادت کرو، اپنے ان معبودوں کی نہیں جو نہ نقصان پر قدرت رکھتے ہیں نہ نفع پر۔",
    "backSentences": [
     "Allah, the Exalted, swore by the Quran, which is clear in wording and meaning.",
     "“We sent it down in a blessed night” [44:3, Jalandhry's translation of the meanings, here in English], that is, in the Night of Decree, rich in good things, and it is in Ramadan.",
@@ -24223,12 +24605,12 @@
     "In it every firm matter is decreed and separated out from the Preserved Tablet to the scribes among the angels, namely the deaths and provisions of that year, and other than that what will happen in it until its end; it is neither replaced nor changed.",
     "This wise matter is a matter from Us, so everything that happens and that Allah, the Exalted, decrees and that He reveals is by His command, His permission and His knowledge.",
     "We were sending messengers to people, Muhammad and those before him;",
-    "as a mercy from your Lord, O Messenger, upon those to whom they were sent.",
-    "Indeed He is the Hearing who hears all voices, the Knowing of all the outward and inward affairs of His creation.",
+    "This “is your Lord's mercy” [44:6, Jalandhry's translation of the meanings, here in English] – O Messenger, upon those to whom messengers were sent –.",
+    "“He indeed is the Hearer” – who hears all voices, and of all the outward and inward affairs of His creation – “is the Knower” [44:6, Jalandhry's translation of the meanings, here in English].",
     "The Creator of the heavens and the earth and of all things between them; if you are certain of that, then know that the Lord of the creatures is their true god.",
     "There is no god worthy of worship but Him, He is alone, He has no partner, “(He alone) gives life and (He alone) causes death; He is your Lord and the Lord of your forefathers” [44:8, Jalandhry's translation of the meanings, here in English], so worship Him, not your gods who have no power over harm or benefit."
    ],
-   "backTranslation": "Allah, the Exalted, swore by the Quran, which is clear in wording and meaning. “We sent it down in a blessed night” [44:3, Jalandhry's translation of the meanings, here in English], that is, in the Night of Decree, rich in good things, and it is in Ramadan. We were warning people of what benefits them and harms them, and that was by sending messengers and sending down books; so that Allah's proof be established against His servants. In it every firm matter is decreed and separated out from the Preserved Tablet to the scribes among the angels, namely the deaths and provisions of that year, and other than that what will happen in it until its end; it is neither replaced nor changed. This wise matter is a matter from Us, so everything that happens and that Allah, the Exalted, decrees and that He reveals is by His command, His permission and His knowledge. We were sending messengers to people, Muhammad and those before him; as a mercy from your Lord, O Messenger, upon those to whom they were sent. Indeed He is the Hearing who hears all voices, the Knowing of all the outward and inward affairs of His creation. The Creator of the heavens and the earth and of all things between them; if you are certain of that, then know that the Lord of the creatures is their true god. There is no god worthy of worship but Him, He is alone, He has no partner, “(He alone) gives life and (He alone) causes death; He is your Lord and the Lord of your forefathers” [44:8, Jalandhry's translation of the meanings, here in English], so worship Him, not your gods who have no power over harm or benefit.",
+   "backTranslation": "Allah, the Exalted, swore by the Quran, which is clear in wording and meaning. “We sent it down in a blessed night” [44:3, Jalandhry's translation of the meanings, here in English], that is, in the Night of Decree, rich in good things, and it is in Ramadan. We were warning people of what benefits them and harms them, and that was by sending messengers and sending down books; so that Allah's proof be established against His servants. In it every firm matter is decreed and separated out from the Preserved Tablet to the scribes among the angels, namely the deaths and provisions of that year, and other than that what will happen in it until its end; it is neither replaced nor changed. This wise matter is a matter from Us, so everything that happens and that Allah, the Exalted, decrees and that He reveals is by His command, His permission and His knowledge. We were sending messengers to people, Muhammad and those before him; This “is your Lord's mercy” [44:6, Jalandhry's translation of the meanings, here in English] – O Messenger, upon those to whom messengers were sent –. “He indeed is the Hearer” – who hears all voices, and of all the outward and inward affairs of His creation – “is the Knower” [44:6, Jalandhry's translation of the meanings, here in English]. The Creator of the heavens and the earth and of all things between them; if you are certain of that, then know that the Lord of the creatures is their true god. There is no god worthy of worship but Him, He is alone, He has no partner, “(He alone) gives life and (He alone) causes death; He is your Lord and the Lord of your forefathers” [44:8, Jalandhry's translation of the meanings, here in English], so worship Him, not your gods who have no power over harm or benefit.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -24255,6 +24637,39 @@
     },
     {
      "kind": "ayah",
+     "ref": "44:6",
+     "sura": 44,
+     "aya": 6,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تمہارے پروردگار کی رحمت ہے",
+     "ar": "رَحْمَةً مِّن رَّبِّكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "44:6",
+     "sura": 44,
+     "aya": 6,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "وہ تو سننے والا",
+     "ar": "إِنَّهُ هُوَ السَّمِيعُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "44:6",
+     "sura": 44,
+     "aya": 6,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جاننے والا ہے",
+     "ar": "الْعَلِيمُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
      "ref": "44:8",
      "sura": 44,
      "aya": 8,
@@ -24277,12 +24692,12 @@
     "اس رات میں لوح محفوظ سے فرشتوں میں سے لکھنے والوں کی طرف ہر محکم معاملے کا فیصلہ کیا جاتا اور اسے الگ الگ کیا جاتا ہے، یعنی اس سال کی موتیں اور رزق، اور اس کے سوا جو اس سال میں اس کے آخر تک ہوگا، نہ اسے بدلا جاتا ہے نہ تبدیل کیا جاتا ہے۔",
     "یہ حکمت والا معاملہ ہماری طرف سے ایک معاملہ ہے، پس جو کچھ ہوتا ہے اور جسے اللہ تعالیٰ مقدر کرتا ہے اور جو وحی کرتا ہے وہ سب اس کے حکم، اس کی اجازت اور اس کے علم سے ہے۔",
     "ہم لوگوں کی طرف رسول بھیجنے والے تھے، محمد اور ان سے پہلے رسولوں کو؛",
-    "یہ آپ کے رب کی طرف سے رحمت ہے، اے رسول، ان لوگوں پر جن کی طرف رسول بھیجے گئے۔",
-    "بے شک وہی سننے والا ہے جو تمام آوازیں سنتا ہے، اپنی مخلوق کے تمام ظاہری اور باطنی معاملات کو جاننے والا ہے۔",
+    "یہ [تمہارے پروردگار کی رحمت ہے] (سورہ دخان 44:6) – اے رسول، ان لوگوں پر جن کی طرف رسول بھیجے گئے –۔",
+    "[وہ تو سننے والا] – جو تمام آوازیں سنتا ہے، اور اپنی مخلوق کے تمام ظاہری اور باطنی معاملات کو – [جاننے والا ہے] (سورہ دخان 44:6)۔",
     "آسمانوں اور زمین اور ان دونوں کے درمیان کی تمام چیزوں کا پیدا کرنے والا؛ اگر تم اس پر یقین رکھتے ہو تو جان لو کہ مخلوقات کا رب ہی ان کا سچا معبود ہے۔",
     "اس کے سوا کوئی عبادت کے لائق معبود نہیں، وہ اکیلا ہے اس کا کوئی شریک نہیں، [(وہی) جِلاتا ہے اور (وہی) مارتا ہے۔ وہی تمہارا اور تمہارے باپ دادا کا پروردگار ہے] (سورہ دخان 44:8)، پس تم اسی کی عبادت کرو، اپنے ان معبودوں کی نہیں جو نہ نقصان پر قدرت رکھتے ہیں نہ نفع پر۔"
    ],
-   "text": "اللہ تعالیٰ نے اس قرآن کی قسم کھائی جو لفظ اور معنی کے اعتبار سے واضح ہے۔ [ہم نے اس کو مبارک رات میں نازل فرمایا] (سورہ دخان 44:3)، یعنی شب قدر میں، جو بہت سی بھلائیوں والی ہے، اور وہ رمضان میں ہے۔ ہم لوگوں کو اس چیز سے ڈرانے والے تھے جو ان کے لیے نفع مند اور نقصان دہ ہے، اور یہ رسولوں کو بھیج کر اور کتابیں نازل کر کے ہوا؛ تاکہ اللہ کی حجت اس کے بندوں پر قائم ہو۔ اس رات میں لوح محفوظ سے فرشتوں میں سے لکھنے والوں کی طرف ہر محکم معاملے کا فیصلہ کیا جاتا اور اسے الگ الگ کیا جاتا ہے، یعنی اس سال کی موتیں اور رزق، اور اس کے سوا جو اس سال میں اس کے آخر تک ہوگا، نہ اسے بدلا جاتا ہے نہ تبدیل کیا جاتا ہے۔ یہ حکمت والا معاملہ ہماری طرف سے ایک معاملہ ہے، پس جو کچھ ہوتا ہے اور جسے اللہ تعالیٰ مقدر کرتا ہے اور جو وحی کرتا ہے وہ سب اس کے حکم، اس کی اجازت اور اس کے علم سے ہے۔ ہم لوگوں کی طرف رسول بھیجنے والے تھے، محمد اور ان سے پہلے رسولوں کو؛ یہ آپ کے رب کی طرف سے رحمت ہے، اے رسول، ان لوگوں پر جن کی طرف رسول بھیجے گئے۔ بے شک وہی سننے والا ہے جو تمام آوازیں سنتا ہے، اپنی مخلوق کے تمام ظاہری اور باطنی معاملات کو جاننے والا ہے۔ آسمانوں اور زمین اور ان دونوں کے درمیان کی تمام چیزوں کا پیدا کرنے والا؛ اگر تم اس پر یقین رکھتے ہو تو جان لو کہ مخلوقات کا رب ہی ان کا سچا معبود ہے۔ اس کے سوا کوئی عبادت کے لائق معبود نہیں، وہ اکیلا ہے اس کا کوئی شریک نہیں، [(وہی) جِلاتا ہے اور (وہی) مارتا ہے۔ وہی تمہارا اور تمہارے باپ دادا کا پروردگار ہے] (سورہ دخان 44:8)، پس تم اسی کی عبادت کرو، اپنے ان معبودوں کی نہیں جو نہ نقصان پر قدرت رکھتے ہیں نہ نفع پر۔",
+   "text": "اللہ تعالیٰ نے اس قرآن کی قسم کھائی جو لفظ اور معنی کے اعتبار سے واضح ہے۔ [ہم نے اس کو مبارک رات میں نازل فرمایا] (سورہ دخان 44:3)، یعنی شب قدر میں، جو بہت سی بھلائیوں والی ہے، اور وہ رمضان میں ہے۔ ہم لوگوں کو اس چیز سے ڈرانے والے تھے جو ان کے لیے نفع مند اور نقصان دہ ہے، اور یہ رسولوں کو بھیج کر اور کتابیں نازل کر کے ہوا؛ تاکہ اللہ کی حجت اس کے بندوں پر قائم ہو۔ اس رات میں لوح محفوظ سے فرشتوں میں سے لکھنے والوں کی طرف ہر محکم معاملے کا فیصلہ کیا جاتا اور اسے الگ الگ کیا جاتا ہے، یعنی اس سال کی موتیں اور رزق، اور اس کے سوا جو اس سال میں اس کے آخر تک ہوگا، نہ اسے بدلا جاتا ہے نہ تبدیل کیا جاتا ہے۔ یہ حکمت والا معاملہ ہماری طرف سے ایک معاملہ ہے، پس جو کچھ ہوتا ہے اور جسے اللہ تعالیٰ مقدر کرتا ہے اور جو وحی کرتا ہے وہ سب اس کے حکم، اس کی اجازت اور اس کے علم سے ہے۔ ہم لوگوں کی طرف رسول بھیجنے والے تھے، محمد اور ان سے پہلے رسولوں کو؛ یہ [تمہارے پروردگار کی رحمت ہے] (سورہ دخان 44:6) – اے رسول، ان لوگوں پر جن کی طرف رسول بھیجے گئے –۔ [وہ تو سننے والا] – جو تمام آوازیں سنتا ہے، اور اپنی مخلوق کے تمام ظاہری اور باطنی معاملات کو – [جاننے والا ہے] (سورہ دخان 44:6)۔ آسمانوں اور زمین اور ان دونوں کے درمیان کی تمام چیزوں کا پیدا کرنے والا؛ اگر تم اس پر یقین رکھتے ہو تو جان لو کہ مخلوقات کا رب ہی ان کا سچا معبود ہے۔ اس کے سوا کوئی عبادت کے لائق معبود نہیں، وہ اکیلا ہے اس کا کوئی شریک نہیں، [(وہی) جِلاتا ہے اور (وہی) مارتا ہے۔ وہی تمہارا اور تمہارے باپ دادا کا پروردگار ہے] (سورہ دخان 44:8)، پس تم اسی کی عبادت کرو، اپنے ان معبودوں کی نہیں جو نہ نقصان پر قدرت رکھتے ہیں نہ نفع پر۔",
    "backSentences": [
     "Allah, the Exalted, swore by the Quran, which is clear in wording and meaning.",
     "“We sent it down in a blessed night” [44:3, Jalandhry's translation of the meanings, here in English], that is, in the Night of Decree, rich in good things, and it is in Ramadan.",
@@ -24291,12 +24706,12 @@
     "In it every firm matter is decreed and separated out from the Preserved Tablet to the scribes among the angels, namely the deaths and provisions of that year, and other than that what will happen in it until its end; it is neither replaced nor changed.",
     "This wise matter is a matter from Us, so everything that happens and that Allah, the Exalted, decrees and that He reveals is by His command, His permission and His knowledge.",
     "We were sending messengers to people, Muhammad and those before him;",
-    "as a mercy from your Lord, O Messenger, upon those to whom they were sent.",
-    "Indeed He is the Hearing who hears all voices, the Knowing of all the outward and inward affairs of His creation.",
+    "This “is your Lord's mercy” [44:6, Jalandhry's translation of the meanings, here in English] – O Messenger, upon those to whom messengers were sent –.",
+    "“He indeed is the Hearer” – who hears all voices, and of all the outward and inward affairs of His creation – “is the Knower” [44:6, Jalandhry's translation of the meanings, here in English].",
     "The Creator of the heavens and the earth and of all things between them; if you are certain of that, then know that the Lord of the creatures is their true god.",
     "There is no god worthy of worship but Him, He is alone, He has no partner, “(He alone) gives life and (He alone) causes death; He is your Lord and the Lord of your forefathers” [44:8, Jalandhry's translation of the meanings, here in English], so worship Him, not your gods who have no power over harm or benefit."
    ],
-   "backTranslation": "Allah, the Exalted, swore by the Quran, which is clear in wording and meaning. “We sent it down in a blessed night” [44:3, Jalandhry's translation of the meanings, here in English], that is, in the Night of Decree, rich in good things, and it is in Ramadan. We were warning people of what benefits them and harms them, and that was by sending messengers and sending down books; so that Allah's proof be established against His servants. In it every firm matter is decreed and separated out from the Preserved Tablet to the scribes among the angels, namely the deaths and provisions of that year, and other than that what will happen in it until its end; it is neither replaced nor changed. This wise matter is a matter from Us, so everything that happens and that Allah, the Exalted, decrees and that He reveals is by His command, His permission and His knowledge. We were sending messengers to people, Muhammad and those before him; as a mercy from your Lord, O Messenger, upon those to whom they were sent. Indeed He is the Hearing who hears all voices, the Knowing of all the outward and inward affairs of His creation. The Creator of the heavens and the earth and of all things between them; if you are certain of that, then know that the Lord of the creatures is their true god. There is no god worthy of worship but Him, He is alone, He has no partner, “(He alone) gives life and (He alone) causes death; He is your Lord and the Lord of your forefathers” [44:8, Jalandhry's translation of the meanings, here in English], so worship Him, not your gods who have no power over harm or benefit.",
+   "backTranslation": "Allah, the Exalted, swore by the Quran, which is clear in wording and meaning. “We sent it down in a blessed night” [44:3, Jalandhry's translation of the meanings, here in English], that is, in the Night of Decree, rich in good things, and it is in Ramadan. We were warning people of what benefits them and harms them, and that was by sending messengers and sending down books; so that Allah's proof be established against His servants. In it every firm matter is decreed and separated out from the Preserved Tablet to the scribes among the angels, namely the deaths and provisions of that year, and other than that what will happen in it until its end; it is neither replaced nor changed. This wise matter is a matter from Us, so everything that happens and that Allah, the Exalted, decrees and that He reveals is by His command, His permission and His knowledge. We were sending messengers to people, Muhammad and those before him; This “is your Lord's mercy” [44:6, Jalandhry's translation of the meanings, here in English] – O Messenger, upon those to whom messengers were sent –. “He indeed is the Hearer” – who hears all voices, and of all the outward and inward affairs of His creation – “is the Knower” [44:6, Jalandhry's translation of the meanings, here in English]. The Creator of the heavens and the earth and of all things between them; if you are certain of that, then know that the Lord of the creatures is their true god. There is no god worthy of worship but Him, He is alone, He has no partner, “(He alone) gives life and (He alone) causes death; He is your Lord and the Lord of your forefathers” [44:8, Jalandhry's translation of the meanings, here in English], so worship Him, not your gods who have no power over harm or benefit.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -24319,6 +24734,39 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "ہم نے اس کو مبارک رات میں نازل فرمایا",
      "ar": "إِنَّا أَنزَلْنَاهُ فِي لَيْلَةٍ مُّبَارَكَةٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "44:6",
+     "sura": 44,
+     "aya": 6,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تمہارے پروردگار کی رحمت ہے",
+     "ar": "رَحْمَةً مِّن رَّبِّكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "44:6",
+     "sura": 44,
+     "aya": 6,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "وہ تو سننے والا",
+     "ar": "إِنَّهُ هُوَ السَّمِيعُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "44:6",
+     "sura": 44,
+     "aya": 6,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جاننے والا ہے",
+     "ar": "الْعَلِيمُ",
      "span": true
     },
     {
@@ -27641,20 +28089,44 @@
    "id": "quran:55:63",
    "ar": "ومن دون الجنتين السابقتين جنتان أخريان. فبأي نِعَم ربكما -أيها الثقلان- تكذِّبان؟",
    "sentences": [
-    "اور پہلے دونوں باغوں سے نیچے دو اور باغ ہیں۔",
+    "[اور ان باغوں] – یعنی پہلے دونوں – [کے علاوہ دو باغ اور ہیں] (سورہ رحمٰن 55:62)۔",
     "پس اے جن و انس کے دونوں گروہو، تم دونوں اپنے رب کی کون کون سی نعمتوں کو جھٹلاؤ گے؟"
    ],
-   "text": "اور پہلے دونوں باغوں سے نیچے دو اور باغ ہیں۔ پس اے جن و انس کے دونوں گروہو، تم دونوں اپنے رب کی کون کون سی نعمتوں کو جھٹلاؤ گے؟",
+   "text": "[اور ان باغوں] – یعنی پہلے دونوں – [کے علاوہ دو باغ اور ہیں] (سورہ رحمٰن 55:62)۔ پس اے جن و انس کے دونوں گروہو، تم دونوں اپنے رب کی کون کون سی نعمتوں کو جھٹلاؤ گے؟",
    "backSentences": [
-    "And below the two previous gardens are two other gardens.",
+    "“And apart from those gardens” – that is, the first two – “there are two other gardens” [55:62, Jalandhry's translation of the meanings, here in English].",
     "So which of the blessings of your Lord, O you two races of jinn and mankind, do you both deny?"
    ],
-   "backTranslation": "And below the two previous gardens are two other gardens. So which of the blessings of your Lord, O you two races of jinn and mankind, do you both deny?",
+   "backTranslation": "“And apart from those gardens” – that is, the first two – “there are two other gardens” [55:62, Jalandhry's translation of the meanings, here in English]. So which of the blessings of your Lord, O you two races of jinn and mankind, do you both deny?",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "55:62",
+     "sura": 55,
+     "aya": 62,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور ان باغوں",
+     "ar": "وَمِن دُونِهِمَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "55:62",
+     "sura": 55,
+     "aya": 62,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "کے علاوہ دو باغ اور ہیں",
+     "ar": "جَنَّتَانِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:55:65",
@@ -29280,17 +29752,17 @@
    "id": "quran:61:12",
    "ar": "إن فعلتم -أيها المؤمنون- ما أمركم الله به يستر عليكم ذنوبكم، ويدخلكم جنات تجري من تحت أشجارها الأنهار، ومساكن طاهرة زكية في جنات إقامة دائمة لا تنقطع، ذلك هو الفوز الذي لا فوز بعده. ونعمة أخرى لكم- أيها المؤمنون- تحبونها هي نصر من الله يأتيكم، وفتح عاجل يتم على أيديكم. وبشِّر المؤمنين -أيها النبي- بالنصر والفتح في الدنيا، والجنة في الآخرة.",
    "sentences": [
-    "اے ایمان والو، اگر تم وہ کرو جس کا اللہ نے تمہیں حکم دیا ہے تو وہ تمہارے گناہوں پر پردہ ڈال دے گا، اور تمہیں ایسی جنتوں میں داخل کرے گا جن کے درختوں کے نیچے نہریں بہتی ہیں، اور ہمیشہ رہنے کی جنتوں میں پاکیزہ اور عمدہ گھروں میں، جن کا سلسلہ کبھی ختم نہ ہو گا، یہی وہ کامیابی ہے جس کے بعد کوئی کامیابی نہیں۔",
+    "اے ایمان والو، اگر تم وہ کرو جس کا اللہ نے تمہیں حکم دیا ہے تو [وہ تمہارے گناہ بخش دے گا] – یعنی ان پر پردہ ڈال دے گا – [اور تم کو باغہائے جنت میں جن میں نہریں بہہ رہیں ہیں] – یعنی ان کے درختوں کے نیچے سے – [اور پاکیزہ مکانات میں جو بہشت ہائے جاودانی میں (تیار) ہیں داخل کرے گا] (سورہ صف 61:12) – جن کا سلسلہ کبھی ختم نہ ہو گا –، یہی وہ کامیابی ہے جس کے بعد کوئی کامیابی نہیں۔",
     "اور اے مومنو، تمہارے لیے ایک اور نعمت بھی ہے جسے تم پسند کرتے ہو، وہ اللہ کی طرف سے آنے والی مدد اور جلد ملنے والی فتح ہے جو تمہارے ہاتھوں پوری ہو گی۔",
     "اور اے نبی، اہل ایمان کو دنیا میں مدد اور فتح کی، اور آخرت میں جنت کی خوش خبری سنا دیجیے۔"
    ],
-   "text": "اے ایمان والو، اگر تم وہ کرو جس کا اللہ نے تمہیں حکم دیا ہے تو وہ تمہارے گناہوں پر پردہ ڈال دے گا، اور تمہیں ایسی جنتوں میں داخل کرے گا جن کے درختوں کے نیچے نہریں بہتی ہیں، اور ہمیشہ رہنے کی جنتوں میں پاکیزہ اور عمدہ گھروں میں، جن کا سلسلہ کبھی ختم نہ ہو گا، یہی وہ کامیابی ہے جس کے بعد کوئی کامیابی نہیں۔ اور اے مومنو، تمہارے لیے ایک اور نعمت بھی ہے جسے تم پسند کرتے ہو، وہ اللہ کی طرف سے آنے والی مدد اور جلد ملنے والی فتح ہے جو تمہارے ہاتھوں پوری ہو گی۔ اور اے نبی، اہل ایمان کو دنیا میں مدد اور فتح کی، اور آخرت میں جنت کی خوش خبری سنا دیجیے۔",
+   "text": "اے ایمان والو، اگر تم وہ کرو جس کا اللہ نے تمہیں حکم دیا ہے تو [وہ تمہارے گناہ بخش دے گا] – یعنی ان پر پردہ ڈال دے گا – [اور تم کو باغہائے جنت میں جن میں نہریں بہہ رہیں ہیں] – یعنی ان کے درختوں کے نیچے سے – [اور پاکیزہ مکانات میں جو بہشت ہائے جاودانی میں (تیار) ہیں داخل کرے گا] (سورہ صف 61:12) – جن کا سلسلہ کبھی ختم نہ ہو گا –، یہی وہ کامیابی ہے جس کے بعد کوئی کامیابی نہیں۔ اور اے مومنو، تمہارے لیے ایک اور نعمت بھی ہے جسے تم پسند کرتے ہو، وہ اللہ کی طرف سے آنے والی مدد اور جلد ملنے والی فتح ہے جو تمہارے ہاتھوں پوری ہو گی۔ اور اے نبی، اہل ایمان کو دنیا میں مدد اور فتح کی، اور آخرت میں جنت کی خوش خبری سنا دیجیے۔",
    "backSentences": [
-    "O believers, if you do what Allah has commanded you, He will cover your sins, and admit you to gardens beneath whose trees rivers flow, and to pure and fine homes in gardens of everlasting residence that will never end; this is the success after which there is no success.",
+    "O believers, if you do what Allah has commanded you, then “He will forgive your sins” – that is, cover them – “and into the gardens of Paradise in which rivers are flowing” – that is, beneath their trees – “and into pure dwellings which are (prepared) in the gardens of eternity, He will admit you” [61:12, Jalandhry's translation of the meanings, here in English] – which will never come to an end –; this is the success after which there is no success.",
     "And O believers, there is another blessing for you that you love; it is help coming from Allah and a speedy victory that will be completed at your hands.",
     "And O Prophet, give the people of faith the good news of help and victory in the world and of Paradise in the Hereafter."
    ],
-   "backTranslation": "O believers, if you do what Allah has commanded you, He will cover your sins, and admit you to gardens beneath whose trees rivers flow, and to pure and fine homes in gardens of everlasting residence that will never end; this is the success after which there is no success. And O believers, there is another blessing for you that you love; it is help coming from Allah and a speedy victory that will be completed at your hands. And O Prophet, give the people of faith the good news of help and victory in the world and of Paradise in the Hereafter.",
+   "backTranslation": "O believers, if you do what Allah has commanded you, then “He will forgive your sins” – that is, cover them – “and into the gardens of Paradise in which rivers are flowing” – that is, beneath their trees – “and into pure dwellings which are (prepared) in the gardens of eternity, He will admit you” [61:12, Jalandhry's translation of the meanings, here in English] – which will never come to an end –; this is the success after which there is no success. And O believers, there is another blessing for you that you love; it is help coming from Allah and a speedy victory that will be completed at your hands. And O Prophet, give the people of faith the good news of help and victory in the world and of Paradise in the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -29302,7 +29774,42 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "61:12",
+     "sura": 61,
+     "aya": 12,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "وہ تمہارے گناہ بخش دے گا",
+     "ar": "يَغْفِرْ لَكُمْ ذُنُوبَكُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "61:12",
+     "sura": 61,
+     "aya": 12,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور تم کو باغہائے جنت میں جن میں نہریں بہہ رہیں ہیں",
+     "ar": "وَيُدْخِلْكُمْ جَنَّاتٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "61:12",
+     "sura": 61,
+     "aya": 12,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور پاکیزہ مکانات میں جو بہشت ہائے جاودانی میں (تیار) ہیں داخل کرے گا",
+     "ar": "وَمَسَاكِنَ طَيِّبَةً فِي جَنَّاتِ عَدْنٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:62:1",
