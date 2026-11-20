@@ -19,10 +19,14 @@ import { handleAnylang } from '../src/anylang/routes'
 import { handleWarm, markPassed } from '../src/anylang/warm'
 import { explainLangOk } from '../src/explain'
 import { MEANING_LANGS } from '../src/meaning'
+import { daySeqsIn, HADITH_LANGS, langOf } from '../src/hadith'
+import { ADD216 } from '../../scripts/ingest/lib/hadeethenc-langs.mjs'
 import { KEYS, KEYS_216, KEYS_ADD60 } from '../../scripts/ingest/quranenc-fetch.mjs'
 import { activateWorld } from '../../web/src/anylang/overlay'
 import { contentDir, isServed, MEANINGS_ONLY, nativeName, servedRows, worldRows } from '../../web/src/v2/lang/served'
 import { searchLangs } from '../../web/src/v2/lang/search'
+import { hisnRow, type HisnFile } from '../../web/src/v2/daily/adhkar/hisn-model'
+import { firstRunLanguage } from '../../web/src/v2/lang/first-run'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SIXTEEN = ['aa', 'ak', 'dag', 'ff', 'ilp', 'kbd', 'ko', 'lg', 'ln', 'luy', 'mdh', 'mos', 'nqo', 'om', 'rn', 'yao']
@@ -66,6 +70,13 @@ describe('the flag: listed with the English interface, no paid call (add216 §1)
     expect(Object.keys(k216).sort()).toEqual(['dag', 'ilp', 'kbd', 'ko', 'lg', 'luy', 'yao'])
     // Korean: the whole translation (korean_hamid), since Rowad's has no text for suras 14–35
     expect(k216.ko).toBe('korean_hamid')
+    // the first run (web/src/v2/lang/first-run.ts; decision 239 (أ) of 1.3): all 16 as the nine of add-on 0072-add62 §2,
+    // the English interface and the content in the language itself
+    for (const c of SIXTEEN) {
+      const want = { lang: 'en', content: c }
+      expect(firstRunLanguage([c === 'ko' ? 'ko-KR' : c], 'Europe/Amsterdam'), c).toEqual(want)
+      expect(firstRunLanguage([`${c}-SA`], 'Asia/Riyadh').lang, c).toBe('ar')
+    }
     for (const c of SIXTEEN) {
       const key = (extra.englishUi.langs as Record<string, string | null>)[c]
       expect(key ?? add60[c], c).toBeTruthy()
@@ -174,17 +185,44 @@ describe('the content: the language’s own human translation where there is one
       expect(row(c).meanings, c).toBe(true)
     }
   })
-  it('the hadiths: HadeethEnc’s rows where the app has them (Fula), else the badge says they are in Arabic', () => {
+  it('the hadiths: HadeethEnc’s rows where the app has them, else the badge says they are in Arabic', () => {
+    // Fula among the 21 of reply 0033-add2; ak, ln, mos, om, rn and yao since decision 235 (ب) (ADD216, fetched
+    // 20 November 2026, data/processed/hadith-langs-add216.sql for next); the other nine are not in HadeethEnc
+    const OWN: Record<string, number> = { ak: 73, ln: 127, mos: 723, om: 567, rn: 185, yao: 79 }
+    expect([...ADD216].sort()).toEqual(Object.keys(OWN).sort())
     for (const c of SIXTEEN) {
       const s = SERVED.get(c)!
       if (s.hadith.explained > 0) expect(s.badges, c).not.toContain('hadith-ar')
       else expect(s.badges, c).toContain('hadith-ar')
+      // the worker serves a language's own rows (GET /api/hadith/:id?lang=, the day, the widgets) only when listed
+      expect((HADITH_LANGS as readonly string[]).includes(c), c).toBe(c === 'ff' || c in OWN)
+      expect(langOf(c), c).toBe(c === 'ff' || c in OWN ? c : 'ar')
+      if (c in OWN) expect(s.hadith.rows, c).toBe(OWN[c])
+      // the day's hadith in the language: only among those it has (hadith-day-langs.json)
+      if (c === 'ff' || c in OWN) expect(daySeqsIn(c).length, c).toBeGreaterThan(40)
     }
     expect(SERVED.get('ff')!.hadith.explained).toBeGreaterThan(0)
   })
   it('Hisn al-Muslim: the language’s own file where one is built (data/hisn-meanings), else none', () => {
     const have = new Set(fs.readdirSync(path.join(ROOT, 'data/hisn-meanings')).map((f) => f.replace(/\.json$/, '')))
-    // none of the 16 has a built file yet (IslamHouse has items for aa, ilp, kbd, ko, lg, nqo, om: docs/languages-world.md)
-    for (const c of SIXTEEN) expect(have.has(c), c).toBe(false)
+    // decision 235 (ب): IslamHouse's items for aa, ilp, kbd, ko, lg, nqo and om, built by islamhouse-hisn-build.py
+    // --only; lg (a scan with no text layer) and nqo (N'Ko written with Arabic code points by a legacy font) stopped
+    const BUILT: Record<string, number> = { aa: 886880, ilp: 2332, kbd: 196561, ko: 2839838, om: 2819940 }
+    for (const c of SIXTEEN) expect(have.has(c), c).toBe(c in BUILT)
+    for (const [c, item] of Object.entries(BUILT)) {
+      const f = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hisn-meanings', `${c}.json`), 'utf8')) as HisnFile
+      expect(f.lang, c).toBe(c)
+      expect(f.source.item, c).toBe(item)
+      expect(f.source.url, c).toBe(`https://islamhouse.com/${c}/books/${item}/`)
+      expect(Object.keys(f.rows).length, c).toBeGreaterThan(10)
+      // the app reads the reader's content language's file: the language itself for the 16 (supportOf)
+      expect(supportOf(c), c).toBe(c)
+      expect(hisnRow(f, Object.keys(f.rows)[0])?.text, c).toBe(Object.values(f.rows)[0].text)
+    }
+    // where the edition numbers its adhkar as the Arabic original does, each row carries that number
+    for (const c of ['aa', 'ilp', 'ko', 'om']) {
+      const f = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hisn-meanings', `${c}.json`), 'utf8')) as HisnFile
+      for (const [k, r] of Object.entries(f.rows)) expect(r.hisn, `${c} ${k}`).toBeGreaterThan(0)
+    }
   })
 })

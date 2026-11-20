@@ -6,7 +6,8 @@
 // machine translated, CLAUDE.md §1 and §4).
 //   node scripts/index/hadith-day-langs.mjs            → worker/src/config/hadith-day-langs.json
 //   node scripts/index/hadith-day-langs.mjs --check    → exits 1 when the file is not what the data gives
-// Reads data/processed/hadith.jsonl (outside git; PROCESSED_DIR=<dir> for another checkout's) and web/public/sharh.
+// Reads data/processed/hadith.jsonl (outside git; PROCESSED_DIR=<dir> for another checkout's) and web/public/sharh, and
+// hadith-add216.jsonl where present (HadeethEnc's six of the 16 with the English interface, add-on 0072-add216 §1).
 // Each language's seqs are written as a bitset (bit k for seq k, base64url), so the Worker carries a few KB.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -21,7 +22,7 @@ const day = JSON.parse(fs.readFileSync(path.join(ROOT, 'worker/src/config/hadith
 const CATS = new Set(day.categories.map(String))
 // the languages the Worker serves the hadith in (worker/src/hadith.ts HADITH_LANGS), but Arabic
 const HADITH_SRC = fs.readFileSync(path.join(ROOT, 'worker/src/hadith.ts'), 'utf8')
-const LANGS = [...HADITH_SRC.slice(HADITH_SRC.indexOf('export const HADITH_LANGS'), HADITH_SRC.indexOf('] as const', HADITH_SRC.indexOf('export const HADITH_LANGS'))).matchAll(/'([a-z]{2})'/g)]
+const LANGS = [...HADITH_SRC.slice(HADITH_SRC.indexOf('export const HADITH_LANGS'), HADITH_SRC.indexOf('] as const', HADITH_SRC.indexOf('export const HADITH_LANGS'))).matchAll(/'([a-z]{2,3})'/g)]
   .map((m) => m[1])
   .filter((l) => l !== 'ar')
 
@@ -30,12 +31,15 @@ const nonEmpty = (s) => typeof s === 'string' && s.trim().length > 0
 
 const ar = new Map()
 const tr = new Map(LANGS.map((l) => [l, new Set()]))
-const rl = readline.createInterface({ input: fs.createReadStream(path.join(PROCESSED, 'hadith.jsonl')), crlfDelay: Infinity })
-for await (const line of rl) {
-  if (!line.trim()) continue
-  const r = JSON.parse(line)
-  if (r.lang === 'ar') ar.set(r.id, r)
-  else if (tr.has(r.lang) && nonEmpty(r.hadeeth)) tr.get(r.lang).add(r.id)
+for (const f of ['hadith.jsonl', 'hadith-add216.jsonl']) {
+  if (f !== 'hadith.jsonl' && !fs.existsSync(path.join(PROCESSED, f))) continue
+  const rl = readline.createInterface({ input: fs.createReadStream(path.join(PROCESSED, f)), crlfDelay: Infinity })
+  for await (const line of rl) {
+    if (!line.trim()) continue
+    const r = JSON.parse(line)
+    if (r.lang === 'ar') ar.set(r.id, r)
+    else if (tr.has(r.lang) && nonEmpty(r.hadeeth)) tr.get(r.lang).add(r.id)
+  }
 }
 // the same day list as the loader: tier 1, «صحيح» as written, not mawquf, a category under root 3 or 5, by numeric id
 const seqIds = [...ar.values()]

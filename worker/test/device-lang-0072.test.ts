@@ -33,7 +33,7 @@ describe('the first open: the choice table', () => {
     [['nl'], 'Africa/Cairo', 'ar', 'ar'], // no region in the tag: the time zone
     [['nl'], 'Europe/Amsterdam', 'en', 'nl'],
     [['nl-NL'], 'Africa/Cairo', 'en', 'nl'], // the device's region setting before where its clock is
-    [['ko-KR'], 'Asia/Seoul', 'en', 'en'],
+    [['ko-KR'], 'Asia/Seoul', 'en', 'ko'], // Korean's meanings since add216 §1: English interface, ko content (decision 239 (أ))
     [['ko-SA'], 'Asia/Riyadh', 'ar', 'ar'],
     [['he-IL'], 'Asia/Jerusalem', 'en', 'en'],
     [['nl', 'ar-EG'], undefined, 'ar', 'ar'], // the first tag with a region

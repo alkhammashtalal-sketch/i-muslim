@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/om.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/om/or_Hisnul_muslim.docx.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2819940, https://islamhouse.com/om/books/2819940/.",
+ "lang": "om",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/om/or_Hisnul_muslim.docx.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "'Yaa Rabbi! Akka jidduu bahaafi lixaa wal irraa fageessite jidduu kootiifi jidduu dilii kootii wal irraa fageessi (cubbuu irraa na fageessi). Yaa Rabbi! Akka uffanni adiin xurii irraa qulqullaahutti anas dilii koo irraa na qulqulleessi. Yaa Rabbi! dilii koo irraa cabbii, bishaaniifi cabbiidhaan na dhiqi.",
+   "line": 156,
+   "arLine": 155
+  },
+  {
+   "key": "3104",
+   "text": "'Yaa Rabbi! Akka jidduu bahaafi lixaa wal irraa fageessite jidduu kootiifi jidduu dilii kootii wal irraa fageessi (cubbuu irraa na fageessi). Yaa Rabbi! Akka uffanni adiin xurii irraa qulqullaahutti anas dilii koo irraa na qulqulleessi. Yaa Rabbi! dilii koo irraa cabbii, bishaaniifi cabbiidhaan na dhiqi.",
+   "line": 156,
+   "arLine": 155
+  },
+  {
+   "key": "3492",
+   "text": "Rabbiin taqwaa galaa siif haa godhu. Badii kee siif haa araaramu. Bakka jirtu hundatti toltuu siif haa laaffisu.",
+   "line": 784,
+   "arLine": 783
+  },
+  {
+   "key": "3504",
+   "text": "Maqaa Rabbiitiin. Rabbirratti hirkadhe. Tooftaafi humni Rabbiin biraa malee hin argamu.",
+   "line": 121,
+   "arLine": 120
+  },
+  {
+   "key": "3518",
+   "text": "Yaa Rabbi si yaadachuu, si galateeffachuufi ibaadaa kee gaaromsuu keessatti na gargaari.",
+   "line": 245,
+   "arLine": 244
+  },
+  {
+   "key": "3578",
+   "text": "Shayxaana abaaramaa irraa Rabbittin maganfadha.",
+   "line": 701,
+   "arLine": 700
+  },
+  {
+   "key": "4828",
+   "text": "Faaruun kan Rabbiiti. Faaruu baay’ee gaarii barakaa qabu kan irraa of hin geenye, isa hin dhiifneefi irraa hin duroomnen [si faarsa] yaa Rabbii keenya.",
+   "line": 647,
+   "arLine": 646
+  },
+  {
+   "key": "4949",
+   "text": "Gahaan keenya Rabbii isarratti hirkachuun waa tole!",
+   "line": 455,
+   "arLine": 454
+  },
+  {
+   "key": "5431",
+   "text": "Faaruun kan Rabbii kana na nyaachiseeti. Tooftaafi humna na biraa hin ta’iniin isa na soore.",
+   "line": 645,
+   "arLine": 644
+  },
+  {
+   "key": "5473",
+   "text": "Yaa Rabbi nuti qoma isaanii keessa si godhanna. Hamtuu isaanii irraa sitti maganfanna.",
+   "line": 451,
+   "arLine": 450
+  },
+  {
+   "key": "5502",
+   "text": "Gooftaa keenya! addunyaatti toltuu, Aakhirattis toltuu nuuf kenni; adabbii ibiddaa irraa nu baraari.",
+   "line": 862,
+   "arLine": 861
+  },
+  {
+   "key": "5882",
+   "text": "Faaruun kan Rabbii  isa nu nyaachisee, nu obaasee, nuuf gaheefi nu qubsiiseeti. Meeqaatamatu waan isaaf gahuufi isa qubsiisu hin qabne!",
+   "line": 389,
+   "arLine": 388
+  },
+  {
+   "key": "5884",
+   "text": "Yaa Rabbi halaala keetiin haraama kee irraa na tiksi. Tola keetiin waan si malee jiru irraa of na geessisi.",
+   "line": 485,
+   "arLine": 484
+  },
+  {
+   "key": "5932",
+   "text": "Hamtuu Rabbiin uume irraa jecha Rabbii guutuuttin maganfadha.",
+   "line": 797,
+   "arLine": 796
+  },
+  {
+   "key": "6015",
+   "text": "[Rabbiin] shariika irraa qulqulleeffamaa, hanqina irraa qulqulleeffamaa, Rabbii Jibriiliifi maleykotaati.",
+   "line": 175,
+   "arLine": 174
+  },
+  {
+   "key": "6203",
+   "text": "Dhugaan gabbaramaan Rabbiin malee hin jiru. Inni tokkicha hiriyaa hin qabneedha. Mootummaan kan isaati. Faaruunis kan Isaati. Inni waan hunda irratti danda’aadha. Tooftaafi humni Rabbiin biraa malee hin argamu. Dhugaan gabbaramaan Allaah malee hin jiru. Isa malee hin gabbarru. Qananiin kan isaati. Tollis kan Isaati. Faaruun gaariinis kan isaati. Dhugaan gabbaramaan Isa malee hin jiru. Odoma kaafiroonni jibbanuu keessaan qulqulleessaa [kana ragaa baana].",
+   "line": 268,
+   "arLine": 267
+  },
+  {
+   "key": "65461",
+   "text": "Yaa Rabbi! Ani miidhaa baay'ee lubbuu koo miidheera; si malee kan dilii araaramu hin jiru. Kanaafuu, araarama si biraa ta'e naaf araarami. Ati araaramaa mararfataa waan taateef.",
+   "line": 241,
+   "arLine": 240
+  },
+  {
+   "key": "65511",
+   "text": "Dheebuun deeme. Hiddi dhiigaa jiidheera. Yoo Rabbiin fedhe mindaanis mirkanaa’eera.",
+   "line": 632,
+   "arLine": 631
+  },
+  {
+   "key": "65527",
+   "text": "Yaa Rabbi rooba fayyadu [taasisi].",
+   "line": 613,
+   "arLine": 612
+  },
+  {
+   "key": "65873",
+   "text": "Yaa Rabbi bokkaa roobu, gaarii, waa biqilchu, kan fayyadu hin miine, ariifataa kan hin turre nu obaasi.",
+   "line": 605,
+   "arLine": 604
+  }
+ ]
+}

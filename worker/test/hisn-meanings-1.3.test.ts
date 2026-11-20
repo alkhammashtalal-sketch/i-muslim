@@ -13,6 +13,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { ALL_LANGS } from '../../shared/langs'
+import { isEnglishUi } from '../../shared/world-langs'
 import { hisnCredit, hisnRow, type HisnFile } from '../../web/src/v2/daily/adhkar/hisn-model'
 import { TOOLS } from '../../web/src/v2/daily/strings-tools'
 import { registerPack } from '../../web/src/i18n/pack-core'
@@ -86,7 +87,8 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
   it('has languages, each of ours, with its IslamHouse item, page and version', () => {
     expect(FILES.length).toBeGreaterThanOrEqual(10)
     for (const f of FILES) {
-      expect(ALL_LANGS, f.lang).toContain(f.lang)
+      // ours, or (add-on 0072-add216 §1) one of the languages with the English interface, its content in itself
+      expect((ALL_LANGS as readonly string[]).includes(f.lang) || isEnglishUi(f.lang), f.lang).toBe(true)
       expect(f.lang).not.toBe('ar')
       expect(f.source.url, f.lang).toBe(`https://islamhouse.com/${f.lang}/books/${f.source.item}/`)
       expect(f.source.version, f.lang).toMatch(/^(\d{4}-\d{2}-\d{2}|[a-z]{2}\d+v[\d.]+ - \d{2}\/\d{2}\/\d{4})$/)
@@ -148,7 +150,8 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
       for (const k of ['hisnLabel', 'hisnBook', 'humanTr'] as const) expect(s[k]?.trim(), `${code}.${k}`).toBeTruthy()
     }
     for (const f of FILES) {
-      const credit = hisnCredit(TOOLS[f.lang as keyof typeof TOOLS].hisnBook, f.source.by)
+      // the English interface's strings for a language with the English interface (add-on 0072-add216 §1)
+      const credit = hisnCredit(TOOLS[(isEnglishUi(f.lang) ? 'en' : f.lang) as keyof typeof TOOLS].hisnBook, f.source.by)
       expect(credit, f.lang).toMatch(/ · IslamHouse$/)
       if (f.source.by) expect(credit, f.lang).toContain(` · ${f.source.by} · `)
     }
