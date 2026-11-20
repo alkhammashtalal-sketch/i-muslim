@@ -1954,6 +1954,13 @@
    "render": "யஃகூப்",
    "back": "Yaqub",
    "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review; the prophet Yaqub (Jacob), son of Ishaq, peace be upon him, father of Yusuf (12:64)"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "இஸ்மாயீல்",
+   "back": "Ismail",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review; the prophet Ismail (Ishmael), son of Ibrahim, as QuranEnc Tamil writes him (14:39); the same Ismail who built the House with Ibrahim (2:127)"
   }
  },
  "templates": {
