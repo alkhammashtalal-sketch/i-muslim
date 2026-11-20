@@ -1835,6 +1835,20 @@
    "back": "Ibn Abi Shaybah",
    "status": "draft",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md); render set to the glossary's own c.ibnabishaybah by the independent Opus review (2026-11-14)"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "ዒክሪማ",
+   "back": "ʿIkrimah",
+   "how": "transliteration"
+  },
+  "name.alitalhah": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "ዐሊይ ቢን አቢ ጦልሓ",
+   "back": "ʿAlī ibn Abī Ṭalḥah",
+   "how": "transliteration"
   }
  },
  "templates": {
