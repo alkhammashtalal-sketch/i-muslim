@@ -10,6 +10,172 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:28:1",
+   "ar": "(طسم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Ta Sin Mim) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Ta Sin Mim) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Ta Sin Mim) The discussion of the disjoined letters has passed at the beginning of Surat al-Baqara."
+   ],
+   "backTranslation": "(Ta Sin Mim) The discussion of the disjoined letters has passed at the beginning of Surat al-Baqara.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:2",
+   "ar": "هذه آيات القرآن الذي أنزلته إليك -أيها الرسول-، مبينًا لكل ما يحتاج إليه العباد في دنياهم وأخراهم.",
+   "sentences": [
+    "Waɗannan ãyõyin Alƙur'ãni ne wanda Na saukar zuwa gare ka – yã kai Manzo –, yanã bayyana kõwane abu da bãyi suke bukãta zuwa gare shi a cikin dũniyarsu da Lãhira."
+   ],
+   "text": "Waɗannan ãyõyin Alƙur'ãni ne wanda Na saukar zuwa gare ka – yã kai Manzo –, yanã bayyana kõwane abu da bãyi suke bukãta zuwa gare shi a cikin dũniyarsu da Lãhira.",
+   "backSentences": [
+    "These are the verses of the Quran that I sent down to you – O Messenger –, making clear everything that the servants need in their world and the Hereafter."
+   ],
+   "backTranslation": "These are the verses of the Quran that I sent down to you – O Messenger –, making clear everything that the servants need in their world and the Hereafter.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:3",
+   "ar": "نقصُّ عليك من خبر موسى وفرعون بالصدق لقوم يؤمنون بهذا القرآن، ويصدِّقون بأنه من عند الله، ويعملون بهديه.",
+   "sentences": [
+    "Munã ba ka lãbãri daga lãbarin Mũsã da Fir'auna da gaskiya dõmin mutãne waɗanda suke yin ĩmãni da wannan Alƙur'ãni, kuma sunã gaskata cẽwa shi daga wurin Allah yake, kuma sunã aiki da shiriyarsa."
+   ],
+   "text": "Munã ba ka lãbãri daga lãbarin Mũsã da Fir'auna da gaskiya dõmin mutãne waɗanda suke yin ĩmãni da wannan Alƙur'ãni, kuma sunã gaskata cẽwa shi daga wurin Allah yake, kuma sunã aiki da shiriyarsa.",
+   "backSentences": [
+    "We tell you of the news of Musa and Pharaoh with truth, for a people who believe in this Quran, and who believe that it is from Allah, and who act by its guidance."
+   ],
+   "backTranslation": "We tell you of the news of Musa and Pharaoh with truth, for a people who believe in this Quran, and who believe that it is from Allah, and who act by its guidance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:4",
+   "ar": "إن فرعون تكبر وطغى في الأرض، وجعل أهلها طوائف متفرقة، يستضعف طائفة منهم، وهم بنو إسرائيل، يذبِّح أبناءهم، ويستعبد نساءهم، إنه كان من المفسدين في الأرض.",
+   "sentences": [
+    "Lalle Fir'auna ya yi girman kai kuma ya ƙẽtare iyaka a cikin ƙasa, kuma ya sanya mutãnenta ƙungiya-ƙungiya, yanã raunanar da wata ƙungiya daga cikinsu, su ne Banĩ Isrã'ĩla, yanã yanyanka ɗiyansu maza, kuma yanã bautar da mãtansu, lalle shĩ ya kasance daga cikin mãsu ɓarna a cikin ƙasa."
+   ],
+   "text": "Lalle Fir'auna ya yi girman kai kuma ya ƙẽtare iyaka a cikin ƙasa, kuma ya sanya mutãnenta ƙungiya-ƙungiya, yanã raunanar da wata ƙungiya daga cikinsu, su ne Banĩ Isrã'ĩla, yanã yanyanka ɗiyansu maza, kuma yanã bautar da mãtansu, lalle shĩ ya kasance daga cikin mãsu ɓarna a cikin ƙasa.",
+   "backSentences": [
+    "Indeed Pharaoh acted arrogantly and transgressed in the land, and made its people into groups, weakening one group of them, who are the Children of Israel, slaughtering their sons, and enslaving their women, indeed he was among the corrupters in the land."
+   ],
+   "backTranslation": "Indeed Pharaoh acted arrogantly and transgressed in the land, and made its people into groups, weakening one group of them, who are the Children of Israel, slaughtering their sons, and enslaving their women, indeed he was among the corrupters in the land.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:5",
+   "ar": "ونريد أن نتفضل على الذين استضعفهم فرعون في الأرض، ونجعلهم قادةً في الخير ودعاةً إليه، ونجعلهم يرثون الأرض بعد هلاك فرعون وقومه.",
+   "sentences": [
+    "Kuma munã nufin Mu yi falala ga waɗanda Fir'auna ya raunana a cikin ƙasa, kuma Mu sanya su shugabanni a cikin alhẽri kuma mãsu kira zuwa gare shi, kuma Mu sanya su sunã gãdon ƙasa a bãyan halakar Fir'auna da mutãnensa."
+   ],
+   "text": "Kuma munã nufin Mu yi falala ga waɗanda Fir'auna ya raunana a cikin ƙasa, kuma Mu sanya su shugabanni a cikin alhẽri kuma mãsu kira zuwa gare shi, kuma Mu sanya su sunã gãdon ƙasa a bãyan halakar Fir'auna da mutãnensa.",
+   "backSentences": [
+    "And We intend to show favour to those whom Pharaoh weakened in the land, and to make them leaders in good and callers to it, and to make them inherit the land after the destruction of Pharaoh and his people."
+   ],
+   "backTranslation": "And We intend to show favour to those whom Pharaoh weakened in the land, and to make them leaders in good and callers to it, and to make them inherit the land after the destruction of Pharaoh and his people.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:6",
+   "ar": "ونمكن لهم في الأرض، ونجعل فرعون وهامان وجنودهما يرون من هذه الطائفة المستضعفة ما كانوا يخافونه مِن هلاكهم وذهاب ملكهم، وإخراجهم من ديارهم على يد مولود من بني إسرائيل.",
+   "sentences": [
+    "Kuma Mu tabbatar da su a cikin ƙasa, kuma Mu sanya Fir'auna da Hãmãna da rundunõninsu sunã ganin daga wannan ƙungiya wadda aka raunanar abin da suka kasance sunã tsõro daga halakarsu da tafiyar mulkinsu, da fitar da su daga gidãjensu a kan hannun wani jãrĩri daga Banĩ Isrã'ĩla."
+   ],
+   "text": "Kuma Mu tabbatar da su a cikin ƙasa, kuma Mu sanya Fir'auna da Hãmãna da rundunõninsu sunã ganin daga wannan ƙungiya wadda aka raunanar abin da suka kasance sunã tsõro daga halakarsu da tafiyar mulkinsu, da fitar da su daga gidãjensu a kan hannun wani jãrĩri daga Banĩ Isrã'ĩla.",
+   "backSentences": [
+    "And We establish them in the land, and make Pharaoh and Haman and their soldiers see from this weakened group what they used to fear of their destruction and the departure of their kingdom, and their expulsion from their homes at the hand of a newborn of the Children of Israel."
+   ],
+   "backTranslation": "And We establish them in the land, and make Pharaoh and Haman and their soldiers see from this weakened group what they used to fear of their destruction and the departure of their kingdom, and their expulsion from their homes at the hand of a newborn of the Children of Israel.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:7",
+   "ar": "وألْهمنا أم موسى حين ولدته وخشيت عليه أن يذبحه فرعون كما يذبح أبناء بني إسرائيل: أن أرضعيه مطمئنة، فإذا خشيت أن يُعرف أمره فضعيه في صندوق وألقيه في النيل، دون خوف من فرعون وقومه أن يقتلوه، ودون حزن على فراقه، إنا رادُّو ولدك إليك وباعثوه رسولا. فوضعته في صندوق وألقته في النيل، فعثر عليه أعوان فرعون وأخذوه، فكانت عاقبةُ ذلك أن جعله الله لهم عدوًّا وحزنًا، فكان إهلاكُهم على يده. إن فرعون وهامان وأعوانهما كانوا آثمين مشركين.",
+   "sentences": [
+    "Kuma Muka yi wahayi zuwa ga uwar Mũsã a lõkacin da ta haife shi, kuma ta ji tsõro a kansa kada Fir'auna ya yanyanka shi kamar yadda ake yanyanka ɗiyan Banĩ Isrã'ĩla maza: Cẽwa ki shãyar da shi tanã mai natsuwa, sai idan kin ji tsõro cẽwa a san al'amarinsa, to, ki sanya shi a cikin akwatin, kuma ki jẽfa shi a cikin kõgi, bã tãre da tsõro daga Fir'auna da mutãnensa kada su kashe shi ba, kuma bã tãre da baƙin ciki a kan rabuwa da shi ba, lalle Mũ, Mãsu mayar da shi ne zuwa gare ki, kuma Mãsu aiko shi Manzo.",
+    "Sai ta sanya shi a cikin akwatin, kuma ta jẽfa shi a cikin kõgi, sai mataimakan Fir'auna suka tsince shi, kuma suka ɗauke shi, sai ãƙibar wannan ta kasance Allah Ya sanya shi maƙiyi da baƙin ciki a gare su, sai halakarsu ta kasance a kan hannunsa.",
+    "Lalle Fir'auna da Hãmãna da mataimakan su sun kasance mãsu zunubi, mushirikai."
+   ],
+   "text": "Kuma Muka yi wahayi zuwa ga uwar Mũsã a lõkacin da ta haife shi, kuma ta ji tsõro a kansa kada Fir'auna ya yanyanka shi kamar yadda ake yanyanka ɗiyan Banĩ Isrã'ĩla maza: Cẽwa ki shãyar da shi tanã mai natsuwa, sai idan kin ji tsõro cẽwa a san al'amarinsa, to, ki sanya shi a cikin akwatin, kuma ki jẽfa shi a cikin kõgi, bã tãre da tsõro daga Fir'auna da mutãnensa kada su kashe shi ba, kuma bã tãre da baƙin ciki a kan rabuwa da shi ba, lalle Mũ, Mãsu mayar da shi ne zuwa gare ki, kuma Mãsu aiko shi Manzo. Sai ta sanya shi a cikin akwatin, kuma ta jẽfa shi a cikin kõgi, sai mataimakan Fir'auna suka tsince shi, kuma suka ɗauke shi, sai ãƙibar wannan ta kasance Allah Ya sanya shi maƙiyi da baƙin ciki a gare su, sai halakarsu ta kasance a kan hannunsa. Lalle Fir'auna da Hãmãna da mataimakan su sun kasance mãsu zunubi, mushirikai.",
+   "backSentences": [
+    "And We inspired the mother of Musa when she bore him, and she feared for him that Pharaoh would slaughter him as the sons of the Children of Israel are slaughtered: that you nurse him while at ease, then if you fear that his affair will be known, put him in the chest and throw him into the river, without fear of Pharaoh and his people that they will kill him, and without grief over parting from him, indeed We, We are the ones who return him to you, and the ones who send him as a Messenger.",
+    "So she put him in the chest and threw him into the river, so the helpers of Pharaoh found him and took him, so the outcome of that was that Allah made him an enemy and a grief for them, so their destruction was at his hand.",
+    "Indeed Pharaoh and Haman and their helpers were sinners, polytheists."
+   ],
+   "backTranslation": "And We inspired the mother of Musa when she bore him, and she feared for him that Pharaoh would slaughter him as the sons of the Children of Israel are slaughtered: that you nurse him while at ease, then if you fear that his affair will be known, put him in the chest and throw him into the river, without fear of Pharaoh and his people that they will kill him, and without grief over parting from him, indeed We, We are the ones who return him to you, and the ones who send him as a Messenger. So she put him in the chest and threw him into the river, so the helpers of Pharaoh found him and took him, so the outcome of that was that Allah made him an enemy and a grief for them, so their destruction was at his hand. Indeed Pharaoh and Haman and their helpers were sinners, polytheists.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:8",
+   "ar": "وألْهمنا أم موسى حين ولدته وخشيت عليه أن يذبحه فرعون كما يذبح أبناء بني إسرائيل: أن أرضعيه مطمئنة، فإذا خشيت أن يُعرف أمره فضعيه في صندوق وألقيه في النيل، دون خوف من فرعون وقومه أن يقتلوه، ودون حزن على فراقه، إنا رادُّو ولدك إليك وباعثوه رسولا. فوضعته في صندوق وألقته في النيل، فعثر عليه أعوان فرعون وأخذوه، فكانت عاقبةُ ذلك أن جعله الله لهم عدوًّا وحزنًا، فكان إهلاكُهم على يده. إن فرعون وهامان وأعوانهما كانوا آثمين مشركين.",
+   "sentences": [
+    "Kuma Muka yi wahayi zuwa ga uwar Mũsã a lõkacin da ta haife shi, kuma ta ji tsõro a kansa kada Fir'auna ya yanyanka shi kamar yadda ake yanyanka ɗiyan Banĩ Isrã'ĩla maza: Cẽwa ki shãyar da shi tanã mai natsuwa, sai idan kin ji tsõro cẽwa a san al'amarinsa, to, ki sanya shi a cikin akwatin, kuma ki jẽfa shi a cikin kõgi, bã tãre da tsõro daga Fir'auna da mutãnensa kada su kashe shi ba, kuma bã tãre da baƙin ciki a kan rabuwa da shi ba, lalle Mũ, Mãsu mayar da shi ne zuwa gare ki, kuma Mãsu aiko shi Manzo.",
+    "Sai ta sanya shi a cikin akwatin, kuma ta jẽfa shi a cikin kõgi, sai mataimakan Fir'auna suka tsince shi, kuma suka ɗauke shi, sai ãƙibar wannan ta kasance Allah Ya sanya shi maƙiyi da baƙin ciki a gare su, sai halakarsu ta kasance a kan hannunsa.",
+    "Lalle Fir'auna da Hãmãna da mataimakan su sun kasance mãsu zunubi, mushirikai."
+   ],
+   "text": "Kuma Muka yi wahayi zuwa ga uwar Mũsã a lõkacin da ta haife shi, kuma ta ji tsõro a kansa kada Fir'auna ya yanyanka shi kamar yadda ake yanyanka ɗiyan Banĩ Isrã'ĩla maza: Cẽwa ki shãyar da shi tanã mai natsuwa, sai idan kin ji tsõro cẽwa a san al'amarinsa, to, ki sanya shi a cikin akwatin, kuma ki jẽfa shi a cikin kõgi, bã tãre da tsõro daga Fir'auna da mutãnensa kada su kashe shi ba, kuma bã tãre da baƙin ciki a kan rabuwa da shi ba, lalle Mũ, Mãsu mayar da shi ne zuwa gare ki, kuma Mãsu aiko shi Manzo. Sai ta sanya shi a cikin akwatin, kuma ta jẽfa shi a cikin kõgi, sai mataimakan Fir'auna suka tsince shi, kuma suka ɗauke shi, sai ãƙibar wannan ta kasance Allah Ya sanya shi maƙiyi da baƙin ciki a gare su, sai halakarsu ta kasance a kan hannunsa. Lalle Fir'auna da Hãmãna da mataimakan su sun kasance mãsu zunubi, mushirikai.",
+   "backSentences": [
+    "And We inspired the mother of Musa when she bore him, and she feared for him that Pharaoh would slaughter him as the sons of the Children of Israel are slaughtered: that you nurse him while at ease, then if you fear that his affair will be known, put him in the chest and throw him into the river, without fear of Pharaoh and his people that they will kill him, and without grief over parting from him, indeed We, We are the ones who return him to you, and the ones who send him as a Messenger.",
+    "So she put him in the chest and threw him into the river, so the helpers of Pharaoh found him and took him, so the outcome of that was that Allah made him an enemy and a grief for them, so their destruction was at his hand.",
+    "Indeed Pharaoh and Haman and their helpers were sinners, polytheists."
+   ],
+   "backTranslation": "And We inspired the mother of Musa when she bore him, and she feared for him that Pharaoh would slaughter him as the sons of the Children of Israel are slaughtered: that you nurse him while at ease, then if you fear that his affair will be known, put him in the chest and throw him into the river, without fear of Pharaoh and his people that they will kill him, and without grief over parting from him, indeed We, We are the ones who return him to you, and the ones who send him as a Messenger. So she put him in the chest and threw him into the river, so the helpers of Pharaoh found him and took him, so the outcome of that was that Allah made him an enemy and a grief for them, so their destruction was at his hand. Indeed Pharaoh and Haman and their helpers were sinners, polytheists.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:28:12",
    "ar": "وحرمنا على موسى المراضع أن يرتضع منهن مِن قبل أن نردَّه إلى أمه، فقالت أخته: هل أدلكم على أهل بيت يحسنون تربيته وإرضاعه، وهم مشفقون عليه؟ فأجابوها إلى ذلك.",
    "sentences": [
