@@ -9324,6 +9324,808 @@
    "reviewer": null
   },
   {
+   "id": "quran:5:18",
+   "ar": "وزعم اليهود والنصارى أنهم أبناء الله وأحباؤه، قل لهم -أيها الرسول-: فَلأيِّ شيء يعذِّبكم بذنوبكم؟ فلو كنتم أحبابه ما عذبكم، فالله لا يحب إلا من أطاعه، وقل لهم: بل أنتم خلقٌ مثلُ سائر بني آدم، إن أحسنتُم جوزيتم بإحسانكم خيرا، وإن أسَأْتُم جوزيتم بإساءتكم شرًّا، فالله يغفر لمن يشاء، ويعذب من يشاء، وهو مالك الملك، يُصَرِّفه كما يشاء، وإليه المرجع، فيحكم بين عباده، ويجازي كلا بما يستحق.",
+   "sentences": [
+    "E os judeus e os cristãos alegaram que são filhos de Allah e Seus bem-amados; dize-lhes – ó Mensageiro –: por que então Ele vos castiga pelos vossos pecados?",
+    "Se fôsseis os Seus bem-amados, não vos castigaria, pois Allah só ama quem Lhe obedece; e dize-lhes: ao contrário, sois criaturas como os demais filhos de Adão: se fizerdes o bem, sereis recompensados com o bem pelo vosso bem-fazer, e se fizerdes o mal, sereis recompensados com o mal pelo vosso mal-fazer; pois, quanto a Allah, “Ele perdoa a quem quer e castiga a quem quer” [5:18, tradução do significado, Nasr], e Ele é “Soberano da soberania” [3:26, tradução do significado, Nasr], que a dispõe como quer, e a Ele é o retorno, e julgará entre os Seus servos e retribuirá a cada um conforme merece."
+   ],
+   "text": "E os judeus e os cristãos alegaram que são filhos de Allah e Seus bem-amados; dize-lhes – ó Mensageiro –: por que então Ele vos castiga pelos vossos pecados? Se fôsseis os Seus bem-amados, não vos castigaria, pois Allah só ama quem Lhe obedece; e dize-lhes: ao contrário, sois criaturas como os demais filhos de Adão: se fizerdes o bem, sereis recompensados com o bem pelo vosso bem-fazer, e se fizerdes o mal, sereis recompensados com o mal pelo vosso mal-fazer; pois, quanto a Allah, “Ele perdoa a quem quer e castiga a quem quer” [5:18, tradução do significado, Nasr], e Ele é “Soberano da soberania” [3:26, tradução do significado, Nasr], que a dispõe como quer, e a Ele é o retorno, e julgará entre os Seus servos e retribuirá a cada um conforme merece.",
+   "backSentences": [
+    "The Jews and the Christians claimed that they are the sons of Allah and His beloved ones; say to them - O Messenger -: why then does He punish you for your sins?",
+    "If you were His beloved ones, He would not punish you, for Allah loves only whoever obeys Him; and say to them: rather, you are creatures like the rest of the children of Adam: if you do good you will be repaid with good for your good-doing, and if you do evil you will be repaid with evil for your evil-doing; for as for Allah, \"He forgives whom He wills and punishes whom He wills\", and He is the \"Sovereign of sovereignty\", Who disposes of it as He wills, and to Him is the return, and He will judge between His servants and repay each according to what he deserves."
+   ],
+   "backTranslation": "The Jews and the Christians claimed that they are the sons of Allah and His beloved ones; say to them - O Messenger -: why then does He punish you for your sins? If you were His beloved ones, He would not punish you, for Allah loves only whoever obeys Him; and say to them: rather, you are creatures like the rest of the children of Adam: if you do good you will be repaid with good for your good-doing, and if you do evil you will be repaid with evil for your evil-doing; for as for Allah, \"He forgives whom He wills and punishes whom He wills\", and He is the \"Sovereign of sovereignty\", Who disposes of it as He wills, and to Him is the return, and He will judge between His servants and repay each according to what he deserves.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:18",
+     "sura": 5,
+     "aya": 18,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Ele perdoa a quem quer e castiga a quem quer",
+     "ar": "يَغْفِرُ لِمَن يَشَاءُ وَيُعَذِّبُ مَن يَشَاءُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:26",
+     "sura": 3,
+     "aya": 26,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Soberano da soberania",
+     "ar": "مَالِكَ الْمُلْكِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:19",
+   "ar": "يا أيها اليهود والنصارى قد جاءكم رسولنا محمد صلى الله عليه وسلم، يُبيِّن لكم الحق والهدى بعد مُدَّة من الزمن بين إرساله بإرسال عيسى ابن مريم؛ لئلا تقولوا: ما جاءنا من بشير ولا نذير، فلا عُذرَ لكم بعد إرساله إليكم، فقد جاءكم من الله رسولٌ يبشِّر مَن آمن به، ويُنذِز مَن عصاه. والله على كل شيء قدير من عقاب العاصي وثواب المطيع.",
+   "sentences": [
+    "Ó judeus e cristãos, já vos chegou o nosso Mensageiro Muhammad ﷺ, que vos esclarece a verdade e a orientação após um período de tempo entre o seu envio e o envio de Jesus, filho de Maria;",
+    "“para que não digais: \"Não nos chegou alvissareiro nem admoestador.\"” [5:19, tradução do significado, Nasr], pois não há desculpa para vós depois de ele vos ter sido enviado; já vos chegou da parte de Allah um Mensageiro que dá boas-novas a quem nele crê e adverte quem lhe desobedece.",
+    "E Allah, sobre todas as coisas, é Onipotente, quanto ao castigo do desobediente e à recompensa do obediente."
+   ],
+   "text": "Ó judeus e cristãos, já vos chegou o nosso Mensageiro Muhammad ﷺ, que vos esclarece a verdade e a orientação após um período de tempo entre o seu envio e o envio de Jesus, filho de Maria; “para que não digais: \"Não nos chegou alvissareiro nem admoestador.\"” [5:19, tradução do significado, Nasr], pois não há desculpa para vós depois de ele vos ter sido enviado; já vos chegou da parte de Allah um Mensageiro que dá boas-novas a quem nele crê e adverte quem lhe desobedece. E Allah, sobre todas as coisas, é Onipotente, quanto ao castigo do desobediente e à recompensa do obediente.",
+   "backSentences": [
+    "O Jews and Christians, our Messenger Muhammad ﷺ has come to you, clarifying the truth and the guidance after a period of time between his sending and the sending of Jesus, son of Mary;",
+    "\"so that you do not say: There has not come to us a bearer of good news nor a warner\", for there is no excuse for you after he has been sent to you; there has come to you from Allah a Messenger who gives good news to whoever believes in him and warns whoever disobeys him.",
+    "And Allah, over all things, is Omnipotent, regarding the punishment of the disobedient and the reward of the obedient."
+   ],
+   "backTranslation": "O Jews and Christians, our Messenger Muhammad ﷺ has come to you, clarifying the truth and the guidance after a period of time between his sending and the sending of Jesus, son of Mary; \"so that you do not say: There has not come to us a bearer of good news nor a warner\", for there is no excuse for you after he has been sent to you; there has come to you from Allah a Messenger who gives good news to whoever believes in him and warns whoever disobeys him. And Allah, over all things, is Omnipotent, regarding the punishment of the disobedient and the reward of the obedient.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.isa",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:19",
+     "sura": 5,
+     "aya": 19,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "para que não digais: \"Não nos chegou alvissareiro nem admoestador.\"",
+     "ar": "أَن تَقُولُوا مَا جَاءَنَا مِن بَشِيرٍ وَلَا نَذِيرٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:21",
+   "ar": "يا قوم ادخلوا الأرض المقدسة -أي المطهرة، وهي \"بيت المقدس\" وما حولها- التي وعد الله أن تدخلوها وتقاتلوا مَن فيها من الكفار، ولا ترجعوا عن قتال الجبارين، فتخسروا خير الدنيا وخير الآخرة.",
+   "sentences": [
+    "Ó meu povo, entrai na terra santa – isto é, a purificada, que é \"Bait al-Maqdis\" e o que a rodeia – que Allah prometeu que entrareis, para combaterdes quem nela está dos descrentes, e não recueis do combate aos tiranos, pois perderíeis o bem do mundo e o bem da Outra Vida."
+   ],
+   "text": "Ó meu povo, entrai na terra santa – isto é, a purificada, que é \"Bait al-Maqdis\" e o que a rodeia – que Allah prometeu que entrareis, para combaterdes quem nela está dos descrentes, e não recueis do combate aos tiranos, pois perderíeis o bem do mundo e o bem da Outra Vida.",
+   "backSentences": [
+    "O my people, enter the holy land - that is, the purified one, which is \"Bait al-Maqdis\" and what surrounds it - which Allah promised that you would enter, to fight those in it of the disbelievers, and do not turn back from fighting the tyrants, for you would lose the good of this world and the good of the Hereafter."
+   ],
+   "backTranslation": "O my people, enter the holy land - that is, the purified one, which is \"Bait al-Maqdis\" and what surrounds it - which Allah promised that you would enter, to fight those in it of the disbelievers, and do not turn back from fighting the tyrants, for you would lose the good of this world and the good of the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:24",
+   "ar": "قال قوم موسى له: إنا لن ندخل المدينة أبدًا ما دام الجبارون فيها، فاذهب أنت وربك فقاتلاهم، أما نحن فقاعدون هاهنا ولن نقاتلهم. وهذا إصرارٌ منهم على مخالفة موسى عليه السلام.",
+   "sentences": [
+    "O povo de Moisés disse-lhe: por certo, jamais entraremos na cidade enquanto os tiranos estiverem nela; vai, pois, tu e o teu Senhor, e combatei-os; quanto a nós, ficaremos aqui sentados, e não os combateremos.",
+    "E isso era uma obstinação da parte deles em contrariar Moisés, que a paz esteja com ele."
+   ],
+   "text": "O povo de Moisés disse-lhe: por certo, jamais entraremos na cidade enquanto os tiranos estiverem nela; vai, pois, tu e o teu Senhor, e combatei-os; quanto a nós, ficaremos aqui sentados, e não os combateremos. E isso era uma obstinação da parte deles em contrariar Moisés, que a paz esteja com ele.",
+   "backSentences": [
+    "The people of Moses said to him: indeed, we will never enter the city as long as the tyrants are in it; so go, you and your Lord, and fight them; as for us, we will sit here, and we will not fight them.",
+    "And this was an insistence on their part on opposing Moses, peace be upon him."
+   ],
+   "backTranslation": "The people of Moses said to him: indeed, we will never enter the city as long as the tyrants are in it; so go, you and your Lord, and fight them; as for us, we will sit here, and we will not fight them. And this was an insistence on their part on opposing Moses, peace be upon him.",
+   "glossaryTerms": [
+    "m.as",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:26",
+   "ar": "قال الله لنبيه موسى عليه السلام: إن الأرض المقدَّسة محرَّم على هؤلاء اليهود دخولها أربعين سنة، يتيهون في الأرض حائرين، فلا تأسف -يا موسى- على القوم الخارجين عن طاعتي.",
+   "sentences": [
+    "Allah disse ao Seu Profeta Moisés, que a paz esteja com ele: por certo, a terra santa é vedada a estes judeus; não entrarão nela por quarenta anos, errando perdidos pela terra; então, não te aflijas – ó Moisés – pelo povo que se desvia da Minha obediência."
+   ],
+   "text": "Allah disse ao Seu Profeta Moisés, que a paz esteja com ele: por certo, a terra santa é vedada a estes judeus; não entrarão nela por quarenta anos, errando perdidos pela terra; então, não te aflijas – ó Moisés – pelo povo que se desvia da Minha obediência.",
+   "backSentences": [
+    "Allah said to His Prophet Moses, peace be upon him: indeed, the holy land is forbidden to these Jews; they will not enter it for forty years, wandering lost in the land; so do not grieve - O Moses - over the people who depart from My obedience."
+   ],
+   "backTranslation": "Allah said to His Prophet Moses, peace be upon him: indeed, the holy land is forbidden to these Jews; they will not enter it for forty years, wandering lost in the land; so do not grieve - O Moses - over the people who depart from My obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:28",
+   "ar": "وقال هابيلُ واعظًا أخاه: لَئنْ مَدَدْتَ إليَّ يدكَ لتقتُلني لا تَجِدُ مني مثل فعْلك، وإني أخشى الله ربَّ الخلائق أجمعين.",
+   "sentences": [
+    "E Abel disse, exortando o seu irmão: se estenderes a tua mão contra mim para me matares, não encontrarás em mim o mesmo que fizeste; e por certo temo a Allah, Senhor de todas as criaturas."
+   ],
+   "text": "E Abel disse, exortando o seu irmão: se estenderes a tua mão contra mim para me matares, não encontrarás em mim o mesmo que fizeste; e por certo temo a Allah, Senhor de todas as criaturas.",
+   "backSentences": [
+    "And Abel said, admonishing his brother: if you stretch out your hand against me to kill me, you will not find in me the like of your deed; and indeed I fear Allah, Lord of all creatures."
+   ],
+   "backTranslation": "And Abel said, admonishing his brother: if you stretch out your hand against me to kill me, you will not find in me the like of your deed; and indeed I fear Allah, Lord of all creatures.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:29",
+   "ar": "إني أريد أن ترجع حاملا إثم قَتْلي، وإثمك الذي عليك قبل ذلك، فتكون من أهل النار وملازميها، وذلك جزاء المعتدين.",
+   "sentences": [
+    "Por certo, quero que voltes carregando o pecado de me matares e o teu pecado que já tinhas antes disso, e sejas dos habitantes do Fogo e dos que nele permanecem; e essa é a recompensa dos agressores."
+   ],
+   "text": "Por certo, quero que voltes carregando o pecado de me matares e o teu pecado que já tinhas antes disso, e sejas dos habitantes do Fogo e dos que nele permanecem; e essa é a recompensa dos agressores.",
+   "backSentences": [
+    "Indeed, I want you to return bearing the sin of killing me and your sin that was already upon you before that, and to be among the inhabitants of the Fire and those who remain in it; and that is the recompense of the aggressors."
+   ],
+   "backTranslation": "Indeed, I want you to return bearing the sin of killing me and your sin that was already upon you before that, and to be among the inhabitants of the Fire and those who remain in it; and that is the recompense of the aggressors.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:30",
+   "ar": "فَزَيَّنت لقابيلَ نفسُه أن يقتل أخاه، فقتله، فأصبح من الخاسرين الذين باعوا آخرتهم بدنياهم.",
+   "sentences": [
+    "Então a sua alma embelezou a Caim o matar o seu irmão, e ele o matou, e tornou-se dos perdedores, os que venderam a sua Outra Vida pelo seu mundo."
+   ],
+   "text": "Então a sua alma embelezou a Caim o matar o seu irmão, e ele o matou, e tornou-se dos perdedores, os que venderam a sua Outra Vida pelo seu mundo.",
+   "backSentences": [
+    "So his soul made it appealing to Cain to kill his brother, and he killed him, and became one of the losers, those who sold their Hereafter for their world."
+   ],
+   "backTranslation": "So his soul made it appealing to Cain to kill his brother, and he killed him, and became one of the losers, those who sold their Hereafter for their world.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:32",
+   "ar": "بسبب جناية القتل هذه شَرَعْنا لبني اسرائيل أنه من قتل نفسا بغير سبب من قصاص، أو فساد في الأرض بأي نوع من أنواع الفساد، الموجب للقتل كالشرك والمحاربة فكأنما قتل الناس جميعًا فيما استوجب من عظيم العقوبة من الله، وأنه من امتنع عن قَتْل نفس حرَّمها الله فكأنما أحيا الناس جميعًا؛ فالحفاظ على حرمة إنسان واحد حفاظ على حرمات الناس كلهم. ولقد أتت بني إسرائيل رسلُنا بالحجج والدلائل على صحة ما دعَوهم إليه من الإيمان بربهم، وأداء ما فُرِضَ عليهم، ثم إن كثيرًا منهم بعد مجيء الرسل إليهم لمتجاوزون حدود الله بارتكاب محارم الله وترك أوامره.",
+   "sentences": [
+    "Por causa deste crime de homicídio, instituímos “aos filhos de Israel que quem mata uma pessoa” [5:32, tradução do significado, Nasr] sem motivo de talião, ou por corrupção na terra, de qualquer tipo de corrupção que torne devida a morte, como a idolatria e a guerra, é como se tivesse matado todos os homens quanto à gravidade do castigo de Allah que merece; e que quem se absteve de matar uma pessoa que Allah tornou sagrada é como se tivesse dado a vida a todos os homens;",
+    "pois preservar a sacralidade de uma única pessoa é preservar a sacralidade de todos os homens.",
+    "E com efeito, os nossos mensageiros vieram aos filhos de Israel com as provas e os sinais da veracidade daquilo a que os chamavam: a fé no seu Senhor e o cumprimento do que lhes foi prescrito; depois, muitos deles, após a vinda dos mensageiros, transgridem os limites de Allah, cometendo o que Allah proibiu e deixando as Suas ordens."
+   ],
+   "text": "Por causa deste crime de homicídio, instituímos “aos filhos de Israel que quem mata uma pessoa” [5:32, tradução do significado, Nasr] sem motivo de talião, ou por corrupção na terra, de qualquer tipo de corrupção que torne devida a morte, como a idolatria e a guerra, é como se tivesse matado todos os homens quanto à gravidade do castigo de Allah que merece; e que quem se absteve de matar uma pessoa que Allah tornou sagrada é como se tivesse dado a vida a todos os homens; pois preservar a sacralidade de uma única pessoa é preservar a sacralidade de todos os homens. E com efeito, os nossos mensageiros vieram aos filhos de Israel com as provas e os sinais da veracidade daquilo a que os chamavam: a fé no seu Senhor e o cumprimento do que lhes foi prescrito; depois, muitos deles, após a vinda dos mensageiros, transgridem os limites de Allah, cometendo o que Allah proibiu e deixando as Suas ordens.",
+   "backSentences": [
+    "Because of this crime of killing, We prescribed \"to the children of Israel that whoever kills a person\" without a cause of retaliation, or for corruption on the earth, of any kind of corruption that makes death due, such as idolatry and warfare, it is as if he had killed all people in the gravity of the punishment from Allah that he deserves; and that whoever refrained from killing a person whom Allah made sacred, it is as if he had given life to all people;",
+    "for preserving the sanctity of a single person is preserving the sanctity of all people.",
+    "And indeed, our messengers came to the children of Israel with the proofs and signs of the truth of what they called them to: faith in their Lord and fulfilling what was prescribed for them; then, many of them, after the messengers came to them, transgress the limits of Allah, by committing what Allah forbade and abandoning His commands."
+   ],
+   "backTranslation": "Because of this crime of killing, We prescribed \"to the children of Israel that whoever kills a person\" without a cause of retaliation, or for corruption on the earth, of any kind of corruption that makes death due, such as idolatry and warfare, it is as if he had killed all people in the gravity of the punishment from Allah that he deserves; and that whoever refrained from killing a person whom Allah made sacred, it is as if he had given life to all people; for preserving the sanctity of a single person is preserving the sanctity of all people. And indeed, our messengers came to the children of Israel with the proofs and signs of the truth of what they called them to: faith in their Lord and fulfilling what was prescribed for them; then, many of them, after the messengers came to them, transgress the limits of Allah, by committing what Allah forbade and abandoning His commands.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rabb",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:32",
+     "sura": 5,
+     "aya": 32,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "aos filhos de Israel que quem mata uma pessoa",
+     "ar": "عَلَىٰ بَنِي إِسْرَائِيلَ أَنَّهُ مَن قَتَلَ نَفْسًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:34",
+   "ar": "لكن مَن أتى من المحاربين من قبل أن تقدروا عليهم وجاء طائعًا نادمًا فإنه يسقط عنه ما كان لله، فاعلموا -أيها المؤمنون- أن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Mas quem veio dos combatentes antes de poderdes dominá-los, e veio obediente e arrependido, cai por ele o que era devido a Allah; sabei, pois – ó crentes – que Allah é Perdoador para com os Seus servos, Misericordiador para com eles."
+   ],
+   "text": "Mas quem veio dos combatentes antes de poderdes dominá-los, e veio obediente e arrependido, cai por ele o que era devido a Allah; sabei, pois – ó crentes – que Allah é Perdoador para com os Seus servos, Misericordiador para com eles.",
+   "backSentences": [
+    "But whoever came of the combatants before you could overpower them, and came obedient and repentant, what was due to Allah falls away from him; so know - O believers - that Allah is Forgiving to His servants, Merciful to them."
+   ],
+   "backTranslation": "But whoever came of the combatants before you could overpower them, and came obedient and repentant, what was due to Allah falls away from him; so know - O believers - that Allah is Forgiving to His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.muminun",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:35",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، خافوا الله، وتَقَرَّبوا إليه بطاعته والعمل بما يرضيه، وجاهدوا في سبيله؛ كي تفوزوا بجناته.",
+   "sentences": [
+    "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, temei a Allah, e aproximai-vos d'Ele pela obediência e pela ação que O satisfaz, e lutai no Seu caminho;",
+    "para que triunfeis com os Seus Paraísos."
+   ],
+   "text": "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, temei a Allah, e aproximai-vos d'Ele pela obediência e pela ação que O satisfaz, e lutai no Seu caminho; para que triunfeis com os Seus Paraísos.",
+   "backSentences": [
+    "O you who believed in Allah and His Messenger and acted according to His law, fear Allah, and draw near to Him by obedience to Him and by the action that pleases Him, and strive in His way;",
+    "so that you may triumph with His Paradises."
+   ],
+   "backTranslation": "O you who believed in Allah and His Messenger and acted according to His law, fear Allah, and draw near to Him by obedience to Him and by the action that pleases Him, and strive in His way; so that you may triumph with His Paradises.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:36",
+   "ar": "إن الذين جحدوا وحدانية الله، وشريعته، لو أنهم ملكوا جميع ما في الأرض، وملكوا مثله معه، وأرادوا أن يفتدوا أنفسهم يوم القيامة من عذاب الله بما ملكوا، ما تَقبَّل الله ذلك منهم، ولهم عذاب مُوجع.",
+   "sentences": [
+    "Por certo, os que negaram a unicidade de Allah e a Sua lei, se possuíssem tudo o que há na terra, e possuíssem outro tanto com isso, e quisessem resgatar-se com o que possuem do castigo de Allah no Dia da Ressurreição, Allah não o aceitaria deles; e terão castigo doloroso."
+   ],
+   "text": "Por certo, os que negaram a unicidade de Allah e a Sua lei, se possuíssem tudo o que há na terra, e possuíssem outro tanto com isso, e quisessem resgatar-se com o que possuem do castigo de Allah no Dia da Ressurreição, Allah não o aceitaria deles; e terão castigo doloroso.",
+   "backSentences": [
+    "Indeed, those who denied the oneness of Allah and His law, if they possessed everything on the earth, and possessed the like of it with it, and wished to ransom themselves with what they possess from the punishment of Allah on the Day of Resurrection, Allah would not accept that from them; and they will have a painful punishment."
+   ],
+   "backTranslation": "Indeed, those who denied the oneness of Allah and His law, if they possessed everything on the earth, and possessed the like of it with it, and wished to ransom themselves with what they possess from the punishment of Allah on the Day of Resurrection, Allah would not accept that from them; and they will have a painful punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:37",
+   "ar": "يريد هؤلاء الكافرون الخروج من النار لما يلاقونه من أهوالها، ولا سبيل لهم إلى ذلك، ولهم عذاب دائم.",
+   "sentences": [
+    "Estes descrentes querem sair do Fogo, pelos horrores que ali enfrentam, e não há caminho para isso; e terão castigo permanente."
+   ],
+   "text": "Estes descrentes querem sair do Fogo, pelos horrores que ali enfrentam, e não há caminho para isso; e terão castigo permanente.",
+   "backSentences": [
+    "These disbelievers want to get out of the Fire, because of the horrors they meet there, and there is no way for them to that; and they will have a permanent punishment."
+   ],
+   "backTranslation": "These disbelievers want to get out of the Fire, because of the horrors they meet there, and there is no way for them to that; and they will have a permanent punishment.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:39",
+   "ar": "فمن تاب مِن بعد سرقته، وأصلح في كل أعماله، فإن الله يقبل توبته. إن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Quem se arrepende depois do seu furto e se emenda em todas as suas ações, por certo Allah aceita o seu arrependimento.",
+    "Por certo, Allah é Perdoador para com os Seus servos, Misericordiador para com eles."
+   ],
+   "text": "Quem se arrepende depois do seu furto e se emenda em todas as suas ações, por certo Allah aceita o seu arrependimento. Por certo, Allah é Perdoador para com os Seus servos, Misericordiador para com eles.",
+   "backSentences": [
+    "Whoever repents after his theft and reforms in all his deeds, indeed Allah accepts his repentance.",
+    "Indeed, Allah is Forgiving to His servants, Merciful to them."
+   ],
+   "backTranslation": "Whoever repents after his theft and reforms in all his deeds, indeed Allah accepts his repentance. Indeed, Allah is Forgiving to His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:40",
+   "ar": "ألم تعلم -أيها الرسول- أن الله خالق الكون ومُدبِّره ومالكه، وأنه تعالى الفعَّال لما يريد، يعذب من يشاء، ويغفر لمن يشاء، وهو على كل شيء قدير.",
+   "sentences": [
+    "Não sabes – ó Mensageiro – que Allah é o Criador do universo, e Quem o governa e é o seu dono, e que Ele, o Altíssimo, é “Fazedor do que Ele quer” [85:16, tradução do significado, Nasr]: “Ele castiga a quem quer e perdoa a quem quer” [5:40, tradução do significado, Nasr], e Ele, sobre todas as coisas, é Onipotente."
+   ],
+   "text": "Não sabes – ó Mensageiro – que Allah é o Criador do universo, e Quem o governa e é o seu dono, e que Ele, o Altíssimo, é “Fazedor do que Ele quer” [85:16, tradução do significado, Nasr]: “Ele castiga a quem quer e perdoa a quem quer” [5:40, tradução do significado, Nasr], e Ele, sobre todas as coisas, é Onipotente.",
+   "backSentences": [
+    "Do you not know - O Messenger - that Allah is the Creator of the universe, and the One who governs it and its owner, and that He, Exalted be He, is \"Doer of what He wills\": \"He punishes whom He wills and forgives whom He wills\", and He, over all things, is Omnipotent."
+   ],
+   "backTranslation": "Do you not know - O Messenger - that Allah is the Creator of the universe, and the One who governs it and its owner, and that He, Exalted be He, is \"Doer of what He wills\": \"He punishes whom He wills and forgives whom He wills\", and He, over all things, is Omnipotent.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "85:16",
+     "sura": 85,
+     "aya": 16,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Fazedor do que Ele quer",
+     "ar": "فَعَّالٌ لِّمَا يُرِيدُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:40",
+     "sura": 5,
+     "aya": 40,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Ele castiga a quem quer e perdoa a quem quer",
+     "ar": "يُعَذِّبُ مَن يَشَاءُ وَيَغْفِرُ لِمَن يَشَاءُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:42",
+   "ar": "هؤلاء اليهود يجمعون بين استماع الكذب وأكل الحرام، فإن جاؤوك يتحاكمون إليك فاقض بينهم، أو اتركهم، فإن لم تحكم بينهم فلن يقدروا على أن يضروك بشيء، وإن حكمت فاحكم بينهم بالعدل. إن الله يحب العادلين.",
+   "sentences": [
+    "Estes judeus reúnem o dar ouvidos à mentira e o devorar o que é proibido; se vierem a ti para que julgues entre eles, julga entre eles ou deixa-os; e se não julgares entre eles, não poderão prejudicar-te em nada; e se julgares, julga entre eles com justiça.",
+    "Por certo, Allah ama os justos."
+   ],
+   "text": "Estes judeus reúnem o dar ouvidos à mentira e o devorar o que é proibido; se vierem a ti para que julgues entre eles, julga entre eles ou deixa-os; e se não julgares entre eles, não poderão prejudicar-te em nada; e se julgares, julga entre eles com justiça. Por certo, Allah ama os justos.",
+   "backSentences": [
+    "These Jews combine listening to falsehood and consuming what is forbidden; if they come to you to have you judge, judge between them or leave them; and if you do not judge between them, they will not be able to harm you in anything; and if you judge, judge between them with justice.",
+    "Indeed, Allah loves the just."
+   ],
+   "backTranslation": "These Jews combine listening to falsehood and consuming what is forbidden; if they come to you to have you judge, judge between them or leave them; and if you do not judge between them, they will not be able to harm you in anything; and if you judge, judge between them with justice. Indeed, Allah loves the just.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:43",
+   "ar": "إنَّ صنيع هؤلاء اليهود عجيب، فهم يحتكمون إليك -أيها الرسول- وهم لا يؤمنون بك، ولا بكتابك، مع أن التوراة التي يؤمنون بها عندهم، فيها حكم الله، ثم يتولَّون مِن بعد حكمك إذا لم يُرضهم، فجمعوا بين الكفر بشرعهم، والإعراض عن حكمك، وليس أولئك المتصفون بتلك الصفات، بالمؤمنين بالله وبك وبما تحكم به.",
+   "sentences": [
+    "Que estranha é a conduta destes judeus: submetem-se ao teu julgamento – ó Mensageiro – sem acreditarem em ti nem no teu Livro, embora tenham consigo a Torá em que creem, “em que há o julgamento de Allah? Em seguida, depois disso, voltam as costas” [5:43, tradução do significado, Nasr] – depois do teu julgamento, quando ele não os satisfaz –; assim, reuniram a descrença na sua própria lei e o afastar-se do teu julgamento, e aqueles que têm tais atributos não são crentes em Allah, em ti e no que julgas."
+   ],
+   "text": "Que estranha é a conduta destes judeus: submetem-se ao teu julgamento – ó Mensageiro – sem acreditarem em ti nem no teu Livro, embora tenham consigo a Torá em que creem, “em que há o julgamento de Allah? Em seguida, depois disso, voltam as costas” [5:43, tradução do significado, Nasr] – depois do teu julgamento, quando ele não os satisfaz –; assim, reuniram a descrença na sua própria lei e o afastar-se do teu julgamento, e aqueles que têm tais atributos não são crentes em Allah, em ti e no que julgas.",
+   "backSentences": [
+    "How strange is the conduct of these Jews: they submit to your judgment - O Messenger - without believing in you or in your Book, although they have with them the Torah in which they believe, \"in which is the judgment of Allah? Then, after that, they turn their backs\" - after your judgment, when it does not satisfy them -; so they combined disbelief in their own law and turning away from your judgment, and those who have such attributes are not believers in Allah, in you, and in what you judge."
+   ],
+   "backTranslation": "How strange is the conduct of these Jews: they submit to your judgment - O Messenger - without believing in you or in your Book, although they have with them the Torah in which they believe, \"in which is the judgment of Allah? Then, after that, they turn their backs\" - after your judgment, when it does not satisfy them -; so they combined disbelief in their own law and turning away from your judgment, and those who have such attributes are not believers in Allah, in you, and in what you judge.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:43",
+     "sura": 5,
+     "aya": 43,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "em que há o julgamento de Allah? Em seguida, depois disso, voltam as costas",
+     "ar": "فِيهَا حُكْمُ اللَّهِ ثُمَّ يَتَوَلَّوْنَ مِن بَعْدِ ذَٰلِكَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:44",
+   "ar": "إنا أنزلنا التوراة فيها إرشاد من الضلالة، وبيان للأحكام، وقد حكم بها النبيُّون -الذين انقادوا لحكم الله، وأقروا به- بين اليهود، ولم يخرجوا عن حكمها ولم يُحَرِّفوها، وحكم بها عُبَّاد اليهود وفقهاؤهم الذين يربُّون الناس بشرع الله؛ ذلك أن أنبياءهم قد استأمنوهم على تبليغ التوراة، وفِقْه كتاب الله والعمل به، وكان الربانيون والأحبار شهداء على أن أنبياءهم قد قضوا في اليهود بكتاب الله. ويقول تعالى لعلماء اليهود وأحبارهم: فلا تخشوا الناس في تنفيذ حكمي؛ فإنهم لا يقدرون على نفعكم ولا ضَرِّكم، ولكن اخشوني فإني أنا النافع الضار، ولا تأخذوا بترك الحكم بما أنزلتُ عوضًا حقيرًا. الحكم بغير ما أنزل الله من أعمال أهل الكفر، فالذين يبدلون حكم الله الذي أنزله في كتابه، فيكتمونه ويجحدونه ويحكمون بغيره معتقدين حله وجوازه فأولئك هم الكافرون.",
+   "sentences": [
+    "Por certo, fizemos descer a Torá, em que há orientação contra o extravio e esclarecimento dos juízos; e com ela julgaram os profetas – os que se submeteram ao juízo de Allah e a ele se renderam – entre os judeus, sem se afastarem do seu juízo nem o alterarem; e com ela julgaram os devotos dos judeus e os seus jurisconsultos, os que educam as pessoas com a lei de Allah;",
+    "isso porque os seus profetas lhes confiaram a transmissão da Torá, o discernimento do Livro de Allah e o agir conforme ele; e os rabis e os sacerdotes eram testemunhas de que os seus profetas haviam julgado entre os judeus pelo Livro de Allah.",
+    "E Allah, o Altíssimo, diz aos sábios dos judeus e aos seus sacerdotes: não receeis as pessoas na execução do Meu juízo;",
+    "pois elas não podem nem beneficiar-vos nem prejudicar-vos, mas receai-Me, pois Eu sou Aquele que beneficia e Aquele que prejudica; e não troqueis o deixar de julgar pelo que fiz descer por um preço vil.",
+    "Julgar por algo diferente do que Allah fez descer é próprio dos descrentes; então os que alteram o juízo de Allah que Ele fez descer no Seu Livro, ocultando-o, negando-o e julgando por outra coisa, acreditando que isso é lícito e permitido, esses são os descrentes."
+   ],
+   "text": "Por certo, fizemos descer a Torá, em que há orientação contra o extravio e esclarecimento dos juízos; e com ela julgaram os profetas – os que se submeteram ao juízo de Allah e a ele se renderam – entre os judeus, sem se afastarem do seu juízo nem o alterarem; e com ela julgaram os devotos dos judeus e os seus jurisconsultos, os que educam as pessoas com a lei de Allah; isso porque os seus profetas lhes confiaram a transmissão da Torá, o discernimento do Livro de Allah e o agir conforme ele; e os rabis e os sacerdotes eram testemunhas de que os seus profetas haviam julgado entre os judeus pelo Livro de Allah. E Allah, o Altíssimo, diz aos sábios dos judeus e aos seus sacerdotes: não receeis as pessoas na execução do Meu juízo; pois elas não podem nem beneficiar-vos nem prejudicar-vos, mas receai-Me, pois Eu sou Aquele que beneficia e Aquele que prejudica; e não troqueis o deixar de julgar pelo que fiz descer por um preço vil. Julgar por algo diferente do que Allah fez descer é próprio dos descrentes; então os que alteram o juízo de Allah que Ele fez descer no Seu Livro, ocultando-o, negando-o e julgando por outra coisa, acreditando que isso é lícito e permitido, esses são os descrentes.",
+   "backSentences": [
+    "Indeed, We sent down the Torah, in which is guidance against error and clarification of the rulings; and by it the prophets - those who submitted to the judgment of Allah and surrendered to it - judged among the Jews, without departing from its judgment or altering it; and by it the devout of the Jews and their jurists judged, those who raise people with the law of Allah;",
+    "that is because their prophets entrusted them with conveying the Torah, understanding the Book of Allah and acting by it; and the rabbis and the priests were witnesses that their prophets had judged among the Jews by the Book of Allah.",
+    "And Allah, Exalted be He, says to the scholars of the Jews and their priests: do not fear the people in carrying out My judgment;",
+    "for they cannot benefit you or harm you, but fear Me, for I am the One who benefits and the One who harms; and do not exchange abandoning judging by what I sent down for a vile price.",
+    "Judging by other than what Allah sent down is of the deeds of the disbelievers; so those who alter the judgment of Allah that He sent down in His Book, concealing it, denying it and judging by something else, believing that it is lawful and permitted, those are the disbelievers."
+   ],
+   "backTranslation": "Indeed, We sent down the Torah, in which is guidance against error and clarification of the rulings; and by it the prophets - those who submitted to the judgment of Allah and surrendered to it - judged among the Jews, without departing from its judgment or altering it; and by it the devout of the Jews and their jurists judged, those who raise people with the law of Allah; that is because their prophets entrusted them with conveying the Torah, understanding the Book of Allah and acting by it; and the rabbis and the priests were witnesses that their prophets had judged among the Jews by the Book of Allah. And Allah, Exalted be He, says to the scholars of the Jews and their priests: do not fear the people in carrying out My judgment; for they cannot benefit you or harm you, but fear Me, for I am the One who benefits and the One who harms; and do not exchange abandoning judging by what I sent down for a vile price. Judging by other than what Allah sent down is of the deeds of the disbelievers; so those who alter the judgment of Allah that He sent down in His Book, concealing it, denying it and judging by something else, believing that it is lawful and permitted, those are the disbelievers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:47",
+   "ar": "وليحكم أهل الإنجيل الذين أُرسِل إليهم عيسى بما أنزل الله فيه. ومن لم يحكم بما أنزل الله فأولئك هم الخارجون عن أمره، العاصون له.",
+   "sentences": [
+    "E que os adeptos do Evangelho – aqueles a quem foi enviado Jesus – julguem “conforme o que Allah fez descer nele” [5:47, tradução do significado, Nasr].",
+    "“E quem não julga conforme o que Allah fez descer, esses são” [5:47, tradução do significado, Nasr] os que se desviam da Sua ordem, os que Lhe desobedecem."
+   ],
+   "text": "E que os adeptos do Evangelho – aqueles a quem foi enviado Jesus – julguem “conforme o que Allah fez descer nele” [5:47, tradução do significado, Nasr]. “E quem não julga conforme o que Allah fez descer, esses são” [5:47, tradução do significado, Nasr] os que se desviam da Sua ordem, os que Lhe desobedecem.",
+   "backSentences": [
+    "And let the followers of the Gospel - those to whom Jesus was sent - judge \"according to what Allah sent down in it\".",
+    "\"And whoever does not judge according to what Allah sent down, those are\" those who depart from His command, those who disobey Him."
+   ],
+   "backTranslation": "And let the followers of the Gospel - those to whom Jesus was sent - judge \"according to what Allah sent down in it\". \"And whoever does not judge according to what Allah sent down, those are\" those who depart from His command, those who disobey Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:47",
+     "sura": 5,
+     "aya": 47,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "conforme o que Allah fez descer nele",
+     "ar": "بِمَا أَنزَلَ اللَّهُ فِيهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "5:47",
+     "sura": 5,
+     "aya": 47,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E quem não julga conforme o que Allah fez descer, esses são",
+     "ar": "وَمَن لَّمْ يَحْكُم بِمَا أَنزَلَ اللَّهُ فَأُولَٰئِكَ هُمُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:49",
+   "ar": "واحكم -أيها الرسول- بين اليهود بما أنزل الله إليك في القرآن، ولا تتبع أهواء الذين يحتكمون إليك، واحذرهم أن يصدُّوك عن بعض ما أنزل الله إليك فتترك العمل به، فإن أعرض هؤلاء عمَّا تحكم به فاعلم أن الله يريد أن يصرفهم عن الهدى بسبب ذنوبٍ اكتسبوها من قبل. وإن كثيرًا من الناس لَخارجون عن طاعة ربهم.",
+   "sentences": [
+    "E julga – ó Mensageiro – entre os judeus conforme o que Allah fez descer sobre ti no Alcorão, e não sigas as paixões dos que recorrem a ti para julgamento, e precavê-te deles, que não te desviem “de algo do que Allah fez descer para ti” [5:49, tradução do significado, Nasr], de modo que deixes de agir conforme isso; então, se estes se afastarem do que julgas, sabe que Allah quer desviá-los da orientação por causa de pecados que cometeram antes.",
+    "E por certo, muitos dos homens estão fora da obediência ao seu Senhor."
+   ],
+   "text": "E julga – ó Mensageiro – entre os judeus conforme o que Allah fez descer sobre ti no Alcorão, e não sigas as paixões dos que recorrem a ti para julgamento, e precavê-te deles, que não te desviem “de algo do que Allah fez descer para ti” [5:49, tradução do significado, Nasr], de modo que deixes de agir conforme isso; então, se estes se afastarem do que julgas, sabe que Allah quer desviá-los da orientação por causa de pecados que cometeram antes. E por certo, muitos dos homens estão fora da obediência ao seu Senhor.",
+   "backSentences": [
+    "And judge - O Messenger - among the Jews according to what Allah sent down upon you in the Quran, and do not follow the desires of those who come to you for judgment, and beware of them, lest they turn you away \"from some of what Allah sent down to you\", so that you abandon acting by it; then, if these turn away from what you judge, know that Allah wants to turn them away from guidance because of sins they committed before.",
+    "And indeed, many of the people are outside the obedience of their Lord."
+   ],
+   "backTranslation": "And judge - O Messenger - among the Jews according to what Allah sent down upon you in the Quran, and do not follow the desires of those who come to you for judgment, and beware of them, lest they turn you away \"from some of what Allah sent down to you\", so that you abandon acting by it; then, if these turn away from what you judge, know that Allah wants to turn them away from guidance because of sins they committed before. And indeed, many of the people are outside the obedience of their Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.quran",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:49",
+     "sura": 5,
+     "aya": 49,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "de algo do que Allah fez descer para ti",
+     "ar": "عَن بَعْضِ مَا أَنزَلَ اللَّهُ إِلَيْكَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:51",
+   "ar": "يا أيها الذين آمنوا لا تتخذوا اليهود والنصارى حلفاءَ وأنصارًا على أهل الإيمان؛ ذلك أنهم لا يُوادُّون المؤمنين، فاليهود يوالي بعضهم بعضًا، وكذلك النصارى، وكلا الفريقين يجتمع على عداوتكم. وأنتم -أيها المؤمنون- أجدرُ بأن ينصر بعضُكم بعضًا. ومن يتولهم منكم فإنه يصير من جملتهم، وحكمه حكمهم. إن الله لا يوفق الظالمين الذين يتولون الكافرين.",
+   "sentences": [
+    "“Ó vós que credes! Não tomeis por aliados os judeus e os cristãos” [5:51, tradução do significado, Nasr] – nem como aliados nem como apoiadores contra os adeptos da fé;",
+    "isso porque eles não amam os crentes: os judeus aliam-se uns aos outros, e assim os cristãos, e ambos os grupos se unem na inimizade contra vós.",
+    "E vós – ó crentes – sois mais dignos de que uns auxiliem os outros.",
+    "E quem se aliar a eles dentre vós, passa a ser do número deles, e o seu juízo é o juízo deles.",
+    "Por certo, Allah não concede êxito aos injustos que se aliam aos descrentes."
+   ],
+   "text": "“Ó vós que credes! Não tomeis por aliados os judeus e os cristãos” [5:51, tradução do significado, Nasr] – nem como aliados nem como apoiadores contra os adeptos da fé; isso porque eles não amam os crentes: os judeus aliam-se uns aos outros, e assim os cristãos, e ambos os grupos se unem na inimizade contra vós. E vós – ó crentes – sois mais dignos de que uns auxiliem os outros. E quem se aliar a eles dentre vós, passa a ser do número deles, e o seu juízo é o juízo deles. Por certo, Allah não concede êxito aos injustos que se aliam aos descrentes.",
+   "backSentences": [
+    "\"O you who believe, do not take the Jews and the Christians as allies\" - neither as allies nor as supporters against the people of faith;",
+    "that is because they do not love the believers: the Jews ally with one another, and likewise the Christians, and both groups unite in enmity against you.",
+    "And you - O believers - are more fitting that you support one another.",
+    "And whoever allies himself with them among you becomes one of them, and his ruling is their ruling.",
+    "Indeed, Allah does not grant success to the wrongdoers who ally themselves with the disbelievers."
+   ],
+   "backTranslation": "\"O you who believe, do not take the Jews and the Christians as allies\" - neither as allies nor as supporters against the people of faith; that is because they do not love the believers: the Jews ally with one another, and likewise the Christians, and both groups unite in enmity against you. And you - O believers - are more fitting that you support one another. And whoever allies himself with them among you becomes one of them, and his ruling is their ruling. Indeed, Allah does not grant success to the wrongdoers who ally themselves with the disbelievers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "5:51",
+     "sura": 5,
+     "aya": 51,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Ó vós que credes! Não tomeis por aliados os judeus e os cristãos",
+     "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا الْيَهُودَ وَالنَّصَارَىٰ أَوْلِيَاءَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:53",
+   "ar": "وحينئذ يقول بعض المؤمنين لبعض مُتعجِّبين من حال المنافقين -إذا كُشِف أمرهم-: أهؤلاء الذين أقسموا بأغلظ الأيمان إنهم لَمَعَنا؟! بطلت أعمال المنافقين التي عملوها في الدنيا، فلا ثواب لهم عليها؛ لأنهم عملوها على غير إيمان، فخسروا الدنيا والآخرة.",
+   "sentences": [
+    "E então os crentes dirão uns aos outros, admirados com a situação dos hipócritas – quando o seu caso for revelado –: são estes os que juraram pelos mais solenes juramentos que estavam connosco?",
+    "Anularam-se as obras dos hipócritas que fizeram no mundo, e não terão recompensa por elas;",
+    "porque as fizeram sem fé, e perderam este mundo e a Outra Vida."
+   ],
+   "text": "E então os crentes dirão uns aos outros, admirados com a situação dos hipócritas – quando o seu caso for revelado –: são estes os que juraram pelos mais solenes juramentos que estavam connosco? Anularam-se as obras dos hipócritas que fizeram no mundo, e não terão recompensa por elas; porque as fizeram sem fé, e perderam este mundo e a Outra Vida.",
+   "backSentences": [
+    "And then the believers will say to one another, amazed at the state of the hypocrites - when their affair is exposed -: are these the ones who swore by the most solemn oaths that they were with us?",
+    "The deeds of the hypocrites that they did in this world have come to nothing, so they have no reward for them;",
+    "because they did them without faith, so they lost this world and the Hereafter."
+   ],
+   "backTranslation": "And then the believers will say to one another, amazed at the state of the hypocrites - when their affair is exposed -: are these the ones who swore by the most solemn oaths that they were with us? The deeds of the hypocrites that they did in this world have come to nothing, so they have no reward for them; because they did them without faith, so they lost this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:54",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه من يرجع منكم عن دينه، ويستبدل به اليهودية أو النصرانية أو غير ذلك، فلن يضرُّوا الله شيئًا، وسوف يأتي الله بقوم خير منهم يُحِبُّهم ويحبونه، رحماء بالمؤمنين أشدَّاء على الكافرين، يجاهدون أعداء الله، ولا يخافون في ذات الله أحدًا. ذلك الإنعام مِن فضل الله يؤتيه من أراد، والله واسع الفضل، عليم بمن يستحقه من عباده.",
+   "sentences": [
+    "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei: quem de vós se afastar da sua religião e lhe preferir o judaísmo, o cristianismo ou outra coisa, não prejudicará Allah em nada, e Allah fará vir um povo melhor do que eles, que Ele ama e que O ama, compassivos para com os crentes, severos com os descrentes, que combatem os inimigos de Allah e não temem ninguém na causa de Allah.",
+    "Essa mercê é do favor de Allah, que Ele concede a quem quer; e Allah é Munificente em favor, Onisciente de quem o merece dentre os Seus servos."
+   ],
+   "text": "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei: quem de vós se afastar da sua religião e lhe preferir o judaísmo, o cristianismo ou outra coisa, não prejudicará Allah em nada, e Allah fará vir um povo melhor do que eles, que Ele ama e que O ama, compassivos para com os crentes, severos com os descrentes, que combatem os inimigos de Allah e não temem ninguém na causa de Allah. Essa mercê é do favor de Allah, que Ele concede a quem quer; e Allah é Munificente em favor, Onisciente de quem o merece dentre os Seus servos.",
+   "backSentences": [
+    "O you who believed in Allah and His Messenger and acted according to His law: whoever among you turns away from his religion and prefers Judaism, Christianity or something else to it will not harm Allah in anything, and Allah will bring a people better than them, whom He loves and who love Him, compassionate toward the believers, severe toward the disbelievers, who fight the enemies of Allah and fear no one in the cause of Allah.",
+    "That bounty is from the favor of Allah, which He gives to whom He wills; and Allah is Munificent in favor, All-Knowing of whoever deserves it among His servants."
+   ],
+   "backTranslation": "O you who believed in Allah and His Messenger and acted according to His law: whoever among you turns away from his religion and prefers Judaism, Christianity or something else to it will not harm Allah in anything, and Allah will bring a people better than them, whom He loves and who love Him, compassionate toward the believers, severe toward the disbelievers, who fight the enemies of Allah and fear no one in the cause of Allah. That bounty is from the favor of Allah, which He gives to whom He wills; and Allah is Munificent in favor, All-Knowing of whoever deserves it among His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:56",
+   "ar": "ومن وثق بالله وتولَّى الله ورسوله والمؤمنين، فهو من حزب الله، وحزب الله هم الغالبون المنتصرون.",
+   "sentences": [
+    "E quem confia em Allah e se alia a Allah, ao Seu Mensageiro e aos crentes, é do partido de Allah, e o partido de Allah são os vencedores, os triunfantes."
+   ],
+   "text": "E quem confia em Allah e se alia a Allah, ao Seu Mensageiro e aos crentes, é do partido de Allah, e o partido de Allah são os vencedores, os triunfantes.",
+   "backSentences": [
+    "And whoever trusts in Allah and allies himself with Allah, His Messenger and the believers, is of the party of Allah, and the party of Allah are the victors, the triumphant."
+   ],
+   "backTranslation": "And whoever trusts in Allah and allies himself with Allah, His Messenger and the believers, is of the party of Allah, and the party of Allah are the victors, the triumphant.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:57",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، لا تتخذوا الذين يستهزئون ويتلاعبون بدينكم من أهل الكتاب والكفارَ أولياءَ، وخافوا الله إن كنتم مؤمنين به وبشرعه.",
+   "sentences": [
+    "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, não tomeis por aliados os que zombam e escarnecem da vossa religião, dentre os seguidores do Livro, nem os descrentes, e temei a Allah, se sois crentes n'Ele e na Sua lei."
+   ],
+   "text": "Ó vós que acreditastes em Allah e no Seu Mensageiro e agistes segundo a Sua lei, não tomeis por aliados os que zombam e escarnecem da vossa religião, dentre os seguidores do Livro, nem os descrentes, e temei a Allah, se sois crentes n'Ele e na Sua lei.",
+   "backSentences": [
+    "O you who believed in Allah and His Messenger and acted according to His law, do not take as allies those who mock and make sport of your religion, from among the followers of the Book, nor the disbelievers, and fear Allah, if you are believers in Him and in His law."
+   ],
+   "backTranslation": "O you who believed in Allah and His Messenger and acted according to His law, do not take as allies those who mock and make sport of your religion, from among the followers of the Book, nor the disbelievers, and fear Allah, if you are believers in Him and in His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:58",
+   "ar": "وإذا أذَّن مؤذنكم -أيها المؤمنون- بالصلاة سخر اليهود والنصارى والمشركون واستهزؤوا من دعوتكم إليها؛ وذلك بسبب جهلهم بربهم، وأنهم لا يعقلون حقيقة العبادة.",
+   "sentences": [
+    "E quando o vosso muezim – ó crentes – chama para a oração, os judeus, os cristãos e os idólatras escarnecem e zombam do vosso chamado a ela;",
+    "e isso por causa da sua ignorância do seu Senhor, e porque não compreendem a realidade da adoração."
+   ],
+   "text": "E quando o vosso muezim – ó crentes – chama para a oração, os judeus, os cristãos e os idólatras escarnecem e zombam do vosso chamado a ela; e isso por causa da sua ignorância do seu Senhor, e porque não compreendem a realidade da adoração.",
+   "backSentences": [
+    "And when your muezzin - O believers - calls to the prayer, the Jews, the Christians and the polytheists mock and make fun of your call to it;",
+    "and that is because of their ignorance of their Lord, and because they do not understand the reality of worship."
+   ],
+   "backTranslation": "And when your muezzin - O believers - calls to the prayer, the Jews, the Christians and the polytheists mock and make fun of your call to it; and that is because of their ignorance of their Lord, and because they do not understand the reality of worship.",
+   "glossaryTerms": [
+    "m.ibadah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.rabb",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:59",
+   "ar": "قل -أيها الرسول- لهؤلاء المستهزئين من أهل الكتاب: ما تَجِدُونه مطعنًا أو عيبًا هو محمدة لنا: من إيماننا بالله وكتبه المنزلة علينا، وعلى من كان قبلنا، وإيماننا بأن أكثركم خارجون عن الطريق المستقيم!",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes zombadores dentre os seguidores do Livro: aquilo que achais ser motivo de censura ou defeito é, para nós, motivo de louvor: a nossa fé em Allah, nos Seus livros descidos para nós e para os que foram antes de nós, e a nossa fé de que a maioria de vós se desvia do caminho reto."
+   ],
+   "text": "Dize – ó Mensageiro – a estes zombadores dentre os seguidores do Livro: aquilo que achais ser motivo de censura ou defeito é, para nós, motivo de louvor: a nossa fé em Allah, nos Seus livros descidos para nós e para os que foram antes de nós, e a nossa fé de que a maioria de vós se desvia do caminho reto.",
+   "backSentences": [
+    "Say - O Messenger - to these mockers among the followers of the Book: what you find to be a cause for blame or fault is, for us, a cause for praise: our faith in Allah, in His books sent down to us and to those before us, and our faith that most of you stray from the straight path."
+   ],
+   "backTranslation": "Say - O Messenger - to these mockers among the followers of the Book: what you find to be a cause for blame or fault is, for us, a cause for praise: our faith in Allah, in His books sent down to us and to those before us, and our faith that most of you stray from the straight path.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:61",
+   "ar": "وإذا جاءكم -أيها المؤمنون- منافقو اليهود، قالوا: آمنَّا، وهم مقيمون على كفرهم، قد دخلوا عليكم بكفرهم الذي يعتقدونه بقلوبهم، ثم خرجوا وهم مصرُّون عليه، والله أعلم بسرائرهم، وإن أظهروا خلاف ذلك.",
+   "sentences": [
+    "E quando vos vêm – ó crentes – os hipócritas dentre os judeus, dizem: cremos, enquanto persistem na sua descrença; entraram junto de vós com a sua descrença, que guardam nos corações, e depois saíram persistindo nela; e Allah é bem Sabedor dos seus segredos, ainda que mostrem o contrário."
+   ],
+   "text": "E quando vos vêm – ó crentes – os hipócritas dentre os judeus, dizem: cremos, enquanto persistem na sua descrença; entraram junto de vós com a sua descrença, que guardam nos corações, e depois saíram persistindo nela; e Allah é bem Sabedor dos seus segredos, ainda que mostrem o contrário.",
+   "backSentences": [
+    "And when the hypocrites among the Jews come to you - O believers - they say: we believe, while they persist in their disbelief; they came in to you with their disbelief, which they hold in their hearts, and then went out persisting in it; and Allah knows best their secrets, even if they show the opposite."
+   ],
+   "backTranslation": "And when the hypocrites among the Jews come to you - O believers - they say: we believe, while they persist in their disbelief; they came in to you with their disbelief, which they hold in their hearts, and then went out persisting in it; and Allah knows best their secrets, even if they show the opposite.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:62",
+   "ar": "وترى -أيها الرسول- كثيرًا من اليهود يبادرون إلى المعاصي من قول الكذب والزور، والاعتداء على أحكام الله، وأكْل أموال الناس بالباطل، لقد ساء عملهم واعتداؤهم.",
+   "sentences": [
+    "E vês – ó Mensageiro – muitos dos judeus apressarem-se para os pecados: dizer mentiras e falsidades, agredir as leis de Allah e devorar os bens das pessoas por meios falsos; péssimo é o seu agir e a sua agressão."
+   ],
+   "text": "E vês – ó Mensageiro – muitos dos judeus apressarem-se para os pecados: dizer mentiras e falsidades, agredir as leis de Allah e devorar os bens das pessoas por meios falsos; péssimo é o seu agir e a sua agressão.",
+   "backSentences": [
+    "And you see - O Messenger - many of the Jews hastening to sins: speaking lies and falsehood, transgressing against the laws of Allah and consuming people's wealth by false means; evil is their deed and their aggression."
+   ],
+   "backTranslation": "And you see - O Messenger - many of the Jews hastening to sins: speaking lies and falsehood, transgressing against the laws of Allah and consuming people's wealth by false means; evil is their deed and their aggression.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:5:63",
+   "ar": "هلا ينهى هؤلاء الذين يسارعون في الإثم والعدوان أئمتُهم وعلماؤهم، عن قول الكذب والزور، وأكل أموال الناس بالباطل، لقد ساء صنيعهم حين تركوا النهي عن المنكر.",
+   "sentences": [
+    "Por que não os proíbem os seus dirigentes e sábios – a estes que se apressam no pecado e na agressão – de dizer mentiras e falsidades e de devorar os bens das pessoas por meios falsos? Foi péssima a sua conduta quando deixaram de proibir o reprovável."
+   ],
+   "text": "Por que não os proíbem os seus dirigentes e sábios – a estes que se apressam no pecado e na agressão – de dizer mentiras e falsidades e de devorar os bens das pessoas por meios falsos? Foi péssima a sua conduta quando deixaram de proibir o reprovável.",
+   "backSentences": [
+    "Why do their leaders and scholars not forbid them - these who hasten to sin and aggression - from speaking lies and falsehood and from consuming people's wealth by false means? Evil was their conduct when they abandoned forbidding the reprehensible."
+   ],
+   "backTranslation": "Why do their leaders and scholars not forbid them - these who hasten to sin and aggression - from speaking lies and falsehood and from consuming people's wealth by false means? Evil was their conduct when they abandoned forbidding the reprehensible.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:5:117",
    "ar": "قال عيسى عليه السلام: يا ربِّ ما قلتُ لهم إلا ما أوحيته إليَّ، وأمرتني بتبليغه من إفرادك بالتوحيد والعبادة، وكنتُ على ما يفعلونه -وأنا بين أظهرهم- شاهدًا عليهم وعلى أفعالهم وأقوالهم، فلما وفيتني أجلي على الأرض، ورفعتني إلى السماء حيًّا، كنت أنت المطَّلِع على سرائرهم، وأنت على كل شيء شهيد، لا تخفى عليك خافية في الأرض ولا في السماء.",
    "sentences": [
