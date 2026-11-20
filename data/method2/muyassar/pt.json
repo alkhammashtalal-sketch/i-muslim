@@ -13882,6 +13882,746 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:17",
+   "ar": "ثم لآتينَّهم من جميع الجهات والجوانب، فأصدهم عن الحق، وأُحسِّن لهم الباطل، وأرغبهم في الدنيا، وأشككهم في الآخرة، ولا تجد أكثر بني آدم شاكرين لك نعمتك.",
+   "sentences": [
+    "Depois virei a eles de todos os lados e direções, desviá-los-ei da verdade, embelezarei para eles o falso, fá-los-ei desejar o mundo e duvidar da Outra Vida; e não encontrarás a maioria dos filhos de Adão agradecidos a Ti pela Tua graça."
+   ],
+   "text": "Depois virei a eles de todos os lados e direções, desviá-los-ei da verdade, embelezarei para eles o falso, fá-los-ei desejar o mundo e duvidar da Outra Vida; e não encontrarás a maioria dos filhos de Adão agradecidos a Ti pela Tua graça.",
+   "backSentences": [
+    "Then I will come to them from all sides and directions, I will turn them away from the truth, I will make falsehood beautiful to them, I will make them desire the world and doubt the Other Life; and you will not find most of the children of Adam grateful to You for Your favour."
+   ],
+   "backTranslation": "Then I will come to them from all sides and directions, I will turn them away from the truth, I will make falsehood beautiful to them, I will make them desire the world and doubt the Other Life; and you will not find most of the children of Adam grateful to You for Your favour.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:20",
+   "ar": "فألقى الشيطان لآدم وحواء وسوسة لإيقاعهما في معصية الله تعالى بالأكل من تلك الشجرة التي نهاهما الله عنها؛ لتكون عاقبتهما انكشاف ما سُتر من عوراتهما، وقال لهما في محاولة المكر بهما: إنما نهاكما ربكما عن الأكل مِن ثمر هذه الشجرة مِن أجل أن لا تكونا ملَكين، ومِن أجل أن لا تكونا من الخالدين في الحياة.",
+   "sentences": [
+    "Então Satã lançou a Adão e a Eva um sussurro para os fazer cair na desobediência a Allah, o Altíssimo, comendo daquela árvore que Allah lhes proibira;",
+    "para que a consequência fosse descobrirem-se-lhes as partes pudendas que estavam cobertas; e disse-lhes, na tentativa de os enganar: apenas vos proibiu o vosso Senhor de comer do fruto desta árvore para que não sejais dois anjos e para que não sejais dos que permanecem eternamente na vida."
+   ],
+   "text": "Então Satã lançou a Adão e a Eva um sussurro para os fazer cair na desobediência a Allah, o Altíssimo, comendo daquela árvore que Allah lhes proibira; para que a consequência fosse descobrirem-se-lhes as partes pudendas que estavam cobertas; e disse-lhes, na tentativa de os enganar: apenas vos proibiu o vosso Senhor de comer do fruto desta árvore para que não sejais dois anjos e para que não sejais dos que permanecem eternamente na vida.",
+   "backSentences": [
+    "Then Satan cast into Adam and Eve a whisper to make them fall into disobedience to Allah, the Most High, by eating from that tree which Allah had forbidden them;",
+    "so that the consequence would be that what was covered of their private parts became uncovered; and he said to them, in an attempt to deceive them: your Lord only forbade you to eat of the fruit of this tree so that you would not be two angels and so that you would not be among those who remain forever in life."
+   ],
+   "backTranslation": "Then Satan cast into Adam and Eve a whisper to make them fall into disobedience to Allah, the Most High, by eating from that tree which Allah had forbidden them; so that the consequence would be that what was covered of their private parts became uncovered; and he said to them, in an attempt to deceive them: your Lord only forbade you to eat of the fruit of this tree so that you would not be two angels and so that you would not be among those who remain forever in life.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:21",
+   "ar": "وأقسم الشيطان لآدم وحواء بالله إنه ممن ينصح لهما في مشورته عليهما بالأكل من الشجرة، وهو كاذب في ذلك.",
+   "sentences": [
+    "E Satã jurou por Allah a Adão e a Eva que era dos que lhes aconselham com sinceridade ao lhes sugerir que comessem da árvore, e ele mentia nisso."
+   ],
+   "text": "E Satã jurou por Allah a Adão e a Eva que era dos que lhes aconselham com sinceridade ao lhes sugerir que comessem da árvore, e ele mentia nisso.",
+   "backSentences": [
+    "And Satan swore by Allah to Adam and Eve that he was one of those who advise them sincerely in suggesting that they eat from the tree, and he was lying in that."
+   ],
+   "backTranslation": "And Satan swore by Allah to Adam and Eve that he was one of those who advise them sincerely in suggesting that they eat from the tree, and he was lying in that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:22",
+   "ar": "فجرَّأهما وغرَّهما، فأكلا من الشجرة التي نهاهما الله عن الاقتراب منها، فلما أكلا منها انكشفت لهما عوراتهما، وزال ما سترهما الله به قبل المخالفة، فأخذا يلزقان بعض ورق الجنة على عوراتهما، وناداهما ربهما جل وعلا ألم أنهكما عن الأكل من تلك الشجرة، وأقل لكما: إن الشيطان لكما عدو ظاهر العداوة؟ وفي هذه الآية دليل على أن كشف العورة من عظائم الأمور، وأنه كان ولم يزل مستهجَنًا في الطباع، مستقبَحًا في العقول.",
+   "sentences": [
+    "Então os iludiu e os enganou, e comeram da árvore da qual Allah lhes proibira aproximar-se; e quando comeram dela, descobriram-se-lhes as partes pudendas, e desapareceu o que Allah lhes tinha encoberto antes da desobediência, e começaram a colar folhas do Paraíso sobre as suas partes pudendas; e o seu Senhor – glorificado e exaltado seja – chamou-os: não vos proibi de comer daquela “árvore e não vos disse que Satã vos era inimigo” [7:22, tradução do significado, Nasr] de inimizade manifesta?",
+    "E neste versículo há prova de que o descobrimento da nudez é dos assuntos graves, e de que foi e continua a ser repugnante para as naturezas e detestável para as mentes."
+   ],
+   "text": "Então os iludiu e os enganou, e comeram da árvore da qual Allah lhes proibira aproximar-se; e quando comeram dela, descobriram-se-lhes as partes pudendas, e desapareceu o que Allah lhes tinha encoberto antes da desobediência, e começaram a colar folhas do Paraíso sobre as suas partes pudendas; e o seu Senhor – glorificado e exaltado seja – chamou-os: não vos proibi de comer daquela “árvore e não vos disse que Satã vos era inimigo” [7:22, tradução do significado, Nasr] de inimizade manifesta? E neste versículo há prova de que o descobrimento da nudez é dos assuntos graves, e de que foi e continua a ser repugnante para as naturezas e detestável para as mentes.",
+   "backSentences": [
+    "Then he deceived them and misled them, and they ate from the tree that Allah had forbidden them to approach; and when they ate from it, their private parts became uncovered, and what Allah had covered them with before the disobedience disappeared, and they began to stick leaves of the Garden over their private parts; and their Lord - glorified and exalted be He - called to them: did I not forbid you to eat from that \"tree, and did I not tell you that Satan was an enemy to you\" of manifest enmity?",
+    "And in this verse there is proof that the uncovering of nakedness is among the grave matters, and that it was and still is repugnant to natures and detestable to minds."
+   ],
+   "backTranslation": "Then he deceived them and misled them, and they ate from the tree that Allah had forbidden them to approach; and when they ate from it, their private parts became uncovered, and what Allah had covered them with before the disobedience disappeared, and they began to stick leaves of the Garden over their private parts; and their Lord - glorified and exalted be He - called to them: did I not forbid you to eat from that \"tree, and did I not tell you that Satan was an enemy to you\" of manifest enmity? And in this verse there is proof that the uncovering of nakedness is among the grave matters, and that it was and still is repugnant to natures and detestable to minds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:22",
+     "sura": 7,
+     "aya": 22,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "árvore e não vos disse que Satã vos era inimigo",
+     "ar": "الشَّجَرَةِ وَأَقُل لَّكُمَا إِنَّ الشَّيْطَانَ لَكُمَا عَدُوٌّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:23",
+   "ar": "قال آدم وحواء: ربنا ظلمنا أنفسنا بالأكل من الشجرة، وإن لم تغفر لنا وترحمنا لنكونن ممن أضاعوا حظَّهم في دنياهم وأخراهم. (وهذه الكلمات هي التي تلقاها آدم من ربه، فدعا بها فتاب الله عليه).",
+   "sentences": [
+    "Adão e Eva disseram: Senhor nosso, fomos injustos connosco ao comer da árvore, “se não nos perdoares e não tiveres misericórdia de nós estaremos, em verdade” [7:23, tradução do significado, Nasr] dos que perderam a sua parte neste mundo e na Outra Vida.",
+    "(E estas palavras são as que Adão recebeu do seu Senhor; invocou com elas e Allah aceitou o seu arrependimento)."
+   ],
+   "text": "Adão e Eva disseram: Senhor nosso, fomos injustos connosco ao comer da árvore, “se não nos perdoares e não tiveres misericórdia de nós estaremos, em verdade” [7:23, tradução do significado, Nasr] dos que perderam a sua parte neste mundo e na Outra Vida. (E estas palavras são as que Adão recebeu do seu Senhor; invocou com elas e Allah aceitou o seu arrependimento).",
+   "backSentences": [
+    "Adam and Eve said: our Lord, we wronged ourselves by eating from the tree, \"if You do not forgive us and have mercy on us we will be, indeed\" among those who lost their share in their world and in the Other Life.",
+    "(And these words are the ones Adam received from his Lord; he supplicated with them and Allah accepted his repentance)."
+   ],
+   "backTranslation": "Adam and Eve said: our Lord, we wronged ourselves by eating from the tree, \"if You do not forgive us and have mercy on us we will be, indeed\" among those who lost their share in their world and in the Other Life. (And these words are the ones Adam received from his Lord; he supplicated with them and Allah accepted his repentance).",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:23",
+     "sura": 7,
+     "aya": 23,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "se não nos perdoares e não tiveres misericórdia de nós estaremos, em verdade",
+     "ar": "وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:24",
+   "ar": "قال تعالى مخاطبًا آدم وحواء وإبليس: اهبطوا من السماء إلى الأرض، وسيكون بعضكم لبعض عدوًا، ولكم في الأرض مكان تستقرون فيه، وتتمتعون إلى انقضاء آجالكم.",
+   "sentences": [
+    "Allah, o Altíssimo, disse, dirigindo-Se a Adão, a Eva e a Iblis: descei do céu para a terra, e “sendo inimigos uns dos outros. E tereis, na terra” [7:24, tradução do significado, Nasr] um lugar onde vos estabelecereis e de que gozareis até ao fim dos vossos prazos."
+   ],
+   "text": "Allah, o Altíssimo, disse, dirigindo-Se a Adão, a Eva e a Iblis: descei do céu para a terra, e “sendo inimigos uns dos outros. E tereis, na terra” [7:24, tradução do significado, Nasr] um lugar onde vos estabelecereis e de que gozareis até ao fim dos vossos prazos.",
+   "backSentences": [
+    "Allah, the Most High, said, addressing Adam, Eve and Iblis: go down from heaven to earth, and \"being enemies to one another. And you will have, on earth\" a place in which you will settle and enjoy until the end of your appointed terms."
+   ],
+   "backTranslation": "Allah, the Most High, said, addressing Adam, Eve and Iblis: go down from heaven to earth, and \"being enemies to one another. And you will have, on earth\" a place in which you will settle and enjoy until the end of your appointed terms.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:24",
+     "sura": 7,
+     "aya": 24,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "sendo inimigos uns dos outros. E tereis, na terra",
+     "ar": "بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:25",
+   "ar": "قال الله تعالى لآدم وحوَّاء وذريتهما: فيها تحيون، أي: في الأرض تقضون أيام حياتكم الدنيا، وفيها تكون وفاتكم، ومنها يخرجكم ربكم، ويحشركم أحياء يوم البعث.",
+   "sentences": [
+    "Allah, o Altíssimo, disse a Adão, a Eva e à descendência de ambos: nela vivereis, isto é, na terra passareis os dias da vossa vida mundana, e nela será a vossa morte, e dela vos fará sair o vosso Senhor, e vos reunirá vivos no Dia da Ressurreição."
+   ],
+   "text": "Allah, o Altíssimo, disse a Adão, a Eva e à descendência de ambos: nela vivereis, isto é, na terra passareis os dias da vossa vida mundana, e nela será a vossa morte, e dela vos fará sair o vosso Senhor, e vos reunirá vivos no Dia da Ressurreição.",
+   "backSentences": [
+    "Allah, the Most High, said to Adam, Eve and their offspring: in it you will live, that is, on earth you will spend the days of your worldly life, and in it will be your death, and from it your Lord will bring you out, and will gather you alive on the Day of Resurrection."
+   ],
+   "backTranslation": "Allah, the Most High, said to Adam, Eve and their offspring: in it you will live, that is, on earth you will spend the days of your worldly life, and in it will be your death, and from it your Lord will bring you out, and will gather you alive on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:26",
+   "ar": "يا بني آدم قد جعلنا لكم لباسًا يستر عوراتكم، وهو لباس الضرورة، ولباسًا للزينة والتجمل، وهو من الكمال والتنعم. ولباسُ تقوى الله تعالى بفعل الأوامر واجتناب النواهي هو خير لباس للمؤمن. ذلك الذي مَنَّ الله به عليكم من الدلائل على ربوبية الله تعالى ووحدانيته وفضله ورحمته بعباده؛ لكي تتذكروا هذه النعم، فتشكروا لله عليها. وفي ذلك امتنان من الله تعالى على خَلْقه بهذه النعم.",
+   "sentences": [
+    "Ó filhos de Adão, Nós fizemos para vós uma vestimenta que cobre as vossas partes pudendas, e é a vestimenta da necessidade, e uma vestimenta de adorno e de embelezamento, e esta é do que há de perfeição e de comodidade.",
+    "E a vestimenta do temor a Allah, o Altíssimo, cumprindo as ordens e evitando as proibições, é a melhor vestimenta para o crente.",
+    "Isso é o que Allah vos concedeu, entre as provas de que Ele é o Senhor, o Altíssimo, e de que é Uno, e do Seu favor e da Sua misericórdia para com os Seus servos;",
+    "para que vos recordeis destas graças e agradeçais por elas a Allah.",
+    "E nisso há uma menção do favor de Allah, o Altíssimo, sobre a Sua criação, com estas graças."
+   ],
+   "text": "Ó filhos de Adão, Nós fizemos para vós uma vestimenta que cobre as vossas partes pudendas, e é a vestimenta da necessidade, e uma vestimenta de adorno e de embelezamento, e esta é do que há de perfeição e de comodidade. E a vestimenta do temor a Allah, o Altíssimo, cumprindo as ordens e evitando as proibições, é a melhor vestimenta para o crente. Isso é o que Allah vos concedeu, entre as provas de que Ele é o Senhor, o Altíssimo, e de que é Uno, e do Seu favor e da Sua misericórdia para com os Seus servos; para que vos recordeis destas graças e agradeçais por elas a Allah. E nisso há uma menção do favor de Allah, o Altíssimo, sobre a Sua criação, com estas graças.",
+   "backSentences": [
+    "O children of Adam, We have made for you a garment that covers your private parts, and it is the garment of necessity, and a garment of adornment and beautification, and this is of perfection and comfort.",
+    "And the garment of fearing Allah, the Most High, by carrying out the commands and avoiding the prohibitions, is the best garment for the believer.",
+    "That is what Allah has granted you, among the proofs that He, the Most High, is the Lord, and that He is One, and of His favour and His mercy toward His servants;",
+    "so that you remember these blessings and thank Allah for them.",
+    "And in that is a mention of the favour of Allah, the Most High, upon His creation, with these blessings."
+   ],
+   "backTranslation": "O children of Adam, We have made for you a garment that covers your private parts, and it is the garment of necessity, and a garment of adornment and beautification, and this is of perfection and comfort. And the garment of fearing Allah, the Most High, by carrying out the commands and avoiding the prohibitions, is the best garment for the believer. That is what Allah has granted you, among the proofs that He, the Most High, is the Lord, and that He is One, and of His favour and His mercy toward His servants; so that you remember these blessings and thank Allah for them. And in that is a mention of the favour of Allah, the Most High, upon His creation, with these blessings.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:27",
+   "ar": "يا بني آدم لا يخدعنَّكم الشيطان، فيزين لكم المعصية، كما زيَّنها لأبويكم آدم وحواء، فأخرجهما بسببها من الجنة، ينزع عنهما لباسهما الذي سترهما الله به؛ لتنكشف لهما عوراتهما. إن الشيطان يراكم هو وذريته وجنسه وأنتم لا ترونهم فاحذروهم. إنَّا جعلنا الشياطين أولياء للكفار الذين لا يوحدون الله، ولا يصدقون رسله، ولا يعملون بهديه.",
+   "sentences": [
+    "Ó filhos de Adão, que Satã não vos engane e vos embeleze a desobediência, como a embelezou aos vossos pais, Adão e Eva, e os fez sair por causa dela do Paraíso, tirando-lhes a vestimenta com que Allah os cobrira;",
+    "para que se lhes descobrissem as partes pudendas.",
+    "Por certo, Satã vos vê, ele e a sua descendência e a sua espécie, enquanto vós não os vedes; portanto, acautelai-vos deles.",
+    "Nós fizemos dos Satãs aliados dos descrentes, que não afirmam a unicidade de Allah, nem acreditam nos Seus mensageiros, nem agem segundo a Sua orientação."
+   ],
+   "text": "Ó filhos de Adão, que Satã não vos engane e vos embeleze a desobediência, como a embelezou aos vossos pais, Adão e Eva, e os fez sair por causa dela do Paraíso, tirando-lhes a vestimenta com que Allah os cobrira; para que se lhes descobrissem as partes pudendas. Por certo, Satã vos vê, ele e a sua descendência e a sua espécie, enquanto vós não os vedes; portanto, acautelai-vos deles. Nós fizemos dos Satãs aliados dos descrentes, que não afirmam a unicidade de Allah, nem acreditam nos Seus mensageiros, nem agem segundo a Sua orientação.",
+   "backSentences": [
+    "O children of Adam, let not Satan deceive you and beautify disobedience to you, as he beautified it to your parents, Adam and Eve, and brought them out of the Garden because of it, stripping them of the garment with which Allah had covered them;",
+    "so that their private parts would be uncovered to them.",
+    "Indeed Satan sees you, he and his offspring and his kind, while you do not see them; so beware of them.",
+    "We have made the Satans allies of the disbelievers, who do not affirm the oneness of Allah, nor believe in His messengers, nor act by His guidance."
+   ],
+   "backTranslation": "O children of Adam, let not Satan deceive you and beautify disobedience to you, as he beautified it to your parents, Adam and Eve, and brought them out of the Garden because of it, stripping them of the garment with which Allah had covered them; so that their private parts would be uncovered to them. Indeed Satan sees you, he and his offspring and his kind, while you do not see them; so beware of them. We have made the Satans allies of the disbelievers, who do not affirm the oneness of Allah, nor believe in His messengers, nor act by His guidance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.kuffar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:29",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أمر ربي بالعدل، وأمركم بأن تخلصوا له العبادة في كل موضع من مواضعها، وبخاصة في المساجد، وأن تدعوه مخلصين له الطاعة والعبادة، وأن تؤمنوا بالبعث بعد الموت. وكما أن الله أوجدكم من العدم فإنه قادر على إعادة الحياة إليكم مرة أخرى.",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes idólatras: o meu Senhor ordenou a justiça, e ordenou-vos que dediqueis a Ele a adoração com sinceridade em todo lugar de adoração, em especial nas mesquitas, e que O invoqueis com sinceridade na obediência e na adoração, e que acrediteis na ressurreição depois da morte.",
+    "E assim como Allah vos fez existir do nada, Ele é Poderoso para vos devolver a vida outra vez."
+   ],
+   "text": "Dize – ó Mensageiro – a estes idólatras: o meu Senhor ordenou a justiça, e ordenou-vos que dediqueis a Ele a adoração com sinceridade em todo lugar de adoração, em especial nas mesquitas, e que O invoqueis com sinceridade na obediência e na adoração, e que acrediteis na ressurreição depois da morte. E assim como Allah vos fez existir do nada, Ele é Poderoso para vos devolver a vida outra vez.",
+   "backSentences": [
+    "Say - O Messenger - to these idolaters: my Lord has ordered justice, and has ordered you to devote worship to Him sincerely in every place of worship, especially in the mosques, and to call upon Him sincerely in obedience and worship, and to believe in the resurrection after death.",
+    "And just as Allah brought you into existence from nothing, He is Powerful to give you life again."
+   ],
+   "backTranslation": "Say - O Messenger - to these idolaters: my Lord has ordered justice, and has ordered you to devote worship to Him sincerely in every place of worship, especially in the mosques, and to call upon Him sincerely in obedience and worship, and to believe in the resurrection after death. And just as Allah brought you into existence from nothing, He is Powerful to give you life again.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:30",
+   "ar": "جعل الله عباده فريقين: فريقًا وفَّقهم للهداية إلى الصراط المستقيم، وفريقًا وجبت عليهم الضلالة عن الطريق المستقيم، إنهم اتخذوا الشياطين أولياء من دون الله، فأطاعوهم جهلا منهم وظنًا بأنهم قد سلكوا سبيل الهداية.",
+   "sentences": [
+    "Allah dividiu os Seus servos em dois grupos: um grupo que Ele conduziu à orientação ao caminho reto, e um grupo sobre o qual se tornou devido o descaminho do caminho reto; “por certo, eles tomaram os demônios por aliados, em vez de Allah” [7:30, tradução do significado, Nasr], e obedeceram-lhes, por ignorância e por supor que seguiam o caminho da orientação."
+   ],
+   "text": "Allah dividiu os Seus servos em dois grupos: um grupo que Ele conduziu à orientação ao caminho reto, e um grupo sobre o qual se tornou devido o descaminho do caminho reto; “por certo, eles tomaram os demônios por aliados, em vez de Allah” [7:30, tradução do significado, Nasr], e obedeceram-lhes, por ignorância e por supor que seguiam o caminho da orientação.",
+   "backSentences": [
+    "Allah divided His servants into two groups: a group whom He guided to the guidance to the straight path, and a group upon whom going astray from the straight path became due; \"indeed, they took the devils as allies, instead of Allah\", and obeyed them, out of ignorance and by supposing that they were following the path of guidance."
+   ],
+   "backTranslation": "Allah divided His servants into two groups: a group whom He guided to the guidance to the straight path, and a group upon whom going astray from the straight path became due; \"indeed, they took the devils as allies, instead of Allah\", and obeyed them, out of ignorance and by supposing that they were following the path of guidance.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.shaytan": "the word «الشياطين» is inside the human translation (Nasr) of 7:30 quoted verbatim, which renders it «demônios»"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:30",
+     "sura": 7,
+     "aya": 30,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "por certo, eles tomaram os demônios por aliados, em vez de Allah",
+     "ar": "إِنَّهُمُ اتَّخَذُوا الشَّيَاطِينَ أَوْلِيَاءَ مِن دُونِ اللَّهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:33",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: إنما حَرَّم الله القبائح من الأعمال، ما كان منها ظاهرًا، وما كان خفيًّا، وحَرَّم المعاصي كلها، ومِن أعظمها الاعتداء على الناس، فإن ذلك مجانب للحق، وحرَّم أن تعبدوا مع الله تعالى غيره مما لم يُنَزِّل به دليلا وبرهانًا، فإنه لا حجة لفاعل ذلك، وحرَّم أن تنسبوا إلى الله تعالى ما لم يشرعه افتراءً وكذبًا، كدعوى أن لله ولدًا، وتحريم بعض الحلال من الملابس والمآكل.",
+   "sentences": [
+    "Dize – ó Mensageiro – a estes idólatras: Allah proibiu apenas as vilezas das ações, tanto as que são manifestas como as ocultas, e proibiu todos os pecados, e entre os maiores deles está a agressão contra as pessoas, pois isso se afasta da verdade; e proibiu que adoreis, junto com Allah, o Altíssimo, outro que Ele, daquilo para o qual Ele não fez descer prova nem evidência, pois não há argumento para quem faz isso; e proibiu que atribuais a Allah, o Altíssimo, o que Ele não legislou, por forjar e por mentir, como a alegação de que Allah tem um filho, e a proibição de parte do que é lícito em vestes e alimentos."
+   ],
+   "text": "Dize – ó Mensageiro – a estes idólatras: Allah proibiu apenas as vilezas das ações, tanto as que são manifestas como as ocultas, e proibiu todos os pecados, e entre os maiores deles está a agressão contra as pessoas, pois isso se afasta da verdade; e proibiu que adoreis, junto com Allah, o Altíssimo, outro que Ele, daquilo para o qual Ele não fez descer prova nem evidência, pois não há argumento para quem faz isso; e proibiu que atribuais a Allah, o Altíssimo, o que Ele não legislou, por forjar e por mentir, como a alegação de que Allah tem um filho, e a proibição de parte do que é lícito em vestes e alimentos.",
+   "backSentences": [
+    "Say - O Messenger - to these idolaters: Allah has only forbidden the vile deeds, both those that are manifest and those that are hidden, and He has forbidden all sins, and among the greatest of them is aggression against people, for that departs from the truth; and He has forbidden that you worship, together with Allah, the Most High, anyone other than Him, of that for which He has not sent down proof or evidence, for there is no argument for whoever does that; and He has forbidden that you attribute to Allah, the Most High, what He has not legislated, by fabrication and lying, such as the claim that Allah has a son, and the prohibition of some of what is lawful in clothes and foods."
+   ],
+   "backTranslation": "Say - O Messenger - to these idolaters: Allah has only forbidden the vile deeds, both those that are manifest and those that are hidden, and He has forbidden all sins, and among the greatest of them is aggression against people, for that departs from the truth; and He has forbidden that you worship, together with Allah, the Most High, anyone other than Him, of that for which He has not sent down proof or evidence, for there is no argument for whoever does that; and He has forbidden that you attribute to Allah, the Most High, what He has not legislated, by fabrication and lying, such as the claim that Allah has a son, and the prohibition of some of what is lawful in clothes and foods.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:34",
+   "ar": "ولكل جماعة اجتمعت على الكفر بالله تعالى وتكذيب رسله -عليهم الصلاة والسلام- وقت لحلول العقوبة بهم، فإذا جاء الوقت الذي وقَّته الله لإهلاكهم لا يتأخرون عنه لحظة، ولا يتقدمون عليه.",
+   "sentences": [
+    "E para cada grupo que se reuniu na descrença em Allah, o Altíssimo, e no desmentido dos Seus mensageiros – que a paz e as bênçãos estejam com eles – há um tempo para que lhes sobrevenha o castigo; e quando chegar o tempo que Allah fixou para os aniquilar, não se atrasarão dele um instante nem se adiantarão a ele."
+   ],
+   "text": "E para cada grupo que se reuniu na descrença em Allah, o Altíssimo, e no desmentido dos Seus mensageiros – que a paz e as bênçãos estejam com eles – há um tempo para que lhes sobrevenha o castigo; e quando chegar o tempo que Allah fixou para os aniquilar, não se atrasarão dele um instante nem se adiantarão a ele.",
+   "backSentences": [
+    "And for every group that gathered in disbelief in Allah, the Most High, and in denying His messengers - may peace and blessings be upon them - there is a time for the punishment to befall them; and when the time that Allah set for destroying them comes, they will not fall behind it for a moment nor go ahead of it."
+   ],
+   "backTranslation": "And for every group that gathered in disbelief in Allah, the Most High, and in denying His messengers - may peace and blessings be upon them - there is a time for the punishment to befall them; and when the time that Allah set for destroying them comes, they will not fall behind it for a moment nor go ahead of it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.salah": "«الصلاة» is part of the blessing formula «عليهم الصلاة والسلام» after the messengers, not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:35",
+   "ar": "يا بني آدم إذا جاءكم رسلي من أقوامكم، يتلون عليكم آيات كتابي، ويبينون لكم البراهين على صدق ما جاؤوكم به فأطيعوهم، فإنه من اتقى سخطي وأصلح عمله فلا خوف عليهم يوم القيامة من عقاب الله تعالى، ولا ههم يحزنون على ما فاتهم من حظوظ الدنيا.",
+   "sentences": [
+    "Ó filhos de Adão, quando vos vierem os Meus mensageiros dentre os vossos povos, recitando-vos os versículos do Meu Livro e esclarecendo-vos as provas da veracidade do que vos trouxeram, obedecei-lhes; pois quem temer a Minha ira e emendar a sua conduta, não haverá temor sobre eles no Dia da Ressurreição, pelo castigo de Allah, o Altíssimo, nem se entristecerão pelo que lhes escapou dos quinhões do mundo."
+   ],
+   "text": "Ó filhos de Adão, quando vos vierem os Meus mensageiros dentre os vossos povos, recitando-vos os versículos do Meu Livro e esclarecendo-vos as provas da veracidade do que vos trouxeram, obedecei-lhes; pois quem temer a Minha ira e emendar a sua conduta, não haverá temor sobre eles no Dia da Ressurreição, pelo castigo de Allah, o Altíssimo, nem se entristecerão pelo que lhes escapou dos quinhões do mundo.",
+   "backSentences": [
+    "O children of Adam, when My messengers come to you from among your peoples, reciting to you the verses of My Book and making clear to you the proofs of the truthfulness of what they brought you, obey them; for whoever fears My wrath and mends his conduct, there will be no fear upon them on the Day of Resurrection, from the punishment of Allah, the Most High, nor will they grieve over what escaped them of the portions of the world."
+   ],
+   "backTranslation": "O children of Adam, when My messengers come to you from among your peoples, reciting to you the verses of My Book and making clear to you the proofs of the truthfulness of what they brought you, obey them; for whoever fears My wrath and mends his conduct, there will be no fear upon them on the Day of Resurrection, from the punishment of Allah, the Most High, nor will they grieve over what escaped them of the portions of the world.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:36",
+   "ar": "والكفار الذين كذَّبوا بالدلائل على توحيد الله، واستعلَوا عن اتباعها، أولئك أصحاب النار ماكثين فيها، لا يخرجون منها أبدًا.",
+   "sentences": [
+    "E os descrentes que desmentiram as provas da unicidade de Allah e se ensoberbeceram quanto a segui-las, esses são os companheiros do Fogo, nele permanecendo, dele não saindo jamais."
+   ],
+   "text": "E os descrentes que desmentiram as provas da unicidade de Allah e se ensoberbeceram quanto a segui-las, esses são os companheiros do Fogo, nele permanecendo, dele não saindo jamais.",
+   "backSentences": [
+    "And the disbelievers who denied the proofs of the oneness of Allah and were arrogant about following them, those are the companions of the Fire, remaining in it, never leaving it."
+   ],
+   "backTranslation": "And the disbelievers who denied the proofs of the oneness of Allah and were arrogant about following them, those are the companions of the Fire, remaining in it, never leaving it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:39",
+   "ar": "وقال المتبوعون من الرؤساء وغيرهم لأتباعهم: نحن وأنتم متساوون في الغيِّ والضلال، وفي فِعْلِ أسباب العذاب فلا فَضْلَ لكم علينا، قال الله تعالى لهم جميعًا: فذوقوا العذاب أي عذاب جهنم؛ بسبب ما كسبتم من المعاصي.",
+   "sentences": [
+    "E disseram os seguidos, dentre os chefes e outros, aos seus seguidores: nós e vós somos iguais no extravio e no descaminho, e em cometer as causas do castigo, e por isso não tendes primazia sobre nós; Allah, o Altíssimo, disse a todos eles: provai o castigo, isto é, o castigo do Inferno;",
+    "por causa do que cometestes de pecados."
+   ],
+   "text": "E disseram os seguidos, dentre os chefes e outros, aos seus seguidores: nós e vós somos iguais no extravio e no descaminho, e em cometer as causas do castigo, e por isso não tendes primazia sobre nós; Allah, o Altíssimo, disse a todos eles: provai o castigo, isto é, o castigo do Inferno; por causa do que cometestes de pecados.",
+   "backSentences": [
+    "And those who were followed, among the chiefs and others, said to their followers: we and you are equal in error and in going astray, and in committing the causes of punishment, so you have no superiority over us; Allah, the Most High, said to them all: taste the punishment, that is, the punishment of Hell;",
+    "because of the sins you earned."
+   ],
+   "backTranslation": "And those who were followed, among the chiefs and others, said to their followers: we and you are equal in error and in going astray, and in committing the causes of punishment, so you have no superiority over us; Allah, the Most High, said to them all: taste the punishment, that is, the punishment of Hell; because of the sins you earned.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:41",
+   "ar": "هؤلاء الكفار مخلدون في النار، لهم مِن جهنم فراش مِن تحتهم، ومن فوقهم أغطية تغشاهم. وبمثل هذا العقاب الشديد يعاقب الله تعالى الظالمين الذين تجاوزوا حدوده فكفروا به وعصَوْه.",
+   "sentences": [
+    "Estes descrentes estarão eternos no Fogo; terão do Inferno um leito por baixo deles, e por cima deles cobertas que os envolverão.",
+    "E com um castigo severo semelhante a este, Allah, o Altíssimo, castiga os injustos que transgrediram os Seus limites, descreram Nele e Lhe desobedeceram."
+   ],
+   "text": "Estes descrentes estarão eternos no Fogo; terão do Inferno um leito por baixo deles, e por cima deles cobertas que os envolverão. E com um castigo severo semelhante a este, Allah, o Altíssimo, castiga os injustos que transgrediram os Seus limites, descreram Nele e Lhe desobedeceram.",
+   "backSentences": [
+    "These disbelievers will remain forever in the Fire; they will have from Hell a bed beneath them, and above them coverings that envelop them.",
+    "And with a severe punishment like this, Allah, the Most High, punishes the wrongdoers who transgressed His limits, disbelieved in Him and disobeyed Him."
+   ],
+   "backTranslation": "These disbelievers will remain forever in the Fire; they will have from Hell a bed beneath them, and above them coverings that envelop them. And with a severe punishment like this, Allah, the Most High, punishes the wrongdoers who transgressed His limits, disbelieved in Him and disobeyed Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.kuffar",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:42",
+   "ar": "والذين آمنوا بالله وعملوا الأعمال الصالحة في حدود طاقاتهم -لا يكلف الله نفسًا من الأعمال إلا ما تطيق- أولئك أهل الجنة، هم فيها ماكثون أبدًا لا يخرجون منها.",
+   "sentences": [
+    "E os que creram em Allah e fizeram as boas ações dentro das suas capacidades – Allah não impõe a nenhuma alma de obras senão o que ela suporta – esses são os habitantes do Paraíso, nele permanecem para sempre, sem dele saírem."
+   ],
+   "text": "E os que creram em Allah e fizeram as boas ações dentro das suas capacidades – Allah não impõe a nenhuma alma de obras senão o que ela suporta – esses são os habitantes do Paraíso, nele permanecem para sempre, sem dele saírem.",
+   "backSentences": [
+    "And those who believed in Allah and did righteous deeds within their capacities - Allah does not burden any soul with deeds except what it can bear - those are the inhabitants of the Garden, remaining in it forever, never leaving it."
+   ],
+   "backTranslation": "And those who believed in Allah and did righteous deeds within their capacities - Allah does not burden any soul with deeds except what it can bear - those are the inhabitants of the Garden, remaining in it forever, never leaving it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:43",
+   "ar": "وأذهب الله تعالى ما في صدور أهل الجنة من حقد وضغائن، ومن كمال نعيمهم أن الأنهار تجري في الجنة من تحتهم. وقال أهل الجنة حينما دخلوها: الحمد لله الذي وفَّقنا للعمل الصالح الذي أكسبنا ما نحن فيه من النعيم، وما كنا لنوفَّق إلى سلوك الطريق المستقيم لولا أَنْ هدانا الله سبحانه لسلوك هذا الطريق، ووفَّقنا للثبات عليه، لقد جاءت رسل ربنا بالحق من الإخبار بوعد أهل طاعته ووعيد أهل معصيته، ونُودوا تهنئة لهم وإكرامًا: أن تلكم الجنة أورثكم الله إياها برحمته، وبما قدَّمتموه من الإيمان والعمل الصالح.",
+   "sentences": [
+    "E Allah, o Altíssimo, fez desaparecer o que havia nos peitos dos habitantes do Paraíso de rancor e de ódios; e da perfeição do seu deleite é que os rios correm no Paraíso por baixo deles.",
+    "E os habitantes do Paraíso disseram, quando nele entraram: louvor a Allah, que nos conduziu à ação reta que nos fez merecer o deleite em que estamos; e não teríamos sido conduzidos ao caminho reto, não fosse Allah, glorificado seja, ter-nos guiado a seguir este caminho e ter-nos feito firmes nele; os mensageiros do nosso Senhor vieram com a verdade, informando da promessa aos que Lhe obedecem e da ameaça aos que Lhe desobedecem; e foram chamados, em felicitação e honra a eles: este é o Paraíso que Allah vos fez herdar pela Sua misericórdia e pelo que apresentastes de fé e de ação reta."
+   ],
+   "text": "E Allah, o Altíssimo, fez desaparecer o que havia nos peitos dos habitantes do Paraíso de rancor e de ódios; e da perfeição do seu deleite é que os rios correm no Paraíso por baixo deles. E os habitantes do Paraíso disseram, quando nele entraram: louvor a Allah, que nos conduziu à ação reta que nos fez merecer o deleite em que estamos; e não teríamos sido conduzidos ao caminho reto, não fosse Allah, glorificado seja, ter-nos guiado a seguir este caminho e ter-nos feito firmes nele; os mensageiros do nosso Senhor vieram com a verdade, informando da promessa aos que Lhe obedecem e da ameaça aos que Lhe desobedecem; e foram chamados, em felicitação e honra a eles: este é o Paraíso que Allah vos fez herdar pela Sua misericórdia e pelo que apresentastes de fé e de ação reta.",
+   "backSentences": [
+    "And Allah, the Most High, removed what was in the chests of the people of the Garden of rancour and hatred; and of the perfection of their bliss is that the rivers flow in the Garden beneath them.",
+    "And the people of the Garden said, when they entered it: praise be to Allah, who guided us to the righteous deed that earned us the bliss we are in; and we would not have been guided to the straight path had Allah, glorified be He, not guided us to follow this path and made us firm upon it; the messengers of our Lord came with the truth, informing of the promise to those who obey Him and of the threat to those who disobey Him; and they were called, in congratulation and honour to them: this is the Garden that Allah made you inherit by His mercy and by what you presented of faith and righteous deeds."
+   ],
+   "backTranslation": "And Allah, the Most High, removed what was in the chests of the people of the Garden of rancour and hatred; and of the perfection of their bliss is that the rivers flow in the Garden beneath them. And the people of the Garden said, when they entered it: praise be to Allah, who guided us to the righteous deed that earned us the bliss we are in; and we would not have been guided to the straight path had Allah, glorified be He, not guided us to follow this path and made us firm upon it; the messengers of our Lord came with the truth, informing of the promise to those who obey Him and of the threat to those who disobey Him; and they were called, in congratulation and honour to them: this is the Garden that Allah made you inherit by His mercy and by what you presented of faith and righteous deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:44",
+   "ar": "ونادى أصحاب الجنة -بعد دخولهم فيها- أهلَ النار قائلين لهم: إنا قد وجدنا ما وعدنا ربنا على ألسنة رسله حقًا من إثابة أهل طاعته، فهل وجدتم ما وعدكم ربكم على ألسنة رسله حقًا من عقاب أهل معصيته؟ فأجابهم أهل النار قائلين: نعم قد وجدنا ما وعدنا ربنا حقًا. فأذَّن مؤذن بين أهل الجنة وأهل النار: أنْ لعنة الله على الظالمين الذين تجاوزوا حدود الله، وكفروا بالله ورسله.",
+   "sentences": [
+    "E os habitantes do Paraíso – depois de nele entrarem – chamaram os habitantes do Fogo, dizendo-lhes: encontramos o que o nosso Senhor nos prometera pela língua dos Seus mensageiros como verdade, de recompensa a quem Lhe obedece; então encontrastes vós o que o vosso Senhor vos prometera pela língua dos Seus mensageiros como verdade, de castigo a quem Lhe desobedece?",
+    "Então os habitantes do Fogo responderam-lhes, dizendo: sim, “Com efeito, encontramos verdadeiro o que nosso Senhor nos prometera” [7:44, tradução do significado, Nasr].",
+    "Então um anunciante anunciou entre os habitantes do Paraíso e os habitantes do Fogo: que a maldição de Allah está sobre os injustos, que transgrediram os limites de Allah e descreram em Allah e nos Seus mensageiros."
+   ],
+   "text": "E os habitantes do Paraíso – depois de nele entrarem – chamaram os habitantes do Fogo, dizendo-lhes: encontramos o que o nosso Senhor nos prometera pela língua dos Seus mensageiros como verdade, de recompensa a quem Lhe obedece; então encontrastes vós o que o vosso Senhor vos prometera pela língua dos Seus mensageiros como verdade, de castigo a quem Lhe desobedece? Então os habitantes do Fogo responderam-lhes, dizendo: sim, “Com efeito, encontramos verdadeiro o que nosso Senhor nos prometera” [7:44, tradução do significado, Nasr]. Então um anunciante anunciou entre os habitantes do Paraíso e os habitantes do Fogo: que a maldição de Allah está sobre os injustos, que transgrediram os limites de Allah e descreram em Allah e nos Seus mensageiros.",
+   "backSentences": [
+    "And the people of the Garden - after entering it - called out to the people of the Fire, saying to them: we found what our Lord had promised us through the tongues of His messengers to be true, of reward to those who obey Him; so did you find what your Lord promised you through the tongues of His messengers to be true, of punishment to those who disobey Him?",
+    "Then the people of the Fire answered them, saying: yes, \"Indeed, we found true what our Lord had promised us\".",
+    "Then an announcer announced between the people of the Garden and the people of the Fire: that the curse of Allah is upon the wrongdoers, who transgressed the limits of Allah and disbelieved in Allah and in His messengers."
+   ],
+   "backTranslation": "And the people of the Garden - after entering it - called out to the people of the Fire, saying to them: we found what our Lord had promised us through the tongues of His messengers to be true, of reward to those who obey Him; so did you find what your Lord promised you through the tongues of His messengers to be true, of punishment to those who disobey Him? Then the people of the Fire answered them, saying: yes, \"Indeed, we found true what our Lord had promised us\". Then an announcer announced between the people of the Garden and the people of the Fire: that the curse of Allah is upon the wrongdoers, who transgressed the limits of Allah and disbelieved in Allah and in His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:44",
+     "sura": 7,
+     "aya": 44,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Com efeito, encontramos verdadeiro o que nosso Senhor nos prometera",
+     "ar": "قَدْ وَجَدْنَا مَا وَعَدَنَا رَبُّنَا حَقًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:45",
+   "ar": "هؤلاء الكافرون هم الذين كانوا يُعْرِضون عن طريق الله المستقيم، ويمنعون الناس من سلوكه، ويطلبون أن تكون السبيل معوجة حتى لا يتبينها أحد، وهم بالآخرة -وما فيها- جاحدون.",
+   "sentences": [
+    "Estes descrentes são os que se desviavam do caminho reto de Allah, impediam as pessoas de segui-lo e pretendiam que o caminho fosse torto para que ninguém o discernisse; e eles são negadores da Outra Vida – e do que nela há."
+   ],
+   "text": "Estes descrentes são os que se desviavam do caminho reto de Allah, impediam as pessoas de segui-lo e pretendiam que o caminho fosse torto para que ninguém o discernisse; e eles são negadores da Outra Vida – e do que nela há.",
+   "backSentences": [
+    "These disbelievers are those who turned away from the straight path of Allah, prevented people from following it and wanted the path to be crooked so that no one would discern it; and they are deniers of the Other Life - and of what is in it."
+   ],
+   "backTranslation": "These disbelievers are those who turned away from the straight path of Allah, prevented people from following it and wanted the path to be crooked so that no one would discern it; and they are deniers of the Other Life - and of what is in it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:47",
+   "ar": "وإذا حُوِّلَتْ أبصار رجال الأعراف جهة أهل النار قالوا: ربنا لا تُصيِّرنا مع القوم الظالمين بشركهم وكفرهم.",
+   "sentences": [
+    "E quando se voltarem as vistas dos homens de Al-Araf em direção aos habitantes do Fogo, disseram: Senhor nosso, não nos faças estar com o povo injusto, por causa da sua idolatria e da sua descrença."
+   ],
+   "text": "E quando se voltarem as vistas dos homens de Al-Araf em direção aos habitantes do Fogo, disseram: Senhor nosso, não nos faças estar com o povo injusto, por causa da sua idolatria e da sua descrença.",
+   "backSentences": [
+    "And when the eyes of the men of Al-Araf are turned toward the people of the Fire, they said: our Lord, do not place us with the wrongdoing people, because of their idolatry and their disbelief."
+   ],
+   "backTranslation": "And when the eyes of the men of Al-Araf are turned toward the people of the Fire, they said: our Lord, do not place us with the wrongdoing people, because of their idolatry and their disbelief.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:50",
+   "ar": "واستغاث أهل النار بأهل الجنة طالبين منهم أن يُفيضوا عليهم من الماء، أو مما رزقهم الله من الطعام، فأجابوهم بأن الله تعالى قد حَرَّم الشراب والطعام على الذين جحدوا توحيده، وكذَّبوا رسله.",
+   "sentences": [
+    "E os habitantes do Fogo pediram socorro aos habitantes do Paraíso, pedindo-lhes que derramassem sobre eles água, ou do que Allah lhes concedeu de alimento; e estes responderam-lhes que Allah, o Altíssimo, proibiu a bebida e o alimento aos que negaram a Sua unicidade e desmentiram os Seus mensageiros."
+   ],
+   "text": "E os habitantes do Fogo pediram socorro aos habitantes do Paraíso, pedindo-lhes que derramassem sobre eles água, ou do que Allah lhes concedeu de alimento; e estes responderam-lhes que Allah, o Altíssimo, proibiu a bebida e o alimento aos que negaram a Sua unicidade e desmentiram os Seus mensageiros.",
+   "backSentences": [
+    "And the people of the Fire cried for help to the people of the Garden, asking them to pour upon them some water, or of what Allah has provided them of food; and these answered them that Allah, the Most High, has forbidden drink and food to those who denied His oneness and denied His messengers."
+   ],
+   "backTranslation": "And the people of the Fire cried for help to the people of the Garden, asking them to pour upon them some water, or of what Allah has provided them of food; and these answered them that Allah, the Most High, has forbidden drink and food to those who denied His oneness and denied His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:51",
+   "ar": "الذين حَرَمهم الله تعالى من نعيم الآخرة هم الذين جعلوا الدين الذي أمرهم الله باتباعه باطلا ولهوًا، وخدعتهم الحياة الدنيا وشغلوا بزخارفها عن العمل للآخرة، فيوم القيامة ينساهم الله تعالى ويتركهم في العذاب الموجع، كما تركوا العمل للقاء يومهم هذا، ولكونهم بأدلة الله وبراهينه ينكرون مع علمهم بأنها حق.",
+   "sentences": [
+    "Aqueles a quem Allah, o Altíssimo, privou do deleite da Outra Vida são os que tomaram a religião que Allah lhes ordenou seguir por falsidade e diversão, e a vida mundana os iludiu e se ocuparam com os seus adornos em vez de agir para a Outra Vida; então, no Dia da Ressurreição, Allah, o Altíssimo, os esquecerá e os deixará no castigo doloroso, assim como eles deixaram de agir para o encontro deste seu dia, e por negarem as provas de Allah e as Suas evidências, ainda que saibam que são verdade."
+   ],
+   "text": "Aqueles a quem Allah, o Altíssimo, privou do deleite da Outra Vida são os que tomaram a religião que Allah lhes ordenou seguir por falsidade e diversão, e a vida mundana os iludiu e se ocuparam com os seus adornos em vez de agir para a Outra Vida; então, no Dia da Ressurreição, Allah, o Altíssimo, os esquecerá e os deixará no castigo doloroso, assim como eles deixaram de agir para o encontro deste seu dia, e por negarem as provas de Allah e as Suas evidências, ainda que saibam que são verdade.",
+   "backSentences": [
+    "Those whom Allah, the Most High, deprived of the bliss of the Other Life are those who took the religion that Allah ordered them to follow as falsehood and amusement, and the worldly life deluded them and they were occupied with its ornaments instead of working for the Other Life; so on the Day of Resurrection Allah, the Most High, will forget them and leave them in the painful punishment, just as they left off working for the meeting of this day of theirs, and for denying the proofs of Allah and His evidences, although they know that they are true."
+   ],
+   "backTranslation": "Those whom Allah, the Most High, deprived of the bliss of the Other Life are those who took the religion that Allah ordered them to follow as falsehood and amusement, and the worldly life deluded them and they were occupied with its ornaments instead of working for the Other Life; so on the Day of Resurrection Allah, the Most High, will forget them and leave them in the painful punishment, just as they left off working for the meeting of this day of theirs, and for denying the proofs of Allah and His evidences, although they know that they are true.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:55",
+   "ar": "ادعوا -أيها المؤمنون- ربكم متذللين له خفية وسرًّا، وليكن الدعاء بخشوع وبُعْدٍ عن الرياء. إن الله تعالى لا يحب المتجاوزين حدود شرعه، وأعظم التجاوز الشرك بالله، كدعاء غير الله من الأموات والأوثان، ونحو ذلك.",
+   "sentences": [
+    "Invocai – ó crentes – o vosso Senhor, humilhando-vos diante Dele, em segredo e em ocultamento; e que a súplica seja com humildade e longe da ostentação.",
+    "Por certo, Allah, o Altíssimo, não ama os que ultrapassam os limites da Sua lei, e a maior transgressão é a idolatria para com Allah, como invocar outro que Allah, dos mortos e dos ídolos, e semelhantes."
+   ],
+   "text": "Invocai – ó crentes – o vosso Senhor, humilhando-vos diante Dele, em segredo e em ocultamento; e que a súplica seja com humildade e longe da ostentação. Por certo, Allah, o Altíssimo, não ama os que ultrapassam os limites da Sua lei, e a maior transgressão é a idolatria para com Allah, como invocar outro que Allah, dos mortos e dos ídolos, e semelhantes.",
+   "backSentences": [
+    "Call upon - O believers - your Lord, humbling yourselves before Him, in secret and in concealment; and let the supplication be with humility and far from showing off.",
+    "Indeed Allah, the Most High, does not love those who transgress the limits of His law, and the greatest transgression is idolatry toward Allah, such as calling upon other than Allah, of the dead and the idols, and the like."
+   ],
+   "backTranslation": "Call upon - O believers - your Lord, humbling yourselves before Him, in secret and in concealment; and let the supplication be with humility and far from showing off. Indeed Allah, the Most High, does not love those who transgress the limits of His law, and the greatest transgression is idolatry toward Allah, such as calling upon other than Allah, of the dead and the idols, and the like.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rabb",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:56",
+   "ar": "ولا تُفْسدوا في الأرض بأيِّ نوع من أنواع الفساد، بعد إصلاح الله إياها ببعثة الرسل -عليهم السلام- وعُمْرانها بطاعة الله، وادعوه -سبحانه- مخلصين له الدعاء؛ خوفًا من عقابه ورجاء لثوابه. إن رحمة الله قريب من المحسنين.",
+   "sentences": [
+    "E não corrompais na terra, com nenhum tipo de corrupção, depois de Allah a ter reformado com o envio dos mensageiros – que a paz esteja com eles – e a ter povoado com a obediência a Allah; e invocai-O – glorificado seja – dedicando-Lhe a súplica com sinceridade;",
+    "com temor do Seu castigo e com esperança da Sua recompensa.",
+    "“Por certo, a misericórdia de Allah está próxima dos benfeitores” [7:56, tradução do significado, Nasr]."
+   ],
+   "text": "E não corrompais na terra, com nenhum tipo de corrupção, depois de Allah a ter reformado com o envio dos mensageiros – que a paz esteja com eles – e a ter povoado com a obediência a Allah; e invocai-O – glorificado seja – dedicando-Lhe a súplica com sinceridade; com temor do Seu castigo e com esperança da Sua recompensa. “Por certo, a misericórdia de Allah está próxima dos benfeitores” [7:56, tradução do significado, Nasr].",
+   "backSentences": [
+    "And do not corrupt the earth, with any kind of corruption, after Allah reformed it by sending the messengers - peace be upon them - and populated it with obedience to Allah; and call upon Him - glorified be He - devoting the supplication to Him sincerely;",
+    "out of fear of His punishment and hope for His reward.",
+    "\"Indeed, the mercy of Allah is near to the doers of good\"."
+   ],
+   "backTranslation": "And do not corrupt the earth, with any kind of corruption, after Allah reformed it by sending the messengers - peace be upon them - and populated it with obedience to Allah; and call upon Him - glorified be He - devoting the supplication to Him sincerely; out of fear of His punishment and hope for His reward. \"Indeed, the mercy of Allah is near to the doers of good\".",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:56",
+     "sura": 7,
+     "aya": 56,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Por certo, a misericórdia de Allah está próxima dos benfeitores",
+     "ar": "إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِّنَ الْمُحْسِنِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:59",
+   "ar": "لقد بعثنا نوحًا إلى قومه؛ ليدعوهم إلى توحيد الله سبحانه وإخلاص العبادة له، فقال: يا قوم اعبدوا الله وحده، ليس لكم من إله يستحق العبادة غيره جل وعلا فأخلصوا له العبادة فإن لم تفعلوا وبقيتم على عبادة أوثانكم، فإنني أخاف أن يحلَّ عليكم عذاب يوم يعظم فيه بلاؤكم، وهو يوم القيامة.",
+   "sentences": [
+    "Nós enviamos Noé ao seu povo;",
+    "para os chamar à unicidade de Allah, glorificado seja, e à sinceridade da adoração a Ele; e disse: ó meu povo, adorai a Allah somente, não tendes outro deus que mereça a adoração senão Ele, glorificado e exaltado seja; então dedicai-Lhe a adoração; e se não o fizerdes e permanecerdes na adoração dos vossos ídolos, temo que se abata sobre vós o castigo de um dia em que a vossa provação será grande, e é o Dia da Ressurreição."
+   ],
+   "text": "Nós enviamos Noé ao seu povo; para os chamar à unicidade de Allah, glorificado seja, e à sinceridade da adoração a Ele; e disse: ó meu povo, adorai a Allah somente, não tendes outro deus que mereça a adoração senão Ele, glorificado e exaltado seja; então dedicai-Lhe a adoração; e se não o fizerdes e permanecerdes na adoração dos vossos ídolos, temo que se abata sobre vós o castigo de um dia em que a vossa provação será grande, e é o Dia da Ressurreição.",
+   "backSentences": [
+    "We sent Noah to his people;",
+    "to call them to the oneness of Allah, glorified be He, and to sincerity of worship to Him; and he said: O my people, worship Allah alone, you have no god worthy of worship other than Him, glorified and exalted be He; so devote worship to Him; and if you do not and remain in the worship of your idols, I fear that there will befall you the punishment of a day on which your trial will be great, and it is the Day of Resurrection."
+   ],
+   "backTranslation": "We sent Noah to his people; to call them to the oneness of Allah, glorified be He, and to sincerity of worship to Him; and he said: O my people, worship Allah alone, you have no god worthy of worship other than Him, glorified and exalted be He; so devote worship to Him; and if you do not and remain in the worship of your idols, I fear that there will befall you the punishment of a day on which your trial will be great, and it is the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:60",
+   "ar": "قال له سادتهم وكبراؤهم: إنا لنعتقد -يا نوح- أنك في ضلال بيِّن عن طريق الصواب.",
+   "sentences": [
+    "Disseram-lhe os seus chefes e os seus grandes: por certo, cremos – ó Noé – que estás num descaminho evidente, longe do caminho acertado."
+   ],
+   "text": "Disseram-lhe os seus chefes e os seus grandes: por certo, cremos – ó Noé – que estás num descaminho evidente, longe do caminho acertado.",
+   "backSentences": [
+    "Their chiefs and their elders said to him: indeed, we believe - O Noah - that you are in manifest error, far from the right path."
+   ],
+   "backTranslation": "Their chiefs and their elders said to him: indeed, we believe - O Noah - that you are in manifest error, far from the right path.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:61",
+   "ar": "قال نوح: يا قوم لست ضالا في مسألة من المسائل بوجه من الوجوه، ولكني رسول من رب العالمين ربي وربكم ورب جميع الخلق.",
+   "sentences": [
+    "Disse Noé: ó meu povo, não estou extraviado em nenhum assunto, de nenhum modo, mas sou um mensageiro do Senhor dos mundos, o meu Senhor, o vosso Senhor e o Senhor de toda a criação."
+   ],
+   "text": "Disse Noé: ó meu povo, não estou extraviado em nenhum assunto, de nenhum modo, mas sou um mensageiro do Senhor dos mundos, o meu Senhor, o vosso Senhor e o Senhor de toda a criação.",
+   "backSentences": [
+    "Noah said: O my people, I am not astray in any matter, in any way, but I am a messenger from the Lord of the worlds, my Lord, your Lord and the Lord of all creation."
+   ],
+   "backTranslation": "Noah said: O my people, I am not astray in any matter, in any way, but I am a messenger from the Lord of the worlds, my Lord, your Lord and the Lord of all creation.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:62",
+   "ar": "أُبلِّغكم ما أُرسلت به من ربي، وأنصح لكم محذرًا لكم من عذاب الله ومبشرًا بثوابه، وأعلم من شريعته ما لا تعلمون.",
+   "sentences": [
+    "Transmito-vos o que me foi enviado da parte do meu Senhor, e aconselho-vos, advertindo-vos do castigo de Allah e anunciando-vos a Sua recompensa, e conheço da Sua lei o que não conheceis."
+   ],
+   "text": "Transmito-vos o que me foi enviado da parte do meu Senhor, e aconselho-vos, advertindo-vos do castigo de Allah e anunciando-vos a Sua recompensa, e conheço da Sua lei o que não conheceis.",
+   "backSentences": [
+    "I convey to you what I was sent with from my Lord, and I advise you, warning you of the punishment of Allah and giving you glad tidings of His reward, and I know of His law what you do not know."
+   ],
+   "backTranslation": "I convey to you what I was sent with from my Lord, and I advise you, warning you of the punishment of Allah and giving you glad tidings of His reward, and I know of His law what you do not know.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:7:158",
    "ar": "قل -أيها الرسول- للناس كلهم: إني رسول الله إليكم جميعًا لا إلى بعضكم دون بعض، الذي له ملك السموات والأرض وما فيهما، لا ينبغي أن تكون الألوهية والعبادة إلا له جل ثناؤه، القادر على إيجاد الخلق وإفنائه وبعثه، فصدَّقوا بالله وأقرُّوا بوحدانيته، وصدَّقوا برسوله محمد صلى الله عليه وسلم النبي الأميِّ الذي يؤمن بالله وما أنزل إليه من ربه وما أنزل على النبيين من قبله، واتبعوا هذا الرسول، والتزموا العمل بما أمركم به من طاعة الله، رجاء أن توفقوا إلى الطريق المستقيم.",
    "sentences": [
