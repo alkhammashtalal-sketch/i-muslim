@@ -93,15 +93,16 @@ describe('the weather’s eight skies (add223 «Weather»), weather.ts as it is'
   })
 })
 
-describe('dust (add220 §5.1): checked, built behind a flag that is off', () => {
-  it('off: nothing fetched; the URL and the threshold when Talal turns it on', () => {
-    expect(DUST_LOOK).toBe(false)
+describe('dust (add220 §5.1; on by add229 §1.1)', () => {
+  it('on: the URL, the threshold, and the CSP names the air-quality host on the web and the API', () => {
+    expect(DUST_LOOK).toBe(true)
     expect(dustUrl(24.71, 46.67)).toBe('https://air-quality-api.open-meteo.com/v1/air-quality?latitude=24.7&longitude=46.7&hourly=dust&timezone=UTC&forecast_days=1&past_days=0')
     expect(dustyAt(['2026-11-20T12:00'], [DUST_THRESHOLD], Date.parse('2026-11-20T12:20Z'))).toBe(true)
     expect(dustyAt(['2026-11-20T12:00'], [DUST_THRESHOLD - 1], Date.parse('2026-11-20T12:20Z'))).toBe(false)
     expect(dustyAt(['2026-11-20T12:00'], [900], Date.parse('2026-11-20T18:20Z'))).toBe(false)
-    // the CSP still names only the forecast's host
-    expect(read('web/public/_headers')).not.toContain('air-quality-api.open-meteo.com')
+    // the CSP names the air-quality host (add229 §1.1), on the static files and the API
+    expect(read('web/public/_headers')).toContain('https://air-quality-api.open-meteo.com;')
+    expect(read('worker/src/security.ts')).toContain('https://air-quality-api.open-meteo.com"')
   })
 })
 

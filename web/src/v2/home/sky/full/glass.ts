@@ -69,22 +69,34 @@ export async function startGlass(canvas: HTMLCanvasElement, background: HTMLCanv
     const fx = new RaindropFX({
       canvas,
       background,
-      // fewer and smaller than the demo: a few dozen drops on a phone's glass, a soft mist, the sky behind still read
-      spawnInterval: [0.12, 0.24],
-      spawnSize: [30 * s, 60 * s],
-      spawnLimit: 320,
-      dropletsPerSeconds: 300,
-      dropletSize: [8 * s, 16 * s],
+      // Tuned to the Rain board (add-on 0072-add229 §1.2; relay/w1/home-design/Rain.dc.html, shots/shot-Rain.png and
+      // tools/rain.py), compared on screenshots of the native build at 390 px:
+      // - beads, not smears: no mist (the board's glass is the blurred sky itself, and the mist's cleared paths read as
+      //   dark bands), little spread on landing or sliding, so the drops stay round;
+      // - the small beads about 3–5 px across and as dense as the board's, lit from the upper left (a light body and a
+      //   highlight, as its beads), the refraction kept small (the sky behind is one soft grey);
+      // - a few large drops at a time (the board's sixteen), slow to slip, leaving a line of small beads 5–8 px apart
+      //   above them as they slide, as the board's trails.
+      spawnInterval: [0.25, 0.6],
+      spawnSize: [34 * s, 50 * s],
+      spawnLimit: 90,
+      slipRate: 0.1,
+      initialSpread: 0.15,
+      velocitySpread: 0.15,
+      trailDistance: [5 * s, 8 * s],
+      trailDropSize: [0.25, 0.4],
+      dropletsPerSeconds: 120,
+      dropletSize: [7 * s, 13 * s],
       backgroundBlurSteps: 3,
-      mist: true,
-      mistBlurStep: 4,
-      mistTime: 14,
-      mistColor: [0.16, 0.18, 0.22, 0.35],
-      raindropSpecularLight: [0.55, 0.58, 0.62],
-      raindropSpecularShininess: 128,
-      raindropDiffuseLight: [0.32, 0.32, 0.34],
-      raindropLightBump: 1.2,
-      evaporate: 10,
+      mist: false,
+      refractBase: 0.15,
+      refractScale: 0.25,
+      raindropShadowOffset: 0.6,
+      raindropSpecularLight: [1, 1, 1],
+      raindropSpecularShininess: 32,
+      raindropDiffuseLight: [0.5, 0.5, 0.53],
+      raindropLightBump: 0.5,
+      evaporate: 4,
     })
     await withDataUrls(() => fx.renderer.loadAssets())
     let on = false, raf = 0, last = 0, total = 0

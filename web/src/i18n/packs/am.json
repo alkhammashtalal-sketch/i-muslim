@@ -2382,6 +2382,8 @@
   "sources.sky-astronomy-engine.take": "ለከተማዎ ሰማይ የፀሐይና የጨረቃ ቦታዎች፣ የጨረቃ ገጽታዎች እና የከዋክብት ሰዓት",
   "sources.sky-open-meteo.take": "በ«የቀንዎ ገጽታ» ውስጥ የቦታዎ የአየር ሁኔታ ውሂብ፦ ደመና፣ ዝናብና የሙቀት መጠን",
   "sources.sky-open-meteo.fetchedNote": "በሰዓት ከአንድ ጊዜ አይበልጥም፣ በግምታዊ አካባቢዎ፤ በመሣሪያዎ ላይ ይቀመጣል፣ ውሂቡም ሰማዩን ለመሣል ይስተካከላል",
+  "sources.sky-cams.take": "በ«የቀንዎ ገጽታ» ውስጥ ከመሬት አጠገብ ያለ አቧራ፣ በ Open-Meteo የአየር ጥራት አገልግሎት በኩል",
+  "sources.sky-cams.fetchedNote": "ቢበዛ በሰዓት አንድ ጊዜ፣ በተጠጋጋ የቦታዎ አቀማመጥ፤ በመሣሪያዎ ላይ ይቀመጣል፤ ሲበዛ በሰማይ ላይ እንደ አቧራ ይሳላል",
   "sources.art-cma-1924-746-1-b.take": "የ“የወርቅ ማስጌጫ” እና የ“የወርቅ ቅጠል” ቅጥ ካርዶች የጀርባ ጥበብ",
   "sources.art-cma-1924-746-1-a.take": "የ“የአበባ ወርቅ ማስጌጫ” ቅጥ ካርድ የጀርባ ጥበብ",
   "sources.art-alhambra-xlix.take": "የ“ዘሊጅ” ቅጥ ካርድ የጀርባ ጥበብ",

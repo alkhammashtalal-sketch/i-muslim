@@ -2483,6 +2483,8 @@
   "sources.sky-astronomy-engine.take": "Vị trí của Mặt Trời và Mặt Trăng, pha Mặt Trăng và giờ sao cho bầu trời thành phố của bạn",
   "sources.sky-open-meteo.take": "Dữ liệu thời tiết nơi bạn ở trong «Diện mạo ngày của bạn»: mây, mưa và nhiệt độ",
   "sources.sky-open-meteo.fetchedNote": "Tối đa mỗi giờ một lần, với vị trí nơi bạn ở đã làm tròn; lưu trên thiết bị của bạn; dữ liệu được chuyển thể để vẽ bầu trời",
+  "sources.sky-cams.take": "Bụi gần mặt đất trong «Diện mạo ngày của bạn», qua dịch vụ chất lượng không khí của Open-Meteo",
+  "sources.sky-cams.fetchedNote": "Tối đa mỗi giờ một lần, với vị trí làm tròn của nơi bạn ở; được lưu trên thiết bị của bạn; khi nhiều sẽ được vẽ thành bụi trên bầu trời",
   "sources.art-cma-1924-746-1-b.take": "Tác phẩm làm nền cho các mẫu thẻ “Trang trí mạ vàng” và “Lá vàng”",
   "sources.art-cma-1924-746-1-a.take": "Tác phẩm làm nền cho mẫu thẻ “Mạ vàng hoa lá”",
   "sources.art-alhambra-xlix.take": "Tác phẩm làm nền cho mẫu thẻ “Zellige”",

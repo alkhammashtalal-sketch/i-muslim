@@ -2435,6 +2435,8 @@
   "sources.sky-astronomy-engine.take": "Mahali pa Jua na Mwezi, hali ya Mwezi na wakati wa nyota kwa anga la mji wako",
   "sources.sky-open-meteo.take": "Data ya hali ya hewa ya mahali ulipo katika «Mwonekano wa siku yako»: mawingu, mvua na joto",
   "sources.sky-open-meteo.fetchedNote": "Mara moja kwa saa zaidi, kwa nafasi ya mahali ulipo iliyokadiriwa; huhifadhiwa kwenye kifaa chako; data yake hurekebishwa kuchora anga",
+  "sources.sky-cams.take": "Vumbi karibu na ardhi katika «Mwonekano wa siku yako», kupitia huduma ya ubora wa hewa ya Open-Meteo",
+  "sources.sky-cams.fetchedNote": "Mara moja kwa saa zaidi, kwa nafasi ya mahali ulipo iliyokadiriwa; huhifadhiwa kwenye kifaa chako; likiwa jingi, huchorwa kama vumbi angani",
   "sources.art-cma-1924-746-1-b.take": "Sanaa ya mandharinyuma ya miundo ya kadi «Mapambo ya dhahabu» na «Jani la dhahabu»",
   "sources.art-cma-1924-746-1-a.take": "Sanaa ya mandharinyuma ya muundo wa kadi «Mapambo ya maua»",
   "sources.art-alhambra-xlix.take": "Sanaa ya mandharinyuma ya muundo wa kadi «Zellige»",

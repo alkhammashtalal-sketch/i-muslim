@@ -138,16 +138,16 @@ describe('the native build: CSP in index.html (reply 0033 §ب2)', () => {
     const web = directives(webCsp(HEADERS_FILE))
     const app = directives(nativeCsp(HEADERS_FILE, NATIVE_API_DEFAULT))
     // frame-ancestors cannot live in a <meta> policy (CSP3): the only directive left out.
-    expect(web.filter((d) => !d.startsWith('frame-ancestors '))).toEqual(app.map((d) => (d.startsWith('connect-src ') ? "connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com" : d)))
+    expect(web.filter((d) => !d.startsWith('frame-ancestors '))).toEqual(app.map((d) => (d.startsWith('connect-src ') ? "connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com https://air-quality-api.open-meteo.com" : d)))
     // https://api.open-meteo.com: the sky's weather (add-on 0072-add140 §5)
-    expect(app).toContain(`connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com ${NATIVE_API_DEFAULT}`)
+    expect(app).toContain(`connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com https://air-quality-api.open-meteo.com ${NATIVE_API_DEFAULT}`)
     expect(app).toContain('upgrade-insecure-requests')
     // No other third party: the recitation audio, as on the web (mp3quran's, and the host of Quran Foundation's chapter
     // audio, add-on 0072-add71, used only while the server's flag is on), and QF's documented font CDN for the mushaf
     // prints downloaded at the person's request (Talal, 5 Nov 2026).
     const hosts = app.join(' ').match(/https?:\/\/[^\s;]+/g)
     // and Open-Meteo for the sky's weather (add-on 0072-add140 §5: free, no key, open data; only the city's rounded position)
-    expect(new Set(hosts)).toEqual(new Set(['https://cdn.mp3quran.net', 'https://download.quranicaudio.com', 'https://verses.quran.foundation', 'https://api.open-meteo.com', NATIVE_API_DEFAULT]))
+    expect(new Set(hosts)).toEqual(new Set(['https://cdn.mp3quran.net', 'https://download.quranicaudio.com', 'https://verses.quran.foundation', 'https://api.open-meteo.com', 'https://air-quality-api.open-meteo.com', NATIVE_API_DEFAULT]))
     expect(app).toContain("script-src 'self'")
     expect(app).toContain("object-src 'none'")
   })
@@ -157,7 +157,7 @@ describe('the native build: CSP in index.html (reply 0033 §ب2)', () => {
   it('a local http preview drops upgrade-insecure-requests, which would turn it into https', () => {
     const app = directives(nativeCsp(HEADERS_FILE, 'http://localhost:8851'))
     expect(app).not.toContain('upgrade-insecure-requests')
-    expect(app).toContain("connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com http://localhost:8851")
+    expect(app).toContain("connect-src 'self' https://cdn.mp3quran.net https://download.quranicaudio.com https://verses.quran.foundation https://api.open-meteo.com https://air-quality-api.open-meteo.com http://localhost:8851")
   })
   it('the meta goes first in <head>, after <meta charset>, and only once', () => {
     const html = '<!doctype html>\n<html>\n  <head>\n    <meta charset="UTF-8" />\n    <link rel="icon" href="/i.png" />\n    <script type="module" src="/a.js"></script>\n  </head>\n</html>'

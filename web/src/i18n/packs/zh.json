@@ -2355,6 +2355,8 @@
   "sources.sky-astronomy-engine.take": "为您所在城市天空计算的太阳和月亮位置、月相和恒星时",
   "sources.sky-open-meteo.take": "“您的一天的外观”中您所在地的天气数据：云、雨和气温",
   "sources.sky-open-meteo.fetchedNote": "最多每小时一次，使用经过取整的您所在地的位置；保存在您的设备上；其数据经过调整以绘制天空",
+  "sources.sky-cams.take": "“您的一天的外观”中近地面的沙尘，来自 Open-Meteo 的空气质量服务",
+  "sources.sky-cams.fetchedNote": "每小时最多一次，使用您所在地的近似位置；保存在您的设备上；沙尘多时在天空中画出沙尘",
   "sources.art-cma-1924-746-1-b.take": "卡片样式“泥金装饰”和“金箔”的背景艺术",
   "sources.art-cma-1924-746-1-a.take": "卡片样式“花卉描金”的背景艺术",
   "sources.art-alhambra-xlix.take": "卡片样式“马赛克瓷砖”的背景艺术",

@@ -2368,6 +2368,8 @@
   "sources.sky-astronomy-engine.take": "あなたの都市の空のための、太陽と月の位置、月の満ち欠け、恒星時",
   "sources.sky-open-meteo.take": "「一日の見た目」のあなたの場所の気象データ：雲、雨、気温",
   "sources.sky-open-meteo.fetchedNote": "最大で 1 時間に 1 回、あなたの場所の位置を丸めて。端末に保存し、そのデータを空の描画に合わせて変換します",
+  "sources.sky-cams.take": "「一日の見た目」の地表付近の砂塵：Open-Meteo の大気質サービスから",
+  "sources.sky-cams.fetchedNote": "多くても1時間に1回、あなたの場所の丸めた位置で取得し、端末に保存します。多いときは空に砂塵として描きます",
   "sources.art-cma-1924-746-1-b.take": "カードのデザイン「金彩」と「金箔」の背景の作品",
   "sources.art-cma-1924-746-1-a.take": "カードのデザイン「草花の金彩」の背景の作品",
   "sources.art-alhambra-xlix.take": "カードのデザイン「ゼリージュ」の背景の作品",

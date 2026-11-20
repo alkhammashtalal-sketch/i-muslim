@@ -2476,6 +2476,8 @@
   "sources.sky-astronomy-engine.take": "Ang mga lugar ng Araw at ng Buwan, ang yugto ng Buwan at ang sidereal na oras para sa langit ng lungsod mo",
   "sources.sky-open-meteo.take": "Datos ng panahon para sa lugar mo sa «Ang itsura ng araw mo»: ulap, ulan at temperatura",
   "sources.sky-open-meteo.fetchedNote": "Hanggang isang beses kada oras, gamit ang posisyon ng lugar mo na inikot; itinatago sa device mo; iniaangkop ang datos nito para iguhit ang langit",
+  "sources.sky-cams.take": "Alikabok malapit sa lupa sa «Ang itsura ng araw mo», sa pamamagitan ng serbisyo ng kalidad ng hangin ng Open-Meteo",
+  "sources.sky-cams.fetchedNote": "Hindi hihigit sa isang beses bawat oras, gamit ang tinatayang posisyon ng lugar mo; itinatago sa device mo; iginuguhit bilang alikabok sa langit kapag marami ito",
   "sources.art-cma-1924-746-1-b.take": "Ang sining sa likod ng mga disenyo ng kard na “Iluminasyon” at “Dahong ginto”",
   "sources.art-cma-1924-746-1-a.take": "Ang sining sa likod ng disenyo ng kard na “Bulaklaking ginto”",
   "sources.art-alhambra-xlix.take": "Ang sining sa likod ng disenyo ng kard na “Zellige”",

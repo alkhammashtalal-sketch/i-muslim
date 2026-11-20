@@ -129,8 +129,8 @@ describe('#1 «وعدنا»: each claim’s guard', () => {
     }
   })
 
-  it('the page loads no third party: script-src self, and connect-src only our server and the four content hosts', () => {
-    const allowed = ["'self'", 'https://cdn.mp3quran.net', 'https://download.quranicaudio.com', 'https://verses.quran.foundation', 'https://api.open-meteo.com']
+  it('the page loads no third party: script-src self, and connect-src only our server and the four content hosts and the dust host', () => {
+    const allowed = ["'self'", 'https://cdn.mp3quran.net', 'https://download.quranicaudio.com', 'https://verses.quran.foundation', 'https://api.open-meteo.com', 'https://air-quality-api.open-meteo.com']
     for (const csp of [read('worker/src/security.ts'), read('web/public/_headers')]) {
       const connect = csp.match(/connect-src ([^;"]+)/)![1].trim().split(/\s+/)
       expect(connect).toEqual(allowed)

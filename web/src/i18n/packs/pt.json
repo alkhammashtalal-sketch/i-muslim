@@ -2542,6 +2542,8 @@
   "sources.sky-astronomy-engine.take": "As posições do Sol e da Lua, a fase da Lua e o tempo sideral para o céu da sua cidade",
   "sources.sky-open-meteo.take": "Dados meteorológicos do seu local em «O visual do seu dia»: nuvens, chuva e temperatura",
   "sources.sky-open-meteo.fetchedNote": "No máximo uma vez por hora, com a posição do seu local, arredondada; guardados no seu dispositivo; os seus dados são adaptados para desenhar o céu",
+  "sources.sky-cams.take": "A poeira perto do solo em «O visual do seu dia», através do serviço de qualidade do ar do Open-Meteo",
+  "sources.sky-cams.fetchedNote": "No máximo uma vez por hora, com a posição arredondada do seu local; guardado no seu dispositivo; quando há muita, desenhada como poeira no céu",
   "sources.art-cma-1924-746-1-b.take": "A arte por trás dos designs de cartão “Iluminura” e “Folha de ouro”",
   "sources.art-cma-1924-746-1-a.take": "A arte por trás do design de cartão “Douração floral”",
   "sources.art-alhambra-xlix.take": "A arte por trás do design de cartão “Zellige”",
