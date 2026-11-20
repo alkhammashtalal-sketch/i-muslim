@@ -107,13 +107,17 @@ describe('the quotes (rich.ts quoteOf): never translated, never without a meanin
 })
 
 // A D1 of node:sqlite with the tables the routes read, and the models stubbed by their prompt.
-function envFor(opts: { noTable?: boolean; spent?: number } = {}) {
+// `warmFirst`: the warm-up has not passed phases 1 and 2 (anylang.json onDemandLong holds the long texts, as 1.deep.6);
+// by default it has (migration 0021's row «*»/«short»), so the routes' own rules are tested here.
+function envFor(opts: { noTable?: boolean; spent?: number; warmFirst?: boolean } = {}) {
   const db = new DatabaseSync(':memory:')
   db.exec('CREATE TABLE usage_daily (day TEXT, ip_hash TEXT, count INTEGER, PRIMARY KEY (day, ip_hash)); CREATE TABLE usage_monthly (month TEXT PRIMARY KEY, llm_calls INTEGER, tokens_in INTEGER, tokens_out INTEGER);')
   db.exec('CREATE TABLE passages (id TEXT PRIMARY KEY, text TEXT, text_en TEXT, extra TEXT)')
   db.exec(fs.readFileSync(path.join(ROOT, 'worker/migrations/0005_ayah_translations.sql'), 'utf8'))
   db.exec('CREATE TABLE hadiths (id TEXT NOT NULL, lang TEXT NOT NULL, text TEXT NOT NULL, PRIMARY KEY (id, lang))')
   if (!opts.noTable) db.exec(fs.readFileSync(path.join(ROOT, 'worker/migrations/0019_anylang.sql'), 'utf8'))
+  if (!opts.noTable) db.exec(fs.readFileSync(path.join(ROOT, 'worker/migrations/0021_anylang_cap.sql'), 'utf8'))
+  if (!opts.noTable && !opts.warmFirst) db.prepare("INSERT INTO anylang_warm_done (lang, phase, at) VALUES ('*', 'short', 'x')").run()
   db.prepare('INSERT INTO passages (id, text_en) VALUES (?, ?)').run('quran:1:1', 'In the name of Allah, the Entirely Merciful, the Especially Merciful.')
   db.prepare('INSERT INTO passages (id, text_en) VALUES (?, ?)').run('quran:7:180', 'And to Allah belong the best names, so invoke Him by them.')
   db.prepare('INSERT INTO ayah_translations (lang, sura, aya, text, translator) VALUES (?, ?, ?, ?, ?)').run('ceb', 1, 1, 'Sa ngalan sa Allah[1], ang Labing Madagayaon', 'Rowwad (QuranEnc cebuano_rwwad)')

@@ -12,8 +12,14 @@ import { backMessages, glossaryMessages, translateContentMessages, translateUiMe
 type ProbeEnv = Env & { ANYLANG_PROBE?: string; ANYLANG_PROBE_TOKEN?: string }
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8' } })
 
+/** Open only in its local preview (decision 220 (ب)): the switch and its token, and a Worker that binds neither D1 nor
+ *  static assets, as scripts/anylang/probe-preview.jsonc alone does. Every deployed environment of worker/wrangler.jsonc
+ *  binds both (worker/test/anylang-cap35-1.3.test.ts holds that), so there the door stays shut even if the switch and a
+ *  token were ever set: its calls would spend outside the layer's lifetime $35. Anything else: shut. */
 export const probeOpen = (env: Env, request: Request): boolean => {
   const e = env as ProbeEnv
+  const bound = env as unknown as Record<string, unknown>
+  if (bound.DB !== undefined || bound.ASSETS !== undefined) return false
   const token = e.ANYLANG_PROBE_TOKEN ?? ''
   return e.ANYLANG_PROBE === 'on' && token.length >= 16 && request.headers.get('x-probe-token') === token
 }

@@ -6,8 +6,8 @@
 //   status  stored   the part as kept
 //           made     made now and kept
 //           pending  another reader's request is making it (try again in a moment)
-//           capped   a cap is reached (the daily spend, the month's budget, the device's): nothing made; the app shows
-//                    the English, with no error
+//           capped   a cap is reached (the layer's lifetime $35, the daily spend, the month's budget, the device's):
+//                    nothing made; the app shows the English, with no error
 //           failed   the models gave nothing usable this time (the English stays; the part is tried again after
 //                    six hours, spend.ts holdPending, so a language they cannot make is not paid for at every launch)
 //   strings { "<table id>": { "<dotted key>": "<text>" } }, what passed the review; a missing key reads English.
@@ -66,23 +66,56 @@ export async function handleUi(request: Request, env: Env, url: URL): Promise<Re
 /** The pending key of a part (shared by the route and the warm-up, warm.ts, so neither pays for what the other makes). */
 export const uiKey = (lang: string, part: number) => `ui:${lang}:${UI_VERSION}:${part}`
 
+/** The kept translation of each English string in `lang` (anylang_ui_str, migration 0021: one row read by its key each,
+ *  in one batch), or null; all null before the migration. */
+export async function keptStrings(env: Env, lang: string, ens: readonly string[]): Promise<(string | null)[]> {
+  if (!ens.length) return []
+  try {
+    const rs = await env.DB.batch(ens.map((en) => env.DB.prepare('SELECT text FROM anylang_ui_str WHERE lang = ? AND en = ?').bind(lang, en)))
+    return rs.map((r) => ((r.results?.[0] as { text?: string } | undefined)?.text ?? null) || null)
+  } catch {
+    return ens.map(() => null)
+  }
+}
+
 /** One part made by method 2 and kept in anylang_ui (the route's work after its checks; the warm-up's unit too). The
  *  caller holds the part's pending key and has checked the caps. `call`: the model caller (method2.ts; the warm-up's
- *  records its spend under its own scope too). */
+ *  records its spend under its own scope too). Each string already translated in this language, in any version of the
+ *  interface, is taken from anylang_ui_str and not paid for again (add-on 0072-add212 §1); only the new strings go to the
+ *  models (with the glossary, itself kept once), and each that passes is kept there by its English. */
 export async function makePart(env: Env, lang: string, part: number, call?: Call): Promise<{ ok: true; strings: Strings } | { ok: false; why: string | null }> {
-  const w = worldLang(lang)!
-  const target = { code: w.code, english: worldEnglish(w.code), script: w.script }
-  const glossary = await glossaryFor(env, target, call)
   const rows = partRows(part)
-  const r = await translateReviewed(env, target, 'ui', rows.map((x) => x.en), rows.map((x) => x.en), glossary, call)
+  const out = await keptStrings(env, lang, rows.map((x) => x.en))
+  const need = rows.map((_, i) => i).filter((i) => out[i] === null)
+  let r: Awaited<ReturnType<typeof translateReviewed>> | null = null
+  if (need.length) {
+    const w = worldLang(lang)!
+    const target = { code: w.code, english: worldEnglish(w.code), script: w.script }
+    const glossary = await glossaryFor(env, target, call)
+    const ens = need.map((i) => rows[i].en)
+    r = await translateReviewed(env, target, 'ui', ens, ens, glossary, call)
+    // the models gave nothing usable for the new strings (an error, the review naming another language, the lifetime
+    // cap): the part is not kept with the old strings alone, so the new ones are asked again later (held six hours)
+    if (r.failed) return { ok: false, why: r.failed }
+    const made: [string, string][] = []
+    need.forEach((i, j) => {
+      const text = r!.out[j]
+      out[i] = text
+      if (text) made.push([rows[i].en, text])
+    })
+    if (made.length) {
+      const at = new Date().toISOString()
+      await env.DB.batch(made.map(([en, text]) => env.DB.prepare('INSERT OR REPLACE INTO anylang_ui_str (lang, en, text, created) VALUES (?, ?, ?, ?)').bind(lang, en, text, at))).catch(() => undefined)
+    }
+  }
   const strings: Strings = {}
   rows.forEach((x, i) => {
-    const text = r.out[i]
+    const text = out[i]
     if (text) (strings[x.t] ??= {})[x.k] = text
   })
-  const ok = r.out.filter(Boolean).length
-  if (!ok) return { ok: false, why: r.failed }
-  const stats = { asked: rows.length, ok, retried: r.retried, failed: rows.length - ok, ident: r.ident, tokens: r.usage, calls: r.calls }
+  const ok = out.filter(Boolean).length
+  if (!ok) return { ok: false, why: r?.failed ?? null }
+  const stats = { asked: rows.length, ok, reused: rows.length - need.length, retried: r?.retried ?? 0, failed: rows.length - ok, ident: r?.ident ?? null, tokens: r?.usage ?? { in: 0, out: 0 }, calls: r?.calls ?? 0 }
   await env.DB.prepare('INSERT OR REPLACE INTO anylang_ui (lang, version, part, strings, stats, created) VALUES (?, ?, ?, ?, ?, ?)')
     .bind(lang, UI_VERSION, part, JSON.stringify(strings), JSON.stringify(stats), new Date().toISOString())
     .run()
