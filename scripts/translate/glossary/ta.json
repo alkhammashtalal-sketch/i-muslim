@@ -1961,6 +1961,20 @@
    "render": "இஸ்மாயீல்",
    "back": "Ismail",
    "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review; the prophet Ismail (Ishmael), son of Ibrahim, as QuranEnc Tamil writes him (14:39); the same Ismail who built the House with Ibrahim (2:127)"
+  },
+  "name.wahbibnmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "வஹ்ப் இப்னு முனப்பிஹ்",
+   "back": "Wahb ibn Munabbih",
+   "note": "the tabi'i of Yemen (d. 114 AH), the narrator of the tafsir in at-Tabari"
+  },
+  "name.qatadahibndiamah": {
+   "ar": "قتادة بن دعامة",
+   "translit": "Qatādah ibn Diʿāmah",
+   "render": "கதாதா இப்னு திஆமா",
+   "back": "Qatadah ibn Di'amah",
+   "note": "the tabi'i, the mufassir of Basra (d. 117 AH); not Qatadah ibn Milhan the companion"
   }
  },
  "templates": {
