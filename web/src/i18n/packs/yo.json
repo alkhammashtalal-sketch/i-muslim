@@ -3034,5 +3034,10 @@
   "cancel": "Fagile",
   "failed": "A ko le pari piparẹ naa bayii. Jọwọ tun gbiyanju.",
   "later": "A ko le gbe data yin wọle ni ṣiṣi yii, nitorinaa piparẹ yoo ṣee ṣe nigba ti ẹ ba tun ṣi ohun elo naa."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Hadiisi Qudsi ti oni",
+  "of": "{n} nínú {m}",
+  "source": "Al-Sahih al-Musnad: àwọn Hadiisi Qudsi tí ó jẹ́ òtítọ́, láti ọwọ́ al-Adawi"
  }
 }

@@ -1,0 +1,29 @@
+{
+ "_about": "Review decisions on the HadeethEnc match of «الصحيح المسند من الأحاديث القدسية» (scripts/ingest/qudsi-build.mjs; relay/w1/0072-review-queue/review-qudsi.md). `accept`: the same hadith (same Companion, the same words or the same report in another wording, and a collection in common unless said) below the automatic bar; `reject`: not the same hadith. Keys are the book's numbers. Reviewed by the Opus agent of add-on 0072-add218, 20 November 2026.",
+ "decisions": {
+  "18": { "decision": "accept", "id": "3415", "reason": "same hadith of Jundub («من ذا الذي يتألى علي»), both Muslim; HadeethEnc adds Abu Hurayra's wording after it" },
+  "29": { "decision": "accept", "id": "5522", "reason": "same hadith of Abu Hurayra («أنا مع عبدي … وتحركت بي شفتاه»), both name Ahmad and Ibn Majah" },
+  "30": { "decision": "accept", "id": "6273", "reason": "same hadith of Abu Hurayra and Abu Saʿid («صدق عبدي لا إله إلا أنا»), both name al-Tirmidhi and Ibn Majah; HadeethEnc's wording is al-Nawawi's" },
+  "31": { "decision": "accept", "id": "4817", "reason": "same hadith of Abu Hurayra («أذنب عبد ذنبا … علم أن له ربا يغفر الذنب»), al-Bukhari and Muslim in both; the wording differs a little" },
+  "32": { "decision": "accept", "id": "8305", "reason": "same hadith of Abu Saʿid («لا أبرح أغوي … لا أزال أغفر لهم»), both Ahmad; the wording differs a little" },
+  "48": { "decision": "accept", "id": "65034", "reason": "same hadith of Abu Hurayra (Gabriel sent to look at Paradise and the Fire), Abu Dawud, al-Tirmidhi and al-Nasaʾi in both" },
+  "61": { "decision": "accept", "id": "2957", "reason": "same hadith of Abu Hurayra («انتدب الله لمن خرج في سبيله»), al-Bukhari and Muslim in both" },
+  "66": { "decision": "accept", "id": "11212", "reason": "same long hadith of al-Baraʾ (the soul at death), Abu Dawud and Ahmad in both" },
+  "124": { "decision": "accept", "id": "65192", "reason": "same hadith of Abu Hurayra (Adam's sneeze and «السلام عليكم»), the same words; al-ʿAdawi cites Ibn Hibban, al-Hakim and Ibn Abi ʿAsim, HadeethEnc al-Tirmidhi: no collection in common" },
+  "130": { "decision": "accept", "id": "5774", "reason": "same hadith of Abu Hurayra (Ayyub and the golden locusts), both al-Bukhari" },
+  "133": { "decision": "accept", "id": "11245", "reason": "same hadith of ʿAbd al-Rahman ibn ʿAwf (the long prostration), both Ahmad" },
+  "139": { "decision": "accept", "id": "66284", "reason": "same hadith of Abu Hurayra («يؤذيني ابن آدم يسب الدهر»), Muslim in both" },
+  "140": { "decision": "accept", "id": "6107", "reason": "same hadith («العز إزاري والكبرياء ردائي»), Muslim in both; al-ʿAdawi gives Muslim's third-person wording from Abu Saʿid and Abu Hurayra, HadeethEnc al-Bukhari's in al-Adab al-Mufrad from Abu Hurayra and says Muslim's differs a little" }
+ },
+ "not_matched": {
+  "3": "HadeethEnc 65285 is Abu Hurayra's report of the same verse, which is the book's no. 4, not Ibn ʿAbbas's",
+  "41": "HadeethEnc 4232 is Hudhayfa's other wording (the man brought before Allah), not «تلقت الملائكة روح رجل»",
+  "51": "HadeethEnc 8344 is Suhayb's hadith of the vision, not Jabir's «أتشتهون شيئا»",
+  "59": "HadeethEnc 65882 is Masruq's report in Muslim; the book's is Ibn Masʿud's mawquf report through Shaqiq in Ibn Hibban",
+  "74": "HadeethEnc 65028 is Abu Hurayra's hadith, the book's no. 73; no. 74 is Ibn ʿUmar's",
+  "76": "HadeethEnc 65186 ends «فينجيه الله منها», the book's «فلا نعيدك فيها»: a different ending",
+  "85": "HadeethEnc 3393 gives a short part of Anas's hadith of the intercession only",
+  "127": "HadeethEnc 10997 is Ibn ʿAbbas's «لا ينبغي لعبد», not the qudsi wording of Abu Hurayra",
+  "144": "HadeethEnc 5908 joins another hadith (fasting on Monday and Thursday) with Muslim's wording; the book cites Ahmad"
+ }
+}

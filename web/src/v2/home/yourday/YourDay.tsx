@@ -23,6 +23,7 @@ import { SalafCard } from '../../daily/salaf/SalafCard'
 import { IcGrip } from '../../daily/shortcuts/icons'
 import { shortcutsLook, ShortcutsSlot } from '../../daily/shortcuts/Shortcuts'
 import { AyahOfDay, HadithOfDay } from '../DayCard'
+import { QudsiOfDay } from '../qudsi/QudsiOfDay'
 import { CardViewCtx, type CardView } from './Card'
 import { knownCards, setOn, setSize, TOOL_CARDS, type CardId, type Entry } from './model'
 import { FastingCard, LessonCard, NextPrayerCard, QiblaCard, WeatherCard } from './NewCards'
@@ -75,6 +76,8 @@ function renderCard(id: CardId): ReactNode {
       return <AyahOfDay />
     case 'hadith':
       return <HadithOfDay />
+    case 'qudsi':
+      return <QudsiOfDay />
     case 'mawaqif':
       return shortcutsLook() === 'off' ? null : <MawaqifCard />
     case 'ramadan':

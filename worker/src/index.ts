@@ -6,6 +6,7 @@ import { handleAsk } from './ask'
 import { handleLibrary } from './library'
 import { handleAdhkar, handleToolHadith } from './adhkar'
 import { handleHadith } from './hadith'
+import { handleQudsi } from './qudsi'
 import { handleLangRequest } from './lang-request'
 import { handleMosques } from './mosques'
 import { handleNamesDay } from './names-day'
@@ -148,7 +149,7 @@ async function route(request: Request, env: Env): Promise<Response> {
   const sources = await handleSources(request, env, url)
   if (sources) return sources
 
-  const reader = (await handleReader(request, env, url)) ?? (await handleLibrary(request, env, url)) ?? (await handleMosques(request, env, url)) ?? (await handleHadith(request, env, url)) ?? (await handleAsbab(request, env, url)) ?? (await handleNamesDay(request, env, url)) ?? (await handleStarter(request, env, url)) ?? (await handleToolHadith(request, env, url)) ?? (await handleAdhkar(request, env, url)) ?? (await handleAppFiles(request, env, url))
+  const reader = (await handleReader(request, env, url)) ?? (await handleLibrary(request, env, url)) ?? (await handleMosques(request, env, url)) ?? (await handleHadith(request, env, url)) ?? (await handleQudsi(request, env, url)) ?? (await handleAsbab(request, env, url)) ?? (await handleNamesDay(request, env, url)) ?? (await handleStarter(request, env, url)) ?? (await handleToolHadith(request, env, url)) ?? (await handleAdhkar(request, env, url)) ?? (await handleAppFiles(request, env, url))
   if (reader) return reader
 
   if (url.pathname.startsWith('/api/')) {

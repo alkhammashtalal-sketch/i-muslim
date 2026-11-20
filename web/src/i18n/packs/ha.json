@@ -3020,5 +3020,10 @@
   "cancel": "Soke",
   "failed": "Ba a iya kammala gogewa yanzu ba. Da fatan a sake gwadawa.",
   "later": "Ba a iya loda bayananka a wannan buɗewar ba, don haka gogewa za ta yiwu idan ka sake buɗe manhajar."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Hadisin Ƙudusi na yini",
+  "of": "{n} cikin {m}",
+  "source": "Al-Sahih al-Musnad: ingantattun Hadisan Ƙudusi, na al-Adawi"
  }
 }

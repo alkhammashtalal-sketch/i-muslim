@@ -1,0 +1,78 @@
+/* «الحديث القدسي لليوم» (./QudsiOfDay.tsx): the day card's paper and type (../home.css .dc-card, .dc-hadith-tr), with
+ * the book's number line, the hadith whole (never clamped: it has no page of its own in the app), its grade line, and
+ * HadeethEnc's explanation folded. Lines of Amiri with their marks never touch (CLAUDE.md §8). */
+.qd-count {
+  margin: 2px 0 10px;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--dc-muted-text);
+}
+.qd-n {
+  color: var(--dc-gold-text);
+  white-space: nowrap;
+}
+.qd-book {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(148, 113, 44, 0.45);
+  text-underline-offset: 3px;
+}
+.qd-text {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 1.1875rem;
+  line-height: 2;
+  text-align: start;
+  white-space: pre-line;
+  color: var(--dc-text);
+}
+.qd-grade {
+  margin: 8px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.8125rem;
+  color: var(--dc-muted-text);
+}
+.qd-takhrij {
+  font-weight: 500;
+}
+.qd-more {
+  margin-top: 12px;
+}
+.qd-tr-by {
+  margin: 6px 0 0;
+  font-size: 0.8125rem;
+  color: var(--dc-muted-text);
+}
+.qd-sharh {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--hairline);
+  color: var(--dc-text);
+}
+.qd-sharh > summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--dc-muted-text);
+}
+.qd-sharh-text {
+  margin: 4px 0 0;
+  font-size: 1rem;
+  line-height: 1.9;
+  white-space: pre-line;
+}
+.qd-he {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.8125rem;
+  color: var(--dc-muted-text);
+}
