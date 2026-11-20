@@ -125,12 +125,13 @@ export async function drawQudsiImage(q: QudsiImageInput): Promise<HTMLCanvasElem
     ctx.font = `400 ${size}px ${NASKH}`
     ctx.direction = 'rtl'
     lines = wrap(ctx, q.text, maxW)
-    trSize = Math.max(9 * K, size * 0.8)
+    trSize = size * 0.82
     ctx.font = `400 ${trSize}px ${UI}`
     trLines = q.tr ? wrap(ctx, q.tr.text, maxW) : []
     return lines.length * size * 1.85 + 44 * K + (trLines.length ? 10 * K + trLines.length * trSize * 1.6 : 0)
   }
-  while (size > 8 * K && top + measure() > bottom) size -= 0.5 * K
+  // the largest size at which the text, its grade and the translation all fit above the signature (a long hadith smaller)
+  while (size > 6 * K && top + measure() > bottom) size -= 0.25 * K
   let y = top
   ctx.textBaseline = 'middle'
   ctx.fillStyle = '#2b2113'
