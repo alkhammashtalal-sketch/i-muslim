@@ -3904,6 +3904,1424 @@
      "reviewer": null
     }
    ]
+  },
+  {
+   "id": "name-15.sharh",
+   "n": 15,
+   "name": "الأول",
+   "items": [
+    {
+     "id": "name-15.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "فسرها النبي صلى الله عليه وسلم تفسيراً كاملاً واضحاً فقال: أنت الأول فليس قبلك شيء",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p2",
+     "tr": "Annabi -tsira da amincin Allah su tabbata agare shi- ya fassara ta cikakkiyar fassara mai bayyana, sai ya ce: «kaine na farko wanda babu wani kafinka»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "kaine na farko wanda babu wani kafinka",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "Hadith 6335: the span is HadeethEnc Hausa's own words for the second-person sentence (it reads «kaine Sama da kowa…», «na Karshen» as the source writes them)."
+    },
+    {
+     "id": "name-15.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن، ويوجب للعبد أن يلحظ فضل ربه في كل نعمة دينية أو دنيوية، إذ السبب والمسبب منه تعالى.",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p5",
+     "tr": "Al-Awwal: yana nuna cewa dukan abin da ba Shi ba sabon abu ne wanda ya kasance bayan bai kasance ba, kuma yana wajabta wa bawa ya lura da falalar Ubangijinsa a cikin kowace ni'ima ta addini ko ta duniya, domin dalili da wanda ke da dalili daga Shi Maɗaukaki ne.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-15.meaning.2",
+     "tier": "meaning",
+     "i": 2,
+     "kind": "quote",
+     "ar": "هو الأول الذي ليس قبله شيء",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html",
+     "tr": "Shi ne Al-Awwal, wanda «ليس قبله شيء»",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "ليس قبله شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "there is nothing before You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "The scholar's run is third person («ليس قبله شيء»), HadeethEnc has the second person; per decision 208 it stays Arabic with HadeethEnc's English beside."
+    },
+    {
+     "id": "name-15.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Al-Awwal shi ne wanda «ليس قبله شيء», kuma dukan abin da ba Shi ba ya samu bayan bai kasance ba.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "ليس قبله شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "there is nothing before You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "basis": {
+      "ar": "فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص169",
+      "url": "https://shamela.ws/book/10090/26#p5",
+      "tr": "Al-Awwal: yana nuna cewa dukan abin da ba Shi ba sabon abu ne wanda ya kasance bayan bai kasance ba",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "The scholar's run is third person («ليس قبله شيء»), HadeethEnc has the second person; per decision 208 it stays Arabic with HadeethEnc's English beside."
+    },
+    {
+     "id": "name-15.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "فكل نعمة عندك أصلها فضله، وأسبابها منه.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Don haka kowace ni'ima a wurinka asalinta falalarSa ce, kuma dalilanta daga gare Shi.",
+     "quotes": [],
+     "basis": {
+      "ar": "ويوجب للعبد أن يلحظ فضل ربه في كل نعمة دينية أو دنيوية، إذ السبب والمسبب منه تعالى.",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص169",
+      "url": "https://shamela.ws/book/10090/26#p5",
+      "tr": "Kuma yana wajabta wa bawa ya lura da falalar Ubangijinsa a cikin kowace ni'ima ta addini ko ta duniya, domin dalili da wanda ke da dalili daga Shi Maɗaukaki ne.",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-15.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "ومهما قدّر الناس من أزمان سابقة، فالله قبل ذلك.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Kuma komai yawan zamanai da suka gabata da mutane suka ƙiyasta, to Allah Yana gabaninsu.",
+     "quotes": [],
+     "basis": {
+      "ar": "فمهما قدر المقدرون وفرض الفارضون من الأوقات السابقة المتسلسلة إلى غير نهاية فالله قبل ذلك",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص169",
+      "url": "https://shamela.ws/book/10090/26#p3",
+      "tr": "Don haka komai ƙiyasta masu ƙiyastawa, da zato masu zato, na lokuta waɗanda suka gabata masu bin juna ba iyaka, to Allah Yana gaban hakan",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-15.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "ففسر كل اسم بكل معناه، ونفى عنه كل ما يضاده وينافيه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p3",
+     "tr": "Sai ya fassara kowane suna da dukan ma'anarsa, kuma ya kore masa kowane abu da ke saɓa masa da hamayya da shi",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-15.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "وهو الذي أوجد الأوقات وجميع الموجودات، وكلها مستندة في وجودها وبقائها إلى الله",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p4",
+     "tr": "Kuma Shi ne wanda Ya samar da lokuta da dukan abubuwan da ke akwai, kuma dukansu sun dogara a samuwarsu da dawwamarsu ga Allah",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-15.deep.4",
+     "tier": "deep",
+     "i": 4,
+     "kind": "quote",
+     "ar": "ولهذا لا يستحق اسم واجب الوجود إلا هو، فمن خصائصه أنه لا يكون إلا موجوداً كاملاً",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p4",
+     "tr": "Don haka ba wanda ya cancanci sunan wajibul wujud (mai wajibcin samuwa) sai Shi, kuma daga keɓantattun abubuwansa akwai cewa ba ya kasancewa sai mai wanzuwa cikakke",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-15.deep.5",
+     "tier": "deep",
+     "i": 5,
+     "kind": "quote",
+     "ar": "استحباب بدء الدعاء بالثناء على الله بأسمائه الحسنى وصفاته العليا.",
+     "scholar": "",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 6335",
+     "url": "https://hadeethenc.com/ar/browse/hadith/6335",
+     "tr": "Ana so a fara addu'a da yabo ga Allah da sunayenSa mafi kyau da siffofinSa maɗaukaka.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-15.deep.7",
+     "tier": "deep",
+     "i": 7,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
+  },
+  {
+   "id": "name-16.sharh",
+   "n": 16,
+   "name": "الآخر",
+   "items": [
+    {
+     "id": "name-16.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "وأنت الآخر فليس بعدك شيء",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p2",
+     "tr": "«kuma kai ne na Karshen da babu wani a bayanka»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "kuma kai ne na Karshen da babu wani a bayanka",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "Hadith 6335: the span is HadeethEnc Hausa's own words for the second-person sentence (it reads «kaine Sama da kowa…», «na Karshen» as the source writes them)."
+    },
+    {
+     "id": "name-16.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات بتأهلها، ورغبتها، ورهبتها، وجميع مطالبها.",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p6",
+     "tr": "Al-Ākhir: yana nuna cewa Shi ne ƙarshen manufa, kuma As-Samad wanda halittu ke nufa da cancantarsu, da fatansu, da tsoronsu, da dukan bukatunsu.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-16.meaning.2",
+     "tier": "meaning",
+     "i": 2,
+     "kind": "quote",
+     "ar": "والآخر الذي ليس بعده شيء",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html",
+     "tr": "Kuma Al-Ākhir wanda «ليس بعده شيء»",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "ليس بعده شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "there is nothing after You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "The scholar's run is third person («ليس قبله شيء»), HadeethEnc has the second person; per decision 208 it stays Arabic with HadeethEnc's English beside."
+    },
+    {
+     "id": "name-16.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Al-Ākhir shi ne wanda «ليس بعده شيء», Yana wanzuwa kuma dukan komai ya ƙare.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "ليس بعده شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "there is nothing after You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "basis": {
+      "ar": "ويبقى الحي الذي لا يموت",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya27.html",
+      "tr": "Kuma «Rãyayye wanda bã Ya mutuwa» Shi ke wanzuwa",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Rãyayye wanda bã Ya mutuwa",
+        "source": "quran:25:58",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+        "span": true
+       }
+      ]
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "The scholar's run is third person («ليس قبله شيء»), HadeethEnc has the second person; per decision 208 it stays Arabic with HadeethEnc's English beside. | basis: 25:58: the span is the first part of Gummi's sentence."
+    },
+    {
+     "id": "name-16.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "وهو الغاية التي تتوجه إليها المخلوقات برغبتها ورهبتها وكل مطالبها.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Kuma Shi ne manufar da halittu ke nufa da fatansu da tsoronsu da dukan bukatunsu.",
+     "quotes": [],
+     "basis": {
+      "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات بتأهلها، ورغبتها، ورهبتها، وجميع مطالبها.",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص169",
+      "url": "https://shamela.ws/book/10090/26#p6",
+      "tr": "Al-Ākhir: yana nuna cewa Shi ne ƙarshen manufa, kuma As-Samad wanda halittu ke nufa da cancantarsu, da fatansu, da tsoronsu, da dukan bukatunsu.",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-16.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "ومهما قدّر الناس من أزمان لاحقة، فالله بعد ذلك.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Kuma komai yawan zamanai masu zuwa da mutane suka ƙiyasta, to Allah Yana bayan hakan.",
+     "quotes": [],
+     "basis": {
+      "ar": "وكل وقت لاحق مهما قدر وفرض الله بعد ذلك",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص169",
+      "url": "https://shamela.ws/book/10090/26#p3",
+      "tr": "Kuma kowane lokaci mai zuwa komai ƙiyasta da zato, Allah Yana bayan hakan",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-16.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "أي: كل من على الأرض، من إنس وجن، ودواب، وسائر المخلوقات، يفنى ويموت ويبيد",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya26.html",
+     "tr": "Watau: dukan wanda ke kan ƙasa, na mutane da aljannu da dabbobi da sauran halittu, zai ƙare ya mutu ya halaka",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-16.deep.4",
+     "tier": "deep",
+     "i": 4,
+     "kind": "quote",
+     "ar": "ذو الجلال والإكرام أي: ذو العظمة والكبرياء والمجد، الذي يعظم ويبجل ويجل لأجله",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya27.html",
+     "tr": "«Mai girman Jalala da karimci» watau: mai girma da ɗaukaka da buwaya, wanda ake girmama shi ana ɗaukaka shi ana bai wa daraja saboda Shi",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Mai girman Jalala da karimci",
+       "source": "quran:55:27",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-16.deep.5",
+     "tier": "deep",
+     "i": 5,
+     "kind": "quote",
+     "ar": "والإكرام الذي هو سعة الفضل والجود، والداعي لأن يكرم أولياءه وخواص خلقه بأنواع الإكرام",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya27.html",
+     "tr": "Da kuma karimci (ikram) wanda shi ne faɗin falala da kyauta, mai kiran a girmama masoyanSa da zaɓaɓɓun halittarSa da nau'ikan girmamawa",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-16.deep.6",
+     "tier": "deep",
+     "i": 6,
+     "kind": "quote",
+     "ar": "الأول والآخر والظاهر والباطن من الأسماء الحسنى.",
+     "scholar": "",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 6335",
+     "url": "https://hadeethenc.com/ar/browse/hadith/6335",
+     "tr": "Al-Awwal da Al-Ākhir da Az-Zāhir da Al-Bātin daga sunaye mafi kyau ne.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-16.deep.7",
+     "tier": "deep",
+     "i": 7,
+     "kind": "quote",
+     "ar": "ففسر كل اسم بكل معناه، ونفى عنه كل ما يضاده وينافيه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p3",
+     "tr": "Sai ya fassara kowane suna da dukan ma'anarsa, kuma ya kore masa kowane abu da ke saɓa masa da hamayya da shi",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-16.deep.8",
+     "tier": "deep",
+     "i": 8,
+     "kind": "quote",
+     "ar": "وهو الذي أوجد الأوقات وجميع الموجودات، وكلها مستندة في وجودها وبقائها إلى الله",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p4",
+     "tr": "Kuma Shi ne wanda Ya samar da lokuta da dukan abubuwan da ke akwai, kuma dukansu sun dogara a samuwarsu da dawwamarsu ga Allah",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-16.deep.10",
+     "tier": "deep",
+     "i": 10,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
+  },
+  {
+   "id": "name-17.sharh",
+   "n": 17,
+   "name": "الظاهر",
+   "items": [
+    {
+     "id": "name-17.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "وأنت الظاهر فليس فوقك شيء",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p2",
+     "tr": "«kaine Sama da kowa wanda babu wani Sama da kai»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "kaine Sama da kowa wanda babu wani Sama da kai",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "Hadith 6335: the span is HadeethEnc Hausa's own words for the second-person sentence (it reads «kaine Sama da kowa…», «na Karshen» as the source writes them)."
+    },
+    {
+     "id": "name-17.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "والظاهر: يدل على عظمة صفاته، واضمحلال كل شيء عند عظمته من ذوات وصفات وعلى علوه.",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص170",
+     "url": "https://shamela.ws/book/10090/27#p1",
+     "tr": "Kuma Az-Zāhir: yana nuna girman siffofinSa, da ɓacewar kowane abu a wurin girmanSa, na zatuka da siffofi, da kuma ɗaukakarSa.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-17.meaning.2",
+     "tier": "meaning",
+     "i": 2,
+     "kind": "quote",
+     "ar": "والظاهر الذي ليس فوقه شيء",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html",
+     "tr": "Kuma Az-Zāhir wanda «ليس فوقه شيء»",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "ليس فوقه شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "there is nothing above You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "The scholar's run is third person («ليس قبله شيء»), HadeethEnc has the second person; per decision 208 it stays Arabic with HadeethEnc's English beside."
+    },
+    {
+     "id": "name-17.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Az-Zāhir shi ne wanda «ليس فوقه شيء», don haka Shi ne Maɗaukaki a saman dukan komai.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "ليس فوقه شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "there is nothing above You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "basis": {
+      "ar": "والظاهر: يدل على عظمة صفاته، واضمحلال كل شيء عند عظمته من ذوات وصفات وعلى علوه.",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص170",
+      "url": "https://shamela.ws/book/10090/27#p1",
+      "tr": "Kuma Az-Zāhir: yana nuna girman siffofinSa, da ɓacewar kowane abu a wurin girmanSa, na zatuka da siffofi, da kuma ɗaukakarSa.",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "The scholar's run is third person («ليس قبله شيء»), HadeethEnc has the second person; per decision 208 it stays Arabic with HadeethEnc's English beside."
+    },
+    {
+     "id": "name-17.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "وكل شيء يصغر عند عظمته.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Kuma kowane abu yana ƙanƙanta a wurin girmanSa.",
+     "quotes": [],
+     "basis": {
+      "ar": "واضمحلال كل شيء عند عظمته من ذوات وصفات",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص170",
+      "url": "https://shamela.ws/book/10090/27#p1",
+      "tr": "Da ɓacewar kowane abu a wurin girmanSa, na zatuka da siffofi",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-17.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "ولا تعارض بين اسميه الظاهر والباطن، فهو العلي في قربه، القريب في علوه.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Kuma babu sabani tsakanin sunayenSa Az-Zāhir da Al-Bātin, don haka Shi ne Al-ʿAliyy a kusancinSa, Al-Qarīb a ɗaukakarSa.",
+     "quotes": [],
+     "basis": {
+      "ar": "ولا يتنافى الظاهر، والباطن لأن الله ليس كمثله شيء في كل النعوت فهو العلي في دنوه القريب في علوه",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص170",
+      "url": "https://shamela.ws/book/10090/27#p2",
+      "tr": "Kuma Az-Zāhir da Al-Bātin ba sa saɓa wa juna, domin Allah «wani abu bai zama kamar tamkarSa ba» a cikin dukan siffofi, don haka Shi ne Al-ʿAliyy a kusancinSa, Al-Qarīb a ɗaukakarSa",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "wani abu bai zama kamar tamkarSa ba",
+        "source": "quran:42:11",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+        "span": true
+       }
+      ]
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-17.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "الله سبحانه وتعالى فوق العالم فوقية حقيقية.",
+     "scholar": "",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 6335",
+     "url": "https://hadeethenc.com/ar/browse/hadith/6335",
+     "tr": "Allah Mai tsarki Maɗaukaki yana sama da duniya samanci na gaskiya.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-17.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "وهو أنه مستو على عرشه، فوق جميع خلقه، مباين لهم، وهو مع هذا مطلع على أحوالهم، مشاهد لهم",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص168",
+     "url": "https://shamela.ws/book/10090/24#p3",
+     "tr": "Kuma shi ne cewa Ya daidaita a kan Al'arshinSa, a saman dukan halittarSa, ya rabu da su, kuma tare da haka Yana sanin halayensu, Yana shaida su",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-17.deep.4",
+     "tier": "deep",
+     "i": 4,
+     "kind": "quote",
+     "ar": "الأول والآخر والظاهر والباطن من الأسماء الحسنى.",
+     "scholar": "",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 6335",
+     "url": "https://hadeethenc.com/ar/browse/hadith/6335",
+     "tr": "Al-Awwal da Al-Ākhir da Az-Zāhir da Al-Bātin daga sunaye mafi kyau ne.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-17.deep.5",
+     "tier": "deep",
+     "i": 5,
+     "kind": "quote",
+     "ar": "فهو الذي على العرش استوى وعلى الملك احتوى، وبجميع صفات العظمة والكبرياء، والجلال والجمال وغاية الكمال اتصف",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص168",
+     "url": "https://shamela.ws/book/10090/24#p5",
+     "tr": "To Shi ne wanda «Ya daidaita a kan Al'arshi» kuma ya mamaye mulki, kuma Ya siffatu da dukan siffofin girma da buwaya, da ɗaukaka da kyau da matuƙar kamala",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ya daidaita a kan Al'arshi",
+       "source": "quran:20:5",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-17.deep.6",
+     "tier": "deep",
+     "i": 6,
+     "kind": "quote",
+     "ar": "ففسر كل اسم بكل معناه، ونفى عنه كل ما يضاده وينافيه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p3",
+     "tr": "Sai ya fassara kowane suna da dukan ma'anarsa, kuma ya kore masa kowane abu da ke saɓa masa da hamayya da shi",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-17.deep.7",
+     "tier": "deep",
+     "i": 7,
+     "kind": "quote",
+     "ar": "ولا يتنافى الظاهر، والباطن لأن الله ليس كمثله شيء في كل النعوت فهو العلي في دنوه القريب في علوه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص170",
+     "url": "https://shamela.ws/book/10090/27#p2",
+     "tr": "Kuma Az-Zāhir da Al-Bātin ba sa saɓa wa juna, domin Allah «wani abu bai zama kamar tamkarSa ba» a cikin dukan siffofi, don haka Shi ne Al-ʿAliyy a kusancinSa, Al-Qarīb a ɗaukakarSa",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "wani abu bai zama kamar tamkarSa ba",
+       "source": "quran:42:11",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-17.deep.9",
+     "tier": "deep",
+     "i": 9,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
+  },
+  {
+   "id": "name-18.sharh",
+   "n": 18,
+   "name": "الباطن",
+   "items": [
+    {
+     "id": "name-18.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "فسرها النبي صلى الله عليه وسلم تفسيراً كاملاً واضحاً فقال: أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء، وأنت الظاهر فليس فوقك شيء، وأنت الباطن فليس دونك شيء",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p2",
+     "tr": "Annabi -tsira da amincin Allah su tabbata agare shi- ya fassara ta cikakkiyar fassara mai bayyana, sai ya ce: «أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء، وأنت الظاهر فليس فوقك شيء، وأنت الباطن فليس دونك شيء»",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء، وأنت الظاهر فليس فوقك شيء، وأنت الباطن فليس دونك شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "You are the First, there is nothing before You, You are the Last and there is nothing after You, You are the Highest and there is nothing above You, and You are the Nearest and there is nothing nearer than You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "Hadith 6335, the four sentences: HadeethEnc Hausa renders the last as «babu abu ba kai ba» (nothing but You), not «nothing nearer than You», so the run stays Arabic with the English beside."
+    },
+    {
+     "id": "name-18.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "والباطن: يدل على اطلاعه على السرائر، والضمائر، والخبايا، والخفايا، ودقائق الأشياء، كما يدل على كمال قربه ودنوه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص170",
+     "url": "https://shamela.ws/book/10090/27#p2",
+     "tr": "Kuma Al-Bātin: yana nuna cewa Yana sanin asirai, da abin da ke zukata, da ɓoyayyun abubuwa, da ɓoyayyun abubuwa masu zurfi, da cikakkun bayanan abubuwa, kamar yadda yake nuna cikar kusancinSa",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-18.meaning.2",
+     "tier": "meaning",
+     "i": 2,
+     "kind": "quote",
+     "ar": "والباطن الذي ليس دونه شيء. وهو بكل شيء عليم قد أحاط علمه بالظواهر والبواطن، والسرائر والخفايا، والأمور المتقدمة والمتأخرة",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html",
+     "tr": "Kuma Al-Bātin wanda «ليس دونه شيء». «Shĩ Masani ne ga dukkan kõme»: ilimiSa ya kewaye bayyanannu da ɓoyayyu, da asirai da ɓoyayyun abubuwa, da al'amura na da da na yanzu",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "ليس دونه شيء",
+       "source": "hadith:6335",
+       "en": {
+        "text": "there is nothing nearer than You",
+        "source": "hadeethenc:6335",
+        "translator": "HadeethEnc"
+       }
+      },
+      {
+       "kind": "human",
+       "text": "Shĩ Masani ne ga dukkan kõme",
+       "source": "quran:57:3",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "The scholar's run is third person («ليس قبله شيء»), HadeethEnc has the second person; per decision 208 it stays Arabic with HadeethEnc's English beside."
+    },
+    {
+     "id": "name-18.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "الباطن هو الذي لا يخفى عليه شيء: يعلم ما في القلوب وما خفي من الأمور ودقائقها.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Al-Bātin shi ne wanda «bãbu wani abin da ke ɓõyuwa gare Shi»: Yana sanin abin da ke cikin zukata da abin da ya ɓoyu na al'amura da cikakkun bayanansu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "bãbu wani abin da ke ɓõyuwa gare Shi",
+       "source": "quran:3:5",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "basis": {
+      "ar": "والباطن: يدل على اطلاعه على السرائر، والضمائر، والخبايا، والخفايا، ودقائق الأشياء",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص170",
+      "url": "https://shamela.ws/book/10090/27#p2",
+      "tr": "Kuma Al-Bātin: yana nuna cewa Yana sanin asirai, da abin da ke zukata, da ɓoyayyun abubuwa, da ɓoyayyun abubuwa masu zurfi, da cikakkun bayanan abubuwa",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-18.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "وهو مع علوه قريب من عباده، فلا تعارض بين اسمه الظاهر واسمه الباطن.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Kuma Shi tare da ɗaukakarSa makusanci ne ga bayinSa, don haka babu sabani tsakanin sunanSa Az-Zāhir da sunanSa Al-Bātin.",
+     "quotes": [],
+     "basis": {
+      "ar": "ولا يتنافى الظاهر، والباطن لأن الله ليس كمثله شيء في كل النعوت فهو العلي في دنوه القريب في علوه",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص170",
+      "url": "https://shamela.ws/book/10090/27#p2",
+      "tr": "Kuma Az-Zāhir da Al-Bātin ba sa saɓa wa juna, domin Allah «wani abu bai zama kamar tamkarSa ba» a cikin dukan siffofi, don haka Shi ne Al-ʿAliyy a kusancinSa, Al-Qarīb a ɗaukakarSa",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "wani abu bai zama kamar tamkarSa ba",
+        "source": "quran:42:11",
+        "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+        "span": true
+       }
+      ]
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-18.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "ففسر كل اسم بكل معناه، ونفى عنه كل ما يضاده وينافيه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p3",
+     "tr": "Sai ya fassara kowane suna da dukan ma'anarsa, kuma ya kore masa kowane abu da ke saɓa masa da hamayya da shi",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-18.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "استحباب بدء الدعاء بالثناء على الله بأسمائه الحسنى وصفاته العليا.",
+     "scholar": "",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 6335",
+     "url": "https://hadeethenc.com/ar/browse/hadith/6335",
+     "tr": "Ana so a fara addu'a da yabo ga Allah da sunayenSa mafi kyau da siffofinSa maɗaukaka.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-18.deep.4",
+     "tier": "deep",
+     "i": 4,
+     "kind": "simple",
+     "ar": "ومن هنا يبدأ المسلم دعاءه بالثناء على الله بهذه الأسماء كما في دعاء النوم، ثم يسأل حاجته.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Daga nan musulmi yake fara addu'arsa da yabo ga Allah da waɗannan sunaye kamar yadda yake a addu'ar kwanciya, sannan ya roƙi bukatarsa.",
+     "quotes": [],
+     "basis": {
+      "ar": "استحباب بدء الدعاء بالثناء على الله بأسمائه الحسنى وصفاته العليا.",
+      "scholar": "",
+      "book": "موسوعة الأحاديث النبوية",
+      "ref": "شرح الحديث 6335",
+      "url": "https://hadeethenc.com/ar/browse/hadith/6335",
+      "tr": "Ana so a fara addu'a da yabo ga Allah da sunayenSa mafi kyau da siffofinSa maɗaukaka.",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-18.deep.6",
+     "tier": "deep",
+     "i": 6,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
+  },
+  {
+   "id": "name-19.sharh",
+   "n": 19,
+   "name": "البارئ",
+   "items": [
+    {
+     "id": "name-19.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "الخالق، البارئ، المصور، الذي خلق جميع الموجودات وبرأها، وسواها بحكمته، وصورها بحمده وحكمته، وهو لم يزل ولا يزال على هذا الوصف العظيم",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص170",
+     "url": "https://shamela.ws/book/10090/28#p4",
+     "tr": "Al-Khāliq, Al-Bāriʾ, Al-Muṣawwir, wanda Ya halicci dukan abubuwan da ke akwai Ya samar da su, Ya daidaita su da hikimarSa, Ya sura su da yabonSa da hikimarSa, kuma bai gushe ba kuma ba zai gushe ba a kan wannan siffa mai girma",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-19.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "الخلق: التقدير، والبراء: هو الفري، وهو التنفيذ وإبراز ما قدره وقرره إلى الوجود",
+     "scholar": "ابن كثير",
+     "book": "تفسير القرآن العظيم",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
+     "tr": "Halitta (khalq): ƙiyastawa, kuma bar'u (Al-Bāriʾ): shi ne al-farī, wato aiwatarwa da fito da abin da Ya ƙiyasta Ya tabbatar zuwa samuwa",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-19.meaning.2",
+     "tier": "meaning",
+     "i": 2,
+     "kind": "quote",
+     "ar": "هو الله الخالق لجميع المخلوقات البارئ للمبروءات المصور للمصورات، وهذه الأسماء متعلقة بالخلق والتدبير والتقدير، وأن ذلك كله قد انفرد الله به، لم يشاركه فيه مشارك",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
+     "tr": "«Shĩ ne Allah, Mai halitta» ga dukan halittu, Al-Bāriʾ ga waɗanda aka samar, Al-Muṣawwir ga waɗanda aka sura, kuma waɗannan sunaye suna da alaƙa da halitta da tafiyar da al'amura da ƙiyastawa, kuma dukan hakan Allah ya keɓanta da shi, babu mai tarayya a ciki",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Shĩ ne Allah, Mai halitta",
+       "source": "quran:59:24",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null,
+     "translatorNote": "59:24: Gummi renders al-Bari' «Mai ginãwa»; the span ends at «Mai halitta»."
+    },
+    {
+     "id": "name-19.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "البارئ هو الذي يُخرج ما قدّره إلى الوجود، فيصير المخلوق موجودًا بعد أن لم يكن.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Al-Bāriʾ shi ne wanda Yake fitar da abin da Ya ƙiyasta zuwa samuwa, sai halitta ta zama mai wanzuwa bayan bata kasance ba.",
+     "quotes": [],
+     "basis": {
+      "ar": "وهو التنفيذ وإبراز ما قدره وقرره إلى الوجود",
+      "scholar": "ابن كثير",
+      "book": "تفسير القرآن العظيم",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
+      "tr": "Kuma shi ne aiwatarwa da fito da abin da Ya ƙiyasta Ya tabbatar zuwa samuwa",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-19.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "وكل مخلوق تراه برأه الله وسوّاه بحكمته، ولم يشاركه أحد في ذلك.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Kuma kowace halitta da kake gani Allah Ya samar da ita Ya daidaita ta da hikimarSa, kuma babu wanda ya yi tarayya da Shi a hakan.",
+     "quotes": [],
+     "basis": {
+      "ar": "وهذه الأسماء متعلقة بالخلق والتدبير والتقدير، وأن ذلك كله قد انفرد الله به، لم يشاركه فيه مشارك",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
+      "tr": "Kuma waɗannan sunaye suna da alaƙa da halitta da tafiyar da al'amura da ƙiyastawa, kuma dukan hakan Allah ya keɓanta da shi, babu mai tarayya a ciki",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-19.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "ولم يزل الله خالقًا بارئًا مصوّرًا، ولا يزال كذلك.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Kuma Allah bai gushe ba Mahalicci, Mai samarwa, Mai suranta, kuma ba zai gushe ba haka.",
+     "quotes": [],
+     "basis": {
+      "ar": "وهو لم يزل ولا يزال على هذا الوصف العظيم",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تفسير أسماء الله الحسنى",
+      "ref": "ص170",
+      "url": "https://shamela.ws/book/10090/28#p4",
+      "tr": "Kuma Shi bai gushe ba kuma ba zai gushe ba a kan wannan siffa mai girma",
+      "quotes": []
+     },
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-19.deep.1",
+     "tier": "deep",
+     "i": 1,
+     "kind": "quote",
+     "ar": "وليس كل من قدر شيئا ورتبه يقدر على تنفيذه وإيجاده سوى الله عز وجل",
+     "scholar": "ابن كثير",
+     "book": "تفسير القرآن العظيم",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
+     "tr": "Kuma ba kowane wanda ya ƙiyasta wani abu ya tsara shi yake iya aiwatar da shi da samar da shi ba sai Allah Maɗaukaki Mai girma",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-19.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "ومن حسنها أن الله يحبها، ويحب من يحبها، ويحب من عباده أن يدعوه ويسألوه بها",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
+     "tr": "Kuma daga kyawunsu akwai cewa Allah Yana son su, Yana son wanda ke son su, Yana son bayinSa su yi masa addu'a su roƙe Shi da su",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-19.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "أن جميع من في السماوات والأرض مفتقرون إليه على الدوام، يسبحون بحمده، ويسألونه حوائجهم، فيعطيهم من فضله وكرمه ما تقتضيه رحمته وحكمته",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
+     "tr": "Cewa dukan «waɗanda ke cikin sama da ƙasa» suna bukatarSa kullum, suna tsarkake Shi da yabonSa, suna roƙonsa bukatunsu, sai Ya ba su daga falalarSa da karamcinSa abin da rahamarSa da hikimarSa suka buƙata",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "waɗanda ke cikin sama da ƙasa",
+       "source": "quran:3:83",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-19.deep.4",
+     "tier": "deep",
+     "i": 4,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "Kuma daga cikar kasancewarsu mafi kyau akwai cewa ba a kiran Sa sai da su, saboda haka Ya ce: «Sai ku rõƙe shi da su». Wannan kuma ya haɗa da addu'ar ibada da addu'ar roƙo, don haka ana kiran Sa a cikin kowace bukata da abin da ya dace da wannan bukatar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sai ku rõƙe shi da su",
+       "source": "quran:7:180",
+       "translator": "Abu Bakr Jumi (QuranEnc hausa_gummi 1.2.2)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5 (ha translator, method 2, from the Arabic)",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
   }
  ]
 }
