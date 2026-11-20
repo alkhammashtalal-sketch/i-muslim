@@ -10,6 +10,1923 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:19:1",
+   "ar": "(كهيعص) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Kaf Ha Ya 'Ain Sad) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Kaf Ha Ya 'Ain Sad) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Kaf Ha Ya 'Ain Sad) The discussion of the cut-off letters has preceded at the beginning of Surat Al-Baqarah."
+   ],
+   "backTranslation": "(Kaf Ha Ya 'Ain Sad) The discussion of the cut-off letters has preceded at the beginning of Surat Al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:2",
+   "ar": "هذا ذِكْر رحمة ربك عبده زكريا، سنقصه عليك، فإن في ذلك عبرة للمعتبرين.",
+   "sentences": [
+    "Wannan “Ambaton rahamar Ubangijinka ne ga BawanSa Zakariyya.” [Sũrar Maryam 19:2, ma'anar Alƙur'ãni ta Gummi] Zã Mu ƙissanta maka shi, dõmin lalle a cikin wannan akwai abin kula ga mãsu lũra."
+   ],
+   "text": "Wannan “Ambaton rahamar Ubangijinka ne ga BawanSa Zakariyya.” [Sũrar Maryam 19:2, ma'anar Alƙur'ãni ta Gummi] Zã Mu ƙissanta maka shi, dõmin lalle a cikin wannan akwai abin kula ga mãsu lũra.",
+   "backSentences": [
+    "This “[This is] a mention of the mercy of your Lord to His servant Zechariah” [19:2, in the Sahih International translation] We will narrate it to you, for in that there is a lesson for those who take heed."
+   ],
+   "backTranslation": "This “[This is] a mention of the mercy of your Lord to His servant Zechariah” [19:2, in the Sahih International translation] We will narrate it to you, for in that there is a lesson for those who take heed.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:2",
+     "sura": 19,
+     "aya": 2,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ambaton rahamar Ubangijinka ne ga BawanSa Zakariyya.",
+     "ar": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:3",
+   "ar": "إذ دعا ربه سرًا؛ ليكون أكمل وأتم إخلاصًا لله، وأرجى للإجابة.",
+   "sentences": [
+    "A lõkacin da ya kirãyi Ubangijinsa a asirce;",
+    "dõmin ya fi cikawa da kammala a cikin tsarkake niyya ga Allah, kuma ya fi kusa da a karɓa."
+   ],
+   "text": "A lõkacin da ya kirãyi Ubangijinsa a asirce; dõmin ya fi cikawa da kammala a cikin tsarkake niyya ga Allah, kuma ya fi kusa da a karɓa.",
+   "backSentences": [
+    "When he called upon his Lord in secret;",
+    "so that it would be more complete and perfect in sincerity to Allah, and nearer to being answered."
+   ],
+   "backTranslation": "When he called upon his Lord in secret; so that it would be more complete and perfect in sincerity to Allah, and nearer to being answered.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:4",
+   "ar": "قال: رب إني كَبِرْتُ، وضعف عظمي، وانتشر الشيب في رأسي، ولم أكن من قبل محرومًا من إجابة الدعاء.",
+   "sentences": [
+    "Ya ce: Yã Ubangijina, lalle nĩ, nã tsũfa, kuma ƙashina ya yi rauni, kuma furfura ta bazu a kaina, kuma ban kasance dã can wanda aka hana shi amsa kiransa ba."
+   ],
+   "text": "Ya ce: Yã Ubangijina, lalle nĩ, nã tsũfa, kuma ƙashina ya yi rauni, kuma furfura ta bazu a kaina, kuma ban kasance dã can wanda aka hana shi amsa kiransa ba.",
+   "backSentences": [
+    "He said: My Lord, indeed I have grown old, and my bone has weakened, and grey hair has spread over my head, and I was not before one who was denied the answer to his call."
+   ],
+   "backTranslation": "He said: My Lord, indeed I have grown old, and my bone has weakened, and grey hair has spread over my head, and I was not before one who was denied the answer to his call.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:6",
+   "ar": "يرث نبوَّتي ونبوة آل يعقوب، واجعل هذا الولد مرضيًا منك ومن عبادك.",
+   "sentences": [
+    "Ya gãji annabcina da annabcin gidan Yãƙũba, kuma Ka sanya wannan yãron yardajje a wurinKa da wurin bãyinKa."
+   ],
+   "text": "Ya gãji annabcina da annabcin gidan Yãƙũba, kuma Ka sanya wannan yãron yardajje a wurinKa da wurin bãyinKa.",
+   "backSentences": [
+    "May he inherit my prophethood and the prophethood of the house of Yaqub, and make this boy well-pleasing with You and with Your servants."
+   ],
+   "backTranslation": "May he inherit my prophethood and the prophethood of the house of Yaqub, and make this boy well-pleasing with You and with Your servants.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:7",
+   "ar": "يا زكريا إنَّا نبشرك بإجابة دعائك، قد وهبنا لك غلامًا اسمه يحيى، لم نُسَمِّ أحدًا قبله بهذا الاسم.",
+   "sentences": [
+    "Yã Zakariyya, lalle Mũ, Munã yi maka bushãra da karɓar addu'arka; haƙĩƙa Mun yi maka kyautar wani yãro sunansa Yahaya, ba Mu sanya wa kõwa wannan sũnan a gabãninsa ba."
+   ],
+   "text": "Yã Zakariyya, lalle Mũ, Munã yi maka bushãra da karɓar addu'arka; haƙĩƙa Mun yi maka kyautar wani yãro sunansa Yahaya, ba Mu sanya wa kõwa wannan sũnan a gabãninsa ba.",
+   "backSentences": [
+    "O Zakariyya, indeed We give you glad tidings of the answering of your supplication; We have granted you a boy whose name is Yahya, We did not give anyone before him this name."
+   ],
+   "backTranslation": "O Zakariyya, indeed We give you glad tidings of the answering of your supplication; We have granted you a boy whose name is Yahya, We did not give anyone before him this name.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:8",
+   "ar": "قال زكريا متعجبًا: ربِّ كيف يكون لي غلام، وكانت امرأتي عاقرًا لا تلد، وأنا قد بلغت النهاية في الكبر ورقة العظم؟",
+   "sentences": [
+    "Zakariyya ya ce yanã mamãki: “Yã Ubangijĩna! Yãya wani yãro zai kasance a gare ni, alhãli kuwa mãtãta ta kasance bakarãriya” [Sũrar Maryam 19:8, ma'anar Alƙur'ãni ta Gummi], wadda bã ta haihuwa, kuma nĩ “gã shi nã kai ga matuƙa ta tsũfa” [Sũrar Maryam 19:8, ma'anar Alƙur'ãni ta Gummi] da raunin ƙashi?"
+   ],
+   "text": "Zakariyya ya ce yanã mamãki: “Yã Ubangijĩna! Yãya wani yãro zai kasance a gare ni, alhãli kuwa mãtãta ta kasance bakarãriya” [Sũrar Maryam 19:8, ma'anar Alƙur'ãni ta Gummi], wadda bã ta haihuwa, kuma nĩ “gã shi nã kai ga matuƙa ta tsũfa” [Sũrar Maryam 19:8, ma'anar Alƙur'ãni ta Gummi] da raunin ƙashi?",
+   "backSentences": [
+    "Zakariyya said, wondering: “O my Lord, how will a boy be to me, whereas my wife has been barren” [Maryam 19:8, Gummi's translation of the meanings], who does not give birth, and I “and here I have reached the limit of old age” [Maryam 19:8, Gummi's translation of the meanings] and the weakness of the bone?"
+   ],
+   "backTranslation": "Zakariyya said, wondering: “O my Lord, how will a boy be to me, whereas my wife has been barren” [Maryam 19:8, Gummi's translation of the meanings], who does not give birth, and I “and here I have reached the limit of old age” [Maryam 19:8, Gummi's translation of the meanings] and the weakness of the bone?",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:8",
+     "sura": 19,
+     "aya": 8,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yã Ubangijĩna! Yãya wani yãro zai kasance a gare ni, alhãli kuwa mãtãta ta kasance bakarãriya",
+     "ar": "رَبِّ أَنَّىٰ يَكُونُ لِي غُلَامٌ وَكَانَتِ امْرَأَتِي عَاقِرًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:8",
+     "sura": 19,
+     "aya": 8,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "gã shi nã kai ga matuƙa ta tsũfa",
+     "ar": "وَقَدْ بَلَغْتُ مِنَ الْكِبَرِ عِتِيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:9",
+   "ar": "قال المَلَك مجيبًا زكريا عمَّا تعجَّب منه: هكذا الأمر كما تقول مِن كون امرأتك عاقرًا، وبلوغك من الكبر عتيًا، ولكنَّ ربك قال: خَلْقُ يحيى على هذه الكيفية أمر سهل هيِّن عليَّ، ثم ذكر الله سبحانه لزكريا ما هو أعجب مما سأل عنه فقال: وقد خلقتك أنت من قبل يحيى، ولم تكُ شيئًا مذكورًا ولا موجودًا.",
+   "sentences": [
+    "Mala'ikan ya ce, yanã amsãwa ga Zakariyya a kan abin da ya yi mamãki da shi: Haka al'amarin yake kamar yadda kake faɗa daga kasancewar mãtarka bakarãriya, da kuma isarka ga tsũfa mai tsanani, amma Ubangijinka Ya ce: Halittar Yahaya a kan wannan siffa al'amari ne mai sauƙi, mai sauƙi a gare Ni, sa'an nan Allah, Mai tsarki, Maɗaukaki, Ya ambaci wa Zakariyya abin da yake mafi ban mamãki daga abin da ya tambaya a kansa, sai Ya ce: “kuma haƙĩƙa Na halitta ka a gabãnin haka, alhãli ba ka kasance kõme ba” [Sũrar Maryam 19:9, ma'anar Alƙur'ãni ta Gummi] – kai a gabãnin Yahaya –, bã abin ambatuwa ba, bã kuma abin da yake akwai ba."
+   ],
+   "text": "Mala'ikan ya ce, yanã amsãwa ga Zakariyya a kan abin da ya yi mamãki da shi: Haka al'amarin yake kamar yadda kake faɗa daga kasancewar mãtarka bakarãriya, da kuma isarka ga tsũfa mai tsanani, amma Ubangijinka Ya ce: Halittar Yahaya a kan wannan siffa al'amari ne mai sauƙi, mai sauƙi a gare Ni, sa'an nan Allah, Mai tsarki, Maɗaukaki, Ya ambaci wa Zakariyya abin da yake mafi ban mamãki daga abin da ya tambaya a kansa, sai Ya ce: “kuma haƙĩƙa Na halitta ka a gabãnin haka, alhãli ba ka kasance kõme ba” [Sũrar Maryam 19:9, ma'anar Alƙur'ãni ta Gummi] – kai a gabãnin Yahaya –, bã abin ambatuwa ba, bã kuma abin da yake akwai ba.",
+   "backSentences": [
+    "The angel said, answering Zakariyya about what he wondered at: It is so, as you say, in that your wife is barren and you have reached extreme old age, but your Lord has said: The creation of Yahya in this manner is an easy matter, easy for Me, then Allah, the Glorified, the Exalted, mentioned to Zakariyya what is more amazing than what he asked about, so He said: “and indeed I created you before this, whereas you were not anything” [Maryam 19:9, Gummi's translation of the meanings] – you, before Yahya –, not something mentioned, nor something existing."
+   ],
+   "backTranslation": "The angel said, answering Zakariyya about what he wondered at: It is so, as you say, in that your wife is barren and you have reached extreme old age, but your Lord has said: The creation of Yahya in this manner is an easy matter, easy for Me, then Allah, the Glorified, the Exalted, mentioned to Zakariyya what is more amazing than what he asked about, so He said: “and indeed I created you before this, whereas you were not anything” [Maryam 19:9, Gummi's translation of the meanings] – you, before Yahya –, not something mentioned, nor something existing.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:9",
+     "sura": 19,
+     "aya": 9,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma haƙĩƙa Na halitta ka a gabãnin haka, alhãli ba ka kasance kõme ba",
+     "ar": "وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْئًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:10",
+   "ar": "قال زكريا زيادة في اطمئنانه: ربِّ اجعل لي علامة على تحقُّق ما بَشَّرَتْني به الملائكة، قال: علامتك أن لا تقدر على كلام الناس مدة ثلاث ليال وأيامها، وأنت صحيح معافى.",
+   "sentences": [
+    "Zakariyya ya ce, don ƙãra natsuwarsa: Yã Ubangijina, Ka sanya mini wata alãma a kan tabbatuwar abin da mala'iku suka yi mini bushãra da shi. Ya ce: Alamarka ita ce ka kasa yin magana da mutãne tsawon dare uku da kwãnukansu, alhãli kanã lãfiyayye, mai cikakkiyar lãfiya."
+   ],
+   "text": "Zakariyya ya ce, don ƙãra natsuwarsa: Yã Ubangijina, Ka sanya mini wata alãma a kan tabbatuwar abin da mala'iku suka yi mini bushãra da shi. Ya ce: Alamarka ita ce ka kasa yin magana da mutãne tsawon dare uku da kwãnukansu, alhãli kanã lãfiyayye, mai cikakkiyar lãfiya.",
+   "backSentences": [
+    "Zakariyya said, to increase his reassurance: My Lord, make for me a sign of the fulfilment of what the angels gave me glad tidings of. He said: Your sign is that you will be unable to speak to people for three nights and their days, while you are sound, in full health."
+   ],
+   "backTranslation": "Zakariyya said, to increase his reassurance: My Lord, make for me a sign of the fulfilment of what the angels gave me glad tidings of. He said: Your sign is that you will be unable to speak to people for three nights and their days, while you are sound, in full health.",
+   "glossaryTerms": [
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:11",
+   "ar": "فخرج زكريا على قومه مِن مصلاه، وهو المكان الذي بُشِّر فيه بالولد، فأشار إليهم: أن سَبِّحوا الله صباحًا ومساءً شكرًا له تعالى.",
+   "sentences": [
+    "Sai Zakariyya ya fita zuwa ga mutãnensa daga wurin sallarsa, shĩ ne wurin da aka yi masa bushãra da yãron, sai ya yi musu ishãra: Ku tsarkake Allah sãfe da maraice, dõmin gõdiya gare Shi, Maɗaukaki."
+   ],
+   "text": "Sai Zakariyya ya fita zuwa ga mutãnensa daga wurin sallarsa, shĩ ne wurin da aka yi masa bushãra da yãron, sai ya yi musu ishãra: Ku tsarkake Allah sãfe da maraice, dõmin gõdiya gare Shi, Maɗaukaki.",
+   "backSentences": [
+    "So Zakariyya went out to his people from his place of prayer, which is the place where he was given the glad tidings of the boy, and he signalled to them: Glorify Allah morning and evening, in thanks to Him, the Exalted."
+   ],
+   "backTranslation": "So Zakariyya went out to his people from his place of prayer, which is the place where he was given the glad tidings of the boy, and he signalled to them: Glorify Allah morning and evening, in thanks to Him, the Exalted.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:13",
+   "ar": "وآتيناه رحمة ومحبة من عندنا وطهارة من الذنوب، وكان خائفًا مطيعًا لله تعالى، مؤديًا فرائضه، مجتنبًا محارمه.",
+   "sentences": [
+    "Kuma Muka ba shi jin ƙai da ƙauna daga wurinMu, da tsarki daga zunubai, kuma ya kasance mai tsõro, mai biyayya ga Allah, Maɗaukaki, yanã aikata farillanSa, yanã nisantar haramtattun abũbuwanSa."
+   ],
+   "text": "Kuma Muka ba shi jin ƙai da ƙauna daga wurinMu, da tsarki daga zunubai, kuma ya kasance mai tsõro, mai biyayya ga Allah, Maɗaukaki, yanã aikata farillanSa, yanã nisantar haramtattun abũbuwanSa.",
+   "backSentences": [
+    "And We gave him tenderness and love from Us, and purity from sins, and he was fearful, obedient to Allah, the Exalted, performing His obligations, avoiding His prohibitions."
+   ],
+   "backTranslation": "And We gave him tenderness and love from Us, and purity from sins, and he was fearful, obedient to Allah, the Exalted, performing His obligations, avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:14",
+   "ar": "وكان بارًّا بوالديه مطيعًا لهما، ولم يكن متكبرًا عن طاعة ربه، ولا عن طاعة والديه، ولا عاصيًا لربه، ولا لوالديه.",
+   "sentences": [
+    "Kuma ya kasance mai biyayya ga iyãyensa, mai ɗã'a gare su, kuma bai kasance mai girman kai game da biyayya ga Ubangijinsa ko ga iyãyensa ba, bã kuma mai sãɓã wa Ubangijinsa ko iyãyensa ba."
+   ],
+   "text": "Kuma ya kasance mai biyayya ga iyãyensa, mai ɗã'a gare su, kuma bai kasance mai girman kai game da biyayya ga Ubangijinsa ko ga iyãyensa ba, bã kuma mai sãɓã wa Ubangijinsa ko iyãyensa ba.",
+   "backSentences": [
+    "And he was dutiful to his parents, obedient to them, and he was not arrogant about obeying his Lord or his parents, nor disobedient to his Lord or his parents."
+   ],
+   "backTranslation": "And he was dutiful to his parents, obedient to them, and he was not arrogant about obeying his Lord or his parents, nor disobedient to his Lord or his parents.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:15",
+   "ar": "وسلام من الله على يحيى وأمان له يوم وُلِد، ويوم يموت، ويوم يُبعث مِن قبره حيًا.",
+   "sentences": [
+    "“Kuma aminci ya tabbata a gare shi a rãnar da aka haife shi da rãnar da yake mutuwa da rãnar da ake tãyar da shi yanã mai rai.” [Sũrar Maryam 19:15, ma'anar Alƙur'ãni ta Gummi] Wato aminci daga Allah ya tabbata ga Yahaya, da kuma kãriya a gare shi; kuma tãyarwar daga kabarinsa ce."
+   ],
+   "text": "“Kuma aminci ya tabbata a gare shi a rãnar da aka haife shi da rãnar da yake mutuwa da rãnar da ake tãyar da shi yanã mai rai.” [Sũrar Maryam 19:15, ma'anar Alƙur'ãni ta Gummi] Wato aminci daga Allah ya tabbata ga Yahaya, da kuma kãriya a gare shi; kuma tãyarwar daga kabarinsa ce.",
+   "backSentences": [
+    "“And peace be upon him the day he was born and the day he dies and the day he is raised alive.” [19:15, in the Sahih International translation] That is, peace from Allah be upon Yahya, and protection for him; and the raising is from his grave."
+   ],
+   "backTranslation": "“And peace be upon him the day he was born and the day he dies and the day he is raised alive.” [19:15, in the Sahih International translation] That is, peace from Allah be upon Yahya, and protection for him; and the raising is from his grave.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:15",
+     "sura": 19,
+     "aya": 15,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma aminci ya tabbata a gare shi a rãnar da aka haife shi da rãnar da yake mutuwa da rãnar da ake tãyar da shi yanã mai rai.",
+     "ar": "وَسَلَامٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:17",
+   "ar": "فجعلت مِن دون أهلها سترًا يسترها عنهم وعن الناس، فأرسلنا إليها الملَك جبريل، فتمثَّل لها في صورة إنسان تام الخَلْق.",
+   "sentences": [
+    "Sai ta sanya shãmaki daga barin mutãnenta, wanda zai rufe ta daga gare su da daga mutãne, sai Muka aika mata mala'ika Jibrĩlu, sai ya bayyana gare ta a siffar mutum cikakken halitta."
+   ],
+   "text": "Sai ta sanya shãmaki daga barin mutãnenta, wanda zai rufe ta daga gare su da daga mutãne, sai Muka aika mata mala'ika Jibrĩlu, sai ya bayyana gare ta a siffar mutum cikakken halitta.",
+   "backSentences": [
+    "So she placed a screen apart from her people, which would cover her from them and from the people, so We sent to her the angel Jibril, and he appeared to her in the form of a human being of perfect creation."
+   ],
+   "backTranslation": "So she placed a screen apart from her people, which would cover her from them and from the people, so We sent to her the angel Jibril, and he appeared to her in the form of a human being of perfect creation.",
+   "glossaryTerms": [
+    "m.jibril"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:18",
+   "ar": "قالت مريم له: إني أستجير بالرحمن منك أن تنالني بسوء إن كنت ممن يتقي الله.",
+   "sentences": [
+    "Maryamu ta ce masa: Lalle nĩ, inã nẽman tsari ga Mai rahama daga gare ka, kada ka sãme ni da cũta, idan ka kasance daga waɗanda suke tsõron Allah."
+   ],
+   "text": "Maryamu ta ce masa: Lalle nĩ, inã nẽman tsari ga Mai rahama daga gare ka, kada ka sãme ni da cũta, idan ka kasance daga waɗanda suke tsõron Allah.",
+   "backSentences": [
+    "Maryam said to him: Indeed I seek refuge with the Most Merciful from you, that you not touch me with harm, if you are among those who fear Allah."
+   ],
+   "backTranslation": "Maryam said to him: Indeed I seek refuge with the Most Merciful from you, that you not touch me with harm, if you are among those who fear Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:19",
+   "ar": "قال لها المَلَك: إنما أنا رسول ربك بعثني إليك؛ لأهب لك غلامًا طاهرًا من الذنوب.",
+   "sentences": [
+    "Mala'ikan ya ce mata: “Abin sani kawai, ni Manzon Ubangijinki ne” [Sũrar Maryam 19:19, ma'anar Alƙur'ãni ta Gummi], Ya aiko ni zuwa gare ki;",
+    "“dõmin in bãyar da wani yãro tsarkakke gare ki” [Sũrar Maryam 19:19, ma'anar Alƙur'ãni ta Gummi] daga zunubai."
+   ],
+   "text": "Mala'ikan ya ce mata: “Abin sani kawai, ni Manzon Ubangijinki ne” [Sũrar Maryam 19:19, ma'anar Alƙur'ãni ta Gummi], Ya aiko ni zuwa gare ki; “dõmin in bãyar da wani yãro tsarkakke gare ki” [Sũrar Maryam 19:19, ma'anar Alƙur'ãni ta Gummi] daga zunubai.",
+   "backSentences": [
+    "The angel said to her: “It is only that I am the Messenger of your Lord” [Maryam 19:19, Gummi's translation of the meanings], He sent me to you;",
+    "“so that I give you a pure boy” [Maryam 19:19, Gummi's translation of the meanings] from sins."
+   ],
+   "backTranslation": "The angel said to her: “It is only that I am the Messenger of your Lord” [Maryam 19:19, Gummi's translation of the meanings], He sent me to you; “so that I give you a pure boy” [Maryam 19:19, Gummi's translation of the meanings] from sins.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:19",
+     "sura": 19,
+     "aya": 19,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Abin sani kawai, ni Manzon Ubangijinki ne",
+     "ar": "إِنَّمَا أَنَا رَسُولُ رَبِّكِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:19",
+     "sura": 19,
+     "aya": 19,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dõmin in bãyar da wani yãro tsarkakke gare ki",
+     "ar": "لِأَهَبَ لَكِ غُلَامًا زَكِيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:20",
+   "ar": "قالت مريم للمَلَك: كيف يكون لي غلام، ولم يمسسني بشر بنكاحٍ حلال، ولم أكُ زانية؟",
+   "sentences": [
+    "Maryamu ta ce wa mala'ika: Yãya “yãro zai kasance a gare ni alhãli kuwa wani mutum bai shãfe ni” [Sũrar Maryam 19:20, ma'anar Alƙur'ãni ta Gummi] ta hanyar aure halal ba, “kuma ban kasance kãruwa” [Sũrar Maryam 19:20, ma'anar Alƙur'ãni ta Gummi], wato mazinãciya ba?"
+   ],
+   "text": "Maryamu ta ce wa mala'ika: Yãya “yãro zai kasance a gare ni alhãli kuwa wani mutum bai shãfe ni” [Sũrar Maryam 19:20, ma'anar Alƙur'ãni ta Gummi] ta hanyar aure halal ba, “kuma ban kasance kãruwa” [Sũrar Maryam 19:20, ma'anar Alƙur'ãni ta Gummi], wato mazinãciya ba?",
+   "backSentences": [
+    "Maryam said to the angel: How “a boy will be to me whereas no man has touched me” [Maryam 19:20, Gummi's translation of the meanings] by lawful marriage, “and I have not been a prostitute” [Maryam 19:20, Gummi's translation of the meanings], that is, an adulteress?"
+   ],
+   "backTranslation": "Maryam said to the angel: How “a boy will be to me whereas no man has touched me” [Maryam 19:20, Gummi's translation of the meanings] by lawful marriage, “and I have not been a prostitute” [Maryam 19:20, Gummi's translation of the meanings], that is, an adulteress?",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:20",
+     "sura": 19,
+     "aya": 20,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "yãro zai kasance a gare ni alhãli kuwa wani mutum bai shãfe ni",
+     "ar": "يَكُونُ لِي غُلَامٌ وَلَمْ يَمْسَسْنِي بَشَرٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:20",
+     "sura": 19,
+     "aya": 20,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma ban kasance kãruwa",
+     "ar": "وَلَمْ أَكُ بَغِيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:22",
+   "ar": "فحملت مريم بالغلام بعد أن نفخ جبريل في جَيْب قميصها، فوصلت النفخة إلى رَحِمِها، فوقع الحمل بسبب ذلك، فتباعدت به إلى مكان بعيد عن الناس.",
+   "sentences": [
+    "Sai Maryamu ta yi cikin yãron bãyan Jibrĩlu ya hura a cikin wuyan rigarta, sai hurãwar ta isa mahaifarta, sai ciki ya auku sabõda haka, sai ta nĩsanta da shi zuwa wani wuri mai nĩsa daga mutãne."
+   ],
+   "text": "Sai Maryamu ta yi cikin yãron bãyan Jibrĩlu ya hura a cikin wuyan rigarta, sai hurãwar ta isa mahaifarta, sai ciki ya auku sabõda haka, sai ta nĩsanta da shi zuwa wani wuri mai nĩsa daga mutãne.",
+   "backSentences": [
+    "So Maryam conceived the boy after Jibril blew into the opening of her garment, and the blowing reached her womb, and the pregnancy occurred because of that, and she withdrew with him to a place far from the people."
+   ],
+   "backTranslation": "So Maryam conceived the boy after Jibril blew into the opening of her garment, and the blowing reached her womb, and the pregnancy occurred because of that, and she withdrew with him to a place far from the people.",
+   "glossaryTerms": [
+    "m.jibril"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:23",
+   "ar": "فألجأها طَلْقُ الحمل إلى جذع النخلة فقالت: يا ليتني متُّ قبل هذا اليوم، وكنت شيئًا لا يُعْرَف، ولا يُذْكَر، ولا يُدْرَى مَن أنا؟",
+   "sentences": [
+    "Sai nãƙudar ciki ta tilasta mata “zuwa ga wani kututturen dabĩniya, ta ce” [Sũrar Maryam 19:23, ma'anar Alƙur'ãni ta Gummi]: “Kaitona, dã dai na mutu a gabãnin wannan” [Sũrar Maryam 19:23, ma'anar Alƙur'ãni ta Gummi] – wato rãnar nan –, “kuma na kasance” [Sũrar Maryam 19:23, ma'anar Alƙur'ãni ta Gummi] wani abu wanda bã a saninsa, bã a ambatonsa, bã kuma a sanin wãne ne ni?"
+   ],
+   "text": "Sai nãƙudar ciki ta tilasta mata “zuwa ga wani kututturen dabĩniya, ta ce” [Sũrar Maryam 19:23, ma'anar Alƙur'ãni ta Gummi]: “Kaitona, dã dai na mutu a gabãnin wannan” [Sũrar Maryam 19:23, ma'anar Alƙur'ãni ta Gummi] – wato rãnar nan –, “kuma na kasance” [Sũrar Maryam 19:23, ma'anar Alƙur'ãni ta Gummi] wani abu wanda bã a saninsa, bã a ambatonsa, bã kuma a sanin wãne ne ni?",
+   "backSentences": [
+    "So the pains of pregnancy compelled her “to a trunk of a palm tree, she said” [Maryam 19:23, Gummi's translation of the meanings]: “Woe is me, if only I had died before this” [Maryam 19:23, Gummi's translation of the meanings] – that is, this day –, “and I was” [Maryam 19:23, Gummi's translation of the meanings] something not known, not mentioned, and not known who I am?"
+   ],
+   "backTranslation": "So the pains of pregnancy compelled her “to a trunk of a palm tree, she said” [Maryam 19:23, Gummi's translation of the meanings]: “Woe is me, if only I had died before this” [Maryam 19:23, Gummi's translation of the meanings] – that is, this day –, “and I was” [Maryam 19:23, Gummi's translation of the meanings] something not known, not mentioned, and not known who I am?",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:23",
+     "sura": 19,
+     "aya": 23,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "zuwa ga wani kututturen dabĩniya, ta ce",
+     "ar": "إِلَىٰ جِذْعِ النَّخْلَةِ قَالَتْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:23",
+     "sura": 19,
+     "aya": 23,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kaitona, dã dai na mutu a gabãnin wannan",
+     "ar": "يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:23",
+     "sura": 19,
+     "aya": 23,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma na kasance",
+     "ar": "وَكُنتُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:25",
+   "ar": "وحَرِّكي جذع النخلة تُسَاقِطْ عليك رطبًا غَضًّا جُنِيَ مِن ساعته.",
+   "sentences": [
+    "Kuma ki girgiza kututturen dabĩnon, zai zuba miki ɗanyen 'ya'yan dabĩno, ruɗabi, wanda aka tsinke a lõkacin."
+   ],
+   "text": "Kuma ki girgiza kututturen dabĩnon, zai zuba miki ɗanyen 'ya'yan dabĩno, ruɗabi, wanda aka tsinke a lõkacin.",
+   "backSentences": [
+    "And shake the trunk of the palm tree, it will drop on you fresh ripe dates, picked just now."
+   ],
+   "backTranslation": "And shake the trunk of the palm tree, it will drop on you fresh ripe dates, picked just now.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:27",
+   "ar": "فأتت مريم قومها تحمل مولودها من المكان البعيد، فلما رأوها كذلك قالوا لها: يا مريم لقد جئت أمرًا عظيمًا مفترى.",
+   "sentences": [
+    "Sai Maryamu ta zo wa mutãnenta tanã ɗauke da jãririnta daga wuri mai nĩsa, to, a lõkacin da suka gan ta haka, suka ce mata: Yã Maryamu, lalle ne, haƙĩƙa, kin zo da wani abu mai girma, na ƙirƙira."
+   ],
+   "text": "Sai Maryamu ta zo wa mutãnenta tanã ɗauke da jãririnta daga wuri mai nĩsa, to, a lõkacin da suka gan ta haka, suka ce mata: Yã Maryamu, lalle ne, haƙĩƙa, kin zo da wani abu mai girma, na ƙirƙira.",
+   "backSentences": [
+    "So Maryam came to her people carrying her newborn from the distant place, and when they saw her like that, they said to her: O Maryam, indeed you have come with a great thing, of fabrication."
+   ],
+   "backTranslation": "So Maryam came to her people carrying her newborn from the distant place, and when they saw her like that, they said to her: O Maryam, indeed you have come with a great thing, of fabrication.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:28",
+   "ar": "يا أخت الرجل الصالح هارون ما كان أبوك رجل سوء يأتي الفواحش، وما كانت أمك امرأة سوء تأتي البِغاء.",
+   "sentences": [
+    "“Yã 'yar'uwar Hãrũna!” [Sũrar Maryam 19:28, ma'anar Alƙur'ãni ta Gummi] – wato Hãrũna mutumin kirki –, “Ubanki bai kasance” [Sũrar Maryam 19:28, ma'anar Alƙur'ãni ta Gummi] mutum mai mugunta mai aikata alfãsha ba, kuma uwarki ba ta kasance mace mai mugunta mai zuwa ga zina ba."
+   ],
+   "text": "“Yã 'yar'uwar Hãrũna!” [Sũrar Maryam 19:28, ma'anar Alƙur'ãni ta Gummi] – wato Hãrũna mutumin kirki –, “Ubanki bai kasance” [Sũrar Maryam 19:28, ma'anar Alƙur'ãni ta Gummi] mutum mai mugunta mai aikata alfãsha ba, kuma uwarki ba ta kasance mace mai mugunta mai zuwa ga zina ba.",
+   "backSentences": [
+    "“O sister of Harun” [Maryam 19:28, Gummi's translation of the meanings] – that is, Harun the righteous man –, “your father has not been” [Maryam 19:28, Gummi's translation of the meanings] a man of evil who commits indecencies, and your mother was not a woman of evil who commits adultery."
+   ],
+   "backTranslation": "“O sister of Harun” [Maryam 19:28, Gummi's translation of the meanings] – that is, Harun the righteous man –, “your father has not been” [Maryam 19:28, Gummi's translation of the meanings] a man of evil who commits indecencies, and your mother was not a woman of evil who commits adultery.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:28",
+     "sura": 19,
+     "aya": 28,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yã 'yar'uwar Hãrũna!",
+     "ar": "يَا أُخْتَ هَارُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:28",
+     "sura": 19,
+     "aya": 28,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ubanki bai kasance",
+     "ar": "مَا كَانَ أَبُوكِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:29",
+   "ar": "فأشارت مريم إلى مولودها عيسى ليسألوه ويكلموه، فقالوا منكرين عليها: كيف نكلم مَن لا يزال في مهده طفلا رضيعًا؟",
+   "sentences": [
+    "Sai Maryamu ta yi ishãra zuwa ga jãririnta Ĩsã dõmin su tambaye shi kuma su yi magana da shi, sai suka ce sunã ƙin yarda da ita: Yãya zã mu yi magana da wanda yake har yanzu a cikin shimfiɗarsa, jãrĩri mai shan nono?"
+   ],
+   "text": "Sai Maryamu ta yi ishãra zuwa ga jãririnta Ĩsã dõmin su tambaye shi kuma su yi magana da shi, sai suka ce sunã ƙin yarda da ita: Yãya zã mu yi magana da wanda yake har yanzu a cikin shimfiɗarsa, jãrĩri mai shan nono?",
+   "backSentences": [
+    "So Maryam pointed to her newborn Isa so that they might ask him and speak to him, and they said, denying her: How shall we speak to one who is still in his cradle, a nursing child?"
+   ],
+   "backTranslation": "So Maryam pointed to her newborn Isa so that they might ask him and speak to him, and they said, denying her: How shall we speak to one who is still in his cradle, a nursing child?",
+   "glossaryTerms": [
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:31",
+   "ar": "وجعلني عظيم الخير والنفع حيثما وُجِدْتُ، وأوصاني بالمحافظة على الصلاة وإيتاء الزكاة ما بقيت حيًا.",
+   "sentences": [
+    "Kuma Ya sanya ni mai yawan alhẽri da amfani a duk inda aka sãme ni, kuma Ya yi mini wasiyya da kiyaye salla da bãyar da zakka tsawon lõkacin da nake da rai."
+   ],
+   "text": "Kuma Ya sanya ni mai yawan alhẽri da amfani a duk inda aka sãme ni, kuma Ya yi mini wasiyya da kiyaye salla da bãyar da zakka tsawon lõkacin da nake da rai.",
+   "backSentences": [
+    "And He made me of great good and benefit wherever I may be found, and He charged me to keep up the prayer and give the zakah as long as I remain alive."
+   ],
+   "backTranslation": "And He made me of great good and benefit wherever I may be found, and He charged me to keep up the prayer and give the zakah as long as I remain alive.",
+   "glossaryTerms": [
+    "m.salah",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:32",
+   "ar": "وجعلني بارًّا بوالدتي، ولم يجعلني متكبرًا ولا شقيًا، عاصيًا لربي.",
+   "sentences": [
+    "Kuma Ya sanya ni mai biyayya ga mahaifiyata, kuma bai sanya ni mai girman kai ba, bã kuma marashin alhẽri mai sãɓãwa ga Ubangijina ba."
+   ],
+   "text": "Kuma Ya sanya ni mai biyayya ga mahaifiyata, kuma bai sanya ni mai girman kai ba, bã kuma marashin alhẽri mai sãɓãwa ga Ubangijina ba.",
+   "backSentences": [
+    "And He made me dutiful to my mother, and He did not make me arrogant, nor wretched, disobedient to my Lord."
+   ],
+   "backTranslation": "And He made me dutiful to my mother, and He did not make me arrogant, nor wretched, disobedient to my Lord.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:33",
+   "ar": "والسلامة والأمان عليَّ من الله يوم وُلِدْتُ، ويوم أموت، ويوم أُبعث حيًا يوم القيامة.",
+   "sentences": [
+    "“\"Kuma aminci ya tabbata a gare ni a rãnar da aka haife ni da rãnar da nake mutũwa da rãnar da ake tãyar da ni inã mai rai.\"” [Sũrar Maryam 19:33, ma'anar Alƙur'ãni ta Gummi] Wato aminci da kãriya daga Allah, kuma tãyarwar ita ce a Ranar Ƙiyãma."
+   ],
+   "text": "“\"Kuma aminci ya tabbata a gare ni a rãnar da aka haife ni da rãnar da nake mutũwa da rãnar da ake tãyar da ni inã mai rai.\"” [Sũrar Maryam 19:33, ma'anar Alƙur'ãni ta Gummi] Wato aminci da kãriya daga Allah, kuma tãyarwar ita ce a Ranar Ƙiyãma.",
+   "backSentences": [
+    "“And peace is on me the day I was born and the day I will die and the day I am raised alive.\"” [19:33, in the Sahih International translation] That is, peace and protection from Allah, and the raising will be on the Day of Resurrection."
+   ],
+   "backTranslation": "“And peace is on me the day I was born and the day I will die and the day I am raised alive.\"” [19:33, in the Sahih International translation] That is, peace and protection from Allah, and the raising will be on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:33",
+     "sura": 19,
+     "aya": 33,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Kuma aminci ya tabbata a gare ni a rãnar da aka haife ni da rãnar da nake mutũwa da rãnar da ake tãyar da ni inã mai rai.\"",
+     "ar": "وَالسَّلَامُ عَلَيَّ يَوْمَ وُلِدتُّ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:34",
+   "ar": "ذلك الذي قصصنا عليك - أيها الرسول - صفتَه وخبرَه هو عيسى ابن مريم، مِن غير شك ولا مرية، بل هو قولُ الحق الذي شك فيه اليهود والنصارى.",
+   "sentences": [
+    "Wancan wanda Muka ƙissanta maka – yã kai Manzo – siffarsa da lãbarinsa, shi ne Ĩsã ɗan Maryamu, bã da shakka ba, bã da kuma ruɗu ba, a'a, shĩ ne maganar gaskiya wadda Yahũdu da Nasãra suka yi shakka a cikinta."
+   ],
+   "text": "Wancan wanda Muka ƙissanta maka – yã kai Manzo – siffarsa da lãbarinsa, shi ne Ĩsã ɗan Maryamu, bã da shakka ba, bã da kuma ruɗu ba, a'a, shĩ ne maganar gaskiya wadda Yahũdu da Nasãra suka yi shakka a cikinta.",
+   "backSentences": [
+    "That which We have narrated to you – O Messenger – of his description and his account, he is Isa son of Maryam, without doubt and without uncertainty, rather it is the word of truth about which the Jews and the Christians doubted."
+   ],
+   "backTranslation": "That which We have narrated to you – O Messenger – of his description and his account, he is Isa son of Maryam, without doubt and without uncertainty, rather it is the word of truth about which the Jews and the Christians doubted.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:39",
+   "ar": "وأنذر - أيها الرسول - الناس يوم الندامة حين يُقضى الأمر، ويُجَاءُ بالموت كأنَّه كبش أملح، فيُذْبَح، ويُفصل بين الخلق، فيصير أهل الإيمان إلى الجنة، وأهل الكفر إلى النار، وهم اليوم في هذه الدنيا في غفلة عمَّا أُنذروا به، فهم لا يصدقون، ولا يعملون العمل الصالح.",
+   "sentences": [
+    "Kuma ka yi gargaɗi – yã kai Manzo – ga mutãne game da Rãnar nadãma, a lõkacin da aka hukunta al'amari, aka kãwo mutuwa kamar ita rãgo ce mai fari da baƙi, sai a yanka ta, a rarrabe tsakãnin halitta, sai mutãnen ĩmãni su koma zuwa Aljanna, mutãnen kãfirci kuma zuwa wuta; alhãli kuwa sũ a yau, a cikin wannan dũniya, sunã cikin shagala daga abin da aka yi musu gargaɗi da shi, sabõda haka bã su gaskatãwa, kuma bã su aikata aiki na ƙwarai."
+   ],
+   "text": "Kuma ka yi gargaɗi – yã kai Manzo – ga mutãne game da Rãnar nadãma, a lõkacin da aka hukunta al'amari, aka kãwo mutuwa kamar ita rãgo ce mai fari da baƙi, sai a yanka ta, a rarrabe tsakãnin halitta, sai mutãnen ĩmãni su koma zuwa Aljanna, mutãnen kãfirci kuma zuwa wuta; alhãli kuwa sũ a yau, a cikin wannan dũniya, sunã cikin shagala daga abin da aka yi musu gargaɗi da shi, sabõda haka bã su gaskatãwa, kuma bã su aikata aiki na ƙwarai.",
+   "backSentences": [
+    "And warn – O Messenger – the people of the Day of Regret, when the matter is decided, and death is brought as though it were a black-and-white ram, and slaughtered, and judgement is made between the creation, so the people of faith go to Paradise and the people of disbelief to the Fire; while today, in this world, they are in heedlessness of what they were warned of, so they do not believe, and they do not do righteous deeds."
+   ],
+   "backTranslation": "And warn – O Messenger – the people of the Day of Regret, when the matter is decided, and death is brought as though it were a black-and-white ram, and slaughtered, and judgement is made between the creation, so the people of faith go to Paradise and the people of disbelief to the Fire; while today, in this world, they are in heedlessness of what they were warned of, so they do not believe, and they do not do righteous deeds.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.iman",
+    "m.jannah",
+    "m.nar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:42",
+   "ar": "إذ قال لأبيه آزر: يا أبت لأي شيء تعبد من الأصنام ما لا يسمع ولا يبصر، ولا يدفع عنك شيئًا من دون الله؟",
+   "sentences": [
+    "A lõkacin da ya ce wa ubansa Ãzara: Yã bãba, sabõda mẽne “kake bauta wa” [Sũrar Maryam 19:42, ma'anar Alƙur'ãni ta Gummi] daga gumãka baicin Allah “abin da bã ya ji, kuma bã ya ga ni” [Sũrar Maryam 19:42, ma'anar Alƙur'ãni ta Gummi], kuma bã zai kãre ka daga kõme ba?"
+   ],
+   "text": "A lõkacin da ya ce wa ubansa Ãzara: Yã bãba, sabõda mẽne “kake bauta wa” [Sũrar Maryam 19:42, ma'anar Alƙur'ãni ta Gummi] daga gumãka baicin Allah “abin da bã ya ji, kuma bã ya ga ni” [Sũrar Maryam 19:42, ma'anar Alƙur'ãni ta Gummi], kuma bã zai kãre ka daga kõme ba?",
+   "backSentences": [
+    "When he said to his father Azar: O my father, why “do you worship” [Maryam 19:42, Gummi's translation of the meanings] of the idols besides Allah “a thing that is not hearing, and is not seeing” [Maryam 19:42, Gummi's translation of the meanings], and will not protect you from anything?"
+   ],
+   "backTranslation": "When he said to his father Azar: O my father, why “do you worship” [Maryam 19:42, Gummi's translation of the meanings] of the idols besides Allah “a thing that is not hearing, and is not seeing” [Maryam 19:42, Gummi's translation of the meanings], and will not protect you from anything?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:42",
+     "sura": 19,
+     "aya": 42,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kake bauta wa",
+     "ar": "تَعْبُدُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:42",
+     "sura": 19,
+     "aya": 42,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "abin da bã ya ji, kuma bã ya ga ni",
+     "ar": "مَا لَا يَسْمَعُ وَلَا يُبْصِرُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:43",
+   "ar": "يا أبت، إن الله أعطاني من العلم ما لم يعطك، فاقبل مني، واتبعني إلى ما أدعوك إليه، أرشدك إلى الطريق السوي الذي لا تضلُّ فيه.",
+   "sentences": [
+    "Yã bãba, lalle Allah Ya ba ni daga ilmi abin da bai ba ka ba, sabõda haka ka karɓa daga gare ni, kuma ka bĩ ni zuwa ga abin da nake kiran ka zuwa gare shi, zan shiryar da kai zuwa ga hanya madaidaiciya wadda bã ka ɓacewa a cikinta."
+   ],
+   "text": "Yã bãba, lalle Allah Ya ba ni daga ilmi abin da bai ba ka ba, sabõda haka ka karɓa daga gare ni, kuma ka bĩ ni zuwa ga abin da nake kiran ka zuwa gare shi, zan shiryar da kai zuwa ga hanya madaidaiciya wadda bã ka ɓacewa a cikinta.",
+   "backSentences": [
+    "O my father, indeed Allah has given me of knowledge what He has not given you, so accept from me, and follow me to what I call you to, I will guide you to the straight path in which you do not go astray."
+   ],
+   "backTranslation": "O my father, indeed Allah has given me of knowledge what He has not given you, so accept from me, and follow me to what I call you to, I will guide you to the straight path in which you do not go astray.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:44",
+   "ar": "يا أبت، لا تطع الشيطان فتعبد هذه الأصنام؛ إن الشيطان كان للرحمن مخالفًا مستكبرًا عن طاعة الله.",
+   "sentences": [
+    "Yã bãba, kada ka bi Shaiɗan har ka bauta wa waɗannan gumãka;",
+    "lalle Shaiɗan ya kasance mai sãɓãwa ga Mai rahama, mai girman kai daga bin Allah."
+   ],
+   "text": "Yã bãba, kada ka bi Shaiɗan har ka bauta wa waɗannan gumãka; lalle Shaiɗan ya kasance mai sãɓãwa ga Mai rahama, mai girman kai daga bin Allah.",
+   "backSentences": [
+    "O my father, do not obey Satan so that you worship these idols;",
+    "indeed Satan has been disobedient to the Most Merciful, arrogant about obeying Allah."
+   ],
+   "backTranslation": "O my father, do not obey Satan so that you worship these idols; indeed Satan has been disobedient to the Most Merciful, arrogant about obeying Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:45",
+   "ar": "يا أبت، إني أخاف أن تموت على كفرك، فيمَسَّك عذاب من الرحمن، فتكون للشيطان قرينًا في النار.",
+   "sentences": [
+    "“Yã bãba! Lalle ne ni inã tsõron” [Sũrar Maryam 19:45, ma'anar Alƙur'ãni ta Gummi] ka mutu a kan kãfircinka, sai “wata azãba daga Mai rahama ta shãfe ka” [Sũrar Maryam 19:45, ma'anar Alƙur'ãni ta Gummi], “har ka zama masõyi ga Shaiɗan” [Sũrar Maryam 19:45, ma'anar Alƙur'ãni ta Gummi] – wato abõki a cikin wuta."
+   ],
+   "text": "“Yã bãba! Lalle ne ni inã tsõron” [Sũrar Maryam 19:45, ma'anar Alƙur'ãni ta Gummi] ka mutu a kan kãfircinka, sai “wata azãba daga Mai rahama ta shãfe ka” [Sũrar Maryam 19:45, ma'anar Alƙur'ãni ta Gummi], “har ka zama masõyi ga Shaiɗan” [Sũrar Maryam 19:45, ma'anar Alƙur'ãni ta Gummi] – wato abõki a cikin wuta.",
+   "backSentences": [
+    "“O father, indeed I fear” [Maryam 19:45, Gummi's translation of the meanings] you die upon your disbelief, and then “a punishment from the Most Merciful will touch you” [Maryam 19:45, Gummi's translation of the meanings], “until you become a friend to Satan” [Maryam 19:45, Gummi's translation of the meanings] – that is, a companion in the Fire."
+   ],
+   "backTranslation": "“O father, indeed I fear” [Maryam 19:45, Gummi's translation of the meanings] you die upon your disbelief, and then “a punishment from the Most Merciful will touch you” [Maryam 19:45, Gummi's translation of the meanings], “until you become a friend to Satan” [Maryam 19:45, Gummi's translation of the meanings] – that is, a companion in the Fire.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.shaytan"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:45",
+     "sura": 19,
+     "aya": 45,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yã bãba! Lalle ne ni inã tsõron",
+     "ar": "يَا أَبَتِ إِنِّي أَخَافُ أَن",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:45",
+     "sura": 19,
+     "aya": 45,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wata azãba daga Mai rahama ta shãfe ka",
+     "ar": "يَمَسَّكَ عَذَابٌ مِّنَ الرَّحْمَٰنِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:45",
+     "sura": 19,
+     "aya": 45,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "har ka zama masõyi ga Shaiɗan",
+     "ar": "فَتَكُونَ لِلشَّيْطَانِ وَلِيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:46",
+   "ar": "قال أبو إبراهيم لابنه: أمعرض أنت عن عبادة آلهتي يا إبراهيم؟ لئن لم تنته عن سَبِّها لأقتلنَّك رميًا بالحجارة، واذهب عني فلا تلقني، ولا تكلمني زمانًا طويلا من الدهر.",
+   "sentences": [
+    "Uban Ibrãhĩm ya ce wa ɗansa: “Ashe, mai gudu ne kai daga” [Sũrar Maryam 19:46, ma'anar Alƙur'ãni ta Gummi] bautar “gumãkãna? Yã” [Sũrar Maryam 19:46, ma'anar Alƙur'ãni ta Gummi] Ibrãhĩm.",
+    "“Lalle ne, idan ba ka hanu ba” [Sũrar Maryam 19:46, ma'anar Alƙur'ãni ta Gummi] – wato daga cin zãrafin gumãkãna –, lalle zan kashe ka da jifa da duwãtsu, kuma ka tafi daga wurĩna, kada ka haɗu da ni, kuma kada ka yi mini magana tsawon zãmani mai tsawo."
+   ],
+   "text": "Uban Ibrãhĩm ya ce wa ɗansa: “Ashe, mai gudu ne kai daga” [Sũrar Maryam 19:46, ma'anar Alƙur'ãni ta Gummi] bautar “gumãkãna? Yã” [Sũrar Maryam 19:46, ma'anar Alƙur'ãni ta Gummi] Ibrãhĩm. “Lalle ne, idan ba ka hanu ba” [Sũrar Maryam 19:46, ma'anar Alƙur'ãni ta Gummi] – wato daga cin zãrafin gumãkãna –, lalle zan kashe ka da jifa da duwãtsu, kuma ka tafi daga wurĩna, kada ka haɗu da ni, kuma kada ka yi mini magana tsawon zãmani mai tsawo.",
+   "backSentences": [
+    "The father of Ibrahim said to his son: “Really, are you one who runs away from” [Maryam 19:46, Gummi's translation of the meanings] the worship of “my gods? O” [Maryam 19:46, Gummi's translation of the meanings] Ibrahim.",
+    "“Indeed, if you do not desist” [Maryam 19:46, Gummi's translation of the meanings] – that is, from reviling my gods –, I will surely kill you by stoning with rocks, and go away from me, do not meet me, and do not speak to me for a long period of time."
+   ],
+   "backTranslation": "The father of Ibrahim said to his son: “Really, are you one who runs away from” [Maryam 19:46, Gummi's translation of the meanings] the worship of “my gods? O” [Maryam 19:46, Gummi's translation of the meanings] Ibrahim. “Indeed, if you do not desist” [Maryam 19:46, Gummi's translation of the meanings] – that is, from reviling my gods –, I will surely kill you by stoning with rocks, and go away from me, do not meet me, and do not speak to me for a long period of time.",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:46",
+     "sura": 19,
+     "aya": 46,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ashe, mai gudu ne kai daga",
+     "ar": "أَرَاغِبٌ أَنتَ عَنْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:46",
+     "sura": 19,
+     "aya": 46,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "gumãkãna? Yã",
+     "ar": "آلِهَتِي يَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:46",
+     "sura": 19,
+     "aya": 46,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle ne, idan ba ka hanu ba",
+     "ar": "لَئِن لَّمْ تَنتَهِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:48",
+   "ar": "وأفارقكم وآلهتكم التي تعبدونها من دون الله، وأدعو ربي مخلصًا، عسى أن لا أشقى بدعاء ربي، فلا يعطيني ما أسأله.",
+   "sentences": [
+    "Kuma inã rabuwa da ku da gumãkanku waɗanda kuke bautãwa, “baicin Allah kuma inã kiran Ubangijina” [Sũrar Maryam 19:48, ma'anar Alƙur'ãni ta Gummi] – tãre da tsarkake niyya –, “tsammãnin kada in zama marashin arziki game da kiran Ubangijina” [Sũrar Maryam 19:48, ma'anar Alƙur'ãni ta Gummi], wato kada Ya hana ni abin da nake rõƙonSa."
+   ],
+   "text": "Kuma inã rabuwa da ku da gumãkanku waɗanda kuke bautãwa, “baicin Allah kuma inã kiran Ubangijina” [Sũrar Maryam 19:48, ma'anar Alƙur'ãni ta Gummi] – tãre da tsarkake niyya –, “tsammãnin kada in zama marashin arziki game da kiran Ubangijina” [Sũrar Maryam 19:48, ma'anar Alƙur'ãni ta Gummi], wato kada Ya hana ni abin da nake rõƙonSa.",
+   "backSentences": [
+    "And I part from you and your gods that you worship, “besides Allah, and I call upon my Lord” [Maryam 19:48, Gummi's translation of the meanings] – with sincerity –, “perhaps I will not be unfortunate regarding my call upon my Lord” [Maryam 19:48, Gummi's translation of the meanings], that is, that He not withhold from me what I ask of Him."
+   ],
+   "backTranslation": "And I part from you and your gods that you worship, “besides Allah, and I call upon my Lord” [Maryam 19:48, Gummi's translation of the meanings] – with sincerity –, “perhaps I will not be unfortunate regarding my call upon my Lord” [Maryam 19:48, Gummi's translation of the meanings], that is, that He not withhold from me what I ask of Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:48",
+     "sura": 19,
+     "aya": 48,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "baicin Allah kuma inã kiran Ubangijina",
+     "ar": "مِن دُونِ اللَّهِ وَأَدْعُو رَبِّي",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:48",
+     "sura": 19,
+     "aya": 48,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tsammãnin kada in zama marashin arziki game da kiran Ubangijina",
+     "ar": "عَسَىٰ أَلَّا أَكُونَ بِدُعَاءِ رَبِّي شَقِيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:49",
+   "ar": "فلما فارقهم وآلهتهم التي يعبدونها من دون الله رزقناه من الولد: إسحاق، ويعقوب بن إسحاق، وجعلناهما نبيَّين.",
+   "sentences": [
+    "To, a lõkacin da ya rabu da su da gumãkansu waɗanda suke bautãwa baicin Allah, Muka azurta shi da ɗiya: Is'hãƙa da Ya'aƙuba ɗan Is'hãƙa, kuma Muka mayar da su biyun Annabãwa."
+   ],
+   "text": "To, a lõkacin da ya rabu da su da gumãkansu waɗanda suke bautãwa baicin Allah, Muka azurta shi da ɗiya: Is'hãƙa da Ya'aƙuba ɗan Is'hãƙa, kuma Muka mayar da su biyun Annabãwa.",
+   "backSentences": [
+    "So when he parted from them and their gods which they worshipped besides Allah, We provided him with children: Ishaq and Yaqub son of Ishaq, and We made the two of them prophets."
+   ],
+   "backTranslation": "So when he parted from them and their gods which they worshipped besides Allah, We provided him with children: Ishaq and Yaqub son of Ishaq, and We made the two of them prophets.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:51",
+   "ar": "واذكر - أيها الرسول - في القرآن قصة موسى - عليه السلام - إنه كان مصطفى مختارًا، وكان رسولا نبيًا مِن أولي العزم من الرسل.",
+   "sentences": [
+    "Kuma ka ambaci – yã kai Manzo – a cikin Alƙur'ãni ƙissar Mũsã – amincin Allah ya tabbata a gare shi –, lalle shi, yã kasance zãɓaɓɓe, wanda aka zãɓa, kuma yã kasance Manzo, Annabi, daga mãsu ƙarfin niyya daga Manzanni."
+   ],
+   "text": "Kuma ka ambaci – yã kai Manzo – a cikin Alƙur'ãni ƙissar Mũsã – amincin Allah ya tabbata a gare shi –, lalle shi, yã kasance zãɓaɓɓe, wanda aka zãɓa, kuma yã kasance Manzo, Annabi, daga mãsu ƙarfin niyya daga Manzanni.",
+   "backSentences": [
+    "And mention – O Messenger – in the Quran the story of Musa – peace be upon him –, indeed he was chosen, selected, and he was a messenger, a prophet, of those of firm resolve among the messengers."
+   ],
+   "backTranslation": "And mention – O Messenger – in the Quran the story of Musa – peace be upon him –, indeed he was chosen, selected, and he was a messenger, a prophet, of those of firm resolve among the messengers.",
+   "glossaryTerms": [
+    "m.as",
+    "m.musa",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:52",
+   "ar": "ونادينا موسى من ناحية جبل طور \"سيناء\" اليمنى من موسى، وقرَّبناه فشرَّفناه بمناجاتنا له. وفي هذا إثبات صفة الكلام لله - تعالى - كما يليق بجلاله وكماله.",
+   "sentences": [
+    "Muka kira Mũsã daga ɓãngaren dũtsen Ɗũr, \"Sĩnã'a\", na dãma daga gare shi, kuma Muka kusantar da shi, sai Muka girmama shi da yin magana da shi.",
+    "Kuma a cikin wannan akwai tabbatar da siffar magana ga Allah – Maɗaukaki – kamar yadda ya dace da girmanSa da cikarSa."
+   ],
+   "text": "Muka kira Mũsã daga ɓãngaren dũtsen Ɗũr, \"Sĩnã'a\", na dãma daga gare shi, kuma Muka kusantar da shi, sai Muka girmama shi da yin magana da shi. Kuma a cikin wannan akwai tabbatar da siffar magana ga Allah – Maɗaukaki – kamar yadda ya dace da girmanSa da cikarSa.",
+   "backSentences": [
+    "We called Musa from the right side of the mountain of Tur, \"Sinai\", on his right, and We brought him near, and honoured him by speaking to him.",
+    "And in this there is the affirmation of the attribute of speech for Allah – the Exalted – as befits His majesty and His perfection."
+   ],
+   "backTranslation": "We called Musa from the right side of the mountain of Tur, \"Sinai\", on his right, and We brought him near, and honoured him by speaking to him. And in this there is the affirmation of the attribute of speech for Allah – the Exalted – as befits His majesty and His perfection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:53",
+   "ar": "ووهبنا لموسى من رحمتنا أخاه هارون نبيًا يؤيده ويؤازره.",
+   "sentences": [
+    "“Kuma Muka yi masa kyauta daga Rahamar Mu da ɗan'uwan sa Hãrũna, ya zama Annabi.” [Sũrar Maryam 19:53, ma'anar Alƙur'ãni ta Gummi] – wato wa Mũsã –, yanã ƙarfafa shi, yanã taimakonsa."
+   ],
+   "text": "“Kuma Muka yi masa kyauta daga Rahamar Mu da ɗan'uwan sa Hãrũna, ya zama Annabi.” [Sũrar Maryam 19:53, ma'anar Alƙur'ãni ta Gummi] – wato wa Mũsã –, yanã ƙarfafa shi, yanã taimakonsa.",
+   "backSentences": [
+    "“And We gave him out of Our mercy his brother Aaron as a prophet.” [19:53, in the Sahih International translation] – that is, to Musa –, strengthening him, supporting him."
+   ],
+   "backTranslation": "“And We gave him out of Our mercy his brother Aaron as a prophet.” [19:53, in the Sahih International translation] – that is, to Musa –, strengthening him, supporting him.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:53",
+     "sura": 19,
+     "aya": 53,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma Muka yi masa kyauta daga Rahamar Mu da ɗan'uwan sa Hãrũna, ya zama Annabi.",
+     "ar": "وَوَهَبْنَا لَهُ مِن رَّحْمَتِنَا أَخَاهُ هَارُونَ نَبِيًّا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:54",
+   "ar": "واذكر - أيها الرسول - في هذا القرآن خبر إسماعيل عليه السلام، إنه كان صادقًا في وعده فلم يَعِد شيئًا إلا وفَّى به، وكان رسولا نبيًا.",
+   "sentences": [
+    "Kuma ka ambaci – yã kai Manzo – a cikin wannan Alƙur'ãni lãbarin Ismã'ila – amincin Allah ya tabbata a gare shi –, lalle shi, yã kasance mai gaskiya a cikin alkawarinsa, bai yi alkawarin kõme ba fãce ya cika shi, kuma yã kasance Manzo, Annabi."
+   ],
+   "text": "Kuma ka ambaci – yã kai Manzo – a cikin wannan Alƙur'ãni lãbarin Ismã'ila – amincin Allah ya tabbata a gare shi –, lalle shi, yã kasance mai gaskiya a cikin alkawarinsa, bai yi alkawarin kõme ba fãce ya cika shi, kuma yã kasance Manzo, Annabi.",
+   "backSentences": [
+    "And mention – O Messenger – in this Quran the account of Ismail – peace be upon him –, indeed he was truthful in his promise, he promised nothing except that he fulfilled it, and he was a messenger, a prophet."
+   ],
+   "backTranslation": "And mention – O Messenger – in this Quran the account of Ismail – peace be upon him –, indeed he was truthful in his promise, he promised nothing except that he fulfilled it, and he was a messenger, a prophet.",
+   "glossaryTerms": [
+    "m.as",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:56",
+   "ar": "واذكر - أيها الرسول - في هذا القرآن خبر إدريس عليه السلام، إنه كان عظيم الصدق في قوله وعمله، نبيًا يوحى إليه.",
+   "sentences": [
+    "Kuma ka ambaci – yã kai Manzo – a cikin wannan Alƙur'ãni lãbarin Idrĩsa – amincin Allah ya tabbata a gare shi –, lalle shi, yã kasance mai yawan gaskiya a cikin maganarsa da aikinsa, Annabi wanda ake yi masa wahayi."
+   ],
+   "text": "Kuma ka ambaci – yã kai Manzo – a cikin wannan Alƙur'ãni lãbarin Idrĩsa – amincin Allah ya tabbata a gare shi –, lalle shi, yã kasance mai yawan gaskiya a cikin maganarsa da aikinsa, Annabi wanda ake yi masa wahayi.",
+   "backSentences": [
+    "And mention – O Messenger – in this Quran the account of Idris – peace be upon him –, indeed he was very truthful in his speech and his deeds, a prophet to whom revelation was given."
+   ],
+   "backTranslation": "And mention – O Messenger – in this Quran the account of Idris – peace be upon him –, indeed he was very truthful in his speech and his deeds, a prophet to whom revelation was given.",
+   "glossaryTerms": [
+    "m.as",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:57",
+   "ar": "ورفَعْنا ذِكْره في العالمين، ومنزلته بين المقربين، فكان عالي الذكر، عالي المنزلة.",
+   "sentences": [
+    "Kuma Muka ɗaukaka ambatonsa a cikin talikai, da matsayinsa a tsakãnin waɗanda aka kusantar, sai ya kasance maɗaukakin ambato, maɗaukakin matsayi."
+   ],
+   "text": "Kuma Muka ɗaukaka ambatonsa a cikin talikai, da matsayinsa a tsakãnin waɗanda aka kusantar, sai ya kasance maɗaukakin ambato, maɗaukakin matsayi.",
+   "backSentences": [
+    "And We raised his mention among the worlds, and his rank among those brought near, so he was of exalted mention, of exalted rank."
+   ],
+   "backTranslation": "And We raised his mention among the worlds, and his rank among those brought near, so he was of exalted mention, of exalted rank.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:58",
+   "ar": "هؤلاء الذين قصصتُ عليك خبرهم أيها الرسول، هم الذين أنعم الله عليهم بفضله وتوفيقه، فجعلهم أنبياء من ذرية آدم، ومِن ذرية مَن حملنا مع نوح في السفينة، ومن ذرية إبراهيم، ومن ذرية يعقوب، وممَّن هدينا للإيمان واصطفينا للرسالة والنبُوَّة، إذا تتلى عليهم آيات الرحمن المتضمنة لتوحيده وحججه خرُّوا ساجدين لله خضوعًا، واستكانة، وبكَوْا من خشيته سبحانه وتعالى.",
+   "sentences": [
+    "Waɗannan waɗanda Na ƙissanta maka lãbarinsu – yã kai Manzo –, sũ ne waɗanda Allah Ya yi wa ni'ima da falalarSa da taimakonSa, sai Ya mayar da su Annabãwa “daga zurriyar Ãdamu, kuma daga waɗanda muka ɗauka tãre da Nũhu, kuma daga zurriyar Ibrãhĩm” [Sũrar Maryam 19:58, ma'anar Alƙur'ãni ta Gummi] – wato daga zurriyar waɗanda Muka ɗauka a cikin jirgin ruwa –, kuma daga zurriyar Ya'aƙũba, kuma daga waɗanda Muka shiryar da su zuwa ga ĩmãni, Muka zãɓe su ga saƙo da annabci, “Idan anã karãtun ãyõyin Mai rahama a kansu” [Sũrar Maryam 19:58, ma'anar Alƙur'ãni ta Gummi] – waɗanda suka ƙunshi tauhidinSa da hujjõjinSa –, “sai su fãɗi sunã mãsu sujada” [Sũrar Maryam 19:58, ma'anar Alƙur'ãni ta Gummi] ga Allah, sunã ƙasƙantar da kai, da sanyin jiki, kuma su yi kũka sabõda tsõronSa – Mai tsarki, Maɗaukaki."
+   ],
+   "text": "Waɗannan waɗanda Na ƙissanta maka lãbarinsu – yã kai Manzo –, sũ ne waɗanda Allah Ya yi wa ni'ima da falalarSa da taimakonSa, sai Ya mayar da su Annabãwa “daga zurriyar Ãdamu, kuma daga waɗanda muka ɗauka tãre da Nũhu, kuma daga zurriyar Ibrãhĩm” [Sũrar Maryam 19:58, ma'anar Alƙur'ãni ta Gummi] – wato daga zurriyar waɗanda Muka ɗauka a cikin jirgin ruwa –, kuma daga zurriyar Ya'aƙũba, kuma daga waɗanda Muka shiryar da su zuwa ga ĩmãni, Muka zãɓe su ga saƙo da annabci, “Idan anã karãtun ãyõyin Mai rahama a kansu” [Sũrar Maryam 19:58, ma'anar Alƙur'ãni ta Gummi] – waɗanda suka ƙunshi tauhidinSa da hujjõjinSa –, “sai su fãɗi sunã mãsu sujada” [Sũrar Maryam 19:58, ma'anar Alƙur'ãni ta Gummi] ga Allah, sunã ƙasƙantar da kai, da sanyin jiki, kuma su yi kũka sabõda tsõronSa – Mai tsarki, Maɗaukaki.",
+   "backSentences": [
+    "These whose account I have narrated to you – O Messenger –, they are those upon whom Allah bestowed favour by His grace and His granting of success, so He made them prophets “from the descendants of Adam, and from those whom we carried with Nuh, and from the descendants of Ibrahim” [Maryam 19:58, Gummi's translation of the meanings] – that is, from the descendants of those whom We carried in the ship –, and from the descendants of Yaqub, and from those whom We guided to faith, We chose them for the message and prophethood, “When the verses of the Most Merciful are recited to them” [Maryam 19:58, Gummi's translation of the meanings] – which contain His oneness and His proofs –, “they fall down, being ones who prostrate” [Maryam 19:58, Gummi's translation of the meanings] to Allah, humbling themselves, submissive, and they weep out of fear of Him – the Glorified, the Exalted."
+   ],
+   "backTranslation": "These whose account I have narrated to you – O Messenger –, they are those upon whom Allah bestowed favour by His grace and His granting of success, so He made them prophets “from the descendants of Adam, and from those whom we carried with Nuh, and from the descendants of Ibrahim” [Maryam 19:58, Gummi's translation of the meanings] – that is, from the descendants of those whom We carried in the ship –, and from the descendants of Yaqub, and from those whom We guided to faith, We chose them for the message and prophethood, “When the verses of the Most Merciful are recited to them” [Maryam 19:58, Gummi's translation of the meanings] – which contain His oneness and His proofs –, “they fall down, being ones who prostrate” [Maryam 19:58, Gummi's translation of the meanings] to Allah, humbling themselves, submissive, and they weep out of fear of Him – the Glorified, the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.iman",
+    "m.rasul",
+    "m.subhanahu"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:58",
+     "sura": 19,
+     "aya": 58,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "daga zurriyar Ãdamu, kuma daga waɗanda muka ɗauka tãre da Nũhu, kuma daga zurriyar Ibrãhĩm",
+     "ar": "مِن ذُرِّيَّةِ آدَمَ وَمِمَّنْ حَمَلْنَا مَعَ نُوحٍ وَمِن ذُرِّيَّةِ إِبْرَاهِيمَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:58",
+     "sura": 19,
+     "aya": 58,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Idan anã karãtun ãyõyin Mai rahama a kansu",
+     "ar": "إِذَا تُتْلَىٰ عَلَيْهِمْ آيَاتُ الرَّحْمَٰنِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:58",
+     "sura": 19,
+     "aya": 58,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sai su fãɗi sunã mãsu sujada",
+     "ar": "خَرُّوا سُجَّدًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:60",
+   "ar": "لكن مَن تاب منهم مِن ذنبه وآمن بربه وعمل صالحًا تصديقًا لتوبته، فأولئك يقبل الله توبتهم، ويدخلون الجنة مع المؤمنين ولا يُنقَصون شيئًا من أعمالهم الصالحة.",
+   "sentences": [
+    "Amma wanda ya tũba daga cikinsu daga zunubinsa, kuma ya yi ĩmãni da Ubangijinsa, kuma ya aikata aiki na ƙwarai dõmin gaskata tũbarsa, to, waɗannan Allah Yanã karɓar tũbarsu, kuma sunã shiga Aljanna tãre da mũminai, kuma bã a rage musu kõme daga ayyukansu na ƙwarai."
+   ],
+   "text": "Amma wanda ya tũba daga cikinsu daga zunubinsa, kuma ya yi ĩmãni da Ubangijinsa, kuma ya aikata aiki na ƙwarai dõmin gaskata tũbarsa, to, waɗannan Allah Yanã karɓar tũbarsu, kuma sunã shiga Aljanna tãre da mũminai, kuma bã a rage musu kõme daga ayyukansu na ƙwarai.",
+   "backSentences": [
+    "But whoever of them repented from his sin, and believed in his Lord, and did righteous work to confirm his repentance, then those, Allah accepts their repentance, and they enter Paradise with the believers, and nothing of their righteous deeds is reduced for them."
+   ],
+   "backTranslation": "But whoever of them repented from his sin, and believed in his Lord, and did righteous work to confirm his repentance, then those, Allah accepts their repentance, and they enter Paradise with the believers, and nothing of their righteous deeds is reduced for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:61",
+   "ar": "جنات خلد وإقامة دائمة، وهي التي وعد الرحمن بها عباده بالغيب فآمَنوا بها ولم يروها، إن وعد الله لعباده بهذه الجنة آتٍ لا محالة.",
+   "sentences": [
+    "Gidãjen Aljanna na dawwama da zama na har abada, kuma ita ce wadda Mai rahama Ya yi wa bãyinSa alkawarinta a fake, sai suka yi ĩmãni da ita ba tare da sun gan ta ba; lalle alkawarin Allah ga bãyinSa game da wannan Aljanna mai zuwa ne, bãbu makawa."
+   ],
+   "text": "Gidãjen Aljanna na dawwama da zama na har abada, kuma ita ce wadda Mai rahama Ya yi wa bãyinSa alkawarinta a fake, sai suka yi ĩmãni da ita ba tare da sun gan ta ba; lalle alkawarin Allah ga bãyinSa game da wannan Aljanna mai zuwa ne, bãbu makawa.",
+   "backSentences": [
+    "Gardens of eternity and permanent residence, and it is that which the Most Merciful promised His servants in the unseen, so they believed in it without having seen it; indeed Allah's promise to His servants about this Paradise is coming, without fail."
+   ],
+   "backTranslation": "Gardens of eternity and permanent residence, and it is that which the Most Merciful promised His servants in the unseen, so they believed in it without having seen it; indeed Allah's promise to His servants about this Paradise is coming, without fail.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:62",
+   "ar": "لا يسمع أهل الجنة فيها كلامًا باطلا لكن يسمعون سلاما تحية لهم، ولهم رزقهم فيها من الطعام والشراب دائمًا، كلما شاؤوا بكرة وعشيًا.",
+   "sentences": [
+    "Mutãnen Aljanna bã su jin maganar ƙarya a cikinta, sai dai sunã jin sallama, gaisuwa a gare su, kuma sunã da arzikinsu a cikinta, na abinci da abin sha, kullum, a duk lõkacin da suka so, sãfe da maraice."
+   ],
+   "text": "Mutãnen Aljanna bã su jin maganar ƙarya a cikinta, sai dai sunã jin sallama, gaisuwa a gare su, kuma sunã da arzikinsu a cikinta, na abinci da abin sha, kullum, a duk lõkacin da suka so, sãfe da maraice.",
+   "backSentences": [
+    "The people of Paradise do not hear false speech in it, but they hear peace, a greeting for them, and they have their provision in it, of food and drink always, whenever they wish, morning and evening."
+   ],
+   "backTranslation": "The people of Paradise do not hear false speech in it, but they hear peace, a greeting for them, and they have their provision in it, of food and drink always, whenever they wish, morning and evening.",
+   "glossaryTerms": [
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:63",
+   "ar": "تلك الجنة الموصوفة بتلك الصفات، هي التي نورثها ونعطيها عبادنا المتقين لنا، بامتثال أوامرنا واجتناب نواهينا.",
+   "sentences": [
+    "Wannan Aljanna wadda aka siffanta da waɗannan siffõfi, ita ce wadda Muke gãdar da ita kuma Muke bai wa bãyinMu mãsu taƙawa gare Mu, da bin umarninMu da nisantar haninMu."
+   ],
+   "text": "Wannan Aljanna wadda aka siffanta da waɗannan siffõfi, ita ce wadda Muke gãdar da ita kuma Muke bai wa bãyinMu mãsu taƙawa gare Mu, da bin umarninMu da nisantar haninMu.",
+   "backSentences": [
+    "That Paradise described with those attributes is the one which We give as inheritance and give to Our servants who fear Us, by complying with Our commands and avoiding Our prohibitions."
+   ],
+   "backTranslation": "That Paradise described with those attributes is the one which We give as inheritance and give to Our servants who fear Us, by complying with Our commands and avoiding Our prohibitions.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:65",
+   "ar": "فهو الله رب السموات والأرض وما بينهما، ومالك ذلك كله وخالقه ومدبره، فاعبده وحده - أيها النبي - واصبر على طاعته أنت ومَن تبعك، ليس كمثله شيء في ذاته وأسمائه وصفاته وأفعاله.",
+   "sentences": [
+    "Shĩ ne Allah, Ubangijin sammai da ƙasa da abin da ke tsakãninsu, kuma Mai mallakar wannan duka, kuma Mai halitta shi, Mai tsara shi, sai ka bauta Masa Shi kaɗai – yã kai Annabi – kuma ka yi haƙuri a kan yi Masa biyayya, kai da wanda ya bĩ ka; bãbu kõme kamar Shi a cikin zãtinSa, da sũnãyenSa, da siffõfinSa, da ayyukanSa."
+   ],
+   "text": "Shĩ ne Allah, Ubangijin sammai da ƙasa da abin da ke tsakãninsu, kuma Mai mallakar wannan duka, kuma Mai halitta shi, Mai tsara shi, sai ka bauta Masa Shi kaɗai – yã kai Annabi – kuma ka yi haƙuri a kan yi Masa biyayya, kai da wanda ya bĩ ka; bãbu kõme kamar Shi a cikin zãtinSa, da sũnãyenSa, da siffõfinSa, da ayyukanSa.",
+   "backSentences": [
+    "He is Allah, Lord of the heavens and the earth and what is between them, and the Owner of all that, its Creator, its Planner, so worship Him alone – O Prophet – and be patient in obeying Him, you and whoever follows you; there is nothing like Him in His essence, His names, His attributes and His acts."
+   ],
+   "backTranslation": "He is Allah, Lord of the heavens and the earth and what is between them, and the Owner of all that, its Creator, its Planner, so worship Him alone – O Prophet – and be patient in obeying Him, you and whoever follows you; there is nothing like Him in His essence, His names, His attributes and His acts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:66",
+   "ar": "ويقول الإنسان الكافر منكرًا للبعث بعد الموت: أإذا ما مِتُّ وفَنِيتُ لسوف أُخرَج من قبري حيًا؟!",
+   "sentences": [
+    "Kuma mutum kãfiri yanã cẽwa, yanã musun tãyarwa bãyan mutuwa: “Shin idan na mutu lalle ne haƙĩ ƙa da sannu zã a fitar da ni inã mai rai” [Sũrar Maryam 19:66, ma'anar Alƙur'ãni ta Gummi] – wato bãyan na ɓãce, a fitar da ni daga kabarina –?"
+   ],
+   "text": "Kuma mutum kãfiri yanã cẽwa, yanã musun tãyarwa bãyan mutuwa: “Shin idan na mutu lalle ne haƙĩ ƙa da sannu zã a fitar da ni inã mai rai” [Sũrar Maryam 19:66, ma'anar Alƙur'ãni ta Gummi] – wato bãyan na ɓãce, a fitar da ni daga kabarina –?",
+   "backSentences": [
+    "And the disbelieving person says, denying the resurrection after death: “Really, if I die, surely indeed, soon I will be brought out alive” [Maryam 19:66, Gummi's translation of the meanings] – that is, after I have perished, that I be brought out of my grave –?"
+   ],
+   "backTranslation": "And the disbelieving person says, denying the resurrection after death: “Really, if I die, surely indeed, soon I will be brought out alive” [Maryam 19:66, Gummi's translation of the meanings] – that is, after I have perished, that I be brought out of my grave –?",
+   "glossaryTerms": [
+    "m.bath"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:66",
+     "sura": 19,
+     "aya": 66,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Shin idan na mutu lalle ne haƙĩ ƙa da sannu zã a fitar da ni inã mai rai",
+     "ar": "أَإِذَا مَا مِتُّ لَسَوْفَ أُخْرَجُ حَيًّا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:67",
+   "ar": "كيف نسي هذا الإنسان الكافر نفسه؟ أولا يَذْكُر أنا خلقناه أول مرة، ولم يكُ شيئًا موجودًا؟",
+   "sentences": [
+    "Yãya wannan mutum kãfiri ya manta kansa?",
+    "Shin bã ya tunãwa cẽwa Mũ Mun halitta shi a karo na farko, alhãli bai kasance kõme wanda yake akwai ba?"
+   ],
+   "text": "Yãya wannan mutum kãfiri ya manta kansa? Shin bã ya tunãwa cẽwa Mũ Mun halitta shi a karo na farko, alhãli bai kasance kõme wanda yake akwai ba?",
+   "backSentences": [
+    "How did this disbelieving person forget himself?",
+    "Does he not remember that We created him the first time, when he was nothing existing?"
+   ],
+   "backTranslation": "How did this disbelieving person forget himself? Does he not remember that We created him the first time, when he was nothing existing?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:68",
+   "ar": "فوربك - أيها الرسول - لنجمعن هؤلاء المنكرين للبعث يوم القيامة مع الشياطين، ثم لنأتين بهم أجمعين حول جهنم باركين على رُكَبهم؛ لشدة ما هم فيه من الهول، لا يقدرون على القيام.",
+   "sentences": [
+    "To, Munã rantsuwa da Ubangijinka – yã kai Manzo – lalle zã Mu tãra waɗannan mãsu musun tãyarwa a Ranar Ƙiyãma tãre da Shaiɗanu, sa'an nan lalle zã Mu zo da su dukansu a kewayen Jahannama, sunã gurfãne a kan gwiwõwinsu;",
+    "sabõda tsananin tsõron da suke ciki, bã su iya tsayuwa."
+   ],
+   "text": "To, Munã rantsuwa da Ubangijinka – yã kai Manzo – lalle zã Mu tãra waɗannan mãsu musun tãyarwa a Ranar Ƙiyãma tãre da Shaiɗanu, sa'an nan lalle zã Mu zo da su dukansu a kewayen Jahannama, sunã gurfãne a kan gwiwõwinsu; sabõda tsananin tsõron da suke ciki, bã su iya tsayuwa.",
+   "backSentences": [
+    "So, We swear by your Lord – O Messenger – We will surely gather these who deny the resurrection on the Day of Resurrection together with the devils, then We will surely bring them all around Jahannam, kneeling on their knees;",
+    "because of the severity of the terror they are in, they are not able to stand."
+   ],
+   "backTranslation": "So, We swear by your Lord – O Messenger – We will surely gather these who deny the resurrection on the Day of Resurrection together with the devils, then We will surely bring them all around Jahannam, kneeling on their knees; because of the severity of the terror they are in, they are not able to stand.",
+   "glossaryTerms": [
+    "m.bath",
+    "m.jahannam",
+    "m.qiyamah",
+    "m.rasul",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:69",
+   "ar": "ثم لنأخذنَّ مِن كل طائفة أشدَّهم تمردًا وعصيانًا لله، فنبدأ بعذابهم.",
+   "sentences": [
+    "Sa'an nan lalle zã Mu ɗauki daga kõwace ƙungiya mafi tsananinsu a tawaye da sãɓã wa Allah, sai Mu fãra da azãbarsu."
+   ],
+   "text": "Sa'an nan lalle zã Mu ɗauki daga kõwace ƙungiya mafi tsananinsu a tawaye da sãɓã wa Allah, sai Mu fãra da azãbarsu.",
+   "backSentences": [
+    "Then We will surely take from every group the most severe of them in rebellion and disobedience to Allah, and We will begin with their punishment."
+   ],
+   "backTranslation": "Then We will surely take from every group the most severe of them in rebellion and disobedience to Allah, and We will begin with their punishment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:70",
+   "ar": "ثم لنحن أعلم بالذين هم أَوْلى بدخول النار ومقاساة حرها.",
+   "sentences": [
+    "“Sa'an nan kuma lalle Mũ ne Mafi sani ga waɗan da suke sũ ne mafiya cancantar” [Sũrar Maryam 19:70, ma'anar Alƙur'ãni ta Gummi] shiga wuta da jin zafinta."
+   ],
+   "text": "“Sa'an nan kuma lalle Mũ ne Mafi sani ga waɗan da suke sũ ne mafiya cancantar” [Sũrar Maryam 19:70, ma'anar Alƙur'ãni ta Gummi] shiga wuta da jin zafinta.",
+   "backSentences": [
+    "“Then indeed We are the Most Knowing of those who are the most deserving of” [Maryam 19:70, Gummi's translation of the meanings] entering the Fire and suffering its heat."
+   ],
+   "backTranslation": "“Then indeed We are the Most Knowing of those who are the most deserving of” [Maryam 19:70, Gummi's translation of the meanings] entering the Fire and suffering its heat.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:70",
+     "sura": 19,
+     "aya": 70,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sa'an nan kuma lalle Mũ ne Mafi sani ga waɗan da suke sũ ne mafiya cancantar",
+     "ar": "ثُمَّ لَنَحْنُ أَعْلَمُ بِالَّذِينَ هُمْ أَوْلَىٰ",
+     "span": true,
+     "edge": "بها"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:72",
+   "ar": "ثم ننجي الذين اتقوا ربهم بطاعته والبعد عن معصيته، ونترك الظالمين لأنفسهم بالكفر بالله في النار باركين على رُكَبهم.",
+   "sentences": [
+    "Sa'an nan Mu tsĩrar da waɗanda suka yi taƙawa ga Ubangijinsu ta hanyar yi Masa biyayya da nisantar sãɓa Masa, kuma Mu bar azzãlumai, waɗanda suka zãlunci kansu da kãfirci ga Allah, a cikin wuta, sunã gurfãne a kan gwiwõwinsu."
+   ],
+   "text": "Sa'an nan Mu tsĩrar da waɗanda suka yi taƙawa ga Ubangijinsu ta hanyar yi Masa biyayya da nisantar sãɓa Masa, kuma Mu bar azzãlumai, waɗanda suka zãlunci kansu da kãfirci ga Allah, a cikin wuta, sunã gurfãne a kan gwiwõwinsu.",
+   "backSentences": [
+    "Then We rescue those who feared their Lord by obeying Him and keeping away from disobeying Him, and We leave the wrongdoers, who wronged themselves by disbelieving in Allah, in the Fire, kneeling on their knees."
+   ],
+   "backTranslation": "Then We rescue those who feared their Lord by obeying Him and keeping away from disobeying Him, and We leave the wrongdoers, who wronged themselves by disbelieving in Allah, in the Fire, kneeling on their knees.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:73",
+   "ar": "وإذا تتلى على الناس آياتنا المنزلات الواضحات قال الكفار بالله للمؤمنين به: أيُّ الفريقين منَّا ومنكم أفضل منزلا وأحسن مجلسًا؟",
+   "sentences": [
+    "Kuma idan anã karanta ãyõyinMu waɗanda aka saukar, bayyanannu, ga mutãne, sai kãfirai ga Allah su ce wa mũminai da Shi: Wanne daga cikin ƙungiyõyin biyu, daga cikinmu da daga cikinku, ne mafi daraja a matsayi, mafi kyau a majalisa?"
+   ],
+   "text": "Kuma idan anã karanta ãyõyinMu waɗanda aka saukar, bayyanannu, ga mutãne, sai kãfirai ga Allah su ce wa mũminai da Shi: Wanne daga cikin ƙungiyõyin biyu, daga cikinmu da daga cikinku, ne mafi daraja a matsayi, mafi kyau a majalisa?",
+   "backSentences": [
+    "And when Our revealed, clear verses are recited to the people, those who disbelieve in Allah say to those who believe in Him: Which of the two groups, from among us and from among you, is higher in station, better in assembly?"
+   ],
+   "backTranslation": "And when Our revealed, clear verses are recited to the people, those who disbelieve in Allah say to those who believe in Him: Which of the two groups, from among us and from among you, is higher in station, better in assembly?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:75",
+   "ar": "قل - أيها الرسول - لهم: من كان ضالا عن الحق غير متبع طريق الهدى، فالله يمهله ويملي له في ضلاله، حتى إذا رأى - يقينا - ما توعَّده الله به: إما العذاب العاجل في الدنيا، وإما قيام الساعة، فسيعلم - حينئذ - مَن هو شر مكانًا ومستقرًا، وأضعف قوة وجندًا.",
+   "sentences": [
+    "Ka ce musu – yã kai Manzo –: Wanda ya kasance ɓãtacce daga gaskiya, bã mai bin hanyar shiriya ba, to, Allah Yanã jinkirta masa, kuma Yanã yalwata masa a cikin ɓatarsa, har idan ya ga – da yaƙini – abin da Allah Ya yi masa wa'adi da shi: ko dai azãba mai gaggãwa a dũniya, “kõ sã'a, to zã su sani, wane ne yake shĩ ne, mafi sharri ga wuri, kuma mafi rauni ga runduna” [Sũrar Maryam 19:75, ma'anar Alƙur'ãni ta Gummi] – wato tsayuwar Sã'a; kuma a lõkacin nan, haka nan ga matsuguni da ƙarfi –."
+   ],
+   "text": "Ka ce musu – yã kai Manzo –: Wanda ya kasance ɓãtacce daga gaskiya, bã mai bin hanyar shiriya ba, to, Allah Yanã jinkirta masa, kuma Yanã yalwata masa a cikin ɓatarsa, har idan ya ga – da yaƙini – abin da Allah Ya yi masa wa'adi da shi: ko dai azãba mai gaggãwa a dũniya, “kõ sã'a, to zã su sani, wane ne yake shĩ ne, mafi sharri ga wuri, kuma mafi rauni ga runduna” [Sũrar Maryam 19:75, ma'anar Alƙur'ãni ta Gummi] – wato tsayuwar Sã'a; kuma a lõkacin nan, haka nan ga matsuguni da ƙarfi –.",
+   "backSentences": [
+    "Say to them – O Messenger –: Whoever is astray from the truth, not following the path of guidance, Allah gives him respite and lets him continue in his misguidance, until when he sees – with certainty – what Allah has threatened him with: either the swift punishment in this world, “or the Hour, then they will know who it is that is the worst in place, and the weakest in troops” [Maryam 19:75, Gummi's translation of the meanings] – that is, the establishment of the Hour; and at that time, likewise in abode and strength –."
+   ],
+   "backTranslation": "Say to them – O Messenger –: Whoever is astray from the truth, not following the path of guidance, Allah gives him respite and lets him continue in his misguidance, until when he sees – with certainty – what Allah has threatened him with: either the swift punishment in this world, “or the Hour, then they will know who it is that is the worst in place, and the weakest in troops” [Maryam 19:75, Gummi's translation of the meanings] – that is, the establishment of the Hour; and at that time, likewise in abode and strength –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.huda",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:75",
+     "sura": 19,
+     "aya": 75,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kõ sã'a, to zã su sani, wane ne yake shĩ ne, mafi sharri ga wuri, kuma mafi rauni ga runduna",
+     "ar": "وَإِمَّا السَّاعَةَ فَسَيَعْلَمُونَ مَنْ هُوَ شَرٌّ مَّكَانًا وَأَضْعَفُ جُندًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:76",
+   "ar": "ويزيد الله عباده الذين اهتدوا لدينه هدى على هداهم بما يتجدد لهم من الإيمان بفرائض الله، والعمل بها. والأعمالُ الباقيات الصالحات خير ثوابًا عند الله في الآخرة، وخير مرجعًا وعاقبة.",
+   "sentences": [
+    "Kuma Allah Yanã ƙãra wa bãyinSa waɗanda suka shiryu zuwa ga addininSa shiriya a kan shiriyarsu, ta wurin abin da yake sabuntuwa a gare su na ĩmãni da farillan Allah da aiki da su.",
+    "Kuma ayyuka mãsu wanzuwa, na ƙwarai sũ ne mafi alhẽri a wurin Allah, a Lãhira, ta fuskar lãdã, kuma mafi alhẽri ta fuskar makõma da ƙarshe."
+   ],
+   "text": "Kuma Allah Yanã ƙãra wa bãyinSa waɗanda suka shiryu zuwa ga addininSa shiriya a kan shiriyarsu, ta wurin abin da yake sabuntuwa a gare su na ĩmãni da farillan Allah da aiki da su. Kuma ayyuka mãsu wanzuwa, na ƙwarai sũ ne mafi alhẽri a wurin Allah, a Lãhira, ta fuskar lãdã, kuma mafi alhẽri ta fuskar makõma da ƙarshe.",
+   "backSentences": [
+    "And Allah increases His servants who were guided to His religion in guidance over their guidance, through the faith in Allah's obligations and acting upon them that is renewed for them.",
+    "And the enduring righteous deeds are better in reward with Allah in the Hereafter, and better in return and outcome."
+   ],
+   "backTranslation": "And Allah increases His servants who were guided to His religion in guidance over their guidance, through the faith in Allah's obligations and acting upon them that is renewed for them. And the enduring righteous deeds are better in reward with Allah in the Hereafter, and better in return and outcome.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:77",
+   "ar": "أعَلِمْت - أيها الرسول - وعجبت من هذا الكافر \"العاص بن وائل\" وأمثاله؟ إذ كفر بآيات الله وكذَّب بها وقال: لأعطينَّ في الآخرة أموالا وأولادًا.",
+   "sentences": [
+    "Shin, ka sani – yã kai Manzo – kuma ka yi mamãki da wannan kãfiri, \"al-Ãs ɗan Wã'il\", da irinsa?",
+    "Lõkacin da ya kãfirta da ãyõyin Allah, kuma ya ƙaryata su, kuma ya ce: Lalle zã a ba ni a Lãhira dũkiya da ɗiya."
+   ],
+   "text": "Shin, ka sani – yã kai Manzo – kuma ka yi mamãki da wannan kãfiri, \"al-Ãs ɗan Wã'il\", da irinsa? Lõkacin da ya kãfirta da ãyõyin Allah, kuma ya ƙaryata su, kuma ya ce: Lalle zã a ba ni a Lãhira dũkiya da ɗiya.",
+   "backSentences": [
+    "Did you know – O Messenger – and did you wonder at this disbeliever, \"al-As ibn Wa'il\", and his like?",
+    "When he disbelieved in the verses of Allah and denied them and said: I will surely be given wealth and children in the Hereafter."
+   ],
+   "backTranslation": "Did you know – O Messenger – and did you wonder at this disbeliever, \"al-As ibn Wa'il\", and his like? When he disbelieved in the verses of Allah and denied them and said: I will surely be given wealth and children in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:78",
+   "ar": "أطَّلَع الغيب، فرأى أن له مالا وولدًا، أم له عند الله عهد بذلك؟",
+   "sentences": [
+    "Shin, yã tsinkãyi gaibi, sai ya ga cẽwa yanã da dũkiya da ɗiya, kõ kuwa yanã da wani alkawari a wurin Allah game da haka?"
+   ],
+   "text": "Shin, yã tsinkãyi gaibi, sai ya ga cẽwa yanã da dũkiya da ɗiya, kõ kuwa yanã da wani alkawari a wurin Allah game da haka?",
+   "backSentences": [
+    "Did he look into the unseen, and see that he has wealth and children, or does he have a covenant with Allah about that?"
+   ],
+   "backTranslation": "Did he look into the unseen, and see that he has wealth and children, or does he have a covenant with Allah about that?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:79",
+   "ar": "ليس الأمر كما يزعم ذلك الكافر، فلا علم له ولا عهد عنده، سنكتب ما يقول مِن كذب وافتراء على الله، ونزيده في الآخرة من أنواع العقوبات، كما ازداد من الغيِّ والضلال.",
+   "sentences": [
+    "Al'amarin bã kamar yadda wannan kãfiri yake riyãwa yake ba, dõmin bã shi da ilmi, kuma bã shi da alkawari a wurinsa, zã Mu rubũta abin da yake faɗa na ƙarya da ƙirƙira ga Allah, kuma Mu ƙãra masa a Lãhira iri-iri na uƙũba, kamar yadda ya ƙãra a cikin ɓata da ɓãtanci."
+   ],
+   "text": "Al'amarin bã kamar yadda wannan kãfiri yake riyãwa yake ba, dõmin bã shi da ilmi, kuma bã shi da alkawari a wurinsa, zã Mu rubũta abin da yake faɗa na ƙarya da ƙirƙira ga Allah, kuma Mu ƙãra masa a Lãhira iri-iri na uƙũba, kamar yadda ya ƙãra a cikin ɓata da ɓãtanci.",
+   "backSentences": [
+    "The matter is not as that disbeliever claims, for he has no knowledge and no covenant with him, We will write what he says of lies and fabrication against Allah, and We will increase for him in the Hereafter kinds of punishments, as he increased in error and misguidance."
+   ],
+   "backTranslation": "The matter is not as that disbeliever claims, for he has no knowledge and no covenant with him, We will write what he says of lies and fabrication against Allah, and We will increase for him in the Hereafter kinds of punishments, as he increased in error and misguidance.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:80",
+   "ar": "ونرثه مالَه وولده، ويأتينا يوم القيامة فردًا وحده، لا مال معه ولا ولد.",
+   "sentences": [
+    "Kuma Mu gãji dũkiyarsa da ɗiyansa, kuma ya zo Mana a Ranar Ƙiyãma shi kaɗai, kaɗaitacce, bã shi da dũkiya tãre da shi, bã kuma ɗiya."
+   ],
+   "text": "Kuma Mu gãji dũkiyarsa da ɗiyansa, kuma ya zo Mana a Ranar Ƙiyãma shi kaɗai, kaɗaitacce, bã shi da dũkiya tãre da shi, bã kuma ɗiya.",
+   "backSentences": [
+    "And We inherit his wealth and his children, and he comes to Us on the Day of Resurrection alone, solitary, with no wealth with him and no children."
+   ],
+   "backTranslation": "And We inherit his wealth and his children, and he comes to Us on the Day of Resurrection alone, solitary, with no wealth with him and no children.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:82",
+   "ar": "ليس الأمر كما يزعمون، لن تكون لهم الآلهة عزًا، بل ستكفر هذه الآلهة في الآخرة بعبادتهم لها، وتكون عليهم أعوانًا في خصومتهم وتكذيبهم بخلاف ما ظنوه فيها.",
+   "sentences": [
+    "Al'amarin bã kamar yadda suke riyãwa yake ba; gumãkan bã zã su kasance musu ɗaukaka ba, sai dai waɗannan gumãka zã su kãfirta a Lãhira da bautarsu gare su, kuma su kasance a kansu mãsu taimako a husũmarsu da ƙaryatãwarsu, a kan sãɓãnin abin da suka zaci game da su."
+   ],
+   "text": "Al'amarin bã kamar yadda suke riyãwa yake ba; gumãkan bã zã su kasance musu ɗaukaka ba, sai dai waɗannan gumãka zã su kãfirta a Lãhira da bautarsu gare su, kuma su kasance a kansu mãsu taimako a husũmarsu da ƙaryatãwarsu, a kan sãɓãnin abin da suka zaci game da su.",
+   "backSentences": [
+    "The matter is not as they claim; the gods will not be a source of honour for them, rather these gods will disbelieve in the Hereafter in their worship of them, and will be helpers against them in their dispute and their denial, contrary to what they thought about them."
+   ],
+   "backTranslation": "The matter is not as they claim; the gods will not be a source of honour for them, rather these gods will disbelieve in the Hereafter in their worship of them, and will be helpers against them in their dispute and their denial, contrary to what they thought about them.",
+   "glossaryTerms": [
+    "m.akhirah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:84",
+   "ar": "فلا تستعجل - أيها الرسول - بطلب العذاب على هؤلاء الكافرين، إنما نحصي أعمارهم وأعمالهم إحصاءً لا تفريط فيه ولا تأخير.",
+   "sentences": [
+    "Sabõda haka kada ka yi gaggãwa – yã kai Manzo – wajen nẽman azãba a kan waɗannan kãfirai, abin sani kawai, Munã ƙidãya shekarunsu da ayyukansu, ƙidãyãwa wadda bãbu sakaci a cikinta, bãbu kuma jinkiri."
+   ],
+   "text": "Sabõda haka kada ka yi gaggãwa – yã kai Manzo – wajen nẽman azãba a kan waɗannan kãfirai, abin sani kawai, Munã ƙidãya shekarunsu da ayyukansu, ƙidãyãwa wadda bãbu sakaci a cikinta, bãbu kuma jinkiri.",
+   "backSentences": [
+    "So do not hasten – O Messenger – in seeking punishment upon these disbelievers, it is only that We count their lifespans and their deeds, a counting in which there is no neglect and no delay."
+   ],
+   "backTranslation": "So do not hasten – O Messenger – in seeking punishment upon these disbelievers, it is only that We count their lifespans and their deeds, a counting in which there is no neglect and no delay.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:85",
+   "ar": "يوم نجمع المتقين إلى ربهم الرحيم بهم وفودًا مكرمين. ونسوق الكافرين بالله سوقًا شديدًا إلى النار مشاة عِطاشًا.",
+   "sentences": [
+    "Rãnar da Muke tãra mãsu taƙawa zuwa ga Ubangijinsu, Mai rahama a gare su, sunã bãƙi, waɗanda aka girmama.",
+    "Kuma kãfirai ga Allah, Munã kõra su kõra mai tsanani, zuwa wuta, sunã tafiya a ƙafa, sunã ƙishi."
+   ],
+   "text": "Rãnar da Muke tãra mãsu taƙawa zuwa ga Ubangijinsu, Mai rahama a gare su, sunã bãƙi, waɗanda aka girmama. Kuma kãfirai ga Allah, Munã kõra su kõra mai tsanani, zuwa wuta, sunã tafiya a ƙafa, sunã ƙishi.",
+   "backSentences": [
+    "The day We gather the righteous to their Lord, Merciful to them, as guests, honoured.",
+    "And those who disbelieve in Allah, We drive them, a severe driving, to the Fire, walking, thirsty."
+   ],
+   "backTranslation": "The day We gather the righteous to their Lord, Merciful to them, as guests, honoured. And those who disbelieve in Allah, We drive them, a severe driving, to the Fire, walking, thirsty.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.nar",
+    "m.rabb",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:86",
+   "ar": "يوم نجمع المتقين إلى ربهم الرحيم بهم وفودًا مكرمين. ونسوق الكافرين بالله سوقًا شديدًا إلى النار مشاة عِطاشًا.",
+   "sentences": [
+    "Rãnar da Muke tãra mãsu taƙawa zuwa ga Ubangijinsu, Mai rahama a gare su, sunã bãƙi, waɗanda aka girmama.",
+    "Kuma kãfirai ga Allah, Munã kõra su kõra mai tsanani, zuwa wuta, sunã tafiya a ƙafa, sunã ƙishi."
+   ],
+   "text": "Rãnar da Muke tãra mãsu taƙawa zuwa ga Ubangijinsu, Mai rahama a gare su, sunã bãƙi, waɗanda aka girmama. Kuma kãfirai ga Allah, Munã kõra su kõra mai tsanani, zuwa wuta, sunã tafiya a ƙafa, sunã ƙishi.",
+   "backSentences": [
+    "The day We gather the righteous to their Lord, Merciful to them, as guests, honoured.",
+    "And those who disbelieve in Allah, We drive them, a severe driving, to the Fire, walking, thirsty."
+   ],
+   "backTranslation": "The day We gather the righteous to their Lord, Merciful to them, as guests, honoured. And those who disbelieve in Allah, We drive them, a severe driving, to the Fire, walking, thirsty.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.nar",
+    "m.rabb",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:87",
+   "ar": "لا يملك هؤلاء الكفار الشفاعة لأحد، إنما يملكها مَنِ اتخذ عند الرحمن عهدًا بذلك، وهم المؤمنون بالله ورسله.",
+   "sentences": [
+    "Waɗannan kãfirai bã su mallakar cẽto ga kõwa, wanda yake mallakarsa kawai shĩ ne wanda ya riƙi alkawari a wurin Mai rahama game da haka, kuma sũ ne mũminai da Allah da ManzanninSa."
+   ],
+   "text": "Waɗannan kãfirai bã su mallakar cẽto ga kõwa, wanda yake mallakarsa kawai shĩ ne wanda ya riƙi alkawari a wurin Mai rahama game da haka, kuma sũ ne mũminai da Allah da ManzanninSa.",
+   "backSentences": [
+    "These disbelievers do not own intercession for anyone, only one who has taken a covenant with the Most Merciful about that owns it, and they are the believers in Allah and His messengers."
+   ],
+   "backTranslation": "These disbelievers do not own intercession for anyone, only one who has taken a covenant with the Most Merciful about that owns it, and they are the believers in Allah and His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:88",
+   "ar": "وقال هؤلاء الكفار: اتخذ الرحمن ولدًا.",
+   "sentences": [
+    "“Kuma suka ce: \"Mai rahama ya riƙi ɗã.\"” [Sũrar Al-Anbiya 21:26, ma'anar Alƙur'ãni ta Gummi] – sũ ne waɗannan kãfirai."
+   ],
+   "text": "“Kuma suka ce: \"Mai rahama ya riƙi ɗã.\"” [Sũrar Al-Anbiya 21:26, ma'anar Alƙur'ãni ta Gummi] – sũ ne waɗannan kãfirai.",
+   "backSentences": [
+    "“And they said: \"The Possessor of mercy has taken a child.\"” [Al-Anbiya 21:26, Gummi's translation of the meanings] – they are these disbelievers."
+   ],
+   "backTranslation": "“And they said: \"The Possessor of mercy has taken a child.\"” [Al-Anbiya 21:26, Gummi's translation of the meanings] – they are these disbelievers.",
+   "glossaryTerms": [
+    "m.kuffar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "21:26",
+     "sura": 21,
+     "aya": 26,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma suka ce: \"Mai rahama ya riƙi ɗã.\"",
+     "ar": "وَقَالُوا اتَّخَذَ الرَّحْمَٰنُ وَلَدًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:89",
+   "ar": "لقد جئتم - أيها القائلون - بهذه المقالة شيئا عظيمًا منكرًا.",
+   "sentences": [
+    "Haƙĩƙa – yã ku mãsu faɗin haka – da wannan maganar kun zo da wani abu mai girma, abin ƙyãma."
+   ],
+   "text": "Haƙĩƙa – yã ku mãsu faɗin haka – da wannan maganar kun zo da wani abu mai girma, abin ƙyãma.",
+   "backSentences": [
+    "Indeed – O you who say this – with this statement you have come with a great thing, detestable."
+   ],
+   "backTranslation": "Indeed – O you who say this – with this statement you have come with a great thing, detestable.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:90",
+   "ar": "تكاد السموات يتشقَّقْنَ مِن فظاعة ذلكم القول، وتتصدع الأرض، وتسقط الجبال سقوطًا شديدًا غضبًا لله لِنِسْبَتِهم له الولد. تعالى الله عن ذلك علوًا كبيرًا.",
+   "sentences": [
+    "Sammai sunã kusa su tsage sabõda mũnin wannan magana, ƙasa kuma ta kẽce, duwãtsu kuma su faɗi faɗuwa mai tsanani, sabõda fushi dõmin Allah, dõmin sun danganta ɗã gare Shi.",
+    "Allah Ya ɗaukaka daga wannan ɗaukaka mai girma."
+   ],
+   "text": "Sammai sunã kusa su tsage sabõda mũnin wannan magana, ƙasa kuma ta kẽce, duwãtsu kuma su faɗi faɗuwa mai tsanani, sabõda fushi dõmin Allah, dõmin sun danganta ɗã gare Shi. Allah Ya ɗaukaka daga wannan ɗaukaka mai girma.",
+   "backSentences": [
+    "The heavens are about to split apart because of the gravity of that statement, and the earth to crack, and the mountains to fall with a severe fall, out of anger for Allah's sake, because they ascribed a son to Him.",
+    "Allah is exalted above that with great exaltedness."
+   ],
+   "backTranslation": "The heavens are about to split apart because of the gravity of that statement, and the earth to crack, and the mountains to fall with a severe fall, out of anger for Allah's sake, because they ascribed a son to Him. Allah is exalted above that with great exaltedness.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:91",
+   "ar": "تكاد السموات يتشقَّقْنَ مِن فظاعة ذلكم القول، وتتصدع الأرض، وتسقط الجبال سقوطًا شديدًا غضبًا لله لِنِسْبَتِهم له الولد. تعالى الله عن ذلك علوًا كبيرًا.",
+   "sentences": [
+    "Sammai sunã kusa su tsage sabõda mũnin wannan magana, ƙasa kuma ta kẽce, duwãtsu kuma su faɗi faɗuwa mai tsanani, sabõda fushi dõmin Allah, dõmin sun danganta ɗã gare Shi.",
+    "Allah Ya ɗaukaka daga wannan ɗaukaka mai girma."
+   ],
+   "text": "Sammai sunã kusa su tsage sabõda mũnin wannan magana, ƙasa kuma ta kẽce, duwãtsu kuma su faɗi faɗuwa mai tsanani, sabõda fushi dõmin Allah, dõmin sun danganta ɗã gare Shi. Allah Ya ɗaukaka daga wannan ɗaukaka mai girma.",
+   "backSentences": [
+    "The heavens are about to split apart because of the gravity of that statement, and the earth to crack, and the mountains to fall with a severe fall, out of anger for Allah's sake, because they ascribed a son to Him.",
+    "Allah is exalted above that with great exaltedness."
+   ],
+   "backTranslation": "The heavens are about to split apart because of the gravity of that statement, and the earth to crack, and the mountains to fall with a severe fall, out of anger for Allah's sake, because they ascribed a son to Him. Allah is exalted above that with great exaltedness.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:92",
+   "ar": "وما يصلح للرحمن، ولا يليق بعظمته، أن يتخذ ولدًا؛ لأن اتخاذ الولد يدل على النقص والحاجة، والله هو الغني الحميد المبرأ عن كل النقائص.",
+   "sentences": [
+    "Kuma bã ya dacewa ga Mai rahama, bã kuma ya dacewa da girmanSa, Ya riƙi ɗã;",
+    "dõmin riƙon ɗã yanã nũni ga ƙaranci da bukãtã, kuma Allah Shĩ ne Mawadãci, Wanda ake gõdewa, Wanda yake nĩsantacce daga dukan ƙaranci."
+   ],
+   "text": "Kuma bã ya dacewa ga Mai rahama, bã kuma ya dacewa da girmanSa, Ya riƙi ɗã; dõmin riƙon ɗã yanã nũni ga ƙaranci da bukãtã, kuma Allah Shĩ ne Mawadãci, Wanda ake gõdewa, Wanda yake nĩsantacce daga dukan ƙaranci.",
+   "backSentences": [
+    "And it is not fitting for the Most Merciful, nor does it befit His greatness, to take a son;",
+    "because taking a son indicates deficiency and need, and Allah is the Self-Sufficient, the Praiseworthy, who is free of all deficiencies."
+   ],
+   "backTranslation": "And it is not fitting for the Most Merciful, nor does it befit His greatness, to take a son; because taking a son indicates deficiency and need, and Allah is the Self-Sufficient, the Praiseworthy, who is free of all deficiencies.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:93",
+   "ar": "ما كل مَن في السموات من الملائكة، ومَن في الأرض من الإنس والجن، إلا سيأتي ربه يوم القيامة عبدًا ذليلا خاضعًا مقرًا له بالعبودية.",
+   "sentences": [
+    "Bãbu kõwa daga wanda yake a cikin sammai, daga mala'iku, da wanda yake a cikin ƙasa, daga mutãne da aljannu, fãce zai zo wa Ubangijinsa a Ranar Ƙiyãma bãwa mai ƙasƙanci, mai miƙa wuya, mai ikirãri gare Shi da bauta."
+   ],
+   "text": "Bãbu kõwa daga wanda yake a cikin sammai, daga mala'iku, da wanda yake a cikin ƙasa, daga mutãne da aljannu, fãce zai zo wa Ubangijinsa a Ranar Ƙiyãma bãwa mai ƙasƙanci, mai miƙa wuya, mai ikirãri gare Shi da bauta.",
+   "backSentences": [
+    "There is none of those in the heavens, of the angels, and those on the earth, of humans and jinn, except that he will come to his Lord on the Day of Resurrection a humble servant, submissive, acknowledging servitude to Him."
+   ],
+   "backTranslation": "There is none of those in the heavens, of the angels, and those on the earth, of humans and jinn, except that he will come to his Lord on the Day of Resurrection a humble servant, submissive, acknowledging servitude to Him.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:94",
+   "ar": "لقد أحصى الله سبحانه وتعالى خَلْقَه كلهم، وعلم عددهم، فلا يخفى عليه أحد منهم.",
+   "sentences": [
+    "Haƙĩƙa Allah, Mai tsarki, Maɗaukaki, Ya ƙididdige dukan halittarSa, kuma Ya san adadinsu, sabõda haka bãbu wani daga cikinsu da yake bõyuwa a gare Shi."
+   ],
+   "text": "Haƙĩƙa Allah, Mai tsarki, Maɗaukaki, Ya ƙididdige dukan halittarSa, kuma Ya san adadinsu, sabõda haka bãbu wani daga cikinsu da yake bõyuwa a gare Shi.",
+   "backSentences": [
+    "Allah, the Glorified, the Exalted, has indeed counted all His creation, and knows their number, so none of them is hidden from Him."
+   ],
+   "backTranslation": "Allah, the Glorified, the Exalted, has indeed counted all His creation, and knows their number, so none of them is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:95",
+   "ar": "وسوف يأتي كل فرد من الخلق ربه يوم القيامة وحده، لا مال له ولا ولد معه.",
+   "sentences": [
+    "Kuma kõwane mutum daga halitta zai zo wa Ubangijinsa a Ranar Ƙiyãma shi kaɗai, bã shi da dũkiya, bã kuma ɗiya tãre da shi."
+   ],
+   "text": "Kuma kõwane mutum daga halitta zai zo wa Ubangijinsa a Ranar Ƙiyãma shi kaɗai, bã shi da dũkiya, bã kuma ɗiya tãre da shi.",
+   "backSentences": [
+    "And every individual of the creation will come to his Lord on the Day of Resurrection alone, with no wealth and no children with him."
+   ],
+   "backTranslation": "And every individual of the creation will come to his Lord on the Day of Resurrection alone, with no wealth and no children with him.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:97",
+   "ar": "فإنما يسَّرنا هذا القرآن بلسانك العربي أيها الرسول؛ لتبشر به المتقين من أتباعك، وتخوِّف به المكذبين شديدي الخصومة بالباطل.",
+   "sentences": [
+    "Abin sani kawai “Mun sauƙaƙar da shi (Alƙur'ãni) a harshenka” [Sũrar Maryam 19:97, ma'anar Alƙur'ãni ta Gummi] – na Larabci, yã kai Manzo –;",
+    "“dõmin ka yi bushãra da shi ga mãsu aiki da taƙawa” [Sũrar Maryam 19:97, ma'anar Alƙur'ãni ta Gummi] daga mabiyanka, kuma ka tsõratar da mãsu ƙaryatãwa, mãsu tsananin husũma da ƙarya."
+   ],
+   "text": "Abin sani kawai “Mun sauƙaƙar da shi (Alƙur'ãni) a harshenka” [Sũrar Maryam 19:97, ma'anar Alƙur'ãni ta Gummi] – na Larabci, yã kai Manzo –; “dõmin ka yi bushãra da shi ga mãsu aiki da taƙawa” [Sũrar Maryam 19:97, ma'anar Alƙur'ãni ta Gummi] daga mabiyanka, kuma ka tsõratar da mãsu ƙaryatãwa, mãsu tsananin husũma da ƙarya.",
+   "backSentences": [
+    "It is only that “We made it easy (the Quran) in your tongue” [Maryam 19:97, Gummi's translation of the meanings] – the Arabic one, O Messenger –;",
+    "“so that you give glad tidings with it to those who act with piety” [Maryam 19:97, Gummi's translation of the meanings] from among your followers, and warn the deniers, intensely quarrelsome with falsehood."
+   ],
+   "backTranslation": "It is only that “We made it easy (the Quran) in your tongue” [Maryam 19:97, Gummi's translation of the meanings] – the Arabic one, O Messenger –; “so that you give glad tidings with it to those who act with piety” [Maryam 19:97, Gummi's translation of the meanings] from among your followers, and warn the deniers, intensely quarrelsome with falsehood.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rasul",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:97",
+     "sura": 19,
+     "aya": 97,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Mun sauƙaƙar da shi (Alƙur'ãni) a harshenka",
+     "ar": "يَسَّرْنَاهُ بِلِسَانِكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "19:97",
+     "sura": 19,
+     "aya": 97,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dõmin ka yi bushãra da shi ga mãsu aiki da taƙawa",
+     "ar": "لِتُبَشِّرَ بِهِ الْمُتَّقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:98",
+   "ar": "وكثيرًا أهلكنا - أيها الرسول - من الأمم السابقة قبل قومك، ما ترى منهم أحدًا وما تسمع لهم صوتًا، فكذلك الكفار من قومك، نهلكهم كما أهلكنا السابقين من قبلهم. وفي هذا تهديد ووعيد بإهلاك المكذبين المعاندين.",
+   "sentences": [
+    "Kuma da yawa Mun halaka – yã kai Manzo – daga al'ummõmin dã kafin mutãnenka, bã ka ganin kõwa daga cikinsu, bã kuma ka jin wata ƙara daga gare su; haka nan kãfirai daga mutãnenka, Munã halaka su kamar yadda Muka halaka waɗanda suka gabãce su.",
+    "Kuma a cikin wannan akwai barazana da gargaɗi ga halakar mãsu ƙaryatãwa, mãsu taurin kai."
+   ],
+   "text": "Kuma da yawa Mun halaka – yã kai Manzo – daga al'ummõmin dã kafin mutãnenka, bã ka ganin kõwa daga cikinsu, bã kuma ka jin wata ƙara daga gare su; haka nan kãfirai daga mutãnenka, Munã halaka su kamar yadda Muka halaka waɗanda suka gabãce su. Kuma a cikin wannan akwai barazana da gargaɗi ga halakar mãsu ƙaryatãwa, mãsu taurin kai.",
+   "backSentences": [
+    "And many We destroyed – O Messenger – of the earlier nations before your people, you see none of them and hear no sound from them; likewise the disbelievers among your people, We will destroy them as We destroyed those before them.",
+    "And in this there is a threat and a warning of the destruction of the deniers, the obstinate."
+   ],
+   "backTranslation": "And many We destroyed – O Messenger – of the earlier nations before your people, you see none of them and hear no sound from them; likewise the disbelievers among your people, We will destroy them as We destroyed those before them. And in this there is a threat and a warning of the destruction of the deniers, the obstinate.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:20:1",
    "ar": "(طه) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
