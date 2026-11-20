@@ -109,7 +109,9 @@ describe('GET /api/qudsi/today', () => {
     const r = await get(env, '/api/qudsi/today?lang=ar')
     expect(r.status).toBe(200)
     expect(r.cache).toMatch(/max-age/)
-    expect(r.body).toMatchObject({ m: QUDSI_M, n: today, item: { n: today, text: 'نص الكتاب كما هو', grade: 'صحيح', takhrij: '(خ، م)', url: 'https://shamela.ws/book/9230/4', page_num: 7 } })
+    // the takhrij in words by the key, and no Shamela link nor page (add-on 0072-add225 §1)
+    expect(r.body).toMatchObject({ m: QUDSI_M, n: today, item: { n: today, text: 'نص الكتاب كما هو', grade: 'صحيح', takhrij: 'متفق عليه', narrator: null } })
+    expect(Object.keys(r.body.item).sort()).toEqual(['grade', 'more', 'n', 'narrator', 'takhrij', 'text'])
     expect(r.body.he.ar).toMatchObject({ id: '9', explanation: 'شرح' })
   })
   it('Arabic without a match: the book’s row alone', async () => {
@@ -172,18 +174,18 @@ describe('the card in «يومك»', () => {
     expect(read('web/src/v2/home/yourday/YourDay.tsx')).toMatch(/case 'qudsi':\s+return <QudsiOfDay \/>/)
     expect(read('web/src/v2/home/yourday/names.ts')).toMatch(/case 'qudsi':\s+return QUDSI\[lang\]\.title/)
   })
-  it('the interface lines in the 32 languages: the title, «{n} من {m}» and the book', () => {
-    expect(QUDSI.ar).toEqual({ title: 'الحديث القدسي لليوم', of: '{n} من {m}', source: 'الصحيح المسند من الأحاديث القدسية، للعدوي' })
+  it('the interface lines in the 32 languages: the title, «{n} من {m}» and the count line (no book since add-on 0072-add225)', () => {
+    expect(QUDSI.ar).toEqual({ title: 'الحديث القدسي لليوم', of: '{n} من {m}', count: 'حديث {n} من {m}' })
     const codes = LANG_REGISTRY.map((l) => l.code)
     expect(codes.length).toBeGreaterThanOrEqual(32)
     for (const code of codes) {
       const pack = code === 'ar' || !fs.existsSync(path.join(ROOT, `web/src/i18n/packs/${code}.json`)) ? null : JSON.parse(read(`web/src/i18n/packs/${code}.json`))['web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI']
-      const s = pack ?? (QUDSI as Record<string, { title: string; of: string; source: string }>)[code]
+      const s = pack ?? (QUDSI as Record<string, { title: string; of: string; count: string }>)[code]
       expect(s, code).toBeTruthy()
       expect(s.of, code).toMatch(/\{n\}/)
       expect(s.of, code).toMatch(/\{m\}/)
       expect(s.title.trim(), code).not.toBe('')
-      expect(s.source.trim(), code).not.toBe('')
+      expect(s.count.trim(), code).not.toBe('')
     }
   })
 })
