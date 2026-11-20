@@ -12691,7 +12691,12 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null
+     "reviewer": null,
+     "review": {
+      "status": "fail",
+      "reviewer": "drafter Sonnet 5.5",
+      "reason": "basis: 10:61 az: the span after the atom clause is cut mid-sentence (the translator continues: ki, açıq-aydın Yazıda olmasın); no span says the run without the added record claim"
+     }
     },
     {
      "id": "name-48.easy.2",
