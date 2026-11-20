@@ -106,7 +106,7 @@
   "features.names.text": "Jina moja la Allah kila siku kwenye ukurasa wa mwanzo; kadi yake inafungua ukurasa wake pamoja na dalili yake kutoka Qur'ani Tukufu au Sunna, na kutoka hapo orodha ya Majina Mazuri yote.",
   "features.salaf.name": "Kauli za Salaf",
   "features.salaf.text": "Kwenye ukurasa wa mwanzo, kwenye kiolesura cha Kiarabu tu: kauli fupi ya Salaf kila siku, kwa maneno yake kutoka vitabu vya zamani katika al-Maktaba ash-Shamila, pamoja na aliyeisema, kitabu, juzuu na ukurasa, na kiungo cha ukurasa huo. Haitafsiriwi, hivyo haionekani katika lugha nyingine.",
-  "features.books.name": "Vitabu vya akida",
+  "features.books.name": "Maktaba ya akida",
   "features.books.text": "Thalathat al-Usul, Shurut as-Salah, al-Qawa‘id al-Arba‘ na Kitab at-Tawhid, kama vilivyo katika al-Maktaba ash-Shamila, pamoja na kiungo cha kila ukurasa.",
   "features.starter.name": "Anza hapa",
   "features.starter.text": "Kwa walio wapya katika Uislamu: hatua kumi fupi, kila moja na swali moja lililojibiwa kutoka vyanzo vilivyoidhinishwa.",
@@ -311,7 +311,7 @@
   "openInMushaf": "Fungua katika Msahafu",
   "muyassarSource": "Chanzo cha at-Tafsir al-Muyassar (faili la mradi) ↗",
   "tabQuran": "Qur'ani Tukufu",
-  "tabBooks": "Vitabu vya akida",
+  "tabBooks": "Maktaba ya akida",
   "bookMeta": "Milango {c} · vifungu {s}",
   "booksSourceNote": "Cha Sheikh Muhammad ibn ‘Abd al-Wahhab, kutoka al-Maktaba ash-Shamila, bila kubadilishwa, pamoja na kiungo cha kila ukurasa.",
   "booksInArabic": "Vitabu hivi vinaonyeshwa kwa Kiarabu, kama vilivyo katika chanzo chake.",
@@ -2189,7 +2189,7 @@
   "starterSub": "Njia ya kuanza · hatua kumi",
   "starterTitle": "Mpya katika Uislamu?\nAnza hapa",
   "quran": "Qur'ani\nTukufu",
-  "aqeedah": "Vitabu vya\nakida",
+  "aqeedah": "Maktaba ya\nakida",
   "occ.label": "Tukio",
   "occ.names.ramadan": "Ramadhani",
   "occ.names.eid_fitr": "Idi al-Fitr",
@@ -3029,6 +3029,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadithi Qudsi ya siku",
   "of": "{n} kati ya {m}",
-  "source": "Al-Sahih al-Musnad: Hadithi Qudsi sahihi, ya al-Adawi"
+  "count": "Hadithi ya {n} kati ya {m}"
  }
 }

@@ -190,7 +190,9 @@ export async function drawQudsiImage(q: QudsiImageInput): Promise<HTMLCanvasElem
 const toBlob = (c: HTMLCanvasElement) => new Promise<Blob>((ok, ko) => c.toBlob((b) => (b ? ok(b) : ko(new Error('no image'))), 'image/png'))
 
 /** The sheet with the image, «شارك» and «احفظ» (the reading's own words). */
-export function QudsiShareSheet({ open, onClose, input, title, fileBase }: { open: boolean; onClose: () => void; input: QudsiImageInput; title: string; fileBase: string }) {
+/** `text`: what goes with the image (./api.ts qudsiShareText: the hadith, its takhrij and grade, the translation, and
+ *  HadeethEnc's name and link where it has the hadith; decision 256(ج)). */
+export function QudsiShareSheet({ open, onClose, input, title, fileBase, text }: { open: boolean; onClose: () => void; input: QudsiImageInput; title: string; fileBase: string; text?: string }) {
   const { t } = useI18n()
   const r = useReadingStrings()
   const [got, setGot] = useState<{ url: string; canvas: HTMLCanvasElement } | null>(null)
@@ -207,18 +209,18 @@ export function QudsiShareSheet({ open, onClose, input, title, fileBase }: { ope
   const save = useCallback(async () => {
     if (!got) return
     const blob = await toBlob(got.canvas)
-    if (isNative()) return void (await shareImage(blob, fileName, title).catch(() => 'none'))
+    if (isNative()) return void (await shareImage(blob, fileName, title, text).catch(() => 'none'))
     const a = document.createElement('a')
     a.href = URL.createObjectURL(blob)
     a.download = fileName
     document.body.appendChild(a)
     a.click()
     a.remove()
-  }, [got, fileName, title])
+  }, [got, fileName, title, text])
   const share = async () => {
     if (!got) return
     try {
-      if ((await shareImage(await toBlob(got.canvas), fileName, title)) === 'shared') return
+      if ((await shareImage(await toBlob(got.canvas), fileName, title, text)) === 'shared') return
     } catch {
       // handed over by download instead
     }

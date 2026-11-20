@@ -14,7 +14,14 @@
 // («١٢- عَنْ …», or «١٣١ عَنْ …» where the page lost the dash), the numbers run 1…M with no gap and no repeat, and the
 // script stops on anything else. The text is the page's words: the HTML marks removed, the spaces joined, the footnote
 // markers «(١)» of that page's footnotes taken out of the text (the footnotes are kept apart, in `notes`), and the
-// opening number left out (it is `n`). Nothing else is changed: the book's spelling and brackets stay as they are.
+// opening number left out (it is `n`). Nothing else is changed: the book's spelling and brackets stay as they are,
+// but for two cleanings Talal ordered (add-ons 0072-add224 and 0072-add225 §1):
+//   - the honorific Shamela draws with a symbol font, written as words where the page shows which it is: its code
+//     point (U+FD41–FD44, the ligatures «رضي الله عنه/عنها/عنهم/عنهما»). The book's 180 saved pages carry none: where
+//     the honorific stood, they have a plain «(» (U+0028), and Shamela's colouring span «c2» that starts at it is the
+//     colouring of bracketed text (all 397 such spans start with «(»), not a font. So no page shows which honorific it
+//     was, the «(» stays (never guessed), and each row keeping one is listed (`strays`, in data/qudsi-1.3.json);
+//   - no space before a mark of punctuation («)) .» → «)).»).
 //
 // The HadeethEnc match (add-on 0072-add218 §2: «by text and takhrij»): Arabic text with the marks, tatweel, hamza forms
 // and punctuation set aside; the share of word 3-grams of the shorter text found in the longer one; and the takhrij:
@@ -43,7 +50,25 @@ const unescape = (s) =>
     .replace(/&gt;/g, '>')
     .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
     .replace(/&amp;/g, '&')
-const plain = (h) => unescape(h.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim()
+/** The honorifics by their code points (Unicode 14: ARABIC LIGATURE RADI ALLAAHU ANH, ANHAA, ANHUM, ANHUMAA). */
+export const HONORIFICS = { '\uFD41': 'رضي الله عنه', '\uFD42': 'رضي الله عنها', '\uFD43': 'رضي الله عنهم', '\uFD44': 'رضي الله عنهما' }
+const words = (s) => s.replace(/[\uFD41-\uFD44]/g, (c) => ` ${HONORIFICS[c]} `)
+const plain = (h) => words(unescape(h.replace(/<[^>]+>/g, ''))).replace(/\s+/g, ' ').trim()
+/** No space before a mark of punctuation (add-on 0072-add225 §1). Line breaks between paragraphs stay. */
+export const tidy = (t) => t.replace(/[ \t]+([.,،؛:؟!])/g, '$1')
+const DIAC = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g
+/** A lone «(» (not one of «((» or «))») where the book's honorific stood (add-on 0072-add224): before «قال», «أن» or
+ *  «عن» (the check's own words), or before the narrator's other verbs here («يقول», «يحدث», «حدثه», «رفعه», «سمع») or a
+ *  comma, in any vocalisation. Each at its index, with the words before it. */
+export function strays(t) {
+  const out = []
+  for (let i = 0; i < t.length; i++) {
+    if (t[i] !== '(' || t[i - 1] === '(' || t[i + 1] === '(') continue
+    const next = t.slice(i + 1, i + 24).replace(DIAC, '').replace(/^[\s:]+/, '')
+    if (/^(?:[وف]?(?:قال|أن|عن)|يقول|يحدث|حدثه|رفعه|سمع|،)/.test(next)) out.push({ at: i, after: t.slice(0, i).trim().split(/\s+/).slice(-4).join(' ') })
+  }
+  return out
+}
 
 /** One page: its id, its printed number, its paragraphs (before the footnote line) and its footnotes by number. */
 export function readPage(html) {
@@ -316,7 +341,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   }
   const full = rows.map((r) => ({
     n: r.n,
-    text: r.text.join('\n'),
+    text: tidy(r.text.join('\n')),
     grade: r.grade,
     takhrij: r.takhrij,
     heading: r.heading,
@@ -324,13 +349,21 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     page_num: r.page_num,
     pages: r.pages,
     url: `https://shamela.ws/book/${BOOK}/${r.page_id}`,
-    more: r.more.length ? r.more : undefined,
+    more: r.more.length ? r.more.map((m) => ({ ...m, text: tidy(m.text) })) : undefined,
     notes: r.notes,
     hadeethenc: r.hadeethenc,
     nearest: r.nearest,
   }))
   fs.writeFileSync(path.join(ROOT, 'data/processed/qudsi-1.3.json'), JSON.stringify({ ...meta, rows: full }, null, 1) + '\n')
-  const list = full.map((r) => ({ n: r.n, grade: r.grade, takhrij: r.takhrij, page_num: r.page_num, url: r.url, hadeethenc: r.hadeethenc ? { id: r.hadeethenc.id, how: r.hadeethenc.how } : null }))
+  // add-on 0072-add224: the rows that keep a «(» where the honorific stood, the page not showing which it was
+  const strayOf = (r) => [
+    ...strays(r.text).map((x) => ({ in: 'text', after: x.after })),
+    ...(r.more ?? []).flatMap((m, k) => strays(m.text).map((x) => ({ in: `more.${k}`, after: x.after }))),
+  ]
+  const list = full.map((r) => {
+    const st = strayOf(r)
+    return { n: r.n, grade: r.grade, takhrij: r.takhrij, page_num: r.page_num, url: r.url, hadeethenc: r.hadeethenc ? { id: r.hadeethenc.id, how: r.hadeethenc.how } : null, ...(st.length ? { strays: st } : {}) }
+  })
   fs.writeFileSync(
     path.join(ROOT, 'data/qudsi-1.3.json'),
     JSON.stringify({ ...meta, _about: 'The list without the texts (they stay in data/processed/qudsi-1.3.json, outside git, CLAUDE.md §7). Written by scripts/ingest/qudsi-build.mjs.', rows: list }, null, 1) + '\n',
@@ -340,6 +373,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     JSON.stringify({ ...meta, _about: `The first 20 rows of data/processed/qudsi-1.3.json, whole (CLAUDE.md §7), from «${BOOK_TITLE}» لـ${BOOK_AUTHOR}، دار الصحابة للتراث، via al-Maktaba al-Shamila (shamela.ws/book/${BOOK}).`, rows: full.slice(0, 20) }, null, 1) + '\n',
   )
   const matched = full.filter((r) => r.hadeethenc).length
+  const left = list.filter((r) => r.strays)
+  const cps = pages.reduce((a, p) => a + (JSON.stringify([...p.paras, ...p.notes.values()]).match(/رضي الله عنه/g) ?? []).length, 0)
+  console.log(`honorifics: «رضي الله عنه…» unvocalised on the pages ${cps} times; a «(» left where the page does not show which: ${left.reduce((a, r) => a + r.strays.length, 0)} in ${left.length} rows`)
   for (const l of log) console.log(`note: ${l}`)
   console.log(`qudsi: M = ${full.length} (pages ${pages.length}); HadeethEnc matches ${matched}`)
 }

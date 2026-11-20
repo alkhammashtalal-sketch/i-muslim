@@ -191,7 +191,7 @@
   "features.names.text": "Un Nome di Allah ogni giorno nella pagina principale; la sua scheda apre la sua pagina con la sua prova dal Nobile Corano o dalla Sunna e, da lì, l’elenco di tutti i Nomi Più Belli.",
   "features.salaf.name": "Detti dei Salaf",
   "features.salaf.text": "Nella pagina principale, solo nell’interfaccia araba: un breve detto dei Salaf ogni giorno, con le sue parole tratte da libri classici di al-Maktaba al-Shamila, con chi lo ha detto, il libro, il volume e la pagina, e un link alla pagina. Non è tradotto, quindi non appare nelle altre lingue.",
-  "features.books.name": "Libri di credo",
+  "features.books.name": "Biblioteca del credo",
   "features.books.text": "al-Usul al-Thalatha, Shurut al-Salah, al-Qawaʿid al-Arbaʿ e Kitab al-Tawhid, così come sono in al-Maktaba al-Shamila, con un link a ogni pagina.",
   "features.starter.name": "Inizia da qui",
   "features.starter.text": "Per chi è nuovo all’Islam: dieci brevi passi, ognuno con una domanda a cui si risponde dalle fonti approvate.",
@@ -396,7 +396,7 @@
   "openInMushaf": "Apri nel Mushaf",
   "muyassarSource": "Fonte di al-Tafsir al-Muyassar (file del progetto) ↗",
   "tabQuran": "Il Nobile Corano",
-  "tabBooks": "Libri di aqida",
+  "tabBooks": "Biblioteca di aqida",
   "bookMeta": "{c} capitoli · {s} passi",
   "booksSourceNote": "Dello Sheikh Muhammad ibn ʿAbd al-Wahhab, da al-Maktaba al-Shamila, senza modifiche, con un link a ogni pagina.",
   "booksInArabic": "Questi libri sono mostrati in arabo, come nella loro fonte.",
@@ -2284,7 +2284,7 @@
   "starterSub": "Percorso iniziale · dieci passi",
   "starterTitle": "Nuovo all’Islam?\nInizia da qui",
   "quran": "Il Nobile\nCorano",
-  "aqeedah": "Libri di\ncredo",
+  "aqeedah": "Biblioteca\ndel credo",
   "occ.label": "Ricorrenza",
   "occ.names.ramadan": "Ramadan",
   "occ.names.eid_fitr": "Eid al-Fitr",
@@ -3128,6 +3128,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadith qudsi del giorno",
   "of": "{n} di {m}",
-  "source": "Al-Sahih al-Musnad: gli hadith qudsi autentici, di al-Adawi"
+  "count": "Hadith {n} di {m}"
  }
 }

@@ -12,11 +12,21 @@
 // is 23:23; 29:16 «ذلكم خير لكم إن كنتم تعلمون ما»). Those are judged by the window rule, and the human translation shown above
 // is the explained ayah's. When the row quotes it (`partialQuotes`: the span's Arabic, or a `humanQuotes` ayah of that reference), or when the
 // translation keeps its Arabic bytes (Urdu, Bengali, Hindi, a kept ayah).
+//
+// Decision 245 (b), as decision 201 (b) did for the own scan: a «و»/«ف» at the head of a run's first word is read without it, on the
+// Muyassar's side and on the ayah's (20:7 «فإن الله لا يخفى عليه شيء» is 3:5 «إن الله لا يخفى عليه شيء»), and a quote that says the run
+// with or without that letter declares it.
 import fs from 'node:fs'
 import path from 'node:path'
 import { MUYASSAR_DIR, MUYASSAR_LANGS } from './check.mjs'
 import { wordsOf, BREAK, keptIn } from './muyassar-hadith-scan.mjs'
 import { P } from './sources.mjs'
+
+/** The rules of the later decisions, each by its name, that a measurement may turn off (MUYASSAR_SCAN_OFF=name,name …): what a rule
+ *  brings is what goes when it is off. Read by this scan ('lead-conj') and the own scan. Empty in use. */
+export const SCAN_OFF = new Set(String(process.env.MUYASSAR_SCAN_OFF ?? '').split(',').filter(Boolean))
+/** Decision 245 (b): the word without a «و»/«ف» at its head (two letters left at least), or null. */
+export const leadBare = (w) => (!SCAN_OFF.has('lead-conj') && /^[وف]../.test(w ?? '') ? w.slice(1) : null)
 
 export const MIN_QURAN_RUN = 6
 /** Review 31: a run within this many word edits (a word added, dropped or changed) of the wording of the ayat the text explains
@@ -51,10 +61,15 @@ export function quranRunIndex(rows, n = MIN_QURAN_RUN) {
   let at = []
   const flush = () => {
     for (let i = 0; i + n <= ws.length; i++) {
-      const k = ws.slice(i, i + n).join(' ')
-      let s = idx.get(k)
-      if (!s) idx.set(k, (s = new Set()))
-      for (const a of new Set(at.slice(i, i + n))) s.add(`${sura}:${a}`)
+      // decision 245 (b): the key is read without the «و»/«ف» of its first word too
+      const keys = [ws.slice(i, i + n).join(' ')]
+      const b = leadBare(ws[i])
+      if (b) keys.push([b, ...ws.slice(i + 1, i + n)].join(' '))
+      for (const k of keys) {
+        let s = idx.get(k)
+        if (!s) idx.set(k, (s = new Set()))
+        for (const a of new Set(at.slice(i, i + n))) s.add(`${sura}:${a}`)
+      }
     }
   }
   for (const r of rows) {
@@ -98,6 +113,11 @@ export function quotedRun(words, q, n) {
   const sw = q.words
   const text = sw.join(' ')
   if (keptIn({ words }, text)) return true
+  // decision 245 (b): the run's first word, or the quote's, read without its «و»/«ف»
+  const bw = leadBare(words[0])
+  const bs = leadBare(sw[0])
+  if (bw && keptIn({ words: [bw, ...words.slice(1)] }, text)) return true
+  if (bs && (keptIn({ words }, [bs, ...sw.slice(1)].join(' ')) || (bw && keptIn({ words: [bw, ...words.slice(1)] }, [bs, ...sw.slice(1)].join(' '))))) return true
   const particle = (w) => words.length - 1 >= n && EDGE_PARTICLE.test(w ?? '')
   if (particle(words[0]) && keptIn({ words: words.slice(1) }, text)) return true
   if (particle(words[words.length - 1]) && keptIn({ words: words.slice(0, -1) }, text)) return true
@@ -119,8 +139,10 @@ function runsOf(ws, ref, idx, opts, n) {
   const hit = new Array(ws.length).fill(null)
   for (let i = 0; i + n <= ws.length; i++) {
     if (!solid(ws, i, n)) continue
-    const refs = idx.get(ws.slice(i, i + n).join(' '))
-    if (!refs) continue
+    // decision 245 (b): and the key without the «و»/«ف» of the Muyassar's first word
+    const b = leadBare(ws[i])
+    const refs = new Set([...(idx.get(ws.slice(i, i + n).join(' ')) ?? []), ...((b && idx.get([b, ...ws.slice(i + 1, i + n)].join(' '))) || [])])
+    if (!refs.size) continue
     const other = [...refs].filter((r) => r.split(':')[0] !== sura)
     if (!other.length) continue
     for (let j = i; j < i + n; j++) hit[j] = [...(hit[j] ?? []), ...other]

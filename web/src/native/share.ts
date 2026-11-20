@@ -41,13 +41,14 @@ const base64Of = (b: Blob) =>
   })
 
 /** An image (the ayah's card): in the app it is written to the app's cache folder and handed to the share sheet, which
- *  offers «Save Image» too; in a browser the Web Share API with files, where it can share files. */
-export async function shareImage(blob: Blob, fileName: string, title: string): Promise<Shared> {
+ *  offers «Save Image» too; in a browser the Web Share API with files, where it can share files. `text`, when given,
+ *  goes with the image (the qudsi card's reference, decision 256(ج)); without it nothing changes. */
+export async function shareImage(blob: Blob, fileName: string, title: string, text?: string): Promise<Shared> {
   if (isNative()) {
     const [{ Share }, { Filesystem, Directory }] = await Promise.all([import('@capacitor/share'), import('@capacitor/filesystem')])
     const { uri } = await Filesystem.writeFile({ path: `share/${fileName}`, data: await base64Of(blob), directory: Directory.Cache, recursive: true })
     try {
-      await Share.share({ title, files: [uri], dialogTitle: title })
+      await Share.share({ title, files: [uri], dialogTitle: title, ...(text ? { text } : {}) })
     } catch {
       // closed by the person
     }
@@ -57,7 +58,7 @@ export async function shareImage(blob: Blob, fileName: string, title: string): P
   const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean }
   if (!nav.share || !nav.canShare?.({ files: [file] })) return 'none'
   try {
-    await nav.share({ files: [file], title })
+    await nav.share({ files: [file], title, ...(text ? { text } : {}) })
   } catch {
     // dismissed
   }

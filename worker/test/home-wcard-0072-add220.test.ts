@@ -4,7 +4,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { countLine, foldedHadith, matnOf, narratorLine, nextPage, takhrijWords, wholeAyah, wholeSentence, lightOf } from '../../web/src/v2/home/wcard/wcard-model'
+import { countLine, foldedHadith, matnOf, nextPage, wholeAyah, wholeSentence, lightOf } from '../../web/src/v2/home/wcard/wcard-model'
 import { fitSize } from '../../web/src/v2/nav/bar-fit'
 import { placeStars } from '../../web/src/v2/daily/names/sky-stars'
 
@@ -55,19 +55,19 @@ describe('a folded card: the ayah whole or nothing, the hadith in whole sentence
   })
 })
 
-describe('the qudsi card (add225 §1): the narrator line from the text, the takhrij in words', () => {
-  it('the narrator line is the text’s own beginning, the honorific without the editor’s dashes', () => {
-    expect(narratorLine(QUDSI)).toBe('عَنْ أَبِي هُرَيْرَةَ رضي الله عنه')
-    expect(narratorLine('عن ابن عباس رضي الله عنهما قال: …')).toBe('عن ابن عباس رضي الله عنهما')
-    expect(narratorLine('قال رسول الله صلى الله عليه وسلم')).toBeNull()
-    // the data's own field first, once the qudsi branch sends it
-    expect(narratorLine(QUDSI, 'عن أبي هريرة رضي الله عنه')).toBe('عن أبي هريرة رضي الله عنه')
+describe('the qudsi card (add225 §1, decision 260(ج)): the Worker’s narrator, count and takhrij, no book', () => {
+  const src = read('src/v2/home/qudsi/QudsiOfDay.tsx')
+  it('the narrator line, the takhrij in words and «حديث N من M» come from the Worker’s fields and strings', () => {
+    expect(src).toMatch(/item\.narrator/)
+    expect(src).toMatch(/countLine\(s\.count, item\.n, day\.m/)
+    expect(src).toMatch(/takhrij: item\.takhrij/)
+    // no client-side guess of the narrator or a takhrij key (decision 253(ب))
+    expect(src).not.toMatch(/narratorLine|takhrijWords/)
   })
-  it('the takhrij in words: the data’s, else HadeethEnc’s attribution, never the code when either is there', () => {
-    expect(takhrijWords({ takhrij: '(خ، م)', takhrijWords: 'متفق عليه' })).toBe('متفق عليه')
-    expect(takhrijWords({ takhrij: '(خ، م)' }, 'متفق عليه')).toBe('متفق عليه')
-    expect(takhrijWords({ takhrij: 'رواه البخاري' })).toBe('رواه البخاري')
-    expect(takhrijWords({ takhrij: '(خ)' })).toBe('(خ)')
+  it('«شارك» sends the reference text with the image; no book, author or Shamela link', () => {
+    expect(src).toMatch(/text=\{qudsiShareText\(item, tr,/)
+    const code = src.replace(/^\s*\/\/.*$/gm, '')
+    expect(code).not.toMatch(/shamela|العدوي|الصحيح المسند/i)
   })
 })
 

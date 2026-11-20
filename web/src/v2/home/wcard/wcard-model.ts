@@ -54,32 +54,6 @@ export function wholeSentence(text: string, max = 150): string {
 /** The folded hadith: its matn when the text quotes it, else the text after its chain, as one whole sentence. */
 export const foldedHadith = (body: string, max = 150) => wholeSentence(matnOf(body) ?? body, max)
 
-// «عَنْ أَبِي هُرَيْرَةَ -رضي الله عنه- …»: the narrator's line is the text's beginning up to the honorific after the
-// companion's name, with the editor's dashes round the honorific left out (add-on 0072-add225 §1: the narrator line
-// from the text, the honorific written out).
-const HONORIFIC = /-?\s*(رضي الله عن(?:هما|هم|ها|ه)|رَضِيَ اللَّهُ عَنْ(?:هُمَا|هُمْ|هَا|هُ))\s*-?/u
-/** The narrator's line at the hadith's start («عن أبي هريرة رضي الله عنه»), or null when the text does not begin «عن …»
- *  with an honorific within its first words. The data's own `narrator` field, when the Worker sends it, comes first. */
-export function narratorLine(text: string, given?: string | null): string | null {
-  if (given?.trim()) return given.trim()
-  const t = text.trim()
-  if (!/^عَ?نْ?\s/u.test(t)) return null
-  const m = HONORIFIC.exec(t)
-  if (!m || m.index > 80) return null
-  const name = t.slice(0, m.index).trim()
-  return `${name} ${m[1]}`
-}
-
-/** The book's takhrij in words: the data's (add-on 0072-add225 §1, the qudsi branch writes it), else HadeethEnc's own
- *  attribution of the same hadith, else the takhrij as written. */
-export function takhrijWords(item: { takhrij: string; takhrijWords?: string | null }, heAttribution?: string | null): string {
-  const w = item.takhrijWords?.trim()
-  if (w) return w
-  const t = item.takhrij.trim()
-  if (t && !/^[(（]/.test(t)) return t
-  return heAttribution?.trim() || t
-}
-
 /** «N من M» with the numbers in the language's digits; null unless 1 ≤ n ≤ m, both from the data (never a number
  *  written here: add-on 0072-add220 §3 «Never hard-code M2»). */
 export function countLine(template: string, n: number | null | undefined, m: number | null | undefined, num: (x: number) => string): string | null {

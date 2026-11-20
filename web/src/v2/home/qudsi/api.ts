@@ -4,9 +4,10 @@ import { api } from '../../../api/base'
 import type { Hadith } from '../../hadith/api'
 
 export type QudsiMore = { text: string; takhrij?: string; grade?: string }
-/** The book's row: the hadith as al-ʿAdawi gives it, his grade and takhrij as written, what the entry adds, the
- *  printed page and the Shamela link. */
-export type QudsiItem = { n: number; text: string; grade: string; takhrij: string; more: QudsiMore[]; page_num: number; url: string }
+/** The day's hadith, without the book (add-on 0072-add225 §1): its text, its grade as written, its takhrij in words where
+ *  the key holds it («متفق عليه»), its narrator line for the folded card («عَنْ أَبِي هُرَيْرَةَ رضي الله عنه»), or null,
+ *  and what the entry adds. */
+export type QudsiItem = { n: number; text: string; grade: string; takhrij: string; narrator: string | null; more: QudsiMore[] }
 /** `he`: HadeethEnc's rows of the same hadith (its explanation, and its human translation outside Arabic), or null. */
 export type QudsiDay = { day: string; m: number; n: number | null; item: QudsiItem | null; he: { ar: Hadith; tr?: Hadith } | null }
 
@@ -22,4 +23,21 @@ export function getQudsiToday(lang: string): Promise<QudsiDay> {
     memo.set(lang, p)
   }
   return p
+}
+
+/** What «شارك» shares (add-on 0072-add225 §1): the hadith, its takhrij and grade as its reference, what the entry adds
+ *  with its own, the translation in the reader's language with its grade and attribution where there is one, and
+ *  HadeethEnc's name and link where it has the hadith (no book, author or Shamela link). In the app the share sheet
+ *  adds the app's line and the App Store link (../../../native/share-text.ts). Pure. */
+export function qudsiShareText(
+  item: Pick<QudsiItem, 'text' | 'takhrij' | 'grade' | 'more'>,
+  tr: { text: string; grade?: string | null; attribution?: string | null } | null,
+  source: { name: string; url: string } | null,
+): string {
+  const ref = (takhrij: string | undefined, grade: string | undefined) => [takhrij, grade].filter(Boolean).join(' — ')
+  const lines = [item.text, ref(item.takhrij, item.grade)]
+  for (const x of item.more) lines.push('', x.text, ...(x.grade ? [ref(x.takhrij, x.grade)] : []))
+  if (tr) lines.push('', tr.text, ...([tr.grade, tr.attribution].some(Boolean) ? [[tr.grade, tr.attribution].filter(Boolean).join(' · ')] : []))
+  if (source) lines.push(`${source.name} · ${source.url}`)
+  return lines.join('\n').trim()
 }

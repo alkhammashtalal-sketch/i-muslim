@@ -203,7 +203,7 @@ const en = {
 
   // Aqeedah library and starter path (command 10)
   tabQuran: "The Holy Quran",
-  tabBooks: "Aqeedah books",
+  tabBooks: "Aqeedah library",
   bookMeta: "{c} chapters · {s} passages",
   booksSourceNote: "By Shaykh Muhammad ibn ʿAbd al-Wahhab, from al-Maktaba al-Shamila, unchanged, with a link to every page.",
   booksInArabic: "These books are shown in Arabic, as in their source.",

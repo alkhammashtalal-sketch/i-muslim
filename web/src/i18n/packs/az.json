@@ -76,7 +76,7 @@
   "features.names.text": "Əsas səhifədə hər gün Allahın bir adı; onun kartı Qurani-Kərimdən və ya sünnədən dəlili ilə öz səhifəsini açır, oradan isə bütün gözəl adların siyahısı.",
   "features.salaf.name": "Sələfin sözləri",
   "features.salaf.text": "Əsas səhifədə, yalnız ərəb interfeysində: hər gün sələfin qısa bir sözü, əl-Məktəbə əş-Şamilədəki klassik kitablardan öz sözləri ilə, kimin dediyi, kitab, cild və səhifə, həmçinin səhifəyə keçid ilə. Tərcümə olunmur, ona görə də başqa dillərdə görünmür.",
-  "features.books.name": "Əqidə kitabları",
+  "features.books.name": "Əqidə kitabxanası",
   "features.books.text": "əl-Üsul əs-Sələsə, Şurut əs-Salat, əl-Qavaid əl-Ərbə və Kitab ət-Tövhid, əl-Məktəbə əş-Şamilədə olduğu kimi, hər səhifəyə keçidlə.",
   "features.starter.name": "Buradan başlayın",
   "features.starter.text": "İslama yeni gələnlər üçün: on qısa addım, hər birində təsdiqlənmiş mənbələrdən cavablandırılan bir sual.",
@@ -281,7 +281,7 @@
   "openInMushaf": "Müshəfdə aç",
   "muyassarSource": "ət-Təfsir əl-Müyəssərin mənbəyi (layihənin faylı) ↗",
   "tabQuran": "Qurani-Kərim",
-  "tabBooks": "Əqidə kitabları",
+  "tabBooks": "Əqidə kitabxanası",
   "bookMeta": "{c} fəsil · {s} parça",
   "booksSourceNote": "Şeyx Muhamməd ibn Əbdülvəhhabın əsəri, əl-Məktəbə əş-Şamilədən, dəyişdirilmədən, hər səhifəyə keçidlə.",
   "booksInArabic": "Bu kitablar mənbəyində olduğu kimi ərəbcə göstərilir.",
@@ -2159,7 +2159,7 @@
   "starterSub": "Başlanğıc yolu · on addım",
   "starterTitle": "İslama yenisiniz?\nBuradan başlayın",
   "quran": "Qurani-\nKərim",
-  "aqeedah": "Əqidə\nkitabları",
+  "aqeedah": "Əqidə\nkitabxanası",
   "occ.label": "Mərasim",
   "occ.names.ramadan": "Ramazan",
   "occ.names.eid_fitr": "Ramazan bayramı",
@@ -2999,6 +2999,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Günün qüdsi hədisi",
   "of": "{m} hədisdən {n}",
-  "source": "Əs-Səhih əl-Müsnəd: səhih qüdsi hədislər, əl-Ədəvi"
+  "count": "{m} hədisdən {n}-ci hədis"
  }
 }
