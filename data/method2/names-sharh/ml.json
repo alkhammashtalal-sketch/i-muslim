@@ -5544,7 +5544,14 @@
       "fixed": true,
       "note": "basis: Kunhi's 25:58 span is accusative («ജീവിച്ചിരിക്കുന്നവനെ»), so our «ശേഷിക്കുന്നത്:» (what remains:) left the case hanging; «… ഒഴികെ ഒന്നും ശേഷിക്കുന്നില്ല» (nothing remains but …) takes the accusative and says what the scholar says after «all on earth perishes» (16.deep.3)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, independent cross-check (ml), decision 169",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "fail",
+      "note": "fail: the Arabic quote «ليس بعده شيء» is not the hadith's letters. Hadith 6335 (ar) has «فليس بعدك شيء» (HadeethEnc en: «there is nothing after You»); «بعده» is the item's own wording, not a contiguous part of the text. Basis (25:58 span, Kunhi) checks out: letters match, meaning holds. Not fixed."
+     }
     },
     {
      "id": "name-16.easy.1",
@@ -12798,7 +12805,14 @@
       ]
      },
      "translatorBack": "«Indeed Allah is the Provider» that is: abundant in provision, who: «no creature on the earth», and not in the sky, {3}",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, independent cross-check (ml), decision 169",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "3 Kunhi spans (51:58, 11:6 x2) are contiguous in malayalam_kunhi (ZWJ/ZWNJ ignored); frames add only «അതായത്» (= أي) and the sky clause (= ولا في السماء); meaning complete, no attribute weakened."
+     }
     },
     {
      "id": "name-38.easy.0",
@@ -15077,7 +15091,14 @@
       "fixed": true,
       "note": "item: Kunhi's 60:5 «തീര്‍ച്ചയായും നീ തന്നെയാണ് പ്രതാപിയും യുക്തിമാനും» carried «യുക്തിമാനും» (al-Hakim), which the scholar does not say here; the span now stops at «പ്രതാപിയും» (a whole word, its «-ഉം» joining the scholar's «القاهر لكل شيء», as in 6.meaning.2), and «ربنا» is the vocative, one word outside the quote (decisions 71, 193 (د)), in Kunhi's own form «ഞങ്ങളുടെ രക്ഷിതാവേ»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, independent cross-check (ml), decision 169",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Span is contiguous in Kunhi 60:5 (stops before «യുക്തിമാനും»); «ഞങ്ങളുടെ രക്ഷിതാവേ» = ربنا outside the quote, «എല്ലാറ്റിനെയും അടക്കിഭരിക്കുന്നവനും» = القاهر لكل شيء; nothing added or dropped."
+     }
     },
     {
      "id": "name-45.deep.5",
@@ -19067,7 +19088,14 @@
       "fixed": true,
       "note": "item: rewritten in full: the draft's subject was «that this would be one's state and description» (ഇതായിരിക്കും … എന്നത്), which is not what is «better»; the One whose state and description this is, is better than the scattered gods"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, independent cross-check (ml), decision 169",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quotes. Subject is now the One whose state and description this is, better than the scattered gods that are mere names, no perfection, no acts; says its Arabic."
+     }
     },
     {
      "id": "name-58.deep.3",
@@ -25600,7 +25628,14 @@
       "fixed": true,
       "note": "item: «الذي يحبه أحبابه» is the One whom His beloved love; «… സ്നേഹിക്കുന്നവൻ» could be read «the One who loves»; now with «അവനെ» (Him) as the object"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, independent cross-check (ml), decision 169",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quotes. His beloved love Him with a love nothing resembles; «الذي يحبه أحبابه» carried by the object «അവനെ»; nothing added or dropped."
+     }
     },
     {
      "id": "name-79.easy.0",
@@ -27682,7 +27717,14 @@
       "note": "item: the translator's fail is lifted (decision 190, point 2; as ta, hi, id): HadeethEnc's Malayalam of 5499 «ഇരുകരങ്ങൾ തന്നിലേക്ക് ഉയർത്തിയാൽ അവ ശൂന്യമായി മടക്കുന്നതിൽ നിന്ന്» says the run, and its «ശൂന്യമായി» (empty, the hadith's «صفرا») says as-Sa'di's own synonym «خائبتين» that follows the run in the same sentence, so nothing is added; our «ഖാഇബതൈൻ (…)» after it, which said the word twice, is out, and «ممن مدّ» is our «ഒരാൾ» (one) with the span's «ഉയർത്തിയാൽ»"
      },
      "translatorBack": "He is modest before the one who stretched out: {1}; khaibatayn (empty-handed).",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, independent cross-check (ml), decision 169",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Span is contiguous in HadeethEnc ml 5499 (ZWJ/ZWNJ ignored), used in item and basis; HadeethEnc's «ശൂന്യമായി» = «صفرا», covering «خائبتين»; frames «ഒരാൾ» and the basis clause on inviting and promising an answer match the Arabic; no word of ours translates a quote word."
+     }
     },
     {
      "id": "name-85.deep.1",
