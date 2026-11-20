@@ -7337,7 +7337,14 @@
             "fixed": true,
             "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («Ta Parole est la vérité»), our «… is the truth» before the colon taken out; the rest as reviewed"
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is HadeethEnc's own span of 8285 in the language, letter for letter in data/raw/hadeethenc/fr/8285.json, and says only «وقولك الحق»; the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates «قولك» or «الحق» outside the quote; 41:42 quote unchanged; grammar fine."
+          }
         },
         {
           "id": "name-25.deep.3",

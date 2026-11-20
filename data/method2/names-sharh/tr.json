@@ -7462,7 +7462,14 @@
             "fixed": true,
             "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; HadeethEnc's Turkish of 8285 joins the clause with the next one («sözün de vaadin de haktır»: your word and your promise are true), so no span says «وقولُك الحقُّ» alone without the promise, so the words stay Arabic with HadeethEnc's English «Your speech is the Truth» beside (decision 135 (ب)); our «… is the truth» before the colon taken out; the rest as reviewed"
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is the Arabic «وقولُك الحقُّ» exactly. Judgment confirmed: Turkish 8285 reads «Sen Hak'sın, sözün de vaadin de haktır», one span joining «قولك» and «وعدك», so no Turkish span says the run alone; the Arabic stays. The rest (Söylediğin doğru, hak ve adildir) says what the Arabic item says; 41:42 quote unchanged; grammar fine."
+          }
         },
         {
           "id": "name-25.deep.3",

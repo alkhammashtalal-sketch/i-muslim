@@ -8560,7 +8560,14 @@
               "41:42 [1]"
             ]
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is the Arabic «وقولُك الحقُّ» exactly (no human 8285 text in the language in data/raw); the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates the run; 41:42 quote unchanged; grammar fine."
+          }
         },
         {
           "id": "name-25.deep.3",
