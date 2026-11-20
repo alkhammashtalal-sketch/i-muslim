@@ -17540,6 +17540,659 @@
    "reviewer": null
   },
   {
+   "id": "quran:8:46",
+   "ar": "والتزموا طاعة الله وطاعة رسوله في كل أحوالكم، ولا تختلفوا فتتفرق كلمتكم وتختلف قلوبكم، فتضعفوا وتذهب قوتكم ونصركم، واصبروا عند لقاه العدو. إن الله مع الصابرين بالعون والنصر والتأييد، ولن يخذلهم.",
+   "sentences": [
+    "E mantende a obediência a Allah e a obediência ao Seu Mensageiro em todas as vossas condições, e não divirjais, pois então se dividirá a vossa palavra e discordarão os vossos corações, e enfraquecereis e se irá a vossa força e a vossa vitória, e sede pacientes no encontro com o inimigo.",
+    "Por certo, Allah está com os perseverantes com ajuda, vitória e apoio, e não os abandonará."
+   ],
+   "text": "E mantende a obediência a Allah e a obediência ao Seu Mensageiro em todas as vossas condições, e não divirjais, pois então se dividirá a vossa palavra e discordarão os vossos corações, e enfraquecereis e se irá a vossa força e a vossa vitória, e sede pacientes no encontro com o inimigo. Por certo, Allah está com os perseverantes com ajuda, vitória e apoio, e não os abandonará.",
+   "backSentences": [
+    "And keep obedience to Allah and obedience to His Messenger in all your conditions, and do not differ, for then your word will be divided and your hearts will disagree, and you will weaken and your strength and your victory will go, and be patient when meeting the enemy.",
+    "Indeed, Allah is with the patient with help, victory and support, and will not abandon them."
+   ],
+   "backTranslation": "And keep obedience to Allah and obedience to His Messenger in all your conditions, and do not differ, for then your word will be divided and your hearts will disagree, and you will weaken and your strength and your victory will go, and be patient when meeting the enemy. Indeed, Allah is with the patient with help, victory and support, and will not abandon them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:50",
+   "ar": "ولو تعاين -أيها الرسول- حال قبض الملائكة أرواح الكفار وانتزاعها، وهم يضربون وجوههم في حال إقبالهم، ويضربون ظهورهم في حال فرارهم، ويقولون لهم: ذوقوا العذاب المحرق، لرأيت أمرًا عظيمًا، وهذا السياق وإن كان سببه وقعة \"بدر\"، ولكنه عام في حق كلِّ كافر.",
+   "sentences": [
+    "E se visses – ó Mensageiro – a condição dos anjos ao tomarem as almas dos descrentes e arrancá-las, e eles lhes batendo nos rostos quando avançam, e batendo-lhes nas costas quando fogem, e dizem-lhes: provai o castigo que queima, terias visto uma coisa grandiosa; e este contexto, embora a sua causa tenha sido a batalha de Badr, é geral quanto a todo descrente."
+   ],
+   "text": "E se visses – ó Mensageiro – a condição dos anjos ao tomarem as almas dos descrentes e arrancá-las, e eles lhes batendo nos rostos quando avançam, e batendo-lhes nas costas quando fogem, e dizem-lhes: provai o castigo que queima, terias visto uma coisa grandiosa; e este contexto, embora a sua causa tenha sido a batalha de Badr, é geral quanto a todo descrente.",
+   "backSentences": [
+    "And if you were to see - O Messenger - the condition of the angels as they take the souls of the disbelievers and pull them out, striking their faces when they advance, and striking their backs when they flee, and saying to them: taste the burning punishment, you would have seen a tremendous thing; and this context, although its cause was the battle of Badr, is general with regard to every disbeliever."
+   ],
+   "backTranslation": "And if you were to see - O Messenger - the condition of the angels as they take the souls of the disbelievers and pull them out, striking their faces when they advance, and striking their backs when they flee, and saying to them: taste the burning punishment, you would have seen a tremendous thing; and this context, although its cause was the battle of Badr, is general with regard to every disbeliever.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.malaikah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:51",
+   "ar": "ذلك الجزاء الذي أصاب المشركين فبسبب أعمالهم السيئة في حياتهم الدنيا، ولا يظلم الله أحدًا من خَلْقه مثقال ذرة، بل هو الحَكَمُ العدل الذي لا يجور.",
+   "sentences": [
+    "Aquela retribuição que atingiu os idólatras é por causa das suas más ações na sua vida mundana, e Allah não oprime ninguém dentre a Sua criação, nem do peso de um átomo, antes Ele é o Árbitro justo, que não comete injustiça."
+   ],
+   "text": "Aquela retribuição que atingiu os idólatras é por causa das suas más ações na sua vida mundana, e Allah não oprime ninguém dentre a Sua criação, nem do peso de um átomo, antes Ele é o Árbitro justo, que não comete injustiça.",
+   "backSentences": [
+    "That recompense that befell the idolaters is because of their evil deeds in their worldly life, and Allah does not wrong anyone among His creation, even the weight of an atom, rather He is the just Judge who does no injustice."
+   ],
+   "backTranslation": "That recompense that befell the idolaters is because of their evil deeds in their worldly life, and Allah does not wrong anyone among His creation, even the weight of an atom, rather He is the just Judge who does no injustice.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:52",
+   "ar": "إنَّ ما نزل بالمشركين يومئذ سُنَّة الله في عقاب الطغاة من الأمم السابقة من أمثال فرعون والسابقين له، عندما كذَّبوا رسل الله وجحدوا آياته، فإن الله أنزل بهم عقابه بسبب ذنوبهم. إن الله قوي لا يُقْهر، شديد العقاب لمن عصاه ولم يتب من ذنبه.",
+   "sentences": [
+    "O que desceu sobre os idólatras nesse dia é o proceder de Allah no castigo dos tiranos das nações anteriores, como Faraó e os que o precederam, quando desmentiram os mensageiros de Allah e negaram os Seus sinais, então Allah fez descer sobre eles o Seu castigo por causa dos seus pecados.",
+    "Por certo, Allah é Forte, que não é vencido, Veemente na punição para quem Lhe desobedeceu e não se arrependeu do seu pecado."
+   ],
+   "text": "O que desceu sobre os idólatras nesse dia é o proceder de Allah no castigo dos tiranos das nações anteriores, como Faraó e os que o precederam, quando desmentiram os mensageiros de Allah e negaram os Seus sinais, então Allah fez descer sobre eles o Seu castigo por causa dos seus pecados. Por certo, Allah é Forte, que não é vencido, Veemente na punição para quem Lhe desobedeceu e não se arrependeu do seu pecado.",
+   "backSentences": [
+    "What came down on the idolaters that day is the way of Allah in punishing the tyrants of earlier nations, like Pharaoh and those before him, when they denied the messengers of Allah and rejected His signs, so Allah sent down His punishment upon them because of their sins.",
+    "Indeed, Allah is Strong, who is not overcome, Severe in punishment for whoever disobeyed Him and did not repent of his sin."
+   ],
+   "backTranslation": "What came down on the idolaters that day is the way of Allah in punishing the tyrants of earlier nations, like Pharaoh and those before him, when they denied the messengers of Allah and rejected His signs, so Allah sent down His punishment upon them because of their sins. Indeed, Allah is Strong, who is not overcome, Severe in punishment for whoever disobeyed Him and did not repent of his sin.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:54",
+   "ar": "شأن هؤلاء الكافرين في ذلك كشأن آل فرعون الذين كذبوا موسى، وشأن الذين كذبوا رسلهم من الأمم السابقة فأهلكهم الله بسبب ذنوبهم، وأغرق آل فرعون في البحر، وكل منهم كان فاعلا ما لم يكن له فِعْلُه من تكذيبهم رسل الله وجحودهم آياته، وإشراكهم في العبادة غيره.",
+   "sentences": [
+    "A condição destes descrentes nisso é como a condição do povo de Faraó, que desmentiram Moisés, e a condição dos que desmentiram os seus mensageiros dentre as nações anteriores, e Allah aniquilou-os por causa dos seus pecados, e afogou o povo de Faraó no mar, e cada um deles cometeu o que não lhe era lícito cometer, de desmentirem os mensageiros de Allah e negarem os Seus sinais e associarem na adoração outro que Ele."
+   ],
+   "text": "A condição destes descrentes nisso é como a condição do povo de Faraó, que desmentiram Moisés, e a condição dos que desmentiram os seus mensageiros dentre as nações anteriores, e Allah aniquilou-os por causa dos seus pecados, e afogou o povo de Faraó no mar, e cada um deles cometeu o que não lhe era lícito cometer, de desmentirem os mensageiros de Allah e negarem os Seus sinais e associarem na adoração outro que Ele.",
+   "backSentences": [
+    "The condition of these disbelievers in that is like the condition of the people of Pharaoh, who denied Moses, and the condition of those who denied their messengers among earlier nations, and Allah destroyed them because of their sins, and drowned the people of Pharaoh in the sea, and each of them did what it was not permitted for him to do, of denying the messengers of Allah and rejecting His signs and associating in worship another than Him."
+   ],
+   "backTranslation": "The condition of these disbelievers in that is like the condition of the people of Pharaoh, who denied Moses, and the condition of those who denied their messengers among earlier nations, and Allah destroyed them because of their sins, and drowned the people of Pharaoh in the sea, and each of them did what it was not permitted for him to do, of denying the messengers of Allah and rejecting His signs and associating in worship another than Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.ibadah",
+    "m.kuffar",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:55",
+   "ar": "إن شر ما دبَّ على الأرض عند الله الكفار المصرُّون على الكفر، فهم لا يصدقون رسل الله، ولا يُقرون بوحدانيته، ولا يتبعون شرعه.",
+   "sentences": [
+    "Por certo, o pior do que se move sobre a terra junto a Allah são os descrentes que persistem na descrença, pois não aceitam como verdadeiros os mensageiros de Allah, nem reconhecem a Sua unicidade, nem seguem a Sua lei."
+   ],
+   "text": "Por certo, o pior do que se move sobre a terra junto a Allah são os descrentes que persistem na descrença, pois não aceitam como verdadeiros os mensageiros de Allah, nem reconhecem a Sua unicidade, nem seguem a Sua lei.",
+   "backSentences": [
+    "Indeed, the worst of what moves on the earth with Allah are the disbelievers who persist in disbelief, for they do not accept the messengers of Allah as truthful, nor acknowledge His oneness, nor follow His law."
+   ],
+   "backTranslation": "Indeed, the worst of what moves on the earth with Allah are the disbelievers who persist in disbelief, for they do not accept the messengers of Allah as truthful, nor acknowledge His oneness, nor follow His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:57",
+   "ar": "فإن واجهت هؤلاء الناقضين للعهود والمواثيق في المعركة، فأنزِلْ بهم من العذاب ما يُدْخل الرعب في قلوب الآخرين، ويشتت جموعهم؛ لعلهم يذّكرون، فلا يجترئون على مثل الذي أقدم عليه السابقون.",
+   "sentences": [
+    "Se enfrentares estes quebradores de pactos e promessas no combate, faz cair sobre eles o castigo que mete pavor nos corações dos outros e dispersa os seus bandos;",
+    "para que se lembrem e não ousem fazer o que fizeram os anteriores."
+   ],
+   "text": "Se enfrentares estes quebradores de pactos e promessas no combate, faz cair sobre eles o castigo que mete pavor nos corações dos outros e dispersa os seus bandos; para que se lembrem e não ousem fazer o que fizeram os anteriores.",
+   "backSentences": [
+    "If you face these breakers of covenants and promises in battle, bring down upon them the punishment that puts terror in the hearts of others and scatters their crowds;",
+    "so that they remember and do not dare to do what the earlier ones did."
+   ],
+   "backTranslation": "If you face these breakers of covenants and promises in battle, bring down upon them the punishment that puts terror in the hearts of others and scatters their crowds; so that they remember and do not dare to do what the earlier ones did.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:58",
+   "ar": "وإن خفت -أيها الرسول- من قومٍ خيانة ظهرت بوادرها فألق إليهم عهدهم، كي يكون الطرفان مستويين في العلم بأنه لا عهد بعد اليوم. إن الله لا يحب الخائنين في عهودهم الناقضين للعهد والميثاق.",
+   "sentences": [
+    "E se temeres – ó Mensageiro – de um povo traição cujos sinais se manifestaram, atira-lhes o seu pacto, para que as duas partes fiquem iguais no saber de que não há pacto depois de hoje.",
+    "Por certo, Allah não ama os traidores nos seus pactos, os quebrantadores do pacto e da promessa."
+   ],
+   "text": "E se temeres – ó Mensageiro – de um povo traição cujos sinais se manifestaram, atira-lhes o seu pacto, para que as duas partes fiquem iguais no saber de que não há pacto depois de hoje. Por certo, Allah não ama os traidores nos seus pactos, os quebrantadores do pacto e da promessa.",
+   "backSentences": [
+    "And if you fear - O Messenger - treachery from a people whose signs have appeared, throw back to them their covenant, so that the two parties are equal in knowing that there is no covenant after today.",
+    "Indeed, Allah does not love the treacherous in their covenants, those who break the covenant and the promise."
+   ],
+   "backTranslation": "And if you fear - O Messenger - treachery from a people whose signs have appeared, throw back to them their covenant, so that the two parties are equal in knowing that there is no covenant after today. Indeed, Allah does not love the treacherous in their covenants, those who break the covenant and the promise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:60",
+   "ar": "وأعدُّوا - يا معشر المسلمين - لمواجهة أعدائكم كل ما تقدرون عليه مِن عدد وعدة، لتُدْخلوا بذلك الرهبة في قلوب أعداء الله وأعدائكم المتربصين بكم، وتخيفوا آخرين لا تظهر لكم عداوتهم الآن، لكن الله يعلمهم ويعلم ما يضمرونه. وما تبذلوا من مال وغيره في سبيل الله قليلا أو كثيرًا يخلفه الله عليكم في الدنيا، ويدخر لكم ثوابه إلى يوم القيامة، وأنتم لا تُنْقصون من أجر ذلك شيئًا.",
+   "sentences": [
+    "E preparai – ó comunidade dos muçulmanos – para enfrentar os vossos inimigos tudo o que puderdes de número e de equipamento, para meterdes com isso temor nos corações dos inimigos de Allah e dos vossos inimigos que vos espreitam, e atemorizardes outros cuja inimizade não se manifesta a vós agora, mas Allah conhece-os e conhece o que escondem.",
+    "E o que despenderdes de bens e outras coisas no caminho de Allah, pouco ou muito, Allah vo-lo repõe neste mundo, e reserva-vos a sua recompensa até ao Dia da Ressurreição, e não sereis diminuídos em nada do prémio disso."
+   ],
+   "text": "E preparai – ó comunidade dos muçulmanos – para enfrentar os vossos inimigos tudo o que puderdes de número e de equipamento, para meterdes com isso temor nos corações dos inimigos de Allah e dos vossos inimigos que vos espreitam, e atemorizardes outros cuja inimizade não se manifesta a vós agora, mas Allah conhece-os e conhece o que escondem. E o que despenderdes de bens e outras coisas no caminho de Allah, pouco ou muito, Allah vo-lo repõe neste mundo, e reserva-vos a sua recompensa até ao Dia da Ressurreição, e não sereis diminuídos em nada do prémio disso.",
+   "backSentences": [
+    "And prepare - O community of Muslims - to face your enemies all that you are able of numbers and equipment, to put fear with that in the hearts of the enemies of Allah and your enemies who lie in wait for you, and to frighten others whose enmity does not appear to you now, but Allah knows them and knows what they conceal.",
+    "And whatever you give of wealth and other things in the cause of Allah, little or much, Allah replaces it for you in this world, and stores up its reward for you until the Day of Resurrection, and you will not be diminished in anything of the reward for it."
+   ],
+   "backTranslation": "And prepare - O community of Muslims - to face your enemies all that you are able of numbers and equipment, to put fear with that in the hearts of the enemies of Allah and your enemies who lie in wait for you, and to frighten others whose enmity does not appear to you now, but Allah knows them and knows what they conceal. And whatever you give of wealth and other things in the cause of Allah, little or much, Allah replaces it for you in this world, and stores up its reward for you until the Day of Resurrection, and you will not be diminished in anything of the reward for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:61",
+   "ar": "وإن مالوا إلى ترك الحرب ورغبوا في مسالمتكم فمِلْ إلى ذلك -أيها النبي- وفَوِّضْ أمرك إلى الله، وثق به. إنه هو السميع لأقوالهم، العليم بنيَّاتهم.",
+   "sentences": [
+    "E se se inclinarem a deixar a guerra e desejarem fazer a paz convosco, inclina-te a isso – ó Profeta – e confia o teu assunto a Allah e tem confiança Nele.",
+    "Por certo, Ele é Oniouvinte das suas palavras, Onisciente das suas intenções."
+   ],
+   "text": "E se se inclinarem a deixar a guerra e desejarem fazer a paz convosco, inclina-te a isso – ó Profeta – e confia o teu assunto a Allah e tem confiança Nele. Por certo, Ele é Oniouvinte das suas palavras, Onisciente das suas intenções.",
+   "backSentences": [
+    "And if they incline to leaving the war and desire making peace with you, incline to that - O Prophet - and entrust your affair to Allah and have trust in Him.",
+    "Indeed, He is All-Hearing of their words, All-Knowing of their intentions."
+   ],
+   "backTranslation": "And if they incline to leaving the war and desire making peace with you, incline to that - O Prophet - and entrust your affair to Allah and have trust in Him. Indeed, He is All-Hearing of their words, All-Knowing of their intentions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:64",
+   "ar": "يا أيها النبي إن الله كافيك، وكافي الذين معك من المؤمنين شرَّ أعدائكم.",
+   "sentences": [
+    "Ó Profeta, por certo, Allah basta-te, e basta aos que estão contigo dentre os crentes contra o mal dos vossos inimigos."
+   ],
+   "text": "Ó Profeta, por certo, Allah basta-te, e basta aos que estão contigo dentre os crentes contra o mal dos vossos inimigos.",
+   "backSentences": [
+    "O Prophet, indeed, Allah suffices you, and suffices those with you among the believers against the evil of your enemies."
+   ],
+   "backTranslation": "O Prophet, indeed, Allah suffices you, and suffices those with you among the believers against the evil of your enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:65",
+   "ar": "يا أيها النبي حُثَّ المؤمنين بك على القتال، إن يكن منكم عشرون صابرون عند لقاء العدو يغلبوا مائتين منهم، فإن يكن منكم مائة مجاهدة صابرة يغلبوا ألفًا من الكفار؛ لأنهم قوم لا عِلْم ولا فهم عندهم لما أعدَّ الله للمجاهدين في سبيله، فهم يقاتلون من أجل العلو في الأرض والفساد فيها.",
+   "sentences": [
+    "Ó Profeta, incita os crentes em ti “ao combate. Se há, entre vós, vinte homens perseverantes” [8:65, tradução do significado, Nasr] no encontro com o inimigo, vencerão duzentos deles, e se houver entre vós cem combatentes perseverantes, vencerão mil dos descrentes;",
+    "porque são um povo sem ciência nem entendimento do que Allah preparou para os que combatem no Seu caminho, pois combatem em busca de superioridade na terra e de corrupção nela."
+   ],
+   "text": "Ó Profeta, incita os crentes em ti “ao combate. Se há, entre vós, vinte homens perseverantes” [8:65, tradução do significado, Nasr] no encontro com o inimigo, vencerão duzentos deles, e se houver entre vós cem combatentes perseverantes, vencerão mil dos descrentes; porque são um povo sem ciência nem entendimento do que Allah preparou para os que combatem no Seu caminho, pois combatem em busca de superioridade na terra e de corrupção nela.",
+   "backSentences": [
+    "O Prophet, urge the believers in you \"to fight. If there are among you twenty patient men\" on meeting the enemy, they will overcome two hundred of them, and if there are among you a hundred patient fighters, they will overcome a thousand of the disbelievers;",
+    "because they are a people with no knowledge or understanding of what Allah has prepared for those who fight in His cause, for they fight for superiority on earth and corruption in it."
+   ],
+   "backTranslation": "O Prophet, urge the believers in you \"to fight. If there are among you twenty patient men\" on meeting the enemy, they will overcome two hundred of them, and if there are among you a hundred patient fighters, they will overcome a thousand of the disbelievers; because they are a people with no knowledge or understanding of what Allah has prepared for those who fight in His cause, for they fight for superiority on earth and corruption in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:65",
+     "sura": 8,
+     "aya": 65,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "ao combate. Se há, entre vós, vinte homens perseverantes",
+     "ar": "عَلَى الْقِتَالِ ۚ إِن يَكُن مِّنكُمْ عِشْرُونَ صَابِرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:66",
+   "ar": "الآن خفف الله عنكم أيها المؤمنون لما فيكم من الضعف، فإن يكن منكم مائة صابرة يغلبوا مائتين من الكافرين، وإن يكن منكم ألف يغلبوا ألفين منهم بإذن الله تعالى. والله مع الصابرين بتأييده ونصره.",
+   "sentences": [
+    "Agora Allah aliviou-vos – ó crentes – por causa da fraqueza que há em vós: “Então, se há entre vós, cem homens perseverantes, vencerão duzentos” [8:66, tradução do significado, Nasr] dos descrentes, “E se há entre vós, mil, vencerão dois mil” [8:66, tradução do significado, Nasr] deles, com a permissão de Allah, o Altíssimo.",
+    "E Allah está com os perseverantes com o Seu apoio e a Sua vitória."
+   ],
+   "text": "Agora Allah aliviou-vos – ó crentes – por causa da fraqueza que há em vós: “Então, se há entre vós, cem homens perseverantes, vencerão duzentos” [8:66, tradução do significado, Nasr] dos descrentes, “E se há entre vós, mil, vencerão dois mil” [8:66, tradução do significado, Nasr] deles, com a permissão de Allah, o Altíssimo. E Allah está com os perseverantes com o Seu apoio e a Sua vitória.",
+   "backSentences": [
+    "Now Allah has lightened it for you - O believers - because of the weakness in you: \"so, if there are among you a hundred patient men, they will overcome two hundred\" of the disbelievers, \"and if there are among you a thousand, they will overcome two thousand\" of them, by the permission of Allah, the Most High.",
+    "And Allah is with the patient with His support and His victory."
+   ],
+   "backTranslation": "Now Allah has lightened it for you - O believers - because of the weakness in you: \"so, if there are among you a hundred patient men, they will overcome two hundred\" of the disbelievers, \"and if there are among you a thousand, they will overcome two thousand\" of them, by the permission of Allah, the Most High. And Allah is with the patient with His support and His victory.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:66",
+     "sura": 8,
+     "aya": 66,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, se há entre vós, cem homens perseverantes, vencerão duzentos",
+     "ar": "فَإِن يَكُن مِّنكُم مِّائَةٌ صَابِرَةٌ يَغْلِبُوا مِائَتَيْنِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:66",
+     "sura": 8,
+     "aya": 66,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E se há entre vós, mil, vencerão dois mil",
+     "ar": "وَإِن يَكُن مِّنكُمْ أَلْفٌ يَغْلِبُوا أَلْفَيْنِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:67",
+   "ar": "لا ينبغي لنبي أن يكون له أسرى مِن أعدائه حتى يبالغ في القتل؛ لإدخال الرعب في قلوبهم ويوطد دعائم الدين، تريدون -يا معشر المسلمين- بأخذكم الفداء من أسرى \"بدر\" متاع الدنيا، والله يريد إظهار دينه الذي به تدرك الآخرة. والله عزيز لا يُقْهر، حكيم في شرعه.",
+   "sentences": [
+    "Não convém a um profeta ter cativos dentre os seus inimigos até que seja rigoroso na matança;",
+    "para meter temor nos corações deles e consolidar os pilares da religião; desejais – ó comunidade dos muçulmanos – com a vossa tomada de resgate dos cativos de Badr os bens do mundo, e Allah deseja manifestar a Sua religião, pela qual se alcança a Outra Vida.",
+    "E Allah é Todo-Poderoso, que não é vencido, Sábio na Sua lei."
+   ],
+   "text": "Não convém a um profeta ter cativos dentre os seus inimigos até que seja rigoroso na matança; para meter temor nos corações deles e consolidar os pilares da religião; desejais – ó comunidade dos muçulmanos – com a vossa tomada de resgate dos cativos de Badr os bens do mundo, e Allah deseja manifestar a Sua religião, pela qual se alcança a Outra Vida. E Allah é Todo-Poderoso, que não é vencido, Sábio na Sua lei.",
+   "backSentences": [
+    "It is not fitting for a prophet to have captives from among his enemies until he is severe in the killing;",
+    "to put fear in their hearts and consolidate the pillars of the religion; you desire - O community of Muslims - by your taking ransom from the captives of Badr the goods of the world, and Allah desires to manifest His religion, by which the Other Life is attained.",
+    "And Allah is Mighty, who is not overcome, Wise in His law."
+   ],
+   "backTranslation": "It is not fitting for a prophet to have captives from among his enemies until he is severe in the killing; to put fear in their hearts and consolidate the pillars of the religion; you desire - O community of Muslims - by your taking ransom from the captives of Badr the goods of the world, and Allah desires to manifest His religion, by which the Other Life is attained. And Allah is Mighty, who is not overcome, Wise in His law.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:69",
+   "ar": "فكلوا من الغنائم وفداء الأسرى فهو حلال طيب، وحافظوا على أحكام دين الله وتشريعاته. إن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Comei, pois, dos despojos e dos resgates dos cativos, que é lícito e bom, e mantende os preceitos da religião de Allah e as Suas legislações.",
+    "Por certo, Allah é Perdoador para com os Seus servos, Misericordiador para com eles."
+   ],
+   "text": "Comei, pois, dos despojos e dos resgates dos cativos, que é lícito e bom, e mantende os preceitos da religião de Allah e as Suas legislações. Por certo, Allah é Perdoador para com os Seus servos, Misericordiador para com eles.",
+   "backSentences": [
+    "So eat of the spoils and the ransom of captives, which is lawful and good, and keep the rulings of the religion of Allah and His legislations.",
+    "Indeed, Allah is Forgiving to His servants, Merciful to them."
+   ],
+   "backTranslation": "So eat of the spoils and the ransom of captives, which is lawful and good, and keep the rulings of the religion of Allah and His legislations. Indeed, Allah is Forgiving to His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:70",
+   "ar": "يا أيها النبي قل لمن أسرتموهم في \"بدر\": لا تأسوا على الفداء الذي أخذ منكم، إن يعلم الله تعالى في قلوبكم خيرًا يؤتكم خيرًا مما أُخذ منكم من المال بأن يُيَسِّر لكم من فضله خيرًا كثيرًا -وقد أنجز الله وعده للعباس رضي الله عنه وغيره-، ويغفر لكم ذنوبكم. والله سبحانه غفور لذنوب عباده إذا تابوا، رحيم بهم.",
+   "sentences": [
+    "Ó Profeta, dize a quem capturastes em Badr: não vos aflijais pelo resgate que vos foi tomado; “Se Allah sabe” [8:70, tradução do significado, Nasr] – o Altíssimo – “que há, em vossos corações, um bem, conceder-vos-á algo melhor que aquilo que vos foi tomado” [8:70, tradução do significado, Nasr] de bens, facilitando-vos do Seu favor muito bem – e Allah cumpriu a Sua promessa a Al-Abbas, que Allah esteja satisfeito com ele, e a outros –, e perdoar-vos-á os vossos pecados.",
+    "E Allah, glorificado seja, é Perdoador dos pecados dos Seus servos quando se arrependem, Misericordiador para com eles."
+   ],
+   "text": "Ó Profeta, dize a quem capturastes em Badr: não vos aflijais pelo resgate que vos foi tomado; “Se Allah sabe” [8:70, tradução do significado, Nasr] – o Altíssimo – “que há, em vossos corações, um bem, conceder-vos-á algo melhor que aquilo que vos foi tomado” [8:70, tradução do significado, Nasr] de bens, facilitando-vos do Seu favor muito bem – e Allah cumpriu a Sua promessa a Al-Abbas, que Allah esteja satisfeito com ele, e a outros –, e perdoar-vos-á os vossos pecados. E Allah, glorificado seja, é Perdoador dos pecados dos Seus servos quando se arrependem, Misericordiador para com eles.",
+   "backSentences": [
+    "O Prophet, say to those you captured at Badr: do not grieve over the ransom that was taken from you; \"If Allah knows\" - the Most High - \"that there is, in your hearts, good, He will give you something better than what was taken from you\" of wealth, making easy for you of His bounty much good - and Allah fulfilled His promise to Al-Abbas, may Allah be pleased with him, and others -, and will forgive you your sins.",
+    "And Allah, glorified be He, is Forgiving of the sins of His servants when they repent, Merciful to them."
+   ],
+   "backTranslation": "O Prophet, say to those you captured at Badr: do not grieve over the ransom that was taken from you; \"If Allah knows\" - the Most High - \"that there is, in your hearts, good, He will give you something better than what was taken from you\" of wealth, making easy for you of His bounty much good - and Allah fulfilled His promise to Al-Abbas, may Allah be pleased with him, and others -, and will forgive you your sins. And Allah, glorified be He, is Forgiving of the sins of His servants when they repent, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.nabi",
+    "m.rahim"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "8:70",
+     "sura": 8,
+     "aya": 70,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Se Allah sabe",
+     "ar": "إِن يَعْلَمِ اللَّهُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "8:70",
+     "sura": 8,
+     "aya": 70,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "que há, em vossos corações, um bem, conceder-vos-á algo melhor que aquilo que vos foi tomado",
+     "ar": "فِي قُلُوبِكُمْ خَيْرًا يُؤْتِكُمْ خَيْرًا مِّمَّا أُخِذَ مِنكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:74",
+   "ar": "والذين آمنوا بالله ورسوله، وتركوا ديارهم قاصدين دار الإسلام أو بلدًا يتمكنون فيه من عبادة ربهم، وجاهدوا لإعلاء كلمة الله، والذين نصروا إخوانهم المهاجرين وآووهم وواسوهم بالمال والتأييد، أولئك هم المؤمنون الصادقون حقًا، لهم مغفرة لذنوبهم، ورزق كريم واسع في جنات النعيم.",
+   "sentences": [
+    "E os que creram em Allah e no Seu Mensageiro, e deixaram as suas terras, dirigindo-se à terra do Islam ou a um país onde pudessem adorar o seu Senhor, e combateram para exaltar a palavra de Allah, e os que socorreram os seus irmãos emigrantes e os abrigaram e os ajudaram com bens e apoio, esses são os verdadeiros crentes sinceros, para eles há perdão dos seus pecados, e sustento generoso e amplo nos Paraísos do deleite."
+   ],
+   "text": "E os que creram em Allah e no Seu Mensageiro, e deixaram as suas terras, dirigindo-se à terra do Islam ou a um país onde pudessem adorar o seu Senhor, e combateram para exaltar a palavra de Allah, e os que socorreram os seus irmãos emigrantes e os abrigaram e os ajudaram com bens e apoio, esses são os verdadeiros crentes sinceros, para eles há perdão dos seus pecados, e sustento generoso e amplo nos Paraísos do deleite.",
+   "backSentences": [
+    "And those who believed in Allah and His Messenger, and left their homes, heading to the land of Islam or to a country where they could worship their Lord, and fought to exalt the word of Allah, and those who supported their emigrant brothers and sheltered them and assisted them with wealth and support, those are the truly sincere believers, for them there is forgiveness of their sins, and generous, ample provision in the Gardens of delight."
+   ],
+   "backTranslation": "And those who believed in Allah and His Messenger, and left their homes, heading to the land of Islam or to a country where they could worship their Lord, and fought to exalt the word of Allah, and those who supported their emigrant brothers and sheltered them and assisted them with wealth and support, those are the truly sincere believers, for them there is forgiveness of their sins, and generous, ample provision in the Gardens of delight.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:1",
+   "ar": "هذه براءة من الله ورسوله، وإعلان بالتخلي عن العهود التي كانت بين المسلمين والمشركين.",
+   "sentences": [
+    "Esta é uma desvinculação da parte de Allah e do Seu Mensageiro, e uma declaração de renúncia aos pactos que havia entre os muçulmanos e os idólatras."
+   ],
+   "text": "Esta é uma desvinculação da parte de Allah e do Seu Mensageiro, e uma declaração de renúncia aos pactos que havia entre os muçulmanos e os idólatras.",
+   "backSentences": [
+    "This is a disavowal from Allah and His Messenger, and a declaration of renouncing the covenants that were between the Muslims and the idolaters."
+   ],
+   "backTranslation": "This is a disavowal from Allah and His Messenger, and a declaration of renouncing the covenants that were between the Muslims and the idolaters.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:4",
+   "ar": "ويُستثنى من الحكم السابق المشركون الذين دخلوا معكم في عهد محدد بمدة، ولم يخونوا العهد، ولم يعاونوا عليكم أحدا من الأعداء، فأكملوا لهم عهدهم إلى نهايته المحدودة. إن الله يحب المتقين الذين أدَّوا ما أمروا به، واتقوا الشرك والخيانة، وغير ذلك من المعاصي.",
+   "sentences": [
+    "E exclui-se do julgamento anterior os idólatras que entraram convosco num pacto de prazo fixo, e não traíram o pacto, e não ajudaram contra vós ninguém dos inimigos; então completai para eles o seu pacto até ao seu termo limitado.",
+    "Por certo, Allah ama os tementes, que cumpriram o que lhes foi ordenado, e evitaram a idolatria, a traição e outras desobediências."
+   ],
+   "text": "E exclui-se do julgamento anterior os idólatras que entraram convosco num pacto de prazo fixo, e não traíram o pacto, e não ajudaram contra vós ninguém dos inimigos; então completai para eles o seu pacto até ao seu termo limitado. Por certo, Allah ama os tementes, que cumpriram o que lhes foi ordenado, e evitaram a idolatria, a traição e outras desobediências.",
+   "backSentences": [
+    "And excluded from the previous ruling are the idolaters who entered with you into a covenant of a fixed term, and did not betray the covenant, and did not help anyone among the enemies against you; so complete for them their covenant to its limited end.",
+    "Indeed, Allah loves the God-fearing, who carried out what they were ordered, and avoided idolatry, betrayal and other disobedience."
+   ],
+   "backTranslation": "And excluded from the previous ruling are the idolaters who entered with you into a covenant of a fixed term, and did not betray the covenant, and did not help anyone among the enemies against you; so complete for them their covenant to its limited end. Indeed, Allah loves the God-fearing, who carried out what they were ordered, and avoided idolatry, betrayal and other disobedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.shirk",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:7",
+   "ar": "لا ينبغي أن يكون للمشركين عهد عند الله وعند رسوله، إلا الذين عاهدتم عند المسجد الحرام في صلح (الحديبية) فما أقاموا على الوفاء بعهدكم فأقيموا لهم على مثل ذلك. إن الله يحب المتقين الموفِّين بعهودهم.",
+   "sentences": [
+    "Não é próprio: “Como os idólatras poderiam ter pacto com Allah e Seu Mensageiro? A não ser aqueles com quem pactuastes, junto da Sagrada Mesquita” [9:7, tradução do significado, Nasr] na paz de Al-Hudaybiyah; e enquanto se mantiverem no cumprimento do vosso pacto, mantende-vos com eles no mesmo.",
+    "Por certo, Allah ama os tementes, que cumprem os seus pactos."
+   ],
+   "text": "Não é próprio: “Como os idólatras poderiam ter pacto com Allah e Seu Mensageiro? A não ser aqueles com quem pactuastes, junto da Sagrada Mesquita” [9:7, tradução do significado, Nasr] na paz de Al-Hudaybiyah; e enquanto se mantiverem no cumprimento do vosso pacto, mantende-vos com eles no mesmo. Por certo, Allah ama os tementes, que cumprem os seus pactos.",
+   "backSentences": [
+    "It is not fitting: \"How can the idolaters have a covenant with Allah and His Messenger? Except those with whom you made a covenant at the Sacred Mosque\" in the peace of Al-Hudaybiyah; and as long as they remain in fulfilment of your covenant, remain with them in the same.",
+    "Indeed, Allah loves the God-fearing, who fulfil their covenants."
+   ],
+   "backTranslation": "It is not fitting: \"How can the idolaters have a covenant with Allah and His Messenger? Except those with whom you made a covenant at the Sacred Mosque\" in the peace of Al-Hudaybiyah; and as long as they remain in fulfilment of your covenant, remain with them in the same. Indeed, Allah loves the God-fearing, who fulfil their covenants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "9:7",
+     "sura": 9,
+     "aya": 7,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Como os idólatras poderiam ter pacto com Allah e Seu Mensageiro? A não ser aqueles com quem pactuastes, junto da Sagrada Mesquita",
+     "ar": "كَيْفَ يَكُونُ لِلْمُشْرِكِينَ عَهْدٌ عِندَ اللَّهِ وَعِندَ رَسُولِهِ إِلَّا الَّذِينَ عَاهَدتُّمْ عِندَ الْمَسْجِدِ الْحَرَامِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:8",
+   "ar": "إن شأن المشركين أن يلتزموا بالعهود ما دامت الغلبة لغيرهم، أما إذا شعروا بالقوة على المؤمنين فإنهم لا يراعون القرابة ولا العهد، فلا يغرنكم منهم ما يعاملونكم به وقت الخوف منكم، فإنهم يقولون لكم كلامًا بألسنتهم؛ لترضوا عنهم، ولكن قلوبهم تأبى ذلك، وأكثرهم متمردون على الإسلام ناقضون للعهد.",
+   "sentences": [
+    "É próprio dos idólatras respeitar os pactos enquanto a vitória é de outros, mas quando sentem força sobre os crentes, não respeitam nem o parentesco nem o pacto; então que não vos iluda o que vos mostram no tempo do medo de vós, pois dizem-vos palavras com as suas línguas;",
+    "para que fiqueis satisfeitos com eles, mas os seus corações recusam isso, e a maioria deles é rebelde contra o Islam e quebrantadora do pacto."
+   ],
+   "text": "É próprio dos idólatras respeitar os pactos enquanto a vitória é de outros, mas quando sentem força sobre os crentes, não respeitam nem o parentesco nem o pacto; então que não vos iluda o que vos mostram no tempo do medo de vós, pois dizem-vos palavras com as suas línguas; para que fiqueis satisfeitos com eles, mas os seus corações recusam isso, e a maioria deles é rebelde contra o Islam e quebrantadora do pacto.",
+   "backSentences": [
+    "It is the way of the idolaters to keep covenants as long as victory is for others, but when they feel strength over the believers, they respect neither kinship nor covenant; so let not what they show you at the time of fear of you deceive you, for they say words to you with their tongues;",
+    "so that you are pleased with them, but their hearts refuse that, and most of them are rebellious against Islam and breakers of the covenant."
+   ],
+   "backTranslation": "It is the way of the idolaters to keep covenants as long as victory is for others, but when they feel strength over the believers, they respect neither kinship nor covenant; so let not what they show you at the time of fear of you deceive you, for they say words to you with their tongues; so that you are pleased with them, but their hearts refuse that, and most of them are rebellious against Islam and breakers of the covenant.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:9",
+   "ar": "استبدلوا بآيات الله عرض الدنيا التافه، فأعرضوا عن الحق ومنعوا الراغبين في الإسلام عن الدخول فيه، لقد قَبُح فعلهم، وساء صنيعهم.",
+   "sentences": [
+    "Trocaram os sinais de Allah pelos bens ínfimos do mundo, e afastaram-se da verdade e impediram os que desejavam o Islam de nele entrar; quão vil foi a sua ação e quão má a sua obra."
+   ],
+   "text": "Trocaram os sinais de Allah pelos bens ínfimos do mundo, e afastaram-se da verdade e impediram os que desejavam o Islam de nele entrar; quão vil foi a sua ação e quão má a sua obra.",
+   "backSentences": [
+    "They exchanged the signs of Allah for the trivial goods of the world, and turned away from the truth and prevented those who desired Islam from entering it; how vile was their deed and how evil their work."
+   ],
+   "backTranslation": "They exchanged the signs of Allah for the trivial goods of the world, and turned away from the truth and prevented those who desired Islam from entering it; how vile was their deed and how evil their work.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:10",
+   "ar": "إن هؤلاء المشركين حرب على الإيمان وأهله، فلا يقيمون وزنًا لقرابة المؤمن ولا لعهده، وشأنهم العدوان والظلم.",
+   "sentences": [
+    "Estes idólatras estão em guerra contra a fé e os seus adeptos, e não dão peso ao parentesco do crente nem ao seu pacto, e o seu feitio é a agressão e a injustiça."
+   ],
+   "text": "Estes idólatras estão em guerra contra a fé e os seus adeptos, e não dão peso ao parentesco do crente nem ao seu pacto, e o seu feitio é a agressão e a injustiça.",
+   "backSentences": [
+    "These idolaters are at war with faith and its people, and give no weight to the kinship of the believer or to his covenant, and their way is aggression and injustice."
+   ],
+   "backTranslation": "These idolaters are at war with faith and its people, and give no weight to the kinship of the believer or to his covenant, and their way is aggression and injustice.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:12",
+   "ar": "وإنْ نَقَضَ هؤلاء المشركون العهود التي أبرمتموها معهم، وأظهروا الطعن في دين الإسلام، فقاتلوهم فإنهم رؤساء الضلال، لا عهد لهم ولا ذمة، حتى ينتهوا عن كفرهم وعداوتهم للإسلام.",
+   "sentences": [
+    "E se estes idólatras quebrarem os pactos que firmastes com eles, e mostrarem difamação contra a religião do Islam, combatei-os, pois são os chefes do extravio, sem pacto nem obrigação para com eles, até que desistam da sua descrença e da sua inimizade ao Islam."
+   ],
+   "text": "E se estes idólatras quebrarem os pactos que firmastes com eles, e mostrarem difamação contra a religião do Islam, combatei-os, pois são os chefes do extravio, sem pacto nem obrigação para com eles, até que desistam da sua descrença e da sua inimizade ao Islam.",
+   "backSentences": [
+    "And if these idolaters break the covenants that you concluded with them, and show defamation against the religion of Islam, fight them, for they are the leaders of error, with no covenant or obligation toward them, until they desist from their disbelief and their enmity to Islam."
+   ],
+   "backTranslation": "And if these idolaters break the covenants that you concluded with them, and show defamation against the religion of Islam, fight them, for they are the leaders of error, with no covenant or obligation toward them, until they desist from their disbelief and their enmity to Islam.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:13",
+   "ar": "لا تترددوا في قتال هؤلاء القوم الذين نقضوا عهودهم، وعملوا على إخراج الرسول من (مكة)، وهم الذين بدؤوا بإيذائكم أول الأمر، أتخافونهم أو تخافون ملاقاتهم في الحرب؟ فالله أحق أن تخافوه إن كنتم مؤمنين حقًا.",
+   "sentences": [
+    "Não hesiteis em combater estes que quebraram os seus pactos e trabalharam para fazer sair o Mensageiro de Makkah, e foram eles que começaram a molestar-vos no início; receais-los, ou receais o encontro com eles na guerra?",
+    "Allah é mais digno de que O temais, se sois crentes verdadeiramente."
+   ],
+   "text": "Não hesiteis em combater estes que quebraram os seus pactos e trabalharam para fazer sair o Mensageiro de Makkah, e foram eles que começaram a molestar-vos no início; receais-los, ou receais o encontro com eles na guerra? Allah é mais digno de que O temais, se sois crentes verdadeiramente.",
+   "backSentences": [
+    "Do not hesitate to fight these who broke their covenants and worked to drive the Messenger out of Makkah, and it was they who began to harm you at the beginning; do you fear them, or fear meeting them in war?",
+    "Allah is more deserving that you fear Him, if you are truly believers."
+   ],
+   "backTranslation": "Do not hesitate to fight these who broke their covenants and worked to drive the Messenger out of Makkah, and it was they who began to harm you at the beginning; do you fear them, or fear meeting them in war? Allah is more deserving that you fear Him, if you are truly believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:17",
+   "ar": "ليس من شأن المشركين إعمار بيوت الله، وهم يعلنون كفرهم بالله ويجعلون له شركاء. هؤلاء المشركون بطلت أعمالهم يوم القيامة، ومصيرهم الخلود في النار.",
+   "sentences": [
+    "Não é próprio dos idólatras povoar as casas de Allah, enquanto proclamam a sua descrença em Allah e Lhe atribuem associados.",
+    "Estes idólatras, as suas obras anularam-se no Dia da Ressurreição, e o seu destino é a permanência eterna no Fogo."
+   ],
+   "text": "Não é próprio dos idólatras povoar as casas de Allah, enquanto proclamam a sua descrença em Allah e Lhe atribuem associados. Estes idólatras, as suas obras anularam-se no Dia da Ressurreição, e o seu destino é a permanência eterna no Fogo.",
+   "backSentences": [
+    "It is not the place of the idolaters to populate the houses of Allah, while they proclaim their disbelief in Allah and make partners for Him.",
+    "These idolaters, their deeds are nullified on the Day of Resurrection, and their destiny is eternal stay in the Fire."
+   ],
+   "backTranslation": "It is not the place of the idolaters to populate the houses of Allah, while they proclaim their disbelief in Allah and make partners for Him. These idolaters, their deeds are nullified on the Day of Resurrection, and their destiny is eternal stay in the Fire.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:6",
    "ar": "إن في تعاقب الليل والنهار وما خلق الله في السموات والأرض من عجائب الخلق وما فيهما من إبداع ونظام، لأدلة وحججًا واضحة لقوم يخشون عقاب الله وسخطه وعذابه.",
    "sentences": [
