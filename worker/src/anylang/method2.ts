@@ -28,7 +28,7 @@ export const passScore = (en: string) => (short(en) ? 0.2 : cfg.itemPass)
 
 export type Reviewed = { out: (string | null)[]; back: (string | null)[]; score: (number | null)[]; ident: string | null; retried: number; usage: Usage; calls: number; failed: string | null }
 
-type Call = (model: string, messages: Parameters<typeof runModel>[2]) => ReturnType<typeof runModel>
+export type Call = (model: string, messages: Parameters<typeof runModel>[2]) => ReturnType<typeof runModel>
 const caller = (env: Env): Call => async (model, messages) => {
   const r = await runModel(env.AI, model, messages)
   await record(env, model, r.usage)
