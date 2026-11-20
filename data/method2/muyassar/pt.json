@@ -54058,16 +54058,16 @@
    "ar": "قل -أيها الرسول- لمنكري البعث بعد الممات: سيروا في الأرض، فانظروا كيف أنشأ الله الخلق، ولم يتعذر عليه إنشاؤه مبتدَأً؟ فكذلك لا يتعذر عليه إعادة إنشائه النشأة الآخرة. إن الله على كل شيء قدير، لا يعجزه شيء أراده.",
    "sentences": [
     "Diz, ó Mensageiro, aos que negam a ressurreição depois da morte: Percorrei a terra e vede como Allah originou a criação, e não Lhe foi impossível originá-la no início.",
-    "Assim também não Lhe é impossível repetir a sua origem (an-nash'ata l-akhirata).",
-    "(inna llaha 'ala kulli shay'in qadir), nada do que Ele quer O torna incapaz."
+    "Assim também não Lhe é impossível repetir a sua origem: “a última criação” [29:20, tradução do significado, Nasr].",
+    "“Por certo, Allah, sobre todas as cousas, é Onipotente” [29:20, tradução do significado, Nasr]; nada do que Ele quer O torna incapaz."
    ],
-   "text": "Diz, ó Mensageiro, aos que negam a ressurreição depois da morte: Percorrei a terra e vede como Allah originou a criação, e não Lhe foi impossível originá-la no início. Assim também não Lhe é impossível repetir a sua origem (an-nash'ata l-akhirata). (inna llaha 'ala kulli shay'in qadir), nada do que Ele quer O torna incapaz.",
+   "text": "Diz, ó Mensageiro, aos que negam a ressurreição depois da morte: Percorrei a terra e vede como Allah originou a criação, e não Lhe foi impossível originá-la no início. Assim também não Lhe é impossível repetir a sua origem: “a última criação” [29:20, tradução do significado, Nasr]. “Por certo, Allah, sobre todas as cousas, é Onipotente” [29:20, tradução do significado, Nasr]; nada do que Ele quer O torna incapaz.",
    "backSentences": [
     "Say, O Messenger, to the deniers of resurrection after death: Travel through the earth and see how Allah brought creation into being, and it was not impossible for Him to bring it into being at first.",
-    "So likewise it is not impossible for Him to repeat its bringing into being (an-nash'ata l-akhirata).",
-    "(inna llaha 'ala kulli shay'in qadir), nothing He wills makes Him incapable."
+    "So likewise it is not impossible for Him to repeat its bringing into being: “the last creation” [29:20, translation of the meaning, Nasr].",
+    "“Indeed, Allah is over all things Competent” [29:20, translation of the meaning, Nasr]; nothing He wills makes Him incapable."
    ],
-   "backTranslation": "Say, O Messenger, to the deniers of resurrection after death: Travel through the earth and see how Allah brought creation into being, and it was not impossible for Him to bring it into being at first. So likewise it is not impossible for Him to repeat its bringing into being (an-nash'ata l-akhirata). (inna llaha 'ala kulli shay'in qadir), nothing He wills makes Him incapable.",
+   "backTranslation": "Say, O Messenger, to the deniers of resurrection after death: Travel through the earth and see how Allah brought creation into being, and it was not impossible for Him to bring it into being at first. So likewise it is not impossible for Him to repeat its bringing into being: “the last creation” [29:20, translation of the meaning, Nasr]. “Indeed, Allah is over all things Competent” [29:20, translation of the meaning, Nasr]; nothing He wills makes Him incapable.",
    "glossaryTerms": [
     "m.allah",
     "m.bath",
@@ -54076,16 +54076,34 @@
    "termExceptions": {
     "m.akhirah": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "29:20",
-     "ar": "النشأة الآخرة. إن الله على كل شيء قدير"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:20",
+     "sura": 29,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "a última criação",
+     "ar": "النَّشْأَةَ الْآخِرَةَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "29:20",
+     "sura": 29,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Por certo, Allah, sobre todas as cousas, é Onipotente",
+     "ar": "إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:29:21",
@@ -54108,21 +54126,15 @@
    "id": "quran:29:22",
    "ar": "وما أنتم -أيها الناس- بمعجزي الله في الأرض ولا في السماء إن عصيتموه، وما كان لكم من دون الله مِن وليٍّ يلي أموركم، ولا نصير ينصركم من الله إن أراد بكم سوءًا.",
    "sentences": [
-    "E vós, ó pessoas, não podeis tornar Allah incapaz na terra nem no céu se Lhe desobedecerdes, e não havia (lakum min duni llahi min waliyyin) que conduza os vossos assuntos nem auxiliador que vos auxilie, que “vos defende de Allah, se Ele vos deseja um mal” [33:17, tradução do significado, Nasr]."
+    "E vós, ó pessoas, não podeis tornar Allah incapaz na terra nem no céu se Lhe desobedecerdes, e “não tendes, em vez de Allah, nem protetor” [29:22, tradução do significado, Nasr] que conduza os vossos assuntos nem auxiliador que vos auxilie, que “vos defende de Allah, se Ele vos deseja um mal” [33:17, tradução do significado, Nasr]."
    ],
-   "text": "E vós, ó pessoas, não podeis tornar Allah incapaz na terra nem no céu se Lhe desobedecerdes, e não havia (lakum min duni llahi min waliyyin) que conduza os vossos assuntos nem auxiliador que vos auxilie, que “vos defende de Allah, se Ele vos deseja um mal” [33:17, tradução do significado, Nasr].",
+   "text": "E vós, ó pessoas, não podeis tornar Allah incapaz na terra nem no céu se Lhe desobedecerdes, e “não tendes, em vez de Allah, nem protetor” [29:22, tradução do significado, Nasr] que conduza os vossos assuntos nem auxiliador que vos auxilie, que “vos defende de Allah, se Ele vos deseja um mal” [33:17, tradução do significado, Nasr].",
    "backSentences": [
-    "And you, you people, cannot make Allah incapable on the earth or in the heaven if you disobey Him, and there was not (lakum min duni llahi min waliyyin) who manages your affairs, nor a helper who would help you, who \"can protect you from Allah if He intends for you an ill\" [33:17, in the Sahih International translation]."
+    "And you, you people, cannot make Allah incapable on the earth or in the heaven if you disobey Him, and “you have not, besides Allah, any protector” [29:22, translation of the meaning, Nasr] who manages your affairs, nor a helper who would help you, who \"can protect you from Allah if He intends for you an ill\" [33:17, in the Sahih International translation]."
    ],
-   "backTranslation": "And you, you people, cannot make Allah incapable on the earth or in the heaven if you disobey Him, and there was not (lakum min duni llahi min waliyyin) who manages your affairs, nor a helper who would help you, who \"can protect you from Allah if He intends for you an ill\" [33:17, in the Sahih International translation].",
+   "backTranslation": "And you, you people, cannot make Allah incapable on the earth or in the heaven if you disobey Him, and “you have not, besides Allah, any protector” [29:22, translation of the meaning, Nasr] who manages your affairs, nor a helper who would help you, who \"can protect you from Allah if He intends for you an ill\" [33:17, in the Sahih International translation].",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "29:22",
-     "ar": "لكم من دون الله مِن وليٍّ"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -54138,6 +54150,17 @@
      "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
      "text": "vos defende de Allah, se Ele vos deseja um mal",
      "ar": "يَعْصِمُكُم مِّنَ اللَّهِ إِنْ أَرَادَ بِكُمْ سُوءًا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "29:22",
+     "sura": 29,
+     "aya": 22,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "não tendes, em vez de Allah, nem protetor",
+     "ar": "وَمَا لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ",
      "span": true
     }
    ]
@@ -54168,29 +54191,36 @@
    "sentences": [
     "E recorda, ó Mensageiro, Lot, quando disse ao seu povo: Cometeis certamente a ação feia que ninguém dos mundos cometeu antes de vós; vós vindes realmente aos homens para ter relações com eles por trás, e cortais o caminho aos viajantes com o vosso feito vil, e praticais nas vossas assembleias ações reprováveis, como zombar das pessoas, atirar pedrinhas aos transeuntes e magoá-los com palavras e atos impróprios?",
     "E nisto há a informação de que não é permitido que as pessoas se juntem no reprovável que Allah e o Seu Mensageiro proibiram.",
-    "A resposta do povo de Lot a ele foi apenas que disseram: Traze-nos (bi-'adhabi llahi in kunta mina s-sadiqina) no que dizes e dos cumpridores do que prometes."
+    "A resposta do povo de Lot a ele foi apenas que disseram: Traze-nos “o castigo de Allah, se és dos verídicos” [29:29, tradução do significado, Nasr] no que dizes e dos cumpridores do que prometes."
    ],
-   "text": "E recorda, ó Mensageiro, Lot, quando disse ao seu povo: Cometeis certamente a ação feia que ninguém dos mundos cometeu antes de vós; vós vindes realmente aos homens para ter relações com eles por trás, e cortais o caminho aos viajantes com o vosso feito vil, e praticais nas vossas assembleias ações reprováveis, como zombar das pessoas, atirar pedrinhas aos transeuntes e magoá-los com palavras e atos impróprios? E nisto há a informação de que não é permitido que as pessoas se juntem no reprovável que Allah e o Seu Mensageiro proibiram. A resposta do povo de Lot a ele foi apenas que disseram: Traze-nos (bi-'adhabi llahi in kunta mina s-sadiqina) no que dizes e dos cumpridores do que prometes.",
+   "text": "E recorda, ó Mensageiro, Lot, quando disse ao seu povo: Cometeis certamente a ação feia que ninguém dos mundos cometeu antes de vós; vós vindes realmente aos homens para ter relações com eles por trás, e cortais o caminho aos viajantes com o vosso feito vil, e praticais nas vossas assembleias ações reprováveis, como zombar das pessoas, atirar pedrinhas aos transeuntes e magoá-los com palavras e atos impróprios? E nisto há a informação de que não é permitido que as pessoas se juntem no reprovável que Allah e o Seu Mensageiro proibiram. A resposta do povo de Lot a ele foi apenas que disseram: Traze-nos “o castigo de Allah, se és dos verídicos” [29:29, tradução do significado, Nasr] no que dizes e dos cumpridores do que prometes.",
    "backSentences": [
     "And remember, O Messenger, Lut when he said to his people: You commit the ugly deed that no one of the worlds committed before you; do you really come to the men to have intercourse with them from behind, and block the roads of travelers with your foul deed, and commit in your gatherings objectionable acts, such as mocking people, pelting passers-by with pebbles and hurting them with unfitting words and deeds?",
     "And in this is an announcement that it is not permissible for people to gather upon the objectionable that Allah and His Messenger have forbidden.",
-    "The answer of the people of Lut to him was only that they said: Bring us (bi-'adhabi llahi in kunta mina s-sadiqina) in what you say and the fulfillers of what you promise."
+    "The answer of the people of Lut to him was only that they said: Bring us “the punishment of Allah, if you are of the truthful” [29:29, translation of the meaning, Nasr] in what you say and the fulfillers of what you promise."
    ],
-   "backTranslation": "And remember, O Messenger, Lut when he said to his people: You commit the ugly deed that no one of the worlds committed before you; do you really come to the men to have intercourse with them from behind, and block the roads of travelers with your foul deed, and commit in your gatherings objectionable acts, such as mocking people, pelting passers-by with pebbles and hurting them with unfitting words and deeds? And in this is an announcement that it is not permissible for people to gather upon the objectionable that Allah and His Messenger have forbidden. The answer of the people of Lut to him was only that they said: Bring us (bi-'adhabi llahi in kunta mina s-sadiqina) in what you say and the fulfillers of what you promise.",
+   "backTranslation": "And remember, O Messenger, Lut when he said to his people: You commit the ugly deed that no one of the worlds committed before you; do you really come to the men to have intercourse with them from behind, and block the roads of travelers with your foul deed, and commit in your gatherings objectionable acts, such as mocking people, pelting passers-by with pebbles and hurting them with unfitting words and deeds? And in this is an announcement that it is not permissible for people to gather upon the objectionable that Allah and His Messenger have forbidden. The answer of the people of Lut to him was only that they said: Bring us “the punishment of Allah, if you are of the truthful” [29:29, translation of the meaning, Nasr] in what you say and the fulfillers of what you promise.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "29:29",
-     "ar": "بعذاب الله إن كنت من الصادقين"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:29",
+     "sura": 29,
+     "aya": 29,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "o castigo de Allah, se és dos verídicos",
+     "ar": "بِعَذَابِ اللَّهِ إِن كُنتَ مِنَ الصَّادِقِينَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:29:30",
@@ -54252,28 +54282,35 @@
    "id": "quran:29:34",
    "ar": "إنا منزلون على أهل هذه القرية عذابًا من السماء؛ بسبب معصيتهم لله وارتكابهم الفاحشة.",
    "sentences": [
-    "(inna munziluna 'ala ahli hadhihi l-qaryati) castigo do céu;",
+    "“Por certo, faremos descer, sobre os habitantes desta cidade, um tormento do céu” [29:34, tradução do significado, Nasr];",
     "pela sua desobediência a Allah e pela sua prática da indecência."
    ],
-   "text": "(inna munziluna 'ala ahli hadhihi l-qaryati) castigo do céu; pela sua desobediência a Allah e pela sua prática da indecência.",
+   "text": "“Por certo, faremos descer, sobre os habitantes desta cidade, um tormento do céu” [29:34, tradução do significado, Nasr]; pela sua desobediência a Allah e pela sua prática da indecência.",
    "backSentences": [
-    "(inna munziluna 'ala ahli hadhihi l-qaryati) punishment from heaven;",
+    "“Indeed, We will bring down on the people of this city a punishment from the sky” [29:34, translation of the meaning, Nasr];",
     "because of their disobedience to Allah and their committing the indecency."
    ],
-   "backTranslation": "(inna munziluna 'ala ahli hadhihi l-qaryati) punishment from heaven; because of their disobedience to Allah and their committing the indecency.",
+   "backTranslation": "“Indeed, We will bring down on the people of this city a punishment from the sky” [29:34, translation of the meaning, Nasr]; because of their disobedience to Allah and their committing the indecency.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "29:34",
-     "ar": "إنا منزلون على أهل هذه القرية"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:34",
+     "sura": 29,
+     "aya": 34,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Por certo, faremos descer, sobre os habitantes desta cidade, um tormento do céu",
+     "ar": "إِنَّا مُنزِلُونَ عَلَىٰ أَهْلِ هَٰذِهِ الْقَرْيَةِ رِجْزًا مِّنَ السَّمَاءِ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:29:35",
@@ -54335,29 +54372,36 @@
    "id": "quran:29:38",
    "ar": "وأهلكنا عادًا وثمود، وقد تبين لكم من مساكنهم خَرابُها وخلاؤها منهم، وحلول نقمتنا بهم جميعًا، وحسَّن لهم الشيطان أعمالهم القبيحة، فصدَّهم عن سبيل الله وعن طريق الإيمان به وبرسله، وكانوا مستبصرين في كفرهم وضلالهم، معجبين به، يحسبون أنهم على هدى وصواب، بينما هم في الضلال غارقون.",
    "sentences": [
-    "E aniquilámos (adan wa-thamuda wa-qad tabayyana lakum min masakinihim) – o povo de Ãd e Thamud; e tornou-se evidente para vós, pelas ruínas de suas vivendas, – o seu arruinamento e o seu esvaziamento deles e a chegada da Nossa vingança sobre todos eles, e Satã embelezou-lhes as suas ações feias e afastou-os do caminho de Allah e do caminho da fé n'Ele e nos Seus Mensageiros, e eram perspicazes na sua descrença e extravio, satisfeitos com ela, julgando estar na orientação e no que é certo, enquanto estavam mergulhados no extravio."
+    "E aniquilámos “o povo de Ãd e Thamud, e isso se tornou evidente para vós, pelas ruínas de suas vivendas” [29:38, tradução do significado, Nasr]: o seu arruinamento e o seu esvaziamento deles e a chegada da Nossa vingança sobre todos eles, e Satã embelezou-lhes as suas ações feias e afastou-os do caminho de Allah e do caminho da fé n'Ele e nos Seus Mensageiros, e eram perspicazes na sua descrença e extravio, satisfeitos com ela, julgando estar na orientação e no que é certo, enquanto estavam mergulhados no extravio."
    ],
-   "text": "E aniquilámos (adan wa-thamuda wa-qad tabayyana lakum min masakinihim) – o povo de Ãd e Thamud; e tornou-se evidente para vós, pelas ruínas de suas vivendas, – o seu arruinamento e o seu esvaziamento deles e a chegada da Nossa vingança sobre todos eles, e Satã embelezou-lhes as suas ações feias e afastou-os do caminho de Allah e do caminho da fé n'Ele e nos Seus Mensageiros, e eram perspicazes na sua descrença e extravio, satisfeitos com ela, julgando estar na orientação e no que é certo, enquanto estavam mergulhados no extravio.",
+   "text": "E aniquilámos “o povo de Ãd e Thamud, e isso se tornou evidente para vós, pelas ruínas de suas vivendas” [29:38, tradução do significado, Nasr]: o seu arruinamento e o seu esvaziamento deles e a chegada da Nossa vingança sobre todos eles, e Satã embelezou-lhes as suas ações feias e afastou-os do caminho de Allah e do caminho da fé n'Ele e nos Seus Mensageiros, e eram perspicazes na sua descrença e extravio, satisfeitos com ela, julgando estar na orientação e no que é certo, enquanto estavam mergulhados no extravio.",
    "backSentences": [
-    "And We destroyed (adan wa-thamuda wa-qad tabayyana lakum min masakinihim) – the people of Ad and Thamud; and there has become evident to you, from the ruins of their dwellings, – their ruin and their emptiness of them and the coming of Our vengeance upon them all, and Satan made their ugly deeds attractive to them and barred them from Allah's way and from the way of believing in Him and His messengers, and they were perceptive in their disbelief and error, delighted by it, thinking they were on guidance and what is right, while they were sunk in error."
+    "And We destroyed “the people of Ad and Thamud, and it has become clear to you from the ruins of their dwellings” [29:38, translation of the meaning, Nasr]: their ruin and their emptiness of them and the coming of Our vengeance upon them all, and Satan made their ugly deeds attractive to them and barred them from Allah's way and from the way of believing in Him and His messengers, and they were perceptive in their disbelief and error, delighted by it, thinking they were on guidance and what is right, while they were sunk in error."
    ],
-   "backTranslation": "And We destroyed (adan wa-thamuda wa-qad tabayyana lakum min masakinihim) – the people of Ad and Thamud; and there has become evident to you, from the ruins of their dwellings, – their ruin and their emptiness of them and the coming of Our vengeance upon them all, and Satan made their ugly deeds attractive to them and barred them from Allah's way and from the way of believing in Him and His messengers, and they were perceptive in their disbelief and error, delighted by it, thinking they were on guidance and what is right, while they were sunk in error.",
+   "backTranslation": "And We destroyed “the people of Ad and Thamud, and it has become clear to you from the ruins of their dwellings” [29:38, translation of the meaning, Nasr]: their ruin and their emptiness of them and the coming of Our vengeance upon them all, and Satan made their ugly deeds attractive to them and barred them from Allah's way and from the way of believing in Him and His messengers, and they were perceptive in their disbelief and error, delighted by it, thinking they were on guidance and what is right, while they were sunk in error.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
     "m.shaytan",
     "m.thamud"
    ],
-   "partialQuotes": [
-    {
-     "ref": "29:38",
-     "ar": "عادًا وثمود، وقد تبين لكم من مساكنهم"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:38",
+     "sura": 29,
+     "aya": 38,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "o povo de Ãd e Thamud, e isso se tornou evidente para vós, pelas ruínas de suas vivendas",
+     "ar": "وَعَادًا وَثَمُودَ وَقَد تَّبَيَّنَ لَكُم مِّن مَّسَاكِنِهِمْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:29:39",
@@ -54383,27 +54427,34 @@
    "id": "quran:29:41",
    "ar": "مثل الذين جعلوا الأوثان من دون الله أولياء يرجون نصرها، كمثل العنكبوت التي عملت بيتًا لنفسها ليحفظها، فلم يُغن عنها شيئًا عند حاجتها إليه، فكذلك هؤلاء المشركون لم يُغْن عنهم أولياؤهم الذين اتخذوهم من دون الله شيئًا، وإن أضعف البيوت لَبيت العنكبوت، لو كانوا يعلمون ذلك ما اتخذوهم أولياء، فهم لا ينفعونهم ولا يضرونهم.",
    "sentences": [
-    "O exemplo dos que tomaram ídolos em vez de Allah por protetores, esperando a sua ajuda, é como o exemplo da aranha, que fez uma casa para si para a proteger, mas de nada lhe serviu quando precisou dela; assim também a estes idólatras de nada serviram os seus protetores que tomaram em vez de Allah, e a mais frágil (al-buyuti la-baytu l-'ankabuti law kanu ya'lamun) isso, não os teriam tomado por protetores, pois não os beneficiam nem os prejudicam."
+    "O exemplo dos que tomaram ídolos em vez de Allah por protetores, esperando a sua ajuda, é como o exemplo da aranha, que fez uma casa para si para a proteger, mas de nada lhe serviu quando precisou dela; assim também a estes idólatras de nada serviram os seus protetores que tomaram em vez de Allah, e a mais frágil “das casas é a casa da aranha. Se soubessem” [29:41, tradução do significado, Nasr] isso, não os teriam tomado por protetores, pois não os beneficiam nem os prejudicam."
    ],
-   "text": "O exemplo dos que tomaram ídolos em vez de Allah por protetores, esperando a sua ajuda, é como o exemplo da aranha, que fez uma casa para si para a proteger, mas de nada lhe serviu quando precisou dela; assim também a estes idólatras de nada serviram os seus protetores que tomaram em vez de Allah, e a mais frágil (al-buyuti la-baytu l-'ankabuti law kanu ya'lamun) isso, não os teriam tomado por protetores, pois não os beneficiam nem os prejudicam.",
+   "text": "O exemplo dos que tomaram ídolos em vez de Allah por protetores, esperando a sua ajuda, é como o exemplo da aranha, que fez uma casa para si para a proteger, mas de nada lhe serviu quando precisou dela; assim também a estes idólatras de nada serviram os seus protetores que tomaram em vez de Allah, e a mais frágil “das casas é a casa da aranha. Se soubessem” [29:41, tradução do significado, Nasr] isso, não os teriam tomado por protetores, pois não os beneficiam nem os prejudicam.",
    "backSentences": [
-    "The likeness of those who took idols besides Allah as protectors, hoping for their help, is like the likeness of the spider that made a house for itself to protect it, but it did not avail it at all when it needed it; so these polytheists were not availed at all by their protectors whom they took besides Allah, and the weakest (al-buyuti la-baytu l-'ankabuti law kanu ya'lamun) that, they would not have taken them as protectors, for they neither benefit them nor harm them."
+    "The likeness of those who took idols besides Allah as protectors, hoping for their help, is like the likeness of the spider that made a house for itself to protect it, but it did not avail it at all when it needed it; so these polytheists were not availed at all by their protectors whom they took besides Allah, and the weakest “of houses is the house of the spider. If only they knew” [29:41, translation of the meaning, Nasr] that, they would not have taken them as protectors, for they neither benefit them nor harm them."
    ],
-   "backTranslation": "The likeness of those who took idols besides Allah as protectors, hoping for their help, is like the likeness of the spider that made a house for itself to protect it, but it did not avail it at all when it needed it; so these polytheists were not availed at all by their protectors whom they took besides Allah, and the weakest (al-buyuti la-baytu l-'ankabuti law kanu ya'lamun) that, they would not have taken them as protectors, for they neither benefit them nor harm them.",
+   "backTranslation": "The likeness of those who took idols besides Allah as protectors, hoping for their help, is like the likeness of the spider that made a house for itself to protect it, but it did not avail it at all when it needed it; so these polytheists were not availed at all by their protectors whom they took besides Allah, and the weakest “of houses is the house of the spider. If only they knew” [29:41, translation of the meaning, Nasr] that, they would not have taken them as protectors, for they neither benefit them nor harm them.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun"
    ],
-   "partialQuotes": [
-    {
-     "ref": "29:41",
-     "ar": "البيوت لَبيت العنكبوت، لو كانوا يعلمون"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:41",
+     "sura": 29,
+     "aya": 41,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "das casas é a casa da aranha. Se soubessem",
+     "ar": "الْبُيُوتِ لَبَيْتُ الْعَنكَبُوتِ ۖ لَوْ كَانُوا يَعْلَمُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:29:42",
@@ -54544,34 +54595,48 @@
    "ar": "قل: كفى بالله بيني وبينكم شاهدًا على صدقي أني رسوله، وعلى تكذيبكم لي وردكم الحق الذي جئتُ به من عند الله، يعلم ما في السموات والأرض، فلا يخفى عليه شيء فيهما. والذين آمنوا بالباطل وكفروا بالله -مع هذه الدلائل الواضحة- أولئك هم الخاسرون في الدنيا والآخرة.",
    "sentences": [
     "Diz: Basta Allah como testemunha entre mim e vós da minha veracidade, de que sou o Seu Mensageiro, e do vosso desmentido de mim e da vossa rejeição da verdade que trouxe da parte de Allah; Ele sabe o que há nos céus e na terra, e nada neles Lhe é oculto.",
-    "(wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – apesar destas provas claras – (ula'ika humu l-khasirun) – os perdedores neste mundo e na Outra Vida."
+    "“E os que crêem na falsidade e renegam a Allah” [29:52, tradução do significado, Nasr] – apesar destas provas claras –, “esses são os perdedores” [29:52, tradução do significado, Nasr] neste mundo e na Outra Vida."
    ],
-   "text": "Diz: Basta Allah como testemunha entre mim e vós da minha veracidade, de que sou o Seu Mensageiro, e do vosso desmentido de mim e da vossa rejeição da verdade que trouxe da parte de Allah; Ele sabe o que há nos céus e na terra, e nada neles Lhe é oculto. (wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – apesar destas provas claras – (ula'ika humu l-khasirun) – os perdedores neste mundo e na Outra Vida.",
+   "text": "Diz: Basta Allah como testemunha entre mim e vós da minha veracidade, de que sou o Seu Mensageiro, e do vosso desmentido de mim e da vossa rejeição da verdade que trouxe da parte de Allah; Ele sabe o que há nos céus e na terra, e nada neles Lhe é oculto. “E os que crêem na falsidade e renegam a Allah” [29:52, tradução do significado, Nasr] – apesar destas provas claras –, “esses são os perdedores” [29:52, tradução do significado, Nasr] neste mundo e na Outra Vida.",
    "backSentences": [
     "Say: Allah suffices as a witness between me and you to my truthfulness that I am His Messenger, and to your denial of me and your rejection of the truth that I brought from Allah; He knows what is in the heavens and the earth, and nothing in them is hidden from Him.",
-    "(wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – despite these clear proofs – (ula'ika humu l-khasirun) – the losers in this world and the Hereafter."
+    "“And those who believe in falsehood and disbelieve in Allah” [29:52, translation of the meaning, Nasr] – despite these clear proofs –, “it is they who are the losers” [29:52, translation of the meaning, Nasr] in this world and the Hereafter."
    ],
-   "backTranslation": "Say: Allah suffices as a witness between me and you to my truthfulness that I am His Messenger, and to your denial of me and your rejection of the truth that I brought from Allah; He knows what is in the heavens and the earth, and nothing in them is hidden from Him. (wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – despite these clear proofs – (ula'ika humu l-khasirun) – the losers in this world and the Hereafter.",
+   "backTranslation": "Say: Allah suffices as a witness between me and you to my truthfulness that I am His Messenger, and to your denial of me and your rejection of the truth that I brought from Allah; He knows what is in the heavens and the earth, and nothing in them is hidden from Him. “And those who believe in falsehood and disbelieve in Allah” [29:52, translation of the meaning, Nasr] – despite these clear proofs –, “it is they who are the losers” [29:52, translation of the meaning, Nasr] in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.dunya",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "29:52",
-     "ar": "والذين آمنوا بالباطل وكفروا بالله"
-    },
-    {
-     "ref": "29:52",
-     "ar": "أولئك هم الخاسرون"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:52",
+     "sura": 29,
+     "aya": 52,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E os que crêem na falsidade e renegam a Allah",
+     "ar": "وَالَّذِينَ آمَنُوا بِالْبَاطِلِ وَكَفَرُوا بِاللَّهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "29:52",
+     "sura": 29,
+     "aya": 52,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "esses são os perdedores",
+     "ar": "أُولَٰئِكَ هُمُ الْخَاسِرُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:29:54",
@@ -54728,31 +54793,38 @@
    "id": "quran:29:64",
    "ar": "وما هذه الحياة الدنيا إلا لهو ولعب، تلهو بها القلوب وتلعب بها الأبدان؛ بسبب ما فيها من الزينة والشهوات، ثم تزول سريعًا، وإن الدار الآخرة لهي الحياة الحقيقية الدائمة التي لا موت فيها، لو كان الناس يعلمون ذلك لما آثروا دار الفناء على دار البقاء.",
    "sentences": [
-    "(wa-ma hadhihi l-hayatu d-dunya illa lahwun wa-la'ibun), com que os corações se distraem e os corpos brincam;",
+    "“E esta vida terrena não é senão entretenimento e diversão” [29:64, tradução do significado, Nasr], com que os corações se distraem e os corpos brincam;",
     "por causa do adorno e dos desejos que há nela, depois passa depressa; e a morada da Outra Vida é a vida verdadeira e duradoura, na qual não há morte; se as pessoas soubessem isso, não prefeririam a morada da extinção à morada da permanência."
    ],
-   "text": "(wa-ma hadhihi l-hayatu d-dunya illa lahwun wa-la'ibun), com que os corações se distraem e os corpos brincam; por causa do adorno e dos desejos que há nela, depois passa depressa; e a morada da Outra Vida é a vida verdadeira e duradoura, na qual não há morte; se as pessoas soubessem isso, não prefeririam a morada da extinção à morada da permanência.",
+   "text": "“E esta vida terrena não é senão entretenimento e diversão” [29:64, tradução do significado, Nasr], com que os corações se distraem e os corpos brincam; por causa do adorno e dos desejos que há nela, depois passa depressa; e a morada da Outra Vida é a vida verdadeira e duradoura, na qual não há morte; se as pessoas soubessem isso, não prefeririam a morada da extinção à morada da permanência.",
    "backSentences": [
-    "(wa-ma hadhihi l-hayatu d-dunya illa lahwun wa-la'ibun), with which hearts amuse themselves and bodies play;",
+    "“And this worldly life is not but amusement and play” [29:64, translation of the meaning, Nasr], with which hearts amuse themselves and bodies play;",
     "because of the adornment and desires in it, then it quickly passes away; the abode of the Hereafter is the true, lasting life in which there is no death; if people knew that, they would not prefer the abode of perishing to the abode of remaining."
    ],
-   "backTranslation": "(wa-ma hadhihi l-hayatu d-dunya illa lahwun wa-la'ibun), with which hearts amuse themselves and bodies play; because of the adornment and desires in it, then it quickly passes away; the abode of the Hereafter is the true, lasting life in which there is no death; if people knew that, they would not prefer the abode of perishing to the abode of remaining.",
+   "backTranslation": "“And this worldly life is not but amusement and play” [29:64, translation of the meaning, Nasr], with which hearts amuse themselves and bodies play; because of the adornment and desires in it, then it quickly passes away; the abode of the Hereafter is the true, lasting life in which there is no death; if people knew that, they would not prefer the abode of perishing to the abode of remaining.",
    "glossaryTerms": [
     "m.akhirah"
    ],
    "termExceptions": {
     "m.dunya": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "29:64",
-     "ar": "وما هذه الحياة الدنيا إلا لهو ولعب"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "29:64",
+     "sura": 29,
+     "aya": 64,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E esta vida terrena não é senão entretenimento e diversão",
+     "ar": "وَمَا هَٰذِهِ الْحَيَاةُ الدُّنْيَا إِلَّا لَهْوٌ وَلَعِبٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:29:65",
@@ -54941,40 +55013,55 @@
    "ar": "أولم يتفكر هؤلاء المكذِّبون برسل الله ولقائه في خلق الله إياهم، وأنه خلقهم، ولم يكونوا شيئًا. ما خلق الله السموات والأرض وما بينهما إلا لإقامة العدل والثواب والعقاب، والدلالة على توحيده وقدرته، وأجل مسمى تنتهي إليه وهو يوم القيامة؟ وإن كثيرًا من الناس بلقاء ربهم لجاحدون منكرون؛ جهلا منهم بأن معادهم إلى الله بعد فنائهم، وغفلةً منهم عن الآخرة.",
    "sentences": [
     "Não refletiram aqueles que desmentem os Mensageiros de Allah e o encontro com Ele sobre a criação deles por Allah, e que Ele os criou quando não eram nada?",
-    "(ma khalaqa llahu s-samawati wa-l-arda wa-ma baynahuma illa) – isto é: somente para estabelecer a justiça, a recompensa e o castigo, e para indicar a Sua unicidade e o Seu poder, e um termo designado em que terminam, que é o Dia da Ressurreição?",
-    "(wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) são negadores e rejeitadores;",
+    "“Allah não criou os céus e a terra e o que há entre ambos, senão” [30:8, tradução do significado, Nasr] para estabelecer a justiça, a recompensa e o castigo, e para indicar a Sua unicidade e o Seu poder, e um termo designado em que terminam, que é o Dia da Ressurreição?",
+    "“E, por certo, muitos dos homens são renegadores do deparar de seu Senhor” [30:8, tradução do significado, Nasr], e rejeitadores;",
     "por ignorância de que o seu retorno, depois da sua extinção, é para Allah, e por desatenção quanto à Outra Vida."
    ],
-   "text": "Não refletiram aqueles que desmentem os Mensageiros de Allah e o encontro com Ele sobre a criação deles por Allah, e que Ele os criou quando não eram nada? (ma khalaqa llahu s-samawati wa-l-arda wa-ma baynahuma illa) – isto é: somente para estabelecer a justiça, a recompensa e o castigo, e para indicar a Sua unicidade e o Seu poder, e um termo designado em que terminam, que é o Dia da Ressurreição? (wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) são negadores e rejeitadores; por ignorância de que o seu retorno, depois da sua extinção, é para Allah, e por desatenção quanto à Outra Vida.",
+   "text": "Não refletiram aqueles que desmentem os Mensageiros de Allah e o encontro com Ele sobre a criação deles por Allah, e que Ele os criou quando não eram nada? “Allah não criou os céus e a terra e o que há entre ambos, senão” [30:8, tradução do significado, Nasr] para estabelecer a justiça, a recompensa e o castigo, e para indicar a Sua unicidade e o Seu poder, e um termo designado em que terminam, que é o Dia da Ressurreição? “E, por certo, muitos dos homens são renegadores do deparar de seu Senhor” [30:8, tradução do significado, Nasr], e rejeitadores; por ignorância de que o seu retorno, depois da sua extinção, é para Allah, e por desatenção quanto à Outra Vida.",
    "backSentences": [
     "Have those who deny the messengers of Allah and the meeting with Him not reflected on Allah's creating them, that He created them when they were nothing.",
-    "(ma khalaqa llahu s-samawati wa-l-arda wa-ma baynahuma illa) – that is: only to establish justice, reward and punishment, and to point to His oneness and power, and an appointed term at which they end, namely the Day of Resurrection?",
-    "(wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) are deniers and rejecters;",
+    "“Allah did not create the heavens and the earth and what is between them except” [30:8, translation of the meaning, Nasr] to establish justice, reward and punishment, and to point to His oneness and power, and an appointed term at which they end, namely the Day of Resurrection?",
+    "“And indeed, many of the people are disbelievers in the meeting with their Lord” [30:8, translation of the meaning, Nasr], and rejecters;",
     "out of ignorance that their return after their perishing is to Allah, and out of heedlessness of the Hereafter."
    ],
-   "backTranslation": "Have those who deny the messengers of Allah and the meeting with Him not reflected on Allah's creating them, that He created them when they were nothing. (ma khalaqa llahu s-samawati wa-l-arda wa-ma baynahuma illa) – that is: only to establish justice, reward and punishment, and to point to His oneness and power, and an appointed term at which they end, namely the Day of Resurrection? (wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) are deniers and rejecters; out of ignorance that their return after their perishing is to Allah, and out of heedlessness of the Hereafter.",
+   "backTranslation": "Have those who deny the messengers of Allah and the meeting with Him not reflected on Allah's creating them, that He created them when they were nothing. “Allah did not create the heavens and the earth and what is between them except” [30:8, translation of the meaning, Nasr] to establish justice, reward and punishment, and to point to His oneness and power, and an appointed term at which they end, namely the Day of Resurrection? “And indeed, many of the people are disbelievers in the meeting with their Lord” [30:8, translation of the meaning, Nasr], and rejecters; out of ignorance that their return after their perishing is to Allah, and out of heedlessness of the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
-    "m.qiyamah"
+    "m.qiyamah",
+    "m.rabb"
    ],
    "termExceptions": {
     "m.rabb": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "30:8",
-     "ar": "ما خلق الله السموات والأرض وما بينهما إلا"
-    },
-    {
-     "ref": "30:8",
-     "ar": "وإن كثيرًا من الناس بلقاء ربهم"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "30:8",
+     "sura": 30,
+     "aya": 8,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Allah não criou os céus e a terra e o que há entre ambos, senão",
+     "ar": "مَّا خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا إِلَّا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "30:8",
+     "sura": 30,
+     "aya": 8,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E, por certo, muitos dos homens são renegadores do deparar de seu Senhor",
+     "ar": "وَإِنَّ كَثِيرًا مِّنَ النَّاسِ بِلِقَاءِ رَبِّهِمْ لَكَافِرُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:30:9",
@@ -55535,30 +55622,37 @@
    "id": "quran:30:40",
    "ar": "الله وحده هو الذي خلقكم -أيها الناس- ثم رزقكم في هذه الحياة، ثم يميتكم بانتهاء آجالكم، ثم يبعثكم من القبور أحياء للحساب والجزاء، هل من شركائكم مَن يفعل من ذلكم من شيء؟ تنزَّه الله وتقدَّس عن شرك هؤلاء المشركين به.",
    "sentences": [
-    "Só Allah é Quem vos criou, ó pessoas, depois vos proveu nesta vida, depois vos faz morrer com o fim dos vossos prazos, depois vos ressuscita das sepulturas vivos para o ajuste de contas e a retribuição; (hal min shuraka'ikum man yaf'alu min dhalikum min shay'in)?",
+    "Só Allah é Quem vos criou, ó pessoas, depois vos proveu nesta vida, depois vos faz morrer com o fim dos vossos prazos, depois vos ressuscita das sepulturas vivos para o ajuste de contas e a retribuição; “Há, de vossos ídolos, quem faça algo disso” [30:40, tradução do significado, Nasr]?",
     "Allah é exaltado e santo acima da idolatria destes idólatras que Lhe associam outros."
    ],
-   "text": "Só Allah é Quem vos criou, ó pessoas, depois vos proveu nesta vida, depois vos faz morrer com o fim dos vossos prazos, depois vos ressuscita das sepulturas vivos para o ajuste de contas e a retribuição; (hal min shuraka'ikum man yaf'alu min dhalikum min shay'in)? Allah é exaltado e santo acima da idolatria destes idólatras que Lhe associam outros.",
+   "text": "Só Allah é Quem vos criou, ó pessoas, depois vos proveu nesta vida, depois vos faz morrer com o fim dos vossos prazos, depois vos ressuscita das sepulturas vivos para o ajuste de contas e a retribuição; “Há, de vossos ídolos, quem faça algo disso” [30:40, tradução do significado, Nasr]? Allah é exaltado e santo acima da idolatria destes idólatras que Lhe associam outros.",
    "backSentences": [
-    "Allah alone is the one who created you, you people, then provided for you in this life, then makes you die with the end of your terms, then raises you from the graves alive for the reckoning and recompense; (hal min shuraka'ikum man yaf'alu min dhalikum min shay'in)?",
+    "Allah alone is the one who created you, you people, then provided for you in this life, then makes you die with the end of your terms, then raises you from the graves alive for the reckoning and recompense; “Is there any of your partners who does anything of that” [30:40, translation of the meaning, Nasr]?",
     "Allah is exalted and holy above the idolatry of these polytheists who associate others with Him."
    ],
-   "backTranslation": "Allah alone is the one who created you, you people, then provided for you in this life, then makes you die with the end of your terms, then raises you from the graves alive for the reckoning and recompense; (hal min shuraka'ikum man yaf'alu min dhalikum min shay'in)? Allah is exalted and holy above the idolatry of these polytheists who associate others with Him.",
+   "backTranslation": "Allah alone is the one who created you, you people, then provided for you in this life, then makes you die with the end of your terms, then raises you from the graves alive for the reckoning and recompense; “Is there any of your partners who does anything of that” [30:40, translation of the meaning, Nasr]? Allah is exalted and holy above the idolatry of these polytheists who associate others with Him.",
    "glossaryTerms": [
     "m.allah",
     "m.hisab",
     "m.mushrikun"
    ],
-   "partialQuotes": [
-    {
-     "ref": "30:40",
-     "ar": "هل من شركائكم مَن يفعل من ذلكم من شيء"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "30:40",
+     "sura": 30,
+     "aya": 40,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Há, de vossos ídolos, quem faça algo disso",
+     "ar": "هَلْ مِن شُرَكَائِكُم مَّن يَفْعَلُ مِن ذَٰلِكُم مِّن شَيْءٍ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:30:42",
@@ -55656,13 +55750,13 @@
    "id": "quran:30:47",
    "ar": "ولقد أرسلنا مِن قبلك -أيها الرسول- رسلا إلى قومهم مبشرين ومنذرين يدعونهم إلى التوحيد، ويحذرونهم من الشرك، فجاؤوهم بالمعجزات والبراهين الساطعة، فكفر أكثرهم بربهم، فانتقمنا من الذين اكتسبوا السيئات منهم، فأهلكناهم، ونصرنا المؤمنين أتباع الرسل، وكذلك نفعل بالمكذبين بك إن استمروا على تكذيبك، ولم يؤمنوا.",
    "sentences": [
-    "(wa-laqad arsalna min qablika) – ó Mensageiro – (rusulan ila qawmihim) como anunciadores e admoestadores, que os chamavam ao monoteísmo e os advertiam contra a idolatria; vieram-lhes com milagres e provas brilhantes, mas a maioria deles descreu do seu Senhor, então exercemos retribuição sobre os que tinham cometido o mal entre eles e aniquilámo-los, e auxiliámos os crentes, os seguidores dos Mensageiros; e assim faremos com os que te desmentem, se persistirem em desmentir-te e não crerem."
+    "“E, com efeito, enviamos, antes de ti” [30:47, tradução do significado, Nasr] – ó Mensageiro – “Mensageiros a seus povos” [30:47, tradução do significado, Nasr], como anunciadores e admoestadores, que os chamavam ao monoteísmo e os advertiam contra a idolatria; vieram-lhes com milagres e provas brilhantes, mas a maioria deles descreu do seu Senhor, então vingámo-Nos dos que tinham cometido o mal entre eles e aniquilámo-los, e auxiliámos os crentes, os seguidores dos Mensageiros; e assim faremos com os que te desmentem, se persistirem em desmentir-te e não crerem."
    ],
-   "text": "(wa-laqad arsalna min qablika) – ó Mensageiro – (rusulan ila qawmihim) como anunciadores e admoestadores, que os chamavam ao monoteísmo e os advertiam contra a idolatria; vieram-lhes com milagres e provas brilhantes, mas a maioria deles descreu do seu Senhor, então exercemos retribuição sobre os que tinham cometido o mal entre eles e aniquilámo-los, e auxiliámos os crentes, os seguidores dos Mensageiros; e assim faremos com os que te desmentem, se persistirem em desmentir-te e não crerem.",
+   "text": "“E, com efeito, enviamos, antes de ti” [30:47, tradução do significado, Nasr] – ó Mensageiro – “Mensageiros a seus povos” [30:47, tradução do significado, Nasr], como anunciadores e admoestadores, que os chamavam ao monoteísmo e os advertiam contra a idolatria; vieram-lhes com milagres e provas brilhantes, mas a maioria deles descreu do seu Senhor, então vingámo-Nos dos que tinham cometido o mal entre eles e aniquilámo-los, e auxiliámos os crentes, os seguidores dos Mensageiros; e assim faremos com os que te desmentem, se persistirem em desmentir-te e não crerem.",
    "backSentences": [
-    "(wa-laqad arsalna min qablika) – O Messenger – (rusulan ila qawmihim) as bearers of good news and warners who called them to tawhid and warned them against idolatry; they came to them with miracles and brilliant proofs, but most of them disbelieved in their Lord, so We took retribution on those of them who had committed evil and destroyed them, and helped the believers, the followers of the messengers; and likewise We deal with those who call you a liar if they persist in calling you a liar and do not believe."
+    "“And We have already sent before you” [30:47, translation of the meaning, Nasr] – O Messenger – “messengers to their peoples” [30:47, translation of the meaning, Nasr], as bearers of good news and warners who called them to tawhid and warned them against idolatry; they came to them with miracles and brilliant proofs, but most of them disbelieved in their Lord, so We took vengeance on those of them who had committed evil and destroyed them, and helped the believers, the followers of the messengers; and likewise We deal with those who call you a liar if they persist in calling you a liar and do not believe."
    ],
-   "backTranslation": "(wa-laqad arsalna min qablika) – O Messenger – (rusulan ila qawmihim) as bearers of good news and warners who called them to tawhid and warned them against idolatry; they came to them with miracles and brilliant proofs, but most of them disbelieved in their Lord, so We took retribution on those of them who had committed evil and destroyed them, and helped the believers, the followers of the messengers; and likewise We deal with those who call you a liar if they persist in calling you a liar and do not believe.",
+   "backTranslation": "“And We have already sent before you” [30:47, translation of the meaning, Nasr] – O Messenger – “messengers to their peoples” [30:47, translation of the meaning, Nasr], as bearers of good news and warners who called them to tawhid and warned them against idolatry; they came to them with miracles and brilliant proofs, but most of them disbelieved in their Lord, so We took vengeance on those of them who had committed evil and destroyed them, and helped the believers, the followers of the messengers; and likewise We deal with those who call you a liar if they persist in calling you a liar and do not believe.",
    "glossaryTerms": [
     "m.muminun",
     "m.rabb",
@@ -55670,20 +55764,34 @@
     "m.shirk",
     "m.tawhid"
    ],
-   "partialQuotes": [
-    {
-     "ref": "30:47",
-     "ar": "ولقد أرسلنا مِن قبلك"
-    },
-    {
-     "ref": "30:47",
-     "ar": "رسلا إلى قومهم"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "30:47",
+     "sura": 30,
+     "aya": 47,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E, com efeito, enviamos, antes de ti",
+     "ar": "وَلَقَدْ أَرْسَلْنَا مِن قَبْلِكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "30:47",
+     "sura": 30,
+     "aya": 47,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Mensageiros a seus povos",
+     "ar": "رُسُلًا إِلَىٰ قَوْمِهِمْ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:30:48",
@@ -55728,27 +55836,34 @@
    "ar": "فانظر -أيها المشاهد- نظر تأمل وتدبر إلى آثار المطر في النبات والزروع والشجر، كيف يحيي به الله الأرض بعد موتها، فينبتها ويعشبها؟ إن الذي قَدَر على إحياء هذه الأرض لمحيي الموتى، وهو على كل شيء قدير لا يعجزه شيء.",
    "sentences": [
     "Olha, pois, ó observador, em contemplação e reflexão, para os efeitos da chuva nas plantas, nas searas e nas árvores, como Allah com ela vivifica a terra depois da sua morte, fazendo-a brotar e tornar-se verde.",
-    "Certamente Quem foi capaz de vivificar esta terra (la-muhyi l-mawta wa-huwa 'ala kulli shay'in qadir), nada O torna incapaz."
+    "Certamente Quem foi capaz de vivificar esta terra é “Quem dá a vida aos mortos. E Ele, sobre todas as cousas, é Onipotente” [30:50, tradução do significado, Nasr]; nada O torna incapaz."
    ],
-   "text": "Olha, pois, ó observador, em contemplação e reflexão, para os efeitos da chuva nas plantas, nas searas e nas árvores, como Allah com ela vivifica a terra depois da sua morte, fazendo-a brotar e tornar-se verde. Certamente Quem foi capaz de vivificar esta terra (la-muhyi l-mawta wa-huwa 'ala kulli shay'in qadir), nada O torna incapaz.",
+   "text": "Olha, pois, ó observador, em contemplação e reflexão, para os efeitos da chuva nas plantas, nas searas e nas árvores, como Allah com ela vivifica a terra depois da sua morte, fazendo-a brotar e tornar-se verde. Certamente Quem foi capaz de vivificar esta terra é “Quem dá a vida aos mortos. E Ele, sobre todas as cousas, é Onipotente” [30:50, tradução do significado, Nasr]; nada O torna incapaz.",
    "backSentences": [
     "So look, you observer, in reflection and contemplation at the traces of the rain on the plants, the crops and the trees, how Allah revives the earth with it after its death, making it sprout and turn green.",
-    "Surely He who was able to revive this earth (la-muhyi l-mawta wa-huwa 'ala kulli shay'in qadir), nothing makes Him incapable."
+    "Surely He who was able to revive this earth is “the One who gives life to the dead. And He is over all things Competent” [30:50, translation of the meaning, Nasr]; nothing makes Him incapable."
    ],
-   "backTranslation": "So look, you observer, in reflection and contemplation at the traces of the rain on the plants, the crops and the trees, how Allah revives the earth with it after its death, making it sprout and turn green. Surely He who was able to revive this earth (la-muhyi l-mawta wa-huwa 'ala kulli shay'in qadir), nothing makes Him incapable.",
+   "backTranslation": "So look, you observer, in reflection and contemplation at the traces of the rain on the plants, the crops and the trees, how Allah revives the earth with it after its death, making it sprout and turn green. Surely He who was able to revive this earth is “the One who gives life to the dead. And He is over all things Competent” [30:50, translation of the meaning, Nasr]; nothing makes Him incapable.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "30:50",
-     "ar": "لمحيي الموتى، وهو على كل شيء قدير"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "30:50",
+     "sura": 30,
+     "aya": 50,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Quem dá a vida aos mortos. E Ele, sobre todas as cousas, é Onipotente",
+     "ar": "لَمُحْيِي الْمَوْتَىٰ ۖ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:30:51",
@@ -55853,27 +55968,34 @@
    "id": "quran:30:59",
    "ar": "ومثل ذلك الختم يختم الله على قلوب الذين لا يعلمون حقيقة ما تأتيهم به -أيها الرسول- من عند الله من هذه العبر والآيات البينات.",
    "sentences": [
-    "E como esse selar, sela (allahu 'ala qulubi lladhina la ya'lamun) – dos que não conhecem a verdade do que lhes trazes, ó Mensageiro, da parte de Allah, destas lições e sinais claros."
+    "E como esse selar, “Allah sela o coração dos que não sabem” [30:59, tradução do significado, Nasr] a verdade do que lhes trazes, ó Mensageiro, da parte de Allah, destas lições e sinais claros."
    ],
-   "text": "E como esse selar, sela (allahu 'ala qulubi lladhina la ya'lamun) – dos que não conhecem a verdade do que lhes trazes, ó Mensageiro, da parte de Allah, destas lições e sinais claros.",
+   "text": "E como esse selar, “Allah sela o coração dos que não sabem” [30:59, tradução do significado, Nasr] a verdade do que lhes trazes, ó Mensageiro, da parte de Allah, destas lições e sinais claros.",
    "backSentences": [
-    "And like that sealing, seals (allahu 'ala qulubi lladhina la ya'lamun) – of those who do not know the truth of what you, O Messenger, bring them from Allah of these lessons and clear signs."
+    "And like that sealing, “Allah seals the hearts of those who do not know” [30:59, translation of the meaning, Nasr] the truth of what you, O Messenger, bring them from Allah of these lessons and clear signs."
    ],
-   "backTranslation": "And like that sealing, seals (allahu 'ala qulubi lladhina la ya'lamun) – of those who do not know the truth of what you, O Messenger, bring them from Allah of these lessons and clear signs.",
+   "backTranslation": "And like that sealing, “Allah seals the hearts of those who do not know” [30:59, translation of the meaning, Nasr] the truth of what you, O Messenger, bring them from Allah of these lessons and clear signs.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "30:59",
-     "ar": "الله على قلوب الذين لا يعلمون"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "30:59",
+     "sura": 30,
+     "aya": 59,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Allah sela o coração dos que não sabem",
+     "ar": "يَطْبَعُ اللَّهُ عَلَىٰ قُلُوبِ الَّذِينَ لَا يَعْلَمُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:30:60",
@@ -56245,34 +56367,48 @@
    "id": "quran:31:25",
    "ar": "ولئن سألت -أيها الرسول- هؤلاء المشركين بالله: مَن خلق السموات والأرض؟ ليقولُنَّ الله، فإذا قالوا ذلك فقل لهم: الحمد لله الذي أظهر الاستدلال عليكم من أنفسكم، بل أكثر هؤلاء المشركين لا ينظرون ولا يتدبرون مَن الذي له الحمد والشكر، فلذلك أشركوا معه غيره.",
    "sentences": [
-    "E se perguntares, ó Mensageiro, a estes que associam outros a Allah: (man khalaqa s-samawati wa-l-arda)?",
-    "(layaqulunna llahu), e quando disserem isso, diz-lhes: Louvado seja Allah, que tornou evidente contra vós a prova vinda de vós próprios; mas a maioria destes idólatras não olha nem reflete sobre quem merece o louvor e o agradecimento, e por isso associaram a Ele outros."
+    "E se perguntares, ó Mensageiro, a estes que associam outros a Allah: “Quem criou os céus e a terra” [31:25, tradução do significado, Nasr]?",
+    "Então, “em verdade, dirão: \"Allah” [31:25, tradução do significado, Nasr]; e quando disserem isso, diz-lhes: Louvado seja Allah, que tornou evidente contra vós a prova vinda de vós próprios; mas a maioria destes idólatras não olha nem reflete sobre quem merece o louvor e o agradecimento, e por isso associaram a Ele outros."
    ],
-   "text": "E se perguntares, ó Mensageiro, a estes que associam outros a Allah: (man khalaqa s-samawati wa-l-arda)? (layaqulunna llahu), e quando disserem isso, diz-lhes: Louvado seja Allah, que tornou evidente contra vós a prova vinda de vós próprios; mas a maioria destes idólatras não olha nem reflete sobre quem merece o louvor e o agradecimento, e por isso associaram a Ele outros.",
+   "text": "E se perguntares, ó Mensageiro, a estes que associam outros a Allah: “Quem criou os céus e a terra” [31:25, tradução do significado, Nasr]? Então, “em verdade, dirão: \"Allah” [31:25, tradução do significado, Nasr]; e quando disserem isso, diz-lhes: Louvado seja Allah, que tornou evidente contra vós a prova vinda de vós próprios; mas a maioria destes idólatras não olha nem reflete sobre quem merece o louvor e o agradecimento, e por isso associaram a Ele outros.",
    "backSentences": [
-    "And if you ask, O Messenger, these who associate others with Allah: (man khalaqa s-samawati wa-l-arda)?",
-    "(layaqulunna llahu), and when they say that, say to them: Praise be to Allah, who made the evidence against you evident from yourselves; but most of these polytheists do not look and do not reflect on who deserves praise and thanks, and for that reason they have associated others with Him."
+    "And if you ask, O Messenger, these who associate others with Allah: “Who created the heavens and the earth” [31:25, translation of the meaning, Nasr]?",
+    "Then, “they will surely say: \"Allah” [31:25, translation of the meaning, Nasr]; and when they say that, say to them: Praise be to Allah, who made the evidence against you evident from yourselves; but most of these polytheists do not look and do not reflect on who deserves praise and thanks, and for that reason they have associated others with Him."
    ],
-   "backTranslation": "And if you ask, O Messenger, these who associate others with Allah: (man khalaqa s-samawati wa-l-arda)? (layaqulunna llahu), and when they say that, say to them: Praise be to Allah, who made the evidence against you evident from yourselves; but most of these polytheists do not look and do not reflect on who deserves praise and thanks, and for that reason they have associated others with Him.",
+   "backTranslation": "And if you ask, O Messenger, these who associate others with Allah: “Who created the heavens and the earth” [31:25, translation of the meaning, Nasr]? Then, “they will surely say: \"Allah” [31:25, translation of the meaning, Nasr]; and when they say that, say to them: Praise be to Allah, who made the evidence against you evident from yourselves; but most of these polytheists do not look and do not reflect on who deserves praise and thanks, and for that reason they have associated others with Him.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "31:25",
-     "ar": "مَن خلق السموات والأرض"
-    },
-    {
-     "ref": "31:25",
-     "ar": "ليقولُنَّ الله"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "31:25",
+     "sura": 31,
+     "aya": 25,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Quem criou os céus e a terra",
+     "ar": "مَّنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "31:25",
+     "sura": 31,
+     "aya": 25,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "em verdade, dirão: \"Allah",
+     "ar": "لَيَقُولُنَّ اللَّهُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:31:26",
@@ -56363,27 +56499,45 @@
    "ar": "ذلك كله من عظيم قدرتي؛ لتعلموا وتقروا أن الله هو الحق في ذاته وصفاته، وأفعاله، وأن ما يدعون من دونه الباطل، وأن الله هو العلي بذاته وقَدْره وقهره فوق جميع مخلوقاته، الكبير على كل شيء، وكل ما عداه خاضع له، فهو وحده المستحق أن يُعبد دون مَن سواه.",
    "sentences": [
     "Tudo isso é da Minha grande capacidade;",
-    "para que saibais e reconheçais que Allah é a verdade na Sua essência, nos Seus atributos e nos Seus atos, (wa-anna ma yad'una min dunihi l-batilu wa-anna llaha huwa l-'aliyyu) pela Sua essência, pela Sua posição e pelo Seu domínio sobre todas as Suas criaturas, o Grande sobre todas as coisas, e tudo o que não é Ele Lhe está submetido, pelo que só Ele merece ser adorado e ninguém mais."
+    "para que saibais e reconheçais que Allah é a verdade na Sua essência, nos Seus atributos e nos Seus atos, e que “o que invocam, além dEle, é a falsidade” [31:30, tradução do significado, Nasr], e que “Allah é O Altíssimo” [31:30, tradução do significado, Nasr] pela Sua essência, pela Sua posição e pelo Seu domínio sobre todas as Suas criaturas, o Grande sobre todas as coisas, e tudo o que não é Ele Lhe está submetido, pelo que só Ele merece ser adorado e ninguém mais."
    ],
-   "text": "Tudo isso é da Minha grande capacidade; para que saibais e reconheçais que Allah é a verdade na Sua essência, nos Seus atributos e nos Seus atos, (wa-anna ma yad'una min dunihi l-batilu wa-anna llaha huwa l-'aliyyu) pela Sua essência, pela Sua posição e pelo Seu domínio sobre todas as Suas criaturas, o Grande sobre todas as coisas, e tudo o que não é Ele Lhe está submetido, pelo que só Ele merece ser adorado e ninguém mais.",
+   "text": "Tudo isso é da Minha grande capacidade; para que saibais e reconheçais que Allah é a verdade na Sua essência, nos Seus atributos e nos Seus atos, e que “o que invocam, além dEle, é a falsidade” [31:30, tradução do significado, Nasr], e que “Allah é O Altíssimo” [31:30, tradução do significado, Nasr] pela Sua essência, pela Sua posição e pelo Seu domínio sobre todas as Suas criaturas, o Grande sobre todas as coisas, e tudo o que não é Ele Lhe está submetido, pelo que só Ele merece ser adorado e ninguém mais.",
    "backSentences": [
     "All that is from My great power;",
-    "so that you know and acknowledge that Allah is the truth in His essence, attributes and deeds, (wa-anna ma yad'una min dunihi l-batilu wa-anna llaha huwa l-'aliyyu) by His essence, His rank and His dominion above all His creatures, the Great over everything, and everything other than Him is subject to Him, so He alone deserves to be worshipped and none other."
+    "so that you know and acknowledge that Allah is the truth in His essence, attributes and deeds, and that “what they invoke besides Him is falsehood” [31:30, translation of the meaning, Nasr], and that “Allah is the Most High” [31:30, translation of the meaning, Nasr] by His essence, His rank and His dominion above all His creatures, the Great over everything, and everything other than Him is subject to Him, so He alone deserves to be worshipped and none other."
    ],
-   "backTranslation": "All that is from My great power; so that you know and acknowledge that Allah is the truth in His essence, attributes and deeds, (wa-anna ma yad'una min dunihi l-batilu wa-anna llaha huwa l-'aliyyu) by His essence, His rank and His dominion above all His creatures, the Great over everything, and everything other than Him is subject to Him, so He alone deserves to be worshipped and none other.",
+   "backTranslation": "All that is from My great power; so that you know and acknowledge that Allah is the truth in His essence, attributes and deeds, and that “what they invoke besides Him is falsehood” [31:30, translation of the meaning, Nasr], and that “Allah is the Most High” [31:30, translation of the meaning, Nasr] by His essence, His rank and His dominion above all His creatures, the Great over everything, and everything other than Him is subject to Him, so He alone deserves to be worshipped and none other.",
    "glossaryTerms": [
     "m.allah"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "31:30",
-     "ar": "وأن ما يدعون من دونه الباطل، وأن الله هو العلي"
-    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "31:30",
+     "sura": 31,
+     "aya": 30,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "o que invocam, além dEle, é a falsidade",
+     "ar": "مَا يَدْعُونَ مِن دُونِهِ الْبَاطِلُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "31:30",
+     "sura": 31,
+     "aya": 30,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Allah é O Altíssimo",
+     "ar": "اللَّهَ هُوَ الْعَلِيُّ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:31:31",
@@ -56541,13 +56695,13 @@
    "id": "quran:32:11",
    "ar": "قل -أيها الرسول- لهؤلاء المشركين: يتوفاكم ملك الموت الذي وُكِّل بكم، فيقبض أرواحكم إذا انتهت آجالكم، ولن تتأخروا لحظة واحدة، ثم تُردُّون إلى ربكم، فيجازيكم على جميع أعمالكم: إن خيرًا فخير وإن شرًا فشر.",
    "sentences": [
-    "Diz, ó Mensageiro, a estes idólatras: (yatawaffakum malaku l-mawti lladhi wukkila bikum) e toma as vossas almas quando os vossos prazos terminam, e não sereis adiados nem por um instante; depois sereis devolvidos ao vosso Senhor, e Ele retribuir-vos-á por todas as vossas ações: se bem, bem, e se mal, mal."
+    "Diz, ó Mensageiro, a estes idólatras: “O Anjo da Morte, encarregado de vós, levar-vos-á as almas” [32:11, tradução do significado, Nasr], tomando-as quando os vossos prazos terminam, e não sereis adiados nem por um instante; depois sereis devolvidos ao vosso Senhor, e Ele retribuir-vos-á por todas as vossas ações: se bem, bem, e se mal, mal."
    ],
-   "text": "Diz, ó Mensageiro, a estes idólatras: (yatawaffakum malaku l-mawti lladhi wukkila bikum) e toma as vossas almas quando os vossos prazos terminam, e não sereis adiados nem por um instante; depois sereis devolvidos ao vosso Senhor, e Ele retribuir-vos-á por todas as vossas ações: se bem, bem, e se mal, mal.",
+   "text": "Diz, ó Mensageiro, a estes idólatras: “O Anjo da Morte, encarregado de vós, levar-vos-á as almas” [32:11, tradução do significado, Nasr], tomando-as quando os vossos prazos terminam, e não sereis adiados nem por um instante; depois sereis devolvidos ao vosso Senhor, e Ele retribuir-vos-á por todas as vossas ações: se bem, bem, e se mal, mal.",
    "backSentences": [
-    "Say, O Messenger, to these idolaters: (yatawaffakum malaku l-mawti lladhi wukkila bikum), and takes your souls when your terms end, and you will not be delayed for a single instant; then you will be returned to your Lord, and He will repay you for all your deeds: if good, good, and if evil, evil."
+    "Say, O Messenger, to these idolaters: “The Angel of Death, who has been entrusted with you, will take your souls” [32:11, translation of the meaning, Nasr], taking them when your terms end, and you will not be delayed for a single instant; then you will be returned to your Lord, and He will repay you for all your deeds: if good, good, and if evil, evil."
    ],
-   "backTranslation": "Say, O Messenger, to these idolaters: (yatawaffakum malaku l-mawti lladhi wukkila bikum), and takes your souls when your terms end, and you will not be delayed for a single instant; then you will be returned to your Lord, and He will repay you for all your deeds: if good, good, and if evil, evil.",
+   "backTranslation": "Say, O Messenger, to these idolaters: “The Angel of Death, who has been entrusted with you, will take your souls” [32:11, translation of the meaning, Nasr], taking them when your terms end, and you will not be delayed for a single instant; then you will be returned to your Lord, and He will repay you for all your deeds: if good, good, and if evil, evil.",
    "glossaryTerms": [
     "m.mushrikun",
     "m.rabb",
@@ -56557,10 +56711,17 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null,
-   "partialQuotes": [
+   "humanQuotes": [
     {
+     "kind": "ayah",
      "ref": "32:11",
-     "ar": "يتوفاكم ملك الموت الذي وُكِّل بكم"
+     "sura": 32,
+     "aya": 11,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "O Anjo da Morte, encarregado de vós, levar-vos-á as almas",
+     "ar": "يَتَوَفَّاكُم مَّلَكُ الْمَوْتِ الَّذِي وُكِّلَ بِكُمْ",
+     "span": true
     }
    ]
   },
@@ -56709,27 +56870,18 @@
    "id": "quran:32:20",
    "ar": "وأما الذين خرجوا عن طاعة الله وعملوا بمعاصيه فمستقرهم جهنم، كلما أرادوا أن يخرجوا منها أعيدوا فيها، وقيل لهم -توبيخا وتقريعا-: ذوقوا عذاب النار الذي كنتم به تكذبون في الدنيا.",
    "sentences": [
-    "Quanto àqueles que saíram da obediência a Allah e agiram em desobediência a Ele, a sua morada é o Inferno; (kullama aradu an yakhruju minha u'idu fiha wa-qila lahum) - em repreensão e censura -: (dhuqu 'adhaba n-nari lladhi kuntum bihi tukadhdhibun) neste mundo."
+    "Quanto àqueles que saíram da obediência a Allah e agiram em desobediência a Ele, a sua morada é o Inferno; “Cada vez que desejarem sair dele, a ele fá-los-ão regressar, e se lhes dirá” [32:20, tradução do significado, Nasr] - em repreensão e censura -: “Experimentai o castigo do Fogo, que desmentíeis” [32:20, tradução do significado, Nasr] neste mundo."
    ],
-   "text": "Quanto àqueles que saíram da obediência a Allah e agiram em desobediência a Ele, a sua morada é o Inferno; (kullama aradu an yakhruju minha u'idu fiha wa-qila lahum) - em repreensão e censura -: (dhuqu 'adhaba n-nari lladhi kuntum bihi tukadhdhibun) neste mundo.",
+   "text": "Quanto àqueles que saíram da obediência a Allah e agiram em desobediência a Ele, a sua morada é o Inferno; “Cada vez que desejarem sair dele, a ele fá-los-ão regressar, e se lhes dirá” [32:20, tradução do significado, Nasr] - em repreensão e censura -: “Experimentai o castigo do Fogo, que desmentíeis” [32:20, tradução do significado, Nasr] neste mundo.",
    "backSentences": [
-    "But those who went out of obedience to Allah and acted in disobedience to Him, their abode is Hell, (kullama aradu an yakhruju minha u'idu fiha wa-qila lahum) - as rebuke and reproach -: (dhuqu 'adhaba n-nari lladhi kuntum bihi tukadhdhibun) in this world."
+    "But those who went out of obedience to Allah and acted in disobedience to Him, their abode is Hell, “Every time they wish to get out of it, they will be returned to it, and it will be said to them” [32:20, translation of the meaning, Nasr] - as rebuke and reproach -: “Taste the punishment of the Fire which you used to deny” [32:20, translation of the meaning, Nasr] in this world."
    ],
-   "backTranslation": "But those who went out of obedience to Allah and acted in disobedience to Him, their abode is Hell, (kullama aradu an yakhruju minha u'idu fiha wa-qila lahum) - as rebuke and reproach -: (dhuqu 'adhaba n-nari lladhi kuntum bihi tukadhdhibun) in this world.",
+   "backTranslation": "But those who went out of obedience to Allah and acted in disobedience to Him, their abode is Hell, “Every time they wish to get out of it, they will be returned to it, and it will be said to them” [32:20, translation of the meaning, Nasr] - as rebuke and reproach -: “Taste the punishment of the Fire which you used to deny” [32:20, translation of the meaning, Nasr] in this world.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
-    "m.jahannam"
-   ],
-   "partialQuotes": [
-    {
-     "ref": "32:20",
-     "ar": "كلما أرادوا أن يخرجوا منها أعيدوا فيها، وقيل لهم"
-    },
-    {
-     "ref": "32:20",
-     "ar": "ذوقوا عذاب النار الذي كنتم به تكذبون"
-    }
+    "m.jahannam",
+    "m.nar"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -56737,7 +56889,31 @@
    "reviewer": null,
    "termExceptions": {
     "m.nar": "inside the ayah words kept in transliteration (decision 64), not translated"
-   }
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "32:20",
+     "sura": 32,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Cada vez que desejarem sair dele, a ele fá-los-ão regressar, e se lhes dirá",
+     "ar": "كُلَّمَا أَرَادُوا أَن يَخْرُجُوا مِنْهَا أُعِيدُوا فِيهَا وَقِيلَ لَهُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "32:20",
+     "sura": 32,
+     "aya": 20,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Experimentai o castigo do Fogo, que desmentíeis",
+     "ar": "ذُوقُوا عَذَابَ النَّارِ الَّذِي كُنتُم بِهِ تُكَذِّبُونَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:32:22",
@@ -56919,30 +57095,38 @@
    "id": "quran:33:2",
    "ar": "واتبع ما يوحى إليك من ربك من القرآن والسنة، إن الله مطَّلِع على كل ما تعملون ومجازيكم به، لا يخفى عليه شيء من ذلك.",
    "sentences": [
-    "(wa-ttabi' ma yuha ilayka min rabbika), do Alcorão e da Suna; certamente Allah está a par de tudo o que fazeis e vos retribuirá por isso, nada disso Lhe é oculto."
+    "“E segue o que te é revelado de teu Senhor” [33:2, tradução do significado, Nasr], do Alcorão e da Suna; certamente Allah está a par de tudo o que fazeis e vos retribuirá por isso, nada disso Lhe é oculto."
    ],
-   "text": "(wa-ttabi' ma yuha ilayka min rabbika), do Alcorão e da Suna; certamente Allah está a par de tudo o que fazeis e vos retribuirá por isso, nada disso Lhe é oculto.",
+   "text": "“E segue o que te é revelado de teu Senhor” [33:2, tradução do significado, Nasr], do Alcorão e da Suna; certamente Allah está a par de tudo o que fazeis e vos retribuirá por isso, nada disso Lhe é oculto.",
    "backSentences": [
-    "(wa-ttabi' ma yuha ilayka min rabbika), of Quran and Sunna; surely Allah is aware of everything you do and will repay you for it, none of it is hidden from Him."
+    "“And follow what is revealed to you from your Lord” [33:2, translation of the meaning, Nasr], of the Quran and Sunna; surely Allah is aware of everything you do and will repay you for it, none of it is hidden from Him."
    ],
-   "backTranslation": "(wa-ttabi' ma yuha ilayka min rabbika), of Quran and Sunna; surely Allah is aware of everything you do and will repay you for it, none of it is hidden from Him.",
+   "backTranslation": "“And follow what is revealed to you from your Lord” [33:2, translation of the meaning, Nasr], of the Quran and Sunna; surely Allah is aware of everything you do and will repay you for it, none of it is hidden from Him.",
    "glossaryTerms": [
     "m.allah",
-    "m.quran"
+    "m.quran",
+    "m.rabb"
    ],
    "termExceptions": {
     "m.rabb": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "33:2",
-     "ar": "واتبع ما يوحى إليك من ربك"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "33:2",
+     "sura": 33,
+     "aya": 2,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E segue o que te é revelado de teu Senhor",
+     "ar": "وَاتَّبِعْ مَا يُوحَىٰ إِلَيْكَ مِن رَّبِّكَ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:33:3",
@@ -56967,13 +57151,13 @@
    "id": "quran:33:7",
    "ar": "واذكر -أيها النبي- حين أخذنا من النبيين العهد المؤكد بتبليغ الرسالة، وأخذنا الميثاق منك ومن نوح وإبراهيم وموسى وعيسى ابن مريم (وهم أولو العزم من الرسل على المشهور)، وأخذنا منهم عهدًا مؤكدًا بتبليغ الرسالة وأداء الأمانة، وأن يُصَدِّق بعضهم بعضًا.",
    "sentences": [
-    "E recorda, ó Profeta, quando tomámos dos profetas o pacto firme de transmitir a mensagem, e tomámos o compromisso (wa-minka wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) – contigo e com Noé e com Abraão e com Moisés e com Jesus, filho de Maria – (e são, segundo a opinião conhecida, os Mensageiros de firme determinação), (wa-akhadhna minhum) – tomámos deles – um pacto firme de transmitir a mensagem e cumprir a confiança e de se confirmarem uns aos outros."
+    "E recorda, ó Profeta, quando tomámos dos profetas o pacto firme de transmitir a mensagem, e tomámos o compromisso “contigo e com Noé e com Abraão e com Moisés e com Jesus, filho de Maria” [33:7, tradução do significado, Nasr] (e são, segundo a opinião conhecida, os Mensageiros de firme determinação), “E firmamos sólida aliança com eles” [33:7, tradução do significado, Nasr], de transmitir a mensagem e cumprir a confiança e de se confirmarem uns aos outros."
    ],
-   "text": "E recorda, ó Profeta, quando tomámos dos profetas o pacto firme de transmitir a mensagem, e tomámos o compromisso (wa-minka wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) – contigo e com Noé e com Abraão e com Moisés e com Jesus, filho de Maria – (e são, segundo a opinião conhecida, os Mensageiros de firme determinação), (wa-akhadhna minhum) – tomámos deles – um pacto firme de transmitir a mensagem e cumprir a confiança e de se confirmarem uns aos outros.",
+   "text": "E recorda, ó Profeta, quando tomámos dos profetas o pacto firme de transmitir a mensagem, e tomámos o compromisso “contigo e com Noé e com Abraão e com Moisés e com Jesus, filho de Maria” [33:7, tradução do significado, Nasr] (e são, segundo a opinião conhecida, os Mensageiros de firme determinação), “E firmamos sólida aliança com eles” [33:7, tradução do significado, Nasr], de transmitir a mensagem e cumprir a confiança e de se confirmarem uns aos outros.",
    "backSentences": [
-    "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge (wa-minka wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) – with you and with Noah and with Abraham and with Moses and with Jesus, son of Mary – (and they are, according to the well-known view, the messengers of firm resolve), (wa-akhadhna minhum) – we took from them – a firm pact to convey the message and fulfill the trust and to confirm one another."
+    "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge “from you and from Noah and Abraham and Moses and Jesus, son of Mary” [33:7, translation of the meaning, Nasr] (and they are, according to the well-known view, the messengers of firm resolve), “And We took from them a solemn covenant” [33:7, translation of the meaning, Nasr], to convey the message and fulfill the trust and to confirm one another."
    ],
-   "backTranslation": "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge (wa-minka wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) – with you and with Noah and with Abraham and with Moses and with Jesus, son of Mary – (and they are, according to the well-known view, the messengers of firm resolve), (wa-akhadhna minhum) – we took from them – a firm pact to convey the message and fulfill the trust and to confirm one another.",
+   "backTranslation": "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge “from you and from Noah and Abraham and Moses and Jesus, son of Mary” [33:7, translation of the meaning, Nasr] (and they are, according to the well-known view, the messengers of firm resolve), “And We took from them a solemn covenant” [33:7, translation of the meaning, Nasr], to convey the message and fulfill the trust and to confirm one another.",
    "glossaryTerms": [
     "m.ibrahim",
     "m.isa",
@@ -56986,20 +57170,34 @@
     "m.musa": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)",
     "m.isa": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
-   "partialQuotes": [
-    {
-     "ref": "33:7",
-     "ar": "منك ومن نوح وإبراهيم وموسى وعيسى ابن مريم"
-    },
-    {
-     "ref": "33:7",
-     "ar": "وأخذنا منهم"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "33:7",
+     "sura": 33,
+     "aya": 7,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "contigo e com Noé e com Abraão e com Moisés e com Jesus, filho de Maria",
+     "ar": "وَمِنكَ وَمِن نُّوحٍ وَإِبْرَاهِيمَ وَمُوسَىٰ وَعِيسَى ابْنِ مَرْيَمَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "33:7",
+     "sura": 33,
+     "aya": 7,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E firmamos sólida aliança com eles",
+     "ar": "وَأَخَذْنَا مِنْهُم مِّيثَاقًا غَلِيظًا",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:33:9",
@@ -57049,28 +57247,35 @@
    "id": "quran:33:12",
    "ar": "وإذ يقول المنافقون والذين في قلوبهم شك، وهم ضعفاء الإيمان: ما وعدنا الله ورسوله من النصر والتمكين إلا باطلا من القول وغرورًا، فلا تصدقوه.",
    "sentences": [
-    "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) dúvida, e são fracos na fé: Allah e o Seu Mensageiro prometeram-nos de vitória e firmeza apenas palavra falsa e ilusão, não acrediteis nisso."
+    "“E, quando os hipócritas e aqueles, em cujos corações há enfermidade, disseram” [33:12, tradução do significado, Nasr], isto é, dúvida, e são fracos na fé: Allah e o Seu Mensageiro prometeram-nos de vitória e firmeza apenas palavra falsa e ilusão, não acrediteis nisso."
    ],
-   "text": "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) dúvida, e são fracos na fé: Allah e o Seu Mensageiro prometeram-nos de vitória e firmeza apenas palavra falsa e ilusão, não acrediteis nisso.",
+   "text": "“E, quando os hipócritas e aqueles, em cujos corações há enfermidade, disseram” [33:12, tradução do significado, Nasr], isto é, dúvida, e são fracos na fé: Allah e o Seu Mensageiro prometeram-nos de vitória e firmeza apenas palavra falsa e ilusão, não acrediteis nisso.",
    "backSentences": [
-    "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) doubt, and they are weak in faith: Allah and His Messenger have promised us of victory and establishment nothing but false speech and delusion, so do not believe it."
+    "“And when the hypocrites and those in whose hearts is disease said” [33:12, translation of the meaning, Nasr], that is, doubt, and they are weak in faith: Allah and His Messenger have promised us of victory and establishment nothing but false speech and delusion, so do not believe it."
    ],
-   "backTranslation": "(wa-idh yaqulu l-munafiquna wa-lladhina fi qulubihim) doubt, and they are weak in faith: Allah and His Messenger have promised us of victory and establishment nothing but false speech and delusion, so do not believe it.",
+   "backTranslation": "“And when the hypocrites and those in whose hearts is disease said” [33:12, translation of the meaning, Nasr], that is, doubt, and they are weak in faith: Allah and His Messenger have promised us of victory and establishment nothing but false speech and delusion, so do not believe it.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
     "m.rasul"
    ],
-   "partialQuotes": [
-    {
-     "ref": "33:12",
-     "ar": "وإذ يقول المنافقون والذين في قلوبهم"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "33:12",
+     "sura": 33,
+     "aya": 12,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E, quando os hipócritas e aqueles, em cujos corações há enfermidade, disseram",
+     "ar": "وَإِذْ يَقُولُ الْمُنَافِقُونَ وَالَّذِينَ فِي قُلُوبِهِم مَّرَضٌ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:33:15",
