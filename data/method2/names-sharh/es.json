@@ -21670,7 +21670,15 @@
             "fixed": true,
             "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); kept Arabic with HadeethEnc's English «I cannot enumerate praise of you» beside (decision 208): HadeethEnc’s Spanish «No tengo capacidad de alabarte la cantidad de veces que tus favores merecen» adds «tus favores» (Your favours), the translator’s, not in «لا أحصي ثناء عليك», and narrows a sentence about His attributes to favours; so the Arabic stays with the English beside (as 78.meaning.0); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Al-Wāsiʿ: Sus atributos son vastos; nadie puede contar la alabanza que Le corresponde.» / basis «Al-Wāsiʿ es Aquel cuyos atributos y cualidades y lo relacionado con ellos son tan vastos que nadie puede contar la alabanza que Le corresponde»"
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decisions 169, 211)",
+            "at": "2026-11-20",
+            "model": "sonnet",
+            "result": "fail",
+            "verdict": "fail",
+            "note": "FAIL: the Arabic run is kept, but HadeethEnc's Spanish has a span that says it (contiguous «No tengo capacidad de alabarte», or with «la cantidad de veces que tus favores merecen»); spans of the same force are quoted in tr, hi, zh, bs, ru, so by decision 211 the item should quote it. Our words, the Arabic run and HadeethEnc's English beside it are otherwise correct; basis matches the item. For the Opus reviewer to rule."
+          }
         },
         {
           "id": "name-78.easy.1",

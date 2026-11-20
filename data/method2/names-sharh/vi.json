@@ -24560,7 +24560,15 @@
             "fixed": true,
             "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); kept Arabic with HadeethEnc's English «I cannot enumerate praise of you» beside (decision 208): HadeethEnc’s Vietnamese of 3566 only transliterates the supplication, so the Arabic stays with the English beside (as 78.meaning.0); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Al-Wāsiʿ có các thuộc tính rộng lớn, không ai kể xiết lời ca ngợi Ngài.» / basis «Al-Wāsiʿ về các thuộc tính, các phẩm tính và những gì liên quan đến chúng, đến mức không ai kể xiết lời ca ngợi Ngài»"
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decisions 169, 211)",
+            "at": "2026-11-20",
+            "model": "sonnet",
+            "result": "pass",
+            "verdict": "pass",
+            "note": "Arabic run kept: HadeethEnc's Vietnamese for 3566 is a transliteration only, with no span that says the run, so the Arabic «لا يحصي أحد الثناء عليه» stays with HadeethEnc's English beside it, verbatim («I cannot enumerate praise of you»); the run is not translated outside the quote; our words say the Arabic (attributes so vast), the Name is kept and the basis matches the item."
+          }
         },
         {
           "id": "name-78.easy.1",

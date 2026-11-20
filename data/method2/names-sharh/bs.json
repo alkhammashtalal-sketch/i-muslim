@@ -21590,7 +21590,15 @@
       "fixed": true,
       "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); quoted in HadeethEnc's own text of 3566 in the language, the shortest verbatim span that says the first clause only (the basis stops before «بل», so the second clause is not in it); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Al-Wāsiʿ ima prostrana svojstva, niko ne može izbrojati hvalu Njemu.» / basis «Al-Wāsiʿ u svojstvima i atributima i njihovim vezama, tako da niko ne može izbrojati hvalu Njemu»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decisions 169, 211)",
+      "at": "2026-11-20",
+      "model": "sonnet",
+      "result": "pass",
+      "verdict": "pass",
+      "note": "The quote is HadeethEnc's own span of 3566 in this language, letter for letter (checked by string search in data/raw/hadeethenc); it says the inability to count/praise Him that the run says; nothing outside the quote translates «يحصي» or «ثناء»; our words (the Name Al-Wāsiʿ, His attributes so vast, the hadith frame) are correct and match the Arabic; the basis quotes the same span and matches the item."
+     }
     },
     {
      "id": "name-78.easy.1",

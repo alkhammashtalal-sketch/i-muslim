@@ -21591,7 +21591,15 @@
             "fixed": true,
             "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); kept Arabic with HadeethEnc's English «I cannot enumerate praise of you» beside (decision 208): HadeethEnc has no Malay of 3566, so the Arabic stays with the English beside (decisions 135 (ب), 208); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «Al-Wāsiʿ: sifat-sifat-Nya luas, tiada sesiapa dapat menghitung pujian kepada-Nya.» / basis «Al-Wāsiʿ pada sifat-sifat dan ciri-ciri-Nya serta perkara yang berkaitan dengannya, sehingga tiada sesiapa dapat menghitung pujian kepada-Nya»"
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decisions 169, 211)",
+            "at": "2026-11-20",
+            "model": "sonnet",
+            "result": "pass",
+            "verdict": "pass",
+            "note": "Arabic run kept: HadeethEnc has no 3566 text in this language, so the Arabic «لا يحصي أحد الثناء عليه» stays with HadeethEnc's English beside it, verbatim («I cannot enumerate praise of you»); the run is not translated outside the quote; our words say the Arabic (attributes so vast), the Name and its attribute are kept, Allah's pronouns are correct, and the basis matches the item."
+          }
         },
         {
           "id": "name-78.easy.1",

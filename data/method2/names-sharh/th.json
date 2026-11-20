@@ -23458,7 +23458,15 @@
             "fixed": true,
             "note": "item and basis (decision 211 (أ)): «لا يحصى أحد ثناء عليه» (basis) and «لا يحصي أحد الثناء عليه» (the plain sentence, «ال» added: no cut, #114) are now forced runs of HadeethEnc 3566 («لا أحصي ثناء عليك», the person changed: #114, #183); quoted in HadeethEnc's own text of 3566 in the language, the shortest verbatim span that says the first clause only (the basis stops before «بل», so the second clause is not in it); «in the hadith's words» frames the hadith's «I»/«You» as in 78.meaning.0; no word of ours translates «يحصى» or «ثناء» outside the quote; before: «อัล-วาสิอฺ คุณลักษณะของพระองค์กว้างขวาง ไม่มีผู้ใดนับการสรรเสริญพระองค์ได้» / basis «อัล-วาสิอฺในคุณลักษณะและพระนามและสิ่งที่เกี่ยวเนื่องกับมัน จนไม่มีผู้ใดนับการสรรเสริญพระองค์ได้»"
           },
-          "rewrittenByReviewer": true
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decisions 169, 211)",
+            "at": "2026-11-20",
+            "model": "sonnet",
+            "result": "fail",
+            "verdict": "fail",
+            "note": "FAIL (basis, and its back-translation): «النعوت» (epithets, descriptions) is rendered «พระนาม» (the Names), which reads as Allah's Names rather than His qualities. The item itself and the quote (verbatim in HadeethEnc, Thai) are correct and nothing outside the quote translates the run. For the Opus reviewer: use a word for qualities/descriptions in the basis."
+          }
         },
         {
           "id": "name-78.easy.1",
