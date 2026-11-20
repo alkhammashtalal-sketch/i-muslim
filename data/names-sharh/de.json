@@ -2114,8 +2114,18 @@
      "tr": "Er ist Der, der von jeher und fortwährend mit Majestät, Schönheit und Vollkommenheit beschrieben ist."
     },
     "deep.2": {
-     "tr": "Und Dein Wort ist die Wahrheit, was Du gesagt hast, ist Wahrhaftigkeit, Wahrheit und Gerechtigkeit; «Die Falschheit kommt weder von vorn noch von hinten an ihm heran»",
+     "tr": "«وقولُك الحقُّ»: Was Du gesagt hast, ist Wahrhaftigkeit, Wahrheit und Gerechtigkeit; «Die Falschheit kommt weder von vorn noch von hinten an ihm heran»",
      "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وقولُك الحقُّ",
+       "source": "hadith:8285",
+       "en": {
+        "text": "Your speech is the Truth",
+        "source": "hadeethenc:8285",
+        "translator": "HadeethEnc"
+       }
+      },
       {
        "kind": "human",
        "text": "Die Falschheit kommt weder von vorn noch von hinten an ihm heran",

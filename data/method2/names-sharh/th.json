@@ -8108,8 +8108,18 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "และพระดำรัสของพระองค์คือสัจธรรม สิ่งที่พระองค์ตรัสนั้นเป็นความสัตย์จริง สัจธรรม และความยุติธรรม «ความเท็จจากข้างหน้าและจากข้างหลังจะไม่คืบคลานเข้าไปสู่อัลกุรอ่านได้»",
+          "tr": "«وقولُك الحقُّ» สิ่งที่พระองค์ตรัสนั้นเป็นความสัตย์จริง สัจธรรม และความยุติธรรม «ความเท็จจากข้างหน้าและจากข้างหลังจะไม่คืบคลานเข้าไปสู่อัลกุรอ่านได้»",
           "quotes": [
+            {
+              "kind": "arabic",
+              "text": "وقولُك الحقُّ",
+              "source": "hadith:8285",
+              "en": {
+                "text": "Your speech is the Truth",
+                "source": "hadeethenc:8285",
+                "translator": "HadeethEnc"
+              }
+            },
             {
               "kind": "human",
               "text": "ความเท็จจากข้างหน้าและจากข้างหลังจะไม่คืบคลานเข้าไปสู่อัลกุรอ่านได้",
@@ -8122,12 +8132,20 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (th), 2026-11-20",
-          "back": "And His word is the truth: what He said is truthful, true and just; «falsehood cannot creep into the Quran from before it or from behind it».",
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "back": "«وقولُك الحقُّ» (Your speech is the Truth): what He has said is truthfulness, truth and justice, «falsehood from before and from behind will not creep into the Quran»",
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item: «وقولُك الحقُّ» is «Your word is the truth», the common noun (COMMON_NOUN, decision 152); «อัล-หัก» there dropped"
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; HadeethEnc has no text of 8285 in the language, so the words stay Arabic with HadeethEnc's English «Your speech is the Truth» beside (decision 135 (ب)); our «… is the truth» before the colon taken out; the rest as reviewed | earlier review: item: «وقولُك الحقُّ» is «Your word is the truth», the common noun (COMMON_NOUN, decision 152); «อัล-หัก» there dropped"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is the Arabic «وقولُك الحقُّ» exactly (no human 8285 text in the language in data/raw); the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates the run; 41:42 quote unchanged; grammar fine."
           }
         },
         {

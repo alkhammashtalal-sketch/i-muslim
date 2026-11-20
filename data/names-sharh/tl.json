@@ -2062,8 +2062,14 @@
      "tr": "Kaya Siya ang hindi tumigil at hindi titigil na inilalarawan ng karingalan, kagandahan, at kasakdalan."
     },
     "deep.2": {
-     "tr": "At ang sabi Mo ay ang katotohanan, ang sinabi Mo ay totoo, tama, at makatarungan, «Hindi pumupunta rito ang kabulaanan mula sa harapan nito ni mula sa likuran nito»",
+     "tr": "At «ang sabi Mo ay ang totoo»: ang sinabi Mo ay totoo, tama, at makatarungan, «Hindi pumupunta rito ang kabulaanan mula sa harapan nito ni mula sa likuran nito»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "ang sabi Mo ay ang totoo",
+       "source": "hadith:8285",
+       "translator": "HadeethEnc"
+      },
       {
        "kind": "human",
        "text": "Hindi pumupunta rito ang kabulaanan mula sa harapan nito ni mula sa likuran nito",

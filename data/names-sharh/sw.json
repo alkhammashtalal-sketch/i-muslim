@@ -2114,8 +2114,18 @@
      "tr": "Kwa hivyo Yeye ndiye ambaye hakuacha wala hataacha kuelezwa kwa utukufu, na uzuri, na ukamilifu."
     },
     "deep.2": {
-     "tr": "Na kauli yako ni haki: ulichokisema ni ukweli na haki na uadilifu, «Haukifikii upotovu mbele yake wala nyuma yake»",
+     "tr": "«وقولُك الحقُّ»: ulichokisema ni ukweli na haki na uadilifu, «Haukifikii upotovu mbele yake wala nyuma yake»",
      "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وقولُك الحقُّ",
+       "source": "hadith:8285",
+       "en": {
+        "text": "Your speech is the Truth",
+        "source": "hadeethenc:8285",
+        "translator": "HadeethEnc"
+       }
+      },
       {
        "kind": "human",
        "text": "Haukifikii upotovu mbele yake wala nyuma yake",

@@ -7507,8 +7507,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "Y Tu palabra es Al-Haqq: lo que dijiste es veracidad, verdad y justicia, «No puede ser adulterado agregando algo o suprimiendo [parte de él]»",
+          "tr": "Y «tu palabra es la verdad»: lo que dijiste es veracidad, verdad y justicia, «No puede ser adulterado agregando algo o suprimiendo [parte de él]»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "tu palabra es la verdad",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "No puede ser adulterado agregando algo o suprimiendo [parte de él]",
@@ -7517,13 +7523,26 @@
               "span": true
             }
           ],
-          "back": "And Your word is Al-Haqq: what You said is truthfulness, truth and justice, «It cannot be corrupted by adding to it or taking [part of it] away»",
+          "back": "And «Your word is the truth»: what You said is truthfulness, truth and justice, «It cannot be corrupted by adding something or removing [part of it]»",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-          "translatorBack": "And Your word is the truth: what You said is veracity, truth and justice, \"It cannot be altered by adding something or removing [part of it]\""
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "translatorBack": "And Your word is the truth: what You said is veracity, truth and justice, \"It cannot be altered by adding something or removing [part of it]\"",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («tu palabra es la verdad»), our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is HadeethEnc's own span of 8285 in the language, letter for letter in data/raw/hadeethenc/es/8285.json, and says only «وقولك الحق»; the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates «قولك» or «الحق» outside the quote; 41:42 quote unchanged; grammar fine."
+          }
         },
         {
           "id": "name-25.deep.3",

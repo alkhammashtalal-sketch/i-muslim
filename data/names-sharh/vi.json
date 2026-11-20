@@ -2095,8 +2095,18 @@
      "tr": "Ngài là Đấng từ trước đến nay và mãi mãi được mô tả bằng sự uy nghiêm, vẻ đẹp và sự viên mãn."
     },
     "deep.2": {
-     "tr": "Và lời Ngài là sự thật: điều Ngài đã nói là chân thật, đúng đắn và công bằng, «Không một điều ngụy tạo nào có thể xâm nhập vào Nó dù từ đằng trước hay đằng sau»",
+     "tr": "«وقولُك الحقُّ»: điều Ngài đã nói là chân thật, đúng đắn và công bằng, «Không một điều ngụy tạo nào có thể xâm nhập vào Nó dù từ đằng trước hay đằng sau»",
      "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وقولُك الحقُّ",
+       "source": "hadith:8285",
+       "en": {
+        "text": "Your speech is the Truth",
+        "source": "hadeethenc:8285",
+        "translator": "HadeethEnc"
+       }
+      },
       {
        "kind": "human",
        "text": "Không một điều ngụy tạo nào có thể xâm nhập vào Nó dù từ đằng trước hay đằng sau",

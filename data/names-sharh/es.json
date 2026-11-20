@@ -2062,8 +2062,14 @@
      "tr": "Él es Aquel que siempre ha sido, y siempre será, descrito con majestad, belleza y perfección."
     },
     "deep.2": {
-     "tr": "Y Tu palabra es Al-Haqq: lo que dijiste es veracidad, verdad y justicia, «No puede ser adulterado agregando algo o suprimiendo [parte de él]»",
+     "tr": "Y «tu palabra es la verdad»: lo que dijiste es veracidad, verdad y justicia, «No puede ser adulterado agregando algo o suprimiendo [parte de él]»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "tu palabra es la verdad",
+       "source": "hadith:8285",
+       "translator": "HadeethEnc"
+      },
       {
        "kind": "human",
        "text": "No puede ser adulterado agregando algo o suprimiendo [parte de él]",

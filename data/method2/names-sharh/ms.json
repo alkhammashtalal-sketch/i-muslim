@@ -7489,8 +7489,18 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "Dan firman-Mu adalah benar: apa yang Engkau firmankan itu jujur, benar dan adil, «tidak dapat didatangi sebarang kepalsuan dari mana-mana arah dan seginya»",
+          "tr": "«وقولُك الحقُّ»: apa yang Engkau firmankan itu jujur, benar dan adil, «tidak dapat didatangi sebarang kepalsuan dari mana-mana arah dan seginya»",
           "quotes": [
+            {
+              "kind": "arabic",
+              "text": "وقولُك الحقُّ",
+              "source": "hadith:8285",
+              "en": {
+                "text": "Your speech is the Truth",
+                "source": "hadeethenc:8285",
+                "translator": "HadeethEnc"
+              }
+            },
             {
               "kind": "human",
               "text": "tidak dapat didatangi sebarang kepalsuan dari mana-mana arah dan seginya",
@@ -7503,13 +7513,21 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
-          "back": "And Your word is true: what You have said is truthful, true and just, «which falsehood cannot reach from any direction or side»",
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "back": "«وقولُك الحقُّ» (Your speech is the Truth): what You have said is honest, true and just, «no falsehood can come to it from any direction or side»",
           "translatorBack": "And Your word is the truth (al-haqq); what You have said is truthful, true and just, «no falsehood can approach it from any direction or side»",
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item: «وقولُك الحقُّ» is the common noun (Your word is the truth), not the Name: «(Al-Haqq)» removed and the sentence written as the plain word; COMMON_NOUN entry added to the checker for card 25 (point 4 of the brief, decision 152)"
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; HadeethEnc has no text of 8285 in the language, so the words stay Arabic with HadeethEnc's English «Your speech is the Truth» beside (decision 135 (ب)); our «… is the truth» before the colon taken out; the rest as reviewed | earlier review: item: «وقولُك الحقُّ» is the common noun (Your word is the truth), not the Name: «(Al-Haqq)» removed and the sentence written as the plain word; COMMON_NOUN entry added to the checker for card 25 (point 4 of the brief, decision 152)"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is the Arabic «وقولُك الحقُّ» exactly (no human 8285 text in the language in data/raw); the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates the run; 41:42 quote unchanged; grammar fine."
           }
         },
         {

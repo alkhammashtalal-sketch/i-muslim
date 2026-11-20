@@ -7658,8 +7658,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "At ang sabi Mo ay ang katotohanan, ang sinabi Mo ay totoo, tama, at makatarungan, «Hindi pumupunta rito ang kabulaanan mula sa harapan nito ni mula sa likuran nito»",
+          "tr": "At «ang sabi Mo ay ang totoo»: ang sinabi Mo ay totoo, tama, at makatarungan, «Hindi pumupunta rito ang kabulaanan mula sa harapan nito ni mula sa likuran nito»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "ang sabi Mo ay ang totoo",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "Hindi pumupunta rito ang kabulaanan mula sa harapan nito ni mula sa likuran nito",
@@ -7668,13 +7674,26 @@
               "span": true
             }
           ],
-          "back": "And Your word is the truth; what You said is true, right and just, «Falsehood does not come to it from before it nor from behind it»",
+          "back": "And «Your saying is the truth»: what You said is true, right and just, «Falsehood does not come to it from in front of it nor from behind it»",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (tl), 2026-11-20",
-          "translatorBack": "And Your word is the truth, what You said is true, right, and just, «Falsehood does not come to it from before it or from behind it»"
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "translatorBack": "And Your word is the truth, what You said is true, right, and just, «Falsehood does not come to it from before it or from behind it»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («ang sabi Mo ay ang totoo»), our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is HadeethEnc's own span of 8285 in the language, letter for letter in data/raw/hadeethenc/tl/8285.json, and says only «وقولك الحق»; the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates «قولك» or «الحق» outside the quote; 41:42 quote unchanged; grammar fine."
+          }
         },
         {
           "id": "name-25.deep.3",
