@@ -21,6 +21,10 @@ const AYAT: Record<string, string> = {
   '5:6': 'تاء راء مين نيم جيم همز',
   '6:1': 'سين نِعْمَتَ عين فاء قاف كاف لام ميم',
   '6:10': 'باء عِبَادِ جيم دال هاء راء زاي',
+  '7:1': 'سين وقد الف باء جيم دال هاء',
+  '7:2': 'عند الف باء جيم دال هاء',
+  '7:4': 'قد الف باء جيم دال هاء',
+  '7:3': 'الذين الف باء جيم دال هاء',
   '6:20': 'طاء أَن لَّا تاء ثاء خاء ذال',
 }
 const q = { ayahText: (ref: string) => AYAT[ref] }
@@ -125,6 +129,31 @@ describe('decision 177: the explained ayah and the four on each side', () => {
     const found = run('قال باء جيم دال هاء راء وقد زاي ثم', 'quran:1:1', { partialQuotes: [{ ref: '1:1', ar: 'زاي' }] })
     expect(found).toHaveLength(1)
     expect(found[0].words.join(' ')).toBe('باء جيم دال هاء راء وقد')
+  })
+
+  it('decision 182: a leading particle or relative noun that opens a clause of the Muyassar\'s own is dropped, as at the trailing edge', () => {
+    // «قال» is the Muyassar's own word, and «وقد» opens a clause that the five words of the ayah complete: five words, no run
+    expect(run('قال وقد الف باء جيم دال هاء', 'quran:7:1')).toEqual([])
+    // a relative noun (decision 180), the same
+    expect(run('قال الذين الف باء جيم دال هاء', 'quran:7:3')).toEqual([])
+    // at the start of the text it opens no clause of the Muyassar's: the run stands
+    expect(run('وقد الف باء جيم دال هاء', 'quran:7:1')).toHaveLength(1)
+  })
+
+  it('decision 182: a leading word that hangs on the ayah\'s own verb stays', () => {
+    // «سين» (the ayah's word before «وقد») stands in the Muyassar's text: the run is seven words, and the row quoting «سين» leaves six that stand
+    expect(run('قال سين وقد الف باء جيم دال هاء', 'quran:7:1')[0].words).toHaveLength(7)
+    const found = run('قال سين وقد الف باء جيم دال هاء', 'quran:7:1', { partialQuotes: [{ ref: '7:1', ar: 'سين' }] })
+    expect(found).toHaveLength(1)
+    expect(found[0].words.join(' ')).toBe('وقد الف باء جيم دال هاء')
+  })
+
+  it('decision 182: a bare leading particle heads the ayah\'s own clause and stays (60:1 «قد كفروا …»)', () => {
+    expect(run('قال قد الف باء جيم دال هاء', 'quran:7:4')).toHaveLength(1)
+  })
+
+  it('decision 182: an adverb at the edge is not excluded (33:5 «عند»)', () => {
+    expect(run('قال عند الف باء جيم دال هاء', 'quran:7:2')).toHaveLength(1)
   })
 
   it('a run that crosses two ayat is read as one', () => {

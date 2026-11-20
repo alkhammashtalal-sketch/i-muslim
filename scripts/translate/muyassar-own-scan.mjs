@@ -127,7 +127,7 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN) {
     }
     let j = i + 1
     while (j < ws.length && hit[j] && !cut(j)) j++
-    out.push({ words: ws.slice(i, j), raw: raw.slice(i, j), after: j >= ws.length ? null : stops.has(j) ? BREAK : ws[j] })
+    out.push({ words: ws.slice(i, j), raw: raw.slice(i, j), before: i === 0 ? null : stops.has(i) ? BREAK : ws[i - 1], after: j >= ws.length ? null : stops.has(j) ? BREAK : ws[j] })
     i = j
   }
   for (const r of out) {
@@ -158,11 +158,20 @@ export function declaredSpans(row, ayahText) {
 /** The particles that may stand at the edge of a run: the checker's own (decision 156 review 32: «ثم», «و»/«ف» on a particle) and the bare ones
  *  the Muyassar's clause opens with («قد», «إن», «أن», «ما», «لا», «إلا», «لقد» …). */
 const BARE_PARTICLE = /^(?:قد|إن|ان|أن|لقد|لا|لم|لن|ما|إذ|إذا|إلا|الا|لو|لما)$/
-const particle = (w) => EDGE_PARTICLE.test(w ?? '') || BARE_PARTICLE.test(w ?? '')
+/** Decision 180: a relative noun («الذين», «التي» …) that heads a clause of the Muyassar's own is read as the particles are. */
+const RELATIVE = /^[وف]?(?:الذي|الذين|التي|اللاتي|اللائي|اللذان|اللذين|اللتان|اللتين)$/
+const particle = (w) => EDGE_PARTICLE.test(w ?? '') || BARE_PARTICLE.test(w ?? '') || RELATIVE.test(w ?? '')
 /** Decision 173 on a run read: exactly six words whose sixth is a particle are five words and the opening of a clause of the Muyassar's own.
  *  The run is exactly six because the next Muyassar word is not the ayah's next word: the verb or the predicate that the particle opens is the
  *  Muyassar's. A particle that ends the text opens no clause, and the run stands. */
 const dropped173 = (words, n, after) => words.length === n && particle(words[words.length - 1]) && after != null && after !== BREAK
+/** Decision 182: the same test at the leading edge, mirrored: exactly six words whose first is a particle joined to the Muyassar's clause
+ *  before it (the checker's «ثم», «و»/«ف» on a particle: 33:53 «ولا أن», 2:262 «ثم لا») or a relative noun (decision 180), with a word of the
+ *  Muyassar's own before it, which the five words of the ayah then complete. A word at the start of the text or of a sentence opens no
+ *  clause of the Muyassar's, and the run stands. A bare particle or an adverb at the leading edge («قد» of 60:1, «إذا» of 84:21, «ما» of
+ *  34:1 «ما في السموات …», «عند» of 33:5) heads the ayah's own clause, whose verb or predicate is the ayah's: not excluded. */
+const leadingEdge = (w) => EDGE_PARTICLE.test(w ?? '') || RELATIVE.test(w ?? '')
+const droppedLead182 = (words, n, before) => words.length === n && leadingEdge(words[0]) && before != null && before !== BREAK
 
 /** The words of `run` that a declared span covers: the whole run (as decision 156 reads a quote), or the stretches of 3+ words it shares with one. */
 function coverage(run, spans, text, n) {
@@ -207,7 +216,7 @@ export function ownAyahRuns(row, q, n = MIN_OWN_RUN) {
   const spans = declaredSpans(row, q.ayahText)
   const out = []
   for (const run of runs) {
-    if (dropped173(run.words, n, run.after)) continue
+    if (dropped173(run.words, n, run.after) || droppedLead182(run.words, n, run.before)) continue
     const cov = coverage(run, spans, row.text ?? '', n)
     if (cov === null) continue
     for (let i = 0; i < run.words.length; ) {
@@ -215,12 +224,13 @@ export function ownAyahRuns(row, q, n = MIN_OWN_RUN) {
         i++
         continue
       }
+      const i0 = i
       let j = i
       while (j < run.words.length && !cov[j]) j++
       const words = run.words.slice(i, j)
       i = j
       // decision 173 (b): a particle followed by the run's own next word (declared, so covered) hangs on the ayah's verb: the words stand
-      if (words.length >= n && !(j === run.words.length && dropped173(words, n, run.after))) out.push({ words, refs: run.refs })
+      if (words.length >= n && !(j === run.words.length && dropped173(words, n, run.after)) && !(i0 === 0 && droppedLead182(words, n, run.before))) out.push({ words, refs: run.refs })
     }
   }
   return out
