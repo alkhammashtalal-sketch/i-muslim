@@ -3,29 +3,33 @@
 //
 // - Every section of «يومك» under the locked first screen is a card, in one order kept on this device and in iCloud
 //   (storage/cloud.ts): shown or hidden, compact or expanded.
-// - The default: the cards that were there, in their order, shown; the six new cards hidden; «وِردي اليوم» first after
+// - The default: the cards that were there, shown (the day's texts in the order below); the six new cards hidden; «وِردي اليوم» first after
 //   the date card (add-on 0072-add154 §5), shown only with a plan; «شاركهم الأجر» (add-on 0072-add179 §2) shown after
 //   «من أقوال السلف». Every card compact (Talal's decision of 15 November
 //   20:44, add-on 0072-add177 §0: «كل كروت يومك مختصرة», for new readers and existing ones alike): a layout stored by an
-//   earlier build (no `v`, or `v` below LAYOUT_VERSION) comes back with every card compact, once; after that the
+//   earlier build (no `v`, or `v` below 2) comes back with every card compact, once; after that the
 //   reader's own «وسّع الكل» or «اجعله موسّعًا» is kept. A reader who never arranges has nothing stored: the key is
 //   removed whenever the layout equals the default.
 // - The quick-access grid is one card; the tiles inside keep their own order (shortcuts/model.ts) and hide here.
 // - A stored layout from a later build may name cards this build does not know: they are kept as they are (in their
 //   place, written back on save) and never drawn. A card this build adds that the stored layout lacks goes in at its
 //   default place, with its defaults.
+// - The day's texts in Talal's order (add-on 0072-add220 §2, decision 250): «اسم الله لليوم» → «الحديث القدسي لليوم» →
+//   «آية اليوم» → «حديث اليوم» → «من أقوال السلف» → «أذكار» (the situations' adhkar, `mawaqif`). A layout stored before it
+//   (`v` below 3) keeps its order, with «الحديث القدسي لليوم» put right after «اسم الله لليوم» once (it entered the
+//   1.3 test builds right after «حديث اليوم», add-on 0072-add219, where no reader chose it).
 import { deviceStorage } from '../../../storage/device'
 
 export const CARD_IDS = [
   'wird',
   'shortcuts',
+  'name',
+  'qudsi',
   'ayah',
   'hadith',
-  'qudsi',
+  'salaf',
   'mawaqif',
   'ramadan',
-  'name',
-  'salaf',
   'shareAjr',
   'nextPrayer',
   'prayerLesson',
@@ -48,15 +52,15 @@ const DEFAULTS: Record<CardId, { on: boolean; size: Size }> = {
   // «وِردي اليوم» shows only with a plan (the card itself says whether there is one): «on» here is the reader's switch.
   wird: { on: true, size: 'compact' },
   shortcuts: { on: true, size: 'compact' },
+  name: { on: true, size: 'compact' },
+  // «الحديث القدسي لليوم» (add-ons 0072-add217–add219): shown, right after «اسم الله لليوم» (add-on 0072-add220 §2);
+  // an older layout gets it at this place.
+  qudsi: { on: true, size: 'compact' },
   ayah: { on: true, size: 'compact' },
   hadith: { on: true, size: 'compact' },
-  // «الحديث القدسي لليوم» (add-ons 0072-add217, 0072-add218): shown, right after «حديث اليوم», in its family; an
-  // older layout gets it at this place.
-  qudsi: { on: true, size: 'compact' },
+  salaf: { on: true, size: 'compact' },
   mawaqif: { on: true, size: 'compact' },
   ramadan: { on: true, size: 'compact' },
-  name: { on: true, size: 'compact' },
-  salaf: { on: true, size: 'compact' },
   // «شاركهم الأجر» (add-on 0072-add179 §2): shown, after the day's texts; an older layout gets it at this place.
   shareAjr: { on: true, size: 'compact' },
   nextPrayer: { on: false, size: 'compact' },
@@ -69,24 +73,36 @@ const DEFAULTS: Record<CardId, { on: boolean; size: Size }> = {
 
 /** One card's place: `id` is a string, so that a later build's card survives here. */
 export type Entry = { id: string; on: boolean; size: Size }
-/** `v`: the layout's version. 2 since add-on 0072-add177 §0 (every card compact by default); a stored layout without it
- *  is an earlier build's, whose sizes give way to compact once. */
+/** `v`: the layout's version. 2 since add-on 0072-add177 §0 (every card compact by default): a stored layout without
+ *  it is an earlier build's, whose sizes give way to compact once. 3 since add-on 0072-add220 §2: a layout below it gets
+ *  «الحديث القدسي لليوم» right after «اسم الله لليوم» once, its order otherwise as stored. */
 export type Layout = { cards: Entry[]; tilesOff: string[]; v: number }
 
 export const LAYOUT_KEY = 'muslim.home.cards.v1'
-export const LAYOUT_VERSION = 2
+export const LAYOUT_VERSION = 3
+/** Below it, the sizes give way to compact (add-on 0072-add177 §0). */
+const FOLD_VERSION = 2
+/** Below it, «الحديث القدسي لليوم» goes right after «اسم الله لليوم» (add-on 0072-add220 §2). */
+const QUDSI_VERSION = 3
 
 export const defaultLayout = (): Layout => ({ cards: CARD_IDS.map((id) => ({ id, ...DEFAULTS[id] })), tilesOff: [], v: LAYOUT_VERSION })
+
+/** A card a stored layout lacks goes in after this card where the layout has it, rather than after its nearest default
+ *  neighbour: «شاركهم الأجر» after «من أقوال السلف», where the builds before add-on 0072-add220 §2 put it (its default
+ *  neighbour is now «رمضان», which an older layout keeps above the day's texts). */
+const ANCHOR: Partial<Record<CardId, CardId>> = { shareAjr: 'salaf' }
 
 const isSize = (x: unknown): x is Size => x === 'compact' || x === 'expanded'
 const ID = /^[A-Za-z][A-Za-z0-9_-]{0,39}$/
 
 /** A stored layout made whole: bad entries and repeats dropped, unknown ids kept, missing known ids put back at their
- *  default place (after the nearest default neighbour before them that is present; else first). */
+ *  default place (after their ANCHOR, or else the nearest default neighbour before them, that is present; else
+ *  first). */
 export function normalizeLayout(raw: unknown): Layout {
   const o = raw && typeof raw === 'object' && !Array.isArray(raw) ? (raw as Record<string, unknown>) : {}
   // an earlier build's layout (add-on 0072-add177 §0): its order, switches and tiles kept, every card compact
-  const earlier = !(typeof o.v === 'number' && o.v >= LAYOUT_VERSION)
+  const stored = typeof o.v === 'number' && Number.isFinite(o.v) ? o.v : 0
+  const earlier = stored < FOLD_VERSION
   const seen = new Set<string>()
   const cards: Entry[] = []
   if (Array.isArray(o.cards))
@@ -98,20 +114,32 @@ export function normalizeLayout(raw: unknown): Layout {
       const d = isCardId(id) ? DEFAULTS[id] : { on: false, size: 'compact' as Size }
       cards.push({ id, on: typeof e!.on === 'boolean' ? e!.on : d.on, size: !earlier && isSize(e!.size) ? e!.size : d.size })
     }
+  // the anchors hold for the cards the stored layout itself has (a missing one goes to its default place)
+  const own = new Set(seen)
   CARD_IDS.forEach((id, k) => {
     if (seen.has(id)) return
-    const before = CARD_IDS.slice(0, k)
-      .reverse()
-      .find((p) => seen.has(p))
+    const anchor = ANCHOR[id]
+    const before =
+      anchor && own.has(anchor)
+        ? anchor
+        : CARD_IDS.slice(0, k)
+            .reverse()
+            .find((p) => seen.has(p))
     const at = before ? cards.findIndex((c) => c.id === before) + 1 : 0
     cards.splice(at, 0, { id, ...DEFAULTS[id] })
     seen.add(id)
   })
+  // add-on 0072-add220 §2: the qudsi card right after the name card, its switch and size kept; nothing else moves
+  if (stored < QUDSI_VERSION) {
+    const q = cards.findIndex((c) => c.id === 'qudsi')
+    const [me] = cards.splice(q, 1)
+    cards.splice(cards.findIndex((c) => c.id === 'name') + 1, 0, me)
+  }
   const tilesOff = Array.isArray(o.tilesOff) ? [...new Set(o.tilesOff.filter((t): t is string => typeof t === 'string' && ID.test(t)))] : []
   // A later build's version is kept as it is. A device still on 1.2 (its layout synced by iCloud, `newest` wins) writes
   // the layout back without `v`: the next load here folds every card once more, the reader's «وسّع الكل» included;
   // that is the price of folding for everyone (add-on 0072-add177 §0), and it ends when that device updates.
-  return { cards, tilesOff, v: Math.max(typeof o.v === 'number' && Number.isFinite(o.v) ? o.v : 0, LAYOUT_VERSION) }
+  return { cards, tilesOff, v: Math.max(stored, LAYOUT_VERSION) }
 }
 
 export const sameLayout = (a: Layout, b: Layout) => JSON.stringify(a) === JSON.stringify(b)

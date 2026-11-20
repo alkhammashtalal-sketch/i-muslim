@@ -59,7 +59,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'مسار البداية · عشر خطوات',
     starterTitle: 'جديد على الإسلام؟\nابدأ من هنا',
     quran: 'القرآن\nالكريم',
-    aqeedah: 'كتب\nالعقيدة',
+    aqeedah: 'مكتبة\nالعقيدة',
     occ: {
       label: 'المناسبة',
       names: {
@@ -96,7 +96,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'Starting path · ten steps',
     starterTitle: 'New to Islam?\nStart here',
     quran: 'The Noble\nQuran',
-    aqeedah: 'Books of\ncreed',
+    aqeedah: 'Library of\ncreed',
     occ: {
       label: 'Occasion',
       names: {
@@ -133,7 +133,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'آغاز کا راستہ · دس قدم',
     starterTitle: 'اسلام میں نئے ہیں؟\nیہاں سے شروع کریں',
     quran: 'قرآن\nکریم',
-    aqeedah: 'عقیدے کی\nکتابیں',
+    aqeedah: 'عقیدے کا\nکتب خانہ',
     occ: {
       label: 'موقع',
       names: {
@@ -170,7 +170,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'Jalur awal · sepuluh langkah',
     starterTitle: 'Baru mengenal Islam?\nMulai di sini',
     quran: 'Al-Qur’an\nAl-Karim',
-    aqeedah: 'Kitab\nakidah',
+    aqeedah: 'Pustaka\nakidah',
     occ: {
       label: 'Momen',
       names: {
@@ -207,7 +207,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'Laluan permulaan · sepuluh langkah',
     starterTitle: 'Baru mengenali Islam?\nMula di sini',
     quran: 'Al-Quran\nAl-Karim',
-    aqeedah: 'Kitab\nakidah',
+    aqeedah: 'Perpustakaan\nakidah',
     occ: {
       label: 'Peristiwa',
       names: {
@@ -244,7 +244,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'Başlangıç yolu · on adım',
     starterTitle: 'İslam’da yeni misiniz?\nBuradan başlayın',
     quran: 'Kur’ân-ı\nKerîm',
-    aqeedah: 'Akide\nkitapları',
+    aqeedah: 'Akide\nkütüphanesi',
     occ: {
       label: 'Özel gün',
       names: {
@@ -281,7 +281,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'Parcours de départ · dix étapes',
     starterTitle: 'Nouveau dans l’islam ?\nCommencez ici',
     quran: 'Le Noble\nCoran',
-    aqeedah: 'Livres de\ncroyance',
+    aqeedah: 'Bibliothèque\nde croyance',
     occ: {
       label: 'Occasion',
       names: {
@@ -318,7 +318,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'Camino de inicio · diez pasos',
     starterTitle: '¿Nuevo en el islam?\nEmpieza aquí',
     quran: 'El Noble\nCorán',
-    aqeedah: 'Libros de\ncreencia',
+    aqeedah: 'Biblioteca\nde creencia',
     occ: {
       label: 'Ocasión',
       names: {
@@ -355,7 +355,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'শুরুর পথ · দশটি ধাপ',
     starterTitle: 'ইসলামে নতুন?\nএখান থেকে শুরু করুন',
     quran: 'আল-কুরআনুল\nকারীম',
-    aqeedah: 'আকীদার\nবই',
+    aqeedah: 'আকীদার\nগ্রন্থাগার',
     occ: {
       label: 'উপলক্ষ',
       names: {
@@ -392,7 +392,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     starterSub: 'शुरुआत का रास्ता · दस क़दम',
     starterTitle: 'इस्लाम में नए हैं?\nयहाँ से शुरू करें',
     quran: 'क़ुरआन\nकरीम',
-    aqeedah: 'अक़ीदे की\nकिताबें',
+    aqeedah: 'अक़ीदे का\nपुस्तकालय',
     occ: {
       label: 'मौक़ा',
       names: {

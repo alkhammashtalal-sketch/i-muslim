@@ -36,7 +36,25 @@
    "takhrij": "(م)",
    "page_num": 15,
    "url": "https://shamela.ws/book/9230/6",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "تُخْفُوهُ يُحَاسِبْكُمْ بِهِ اللَّهُ"
+    },
+    {
+     "in": "text",
+     "after": "نَسِينَا أَوْ أَخْطَأْنَا (("
+    },
+    {
+     "in": "text",
+     "after": "الَّذِينَ مِنْ قَبْلِنَا (("
+    },
+    {
+     "in": "text",
+     "after": "وَارْحَمْنَا أَنْتَ مَوْلَانَا (("
+    }
+   ]
   },
   {
    "n": 4,
@@ -47,7 +65,37 @@
    "hadeethenc": {
     "id": "65285",
     "how": "text: 168 rare shared word 4-grams, 88% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَلَى كُلِّ شَيْءٍ قَدِيرٌ"
+    },
+    {
+     "in": "text",
+     "after": "سَمِعْنَا وَعَصَيْنَا؟ بَلْ قُولُوا:"
+    },
+    {
+     "in": "text",
+     "after": "غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ"
+    },
+    {
+     "in": "text",
+     "after": "نَسِينَا أَوْ أَخْطَأْنَا (("
+    },
+    {
+     "in": "text",
+     "after": "الَّذِينَ مِنْ قَبْلِنَا (("
+    },
+    {
+     "in": "text",
+     "after": "طَاقَةَ لَنَا بِهِ (("
+    },
+    {
+     "in": "text",
+     "after": "عَلَى الْقَوْمِ الْكَافِرِينَ (("
+    }
+   ]
   },
   {
    "n": 5,
@@ -178,7 +226,13 @@
    "hadeethenc": {
     "id": "66389",
     "how": "text: 75 rare shared word 4-grams, 91% of the shorter text; takhrij: both name أبو داود; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "قَالَ أَبُو هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 18,
@@ -221,7 +275,13 @@
    "takhrij": "(خ, م)",
    "page_num": 42,
    "url": "https://shamela.ws/book/9230/23",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي سَعِيدٍ"
+    }
+   ]
   },
   {
    "n": 23,
@@ -229,7 +289,13 @@
    "takhrij": "(خ, م, ن)",
    "page_num": 43,
    "url": "https://shamela.ws/book/9230/24",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 24,
@@ -240,7 +306,13 @@
    "hadeethenc": {
     "id": "3636",
     "how": "text: 20 rare shared word 4-grams, 41% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 25,
@@ -251,7 +323,13 @@
    "hadeethenc": {
     "id": "8293",
     "how": "text: 16 rare shared word 4-grams, 80% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أبي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 26,
@@ -267,7 +345,13 @@
    "takhrij": "(ك)",
    "page_num": 58,
    "url": "https://shamela.ws/book/9230/26",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عن مغفل بن يسار"
+    }
+   ]
   },
   {
    "n": 28,
@@ -278,7 +362,13 @@
    "hadeethenc": {
     "id": "8272",
     "how": "text: 100 rare shared word 4-grams, 63% of the shorter text; takhrij: both name البخاري; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 29,
@@ -289,7 +379,13 @@
    "hadeethenc": {
     "id": "5522",
     "how": "review: same hadith of Abu Hurayra («أنا مع عبدي … وتحركت بي شفتاه»), both name Ahmad and Ibn Majah"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 30,
@@ -311,7 +407,13 @@
    "hadeethenc": {
     "id": "4817",
     "how": "review: same hadith of Abu Hurayra («أذنب عبد ذنبا … علم أن له ربا يغفر الذنب»), al-Bukhari and Muslim in both; the wording differs a little"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 32,
@@ -322,7 +424,13 @@
    "hadeethenc": {
     "id": "8305",
     "how": "review: same hadith of Abu Saʿid («لا أبرح أغوي … لا أزال أغفر لهم»), both Ahmad; the wording differs a little"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ"
+    }
+   ]
   },
   {
    "n": 33,
@@ -341,7 +449,13 @@
    "takhrij": "(خ)",
    "page_num": 66,
    "url": "https://shamela.ws/book/9230/32",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 35,
@@ -352,7 +466,13 @@
    "hadeethenc": {
     "id": "10096",
     "how": "text: 15 rare shared word 4-grams, 44% of the shorter text; takhrij: both name البخاري; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 36,
@@ -363,7 +483,13 @@
    "hadeethenc": {
     "id": "6458",
     "how": "text: 62 rare shared word 4-grams, 91% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 37,
@@ -374,7 +500,13 @@
    "hadeethenc": {
     "id": "5544",
     "how": "text: 75 rare shared word 4-grams, 83% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 38,
@@ -382,7 +514,13 @@
    "takhrij": "(حم)",
    "page_num": 72,
    "url": "https://shamela.ws/book/9230/36",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسٍ"
+    }
+   ]
   },
   {
    "n": 39,
@@ -398,7 +536,13 @@
    "takhrij": "(حم)",
    "page_num": 75,
    "url": "https://shamela.ws/book/9230/38",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 41,
@@ -406,7 +550,13 @@
    "takhrij": "(خ, م)",
    "page_num": 76,
    "url": "https://shamela.ws/book/9230/39",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ حُذَيْفَةَ"
+    }
+   ]
   },
   {
    "n": 42,
@@ -425,7 +575,13 @@
    "takhrij": "(ن)",
    "page_num": 78,
    "url": "https://shamela.ws/book/9230/40",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 44,
@@ -436,7 +592,13 @@
    "hadeethenc": {
     "id": "6337",
     "how": "text: 66 rare shared word 4-grams, 92% of the shorter text; takhrij: both name البخاري; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 45,
@@ -447,7 +609,13 @@
    "hadeethenc": {
     "id": "3369",
     "how": "text: 12 rare shared word 4-grams, 63% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 46,
@@ -455,7 +623,13 @@
    "takhrij": "(حم)",
    "page_num": 84,
    "url": "https://shamela.ws/book/9230/44",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ مُعَاذُ بْنُ جَبَلٍ"
+    }
+   ]
   },
   {
    "n": 47,
@@ -466,7 +640,13 @@
    "hadeethenc": {
     "id": "3508",
     "how": "text: 9 rare shared word 4-grams, 50% of the shorter text; takhrij: both name الترمذي; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عن معاذ ابن جبل"
+    }
+   ]
   },
   {
    "n": 48,
@@ -477,7 +657,13 @@
    "hadeethenc": {
     "id": "65034",
     "how": "review: same hadith of Abu Hurayra (Gabriel sent to look at Paradise and the Fire), Abu Dawud, al-Tirmidhi and al-Nasaʾi in both"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 49,
@@ -488,7 +674,13 @@
    "hadeethenc": {
     "id": "10404",
     "how": "text: 14 rare shared word 4-grams, 67% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 50,
@@ -499,7 +691,13 @@
    "hadeethenc": {
     "id": "8343",
     "how": "text: 34 rare shared word 4-grams, 61% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ"
+    }
+   ]
   },
   {
    "n": 51,
@@ -507,7 +705,13 @@
    "takhrij": "(حب)",
    "page_num": 93,
    "url": "https://shamela.ws/book/9230/49",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عن جابر"
+    }
+   ]
   },
   {
    "n": 52,
@@ -518,7 +722,13 @@
    "hadeethenc": {
     "id": "65182",
     "how": "text: 39 rare shared word 4-grams, 57% of the shorter text; takhrij: both name البخاري; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 53,
@@ -540,7 +750,13 @@
    "hadeethenc": {
     "id": "66391",
     "how": "text: 78 rare shared word 4-grams, 92% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَبْدِ اللَّهِ بْنِ مَسْعُودٍ"
+    }
+   ]
   },
   {
    "n": 55,
@@ -548,7 +764,13 @@
    "takhrij": "(م)",
    "page_num": 97,
    "url": "https://shamela.ws/book/9230/52",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ ابْنِ مَسْعُودٍ"
+    }
+   ]
   },
   {
    "n": 56,
@@ -559,7 +781,13 @@
    "hadeethenc": {
     "id": "65456",
     "how": "text: 10 rare shared word 4-grams, 59% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 57,
@@ -567,7 +795,13 @@
    "takhrij": "(ت, م)",
    "page_num": 101,
    "url": "https://shamela.ws/book/9230/56",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي ذَرٍّ"
+    }
+   ]
   },
   {
    "n": 58,
@@ -578,7 +812,13 @@
    "hadeethenc": {
     "id": "65882",
     "how": "text: 90 rare shared word 4-grams, 89% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "أَحْيَاءٌ عِنْدَ رَبِّهِمْ يُرْزَقُونَ"
+    }
+   ]
   },
   {
    "n": 59,
@@ -586,7 +826,13 @@
    "takhrij": "(حب)",
    "page_num": 103,
    "url": "https://shamela.ws/book/9230/57",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "شفيق أن ابن مسعود"
+    }
+   ]
   },
   {
    "n": 60,
@@ -594,7 +840,13 @@
    "takhrij": "(ن, حم, ك)",
    "page_num": 106,
    "url": "https://shamela.ws/book/9230/58",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسٍ"
+    }
+   ]
   },
   {
    "n": 61,
@@ -613,7 +865,13 @@
    "takhrij": "(حم)",
    "page_num": 108,
    "url": "https://shamela.ws/book/9230/60",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسٍ"
+    }
+   ]
   },
   {
    "n": 63,
@@ -640,7 +898,17 @@
    "takhrij": "(ت, جه)",
    "page_num": 110,
    "url": "https://shamela.ws/book/9230/62",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "إِنَّهُ قَدْ سَبَقَ مِنِّي"
+    },
+    {
+     "in": "text",
+     "after": "(أَنَّهُمْ إِلَيْهَا لَا يُرْجَعُونَ"
+    }
+   ]
   },
   {
    "n": 66,
@@ -651,7 +919,13 @@
    "hadeethenc": {
     "id": "11212",
     "how": "review: same long hadith of al-Baraʾ (the soul at death), Abu Dawud and Ahmad in both"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنِ الْبَرَاءِ بْنِ عَازِبٍ"
+    }
+   ]
   },
   {
    "n": 67,
@@ -673,7 +947,13 @@
    "hadeethenc": {
     "id": "8313",
     "how": "text: 54 rare shared word 4-grams, 72% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 69,
@@ -681,7 +961,13 @@
    "takhrij": "(حم, م, جه)",
    "page_num": 122,
    "url": "https://shamela.ws/book/9230/70",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسٍ"
+    }
+   ]
   },
   {
    "n": 70,
@@ -692,7 +978,13 @@
    "hadeethenc": {
     "id": "65029",
     "how": "text: 102 rare shared word 4-grams, 94% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ"
+    }
+   ]
   },
   {
    "n": 71,
@@ -703,7 +995,13 @@
    "hadeethenc": {
     "id": "10413",
     "how": "text: 150 rare shared word 4-grams, 98% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 72,
@@ -714,7 +1012,13 @@
    "hadeethenc": {
     "id": "65168",
     "how": "text: 70 rare shared word 4-grams, 92% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسِ بْنِ مَالِكٍ"
+    }
+   ]
   },
   {
    "n": 73,
@@ -725,7 +1029,13 @@
    "hadeethenc": {
     "id": "65028",
     "how": "text: 13 rare shared word 4-grams, 72% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 74,
@@ -749,7 +1059,13 @@
    "takhrij": "(حم)",
    "page_num": 129,
    "url": "https://shamela.ws/book/9230/77",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسِ بْنِ مَالِكٍ"
+    }
+   ]
   },
   {
    "n": 77,
@@ -760,7 +1076,13 @@
    "hadeethenc": {
     "id": "65353",
     "how": "text: 21 rare shared word 4-grams, 81% of the shorter text; takhrij: both name الترمذي; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبَي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 78,
@@ -779,7 +1101,13 @@
    "hadeethenc": {
     "id": "8301",
     "how": "text: 423 rare shared word 4-grams, 96% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ"
+    }
+   ]
   },
   {
    "n": 80,
@@ -803,7 +1131,13 @@
    "takhrij": "(خ, م)",
    "page_num": 139,
    "url": "https://shamela.ws/book/9230/85",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسٍ"
+    }
+   ]
   },
   {
    "n": 83,
@@ -819,7 +1153,13 @@
    "takhrij": "(م, د)",
    "page_num": 142,
    "url": "https://shamela.ws/book/9230/87",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسِ بْنِ مَالِكٍ"
+    }
+   ]
   },
   {
    "n": 85,
@@ -838,7 +1178,13 @@
    "hadeethenc": {
     "id": "65269",
     "how": "text: 50 rare shared word 4-grams, 83% of the shorter text; takhrij: both name البخاري; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ"
+    }
+   ]
   },
   {
    "n": 87,
@@ -849,7 +1195,13 @@
    "hadeethenc": {
     "id": "6462",
     "how": "text: 14 rare shared word 4-grams, 67% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي مُوسَى"
+    }
+   ]
   },
   {
    "n": 88,
@@ -857,7 +1209,13 @@
    "takhrij": "(ك)",
    "page_num": 147,
    "url": "https://shamela.ws/book/9230/91",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عن أبي موسى"
+    }
+   ]
   },
   {
    "n": 89,
@@ -865,7 +1223,13 @@
    "takhrij": "(طب)",
    "page_num": 148,
    "url": "https://shamela.ws/book/9230/92",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عن أبي أمامة"
+    }
+   ]
   },
   {
    "n": 90,
@@ -873,7 +1237,13 @@
    "takhrij": "(يع)",
    "page_num": 149,
    "url": "https://shamela.ws/book/9230/93",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عن أنس بن مالك"
+    }
+   ]
   },
   {
    "n": 91,
@@ -903,7 +1273,13 @@
    "hadeethenc": {
     "id": "5457",
     "how": "text: 50 rare shared word 4-grams, 66% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "فَإِنَّكَ أَنْتَ الْعَزِيزُ الْحَكِيمُ"
+    }
+   ]
   },
   {
    "n": 94,
@@ -935,7 +1311,13 @@
    "takhrij": "(حم)",
    "page_num": 156,
    "url": "https://shamela.ws/book/9230/100",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ عُبَادَةَ بْنِ الصَّامِتِ"
+    }
+   ]
   },
   {
    "n": 98,
@@ -943,7 +1325,13 @@
    "takhrij": "(خ, م, د)",
    "page_num": 157,
    "url": "https://shamela.ws/book/9230/101",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ عَلِيٍّ"
+    }
+   ]
   },
   {
    "n": 99,
@@ -954,7 +1342,17 @@
    "hadeethenc": {
     "id": "66314",
     "how": "text: 126 rare shared word 4-grams, 80% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسِ بْنِ مَالِكٍ"
+    },
+    {
+     "in": "more.0",
+     "after": "وفي حديث أبي ذر"
+    }
+   ]
   },
   {
    "n": 100,
@@ -973,7 +1371,13 @@
    "takhrij": "(حب)",
    "page_num": 166,
    "url": "https://shamela.ws/book/9230/107",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عن جابر"
+    }
+   ]
   },
   {
    "n": 102,
@@ -981,7 +1385,13 @@
    "takhrij": "(حب)",
    "page_num": 166,
    "url": "https://shamela.ws/book/9230/107",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أبي هريرة"
+    }
+   ]
   },
   {
    "n": 103,
@@ -992,7 +1402,13 @@
    "hadeethenc": {
     "id": "3546",
     "how": "text: 11 rare shared word 4-grams, 61% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 104,
@@ -1003,7 +1419,13 @@
    "hadeethenc": {
     "id": "3162",
     "how": "text: 15 rare shared word 4-grams, 79% of the shorter text; takhrij: both name البخاري; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 105,
@@ -1019,7 +1441,13 @@
    "takhrij": "(جه)",
    "page_num": 171,
    "url": "https://shamela.ws/book/9230/110",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي أُمَامَةَ"
+    }
+   ]
   },
   {
    "n": 107,
@@ -1027,7 +1455,13 @@
    "takhrij": "(ت, حب)",
    "page_num": 172,
    "url": "https://shamela.ws/book/9230/111",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي مُوسَى الْأَشْعَرِيِّ"
+    }
+   ]
   },
   {
    "n": 108,
@@ -1038,7 +1472,13 @@
    "hadeethenc": {
     "id": "5805",
     "how": "text: 7 rare shared word 4-grams, 58% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 109,
@@ -1046,7 +1486,13 @@
    "takhrij": "(خ)",
    "page_num": 174,
    "url": "https://shamela.ws/book/9230/113",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ عَدِيَّ بْنَ حَاتِمٍ"
+    }
+   ]
   },
   {
    "n": 110,
@@ -1070,7 +1516,13 @@
    "takhrij": "(حب, حم)",
    "page_num": 177,
    "url": "https://shamela.ws/book/9230/116",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ عُقْبَةَ بْنَ عَامِرٍ"
+    }
+   ]
   },
   {
    "n": 113,
@@ -1081,7 +1533,13 @@
    "hadeethenc": {
     "id": "10412",
     "how": "text: 24 rare shared word 4-grams, 86% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 114,
@@ -1089,7 +1547,13 @@
    "takhrij": "(حم, د)",
    "page_num": 178,
    "url": "https://shamela.ws/book/9230/117",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنِ ابْنِ مَسْعُودٍ"
+    }
+   ]
   },
   {
    "n": 115,
@@ -1097,7 +1561,13 @@
    "takhrij": "(ن)",
    "page_num": 180,
    "url": "https://shamela.ws/book/9230/119",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 116,
@@ -1108,7 +1578,13 @@
    "hadeethenc": {
     "id": "65390",
     "how": "text: 16 rare shared word 4-grams, 47% of the shorter text; takhrij: both name أبو داود، النسائي; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عن عقبة بن عامر"
+    }
+   ]
   },
   {
    "n": 117,
@@ -1119,7 +1595,13 @@
    "hadeethenc": {
     "id": "65392",
     "how": "text: 31 rare shared word 4-grams, 89% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 118,
@@ -1146,7 +1628,13 @@
    "takhrij": "(ك)",
    "page_num": 187,
    "url": "https://shamela.ws/book/9230/124",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عن أبي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 121,
@@ -1154,7 +1642,13 @@
    "takhrij": "(حم)",
    "page_num": 189,
    "url": "https://shamela.ws/book/9230/125",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 122,
@@ -1173,7 +1667,13 @@
    "hadeethenc": {
     "id": "5979",
     "how": "text: 16 rare shared word 4-grams, 59% of the shorter text; takhrij: both name أبو داود، أحمد; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ عُبَادَةُ بْنُ الصَّامِتِ"
+    }
+   ]
   },
   {
    "n": 124,
@@ -1184,7 +1684,13 @@
    "hadeethenc": {
     "id": "65192",
     "how": "review: same hadith of Abu Hurayra (Adam's sneeze and «السلام عليكم»), the same words; al-ʿAdawi cites Ibn Hibban, al-Hakim and Ibn Abi ʿAsim, HadeethEnc al-Tirmidhi: no collection in common"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 125,
@@ -1203,7 +1709,13 @@
    "hadeethenc": {
     "id": "3556",
     "how": "text: 20 rare shared word 4-grams, 59% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 127,
@@ -1211,7 +1723,17 @@
    "takhrij": "(م, خ)",
    "page_num": 203,
    "url": "https://shamela.ws/book/9230/132",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    },
+    {
+     "in": "text",
+     "after": "وَتَعَالَى-: ((لَا يَنْبَغِي لِي"
+    }
+   ]
   },
   {
    "n": 128,
@@ -1230,7 +1752,13 @@
    "takhrij": "(م, خ)",
    "page_num": 209,
    "url": "https://shamela.ws/book/9230/136",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أبي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 130,
@@ -1241,7 +1769,13 @@
    "hadeethenc": {
     "id": "5774",
     "how": "review: same hadith of Abu Hurayra (Ayyub and the golden locusts), both al-Bukhari"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 131,
@@ -1249,7 +1783,13 @@
    "takhrij": "(حم, ن)",
    "page_num": 217,
    "url": "https://shamela.ws/book/9230/139",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أُبَيِّ بْنِ كَعْبٍ"
+    }
+   ]
   },
   {
    "n": 132,
@@ -1257,7 +1797,13 @@
    "takhrij": "(م)",
    "page_num": 220,
    "url": "https://shamela.ws/book/9230/141",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسِ بْنِ مَالِكٍ"
+    }
+   ]
   },
   {
    "n": 133,
@@ -1268,7 +1814,13 @@
    "hadeethenc": {
     "id": "11245",
     "how": "review: same hadith of ʿAbd al-Rahman ibn ʿAwf (the long prostration), both Ahmad"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ"
+    }
+   ]
   },
   {
    "n": 134,
@@ -1276,7 +1828,13 @@
    "takhrij": "(جه, حب)",
    "page_num": 225,
    "url": "https://shamela.ws/book/9230/144",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أبي سَعِيدٍ الْخُدْرِيَّ"
+    }
+   ]
   },
   {
    "n": 135,
@@ -1287,7 +1845,17 @@
    "hadeethenc": {
     "id": "65099",
     "how": "text: 75 rare shared word 4-grams, 90% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    },
+    {
+     "in": "text",
+     "after": "الدِّينِ قَالَ: مَجَّدَنِي عَبْدِي"
+    }
+   ]
   },
   {
    "n": 136,
@@ -1298,7 +1866,13 @@
    "hadeethenc": {
     "id": "6332",
     "how": "text: 150 rare shared word 4-grams, 85% of the shorter text; takhrij: both name الترمذي; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ مُعَاذِ بْنِ جَبَلٍ"
+    }
+   ]
   },
   {
    "n": 137,
@@ -1309,7 +1883,13 @@
    "hadeethenc": {
     "id": "8284",
     "how": "text: 23 rare shared word 4-grams, 43% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 138,
@@ -1320,7 +1900,13 @@
    "hadeethenc": {
     "id": "6327",
     "how": "text: 45 rare shared word 4-grams, 90% of the shorter text; takhrij: both name البخاري; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 139,
@@ -1331,7 +1917,13 @@
    "hadeethenc": {
     "id": "66284",
     "how": "review: same hadith of Abu Hurayra («يؤذيني ابن آدم يسب الدهر»), Muslim in both"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 140,
@@ -1353,7 +1945,13 @@
    "hadeethenc": {
     "id": "4810",
     "how": "text: 150 rare shared word 4-grams, 100% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي ذَرٍّ"
+    }
+   ]
   },
   {
    "n": 142,
@@ -1372,7 +1970,13 @@
    "takhrij": "(خ, م)",
    "page_num": 245,
    "url": "https://shamela.ws/book/9230/155",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 144,
@@ -1380,7 +1984,13 @@
    "takhrij": "(حم)",
    "page_num": 255,
    "url": "https://shamela.ws/book/9230/156",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 145,
@@ -1388,7 +1998,13 @@
    "takhrij": "(حم, جه, ت)",
    "page_num": 256,
    "url": "https://shamela.ws/book/9230/157",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 146,
@@ -1396,7 +2012,13 @@
    "takhrij": "(حم)",
    "page_num": 258,
    "url": "https://shamela.ws/book/9230/158",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عُقْبَةَ بْنَ عَامِرٍ"
+    }
+   ]
   },
   {
    "n": 147,
@@ -1415,7 +2037,13 @@
    "hadeethenc": {
     "id": "66068",
     "how": "text: 14 rare shared word 4-grams, 78% of the shorter text; takhrij: both name البخاري; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسِ بْنِ مَالِكٍ"
+    }
+   ]
   },
   {
    "n": 149,
@@ -1423,7 +2051,13 @@
    "takhrij": "(ت)",
    "page_num": 263,
    "url": "https://shamela.ws/book/9230/161",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 150,
@@ -1453,7 +2087,13 @@
    "hadeethenc": {
     "id": "2981",
     "how": "text: 27 rare shared word 4-grams, 84% of the shorter text; takhrij: both name البخاري، مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "جُنْدَبُ بْنُ عَبْدِ اللَّهِ"
+    }
+   ]
   },
   {
    "n": 153,
@@ -1461,7 +2101,13 @@
    "takhrij": "(ن)",
    "page_num": 270,
    "url": "https://shamela.ws/book/9230/165",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَبْدِ اللَّهِ بْنِ مَسْعُودٍ"
+    }
+   ]
   },
   {
    "n": 154,
@@ -1477,7 +2123,13 @@
    "takhrij": "(خ, م, د, ن, جه)",
    "page_num": 273,
    "url": "https://shamela.ws/book/9230/167",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 156,
@@ -1517,7 +2169,13 @@
    "takhrij": "(حم)",
    "page_num": 278,
    "url": "https://shamela.ws/book/9230/171",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي الدَّرْدَاءِ"
+    }
+   ]
   },
   {
    "n": 161,
@@ -1525,7 +2183,13 @@
    "takhrij": "(خ, م)",
    "page_num": 279,
    "url": "https://shamela.ws/book/9230/172",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي هُرَيْرَةَ"
+    }
+   ]
   },
   {
    "n": 162,
@@ -1533,7 +2197,13 @@
    "takhrij": "(حم)",
    "page_num": 286,
    "url": "https://shamela.ws/book/9230/173",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَبِي ذَرٍّ"
+    }
+   ]
   },
   {
    "n": 163,
@@ -1544,7 +2214,13 @@
    "hadeethenc": {
     "id": "6380",
     "how": "text: 390 rare shared word 4-grams, 88% of the shorter text; takhrij: both name مسلم; confirmed by the review"
-   }
+   },
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ النَّوَّاسِ بْنِ سَمْعَانَ"
+    }
+   ]
   },
   {
    "n": 164,
@@ -1552,7 +2228,13 @@
    "takhrij": "(حم)",
    "page_num": 292,
    "url": "https://shamela.ws/book/9230/179",
-   "hadeethenc": null
+   "hadeethenc": null,
+   "strays": [
+    {
+     "in": "text",
+     "after": "عَنْ أَنَسٍ"
+    }
+   ]
   }
  ]
 }

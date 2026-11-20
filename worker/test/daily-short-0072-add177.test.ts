@@ -93,18 +93,21 @@ describe('§0 every card compact, for new and existing readers', () => {
     expect(l.cards.slice(0, 3).map((c) => c.id)).toEqual(['wird', 'shortcuts', 'hadith'])
     expect(l.cards.find((c) => c.id === 'ayah')!.on).toBe(false)
     expect(l.tilesOff).toEqual(['ask'])
-    expect(l.v).toBe(2)
+    // written back at this build's version (3 since add-on 0072-add220 §2)
+    expect(l.v).toBe(3)
   })
-  it('after that, the reader’s own «وسّع الكل» is kept (version 2)', () => {
+  it('after that, the reader’s own «وسّع الكل» is kept (version 2 and later)', () => {
     const s = new Mem()
     saveLayout(setAllSizes(defaultLayout(), 'expanded'), s)
     const stored = JSON.parse(s.m.get(LAYOUT_KEY)!)
-    expect(stored.v).toBe(2)
+    expect(stored.v).toBe(3)
     expect(loadLayout(s).cards.every((c) => c.size === 'expanded')).toBe(true)
+    // a version 2 layout is not folded again either
+    expect(normalizeLayout({ ...stored, v: 2 }).cards.every((c) => c.size === 'expanded')).toBe(true)
     // a later build's version is kept (iCloud carries the layout between devices)
-    const later = normalizeLayout({ ...stored, v: 3 })
+    const later = normalizeLayout({ ...stored, v: 4 })
     expect(later.cards.every((c) => c.size === 'expanded')).toBe(true)
-    expect(later.v).toBe(3)
+    expect(later.v).toBe(4)
   })
 })
 

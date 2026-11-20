@@ -1,8 +1,10 @@
 // «الحديث القدسي لليوم» (add-ons 0072-add217, 0072-add218; decision 231): one hadith a day from «الصحيح المسند من
 // الأحاديث القدسية» لمصطفى العدوي (source ج, shamela.ws/book/9230), in the book's own order and numbering 1…M.
 //   GET /api/qudsi/today?lang=xx → { day, m, n, item, he } | { day, m, n: null, item: null, he: null }
-// `item` is the book's row as stored (migration 0022): the text, al-ʿAdawi's grade and takhrij as written, what the
-// entry adds, the printed page and the Shamela link. `he` is HadeethEnc's row of the same hadith, where the review
+// `item` is the book's row as stored (migration 0022), shown without the book (add-on 0072-add225 §1, decision 251(أ):
+// no book name, author, Shamela link, chapter heading or footnote anywhere in the app): the text, the grade as written,
+// the takhrij in words where the key holds it (qudsi-text.ts), the narrator line the folded card shows, and what the
+// entry adds. The printed page and the Shamela link stay in D1 for our own checks and are never sent. `he` is HadeethEnc's row of the same hadith, where the review
 // matched one (data/qudsi-review.json): its Arabic row (the explanation) and, outside Arabic, its row in the reader's
 // language, the human translation (never a machine translation of the hadith, CLAUDE.md §4).
 // The day: in Arabic every number in turn, (the Riyadh day − epoch) mod M + 1, back to 1 after M. In another language
@@ -14,9 +16,12 @@ import { dayIndex, getHadith, langOf, type Hadith } from './hadith'
 import type { Env } from './index'
 import { riyadhDay } from './lib/keys'
 import { json } from './reader'
+import { narratorLine, takhrijSaid } from './qudsi-text'
 
 export type QudsiMore = { text: string; takhrij?: string; grade?: string }
-export type QudsiItem = { n: number; text: string; grade: string; takhrij: string; more: QudsiMore[]; page_num: number; url: string }
+/** `takhrij` in words where the key holds it («متفق عليه»), else as the book writes it; `narrator`: the text's opening
+ *  up to its narrator («عَنْ أَبِي هُرَيْرَةَ رضي الله عنه»), or null. */
+export type QudsiItem = { n: number; text: string; grade: string; takhrij: string; narrator: string | null; more: QudsiMore[] }
 export type QudsiDay = { day: string; m: number; n: number | null; item: QudsiItem | null; he: { ar: Hadith; tr?: Hadith } | null }
 
 type Row = { n: number; text: string; grade: string; takhrij: string; more: string | null; page_id: number; page_num: number; url: string; he_id: string | null }
@@ -62,7 +67,8 @@ export async function qudsiOfDay(env: Env, lang: string, now = Date.now()): Prom
   // outside Arabic, nothing the reader cannot understand: HadeethEnc's row in the language (the config said it has
   // one; a row D1 lacks gives no card), or «معناه» that the app reads by the HadeethEnc id
   if (lang !== 'ar' && !he?.tr?.text?.trim() && !(he && M2[lang]?.includes(n))) return { day, m: QUDSI_M, n: null, item: null, he: null }
-  const item: QudsiItem = { n: row.n, text: row.text, grade: row.grade, takhrij: row.takhrij, more: parseMore(row.more), page_num: row.page_num, url: row.url }
+  const more = parseMore(row.more).map((x) => (x.takhrij ? { ...x, takhrij: takhrijSaid(x.takhrij) } : x))
+  const item: QudsiItem = { n: row.n, text: row.text, grade: row.grade, takhrij: takhrijSaid(row.takhrij), narrator: narratorLine(row.text), more }
   return { day, m: QUDSI_M, n, item, he }
 }
 

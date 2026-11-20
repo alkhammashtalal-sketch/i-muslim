@@ -1,6 +1,7 @@
 /* «الحديث القدسي لليوم» (./QudsiOfDay.tsx): the day card's paper and type (../home.css .dc-card, .dc-hadith-tr), with
- * the book's number line, the hadith whole (never clamped: it has no page of its own in the app), its grade line, and
- * HadeethEnc's explanation folded. Lines of Amiri with their marks never touch (CLAUDE.md §8). */
+ * the count line, the hadith whole (never clamped: it has no page of its own in the app), its grade line, HadeethEnc's
+ * explanation folded, and «شارك». Folded: the count, the grade and the takhrij on a row under the narrator line. Lines
+ * of Amiri with their marks never touch (CLAUDE.md §8). */
 .qd-count {
   margin: 2px 0 10px;
   text-align: center;
@@ -12,12 +13,6 @@
 .qd-n {
   color: var(--dc-gold-text);
   white-space: nowrap;
-}
-.qd-book {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-color: rgba(148, 113, 44, 0.45);
-  text-underline-offset: 3px;
 }
 .qd-text {
   margin: 0;
@@ -75,4 +70,38 @@
   margin-top: 6px;
   font-size: 0.8125rem;
   color: var(--dc-muted-text);
+}
+.qd-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 10px;
+  row-gap: 2px;
+}
+.qd-said {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.qd-actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+}
+.qd-share {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 18px;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--dc-text);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
 }

@@ -200,7 +200,7 @@ const tr: Strings = {
 
   // Aqeedah library and starter path (command 10)
   tabQuran: "Kur'an-ı Kerim",
-  tabBooks: "Akaid kitapları",
+  tabBooks: "Akaid kütüphanesi",
   bookMeta: "{c} bölüm · {s} pasaj",
   booksSourceNote: "Şeyh Muhammed bin Abdülvehhab'ın eserleri, el-Mektebetü'ş-Şâmile'den, değiştirilmeden, her sayfanın bağlantısıyla.",
   booksInArabic: "Bu kitaplar, kaynağındaki gibi Arapça gösterilir.",

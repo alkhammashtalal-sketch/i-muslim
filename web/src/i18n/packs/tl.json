@@ -147,7 +147,7 @@
   "features.names.text": "Isang Pangalan ni Allāh bawat araw sa home page; binubuksan ng kard nito ang pahina nito kasama ang patunay mula sa Marangal na Qur'ān o sa Sunnah, at mula roon ang listahan ng lahat ng Pinakamagagandang Pangalan.",
   "features.salaf.name": "Mga sinabi ng mga Salaf",
   "features.salaf.text": "Sa home page, sa interface na Arabe lamang: isang maikling sinabi ng mga Salaf bawat araw, sa mismong mga salita nito mula sa mga klasikong aklat sa al-Maktaba al-Shamila, kasama kung sino ang nagsabi, ang aklat, ang tomo at ang pahina, at isang link sa pahina. Hindi ito isinasalin, kaya hindi ito lumilitaw sa ibang mga wika.",
-  "features.books.name": "Mga aklat ng paniniwala",
+  "features.books.name": "Aklatan ng paniniwala",
   "features.books.text": "al-Usul al-Thalatha, Shurut al-Salah, al-Qawaʿid al-Arbaʿ at Kitab al-Tawhid, gaya ng nasa al-Maktaba al-Shamila, may link sa bawat pahina.",
   "features.starter.name": "Magsimula rito",
   "features.starter.text": "Para sa mga bago sa Islām: sampung maiikling hakbang, bawat isa ay may isang tanong na sinasagot mula sa mga aprubadong sanggunian.",
@@ -352,7 +352,7 @@
   "openInMushaf": "Buksan sa Muṣḥaf",
   "muyassarSource": "Pinagmulan ng al-Tafsir al-Muyassar (file ng proyekto) ↗",
   "tabQuran": "Ang Marangal na Qur'ān",
-  "tabBooks": "Mga aklat ng ʿaqīdah",
+  "tabBooks": "Aklatan ng ʿaqīdah",
   "bookMeta": "{c} kabanata · {s} sipi",
   "booksSourceNote": "Ni Shaykh Muhammad ibn ʿAbd al-Wahhab, mula sa al-Maktaba al-Shamila, walang binago, may link sa bawat pahina.",
   "booksInArabic": "Ipinapakita ang mga aklat na ito sa Arabe, gaya ng nasa sanggunian nila.",
@@ -2216,7 +2216,7 @@
   "starterSub": "Panimulang landas · sampung hakbang",
   "starterTitle": "Bago sa Islām?\nMagsimula rito",
   "quran": "Ang Marangal\nna Qur'ān",
-  "aqeedah": "Mga aklat ng\npaniniwala",
+  "aqeedah": "Aklatan ng\npaniniwala",
   "occ.label": "Okasyon",
   "occ.names.ramadan": "Ramaḍān",
   "occ.names.eid_fitr": "ʿĪd al-Fiṭr",
@@ -3056,6 +3056,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Ḥadīth Qudsī ng araw",
   "of": "{n} sa {m}",
-  "source": "Al-Ṣaḥīḥ al-Musnad: ang mga tunay na Ḥadīth Qudsī, ni al-ʿAdawī"
+  "count": "Ḥadīth {n} sa {m}"
  }
 }

@@ -115,7 +115,7 @@
   "features.names.text": "Sunan Allah ɗaya kowace rana a shafin farko; katinsa yana buɗe shafinsa tare da dalilinsa daga Alƙur'ani Mai Girma ko Sunnah, kuma daga can jerin dukkan Kyawawan Sunaye.",
   "features.salaf.name": "Maganganun Magabata",
   "features.salaf.text": "A shafin farko, a cikin manhaja ta Larabci kaɗai: gajeriyar magana ta Magabata kowace rana, da kalmominta daga tsoffin littattafai a al-Maktaba al-Shamila, tare da wanda ya faɗe ta, littafin, juzu'i da shafi, da hanyar haɗi zuwa shafin. Ba a fassara ta, don haka ba ta bayyana a wasu harsuna.",
-  "features.books.name": "Littattafan aƙida",
+  "features.books.name": "Ɗakin karatun aƙida",
   "features.books.text": "al-Usul al-Thalatha, Shurut al-Salah, al-Qawa'id al-Arba' da Kitab al-Tawhid, kamar yadda suke a al-Maktaba al-Shamila, tare da hanyar haɗi zuwa kowane shafi.",
   "features.starter.name": "Fara daga nan",
   "features.starter.text": "Ga waɗanda suka shigo Musulunci sabo: matakai goma gajeru, kowanne da tambaya ɗaya da aka amsa daga majiyoyi amintattu.",
@@ -320,7 +320,7 @@
   "openInMushaf": "Buɗe a cikin Mus'hafi",
   "muyassarSource": "Majiyar al-Tafsir al-Muyassar (fayil ɗin aikin) ↗",
   "tabQuran": "Alƙur'ani Mai Girma",
-  "tabBooks": "Littattafan aƙida",
+  "tabBooks": "Ɗakin karatun aƙida",
   "bookMeta": "Babobi {c} · sassa {s}",
   "booksSourceNote": "Na Shaikh Muhammad ibn Abd al-Wahhab, daga al-Maktaba al-Shamila, ba tare da canji ba, tare da hanyar haɗi zuwa kowane shafi.",
   "booksInArabic": "Ana nuna waɗannan littattafai da Larabci, kamar yadda suke a majiyarsu.",
@@ -2184,7 +2184,7 @@
   "starterSub": "Hanyar farawa · matakai goma",
   "starterTitle": "Sabon shiga Musulunci?\nFara daga nan",
   "quran": "Alƙur'ani\nMai Girma",
-  "aqeedah": "Littattafan\naƙida",
+  "aqeedah": "Ɗakin karatun\naƙida",
   "occ.label": "Biki",
   "occ.names.ramadan": "Ramadan",
   "occ.names.eid_fitr": "Idin Ƙaramar Sallah",
@@ -3024,6 +3024,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadisin Ƙudusi na yini",
   "of": "{n} cikin {m}",
-  "source": "Al-Sahih al-Musnad: ingantattun Hadisan Ƙudusi, na al-Adawi"
+  "count": "Hadisi na {n} cikin {m}"
  }
 }

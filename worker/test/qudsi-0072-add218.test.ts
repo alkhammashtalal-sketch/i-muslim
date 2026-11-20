@@ -109,7 +109,9 @@ describe('GET /api/qudsi/today', () => {
     const r = await get(env, '/api/qudsi/today?lang=ar')
     expect(r.status).toBe(200)
     expect(r.cache).toMatch(/max-age/)
-    expect(r.body).toMatchObject({ m: QUDSI_M, n: today, item: { n: today, text: 'نص الكتاب كما هو', grade: 'صحيح', takhrij: '(خ، م)', url: 'https://shamela.ws/book/9230/4', page_num: 7 } })
+    // the takhrij in words by the key, and no Shamela link nor page (add-on 0072-add225 §1)
+    expect(r.body).toMatchObject({ m: QUDSI_M, n: today, item: { n: today, text: 'نص الكتاب كما هو', grade: 'صحيح', takhrij: 'متفق عليه', narrator: null } })
+    expect(Object.keys(r.body.item).sort()).toEqual(['grade', 'more', 'n', 'narrator', 'takhrij', 'text'])
     expect(r.body.he.ar).toMatchObject({ id: '9', explanation: 'شرح' })
   })
   it('Arabic without a match: the book’s row alone', async () => {
@@ -161,28 +163,29 @@ describe('the list: the book’s own count, and no full text in git (CLAUDE.md �
 })
 
 describe('the card in «يومك»', () => {
-  it('right after «حديث اليوم», shown and compact by default; an older layout gets it at that place', () => {
+  it('right after «اسم الله لليوم» (add-on 0072-add220 §2, in place of add219’s «after حديث اليوم»), shown and compact by default; an older layout gets it at that place', () => {
     const ids = CARD_IDS as readonly string[]
-    expect(ids.indexOf('qudsi')).toBe(ids.indexOf('hadith') + 1)
+    expect(ids.indexOf('qudsi')).toBe(ids.indexOf('name') + 1)
     expect(defaultLayout().cards.find((c) => c.id === 'qudsi')).toEqual({ id: 'qudsi', on: true, size: 'compact' })
-    const older = normalizeLayout({ cards: [{ id: 'hadith', on: true, size: 'compact' }, { id: 'ayah', on: true, size: 'compact' }], tilesOff: [], v: 2 })
+    const older = normalizeLayout({ cards: [{ id: 'hadith', on: true, size: 'compact' }, { id: 'qudsi', on: true, size: 'compact' }, { id: 'name', on: true, size: 'compact' }], tilesOff: [], v: 2 })
     const o = older.cards.map((c) => c.id)
-    expect(o.indexOf('qudsi')).toBe(o.indexOf('hadith') + 1)
+    expect(o.indexOf('qudsi')).toBe(o.indexOf('name') + 1)
+    expect(o.indexOf('hadith')).toBeLessThan(o.indexOf('name'))
     expect(read('web/src/v2/home/yourday/YourDay.tsx')).toMatch(/case 'qudsi':\s+return <QudsiOfDay \/>/)
     expect(read('web/src/v2/home/yourday/names.ts')).toMatch(/case 'qudsi':\s+return QUDSI\[lang\]\.title/)
   })
-  it('the interface lines in the 32 languages: the title, «{n} من {m}» and the book', () => {
-    expect(QUDSI.ar).toEqual({ title: 'الحديث القدسي لليوم', of: '{n} من {m}', source: 'الصحيح المسند من الأحاديث القدسية، للعدوي' })
+  it('the interface lines in the 32 languages: the title, «{n} من {m}» and the count line (no book since add-on 0072-add225)', () => {
+    expect(QUDSI.ar).toEqual({ title: 'الحديث القدسي لليوم', of: '{n} من {m}', count: 'حديث {n} من {m}' })
     const codes = LANG_REGISTRY.map((l) => l.code)
     expect(codes.length).toBeGreaterThanOrEqual(32)
     for (const code of codes) {
       const pack = code === 'ar' || !fs.existsSync(path.join(ROOT, `web/src/i18n/packs/${code}.json`)) ? null : JSON.parse(read(`web/src/i18n/packs/${code}.json`))['web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI']
-      const s = pack ?? (QUDSI as Record<string, { title: string; of: string; source: string }>)[code]
+      const s = pack ?? (QUDSI as Record<string, { title: string; of: string; count: string }>)[code]
       expect(s, code).toBeTruthy()
       expect(s.of, code).toMatch(/\{n\}/)
       expect(s.of, code).toMatch(/\{m\}/)
       expect(s.title.trim(), code).not.toBe('')
-      expect(s.source.trim(), code).not.toBe('')
+      expect(s.count.trim(), code).not.toBe('')
     }
   })
 })

@@ -165,7 +165,7 @@
   "features.names.text": "Jeden Tag ein Name Allahs auf der Startseite; seine Karte öffnet seine Seite mit seinem Beleg aus dem edlen Quran oder der Sunna und von dort die Liste aller schönen Namen.",
   "features.salaf.name": "Aussprüche der Salaf",
   "features.salaf.text": "Auf der Startseite, nur in der arabischen Oberfläche: jeden Tag ein kurzer Ausspruch der Salaf, im Wortlaut klassischer Bücher aus al-Maktaba asch-Schamila, mit Urheber, Buch, Band und Seite und einem Link zur Seite. Er wird nicht übersetzt und erscheint daher nicht in anderen Sprachen.",
-  "features.books.name": "Bücher der Glaubenslehre",
+  "features.books.name": "Bibliothek der Glaubenslehre",
   "features.books.text": "Thalathat al-Usul, Schurut as-Salah, al-Qawa‘id al-Arba‘ und Kitab at-Tauhid, so wie sie in al-Maktaba asch-Schamila stehen, mit einem Link zu jeder Seite.",
   "features.starter.name": "Hier beginnen",
   "features.starter.text": "Für alle, die neu im Islam sind: zehn kurze Schritte, jeder mit einer Frage, die aus den anerkannten Quellen beantwortet wird.",
@@ -370,7 +370,7 @@
   "openInMushaf": "Im Mushaf öffnen",
   "muyassarSource": "Quelle von at-Tafsir al-Muyassar (Projektdatei) ↗",
   "tabQuran": "Der edle Quran",
-  "tabBooks": "Bücher der Glaubenslehre",
+  "tabBooks": "Bibliothek der Glaubenslehre",
   "bookMeta": "{c} Kapitel · {s} Abschnitte",
   "booksSourceNote": "Von Scheich Muhammad ibn ‘Abd al-Wahhab, aus al-Maktaba asch-Schamila, unverändert, mit einem Link zu jeder Seite.",
   "booksInArabic": "Diese Bücher werden auf Arabisch gezeigt, wie in ihrer Quelle.",
@@ -2234,7 +2234,7 @@
   "starterSub": "Einstiegspfad · zehn Schritte",
   "starterTitle": "Neu im Islam?\nHier beginnen",
   "quran": "Der edle\nQuran",
-  "aqeedah": "Bücher der\nGlaubenslehre",
+  "aqeedah": "Bibliothek der\nGlaubenslehre",
   "occ.label": "Anlass",
   "occ.names.ramadan": "Ramadan",
   "occ.names.eid_fitr": "Fest des Fastenbrechens",
@@ -3074,6 +3074,6 @@
  "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
   "title": "Hadith Qudsi des Tages",
   "of": "{n} von {m}",
-  "source": "Al-Sahih al-Musnad: die authentischen Hadith Qudsi, von al-Adawi"
+  "count": "Hadith {n} von {m}"
  }
 }

@@ -49,15 +49,15 @@ const ids = (l: Layout) => l.cards.map((c) => c.id)
 const shown = (l: Layout) => knownCards(l).filter((c) => c.on).map((c) => c.id)
 
 describe('the default is the page as it was (add-on 0072-add163 §1.1–§1.2)', () => {
-  it('the sections in today’s order, every one compact (add-on 0072-add177 §0); «وِردي اليوم» first after the date card; «شاركهم الأجر» after the day’s texts; the six new cards hidden', () => {
+  it('the sections in Talal’s order (add-on 0072-add220 §2), every one compact (add-on 0072-add177 §0); «وِردي اليوم» first after the date card; «شاركهم الأجر» after the day’s texts; the six new cards hidden', () => {
     const d = defaultLayout()
-    // Home.tsx before: the grid under the date card, «آية اليوم», «حديث اليوم», then TodayGrid: «أذكار المواقف»,
-    // «رمضان», «اسم من أسماء الله», «من أقوال السلف»; then «شاركهم الأجر» (add-on 0072-add179 §2), shown; «الحديث القدسي
-    // لليوم» (add-on 0072-add218) right after «حديث اليوم».
-    expect(shown(d)).toEqual(['wird', 'shortcuts', 'ayah', 'hadith', 'qudsi', 'mawaqif', 'ramadan', 'name', 'salaf', 'shareAjr'])
+    // the grid under the date card; then «اسم الله لليوم» → «الحديث القدسي لليوم» → «آية اليوم» → «حديث اليوم» → «من
+    // أقوال السلف» → «أذكار» (add-on 0072-add220 §2, decision 250); then «رمضان» (in its season) and «شاركهم الأجر»
+    // (add-on 0072-add179 §2), shown
+    expect(shown(d)).toEqual(['wird', 'shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'salaf', 'mawaqif', 'ramadan', 'shareAjr'])
     // Talal's decision of 15 November 20:44 (add-on 0072-add177 §0): every card of «يومك» compact by default
     for (const c of d.cards) expect(c.size).toBe('compact')
-    expect(d.v).toBe(2)
+    expect(d.v).toBe(3)
     expect(NEW_CARDS).toEqual(['nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather'])
     for (const id of NEW_CARDS) expect(d.cards.find((c) => c.id === id)).toEqual({ id, on: false, size: 'compact' })
     expect(d.tilesOff).toEqual([])
@@ -99,16 +99,16 @@ describe('hide, show, move, size, reset', () => {
   })
 
   it('«أعلى» and «أسفل» within the list the reader sees: the cards outside it keep their places', () => {
-    const view = ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'salaf']
+    const view = ['shortcuts', 'name', 'ayah', 'hadith', 'salaf', 'mawaqif', 'ramadan']
     let l = moveBy(defaultLayout(), 'hadith', -1, view)
-    expect(shown(l)).toEqual(['wird', 'shortcuts', 'hadith', 'ayah', 'qudsi', 'mawaqif', 'ramadan', 'name', 'salaf', 'shareAjr'])
+    expect(shown(l)).toEqual(['wird', 'shortcuts', 'name', 'qudsi', 'hadith', 'ayah', 'salaf', 'mawaqif', 'ramadan', 'shareAjr'])
     // at the top it stays
-    l = moveBy(l, 'shortcuts', -5, ['shortcuts', 'hadith', 'ayah', 'mawaqif', 'ramadan', 'name', 'salaf'])
+    l = moveBy(l, 'shortcuts', -5, ['shortcuts', 'name', 'hadith', 'ayah', 'salaf', 'mawaqif', 'ramadan'])
     expect(shown(l)[1]).toBe('shortcuts')
     // to the end in one step (End)
-    l = moveBy(l, 'ayah', 99, ['shortcuts', 'hadith', 'ayah', 'mawaqif', 'ramadan', 'name', 'salaf'])
+    l = moveBy(l, 'ayah', 99, ['shortcuts', 'name', 'hadith', 'ayah', 'salaf', 'mawaqif', 'ramadan'])
     // (after the last card of the view, so before «شاركهم الأجر», outside it)
-    expect(shown(l)).toEqual(['wird', 'shortcuts', 'hadith', 'qudsi', 'mawaqif', 'ramadan', 'name', 'salaf', 'ayah', 'shareAjr'])
+    expect(shown(l)).toEqual(['wird', 'shortcuts', 'name', 'qudsi', 'hadith', 'salaf', 'mawaqif', 'ramadan', 'ayah', 'shareAjr'])
     // the hidden cards did not move among themselves
     expect(knownCards(l).filter((c) => !c.on).map((c) => c.id)).toEqual([...NEW_CARDS])
     // a card not in the view, or no step: unchanged
@@ -190,8 +190,9 @@ describe('cards of another build', () => {
       tilesOff: ['quran', 'quran', 'newTile'],
     }
     const l = normalizeLayout(later)
-    // the absent «وِردي اليوم» and the grid at their default places, then the later build's card in its place
-    expect(ids(l).slice(0, 4)).toEqual(['wird', 'shortcuts', 'hifzTest', 'salaf'])
+    // the absent «وِردي اليوم», the grid, the name and the qudsi card at their default places, then the later build's
+    // card in its place
+    expect(ids(l).slice(0, 6)).toEqual(['wird', 'shortcuts', 'name', 'qudsi', 'hifzTest', 'salaf'])
     // stored by an earlier build (no `v`): its sizes give way to compact (add-on 0072-add177 §0)
     expect(l.cards.find((c) => c.id === 'salaf')).toEqual({ id: 'salaf', on: false, size: 'compact' })
     expect(knownCards(l).map((c) => c.id)).not.toContain('hifzTest')
@@ -200,7 +201,7 @@ describe('cards of another build', () => {
     for (const id of CARD_IDS) expect(ids(l).filter((x) => x === id)).toHaveLength(1)
     const s = new Mem()
     saveLayout(l, s)
-    expect(JSON.parse(s.m.get(LAYOUT_KEY)!).cards[2].id).toBe('hifzTest')
+    expect(JSON.parse(s.m.get(LAYOUT_KEY)!).cards[4].id).toBe('hifzTest')
     // reset keeps it too (this build does not erase what a later one stored)
     expect(ids(resetLayout(l))).toContain('hifzTest')
   })
@@ -209,11 +210,56 @@ describe('cards of another build', () => {
     // a layout stored before the six new cards and «وِردي اليوم», with the hadith moved first
     const older = { cards: ['hadith', 'shortcuts', 'ayah', 'mawaqif', 'ramadan', 'name', 'salaf'].map((id) => ({ id, on: true, size: 'expanded' })) }
     const l = normalizeLayout(older)
-    expect(ids(l)).toEqual(['wird', 'hadith', 'qudsi', 'shortcuts', 'ayah', 'mawaqif', 'ramadan', 'name', 'salaf', 'shareAjr', ...NEW_CARDS])
+    // (the qudsi card after the name card, add-on 0072-add220 §2; «شاركهم الأجر» after «من أقوال السلف», as before)
+    expect(ids(l)).toEqual(['wird', 'hadith', 'shortcuts', 'ayah', 'mawaqif', 'ramadan', 'name', 'qudsi', 'salaf', 'shareAjr', ...NEW_CARDS])
     // «شاركهم الأجر» (add-on 0072-add179 §2) comes to a layout of an earlier build shown, after «من أقوال السلف»
     expect(l.cards.find((c) => c.id === 'shareAjr')).toEqual({ id: 'shareAjr', on: true, size: 'compact' })
     expect(l.cards.find((c) => c.id === 'wird')).toEqual({ id: 'wird', on: true, size: 'compact' })
     for (const id of NEW_CARDS) expect(l.cards.find((c) => c.id === id)!.on).toBe(false)
+  })
+})
+
+describe('add-on 0072-add220 §2: the day’s texts in Talal’s order; a saved order kept, the qudsi card after the name card', () => {
+  const OLD = ['wird', 'shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'salaf', 'shareAjr', ...NEW_CARDS]
+  it('a 1.2 reader’s saved order (no `v`): the qudsi card enters right after the name card, nothing else moves', () => {
+    const cards = ['name', 'shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'salaf'].map((id) => ({ id, on: id !== 'salaf', size: 'expanded' }))
+    const l = normalizeLayout({ cards, tilesOff: ['ask'] })
+    // the reader's own order, «وِردي اليوم» first, «شاركهم الأجر» after «من أقوال السلف»
+    expect(ids(l)).toEqual(['wird', 'name', 'qudsi', 'shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'salaf', 'shareAjr', ...NEW_CARDS])
+    expect(l.cards.find((c) => c.id === 'qudsi')).toEqual({ id: 'qudsi', on: true, size: 'compact' })
+    expect(l.cards.find((c) => c.id === 'salaf')!.on).toBe(false)
+    expect(l.tilesOff).toEqual(['ask'])
+    expect(l.v).toBe(3)
+  })
+
+  it('a 1.3 test build’s saved order (`v` 2, the qudsi card after «حديث اليوم»): moved once after the name card, its switch and size kept', () => {
+    const cards = OLD.map((id) => ({ id, on: !NEW_CARDS.includes(id as never), size: id === 'ayah' ? 'expanded' : 'compact' }))
+    cards.splice(4, 0, { id: 'qudsi', on: false, size: 'expanded' })
+    const l = normalizeLayout({ cards, tilesOff: [], v: 2 })
+    expect(ids(l)).toEqual(['wird', 'shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'qudsi', 'salaf', 'shareAjr', ...NEW_CARDS])
+    expect(l.cards.find((c) => c.id === 'qudsi')).toEqual({ id: 'qudsi', on: false, size: 'expanded' })
+    // `v` 2 is not folded again: the reader's own sizes stay
+    expect(l.cards.find((c) => c.id === 'ayah')!.size).toBe('expanded')
+    // once: written back as `v` 3, the reader's later move of the card is kept
+    const s = new Mem()
+    saveLayout(l, s)
+    expect(JSON.parse(s.m.get(LAYOUT_KEY)!).v).toBe(3)
+    const moved = moveTo(loadLayout(s), 'qudsi', 'shareAjr', 'after')
+    saveLayout(moved, s)
+    expect(ids(loadLayout(s)).indexOf('qudsi')).toBe(ids(loadLayout(s)).indexOf('shareAjr') + 1)
+  })
+
+  it('the name card hidden: the qudsi card still takes its place right after it in the order', () => {
+    const cards = OLD.map((id) => ({ id, on: id !== 'name' && !NEW_CARDS.includes(id as never), size: 'compact' }))
+    const l = normalizeLayout({ cards, tilesOff: [], v: 2 })
+    expect(ids(l).indexOf('qudsi')).toBe(ids(l).indexOf('name') + 1)
+    expect(shown(l)).toEqual(['wird', 'shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'qudsi', 'salaf', 'shareAjr'])
+  })
+
+  it('a reader who never arranged gets the new order (nothing was stored); «إعادة الترتيب الافتراضي» gives it too', () => {
+    expect(loadLayout(new Mem())).toEqual(defaultLayout())
+    const l = normalizeLayout({ cards: OLD.map((id) => ({ id, on: true, size: 'compact' })), tilesOff: [], v: 2 })
+    expect(ids(resetLayout(l)).slice(0, 8)).toEqual(['wird', 'shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'salaf', 'mawaqif'])
   })
 })
 

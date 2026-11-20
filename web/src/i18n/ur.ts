@@ -200,7 +200,7 @@ const ur: Strings = {
 
   // Aqeedah library and starter path (command 10)
   tabQuran: "قرآنِ کریم",
-  tabBooks: "عقیدے کی کتابیں",
+  tabBooks: "عقیدے کا کتب خانہ",
   bookMeta: "ابواب {c} · حصے {s}",
   booksSourceNote: 'شیخ محمد بن عبد الوہاب کی کتب، المکتبۃ الشاملۃ سے، بغیر تبدیلی کے، ہر صفحے کے لنک کے ساتھ۔',
   booksInArabic: "یہ کتابیں اپنے ماخذ کی طرح عربی میں دکھائی گئی ہیں۔",
