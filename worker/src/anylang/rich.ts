@@ -26,6 +26,7 @@ import quotedData from '../../../data/names-quoted.json'
 import served from '../../../data/served-langs.json'
 import type { Env } from '../index'
 import { meaningLang } from '../meaning'
+import { meaningExcluded } from '../../../shared/meaning-exclusions'
 import { isWorldLang, supportOf, worldLang } from '../../../shared/world-langs'
 import { worldEnglish } from '../../../shared/world-names'
 import { carriesAyah } from './content'
@@ -124,6 +125,8 @@ export function d1Reader(env: Env): Reader {
       }
       const ml = meaningLang(lang)
       if (!ml) return null
+      // a meaning that belongs to another ayah is not quoted (shared/meaning-exclusions.json, decisions-1.3 #202 (ب))
+      if (meaningExcluded(ml, Number(m[1]), Number(m[2]))) return null
       const r = await env.DB.prepare('SELECT text, translator FROM ayah_translations WHERE lang = ? AND sura = ? AND aya = ?').bind(ml, Number(m[1]), Number(m[2])).first<{ text: string; translator: string }>()
       // the footnote marks «[509]» out, as the reviewed explanation quotes it (scripts/names/sharh-check.mjs humanOf)
       return r?.text ? { text: r.text.replace(/\[\d+\]/g, '').replace(/\s+/g, ' ').trim(), translator: r.translator } : null

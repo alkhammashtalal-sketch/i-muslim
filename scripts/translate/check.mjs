@@ -23,6 +23,7 @@ import path from 'node:path'
 import { lexicon, stripMarks } from './grammar.mjs'
 import { glossaryOf, translateOne, rowId, renderNote, isRefBracket } from './build-grade-takhrij.mjs'
 import { HUMAN_SAYINGS, excerpt, readHumanSayings } from './build-salaf.mjs'
+import { meaningExcluded } from '../index/meaning-exclusions.mjs'
 import { ARABIC_SCRIPT, P, appUses, readHadith, salafAttribution, salafCards, salafSource, SALAF_LABELS, targetLangs } from './sources.mjs'
 
 /** Not written in Latin letters (scripts/audit/lang-barrier.mjs `nonLatin`). */
@@ -291,6 +292,8 @@ export function humanMeaning(lang, q) {
       for (const l of fs.readFileSync(P(f), 'utf8').split('\n')) {
         if (!l.includes('"sura":')) continue
         const r = JSON.parse(l)
+        // a meaning the app hides (shared/meaning-exclusions.json, decisions-1.3 #202 (ب)) is no quote of its ayah
+        if (meaningExcluded(r)) continue
         meaningCache.set(`${r.lang}|${r.source_key ?? ''}|${r.sura}:${r.aya}`, r.text)
       }
     }
