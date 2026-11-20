@@ -30,7 +30,7 @@ const SKIP = [
   /^https?:\/\/[^/]*\.workers\.dev/,
   /^https?:\/\/(api|shekhapi|shekhcp)\./,
   /^https?:\/\/[^/]*\/api\//,
-  /^https?:\/\/(api\.open-meteo\.com|download\.geonames\.org|nominatim\.)/,
+  /^https?:\/\/((air-quality-)?api\.open-meteo\.com|download\.geonames\.org|nominatim\.)/,
   /\$\{/,
   /\{[A-Z_]+\}/, // a path template the code fills ({PAGE})
   /…/,
