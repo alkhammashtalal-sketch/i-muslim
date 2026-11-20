@@ -1891,6 +1891,55 @@
    "back": "Ibn Abi Shaybah",
    "status": "draft",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "இக்ரிமா",
+   "back": "Ikrimah",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "முஜாஹித்",
+   "back": "Mujahid",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "aḍ-Ḍaḥḥāk",
+   "render": "அள்-ளஹ்ஹாக்",
+   "back": "ad-Dahhak",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "அதா",
+   "back": "Ata",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "மதர் அல்-வர்ராக்",
+   "back": "Matar al-Warraq",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "ஸயீத் இப்னு ஜுபைர்",
+   "back": "Said ibn Jubayr",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "இப்ராஹீம்",
+   "back": "Ibrahim",
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; the prophet, as QuranEnc Tamil writes him; pending the Opus review"
   }
  },
  "templates": {
