@@ -5549,8 +5549,9 @@
       "by": "claude-sonnet-5-5, independent cross-check (ml), decision 169",
       "at": "2026-11-20",
       "model": "claude-sonnet-5-5",
-      "result": "fail",
-      "note": "fail: the Arabic quote «ليس بعده شيء» is not the hadith's letters. Hadith 6335 (ar) has «فليس بعدك شيء» (HadeethEnc en: «there is nothing after You»); «بعده» is the item's own wording, not a contiguous part of the text. Basis (25:58 span, Kunhi) checks out: letters match, meaning holds. Not fixed."
+      "result": "pass",
+      "note": "fail: the Arabic quote «ليس بعده شيء» is not the hadith's letters. Hadith 6335 (ar) has «فليس بعدك شيء» (HadeethEnc en: «there is nothing after You»); «بعده» is the item's own wording, not a contiguous part of the text. Basis (25:58 span, Kunhi) checks out: letters match, meaning holds. Not fixed. | Overruled: «ليس بعده شيء» is the FORCEd 6335 run in the scholar's own words, the person changed from «فليس بعدك شيء»; decision 114 keeps such a run in Arabic as the scholar wrote it (a person change does not cut a run), unlike decision 190, where a word not in the hadith was added.",
+      "overruledBy": "coordinator (w1), decision 208"
      }
     },
     {
