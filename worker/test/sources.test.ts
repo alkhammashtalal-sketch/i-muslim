@@ -90,18 +90,20 @@ describe('the registry (data/sources.json)', () => {
   const meaningsAdd60 = path.join(ROOT, 'data/processed/meanings-add60.jsonl')
   // Russian and Italian (add-on 0072-add158 §1.6)
   const meaningsAdd158 = path.join(ROOT, 'data/processed/meanings-add158.jsonl')
-  it.runIf(fs.existsSync(meanings) && fs.existsSync(meaningsAdd60) && fs.existsSync(meaningsAdd158))('QuranEnc languages are the meanings loaded with a QuranEnc key (the Ayat archive rows have none)', () => {
+  // and seven of the 16 with the English interface (add-on 0072-add216 §1)
+  const meaningsAdd216 = path.join(ROOT, 'data/processed/meanings-add216.jsonl')
+  it.runIf(fs.existsSync(meanings) && fs.existsSync(meaningsAdd60) && fs.existsSync(meaningsAdd158) && fs.existsSync(meaningsAdd216))('QuranEnc languages are the meanings loaded with a QuranEnc key (the Ayat archive rows have none)', () => {
     const qe = new Set<string>()
     const all = new Set<string>()
-    for (const line of [meanings, meaningsAdd60, meaningsAdd158].flatMap((f) => fs.readFileSync(f, 'utf8').trim().split('\n'))) {
+    for (const line of [meanings, meaningsAdd60, meaningsAdd158, meaningsAdd216].flatMap((f) => fs.readFileSync(f, 'utf8').trim().split('\n'))) {
       const r = JSON.parse(line) as { lang: string; source_key?: string | null }
       all.add(r.lang)
       if (r.source_key) qe.add(r.lang)
     }
     expect([...qe].sort()).toEqual(sources.find((s) => s.id === 'quranenc')!.langs)
-    // 59 languages of meanings are loaded: QuranEnc's 57 (Russian and Italian since add-on 0072-add158 §1.6) and the
-    // two from the Ayat archive (Bengali, Malay).
-    expect(qe.size).toBe(57)
+    // 66 languages of meanings are loaded: QuranEnc's 64 (Russian and Italian since add-on 0072-add158 §1.6, seven more
+    // since add-on 0072-add216 §1) and the two from the Ayat archive (Bengali, Malay).
+    expect(qe.size).toBe(64)
     expect(all.size).toBe(qe.size + 2)
     expect([...all].filter((l) => !qe.has(l)).sort()).toEqual(['bn', 'ms'])
   })

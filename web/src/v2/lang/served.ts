@@ -26,9 +26,11 @@ const BY_CODE = new Map(SERVED.map((l) => [l.code, l]))
 /** QuranEnc's 28 other languages (add-on 0072-add60 §7): the translation of the meanings alone. The language picker
  *  lists them in a group of their own under the 31 (the welcome page's lock, CLAUDE.md §8); a phone in one of them opens
  *  on its meanings at the first run (Talal, add-on 0072-add62 §2). The same codes as KEYS_ADD60 in
- *  scripts/ingest/quranenc-fetch.mjs (checked in worker/test/quran-reader-add60.test.ts). */
+ *  scripts/ingest/quranenc-fetch.mjs, and the seven of add-on 0072-add216 §1 (KEYS_216: QuranEnc's keys outside the
+ *  list, for languages with the English interface), in the same group (checked in worker/test/quran-reader-add60.test.ts). */
 export const MEANINGS_ONLY: ReadonlySet<string> = new Set([
   'aa', 'ak', 'am', 'ceb', 'de', 'gu', 'ha', 'hr', 'kn', 'ln', 'lt', 'mdh', 'mk', 'mos', 'nl', 'nqo', 'om', 'pa', 'pt', 'rn', 'ro', 'rw', 'so', 'sq', 'sv', 'sw', 'tg', 'yo',
+  'dag', 'ilp', 'kbd', 'ko', 'lg', 'luy', 'yao',
 ])
 
 export const isServed = (code: unknown): code is string => typeof code === 'string' && BY_CODE.has(code)

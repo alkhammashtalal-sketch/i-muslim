@@ -1,0 +1,19 @@
+{
+ "_about": "scripts/i18n/about-translations-build.mjs (add-on 0072-add160 §ج5): built from the data; do not edit.",
+ "code": "dag",
+ "meaning": {
+  "source": "quranenc",
+  "key": "dagbani_ghatubo",
+  "version": "1.0.0",
+  "translator": "Muhammad Baba Ghutubo"
+ },
+ "tafsir": {
+  "source": "footnotes",
+  "ayat": 162
+ },
+ "saadi": null,
+ "hadith": null,
+ "wbw": null,
+ "muyassarMt": 0,
+ "audit": null
+}

@@ -1,7 +1,8 @@
 // The meaning of an ayah in the reader's language (command 22; reply 0032 A): human translations in
 // ayah_translations (migrations 0005, 0007): 27 languages from QuranEnc (source ط) with version, footnotes and key,
 // and QuranEnc's 28 others since add-on 0072-add60 §7 (scripts/index/load-translations.mjs --add60), Russian and Italian
-// since add-on 0072-add158 §1.6 (--add158), Bengali and Malay
+// since add-on 0072-add158 §1.6 (--add158), seven of the 16 with the English interface since add-on 0072-add216 §1
+// (--add216), Bengali and Malay
 // from the Ayat archive. Read by primary key only: (lang, sura, aya), or the (lang, sura) prefix for
 // a whole sura. English stays Sahih International (text_en); Arabic has no row.
 // The rows of shared/meaning-exclusions.json (decisions-1.3 #202 (ب): a meaning that belongs to another ayah) are never
@@ -17,6 +18,9 @@ export const MEANING_LANGS = [
   // Add-on 0072-add158 §1.6: Russian and Italian by the Rowad Translation Center's keys (russian_rwwad, italian_rwwad),
   // served by QuranEnc's API though not on /translations/list (scripts/index/load-translations.mjs --add158).
   'ru', 'it',
+  // Add-on 0072-add216 §1: the seven of the 16 with the English interface that had none, by QuranEnc's keys outside the
+  // list (KEYS_216; scripts/index/load-translations.mjs --add216).
+  'dag', 'ilp', 'kbd', 'ko', 'lg', 'luy', 'yao',
 ] as const
 export const meaningLang = (v: string | null | undefined): string | null => ((MEANING_LANGS as readonly string[]).includes(v ?? '') ? (v as string) : null)
 type Row = { text: string; translator: string; version?: string | null; footnotes?: string | null; source_key?: string | null }

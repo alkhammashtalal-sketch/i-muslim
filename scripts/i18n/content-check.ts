@@ -92,7 +92,7 @@ const allAyat = quran.map((r) => `${r.sura}:${r.aya}`)
 if (allAyat.length !== 6236) throw new Error(`quran.jsonl: ${allAyat.length} ayat`)
 const meanings = new Map<string, Map<string, { key: string | null; version: string | null; n: number }>>() // lang → ayah → …
 const keysOf = new Map<string, Set<string>>()
-for (const f of ['meanings.jsonl', 'meanings-add60.jsonl', 'meanings-add158.jsonl'])
+for (const f of ['meanings.jsonl', 'meanings-add60.jsonl', 'meanings-add158.jsonl', 'meanings-add216.jsonl'])
   for (const r of jsonl(P('data/processed', f))) {
     if (!nonEmpty(r.text)) continue
     const m = meanings.get(r.lang) ?? new Map()

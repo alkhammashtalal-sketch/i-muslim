@@ -317,9 +317,9 @@
    },
    "termsUrl": "https://quranenc.com/ar/home/api",
    "versionFrom": "meanings",
-   "langs": ["aa", "ak", "am", "as", "az", "bs", "ceb", "de", "es", "fa", "ff", "fr", "gu", "ha", "hi", "hr", "id", "it", "ja", "km", "kn", "ku", "ky", "ln", "lt", "mdh", "mk", "ml", "mos", "nl", "nqo", "om", "pa", "ps", "pt", "rn", "ro", "ru", "rw", "si", "so", "sq", "sr", "sv", "sw", "ta", "te", "tg", "th", "tl", "tr", "ug", "ur", "uz", "vi", "yo", "zh"],
+   "langs": ["aa", "ak", "am", "as", "az", "bs", "ceb", "dag", "de", "es", "fa", "ff", "fr", "gu", "ha", "hi", "hr", "id", "ilp", "it", "ja", "kbd", "km", "kn", "ko", "ku", "ky", "lg", "ln", "lt", "luy", "mdh", "mk", "ml", "mos", "nl", "nqo", "om", "pa", "ps", "pt", "rn", "ro", "ru", "rw", "si", "so", "sq", "sr", "sv", "sw", "ta", "te", "tg", "th", "tl", "tr", "ug", "ur", "uz", "vi", "yao", "yo", "zh"],
    "check": "quranenc-list",
-   "fetched": ["2026-10-13", "2026-11-01", "2026-11-08"],
+   "fetched": ["2026-10-13", "2026-11-01", "2026-11-08", "2026-11-20"],
    "site": "https://quranenc.com/"
   },
   {

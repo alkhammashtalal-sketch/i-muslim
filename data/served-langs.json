@@ -1932,6 +1932,230 @@
     "of_arabic": 275,
     "percent": 7.7
    }
+  },
+  {
+   "code": "dag",
+   "names": {
+    "self": "Dagbanli",
+    "ar": "الدغبانية",
+    "en": "Dagbani",
+    "ur": "داگبانی",
+    "id": "Dagbani",
+    "ms": "Dagbani",
+    "tr": "Dagbani",
+    "fr": "dagbani",
+    "es": "dagbani",
+    "bn": "ডাগবানি",
+    "hi": "दगबानी"
+   },
+   "dir": "ltr",
+   "badges": [
+    "no-tafsir",
+    "hadith-ar"
+   ],
+   "meanings": {
+    "rows": 6236,
+    "source": "quranenc.com (ط): dagbani_ghatubo v1.0.0"
+   },
+   "mukhtasar": null,
+   "hadith": {
+    "rows": 0,
+    "explained": 0,
+    "of_arabic": 0,
+    "percent": 0
+   }
+  },
+  {
+   "code": "ilp",
+   "names": {
+    "self": "Iranun",
+    "ar": "الإيرانونية",
+    "en": "Iranun",
+    "ur": "ایرانون",
+    "id": "Iranun",
+    "ms": "Iranun",
+    "tr": "Iranun",
+    "fr": "iranun",
+    "es": "iranun",
+    "bn": "ইরানুন",
+    "hi": "इरानुन"
+   },
+   "dir": "ltr",
+   "badges": [
+    "no-tafsir",
+    "hadith-ar"
+   ],
+   "meanings": {
+    "rows": 6236,
+    "source": "quranenc.com (ط): iranun_sarro v1.0.1"
+   },
+   "mukhtasar": null,
+   "hadith": {
+    "rows": 0,
+    "explained": 0,
+    "of_arabic": 0,
+    "percent": 0
+   }
+  },
+  {
+   "code": "kbd",
+   "names": {
+    "self": "Адыгэбзэ",
+    "ar": "الشركسية",
+    "en": "Circassian",
+    "ur": "کبارڈین",
+    "id": "Kabardi",
+    "ms": "Kabardia",
+    "tr": "Kabardeyce",
+    "fr": "kabarde",
+    "es": "kabardiano",
+    "bn": "কাবার্ডিয়ান",
+    "hi": "कबार्डियन"
+   },
+   "dir": "ltr",
+   "badges": [
+    "no-tafsir",
+    "hadith-ar"
+   ],
+   "meanings": {
+    "rows": 640,
+    "source": "quranenc.com (ط): circassian_rwwad v1.0.1"
+   },
+   "mukhtasar": null,
+   "hadith": {
+    "rows": 0,
+    "explained": 0,
+    "of_arabic": 0,
+    "percent": 0
+   }
+  },
+  {
+   "code": "ko",
+   "names": {
+    "self": "한국어",
+    "ar": "الكورية",
+    "en": "Korean",
+    "ur": "کوریائی",
+    "id": "Korea",
+    "ms": "Korea",
+    "tr": "Korece",
+    "fr": "coréen",
+    "es": "coreano",
+    "bn": "কোরিয়ান",
+    "hi": "कोरियाई"
+   },
+   "dir": "ltr",
+   "badges": [
+    "no-tafsir",
+    "hadith-ar"
+   ],
+   "meanings": {
+    "rows": 6236,
+    "source": "quranenc.com (ط): korean_hamid v1.0.5"
+   },
+   "mukhtasar": null,
+   "hadith": {
+    "rows": 0,
+    "explained": 0,
+    "of_arabic": 0,
+    "percent": 0
+   }
+  },
+  {
+   "code": "lg",
+   "names": {
+    "self": "Luganda",
+    "ar": "اللوغندية",
+    "en": "Ganda",
+    "ur": "گینڈا",
+    "id": "Ganda",
+    "ms": "Ganda",
+    "tr": "Ganda",
+    "fr": "ganda",
+    "es": "ganda",
+    "bn": "গান্ডা",
+    "hi": "गांडा"
+   },
+   "dir": "ltr",
+   "badges": [
+    "no-tafsir",
+    "hadith-ar"
+   ],
+   "meanings": {
+    "rows": 6236,
+    "source": "quranenc.com (ط): luganda_foundation v1.0.2"
+   },
+   "mukhtasar": null,
+   "hadith": {
+    "rows": 0,
+    "explained": 0,
+    "of_arabic": 0,
+    "percent": 0
+   }
+  },
+  {
+   "code": "luy",
+   "names": {
+    "self": "Luluhia",
+    "ar": "اللوهيا",
+    "en": "Luyia",
+    "ur": "لویا",
+    "id": "Luyia",
+    "ms": "Luyia",
+    "tr": "Luyia",
+    "fr": "luyia",
+    "es": "luyia",
+    "bn": "লুইয়া",
+    "hi": "ल्युईआ"
+   },
+   "dir": "ltr",
+   "badges": [
+    "no-tafsir",
+    "hadith-ar"
+   ],
+   "meanings": {
+    "rows": 6236,
+    "source": "quranenc.com (ط): luhya_center v1.0.3"
+   },
+   "mukhtasar": null,
+   "hadith": {
+    "rows": 0,
+    "explained": 0,
+    "of_arabic": 0,
+    "percent": 0
+   }
+  },
+  {
+   "code": "yao",
+   "names": {
+    "self": "Ciyaawo",
+    "ar": "الياؤو",
+    "en": "Yao",
+    "ur": "یاؤ",
+    "id": "Yao",
+    "ms": "Yao",
+    "tr": "Yao",
+    "fr": "yao",
+    "es": "yao",
+    "bn": "ইয়াও",
+    "hi": "याओ"
+   },
+   "dir": "ltr",
+   "badges": [
+    "no-tafsir",
+    "hadith-ar"
+   ],
+   "meanings": {
+    "rows": 6236,
+    "source": "quranenc.com (ط): yaw_silika v1.0.3"
+   },
+   "mukhtasar": null,
+   "hadith": {
+    "rows": 0,
+    "explained": 0,
+    "of_arabic": 0,
+    "percent": 0
+   }
   }
  ]
 }

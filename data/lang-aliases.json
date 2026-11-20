@@ -61,6 +61,13 @@
   "tg": ["طاجيكي", "طاجيكية", "طاجكي", "Tajik", "Tajiki", "Тоҷикӣ", "Tojiki", "Tacikçe"],
   "yo": ["يوربا", "يوروبا", "يورباوي", "Yoruba", "Yorùbá", "Èdè Yorùbá"],
   "ru": ["روسي", "روسية", "الروسي", "Russian", "Русский", "Russe", "Rusça", "Rusia", "Ruso", "Russisch"],
-  "it": ["إيطالي", "ايطالي", "إيطالية", "ايطالية", "Italian", "Italiano", "Italien", "İtalyanca", "Italia", "Italienisch"]
+  "it": ["إيطالي", "ايطالي", "إيطالية", "ايطالية", "Italian", "Italiano", "Italien", "İtalyanca", "Italia", "Italienisch"],
+  "dag": ["دغباني", "دغبانية", "الدغبانية", "داغباني", "Dagbani", "Dagbanli", "Dagomba"],
+  "ilp": ["إيرانوني", "ايرانوني", "إيرانونية", "الإيرانونية", "Iranun", "Iranon", "Ilanun"],
+  "kbd": ["شركسي", "شركسية", "الشركسية", "قبردي", "قبردية", "Circassian", "Kabardian", "Адыгэбзэ", "Къэбэрдей", "Çerkezce"],
+  "ko": ["كوري", "كورية", "الكورية", "Korean", "한국어", "한국말", "Coréen", "Coreano", "Korece", "Korea"],
+  "lg": ["لوغندي", "لوغندية", "اللوغندية", "غاندا", "Luganda", "Ganda", "Oluganda"],
+  "luy": ["لوهيا", "لويا", "اللوهيا", "Luhya", "Luyia", "Luluhia", "Oluluhya"],
+  "yao": ["ياؤو", "ياو", "الياؤو", "Yao", "Ciyaawo", "Chiyao"]
  }
 }
