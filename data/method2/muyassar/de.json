@@ -9027,6 +9027,583 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:33",
+   "ar": "إن الله اختار آدم ونوحًا وآل إبراهيم وآل عمران، وجعلهم أفضل أهل زمانهم.",
+   "sentences": [
+    "Wahrlich, Allah hat „Adam und Nuh und die Sippe Ibrahims und die Sippe 'Imrans“ [3:33, Übersetzung der Bedeutungen von Rowwad] erwählt und sie zu den Vorzüglichsten der Leute ihrer Zeit gemacht."
+   ],
+   "text": "Wahrlich, Allah hat „Adam und Nuh und die Sippe Ibrahims und die Sippe 'Imrans“ [3:33, Übersetzung der Bedeutungen von Rowwad] erwählt und sie zu den Vorzüglichsten der Leute ihrer Zeit gemacht.",
+   "backSentences": [
+    "Indeed, Allah chose \"Adam and Nuh and the House of Ibrahim and the House of 'Imran\" and made them the most excellent of the people of their time."
+   ],
+   "backTranslation": "Indeed, Allah chose \"Adam and Nuh and the House of Ibrahim and the House of 'Imran\" and made them the most excellent of the people of their time.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:33",
+     "sura": 3,
+     "aya": 33,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Adam und Nuh und die Sippe Ibrahims und die Sippe 'Imrans",
+     "ar": "آدم ونوحا وآل إبراهيم وآل عمران",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:34",
+   "ar": "هؤلاء الأنبياء والرسل سلسلة طُهْر متواصلة في الإخلاص لله وتوحيده والعمل بوحيه. والله سميع لأقوال عباده، عليم بأفعالهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Diese Propheten und Gesandten sind eine Kette der Reinheit, ununterbrochen in der Aufrichtigkeit gegenüber Allah und Seiner Einzigkeit und im Handeln nach Seiner Offenbarung.",
+    "Und Allah ist allhörend für die Worte Seiner Diener, allwissend um ihre Taten, und Er wird sie dafür vergelten."
+   ],
+   "text": "Diese Propheten und Gesandten sind eine Kette der Reinheit, ununterbrochen in der Aufrichtigkeit gegenüber Allah und Seiner Einzigkeit und im Handeln nach Seiner Offenbarung. Und Allah ist allhörend für die Worte Seiner Diener, allwissend um ihre Taten, und Er wird sie dafür vergelten.",
+   "backSentences": [
+    "These prophets and messengers are a chain of purity, unbroken in sincerity towards Allah and His oneness and in acting upon His revelation.",
+    "And Allah is All-Hearing of the words of His servants, All-Knowing of their deeds, and He will repay them for that."
+   ],
+   "backTranslation": "These prophets and messengers are a chain of purity, unbroken in sincerity towards Allah and His oneness and in acting upon His revelation. And Allah is All-Hearing of the words of His servants, All-Knowing of their deeds, and He will repay them for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:35",
+   "ar": "اذكر -أيها الرسول- ما كان من أمر مريم وأمها وابنها عيسى عليه السلام؛ لتردَّ بذلك على من ادعوا أُلوهية عيسى أو بنوَّته لله سبحانه، إذ قالت امرأة عمران حين حملت: يا ربِّ إني جعلت لك ما في بطني خالصا لك، لخدمة \"بيت المقدس\"، فتقبَّل مني؛ إنك أنت وحدك السميع لدعائي، العليم بنيتي.",
+   "sentences": [
+    "Gedenke - o Gesandter - dessen, was es mit Maryam, ihrer Mutter und ihrem Sohn 'Isa - Friede sei auf ihm - auf sich hatte;",
+    "damit du damit denen entgegentrittst, die die Göttlichkeit 'Isas oder seine Sohnschaft Allahs - gepriesen sei Er - behaupteten, als die Frau 'Imrans, als sie schwanger wurde, sagte: Mein Herr, ich habe, was in meinem Leib ist, ausschließlich für Dich bestimmt, für den Dienst am Bait al-Maqdis, so nimm es von mir an;",
+    "Du allein bist der Allhörende meines Bittgebets, der Allwissende um meine Absicht."
+   ],
+   "text": "Gedenke - o Gesandter - dessen, was es mit Maryam, ihrer Mutter und ihrem Sohn 'Isa - Friede sei auf ihm - auf sich hatte; damit du damit denen entgegentrittst, die die Göttlichkeit 'Isas oder seine Sohnschaft Allahs - gepriesen sei Er - behaupteten, als die Frau 'Imrans, als sie schwanger wurde, sagte: Mein Herr, ich habe, was in meinem Leib ist, ausschließlich für Dich bestimmt, für den Dienst am Bait al-Maqdis, so nimm es von mir an; Du allein bist der Allhörende meines Bittgebets, der Allwissende um meine Absicht.",
+   "backSentences": [
+    "Remember - O Messenger - what happened with Maryam, her mother and her son 'Isa - peace be upon him -;",
+    "so that you may thereby refute those who claimed the divinity of 'Isa or his sonship to Allah - glorified be He - when the wife of 'Imran, when she became pregnant, said: My Lord, I have dedicated what is in my womb exclusively to You, for the service of Bait al-Maqdis, so accept it from me;",
+    "You alone are the All-Hearing of my supplication, the All-Knowing of my intention."
+   ],
+   "backTranslation": "Remember - O Messenger - what happened with Maryam, her mother and her son 'Isa - peace be upon him -; so that you may thereby refute those who claimed the divinity of 'Isa or his sonship to Allah - glorified be He - when the wife of 'Imran, when she became pregnant, said: My Lord, I have dedicated what is in my womb exclusively to You, for the service of Bait al-Maqdis, so accept it from me; You alone are the All-Hearing of my supplication, the All-Knowing of my intention.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:36",
+   "ar": "فلما تمَّ حملها ووضعت مولودها قالت: ربِّ إني وضعتها أنثى لا تصلح للخدمة في \"بيت المقدس\" -والله أعلم بما وضَعَتْ، وسوف يجعل الله لها شأنًا- وقالت: وليس الذكر الذي أردت للخدمة كالأنثى في ذلك؛ لأن الذكر أقوى على الخدمة وأقْوَم بها، وإني سمَّيتها مريم، وإني حصَّنتها بك هي وذريَّتها من الشيطان المطرود من رحمتك.",
+   "sentences": [
+    "Als ihre Schwangerschaft vollendet war und sie ihr Kind geboren hatte, sagte sie: Mein Herr, ich habe sie als Mädchen geboren, sie eignet sich nicht für den Dienst am Bait al-Maqdis - und Allah weiß sehr wohl, was sie geboren hat, und Allah wird ihr noch eine hohe Stellung geben - und sie sagte: Und der Junge, den ich für den Dienst gewollt hatte, ist darin nicht wie das Mädchen;",
+    "denn der Junge ist stärker im Dienst und besser darin geeignet, und ich habe sie Maryam genannt, und ich stelle sie und ihre Nachkommen unter Deinen Schutz vor dem Satan, der von Deiner Barmherzigkeit verstoßen ist."
+   ],
+   "text": "Als ihre Schwangerschaft vollendet war und sie ihr Kind geboren hatte, sagte sie: Mein Herr, ich habe sie als Mädchen geboren, sie eignet sich nicht für den Dienst am Bait al-Maqdis - und Allah weiß sehr wohl, was sie geboren hat, und Allah wird ihr noch eine hohe Stellung geben - und sie sagte: Und der Junge, den ich für den Dienst gewollt hatte, ist darin nicht wie das Mädchen; denn der Junge ist stärker im Dienst und besser darin geeignet, und ich habe sie Maryam genannt, und ich stelle sie und ihre Nachkommen unter Deinen Schutz vor dem Satan, der von Deiner Barmherzigkeit verstoßen ist.",
+   "backSentences": [
+    "When her pregnancy was complete and she had given birth to her child, she said: My Lord, I have given birth to her as a girl, she is not suited to the service at Bait al-Maqdis - and Allah knows very well what she gave birth to, and Allah will yet give her a high standing - and she said: And the boy I had wanted for the service is not like the girl in that;",
+    "for the boy is stronger in the service and better suited to it, and I have named her Maryam, and I place her and her descendants under Your protection from Satan, who is expelled from Your mercy."
+   ],
+   "backTranslation": "When her pregnancy was complete and she had given birth to her child, she said: My Lord, I have given birth to her as a girl, she is not suited to the service at Bait al-Maqdis - and Allah knows very well what she gave birth to, and Allah will yet give her a high standing - and she said: And the boy I had wanted for the service is not like the girl in that; for the boy is stronger in the service and better suited to it, and I have named her Maryam, and I place her and her descendants under Your protection from Satan, who is expelled from Your mercy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:37",
+   "ar": "فاستجاب الله دعاءها وقبل منها نَذْرها أحسن قَبول، وتولَّى ابنتها مريم بالرعاية فأنبتها نباتًا حسنًا، ويسَّر الله لها زكريا عليه السلام كافلا فأسكنها في مكان عبادته، وكان كلَّما دخل عليها هذا المكان وجد عندها رزقًا هنيئًا معدّاً قال: يا مريم من أين لكِ هذا الرزق الطيب؟ قالت: هو رزق من عند الله. إن الله -بفضله- يرزق مَن يشاء مِن خلقه بغير حساب.",
+   "sentences": [
+    "Da erhörte Allah ihr Bittgebet und nahm ihr Gelübde auf die schönste Weise an und nahm sich ihrer Tochter Maryam fürsorglich an und ließ sie schön heranwachsen, und Allah machte es ihr leicht, dass Zakariyya - Friede sei auf ihm - sie betreute, und er brachte sie an dem Ort seiner Anbetung unter, und jedes Mal, wenn er an diesen Ort zu ihr eintrat, „fand er bei ihr Versorgung vor“ [3:37, Übersetzung der Bedeutungen von Rowwad] – eine angenehme, bereitgestellte –; „Er sagte: „O Maryam,“ [3:37, Übersetzung der Bedeutungen von Rowwad] woher hast du diese gute Versorgung?",
+    "„Sie sagte: „Es“ [3:37, Rowwad] – eine Versorgung – „kommt von Allah.“ [3:37, Rowwad]",
+    "„Wahrlich, Allah“ [3:37, Rowwad] – durch Seine Huld – „versorgt, wen Er will,“ [3:37, Rowwad] – von Seinen Geschöpfen – „ohne Berechnung“ [3:37, Rowwad]."
+   ],
+   "text": "Da erhörte Allah ihr Bittgebet und nahm ihr Gelübde auf die schönste Weise an und nahm sich ihrer Tochter Maryam fürsorglich an und ließ sie schön heranwachsen, und Allah machte es ihr leicht, dass Zakariyya - Friede sei auf ihm - sie betreute, und er brachte sie an dem Ort seiner Anbetung unter, und jedes Mal, wenn er an diesen Ort zu ihr eintrat, „fand er bei ihr Versorgung vor“ [3:37, Übersetzung der Bedeutungen von Rowwad] – eine angenehme, bereitgestellte –; „Er sagte: „O Maryam,“ [3:37, Übersetzung der Bedeutungen von Rowwad] woher hast du diese gute Versorgung? „Sie sagte: „Es“ [3:37, Rowwad] – eine Versorgung – „kommt von Allah.“ [3:37, Rowwad] „Wahrlich, Allah“ [3:37, Rowwad] – durch Seine Huld – „versorgt, wen Er will,“ [3:37, Rowwad] – von Seinen Geschöpfen – „ohne Berechnung“ [3:37, Rowwad].",
+   "backSentences": [
+    "Then Allah answered her supplication and accepted her vow in the most beautiful way and took her daughter Maryam under His care and made her grow up beautifully, and Allah made it easy for her that Zakariyya - peace be upon him - cared for her, and he lodged her in the place of his worship, and every time he entered to her in this place, \"he found with her provision\" - a pleasant, ready one -; \"He said: O Maryam,\" whence do you have this good provision?",
+    "\"She said: It\" - a provision - \"comes from Allah.\"",
+    "\"Indeed, Allah\" - by His bounty - \"provides whom He wills,\" - from His creatures - \"without reckoning\"."
+   ],
+   "backTranslation": "Then Allah answered her supplication and accepted her vow in the most beautiful way and took her daughter Maryam under His care and made her grow up beautifully, and Allah made it easy for her that Zakariyya - peace be upon him - cared for her, and he lodged her in the place of his worship, and every time he entered to her in this place, \"he found with her provision\" - a pleasant, ready one -; \"He said: O Maryam,\" whence do you have this good provision? \"She said: It\" - a provision - \"comes from Allah.\" \"Indeed, Allah\" - by His bounty - \"provides whom He wills,\" - from His creatures - \"without reckoning\".",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "fand er bei ihr Versorgung vor",
+     "ar": "وجد عندها رزقا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Er sagte: „O Maryam,",
+     "ar": "قال يا مريم",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Sie sagte: „Es",
+     "ar": "قالت هو",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "kommt von Allah.",
+     "ar": "من عند الله",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Allah",
+     "ar": "إن الله",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "versorgt, wen Er will,",
+     "ar": "يرزق من يشاء",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:37",
+     "sura": 3,
+     "aya": 37,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "ohne Berechnung",
+     "ar": "بغير حساب",
+     "span": true
+    }
+   ],
+   "hadithExceptions": [
+    {
+     "run": "من أين لك هذا",
+     "reason": "the Muyassar's own words for the question of ayah 3:37 (أنى لك هذا), asked by Zakariyya of Maryam about the provision found with her; HadeethEnc 6033 (a report of Abu Said al-Khudri, in which the Prophet asks Bilal about the dates he brought) has these words in the Prophet's question, but nothing here is its saying"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:38",
+   "ar": "عندما رأى زكريا ما أكرم الله به مريم مِن رزقه وفضله توجه إلى ربه قائلا يا ربِّ أعطني من عندك ولدًا صالحًا مباركًا، إنك سميع الدعاء لمن دعاك.",
+   "sentences": [
+    "Als Zakariyya sah, was Allah Maryam an Versorgung und Huld zuteil werden ließ, wandte er sich an seinen Herrn und sagte: Mein Herr, gib mir von Dir aus einen rechtschaffenen, gesegneten Sohn; Du bist der Hörende der Bittgebete für den, der Dich anruft."
+   ],
+   "text": "Als Zakariyya sah, was Allah Maryam an Versorgung und Huld zuteil werden ließ, wandte er sich an seinen Herrn und sagte: Mein Herr, gib mir von Dir aus einen rechtschaffenen, gesegneten Sohn; Du bist der Hörende der Bittgebete für den, der Dich anruft.",
+   "backSentences": [
+    "When Zakariyya saw what Allah had granted Maryam of provision and bounty, he turned to his Lord and said: My Lord, give me from Yourself a righteous, blessed son; You are the Hearer of supplications for the one who calls on You."
+   ],
+   "backTranslation": "When Zakariyya saw what Allah had granted Maryam of provision and bounty, he turned to his Lord and said: My Lord, give me from Yourself a righteous, blessed son; You are the Hearer of supplications for the one who calls on You.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:39",
+   "ar": "فنادته الملائكة وهو واقف بين يدي الله في مكان صلاته يدعوه: أن الله يخبرك بخبر يسرُّك، وهو أنك سترزق بولد اسمه يحيى، يُصَدِّق بكلمة من الله -وهو عيسى ابن مريم عليه السلام-، ويكون يحيى سيدًا في قومه، له المكانة والمنزلة العالية، وحصورًا لا يأتي الذنوب والشهوات الضارة، ويكون نبيّاً من الصالحين الذين بلغوا في الصَّلاح ذروته.",
+   "sentences": [
+    "Da riefen ihm die Engel zu, während er vor Allah an seinem Gebetsort stand und zu Ihm betete: Allah teilt dir eine Nachricht mit, die dich erfreut, nämlich dass dir ein Sohn namens Yahya geschenkt werden wird, der ein Wort von Allah bestätigt - und das ist 'Isa, der Sohn Maryams, Friede sei auf ihm -, und Yahya wird ein Herr seines Volkes sein, mit hohem Rang und hoher Stellung, und ein Keuscher, der die Sünden und schädlichen Begierden nicht begeht, und er wird ein Prophet von den Rechtschaffenen sein, die in der Rechtschaffenheit ihren Gipfel erreichten."
+   ],
+   "text": "Da riefen ihm die Engel zu, während er vor Allah an seinem Gebetsort stand und zu Ihm betete: Allah teilt dir eine Nachricht mit, die dich erfreut, nämlich dass dir ein Sohn namens Yahya geschenkt werden wird, der ein Wort von Allah bestätigt - und das ist 'Isa, der Sohn Maryams, Friede sei auf ihm -, und Yahya wird ein Herr seines Volkes sein, mit hohem Rang und hoher Stellung, und ein Keuscher, der die Sünden und schädlichen Begierden nicht begeht, und er wird ein Prophet von den Rechtschaffenen sein, die in der Rechtschaffenheit ihren Gipfel erreichten.",
+   "backSentences": [
+    "Then the angels called out to him while he stood before Allah in his place of prayer, supplicating Him: Allah informs you of news that pleases you, namely that you will be granted a son named Yahya, who confirms a word from Allah - and that is 'Isa, the son of Maryam, peace be upon him -, and Yahya will be a master of his people, with high rank and high standing, and a chaste one who does not commit sins and harmful desires, and he will be a prophet among the righteous who reached the peak of righteousness."
+   ],
+   "backTranslation": "Then the angels called out to him while he stood before Allah in his place of prayer, supplicating Him: Allah informs you of news that pleases you, namely that you will be granted a son named Yahya, who confirms a word from Allah - and that is 'Isa, the son of Maryam, peace be upon him -, and Yahya will be a master of his people, with high rank and high standing, and a chaste one who does not commit sins and harmful desires, and he will be a prophet among the righteous who reached the peak of righteousness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:40",
+   "ar": "قال زكريا فرحًا متعجبًا: ربِّ أنَّى يكون لي غلام مع أن الشيخوخة قد بلغت مني مبلغها، وامرأتي عقيم لا تلد؟ قال: كذلك يفعل الله ما يشاء من الأفعال العجيبة المخالفة للعادة.",
+   "sentences": [
+    "Zakariyya sagte voller Freude und Staunen: Mein Herr, wie soll ich einen Jungen haben, wo doch das Greisenalter sein Maß an mir erreicht hat und meine Frau unfruchtbar ist und nicht gebiert?",
+    "Ihm wurde gesagt: So tut Allah, was Er will, an wunderbaren Taten, die der Gewohnheit zuwiderlaufen."
+   ],
+   "text": "Zakariyya sagte voller Freude und Staunen: Mein Herr, wie soll ich einen Jungen haben, wo doch das Greisenalter sein Maß an mir erreicht hat und meine Frau unfruchtbar ist und nicht gebiert? Ihm wurde gesagt: So tut Allah, was Er will, an wunderbaren Taten, die der Gewohnheit zuwiderlaufen.",
+   "backSentences": [
+    "Zakariyya said, full of joy and amazement: My Lord, how shall I have a boy when old age has reached its measure in me and my wife is barren and does not bear?",
+    "It was said to him: So Allah does what He wills, of wondrous acts that run contrary to custom."
+   ],
+   "backTranslation": "Zakariyya said, full of joy and amazement: My Lord, how shall I have a boy when old age has reached its measure in me and my wife is barren and does not bear? It was said to him: So Allah does what He wills, of wondrous acts that run contrary to custom.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:41",
+   "ar": "قال زكريَّا: رب اجعل لي علامةً أستدلُّ بها على وجود الولد مني؛ ليحصل لي السرور والاستبشار، قال: علامتك التي طلبتها: ألا تستطيع التحدث إلى الناس ثلاثة أيام إلا بإشارة إليهم، مع أنك سويٌّ صحيح، وفي هذه المدة أكثِرْ من ذكر ربك، وصلِّ له أواخر النهار وأوائله.",
+   "sentences": [
+    "Zakariyya sagte: Mein Herr, setze mir ein Zeichen, an dem ich das Dasein des Sohnes von mir erkenne;",
+    "damit mir Freude und frohe Erwartung zuteilwerden. Ihm wurde gesagt: Dein Zeichen, um das du gebeten hast: dass du drei Tage lang nicht mit den Menschen sprechen kannst außer durch Gebärden zu ihnen, obwohl du gesund und unversehrt bist; und in dieser Zeit gedenke deines Herrn häufig und bete für Ihn am Ende des Tages und an seinem Beginn."
+   ],
+   "text": "Zakariyya sagte: Mein Herr, setze mir ein Zeichen, an dem ich das Dasein des Sohnes von mir erkenne; damit mir Freude und frohe Erwartung zuteilwerden. Ihm wurde gesagt: Dein Zeichen, um das du gebeten hast: dass du drei Tage lang nicht mit den Menschen sprechen kannst außer durch Gebärden zu ihnen, obwohl du gesund und unversehrt bist; und in dieser Zeit gedenke deines Herrn häufig und bete für Ihn am Ende des Tages und an seinem Beginn.",
+   "backSentences": [
+    "Zakariyya said: My Lord, set for me a sign by which I may recognise the existence of the son from me;",
+    "so that joy and glad expectation may come to me. It was said to him: Your sign, which you asked for: that for three days you will be unable to speak to the people except by gestures towards them, although you are sound and unharmed; and during this time remember your Lord often and pray for Him at the end of the day and at its beginning."
+   ],
+   "backTranslation": "Zakariyya said: My Lord, set for me a sign by which I may recognise the existence of the son from me; so that joy and glad expectation may come to me. It was said to him: Your sign, which you asked for: that for three days you will be unable to speak to the people except by gestures towards them, although you are sound and unharmed; and during this time remember your Lord often and pray for Him at the end of the day and at its beginning.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:42",
+   "ar": "واذكر -أيها الرسول- حين قالت الملائكة: يا مريم إن الله اختاركِ لطاعته وطهَّركِ من الأخلاق الرذيلة، واختاركِ على نساء العالمين في زمانك.",
+   "sentences": [
+    "Und gedenke - o Gesandter -, als „die Engel sagten: „O Maryam, Allah“ [3:42, Übersetzung der Bedeutungen von Rowwad] dich für Seinen Gehorsam erwählt und dich von den schlechten Charakterzügen gereinigt hat und dich erwählt hat vor den Frauen der Welten deiner Zeit."
+   ],
+   "text": "Und gedenke - o Gesandter -, als „die Engel sagten: „O Maryam, Allah“ [3:42, Übersetzung der Bedeutungen von Rowwad] dich für Seinen Gehorsam erwählt und dich von den schlechten Charakterzügen gereinigt hat und dich erwählt hat vor den Frauen der Welten deiner Zeit.",
+   "backSentences": [
+    "And remember - O Messenger -, when \"the angels said: O Maryam, Allah\" chose you for His obedience and purified you of base character traits and chose you above the women of the worlds of your time."
+   ],
+   "backTranslation": "And remember - O Messenger -, when \"the angels said: O Maryam, Allah\" chose you for His obedience and purified you of base character traits and chose you above the women of the worlds of your time.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:42",
+     "sura": 3,
+     "aya": 42,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "die Engel sagten: „O Maryam, Allah",
+     "ar": "قالت الملائكة يا مريم إن الله",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:43",
+   "ar": "يا مريم داومي على الطاعة لربك، وقومي في خشوع وتواضع، واسجدي واركعي مع الراكعين؛ شكرًا لله على ما أولاكِ من نعمه.",
+   "sentences": [
+    "O Maryam, verharre im Gehorsam gegenüber deinem Herrn, und steh in Demut und Bescheidenheit, und wirf dich nieder und verbeuge dich mit den sich Verbeugenden;",
+    "aus Dank an Allah für die Gunst, die Er dir erwiesen hat."
+   ],
+   "text": "O Maryam, verharre im Gehorsam gegenüber deinem Herrn, und steh in Demut und Bescheidenheit, und wirf dich nieder und verbeuge dich mit den sich Verbeugenden; aus Dank an Allah für die Gunst, die Er dir erwiesen hat.",
+   "backSentences": [
+    "O Maryam, persist in obedience to your Lord, and stand in humility and modesty, and prostrate yourself and bow with those who bow;",
+    "out of thanks to Allah for the favour He has shown you."
+   ],
+   "backTranslation": "O Maryam, persist in obedience to your Lord, and stand in humility and modesty, and prostrate yourself and bow with those who bow; out of thanks to Allah for the favour He has shown you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:44",
+   "ar": "ذلك الذي قصصناه عليك -أيها الرسول- من أخبار الغيب التي أوحاها الله إليك، إذ لم تكن معهم حين اختلفوا في كفالة مريم أيُّهم أحق بها وأولى، ووقع بينهم الخصام، فأجْرَوْا القرعة لإلقاء أقلامهم، ففاز زكريا عليه السلام بكفالتها.",
+   "sentences": [
+    "Dies, was Wir dir erzählt haben - o Gesandter - an Nachrichten des Verborgenen, die Allah dir eingegeben hat, denn du warst nicht bei ihnen, als sie über die Betreuung Maryams uneins waren, wer von ihnen mehr Anrecht darauf und Vorrang hätte, und Streit unter ihnen entstand, so ließen sie das Los werfen, indem sie ihre Schreibrohre warfen, und Zakariyya - Friede sei auf ihm - gewann ihre Betreuung."
+   ],
+   "text": "Dies, was Wir dir erzählt haben - o Gesandter - an Nachrichten des Verborgenen, die Allah dir eingegeben hat, denn du warst nicht bei ihnen, als sie über die Betreuung Maryams uneins waren, wer von ihnen mehr Anrecht darauf und Vorrang hätte, und Streit unter ihnen entstand, so ließen sie das Los werfen, indem sie ihre Schreibrohre warfen, und Zakariyya - Friede sei auf ihm - gewann ihre Betreuung.",
+   "backSentences": [
+    "This, which We have told you - O Messenger - of the news of the unseen that Allah has revealed to you, for you were not with them when they disagreed about the care of Maryam, which of them had more right to it and precedence, and a quarrel arose among them, so they cast lots by throwing their pens, and Zakariyya - peace be upon him - won her care."
+   ],
+   "backTranslation": "This, which We have told you - O Messenger - of the news of the unseen that Allah has revealed to you, for you were not with them when they disagreed about the care of Maryam, which of them had more right to it and precedence, and a quarrel arose among them, so they cast lots by throwing their pens, and Zakariyya - peace be upon him - won her care.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:45",
+   "ar": "وما كنت - يا نبي الله - هناك حين قالت الملائكة: يا مريم إن الله يُبَشِّرْكِ بولد يكون وجوده بكلمة من الله، أي يقول له: \"كن\"، فيكون، اسمه المسيح عيسى ابن مريم، له الجاه العظيم في الدنيا والآخرة، ومن المقربين عند الله يوم القيامة.",
+   "sentences": [
+    "Und du warst - o Prophet Allahs - nicht dort, als „die Engel sagten: „O Maryam, Allah verkündet dir“ [3:45, Übersetzung der Bedeutungen von Rowwad] einen Sohn, dessen Dasein durch ein Wort von Allah zustande kommt, das heißt: Er sagt zu ihm: (Kun), und es ist; sein Name ist Al-Masih 'Isa, der Sohn Maryams, er hat hohes Ansehen im Diesseits und im Jenseits und gehört am Tag der Auferstehung zu den Allah Nahegestellten."
+   ],
+   "text": "Und du warst - o Prophet Allahs - nicht dort, als „die Engel sagten: „O Maryam, Allah verkündet dir“ [3:45, Übersetzung der Bedeutungen von Rowwad] einen Sohn, dessen Dasein durch ein Wort von Allah zustande kommt, das heißt: Er sagt zu ihm: (Kun), und es ist; sein Name ist Al-Masih 'Isa, der Sohn Maryams, er hat hohes Ansehen im Diesseits und im Jenseits und gehört am Tag der Auferstehung zu den Allah Nahegestellten.",
+   "backSentences": [
+    "And you were not there - O Prophet of Allah - when \"the angels said: O Maryam, Allah announces to you\" a son whose existence comes about through a word from Allah, that is: He says to him: (Kun), and it is; his name is Al-Masih 'Isa, the son of Maryam, he has great esteem in this world and in the Hereafter and is among those brought near to Allah on the Day of Resurrection."
+   ],
+   "backTranslation": "And you were not there - O Prophet of Allah - when \"the angels said: O Maryam, Allah announces to you\" a son whose existence comes about through a word from Allah, that is: He says to him: (Kun), and it is; his name is Al-Masih 'Isa, the son of Maryam, he has great esteem in this world and in the Hereafter and is among those brought near to Allah on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.isa",
+    "m.malaikah",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:45",
+     "sura": 3,
+     "aya": 45,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "die Engel sagten: „O Maryam, Allah verkündet dir",
+     "ar": "قالت الملائكة يا مريم إن الله يبشرك",
+     "span": true
+    }
+   ],
+   "partialQuotes": [
+    "3:47"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:46",
+   "ar": "ويكلم الناس في المهد بعد ولادته، وكذلك يكلمهم في حال كهولته بما أوحاه الله إليه. وهذا تكليم النبوَّة والدعوة والإرشاد، وهو معدود من أهل الصلاح والفضل في قوله وعمله.",
+   "sentences": [
+    "Und er spricht zu den Menschen in der Wiege nach seiner Geburt, und ebenso spricht er zu ihnen in seinem Mannesalter mit dem, was Allah ihm eingegeben hat.",
+    "Und dies ist das Sprechen der Prophetenschaft, der Berufung und der Leitung, und er zählt zu den Rechtschaffenen und Vorzüglichen in seinem Wort und seinem Werk."
+   ],
+   "text": "Und er spricht zu den Menschen in der Wiege nach seiner Geburt, und ebenso spricht er zu ihnen in seinem Mannesalter mit dem, was Allah ihm eingegeben hat. Und dies ist das Sprechen der Prophetenschaft, der Berufung und der Leitung, und er zählt zu den Rechtschaffenen und Vorzüglichen in seinem Wort und seinem Werk.",
+   "backSentences": [
+    "And he speaks to the people in the cradle after his birth, and likewise he speaks to them in his adulthood with what Allah has revealed to him.",
+    "And this is the speaking of prophethood, of calling and of guidance, and he is counted among the righteous and excellent in his word and his deed."
+   ],
+   "backTranslation": "And he speaks to the people in the cradle after his birth, and likewise he speaks to them in his adulthood with what Allah has revealed to him. And this is the speaking of prophethood, of calling and of guidance, and he is counted among the righteous and excellent in his word and his deed.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:47",
+   "ar": "قالت مريم متعجبة من هذا الأمر: أنَّى يكون لي ولد وأنا لست بذات زوج ولا بَغِيٍّ؟ قال لها المَلَك: هذا الذي يحدث لكِ ليس بمستبعد على الإله القادر، الذي يوجِد ما يشاء من العدم، فإذا أراد إيجاد شيء فإنما يقول له: \"كُن\" فيكون.",
+   "sentences": [
+    "Maryam sagte voller Staunen über diese Sache: Wie soll ich ein Kind haben, wo ich keinen Ehemann habe und keine Unzüchtige bin?",
+    "Der Engel sagte zu ihr: Dass dies mit dir geschieht, ist nicht fernliegend für den Anbetungswürdigen, der die Macht dazu hat und der erschafft, was Er will, aus dem Nichts; wenn Er das Erschaffen einer Sache will, so sagt Er zu ihr nur: (Kun), und es ist."
+   ],
+   "text": "Maryam sagte voller Staunen über diese Sache: Wie soll ich ein Kind haben, wo ich keinen Ehemann habe und keine Unzüchtige bin? Der Engel sagte zu ihr: Dass dies mit dir geschieht, ist nicht fernliegend für den Anbetungswürdigen, der die Macht dazu hat und der erschafft, was Er will, aus dem Nichts; wenn Er das Erschaffen einer Sache will, so sagt Er zu ihr nur: (Kun), und es ist.",
+   "backSentences": [
+    "Maryam said, full of amazement at this matter: How shall I have a child when I have no husband and am not unchaste?",
+    "The angel said to her: That this happens to you is not far-fetched for the One worthy of worship who has the power for it and who creates what He wills out of nothing; when He wills the creation of a thing, He only says to it: (Kun), and it is."
+   ],
+   "backTranslation": "Maryam said, full of amazement at this matter: How shall I have a child when I have no husband and am not unchaste? The angel said to her: That this happens to you is not far-fetched for the One worthy of worship who has the power for it and who creates what He wills out of nothing; when He wills the creation of a thing, He only says to it: (Kun), and it is.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    "3:47"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:48",
+   "ar": "ويعلمه الكتابة، والسداد في القول والفعل، والتوراة التي أوحاها الله إلى موسى عليه السلام، والإنجيل الذي أنزل الله عليه.",
+   "sentences": [
+    "Und Er wird ihn das Schreiben lehren und die Richtigkeit in Wort und Tat und die Thora, die Allah Musa - Friede sei auf ihm - eingegeben hat, und das Evangelium, das Allah auf ihn herabgesandt hat."
+   ],
+   "text": "Und Er wird ihn das Schreiben lehren und die Richtigkeit in Wort und Tat und die Thora, die Allah Musa - Friede sei auf ihm - eingegeben hat, und das Evangelium, das Allah auf ihn herabgesandt hat.",
+   "backSentences": [
+    "And He will teach him writing and soundness in word and deed and the Torah that Allah revealed to Musa - peace be upon him - and the Gospel that Allah sent down upon him."
+   ],
+   "backTranslation": "And He will teach him writing and soundness in word and deed and the Torah that Allah revealed to Musa - peace be upon him - and the Gospel that Allah sent down upon him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:49",
+   "ar": "ويجعله رسولا إلى بني إسرائيل، ويقول لهم: إني قد جئتكم بعلامة من ربكم تدلُّ على أني مرسل من الله، وهي أني أصنع لكم من الطين مثل شكل الطير، فأنفخ فيه فيكون طيرًا حقيقيا بإذن الله، وأَشفي مَن وُلِد أعمى، ومَن به برص، وأُحيي من كان ميتًا بإذن الله، وأخبركم بما تأكلون وتدَّخرون في بيوتكم من طعامكم. إن في هذه الأمور العظيمة التي ليست في قدرة البشر لدليلا على أني نبي الله ورسوله، إن كنتم مصدِّقين حجج الله وآياته، مقرِّين بتوحيده.",
+   "sentences": [
+    "Und Er macht ihn zu einem Gesandten an die Kinder Israils, und er sagt zu ihnen: Ich bin zu euch gekommen mit einem Zeichen von eurem Herrn, das darauf hinweist, dass ich ein von Allah Gesandter bin, und das ist: dass ich euch aus Lehm etwas wie die Gestalt „eines Vogels, und dann werde ich in sie hineinhauchen, hierauf wird es mit Allahs Erlaubnis ein Vogel sein“ [3:49, Übersetzung der Bedeutungen von Rowwad] – ein wirklicher –, und ich den Blindgeborenen und den Weißgefleckten heile und den Toten mit Allahs Erlaubnis lebendig mache, und ich euch mitteile, was ihr esst und in euren Häusern an Speise aufbewahrt.",
+    "Wahrlich, in diesen gewaltigen Dingen, die nicht in der Macht der Menschen liegen, liegt ein Beweis dafür, dass ich der Prophet Allahs und Sein Gesandter bin, wenn ihr die Beweise und Zeichen Allahs für wahr haltet und Seine Einzigkeit anerkennt."
+   ],
+   "text": "Und Er macht ihn zu einem Gesandten an die Kinder Israils, und er sagt zu ihnen: Ich bin zu euch gekommen mit einem Zeichen von eurem Herrn, das darauf hinweist, dass ich ein von Allah Gesandter bin, und das ist: dass ich euch aus Lehm etwas wie die Gestalt „eines Vogels, und dann werde ich in sie hineinhauchen, hierauf wird es mit Allahs Erlaubnis ein Vogel sein“ [3:49, Übersetzung der Bedeutungen von Rowwad] – ein wirklicher –, und ich den Blindgeborenen und den Weißgefleckten heile und den Toten mit Allahs Erlaubnis lebendig mache, und ich euch mitteile, was ihr esst und in euren Häusern an Speise aufbewahrt. Wahrlich, in diesen gewaltigen Dingen, die nicht in der Macht der Menschen liegen, liegt ein Beweis dafür, dass ich der Prophet Allahs und Sein Gesandter bin, wenn ihr die Beweise und Zeichen Allahs für wahr haltet und Seine Einzigkeit anerkennt.",
+   "backSentences": [
+    "And He makes him a messenger to the Children of Israil, and he says to them: I have come to you with a sign from your Lord, which indicates that I am sent by Allah, and that is: that I make for you out of clay something like the shape of \"a bird, and then I will breathe into it, whereupon it will be, by Allah's permission, a bird\" - a real one -, and that I heal the born-blind and the white-spotted and bring the dead to life by Allah's permission, and that I tell you what you eat and store in your houses of your food.",
+    "Indeed, in these mighty things, which are not within human power, there is a proof that I am the prophet of Allah and His messenger, if you hold the proofs and signs of Allah to be true and acknowledge His oneness."
+   ],
+   "backTranslation": "And He makes him a messenger to the Children of Israil, and he says to them: I have come to you with a sign from your Lord, which indicates that I am sent by Allah, and that is: that I make for you out of clay something like the shape of \"a bird, and then I will breathe into it, whereupon it will be, by Allah's permission, a bird\" - a real one -, and that I heal the born-blind and the white-spotted and bring the dead to life by Allah's permission, and that I tell you what you eat and store in your houses of your food. Indeed, in these mighty things, which are not within human power, there is a proof that I am the prophet of Allah and His messenger, if you hold the proofs and signs of Allah to be true and acknowledge His oneness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:49",
+     "sura": 3,
+     "aya": 49,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "eines Vogels, und dann werde ich in sie hineinhauchen, hierauf wird es mit Allahs Erlaubnis ein Vogel sein",
+     "ar": "الطير فأنفخ فيه فيكون طيرا بإذن الله",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:50",
+   "ar": "وجئتكم مصدقًا بما في التوراة، ولأحلَّ لكم بوحي من الله بعض ما حرَّمه الله عليكم تخفيفًا من الله ورحمة، وجئتكم بحجة من ربكم على صدق ما أقول لكم، فاتقوا الله ولا تخالفوا أمره، وأطيعوني فيما أبلغكم به عن الله.",
+   "sentences": [
+    "Und ich bin zu euch gekommen als Bestätiger dessen, was in der Thora steht, und um euch durch Offenbarung von Allah einiges von dem zu erlauben, was Allah euch verboten hat, als Erleichterung von Allah und Barmherzigkeit, und ich bin zu euch gekommen mit einem Beleg von eurem Herrn für die Wahrheit dessen, was ich euch sage; so fürchtet Allah und handelt Seinem Befehl nicht zuwider, und gehorcht mir in dem, was ich euch von Allah ausrichte."
+   ],
+   "text": "Und ich bin zu euch gekommen als Bestätiger dessen, was in der Thora steht, und um euch durch Offenbarung von Allah einiges von dem zu erlauben, was Allah euch verboten hat, als Erleichterung von Allah und Barmherzigkeit, und ich bin zu euch gekommen mit einem Beleg von eurem Herrn für die Wahrheit dessen, was ich euch sage; so fürchtet Allah und handelt Seinem Befehl nicht zuwider, und gehorcht mir in dem, was ich euch von Allah ausrichte.",
+   "backSentences": [
+    "And I have come to you confirming what is in the Torah, and to make lawful for you, by revelation from Allah, some of what Allah had forbidden you, as an alleviation from Allah and mercy, and I have come to you with a proof from your Lord for the truth of what I tell you; so fear Allah and do not go against His command, and obey me in what I convey to you from Allah."
+   ],
+   "backTranslation": "And I have come to you confirming what is in the Torah, and to make lawful for you, by revelation from Allah, some of what Allah had forbidden you, as an alleviation from Allah and mercy, and I have come to you with a proof from your Lord for the truth of what I tell you; so fear Allah and do not go against His command, and obey me in what I convey to you from Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:51",
+   "ar": "إن الله الذي أدعوكم إليه هو وحده ربي وربكم فاعبدوه، فأنا وأنتم سواء في العبودية والخضوع له، وهذا هو الطريق الذي لا اعوجاج فيه.",
+   "sentences": [
+    "Allah, zu Dem ich euch aufrufe, ist allein mein Herr und euer Herr, so dient Ihm; ich und ihr sind gleich in der Dienerschaft und Unterwürfigkeit Ihm gegenüber, und dies ist der Weg, in dem keine Krümmung ist."
+   ],
+   "text": "Allah, zu Dem ich euch aufrufe, ist allein mein Herr und euer Herr, so dient Ihm; ich und ihr sind gleich in der Dienerschaft und Unterwürfigkeit Ihm gegenüber, und dies ist der Weg, in dem keine Krümmung ist.",
+   "backSentences": [
+    "Allah, to Whom I call you, is alone my Lord and your Lord, so serve Him; I and you are equal in servitude and submission to Him, and this is the way in which there is no crookedness."
+   ],
+   "backTranslation": "Allah, to Whom I call you, is alone my Lord and your Lord, so serve Him; I and you are equal in servitude and submission to Him, and this is the way in which there is no crookedness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:52",
+   "ar": "فلما استشعر عيسى منهم التصميم على الكفر نادى في أصحابه الخُلَّص: مَن يكون معي في نصرة دين الله؟ قال أصفياء عيسى: نحن أنصار دين الله والداعون إليه، صدَّقنا بالله واتبعناك، واشهد أنت يا عيسى بأنا مستسلمون لله بالتوحيد والطاعة.",
+   "sentences": [
+    "Als 'Isa von ihnen die Entschlossenheit zum Unglauben spürte, rief er unter seinen reinen Gefährten: Wer wird mit mir sein bei der Unterstützung der Religion Allahs?",
+    "Die Auserwählten 'Isas sagten: Wir sind die Helfer der Religion Allahs und rufen zu ihr, wir haben Allah geglaubt und sind dir gefolgt, und bezeuge du, o 'Isa, dass wir uns Allah ergeben haben im Tauhid und im Gehorsam."
+   ],
+   "text": "Als 'Isa von ihnen die Entschlossenheit zum Unglauben spürte, rief er unter seinen reinen Gefährten: Wer wird mit mir sein bei der Unterstützung der Religion Allahs? Die Auserwählten 'Isas sagten: Wir sind die Helfer der Religion Allahs und rufen zu ihr, wir haben Allah geglaubt und sind dir gefolgt, und bezeuge du, o 'Isa, dass wir uns Allah ergeben haben im Tauhid und im Gehorsam.",
+   "backSentences": [
+    "When 'Isa sensed in them the determination to disbelieve, he called out among his pure companions: Who will be with me in supporting the religion of Allah?",
+    "The chosen ones of 'Isa said: We are the helpers of the religion of Allah and call to it, we have believed in Allah and followed you, and bear witness, O 'Isa, that we have submitted to Allah in tawhid and obedience."
+   ],
+   "backTranslation": "When 'Isa sensed in them the determination to disbelieve, he called out among his pure companions: Who will be with me in supporting the religion of Allah? The chosen ones of 'Isa said: We are the helpers of the religion of Allah and call to it, we have believed in Allah and followed you, and bear witness, O 'Isa, that we have submitted to Allah in tawhid and obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:53",
    "ar": "ربنا صدَّقنا بما أنزلت من الإنجيل، واتبعنا رسولك عيسى عليه السلام، فاجعلنا ممن شهدوا لك بالوحدانية ولأنبيائك بالرسالة، وهم أمة محمد صلى الله عليه وسلم الذين يشهدون للرسل بأنهم بلَّغوا أممهم.",
    "sentences": [
@@ -9043,6 +9620,316 @@
     "m.rabb",
     "m.rasul",
     "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:54",
+   "ar": "ومكر الذين كفروا من بني إسرائيل بعيسى عليه السلام، بأن وكَّلوا به من يقتله غِيْلة، فألقى الله شَبَه عيسى على رجل دلَّهم عليه فأمسكوا به، وقتلوه وصلبوه ظناً منهم أنه عيسى عليه السلام، والله خير الماكرين. وفي هذا إثبات صفة المكر لله -تعالى- على ما يليق بجلاله وكماله؛ لأنه مكر بحق، وفي مقابلة مكر الماكرين.",
+   "sentences": [
+    "Und diejenigen unter den Kindern Israils, die ungläubig waren, schmiedeten Ränke gegen 'Isa - Friede sei auf ihm -, indem sie jemanden damit beauftragten, ihn heimtückisch zu töten; da legte Allah die Gestalt 'Isas auf einen Mann, der sie zu ihm führte, und sie ergriffen ihn, töteten ihn und kreuzigten ihn in der Meinung, dass er 'Isa sei - Friede sei auf ihm -, und Allah ist der beste Ränkeschmied.",
+    "Und darin liegt die Bestätigung der Eigenschaft des Ränkeschmiedens für Allah - den Erhabenen - in der Weise, die Seiner Majestät und Vollkommenheit gebührt;",
+    "denn es ist Ränkeschmieden in berechtigter Weise und als Erwiderung auf das Ränkeschmieden der Ränkeschmiede."
+   ],
+   "text": "Und diejenigen unter den Kindern Israils, die ungläubig waren, schmiedeten Ränke gegen 'Isa - Friede sei auf ihm -, indem sie jemanden damit beauftragten, ihn heimtückisch zu töten; da legte Allah die Gestalt 'Isas auf einen Mann, der sie zu ihm führte, und sie ergriffen ihn, töteten ihn und kreuzigten ihn in der Meinung, dass er 'Isa sei - Friede sei auf ihm -, und Allah ist der beste Ränkeschmied. Und darin liegt die Bestätigung der Eigenschaft des Ränkeschmiedens für Allah - den Erhabenen - in der Weise, die Seiner Majestät und Vollkommenheit gebührt; denn es ist Ränkeschmieden in berechtigter Weise und als Erwiderung auf das Ränkeschmieden der Ränkeschmiede.",
+   "backSentences": [
+    "And those among the Children of Israil who disbelieved schemed against 'Isa - peace be upon him -, by commissioning someone to kill him treacherously; then Allah cast the likeness of 'Isa upon a man who led them to him, and they seized him, killed him and crucified him, thinking that he was 'Isa - peace be upon him -, and Allah is the best of schemers.",
+    "And in this there is the affirmation of the attribute of scheming for Allah - the Exalted - in the manner that befits His majesty and perfection;",
+    "for it is scheming in a rightful way and in response to the scheming of the schemers."
+   ],
+   "backTranslation": "And those among the Children of Israil who disbelieved schemed against 'Isa - peace be upon him -, by commissioning someone to kill him treacherously; then Allah cast the likeness of 'Isa upon a man who led them to him, and they seized him, killed him and crucified him, thinking that he was 'Isa - peace be upon him -, and Allah is the best of schemers. And in this there is the affirmation of the attribute of scheming for Allah - the Exalted - in the manner that befits His majesty and perfection; for it is scheming in a rightful way and in response to the scheming of the schemers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:55",
+   "ar": "ومكر الله بهم حين قال الله لعيسى: إني قابضك من الأرض من غير أن ينالك سوء، ورافعك إليَّ ببدنك وروحك، ومخلصك من الذين كفروا بك، وجاعل الذين اتبعوك أي على دينك وما جئت به عن الله من الدين والبشارة بمحمد صلى الله عليه وسلم وآمَنوا بمحمد صلى الله عليه وسلم، بعد بعثته، والتزموا شريعته ظاهرين على الذين جحدوا نبوتك إلى يوم القيامة، ثم إليّ مصيركم جميعًا يوم الحساب، فأفصِل بينكم فيما كنتم فيه تختلفون من أمر عيسى عليه السلام.",
+   "sentences": [
+    "Und Allah schmiedete Ränke gegen sie, als Allah zu 'Isa sagte: Ich werde dich von der Erde nehmen, ohne dass dich Böses trifft, und dich zu Mir erheben mit deinem Körper und deiner Seele, und dich befreien „von denen, die ungläubig sind,“ [3:55, Übersetzung der Bedeutungen von Rowwad] – an dich – „Und Ich werde diejenigen, die dir folgen, über diejenigen stellen, die ungläubig sind“ [3:55, Übersetzung der Bedeutungen von Rowwad], das heißt: diejenigen, die auf deiner Religion sind und auf dem, womit du von Allah an Religion und frohe Botschaft von Muhammad ﷺ gekommen bist, und die an Muhammad ﷺ nach seiner Sendung glaubten und sich an sein Gesetz hielten, siegreich über diejenigen, die deine Prophetenschaft leugneten, bis zum Tag der Auferstehung; dann ist zu Mir eure Rückkehr allesamt am Tag der Abrechnung, da entscheide Ich zwischen euch in dem, worüber ihr uneins wart, in der Sache 'Isas - Friede sei auf ihm -."
+   ],
+   "text": "Und Allah schmiedete Ränke gegen sie, als Allah zu 'Isa sagte: Ich werde dich von der Erde nehmen, ohne dass dich Böses trifft, und dich zu Mir erheben mit deinem Körper und deiner Seele, und dich befreien „von denen, die ungläubig sind,“ [3:55, Übersetzung der Bedeutungen von Rowwad] – an dich – „Und Ich werde diejenigen, die dir folgen, über diejenigen stellen, die ungläubig sind“ [3:55, Übersetzung der Bedeutungen von Rowwad], das heißt: diejenigen, die auf deiner Religion sind und auf dem, womit du von Allah an Religion und frohe Botschaft von Muhammad ﷺ gekommen bist, und die an Muhammad ﷺ nach seiner Sendung glaubten und sich an sein Gesetz hielten, siegreich über diejenigen, die deine Prophetenschaft leugneten, bis zum Tag der Auferstehung; dann ist zu Mir eure Rückkehr allesamt am Tag der Abrechnung, da entscheide Ich zwischen euch in dem, worüber ihr uneins wart, in der Sache 'Isas - Friede sei auf ihm -.",
+   "backSentences": [
+    "And Allah schemed against them when Allah said to 'Isa: I will take you from the earth without any harm touching you, and raise you to Me with your body and your soul, and deliver you \"from those who are disbelievers,\" - in you - \"And I will place those who follow you above those who are disbelievers\", that is: those who are on your religion and on what you came with from Allah of religion and the glad tidings of Muhammad ﷺ, and who believed in Muhammad ﷺ after his mission and held to his law, prevailing over those who denied your prophethood, until the Day of Resurrection; then to Me is your return, all of you, on the Day of Reckoning, and I will decide between you in what you used to differ about, in the matter of 'Isa - peace be upon him -."
+   ],
+   "backTranslation": "And Allah schemed against them when Allah said to 'Isa: I will take you from the earth without any harm touching you, and raise you to Me with your body and your soul, and deliver you \"from those who are disbelievers,\" - in you - \"And I will place those who follow you above those who are disbelievers\", that is: those who are on your religion and on what you came with from Allah of religion and the glad tidings of Muhammad ﷺ, and who believed in Muhammad ﷺ after his mission and held to his law, prevailing over those who denied your prophethood, until the Day of Resurrection; then to Me is your return, all of you, on the Day of Reckoning, and I will decide between you in what you used to differ about, in the matter of 'Isa - peace be upon him -.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.hisab",
+    "m.isa",
+    "m.qiyamah",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:55",
+     "sura": 3,
+     "aya": 55,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "von denen, die ungläubig sind,",
+     "ar": "من الذين كفروا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:55",
+     "sura": 3,
+     "aya": 55,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Und Ich werde diejenigen, die dir folgen, über diejenigen stellen, die ungläubig sind",
+     "ar": "وجاعل الذين اتبعوك فوق الذين كفروا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:56",
+   "ar": "فأمَّا الذين كفروا بالمسيح من اليهود أو غَلَوا فيه من النصارى، فأعذبهم عذابًا شديدًا في الدنيا: بالقتل وسلْبِ الأموال وإزالة الملك، وفي الآخرة بالنار، وما لهم مِن ناصر ينصرهم ويدفع عنهم عذاب الله.",
+   "sentences": [
+    "Was nun diejenigen betrifft, die an Al-Masih nicht glaubten - die Juden - oder die ihn übertrieben verehrten - die Christen -, so werde Ich sie mit strenger Strafe im Diesseits strafen: durch Tötung, Beraubung des Besitzes und Entzug der Herrschaft, und im Jenseits durch das Feuer, und sie haben keinen Helfer, der ihnen hilft und die Strafe Allahs von ihnen abwehrt."
+   ],
+   "text": "Was nun diejenigen betrifft, die an Al-Masih nicht glaubten - die Juden - oder die ihn übertrieben verehrten - die Christen -, so werde Ich sie mit strenger Strafe im Diesseits strafen: durch Tötung, Beraubung des Besitzes und Entzug der Herrschaft, und im Jenseits durch das Feuer, und sie haben keinen Helfer, der ihnen hilft und die Strafe Allahs von ihnen abwehrt.",
+   "backSentences": [
+    "As for those who did not believe in Al-Masih - the Jews - or who venerated him excessively - the Christians -, I will punish them with severe punishment in this world: by killing, plundering of property and removal of dominion, and in the Hereafter by the Fire, and they have no helper who helps them and wards off the punishment of Allah from them."
+   ],
+   "backTranslation": "As for those who did not believe in Al-Masih - the Jews - or who venerated him excessively - the Christians -, I will punish them with severe punishment in this world: by killing, plundering of property and removal of dominion, and in the Hereafter by the Fire, and they have no helper who helps them and wards off the punishment of Allah from them.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:57",
+   "ar": "وأما الذين آمنوا بالله ورسله وعملوا الأعمال الصالحة، فيعطيهم الله ثواب أعمالهم كاملا غير منقوص. والله لا يحب الظالمين بالشرك والكفر.",
+   "sentences": [
+    "Was aber diejenigen betrifft, die an Allah und Seine Gesandten glauben und die guten Werke tun, so gibt Allah ihnen den Lohn für ihre Taten vollständig, ohne Abzug.",
+    "Und Allah liebt nicht die Ungerechten, die dem Götzendienst und dem Unglauben verfallen sind."
+   ],
+   "text": "Was aber diejenigen betrifft, die an Allah und Seine Gesandten glauben und die guten Werke tun, so gibt Allah ihnen den Lohn für ihre Taten vollständig, ohne Abzug. Und Allah liebt nicht die Ungerechten, die dem Götzendienst und dem Unglauben verfallen sind.",
+   "backSentences": [
+    "As for those who believe in Allah and His messengers and do good deeds, Allah gives them the reward for their deeds in full, without deduction.",
+    "And Allah does not love the wrongdoers who have fallen into idolatry and disbelief."
+   ],
+   "backTranslation": "As for those who believe in Allah and His messengers and do good deeds, Allah gives them the reward for their deeds in full, without deduction. And Allah does not love the wrongdoers who have fallen into idolatry and disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:58",
+   "ar": "ذلك الذي نقصُّه عليك في شأن عيسى، من الدلائل الواضحة على صحة رسالتك، وصحة القرآن الحكيم الذي يفصل بين الحق والباطل، فلا شك فيه ولا امتراء.",
+   "sentences": [
+    "Dies, was Wir dir über die Angelegenheit 'Isas erzählen, gehört zu den klaren Beweisen für die Richtigkeit deiner Botschaft und die Richtigkeit des weisen Korans, der zwischen Wahrheit und Falschem unterscheidet; daran ist kein Zweifel und kein Streit."
+   ],
+   "text": "Dies, was Wir dir über die Angelegenheit 'Isas erzählen, gehört zu den klaren Beweisen für die Richtigkeit deiner Botschaft und die Richtigkeit des weisen Korans, der zwischen Wahrheit und Falschem unterscheidet; daran ist kein Zweifel und kein Streit.",
+   "backSentences": [
+    "This, which We tell you about the matter of 'Isa, is among the clear proofs of the correctness of your message and the correctness of the wise Koran, which distinguishes between truth and falsehood; there is no doubt and no dispute about it."
+   ],
+   "backTranslation": "This, which We tell you about the matter of 'Isa, is among the clear proofs of the correctness of your message and the correctness of the wise Koran, which distinguishes between truth and falsehood; there is no doubt and no dispute about it.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:59",
+   "ar": "إنَّ خَلْقَ الله لعيسى من غير أب مثَلُه كمثل خلق الله لآدم من غير أب ولا أم، إذ خلقه من تراب الأرض، ثم قال له: \"كن بشرًا\" فكان. فدعوى إلهية عيسى لكونه خلق من غير أب دعوى باطلة؛ فآدم عليه السلام خلق من غير أب ولا أم، واتفق الجميع على أنه عَبْد من عباد الله.",
+   "sentences": [
+    "Das Erschaffen 'Isas durch Allah ohne Vater gleicht dem Erschaffen Adams durch Allah ohne Vater und Mutter, denn „Er erschuf ihn aus Erde“ [3:59, Übersetzung der Bedeutungen von Rowwad] – des Erdbodens – „hierauf sagte Er zu ihm: „Sei!““ [3:59, Übersetzung der Bedeutungen von Rowwad], das heißt: Sei ein Mensch, und da war er.",
+    "Daher ist die Behauptung der Göttlichkeit 'Isas deshalb, weil er ohne Vater erschaffen wurde, eine nichtige Behauptung;",
+    "denn Adam - Friede sei auf ihm - wurde ohne Vater und Mutter erschaffen, und alle sind sich einig, dass er ein Diener unter den Dienern Allahs ist."
+   ],
+   "text": "Das Erschaffen 'Isas durch Allah ohne Vater gleicht dem Erschaffen Adams durch Allah ohne Vater und Mutter, denn „Er erschuf ihn aus Erde“ [3:59, Übersetzung der Bedeutungen von Rowwad] – des Erdbodens – „hierauf sagte Er zu ihm: „Sei!““ [3:59, Übersetzung der Bedeutungen von Rowwad], das heißt: Sei ein Mensch, und da war er. Daher ist die Behauptung der Göttlichkeit 'Isas deshalb, weil er ohne Vater erschaffen wurde, eine nichtige Behauptung; denn Adam - Friede sei auf ihm - wurde ohne Vater und Mutter erschaffen, und alle sind sich einig, dass er ein Diener unter den Dienern Allahs ist.",
+   "backSentences": [
+    "The creation of 'Isa by Allah without a father is like the creation of Adam by Allah without father and mother, for \"He created him from earth\" - of the ground - \"then He said to him: Be\", that is: Be a human being, and he was.",
+    "Therefore the claim of the divinity of 'Isa because he was created without a father is a false claim;",
+    "for Adam - peace be upon him - was created without father and mother, and everyone agrees that he is a servant among the servants of Allah."
+   ],
+   "backTranslation": "The creation of 'Isa by Allah without a father is like the creation of Adam by Allah without father and mother, for \"He created him from earth\" - of the ground - \"then He said to him: Be\", that is: Be a human being, and he was. Therefore the claim of the divinity of 'Isa because he was created without a father is a false claim; for Adam - peace be upon him - was created without father and mother, and everyone agrees that he is a servant among the servants of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:59",
+     "sura": 3,
+     "aya": 59,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Er erschuf ihn aus Erde",
+     "ar": "خلقه من تراب",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:59",
+     "sura": 3,
+     "aya": 59,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "hierauf sagte Er zu ihm: „Sei!“",
+     "ar": "ثم قال له كن",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:60",
+   "ar": "الحق الذي لا شك فيه في أمر عيسى هو الذي جاءك -أيها الرسول- من ربك، فدل على يقينك، وعلى ما أنت عليه من ترك الافتراء، ولا تكن من الشاكِّين، وفي هذا تثبيت وطمأنة لرسول الله صلى الله عليه وسلم.",
+   "sentences": [
+    "Die Wahrheit, an der kein Zweifel ist, in der Sache 'Isas, ist das, was zu dir - o Gesandter - von deinem Herrn gekommen ist; so weist es auf deine Gewissheit hin und auf das, worauf du bist, nämlich das Unterlassen von Erfindung, und sei nicht von den Zweifelnden; und darin liegt eine Festigung und Beruhigung für den Gesandten Allahs ﷺ."
+   ],
+   "text": "Die Wahrheit, an der kein Zweifel ist, in der Sache 'Isas, ist das, was zu dir - o Gesandter - von deinem Herrn gekommen ist; so weist es auf deine Gewissheit hin und auf das, worauf du bist, nämlich das Unterlassen von Erfindung, und sei nicht von den Zweifelnden; und darin liegt eine Festigung und Beruhigung für den Gesandten Allahs ﷺ.",
+   "backSentences": [
+    "The truth about which there is no doubt, in the matter of 'Isa, is what has come to you - O Messenger - from your Lord; so it points to your certainty and to what you are on, namely the abstaining from fabrication, and do not be among the doubters; and in this there is strengthening and reassurance for the Messenger of Allah ﷺ."
+   ],
+   "backTranslation": "The truth about which there is no doubt, in the matter of 'Isa, is what has come to you - O Messenger - from your Lord; so it points to your certainty and to what you are on, namely the abstaining from fabrication, and do not be among the doubters; and in this there is strengthening and reassurance for the Messenger of Allah ﷺ.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:61",
+   "ar": "فمَن جادلك -أيها الرسول- في المسيح عيسى ابن مريم من بعد ما جاءك من العلم في أمر عيسى عليه السلام، فقل لهم: تعالوا نُحْضِر أبناءنا وأبناءكم، ونساءنا ونساءكم، وأنفسنا وأنفسكم، ثم نتجه إلى الله بالدعاء أن يُنزل عقوبته ولعنته على الكاذبين في قولهم، المصرِّين على عنادهم.",
+   "sentences": [
+    "Wer nun mit dir - o Gesandter - über Al-Masih 'Isa, den Sohn Maryams, streitet, „nach dem, was dir an Wissen zugekommen ist“ [3:61, Übersetzung der Bedeutungen von Rowwad] in der Sache 'Isas - Friede sei auf ihm -, so sag zu ihnen: Kommt her, wir wollen „unsere Söhne und eure Söhne, unsere Frauen und eure Frauen, uns selbst und euch selbst“ [3:61, Übersetzung der Bedeutungen von Rowwad] herbeiholen, und dann wenden wir uns im Bittgebet an Allah, dass Er Seine Strafe und Seinen Fluch auf die herabkommen lasse, die in ihrer Aussage lügen und auf ihrer Halsstarrigkeit beharren."
+   ],
+   "text": "Wer nun mit dir - o Gesandter - über Al-Masih 'Isa, den Sohn Maryams, streitet, „nach dem, was dir an Wissen zugekommen ist“ [3:61, Übersetzung der Bedeutungen von Rowwad] in der Sache 'Isas - Friede sei auf ihm -, so sag zu ihnen: Kommt her, wir wollen „unsere Söhne und eure Söhne, unsere Frauen und eure Frauen, uns selbst und euch selbst“ [3:61, Übersetzung der Bedeutungen von Rowwad] herbeiholen, und dann wenden wir uns im Bittgebet an Allah, dass Er Seine Strafe und Seinen Fluch auf die herabkommen lasse, die in ihrer Aussage lügen und auf ihrer Halsstarrigkeit beharren.",
+   "backSentences": [
+    "Whoever then disputes with you - O Messenger - about Al-Masih 'Isa, the son of Maryam, \"after what has come to you of knowledge\" in the matter of 'Isa - peace be upon him -, say to them: Come, let us bring \"our sons and your sons, our women and your women, ourselves and yourselves\", and then we turn to Allah in supplication that He send down His punishment and His curse upon those who lie in their statement and persist in their stubbornness."
+   ],
+   "backTranslation": "Whoever then disputes with you - O Messenger - about Al-Masih 'Isa, the son of Maryam, \"after what has come to you of knowledge\" in the matter of 'Isa - peace be upon him -, say to them: Come, let us bring \"our sons and your sons, our women and your women, ourselves and yourselves\", and then we turn to Allah in supplication that He send down His punishment and His curse upon those who lie in their statement and persist in their stubbornness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:61",
+     "sura": 3,
+     "aya": 61,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "nach dem, was dir an Wissen zugekommen ist",
+     "ar": "من بعد ما جاءك من العلم",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:61",
+     "sura": 3,
+     "aya": 61,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "unsere Söhne und eure Söhne, unsere Frauen und eure Frauen, uns selbst und euch selbst",
+     "ar": "أبناءنا وأبناءكم ونساءنا ونساءكم وأنفسنا وأنفسكم",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:62",
+   "ar": "إن هذا الذي أنبأتك به من أمر عيسى لهو النبأ الحق الذي لا شك فيه، وما من معبود يستحق العبادة إلا الله وحده، وإن الله لهو العزيز في ملكه، الحكيم في تدبيره وفعله.",
+   "sentences": [
+    "Wahrlich, dies, was Ich dir über 'Isa kundgetan habe, ist die wahre Erzählung, an der kein Zweifel ist, und es gibt keinen Anbetungswürdigen, der Anbetung verdient, „außer Allah“ [3:62, Übersetzung der Bedeutungen von Rowwad] – allein –, „und Allah - Er ist fürwahr der Allmächtige“ [3:62, Übersetzung der Bedeutungen von Rowwad] – in Seiner Herrschaft – „und Allweise“ [3:62, Übersetzung der Bedeutungen von Rowwad] in Seiner Lenkung und Seinem Handeln."
+   ],
+   "text": "Wahrlich, dies, was Ich dir über 'Isa kundgetan habe, ist die wahre Erzählung, an der kein Zweifel ist, und es gibt keinen Anbetungswürdigen, der Anbetung verdient, „außer Allah“ [3:62, Übersetzung der Bedeutungen von Rowwad] – allein –, „und Allah - Er ist fürwahr der Allmächtige“ [3:62, Übersetzung der Bedeutungen von Rowwad] – in Seiner Herrschaft – „und Allweise“ [3:62, Übersetzung der Bedeutungen von Rowwad] in Seiner Lenkung und Seinem Handeln.",
+   "backSentences": [
+    "Indeed, this which I have informed you about 'Isa is the true account about which there is no doubt, and there is no one worthy of worship who deserves worship \"except Allah\" - alone -, \"and Allah - He is indeed the All-Mighty\" - in His dominion - \"and All-Wise\" in His ordering and His acts."
+   ],
+   "backTranslation": "Indeed, this which I have informed you about 'Isa is the true account about which there is no doubt, and there is no one worthy of worship who deserves worship \"except Allah\" - alone -, \"and Allah - He is indeed the All-Mighty\" - in His dominion - \"and All-Wise\" in His ordering and His acts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.isa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "außer Allah",
+     "ar": "إلا الله",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "und Allah - Er ist fürwahr der Allmächtige",
+     "ar": "وإن الله لهو العزيز",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:62",
+     "sura": 3,
+     "aya": 62,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "und Allweise",
+     "ar": "الحكيم",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
