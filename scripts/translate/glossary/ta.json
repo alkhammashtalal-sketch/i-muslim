@@ -1293,7 +1293,10 @@
    "translit": "Qatādah",
    "render": "கதாதா",
    "back": "Qatadah (ibn Di'amah, the tabi'i)",
-   "note": "Qatādah ibn Diʿāmah as-Sadūsī, the tābiʿī of the tafsir: every bare «قتادة» of the names cards (55.meaning.2 with Mujāhid, 61.deep.1, 63.easy.2 and 70.meaning.2 in Ibn Kathir); not name.qatadah (Qatādah ibn Milḥān, a Companion), decision 199 (ب); the same rendering as before, one Arabic word"
+   "note": "Qatādah ibn Diʿāmah as-Sadūsī, the tābiʿī of the tafsir: every bare «قتادة» of the names cards (55.meaning.2 with Mujāhid, 61.deep.1, 63.easy.2 and 70.meaning.2 in Ibn Kathir); not name.qatadah (Qatādah ibn Milḥān, a Companion), decision 199 (ب); the same rendering as before, one Arabic word. ta: the draft's own entry name.qatadahibndiamah («قتادة بن دعامة», «கதாதா இப்னு திஆமா») was the same man; merged here as a form, and the four cards that wrote «கதாதா இப்னு திஆமா» for the bare «قتادة» now write «கதாதா» as the scholar does (Opus review, ta)",
+   "arForms": [
+    "قتادة بن دعامة"
+   ]
   },
   "name.rabiah": {
    "ar": "ربيعة بن عامر",
@@ -1973,13 +1976,6 @@
    "render": "வஹ்ப் இப்னு முனப்பிஹ்",
    "back": "Wahb ibn Munabbih",
    "note": "the tabi'i of Yemen (d. 114 AH), the narrator of the tafsir in at-Tabari"
-  },
-  "name.qatadahibndiamah": {
-   "ar": "قتادة بن دعامة",
-   "translit": "Qatādah ibn Diʿāmah",
-   "render": "கதாதா இப்னு திஆமா",
-   "back": "Qatadah ibn Di'amah",
-   "note": "the tabi'i, the mufassir of Basra (d. 117 AH); not Qatadah ibn Milhan the companion"
   },
   "name.ibnzayd": {
    "ar": "ابن زيد",
