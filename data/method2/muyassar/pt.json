@@ -20156,6 +20156,81 @@
    "reviewer": null
   },
   {
+   "id": "quran:9:127",
+   "ar": "وإذا ما أُنزلت سورة تغَامَزَ المنافقون بالعيون إنكارًا لنزولها وسخرية وغيظًا؛ لِمَا نزل فيها مِن ذِكْر عيوبهم وأفعالهم، ثم يقولون: هل يراكم من أحد إن قمتم من عند الرسول؟ فإن لم يرهم أحد قاموا وانصرفوا من عنده عليه الصلاة والسلام مخافة الفضيحة. صرف الله قلوبهم عن الإيمان؛ بسبب أنهم لا يفهمون ولا يتدبرون.",
+   "sentences": [
+    "E quando é descida uma sura, os hipócritas piscam-se os olhos, em negação da sua descida, em escárnio e em raiva;",
+    "pelo que desceu nela da menção dos seus defeitos e das suas ações, e depois dizem: alguém vos vê se vos levantardes de junto do Mensageiro?",
+    "E se ninguém os vir, levantam-se e retiram-se de junto dele – que a paz e as bênçãos estejam com ele – por medo do escândalo.",
+    "Allah desviou os seus corações da fé;",
+    "por causa de que não compreendem nem meditam."
+   ],
+   "text": "E quando é descida uma sura, os hipócritas piscam-se os olhos, em negação da sua descida, em escárnio e em raiva; pelo que desceu nela da menção dos seus defeitos e das suas ações, e depois dizem: alguém vos vê se vos levantardes de junto do Mensageiro? E se ninguém os vir, levantam-se e retiram-se de junto dele – que a paz e as bênçãos estejam com ele – por medo do escândalo. Allah desviou os seus corações da fé; por causa de que não compreendem nem meditam.",
+   "backSentences": [
+    "And when a surah is sent down, the hypocrites wink at one another with the eyes, in denial of its being sent down, in mockery and rage;",
+    "because of what came down in it of mention of their faults and deeds, and then they say: does anyone see you if you get up from the presence of the Messenger?",
+    "And if no one sees them, they get up and leave his presence - may peace and blessings be upon him - for fear of scandal.",
+    "Allah turned their hearts away from faith;",
+    "because they do not understand or reflect."
+   ],
+   "backTranslation": "And when a surah is sent down, the hypocrites wink at one another with the eyes, in denial of its being sent down, in mockery and rage; because of what came down in it of mention of their faults and deeds, and then they say: does anyone see you if you get up from the presence of the Messenger? And if no one sees them, they get up and leave his presence - may peace and blessings be upon him - for fear of scandal. Allah turned their hearts away from faith; because they do not understand or reflect.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "termExceptions": {
+    "m.salah": "«الصلاة» is part of the blessing formula «عليه الصلاة والسلام» after the Messenger, not the prayer"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:128",
+   "ar": "لقد جاءكم أيها المؤمنون رسول من قومكم، يشق عليه ما تلقون من المكروه والعنت، حريص على إيمانكم وصلاح شأنكم، وهو بالمؤمنين كثير الرأفة والرحمة.",
+   "sentences": [
+    "Veio-vos – ó crentes – um Mensageiro do vosso povo, a quem pesa o que encontrais de desagradável e de dificuldade, zeloso pela vossa fé e pela retidão do vosso estado, e é para com os crentes de muita compaixão e misericórdia."
+   ],
+   "text": "Veio-vos – ó crentes – um Mensageiro do vosso povo, a quem pesa o que encontrais de desagradável e de dificuldade, zeloso pela vossa fé e pela retidão do vosso estado, e é para com os crentes de muita compaixão e misericórdia.",
+   "backSentences": [
+    "There has come to you - O believers - a Messenger from your people, to whom what you meet of unpleasantness and hardship is grievous, keen for your faith and the soundness of your state, and he is toward the believers of great compassion and mercy."
+   ],
+   "backTranslation": "There has come to you - O believers - a Messenger from your people, to whom what you meet of unpleasantness and hardship is grievous, keen for your faith and the soundness of your state, and he is toward the believers of great compassion and mercy.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:129",
+   "ar": "فإن أعرض المشركون والمنافقون عن الإيمان بك -أيها الرسول- فقل لهم: حسبي الله، يكفيني جميع ما أهمَّني، لا معبود بحق إلا هو، عليه اعتمدت، وإليه فَوَّضْتُ جميع أموري؛ فإنه ناصري ومعيني، وهو رب العرش العظيم، الذي هو أعظم المخلوقات.",
+   "sentences": [
+    "E se os idólatras e os hipócritas se afastarem da fé em ti – ó Mensageiro – dize-lhes: Allah basta-me, basta-me em tudo o que me preocupa; não há adorado com razão senão Ele; nEle confio, e a Ele confiei todos os meus assuntos;",
+    "pois Ele é o meu Socorredor e Auxiliador, e é o Senhor do Trono magnífico, que é a maior das criaturas."
+   ],
+   "text": "E se os idólatras e os hipócritas se afastarem da fé em ti – ó Mensageiro – dize-lhes: Allah basta-me, basta-me em tudo o que me preocupa; não há adorado com razão senão Ele; nEle confio, e a Ele confiei todos os meus assuntos; pois Ele é o meu Socorredor e Auxiliador, e é o Senhor do Trono magnífico, que é a maior das criaturas.",
+   "backSentences": [
+    "And if the idolaters and hypocrites turn away from faith in you - O Messenger - say to them: Allah is sufficient for me, sufficient for me in everything that concerns me; there is no one rightly worshipped but Him; in Him I have put my reliance, and to Him I have entrusted all my affairs;",
+    "for He is my Supporter and Helper, and He is the Lord of the magnificent Throne, which is the greatest of creatures."
+   ],
+   "backTranslation": "And if the idolaters and hypocrites turn away from faith in you - O Messenger - say to them: Allah is sufficient for me, sufficient for me in everything that concerns me; there is no one rightly worshipped but Him; in Him I have put my reliance, and to Him I have entrusted all my affairs; for He is my Supporter and Helper, and He is the Lord of the magnificent Throne, which is the greatest of creatures.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:6",
    "ar": "إن في تعاقب الليل والنهار وما خلق الله في السموات والأرض من عجائب الخلق وما فيهما من إبداع ونظام، لأدلة وحججًا واضحة لقوم يخشون عقاب الله وسخطه وعذابه.",
    "sentences": [
