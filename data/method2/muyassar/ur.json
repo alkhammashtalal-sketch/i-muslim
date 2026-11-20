@@ -806,16 +806,16 @@
    "ar": "ومن أي مكان خَرَجْتَ -أيها النبي- مسافرًا، وأردت الصلاة، فوجِّه وجهك نحو المسجد الحرام. وإنَّ توجُّهك إليه لهو الحق الثابت من ربك. وما الله بغافل عما تعملونه، وسيجازيكم على ذلك.",
    "sentences": [
     "اور جس جگہ سے بھی آپ، اے نبی، سفر پر نکلیں اور نماز کا ارادہ کریں تو اپنا چہرہ مسجد حرام کی طرف کر لیں۔",
-    "اور بے شک آپ کا اس کی طرف رخ کرنا وہی ثابت حق ہے آپ کے رب کی طرف سے۔",
+    "اور بے شک آپ کا اس کی طرف رخ کرنا، [بےشک وہ تمہارے پروردگار کی طرف سے حق ہے] (سورہ بقرہ 2:149)، یعنی ثابت حق۔",
     "[اور تم لوگ جو کچھ کرتے ہو۔ خدا اس سے بے خبر نہیں] (سورہ بقرہ 2:149)، اور وہ عنقریب تمہیں اس کا بدلہ دے گا۔"
    ],
-   "text": "اور جس جگہ سے بھی آپ، اے نبی، سفر پر نکلیں اور نماز کا ارادہ کریں تو اپنا چہرہ مسجد حرام کی طرف کر لیں۔ اور بے شک آپ کا اس کی طرف رخ کرنا وہی ثابت حق ہے آپ کے رب کی طرف سے۔ [اور تم لوگ جو کچھ کرتے ہو۔ خدا اس سے بے خبر نہیں] (سورہ بقرہ 2:149)، اور وہ عنقریب تمہیں اس کا بدلہ دے گا۔",
+   "text": "اور جس جگہ سے بھی آپ، اے نبی، سفر پر نکلیں اور نماز کا ارادہ کریں تو اپنا چہرہ مسجد حرام کی طرف کر لیں۔ اور بے شک آپ کا اس کی طرف رخ کرنا، [بےشک وہ تمہارے پروردگار کی طرف سے حق ہے] (سورہ بقرہ 2:149)، یعنی ثابت حق۔ [اور تم لوگ جو کچھ کرتے ہو۔ خدا اس سے بے خبر نہیں] (سورہ بقرہ 2:149)، اور وہ عنقریب تمہیں اس کا بدلہ دے گا۔",
    "backSentences": [
     "And from whatever place you, O Prophet, set out travelling and wish to pray, turn your face toward the Sacred Mosque.",
-    "And indeed your turning toward it is the established truth from your Lord.",
+    "And indeed your turning toward it: “indeed it is the truth from your Lord” [2:149, Jalandhry's translation of the meanings, here in English], that is, the established truth.",
     "“And whatever you people do, God is not unaware of it” [2:149, Jalandhry's translation of the meanings, here in English], and He will soon recompense you for that."
    ],
-   "backTranslation": "And from whatever place you, O Prophet, set out travelling and wish to pray, turn your face toward the Sacred Mosque. And indeed your turning toward it is the established truth from your Lord. “And whatever you people do, God is not unaware of it” [2:149, Jalandhry's translation of the meanings, here in English], and He will soon recompense you for that.",
+   "backTranslation": "And from whatever place you, O Prophet, set out travelling and wish to pray, turn your face toward the Sacred Mosque. And indeed your turning toward it: “indeed it is the truth from your Lord” [2:149, Jalandhry's translation of the meanings, here in English], that is, the established truth. “And whatever you people do, God is not unaware of it” [2:149, Jalandhry's translation of the meanings, here in English], and He will soon recompense you for that.",
    "glossaryTerms": [
     "m.nabi",
     "m.rabb",
@@ -838,6 +838,17 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "اور تم لوگ جو کچھ کرتے ہو۔ خدا اس سے بے خبر نہیں",
      "ar": "وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:149",
+     "sura": 2,
+     "aya": 149,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "بےشک وہ تمہارے پروردگار کی طرف سے حق ہے",
+     "ar": "وَإِنَّهُ لَلْحَقُّ مِن رَّبِّكَ",
      "span": true
     }
    ]
@@ -1663,17 +1674,17 @@
    "id": "quran:3:30",
    "ar": "وفي يوم القيامة يوم الجزاء تجد كل نفس ما عملت من خير ينتظرها موفرًا لتُجزَى به، وما عملت من عمل سيِّئ تجده في انتظارها أيضًا، فتتمنى لو أن بينها وبين هذا العمل زمنًا بعيدًا. فاستعدوا لهذا اليوم، وخافوا بطش الإله الجبار. ومع شدَّة عقابه فإنه سبحانه رءوف بالعباد.",
    "sentences": [
-    "اور قیامت کے دن، جو جزا کا دن ہے، [ہر شخص اپنے اعمال کی نیکی کو موجود پالے گا] (سورہ آل عمران 3:30)، اپنے انتظار میں پوری کی پوری، تاکہ اسے اس کا بدلہ دیا جائے، اور جو برا عمل اس نے کیا اسے بھی اپنے انتظار میں پائے گا، تو وہ تمنا کرے گا کہ کاش اس کے اور اس عمل کے درمیان دور کا زمانہ ہوتا۔",
+    "اور قیامت کے دن، جو جزا کا دن ہے، [جس دن ہر شخص اپنے اعمال کی نیکی کو موجود پالے گا] (سورہ آل عمران 3:30)، اپنے انتظار میں پوری کی پوری، تاکہ اسے اس کا بدلہ دیا جائے، اور جو برا عمل اس نے کیا اسے بھی اپنے انتظار میں پائے گا، تو وہ تمنا کرے گا کہ کاش اس کے اور اس عمل کے درمیان دور کا زمانہ ہوتا۔",
     "پس اس دن کے لیے تیاری کرو، اور جبار معبود کی پکڑ سے ڈرو۔",
     "اور اس کی سخت سزا کے باوجود وہ پاک ذات بندوں پر نہایت شفقت کرنے والا ہے۔"
    ],
-   "text": "اور قیامت کے دن، جو جزا کا دن ہے، [ہر شخص اپنے اعمال کی نیکی کو موجود پالے گا] (سورہ آل عمران 3:30)، اپنے انتظار میں پوری کی پوری، تاکہ اسے اس کا بدلہ دیا جائے، اور جو برا عمل اس نے کیا اسے بھی اپنے انتظار میں پائے گا، تو وہ تمنا کرے گا کہ کاش اس کے اور اس عمل کے درمیان دور کا زمانہ ہوتا۔ پس اس دن کے لیے تیاری کرو، اور جبار معبود کی پکڑ سے ڈرو۔ اور اس کی سخت سزا کے باوجود وہ پاک ذات بندوں پر نہایت شفقت کرنے والا ہے۔",
+   "text": "اور قیامت کے دن، جو جزا کا دن ہے، [جس دن ہر شخص اپنے اعمال کی نیکی کو موجود پالے گا] (سورہ آل عمران 3:30)، اپنے انتظار میں پوری کی پوری، تاکہ اسے اس کا بدلہ دیا جائے، اور جو برا عمل اس نے کیا اسے بھی اپنے انتظار میں پائے گا، تو وہ تمنا کرے گا کہ کاش اس کے اور اس عمل کے درمیان دور کا زمانہ ہوتا۔ پس اس دن کے لیے تیاری کرو، اور جبار معبود کی پکڑ سے ڈرو۔ اور اس کی سخت سزا کے باوجود وہ پاک ذات بندوں پر نہایت شفقت کرنے والا ہے۔",
    "backSentences": [
-    "And on the Day of Resurrection, the day of recompense, “every person will find the good of his deeds present” [3:30, Jalandhry's translation of the meanings, here in English], waiting for him in full, so that he is recompensed for it, and the evil deed he did he will also find waiting for him, so he will wish that between him and this deed there were a distant time.",
+    "And on the Day of Resurrection, the day of recompense, “the day when every person will find the good of his deeds present” [3:30, Jalandhry's translation of the meanings, here in English], waiting for him in full, so that he is recompensed for it, and the evil deed he did he will also find waiting for him, so he will wish that between him and this deed there were a distant time.",
     "So prepare for this day, and fear the seizing of the Mighty God.",
     "And despite the severity of His punishment, He, glorified be He, is most compassionate to the servants."
    ],
-   "backTranslation": "And on the Day of Resurrection, the day of recompense, “every person will find the good of his deeds present” [3:30, Jalandhry's translation of the meanings, here in English], waiting for him in full, so that he is recompensed for it, and the evil deed he did he will also find waiting for him, so he will wish that between him and this deed there were a distant time. So prepare for this day, and fear the seizing of the Mighty God. And despite the severity of His punishment, He, glorified be He, is most compassionate to the servants.",
+   "backTranslation": "And on the Day of Resurrection, the day of recompense, “the day when every person will find the good of his deeds present” [3:30, Jalandhry's translation of the meanings, here in English], waiting for him in full, so that he is recompensed for it, and the evil deed he did he will also find waiting for him, so he will wish that between him and this deed there were a distant time. So prepare for this day, and fear the seizing of the Mighty God. And despite the severity of His punishment, He, glorified be He, is most compassionate to the servants.",
    "glossaryTerms": [
     "m.qiyamah"
    ],
@@ -1689,8 +1700,8 @@
      "aya": 30,
      "sourceKey": "ur_jalandhry",
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "ہر شخص اپنے اعمال کی نیکی کو موجود پالے گا",
-     "ar": "تَجِدُ كُلُّ نَفْسٍ مَّا عَمِلَتْ مِنْ خَيْرٍ مُّحْضَرًا",
+     "text": "جس دن ہر شخص اپنے اعمال کی نیکی کو موجود پالے گا",
+     "ar": "يَوْمَ تَجِدُ كُلُّ نَفْسٍ مَّا عَمِلَتْ مِنْ خَيْرٍ مُّحْضَرًا",
      "span": true
     }
    ]
@@ -1849,17 +1860,17 @@
    "id": "quran:3:59",
    "ar": "إنَّ خَلْقَ الله لعيسى من غير أب مثَلُه كمثل خلق الله لآدم من غير أب ولا أم، إذ خلقه من تراب الأرض، ثم قال له: \"كن بشرًا\" فكان. فدعوى إلهية عيسى لكونه خلق من غير أب دعوى باطلة؛ فآدم عليه السلام خلق من غير أب ولا أم، واتفق الجميع على أنه عَبْد من عباد الله.",
    "sentences": [
-    "بے شک اللہ کا عیسیٰ کو بغیر باپ کے پیدا کرنا اس کی مثال اللہ کے آدم کو بغیر باپ اور ماں کے پیدا کرنے جیسی ہے، جب اس نے اسے زمین کی مٹی سے پیدا کیا، پھر اس سے کہا: (كُن)، یعنی: بشر ہو جا، تو وہ ہو گیا۔",
+    "بے شک اللہ کا عیسیٰ کو بغیر باپ کے پیدا کرنا اس کی مثال اللہ کے آدم کو بغیر باپ اور ماں کے پیدا کرنے جیسی ہے، جب اللہ نے [مٹی سے ان کا قالب بنایا] (سورہ آل عمران 3:59) – زمین کی مٹی سے – [پھر فرمایا کہ] (كُن)، یعنی: بشر ہو جا، تو وہ ہو گیا۔",
     "پس عیسیٰ کی الوہیت کا دعویٰ اس بنا پر کہ وہ بغیر باپ کے پیدا ہوئے باطل دعویٰ ہے؛",
     "کیونکہ آدم علیہ السلام بغیر باپ اور ماں کے پیدا ہوئے، اور سب اس پر متفق ہیں کہ وہ اللہ کے بندوں میں سے ایک بندے ہیں۔"
    ],
-   "text": "بے شک اللہ کا عیسیٰ کو بغیر باپ کے پیدا کرنا اس کی مثال اللہ کے آدم کو بغیر باپ اور ماں کے پیدا کرنے جیسی ہے، جب اس نے اسے زمین کی مٹی سے پیدا کیا، پھر اس سے کہا: (كُن)، یعنی: بشر ہو جا، تو وہ ہو گیا۔ پس عیسیٰ کی الوہیت کا دعویٰ اس بنا پر کہ وہ بغیر باپ کے پیدا ہوئے باطل دعویٰ ہے؛ کیونکہ آدم علیہ السلام بغیر باپ اور ماں کے پیدا ہوئے، اور سب اس پر متفق ہیں کہ وہ اللہ کے بندوں میں سے ایک بندے ہیں۔",
+   "text": "بے شک اللہ کا عیسیٰ کو بغیر باپ کے پیدا کرنا اس کی مثال اللہ کے آدم کو بغیر باپ اور ماں کے پیدا کرنے جیسی ہے، جب اللہ نے [مٹی سے ان کا قالب بنایا] (سورہ آل عمران 3:59) – زمین کی مٹی سے – [پھر فرمایا کہ] (كُن)، یعنی: بشر ہو جا، تو وہ ہو گیا۔ پس عیسیٰ کی الوہیت کا دعویٰ اس بنا پر کہ وہ بغیر باپ کے پیدا ہوئے باطل دعویٰ ہے؛ کیونکہ آدم علیہ السلام بغیر باپ اور ماں کے پیدا ہوئے، اور سب اس پر متفق ہیں کہ وہ اللہ کے بندوں میں سے ایک بندے ہیں۔",
    "backSentences": [
-    "Indeed Allah's creation of Isa without a father is like Allah's creation of Adam without a father or mother, when He created him from the soil of the earth, then said to him: (Kun), that is: be a human being, and he was.",
+    "Indeed Allah's creation of Isa without a father is like Allah's creation of Adam without a father or mother, when Allah “made his form from clay” [3:59, Jalandhry's translation of the meanings, here in English] – from the soil of the earth – “then said”: (Kun), that is: be a human being, and he was.",
     "So the claim of the divinity of Isa because he was created without a father is a false claim;",
     "because Adam, peace be upon him, was created without a father or mother, and everyone agrees that he is a servant among Allah's servants."
    ],
-   "backTranslation": "Indeed Allah's creation of Isa without a father is like Allah's creation of Adam without a father or mother, when He created him from the soil of the earth, then said to him: (Kun), that is: be a human being, and he was. So the claim of the divinity of Isa because he was created without a father is a false claim; because Adam, peace be upon him, was created without a father or mother, and everyone agrees that he is a servant among Allah's servants.",
+   "backTranslation": "Indeed Allah's creation of Isa without a father is like Allah's creation of Adam without a father or mother, when Allah “made his form from clay” [3:59, Jalandhry's translation of the meanings, here in English] – from the soil of the earth – “then said”: (Kun), that is: be a human being, and he was. So the claim of the divinity of Isa because he was created without a father is a false claim; because Adam, peace be upon him, was created without a father or mother, and everyone agrees that he is a servant among Allah's servants.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
@@ -1874,7 +1885,31 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:59",
+     "sura": 3,
+     "aya": 59,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "مٹی سے ان کا قالب بنایا",
+     "ar": "خَلَقَهُ مِن تُرَابٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:59",
+     "sura": 3,
+     "aya": 59,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "پھر فرمایا کہ",
+     "ar": "ثُمَّ قَالَ لَهُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:3:60",
@@ -6192,15 +6227,15 @@
    "id": "quran:9:59",
    "ar": "ولو أن هؤلاء الذين يعيبونك في قسمة الصدقات رضوا بما قسم الله ورسوله لهم، وقالوا: حسبنا الله، سيؤتينا الله من فضله، ويعطينا رسوله مما آتاه الله، إنا نرغب أن يوسع الله علينا، فيغنينا عن الصدقة وعن صدقات الناس. لو فعلوا ذلك لكان خيرًا لهم وأجدى.",
    "sentences": [
-    "اور اگر یہ لوگ جو صدقات کی تقسیم میں آپ پر عیب لگاتے ہیں اس پر راضی ہو جاتے جو اللہ اور اس کے رسول نے ان کے لیے تقسیم کیا، [اور کہتے کہ ہمیں خدا کافی ہے اور خدا اپنے فضل سے اور اس کے پیغمبر] (سورہ توبہ 9:59)، اس میں سے جو اللہ نے اسے دیا ہے، [ہمیں (پھر) دیں گے] (سورہ توبہ 9:59)، ہم اس کی رغبت رکھتے ہیں کہ اللہ ہم پر وسعت کرے تو ہمیں صدقے سے اور لوگوں کے صدقات سے بے نیاز کر دے۔",
+    "اور اگر یہ لوگ جو صدقات کی تقسیم میں آپ پر عیب لگاتے ہیں [اس پر خوش رہتے جو خدا اور اس کے رسول نے ان کو دیا تھا] (سورہ توبہ 9:59)، یعنی ان کے لیے تقسیم کیا، [اور کہتے کہ ہمیں خدا کافی ہے اور خدا اپنے فضل سے اور اس کے پیغمبر] (سورہ توبہ 9:59)، اس میں سے جو اللہ نے اسے دیا ہے، [ہمیں (پھر) دیں گے] (سورہ توبہ 9:59)، ہم اس کی رغبت رکھتے ہیں کہ اللہ ہم پر وسعت کرے تو ہمیں صدقے سے اور لوگوں کے صدقات سے بے نیاز کر دے۔",
     "اگر وہ ایسا کرتے تو یہ ان کے لیے بہتر اور زیادہ مفید ہوتا۔"
    ],
-   "text": "اور اگر یہ لوگ جو صدقات کی تقسیم میں آپ پر عیب لگاتے ہیں اس پر راضی ہو جاتے جو اللہ اور اس کے رسول نے ان کے لیے تقسیم کیا، [اور کہتے کہ ہمیں خدا کافی ہے اور خدا اپنے فضل سے اور اس کے پیغمبر] (سورہ توبہ 9:59)، اس میں سے جو اللہ نے اسے دیا ہے، [ہمیں (پھر) دیں گے] (سورہ توبہ 9:59)، ہم اس کی رغبت رکھتے ہیں کہ اللہ ہم پر وسعت کرے تو ہمیں صدقے سے اور لوگوں کے صدقات سے بے نیاز کر دے۔ اگر وہ ایسا کرتے تو یہ ان کے لیے بہتر اور زیادہ مفید ہوتا۔",
+   "text": "اور اگر یہ لوگ جو صدقات کی تقسیم میں آپ پر عیب لگاتے ہیں [اس پر خوش رہتے جو خدا اور اس کے رسول نے ان کو دیا تھا] (سورہ توبہ 9:59)، یعنی ان کے لیے تقسیم کیا، [اور کہتے کہ ہمیں خدا کافی ہے اور خدا اپنے فضل سے اور اس کے پیغمبر] (سورہ توبہ 9:59)، اس میں سے جو اللہ نے اسے دیا ہے، [ہمیں (پھر) دیں گے] (سورہ توبہ 9:59)، ہم اس کی رغبت رکھتے ہیں کہ اللہ ہم پر وسعت کرے تو ہمیں صدقے سے اور لوگوں کے صدقات سے بے نیاز کر دے۔ اگر وہ ایسا کرتے تو یہ ان کے لیے بہتر اور زیادہ مفید ہوتا۔",
    "backSentences": [
-    "And if these who find fault with you in the distribution of charity had been satisfied with what Allah and His Messenger apportioned for them, “and said: God suffices us, and God out of His bounty, and His Messenger” [9:59, Jalandhry's translation of the meanings, here in English], out of what Allah has given him, “will give us (in time)” [9:59, Jalandhry's translation of the meanings, here in English]; we desire that Allah expand for us and make us independent of charity and of people's charity.",
+    "And if these who find fault with you in the distribution of charity “were pleased with what God and His Messenger had given them” [9:59, Jalandhry's translation of the meanings, here in English], that is, apportioned for them, “and said: God suffices us, and God out of His bounty, and His Messenger” [9:59, Jalandhry's translation of the meanings, here in English], out of what Allah has given him, “will give us (in time)” [9:59, Jalandhry's translation of the meanings, here in English]; we desire that Allah expand for us and make us independent of charity and of people's charity.",
     "Had they done that, it would have been better and more beneficial for them."
    ],
-   "backTranslation": "And if these who find fault with you in the distribution of charity had been satisfied with what Allah and His Messenger apportioned for them, “and said: God suffices us, and God out of His bounty, and His Messenger” [9:59, Jalandhry's translation of the meanings, here in English], out of what Allah has given him, “will give us (in time)” [9:59, Jalandhry's translation of the meanings, here in English]; we desire that Allah expand for us and make us independent of charity and of people's charity. Had they done that, it would have been better and more beneficial for them.",
+   "backTranslation": "And if these who find fault with you in the distribution of charity “were pleased with what God and His Messenger had given them” [9:59, Jalandhry's translation of the meanings, here in English], that is, apportioned for them, “and said: God suffices us, and God out of His bounty, and His Messenger” [9:59, Jalandhry's translation of the meanings, here in English], out of what Allah has given him, “will give us (in time)” [9:59, Jalandhry's translation of the meanings, here in English]; we desire that Allah expand for us and make us independent of charity and of people's charity. Had they done that, it would have been better and more beneficial for them.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -6230,6 +6265,17 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "ہمیں (پھر) دیں گے",
      "ar": "سَيُؤْتِينَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "9:59",
+     "sura": 9,
+     "aya": 59,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اس پر خوش رہتے جو خدا اور اس کے رسول نے ان کو دیا تھا",
+     "ar": "رَضُوا مَا آتَاهُمُ اللَّهُ وَرَسُولُهُ",
      "span": true
     }
    ]
@@ -7353,13 +7399,13 @@
    "id": "quran:12:13",
    "ar": "قال يعقوب: إني لَيؤلم نفسي مفارقته لي إذا ذهبتم به إلى المراعي، وأخشى أن يأكله الذئب، وأنتم عنه غافلون منشغلون.",
    "sentences": [
-    "یعقوب نے کہا: مجھے یہ بات تکلیف دیتی ہے کہ تم اسے چراگاہوں کی طرف لے جاؤ تو وہ مجھ سے جدا ہو، [اور مجھے یہ خوف بھی ہے کہ تم (کھیل میں) اس سے غافل ہوجاؤ اور اسے بھیڑیا کھا جائے] (سورہ یوسف 12:13)، یعنی مشغول ہو کر۔"
+    "یعقوب نے کہا: مجھے یہ بات تکلیف دیتی ہے کہ تم اسے چراگاہوں کی طرف لے جاؤ تو وہ مجھ سے جدا ہو، [اور مجھے یہ خوف بھی ہے کہ تم] مشغول ہو کر [اس سے غافل ہوجاؤ اور اسے بھیڑیا کھا جائے] (سورہ یوسف 12:13)۔"
    ],
-   "text": "یعقوب نے کہا: مجھے یہ بات تکلیف دیتی ہے کہ تم اسے چراگاہوں کی طرف لے جاؤ تو وہ مجھ سے جدا ہو، [اور مجھے یہ خوف بھی ہے کہ تم (کھیل میں) اس سے غافل ہوجاؤ اور اسے بھیڑیا کھا جائے] (سورہ یوسف 12:13)، یعنی مشغول ہو کر۔",
+   "text": "یعقوب نے کہا: مجھے یہ بات تکلیف دیتی ہے کہ تم اسے چراگاہوں کی طرف لے جاؤ تو وہ مجھ سے جدا ہو، [اور مجھے یہ خوف بھی ہے کہ تم] مشغول ہو کر [اس سے غافل ہوجاؤ اور اسے بھیڑیا کھا جائے] (سورہ یوسف 12:13)۔",
    "backSentences": [
-    "Yaqub said: it pains me that he be separated from me when you take him to the pastures, “and I also fear that you become heedless of him (in play) and the wolf eats him” [12:13, Jalandhry's translation of the meanings, here in English], that is, being occupied."
+    "Yaqub said: it pains me that he be separated from me when you take him to the pastures, “and I also fear that you”, being occupied, “become heedless of him and the wolf eats him” [12:13, Jalandhry's translation of the meanings, here in English]."
    ],
-   "backTranslation": "Yaqub said: it pains me that he be separated from me when you take him to the pastures, “and I also fear that you become heedless of him (in play) and the wolf eats him” [12:13, Jalandhry's translation of the meanings, here in English], that is, being occupied.",
+   "backTranslation": "Yaqub said: it pains me that he be separated from me when you take him to the pastures, “and I also fear that you”, being occupied, “become heedless of him and the wolf eats him” [12:13, Jalandhry's translation of the meanings, here in English].",
    "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -7373,8 +7419,19 @@
      "aya": 13,
      "sourceKey": "ur_jalandhry",
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "اور مجھے یہ خوف بھی ہے کہ تم (کھیل میں) اس سے غافل ہوجاؤ اور اسے بھیڑیا کھا جائے",
-     "ar": "وَأَخَافُ أَن يَأْكُلَهُ الذِّئْبُ وَأَنتُمْ عَنْهُ غَافِلُونَ",
+     "text": "اور مجھے یہ خوف بھی ہے کہ تم",
+     "ar": "وَأَخَافُ أَن",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "12:13",
+     "sura": 12,
+     "aya": 13,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اس سے غافل ہوجاؤ اور اسے بھیڑیا کھا جائے",
+     "ar": "يَأْكُلَهُ الذِّئْبُ وَأَنتُمْ عَنْهُ غَافِلُونَ",
      "span": true
     }
    ]
@@ -12684,13 +12741,13 @@
    "id": "quran:22:14",
    "ar": "إن الله يدخل الذين آمنوا بالله ورسوله، وثبتوا على ذلك، وعملوا الصالحات، جنات تجري من تحت أشجارها الأنهار، إن الله يفعل ما يريد من ثواب أهل طاعته تفضلا وعقاب أهل معصيته عدلا.",
    "sentences": [
-    "بے شک اللہ ان لوگوں کو جو اللہ اور اس کے رسول پر ایمان لائے اور اس پر ثابت رہے اور نیک عمل کیے ایسی جنتوں میں داخل کرے گا [جن کے نیچے نہریں چل رہیں ہیں] (سورہ حج 22:14)، یعنی ان کے درختوں کے نیچے؛ [کچھ شک نہیں کہ خدا جو چاہتا ہے کرتا ہے] (سورہ حج 22:14)، یعنی اپنی اطاعت والوں کو فضل سے ثواب دینا اور اپنی نافرمانی والوں کو انصاف سے عذاب دینا۔"
+    "[جو لوگ ایمان لائے] – اللہ اور اس کے رسول پر، اور اس پر ثابت رہے – [اور عمل نیک کرتے رہے خدا ان کو بہشتوں میں داخل کرے گا جن کے نیچے] – یعنی ان کے درختوں کے نیچے – [نہریں چل رہیں ہیں۔ کچھ شک نہیں کہ خدا جو چاہتا ہے کرتا ہے] (سورہ حج 22:14)، یعنی اپنی اطاعت والوں کو فضل سے ثواب دینا اور اپنی نافرمانی والوں کو انصاف سے عذاب دینا۔"
    ],
-   "text": "بے شک اللہ ان لوگوں کو جو اللہ اور اس کے رسول پر ایمان لائے اور اس پر ثابت رہے اور نیک عمل کیے ایسی جنتوں میں داخل کرے گا [جن کے نیچے نہریں چل رہیں ہیں] (سورہ حج 22:14)، یعنی ان کے درختوں کے نیچے؛ [کچھ شک نہیں کہ خدا جو چاہتا ہے کرتا ہے] (سورہ حج 22:14)، یعنی اپنی اطاعت والوں کو فضل سے ثواب دینا اور اپنی نافرمانی والوں کو انصاف سے عذاب دینا۔",
+   "text": "[جو لوگ ایمان لائے] – اللہ اور اس کے رسول پر، اور اس پر ثابت رہے – [اور عمل نیک کرتے رہے خدا ان کو بہشتوں میں داخل کرے گا جن کے نیچے] – یعنی ان کے درختوں کے نیچے – [نہریں چل رہیں ہیں۔ کچھ شک نہیں کہ خدا جو چاہتا ہے کرتا ہے] (سورہ حج 22:14)، یعنی اپنی اطاعت والوں کو فضل سے ثواب دینا اور اپنی نافرمانی والوں کو انصاف سے عذاب دینا۔",
    "backSentences": [
-    "Allah will admit those who believed in Allah and His Messenger, remained firm on that and did righteous deeds, into gardens “beneath which rivers are flowing” [22:14, Jalandhry's translation of the meanings, here in English], that is, beneath their trees; “there is no doubt that God does what He wills” [22:14, Jalandhry's translation of the meanings, here in English], that is, rewarding the people of His obedience by grace and punishing the people of His disobedience with justice."
+    "“Those who believed” – in Allah and His Messenger, and remained firm on that – “and kept doing good deeds, God will admit them into gardens beneath which” – that is, beneath their trees – “rivers are flowing; there is no doubt that God does what He wills” [22:14, Jalandhry's translation of the meanings, here in English], that is, rewarding the people of His obedience by grace and punishing the people of His disobedience with justice."
    ],
-   "backTranslation": "Allah will admit those who believed in Allah and His Messenger, remained firm on that and did righteous deeds, into gardens “beneath which rivers are flowing” [22:14, Jalandhry's translation of the meanings, here in English], that is, beneath their trees; “there is no doubt that God does what He wills” [22:14, Jalandhry's translation of the meanings, here in English], that is, rewarding the people of His obedience by grace and punishing the people of His disobedience with justice.",
+   "backTranslation": "“Those who believed” – in Allah and His Messenger, and remained firm on that – “and kept doing good deeds, God will admit them into gardens beneath which” – that is, beneath their trees – “rivers are flowing; there is no doubt that God does what He wills” [22:14, Jalandhry's translation of the meanings, here in English], that is, rewarding the people of His obedience by grace and punishing the people of His disobedience with justice.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
@@ -12707,8 +12764,8 @@
      "aya": 14,
      "sourceKey": "ur_jalandhry",
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "جن کے نیچے نہریں چل رہیں ہیں",
-     "ar": "تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ",
+     "text": "جو لوگ ایمان لائے",
+     "ar": "الَّذِينَ آمَنُوا",
      "span": true
     },
     {
@@ -12718,8 +12775,19 @@
      "aya": 14,
      "sourceKey": "ur_jalandhry",
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "کچھ شک نہیں کہ خدا جو چاہتا ہے کرتا ہے",
-     "ar": "إِنَّ اللَّهَ يَفْعَلُ مَا يُرِيدُ",
+     "text": "اور عمل نیک کرتے رہے خدا ان کو بہشتوں میں داخل کرے گا جن کے نیچے",
+     "ar": "وَعَمِلُوا الصَّالِحَاتِ جَنَّاتٍ تَجْرِي مِن تَحْتِهَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "22:14",
+     "sura": 22,
+     "aya": 14,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "نہریں چل رہیں ہیں۔ کچھ شک نہیں کہ خدا جو چاہتا ہے کرتا ہے",
+     "ar": "الْأَنْهَارُ ۚ إِنَّ اللَّهَ يَفْعَلُ مَا يُرِيدُ",
      "span": true
     }
    ]
@@ -29250,15 +29318,15 @@
    "sentences": [
     "اور نوح علیہ السلام نے اپنی قوم سے مایوس ہونے کے بعد کہا: اے میرے رب، تیرا انکار کرنے والے کافروں میں سے کسی کو زمین پر چلتا پھرتا زندہ نہ چھوڑ۔",
     "اگر تو نے انہیں ہلاک کیے بغیر چھوڑ دیا تو یہ تیرے ان بندوں کو جو تجھ پر ایمان لا چکے ہیں حق کے راستے سے گمراہ کر دیں گے، اور ان کی پشتوں اور رحموں سے وہی پیدا ہو گا جو حق سے پھرا ہوا ہو، تیرا سخت منکر اور تیرا نافرمان ہو۔",
-    "[اے میرے پروردگار مجھ کو اور میرے ماں باپ کو اور جو ایمان لا کر میرے گھر میں آئے اس کو اور تمام ایمان والے مردوں اور ایمان والی عورتوں کو معاف فرما] (سورہ نوح 71:28)، یعنی تجھ پر ایمان لانے والوں کو، اور کافروں کو دنیا اور آخرت میں ہلاکت اور خسارے کے سوا کسی چیز میں نہ بڑھا۔"
+    "[اے میرے پروردگار مجھ کو اور میرے ماں باپ کو اور جو ایمان لا کر میرے گھر میں آئے اس کو اور تمام ایمان والے مردوں اور ایمان والی عورتوں کو معاف فرما] (سورہ نوح 71:28)، یعنی تجھ پر ایمان لانے والوں کو، [اور ظالم لوگوں کے لئے اور زیادہ تباہی بڑھا] (سورہ نوح 71:28)، یعنی ظالموں سے مراد کافر ہیں، اور تباہی سے مراد دنیا اور آخرت میں ہلاکت اور خسارہ۔"
    ],
-   "text": "اور نوح علیہ السلام نے اپنی قوم سے مایوس ہونے کے بعد کہا: اے میرے رب، تیرا انکار کرنے والے کافروں میں سے کسی کو زمین پر چلتا پھرتا زندہ نہ چھوڑ۔ اگر تو نے انہیں ہلاک کیے بغیر چھوڑ دیا تو یہ تیرے ان بندوں کو جو تجھ پر ایمان لا چکے ہیں حق کے راستے سے گمراہ کر دیں گے، اور ان کی پشتوں اور رحموں سے وہی پیدا ہو گا جو حق سے پھرا ہوا ہو، تیرا سخت منکر اور تیرا نافرمان ہو۔ [اے میرے پروردگار مجھ کو اور میرے ماں باپ کو اور جو ایمان لا کر میرے گھر میں آئے اس کو اور تمام ایمان والے مردوں اور ایمان والی عورتوں کو معاف فرما] (سورہ نوح 71:28)، یعنی تجھ پر ایمان لانے والوں کو، اور کافروں کو دنیا اور آخرت میں ہلاکت اور خسارے کے سوا کسی چیز میں نہ بڑھا۔",
+   "text": "اور نوح علیہ السلام نے اپنی قوم سے مایوس ہونے کے بعد کہا: اے میرے رب، تیرا انکار کرنے والے کافروں میں سے کسی کو زمین پر چلتا پھرتا زندہ نہ چھوڑ۔ اگر تو نے انہیں ہلاک کیے بغیر چھوڑ دیا تو یہ تیرے ان بندوں کو جو تجھ پر ایمان لا چکے ہیں حق کے راستے سے گمراہ کر دیں گے، اور ان کی پشتوں اور رحموں سے وہی پیدا ہو گا جو حق سے پھرا ہوا ہو، تیرا سخت منکر اور تیرا نافرمان ہو۔ [اے میرے پروردگار مجھ کو اور میرے ماں باپ کو اور جو ایمان لا کر میرے گھر میں آئے اس کو اور تمام ایمان والے مردوں اور ایمان والی عورتوں کو معاف فرما] (سورہ نوح 71:28)، یعنی تجھ پر ایمان لانے والوں کو، [اور ظالم لوگوں کے لئے اور زیادہ تباہی بڑھا] (سورہ نوح 71:28)، یعنی ظالموں سے مراد کافر ہیں، اور تباہی سے مراد دنیا اور آخرت میں ہلاکت اور خسارہ۔",
    "backSentences": [
     "And Nuh, peace be upon him, said after despairing of his people: O my Lord, do not leave any of the disbelievers who deny You alive, walking about on the earth.",
     "If You leave them without destroying them, they will lead astray from the path of truth those servants of Yours who have believed in You, and from their loins and wombs will be born only one turned from the truth, who severely denies You and disobeys You.",
-    "“O my Lord, forgive me and my parents, and whoever enters my house as a believer, and all the believing men and believing women” [71:28, Jalandhry's translation of the meanings, here in English], that is, those who believe in You, and do not increase the disbelievers in anything but destruction and loss in this world and the Hereafter."
+    "“O my Lord, forgive me and my parents, and whoever enters my house as a believer, and all the believing men and believing women” [71:28, Jalandhry's translation of the meanings, here in English], that is, those who believe in You, “and for the wrongdoing people increase only destruction” [71:28, Jalandhry's translation of the meanings, here in English], that is, the wrongdoers are the disbelievers, and the destruction is ruin and loss in this world and the Hereafter."
    ],
-   "backTranslation": "And Nuh, peace be upon him, said after despairing of his people: O my Lord, do not leave any of the disbelievers who deny You alive, walking about on the earth. If You leave them without destroying them, they will lead astray from the path of truth those servants of Yours who have believed in You, and from their loins and wombs will be born only one turned from the truth, who severely denies You and disobeys You. “O my Lord, forgive me and my parents, and whoever enters my house as a believer, and all the believing men and believing women” [71:28, Jalandhry's translation of the meanings, here in English], that is, those who believe in You, and do not increase the disbelievers in anything but destruction and loss in this world and the Hereafter.",
+   "backTranslation": "And Nuh, peace be upon him, said after despairing of his people: O my Lord, do not leave any of the disbelievers who deny You alive, walking about on the earth. If You leave them without destroying them, they will lead astray from the path of truth those servants of Yours who have believed in You, and from their loins and wombs will be born only one turned from the truth, who severely denies You and disobeys You. “O my Lord, forgive me and my parents, and whoever enters my house as a believer, and all the believing men and believing women” [71:28, Jalandhry's translation of the meanings, here in English], that is, those who believe in You, “and for the wrongdoing people increase only destruction” [71:28, Jalandhry's translation of the meanings, here in English], that is, the wrongdoers are the disbelievers, and the destruction is ruin and loss in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.as",
@@ -29282,6 +29350,17 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "اے میرے پروردگار مجھ کو اور میرے ماں باپ کو اور جو ایمان لا کر میرے گھر میں آئے اس کو اور تمام ایمان والے مردوں اور ایمان والی عورتوں کو معاف فرما",
      "ar": "رَّبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "71:28",
+     "sura": 71,
+     "aya": 28,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور ظالم لوگوں کے لئے اور زیادہ تباہی بڑھا",
+     "ar": "وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا",
      "span": true
     }
    ]
