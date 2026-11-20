@@ -644,3 +644,12 @@ div.yd-kc {
     0 0 0 2px #f1e6cc,
     0 0 0 3.5px var(--gold);
 }
+/* the small star inside the inset frame, clear of its line */
+[dir='rtl'] .v2-home .yd-kc .yd-corner {
+  top: 13px;
+  left: 16px;
+}
+[dir='ltr'] .v2-home .yd-kc .yd-corner {
+  top: 13px;
+  right: 16px;
+}

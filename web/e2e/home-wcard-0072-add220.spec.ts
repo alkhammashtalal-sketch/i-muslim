@@ -99,6 +99,13 @@ const gates: Gate[] = []
 async function measure(page: Page, box: Locator, where: string, lang: string, scale: string) {
   await box.scrollIntoViewIfNeeded()
   await page.clock.runFor(400)
+  // the box settled (its texts loaded, its fonts drawn): the same size twice
+  for (let i = 0, last = ''; i < 20; i++) {
+    await page.waitForTimeout(250)
+    const b = JSON.stringify(await box.boundingBox())
+    if (b === last) break
+    last = b
+  }
   const found = await box.evaluate((root) => {
     root.setAttribute('data-measure', '')
     const r0 = root.getBoundingClientRect()
@@ -202,9 +209,16 @@ for (const lang of LANGS)
         for (const x of g.small) bad.push(`${g.where} small: ${x}`)
         for (const x of g.contrast) if (x.cr < x.need) bad.push(`${g.where} contrast ${x.cr} < ${x.need}: ${x.t}`)
       }
+      // the name card always (on-device rotation); the others when their texts are in the language (a language the
+      // sources have nothing in shows no card, add-on 0072-add177 §2), so in the 32 they are measured where shown
+      await expect(page.locator('.yd-frame[data-card="name"] > [data-yd-head]')).toBeVisible({ timeout: 15000 })
+      await page.waitForTimeout(2500)
+      const shown: string[] = []
       for (const id of CARDS) {
         const frame = page.locator(`.yd-frame[data-card="${id}"]`)
         const head = frame.locator('> [data-yd-head]')
+        if (!(await head.count()) && !['ar', 'en', 'ur'].includes(lang)) continue
+        shown.push(id)
         await expect(head, `${id}: its folded card`).toBeVisible({ timeout: 15000 })
         await expect(head).toHaveAttribute('aria-expanded', 'false')
         await expect(head).toHaveClass(/\bwc\b/)
@@ -216,6 +230,17 @@ for (const lang of LANGS)
         await page.clock.runFor(600)
         check(await measure(page, frame, `${id} open`, lang, scale))
         await shoot(frame, `${id}-open-${tag}`)
+        // the qudsi share image (add223, add225): 1080 × 1350, signed with the app's name alone
+        if (id === 'qudsi' && scale === '100%') {
+          await frame.getByTestId('qudsi-share').click()
+          const img = page.getByTestId('qudsi-share-image')
+          await expect(img).toBeVisible({ timeout: 15000 })
+          const got = await img.evaluate((i: HTMLImageElement) => ({ w: i.naturalWidth, h: i.naturalHeight, src: i.src }))
+          expect([got.w, got.h]).toEqual([1080, 1350])
+          if (SHOTS) fs.writeFileSync(path.join(SHOTS, `qudsi-share-${lang}.png`), Buffer.from(got.src.split(',')[1], 'base64'))
+          await page.keyboard.press('Escape')
+          await expect(img).toHaveCount(0)
+        }
         await head.click()
         await expect(head).toHaveAttribute('aria-expanded', 'false')
       }
@@ -255,6 +280,7 @@ for (const lang of LANGS)
         return { t: a.textContent!.trim(), rows: rows.size, w: r.width, lh, past: r.left < 0 || r.right > innerWidth }
       }))
       for (const l of lines) if (l.rows > 1 || l.past) bad.push(`bar: «${l.t}» ${l.rows} lines${l.past ? ', past the screen' : ''}`)
+      test.info().annotations.push({ type: 'cards shown', description: shown.join(',') })
       test.info().annotations.push({ type: 'gates', description: JSON.stringify(gates.filter((g) => g.lang === lang && g.scale === scale).map((g) => ({ where: g.where, minContrast: Math.min(...g.contrast.map((c) => c.cr / c.need)), clipped: g.clipped.length, small: g.small.length }))) })
       if (SHOTS) fs.writeFileSync(path.join(SHOTS, 'gates.json'), JSON.stringify(gates, null, 1))
       const uniq = [...new Set(bad)]

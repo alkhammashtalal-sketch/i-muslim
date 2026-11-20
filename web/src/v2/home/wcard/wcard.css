@@ -1,8 +1,9 @@
 /* «يومك»'s cards from the widget's pieces (add-on 0072-add220 §3; relay/w1/home-design/tools/build.py). Sizes in rem
  * so the reader's text size grows them (16 px = 1rem at the default size); the boxes grow with their text, nothing is
- * clipped. Every ink measured on its ground (tools/audit2.py; the report): the heads #77581c on the paper 5.6:1, the
- * muted #5f5242 6.3:1, the text #2b2113 13:1, the badge #2f6b4a on #dcefe3 5.6:1, the sky's line #e2c27c on the lapis
- * 7.4:1, its title #f3ead6 11:1. The paper and the sky keep their colours at night and in a dark theme (the cards keep
+ * clipped. Every ink measured on its own ground as tools/audit2.py does (e2e/home-wcard-0072-add220.spec.ts: the text
+ * made transparent, the worst tenth of the ground under its ink): at least 4.88:1 for every small text of the cards in
+ * ar, en and ur at 100 % and 200 % (the heads #77581c, the badge #2f6b4a on #dcefe3, the sky's gold lines on their
+ * veil). The paper and the sky keep their colours at night and in a dark theme (the cards keep
  * their paper, add-on 0072-add223 §2). Nothing moves but three stars' twinkle and the arrow's turn, none with reduced
  * motion. */
 .wc {
@@ -653,7 +654,8 @@ button.wc {
   text-align: end;
 }
 .wc-prayer-name {
-  font-size: 2.625rem;
+  /* the display sizes grow with the reader's text up to 150 % (as the app's other display numbers) */
+  font-size: min(2.625rem, 63px);
   font-weight: 700;
   line-height: 1.2;
   color: #f3ead6;
@@ -664,7 +666,7 @@ button.wc {
   color: #dfe6f5;
 }
 .wc-prayer-count {
-  font-size: 2.75rem;
+  font-size: min(2.75rem, 66px);
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: 0.5px;
