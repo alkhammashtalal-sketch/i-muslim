@@ -41,7 +41,7 @@ export function windowEdits(run, seq) {
 }
 /** Review 31 (decision 101): the Muyassar's interjection between two dashes («لن نؤمن لك -يا موسى- حتى نرى الله جهرة», 7:155
  *  against 2:55) does not cut a run: the text is read a second time without it. */
-const withoutInterjections = (ar) => String(ar ?? '').replace(/-\s*[^-\n]{1,40}?\s*-/g, ' ')
+export const withoutInterjections = (ar) => String(ar ?? '').replace(/-\s*[^-\n]{1,40}?\s*-/g, ' ')
 
 /** The Quran's 6-word keys: Map key → Set of "s:a" where the key starts (a key runs on across the ayat of a sura). rows: [{ sura, aya, text }]. */
 export function quranRunIndex(rows, n = MIN_QURAN_RUN) {
@@ -94,7 +94,7 @@ export const EDGE_PARTICLE = /^(?:ثم|[وف](?:لا|ما|لم|لن|إن|ان|أ
  *  «شيء» in 15:86, «أولئك» in 57:19) leaves that word out on its own side only (`lo` before the span, `hi` after it), and the rest of the run
  *  must then begin the span (or end it) where the edge stands beside it in the ayah (review 33: an edge of one side, or the same word met
  *  elsewhere, hid a translated word of another ayah's run). An edge particle may go at the other end, as before. */
-function quotedRun(words, q, n) {
+export function quotedRun(words, q, n) {
   const sw = q.words
   const text = sw.join(' ')
   if (keptIn({ words }, text)) return true
@@ -248,9 +248,9 @@ export function rowsOf(lang, muy, root = P('.')) {
       if (!f.endsWith('.json')) continue
       const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))
       pub.set(d.id, d.text)
-      if (muy.get(d.id)) out.push({ id: d.id, ar: muy.get(d.id), text: d.text ?? '', partialQuotes: dr.get(d.id)?.partialQuotes, humanQuotes: dr.get(d.id)?.humanQuotes, where: 'published' })
+      if (muy.get(d.id)) out.push({ id: d.id, ar: muy.get(d.id), text: d.text ?? '', partialQuotes: dr.get(d.id)?.partialQuotes, humanQuotes: dr.get(d.id)?.humanQuotes, hadithQuotes: dr.get(d.id)?.hadithQuotes, hadithExceptions: dr.get(d.id)?.hadithExceptions, where: 'published' })
     }
-  for (const r of drafts) if (pub.get(r.id) !== r.text) out.push({ id: r.id, ar: r.ar, text: r.text ?? '', partialQuotes: r.partialQuotes, humanQuotes: r.humanQuotes, where: pub.has(r.id) ? 'draft (differs from the published file)' : 'draft (not published)' })
+  for (const r of drafts) if (pub.get(r.id) !== r.text) out.push({ id: r.id, ar: r.ar, text: r.text ?? '', partialQuotes: r.partialQuotes, humanQuotes: r.humanQuotes, hadithQuotes: r.hadithQuotes, hadithExceptions: r.hadithExceptions, where: pub.has(r.id) ? 'draft (differs from the published file)' : 'draft (not published)' })
   return out
 }
 
