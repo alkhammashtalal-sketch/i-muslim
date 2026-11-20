@@ -1228,13 +1228,11 @@
    "back": "Hafsah"
   },
   "name.qatadah": {
-   "ar": "قتادة",
-   "arForms": [
-    "قتادة بن ملحان"
-   ],
-   "translit": "Qatādah",
+   "ar": "قتادة بن ملحان",
+   "translit": "Qatādah ibn Milḥān",
    "render": "Қатода",
-   "back": "Qatadah"
+   "back": "Qatadah",
+   "note": "Qatādah ibn Milḥān, a Companion: the grade and takhrij lines of HadeethEnc 10108 («حديث قتادة صحيح»، «حديث قتادة بن ملحان رواه …»; the grammar's key «qatadah» reads both). Keyed by his full name alone: the bare «قتادة» of the names cards' tafsir is the tābiʿī Qatādah ibn Diʿāmah (name.qatadahibndiamah), so «قتادة بن ملحان» is not a form of the bare word (decision 199 (ب)). One Arabic name, one rendering with him"
   },
   "name.rabiah": {
    "ar": "ربيعة بن عامر",
@@ -1831,6 +1829,163 @@
    "back": "Ibn Abi Shaybah",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "Икрима",
+   "back": "Ikrimah"
+  },
+  "name.alibnabitalha": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "Али ибн Абу Талҳа",
+   "back": "Ali ibn Abi Talhah"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "Иброҳим",
+   "back": "Ibrahim"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Одам",
+   "back": "Adam"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Яъқуб",
+   "back": "Yaqub"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "Исмоил",
+   "back": "Ismail"
+  },
+  "name.wahbibnmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Ваҳб ибн Мунаббиҳ",
+   "back": "Wahb ibn Munabbih"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Мужоҳид",
+   "back": "Mujahid"
+  },
+  "name.qatadahibndiamah": {
+   "ar": "قتادة بن دعامة",
+   "translit": "Qatādah ibn Diʿāmah",
+   "render": "Қатода",
+   "back": "Qatada (the tabi'i, ibn Di'amah)",
+   "arForms": [
+    "قتادة"
+   ],
+   "note": "Qatādah ibn Diʿāmah as-Sadūsī, the tābiʿī of the tafsir; the bare «قتادة» of the names cards is he (decision 199 (ب)), so it is his form, not name.qatadah's (Qatādah ibn Milḥān, a Companion); the same rendering"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "ad-Ḍaḥḥāk",
+   "render": "Даҳҳок",
+   "back": "ad-Dahhak"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ибн Зайд",
+   "back": "Ibn Zayd"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "Ато",
+   "back": "Ata"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "Атийя",
+   "back": "Atiyyah"
+  },
+  "name.matar": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Матар ал-Варроқ",
+   "back": "Matar al-Warraq"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Саъид ибн Жубайр",
+   "back": "Said ibn Jubayr"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "ас-Суддий",
+   "back": "as-Suddi"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "Ибн Касир",
+   "back": "Ibn Kathir"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Закариё",
+   "back": "Zakariyya"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ибн Усаймин",
+   "back": "Ibn Uthaymin"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "Аъмаш",
+   "back": "al-A'mash"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Шақиқ",
+   "back": "Shaqiq"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "Абу Воил",
+   "back": "Abu Wa'il"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "ас-Саъдий",
+   "back": "as-Sa'di"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "aṭ-Ṭabarānī",
+   "render": "ат-Табароний",
+   "back": "at-Tabarani"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "Шайхулислом",
+   "back": "Shaykh al-Islam"
   }
  },
  "templates": {

@@ -1471,14 +1471,20 @@
    "how": "transliteration"
   },
   "name.qatadah": {
-   "ar": "قتادة",
-   "arForms": [
-    "قتادة بن ملحان"
-   ],
-   "translit": "Qatādah",
+   "ar": "قتادة بن ملحان",
+   "translit": "Qatādah ibn Milḥān",
    "render": "Qatadah",
    "back": "Qatadah",
-   "how": "transliteration"
+   "how": "transliteration",
+   "note": "Qatādah ibn Milḥān, a Companion: the grade and takhrij lines of HadeethEnc 10108 («حديث قتادة صحيح»، «حديث قتادة بن ملحان رواه …»; the grammar's key «qatadah» reads both). Keyed by his full name alone: the bare «قتادة» of the names cards' tafsir is the tābiʿī Qatādah ibn Diʿāmah (name.qatadahtabii), so «قتادة بن ملحان» is not a form of the bare word (decision 199 (ب)). One Arabic name, one rendering with him"
+  },
+  "name.qatadahtabii": {
+   "ar": "قتادة",
+   "translit": "Qatādah",
+   "render": "Qatadah",
+   "back": "Qatadah (ibn Di'amah, the tabi'i)",
+   "how": "transliteration",
+   "note": "Qatādah ibn Diʿāmah as-Sadūsī, the tābiʿī of the tafsir: every bare «قتادة» of the names cards (55.meaning.2 with Mujāhid, 61.deep.1, 63.easy.2 and 70.meaning.2 in Ibn Kathir); not name.qatadah (Qatādah ibn Milḥān, a Companion), decision 199 (ب); the same rendering as before, one Arabic word"
   },
   "name.rabiah": {
    "ar": "ربيعة بن عامر",

@@ -7416,8 +7416,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "Your word is Al-Haqq: what You said is true, right and just, «Falsehood cannot approach it from before it or from behind it»",
+          "tr": "«Your speech is the Truth»: what You said is true, right and just, «Falsehood cannot approach it from before it or from behind it»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "Your speech is the Truth",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "Falsehood cannot approach it from before it or from behind it",
@@ -7430,8 +7436,21 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "Your word is Al-Haqq: what You said is true, right and just, «Falsehood cannot approach it from before it or from behind it»"
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "back": "«Your speech is the Truth»: what You said is true, right and just, «Falsehood cannot approach it from before it or from behind it»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («Your speech is the Truth»), our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is HadeethEnc's own span of 8285 in the language, letter for letter in data/raw/hadeethenc/en/8285.json, and says only «وقولك الحق»; the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates «قولك» or «الحق» outside the quote; 41:42 quote unchanged; grammar fine."
+          }
         },
         {
           "id": "name-25.deep.3",

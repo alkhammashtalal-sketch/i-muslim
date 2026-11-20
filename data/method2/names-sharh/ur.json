@@ -7866,8 +7866,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "تیرا قول الحق ہے: جو تو نے کہا وہ سچ، حق اور عدل ہے، «جس کے پاس باطل پھٹک بھی نہیں سکتا نہ اس کے آگے سے نہ اس کے پیچھے سے»",
+          "tr": "«تیرا فرمان حق ہے»: جو تو نے کہا وہ سچ، حق اور عدل ہے، «جس کے پاس باطل پھٹک بھی نہیں سکتا نہ اس کے آگے سے نہ اس کے پیچھے سے»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "تیرا فرمان حق ہے",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "جس کے پاس باطل پھٹک بھی نہیں سکتا نہ اس کے آگے سے نہ اس کے پیچھے سے",
@@ -7880,9 +7886,22 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
           "translatorBack": "Your word is Al-Haqq: what You said is true, right and just, «to which falsehood cannot come, neither from before it nor from behind it»",
-          "back": "Your word is Al-Haqq: what You said is truth, right and justice, «which falsehood cannot even come near, neither from before it nor from behind it»."
+          "back": "«Your word is the truth»: what You said is true, right and just, «falsehood cannot even come near it, neither from before it nor from behind it»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («تیرا فرمان حق ہے»), our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is HadeethEnc's own span of 8285 in the language, letter for letter in data/raw/hadeethenc/ur/8285.json, and says only «وقولك الحق»; the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates «قولك» or «الحق» outside the quote; 41:42 quote unchanged; grammar fine."
+          }
         },
         {
           "id": "name-25.deep.3",

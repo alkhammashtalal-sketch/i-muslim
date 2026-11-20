@@ -7505,8 +7505,18 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "Na kauli yako ni haki: ulichokisema ni ukweli na haki na uadilifu, «Haukifikii upotovu mbele yake wala nyuma yake»",
+          "tr": "«وقولُك الحقُّ»: ulichokisema ni ukweli na haki na uadilifu, «Haukifikii upotovu mbele yake wala nyuma yake»",
           "quotes": [
+            {
+              "kind": "arabic",
+              "text": "وقولُك الحقُّ",
+              "source": "hadith:8285",
+              "en": {
+                "text": "Your speech is the Truth",
+                "source": "hadeethenc:8285",
+                "translator": "HadeethEnc"
+              }
+            },
             {
               "kind": "human",
               "text": "Haukifikii upotovu mbele yake wala nyuma yake",
@@ -7515,17 +7525,25 @@
               "span": true
             }
           ],
-          "back": "And Your word is the truth: what You have said is truthfulness, truth and justice, «Falsehood does not reach it from before it or from behind it»",
+          "back": "«وقولُك الحقُّ» (Your speech is the Truth): what You said is truthfulness and right and justice, «Falsehood does not reach it from before it or behind it»",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (sw), 2026-11-20",
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
           "translatorBack": "And Your word is Al-Haqq, what You have said is truth, right and justice, «Falsehood does not reach it from before it or from behind it»",
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item: «وقولك الحق» is Your word being the truth (COMMON_NOUN, the Malay review), not the Name «Al-Haqq»"
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; HadeethEnc has no text of 8285 in the language, so the words stay Arabic with HadeethEnc's English «Your speech is the Truth» beside (decision 135 (ب)); our «… is the truth» before the colon taken out; the rest as reviewed | earlier review: item: «وقولك الحق» is Your word being the truth (COMMON_NOUN, the Malay review), not the Name «Al-Haqq»"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 199 (ب))",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Decision 199 (ب) check: the run is the Arabic «وقولُك الحقُّ» exactly (no human 8285 text in the language in data/raw); the rest says what the Arabic item says (what You said is truthful, right, just), nothing added or dropped, no word of ours translates the run; 41:42 quote unchanged; grammar fine."
           }
         },
         {

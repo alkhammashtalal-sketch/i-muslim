@@ -2062,8 +2062,14 @@
      "tr": "He is the One who has always been, and always will be, described with majesty, beauty and perfection."
     },
     "deep.2": {
-     "tr": "Your word is Al-Haqq: what You said is true, right and just, «Falsehood cannot approach it from before it or from behind it»",
+     "tr": "«Your speech is the Truth»: what You said is true, right and just, «Falsehood cannot approach it from before it or from behind it»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Your speech is the Truth",
+       "source": "hadith:8285",
+       "translator": "HadeethEnc"
+      },
       {
        "kind": "human",
        "text": "Falsehood cannot approach it from before it or from behind it",

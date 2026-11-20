@@ -4,7 +4,10 @@
 // since add-on 0072-add158 §1.6 (--add158), Bengali and Malay
 // from the Ayat archive. Read by primary key only: (lang, sura, aya), or the (lang, sura) prefix for
 // a whole sura. English stays Sahih International (text_en); Arabic has no row.
+// The rows of shared/meaning-exclusions.json (decisions-1.3 #202 (ب): a meaning that belongs to another ayah) are never
+// returned: the ayah then shows what a language with no translation shows (Sahih International beside the Arabic).
 import type { Meaning } from '../../shared/api'
+import { meaningExcluded } from '../../shared/meaning-exclusions'
 import type { Env } from './index'
 
 export const MEANING_LANGS = [
@@ -30,9 +33,9 @@ export async function meaningsOf(env: Env, ids: string[], lang: string | null): 
   const res = await env.DB.batch(
     ayat.map(([, m]) => env.DB.prepare('SELECT text, translator, version, footnotes, source_key FROM ayah_translations WHERE lang = ? AND sura = ? AND aya = ?').bind(ml, Number(m[1]), Number(m[2]))),
   )
-  ayat.forEach(([id], i) => {
+  ayat.forEach(([id, m], i) => {
     const r = (res[i].results as Row[])[0]
-    if (r) out.set(id, { lang: ml, text: r.text, translator: r.translator, ...extra(r) })
+    if (r && !meaningExcluded(ml, Number(m[1]), Number(m[2]), r.source_key)) out.set(id, { lang: ml, text: r.text, translator: r.translator, ...extra(r) })
   })
   return out
 }
@@ -41,9 +44,10 @@ export async function meaningsOf(env: Env, ids: string[], lang: string | null): 
 export async function suraMeanings(env: Env, sura: number, lang: string | null): Promise<{ translator: string; version: string | null; source_key: string | null; byAya: Map<number, string> } | null> {
   const ml = meaningLang(lang)
   if (!ml) return null
-  const { results } = await env.DB.prepare('SELECT aya, text, translator, version, source_key FROM ayah_translations WHERE lang = ? AND sura = ? ORDER BY aya')
+  const { results: all } = await env.DB.prepare('SELECT aya, text, translator, version, source_key FROM ayah_translations WHERE lang = ? AND sura = ? ORDER BY aya')
     .bind(ml, sura)
     .all<{ aya: number; text: string; translator: string; version: string | null; source_key: string | null }>()
+  const results = all.filter((r) => !meaningExcluded(ml, sura, r.aya, r.source_key))
   if (!results.length) return null
   return { translator: results[0].translator, version: results[0].version ?? null, source_key: results[0].source_key ?? null, byAya: new Map(results.map((r) => [r.aya, r.text])) }
 }
@@ -55,9 +59,10 @@ export async function suraMeanings(env: Env, sura: number, lang: string | null):
 export async function suraMeaningEntries(env: Env, sura: number, lang: string | null): Promise<{ lang: string; sura: number; meanings: Record<number, Meaning> } | null> {
   const ml = meaningLang(lang)
   if (!ml || !Number.isInteger(sura) || sura < 1 || sura > 114) return null
-  const { results } = await env.DB.prepare('SELECT aya, text, translator, version, footnotes, source_key FROM ayah_translations WHERE lang = ? AND sura = ? ORDER BY aya')
+  const { results: all } = await env.DB.prepare('SELECT aya, text, translator, version, footnotes, source_key FROM ayah_translations WHERE lang = ? AND sura = ? ORDER BY aya')
     .bind(ml, sura)
     .all<Row & { aya: number }>()
+  const results = all.filter((r) => !meaningExcluded(ml, sura, r.aya, r.source_key))
   if (!results.length) return null
   return { lang: ml, sura, meanings: Object.fromEntries(results.map((r) => [r.aya, { lang: ml, text: r.text, translator: r.translator, ...extra(r) }])) }
 }

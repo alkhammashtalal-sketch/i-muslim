@@ -2117,8 +2117,18 @@
      "tr": "Pois Ele é Aquele que sempre foi, e continua sendo, caracterizado pela majestade, pela beleza e pela perfeição."
     },
     "deep.2": {
-     "tr": "E a Tua palavra é a verdade: o que disseste é veracidade, verdade e justiça, «A falsidade não lhe chega, nem por diante nem por detrás dele»",
+     "tr": "«وقولُك الحقُّ»: o que disseste é veracidade, verdade e justiça, «A falsidade não lhe chega, nem por diante nem por detrás dele»",
      "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وقولُك الحقُّ",
+       "source": "hadith:8285",
+       "en": {
+        "text": "Your speech is the Truth",
+        "source": "hadeethenc:8285",
+        "translator": "HadeethEnc"
+       }
+      },
       {
        "kind": "human",
        "text": "A falsidade não lhe chega, nem por diante nem por detrás dele",
