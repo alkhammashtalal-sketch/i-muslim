@@ -1936,6 +1936,12 @@
    "translit": "Ibn Kathīr",
    "render": "Ибн Касир",
    "back": "Ibn Kathir"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Закариё",
+   "back": "Zakariyya"
   }
  },
  "templates": {
