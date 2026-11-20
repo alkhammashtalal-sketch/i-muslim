@@ -7551,13 +7551,13 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+          "status": "draft",
+          "reviewer": null,
           "back": "On that day they know «that Allah is the manifest truth itself»; He makes clear to them the realities of the punishment He promised them in the world",
           "review": {
-            "status": "pass",
-            "fixed": true,
-            "note": "item: the dangling participle «açıklayan» made a sentence"
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, independent review (tr, decision 188), 2026-11-20",
+            "reason": "item: Rowwad's 24:25 «Allah’ın apaçık hakkın ta kendisi olduğunu» carries «apaçık» (المبين), which this run of at-Tabari («أن الله هو الحق») does not say: he puts «الذي يبين لهم» in its place and goes on with it; no shorter span of 24:25 says «الحق» without it, and turkish_rwwad is the only Turkish translation in data/raw/quranenc (#114, #157); an ayah run has no fallback (as ru, de, ms, pt, az 26; decision 188)"
           }
         },
         {
@@ -7620,13 +7620,13 @@
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+          "status": "draft",
+          "reviewer": null,
           "back": "Al-Mubīn is the evident truth; on the Day of Resurrection He shows people the reality of what He promised them.",
           "review": {
-            "status": "pass",
-            "fixed": true,
-            "note": "basis: the dangling participle «açıklayan» made a sentence"
+            "status": "fail",
+            "reviewer": "claude-opus-5-5, independent review (tr, decision 188), 2026-11-20",
+            "reason": "basis: at-Tabari's «أن الله هو الحق الذي يبين لهم» in Rowwad's 24:25 span carries «apaçık» (المبين), which his run does not say; no shorter span says «الحق», and turkish_rwwad is the only Turkish translation in data/raw/quranenc (#114, #157), so the quote beside the plain sentence fails, and with it the item (as ru, de, ms, pt, az 26; decision 188)"
           }
         },
         {
@@ -16830,13 +16830,19 @@
           "book": "تفسير القرآن العظيم",
           "ref": "",
           "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-          "tr": "Ve Katâde dedi ki: şu sözüyle emin kıldı: o haktır. Ve İbn Zeyd dedi ki: mü'min kullarını O'na imanlarında tasdik etti",
+          "tr": "Ve Katâde dedi ki: sözünün hak olduğunu tasdik etti. Ve İbn Zeyd dedi ki: mü'min kullarını O'na imanlarında tasdik etti",
           "quotes": [],
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "draft",
-          "reviewer": null
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tr, decision 188), 2026-11-20",
+          "back": "And Qatadah said: He affirmed His word, that it is true. And Ibn Zayd said: He confirmed His believing servants in their faith in Him",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item: «أمن بقوله: إنه حق» is He affirmed His word, that it is true; «şu sözüyle emin kıldı» (made safe by this word of His) took «أمن» from security, which does not stand with «إنه حق», and left «o haktır» hanging (as de, ru, it, ms 61.deep.1); Qatadah's paraphrase is no ayah run"
+          }
         },
         {
           "id": "name-61.deep.2",
@@ -17294,7 +17300,7 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "Ve İbn Kesîr, Katâde'den naklen: Al-Mutakabbir, her kötülükten.",
+          "tr": "Ve İbn Kesîr, Katâde'den şunu nakletti: Al-Mutakabbir, her kötülükten yüce olandır.",
           "quotes": [],
           "basis": {
             "ar": "وقال قتادة: المتكبر: يعني عن كل سوء",
@@ -17302,14 +17308,21 @@
             "book": "تفسير القرآن العظيم",
             "ref": "",
             "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-            "tr": "Ve Katâde dedi ki: Al-Mutakabbir: yani her kötülükten",
-            "quotes": []
+            "tr": "Ve Katâde dedi ki: Al-Mutakabbir: yani her kötülükten yüce olan",
+            "quotes": [],
+            "back": "And Qatadah said: Al-Mutakabbir: that is, the One exalted above every evil"
           },
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
-          "status": "draft",
-          "reviewer": null
+          "status": "reviewed",
+          "reviewer": "claude-opus-5-5, independent review (tr, decision 188), 2026-11-20",
+          "back": "And Ibn Kathir reported from Qatadah: Al-Mutakabbir is the One exalted above every evil.",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item and basis: «المتكبر عن كل سوء» is exalted above every evil; «her kötülükten» alone said nothing of the «عن» (card 63 gives it «yüce», 63.meaning.0 and 63.deep.1), and «Katâde'den naklen:» had no verb («şunu nakletti» as 61.easy.2)"
+          }
         },
         {
           "id": "name-63.deep.1",
@@ -23175,11 +23188,11 @@
           "book": "",
           "ref": "",
           "url": "",
-          "tr": "Ve O, «Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder».",
+          "tr": "Ve O, «Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten» hayâ eder.",
           "quotes": [
             {
               "kind": "human",
-              "text": "Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder",
+              "text": "Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten",
               "source": "hadith:5499",
               "translator": "HadeethEnc"
             }
@@ -23205,12 +23218,20 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "And He: «when a servant opens his hands to Him in prayer, He is shy to turn those hands back empty».",
+          "reviewer": "claude-opus-5-5, Opus review and rewrite (decision 190), 2026-11-20",
+          "back": "And He «when a servant opens his hands to Him in prayer, of turning those hands back empty» is shy.",
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item: the span already says «hayâ eder»: «uzatandan hayâ eder» after it said it twice | basis: as the item («ellerini … uzatandan» around the span removed)"
+            "note": "item: decision 190: the run now leaves «خائبتين» outside it, so «ويستحي ممن مدّ … خائبتين» is ours and the checker's proportion fails with only «Ve O,» outside the span; the span ends before «hayâ eder», which becomes ours for «يستحي». «el açıp» (HadeethEnc) says «ممن مدّ يديه», «boş çevirmekten» says «أن يردّهما» and the scholar's «خائبتين» (synonym of the hadith's «صفرا»), so nothing is said twice. Was: «Ve O, «Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder».» | before: item: the span already says «hayâ eder»: «uzatandan hayâ eder» after it said it twice | basis: as the item («ellerini … uzatandan» around the span removed)"
+          },
+          "rewrittenByReviewer": true,
+          "crossCheck": {
+            "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169, decision 190)",
+            "at": "2026-11-20",
+            "model": "claude-sonnet-5-5",
+            "result": "pass",
+            "note": "Human span is letter for letter HadeethEnc 5499 tr («Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten»); ours is «Ve O,» and «hayâ eder» (يستحي); the span says ممن مدّ يديه / أن يردّهما / and the empty state (boş) once, so «خائبتين» (synonym of «صفرا») is not said twice; grammatical."
           }
         },
         {

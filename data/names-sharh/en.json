@@ -2089,21 +2089,10 @@
    }
   },
   "26": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "And in that great standing they will know «that it is Allah who is the perfect in justice», so they will know that the manifest truth, Al-Mubīn, is confined to Allah, the Exalted.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "that it is Allah who is the perfect in justice",
-       "source": "quran:24:25",
-       "translator": "Sahih International"
-      }
-     ]
-    },
-    "meaning.1": {
-     "tr": "They will know on that day «that it is Allah who is the perfect in justice», who makes clear to them the realities of the punishment He used to promise them in the world",
      "quotes": [
       {
        "kind": "human",
@@ -2123,20 +2112,6 @@
        "translator": "Sahih International"
       }
      ]
-    },
-    "easy.0": {
-     "tr": "Al-Mubīn is the clear Truth; on the Day of Resurrection He shows people the reality of what He promised them.",
-     "basis": {
-      "tr": "«that it is Allah who is the perfect in justice», who makes clear to them the realities of the punishment He used to promise them in the world",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "that it is Allah who is the perfect in justice",
-        "source": "quran:24:25",
-        "translator": "Sahih International"
-       }
-      ]
-     }
     },
     "easy.1": {
      "tr": "So on that day they will know that all truth is with Allah alone.",

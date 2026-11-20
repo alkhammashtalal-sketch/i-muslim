@@ -26695,11 +26695,11 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Və O, uzadan kəsdən həya edir: «يديه إليه أن يردّهما خائبتين».",
+     "tr": "Və O, «يديه إليه أن يردّهما» uzadan kəsin naümid qalmasından həya edir.",
      "quotes": [
       {
        "kind": "arabic",
-       "text": "يديه إليه أن يردّهما خائبتين",
+       "text": "يديه إليه أن يردّهما",
        "source": "hadith:5499",
        "en": {
         "text": "to let him go empty-handed when raising his hands to Him",
@@ -26728,20 +26728,26 @@
        }
       ]
      },
-     "back": "And He is shy before the one who stretches out: «to let him go empty-handed when raising his hands to Him».",
+     "back": "And He is shy of the one who stretches out «يديه إليه أن يردّهما» being left disappointed (HadeethEnc's English beside it: «to let him go empty-handed when raising his hands to Him»).",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, Opus review and rewrite (decision 190), 2026-11-20",
      "translatorBack": "And He is bashful toward whoever raises {1}.",
      "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review (az), 2026-11-20",
-      "reason": "item: the Sonnet check (decision 169) is right: the kept run «يديه إليه أن يردّهما خائبتين» carries the scholar's own «خائبتين» as if it were the hadith's words (HadeethEnc 5499 ends «أن يَرُدَّهُمَا صِفْرًا»), and «uzadan kəsdən» left «مدّ» without its object. The run is set by FORCE in scripts/names/sharh-runs.mjs, and the checker requires a kept Arabic quote to be the whole run, so the quote cannot be cut to «يديه إليه أن يردّهما» in this file alone (the same run stands in fr, it, ja, ms). Hidden until the FORCE entry is cut; the redraft then: «Və O, «يديه إليه أن يردّهما» uzadan kəsdən həya edir, naümid.» (only «uzadan», «kəsdən» for «ممن مدّ» and «naümid» for the scholar's «خائبتين» are ours; the hands and the returning stay in the hadith's letters, with HadeethEnc's English beside)"
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 190: the FORCE run of 5499 is cut to «يديه إليه أن يردّهما» (HadeethEnc 5499 ends «أن يَرُدَّهُمَا صِفْرًا»; «خائبتين» is as-Saʿdī's synonym for «صفرا»). The hands and the returning stay in the hadith's letters with HadeethEnc's English beside; the az reviewer's redraft taken as it stands: our words are «uzadan kəsdən» (ممن مدّ), «həya edir» (يستحي) and «naümid» (the scholar's «خائبتين»); 5499 has no Azerbaijani in HadeethEnc and no ALSO (#135 (ب)). Supersedes the fail of 2026-11-20 (the kept run carried «خائبتين» as the hadith's). Was: «Və O, uzadan kəsdən həya edir: «يديه إليه أن يردّهما خائبتين».» | basis: «يديه إليه أن يردهما صفراً» is HadeethEnc 5499's own letters («يمد» before it is the scholar's, the hadith says «رفع»), kept as it stands | item, rework after the Sonnet fail of 86d28e6e1: «naümid» hung after «həya edir,» and read as said of the person or of God; now «uzadan kəsin naümid qalmasından həya edir» (He is shy of the stretcher's being left disappointed): «kəsin … qalmasından» ties the scholar's «خائبتين» to the one left disappointed and is the ablative object of «həya edir» (يستحي); no verb of returning of ours, «يردّهما» stays in the quote. Was: «Və O, «يديه إليه أن يردّهما» uzadan kəsdən həya edir, naümid.»"
      },
      "rewrittenByReviewer": true,
-     "crossCheckNote": "the Sonnet fail of 2026-11-20 addressed: the item is failed and hidden until the FORCE run for 5499 is cut to «يديه إليه أن يردّهما»; it then awaits its redraft and a new other-model check (decision 169)"
+     "crossCheck": {
+       "by": "claude-sonnet-5-5, other-model check of the Opus rework (decision 169, decision 190)",
+       "at": "2026-11-20",
+       "model": "claude-sonnet-5-5",
+       "result": "pass",
+       "note": "Quote exact (يديه إليه أن يردّهما). «uzadan kəsin» = ممن مدّ, «naümid qalmasından» = خائبتين once, outside the quote, «həya edir» = يستحي; no hadith word translated by us. Grammar fine: genitive kəsin + possessive qalması, the quote is the object of uzadan."
+     }
     },
     {
      "id": "name-85.deep.1",
