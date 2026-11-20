@@ -23,3 +23,11 @@ CREATE TABLE IF NOT EXISTS anylang_warm_done (
   at TEXT NOT NULL,
   PRIMARY KEY (lang, phase)
 );
+
+-- An on-demand text the models failed, by its pending key (content.ts, rich.ts: «text:…», «rich:…»): after its second
+-- failure it is never paid for again (decision 220 (ج)); it is the Claude Code work of add212 §1. Read by its key.
+CREATE TABLE IF NOT EXISTS anylang_failed (
+  key TEXT PRIMARY KEY,
+  n INTEGER NOT NULL,      -- the paid attempts that failed
+  at TEXT NOT NULL         -- the last one
+);

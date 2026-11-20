@@ -147,6 +147,8 @@ function envFor(opts: { ai?: (model: string, input: Record<string, unknown>) => 
   db.exec('CREATE TABLE usage_daily (day TEXT, ip_hash TEXT, count INTEGER, PRIMARY KEY (day, ip_hash)); CREATE TABLE usage_monthly (month TEXT PRIMARY KEY, llm_calls INTEGER, tokens_in INTEGER, tokens_out INTEGER);')
   db.exec('CREATE TABLE passages (id TEXT PRIMARY KEY, text TEXT, text_en TEXT, extra TEXT)')
   if (!opts.noTable) db.exec(fs.readFileSync(path.join(ROOT, 'worker/migrations/0019_anylang.sql'), 'utf8'))
+  // 0021 ships with 0019 in 1.3: a text's failed attempts are read by its key before any paid call (decision 220 (ج))
+  if (!opts.noTable) db.exec(fs.readFileSync(path.join(ROOT, 'worker/migrations/0021_anylang_cap.sql'), 'utf8'))
   const calls: string[] = []
   const ai = {
     run: async (model: string, input: Record<string, unknown>) => {

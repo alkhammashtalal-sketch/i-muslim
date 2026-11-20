@@ -325,7 +325,8 @@ describe('never an ayah’s or a hadith’s own text to a model (CLAUDE.md §1, 
   })
   it('the probe’s door (local preview only) refuses an interface item with Arabic in it', async () => {
     const { env, prompts } = envFor()
-    const penv = { ...env, ANYLANG_PROBE: 'on', ANYLANG_PROBE_TOKEN: 'p'.repeat(16) } as unknown as Env
+    // the preview's own shape: the AI alone, no D1 and no assets (decision 220 (ب))
+    const penv = { AI: env.AI, ANYLANG_PROBE: 'on', ANYLANG_PROBE_TOKEN: 'p'.repeat(16) } as unknown as Env
     const req = new Request('https://x/api/anylang/probe', { method: 'POST', headers: { 'x-probe-token': 'p'.repeat(16) }, body: JSON.stringify({ task: 'translate-ui', target: { code: LANG, english: 'X', script: 'Latn' }, items: [UI_ROWS[AFD].en] }) })
     const r = await handleAnylang(req, penv, new URL(req.url))
     expect(r?.status).toBe(400)

@@ -19,7 +19,7 @@ import rich from '../src/config/anylang-rich.json'
 import { LISTED_WORLD } from '../../shared/world-langs'
 import { handleAnylang } from '../src/anylang/routes'
 import { SHORT_ITEMS, type ShortItem } from '../src/anylang/pack'
-import { contentUnit, markPassed, prepare, uiUnit, warmCaller, warmReport, warmUnit } from '../src/anylang/warm'
+import { contentUnit, handleWarm, markPassed, phaseWhole, prepare, uiUnit, warmCaller, warmReport, warmUnit } from '../src/anylang/warm'
 import { isLongText, LIFE_SCOPE, lifetimeReached, paidCall, record, refusal, warmRefusal, warmShortDone, WARM_SCOPE } from '../src/anylang/spend'
 import { richSource, type Reader } from '../src/anylang/rich'
 import { UI_PARTS, UI_ROWS, UI_VERSION, partRows } from '../src/anylang/ui'
@@ -88,6 +88,7 @@ const lifeRow = (db: DatabaseSync) => db.prepare('SELECT usd, calls FROM spend_d
 const setLife = (db: DatabaseSync, usd: number) =>
   db.prepare('INSERT INTO spend_daily (day, scope, usd) VALUES (?, ?, ?) ON CONFLICT(day, scope) DO UPDATE SET usd = excluded.usd').run('total', LIFE_SCOPE, usd)
 const setShortDone = (db: DatabaseSync) => db.prepare("INSERT OR IGNORE INTO anylang_warm_done (lang, phase, at) VALUES ('*', 'short', 'x')").run()
+const setUiDone = (db: DatabaseSync) => db.prepare("INSERT OR IGNORE INTO anylang_warm_done (lang, phase, at) VALUES ('*', 'ui', 'x')").run()
 const reqHead = { 'cf-connecting-ip': '192.0.2.1' }
 const ask = async (env: Env, route: string, body?: unknown, q = '') => {
   const url = new URL(`https://x.test/api/anylang/${route}${q}`)
@@ -119,8 +120,8 @@ const call = (env: Env, r: (typeof ROUTES)[number]) => ask(env, r.route, r.body,
 describe('the lifetime cap (anylang.json lifetimeUsd): add211 §2, add212 §1', () => {
   it('$35, an extra line beside the daily $3 and the monthly $50; the warm-up’s own $25 gone, its $40 monthly line kept; the order «after_warm» by default', () => {
     expect(cfg.lifetimeUsd).toBe(35)
-    expect(cfg.lifetimeMarginUsd).toBeGreaterThan(0)
-    expect(cfg.lifetimeMarginUsd).toBeLessThanOrEqual(0.1)
+    // decision 220 (أ): refused from $34.50, so the total passes $35 only with more than 50 calls under way at once
+    expect(cfg.lifetimeMarginUsd).toBe(0.5)
     expect(cfg.dailyBudgetUsd).toBe(3)
     expect(limits.monthlyBudgetUsd).toBe(50)
     expect(limits.monthlyBudgetUsd - cfg.warm.monthReserveUsd).toBe(40)
@@ -245,10 +246,12 @@ describe('the order of spending (anylang.json onDemandLong): phases 1 and 2 firs
     setLife(db, cfg.lifetimeUsd)
     expect((await ask(env, 'text', { kind: 'muyassar', id: 'quran:1:1', lang: 'hil' })).body).toMatchObject({ status: 'capped', why: 'lifetime_cap' })
   })
-  it('before migration 0021: the long texts wait (the switch’s default), the rest goes', async () => {
-    const { env } = envFor({ noCap: true })
-    expect((await call(env, ROUTES[2])).body).toMatchObject({ status: 'capped', why: 'warm_first' })
-    expect((await call(env, ROUTES[1])).body.status).toBe('made')
+  it('before migration 0021: the long texts wait (the switch’s default); a text whose failures cannot be read is not paid for; the interface goes', async () => {
+    const { env, prompts } = envFor({ noCap: true })
+    expect((await call(env, ROUTES[2])).body).toMatchObject({ status: 'capped' })
+    expect((await call(env, ROUTES[1])).body).toMatchObject({ status: 'capped', why: 'no_table' })
+    expect(prompts).toHaveLength(0)
+    expect((await call(env, ROUTES[0])).body.status).toBe('made')
   })
   it('the warm-up marks a phase run to its end; the row «*»/«short» only once every listed language has passed both', async () => {
     const { env, db } = envFor()
@@ -259,6 +262,7 @@ describe('the order of spending (anylang.json onDemandLong): phases 1 and 2 firs
     expect(db.prepare('SELECT phase FROM anylang_warm_done WHERE lang = ?').all(LANG)).toEqual([{ phase: 'ui' }])
     // a refused unit marks nothing
     setLife(db, cfg.lifetimeUsd)
+    setUiDone(db)
     const items: ShortItem[] = [{ kind: 'salaf', id: '46' }]
     expect(await warmUnit(env, LANG, 'content', 0, warmCaller(env, spentRun()), reader, items)).toMatchObject({ refused: 'lifetime_cap' })
     expect(db.prepare("SELECT count(*) AS n FROM anylang_warm_done WHERE phase = 'content'").get()).toEqual({ n: 0 })
@@ -474,6 +478,7 @@ describe('review: a phase is passed only when it is whole, and no paid call esca
     for (const it of SHORT_ITEMS.filter((x) => x.kind !== 'salaf')) if (!(await prepare(it, LANG, none))) { unshown = it; break }
     expect(unshown).toBeTruthy()
     const items: ShortItem[] = [{ kind: 'salaf', id: '46' }, unshown!]
+    setUiDone(db)
     say = 'xx'
     expect(await warmUnit(env, LANG, 'content', 0, warmCaller(env, spentRun()), none, items)).toMatchObject({ did: 'content', made: 0, done: true, skipped: 1 })
     expect(db.prepare('SELECT phase FROM anylang_warm_done WHERE lang = ?').all(LANG)).toEqual([])
@@ -508,5 +513,85 @@ describe('review: a phase is passed only when it is whole, and no paid call esca
     } as unknown as D1Database
     await record({ ...env, DB: flaky } as Env, cfg.translateModel, { in: 1000, out: 1000 })
     expect(lifeRow(db)?.calls).toBe(1)
+  })
+})
+
+// Decision 220 (20 Nov 14:55), on the review's points: (أ) the margin, (ب) the probe, (ج) two attempts, (و) the order.
+describe('decision 220', () => {
+  it('(أ) refused from $34.50', async () => {
+    const { env, db } = envFor()
+    setLife(db, 34.5)
+    expect(await lifetimeReached(env)).toBe(true)
+    setLife(db, 34.49)
+    expect(await lifetimeReached(env)).toBe(false)
+  })
+  it('(ب) the probe refuses on a Worker with D1 or static assets (every deployed environment), even with its switch and token', async () => {
+    const token = 'p'.repeat(32)
+    const runs: string[] = []
+    const ai = { run: async (m: string) => (runs.push(m), { choices: [{ message: { content: '{"items":["ok"]}' } }], usage: {} }) }
+    const req = () => new Request('https://x.test/api/anylang/probe', { method: 'POST', body: JSON.stringify({ task: 'ping' }), headers: { 'x-probe-token': token } })
+    const url = new URL('https://x.test/api/anylang/probe')
+    const vars = { AI: ai, ANYLANG_PROBE: 'on', ANYLANG_PROBE_TOKEN: token }
+    const { env } = envFor()
+    for (const e of [{ ...vars, DB: env.DB }, { ...vars, ASSETS: { fetch: async () => new Response('') } }, { ...vars, DB: env.DB, ASSETS: {} }])
+      expect(await handleAnylang(req(), e as unknown as Env, url)).toBeNull()
+    expect(runs).toHaveLength(0)
+    // its local preview (the AI alone, scripts/anylang/probe-preview.jsonc): open
+    const res = await handleAnylang(req(), vars as unknown as Env, url)
+    expect(res?.status).toBe(200)
+    expect(runs).toHaveLength(1)
+    // the signal holds: every environment of the Worker binds D1 and static assets; the preview binds neither
+    const wr = fs.readFileSync(path.join(ROOT, 'worker/wrangler.jsonc'), 'utf8')
+    const envs = 1 + (wr.match(/^    "[a-z0-9]+": \{/gm) ?? []).length
+    expect(envs).toBeGreaterThanOrEqual(3)
+    expect((wr.match(/"d1_databases"/g) ?? []).length).toBe(envs)
+    expect((wr.match(/"assets"/g) ?? []).length).toBe(envs)
+    const pv = fs.readFileSync(path.join(ROOT, 'scripts/anylang/probe-preview.jsonc'), 'utf8')
+    expect(pv).not.toMatch(/"d1_databases"|"assets"/)
+  })
+  it('(ج) a text the models fail twice on request is not paid for again: «unavailable», no model, the state by its key', async () => {
+    const { env, db, prompts } = envFor()
+    setShortDone(db)
+    for (const r of [ROUTES[1], ROUTES[2], ROUTES[4], ROUTES[5]]) {
+      say = 'xx'
+      expect((await call(env, r)).body.status, r.name).toBe('failed')
+      db.prepare('DELETE FROM anylang_pending').run() // the six hours gone
+      expect((await call(env, r)).body.status, r.name).toBe('failed')
+      db.prepare('DELETE FROM anylang_pending').run()
+      say = LANG
+      const n = prompts.length
+      expect((await call(env, r)).body, r.name).toMatchObject({ status: 'unavailable', why: 'failed_twice' })
+      expect(prompts.length, r.name).toBe(n)
+    }
+    expect(db.prepare('SELECT key, n FROM anylang_failed ORDER BY key').all().map((x) => (x as { n: number }).n)).toEqual([2, 2, 2, 2])
+  })
+  it('(ج) a short text held so is Claude Code’s work: the warm-up skips it, and it does not hold the phase', async () => {
+    const { env, db, prompts } = envFor()
+    setUiDone(db)
+    const items: ShortItem[] = [{ kind: 'salaf', id: '46' }]
+    db.prepare('INSERT INTO anylang_failed (key, n, at) VALUES (?, 2, ?)').run(`text:salaf:46:${LANG}`, 'x')
+    expect(await warmUnit(env, LANG, 'content', 0, warmCaller(env, spentRun()), reader, items)).toMatchObject({ did: 'none', done: true, skipped: 1 })
+    expect(prompts).toHaveLength(0)
+    expect(await phaseWhole(env, LANG, 'content', reader, items)).toBe(true)
+  })
+  it('(و) no short content before the interface is passed in every listed language: refused «ui_first», no model', async () => {
+    const { env, db, prompts } = envFor()
+    const items: ShortItem[] = [{ kind: 'salaf', id: '46' }]
+    expect(await warmUnit(env, LANG, 'content', 0, warmCaller(env, spentRun()), reader, items)).toMatchObject({ did: 'none', refused: 'ui_first' })
+    const res = await handleWarm(new Request('https://x.test/api/admin/anylang-warm', { method: 'POST', body: JSON.stringify({ lang: LANG, phase: 'content', at: 0 }) }), env)
+    expect(await res.json()).toMatchObject({ ok: true, refused: 'ui_first' })
+    expect(prompts).toHaveLength(0)
+    // every language's interface passed: the row «*»/«ui» is written, read by its key, and the content goes
+    const codes = LISTED_WORLD.map((l) => l.code)
+    for (const c of codes.slice(0, -1)) await markPassed(env, c, 'ui')
+    expect(db.prepare("SELECT lang FROM anylang_warm_done WHERE lang = '*' AND phase = 'ui'").all()).toEqual([])
+    await markPassed(env, codes.at(-1)!, 'ui')
+    expect(db.prepare("SELECT lang FROM anylang_warm_done WHERE lang = '*' AND phase = 'ui'").all()).toEqual([{ lang: '*' }])
+    expect(await warmUnit(env, LANG, 'content', 0, warmCaller(env, spentRun()), reader, items)).toMatchObject({ did: 'content', made: 1 })
+    // and the driver says what to do
+    const drv = fs.readFileSync(path.join(ROOT, 'scripts/anylang/warm.ts'), 'utf8')
+    expect(drv).toMatch(/ui_first:/)
+    const sh = fs.readFileSync(path.join(ROOT, 'scripts/anylang/warm-next.sh'), 'utf8')
+    expect(sh).toMatch(/ui_first/)
   })
 })

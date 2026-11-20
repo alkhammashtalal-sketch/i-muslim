@@ -32,7 +32,7 @@ import { worldEnglish } from '../../../shared/world-names'
 import { carriesAyah } from './content'
 import { glossaryFor, translateReviewed } from './method2'
 import { refEnglish } from './ref'
-import { dropPending, holdPending, isLongText, refusal, takePending } from './spend'
+import { dropPending, failedOut, holdPending, isLongText, noteFailed, refusal, takePending } from './spend'
 import { fnv, placeholders } from './text'
 
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } })
@@ -215,10 +215,14 @@ export async function handleRich(request: Request, env: Env, url: URL, read: Rea
   if (hit && placeholders(hit.text).join('|') === want) return json({ ...head, status: 'stored', tr: fillRich(hit.text, quotes), quotes, ...MARK })
 
   const key = `rich:${kind}:${id}:${lang}`
+  // failed twice already (or its count unreadable): held for good, never paid for again (decision 220 (ج))
+  const gone = await failedOut(env, key)
+  if (gone) return json({ ...head, status: gone === 'failed_twice' ? 'unavailable' : 'capped', why: gone })
   if (!(await takePending(env, key))) return json({ ...head, status: 'pending' })
   let held = false
   const failed = async () => {
     held = true
+    await noteFailed(env, key)
     await holdPending(env, key)
     return json({ ...head, status: 'failed' })
   }

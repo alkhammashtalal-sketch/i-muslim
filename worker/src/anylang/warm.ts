@@ -49,7 +49,7 @@ import { costUsd } from './models'
 import { richMasked, salafArabic, sameSlots, sealPack, SHORT_ITEMS, shortKey, storedTexts, type ShortItem } from './pack'
 import { itemsOf, translateContentMessages } from './prompts'
 import { carriesArabic, d1Reader, fnv, quotesOf, type Reader, type Run } from './rich'
-import { dropPending, holdPending, lifetimeReached, lifetimeTotal, paidCall, takePending, WARM_SCOPE, warmRefusal, warmShortDone, warmTotal } from './spend'
+import { dropPending, FAIL_LIMIT, failedOut, failures, holdPending, lifetimeReached, lifetimeTotal, paidCall, takePending, WARM_SCOPE, warmRefusal, warmShortDone, warmTotal } from './spend'
 import { placeholders } from './text'
 import { makePart, UI_PARTS, UI_ROWS, UI_VERSION, uiKey } from './ui'
 
@@ -190,6 +190,11 @@ export async function contentUnit(env: Env, lang: string, at: number, call: Call
         skipped++
         continue
       }
+      // failed twice on request: held for good, Claude Code's work, never paid for again (decision 220 (ج))
+      if (await failedOut(env, shortKey(it, lang))) {
+        skipped++
+        continue
+      }
       if (!(await takePending(env, shortKey(it, lang)))) {
         waiting++
         continue
@@ -268,6 +273,8 @@ export async function contentUnit(env: Env, lang: string, at: number, call: Call
 /** One unit of the warm-up (the route's work; the tests call it with stubbed models). */
 export async function warmUnit(env: Env, lang: string, phase: 'ui' | 'content' | 'seal', at: number, call: Call, read: Reader = d1Reader(env), items?: readonly ShortItem[]): Promise<Unit> {
   if (phase === 'seal') return { did: 'seal', next: 0, done: true, pack: await sealPack(env, lang, read, items) }
+  // the short content only once the interface is passed in every listed language (decision 220 (و)): its row «*»/«ui»
+  if (phase === 'content' && !(await warmDone(env, '*', 'ui'))) return { did: 'none', next: at, done: false, refused: 'ui_first' }
   const unit = phase === 'ui' ? await uiUnit(env, lang, at, call) : await contentUnit(env, lang, at, call, read, items)
   if (unit.done && !unit.refused && (await phaseWhole(env, lang, phase, read, items))) await markPassed(env, lang, phase)
   return unit
@@ -293,6 +300,7 @@ export async function phaseWhole(env: Env, lang: string, phase: 'ui' | 'content'
         const m = richMasked(it.kind, it.id)
         if (m && sameSlots(got, m.masked)) continue
       }
+      if ((await failures(env, shortKey(it, lang))) >= FAIL_LIMIT) continue
       if (await prepare(it, lang, read)) return false
     }
     return true
@@ -308,14 +316,25 @@ export async function phaseWhole(env: Env, lang: string, phase: 'ui' | 'content'
 export async function markPassed(env: Env, lang: string, phase: 'ui' | 'content'): Promise<void> {
   try {
     const at = new Date().toISOString()
-    await env.DB.prepare('INSERT OR IGNORE INTO anylang_warm_done (lang, phase, at) VALUES (?, ?, ?)').bind(lang, phase, at).run()
+    const put = (l: string, ph: string) => env.DB.prepare('INSERT OR IGNORE INTO anylang_warm_done (lang, phase, at) VALUES (?, ?, ?)').bind(l, ph, at).run()
+    await put(lang, phase)
     if (await warmShortDone(env)) return
     const rows = (await env.DB.prepare("SELECT lang, phase FROM anylang_warm_done WHERE phase IN ('ui', 'content')").all<{ lang: string; phase: string }>()).results ?? []
     const have = new Set(rows.map((r) => `${r.phase}:${r.lang}`))
-    if (LISTED_WORLD.every((l) => have.has(`ui:${l.code}`) && have.has(`content:${l.code}`)))
-      await env.DB.prepare('INSERT OR IGNORE INTO anylang_warm_done (lang, phase, at) VALUES (?, ?, ?)').bind('*', 'short', at).run()
+    // every listed language's interface passed: the row «*»/«ui» that lets phase 2 start (decision 220 (و))
+    if (LISTED_WORLD.every((l) => have.has(`ui:${l.code}`))) await put('*', 'ui')
+    if (LISTED_WORLD.every((l) => have.has(`ui:${l.code}`) && have.has(`content:${l.code}`))) await put('*', 'short')
   } catch {
     // the table is not there yet: nothing marked
+  }
+}
+
+/** The warm-up's mark of (lang, phase), read by its key; false when it or the table is not there. */
+export async function warmDone(env: Env, lang: string, phase: string): Promise<boolean> {
+  try {
+    return !!(await env.DB.prepare('SELECT at FROM anylang_warm_done WHERE lang = ? AND phase = ?').bind(lang, phase).first())
+  } catch {
+    return false
   }
 }
 

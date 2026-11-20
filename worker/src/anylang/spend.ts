@@ -70,6 +70,31 @@ export async function warmShortDone(env: Env): Promise<boolean> {
   }
 }
 
+/** An on-demand text gets two paid attempts (decision 220 (ج)); after its second failure it is held for good, never
+ *  paid for again: Claude Code's work (add212 §1). The state by the text's pending key (anylang_failed, migration 0021). */
+export const FAIL_LIMIT = 2
+/** The failed attempts of `key`, read by its key. Throws when the table is not there. */
+export async function failures(env: Env, key: string): Promise<number> {
+  const r = await env.DB.prepare('SELECT n FROM anylang_failed WHERE key = ?').bind(key).first<{ n: number }>()
+  return r?.n ?? 0
+}
+/** Why `key` is not paid for again, or null: «failed_twice» once it has failed FAIL_LIMIT times; «no_table» when that
+ *  cannot be read (migration 0021 not applied), so no paid call either way. */
+export async function failedOut(env: Env, key: string): Promise<'failed_twice' | 'no_table' | null> {
+  try {
+    return (await failures(env, key)) >= FAIL_LIMIT ? 'failed_twice' : null
+  } catch {
+    return 'no_table'
+  }
+}
+/** One more failed attempt of `key` (it only grows; nothing lowers or deletes it). */
+export async function noteFailed(env: Env, key: string): Promise<void> {
+  await env.DB.prepare('INSERT INTO anylang_failed (key, n, at) VALUES (?, 1, ?) ON CONFLICT(key) DO UPDATE SET n = n + 1, at = excluded.at')
+    .bind(key, new Date().toISOString())
+    .run()
+    .catch(() => undefined)
+}
+
 /** One paid call of the layer: refused with no call once the lifetime total has reached the cap (read right before the
  *  call, by its key), else made and recorded (`also`: the warm-up's scope). Every model call of the layer goes through
  *  here (method2.ts, content.ts, rich.ts, warm.ts), so none can pass the cap. */

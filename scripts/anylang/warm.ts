@@ -11,6 +11,8 @@
 //   lifetime_cap the layer's lifetime $35 (anylang.json lifetimeUsd: the warm-up and the on-demand routes together) is
 //                reached: paid translation has stopped for good; nothing in the layer spends again without Talal's new
 //                written word, and the rest is the Claude Code work of add-on 0072-add212 §1;
+//   ui_first     phase «content» asked before phase «ui» is passed in every listed language (decision 220 (و): the
+//                Worker's row «*»/«ui», read by its key): run «--phase ui» (or all) until it is;
 //   daily_cap    the warm-up's share of the layer's daily cap is spent: run it again after 00:00 Riyadh time;
 //   monthly_cap  the month's $50 less the reserve for «اسأل» ($40) is reached: wait for the next month, or Talal's word;
 // and at the first error. Every answer is appended to data/raw/anylang-warm/<day>.jsonl (outside git), with its cost and
@@ -183,6 +185,7 @@ async function main() {
   const report = await post({ report: true })
   const NEXT: Record<string, string> = {
     daily_cap: 'the day’s share of the cap is spent: run the same command again after 00:00 Riyadh time',
+    ui_first: 'the short content waits until the interface is passed in every listed language (decision 220 (و)): run --phase ui (or all) again; parts the models failed are held six hours, then a later run takes them',
     monthly_cap: 'the month’s budget less the reserve for «اسأل» is reached: wait for the next month, or ask Talal',
     lifetime_cap: 'the layer’s lifetime $35 (anylang.json lifetimeUsd) is reached: paid translation has stopped for good; only Talal’s new written word changes it, and what is left uncovered (--report) is the Claude Code work of add212 §1',
     no_table: 'migrations 0019, 0020 and 0021 are not applied on imuslim-next: they come with the 1.3 deploy',

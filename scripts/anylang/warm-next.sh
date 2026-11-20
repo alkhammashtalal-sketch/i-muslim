@@ -6,6 +6,8 @@
 # 0021_anylang_cap.sql applied, the Worker with GET /api/anylang/pack deployed):
 #
 #   scripts/anylang/warm-next.sh [--dry-run] [warm.ts options: --langs …, --phase …, --max-usd …, --max-units …]
+#   (--phase content is refused, «ui_first», until the interface is passed in every listed language: decision 220 (و),
+#    enforced by the Worker's warm-up route from its row «*»/«ui», read by its key, and printed by warm.ts)
 #   scripts/anylang/warm-next.sh --report     the real cost so far (the lifetime total of the $35, and the warm-up's
 #                                             own), what is still uncovered by language and by phase, and the packs
 #                                             sealed (no model call)
