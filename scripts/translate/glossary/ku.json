@@ -2082,6 +2082,30 @@
    "back": "Wahb ibn Munabbih",
    "how": "arabic-script",
    "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.dahhaktabii": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "الضحاک",
+   "back": "al-Dahhak",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "ئیبنو زەید",
+   "back": "Ibn Zayd",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.mujahidtabii": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "مجاهد",
+   "back": "Mujahid",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
   }
  },
  "templates": {
