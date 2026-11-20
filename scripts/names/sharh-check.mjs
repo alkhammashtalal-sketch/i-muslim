@@ -335,7 +335,8 @@ export function persons(lang) {
   if (!personCache.has(lang)) {
     const f = P('scripts/translate/glossary', `${lang}.json`)
     const t = fs.existsSync(f) ? readJson(f).terms ?? {} : {}
-    personCache.set(lang, Object.entries(t).filter(([k, v]) => k.startsWith('name.') && v.ar && v.render).map(([, v]) => [v.ar, v.render]))
+    // decision 181: every form in `arForms` too («أبي وائل» for «أبو وائل»), each written as the glossary renders the person
+    personCache.set(lang, Object.entries(t).filter(([k, v]) => k.startsWith('name.') && v.ar && v.render).flatMap(([, v]) => [...new Set([v.ar, ...(v.arForms ?? [])])].map((f) => [f, v.render])))
   }
   return personCache.get(lang)
 }

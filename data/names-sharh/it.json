@@ -2599,12 +2599,12 @@
      }
     },
     "deep.1": {
-     "tr": "Egli è Colui che ha insegnato loro, con le parole del versetto, «tutto ciò che non sapevate», e li ha resi capaci di ciò di cui non erano capaci.",
+     "tr": "Egli è Colui che, con le parole del versetto, «vi ha insegnato ciò che ignoravate», e li ha resi capaci di ciò di cui non erano capaci.",
      "quotes": [
       {
        "kind": "human",
-       "text": "tutto ciò che non sapevate",
-       "source": "quran:2:151",
+       "text": "vi ha insegnato ciò che ignoravate",
+       "source": "quran:2:239",
        "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
       }
      ]
@@ -5793,7 +5793,19 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Al-Wāsiʿ negli attributi e nelle qualità e in ciò che ad esse si riferisce, tanto che nessuno può contare la lode a Lui: Egli è anzi come ha lodato Se stesso, ampio nella grandezza, nell'autorità e nel dominio, ampio nel favore e nel beneficio, grande nella munificenza e nella generosità"
+     "tr": "Al-Wāsiʿ negli attributi e nelle qualità e in ciò che ad esse si riferisce, tanto che, con le parole del hadith, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه»; Egli è ampio nella grandezza, nell’autorità e nel dominio, ampio nel favore e nel beneficio, grande nella munificenza e nella generosità",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Ed Egli, l'Altissimo, è ampio nel favore e negli attributi, che sono grandi, conoscitore dei vostri segreti e delle vostre intenzioni."

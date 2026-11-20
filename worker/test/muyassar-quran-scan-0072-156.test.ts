@@ -178,12 +178,12 @@ describe('A1 batch 33 (decision 163): a human quote covers the run by its `ar`, 
     expect(humanQuoteSpans([hq('قال اول ثاني')], ayahText)).toEqual([])
   })
 
-  it('the row checker reads `ar`: missing is an error (but for the pending Hausa file), whole consecutive words of the ayah, the whole ayah for a whole-ayah quote, the edge beside it', () => {
+  it('the row checker reads `ar`: missing is an error (Hausa too, decision 180), whole consecutive words of the ayah, the whole ayah for a whole-ayah quote, the edge beside it', () => {
     const base = { sura: 2, aya: 1, text: 'x' }
     const shownWhole = 'x'
     expect(humanQuoteArErrors(base, 'de', shownWhole, ayah).join()).toMatch(/no `ar`.*decision 163/)
-    expect(AR_PENDING_LANGS).toEqual(['ha'])
-    expect(humanQuoteArErrors(base, 'ha', shownWhole, ayah)).toEqual([])
+    expect(AR_PENDING_LANGS).toEqual([])
+    expect(humanQuoteArErrors(base, 'ha', shownWhole, ayah).join()).toMatch(/no `ar`.*decision 163/)
     expect(humanQuoteArErrors({ ...base, ar: 'ثالث رابع', span: true }, 'de', 'xx', ayah)).toEqual([])
     expect(humanQuoteArErrors({ ...base, ar: 'ثالث خامس', span: true }, 'de', 'xx', ayah).join()).toMatch(/not whole consecutive words/)
     // a quote of the whole ayah as the app shows it says the whole ayah
