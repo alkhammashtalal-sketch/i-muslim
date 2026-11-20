@@ -8100,6 +8100,213 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:2",
+   "ar": "هو الله، لا معبود بحق إلا هو، المتصف بالحياة الكاملة كما يليق بجلاله، القائم على كل شيء.",
+   "sentences": [
+    "Er ist Allah, es gibt keinen Anbetungswürdigen mit Recht außer Ihm, Der mit vollkommenem Leben beschrieben ist, wie es Seiner Majestät gebührt, Der alles aufrechterhält."
+   ],
+   "text": "Er ist Allah, es gibt keinen Anbetungswürdigen mit Recht außer Ihm, Der mit vollkommenem Leben beschrieben ist, wie es Seiner Majestät gebührt, Der alles aufrechterhält.",
+   "backSentences": [
+    "He is Allah, there is no one worthy of worship in truth except Him, Who is described with perfect life, as befits His majesty, Who sustains everything."
+   ],
+   "backTranslation": "He is Allah, there is no one worthy of worship in truth except Him, Who is described with perfect life, as befits His majesty, Who sustains everything.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:3",
+   "ar": "نَزَّل عليك القرآن بالحق الذي لا ريب فيه، مصدِّقًا لما قبله من كتب ورسل، وأنزل التوراة على موسى علبه السلام، والإنجيل على عيسى عليه السلام من قبل نزول القرآن؛ لإرشاد المتقين إلى الإيمان، وصلاح دينهم ودنياهم، وأنزل ما يفرق بين الحق والباطل. والذين كفروا بآيات الله المنزلة، لهم عذاب عظيم. والله عزيز لا يُغَالَب، ذو انتقام بمن جحد حججه وأدلته، وتفرُّده بالألوهية.",
+   "sentences": [
+    "Er hat dir den Koran mit der Wahrheit herabgesandt, an der es keinen Zweifel gibt, als Bestätigung dessen, was vor ihm an Büchern und Gesandten war, und Er hat die Thora auf Musa - Friede sei auf ihm - und das Evangelium auf 'Isa - Friede sei auf ihm - herabgesandt, vor der Herabsendung des Korans;",
+    "um die Gottesfürchtigen zum Glauben zu leiten und zum Wohl ihrer Religion und ihres Diesseits, und Er hat herabgesandt, was zwischen Wahrheit und Falschem unterscheidet.",
+    "Und „diejenigen, die Allahs Zeichen“ [3:4, Übersetzung der Bedeutungen von Rowwad] – herabgesandte – „verleugnen, für sie gibt es strenge Strafe“ [3:4, Übersetzung der Bedeutungen von Rowwad], eine gewaltige.",
+    "Und Allah ist allmächtig, Er wird nicht überwältigt, Besitzer von Vergeltung an dem, der Seine Beweise und Belege sowie Seine Alleinstellung in der Göttlichkeit leugnet."
+   ],
+   "text": "Er hat dir den Koran mit der Wahrheit herabgesandt, an der es keinen Zweifel gibt, als Bestätigung dessen, was vor ihm an Büchern und Gesandten war, und Er hat die Thora auf Musa - Friede sei auf ihm - und das Evangelium auf 'Isa - Friede sei auf ihm - herabgesandt, vor der Herabsendung des Korans; um die Gottesfürchtigen zum Glauben zu leiten und zum Wohl ihrer Religion und ihres Diesseits, und Er hat herabgesandt, was zwischen Wahrheit und Falschem unterscheidet. Und „diejenigen, die Allahs Zeichen“ [3:4, Übersetzung der Bedeutungen von Rowwad] – herabgesandte – „verleugnen, für sie gibt es strenge Strafe“ [3:4, Übersetzung der Bedeutungen von Rowwad], eine gewaltige. Und Allah ist allmächtig, Er wird nicht überwältigt, Besitzer von Vergeltung an dem, der Seine Beweise und Belege sowie Seine Alleinstellung in der Göttlichkeit leugnet.",
+   "backSentences": [
+    "He sent down to you the Koran with the truth about which there is no doubt, as a confirmation of what was before it of books and messengers, and He sent down the Torah upon Musa - peace be upon him - and the Gospel upon 'Isa - peace be upon him -, before the sending down of the Koran;",
+    "to guide the God-fearing to faith and to the well-being of their religion and their worldly life, and He sent down what distinguishes between truth and falsehood.",
+    "And \"those who Allah's signs\" - the sent-down ones - \"deny, for them there is a severe punishment\", a mighty one.",
+    "And Allah is All-Mighty, He is not overcome, Possessor of retribution against the one who denies His proofs and evidences and His uniqueness in divinity."
+   ],
+   "backTranslation": "He sent down to you the Koran with the truth about which there is no doubt, as a confirmation of what was before it of books and messengers, and He sent down the Torah upon Musa - peace be upon him - and the Gospel upon 'Isa - peace be upon him -, before the sending down of the Koran; to guide the God-fearing to faith and to the well-being of their religion and their worldly life, and He sent down what distinguishes between truth and falsehood. And \"those who Allah's signs\" - the sent-down ones - \"deny, for them there is a severe punishment\", a mighty one. And Allah is All-Mighty, He is not overcome, Possessor of retribution against the one who denies His proofs and evidences and His uniqueness in divinity.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.iman",
+    "m.isa",
+    "m.musa",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "diejenigen, die Allahs Zeichen",
+     "ar": "الذين كفروا بآيات الله",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "verleugnen, für sie gibt es strenge Strafe",
+     "ar": "كفروا بآيات الله لهم عذاب شديد",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:4",
+   "ar": "نَزَّل عليك القرآن بالحق الذي لا ريب فيه، مصدِّقًا لما قبله من كتب ورسل، وأنزل التوراة على موسى عليه السلام، والإنجيل على عيسى عليه السلام من قبل نزول القرآن؛ لإرشاد المتقين إلى الإيمان، وصلاح دينهم ودنياهم، وأنزل ما يفرق بين الحق والباطل. والذين كفروا بآيات الله المنزلة، لهم عذاب عظيم. والله عزيز لا يُغَالَب، ذو انتقام بمن جحد حججه وأدلته، وتفرُّده بالألوهية.",
+   "sentences": [
+    "Er hat dir den Koran mit der Wahrheit herabgesandt, an der es keinen Zweifel gibt, als Bestätigung dessen, was vor ihm an Büchern und Gesandten war, und Er hat die Thora auf Musa - Friede sei auf ihm - und das Evangelium auf 'Isa - Friede sei auf ihm - herabgesandt, vor der Herabsendung des Korans;",
+    "um die Gottesfürchtigen zum Glauben zu leiten und zum Wohl ihrer Religion und ihres Diesseits, und Er hat herabgesandt, was zwischen Wahrheit und Falschem unterscheidet.",
+    "Und „diejenigen, die Allahs Zeichen“ [3:4, Übersetzung der Bedeutungen von Rowwad] – herabgesandte – „verleugnen, für sie gibt es strenge Strafe“ [3:4, Übersetzung der Bedeutungen von Rowwad], eine gewaltige.",
+    "Und Allah ist allmächtig, Er wird nicht überwältigt, Besitzer von Vergeltung an dem, der Seine Beweise und Belege sowie Seine Alleinstellung in der Göttlichkeit leugnet."
+   ],
+   "text": "Er hat dir den Koran mit der Wahrheit herabgesandt, an der es keinen Zweifel gibt, als Bestätigung dessen, was vor ihm an Büchern und Gesandten war, und Er hat die Thora auf Musa - Friede sei auf ihm - und das Evangelium auf 'Isa - Friede sei auf ihm - herabgesandt, vor der Herabsendung des Korans; um die Gottesfürchtigen zum Glauben zu leiten und zum Wohl ihrer Religion und ihres Diesseits, und Er hat herabgesandt, was zwischen Wahrheit und Falschem unterscheidet. Und „diejenigen, die Allahs Zeichen“ [3:4, Übersetzung der Bedeutungen von Rowwad] – herabgesandte – „verleugnen, für sie gibt es strenge Strafe“ [3:4, Übersetzung der Bedeutungen von Rowwad], eine gewaltige. Und Allah ist allmächtig, Er wird nicht überwältigt, Besitzer von Vergeltung an dem, der Seine Beweise und Belege sowie Seine Alleinstellung in der Göttlichkeit leugnet.",
+   "backSentences": [
+    "He sent down to you the Koran with the truth about which there is no doubt, as a confirmation of what was before it of books and messengers, and He sent down the Torah upon Musa - peace be upon him - and the Gospel upon 'Isa - peace be upon him -, before the sending down of the Koran;",
+    "to guide the God-fearing to faith and to the well-being of their religion and their worldly life, and He sent down what distinguishes between truth and falsehood.",
+    "And \"those who Allah's signs\" - the sent-down ones - \"deny, for them there is a severe punishment\", a mighty one.",
+    "And Allah is All-Mighty, He is not overcome, Possessor of retribution against the one who denies His proofs and evidences and His uniqueness in divinity."
+   ],
+   "backTranslation": "He sent down to you the Koran with the truth about which there is no doubt, as a confirmation of what was before it of books and messengers, and He sent down the Torah upon Musa - peace be upon him - and the Gospel upon 'Isa - peace be upon him -, before the sending down of the Koran; to guide the God-fearing to faith and to the well-being of their religion and their worldly life, and He sent down what distinguishes between truth and falsehood. And \"those who Allah's signs\" - the sent-down ones - \"deny, for them there is a severe punishment\", a mighty one. And Allah is All-Mighty, He is not overcome, Possessor of retribution against the one who denies His proofs and evidences and His uniqueness in divinity.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.iman",
+    "m.isa",
+    "m.musa",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "diejenigen, die Allahs Zeichen",
+     "ar": "الذين كفروا بآيات الله",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:4",
+     "sura": 3,
+     "aya": 4,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "verleugnen, für sie gibt es strenge Strafe",
+     "ar": "كفروا بآيات الله لهم عذاب شديد",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:5",
+   "ar": "إن الله محيط علمه بالخلائق، لا يخفى عليه شيء في الأرض ولا في السماء، قلَّ أو كثر.",
+   "sentences": [
+    "Wahrlich, Allahs Wissen umfasst die Geschöpfe: „vor Allah bleibt nichts verborgen, weder auf der Erde noch im Himmel“ [3:5, Übersetzung der Bedeutungen von Rowwad], sei es wenig oder viel."
+   ],
+   "text": "Wahrlich, Allahs Wissen umfasst die Geschöpfe: „vor Allah bleibt nichts verborgen, weder auf der Erde noch im Himmel“ [3:5, Übersetzung der Bedeutungen von Rowwad], sei es wenig oder viel.",
+   "backSentences": [
+    "Indeed, Allah's knowledge encompasses the creatures: \"before Allah nothing remains hidden, neither on the earth nor in the sky\", be it little or much."
+   ],
+   "backTranslation": "Indeed, Allah's knowledge encompasses the creatures: \"before Allah nothing remains hidden, neither on the earth nor in the sky\", be it little or much.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:5",
+     "sura": 3,
+     "aya": 5,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "vor Allah bleibt nichts verborgen, weder auf der Erde noch im Himmel",
+     "ar": "لا يخفى عليه شيء في الأرض ولا في السماء",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:6",
+   "ar": "هو وحده الذي يخلقكم في أرحام أمهاتكم كما يشاء، من ذكر وأنثى، وحسن وقبيح، وشقي وسعيد، لا معبود بحق سواه، العزيز الذي لا يُغالَب، الحكيم في أمره وتدبيره.",
+   "sentences": [
+    "Er allein ist es, Der euch in den Mutterleibern eurer Mütter erschafft, wie Er will, männlich und weiblich, schön und hässlich, unglücklich und glücklich; es gibt keinen Anbetungswürdigen mit Recht außer Ihm; Er ist der Allmächtige, Der nicht überwältigt wird, der Allweise in Seinem Befehl und Seiner Lenkung."
+   ],
+   "text": "Er allein ist es, Der euch in den Mutterleibern eurer Mütter erschafft, wie Er will, männlich und weiblich, schön und hässlich, unglücklich und glücklich; es gibt keinen Anbetungswürdigen mit Recht außer Ihm; Er ist der Allmächtige, Der nicht überwältigt wird, der Allweise in Seinem Befehl und Seiner Lenkung.",
+   "backSentences": [
+    "He alone is the One Who creates you in the wombs of your mothers as He wills, male and female, beautiful and ugly, wretched and happy; there is no one worthy of worship in truth except Him; He is the All-Mighty, Who is not overcome, the All-Wise in His command and His ordering."
+   ],
+   "backTranslation": "He alone is the One Who creates you in the wombs of your mothers as He wills, male and female, beautiful and ugly, wretched and happy; there is no one worthy of worship in truth except Him; He is the All-Mighty, Who is not overcome, the All-Wise in His command and His ordering.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:7",
+   "ar": "هو وحده الذي أنزل عليك القرآن: منه آيات واضحات الدلالة، هن أصل الكتاب الذي يُرجع إليه عند الاشتباه، ويُرَدُّ ما خالفه إليه، ومنه آيات أخر متشابهات تحتمل بعض المعاني، لا يتعيَّن المراد منها إلا بضمها إلى المحكم، فأصحاب القلوب المريضة الزائغة، لسوء قصدهم يتبعون هذه الآيات المتشابهات وحدها؛ ليثيروا الشبهات عند الناس، كي يضلوهم، ولتأويلهم لها على مذاهبهم الباطلة. ولا يعلم حقيقة معاني هذه الآيات إلا الله. والمتمكنون في العلم يقولون: آمنا بهذا القرآن، كله قد جاءنا من عند ربنا على لسان رسوله محمد صلى الله عليه وسلم، ويردُّون متشابهه إلى محكمه، وإنما يفهم ويعقل ويتدبر المعاني على وجهها الصحيح أولو العقول السليمة.",
+   "sentences": [
+    "Er allein ist es, Der dir den Koran herabgesandt hat: Dazu gehören Verse von klarer Bedeutung - sie sind der Kern des Buches, auf den man bei Zweifel zurückgreift und dem man zuordnet, was ihm widerspricht - und andere, mehrdeutige Verse, die mehrere Bedeutungen zulassen und deren Gemeintes nur bestimmt wird, indem man sie zum Eindeutigen hinzunimmt; so folgen die Besitzer der kranken, abgeirrten Herzen aus ihrer üblen Absicht allein diesen mehrdeutigen Versen;",
+    "um unter den Menschen Zweifel zu erregen, damit sie sie in die Irre führen, und um sie nach ihren falschen Lehrmeinungen auszulegen.",
+    "Und die Wirklichkeit der Bedeutungen dieser Verse kennt niemand außer Allah.",
+    "Und die im Wissen Gefestigten sagen: Wir glauben an diesen Koran, alles ist uns von unserem Herrn zugekommen, auf der Zunge Seines Gesandten Muhammad ﷺ, und sie führen sein Mehrdeutiges auf sein Eindeutiges zurück; und nur die Besitzer gesunden Verstandes verstehen, begreifen und bedenken die Bedeutungen in ihrer richtigen Weise."
+   ],
+   "text": "Er allein ist es, Der dir den Koran herabgesandt hat: Dazu gehören Verse von klarer Bedeutung - sie sind der Kern des Buches, auf den man bei Zweifel zurückgreift und dem man zuordnet, was ihm widerspricht - und andere, mehrdeutige Verse, die mehrere Bedeutungen zulassen und deren Gemeintes nur bestimmt wird, indem man sie zum Eindeutigen hinzunimmt; so folgen die Besitzer der kranken, abgeirrten Herzen aus ihrer üblen Absicht allein diesen mehrdeutigen Versen; um unter den Menschen Zweifel zu erregen, damit sie sie in die Irre führen, und um sie nach ihren falschen Lehrmeinungen auszulegen. Und die Wirklichkeit der Bedeutungen dieser Verse kennt niemand außer Allah. Und die im Wissen Gefestigten sagen: Wir glauben an diesen Koran, alles ist uns von unserem Herrn zugekommen, auf der Zunge Seines Gesandten Muhammad ﷺ, und sie führen sein Mehrdeutiges auf sein Eindeutiges zurück; und nur die Besitzer gesunden Verstandes verstehen, begreifen und bedenken die Bedeutungen in ihrer richtigen Weise.",
+   "backSentences": [
+    "He alone is the One Who sent down the Koran to you: among it are verses of clear meaning - they are the core of the Book, to which one returns in case of doubt and to which what contradicts it is referred - and other, ambiguous verses that allow several meanings and whose intended meaning is determined only by joining them to the clear; so the possessors of sick, deviated hearts, out of their bad intention, follow only these ambiguous verses;",
+    "to stir up doubts among the people so that they lead them astray, and to interpret them according to their false doctrines.",
+    "And the reality of the meanings of these verses is known to no one except Allah.",
+    "And those firmly grounded in knowledge say: We believe in this Koran, all of it has come to us from our Lord, on the tongue of His Messenger Muhammad ﷺ, and they refer its ambiguous to its clear; and only the possessors of sound minds understand, comprehend and ponder the meanings in their correct way."
+   ],
+   "backTranslation": "He alone is the One Who sent down the Koran to you: among it are verses of clear meaning - they are the core of the Book, to which one returns in case of doubt and to which what contradicts it is referred - and other, ambiguous verses that allow several meanings and whose intended meaning is determined only by joining them to the clear; so the possessors of sick, deviated hearts, out of their bad intention, follow only these ambiguous verses; to stir up doubts among the people so that they lead them astray, and to interpret them according to their false doctrines. And the reality of the meanings of these verses is known to no one except Allah. And those firmly grounded in knowledge say: We believe in this Koran, all of it has come to us from our Lord, on the tongue of His Messenger Muhammad ﷺ, and they refer its ambiguous to its clear; and only the possessors of sound minds understand, comprehend and ponder the meanings in their correct way.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:8",
    "ar": "ويقولون: يا ربنا لا تَصْرِف قلوبنا عن الإيمان بك بعد أن مننت علينا بالهداية لدينك، وامنحنا من فضلك رحمة واسعة، إنك أنت الوهاب: كثير الفضل والعطاء، تعطي مَن تشاء بغير حساب.",
    "sentences": [
@@ -8133,6 +8340,686 @@
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:10",
+   "ar": "إن الذين جحدوا الدين الحق وأنكروه، لن تنفعهم أموالهم ولا أولادهم من عذاب الله شيئًا إن وقع بهم في الدنيا، ولن تدفعه عنهم في الآخرة، وهؤلاء هم حطب النار يوم القيامة.",
+   "sentences": [
+    "Denjenigen, die die wahre Religion geleugnet und abgelehnt haben, „werden weder ihr Besitz noch ihre Kinder vor“ [3:10, Übersetzung der Bedeutungen von Rowwad] – der Strafe von – „Allah etwas nützen“ [3:10, Übersetzung der Bedeutungen von Rowwad], falls sie im Diesseits über sie hereinbricht, und sie werden sie ihnen im Jenseits auch nicht abwehren; und jene sind das Brennholz des Feuers am Tag der Auferstehung."
+   ],
+   "text": "Denjenigen, die die wahre Religion geleugnet und abgelehnt haben, „werden weder ihr Besitz noch ihre Kinder vor“ [3:10, Übersetzung der Bedeutungen von Rowwad] – der Strafe von – „Allah etwas nützen“ [3:10, Übersetzung der Bedeutungen von Rowwad], falls sie im Diesseits über sie hereinbricht, und sie werden sie ihnen im Jenseits auch nicht abwehren; und jene sind das Brennholz des Feuers am Tag der Auferstehung.",
+   "backSentences": [
+    "For those who have denied and rejected the true religion, \"neither their wealth nor their children will before\" - the punishment of - \"Allah avail anything\", should it befall them in this world, and they will not ward it off from them in the Hereafter either; and those are the firewood of the Fire on the Day of Resurrection."
+   ],
+   "backTranslation": "For those who have denied and rejected the true religion, \"neither their wealth nor their children will before\" - the punishment of - \"Allah avail anything\", should it befall them in this world, and they will not ward it off from them in the Hereafter either; and those are the firewood of the Fire on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:10",
+     "sura": 3,
+     "aya": 10,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "werden weder ihr Besitz noch ihre Kinder vor",
+     "ar": "لن تغني عنهم أموالهم ولا أولادهم من",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:10",
+     "sura": 3,
+     "aya": 10,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Allah etwas nützen",
+     "ar": "الله شيئا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:11",
+   "ar": "شأن الكافرين في تكذيبهم وما ينزل بهم، شأن آل فرعون والذين من قبلهم من الكافرين، أنكروا آيات الله الواضحة، فعاجلهم بالعقوبة بسبب تكذيبهم وعنادهم. والله شديد العقاب لمن كفر به وكذَّب رسله.",
+   "sentences": [
+    "Die Lage der Ungläubigen in ihrer Leugnung und in dem, was sie trifft, gleicht der Lage der Leute des Pharao und derer vor ihnen unter den Ungläubigen: sie lehnten die klaren Zeichen Allahs ab, da ereilte Er sie rasch mit der Strafe wegen ihrer Leugnung und ihrer Halsstarrigkeit.",
+    "Und Allah ist streng im Bestrafen gegenüber dem, der Ihn verleugnet und Seine Gesandten für Lüge erklärt hat."
+   ],
+   "text": "Die Lage der Ungläubigen in ihrer Leugnung und in dem, was sie trifft, gleicht der Lage der Leute des Pharao und derer vor ihnen unter den Ungläubigen: sie lehnten die klaren Zeichen Allahs ab, da ereilte Er sie rasch mit der Strafe wegen ihrer Leugnung und ihrer Halsstarrigkeit. Und Allah ist streng im Bestrafen gegenüber dem, der Ihn verleugnet und Seine Gesandten für Lüge erklärt hat.",
+   "backSentences": [
+    "The case of the unbelievers in their denial and in what befalls them is like the case of the people of the Pharaoh and those before them among the unbelievers: they rejected the clear signs of Allah, so He swiftly seized them with punishment because of their denial and their stubbornness.",
+    "And Allah is severe in punishing the one who has denied Him and declared His messengers liars."
+   ],
+   "backTranslation": "The case of the unbelievers in their denial and in what befalls them is like the case of the people of the Pharaoh and those before them among the unbelievers: they rejected the clear signs of Allah, so He swiftly seized them with punishment because of their denial and their stubbornness. And Allah is severe in punishing the one who has denied Him and declared His messengers liars.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:12",
+   "ar": "قل -أيها الرسول-، للذين كفروا من اليهود وغيرهم والذين استهانوا بنصرك في \"بَدْر\": إنكم ستُهْزَمون في الدنيا وستموتون على الكفر، وتحشرون إلى نار جهنم؛ لتكون فراشًا دائمًا لكم، وبئس الفراش.",
+   "sentences": [
+    "Sprich - o Gesandter - zu denen, die ungläubig sind, unter den Juden und anderen, und zu denen, die deine Hilfe bei Badr geringschätzten: Ihr werdet im Diesseits besiegt werden und im Unglauben sterben, und ihr werdet zum Feuer der Hölle versammelt werden;",
+    "damit sie euch ein beständiges Lager ist, und schlimm ist das Lager."
+   ],
+   "text": "Sprich - o Gesandter - zu denen, die ungläubig sind, unter den Juden und anderen, und zu denen, die deine Hilfe bei Badr geringschätzten: Ihr werdet im Diesseits besiegt werden und im Unglauben sterben, und ihr werdet zum Feuer der Hölle versammelt werden; damit sie euch ein beständiges Lager ist, und schlimm ist das Lager.",
+   "backSentences": [
+    "Say - O Messenger - to those who disbelieve, among the Jews and others, and to those who belittled your victory at Badr: You will be defeated in this world and will die in disbelief, and you will be gathered to the Fire of Hell;",
+    "so that it is a lasting resting place for you, and wretched is the resting place."
+   ],
+   "backTranslation": "Say - O Messenger - to those who disbelieve, among the Jews and others, and to those who belittled your victory at Badr: You will be defeated in this world and will die in disbelief, and you will be gathered to the Fire of Hell; so that it is a lasting resting place for you, and wretched is the resting place.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jahannam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:13",
+   "ar": "قد كان لكم -أيها اليهود المتكبرون المعاندون- دلالة عظيمة في جماعتين تقابلتا في معركة \"بَدْر\": جماعة تقاتل من أجل دين الله، وهم محمد صلى الله عليه وسلم وأصحابه، وجماعة أخرى كافرة بالله، تقاتل من أجل الباطل، ترى المؤمنين في العدد مثليهم رأي العين، وقد جعل الله ذلك سببًا لنصر المسلمين عليهم. والله يؤيِّد بنصره من يشاء من عباده. إن في هذا الذي حدث لَعِظة عظيمة لأصحاب البصائر الذين يهتدون إلى حكم الله وأفعاله.",
+   "sentences": [
+    "Ihr hattet - o ihr hochmütigen, halsstarrigen Juden - ein gewaltiges Zeichen in zwei Gruppen, die in der Schlacht von Badr aufeinandertrafen: eine Gruppe, die um der Religion Allahs willen kämpft, und das sind Muhammad ﷺ und seine Gefährten, und eine andere Gruppe, die Allah gegenüber ungläubig ist und für das Falsche kämpft; sie sah die Gläubigen an Zahl als doppelt so viele wie sich selbst, dem Augenschein nach, und Allah hat dies zu einem Grund für den Sieg der Muslime über sie gemacht.",
+    "Und Allah stärkt mit Seiner Hilfe, wen Er will von Seinen Dienern.",
+    "In dem, was geschehen ist, liegt eine gewaltige Mahnung für die Besitzer von Einsicht, die zum Urteil Allahs und zu Seinen Taten rechtgeleitet werden."
+   ],
+   "text": "Ihr hattet - o ihr hochmütigen, halsstarrigen Juden - ein gewaltiges Zeichen in zwei Gruppen, die in der Schlacht von Badr aufeinandertrafen: eine Gruppe, die um der Religion Allahs willen kämpft, und das sind Muhammad ﷺ und seine Gefährten, und eine andere Gruppe, die Allah gegenüber ungläubig ist und für das Falsche kämpft; sie sah die Gläubigen an Zahl als doppelt so viele wie sich selbst, dem Augenschein nach, und Allah hat dies zu einem Grund für den Sieg der Muslime über sie gemacht. Und Allah stärkt mit Seiner Hilfe, wen Er will von Seinen Dienern. In dem, was geschehen ist, liegt eine gewaltige Mahnung für die Besitzer von Einsicht, die zum Urteil Allahs und zu Seinen Taten rechtgeleitet werden.",
+   "backSentences": [
+    "You had - O you arrogant, stubborn Jews - a great sign in two groups that met in the battle of Badr: one group fighting for the sake of the religion of Allah, and they are Muhammad ﷺ and his companions, and another group, disbelieving in Allah and fighting for falsehood; it saw the believers as twice as many as itself in number, to the eye's sight, and Allah made this a cause of the Muslims' victory over them.",
+    "And Allah strengthens with His help whom He wills of His servants.",
+    "In what happened there is a great admonition for the possessors of insight, who are guided to the judgment of Allah and to His acts."
+   ],
+   "backTranslation": "You had - O you arrogant, stubborn Jews - a great sign in two groups that met in the battle of Badr: one group fighting for the sake of the religion of Allah, and they are Muhammad ﷺ and his companions, and another group, disbelieving in Allah and fighting for falsehood; it saw the believers as twice as many as itself in number, to the eye's sight, and Allah made this a cause of the Muslims' victory over them. And Allah strengthens with His help whom He wills of His servants. In what happened there is a great admonition for the possessors of insight, who are guided to the judgment of Allah and to His acts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:14",
+   "ar": "حُسِّن للناس حبُّ الشهوات من النساء والبنين، والأموال الكثيرة من الذهب والفضة، والخيل الحسان، والأنعام من الإبل والبقر والغنم، والأرض المتَّخَذة للغراس والزراعة. ذلك زهرة الحياة الدنيا وزينتها الفانية. والله عنده حسن المرجع والثواب، وهو الجنَّة.",
+   "sentences": [
+    "Schön gemacht wurde „den Menschen die Liebe zu den Begierden, nach Frauen, Söhnen“ [3:14, Übersetzung der Bedeutungen von Rowwad], ebenso (die Liebe zu) den vielen Gütern an Gold und Silber, den schönen Pferden, dem Vieh - Kamelen, Rindern und Schafen - und dem Land, das für Pflanzung und Ackerbau genommen wird.",
+    "Das ist die Blüte des diesseitigen Lebens und sein vergänglicher Schmuck.",
+    "Und bei Allah ist die schöne Rückkehr und der Lohn, und das ist das Paradies."
+   ],
+   "text": "Schön gemacht wurde „den Menschen die Liebe zu den Begierden, nach Frauen, Söhnen“ [3:14, Übersetzung der Bedeutungen von Rowwad], ebenso (die Liebe zu) den vielen Gütern an Gold und Silber, den schönen Pferden, dem Vieh - Kamelen, Rindern und Schafen - und dem Land, das für Pflanzung und Ackerbau genommen wird. Das ist die Blüte des diesseitigen Lebens und sein vergänglicher Schmuck. Und bei Allah ist die schöne Rückkehr und der Lohn, und das ist das Paradies.",
+   "backSentences": [
+    "Made beautiful was \"for the people the love of desires, for women, sons\", likewise (the love of) the abundant goods of gold and silver, the fine horses, the livestock - camels, cattle and sheep - and the land taken for planting and farming.",
+    "That is the bloom of worldly life and its perishing adornment.",
+    "And with Allah is the beautiful return and the reward, and that is Paradise."
+   ],
+   "backTranslation": "Made beautiful was \"for the people the love of desires, for women, sons\", likewise (the love of) the abundant goods of gold and silver, the fine horses, the livestock - camels, cattle and sheep - and the land taken for planting and farming. That is the bloom of worldly life and its perishing adornment. And with Allah is the beautiful return and the reward, and that is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:14",
+     "sura": 3,
+     "aya": 14,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "den Menschen die Liebe zu den Begierden, nach Frauen, Söhnen",
+     "ar": "للناس حب الشهوات من النساء والبنين",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:15",
+   "ar": "قل -أيها الرسول-: أأخبركم بخير مما زُيِّن للنَّاس في هذه الحياة الدنيا، لمن راقب الله وخاف عقابه جنات تجري من تحت قصورها وأشجارها الأنهار، خالدين فيها، ولهم فيها أزواج مطهرات من الحيض والنفاس وسوء الخلق، ولهم أعظم من ذلك: رضوان من الله. والله مطَّلِع على سرائر خلقه، عالم بأحوالهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Sprich - o Gesandter -: Soll ich euch Besseres verkünden als das, was den Menschen in diesem diesseitigen Leben schön gemacht wurde? Für den, der Allah im Auge hatte und Seine Strafe fürchtete, gibt es Gärten, unter deren Palästen und Bäumen die Bäche fließen, ewig darin verweilend, und für sie gibt es darin Gattinnen, rein von Menstruation, Wochenfluss und schlechtem Charakter, und für sie gibt es Größeres als das: Wohlgefallen von Allah.",
+    "Und Allah ist über die Geheimnisse Seiner Geschöpfe unterrichtet, kundig ihrer Lage, und Er wird sie dafür vergelten."
+   ],
+   "text": "Sprich - o Gesandter -: Soll ich euch Besseres verkünden als das, was den Menschen in diesem diesseitigen Leben schön gemacht wurde? Für den, der Allah im Auge hatte und Seine Strafe fürchtete, gibt es Gärten, unter deren Palästen und Bäumen die Bäche fließen, ewig darin verweilend, und für sie gibt es darin Gattinnen, rein von Menstruation, Wochenfluss und schlechtem Charakter, und für sie gibt es Größeres als das: Wohlgefallen von Allah. Und Allah ist über die Geheimnisse Seiner Geschöpfe unterrichtet, kundig ihrer Lage, und Er wird sie dafür vergelten.",
+   "backSentences": [
+    "Say - O Messenger -: Shall I tell you of something better than what was made beautiful for the people in this worldly life? For the one who was mindful of Allah and feared His punishment there are gardens beneath whose palaces and trees rivers flow, abiding therein forever, and for them there are therein spouses purified of menstruation, postnatal bleeding and bad character, and for them there is something greater than that: good pleasure from Allah.",
+    "And Allah is informed about the secrets of His creatures, aware of their condition, and He will repay them for that."
+   ],
+   "backTranslation": "Say - O Messenger -: Shall I tell you of something better than what was made beautiful for the people in this worldly life? For the one who was mindful of Allah and feared His punishment there are gardens beneath whose palaces and trees rivers flow, abiding therein forever, and for them there are therein spouses purified of menstruation, postnatal bleeding and bad character, and for them there is something greater than that: good pleasure from Allah. And Allah is informed about the secrets of His creatures, aware of their condition, and He will repay them for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:16",
+   "ar": "هؤلاء العباد المتقون يقولون: إننا آمنا بك، واتبعنا رسولك محمدًا صلى الله عليه وسلم، فامْحُ عنا ما اقترفناه من ذنوب، ونجنا من عذاب النار.",
+   "sentences": [
+    "Diese gottesfürchtigen Diener sagen: Wir glauben an Dich und wir sind Deinem Gesandten Muhammad ﷺ gefolgt, so tilge von uns, was wir an Sünden begangen haben, und rette uns vor der Strafe des Feuers."
+   ],
+   "text": "Diese gottesfürchtigen Diener sagen: Wir glauben an Dich und wir sind Deinem Gesandten Muhammad ﷺ gefolgt, so tilge von uns, was wir an Sünden begangen haben, und rette uns vor der Strafe des Feuers.",
+   "backSentences": [
+    "These God-fearing servants say: We believe in You and we have followed Your Messenger Muhammad ﷺ, so erase from us what we have committed of sins, and save us from the punishment of the Fire."
+   ],
+   "backTranslation": "These God-fearing servants say: We believe in You and we have followed Your Messenger Muhammad ﷺ, so erase from us what we have committed of sins, and save us from the punishment of the Fire.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.saw",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:17",
+   "ar": "هم الذين اتصفوا بالصبر على الطاعات، وعن المعاصي، وعلى ما يصيبهم من أقدار الله المؤلمة، وبالصدق في الأقوال والأفعال وبالطاعة التامة، وبالإنفاق سرا وعلانية، وبالاستغفار في آخر الليل؛ لأنه مَظِنَّة القبول وإجابة الدعاء.",
+   "sentences": [
+    "Sie sind diejenigen, die sich durch Geduld im Gehorsam, im Meiden des Ungehorsams und angesichts dessen auszeichnen, was ihnen an schmerzlichen Fügungen Allahs zustößt, und durch Wahrhaftigkeit in Worten und Taten und durch vollkommenen Gehorsam, und durch das Ausgeben im Verborgenen und Offenen und durch das Bitten um Vergebung im letzten Teil der Nacht;",
+    "denn dies ist eine Zeit, in der Annahme und Erhörung des Bittgebets zu erwarten sind."
+   ],
+   "text": "Sie sind diejenigen, die sich durch Geduld im Gehorsam, im Meiden des Ungehorsams und angesichts dessen auszeichnen, was ihnen an schmerzlichen Fügungen Allahs zustößt, und durch Wahrhaftigkeit in Worten und Taten und durch vollkommenen Gehorsam, und durch das Ausgeben im Verborgenen und Offenen und durch das Bitten um Vergebung im letzten Teil der Nacht; denn dies ist eine Zeit, in der Annahme und Erhörung des Bittgebets zu erwarten sind.",
+   "backSentences": [
+    "They are those distinguished by patience in obedience, in avoiding disobedience, and in what befalls them of Allah's painful decrees, and by truthfulness in words and deeds and by complete obedience, and by spending in secret and in public and by seeking forgiveness in the last part of the night;",
+    "for this is a time in which acceptance and the answering of supplication are to be expected."
+   ],
+   "backTranslation": "They are those distinguished by patience in obedience, in avoiding disobedience, and in what befalls them of Allah's painful decrees, and by truthfulness in words and deeds and by complete obedience, and by spending in secret and in public and by seeking forgiveness in the last part of the night; for this is a time in which acceptance and the answering of supplication are to be expected.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:18",
+   "ar": "شهد الله أنه المتفرد بالإلهية، وقَرَنَ شهادته بشهادة الملائكة وأهل العلم، على أجلِّ مشهود عليه، وهو توحيده تعالى وقيامه بالعدل، لا إله إلا هو العزيز الذي لا يمتنع عليه شيء أراده، الحكيم في أقواله وأفعاله.",
+   "sentences": [
+    "Allah bezeugt, dass Er der Alleinige in der Göttlichkeit ist, und Er hat Sein Zeugnis mit dem Zeugnis der Engel und der Wissenden verbunden, über das erhabenste, worüber Zeugnis abgelegt wird, nämlich Seine - des Erhabenen - Einzigkeit und Sein Aufrechterhalten der Gerechtigkeit: Es gibt keinen Anbetungswürdigen außer Ihm, den Allmächtigen, dem nichts widersteht, was Er will, den Allweisen in Seinen Worten und Taten."
+   ],
+   "text": "Allah bezeugt, dass Er der Alleinige in der Göttlichkeit ist, und Er hat Sein Zeugnis mit dem Zeugnis der Engel und der Wissenden verbunden, über das erhabenste, worüber Zeugnis abgelegt wird, nämlich Seine - des Erhabenen - Einzigkeit und Sein Aufrechterhalten der Gerechtigkeit: Es gibt keinen Anbetungswürdigen außer Ihm, den Allmächtigen, dem nichts widersteht, was Er will, den Allweisen in Seinen Worten und Taten.",
+   "backSentences": [
+    "Allah bears witness that He is the Unique One in divinity, and He joined His witness with the witness of the angels and the people of knowledge, over the most exalted thing witnessed, namely His - the Exalted's - oneness and His upholding of justice: There is no one worthy of worship except Him, the All-Mighty, to Whom nothing resists that He wills, the All-Wise in His words and deeds."
+   ],
+   "backTranslation": "Allah bears witness that He is the Unique One in divinity, and He joined His witness with the witness of the angels and the people of knowledge, over the most exalted thing witnessed, namely His - the Exalted's - oneness and His upholding of justice: There is no one worthy of worship except Him, the All-Mighty, to Whom nothing resists that He wills, the All-Wise in His words and deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:19",
+   "ar": "إن الدين الذي ارتضاه الله لخلقه وأرسل به رسله، ولا يَقْبَل غيره هو الإسلام، وهو الانقياد لله وحده بالطاعة والاستسلام له بالعبودية، واتباع الرسل فيما بعثهم الله به في كل حين حتى خُتموا بمحمد صلى الله عليه وسلم، الذي لا يقبل الله مِن أحد بعد بعثته دينًا سوى الإسلام الذي أُرسل به. وما وقع الخلاف بين أهل الكتاب من اليهود والنصارى، فتفرقوا شيعًا وأحزابًا إلا من بعد ما قامت الحجة عليهم بإرسال الرسل وإنزال الكتب؛ بغيًا وحسدًا طلبًا للدنيا. ومن يجحد آيات الله المنزلة وآياته الدالة على ربوبيته وألوهيته، فإن الله سريع الحساب، وسيجزيهم بما كانوا يعملون.",
+   "sentences": [
+    "Die Religion, mit der Allah für Seine Geschöpfe einverstanden ist, mit der Er Seine Gesandten gesandt hat und neben der Er keine andere annimmt, ist der Islam: das ist die Unterwerfung unter Allah allein im Gehorsam und die Hingabe an Ihn in der Dienerschaft und das Befolgen der Gesandten in dem, womit Allah sie zu jeder Zeit gesandt hat, bis sie mit Muhammad ﷺ abgeschlossen wurden, nach dessen Sendung Allah von niemandem eine andere Religion annimmt als den Islam, mit dem er gesandt wurde.",
+    "Und der Streit unter den Leuten der Schrift, den Juden und Christen, die sich in Gruppen und Parteien spalteten, kam erst auf, nachdem der Beweis gegen sie durch die Sendung der Gesandten und die Herabsendung der Schriften erbracht worden war;",
+    "aus Missgunst und Neid, im Streben nach dem Diesseits.",
+    "Und wer die herabgesandten Zeichen Allahs und Seine Zeichen verleugnet, die auf Seine Herrschaft als Herr und Seine Göttlichkeit hinweisen, so ist Allah schnell in der Abrechnung, und Er wird sie für das vergelten, was sie zu tun pflegten."
+   ],
+   "text": "Die Religion, mit der Allah für Seine Geschöpfe einverstanden ist, mit der Er Seine Gesandten gesandt hat und neben der Er keine andere annimmt, ist der Islam: das ist die Unterwerfung unter Allah allein im Gehorsam und die Hingabe an Ihn in der Dienerschaft und das Befolgen der Gesandten in dem, womit Allah sie zu jeder Zeit gesandt hat, bis sie mit Muhammad ﷺ abgeschlossen wurden, nach dessen Sendung Allah von niemandem eine andere Religion annimmt als den Islam, mit dem er gesandt wurde. Und der Streit unter den Leuten der Schrift, den Juden und Christen, die sich in Gruppen und Parteien spalteten, kam erst auf, nachdem der Beweis gegen sie durch die Sendung der Gesandten und die Herabsendung der Schriften erbracht worden war; aus Missgunst und Neid, im Streben nach dem Diesseits. Und wer die herabgesandten Zeichen Allahs und Seine Zeichen verleugnet, die auf Seine Herrschaft als Herr und Seine Göttlichkeit hinweisen, so ist Allah schnell in der Abrechnung, und Er wird sie für das vergelten, was sie zu tun pflegten.",
+   "backSentences": [
+    "The religion with which Allah is pleased for His creatures, with which He sent His messengers and besides which He accepts no other, is Islam: that is submission to Allah alone in obedience and surrender to Him in servitude and following the messengers in what Allah sent them with at every time, until they were sealed with Muhammad ﷺ, after whose mission Allah accepts from no one a religion other than Islam, with which he was sent.",
+    "And the dispute among the People of the Scripture, the Jews and Christians, who split into groups and parties, arose only after the proof had been established against them by the sending of the messengers and the sending down of the scriptures;",
+    "out of envy and jealousy, in pursuit of worldly life.",
+    "And whoever denies the sent-down signs of Allah and His signs that point to His lordship and His divinity, then Allah is swift in reckoning, and He will repay them for what they used to do."
+   ],
+   "backTranslation": "The religion with which Allah is pleased for His creatures, with which He sent His messengers and besides which He accepts no other, is Islam: that is submission to Allah alone in obedience and surrender to Him in servitude and following the messengers in what Allah sent them with at every time, until they were sealed with Muhammad ﷺ, after whose mission Allah accepts from no one a religion other than Islam, with which he was sent. And the dispute among the People of the Scripture, the Jews and Christians, who split into groups and parties, arose only after the proof had been established against them by the sending of the messengers and the sending down of the scriptures; out of envy and jealousy, in pursuit of worldly life. And whoever denies the sent-down signs of Allah and His signs that point to His lordship and His divinity, then Allah is swift in reckoning, and He will repay them for what they used to do.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.hisab",
+    "m.islam",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:20",
+   "ar": "فإن جادلك -أيها الرسول- أهل الكتاب في التوحيد بعد أن أقمت الحجة عليهم فقل لهم: إنني أخلصت لله وحده فلا أشرك به أحدًا، وكذلك من اتبعني من المؤمنين، أخلصوا لله وانقادوا له. وقل لهم ولمشركي العرب وغيرهم: إن أسلمتم فأنتم على الطريق المستقيم والهدى والحق، وإن توليتم فحسابكم على الله، وليس عليَّ إلا البلاغ، وقد أبلغتكم وأقمت عليكم الحجة. والله بصير بالعباد، لا يخفى عليه من أمرهم شيء.",
+   "sentences": [
+    "Wenn dich nun - o Gesandter - die Leute der Schrift über den Tauhid streiten, nachdem du den Beweis gegen sie erbracht hast, dann sag zu ihnen: Ich habe mich Allah allein aufrichtig zugewandt, so setze ich Ihm niemanden zur Seite, und ebenso (haben es) diejenigen unter den Gläubigen (getan), die mir gefolgt sind: Sie haben Allah gegenüber aufrichtig gehandelt und sich Ihm unterworfen.",
+    "Und sag zu ihnen und zu den Götzendienern der Araber und anderen: Wenn ihr den Islam annehmt, dann seid ihr auf dem geraden Weg, der Rechtleitung und der Wahrheit, und wenn ihr euch abkehrt, so liegt eure Abrechnung bei Allah, und mir obliegt nur die Übermittlung, und ich habe sie euch übermittelt und den Beweis gegen euch erbracht.",
+    "Und Allah ist wohl sehend über die Diener, nichts von ihrer Angelegenheit bleibt Ihm verborgen."
+   ],
+   "text": "Wenn dich nun - o Gesandter - die Leute der Schrift über den Tauhid streiten, nachdem du den Beweis gegen sie erbracht hast, dann sag zu ihnen: Ich habe mich Allah allein aufrichtig zugewandt, so setze ich Ihm niemanden zur Seite, und ebenso (haben es) diejenigen unter den Gläubigen (getan), die mir gefolgt sind: Sie haben Allah gegenüber aufrichtig gehandelt und sich Ihm unterworfen. Und sag zu ihnen und zu den Götzendienern der Araber und anderen: Wenn ihr den Islam annehmt, dann seid ihr auf dem geraden Weg, der Rechtleitung und der Wahrheit, und wenn ihr euch abkehrt, so liegt eure Abrechnung bei Allah, und mir obliegt nur die Übermittlung, und ich habe sie euch übermittelt und den Beweis gegen euch erbracht. Und Allah ist wohl sehend über die Diener, nichts von ihrer Angelegenheit bleibt Ihm verborgen.",
+   "backSentences": [
+    "If the People of the Scripture dispute with you - O Messenger - about tawhid after you have established the proof against them, then say to them: I have turned sincerely to Allah alone, so I ascribe no partner to Him, and likewise (have done) those among the believers who followed me: they were sincere towards Allah and submitted to Him.",
+    "And say to them and to the polytheists of the Arabs and others: If you accept Islam, then you are on the straight path, the guidance and the truth, and if you turn away, then your reckoning is with Allah, and I have only the conveying, and I have conveyed it to you and established the proof against you.",
+    "And Allah is well seeing of the servants, nothing of their affair remains hidden from Him."
+   ],
+   "backTranslation": "If the People of the Scripture dispute with you - O Messenger - about tawhid after you have established the proof against them, then say to them: I have turned sincerely to Allah alone, so I ascribe no partner to Him, and likewise (have done) those among the believers who followed me: they were sincere towards Allah and submitted to Him. And say to them and to the polytheists of the Arabs and others: If you accept Islam, then you are on the straight path, the guidance and the truth, and if you turn away, then your reckoning is with Allah, and I have only the conveying, and I have conveyed it to you and established the proof against you. And Allah is well seeing of the servants, nothing of their affair remains hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.muminun",
+    "m.rasul",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:21",
+   "ar": "إن الذين يجحدون بالدلائل الواضحة وما جاء به المرسلون، ويقتلون أنبياء الله ظلمًا بغير حق، ويقتلون الذين يأمرون بالعدل واتباع طريق الأنبياء، فبشِّرهم بعذاب موجع.",
+   "sentences": [
+    "Diejenigen, die die klaren Beweise und das, womit die Gesandten gekommen sind, leugnen und Allahs Propheten ungerechterweise ohne Recht töten und diejenigen töten, die zur Gerechtigkeit und zum Befolgen des Weges der Propheten auffordern - ihnen verkünde eine schmerzhafte Strafe."
+   ],
+   "text": "Diejenigen, die die klaren Beweise und das, womit die Gesandten gekommen sind, leugnen und Allahs Propheten ungerechterweise ohne Recht töten und diejenigen töten, die zur Gerechtigkeit und zum Befolgen des Weges der Propheten auffordern - ihnen verkünde eine schmerzhafte Strafe.",
+   "backSentences": [
+    "Those who deny the clear proofs and what the messengers came with, and kill Allah's prophets unjustly without right, and kill those who command justice and following the path of the prophets - give them tidings of a painful punishment."
+   ],
+   "backTranslation": "Those who deny the clear proofs and what the messengers came with, and kill Allah's prophets unjustly without right, and kill those who command justice and following the path of the prophets - give them tidings of a painful punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:22",
+   "ar": "أولئك الذين بطلت أعمالهم في الدنيا والآخرة، فلا يُقبل لهم عمل، وما لهم من ناصرٍ ينصرهم من عذاب الله.",
+   "sentences": [
+    "Jene sind diejenigen, deren Werke im Diesseits und im Jenseits hinfällig geworden sind, so wird von ihnen kein Werk angenommen, und sie haben keinen Helfer, der sie vor der Strafe Allahs unterstützt."
+   ],
+   "text": "Jene sind diejenigen, deren Werke im Diesseits und im Jenseits hinfällig geworden sind, so wird von ihnen kein Werk angenommen, und sie haben keinen Helfer, der sie vor der Strafe Allahs unterstützt.",
+   "backSentences": [
+    "Those are the ones whose deeds have become void in this world and in the Hereafter, so no deed is accepted from them, and they have no helper to support them against the punishment of Allah."
+   ],
+   "backTranslation": "Those are the ones whose deeds have become void in this world and in the Hereafter, so no deed is accepted from them, and they have no helper to support them against the punishment of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:23",
+   "ar": "أرأيت -أيها الرسول- أعجب من حال هؤلاء اليهود الذين أتاهم الله حظا من الكتاب فعلموا أن ما جئت به هو الحق، يُدْعون إلى ما جاء في كتاب الله -وهو القرآن- ليفصل بينهم فيما اختلفوا فيه، فإن لم يوافق أهواءهم يَأْبَ كثير منهم حكم الله؛ لأن من عادتهم الإعراض عن الحق؟",
+   "sentences": [
+    "Hast du - o Gesandter - Erstaunlicheres gesehen als den Zustand dieser Juden, denen Allah einen Anteil an der Schrift gegeben hat, sodass sie wussten, dass das, womit du gekommen bist, die Wahrheit ist, und die zu dem aufgerufen werden, was im Buch Allahs steht - und das ist der Koran -, damit es zwischen ihnen in dem entscheide, worüber sie uneins waren, und von denen, wenn es ihren Neigungen nicht entspricht, viele das Urteil Allahs ablehnen;",
+    "weil es zu ihrer Gewohnheit gehört, sich von der Wahrheit abzuwenden?"
+   ],
+   "text": "Hast du - o Gesandter - Erstaunlicheres gesehen als den Zustand dieser Juden, denen Allah einen Anteil an der Schrift gegeben hat, sodass sie wussten, dass das, womit du gekommen bist, die Wahrheit ist, und die zu dem aufgerufen werden, was im Buch Allahs steht - und das ist der Koran -, damit es zwischen ihnen in dem entscheide, worüber sie uneins waren, und von denen, wenn es ihren Neigungen nicht entspricht, viele das Urteil Allahs ablehnen; weil es zu ihrer Gewohnheit gehört, sich von der Wahrheit abzuwenden?",
+   "backSentences": [
+    "Have you seen - O Messenger - anything more astonishing than the state of these Jews, to whom Allah gave a share of the Scripture, so that they knew that what you came with is the truth, and who are called to what is in the Book of Allah - and that is the Koran - so that it may judge between them in what they differed about, and of whom, if it does not match their desires, many refuse the judgment of Allah;",
+    "because it is their habit to turn away from the truth?"
+   ],
+   "backTranslation": "Have you seen - O Messenger - anything more astonishing than the state of these Jews, to whom Allah gave a share of the Scripture, so that they knew that what you came with is the truth, and who are called to what is in the Book of Allah - and that is the Koran - so that it may judge between them in what they differed about, and of whom, if it does not match their desires, many refuse the judgment of Allah; because it is their habit to turn away from the truth?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:24",
+   "ar": "ذلك الانصراف عن الحق سببه اعتقاد فاسد لدى أهل الكتاب؛ بأنهم لن يعذَّبوا إلا أيامًا قليلة، وهذا الاعتقاد أدى إلى جرأتهم على الله واستهانتهم بدينه، واستمرارهم على دينهم الباطل الذي خَدَعوا به أنفسهم.",
+   "sentences": [
+    "Diese Abkehr von der Wahrheit hat ihren Grund in einem verdorbenen Glauben bei den Leuten der Schrift;",
+    "dass sie nur wenige Tage bestraft werden; und dieser Glaube führte zu ihrer Dreistigkeit gegenüber Allah, zu ihrer Geringschätzung Seiner Religion und zu ihrem Beharren auf ihrer falschen Religion, mit der sie sich selbst getäuscht haben."
+   ],
+   "text": "Diese Abkehr von der Wahrheit hat ihren Grund in einem verdorbenen Glauben bei den Leuten der Schrift; dass sie nur wenige Tage bestraft werden; und dieser Glaube führte zu ihrer Dreistigkeit gegenüber Allah, zu ihrer Geringschätzung Seiner Religion und zu ihrem Beharren auf ihrer falschen Religion, mit der sie sich selbst getäuscht haben.",
+   "backSentences": [
+    "This turning away from the truth has its cause in a corrupt belief among the People of the Scripture;",
+    "that they will be punished only for a few days; and this belief led to their audacity towards Allah, their belittling of His religion, and their persistence in their false religion, with which they deceived themselves."
+   ],
+   "backTranslation": "This turning away from the truth has its cause in a corrupt belief among the People of the Scripture; that they will be punished only for a few days; and this belief led to their audacity towards Allah, their belittling of His religion, and their persistence in their false religion, with which they deceived themselves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:25",
+   "ar": "فكيف يكون حالهم إذا جمعهم الله ليحاسَبوا في يوم لا شك في وقوعه -وهو يوم القيامة-، وأخذ كل واحد جزاءَ ما اكتسب، وهم لا يظلمون شيئا؟",
+   "sentences": [
+    "Wie wird dann ihr Zustand sein, wenn Allah sie versammelt, damit sie abgerechnet werden, an einem Tag, an dessen Eintreten kein Zweifel besteht - und das ist der Tag der Auferstehung -, und jeder den Lohn für das erhält, was er erworben hat, und ihnen nichts an Unrecht zugefügt wird?"
+   ],
+   "text": "Wie wird dann ihr Zustand sein, wenn Allah sie versammelt, damit sie abgerechnet werden, an einem Tag, an dessen Eintreten kein Zweifel besteht - und das ist der Tag der Auferstehung -, und jeder den Lohn für das erhält, was er erworben hat, und ihnen nichts an Unrecht zugefügt wird?",
+   "backSentences": [
+    "How will their state be then, when Allah gathers them to be reckoned, on a day about whose occurrence there is no doubt - and that is the Day of Resurrection - and each one receives the recompense for what he has earned, and they are not wronged in anything?"
+   ],
+   "backTranslation": "How will their state be then, when Allah gathers them to be reckoned, on a day about whose occurrence there is no doubt - and that is the Day of Resurrection - and each one receives the recompense for what he has earned, and they are not wronged in anything?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:26",
+   "ar": "قل -أيها النبي متوجها إلى ربك بالدعاء-: يا مَن لك الملك كلُّه، أنت الذي تمنح الملك والمال والتمكين في الأرض مَن تشاء مِن خلقك، وتسلب الملك ممن تشاء، وتهب العزة في الدنيا والآخرة مَن تشاء، وتجعل الذلَّة على من تشاء، بيدك الخير، إنك -وحدك- على كل شيء قدير. وفي الآية إثبات لصفة اليد لله تعالى على ما يليق به سبحانه.",
+   "sentences": [
+    "Sprich - o Prophet, dich im Bittgebet an deinen Herrn wendend -: O Du, dem die gesamte Herrschaft gehört, Du bist es, der Herrschaft, Besitz und Festigung auf der Erde schenkt, wem Du von Deinen Geschöpfen willst, und Du nimmst die Herrschaft von dem, von dem Du willst, und Du verleihst Macht im Diesseits und im Jenseits, wem Du willst, und Du legst die Erniedrigung auf „wen Du willst.“ [3:26, Übersetzung der Bedeutungen von Rowwad] „In Deiner Hand ist (all) das Gute.“ [3:26, Übersetzung der Bedeutungen von Rowwad] „Wahrlich, Du“ [3:26, Übersetzung der Bedeutungen von Rowwad] – allein – „hast zu allem die Macht.“ [3:26, Übersetzung der Bedeutungen von Rowwad]",
+    "Und in dem Vers liegt die Bestätigung der Eigenschaft der Hand für Allah, den Erhabenen, in der Weise, die Ihm - gepriesen sei Er - gebührt."
+   ],
+   "text": "Sprich - o Prophet, dich im Bittgebet an deinen Herrn wendend -: O Du, dem die gesamte Herrschaft gehört, Du bist es, der Herrschaft, Besitz und Festigung auf der Erde schenkt, wem Du von Deinen Geschöpfen willst, und Du nimmst die Herrschaft von dem, von dem Du willst, und Du verleihst Macht im Diesseits und im Jenseits, wem Du willst, und Du legst die Erniedrigung auf „wen Du willst.“ [3:26, Übersetzung der Bedeutungen von Rowwad] „In Deiner Hand ist (all) das Gute.“ [3:26, Übersetzung der Bedeutungen von Rowwad] „Wahrlich, Du“ [3:26, Übersetzung der Bedeutungen von Rowwad] – allein – „hast zu allem die Macht.“ [3:26, Übersetzung der Bedeutungen von Rowwad] Und in dem Vers liegt die Bestätigung der Eigenschaft der Hand für Allah, den Erhabenen, in der Weise, die Ihm - gepriesen sei Er - gebührt.",
+   "backSentences": [
+    "Say - O Prophet, turning in supplication to your Lord -: O You to Whom all sovereignty belongs, You are the One Who gives sovereignty, wealth and establishment on the earth to whom You will of Your creatures, and You take sovereignty from whom You will, and You bestow honour in this world and the Hereafter on whom You will, and You lay humiliation on \"whom You will.\" \"In Your hand is (all) the good.\" \"Indeed, You\" - alone - \"have power over everything.\"",
+    "And in the verse there is the affirmation of the attribute of the hand for Allah, the Exalted, in the manner that befits Him - glorified be He."
+   ],
+   "backTranslation": "Say - O Prophet, turning in supplication to your Lord -: O You to Whom all sovereignty belongs, You are the One Who gives sovereignty, wealth and establishment on the earth to whom You will of Your creatures, and You take sovereignty from whom You will, and You bestow honour in this world and the Hereafter on whom You will, and You lay humiliation on \"whom You will.\" \"In Your hand is (all) the good.\" \"Indeed, You\" - alone - \"have power over everything.\" And in the verse there is the affirmation of the attribute of the hand for Allah, the Exalted, in the manner that befits Him - glorified be He.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:26",
+     "sura": 3,
+     "aya": 26,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "wen Du willst.",
+     "ar": "من تشاء",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:26",
+     "sura": 3,
+     "aya": 26,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "In Deiner Hand ist (all) das Gute.",
+     "ar": "بيدك الخير",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:26",
+     "sura": 3,
+     "aya": 26,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du",
+     "ar": "إنك",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:26",
+     "sura": 3,
+     "aya": 26,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "hast zu allem die Macht.",
+     "ar": "على كل شيء قدير",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:27",
+   "ar": "ومن دلائل قدرتك أنك تُدخل الليل في النهار، وتُدخل النهار في الليل، فيطول هذا ويقصر ذاك، وتُخرج الحي من الميت الذي لا حياة فيه، كإخراج الزرع من الحب، والمؤمن من الكافر، وتُخرج الميت من الحي كإخراج البيض من الدجاج، وترزق من تشاء مَن خلقك بغير حساب.",
+   "sentences": [
+    "Und zu den Beweisen Deiner Macht gehört, dass Du die Nacht in den Tag eintreten lässt und den Tag in die Nacht eintreten lässt, sodass dieser länger und jene kürzer wird, und dass Du das Lebendige aus dem Toten hervorbringst, in dem kein Leben ist, wie das Hervorbringen der Saat aus dem Korn und des Gläubigen aus dem Ungläubigen, und das Tote aus dem Lebendigen hervorbringst, wie das Hervorbringen des Eis aus dem Huhn, und dass Du, wem Du von Deinen Geschöpfen willst, ohne Berechnung versorgst."
+   ],
+   "text": "Und zu den Beweisen Deiner Macht gehört, dass Du die Nacht in den Tag eintreten lässt und den Tag in die Nacht eintreten lässt, sodass dieser länger und jene kürzer wird, und dass Du das Lebendige aus dem Toten hervorbringst, in dem kein Leben ist, wie das Hervorbringen der Saat aus dem Korn und des Gläubigen aus dem Ungläubigen, und das Tote aus dem Lebendigen hervorbringst, wie das Hervorbringen des Eis aus dem Huhn, und dass Du, wem Du von Deinen Geschöpfen willst, ohne Berechnung versorgst.",
+   "backSentences": [
+    "And among the proofs of Your power is that You make the night enter into the day and the day enter into the night, so that this one lengthens and that one shortens, and that You bring forth the living from the dead in which there is no life, like bringing forth the seed from the grain and the believer from the unbeliever, and bring forth the dead from the living, like bringing forth the egg from the hen, and that You provide for whom You will of Your creatures without reckoning."
+   ],
+   "backTranslation": "And among the proofs of Your power is that You make the night enter into the day and the day enter into the night, so that this one lengthens and that one shortens, and that You bring forth the living from the dead in which there is no life, like bringing forth the seed from the grain and the believer from the unbeliever, and bring forth the dead from the living, like bringing forth the egg from the hen, and that You provide for whom You will of Your creatures without reckoning.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:28",
+   "ar": "ينهى الله المؤمنين أن يتخذوا الكافرين أولياء بالمحبة والنصرة من دون المؤمنين، ومَن يتولهم فقد برِئ من الله، والله برِيء منه، إلا أن تكونوا ضعافًا خائفين فقد رخَّص الله لكم في مهادنتهم اتقاء لشرهم، حتى تقوى شوكتكم، ويحذركم الله نفسه، فاتقوه وخافوه. وإلى الله وحده رجوع الخلائق للحساب والجزاء.",
+   "sentences": [
+    "Allah verbietet den Gläubigen, die Ungläubigen aus Liebe und Unterstützung anstelle der Gläubigen zu Schutzherren zu nehmen; und wer sie zu Schutzherren nimmt, der hat mit Allah nichts mehr zu tun, und Allah hat mit ihm nichts zu tun, es sei denn, ihr seid schwach und fürchtet euch, dann hat Allah euch erlaubt, ihnen gegenüber Zurückhaltung zu üben, um euch vor ihrem Übel zu schützen, bis eure Stärke wächst; und Allah mahnt euch zur Vorsicht vor Sich selbst, so hütet euch vor Ihm in Gottesfurcht und fürchtet Ihn.",
+    "Und zu Allah allein ist die Rückkehr der Geschöpfe zur Abrechnung und Vergeltung."
+   ],
+   "text": "Allah verbietet den Gläubigen, die Ungläubigen aus Liebe und Unterstützung anstelle der Gläubigen zu Schutzherren zu nehmen; und wer sie zu Schutzherren nimmt, der hat mit Allah nichts mehr zu tun, und Allah hat mit ihm nichts zu tun, es sei denn, ihr seid schwach und fürchtet euch, dann hat Allah euch erlaubt, ihnen gegenüber Zurückhaltung zu üben, um euch vor ihrem Übel zu schützen, bis eure Stärke wächst; und Allah mahnt euch zur Vorsicht vor Sich selbst, so hütet euch vor Ihm in Gottesfurcht und fürchtet Ihn. Und zu Allah allein ist die Rückkehr der Geschöpfe zur Abrechnung und Vergeltung.",
+   "backSentences": [
+    "Allah forbids the believers to take the unbelievers as protectors out of love and support instead of the believers; and whoever takes them as protectors has nothing more to do with Allah, and Allah has nothing to do with him, unless you are weak and afraid, then Allah has permitted you to be conciliatory towards them to guard against their evil, until your strength grows; and Allah warns you about Himself, so guard yourselves against Him in God-fearing and fear Him.",
+    "And to Allah alone is the return of the creatures for reckoning and recompense."
+   ],
+   "backTranslation": "Allah forbids the believers to take the unbelievers as protectors out of love and support instead of the believers; and whoever takes them as protectors has nothing more to do with Allah, and Allah has nothing to do with him, unless you are weak and afraid, then Allah has permitted you to be conciliatory towards them to guard against their evil, until your strength grows; and Allah warns you about Himself, so guard yourselves against Him in God-fearing and fear Him. And to Allah alone is the return of the creatures for reckoning and recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:29",
+   "ar": "قل -أيها النبي- للمؤمنين: إن تكتموا ما استقر في قلوبكم من موالاة الكافرين ونصرتهم أو تظهروا ذلك لا يَخْفَ على الله منه شيء، فإنَّ علمه محيط بكل ما في السماوات وما في الأرض، وله القدرة التامة على كل شيء.",
+   "sentences": [
+    "Sprich - o Prophet - zu den Gläubigen: Wenn ihr verbergt, was sich in euren Herzen festgesetzt hat an Freundschaft mit den Ungläubigen und Unterstützung für sie, oder es offenlegt, so bleibt Allah davon nichts verborgen, denn Sein Wissen umfasst alles, „was in den Himmeln und was auf der Erde ist“ [3:29, Übersetzung der Bedeutungen von Rowwad], und Er hat die vollkommene Macht über alles."
+   ],
+   "text": "Sprich - o Prophet - zu den Gläubigen: Wenn ihr verbergt, was sich in euren Herzen festgesetzt hat an Freundschaft mit den Ungläubigen und Unterstützung für sie, oder es offenlegt, so bleibt Allah davon nichts verborgen, denn Sein Wissen umfasst alles, „was in den Himmeln und was auf der Erde ist“ [3:29, Übersetzung der Bedeutungen von Rowwad], und Er hat die vollkommene Macht über alles.",
+   "backSentences": [
+    "Say - O Prophet - to the believers: If you conceal what has settled in your hearts of friendship with the unbelievers and support for them, or reveal it, nothing of it remains hidden from Allah, for His knowledge encompasses everything, \"what is in the heavens and what is on the earth\", and He has complete power over everything."
+   ],
+   "backTranslation": "Say - O Prophet - to the believers: If you conceal what has settled in your hearts of friendship with the unbelievers and support for them, or reveal it, nothing of it remains hidden from Allah, for His knowledge encompasses everything, \"what is in the heavens and what is on the earth\", and He has complete power over everything.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:29",
+     "sura": 3,
+     "aya": 29,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "was in den Himmeln und was auf der Erde ist",
+     "ar": "ما في السموات وما في الأرض",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:30",
+   "ar": "وفي يوم القيامة يوم الجزاء تجد كل نفس ما عملت من خير ينتظرها موفرًا لتُجزَى به، وما عملت من عمل سيِّئ تجده في انتظارها أيضًا، فتتمنى لو أن بينها وبين هذا العمل زمنًا بعيدًا. فاستعدوا لهذا اليوم، وخافوا بطش الإله الجبار. ومع شدَّة عقابه فإنه سبحانه رءوف بالعباد.",
+   "sentences": [
+    "Und am Tag der Auferstehung: „An dem Tag“ [3:30, Übersetzung der Bedeutungen von Rowwad] – dem Tag der Vergeltung – „wird jede Seele das, was sie an Gutem getan hat, bereit (vor)finden“ [3:30, Übersetzung der Bedeutungen von Rowwad], es erwartet sie in voller Fülle, damit ihr dafür vergolten wird, und was sie an bösem Werk getan hat, findet sie ebenfalls in ihrer Erwartung, und sie wünscht sich, zwischen ihr und diesem Werk läge eine weite Zeit.",
+    "Darum bereitet euch auf diesen Tag vor und fürchtet den Zugriff des Anbetungswürdigen, des Gewaltigen.",
+    "Und trotz der Härte Seiner Strafe ist Er - gepriesen sei Er - gnädig zu den Dienern."
+   ],
+   "text": "Und am Tag der Auferstehung: „An dem Tag“ [3:30, Übersetzung der Bedeutungen von Rowwad] – dem Tag der Vergeltung – „wird jede Seele das, was sie an Gutem getan hat, bereit (vor)finden“ [3:30, Übersetzung der Bedeutungen von Rowwad], es erwartet sie in voller Fülle, damit ihr dafür vergolten wird, und was sie an bösem Werk getan hat, findet sie ebenfalls in ihrer Erwartung, und sie wünscht sich, zwischen ihr und diesem Werk läge eine weite Zeit. Darum bereitet euch auf diesen Tag vor und fürchtet den Zugriff des Anbetungswürdigen, des Gewaltigen. Und trotz der Härte Seiner Strafe ist Er - gepriesen sei Er - gnädig zu den Dienern.",
+   "backSentences": [
+    "And on the Day of Resurrection: \"On the day\" - the day of recompense - \"every soul will find what it did of good ready (to find)\", it awaits it in full, so that it be recompensed for it, and what it did of evil deed it will also find awaiting it, and it will wish that between it and this deed there were a long time.",
+    "So prepare for this day and fear the seizure of the Object of worship, the Mighty.",
+    "And despite the severity of His punishment, He - glorified be He - is gracious to the servants."
+   ],
+   "backTranslation": "And on the Day of Resurrection: \"On the day\" - the day of recompense - \"every soul will find what it did of good ready (to find)\", it awaits it in full, so that it be recompensed for it, and what it did of evil deed it will also find awaiting it, and it will wish that between it and this deed there were a long time. So prepare for this day and fear the seizure of the Object of worship, the Mighty. And despite the severity of His punishment, He - glorified be He - is gracious to the servants.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:30",
+     "sura": 3,
+     "aya": 30,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "An dem Tag",
+     "ar": "يوم",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:30",
+     "sura": 3,
+     "aya": 30,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "wird jede Seele das, was sie an Gutem getan hat, bereit (vor)finden",
+     "ar": "تجد كل نفس ما عملت من خير محضرا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:31",
+   "ar": "قل -أيها الرسول-: إن كنتم تحبون الله حقا فاتبعوني وآمنوا بي ظاهرًا وباطنًا، يحببكم الله، ويمحُ ذنوبكم، فإنه غفور لذنوب عباده المؤمنين، رحيم بهم. وهذه الآية الكريمة حاكمة على كل من ادعى محبة الله -تعالى- وليس متبعًا لنبيه محمد صلى الله عيه وسلم حق الاتباع، مطيعًا له في أمره ونهيه، فإنه كاذب في دعواه حتى يتابع الرسول صلى الله عليه وسلم حق الاتباع.",
+   "sentences": [
+    "„Sag:“ [3:31, Übersetzung der Bedeutungen von Rowwad] – o Gesandter – „Wenn ihr Allah liebt,“ [3:31, Übersetzung der Bedeutungen von Rowwad] – wahrhaftig – „dann folgt mir,“ [3:31, Übersetzung der Bedeutungen von Rowwad] und glaubt an mich, äußerlich und innerlich, so wird Allah euch lieben und eure Sünden tilgen, denn Er ist allvergebend für die Sünden Seiner gläubigen Diener, barmherzig mit ihnen.",
+    "Und dieser edle Vers entscheidet über jeden, der die Liebe zu Allah - dem Erhabenen - behauptet und seinem Propheten Muhammad ﷺ nicht in der gebotenen Weise folgt und ihm in seinem Befehl und Verbot nicht gehorcht: dieser ist in seiner Behauptung ein Lügner, bis er dem Gesandten ﷺ in der gebotenen Weise folgt."
+   ],
+   "text": "„Sag:“ [3:31, Übersetzung der Bedeutungen von Rowwad] – o Gesandter – „Wenn ihr Allah liebt,“ [3:31, Übersetzung der Bedeutungen von Rowwad] – wahrhaftig – „dann folgt mir,“ [3:31, Übersetzung der Bedeutungen von Rowwad] und glaubt an mich, äußerlich und innerlich, so wird Allah euch lieben und eure Sünden tilgen, denn Er ist allvergebend für die Sünden Seiner gläubigen Diener, barmherzig mit ihnen. Und dieser edle Vers entscheidet über jeden, der die Liebe zu Allah - dem Erhabenen - behauptet und seinem Propheten Muhammad ﷺ nicht in der gebotenen Weise folgt und ihm in seinem Befehl und Verbot nicht gehorcht: dieser ist in seiner Behauptung ein Lügner, bis er dem Gesandten ﷺ in der gebotenen Weise folgt.",
+   "backSentences": [
+    "\"Say:\" - O Messenger - \"If you love Allah,\" - truly - \"then follow me,\" and believe in me, outwardly and inwardly, then Allah will love you and erase your sins, for He is All-Forgiving of the sins of His believing servants, merciful to them.",
+    "And this noble verse rules over everyone who claims love of Allah - the Exalted - and does not follow His Prophet Muhammad ﷺ with due following, obeying him in his command and prohibition: he is a liar in his claim until he follows the Messenger ﷺ with due following."
+   ],
+   "backTranslation": "\"Say:\" - O Messenger - \"If you love Allah,\" - truly - \"then follow me,\" and believe in me, outwardly and inwardly, then Allah will love you and erase your sins, for He is All-Forgiving of the sins of His believing servants, merciful to them. And this noble verse rules over everyone who claims love of Allah - the Exalted - and does not follow His Prophet Muhammad ﷺ with due following, obeying him in his command and prohibition: he is a liar in his claim until he follows the Messenger ﷺ with due following.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:31",
+     "sura": 3,
+     "aya": 31,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Sag:",
+     "ar": "قل",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:31",
+     "sura": 3,
+     "aya": 31,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wenn ihr Allah liebt,",
+     "ar": "إن كنتم تحبون الله",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:31",
+     "sura": 3,
+     "aya": 31,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "dann folgt mir,",
+     "ar": "فاتبعوني",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:32",
+   "ar": "قل -أيها الرسول-: أطيعوا الله باتباع كتابه، وأطيعوا الرسول باتباع سنته في حياته وبعد مماته، فإن هم أعرضوا عنك، وأصروا على ما هم عليه مِن كفر وضلال، فليسوا أهلا لمحبة الله؛ فإن الله لا يحب الكافرين.",
+   "sentences": [
+    "Sprich - o Gesandter -: Gehorcht Allah, indem ihr Seinem Buch folgt, und gehorcht dem Gesandten, indem ihr seiner Sunna folgt, zu seinen Lebzeiten und nach seinem Tod; wenn sie sich nun von dir abkehren und auf ihrem Unglauben und Irrtum beharren, dann sind sie der Liebe Allahs nicht würdig;",
+    "denn Allah liebt die Ungläubigen nicht."
+   ],
+   "text": "Sprich - o Gesandter -: Gehorcht Allah, indem ihr Seinem Buch folgt, und gehorcht dem Gesandten, indem ihr seiner Sunna folgt, zu seinen Lebzeiten und nach seinem Tod; wenn sie sich nun von dir abkehren und auf ihrem Unglauben und Irrtum beharren, dann sind sie der Liebe Allahs nicht würdig; denn Allah liebt die Ungläubigen nicht.",
+   "backSentences": [
+    "Say - O Messenger -: Obey Allah by following His Book, and obey the Messenger by following his Sunnah, in his lifetime and after his death; if they then turn away from you and persist in their disbelief and error, then they are not worthy of Allah's love;",
+    "for Allah does not love the unbelievers."
+   ],
+   "backTranslation": "Say - O Messenger -: Obey Allah by following His Book, and obey the Messenger by following his Sunnah, in his lifetime and after his death; if they then turn away from you and persist in their disbelief and error, then they are not worthy of Allah's love; for Allah does not love the unbelievers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
