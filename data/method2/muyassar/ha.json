@@ -10,6 +10,869 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:26:90",
+   "ar": "وقُرِّبت الجنة للذين اجتنبوا الكفر والمعاصي، وأقبلوا على الله بالطاعة.",
+   "sentences": [
+    "Aka kusantar da Aljanna ga waɗanda suka nisanci kãfirci da sãɓõ, kuma suka fuskanci Allah da ɗã'a."
+   ],
+   "text": "Aka kusantar da Aljanna ga waɗanda suka nisanci kãfirci da sãɓõ, kuma suka fuskanci Allah da ɗã'a.",
+   "backSentences": [
+    "And Paradise was brought near to those who avoided disbelief and disobedience, and turned to Allah with obedience."
+   ],
+   "backTranslation": "And Paradise was brought near to those who avoided disbelief and disobedience, and turned to Allah with obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:91",
+   "ar": "وأُظهرت النار للكافرين الذين ضَلُّوا عن الهدى، وتجرَّؤوا على محارم الله وكذَّبوا رسله.",
+   "sentences": [
+    "Aka bayyanar da wuta ga kãfirai waɗanda suka ɓace daga shiriya, kuma suka yi ƙarfin hali a kan abin da Allah Ya haramta, kuma suka ƙaryata manzanninSa."
+   ],
+   "text": "Aka bayyanar da wuta ga kãfirai waɗanda suka ɓace daga shiriya, kuma suka yi ƙarfin hali a kan abin da Allah Ya haramta, kuma suka ƙaryata manzanninSa.",
+   "backSentences": [
+    "And the Fire was made manifest to the disbelievers who strayed from guidance, and dared what Allah has made forbidden, and denied His messengers."
+   ],
+   "backTranslation": "And the Fire was made manifest to the disbelievers who strayed from guidance, and dared what Allah has made forbidden, and denied His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.kuffar",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:92",
+   "ar": "وقيل لهم توبيخًا: أين آلهتكم التي كنتم تعبدونها مِن دون الله، وتزعمون أنها تشفع لكم اليوم؟ هل ينصرونكم، فيدفعون العذاب عنكم، أو ينتصرون بدفع العذاب عن أنفسهم؟ لا شيء من ذلك.",
+   "sentences": [
+    "Aka ce musu, dõmin tsawata musu: Inã abũbuwan bautarku waɗanda kuka kasance kunã bautãwa baicin Allah, kuma kunã da'awar cẽwa sunã yi muku ceto yau?",
+    "Shin, sunã taimakon ku, sai su kau da azãba daga gare ku, kõ kuwa su taimaki kansu da kau da azãba daga kansu?",
+    "Bãbu kõme daga wannan."
+   ],
+   "text": "Aka ce musu, dõmin tsawata musu: Inã abũbuwan bautarku waɗanda kuka kasance kunã bautãwa baicin Allah, kuma kunã da'awar cẽwa sunã yi muku ceto yau? Shin, sunã taimakon ku, sai su kau da azãba daga gare ku, kõ kuwa su taimaki kansu da kau da azãba daga kansu? Bãbu kõme daga wannan.",
+   "backSentences": [
+    "They were told, as a rebuke: Where are your gods which you used to worship besides Allah, and which you claimed would intercede for you today?",
+    "Do they help you, so that they ward off the punishment from you, or do they help themselves by warding off the punishment from themselves?",
+    "None of this."
+   ],
+   "backTranslation": "They were told, as a rebuke: Where are your gods which you used to worship besides Allah, and which you claimed would intercede for you today? Do they help you, so that they ward off the punishment from you, or do they help themselves by warding off the punishment from themselves? None of this.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:93",
+   "ar": "وقيل لهم توبيخًا: أين آلهتكم التي كنتم تعبدونها مِن دون الله، وتزعمون أنها تشفع لكم اليوم؟ هل ينصرونكم، فيدفعون العذاب عنكم، أو ينتصرون بدفع العذاب عن أنفسهم؟ لا شيء من ذلك.",
+   "sentences": [
+    "Aka ce musu, dõmin tsawata musu: Inã abũbuwan bautarku waɗanda kuka kasance kunã bautãwa baicin Allah, kuma kunã da'awar cẽwa sunã yi muku ceto yau?",
+    "Shin, sunã taimakon ku, sai su kau da azãba daga gare ku, kõ kuwa su taimaki kansu da kau da azãba daga kansu?",
+    "Bãbu kõme daga wannan."
+   ],
+   "text": "Aka ce musu, dõmin tsawata musu: Inã abũbuwan bautarku waɗanda kuka kasance kunã bautãwa baicin Allah, kuma kunã da'awar cẽwa sunã yi muku ceto yau? Shin, sunã taimakon ku, sai su kau da azãba daga gare ku, kõ kuwa su taimaki kansu da kau da azãba daga kansu? Bãbu kõme daga wannan.",
+   "backSentences": [
+    "They were told, as a rebuke: Where are your gods which you used to worship besides Allah, and which you claimed would intercede for you today?",
+    "Do they help you, so that they ward off the punishment from you, or do they help themselves by warding off the punishment from themselves?",
+    "None of this."
+   ],
+   "backTranslation": "They were told, as a rebuke: Where are your gods which you used to worship besides Allah, and which you claimed would intercede for you today? Do they help you, so that they ward off the punishment from you, or do they help themselves by warding off the punishment from themselves? None of this.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:95",
+   "ar": "فجُمِعوا وألقُوا في جهنم، هم والذين أضلوهم وأعوان إبليس الذين زيَّنوا لهم الشر، لم يُفْلِت منهم أحد.",
+   "sentences": [
+    "Sai aka tattara su aka jẽfa su a cikin Jahannama, sũ da waɗanda suka ɓatar da su da mataimakan Ibilĩsa waɗanda suka ƙawata musu sharri, bãbu wanda ya kuɓuta daga cikinsu."
+   ],
+   "text": "Sai aka tattara su aka jẽfa su a cikin Jahannama, sũ da waɗanda suka ɓatar da su da mataimakan Ibilĩsa waɗanda suka ƙawata musu sharri, bãbu wanda ya kuɓuta daga cikinsu.",
+   "backSentences": [
+    "So they were gathered and thrown into Hell, they and those who led them astray and the helpers of Iblis who made evil seem fair to them, and none of them escaped."
+   ],
+   "backTranslation": "So they were gathered and thrown into Hell, they and those who led them astray and the helpers of Iblis who made evil seem fair to them, and none of them escaped.",
+   "glossaryTerms": [
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:96",
+   "ar": "قالوا معترفين بخطئهم، وهم يتنازعون في جهنم مع مَن أضلوهم، تالله إننا كنا في الدنيا في ضلال واضح لا خفاء فيه؛ إذ نسويكم برب العالمين المستحق للعبادة وحده. وما أوقعنا في هذا المصير السيِّئ إلا المجرمون الذين دعونا إلى عبادة غير الله فاتبعناهم.",
+   "sentences": [
+    "Suka ce, sunã mãsu ikirãri da kuskurensu, alhãli sunã yin husũma a cikin Jahannama tãre da waɗanda suka ɓatar da su: Rantsuwa da Allah, lalle mun kasance a cikin dũniya a cikin ɓata bayyananna wadda bãbu ɓõyewa a cikinta;",
+    "“\"A lõkacin da muke daidaita ku da Ubangijin halittu.” [Sũrar Ash-Shu'ara 26:98, ma'anar Alƙur'ãni ta Gummi] – Wanda Yake cancanta a bauta Masa Shi kaɗai –.",
+    "Kuma bãbu wanda ya sãmar mana da wannan mũgun makõma fãce mãsu laifi, waɗanda suka kirã mu zuwa ga bautar wanin Allah, sai muka bi su."
+   ],
+   "text": "Suka ce, sunã mãsu ikirãri da kuskurensu, alhãli sunã yin husũma a cikin Jahannama tãre da waɗanda suka ɓatar da su: Rantsuwa da Allah, lalle mun kasance a cikin dũniya a cikin ɓata bayyananna wadda bãbu ɓõyewa a cikinta; “\"A lõkacin da muke daidaita ku da Ubangijin halittu.” [Sũrar Ash-Shu'ara 26:98, ma'anar Alƙur'ãni ta Gummi] – Wanda Yake cancanta a bauta Masa Shi kaɗai –. Kuma bãbu wanda ya sãmar mana da wannan mũgun makõma fãce mãsu laifi, waɗanda suka kirã mu zuwa ga bautar wanin Allah, sai muka bi su.",
+   "backSentences": [
+    "They said, admitting their error, while they were disputing in Hell with those who had led them astray: By Allah, we were in the world in a clear error in which there was no concealment;",
+    "“When we equated you with the Lord of the worlds.” [Ash-Shu'ara 26:98, Gummi's translation of the meanings] – the One Who deserves to be worshipped alone –.",
+    "And nothing brought us into this evil end except the criminals who called us to the worship of other than Allah, so we followed them."
+   ],
+   "backTranslation": "They said, admitting their error, while they were disputing in Hell with those who had led them astray: By Allah, we were in the world in a clear error in which there was no concealment; “When we equated you with the Lord of the worlds.” [Ash-Shu'ara 26:98, Gummi's translation of the meanings] – the One Who deserves to be worshipped alone –. And nothing brought us into this evil end except the criminals who called us to the worship of other than Allah, so we followed them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.ibadah",
+    "m.jahannam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:98",
+     "sura": 26,
+     "aya": 98,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"A lõkacin da muke daidaita ku da Ubangijin halittu.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:97",
+   "ar": "قالوا معترفين بخطئهم، وهم يتنازعون في جهنم مع مَن أضلوهم، تالله إننا كنا في الدنيا في ضلال واضح لا خفاء فيه؛ إذ نسويكم برب العالمين المستحق للعبادة وحده. وما أوقعنا في هذا المصير السيِّئ إلا المجرمون الذين دعونا إلى عبادة غير الله فاتبعناهم.",
+   "sentences": [
+    "Suka ce, sunã mãsu ikirãri da kuskurensu, alhãli sunã yin husũma a cikin Jahannama tãre da waɗanda suka ɓatar da su: Rantsuwa da Allah, lalle mun kasance a cikin dũniya a cikin ɓata bayyananna wadda bãbu ɓõyewa a cikinta;",
+    "“\"A lõkacin da muke daidaita ku da Ubangijin halittu.” [Sũrar Ash-Shu'ara 26:98, ma'anar Alƙur'ãni ta Gummi] – Wanda Yake cancanta a bauta Masa Shi kaɗai –.",
+    "Kuma bãbu wanda ya sãmar mana da wannan mũgun makõma fãce mãsu laifi, waɗanda suka kirã mu zuwa ga bautar wanin Allah, sai muka bi su."
+   ],
+   "text": "Suka ce, sunã mãsu ikirãri da kuskurensu, alhãli sunã yin husũma a cikin Jahannama tãre da waɗanda suka ɓatar da su: Rantsuwa da Allah, lalle mun kasance a cikin dũniya a cikin ɓata bayyananna wadda bãbu ɓõyewa a cikinta; “\"A lõkacin da muke daidaita ku da Ubangijin halittu.” [Sũrar Ash-Shu'ara 26:98, ma'anar Alƙur'ãni ta Gummi] – Wanda Yake cancanta a bauta Masa Shi kaɗai –. Kuma bãbu wanda ya sãmar mana da wannan mũgun makõma fãce mãsu laifi, waɗanda suka kirã mu zuwa ga bautar wanin Allah, sai muka bi su.",
+   "backSentences": [
+    "They said, admitting their error, while they were disputing in Hell with those who had led them astray: By Allah, we were in the world in a clear error in which there was no concealment;",
+    "“When we equated you with the Lord of the worlds.” [Ash-Shu'ara 26:98, Gummi's translation of the meanings] – the One Who deserves to be worshipped alone –.",
+    "And nothing brought us into this evil end except the criminals who called us to the worship of other than Allah, so we followed them."
+   ],
+   "backTranslation": "They said, admitting their error, while they were disputing in Hell with those who had led them astray: By Allah, we were in the world in a clear error in which there was no concealment; “When we equated you with the Lord of the worlds.” [Ash-Shu'ara 26:98, Gummi's translation of the meanings] – the One Who deserves to be worshipped alone –. And nothing brought us into this evil end except the criminals who called us to the worship of other than Allah, so we followed them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.ibadah",
+    "m.jahannam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:98",
+     "sura": 26,
+     "aya": 98,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"A lõkacin da muke daidaita ku da Ubangijin halittu.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:98",
+   "ar": "قالوا معترفين بخطئهم، وهم يتنازعون في جهنم مع مَن أضلوهم، تالله إننا كنا في الدنيا في ضلال واضح لا خفاء فيه؛ إذ نسويكم برب العالمين المستحق للعبادة وحده. وما أوقعنا في هذا المصير السيِّئ إلا المجرمون الذين دعونا إلى عبادة غير الله فاتبعناهم.",
+   "sentences": [
+    "Suka ce, sunã mãsu ikirãri da kuskurensu, alhãli sunã yin husũma a cikin Jahannama tãre da waɗanda suka ɓatar da su: Rantsuwa da Allah, lalle mun kasance a cikin dũniya a cikin ɓata bayyananna wadda bãbu ɓõyewa a cikinta;",
+    "“\"A lõkacin da muke daidaita ku da Ubangijin halittu.” [Sũrar Ash-Shu'ara 26:98, ma'anar Alƙur'ãni ta Gummi] – Wanda Yake cancanta a bauta Masa Shi kaɗai –.",
+    "Kuma bãbu wanda ya sãmar mana da wannan mũgun makõma fãce mãsu laifi, waɗanda suka kirã mu zuwa ga bautar wanin Allah, sai muka bi su."
+   ],
+   "text": "Suka ce, sunã mãsu ikirãri da kuskurensu, alhãli sunã yin husũma a cikin Jahannama tãre da waɗanda suka ɓatar da su: Rantsuwa da Allah, lalle mun kasance a cikin dũniya a cikin ɓata bayyananna wadda bãbu ɓõyewa a cikinta; “\"A lõkacin da muke daidaita ku da Ubangijin halittu.” [Sũrar Ash-Shu'ara 26:98, ma'anar Alƙur'ãni ta Gummi] – Wanda Yake cancanta a bauta Masa Shi kaɗai –. Kuma bãbu wanda ya sãmar mana da wannan mũgun makõma fãce mãsu laifi, waɗanda suka kirã mu zuwa ga bautar wanin Allah, sai muka bi su.",
+   "backSentences": [
+    "They said, admitting their error, while they were disputing in Hell with those who had led them astray: By Allah, we were in the world in a clear error in which there was no concealment;",
+    "“When we equated you with the Lord of the worlds.” [Ash-Shu'ara 26:98, Gummi's translation of the meanings] – the One Who deserves to be worshipped alone –.",
+    "And nothing brought us into this evil end except the criminals who called us to the worship of other than Allah, so we followed them."
+   ],
+   "backTranslation": "They said, admitting their error, while they were disputing in Hell with those who had led them astray: By Allah, we were in the world in a clear error in which there was no concealment; “When we equated you with the Lord of the worlds.” [Ash-Shu'ara 26:98, Gummi's translation of the meanings] – the One Who deserves to be worshipped alone –. And nothing brought us into this evil end except the criminals who called us to the worship of other than Allah, so we followed them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.ibadah",
+    "m.jahannam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:98",
+     "sura": 26,
+     "aya": 98,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"A lõkacin da muke daidaita ku da Ubangijin halittu.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:99",
+   "ar": "قالوا معترفين بخطئهم، وهم يتنازعون في جهنم مع مَن أضلوهم، تالله إننا كنا في الدنيا في ضلال واضح لا خفاء فيه؛ إذ نسويكم برب العالمين المستحق للعبادة وحده. وما أوقعنا في هذا المصير السيِّئ إلا المجرمون الذين دعونا إلى عبادة غير الله فاتبعناهم.",
+   "sentences": [
+    "Suka ce, sunã mãsu ikirãri da kuskurensu, alhãli sunã yin husũma a cikin Jahannama tãre da waɗanda suka ɓatar da su: Rantsuwa da Allah, lalle mun kasance a cikin dũniya a cikin ɓata bayyananna wadda bãbu ɓõyewa a cikinta;",
+    "“\"A lõkacin da muke daidaita ku da Ubangijin halittu.” [Sũrar Ash-Shu'ara 26:98, ma'anar Alƙur'ãni ta Gummi] – Wanda Yake cancanta a bauta Masa Shi kaɗai –.",
+    "Kuma bãbu wanda ya sãmar mana da wannan mũgun makõma fãce mãsu laifi, waɗanda suka kirã mu zuwa ga bautar wanin Allah, sai muka bi su."
+   ],
+   "text": "Suka ce, sunã mãsu ikirãri da kuskurensu, alhãli sunã yin husũma a cikin Jahannama tãre da waɗanda suka ɓatar da su: Rantsuwa da Allah, lalle mun kasance a cikin dũniya a cikin ɓata bayyananna wadda bãbu ɓõyewa a cikinta; “\"A lõkacin da muke daidaita ku da Ubangijin halittu.” [Sũrar Ash-Shu'ara 26:98, ma'anar Alƙur'ãni ta Gummi] – Wanda Yake cancanta a bauta Masa Shi kaɗai –. Kuma bãbu wanda ya sãmar mana da wannan mũgun makõma fãce mãsu laifi, waɗanda suka kirã mu zuwa ga bautar wanin Allah, sai muka bi su.",
+   "backSentences": [
+    "They said, admitting their error, while they were disputing in Hell with those who had led them astray: By Allah, we were in the world in a clear error in which there was no concealment;",
+    "“When we equated you with the Lord of the worlds.” [Ash-Shu'ara 26:98, Gummi's translation of the meanings] – the One Who deserves to be worshipped alone –.",
+    "And nothing brought us into this evil end except the criminals who called us to the worship of other than Allah, so we followed them."
+   ],
+   "backTranslation": "They said, admitting their error, while they were disputing in Hell with those who had led them astray: By Allah, we were in the world in a clear error in which there was no concealment; “When we equated you with the Lord of the worlds.” [Ash-Shu'ara 26:98, Gummi's translation of the meanings] – the One Who deserves to be worshipped alone –. And nothing brought us into this evil end except the criminals who called us to the worship of other than Allah, so we followed them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.ibadah",
+    "m.jahannam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:98",
+     "sura": 26,
+     "aya": 98,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"A lõkacin da muke daidaita ku da Ubangijin halittu.",
+     "ar": "إِذْ نُسَوِّيكُم بِرَبِّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:100",
+   "ar": "فلا أحدَ يشفع لنا، ويخلِّصنا من العذاب، ولا مَن يَصْدُق في مودتنا ويشفق علينا.",
+   "sentences": [
+    "Sabõda haka bãbu kõwa wanda zai yi mana ceto, ya kuɓutar da mu daga azãba, kuma bãbu wanda yake gaskiya a cikin sõyayyarmu, kuma yanã jin tausayinmu."
+   ],
+   "text": "Sabõda haka bãbu kõwa wanda zai yi mana ceto, ya kuɓutar da mu daga azãba, kuma bãbu wanda yake gaskiya a cikin sõyayyarmu, kuma yanã jin tausayinmu.",
+   "backSentences": [
+    "So there is no one who will intercede for us and deliver us from the punishment, and no one who is sincere in his affection for us and has compassion for us."
+   ],
+   "backTranslation": "So there is no one who will intercede for us and deliver us from the punishment, and no one who is sincere in his affection for us and has compassion for us.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:101",
+   "ar": "فلا أحدَ يشفع لنا، ويخلِّصنا من العذاب، ولا مَن يَصْدُق في مودتنا ويشفق علينا.",
+   "sentences": [
+    "Sabõda haka bãbu kõwa wanda zai yi mana ceto, ya kuɓutar da mu daga azãba, kuma bãbu wanda yake gaskiya a cikin sõyayyarmu, kuma yanã jin tausayinmu."
+   ],
+   "text": "Sabõda haka bãbu kõwa wanda zai yi mana ceto, ya kuɓutar da mu daga azãba, kuma bãbu wanda yake gaskiya a cikin sõyayyarmu, kuma yanã jin tausayinmu.",
+   "backSentences": [
+    "So there is no one who will intercede for us and deliver us from the punishment, and no one who is sincere in his affection for us and has compassion for us."
+   ],
+   "backTranslation": "So there is no one who will intercede for us and deliver us from the punishment, and no one who is sincere in his affection for us and has compassion for us.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:102",
+   "ar": "فليت لنا رجعة إلى الدنيا، فنصير من جملة المؤمنين الناجين.",
+   "sentences": [
+    "Dã munã da dãmar kõmãwa zuwa dũniya, sai mu zama daga jimlar mũminai waɗanda suka tsira."
+   ],
+   "text": "Dã munã da dãmar kõmãwa zuwa dũniya, sai mu zama daga jimlar mũminai waɗanda suka tsira.",
+   "backSentences": [
+    "If only we had a chance to return to the world, so that we would be among the believers who are saved."
+   ],
+   "backTranslation": "If only we had a chance to return to the world, so that we would be among the believers who are saved.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:103",
+   "ar": "إن في نبأ إبراهيم السابق لَعبرة لِمن يعتبر، وما صار أكثر الذين سمعوا هذا النبأ مؤمنين. وإن ربك لهو العزيز القادر على الانتقام من المكذبين، الرحيم بعباده المؤمنين.",
+   "sentences": [
+    "Lalle a cikin lãbarin Ibrãhĩm wanda ya gabãta haƙĩƙa akwai darasi ga wanda yake ɗaukar darasi, kuma mafi yawan waɗanda suka ji wannan lãbari ba su zama mũminai ba.",
+    "Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi, Mai iko a kan yin azãbar rãmuwa daga mãsu ƙaryatãwa, Mai jin ƙai ga bãyinSa mũminai."
+   ],
+   "text": "Lalle a cikin lãbarin Ibrãhĩm wanda ya gabãta haƙĩƙa akwai darasi ga wanda yake ɗaukar darasi, kuma mafi yawan waɗanda suka ji wannan lãbari ba su zama mũminai ba. Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi, Mai iko a kan yin azãbar rãmuwa daga mãsu ƙaryatãwa, Mai jin ƙai ga bãyinSa mũminai.",
+   "backSentences": [
+    "Indeed in the preceding account of Ibrahim there is a lesson for whoever takes a lesson, and most of those who heard this account did not become believers.",
+    "And indeed your Lord is truly the Almighty, the One Able to take vengeance on the deniers, the Merciful to His believing servants."
+   ],
+   "backTranslation": "Indeed in the preceding account of Ibrahim there is a lesson for whoever takes a lesson, and most of those who heard this account did not become believers. And indeed your Lord is truly the Almighty, the One Able to take vengeance on the deniers, the Merciful to His believing servants.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:104",
+   "ar": "إن في نبأ إبراهيم السابق لَعبرة لِمن يعتبر، وما صار أكثر الذين سمعوا هذا النبأ مؤمنين. وإن ربك لهو العزيز القادر على الانتقام من المكذبين، الرحيم بعباده المؤمنين.",
+   "sentences": [
+    "Lalle a cikin lãbarin Ibrãhĩm wanda ya gabãta haƙĩƙa akwai darasi ga wanda yake ɗaukar darasi, kuma mafi yawan waɗanda suka ji wannan lãbari ba su zama mũminai ba.",
+    "Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi, Mai iko a kan yin azãbar rãmuwa daga mãsu ƙaryatãwa, Mai jin ƙai ga bãyinSa mũminai."
+   ],
+   "text": "Lalle a cikin lãbarin Ibrãhĩm wanda ya gabãta haƙĩƙa akwai darasi ga wanda yake ɗaukar darasi, kuma mafi yawan waɗanda suka ji wannan lãbari ba su zama mũminai ba. Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi, Mai iko a kan yin azãbar rãmuwa daga mãsu ƙaryatãwa, Mai jin ƙai ga bãyinSa mũminai.",
+   "backSentences": [
+    "Indeed in the preceding account of Ibrahim there is a lesson for whoever takes a lesson, and most of those who heard this account did not become believers.",
+    "And indeed your Lord is truly the Almighty, the One Able to take vengeance on the deniers, the Merciful to His believing servants."
+   ],
+   "backTranslation": "Indeed in the preceding account of Ibrahim there is a lesson for whoever takes a lesson, and most of those who heard this account did not become believers. And indeed your Lord is truly the Almighty, the One Able to take vengeance on the deniers, the Merciful to His believing servants.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:105",
+   "ar": "كَذَّبت قوم نوح رسالة نبيهم، فكانوا بهذا مكذبين لجميع الرسل؛ لأن كل رسول يأمر بتصديق جميع الرسل. إذ قال لهم أخوهم نوح: ألا تخشون الله بترك عبادة غيره؟ إني لكم رسول أمين فيما أبلغكم، فاجعلوا الإيمان وقاية لكم من عذاب الله وأطيعوني فيما آمركم به من عبادته وحده. وما أطلب منكم أجرًا على تبليغ الرسالة، ما أجري إلا على رب العالمين، المتصرف في خلقه، فاحذروا عقابه، وأطيعوني بامتثال أوامره، واجتناب نواهيه.",
+   "sentences": [
+    "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni;",
+    "dõmin kõwane manzo yanã umurni da gaskata dukan manzanni.",
+    "Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa?",
+    "“\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa."
+   ],
+   "text": "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni; dõmin kõwane manzo yanã umurni da gaskata dukan manzanni. Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa? “\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai. Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa.",
+   "backSentences": [
+    "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers;",
+    "because every messenger commands believing all the messengers.",
+    "When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him?",
+    "“Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone.",
+    "And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions."
+   ],
+   "backTranslation": "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers; because every messenger commands believing all the messengers. When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him? “Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone. And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:107",
+     "sura": 26,
+     "aya": 107,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:106",
+   "ar": "كَذَّبت قوم نوح رسالة نبيهم، فكانوا بهذا مكذبين لجميع الرسل؛ لأن كل رسول يأمر بتصديق جميع الرسل. إذ قال لهم أخوهم نوح: ألا تخشون الله بترك عبادة غيره؟ إني لكم رسول أمين فيما أبلغكم، فاجعلوا الإيمان وقاية لكم من عذاب الله وأطيعوني فيما آمركم به من عبادته وحده. وما أطلب منكم أجرًا على تبليغ الرسالة، ما أجري إلا على رب العالمين، المتصرف في خلقه، فاحذروا عقابه، وأطيعوني بامتثال أوامره، واجتناب نواهيه.",
+   "sentences": [
+    "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni;",
+    "dõmin kõwane manzo yanã umurni da gaskata dukan manzanni.",
+    "Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa?",
+    "“\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa."
+   ],
+   "text": "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni; dõmin kõwane manzo yanã umurni da gaskata dukan manzanni. Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa? “\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai. Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa.",
+   "backSentences": [
+    "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers;",
+    "because every messenger commands believing all the messengers.",
+    "When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him?",
+    "“Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone.",
+    "And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions."
+   ],
+   "backTranslation": "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers; because every messenger commands believing all the messengers. When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him? “Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone. And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:107",
+     "sura": 26,
+     "aya": 107,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:107",
+   "ar": "كَذَّبت قوم نوح رسالة نبيهم، فكانوا بهذا مكذبين لجميع الرسل؛ لأن كل رسول يأمر بتصديق جميع الرسل. إذ قال لهم أخوهم نوح: ألا تخشون الله بترك عبادة غيره؟ إني لكم رسول أمين فيما أبلغكم، فاجعلوا الإيمان وقاية لكم من عذاب الله وأطيعوني فيما آمركم به من عبادته وحده. وما أطلب منكم أجرًا على تبليغ الرسالة، ما أجري إلا على رب العالمين، المتصرف في خلقه، فاحذروا عقابه، وأطيعوني بامتثال أوامره، واجتناب نواهيه.",
+   "sentences": [
+    "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni;",
+    "dõmin kõwane manzo yanã umurni da gaskata dukan manzanni.",
+    "Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa?",
+    "“\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa."
+   ],
+   "text": "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni; dõmin kõwane manzo yanã umurni da gaskata dukan manzanni. Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa? “\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai. Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa.",
+   "backSentences": [
+    "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers;",
+    "because every messenger commands believing all the messengers.",
+    "When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him?",
+    "“Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone.",
+    "And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions."
+   ],
+   "backTranslation": "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers; because every messenger commands believing all the messengers. When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him? “Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone. And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:107",
+     "sura": 26,
+     "aya": 107,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:108",
+   "ar": "كَذَّبت قوم نوح رسالة نبيهم، فكانوا بهذا مكذبين لجميع الرسل؛ لأن كل رسول يأمر بتصديق جميع الرسل. إذ قال لهم أخوهم نوح: ألا تخشون الله بترك عبادة غيره؟ إني لكم رسول أمين فيما أبلغكم، فاجعلوا الإيمان وقاية لكم من عذاب الله وأطيعوني فيما آمركم به من عبادته وحده. وما أطلب منكم أجرًا على تبليغ الرسالة، ما أجري إلا على رب العالمين، المتصرف في خلقه، فاحذروا عقابه، وأطيعوني بامتثال أوامره، واجتناب نواهيه.",
+   "sentences": [
+    "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni;",
+    "dõmin kõwane manzo yanã umurni da gaskata dukan manzanni.",
+    "Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa?",
+    "“\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa."
+   ],
+   "text": "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni; dõmin kõwane manzo yanã umurni da gaskata dukan manzanni. Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa? “\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai. Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa.",
+   "backSentences": [
+    "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers;",
+    "because every messenger commands believing all the messengers.",
+    "When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him?",
+    "“Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone.",
+    "And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions."
+   ],
+   "backTranslation": "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers; because every messenger commands believing all the messengers. When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him? “Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone. And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:107",
+     "sura": 26,
+     "aya": 107,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:109",
+   "ar": "كَذَّبت قوم نوح رسالة نبيهم، فكانوا بهذا مكذبين لجميع الرسل؛ لأن كل رسول يأمر بتصديق جميع الرسل. إذ قال لهم أخوهم نوح: ألا تخشون الله بترك عبادة غيره؟ إني لكم رسول أمين فيما أبلغكم، فاجعلوا الإيمان وقاية لكم من عذاب الله وأطيعوني فيما آمركم به من عبادته وحده. وما أطلب منكم أجرًا على تبليغ الرسالة، ما أجري إلا على رب العالمين، المتصرف في خلقه، فاحذروا عقابه، وأطيعوني بامتثال أوامره، واجتناب نواهيه.",
+   "sentences": [
+    "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni;",
+    "dõmin kõwane manzo yanã umurni da gaskata dukan manzanni.",
+    "Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa?",
+    "“\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa."
+   ],
+   "text": "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni; dõmin kõwane manzo yanã umurni da gaskata dukan manzanni. Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa? “\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai. Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa.",
+   "backSentences": [
+    "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers;",
+    "because every messenger commands believing all the messengers.",
+    "When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him?",
+    "“Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone.",
+    "And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions."
+   ],
+   "backTranslation": "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers; because every messenger commands believing all the messengers. When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him? “Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone. And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:107",
+     "sura": 26,
+     "aya": 107,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:110",
+   "ar": "كَذَّبت قوم نوح رسالة نبيهم، فكانوا بهذا مكذبين لجميع الرسل؛ لأن كل رسول يأمر بتصديق جميع الرسل. إذ قال لهم أخوهم نوح: ألا تخشون الله بترك عبادة غيره؟ إني لكم رسول أمين فيما أبلغكم، فاجعلوا الإيمان وقاية لكم من عذاب الله وأطيعوني فيما آمركم به من عبادته وحده. وما أطلب منكم أجرًا على تبليغ الرسالة، ما أجري إلا على رب العالمين، المتصرف في خلقه، فاحذروا عقابه، وأطيعوني بامتثال أوامره، واجتناب نواهيه.",
+   "sentences": [
+    "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni;",
+    "dõmin kõwane manzo yanã umurni da gaskata dukan manzanni.",
+    "Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa?",
+    "“\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai.",
+    "Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa."
+   ],
+   "text": "Mutãnen Nũhu sun ƙaryata manzancin annabinsu, sai suka zama sabõda haka mãsu ƙaryata dukan manzanni; dõmin kõwane manzo yanã umurni da gaskata dukan manzanni. Lõkacin da Nũhu, ɗan'uwansu, ya ce musu: Shin, bã zã ku ji tsõron Allah ba, ta barin bautar wanin Sa? “\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"” [Sũrar Ash-Shu'ara 26:107, ma'anar Alƙur'ãni ta Gummi] – a cikin abin da nake isar muku –, sabõda haka ku sanya ĩmãni ya zama kãriya a gare ku daga azãbar Allah, kuma ku yi mini ɗã'a a cikin abin da nake umurtar ku da shi na bautar Sa kaɗai. Kuma bã ni neman wani sakamako daga gare ku a kan isar da manzanci, sakamako nãwa bai zama ba fãce a kan Ubangijin halittu, Mai tsara al'amarin halittarSa, sabõda haka ku ji tsõron uƙũbarSa, kuma ku yi mini ɗã'a da bin umurninSa da nisantar hanãnninSa.",
+   "backSentences": [
+    "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers;",
+    "because every messenger commands believing all the messengers.",
+    "When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him?",
+    "“Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone.",
+    "And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions."
+   ],
+   "backTranslation": "The people of Nuh denied the message of their prophet, so they were thereby deniers of all the messengers; because every messenger commands believing all the messengers. When Nuh, their brother, said to them: Will you not fear Allah, by leaving the worship of any other than Him? “Indeed, to you I am a trustworthy Messenger.” [Ash-Shu'ara 26:107, Gummi's translation of the meanings] – in what I convey to you –, so make faith a shield for you from the punishment of Allah, and obey me in what I command you of the worship of Him alone. And I do not seek any wage from you for conveying the message, my wage is only upon the Lord of the worlds, the One Who orders the affair of His creation, so fear His punishment, and obey me by following His commands and avoiding His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "26:107",
+     "sura": 26,
+     "aya": 107,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Lalle ne, zuwa gare ku, ni Manzo ne amintacce.\"",
+     "ar": "إِنِّي لَكُمْ رَسُولٌ أَمِينٌ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:111",
+   "ar": "قال له قومه: كيف نصدِّقك ونتبعك، والذين اتبعوك أراذل الناس وأسافلهم؟",
+   "sentences": [
+    "Mutãnensa suka ce masa: Yãya zã mu yi ĩmãni da kai, mu bi ka, alhãli waɗanda suka bi ka mafiya ƙasƙancin mutãne ne kuma mafiya ƙarancin daraja a cikinsu?"
+   ],
+   "text": "Mutãnensa suka ce masa: Yãya zã mu yi ĩmãni da kai, mu bi ka, alhãli waɗanda suka bi ka mafiya ƙasƙancin mutãne ne kuma mafiya ƙarancin daraja a cikinsu?",
+   "backSentences": [
+    "His people said to him: How shall we believe in you and follow you, when those who followed you are the lowest of people and the least in rank among them?"
+   ],
+   "backTranslation": "His people said to him: How shall we believe in you and follow you, when those who followed you are the lowest of people and the least in rank among them?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:112",
+   "ar": "فأجابهم نوح عليه السلام بقوله: لست مكلفًا بمعرفة أعمالهم، إنما كُلفت أن أدعوهم إلى الإيمان. والاعتبار بالإيمان لا بالحسب والنسب والحِرف والصنائع.",
+   "sentences": [
+    "Sai Nũhu, amincin Allah ya tabbata a gare shi, ya amsa musu da faɗinsa: Ba a ɗõra mini sanin ayyukansu ba, an ɗõra mini ne kawai in kirã su zuwa ga ĩmãni.",
+    "Kuma abin dũbãwa shi ne ĩmãni, bã asali da nasaba da sana'a da aikin hannu ba."
+   ],
+   "text": "Sai Nũhu, amincin Allah ya tabbata a gare shi, ya amsa musu da faɗinsa: Ba a ɗõra mini sanin ayyukansu ba, an ɗõra mini ne kawai in kirã su zuwa ga ĩmãni. Kuma abin dũbãwa shi ne ĩmãni, bã asali da nasaba da sana'a da aikin hannu ba.",
+   "backSentences": [
+    "So Nuh, peace of Allah be upon him, answered them with his words: I was not charged with knowing their deeds, I was only charged to call them to faith.",
+    "And what is considered is faith, not lineage, descent, trade and handiwork."
+   ],
+   "backTranslation": "So Nuh, peace of Allah be upon him, answered them with his words: I was not charged with knowing their deeds, I was only charged to call them to faith. And what is considered is faith, not lineage, descent, trade and handiwork.",
+   "glossaryTerms": [
+    "m.as",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:113",
+   "ar": "ما حسابهم للجزاء على أعمالهم وبواطنهم إلا على ربي المطَّلِع على السرائر. لو كنتم تشعرون بذلك لما قلتم هذا الكلام.",
+   "sentences": [
+    "Lissafinsu a kan sãkamakon ayyukansu da abin da yake a cikin zukãtansu bai zama ba fãce ga Ubangijina, Mai sanin abin da yake ɓõyayye a cikin zukãta.",
+    "Dã kun kasance kunã sansancẽwa da wannan, dã ba ku faɗi wannan magana ba."
+   ],
+   "text": "Lissafinsu a kan sãkamakon ayyukansu da abin da yake a cikin zukãtansu bai zama ba fãce ga Ubangijina, Mai sanin abin da yake ɓõyayye a cikin zukãta. Dã kun kasance kunã sansancẽwa da wannan, dã ba ku faɗi wannan magana ba.",
+   "backSentences": [
+    "Their reckoning for the recompense of their deeds and what is within their hearts is only upon my Lord, the One Who knows what is hidden in the hearts.",
+    "If you were aware of this, you would not have said these words."
+   ],
+   "backTranslation": "Their reckoning for the recompense of their deeds and what is within their hearts is only upon my Lord, the One Who knows what is hidden in the hearts. If you were aware of this, you would not have said these words.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:114",
+   "ar": "وما أنا بطارد الذين يؤمنون بدعوتي، مهما تكن حالهم؛ تلبية لرغبتكم كي تؤمنوا بي. ما أنا إلا نذير بيِّن الإنذار.",
+   "sentences": [
+    "Kuma ban zama mai kõre waɗanda suke yin ĩmãni da kirãna ba, kõ yaya hãlinsu yake;",
+    "dõmin cika muku abin da kuke so, dõmin ku yi ĩmãni da ni.",
+    "Ban zama kõwa ba fãce mai gargaɗi wanda gargaɗinsa bayyananne ne."
+   ],
+   "text": "Kuma ban zama mai kõre waɗanda suke yin ĩmãni da kirãna ba, kõ yaya hãlinsu yake; dõmin cika muku abin da kuke so, dõmin ku yi ĩmãni da ni. Ban zama kõwa ba fãce mai gargaɗi wanda gargaɗinsa bayyananne ne.",
+   "backSentences": [
+    "And I am not one who drives away those who believe in my call, whatever their condition may be;",
+    "to fulfil for you what you want, so that you believe in me.",
+    "I am no one but a warner whose warning is clear."
+   ],
+   "backTranslation": "And I am not one who drives away those who believe in my call, whatever their condition may be; to fulfil for you what you want, so that you believe in me. I am no one but a warner whose warning is clear.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:115",
+   "ar": "وما أنا بطارد الذين يؤمنون بدعوتي، مهما تكن حالهم؛ تلبية لرغبتكم كي تؤمنوا بي. ما أنا إلا نذير بيِّن الإنذار.",
+   "sentences": [
+    "Kuma ban zama mai kõre waɗanda suke yin ĩmãni da kirãna ba, kõ yaya hãlinsu yake;",
+    "dõmin cika muku abin da kuke so, dõmin ku yi ĩmãni da ni.",
+    "Ban zama kõwa ba fãce mai gargaɗi wanda gargaɗinsa bayyananne ne."
+   ],
+   "text": "Kuma ban zama mai kõre waɗanda suke yin ĩmãni da kirãna ba, kõ yaya hãlinsu yake; dõmin cika muku abin da kuke so, dõmin ku yi ĩmãni da ni. Ban zama kõwa ba fãce mai gargaɗi wanda gargaɗinsa bayyananne ne.",
+   "backSentences": [
+    "And I am not one who drives away those who believe in my call, whatever their condition may be;",
+    "to fulfil for you what you want, so that you believe in me.",
+    "I am no one but a warner whose warning is clear."
+   ],
+   "backTranslation": "And I am not one who drives away those who believe in my call, whatever their condition may be; to fulfil for you what you want, so that you believe in me. I am no one but a warner whose warning is clear.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:116",
+   "ar": "عدل قوم نوح عن المحاورة إلى التهديد، فقالوا له: لئن لم ترجع- يا نوح- عن دعوتك لتكوننَّ مِنَ المقتولين رميًا بالحجارة.",
+   "sentences": [
+    "Mutãnen Nũhu sun kauce daga yin muhãwara zuwa yin tsõratarwa, sai suka ce masa: Idan ba ka hanu ba daga kiranka – yã Nũhu – haƙĩƙa zã ka kasance daga waɗanda ake kashẽwa da jẽfa musu duwãtsu."
+   ],
+   "text": "Mutãnen Nũhu sun kauce daga yin muhãwara zuwa yin tsõratarwa, sai suka ce masa: Idan ba ka hanu ba daga kiranka – yã Nũhu – haƙĩƙa zã ka kasance daga waɗanda ake kashẽwa da jẽfa musu duwãtsu.",
+   "backSentences": [
+    "The people of Nuh turned from debate to threatening, and said to him: If you do not stop your call – O Nuh – you will surely be among those who are killed by stoning."
+   ],
+   "backTranslation": "The people of Nuh turned from debate to threatening, and said to him: If you do not stop your call – O Nuh – you will surely be among those who are killed by stoning.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:117",
+   "ar": "فلما سمع نوح قولهم هذا دعا ربه بقوله: رب إن قومي أصروا على تكذيـبي، فاحكم بيني وبينهم حكمًا تُهلك به مَن جحد توحيدك وكذَّب رسولك، ونجني ومَن معي من المؤمنين مما تعذب به الكافرين.",
+   "sentences": [
+    "Sa'an nan, a lõkacin da Nũhu ya ji wannan maganarsu, ya yi addu'a ga Ubangijinsa da faɗinsa: Yã Ubangijĩna, lalle mutãnena sun dage a kan ƙaryata ni, sabõda haka Ka yi hukunci a tsakãnĩna da tsakãninsu, hukuncin da zã Ka halaka da shi wanda ya musunta tauhidinKa kuma ya ƙaryata ManzonKa, kuma Ka tsĩrar da ni da waɗanda suke tãre da ni daga mũminai daga abin da Kake yi wa kãfirai azãba da shi."
+   ],
+   "text": "Sa'an nan, a lõkacin da Nũhu ya ji wannan maganarsu, ya yi addu'a ga Ubangijinsa da faɗinsa: Yã Ubangijĩna, lalle mutãnena sun dage a kan ƙaryata ni, sabõda haka Ka yi hukunci a tsakãnĩna da tsakãninsu, hukuncin da zã Ka halaka da shi wanda ya musunta tauhidinKa kuma ya ƙaryata ManzonKa, kuma Ka tsĩrar da ni da waɗanda suke tãre da ni daga mũminai daga abin da Kake yi wa kãfirai azãba da shi.",
+   "backSentences": [
+    "Then, when Nuh heard this saying of theirs, he supplicated to his Lord with his words: O my Lord, my people have persisted in denying me, so judge between me and them a judgment by which You will destroy whoever denied Your oneness and denied Your Messenger, and save me and those with me from among the believers from that with which You punish the disbelievers."
+   ],
+   "backTranslation": "Then, when Nuh heard this saying of theirs, he supplicated to his Lord with his words: O my Lord, my people have persisted in denying me, so judge between me and them a judgment by which You will destroy whoever denied Your oneness and denied Your Messenger, and save me and those with me from among the believers from that with which You punish the disbelievers.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:118",
+   "ar": "فلما سمع نوح قولهم هذا دعا ربه بقوله: رب إن قومي أصروا على تكذيـبي، فاحكم بيني وبينهم حكمًا تُهلك به مَن جحد توحيدك وكذَّب رسولك، ونجني ومَن معي من المؤمنين مما تعذب به الكافرين.",
+   "sentences": [
+    "Sa'an nan, a lõkacin da Nũhu ya ji wannan maganarsu, ya yi addu'a ga Ubangijinsa da faɗinsa: Yã Ubangijĩna, lalle mutãnena sun dage a kan ƙaryata ni, sabõda haka Ka yi hukunci a tsakãnĩna da tsakãninsu, hukuncin da zã Ka halaka da shi wanda ya musunta tauhidinKa kuma ya ƙaryata ManzonKa, kuma Ka tsĩrar da ni da waɗanda suke tãre da ni daga mũminai daga abin da Kake yi wa kãfirai azãba da shi."
+   ],
+   "text": "Sa'an nan, a lõkacin da Nũhu ya ji wannan maganarsu, ya yi addu'a ga Ubangijinsa da faɗinsa: Yã Ubangijĩna, lalle mutãnena sun dage a kan ƙaryata ni, sabõda haka Ka yi hukunci a tsakãnĩna da tsakãninsu, hukuncin da zã Ka halaka da shi wanda ya musunta tauhidinKa kuma ya ƙaryata ManzonKa, kuma Ka tsĩrar da ni da waɗanda suke tãre da ni daga mũminai daga abin da Kake yi wa kãfirai azãba da shi.",
+   "backSentences": [
+    "Then, when Nuh heard this saying of theirs, he supplicated to his Lord with his words: O my Lord, my people have persisted in denying me, so judge between me and them a judgment by which You will destroy whoever denied Your oneness and denied Your Messenger, and save me and those with me from among the believers from that with which You punish the disbelievers."
+   ],
+   "backTranslation": "Then, when Nuh heard this saying of theirs, he supplicated to his Lord with his words: O my Lord, my people have persisted in denying me, so judge between me and them a judgment by which You will destroy whoever denied Your oneness and denied Your Messenger, and save me and those with me from among the believers from that with which You punish the disbelievers.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:119",
+   "ar": "فأنجيناه ومَن معه في السفينة المملوءة بصنوف المخلوقات التي حملها معه.",
+   "sentences": [
+    "Sai Muka tsĩrar da shi da waɗanda suke tãre da shi a cikin jirgin da aka cika shi da nau'ikan halittu waɗanda ya ɗauka tãre da shi."
+   ],
+   "text": "Sai Muka tsĩrar da shi da waɗanda suke tãre da shi a cikin jirgin da aka cika shi da nau'ikan halittu waɗanda ya ɗauka tãre da shi.",
+   "backSentences": [
+    "So We saved him and those with him in the ship that was filled with kinds of creatures that he carried with him."
+   ],
+   "backTranslation": "So We saved him and those with him in the ship that was filled with kinds of creatures that he carried with him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:120",
+   "ar": "ثم أغرقنا بعد إنجاء نوح ومن معه الباقين، الذين لم يؤمنوا مِن قومه وردُّوا عليه النصيحة.",
+   "sentences": [
+    "Sa'an nan Muka nutsar, a bãyan tsĩrar da Nũhu da waɗanda suke tãre da shi, da sauran, waɗanda ba su yi ĩmãni ba daga jama'arsa, kuma suka ƙi karɓar nasĩhar."
+   ],
+   "text": "Sa'an nan Muka nutsar, a bãyan tsĩrar da Nũhu da waɗanda suke tãre da shi, da sauran, waɗanda ba su yi ĩmãni ba daga jama'arsa, kuma suka ƙi karɓar nasĩhar.",
+   "backSentences": [
+    "Then, after saving Nuh and those with him, We drowned the rest, those of his people who did not believe, and who rejected the advice."
+   ],
+   "backTranslation": "Then, after saving Nuh and those with him, We drowned the rest, those of his people who did not believe, and who rejected the advice.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:121",
+   "ar": "إن في نبأ نوح وما كان من إنجاء المؤمنين وإهلاك المكذبين لَعلامة وعبرةً عظيمة لمن بعدهم، وما كان أكثر الذين سمعوا هذه القصة مؤمنين بالله وبرسوله وشرعه.",
+   "sentences": [
+    "Lalle a cikin lãbarin Nũhu da abin da ya kasance na tsĩrar da mũminai da halaka mãsu ƙaryatãwa haƙĩƙa akwai alãma da babban darasi ga waɗanda suke bãyansu, kuma mafi yawan waɗanda suka ji wannan lãbari ba su kasance mãsu ĩmãni da Allah da ManzonSa da sharĩ'arSa ba."
+   ],
+   "text": "Lalle a cikin lãbarin Nũhu da abin da ya kasance na tsĩrar da mũminai da halaka mãsu ƙaryatãwa haƙĩƙa akwai alãma da babban darasi ga waɗanda suke bãyansu, kuma mafi yawan waɗanda suka ji wannan lãbari ba su kasance mãsu ĩmãni da Allah da ManzonSa da sharĩ'arSa ba.",
+   "backSentences": [
+    "Indeed in the account of Nuh and what happened of the saving of the believers and the destruction of the deniers there is a sign and a great lesson for those after them, and most of those who heard this account were not believers in Allah and in His Messenger and His law."
+   ],
+   "backTranslation": "Indeed in the account of Nuh and what happened of the saving of the believers and the destruction of the deniers there is a sign and a great lesson for those after them, and most of those who heard this account were not believers in Allah and in His Messenger and His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:122",
+   "ar": "وإن ربك لهو العزيز في انتقامه ممن كفر به وخالف أمره، الرحيم بعباده المؤمنين.",
+   "sentences": [
+    "Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi a cikin yin azãbar rãmuwa daga wanda ya kãfirta da Shi kuma ya sãɓa wa umurninSa, Mai jin ƙai ga bãyinSa mũminai."
+   ],
+   "text": "Kuma lalle Ubangijinka haƙĩƙa Shĩ ne Mabuwãyi a cikin yin azãbar rãmuwa daga wanda ya kãfirta da Shi kuma ya sãɓa wa umurninSa, Mai jin ƙai ga bãyinSa mũminai.",
+   "backSentences": [
+    "And indeed your Lord is truly the Almighty in His vengeance on whoever disbelieved in Him and opposed His command, the Merciful to His believing servants."
+   ],
+   "backTranslation": "And indeed your Lord is truly the Almighty in His vengeance on whoever disbelieved in Him and opposed His command, the Merciful to His believing servants.",
+   "glossaryTerms": [
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:26:123",
+   "ar": "كذَّبت قبيلة عاد رسولهم هودًا- عليه السلام- فكانوا بهذا مكذِّبين لجميع الرسل؛ لاتحاد دعوتهم في أصولها وغايتها.",
+   "sentences": [
+    "Ƙabĩlar Ãdãwa ta ƙaryata manzonsu Hũdu – amincin Allah ya tabbata a gare shi – sai suka zama sabõda haka mãsu ƙaryata dukan manzanni;",
+    "dõmin kiransu ɗaya ne a cikin tushensa da ƙarshensa."
+   ],
+   "text": "Ƙabĩlar Ãdãwa ta ƙaryata manzonsu Hũdu – amincin Allah ya tabbata a gare shi – sai suka zama sabõda haka mãsu ƙaryata dukan manzanni; dõmin kiransu ɗaya ne a cikin tushensa da ƙarshensa.",
+   "backSentences": [
+    "The tribe of 'Ad denied their messenger Hud – peace of Allah be upon him – so they were thereby deniers of all the messengers;",
+    "because their call is one in its fundamentals and its end."
+   ],
+   "backTranslation": "The tribe of 'Ad denied their messenger Hud – peace of Allah be upon him – so they were thereby deniers of all the messengers; because their call is one in its fundamentals and its end.",
+   "glossaryTerms": [
+    "m.as",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:26:124",
    "ar": "إذ قال لهم أخوهم هود: ألا تخشون الله فتخلصوا له العبادة؟ إني مرسَل إليكم لهدايتكم وإرشادكم، حفيظ على رسالة الله، أبلِّغها لكم كما أمرني ربي، فخافوا عقاب الله وأطيعوني فيما جئتكم به من عند الله. وما أطلب منكم على إرشادكم إلى التوحيد أيَّ نوع من أنواع الأجر، ما أجري إلا على رب العالمين.",
    "sentences": [
