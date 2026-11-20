@@ -1867,6 +1867,27 @@
    "translit": "Ismāʿīl",
    "render": "Исмоил",
    "back": "Ismail"
+  },
+  "name.wahbibnmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Ваҳб ибн Мунаббиҳ",
+   "back": "Wahb ibn Munabbih"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Мужоҳид",
+   "back": "Mujahid"
+  },
+  "name.qatadahibndiamah": {
+   "ar": "قتادة",
+   "arForms": [
+    "قتادة بن دعامة"
+   ],
+   "translit": "Qatādah",
+   "render": "Қатода",
+   "back": "Qatada (the tabi'i, ibn Di'amah)"
   }
  },
  "templates": {
