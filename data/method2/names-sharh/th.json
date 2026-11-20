@@ -23362,7 +23362,7 @@
           "book": "تفسير أسماء الله الحسنى",
           "ref": "ص242",
           "url": "https://shamela.ws/book/10090/119#p5",
-          "tr": "อัล-วาสิอฺในคุณลักษณะและพระนามและสิ่งที่เกี่ยวเนื่องกับมัน จนตามถ้อยคำของหะดีษ «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» พระองค์ทรงกว้างขวางในความยิ่งใหญ่ อำนาจ และอาณาจักร ทรงกว้างขวางในความโปรดปรานและความกรุณา ทรงยิ่งใหญ่ในความเอื้อเฟื้อและความใจกว้าง",
+          "tr": "อัล-วาสิอฺในคุณลักษณะและคุณสมบัติและสิ่งที่เกี่ยวเนื่องกับมัน จนตามถ้อยคำของหะดีษ «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» พระองค์ทรงกว้างขวางในความยิ่งใหญ่ อำนาจ และอาณาจักร ทรงกว้างขวางในความโปรดปรานและความกรุณา ทรงยิ่งใหญ่ในความเอื้อเฟื้อและความใจกว้าง",
           "quotes": [
             {
               "kind": "arabic",
@@ -23375,7 +23375,7 @@
               }
             }
           ],
-          "back": "Al-Wāsiʿ in attributes, names and what relates to them, so that, according to the hadith’s words, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» (HadeethEnc's English beside it: I cannot enumerate praise of you; You are as You have praised Yourself); He is vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and open-handedness",
+          "back": "Al-Wāsiʿ in attributes, qualities and what relates to them, so that, according to the hadith’s words, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» (HadeethEnc's English beside it: I cannot enumerate praise of you; You are as You have praised Yourself); He is vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and open-handedness",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
@@ -23385,7 +23385,7 @@
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item: decision 183: the draft’s span of HadeethEnc 3566 in Thai, «ฉันไม่อาจคำนวณนับการสดุดีต่อพระองค์ได้ ดังที่พระองค์ทรงสดุดีพระองค์เอง», is verbatim but says «I cannot count the praise of You, as You praised Yourself»: its «ดังที่» hangs on the counting, and «أنت كما أثنيت على نفسك» (You are as You praised Yourself, the scholar’s «بل هو كما أثنى على نفسه») is not in it; no span of the Thai says it, a half span would leave the run half untranslated (decision 114), and no ALSO hadith says these words (65729 is Arabic only); so the run stays Arabic with HadeethEnc’s English beside (decision 135 (ب), as decision 161 did for hi 6335); the frame and our words unchanged"
+            "note": "item: decision 183: the draft’s span of HadeethEnc 3566 in Thai, «ฉันไม่อาจคำนวณนับการสดุดีต่อพระองค์ได้ ดังที่พระองค์ทรงสดุดีพระองค์เอง», is verbatim but says «I cannot count the praise of You, as You praised Yourself»: its «ดังที่» hangs on the counting, and «أنت كما أثنيت على نفسك» (You are as You praised Yourself, the scholar’s «بل هو كما أثنى على نفسه») is not in it; no span of the Thai says it, a half span would leave the run half untranslated (decision 114), and no ALSO hadith says these words (65729 is Arabic only); so the run stays Arabic with HadeethEnc’s English beside (decision 135 (ب), as decision 161 did for hi 6335); the frame and our words unchanged | decision 216 (ب) (the Sonnet check of 78.easy.0, fail, 95cb3cf86, found the same words in its basis): «النعوت» was rendered «พระนาม» (the Names); it is now «คุณสมบัติ» (qualities), the word the file gives «النعوت» beside «คุณลักษณะ» for «الصفات» in 25.meaning.0 and 25.easy.0, and the back says «attributes, qualities»; the Arabic run and its English unchanged"
           }
         },
         {
