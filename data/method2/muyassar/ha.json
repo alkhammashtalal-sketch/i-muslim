@@ -339,18 +339,45 @@
    "id": "quran:28:53",
    "ar": "وإذا يتلى هذا القرآن على الذين آتيناهم الكتاب، قالوا: صدَّقنا به، وعملنا بما فيه، إنه الحق من عند ربنا، إنا كنا من قبل نزوله مسلمين موحدين، فدين الله واحد، وهو الإسلام.",
    "sentences": [
-    "Kuma idan anã karanta wannan Alƙur'ãni a kan waɗanda Muka ba su Littãfi, sai su ce: Mun gaskata da shi, kuma mun yi aiki da abin da ke a cikinsa, lalle shi ne gaskiya daga wurin Ubangijinmu, lalle mũ mun kasance a gabãnin saukarsa mãsu sallamãwa, mãsu tauhidi, sabõda haka addinin Allah ɗaya ne, shi ne Musulunci."
+    "Kuma idan anã karanta wannan Alƙur'ãni a kan waɗanda Muka ba su Littãfi, sai su ce: Mun gaskata da shi, kuma mun yi aiki da abin da ke a cikinsa, “lalle shi ne gaskiya daga” [Sũrar Al-Qasas 28:53, ma'anar Alƙur'ãni ta Gummi] wurin “Ubangijinmu. Lalle mũ, mun kasance” [Sũrar Al-Qasas 28:53, ma'anar Alƙur'ãni ta Gummi] a gabãnin saukarsa mãsu sallamãwa, mãsu tauhidi, sabõda haka addinin Allah ɗaya ne, shi ne Musulunci."
    ],
-   "text": "Kuma idan anã karanta wannan Alƙur'ãni a kan waɗanda Muka ba su Littãfi, sai su ce: Mun gaskata da shi, kuma mun yi aiki da abin da ke a cikinsa, lalle shi ne gaskiya daga wurin Ubangijinmu, lalle mũ mun kasance a gabãnin saukarsa mãsu sallamãwa, mãsu tauhidi, sabõda haka addinin Allah ɗaya ne, shi ne Musulunci.",
+   "text": "Kuma idan anã karanta wannan Alƙur'ãni a kan waɗanda Muka ba su Littãfi, sai su ce: Mun gaskata da shi, kuma mun yi aiki da abin da ke a cikinsa, “lalle shi ne gaskiya daga” [Sũrar Al-Qasas 28:53, ma'anar Alƙur'ãni ta Gummi] wurin “Ubangijinmu. Lalle mũ, mun kasance” [Sũrar Al-Qasas 28:53, ma'anar Alƙur'ãni ta Gummi] a gabãnin saukarsa mãsu sallamãwa, mãsu tauhidi, sabõda haka addinin Allah ɗaya ne, shi ne Musulunci.",
    "backSentences": [
-    "And when this Quran is recited to those to whom We gave the Book, they say: We believed in it, and acted on what is in it, indeed it is the truth from our Lord, indeed we were, before its revelation, submitters, upholders of the oneness of Allah; so the religion of Allah is one, and it is Islam."
+    "And when this Quran is recited to those to whom We gave the Book, they say: We believed in it, and acted on what is in it, “lalle shi ne gaskiya daga” [Surah Al-Qasas 28:53, Gummi's translation of the meanings] the place of “Ubangijinmu. Lalle mũ, mun kasance” [Surah Al-Qasas 28:53, Gummi's translation of the meanings] before its revelation, submitters, upholders of the oneness of Allah; so the religion of Allah is one, and it is Islam."
    ],
-   "backTranslation": "And when this Quran is recited to those to whom We gave the Book, they say: We believed in it, and acted on what is in it, indeed it is the truth from our Lord, indeed we were, before its revelation, submitters, upholders of the oneness of Allah; so the religion of Allah is one, and it is Islam.",
+   "backTranslation": "And when this Quran is recited to those to whom We gave the Book, they say: We believed in it, and acted on what is in it, “lalle shi ne gaskiya daga” [Surah Al-Qasas 28:53, Gummi's translation of the meanings] the place of “Ubangijinmu. Lalle mũ, mun kasance” [Surah Al-Qasas 28:53, Gummi's translation of the meanings] before its revelation, submitters, upholders of the oneness of Allah; so the religion of Allah is one, and it is Islam.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.quran",
     "m.rabb"
+   ],
+   "termExceptions": {
+    "m.rabb": "«ربنا» is inside the run the row quotes in Gummi's words (Ubangijinmu)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "28:53",
+     "sura": 28,
+     "aya": 53,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lalle shi ne gaskiya daga",
+     "ar": "إِنَّهُ الْحَقُّ مِن",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "28:53",
+     "sura": 28,
+     "aya": 53,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ubangijinmu. Lalle mũ, mun kasance",
+     "ar": "رَّبِّنَا إِنَّا كُنَّا",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
