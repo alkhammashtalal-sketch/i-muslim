@@ -599,7 +599,14 @@
       "fixed": true,
       "note": "changes: item: «Sida iimaanka» → «Iimaanka»; «leeyahay ayaa» → «inta uu le'eg yahay ayuu»; «» → «roonaantiisa»; «difaacaa isaga roonaantiisa.» → «difaacaa.» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-2.deep.3",
@@ -776,7 +783,14 @@
       "fixed": true,
       "note": "changes: item: «Latiif sifaha» → «Lutfiga (roonaanta) oo ka mid»; «» → «sifooyinkiisa Tacaalaa»; «gaara maankooda» → «garta waxa laabaha ku qarsoon»; «xusuusqaarooda,» → «siraha,»; «geeyaa» → «»; «» → «u gaarsiiya»; «ah» → «ah, isagoo ka keenaya»; «ogeyn»» → «ogeyn»,» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The 7:182 run «meel aanay ogeyn» is a verbatim span of Yacob (QuranEnc somali_yacob) and renders «من حيث لا يعلمون»; «iyagoo aan filayn» = «لا يحتسبون»; the rest says what the Arabic says. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-3.easy.0",
@@ -2667,7 +2681,14 @@
       "fixed": true,
       "note": "basis: 2:195 stop: the run «فتلقوا بأيديكم إلى التهلكة» follows Sa'di's «لا تيأسوا», so its «ف» carries the negation; Yacob's «hana isugu tuurina gacamahiinna tahluko» (and do not throw yourselves into ruin) says it, and stops before his bracket «(wax bixin la'aan)» (by not spending), which belongs to 2:195's own context and would add what Sa'di does not say; kept | changes: item: «ninna» → «qofna»; «» → «ka»; «Allaah inkastoo» → «Allaah, si kasta oo»; «ay yihiin kuwo badan.» → «u badnaadaan.» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item; the negation (let no one despair) is kept; the basis (39:53 and the 2:195 run, stop before Yacob's bracket) matches the item. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-8.easy.2",
@@ -3810,7 +3831,14 @@
       "fixed": true,
       "note": "changes: item: «nolosha, qayyuumnimada, ilmiga, awooda, weynaanta, sharafka, quruxda, ammaanta, xikmadda, naxariista» → «xagga noloshiisa, qayyuumnimadiisa, ilmigiisa, awooddiisa, weynaantiisa, haybaddiisa, quruxdiisa, ammaantiisa, xikmaddiisa, naxariistiisa»; «kuna» → «isagoo ku»; «xadka» → «heerka» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-11.deep.2",
@@ -3883,7 +3911,14 @@
       "fixed": true,
       "note": "changes: item: «mid» → «wax u dhow ama»; «xiriira ama ku habboon» → «siman,»; «» → «ha ahaatee» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The negation is kept; «مناسب» rendered «u dhow ama la siman» (near or comparable). No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-11.deep.5",
@@ -6552,7 +6587,14 @@
       "fixed": true,
       "note": "changes: item: «waa» → «wuxuu ahaa»; «sidaas ahaanayaa.» → «sii ahaan doonaa sidaas.» | basis: «waa iyo wuu ahaan doonaa» → «»; «» → «buu lahaa, wuuna sii lahaan doonaa» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-19.deep.1",
@@ -7204,7 +7246,14 @@
        "42:11 [6]"
       ]
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The 42:11 run «Ma jiro wax la mid ah» is verbatim Yacob and renders «ليس كمثله شيء»; the negation «uma eka» kept; no attribute explained away. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-21.deep.1",
@@ -7407,7 +7456,14 @@
       "fixed": true,
       "note": "item: the 2:37 run «إنه هو التواب» needs Yacob's «hubaal (Alle)»: the draft span «waa Tawbad Aqbalaha» had no subject; the bracket only names Him | changes: item: ««waa» → ««hubaal (Alle) waa»; «Aqbalaha» kan» → «Aqbalaha», wuxuuna ka aqbalaa qofkii isaga»; «keenay» → «keena»; «noqday.» → «soo noqda.»; «guulaynta» → «inuu addoonka u waafajiyo towbadda»; «kaddib aqbalaaddiisa» → «kaddibna inuu aqbalo»; «haddii shuruudaheeda la isu geeyo» → «marka shuruudaheedu dhammaystirmaan,» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The 2:37 run «hubaal (Alle) waa Tawbad Aqbalaha» is verbatim Yacob (bracket is his); subject is now present; the two kinds of repentance are kept. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-22.easy.0",
@@ -7482,7 +7538,14 @@
       "fixed": true,
       "note": "changes: item: «guulaysta» → «waafajiya» | basis: «guulaynta» → «inuu addoonka u waafajiyo towbadda»; «kaddib aqbalaaddiisa» → «kaddibna inuu aqbalo»; «haddii shuruudaheeda la isu geeyo» → «marka shuruudaheedu dhammaystirmaan,» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-22.easy.2",
@@ -7573,7 +7636,14 @@
       "fixed": true,
       "note": "changes: item: «dhigo towbadda isaga, iyo noqoshada» → «rido inuu»; «» → «u towbad keeno oo u soo noqdo» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-22.deep.2",
@@ -8115,7 +8185,14 @@
       "fixed": true,
       "note": "changes: basis: «» → «addoommadiisa ugu»; «addoommadiisa» → «»; «shar siday xikmaddiisa» → «shar, sida ay xikmaddiisu u qaadato»; «ilmigiisa yaqaanka» → «sida uu u og yahay»; «u tahay» → «» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The object «them» of «ku abaalmariyaa» is implicit in Somali; the basis (reward in good and evil by wisdom and knowledge) matches. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-24.easy.1",
@@ -8927,7 +9004,14 @@
       "fixed": true,
       "note": "changes: item: «Wuxuuna» → «Maalintaas shakigu wuu ka tegayaa munaafiqiinta, kuwii»; «tagayaa maalintaas shakigu kuwa munaafiqiinta ah, kuwa» → «shakiyi jiray»; «ballan ka qaaday» → «»; «ku mataanaa» → «ugu goodin jiray» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "«ugu goodin jiray» renders «يعدهم»: Yacob 13:40 uses «ugu goodinno» for «نعدهم», so it is the human source's own verb. Note for the Opus reviewer only: the back says «threatened» where the Arabic says «يعدهم» (promised); not a fault. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-26.deep.3",
@@ -9526,7 +9610,14 @@
       "fixed": true,
       "note": "changes: item: «» → «in»; «oo ku daahiyay, dhaqso» → «kuu muhlad siiyay,»; «keen towbad.» → «degdeg towbadda.» | basis: «daahiyaa» → «muhlad siiyaa»; «» → «soo» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-28.deep.1",
@@ -10459,7 +10550,14 @@
       "fixed": true,
       "note": "changes: item: «jiritaanka keenay, wuuna ku sii» → «iyaga uumay, wax»; «wuuna u» → «una»; «joogitaankooda, wanaajintooda iyo taagnaantooda» → «ay ku sii jiraan, ku wanaagsanaadaan oo»; «jira» → «taagnaadaan» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-31.deep.2",
@@ -11073,7 +11171,14 @@
       "fixed": true,
       "note": "changes: item: «waa iyo wuu ahaan doonaa» → «»; «» → «buu lahaa, wuuna sii lahaan doonaa» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-33.deep.3",
@@ -11366,7 +11471,14 @@
       "fixed": true,
       "note": "changes: item: «waa abuuraha,» → «wuxuu ahaa abuure,»; «sidaas ahaanayaa.» → «sii ahaan doonaa.» | basis: «waa iyo wuu ahaan doonaa» → «»; «» → «buu lahaa, wuuna sii lahaan doonaa» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-34.easy.3",
@@ -12553,7 +12665,14 @@
       "fixed": true,
       "note": "changes: item: «» → «xalaal»; «xalaal xaraan,» → «oo uga maarmiyo xaaraan,»; «kuwa» → «uga maarmiyo cid» | basis: «» → «xalaashiisa»; «xalaalkiisa xaraankiisa,» → «oo uga maarmiyo xaaraantiisa,»; «kuwa» → «uga maarmiyo cid kasta oo»; «sokeeya.» → «sokeysa.» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-38.deep.1",
@@ -12877,7 +12996,14 @@
       "fixed": true,
       "note": "changes: item: «Aqoonta» → «Ogaanshaha»; «xishood iyo ka cabsi isaga.» → «in isaga laga xishoodo oo laga cabsado.» | basis: «» → «in la ilaaliyo»; «iyo xishood weyn isaga,» → «oo aad looga xishoodo,»; «» → «cabsidiisa»; «sii waday cabsidiisa» → «joogteeyo» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-39.deep.1",
@@ -14534,7 +14660,14 @@
       "fixed": true,
       "note": "item: «wuxuuna ka maarmaa naftiisa» (He does without Himself) corrected to «dhaatkiisa ayuu ku deeqtoon yahay» (He is self-sufficient in His essence); the 4810 run stays Arabic with HadeethEnc's English (no Somali 4810, decision 158) | changes: item: «Wuxuuna ka maarmaa naftiisa,» → «Isagu dhaatkiisa ayuu ku deeqtoon yahay,»; «» → «isaga»; «waxyeelayn» → «waxyeeli»; «» → «isaga»; «anfaacin» → «anfici» | basis: «ka fogaanshaha» → «aan la gaari karin»; «mid» → «in»; «ka maarma naftiisa,» → «dhaatkiisa ku deeqtoon yahay,»; «ma u» → «uma»; «cid,» → «cidna,» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "«deeqtoon» is Yacob's word for «غني» (39:7 «Allaah waa idinka deeqtoon yahay»); the 4810 run belongs to the basis only (kept Arabic with HadeethEnc English there), no run in the item; both negations kept. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-45.easy.2",
@@ -15132,7 +15265,14 @@
       "fixed": true,
       "note": "item: «ka caajisa» (is too lazy) for عجز corrected to «awoodi waaya» (is unable) | changes: item: «ka caajisa» → «awoodi waaya»; «amray» → «amray,»; «marka» → «markii»; «bixiyo» → «»; «» → «bixiyo,» | basis: «qofka» → «qofku»; «lama siiyo haddii» → «ma leh, ilaa»; «» → «dadaalkiisa»; «dadaalkiisa» → «»; «isaga» → «oo dhammi ka»; «mooyee» → «» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-47.deep.1",
@@ -15971,7 +16111,14 @@
       "fixed": true,
       "note": "changes: item: «Towbaddu» → «Towbadda»; «la hor dhigay addoonka inkasta» → «loo bandhigay addoonka, si kasta»; «sameeyo caasinimo.» → «caasinimo u sameeyo.» | basis: «towbaddu» → «towbadda»; «la hor dhigay,» → «loo bandhigay,» | rewritten by the reviewer: for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-50.easy.2",
@@ -16390,7 +16537,14 @@
       "fixed": true,
       "note": "item: «isaga hoos u dhiga» said the servant lowers Him; «يتضرع له» is «u baryootama»; «ku ridin» -> «u dayn» (leave him to); «loo guuleeyay» -> «la waafajiyay» (granted success)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-51.deep.3",
@@ -17181,7 +17335,14 @@
       "fixed": true,
       "note": "item: the Somali had no verb for «القهار لجميع العالم»; now «kan ka adkaada …»; «dheceen» -> «dhaceen»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-54.easy.0",
@@ -17215,7 +17376,14 @@
       "fixed": true,
       "note": "item and basis: «wax ma dhaqaaqaan» (plural with «wax») and «degdego» (hurry) -> «doonistiisa la'aanteed waxba ma dhaqaaqo, waxna ma dego»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-54.easy.1",
@@ -17306,7 +17474,14 @@
       "fixed": true,
       "note": "item: «horteeda» (her front) put a feminine pronoun on Allah; «is-hoosaysiiyay» lacked «u»; «weynaanta weynidiisa» -> «weynaanta jalaalkiisa»; «under His rule and subjugation» rendered"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Allah's pronouns are masculine throughout («hortiisa», «xukunkiisa», «qahrigiisa»); «qahr» and «jalaal» are kept as attributes. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-54.deep.2",
@@ -18248,7 +18423,14 @@
       "fixed": true,
       "note": "item: «mooyee awooddiisa …» -> «awooddiisa, xooggiisa iyo idankiisa la'aantood»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-57.deep.4",
@@ -18312,7 +18494,14 @@
       "fixed": true,
       "note": "item: as 54.meaning.2"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-58.meaning.1",
@@ -18402,7 +18591,14 @@
       "fixed": true,
       "note": "item and basis: «degdego» (hurry) and «mooyee idankiisa» -> «idankiisa la'aanteed»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-58.easy.2",
@@ -19455,7 +19651,14 @@
       "fixed": true,
       "note": "item: «wuxuu rumeeyay hadalkiisa» (he believed his word) for Qatadah's «أمن بقوله إنه حق» -> «wuxuu xaqiijiyay hadalkiisa inuu xaq yahay»; Ibn Zayd's «صدق عباده» -> «runeeyay»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "«أمن بقوله» is rendered «xaqiijiyay hadalkiisa» (affirmed), the same sense as the English file («He affirmed by His saying»); subject is Allah, not the servant. Note only: «affirmed», not «believed». No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-61.deep.2",
@@ -19916,7 +20119,14 @@
       "fixed": true,
       "note": "item: «mooyee isaga» before its noun; recast «kan jabaruutku … aanu u habboonayn cid aan isaga ahayn»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Both negated clauses kept («aanu u habboonayn cid aan isaga ahayn», «aanu ku habboonayn wax aan weynaantiisa ahayn»); the two bracketed glosses «(awoodda sare)» and «(weyni-sarraysnaanta dhammaystiran)» are ours, not in Ibn Kathir: acceptable as glosses of the transliterated words, noted for the reviewer. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-63.easy.0",
@@ -19983,7 +20193,14 @@
       "fixed": true,
       "note": "item and basis: as 63.meaning.2"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-63.easy.2",
@@ -20583,7 +20800,14 @@
       "fixed": true,
       "note": "item and basis: «u dhowaanshaha Allaah magacyadiisa» lacked 'by means of'; now «in Allaah loogu dhowaado …»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-65.deep.1",
@@ -20979,7 +21203,14 @@
       "fixed": true,
       "note": "item: the sentence had no verb for «لا تزال»; recast"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-66.deep.3",
@@ -21243,7 +21474,14 @@
       "fixed": true,
       "note": "item: «waa dhaqmeen», «ka adkaaday cizzadiisa» (overpowered His might) and «wuu u hoos hureen» recast"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-67.deep.2",
@@ -22178,7 +22416,14 @@
       "fixed": true,
       "note": "item: «caawiya khayr» -> «gacan ka geysta khayr»; basis «sida» -> «si waafaqsan», word order"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-70.deep.1",
@@ -22219,7 +22464,14 @@
       "fixed": true,
       "note": "item: «is-kaalmaynta «…»» lacked 'in'; recast «in la isugu kaalmeeyo «…»». 5:2 brackets explain «التقوى», «العدوان»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Both 5:2 runs are verbatim spans of Yacob, each standing between « » in the item and in the Arabic; «in la isugu kaalmeeyo» / «in aan la isugu kaalmayn» keep the command and the prohibition. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-70.deep.2",
@@ -22967,7 +23219,14 @@
       "fixed": true,
       "note": "item: «roonaantiisa ku maamulaa»; «u gargaaraa»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-73.easy.1",
@@ -23034,7 +23293,14 @@
       "fixed": true,
       "note": "item: the three verbs had no object; now «isaga ayuu …». basis as 73.meaning.1"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-73.deep.1",
@@ -23880,7 +24146,14 @@
       "fixed": true,
       "note": "item: «waa kelinimo» (is singleness) -> «waa kan ku kali ah»; basis as 76.meaning.1"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-76.easy.1",
@@ -23914,7 +24187,14 @@
       "fixed": true,
       "note": "item: as 76.easy.0"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-76.easy.2",
@@ -23948,7 +24228,14 @@
       "fixed": true,
       "note": "item: «la cibaadaysanayaa» -> «cibaadada waxaa loo keliyeeyaa»; basis «keligiis ku sifaysnaanteeda» -> «inuu keligiis ku gaar yahay»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-76.deep.1",
@@ -24693,7 +24980,14 @@
       "fixed": true,
       "note": "item: recast «dhinac kasta oo qofku u jeesto»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-78.deep.4",
@@ -25194,7 +25488,14 @@
       "fixed": true,
       "note": "item: «xagga» added; recast"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-80.deep.2",
@@ -25463,7 +25764,14 @@
       "fixed": true,
       "note": "item: «Kuwa» before the 3:7 span; the mercy is what guides and protects («ku toosisa … kana ilaalisa»), not they"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The 3:7 run «ku xeel dheer cilmiga» is verbatim Yacob; the mercy (not they) guides and protects, as the Arabic says. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-81.deep.1",
@@ -26076,7 +26384,14 @@
       "fixed": true,
       "note": "item: recast («wuxuu ku sugay»; «in magac lagu tiriyo»)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-83.easy.3",
@@ -26333,7 +26648,14 @@
       "fixed": true,
       "note": "item: the scholar's «أحاكم إليه، وأتقيد بأوامره» continue the question about a judge other than Allah; the Somali made them statements about Allah; recast as the question"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The 6:114 run is verbatim Yacob; the scholar's two relative clauses stay inside the question about a judge other than Allah; «mid kasta oo aan Allaah ahayn waa mid la xukumo, ma aha xaakim» keeps both the statement and the negation. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-84.easy.0",
@@ -26537,7 +26859,14 @@
       "fixed": true,
       "note": "item: «xukunku waa Allaah» (the judgement is Allah) -> «xukunka waxaa iska leh Allaah»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-84.deep.5",
@@ -26725,7 +27054,14 @@
       "fixed": true,
       "note": "item: «ma u eka» -> «uma ekana»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-85.easy.2",
@@ -26782,7 +27118,14 @@
       "fixed": true,
       "note": "5499 (translator's doubt, decision 190): the run stops at «يردّهما»; «خائبتين» is ours, now «iyagoo madhan» (empty) for «faashil»; «ka xishoodaa», «u fidiyay». The English beside is HadeethEnc's own span of 5499; basis likewise"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Run «يديه إليه أن يردّهما» is a verbatim span of hadith 5499 (checked in the HadeethEnc Arabic); HadeethEnc has no Somali 5499, so the Arabic stays with HadeethEnc's own English («to let him go empty-handed when raising his hands to Him», which is in en/5499); «خائبتين» is ours and rendered «madhan» (empty), outside the run; the basis carries the same run. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-85.deep.1",
@@ -26808,7 +27151,14 @@
       "fixed": true,
       "note": "item: «wuu daboolaa sababaha daboolka» said He covers the means of covering; «يستره بما يفيض له من أسباب الستر» is that He covers the servant by them; «مع كمال غناه» rendered"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "«يستره بما يفيض له من أسباب الستر» now covers the servant (not the means); the shyness of Allah is kept as an attribute («wuu ka xishoodaa»). No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-85.deep.2",
@@ -26881,7 +27231,14 @@
       "fixed": true,
       "note": "item: «naftiisa u jeceleeyaa … necebeeyaan» -> «isku jecleysiiyaa … isku nacaysiiyaan»; the hatred stays His"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The hatred stays the servants' act toward Him («isaga isku nacaysiiyaan») as the Arabic says; Allah's love-making is kept. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-85.deep.5",
@@ -27049,7 +27406,14 @@
       "fixed": true,
       "note": "item: the three means of nurturing had no verbs; recast"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The 1:2 run «Rabbiga uumanka» is verbatim Yacob; the three means of nurturing now have verbs. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-86.easy.0",
@@ -27182,7 +27546,14 @@
       "fixed": true,
       "note": "3727 (translator's doubt): HadeethEnc has no Somali 3727 and no ALSO; its English «our Lord» is HadeethEnc's person, the Arabic beside reads «ربي», and a change of person does not cut the run (decisions 114, 208); it passes as ps and ta. item recast; basis «dheh» -> «dhaha» (قولوا)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Run «سبحان ربي العظيم» is in hadith 3727 (checked in the HadeethEnc Arabic); HadeethEnc has no Somali 3727, so Arabic + HadeethEnc English; nothing outside the quote translates it; basis (10922) matches. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-86.deep.2",
@@ -27254,7 +27625,14 @@
       "fixed": true,
       "note": "item: recast"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-86.deep.6",
@@ -27513,7 +27891,14 @@
       "fixed": true,
       "note": "item: «ilaaliyay carrabkiisa inuu ku caayo» said he guarded his tongue in order to insult; recast"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-87.deep.2",
@@ -27702,7 +28087,14 @@
       "fixed": true,
       "note": "item: «laga daahiriyo» -> «lagu caddeeyo inuu ka hufan yahay»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-88.easy.1",
@@ -27803,7 +28195,14 @@
       "fixed": true,
       "note": "item and basis: «la jecel yahay … muslimka» -> «sunno u ah muslimka»; «ku badiyo»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-88.deep.1",
@@ -28104,7 +28503,14 @@
       "fixed": true,
       "note": "basis: «waxa ka khalkhal geliya» -> «ka ilaalinta … wax u dhimaya»; decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "The blessing on the Prophet is in the form of decision 228(أ) («nabadgelyo iyo naxariis Allaha siiyee»); the prohibition is kept. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-89.easy.2",
@@ -28428,7 +28834,14 @@
       "fixed": true,
       "note": "item: «Waxa ugu weyn … waxaa ka mid ah» -> «Waxyaabaha ugu waaweyn …»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-90.deep.1",
@@ -29041,7 +29454,14 @@
       "fixed": true,
       "note": "item and basis: «hormarinta sababaha natiijadooda» was ambiguous; recast"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-92.easy.2",
@@ -29075,7 +29495,14 @@
       "fixed": true,
       "note": "basis: «u mudnaysiiyay nabiyada makhluuqa» lacked 'over'; now «uga sarreysiiyay»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Basis matches. Note only: «mudnaanta nabiyada» is a little weaker than «تفضيل الأنبياء» (the preference), the basis says «uga sarreysiiyay»; not a fault. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-92.deep.1",
@@ -29211,7 +29638,14 @@
       "fixed": true,
       "note": "item: imperative fixed («Allaah weydii»), recast"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-92.deep.7",
@@ -29756,7 +30190,14 @@
       "fixed": true,
       "note": "item: recast; basis as 94.meaning.1"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-94.easy.1",
@@ -30123,7 +30564,14 @@
       "fixed": true,
       "note": "item and basis: as 95.meaning.0"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Run «يحب الوتر» is a verbatim span of hadith 10416 (HadeethEnc Arabic); no Somali 10416, so Arabic + HadeethEnc English; the attribute of Allah's loving stays whole (decision 169). Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-95.easy.2",
@@ -30460,7 +30908,14 @@
       "fixed": true,
       "note": "item: «isaga iyo isaga» -> «isaga iyo Rabbigiis»; basis recast, «يكره» kept as «neceb yahay»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-96.deep.1",
@@ -30768,7 +31223,14 @@
       "fixed": true,
       "note": "item: «wuu yidhi» lacked its object; basis «weli waan kuu barya» -> «weligay … kaaga baryi doonaa»; decision 228(ب): «عليه السلام» in HadeethEnc Somali's form «nabadi korkiisa ha ahaatee» (was «nabadgelyo korkiisa ha ahaato»)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Blessing on Ibrahim in the form of decision 228(ب) («nabadi korkiisa ha ahaatee»); the promise to ask Allah for guidance and forgiveness is kept. No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-97.easy.2",
@@ -30802,7 +31264,14 @@
       "fixed": true,
       "note": "item: «shaki» (doubt) -> «labalabayn»; basis as 97.meaning.0"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-97.deep.1",
@@ -30884,7 +31353,14 @@
       "fixed": true,
       "note": "item and basis: recast («uga jawaabo»; «الداعي» rendered)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-97.deep.4",
@@ -31071,7 +31547,14 @@
       "fixed": true,
       "note": "item: recast; basis «la ugu» -> «loo»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-98.deep.1",
@@ -31392,7 +31875,14 @@
       "fixed": true,
       "note": "item and basis: «mooyee isaga» -> «isaga mooyee»; «lamana ka» -> «lagamana»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-99.deep.0",
@@ -31417,7 +31907,14 @@
       "fixed": true,
       "note": "item: «keligiis ku sifaysnaanta» -> «inuu keligiis ku gaar yahay»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-99.deep.1",
@@ -31475,7 +31972,14 @@
       "fixed": true,
       "note": "item: «xujo uma laha Allaah» -> «kuma laha»; recast"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus redraft (decisions 169, 227(د))",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No ayah or hadith run in the item. Checked against the Arabic and its basis: negations, subject and object and Allah's pronouns as in the Arabic; no attribute explained away; the back is honest English of the Somali."
+     }
     },
     {
      "id": "name-99.deep.3",
