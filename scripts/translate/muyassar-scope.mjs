@@ -162,11 +162,18 @@ export const BACKLOG_144 = {
   tr: ['quran:2:255', 'quran:37:35', 'quran:42:53', 'quran:48:26', 'quran:59:23', 'quran:59:24'],
 }
 
+/** Decision 207 (ب): a published 1.2-era file that restates the ayah's words (a run of the decision 204 scan) is admitted
+ *  by name though the language's tafsir is shown, so its row can quote the human translation and replace the file. A named
+ *  list, per language, never a rule (as BACKLOG_144). */
+export const SCAN_207 = {
+  ur: ['quran:33:40'],
+}
+
 /** The batch for one language: the ids to translate, and what was left out and why. */
 export async function scopeOf(lang) {
   const covered = BACKLOG_ONLY_LANGS.includes(lang) ? new Set() : await coveredByAudit(lang)
   const reviewed = reviewedIds(lang)
-  const named = new Set(BACKLOG_144[lang] ?? [])
+  const named = new Set([...(BACKLOG_144[lang] ?? []), ...(SCAN_207[lang] ?? [])])
   const ids = []
   const tafsirShown = []
   const alreadyReviewed = []
