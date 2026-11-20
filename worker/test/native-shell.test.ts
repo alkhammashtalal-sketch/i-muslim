@@ -337,8 +337,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     expect(users(/watchPosition|requestAlways/)).toEqual([])
   })
 
-  it('Save Image: the ayah’s image is the only image the app shares', () => {
-    expect(users(/\bshareImage\(/)).toEqual(['native/share.ts', 'v2/reading/ShareSheet.tsx'])
+  it('Save Image: the ayah’s image and the qudsi card’s image (add-on 0072-add223) are the only images the app shares', () => {
+    expect(users(/\bshareImage\(/)).toEqual(['native/share.ts', 'v2/home/qudsi/QudsiShare.tsx', 'v2/reading/ShareSheet.tsx'])
     expect(users(/import \{[^}]*\bShareSheet\b[^}]*\} from/)).toEqual(['quran/AyahSheet.tsx'])
   })
 
