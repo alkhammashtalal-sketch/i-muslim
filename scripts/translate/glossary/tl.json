@@ -2124,6 +2124,20 @@
    "render": "Ali ibn Abi Talhah",
    "back": "Ali ibn Abi Talhah",
    "how": "transliteration"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Adan",
+   "back": "Adam",
+   "how": "transliteration"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Jacob",
+   "back": "Jacob",
+   "how": "transliteration"
   }
  },
  "templates": {
