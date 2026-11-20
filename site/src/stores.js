@@ -1,11 +1,11 @@
+// Add-on 0072-add209 replaced the /get Worker code that read this file by public/_redirects; kept for get.html, en/get.html and the tests.
 // The two stores' links for the site (add-on 0072-add81 §2), read by the /get Worker (get.js) and checked against the
 // pages by worker/test/site-get-0072.test.ts.
 //
 // THE ONE LINE TO FLIP when the Android app is published on the Play Store: set PLAY_STORE_URL to the app's store link
-// (https://play.google.com/store/apps/details?id=…). Then /get sends Android to it with a 302, as it sends iPhone to the
-// App Store, and run `node site/scripts/stores.mjs` once: it writes the enabled «حمّله من بلاي ستور» button into the four
-// pages (index.html, en/index.html, get.html, en/get.html) in place of the disabled «بلاي ستور: قيد الاختبار». The test
-// fails until the pages agree with this line.
+// (https://play.google.com/store/apps/details?id=…), and run `node site/scripts/stores.mjs` once: it writes the enabled
+// «حمّله من بلاي ستور» button into the two old pages (get.html, en/get.html) in place of the disabled «بلاي ستور: قيد
+// الاختبار». The test fails until the pages agree with this line. add209's home page has its own pill, changed by hand.
 //
 // The store is named «بلاي ستور» / «Play Store», never «Google Play» or «جوجل بلاي», and its button is the site's own
 // pill, as the App Store's, never Google's badge (add-on 0072-add179 §3; worker/test/play-store-0072-add179.test.ts).

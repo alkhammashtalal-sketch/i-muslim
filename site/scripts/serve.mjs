@@ -1,15 +1,15 @@
 // A local server for site/public that behaves like Workers Static Assets with site/wrangler.jsonc, for the tests and
 // a quick look, with no Cloudflare and no wrangler:
 //   node site/scripts/serve.mjs [port]          (default 8852; 127.0.0.1 only)
-// html_handling "auto-trailing-slash": /privacy serves privacy.html, /en/ serves en/index.html, /privacy.html and
-// /privacy/ redirect to /privacy, /en redirects to /en/. not_found_handling "404-page": the nearest 404.html, status
-// 404. The rules of public/_headers are applied (path patterns with *). /get runs the site's Worker code
-// (site/src/get.js, as assets.run_worker_first), with the files here as its env.ASSETS.
+// The rules of public/_redirects come first, as Cloudflare applies them before the files (add-on 0072-add209 §3: /get
+// and /en/ are 302s to the home page). html_handling "auto-trailing-slash": / serves index.html, /privacy serves
+// privacy.html, /privacy.html and /privacy/ redirect to /privacy. not_found_handling "404-page": the nearest 404.html,
+// status 404. The rules of public/_headers are applied (path patterns with *). No Worker code runs: the site is static
+// files only since add209 (site/src/get.js is kept, unused).
 import fs from 'node:fs'
 import http from 'node:http'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { GET_PATH, handle } from '../src/get.js'
 
 const PUBLIC = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../public')
 const TYPES = {
@@ -18,6 +18,8 @@ const TYPES = {
   '.js': 'text/javascript; charset=utf-8',
   '.png': 'image/png',
   '.webp': 'image/webp',
+  '.jpg': 'image/jpeg',
+  '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.woff2': 'font/woff2',
   '.txt': 'text/plain; charset=utf-8',
@@ -37,6 +39,27 @@ export function parseHeaders(text) {
     }
   }
   return rules
+}
+
+/** public/_redirects' static rules as { [from]: { to, status } } (Cloudflare's format: «from to status», one a line). */
+export function parseRedirects(text) {
+  const rules = {}
+  for (const line of text.split('\n')) {
+    const t = line.trim()
+    if (!t || t.startsWith('#')) continue
+    const [from, to, status = '302'] = t.split(/\s+/)
+    if (!(from in rules)) rules[from] = { to, status: Number(status) }
+  }
+  return rules
+}
+
+/** Where a _redirects rule sends `url`, as Cloudflare writes it: the target, with the request's query when the target
+ *  has none; null when no rule matches. */
+export function redirectOf(rules, url) {
+  const r = rules[url.pathname]
+  if (!r) return null
+  const to = new URL(r.to, url)
+  return { status: r.status, location: `${to.pathname}${to.search || url.search}${to.hash}` }
 }
 
 const isFile = (p) => fs.existsSync(p) && fs.statSync(p).isFile()
@@ -70,16 +93,9 @@ function notFoundPage(pathname) {
   }
 }
 
-/** A file of public/ as the assets binding gives it to the Worker code (a page at its path, or the nearest 404 page). */
-function assetResponse(pathname) {
-  const r = resolve(pathname)
-  const file = r.file ?? notFoundPage(pathname)
-  if (!file) return new Response(null, { status: 404 })
-  return new Response(fs.readFileSync(file), { status: r.file ? 200 : 404, headers: { 'content-type': TYPES[path.extname(file)] ?? 'application/octet-stream' } })
-}
-
 export function createServer() {
   const rules = parseHeaders(fs.readFileSync(path.join(PUBLIC, '_headers'), 'utf8'))
+  const redirects = parseRedirects(fs.readFileSync(path.join(PUBLIC, '_redirects'), 'utf8'))
   return http.createServer((req, res) => {
     const url = new URL(req.url ?? '/', 'http://localhost')
     const headers = {}
@@ -88,14 +104,9 @@ export function createServer() {
       res.writeHead(405, headers).end()
       return
     }
-    if (url.pathname === GET_PATH) {
-      const hs = Object.entries(req.headers).filter(([, v]) => typeof v === 'string')
-      const request = new Request(new URL(req.url ?? '/', 'http://localhost'), { method: req.method, headers: hs })
-      handle(request, { ASSETS: { fetch: async (r) => assetResponse(new URL(r.url).pathname) } }).then(async (answer) => {
-        const body = Buffer.from(await answer.arrayBuffer())
-        res.writeHead(answer.status, Object.fromEntries(answer.headers))
-        res.end(req.method === 'HEAD' ? undefined : body)
-      })
+    const moved = redirectOf(redirects, url)
+    if (moved) {
+      res.writeHead(moved.status, { ...headers, location: moved.location }).end()
       return
     }
     const r = resolve(url.pathname)
