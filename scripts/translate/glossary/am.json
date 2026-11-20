@@ -1866,11 +1866,11 @@
   },
   "name.dahhakshort": {
    "ar": "الضحاك",
-   "translit": "aḍ-Ḍaḥḥāk ibn Muzāḥim",
-   "render": "አድ-ዶሓክ ቢን ሙዛሒም",
-   "back": "ad-Dahhak ibn Muzahim",
+   "translit": "aḍ-Ḍaḥḥāk",
+   "render": "አድ-ዶሓክ",
+   "back": "ad-Dahhak (ibn Muzahim)",
    "how": "transliteration",
-   "note": "the bare «الضحاك» of the tafsir on the names cards (61.meaning.2, 70.deep.x) is ad-Dahhak ibn Muzahim, who narrates from Ibn Abbas; not s.name.dahhak (ad-Dahhak ibn Abd ar-Rahman, a salaf name of another set)"
+   "note": "the bare «الضحاك» of the tafsir on the names cards (61.meaning.2, 70.deep.x) is ad-Dahhak ibn Muzahim, who narrates from Ibn Abbas; not s.name.dahhak (ad-Dahhak ibn Abd ar-Rahman, a salaf name of another set). Rendered bare, as Ibn Kathir gives him (the independent Opus review, 2026-11-20: the draft's «ቢን ሙዛሒም» added a name the source does not say, as Ata and Atiyyah stand bare; ml renders him bare too)"
   },
   "name.ibnzayd": {
    "ar": "ابن زيد",
