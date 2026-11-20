@@ -5533,7 +5533,13 @@
      },
      "translatorBack": "Al-Akhir is He: «ليس بعده شيء»; He remains and everything perishes.",
      "rewrittenByReviewer": true,
-     "crossCheck": "pending"
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model second check of the Opus fix (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Re-check after d169cb763: quote 25:58 «በማይሞተው ሕያው አምላክ» still letter for letter Sadiq. The frame «ቀሪነትም «…» ጸንቷል» (remaining endures in the Living who does not die) says only that He remains; «ጸንቷል» adds no exclusivity or other claim. Main sentence and Arabic hadith run unchanged and faithful; no word of ours translates inside the quote."
+     }
     },
     {
      "id": "name-16.easy.1",
@@ -15408,7 +15414,13 @@
      },
      "translatorBack": "«As for those, Allah wishes to pardon them», that is: He overlooks them for leaving the migration, and «asa» from Allah is certain.",
      "rewrittenByReviewer": true,
-     "crossCheck": "pending"
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model second check of the Opus fix (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Re-check after d169cb763: quote 4:99 still letter for letter Sadiq. «ዐሰ» is now only named, with no gloss, so no word of ours translates «عسى» outside the quote; «እርግጠኛ ነው» (certain) gives the scholar's «موجبة» without saying Allah is obliged. «ይቅር ይላቸዋል» matches «يتجاوز عنهم»; nothing added or dropped."
+     }
     },
     {
      "id": "name-47.easy.0",
