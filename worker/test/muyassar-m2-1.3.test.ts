@@ -545,6 +545,23 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(fold('ألا تعبدوا إلا الله إني أخاف عليكم عذاب يوم أليم', A)).toBeNull()
   })
 
+  it('review 44–46 (33:50, as decision 92): the «و»/«ف» at the head of the span’s first word only, either side, is folded at matching; the bytes returned are the ayah’s; inside the span, and «و» against «ف», stay differences', () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    // 33:50: the Muyassar's «وأبحنا لك الزواج من بنات عمك …» for the ayah's «وَبَنَاتِ عَمِّكَ …»
+    const A = 'عَلَيْكَ وَبَنَاتِ عَمِّكَ وَبَنَاتِ عَمَّاتِكَ وَبَنَاتِ خَالِكَ وَبَنَاتِ خَالَاتِكَ اللَّاتِي هَاجَرْنَ مَعَكَ وَامْرَأَةً مُّؤْمِنَةً'
+    expect(fold('بنات عمك وبنات عماتك وبنات خالك وبنات خالاتك اللاتي هاجرن معك', A)).toBe('وَبَنَاتِ عَمِّكَ وَبَنَاتِ عَمَّاتِكَ وَبَنَاتِ خَالِكَ وَبَنَاتِ خَالَاتِكَ اللَّاتِي هَاجَرْنَ مَعَكَ')
+    // 35:39: the Muyassar's own «و» before the ayah's «كُفْرُهُ»
+    const B = 'فَمَن كَفَرَ فَعَلَيْهِ كُفْرُهُ ۖ وَلَا يَزِيدُ الْكَافِرِينَ كُفْرُهُمْ عِندَ رَبِّهِمْ إِلَّا مَقْتًا'
+    expect(fold('وكفره ولا يزيد الكافرين', B)).toBe('كُفْرُهُ ۖ وَلَا يَزِيدُ الْكَافِرِينَ')
+    // not inside the span: the second word must be the ayah's as it stands
+    expect(fold('عمك بنات عماتك', A)).toBeNull()
+    expect(fold('كفره لا يزيد الكافرين', B)).toBeNull()
+    // «ف» is not «و»
+    expect(fold('فبنات عمك', A)).toBeNull()
+    // and what is left after the letter must be a word of two letters or more («ول» is not «ل»)
+    expect(fold('وك عمك', 'ك عَمِّكَ وَبَنَاتِ')).toBeNull()
+  })
+
   it('decision 107: a one-word partialQuote is found where it stands as a word, not inside another (ms 67:3 «من» after «الرحمن»)', async () => {
     const AYAH_M = 'الَّذِي خَلَقَ سَبْعَ سَمَاوَاتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِن تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ'
     const arM = 'ما ترى في خلق الرحمن- أيها الناظر- من اختلاف. فأعد النظر.'

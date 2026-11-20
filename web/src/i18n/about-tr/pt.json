@@ -18,7 +18,7 @@
   "version": null
  },
  "wbw": null,
- "muyassarMt": 3462,
+ "muyassarMt": 3639,
  "audit": {
   "meaning": {
    "human": 6236,
@@ -36,8 +36,8 @@
   },
   "tafsir": {
    "human": 1972,
-   "machine": 3462,
-   "englishOnly": 802,
+   "machine": 3639,
+   "englishOnly": 625,
    "arabicOnly": 0,
    "absent": 0
   },
