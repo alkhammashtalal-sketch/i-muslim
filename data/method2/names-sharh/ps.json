@@ -2380,7 +2380,14 @@
       "fixed": true,
       "note": "«جبر کوي» in Pashto is compulsion, force, not the mending of «يجبر»; the sentence now says «جوړوي» (mends), as in 7.easy.0, and «يفيض عليها» is that He pours them upon the hearts"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. Says the Arabic: He mends in a special way the hearts of those humble before His greatness and majesty and of those who love Him, with the kinds of honours, knowledge and states of faith He pours on them; «جوړوي» is mending, not compulsion; nothing added or dropped."
+     }
     },
     {
      "id": "name-7.deep.3",
@@ -7379,7 +7386,14 @@
       "fixed": true,
       "note": "66:8: the span is the ayah's command; after «whoever repents» it stood as his words; now «as the ayah commands:» frames it, as fa and de; «تاب الله عليه» after the condition is «accepts» (قبلوي), not the past «قبوله کړه»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "66:8 span verbatim in Rwwad (quran:66:8) and the ayah's command; frame «لکه چې آیت امر کړی دی:» is ours, third person, adds no claim; the rest says the Arabic (accepts the repenters' repentance, forgives, whoever repents sincerely Allah accepts); the quote is not translated again outside it."
+     }
     },
     {
      "id": "name-22.meaning.1",
@@ -7456,7 +7470,14 @@
       "fixed": true,
       "note": "basis as 22.meaning.0"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Says the Arabic (At-Tawwab accepts the repentance of whoever returns sincerely, whatever his sin); basis quote 66:8 verbatim in Rwwad; nothing added."
+     }
     },
     {
      "id": "name-22.easy.1",
@@ -7946,7 +7967,14 @@
       "fixed": true,
       "note": "the translator's fail («35:41: the brackets «(محكم)» and «(له خپله ځايه)» are inside; the bracket-free spans lose «أن تزولا»») reversed (point 1): both brackets explain the ayah's words without adding a claim (decision 191): «(له خپله ځايه)» is the Muyassar's own «أن تزولا عن مكانهما», and «(محكم)» (firmly) is the holding of «يمسك» itself; the span carries the ayah's «نيسي» (holds) for the scholar's «يحفظ» (keeps), the same act, as fa, ur and ml quote it"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "35:41 span verbatim in Rwwad with its two brackets; both gloss the ayah's words (decision 191) and add no claim; third-person frame «نو هغه دی چې»; the second half («ساتي» for creatures with His blessings) is faithful; nothing of ours translates words inside the quote."
+     }
     },
     {
      "id": "name-23.deep.3",
@@ -10769,7 +10797,14 @@
       "fixed": true,
       "note": "the translator's fail («2:239: addressed to «you», with «(تر دې وړاندې)» in the middle») reversed (point 1, decision 181): the bracket (before this) only unfolds «لم تكونوا» and adds no claim (decision 191); the person changes, which does not cut the run (decision 114), and «د آیت په تعبیر» (in the ayah's words) frames it, as fa and ur; the teacher in 2:239 is Allah, as the scholar says"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "2:239 span verbatim in Rwwad; the person change does not cut the run (decisions 114, 181); «(تر دې وړاندې)» only unfolds «لم تكونوا» (191); frame «د آیت په تعبیر یې» is ours, not Allah speaking; second half faithful (made them able to do what they were not able to)."
+     }
     },
     {
      "id": "name-32.deep.2",
@@ -12885,7 +12920,14 @@
       "fixed": true,
       "note": "«تورث» is brings about; «اړوي» is turns away; the basis's Pashto did not say that His watching requires the servant's watchfulness and great shame, so it is rewritten from the Arabic"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. «پېژندنه … شرم او تقوا راولي» says «معرفة ذلك تورث الحياء منه وتقواه»; faithful, nothing added or dropped."
+     }
     },
     {
      "id": "name-39.deep.1",
@@ -12935,7 +12977,14 @@
       "fixed": true,
       "note": "point 8: «يبغضه» is «کرکه لري» (hates) and «يسخط» «په غوسه کېږي» (is angered), kept; the second half («د … له مخې باطني ساتنه راولي», «له هر ویناوو») did not say the guarding of the inward from the thought, so it is rewritten"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "No quote. Faithful to the whole Arabic: knowing that Allah has encompassed his outward and inward movements, keeping that knowledge present, requires guarding the inward from every thought Allah hates and the outward from every word or deed that angers Him; «کرکه لري» and «په غوسه کېږي» keep the attributes' strength."
+     }
     },
     {
      "id": "name-39.deep.3",
@@ -15379,7 +15428,14 @@
       "fixed": true,
       "note": "the translator's fail («basis 10:61: the bracket «(كوم شى)» is in the middle») reversed (point 1): «(كوم شى)» (any thing) only supplies the subject the Arabic leaves understood, no claim (decision 191, as fa called Rowwad's brackets grammar), so the span says the whole run, its «پټېداى شي» being the scholar's own «لا يعزب عنه» before it; in the item, «نه څه ترې ورکېږي» translated «لا يغيب عنه» and then the 34:3 span said it again, so our words now only frame it"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "34:3 span verbatim in Rwwad (its tail, bracket-free); our «له هغه» renders «عنه», which the span does not contain, so nothing is translated twice; «غفلت نه کوي او نه هېروي» faithful; no claim added; third person."
+     }
     },
     {
      "id": "name-48.easy.2",
@@ -15868,7 +15924,14 @@
       "fixed": true,
       "note": "the translator's fail («4:136: Rwwad's text of the run's words is the clause of whoever denies them») reversed (point 1): the span is the list alone, «الله، ملايكو يى، كتابونو يى، رسولانو يې او وروستۍ ورځې», verbatim, without Rwwad's «له … نه منكر شي» (denies), so the quote says only the run's nouns, the five pillars, as fa's and ml's spans; the oblique case of that list is the case «په … ایمان راوړي» takes, and the run's «ب» belongs to the scholar's «وآمن» before it (decision 184), so our «په» says it; 20:82 as the translator set it, Allah's «زه» after «الله فرمايلي دي:» (decision 168)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "20:82 and 4:136 spans both verbatim in Rwwad; «هغه چاته» is Rwwad's own connected word inside the 20:82 span (decision 170) and adds no meaning; the 4:136 span is the list of five alone, our «په … ایمان راوړي» says the belief once; frame «الله فرمايلي دي:» is ours and the ayah's words stay inside the quote; rest faithful (much forgiveness and mercy for the one who repents of disbelief, innovation, wickedness, believes, does righteous deeds of heart, body and tongue)."
+     }
     },
     {
      "id": "name-50.meaning.1",
@@ -16352,7 +16415,14 @@
       "fixed": true,
       "note": "the translator's fail («4810's Pashto has no clause for the dominion not diminished, and its English says «what I possess»») reversed in part (point 1, point 5): the run's words «ما نقص ذلك من ملكي شيئا» are the hadith's clause of the most wicked heart, which HadeethEnc's Pashto leaves out, so no Pashto span says them; but HadeethEnc's English of that very clause, «this would cause no loss to My dominion», is verbatim in 4810 and says «ملكي» (dominion), not the needle clause's «what I possess»; so the run stays Arabic with that English beside it (decision 135 (ب)), the person changed by the scholar (decision 208)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Arabic quote «ما نقص ذلك من ملكه شيئًا» is the forced run of 4810 with the person changed («ملكي» to «ملكه»), kept as the card wrote it by decision 208 (and 114); HadeethEnc's English «this would cause no loss to My dominion» is verbatim in data/raw/hadeethenc/en/4810.json and sits beside it (decision 135 (ب)); the Pashto frame says only «and if He gave all creatures all that they asked»; nothing added."
+     }
     },
     {
      "id": "name-51.deep.1",
@@ -21305,7 +21375,14 @@
       "fixed": true,
       "note": "the run 10:61 stood Arabic with no meaning (the same Arabic as 48.easy.1's basis, which the translator failed for this run, while this item went unmarked); quoted now with the span of 48.easy.1: «(كوم شى)» supplies the subject the Arabic leaves understood, no claim (decision 191)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "10:61 span verbatim in Rwwad; «(كوم شى)» only supplies the left-understood subject (191); our «له هغه» renders «عنه», outside the span, so no double translation; «غفلت نه کوي او نه هېروي» faithful; third person; nothing added or dropped."
+     }
     },
     {
      "id": "name-67.deep.3",
@@ -26205,7 +26282,14 @@
       "fixed": true,
       "note": "16:53: the second span carried Rwwad's «زارۍ كوئ» (تجأرون), past the run's «فإليه», and our words then said the returning and entreating again; it now stops where the run stops, as en, de, ru and fa cut it, and our verbs take the span's «you» (decision 152); «(نعمت)» in the first glosses «لورينه» (point 2)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "16:53 two spans verbatim in Rwwad (the first with its gloss bracket «(نعمت)»); our words render the Arabic outside them only («الجواد … جود»، «إذا»، «يرجعون»، «يتضرعون»), nothing inside a span is translated again; person change in the second span follows decision 152; no frame speaks as Allah; all attributes kept."
+     }
     },
     {
      "id": "name-83.deep.3",
