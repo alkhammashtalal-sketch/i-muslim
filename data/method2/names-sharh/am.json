@@ -5509,7 +5509,7 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya27.html",
-      "tr": "ቀሪነትም «በማይሞተው ሕያው አምላክ» የተወሰነ ነው።",
+      "tr": "ቀሪነትም «በማይሞተው ሕያው አምላክ» ጸንቷል።",
       "quotes": [
        {
         "kind": "human",
@@ -5529,17 +5529,11 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: the translator's fail is lifted (as ml, ru, de, ur did with their oblique spans): Sadiq's 25:58 span «በማይሞተው ሕያው አምላክ» carries the preposition «በ», which our «እርሱም ይቀራል፦» (and He remains:) left hanging; «ቀሪነትም «…» የተወሰነ ነው» (remaining is confined to the Living God who does not die) takes the «በ» as its own and says what the scholar says after «all on earth perishes» (16.deep.3); «አምላክ» (God) in the span adds no claim. Rewritten frame: for the Sonnet check (decision 169)"
+      "note": "basis: the translator's fail is lifted (as ml, ru, de, ur did with their oblique spans): Sadiq's 25:58 span «በማይሞተው ሕያው አምላክ» carries the preposition «በ», which our «እርሱም ይቀራል፦» (and He remains:) left hanging; «ቀሪነትም «…» የተወሰነ ነው» (remaining is confined to the Living God who does not die) takes the «በ» as its own and says what the scholar says after «all on earth perishes» (16.deep.3); «አምላክ» (God) in the span adds no claim. Rewritten frame: for the Sonnet check (decision 169) | after the Sonnet check (fail, c35ff5fb2): «የተወሰነ ነው» (is confined to) said an exclusivity «ويبقى الحي الذي لا يموت» does not; the frame is now «ቀሪነትም «…» ጸንቷል» (remaining is established in the Living God who does not die), which says only that He remains; the item's «ليس بعده شيء» stays the card's Arabic (decision 208)"
      },
      "translatorBack": "Al-Akhir is He: «ليس بعده شيء»; He remains and everything perishes.",
      "rewrittenByReviewer": true,
-     "crossCheck": {
-      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
-      "at": "2026-11-20",
-      "model": "claude-sonnet-5-5",
-      "result": "fail",
-      "note": "Quote 25:58 «በማይሞተው ሕያው አምላክ» is letter for letter Sadiq. But the frame «ቀሪነትም … የተወሰነ ነው» (remaining is confined/limited to the Living) adds an exclusivity claim the Arabic «ويبقى الحي الذي لا يموت» does not make; it says only that the Living who does not die remains. Not fixed."
-     }
+     "crossCheck": "pending"
     },
     {
      "id": "name-16.easy.1",
@@ -15391,7 +15385,7 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya99.html",
-     "tr": "«እነዚያም አላህ ከእነርሱ ይቅርታ ሊያደርግ ይሻል» ማለትም፦ ስደትን በመተዋቸው ይቅር ይላቸዋል፤ ከአላህ የሆነ “ዐሰ” (ምናልባት) የሚለው ቃል እርግጠኛ መሆኑን ያመለክታል።",
+     "tr": "«እነዚያም አላህ ከእነርሱ ይቅርታ ሊያደርግ ይሻል» ማለትም፦ ስደትን በመተዋቸው ይቅር ይላቸዋል፤ ከአላህ የሆነ “ዐሰ” የሚለው ቃል እርግጠኛ ነው።",
      "quotes": [
       {
        "kind": "human",
@@ -15401,7 +15395,7 @@
        "span": true
       }
      ],
-     "back": "«Those, Allah wills to pardon them», that is: He overlooks their leaving the hijrah; the word 'asa (perhaps), when from Allah, shows a certainty.",
+     "back": "«Those, Allah wills to pardon them», that is: He overlooks their leaving the hijrah; the word 'asa, when from Allah, is certain.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (am translator, method 2, from the Arabic)",
@@ -15410,17 +15404,11 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: the translator's fail is lifted (point 1, as hi passed Omari's 4:99, which gives the certainty and no word for «عسى»): Sadiq's «ሊያደርግ ይሻል» is «He wills to pardon them», not a doubt, and it says what Ibn Kathir reads in the run, «يتجاوز عنهم … وعسى من الله موجبة», in the same sentence; our words after it now name the word, «“ዐሰ” (ምናልባት)», between “ ” (not « », the marks of a quote) and say that from Allah it shows certainty, no obligation said of Him. For the Sonnet check (decision 169)"
+      "note": "item: the translator's fail is lifted (point 1, as hi passed Omari's 4:99, which gives the certainty and no word for «عسى»): Sadiq's «ሊያደርግ ይሻል» is «He wills to pardon them», not a doubt, and it says what Ibn Kathir reads in the run, «يتجاوز عنهم … وعسى من الله موجبة», in the same sentence; our words after it now name the word, «“ዐሰ” (ምናልባት)», between “ ” (not « », the marks of a quote) and say that from Allah it shows certainty, no obligation said of Him. For the Sonnet check (decision 169) | after the Sonnet check (fail, c35ff5fb2): our «(ምናልባት)» (perhaps) translated the run's own word «عسى» outside the quote and went against both Sadiq's «ይሻል» and the scholar's «موجبة»; removed: our words now only name “ዐሰ” and give the scholar's ruling that from Allah it is certain («እርግጠኛ ነው»)"
      },
      "translatorBack": "«As for those, Allah wishes to pardon them», that is: He overlooks them for leaving the migration, and «asa» from Allah is certain.",
      "rewrittenByReviewer": true,
-     "crossCheck": {
-      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
-      "at": "2026-11-20",
-      "model": "claude-sonnet-5-5",
-      "result": "fail",
-      "note": "Quote 4:99 is letter for letter Sadiq and renders «عسى» as «ይሻል» (wills). Outside the quote, our own «“ዐሰ” (ምናልባት)» (perhaps) translates that very word «عسى» which sits inside the ayah run, rule 4, and contradicts the quote's rendering. «موجبة» weakened to «እርግጠኛ» (certain) is acceptable. Not fixed."
-     }
+     "crossCheck": "pending"
     },
     {
      "id": "name-47.easy.0",
