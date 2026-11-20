@@ -2082,7 +2082,21 @@
   "points.q": "キブラの方向",
   "standIn": "都市を選ぶまでは、空はマッカに合わせて計算されます。",
   "tempNow": "現在の気温 {n}",
-  "failed": "いまは空を表示できなかったため、オリジナルを表示しています。"
+  "failed": "いまは空を表示できなかったため、オリジナルを表示しています。",
+  "names.sky": "空",
+  "names.drawn": "描かれた空",
+  "prevLook": "前の外観",
+  "backTo": "これに戻す",
+  "before": "その前：{name}",
+  "changed": "外観を「{name}」に変更しました",
+  "undo": "元に戻す",
+  "wx.thunder": "雷雨",
+  "wx.fog": "霧",
+  "wx.after": "雨のあと",
+  "wx.dust": "砂ぼこり",
+  "qiblaLabel": "キブラ",
+  "offline": "オフラインです。表示中の内容は端末に保存されています",
+  "waitNet": "インターネットに再接続すると自動で表示されます。"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

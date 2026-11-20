@@ -17,7 +17,7 @@ import { cacheStorage } from '../../../storage/device'
 export type Weather = 'clear' | 'partly' | 'cloudy' | 'rain'
 /** `afterRain`: no rain this hour, but rain in one of the AFTER_RAIN_HOURS before it (the Sharia review, add-on
  *  0072-add155 §2.3: the line «مُطِرْنَا بِفَضْلِ اللهِ وَرَحْمَتِهِ» under the sky). */
-export type WeatherNow = { state: Weather; cloud: number; precip: number; temp: number | null; at: string; afterRain: boolean }
+export type WeatherNow = { state: Weather; cloud: number; precip: number; temp: number | null; at: string; afterRain: boolean; code?: number | null }
 type Stored = { lat: number; lng: number; fetched: number; time: string[]; cloud: number[]; precip: number[]; code: number[]; temp?: number[] }
 
 // a cache, not the person's data: outside the muslim.* keys (not copied to iCloud or the backup file), kept in
@@ -71,8 +71,25 @@ export function hourOf(s: Stored | null, lat: number, lng: number, now: Date): W
   // rain in one of the hours just before this one (the hours are the forecast's grid, one an hour, the past day included)
   let afterRain = false
   for (let k = 1; state !== 'rain' && k <= AFTER_RAIN_HOURS && best - k >= 0; k++) if (weatherOf(s.cloud[best - k], s.precip[best - k], s.code[best - k]) === 'rain') afterRain = true
-  return { state, cloud: s.cloud[best], precip: s.precip[best], temp: typeof temp === 'number' && Number.isFinite(temp) ? temp : null, at: s.time[best], afterRain }
+  return { state, cloud: s.cloud[best], precip: s.precip[best], temp: typeof temp === 'number' && Number.isFinite(temp) ? temp : null, at: s.time[best], afterRain, code: s.code[best] ?? null }
 }
+
+/** The eight skies of «السماء» (add-on 0072-add223 «Weather»), from the same hour as the four: thunder for the codes
+ *  95–99, fog for 45 and 48 (WMO, as Open-Meteo gives them), after the rain from `afterRain`, dust only where a source
+ *  says so (`dust`, off unless the air-quality flag is on: dust.ts); otherwise the four as they are. Pure; tested. */
+export type SkyWeather = Weather | 'thunder' | 'fog' | 'after' | 'dust'
+export function skyWeatherOf(w: Pick<WeatherNow, 'state' | 'afterRain' | 'code'> | null, dust = false): SkyWeather | null {
+  if (!w) return null
+  const c = w.code ?? null
+  if (c != null && c >= 95 && c <= 99) return 'thunder'
+  if (w.state === 'rain') return 'rain'
+  if (c === 45 || c === 48) return 'fog'
+  if (dust) return 'dust'
+  if (w.afterRain) return 'after'
+  return w.state
+}
+/** The skies whose text takes the dark ink (#2b2113) by day, the others white with its shadow (add223 «Ink»). */
+export const DARK_INK: ReadonlySet<SkyWeather> = new Set<SkyWeather>(['fog', 'dust', 'cloudy'])
 
 /** Whether a fetch is due: no copy for this city, or a copy fetched in an earlier clock hour; and no failure in the
  *  last 15 minutes (pure; tested). */

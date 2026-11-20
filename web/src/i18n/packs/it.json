@@ -2241,7 +2241,21 @@
   "points.q": "Direzione della qibla",
   "standIn": "Il cielo è calcolato per La Mecca finché non scegli la tua città.",
   "tempNow": "Temperatura ora {n}",
-  "failed": "Non è stato possibile mostrare il cielo ora, quindi viene mostrato l’originale."
+  "failed": "Non è stato possibile mostrare il cielo ora, quindi viene mostrato l’originale.",
+  "names.sky": "Il cielo",
+  "names.drawn": "Il cielo disegnato",
+  "prevLook": "Aspetto precedente",
+  "backTo": "Torna a questo",
+  "before": "Prima: {name}",
+  "changed": "Aspetto cambiato in «{name}»",
+  "undo": "Annulla",
+  "wx.thunder": "Temporale",
+  "wx.fog": "Nebbia",
+  "wx.after": "Dopo la pioggia",
+  "wx.dust": "Polvere",
+  "qiblaLabel": "La qibla",
+  "offline": "Sei offline; ciò che vedi è salvato sul tuo dispositivo",
+  "waitNet": "Comparirà da solo quando tornerà la connessione a Internet."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

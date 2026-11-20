@@ -157,3 +157,55 @@ export function loadDeep(): Promise<Catalog> {
   deep.catch(() => (deep = null))
   return deep
 }
+
+// ---- «السماء» (add-on 0072-add220 §4): the full sky needs none of the instruments' files (no rete, no ring, no
+// calibration). Its catalogue and names first (for the night and the cards), the Moon's map; each picture only when the
+// hour and the weather draw it, decoded then and let go when no longer drawn; the Milky Way only at night.
+export type FullBundle = { stars: Catalog; consInfo: Cons; names: Names; srcStars: string; moonTex: Pixels }
+let full: Promise<FullBundle> | null = null
+export function loadFull(): Promise<FullBundle> {
+  full ??= (async () => {
+    const [stars, cons, names0, ar2, moon] = await Promise.all([
+      json<Columns & { source: string }>('stars.json'),
+      json<Cons>('constellations.json'),
+      json<Names>('names.json'),
+      json<NamesAr>('names-ar.json').catch(() => undefined),
+      image('moon-lroc.webp'),
+    ])
+    return { stars: catalog(stars), consInfo: cons, names: ar2 ? { ...names0, ar2 } : names0, srcStars: stars.source, moonTex: pixels(moon) }
+  })()
+  full.catch(() => (full = null))
+  return full
+}
+/** The pictures the full sky may draw: the hour's photographs, the cloud layers, the drawn look's own painting. */
+export const FULL_PICTURES = ['sky-fajr', 'sky-day', 'sky-maghrib', 'sky-cloudy', 'cloud-kl-day', 'cloud-rg-day', 'cloud-kl-night', 'cloud-rg-night'] as const
+export type FullPicture = (typeof FULL_PICTURES)[number]
+const decoded = new Map<FullPicture, Promise<Bitmap>>()
+/** These pictures decoded (each fetched once, from the sky's cache first); the others let go. */
+export async function fullPictures(want: readonly FullPicture[]): Promise<Partial<Record<FullPicture, Bitmap>>> {
+  for (const [n, p] of decoded)
+    if (!want.includes(n)) {
+      decoded.delete(n)
+      p.then((im) => (im as ImageBitmap).close?.(), () => {})
+    }
+  const out: Partial<Record<FullPicture, Bitmap>> = {}
+  await Promise.all(
+    want.map(async (n) => {
+      let p = decoded.get(n)
+      if (!p) {
+        p = image(`${n}.webp`)
+        p.catch(() => decoded.delete(n))
+        decoded.set(n, p)
+      }
+      out[n] = await p
+    }),
+  )
+  return out
+}
+let mwFull: Promise<Pixels> | null = null
+/** The Milky Way's map (NASA SVS), read into pixels once, for the night. */
+export function loadMilkyWay(): Promise<Pixels> {
+  mwFull ??= image('milkyway.webp').then(pixels)
+  mwFull.catch(() => (mwFull = null))
+  return mwFull
+}

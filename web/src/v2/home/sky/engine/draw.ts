@@ -16,7 +16,7 @@ export type Cons = { source?: string; names: Record<string, { la: string; en: st
 /** The view: a projection about the screen point (cx, cy), zoomed by k and shifted by (ox, oy); `clip` is the
  *  instrument's window (a circle of radius r, or an ellipse). `prec` puts J2000 coordinates on the date's equator. */
 export type View = {
-  kind: 'astrolabe' | 'zenith'
+  kind: 'astrolabe' | 'zenith' | 'horizon'
   cx: number
   cy: number
   /** astrolabe: the equator's radius; zenith: the horizon's radius, before the zoom. */
@@ -26,8 +26,27 @@ export type View = {
   k: number
   ox: number
   oy: number
-  clip: { r: number } | { a: number; b: number; th: number }
+  clip: { r: number } | { a: number; b: number; th: number } | Rect
   prec: (ra: number, de: number) => [number, number]
+  /** horizon (the full sky of «السماء», add-on 0072-add220 §4, as the night board's tools/render.py): the azimuth at the
+   *  middle of the view, the horizon's y before the zoom, and +1 when east is on the right (the reading's start in
+   *  Arabic, as SkyLight), −1 when it is on the left. `scale` is then the pixels per radian along the horizon. */
+  az0?: number
+  hz?: number
+  east?: 1 | -1
+}
+export type Rect = { x: number; y: number; w: number; h: number }
+const isRect = (c: View['clip']): c is Rect => 'w' in c
+/** Braun's cylindrical stereographic projection (a flat horizon; east and west along it), unzoomed offsets from the
+ *  view's centre: x by the azimuth, y by 2·tan(alt/2). */
+export function horizonXY(v: View, alt: number, az: number): [number, number] {
+  const dAz = ((((az - (v.az0 ?? 180)) % 360) + 540) % 360) - 180
+  return [-(v.east ?? 1) * v.scale * dAz * D2R, (v.hz ?? v.cy) - v.cy - 2 * v.scale * Math.tan((alt * D2R) / 2)]
+}
+export function horizonInverse(v: View, dx: number, dy: number): { alt: number; az: number } {
+  const az = (v.az0 ?? 180) - ((v.east ?? 1) * dx) / v.scale * R2D
+  const alt = 2 * Math.atan(((v.hz ?? v.cy) - v.cy - dy) / (2 * v.scale)) * R2D
+  return { alt, az: ((az % 360) + 360) % 360 }
 }
 /** Screen position and altitude of a J2000 point; null when it falls outside the projection's useful range. */
 export function project(v: View, ra0: number, de0: number): [number, number, number] | null {
@@ -41,6 +60,9 @@ export function projectDate(v: View, ra: number, de: number): [number, number, n
   if (v.kind === 'astrolabe') {
     if (de < -70) return null
     ;[dx, dy] = astrolabeXY(ra, de, v.lst, v.scale)
+  } else if (v.kind === 'horizon') {
+    if (alt < -20) return null
+    ;[dx, dy] = horizonXY(v, alt, az)
   } else {
     if (alt < -30) return null
     ;[dx, dy] = zenithXY(alt, az, v.scale)
@@ -51,22 +73,30 @@ export function projectDate(v: View, ra: number, de: number): [number, number, n
 export function unproject(v: View, x: number, y: number): [number, number] {
   const dx = (x - v.cx - v.ox) / v.k, dy = (y - v.cy - v.oy) / v.k
   if (v.kind === 'astrolabe') return astrolabeInverse(dx, dy, v.lst, v.scale)
-  const { alt, az } = zenithInverse(dx, dy, v.scale)
+  const { alt, az } = v.kind === 'horizon' ? horizonInverse(v, dx, dy) : zenithInverse(dx, dy, v.scale)
   const { ha, dec } = equatorial(alt, az, v.lat)
   return [((v.lst - ha) % 360 + 360) % 360, dec]
 }
 export function clipPath(g: CanvasRenderingContext2D, v: View) {
   g.beginPath()
-  if ('r' in v.clip) g.arc(v.cx, v.cy, v.clip.r, 0, Math.PI * 2)
+  if (isRect(v.clip)) g.rect(v.clip.x, v.clip.y, v.clip.w, v.clip.h)
+  else if ('r' in v.clip) g.arc(v.cx, v.cy, v.clip.r, 0, Math.PI * 2)
   else g.ellipse(v.cx, v.cy, v.clip.a, v.clip.b, v.clip.th, 0, Math.PI * 2)
 }
 const inClip = (v: View, x: number, y: number, m = 0) => {
+  if (isRect(v.clip)) return x >= v.clip.x - m && x <= v.clip.x + v.clip.w + m && y >= v.clip.y - m && y <= v.clip.y + v.clip.h + m
   if ('r' in v.clip) return Math.hypot(x - v.cx, y - v.cy) <= v.clip.r + m
   const c = Math.cos(-v.clip.th), s = Math.sin(-v.clip.th), dx = x - v.cx, dy = y - v.cy
   const u = dx * c - dy * s, w = dx * s + dy * c
   return (u / (v.clip.a + m)) ** 2 + (w / (v.clip.b + m)) ** 2 <= 1
 }
-const clipR = (v: View) => ('r' in v.clip ? v.clip.r : Math.max(v.clip.a, v.clip.b))
+const clipR = (v: View) => (isRect(v.clip) ? Math.hypot(v.clip.w, v.clip.h) / 2 : 'r' in v.clip ? v.clip.r : Math.max(v.clip.a, v.clip.b))
+/** The box the view draws in (CSS px). */
+const clipBox = (v: View): Rect => {
+  if (isRect(v.clip)) return v.clip
+  const R = clipR(v)
+  return { x: v.cx - R, y: v.cy - R, w: 2 * R, h: 2 * R }
+}
 
 // ---- The look of a direction and a time
 export type Look = {
@@ -88,13 +118,15 @@ export type Look = {
  *  map (centred on 0h, right ascension increasing to the left), its faint floor taken out, tinted, and added. */
 export function drawMilkyWay(g: CanvasRenderingContext2D, v: View, mw: Pixels, look: Look, res = 1) {
   if (look.mw.alpha <= 0) return
-  const R = clipR(v)
-  const x0 = Math.floor(v.cx - R), y0 = Math.floor(v.cy - R), n = Math.ceil(2 * R)
-  const W = Math.max(1, Math.round(n * res))
-  const img = new ImageData(W, W)
+  const box = clipBox(v)
+  const x0 = Math.floor(box.x), y0 = Math.floor(box.y), n = Math.ceil(box.w), nh = Math.ceil(box.h)
+  const W = Math.max(1, Math.round(n * res)), WH = Math.max(1, Math.round(nh * res))
+  const img = new ImageData(W, WH)
   const d = img.data, src = mw.data, MW = mw.w, MH = mw.h
   const { gain, floor, tint, sat, alpha } = look.mw
-  for (let j = 0; j < W; j++) {
+  // horizon: the band fades into the air toward the horizon (render.py: × clip(alt / 25))
+  const low = v.kind === 'horizon'
+  for (let j = 0; j < WH; j++) {
     const y = y0 + (j + 0.5) / res
     for (let i = 0; i < W; i++) {
       const x = x0 + (i + 0.5) / res
@@ -114,7 +146,11 @@ export function drawMilkyWay(g: CanvasRenderingContext2D, v: View, mw: Pixels, l
         else bb = s
       }
       const L = (r + gg + bb) / 3
-      const k = Math.max(0, L - floor) * gain / Math.max(1, L)
+      let k = Math.max(0, L - floor) * gain / Math.max(1, L)
+      if (low) {
+        const alt = horizontal(v.lst - ra, de, v.lat).alt
+        k *= Math.max(0, Math.min(1, alt / 25))
+      }
       const o = (j * W + i) * 4
       d[o] = Math.min(255, (L + (r - L) * sat) * k * tint[0])
       d[o + 1] = Math.min(255, (L + (gg - L) * sat) * k * tint[1])
@@ -123,11 +159,11 @@ export function drawMilkyWay(g: CanvasRenderingContext2D, v: View, mw: Pixels, l
     }
   }
   const c = document.createElement('canvas')
-  c.width = W; c.height = W
+  c.width = W; c.height = WH
   c.getContext('2d')!.putImageData(img, 0, 0)
   g.save(); clipPath(g, v); g.clip()
   g.globalCompositeOperation = 'lighter'; g.globalAlpha = alpha; g.imageSmoothingEnabled = true
-  g.drawImage(c, x0, y0, n, n)
+  g.drawImage(c, x0, y0, n, nh)
   g.restore()
 }
 
@@ -143,7 +179,7 @@ export function drawLines(g: CanvasRenderingContext2D, v: View, cons: Cons, look
       let on = false
       for (const [a, d] of ln) {
         const p = project(v, (a + 360) % 360, d)
-        if (!p || (v.kind === 'zenith' && p[2] < 0)) { on = false; continue }
+        if (!p || (v.kind !== 'astrolabe' && p[2] < 0)) { on = false; continue }
         on ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]); on = true
       }
       g.stroke()
@@ -191,7 +227,7 @@ export function drawStars(g: CanvasRenderingContext2D, v: View, cat: Catalog, lo
     const [x, y, alt] = p
     if (!inClip(v, x, y, 3)) continue
     let a = look.star.alpha
-    if (v.kind === 'zenith') {
+    if (v.kind !== 'astrolabe') {
       if (alt < 0) continue
       a *= 1 - 0.35 * Math.max(0, (15 - alt) / 15) // the air's extinction near the horizon
     } else if (alt < 0) a *= look.below
@@ -292,7 +328,7 @@ export function drawMoon(g: CanvasRenderingContext2D, v: View, tex: Pixels, b: B
   const p = projectDate(v, b.moon.ra, b.moon.dec)
   if (!p || !inClip(v, p[0], p[1], -d / 2)) return null
   const [x, y, alt] = p
-  if (v.kind === 'zenith' && alt < -1) return null
+  if (v.kind !== 'astrolabe' && alt < -1) return null
   const dim = v.kind === 'astrolabe' && alt < 0 ? look.below : 1
   const { limb, north } = moonScreenAngles(v, b)
   const D = d * Math.min(2.5, 0.85 + 0.15 * v.k)

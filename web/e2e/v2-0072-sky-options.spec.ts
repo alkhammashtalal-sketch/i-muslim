@@ -6,7 +6,7 @@ import RAIN from '../../data/sky-rain.json' with { type: 'json' }
 import { qiblaBearing } from '../src/daily/qibla'
 
 // «سماء» options of «مظهر يومك» (relay/w1/0072-talal-sky-options.md): the picker in the settings and its keeping; the
-// default «الأصلي» loading nothing of the sky; each instrument at night and at 08:30 on a fixed clock; the still scene
+// «السماء» the default since add-on 0072-add220 §4, «الأصلي» loading nothing of the sky; each instrument at night and at 08:30 on a fixed clock; the still scene
 // with reduced motion; the contrast of every text over the sky at its worst pixel; the map's zoom, reset and cards.
 // The first screen's own lock (v2-0072-first-screen-lock.spec.ts) runs on a build and stays as it is.
 //   vite dev on 5241 (VITE_API_PROXY=…next…), then:
@@ -98,6 +98,8 @@ async function textContrast(page: Page, sel: string, halo: boolean) {
   const out: { text: string; worst: number; strict: number }[] = []
   for (const el of els) {
     if (!(await el.isVisible())) continue
+    // the six looks (add223) put the qibla's picker lower in the sheet: each text measured where it is seen
+    await el.scrollIntoViewIfNeeded()
     const b = (await el.boundingBox())!
     // the device pixels wholly inside the box (a clip is rounded outwards, which would take in a row of what is beyond it)
     const dpr = await page.evaluate(() => devicePixelRatio)
@@ -144,19 +146,19 @@ async function markContrast(page: Page, sel: string) {
   return Math.round(worst * 100) / 100
 }
 
-test('«مظهر يومك»: «الأصلي» first and chosen by default; a choice shows the sky and is kept; «الأصلي» takes it away', async ({ page }) => {
+test('«مظهر يومك» (add-on 0072-add220 §4, add223): «السماء» first and chosen by default; an instrument shows its sky and is kept; «الأصلي» takes the sky away and is kept', async ({ page }) => {
   await setup(page, null, '2026-11-03T04:00:00+03:00')
   await page.goto('/?lang=ar')
-  await page.locator('.day-date').waitFor()
+  await expect(page.locator('[data-testid=sky-full]')).toBeVisible({ timeout: 30_000 })
   await expect(page.locator('[data-testid=sky-top]')).toHaveCount(0)
   await page.getByRole('button', { name: 'الإعدادات' }).click()
   const group = page.locator('[data-testid=home-look-settings]')
   await expect(group.getByRole('heading', { name: T.section })).toBeVisible()
-  const radios = group.getByRole('radio')
-  await expect(radios).toHaveCount(4)
-  await expect(radios.nth(0)).toHaveAccessibleName(new RegExp(T.names.original))
-  await expect(group.locator('[data-testid=home-look-original]')).toHaveAttribute('aria-checked', 'true')
-  for (const id of LOOKS) await expect(group.locator(`[data-testid=home-look-${id}] img`)).toHaveAttribute('src', `/sky/thumb-${id}.webp`)
+  const radios = group.locator('.v2-looks').getByRole('radio')
+  await expect(radios).toHaveCount(6)
+  await expect(radios.nth(0)).toHaveAccessibleName(new RegExp(T.names.sky))
+  await expect(group.locator('[data-testid=home-look-sky]')).toHaveAttribute('aria-checked', 'true')
+  for (const id of ['sky', 'original', 'drawn', ...LOOKS]) await expect(group.locator(`[data-testid=home-look-${id}] img`)).toHaveAttribute('src', `/sky/thumb-${id}.webp`)
   if (SHOTS) await group.screenshot({ path: path.join(SHOTS, 'settings-picker.png') })
   await group.locator('[data-testid=home-look-maghribi]').click()
   await expect(group.locator('[data-testid=home-look-maghribi]')).toHaveAttribute('aria-checked', 'true')
@@ -169,19 +171,20 @@ test('«مظهر يومك»: «الأصلي» first and chosen by default; a cho
   await page.locator('[data-testid=home-look-original]').click()
   await page.keyboard.press('Escape')
   await expect(page.locator('[data-testid=sky-top]')).toHaveCount(0)
-  // «الأصلي» is not written: the stored settings are as a user who never chose
-  expect(JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.settings.v1')))!)).not.toHaveProperty('look')
+  await expect(page.locator('[data-testid=sky-full]')).toHaveCount(0)
+  // «الأصلي» chosen is kept now (it is no longer the default); the default «السماء» is not written
+  expect(JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.settings.v1')))!).look).toBe('original')
 })
 
-test('the default path loads nothing of the sky: no /sky/ file, no sky chunk, no data-look', async ({ page }) => {
+test('«الأصلي» loads nothing of the sky: no /sky/ file, no sky chunk, no data-look', async ({ page }) => {
   const asked: string[] = []
   const hosts: string[] = []
   page.on('request', (r) => (asked.push(new URL(r.url()).pathname), hosts.push(new URL(r.url()).host)))
-  await setup(page, null, '2026-11-03T04:00:00+03:00')
+  await setup(page, 'original', '2026-11-03T04:00:00+03:00')
   await page.goto('/?lang=ar')
   await page.locator('.day-date').waitFor()
   await page.waitForTimeout(1500)
-  expect(asked.filter((p) => p.startsWith('/sky/') || /\/sky\/(SkyTop|SkyViewer|engine\/)/.test(p) || /astronomy-engine/.test(p))).toEqual([])
+  expect(asked.filter((p) => p.startsWith('/sky/') || /\/sky\/(SkyTop|SkyViewer|HomeSky|full\/|engine\/)/.test(p) || /astronomy-engine/.test(p))).toEqual([])
   expect(hosts.filter((h) => h.includes('open-meteo'))).toEqual([])
   expect(await page.evaluate(() => document.documentElement.dataset.look ?? null)).toBeNull()
 })

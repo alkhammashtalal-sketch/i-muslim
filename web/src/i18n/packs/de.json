@@ -2205,7 +2205,21 @@
   "points.q": "Qibla-Richtung",
   "standIn": "Der Himmel ist für Mekka berechnet, bis Sie Ihre Stadt wählen.",
   "tempNow": "Temperatur jetzt {n}",
-  "failed": "Der Himmel konnte gerade nicht gezeigt werden, daher wird das Original gezeigt."
+  "failed": "Der Himmel konnte gerade nicht gezeigt werden, daher wird das Original gezeigt.",
+  "names.sky": "Der Himmel",
+  "names.drawn": "Der gezeichnete Himmel",
+  "prevLook": "Vorheriges Aussehen",
+  "backTo": "Zurück dazu",
+  "before": "Davor: {name}",
+  "changed": "Aussehen geändert zu „{name}“",
+  "undo": "Rückgängig",
+  "wx.thunder": "Gewitter",
+  "wx.fog": "Nebel",
+  "wx.after": "Nach dem Regen",
+  "wx.dust": "Staub",
+  "qiblaLabel": "Die Qibla",
+  "offline": "Sie sind offline; das Angezeigte ist auf Ihrem Gerät gespeichert",
+  "waitNet": "Erscheint von selbst, sobald die Internetverbindung zurück ist."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

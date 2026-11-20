@@ -2138,7 +2138,21 @@
   "points.q": "Jihada qiblada",
   "standIn": "Cirka waxaa loo xisaabiyaa Makka ilaa aad doorato magaaladaada.",
   "tempNow": "Heerkulka hadda {n}",
-  "failed": "Cirka hadda lama muujin karo, sidaas darteed asalka ayaa la muujiyay."
+  "failed": "Cirka hadda lama muujin karo, sidaas darteed asalka ayaa la muujiyay.",
+  "names.sky": "Cirka",
+  "names.drawn": "Cirka la sawiray",
+  "prevLook": "Muuqaalkii hore",
+  "backTo": "Ku noqo",
+  "before": "Kahor: {name}",
+  "changed": "Muuqaalka waxaa loo beddelay “{name}”",
+  "undo": "Ka noqo",
+  "wx.thunder": "Onkod iyo hillaac",
+  "wx.fog": "Ceeryaamo",
+  "wx.after": "Roobka kadib",
+  "wx.dust": "Boor",
+  "qiblaLabel": "Qiblada",
+  "offline": "Internet lagama helo; waxa muuqda waxay ku kaydsan yihiin qalabkaaga",
+  "waitNet": "Wuu soo muuqan doonaa marka internetku soo noqdo."
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",
