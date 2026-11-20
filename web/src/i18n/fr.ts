@@ -200,7 +200,7 @@ const fr: Strings = {
 
   // Aqeedah library and starter path (command 10)
   tabQuran: "Le Noble Coran",
-  tabBooks: "Livres de croyance (aqida)",
+  tabBooks: "Bibliothèque de croyance (aqida)",
   bookMeta: "{c} chapitres · {s} passages",
   booksSourceNote: "Ouvrages du cheikh Muhammad ibn Abd al-Wahhab, tirés d’al-Maktaba ash-Shamila sans modification, avec un lien vers chaque page.",
   booksInArabic: "Ces livres sont affichés en arabe, comme dans leur source.",

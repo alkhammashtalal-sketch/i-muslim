@@ -200,7 +200,7 @@ const ms: Strings = {
 
   // Aqeedah library and starter path (command 10)
   tabQuran: "Al-Quran",
-  tabBooks: "Kitab akidah",
+  tabBooks: "Perpustakaan akidah",
   bookMeta: "{c} bab · {s} petikan",
   booksSourceNote: "Karya Syeikh Muhammad bin Abdul Wahhab, daripada al-Maktabah asy-Syamilah, tanpa perubahan, dengan pautan ke setiap halaman.",
   booksInArabic: "Kitab-kitab ini dipaparkan dalam bahasa Arab, seperti sumbernya.",

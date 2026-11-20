@@ -201,7 +201,7 @@ const ar: Strings = {
 
   // Aqeedah library and starter path (command 10)
   tabQuran: "القرآن الكريم",
-  tabBooks: "كتب العقيدة",
+  tabBooks: "مكتبة العقيدة",
   bookMeta: "أبوابه {c} · مقاطعه {s}",
   booksSourceNote: "للشيخ محمد بن عبد الوهاب، من المكتبة الشاملة، بنصها كما هو مع رابط كل صفحة.",
   booksInArabic: "",

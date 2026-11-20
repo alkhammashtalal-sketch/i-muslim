@@ -40,7 +40,7 @@ const ar: AboutStrings = {
     goals: { name: 'أهدافي', text: "أهداف تختارها بنفسك وتعدّ أيامها، ومعها «الصلوات الخمس»: علامة لكل صلاة، وعدد الأيام التي صلّيتها فيها كاملة. وكل ذلك على جهازك وحده." },
     names: { name: 'هو الله', text: "اسم من أسماء الله كل يوم في الصفحة الرئيسية، تفتح بطاقته صفحته بشاهده من القرآن الكريم أو السنة، ومنها قائمة الأسماء الحسنى كلها." },
     salaf: { name: "من أقوال السلف", text: "في الصفحة الرئيسية بالواجهة العربية وحدها: قول قصير من أقوال السلف كل يوم، بنصه من كتب قديمة في «المكتبة الشاملة»، ومعه قائله والكتاب والجزء والصفحة ورابط الصفحة. ولا يُترجم، فلا يظهر بغير العربية." },
-    books: { name: 'كتب العقيدة', text: 'الأصول الثلاثة، وشروط الصلاة، والقواعد الأربع، وكتاب التوحيد، بنصها من «المكتبة الشاملة» مع رابط كل صفحة.' },
+    books: { name: 'مكتبة العقيدة', text: 'الأصول الثلاثة، وشروط الصلاة، والقواعد الأربع، وكتاب التوحيد، بنصها من «المكتبة الشاملة» مع رابط كل صفحة.' },
     starter: { name: 'مسار البداية', text: 'للجديد على الإسلام: عشر خطوات قصيرة، في كل خطوة سؤال تُعرض إجابته من المصادر المعتمدة.' },
     lessons: { name: "درسا الوضوء والصلاة", text: "في «مسار البداية»: «علّمني الوضوء» و«علّمني الصلاة»، خطوةً بخطوة بمجسّم بلا ملامح، ومع كل خطوة نصها من القرآن الكريم أو السنة بمرجعه ورابطه. بالعربية والإنجليزية." },
     app: {
@@ -75,7 +75,7 @@ const en: AboutStrings = {
     goals: { name: 'My goals', text: "Goals you choose yourself, with a count of their days, and «The five prayers»: a mark for each prayer and a count of the days you prayed all five. All on your device only." },
     names: { name: 'He is Allah', text: "A Name of Allah each day on the home page; its card opens its page with its evidence from the Noble Quran or the Sunnah, and from there the list of all the Beautiful Names." },
     salaf: { name: "Sayings of the Salaf", text: "On the home page, in the Arabic interface only: a short saying of the Salaf each day, in its words from classical books in al-Maktaba al-Shamila, with who said it, the book, volume and page, and a link to the page. It is not translated, so it does not appear in other languages." },
-    books: { name: 'Books of creed', text: 'al-Usul al-Thalatha, Shurut al-Salah, al-Qawaʿid al-Arbaʿ and Kitab al-Tawhid, as they stand in al-Maktaba al-Shamila, with a link to every page.' },
+    books: { name: 'Library of creed', text: 'al-Usul al-Thalatha, Shurut al-Salah, al-Qawaʿid al-Arbaʿ and Kitab al-Tawhid, as they stand in al-Maktaba al-Shamila, with a link to every page.' },
     starter: { name: 'Start here', text: 'For those new to Islam: ten short steps, each with one question answered from the approved sources.' },
     lessons: { name: "The ablution and prayer lessons", text: "In «Start here»: «Teach me ablution» and «Teach me the prayer», step by step with a faceless figure, each step with its text from the Noble Quran or the Sunnah, its reference and link. In Arabic and English." },
     app: {
@@ -107,7 +107,7 @@ const ur: AboutStrings = {
     goals: { name: 'میرے اہداف', text: "اہداف جو آپ خود چنیں اور ان کے دنوں کی گنتی، اور «پانچ نمازیں»: ہر نماز کے لیے نشان، اور ان دنوں کی گنتی جن میں آپ نے پانچوں نمازیں پڑھیں۔ یہ سب صرف آپ کے آلے پر۔" },
     names: { name: 'وہی اللہ ہے', text: "ہوم پیج پر ہر دن اللہ کا ایک نام؛ اس کا کارڈ اس کا صفحہ کھولتا ہے جس میں قرآنِ کریم یا سنت سے اس کی دلیل ہے، اور وہاں سے تمام اسمائے حسنیٰ کی فہرست۔" },
     salaf: { name: "اقوالِ سلف", text: "صرف عربی انٹرفیس میں ہوم پیج پر: ہر دن سلف کا ایک مختصر قول، «المکتبۃ الشاملۃ» کی قدیم کتابوں سے اس کے الفاظ میں، کہنے والے، کتاب، جلد اور صفحے اور صفحے کے لنک کے ساتھ۔ اس کا ترجمہ نہیں کیا جاتا، اس لیے یہ دوسری زبانوں میں نظر نہیں آتا۔" },
-    books: { name: 'عقیدے کی کتابیں', text: 'الاصول الثلاثہ، شروط الصلاۃ، القواعد الاربع اور کتاب التوحید، «المکتبۃ الشاملۃ» کے متن کے مطابق، ہر صفحے کے لنک کے ساتھ۔' },
+    books: { name: 'عقیدے کا کتب خانہ', text: 'الاصول الثلاثہ، شروط الصلاۃ، القواعد الاربع اور کتاب التوحید، «المکتبۃ الشاملۃ» کے متن کے مطابق، ہر صفحے کے لنک کے ساتھ۔' },
     starter: { name: 'آغاز کا راستہ', text: 'اسلام میں نئے آنے والوں کے لیے: دس مختصر قدم، ہر قدم میں ایک سوال جس کا جواب معتبر مصادر سے دکھایا جاتا ہے۔' },
     lessons: { name: "وضو اور نماز کے اسباق", text: "«آغاز کا راستہ» میں: «مجھے وضو سکھائیں» اور «مجھے نماز سکھائیں»، قدم بہ قدم ایک بے خدوخال پیکر کے ساتھ، ہر قدم کے ساتھ قرآنِ کریم یا سنت سے اس کا متن، حوالے اور لنک کے ساتھ۔ عربی اور انگریزی میں۔" },
     app: {
@@ -142,7 +142,7 @@ const id: AboutStrings = {
     goals: { name: 'Targetku', text: "Target yang Anda pilih sendiri beserta hitungan harinya, dan «Salat lima waktu»: tanda untuk setiap salat dan hitungan hari Anda menunaikan kelimanya. Semuanya hanya di perangkat Anda." },
     names: { name: 'Dialah Allah', text: "Satu nama Allah setiap hari di beranda; kartunya membuka halamannya dengan dalilnya dari Al-Qur’an atau Sunnah, dan dari sana daftar seluruh Asmaul Husna." },
     salaf: { name: "Perkataan Salaf", text: "Di beranda, hanya pada antarmuka bahasa Arab: satu perkataan singkat Salaf setiap hari, dengan lafaznya dari kitab-kitab klasik di al-Maktabah asy-Syamilah, beserta yang mengatakannya, kitab, jilid dan halamannya, serta tautan ke halaman itu. Tidak diterjemahkan, sehingga tidak tampil dalam bahasa lain." },
-    books: { name: 'Kitab akidah', text: 'Al-Ushul ats-Tsalatsah, Syuruth ash-Shalah, al-Qawa’id al-Arba’, dan Kitab at-Tauhid, sesuai teks al-Maktabah asy-Syamilah, dengan tautan ke setiap halaman.' },
+    books: { name: 'Pustaka akidah', text: 'Al-Ushul ats-Tsalatsah, Syuruth ash-Shalah, al-Qawa’id al-Arba’, dan Kitab at-Tauhid, sesuai teks al-Maktabah asy-Syamilah, dengan tautan ke setiap halaman.' },
     starter: { name: 'Jalur awal', text: 'Bagi yang baru mengenal Islam: sepuluh langkah singkat, setiap langkah berisi satu pertanyaan yang jawabannya ditampilkan dari sumber yang diakui.' },
     lessons: { name: "Pelajaran wudu dan salat", text: "Di «Jalur awal»: «Ajari saya wudu» dan «Ajari saya salat», langkah demi langkah dengan sosok tanpa wajah, setiap langkah dengan teksnya dari Al-Qur’an atau Sunnah, rujukan dan tautannya. Dalam bahasa Arab dan Inggris." },
     app: {
@@ -177,7 +177,7 @@ const ms: AboutStrings = {
     goals: { name: 'Matlamat saya', text: "Matlamat yang anda pilih sendiri bersama kiraan harinya, dan «Solat lima waktu»: tanda bagi setiap solat dan kiraan hari anda menunaikan kelima-limanya. Semuanya pada peranti anda sahaja." },
     names: { name: 'Dia lah Allah', text: "Satu nama Allah setiap hari di halaman utama; kadnya membuka halamannya dengan dalilnya daripada Al-Quran atau Sunnah, dan dari situ senarai semua Asmaul Husna." },
     salaf: { name: "Kata-kata Salaf", text: "Di halaman utama, hanya pada antara muka bahasa Arab: satu kata-kata ringkas Salaf setiap hari, dengan lafaznya daripada kitab-kitab klasik dalam al-Maktabah asy-Syamilah, bersama orang yang mengatakannya, kitab, jilid dan halamannya, serta pautan ke halaman itu. Ia tidak diterjemahkan, jadi ia tidak dipaparkan dalam bahasa lain." },
-    books: { name: 'Kitab akidah', text: 'Al-Usul ath-Thalathah, Syurut as-Solah, al-Qawa’id al-Arba’ dan Kitab at-Tauhid, mengikut teks al-Maktabah asy-Syamilah, dengan pautan ke setiap halaman.' },
+    books: { name: 'Perpustakaan akidah', text: 'Al-Usul ath-Thalathah, Syurut as-Solah, al-Qawa’id al-Arba’ dan Kitab at-Tauhid, mengikut teks al-Maktabah asy-Syamilah, dengan pautan ke setiap halaman.' },
     starter: { name: 'Laluan permulaan', text: 'Bagi yang baharu mengenali Islam: sepuluh langkah ringkas, setiap langkah dengan satu soalan yang jawapannya dipaparkan daripada sumber yang diiktiraf.' },
     lessons: { name: "Pelajaran wuduk dan solat", text: "Di «Laluan permulaan»: «Ajar saya wuduk» dan «Ajar saya solat», langkah demi langkah dengan susuk tanpa wajah, setiap langkah dengan teksnya daripada Al-Quran atau Sunnah, rujukan dan pautannya. Dalam bahasa Arab dan Inggeris." },
     app: {
@@ -212,7 +212,7 @@ const tr: AboutStrings = {
     goals: { name: 'Hedeflerim', text: "Kendi seçtiğiniz hedefler ve günlerinin sayısı; ayrıca «Beş vakit namaz»: her namaz için bir işaret ve beş vakti tamamladığınız günlerin sayısı. Hepsi yalnızca cihazınızda." },
     names: { name: 'O Allah’tır', text: "Ana sayfada her gün Allah’ın bir ismi; kartı, Kur’ân-ı Kerîm’den veya sünnetten deliliyle ismin sayfasını açar, oradan da bütün Esmâ-i Hüsnâ listesine ulaşılır." },
     salaf: { name: "Selefin sözleri", text: "Yalnızca Arapça arayüzde, ana sayfada: her gün Selefin kısa bir sözü; el-Mektebetü’ş-Şâmile’deki klasik kitaplardan kendi lafzıyla, söyleyeni, kitabı, cildi ve sayfası ve sayfanın bağlantısıyla. Tercüme edilmez, bu yüzden diğer dillerde görünmez." },
-    books: { name: 'Akaid kitapları', text: 'el-Usûlü’s-Selâse, Şurûtu’s-Salât, el-Kavâidü’l-Erba ve Kitâbü’t-Tevhîd; el-Mektebetü’ş-Şâmile’deki metinleriyle ve her sayfanın bağlantısıyla.' },
+    books: { name: 'Akaid kütüphanesi', text: 'el-Usûlü’s-Selâse, Şurûtu’s-Salât, el-Kavâidü’l-Erba ve Kitâbü’t-Tevhîd; el-Mektebetü’ş-Şâmile’deki metinleriyle ve her sayfanın bağlantısıyla.' },
     starter: { name: 'Başlangıç yolu', text: 'İslam’ı yeni tanıyanlar için: on kısa adım; her adımda, cevabı onaylı kaynaklardan gösterilen bir soru.' },
     lessons: { name: "Abdest ve namaz dersleri", text: "«Başlangıç yolu» içinde: «Bana abdesti öğret» ve «Bana namazı öğret»; yüz hatları olmayan bir figürle adım adım, her adım Kur’ân-ı Kerîm’den veya sünnetten metni, kaynağı ve bağlantısıyla. Arapça ve İngilizce." },
     app: {
@@ -251,7 +251,7 @@ const fr: AboutStrings = {
     names: { name: 'هو الله (Huwa Allāh)', text: "Un nom d’Allah chaque jour sur la page d’accueil ; sa carte ouvre sa page avec sa preuve tirée du Noble Coran ou de la Sunna, et de là la liste de tous les plus beaux noms." },
     salaf: { name: "Paroles des Salaf", text: "Sur la page d’accueil, dans l’interface arabe seulement : chaque jour une courte parole des Salaf, dans ses termes tirés de livres classiques d’al-Maktaba ash-Shamila, avec son auteur, le livre, le volume et la page, et un lien vers la page. Elle n’est pas traduite et n’apparaît donc pas dans les autres langues." },
     books: {
-      name: 'Livres de croyance',
+      name: 'Bibliothèque de croyance',
       text: 'Les Trois Fondements, les Conditions de la prière, les Quatre Règles et Kitab at-Tawhid, tels qu’ils figurent dans al-Maktaba ash-Shamila, avec un lien vers chaque page.',
     },
     starter: { name: 'Commencer ici', text: 'Pour qui découvre l’islam : dix courtes étapes, chacune avec une question dont la réponse est tirée des sources reconnues.' },
@@ -292,7 +292,7 @@ const es: AboutStrings = {
     names: { name: 'Él es Al-lah', text: "Un nombre de Al-lah cada día en la página de inicio; su tarjeta abre su página con su prueba del Noble Corán o de la Sunna, y desde allí la lista de todos los más bellos nombres." },
     salaf: { name: "Dichos de los Salaf", text: "En la página de inicio, solo en la interfaz árabe: cada día un breve dicho de los Salaf, con sus palabras tomadas de libros clásicos de al-Maktaba ash-Shamila, con quien lo dijo, el libro, el volumen y la página, y un enlace a la página. No se traduce, por eso no aparece en otros idiomas." },
     books: {
-      name: 'Libros de creencia',
+      name: 'Biblioteca de creencia',
       text: 'Los Tres Fundamentos, las Condiciones de la oración, las Cuatro Reglas y Kitab at-Tawhid, tal como están en al-Maktaba ash-Shamila, con un enlace a cada página.',
     },
     starter: { name: 'Empieza aquí', text: 'Para quien se acerca al islam: diez pasos breves, cada uno con una pregunta cuya respuesta se muestra de las fuentes reconocidas.' },
@@ -332,7 +332,7 @@ const bn: AboutStrings = {
     goals: { name: 'আমার লক্ষ্য', text: "আপনার নিজের বেছে নেওয়া লক্ষ্য ও তার দিনের হিসাব, এবং «পাঁচ ওয়াক্ত নামাজ»: প্রতিটি নামাজের জন্য একটি চিহ্ন, আর যেসব দিনে পাঁচ ওয়াক্তই পড়েছেন তার হিসাব। সবই কেবল আপনার ডিভাইসে।" },
     names: { name: 'তিনিই আল্লাহ তা’আলা', text: "হোম পেজে প্রতিদিন আল্লাহর একটি নাম; তার কার্ড কুরআনুল কারীম বা সুন্নাহ থেকে দলিলসহ নামটির পৃষ্ঠা খোলে, আর সেখান থেকে সব আসমাউল হুসনার তালিকা।" },
     salaf: { name: "সালাফের বাণী", text: "শুধু আরবি ইন্টারফেসে হোম পেজে: প্রতিদিন সালাফের একটি সংক্ষিপ্ত বাণী, আল-মাকতাবা আশ-শামিলার প্রাচীন কিতাব থেকে তার নিজের শব্দে, বক্তা, কিতাব, খণ্ড ও পৃষ্ঠা এবং পৃষ্ঠার লিংকসহ। এটি অনুবাদ করা হয় না, তাই অন্য ভাষায় দেখা যায় না।" },
-    books: { name: 'আকীদার কিতাব', text: 'আল-উসূল আস-সালাসা, শুরুতুস সালাত, আল-কাওয়ায়েদ আল-আরবা ও কিতাবুত তাওহীদ, আল-মাকতাবা আশ-শামিলার পাঠ অনুযায়ী, প্রতিটি পৃষ্ঠার লিংকসহ।' },
+    books: { name: 'আকীদার গ্রন্থাগার', text: 'আল-উসূল আস-সালাসা, শুরুতুস সালাত, আল-কাওয়ায়েদ আল-আরবা ও কিতাবুত তাওহীদ, আল-মাকতাবা আশ-শামিলার পাঠ অনুযায়ী, প্রতিটি পৃষ্ঠার লিংকসহ।' },
     starter: { name: 'এখান থেকে শুরু', text: 'ইসলামে নতুনদের জন্য: দশটি ছোট ধাপ, প্রতিটি ধাপে একটি প্রশ্ন, যার উত্তর স্বীকৃত উৎস থেকে দেখানো হয়।' },
     lessons: { name: "অজু ও নামাজের পাঠ", text: "«এখান থেকে শুরু»-তে: «আমাকে অজু শেখান» ও «আমাকে নামাজ শেখান», মুখাবয়বহীন একটি অবয়বের সাথে ধাপে ধাপে, প্রতিটি ধাপে কুরআনুল কারীম বা সুন্নাহ থেকে তার পাঠ্য, সূত্র ও লিংকসহ। আরবি ও ইংরেজিতে।" },
     app: {
@@ -370,7 +370,7 @@ const hi: AboutStrings = {
     goals: { name: 'मेरे लक्ष्य', text: "लक्ष्य जो आप ख़ुद चुनें और उनके दिनों की गिनती, और «पाँच वक़्त की नमाज़»: हर नमाज़ के लिए एक निशान, और उन दिनों की गिनती जिनमें आपने पाँचों नमाज़ें पढ़ीं। सब केवल आपके डिवाइस पर।" },
     names: { name: 'वह अल्लाह ही है', text: "होम पेज पर हर दिन अल्लाह का एक नाम; उसका कार्ड क़ुरआन करीम या सुन्नत से उसके प्रमाण के साथ उसका पृष्ठ खोलता है, और वहाँ से सभी अस्मा-उल-हुस्ना की सूची।" },
     salaf: { name: "सलफ़ के कथन", text: "केवल अरबी इंटरफ़ेस में होम पेज पर: हर दिन सलफ़ का एक छोटा कथन, अल-मकतबा अश-शामिला की प्राचीन किताबों से उसके अपने शब्दों में, कहने वाले, किताब, खंड और पृष्ठ, और पृष्ठ के लिंक के साथ। इसका अनुवाद नहीं किया जाता, इसलिए यह दूसरी भाषाओं में नहीं दिखता।" },
-    books: { name: 'अक़ीदा की किताबें', text: 'अल-उसूल अस-सलासा, शुरूतुस सलात, अल-क़वाइद अल-अरबा और किताबुत तौहीद, अल-मकतबा अश-शामिला के पाठ के अनुसार, हर पृष्ठ के लिंक के साथ।' },
+    books: { name: 'अक़ीदा का पुस्तकालय', text: 'अल-उसूल अस-सलासा, शुरूतुस सलात, अल-क़वाइद अल-अरबा और किताबुत तौहीद, अल-मकतबा अश-शामिला के पाठ के अनुसार, हर पृष्ठ के लिंक के साथ।' },
     starter: { name: 'यहाँ से शुरू करें', text: 'इस्लाम में नए लोगों के लिए: दस छोटे क़दम, हर क़दम में एक प्रश्न जिसका उत्तर मान्य स्रोतों से दिखाया जाता है।' },
     lessons: { name: "वुज़ू और नमाज़ के पाठ", text: "«यहाँ से शुरू करें» में: «मुझे वुज़ू सिखाइए» और «मुझे नमाज़ सिखाइए», बिना चेहरे की एक आकृति के साथ कदम-दर-कदम, हर कदम के साथ क़ुरआन करीम या सुन्नत से उसका पाठ, संदर्भ और लिंक के साथ। अरबी और अंग्रेज़ी में।" },
     app: {

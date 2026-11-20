@@ -1,7 +1,7 @@
 import { useI18n } from '../i18n'
 import { ReaderLink } from '../quran/QuranIndex'
 
-/** «القرآن الكريم | كتب العقيدة» at the top of the library's two index pages. */
+/** «القرآن الكريم | مكتبة العقيدة» (add-on 0072-add220 §2) at the top of the library's two index pages. */
 export function LibraryTabs({ current }: { current: 'quran' | 'books' }) {
   const { t } = useI18n()
   return (
