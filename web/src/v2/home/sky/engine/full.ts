@@ -28,29 +28,38 @@ export const DAY_MOON_LOOK: Look = { ...NIGHT_LOOK, star: { ...NIGHT_LOOK.star, 
 
 /** Where the view faces (degrees of azimuth): toward the equator (south in the north), or toward the Sun at Fajr and
  *  Maghrib so it stands in the view, or toward the Moon when it is up but off to the side, so it can be tapped. */
-export function facing(b: Bodies, lat: number, time: FullTime, half: number): number {
+export function facing(b: Bodies, lat: number, time: FullTime, half: number, qibla = NaN): number {
   const base = lat >= 0 ? 180 : 0
-  const off = (a: number) => ((((a - base) % 360) + 540) % 360) - 180
-  if (time === 'maghrib' || time === 'fajr') {
-    const d = off(b.sun.az)
-    if (Math.abs(d) > half * 0.6) return (base + d - Math.sign(d) * half * 0.6 + 360) % 360
-    return base
+  const off = (a: number, from = base) => ((((a - from) % 360) + 540) % 360) - 180
+  const toward = (from: number, a: number, keep: number) => {
+    const d = off(a, from)
+    return Math.abs(d) > half * keep ? (from + d - Math.sign(d) * half * keep + 360) % 360 : from
   }
-  if (b.moon.alt > 2) {
-    const d = off(b.moon.az)
-    if (Math.abs(d) > half * 0.7) return (base + d - Math.sign(d) * half * 0.7 + 360) % 360
+  if (time === 'maghrib' || time === 'fajr') return toward(base, b.sun.az, 0.6)
+  let c = b.moon.alt > 2 ? toward(base, b.moon.az, 0.7) : base
+  // the Moon kept off the date block's middle third, where the text stands (and its tap would sit under the words)
+  if (b.moon.alt > 2 && b.moon.alt < 70) {
+    const d = off(b.moon.az, c)
+    if (Math.abs(d) < half * 0.4) c = (c + d - (d < 0 ? -1 : 1) * half * 0.45 + 360) % 360
   }
-  return base
+  // at night, the qibla on the horizon too when the view can hold it with the Moon (add223 NightHome)
+  if (time === 'night' && Number.isFinite(qibla)) {
+    const q = toward(c, qibla, 0.8)
+    // …but never with the Moon moved behind the date block (its middle third) or out of the view
+    const m = Math.abs(off(b.moon.az, q))
+    if (b.moon.alt <= 2 || (m <= half * 0.85 && m >= half * 0.4)) c = q
+  }
+  return c
 }
 
 /** The view for this moment: W wide, the horizon at `hz` (y), the zenith just over the top; `east` +1 puts the east on
  *  the right (Arabic and the other right-to-left languages), −1 on the left (add223 «English», as SkyLight). */
-export function fullView(o: { W: number; H: number; hz: number; at: Date; place: LatLng; time: FullTime; east: 1 | -1; k?: number; ox?: number; oy?: number }): { view: View; b: Bodies } {
+export function fullView(o: { W: number; H: number; hz: number; at: Date; place: LatLng; time: FullTime; east: 1 | -1; k?: number; ox?: number; oy?: number; qibla?: number }): { view: View; b: Bodies } {
   const b = bodies(o.at, o.place)
   // pixels per radian: the zenith (2·s·tan 45° above the horizon) just above the top, never narrower than 150° of sky
   const scale = Math.max(o.W / 2.6, o.hz / 2 + 8)
   const half = (o.W / 2 / scale) * (180 / Math.PI)
-  const az0 = facing(b, o.place.lat, o.time, half)
+  const az0 = facing(b, o.place.lat, o.time, half, o.qibla)
   const view: View = {
     kind: 'horizon',
     cx: o.W / 2,
@@ -237,9 +246,9 @@ export function drawFullClouds(g: CanvasRenderingContext2D, kl: Bitmap, rg: Bitm
     return
   }
   if (which === 'behind') {
-    veil(g, kl, W, H, dpr, -220, -120, 900, (heavy ? 0.9 : 0.6) * a, { blur: 1.2, cx, cy: H * 0.08, rx: W * 0.9, ry: 170, cutTop: cut, tint: t })
-    veil(g, kl, W, H, dpr, -260, H * 0.25, 560, 0.55 * a, { blur: 1.6, cx: 0, cy: H * 0.45, rx: 180, ry: 140, cutTop: cut, tint: t })
-    veil(g, kl, W, H, dpr, W - 300, H * 0.2, 560, 0.55 * a, { flip: true, blur: 1.6, cx: W, cy: H * 0.4, rx: 180, ry: 140, cutTop: cut, tint: t })
+    veil(g, kl, W, H, dpr, -220, -120, 900, (heavy ? 0.9 : 0.4) * a, { blur: 1.2, cx, cy: H * 0.08, rx: W * 0.9, ry: 170, cutTop: cut, tint: t })
+    veil(g, kl, W, H, dpr, -260, H * 0.25, 560, (heavy ? 0.55 : 0.4) * a, { blur: 1.6, cx: 0, cy: H * 0.45, rx: 180, ry: 140, cutTop: cut, tint: t })
+    veil(g, kl, W, H, dpr, W - 300, H * 0.2, 560, (heavy ? 0.55 : 0.4) * a, { flip: true, blur: 1.6, cx: W, cy: H * 0.4, rx: 180, ry: 140, cutTop: cut, tint: t })
     if (heavy) veil(g, rg, W, H, dpr, -360, H * 0.3, 1000, 0.8 * a, { blur: 0.8, cx, cy: H * 0.5, rx: W * 0.9, ry: 170, cutTop: cut, tint: t })
   } else {
     veil(g, rg, W, H, dpr, -380, H * 0.58, 820, 0.8 * a, { blur: 0.6, cx: W * 0.3, cy: H * 0.72, rx: 300, ry: 80, cutTop: cut, tint: t })

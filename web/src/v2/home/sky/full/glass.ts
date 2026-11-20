@@ -5,7 +5,7 @@
 //   screen or the app is in the background (`run(false)`); the simulation's step stays the library's own 0.03 s.
 // - A tap or a swipe wipes the glass: the drops under the finger go.
 // - The app's CSP has no blob: for images, and the library reads its drop texture through a blob: URL. While it loads,
-//   that one URL is turned into a data: URL on its way to the image (and nothing else is touched); after it, as before.
+//   that one URL is given as a data: URL of the same bytes (nothing else is touched); after it, as before.
 // - No WebGL2 (an old Android web view), or any failure: null, and the still frame stays.
 type Fx = {
   options: Record<string, unknown>
@@ -25,38 +25,34 @@ export function hasWebGL2(): boolean {
   }
 }
 
-/** Runs `load` with blob: image URLs read as data: URLs (the CSP's img-src is 'self' data:). */
+/** Runs `load` with blob: image URLs given as data: URLs (the CSP's img-src is 'self' data:). The library makes its
+ *  drop texture's Blob from bytes it carries and hands its URL to an image at once, so the URL must be ready at once:
+ *  the Blobs made meanwhile keep their bytes, and their URL is those bytes as a data: URL, written synchronously. */
 async function withDataUrls<T>(load: () => Promise<T>): Promise<T> {
+  const RealBlob = globalThis.Blob
   const realCreate = URL.createObjectURL
-  const desc = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src')!
-  const blobs = new Map<string, Blob>()
-  let n = 0
-  URL.createObjectURL = (o: Blob | MediaSource) => {
-    if (!(o instanceof Blob)) return realCreate.call(URL, o)
-    const key = `about:blank#glass-${n++}`
-    blobs.set(key, o)
-    return key
+  const parts = new WeakMap<Blob, { bytes: Uint8Array; type: string }>()
+  class KeptBlob extends RealBlob {
+    constructor(p?: BlobPart[], o?: BlobPropertyBag) {
+      super(p, o)
+      const one = p && p.length === 1 ? p[0] : null
+      const bytes = one instanceof Uint8Array ? one : one instanceof ArrayBuffer ? new Uint8Array(one) : null
+      if (bytes) parts.set(this, { bytes, type: o?.type || 'image/png' })
+    }
   }
-  Object.defineProperty(HTMLImageElement.prototype, 'src', {
-    configurable: true,
-    enumerable: desc.enumerable,
-    get(this: HTMLImageElement) {
-      return desc.get!.call(this)
-    },
-    set(this: HTMLImageElement, v: string) {
-      const b = blobs.get(v)
-      if (!b) return desc.set!.call(this, v)
-      const fr = new FileReader()
-      fr.onload = () => desc.set!.call(this, String(fr.result))
-      fr.onerror = () => desc.set!.call(this, v)
-      fr.readAsDataURL(b)
-    },
-  })
+  globalThis.Blob = KeptBlob as typeof Blob
+  URL.createObjectURL = (o: Blob | MediaSource) => {
+    const k = o instanceof RealBlob ? parts.get(o) : undefined
+    if (!k) return realCreate.call(URL, o)
+    let bin = ''
+    for (let i = 0; i < k.bytes.length; i += 0x8000) bin += String.fromCharCode(...k.bytes.subarray(i, i + 0x8000))
+    return `data:${k.type};base64,${btoa(bin)}`
+  }
   try {
     return await load()
   } finally {
+    globalThis.Blob = RealBlob
     URL.createObjectURL = realCreate
-    Object.defineProperty(HTMLImageElement.prototype, 'src', desc)
   }
 }
 
@@ -74,17 +70,21 @@ export async function startGlass(canvas: HTMLCanvasElement, background: HTMLCanv
       canvas,
       background,
       // fewer and smaller than the demo: a few dozen drops on a phone's glass, a soft mist, the sky behind still read
-      spawnInterval: [0.25, 0.4],
-      spawnSize: [26 * s, 52 * s],
-      spawnLimit: 260,
-      dropletsPerSeconds: 260,
-      dropletSize: [6 * s, 14 * s],
-      backgroundBlurSteps: 2,
+      spawnInterval: [0.12, 0.24],
+      spawnSize: [30 * s, 60 * s],
+      spawnLimit: 320,
+      dropletsPerSeconds: 300,
+      dropletSize: [8 * s, 16 * s],
+      backgroundBlurSteps: 3,
       mist: true,
-      mistBlurStep: 3,
-      mistTime: 18,
-      mistColor: [0.05, 0.06, 0.08, 0.6],
-      evaporate: 12,
+      mistBlurStep: 4,
+      mistTime: 14,
+      mistColor: [0.16, 0.18, 0.22, 0.35],
+      raindropSpecularLight: [0.55, 0.58, 0.62],
+      raindropSpecularShininess: 128,
+      raindropDiffuseLight: [0.32, 0.32, 0.34],
+      raindropLightBump: 1.2,
+      evaporate: 10,
     })
     await withDataUrls(() => fx.renderer.loadAssets())
     let on = false, raf = 0, last = 0, total = 0

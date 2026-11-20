@@ -38,7 +38,12 @@ export function showLookToast(o: { text: string; undo: string; onUndo: () => voi
     o.onUndo()
   })
   el.append(msg, btn)
-  document.body.append(el)
+  // over the open settings sheet (a modal dialog makes the rest of the page inert), and on the page once it closes
+  const dlg = [...document.querySelectorAll<HTMLDialogElement>('dialog[open]')].pop()
+  if (dlg) {
+    dlg.append(el)
+    dlg.addEventListener('close', () => el.isConnected && document.body.append(el), { once: true })
+  } else document.body.append(el)
   // the text is set after the region is in the page, so it is announced as a change
   requestAnimationFrame(() => (msg.textContent = o.text))
   current = { el, timer: setTimeout(hideLookToast, o.ms ?? TOAST_MS) }

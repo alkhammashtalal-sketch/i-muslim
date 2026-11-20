@@ -43,6 +43,8 @@ import AFTER_RAIN from '../../../../../../data/sky-after-rain.json'
 import { startGlass, type Glass } from './glass'
 import { reducedMotion, useOnline, useStill } from './states'
 import { fullTimeOf, maghribPill, moves, nextFlashIn, photoOf } from './model'
+// the cards a tap opens and the rain's line are the instruments' own (sky-top.css), then the full sky's
+import '../sky-top.css'
 import './sky-full.css'
 
 export const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
@@ -63,7 +65,11 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
   const daySky = useDaySky()
   const line = useDayLine()
   const [savedPlace, setPlace] = usePlace()
-  const place = line.place ?? savedPlace
+  const placeNow = line.place ?? savedPlace
+  // the same object while the place is the same (the clock's pulse reads it anew every 30 s), so the gestures and their
+  // pending tap are not set up again
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const place = useMemo(() => placeNow, [placeNow?.lat, placeNow?.lng, placeNow?.timeZone, placeNow?.name])
   const where = place ?? STAND_IN
   const placeName = usePlaceName(place)
   const offset = useHijriOffset()
@@ -106,7 +112,7 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
 
   // ---- where things are: the section's top in the column (the header's height), its height, the column's width
   const section = useRef<HTMLElement>(null)
-  const [geo, setGeo] = useState({ top: 72, h: 360, W: 390 })
+  const [geo, setGeo] = useState({ top: 72, h: 360, W: 390, date: 340 })
   useLayoutEffect(() => {
     const el = section.current
     const col = el?.closest('.column') as HTMLElement | null
@@ -114,8 +120,9 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
     if (!el || !col) return
     const measure = () => {
       const top = Math.round(el.getBoundingClientRect().top - col.getBoundingClientRect().top + (sc?.scrollTop ?? 0))
-      const next = { top, h: Math.round(el.offsetHeight), W: Math.round(col.clientWidth) }
-      setGeo((g) => (g.top === next.top && g.h === next.h && g.W === next.W ? g : next))
+      const date = Math.round(el.querySelector<HTMLElement>('.sf-date')?.offsetHeight ?? el.offsetHeight)
+      const next = { top, h: Math.round(el.offsetHeight), W: Math.round(col.clientWidth), date }
+      setGeo((g) => (g.top === next.top && g.h === next.h && g.W === next.W && g.date === next.date ? g : next))
     }
     measure()
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null
@@ -250,7 +257,7 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
     }
     const t0 = performance.now()
     const g = prep(base.current)!
-    const { view, b } = fullView({ W, H, hz, at: now, place: where, time, east, k: zoom.k, ox: zoom.ox, oy: zoom.oy })
+    const { view, b } = fullView({ W, H, hz, at: now, place: where, time, east, k: zoom.k, ox: zoom.ox, oy: zoom.oy, qibla: place ? qiblaBearing(place) : NaN })
     let starHits: Hit[] = []
     let moon: { x: number; y: number; r: number } | null = null
     const P = pics!.p
@@ -290,6 +297,8 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
     if (groundKind) drawGround(g, W, H, hz, groundKind, night ? '#0a0d18' : '#1e1726', night ? [96, 84, 104] : [120, 80, 90])
     if (night && wx === 'fog') drawTone(g, W, H, 'fog', true)
     hits.current = { hits: starHits, moon }
+    // where the brightest stars are, on the pad (for automation and the page tests; no text is shown)
+    if (pad.current) pad.current.dataset.stars = starHits.slice(0, 16).map((h) => `${h.x.toFixed(1)},${(h.y - geo.top).toFixed(1)}`).join(' ')
     // the clouds: far behind and near in front, each drawn once and drifted by CSS
     const kl = P[night ? 'cloud-kl-night' : 'cloud-kl-day'], rg = P[night ? 'cloud-rg-night' : 'cloud-rg-day']
     const M = 40
@@ -473,7 +482,7 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
               {wx === 'thunder' && <canvas ref={flashEl} className={`sf-flash${flash ? ' is-on' : ''}`} style={{ width: W, height: H }} />}
             </div>
           )}
-          <div className={`sf-veil${wet ? ' is-rain' : ''}${dark ? ' is-light' : ''}`} style={{ top: wet ? geo.top - 84 : geo.top - 14 }} />
+          <div className={`sf-veil${wet ? ' is-rain' : ''}${dark ? ' is-light' : ''}`} style={{ top: geo.top + Math.round(geo.date / 2) - (wet ? 250 : 270) - 14 }} />
           {!night && <div className="sf-fade" />}
           {night && <div className="sf-dusk" />}
         </div>,
@@ -549,23 +558,23 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
             </span>
           </div>
         )}
+        {wx === 'rain' || wx === 'thunder' ? (
+          <a className="sky-rain-line sf-line" href={`/hadith/${RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${RAIN.id}`))} data-testid="sky-rain-line" lang="ar" dir="rtl">
+            <span className="sky-rain-text">{RAIN.hadeeth}</span>
+            <span className="sky-rain-ref">
+              {RAIN.grade} · {RAIN.attribution}
+            </span>
+          </a>
+        ) : wx === 'after' ? (
+          <a className="sky-rain-line sf-line" href={`/hadith/${AFTER_RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${AFTER_RAIN.id}`))} data-testid="sky-after-rain-line" lang="ar" dir="rtl">
+            <span className="sky-rain-text">«{AFTER_RAIN.words}»</span>
+            <span className="sky-rain-ref">
+              {AFTER_RAIN.grade} · {AFTER_RAIN.attribution}
+            </span>
+          </a>
+        ) : null}
         {card && <SkyCard card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
       </section>
-      {wx === 'rain' || wx === 'thunder' ? (
-        <a className="sky-rain-line sf-line" href={`/hadith/${RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${RAIN.id}`))} data-testid="sky-rain-line" lang="ar" dir="rtl">
-          <span className="sky-rain-text">{RAIN.hadeeth}</span>
-          <span className="sky-rain-ref">
-            {RAIN.grade} · {RAIN.attribution}
-          </span>
-        </a>
-      ) : wx === 'after' ? (
-        <a className="sky-rain-line sf-line" href={`/hadith/${AFTER_RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${AFTER_RAIN.id}`))} data-testid="sky-after-rain-line" lang="ar" dir="rtl">
-          <span className="sky-rain-text">«{AFTER_RAIN.words}»</span>
-          <span className="sky-rain-ref">
-            {AFTER_RAIN.grade} · {AFTER_RAIN.attribution}
-          </span>
-        </a>
-      ) : null}
       {sheet && (
         <PlaceSheet
           open={sheet}
