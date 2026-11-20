@@ -41,7 +41,7 @@
 // taken here.
 import cfg from '../config/anylang.json'
 import type { Env } from '../index'
-import { isWorldLang, LISTED_WORLD, supportOf, worldLang } from '../../../shared/world-langs'
+import { isPaidWorldLang, PAID_WORLD, supportOf, worldLang } from '../../../shared/world-langs'
 import { worldEnglish } from '../../../shared/world-names'
 import { carriesAyah, fillSlots, withSlots } from './content'
 import { glossaryFor, translateReviewed, type Call } from './method2'
@@ -322,8 +322,8 @@ export async function markPassed(env: Env, lang: string, phase: 'ui' | 'content'
     const rows = (await env.DB.prepare("SELECT lang, phase FROM anylang_warm_done WHERE phase IN ('ui', 'content')").all<{ lang: string; phase: string }>()).results ?? []
     const have = new Set(rows.map((r) => `${r.phase}:${r.lang}`))
     // every listed language's interface passed: the row «*»/«ui» that lets phase 2 start (decision 220 (و))
-    if (LISTED_WORLD.every((l) => have.has(`ui:${l.code}`))) await put('*', 'ui')
-    if (LISTED_WORLD.every((l) => have.has(`ui:${l.code}`) && have.has(`content:${l.code}`))) await put('*', 'short')
+    if (PAID_WORLD.every((l) => have.has(`ui:${l.code}`))) await put('*', 'ui')
+    if (PAID_WORLD.every((l) => have.has(`ui:${l.code}`) && have.has(`content:${l.code}`))) await put('*', 'short')
   } catch {
     // the table is not there yet: nothing marked
   }
@@ -382,7 +382,7 @@ export async function warmReport(env: Env) {
   const shortIds = new Set(SHORT_ITEMS.map((it) => `${it.kind}:${it.id}`))
   const shortOf = { salaf: 0, names: 0, lessons: 0, adhkar: 0 }
   for (const it of SHORT_ITEMS) shortOf[SHORT_KIND[it.kind]]++
-  const byLang = LISTED_WORLD.map((l) => {
+  const byLang = PAID_WORLD.map((l) => {
     const mine = parts.filter((p) => p.lang === l.code)
     // a part kept with some strings left out (the review failed them): those strings are uncovered too
     const uiOk = mine.reduce((a, p) => a + ((JSON.parse(p.stats) as { ok?: number }).ok ?? 0), 0)
@@ -419,7 +419,7 @@ export async function warmReport(env: Env) {
       byLang,
     },
     packs: packs.map((p) => ({ ...p, counts: JSON.parse(p.counts) as unknown })),
-    langs: LISTED_WORLD.length,
+    langs: PAID_WORLD.length,
     ceilings: { lifetimeUsd: cfg.lifetimeUsd, lifetimeMarginUsd: cfg.lifetimeMarginUsd, ...cfg.warm },
     dailyBudgetUsd: cfg.dailyBudgetUsd,
     refusal: await warmRefusal(env),
@@ -439,7 +439,7 @@ export async function handleWarm(request: Request, env: Env): Promise<Response> 
   const lang = body?.lang
   const phase = body?.phase
   const at = body?.at ?? 0
-  if (!isWorldLang(lang) || (phase !== 'ui' && phase !== 'content' && phase !== 'seal') || !Number.isInteger(at) || (at as number) < 0) return json({ ok: false, error: 'bad_input' }, 400)
+  if (!isPaidWorldLang(lang) || (phase !== 'ui' && phase !== 'content' && phase !== 'seal') || !Number.isInteger(at) || (at as number) < 0) return json({ ok: false, error: 'bad_input' }, 400)
   const spent = { usd: 0, calls: 0, tokens_in: 0, tokens_out: 0 }
   try {
     const unit = await warmUnit(wenv, lang, phase, at as number, warmCaller(wenv, spent))

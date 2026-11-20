@@ -32,6 +32,10 @@ export type WorldLang = {
   readonly islamhouse: boolean
   /** The default support language: the language itself when the app serves its meanings, else the nearest that does. */
   readonly support: string
+  /** Add-on 0072-add216 §1 (decision 230 (أ) of 1.3): one of the 16 whose machine interface failed the quality test,
+   *  listed with the English interface and its human content alone: no pack, no warm-up, no on-demand route, no model
+   *  call of the layer (isPaidWorldLang). */
+  readonly englishUi: boolean
 }
 /** A row of the full list (shared/world-langs.json): the candidates too, with their names, the sources and the test. */
 export type WorldLangFull = Omit<WorldLang, 'islamhouse'> & {
@@ -49,8 +53,8 @@ export type WorldLangFull = Omit<WorldLang, 'islamhouse'> & {
 /** A language's English and Arabic names (world-names.json). */
 export type WorldNames = Record<string, readonly [english: string, ar: string]>
 
-type Slim = { code: string; native: string; tier: WorldTier; script: string; support: string; tag?: string; numbering?: string; dir?: 'rtl' | 'ltr'; ih?: number }
-const fill = (l: Slim): WorldLang => ({ code: l.code, native: l.native, tier: l.tier, script: l.script, support: l.support, tag: l.tag ?? l.code, numbering: l.numbering ?? 'latn', dir: l.dir ?? 'ltr', islamhouse: !!l.ih })
+type Slim = { code: string; native: string; tier: WorldTier; script: string; support: string; tag?: string; numbering?: string; dir?: 'rtl' | 'ltr'; ih?: number; eui?: number }
+const fill = (l: Slim): WorldLang => ({ code: l.code, native: l.native, tier: l.tier, script: l.script, support: l.support, tag: l.tag ?? l.code, numbering: l.numbering ?? 'latn', dir: l.dir ?? 'ltr', islamhouse: !!l.ih, englishUi: !!l.eui })
 
 /** The languages a reader can choose: the 32, then the listed ones (only those are in the app's file). */
 export const WORLD_LANGS: readonly WorldLang[] = (data.langs as Slim[]).map(fill)
@@ -64,6 +68,14 @@ export const isWorldLang = (code: unknown): code is string => {
 }
 /** Every listed language beyond the 32, in the list's order (sources first, then the others). */
 export const LISTED_WORLD = WORLD_LANGS.filter((l) => l.tier !== 'reviewed')
+/** One of the 16 of add-on 0072-add216 §1: listed, the English interface, no paid call of the layer. */
+export const isEnglishUi = (code: unknown): boolean => typeof code === 'string' && !!BY_CODE.get(code)?.englishUi
+/** A world language the layer's paid work is for (its machine interface, the warm-up, the on-demand routes, «اشرح لي
+ *  بلغتي» in it): listed, not of the 32, and not English-interface (add-on 0072-add216 §1: those never reach a model of
+ *  the layer, and are no part of the $35). */
+export const isPaidWorldLang = (code: unknown): code is string => isWorldLang(code) && !isEnglishUi(code)
+/** The listed languages beyond the 32 the layer's paid work is for (the warm-up's and the $35's languages). */
+export const PAID_WORLD = LISTED_WORLD.filter((l) => !l.englishUi)
 /** The tier a reader is shown for any code: the 32 are «مراجَعة», an unknown code «أي لغة». */
 export const tierOf = (code: string): WorldTier => BY_CODE.get(code)?.tier ?? 'C'
 /** The support language («لغة مساندة») a reader of `code` starts with. */

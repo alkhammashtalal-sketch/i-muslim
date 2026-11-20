@@ -7,7 +7,7 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import type { Env } from '../src/index'
 import { explainCheck, explainMessages, handleExplain, languageCheck, needsReview, reviewExplanation, type ExplainSource } from '../src/explain'
-import { LISTED_WORLD } from '../../shared/world-langs'
+import { LISTED_WORLD, PAID_WORLD } from '../../shared/world-langs'
 import { ALL_LANGS, EXPLAIN_LANGS, explainOffered, langEntry, METHOD2_DRAFT_LANGS } from '../../shared/langs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -89,8 +89,12 @@ describe('which languages are offered', () => {
       const res = await handleExplain(new Request(url, { method: 'POST', body: JSON.stringify({ id: 'quran:2:255', lang }) }), env, url)
       return res!.status
     }
-    for (const l of [...REVIEWED, 'ar', ...METHOD2_DRAFT_LANGS, ...LISTED_WORLD.slice(0, 3).map((w) => w.code)]) expect(await post(l), l).toBe(404)
+    for (const l of [...REVIEWED, 'ar', ...METHOD2_DRAFT_LANGS, ...PAID_WORLD.slice(0, 3).map((w) => w.code)]) expect(await post(l), l).toBe(404)
     for (const l of ['xx', 'uzb', 'en-GB']) expect(await post(l), l).toBe(400)
+    // the 16 with the English interface (add-on 0072-add216 §1): no explanation written in them
+    const english = LISTED_WORLD.filter((w) => w.englishUi).map((w) => w.code)
+    expect(english).toHaveLength(16)
+    for (const l of english) expect(await post(l), l).toBe(400)
   })
   it('the review of another model (CLAUDE.md §1 method 2) for a draft or a world language: its language named, no ayah carried', async () => {
     const envOf = (lang: string, back: string) =>

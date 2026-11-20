@@ -33,7 +33,7 @@ import { LangPicker } from './v2/lang/LangPicker'
 import { activateWorld, applyRoot, worldDigitsOn } from './anylang/overlay'
 import { dropOthers, progressOf } from './anylang/ui-pack'
 import { fetchWorld } from './anylang/pack-client'
-import { isWorldLang, LISTED_WORLD, supportOf, worldLang } from '../../shared/world-langs'
+import { isPaidWorldLang, isWorldLang, LISTED_WORLD, supportOf, worldLang } from '../../shared/world-langs'
 import { IcGlobeSmall } from './v2/lang/icons'
 import { isServed, shortNativeName, uiLangFor } from './v2/lang/served'
 import { rememberChoice } from './v2/lang/store'
@@ -173,7 +173,8 @@ export default function App() {
   // one download, no model call), then only the interface parts it lacks, part by part; after the first screen (never
   // waited for), each drawn as it comes.
   useEffect(() => {
-    if (!world) return
+    // none for the 16 with the English interface (add-on 0072-add216 §1): no pack, no part, no request
+    if (!isPaidWorldLang(world)) return
     let live = true
     dropOthers(world, LISTED_WORLD.map((l) => l.code))
     void fetchWorld(world, () => !live, { onDraw: () => live && setPackGen(packGeneration()) })

@@ -6,7 +6,7 @@
 //   - the content (the meanings, the hadiths) is in the support language the reader keeps in the settings.
 // Choosing one of the 32 again lifts all of it. Nothing here waits for the network: what is stored is drawn at once.
 import type { Lang } from '../../../shared/api'
-import { isWorldLang, supportOf, worldLang, type WorldLang } from '../../../shared/world-langs'
+import { isEnglishUi, isWorldLang, supportOf, worldLang, type WorldLang } from '../../../shared/world-langs'
 import { setWorldDigits } from '../i18n/digits'
 import { overlayLang, packTable, setOverlay } from '../i18n/pack-core'
 import { layoutOf, rootAttrs, type Layout } from './layout'
@@ -16,10 +16,11 @@ import { registerStored } from './ui-pack'
 /** The world language chosen, if any (a code no longer listed is dropped). */
 export const worldOf = (code: unknown): WorldLang | null => (isWorldLang(code) ? worldLang(code)! : null)
 
-/** Makes a world language the interface (null: the 32's own again). Returns its layout. */
+/** Makes a world language the interface (null: the 32's own again). Returns its layout. One of the 16 with the English
+ *  interface (add-on 0072-add216 §1) is English's own: no strings, digits or layout of its own. */
 export function activateWorld(code: string | null): Layout | null {
   const w = worldOf(code)
-  if (!w) {
+  if (!w || isEnglishUi(w.code)) {
     setOverlay(null)
     setWorldDigits(null)
     return null
