@@ -2153,6 +2153,55 @@
    "back": "Qatadah",
    "how": "transliteration",
    "note": "Qatādah ibn Diʿāmah al-Sadūsī, the tābiʿī who is quoted with Mujāhid (card 55); not name.qatadah (Qatādah ibn Milḥān, a Companion). Same rendering."
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "aḍ-Ḍaḥḥāk",
+   "render": "Ed-Dahhak",
+   "back": "ad-Dahhak",
+   "how": "transliteration"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zejd",
+   "back": "Ibn Zayd",
+   "how": "transliteration"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "Ata",
+   "back": "Ata",
+   "how": "transliteration"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "Atijje",
+   "back": "Atiyya",
+   "how": "transliteration"
+  },
+  "name.mutarr": {
+   "ar": "مطر الوراق",
+   "translit": "Muṭarr al-Warrāq",
+   "render": "Mutarr al-Warraq",
+   "back": "Mutarr al-Warraq",
+   "how": "transliteration"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Seid b. Džubejr",
+   "back": "Said ibn Jubayr",
+   "how": "transliteration"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "es-Suddi",
+   "back": "as-Suddi",
+   "how": "transliteration"
   }
  },
  "templates": {
