@@ -1905,70 +1905,70 @@
    "translit": "ʿIkrimah",
    "render": "இக்ரிமா",
    "back": "Ikrimah",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; reviewed (Opus, ta, 2026-11-20)"
   },
   "name.mujahid": {
    "ar": "مجاهد",
    "translit": "Mujāhid",
    "render": "முஜாஹித்",
    "back": "Mujahid",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; reviewed (Opus, ta, 2026-11-20)"
   },
   "name.dahhak": {
    "ar": "الضحاك",
    "translit": "aḍ-Ḍaḥḥāk",
    "render": "அள்-ளஹ்ஹாக்",
    "back": "ad-Dahhak",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; reviewed (Opus, ta, 2026-11-20)"
   },
   "name.ata": {
    "ar": "عطاء",
    "translit": "ʿAṭāʾ",
    "render": "அதா",
    "back": "Ata",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; reviewed (Opus, ta, 2026-11-20); the bare «عطاء» of Ibn Kathir on 4:85 (70.meaning.2), named with Ibn Abbas, Atiyyah, Qatadah and Matar al-Warraq; the card does not say which Ata, so the rendering stays bare and adds no identification (point 6)"
   },
   "name.matarwarraq": {
    "ar": "مطر الوراق",
    "translit": "Maṭar al-Warrāq",
    "render": "மதர் அல்-வர்ராக்",
    "back": "Matar al-Warraq",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; reviewed (Opus, ta, 2026-11-20)"
   },
   "name.saidibnjubayr": {
    "ar": "سعيد بن جبير",
    "translit": "Saʿīd ibn Jubayr",
    "render": "ஸயீத் இப்னு ஜுபைர்",
    "back": "Said ibn Jubayr",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; reviewed (Opus, ta, 2026-11-20)"
   },
   "name.ibrahim": {
    "ar": "إبراهيم",
    "translit": "Ibrāhīm",
    "render": "இப்ராஹீம்",
    "back": "Ibrahim",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; the prophet, as QuranEnc Tamil writes him; pending the Opus review"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; the prophet, as QuranEnc Tamil writes him; reviewed (Opus, ta, 2026-11-20)"
   },
   "name.adam": {
    "ar": "آدم",
    "translit": "Ādam",
    "render": "ஆதம்",
    "back": "Adam",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review; the first man and prophet, Adam, peace be upon him (2:37, 7:23)"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; reviewed (Opus, ta, 2026-11-20); the first man and prophet, Adam, peace be upon him (2:37, 7:23)"
   },
   "name.yaqub": {
    "ar": "يعقوب",
    "translit": "Yaʿqūb",
-   "render": "யஃகூப்",
+   "render": "யஅகூப்",
    "back": "Yaqub",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review; the prophet Yaqub (Jacob), son of Ishaq, peace be upon him, father of Yusuf (12:64)"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; reviewed (Opus, ta, 2026-11-20); the prophet Yaqub (Jacob), son of Ishaq, peace be upon him, father of Yusuf (12:64); render as Omar writes him in QuranEnc Tamil («யஅகூப்», 2:132, 12:38, 38:45), not «யஃகூப்» (decision 148 rule 2)"
   },
   "name.ismail": {
    "ar": "إسماعيل",
    "translit": "Ismāʿīl",
    "render": "இஸ்மாயீல்",
    "back": "Ismail",
-   "note": "added for the names sharh (ta), Claude Sonnet, method 2; pending the Opus review; the prophet Ismail (Ishmael), son of Ibrahim, as QuranEnc Tamil writes him (14:39); the same Ismail who built the House with Ibrahim (2:127)"
+   "note": "added for the names sharh (ta), Claude Sonnet, method 2; reviewed (Opus, ta, 2026-11-20); the prophet Ismail (Ishmael), son of Ibrahim, as QuranEnc Tamil writes him (14:39); the same Ismail who built the House with Ibrahim (2:127)"
   },
   "name.wahbibnmunabbih": {
    "ar": "وهب بن منبه",
@@ -1982,42 +1982,42 @@
    "translit": "Ibn Zayd",
    "render": "இப்னு ஸைத்",
    "back": "Ibn Zayd",
-   "note": "Abd al-Rahman ibn Zayd ibn Aslam, the exegete; added for the names sharh (ta), method 2; pending the Opus review"
+   "note": "Abd al-Rahman ibn Zayd ibn Aslam, the exegete; added for the names sharh (ta), method 2; reviewed (Opus, ta, 2026-11-20)"
   },
   "name.atiyyah": {
    "ar": "عطية",
    "translit": "ʿAṭiyyah",
    "render": "அதிய்யா",
    "back": "Atiyyah",
-   "note": "the tabi'i exegete named with Ibn Abbas and Ata in the tafsir of 4:85; added for the names sharh (ta), method 2; pending the Opus review"
+   "note": "the tabi'i exegete named with Ibn Abbas and Ata in the tafsir of 4:85; added for the names sharh (ta), method 2; reviewed (Opus, ta, 2026-11-20); bare in Ibn Kathir on 4:85 as on the card, so the rendering stays bare and adds no identification (point 6)"
   },
   "name.suddi": {
    "ar": "السدي",
    "translit": "al-Suddī",
    "render": "அஸ்-ஸுத்தீ",
    "back": "as-Suddi",
-   "note": "the tabi'i exegete; added for the names sharh (ta), method 2; pending the Opus review"
+   "note": "the tabi'i exegete; added for the names sharh (ta), method 2; reviewed (Opus, ta, 2026-11-20)"
   },
   "name.alibntalhah": {
    "ar": "علي بن أبي طلحة",
    "translit": "ʿAlī ibn Abī Ṭalḥah",
    "render": "அலீ இப்னு அபீ தல்ஹா",
    "back": "Ali ibn Abi Talhah",
-   "note": "added for the names sharh (ta), method 2; pending the Opus review. the tabi'i narrator from Ibn Abbas; not Ali ibn Abi Talib"
+   "note": "added for the names sharh (ta), method 2; reviewed (Opus, ta, 2026-11-20). the tabi'i narrator from Ibn Abbas; not Ali ibn Abi Talib"
   },
   "name.amash": {
    "ar": "الأعمش",
    "translit": "al-Aʿmash",
    "render": "அல்-அஃமஷ்",
    "back": "al-A'mash",
-   "note": "added for the names sharh (ta), method 2; pending the Opus review. the tabi'i narrator, in the isnad of the card of as-Samad"
+   "note": "added for the names sharh (ta), method 2; reviewed (Opus, ta, 2026-11-20). the tabi'i narrator, in the isnad of the card of as-Samad"
   },
   "name.shaqiq": {
    "ar": "شقيق",
    "translit": "Shaqīq",
    "render": "ஷகீக்",
    "back": "Shaqiq",
-   "note": "added for the names sharh (ta), method 2; pending the Opus review. Shaqiq ibn Salamah, in the same isnad; the Arabic reads «عن شقيق عن أبي وائل» and the translation follows the card as it is (Shaqiq ibn Salamah is known as Abu Wa'il)"
+   "note": "added for the names sharh (ta), method 2; reviewed (Opus, ta, 2026-11-20). Shaqiq ibn Salamah, in the same isnad; the Arabic reads «عن شقيق عن أبي وائل» and the translation follows the card as it is (Shaqiq ibn Salamah is known as Abu Wa'il)"
   },
   "name.abuwail": {
    "ar": "أبو وائل",
@@ -2027,7 +2027,7 @@
    "translit": "Abū Wāʾil",
    "render": "அபூ வாயில்",
    "back": "Abu Wa'il",
-   "note": "added for the names sharh (ta), method 2; pending the Opus review. the same isnad; the genitive form as the card writes it"
+   "note": "added for the names sharh (ta), method 2; reviewed (Opus, ta, 2026-11-20). the same isnad; the genitive form as the card writes it"
   }
  },
  "templates": {
