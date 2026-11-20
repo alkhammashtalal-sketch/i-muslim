@@ -7458,8 +7458,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "И Твоё слово — истина: то, что Ты сказал, — правда, истина и справедливость; «Ложь не поступит к нему ни спереди, ни сзади»",
+          "tr": "И «слово Твоё — истина»: то, что Ты сказал, — правда, истина и справедливость; «Ложь не поступит к нему ни спереди, ни сзади»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "слово Твоё — истина",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "Ложь не поступит к нему ни спереди, ни сзади",
@@ -7468,13 +7474,19 @@
               "span": true
             }
           ],
-          "back": "And Your word is the truth: what You have said is truthful, true and just; «Falsehood does not come to it from before it or from behind it»",
+          "back": "And «Your word is the truth»: what You said is truthfulness, truth and justice; «Falsehood will not come to it from the front or from behind»",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-          "translatorBack": "And Your word is truth: what You said is truthfulness, truth and justice; falsehood does not come to it from before it or from behind it"
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "translatorBack": "And Your word is truth: what You said is truthfulness, truth and justice; falsehood does not come to it from before it or from behind it",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («слово Твоё — истина»), our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-25.deep.3",

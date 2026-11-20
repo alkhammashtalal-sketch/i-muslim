@@ -186,6 +186,12 @@ export const FORCE = [
   // hadith «لا أحصي ثناء عليك، أنت كما أثنيت على نفسك» (HadeethEnc 3566, Aisha; 65729, Ali, has no translation) in the third
   // person, which decision 114 counts as a run (no change of person cuts it); the finder misses it as the verbs' forms differ
   ['لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه', 'hadith:3566'],
+  // decision 199 (ب) (the Uzbek review, 25.deep.2): HadeethEnc's explanation of 8285 opens on «وقولُك الحقُّ», two words of the
+  // night prayer's supplication in 8285 («أنت الحقُّ، وقولُك الحقُّ، ووعدُك الحقُّ…»), letter for letter once the vowel marks
+  // are stripped. Two words are under RUN_MIN and HADITH_MIN, but they are the hadith's words and carry card 25's own Name
+  // («الحق»), as «يحب الوتر» carries card 95's (decision 166): a hadith's words are never translated by us, short or not
+  // (decisions 161, 166; CLAUDE.md §1, §4). Written with the card's marks, as the ctx is matched byte for byte
+  ['وقولُك الحقُّ', 'hadith:8285'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names

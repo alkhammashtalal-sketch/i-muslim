@@ -7310,8 +7310,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "Et Ta parole est Al-Haqq : ce que Tu as dit est véridique, vrai et juste, «inaccessible au faux, d’où qu’il vienne»",
+          "tr": "Et «Ta Parole est la vérité» : ce que Tu as dit est véridique, vrai et juste, «inaccessible au faux, d’où qu’il vienne»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "Ta Parole est la vérité",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "inaccessible au faux, d’où qu’il vienne",
@@ -7324,8 +7330,14 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-          "back": "Your word is Al-Haqq: what You said is true, right and just, «Falsehood cannot approach it from before it or from behind it»"
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "back": "And «Your Word is the truth»: what You said is truthful, true and just, «inaccessible to falsehood, wherever it comes from»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («Ta Parole est la vérité»), our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-25.deep.3",

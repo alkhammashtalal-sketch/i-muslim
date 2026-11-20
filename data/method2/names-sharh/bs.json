@@ -7450,8 +7450,14 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 8285",
      "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-     "tr": "Tvoja riječ je istina: ono što si rekao je iskrenost, istina i pravda, «laž joj ne može prići ni sprijeda ni ozada»",
+     "tr": "«Tvoje riječi su istina»: ono što si rekao je iskrenost, istina i pravda, «laž joj ne može prići ni sprijeda ni ozada»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Tvoje riječi su istina",
+       "source": "hadith:8285",
+       "translator": "HadeethEnc"
+      },
       {
        "kind": "human",
        "text": "laž joj ne može prići ni sprijeda ni ozada",
@@ -7460,13 +7466,19 @@
        "span": true
       }
      ],
-     "back": "Your word is truth: what You said is truthfulness, truth and justice, «falsehood cannot approach it from before or from behind»",
+     "back": "«Your words are the truth»: what You said is truthfulness, truth and justice, «falsehood cannot approach it from the front or from behind»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (bs translator)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bs), 2026-11-20",
-     "translatorBack": "Your word is truth: what You have said is sincerity, truth and justice, «falsehood cannot approach it from before or behind»"
+     "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+     "translatorBack": "Your word is truth: what You have said is sincerity, truth and justice, «falsehood cannot approach it from before or behind»",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («Tvoje riječi su istina»), our «… is the truth» before the colon taken out; the rest as reviewed"
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-25.deep.3",

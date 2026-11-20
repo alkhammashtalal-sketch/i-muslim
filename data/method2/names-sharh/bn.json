@@ -7535,8 +7535,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "আপনার কথাই সত্য: যা আপনি বলেছেন তা সত্য, যথার্থ ও ন্যায়সংগত, «এতে মিথ্যার প্রভাব নেই, সামনের দিক থেকেও নেই এবং পেছন দিক থেকেও নেই»",
+          "tr": "«আপনার বাণী সত্য»: যা আপনি বলেছেন তা সত্য, যথার্থ ও ন্যায়সংগত, «এতে মিথ্যার প্রভাব নেই, সামনের দিক থেকেও নেই এবং পেছন দিক থেকেও নেই»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "আপনার বাণী সত্য",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "এতে মিথ্যার প্রভাব নেই, সামনের দিক থেকেও নেই এবং পেছন দিক থেকেও নেই",
@@ -7545,18 +7551,19 @@
               "span": true
             }
           ],
-          "back": "Your word is the truth: what You have said is true, right and just; «falsehood does not reach it, from before it or from behind it».",
+          "back": "«Your word is true»: what You have said is true, right and just, «falsehood has no influence in it, neither from the front nor from behind»",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5 (method 2)",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
           "translatorBack": "Your word is Al-Haqq (the truth): what You have said is true, right and just, «falsehood has no influence in it, neither from the front nor from behind»",
           "review": {
             "status": "pass",
             "fixed": true,
-            "note": "item: «وقولُك الحقُّ» is «Your word is the truth», a common noun said of His word, not the Name «আল-হাক্ক» (COMMON_NOUN, the Malay review)"
-          }
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («আপনার বাণী সত্য»), our «… is the truth» before the colon taken out; the rest as reviewed | earlier review: item: «وقولُك الحقُّ» is «Your word is the truth», a common noun said of His word, not the Name «আল-হাক্ক» (COMMON_NOUN, the Malay review)"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-25.deep.3",

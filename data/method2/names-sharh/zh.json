@@ -7537,8 +7537,14 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "你的话就是真理：你所说的，是诚实、真理与公正，«虚伪不能从它的前后进攻它»",
+          "tr": "«你的言语是真理»：你所说的，是诚实、真理与公正，«虚伪不能从它的前后进攻它»",
           "quotes": [
+            {
+              "kind": "human",
+              "text": "你的言语是真理",
+              "source": "hadith:8285",
+              "translator": "HadeethEnc"
+            },
             {
               "kind": "human",
               "text": "虚伪不能从它的前后进攻它",
@@ -7547,13 +7553,19 @@
               "span": true
             }
           ],
-          "back": "Your word is the truth: what You have said is true, truth and just; «falsehood cannot approach it from before it or behind it»",
+          "back": "«Your speech is the truth»: what You said is truthfulness, truth and justice, «falsehood cannot attack it from before or behind»",
           "mark": "machine",
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (zh), 2026-11-20",
-          "translatorBack": "Your word is the truth: what You said is truthful, true and just, {falsehood cannot attack it from before or behind}"
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "translatorBack": "Your word is the truth: what You said is truthful, true and just, {falsehood cannot attack it from before or behind}",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; quoted in HadeethEnc's own text of 8285 in the language («你的言语是真理»), our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-25.deep.3",

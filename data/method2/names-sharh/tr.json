@@ -7431,8 +7431,18 @@
           "book": "موسوعة الأحاديث النبوية",
           "ref": "شرح الحديث 8285",
           "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-          "tr": "Senin sözün Al-Haqq'tır: söylediğin doğru, hak ve adildir, «Önünden de, arkasından da batıl ona erişemez»",
+          "tr": "«وقولُك الحقُّ»: Söylediğin doğru, hak ve adildir, «Önünden de, arkasından da batıl ona erişemez»",
           "quotes": [
+            {
+              "kind": "arabic",
+              "text": "وقولُك الحقُّ",
+              "source": "hadith:8285",
+              "en": {
+                "text": "Your speech is the Truth",
+                "source": "hadeethenc:8285",
+                "translator": "HadeethEnc"
+              }
+            },
             {
               "kind": "human",
               "text": "Önünden de, arkasından da batıl ona erişemez",
@@ -7445,8 +7455,14 @@
           "label": "ترجمة آلية",
           "translator": "Claude Sonnet 5.5",
           "status": "reviewed",
-          "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-          "back": "Your word is Al-Haqq: what You said is true, right and just; «falsehood cannot reach it from before it or from behind it»"
+          "reviewer": "claude-opus-5-5, decision 199 (ب) redraft, 2026-11-20",
+          "back": "«وقولُك الحقُّ» (Your speech is the Truth): what You said is true, right and just, «Falsehood cannot reach it from before it or from behind it»",
+          "review": {
+            "status": "pass",
+            "fixed": true,
+            "note": "item (decision 199 (ب)): «وقولُك الحقُّ» is now a forced run of HadeethEnc 8285; HadeethEnc's Turkish of 8285 joins the clause with the next one («sözün de vaadin de haktır»: your word and your promise are true), so no span says «وقولُك الحقُّ» alone without the promise, so the words stay Arabic with HadeethEnc's English «Your speech is the Truth» beside (decision 135 (ب)); our «… is the truth» before the colon taken out; the rest as reviewed"
+          },
+          "rewrittenByReviewer": true
         },
         {
           "id": "name-25.deep.3",

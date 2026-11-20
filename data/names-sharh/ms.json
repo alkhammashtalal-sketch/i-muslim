@@ -2111,8 +2111,18 @@
      "tr": "Maka Dialah yang sentiasa dan akan terus disifatkan dengan keluhuran, keindahan dan kesempurnaan."
     },
     "deep.2": {
-     "tr": "Dan firman-Mu adalah benar: apa yang Engkau firmankan itu jujur, benar dan adil, «tidak dapat didatangi sebarang kepalsuan dari mana-mana arah dan seginya»",
+     "tr": "«وقولُك الحقُّ»: apa yang Engkau firmankan itu jujur, benar dan adil, «tidak dapat didatangi sebarang kepalsuan dari mana-mana arah dan seginya»",
      "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وقولُك الحقُّ",
+       "source": "hadith:8285",
+       "en": {
+        "text": "Your speech is the Truth",
+        "source": "hadeethenc:8285",
+        "translator": "HadeethEnc"
+       }
+      },
       {
        "kind": "human",
        "text": "tidak dapat didatangi sebarang kepalsuan dari mana-mana arah dan seginya",
