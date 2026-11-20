@@ -13143,7 +13143,13 @@
       "note": "item (point 2): the translator's fail reversed and our words rewritten. Rowwad's 4:99 «Allah će njima oprostiti» gives the certainty that Ibn Kathir's own «وعسى من الله موجبة» in the same sentence says the word carries; our words name the ayah's word and say what the scholar says of it, «kada dolazi od Allaha, znači da će se to sigurno dogoditi» (from Allah it is certain to happen), as hi, es and fr passed with certain renderings; «preći će preko njih» could read «will step over them» (as pt was fixed for): «prijeći će preko njihova propusta». After the Sonnet check (d1f2b840a, fail: the gloss «(možda)» translated the ayah's «عسى» as «perhaps», against the scholar's «موجبة» and Rowwad's «će»): «(možda)» dropped and «znači sigurnost» made «znači da će se to sigurno dogoditi»; for a second Sonnet check (decision 169)"
      },
      "rewrittenByReviewer": true,
-     "crossCheck": "pending"
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169, second check)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Span «Allah će njima oprostiti» is verbatim from Rowwad 4:99 and covers «عسى الله أن يعفو عنهم». Our words render «يتجاوز عنهم بترك الهجرة» (prijeći će preko njihova propusta, ostavljanja hidžre) and the scholar's «وعسى من الله موجبة» as «kada dolazi od Allaha, znači da će se to sigurno dogoditi»: that is his ruling on the word, not a translation of ʿasā, which is only named in transliteration; nothing is added or dropped, and the certainty is the scholar's and Rowwad's own."
+     }
     },
     {
      "id": "name-47.easy.0",
