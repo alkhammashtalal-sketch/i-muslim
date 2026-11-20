@@ -22,6 +22,14 @@
 // («أيها الناس», decision 196), the ayat of the whole sura, not four on each side (decision 196), and a pronoun it restores on the ayah's word
 // («تعبده» for «تعبد», decision 203 (a)). What an insertion may not be: a particle or preposition (decision 115), a relative noun (202 (c)), a
 // word across a stop or an ayah's end, a word at a run's edge (200 (b)), or more than one in three ayah words (the Muyassar's restatement).
+//
+// Decision 206: (a) «ألا» and «أفلا» that open a clause of the Muyassar's own (its verb and object) drop from a run's last word, as decision 184's
+// particles do (26:124 «إذ قال لهم أخوهم هود: ألا تخشون …» is five words). (b) A whole ayah of three words or more (MIN_WHOLE) that the
+// Muyassar restates is reported though it is under six (26:138 «وما نحن بمعذبين», 26:218, 26:226): read in the explained ayat and the four on
+// each side, with up to two inserted words (MAX_INSERTED, the same insertion rules), and its edges read as a run's (decisions 182, 184, 206 (a)).
+// Its `why` says 'whole'. Decision 207 (a): a preposition joined to its noun («بالله ورسوله», «للناس», «بهذا», pt 27:15) between two
+// words next to each other in the ayah is an inserted word like any other (at most two, the structure unchanged); at a run's edge it is the
+// Muyassar's own and the run ends before it (decisions 115, 200 (b)). A bare preposition, alone or with its pronoun («لهم», «به»), still cuts.
 import fs from 'node:fs'
 import { arWords, ayahWordsOf, foldWord, MUYASSAR_LANGS } from './check.mjs'
 import { wordsOf, BREAK, BLESSING, GLORY, keptIn } from './muyassar-hadith-scan.mjs'
@@ -108,6 +116,8 @@ const conjOnly = (a, b) => /^[وف]/.test(a) && a.length >= 3 && a.slice(1) === 
 const GAP_PARTICLE = /^[وف]?(?:كما|أي|بل|ثم|أو|حتى|لكن|كي|لكي|إنما|أما|يعني|مما|عما|فيما|ممن|عمن|فيمن)$/
 /** «إن»/«أن» with a pronoun or a joined preposition («بأن», «لأن», «إنهم»), and «ما»/«من» with a joined preposition («بما», «لمن»): particles too. */
 const JOINED_PARTICLE = /^[وف]?[بلك]?(?:[إأ]ن(?:ه|ها|هم|هما|هن|ك|كم|كما|كن|نا|ني)?|ما|من)$/
+// Decision 207 (a): none of these patterns reads a preposition joined to a noun («بالله», «للناس», «بهذا», «بالبعث»), so such a word is an
+// inserted word, not a cut; the joined particles («بما», «لمن», «بأن») and the bare preposition with its pronoun («لهم», «به») still cut.
 const cutsGap = (gap) => gap.some((w) => RELATIVE.test(w) || BARE_PARTICLE.test(w) || EDGE_PARTICLE.test(w) || PREPOSITION.test(w) || PREPOSITION_MORE.test(w) || GAP_PARTICLE.test(w) || JOINED_PARTICLE.test(w))
 /** Decision 196: a vocative the Muyassar sets inside the ayah's words with no dashes («فاستمعوا له أيها الناس وأنصتوا», 7:204): «يا»,
  *  «أيها»/«أيتها», or both, and the one word called. */
@@ -184,7 +194,7 @@ function anLaStep(ws, raw, a, toks, p) {
  *  sentence is the Muyassar's own, even when its first word is the next ayah's first word (53:29 «… إلا الحياة الدنيا. ذلك الذي هم عليه …»,
  *  «ذلك» of 53:30; decision 71: a word or two after the sentence boundary stay translated). Inserted words never stand across a stop or an
  *  ayah's end, nor at a run's edge (decision 200 (b): a phrase the Muyassar adds there is its own). */
-export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN) {
+export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN, { ratio = true } = {}) {
   if (!near.length) return []
   const { ws, raw, stops } = sentenceWords(ar)
   if (ws.length < n) return []
@@ -263,7 +273,7 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN) {
       const ins = pairs.reduce((a, pr) => a + (pr.why === 'inserted' ? pr.gap.length : 0), 0)
       const parts = [[]]
       for (const pr of pairs) {
-        if (ins * INSERT_RATIO > count(pairs) && pr.why === 'inserted') parts.push([])
+        if (ratio && ins * INSERT_RATIO > count(pairs) && pr.why === 'inserted') parts.push([])
         parts[parts.length - 1].push(pr)
       }
       for (const part of parts) {
@@ -359,6 +369,33 @@ export function wordingRuns(ar, sura, near, n = MIN_OWN_RUN) {
   return out
 }
 
+/** Decision 206 (b): the shortest ayah that is reported when the Muyassar restates it whole. */
+export const MIN_WHOLE = 3
+/** Decision 206 (b): the whole ayat of MIN_WHOLE words or more, among the explained ones and the OWN_RADIUS on each side, that `ar` restates:
+ *  every word of the ayah, in order, with up to MAX_INSERTED inserted words in all (vocatives aside) under the same rules as a run's (no
+ *  particle, preposition or relative noun; not across a stop). The one-in-three ratio of a long run is not read here: two words in a short ayah
+ *  are what the decision allows. Each run as wordingRuns gives it, with 'whole' in its `why`. A stop mark of the ayah («ۖ») is no word. */
+export function wholeAyahRuns(ar, sura, near) {
+  const out = []
+  // the explained ayat first, then the nearest: when two ayat say the same words (109:3 and 109:5), the nearer one names the run
+  for (const x of [...near].sort((a, b) => a.d - b.d || a.aya - b.aya)) {
+    if (x.d > OWN_RADIUS) continue
+    const one = [x]
+    const { toks } = suraTokens(sura, one)
+    if (toks.length < MIN_WHOLE) continue
+    const want = ` ${toks.map((t) => t.w).join(' ')} `
+    // read with n one under the ayah's length (its «أن لا» may be the Muyassar's one «ألا»), so that two shorter runs that touch are never merged
+    // into a whole one (the «و»/«ف» difference stays at a run's first word only: 6:85 «… وإلياس، وكل هؤلاء …» for «… وَإِلْيَاسَ ۖ كُلٌّ …»)
+    for (const r of wordingRuns(ar, sura, one, Math.max(MIN_WHOLE, toks.length - 1), { ratio: false })) {
+      const ins = r.inserted.filter((g) => !VOCATIVE.test(g.join(' '))).reduce((a, g) => a + g.length, 0)
+      if (ins > MAX_INSERTED) continue
+      if (!` ${r.ayah.filter(Boolean).join(' ')} `.includes(want)) continue
+      out.push({ ...r, why: [...r.why.filter((w) => w !== 'distance'), 'whole'] })
+    }
+  }
+  return out
+}
+
 /** The spans a row declares, as { words, edge?, lo?, hi?, raw? } (words as wordsOf gives them; raw the Arabic with its marks, when the row has it). */
 export function declaredSpans(row, ayahText) {
   const out = []
@@ -376,8 +413,8 @@ export function declaredSpans(row, ayahText) {
 }
 
 /** The particles that may stand at the edge of a run: the checker's own (decision 156 review 32: «ثم», «و»/«ف» on a particle) and the bare ones
- *  the Muyassar's clause opens with («قد», «إن», «أن», «ما», «لا», «إلا», «لقد» …). */
-const BARE_PARTICLE = /^(?:قد|إن|ان|أن|لقد|لا|لم|لن|ما|إذ|إذا|إلا|الا|لو|لما)$/
+ *  the Muyassar's clause opens with («قد», «إن», «أن», «ما», «لا», «إلا», «لقد» …, and decision 206 (a) «ألا», «أفلا»). */
+const BARE_PARTICLE = /^(?:قد|إن|ان|أن|لقد|لا|لم|لن|ما|إذ|إذا|إلا|الا|لو|لما|ألا|أفلا)$/
 /** Decision 180: a relative noun («الذين», «التي» …) that heads a clause of the Muyassar's own is read as the particles are. */
 const RELATIVE = /^[وف]?(?:الذي|الذين|التي|اللاتي|اللائي|اللذان|اللذين|اللتان|اللتين)$/
 const particle = (w) => EDGE_PARTICLE.test(w ?? '') || BARE_PARTICLE.test(w ?? '') || RELATIVE.test(w ?? '')
@@ -476,10 +513,13 @@ export function ownAyahRuns(row, q, n = MIN_OWN_RUN) {
     // a run read within a longer one (the same words, the interjection left out) is that run
     const inside = (r, x) => x !== r && x.words.length > r.words.length && ` ${x.words.join(' ')} `.includes(` ${r.words.join(' ')} `)
     const same = (r, x) => x.words.join(' ') === r.words.join(' ')
-    cache.set(ck, runs.filter((r, i) => !runs.some((x, k) => inside(r, x) || (k < i && same(r, x)))))
+    // decision 206 (b): the whole short ayat it restates, read the same two ways
+    const whole = wholeAyahRuns(row.ar, sura, near)
+    if (bare !== String(row.ar ?? '')) whole.push(...wholeAyahRuns(bare, sura, near))
+    cache.set(ck, { runs: runs.filter((r, i) => !runs.some((x, k) => inside(r, x) || (k < i && same(r, x)))), whole: whole.filter((r, i) => !whole.some((x, k) => inside(r, x) || (k < i && same(r, x)))) })
   }
-  const runs = cache.get(ck)
-  if (!runs.length) return []
+  const { runs, whole } = cache.get(ck)
+  if (!runs.length && !whole.length) return []
   const spans = declaredSpans(row, q.ayahText)
   const out = []
   for (const run of runs) {
@@ -500,6 +540,21 @@ export function ownAyahRuns(row, q, n = MIN_OWN_RUN) {
       if (words.length >= n && !tooShort(words, n, i0 === 0 ? run.before : undefined, j === run.words.length ? run.after : undefined)) out.push(piece(run, i0, j))
     }
   }
+  // decision 206 (b): a whole ayah restated and not declared in full, unless the runs reported above already hold its undeclared words. Its edges
+  // are read as a run's (decisions 182, 184, 206 (a)): a leading preposition governed by the Muyassar's word before it, or a trailing particle
+  // that opens the Muyassar's clause, is the Muyassar's, so the ayah is not restated whole
+  const holds = (ws) => out.some((o) => ` ${o.words.join(' ')} `.includes(` ${ws.join(' ')} `))
+  for (const w of whole) {
+    if (tooShort(w.words, w.words.length, w.before, w.after)) continue
+    const cov = runCoverage(w, spans, row.text ?? '', w.words.length)
+    if (cov === null || cov.every(Boolean)) continue
+    const open = []
+    for (let i = 0; i < cov.length; i++) if (!cov[i] && (i === 0 || cov[i - 1])) open.push([i, cov.indexOf(true, i) < 0 ? cov.length : cov.indexOf(true, i)])
+    if (open.every(([i, j]) => holds(w.words.slice(i, j)))) continue
+    // the ayah's words the row leaves undeclared, when it declares a part of it (3:87 quotes all but «أولئك»)
+    const undeclared = open.length === 1 && open[0][0] === 0 && open[0][1] === cov.length ? null : open.map(([i, j]) => w.words.slice(i, j).join(' '))
+    out.push({ ...piece(w, 0, w.words.length), ...(undeclared ? { undeclared } : {}) })
+  }
   return out
 }
 
@@ -511,7 +566,7 @@ export function scanOwn({ langs = MUYASSAR_LANGS, quran = loadQuran(), root = P(
     for (const row of rowsOf(lang, quran.muyassar, root)) {
       n++
       const runs = ownAyahRuns(row, quran)
-      if (runs.length) found.push({ id: row.id, where: row.where, runs: runs.map((r) => ({ run: r.text, words: r.words.length, refs: r.refs, inserted: r.inserted.map((g) => g.join(' ')), why: r.why })) })
+      if (runs.length) found.push({ id: row.id, where: row.where, runs: runs.map((r) => ({ run: r.text, words: r.words.length, refs: r.refs, inserted: r.inserted.map((g) => g.join(' ')), why: r.why, ...(r.undeclared ? { undeclared: r.undeclared } : {}) })) })
     }
     per[lang] = { scanned: n, found }
   }
