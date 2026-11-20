@@ -10,6 +10,241 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:31:23",
+   "ar": "ومن كفر فلا تأسَ عليه -أيها الرسول- ولا تحزن؛ لأنك أدَّيت ما عليك من الدعوة والبلاغ، إلينا مرجعهم ومصيرهم يوم القيامة، فنخبرهم بأعمالهم الخبيثة التي عملوها في الدنيا، ثم نجازيهم عليها، إن الله عليم بما تُكِنُّه صدورهم من الكفر بالله وإيثار طاعة الشيطان.",
+   "sentences": [
+    "Kuma wanda ya kãfirta, to, kada ya baƙanta maka rai – yã kai Manzo – kuma kada ka yi baƙin ciki;",
+    "dõmin ka cika abin da ke a kanka na kira da isar da saƙo, zuwa gare Mu makõmarsu take a Rãnar Ƙiyãma, sai Mu bã su lãbãri game da mũnanan ayyukansu waɗanda suka aikata a dũniya, sa'an nan Mu sãka musu a kansu, lalle Allah Masani ne ga abin da ƙirãzansu ke ɓõyẽwa na kãfirci ga Allah da zãɓen ɗã'ar Shaiɗan."
+   ],
+   "text": "Kuma wanda ya kãfirta, to, kada ya baƙanta maka rai – yã kai Manzo – kuma kada ka yi baƙin ciki; dõmin ka cika abin da ke a kanka na kira da isar da saƙo, zuwa gare Mu makõmarsu take a Rãnar Ƙiyãma, sai Mu bã su lãbãri game da mũnanan ayyukansu waɗanda suka aikata a dũniya, sa'an nan Mu sãka musu a kansu, lalle Allah Masani ne ga abin da ƙirãzansu ke ɓõyẽwa na kãfirci ga Allah da zãɓen ɗã'ar Shaiɗan.",
+   "backSentences": [
+    "And whoever disbelieved, then let his disbelief not grieve you – O Messenger – and do not be sorrowful;",
+    "because you have fulfilled what was upon you of the call and conveying the message, to Us is their return on the Day of Resurrection, so We inform them of their evil deeds which they did in the world, then We recompense them for them, indeed Allah is Knowing of what their breasts conceal of disbelief in Allah and the choosing of obedience to Satan."
+   ],
+   "backTranslation": "And whoever disbelieved, then let his disbelief not grieve you – O Messenger – and do not be sorrowful; because you have fulfilled what was upon you of the call and conveying the message, to Us is their return on the Day of Resurrection, so We inform them of their evil deeds which they did in the world, then We recompense them for them, indeed Allah is Knowing of what their breasts conceal of disbelief in Allah and the choosing of obedience to Satan.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah",
+    "m.rasul",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:24",
+   "ar": "نمتعهم في هذه الدنيا الفانية مدة قليلة، ثم يوم القيامة نُلجئهم ونسوقهم إلى عذاب فظيع، وهو عذاب جهنم.",
+   "sentences": [
+    "Munã jĩshe su a cikin wannan dũniya mai ƙarewa, na ɗan lõkaci kaɗan, sa'an nan a Rãnar Ƙiyãma Mu tĩlasta su, Mu kõra su zuwa ga azãba kakkaura, wato azãbar Jahannama."
+   ],
+   "text": "Munã jĩshe su a cikin wannan dũniya mai ƙarewa, na ɗan lõkaci kaɗan, sa'an nan a Rãnar Ƙiyãma Mu tĩlasta su, Mu kõra su zuwa ga azãba kakkaura, wato azãbar Jahannama.",
+   "backSentences": [
+    "We let them enjoy in this perishing world for a short time, then on the Day of Resurrection We compel them, We drive them to a thick punishment, namely the punishment of Jahannam."
+   ],
+   "backTranslation": "We let them enjoy in this perishing world for a short time, then on the Day of Resurrection We compel them, We drive them to a thick punishment, namely the punishment of Jahannam.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.jahannam",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:25",
+   "ar": "ولئن سألت -أيها الرسول- هؤلاء المشركين بالله: مَن خلق السموات والأرض؟ ليقولُنَّ الله، فإذا قالوا ذلك فقل لهم: الحمد لله الذي أظهر الاستدلال عليكم من أنفسكم، بل أكثر هؤلاء المشركين لا ينظرون ولا يتدبرون مَن الذي له الحمد والشكر، فلذلك أشركوا معه غيره.",
+   "sentences": [
+    "Kuma idan ka tambayi – yã kai Manzo – waɗannan mushirikai da Allah: (man khalaqa s-samawati wa-l-arda) – Wãne ne ya halĩtta sammai da ƙasã?",
+    "(la-yaqulunna llahu) – Lalle zã su ce: Allah ne – to, idan sun faɗi haka, sai ka ce musu: Gõdiya ta tabbata ga Allah, wanda Ya bayyana muku dalĩli daga kanku, ã'a, mafi yawan waɗannan mushirikai bã su dũba, kuma bã su yin tunãni ga wanda gõdiya da gõdẽwa ta tabbata gare Shi, sabõda haka suka yi shirki da Shi da waninSa."
+   ],
+   "text": "Kuma idan ka tambayi – yã kai Manzo – waɗannan mushirikai da Allah: (man khalaqa s-samawati wa-l-arda) – Wãne ne ya halĩtta sammai da ƙasã? (la-yaqulunna llahu) – Lalle zã su ce: Allah ne – to, idan sun faɗi haka, sai ka ce musu: Gõdiya ta tabbata ga Allah, wanda Ya bayyana muku dalĩli daga kanku, ã'a, mafi yawan waɗannan mushirikai bã su dũba, kuma bã su yin tunãni ga wanda gõdiya da gõdẽwa ta tabbata gare Shi, sabõda haka suka yi shirki da Shi da waninSa.",
+   "backSentences": [
+    "And if you ask – O Messenger – these who associate others with Allah: (man khalaqa s-samawati wa-l-arda) – Who created the heavens and the earth?",
+    "(la-yaqulunna llahu) – Indeed they will say: It is Allah – so if they have said that, then say to them: Praise be to Allah, who made the proof clear to you from yourselves, rather most of these polytheists do not look, and do not reflect on the One to whom praise and thanks belong, so they associated others with Him besides."
+   ],
+   "backTranslation": "And if you ask – O Messenger – these who associate others with Allah: (man khalaqa s-samawati wa-l-arda) – Who created the heavens and the earth? (la-yaqulunna llahu) – Indeed they will say: It is Allah – so if they have said that, then say to them: Praise be to Allah, who made the proof clear to you from yourselves, rather most of these polytheists do not look, and do not reflect on the One to whom praise and thanks belong, so they associated others with Him besides.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "31:25",
+     "ar": "مَن خلق السموات والأرض؟"
+    },
+    {
+     "ref": "31:25",
+     "ar": "ليقولُنَّ الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:26",
+   "ar": "لله- سبحانه- كل ما في السموات والأرض ملكًا وعبيدًا وإيجادًا وتقديرًا، فلا يستحق العبادة أحد غيره. إن الله هو الغني عن خلقه، له الحمد والثناء على كل حال.",
+   "sentences": [
+    "Allah – Mai tsarki – nãSa ne kõme da yake a cikin sammai da ƙasã, na mallaka da kasancẽwa bãyinSa da halitta da ƙaddarãwa, sabõda haka bãbu wanda ya cancanci a bauta masa fãce Shi.",
+    "Lalle Allah Shĩ ne Mawadãci daga halittarSa, gõdiya da yabo nãSa ne a kõwane hãli."
+   ],
+   "text": "Allah – Mai tsarki – nãSa ne kõme da yake a cikin sammai da ƙasã, na mallaka da kasancẽwa bãyinSa da halitta da ƙaddarãwa, sabõda haka bãbu wanda ya cancanci a bauta masa fãce Shi. Lalle Allah Shĩ ne Mawadãci daga halittarSa, gõdiya da yabo nãSa ne a kõwane hãli.",
+   "backSentences": [
+    "To Allah – Glorified – belongs all that is in the heavens and the earth, of ownership and being His servants and creation and decree, so none deserves to be worshipped except Him.",
+    "Indeed Allah is the Self-Sufficient, independent of His creation, praise and thanks are His in every state."
+   ],
+   "backTranslation": "To Allah – Glorified – belongs all that is in the heavens and the earth, of ownership and being His servants and creation and decree, so none deserves to be worshipped except Him. Indeed Allah is the Self-Sufficient, independent of His creation, praise and thanks are His in every state.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:28",
+   "ar": "ما خَلْقُكم- أيها الناس- ولا بَعْثُكم يوم القيامة في السهولة واليسر إلا كخَلْق نفس واحدة وبَعْثها، إن الله سميع لأقوالكم، بصير بأعمالكم، وسيجازيكم عليها.",
+   "sentences": [
+    "Halittarku – yã ku mutãne – bã ta zama ba, kuma tãyar da ku a Rãnar Ƙiyãma bai zama ba, a cikin sauƙi, fãce kamar halittar rai guda da tãyar da shi, lalle Allah Mai jĩ ne ga maganganunku, Mai gani ga ayyukanku, kuma zai sãka muku a kansu."
+   ],
+   "text": "Halittarku – yã ku mutãne – bã ta zama ba, kuma tãyar da ku a Rãnar Ƙiyãma bai zama ba, a cikin sauƙi, fãce kamar halittar rai guda da tãyar da shi, lalle Allah Mai jĩ ne ga maganganunku, Mai gani ga ayyukanku, kuma zai sãka muku a kansu.",
+   "backSentences": [
+    "Your creation – O people – is not, nor is your raising on the Day of Resurrection, in ease, except like the creation of a single soul and its raising, indeed Allah is Hearing of your words, Seeing of your deeds, and He will recompense you for them."
+   ],
+   "backTranslation": "Your creation – O people – is not, nor is your raising on the Day of Resurrection, in ease, except like the creation of a single soul and its raising, indeed Allah is Hearing of your words, Seeing of your deeds, and He will recompense you for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:29",
+   "ar": "ألم تر أن الله يأخذ من ساعات الليل، فيطول النهار، ويقصر الليل، ويأخذ من ساعات النهار، فيطول الليل، ويقصر النهار، وذلَّل لكم الشمس والقمر، يجري كل منهما في مداره إلى أجل معلوم محدد، وأن الله مُطَّلع على كل أعمال الخلق مِن خير أو شر، لا يخفى عليه منها شيء؟",
+   "sentences": [
+    "Ashe, ba ka ga cẽwa Allah Yanã ɗaukar wani sashe daga sã'õ'in dare, sai rãna ta yi tsawo, dare kuma ya gajẽru, kuma Yanã ɗaukar wani sashe daga sã'õ'in rãna, sai dare ya yi tsawo, rãna kuma ta gajẽru, kuma Ya hõre muku rãnã da watã, kõwanensu yanã gudãna a cikin hanyarsa zuwa ga ajali sananne, ƙayyadaddẽ, kuma lalle Allah Yanã sane da dukan ayyukan halitta, na alheri kõ na sharri, bãbu wani abu daga gare su da yake ɓõyuwa gare Shi?"
+   ],
+   "text": "Ashe, ba ka ga cẽwa Allah Yanã ɗaukar wani sashe daga sã'õ'in dare, sai rãna ta yi tsawo, dare kuma ya gajẽru, kuma Yanã ɗaukar wani sashe daga sã'õ'in rãna, sai dare ya yi tsawo, rãna kuma ta gajẽru, kuma Ya hõre muku rãnã da watã, kõwanensu yanã gudãna a cikin hanyarsa zuwa ga ajali sananne, ƙayyadaddẽ, kuma lalle Allah Yanã sane da dukan ayyukan halitta, na alheri kõ na sharri, bãbu wani abu daga gare su da yake ɓõyuwa gare Shi?",
+   "backSentences": [
+    "Have you not seen that Allah takes a portion from the hours of the night, so the day grows long and the night grows short, and takes a portion from the hours of the day, so the night grows long and the day grows short, and He subjected to you the sun and the moon, each of them running in its course to a known, fixed term, and that Allah is aware of all the deeds of creation, of good or evil, nothing of them is hidden from Him?"
+   ],
+   "backTranslation": "Have you not seen that Allah takes a portion from the hours of the night, so the day grows long and the night grows short, and takes a portion from the hours of the day, so the night grows long and the day grows short, and He subjected to you the sun and the moon, each of them running in its course to a known, fixed term, and that Allah is aware of all the deeds of creation, of good or evil, nothing of them is hidden from Him?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:30",
+   "ar": "ذلك كله من عظيم قدرتي؛ لتعلموا وتقروا أن الله هو الحق في ذاته وصفاته، وأفعاله، وأن ما يدعون من دونه الباطل، وأن الله هو العلي بذاته وقَدْره وقهره فوق جميع مخلوقاته، الكبير على كل شيء، وكل ما عداه خاضع له، فهو وحده المستحق أن يُعبد دون مَن سواه.",
+   "sentences": [
+    "Wannan dukansa daga girman ikoNa ne;",
+    "dõmin ku sani, kuma ku yarda cẽwa Allah Shĩ ne Gaskiya a cikin kansa da siffõfinSa da ayyukanSa, (wa-anna ma yad'una min dunihi l-batilu wa-anna llaha huwa l-'aliyyu) – kuma abin da suke kira wanda bã Shi ba shi ne ƙaryã, kuma lalle Allah Shĩ ne Maɗaukaki – Maɗaukaki da kansa da ƙaddarãrSa da rinjãyarSa a kan dukan halittunSa, Mai girma a kan kõwane abu, kuma dukan abin da ba Shi ba yanã ƙasƙantãwa gare Shi, sabõda haka Shĩ kaɗai ne ya cancanci a bauta Masa, bã waninSa ba."
+   ],
+   "text": "Wannan dukansa daga girman ikoNa ne; dõmin ku sani, kuma ku yarda cẽwa Allah Shĩ ne Gaskiya a cikin kansa da siffõfinSa da ayyukanSa, (wa-anna ma yad'una min dunihi l-batilu wa-anna llaha huwa l-'aliyyu) – kuma abin da suke kira wanda bã Shi ba shi ne ƙaryã, kuma lalle Allah Shĩ ne Maɗaukaki – Maɗaukaki da kansa da ƙaddarãrSa da rinjãyarSa a kan dukan halittunSa, Mai girma a kan kõwane abu, kuma dukan abin da ba Shi ba yanã ƙasƙantãwa gare Shi, sabõda haka Shĩ kaɗai ne ya cancanci a bauta Masa, bã waninSa ba.",
+   "backSentences": [
+    "All of that is from the greatness of My power;",
+    "so that you know and acknowledge that Allah is the Truth in Himself and His attributes and His acts, (wa-anna ma yad'una min dunihi l-batilu wa-anna llaha huwa l-'aliyyu) – and what they call upon besides Him is falsehood, and indeed Allah is the Exalted – Exalted by Himself and His decree and His overpowering above all His creation, the Great over everything, and everything other than Him is humbled before Him, so He alone deserves to be worshipped, and not anyone besides Him."
+   ],
+   "backTranslation": "All of that is from the greatness of My power; so that you know and acknowledge that Allah is the Truth in Himself and His attributes and His acts, (wa-anna ma yad'una min dunihi l-batilu wa-anna llaha huwa l-'aliyyu) – and what they call upon besides Him is falsehood, and indeed Allah is the Exalted – Exalted by Himself and His decree and His overpowering above all His creation, the Great over everything, and everything other than Him is humbled before Him, so He alone deserves to be worshipped, and not anyone besides Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "31:30",
+     "ar": "وأن ما يدعون من دونه الباطل، وأن الله هو العلي"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:31",
+   "ar": "ألم تر- أيها المشاهد- أن السفن تجري في البحر بأمر الله نعمة منه على خلقه؛ ليريكم من عبره وحججه عليكم ما تعتبرون به؟ إن في جرْي السفن في البحر لَدلالات لكل صبَّار عن محارم الله، شكور لنعمه.",
+   "sentences": [
+    "Ashe, ba ka ga – yã kai mai kallo – cẽwa jirãgen ruwa sunã gudãna a cikin tẽku da umurnin Allah, ni'ima daga gare Shi ga halittarSa;",
+    "dõmin Ya nũna muku daga hujjõjinSa a kanku abin da kuke karɓar wa'azi da shi?",
+    "Lalle a cikin gudãnar jirãgen ruwa a cikin tẽku akwai ãyõyi ga dukan mai yawan haƙuri a kan abin da Allah Ya haramta, mai yawan gõdiya ga ni'imõminSa."
+   ],
+   "text": "Ashe, ba ka ga – yã kai mai kallo – cẽwa jirãgen ruwa sunã gudãna a cikin tẽku da umurnin Allah, ni'ima daga gare Shi ga halittarSa; dõmin Ya nũna muku daga hujjõjinSa a kanku abin da kuke karɓar wa'azi da shi? Lalle a cikin gudãnar jirãgen ruwa a cikin tẽku akwai ãyõyi ga dukan mai yawan haƙuri a kan abin da Allah Ya haramta, mai yawan gõdiya ga ni'imõminSa.",
+   "backSentences": [
+    "Have you not seen – O observer – that the ships sail in the sea by the command of Allah, a favour from Him to His creation;",
+    "so that He shows you of His proofs against you that by which you take admonition?",
+    "Indeed in the sailing of the ships in the sea there are signs for every one who is very patient against what Allah has forbidden, very thankful for His favours."
+   ],
+   "backTranslation": "Have you not seen – O observer – that the ships sail in the sea by the command of Allah, a favour from Him to His creation; so that He shows you of His proofs against you that by which you take admonition? Indeed in the sailing of the ships in the sea there are signs for every one who is very patient against what Allah has forbidden, very thankful for His favours.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:32",
+   "ar": "وإذا ركب المشركون السفن وعَلَتْهم الأمواج مِن حولهم كالسحب والجبال، أصابهم الخوف والذعر من الغرق ففزعوا إلى الله، وأخلصوا دعاءهم له، فلما نجاهم إلى البر فمنهم متوسط لم يقم بشكر الله على وجه الكمال، ومنهم كافر بنعمة الله جاحد لها، وما يكفر بآياتنا وحججنا الدالة على كمال قدرتنا ووحدانيتنا إلا كل غدَّار ناقض للعهد، جحود لنعم الله عليه.",
+   "sentences": [
+    "Kuma idan mushirikai suka hau jirãgen ruwa, kuma tãguwar ruwa ta rufe su daga kõwane gẽfe kamar gajimare da duwatsu, sai tsõro da fargabar nutsẽwa su sãme su, sai su kira Allah, kuma su tsarkake addu'arsu gare Shi, to, a lõkacin da Ya tsĩrar da su zuwa ga tudu, sai wasu daga cikinsu su zama mãsu taƙaitãwa, bã su tsai da gõdiya ga Allah a kan cikakkiyar hanya ba, wasu kuma kãfirai ne ga ni'imar Allah, mãsu musun ta, kuma bãbu mai musun ãyõyinMu da hujjarMu, waɗanda ke nũni ga cikar ikonMu da kaɗaitarMu, fãce dukkan mayaudari mai warware alkawari, mai yawan musun ni'imõmin Allah a kansa."
+   ],
+   "text": "Kuma idan mushirikai suka hau jirãgen ruwa, kuma tãguwar ruwa ta rufe su daga kõwane gẽfe kamar gajimare da duwatsu, sai tsõro da fargabar nutsẽwa su sãme su, sai su kira Allah, kuma su tsarkake addu'arsu gare Shi, to, a lõkacin da Ya tsĩrar da su zuwa ga tudu, sai wasu daga cikinsu su zama mãsu taƙaitãwa, bã su tsai da gõdiya ga Allah a kan cikakkiyar hanya ba, wasu kuma kãfirai ne ga ni'imar Allah, mãsu musun ta, kuma bãbu mai musun ãyõyinMu da hujjarMu, waɗanda ke nũni ga cikar ikonMu da kaɗaitarMu, fãce dukkan mayaudari mai warware alkawari, mai yawan musun ni'imõmin Allah a kansa.",
+   "backSentences": [
+    "And when the polytheists board the ships, and the waves cover them from all around like clouds and mountains, fear and dread of drowning befall them, so they call upon Allah, and devote their supplication purely to Him, then when He delivers them to the land, some of them become moderate, not establishing thanks to Allah in a complete way, and others are disbelievers in the favour of Allah, denying it, and none denies Our signs and Our proofs, which point to the completeness of Our power and Our oneness, except every betrayer who breaks the covenant, who often denies the favours of Allah upon him."
+   ],
+   "backTranslation": "And when the polytheists board the ships, and the waves cover them from all around like clouds and mountains, fear and dread of drowning befall them, so they call upon Allah, and devote their supplication purely to Him, then when He delivers them to the land, some of them become moderate, not establishing thanks to Allah in a complete way, and others are disbelievers in the favour of Allah, denying it, and none denies Our signs and Our proofs, which point to the completeness of Our power and Our oneness, except every betrayer who breaks the covenant, who often denies the favours of Allah upon him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:34",
+   "ar": "إن الله- وحده لا غيره- يعلم متى تقوم الساعة؟ وهو الذي ينزل المطر من السحاب، لا يقدر على ذلك أحد غيره، ويعلم ما في أرحام الإناث، ويعلم ما تكسبه كل نفس في غدها، وما تعلم نفس بأيِّ أرض تموت. بل الله تعالى هو المختص بعلم ذلك جميعه. إن الله عليم خبير محيط بالظواهر والبواطن، لا يخفى عليه شيء منها.",
+   "sentences": [
+    "Lalle Allah – Shĩ kaɗai, bã waninSa ba – Yanã sanin yaushe ne Sa'a zã ta tsaya?",
+    "Kuma Shĩ ne Yake saukar da ruwa daga girgije, bãbu wanda ya iya haka fãce Shi, kuma Yanã sanin abin da ke cikin mahaiffannai na mãtã, kuma Yanã sanin abin da kõwane rai zai aikata a gõbe, kuma bãbu wani rai da ya san a wace ƙasã yake mutuwa.",
+    "Ã'a, Allah Maɗaukaki kaɗai Yake da sanin wannan dukansa.",
+    "Lalle Allah Masani ne, Mai labartawa, Mai kewayewa ga abũbuwan da suke bayyane da abũbuwan da suke ɓõye, bãbu wani abu daga gare su da yake ɓõyuwa gare Shi."
+   ],
+   "text": "Lalle Allah – Shĩ kaɗai, bã waninSa ba – Yanã sanin yaushe ne Sa'a zã ta tsaya? Kuma Shĩ ne Yake saukar da ruwa daga girgije, bãbu wanda ya iya haka fãce Shi, kuma Yanã sanin abin da ke cikin mahaiffannai na mãtã, kuma Yanã sanin abin da kõwane rai zai aikata a gõbe, kuma bãbu wani rai da ya san a wace ƙasã yake mutuwa. Ã'a, Allah Maɗaukaki kaɗai Yake da sanin wannan dukansa. Lalle Allah Masani ne, Mai labartawa, Mai kewayewa ga abũbuwan da suke bayyane da abũbuwan da suke ɓõye, bãbu wani abu daga gare su da yake ɓõyuwa gare Shi.",
+   "backSentences": [
+    "Indeed Allah – He alone, and none but Him – knows when the Hour will come?",
+    "And He is the One who sends down rain from the clouds, none can do that except Him, and He knows what is in the wombs of females, and He knows what every soul will do tomorrow, and no soul knows in what land it will die.",
+    "Rather, Allah the Exalted alone has the knowledge of all of that.",
+    "Indeed Allah is Knowing, All-Aware, Encompassing the things that are apparent and the things that are hidden, nothing of them is hidden from Him."
+   ],
+   "backTranslation": "Indeed Allah – He alone, and none but Him – knows when the Hour will come? And He is the One who sends down rain from the clouds, none can do that except Him, and He knows what is in the wombs of females, and He knows what every soul will do tomorrow, and no soul knows in what land it will die. Rather, Allah the Exalted alone has the knowledge of all of that. Indeed Allah is Knowing, All-Aware, Encompassing the things that are apparent and the things that are hidden, nothing of them is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:32:1",
    "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
