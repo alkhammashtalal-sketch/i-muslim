@@ -31,7 +31,7 @@
   },
   "vi": {
    "names": 99,
-   "complete": 94
+   "complete": 95
   },
   "pt": {
    "names": 99,
@@ -63,7 +63,15 @@
   },
   "zh": {
    "names": 99,
-   "complete": 92
+   "complete": 93
+  },
+  "ja": {
+   "names": 99,
+   "complete": 93
+  },
+  "th": {
+   "names": 99,
+   "complete": 93
   }
  }
 }
