@@ -14506,6 +14506,79 @@
    ]
   },
   {
+   "id": "quran:24:56",
+   "ar": "وأقيموا الصلاة تامة، وآتوا الزكاة لمستحقيها، وأطيعوا الرسول صلى الله عليه وسلم؛ رجاء أن يرحمكم الله.",
+   "sentences": [
+    "[اور نماز پڑھتے رہو] (سورہ نور 24:56) – پوری –، [اور زکوٰة دیتے رہو] (سورہ نور 24:56) – اس کے مستحقین کو –، [اور پیغمبر خدا کے فرمان پر چلتے رہو] (سورہ نور 24:56) – صلی اللہ علیہ وسلم –؛",
+    "[تاکہ تم پر رحمت کی جائے] (سورہ نور 24:56) – اللہ کی طرف سے –۔"
+   ],
+   "text": "[اور نماز پڑھتے رہو] (سورہ نور 24:56) – پوری –، [اور زکوٰة دیتے رہو] (سورہ نور 24:56) – اس کے مستحقین کو –، [اور پیغمبر خدا کے فرمان پر چلتے رہو] (سورہ نور 24:56) – صلی اللہ علیہ وسلم –؛ [تاکہ تم پر رحمت کی جائے] (سورہ نور 24:56) – اللہ کی طرف سے –۔",
+   "backSentences": [
+    "“And keep offering prayer” [24:56, Jalandhry's translation of the meanings, here in English] – in full –, “and keep giving zakah” [24:56, Jalandhry's translation of the meanings, here in English] – to those entitled to it –, “and keep following the command of the Prophet of God” [24:56, Jalandhry's translation of the meanings, here in English] – peace and blessings of Allah be upon him –;",
+    "“so that mercy may be shown to you” [24:56, Jalandhry's translation of the meanings, here in English] – from Allah –."
+   ],
+   "backTranslation": "“And keep offering prayer” [24:56, Jalandhry's translation of the meanings, here in English] – in full –, “and keep giving zakah” [24:56, Jalandhry's translation of the meanings, here in English] – to those entitled to it –, “and keep following the command of the Prophet of God” [24:56, Jalandhry's translation of the meanings, here in English] – peace and blessings of Allah be upon him –; “so that mercy may be shown to you” [24:56, Jalandhry's translation of the meanings, here in English] – from Allah –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.salah",
+    "m.saw"
+   ],
+   "termExceptions": {
+    "m.zakah": "«الزكاة» is inside the human translation (Jalandhry) of 24:56 quoted verbatim, which writes it «زکوٰة» (with ة)"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "24:56",
+     "sura": 24,
+     "aya": 56,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور نماز پڑھتے رہو",
+     "ar": "وَأَقِيمُوا الصَّلَاةَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "24:56",
+     "sura": 24,
+     "aya": 56,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور زکوٰة دیتے رہو",
+     "ar": "وَآتُوا الزَّكَاةَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "24:56",
+     "sura": 24,
+     "aya": 56,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اور پیغمبر خدا کے فرمان پر چلتے رہو",
+     "ar": "وَأَطِيعُوا الرَّسُولَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "24:56",
+     "sura": 24,
+     "aya": 56,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "تاکہ تم پر رحمت کی جائے",
+     "ar": "لَعَلَّكُمْ تُرْحَمُونَ",
+     "span": true
+    }
+   ]
+  },
+  {
    "id": "quran:25:5",
    "ar": "وقالوا عن القرآن: هو أحاديث الأولين المسطرة في كتبهم، استنسخها محمد، فهي تُقْرَأ عليه صباحًا ومساء.",
    "sentences": [

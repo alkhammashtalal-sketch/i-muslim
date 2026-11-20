@@ -166,7 +166,7 @@ export const BACKLOG_144 = {
  *  by name though the language's tafsir is shown, so its row can quote the human translation and replace the file. A named
  *  list, per language, never a rule (as BACKLOG_144). */
 export const SCAN_207 = {
-  ur: ['quran:33:40'],
+  ur: ['quran:33:40', 'quran:24:56'],
 }
 
 /** The batch for one language: the ids to translate, and what was left out and why. */
