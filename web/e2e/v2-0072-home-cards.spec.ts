@@ -43,7 +43,7 @@ const SAMPLES = path.resolve(import.meta.dirname, '../../data/samples')
 /** The cards drawn by default on the fixed day: «رمضان» has its frame (out of season it draws nothing); «من أقوال
  *  السلف» is in the Arabic interface only; «وِردي اليوم» waits for the reading plan; «شاركهم الأجر» last (add-on
  *  0072-add179 §2), but in EXPANDED. */
-const DEFAULT_ORDER = (lang: string, share = true) => ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', ...(lang === 'ar' ? ['salaf'] : []), ...(share ? ['shareAjr'] : [])]
+const DEFAULT_ORDER = (lang: string, share = true) => ['shortcuts', 'ayah', 'hadith', 'qudsi', 'mawaqif', 'ramadan', 'name', ...(lang === 'ar' ? ['salaf'] : []), ...(share ? ['shareAjr'] : [])]
 const COMBOS = [
   ['ar', 390],
   ['ar', 360],

@@ -3070,5 +3070,10 @@
   "cancel": "Abbrechen",
   "failed": "Das Löschen konnte gerade nicht abgeschlossen werden. Bitte versuchen Sie es erneut.",
   "later": "Ihre Daten konnten bei diesem Start nicht geladen werden; das Löschen ist möglich, wenn Sie die App erneut öffnen."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Hadith Qudsi des Tages",
+  "of": "{n} von {m}",
+  "source": "Al-Sahih al-Musnad: die authentischen Hadith Qudsi, von al-Adawi"
  }
 }

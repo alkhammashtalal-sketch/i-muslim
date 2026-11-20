@@ -14,6 +14,7 @@ import { creditText } from '../sky/weather-credit'
 import { HOME } from '../strings'
 import type { CardId } from './model'
 import { HOME_CARDS } from './strings'
+import { QUDSI } from '../qudsi/strings-qudsi'
 import { hasWirdPlan } from '../../wird/stores'
 import { WIRD } from '../../wird/strings'
 
@@ -31,6 +32,8 @@ export function cardName(id: CardId, lang: Lang): string {
       return HOME[lang].ayahDayTitle
     case 'hadith':
       return HOME[lang].hadithDayTitle
+    case 'qudsi':
+      return QUDSI[lang].title
     case 'mawaqif':
       return MAWAQIF[lang].title
     case 'ramadan':

@@ -3110,5 +3110,10 @@
   "cancel": "Annulla",
   "failed": "Non è stato possibile completare la cancellazione ora. Riprova.",
   "later": "Non è stato possibile caricare i tuoi dati in questo avvio, quindi la cancellazione sarà disponibile quando riaprirai l’app."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Hadith qudsi del giorno",
+  "of": "{n} di {m}",
+  "source": "Al-Sahih al-Musnad: gli hadith qudsi autentici, di al-Adawi"
  }
 }

@@ -3003,5 +3003,10 @@
   "cancel": "Otkaži",
   "failed": "Brisanje se sada nije moglo završiti. Pokušajte ponovo.",
   "later": "Vaši podaci se nisu mogli učitati pri ovom pokretanju, pa je brisanje dostupno kad ponovo otvorite aplikaciju."
+ },
+ "web/src/v2/home/qudsi/strings-qudsi.ts#QUDSI": {
+  "title": "Hadis kudsi dana",
+  "of": "{n} od {m}",
+  "source": "Es-Sahih el-Musned: vjerodostojni kudsi hadisi, od el-Adevija"
  }
 }
