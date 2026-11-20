@@ -1,6 +1,8 @@
-// Add-on 0072-add81 §2: the site's stable link /get (site/src/get.js), the Play Store button «قيد الاختبار»
-// (site/src/stores.js), and the QR code of /get (scripts/qr/make-site-qr.mjs → design/qr/muslim-qr-site.png and .svg).
-// After a deploy, add81 §2.4 checks the same three answers on the live site with curl.
+// Add-on 0072-add81 §2: the site's stable link /get, the Play Store button «قيد الاختبار» (site/src/stores.js), and the
+// QR code of /get (scripts/qr/make-site-qr.mjs → design/qr/muslim-qr-site.png and .svg).
+// Since add-on 0072-add209 §3 the site has no Worker code: /get is the rule «/get / 302» in site/public/_redirects
+// (worker/test/site.test.ts), and site/src/get.js is kept in the repository, unused. The tests of its module below test
+// the module alone; nothing deployed runs it.
 import fs from 'node:fs'
 import path from 'node:path'
 import { createRequire } from 'node:module'
@@ -46,7 +48,14 @@ const ASSETS = {
 const get = (headers: Record<string, string>, opts: { path?: string; method?: string; play?: string | null } = {}) =>
   handle(new Request(`${SITE}${opts.path ?? '/get'}`, { method: opts.method ?? 'GET', headers }), { ASSETS }, opts.play === undefined ? PLAY_STORE_URL : opts.play) as Promise<Response>
 
-describe('/get: the three answers (add-on 0072-add81 §2.1)', () => {
+describe('site/src/get.js, unused since add209: the module still decides as add-on 0072-add81 §2.1 wrote it', () => {
+  it('the deployed site does not run it: no Worker code in site/wrangler.jsonc, and /get is a _redirects rule', () => {
+    const cfg = fs.readFileSync(path.join(ROOT, 'site/wrangler.jsonc'), 'utf8')
+    expect(cfg).not.toMatch(/"main"|"run_worker_first"|"binding"/)
+    expect(fs.readFileSync(path.join(PUBLIC, '_redirects'), 'utf8').split('\n')).toContain('/get / 302')
+    expect(fs.readFileSync(path.join(ROOT, 'site/src/get.js'), 'utf8').split('\n')[0]).toMatch(/^\/\/ Unused since add-on 0072-add209/)
+  })
+
   it('iPhone and iPad: 302 to the App Store, as curl -A iPhone sees it', async () => {
     for (const ua of [UA.iphone, UA.ipad, UA.iphoneCamera, 'iPhone']) {
       const r = await get({ 'user-agent': ua })
@@ -109,7 +118,7 @@ describe('/get: the three answers (add-on 0072-add81 §2.1)', () => {
     expect(langOf(new URL(`${SITE}/get?lang=xx`), 'en')).toBe('en')
   })
 
-  it('the page carries the site’s headers (public/_headers /*), and is never cached by device', async () => {
+  it('its headers still mirror public/_headers /* (the CSP of add209 included), and its page is never cached by device', async () => {
     const rule = (parseHeaders(fs.readFileSync(path.join(PUBLIC, '_headers'), 'utf8')) as [RegExp, [string, string][]][]).find(([re]) => re.test('/get'))!
     expect(Object.fromEntries(rule[1])).toEqual(SITE_HEADERS)
     const r = await get({ 'user-agent': UA.android })
@@ -134,8 +143,9 @@ describe('/get: the three answers (add-on 0072-add81 §2.1)', () => {
 })
 
 describe('the Play Store button (add-on 0072-add81 §2.2, its name add-on 0072-add179 §3)', () => {
-  it('the four pages carry exactly playButton() of stores.js, so the one line flips them with site/scripts/stores.mjs', () => {
-    expect(STORE_PAGES.map(([f]: [string]) => f)).toEqual(['index.html', 'en/index.html', 'get.html', 'en/get.html'])
+  it('the two old download pages carry exactly playButton() of stores.js, so the one line flips them with site/scripts/stores.mjs', () => {
+    // The home page of add209 has its own pill (worker/test/site.test.ts); en/index.html is gone.
+    expect(STORE_PAGES.map(([f]: [string]) => f)).toEqual(['get.html', 'en/get.html'])
     for (const [file, lang] of STORE_PAGES as [string, string][]) {
       const html = fs.readFileSync(path.join(PUBLIC, file), 'utf8')
       expect(html.match(PLAY_TAG), file).toEqual([playButton(lang)])

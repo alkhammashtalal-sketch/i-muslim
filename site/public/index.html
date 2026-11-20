@@ -1,162 +1,202 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>مسلم</title>
-<meta name="description" content="«مسلم» يجيب عن أسئلة التعريف بالإسلام من نصوص ثابتة معتمدة، ويعرض النص الأصلي بحروفه ومرجعه ورابطه.">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f6f4ef">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مسلم · دينك بلغتك، وكل نص بمصدره</title>
+<meta name="description" content="تطبيق إسلامي مجاني: اسأل، والمصحف، والأذان، والأذكار، وهو الله، ويومك وحفظك. بلغتك، وكل نص بمصدره.">
+<meta name="theme-color" content="#192E55">
+<link rel="icon" href="img/icon.webp">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://i-muslim-site.alkhammashtalal.workers.dev/">
+<link rel="alternate" hreflang="ar" href="https://i-muslim-site.alkhammashtalal.workers.dev/?lang=ar">
+<link rel="alternate" hreflang="en" href="https://i-muslim-site.alkhammashtalal.workers.dev/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://i-muslim-site.alkhammashtalal.workers.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مسلم">
+<meta property="og:title" content="مسلم · دينك بلغتك، وكل نص بمصدره">
+<meta property="og:description" content="اسأل، والمصحف، وتعلّم الصلاة، والأذكار، وأسماء الله الحسنى. بلغتك، مجانًا، بلا إعلانات ولا حساب.">
+<meta property="og:url" content="https://i-muslim-site.alkhammashtalal.workers.dev/">
+<meta property="og:image" content="https://i-muslim-site.alkhammashtalal.workers.dev/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مسلم">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" href="/assets/icon-192.png?v=0072-add88" type="image/png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=0072-add88">
-<link rel="alternate" hreflang="ar" href="https://i-muslim-site.alkhammashtalal.workers.dev/">
-<link rel="alternate" hreflang="en" href="https://i-muslim-site.alkhammashtalal.workers.dev/en/">
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/live.css">
-<script src="/assets/live.js" defer></script>
+<link rel="stylesheet" href="tour.css">
 </head>
 <body>
-<div class="sky" aria-hidden="true"></div>
-<div class="wrap">
-  <header class="top">
-    <span></span>
-    <a class="lang" href="/en/" lang="en" hreflang="en">English</a>
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <symbol id="khatam" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l3.5 3.5H20.5v5L24 12l-3.5 3.5v5h-5L12 24l-3.5-3.5h-5v-5L0 12l3.5-3.5v-5h5z"/></symbol>
+  <symbol id="orn" viewBox="0 0 120 14"><path d="M0 7h44M76 7h44" stroke="currentColor" stroke-width=".8"/><path fill="currentColor" d="M60 0l2.2 2.2h3.1v3.1L67.5 7l-2.2 2.2v3.1h-3.1L60 14.5l-2.2-2.2h-3.1V9.2L52.5 7l2.2-2.2V1.7h3.1z"/><circle cx="48" cy="7" r="1.3" fill="currentColor"/><circle cx="72" cy="7" r="1.3" fill="currentColor"/></symbol>
+</svg>
+
+<div class="lapis" id="hero">
+  <header id="hdr">
+    <div class="wrap bar">
+      <a class="mark" href="#hero" aria-label="مسلم">مسلم</a>
+      <nav class="top" aria-label="sections">
+        <a href="#hero" data-t="nav_tour">جولة في التطبيق</a>
+        <a href="#features" data-t="nav_feat">المزايا</a>
+        <a href="#share" data-t="nav_share">شارك العلم</a>
+        <a href="#sources" data-t="nav_src">المصادر</a>
+        <a href="#get" data-t="nav_get">حمّل التطبيق</a>
+      </nav>
+      <button class="lbtn" id="langBtn" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>
+        <span id="langName">العربية</span>
+      </button>
+    </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <img src="/assets/icon-192.png" width="112" height="112" alt="">
-      <h1 class="name">مسلم</h1>
-      <p class="lead">يجيب عن أسئلة التعريف بالإسلام من نصوص ثابتة معتمدة، ويعرض النص الأصلي بحروفه ومرجعه ورابطه في مصدره.</p>
-      <!-- زر بلاي ستور ظاهر معطّلًا بلا رابط، «قيد الاختبار»، حتى يُنشر تطبيق أندرويد (الملحق 0072-add81 §2.2)؛ يكتبه
-           site/scripts/stores.mjs من site/src/stores.js. -->
-      <div class="stores">
-        <a class="btn btn-primary" data-store="app-store" href="https://apps.apple.com/app/id6822315551" rel="noopener noreferrer">حمّله من آب ستور</a>
-        <span class="btn" data-store="google-play" role="link" aria-disabled="true">بلاي ستور: قيد الاختبار</span>
-        <a class="btn" data-web href="https://i-muslim-next.alkhammashtalal.workers.dev/" rel="noopener noreferrer">افتح على الويب</a>
+  <p class="ainote" id="aiNote" hidden></p>
+  <div class="wrap hero" id="tour">
+    <div class="copy" id="heroCopy">
+      <h1 data-t="h1">دينك بلغتك، وكل نص بمصدره</h1>
+      <p class="lead" data-t="lead"></p>
+      <div class="ctas">
+        <a class="store" href="https://apps.apple.com/app/id6822315551" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.03-2.5 2.04-3.7 2.13-3.76-1.16-1.7-2.97-1.93-3.62-1.96-1.54-.16-3 .9-3.79.9-.78 0-1.98-.88-3.26-.86-1.68.03-3.23.98-4.09 2.48-1.75 3.03-.45 7.5 1.25 9.96.83 1.2 1.82 2.55 3.12 2.5 1.25-.05 1.72-.81 3.23-.81 1.5 0 1.93.81 3.25.78 1.35-.02 2.2-1.22 3.02-2.43.95-1.39 1.34-2.74 1.36-2.81-.03-.01-2.6-1-2.63-3.99zM13.9 5.27c.69-.84 1.16-2 1.03-3.16-1 .04-2.2.66-2.92 1.5-.64.74-1.2 1.92-1.05 3.06 1.11.09 2.25-.57 2.94-1.4z"/></svg>
+          <span><small data-t="as_small">حمّله من</small><b>App Store</b></span>
+        </a>
+        <a class="store web" data-web href="https://i-muslim-next.alkhammashtalal.workers.dev/" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.8 5.8 3.8 9s-1.2 6.2-3.8 9c-2.6-2.8-3.8-5.8-3.8-9S9.4 5.8 12 3z"/></svg><span><small data-t="web_small">بلا تحميل، على أي جوال</small><b data-t="web">افتحه على الويب</b></span></a>
+        <span class="store off" aria-disabled="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.2 2.6 13.6 12l-9.4 9.4c-.4-.2-.7-.7-.7-1.3V3.9c0-.6.3-1.1.7-1.3zm10.6 10.6 2.5 2.5-11 6.3 8.5-8.8zm3.7-3.7 2.6 1.5c.8.5.8 1.6 0 2l-2.6 1.5-2.8-2.8 2.8-2.2zM6.3 2l11 6.3-2.5 2.5L6.3 2z"/></svg>
+          <span><small data-t="play_state">قيد الاختبار</small><b data-t="play">بلاي ستور</b></span>
+        </span>
       </div>
-      <p class="platforms">تطبيق للآيفون، ونسخة على الويب تفتحها من أي متصفح.</p>
-    </section>
+      <button class="tourbtn" type="button" id="startTour"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span data-t="start_tour">ابدأ الجولة</span></button>
+      <ul class="vowline" id="vowline"></ul>
+    </div>
 
-    <div class="card get">
-      <img src="/assets/qr-get.svg" width="132" height="132" alt="رمز يُمسح لفتح صفحة تحميل «مسلم»">
-      <div>
-        <h2>من شاشة أخرى</h2>
-        <p>امسح الرمز بكاميرا جوالك: في الآيفون تفتح صفحة التطبيق في آب ستور، وفي غيره صفحة التحميل.</p>
+    <div class="panel" id="panel" aria-live="polite">
+      <div class="stepline" id="stepLine"></div>
+      <h2 id="pTitle"></h2>
+      <p id="pText"></p>
+      <div class="gain" id="pGain"><svg class="star"><use href="#khatam"/></svg><span></span></div>
+      <div class="ctrl">
+        <button class="pv" id="prev" type="button" aria-label="prev"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="nx" id="next" type="button"><span id="nextLbl">التالي</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button class="pl" id="play" type="button" aria-label="autoplay" aria-pressed="false"><svg id="playIc" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+      </div>
+      <div class="prog" id="prog"></div>
+      <div class="chaps" id="chaps"></div>
+    </div>
+
+    <div class="stage">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="shamsa" aria-hidden="true"></div>
+      <div class="phone" id="phone">
+        <div class="screen" id="screen" role="button" tabindex="0" aria-label="next">
+          <div class="vp" id="vp">
+            <div class="sbar" id="sbar"><span>9:41</span><span class="isl"></span><span class="ic">
+              <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+              <svg width="16" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.2-1.3C13.3 1.5 10.8.4 8 .4S2.7 1.5.8 3.3L2 4.6c1.6-1.5 3.7-2.4 6-2.4zm0 3.5c1.4 0 2.6.5 3.6 1.4l1.2-1.3C11.5 4.6 9.8 3.9 8 3.9s-3.5.7-4.8 1.9l1.2 1.3c1-.9 2.2-1.4 3.6-1.4zm0 3.5c.5 0 1 .2 1.3.5L8 11.2 6.7 9.7c.3-.3.8-.5 1.3-.5z"/></svg>
+              <svg width="27" height="13" viewBox="0 0 27 13" fill="none"><rect x=".5" y=".5" width="23" height="12" rx="3.5" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2" fill="currentColor"/><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".45"/></svg>
+            </span></div>
+            <div class="page full" id="page"></div>
+            <div class="tap" id="tap"></div>
+            <div class="finger" id="finger"></div>
+            <div class="homebar"></div>
+          </div>
+          <div class="hint" id="hint"></div>
+        </div>
       </div>
     </div>
-
-    <!-- بطاقة التاريخ الحية (الملحق 0072-add89 §1، وأولها في الصفحة بـ0072-add93): بطاقة «يومك» نفسها بقواعد التطبيق، يملؤها
-         /assets/live.js (site/live/). بلا سكربت تبقى اللوحة المعتمدة وحدها. -->
-    <section class="feature" aria-labelledby="f-date">
-      <h2 class="group" id="f-date">بطاقة التاريخ</h2>
-      <p class="group-lead">التاريخ الهجري بتقويم أم القرى، وسماء البطاقة تتبع أوقات يومك الآن، وتحتها المناسبة القادمة.</p>
-      <div class="live-day">
-        <article class="day-date" aria-label="بطاقة التاريخ">
-          <div class="dc-disc" aria-hidden="true" hidden><span class="dc-day"></span><span class="dc-month"></span><span class="dc-year"></span></div>
-          <span class="dd-corner dd-start" aria-hidden="true"></span>
-          <span class="dd-corner dd-end" aria-hidden="true"></span>
-        </article>
-        <p class="dd-under" aria-hidden="true" hidden></p>
-        <a class="dc-occasion" rel="noopener noreferrer" hidden><span class="sr-only">المناسبة: </span><span class="dc-occ-text"><span class="dc-occ-name"></span> <span class="dc-occ-when"></span></span><span class="sr-only">. يفتح دليلها من الحديث</span><svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </div>
-    </section>
-
-    <!-- «اسم الله لليوم» الحي (الملحق 0072-add89 §2): كرت التطبيق من خادمه، يبنيه /assets/live.js حين يقترب من الشاشة؛
-         ويبقى القسم مخفيًا إن لم يصل الكرت، بلا نص مكانه. -->
-    <section class="feature" aria-labelledby="f-name" hidden>
-      <h2 class="group" id="f-name">اسم الله لليوم</h2>
-      <p class="group-lead">اسم من أسماء الله الحسنى كل يوم، بدليله من القرآن أو السنة ومعناه عند العلماء، بمصادرها.</p>
-      <div class="live-name"></div>
-    </section>
-
-    <!-- أقسام المزايا (الملحق 0072-add89 §3، وترتيبها بـ0072-add93): لقطات حقيقية من التطبيق 1.1 (البناء 23 على المحاكي، 600 عرضًا). -->
-    <section class="feature" aria-labelledby="f-lesson">
-      <h2 class="group" id="f-lesson">علّمني الصلاة والوضوء</h2>
-      <p class="group-lead">خطوة بخطوة لكل صلاة من الصلوات الخمس وللوضوء، وكل خطوة بدليلها من الحديث وشرحه.</p>
-      <figure class="feature-shot"><img src="/assets/shots/06-lesson.webp" width="600" height="1304" alt="درس «علّمني الصلاة»: خطوة الركوع في صلاة الفجر، ودليلها من شرح موسوعة الأحاديث" loading="lazy" decoding="async"></figure>
-    </section>
-
-    <section class="feature" aria-labelledby="f-mushaf">
-      <h2 class="group" id="f-mushaf">المصحف بالتجويد</h2>
-      <p class="group-lead">بخط مصحف المدينة النبوية من مجمع الملك فهد، بألوان التجويد؛ تلمس الكلمة فترى أحكام تجويدها.</p>
-      <figure class="feature-shot"><img src="/assets/shots/07-mushaf.webp" width="600" height="1304" alt="المصحف: كلمة من الفاتحة ملموسة، وتحتها أحكام تجويدها بألوانها" loading="lazy" decoding="async"></figure>
-    </section>
-
-    <section class="feature" aria-labelledby="f-adhkar">
-      <h2 class="group" id="f-adhkar">الأذكار بأدلتها</h2>
-      <p class="group-lead">كل ذكر بحديثه ودرجته ومن رواه، كما في مصدره.</p>
-      <figure class="feature-shot"><img src="/assets/shots/08-adhkar.webp" width="600" height="1304" alt="أذكار الصباح: الذكر بحديثه ودرجته «صحيح» ومن رواه" loading="lazy" decoding="async"></figure>
-    </section>
-
-    <section class="feature" aria-labelledby="f-ask">
-      <h2 class="group" id="f-ask">اسأل، والجواب من المصادر</h2>
-      <p class="group-lead">الجواب نصوص من القرآن والحديث بحروفها، بمراجعها وروابطها في مصادرها. وأسئلة الفتوى يحيلها إلى الجهة المختصة.</p>
-      <figure class="feature-shot"><img src="/assets/shots/09-ask.webp" width="600" height="1304" alt="«اسأل»: سؤال عن فضل بر الوالدين، وجوابه آية بمرجعها مطابقة للمصدر" loading="lazy" decoding="async"></figure>
-    </section>
-
-    <section class="feature" aria-labelledby="f-times">
-      <h2 class="group" id="f-times">المواقيت والسنن الرواتب</h2>
-      <p class="group-lead">مواقيت الصلاة بطريقة حساب بلدك، وتحت كل صلاة سننها الرواتب قبلها وبعدها، والجمعة في يومها.</p>
-      <figure class="feature-shot"><img src="/assets/shots/10-times.webp" width="600" height="1304" alt="المواقيت يوم الجمعة، وتحت كل صلاة سننها الرواتب" loading="lazy" decoding="async"></figure>
-    </section>
-
-    <h2 class="group" id="new">الجديد في الإصدار ١٫١</h2>
-    <p class="group-lead">على الويب الآن، ويصل إلى تطبيق الآيفون مع تحديثه ١٫١.</p>
-    <ul class="shots" role="list" aria-label="لقطات من التطبيق" tabindex="0">
-        <li><img src="/assets/shots/05-times.webp" width="600" height="1304" alt="مواقيت الصلاة بطريقة بلدك، والأذان كاملًا لكل صلاة" loading="lazy" decoding="async"></li>
-        <li><img src="/assets/shots/03-ramadan.webp" width="600" height="1304" alt="رمضان: العدّ إلى الإفطار، ومواقيت الشهر لمدينتك" loading="lazy" decoding="async"></li>
-        <li><img src="/assets/shots/04-cards.webp" width="600" height="1304" alt="اصنع كروتًا من النص بمصدره، وشاركها" loading="lazy" decoding="async"></li>
-    </ul>
-    <div class="card">
-      <ul class="list">
-        <li>الأذان كاملًا لكل صلاة في صفحة المواقيت، يُسمع حين تضغطه.</li>
-        <li>مواقيت الصلاة بطريقة حساب بلدك تلقائيًا، ويمكنك تغييرها، مع تعليم وقت النهي عن النافلة.</li>
-        <li>رمضان: مواقيت الشهر ومدة الصوم كل يوم، وآخر السحور أذان الفجر، والعدّ إلى الإفطار، وأذكار الصيام. وتظهر صفحته من أول شعبان.</li>
-        <li>«اسأل» صار أدق: يفهم السؤال بلغات أكثر، ويجيب من الأحاديث الصحيحة بدرجتها وتخريجها.</li>
-        <li>تفسير ابن كثير مع الميسر والسعدي، وزر «استمع» تحت النصوص: الآية بتلاوة القارئ الذي تختاره.</li>
-        <li>«علّمني الوضوء»، و«علّمني الصلاة» لكل صلاة من الصلوات الخمس، خطوةً بخطوة بأدلتها، بالعربية والإنجليزية.</li>
-        <li>«اصنع كروت» من الآية، والإجابة، واسم الله، وقول السلف، والدروس، بثلاثة تصاميم وثلاثة مقاسات.</li>
-        <li>صفحة لكل اسم من أسماء الله الحسنى، وبطاقات اليوم، والمناسبة القادمة تحت التاريخ الهجري.</li>
-      </ul>
-      <p class="muted note">ويضيف تحديث تطبيق الآيفون ما لا يكون إلا فيه: تنبيهات الصلاة بالصوت الذي تختاره، والتذكيرات، والعدّ على شاشة القفل، وأيقونات التطبيق.</p>
-    </div>
-
-    <h2 class="group">ما تجده فيه</h2>
-    <div class="card">
-      <ul class="list">
-        <li><strong>اسأل:</strong> بلغتك، والجواب نص من القرآن أو الحديث بحروفه، ومعه مرجعه ورابط صفحته في المصدر. وإن لم يجد نصًا يطابق سؤالك قال ذلك، ولا يُنشئ نصًا من عنده.</li>
-        <li><strong>المصحف:</strong> بالتفسير الميسر وتفسير السعدي، ومعاني الآيات بلغات كثيرة من ترجمات منشورة، وتلاوات بأصوات القرّاء.</li>
-        <li><strong>الحديث:</strong> من موسوعة الأحاديث النبوية المترجمة، بدرجته وشرحه وفوائده.</li>
-        <li><strong>يومك:</strong> مواقيت الصلاة واتجاه القبلة والتقويم الهجري تُحسب على جهازك، ومعها الأذكار والمسبحة وأسماء الله الحسنى والمساجد القريبة.</li>
-      </ul>
-    </div>
-
-    <h2 class="group">ما نلتزم به</h2>
-    <div class="card soft">
-      <ul class="list">
-        <li><strong>ليس مفتيًا:</strong> أسئلة الفتوى والحالات الشخصية يحيلها إلى الجهة المختصة.</li>
-        <li><strong>لا يكتب نصًا شرعيًا من عنده:</strong> كل آية وحديث منقول من مصدره كما هو، والنص العربي الأصلي يظهر دائمًا.</li>
-        <li><strong>بلا حسابات ولا إعلانات ولا تتبع:</strong> وموقعك الدقيق يبقى على جهازك.</li>
-      </ul>
-    </div>
-
-    <nav class="links" aria-label="صفحات أخرى">
-      <a href="/privacy"><span>سياسة الخصوصية<span class="sub">ما يبقى على جهازك، وما يصل إلينا ولماذا</span></span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a href="/support"><span>الدعم<span class="sub">أسئلة شائعة، وتواصل معنا</span></span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </nav>
-  </main>
-
-  <footer class="foot">
-    <nav aria-label="صفحات الموقع">
-      <ul>
-        <li><a href="/" aria-current="page">الرئيسية</a></li>
-        <li><a href="/privacy">سياسة الخصوصية</a></li>
-        <li><a href="/support">الدعم</a></li>
-      </ul>
-    </nav>
-  </footer>
+  </div>
 </div>
+
+<div class="band" aria-hidden="true"></div>
+
+<section class="page-sec" id="features">
+  <div class="wrap">
+    <div class="sh"><h2 data-t="feat_h">كل يومك في مكان واحد</h2><p data-t="feat_p"></p><svg class="orn"><use href="#orn"/></svg></div>
+    <div class="index" id="feats"></div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"></div>
+<section class="lapis" id="share">
+  <div class="wrap center">
+    <div class="sh"><h2 data-t="share_h">شارك العلم</h2><p data-t="share_p"></p></div>
+    <div class="fan" id="bigFan"></div>
+    <div class="dname" id="dName"></div>
+    <div class="dcount" id="dCount"></div>
+    <div class="strip" id="pick"></div>
+    <a class="wa" id="waBtn" href="#" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg><span data-t="wa"></span></a>
+  </div>
+</section>
+<div class="band" aria-hidden="true"></div>
+
+<section class="page-sec" id="sources">
+  <div class="wrap folio">
+    <div>
+      <h3 data-t="src_h">كل نص بمصدره</h3>
+      <p data-t="src_p"></p>
+      <ul class="ledger" id="ledger"></ul>
+    </div>
+    <div id="vow">
+      <h3 data-t="vow_h"></h3>
+      <p data-t="vow_p"></p>
+      <ul class="vows" id="vowList"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="page-sec" id="langs">
+  <div class="wrap">
+    <div class="sh"><h2 data-t="lang_h"></h2><p data-t="lang_p"></p><svg class="orn"><use href="#orn"/></svg></div>
+    <div class="colophon" id="chipsL"></div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"></div>
+<section class="lapis" id="get">
+  <div class="wrap getgrid get">
+    <div class="painting"><img id="getArt" src="img/s/ar-welcome.webp" alt="" loading="lazy"></div>
+    <div>
+      <h2 data-t="get_h"></h2>
+      <p data-t="get_p"></p>
+      <div class="ways">
+        <a class="way" href="https://apps.apple.com/app/id6822315551" rel="noopener">
+          <span class="wayhd"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.03-2.5 2.04-3.7 2.13-3.76-1.16-1.7-2.97-1.93-3.62-1.96-1.54-.16-3 .9-3.79.9-.78 0-1.98-.88-3.26-.86-1.68.03-3.23.98-4.09 2.48-1.75 3.03-.45 7.5 1.25 9.96.83 1.2 1.82 2.55 3.12 2.5 1.25-.05 1.72-.81 3.23-.81 1.5 0 1.93.81 3.25.78 1.35-.02 2.2-1.22 3.02-2.43.95-1.39 1.34-2.74 1.36-2.81-.03-.01-2.6-1-2.63-3.99zM13.9 5.27c.69-.84 1.16-2 1.03-3.16-1 .04-2.2.66-2.92 1.5-.64.74-1.2 1.92-1.05 3.06 1.11.09 2.25-.57 2.94-1.4z"/></svg><span><b>App Store</b><small data-t="as_for">للآيفون</small></span></span>
+          <img class="qr" src="img/qr-appstore.svg" alt="" width="140" height="140">
+          <em data-t="qr">امسح الرمز</em>
+        </a>
+        <a class="way" data-web href="https://i-muslim-next.alkhammashtalal.workers.dev/" rel="noopener">
+          <span class="wayhd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.8 5.8 3.8 9s-1.2 6.2-3.8 9c-2.6-2.8-3.8-5.8-3.8-9S9.4 5.8 12 3z"/></svg><span><b data-t="web">افتحه على الويب</b><small data-t="web_small">بلا تحميل، على أي جوال</small></span></span>
+          <img class="qr" src="img/qr-web.svg" alt="" width="140" height="140">
+          <em data-t="qr">امسح الرمز</em>
+        </a>
+      </div>
+      <div class="webad">
+        <h3 data-t="web_ad_h"></h3>
+        <ul id="webFeats"></ul>
+        <p data-t="web_ad_tail"></p>
+        <p class="webnot" data-t="web_ad_not"></p>
+      </div>
+      <div class="playrow" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.2 2.6 13.6 12l-9.4 9.4c-.4-.2-.7-.7-.7-1.3V3.9c0-.6.3-1.1.7-1.3zm10.6 10.6 2.5 2.5-11 6.3 8.5-8.8zm3.7-3.7 2.6 1.5c.8.5.8 1.6 0 2l-2.6 1.5-2.8-2.8 2.8-2.2zM6.3 2l11 6.3-2.5 2.5L6.3 2z"/></svg><b data-t="play">بلاي ستور</b><span class="tag" data-t="play_state">قيد الاختبار</span></div>
+    </div>
+  </div>
+</section>
+<div class="band" aria-hidden="true"></div>
+
+<footer>
+  <div class="wrap foot">
+    <div class="brand" aria-label="i"><img src="img/logo-i.png" alt=""><img src="img/logo-palm.png" alt=""></div>
+    <nav>
+      <a href="https://i-muslim-site.alkhammashtalal.workers.dev/privacy" data-t="f_priv">الخصوصية</a>
+      <a href="https://i-muslim-site.alkhammashtalal.workers.dev/support" data-t="f_sup">الدعم</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog id="langDlg">
+  <div class="dlg-h"><span data-t="lang_choose">لغة الموقع</span><button type="button" id="dlgX" aria-label="close">✕</button></div>
+  <div class="dlg-s"><input id="dlgQ" type="search" autocomplete="off"></div>
+  <div class="dlg-l" id="dlgL"></div>
+</dialog>
+
+<script src="app.js"></script>
 </body>
 </html>

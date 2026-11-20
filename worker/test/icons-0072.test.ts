@@ -54,11 +54,17 @@ describe('the web and site icons: the approved app icon scaled down (add-on 0072
   })
 
   it('the icon links and the manifest carry the new ?v=', () => {
-    for (const f of ['index.html', 'en/index.html', 'support.html', 'en/support.html', 'privacy.html', 'en/privacy.html', '404.html', 'en/404.html']) {
+    for (const f of ['support.html', 'en/support.html', 'privacy.html', 'en/privacy.html', '404.html', 'en/404.html']) {
       const html = read(`site/public/${f}`)
       expect(html, f).toContain(`<link rel="icon" href="/assets/icon-192.png${V}" type="image/png">`)
       if (!f.endsWith('404.html')) expect(html, f).toContain(`<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png${V}">`)
     }
+    // The home page of add-on 0072-add209 (the tour, as Talal approved it) links its own icon file and the site's
+    // apple-touch-icon, with no ?v=; en/index.html is gone (/en/ redirects to /?lang=en).
+    const home = read('site/public/index.html')
+    expect(home).toContain('<link rel="icon" href="img/icon.webp">')
+    expect(home).toContain('<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">')
+    expect(fs.existsSync(path.join(ROOT, 'site/public/en/index.html'))).toBe(false)
     const web = read('web/index.html')
     expect(web).toContain(`<link rel="icon" type="image/png" href="/icons/icon-192.png${V}" />`)
     expect(web).toContain(`<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png${V}" />`)

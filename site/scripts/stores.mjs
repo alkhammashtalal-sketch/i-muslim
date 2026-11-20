@@ -1,5 +1,6 @@
-// Writes the Play Store button of the four pages that carry it from site/src/stores.js (add-on 0072-add81 §2.2; its
-// name «بلاي ستور», add-on 0072-add179 §3):
+// Writes the Play Store button of the two old download pages that carry it from site/src/stores.js (add-on 0072-add81
+// §2.2; its name «بلاي ستور», add-on 0072-add179 §3). The home page of add-on 0072-add209 (index.html, app.js, i18n/)
+// has its own Play Store pill, outside this script:
 //   node site/scripts/stores.mjs
 // Run it once after setting PLAY_STORE_URL there, the one line that flips the Play Store on: the disabled
 // «بلاي ستور: قيد الاختبار» becomes «حمّله من بلاي ستور», a link to the store. worker/test/site-get-0072.test.ts fails
@@ -11,8 +12,6 @@ import { playButton } from '../src/stores.js'
 
 const PUBLIC = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../public')
 export const STORE_PAGES = [
-  ['index.html', 'ar'],
-  ['en/index.html', 'en'],
   ['get.html', 'ar'],
   ['en/get.html', 'en'],
 ]
