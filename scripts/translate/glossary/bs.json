@@ -2209,6 +2209,30 @@
    "render": "Zekerija",
    "back": "Zakariyya",
    "how": "transliteration"
+  },
+  "name.aamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "El-E'meš",
+   "back": "al-A'mash",
+   "how": "transliteration"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Šekik",
+   "back": "Shaqiq",
+   "how": "transliteration"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abū Wāʾil",
+   "render": "Ebu Vail",
+   "back": "Abu Wa'il",
+   "how": "transliteration"
   }
  },
  "templates": {
