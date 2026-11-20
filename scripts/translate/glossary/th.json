@@ -2012,6 +2012,13 @@
    "render": "อัฏ-เฏาะบะรอนีย์",
    "back": "at-Tabarani",
    "note": "added in the Opus review of the names sharh (th): the person check reads only «name.» entries, and the cards name this person without one (decision 157)"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "มุญาฮิด",
+   "back": "Mujahid",
+   "note": "added in the Opus review of the names sharh (th): cards 55 and 70 name Mujahid, the checker reads only «name.» entries (decision 157)"
   }
  },
  "templates": {
