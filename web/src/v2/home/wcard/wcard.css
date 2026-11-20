@@ -90,7 +90,7 @@ button.wc {
   height: 100%;
   pointer-events: none;
 }
-.wc-sky > :not(.wc-stars):not(.wc-light) {
+.wc-sky > :where(:not(.wc-stars):not(.wc-light)) {
   position: relative;
 }
 @keyframes wc-twinkle {
@@ -126,6 +126,20 @@ button.wc {
   font-weight: 600;
   line-height: 1.5;
   color: #e2c27c;
+}
+/* The veil behind a small line on the sky (add-on 0072-add220 §4's veil, at a line's size): a soft darker sky, so the
+ * gold keeps 4.5:1 where the time's light and the shamsa's halo brighten the lapis. */
+.wc-skyline.is-veiled,
+.wc-namesky .wc-skyline,
+.wc-prayer-top .wc-skyline {
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 999px;
+  background: rgba(12, 24, 62, 0.42);
+  box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.42);
+}
+.wc-namesky .wc-skyline {
+  margin-inline: auto;
 }
 /* The later-page header (sky 66 × s at the widget's scale, 80 px on the board): the title and its line centred, the
  * stars kept off their middle 60 %. */
@@ -314,8 +328,8 @@ button.wc {
   background: var(--wc-lapis);
   color: #f3ead6;
 }
-/* «التالي»'s chevron points to the reading's end: left in Arabic, right otherwise. */
-[dir='ltr'] .wc-flip {
+/* «التالي»'s chevron points to the reading's end: left in Arabic, right otherwise (WCard.tsx ChevronNext). */
+.wc-flip.is-ltr {
   transform: scaleX(-1);
 }
 .wc-dots {
@@ -523,7 +537,7 @@ button.wc {
   color: #1b3466;
 }
 .sc-shortcuts.yd-kgrid.is-ringed {
-  padding: 4px 0 0;
+  padding: 4px 8px 0;
   border: 0;
   background: none;
   box-shadow: none;
@@ -671,12 +685,12 @@ button.wc {
   flex-direction: column;
   align-items: center;
   flex: 1 1 0;
-  min-width: 3.4rem;
+  min-width: 3rem;
   padding: 6px 0;
 }
 .wc-prayer-chip {
   flex: 1.75 1 0;
-  min-width: 6.5rem;
+  min-width: 6rem;
   padding: 6px 4px;
   border-radius: 14px;
   background: linear-gradient(180deg, #ecd08e, #c9a04e);

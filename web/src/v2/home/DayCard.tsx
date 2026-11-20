@@ -528,7 +528,7 @@ function HadithBody({ h, split, tr, m2 }: { h: HadithPair['ar']; split: { intro:
         {split.intro ? `${split.intro} ${split.body}` : split.body}
       </span>
       <span className="wc-grade" style={{ marginTop: 10 }}>
-        <GradeBadge h={h} />
+        {h.grade && (isWeak(h) ? <GradeBadge h={h} /> : <Badge lang="ar">{h.grade}</Badge>)}
         {h.attribution && (
           <span className="wc-meta" lang="ar" dir="rtl">
             {h.attribution}

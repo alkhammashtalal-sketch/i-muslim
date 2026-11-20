@@ -135,8 +135,12 @@ export const Chevron = ({ up = false, size = 18 }: { up?: boolean; size?: number
     <path d={up ? 'M6 15l6-6 6 6' : 'M6 9l6 6 6-6'} />
   </svg>
 )
-export const ChevronNext = () => (
-  <svg className="wc-flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+export function ChevronNext() {
+  const { lang } = useI18n()
+  return <ChevronNextIn ltr={langDir(lang) !== 'rtl'} />
+}
+const ChevronNextIn = ({ ltr }: { ltr: boolean }) => (
+  <svg className={`wc-flip${ltr ? ' is-ltr' : ''}`} width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
     <path d="M15 6l-6 6 6 6" />
   </svg>
 )
