@@ -152,7 +152,9 @@ describe('§2 the hadith of the day outside Arabic', () => {
     for (const l of HADITH_LANGS.filter((x) => x !== 'ar')) {
       expect((dayLangs.langs as Record<string, string>)[l], l).toBeTruthy()
       const seqs = daySeqsIn(l)
-      expect(seqs.length, l).toBeGreaterThan(50)
+      // HadeethEnc's six of the 16 with the English interface (add-on 0072-add216 §1) have fewer (ak 45, yao 47): the
+      // cycle repeats over them, never a hadith they do not have
+      expect(seqs.length, l).toBeGreaterThan(['ak', 'ln', 'mos', 'om', 'rn', 'yao'].includes(l) ? 40 : 50)
       expect([...seqs].sort((a, b) => a - b)).toEqual(seqs)
       for (const s of seqs) expect(s).toBeLessThan(dayLangs.n)
       for (const s of [...dayConfig.long_seq, ...dayConfig.exclude_seq]) expect(seqs).not.toContain(s)

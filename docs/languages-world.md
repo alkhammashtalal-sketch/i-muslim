@@ -227,33 +227,37 @@
   - في `scripts/anylang/extra-langs.json` كتلة `englishUi` بالست عشرة، ومنها يكتب `scripts/anylang/world-langs-build.mjs` العلَم `englishUi` ويجعلها `listed`. فالقائمة **128 لغة** (112 + 16)، و127 غير العربية.
   - **الواجهة إنجليزية، ولا استدعاء مدفوع:** `isPaidWorldLang` في `shared/world-langs.ts` يردّ عنها مسارات الطبقة كلها (الحزمة، وأجزاء الواجهة، والنص والشرح عند الطلب) بـ`bad_input` قبل أي نموذج أو صف، ولا يأخذها التسخين (`PAID_WORLD`، 80 لغة كما كانت)، ولا يُكتب بها «اشرح لي بلغتي». فليست من الـ35$ ولا من الـ50$.
   - **في التطبيق:** لا حزمة ولا تخطيط ولا نص آلي؛ الواجهة إنجليزية من اليسار إلى اليمين، والمحتوى بلغتها. وفي الإعدادات «اللغة المساندة» وسطر الآية والحديث، بلا زر «بلّغنا عن خطأ في الترجمة الآلية».
+  - **أول فتح:** جوال بإحدى السبع التي جاءت معانيها بـadd216 (dag وilp وkbd وko وlg وluy وyao) يفتح بالإنجليزية واجهةً ومحتوى (`ENGLISH_UI_216` في `web/src/v2/lang/first-run.ts`)، ويختار القارئ لغته من القائمة. والتسع التي من add60 باقية على add62 §2: معانيها بلغتها والواجهة إنجليزية.
   - **القائمة:** كل لغة باسمها في نفسها. والإنكو (nqo) بخطها من اليمين إلى اليسار في القائمة وفي المعاني، والواجهة إنجليزية.
 - **المحتوى لكل لغة** (معاني QuranEnc كلها 6,236 آية؛ الحديث من HadeethEnc حيث في التطبيق صفوفه؛ حصن المسلم من IslamHouse حيث بُني ملفه):
 
 | الرمز | اسمها | معاني القرآن (QuranEnc) | الحديث | حصن المسلم | الدرجة |
 | --- | --- | --- | --- | --- | --- |
-| `aa` | Qafar | `afar_hamza` (add60) | بالعربية | له مادة (886880)، لم يُبنَ | ب |
-| `ak` | Akan | `asante_harun` (add60) | في الموسوعة، لم يُجلب | — | أ |
+| `aa` | Qafar | `afar_hamza` (add60) | بالعربية | 21 ذكرًا (886880، PDF) | ب |
+| `ak` | Akan | `asante_harun` (add60) | 73 حديثًا بلغتها (v1.20.0) | — | أ |
 | `dag` | Dagbanli | `dagbani_ghatubo` 1.0.0 (جديد) | بالعربية | — | ب |
 | `ff` | Pulaar | `fulani_rwwad` (add60) | 182 حديثًا بلغتها | — | أ |
-| `ilp` | Iranun | `iranun_sarro` 1.0.1 (جديد) | بالعربية | له مادة (2332)، لم يُبنَ | ب |
-| `kbd` | Адыгэбзэ | `circassian_rwwad` 1.0.1 (جديد؛ في QuranEnc السور 1–3 وحدها، 640 آية، وما بعدها Sahih International) | بالعربية | له مادة (196561)، لم يُبنَ | ب |
-| `ko` | 한국어 | `korean_hamid` 1.0.5 (جديد؛ لا `korean_rwwad` 1.0.11، لأن السور 14–35 فيه بلا نص، 1,955 آية) | بالعربية | له مادة (2839838)، لم يُبنَ | ب |
-| `lg` | Luganda | `luganda_foundation` 1.0.2 (جديد) | بالعربية | له مادة (1594)، لم يُبنَ | ب |
-| `ln` | Lingála | `lingala_zakaria` (add60) | في الموسوعة، لم يُجلب | — | أ |
+| `ilp` | Iranun | `iranun_sarro` 1.0.1 (جديد) | بالعربية | 50 ذكرًا (2332، DOC) | ب |
+| `kbd` | Адыгэбзэ | `circassian_rwwad` 1.0.1 (جديد؛ في QuranEnc السور 1–3 وحدها، 640 آية، وما بعدها Sahih International) | بالعربية | 40 ذكرًا (196561، DOC) | ب |
+| `ko` | 한국어 | `korean_hamid` 1.0.5 (جديد؛ لا `korean_rwwad` 1.0.11، لأن السور 14–35 فيه بلا نص، 1,955 آية) | بالعربية | 50 ذكرًا (2839838، PDF) | ب |
+| `lg` | Luganda | `luganda_foundation` 1.0.2 (جديد) | بالعربية | موقوف (1594: صور بلا طبقة نص) | ب |
+| `ln` | Lingála | `lingala_zakaria` (add60) | 127 حديثًا بلغتها (v1.18.0) | — | أ |
 | `luy` | Luluhia | `luhya_center` 1.0.3 (جديد) | بالعربية | — | ب |
 | `mdh` | Magindanawn | `maguindanao_rwwad` (add60) | بالعربية | — | ب |
-| `mos` | Mòoré | `moore_rwwad` (add60) | في الموسوعة، لم يُجلب | — | أ |
-| `nqo` | ߒߞߏ | `ankobambara_dayyan` (add60) | بالعربية | له مادة (270122)، لم يُبنَ | ب |
-| `om` | Oromoo | `oromo_rwwad` (add60) | في الموسوعة، لم يُجلب | له مادة (2819940)، لم يُبنَ | أ |
-| `rn` | Ikirundi | `ikirundi_gehiti` (add60) | في الموسوعة، لم يُجلب | — | أ |
-| `yao` | Ciyaawo | `yaw_silika` 1.0.3 (جديد) | في الموسوعة، لم يُجلب | — | أ |
+| `mos` | Mòoré | `moore_rwwad` (add60) | 723 حديثًا بلغتها (v1.30.0) | — | أ |
+| `nqo` | ߒߞߏ | `ankobambara_dayyan` (add60) | بالعربية | موقوف (270122: إنكو بحروف عربية) | ب |
+| `om` | Oromoo | `oromo_rwwad` (add60) | 567 حديثًا بلغتها (v1.25.0) | 56 ذكرًا (2819940، DOCX) | أ |
+| `rn` | Ikirundi | `ikirundi_gehiti` (add60) | 185 حديثًا بلغتها (v1.7.0) | — | أ |
+| `yao` | Ciyaawo | `yaw_silika` 1.0.3 (جديد) | 79 حديثًا بلغتها (v1.11.0) | — | أ |
 
 - **المفاتيح السبعة الجديدة** خارج القائمة الرسمية وتخدمها `/translation/sura`، وأُخذت من مسح الصفحة الرئيسية (§1) كما أُخذ الروسي والإيطالي (add158): `KEYS_216` في `scripts/ingest/quranenc-fetch.mjs`، ثم `data/processed/meanings-add216.jsonl` (`quranenc-build.mjs --add216`)، ثم `ayah_translations-add216.sql` (`load-translations.mjs --add216`). والمترجم من عنوان البطاقة، والإيراني من سطر «Translated by» لأن عنوانه بلا اسم. وفي الملف 38,056 صفًا: ست لغات كاملة، والشركسية 640.
 - **أسماء اللغات السبع** في `data/served-langs.json` من CLDR حيث له اسم، وما ليس فيه (الدغبانية والإيرانونية كلها، واسم الشركسية والياؤو في نفسيهما، والعربي كما في المصادر) في `QURANENC_NAMES` بـ`scripts/daily/served-langs-build.mjs`.
-- **وما لم يُبنَ بعد** (خارج «العمل الخفيف» في الأمر، ويعرض التطبيق ما يعرضه لكل لغة بلا نص):
-  - **الحديث:** `node scripts/ingest/hadeethenc-fetch.mjs --langs ak,ln,mos,om,rn,yao`، ثم بناء `hadith.jsonl` وتحميله على next.
-  - **حصن المسلم:** مواد IslamHouse السبع أعلاه بـ`islamhouse-hisn-fetch.mjs` و`islamhouse-hisn-build.py` ومطابقتها كما في اللغات الثلاث والعشرين.
+- **الحديث وحصن المسلم (القرار 235 (ب)، 20 نوفمبر):**
+  - **الحديث:** `hadeethenc-fetch.mjs --langs ak,ln,mos,om,rn,yao` بطلب كل 1.1 ثانية (1,820 طلبًا، لا خطأ)، ثم `hadeethenc-build.mjs --add216` في ملفين لها وحدها (`data/processed/hadith-add216.jsonl`، 1,754 صفًا كلها صحيح أو حسن، و`hadith_weak-add216.jsonl` فارغ)، فلم يُعَد بناء `hadith.jsonl` الذي تقرؤه اللغات الأخرى. ثم `load-hadith.mjs --langs ak,ln,mos,om,rn,yao --out hadith-langs-add216.sql` (160 جملة، 12.2 ميغابايت، أكبرها 80,249 بايت، كلها `INSERT OR REPLACE` بالمفتاح، ومعها أسئلة «تأكد من فهمك»). والست في `HADITH_LANGS` (`worker/src/hadith.ts`)، فصفحة الحديث وحديث اليوم والودجات بلغتها، وحديث اليوم من أحاديثها وحدها (`hadith-day-langs.json`: ak 45، ln 82، mos 334، om 271، rn 111، yao 47). والفولانية (ff) كما كانت، 182.
+  - **حصن المسلم:** `islamhouse-hisn-fetch.mjs --items … --manifest MANIFEST-add216.json`، ثم النص (`islamhouse-hisn-text.py <root> aa ilp kbd ko lg nqo om`)، ثم `islamhouse-hisn-build.py --only aa,ilp,kbd,ko,om` (التقرير في `hisn-1.3/report-add216.json`). كل ذكر بنصه العربي، وبرقمه حيث ترقّم الطبعة كالأصل العربي (aa وilp وko وom). والملفات في `data/hisn-meanings/` يقرؤها التطبيق بلغة المحتوى، وهي اللغة نفسها.
+  - **موقوفان، وما حدث بالضبط:**
+    - **lg 1594** (`lg_hisn_muslim.pdf`، 4.6 ميغابايت): 320 صفحة بلا طبقة نص، صور مطبوعة. لم يُعمل OCR (خارج العمل الخفيف)، ولم يُبحث عن مصدر آخر.
+    - **nqo 270122** (`nk_hisn_almuslim.doc`): نص الإنكو مكتوب بحروف عربية بخط قديم (لا حرف إنكو واحد فيه، وعنوان المادة نفسه في IslamHouse كذلك: «وبَةاَحى ق اَماغب…»)، وملف PDF المادة نفسها لا يعطي نصًا. فلا يُقرأ ولا يُطابق.
   - **وتحميل المعاني على next:** `ayah_translations-add216.sql` على D1 `imuslim-next` قبل نشر الكود أو معه، وإلا ظهرت Sahih International مكانها حتى يُحمَّل.
 - **ومعها wo وbm:** في HadeethEnc وحده، بلا معانٍ في QuranEnc، فليستا من الست عشرة.
 

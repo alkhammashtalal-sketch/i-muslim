@@ -43,6 +43,8 @@ const MEANINGS_ADD158 = PROC('meanings-add158.jsonl')
 const MEANINGS_ADD216 = PROC('meanings-add216.jsonl')
 const HADITH = PROC('hadith.jsonl')
 const HADITH_WEAK = PROC('hadith_weak.jsonl')
+// HadeethEnc's six of the 16 (add-on 0072-add216 §1), built apart (hadeethenc-build.mjs --add216); read when present
+const HADITH_216 = [PROC('hadith-add216.jsonl'), PROC('hadith_weak-add216.jsonl')].filter((f) => fs.existsSync(f))
 const MOKHTASAR = P('data/raw/quranenc-mokhtasar')
 const OUT = P('data/served-langs.json')
 
@@ -127,7 +129,7 @@ for (const key of Object.keys(manifest.keys)) {
 // 4. HadeethEnc rows per language (both files: what load-hadith.mjs loads on next), how many carry an explanation,
 // and which ids those are; the hadiths shown in Arabic are the Arabic rows.
 const hadith = new Map() // lang → { rows, explained, ids: Set of the ids with an explanation }
-for (const file of [HADITH, HADITH_WEAK])
+for (const file of [HADITH, HADITH_WEAK, ...HADITH_216])
   for await (const r of lines(file)) {
     const h = hadith.get(r.lang) ?? { rows: 0, explained: 0, ids: new Set() }
     h.rows++

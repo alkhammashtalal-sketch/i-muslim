@@ -19,6 +19,8 @@ import { handleAnylang } from '../src/anylang/routes'
 import { handleWarm, markPassed } from '../src/anylang/warm'
 import { explainLangOk } from '../src/explain'
 import { MEANING_LANGS } from '../src/meaning'
+import { daySeqsIn, HADITH_LANGS, langOf } from '../src/hadith'
+import { ADD216 } from '../../scripts/ingest/lib/hadeethenc-langs.mjs'
 import { KEYS, KEYS_216, KEYS_ADD60 } from '../../scripts/ingest/quranenc-fetch.mjs'
 import { activateWorld } from '../../web/src/anylang/overlay'
 import { contentDir, isServed, MEANINGS_ONLY, nativeName, servedRows, worldRows } from '../../web/src/v2/lang/served'
@@ -184,11 +186,21 @@ describe('the content: the language’s own human translation where there is one
       expect(row(c).meanings, c).toBe(true)
     }
   })
-  it('the hadiths: HadeethEnc’s rows where the app has them (Fula), else the badge says they are in Arabic', () => {
+  it('the hadiths: HadeethEnc’s rows where the app has them, else the badge says they are in Arabic', () => {
+    // Fula among the 21 of reply 0033-add2; ak, ln, mos, om, rn and yao since decision 235 (ب) (ADD216, fetched
+    // 20 November 2026, data/processed/hadith-langs-add216.sql for next); the other nine are not in HadeethEnc
+    const OWN: Record<string, number> = { ak: 73, ln: 127, mos: 723, om: 567, rn: 185, yao: 79 }
+    expect([...ADD216].sort()).toEqual(Object.keys(OWN).sort())
     for (const c of SIXTEEN) {
       const s = SERVED.get(c)!
       if (s.hadith.explained > 0) expect(s.badges, c).not.toContain('hadith-ar')
       else expect(s.badges, c).toContain('hadith-ar')
+      // the worker serves a language's own rows (GET /api/hadith/:id?lang=, the day, the widgets) only when listed
+      expect((HADITH_LANGS as readonly string[]).includes(c), c).toBe(c === 'ff' || c in OWN)
+      expect(langOf(c), c).toBe(c === 'ff' || c in OWN ? c : 'ar')
+      if (c in OWN) expect(s.hadith.rows, c).toBe(OWN[c])
+      // the day's hadith in the language: only among those it has (hadith-day-langs.json)
+      if (c === 'ff' || c in OWN) expect(daySeqsIn(c).length, c).toBeGreaterThan(40)
     }
     expect(SERVED.get('ff')!.hadith.explained).toBeGreaterThan(0)
   })

@@ -9,7 +9,11 @@
  },
  "tafsir": null,
  "saadi": null,
- "hadith": null,
+ "hadith": {
+  "rows": 73,
+  "explained": 73,
+  "version": null
+ },
  "wbw": null,
  "muyassarMt": 0,
  "audit": null
