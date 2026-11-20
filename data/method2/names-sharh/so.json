@@ -1213,7 +1213,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ibrahim, nabadgelyo korkiisa ha ahaato, wuxuu yidhi: «Markaan bukoodo, Isagaa (Alle) I bogsiya», wuxuuna cudurka isu nisbeeyay edeb darteed.",
+     "tr": "Ibrahim, nabadi korkiisa ha ahaatee, wuxuu yidhi: «Markaan bukoodo, Isagaa (Alle) I bogsiya», wuxuuna cudurka isu nisbeeyay edeb darteed.",
      "quotes": [
       {
        "kind": "human",
@@ -1242,7 +1242,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: 26:80 bracket «(Alle)» only names who «Isagaa» is; kept. «bukaanka» (the patient) corrected to «cudurka» (the illness) | changes: item: «bukaanka» → «cudurka»"
+      "note": "item: 26:80 bracket «(Alle)» only names who «Isagaa» is; kept. «bukaanka» (the patient) corrected to «cudurka» (the illness) | changes: item: «bukaanka» → «cudurka»; decision 228(ب): «عليه السلام» in HadeethEnc Somali's form «nabadi korkiisa ha ahaatee» (was «nabadgelyo korkiisa ha ahaato»)"
      }
     },
     {
@@ -1327,7 +1327,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 5542",
      "url": "https://hadeethenc.com/ar/browse/hadith/5542",
-     "tr": "Hanuunka Nabiga (naxariis iyo nabadi korkiisa ha ahaatee) waxaa ka mid ah daaweynta ruqyada shareeciga ah ee Qur'aanka iyo ducooyinka wanaagsan, wuxuuna (naxariis iyo nabadi korkiisa ha ahaatee) isaga ruqeeyay marka uu buko, sidoo kale wuxuu ruqeeyay kuwa ka cabanaya xanuun ehelkiisa iyo kuwa kale.",
+     "tr": "Hanuunka Nabiga (nabadgelyo iyo naxariis Allaha siiyee) waxaa ka mid ah daaweynta ruqyada shareeciga ah ee Qur'aanka iyo ducooyinka wanaagsan, wuxuuna (nabadgelyo iyo naxariis Allaha siiyee) isaga ruqeeyay marka uu buko, sidoo kale wuxuu ruqeeyay kuwa ka cabanaya xanuun ehelkiisa iyo kuwa kale.",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -1338,7 +1338,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -4916,7 +4916,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص169",
      "url": "https://shamela.ws/book/10090/26#p2",
-     "tr": "Nabiga (naxariis iyo nabadi korkiisa ha ahaatee) wuxuu u sharxay si dhammaystiran oo cad, wuxuuna yidhi: «أنت الأول فليس قبلك شيء»",
+     "tr": "Nabiga (nabadgelyo iyo naxariis Allaha siiyee) wuxuu u sharxay si dhammaystiran oo cad, wuxuuna yidhi: «أنت الأول فليس قبلك شيء»",
      "quotes": [
       {
        "kind": "arabic",
@@ -4938,7 +4938,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -6078,7 +6078,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص169",
      "url": "https://shamela.ws/book/10090/26#p2",
-     "tr": "Nabiga (naxariis iyo nabadi korkiisa ha ahaatee) wuxuu u sharxay si dhammaystiran oo cad, wuxuuna yidhi: «أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء، وأنت الظاهر فليس فوقك شيء، وأنت الباطن فليس دونك شيء»",
+     "tr": "Nabiga (nabadgelyo iyo naxariis Allaha siiyee) wuxuu u sharxay si dhammaystiran oo cad, wuxuuna yidhi: «أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء، وأنت الظاهر فليس فوقك شيء، وأنت الباطن فليس دونك شيء»",
      "quotes": [
       {
        "kind": "arabic",
@@ -6100,7 +6100,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -7527,7 +7527,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Nabigu (naxariis iyo nabadi korkiisa ha ahaatee) wuxuu badiyi jiray istighfaarka, isagoo ummaddiisa baraya.",
+     "tr": "Nabigu (nabadgelyo iyo naxariis Allaha siiyee) wuxuu badiyi jiray istighfaarka, isagoo ummaddiisa baraya.",
      "quotes": [],
      "basis": {
       "ar": "على أنه صلى الله عليه وسلم كان فعله ذلك تعليمًا لأمته، وإرشادًا لهم إلى طريق الاستغفار",
@@ -7547,7 +7547,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "changes: basis: «uu falkiisa taas» → «falkiisaas»; «ku sameeyay baridda» → «uu ahaa barid»; «hagidda iyaga» → «ku hagid»; decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "changes: basis: «uu falkiisa taas» → «falkiisaas»; «ku sameeyay baridda» → «uu ahaa barid»; «hagidda iyaga» → «ku hagid»; decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -7656,7 +7656,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 65925",
      "url": "https://hadeethenc.com/ar/browse/hadith/65925",
-     "tr": "Waxaa la jecel yahay in istighfaarka la badiyo, sababtuna waa in Nabigu (naxariis iyo nabadi korkiisa ha ahaatee) inkastoo si hubaal ah loo dhaafay, uu hal fadhi ku istighfaari jiray boqol jeer",
+     "tr": "Waxaa la jecel yahay in istighfaarka la badiyo, sababtuna waa in Nabigu (nabadgelyo iyo naxariis Allaha siiyee) inkastoo si hubaal ah loo dhaafay, uu hal fadhi ku istighfaari jiray boqol jeer",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -7667,7 +7667,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -7808,7 +7808,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Markii Yaqub (nabadgelyo korkiisa ha ahaato) uu u baqay wiilkiisa, kuma kalsoonaan ballamaha wiilashiisa, wuxuuse ku kalsoonaaday ilaalinta Allaah.",
+     "tr": "Markii Yaqub (nabadi korkiisa ha ahaatee) uu u baqay wiilkiisa, kuma kalsoonaan ballamaha wiilashiisa, wuxuuse ku kalsoonaaday ilaalinta Allaah.",
      "quotes": [],
      "basis": {
       "ar": "فلا أثق بالتزامكم وحفظكم، وإنما أثق بالله تعالى",
@@ -7828,7 +7828,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "changes: item: «Marka» → «Markii»; «ubadkiisa, ma aamini wacdiyada» → «wiilkiisa, kuma kalsoonaan ballamaha»; «wuxuuna aamiday» → «wuxuuse ku kalsoonaaday» | basis: «aamino» → «kalsooni»; «waxaan se» → «waxaanse»; «aamina» → «kalsoonahay»"
+      "note": "changes: item: «Marka» → «Markii»; «ubadkiisa, ma aamini wacdiyada» → «wiilkiisa, kuma kalsoonaan ballamaha»; «wuxuuna aamiday» → «wuxuuse ku kalsoonaaday» | basis: «aamino» → «kalsooni»; «waxaan se» → «waxaanse»; «aamina» → «kalsoonahay»; decision 228(ب): «عليه السلام» in HadeethEnc Somali's form «nabadi korkiisa ha ahaatee» (was «nabadgelyo korkiisa ha ahaato»)"
      }
     },
     {
@@ -8258,7 +8258,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Haddaba mar kasta oo addoonku badiyo raacitaanka Rasuulka (naxariis iyo nabadi korkiisa ha ahaatee) iyo cibaadada Allaah, waxaa u kordha ku filnaanshaha Allaah.",
+     "tr": "Haddaba mar kasta oo addoonku badiyo raacitaanka Rasuulka (nabadgelyo iyo naxariis Allaha siiyee) iyo cibaadada Allaah, waxaa u kordha ku filnaanshaha Allaah.",
      "quotes": [],
      "basis": {
       "ar": "فكفاية الله لعبده بحسب ما قام به في متابعة الرسول ظاهراً وباطناً، وقيامه بعبودية الله تعالى",
@@ -8278,7 +8278,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "changes: item: «waxay kordhisaa» → «waxaa u kordha»; «Allaah ee uu u leeyahay.» → «Allaah.» | basis: «waa sida» → «wuxuu ku xiran yahay inta»; «ugu taagan yahay» → «ka fuliyo»; «Rasuulka muuqda» → «Rasuulka, muuqaal»; «qarsoon,» → «qarsoodiba,»; «» → «inta uu»; «dhaqankiisa» → «fuliyo»; decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "changes: item: «waxay kordhisaa» → «waxaa u kordha»; «Allaah ee uu u leeyahay.» → «Allaah.» | basis: «waa sida» → «wuxuu ku xiran yahay inta»; «ugu taagan yahay» → «ka fuliyo»; «Rasuulka muuqda» → «Rasuulka, muuqaal»; «qarsoon,» → «qarsoodiba,»; «» → «inta uu»; «dhaqankiisa» → «fuliyo»; decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -24290,7 +24290,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Zakariyya, nabadgelyo korkiisa ha ahaato, wuxuu ku baryay magacan: «Adigaana u Kheyr roon cid wax dhaxasha (u hadha)».",
+     "tr": "Zakariyya, nabadi korkiisa ha ahaatee, wuxuu ku baryay magacan: «Adigaana u Kheyr roon cid wax dhaxasha (u hadha)».",
      "quotes": [
       {
        "kind": "human",
@@ -24318,7 +24318,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: as 77.meaning.2"
+      "note": "basis: as 77.meaning.2; decision 228(ب): «عليه السلام» in HadeethEnc Somali's form «nabadi korkiisa ha ahaatee» (was «nabadgelyo korkiisa ha ahaato»)"
      }
     },
     {
@@ -26088,7 +26088,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dadku way kala duwan yihiin deeqsinimadiisa ay ku helaan sida ay u fuliyaan cibaadadiisa iyo raacitaankooda Nabiga (naxariis iyo nabadi korkiisa ha ahaatee).",
+     "tr": "Dadku way kala duwan yihiin deeqsinimadiisa ay ku helaan sida ay u fuliyaan cibaadadiisa iyo raacitaankooda Nabiga (nabadgelyo iyo naxariis Allaha siiyee).",
      "quotes": [],
      "basis": {
       "ar": "ولكن يتفاوت العباد في إفاضة الجود عليهم بحسب مامنَّ الله به عليهم من الأسباب المقتضية لجوده، وكرمه، وأعظمها تكمل عبودية الله",
@@ -26108,7 +26108,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: «dhex-gelinta» (intervention) for «إفاضة» -> «lagu shubo»; decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "basis: «dhex-gelinta» (intervention) for «إفاضة» -> «lagu shubo»; decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -27714,7 +27714,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Nabigu (naxariis iyo nabadi korkiisa ha ahaatee) «يقول في ركوعه وسجوده: سبوح قدوس رب الملائكة والروح».",
+     "tr": "Nabigu (nabadgelyo iyo naxariis Allaha siiyee) «يقول في ركوعه وسجوده: سبوح قدوس رب الملائكة والروح».",
      "quotes": [
       {
        "kind": "arabic",
@@ -27757,7 +27757,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item and basis: 6015 has no Somali; HadeethEnc's English span now takes its closing quotation mark; decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "item and basis: 6015 has no Somali; HadeethEnc's English span now takes its closing quotation mark; decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -27972,7 +27972,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "Wuxuuna ku yidhi iyaga (naxariis iyo nabadi korkiisa ha ahaatee): «sayidku waa Allaah» haddaba isagaa leh sayidnimada dhammaystiran makhluuqiisa, iyaguna waa addoommadiisa.",
+     "tr": "Wuxuuna ku yidhi iyaga (nabadgelyo iyo naxariis Allaha siiyee): «sayidku waa Allaah» haddaba isagaa leh sayidnimada dhammaystiran makhluuqiisa, iyaguna waa addoommadiisa.",
      "quotes": [
       {
        "kind": "human",
@@ -27991,7 +27991,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "3389: «sayidku waa Allaah» is HadeethEnc's Somali, verbatim (decision 161); decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "3389: «sayidku waa Allaah» is HadeethEnc's Somali, verbatim (decision 161); decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -28082,7 +28082,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Nabigu (naxariis iyo nabadi korkiisa ha ahaatee) wuxuu reebay xad-dhaafka ammaantiisa, isagoo ilaalinaya towxiidka.",
+     "tr": "Nabigu (nabadgelyo iyo naxariis Allaha siiyee) wuxuu reebay xad-dhaafka ammaantiisa, isagoo ilaalinaya towxiidka.",
      "quotes": [],
      "basis": {
       "ar": "حماية التوحيد عما يُخِلُّ به من الأقوال والأعمال.",
@@ -28102,7 +28102,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: «waxa ka khalkhal geliya» -> «ka ilaalinta … wax u dhimaya»; decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "basis: «waxa ka khalkhal geliya» -> «ka ilaalinta … wax u dhimaya»; decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      },
      "rewrittenByReviewer": true
     },
@@ -28257,7 +28257,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 4316",
      "url": "https://hadeethenc.com/ar/browse/hadith/4316",
-     "tr": "Nabigu (naxariis iyo nabadi korkiisa ha ahaatee) wuxuu sheegay «أنَّ الله طيب» waa Quddūs, ka hufan nuqsaannada iyo ceebaha, oo ku sifaysan kamaalaad",
+     "tr": "Nabigu (nabadgelyo iyo naxariis Allaha siiyee) wuxuu sheegay «أنَّ الله طيب» waa Quddūs, ka hufan nuqsaannada iyo ceebaha, oo ku sifaysan kamaalaad",
      "quotes": [
       {
        "kind": "arabic",
@@ -28280,7 +28280,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: «laga daahiriyay» -> «ka hufan»; decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "item: «laga daahiriyay» -> «ka hufan»; decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -28293,7 +28293,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 4316",
      "url": "https://hadeethenc.com/ar/browse/hadith/4316",
-     "tr": "Falalka, hadallada iyo caqiidooyinka kama aqbalo waxa wanaagsan mooyee, kaasoo ah waxa u daacad ah Allaah, waafaqsan hanuunka Nabiga (naxariis iyo nabadi korkiisa ha ahaatee)",
+     "tr": "Falalka, hadallada iyo caqiidooyinka kama aqbalo waxa wanaagsan mooyee, kaasoo ah waxa u daacad ah Allaah, waafaqsan hanuunka Nabiga (nabadgelyo iyo naxariis Allaha siiyee)",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -28304,7 +28304,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: «caqiidooyin mooyee waxa» read 'except beliefs'; now «… kama aqbalo waxa wanaagsan mooyee»; decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "item: «caqiidooyin mooyee waxa» read 'except beliefs'; now «… kama aqbalo waxa wanaagsan mooyee»; decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -28486,7 +28486,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 4316",
      "url": "https://hadeethenc.com/ar/browse/hadith/4316",
-     "tr": "Amarka u daacadiyaynta camalka Allaah (Cazza wa Jalla), iyo raacitaanka Nabiga (naxariis iyo nabadi korkiisa ha ahaatee).",
+     "tr": "Amarka u daacadiyaynta camalka Allaah (Cazza wa Jalla), iyo raacitaanka Nabiga (nabadgelyo iyo naxariis Allaha siiyee).",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -28497,7 +28497,7 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -30551,7 +30551,7 @@
      "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
      "ref": "ص16",
      "url": "https://shamela.ws/book/8874/20#p3",
-     "tr": "Kanu waa waxa aan dooranay kadib baaritaan: kow iyo siddeetan magac oo ku jira Kitaabka Allaah (Tacaalaa), iyo siddeed iyo toban magac oo ku jira Sunnada Rasuulka Allaah (naxariis iyo nabadi korkiisa ha ahaatee)",
+     "tr": "Kanu waa waxa aan dooranay kadib baaritaan: kow iyo siddeetan magac oo ku jira Kitaabka Allaah (Tacaalaa), iyo siddeed iyo toban magac oo ku jira Sunnada Rasuulka Allaah (nabadgelyo iyo naxariis Allaha siiyee)",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -30562,7 +30562,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item and basis 96.deep.5: «baarid ku sameyn» -> «kadib baaritaan»; «oo ku jira»; decision 227(ج): the blessing on the Prophet in HadeethEnc Somali's own form «naxariis iyo nabadi korkiisa ha ahaatee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
+      "note": "item and basis 96.deep.5: «baarid ku sameyn» -> «kadib baaritaan»; «oo ku jira»; decisions 227(ج) and 228(أ): the blessing on the Prophet in HadeethEnc Somali's most frequent form «nabadgelyo iyo naxariis Allaha siiyee» (was «nabadgelyo iyo ducaa korkiisa ha ahaato»)"
      }
     },
     {
@@ -30746,7 +30746,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ibrahim, nabadgelyo korkiisa ha ahaato, ayaa ereygan yidhi isagoo aabbihiis u ballan qaadaya inuu Allaah uga baryo hanuun iyo dembi-dhaaf.",
+     "tr": "Ibrahim, nabadi korkiisa ha ahaatee, ayaa ereygan yidhi isagoo aabbihiis u ballan qaadaya inuu Allaah uga baryo hanuun iyo dembi-dhaaf.",
      "quotes": [],
      "basis": {
       "ar": "أي: لا أزال أدعو الله لك بالهداية والمغفرة، بأن يهديك للإسلام، الذي تحصل به المغفرة",
@@ -30766,7 +30766,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: «wuu yidhi» lacked its object; basis «weli waan kuu barya» -> «weligay … kaaga baryi doonaa»"
+      "note": "item: «wuu yidhi» lacked its object; basis «weli waan kuu barya» -> «weligay … kaaga baryi doonaa»; decision 228(ب): «عليه السلام» in HadeethEnc Somali's form «nabadi korkiisa ha ahaatee» (was «nabadgelyo korkiisa ha ahaato»)"
      },
      "rewrittenByReviewer": true
     },
