@@ -10,6 +10,325 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:28:27",
+   "ar": "قال الشيخ لموسى: إني أريد أن أزوِّجك إحدى ابنتيَّ هاتين، على أن تكون أجيرًا لي في رعي ماشيتي ثماني سنين مقابل ذلك، فإن أكملت عشر سنين فإحسان من عندك، وما أريد أن أشق عليك بجعلها عشرا، ستجدني إن شاء الله من الصالحين في حسن الصحبة والوفاء بما قلتُ.",
+   "sentences": [
+    "Tsõhon nan ya ce wa Mũsã: Lalle nĩ, inã nufin in aurar da kai ɗayan 'yã'yãna biyu, waɗannan, a kan ka yi mini aikin ijãra a cikin kiwon dabbõbi nãwa shẽkara takwas a madadin haka, to, idan ka cika shẽkara gõma, to, kyautatãwa “daga, gare ka yake. Ba ni so in tsanantã maka” [Sũrar Al-Qasas 28:27, ma'anar Alƙur'ãni ta Gummi] ta hanyar sanya ta gõma, “zã ka sãme ni, in Allah Ya so, daga sãlihai” [Sũrar Al-Qasas 28:27, ma'anar Alƙur'ãni ta Gummi] a cikin kyawun zaman tãre da cika abin da nã fãɗa."
+   ],
+   "text": "Tsõhon nan ya ce wa Mũsã: Lalle nĩ, inã nufin in aurar da kai ɗayan 'yã'yãna biyu, waɗannan, a kan ka yi mini aikin ijãra a cikin kiwon dabbõbi nãwa shẽkara takwas a madadin haka, to, idan ka cika shẽkara gõma, to, kyautatãwa “daga, gare ka yake. Ba ni so in tsanantã maka” [Sũrar Al-Qasas 28:27, ma'anar Alƙur'ãni ta Gummi] ta hanyar sanya ta gõma, “zã ka sãme ni, in Allah Ya so, daga sãlihai” [Sũrar Al-Qasas 28:27, ma'anar Alƙur'ãni ta Gummi] a cikin kyawun zaman tãre da cika abin da nã fãɗa.",
+   "backSentences": [
+    "The old man said to Musa: Indeed I, I intend to marry you to one of these two daughters of mine, on condition that you do hired work for me in the herding of my animals for eight years in return for that, then if you complete ten years, then a kindness “daga, gare ka yake. Ba ni so in tsanantã maka” [Surah Al-Qasas 28:27, Gummi's translation of the meanings] by making it ten, “zã ka sãme ni, in Allah Ya so, daga sãlihai” [Surah Al-Qasas 28:27, Gummi's translation of the meanings] in good companionship and fulfilling what I said."
+   ],
+   "backTranslation": "The old man said to Musa: Indeed I, I intend to marry you to one of these two daughters of mine, on condition that you do hired work for me in the herding of my animals for eight years in return for that, then if you complete ten years, then a kindness “daga, gare ka yake. Ba ni so in tsanantã maka” [Surah Al-Qasas 28:27, Gummi's translation of the meanings] by making it ten, “zã ka sãme ni, in Allah Ya so, daga sãlihai” [Surah Al-Qasas 28:27, Gummi's translation of the meanings] in good companionship and fulfilling what I said.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "28:27",
+     "sura": 28,
+     "aya": 27,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "daga, gare ka yake. Ba ni so in tsanantã maka",
+     "ar": "فَمِنْ عِندِكَ وَمَا أُرِيدُ أَنْ أَشُقَّ عَلَيْكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "28:27",
+     "sura": 28,
+     "aya": 27,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "zã ka sãme ni, in Allah Ya so, daga sãlihai",
+     "ar": "سَتَجِدُنِي إِن شَاءَ اللَّهُ مِنَ الصَّالِحِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:28",
+   "ar": "قال موسى: ذلك الذي قلته قائم بيني وبينك، أي المدتين أَقْضِها في العمل أكن قد وفيتك، فلا أُطالَب بزيادة عليها، والله على ما نقول وكيل حافظ يراقبنا، ويعلم ما تعاقدنا عليه.",
+   "sentences": [
+    "Mũsã ya ce: Wancan abin da ka faɗa yanã tsakãnina da tsakãninka, kõwane ɗayan adadin biyun da na ƙãre a cikin aiki, to, nã cika maka, sabõda haka bã a nẽmi ƙari daga gare ni a kansa ba, kuma Allah ne Wakĩli a kan abin da muke fãɗa, Mai tsarẽwa, yanã tsaron mu, kuma yanã sanin abin da muka yi alkawari a kansa."
+   ],
+   "text": "Mũsã ya ce: Wancan abin da ka faɗa yanã tsakãnina da tsakãninka, kõwane ɗayan adadin biyun da na ƙãre a cikin aiki, to, nã cika maka, sabõda haka bã a nẽmi ƙari daga gare ni a kansa ba, kuma Allah ne Wakĩli a kan abin da muke fãɗa, Mai tsarẽwa, yanã tsaron mu, kuma yanã sanin abin da muka yi alkawari a kansa.",
+   "backSentences": [
+    "Musa said: That which you said stands between me and you, whichever of the two terms I complete in the work, then I have fulfilled it to you, so no addition will be asked of me over it, and Allah is Guardian over what we say, the Protector, watching over us, and knowing what we agreed upon."
+   ],
+   "backTranslation": "Musa said: That which you said stands between me and you, whichever of the two terms I complete in the work, then I have fulfilled it to you, so no addition will be asked of me over it, and Allah is Guardian over what we say, the Protector, watching over us, and knowing what we agreed upon.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:29",
+   "ar": "فلما وفى نبي الله موسى -عليه السلام- صاحبه المدة عشر سنين، وهي أكمل المدتين، وسار بأهله إلى \"مصر\" أبصر من جانب الطور نارًا، قال موسى لأهله: تمهلوا وانتظروا إني أبصرت نارًا؛ لعلي آتيكم منها بنبأ، أو آتيكم بشعلة من النار لعلكم تستدفئون بها.",
+   "sentences": [
+    "To, a lõkacin da Annabin Allah Mũsã – amincin Allah ya tabbata a gare shi – ya cika wa abõkinsa adadin shẽkara gõma, kuma shĩ ne mafi cikar adadin biyun, kuma ya yi tafiya da iyãlinsa zuwa “Masar”, sai ya ga wata wutã daga gẽfen dũtsen Ɗũr, ya ce wa iyãlinsa: Ku dãkata, kuma ku jira, lalle nĩ, nã ga wata wutã;",
+    "tsammãnĩna in zo muku daga gare ta da wani lãbãri, kõ kuwa in zo muku da guntun makãmashi daga wutar, dõmin ku ji ɗimi da ita."
+   ],
+   "text": "To, a lõkacin da Annabin Allah Mũsã – amincin Allah ya tabbata a gare shi – ya cika wa abõkinsa adadin shẽkara gõma, kuma shĩ ne mafi cikar adadin biyun, kuma ya yi tafiya da iyãlinsa zuwa “Masar”, sai ya ga wata wutã daga gẽfen dũtsen Ɗũr, ya ce wa iyãlinsa: Ku dãkata, kuma ku jira, lalle nĩ, nã ga wata wutã; tsammãnĩna in zo muku daga gare ta da wani lãbãri, kõ kuwa in zo muku da guntun makãmashi daga wutar, dõmin ku ji ɗimi da ita.",
+   "backSentences": [
+    "So when the Prophet of Allah Musa – peace of Allah be upon him – completed for his companion the term of ten years, and it is the more complete of the two terms, and travelled with his family to “Egypt”, he saw a fire at the side of Mount Tur, he said to his family: Wait, and stay, indeed I saw a fire;",
+    "perhaps I will come to you from it with some news, or come to you with a brand of fire from the fire, so that you feel warmth by it."
+   ],
+   "backTranslation": "So when the Prophet of Allah Musa – peace of Allah be upon him – completed for his companion the term of ten years, and it is the more complete of the two terms, and travelled with his family to “Egypt”, he saw a fire at the side of Mount Tur, he said to his family: Wait, and stay, indeed I saw a fire; perhaps I will come to you from it with some news, or come to you with a brand of fire from the fire, so that you feel warmth by it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:30",
+   "ar": "فلما أتى موسى النار ناداه الله من جانب الوادي الأيمن لموسى في البقعة المباركة من جانب الشجرة: أن يا موسى إني أنا الله رب العالمين، وأن ألق عصاك، فألقاها موسى، فصارت حية تسعى، فلما رآها موسى تضطرب كأنها جانٌّ من الحيات ولَّى هاربًا منها، ولم يلتفت من الخوف، فناداه ربه: يا موسى أقبل إليَّ ولا تَخَفْ؛ إنك من الآمنين من كل مكروه.",
+   "sentences": [
+    "To, a lõkacin da Mũsã ya jẽ wurin wutar, Allah Ya kirã shi daga gẽfen rãfin na dãma, ga Mũsã, a cikin wurin nan mai albarka, daga gẽfen itãciyar, cẽwa: Yã Mũsã, “Lalle Nĩ ne Allah Ubangijin halittu” [Sũrar Al-Qasas 28:30, ma'anar Alƙur'ãni ta Gummi], kuma cẽwa: Ka jẽfa sandarka, sai Mũsã ya jẽfa ta, sai ta zama macijiya tanã taliya da gaggãwa, to, a lõkacin da Mũsã ya gan ta tanã girgiza kamar ƙaramar macijiya, ya jũya yanã gudu daga gare ta, bai waiwaya ba sabõda tsõro, sai Ubangijinsa Ya kirã shi: Yã Mũsã, ka fuskanto gare Ni, kuma kada ka ji tsõro;",
+    "lalle kai, kanã daga cikin amintattu daga dukan abin ƙi."
+   ],
+   "text": "To, a lõkacin da Mũsã ya jẽ wurin wutar, Allah Ya kirã shi daga gẽfen rãfin na dãma, ga Mũsã, a cikin wurin nan mai albarka, daga gẽfen itãciyar, cẽwa: Yã Mũsã, “Lalle Nĩ ne Allah Ubangijin halittu” [Sũrar Al-Qasas 28:30, ma'anar Alƙur'ãni ta Gummi], kuma cẽwa: Ka jẽfa sandarka, sai Mũsã ya jẽfa ta, sai ta zama macijiya tanã taliya da gaggãwa, to, a lõkacin da Mũsã ya gan ta tanã girgiza kamar ƙaramar macijiya, ya jũya yanã gudu daga gare ta, bai waiwaya ba sabõda tsõro, sai Ubangijinsa Ya kirã shi: Yã Mũsã, ka fuskanto gare Ni, kuma kada ka ji tsõro; lalle kai, kanã daga cikin amintattu daga dukan abin ƙi.",
+   "backSentences": [
+    "So when Musa came to the fire, Allah called him from the side of the valley on the right, to Musa, in the blessed place, from the side of the tree, saying: O Musa, “Lalle Nĩ ne Allah Ubangijin halittu” [Surah Al-Qasas 28:30, Gummi's translation of the meanings] and saying: Throw your staff, so Musa threw it, and it became a snake moving swiftly, and when Musa saw it shaking like a small snake, he turned away running from it, and did not look back out of fear, so his Lord called him: O Musa, come forward to Me, and do not be afraid;",
+    "indeed you are among the secure from everything disliked."
+   ],
+   "backTranslation": "So when Musa came to the fire, Allah called him from the side of the valley on the right, to Musa, in the blessed place, from the side of the tree, saying: O Musa, “Lalle Nĩ ne Allah Ubangijin halittu” [Surah Al-Qasas 28:30, Gummi's translation of the meanings] and saying: Throw your staff, so Musa threw it, and it became a snake moving swiftly, and when Musa saw it shaking like a small snake, he turned away running from it, and did not look back out of fear, so his Lord called him: O Musa, come forward to Me, and do not be afraid; indeed you are among the secure from everything disliked.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nar",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "28:30",
+     "sura": 28,
+     "aya": 30,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle Nĩ ne Allah Ubangijin halittu",
+     "ar": "إِنِّي أَنَا اللَّهُ رَبُّ الْعَالَمِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:31",
+   "ar": "فلما أتى موسى النار ناداه الله من جانب الوادي الأيمن لموسى في البقعة المباركة من جانب الشجرة: أن يا موسى إني أنا الله رب العالين، وأن ألق عصاك، فألقاها موسى، فصارت حية تسعى، فلما رآها موسى تضطرب كأنها جانٌّ من الحيات ولَّى هاربًا منها، ولم يلتفت من الخوف، فناداه ربه: يا موسى أقبل إليَّ ولا تَخَفْ؛ إنك من الآمنين من كل مكروه.",
+   "sentences": [
+    "To, a lõkacin da Mũsã ya jẽ wurin wutar, Allah Ya kirã shi daga gẽfen rãfin na dãma, ga Mũsã, a cikin wurin nan mai albarka, daga gẽfen itãciyar, cẽwa: Yã Mũsã, “Lalle Nĩ ne Allah Ubangijin” [Sũrar Al-Qasas 28:30, ma'anar Alƙur'ãni ta Gummi] halittu, kuma cẽwa: Ka jẽfa sandarka, sai Mũsã ya jẽfa ta, sai ta zama macijiya tanã taliya da gaggãwa, to, a lõkacin da Mũsã ya gan ta tanã girgiza kamar ƙaramar macijiya, ya jũya yanã gudu daga gare ta, bai waiwaya ba sabõda tsõro, sai Ubangijinsa Ya kirã shi: Yã Mũsã, ka fuskanto gare Ni, kuma kada ka ji tsõro;",
+    "lalle kai, kanã daga cikin amintattu daga dukan abin ƙi."
+   ],
+   "text": "To, a lõkacin da Mũsã ya jẽ wurin wutar, Allah Ya kirã shi daga gẽfen rãfin na dãma, ga Mũsã, a cikin wurin nan mai albarka, daga gẽfen itãciyar, cẽwa: Yã Mũsã, “Lalle Nĩ ne Allah Ubangijin” [Sũrar Al-Qasas 28:30, ma'anar Alƙur'ãni ta Gummi] halittu, kuma cẽwa: Ka jẽfa sandarka, sai Mũsã ya jẽfa ta, sai ta zama macijiya tanã taliya da gaggãwa, to, a lõkacin da Mũsã ya gan ta tanã girgiza kamar ƙaramar macijiya, ya jũya yanã gudu daga gare ta, bai waiwaya ba sabõda tsõro, sai Ubangijinsa Ya kirã shi: Yã Mũsã, ka fuskanto gare Ni, kuma kada ka ji tsõro; lalle kai, kanã daga cikin amintattu daga dukan abin ƙi.",
+   "backSentences": [
+    "So when Musa came to the fire, Allah called him from the side of the valley on the right, to Musa, in the blessed place, from the side of the tree, saying: O Musa, “Lalle Nĩ ne Allah Ubangijin” [Surah Al-Qasas 28:30, Gummi's translation of the meanings] of the creatures, and saying: Throw your staff, so Musa threw it, and it became a snake moving swiftly, and when Musa saw it shaking like a small snake, he turned away running from it, and did not look back out of fear, so his Lord called him: O Musa, come forward to Me, and do not be afraid;",
+    "indeed you are among the secure from everything disliked."
+   ],
+   "backTranslation": "So when Musa came to the fire, Allah called him from the side of the valley on the right, to Musa, in the blessed place, from the side of the tree, saying: O Musa, “Lalle Nĩ ne Allah Ubangijin” [Surah Al-Qasas 28:30, Gummi's translation of the meanings] of the creatures, and saying: Throw your staff, so Musa threw it, and it became a snake moving swiftly, and when Musa saw it shaking like a small snake, he turned away running from it, and did not look back out of fear, so his Lord called him: O Musa, come forward to Me, and do not be afraid; indeed you are among the secure from everything disliked.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nar",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "28:30",
+     "sura": 28,
+     "aya": 30,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle Nĩ ne Allah Ubangijin",
+     "ar": "إِنِّي أَنَا اللَّهُ رَبُّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:32",
+   "ar": "أدخل يدك في فتحة قميصك وأخرجها تخرج بيضاء كالثلج مِن غير مرض ولا برص، واضمم إليك يدك لتأمن من الخوف، فهاتان اللتان أريتُكَهما يا موسى: مِن تحوُّل العصا حية، وجَعْلِ يدك بيضاء تلمع من غير مرض ولا برص، آيتان من ربك إلى فرعون وأشراف قومه. إن فرعون وملأه كانوا قومًا كافرين.",
+   "sentences": [
+    "Ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari ƙal bã da wata cũta ba, kuma bã da cũtar kuturu ba, kuma ka haɗa hannunka zuwa ga kãfaɗunka dõmin ka amince daga tsõro. To, waɗannan biyu da Na nũna maka, yã Mũsã, daga jũyãwar sanda ta zama macijiya, da sanya hannunka fari yanã walƙiya bã da wata cũta ba, kuma bã da cũtar kuturu ba, dalĩli biyu ne daga Ubangijinka zuwa ga Fir'auna da manyan mutãnen mutãnensa.",
+    "Lalle Fir'auna da 'yan Majalisarsa sun kasance mutãne kãfirai."
+   ],
+   "text": "Ka shigar da hannunka a cikin wuyan rĩgarka, ya fita fari ƙal bã da wata cũta ba, kuma bã da cũtar kuturu ba, kuma ka haɗa hannunka zuwa ga kãfaɗunka dõmin ka amince daga tsõro. To, waɗannan biyu da Na nũna maka, yã Mũsã, daga jũyãwar sanda ta zama macijiya, da sanya hannunka fari yanã walƙiya bã da wata cũta ba, kuma bã da cũtar kuturu ba, dalĩli biyu ne daga Ubangijinka zuwa ga Fir'auna da manyan mutãnen mutãnensa. Lalle Fir'auna da 'yan Majalisarsa sun kasance mutãne kãfirai.",
+   "backSentences": [
+    "Put your hand into the opening of your garment, and it will come out pure white without any harm and without leprosy, and press your hand to your side so that you are safe from fear. These two that I showed you, O Musa, from the staff turning into a snake, and making your hand white and shining without any harm and without leprosy, are two proofs from your Lord to Pharaoh and the nobles of his people.",
+    "Indeed Pharaoh and his council were a disbelieving people."
+   ],
+   "backTranslation": "Put your hand into the opening of your garment, and it will come out pure white without any harm and without leprosy, and press your hand to your side so that you are safe from fear. These two that I showed you, O Musa, from the staff turning into a snake, and making your hand white and shining without any harm and without leprosy, are two proofs from your Lord to Pharaoh and the nobles of his people. Indeed Pharaoh and his council were a disbelieving people.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:33",
+   "ar": "قال موسى: ربِّ إني قتلت من قوم فرعون نفسًا فأخاف أن يقتلوني، وأخي هارون هو أفصح مني نطقًا، فأرسله معي عونًا يصدقني، ويبين لهم عني ما أخاطبهم به، إني أخاف أن يكذبوني في قولي لهم: إني أُرسلت إليهم.",
+   "sentences": [
+    "Mũsã ya ce: Yã Ubangijĩna, lalle nã kashe, a cikin mutãnen Fir'auna, “wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni” [Sũrar Al-Qasas 28:33, ma'anar Alƙur'ãni ta Gummi], “Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni” [Sũrar Al-Qasas 28:34, ma'anar Alƙur'ãni ta Gummi] a magana, sabõda haka Ka aika shi tãre da ni yanã mai taimako, yanã gaskata ni, kuma yanã bayyana musu daga gare ni abin da nake yi musu magana da shi, lalle ne inã tsõron su ƙaryata ni a cikin maganata a gare su cẽwa: An aiko ni zuwa gare su."
+   ],
+   "text": "Mũsã ya ce: Yã Ubangijĩna, lalle nã kashe, a cikin mutãnen Fir'auna, “wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni” [Sũrar Al-Qasas 28:33, ma'anar Alƙur'ãni ta Gummi], “Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni” [Sũrar Al-Qasas 28:34, ma'anar Alƙur'ãni ta Gummi] a magana, sabõda haka Ka aika shi tãre da ni yanã mai taimako, yanã gaskata ni, kuma yanã bayyana musu daga gare ni abin da nake yi musu magana da shi, lalle ne inã tsõron su ƙaryata ni a cikin maganata a gare su cẽwa: An aiko ni zuwa gare su.",
+   "backSentences": [
+    "Musa said: My Lord, indeed I killed, among the people of Pharaoh, “wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni” [Surah Al-Qasas 28:33, Gummi's translation of the meanings], “Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni” [Surah Al-Qasas 28:34, Gummi's translation of the meanings] in speech, so send him with me as a helper, believing me, and making clear to them from me what I address them with; I fear they will deny me in my words to them that: I have been sent to them."
+   ],
+   "backTranslation": "Musa said: My Lord, indeed I killed, among the people of Pharaoh, “wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni” [Surah Al-Qasas 28:33, Gummi's translation of the meanings], “Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni” [Surah Al-Qasas 28:34, Gummi's translation of the meanings] in speech, so send him with me as a helper, believing me, and making clear to them from me what I address them with; I fear they will deny me in my words to them that: I have been sent to them.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "28:33",
+     "sura": 28,
+     "aya": 33,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni",
+     "ar": "مِنْهُمْ نَفْسًا فَأَخَافُ أَن يَقْتُلُونِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "28:34",
+     "sura": 28,
+     "aya": 34,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni",
+     "ar": "وَأَخِي هَارُونُ هُوَ أَفْصَحُ مِنِّي",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:34",
+   "ar": "قال موسى: ربِّ إني قتلت من قوم فرعون نفسًا فأخاف أن يقتلوني، وأخي هارون هو أفصح مني نطقًا، فأرسله معي عونًا يصدقني، ويبين لهم عني ما أخاطبهم به، إني أخاف أن يكذبوني في قولي لهم: إني أُرسلت إليهم.",
+   "sentences": [
+    "Mũsã ya ce: Yã Ubangijĩna, lalle nã kashe, a cikin mutãnen Fir'auna, “wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni” [Sũrar Al-Qasas 28:33, ma'anar Alƙur'ãni ta Gummi], “Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni” [Sũrar Al-Qasas 28:34, ma'anar Alƙur'ãni ta Gummi] a magana, sabõda haka Ka aika shi tãre da ni yanã mai taimako, yanã gaskata ni, kuma yanã bayyana musu daga gare ni abin da nake yi musu magana da shi, lalle ne inã tsõron su ƙaryata ni a cikin maganata a gare su cẽwa: An aiko ni zuwa gare su."
+   ],
+   "text": "Mũsã ya ce: Yã Ubangijĩna, lalle nã kashe, a cikin mutãnen Fir'auna, “wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni” [Sũrar Al-Qasas 28:33, ma'anar Alƙur'ãni ta Gummi], “Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni” [Sũrar Al-Qasas 28:34, ma'anar Alƙur'ãni ta Gummi] a magana, sabõda haka Ka aika shi tãre da ni yanã mai taimako, yanã gaskata ni, kuma yanã bayyana musu daga gare ni abin da nake yi musu magana da shi, lalle ne inã tsõron su ƙaryata ni a cikin maganata a gare su cẽwa: An aiko ni zuwa gare su.",
+   "backSentences": [
+    "Musa said: My Lord, indeed I killed, among the people of Pharaoh, “wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni” [Surah Al-Qasas 28:33, Gummi's translation of the meanings], “Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni” [Surah Al-Qasas 28:34, Gummi's translation of the meanings] in speech, so send him with me as a helper, believing me, and making clear to them from me what I address them with; I fear they will deny me in my words to them that: I have been sent to them."
+   ],
+   "backTranslation": "Musa said: My Lord, indeed I killed, among the people of Pharaoh, “wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni” [Surah Al-Qasas 28:33, Gummi's translation of the meanings], “Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni” [Surah Al-Qasas 28:34, Gummi's translation of the meanings] in speech, so send him with me as a helper, believing me, and making clear to them from me what I address them with; I fear they will deny me in my words to them that: I have been sent to them.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "28:33",
+     "sura": 28,
+     "aya": 33,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wani rai daga gare su, dõmin haka inã tsõron kada su kashe ni",
+     "ar": "مِنْهُمْ نَفْسًا فَأَخَافُ أَن يَقْتُلُونِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "28:34",
+     "sura": 28,
+     "aya": 34,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma ɗan'uwana Hãrũna shĩ ne mafi fasãha daga gareni",
+     "ar": "وَأَخِي هَارُونُ هُوَ أَفْصَحُ مِنِّي",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:35",
+   "ar": "قال الله لموسى: سنقوِّيك بأخيك، ونجعل لكما حجة على فرعون وقومه فلا يصلون إليكما بسوء. أنتما -يا موسى وهارون- ومَن آمن بكما المنتصرون على فرعون وقومه؛ بسبب آياتنا وما دلَّتْ عليه من الحق.",
+   "sentences": [
+    "Allah Ya ce wa Mũsã: Zã Mu ƙarfafa ka da ɗan'uwanka, kuma Mu sanya muku hujja a kan Fir'auna da mutãnensa, sabõda haka bã zã su sãdu zuwa gare ku da wata cũta ba.",
+    "Kũ biyu – yã Mũsã da Hãrũna – da wanda ya yi ĩmãni da ku, kũ ne mãsu rinjãya a kan Fir'auna da mutãnensa;",
+    "sabõda ãyõyinMu da abin da suka nũna daga gaskiya."
+   ],
+   "text": "Allah Ya ce wa Mũsã: Zã Mu ƙarfafa ka da ɗan'uwanka, kuma Mu sanya muku hujja a kan Fir'auna da mutãnensa, sabõda haka bã zã su sãdu zuwa gare ku da wata cũta ba. Kũ biyu – yã Mũsã da Hãrũna – da wanda ya yi ĩmãni da ku, kũ ne mãsu rinjãya a kan Fir'auna da mutãnensa; sabõda ãyõyinMu da abin da suka nũna daga gaskiya.",
+   "backSentences": [
+    "Allah said to Musa: We will strengthen you with your brother, and We will give you both a proof against Pharaoh and his people, so they will not reach you with any harm.",
+    "You two – O Musa and Harun – and whoever believed in you are the victors over Pharaoh and his people;",
+    "because of Our signs and what they showed of the truth."
+   ],
+   "backTranslation": "Allah said to Musa: We will strengthen you with your brother, and We will give you both a proof against Pharaoh and his people, so they will not reach you with any harm. You two – O Musa and Harun – and whoever believed in you are the victors over Pharaoh and his people; because of Our signs and what they showed of the truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:36",
+   "ar": "فلما جاء موسى فرعون وملأه بأدلتنا وحججنا شاهدة بحقيقة ما جاء به موسى مِن عند ربه، قالوا لموسى: ما هذا الذي جئتنا به إلا سحر افتريته كذبًا وباطلا وما سمعنا بهذا الذي تدعونا إليه في أسلافنا الذين مضوا قبلنا.",
+   "sentences": [
+    "To, a lõkacin da Mũsã ya jẽ wa Fir'auna da 'yan Majalisarsa da hujjõjinMu da dalĩlai mãsu shaida ga gaskiyar abin da Mũsã ya zo da shi daga wurin Ubangijinsa, suka ce wa Mũsã: Wannan abin da ka zo mana da shi ba kõme ba ne sai sihiri wanda ka ƙãga shi da ƙarya da ɓãtacce, kuma ba mu ji wannan abin da kake kiran mu zuwa gare shi ba a cikin ubanninmu waɗanda suka shige a gabãninmu."
+   ],
+   "text": "To, a lõkacin da Mũsã ya jẽ wa Fir'auna da 'yan Majalisarsa da hujjõjinMu da dalĩlai mãsu shaida ga gaskiyar abin da Mũsã ya zo da shi daga wurin Ubangijinsa, suka ce wa Mũsã: Wannan abin da ka zo mana da shi ba kõme ba ne sai sihiri wanda ka ƙãga shi da ƙarya da ɓãtacce, kuma ba mu ji wannan abin da kake kiran mu zuwa gare shi ba a cikin ubanninmu waɗanda suka shige a gabãninmu.",
+   "backSentences": [
+    "So when Musa came to Pharaoh and his council with Our proofs and evidences bearing witness to the truth of what Musa came with from his Lord, they said to Musa: This that you have come to us with is nothing but magic that you invented with a lie and falsehood, and we did not hear of this to which you call us among our fathers who passed before us."
+   ],
+   "backTranslation": "So when Musa came to Pharaoh and his council with Our proofs and evidences bearing witness to the truth of what Musa came with from his Lord, they said to Musa: This that you have come to us with is nothing but magic that you invented with a lie and falsehood, and we did not hear of this to which you call us among our fathers who passed before us.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:28:37",
    "ar": "وقال موسى لفرعون: ربي أعلم بالمحقِّ منَّا الذي جاء بالرشاد من عنده، ومَن الذي له العقبى المحمودة في الدار الآخرة، إنه لا يظفر الظالمون بمطلوبهم.",
    "sentences": [
