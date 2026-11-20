@@ -1,0 +1,37 @@
+// The full sky's pure choices (add-on 0072-add220 §4, add223), apart from its component so the tests read them alone.
+import { skyTimeOf } from '../engine/astro'
+import type { FullTime } from '../engine/full'
+import type { SkyState } from '../../sky-state'
+import type { SkyWeather } from '../weather'
+import type { FullPicture } from '../engine/load'
+
+/** The app's six states → the five skies of the full look (Asr keeps the day's photograph, warmer). Without a city,
+ *  by the Sun's altitude at the stand-in place, as the instruments do. */
+export function fullTimeOf(state: SkyState | null, sunAlt: number, evening: boolean): FullTime {
+  if (state === 'asr') return 'asr'
+  return skyTimeOf(state, sunAlt, evening)
+}
+
+/** The photograph a sky draws: none at night (the real sky); the overcast photograph under every heavy sky; else the
+ *  hour's own (Fajr, the day, Maghrib). */
+export function photoOf(time: FullTime, wx: SkyWeather | null): FullPicture | null {
+  if (time === 'night') return null
+  if (wx === 'cloudy' || wx === 'rain' || wx === 'thunder' || wx === 'fog' || wx === 'dust') return 'sky-cloudy'
+  return time === 'fajr' ? 'sky-fajr' : time === 'maghrib' ? 'sky-maghrib' : 'sky-day'
+}
+
+/** Low power as far as the page can know it: a battery at 20 % or less and not charging, or the data saver on. */
+export function lowPower(b: { level: number; charging: boolean } | null, saveData: boolean): boolean {
+  return saveData || (!!b && !b.charging && b.level <= 0.2)
+}
+
+/** What moves now (add220 §4 «Fallbacks»): only on screen, in front, not at rest, and not still. */
+export const moves = (o: { onScreen: boolean; front: boolean; idle: boolean; still: boolean }) => o.onScreen && o.front && !o.idle && !o.still
+
+/** Maghrib's pill (add223 «Ideas»): from the moment of Maghrib for about ten minutes, never with a still sky. */
+export const MAGHRIB_PILL_MS = 10 * 60_000
+export const maghribPill = (now: number, maghrib: number | null, still: boolean) => !still && maghrib != null && now >= maghrib && now < maghrib + MAGHRIB_PILL_MS
+
+/** Thunder's flashes (add220 §4, WCAG 2.3.1): the next one at least 8 s after the last, never three in a second. */
+export const FLASH_GAP_MS = 8000
+export const nextFlashIn = (r: number) => FLASH_GAP_MS + Math.max(0, Math.min(1, r)) * 6000

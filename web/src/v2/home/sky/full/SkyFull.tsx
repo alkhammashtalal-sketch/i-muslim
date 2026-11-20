@@ -1,0 +1,581 @@
+// «السماء» and «السماء المرسومة» at the top of the home (add-ons 0072-add220 §4, add221 §2, add223, add226 §1).
+// - The sky behind everything up to the page's top, under the header (portalled into .column, moved with the scroll);
+//   the date block over it in the page's flow, centred, in add220's fonts and sizes, on the veil (build.py's .scrim).
+// - «السماء»: by day the hour's photographed sky, the real cloud layers drifting at 2.5 px/s at most, the NASA Moon lit
+//   from the Sun; at night the real sky on a flat horizon (stars to 5.5 with their colours, the band, the air's
+//   extinction, the hills), stars and the Moon to tap, pinch to zoom; the qibla on the horizon; the Sun half under the
+//   horizon at Maghrib with its pill; the weather's eight skies from weather.ts; rain's streaks and the drops on the
+//   glass; thunder's flash.
+// - «السماء المرسومة»: the earlier drawn sky (Drawn.dc.html), its CSS sun and clouds, under the same date block and veil.
+// - Calm (CLAUDE.md §11): motion only on screen and in front, 30 fps at most; a still frame with reduced motion, in low
+//   power (the app at rest, idle.ts) and without WebGL2 for the glass.
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
+import { createPortal } from 'react-dom'
+import { langMeta, numberLocale, useI18n } from '../../../../i18n'
+import { qiblaBearing } from '../../../../daily/qibla'
+import { useHijriOffset } from '../../../daily/hijri-offset'
+import { useDayLine, useDaySky } from '../../../daily/day-clock'
+import { PlaceSheet, usePlace, usePlaceName } from '../../../daily/place'
+import { TODAY } from '../../../daily/strings-today'
+import { timeOf } from '../../../daily/format'
+import { PUSH_TEXT } from '../../../../daily/notify-text'
+import { cardHijri, occasionWhen } from '../../occasions'
+import { HOME } from '../../strings'
+import { hadithPath, navigate } from '../../../../quran/route'
+import { bodies } from '../engine/astro'
+import { drawMilkyWay, drawMoon, drawStars, projectDate, type Hit } from '../engine/draw'
+import { DAY_MOON_LOOK, NIGHT_LOOK, bolt, drawFullClouds, drawGround, drawNightAir, drawPhoto, drawSun, drawTone, fullView, ridgeTop, streakTile, type FullTime } from '../engine/full'
+import { fullPictures, loadFull, loadMilkyWay, type FullBundle, type FullPicture } from '../engine/load'
+import { attachGestures, type Zoom } from '../gestures'
+import { moonCard, starCard, type Card } from '../info'
+import { SkyCard } from '../SkyCard'
+import { SKY_TEXT, fill } from '../strings'
+import { DARK_INK, skyWeatherOf, weatherNow, type WeatherNow } from '../weather'
+import { creditText } from '../weather-credit'
+import { dustNow } from '../dust'
+import { watchIdle } from '../idle'
+import { CubeA, SealB } from '../QiblaGlyph'
+import type { QiblaStyle } from '../look'
+import { openToday } from '../../../daily/Screen'
+import { SOURCES_PATH } from '../../../sources/place'
+import RAIN from '../../../../../../data/sky-rain.json'
+import AFTER_RAIN from '../../../../../../data/sky-after-rain.json'
+import { startGlass, type Glass } from './glass'
+import { reducedMotion, useOnline, useStill } from './states'
+import { fullTimeOf, maghribPill, moves, nextFlashIn, photoOf } from './model'
+import './sky-full.css'
+
+export const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
+const toSources = () => openToday(SOURCES_PATH)
+/** How far the sky runs under the cards, fading into the page (build.py's sky of 560 px from the page's top). */
+const TAIL = 140
+
+const tempText = (lang: string, c: number) => {
+  const n = Math.round(c)
+  return (n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°'
+}
+
+export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla: QiblaStyle }) {
+  const { lang } = useI18n()
+  const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
+  const dir = langMeta(lang).dir
+  const east: 1 | -1 = dir === 'rtl' ? 1 : -1
+  const daySky = useDaySky()
+  const line = useDayLine()
+  const [savedPlace, setPlace] = usePlace()
+  const place = line.place ?? savedPlace
+  const where = place ?? STAND_IN
+  const placeName = usePlaceName(place)
+  const offset = useHijriOffset()
+  const online = useOnline()
+  const still = useStill()
+  const [sheet, setSheet] = useState(false)
+  const [tick, setTick] = useState(0)
+  const [card, setCard] = useState<Card | null>(null)
+
+  // the clock: every minute (five with reduced motion), and when the app comes back
+  useEffect(() => {
+    const id = setInterval(() => document.visibilityState === 'visible' && setTick((n) => n + 1), reducedMotion() ? 300_000 : 60_000)
+    const vis = () => document.visibilityState === 'visible' && setTick((n) => n + 1)
+    document.addEventListener('visibilitychange', vis)
+    return () => {
+      clearInterval(id)
+      document.removeEventListener('visibilitychange', vis)
+    }
+  }, [])
+  const now = useMemo(() => new Date(), [tick, daySky.state]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // the weather (weather.ts as it is: Open-Meteo, once an hour, only for a chosen city)
+  const [wxNow, setWxNow] = useState<WeatherNow | null>(null)
+  const [dusty, setDusty] = useState(false)
+  useEffect(() => {
+    if (!place) return setWxNow(null)
+    setWxNow(weatherNow(place.lat, place.lng, new Date(), () => setWxNow(weatherNow(place.lat, place.lng))))
+    setDusty(dustNow(place.lat, place.lng, () => setDusty(dustNow(place.lat, place.lng))))
+  }, [place?.lat, place?.lng, tick]) // eslint-disable-line react-hooks/exhaustive-deps
+  const wx = skyWeatherOf(wxNow, dusty)
+  const wet = wx === 'rain' || wx === 'thunder'
+
+  const time: FullTime = useMemo(() => {
+    const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hourCycle: 'h23', timeZone: where.timeZone }).format(now))
+    return fullTimeOf(daySky.state, bodies(now, where).sun.alt, hour >= 12)
+  }, [daySky.state, now, where])
+  const night = time === 'night'
+  const dark = look === 'sky' && !night && time !== 'maghrib' && time !== 'fajr' && !!wx && DARK_INK.has(wx)
+  const ink = dark ? 'dark' : 'light'
+
+  // ---- where things are: the section's top in the column (the header's height), its height, the column's width
+  const section = useRef<HTMLElement>(null)
+  const [geo, setGeo] = useState({ top: 72, h: 360, W: 390 })
+  useLayoutEffect(() => {
+    const el = section.current
+    const col = el?.closest('.column') as HTMLElement | null
+    const sc = el?.closest('.scroll') as HTMLElement | null
+    if (!el || !col) return
+    const measure = () => {
+      const top = Math.round(el.getBoundingClientRect().top - col.getBoundingClientRect().top + (sc?.scrollTop ?? 0))
+      const next = { top, h: Math.round(el.offsetHeight), W: Math.round(col.clientWidth) }
+      setGeo((g) => (g.top === next.top && g.h === next.h && g.W === next.W ? g : next))
+    }
+    measure()
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null
+    ro?.observe(el)
+    ro?.observe(col)
+    window.addEventListener('resize', measure)
+    const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
+    fonts?.ready?.then(measure, () => {})
+    return () => {
+      ro?.disconnect()
+      window.removeEventListener('resize', measure)
+    }
+  }, [])
+  const W = geo.W
+  const H = geo.top + geo.h + TAIL
+  const hz = geo.top + geo.h - 22
+
+  // ---- the page around it: the night page (add223 NightHome), the header's ink, the look's name for the CSS
+  useEffect(() => {
+    const root = document.documentElement
+    root.dataset.look = look
+    root.dataset.lookTime = time
+    root.dataset.lookInk = ink
+    if (look === 'sky' && night) root.dataset.lookNight = ''
+    else delete root.dataset.lookNight
+    if (wet) root.dataset.lookWet = ''
+    else delete root.dataset.lookWet
+    return () => {
+      for (const k of ['look', 'lookTime', 'lookInk', 'lookNight', 'lookWet']) delete root.dataset[k]
+    }
+  }, [look, time, ink, night, wet])
+
+  // ---- the sky's layers live in the column, behind the header; moved with the scroll
+  const [host, setHost] = useState<HTMLElement | null>(null)
+  useLayoutEffect(() => setHost((section.current?.closest('.column') as HTMLElement | null) ?? null), [])
+  const back = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const sc = section.current?.closest('.scroll') as HTMLElement | null
+    if (!sc) return
+    let raf = 0
+    const apply = () => {
+      raf = 0
+      if (back.current) back.current.style.transform = sc.scrollTop ? `translate3d(0, ${-sc.scrollTop}px, 0)` : ''
+    }
+    const on = () => (raf ||= requestAnimationFrame(apply))
+    sc.addEventListener('scroll', on, { passive: true })
+    apply()
+    return () => {
+      sc.removeEventListener('scroll', on)
+      if (raf) cancelAnimationFrame(raf)
+    }
+  }, [host])
+  // on screen and in front: motion runs only then (add220 §4), and the glass stops off screen
+  const [onScreen, setOnScreen] = useState(true)
+  const [idle, setIdle] = useState(false)
+  useEffect(() => {
+    const el = section.current
+    if (!el || typeof IntersectionObserver === 'undefined') return
+    const io = new IntersectionObserver((l) => setOnScreen(l[l.length - 1]?.isIntersecting ?? true))
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+  useEffect(() => watchIdle(setIdle), [])
+  const [front, setFront] = useState(() => typeof document === 'undefined' || document.visibilityState === 'visible')
+  useEffect(() => {
+    const v = () => setFront(document.visibilityState === 'visible')
+    document.addEventListener('visibilitychange', v)
+    return () => document.removeEventListener('visibilitychange', v)
+  }, [])
+  const moving = moves({ onScreen, front, idle, still })
+
+  // ---- the files
+  const [data, setData] = useState<FullBundle | null>(null)
+  useEffect(() => {
+    if (look !== 'sky') return
+    let alive = true
+    loadFull().then((d) => alive && setData(d), (e) => console.warn('[sky]', e))
+    return () => {
+      alive = false
+    }
+  }, [look])
+  const want = useMemo(() => {
+    if (look !== 'sky') return [] as FullPicture[]
+    const p = photoOf(time, wx)
+    const out: FullPicture[] = p ? [p] : []
+    if (wx !== 'fog' && wx !== 'dust') out.push(night ? 'cloud-kl-night' : 'cloud-kl-day', night ? 'cloud-rg-night' : 'cloud-rg-day')
+    return out
+  }, [look, time, wx, night])
+  const [pics, setPics] = useState<{ key: string; p: Partial<Record<FullPicture, CanvasImageSource & { width: number; height: number }>> } | null>(null)
+  useEffect(() => {
+    if (look !== 'sky') return
+    let alive = true
+    const key = want.join(' ')
+    fullPictures(want).then((p) => alive && setPics({ key, p }), (e) => console.warn('[sky]', e))
+    return () => {
+      alive = false
+    }
+  }, [want, look])
+  const [mw, setMw] = useState<Awaited<ReturnType<typeof loadMilkyWay>> | null>(null)
+  useEffect(() => {
+    if (look === 'sky' && night && !mw) loadMilkyWay().then(setMw, () => {})
+  }, [look, night, mw])
+  const ready = look === 'sky' && !!data && !!pics && pics.key === want.join(' ') && (!night || !!mw)
+
+  // ---- the drawing
+  const base = useRef<HTMLCanvasElement>(null)
+  const far = useRef<HTMLCanvasElement>(null)
+  const near = useRef<HTMLCanvasElement>(null)
+  const rainFar = useRef<HTMLCanvasElement>(null)
+  const rainNear = useRef<HTMLCanvasElement>(null)
+  const glassEl = useRef<HTMLCanvasElement>(null)
+  const flashEl = useRef<HTMLCanvasElement>(null)
+  const [zoom, setZoom] = useState<Zoom>({ k: 1, ox: 0, oy: 0 })
+  const zref = useRef(zoom)
+  zref.current = zoom
+  const hits = useRef<{ hits: Hit[]; moon: { x: number; y: number; r: number } | null }>({ hits: [], moon: null })
+  const [marks, setMarks] = useState<{ moon: { x: number; y: number; r: number } | null; qibla: { x: number; y: number } | null; sun: boolean }>({ moon: null, qibla: null, sun: false })
+  const dpr = typeof window === 'undefined' ? 1 : Math.min(2, window.devicePixelRatio || 1)
+
+  useEffect(() => {
+    if (!ready || !base.current) return
+    const prep = (c: HTMLCanvasElement | null, w = W, h = H, k = dpr) => {
+      if (!c) return null
+      c.width = Math.round(w * k)
+      c.height = Math.round(h * k)
+      c.style.width = `${w}px`
+      c.style.height = `${h}px`
+      const g = c.getContext('2d')!
+      g.setTransform(k, 0, 0, k, 0, 0)
+      g.clearRect(0, 0, w, h)
+      return g
+    }
+    const t0 = performance.now()
+    const g = prep(base.current)!
+    const { view, b } = fullView({ W, H, hz, at: now, place: where, time, east, k: zoom.k, ox: zoom.ox, oy: zoom.oy })
+    let starHits: Hit[] = []
+    let moon: { x: number; y: number; r: number } | null = null
+    const P = pics!.p
+    if (night) {
+      const dim = wet ? 0.7 : wx === 'cloudy' ? 0.85 : 1
+      drawNightAir(g, view, W, H, dim)
+      const veiled = wet ? 0 : wx === 'cloudy' ? 0.3 : wx === 'fog' ? 0.25 : 1
+      if (veiled > 0) {
+        drawMilkyWay(g, view, mw!, { ...NIGHT_LOOK, mw: { ...NIGHT_LOOK.mw, alpha: veiled } }, 0.75)
+        starHits = drawStars(g, view, data!.stars, { ...NIGHT_LOOK, star: { ...NIGHT_LOOK.star, alpha: veiled } })
+      }
+      moon = drawMoon(g, view, data!.moonTex, b, 30, dpr, NIGHT_LOOK)
+    } else {
+      const ph = photoOf(time, wx)
+      const im = ph ? P[ph] : undefined
+      if (im) drawPhoto(g, im, W, H)
+      drawTone(g, W, H, wx, false)
+      if (time === 'asr' && !wet) {
+        // Asr's warm light low in the west (build.py's .light-asr)
+        const x = east === 1 ? W * 0.08 : W * 0.92
+        const gr = g.createRadialGradient(x, H * 0.62, 0, x, H * 0.62, 260)
+        gr.addColorStop(0, 'rgba(240,176,100,0.32)')
+        gr.addColorStop(1, 'rgba(240,176,100,0)')
+        g.fillStyle = gr
+        g.fillRect(0, 0, W, H)
+      }
+      if (!wet && wx !== 'fog' && wx !== 'dust' && b.moon.alt > 0) moon = drawMoon(g, view, data!.moonTex, b, 30, dpr, DAY_MOON_LOOK)
+    }
+    // the Sun at Maghrib (add223 «Ideas»): at its computed place, half under the horizon at the moment itself
+    let sun = false
+    if (time === 'maghrib' || (time === 'fajr' && b.sun.alt > -2)) {
+      const p = projectDate(view, b.sun.ra, b.sun.dec)
+      if (p && p[2] > -2 && p[0] > -40 && p[0] < W + 40 && !wet) (drawSun(g, p[0], p[1], 17), (sun = true))
+    }
+    // the land: hills at night, low dunes at Maghrib and Fajr (the boards), none by day
+    const groundKind = night ? 'hills' : time === 'maghrib' || time === 'fajr' ? 'dunes' : null
+    if (groundKind) drawGround(g, W, H, hz, groundKind, night ? '#0a0d18' : '#1e1726', night ? [96, 84, 104] : [120, 80, 90])
+    if (night && wx === 'fog') drawTone(g, W, H, 'fog', true)
+    hits.current = { hits: starHits, moon }
+    // the clouds: far behind and near in front, each drawn once and drifted by CSS
+    const kl = P[night ? 'cloud-kl-night' : 'cloud-kl-day'], rg = P[night ? 'cloud-rg-night' : 'cloud-rg-day']
+    const M = 40
+    const gf = prep(far.current, W + 2 * M, H, Math.min(2, dpr))
+    const gn = prep(near.current, W + 2 * M, H, Math.min(2, dpr))
+    if (kl && rg && gf && gn) {
+      gf.translate(M, 0)
+      gn.translate(M, 0)
+      drawFullClouds(gf, kl, rg, W, H, dpr, wx, night, 'behind', hz - 30)
+      drawFullClouds(gn, kl, rg, W, H, dpr, wx, night, 'front', hz - 30)
+    }
+    // the qibla on the horizon (add223 NightHome), at night, with a chosen city, when it falls inside the view
+    let q: { x: number; y: number } | null = null
+    if (night && place && zoom.k === 1) {
+      const dAz = ((((qiblaBearing(place) - (view.az0 ?? 180)) % 360) + 540) % 360) - 180
+      const x = W / 2 - east * view.scale * dAz * (Math.PI / 180)
+      if (x > 28 && x < W - 28) q = { x, y: ridgeTop(W, hz, 'hills', x) }
+    }
+    setMarks({ moon, qibla: q, sun })
+    try {
+      performance.measure('sky-full', { start: t0, end: performance.now() })
+    } catch {
+      // not measurable in this web view
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, W, H, hz, now, time, wx, east, zoom, where.lat, where.lng, place?.lat, place?.lng, dpr])
+
+  // ---- rain: two layers of streaks (a tile twice, falling by one tile with steps: 30 fps), and the glass
+  useEffect(() => {
+    if (look !== 'sky' || !wet) return
+    const tile = (c: HTMLCanvasElement | null, o: Parameters<typeof streakTile>[3]) => {
+      if (!c) return
+      const t = streakTile(W, H, Math.min(2, dpr), o)
+      c.width = t.width
+      c.height = t.height * 2
+      c.style.width = `${W}px`
+      c.style.height = `${H * 2}px`
+      const g = c.getContext('2d')!
+      g.drawImage(t, 0, 0)
+      g.drawImage(t, 0, t.height)
+    }
+    const light: [number, number, number] = night ? [210, 220, 240] : [235, 240, 250]
+    tile(rainFar.current, { n: 300, seed: 5, len: [16, 36], alpha: [0.18, 0.34], width: 0.8, rgb: light })
+    tile(rainNear.current, { n: 140, seed: 3, len: [34, 72], alpha: [0.3, 0.55], width: 1.3, rgb: light })
+  }, [look, wet, W, H, dpr, night])
+  const glass = useRef<Glass | null>(null)
+  const [glassOn, setGlassOn] = useState(false)
+  useEffect(() => {
+    if (look !== 'sky' || !wet || still || !ready || !base.current || !glassEl.current) return
+    let alive = true
+    startGlass(glassEl.current, base.current, W, H).then((gl) => {
+      if (!alive) return gl?.destroy()
+      glass.current = gl
+      setGlassOn(!!gl)
+    })
+    return () => {
+      alive = false
+      glass.current?.destroy()
+      glass.current = null
+      setGlassOn(false)
+    }
+    // the sky behind the glass is the base canvas as drawn now; a new hour or size starts it again
+  }, [look, wet, still, ready, W, H, time]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => glass.current?.run(moving && glassOn), [moving, glassOn])
+
+  // ---- thunder (codes 95–99): one short flash at most every 8 s, never three in a second (WCAG 2.3.1), none still
+  const [flash, setFlash] = useState(false)
+  useEffect(() => {
+    if (look !== 'sky' || wx !== 'thunder' || !moving) return
+    const c = flashEl.current
+    if (c) {
+      const g = (c.width = Math.round(W * dpr), (c.height = Math.round(H * dpr)), c.getContext('2d')!)
+      g.setTransform(dpr, 0, 0, dpr, 0, 0)
+      const x0 = east === 1 ? W * 0.78 : W * 0.22
+      g.lineCap = 'round'
+      for (const [w, col] of [[7, 'rgba(170,160,255,0.35)'], [2, 'rgba(255,255,255,0.95)']] as const) {
+        g.strokeStyle = col
+        g.lineWidth = w
+        g.beginPath()
+        for (const [a, b2, c2, d] of bolt(11, x0, hz * 0.45, x0 - 40, hz)) (g.moveTo(a, b2), g.lineTo(c2, d))
+        g.stroke()
+      }
+    }
+    let timer: ReturnType<typeof setTimeout>
+    const next = () => {
+      timer = setTimeout(() => {
+        setFlash(true)
+        setTimeout(() => setFlash(false), 220)
+        next()
+      }, nextFlashIn(Math.random()))
+    }
+    next()
+    return () => {
+      clearTimeout(timer)
+      setFlash(false)
+    }
+  }, [look, wx, moving, W, H, hz, dpr, east])
+
+  // ---- taps and pinch on the sky (night: stars and the Moon; day: the Moon)
+  const pad = useRef<HTMLDivElement>(null)
+  const [inner, setInner] = useState('')
+  useEffect(() => {
+    const el = pad.current
+    if (!el || look !== 'sky' || !data) return
+    return attachGestures({
+      el,
+      centre: () => ({ cx: el.clientWidth / 2, cy: el.clientHeight / 2, r: el.clientWidth / 2 }),
+      get: () => zref.current,
+      live: (z) => {
+        const z0 = zref.current, S = z.k / z0.k
+        if (night) setInner(`translate(${z.ox - S * z0.ox}px, ${z.oy - S * z0.oy}px) scale(${S})`)
+      },
+      commit: (z) => {
+        setInner('')
+        setCard(null)
+        if (night) setZoom(z)
+      },
+      tap: (x, y) => {
+        // the pad's coordinates → the sky's (the pad starts at the section's top)
+        const bx = x + (el.getBoundingClientRect().left - (back.current?.getBoundingClientRect().left ?? 0)), by = y + geo.top
+        glass.current?.wipe(bx, by)
+        const m = hits.current.moon
+        if (m && Math.hypot(bx - m.x, by - m.y) <= m.r + 14) return setCard(moonCard(new Date(), where, lang, offset))
+        let best: Hit | null = null, bs = Infinity
+        for (const h of hits.current.hits) {
+          const d = Math.hypot(bx - h.x, by - h.y)
+          if (d > 18) continue
+          const s = d + 3 * h.mag
+          if (s < bs) (bs = s), (best = h)
+        }
+        if (best) setCard(starCard(best.cat, best.i, data.names, data.consInfo, { stars: data.srcStars, names: data.names.source, cons: data.consInfo.source ?? '' }, lang))
+        else setCard(null)
+      },
+      wide: () => setZoom({ k: 1, ox: 0, oy: 0 }),
+    })
+  }, [data, look, night, geo.top, where, lang, offset])
+  // a swipe across the glass wipes it too
+  const onMove = useCallback(
+    (e: React.PointerEvent) => {
+      if (!glass.current || e.buttons === 0) return
+      const r = back.current?.getBoundingClientRect()
+      if (r) glass.current.wipe(e.clientX - r.left, e.clientY - r.top)
+    },
+    [],
+  )
+
+  // ---- the date block's words
+  const s = HOME[lang]
+  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset), [lang, now, offset])
+  const gLocale = numberLocale(lang, { ca: 'gregory' })
+  const gDate = new Intl.DateTimeFormat(gLocale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now)
+  const cityLine = place ? placeName : lang === 'ar' ? STAND_IN.name : null
+  const states = creditText(lang).states as Record<string, string>
+  const wxName = wx ? (states[wx] ?? t.wx[wx as keyof typeof t.wx]) : null
+  const wxLine = place && wxNow ? [wxName, wxNow.temp != null ? tempText(lang, wxNow.temp) : null].filter(Boolean).join(' ✦ ') : null
+  const maghrib = line.today?.maghrib
+  const pill = !!place && maghribPill(now.getTime(), maghrib?.getTime() ?? null, still)
+  const push = PUSH_TEXT[lang] ?? PUSH_TEXT.en
+  const tt = TODAY[lang]
+
+  const back$ = host
+    ? createPortal(
+        <div ref={back} className={`sf-back is-${look} t-${time}${wx ? ` wx-${wx}` : ''}${still ? ' is-still' : ''}${moving ? '' : ' is-paused'}`} style={{ height: H, ['--sf-h' as string]: `${H}px` } as CSSProperties} dir={dir} aria-hidden="true" data-testid="sky-full-back">
+          {look === 'drawn' ? (
+            // «السماء المرسومة» as Drawn.dc.html draws it: the gradient, the CSS sun and three drawn clouds
+            <div className="sfd-sky">
+              <div className="sfd-sun" />
+              <div className="sfd-cloud c1" />
+              <div className="sfd-cloud c2" />
+              <div className="sfd-cloud c3" />
+            </div>
+          ) : (
+            <div className="sf-layers" style={inner ? { transform: inner, transformOrigin: `${W / 2}px ${hz}px` } : undefined}>
+              {!ready && <div className="sf-wait" />}
+              <canvas ref={base} className="sf-base" />
+              <canvas ref={far} className="sf-far" />
+              <canvas ref={near} className="sf-near" />
+              {wet && <canvas ref={glassEl} className={`sf-glass${glassOn ? ' is-on' : ''}`} style={{ width: W, height: H }} />}
+              {wet && <canvas ref={rainFar} className="sf-rain sf-rain-far" />}
+              {wet && <canvas ref={rainNear} className="sf-rain sf-rain-near" />}
+              {wx === 'thunder' && <canvas ref={flashEl} className={`sf-flash${flash ? ' is-on' : ''}`} style={{ width: W, height: H }} />}
+            </div>
+          )}
+          <div className={`sf-veil${wet ? ' is-rain' : ''}${dark ? ' is-light' : ''}`} style={{ top: wet ? geo.top - 84 : geo.top - 14 }} />
+          {!night && <div className="sf-fade" />}
+          {night && <div className="sf-dusk" />}
+        </div>,
+        host,
+      )
+    : null
+
+  return (
+    <>
+      {back$}
+      <section ref={section} className={`sky-full is-${look} ink-${ink} t-${time}`} dir={dir} aria-label={fill(t.scene, { place: cityLine ?? STAND_IN.name })} data-testid="sky-full" data-time={time} data-weather={wx ?? ''} data-still={still ? '1' : undefined}>
+        {look === 'sky' && <div ref={pad} className="sf-pad" onPointerMove={onMove} data-testid="sky-pad" />}
+        <div className="sf-date">
+          {cityLine && <p className="sf-city">{cityLine}</p>}
+          {hijri && (
+            <>
+              <p className="sf-hday">{hijri.day}</p>
+              <p className="sf-hmonth">
+                {hijri.month} {hijri.year}
+              </p>
+            </>
+          )}
+          <p className="sf-gdate">{gDate}</p>
+          {wxLine && (
+            <p className="sf-wx" data-testid="sky-weather-line">
+              {wxLine}
+            </p>
+          )}
+          {!place && <p className="sf-standin">{t.standIn}</p>}
+          {!place ? (
+            <button type="button" className="sf-pill sf-setcity" onClick={() => setSheet(true)} aria-haspopup="dialog" data-testid="sky-set-city">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+                <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21Z" />
+                <circle cx="12" cy="10" r="2.4" />
+              </svg>
+              {tt.setCity}
+            </button>
+          ) : pill && maghrib ? (
+            <p className="sf-pill sf-maghrib" data-testid="sky-maghrib-pill">
+              {fill(push.now, { p: push.prayer.maghrib })} ✦ <bdi>{timeOf(maghrib, lang, place.timeZone)}</bdi>
+            </p>
+          ) : occ ? (
+            <a className="sf-pill sf-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="sky-occasion">
+              <span aria-hidden="true">✦ </span>
+              {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
+              <svg className="sf-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+                <path d="m15 6-6 6 6 6" />
+              </svg>
+            </a>
+          ) : null}
+          {!online && (
+            <p className="sf-offline" role="status" data-testid="sky-offline">
+              <span className="sf-dot" aria-hidden="true" />
+              {t.offline}
+            </p>
+          )}
+        </div>
+        {marks.moon && look === 'sky' && (
+          <button
+            type="button"
+            className="sf-moon-tap"
+            style={{ left: marks.moon.x - 22, top: marks.moon.y - geo.top - 22 } as CSSProperties}
+            aria-label={t.moon}
+            onClick={() => setCard(moonCard(new Date(), where, lang, offset))}
+            data-testid="sky-moon"
+          />
+        )}
+        {marks.qibla && look === 'sky' && (
+          <div className="sf-qibla" style={{ left: marks.qibla.x, top: marks.qibla.y - geo.top }} data-testid="sky-qibla">
+            <span className="sf-qibla-label">{t.qiblaLabel}</span>
+            <span className="sf-qibla-glyph" aria-hidden="true">
+              {qibla === 'A' ? <CubeA id="sfq-a" /> : <SealB id="sfq-b" angle={0} />}
+            </span>
+          </div>
+        )}
+        {card && <SkyCard card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
+      </section>
+      {wx === 'rain' || wx === 'thunder' ? (
+        <a className="sky-rain-line sf-line" href={`/hadith/${RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${RAIN.id}`))} data-testid="sky-rain-line" lang="ar" dir="rtl">
+          <span className="sky-rain-text">{RAIN.hadeeth}</span>
+          <span className="sky-rain-ref">
+            {RAIN.grade} · {RAIN.attribution}
+          </span>
+        </a>
+      ) : wx === 'after' ? (
+        <a className="sky-rain-line sf-line" href={`/hadith/${AFTER_RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${AFTER_RAIN.id}`))} data-testid="sky-after-rain-line" lang="ar" dir="rtl">
+          <span className="sky-rain-text">«{AFTER_RAIN.words}»</span>
+          <span className="sky-rain-ref">
+            {AFTER_RAIN.grade} · {AFTER_RAIN.attribution}
+          </span>
+        </a>
+      ) : null}
+      {sheet && (
+        <PlaceSheet
+          open={sheet}
+          onClose={() => setSheet(false)}
+          onPick={(p) => {
+            setPlace(p)
+            setSheet(false)
+          }}
+        />
+      )}
+    </>
+  )
+}
