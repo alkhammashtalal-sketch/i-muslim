@@ -2146,6 +2146,14 @@
    "back": "al-Suddi",
    "how": "arabic-script",
    "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "ئیبن عوسەیمین",
+   "back": "Ibn Uthaymin",
+   "how": "arabic-script",
+   "note": "cards 51-99 full explanation (names-sharh), Claude Sonnet, draft for the Opus review"
   }
  },
  "templates": {
