@@ -1888,6 +1888,54 @@
    "translit": "Qatādah",
    "render": "Қатода",
    "back": "Qatada (the tabi'i, ibn Di'amah)"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "ad-Ḍaḥḥāk",
+   "render": "Даҳҳок",
+   "back": "ad-Dahhak"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ибн Зайд",
+   "back": "Ibn Zayd"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "Ато",
+   "back": "Ata"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "Атийя",
+   "back": "Atiyyah"
+  },
+  "name.matar": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Матар ал-Варроқ",
+   "back": "Matar al-Warraq"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Саъид ибн Жубайр",
+   "back": "Said ibn Jubayr"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "ас-Суддий",
+   "back": "as-Suddi"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "Ибн Касир",
+   "back": "Ibn Kathir"
   }
  },
  "templates": {
