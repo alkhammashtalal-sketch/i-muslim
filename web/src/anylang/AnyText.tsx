@@ -9,8 +9,13 @@ import { anyText } from './overlay'
 import { askText, keptText, type AnyKind } from './text-client'
 
 export function AnyText({ kind, id }: { kind: AnyKind; id: string }) {
-  const { lang, world } = useI18n()
+  const { lang, world, packGen } = useI18n()
   const [got, setGot] = useState<string | null>(() => (world ? keptText(kind, id, world) : null))
+  // the language's pack may arrive after the first draw (pack-client.ts): what it holds shows then, with no request
+  useEffect(() => {
+    const k = world ? keptText(kind, id, world) : null
+    if (k) setGot(k)
+  }, [kind, id, world, packGen])
   const [state, setState] = useState<'idle' | 'busy' | 'later'>('idle')
   // the button only where the Worker has the any-language routes (its GET /api/explain says `anylang`): before that
   // deploy, nothing is offered, so nothing can fail
