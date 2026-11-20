@@ -4926,7 +4926,14 @@
       "fixed": true,
       "note": "item (decision 135 ب, 145): HadeethEnc has a human Bosnian text of 6335, «Ti si Uzvišeni, ništa nije iznad Tebe», so the Arabic with the English beside it does not stand: the English the draft put beside it says the same «the Highest» («Uzvišeni»), and the reviewed ru («Высочайший») and en quote theirs; it is the Prophet's ﷺ own explanation of the name (nothing above You), not another name swapped in; the Bosnian span is verbatim; the whole item is now the human quote, for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Span is verbatim from HadeethEnc bs 6335 and the whole item is the human quote, so no word of ours translates inside it. Caveat accepted under decisions 135/145: HadeethEnc renders «الظاهر» as «Uzvišeni», their own wording, shown with the Arabic and the English beside it."
+     }
     },
     {
      "id": "name-17.meaning.1",
@@ -13135,7 +13142,14 @@
       "fixed": true,
       "note": "item (point 2): the translator's fail reversed and our words rewritten. Rowwad's 4:99 «Allah će njima oprostiti» gives the certainty that Ibn Kathir's own «وعسى من الله موجبة» in the same sentence says the word carries; our words now name the ayah's word with its meaning («„ʿasā“ (možda)») so the reader sees what the scholar comments on, as the reviewed hi does, and as es and fr passed with certain renderings; «preći će preko njih» could read «will step over them» (as pt was fixed for): «prijeći će preko njihova propusta»; for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "fail",
+      "note": "Span «Allah će njima oprostiti» is verbatim from Rowwad 4:99 and «prijeći će preko njihova propusta, ostavljanja hidžre» is faithful. Fails rule 4 and no-added-claim: our gloss «ʿasā (možda)» translates the ayah word «عسى» (inside the quoted source) as «perhaps», which the Arabic never says (it says «وعسى من الله موجبة») and which contradicts Rowwad's «će» certainty. Remove the «(možda)» gloss."
+     }
     },
     {
      "id": "name-47.easy.0",
@@ -16589,7 +16603,14 @@
       "fixed": true,
       "note": "item (point 2): the translator's fail reversed and our words rewritten. Rowwad's 6:59 «samo ih On zna» is plural (the keys of the unseen); our words now take its plural, «stvarnosti veličanstvenosti» (the realities of supreme greatness), so «ih» has its referent, as the reviewed sw and tl did with theirs; the claim (none but He knows the reality of His supreme greatness) is the scholar's; for the Sonnet check (decision 169)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "fail",
+      "note": "Span «samo ih On zna» is verbatim from Rowwad 6:59 (plural «ih», the keys of the unseen). Fails fidelity: the Arabic «وحقيقة الكبرياء» is singular and our «stvarnosti veličanstvenosti» (plural «realities») changes its number to feed the borrowed plural «ih»; the frame «takve su da:» also adds a clause, and the span, about the keys of the unseen, is made to say the reality of the Kibriya. Needs a different span or Arabic left standing."
+     }
     },
     {
      "id": "name-59.deep.7",
@@ -23486,7 +23507,14 @@
       "fixed": true,
       "note": "item and basis (point 2, decision 190): the run is now «يديه إليه أن يردّهما», the scholar's «خائبتين» outside it. HadeethEnc's Bosnian 5499 says «Stidi se da ruke roba koje Mu podigne, tražeći nešto, vrati prazne»: the span «ruke roba koje Mu podigne, tražeći nešto, vrati prazne» says the run (the hands raised to Him, His returning them), and its «prazne» (the hadith's «صفرًا») says the scholar's synonym «خائبتين», so nothing is said twice and no word of ours stands inside the quote, as the reviewed tr («boş çevirmekten»), de («leer») and en («empty-handed») do; «ممن مدّ يديه» is the span's «ruke roba koje Mu podigne», «يستحي» is our «stidi se»; the draft's frame «stidi se onoga ko «…vrati prazne»» (He is shy of the one who «…He returns empty») was broken and is now «stidi se da «…»», HadeethEnc's own construction; the basis (the uncut run «…أن يردهما صفراً») takes the same span and frame, «stidi se» supplying the verb its «وممن» hangs on; the translator's fail is lifted; for the Sonnet check (decisions 169, 190)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "model": "claude-sonnet-5-5",
+      "result": "pass",
+      "note": "Span «ruke roba koje Mu podigne, tražeći nešto, vrati prazne» is verbatim from HadeethEnc bs 5499 (title). It carries the run and «صفرًا»/«خائبتين» (prazne), so nothing is dropped or doubled; our «I stidi se da» is the hadith's own construction and translates nothing inside the quote. Basis checked: «i poziva Svoje robove da Ga mole, i obećava im odgovor» renders «ويدعو عباده إلى دعائه، ويعدهم بالإجابة» fully."
+     }
     },
     {
      "id": "name-85.deep.1",
