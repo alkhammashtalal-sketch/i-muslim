@@ -17,7 +17,7 @@ export type QudsiStrings = {
 const QUDSI_BASE: Record<BaseLang, QudsiStrings> = {
   ar: { title: 'الحديث القدسي لليوم', of: '{n} من {m}', source: 'الصحيح المسند من الأحاديث القدسية، للعدوي' },
   en: { title: 'Qudsi hadith of the day', of: '{n} of {m}', source: 'Al-Sahih al-Musnad: the authentic qudsi hadiths, by al-Adawi' },
-  ur: { title: 'آج کی حدیثِ قدسی', of: '{m} میں سے {n}', source: 'الصحیح المسند من الاحادیث القدسیہ، از العدوی' },
+  ur: { title: 'آج کی حدیثِ قدسی', of: '{m} میں سے {n}', source: 'الصحیح المسند من الاحادیث القدسیہ (صحیح مسند احادیثِ قدسیہ)، از العدوی' },
   id: { title: 'Hadis qudsi hari ini', of: '{n} dari {m}', source: 'Al-Shahih al-Musnad: hadis-hadis qudsi yang sahih, karya al-Adawi' },
   ms: { title: 'Hadis qudsi hari ini', of: '{n} daripada {m}', source: 'Al-Sahih al-Musnad: hadis-hadis qudsi yang sahih, karya al-Adawi' },
   tr: { title: 'Günün kutsî hadisi', of: '{n} / {m}', source: 'es-Sahîhu’l-Müsned: sahih kutsî hadisler, el-Adevî' },
