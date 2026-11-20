@@ -2553,12 +2553,12 @@
      }
     },
     "deep.1": {
-     "tr": "He is the One «teaching you that which you did not know» and enabling them to do what they were not able to do.",
+     "tr": "He is the One who, in the ayah’s words, «taught you that which you did not [previously] know», and enabled them to do what they were not able to do.",
      "quotes": [
       {
        "kind": "human",
-       "text": "teaching you that which you did not know",
-       "source": "quran:2:151",
+       "text": "taught you that which you did not [previously] know",
+       "source": "quran:2:239",
        "translator": "Sahih International"
       }
      ]
@@ -5789,7 +5789,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that no one can count praise of Him; rather He is as He praised Himself, vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility"
+     "tr": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that, in the hadith’s words, «I cannot enumerate praise of you; You are as You have praised Yourself»; He is vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+       "source": "hadith:3566",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "He, the Exalted, is vast in bounty and great in attributes, and knows your inner thoughts and intentions."

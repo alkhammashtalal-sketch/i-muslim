@@ -463,7 +463,7 @@ export function partOfMarked(raw, span) {
  *  `edge` (a span's, optional) is the one word beside `ar` in the ayah that serves the Muyassar's own clause («شيء» of 15:86, «أولئك» of 57:19, triage §1.4):
  *  it is left outside the span, declared, and the reviewer reads it. The Hausa file (another branch, the Gummi quotes) is given its `ar` when that branch is
  *  merged here: AR_PENDING_LANGS. Returns the errors. */
-export const AR_PENDING_LANGS = ['ha']
+export const AR_PENDING_LANGS = []
 export function humanQuoteArErrors(q, lang, shown, ayah) {
   const out = []
   const ref = `${q.sura}:${q.aya}`

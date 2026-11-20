@@ -2542,12 +2542,12 @@
      }
     },
     "deep.1": {
-     "tr": "Il est donc Celui qui s’est chargé «de vous enseigner ce que vous ignoriez» ; et Il les a rendus capables de ce dont ils n’étaient pas capables.",
+     "tr": "Il est Celui qui, selon les mots du verset, a «enseigné ce que vous ignoriez», et Il les a rendus capables de ce dont ils n’étaient pas capables.",
      "quotes": [
       {
        "kind": "human",
-       "text": "de vous enseigner ce que vous ignoriez",
-       "source": "quran:2:151",
+       "text": "enseigné ce que vous ignoriez",
+       "source": "quran:2:239",
        "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
       }
      ]
@@ -5745,7 +5745,19 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Al-Wāsiʿ est Celui dont les attributs, les qualités et ce qui s’y rapporte sont si vastes que nul ne peut dénombrer la louange qui Lui revient ; Il est plutôt comme Il S’est loué Lui-même, vaste en grandeur, en autorité et en royauté, vaste en faveur et en bienfaisance, grand en générosité et en noblesse"
+     "tr": "Al-Wāsiʿ est Celui dont les attributs, les qualités et ce qui s’y rapporte sont si vastes que, selon les mots du hadith, «لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه» ; Il est vaste en grandeur, en autorité et en royauté, vaste en faveur et en bienfaisance, grand en générosité et en noblesse",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "لا يحصى أحد ثناء عليه، بل هو كما اثنى على نفسه",
+       "source": "hadith:3566",
+       "en": {
+        "text": "I cannot enumerate praise of you; You are as You have praised Yourself",
+        "source": "hadeethenc:3566",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Lui, le Très-Haut, est vaste en faveur et grand en attributs, et sait vos secrets et vos intentions."
