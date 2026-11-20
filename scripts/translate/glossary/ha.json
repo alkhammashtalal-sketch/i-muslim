@@ -2334,6 +2334,36 @@
    "how": "transliteration",
    "status": "draft",
    "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-A'mash",
+   "render": "al-A'mash",
+   "back": "al-A'mash",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqiq",
+   "render": "Shaqiq",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "arForms": [
+    "أبي وائل"
+   ],
+   "translit": "Abu Wa'il",
+   "render": "Abu Wa'il",
+   "back": "Abu Wa'il",
+   "how": "transliteration",
+   "status": "draft",
+   "note": "added for the names sharh (ha), cards 51-99, method 2; draft until the independent review clears it; keyed «name.» so the person check reads it; the Latin form as the other Hausa names write them"
   }
  },
  "templates": {
