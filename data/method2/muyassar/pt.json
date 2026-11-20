@@ -5270,6 +5270,307 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:128",
+   "ar": "ليس لك -أيها الرسول- من أمر العباد شيء، بل الأمر كله لله تعالى وحده لا شريك له، ولعل بعض هؤلاء الذين قاتلوك تنشرح صدورهم للإسلام فيسلموا، فيتوب الله عليهم. ومن بقي على كفره يعذبه الله في الدنيا والآخرة بسبب ظلمه وبغيه.",
+   "sentences": [
+    "Não tens, ó Mensageiro, nada do assunto dos servos, pois o assunto é todo de Allah, o Altíssimo, só Ele, sem associado; e talvez os peitos de alguns destes que te combateram se abram ao Islam e se submetam, e Allah então volte a eles com perdão.",
+    "E quem permanecer na sua descrença, Allah o castigará neste mundo e na Outra Vida por causa da sua injustiça e da sua transgressão."
+   ],
+   "text": "Não tens, ó Mensageiro, nada do assunto dos servos, pois o assunto é todo de Allah, o Altíssimo, só Ele, sem associado; e talvez os peitos de alguns destes que te combateram se abram ao Islam e se submetam, e Allah então volte a eles com perdão. E quem permanecer na sua descrença, Allah o castigará neste mundo e na Outra Vida por causa da sua injustiça e da sua transgressão.",
+   "backSentences": [
+    "You have nothing, O Messenger, of the affair of the servants, for the whole affair belongs to Allah, the Exalted, alone, without partner; and perhaps the breasts of some of these who fought you will open to Islam and they will submit, and Allah will then turn to them with forgiveness.",
+    "And whoever remains in his disbelief, Allah will punish him in this world and in the Other Life because of his wrongdoing and his transgression."
+   ],
+   "backTranslation": "You have nothing, O Messenger, of the affair of the servants, for the whole affair belongs to Allah, the Exalted, alone, without partner; and perhaps the breasts of some of these who fought you will open to Islam and they will submit, and Allah will then turn to them with forgiveness. And whoever remains in his disbelief, Allah will punish him in this world and in the Other Life because of his wrongdoing and his transgression.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:129",
+   "ar": "ولله وحده ما في السموات وما في الأرض، يغفر لمن يشاء من عباده برحمته، ويعذب من يشاء بعدله. والله غفور لذنوب عباده، رحيم بهم.",
+   "sentences": [
+    "E só a Allah pertence (ma fi s-samawati wa-ma fi l-ardi yaghfiru li-man yasha'u) – dentre os Seus servos, pela Sua misericórdia –, e castiga quem quiser, pela Sua justiça.",
+    "E Allah é Perdoador dos pecados dos Seus servos, Misericordiador para com eles."
+   ],
+   "text": "E só a Allah pertence (ma fi s-samawati wa-ma fi l-ardi yaghfiru li-man yasha'u) – dentre os Seus servos, pela Sua misericórdia –, e castiga quem quiser, pela Sua justiça. E Allah é Perdoador dos pecados dos Seus servos, Misericordiador para com eles.",
+   "backSentences": [
+    "And to Allah alone belongs (ma fi s-samawati wa-ma fi l-ardi yaghfiru li-man yasha'u) - of His servants, by His mercy -, and He punishes whom He wills, by His justice.",
+    "And Allah is Forgiving of the sins of His servants, Merciful toward them."
+   ],
+   "backTranslation": "And to Allah alone belongs (ma fi s-samawati wa-ma fi l-ardi yaghfiru li-man yasha'u) - of His servants, by His mercy -, and He punishes whom He wills, by His justice. And Allah is Forgiving of the sins of His servants, Merciful toward them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.rahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:129",
+     "ar": "ما في السموات وما في الأرض، يغفر لمن يشاء"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:131",
+   "ar": "اجعلوا لأنفسكم وقاية بينكم وبين النار التي هُيِّئت للكافرين.",
+   "sentences": [
+    "Fazei para vós mesmos uma proteção entre vós e o Fogo que foi preparado para os descrentes."
+   ],
+   "text": "Fazei para vós mesmos uma proteção entre vós e o Fogo que foi preparado para os descrentes.",
+   "backSentences": [
+    "Make for yourselves a protection between you and the Fire that has been prepared for the disbelievers."
+   ],
+   "backTranslation": "Make for yourselves a protection between you and the Fire that has been prepared for the disbelievers.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:132",
+   "ar": "وأطيعوا الله -أيها المؤمنون- فيما أمركم به من الطاعات وفيما نهاكم عنه من أكل الربا وغيره من الأشياء، وأطيعوا الرسول؛ لترحموا، فلا تعذبوا.",
+   "sentences": [
+    "E obedecei a Allah – ó crentes – no que vos ordenou de obediências e no que vos proibiu, como a prática da usura e de outras coisas, e obedecei ao Mensageiro;",
+    "para receberdes misericórdia e não serdes castigados."
+   ],
+   "text": "E obedecei a Allah – ó crentes – no que vos ordenou de obediências e no que vos proibiu, como a prática da usura e de outras coisas, e obedecei ao Mensageiro; para receberdes misericórdia e não serdes castigados.",
+   "backSentences": [
+    "And obey Allah – O believers – in what He commanded you of acts of obedience and in what He forbade you, such as the practice of usury and other things, and obey the Messenger;",
+    "so that you receive mercy and are not punished."
+   ],
+   "backTranslation": "And obey Allah – O believers – in what He commanded you of acts of obedience and in what He forbade you, such as the practice of usury and other things, and obey the Messenger; so that you receive mercy and are not punished.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:133",
+   "ar": "وبادروا بطاعتكم لله ورسوله لاغتنام مغفرة عظيمة من ربكم وجنة واسعة، عرضها السموات والأرض، أعدها الله للمتقين.",
+   "sentences": [
+    "E apressai-vos, com a vossa obediência a Allah e ao Seu Mensageiro, a aproveitar um grande perdão do vosso Senhor e um Paraíso vasto, cuja largura são os céus e a terra, que Allah preparou para os que têm temor a Allah."
+   ],
+   "text": "E apressai-vos, com a vossa obediência a Allah e ao Seu Mensageiro, a aproveitar um grande perdão do vosso Senhor e um Paraíso vasto, cuja largura são os céus e a terra, que Allah preparou para os que têm temor a Allah.",
+   "backSentences": [
+    "And hasten, with your obedience to Allah and His Messenger, to seize a great forgiveness from your Lord and a vast Paradise, whose width is the heavens and the earth, which Allah has prepared for those who have fear of Allah."
+   ],
+   "backTranslation": "And hasten, with your obedience to Allah and His Messenger, to seize a great forgiveness from your Lord and a vast Paradise, whose width is the heavens and the earth, which Allah has prepared for those who have fear of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:134",
+   "ar": "الذين ينفقون أموالهم في اليسر والعسر، والذين يمسكون ما في أنفسهم من الغيظ بالصبر، وإذا قَدَروا عَفَوا عمَّن ظلمهم. وهذا هو الإحسان الذي يحب الله أصحابه.",
+   "sentences": [
+    "Os que gastam os seus bens na facilidade e na dificuldade, e os que retêm com paciência o furor que há em si, e quando tiverem poder perdoam a quem os tratou com injustiça.",
+    "E esta é a excelência cujos possuidores Allah ama."
+   ],
+   "text": "Os que gastam os seus bens na facilidade e na dificuldade, e os que retêm com paciência o furor que há em si, e quando tiverem poder perdoam a quem os tratou com injustiça. E esta é a excelência cujos possuidores Allah ama.",
+   "backSentences": [
+    "Those who spend their wealth in ease and in hardship, and those who restrain with patience the rage that is within them, and when they have power they forgive those who wronged them.",
+    "And this is the excellence whose possessors Allah loves."
+   ],
+   "backTranslation": "Those who spend their wealth in ease and in hardship, and those who restrain with patience the rage that is within them, and when they have power they forgive those who wronged them. And this is the excellence whose possessors Allah loves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:135",
+   "ar": "والذين إذا ارتكبوا ذنبًا كبيرًا أو ظلموا أنفسهم بارتكاب ما دونه، ذكروا وعد الله ووعيده فلجأوا إلى ربهم تائبين، يطلبون منه أن يغفر لهم ذنوبهم، وهم موقنون أنه لا يغفر الذنوب إلا الله، فهم لذلك لا يقيمون على معصية، وهم يعلمون أنهم إن تابوا تاب الله عليهم.",
+   "sentences": [
+    "E os que, quando cometem um pecado grave ou são injustos consigo mesmos ao cometerem o que é menor, recordam a promessa de Allah e a Sua ameaça e recorrem ao seu Senhor arrependidos, pedindo-Lhe que lhes perdoe os pecados, convictos de que ninguém perdoa os pecados senão Allah; por isso não persistem em desobediência, e sabem que, se se arrependerem, Allah aceita o seu arrependimento."
+   ],
+   "text": "E os que, quando cometem um pecado grave ou são injustos consigo mesmos ao cometerem o que é menor, recordam a promessa de Allah e a Sua ameaça e recorrem ao seu Senhor arrependidos, pedindo-Lhe que lhes perdoe os pecados, convictos de que ninguém perdoa os pecados senão Allah; por isso não persistem em desobediência, e sabem que, se se arrependerem, Allah aceita o seu arrependimento.",
+   "backSentences": [
+    "And those who, when they commit a grave sin or wrong themselves by committing something lesser, remember the promise of Allah and His warning and turn to their Lord repentant, asking Him to forgive them their sins, convinced that none forgives sins except Allah; so they do not persist in disobedience, and they know that, if they repent, Allah accepts their repentance."
+   ],
+   "backTranslation": "And those who, when they commit a grave sin or wrong themselves by committing something lesser, remember the promise of Allah and His warning and turn to their Lord repentant, asking Him to forgive them their sins, convinced that none forgives sins except Allah; so they do not persist in disobedience, and they know that, if they repent, Allah accepts their repentance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "hadithExceptions": [
+    {
+     "run": "أنه لا يغفر الذنوب إلا",
+     "reason": "the Muyassar's own statement explaining the ayah 3:135 («ومن يغفر الذنوب إلا الله»); the HadeethEnc hadiths the scan names (5271, 5503, 8280) have these words in a different sentence of theirs, which the Muyassar does not quote"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:136",
+   "ar": "أولئك الموصوفون بتلك الصفات العظيمة جزاؤهم أن يستر الله ذنوبهم، ولهم جنات تجري من تحت أشجارها وقصورها المياه العذبة، خالدين فيها لا يخرجون منها أبدًا. ونِعْمَ أجر العاملين المغفرة والجنة.",
+   "sentences": [
+    "Esses, descritos com essas grandes qualidades, a sua recompensa é que Allah cubra os seus pecados, e terão jardins sob cujas árvores e palácios correm águas doces, nele permanecendo, dele não saindo jamais.",
+    "E excelente é a recompensa dos que agem: o perdão e o Paraíso."
+   ],
+   "text": "Esses, descritos com essas grandes qualidades, a sua recompensa é que Allah cubra os seus pecados, e terão jardins sob cujas árvores e palácios correm águas doces, nele permanecendo, dele não saindo jamais. E excelente é a recompensa dos que agem: o perdão e o Paraíso.",
+   "backSentences": [
+    "Those described with those great qualities, their recompense is that Allah cover their sins, and they will have gardens beneath whose trees and palaces sweet waters flow, remaining in them, never leaving them.",
+    "And excellent is the reward of those who act: forgiveness and Paradise."
+   ],
+   "backTranslation": "Those described with those great qualities, their recompense is that Allah cover their sins, and they will have gardens beneath whose trees and palaces sweet waters flow, remaining in them, never leaving them. And excellent is the reward of those who act: forgiveness and Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:137",
+   "ar": "يخاطب الله المؤمنين لـمَّا أُصيبوا يوم \"أُحد\" تعزية لهم بأنه قد مضت من قبلكم أمم، ابتُلي المؤمنون منهم بقتال الكافرين فكانت العاقبة لهم، فسيروا في الأرض معتبرين بما آل إليه أمر أولئك المكذبين بالله ورسله.",
+   "sentences": [
+    "Allah dirige-Se aos crentes, quando foram atingidos no dia de Uhud, para os consolar, dizendo que já passaram antes de vós nações, das quais os crentes foram provados no combate aos descrentes, e o resultado final foi para eles; percorrei então a terra, tirando lição do que veio a ser o caso desses que desmentiam Allah e os Seus Mensageiros."
+   ],
+   "text": "Allah dirige-Se aos crentes, quando foram atingidos no dia de Uhud, para os consolar, dizendo que já passaram antes de vós nações, das quais os crentes foram provados no combate aos descrentes, e o resultado final foi para eles; percorrei então a terra, tirando lição do que veio a ser o caso desses que desmentiam Allah e os Seus Mensageiros.",
+   "backSentences": [
+    "Allah addresses the believers, when they were struck on the day of Uhud, to console them, saying that nations have passed before you, among whom the believers were tried by fighting the disbelievers and the final outcome was theirs; so travel through the earth, taking a lesson from what became of those who denied Allah and His Messengers."
+   ],
+   "backTranslation": "Allah addresses the believers, when they were struck on the day of Uhud, to console them, saying that nations have passed before you, among whom the believers were tried by fighting the disbelievers and the final outcome was theirs; so travel through the earth, taking a lesson from what became of those who denied Allah and His Messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:139",
+   "ar": "ولا تضْعُفوا -أيها المؤمنون- عن قتال عدوكم، ولا تحزنوا لما أصابكم في \"أُحد\"، وأنتم الغالبون والعاقبة لكم، إن كنتم مصدقين بالله ورسوله متَّبعين شرعه.",
+   "sentences": [
+    "E não fraquejeis – ó crentes – no combate ao vosso inimigo, nem vos entristeçais pelo que vos atingiu em Uhud, pois sois os superiores e o resultado final é vosso, se sois crentes em Allah e no Seu Mensageiro, seguindo a Sua lei."
+   ],
+   "text": "E não fraquejeis – ó crentes – no combate ao vosso inimigo, nem vos entristeçais pelo que vos atingiu em Uhud, pois sois os superiores e o resultado final é vosso, se sois crentes em Allah e no Seu Mensageiro, seguindo a Sua lei.",
+   "backSentences": [
+    "And do not weaken – O believers – in fighting your enemy, nor grieve over what struck you at Uhud, for you are the superior ones and the final outcome is yours, if you are believers in Allah and His Messenger, following His law."
+   ],
+   "backTranslation": "And do not weaken – O believers – in fighting your enemy, nor grieve over what struck you at Uhud, for you are the superior ones and the final outcome is yours, if you are believers in Allah and His Messenger, following His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:141",
+   "ar": "وهذه الهزيمة التي وقعت في \"أُحد\" كانت اختبارًا وتصفية للمؤمنين، وتخليصًا لهم من المنافقين وهلاكًا للكافرين.",
+   "sentences": [
+    "E esta derrota que ocorreu em Uhud foi uma prova e uma purificação para os crentes, e libertação deles dos hipócritas, e perdição para os descrentes."
+   ],
+   "text": "E esta derrota que ocorreu em Uhud foi uma prova e uma purificação para os crentes, e libertação deles dos hipócritas, e perdição para os descrentes.",
+   "backSentences": [
+    "And this defeat that occurred at Uhud was a test and a purification for the believers, and a freeing of them from the hypocrites, and destruction for the disbelievers."
+   ],
+   "backTranslation": "And this defeat that occurred at Uhud was a test and a purification for the believers, and a freeing of them from the hypocrites, and destruction for the disbelievers.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:143",
+   "ar": "ولقد كنتم -أيها المؤمنون- قبل غزوة \"أُحد\" تتمنون لقاء العدو؛ لتنالوا شرف الجهاد والاستشهاد في سبيل الله الذي حَظِي به إخوانكم في غزوة \"بدر\"، فها هو ذا قد حصل لكم الذي تمنيتموه وطلبتموه، فدونكم فقاتلوا وصابروا.",
+   "sentences": [
+    "E já desejáveis, ó crentes, antes da batalha de Uhud, encontrar o inimigo;",
+    "para alcançardes a honra da luta e do martírio no caminho de Allah de que desfrutaram os vossos irmãos na batalha de Badr; eis que já vos aconteceu o que desejastes e pedistes; ide, pois, a ele e combatei e perseverai."
+   ],
+   "text": "E já desejáveis, ó crentes, antes da batalha de Uhud, encontrar o inimigo; para alcançardes a honra da luta e do martírio no caminho de Allah de que desfrutaram os vossos irmãos na batalha de Badr; eis que já vos aconteceu o que desejastes e pedistes; ide, pois, a ele e combatei e perseverai.",
+   "backSentences": [
+    "And you used to wish, O believers, before the battle of Uhud, to meet the enemy;",
+    "to attain the honor of fighting and martyrdom in the way of Allah that your brothers enjoyed in the battle of Badr; behold, what you wished and asked for has now happened to you; so go to it and fight and persevere."
+   ],
+   "backTranslation": "And you used to wish, O believers, before the battle of Uhud, to meet the enemy; to attain the honor of fighting and martyrdom in the way of Allah that your brothers enjoyed in the battle of Badr; behold, what you wished and asked for has now happened to you; so go to it and fight and persevere.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:144",
+   "ar": "وما محمد إلا رسول من جنس الرسل الذين قبله يبلغ رسالة ربه. أفإن مات بانقضاء أجله أو قُتِل كما أشاعه الأعداء رجعتم عن دينكم،، تركتم ما جاءكم به نبيكم؟ ومن يرجِعُ منكم عن دينه فلن يضر الله شيئًا، إنما يضر نفسه ضررًا عظيمًا. أما مَن ثبت على الإيمان وشكر ربه على نعمة الإسلام، فإن الله يجزيه أحسن الجزاء.",
+   "sentences": [
+    "E Muhammad não é senão um Mensageiro da mesma espécie dos Mensageiros que o precederam, que transmite a mensagem do seu Senhor.",
+    "Se ele morrer ao cumprir-se o seu termo ou for morto, como os inimigos espalharam, voltareis atrás da vossa religião, abandonando o que o vosso Profeta vos trouxe?",
+    "E quem de vós voltar atrás da sua religião em nada prejudicará Allah; prejudica apenas a si mesmo com um grande prejuízo.",
+    "Quanto a quem se mantiver firme na fé e agradecer ao seu Senhor a graça do Islam, Allah o retribuirá com a melhor retribuição."
+   ],
+   "text": "E Muhammad não é senão um Mensageiro da mesma espécie dos Mensageiros que o precederam, que transmite a mensagem do seu Senhor. Se ele morrer ao cumprir-se o seu termo ou for morto, como os inimigos espalharam, voltareis atrás da vossa religião, abandonando o que o vosso Profeta vos trouxe? E quem de vós voltar atrás da sua religião em nada prejudicará Allah; prejudica apenas a si mesmo com um grande prejuízo. Quanto a quem se mantiver firme na fé e agradecer ao seu Senhor a graça do Islam, Allah o retribuirá com a melhor retribuição.",
+   "backSentences": [
+    "And Muhammad is nothing but a Messenger of the same kind as the Messengers who preceded him, who conveys the message of his Lord.",
+    "If he dies at the completion of his term or is killed, as the enemies spread, will you turn back from your religion, abandoning what your Prophet brought you?",
+    "And whoever of you turns back from his religion will not harm Allah at all; he harms only himself with a great harm.",
+    "As for whoever stays firm in faith and thanks his Lord for the favor of Islam, Allah will recompense him with the best recompense."
+   ],
+   "backTranslation": "And Muhammad is nothing but a Messenger of the same kind as the Messengers who preceded him, who conveys the message of his Lord. If he dies at the completion of his term or is killed, as the enemies spread, will you turn back from your religion, abandoning what your Prophet brought you? And whoever of you turns back from his religion will not harm Allah at all; he harms only himself with a great harm. As for whoever stays firm in faith and thanks his Lord for the favor of Islam, Allah will recompense him with the best recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:192",
    "ar": "يا ربنا نجِّنا من النار، فإنك -يا ألله- مَن تُدخِلْه النار بذنوبه فقد فضحته وأهنته، وما للمذنبين الظالمين لأنفسهم من أحد يدفع عنهم عقاب الله يوم القيامة.",
    "sentences": [
