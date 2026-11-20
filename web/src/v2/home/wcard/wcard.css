@@ -148,6 +148,7 @@ button.wc {
  * gold keeps 4.5:1 where the time's light and the shamsa's halo brighten the lapis. */
 .wc-skyline.is-veiled,
 .wc-namesky .wc-skyline,
+.wc-qudsicard .wc-skyline,
 .wc-prayer-top .wc-skyline {
   width: fit-content;
   max-width: 100%;
