@@ -47,15 +47,11 @@ export function firstRunLanguage(tags: readonly string[] | undefined, timeZone?:
   if (inArabRegion(tags, timeZone)) return { lang: 'ar', content: 'ar' }
   // A language with the translation of the meanings alone (add-on 0072-add60 §7) opens in it too: Talal, 1 November
   // 12:31 (add-on 0072-add62 §2): «جوال بلغة من الـ28 الجديدة يفتح المعاني بترجمة لغته، والإنجليزية لمن لا ترجمة له».
-  // The seven whose meanings came with add-on 0072-add216 §1 (decision 230 (أ): the English interface) are not of those
-  // 28: the phone opens in English, and the reader picks the language in the picker (its meanings then shown).
-  if (isServed(code) && !ENGLISH_UI_216.has(code)) return { lang: 'en', content: code }
+  // The seven whose meanings came with add-on 0072-add216 §1 open the same way (decision 239 (أ) of 1.3): the English
+  // interface, and the content in the language itself (its meanings, hadith and Hisn al-Muslim where they exist).
+  if (isServed(code)) return { lang: 'en', content: code }
   return { lang: 'en', content: 'en' }
 }
-
-/** The languages served since add-on 0072-add216 §1 alone (QuranEnc's KEYS_216 in scripts/ingest/quranenc-fetch.mjs,
- *  checked in worker/test/anylang-16-0072-add216.test.ts): a phone in one of them opens in English, content and all. */
-export const ENGLISH_UI_216: ReadonlySet<string> = new Set(['dag', 'ilp', 'kbd', 'ko', 'lg', 'luy', 'yao'])
 
 /** The phone's time zone, or undefined where the browser does not say. */
 export function deviceTimeZone(): string | undefined {
