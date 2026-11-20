@@ -2494,7 +2494,7 @@
    }
   },
   "32": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr, Al-ʿAlīm es Aquel cuyo conocimiento abarca lo manifiesto y lo oculto, lo secreto y lo público, lo necesario, lo imposible y lo posible, el mundo de arriba y el de abajo, el pasado, el presente y el futuro, de modo que «No hay nada en la Tierra ni en el cielo que pueda esconderse de Dios»",
@@ -2551,17 +2551,6 @@
      "basis": {
       "tr": "Y el conocimiento de las criaturas, pese a su amplitud y su variedad, cuando se compara con el conocimiento de Al-lah se desvanece y se disipa"
      }
-    },
-    "deep.1": {
-     "tr": "Él es Aquel que les enseñó «lo que ignoraban» y los hizo capaces de lo que no eran capaces.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "lo que ignoraban",
-       "source": "quran:2:151",
-       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
-      }
-     ]
     },
     "deep.2": {
      "tr": "Por eso el creyente que es sincero consigo mismo debe emplear cuanto pueda de su capacidad en conocer los nombres y atributos de Al-lah y en declarar Su santidad, y hacer de este asunto el más importante de sus asuntos"

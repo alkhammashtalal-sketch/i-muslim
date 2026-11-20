@@ -2504,7 +2504,7 @@
    }
   },
   "32": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr Al-ʿAlīm: Dialah yang ilmu-Nya meliputi yang zahir dan yang batin, yang tersembunyi dan yang terang-terangan, yang wajib, yang mustahil dan yang harus, serta alam atas dan alam bawah, masa lalu, masa kini dan masa depan, sehingga «tidak tersembunyi kepadaNya sesuatu pun» daripada segala perkara",
@@ -2561,17 +2561,6 @@
      "basis": {
       "tr": "Dan sesungguhnya ilmu makhluk-makhluk, walaupun luas dan pelbagai, apabila dinisbahkan kepada ilmu Allah, ia lenyap dan hilang"
      }
-    },
-    "deep.1": {
-     "tr": "Maka Dialah yang «mengajarkan kamu apa yang belum kamu ketahui», dan memampukan kamu melakukan apa yang tidak mampu kamu lakukan sebelumnya.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "mengajarkan kamu apa yang belum kamu ketahui",
-       "source": "quran:2:151",
-       "translator": "Basmeih"
-      }
-     ]
     },
     "deep.2": {
      "tr": "Maka hendaklah orang beriman yang ikhlas kepada dirinya sendiri mencurahkan sedaya upayanya dalam mengenali nama-nama Allah, sifat-sifat-Nya dan menyucikan-Nya, dan menjadikan masalah ini yang terpenting di sisinya"

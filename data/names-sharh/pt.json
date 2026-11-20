@@ -2532,7 +2532,7 @@
    }
   },
   "32": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr, Al-ʿAlīm: é Aquele cujo conhecimento abrangeu o manifesto e o oculto, o segredo e o declarado, o necessário, o impossível e o possível; e o mundo superior e o inferior, e o passado, o presente e o futuro: «de Allah nada se esconde»",
@@ -2589,17 +2589,6 @@
      "basis": {
       "tr": "E os conhecimentos das criaturas, apesar da sua amplitude e variedade, quando comparados ao conhecimento de ALLAH, desvanecem-se e se dissipam"
      }
-    },
-    "deep.1": {
-     "tr": "Ele é Aquele que «vos ensina o que não sabíeis» e vos deu capacidade para aquilo de que não éreis capazes.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "vos ensina o que não sabíeis",
-       "source": "quran:2:151",
-       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)"
-      }
-     ]
     },
     "deep.2": {
      "tr": "Assim, convém ao crente que aconselha a si mesmo empenhar o que puder do seu alcance no conhecimento dos nomes de ALLAH e dos Seus atributos, e em santificá-Lo, e fazer desta questão a mais importante para ele"

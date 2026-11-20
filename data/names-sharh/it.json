@@ -2540,7 +2540,7 @@
    }
   },
   "32": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr, Al-ʿAlīm: è Colui la cui scienza ha abbracciato l'esteriore e l'interiore, il segreto e il palese, i doveri, gli impossibili e i possibili, il mondo superiore e inferiore, il passato, il presente e il futuro, sicché a Lui «non si nasconde nulla» di tutte le cose.",
@@ -2597,17 +2597,6 @@
      "basis": {
       "tr": "E le conoscenze delle creature, nonostante la loro vastità e varietà, se paragonate alla scienza di Allah, svaniscono e si dissolvono."
      }
-    },
-    "deep.1": {
-     "tr": "Egli è Colui che ha insegnato loro, con le parole del versetto, «tutto ciò che non sapevate», e li ha resi capaci di ciò di cui non erano capaci.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "tutto ciò che non sapevate",
-       "source": "quran:2:151",
-       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
-      }
-     ]
     },
     "deep.2": {
      "tr": "Perciò il credente, sincero con se stesso, deve impiegare quanto può del suo potere nel conoscere i Nomi di Allah, i Suoi attributi e la Sua santità, e fare di questa questione la più importante per lui."

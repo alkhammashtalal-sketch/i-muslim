@@ -2483,7 +2483,7 @@
    }
   },
   "32": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr, Al-ʿAlīm est Celui dont la science embrasse l’apparent et le caché, le secret et le public, le nécessaire, l’impossible et le possible, le monde d’en haut et le monde d’en bas, le passé, le présent et l’avenir, de sorte que «Rien, sur terre ou dans le ciel, n’échappe à Allah»",
@@ -2540,17 +2540,6 @@
      "basis": {
       "tr": "Et les sciences des créatures, malgré leur étendue et leur diversité, si on les rapporte à la science d’Allah, s’évanouissent et disparaissent"
      }
-    },
-    "deep.1": {
-     "tr": "Il est donc Celui qui s’est chargé «de vous enseigner ce que vous ignoriez» ; et Il les a rendus capables de ce dont ils n’étaient pas capables.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "de vous enseigner ce que vous ignoriez",
-       "source": "quran:2:151",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ]
     },
     "deep.2": {
      "tr": "Il convient donc au croyant qui est sincère envers lui-même de déployer ce qu’il peut de son pouvoir pour connaître les noms d’Allah, Ses attributs et Sa sanctification, et de faire de cette question la plus importante de ses questions"

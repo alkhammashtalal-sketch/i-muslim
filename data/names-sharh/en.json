@@ -2494,7 +2494,7 @@
    }
   },
   "32": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Khabīr, Al-ʿAlīm is the One whose knowledge encompasses the outward and the inward, the secret and the open, the necessary, the impossible and the possible, the upper and the lower world, the past, the present and the future, so, of things, «from Allah nothing is hidden»",
@@ -2551,17 +2551,6 @@
      "basis": {
       "tr": "The knowledge of creatures, for all its breadth and variety, when compared to Allah's knowledge, fades away and vanishes"
      }
-    },
-    "deep.1": {
-     "tr": "He is the One «teaching you that which you did not know» and enabling them to do what they were not able to do.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "teaching you that which you did not know",
-       "source": "quran:2:151",
-       "translator": "Sahih International"
-      }
-     ]
     },
     "deep.2": {
      "tr": "The believer who is sincere toward himself should spend what he can of his ability in knowing Allah's names and attributes and declaring Him holy, and make this question the most important of his questions"
