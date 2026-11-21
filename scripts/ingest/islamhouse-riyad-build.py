@@ -93,7 +93,9 @@ REVIEW_OUT = {
     'en': {
         '3565': "the section 1137 is Ibn Umar's «بادروا الصبح بالوتر»; the app's hadith (Aisha, the witr woken at the end) is the hadith before it, 1136, which the Arabic of 1137 carries in the PDF's text",
     },
-    'tr': {},
+    'tr': {
+        '4555': "the app's hadith (Abu Hurairah: «لا ينظر إلى صوركم وأموالكم ولكن إلى قلوبكم وأعمالكم») is section 7 whose Arabic reads «أجسامكم ولا إلى صوركم»; the Turkish («bedenlerinize ve yüzlerinize», no deeds) renders that other wording, so it says bodies where the app's Arabic says wealth, and leaves out «وأعمالكم»",
+    },
     'fa': {
         '4204': "the app's hadith (Abu Hurairah, «من يرد الله به خيرا يصب منه») is not section 1276, which is Muawiya's «يفقهه في الدين»; the Persian text under 1276 is a different hadith again (Aisha on jihad), so the book's own numbering and translation do not agree there",
         '58099': "the app's hadith (Ibn Umar, the curse on the wasila) is not section 1642, which is Asma's report of the woman whose daughter lost her hair",
