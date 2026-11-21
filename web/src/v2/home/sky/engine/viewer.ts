@@ -56,18 +56,22 @@ export const dayness = (sunAlt: number) => clamp((sunAlt + 12) / 12, 0, 1)
 export const starFade = (sunAlt: number) => 1 - dayness(sunAlt)
 
 // ---- The labels: planets first, then stars by brightness; none overlap, none on an avoid zone or outside the box.
-export type LabelCand = { id: string; x: number; y: number; w: number; h: number; rank: number }
+export type LabelCand = { id: string; x: number; y: number; w: number; h: number; rank: number; /** other places to try, in order, when the first is taken */ alts?: { x: number; y: number }[] }
 export type Box = { x: number; y: number; w: number; h: number }
 const hit = (a: Box, b: Box) => a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y
 /** The labels that fit, in the order given by `rank` (lowest first); `box` bounds them, `avoid` are the zones the
- *  controls and chips stand on. A label's box is its (x, y) top-left, w × h. */
+ *  controls and chips stand on. A label's box is its (x, y) top-left, w × h; when it does not fit, its `alts` are
+ *  tried in turn (the other side of the star); each id is placed once. */
 export function pickLabels(cands: LabelCand[], box: Box, avoid: Box[]): LabelCand[] {
   const out: LabelCand[] = []
   for (const c of [...cands].sort((a, b) => a.rank - b.rank)) {
-    const r = { x: c.x, y: c.y, w: c.w, h: c.h }
-    if (r.x < box.x || r.y < box.y || r.x + r.w > box.x + box.w || r.y + r.h > box.y + box.h) continue
-    if (avoid.some((a) => hit(r, a)) || out.some((o) => hit(r, { x: o.x, y: o.y, w: o.w, h: o.h }))) continue
-    out.push(c)
+    for (const at of [{ x: c.x, y: c.y }, ...(c.alts ?? [])]) {
+      const r = { x: at.x, y: at.y, w: c.w, h: c.h }
+      if (r.x < box.x || r.y < box.y || r.x + r.w > box.x + box.w || r.y + r.h > box.y + box.h) continue
+      if (avoid.some((a) => hit(r, a)) || out.some((o) => hit(r, o))) continue
+      out.push({ ...c, x: at.x, y: at.y })
+      break
+    }
   }
   return out
 }

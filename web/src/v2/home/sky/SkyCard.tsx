@@ -16,7 +16,7 @@ export function SkyCard({ card, close, source, allSources, onSources, onClose, b
   if (board) {
     const ar = !lang || lang === 'ar' || lang === 'ur' || lang === 'fa'
     // each source once, the one most fields rest on first (the catalogue before the names, as the board writes them)
-    const all = [...card.rows.map((r) => r.source), ...(card.foot ? [card.foot] : [])]
+    const all = [...card.rows.map((r) => r.source), ...(card.foot ? [card.foot] : [])].filter(Boolean)
     const srcs = [...new Set(all)].sort((a, b) => all.filter((x) => x === b).length - all.filter((x) => x === a).length)
     return (
       <div className="sky-card is-board" role="dialog" aria-modal="false" aria-labelledby="sky-card-title" data-testid={`sky-card-${card.kind}`}>

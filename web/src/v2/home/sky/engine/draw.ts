@@ -177,10 +177,14 @@ export function drawLines(g: CanvasRenderingContext2D, v: View, cons: Cons, look
     for (const ln of c.lines) {
       g.beginPath()
       let on = false
+      let px = 0
       for (const [a, d] of ln) {
         const p = project(v, (a + 360) % 360, d)
         if (!p || (v.kind !== 'astrolabe' && p[2] < 0)) { on = false; continue }
+        // the flat horizon wraps at its back: a segment that jumps across more than half the circle is not drawn
+        if (on && v.kind === 'horizon' && Math.abs(p[0] - px) > Math.PI * v.scale * v.k) on = false
         on ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]); on = true
+        px = p[0]
       }
       g.stroke()
     }
