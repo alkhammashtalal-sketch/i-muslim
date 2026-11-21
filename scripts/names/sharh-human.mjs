@@ -126,9 +126,12 @@ if (cmd === 'apply') {
     const ss = rec ? sentencesOfBlock(rec.text) : []
     if (!t || !rec || !(win[0] >= 1 && win[1] >= win[0] && win[1] <= ss.length)) { bad.push(id); continue }
     if (hasLatin(lang, ss.slice(win[0] - 1, win[1]).join(' '))) { bad.push(`${id} (Latin letters)`); continue }
+    // a window ends where a sentence ends (QuranEnc's line wraps are not sentence ends)
+    if (/[,،:;؛\-–]$/u.test(ss[win[1] - 1])) { bad.push(`${id} (the window ends inside a sentence: «…${ss[win[1] - 1].slice(-20)}»)`); continue }
     for (const x of t.units) {
       // the machine text it replaces stays in the item for the record
       x.u.machineTr ??= x.u.tr
+      x.u.machineQuotes ??= x.u.quotes
       takeHuman(lang, x.u, t, win[0], win[1], rec)
       if (x.isBasis) bases++
       else {

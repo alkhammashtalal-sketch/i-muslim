@@ -56,6 +56,7 @@ export function humanFaults(lang, id, unit) {
   if (!(Array.isArray(q) && q.length === 1 && q[0].kind === 'human' && typeof q[0].text === 'string' && q[0].text.trim())) return [...f, `${id}: a human unit holds one human quote`]
   if (unit.tr !== `«${q[0].text}»`) f.push(`${id}: tr is not the human text between « »`)
   if (!(h.version && h.url && Number.isInteger(h.sura) && Number.isInteger(h.aya) && Number.isInteger(h.from) && Number.isInteger(h.to))) f.push(`${id}: the human source needs its version, link, ayah and sentences`)
+  if (/[,،:;؛\-–]$/u.test(q[0].text)) f.push(`${id}: the human text ends inside a sentence`)
   if (hasLatin(lang, q[0].text)) f.push(`${id}: Latin letters in a human text of a language written in another script (QuranEnc's own stray marks: this window is not taken)`)
   const recs = sadiRecords()
   if (recs && Number.isInteger(h.sura)) {

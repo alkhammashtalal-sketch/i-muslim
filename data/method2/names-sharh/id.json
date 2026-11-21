@@ -315,6 +315,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -577,6 +586,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Mudarat kalian hanya kembali kepada kalian sendiri: Allah tidak dirugikan oleh kemaksiatan para pelaku maksiat, dan tidak diuntungkan oleh ketaatan orang-orang yang taat",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -642,6 +652,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -704,6 +723,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Kelembutan sebagai sifat-Nya berarti: Dzat yang menjangkau isi hati dan rahasia, yang mengantarkan hamba-hamba-Nya, terutama orang-orang beriman, kepada apa yang baik bagi mereka «dengan cara yang tidak mereka ketahui», dan tanpa mereka perhitungkan.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "dengan cara yang tidak mereka ketahui",
+       "source": "quran:7:182",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -932,6 +960,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "dan: berilah aku rezeki wahai Razzāq, dan berlemah lembutlah kepadaku wahai Latīf, dan semisalnya",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -968,6 +997,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -1286,6 +1324,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -1505,6 +1552,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Pemberitaan-Nya bahwa «Dialah Pemelihara segala sesuatu» menunjukkan bahwa ilmu-Nya meliputi segala sesuatu, kekuasaan-Nya sempurna dalam mengaturnya, pengaturan-Nya sempurna, dan hikmah-Nya yang dengannya Dia menempatkan segala sesuatu pada tempatnya sempurna",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Dialah Pemelihara segala sesuatu",
+       "source": "quran:6:102",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -1616,6 +1672,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -1678,6 +1743,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Sungguh, Allah Maha Pengampun, Maha Mensyukuri»: Dia mengampuni keburukan mereka dan menerima dari mereka kebaikan mereka yang sedikit.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Sungguh, Allah Maha Pengampun, Maha Mensyukuri",
+       "source": "quran:35:30",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -1945,6 +2019,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -2246,6 +2329,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -2327,6 +2419,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Sungguh, Dia Yang Maha Pengampun, Maha Penyayang» yaitu: ampunan dan rahmat adalah sifat-Nya, dua sifat yang melekat pada Dzat-Nya, yang tidak pernah terpisah dari Dzat-Nya",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Sungguh, Dia Yang Maha Pengampun, Maha Penyayang",
+       "source": "quran:12:98",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -2597,6 +2698,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Maka orang yang berdoa berkata, misalnya: Ya Allah, ampunilah aku dan rahmatilah aku, sesungguhnya Engkaulah Al-Ghafūr, Ar-Rahīm",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -2633,6 +2735,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -2828,6 +2939,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Sesungguhnya Tuhanku sangat dekat (rahmat-Nya) dan memperkenankan (doa hamba-Nya)» yaitu: dekat dengan orang yang berdoa kepada-Nya, baik doa permohonan maupun doa ibadah, Dia mengabulkannya dengan memberinya apa yang ia minta dan menerima ibadahnya",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Sesungguhnya Tuhanku sangat dekat (rahmat-Nya) dan memperkenankan (doa hamba-Nya)",
+       "source": "quran:11:61",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -2883,6 +3003,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Maka mohonlah ampun kepada-Nya atas apa yang terjadi dari kalian, berupa kekafiran, kesyirikan dan maksiat, dan tinggalkanlah, «kemudian bertobatlah kepada-Nya» yaitu: kembalilah kepada-Nya dengan tobat yang tulus dan inabah",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "kemudian bertobatlah kepada-Nya",
+       "source": "quran:11:61",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -2953,6 +3082,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -3180,6 +3318,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Kemudian Dia mengkhususkan salat dengan penyebutan meskipun ia termasuk ibadah, karena keutamaan dan kemuliaannya, dan karena ia mencakup penghambaan hati, lisan dan anggota badan.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -3266,6 +3405,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -3390,6 +3538,15 @@
       ],
       "back": "He is Al-Ahad, unique in perfection, «who has the best names», and the perfect and highest attributes and holy acts, with none equal to or like Him.",
       "machineTr": "Dialah Al-Ahad, tunggal dalam kesempurnaan, «yang mempunyai nama-nama yang terbaik», dan sifat-sifat yang sempurna lagi tertinggi serta perbuatan-perbuatan yang suci, yang tidak ada bagi-Nya yang setara dan serupa.",
+      "machineQuotes": [
+       {
+        "kind": "human",
+        "text": "yang mempunyai nama-nama yang terbaik",
+        "source": "quran:20:8",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
+       }
+      ],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -3594,6 +3751,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -3675,6 +3841,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Yang Mahatinggi memerintahkan untuk bertasbih kepada-Nya, yang mencakup berzikir dan beribadah kepada-Nya, tunduk kepada keagungan-Nya dan merendahkan diri di hadapan kebesaran-Nya",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -3773,6 +3940,7 @@
       ],
       "back": "and that the glorification befit the greatness of Allah the Exalted, by mentioning His most beautiful and lofty names, each name with its beautiful and great meaning",
       "machineTr": "dan agar tasbih itu pantas bagi keagungan Allah Ta'ala, dengan menyebut nama-nama-Nya yang terindah dan tinggi, setiap nama dengan maknanya yang indah dan agung",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -3911,6 +4079,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -4199,6 +4376,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -4261,6 +4447,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Tuhan Yang Maha Esa», yaitu: tunggal dan esa dalam Dzat, nama, sifat dan perbuatan-Nya. Tidak ada sekutu bagi-Nya dalam Dzat-Nya, tidak ada yang sama nama, tidak ada yang setara, tidak ada yang serupa, tidak ada yang sepadan, dan tidak ada pencipta maupun pengatur selain Dia",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Tuhan Yang Maha Esa",
+       "source": "quran:2:163",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -4468,6 +4663,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -4762,6 +4966,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -5014,6 +5227,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«yang memiliki kebesaran dan kemuliaan» yaitu: pemilik keagungan, kebesaran dan kemuliaan, yang karenanya diagungkan, dimuliakan dan dihormati",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "yang memiliki kebesaran dan kemuliaan",
+       "source": "quran:55:27",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -5050,6 +5272,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "dan kemuliaan, yaitu keluasan karunia dan kedermawanan, yang mendorong-Nya untuk memuliakan para kekasih-Nya dan makhluk pilihan-Nya dengan berbagai macam kemuliaan",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -5148,6 +5371,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -5517,6 +5749,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -5794,6 +6035,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -5880,6 +6130,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Dialah Allah Yang Menciptakan» bagi seluruh makhluk, Al-Bāriʾ bagi yang diadakan, Al-Musawwir bagi yang dibentuk; nama-nama ini berkaitan dengan penciptaan, pengaturan dan penentuan, dan semua itu hanya milik Allah, tidak ada yang menyekutui-Nya",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Dialah Allah Yang Menciptakan",
+       "source": "quran:59:24",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -5949,6 +6208,7 @@
       ],
       "back": "These names relate to creating, managing and determining, and all of that belongs to Allah alone, with no one sharing in it with Him",
       "machineTr": "Nama-nama ini berkaitan dengan penciptaan, pengaturan dan penentuan, dan semua itu hanya milik Allah, tidak ada yang menyekutui-Nya",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -6040,6 +6300,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara keindahannya adalah bahwa Allah mencintainya, mencintai orang yang mencintainya, dan mencintai agar hamba-hamba-Nya berdoa dan memohon kepada-Nya dengannya",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -6076,6 +6337,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "bahwa «apa yang di langit dan di bumi» seluruhnya senantiasa membutuhkan-Nya, bertasbih dengan memuji-Nya dan memohon kebutuhan mereka kepada-Nya, lalu Dia memberi mereka dari karunia dan kemurahan-Nya apa yang dituntut oleh rahmat dan hikmah-Nya",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "apa yang di langit dan di bumi",
+       "source": "quran:3:83",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -6112,6 +6382,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -6203,6 +6482,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Dialah Yang Maha Melimpahkan Kebaikan, Maha Penyayang» Maka dari kebaikan dan rahmat-Nya kepada kita, Dia memberi kita keridaan-Nya dan surga, dan melindungi kita dari murka-Nya dan neraka",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Dialah Yang Maha Melimpahkan Kebaikan, Maha Penyayang",
+       "source": "quran:52:28",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -6431,6 +6719,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -6512,6 +6809,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Tidak ada sesuatu pun yang serupa dengan Dia» yaitu: tidak ada satu pun makhluk-Nya yang menyerupai atau menyamai Dia Ta'ala, baik dalam Dzat-Nya, nama-nama-Nya, sifat-sifat-Nya maupun perbuatan-Nya",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Tidak ada sesuatu pun yang serupa dengan Dia",
+       "source": "quran:42:11",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -6618,6 +6924,7 @@
       ],
       "back": "none of His creatures resembles or equals Him, the Exalted, whether in His Self, His names, His attributes or His acts",
       "machineTr": "tidak ada satu pun makhluk-Nya yang menyerupai atau menyamai Dia Ta'ala, baik dalam Dzat-Nya, nama-nama-Nya, sifat-sifat-Nya maupun perbuatan-Nya",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -6723,6 +7030,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Ayat ini dan yang semisalnya adalah dalil bagi mazhab Ahlus Sunnah wal Jamaah: menetapkan sifat-sifat dan menafikan keserupaan makhluk",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -6759,6 +7067,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -6897,6 +7214,7 @@
       ],
       "back": "His acceptance of repentance is of two kinds: first, granting success to repent; second, accepting repentance when its conditions are met",
       "machineTr": "Penerimaan tobat-Nya ada dua macam: pertama, memberi taufik untuk bertobat; kedua, menerima tobat apabila syarat-syaratnya terpenuhi",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -7110,6 +7428,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -7172,6 +7499,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Maka Allah adalah Penjaga yang terbaik dan Dia Maha Penyayang di antara para penyayang» yaitu: Dia mengetahui keadaanku, dan aku berharap Dia merahmatiku, sehingga Dia menjaganya dan mengembalikannya kepadaku",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Maka Allah adalah Penjaga yang terbaik dan Dia Maha Penyayang di antara para penyayang",
+       "source": "quran:12:64",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -7241,6 +7577,7 @@
       ],
       "back": "so I do not trust your commitment and your guarding; rather I trust Allah the Exalted",
       "machineTr": "maka aku tidak percaya pada komitmen dan penjagaan kalian, melainkan aku percaya kepada Allah Ta'ala",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -7394,6 +7731,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -7672,6 +8018,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -8006,6 +8361,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -8307,6 +8671,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -8617,6 +8990,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -8874,6 +9256,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -8936,6 +9327,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Al-Hamīd dalam Dzat dan nama-nama-Nya, karena nama-nama itu terindah, dalam sifat-sifat-Nya, karena sifat itu tertinggi, dan dalam perbuatan-perbuatan-Nya, karena perbuatan itu karunia, kebaikan, keadilan, hikmah dan rahmat",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -9124,6 +9516,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -9286,6 +9687,15 @@
       ],
       "back": "Part of the perfection of His life and self-sufficiency is that «He neither dozes nor sleeps», drowsiness being light sleepiness",
       "machineTr": "Di antara kesempurnaan hidup dan kemandirian-Nya adalah bahwa «tidak mengantuk dan tidak tidur», dan kantuk adalah rasa mengantuk ringan",
+      "machineQuotes": [
+       {
+        "kind": "human",
+        "text": "tidak mengantuk dan tidak tidur",
+        "source": "quran:2:255",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
+       }
+      ],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -9442,6 +9852,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -9686,6 +10105,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -9761,6 +10189,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Dialah Yang Mahahalus, Mahateliti» Dzat yang ilmu dan pengetahuan-Nya begitu halus hingga menjangkau rahasia, isi hati dan yang tersembunyi",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Dialah Yang Mahahalus, Mahateliti",
+       "source": "quran:6:103",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -9976,6 +10413,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -10246,6 +10692,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "bahwa «apa yang di langit dan di bumi» seluruhnya senantiasa membutuhkan-Nya, bertasbih dengan memuji-Nya dan memohon kebutuhan mereka kepada-Nya, lalu Dia memberi mereka dari karunia dan kemurahan-Nya apa yang dituntut oleh rahmat dan hikmah-Nya",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "apa yang di langit dan di bumi",
+       "source": "quran:3:83",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -10282,6 +10737,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Semuanya terindah, yaitu sifat-sifat kesempurnaan, bahkan menunjukkan sifat-sifat yang paling sempurna dan paling agung, tanpa kekurangan sedikit pun pada satu pun darinya dari segala sisi",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -10318,6 +10774,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -10361,6 +10826,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Sungguh, Tuhanmu, Dialah Yang Maha Pencipta» bagi setiap makhluk, Maha Mengetahui segala sesuatu, maka tidak ada seorang pun yang luput dari-Nya di antara semua yang diliputi ilmu-Nya dan berlaku atasnya ciptaan-Nya, yaitu seluruh yang ada",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Sungguh, Tuhanmu, Dialah Yang Maha Pencipta",
+       "source": "quran:15:86",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -10462,6 +10936,7 @@
       ],
       "back": "All-Knowing of everything, so no one escapes Him of all that His knowledge encompasses and His creating has come upon",
       "machineTr": "Maha Mengetahui segala sesuatu, maka tidak ada seorang pun yang luput dari-Nya di antara semua yang diliputi ilmu-Nya dan berlaku atasnya ciptaan-Nya",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -10538,6 +11013,7 @@
       ],
       "back": "These names relate to creating, managing and determining, and all of that belongs to Allah alone, with no one sharing in it with Him",
       "machineTr": "Nama-nama ini berkaitan dengan penciptaan, pengaturan dan penentuan, dan semua itu hanya milik Allah, tidak ada yang menyekutui-Nya",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -10613,6 +11089,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Nama-nama ini berkaitan dengan penciptaan, pengaturan dan penentuan, dan semua itu hanya milik Allah, tidak ada yang menyekutui-Nya",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -10649,6 +11126,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "bahwa «apa yang di langit dan di bumi» seluruhnya senantiasa membutuhkan-Nya, bertasbih dengan memuji-Nya dan memohon kebutuhan mereka kepada-Nya",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "apa yang di langit dan di bumi",
+       "source": "quran:3:83",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -10685,6 +11171,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -10747,6 +11242,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Allah Maha Pengasih, Maha Penyayang kepada manusia» yaitu: sangat dan agung rahmat-Nya kepada mereka. Di antara kasih sayang dan rahmat-Nya kepada mereka adalah Dia menyempurnakan nikmat yang telah Dia awali kepada mereka",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Allah Maha Pengasih, Maha Penyayang kepada manusia",
+       "source": "quran:2:143",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -10927,6 +11431,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -11210,6 +11723,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -11454,6 +11976,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -11709,6 +12240,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "dan: berilah aku rezeki wahai Razzāq, dan berlemah lembutlah kepadaku wahai Latīf, dan semisalnya",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -11745,6 +12277,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -12015,6 +12556,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -12269,6 +12819,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -12331,6 +12890,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Dia As-Samīʿ bagi seluruh suara, dalam berbagai bahasa dan beragam kebutuhan",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -12525,6 +13085,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -12777,6 +13346,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -12839,6 +13417,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Dan Allah Maha Menyaksikan segala sesuatu» dalam ilmu, pendengaran dan penglihatan",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Dan Allah Maha Menyaksikan segala sesuatu",
+       "source": "quran:58:6",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -12937,6 +13524,7 @@
       ],
       "back": "or it was hidden from them that Allah encompasses their deeds and will repay their acts",
       "machineTr": "atau tersembunyi bagi mereka bahwa Allah meliputi amal-amal mereka dan akan membalas perbuatan mereka",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -13018,6 +13606,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Dan Engkaulah Yang Maha Menyaksikan atas segala sesuatu» dalam ilmu, pendengaran dan penglihatan: ilmu-Mu meliputi yang diketahui, pendengaran-Mu meliputi yang didengar, dan penglihatan-Mu meliputi yang dilihat",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Dan Engkaulah Yang Maha Menyaksikan atas segala sesuatu",
+       "source": "quran:5:117",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -13054,6 +13651,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -13097,6 +13703,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Kemudian Dia mensifati diri-Nya dengan keumuman ilmu yang menyeluruh, tentang apa yang gaib dari makhluk dan apa yang mereka saksikan",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -13156,6 +13763,7 @@
       ],
       "back": "Then He described Himself with the all-embracing generality of knowledge, of what is unseen by creatures and what they witness",
       "machineTr": "Kemudian Dia mensifati diri-Nya dengan keumuman ilmu yang menyeluruh, tentang apa yang gaib dari makhluk dan apa yang mereka saksikan",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -13257,6 +13865,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Maka Dia memberitakan bahwa Dia adalah Allah, yang disembah, «tidak ada tuhan selain Dia», dan itu karena kesempurnaan-Nya yang agung, kebaikan-Nya yang menyeluruh, dan pengaturan-Nya yang umum",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "tidak ada tuhan selain Dia",
+       "source": "quran:59:22",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -13331,6 +13948,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -13611,6 +14237,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -13860,6 +14495,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -14011,6 +14655,7 @@
       ],
       "back": "But a person is not excused unless he has exerted his effort and the doors of means are closed to him",
       "machineTr": "Tetapi manusia tidak dimaafkan kecuali jika ia telah mengerahkan kemampuannya dan pintu-pintu upaya tertutup baginya",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -14087,31 +14732,14 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya99.html",
-     "tr": "«Di dalam ayat yang mulia ini terdapat sebuah dalil bahwa orang yang tidak mampu mengerjakan suatu perintah berupa kewajiban atau selainnya, maka sesungguhnya ia dimaafkan, sebagaimana Allah سبحانه وتعالى berfirman tentang orang-orang yang tidak mampu berjihad,»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Di dalam ayat yang mulia ini terdapat sebuah dalil bahwa orang yang tidak mampu mengerjakan suatu perintah berupa kewajiban atau selainnya, maka sesungguhnya ia dimaafkan, sebagaimana Allah سبحانه وتعالى berfirman tentang orang-orang yang tidak mampu berjihad,",
-       "source": "saadi:4:99",
-       "translator": "QuranEnc indonesian_saadi 1.0.0"
-      }
-     ],
-     "mark": "human",
-     "label": "ترجمة بشرية",
-     "translator": "QuranEnc indonesian_saadi 1.0.0",
+     "tr": "Dan dalam ayat yang mulia ini ada dalil bahwa siapa yang tidak mampu melakukan yang diperintahkan, baik wajib maupun lainnya, maka ia dimaafkan",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "a human translation (QuranEnc), taken as it is",
-     "machineTr": "Dan dalam ayat yang mulia ini ada dalil bahwa siapa yang tidak mampu melakukan yang diperintahkan, baik wajib maupun lainnya, maka ia dimaafkan",
-     "human": {
-      "key": "indonesian_saadi",
-      "version": "1.0.0",
-      "date": "27/07/2026",
-      "sura": 4,
-      "aya": 99,
-      "from": 4,
-      "to": 4,
-      "url": "https://quranenc.com/en/browse/indonesian_saadi/4"
-     }
+     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+     "back": "And in the noble verse is evidence that whoever is unable to do what is commanded, obligatory or otherwise, is excused"
     },
     {
      "id": "name-47.deep.4",
@@ -14138,6 +14766,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -14387,6 +15024,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -14655,6 +15301,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -14698,6 +15353,22 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Firman-Nya: «sungguh, Aku Maha Pengampun», yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan, dan beriman kepada «Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian», dan beramal saleh berupa amalan hati dan badan serta ucapan lisan",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "sungguh, Aku Maha Pengampun",
+       "source": "quran:20:82",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian",
+       "source": "quran:4:136",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -14837,6 +15508,7 @@
       ],
       "back": "and walking the paths of guidance of every kind: seeking knowledge, reflecting on a verse or hadith until a meaning becomes clear to him by which he is guided, and calling to the true religion",
       "machineTr": "dan menempuh jalan-jalan hidayah dengan segala macamnya: menuntut ilmu, merenungkan ayat atau hadis sampai jelas baginya suatu makna yang dengannya ia mendapat petunjuk, dan berdakwah kepada agama yang benar",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -14880,6 +15552,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Sebab tobat menghapus apa yang sebelumnya, iman dan Islam meruntuhkan apa yang sebelumnya, dan amal saleh yang berupa kebaikan-kebaikan menghilangkan keburukan-keburukan",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -14954,6 +15627,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Maka orang yang berdoa berkata, misalnya: Ya Allah, ampunilah aku dan rahmatilah aku, sesungguhnya Engkaulah Al-Ghafūr, Ar-Rahīm, dan terimalah tobatku, wahai Tawwāb",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -14990,6 +15664,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -15071,6 +15754,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«dan Allah Dialah Yang Mahakaya (tidak memerlukan apa pun), Maha Terpuji» yaitu: Dzat yang memiliki kekayaan sempurna dari segala sisi, sehingga tidak membutuhkan apa yang dibutuhkan makhluk-Nya, dan tidak berhajat kepada sesuatu pun yang menjadi hajat makhluk",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "dan Allah Dialah Yang Mahakaya (tidak memerlukan apa pun), Maha Terpuji",
+       "source": "quran:35:15",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -15241,6 +15933,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Tetapi orang yang diberi taufik di antara mereka adalah yang senantiasa melihat kefakirannya dalam setiap keadaan urusan agama dan dunianya, merendahkan diri kepada-Nya, dan memohon agar tidak diserahkan kepada dirinya sendiri sekejap mata pun",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -15330,6 +16023,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -15603,6 +16305,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -15770,6 +16481,7 @@
       ],
       "back": "He is able to do all that, so beware of persisting in disobedience to Him",
       "machineTr": "Dia mampu atas semua itu, maka waspadalah dari terus-menerus bermaksiat kepada-Nya",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -15863,6 +16575,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang tanda-tanda (kekuasaan Kami)» yaitu: Kami variasikan dan Kami datangkan dalam banyak bentuk, semuanya menunjukkan kebenaran.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang tanda-tanda (kekuasaan Kami)",
+       "source": "quran:6:65",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -15899,6 +16620,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -16019,6 +16749,7 @@
       ],
       "back": "So none of them acts, moves or rests except by His will",
       "machineTr": "Maka tidak ada di antara mereka yang bertindak, bergerak atau diam kecuali dengan kehendak-Nya",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -16066,6 +16797,7 @@
       ],
       "back": "Kings and others cannot leave His dominion and authority; rather they are managed and subdued",
       "machineTr": "Para raja dan selain mereka tidak dapat keluar dari kerajaan dan kekuasaan-Nya, bahkan mereka diatur dan ditundukkan",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -16113,6 +16845,7 @@
       ],
       "back": "So since He is Al-Qāhir and others are subdued, He is the One who deserves worship.",
       "machineTr": "Maka apabila Dia Al-Qāhir dan selain-Nya ditundukkan, Dialah yang berhak disembah.",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -16202,6 +16935,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Dia Maha Bijaksana dalam apa yang Dia perintahkan dan larang, beri pahala dan hukum, dan dalam apa yang Dia ciptakan dan tetapkan.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -16262,6 +16996,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -16324,6 +17067,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Karena Al-Quddūs menunjukkan penyucian dari segala kekurangan dan pengagungan Allah dalam sifat dan keagungan-Nya.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -16383,6 +17127,7 @@
       ],
       "back": "Because Al-Quddūs shows declaring Him free of every deficiency and magnifying Allah in His attributes and majesty.",
       "machineTr": "Karena Al-Quddūs menunjukkan penyucian dari segala kekurangan dan pengagungan Allah dalam sifat dan keagungan-Nya.",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -16541,6 +17286,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -16603,6 +17357,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Sungguh, Allah Mahakuasa atas segala sesuatu» maka tidak ada yang melemahkan-Nya, dan di antara kekuasaan-Nya adalah apabila Dia menghendaki sesuatu, Dia melakukannya tanpa ada yang menghalangi dan menentang.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Sungguh, Allah Mahakuasa atas segala sesuatu",
+       "source": "quran:2:20",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -16747,6 +17510,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Dan dalam ayat ini dan yang semisalnya terdapat bantahan terhadap Qadariyah, yang mengatakan bahwa perbuatan mereka tidak termasuk dalam kekuasaan Allah Ta'ala",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -16821,6 +17585,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -16864,6 +17637,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«dan Dia Mahakuat, Mahaperkasa» Dzat yang memiliki seluruh kekuatan, maka tidak ada daya dan kekuatan bagi seorang pun dari makhluk kecuali dengan-Nya, yang kepada-Nya segala sesuatu tunduk.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "dan Dia Mahakuat, Mahaperkasa",
+       "source": "quran:42:19",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -17098,6 +17880,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -17160,6 +17951,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Al-Qahhār adalah Dzat yang segala sesuatu tunduk pada penundukan dan kekuasaan-Nya, maka apa yang Dia kehendaki terjadi dan apa yang tidak Dia kehendaki tidak terjadi",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -17348,6 +18140,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -17559,6 +18360,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Dan di antara kebesaran-Nya adalah bahwa «Kursi-Nya meliputi langit dan bumi», dan di antara keagungan dan kebesaran-Nya adalah bahwa ubun-ubun para hamba berada di tangan-Nya, sehingga mereka tidak bertindak kecuali dengan kehendak-Nya",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Kursi-Nya meliputi langit dan bumi",
+       "source": "quran:2:255",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -17698,6 +18508,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -17976,6 +18795,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -18038,6 +18866,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Al-Muʾmin, yaitu: Dzat yang membenarkan para rasul dan nabi-Nya atas apa yang mereka bawa, dengan tanda-tanda yang jelas, bukti-bukti yang pasti dan hujah-hujah yang terang.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -18199,6 +19028,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Mahasuci dari segala cela, kezaliman dan kesewenang-wenangan.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -18254,6 +19084,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -18517,6 +19356,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -18723,6 +19571,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Mahasuci Allah dari apa yang mereka persekutukan» dan ini adalah penyucian umum dari segala yang disifatkan kepada-Nya oleh orang-orang yang menyekutukan dan menentang-Nya.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Mahasuci Allah dari apa yang mereka persekutukan",
+       "source": "quran:52:43",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -18778,6 +19635,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -18900,6 +19766,7 @@
       ],
       "back": "no fugitive can frustrate Him, and no one goes out of His authority",
       "machineTr": "tidak ada pelarian yang melemahkan-Nya, dan tidak ada seorang pun yang keluar dari kekuasaan-Nya",
+      "machineQuotes": [],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -18991,6 +19858,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Maka tidak ada seorang pun dari mereka yang luput dari-Nya, dan Dia mengetahui «apa yang ditelan bumi dari (tubuh) mereka», maka Mahasuci Al-Qawiyy, Al-Matīn.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "apa yang ditelan bumi dari (tubuh) mereka",
+       "source": "quran:50:4",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -19027,6 +19903,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "dan kehendak-Nya berlaku atas seluruh makhluk, maka apa yang Allah kehendaki terjadi dan apa yang tidak Dia kehendaki tidak terjadi",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -19082,6 +19959,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -19144,6 +20030,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Sesungguhnya Tuhanku sangat dekat (rahmat-Nya) dan memperkenankan (doa hamba-Nya)» yaitu: dekat dengan orang yang berdoa kepada-Nya, baik doa permohonan maupun doa ibadah, Dia mengabulkannya dengan memberinya apa yang ia minta dan menerima ibadahnya",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Sesungguhnya Tuhanku sangat dekat (rahmat-Nya) dan memperkenankan (doa hamba-Nya)",
+       "source": "quran:11:61",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -19351,6 +20246,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -19446,6 +20350,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Mulia; dan kemuliaan adalah keagungan sifat-sifat dan keluasannya, maka bagi-Nya sifat-sifat kesempurnaan, dan dari setiap sifat kesempurnaan Dia memiliki yang paling sempurna, paling lengkap dan paling menyeluruh.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -19591,6 +20496,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Sesungguhnya Allah Maha Terpuji, Maha Pengasih» yaitu: terpuji sifat-sifat-Nya, karena sifat-sifat-Nya adalah sifat kesempurnaan, terpuji perbuatan-Nya, karena perbuatan-Nya adalah kebaikan, kedermawanan, kebajikan, hikmah, keadilan dan kejujuran.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Sesungguhnya Allah Maha Terpuji, Maha Pengasih",
+       "source": "quran:11:73",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -19627,6 +20541,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "yaitu: rahmat, kebaikan dan keberkahan-Nya tidak pernah berhenti, yaitu tambahan dari kebaikan dan kebajikan-Nya, dan turunnya kebaikan ilahi kepada hamba",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -19682,6 +20597,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -19966,6 +20890,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -20210,6 +21143,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Nama-nama ini berkaitan dengan penciptaan, pengaturan dan penentuan, dan semua itu hanya milik Allah, tidak ada yang menyekutui-Nya",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -20246,6 +21180,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara keindahannya adalah bahwa Allah mencintainya, mencintai orang yang mencintainya, dan mencintai agar hamba-hamba-Nya berdoa dan memohon kepada-Nya dengannya",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -20320,6 +21255,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -20539,6 +21483,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Semoga Allah menjadikan kita termasuk mereka, dan tidak menghalangi kita dari kebaikan yang ada di sisi-Nya karena keburukan yang ada pada kita.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -20594,6 +21539,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -20656,6 +21610,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«Allah Maha Kuasa atas segala sesuatu» yaitu: saksi, penjaga dan penghisab atas amal-amal ini, maka Dia membalas masing-masing sesuai haknya.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "Allah Maha Kuasa atas segala sesuatu",
+       "source": "quran:4:85",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -20803,6 +21766,22 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Maka dalam hal ini ada dorongan besar untuk bekerja sama «dalam (mengerjakan) kebajikan dan takwa», dan peringatan keras dari bekerja sama «dalam berbuat dosa dan permusuhan»",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "dalam (mengerjakan) kebajikan dan takwa",
+       "source": "quran:5:2",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "dalam berbuat dosa dan permusuhan",
+       "source": "quran:5:2",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -20904,6 +21883,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -21104,6 +22092,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Kemudian Dia mengulang penyebutan keumuman uluhiyah-Nya dan kesendirian-Nya di dalamnya, dan bahwa Dia pemilik seluruh kerajaan, maka alam atas dan alam bawah serta penghuninya, semuanya milik Allah, fakir dan diatur.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -21164,6 +22153,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -21399,6 +22397,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Semoga Allah menjadikan kita termasuk mereka, dan tidak menghalangi kita dari kebaikan yang ada di sisi-Nya karena keburukan yang ada pada kita.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -21435,6 +22434,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -21478,6 +22486,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Kemudian Dia memberitakan bahwa Dia adalah pelindung dan penolong mereka, maka dalam hal itu ada pemberitahuan kepada mereka dan kabar gembira bahwa Dia akan mengurus urusan mereka dengan kelembutan-Nya dan menjaga mereka dari berbagai keburukan.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -21697,6 +22706,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -22018,6 +23036,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -22285,6 +23312,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -22529,6 +23565,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -22733,6 +23778,21 @@
       ],
       "back": "that is: He is the One, «the One, with no partner», who gives life to creation from nothingness after they «were not yet anything to be mentioned», and causes them to die at the terms He decreed",
       "machineTr": "yaitu: Dialah Dzat «Yang Maha Esa tidak ada sekutu bagi-Nya» yang menghidupkan makhluk dari ketiadaan setelah mereka «belum merupakan sesuatu yang dapat disebut», dan mematikan mereka pada ajal yang Dia tentukan",
+      "machineQuotes": [
+       {
+        "kind": "human",
+        "text": "Yang Maha Esa tidak ada sekutu bagi-Nya",
+        "source": "hadith:3008",
+        "translator": "HadeethEnc"
+       },
+       {
+        "kind": "human",
+        "text": "belum merupakan sesuatu yang dapat disebut",
+        "source": "quran:76:1",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
+       }
+      ],
       "human": {
        "key": "indonesian_saadi",
        "version": "1.0.0",
@@ -22869,6 +23929,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "dan itu tidak sulit dan tidak mustahil bagi Allah",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -22905,6 +23966,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -23184,6 +24254,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -23428,6 +24507,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -23611,6 +24699,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Al-Hamīd dalam perwalian dan pengaturan-Nya, terpuji atas kesempurnaan yang dimiliki-Nya dan atas berbagai karunia yang Dia sampaikan kepada makhluk-Nya.",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -23693,6 +24782,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -23998,6 +25096,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -24261,6 +25368,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -24562,6 +25678,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -24827,6 +25952,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "karena hukum hanya milik Allah, Dialah yang memerintah dan melarang, menetapkan syariat dan menetapkan hukum-hukum",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -24863,6 +25989,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -25195,6 +26330,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -25483,6 +26627,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -25751,6 +26904,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -26026,6 +27188,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Yang Mahatinggi memerintahkan untuk bertasbih kepada-Nya, yang mencakup berzikir dan beribadah kepada-Nya, tunduk kepada keagungan-Nya dan merendahkan diri di hadapan kebesaran-Nya",
+     "machineQuotes": [],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -26081,6 +27244,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -26338,6 +27510,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -26618,6 +27799,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -26933,6 +28123,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -27255,6 +28454,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -27604,6 +28812,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -27890,6 +29107,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -28161,6 +29387,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -28489,6 +29724,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -28740,6 +29984,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -28965,6 +30218,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",
@@ -29367,6 +30629,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu",
+       "source": "quran:7:180",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "indonesian_saadi",
       "version": "1.0.0",

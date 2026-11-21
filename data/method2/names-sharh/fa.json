@@ -96,6 +96,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«الله بی‌نیاز است» یعنی: کسی که در همهٔ نیازها به او رو می‌آورند. پس اهل جهان بالا و پایین به‌غایت نیازمند اویند؛ نیازهای خود را از او می‌خواهند و در کارهای مهم خود به او رو می‌آورند.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "الله بی‌نیاز است",
+       "source": "quran:112:2",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -279,6 +288,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "زیرا او در صفات خود کامل است: العليم که در علم خود کامل است، الحليم که در بردباری خود کامل است، الرحيم که در رحمت خود کامل است، آن که رحمتش «همه چیز را فراگرفته است»",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "همه چیز را فراگرفته است",
+       "source": "quran:7:156",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -363,6 +381,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -714,6 +741,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -781,6 +817,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و لطف، به عنوان یکی از صفات او تعالی، یعنی: کسی که بر نهان‌های دل‌ها و رازها آگاه است، کسی که بندگانش (به‌ویژه مؤمنان) را به آنچه خیر آنان در آن است می‌رساند «از جایى كه نمى‌دانند» و گمانش را هم نمی‌کنند.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "از جایى كه نمى‌دانند",
+       "source": "quran:7:182",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -1060,6 +1105,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -1427,6 +1481,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -1794,6 +1857,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -2040,6 +2112,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "سپاس‌گزار است، چرا که نیکی‌ها را از ما پذیرفت و چند برابر کرد، و از فضل خود چیزی به ما داد که اعمال و آرزوهای ما به آن نمی‌رسید",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -2172,6 +2245,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -2506,6 +2588,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "المتكبر کسی است که کبریا و عظمت از آنِ اوست، پاک از همهٔ عیب‌ها و ستم و بیداد.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -2542,6 +2625,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -2884,6 +2976,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "ولی پروردگارتان را با نام‌هایش که بر کرم و بخشندگی او دلالت دارد بشناسید، و بدانید که او «همۀ گناهانتان را می‌بخشد»",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "همۀ گناهانتان را می‌بخشد",
+       "source": "quran:39:53",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -2944,6 +3045,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -3166,6 +3276,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«بی‌تردید، پروردگارم نزدیک [و] اجابتگر است» یعنی: به کسی که او را با دعای درخواست یا دعای عبادت بخواند نزدیک است، خواسته‌اش را می‌دهد و عبادتش را می‌پذیرد",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "بی‌تردید، پروردگارم نزدیک [و] اجابتگر است",
+       "source": "quran:11:61",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -3226,6 +3345,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "پس از آنچه از شما سر زده، از کفر و شرک و گناهان، آمرزش بخواهید و از آن دست بکشید، «سپس به سویش بازگردید» یعنی: با توبهٔ خالص و بازگشت به سوی او برگردید",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "سپس به سویش بازگردید",
+       "source": "quran:11:61",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -3301,6 +3429,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -3555,6 +3692,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "سپس نماز را به‌ویژه یاد کرد، هرچند در عبادت داخل است، به سبب فضیلت و شرف آن، و اینکه عبودیت دل و زبان و اندام را در بر دارد.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -3646,6 +3784,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -3713,6 +3860,22 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«او الله یکتا و یگانه است» یعنی: یگانگی در او منحصر شده است؛ پس او الأحد است که در کمال یگانه است، همو که «نیکوترین نام‌ها از آنِ اوست»، و صفات کامل و والا و کارهای پاک دارد، همو که نه همتایی دارد و نه همانندی.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "او الله یکتا و یگانه است",
+       "source": "quran:112:1",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "نیکوترین نام‌ها از آنِ اوست",
+       "source": "quran:20:8",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -3777,6 +3940,15 @@
        }
       ],
       "machineTr": "پس او الأحد است که در کمال یگانه است، همو که «نیکوترین نام‌ها از آنِ اوست»، و صفات کامل و والا و کارهای پاک دارد، همو که نه همتایی دارد و نه همانندی.",
+      "machineQuotes": [
+       {
+        "kind": "human",
+        "text": "نیکوترین نام‌ها از آنِ اوست",
+        "source": "quran:20:8",
+        "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+        "span": true
+       }
+      ],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -4019,6 +4191,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -4110,6 +4291,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "او تعالی به تسبیح خود فرمان می‌دهد، که یادکردن او و عبادتش و فروتنی برای جلال او و خاکساری در برابر عظمت او را در بر دارد",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -4215,6 +4397,7 @@
        }
       ],
       "machineTr": "و اینکه تسبیحی باشد درخور عظمت الله تعالی، به اینکه نیکوترین و بلندترین نام‌های او یاد شود، هر نامی با معنای نیکو و بزرگش",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -4383,6 +4566,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -4426,6 +4618,14 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«بخوان و پروردگارت [از همه] بزرگوار‌تر است.» یعنی: صاحب صفات بسیار و گسترده، پرکرم و نیکوکار، گسترده‌بخشش.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "بخوان و پروردگارت [از همه] بزرگوار‌تر است.",
+       "source": "quran:96:3",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)"
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -4709,6 +4909,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -5012,6 +5221,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -5345,6 +5563,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -5486,6 +5713,15 @@
        }
       ],
       "machineTr": "و باقی می‌ماند «زنده‌ا‌ی که هرگز نمی‌میرد»",
+      "machineQuotes": [
+       {
+        "kind": "human",
+        "text": "زنده‌ا‌ی که هرگز نمی‌میرد",
+        "source": "quran:25:58",
+        "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+        "span": true
+       }
+      ],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -5626,6 +5862,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«پروردگار باشکوه و ارجمندت» یعنی: صاحب عظمت و بزرگی و شکوه، که به سبب او بزرگ و ارجمند و گرامی داشته می‌شود",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پروردگار باشکوه و ارجمندت",
+       "source": "quran:55:27",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -5758,6 +6003,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -6164,6 +6418,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -6262,6 +6525,21 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و الباطن؛ به تعبیر حدیث: «هيچ چيز از تو پنهان نبوده و نزدیک تر از تو نيست». «به هر چیزى داناست»؛ علم او بر آشکارها و نهان‌ها و رازها و پوشیده‌ها و کارهای پیشین و پسین احاطه یافته است",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "هيچ چيز از تو پنهان نبوده و نزدیک تر از تو نيست",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "به هر چیزى داناست",
+       "source": "quran:57:3",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -6462,6 +6740,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -6622,6 +6909,7 @@
        }
       ],
       "machineTr": "و این نام‌ها به آفرینش و تدبیر و تقدیر مربوط‌اند، و اینکه همهٔ اینها را الله به‌تنهایی دارد و کسی در آن با او شریک نیست",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -6727,6 +7015,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از زیبایی آنها این است که الله آنها را دوست دارد، و هر که آنها را دوست بدارد دوست دارد، و دوست دارد که بندگانش او را بخوانند و با آنها از او بخواهند",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -6763,6 +7052,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "اینکه «هر ‌کس [و هر چه] در آسمان‌ها و زمین است»، همگی به‌طور دائم به او نیازمندند، او را به ستایش تسبیح می‌گویند و نیازهایشان را از او می‌خواهند، و او از فضل و کرم خود آنچه رحمت و حکمتش اقتضا می‌کند به آنان می‌دهد",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "هر ‌کس [و هر چه] در آسمان‌ها و زمین است",
+       "source": "quran:3:83",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -6799,6 +7097,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -7118,6 +7425,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و این هم دعای عبادت را در بر می‌گیرد و هم دعای درخواست، یعنی: همواره با انواع نزدیکی‌جویی‌ها به او تقرب می‌جستیم و در همهٔ زمان‌ها او را می‌خواندیم",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -7154,6 +7462,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -7451,6 +7768,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و این آیه و مانند آن دلیل مذهب اهل سنت و جماعت است: اثبات صفات و نفی همانندی مخلوقات",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -7487,6 +7805,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -7870,6 +8197,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -7937,6 +8273,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«الله بهترین نگهبان است و او مهربان‌ترینِ مهربانان است» یعنی: حال مرا می‌داند، و امید دارم که بر من رحم کند، پس او را نگه دارد و به من بازگرداند",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "الله بهترین نگهبان است و او مهربان‌ترینِ مهربانان است",
+       "source": "quran:12:64",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -8009,6 +8354,7 @@
        }
       ],
       "machineTr": "پس به تعهد و نگهبانی شما اعتماد نمی‌کنم، بلکه به الله تعالی اعتماد می‌کنم",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -8187,6 +8533,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -8506,6 +8861,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -8859,6 +9223,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -9190,6 +9563,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -9542,6 +9924,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -9836,6 +10227,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -10107,6 +10507,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -10462,6 +10871,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -10749,6 +11167,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -10910,6 +11337,7 @@
        }
       ],
       "machineTr": "پس کسی که آفریدگان را آفرید و استوار و نیکو ساخت، چگونه آن را نمی‌داند؟",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -11072,6 +11500,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -11373,6 +11810,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "اینکه «هر ‌کس [و هر چه] در آسمان‌ها و زمین است»، همگی به‌طور دائم به او نیازمندند، او را به ستایش تسبیح می‌گویند و نیازهایشان را از او می‌خواهند، و او از فضل و کرم خود آنچه رحمت و حکمتش اقتضا می‌کند به آنان می‌دهد",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "هر ‌کس [و هر چه] در آسمان‌ها و زمین است",
+       "source": "quran:3:83",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -11409,6 +11855,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "پس همهٔ آنها حسنی‌اند، یعنی صفات کمال‌اند، بلکه بر کامل‌ترین و بزرگ‌ترین صفات دلالت دارند، و در هیچ‌یک از آنها از هیچ جهت نقصی نیست",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -11445,6 +11892,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -11488,6 +11944,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«بی‌تردید، پروردگارت همان آفریدگار» است برای هر آفریده، دانا به هر چیز؛ پس هیچ‌کس از آنچه علمش بر آن احاطه دارد و آفرینشش بر آن جاری شده است او را ناتوان نمی‌کند، و آن همهٔ موجودات است",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "بی‌تردید، پروردگارت همان آفریدگار",
+       "source": "quran:15:86",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -11593,6 +12058,7 @@
        }
       ],
       "machineTr": "دانا به هر چیز؛ پس هیچ‌کس از آنچه علمش بر آن احاطه دارد و آفرینشش بر آن جاری شده است او را ناتوان نمی‌کند",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -11677,6 +12143,7 @@
        }
       ],
       "machineTr": "و این نام‌ها به آفرینش و تدبیر و تقدیر مربوط‌اند، و اینکه همهٔ اینها را الله به‌تنهایی دارد و کسی در آن با او شریک نیست",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -11758,6 +12225,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و این نام‌ها به آفرینش و تدبیر و تقدیر مربوط‌اند، و اینکه همهٔ اینها را الله به‌تنهایی دارد و کسی در آن با او شریک نیست",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -11794,6 +12262,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "اینکه «هر ‌کس [و هر چه] در آسمان‌ها و زمین است» پیوسته به او نیازمندند، به سپاس او تسبیح می‌گویند و نیازهایشان را از او می‌خواهند",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "هر ‌کس [و هر چه] در آسمان‌ها و زمین است",
+       "source": "quran:3:83",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -11830,6 +12307,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -12102,6 +12588,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -12412,6 +12907,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -12688,6 +13192,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -12762,6 +13275,29 @@
       "note": "Spans verbatim (51:58 cut before the ezafe, so no «نیرومند و برقرار»; 11:6 twice). Frame «کسی که دربارهٔ او آمده است:» is third person and adds nothing; «و نه در آسمان» is the scholar's own words. Brackets are Rowwad's grammar. Back fair."
      },
      "machineTr": "«الله است که روزی‌رسان» یعنی: بسیار روزی‌دهنده؛ کسی که دربارهٔ او آمده است: «هیچ جنبنده‌اى در زمین نیست» و نه در آسمان، «مگر [اینكه‌] روزی‌اش بر عهدۀ الله است و [او] قرارگاه و محل مرگش را مى‌داند»",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "الله است که روزی‌رسان",
+       "source": "quran:51:58",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "هیچ جنبنده‌اى در زمین نیست",
+       "source": "quran:11:6",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "مگر [اینكه‌] روزی‌اش بر عهدۀ الله است و [او] قرارگاه و محل مرگش را مى‌داند",
+       "source": "quran:11:6",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -12992,6 +13528,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -13308,6 +13853,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -13603,6 +14157,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -13670,6 +14233,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و او السميع همهٔ صداهاست، با اختلاف زبان‌ها و تنوع نیازها",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -13891,6 +14455,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -13967,6 +14540,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "الشاكر و الشكور از نام‌های الله تعالی است، همو که از بندگانش عمل اندک را می‌پذیرد و بر آن پاداش بزرگ می‌دهد",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -14187,6 +14761,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -14355,6 +14938,7 @@
        }
       ],
       "machineTr": "یا بر آنان پوشیده ماند که الله بر کارهایشان احاطه دارد و آنان را بر کردارشان پاداش می‌دهد",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -14449,6 +15033,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«و تو بر هر چیز گواهی» از جهت علم و شنوایی و بینایی، پس علم تو بر معلومات احاطه کرده و شنوایی‌ات بر شنیدنی‌ها و بینایی‌ات بر دیدنی‌ها",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "و تو بر هر چیز گواهی",
+       "source": "quran:5:117",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -14485,6 +15078,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -14528,6 +15130,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "سپس خود را به علم فراگیر عمومی توصیف کرد، به آنچه از آفریدگان پنهان بود و آنچه می‌بینند",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -14591,6 +15194,7 @@
        }
       ],
       "machineTr": "سپس خود را به علم فراگیر عمومی توصیف کرد، به آنچه از آفریدگان پنهان بود و آنچه می‌بینند",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -14784,6 +15388,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -15094,6 +15707,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -15380,6 +16002,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -15650,6 +16281,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -15928,6 +16568,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -16238,6 +16887,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -16288,6 +16946,22 @@
       "note": "Spans verbatim (20:82, 4:136). The one extra word «كسى» is the ayah's «لمن», said next by the scholar. Frame «سخن او:» is third person. Minor: the 20:82 span ends hanging at «هستم» before «که», acceptable as the shortest span. Back fair."
      },
      "machineTr": "سخن او: «و یقیناً من آمرزندۀ كسى هستم»، یعنی: بسیار آمرزنده و مهربان برای کسی که از کفر و بدعت و نافرمانی توبه کرد و «به الله و فرشتگانِ او و کتاب‌ها و پیامبرانش و روز قیامت» ایمان آورد، و کار شایسته‌ای از کارهای دل و بدن و گفتارهای زبان انجام داد",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "و یقیناً من آمرزندۀ كسى هستم",
+       "source": "quran:20:82",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "به الله و فرشتگانِ او و کتاب‌ها و پیامبرانش و روز قیامت",
+       "source": "quran:4:136",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -16541,6 +17215,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "پس دعاکننده مثلاً می‌گوید: بارالها مرا بیامرز و بر من رحم کن، که تو خود الغفور الرحيم هستی؛ و توبه‌ام را بپذیر، ای تواب",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -16577,6 +17252,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -16668,6 +17352,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«الله است که بی‌نیازِ ستوده است» یعنی: همو که بی‌نیازیِ تام از همهٔ جهات برای اوست، پس به آنچه آفریدگانش بدان نیاز دارند نیاز ندارد، و به چیزی از آنچه آفریدگان بدان نیازمندند محتاج نیست",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "الله است که بی‌نیازِ ستوده است",
+       "source": "quran:35:15",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -16850,6 +17543,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "ولی توفیق‌یافته از آنان کسی است که پیوسته در هر حالی از کارهای دین و دنیایش نیازمندی خود را می‌بیند، و به درگاه او زاری می‌کند، و از او می‌خواهد که او را یک چشم به هم زدن به خودش وانگذارد",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -16886,6 +17580,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "پس چنین کسی به یاری کامل از پروردگار و معبودش سزاوارتر است، همو که به او از مادر به فرزندش مهربان‌تر است.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -16962,6 +17657,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -17272,6 +17976,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -17423,6 +18136,7 @@
        }
       ],
       "machineTr": "ولی از رحمت اوست که از این امت عذاب را برداشت: عذابی که از بالای سرشان با سنگسار و سنگ‌باران و مانند آن می‌آید، و عذابی که از زیر پاهایشان با فرو بردن در زمین می‌آید.",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -17558,6 +18272,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«بنگر چگونه آیات [خود] را گوناگون بیان مى‌كنیم» یعنی: آیات را گوناگون می‌گرداند و به شیوه‌های بسیار می‌آورد، و همه‌شان بر حق دلالت دارند.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "بنگر چگونه آیات [خود] را گوناگون بیان مى‌كنیم",
+       "source": "quran:6:65",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -17594,6 +18317,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -17637,6 +18369,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«او بر بندگانش چیره و فوق [آنان] است»؛ پس هیچ تصرف‌کننده‌ای از آنان تصرف نمی‌کند، و هیچ جنبنده‌ای نمی‌جنبد، و هیچ ساکنی آرام نمی‌گیرد، جز به خواست او",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "او بر بندگانش چیره و فوق [آنان] است",
+       "source": "quran:6:18",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -17732,6 +18473,7 @@
        }
       ],
       "machineTr": "پس هیچ تصرف‌کننده‌ای از آنان تصرف نمی‌کند، و هیچ جنبنده‌ای نمی‌جنبد، و هیچ ساکنی آرام نمی‌گیرد، جز به خواست او",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -17783,6 +18525,7 @@
        }
       ],
       "machineTr": "و پادشاهان و دیگران را بیرون رفتن از پادشاهی و فرمانروایی او نیست، بلکه تدبیر شده و مقهورند",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -17968,6 +18711,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -18254,6 +19006,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -18321,6 +19082,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«الله بر هر کاری تواناست»، پس هیچ چیز او را ناتوان نمی‌کند، و از قدرت اوست که چون چیزی را بخواهد، بی‌هیچ بازدارنده و مخالفی آن را انجام می‌دهد.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "الله بر هر کاری تواناست",
+       "source": "quran:2:20",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -18544,6 +19314,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -18854,6 +19633,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -19068,6 +19856,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و معلوم است که کسی که چنین شأن و وصفی دارد بهتر است از معبودان پراکنده‌ای که فقط نام‌هایی‌اند، نه کمالی دارند و نه کارهایی در اختیارشان است.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -19136,6 +19925,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -19328,6 +20126,15 @@
        }
       ],
       "machineTr": "همو که از بزرگی و کبریای اوست که «در روز قیامت، زمین یكسره در قبضۀ اوست؛ و آسمان‌ها به دست وی درهم‌پیچیده خواهد شد»",
+      "machineQuotes": [
+       {
+        "kind": "human",
+        "text": "در روز قیامت، زمین یكسره در قبضۀ اوست؛ و آسمان‌ها به دست وی درهم‌پیچیده خواهد شد",
+        "source": "quran:39:67",
+        "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+        "span": true
+       }
+      ],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -19376,6 +20183,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کبریای اوست که «کرسیِ او آسمان‌ها و زمین را در بر گرفته است»، و از بزرگی و کبریای اوست که پیشانی‌های بندگان در دست اوست، پس جز به خواست او تصرف نمی‌کنند",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "کرسیِ او آسمان‌ها و زمین را در بر گرفته است",
+       "source": "quran:2:255",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -19507,6 +20323,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و حقیقت کبریا همان است که «جز او [هیچ کس] آن را نمی‌داند»",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "جز او [هیچ کس] آن را نمی‌داند",
+       "source": "quran:6:59",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -19543,6 +20368,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -19874,6 +20708,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -20163,6 +21006,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -20468,6 +21320,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -20535,6 +21396,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "المتكبر کسی است که کبریا و عظمت از آنِ اوست، پاک از همهٔ عیب‌ها و ستم و بیداد.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -20771,6 +21633,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -21071,6 +21942,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -21138,6 +22018,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«بی‌تردید، پروردگارم نزدیک [و] اجابتگر است» یعنی: به کسی که او را با دعای درخواست یا دعای عبادت بخواند نزدیک است، خواسته‌اش را می‌دهد و عبادتش را می‌پذیرد",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "بی‌تردید، پروردگارم نزدیک [و] اجابتگر است",
+       "source": "quran:11:61",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -21377,6 +22266,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -21617,6 +22515,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "«ستوده‌ای بزرگوار است» یعنی: ستوده‌صفات، زیرا صفاتش صفات کمال است، ستوده‌کارها، زیرا کارهایش احسان و بخشندگی و نیکی و حکمت و دادگری و عدالت است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "ستوده‌ای بزرگوار است",
+       "source": "quran:11:73",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -21701,6 +22608,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -21776,6 +22692,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و در این آیهٔ کریمه بیان احاطهٔ الله تعالی بر همهٔ چیزهاست",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -21905,6 +22822,7 @@
        }
       ],
       "machineTr": "و علمش به همهٔ معلومات، و بینایی‌اش به همهٔ دیدنی‌ها، و شنوایی‌اش به همهٔ شنیدنی‌ها احاطه کرده است",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -21953,6 +22871,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و خواست و قدرت او در همهٔ موجودات نافذ شد، و رحمتش اهل زمین و آسمان‌ها را فراگرفت، و با عزت و چیرگی‌اش هر آفریده‌ای را مقهور کرد، و همهٔ چیزها برای او گردن نهادند.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -22069,6 +22988,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -22329,6 +23257,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و این نام‌ها به آفرینش و تدبیر و تقدیر مربوط‌اند، و اینکه همهٔ اینها را الله به‌تنهایی دارد و کسی در آن با او شریک نیست",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -22365,6 +23294,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از زیبایی آنها این است که الله آنها را دوست دارد، و هر که آنها را دوست بدارد دوست دارد، و دوست دارد که بندگانش او را بخوانند و با آنها از او بخواهند",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -22447,6 +23377,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -22694,6 +23633,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "الله ما را از ایشان قرار دهد، و ما را از خیر آنچه نزد اوست به سبب بدیِ آنچه نزد ماست محروم نکند.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -22753,6 +23693,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -22961,30 +23910,33 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya85.html",
-     "tr": "«پس این تحریک و تشویق بزرگی برهمکاری در نیکی و پرهیزگاری است، و باز داشتن و منع بزرگی است از همکاری کردن بر انجام گناه و دشمنی و این مطلب را با فرمودۀ خویش مؤکد نمود:»",
+     "tr": "پس در این ترغیبی بزرگ است به همکاری «در نیكوكارى و پرهیزگاری»، و بازداشتنی بزرگ از همکاری «در گناه و تجاوز»",
      "quotes": [
       {
        "kind": "human",
-       "text": "پس این تحریک و تشویق بزرگی برهمکاری در نیکی و پرهیزگاری است، و باز داشتن و منع بزرگی است از همکاری کردن بر انجام گناه و دشمنی و این مطلب را با فرمودۀ خویش مؤکد نمود:",
-       "source": "saadi:4:85",
-       "translator": "QuranEnc persian_saadi 1.0.0"
+       "text": "در نیكوكارى و پرهیزگاری",
+       "source": "quran:5:2",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "در گناه و تجاوز",
+       "source": "quran:5:2",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
       }
      ],
-     "mark": "human",
-     "label": "ترجمة بشرية",
-     "translator": "QuranEnc persian_saadi 1.0.0",
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "a human translation (QuranEnc), taken as it is",
-     "machineTr": "پس در این ترغیبی بزرگ است به همکاری «در نیكوكارى و پرهیزگاری»، و بازداشتنی بزرگ از همکاری «در گناه و تجاوز»",
-     "human": {
-      "key": "persian_saadi",
-      "version": "1.0.0",
-      "date": "27/07/2026",
-      "sura": 4,
-      "aya": 85,
-      "from": 4,
-      "to": 4,
-      "url": "https://quranenc.com/en/browse/persian_saadi/4"
+     "reviewer": "claude-opus-5-5, independent review (fa), 2026-11-20",
+     "translatorBack": "So in this is a great urging to cooperation {1}, and a great warning against cooperation {2}",
+     "back": "So in this is a great urging to cooperate «in righteousness and piety», and a great deterring from cooperating «in sin and aggression»",
+     "review": {
+      "status": "pass",
+      "fixed": false
      }
     },
     {
@@ -23095,6 +24047,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -23366,6 +24327,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -23629,6 +24599,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "الله ما را از ایشان قرار دهد، و ما را از خیر آنچه نزد اوست به سبب بدیِ آنچه نزد ماست محروم نکند.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -23665,6 +24636,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -23708,6 +24688,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "سپس خبر داد که او مولای آنان و یاورشان است؛ پس در آن خبری برای آنان از این است، و مژده‌ای که به لطف خود کارهایشان را برعهده می‌گیرد و آنان را از انواع شرها نگه می‌دارد.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -23955,6 +24936,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -24317,6 +25307,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -24360,6 +25359,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و یاوری که تو را بر دشمنانت یاری می‌دهد و هر ناخوشایندی را در کار دین و دنیا از تو دور می‌کند؛ پس به او بسنده کن و بر او توکل کن.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -24489,6 +25489,7 @@
        }
       ],
       "machineTr": "پس به او بسنده کن و بر او توکل کن.",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -24641,6 +25642,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -24854,6 +25864,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و معلوم است که کسی که چنین شأن و وصفی دارد بهتر است از معبودان پراکنده‌ای که فقط نام‌هایی‌اند، نه کمالی دارند و نه کارهایی در اختیارشان است.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -24938,6 +25949,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -25287,6 +26307,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -25362,6 +26391,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و او - تعالی - گستردهٔ فضل و صفات است و صفاتش بزرگ، به رازها و نیت‌های شما داناست.",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -25602,6 +26632,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -25762,6 +26801,7 @@
        }
       ],
       "machineTr": "تا این دلالت کند که گناه‌کاران چون به سوی الله توبه کنند و بازگردند، گناهانشان را برایشان می‌آمرزد و دوستشان می‌دارد",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -25906,6 +26946,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -26198,6 +27247,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -26540,6 +27598,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -26850,6 +27917,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -27203,6 +28279,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -27491,6 +28576,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "زیرا حکم تنها از آنِ الله است؛ پس او کسی است که فرمان می‌دهد و نهی می‌کند و شریعت‌ها را مقرر می‌کند و احکام را وضع می‌کند",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -27527,6 +28613,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -27898,6 +28993,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -28221,6 +29325,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -28534,6 +29647,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -28854,6 +29976,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "او تعالی به تسبیح خود فرمان می‌دهد، که یادکردن او و عبادتش و فروتنی برای جلال او و خاکساری در برابر عظمت او را در بر دارد",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -28914,6 +30037,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -29209,6 +30341,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -29516,6 +30657,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -29877,6 +31027,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -30237,6 +31396,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -30625,6 +31793,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -30946,6 +32123,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -31237,6 +32423,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -31591,6 +32786,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -31822,6 +33026,7 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و الله ما را به پیروی از آیین ابراهیم فرمان داده، و از پیروی آیین او پیمودن راه او در دعوت به سوی الله است، با راه دانش و حکمت و نرمی و آسانی",
+     "machineQuotes": [],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -31861,6 +33066,7 @@
        }
       ],
       "machineTr": "و شکیبایی بر آنچه به دعوت‌کننده از آزار آفریدگان به گفتار و کردار می‌رسد، و پاسخ دادن به آن با چشم‌پوشی و گذشت، بلکه با نیکی گفتاری و کرداری",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -31909,6 +33115,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -32172,6 +33387,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
@@ -32399,6 +33623,7 @@
        }
       ],
       "machineTr": "پس این پیوستگی به الله تعالی و نیازمندی به او را از همهٔ جهات واجب می‌گرداند، و اینکه جز او خوانده نشود، و جز او ترسیده و امید بسته نشود",
+      "machineQuotes": [],
       "human": {
        "key": "persian_saadi",
        "version": "1.0.0",
@@ -32633,6 +33858,15 @@
      "status": "reviewed",
      "reviewer": "a human translation (QuranEnc), taken as it is",
      "machineTr": "و از کمال نیکو بودن این نام‌ها آن است که جز با آنها خوانده نمی‌شود؛ از این رو فرمود: «پس او را به آن [نام‌ها] بخوانید» و این دعای عبادت و دعای درخواست را هر دو در بر می‌گیرد؛ پس در هر خواسته‌ای با نامی خوانده می‌شود که با آن خواسته سازگار است.",
+     "machineQuotes": [
+      {
+       "kind": "human",
+       "text": "پس او را به آن [نام‌ها] بخوانید",
+       "source": "quran:7:180",
+       "translator": "Rowwad Translation Center (QuranEnc persian_ih 1.1.3)",
+       "span": true
+      }
+     ],
      "human": {
       "key": "persian_saadi",
       "version": "1.0.0",
