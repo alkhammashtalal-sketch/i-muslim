@@ -2211,7 +2211,22 @@
   "wx.dust": "Bụi",
   "qiblaLabel": "Qiblah",
   "offline": "Bạn đang ngoại tuyến; nội dung hiển thị được lưu trên thiết bị của bạn",
-  "waitNet": "Sẽ tự hiện khi có kết nối internet trở lại."
+  "waitNet": "Sẽ tự hiện khi có kết nối internet trở lại.",
+  "names.viewer": "Toàn bộ bầu trời",
+  "v.facing": "Hướng về {dir} {deg}°",
+  "v.hint": "Kéo để nhìn quanh. Chạm vào một ngôi sao để biết về nó.",
+  "v.zoomIn": "Phóng to",
+  "v.zoomOut": "Thu nhỏ",
+  "v.planet": "Hành tinh",
+  "v.direction": "Hướng",
+  "v.aboveHorizon": "Cao {n}° trên đường chân trời",
+  "v.sun": "Mặt Trời",
+  "v.now": "Bây giờ",
+  "v.prevDay": "Ngày trước",
+  "v.nextDay": "Ngày sau",
+  "v.hourStep": "Giờ {n}",
+  "v.tz": "Giờ {place}",
+  "v.timeLabel": "Thời gian"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

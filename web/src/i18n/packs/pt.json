@@ -2264,7 +2264,22 @@
   "wx.dust": "Poeira",
   "qiblaLabel": "A qibla",
   "offline": "Você está offline; o que aparece está salvo no seu dispositivo",
-  "waitNet": "Aparecerá sozinho quando a conexão com a internet voltar."
+  "waitNet": "Aparecerá sozinho quando a conexão com a internet voltar.",
+  "names.viewer": "O céu inteiro",
+  "v.facing": "Voltado para {dir} {deg}°",
+  "v.hint": "Arraste para olhar ao redor. Toque numa estrela para conhecê-la.",
+  "v.zoomIn": "Aproximar",
+  "v.zoomOut": "Afastar",
+  "v.planet": "Planeta",
+  "v.direction": "Direção",
+  "v.aboveHorizon": "{n}° acima do horizonte",
+  "v.sun": "Sol",
+  "v.now": "Agora",
+  "v.prevDay": "Dia anterior",
+  "v.nextDay": "Dia seguinte",
+  "v.hourStep": "Hora {n}",
+  "v.tz": "Hora de {place}",
+  "v.timeLabel": "Hora"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

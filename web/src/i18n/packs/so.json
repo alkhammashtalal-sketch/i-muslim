@@ -2152,7 +2152,22 @@
   "wx.dust": "Boor",
   "qiblaLabel": "Qiblada",
   "offline": "Internet lagama helo; waxa muuqda waxay ku kaydsan yihiin qalabkaaga",
-  "waitNet": "Wuu soo muuqan doonaa marka internetku soo noqdo."
+  "waitNet": "Wuu soo muuqan doonaa marka internetku soo noqdo.",
+  "names.viewer": "Cirka oo dhan",
+  "v.facing": "Waxaad u jeeddaa {dir} {deg}°",
+  "v.hint": "Jiid si aad ugu eegto hareeraha. Ku taabo xiddig si aad u aqoonsato.",
+  "v.zoomIn": "Weyneey",
+  "v.zoomOut": "Yaree",
+  "v.planet": "Meere",
+  "v.direction": "Jihada",
+  "v.aboveHorizon": "{n}° ka sarreeya cirifka",
+  "v.sun": "Qorrax",
+  "v.now": "Hadda",
+  "v.prevDay": "Maalintii hore",
+  "v.nextDay": "Maalinta xigta",
+  "v.hourStep": "Saacad {n}",
+  "v.tz": "Waqtiga {place}",
+  "v.timeLabel": "Waqti"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

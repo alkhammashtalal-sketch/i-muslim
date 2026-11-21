@@ -2148,7 +2148,22 @@
   "wx.dust": "Prašina",
   "qiblaLabel": "Kibla",
   "offline": "Niste povezani; prikazano je sačuvano na vašem uređaju",
-  "waitNet": "Pojavit će se samo kad se internetska veza vrati."
+  "waitNet": "Pojavit će se samo kad se internetska veza vrati.",
+  "names.viewer": "Cijelo nebo",
+  "v.facing": "Okrenuto prema {dir} {deg}°",
+  "v.hint": "Povucite da pogledate oko sebe. Dodirnite zvijezdu da je upoznate.",
+  "v.zoomIn": "Uvećaj",
+  "v.zoomOut": "Umanji",
+  "v.planet": "Planeta",
+  "v.direction": "Smjer",
+  "v.aboveHorizon": "{n}° iznad horizonta",
+  "v.sun": "Sunce",
+  "v.now": "Sada",
+  "v.prevDay": "Prethodni dan",
+  "v.nextDay": "Sljedeći dan",
+  "v.hourStep": "Sat {n}",
+  "v.tz": "Vrijeme: {place}",
+  "v.timeLabel": "Vrijeme"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

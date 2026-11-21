@@ -2096,7 +2096,22 @@
   "wx.dust": "砂ぼこり",
   "qiblaLabel": "キブラ",
   "offline": "オフラインです。表示中の内容は端末に保存されています",
-  "waitNet": "インターネットに再接続すると自動で表示されます。"
+  "waitNet": "インターネットに再接続すると自動で表示されます。",
+  "names.viewer": "空全体",
+  "v.facing": "{dir}向き {deg}°",
+  "v.hint": "ドラッグして見回します。星をタップすると名前などが分かります。",
+  "v.zoomIn": "拡大",
+  "v.zoomOut": "縮小",
+  "v.planet": "惑星",
+  "v.direction": "方角",
+  "v.aboveHorizon": "地平線の上 {n}°",
+  "v.sun": "太陽",
+  "v.now": "現在",
+  "v.prevDay": "前の日",
+  "v.nextDay": "次の日",
+  "v.hourStep": "{n}時",
+  "v.tz": "{place}の時刻",
+  "v.timeLabel": "時刻"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

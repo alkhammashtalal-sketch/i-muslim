@@ -9,7 +9,7 @@
 // - «السماء المرسومة»: the earlier drawn sky (Drawn.dc.html), its CSS sun and clouds, under the same date block and veil.
 // - Calm (CLAUDE.md §11): motion only on screen and in front, 30 fps at most; a still frame with reduced motion, in low
 //   power (the app at rest, idle.ts) and without WebGL2 for the glass.
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { createPortal } from 'react-dom'
 import { langMeta, numberLocale, useI18n } from '../../../../i18n'
 import { qiblaBearing } from '../../../../daily/qibla'
@@ -47,6 +47,9 @@ import { fullTimeOf, maghribPill, moves, nextFlashIn, openDay, photoOf, pictures
 import '../sky-top.css'
 import './sky-full.css'
 
+// the viewer's own chunk: loaded when its pill is pressed, never with the home (budget-0072-add160)
+const SkyWhole = lazy(() => import('../viewer/SkyWhole'))
+
 export const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
 const toSources = () => openToday(SOURCES_PATH)
 /** How far the sky runs under the cards, fading into the page (build.py's sky of 560 px from the page's top). */
@@ -60,7 +63,8 @@ const tempText = (lang: string, c: number) => {
   return (n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°'
 }
 
-export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla: QiblaStyle }) {
+/** `viewer`: the look «السماء كلها» (release 1.3.1): the same sky, with the pill that opens the full sky viewer. */
+export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' | 'drawn'; qibla: QiblaStyle; viewer?: boolean }) {
   const { lang } = useI18n()
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const dir = langMeta(lang).dir
@@ -79,6 +83,8 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
   const online = useOnline()
   const still = useStill()
   const [sheet, setSheet] = useState(false)
+  const [whole, setWhole] = useState(false)
+  const pillRef = useRef<HTMLButtonElement>(null)
   const [tick, setTick] = useState(0)
   const [card, setCard] = useState<Card | null>(null)
 
@@ -511,7 +517,7 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
   return (
     <>
       {back$}
-      <section ref={section} className={`sky-full is-${look} ink-${ink} t-${time}`} dir={dir} aria-label={fill(t.scene, { place: cityLine ?? STAND_IN.name })} data-testid="sky-full" data-time={time} data-weather={wx ?? ''} data-still={still ? '1' : undefined}>
+      <section ref={section} className={`sky-full is-${look} ink-${ink} t-${time}`} dir={dir} aria-label={fill(t.scene, { place: cityLine ?? STAND_IN.name })} data-testid="sky-full" data-time={time} data-weather={wx ?? ''} data-still={still ? '1' : undefined} data-viewer={viewer ? '1' : undefined}>
         {look === 'sky' && <div ref={pad} className="sf-pad" onPointerMove={onMove} data-testid="sky-pad" />}
         <div className="sf-date">
           {cityLine && <p className="sf-city">{cityLine}</p>}
@@ -596,8 +602,32 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
             </span>
           </a>
         ) : null}
+        {viewer && look === 'sky' && (
+          // the look «السماء كلها» (release 1.3.1): the pill that opens the full sky viewer; 44 px, at the sky's bottom edge
+          <button ref={pillRef} type="button" className="sf-open-viewer" onClick={() => setWhole(true)} aria-haspopup="dialog" data-testid="sky-open-whole">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+              <path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4" />
+              <circle cx="12" cy="12" r="2" />
+            </svg>
+            <span>{t.wholeSky}</span>
+          </button>
+        )}
         {card && <SkyCard board lang={lang} card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
       </section>
+      {whole && (
+        <Suspense fallback={null}>
+          <SkyWhole
+            lang={lang}
+            where={where}
+            placeName={cityLine ?? STAND_IN.name}
+            hijriOffset={offset}
+            onClose={() => {
+              setWhole(false)
+              requestAnimationFrame(() => pillRef.current?.focus({ preventScroll: true }))
+            }}
+          />
+        </Suspense>
+      )}
       {sheet && (
         <PlaceSheet
           open={sheet}

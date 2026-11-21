@@ -2113,7 +2113,22 @@
   "wx.dust": "Чанг",
   "qiblaLabel": "Қибла",
   "offline": "Сиз офлайнсиз; кўрсатилаётганлар қурилмангизда сақланган",
-  "waitNet": "Интернет алоқаси тикланганда ўзи кўринади."
+  "waitNet": "Интернет алоқаси тикланганда ўзи кўринади.",
+  "names.viewer": "Бутун осмон",
+  "v.facing": "{dir} томон, {deg}°",
+  "v.hint": "Атрофга қараш учун суринг. Юлдузни таниш учун унга босинг.",
+  "v.zoomIn": "Катталаштириш",
+  "v.zoomOut": "Кичрайтириш",
+  "v.planet": "Сайёра",
+  "v.direction": "Йўналиш",
+  "v.aboveHorizon": "Уфқдан {n}° юқорида",
+  "v.sun": "Қуёш",
+  "v.now": "Ҳозир",
+  "v.prevDay": "Олдинги кун",
+  "v.nextDay": "Кейинги кун",
+  "v.hourStep": "Соат {n}",
+  "v.tz": "{place} вақти",
+  "v.timeLabel": "Вақт"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

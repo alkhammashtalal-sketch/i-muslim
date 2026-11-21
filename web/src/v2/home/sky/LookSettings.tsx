@@ -40,7 +40,12 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
           <div className="v2-look-prev-text">
             <span className="v2-look-prev-title">{t.prevLook}</span>
             <span className="v2-look-prev-name">{t.names[prev]}</span>
-            {prev2 && prev2 !== value && <span className="v2-look-prev-before">{fill(t.before, { name: t.names[prev2] })}</span>}
+            {prev2 && prev2 !== value && (
+              // «وقبله: …» is a 44 px button (release 1.3.1, the sky viewer board): the look before the previous one in one tap
+              <button type="button" className="v2-look-prev-before" onClick={() => pick(prev2)} data-testid="look-back-2">
+                {fill(t.before, { name: t.names[prev2] })}
+              </button>
+            )}
           </div>
           <button type="button" className="v2-look-back" onClick={() => pick(prev)} data-testid="look-back">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">

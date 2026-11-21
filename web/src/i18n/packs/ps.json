@@ -2107,7 +2107,22 @@
   "wx.dust": "دوړې",
   "qiblaLabel": "قبله",
   "offline": "تاسو آفلاین یاست؛ څه چې ښکاري ستاسو په وسیله کې خوندي دي",
-  "waitNet": "کله چې د انټرنېټ اړیکه بېرته راشي، پخپله ښکاره کېږي."
+  "waitNet": "کله چې د انټرنېټ اړیکه بېرته راشي، پخپله ښکاره کېږي.",
+  "names.viewer": "ټول اسمان",
+  "v.facing": "{dir} ته کتل، {deg}°",
+  "v.hint": "د شاوخوا کتلو لپاره کش کړئ. د یوه ستوري پېژندلو لپاره یې ټک کړئ.",
+  "v.zoomIn": "لوی کړئ",
+  "v.zoomOut": "وړوکی کړئ",
+  "v.planet": "سیاره",
+  "v.direction": "لوری",
+  "v.aboveHorizon": "له افق څخه {n}° پورته",
+  "v.sun": "لمر",
+  "v.now": "اوس",
+  "v.prevDay": "تېره ورځ",
+  "v.nextDay": "راتلونکې ورځ",
+  "v.hourStep": "ساعت {n}",
+  "v.tz": "د {place} وخت",
+  "v.timeLabel": "وخت"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

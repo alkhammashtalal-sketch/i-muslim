@@ -4,7 +4,7 @@
 // where the source has nothing. No name is made up.
 import type { Lang } from '../../../../../shared/api'
 import { hijriText } from '../../../daily/hijri'
-import { bodies, nightOf, phaseName, type LatLng, type PhaseName } from './engine/astro'
+import { bodies, nightOf, phaseName, type LatLng, type PhaseName, type PlanetId, type PlanetPlace } from './engine/astro'
 import type { Catalog, Cons } from './engine/draw'
 import type { Names } from './engine/load'
 import { SKY_TEXT, fill } from './strings'
@@ -148,4 +148,40 @@ export function starLabel(cat: Catalog, i: number, names: Names, lang: Lang): st
   if (lang === 'ar') return nm.ar || null
   const voc = nm.ar ? starVoc(names, hip) : ''
   return (voc && pronounce(voc, lang)) || nm.iau || null
+}
+
+// ---- The sky viewer (release 1.3.1, add-on 0072-add236 §4): a planet's card and the direction words.
+/** The five planets' Arabic names, plain and with their vowels (to read their pronunciation by rule, as the stars').
+ *  New entries, pending the Sharia reviewer's sign-off (the board's open decision 3). */
+export const PLANET_AR: Record<PlanetId, { ar: string; voc: string }> = {
+  mercury: { ar: 'عطارد', voc: 'عُطَارِد' },
+  venus: { ar: 'الزهرة', voc: 'الزُّهَرَة' },
+  mars: { ar: 'المريخ', voc: 'المِرِّيخ' },
+  jupiter: { ar: 'المشتري', voc: 'المُشْتَرِي' },
+  saturn: { ar: 'زحل', voc: 'زُحَل' },
+}
+/** A planet's name as the map writes it: in Arabic the Arabic name; elsewhere its pronunciation in the reader's letters. */
+export function planetLabel(id: PlanetId, lang: Lang): string {
+  return lang === 'ar' ? PLANET_AR[id].ar : pronounce(PLANET_AR[id].voc, lang)
+}
+/** An azimuth (degrees from north through east) as the words of the eight directions, made from the four points'
+ *  own words («جنوب غرب»): no new word per language. */
+export function directionName(az: number, lang: Lang): string {
+  const p = (SKY_TEXT[lang] ?? SKY_TEXT.ar).points
+  const k = Math.round((((az % 360) + 360) % 360) / 45) % 8
+  return [p.n, `${p.n} ${p.e}`, p.e, `${p.s} ${p.e}`, p.s, `${p.s} ${p.w}`, p.w, `${p.n} ${p.w}`][k]
+}
+export function planetCard(p: PlanetPlace, lang: Lang): Card {
+  const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
+  const ar = lang === 'ar'
+  const src = ar ? SOURCES_AR.moon : 'astronomy-engine 2.1.19 (MIT)'
+  const pron = ar ? '' : pronounce(PLANET_AR[p.id].voc, lang)
+  const dir = directionName(p.az, lang)
+  const alt = Math.round(p.alt)
+  const rows: Row[] = [
+    { label: t.arName, value: PLANET_AR[p.id].ar, ...(pron ? { sub: pron } : {}), source: '' },
+    { label: t.v.direction, value: alt > 0 ? `${dir}، ${fill(t.v.aboveHorizon, { n: num(lang, alt) })}` : dir, source: src },
+    { label: t.magnitude, value: magnitudeText(lang, p.mag), source: src, ltr: true },
+  ]
+  return { kind: 'star', title: planetLabel(p.id, lang), lines: [t.v.planet], rows }
 }

@@ -139,6 +139,23 @@ export function bodies(at: Date, place: LatLng): Bodies {
   }
 }
 
+// ---- The five naked-eye planets (the sky viewer, 1.3.1): astronomy-engine's own positions, the same shape as the Sun's
+export const PLANETS = ['mercury', 'venus', 'mars', 'jupiter', 'saturn'] as const
+export type PlanetId = (typeof PLANETS)[number]
+export type PlanetPlace = { id: PlanetId; ra: number; dec: number; alt: number; az: number; mag: number }
+const PLANET_BODY: Record<PlanetId, Body> = { mercury: Body.Mercury, venus: Body.Venus, mars: Body.Mars, jupiter: Body.Jupiter, saturn: Body.Saturn }
+/** Where the five planets are at `at` for `place` (equator of the date, as `bodies`), with their visual magnitudes. */
+export function planets(at: Date, place: LatLng): PlanetPlace[] {
+  const obs = new Observer(place.lat, place.lng, 0)
+  const lst = lstDeg(at, place.lng)
+  return PLANETS.map((id) => {
+    const e = Equator(PLANET_BODY[id], at, obs, true, true)
+    const ra = e.ra * 15
+    const h = horizontal(lst - ra, e.dec, place.lat)
+    return { id, ra, dec: e.dec, alt: h.alt, az: h.az, mag: Illumination(PLANET_BODY[id], at).mag }
+  })
+}
+
 export const PHASES = ['new', 'waxingCrescent', 'firstQuarter', 'waxingGibbous', 'full', 'waningGibbous', 'lastQuarter', 'waningCrescent'] as const
 export type PhaseName = (typeof PHASES)[number]
 /** The phase's name from the elongation: the four quarters within ±7.5° of their exact moment, the rest between. */

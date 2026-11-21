@@ -2160,7 +2160,22 @@
   "wx.dust": "Vumbi",
   "qiblaLabel": "Kibla",
   "offline": "Uko nje ya mtandao; kinachoonyeshwa kimehifadhiwa kwenye kifaa chako",
-  "waitNet": "Kitaonekana chenyewe muunganisho wa intaneti utakaporudi."
+  "waitNet": "Kitaonekana chenyewe muunganisho wa intaneti utakaporudi.",
+  "names.viewer": "Anga lote",
+  "v.facing": "Inatazama {dir} {deg}°",
+  "v.hint": "Buruta ili kutazama pande zote. Gusa nyota ili kuifahamu.",
+  "v.zoomIn": "Kuza",
+  "v.zoomOut": "Punguza",
+  "v.planet": "Sayari",
+  "v.direction": "Mwelekeo",
+  "v.aboveHorizon": "{n}° juu ya upeo wa macho",
+  "v.sun": "Jua",
+  "v.now": "Sasa",
+  "v.prevDay": "Siku iliyopita",
+  "v.nextDay": "Siku inayofuata",
+  "v.hourStep": "Saa {n}",
+  "v.tz": "Saa ya {place}",
+  "v.timeLabel": "Wakati"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

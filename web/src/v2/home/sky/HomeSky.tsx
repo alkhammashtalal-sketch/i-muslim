@@ -24,7 +24,7 @@ export function SkyFallback() {
 export default function HomeSky({ instrument, qibla }: { instrument: Exclude<HomeLook, 'original'>; qibla: QiblaStyle }) {
   return (
     <Suspense fallback={<SkyFallback />}>
-      {isInstrument(instrument) ? <Instruments instrument={instrument} qibla={qibla} /> : <Full look={instrument} qibla={qibla} />}
+      {isInstrument(instrument) ? <Instruments instrument={instrument} qibla={qibla} /> : <Full look={instrument === 'viewer' ? 'sky' : instrument} viewer={instrument === 'viewer'} qibla={qibla} />}
     </Suspense>
   )
 }

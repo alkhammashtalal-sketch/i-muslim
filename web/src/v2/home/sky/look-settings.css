@@ -255,9 +255,19 @@
   overflow-wrap: anywhere;
 }
 .v2-look-prev-before {
+  font: inherit;
   font-size: 0.8125rem;
   color: var(--muted);
   overflow-wrap: anywhere;
+  /* a button since 1.3.1: 44 px high, text-like, the focus ring the sheet's buttons use */
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: start;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .v2-look-back {
   flex: none;

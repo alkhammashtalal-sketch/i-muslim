@@ -137,7 +137,8 @@
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/sizeNormal",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/",
+   "web/src/v2/home/sky/strings.ts#SKY_TEXT/v.planet"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2219,7 +2220,22 @@
   "wx.dust": "Staub",
   "qiblaLabel": "Die Qibla",
   "offline": "Sie sind offline; das Angezeigte ist auf Ihrem Gerät gespeichert",
-  "waitNet": "Erscheint von selbst, sobald die Internetverbindung zurück ist."
+  "waitNet": "Erscheint von selbst, sobald die Internetverbindung zurück ist.",
+  "names.viewer": "Der ganze Himmel",
+  "v.facing": "Blick nach {dir} {deg}°",
+  "v.hint": "Ziehen, um sich umzusehen. Einen Stern antippen, um ihn kennenzulernen.",
+  "v.zoomIn": "Vergrößern",
+  "v.zoomOut": "Verkleinern",
+  "v.planet": "Planet",
+  "v.direction": "Richtung",
+  "v.aboveHorizon": "{n}° über dem Horizont",
+  "v.sun": "Sonne",
+  "v.now": "Jetzt",
+  "v.prevDay": "Vorheriger Tag",
+  "v.nextDay": "Nächster Tag",
+  "v.hourStep": "Stunde {n}",
+  "v.tz": "Ortszeit {place}",
+  "v.timeLabel": "Zeit"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

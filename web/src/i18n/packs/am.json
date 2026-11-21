@@ -2107,7 +2107,22 @@
   "wx.dust": "አቧራ",
   "qiblaLabel": "ቂብላ",
   "offline": "ከመስመር ውጭ ነዎት፤ የሚታየው በመሣሪያዎ ላይ የተቀመጠ ነው",
-  "waitNet": "የበይነመረብ ግንኙነት ሲመለስ በራሱ ይታያል።"
+  "waitNet": "የበይነመረብ ግንኙነት ሲመለስ በራሱ ይታያል።",
+  "names.viewer": "ሙሉው ሰማይ",
+  "v.facing": "ፊትዎ ወደ {dir} ነው፣ {deg}°",
+  "v.hint": "ዙሪያውን ለማየት ይጎትቱ። ኮከብን ለማወቅ ይንኩት።",
+  "v.zoomIn": "አጉላ",
+  "v.zoomOut": "አሳንስ",
+  "v.planet": "ፕላኔት",
+  "v.direction": "አቅጣጫ",
+  "v.aboveHorizon": "ከአድማስ {n}° በላይ",
+  "v.sun": "ፀሐይ",
+  "v.now": "አሁን",
+  "v.prevDay": "ያለፈው ቀን",
+  "v.nextDay": "የሚቀጥለው ቀን",
+  "v.hourStep": "ሰዓት {n}",
+  "v.tz": "የ{place} ሰዓት",
+  "v.timeLabel": "ሰዓት"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",
