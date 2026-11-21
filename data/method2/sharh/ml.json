@@ -13,6 +13,416 @@
  },
  "rows": [
   {
+   "id": "2935:benefits",
+   "hadith": "2935",
+   "field": "benefits",
+   "ar": [
+    "لَعْقُ الْأَصَابِعِ، ومثلِه الإنَاء، لما فِيهِ مِنْ الْتِمَاسِ بَرَكَةِ الطَّعام التي لا يُعْلَم: هَلْ هِي في أَوَّلِهِ أَوْ آخِرِهِ ؟ وتَعْظِيمُ نِعَمِ الله، قَلِيلها و كثيرِها، وعَدَمُ التَّكَبُّرِ عَنْهَا.",
+    "صَوْنُ نِعَمِ الله وحِفْظُهَا؛ لِئَلَّا تَقَع في مَوْضِعٍ قَذِرٍ نَجِسٍ، أَوْ تُهَانُ فِيهِ.",
+    "النهي عن مسح الآكل يده بشيء قبل لعقها أو إلعاقها على الكراهة لا على التحريم والله أعلم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2935",
+   "sentences": [
+    "വിരലുകൾ നക്കുക, പാത്രവും അങ്ങനെത്തന്നെ; കാരണം അറിയപ്പെടാത്ത ഭക്ഷണത്തിന്റെ ബറകത്ത് തേടലാണ് അതിലുള്ളത്: അത് അതിന്റെ തുടക്കത്തിലാണോ അതോ ഒടുക്കത്തിലാണോ?",
+    "അല്ലാഹുവിന്റെ അനുഗ്രഹങ്ങളെ, അവയിൽ കുറഞ്ഞതിനെയും കൂടിയതിനെയും, ആദരിക്കലും അവയോട് അഹങ്കാരം കാണിക്കാതിരിക്കലും.",
+    "അല്ലാഹുവിന്റെ അനുഗ്രഹങ്ങളെ സംരക്ഷിക്കലും കാത്തുസൂക്ഷിക്കലും;",
+    "അവ വൃത്തികെട്ട, നജസായ ഒരു സ്ഥലത്ത് വീഴാതിരിക്കാനും അവിടെ നിന്ദിക്കപ്പെടാതിരിക്കാനും.",
+    "ഭക്ഷിക്കുന്നവൻ തന്റെ കൈ നക്കുകയോ മറ്റൊരാളെക്കൊണ്ട് നക്കിക്കുകയോ ചെയ്യുന്നതിന് മുമ്പ് എന്തെങ്കിലും കൊണ്ട് തുടയ്ക്കുന്നതിനുള്ള വിലക്ക് കറാഹത്തിന്റെ (വെറുക്കപ്പെട്ടത്) അടിസ്ഥാനത്തിലാണ്, ഹറാമിന്റെ അടിസ്ഥാനത്തിലല്ല; അല്ലാഹുവാണ് ഏറ്റവും അറിയുന്നവൻ."
+   ],
+   "breaks": [
+    0,
+    2,
+    4
+   ],
+   "text": [
+    "വിരലുകൾ നക്കുക, പാത്രവും അങ്ങനെത്തന്നെ; കാരണം അറിയപ്പെടാത്ത ഭക്ഷണത്തിന്റെ ബറകത്ത് തേടലാണ് അതിലുള്ളത്: അത് അതിന്റെ തുടക്കത്തിലാണോ അതോ ഒടുക്കത്തിലാണോ? അല്ലാഹുവിന്റെ അനുഗ്രഹങ്ങളെ, അവയിൽ കുറഞ്ഞതിനെയും കൂടിയതിനെയും, ആദരിക്കലും അവയോട് അഹങ്കാരം കാണിക്കാതിരിക്കലും.",
+    "അല്ലാഹുവിന്റെ അനുഗ്രഹങ്ങളെ സംരക്ഷിക്കലും കാത്തുസൂക്ഷിക്കലും; അവ വൃത്തികെട്ട, നജസായ ഒരു സ്ഥലത്ത് വീഴാതിരിക്കാനും അവിടെ നിന്ദിക്കപ്പെടാതിരിക്കാനും.",
+    "ഭക്ഷിക്കുന്നവൻ തന്റെ കൈ നക്കുകയോ മറ്റൊരാളെക്കൊണ്ട് നക്കിക്കുകയോ ചെയ്യുന്നതിന് മുമ്പ് എന്തെങ്കിലും കൊണ്ട് തുടയ്ക്കുന്നതിനുള്ള വിലക്ക് കറാഹത്തിന്റെ (വെറുക്കപ്പെട്ടത്) അടിസ്ഥാനത്തിലാണ്, ഹറാമിന്റെ അടിസ്ഥാനത്തിലല്ല; അല്ലാഹുവാണ് ഏറ്റവും അറിയുന്നവൻ."
+   ],
+   "backSentences": [
+    "Licking the fingers, and the dish likewise, because in it is seeking the blessing of the food that is not known: is it at its beginning or at its end?",
+    "And honouring the favours of Allah, the little and the much of them, and not being proud towards them.",
+    "Guarding the favours of Allah and protecting them;",
+    "so that they do not fall in a dirty, impure place, or are not despised there.",
+    "The prohibition for the one eating to wipe his hand with something before he licks it or has it licked is by way of dislike (makruh), not of prohibition (haram); Allah knows best."
+   ],
+   "backTranslation": "Licking the fingers, and the dish likewise, because in it is seeking the blessing of the food that is not known: is it at its beginning or at its end? And honouring the favours of Allah, the little and the much of them, and not being proud towards them. Guarding the favours of Allah and protecting them; so that they do not fall in a dirty, impure place, or are not despised there. The prohibition for the one eating to wipe his hand with something before he licks it or has it licked is by way of dislike (makruh), not of prohibition (haram); Allah knows best.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2951:sharh",
+   "hadith": "2951",
+   "field": "sharh",
+   "ar": "أمر النبي صلى الله عليه وسلم أن يصنع له خاتم من ذهب، وكان إذا لبسه جعل فصه في باطن كفه اليمنى، فتبعه الصحابة على ذلك وصنعوا كما صنع، ثم بعد فترة جلس النبي صلى الله عليه وسلم على المنبر ليراه الناس، ثم قال: إني كنت ألبس هذا الخاتم، وأجعل فصه في داخل كفي، ثم رماه وقال: والله لا ألبسه أبدا، وكان ذلك بعد تحريمه، فرمى الصحابة خواتيمهم اقتداء برسول الله صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2951",
+   "sentences": [
+    "നബി ﷺ തനിക്ക് സ്വർണ്ണം കൊണ്ടുള്ള ഒരു മോതിരം ഉണ്ടാക്കാൻ കൽപിച്ചു; അത് ധരിക്കുമ്പോൾ «جعل فصه في باطن كفه» വലത്, സ്വഹാബികൾ അതിൽ അദ്ദേഹത്തെ പിന്തുടർന്ന് അദ്ദേഹം ചെയ്തതുപോലെ ചെയ്തു; കുറച്ചുകാലത്തിന് ശേഷം ജനങ്ങൾ കാണാനായി «جلس النبي صلى الله عليه وسلم على المنبر», എന്നിട്ട് «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» എന്റെ കൈപ്പത്തിയുടെ ഉള്ളിലേക്ക്, പിന്നീട് അദ്ദേഹം അത് വലിച്ചെറിഞ്ഞ് പറഞ്ഞു: «والله لا ألبسه أبدا»; അത് അത് നിഷിദ്ധമാക്കപ്പെട്ടതിന് ശേഷമായിരുന്നു; റസൂൽ ﷺ-യെ പിൻപറ്റിക്കൊണ്ട് സ്വഹാബികളും തങ്ങളുടെ മോതിരങ്ങൾ വലിച്ചെറിഞ്ഞു."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "നബി ﷺ തനിക്ക് സ്വർണ്ണം കൊണ്ടുള്ള ഒരു മോതിരം ഉണ്ടാക്കാൻ കൽപിച്ചു; അത് ധരിക്കുമ്പോൾ «جعل فصه في باطن كفه» വലത്, സ്വഹാബികൾ അതിൽ അദ്ദേഹത്തെ പിന്തുടർന്ന് അദ്ദേഹം ചെയ്തതുപോലെ ചെയ്തു; കുറച്ചുകാലത്തിന് ശേഷം ജനങ്ങൾ കാണാനായി «جلس النبي صلى الله عليه وسلم على المنبر», എന്നിട്ട് «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» എന്റെ കൈപ്പത്തിയുടെ ഉള്ളിലേക്ക്, പിന്നീട് അദ്ദേഹം അത് വലിച്ചെറിഞ്ഞ് പറഞ്ഞു: «والله لا ألبسه أبدا»; അത് അത് നിഷിദ്ധമാക്കപ്പെട്ടതിന് ശേഷമായിരുന്നു; റസൂൽ ﷺ-യെ പിൻപറ്റിക്കൊണ്ട് സ്വഹാബികളും തങ്ങളുടെ മോതിരങ്ങൾ വലിച്ചെറിഞ്ഞു.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, ordered that a ring of gold be made for him, and when he wore it «جعل فصه في باطن كفه» right, and the Companions followed him in that and did as he did, then after a while «جلس النبي صلى الله عليه وسلم على المنبر» so that the people would see him, then «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» inside my palm, then he threw it and said: «والله لا ألبسه أبدا», and that was after it was made unlawful, and the Companions threw their rings following the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, ordered that a ring of gold be made for him, and when he wore it «جعل فصه في باطن كفه» right, and the Companions followed him in that and did as he did, then after a while «جلس النبي صلى الله عليه وسلم على المنبر» so that the people would see him, then «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» inside my palm, then he threw it and said: «والله لا ألبسه أبدا», and that was after it was made unlawful, and the Companions threw their rings following the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "جعل فصه في باطن كفه",
+    "جلس النبي صلى الله عليه وسلم على المنبر",
+    "قال: إني كنت ألبس هذا الخاتم، وأجعل فصه",
+    "والله لا ألبسه أبدا"
+   ],
+   "keptMore": [
+    {
+     "ar": "جعل فصه في باطن كفه",
+     "why": "sentence"
+    },
+    {
+     "ar": "جلس النبي صلى الله عليه وسلم على المنبر",
+     "why": "sentence"
+    },
+    {
+     "ar": "والله لا ألبسه أبدا",
+     "why": "speech"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "خاتم من ذهب",
+     "why": "decision 114 (1): a noun phrase naming the thing made (a ring of gold), after the explainer's own verb «أمر أن يصنع له»; not the hadith's sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2951:benefits",
+   "hadith": "2951",
+   "field": "benefits",
+   "ar": [
+    "جواز التختم اقتداءًا بالنبي -صلى الله عليه وسلم-.",
+    "جعل فصه من قبل الراحة ليقبض عليه في المحال القذرة، إذا كان فيه اسم الله -تعالى-.",
+    "أن التختم بخاتم الذهب كان مباحا للرجال أولا، ثم نسخ.",
+    "تحريم التختم بخاتم الذهب للرجال، ودليله نزع النبي -صلى الله عليه وسلم- الخاتم الذهبي ورميه به وقسمه ألا يلبسه أبدا.",
+    "فضل الصحابة، وسرعة اقتدائهم بالنبي -صلى الله عليه وسلم-، إذ نزعوا خواتيمهم ساعة نزع خاتمه -صلى الله عليه وسلم-.",
+    "أن يكون التختم باليد اليمنى، لأن اليمين لكل طيب، والشمال معدة لمباشرة الأشياء غير المستطابة.",
+    "الزجر عن لبس خواتم الذهب، وبيان أن عمل بعض من الناس اليوم بتختمهم بالذهب مناف للشرع.",
+    "إطلاق لفظ اللبس على التختم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2951",
+   "sentences": [
+    "നബി ﷺ-യെ പിൻപറ്റി മോതിരം ധരിക്കൽ അനുവദനീയമാണ്.",
+    "മോതിരത്തിന്റെ കല്ല് കൈപ്പത്തിയുടെ ഭാഗത്തേക്ക് ആക്കിയത്, അതിൽ അല്ലാഹു തആലായുടെ നാമം ഉണ്ടെങ്കിൽ, വൃത്തികെട്ട സ്ഥലങ്ങളിൽ അതിനെ പൊത്തിപ്പിടിക്കാനാണ്.",
+    "സ്വർണ്ണ മോതിരം ധരിക്കൽ ആദ്യം പുരുഷന്മാർക്ക് അനുവദനീയമായിരുന്നു, പിന്നീട് അത് ദുർബലപ്പെടുത്തപ്പെട്ടു.",
+    "പുരുഷന്മാർക്ക് സ്വർണ്ണ മോതിരം ധരിക്കൽ നിഷിദ്ധമാണ്; അതിനുള്ള തെളിവ് നബി ﷺ സ്വർണ്ണ മോതിരം ഊരി വലിച്ചെറിഞ്ഞതും «ألا يلبسه أبدا» എന്ന് സത്യം ചെയ്തതുമാണ്.",
+    "സ്വഹാബികളുടെ ശ്രേഷ്ഠതയും നബി ﷺ-യെ അവർ പിൻപറ്റുന്നതിലെ വേഗതയും; കാരണം അദ്ദേഹം ﷺ തന്റെ മോതിരം ഊരിയ നിമിഷം തന്നെ അവർ തങ്ങളുടെ മോതിരങ്ങൾ ഊരി.",
+    "മോതിരം വലതുകൈയിൽ ധരിക്കണം; കാരണം വലത് എല്ലാ നല്ല കാര്യങ്ങൾക്കുമാണ്, ഇടത് ഇഷ്ടമില്ലാത്ത കാര്യങ്ങൾ സ്പർശിക്കാൻ വേണ്ടിയുള്ളതാണ്.",
+    "സ്വർണ്ണ മോതിരങ്ങൾ ധരിക്കുന്നതിനെതിരെയുള്ള ശാസനയും, ഇന്ന് ചില ആളുകൾ സ്വർണ്ണ മോതിരം ധരിക്കുന്നത് ശരീഅത്തിന് വിരുദ്ധമാണെന്ന വിശദീകരണവും.",
+    "മോതിരം അണിയുന്നതിന് «ധരിക്കൽ» എന്ന വാക്ക് ഉപയോഗിക്കൽ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "നബി ﷺ-യെ പിൻപറ്റി മോതിരം ധരിക്കൽ അനുവദനീയമാണ്.",
+    "മോതിരത്തിന്റെ കല്ല് കൈപ്പത്തിയുടെ ഭാഗത്തേക്ക് ആക്കിയത്, അതിൽ അല്ലാഹു തആലായുടെ നാമം ഉണ്ടെങ്കിൽ, വൃത്തികെട്ട സ്ഥലങ്ങളിൽ അതിനെ പൊത്തിപ്പിടിക്കാനാണ്.",
+    "സ്വർണ്ണ മോതിരം ധരിക്കൽ ആദ്യം പുരുഷന്മാർക്ക് അനുവദനീയമായിരുന്നു, പിന്നീട് അത് ദുർബലപ്പെടുത്തപ്പെട്ടു.",
+    "പുരുഷന്മാർക്ക് സ്വർണ്ണ മോതിരം ധരിക്കൽ നിഷിദ്ധമാണ്; അതിനുള്ള തെളിവ് നബി ﷺ സ്വർണ്ണ മോതിരം ഊരി വലിച്ചെറിഞ്ഞതും «ألا يلبسه أبدا» എന്ന് സത്യം ചെയ്തതുമാണ്.",
+    "സ്വഹാബികളുടെ ശ്രേഷ്ഠതയും നബി ﷺ-യെ അവർ പിൻപറ്റുന്നതിലെ വേഗതയും; കാരണം അദ്ദേഹം ﷺ തന്റെ മോതിരം ഊരിയ നിമിഷം തന്നെ അവർ തങ്ങളുടെ മോതിരങ്ങൾ ഊരി.",
+    "മോതിരം വലതുകൈയിൽ ധരിക്കണം; കാരണം വലത് എല്ലാ നല്ല കാര്യങ്ങൾക്കുമാണ്, ഇടത് ഇഷ്ടമില്ലാത്ത കാര്യങ്ങൾ സ്പർശിക്കാൻ വേണ്ടിയുള്ളതാണ്.",
+    "സ്വർണ്ണ മോതിരങ്ങൾ ധരിക്കുന്നതിനെതിരെയുള്ള ശാസനയും, ഇന്ന് ചില ആളുകൾ സ്വർണ്ണ മോതിരം ധരിക്കുന്നത് ശരീഅത്തിന് വിരുദ്ധമാണെന്ന വിശദീകരണവും.",
+    "മോതിരം അണിയുന്നതിന് «ധരിക്കൽ» എന്ന വാക്ക് ഉപയോഗിക്കൽ."
+   ],
+   "backSentences": [
+    "The permissibility of wearing a ring, following the Prophet, peace and blessings of Allah be upon him.",
+    "He turned the stone of the ring towards the palm so that he could hold it closed in dirty places, if the name of Allah the Exalted is on it.",
+    "That wearing a gold ring was first permitted for men, then it was abrogated.",
+    "Wearing a gold ring is forbidden for men, and its proof is that the Prophet, peace and blessings of Allah be upon him, took off the gold ring, threw it and swore «ألا يلبسه أبدا».",
+    "The merit of the Companions and their quick following of the Prophet, peace and blessings of Allah be upon him, since they took off their rings at the very moment he, peace and blessings of Allah be upon him, took off his ring.",
+    "That the ring is worn on the right hand, because the right is for everything good and the left is set aside for touching disliked things.",
+    "The rebuke against wearing gold rings, and the statement that some people's wearing of gold rings today is contrary to the Sharia.",
+    "Using the word «wearing» for putting on a ring."
+   ],
+   "backTranslation": "The permissibility of wearing a ring, following the Prophet, peace and blessings of Allah be upon him. He turned the stone of the ring towards the palm so that he could hold it closed in dirty places, if the name of Allah the Exalted is on it. That wearing a gold ring was first permitted for men, then it was abrogated. Wearing a gold ring is forbidden for men, and its proof is that the Prophet, peace and blessings of Allah be upon him, took off the gold ring, threw it and swore «ألا يلبسه أبدا». The merit of the Companions and their quick following of the Prophet, peace and blessings of Allah be upon him, since they took off their rings at the very moment he, peace and blessings of Allah be upon him, took off his ring. That the ring is worn on the right hand, because the right is for everything good and the left is set aside for touching disliked things. The rebuke against wearing gold rings, and the statement that some people's wearing of gold rings today is contrary to the Sharia. Using the word «wearing» for putting on a ring.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "ألا يلبسه أبدا"
+   ],
+   "keptMore": [
+    {
+     "ar": "ألا يلبسه أبدا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2952:sharh",
+   "hadith": "2952",
+   "field": "sharh",
+   "ar": "سئل النبي صلى الله عليه وسلم عن شرب البتع الذي هو نبيذ العسل، فأتى صلى الله عليه وسلم بجواب عام شامل، مفاده أنه لا عبرة باختلاف الأسماء، ما دام المعنى واحداً، والحقيقة واحدة.\nفكل شراب أسكر، فهو خمر محرَّم، من أي نوع أخذ.\nوهو من جوامع كَلِمه صلى الله عليه وسلم وحسن بيانه عن ربه، ولهذا جاء من العلم في مدة بعثته بما يسعد البشرية في الدنيا والآخرة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2952",
+   "sentences": [
+    "തേനിൽ നിന്നുള്ള പാനീയമായ ബിത്അ് കുടിക്കുന്നതിനെക്കുറിച്ച് നബി ﷺ-യോട് ചോദിക്കപ്പെട്ടു; അപ്പോൾ അദ്ദേഹം ﷺ സമഗ്രമായ ഒരു പൊതു മറുപടി നൽകി; അതിന്റെ ആശയം, അർഥം ഒന്നും യാഥാർഥ്യം ഒന്നും ആയിരിക്കുന്നിടത്തോളം പേരുകളിലെ വ്യത്യാസത്തിന് ഒരു പരിഗണനയുമില്ല എന്നതാണ്.",
+    "«فكل شراب أسكر», അത് ഏതു തരത്തിൽ നിന്ന് എടുത്തതായാലും നിഷിദ്ധമായ മദ്യമാണ്.",
+    "ഇത് അദ്ദേഹത്തിന്റെ ﷺ സംക്ഷിപ്തവും വിപുലാർഥമുള്ളതുമായ വചനങ്ങളിലും തന്റെ റബ്ബിൽ നിന്നുള്ള അദ്ദേഹത്തിന്റെ മികച്ച വിശദീകരണത്തിലും പെട്ടതാണ്; അതുകൊണ്ടാണ് തന്റെ നിയോഗകാലത്ത് ഇഹലോകത്തും പരലോകത്തും മനുഷ്യരാശിയെ സൗഭാഗ്യത്തിലാക്കുന്ന അറിവ് അദ്ദേഹം കൊണ്ടുവന്നത്."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "തേനിൽ നിന്നുള്ള പാനീയമായ ബിത്അ് കുടിക്കുന്നതിനെക്കുറിച്ച് നബി ﷺ-യോട് ചോദിക്കപ്പെട്ടു; അപ്പോൾ അദ്ദേഹം ﷺ സമഗ്രമായ ഒരു പൊതു മറുപടി നൽകി; അതിന്റെ ആശയം, അർഥം ഒന്നും യാഥാർഥ്യം ഒന്നും ആയിരിക്കുന്നിടത്തോളം പേരുകളിലെ വ്യത്യാസത്തിന് ഒരു പരിഗണനയുമില്ല എന്നതാണ്.\n\n«فكل شراب أسكر», അത് ഏതു തരത്തിൽ നിന്ന് എടുത്തതായാലും നിഷിദ്ധമായ മദ്യമാണ്.\n\nഇത് അദ്ദേഹത്തിന്റെ ﷺ സംക്ഷിപ്തവും വിപുലാർഥമുള്ളതുമായ വചനങ്ങളിലും തന്റെ റബ്ബിൽ നിന്നുള്ള അദ്ദേഹത്തിന്റെ മികച്ച വിശദീകരണത്തിലും പെട്ടതാണ്; അതുകൊണ്ടാണ് തന്റെ നിയോഗകാലത്ത് ഇഹലോകത്തും പരലോകത്തും മനുഷ്യരാശിയെ സൗഭാഗ്യത്തിലാക്കുന്ന അറിവ് അദ്ദേഹം കൊണ്ടുവന്നത്.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, was asked about drinking al-bit', which is a drink of honey, and he, peace and blessings of Allah be upon him, gave a general, all-embracing answer, whose meaning is that the difference of names has no weight as long as the meaning is one and the reality is one.",
+    "«فكل شراب أسكر», it is forbidden wine, from whatever kind it is made.",
+    "And this is among his concise words of wide meaning, peace and blessings of Allah be upon him, and his fine explanation from his Lord, and for this in the time of his mission he brought knowledge that makes mankind happy in this world and the Hereafter."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, was asked about drinking al-bit', which is a drink of honey, and he, peace and blessings of Allah be upon him, gave a general, all-embracing answer, whose meaning is that the difference of names has no weight as long as the meaning is one and the reality is one. «فكل شراب أسكر», it is forbidden wine, from whatever kind it is made. And this is among his concise words of wide meaning, peace and blessings of Allah be upon him, and his fine explanation from his Lord, and for this in the time of his mission he brought knowledge that makes mankind happy in this world and the Hereafter.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فكل شراب أسكر"
+   ],
+   "keptMore": [
+    {
+     "ar": "فكل شراب أسكر",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2952:benefits",
+   "hadith": "2952",
+   "field": "benefits",
+   "ar": [
+    "تعليق الحرمة على الإسكار، فكل مسكر حرام، ويجب على من تناوله حد الخمر ولو كان القدر الذي أخذه لا يسكر.",
+    "أن المفتي يجيب السائل بزيادة عن ما سأل عنه إذا كان ذلك مما يحتاج إليه السائل",
+    "أنه لا فرق بين قليل المسكر وكثيره في التحريم.",
+    "تحريم ما يسكر ولو لم يكن شرابا, فيدخل في ذلك الحشيشة وغيرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2952",
+   "sentences": [
+    "നിഷിദ്ധതയെ ലഹരിയുമായി ബന്ധിപ്പിക്കൽ; അതിനാൽ ലഹരിയുണ്ടാക്കുന്നതെല്ലാം നിഷിദ്ധമാണ്; അത് കഴിച്ചവന്റെ മേൽ, അവൻ കഴിച്ച അളവ് ലഹരിയുണ്ടാക്കുന്നില്ലെങ്കിലും, മദ്യത്തിന്റെ ശിക്ഷ (ഹദ്ദ്) നിർബന്ധമാണ്.",
+    "ചോദ്യകർത്താവിന് ആവശ്യമുള്ളതാണെങ്കിൽ, അവൻ ചോദിച്ചതിനേക്കാൾ കൂടുതൽ മുഫ്തി മറുപടി നൽകും",
+    "നിഷിദ്ധതയിൽ ലഹരിയുണ്ടാക്കുന്നതിന്റെ കുറച്ചും കൂടുതലും തമ്മിൽ വ്യത്യാസമില്ല.",
+    "പാനീയമല്ലെങ്കിലും ലഹരിയുണ്ടാക്കുന്നതെല്ലാം നിഷിദ്ധമാണ്; അതിനാൽ കഞ്ചാവും മറ്റും അതിൽ ഉൾപ്പെടും."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "നിഷിദ്ധതയെ ലഹരിയുമായി ബന്ധിപ്പിക്കൽ; അതിനാൽ ലഹരിയുണ്ടാക്കുന്നതെല്ലാം നിഷിദ്ധമാണ്; അത് കഴിച്ചവന്റെ മേൽ, അവൻ കഴിച്ച അളവ് ലഹരിയുണ്ടാക്കുന്നില്ലെങ്കിലും, മദ്യത്തിന്റെ ശിക്ഷ (ഹദ്ദ്) നിർബന്ധമാണ്.",
+    "ചോദ്യകർത്താവിന് ആവശ്യമുള്ളതാണെങ്കിൽ, അവൻ ചോദിച്ചതിനേക്കാൾ കൂടുതൽ മുഫ്തി മറുപടി നൽകും",
+    "നിഷിദ്ധതയിൽ ലഹരിയുണ്ടാക്കുന്നതിന്റെ കുറച്ചും കൂടുതലും തമ്മിൽ വ്യത്യാസമില്ല.",
+    "പാനീയമല്ലെങ്കിലും ലഹരിയുണ്ടാക്കുന്നതെല്ലാം നിഷിദ്ധമാണ്; അതിനാൽ കഞ്ചാവും മറ്റും അതിൽ ഉൾപ്പെടും."
+   ],
+   "backSentences": [
+    "Prohibition is tied to intoxication, so everything that intoxicates is forbidden, and the legal punishment for wine is obligatory on whoever consumed it even if the amount he took does not intoxicate.",
+    "That the mufti answers the questioner with more than what he asked if it is something the questioner needs",
+    "That in prohibition there is no difference between a little and a lot of what intoxicates.",
+    "The prohibition of what intoxicates even if it is not a drink, so hashish and the like are included in that."
+   ],
+   "backTranslation": "Prohibition is tied to intoxication, so everything that intoxicates is forbidden, and the legal punishment for wine is obligatory on whoever consumed it even if the amount he took does not intoxicate. That the mufti answers the questioner with more than what he asked if it is something the questioner needs That in prohibition there is no difference between a little and a lot of what intoxicates. The prohibition of what intoxicates even if it is not a drink, so hashish and the like are included in that.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2954:sharh",
+   "hadith": "2954",
+   "field": "sharh",
+   "ar": "خطب عمر بن الخطاب رضي الله عنه في مسجد رسول الله صلى الله عليه وسلم وعلى منبره هذه الخطبة، وقرر فيها رضي الله عنه أن الخمر ما خامر العقل، فالخمر لا يختص بالعنب، بل حتى الشراب المسكر المصنوع من التمر أو العسل أو الحنطة خمر، وقد ذكر عمر رضي الله عنه في خطبته أن ثلاث مسائل فيها إشكال عندهم، تمنى أن لو كان عهد النبي صلى الله عليه وسلم في هذه الثلاث المسائل عهداً إلى أمته ينتهون إليه فيها، وهي: ميراث الجد، وميراث كل ميت لا ولد له ولا والد، وبعض أبواب الربا، والحمد لله أن الحكم في هذه الثلاث المسائل معلوم، وليس معنى هذا أن النبي صلى الله عليه وسلم لم يبينهن، فقد أتم الرسالة، وأدى الأمانة، وبلغ عن الله ما هو أخفى وأقل شأنا منهن، ولكن عمر رضي الله عنه يريد أن يكون فيها نص صريح واضح لا يحتمل الاجتهاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2954",
+   "sentences": [
+    "ഉമർ ബിൻ ഖത്താബ് റദിയല്ലാഹു അൻഹു റസൂൽ ﷺ-യുടെ പള്ളിയിൽ അദ്ദേഹത്തിന്റെ മിമ്പറിൽ വെച്ച് ഈ പ്രസംഗം നടത്തി; അതിൽ അദ്ദേഹം റദിയല്ലാഹു അൻഹു «الخمر ما خامر العقل» എന്ന് സ്ഥാപിച്ചു; അതിനാൽ മദ്യം മുന്തിരിയിൽ മാത്രം ഒതുങ്ങുന്നില്ല, മറിച്ച് ഈത്തപ്പഴം, തേൻ, ഗോതമ്പ് എന്നിവയിൽ നിന്ന് ഉണ്ടാക്കുന്ന ലഹരിയുള്ള പാനീയവും മദ്യം തന്നെയാണ്; മൂന്ന് പ്രശ്നങ്ങളിൽ അവർക്ക് അവ്യക്തതയുണ്ടായിരുന്നുവെന്ന് ഉമർ റദിയല്ലാഹു അൻഹു തന്റെ പ്രസംഗത്തിൽ പരാമർശിച്ചു; ഈ മൂന്ന് പ്രശ്നങ്ങളിൽ തന്റെ ഉമ്മത്തിന് അവർ ചെന്നുനിൽക്കുന്ന ഒരു വ്യക്തമായ നിർദേശം നബി ﷺ നൽകിയിരുന്നെങ്കിൽ എന്ന് അദ്ദേഹം ആഗ്രഹിച്ചു; അവ: പിതാമഹന്റെ അനന്തരാവകാശം, മക്കളോ മാതാപിതാക്കളോ ഇല്ലാതെ മരിക്കുന്ന ഓരോരുത്തരുടെയും അനന്തരാവകാശം, പലിശയുടെ ചില അധ്യായങ്ങൾ എന്നിവയാണ്; അല്ലാഹുവിന് സ്തുതി, ഈ മൂന്ന് പ്രശ്നങ്ങളിലെ വിധി അറിയപ്പെട്ടതാണ്; നബി ﷺ അവ വിശദീകരിച്ചില്ല എന്നല്ല ഇതിന്റെ അർഥം; കാരണം അദ്ദേഹം ദൗത്യം പൂർത്തിയാക്കി, അമാനത്ത് നിർവഹിച്ചു, അവയെക്കാൾ നിഗൂഢവും പ്രാധാന്യം കുറഞ്ഞതുമായ കാര്യങ്ങൾ പോലും അല്ലാഹുവിൽ നിന്ന് എത്തിച്ചുകൊടുത്തു; പക്ഷേ ഇജ്തിഹാദിന് സാധ്യതയില്ലാത്ത, സ്പഷ്ടവും വ്യക്തവുമായ ഒരു പ്രമാണം അവയിൽ ഉണ്ടാകണമെന്ന് ഉമർ റദിയല്ലാഹു അൻഹു ആഗ്രഹിച്ചു."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ഉമർ ബിൻ ഖത്താബ് റദിയല്ലാഹു അൻഹു റസൂൽ ﷺ-യുടെ പള്ളിയിൽ അദ്ദേഹത്തിന്റെ മിമ്പറിൽ വെച്ച് ഈ പ്രസംഗം നടത്തി; അതിൽ അദ്ദേഹം റദിയല്ലാഹു അൻഹു «الخمر ما خامر العقل» എന്ന് സ്ഥാപിച്ചു; അതിനാൽ മദ്യം മുന്തിരിയിൽ മാത്രം ഒതുങ്ങുന്നില്ല, മറിച്ച് ഈത്തപ്പഴം, തേൻ, ഗോതമ്പ് എന്നിവയിൽ നിന്ന് ഉണ്ടാക്കുന്ന ലഹരിയുള്ള പാനീയവും മദ്യം തന്നെയാണ്; മൂന്ന് പ്രശ്നങ്ങളിൽ അവർക്ക് അവ്യക്തതയുണ്ടായിരുന്നുവെന്ന് ഉമർ റദിയല്ലാഹു അൻഹു തന്റെ പ്രസംഗത്തിൽ പരാമർശിച്ചു; ഈ മൂന്ന് പ്രശ്നങ്ങളിൽ തന്റെ ഉമ്മത്തിന് അവർ ചെന്നുനിൽക്കുന്ന ഒരു വ്യക്തമായ നിർദേശം നബി ﷺ നൽകിയിരുന്നെങ്കിൽ എന്ന് അദ്ദേഹം ആഗ്രഹിച്ചു; അവ: പിതാമഹന്റെ അനന്തരാവകാശം, മക്കളോ മാതാപിതാക്കളോ ഇല്ലാതെ മരിക്കുന്ന ഓരോരുത്തരുടെയും അനന്തരാവകാശം, പലിശയുടെ ചില അധ്യായങ്ങൾ എന്നിവയാണ്; അല്ലാഹുവിന് സ്തുതി, ഈ മൂന്ന് പ്രശ്നങ്ങളിലെ വിധി അറിയപ്പെട്ടതാണ്; നബി ﷺ അവ വിശദീകരിച്ചില്ല എന്നല്ല ഇതിന്റെ അർഥം; കാരണം അദ്ദേഹം ദൗത്യം പൂർത്തിയാക്കി, അമാനത്ത് നിർവഹിച്ചു, അവയെക്കാൾ നിഗൂഢവും പ്രാധാന്യം കുറഞ്ഞതുമായ കാര്യങ്ങൾ പോലും അല്ലാഹുവിൽ നിന്ന് എത്തിച്ചുകൊടുത്തു; പക്ഷേ ഇജ്തിഹാദിന് സാധ്യതയില്ലാത്ത, സ്പഷ്ടവും വ്യക്തവുമായ ഒരു പ്രമാണം അവയിൽ ഉണ്ടാകണമെന്ന് ഉമർ റദിയല്ലാഹു അൻഹു ആഗ്രഹിച്ചു.",
+   "backSentences": [
+    "Umar ibn al-Khattab, may Allah be pleased with him, gave this sermon in the mosque of the Messenger of Allah, peace and blessings of Allah be upon him, and on his pulpit, and in it he, may Allah be pleased with him, established that «الخمر ما خامر العقل», so wine is not limited to grapes; rather even the intoxicating drink made from dates, honey or wheat is wine; and Umar, may Allah be pleased with him, mentioned in his sermon that three questions were unclear to them, and he wished that the Prophet, peace and blessings of Allah be upon him, had left his Ummah a clear instruction on these three questions at which they would stop, and they are: the inheritance of the grandfather, the inheritance of every dead person who has neither child nor parent, and some chapters of usury; praise be to Allah, the ruling on these three questions is known; and this does not mean that the Prophet, peace and blessings of Allah be upon him, did not explain them, for he completed the message, fulfilled the trust and conveyed from Allah what is more hidden and of less importance than them; but Umar, may Allah be pleased with him, wanted there to be an explicit, clear text on them that leaves no room for ijtihad."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, may Allah be pleased with him, gave this sermon in the mosque of the Messenger of Allah, peace and blessings of Allah be upon him, and on his pulpit, and in it he, may Allah be pleased with him, established that «الخمر ما خامر العقل», so wine is not limited to grapes; rather even the intoxicating drink made from dates, honey or wheat is wine; and Umar, may Allah be pleased with him, mentioned in his sermon that three questions were unclear to them, and he wished that the Prophet, peace and blessings of Allah be upon him, had left his Ummah a clear instruction on these three questions at which they would stop, and they are: the inheritance of the grandfather, the inheritance of every dead person who has neither child nor parent, and some chapters of usury; praise be to Allah, the ruling on these three questions is known; and this does not mean that the Prophet, peace and blessings of Allah be upon him, did not explain them, for he completed the message, fulfilled the trust and conveyed from Allah what is more hidden and of less importance than them; but Umar, may Allah be pleased with him, wanted there to be an explicit, clear text on them that leaves no room for ijtihad.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "الخمر ما خامر العقل"
+   ],
+   "keptMore": [
+    {
+     "ar": "الخمر ما خامر العقل",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2954:benefits",
+   "hadith": "2954",
+   "field": "benefits",
+   "ar": [
+    "أن الخمر التي أنزل تحريمها وفهمها الصحابة عند النزول، هي: كل ما خامر العقل، سواء كانت من عنب أو غيره.",
+    "أن العالم مهما بلغ من العلم، فإنه لا يحيط به، ويخفى عليه أشياء.",
+    "المسألة الأولى من المسائل الثلاث توريث الجد مع الإخوة الأشقاء أو لأب، والحكم فيها أن الجد يقوم مقام الأب، فلا يرث الإخوة مع وجود الجد، وهو حكم أبي بكر -رضي الله عنه- وغيره.",
+    "الثانية الكلالة ومعناها الذي يموت، وليس له ولد ولا والد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2954",
+   "sentences": [
+    "അവതരിക്കപ്പെട്ടപ്പോൾ സ്വഹാബികൾ മനസ്സിലാക്കിയതും നിഷിദ്ധത അവതരിച്ചതുമായ മദ്യം: മുന്തിരിയിൽ നിന്നായാലും മറ്റെന്തിൽ നിന്നായാലും «ما خامر العقل» എല്ലാമാണ്.",
+    "പണ്ഡിതൻ എത്ര അറിവ് നേടിയാലും അതിനെ പൂർണമായി ഉൾക്കൊള്ളുന്നില്ല; പല കാര്യങ്ങളും അദ്ദേഹത്തിന് അവ്യക്തമായിരിക്കും.",
+    "മൂന്ന് പ്രശ്നങ്ങളിൽ ഒന്നാമത്തേത് മാതാപിതാക്കൾ ഒത്ത സഹോദരന്മാരോടോ പിതാവൊത്ത സഹോദരന്മാരോടോ ഒപ്പം പിതാമഹന് അനന്തരാവകാശം നൽകലാണ്; അതിലെ വിധി, പിതാമഹൻ പിതാവിന്റെ സ്ഥാനത്ത് നിൽക്കുന്നു എന്നതാണ്; അതിനാൽ പിതാമഹൻ ഉള്ളപ്പോൾ സഹോദരന്മാർ അനന്തരമെടുക്കുകയില്ല; ഇതാണ് അബൂബക്ർ റദിയല്ലാഹു അൻഹുവിന്റെയും മറ്റുള്ളവരുടെയും വിധി.",
+    "രണ്ടാമത്തേത് കലാല; അതിന്റെ അർഥം മക്കളോ മാതാപിതാക്കളോ ഇല്ലാതെ മരിക്കുന്നവൻ എന്നാണ്."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "അവതരിക്കപ്പെട്ടപ്പോൾ സ്വഹാബികൾ മനസ്സിലാക്കിയതും നിഷിദ്ധത അവതരിച്ചതുമായ മദ്യം: മുന്തിരിയിൽ നിന്നായാലും മറ്റെന്തിൽ നിന്നായാലും «ما خامر العقل» എല്ലാമാണ്.",
+    "പണ്ഡിതൻ എത്ര അറിവ് നേടിയാലും അതിനെ പൂർണമായി ഉൾക്കൊള്ളുന്നില്ല; പല കാര്യങ്ങളും അദ്ദേഹത്തിന് അവ്യക്തമായിരിക്കും.",
+    "മൂന്ന് പ്രശ്നങ്ങളിൽ ഒന്നാമത്തേത് മാതാപിതാക്കൾ ഒത്ത സഹോദരന്മാരോടോ പിതാവൊത്ത സഹോദരന്മാരോടോ ഒപ്പം പിതാമഹന് അനന്തരാവകാശം നൽകലാണ്; അതിലെ വിധി, പിതാമഹൻ പിതാവിന്റെ സ്ഥാനത്ത് നിൽക്കുന്നു എന്നതാണ്; അതിനാൽ പിതാമഹൻ ഉള്ളപ്പോൾ സഹോദരന്മാർ അനന്തരമെടുക്കുകയില്ല; ഇതാണ് അബൂബക്ർ റദിയല്ലാഹു അൻഹുവിന്റെയും മറ്റുള്ളവരുടെയും വിധി.",
+    "രണ്ടാമത്തേത് കലാല; അതിന്റെ അർഥം മക്കളോ മാതാപിതാക്കളോ ഇല്ലാതെ മരിക്കുന്നവൻ എന്നാണ്."
+   ],
+   "backSentences": [
+    "That the wine whose prohibition was sent down, and which the Companions understood when it was sent down, is: everything that is «ما خامر العقل», whether it is from grapes or something else.",
+    "That the scholar, however much knowledge he reaches, does not encompass it all, and things are hidden from him.",
+    "The first of the three questions is the inheritance of the grandfather together with the full brothers or the paternal brothers, and its ruling is that the grandfather takes the place of the father, so the brothers do not inherit while the grandfather is present, and this is the ruling of Abu Bakr, may Allah be pleased with him, and others.",
+    "The second is al-kalalah, and its meaning is the one who dies having neither child nor parent."
+   ],
+   "backTranslation": "That the wine whose prohibition was sent down, and which the Companions understood when it was sent down, is: everything that is «ما خامر العقل», whether it is from grapes or something else. That the scholar, however much knowledge he reaches, does not encompass it all, and things are hidden from him. The first of the three questions is the inheritance of the grandfather together with the full brothers or the paternal brothers, and its ruling is that the grandfather takes the place of the father, so the brothers do not inherit while the grandfather is present, and this is the ruling of Abu Bakr, may Allah be pleased with him, and others. The second is al-kalalah, and its meaning is the one who dies having neither child nor parent.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.sahabah"
+   ],
+   "keptArabic": [
+    "ما خامر العقل"
+   ],
+   "keptMore": [
+    {
+     "ar": "ما خامر العقل",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2979:sharh",
+   "hadith": "2979",
+   "field": "sharh",
+   "ar": "كان كعب بن مالك الأنصاري رضي الله عنه أحد الثلاثة الذين خُلِّفُوا عن غزوة تبوك بلا نفاق ولا عذر، فلما رجع النبي صلى الله عليه وسلم من تلك الغزوة، هجرهم، وأمر أصحابه بهجرهم، ومازالوا مهجورين، حتى نزلت توبتهم ورضي الله عنهم، فرضي الرسول والصحابة، فكان من شدة فرح كعب برضا الله عنه وقبول توبته أن أراد أن يتصدق بكل ماله لوجه الله تعالى ، فأرشده النبي صلى الله عليه وسلم إلى غير ذلك بأن يمسك بعض ماله، فالله تعالى لما علم صدق نيته وحسن توبته، غفر له ذنبه، وتجاوز عنه، ولو لم يفعل هذا، فالله لا يكلف نفساً إلا وسعها، وقد أنفق بعض ماله، فرحا برضا الله تعالى ، وليجد ثوابه مُدَّخراً عنده وأبقى بعضه، ليقوم بمصالحه ونفقاته الواجبة من مؤونة نفسه، ومؤونة من يعول، والله رؤوف بعباده.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2979",
+   "sentences": [
+    "കഅ്ബ് ബിൻ മാലിക് അൽഅൻസ്വാരി റദിയല്ലാഹു അൻഹു കപടതയോ ഒഴികഴിവോ ഇല്ലാതെ തബൂക്ക് യുദ്ധത്തിൽ നിന്ന് പിന്നോക്കം നിന്ന മൂന്നുപേരിൽ ഒരാളായിരുന്നു; ആ യുദ്ധത്തിൽ നിന്ന് നബി ﷺ മടങ്ങിയെത്തിയപ്പോൾ അദ്ദേഹം അവരെ ബഹിഷ്കരിച്ചു, തന്റെ അനുചരന്മാരോട് അവരെ ബഹിഷ്കരിക്കാൻ കൽപിക്കുകയും ചെയ്തു; അവരുടെ തൗബ അവതരിക്കുകയും അല്ലാഹു അവരിൽ സംതൃപ്തനാവുകയും ചെയ്യുന്നതുവരെ അവർ ബഹിഷ്കൃതരായി തുടർന്നു; അപ്പോൾ റസൂൽ അവരിൽ സംതൃപ്തനായി, സ്വഹാബികളും; അല്ലാഹു തന്നിൽ സംതൃപ്തനായതിലും തന്റെ തൗബ സ്വീകരിക്കപ്പെട്ടതിലുമുള്ള കഅ്ബിന്റെ സന്തോഷത്തിന്റെ ആധിക്യം നിമിത്തം അല്ലാഹു തആലായുടെ പ്രീതിക്കായി തന്റെ സമ്പത്ത് മുഴുവൻ ദാനം ചെയ്യാൻ അദ്ദേഹം ഉദ്ദേശിച്ചു; എന്നാൽ നബി ﷺ അതല്ലാത്ത ഒന്നിലേക്ക് അദ്ദേഹത്തെ വഴികാട്ടി, അതായത് അദ്ദേഹം «يمسك بعض ماله» എന്ന്; അല്ലാഹു തആലാ അദ്ദേഹത്തിന്റെ ഉദ്ദേശ്യത്തിന്റെ സത്യസന്ധതയും തൗബയുടെ നന്മയും അറിഞ്ഞപ്പോൾ, അദ്ദേഹം ഇത് ചെയ്തില്ലെങ്കിലും, അദ്ദേഹത്തിന്റെ പാപം പൊറുത്തുകൊടുക്കുകയും വിട്ടുവീഴ്ച ചെയ്യുകയും ചെയ്തു; കാരണം അല്ലാഹു ഒരാളെയും അവന്റെ കഴിവിനപ്പുറം നിർബന്ധിക്കുന്നില്ല; അല്ലാഹു തആലായുടെ പ്രീതിയിലുള്ള സന്തോഷത്താലും അതിന്റെ പ്രതിഫലം അവന്റെ പക്കൽ സൂക്ഷിക്കപ്പെട്ടതായി കണ്ടെത്താനും അദ്ദേഹം തന്റെ സമ്പത്തിന്റെ ഒരു ഭാഗം ചെലവഴിച്ചു; തന്റെ ആവശ്യങ്ങളും, തന്റെയും താൻ സംരക്ഷിക്കുന്നവരുടെയും ചെലവ് പോലുള്ള നിർബന്ധ ചെലവുകളും നിർവഹിക്കാൻ ഒരു ഭാഗം ബാക്കിവെക്കുകയും ചെയ്തു; അല്ലാഹു തന്റെ അടിമകളോട് അത്യധികം ദയയുള്ളവനാണ്."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "കഅ്ബ് ബിൻ മാലിക് അൽഅൻസ്വാരി റദിയല്ലാഹു അൻഹു കപടതയോ ഒഴികഴിവോ ഇല്ലാതെ തബൂക്ക് യുദ്ധത്തിൽ നിന്ന് പിന്നോക്കം നിന്ന മൂന്നുപേരിൽ ഒരാളായിരുന്നു; ആ യുദ്ധത്തിൽ നിന്ന് നബി ﷺ മടങ്ങിയെത്തിയപ്പോൾ അദ്ദേഹം അവരെ ബഹിഷ്കരിച്ചു, തന്റെ അനുചരന്മാരോട് അവരെ ബഹിഷ്കരിക്കാൻ കൽപിക്കുകയും ചെയ്തു; അവരുടെ തൗബ അവതരിക്കുകയും അല്ലാഹു അവരിൽ സംതൃപ്തനാവുകയും ചെയ്യുന്നതുവരെ അവർ ബഹിഷ്കൃതരായി തുടർന്നു; അപ്പോൾ റസൂൽ അവരിൽ സംതൃപ്തനായി, സ്വഹാബികളും; അല്ലാഹു തന്നിൽ സംതൃപ്തനായതിലും തന്റെ തൗബ സ്വീകരിക്കപ്പെട്ടതിലുമുള്ള കഅ്ബിന്റെ സന്തോഷത്തിന്റെ ആധിക്യം നിമിത്തം അല്ലാഹു തആലായുടെ പ്രീതിക്കായി തന്റെ സമ്പത്ത് മുഴുവൻ ദാനം ചെയ്യാൻ അദ്ദേഹം ഉദ്ദേശിച്ചു; എന്നാൽ നബി ﷺ അതല്ലാത്ത ഒന്നിലേക്ക് അദ്ദേഹത്തെ വഴികാട്ടി, അതായത് അദ്ദേഹം «يمسك بعض ماله» എന്ന്; അല്ലാഹു തആലാ അദ്ദേഹത്തിന്റെ ഉദ്ദേശ്യത്തിന്റെ സത്യസന്ധതയും തൗബയുടെ നന്മയും അറിഞ്ഞപ്പോൾ, അദ്ദേഹം ഇത് ചെയ്തില്ലെങ്കിലും, അദ്ദേഹത്തിന്റെ പാപം പൊറുത്തുകൊടുക്കുകയും വിട്ടുവീഴ്ച ചെയ്യുകയും ചെയ്തു; കാരണം അല്ലാഹു ഒരാളെയും അവന്റെ കഴിവിനപ്പുറം നിർബന്ധിക്കുന്നില്ല; അല്ലാഹു തആലായുടെ പ്രീതിയിലുള്ള സന്തോഷത്താലും അതിന്റെ പ്രതിഫലം അവന്റെ പക്കൽ സൂക്ഷിക്കപ്പെട്ടതായി കണ്ടെത്താനും അദ്ദേഹം തന്റെ സമ്പത്തിന്റെ ഒരു ഭാഗം ചെലവഴിച്ചു; തന്റെ ആവശ്യങ്ങളും, തന്റെയും താൻ സംരക്ഷിക്കുന്നവരുടെയും ചെലവ് പോലുള്ള നിർബന്ധ ചെലവുകളും നിർവഹിക്കാൻ ഒരു ഭാഗം ബാക്കിവെക്കുകയും ചെയ്തു; അല്ലാഹു തന്റെ അടിമകളോട് അത്യധികം ദയയുള്ളവനാണ്.",
+   "backSentences": [
+    "Ka'b ibn Malik al-Ansari, may Allah be pleased with him, was one of the three who stayed behind from the expedition of Tabuk without hypocrisy and without excuse; when the Prophet, peace and blessings of Allah be upon him, returned from that expedition he shunned them and ordered his Companions to shun them, and they remained shunned until their repentance was sent down and Allah was pleased with them, so the Messenger and the Companions were pleased; and from the intensity of Ka'b's joy at Allah's pleasure with him and the acceptance of his repentance, he wanted to give all his wealth in charity for the sake of Allah the Exalted, so the Prophet, peace and blessings of Allah be upon him, guided him to something else, that he should «يمسك بعض ماله»; and Allah the Exalted, when He knew the truthfulness of his intention and the goodness of his repentance, forgave him his sin and pardoned him even if he had not done this, for Allah does not burden a soul beyond its capacity; and he spent part of his wealth out of joy at the pleasure of Allah the Exalted, and so that he would find its reward stored with Him, and he kept part of it to see to his needs and his obligatory expenses, his own provision and the provision of those he supports; and Allah is Kind to His servants."
+   ],
+   "backTranslation": "Ka'b ibn Malik al-Ansari, may Allah be pleased with him, was one of the three who stayed behind from the expedition of Tabuk without hypocrisy and without excuse; when the Prophet, peace and blessings of Allah be upon him, returned from that expedition he shunned them and ordered his Companions to shun them, and they remained shunned until their repentance was sent down and Allah was pleased with them, so the Messenger and the Companions were pleased; and from the intensity of Ka'b's joy at Allah's pleasure with him and the acceptance of his repentance, he wanted to give all his wealth in charity for the sake of Allah the Exalted, so the Prophet, peace and blessings of Allah be upon him, guided him to something else, that he should «يمسك بعض ماله»; and Allah the Exalted, when He knew the truthfulness of his intention and the goodness of his repentance, forgave him his sin and pardoned him even if he had not done this, for Allah does not burden a soul beyond its capacity; and he spent part of his wealth out of joy at the pleasure of Allah the Exalted, and so that he would find its reward stored with Him, and he kept part of it to see to his needs and his obligatory expenses, his own provision and the provision of those he supports; and Allah is Kind to His servants.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يمسك بعض ماله"
+   ],
+   "keptMore": [
+    {
+     "ar": "يمسك بعض ماله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -453,5 +863,14 @@
    "reviewer": null
   }
  ],
- "left": []
+ "left": [
+  {
+   "id": "2935:sharh",
+   "reason": "The explanation brings, without quotation marks, the words of another narration, the Prophet's own reason for the command («فإنه لا يدري في أي طعامه البركة», HadeethEnc 10103): a run of six words, under the checker's WARN_RUN, so it cannot be kept in Arabic with its number, and translating it would translate a hadith (CLAUDE.md §1; decision 167 (ب)). Left out as in Somali after review 14 (decisions 116 and 37). Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "2979:benefits",
+   "reason": "Benefit 2 (sentence 3) quotes «ابدأ بنفسك ثم بمن تعول», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  }
+ ]
 }
