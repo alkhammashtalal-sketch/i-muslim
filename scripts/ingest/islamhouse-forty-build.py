@@ -17,11 +17,14 @@
 #   python3 -I scripts/ingest/islamhouse-forty-build.py [--dump <lang>]
 # Writes data/processed/forty-meanings/<lang>.json (outside git, CLAUDE.md §7: what the Forty's screen shows; the build reads it there), data/samples/islamhouse-forty/<lang>.json (up
 # to 20 rows with the staged file and line) and relay/w1/0072-review-queue/forty-1.3/report.json.
-import json, os, re, sys, unicodedata
+import importlib.util, json, os, re, sys, unicodedata
 from collections import Counter
 from difflib import SequenceMatcher
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+# the audit's matn rule (21 Nov 2026) lives in the Riyad build, which the Forty shares the matching method with
+_spec = importlib.util.spec_from_file_location('riyad', os.path.join(ROOT, 'scripts/ingest/islamhouse-riyad-build.py'))
+R = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(R)
 STAGE = os.path.join(ROOT, 'data/raw/staging-1.3/islamhouse-forty')
 DIA = re.compile(r'[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]')
 AR = re.compile(r'[ء-ي]')
@@ -160,10 +163,10 @@ def build(lang, cfg, forty, dump=False):
     src = os.path.join(STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))
     lines = [l.rstrip() for l in open(src).read().split('\n')]
     blocks = blocks_of(lines)
-    rows, misses = {}, Counter()
+    rows, misses, removed = {}, Counter(), {}
     for h in forty:
         an = norm(h['text'])
-        sc = sorted(((cover(an, b['n']), k) for k, b in enumerate(blocks) if len(b['n']) >= 0.3 * len(an)), reverse=True)
+        sc = sorted(((cover(an, b['n']), k) for k, b in enumerate(blocks) if len(b['n']) >= 0.3 * len(an)), key=lambda x: (-x[0], x[1]))
         if not sc or sc[0][0] < 0.8:
             misses['no Arabic block'] += 1
             continue
@@ -171,6 +174,10 @@ def build(lang, cfg, forty, dump=False):
             misses['more than one block'] += 1
             continue
         k = sc[0][1]; b = blocks[k]
+        if R.matn_share(h['text'], b['text']) < 0.5:
+            misses['its matn is not in the block (the isnad alone matched)'] += 1
+            removed[h['id']] = {'n': h['n'], 'why': 'matn'}
+            continue
         prev_end = blocks[k - 1]['end'] + 1 if k else 0
         # the next section's Arabic; a short block of the same section after the hadith («وفي رواية لمسلم …»,
         # «رواه …») is passed over
@@ -237,6 +244,7 @@ def build(lang, cfg, forty, dump=False):
             print(f"== {h['n']} {h['id']} block {b['start'] + 1}-{b['end'] + 1} cover {sc[0][0]:.2f}")
             print('   AR:', h['text'][:80])
             print('   TR:', text[:300].replace('\n', ' / '))
+    build.removed = removed
     return rows, misses
 
 
