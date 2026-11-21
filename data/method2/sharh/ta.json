@@ -13,6 +13,65 @@
  },
  "rows": [
   {
+   "id": "5349:sharh",
+   "hadith": "5349",
+   "field": "sharh",
+   "ar": "الحديث تضمن النهي عن أن يشرب الإنسان وهو قائم، وهذا النهي إذا لم تكن هناك حاجة للشرب قائما، وهو للكراهة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5349",
+   "sentences": [
+    "நின்றுகொண்டு மனிதன் குடிப்பதற்கான தடையை இந்த ஹதீஸ் உள்ளடக்கியுள்ளது; நின்று குடிக்கத் தேவை இல்லாதபோது இந்தத் தடை; இது வெறுப்புக்குரியது (மக்ரூஹ்)."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "நின்றுகொண்டு மனிதன் குடிப்பதற்கான தடையை இந்த ஹதீஸ் உள்ளடக்கியுள்ளது; நின்று குடிக்கத் தேவை இல்லாதபோது இந்தத் தடை; இது வெறுப்புக்குரியது (மக்ரூஹ்).",
+   "backSentences": [
+    "The hadith includes the prohibition of a person drinking while standing; this prohibition applies when there is no need to drink standing, and it is one of disapproval."
+   ],
+   "backTranslation": "The hadith includes the prohibition of a person drinking while standing; this prohibition applies when there is no need to drink standing, and it is one of disapproval.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5349:benefits",
+   "hadith": "5349",
+   "field": "benefits",
+   "ar": [
+    "كراهة الشرب قائمًا.",
+    "هذه الكراهة تزول عند الحاجة، كوجود زحام مكان الشرب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5349",
+   "sentences": [
+    "நின்றுகொண்டு குடிப்பது வெறுக்கத்தக்கது.",
+    "குடிக்கும் இடத்தில் நெரிசல் இருப்பது போன்ற தேவை ஏற்படும்போது இந்த வெறுப்பு நீங்கிவிடும்."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "நின்றுகொண்டு குடிப்பது வெறுக்கத்தக்கது.",
+    "குடிக்கும் இடத்தில் நெரிசல் இருப்பது போன்ற தேவை ஏற்படும்போது இந்த வெறுப்பு நீங்கிவிடும்."
+   ],
+   "backSentences": [
+    "The disapproval of drinking while standing.",
+    "This disapproval ends when there is a need, such as crowding at the place of drinking."
+   ],
+   "backTranslation": "The disapproval of drinking while standing. This disapproval ends when there is a need, such as crowding at the place of drinking.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "8354:sharh",
    "hadith": "8354",
    "field": "sharh",
@@ -71,6 +130,68 @@
    "reviewer": null
   },
   {
+   "id": "8383:sharh",
+   "hadith": "8383",
+   "field": "sharh",
+   "ar": "يبين الحديث أن من واجبات الوضوء غسل اليدين إلى المرفقين، والتأكيد على تعميم المرفقين يبين دخولهما في غسل اليدين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8383",
+   "sentences": [
+    "உளூவின் கடமைகளில் கைகளை முழங்கைகள் வரை கழுவுவதும் ஒன்று என்பதை இந்த ஹதீஸ் விளக்குகிறது; முழங்கைகள் முழுவதும் நனைய வேண்டும் என்ற வலியுறுத்தல், அவை கைகளைக் கழுவுவதில் அடங்கும் என்பதைக் காட்டுகிறது."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "உளூவின் கடமைகளில் கைகளை முழங்கைகள் வரை கழுவுவதும் ஒன்று என்பதை இந்த ஹதீஸ் விளக்குகிறது; முழங்கைகள் முழுவதும் நனைய வேண்டும் என்ற வலியுறுத்தல், அவை கைகளைக் கழுவுவதில் அடங்கும் என்பதைக் காட்டுகிறது.",
+   "backSentences": [
+    "The hadith shows that among the obligations of ablution is washing the hands up to the elbows, and the emphasis on covering the elbows shows that they are included in washing the hands."
+   ],
+   "backTranslation": "The hadith shows that among the obligations of ablution is washing the hands up to the elbows, and the emphasis on covering the elbows shows that they are included in washing the hands.",
+   "glossaryTerms": [
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "8383:benefits",
+   "hadith": "8383",
+   "field": "benefits",
+   "ar": [
+    "الحديث دليل على وجوب غسل المرفقين في الوضوء؛ لأن النبي -صلّى الله عليه وسلّم- كان يدير الماء على مرفقيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8383",
+   "sentences": [
+    "உளூவில் முழங்கைகளைக் கழுவுவது கடமை என்பதற்கு இந்த ஹதீஸ் ஆதாரம்;",
+    "ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தம் முழங்கைகளின் மீது தண்ணீரைச் சுற்றி ஊற்றுவார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "உளூவில் முழங்கைகளைக் கழுவுவது கடமை என்பதற்கு இந்த ஹதீஸ் ஆதாரம்; ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தம் முழங்கைகளின் மீது தண்ணீரைச் சுற்றி ஊற்றுவார்கள்."
+   ],
+   "backSentences": [
+    "The hadith is evidence for the obligation of washing the elbows in ablution;",
+    "because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows."
+   ],
+   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65634:sharh",
    "hadith": "65634",
    "field": "sharh",
@@ -121,6 +242,67 @@
     "The permissibility of cupping for the muhrim."
    ],
    "backTranslation": "The permissibility of cupping for the muhrim.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65676:sharh",
+   "hadith": "65676",
+   "field": "sharh",
+   "ar": "روى عبد الله بن عمر رضي الله عنهما أن النبي صلى الله عليه وسلم قال: من طاف بالكعبة وصلى ركعتين سنة الطواف كان أجره كأجر من أعتق رقبة، وفيه دلالة على فضل الطواف.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65676",
+   "sentences": [
+    "அப்துல்லாஹ் இப்னு உமர் ரழியல்லாஹு அன்ஹுமா அவர்கள், நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் கூறியதாக அறிவித்தார்கள்: கஅபாவை தவாஃப் செய்து இரண்டு ரக்அத்கள் தொழுபவர், அதாவது தவாஃபின் சுன்னா, அவருக்குரிய நன்மை ஓர் அடிமையை விடுதலை செய்தவரின் நன்மையைப் போன்றது; இதில் தவாஃபின் சிறப்புக்கான சான்று உள்ளது."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "அப்துல்லாஹ் இப்னு உமர் ரழியல்லாஹு அன்ஹுமா அவர்கள், நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் கூறியதாக அறிவித்தார்கள்: கஅபாவை தவாஃப் செய்து இரண்டு ரக்அத்கள் தொழுபவர், அதாவது தவாஃபின் சுன்னா, அவருக்குரிய நன்மை ஓர் அடிமையை விடுதலை செய்தவரின் நன்மையைப் போன்றது; இதில் தவாஃபின் சிறப்புக்கான சான்று உள்ளது.",
+   "backSentences": [
+    "Abdullah ibn Umar, may Allah be pleased with them both, reported that the Prophet (peace and blessings be upon him) said: whoever circumambulates the Kaaba and prays two rak'ahs, the sunnah of the circumambulation, his reward is like the reward of one who frees a slave, and in it is an indication of the merit of circumambulation."
+   ],
+   "backTranslation": "Abdullah ibn Umar, may Allah be pleased with them both, reported that the Prophet (peace and blessings be upon him) said: whoever circumambulates the Kaaba and prays two rak'ahs, the sunnah of the circumambulation, his reward is like the reward of one who frees a slave, and in it is an indication of the merit of circumambulation.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.allah": "part of the name Abdullah (Abd Allah), not the divine name standing alone"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65676:benefits",
+   "hadith": "65676",
+   "field": "benefits",
+   "ar": [
+    "بيان ثواب الطواف وصلاة سنة الطواف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65676",
+   "sentences": [
+    "தவாஃபுக்கும் தவாஃபின் சுன்னா தொழுகைக்கும் உள்ள நன்மையின் விளக்கம்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "தவாஃபுக்கும் தவாஃபின் சுன்னா தொழுகைக்கும் உள்ள நன்மையின் விளக்கம்."
+   ],
+   "backSentences": [
+    "An explanation of the reward of circumambulation and of the sunnah prayer of circumambulation."
+   ],
+   "backTranslation": "An explanation of the reward of circumambulation and of the sunnah prayer of circumambulation.",
    "glossaryTerms": [],
    "keptArabic": [],
    "mark": "machine",

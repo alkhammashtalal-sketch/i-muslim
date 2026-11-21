@@ -13,6 +13,65 @@
  },
  "rows": [
   {
+   "id": "5349:sharh",
+   "hadith": "5349",
+   "field": "sharh",
+   "ar": "الحديث تضمن النهي عن أن يشرب الإنسان وهو قائم، وهذا النهي إذا لم تكن هناك حاجة للشرب قائما، وهو للكراهة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5349",
+   "sentences": [
+    "ሐዲሡ አንድ ሰው ቆሞ እንዳይጠጣ መከልከልን ያካተተ ነው፤ ይህ ክልከላ ቆሞ ለመጠጣት ምንም ፍላጎት ወይም አስፈላጊነት በሌለ ጊዜ ነው፤ እርሱም የተጠላ (መክሩህ) ነው።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ሐዲሡ አንድ ሰው ቆሞ እንዳይጠጣ መከልከልን ያካተተ ነው፤ ይህ ክልከላ ቆሞ ለመጠጣት ምንም ፍላጎት ወይም አስፈላጊነት በሌለ ጊዜ ነው፤ እርሱም የተጠላ (መክሩህ) ነው።",
+   "backSentences": [
+    "The hadith includes the prohibition of a person drinking while standing; this prohibition applies when there is no need to drink standing, and it is one of disapproval."
+   ],
+   "backTranslation": "The hadith includes the prohibition of a person drinking while standing; this prohibition applies when there is no need to drink standing, and it is one of disapproval.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5349:benefits",
+   "hadith": "5349",
+   "field": "benefits",
+   "ar": [
+    "كراهة الشرب قائمًا.",
+    "هذه الكراهة تزول عند الحاجة، كوجود زحام مكان الشرب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5349",
+   "sentences": [
+    "ቆሞ መጠጣት የተጠላ ነው።",
+    "ይህ መጠላት ፍላጎት ሲኖር ይወገዳል፤ ለምሳሌ በመጠጫው ስፍራ መጨናነቅ ሲኖር።"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "ቆሞ መጠጣት የተጠላ ነው።",
+    "ይህ መጠላት ፍላጎት ሲኖር ይወገዳል፤ ለምሳሌ በመጠጫው ስፍራ መጨናነቅ ሲኖር።"
+   ],
+   "backSentences": [
+    "The disapproval of drinking while standing.",
+    "This disapproval ends when there is a need, such as crowding at the place of drinking."
+   ],
+   "backTranslation": "The disapproval of drinking while standing. This disapproval ends when there is a need, such as crowding at the place of drinking.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "8354:sharh",
    "hadith": "8354",
    "field": "sharh",
@@ -71,6 +130,68 @@
    "reviewer": null
   },
   {
+   "id": "8383:sharh",
+   "hadith": "8383",
+   "field": "sharh",
+   "ar": "يبين الحديث أن من واجبات الوضوء غسل اليدين إلى المرفقين، والتأكيد على تعميم المرفقين يبين دخولهما في غسل اليدين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8383",
+   "sentences": [
+    "ሐዲሡ ከውዱእ ግዴታዎች መካከል እጆችን እስከ ክርናኖች ማጠብ እንደሆነ ያብራራል፤ ክርናኖችን ሙሉ በሙሉ ማዳረስ ላይ የተደረገው ትኩረት ክርናኖቹ በእጅ መታጠብ ውስጥ እንደሚካተቱ ያሳያል።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ሐዲሡ ከውዱእ ግዴታዎች መካከል እጆችን እስከ ክርናኖች ማጠብ እንደሆነ ያብራራል፤ ክርናኖችን ሙሉ በሙሉ ማዳረስ ላይ የተደረገው ትኩረት ክርናኖቹ በእጅ መታጠብ ውስጥ እንደሚካተቱ ያሳያል።",
+   "backSentences": [
+    "The hadith shows that among the obligations of ablution is washing the hands up to the elbows, and the emphasis on covering the elbows shows that they are included in washing the hands."
+   ],
+   "backTranslation": "The hadith shows that among the obligations of ablution is washing the hands up to the elbows, and the emphasis on covering the elbows shows that they are included in washing the hands.",
+   "glossaryTerms": [
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "8383:benefits",
+   "hadith": "8383",
+   "field": "benefits",
+   "ar": [
+    "الحديث دليل على وجوب غسل المرفقين في الوضوء؛ لأن النبي -صلّى الله عليه وسلّم- كان يدير الماء على مرفقيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8383",
+   "sentences": [
+    "ሐዲሡ በውዱእ ክርናኖችን ማጠብ ግዴታ መሆኑን የሚያሳይ ማስረጃ ነው፤",
+    "ምክንያቱም ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ውሃውን በክርናኖቻቸው ላይ ያዞሩ ነበር።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "ሐዲሡ በውዱእ ክርናኖችን ማጠብ ግዴታ መሆኑን የሚያሳይ ማስረጃ ነው፤ ምክንያቱም ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ውሃውን በክርናኖቻቸው ላይ ያዞሩ ነበር።"
+   ],
+   "backSentences": [
+    "The hadith is evidence for the obligation of washing the elbows in ablution;",
+    "because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows."
+   ],
+   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65634:sharh",
    "hadith": "65634",
    "field": "sharh",
@@ -121,6 +242,65 @@
     "The permissibility of cupping for the muhrim."
    ],
    "backTranslation": "The permissibility of cupping for the muhrim.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65676:sharh",
+   "hadith": "65676",
+   "field": "sharh",
+   "ar": "روى عبد الله بن عمر رضي الله عنهما أن النبي صلى الله عليه وسلم قال: من طاف بالكعبة وصلى ركعتين سنة الطواف كان أجره كأجر من أعتق رقبة، وفيه دلالة على فضل الطواف.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65676",
+   "sentences": [
+    "ዐብዱላህ ቢን ዑመር ረዲየላሁ ዐንሁማ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ እንዳሉ ተናገሩ፤ ካዕባን ጦዋፍ ያደረገና ሁለት ረከዓ የሰገደ፣ ማለትም የጦዋፍ ሱና፣ ምንዳው ባሪያ ነፃ እንዳወጣ ሰው ምንዳ ነው፤ በዚህም የጦዋፍ ብልጫ ማመልከቻ አለ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ዐብዱላህ ቢን ዑመር ረዲየላሁ ዐንሁማ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ እንዳሉ ተናገሩ፤ ካዕባን ጦዋፍ ያደረገና ሁለት ረከዓ የሰገደ፣ ማለትም የጦዋፍ ሱና፣ ምንዳው ባሪያ ነፃ እንዳወጣ ሰው ምንዳ ነው፤ በዚህም የጦዋፍ ብልጫ ማመልከቻ አለ።",
+   "backSentences": [
+    "Abdullah ibn Umar, may Allah be pleased with them both, reported that the Prophet (peace and blessings be upon him) said: whoever circumambulates the Kaaba and prays two rak'ahs, the sunnah of the circumambulation, his reward is like the reward of one who frees a slave, and in it is an indication of the merit of circumambulation."
+   ],
+   "backTranslation": "Abdullah ibn Umar, may Allah be pleased with them both, reported that the Prophet (peace and blessings be upon him) said: whoever circumambulates the Kaaba and prays two rak'ahs, the sunnah of the circumambulation, his reward is like the reward of one who frees a slave, and in it is an indication of the merit of circumambulation.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65676:benefits",
+   "hadith": "65676",
+   "field": "benefits",
+   "ar": [
+    "بيان ثواب الطواف وصلاة سنة الطواف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65676",
+   "sentences": [
+    "የጦዋፍና የጦዋፍ ሱና ሶላት ምንዳ ማብራሪያ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "የጦዋፍና የጦዋፍ ሱና ሶላት ምንዳ ማብራሪያ።"
+   ],
+   "backSentences": [
+    "An explanation of the reward of circumambulation and of the sunnah prayer of circumambulation."
+   ],
+   "backTranslation": "An explanation of the reward of circumambulation and of the sunnah prayer of circumambulation.",
    "glossaryTerms": [],
    "keptArabic": [],
    "mark": "machine",

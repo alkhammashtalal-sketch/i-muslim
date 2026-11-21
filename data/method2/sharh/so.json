@@ -166,6 +166,65 @@
    "reviewer": null
   },
   {
+   "id": "5349:sharh",
+   "hadith": "5349",
+   "field": "sharh",
+   "ar": "الحديث تضمن النهي عن أن يشرب الإنسان وهو قائم، وهذا النهي إذا لم تكن هناك حاجة للشرب قائما، وهو للكراهة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5349",
+   "sentences": [
+    "Hadiithku wuxuu ka kooban yahay reebidda in qofku istaag cabbo, reebiddanuna waa marka aan loo baahnayn in istaag la cabbo, waana karaahiyo."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Hadiithku wuxuu ka kooban yahay reebidda in qofku istaag cabbo, reebiddanuna waa marka aan loo baahnayn in istaag la cabbo, waana karaahiyo.",
+   "backSentences": [
+    "The hadith includes the prohibition of a person drinking while standing; this prohibition applies when there is no need to drink standing, and it is one of disapproval."
+   ],
+   "backTranslation": "The hadith includes the prohibition of a person drinking while standing; this prohibition applies when there is no need to drink standing, and it is one of disapproval.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5349:benefits",
+   "hadith": "5349",
+   "field": "benefits",
+   "ar": [
+    "كراهة الشرب قائمًا.",
+    "هذه الكراهة تزول عند الحاجة، كوجود زحام مكان الشرب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5349",
+   "sentences": [
+    "Karaahiyada cabbidda istaagga.",
+    "Karaahiyadani way baabba'daa marka loo baahdo, sida marka meesha cabbidda ay cidhiidhi ku jirto."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Karaahiyada cabbidda istaagga.",
+    "Karaahiyadani way baabba'daa marka loo baahdo, sida marka meesha cabbidda ay cidhiidhi ku jirto."
+   ],
+   "backSentences": [
+    "The disapproval of drinking while standing.",
+    "This disapproval ends when there is a need, such as crowding at the place of drinking."
+   ],
+   "backTranslation": "The disapproval of drinking while standing. This disapproval ends when there is a need, such as crowding at the place of drinking.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "8354:sharh",
    "hadith": "8354",
    "field": "sharh",
@@ -224,6 +283,68 @@
    "reviewer": null
   },
   {
+   "id": "8383:sharh",
+   "hadith": "8383",
+   "field": "sharh",
+   "ar": "يبين الحديث أن من واجبات الوضوء غسل اليدين إلى المرفقين، والتأكيد على تعميم المرفقين يبين دخولهما في غسل اليدين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8383",
+   "sentences": [
+    "Hadiithku wuxuu muujinayaa in waajibaadka tahaarada ka mid yahay maydhidda gacmaha ilaa suxulka, iyo in xoojinta daboolidda suxulka ay muujinayso inay ku jiraan maydhidda gacmaha."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Hadiithku wuxuu muujinayaa in waajibaadka tahaarada ka mid yahay maydhidda gacmaha ilaa suxulka, iyo in xoojinta daboolidda suxulka ay muujinayso inay ku jiraan maydhidda gacmaha.",
+   "backSentences": [
+    "The hadith shows that among the obligations of ablution is washing the hands up to the elbows, and the emphasis on covering the elbows shows that they are included in washing the hands."
+   ],
+   "backTranslation": "The hadith shows that among the obligations of ablution is washing the hands up to the elbows, and the emphasis on covering the elbows shows that they are included in washing the hands.",
+   "glossaryTerms": [
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "8383:benefits",
+   "hadith": "8383",
+   "field": "benefits",
+   "ar": [
+    "الحديث دليل على وجوب غسل المرفقين في الوضوء؛ لأن النبي -صلّى الله عليه وسلّم- كان يدير الماء على مرفقيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8383",
+   "sentences": [
+    "Hadiithku waa caddayn waajibnimada maydhidda suxulka tahaarada;",
+    "maxaa yeelay Nabi naxariis iyo nabadi korkiisa ha ahaatee wuxuu biyaha ku wareejin jiray suxulladiisa."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "Hadiithku waa caddayn waajibnimada maydhidda suxulka tahaarada; maxaa yeelay Nabi naxariis iyo nabadi korkiisa ha ahaatee wuxuu biyaha ku wareejin jiray suxulladiisa."
+   ],
+   "backSentences": [
+    "The hadith is evidence for the obligation of washing the elbows in ablution;",
+    "because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows."
+   ],
+   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65634:sharh",
    "hadith": "65634",
    "field": "sharh",
@@ -274,6 +395,67 @@
     "The permissibility of cupping for the muhrim."
    ],
    "backTranslation": "The permissibility of cupping for the muhrim.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65676:sharh",
+   "hadith": "65676",
+   "field": "sharh",
+   "ar": "روى عبد الله بن عمر رضي الله عنهما أن النبي صلى الله عليه وسلم قال: من طاف بالكعبة وصلى ركعتين سنة الطواف كان أجره كأجر من أعتق رقبة، وفيه دلالة على فضل الطواف.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65676",
+   "sentences": [
+    "Cabdullaahi ibnu Cumar, Allaha ka raali ahaadeen, wuxuu wariyay in Nabi naxariis iyo nabadi korkiisa ha ahaatee yiri: qofkii Kacbada ku dawaafa oo labo rakcadood tukada, sunnada dawaafka, ajarkiisu waa sida ajarka qofka addoon xorreeya, hadalkanna wuxuu muujinayaa mudnaanta dawaafka."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Cabdullaahi ibnu Cumar, Allaha ka raali ahaadeen, wuxuu wariyay in Nabi naxariis iyo nabadi korkiisa ha ahaatee yiri: qofkii Kacbada ku dawaafa oo labo rakcadood tukada, sunnada dawaafka, ajarkiisu waa sida ajarka qofka addoon xorreeya, hadalkanna wuxuu muujinayaa mudnaanta dawaafka.",
+   "backSentences": [
+    "Abdullah ibn Umar, may Allah be pleased with them both, reported that the Prophet (peace and blessings be upon him) said: whoever circumambulates the Kaaba and prays two rak'ahs, the sunnah of the circumambulation, his reward is like the reward of one who frees a slave, and in it is an indication of the merit of circumambulation."
+   ],
+   "backTranslation": "Abdullah ibn Umar, may Allah be pleased with them both, reported that the Prophet (peace and blessings be upon him) said: whoever circumambulates the Kaaba and prays two rak'ahs, the sunnah of the circumambulation, his reward is like the reward of one who frees a slave, and in it is an indication of the merit of circumambulation.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.allah": "part of the name Abdullah (Abd Allah), not the divine name standing alone"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65676:benefits",
+   "hadith": "65676",
+   "field": "benefits",
+   "ar": [
+    "بيان ثواب الطواف وصلاة سنة الطواف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65676",
+   "sentences": [
+    "Caddaynta ajarka dawaafka iyo salaadda sunnada dawaafka."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "Caddaynta ajarka dawaafka iyo salaadda sunnada dawaafka."
+   ],
+   "backSentences": [
+    "An explanation of the reward of circumambulation and of the sunnah prayer of circumambulation."
+   ],
+   "backTranslation": "An explanation of the reward of circumambulation and of the sunnah prayer of circumambulation.",
    "glossaryTerms": [],
    "keptArabic": [],
    "mark": "machine",
