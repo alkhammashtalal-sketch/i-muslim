@@ -3749,6 +3749,630 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3080:sharh",
+   "hadith": "3080",
+   "field": "sharh",
+   "ar": "أخبر عبد الله بن مغفلٍ ـرضي الله عنه- بأن النبي صلى الله عليه وسلم نهى عن الحذف، وقال: (إنه لا يقتل صيداً) وفي لفظ: (لا يصيد صيداً) (ولا ينكأ عدواً، وإنما يفقأ العين ويكسر).\nوالحذف: قال العلماء: معناه أن يضع الإنسان حصاة بين السبابة اليمنى والسبابة اليسرى أو بين السبابة والإبهام، فيضع على الإبهام حصاة يدفعها بالسبابة، أو يضع على السبابة ويدفعها بالإبهام. \nوقد نهى عنه النبي صلى الله عليه وسلم وعلَّل ذلك بأنَّه يفقأ العين ويكسر السن إذا أصابه، (ولا يصيد الصيد)؛ لأنه ليس له نفوذ (ولا ينكأ العدو) يعني لا يدفع العدو؛ لأن العدو إنما ينكأ بالسهام لا بهذه الحصاة الصغيرة.\nثم إن قريباً له خذف، فنهاه عن الخذف وأخبره أن النبي صلى الله عليه وسلم نهى عن الخذف، ثم إنه رآه مرة ثانية يخذف، فقال له: (أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!! لا أكلمك أبداً) فهجره؛ لأنه خالف نهي النبي صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3080",
+   "sentences": [
+    "Abdullah ọmọ Mughaffal, Ọlọhun yọnu si i, sọ pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kọ̀ fún al-khadhf (jíju òkúta kékeré pẹ̀lú ìka), ó sì sọ pé: («إنه لا يقتل صيداً»), nínú ọ̀rọ̀ mìíràn: («لا يصيد صيداً») («ولا ينكأ عدواً، وإنما يفقأ العين ويكسر»).",
+    "Al-khadhf: àwọn onímọ̀ sọ pé: ìtumọ̀ rẹ̀ ni kí ènìyàn gbé òkúta kékeré sí àárín ìka ìfàbọ̀ ọ̀tún àti ìka ìfàbọ̀ òsì, tàbí sí àárín ìka ìfàbọ̀ àti àtàǹpàkò, kí ó gbé òkúta náà sórí àtàǹpàkò kí ó sì fi ìka ìfàbọ̀ tì í, tàbí kí ó gbé e sórí ìka ìfàbọ̀ kí ó sì fi àtàǹpàkò tì í.",
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì kọ̀ ọ́, ó sì sọ ìdí rẹ̀ pé ó «يفقأ العين ويكسر السن» bí ó bá bá ènìyàn, («ولا يصيد الصيد»);",
+    "nítorí pé kò ní agbára láti wọlé, («ولا ينكأ العدو»), ìyẹn ni kò lé ọ̀tá padà;",
+    "nítorí pé ọfà ni a fi ń ṣe ọ̀tá léṣe, kì í ṣe òkúta kékeré yìí.",
+    "Lẹ́yìn náà ẹbí rẹ̀ kan ju òkúta kékeré, ó sì kọ̀ fún un ní al-khadhf, ó sì sọ fún un pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, «نهى عن الخذف», lẹ́yìn náà ó rí i lẹ́ẹ̀kejì tí ó ń jù ú, ó sì sọ fún un pé: («أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!»",
+    "«لا أكلمك أبداً»), ó sì yẹra fún un;",
+    "nítorí pé ó tako ìkọ̀ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "text": "Abdullah ọmọ Mughaffal, Ọlọhun yọnu si i, sọ pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kọ̀ fún al-khadhf (jíju òkúta kékeré pẹ̀lú ìka), ó sì sọ pé: («إنه لا يقتل صيداً»), nínú ọ̀rọ̀ mìíràn: («لا يصيد صيداً») («ولا ينكأ عدواً، وإنما يفقأ العين ويكسر»).\n\nAl-khadhf: àwọn onímọ̀ sọ pé: ìtumọ̀ rẹ̀ ni kí ènìyàn gbé òkúta kékeré sí àárín ìka ìfàbọ̀ ọ̀tún àti ìka ìfàbọ̀ òsì, tàbí sí àárín ìka ìfàbọ̀ àti àtàǹpàkò, kí ó gbé òkúta náà sórí àtàǹpàkò kí ó sì fi ìka ìfàbọ̀ tì í, tàbí kí ó gbé e sórí ìka ìfàbọ̀ kí ó sì fi àtàǹpàkò tì í.\n\nAnabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì kọ̀ ọ́, ó sì sọ ìdí rẹ̀ pé ó «يفقأ العين ويكسر السن» bí ó bá bá ènìyàn, («ولا يصيد الصيد»); nítorí pé kò ní agbára láti wọlé, («ولا ينكأ العدو»), ìyẹn ni kò lé ọ̀tá padà; nítorí pé ọfà ni a fi ń ṣe ọ̀tá léṣe, kì í ṣe òkúta kékeré yìí.\n\nLẹ́yìn náà ẹbí rẹ̀ kan ju òkúta kékeré, ó sì kọ̀ fún un ní al-khadhf, ó sì sọ fún un pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, «نهى عن الخذف», lẹ́yìn náà ó rí i lẹ́ẹ̀kejì tí ó ń jù ú, ó sì sọ fún un pé: («أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!» «لا أكلمك أبداً»), ó sì yẹra fún un; nítorí pé ó tako ìkọ̀ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+   "backSentences": [
+    "Abdullah ibn Mughaffal, may Allah be pleased with him, told that the Prophet, peace and blessings of Allah be upon him, forbade al-khadhf and said: («إنه لا يقتل صيداً»), and in another wording: («لا يصيد صيداً») («ولا ينكأ عدواً، وإنما يفقأ العين ويكسر»).",
+    "And al-khadhf: the scholars said: its meaning is that a person puts a pebble between the right index finger and the left index finger, or between the index finger and the thumb, putting the pebble on the thumb and pushing it with the index finger, or putting it on the index finger and pushing it with the thumb.",
+    "And the Prophet, peace and blessings of Allah be upon him, forbade it and gave as its reason that it «يفقأ العين ويكسر السن» if it hits, («ولا يصيد الصيد»);",
+    "because it has no penetration, («ولا ينكأ العدو»), meaning it does not repel the enemy;",
+    "because the enemy is only wounded with arrows, not with this small pebble.",
+    "Then a relative of his threw a pebble, so he forbade him from al-khadhf and told him that the Prophet, peace and blessings of Allah be upon him, «نهى عن الخذف»; then he saw him a second time throwing pebbles, so he said to him: («أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!»",
+    "«لا أكلمك أبداً»), so he shunned him;",
+    "because he went against the prohibition of the Prophet, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Abdullah ibn Mughaffal, may Allah be pleased with him, told that the Prophet, peace and blessings of Allah be upon him, forbade al-khadhf and said: («إنه لا يقتل صيداً»), and in another wording: («لا يصيد صيداً») («ولا ينكأ عدواً، وإنما يفقأ العين ويكسر»). And al-khadhf: the scholars said: its meaning is that a person puts a pebble between the right index finger and the left index finger, or between the index finger and the thumb, putting the pebble on the thumb and pushing it with the index finger, or putting it on the index finger and pushing it with the thumb. And the Prophet, peace and blessings of Allah be upon him, forbade it and gave as its reason that it «يفقأ العين ويكسر السن» if it hits, («ولا يصيد الصيد»); because it has no penetration, («ولا ينكأ العدو»), meaning it does not repel the enemy; because the enemy is only wounded with arrows, not with this small pebble. Then a relative of his threw a pebble, so he forbade him from al-khadhf and told him that the Prophet, peace and blessings of Allah be upon him, «نهى عن الخذف»; then he saw him a second time throwing pebbles, so he said to him: («أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!» «لا أكلمك أبداً»), so he shunned him; because he went against the prohibition of the Prophet, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إنه لا يقتل صيداً",
+    "لا يصيد صيداً",
+    "ولا ينكأ عدواً، وإنما يفقأ العين ويكسر",
+    "يفقأ العين ويكسر السن",
+    "ولا يصيد الصيد",
+    "ولا ينكأ العدو",
+    "نهى عن الخذف",
+    "أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!",
+    "لا أكلمك أبداً"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يصيد صيداً",
+     "why": "speech"
+    },
+    {
+     "ar": "يفقأ العين ويكسر السن",
+     "why": "speech"
+    },
+    {
+     "ar": "ولا يصيد الصيد",
+     "why": "speech"
+    },
+    {
+     "ar": "نهى عن الخذف",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3080:benefits",
+   "hadith": "3080",
+   "field": "benefits",
+   "ar": [
+    "حُرمة الخذف؛ لأنه لا فائدة منه، وربما ترتب عليه ضرر بالآخرين.",
+    "الإسلام ينهى عن كل فعل لا فائدة فيه، أو يُلحِق الضرر بالمسلمين ولو ظنا ويدخل في ذلك اللهو الذي فيه أذى وليس فيه منفعة.",
+    "جواز هجران أصحاب المعاصي حتى يدَعوها.",
+    "يجوز هجر أهل البدع أبدًا.",
+    "دين الله أحب إلى المؤمن من نفسه ووالده وولده وأقاربه وأحبائه والناس أجمعين.",
+    "عظم تعظيم السلف الصالح لاتباع السنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3080",
+   "sentences": [
+    "Èèwọ̀ al-khadhf;",
+    "nítorí pé kò sí àǹfààní kankan nínú rẹ̀, ó sì lè yọrí sí ìnira fún àwọn ẹlòmíràn.",
+    "Isilaamu kọ̀ gbogbo iṣẹ́ tí kò ní àǹfààní, tàbí tí ó ń kó ìnira bá àwọn Musulumi bí ó tilẹ̀ jẹ́ ní èrò; eré tí ìnira wà nínú rẹ̀ tí kò sì ní àǹfààní sì wà nínú ìyẹn.",
+    "Ìyọ̀ǹda yíyẹra fún àwọn oníṣẹ̀ títí wọn yóò fi fi í sílẹ̀.",
+    "Ó lẹ́tọ̀ọ́ láti yẹra fún àwọn aládàá-ìṣẹ̀ títí láé.",
+    "Ẹ̀sìn Ọlọhun wù olugbagbọ ju ẹ̀mí rẹ̀, bàbá rẹ̀, ọmọ rẹ̀, àwọn ẹbí rẹ̀, àwọn olólùfẹ́ rẹ̀ àti gbogbo ènìyàn lọ.",
+    "Bí àwọn ẹni ìṣáájú rere ti ń bu ọlá ńlá fún títẹ̀lé Sunnah tó."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Èèwọ̀ al-khadhf; nítorí pé kò sí àǹfààní kankan nínú rẹ̀, ó sì lè yọrí sí ìnira fún àwọn ẹlòmíràn.",
+    "Isilaamu kọ̀ gbogbo iṣẹ́ tí kò ní àǹfààní, tàbí tí ó ń kó ìnira bá àwọn Musulumi bí ó tilẹ̀ jẹ́ ní èrò; eré tí ìnira wà nínú rẹ̀ tí kò sì ní àǹfààní sì wà nínú ìyẹn.",
+    "Ìyọ̀ǹda yíyẹra fún àwọn oníṣẹ̀ títí wọn yóò fi fi í sílẹ̀.",
+    "Ó lẹ́tọ̀ọ́ láti yẹra fún àwọn aládàá-ìṣẹ̀ títí láé.",
+    "Ẹ̀sìn Ọlọhun wù olugbagbọ ju ẹ̀mí rẹ̀, bàbá rẹ̀, ọmọ rẹ̀, àwọn ẹbí rẹ̀, àwọn olólùfẹ́ rẹ̀ àti gbogbo ènìyàn lọ.",
+    "Bí àwọn ẹni ìṣáájú rere ti ń bu ọlá ńlá fún títẹ̀lé Sunnah tó."
+   ],
+   "backSentences": [
+    "The prohibition of al-khadhf;",
+    "because there is no benefit in it, and it may lead to harm to others.",
+    "Islam forbids every act in which there is no benefit, or which brings harm to the Muslims even if only probably; and included in that is play in which there is harm and no benefit.",
+    "The permissibility of shunning the people of sins until they leave them.",
+    "It is permissible to shun the people of innovations forever.",
+    "The religion of Allah is dearer to the believer than himself, his father, his child, his relatives, his loved ones and all people.",
+    "The greatness of the righteous predecessors' veneration of following the Sunnah."
+   ],
+   "backTranslation": "The prohibition of al-khadhf; because there is no benefit in it, and it may lead to harm to others. Islam forbids every act in which there is no benefit, or which brings harm to the Muslims even if only probably; and included in that is play in which there is harm and no benefit. The permissibility of shunning the people of sins until they leave them. It is permissible to shun the people of innovations forever. The religion of Allah is dearer to the believer than himself, his father, his child, his relatives, his loved ones and all people. The greatness of the righteous predecessors' veneration of following the Sunnah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.mumin",
+    "s.muslim",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3084:sharh",
+   "hadith": "3084",
+   "field": "sharh",
+   "ar": "عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا عنده قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه من فِيه، وجاهدت معه في سبيل الله، وصليت خلفه؛ لقد أوتيت خيرًا كثيرًا، حدثنا يا زيد بما سمعت من رسول الله شِفاهًا، قال: يا ابن أخي والله لقد كبرت، وقدم عهدي، ونسيت بعض الذي كنت أحفظ من رسول الله صلى الله عليه وسلم ، فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني تحديثكم إياه، ثم قال محدثًا لنا: قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا عند واد فيه ماء اسمه خُم بين مكة والمدينة، فحمد الله وأثنى عليه، وذكرهم ما قد غفلوا عنه بمزاولة الأهل والعيال من التوجه للخدمة وأداء حق العبودية، ثم قال: أما بعد، ألا أيها الناس! فإنما أنا بشر يقرب إتيان رسول ربي يعني ملك الموت لقبض روحي فأجيبه، وأنا تارك فيكم شيئين عظيمين، أولهما القرآن فيه الهدى والنور، فخذوا به واطلبوا من أنفسكم الإمساك به. \nفحرض على الأخذ بالقرآن والتمسك بحبله، ورغب فيه، ثم قال: وأهل بيتي، آمركم بطاعة الله فيهم وبالقيام بحقهم قالها مرتين، فقال حصين ومن أهل بيته يا زيد؟ أليس نساؤه من أهل بيته؟ قال: نساؤه من أهل بيته الذين يساكنونه ويعولهم وأمرنا باحترامهم وإكرامهم، ولكن أهل بيته المرادون عند الإطلاق من حرم عليهم الصدقة الواجبة بعده، قال: ومن هم؟ قال: هم آل عليّ وآل عقيل وآل جعفر أولاد أبي طالب، وآل عباس، كل هؤلاء منعوا من أخذ الصدقة الواجبة من زكاة ونذر وكفارة.\nوفي رواية: ألا وإني تارك فيكم شيئين عظيمين، أحدهما كتاب الله، وهو عهده، والسبب الموصل إلى رضاه ورحمته، ونوره الذي يهدى به، من اتبعه مؤتمرًا بأوامره منتهيًا عن نواهيه كان على الهدى الذي هو ضد الضلالة، ومن أعرض عن أمره ونهيه كان على الضلالة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3084",
+   "sentences": [
+    "«عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا» lọ́dọ̀ rẹ̀, «قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه» láti ẹnu rẹ̀, o sì jagun pẹ̀lú rẹ̀ ní ojú ọ̀nà Ọlọhun, o sì kírun lẹ́yìn rẹ̀;",
+    "a ti fún ọ ní oore púpọ̀; «حدثنا يا زيد» ohun tí o gbọ́ láti ẹnu Ojiṣẹ Ọlọhun ní tààrà; «قال: يا ابن أخي والله لقد كبرت», «وقدم عهدي، ونسيت بعض الذي كنت» há sórí láti ọ̀dọ̀ Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, «فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني» láti sọ ọ́ fún yín; lẹ́yìn náà ó sọ fún wa pé: «قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا» ní àfonífojì kan tí omi wà nínú rẹ̀ tí orúkọ rẹ̀ ń jẹ́ Khumm, «بين مكة والمدينة، فحمد الله وأثنى عليه», ó sì rán wọn létí ohun tí wọ́n ti gbàgbé nítorí ìdààmú ará ilé àti àwọn ọmọ, ní kíkọjú sí iṣẹ́ ìsìn àti mímú ẹ̀tọ́ ìjọsìn ṣẹ; «ثم قال: أما بعد، ألا أيها الناس».",
+    "«فإنما أنا بشر»: wíwá òjíṣẹ́ Olúwa mi ti súnmọ́, ìyẹn ni Màláíkà ikú, láti gba ẹ̀mí mi, èmi yóò sì jẹ́ ìpè rẹ̀; «وأنا تارك فيكم» nǹkan ńlá méjì, èkínní wọn ni Kuraani, «فيه الهدى والنور», nítorí náà ẹ gbá a mú, kí ẹ sì máa béèrè lọ́wọ́ ara yín láti dì í mú ṣinṣin.",
+    "Ó sì gbani níyànjú láti gbá Kuraani mú àti láti di okùn rẹ̀ mú, «ورغب فيه، ثم قال: وأهل بيتي»: mo pa yín láṣẹ láti tẹ̀lé Ọlọhun nípa wọn àti láti mú ẹ̀tọ́ wọn ṣẹ, ó sọ ọ́ lẹ́ẹ̀mejì; nígbà náà ni «حصين ومن أهل بيته يا زيد»?",
+    "Ṣé kì í ṣe pé «نساؤه من أهل بيته»?",
+    "Ó sọ pé: «نساؤه من أهل بيته», àwọn tí ó ń bá gbé tí ó sì ń bọ́, ó sì pa wá láṣẹ láti bọ̀wọ̀ fún wọn àti láti ṣe wọ́n lọ́lá, «ولكن أهل بيته» tí a ń gbà lérò nígbà tí a bá lo ọ̀rọ̀ náà ní gbogbogbò ni àwọn tí a ṣe saara ọ̀ranyàn ní èèwọ̀ fún lẹ́yìn rẹ̀; ó sọ pé: Àwọn wo ni wọ́n?",
+    "«قال: هم آل عليّ وآل عقيل وآل جعفر», àwọn ọmọ Abu Talib, «وآل عباس»; gbogbo àwọn wọ̀nyí ni a dí lọ́wọ́ gbígba saara ọ̀ranyàn ti saka, ẹ̀jẹ́ àti ìtanràn.",
+    "«وفي رواية: ألا وإني تارك فيكم» nǹkan ńlá méjì, «أحدهما كتاب الله», òun sì ni àdéhùn Rẹ̀, ọ̀nà tí ó ń mú ni dé ìyọ́nú Rẹ̀ àti àánú Rẹ̀, àti ìmọ́lẹ̀ Rẹ̀ tí a fi ń mọ̀nà; ẹni tí ó bá tẹ̀lé e, tí ó ń ṣe àwọn àṣẹ rẹ̀ tí ó sì ń jìnnà sí àwọn ìkọ̀ rẹ̀, wà lórí ìmọ̀nà tí í ṣe òdì kejì ìṣìnà, ẹni tí ó bá sì pa àṣẹ àti ìkọ̀ rẹ̀ tì wà lórí ìṣìnà."
+   ],
+   "breaks": [
+    0,
+    3,
+    7
+   ],
+   "text": "«عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا» lọ́dọ̀ rẹ̀, «قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه» láti ẹnu rẹ̀, o sì jagun pẹ̀lú rẹ̀ ní ojú ọ̀nà Ọlọhun, o sì kírun lẹ́yìn rẹ̀; a ti fún ọ ní oore púpọ̀; «حدثنا يا زيد» ohun tí o gbọ́ láti ẹnu Ojiṣẹ Ọlọhun ní tààrà; «قال: يا ابن أخي والله لقد كبرت», «وقدم عهدي، ونسيت بعض الذي كنت» há sórí láti ọ̀dọ̀ Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, «فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني» láti sọ ọ́ fún yín; lẹ́yìn náà ó sọ fún wa pé: «قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا» ní àfonífojì kan tí omi wà nínú rẹ̀ tí orúkọ rẹ̀ ń jẹ́ Khumm, «بين مكة والمدينة، فحمد الله وأثنى عليه», ó sì rán wọn létí ohun tí wọ́n ti gbàgbé nítorí ìdààmú ará ilé àti àwọn ọmọ, ní kíkọjú sí iṣẹ́ ìsìn àti mímú ẹ̀tọ́ ìjọsìn ṣẹ; «ثم قال: أما بعد، ألا أيها الناس». «فإنما أنا بشر»: wíwá òjíṣẹ́ Olúwa mi ti súnmọ́, ìyẹn ni Màláíkà ikú, láti gba ẹ̀mí mi, èmi yóò sì jẹ́ ìpè rẹ̀; «وأنا تارك فيكم» nǹkan ńlá méjì, èkínní wọn ni Kuraani, «فيه الهدى والنور», nítorí náà ẹ gbá a mú, kí ẹ sì máa béèrè lọ́wọ́ ara yín láti dì í mú ṣinṣin.\n\nÓ sì gbani níyànjú láti gbá Kuraani mú àti láti di okùn rẹ̀ mú, «ورغب فيه، ثم قال: وأهل بيتي»: mo pa yín láṣẹ láti tẹ̀lé Ọlọhun nípa wọn àti láti mú ẹ̀tọ́ wọn ṣẹ, ó sọ ọ́ lẹ́ẹ̀mejì; nígbà náà ni «حصين ومن أهل بيته يا زيد»? Ṣé kì í ṣe pé «نساؤه من أهل بيته»? Ó sọ pé: «نساؤه من أهل بيته», àwọn tí ó ń bá gbé tí ó sì ń bọ́, ó sì pa wá láṣẹ láti bọ̀wọ̀ fún wọn àti láti ṣe wọ́n lọ́lá, «ولكن أهل بيته» tí a ń gbà lérò nígbà tí a bá lo ọ̀rọ̀ náà ní gbogbogbò ni àwọn tí a ṣe saara ọ̀ranyàn ní èèwọ̀ fún lẹ́yìn rẹ̀; ó sọ pé: Àwọn wo ni wọ́n? «قال: هم آل عليّ وآل عقيل وآل جعفر», àwọn ọmọ Abu Talib, «وآل عباس»; gbogbo àwọn wọ̀nyí ni a dí lọ́wọ́ gbígba saara ọ̀ranyàn ti saka, ẹ̀jẹ́ àti ìtanràn.\n\n«وفي رواية: ألا وإني تارك فيكم» nǹkan ńlá méjì, «أحدهما كتاب الله», òun sì ni àdéhùn Rẹ̀, ọ̀nà tí ó ń mú ni dé ìyọ́nú Rẹ̀ àti àánú Rẹ̀, àti ìmọ́lẹ̀ Rẹ̀ tí a fi ń mọ̀nà; ẹni tí ó bá tẹ̀lé e, tí ó ń ṣe àwọn àṣẹ rẹ̀ tí ó sì ń jìnnà sí àwọn ìkọ̀ rẹ̀, wà lórí ìmọ̀nà tí í ṣe òdì kejì ìṣìnà, ẹni tí ó bá sì pa àṣẹ àti ìkọ̀ rẹ̀ tì wà lórí ìṣìnà.",
+   "backSentences": [
+    "«عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا» with him, «قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه» from his mouth, and you strove with him in the path of Allah, and you prayed behind him;",
+    "you have been given much good; «حدثنا يا زيد» what you heard from the Messenger of Allah face to face; «قال: يا ابن أخي والله لقد كبرت», «وقدم عهدي، ونسيت بعض الذي كنت» memorizing from the Messenger of Allah, peace and blessings of Allah be upon him, «فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني» telling you; then he said, narrating to us: «قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا» at a valley in which there was water named Khumm, «بين مكة والمدينة، فحمد الله وأثنى عليه», and reminded them of what they had neglected, being busy with family and children, of turning to service and fulfilling the right of servitude; «ثم قال: أما بعد، ألا أيها الناس».",
+    "«فإنما أنا بشر»: the coming of the messenger of my Lord, that is, the angel of death, to take my soul is near, and I will answer him; «وأنا تارك فيكم» two great things, the first of them the Quran, «فيه الهدى والنور», so take it and ask of yourselves to hold fast to it.",
+    "So he urged taking the Quran and holding to its rope, «ورغب فيه، ثم قال: وأهل بيتي»: I command you to obey Allah regarding them and to fulfil their right, he said it twice; so said «حصين ومن أهل بيته يا زيد»?",
+    "Are not «نساؤه من أهل بيته»?",
+    "He said: «نساؤه من أهل بيته», those who live with him and whom he supports, and he commanded us to respect and honour them, «ولكن أهل بيته» meant when the term is used absolutely are those to whom the obligatory charity was forbidden after him; he said: And who are they?",
+    "«قال: هم آل عليّ وآل عقيل وآل جعفر», the children of Abu Talib, «وآل عباس»; all these were barred from taking the obligatory charity of zakah, vows and expiations.",
+    "«وفي رواية: ألا وإني تارك فيكم» two great things, «أحدهما كتاب الله», and it is His covenant, the means that leads to His pleasure and mercy, and His light by which one is guided; whoever follows it, carrying out its commands and keeping away from its prohibitions, is upon the guidance that is the opposite of misguidance, and whoever turns away from its command and prohibition is upon misguidance."
+   ],
+   "backTranslation": "«عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا» with him, «قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه» from his mouth, and you strove with him in the path of Allah, and you prayed behind him; you have been given much good; «حدثنا يا زيد» what you heard from the Messenger of Allah face to face; «قال: يا ابن أخي والله لقد كبرت», «وقدم عهدي، ونسيت بعض الذي كنت» memorizing from the Messenger of Allah, peace and blessings of Allah be upon him, «فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني» telling you; then he said, narrating to us: «قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا» at a valley in which there was water named Khumm, «بين مكة والمدينة، فحمد الله وأثنى عليه», and reminded them of what they had neglected, being busy with family and children, of turning to service and fulfilling the right of servitude; «ثم قال: أما بعد، ألا أيها الناس». «فإنما أنا بشر»: the coming of the messenger of my Lord, that is, the angel of death, to take my soul is near, and I will answer him; «وأنا تارك فيكم» two great things, the first of them the Quran, «فيه الهدى والنور», so take it and ask of yourselves to hold fast to it. So he urged taking the Quran and holding to its rope, «ورغب فيه، ثم قال: وأهل بيتي»: I command you to obey Allah regarding them and to fulfil their right, he said it twice; so said «حصين ومن أهل بيته يا زيد»? Are not «نساؤه من أهل بيته»? He said: «نساؤه من أهل بيته», those who live with him and whom he supports, and he commanded us to respect and honour them, «ولكن أهل بيته» meant when the term is used absolutely are those to whom the obligatory charity was forbidden after him; he said: And who are they? «قال: هم آل عليّ وآل عقيل وآل جعفر», the children of Abu Talib, «وآل عباس»; all these were barred from taking the obligatory charity of zakah, vows and expiations. «وفي رواية: ألا وإني تارك فيكم» two great things, «أحدهما كتاب الله», and it is His covenant, the means that leads to His pleasure and mercy, and His light by which one is guided; whoever follows it, carrying out its commands and keeping away from its prohibitions, is upon the guidance that is the opposite of misguidance, and whoever turns away from its command and prohibition is upon misguidance.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.quran",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا",
+    "قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه",
+    "حدثنا يا زيد",
+    "قال: يا ابن أخي والله لقد كبرت",
+    "وقدم عهدي، ونسيت بعض الذي كنت",
+    "فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني",
+    "قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا",
+    "بين مكة والمدينة، فحمد الله وأثنى عليه",
+    "ثم قال: أما بعد، ألا أيها الناس",
+    "فإنما أنا بشر",
+    "وأنا تارك فيكم",
+    "فيه الهدى والنور",
+    "ورغب فيه، ثم قال: وأهل بيتي",
+    "حصين ومن أهل بيته يا زيد",
+    "نساؤه من أهل بيته",
+    "نساؤه من أهل بيته",
+    "ولكن أهل بيته",
+    "قال: هم آل عليّ وآل عقيل وآل جعفر",
+    "وآل عباس",
+    "وفي رواية: ألا وإني تارك فيكم",
+    "أحدهما كتاب الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "حدثنا يا زيد",
+     "why": "speech"
+    },
+    {
+     "ar": "فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني",
+     "why": "speech"
+    },
+    {
+     "ar": "فإنما أنا بشر",
+     "why": "speech"
+    },
+    {
+     "ar": "وأنا تارك فيكم",
+     "why": "speech"
+    },
+    {
+     "ar": "فيه الهدى والنور",
+     "why": "speech"
+    },
+    {
+     "ar": "نساؤه من أهل بيته",
+     "why": "speech"
+    },
+    {
+     "ar": "نساؤه من أهل بيته",
+     "why": "speech"
+    },
+    {
+     "ar": "ولكن أهل بيته",
+     "why": "speech"
+    },
+    {
+     "ar": "وآل عباس",
+     "why": "speech"
+    },
+    {
+     "ar": "أحدهما كتاب الله",
+     "why": "speech"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "خُم",
+     "why": "decision 114 (1): the name of the place (Khumm), not a sentence of the hadith"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3084:benefits",
+   "hadith": "3084",
+   "field": "benefits",
+   "ar": [
+    "استحباب الثناء على العالم بالأوصاف اللائقة به، والدعاء له قبل طلب العلم منه.",
+    "أصحاب رسول الله -صلى الله عليه وسلم- من ذوي الفضل والخير.",
+    "يجوز للعالم أن يعتذر للسامعين قبل تحديثهم عن الخطأ أو الزلل الذي قد يقع منه.",
+    "الكبر مظنة النسيان وضعف الحافظة.",
+    "ينبغي على العالم ألا يحدث إلا بما يعلم، ولا يجوز التحدث من غير علم.",
+    "طالب العلم لا يحرج شيخه، ولا يكلفه ما لا يطيق في الإجابة إذا رأى أن شيخه اكتفى بما حدثه.",
+    "ينبغي على العالم أن يوصي أتباعه بما يصلحهم من بعده.",
+    "رسول الله صلى الله عليه وسلم بشر يأتيه الموت كما يأتي البشر \"إنك ميت وإنهم ميتون\".",
+    "وجوب التمسك بكتاب الله؛ لأنه حبل الله المتين، والصراط المستقيم، من اتبعه هدي، ومن تركه كان على ضلالة.",
+    "الوصية بآل النبي -صلى الله عليه وسلم- وأهل بيته وطلب العناية بشأنهم.",
+    "نساء النبي -صلى الله عليه وسلم- من أهل بيته.",
+    "حُرمة الصدقة الواجبة على أهل البيت، وإنما أحل لهم خُمُسُ النحر والغنائم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3084",
+   "sentences": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti yin onímọ̀ pẹ̀lú àwọn ìròyìn tí ó yẹ ẹ́, kí a sì ṣe adua fún un ṣáájú kí a tó wá ìmọ̀ lọ́dọ̀ rẹ̀.",
+    "Àwọn alábàárìn Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, jẹ́ ẹni ọlá àti oore.",
+    "Onímọ̀ lè tọrọ àforíjìn lọ́wọ́ àwọn olùgbọ́, ṣáájú kí ó tó bá wọn sọ̀rọ̀, nípa àṣìṣe tàbí ìyọ̀kúrò tí ó lè ṣẹlẹ̀ láti ọ̀dọ̀ rẹ̀.",
+    "Ọjọ́ ogbó jẹ́ ibi tí a ti lè retí ìgbàgbé àti àìlera ìrántí.",
+    "Ó yẹ kí onímọ̀ má sọ àyàfi ohun tí ó mọ̀, kò sì lẹ́tọ̀ọ́ láti sọ̀rọ̀ láìní ìmọ̀.",
+    "Akẹ́kọ̀ọ́ kì í kó ìtìjú bá olùkọ́ rẹ̀, kì í sì í la ohun tí kò lè ṣe lọ́rùn rẹ̀ nínú ìdáhùn bí ó bá rí i pé olùkọ́ rẹ̀ ti tẹ́lọ́rùn pẹ̀lú ohun tí ó sọ.",
+    "Ó yẹ kí onímọ̀ gba àwọn tí ń tẹ̀lé e níyànjú pẹ̀lú ohun tí yóò tún wọn ṣe lẹ́yìn rẹ̀.",
+    "Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, jẹ́ ènìyàn tí ikú yóò dé bá gẹ́gẹ́ bí ó ti ń dé bá àwọn ènìyàn: \"Dájúdájú ìwọ máa kú. Dájúdájú àwọn náà máa kú.\" [39:30].",
+    "Jíjẹ́ dandan dídi Tírà Ọlọhun mú ṣinṣin;",
+    "nítorí pé òun ni okùn Ọlọhun tí ó le àti ọ̀nà tààrà; «من اتبعه هدي، ومن تركه كان على ضلالة».",
+    "Ìgbaniníyànjú nípa ẹbí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, àti àwọn ará ilé rẹ̀, àti títọrọ ìtọ́jú ọ̀rọ̀ wọn.",
+    "Àwọn ìyàwó Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, wà lára àwọn ará ilé rẹ̀.",
+    "Èèwọ̀ saara ọ̀ranyàn fún àwọn ará ilé náà; ìdá márùn-ún ẹran tí a dú àti ti ìkógun nìkan ni a ṣe ní ẹ̀tọ́ fún wọn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "text": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti yin onímọ̀ pẹ̀lú àwọn ìròyìn tí ó yẹ ẹ́, kí a sì ṣe adua fún un ṣáájú kí a tó wá ìmọ̀ lọ́dọ̀ rẹ̀.",
+    "Àwọn alábàárìn Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, jẹ́ ẹni ọlá àti oore.",
+    "Onímọ̀ lè tọrọ àforíjìn lọ́wọ́ àwọn olùgbọ́, ṣáájú kí ó tó bá wọn sọ̀rọ̀, nípa àṣìṣe tàbí ìyọ̀kúrò tí ó lè ṣẹlẹ̀ láti ọ̀dọ̀ rẹ̀.",
+    "Ọjọ́ ogbó jẹ́ ibi tí a ti lè retí ìgbàgbé àti àìlera ìrántí.",
+    "Ó yẹ kí onímọ̀ má sọ àyàfi ohun tí ó mọ̀, kò sì lẹ́tọ̀ọ́ láti sọ̀rọ̀ láìní ìmọ̀.",
+    "Akẹ́kọ̀ọ́ kì í kó ìtìjú bá olùkọ́ rẹ̀, kì í sì í la ohun tí kò lè ṣe lọ́rùn rẹ̀ nínú ìdáhùn bí ó bá rí i pé olùkọ́ rẹ̀ ti tẹ́lọ́rùn pẹ̀lú ohun tí ó sọ.",
+    "Ó yẹ kí onímọ̀ gba àwọn tí ń tẹ̀lé e níyànjú pẹ̀lú ohun tí yóò tún wọn ṣe lẹ́yìn rẹ̀.",
+    "Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, jẹ́ ènìyàn tí ikú yóò dé bá gẹ́gẹ́ bí ó ti ń dé bá àwọn ènìyàn: \"Dájúdájú ìwọ máa kú. Dájúdájú àwọn náà máa kú.\" [39:30].",
+    "Jíjẹ́ dandan dídi Tírà Ọlọhun mú ṣinṣin; nítorí pé òun ni okùn Ọlọhun tí ó le àti ọ̀nà tààrà; «من اتبعه هدي، ومن تركه كان على ضلالة».",
+    "Ìgbaniníyànjú nípa ẹbí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, àti àwọn ará ilé rẹ̀, àti títọrọ ìtọ́jú ọ̀rọ̀ wọn.",
+    "Àwọn ìyàwó Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, wà lára àwọn ará ilé rẹ̀.",
+    "Èèwọ̀ saara ọ̀ranyàn fún àwọn ará ilé náà; ìdá márùn-ún ẹran tí a dú àti ti ìkógun nìkan ni a ṣe ní ẹ̀tọ́ fún wọn."
+   ],
+   "backSentences": [
+    "The recommendation of praising the scholar with the descriptions that befit him, and supplicating for him before seeking knowledge from him.",
+    "The Companions of the Messenger of Allah, peace and blessings of Allah be upon him, are people of virtue and good.",
+    "The scholar may apologize to the listeners, before narrating to them, for an error or slip that may occur from him.",
+    "Old age is a likely place of forgetfulness and weakness of memory.",
+    "The scholar should narrate only what he knows, and it is not permissible to speak without knowledge.",
+    "The student of knowledge does not embarrass his teacher or burden him beyond his capacity in answering if he sees that his teacher has sufficed with what he narrated.",
+    "The scholar should advise his followers with what will set them right after him.",
+    "The Messenger of Allah, peace and blessings of Allah be upon him, is a human being whom death comes to as it comes to human beings: \"Dájúdájú ìwọ máa kú. Dájúdájú àwọn náà máa kú.\" [39:30].",
+    "The obligation of holding fast to the Book of Allah;",
+    "because it is the firm rope of Allah and the straight path; «من اتبعه هدي، ومن تركه كان على ضلالة».",
+    "The counsel regarding the family of the Prophet, peace and blessings of Allah be upon him, and his household, and the call to take care of their affairs.",
+    "The wives of the Prophet, peace and blessings of Allah be upon him, are of his household.",
+    "The prohibition of the obligatory charity for the household; only the fifth of the slaughter and of the spoils was made lawful for them."
+   ],
+   "backTranslation": "The recommendation of praising the scholar with the descriptions that befit him, and supplicating for him before seeking knowledge from him. The Companions of the Messenger of Allah, peace and blessings of Allah be upon him, are people of virtue and good. The scholar may apologize to the listeners, before narrating to them, for an error or slip that may occur from him. Old age is a likely place of forgetfulness and weakness of memory. The scholar should narrate only what he knows, and it is not permissible to speak without knowledge. The student of knowledge does not embarrass his teacher or burden him beyond his capacity in answering if he sees that his teacher has sufficed with what he narrated. The scholar should advise his followers with what will set them right after him. The Messenger of Allah, peace and blessings of Allah be upon him, is a human being whom death comes to as it comes to human beings: \"Dájúdájú ìwọ máa kú. Dájúdájú àwọn náà máa kú.\" [39:30]. The obligation of holding fast to the Book of Allah; because it is the firm rope of Allah and the straight path; «من اتبعه هدي، ومن تركه كان على ضلالة». The counsel regarding the family of the Prophet, peace and blessings of Allah be upon him, and his household, and the call to take care of their affairs. The wives of the Prophet, peace and blessings of Allah be upon him, are of his household. The prohibition of the obligatory charity for the household; only the fifth of the slaughter and of the spoils was made lawful for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.nabi",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "من اتبعه هدي، ومن تركه كان على ضلالة"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إنك ميت وإنهم ميتون",
+     "sura": 39,
+     "aya": 30,
+     "whole": true,
+     "sourceKey": "yoruba_mikail",
+     "source": "QuranEnc",
+     "text": "Dájúdájú ìwọ máa kú. Dájúdájú àwọn náà máa kú."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "من اتبعه هدي، ومن تركه كان على ضلالة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3087:sharh",
+   "hadith": "3087",
+   "field": "sharh",
+   "ar": "سَألَ النبيَّ صلى الله عليه وسلم رجلٌ أعرابيٌّ مِمّن يَسكن الصحراء: عن وقت قيام الساعة؟ \n\nفقال له صلى الله عليه وسلم: وما أعددتَ لها من العمل الصالح؟ \n\nفقال السائل: ما أعددتُ لها كبيرَ عملٍ إلا أني أحبُّ اللهَ ورسولَه، ولم يذكر غيرَها من العبادات القلبية والبدنية والمالية؛ لأنها كلُّها فروع للمحبة مترتبة عليها، ولأن المحبة الصادقة باعثة للاجتهاد في العمل الصالح.\n\nفقال له صلى الله عليه وسلم: إنك مع مَن أحببتَ في الجنة. \n\nففرح أصحابُ النبيِّ صلى الله عليه وسلم بهذه البشرى فرحًا شديدًا.\n\nثم أَخبرَ أنسٌ رضي الله عنه أنه يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر، ويرجو أن يكون معهم، وإن كان عملُه ليس مثلَ عملِهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3087",
+   "sentences": [
+    "Ọkùnrin lárúbáwá aṣálẹ̀ kan, nínú àwọn tí ń gbé inú aṣálẹ̀, bèèrè lọ́wọ́ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a: nípa àsìkò tí Àkókò náà yóò dé?",
+    "Ó sì sọ fún un, ki ikẹ ati ọla Ọlọhun maa ba a, pé: Kí ni o pèsè sílẹ̀ fún un nínú iṣẹ́ rere?",
+    "Olùbéèrè náà sọ pé: Èmi kò pèsè iṣẹ́ ńlá kan sílẹ̀ fún un, «إلا أني أحبُّ اللهَ ورسولَه», kò sì mẹ́nu ba àwọn ìjọsìn mìíràn ti ọkàn, ti ara àti ti owó;",
+    "nítorí pé gbogbo wọn jẹ́ ẹ̀ka ìfẹ́ tí ó tẹ̀lé e, àti nítorí pé ìfẹ́ òdodo ń ru ènìyàn sókè láti gbìyànjú nínú iṣẹ́ rere.",
+    "Ó sì sọ fún un, ki ikẹ ati ọla Ọlọhun maa ba a, pé: «إنك مع مَن أحببتَ» nínú Alujanna.",
+    "Àwọn alábàárìn Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì yọ̀ gidigidi nítorí ìró ìdùnnú yìí.",
+    "Lẹ́yìn náà Anas, Ọlọhun yọnu si i, sọ pé òun «يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر», «ويرجو أن يكون معهم», bí iṣẹ́ òun kò tilẹ̀ dà bí iṣẹ́ wọn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": "Ọkùnrin lárúbáwá aṣálẹ̀ kan, nínú àwọn tí ń gbé inú aṣálẹ̀, bèèrè lọ́wọ́ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a: nípa àsìkò tí Àkókò náà yóò dé?\n\nÓ sì sọ fún un, ki ikẹ ati ọla Ọlọhun maa ba a, pé: Kí ni o pèsè sílẹ̀ fún un nínú iṣẹ́ rere?\n\nOlùbéèrè náà sọ pé: Èmi kò pèsè iṣẹ́ ńlá kan sílẹ̀ fún un, «إلا أني أحبُّ اللهَ ورسولَه», kò sì mẹ́nu ba àwọn ìjọsìn mìíràn ti ọkàn, ti ara àti ti owó; nítorí pé gbogbo wọn jẹ́ ẹ̀ka ìfẹ́ tí ó tẹ̀lé e, àti nítorí pé ìfẹ́ òdodo ń ru ènìyàn sókè láti gbìyànjú nínú iṣẹ́ rere.\n\nÓ sì sọ fún un, ki ikẹ ati ọla Ọlọhun maa ba a, pé: «إنك مع مَن أحببتَ» nínú Alujanna.\n\nÀwọn alábàárìn Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì yọ̀ gidigidi nítorí ìró ìdùnnú yìí.\n\nLẹ́yìn náà Anas, Ọlọhun yọnu si i, sọ pé òun «يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر», «ويرجو أن يكون معهم», bí iṣẹ́ òun kò tilẹ̀ dà bí iṣẹ́ wọn.",
+   "backSentences": [
+    "A Bedouin man, of those who live in the desert, asked the Prophet, peace and blessings of Allah be upon him: about the time of the coming of the Hour?",
+    "So he, peace and blessings of Allah be upon him, said to him: And what have you prepared for it of righteous deeds?",
+    "The questioner said: I have not prepared for it great deeds, «إلا أني أحبُّ اللهَ ورسولَه», and he did not mention other acts of worship of the heart, the body and wealth;",
+    "because they are all branches of love and follow from it, and because true love drives one to strive in righteous deeds.",
+    "So he, peace and blessings of Allah be upon him, said to him: «إنك مع مَن أحببتَ» in Paradise.",
+    "So the Companions of the Prophet, peace and blessings of Allah be upon him, rejoiced greatly at this glad tiding.",
+    "Then Anas, may Allah be pleased with him, told that he «يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر», «ويرجو أن يكون معهم», even if his deeds are not like their deeds."
+   ],
+   "backTranslation": "A Bedouin man, of those who live in the desert, asked the Prophet, peace and blessings of Allah be upon him: about the time of the coming of the Hour? So he, peace and blessings of Allah be upon him, said to him: And what have you prepared for it of righteous deeds? The questioner said: I have not prepared for it great deeds, «إلا أني أحبُّ اللهَ ورسولَه», and he did not mention other acts of worship of the heart, the body and wealth; because they are all branches of love and follow from it, and because true love drives one to strive in righteous deeds. So he, peace and blessings of Allah be upon him, said to him: «إنك مع مَن أحببتَ» in Paradise. So the Companions of the Prophet, peace and blessings of Allah be upon him, rejoiced greatly at this glad tiding. Then Anas, may Allah be pleased with him, told that he «يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر», «ويرجو أن يكون معهم», even if his deeds are not like their deeds.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إلا أني أحبُّ اللهَ ورسولَه",
+    "إنك مع مَن أحببتَ",
+    "يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر",
+    "ويرجو أن يكون معهم"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا أني أحبُّ اللهَ ورسولَه",
+     "why": "speech"
+    },
+    {
+     "ar": "إنك مع مَن أحببتَ",
+     "why": "speech"
+    },
+    {
+     "ar": "يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر",
+     "why": "speech"
+    },
+    {
+     "ar": "ويرجو أن يكون معهم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3087:benefits",
+   "hadith": "3087",
+   "field": "benefits",
+   "ar": [
+    "حكمة رسول الله صلى الله عليه وسلم في إجابة السائل، حيث دلَّه على الذي يهمه وينجيه، وهو: الاستعداد للآخرة بما ينفع والعمل الصالح.",
+    "أخفى اللهُ علمَ الساعة على العباد ليبقى المرء مستعدًّا متجهزًا للقاء الله.",
+    "فضل محبة الله ورسوله والصالحين من المؤمنين، والتحذير من محبة المشركين.",
+    "قوله صلى الله عليه وسلم: أنت مع من أحببت. ليس المراد التساوي في الدرجة والمنزلة، بل المراد كونهم في الجنة بحيث يتمكَّن كل واحد منهم من رؤية الآخر وإن بَعُد المكان.",
+    "توجيه المسلم للانشغال بالأصلح والأنفع له، وترك السؤال عما لا ينفعه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3087",
+   "sentences": [
+    "Ọgbọ́n Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, nínú dídá olùbéèrè lóhùn, níbi tí ó ti tọ́ ọ sọ́nà sí ohun tí ó kàn án tí yóò sì gbà á là, èyí tí í ṣe ìmúrasílẹ̀ fún ọ̀run pẹ̀lú ohun tí ó ṣe àǹfààní àti iṣẹ́ rere.",
+    "Ọlọhun fi ìmọ̀ Àkókò náà pamọ́ fún àwọn ẹrú kí ènìyàn lè máa wà ní ìmúrasílẹ̀ láti pàdé Ọlọhun.",
+    "Ọlá ìfẹ́ Ọlọhun, Òjíṣẹ́ Rẹ̀ àti àwọn ẹni rere nínú àwọn olugbagbọ, àti ìkìlọ̀ kúrò nínú ìfẹ́ àwọn abọ̀rìṣà.",
+    "Ọ̀rọ̀ rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a: «أنت مع من أحببت».",
+    "Ohun tí a ń gbà lérò kì í ṣe ìdọ́gba nínú ipò àti àyè, bí kò ṣe pé wọ́n wà nínú Alujanna ní ọ̀nà tí ẹnìkọ̀ọ̀kan wọn fi lè rí èkejì bí ibùgbé tilẹ̀ jìnnà.",
+    "Títọ́ Musulumi sọ́nà láti fi ara rẹ̀ jì fún ohun tí ó dára jùlọ tí ó sì ṣe àǹfààní jùlọ fún un, àti láti fi bíbèèrè nípa ohun tí kò ṣe é ní àǹfààní sílẹ̀."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Ọgbọ́n Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, nínú dídá olùbéèrè lóhùn, níbi tí ó ti tọ́ ọ sọ́nà sí ohun tí ó kàn án tí yóò sì gbà á là, èyí tí í ṣe ìmúrasílẹ̀ fún ọ̀run pẹ̀lú ohun tí ó ṣe àǹfààní àti iṣẹ́ rere.",
+    "Ọlọhun fi ìmọ̀ Àkókò náà pamọ́ fún àwọn ẹrú kí ènìyàn lè máa wà ní ìmúrasílẹ̀ láti pàdé Ọlọhun.",
+    "Ọlá ìfẹ́ Ọlọhun, Òjíṣẹ́ Rẹ̀ àti àwọn ẹni rere nínú àwọn olugbagbọ, àti ìkìlọ̀ kúrò nínú ìfẹ́ àwọn abọ̀rìṣà.",
+    "Ọ̀rọ̀ rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a: «أنت مع من أحببت». Ohun tí a ń gbà lérò kì í ṣe ìdọ́gba nínú ipò àti àyè, bí kò ṣe pé wọ́n wà nínú Alujanna ní ọ̀nà tí ẹnìkọ̀ọ̀kan wọn fi lè rí èkejì bí ibùgbé tilẹ̀ jìnnà.",
+    "Títọ́ Musulumi sọ́nà láti fi ara rẹ̀ jì fún ohun tí ó dára jùlọ tí ó sì ṣe àǹfààní jùlọ fún un, àti láti fi bíbèèrè nípa ohun tí kò ṣe é ní àǹfààní sílẹ̀."
+   ],
+   "backSentences": [
+    "The wisdom of the Messenger of Allah, peace and blessings of Allah be upon him, in answering the questioner, as he directed him to what concerns him and saves him, which is preparing for the Hereafter with what benefits and with righteous deeds.",
+    "Allah hid the knowledge of the Hour from the servants so that a person stays ready and prepared to meet Allah.",
+    "The merit of loving Allah, His Messenger and the righteous among the believers, and the warning against loving the polytheists.",
+    "His saying, peace and blessings of Allah be upon him: «أنت مع من أحببت».",
+    "What is meant is not equality in rank and station; rather what is meant is that they are in Paradise in such a way that each of them can see the other, even if the place is far.",
+    "Directing the Muslim to busy himself with what is most beneficial and best for him, and to leave asking about what does not benefit him."
+   ],
+   "backTranslation": "The wisdom of the Messenger of Allah, peace and blessings of Allah be upon him, in answering the questioner, as he directed him to what concerns him and saves him, which is preparing for the Hereafter with what benefits and with righteous deeds. Allah hid the knowledge of the Hour from the servants so that a person stays ready and prepared to meet Allah. The merit of loving Allah, His Messenger and the righteous among the believers, and the warning against loving the polytheists. His saying, peace and blessings of Allah be upon him: «أنت مع من أحببت». What is meant is not equality in rank and station; rather what is meant is that they are in Paradise in such a way that each of them can see the other, even if the place is far. Directing the Muslim to busy himself with what is most beneficial and best for him, and to leave asking about what does not benefit him.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنت مع من أحببت"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنت مع من أحببت",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3100:sharh",
+   "hadith": "3100",
+   "field": "sharh",
+   "ar": "كان النبي صلى الله عليه وسلم من عادته أن يقرأ بعد سورة الفاتحة غيرها من القرآن في الركعتين الأُوليين من صلاة الظهر والعصر، ويطول في الأولى عن الثانية، ويسمع أصحابه ما يقرأ أحيانا، ويقرأ في الثالثة والرابعة بالفاتحة فقط، وكان يطول في صلاة الصبح في القراءة ويقصر في الثانية.\nلكن لو قرأ الإنسان أحيانًا في الثالثة أو الرابعة بسورة بعد الفاتحة جاز؛ لورود أدلة أخرى بذلك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3100",
+   "sentences": [
+    "Ó jẹ́ àṣà Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, láti ka ohun mìíràn nínú Kuraani lẹ́yìn Sūrah al-Fātiḥah «في الركعتين الأُوليين من صلاة الظهر» àti ti ìrọ̀lẹ́, «ويطول في الأولى» ju èkejì lọ, kí ó máa jẹ́ kí àwọn alábàárìn rẹ̀ gbọ́ ohun tí ó ń kà nígbà mìíràn, kí ó sì máa ka al-Fātiḥah nìkan ní ìkẹta àti ìkẹrin; ó sì máa ń mú kíkà gùn nínú irun òwúrọ̀ «ويقصر في الثانية».",
+    "Ṣùgbọ́n bí ènìyàn bá ka sūrah kan lẹ́yìn al-Fātiḥah nígbà mìíràn ní ìkẹta tàbí ìkẹrin, ó tọ́;",
+    "nítorí pé àwọn ẹ̀rí mìíràn ti wá lórí ìyẹn."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Ó jẹ́ àṣà Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, láti ka ohun mìíràn nínú Kuraani lẹ́yìn Sūrah al-Fātiḥah «في الركعتين الأُوليين من صلاة الظهر» àti ti ìrọ̀lẹ́, «ويطول في الأولى» ju èkejì lọ, kí ó máa jẹ́ kí àwọn alábàárìn rẹ̀ gbọ́ ohun tí ó ń kà nígbà mìíràn, kí ó sì máa ka al-Fātiḥah nìkan ní ìkẹta àti ìkẹrin; ó sì máa ń mú kíkà gùn nínú irun òwúrọ̀ «ويقصر في الثانية».\n\nṢùgbọ́n bí ènìyàn bá ka sūrah kan lẹ́yìn al-Fātiḥah nígbà mìíràn ní ìkẹta tàbí ìkẹrin, ó tọ́; nítorí pé àwọn ẹ̀rí mìíràn ti wá lórí ìyẹn.",
+   "backSentences": [
+    "It was the Prophet's habit, peace and blessings of Allah be upon him, to recite after Surat al-Fatihah something else of the Quran «في الركعتين الأُوليين من صلاة الظهر» and the afternoon prayer, «ويطول في الأولى» more than the second, to let his Companions hear what he recited sometimes, and to recite in the third and the fourth al-Fatihah only; and he used to lengthen the recitation in the dawn prayer «ويقصر في الثانية».",
+    "But if a person sometimes recites a surah after al-Fatihah in the third or the fourth, it is permissible;",
+    "because other evidences have come with that."
+   ],
+   "backTranslation": "It was the Prophet's habit, peace and blessings of Allah be upon him, to recite after Surat al-Fatihah something else of the Quran «في الركعتين الأُوليين من صلاة الظهر» and the afternoon prayer, «ويطول في الأولى» more than the second, to let his Companions hear what he recited sometimes, and to recite in the third and the fourth al-Fatihah only; and he used to lengthen the recitation in the dawn prayer «ويقصر في الثانية». But if a person sometimes recites a surah after al-Fatihah in the third or the fourth, it is permissible; because other evidences have come with that.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "في الركعتين الأُوليين من صلاة الظهر",
+    "ويطول في الأولى",
+    "ويقصر في الثانية"
+   ],
+   "keptMore": [
+    {
+     "ar": "ويطول في الأولى",
+     "why": "sentence"
+    },
+    {
+     "ar": "ويقصر في الثانية",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3100:benefits",
+   "hadith": "3100",
+   "field": "benefits",
+   "ar": [
+    "مشروعية القراءة بعد الفاتحة في الركعتين الأُوليين من صلاة الظهر والعصر.",
+    "تطويل الركعة الأولى على الثانية، من صلاة الظهر والعصر.",
+    "استحباب الإسرار بهاتين الصلاتين.",
+    "جواز الجهر ببعض الآيات، وخاصة لقصد التعليم.",
+    "استحباب الاقتصار على الفاتحة في الركعتين الأُخريين منهما في الغالب.",
+    "يستحب تطويل القراءة في الركعة الأولى قصدًا، وهو الموافق لظاهر السنة.",
+    "يؤخذ منه الإسرار في موضع الجهر والجهر في موضع الإسرار سهوًا لا يوجب سجود السهو، ولا يصح تعمُّد ذلك، لكنه لا يبطل الصلاة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3100",
+   "sentences": [
+    "Jíjẹ́ òfin kíkà lẹ́yìn al-Fātiḥah «في الركعتين الأُوليين من صلاة الظهر» àti ti ìrọ̀lẹ́.",
+    "Mímú rakʿah àkọ́kọ́ gùn ju èkejì lọ nínú irun ọ̀sán àti ti ìrọ̀lẹ́.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti kà ní ìkọ̀kọ̀ nínú irun méjèèjì wọ̀nyí.",
+    "Ìyọ̀ǹda kíka àwọn āyah kan sókè, pàápàá láti fi kọ́ni.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti mọ al-Fātiḥah nìkan ní rakʿah méjì ìkẹyìn nínú wọn ní ọ̀pọ̀ ìgbà.",
+    "A fẹ́ràn mímú kíkà gùn ní rakʿah àkọ́kọ́ ní ìmọ̀ọ́mọ̀, èyí sì bá ohun tí ó hàn nínú Sunnah mu.",
+    "A mú láti inú rẹ̀ pé kíka ní ìkọ̀kọ̀ níbi tí ó yẹ kí a ka sókè, tàbí kíka sókè níbi tí ó yẹ kí a ka ní ìkọ̀kọ̀, nítorí ìgbàgbé, kò sọ ìforíkanlẹ̀ ìgbàgbé di dandan; ṣíṣe é ní ìmọ̀ọ́mọ̀ kò tọ́, ṣùgbọ́n kò ba irun jẹ́."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Jíjẹ́ òfin kíkà lẹ́yìn al-Fātiḥah «في الركعتين الأُوليين من صلاة الظهر» àti ti ìrọ̀lẹ́.",
+    "Mímú rakʿah àkọ́kọ́ gùn ju èkejì lọ nínú irun ọ̀sán àti ti ìrọ̀lẹ́.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti kà ní ìkọ̀kọ̀ nínú irun méjèèjì wọ̀nyí.",
+    "Ìyọ̀ǹda kíka àwọn āyah kan sókè, pàápàá láti fi kọ́ni.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti mọ al-Fātiḥah nìkan ní rakʿah méjì ìkẹyìn nínú wọn ní ọ̀pọ̀ ìgbà.",
+    "A fẹ́ràn mímú kíkà gùn ní rakʿah àkọ́kọ́ ní ìmọ̀ọ́mọ̀, èyí sì bá ohun tí ó hàn nínú Sunnah mu.",
+    "A mú láti inú rẹ̀ pé kíka ní ìkọ̀kọ̀ níbi tí ó yẹ kí a ka sókè, tàbí kíka sókè níbi tí ó yẹ kí a ka ní ìkọ̀kọ̀, nítorí ìgbàgbé, kò sọ ìforíkanlẹ̀ ìgbàgbé di dandan; ṣíṣe é ní ìmọ̀ọ́mọ̀ kò tọ́, ṣùgbọ́n kò ba irun jẹ́."
+   ],
+   "backSentences": [
+    "The legitimacy of reciting after al-Fatihah «في الركعتين الأُوليين من صلاة الظهر» and the afternoon prayer.",
+    "Making the first rak'ah longer than the second in the noon and afternoon prayers.",
+    "The recommendation of reciting silently in these two prayers.",
+    "The permissibility of reciting some ayat aloud, especially in order to teach.",
+    "The recommendation of keeping to al-Fatihah alone in the last two rak'ahs of them, mostly.",
+    "It is recommended to lengthen the recitation in the first rak'ah on purpose, and that agrees with the apparent Sunnah.",
+    "From it is taken that reciting silently where it should be aloud, or aloud where it should be silent, by forgetfulness does not require the prostration of forgetfulness; doing it on purpose is not correct, but it does not invalidate the prayer."
+   ],
+   "backTranslation": "The legitimacy of reciting after al-Fatihah «في الركعتين الأُوليين من صلاة الظهر» and the afternoon prayer. Making the first rak'ah longer than the second in the noon and afternoon prayers. The recommendation of reciting silently in these two prayers. The permissibility of reciting some ayat aloud, especially in order to teach. The recommendation of keeping to al-Fatihah alone in the last two rak'ahs of them, mostly. It is recommended to lengthen the recitation in the first rak'ah on purpose, and that agrees with the apparent Sunnah. From it is taken that reciting silently where it should be aloud, or aloud where it should be silent, by forgetfulness does not require the prostration of forgetfulness; doing it on purpose is not correct, but it does not invalidate the prayer.",
+   "glossaryTerms": [
+    "s.salah",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "في الركعتين الأُوليين من صلاة الظهر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
