@@ -7,7 +7,7 @@ import { HOME_LOOKS, HOME_LOOK_DEFAULT, LOOK_HISTORY_MAX, changesSkyOnly, drawsQ
 import { toStored } from '../../web/src/settings'
 import { DARK_INK, hourOf, skyWeatherOf } from '../../web/src/v2/home/sky/weather'
 import { DUST_LOOK, DUST_THRESHOLD, dustUrl, dustyAt } from '../../web/src/v2/home/sky/dust'
-import { FLASH_GAP_MS, MAGHRIB_PILL_MS, fullTimeOf, lowPower, maghribPill, moves, nextFlashIn, photoOf } from '../../web/src/v2/home/sky/full/model'
+import { FLASH_GAP_MS, MAGHRIB_PILL_MS, fullTimeOf, lowPower, maghribPill, moves, nextFlashIn, openDay, photoOf, picturesOf } from '../../web/src/v2/home/sky/full/model'
 import { horizonInverse, horizonXY, project, type View } from '../../web/src/v2/home/sky/engine/draw'
 import { altOfRow, facing, nightAir, ridge } from '../../web/src/v2/home/sky/engine/full'
 import { SKY_TEXT } from '../../web/src/v2/home/sky/strings'
@@ -145,8 +145,16 @@ describe('the fallbacks (add220 §4): a still frame; motion only on screen, in f
     expect(fullTimeOf('dhuhr', 60, false)).toBe('day')
     expect(fullTimeOf('night', -40, true)).toBe('night')
     expect(photoOf('night', 'rain')).toBeNull()
-    expect(photoOf('day', 'clear')).toBe('sky-day')
-    expect(photoOf('asr', 'partly')).toBe('sky-day')
+    // decision 265 (أ): the open day is the Main board's blue with its wisps, not the grey photograph
+    expect(photoOf('day', 'clear')).toBeNull()
+    expect(photoOf('asr', 'partly')).toBeNull()
+    expect(photoOf('day', null)).toBeNull()
+    expect(openDay('day', 'clear') && openDay('asr', 'after') && openDay('day', null)).toBe(true)
+    expect(openDay('day', 'cloudy') || openDay('maghrib', 'clear') || openDay('night', 'clear')).toBe(false)
+    expect(picturesOf('day', 'clear')).toEqual(['cloud-alto', 'cloud-wisp'])
+    expect(picturesOf('day', 'cloudy')).toEqual(['sky-cloudy', 'cloud-kl-day', 'cloud-rg-day'])
+    expect(picturesOf('night', 'clear')).toEqual(['cloud-kl-night', 'cloud-rg-night'])
+    expect(picturesOf('day', 'fog')).toEqual(['sky-cloudy'])
     expect(photoOf('fajr', null)).toBe('sky-fajr')
     expect(photoOf('maghrib', 'after')).toBe('sky-maghrib')
     for (const w of ['cloudy', 'rain', 'thunder', 'fog', 'dust'] as const) expect(photoOf('day', w)).toBe('sky-cloudy')

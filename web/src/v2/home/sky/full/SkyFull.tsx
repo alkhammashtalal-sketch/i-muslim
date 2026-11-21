@@ -24,7 +24,7 @@ import { HOME } from '../../strings'
 import { hadithPath, navigate } from '../../../../quran/route'
 import { bodies } from '../engine/astro'
 import { drawMilkyWay, drawMoon, drawStars, projectDate, type Hit } from '../engine/draw'
-import { DAY_MOON_LOOK, NIGHT_LOOK, bolt, drawFullClouds, drawGround, drawNightAir, drawPhoto, drawSun, drawTone, fullView, ridgeTop, streakTile, type FullTime } from '../engine/full'
+import { DAY_MOON_LOOK, NIGHT_LOOK, bolt, drawFullClouds, drawOpenDay, drawWisps, drawGround, drawNightAir, drawPhoto, drawSun, drawTone, fullView, ridgeTop, streakTile, type FullTime } from '../engine/full'
 import { fullPictures, loadFull, loadMilkyWay, type FullBundle, type FullPicture } from '../engine/load'
 import { attachGestures, type Zoom } from '../gestures'
 import { moonCard, starCard, type Card } from '../info'
@@ -42,7 +42,7 @@ import RAIN from '../../../../../../data/sky-rain.json'
 import AFTER_RAIN from '../../../../../../data/sky-after-rain.json'
 import { startGlass, type Glass } from './glass'
 import { reducedMotion, useOnline, useStill } from './states'
-import { fullTimeOf, maghribPill, moves, nextFlashIn, photoOf } from './model'
+import { fullTimeOf, maghribPill, moves, nextFlashIn, openDay, photoOf, picturesOf } from './model'
 // the cards a tap opens and the rain's line are the instruments' own (sky-top.css), then the full sky's
 import '../sky-top.css'
 import './sky-full.css'
@@ -206,11 +206,8 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
   }, [look])
   const want = useMemo(() => {
     if (look !== 'sky') return [] as FullPicture[]
-    const p = photoOf(time, wx)
-    const out: FullPicture[] = p ? [p] : []
-    if (wx !== 'fog' && wx !== 'dust') out.push(night ? 'cloud-kl-night' : 'cloud-kl-day', night ? 'cloud-rg-night' : 'cloud-rg-day')
-    return out
-  }, [look, time, wx, night])
+    return picturesOf(time, wx)
+  }, [look, time, wx])
   const [pics, setPics] = useState<{ key: string; p: Partial<Record<FullPicture, CanvasImageSource & { width: number; height: number }>> } | null>(null)
   useEffect(() => {
     if (look !== 'sky') return
@@ -261,6 +258,7 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
     let starHits: Hit[] = []
     let moon: { x: number; y: number; r: number } | null = null
     const P = pics!.p
+    const open = openDay(time, wx)
     if (night) {
       const dim = wet ? 0.7 : wx === 'cloudy' ? 0.85 : 1
       drawNightAir(g, view, W, H, dim)
@@ -273,7 +271,8 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
     } else {
       const ph = photoOf(time, wx)
       const im = ph ? P[ph] : undefined
-      if (im) drawPhoto(g, im, W, H)
+      if (open) drawOpenDay(g, W, H, east)
+      else if (im) drawPhoto(g, im, W, H)
       drawTone(g, W, H, wx, false)
       if (time === 'asr' && !wet) {
         // Asr's warm light low in the west (build.py's .light-asr)
@@ -304,7 +303,13 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
     const M = 40
     const gf = prep(far.current, W + 2 * M, H, Math.min(2, dpr))
     const gn = prep(near.current, W + 2 * M, H, Math.min(2, dpr))
-    if (kl && rg && gf && gn) {
+    const alto = P['cloud-alto'], wisp = P['cloud-wisp']
+    if (open && alto && wisp && gf && gn) {
+      gf.translate(M, 0)
+      gn.translate(M, 0)
+      drawWisps(gf, alto, wisp, W, wx === 'partly', 'behind', east)
+      drawWisps(gn, alto, wisp, W, wx === 'partly', 'front', east)
+    } else if (kl && rg && gf && gn) {
       gf.translate(M, 0)
       gn.translate(M, 0)
       drawFullClouds(gf, kl, rg, W, H, dpr, wx, night, 'behind', hz - 30)

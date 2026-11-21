@@ -177,8 +177,9 @@ export function loadFull(): Promise<FullBundle> {
   full.catch(() => (full = null))
   return full
 }
-/** The pictures the full sky may draw: the hour's photographs, the cloud layers, the drawn look's own painting. */
-export const FULL_PICTURES = ['sky-fajr', 'sky-day', 'sky-maghrib', 'sky-cloudy', 'cloud-kl-day', 'cloud-rg-day', 'cloud-kl-night', 'cloud-rg-night'] as const
+/** The pictures the full sky may draw: the hour's photographs, the cloud layers, and the open day's wisps (the Main
+ *  board's own `cloud-wisp` and `cloud-alto`, its files as they are). */
+export const FULL_PICTURES = ['sky-fajr', 'sky-day', 'sky-maghrib', 'sky-cloudy', 'cloud-kl-day', 'cloud-rg-day', 'cloud-kl-night', 'cloud-rg-night', 'cloud-wisp', 'cloud-alto'] as const
 export type FullPicture = (typeof FULL_PICTURES)[number]
 const decoded = new Map<FullPicture, Promise<Bitmap>>()
 /** These pictures decoded (each fetched once, from the sky's cache first); the others let go. */

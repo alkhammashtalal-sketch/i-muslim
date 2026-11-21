@@ -230,6 +230,65 @@ export function drawSun(g: CanvasRenderingContext2D, x: number, y: number, r: nu
 }
 
 type Bitmap = CanvasImageSource & { width: number; height: number }
+
+// ---- The open day (decision 265 (أ)): the Main board's sky (build.py's .sky, .sun and its three clouds), and the
+// Weather board's partly cloudy (weather.py's w-partly), both drawn from the boards' own numbers
+/** build.py's .sky: its stops over the sky's height, from the deep blue at the top to the paper at its foot. */
+export const OPEN_DAY_STOPS: [number, string][] = [[0, '#2c5aa0'], [0.22, '#3f6db3'], [0.42, '#5c88c6'], [0.58, '#86a9d6'], [0.7, '#b9c9dc'], [0.82, '#e0d6c6'], [0.94, '#f1e6cc']]
+export function drawOpenDay(g: CanvasRenderingContext2D, W: number, H: number, east: 1 | -1) {
+  const gr = g.createLinearGradient(0, 0, 0, H)
+  for (const [t, c] of OPEN_DAY_STOPS) gr.addColorStop(t, c)
+  g.fillStyle = gr
+  g.fillRect(0, 0, W, H)
+  // .sun: a soft warm light low on the west's side (left in the right-to-left board), screen-blended
+  const s = W / 430
+  const cx = east === 1 ? (-150 + 210) * s : W - (-150 + 210) * s, cy = (300 + 150) * s
+  g.save()
+  g.globalCompositeOperation = 'screen'
+  g.translate(cx, cy)
+  g.scale(1, 300 / 420)
+  const r = 210 * s
+  const sg = g.createRadialGradient(0, 0, 0, 0, 0, r)
+  sg.addColorStop(0, 'rgba(255,226,170,0.75)')
+  sg.addColorStop(0.45, 'rgba(255,206,140,0.32)')
+  sg.addColorStop(1, 'rgba(255,206,140,0)')
+  g.fillStyle = sg
+  g.beginPath()
+  g.arc(0, 0, r, 0, Math.PI * 2)
+  g.fill()
+  g.restore()
+}
+/** One cloud picture as the boards place it: its left, top and width in the board's own frame (`frame` px wide),
+ *  scaled to the width; mirrored for a left-to-right page (and `flip`, the board's scaleX(-1)). */
+function placeCloud(g: CanvasRenderingContext2D, im: Bitmap, W: number, frame: number, x: number, y: number, w: number, alpha: number, flip: boolean, east: 1 | -1) {
+  const s = W / frame, dw = w * s, dh = (im.height / im.width) * dw
+  let dx = x * s
+  if (east === -1) dx = W - dx - dw
+  g.save()
+  g.globalAlpha = alpha
+  if (flip !== (east === -1)) {
+    g.translate(dx + dw, y * s)
+    g.scale(-1, 1)
+    g.drawImage(im, 0, 0, dw, dh)
+  } else g.drawImage(im, dx, y * s, dw, dh)
+  g.restore()
+}
+/** The open day's clouds: behind, the high veil and the small wisp; in front, the long wisp low across the sky. */
+export function drawWisps(g: CanvasRenderingContext2D, alto: Bitmap, wisp: Bitmap, W: number, partly: boolean, which: 'behind' | 'front', east: 1 | -1) {
+  if (partly) {
+    // weather.py w-partly (its frame 410 wide)
+    if (which === 'behind') {
+      placeCloud(g, alto, W, 410, -160, -120, 600, 0.75, false, east)
+      placeCloud(g, wisp, W, 410, 60, 80, 480, 0.6, true, east)
+    } else placeCloud(g, wisp, W, 410, -220, 300, 720, 0.9, false, east)
+    return
+  }
+  // build.py's Main (430 wide)
+  if (which === 'behind') {
+    placeCloud(g, alto, W, 430, -120, -150, 620, 0.3, false, east)
+    placeCloud(g, wisp, W, 430, 120, -40, 520, 0.5, true, east)
+  } else placeCloud(g, wisp, W, 430, -260, 330, 760, 0.9, false, east)
+}
 /** The real cloud layers (cloud-kl and cloud-rg, by day or by night) over the whole width, through the engine's veil:
  *  behind, a broad deck at the top and the far depth at the sides; in front, a long band low across the sky. More and
  *  denser for cloudy and rain, thin veils for clear, none in fog or dust (their own air). */
