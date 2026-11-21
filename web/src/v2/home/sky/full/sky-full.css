@@ -859,3 +859,43 @@
 :root[data-look='drawn'] .v2-nav a:not([aria-current='page']) svg {
   display: none;
 }
+
+/* ---- the foot (decision 265 (أ) §10): build.py's line, 13 px in #5f5242 on the day's page (the instruments' light ink
+ *      is for their night alone), and the «i» and the palm 30 px high under it in one colour, navy by day and the
+ *      ivory at night; the same sizes at night */
+:root[data-look='sky']:not([data-look-night]) .v2-home .footer-line.home-footer,
+:root[data-look='drawn'] .v2-home .footer-line.home-footer {
+  color: #5f5242;
+}
+:root[data-look='sky']:not([data-look-night]) .v2-home .footer-marks,
+:root[data-look='drawn'] .v2-home .footer-marks {
+  color: #1b3466;
+}
+:root[data-look='sky'] .v2-home .footer-line.home-footer,
+:root[data-look='drawn'] .v2-home .footer-line.home-footer {
+  margin-top: 6px;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+:root[data-look='sky'] .v2-home .footer-marks.marks-welcome,
+:root[data-look='drawn'] .v2-home .footer-marks.marks-welcome {
+  display: flex;
+  gap: 14px;
+  margin-top: 12px;
+}
+:root[data-look='sky'] .v2-home .footer-marks .mark,
+:root[data-look='drawn'] .v2-home .footer-marks .mark {
+  height: 30px;
+}
+:root[data-look='sky'] .v2-home .footer-marks .mark-i,
+:root[data-look='drawn'] .v2-home .footer-marks .mark-i {
+  width: 9px;
+}
+:root[data-look='sky'] .v2-home .footer-marks .mark-palm,
+:root[data-look='drawn'] .v2-home .footer-marks .mark-palm {
+  width: 25px;
+}
+:root[data-look='sky'] .v2-home .footer-marks .sep,
+:root[data-look='drawn'] .v2-home .footer-marks .sep {
+  display: none;
+}
