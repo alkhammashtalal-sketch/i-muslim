@@ -1393,7 +1393,7 @@
    },
    "licence": {
     "name": "Copernicus Licence",
-    "url": "https://object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/licenses/licence-to-use-copernicus-products/licence-to-use-copernicus-products_b4b9451f54cffa16ecef5c912c9cebd6979925a956e3fa677976e0cf198c2c18.pdf"
+    "url": "https://open-meteo.com/en/licence"
    },
    "site": "https://atmosphere.copernicus.eu/",
    "fetchedNote": {
