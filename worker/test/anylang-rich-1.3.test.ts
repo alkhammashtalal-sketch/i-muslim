@@ -50,7 +50,8 @@ describe('config/anylang-rich.json (scripts/anylang/rich-build.mjs)', () => {
     const r = (rich.name as Record<string, { runs: Run[] }>)['1.deep.6'].runs[0]
     expect(r).toMatchObject({ t: 'فَادْعُوهُ بِهَا', k: 'ayah', src: 'quran:7:180', whole: false })
     expect(r.spans?.find((x) => x.l === 'en')).toEqual({ l: 'en', text: 'so invoke Him by them', source: 'quran:7:180', translator: 'Sahih International' })
-    expect(r.spans?.map((x) => x.l)).toEqual(['en', 'id', 'tr'])
+    // id: since add232 §3 the reviewed Indonesian here is QuranEnc indonesian_saadi's sentence (source saadi:7:180), not the ayah's meaning, so the builder leaves it out of this ayah run
+    expect(r.spans?.map((x) => x.l)).toEqual(['en', 'tr'])
   })
   it('the lessons’ prophetic words the finder misses are forced, with no source where our data has none', () => {
     const lesson = rich.lesson as Record<string, { runs: Run[] }>
