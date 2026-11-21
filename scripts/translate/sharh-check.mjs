@@ -48,7 +48,7 @@
 //   3b. in a language not written in Latin letters, the letters of a part of an ayah declared in `ayahQuotes` (the
 //      `translit`, decisions 62 and 78) are exempt from the four-word rule when they are the ayah's own: whole words of
 //      it, byte for byte as data/processed/quran.jsonl writes them;
-//   8. no exclamation mark in our words (a verbatim human quote is exempt: decisions-1.3 #47); a back-translation in
+//   8. no exclamation mark in our words (a verbatim human quote and the kept Arabic are exempt: decisions-1.3 #47); a back-translation in
 //      English for every sentence (no Arabic in it but the kept Arabic); marked machine «ترجمة آلية», a draft with no
 //      reviewer, or reviewed with one.
 import fs from 'node:fs'
@@ -946,7 +946,8 @@ export async function checkSharhRow(row, lang, ctx) {
   const want = sharhGlossaryTerms(arOut, textOut, entries)
   if (JSON.stringify([...(row.glossaryTerms ?? [])].sort()) !== JSON.stringify(want)) err(`glossaryTerms should be ${JSON.stringify(want)}`)
   // 8. the rest
-  if ([...list.map((s) => withoutHumanQuotes(s, humanTexts)), ...(row.backSentences ?? []).map((s) => withoutHumanQuotes(String(s), humanTexts))].some((s) => /[!¡！]/.test(s))) err('an exclamation mark')
+  // our words only: the kept Arabic is the source's bytes («فجعلت تخذف!!», 3080), not ours to change
+  if ([...list.map((s) => without(withoutHumanQuotes(s, humanTexts), keptAll)), ...(row.backSentences ?? []).map((s) => without(withoutHumanQuotes(String(s), humanTexts), keptAll))].some((s) => /[!¡！]/.test(s))) err('an exclamation mark')
   if (!Array.isArray(row.backSentences) || row.backSentences.length !== list.length || row.backSentences.some((s) => typeof s !== 'string' || !s.trim())) err('backSentences: one English back-translation per sentence')
   else if (row.backTranslation !== row.backSentences.map((s) => s.trim()).join(' ')) err('backTranslation is not its backSentences joined')
   else if (/[ء-ي]/.test(without(row.backTranslation, keptAll).replace(/ﷺ/g, ''))) err('the back-translation has Arabic letters other than the kept Arabic (it is English)')
