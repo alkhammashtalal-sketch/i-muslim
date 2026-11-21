@@ -3588,11 +3588,10 @@
     "translit": "ʿalayhi al-salām",
     "render": "мир ему",
     "forms": [
-     "да благословит его Аллах",
      "мир им"
     ],
     "back": "peace be upon him",
-    "attested": "russian_rwwad (QuranEnc) in our data"
+    "attested": "the usual Russian formula; neither russian_rwwad nor HadeethEnc ru carries «عليه السلام» as a formula to count (Opus review 21 Nov)"
    },
    "m.salah": {
     "ar": "الصلاة",
@@ -3659,12 +3658,15 @@
    "m.jahannam": {
     "ar": "جهنم",
     "translit": "jahannam",
-    "render": "Джаханнам",
+    "render": "Геенна",
     "forms": [
-     "Джаханнама"
+     "Геенны",
+     "Геенну",
+     "Геенне",
+     "Геенной"
     ],
     "back": "Hell (Jahannam)",
-    "attested": "russian_rwwad (QuranEnc) in our data"
+    "attested": "russian_rwwad (QuranEnc) in our data (Геенна 78 times in its cases); HadeethEnc ru 64. «Джаханнам» is in neither (Opus review 21 Nov)"
    },
    "m.nar": {
     "ar": "النار",
@@ -3695,15 +3697,15 @@
    "m.dunya": {
     "ar": "الدنيا",
     "translit": "al-dunyā",
-    "render": "ближайшая жизнь",
+    "render": "мирская жизнь",
     "forms": [
-     "ближайшей жизни",
-     "Ближайшая жизнь",
-     "мирская жизнь",
-     "мирской жизни"
+     "мирской жизни",
+     "мирскую жизнь",
+     "мирской жизнью",
+     "мирская"
     ],
     "back": "this world",
-    "attested": "russian_rwwad (QuranEnc) in our data"
+    "attested": "russian_rwwad (QuranEnc) in our data (мирская/мирской 61); HadeethEnc ru 99. «ближайшая жизнь» is in neither (Opus review 21 Nov)"
    },
    "m.quran": {
     "ar": "القرآن",
@@ -3773,10 +3775,14 @@
      "неверующим",
      "неверующими",
      "неверные",
-     "неверных"
+     "неверных",
+     "отвергшие веру",
+     "отвергших веру",
+     "отвергшим веру",
+     "отвергшими веру"
     ],
     "back": "the disbelievers",
-    "attested": "russian_rwwad (QuranEnc) in our data"
+    "attested": "HadeethEnc ru «неверующ-» 421 times; russian_rwwad says «отвергшие веру» (Opus review 21 Nov)"
    },
    "m.mushrikun": {
     "ar": "المشركون",
@@ -3793,7 +3799,7 @@
      "придающим Аллаху сотоварищей"
     ],
     "back": "the polytheists (who associate others with Allah)",
-    "attested": "russian_rwwad (QuranEnc) in our data"
+    "attested": "HadeethEnc ru «многобожник-» 134 times; russian_rwwad says «придающие Аллаху сотоварищей» (28), kept as forms (Opus review 21 Nov)"
    },
    "m.shirk": {
     "ar": "الشرك",
@@ -3804,7 +3810,7 @@
      "многобожия"
     ],
     "back": "associating others with Allah (shirk)",
-    "attested": "russian_rwwad (QuranEnc) in our data"
+    "attested": "russian_rwwad «придавать сотоварищей» (the verb, 150 times «сотоварищ-»); HadeethEnc ru «многобожие» (Opus review 21 Nov)"
    },
    "m.tawhid": {
     "ar": "التوحيد",
