@@ -33,7 +33,7 @@ export function sadiRecords() {
 /** The sentences of one ayah's block: the block text without its «[30]» / «(8 - 9)» lead and the verse number QuranEnc puts at the
  *  start of its first sentence («{14}», «{{62}», «{3 - 5}»), cut after . 。 ۔ ! ? ؟ and at line ends. Nothing else is touched. */
 export function sentencesOfBlock(text) {
-  const t = String(text).replace(/^\s*\(\d+\s*-\s*\d+\)\s*/, '').replace(/\[\d+\]/g, ' ')
+  const t = String(text).replace(/^\s*\(\d+\s*-\s*\d+\)\s*/, '').replace(/\[\d+(?:\s*[-–]\s*\d+)?\]/g, ' ')
   const out = []
   for (const para of t.split(/\n+/)) {
     for (const p of para.split(/(?<=[.。！？!?؟۔…])\s+|(?<=[。！？])/u)) {
