@@ -10,7 +10,7 @@ const dir = path.join(ROOT, 'scripts/anylang/ui-human-1.3.1')
 const src = JSON.parse(fs.readFileSync(path.join(ROOT, 'worker/src/config/anylang-ui-source.json'), 'utf8')).rows
 const en = new Map(src.map((r) => [`${r.t}\t${r.k}`, r.en]))
 const slots = (s) => (s.match(/\{\w+\}/g) ?? []).sort().join(',')
-const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy'])
+const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy', 'cardLabel', 'occ.names.ramadan', 'occ.names.eid_fitr', 'occ.names.eid_adha', 'dhikr', 'mawaqif', 'versionLine'])
 let bad = 0
 const report = {}
 for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {

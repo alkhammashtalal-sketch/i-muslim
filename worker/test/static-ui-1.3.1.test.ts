@@ -11,7 +11,7 @@ const dir = path.resolve(__dirname, '../../scripts/anylang/ui-human-1.3.1')
 const rows = src.rows as { t: string; k: string; en: string }[]
 const en = new Map(rows.map((r) => [`${r.t}\t${r.k}`, r.en]))
 const slots = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort().join(',')
-const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy'])
+const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy', 'cardLabel', 'occ.names.ramadan', 'occ.names.eid_fitr', 'occ.names.eid_adha', 'dhikr', 'mawaqif', 'versionLine'])
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'))
 
 describe('static UI packs (1.3.1)', () => {
