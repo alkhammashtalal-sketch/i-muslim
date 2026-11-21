@@ -241,6 +241,49 @@
    "reviewer": null
   },
   {
+   "id": "quran:2:13",
+   "ar": "وإذا قيل للمنافقين: آمِنُوا -مثل إيمان الصحابة، وهو الإيمان بالقلب واللسان والجوارح-، جادَلوا وقالوا: أَنُصَدِّق مثل تصديق ضعاف العقل والرأي، فنكون نحن وهم في السَّفَهِ سواء؟ فردَّ الله عليهم بأن السَّفَهَ مقصور عليهم، وهم لا يعلمون أن ما هم فيه هو الضلال والخسران.",
+   "sentences": [
+    "Marka loo yidhaahdo munaafiqiinta: rumeeya – sida iimaanka saaxiibada, kaas oo ah iimaanka qalbiga, carrabka iyo xubnaha –, way muranaan oo yidhaahdaan: ma rumayno sida rumaynta dadka caqliga iyo ra'yiga daciifka ah, annaga iyo iyaguna nagu sinnaanta nacasnimada?",
+    "Markaasuu Alle ugu jawaabay inay nacasnimadu iyaga u gaar tahay, iyaguna ma ogaan in waxa ay ku sugan yihiin ay yihiin lumis iyo khasaare."
+   ],
+   "text": "Marka loo yidhaahdo munaafiqiinta: rumeeya – sida iimaanka saaxiibada, kaas oo ah iimaanka qalbiga, carrabka iyo xubnaha –, way muranaan oo yidhaahdaan: ma rumayno sida rumaynta dadka caqliga iyo ra'yiga daciifka ah, annaga iyo iyaguna nagu sinnaanta nacasnimada? Markaasuu Alle ugu jawaabay inay nacasnimadu iyaga u gaar tahay, iyaguna ma ogaan in waxa ay ku sugan yihiin ay yihiin lumis iyo khasaare.",
+   "backSentences": [
+    "When it is said to the hypocrites: believe – like the faith of the Companions, which is faith of the heart, the tongue and the limbs –, they dispute and say: shall we believe like the belief of people weak in mind and opinion, so that we and they are equal in foolishness?",
+    "Then Allah replied that foolishness is particular to them, and they do not know that what they are in is misguidance and loss."
+   ],
+   "backTranslation": "When it is said to the hypocrites: believe – like the faith of the Companions, which is faith of the heart, the tongue and the limbs –, they dispute and say: shall we believe like the belief of people weak in mind and opinion, so that we and they are equal in foolishness? Then Allah replied that foolishness is particular to them, and they do not know that what they are in is misguidance and loss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:14",
+   "ar": "هؤلاء المنافقون إذا قابلوا المؤمنين قالوا: صدَّقنا بالإسلام مثلكم، وإذا انصرفوا وذهبوا إلى زعمائهم الكفرة المتمردين على الله أكَّدوا لهم أنهم على ملة الكفر لم يتركوها، وإنما كانوا يَسْتَخِفُّون بالمؤمنين، ويسخرون منهم.",
+   "sentences": [
+    "Munaafiqiintaas, marka ay la kulmaan mu’miniinta, waxay yidhaahdaan: waxaan rumayney Islaamka sidiinna, markay ka laabtaan oo ay u tagaan hoggaamiyayaashooda gaalada Alle ka caasiyiinta, waxay u xaqiijiyaan inay ku sugan yihiin diinta gaalnimada ayna ka tegin, balse waxay ahaayeen kuwa ku jees-jeesaya mu’miniinta oo ku majaajiloodaya."
+   ],
+   "text": "Munaafiqiintaas, marka ay la kulmaan mu’miniinta, waxay yidhaahdaan: waxaan rumayney Islaamka sidiinna, markay ka laabtaan oo ay u tagaan hoggaamiyayaashooda gaalada Alle ka caasiyiinta, waxay u xaqiijiyaan inay ku sugan yihiin diinta gaalnimada ayna ka tegin, balse waxay ahaayeen kuwa ku jees-jeesaya mu’miniinta oo ku majaajiloodaya.",
+   "backSentences": [
+    "Those hypocrites, when they meet the believers, say: we believed in Islam like you, and when they turn back and go to their leaders, the disbelievers disobedient to Allah, they assure them that they remain in the religion of disbelief and have not left it, but that they were only mocking the believers and ridiculing them."
+   ],
+   "backTranslation": "Those hypocrites, when they meet the believers, say: we believed in Islam like you, and when they turn back and go to their leaders, the disbelievers disobedient to Allah, they assure them that they remain in the religion of disbelief and have not left it, but that they were only mocking the believers and ridiculing them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:15",
    "ar": "الله يستهزئ بهم ويُمهلهم؛ ليزدادوا ضلالا وحَيْرة وترددًا، ويجازيهم على استهزائهم بالمؤمنين.",
    "sentences": [
@@ -284,6 +327,28 @@
    "reviewer": null
   },
   {
+   "id": "quran:2:17",
+   "ar": "حال المنافقين الذين آمنوا -ظاهرًا لا باطنًا- برسالة محمد صلى الله عليه وسلم، ثم كفروا، فصاروا يتخبطون في ظلماتِ ضلالهم وهم لا يشعرون، ولا أمل لهم في الخروج منها، تُشْبه حالَ جماعة في ليلة مظلمة، وأوقد أحدهم نارًا عظيمة للدفء والإضاءة، فلما سطعت النار وأنارت ما حوله، انطفأت وأعتمت، فصار أصحابها في ظلمات لا يرون شيئًا، ولا يهتدون إلى طريق ولا مخرج.",
+   "sentences": [
+    "Xaalada munaafiqiinta rumeeyay – muuqaal ahaan ee aan ahayn gudaha – fariinta Muxammad ﷺ, kadibna gaaloobay, markaas ku dhex wareegeen mugdiga lumistooda iyagoo aan dareemin, rajona u aan lahayn inay ka baxaan, waxay u eg tahay xaalada koox habeen mugdi ah, mid iyaga ka mid ahna dab weyn shiday kuleyl iyo iftiin, markii dabku iftiimay oo uu iftiimiyay waxa hareerihiisa ah, wuu dhacay oo madoobaaday, markaas lahaayeyaashiisii waxay galeen mugdiyo ay waxba ku arki waayeen, mana hanuunin wado ama jid ay ka baxaan."
+   ],
+   "text": "Xaalada munaafiqiinta rumeeyay – muuqaal ahaan ee aan ahayn gudaha – fariinta Muxammad ﷺ, kadibna gaaloobay, markaas ku dhex wareegeen mugdiga lumistooda iyagoo aan dareemin, rajona u aan lahayn inay ka baxaan, waxay u eg tahay xaalada koox habeen mugdi ah, mid iyaga ka mid ahna dab weyn shiday kuleyl iyo iftiin, markii dabku iftiimay oo uu iftiimiyay waxa hareerihiisa ah, wuu dhacay oo madoobaaday, markaas lahaayeyaashiisii waxay galeen mugdiyo ay waxba ku arki waayeen, mana hanuunin wado ama jid ay ka baxaan.",
+   "backSentences": [
+    "The state of the hypocrites who believed – outwardly not inwardly – in the message of Muhammad ﷺ, then disbelieved, so they stumble in the darkness of their misguidance without perceiving, with no hope of leaving it, is like the state of a group on a dark night, one of whom kindled a great fire for warmth and light, and when the fire blazed and lit what was around it, it went out and darkened, so its owners were in darknesses in which they saw nothing, and were not guided to a road or a way out."
+   ],
+   "backTranslation": "The state of the hypocrites who believed – outwardly not inwardly – in the message of Muhammad ﷺ, then disbelieved, so they stumble in the darkness of their misguidance without perceiving, with no hope of leaving it, is like the state of a group on a dark night, one of whom kindled a great fire for warmth and light, and when the fire blazed and lit what was around it, it went out and darkened, so its owners were in darknesses in which they saw nothing, and were not guided to a road or a way out.",
+   "glossaryTerms": [
+    "m.saw"
+   ],
+   "termExceptions": {
+    "m.nar": "an ordinary fire kindled by a man in the similitude, not the Fire of Hell"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:18",
    "ar": "هم صُمٌّ عن سماع الحق سماع تدبر، بُكْم عن النطق به، عُمْي عن إبصار نور الهداية؛ لذلك لا يستطيعون الرجوع إلى الإيمان الذي تركوه، واستعاضوا عنه بالضلال.",
    "sentences": [
@@ -298,6 +363,64 @@
    "backTranslation": "They are deaf to hearing the truth with reflective hearing, mute in speaking it, blind to seeing the light of guidance; therefore they cannot return to the faith they abandoned and replaced with misguidance.",
    "glossaryTerms": [
     "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:19",
+   "ar": "أو تُشْبه حالُ فريق آخر من المنافقين يظهر لهم الحق تارة، ويشكون فيه تارة أخرى، حالَ جماعة يمشون في العراء، فينصب عليهم مطر شديد، تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في آذانهم؛ خوفًا من الهلاك. والله تعالى محيط بالكافرين لا يفوتونه ولا يعجزونه.",
+   "sentences": [
+    "Ama waxay u eg tahay xaalada koox kale oo munaafiqiin ah oo xaqu mararka qaar u muuqdo, mararka kalena ay ka shakiyaan, xaalada koox ku socota cidlada, markaas roob xoog leh ku soo da'o, oo la socda mugdiyo midba midka kale ka sarreeyo, iyo dhawaaqa onkodka, ifka hillaaca, iyo onkodyada gubaya, kuwaas oo ka dhigaya, cabsida weyn awgeed, inay far-gashadaan dhegahooda;",
+    "iyagoo ka baqaya halaag.",
+    "Alle Tacaalaa wuxuu ku wareegsan yahay gaalo, ma ka baxsan karaan, mana ka itaal roon karaan."
+   ],
+   "text": "Ama waxay u eg tahay xaalada koox kale oo munaafiqiin ah oo xaqu mararka qaar u muuqdo, mararka kalena ay ka shakiyaan, xaalada koox ku socota cidlada, markaas roob xoog leh ku soo da'o, oo la socda mugdiyo midba midka kale ka sarreeyo, iyo dhawaaqa onkodka, ifka hillaaca, iyo onkodyada gubaya, kuwaas oo ka dhigaya, cabsida weyn awgeed, inay far-gashadaan dhegahooda; iyagoo ka baqaya halaag. Alle Tacaalaa wuxuu ku wareegsan yahay gaalo, ma ka baxsan karaan, mana ka itaal roon karaan.",
+   "backSentences": [
+    "Or it is like the state of another group of the hypocrites to whom the truth sometimes appears and at other times they doubt it, the state of a group walking in the open, so heavy rain pours on them, accompanied by darknesses one above another, with the crash of thunder, the flash of lightning and burning thunderbolts, which make them, from the severity of the terror, put their fingers in their ears;",
+    "fearing destruction.",
+    "And Allah the Exalted encompasses the disbelievers; they cannot escape Him nor overpower Him."
+   ],
+   "backTranslation": "Or it is like the state of another group of the hypocrites to whom the truth sometimes appears and at other times they doubt it, the state of a group walking in the open, so heavy rain pours on them, accompanied by darknesses one above another, with the crash of thunder, the flash of lightning and burning thunderbolts, which make them, from the severity of the terror, put their fingers in their ears; fearing destruction. And Allah the Exalted encompasses the disbelievers; they cannot escape Him nor overpower Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:20",
+   "ar": "يقارب البرق -من شدة لمعانه- أن يسلب أبصارهم، ومع ذلك فكلَّما أضاء لهم مشَوْا في ضوئه، وإذا ذهب أظلم الطريق عليهم فيقفون في أماكنهم. ولولا إمهال الله لهم لسلب سمعهم وأبصارهم، وهو قادر على ذلك في كل وقتٍ، إنه على كل شيء قدير.",
+   "sentences": [
+    "Hillaaca – xooggiisa iftiinka awgeed – wuu ku soo dhow yahay inuu indhahooda boobo, haddana “mar kastoo u ifiyo (jidka) way ku socdaan, markase mugdi ku yimaado dushooda way joogsadaan” [al-Baqarah 2:20, tarjumaadda macnaha ee Yacob], taasoo ah in marka uu iftiimiyo ay iftiinkiisa ku socdaan, markuu tago waddaduna mugdoobo ay joogsadaan meelahooda.",
+    "Haddii aanay jirin Alle u daaynta iyaga, wuu ka qaadi lahaa maqalkooda iyo aragtidooda, wuuna awoodaa taas wakhti kasta, isagu wax kasta wuu karaa."
+   ],
+   "text": "Hillaaca – xooggiisa iftiinka awgeed – wuu ku soo dhow yahay inuu indhahooda boobo, haddana “mar kastoo u ifiyo (jidka) way ku socdaan, markase mugdi ku yimaado dushooda way joogsadaan” [al-Baqarah 2:20, tarjumaadda macnaha ee Yacob], taasoo ah in marka uu iftiimiyo ay iftiinkiisa ku socdaan, markuu tago waddaduna mugdoobo ay joogsadaan meelahooda. Haddii aanay jirin Alle u daaynta iyaga, wuu ka qaadi lahaa maqalkooda iyo aragtidooda, wuuna awoodaa taas wakhti kasta, isagu wax kasta wuu karaa.",
+   "backSentences": [
+    "The lightning – from the intensity of its brightness – nearly snatches away their sight, yet \"whenever it lights up for them (the way) they walk, but when darkness comes over them they stand still\" [2:20, translation of the meanings by Yacob], meaning that when it lights they walk in its light, and when it goes and the road darkens they stand in their places.",
+    "Were it not for Allah's giving them respite, He would take away their hearing and their sight, and He is able to do that at any time; He is able to do all things."
+   ],
+   "backTranslation": "The lightning – from the intensity of its brightness – nearly snatches away their sight, yet \"whenever it lights up for them (the way) they walk, but when darkness comes over them they stand still\" [2:20, translation of the meanings by Yacob], meaning that when it lights they walk in its light, and when it goes and the road darkens they stand in their places. Were it not for Allah's giving them respite, He would take away their hearing and their sight, and He is able to do that at any time; He is able to do all things.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:20",
+     "sura": 2,
+     "aya": 20,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mar kastoo u ifiyo (jidka) way ku socdaan, markase mugdi ku yimaado dushooda way joogsadaan",
+     "ar": "كُلَّمَا أَضَاءَ لَهُم مَّشَوْا فِيهِ وَإِذَا أَظْلَمَ عَلَيْهِمْ قَامُوا",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -322,6 +445,42 @@
    "glossaryTerms": [
     "m.allah",
     "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:22",
+   "ar": "ربكم الذي جعل لكم الأرض بساطًا؛ لتسهل حياتكم عليها، والسماء محكمة البناء، وأنزل المطر من السحاب فأخرج لكم به من ألوان الثمرات وأنواع النبات رزقًا لكم، فلا تجعلوا لله نظراء في العبادة، وأنتم تعلمون تفرُّده بالخلق والرزق، واستحقاقِه العبودية.",
+   "sentences": [
+    "Rabbigiinna kan dhulka idiinka dhigay barkin;",
+    "si ay noloshiinnu ugu fududaato, samadana dhisme adag, wuxuuna ka soo dejiyay roob daruur, markaasuu “kuna soo bixiyey midhaha risiqa idiin ah. Ee ha u yeelina Alle” [al-Baqarah 2:22, tarjumaadda macnaha ee Yacob] laba-isku-mid cibaad ahaan, idinkoo og keligii abuurka iyo rizqiga iyo mudnaanta addoonnimada."
+   ],
+   "text": "Rabbigiinna kan dhulka idiinka dhigay barkin; si ay noloshiinnu ugu fududaato, samadana dhisme adag, wuxuuna ka soo dejiyay roob daruur, markaasuu “kuna soo bixiyey midhaha risiqa idiin ah. Ee ha u yeelina Alle” [al-Baqarah 2:22, tarjumaadda macnaha ee Yacob] laba-isku-mid cibaad ahaan, idinkoo og keligii abuurka iyo rizqiga iyo mudnaanta addoonnimada.",
+   "backSentences": [
+    "Your Lord who made the earth a carpet for you;",
+    "so that your life on it be easy, and the sky a firmly built structure, and He sent down rain from the clouds, and \"brought out with it fruits as provision for you. So do not set up for Allah\" [2:22, translation of the meanings by Yacob] equals in worship, while you know His uniqueness in creation and provision and His deserving servitude."
+   ],
+   "backTranslation": "Your Lord who made the earth a carpet for you; so that your life on it be easy, and the sky a firmly built structure, and He sent down rain from the clouds, and \"brought out with it fruits as provision for you. So do not set up for Allah\" [2:22, translation of the meanings by Yacob] equals in worship, while you know His uniqueness in creation and provision and His deserving servitude.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:22",
+     "sura": 2,
+     "aya": 22,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuna soo bixiyey midhaha risiqa idiin ah. Ee ha u yeelina Alle",
+     "ar": "بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَّكُمْ ۖ فَلَا تَجْعَلُوا لِلَّهِ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -370,6 +529,406 @@
     "m.nabi",
     "m.nar",
     "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:25",
+   "ar": "وأخبر -أيها الرسول- أهل الإيمان والعمل الصالح خبرًا يملؤهم سرورًا، بأن لهم في الآخرة حدائق عجيبة، تجري الأنهار تحت قصورها العالية وأشجارها الظليلة. كلَّما رزقهم الله فيها نوعًا من الفاكهة اللذيذة قالوا: قد رَزَقَنا الله هذا النوع من قبل، فإذا ذاقوه وجدوه شيئًا جديدًا في طعمه ولذته، وإن تشابه مع سابقه في اللون والمنظر والاسم. ولهم في الجنَّات زوجات مطهَّرات من كل ألوان الدنس الحسيِّ كالبول والحيض، والمعنوي كالكذب وسوء الخُلُق. وهم في الجنة ونعيمها دائمون، لا يموتون فيها ولا يخرجون منها.",
+   "sentences": [
+    "U sheeg – Rasuulka – ehelka iimaanka iyo camalka wanaagsan war ku buuxiya farxad, in ay Aakhiro u haystaan beero yaab leh, oo wabiyadu hoos mari doonaan qasriyadooda sare iyo geedahooda hooskiisa.",
+    "Mar kasta oo Alle ku siiyo xaggeeda nooc miro macaan ah waxay yidhaahdaan: Alle ayaa hore noogu rizqiyey nooca; markay dhadhamiyaan way ka heli doonaan wax cusub dhadhankiisa iyo macaankiisa, in kastoo uu la mid yahay kii hore midabka, muuqaalka iyo magaca.",
+    "Jannooyinkana waxay ku leeyihiin xaasas nadiifsan oo ka nadiif ah dhammaan wasakhda dareenka sida kaadida iyo caadada, iyo tan macnaha sida been iyo akhlaaq xumo.",
+    "Iyagu Jannada iyo nicmadeeda waa joogteeyaan, ma dhimanayaan oo kama baxayaan."
+   ],
+   "text": "U sheeg – Rasuulka – ehelka iimaanka iyo camalka wanaagsan war ku buuxiya farxad, in ay Aakhiro u haystaan beero yaab leh, oo wabiyadu hoos mari doonaan qasriyadooda sare iyo geedahooda hooskiisa. Mar kasta oo Alle ku siiyo xaggeeda nooc miro macaan ah waxay yidhaahdaan: Alle ayaa hore noogu rizqiyey nooca; markay dhadhamiyaan way ka heli doonaan wax cusub dhadhankiisa iyo macaankiisa, in kastoo uu la mid yahay kii hore midabka, muuqaalka iyo magaca. Jannooyinkana waxay ku leeyihiin xaasas nadiifsan oo ka nadiif ah dhammaan wasakhda dareenka sida kaadida iyo caadada, iyo tan macnaha sida been iyo akhlaaq xumo. Iyagu Jannada iyo nicmadeeda waa joogteeyaan, ma dhimanayaan oo kama baxayaan.",
+   "backSentences": [
+    "Give good news – O Messenger – to the people of faith and righteous deeds, news that fills them with joy, that they have in the Hereafter wondrous gardens, beneath whose lofty palaces and shady trees rivers flow.",
+    "Whenever Allah provides them in it a kind of delicious fruit they say: Allah provided us with this kind before; when they taste it they find it new in its taste and delight, though it resembles the earlier one in colour, appearance and name.",
+    "And in the Gardens they have spouses purified of all kinds of sensory filth such as urine and menstruation, and moral filth such as lying and bad character.",
+    "They are permanent in Paradise and its bliss; they do not die in it and do not leave it."
+   ],
+   "backTranslation": "Give good news – O Messenger – to the people of faith and righteous deeds, news that fills them with joy, that they have in the Hereafter wondrous gardens, beneath whose lofty palaces and shady trees rivers flow. Whenever Allah provides them in it a kind of delicious fruit they say: Allah provided us with this kind before; when they taste it they find it new in its taste and delight, though it resembles the earlier one in colour, appearance and name. And in the Gardens they have spouses purified of all kinds of sensory filth such as urine and menstruation, and moral filth such as lying and bad character. They are permanent in Paradise and its bliss; they do not die in it and do not leave it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:28",
+   "ar": "كيف تنكرون -أيُّها المشركون- وحدانية الله تعالى، وتشركون به غيره في العبادة مع البرهان القاطع عليها في أنفسكم؟ فلقد كنتم أمواتًا فأوجدكم ونفخ فيكم الحياة، ثم يميتكم بعد انقضاء آجالكم التي حددها لكم، ثم يعيدكم أحياء يوم البعث، ثم إليه ترجعون للحساب والجزاء.",
+   "sentences": [
+    "Sidee u beeninaysaan – kuwa mushrikiinta ah – keliyaynta Alle Tacaalaa, idinkoo ula shariikeynaya kuwa kale cibaad, intaan caddayn go'an ay jirto naftiinna dhexdeeda?",
+    "Waxaad ahaydeen kuwa dhintay, markaasuu idin keenay oo naf idinku afuufay, markaas wuu idin dili doonaa kadib dhamaadka ajalkiinna uu idiin qeexay, markaas wuu idin soo nooleyn doonaa Maalinta soo bixinta, markaas xaggiisa ayaad ku noqonaysaan xisaab iyo abaalgud."
+   ],
+   "text": "Sidee u beeninaysaan – kuwa mushrikiinta ah – keliyaynta Alle Tacaalaa, idinkoo ula shariikeynaya kuwa kale cibaad, intaan caddayn go'an ay jirto naftiinna dhexdeeda? Waxaad ahaydeen kuwa dhintay, markaasuu idin keenay oo naf idinku afuufay, markaas wuu idin dili doonaa kadib dhamaadka ajalkiinna uu idiin qeexay, markaas wuu idin soo nooleyn doonaa Maalinta soo bixinta, markaas xaggiisa ayaad ku noqonaysaan xisaab iyo abaalgud.",
+   "backSentences": [
+    "How do you deny – O polytheists – the oneness of Allah the Exalted, associating others with Him in worship, though there is decisive proof of it within yourselves?",
+    "You were dead and He brought you into being and breathed life into you, then He will cause you to die after the end of your terms that He set for you, then He will bring you back alive on the Day of Raising, then to Him you return for reckoning and recompense."
+   ],
+   "backTranslation": "How do you deny – O polytheists – the oneness of Allah the Exalted, associating others with Him in worship, though there is decisive proof of it within yourselves? You were dead and He brought you into being and breathed life into you, then He will cause you to die after the end of your terms that He set for you, then He will bring you back alive on the Day of Raising, then to Him you return for reckoning and recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.hisab",
+    "m.ibadah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:29",
+   "ar": "اللهُ وحده الذي خَلَق لأجلكم كل ما في الأرض من النِّعم التي تنتفعون بها، ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه -سبحانه- محيط بجميع ما خلق.",
+   "sentences": [
+    "“(Alle) waa Kan idiin abuuray waxa dhulka korkiisa ah oo dhan, markaas u qasday samada, oo aheysiiyey toddobo samood, wax walbana wuu Og yahay.” [al-Baqarah 2:29, tarjumaadda macnaha ee Yacob], ya'ni Alle ayaa idiin abuuray waxa dhulka ku jira, kadibna wuxuu u jeeday abuurista samooyinka.",
+    "Ogaanshihiisa – Subxaanahu – wuxuu ku wareegsan yahay wax kasta oo uu abuuray."
+   ],
+   "text": "“(Alle) waa Kan idiin abuuray waxa dhulka korkiisa ah oo dhan, markaas u qasday samada, oo aheysiiyey toddobo samood, wax walbana wuu Og yahay.” [al-Baqarah 2:29, tarjumaadda macnaha ee Yacob], ya'ni Alle ayaa idiin abuuray waxa dhulka ku jira, kadibna wuxuu u jeeday abuurista samooyinka. Ogaanshihiisa – Subxaanahu – wuxuu ku wareegsan yahay wax kasta oo uu abuuray.",
+   "backSentences": [
+    "\"It is He who created for you all of that which is on the earth. Then He directed Himself to the heaven, [His being above all creation], and made them seven heavens, and He is Knowing of all things.\" [2:29, in the Sahih International translation], meaning Allah created for you what is in the earth, then He turned to the creation of the heavens.",
+    "His knowledge – the Glorified – encompasses everything He created."
+   ],
+   "backTranslation": "\"It is He who created for you all of that which is on the earth. Then He directed Himself to the heaven, [His being above all creation], and made them seven heavens, and He is Knowing of all things.\" [2:29, in the Sahih International translation], meaning Allah created for you what is in the earth, then He turned to the creation of the heavens. His knowledge – the Glorified – encompasses everything He created.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:29",
+     "sura": 2,
+     "aya": 29,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "(Alle) waa Kan idiin abuuray waxa dhulka korkiisa ah oo dhan, markaas u qasday samada, oo aheysiiyey toddobo samood, wax walbana wuu Og yahay.",
+     "ar": "هُوَ الَّذِي خَلَقَ لَكُم مَّا فِي الْأَرْضِ جَمِيعًا ثُمَّ اسْتَوَىٰ إِلَى السَّمَاءِ فَسَوَّاهُنَّ سَبْعَ سَمَاوَاتٍ ۚ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:30",
+   "ar": "واذكر -أيها الرسول- للناس حين قال ربك للملائكة: إني جاعل في الأرض قومًا يخلف بعضهم بعضًا لعمارتها. قالت: يا ربَّنا علِّمْنا وأَرْشِدْنا ما الحكمة في خلق هؤلاء، مع أنَّ من شأنهم الإفساد في الأرض واراقة الدماء ظلما وعدوانًا ونحن طوع أمرك، ننزِّهك التنزيه اللائق بحمدك وجلالك، ونمجِّدك بكل صفات الكمال والجلال؟ قال الله لهم: إني أعلم ما لا تعلمون من الحكمة البالغة في خلقهم.",
+   "sentences": [
+    "Xusuuso – Rasuulka – dadka “markuu Rabbigaa ku yidhi malaa’igta: Waxaan yeeli dhulka facyo is xigsada oo maamula” [al-Baqarah 2:30, tarjumaadda macnaha ee Yacob], si loo cimaaro.",
+    "Waxay yidhaahdeen: Rabbigayaow, na baro oo na tilmaan waa maxay xigmadda abuurista kuwan, in kastoo ay ka mid yihiin fasaadka dhulka iyo daadinta dhiigga si dulmi iyo gardarro ah, annagu waxaan nahay kuwa addeeca amarkaaga, ku nasahnaa nasasho ku habboon ammaantaada iyo weyninnimadaada, wana ku sharfaynaa sifooyin dhammaystiran oo kamaal iyo sharaf ah?",
+    "Alle wuxuu ku yidhi: anigu waxaan ogahay waxaydaan ogayn oo ka mid ah xigmadda weyn ee abuurkooda."
+   ],
+   "text": "Xusuuso – Rasuulka – dadka “markuu Rabbigaa ku yidhi malaa’igta: Waxaan yeeli dhulka facyo is xigsada oo maamula” [al-Baqarah 2:30, tarjumaadda macnaha ee Yacob], si loo cimaaro. Waxay yidhaahdeen: Rabbigayaow, na baro oo na tilmaan waa maxay xigmadda abuurista kuwan, in kastoo ay ka mid yihiin fasaadka dhulka iyo daadinta dhiigga si dulmi iyo gardarro ah, annagu waxaan nahay kuwa addeeca amarkaaga, ku nasahnaa nasasho ku habboon ammaantaada iyo weyninnimadaada, wana ku sharfaynaa sifooyin dhammaystiran oo kamaal iyo sharaf ah? Alle wuxuu ku yidhi: anigu waxaan ogahay waxaydaan ogayn oo ka mid ah xigmadda weyn ee abuurkooda.",
+   "backSentences": [
+    "Remember – O Messenger – to the people \"when your Lord said to the angels: I will make on the earth successive generations who manage\" [2:30, translation of the meanings by Yacob], to build it.",
+    "They said: our Lord, teach us and guide us what is the wisdom in creating these, though it is in their nature to corrupt the earth and shed blood unjustly and aggressively, while we are obedient to Your command, we glorify You with glorification befitting Your praise and majesty, and we extol You with all attributes of perfection and majesty?",
+    "Allah said to them: I know what you do not know of the profound wisdom in their creation."
+   ],
+   "backTranslation": "Remember – O Messenger – to the people \"when your Lord said to the angels: I will make on the earth successive generations who manage\" [2:30, translation of the meanings by Yacob], to build it. They said: our Lord, teach us and guide us what is the wisdom in creating these, though it is in their nature to corrupt the earth and shed blood unjustly and aggressively, while we are obedient to Your command, we glorify You with glorification befitting Your praise and majesty, and we extol You with all attributes of perfection and majesty? Allah said to them: I know what you do not know of the profound wisdom in their creation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:30",
+     "sura": 2,
+     "aya": 30,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "markuu Rabbigaa ku yidhi malaa’igta: Waxaan yeeli dhulka facyo is xigsada oo maamula",
+     "ar": "قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:32",
+   "ar": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، الحكيم في تدبيرك.",
+   "sentences": [
+    "Malaa’igtu waxay yidhaahdeen: waan ku nasahnaa Rabbigayaow, “Ma lihin cilmi aan aheyn waxaad na bartay” [al-Baqarah 2:32, tarjumaadda macnaha ee Yacob].",
+    "Adiga keliga ah Aqoonyahanka arrimaha khalqigaaga, “Hubaal waa Adiga wax kasta Ogaha, Xakiimka ah” [al-Baqarah 2:32, tarjumaadda macnaha ee Yacob]."
+   ],
+   "text": "Malaa’igtu waxay yidhaahdeen: waan ku nasahnaa Rabbigayaow, “Ma lihin cilmi aan aheyn waxaad na bartay” [al-Baqarah 2:32, tarjumaadda macnaha ee Yacob]. Adiga keliga ah Aqoonyahanka arrimaha khalqigaaga, “Hubaal waa Adiga wax kasta Ogaha, Xakiimka ah” [al-Baqarah 2:32, tarjumaadda macnaha ee Yacob].",
+   "backSentences": [
+    "The angels said: we glorify You, our Lord, \"we have no knowledge except what You taught us\" [2:32, translation of the meanings by Yacob].",
+    "You alone are the Knower of the affairs of Your creation, \"Indeed You are the Knower, the Wise\" [2:32, translation of the meanings by Yacob]."
+   ],
+   "backTranslation": "The angels said: we glorify You, our Lord, \"we have no knowledge except what You taught us\" [2:32, translation of the meanings by Yacob]. You alone are the Knower of the affairs of Your creation, \"Indeed You are the Knower, the Wise\" [2:32, translation of the meanings by Yacob].",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:32",
+     "sura": 2,
+     "aya": 32,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ma lihin cilmi aan aheyn waxaad na bartay",
+     "ar": "لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:32",
+     "sura": 2,
+     "aya": 32,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hubaal waa Adiga wax kasta Ogaha, Xakiimka ah",
+     "ar": "إِنَّكَ أَنتَ الْعَلِيمُ الْحَكِيمُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:33",
+   "ar": "قال الله: يا آدم أخبرهم بأسماء هذه الأشياء التي عجَزوا عن معرفتها. فلما أخبرهم آدم بها، قال الله للملائكة: لقد أخبرتكم أني أعلم ما خفي عنكم في السموات والأرض، وأعلم ما تظهرونه وما تخفونه.",
+   "sentences": [
+    "Alle wuxuu yidhi: Aadam, u sheeg magacyada waxyaalahan oo ay ka wada caajiseen aqoonta.",
+    "Markuu Aadam u sheegay, Alle wuxuu ku yidhi malaa’igta: waan idiin sheegay inaan ogahay waxa idinka qarsoonaa ee samooyinka iyo dhulka ku jira, oo aan ogahay waxaad muujisaan iyo waxaad qarisaan."
+   ],
+   "text": "Alle wuxuu yidhi: Aadam, u sheeg magacyada waxyaalahan oo ay ka wada caajiseen aqoonta. Markuu Aadam u sheegay, Alle wuxuu ku yidhi malaa’igta: waan idiin sheegay inaan ogahay waxa idinka qarsoonaa ee samooyinka iyo dhulka ku jira, oo aan ogahay waxaad muujisaan iyo waxaad qarisaan.",
+   "backSentences": [
+    "Allah said: Adam, tell them the names of these things which they were unable to know.",
+    "When Adam told them of them, Allah said to the angels: I told you that I know what is hidden from you in the heavens and the earth, and I know what you show and what you hide."
+   ],
+   "backTranslation": "Allah said: Adam, tell them the names of these things which they were unable to know. When Adam told them of them, Allah said to the angels: I told you that I know what is hidden from you in the heavens and the earth, and I know what you show and what you hide.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:34",
+   "ar": "واذكر -أيها الرسول- للناس تكريم الله لآدم حين قال سبحانه للملائكة: اسجدوا لآدم إكرامًا له وإظهارًا لفضله، فأطاعوا جميعًا إلا إبليس امتنع عن السجود تكبرًا وحسدًا، فصار من الجاحدين بالله، العاصين لأمره.",
+   "sentences": [
+    "Xusuuso – Rasuulka – dadka sharafta Alle u sameeyay Aadam markuu Isagoo Subxaanahu wa Tacaalaa ahi ku yidhi malaa’igta: u sujuuda Aadam sharaf iyo muujin mudnaantiisa, markaasay wada addeeceen marka laga reebo Iblii kaasoo diiday sujuudka kibir iyo xasad awgeed, markaasuu noqday mid Alle ka gaaloobay oo amarkiisa caasiyay."
+   ],
+   "text": "Xusuuso – Rasuulka – dadka sharafta Alle u sameeyay Aadam markuu Isagoo Subxaanahu wa Tacaalaa ahi ku yidhi malaa’igta: u sujuuda Aadam sharaf iyo muujin mudnaantiisa, markaasay wada addeeceen marka laga reebo Iblii kaasoo diiday sujuudka kibir iyo xasad awgeed, markaasuu noqday mid Alle ka gaaloobay oo amarkiisa caasiyay.",
+   "backSentences": [
+    "Remember – O Messenger – to the people Allah's honouring of Adam when He, the Glorified, the Exalted, said to the angels: prostrate to Adam in honour of him and to show his merit, so they all obeyed except Iblis who refused to prostrate out of arrogance and envy, so he became one who denied Allah and disobeyed His command."
+   ],
+   "backTranslation": "Remember – O Messenger – to the people Allah's honouring of Adam when He, the Glorified, the Exalted, said to the angels: prostrate to Adam in honour of him and to show his merit, so they all obeyed except Iblis who refused to prostrate out of arrogance and envy, so he became one who denied Allah and disobeyed His command.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:36",
+   "ar": "فأوقعهما الشيطان في الخطيئة: بأنْ وسوس لهما حتى أكلا من الشجرة، فتسبب في إخراجهما من الجنة ونعيمها. وقال الله لهم: اهبطوا إلى الأرض، يعادي بعضكم بعضًا -أي آدم وحواء والشيطان- ولكم في الأرض استقرار وإقامة، وانتفاع بما فيها إلى وقت انتهاء آجالكم.",
+   "sentences": [
+    "Markaasuu Shaydaanku ku riday dembi: isagoo ku waswaasiyay ilaa ay ka cuneen geedka, markaasuu sababay in laga saaro Jannada iyo nicmadeeda.",
+    "Alle wuxuu ku yidhi: ku dega dhulka, qaarkiin qaarka kale colaadiya – Aadam, Xawwa iyo Shaydaan –, waxaadna dhulka ku leedihiin degganaansho iyo joogitaan iyo ka faa'iidaysi waxa ku jira ilaa wakhtiga dhammaadka ajalkiinna."
+   ],
+   "text": "Markaasuu Shaydaanku ku riday dembi: isagoo ku waswaasiyay ilaa ay ka cuneen geedka, markaasuu sababay in laga saaro Jannada iyo nicmadeeda. Alle wuxuu ku yidhi: ku dega dhulka, qaarkiin qaarka kale colaadiya – Aadam, Xawwa iyo Shaydaan –, waxaadna dhulka ku leedihiin degganaansho iyo joogitaan iyo ka faa'iidaysi waxa ku jira ilaa wakhtiga dhammaadka ajalkiinna.",
+   "backSentences": [
+    "Then Satan caused them to fall into error: by whispering to them until they ate from the tree, so he caused them to be removed from Paradise and its bliss.",
+    "Allah said to them: descend to the earth, some of you enemies of others – meaning Adam, Eve and Satan – and you have on the earth a settlement and residence and benefit from what is in it until the end of your terms."
+   ],
+   "backTranslation": "Then Satan caused them to fall into error: by whispering to them until they ate from the tree, so he caused them to be removed from Paradise and its bliss. Allah said to them: descend to the earth, some of you enemies of others – meaning Adam, Eve and Satan – and you have on the earth a settlement and residence and benefit from what is in it until the end of your terms.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:38",
+   "ar": "قال الله لهم: اهبطوا من الجنة جميعًا، وسيأتيكم أنتم وذرياتكم المتعاقبة ما فيه هدايتكم إلى الحق. فمن عمل بها فلا خوف عليهم فيما يستقبلونه من أمر الآخرة ولا هم يحزنون على ما فاتهم من أمور الدنيا.",
+   "sentences": [
+    "Alle wuxuu ku yidhi: ka degta Jannada dhammaantiin, waxaana idiin iman doona idinka iyo farcankiinna isku xiga waxa ku jira hanuunkiinna xaqa.",
+    "Ruuxii ku camal falaa, ma jiro cabsi korkooda ah waxa ay hortagi doonaan arrinta Aakhiro, iyaguna ma murugoon waxa ka lumay arrimaha adduunka."
+   ],
+   "text": "Alle wuxuu ku yidhi: ka degta Jannada dhammaantiin, waxaana idiin iman doona idinka iyo farcankiinna isku xiga waxa ku jira hanuunkiinna xaqa. Ruuxii ku camal falaa, ma jiro cabsi korkooda ah waxa ay hortagi doonaan arrinta Aakhiro, iyaguna ma murugoon waxa ka lumay arrimaha adduunka.",
+   "backSentences": [
+    "Allah said to them: descend from Paradise all together, and there will come to you and your successive descendants what contains your guidance to the truth.",
+    "Whoever acts on it, there is no fear upon them regarding what they will face of the matter of the Hereafter, nor will they grieve over what they missed of the matters of the world."
+   ],
+   "backTranslation": "Allah said to them: descend from Paradise all together, and there will come to you and your successive descendants what contains your guidance to the truth. Whoever acts on it, there is no fear upon them regarding what they will face of the matter of the Hereafter, nor will they grieve over what they missed of the matters of the world.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:39",
+   "ar": "والذين جحدوا وكذبوا بآياتنا المتلوة ودلائل توحيدنا، أولئك الذين يلازمون النار، هم فيها خالدون، لا يخرجون منها.",
+   "sentences": [
+    "Kuwa diiday oo beeniyay aayaadkayaga la akhriyo iyo caddaymaha keliyaynteena, kuwaas waa kuwa ku nagaada Naarta, iyagu waa ku waaraan, kamana baxaan."
+   ],
+   "text": "Kuwa diiday oo beeniyay aayaadkayaga la akhriyo iyo caddaymaha keliyaynteena, kuwaas waa kuwa ku nagaada Naarta, iyagu waa ku waaraan, kamana baxaan.",
+   "backSentences": [
+    "Those who rejected and denied Our recited verses and the proofs of Our oneness, those are the ones who dwell in the Fire, they remain in it, they do not leave it."
+   ],
+   "backTranslation": "Those who rejected and denied Our recited verses and the proofs of Our oneness, those are the ones who dwell in the Fire, they remain in it, they do not leave it.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:40",
+   "ar": "يا ذرية يعقوب اذكروا نعمي الكثيرة عليكم، واشكروا لي، وأتموا وصيتي لكم: بأن تؤمنوا بكتبي ورسلي جميعًا، وتعملوا بشرائعي. فإن فعلتم ذلك أُتمم لكم ما وعدتكم به من الرحمة في الدنيا، والنجاة في الآخرة. وإيَّايَ -وحدي- فخافوني، واحذروا نقمتي إن نقضتم العهد، وكفرتم بي.",
+   "sentences": [
+    "Ka soo jeeda Yacquub, xusuusta nicmooyinkayga badan ee korkiinna ah, ii mahadnaqa, oo oofiya waasiyaddayda: inaad rumeysaan kutubtayda iyo rasuusheyda oo dhan, oo aad camal ku falaan sharciyadayda.",
+    "Haddaad taas samaysaan waan idiin dhammaystiri doonaa waxa aan idiin ballanqaaday ee naxariis adduunka ah iyo badbaado Aakhiro ah.",
+    "Aniga keliya iga baqa, oo ka digtoonaada ciqaabtayda haddaad jebisaan ballanka oo aad iga gaaloobaan."
+   ],
+   "text": "Ka soo jeeda Yacquub, xusuusta nicmooyinkayga badan ee korkiinna ah, ii mahadnaqa, oo oofiya waasiyaddayda: inaad rumeysaan kutubtayda iyo rasuusheyda oo dhan, oo aad camal ku falaan sharciyadayda. Haddaad taas samaysaan waan idiin dhammaystiri doonaa waxa aan idiin ballanqaaday ee naxariis adduunka ah iyo badbaado Aakhiro ah. Aniga keliya iga baqa, oo ka digtoonaada ciqaabtayda haddaad jebisaan ballanka oo aad iga gaaloobaan.",
+   "backSentences": [
+    "Descendants of Jacob, remember My many blessings upon you, be thankful to Me, and fulfil My charge to you: that you believe in all My books and messengers, and act upon My laws.",
+    "If you do that I will complete for you what I promised you of mercy in the world and salvation in the Hereafter.",
+    "Of Me alone be afraid, and beware of My vengeance if you break the covenant and disbelieve in Me."
+   ],
+   "backTranslation": "Descendants of Jacob, remember My many blessings upon you, be thankful to Me, and fulfil My charge to you: that you believe in all My books and messengers, and act upon My laws. If you do that I will complete for you what I promised you of mercy in the world and salvation in the Hereafter. Of Me alone be afraid, and beware of My vengeance if you break the covenant and disbelieve in Me.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:46",
+   "ar": "الذين يخشون الله ويرجون ما عنده، ويوقنون أنهم ملاقو ربِّهم جلَّ وعلا بعد الموت، وأنهم إليه راجعون يوم القيامة للحساب والجزاء.",
+   "sentences": [
+    "“Kuwa huba inay la kulmi Rabbigood, iyo inay Xaggiisa u soo laaban (Qiyaamada).” [al-Baqarah 2:46, tarjumaadda macnaha ee Yacob], waa kuwa ka baqa Alle oo rajeeya waxa uu haysto, oo hubaal ka ah inay la kulmi doonaan Rabbigood kadib dhimashada, xaggiisana ku noqon doonaan Maalinta Qiyaamaha xisaab."
+   ],
+   "text": "“Kuwa huba inay la kulmi Rabbigood, iyo inay Xaggiisa u soo laaban (Qiyaamada).” [al-Baqarah 2:46, tarjumaadda macnaha ee Yacob], waa kuwa ka baqa Alle oo rajeeya waxa uu haysto, oo hubaal ka ah inay la kulmi doonaan Rabbigood kadib dhimashada, xaggiisana ku noqon doonaan Maalinta Qiyaamaha xisaab.",
+   "backSentences": [
+    "\"Who are certain that they will meet their Lord and that they will return to Him.\" [2:46, in the Sahih International translation], they are those who fear Allah and hope for what is with Him, and are certain that they will meet their Lord after death and return to Him on the Day of Resurrection for reckoning."
+   ],
+   "backTranslation": "\"Who are certain that they will meet their Lord and that they will return to Him.\" [2:46, in the Sahih International translation], they are those who fear Allah and hope for what is with Him, and are certain that they will meet their Lord after death and return to Him on the Day of Resurrection for reckoning.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:46",
+     "sura": 2,
+     "aya": 46,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuwa huba inay la kulmi Rabbigood, iyo inay Xaggiisa u soo laaban (Qiyaamada).",
+     "ar": "الَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَاقُو رَبِّهِمْ وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:47",
+   "ar": "يا ذرية يعقوب تذكَّروا نعمي الكثيرة عليكم، واشكروا لي عليها، وتذكروا أني فَضَّلْتكم على عالَمي زمانكم بكثرة الأنبياء، والكتب المنزَّلة كالتوراة والإنجيل.",
+   "sentences": [
+    "Ka soo jeeda Yacquub, xusuusta nicmooyinkayga badan ee korkiinna ah, ii mahadnaqa korkooda, oo xusuusta inaan idin fadilay dadkii zamaankiinna oo Nabiyada badan iyo kutubta la soo dejiyay sida Tawreed iyo Injiil awgeed."
+   ],
+   "text": "Ka soo jeeda Yacquub, xusuusta nicmooyinkayga badan ee korkiinna ah, ii mahadnaqa korkooda, oo xusuusta inaan idin fadilay dadkii zamaankiinna oo Nabiyada badan iyo kutubta la soo dejiyay sida Tawreed iyo Injiil awgeed.",
+   "backSentences": [
+    "Descendants of Jacob, remember My many blessings upon you, be thankful to Me for them, and remember that I favoured you over the people of your time because of the many prophets and the revealed books such as the Torah and the Gospel."
+   ],
+   "backTranslation": "Descendants of Jacob, remember My many blessings upon you, be thankful to Me for them, and remember that I favoured you over the people of your time because of the many prophets and the revealed books such as the Torah and the Gospel.",
+   "glossaryTerms": [
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:48",
+   "ar": "وخافوا يوم القيامة، يوم لا يغني أحد عن أحد شيئًا، ولا يقبل الله شفاعة في الكافرين، ولا يقبل منهم فدية، ولو كانت أموال الأرض جميعًا، ولا يملك أحد في هذا اليوم أن يتقدم لنصرتهم وإنقاذهم من العذاب.",
+   "sentences": [
+    "Ka baqa Maalinta Qiyaamaha, maalin aan ruux ruux kale waxba ka caawin, Alle na aqbalin shafeeco gaalo ku saabsan, na aqbalin fidyo iyaga ka timid, in kastoo ay noqoto xoolaha dhulka oo dhan, oo ruux aan maalintaas awoodin inuu hormaro u gargaarkooda iyo u badbaadintooda cadaabka."
+   ],
+   "text": "Ka baqa Maalinta Qiyaamaha, maalin aan ruux ruux kale waxba ka caawin, Alle na aqbalin shafeeco gaalo ku saabsan, na aqbalin fidyo iyaga ka timid, in kastoo ay noqoto xoolaha dhulka oo dhan, oo ruux aan maalintaas awoodin inuu hormaro u gargaarkooda iyo u badbaadintooda cadaabka.",
+   "backSentences": [
+    "Fear the Day of Resurrection, a day when no soul avails another at all, and Allah does not accept intercession concerning the disbelievers, nor accepts a ransom from them, even if it were all the wealth of the earth, and no one on that day is able to go forward to help them and save them from the punishment."
+   ],
+   "backTranslation": "Fear the Day of Resurrection, a day when no soul avails another at all, and Allah does not accept intercession concerning the disbelievers, nor accepts a ransom from them, even if it were all the wealth of the earth, and no one on that day is able to go forward to help them and save them from the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:50",
+   "ar": "واذكروا نعمتنا عليكم، حين فَصَلْنا بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرعون وجنوده طرقكم أهلكناهم في الماء أمام أعينكم.",
+   "sentences": [
+    "Xusuusta nicmadayada korkiinna ah, markaan idinka dhigno badda, oo aan ku sameynay waddooyin engegan, markaasaad ka gudubteen, oo aan idinka badbaadinnay Fircoon iyo ciidamadiisa, iyo halaaga biyaha.",
+    "Markuu Fircoon iyo ciidankiisu galay waddooyinkiinna waan halaagnay biyaha dhexdooda indhihiinna hortooda."
+   ],
+   "text": "Xusuusta nicmadayada korkiinna ah, markaan idinka dhigno badda, oo aan ku sameynay waddooyin engegan, markaasaad ka gudubteen, oo aan idinka badbaadinnay Fircoon iyo ciidamadiisa, iyo halaaga biyaha. Markuu Fircoon iyo ciidankiisu galay waddooyinkiinna waan halaagnay biyaha dhexdooda indhihiinna hortooda.",
+   "backSentences": [
+    "Remember My blessing upon you when We split the sea for you and made in it dry paths, so you crossed, and We saved you from Pharaoh and his troops, and from perishing in the water.",
+    "When Pharaoh and his troops entered your paths We destroyed them in the water before your eyes."
+   ],
+   "backTranslation": "Remember My blessing upon you when We split the sea for you and made in it dry paths, so you crossed, and We saved you from Pharaoh and his troops, and from perishing in the water. When Pharaoh and his troops entered your paths We destroyed them in the water before your eyes.",
+   "glossaryTerms": [
+    "m.firawn"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
