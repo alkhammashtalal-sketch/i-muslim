@@ -13,6 +13,7 @@ import { loadPack } from './i18n/pack-load'
 import { isNative } from './native/platform'
 import { initialLang, initialWorld } from './settings'
 import { activateWorld } from './anylang/overlay'
+import { loadReadyUi, readyUi } from './anylang/ready-ui'
 import './styles/amiri-text.css'
 // Bengali and Devanagari shipped with the app, first in the interface stack of bn and hi (add-on 0072-add58 §2).
 import './styles/fonts-bnhi.css'
@@ -42,5 +43,6 @@ else if (import.meta.env.VITE_CAL_TEST) void import('./cal-test').then((m) => m.
 // A world language (add-on 0072-add179 §1): its stored interface at once, from the device (no network).
 else {
   activateWorld(initialWorld())
-  void loadPack(initialLang()).finally(start)
+  const w0 = initialWorld()
+  void Promise.all([loadPack(initialLang()), w0 && readyUi(w0) ? loadReadyUi(w0) : null]).finally(start)
 }

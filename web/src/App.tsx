@@ -31,6 +31,7 @@ import { launchWelcome, markWelcomeSeen, WELCOME_EVENT } from './v2/welcome/seen
 import { followPhoneTextSize } from './text-size'
 import { LangPicker } from './v2/lang/LangPicker'
 import { activateWorld, applyRoot, worldDigitsOn } from './anylang/overlay'
+import { loadReadyUi, readyUi } from './anylang/ready-ui'
 import { dropOthers, progressOf } from './anylang/ui-pack'
 import { fetchWorld } from './anylang/pack-client'
 import { isPaidWorldLang, isWorldLang, LISTED_WORLD, supportOf, worldLang } from '../../shared/world-langs'
@@ -175,7 +176,15 @@ export default function App() {
   // waited for), each drawn as it comes.
   useEffect(() => {
     // none for the 16 with the English interface (add-on 0072-add216 §1): no pack, no part, no request
-    if (!isPaidWorldLang(world)) return
+    if (!isPaidWorldLang(world)) {
+      // unless the app carries its interface (anylang/ready-ui.ts, release 1.3.1): read once from the build
+      if (!world || !readyUi(world)) return
+      let on = true
+      void loadReadyUi(world).then(() => on && setPackGen(packGeneration()))
+      return () => {
+        on = false
+      }
+    }
     let live = true
     dropOthers(world, LISTED_WORLD.map((l) => l.code))
     void fetchWorld(world, () => !live, { onDraw: () => live && setPackGen(packGeneration()) })
@@ -186,7 +195,7 @@ export default function App() {
   const t = STRINGS[lang]
   // the world language's lang and direction once some of its interface is on the device (before the Worker's deploy of
   // add179 none arrives, and the English stays as English, left to right, with no error)
-  const rootLayout = world && layout && (progressOf(world)?.have ?? 0) > 0 ? layout : null
+  const rootLayout = world && layout && ((progressOf(world)?.have ?? 0) > 0 || readyUi(world)) ? layout : null
   // and its digits with it (idempotent; read by this render's numbers)
   if (world) worldDigitsOn(rootLayout)
   const dir = rootLayout?.dir ?? langMeta(lang).dir

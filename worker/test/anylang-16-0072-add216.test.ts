@@ -9,6 +9,7 @@
 //     KEYS_ADD60), HadeethEnc where the app has its rows, else as any language without them.
 import fs from 'node:fs'
 import path from 'node:path'
+import { readyUi } from '../../web/src/anylang/ready-ui'
 import { describe, expect, it } from 'vitest'
 import type { Env } from '../src/index'
 import extra from '../../scripts/anylang/extra-langs.json'
@@ -127,12 +128,14 @@ describe('the flag: listed with the English interface, no paid call (add216 §1)
   })
   it('the app asks nothing of the layer for them: no pack, no layout, no machine text', () => {
     const app = fs.readFileSync(path.join(ROOT, 'web/src/App.tsx'), 'utf8')
-    expect(app).toMatch(/if \(!isPaidWorldLang\(world\)\) return\n\s+let live = true\n\s+dropOthers/)
+    // release 1.3.1: a language whose interface the app carries (anylang/ready-ui.ts) reads it from the build, nothing from the layer
+    expect(app).toMatch(/if \(!isPaidWorldLang\(world\)\) \{[\s\S]*?if \(!world \|\| !readyUi\(world\)\) return[\s\S]*?loadReadyUi\(world\)[\s\S]*?\n    \}\n    let live = true\n\s+dropOthers/)
     for (const f of ['web/src/anylang/AnyText.tsx', 'web/src/anylang/AnyRich.tsx']) expect(fs.readFileSync(path.join(ROOT, f), 'utf8'), f).toContain('const world = isPaidWorldLang(chosen) ? chosen : null')
     expect(fs.readFileSync(path.join(ROOT, 'web/src/trust/ExplainBox.tsx'), 'utf8')).toContain('isPaidWorldLang(world) ? world : lang')
     expect(fs.readFileSync(path.join(ROOT, 'web/src/lessons/lesson-host.tsx'), 'utf8')).toContain('isPaidWorldLang(world) ? richSlot : undefined')
     // English's frame: no strings, digits or direction of its own (N'Ko's interface stays English, left to right)
-    for (const c of SIXTEEN) expect(activateWorld(c), c).toBeNull()
+    // (release 1.3.1: but for those whose interface the app carries: web/src/anylang/ready-ui/)
+    for (const c of SIXTEEN) if (!readyUi(c)) expect(activateWorld(c), c).toBeNull()
     expect(activateWorld(null)).toBeNull()
   })
 })
