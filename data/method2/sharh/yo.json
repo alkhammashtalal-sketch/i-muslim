@@ -3331,6 +3331,424 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3059:benefits",
+   "hadith": "3059",
+   "field": "benefits",
+   "ar": [
+    "بيان شفقة النبي -صلى الله عليه وسلم- على أصحابه.",
+    "وجوب الرحلة في طلب العلم، إن لم يتهيَّأ للإنسان في بلده.",
+    "من أراد العلم فعليه بالبحث عنه، والصبر على تحصيله، ومفارقة الأهل والأحبة من أجل الوصول إليه.",
+    "الشباب أقوى على حمل العلم والرحلة إليه.",
+    "وجوب الأمر بالمعروف والنهي عن المنكر.",
+    "وجوب تعليم العالم الناس الذين لا يعلمون وتفقيههم في الدين.",
+    "إذا عاد المتعلم إلى قوم هم أقل منه علما وجب عليه تعليمهم.",
+    "للصلوات المفروضة أوقات لا يحصل معرفتها إلا بالتعليم.",
+    "تقديم الأكبر سنا في الإمامة إذا استوى مع غيره في العلم أو كان أعلم منهم.",
+    "القوم يؤمهم أعلمهم بكتاب الله وسنة رسوله، ولكنهم لما كانوا قد تعلموا معا عند رسول الله -صلى الله عليه وسلم- وفي وقت واحد وكانوا جميعا يحرصون على مجلسه لم يبق في الإمامة إلا السن.",
+    "مشروعية الأذان للصلوات.",
+    "أنَّ النبي -صلَّى الله عليه وسلَّم- كان يعَلِّم الناس بالقول وبالفعل.",
+    "استحباب سؤال ولي الأمر أفراد رعيته عن حالهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3059",
+   "sentences": [
+    "Àlàyé àánú Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sí àwọn alábàárìn rẹ̀.",
+    "Jíjẹ́ dandan ìrìn àjò láti wá ìmọ̀, bí kò bá sí fún ènìyàn ní ìlú rẹ̀.",
+    "Ẹni tí ó bá fẹ́ ìmọ̀ gbọ́dọ̀ wá a, kí ó ṣe sùúrù lórí kíkọ́ ọ, kí ó sì fi ará ilé àti àwọn olólùfẹ́ sílẹ̀ láti lè dé ọ̀dọ̀ rẹ̀.",
+    "Àwọn ọ̀dọ́ ní agbára jù láti gbé ìmọ̀ àti láti rìnrìn àjò fún un.",
+    "Jíjẹ́ dandan pípa àṣẹ rere àti kíkọ̀ ohun burúkú.",
+    "Jíjẹ́ dandan kí onímọ̀ kọ́ àwọn ènìyàn tí kò mọ̀, kí ó sì fún wọn ní òye ẹ̀sìn.",
+    "Bí akẹ́kọ̀ọ́ bá padà sí ọ̀dọ̀ àwọn ènìyàn tí ìmọ̀ wọn kéré sí tirẹ̀, ó di dandan fún un láti kọ́ wọn.",
+    "Àwọn irun ọ̀ranyàn ní àwọn àsìkò tí a kò lè mọ̀ àyàfi nípa ẹ̀kọ́.",
+    "Ṣíṣáájú ẹni tí ó dàgbà jùlọ nínú ìmáàmù bí ó bá dọ́gba pẹ̀lú àwọn mìíràn nínú ìmọ̀ tàbí tí ó mọ̀ jù wọ́n lọ.",
+    "Ẹni tí ó mọ Tírà Ọlọhun àti Sunnah Òjíṣẹ́ Rẹ̀ jùlọ ni yóò máa darí àwọn ènìyàn nínú irun; ṣùgbọ́n nígbà tí wọ́n ti jọ kẹ́kọ̀ọ́ lọ́dọ̀ Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ní àsìkò kan náà, tí gbogbo wọn sì ń tẹpẹlẹ mọ́ àpéjọ rẹ̀, kò sí ohun tí ó kù nínú ìmáàmù àyàfi ọjọ́ orí.",
+    "Jíjẹ́ òfin ìpè irun fún àwọn irun.",
+    "Pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, máa ń kọ́ àwọn ènìyàn pẹ̀lú ọ̀rọ̀ àti ìṣe.",
+    "Jíjẹ́ ohun tí a fẹ́ràn kí olórí bèèrè lọ́wọ́ àwọn ènìyàn tí ó ń ṣàkóso nípa ipò wọn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "text": [
+    "Àlàyé àánú Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sí àwọn alábàárìn rẹ̀.",
+    "Jíjẹ́ dandan ìrìn àjò láti wá ìmọ̀, bí kò bá sí fún ènìyàn ní ìlú rẹ̀.",
+    "Ẹni tí ó bá fẹ́ ìmọ̀ gbọ́dọ̀ wá a, kí ó ṣe sùúrù lórí kíkọ́ ọ, kí ó sì fi ará ilé àti àwọn olólùfẹ́ sílẹ̀ láti lè dé ọ̀dọ̀ rẹ̀.",
+    "Àwọn ọ̀dọ́ ní agbára jù láti gbé ìmọ̀ àti láti rìnrìn àjò fún un.",
+    "Jíjẹ́ dandan pípa àṣẹ rere àti kíkọ̀ ohun burúkú.",
+    "Jíjẹ́ dandan kí onímọ̀ kọ́ àwọn ènìyàn tí kò mọ̀, kí ó sì fún wọn ní òye ẹ̀sìn.",
+    "Bí akẹ́kọ̀ọ́ bá padà sí ọ̀dọ̀ àwọn ènìyàn tí ìmọ̀ wọn kéré sí tirẹ̀, ó di dandan fún un láti kọ́ wọn.",
+    "Àwọn irun ọ̀ranyàn ní àwọn àsìkò tí a kò lè mọ̀ àyàfi nípa ẹ̀kọ́.",
+    "Ṣíṣáájú ẹni tí ó dàgbà jùlọ nínú ìmáàmù bí ó bá dọ́gba pẹ̀lú àwọn mìíràn nínú ìmọ̀ tàbí tí ó mọ̀ jù wọ́n lọ.",
+    "Ẹni tí ó mọ Tírà Ọlọhun àti Sunnah Òjíṣẹ́ Rẹ̀ jùlọ ni yóò máa darí àwọn ènìyàn nínú irun; ṣùgbọ́n nígbà tí wọ́n ti jọ kẹ́kọ̀ọ́ lọ́dọ̀ Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ní àsìkò kan náà, tí gbogbo wọn sì ń tẹpẹlẹ mọ́ àpéjọ rẹ̀, kò sí ohun tí ó kù nínú ìmáàmù àyàfi ọjọ́ orí.",
+    "Jíjẹ́ òfin ìpè irun fún àwọn irun.",
+    "Pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, máa ń kọ́ àwọn ènìyàn pẹ̀lú ọ̀rọ̀ àti ìṣe.",
+    "Jíjẹ́ ohun tí a fẹ́ràn kí olórí bèèrè lọ́wọ́ àwọn ènìyàn tí ó ń ṣàkóso nípa ipò wọn."
+   ],
+   "backSentences": [
+    "Explaining the compassion of the Prophet, peace and blessings of Allah be upon him, for his Companions.",
+    "The obligation of travelling in search of knowledge, if it is not available to a person in his own land.",
+    "Whoever wants knowledge must search for it, be patient in acquiring it, and leave family and loved ones in order to reach it.",
+    "Young people are stronger in carrying knowledge and in travelling for it.",
+    "The obligation of enjoining good and forbidding evil.",
+    "The obligation of the scholar to teach people who do not know and to give them understanding of the religion.",
+    "If the learner returns to people who have less knowledge than he, it is obligatory on him to teach them.",
+    "The obligatory prayers have times that can only be known by being taught.",
+    "Putting forward the eldest in leading the prayer if he is equal to others in knowledge or more knowledgeable than them.",
+    "People are led in prayer by the one who knows the Book of Allah and the Sunnah of His Messenger best; but since they had learned together with the Messenger of Allah, peace and blessings of Allah be upon him, at the same time, and all were keen on his gathering, nothing remained for the imamate but age.",
+    "The legitimacy of the call to prayer for the prayers.",
+    "That the Prophet, peace and blessings of Allah be upon him, used to teach people by word and deed.",
+    "The recommendation of the ruler's asking the individuals under his care about their condition."
+   ],
+   "backTranslation": "Explaining the compassion of the Prophet, peace and blessings of Allah be upon him, for his Companions. The obligation of travelling in search of knowledge, if it is not available to a person in his own land. Whoever wants knowledge must search for it, be patient in acquiring it, and leave family and loved ones in order to reach it. Young people are stronger in carrying knowledge and in travelling for it. The obligation of enjoining good and forbidding evil. The obligation of the scholar to teach people who do not know and to give them understanding of the religion. If the learner returns to people who have less knowledge than he, it is obligatory on him to teach them. The obligatory prayers have times that can only be known by being taught. Putting forward the eldest in leading the prayer if he is equal to others in knowledge or more knowledgeable than them. People are led in prayer by the one who knows the Book of Allah and the Sunnah of His Messenger best; but since they had learned together with the Messenger of Allah, peace and blessings of Allah be upon him, at the same time, and all were keen on his gathering, nothing remained for the imamate but age. The legitimacy of the call to prayer for the prayers. That the Prophet, peace and blessings of Allah be upon him, used to teach people by word and deed. The recommendation of the ruler's asking the individuals under his care about their condition.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3065:sharh",
+   "hadith": "3065",
+   "field": "sharh",
+   "ar": "قَدِمَ النبي صلى الله عليه وسلم مكة في حجة الوداع ومعه هديه وقدم علي بن أبى طالب رضي الله عنه من اليمن، ومعه هدي، وبما أنها صدقة للفقراء والمساكين، فليس لمهديها حق التصرف بها، أو بشيء منها على طريقة المعاوضة، فقد نهاه أن يعطي جازرها منها، معاوضة له على عمله، وإنما أعطاه أجرته من غير لحمها وجلودها وأجلتها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3065",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, dé Mákkà nínú Hajj ìdágbére pẹ̀lú àwọn ẹran ọrẹ rẹ̀, Ali ọmọ Abi Talib, Ọlọhun yọnu si i, sì dé láti Yemen pẹ̀lú ẹran ọrẹ; níwọ̀n bí ó ti jẹ́ saara fún àwọn aláìní àti àwọn mẹ̀kúnnù, ẹni tí ó fi rúbọ kò ní ẹ̀tọ́ láti lò ó tàbí nǹkan kan nínú rẹ̀ ní ọ̀nà pàṣípààrọ̀; ó kọ̀ fún un láti fún apẹranjẹ rẹ̀ ní nǹkan kan nínú rẹ̀ gẹ́gẹ́ bí ẹ̀san iṣẹ́ rẹ̀, ó kàn fún un ní owó iṣẹ́ rẹ̀ láti inú ohun mìíràn yàtọ̀ sí ẹran rẹ̀, awọ rẹ̀ àti aṣọ ìbora rẹ̀."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, dé Mákkà nínú Hajj ìdágbére pẹ̀lú àwọn ẹran ọrẹ rẹ̀, Ali ọmọ Abi Talib, Ọlọhun yọnu si i, sì dé láti Yemen pẹ̀lú ẹran ọrẹ; níwọ̀n bí ó ti jẹ́ saara fún àwọn aláìní àti àwọn mẹ̀kúnnù, ẹni tí ó fi rúbọ kò ní ẹ̀tọ́ láti lò ó tàbí nǹkan kan nínú rẹ̀ ní ọ̀nà pàṣípààrọ̀; ó kọ̀ fún un láti fún apẹranjẹ rẹ̀ ní nǹkan kan nínú rẹ̀ gẹ́gẹ́ bí ẹ̀san iṣẹ́ rẹ̀, ó kàn fún un ní owó iṣẹ́ rẹ̀ láti inú ohun mìíràn yàtọ̀ sí ẹran rẹ̀, awọ rẹ̀ àti aṣọ ìbora rẹ̀.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, came to Makkah in the Farewell Hajj with his sacrificial animals, and Ali ibn Abi Talib, may Allah be pleased with him, came from Yemen with sacrificial animals; and since they are charity for the poor and the needy, the one who offers them has no right to dispose of them or of anything of them by way of exchange; so he forbade him to give its butcher any of it as payment for his work, and he only gave him his wage from other than its meat, its hides and its coverings."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, came to Makkah in the Farewell Hajj with his sacrificial animals, and Ali ibn Abi Talib, may Allah be pleased with him, came from Yemen with sacrificial animals; and since they are charity for the poor and the needy, the one who offers them has no right to dispose of them or of anything of them by way of exchange; so he forbade him to give its butcher any of it as payment for his work, and he only gave him his wage from other than its meat, its hides and its coverings.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3065:benefits",
+   "hadith": "3065",
+   "field": "benefits",
+   "ar": [
+    "مشروعية الهدي، وأنه من فعل النبي -صلى الله عليه وسلم-.",
+    "الأفضل كونه كثيرًا، عظيم النفع، فقد أهدى النبي -صلى الله عليه وسلم- مائة بدنة.",
+    "الأفضل أن يتصدق بها، وبما يتبعها، من جلود وأجلة، وله أن يأكل من هدي التطوع وما أهداه في الحج بأنواعه الثلث فأقل.",
+    "لا يعطى الجزار من الهدي شيئًا على سبيل المعاوضة والأجرة، أما إذا أعطي أجرته كاملة، ثم تصدق عليه صاحبها -إذا كان فقيرًا- فلا بأس.",
+    "جواز التوكيل في ذبحها والتصدق بها.",
+    "منع بيع شيء من الهدي كما يُمنع أن يجعل شيء من لحمها أجرة للجزار.",
+    "فضل علي بن أبي طالب -رضي الله عنه-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3065",
+   "sentences": [
+    "Jíjẹ́ òfin ẹran ọrẹ, àti pé ó wà lára iṣẹ́ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Ó dára jùlọ kí ó pọ̀, kí àǹfààní rẹ̀ sì tóbi, nítorí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fi ọgọ́rùn-ún ràkúnmí ṣe ọrẹ.",
+    "Ó dára jùlọ kí a fi í ṣe saara pẹ̀lú ohun tí ó tẹ̀lé e nínú awọ àti aṣọ ìbora; ó sì lè jẹ nínú ẹran ọrẹ àfínnúfíndọ̀ṣe àti ohun tí ó fi rúbọ nínú Hajj ní oríṣi mẹ́ta rẹ̀, ìdá mẹ́ta tàbí kí ó kéré sí i.",
+    "«لا يعطى الجزار» nǹkan kan nínú ẹran ọrẹ ní ọ̀nà pàṣípààrọ̀ àti owó iṣẹ́; ṣùgbọ́n bí a bá fún un ní owó iṣẹ́ rẹ̀ ní kíkún, lẹ́yìn náà tí ẹni tí ó ni í fún un ní saara, bí ó bá jẹ́ aláìní, kò sí ìṣòro.",
+    "Ìyọ̀ǹda yíyan aṣojú fún dídú u àti fífi í ṣe saara.",
+    "Kíkọ̀ títa nǹkan kan nínú ẹran ọrẹ, gẹ́gẹ́ bí a ti kọ̀ pé kí a sọ nǹkan kan nínú ẹran rẹ̀ di owó iṣẹ́ apẹranjẹ.",
+    "Ọlá Ali ọmọ Abi Talib, Ọlọhun yọnu si i."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Jíjẹ́ òfin ẹran ọrẹ, àti pé ó wà lára iṣẹ́ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Ó dára jùlọ kí ó pọ̀, kí àǹfààní rẹ̀ sì tóbi, nítorí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, fi ọgọ́rùn-ún ràkúnmí ṣe ọrẹ.",
+    "Ó dára jùlọ kí a fi í ṣe saara pẹ̀lú ohun tí ó tẹ̀lé e nínú awọ àti aṣọ ìbora; ó sì lè jẹ nínú ẹran ọrẹ àfínnúfíndọ̀ṣe àti ohun tí ó fi rúbọ nínú Hajj ní oríṣi mẹ́ta rẹ̀, ìdá mẹ́ta tàbí kí ó kéré sí i.",
+    "«لا يعطى الجزار» nǹkan kan nínú ẹran ọrẹ ní ọ̀nà pàṣípààrọ̀ àti owó iṣẹ́; ṣùgbọ́n bí a bá fún un ní owó iṣẹ́ rẹ̀ ní kíkún, lẹ́yìn náà tí ẹni tí ó ni í fún un ní saara, bí ó bá jẹ́ aláìní, kò sí ìṣòro.",
+    "Ìyọ̀ǹda yíyan aṣojú fún dídú u àti fífi í ṣe saara.",
+    "Kíkọ̀ títa nǹkan kan nínú ẹran ọrẹ, gẹ́gẹ́ bí a ti kọ̀ pé kí a sọ nǹkan kan nínú ẹran rẹ̀ di owó iṣẹ́ apẹranjẹ.",
+    "Ọlá Ali ọmọ Abi Talib, Ọlọhun yọnu si i."
+   ],
+   "backSentences": [
+    "The legitimacy of the sacrificial offering, and that it is among the acts of the Prophet, peace and blessings of Allah be upon him.",
+    "It is better that it be plentiful and of great benefit, for the Prophet, peace and blessings of Allah be upon him, offered a hundred camels.",
+    "It is better to give it in charity together with what goes with it of hides and coverings; and he may eat of the voluntary offering and of what he offered in Hajj in its three kinds a third or less.",
+    "«لا يعطى الجزار» anything of the offering by way of exchange and wage; but if he is given his full wage, and then its owner gives him charity, if he is poor, there is no harm.",
+    "The permissibility of appointing an agent to slaughter it and give it in charity.",
+    "The prohibition of selling anything of the offering, just as it is prohibited to make anything of its meat the butcher's wage.",
+    "The merit of Ali ibn Abi Talib, may Allah be pleased with him."
+   ],
+   "backTranslation": "The legitimacy of the sacrificial offering, and that it is among the acts of the Prophet, peace and blessings of Allah be upon him. It is better that it be plentiful and of great benefit, for the Prophet, peace and blessings of Allah be upon him, offered a hundred camels. It is better to give it in charity together with what goes with it of hides and coverings; and he may eat of the voluntary offering and of what he offered in Hajj in its three kinds a third or less. «لا يعطى الجزار» anything of the offering by way of exchange and wage; but if he is given his full wage, and then its owner gives him charity, if he is poor, there is no harm. The permissibility of appointing an agent to slaughter it and give it in charity. The prohibition of selling anything of the offering, just as it is prohibited to make anything of its meat the butcher's wage. The merit of Ali ibn Abi Talib, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يعطى الجزار"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يعطى الجزار",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3069:sharh",
+   "hadith": "3069",
+   "field": "sharh",
+   "ar": "في الحديث أنَّ أكرم الناس من حيث النسب والمعادن والأصول، هم الخيار في الجاهلية، لكن بشرط إذا فقهوا، فمثلا بنو هاشم من المعروف هم خيار قريش في الإسلام، لكن بشرط أن يفقهوا في دين الله، وأن يتعلموا أحكامه، فإن لم يحصل لهم الفقه في الدين، فإنَّ شَرَف النَّسب لا يشفع لصاحبه، وإن عَلاَ نسبه وكان من خيار العرب نسبا ومعدِنا، فإنَّه ليس مِن أكرم الخلق عند الله، وليس مِن خيار الخلق، وعليه فالإنسان يشرف بنسبه، لكن بشرط الفقه في الدين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3069",
+   "sentences": [
+    "Nínú hadiisi náà ni pé àwọn tí wọ́n ní àpọ́nlé jùlọ nínú àwọn ènìyàn ní ti ìran, orísun àti ìpìlẹ̀ ni «الخيار في الجاهلية», ṣùgbọ́n pẹ̀lú májẹ̀mú bí wọ́n bá ní òye; fún àpẹẹrẹ, a mọ̀ pé Banū Hāshim ni ẹni rere jùlọ nínú Quraysh nínú Isilaamu, ṣùgbọ́n pẹ̀lú májẹ̀mú pé kí wọ́n ní òye ẹ̀sìn Ọlọhun, kí wọ́n sì kọ́ àwọn ìdájọ́ rẹ̀; bí wọn kò bá ní òye ẹ̀sìn, ọlá ìran kò ní ṣe ìpẹ̀ fún ẹni tí ó ní in, bí ìran rẹ̀ tilẹ̀ ga, tí ó sì wà lára àwọn ẹni rere jùlọ nínú àwọn Lárúbáwá ní ìran àti orísun; kò sí lára àwọn ẹ̀dá tí wọ́n ní àpọ́nlé jùlọ lọ́dọ̀ Ọlọhun, kò sì sí lára àwọn ẹ̀dá rere jùlọ; nítorí náà ènìyàn máa ń ní ọlá pẹ̀lú ìran rẹ̀, ṣùgbọ́n pẹ̀lú májẹ̀mú òye ẹ̀sìn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nínú hadiisi náà ni pé àwọn tí wọ́n ní àpọ́nlé jùlọ nínú àwọn ènìyàn ní ti ìran, orísun àti ìpìlẹ̀ ni «الخيار في الجاهلية», ṣùgbọ́n pẹ̀lú májẹ̀mú bí wọ́n bá ní òye; fún àpẹẹrẹ, a mọ̀ pé Banū Hāshim ni ẹni rere jùlọ nínú Quraysh nínú Isilaamu, ṣùgbọ́n pẹ̀lú májẹ̀mú pé kí wọ́n ní òye ẹ̀sìn Ọlọhun, kí wọ́n sì kọ́ àwọn ìdájọ́ rẹ̀; bí wọn kò bá ní òye ẹ̀sìn, ọlá ìran kò ní ṣe ìpẹ̀ fún ẹni tí ó ní in, bí ìran rẹ̀ tilẹ̀ ga, tí ó sì wà lára àwọn ẹni rere jùlọ nínú àwọn Lárúbáwá ní ìran àti orísun; kò sí lára àwọn ẹ̀dá tí wọ́n ní àpọ́nlé jùlọ lọ́dọ̀ Ọlọhun, kò sì sí lára àwọn ẹ̀dá rere jùlọ; nítorí náà ènìyàn máa ń ní ọlá pẹ̀lú ìran rẹ̀, ṣùgbọ́n pẹ̀lú májẹ̀mú òye ẹ̀sìn.",
+   "backSentences": [
+    "In the hadith is that the noblest of people in lineage, origins and roots are «الخيار في الجاهلية», but on condition that they understand; for example the Banu Hashim are known to be the best of Quraysh in Islam, but on condition that they understand the religion of Allah and learn its rulings; if they do not attain understanding of the religion, the honour of lineage does not intercede for its owner, even if his lineage is high and he is among the best of the Arabs in lineage and origin; he is not among the noblest of creation with Allah, nor among the best of creation; and so a person is honoured by his lineage, but on condition of understanding the religion."
+   ],
+   "backTranslation": "In the hadith is that the noblest of people in lineage, origins and roots are «الخيار في الجاهلية», but on condition that they understand; for example the Banu Hashim are known to be the best of Quraysh in Islam, but on condition that they understand the religion of Allah and learn its rulings; if they do not attain understanding of the religion, the honour of lineage does not intercede for its owner, even if his lineage is high and he is among the best of the Arabs in lineage and origin; he is not among the noblest of creation with Allah, nor among the best of creation; and so a person is honoured by his lineage, but on condition of understanding the religion.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam"
+   ],
+   "keptArabic": [
+    "الخيار في الجاهلية"
+   ],
+   "keptMore": [
+    {
+     "ar": "الخيار في الجاهلية",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3069:benefits",
+   "hadith": "3069",
+   "field": "benefits",
+   "ar": [
+    "يشرف الإنسان بشرف آبائه وعشيرته إذا كانوا أتقياء، وكان هو على شاكلتهم وطريقتهم.",
+    "أصحاب المروءات ومكارم الأخلاق في الجاهلية هم أصحابها في الإسلام إذا علموا أحكام الشرع.",
+    "النَّسب له أثر في الفضل بالشرط السابق، ولهذا كان بنو هاشم أطيب الناس وأشرفهم نسبا، ومن ثم كان رسول الله -صلى الله عليه وسلَّم- الذي هو أشرف الخلق  من سُلالتِهم، فلولا أنَّ هذا البطن من بني آدم أشرف البطون، ما كان فيه النبي -صلى الله عليه وسلم-، فلا يبعث الرسول إِلاَّ في أشرف البطون وأعلى الأنساب.",
+    "بيَّن الحديث أقسام الناس وشرف انتسابهم وأنسابهم، وأن من الأنساب شريف ومنها دون ذلك.",
+    "شرف النسب يعتبر إذا انضم إليه التقوى والخوف من الله، وإلا فلا.",
+    "الإنسان يكرم ويشرف بتقوى الله -عز وجل-، وأنَّ من كان تقيًّا كان له الخير في الدنيا رفيع الدرجة في الآخرة.",
+    "بيان فضيلة نبي الله يوسف -عليه الصلاة والسلام-، فقد جمع مكارم الأخلاق مع شرف النبوة مع شرف النسب، وانضم إليه شرف العلم بتعبير الرؤيا وتَمَكُّنِه من سياسة التدبير.",
+    "بيان فضل العلم وأنّه أفضل من النسب والحسب والجاه والمال."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3069",
+   "sentences": [
+    "Ènìyàn máa ń ní ọlá pẹ̀lú ọlá àwọn bàbá rẹ̀ àti ìdílé rẹ̀ bí wọ́n bá jẹ́ olùbẹ̀rù Ọlọhun, tí òun náà sì wà ní irú wọn àti ọ̀nà wọn.",
+    "Àwọn tí wọ́n ní ìwà ọmọlúàbí àti ìwà ọlọ́lá ní ìgbà àìmọ̀kan ni wọ́n ní in nínú Isilaamu bí wọ́n bá kọ́ àwọn ìdájọ́ Sharia.",
+    "Ìran ní ipa nínú ọlá pẹ̀lú májẹ̀mú ìṣáájú; nítorí èyí ni Banū Hāshim fi jẹ́ ẹni rere jùlọ nínú àwọn ènìyàn tí wọ́n sì lọ́lá jùlọ ní ìran, nítorí náà ni Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, tí ó jẹ́ ẹ̀dá tí ó lọ́lá jùlọ, fi wá láti inú ìran wọn; bí kì í bá ṣe pé ẹ̀ka yìí nínú àwọn ọmọ Ādam ni ẹ̀ka tí ó lọ́lá jùlọ, Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kì bá tí sí nínú rẹ̀; nítorí a kì í rán Òjíṣẹ́ àyàfi nínú àwọn ẹ̀ka tí ó lọ́lá jùlọ àti àwọn ìran tí ó ga jùlọ.",
+    "Hadiisi náà ṣàlàyé àwọn ìpín àwọn ènìyàn àti ọlá ìran wọn, àti pé nínú àwọn ìran ni èyí tí ó lọ́lá àti èyí tí ó kéré sí bẹ́ẹ̀.",
+    "A máa ń ka ọlá ìran sí bí a bá fi ìbẹ̀rù Ọlọhun kún un, bí bẹ́ẹ̀ kọ́, rárá.",
+    "Ènìyàn máa ń ní àpọ́nlé àti ọlá pẹ̀lú ìbẹ̀rù Ọlọhun ti O gbọnngbọn, àti pé ẹni tí ó bá jẹ́ olùbẹ̀rù Ọlọhun yóò ní oore nínú ayé àti ipò gíga nínú ọ̀run.",
+    "Àlàyé ọlá Anabi Ọlọhun Yūsuf, ki ọla maa ba a, nítorí ó kó ìwà ọlọ́lá pọ̀ mọ́ ọlá jíjẹ́ Anabi àti ọlá ìran, a sì fi ọlá ìmọ̀ ìtumọ̀ àlá àti agbára rẹ̀ nínú ìṣàkóso kún un.",
+    "Àlàyé ọlá ìmọ̀ àti pé ó lọ́lá ju ìran, ọlá ìdílé, ipò àti owó lọ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ènìyàn máa ń ní ọlá pẹ̀lú ọlá àwọn bàbá rẹ̀ àti ìdílé rẹ̀ bí wọ́n bá jẹ́ olùbẹ̀rù Ọlọhun, tí òun náà sì wà ní irú wọn àti ọ̀nà wọn.",
+    "Àwọn tí wọ́n ní ìwà ọmọlúàbí àti ìwà ọlọ́lá ní ìgbà àìmọ̀kan ni wọ́n ní in nínú Isilaamu bí wọ́n bá kọ́ àwọn ìdájọ́ Sharia.",
+    "Ìran ní ipa nínú ọlá pẹ̀lú májẹ̀mú ìṣáájú; nítorí èyí ni Banū Hāshim fi jẹ́ ẹni rere jùlọ nínú àwọn ènìyàn tí wọ́n sì lọ́lá jùlọ ní ìran, nítorí náà ni Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, tí ó jẹ́ ẹ̀dá tí ó lọ́lá jùlọ, fi wá láti inú ìran wọn; bí kì í bá ṣe pé ẹ̀ka yìí nínú àwọn ọmọ Ādam ni ẹ̀ka tí ó lọ́lá jùlọ, Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kì bá tí sí nínú rẹ̀; nítorí a kì í rán Òjíṣẹ́ àyàfi nínú àwọn ẹ̀ka tí ó lọ́lá jùlọ àti àwọn ìran tí ó ga jùlọ.",
+    "Hadiisi náà ṣàlàyé àwọn ìpín àwọn ènìyàn àti ọlá ìran wọn, àti pé nínú àwọn ìran ni èyí tí ó lọ́lá àti èyí tí ó kéré sí bẹ́ẹ̀.",
+    "A máa ń ka ọlá ìran sí bí a bá fi ìbẹ̀rù Ọlọhun kún un, bí bẹ́ẹ̀ kọ́, rárá.",
+    "Ènìyàn máa ń ní àpọ́nlé àti ọlá pẹ̀lú ìbẹ̀rù Ọlọhun ti O gbọnngbọn, àti pé ẹni tí ó bá jẹ́ olùbẹ̀rù Ọlọhun yóò ní oore nínú ayé àti ipò gíga nínú ọ̀run.",
+    "Àlàyé ọlá Anabi Ọlọhun Yūsuf, ki ọla maa ba a, nítorí ó kó ìwà ọlọ́lá pọ̀ mọ́ ọlá jíjẹ́ Anabi àti ọlá ìran, a sì fi ọlá ìmọ̀ ìtumọ̀ àlá àti agbára rẹ̀ nínú ìṣàkóso kún un.",
+    "Àlàyé ọlá ìmọ̀ àti pé ó lọ́lá ju ìran, ọlá ìdílé, ipò àti owó lọ."
+   ],
+   "backSentences": [
+    "A person is honoured by the honour of his fathers and his clan if they were pious and he is in their mould and on their way.",
+    "The people of manliness and noble morals in the Jahiliyyah are their people in Islam if they learn the rulings of the Sharia.",
+    "Lineage has an effect on merit with the previous condition; and for this the Banu Hashim were the best of people and the noblest in lineage, and so the Messenger of Allah, peace and blessings of Allah be upon him, the noblest of creation, is of their descent; were this branch of the children of Adam not the noblest branch, the Prophet, peace and blessings of Allah be upon him, would not have been in it; for the Messenger is only sent in the noblest branches and the highest lineages.",
+    "The hadith explained the classes of people and the honour of their descent and lineages, and that among lineages some are noble and some less than that.",
+    "The honour of lineage counts if piety and fear of Allah are joined to it, and otherwise not.",
+    "A person is honoured and ennobled by the fear of Allah, the Mighty and Majestic, and whoever is pious has good in this world and a high rank in the Hereafter.",
+    "Explaining the merit of the Prophet of Allah Yusuf, peace be upon him, for he combined noble morals with the honour of prophethood and the honour of lineage, and to that was added the honour of knowledge in interpreting dreams and his ability in managing affairs.",
+    "Explaining the merit of knowledge and that it is better than lineage, ancestry, rank and wealth."
+   ],
+   "backTranslation": "A person is honoured by the honour of his fathers and his clan if they were pious and he is in their mould and on their way. The people of manliness and noble morals in the Jahiliyyah are their people in Islam if they learn the rulings of the Sharia. Lineage has an effect on merit with the previous condition; and for this the Banu Hashim were the best of people and the noblest in lineage, and so the Messenger of Allah, peace and blessings of Allah be upon him, the noblest of creation, is of their descent; were this branch of the children of Adam not the noblest branch, the Prophet, peace and blessings of Allah be upon him, would not have been in it; for the Messenger is only sent in the noblest branches and the highest lineages. The hadith explained the classes of people and the honour of their descent and lineages, and that among lineages some are noble and some less than that. The honour of lineage counts if piety and fear of Allah are joined to it, and otherwise not. A person is honoured and ennobled by the fear of Allah, the Mighty and Majestic, and whoever is pious has good in this world and a high rank in the Hereafter. Explaining the merit of the Prophet of Allah Yusuf, peace be upon him, for he combined noble morals with the honour of prophethood and the honour of lineage, and to that was added the honour of knowledge in interpreting dreams and his ability in managing affairs. Explaining the merit of knowledge and that it is better than lineage, ancestry, rank and wealth.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.islam",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet Yusuf), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3073:benefits",
+   "hadith": "3073",
+   "field": "benefits",
+   "ar": [
+    "استحباب التبشير بالخير كما فعل رسول الله صلى الله عليه وسلم حيث بشر أصحابه الثلاثة بالجنة.",
+    "حرص الصحابة على ملازمة الرسول -صلى الله عليه وسلم-.",
+    "بيان فضائل أبي بكر وعمر وعثمان -رضي الله عنهم- وأنهم من أهل الجنة.",
+    "الحديث من دلائل النبوة؛ فقد أخبر رسول الله -صلى الله عليه وسلم- عثمان -رضي الله عنهم- بما سيصيب فوقع ما أخبر به رسول الله -صلى الله عليه وسلم-.",
+    "جواز رجاء الإنسان الخير لأهله وأخيه.",
+    "اشتمل الحديث على آداب الاستئذان؛ منها:لابد من الاستئذان قبل الدخول على الناس، ينبغي أن يكون الاستئذان بحسن أدب، ذكر الاسم عند الاستئذان،فلا يدخل المستأذن حتى يؤذن له.",
+    "جواز التبرع بخدمة الآخرين.",
+    "استحباب الجلوس عن يمين المقيم في المكان؛ لأنها أشرف الجهات.",
+    "جواز الجلوس إذا دخل مكانا حيث يجد فراغا.",
+    "تأويل سعيد بن المسيب -رحمه الله-، فأولتها قبورهم فيه وقوع التأويل في اليقظة، وهو ما يسمى الفراسة، ومراده اجتماع الصاحبين مع النبي -صلى الله عليه وسلم- في الدفن، وانفراد عثمان عنهم في البقيع، وفي الحديث تأويل آخر وهو دخولهم بهذا الترتيب مؤول بترتيبهم بعده في الخلافة.",
+    "الصبر على توقيع المصيبة، وحمد الله تعالى على السراء والضراء.",
+    "من استُعْمِل على أمر لاينبغي له التصرف بشيء إلا بإذن مُستعمِلِه.",
+    "حديث الآحاد الصحيح حجة بنفسه في العقيدة والأحكام الشرعية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3073",
+   "sentences": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti fi oore ṣe ìró ìdùnnú, gẹ́gẹ́ bí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ti ṣe nígbà tí ó fún àwọn alábàárìn rẹ̀ mẹ́ta ní ìró ìdùnnú Alujanna.",
+    "Ìtara àwọn Saabe láti máa wà pẹ̀lú Òjíṣẹ́ náà, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Àlàyé àwọn ọlá Abu Bakr, Umar àti Uthmān, kí Ọlọhun yọnu si wọn, àti pé wọ́n wà lára àwọn ará Alujanna.",
+    "Hadiisi náà wà lára àwọn ẹ̀rí jíjẹ́ Anabi;",
+    "nítorí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fún Uthmān, kí Ọlọhun yọnu si i, nípa ohun tí yóò ṣẹlẹ̀ sí i, ohun tí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, sọ sì ṣẹlẹ̀.",
+    "Ìyọ̀ǹda kí ènìyàn retí oore fún ará ilé rẹ̀ àti arákùnrin rẹ̀.",
+    "Hadiisi náà kó àwọn ẹ̀kọ́ ìwà ti títọrọ ìyọ̀ǹda sínú;",
+    "lára wọn ni: dandan ni láti tọrọ ìyọ̀ǹda ṣáájú wíwọlé tọ àwọn ènìyàn lọ; ó yẹ kí títọrọ ìyọ̀ǹda wà pẹ̀lú ẹ̀kọ́ ìwà rere; dídárúkọ ara ẹni nígbà títọrọ ìyọ̀ǹda; ẹni tí ń tọrọ ìyọ̀ǹda kò sì ní wọlé títí a ó fi yọ̀ǹda fún un.",
+    "Ìyọ̀ǹda fífínnúfíndọ̀ sin àwọn ẹlòmíràn.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti jókòó sí apá ọ̀tún ẹni tí ó wà níbẹ̀;",
+    "nítorí pé òun ni apá tí ó lọ́lá jùlọ.",
+    "Ìyọ̀ǹda jíjókòó síbi tí ènìyàn bá ti rí àyè nígbà tí ó bá wọ ibì kan.",
+    "Ìtumọ̀ Saʿīd ọmọ al-Musayyib, kí Ọlọhun kẹ́ ẹ: «mo túmọ̀ rẹ̀ sí àwọn sàréè wọn», nínú rẹ̀ ni pé ìtumọ̀ máa ń ṣẹlẹ̀ nígbà tí ènìyàn wà lójúfò, èyí tí a ń pè ní firāsah; ohun tí ó ń gbà lérò ni pípapọ̀ àwọn alábàárìn méjèèjì pẹ̀lú Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, nínú sísin, àti dídá Uthmān yà kúrò lọ́dọ̀ wọn ní al-Baqīʿ; ìtumọ̀ mìíràn sì wà nínú hadiisi náà: wíwọlé wọn ní ètò yìí ni a túmọ̀ sí ètò wọn lẹ́yìn rẹ̀ nínú khilāfah.",
+    "Sùúrù nígbà tí àdánwò bá ṣẹlẹ̀, àti dídúpẹ́ fún Ọlọhun ti ọla Rẹ ga nínú ìdẹ̀ra àti ìnira.",
+    "Ẹni tí a bá yàn sí ọ̀rọ̀ kan kò gbọdọ̀ ṣe ohunkóhun àyàfi pẹ̀lú ìyọ̀ǹda ẹni tí ó yàn án.",
+    "Hadiisi āḥād tí ó fìdí múlẹ̀ jẹ́ ẹ̀rí fúnra rẹ̀ nínú ìgbàgbọ́ àti àwọn ìdájọ́ Sharia."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti fi oore ṣe ìró ìdùnnú, gẹ́gẹ́ bí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ti ṣe nígbà tí ó fún àwọn alábàárìn rẹ̀ mẹ́ta ní ìró ìdùnnú Alujanna.",
+    "Ìtara àwọn Saabe láti máa wà pẹ̀lú Òjíṣẹ́ náà, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Àlàyé àwọn ọlá Abu Bakr, Umar àti Uthmān, kí Ọlọhun yọnu si wọn, àti pé wọ́n wà lára àwọn ará Alujanna.",
+    "Hadiisi náà wà lára àwọn ẹ̀rí jíjẹ́ Anabi; nítorí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, sọ fún Uthmān, kí Ọlọhun yọnu si i, nípa ohun tí yóò ṣẹlẹ̀ sí i, ohun tí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, sọ sì ṣẹlẹ̀.",
+    "Ìyọ̀ǹda kí ènìyàn retí oore fún ará ilé rẹ̀ àti arákùnrin rẹ̀.",
+    "Hadiisi náà kó àwọn ẹ̀kọ́ ìwà ti títọrọ ìyọ̀ǹda sínú; lára wọn ni: dandan ni láti tọrọ ìyọ̀ǹda ṣáájú wíwọlé tọ àwọn ènìyàn lọ; ó yẹ kí títọrọ ìyọ̀ǹda wà pẹ̀lú ẹ̀kọ́ ìwà rere; dídárúkọ ara ẹni nígbà títọrọ ìyọ̀ǹda; ẹni tí ń tọrọ ìyọ̀ǹda kò sì ní wọlé títí a ó fi yọ̀ǹda fún un.",
+    "Ìyọ̀ǹda fífínnúfíndọ̀ sin àwọn ẹlòmíràn.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti jókòó sí apá ọ̀tún ẹni tí ó wà níbẹ̀; nítorí pé òun ni apá tí ó lọ́lá jùlọ.",
+    "Ìyọ̀ǹda jíjókòó síbi tí ènìyàn bá ti rí àyè nígbà tí ó bá wọ ibì kan.",
+    "Ìtumọ̀ Saʿīd ọmọ al-Musayyib, kí Ọlọhun kẹ́ ẹ: «mo túmọ̀ rẹ̀ sí àwọn sàréè wọn», nínú rẹ̀ ni pé ìtumọ̀ máa ń ṣẹlẹ̀ nígbà tí ènìyàn wà lójúfò, èyí tí a ń pè ní firāsah; ohun tí ó ń gbà lérò ni pípapọ̀ àwọn alábàárìn méjèèjì pẹ̀lú Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, nínú sísin, àti dídá Uthmān yà kúrò lọ́dọ̀ wọn ní al-Baqīʿ; ìtumọ̀ mìíràn sì wà nínú hadiisi náà: wíwọlé wọn ní ètò yìí ni a túmọ̀ sí ètò wọn lẹ́yìn rẹ̀ nínú khilāfah.",
+    "Sùúrù nígbà tí àdánwò bá ṣẹlẹ̀, àti dídúpẹ́ fún Ọlọhun ti ọla Rẹ ga nínú ìdẹ̀ra àti ìnira.",
+    "Ẹni tí a bá yàn sí ọ̀rọ̀ kan kò gbọdọ̀ ṣe ohunkóhun àyàfi pẹ̀lú ìyọ̀ǹda ẹni tí ó yàn án.",
+    "Hadiisi āḥād tí ó fìdí múlẹ̀ jẹ́ ẹ̀rí fúnra rẹ̀ nínú ìgbàgbọ́ àti àwọn ìdájọ́ Sharia."
+   ],
+   "backSentences": [
+    "The recommendation of giving glad tidings of good, as the Messenger of Allah, peace and blessings of Allah be upon him, did when he gave his three Companions glad tidings of Paradise.",
+    "The eagerness of the Companions to stay close to the Messenger, peace and blessings of Allah be upon him.",
+    "Explaining the merits of Abu Bakr, Umar and Uthman, may Allah be pleased with them, and that they are among the people of Paradise.",
+    "The hadith is among the proofs of prophethood;",
+    "for the Messenger of Allah, peace and blessings of Allah be upon him, told Uthman, may Allah be pleased with him, of what would befall him, and what the Messenger of Allah, peace and blessings of Allah be upon him, foretold happened.",
+    "The permissibility of a person's hoping good for his family and his brother.",
+    "The hadith contains the manners of asking permission;",
+    "among them: one must ask permission before entering upon people; asking permission should be with good manners; mentioning one's name when asking permission; and the one asking does not enter until he is given permission.",
+    "The permissibility of volunteering to serve others.",
+    "The recommendation of sitting to the right of the one staying in the place;",
+    "because it is the noblest side.",
+    "The permissibility of sitting, when one enters a place, where one finds a space.",
+    "The interpretation of Said ibn al-Musayyib, may Allah have mercy on him, «I interpreted it as their graves», shows that interpretation happens while awake, which is called insight; his meaning is the two companions being together with the Prophet, peace and blessings of Allah be upon him, in burial, and Uthman being apart from them in al-Baqi; and in the hadith is another interpretation: their entering in this order is interpreted as their order after him in the caliphate.",
+    "Patience when affliction occurs, and praising Allah the Exalted in prosperity and adversity.",
+    "Whoever is placed over a matter should not dispose of anything except with the permission of the one who placed him.",
+    "The authentic solitary hadith is a proof in itself in creed and in the rulings of the Sharia."
+   ],
+   "backTranslation": "The recommendation of giving glad tidings of good, as the Messenger of Allah, peace and blessings of Allah be upon him, did when he gave his three Companions glad tidings of Paradise. The eagerness of the Companions to stay close to the Messenger, peace and blessings of Allah be upon him. Explaining the merits of Abu Bakr, Umar and Uthman, may Allah be pleased with them, and that they are among the people of Paradise. The hadith is among the proofs of prophethood; for the Messenger of Allah, peace and blessings of Allah be upon him, told Uthman, may Allah be pleased with him, of what would befall him, and what the Messenger of Allah, peace and blessings of Allah be upon him, foretold happened. The permissibility of a person's hoping good for his family and his brother. The hadith contains the manners of asking permission; among them: one must ask permission before entering upon people; asking permission should be with good manners; mentioning one's name when asking permission; and the one asking does not enter until he is given permission. The permissibility of volunteering to serve others. The recommendation of sitting to the right of the one staying in the place; because it is the noblest side. The permissibility of sitting, when one enters a place, where one finds a space. The interpretation of Said ibn al-Musayyib, may Allah have mercy on him, «I interpreted it as their graves», shows that interpretation happens while awake, which is called insight; his meaning is the two companions being together with the Prophet, peace and blessings of Allah be upon him, in burial, and Uthman being apart from them in al-Baqi; and in the hadith is another interpretation: their entering in this order is interpreted as their order after him in the caliphate. Patience when affliction occurs, and praising Allah the Exalted in prosperity and adversity. Whoever is placed over a matter should not dispose of anything except with the permission of the one who placed him. The authentic solitary hadith is a proof in itself in creed and in the rulings of the Sharia.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -3797,6 +4215,14 @@
   {
    "id": "3058:sharh",
    "reason": "Sentence 1 quotes, in parentheses, «إذا ودع رجلا» and «أخذ بيده فلا يدعها», the words of another narration («وهذا ما جاء في بعض الروايات»), a hadith with no number in our data: translating them would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3059:sharh",
+   "reason": "Sentence 8 quotes «إذا قمت إلى الصلاة فأسبغ الوضوء، ثم استقبل القبلة، فكبر، ثم اقرأ ما تيسر معك من القرآن، ثم اركع» (the hadith of the man who prayed badly), which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near ids 3185, 10901): a hadith with no number here; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3073:sharh",
+   "reason": "Sentence 14 brings, unquoted, the Prophet's own words «ذهبت أنا وأبو بكر وعمر، وجئت أنا وأبو بكر وعمر», a hadith with no number in our data: translating it would translate a hadith (CLAUDE.md §1); decision 37, as 2935:sharh. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
