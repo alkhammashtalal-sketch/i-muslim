@@ -1174,6 +1174,312 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3021:sharh",
+   "hadith": "3021",
+   "field": "sharh",
+   "ar": "سأل عمر بن الخطاب رضي الله عنه النبي صلى الله عليه وسلم : إن أصابت أحدهم الجنابة من أول الليل، بأن جامع امرأته ولو لم ينزل أو احتلم، فهل يرقد أي ينام وهو جنب؟ فأذن لهم صلى الله عليه وسلم بذلك، على أن يخفف هذا الحدث الأكبر بالوضوء الشرعي؛ وحينئذ لا بأس من النوم مع الجنابة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3021",
+   "sentences": [
+    "عمر بن خطاب رضی الله عنه له نبي صلی الله علیه وسلم څخه وپوښتل: که په یوه کس باندې د شپې په پیل کې جنابت راشي، په دې ډول چې له خپلې مېرمنې سره جماع وکړي که څه هم انزال ونه شي، یا احتلام شي، آیا هغه کولی شي چې څملي، یعنې ویده شي، په داسې حال کې چې جنب وي؟",
+    "نو هغه صلی الله علیه وسلم دوی ته اجازه ورکړه، په دې شرط چې دا لوی حدث په شرعي اودس سره سپک کړي؛",
+    "او په دې وخت کې د جنابت سره په خوب کې هیڅ باک نشته."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "عمر بن خطاب رضی الله عنه له نبي صلی الله علیه وسلم څخه وپوښتل: که په یوه کس باندې د شپې په پیل کې جنابت راشي، په دې ډول چې له خپلې مېرمنې سره جماع وکړي که څه هم انزال ونه شي، یا احتلام شي، آیا هغه کولی شي چې څملي، یعنې ویده شي، په داسې حال کې چې جنب وي؟ نو هغه صلی الله علیه وسلم دوی ته اجازه ورکړه، په دې شرط چې دا لوی حدث په شرعي اودس سره سپک کړي؛ او په دې وخت کې د جنابت سره په خوب کې هیڅ باک نشته.",
+   "backSentences": [
+    "Umar ibn al-Khattab, may Allah be pleased with him, asked the Prophet, peace and blessings of Allah be upon him: if one of them is struck by major impurity at the beginning of the night, by having intercourse with his wife even without ejaculation, or by a wet dream, may he lie down, that is, sleep, while he is in major impurity?",
+    "So he, peace and blessings of Allah be upon him, permitted them that, on condition that this major ritual impurity is lightened by the lawful ablution;",
+    "and then there is no harm in sleeping in major impurity."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, may Allah be pleased with him, asked the Prophet, peace and blessings of Allah be upon him: if one of them is struck by major impurity at the beginning of the night, by having intercourse with his wife even without ejaculation, or by a wet dream, may he lie down, that is, sleep, while he is in major impurity? So he, peace and blessings of Allah be upon him, permitted them that, on condition that this major ritual impurity is lightened by the lawful ablution; and then there is no harm in sleeping in major impurity.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3021:benefits",
+   "hadith": "3021",
+   "field": "benefits",
+   "ar": [
+    "حرص الصحابة -رضي الله عنهم- على السؤال عمَّا تدعو له الحاجة.",
+    "غسل الجنابة ليس على الفور، وإنما يتضيق عند القيام إلى الصلاة.",
+    "الكمال أن لا ينام الجنب حتى يغتسل؛ لأن الاكتفاء بالوضوء رخصة.",
+    "مشروعية الوضوء قبل النوم للجنب، إذا لم يغتسل.",
+    "جواز نوم الجنب قبل الغسل إذا توضأ.",
+    "كراهة نوم الجنب بلا غسل ولا وضوء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3021",
+   "sentences": [
+    "د صحابه وو رضی الله عنهم لېوالتیا چې د هغه څه په اړه پوښتنه وکړي چې اړتیا ورته رابلي.",
+    "د جنابت غسل سمدستي نه دی، بلکې د لمانځه لپاره د درېدو پر مهال لازمېږي.",
+    "کمال دا دی چې جنب تر هغه ویده نه شي تر څو غسل وکړي؛",
+    "ځکه پر اودس بسنه کول رخصت دی.",
+    "د جنب لپاره له خوب مخکې د اودس مشروعیت، که غسل یې نه وي کړی.",
+    "د جنب له غسل مخکې د خوب جواز که اودس یې کړی وي.",
+    "د جنب له غسل او اودس پرته د خوب کراهت."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "د صحابه وو رضی الله عنهم لېوالتیا چې د هغه څه په اړه پوښتنه وکړي چې اړتیا ورته رابلي.",
+    "د جنابت غسل سمدستي نه دی، بلکې د لمانځه لپاره د درېدو پر مهال لازمېږي.",
+    "کمال دا دی چې جنب تر هغه ویده نه شي تر څو غسل وکړي؛ ځکه پر اودس بسنه کول رخصت دی.",
+    "د جنب لپاره له خوب مخکې د اودس مشروعیت، که غسل یې نه وي کړی.",
+    "د جنب له غسل مخکې د خوب جواز که اودس یې کړی وي.",
+    "د جنب له غسل او اودس پرته د خوب کراهت."
+   ],
+   "backSentences": [
+    "The eagerness of the Companions, may Allah be pleased with them, to ask about what need calls for.",
+    "The bath for major impurity is not immediate; rather it becomes binding when standing up for the prayer.",
+    "Perfection is that the one in major impurity does not sleep until he has bathed;",
+    "because being content with ablution is a concession.",
+    "The legitimacy of ablution before sleep for the one in major impurity, if he has not bathed.",
+    "The permissibility of the one in major impurity sleeping before the bath if he has made ablution.",
+    "It is disliked for the one in major impurity to sleep without a bath and without ablution."
+   ],
+   "backTranslation": "The eagerness of the Companions, may Allah be pleased with them, to ask about what need calls for. The bath for major impurity is not immediate; rather it becomes binding when standing up for the prayer. Perfection is that the one in major impurity does not sleep until he has bathed; because being content with ablution is a concession. The legitimacy of ablution before sleep for the one in major impurity, if he has not bathed. The permissibility of the one in major impurity sleeping before the bath if he has made ablution. It is disliked for the one in major impurity to sleep without a bath and without ablution.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.sahabah",
+    "s.salah",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3026:sharh",
+   "hadith": "3026",
+   "field": "sharh",
+   "ar": "لم يكن النبي صلى الله عليه وسلم يستلم من الأركان الأربعة للكعبة إلا الركن الأسود والركن اليماني، فللبيت أربعة أركان، فللركن الشرقي منها فضيلتان:\n1. كونه على قواعد إبراهيم.\n2. وكون الحجر الأسود فيه. والركن اليماني له فضيلة واحدة، وهو كونه على قواعد إبراهيم. \nوليس للشامي والعراقي شيء من هذا، فإن تأسيسهما خارج عن أساس إبراهيم حيث أخرج الحجر من الكعبة من جهتهما؛ ولهذا فإنه يشرع استلام الحجر الأسود وتقبيله، ويشرع استلام الركن اليماني بلا تقبيل، ولا يشرع في حق الركنين الباقيين استلام ولا تقبيل، والشرع مبناه على الاتباع، لا على الإحداث والابتداع، ولله في شرعه حكم وأسرار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3026",
+   "sentences": [
+    "نبي صلی الله علیه وسلم به د کعبې له څلورو کونجونو څخه پرته د تور ډبرې له کونج او یماني کونج څخه بل ته لاس نه وروړ؛ کور څلور کونجونه لري، او له هغو څخه ختیځ کونج دوه فضیلتونه لري:",
+    "1.",
+    "دا چې د ابراهیم پر بنسټونو دی.",
+    "2.",
+    "او دا چې تور ډبره پکې ده.",
+    "او یماني کونج یو فضیلت لري، او هغه دا چې د ابراهیم پر بنسټونو دی.",
+    "او شامي او عراقي کونجونه له دې څخه هیڅ نه لري، ځکه د هغو بنسټ د ابراهیم له بنسټ بهر دی، ځکه چې حِجر د هغو له خوا له کعبې بهر پاتې شوی؛",
+    "له همدې امله د تور ډبرې لمس او ښکلول مشروع دي، او د یماني کونج لمس پرته له ښکلولو مشروع دی، او د پاتې دوو کونجونو په اړه نه لمس مشروع دی او نه ښکلول؛ شریعت پر پیروۍ ولاړ دی، نه پر نوښت او بدعت، او الله په خپل شریعت کې حکمتونه او رازونه لري."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    6
+   ],
+   "text": "نبي صلی الله علیه وسلم به د کعبې له څلورو کونجونو څخه پرته د تور ډبرې له کونج او یماني کونج څخه بل ته لاس نه وروړ؛ کور څلور کونجونه لري، او له هغو څخه ختیځ کونج دوه فضیلتونه لري:\n\n1. دا چې د ابراهیم پر بنسټونو دی.\n\n2. او دا چې تور ډبره پکې ده. او یماني کونج یو فضیلت لري، او هغه دا چې د ابراهیم پر بنسټونو دی.\n\nاو شامي او عراقي کونجونه له دې څخه هیڅ نه لري، ځکه د هغو بنسټ د ابراهیم له بنسټ بهر دی، ځکه چې حِجر د هغو له خوا له کعبې بهر پاتې شوی؛ له همدې امله د تور ډبرې لمس او ښکلول مشروع دي، او د یماني کونج لمس پرته له ښکلولو مشروع دی، او د پاتې دوو کونجونو په اړه نه لمس مشروع دی او نه ښکلول؛ شریعت پر پیروۍ ولاړ دی، نه پر نوښت او بدعت، او الله په خپل شریعت کې حکمتونه او رازونه لري.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, used to touch, of the four corners of the Kaaba, only the corner of the Black Stone and the Yemeni corner; the House has four corners, and the eastern corner of them has two merits:",
+    "1.",
+    "That it is on the foundations of Ibrahim.",
+    "2.",
+    "And that the Black Stone is in it.",
+    "And the Yemeni corner has one merit, which is that it is on the foundations of Ibrahim.",
+    "And the Syrian and the Iraqi corners have none of this, for their foundation is outside the foundation of Ibrahim, since al-Hijr was left outside the Kaaba on their side;",
+    "and for this it is legislated to touch the Black Stone and kiss it, and it is legislated to touch the Yemeni corner without kissing, and for the two remaining corners neither touching nor kissing is legislated; the Sharia is built on following, not on innovating and inventing, and Allah has wisdoms and secrets in His Sharia."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, used to touch, of the four corners of the Kaaba, only the corner of the Black Stone and the Yemeni corner; the House has four corners, and the eastern corner of them has two merits: 1. That it is on the foundations of Ibrahim. 2. And that the Black Stone is in it. And the Yemeni corner has one merit, which is that it is on the foundations of Ibrahim. And the Syrian and the Iraqi corners have none of this, for their foundation is outside the foundation of Ibrahim, since al-Hijr was left outside the Kaaba on their side; and for this it is legislated to touch the Black Stone and kiss it, and it is legislated to touch the Yemeni corner without kissing, and for the two remaining corners neither touching nor kissing is legislated; the Sharia is built on following, not on innovating and inventing, and Allah has wisdoms and secrets in His Sharia.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3026:benefits",
+   "hadith": "3026",
+   "field": "benefits",
+   "ar": [
+    "استحباب استلام الركنين اليمانيين.",
+    "عدم مشروعية استلام غير الركنين اليمانيين من أركان الكعبة ولا غيرها من المقدسات.",
+    "السنة كما تكون في الأفعال تكون كذلك في المتروكات، فإذا وُجِد سبب الفعل في عهد النبي -صلى الله عليه وسلم-  فلم يفعل؛ دل هذا على أن السنة تركه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3026",
+   "sentences": [
+    "د دواړو یماني کونجونو د لمس استحباب.",
+    "د کعبې له کونجونو او نورو سپېڅلو ځایونو څخه د دواړو یماني کونجونو پرته د بل لمس نه مشروعیت.",
+    "سنت لکه څنګه چې په کړنو کې وي، همداسې په پرېښودل شویو کارونو کې هم وي؛ نو که د نبي صلی الله علیه وسلم په زمانه کې د یو کار سبب موجود و او هغه ونه کړ؛",
+    "دا ښيي چې سنت یې پرېښودل دي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "د دواړو یماني کونجونو د لمس استحباب.",
+    "د کعبې له کونجونو او نورو سپېڅلو ځایونو څخه د دواړو یماني کونجونو پرته د بل لمس نه مشروعیت.",
+    "سنت لکه څنګه چې په کړنو کې وي، همداسې په پرېښودل شویو کارونو کې هم وي؛ نو که د نبي صلی الله علیه وسلم په زمانه کې د یو کار سبب موجود و او هغه ونه کړ؛ دا ښيي چې سنت یې پرېښودل دي."
+   ],
+   "backSentences": [
+    "The recommendation of touching the two Yemeni corners.",
+    "That touching other than the two Yemeni corners, of the corners of the Kaaba or of other sacred places, is not legislated.",
+    "The Sunnah, as it is in deeds, is likewise in things left undone; so if the cause of an act existed in the time of the Prophet, peace and blessings of Allah be upon him, and he did not do it;",
+    "this shows that the Sunnah is to leave it."
+   ],
+   "backTranslation": "The recommendation of touching the two Yemeni corners. That touching other than the two Yemeni corners, of the corners of the Kaaba or of other sacred places, is not legislated. The Sunnah, as it is in deeds, is likewise in things left undone; so if the cause of an act existed in the time of the Prophet, peace and blessings of Allah be upon him, and he did not do it; this shows that the Sunnah is to leave it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3034:sharh",
+   "hadith": "3034",
+   "field": "sharh",
+   "ar": "أنَّ النبي صلى الله عليه وسلم أفاض من عرفة فسمع وراءه صوتًا شديدًا وضربًا وزجرًا للإبل وأصواتًا للإبل، وكان هذا المشهد من الناس نتيجة ما تعودوه زمن الجاهلية؛ لأنهم كانوا في أيام الجاهلية إذا دفعوا من عرفة أسرعوا إسراعًا عظيمًا يبادرون النهار قبل أن يظلم الجو، فكانوا يضربون الإبل ضربًا شديدًا، فأشار النبي صلى الله عليه وسلم إليهم بسوطه، وقال: أيها الناس الزموا الطمأنينة والهدوء، فإن البر والخير ليس بالإسراع والإيضاع وهو نوع من السير سريع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3034",
+   "sentences": [
+    "دا چې نبي صلی الله علیه وسلم روان شو له «عرفة فسمع وراءه» یو سخت غږ، وهل او د اوښانو شړل او د اوښانو غږونه، او د خلکو دا منظره د هغه څه پایله وه چې د جاهلیت په وخت کې یې عادت کړی و؛",
+    "ځکه هغوی به د جاهلیت په ورځو کې کله چې له عرفات څخه راروان شول، ډېر په بیړه تلل، له ورځې سره یې سیالي کوله مخکې له دې چې هوا تیاره شي، او اوښان به یې ډېر سخت وهل؛ نو نبي صلی الله علیه وسلم هغوی ته په خپلې قمچینې اشاره وکړه او ویې ویل: اې خلکو، پر آرامۍ او سکون ټینګ اوسئ، ځکه نېکي او خیر په بیړه او ایضاع کې نه دي، او ایضاع د تګ یو ګړندی ډول دی."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "دا چې نبي صلی الله علیه وسلم روان شو له «عرفة فسمع وراءه» یو سخت غږ، وهل او د اوښانو شړل او د اوښانو غږونه، او د خلکو دا منظره د هغه څه پایله وه چې د جاهلیت په وخت کې یې عادت کړی و؛ ځکه هغوی به د جاهلیت په ورځو کې کله چې له عرفات څخه راروان شول، ډېر په بیړه تلل، له ورځې سره یې سیالي کوله مخکې له دې چې هوا تیاره شي، او اوښان به یې ډېر سخت وهل؛ نو نبي صلی الله علیه وسلم هغوی ته په خپلې قمچینې اشاره وکړه او ویې ویل: اې خلکو، پر آرامۍ او سکون ټینګ اوسئ، ځکه نېکي او خیر په بیړه او ایضاع کې نه دي، او ایضاع د تګ یو ګړندی ډول دی.",
+   "backSentences": [
+    "That the Prophet, peace and blessings of Allah be upon him, set out from «عرفة فسمع وراءه» a loud sound, beating and driving of the camels and the cries of camels, and this scene from the people was the result of what they had grown used to in the time of ignorance;",
+    "because in the days of ignorance, when they set out from Arafah, they hurried greatly, racing the daylight before the air grew dark, and they would beat the camels hard; so the Prophet, peace and blessings of Allah be upon him, pointed to them with his whip and said: O people, keep to calm and quiet, for righteousness and good are not in hurrying and in al-idaa', which is a fast kind of travel."
+   ],
+   "backTranslation": "That the Prophet, peace and blessings of Allah be upon him, set out from «عرفة فسمع وراءه» a loud sound, beating and driving of the camels and the cries of camels, and this scene from the people was the result of what they had grown used to in the time of ignorance; because in the days of ignorance, when they set out from Arafah, they hurried greatly, racing the daylight before the air grew dark, and they would beat the camels hard; so the Prophet, peace and blessings of Allah be upon him, pointed to them with his whip and said: O people, keep to calm and quiet, for righteousness and good are not in hurrying and in al-idaa', which is a fast kind of travel.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "عرفة فسمع وراءه"
+   ],
+   "keptMore": [
+    {
+     "ar": "عرفة فسمع وراءه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3034:benefits",
+   "hadith": "3034",
+   "field": "benefits",
+   "ar": [
+    "شفقة الرسول -صلى الله عليه وسلم- بأمته؛ فقد نهاهم عن الإسراع لئلا يتعبوا أنفسهم مع بُعد المسافة.",
+    "استحباب التأني والخشوع عند أداء العبادات.",
+    "أن ثواب العبادة إنما يكون بقدر الخشوع وحضور القلب فيها.",
+    "تكلف الإسراع في السير ليس مما يتقرب إلى الله به.",
+    "أنَّ البر ليس بالعجلة وإنما هو بالخضوع والخشوع والاستكانة لمن لا يخفى عليه شيء في الأرض ولا في السماء.",
+    "الهدوء والسكينة أعون على حضور القلب.",
+    "الحكمة في النهي عن الإسراع في قصد العبادة ما يفضي إليه الإسراع من التزاحم والتدافع وأذية المسلمين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3034",
+   "sentences": [
+    "پر خپل امت د رسول صلی الله علیه وسلم شفقت؛",
+    "ځکه هغه دوی له بیړې منع کړل چې د مسافې د لرې والي سره ځانونه ستړي نه کړي.",
+    "د عبادتونو د ادا کولو پر مهال د ورو والي او خشوع استحباب.",
+    "دا چې د عبادت ثواب یوازې د هغه د خشوع او د زړه د حضور په اندازه وي.",
+    "په تګ کې د بیړې تکلف له هغو شیانو څخه نه دی چې پرې الله ته نږدېوالی کېږي.",
+    "دا چې نېکي په بیړه کې نه ده، بلکې په عاجزۍ، خشوع او ځان ټیټولو کې ده هغه ذات ته چې (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5].",
+    "ارامي او سکون د زړه حضور ته ډېره مرسته کوي.",
+    "د عبادت په قصد کې له بیړې څخه د منع حکمت هغه څه دي چې بیړه ورته رسوي، لکه ګڼه ګوڼه، ټېل وهل او مسلمانانو ته ازار رسول."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "پر خپل امت د رسول صلی الله علیه وسلم شفقت؛ ځکه هغه دوی له بیړې منع کړل چې د مسافې د لرې والي سره ځانونه ستړي نه کړي.",
+    "د عبادتونو د ادا کولو پر مهال د ورو والي او خشوع استحباب.",
+    "دا چې د عبادت ثواب یوازې د هغه د خشوع او د زړه د حضور په اندازه وي.",
+    "په تګ کې د بیړې تکلف له هغو شیانو څخه نه دی چې پرې الله ته نږدېوالی کېږي.",
+    "دا چې نېکي په بیړه کې نه ده، بلکې په عاجزۍ، خشوع او ځان ټیټولو کې ده هغه ذات ته چې (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5].",
+    "ارامي او سکون د زړه حضور ته ډېره مرسته کوي.",
+    "د عبادت په قصد کې له بیړې څخه د منع حکمت هغه څه دي چې بیړه ورته رسوي، لکه ګڼه ګوڼه، ټېل وهل او مسلمانانو ته ازار رسول."
+   ],
+   "backSentences": [
+    "The compassion of the Messenger, peace and blessings of Allah be upon him, for his Ummah;",
+    "for he forbade them to hurry lest they tire themselves with the long distance.",
+    "The recommendation of deliberateness and humility when performing acts of worship.",
+    "That the reward of worship is only according to the humility and the presence of heart in it.",
+    "Straining to hurry in travel is not among the things by which one draws near to Allah.",
+    "That righteousness is not in haste, but in submission, humility and lowliness before the One (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5].",
+    "Calm and tranquillity help more towards presence of heart.",
+    "The wisdom in forbidding hurrying when going to worship is what hurrying leads to of crowding, pushing and harming the Muslims."
+   ],
+   "backTranslation": "The compassion of the Messenger, peace and blessings of Allah be upon him, for his Ummah; for he forbade them to hurry lest they tire themselves with the long distance. The recommendation of deliberateness and humility when performing acts of worship. That the reward of worship is only according to the humility and the presence of heart in it. Straining to hurry in travel is not among the things by which one draws near to Allah. That righteousness is not in haste, but in submission, humility and lowliness before the One (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5]. Calm and tranquillity help more towards presence of heart. The wisdom in forbidding hurrying when going to worship is what hurrying leads to of crowding, pushing and harming the Muslims.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "لا يخفى عليه شيء في الأرض ولا في السماء",
+     "sura": 3,
+     "aya": 5,
+     "whole": false,
+     "translit": "lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā'"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
