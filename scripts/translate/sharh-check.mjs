@@ -675,7 +675,9 @@ export const sharhGlossaryTerms = (ar, text, entries) => [...new Set(sharhTerms(
 /** A text with each of the parts taken out (each replaced by a space). */
 const without = (s, parts) => {
   let t = String(s ?? '')
-  for (const x of parts) if (x) t = t.split(x).join(' ')
+  // the longest first: a kept span inside a longer one of another sentence («خير من الدنيا وما» in «من الجنة، خير من
+  // الدنيا وما», 2967) would otherwise cut the longer one and leave its head as Arabic outside the kept Arabic
+  for (const x of [...parts].sort((a, b) => String(b ?? '').length - String(a ?? '').length)) if (x) t = t.split(x).join(' ')
   return t
 }
 /** Does the text at s[at, at + len) stand inside quotation marks (or, with brackets: true, quotation marks or brackets)? */

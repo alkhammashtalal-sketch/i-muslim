@@ -66,7 +66,10 @@ function writeFile(lang, d) {
   fs.renameSync(tmp, f)
 }
 
-const without = (s, parts) => parts.reduce((t, x) => (x ? t.split(x).join(' ') : t), String(s ?? ''))
+/** Add-on 0072-add238 §2: the weak languages whose remaining rows Opus translates (and Sonnet checks, decision 169). */
+export const TAKEN_OVER = Object.fromEntries(['so', 'yo', 'am', 'ps', 'ml', 'ta', 'ha'].map((l) => [l, 'Claude Opus 5.5']))
+
+const without = (s, parts) => [...parts].sort((a, b) => String(b ?? '').length - String(a ?? '').length).reduce((t, x) => (x ? t.split(x).join(' ') : t), String(s ?? '')) // the longest first (sharh-check.mjs)
 
 /** One row from the translator's chunk entry; A is analyse() of the Arabic. */
 export function buildRow(hadith, field, a, entry, A, gl) {
@@ -174,9 +177,15 @@ async function add(lang, chunkFile) {
   const warnings = []
   const rows = []
   const leaves = []
-  // "_translator": the model that wrote the chunk (the file names it; a chunk by another model is refused)
+  // "_translator": the model that wrote the chunk (the file names it). A chunk by another model is refused, except where
+  // add-on 0072-add238 §2 moved a language to Opus (TAKEN_OVER): its rows then carry their own `translator`, so the
+  // reviewer is chosen against the row's writer (decision 169)
+  let rowTranslator = null
   if (chunk._translator) {
-    if (d.translator && d.translator !== chunk._translator) errors.push(`the file's translator is ${d.translator}, the chunk's ${chunk._translator}`)
+    if (d.translator && d.translator !== chunk._translator) {
+      if (TAKEN_OVER[lang] === chunk._translator) rowTranslator = chunk._translator
+      else errors.push(`the file's translator is ${d.translator}, the chunk's ${chunk._translator}`)
+    }
     d.translator ??= chunk._translator
   } else if (!d.translator) errors.push('the chunk names no "_translator" and the file has none yet')
   for (const [id, entry] of Object.entries(chunk)) {
@@ -203,6 +212,7 @@ async function add(lang, chunkFile) {
     const a = ctx.ar(hadith)
     const A = await analyse(arabicOf(a, field), hadith, a.hadeeth)
     const row = buildRow(hadith, field, a, entry, A, ctx.gl)
+    if (rowTranslator) row.translator = rowTranslator
     const r = await checkSharhRow(row, lang, ctx)
     errors.push(...r.errors)
     warnings.push(...r.warnings)
