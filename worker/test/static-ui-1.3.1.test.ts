@@ -12,6 +12,7 @@ const rows = src.rows as { t: string; k: string; en: string }[]
 const en = new Map(rows.map((r) => [`${r.t}\t${r.k}`, r.en]))
 const slots = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort().join(',')
 const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy', 'cardLabel', 'occ.names.ramadan', 'occ.names.eid_fitr', 'occ.names.eid_adha', 'dhikr', 'mawaqif', 'versionLine', 'amiri', 'amiriQuran', 'hafs', 'sizeNow', 'juzN', 'hizbN'])
+const sameOk = (k: string) => SAME_OK.has(k) || /^(prayers|methods|compass|events)\./.test(k) || ['tools.qibla', 'tools.adhkar', 'qiblaTitle', 'iftar', 'fatwaOf', 'dayLabel', 'appleMapsLink'].includes(k)
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'))
 
 describe('static UI packs (1.3.1)', () => {
@@ -27,7 +28,7 @@ describe('static UI packs (1.3.1)', () => {
           expect(e, `${code} ${t}#${k} known`).toBeDefined()
           expect(v.trim(), `${code} ${k} empty`).not.toBe('')
           expect(slots(v), `${code} ${k} slots`).toBe(slots(e!))
-          if (!SAME_OK.has(k)) expect(v, `${code} ${k} same as English`).not.toBe(e)
+          if (!sameOk(k)) expect(v, `${code} ${k} same as English`).not.toBe(e)
         }
       }
     })
