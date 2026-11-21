@@ -684,3 +684,90 @@
     animation: none;
   }
 }
+
+/* ---- the ask card on paper (decision 265 (أ) §6): build.py's «اسأل «مسلم»» section, `.w.paper` with its inset gold
+ *      frame, padding 22 × 26, the label 600 14 #77581c, the note 13 #5f5242, the question Amiri 26 #6b5a45, «اسأل الآن»
+ *      48 px navy with its gold edge, the round buttons 48 px with a gold edge on the paper. Under the two sky looks
+ *      only; the voice conversation's button and the dots stay (the board has neither: kept, not removed). */
+:root[data-look='sky'] .ask-card,
+:root[data-look='drawn'] .ask-card {
+  --muted: #5f5242;
+  --gold-dark: #77581c;
+  border: 0;
+  border-radius: 28px;
+  background: #f1e6cc url('/art/paper.png') center / 320px;
+  box-shadow: 0 1px 2px rgba(60, 40, 10, 0.18), 0 18px 34px -20px rgba(20, 28, 60, 0.55);
+}
+:root[data-look='sky'] .ask-card::after,
+:root[data-look='drawn'] .ask-card::after {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(167, 127, 51, 0.6);
+  border-radius: 22px;
+  pointer-events: none;
+}
+:root[data-look='sky'] .ask-card:focus-within,
+:root[data-look='drawn'] .ask-card:focus-within {
+  box-shadow: 0 0 0 2px var(--focus), 0 18px 34px -20px rgba(20, 28, 60, 0.55);
+}
+:root[data-look='sky'] .ask-card form,
+:root[data-look='drawn'] .ask-card form {
+  position: relative;
+  z-index: 1;
+  padding: 22px 26px;
+}
+:root[data-look='sky'] .ask-label,
+:root[data-look='drawn'] .ask-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+:root[data-look='sky'] .ask-card textarea,
+:root[data-look='drawn'] .ask-card textarea {
+  font-family: var(--font-text);
+  font-size: 1.625rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #2a1e14;
+}
+:root[data-look='sky'] .ask-card textarea::placeholder,
+:root[data-look='drawn'] .ask-card textarea::placeholder {
+  color: #6b5a45;
+  opacity: 1;
+}
+:root[data-look='sky'] .ask-card .ask-now.send,
+:root[data-look='drawn'] .ask-card .ask-now.send {
+  min-height: 48px;
+  padding: 0 24px;
+  gap: 10px;
+  border: 1px solid rgba(201, 160, 78, 0.9);
+  background: #13306b;
+  color: #f3ead6;
+  font-size: 1rem;
+  font-weight: 700;
+}
+:root[data-look='sky'] .ask-actions .voice-toggle,
+:root[data-look='sky'] .ask-actions .mic-btn,
+:root[data-look='drawn'] .ask-actions .voice-toggle,
+:root[data-look='drawn'] .ask-actions .mic-btn {
+  box-shadow: none;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(201, 160, 78, 0.9);
+  background: transparent;
+  color: #1b3466;
+}
+/* the dots on the paper: the others in the paper's own muted ink, so they stay seen */
+:root[data-look='sky'] .ask-dots span,
+:root[data-look='drawn'] .ask-dots span {
+  background: rgba(107, 90, 69, 0.35);
+}
+:root[data-look='sky'] .ask-dots span.is-on,
+:root[data-look='drawn'] .ask-dots span.is-on {
+  background: #13306b;
+}
+:root[data-look='sky'] .ask-actions .voice-toggle.is-on,
+:root[data-look='drawn'] .ask-actions .voice-toggle.is-on {
+  background: #13306b;
+  color: #f3ead6;
+}
