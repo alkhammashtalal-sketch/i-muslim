@@ -10,6 +10,701 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:15:3",
+   "ar": "اترك -أيها الرسول- الكفار يأكلوا، ويستمتعوا بدنياهم، ويشغلهم الطمع فيها عن طاعة الله، فسوف يعلمون عاقبة أمرهم الخاسرة في الدنيا والآخرة.",
+   "sentences": [
+    "Ka bar – ya Manzo – kãfirai su ci, su ji daɗin dũniyarsu, kuma kwaɗayin cikinta ya shagaltar da su daga biyayya ga Allah; to, da sannu za su san mummunan ƙarshen al'amarinsu a dũniya da Lãhira."
+   ],
+   "text": "Ka bar – ya Manzo – kãfirai su ci, su ji daɗin dũniyarsu, kuma kwaɗayin cikinta ya shagaltar da su daga biyayya ga Allah; to, da sannu za su san mummunan ƙarshen al'amarinsu a dũniya da Lãhira.",
+   "backSentences": [
+    "Leave – O Messenger – the disbelievers to eat and enjoy their worldly life, and let greed for it distract them from obedience to Allah; soon they will know the losing end of their affair in this world and the Hereafter."
+   ],
+   "backTranslation": "Leave – O Messenger – the disbelievers to eat and enjoy their worldly life, and let greed for it distract them from obedience to Allah; soon they will know the losing end of their affair in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:4",
+   "ar": "وإذا طلبوا نزول العذاب بهم تكذيبًا لك -أيها الرسول- فإنا لا نُهْلك قرية إلا ولإهلاكها أجل مقدَّر، لا نُهْلكهم حتى يبلغوه، مثل مَن سبقهم.",
+   "sentences": [
+    "Kuma idan suka nemi saukar azaba a kansu suna masu ƙaryata ka – ya Manzo –, to, Mu ba Ma halakar da wata alƙarya sai halakarta tana da ajali ƙayyadadde, ba Ma halaka su har sai sun kai shi, kamar waɗanda suka gabace su."
+   ],
+   "text": "Kuma idan suka nemi saukar azaba a kansu suna masu ƙaryata ka – ya Manzo –, to, Mu ba Ma halakar da wata alƙarya sai halakarta tana da ajali ƙayyadadde, ba Ma halaka su har sai sun kai shi, kamar waɗanda suka gabace su.",
+   "backSentences": [
+    "And when they ask for the punishment to come down upon them, belying you – O Messenger –, We do not destroy any town except that its destruction has an appointed term; We do not destroy them until they reach it, like those before them."
+   ],
+   "backTranslation": "And when they ask for the punishment to come down upon them, belying you – O Messenger –, We do not destroy any town except that its destruction has an appointed term; We do not destroy them until they reach it, like those before them.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:5",
+   "ar": "لا تتجاوز أمة أجلها فتزيد عليه، ولا تتقدم عليه، فتنقص منه.",
+   "sentences": [
+    "Wata al'umma ba ta ƙetare ajalinta har ta ƙara a kansa, kuma ba ta gabace shi har ta rage daga gare shi."
+   ],
+   "text": "Wata al'umma ba ta ƙetare ajalinta har ta ƙara a kansa, kuma ba ta gabace shi har ta rage daga gare shi.",
+   "backSentences": [
+    "No nation passes beyond its term so as to add to it, nor comes before it so as to reduce from it."
+   ],
+   "backTranslation": "No nation passes beyond its term so as to add to it, nor comes before it so as to reduce from it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:6",
+   "ar": "وقال المكذبون لمحمد صلى الله عليه وسلم استهزاءً: يا أيها الذي نُزِّل عليه القرآن إنك لذاهب العقل، هلا تأتينا بالملائكة -إن كنت صادقًا-؛ لتشهد أن الله أرسلك.",
+   "sentences": [
+    "Kuma masu ƙaryatawa suka ce wa Muhammadu ﷺ suna masu izgili: “Yã kai wanda aka saukar da Ambato (Alƙur'ãni) a kansa! Lalle ne kai, haƙĩƙa, mahaukaci ne” [Sũrar Al-Hijr 15:6, ma'anar Alƙur'ãni ta Gummi] – wanda hankalinsa ya tafi –, “Dõmin me bã zã ka zo mana da malã'ĩku ba idan ka kasance daga mãsu gaskiya” [Sũrar Al-Hijr 15:7, ma'anar Alƙur'ãni ta Gummi];",
+    "dõmin mala'iku su shaida cewa Allah ne Ya aiko ka."
+   ],
+   "text": "Kuma masu ƙaryatawa suka ce wa Muhammadu ﷺ suna masu izgili: “Yã kai wanda aka saukar da Ambato (Alƙur'ãni) a kansa! Lalle ne kai, haƙĩƙa, mahaukaci ne” [Sũrar Al-Hijr 15:6, ma'anar Alƙur'ãni ta Gummi] – wanda hankalinsa ya tafi –, “Dõmin me bã zã ka zo mana da malã'ĩku ba idan ka kasance daga mãsu gaskiya” [Sũrar Al-Hijr 15:7, ma'anar Alƙur'ãni ta Gummi]; dõmin mala'iku su shaida cewa Allah ne Ya aiko ka.",
+   "backSentences": [
+    "And the deniers said to Muhammad ﷺ mockingly: \"O you upon whom the Reminder (the Quran) has been sent down, surely you are mad\" [15:6, translation of the meanings by Gummi] – one whose mind has gone –, \"why do you not bring us the angels, if you are of the truthful\" [15:7, translation of the meanings by Gummi];",
+    "so that the angels may testify that Allah sent you."
+   ],
+   "backTranslation": "And the deniers said to Muhammad ﷺ mockingly: \"O you upon whom the Reminder (the Quran) has been sent down, surely you are mad\" [15:6, translation of the meanings by Gummi] – one whose mind has gone –, \"why do you not bring us the angels, if you are of the truthful\" [15:7, translation of the meanings by Gummi]; so that the angels may testify that Allah sent you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.quran",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:6",
+     "sura": 15,
+     "aya": 6,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yã kai wanda aka saukar da Ambato (Alƙur'ãni) a kansa! Lalle ne kai, haƙĩƙa, mahaukaci ne",
+     "ar": "يَا أَيُّهَا الَّذِي نُزِّلَ عَلَيْهِ الذِّكْرُ إِنَّكَ لَمَجْنُونٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "15:7",
+     "sura": 15,
+     "aya": 7,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dõmin me bã zã ka zo mana da malã'ĩku ba idan ka kasance daga mãsu gaskiya",
+     "ar": "لَّوْ مَا تَأْتِينَا بِالْمَلَائِكَةِ إِن كُنتَ مِنَ الصَّادِقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:7",
+   "ar": "وقال المكذبون لمحمد صلى الله عليه وسلم استهزاءً: يا أيها الذي نُزِّل عليه القرآن إنك لذاهب العقل، هلا تأتينا بالملائكة -إن كنت صادقًا-؛ لتشهد أن الله أرسلك.",
+   "sentences": [
+    "Kuma masu ƙaryatawa suka ce wa Muhammadu ﷺ suna masu izgili: “Yã kai wanda aka saukar da Ambato (Alƙur'ãni) a kansa! Lalle ne kai, haƙĩƙa, mahaukaci ne” [Sũrar Al-Hijr 15:6, ma'anar Alƙur'ãni ta Gummi] – wanda hankalinsa ya tafi –, “Dõmin me bã zã ka zo mana da malã'ĩku ba idan ka kasance daga mãsu gaskiya” [Sũrar Al-Hijr 15:7, ma'anar Alƙur'ãni ta Gummi];",
+    "dõmin mala'iku su shaida cewa Allah ne Ya aiko ka."
+   ],
+   "text": "Kuma masu ƙaryatawa suka ce wa Muhammadu ﷺ suna masu izgili: “Yã kai wanda aka saukar da Ambato (Alƙur'ãni) a kansa! Lalle ne kai, haƙĩƙa, mahaukaci ne” [Sũrar Al-Hijr 15:6, ma'anar Alƙur'ãni ta Gummi] – wanda hankalinsa ya tafi –, “Dõmin me bã zã ka zo mana da malã'ĩku ba idan ka kasance daga mãsu gaskiya” [Sũrar Al-Hijr 15:7, ma'anar Alƙur'ãni ta Gummi]; dõmin mala'iku su shaida cewa Allah ne Ya aiko ka.",
+   "backSentences": [
+    "And the deniers said to Muhammad ﷺ mockingly: \"O you upon whom the Reminder (the Quran) has been sent down, surely you are mad\" [15:6, translation of the meanings by Gummi] – one whose mind has gone –, \"why do you not bring us the angels, if you are of the truthful\" [15:7, translation of the meanings by Gummi];",
+    "so that the angels may testify that Allah sent you."
+   ],
+   "backTranslation": "And the deniers said to Muhammad ﷺ mockingly: \"O you upon whom the Reminder (the Quran) has been sent down, surely you are mad\" [15:6, translation of the meanings by Gummi] – one whose mind has gone –, \"why do you not bring us the angels, if you are of the truthful\" [15:7, translation of the meanings by Gummi]; so that the angels may testify that Allah sent you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.quran",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:6",
+     "sura": 15,
+     "aya": 6,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Yã kai wanda aka saukar da Ambato (Alƙur'ãni) a kansa! Lalle ne kai, haƙĩƙa, mahaukaci ne",
+     "ar": "يَا أَيُّهَا الَّذِي نُزِّلَ عَلَيْهِ الذِّكْرُ إِنَّكَ لَمَجْنُونٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "15:7",
+     "sura": 15,
+     "aya": 7,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dõmin me bã zã ka zo mana da malã'ĩku ba idan ka kasance daga mãsu gaskiya",
+     "ar": "لَّوْ مَا تَأْتِينَا بِالْمَلَائِكَةِ إِن كُنتَ مِنَ الصَّادِقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:9",
+   "ar": "إنَّا نحن نزَّلنا القرآن على النبي محمد صلى الله عليه وسلم، وإنَّا نتعهد بحفظه مِن أن يُزاد فيه أو يُنْقَص منه، أو يضيع منه شيء.",
+   "sentences": [
+    "Lalle Mu ne Muka saukar da Alƙur'ãni a kan Annabi Muhammadu ﷺ, kuma lalle Mu Muna ɗaukar nauyin kiyaye shi daga a ƙara a cikinsa ko a rage daga gare shi, ko wani abu daga gare shi ya ɓace."
+   ],
+   "text": "Lalle Mu ne Muka saukar da Alƙur'ãni a kan Annabi Muhammadu ﷺ, kuma lalle Mu Muna ɗaukar nauyin kiyaye shi daga a ƙara a cikinsa ko a rage daga gare shi, ko wani abu daga gare shi ya ɓace.",
+   "backSentences": [
+    "Surely We sent down the Quran upon the Prophet Muhammad ﷺ, and surely We undertake to guard it from anything being added to it or taken from it, or anything of it being lost."
+   ],
+   "backTranslation": "Surely We sent down the Quran upon the Prophet Muhammad ﷺ, and surely We undertake to guard it from anything being added to it or taken from it, or anything of it being lost.",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:10",
+   "ar": "ولقد أرسلنا من قبلك -أيها الرسول- رسلا في فِرَق الأولين، فما من رسولٍ جاءهم إلا كانوا منه يسخرون. وفي هذا تسلية للرسول صلى الله عليه وسلم. فكما فَعَل بك هؤلاء المشركون فكذلك فُعِلَ بمن قبلك من الرسل.",
+   "sentences": [
+    "“Kuma lalle ne, haƙĩƙa, Mun aika Manzanni a cikin ƙungiyõyin farko, gabãnin ka” [Sũrar Al-Hijr 15:10, ma'anar Alƙur'ãni ta Gummi] – ya Manzo –, kuma babu wani Manzo da ya zo musu sai sun kasance suna yi masa izgili.",
+    "Kuma a cikin wannan akwai ta'aziyya ga Manzo ﷺ.",
+    "Kamar yadda waɗannan mushirikai suka yi maka, haka aka yi wa Manzannin da suka gabace ka."
+   ],
+   "text": "“Kuma lalle ne, haƙĩƙa, Mun aika Manzanni a cikin ƙungiyõyin farko, gabãnin ka” [Sũrar Al-Hijr 15:10, ma'anar Alƙur'ãni ta Gummi] – ya Manzo –, kuma babu wani Manzo da ya zo musu sai sun kasance suna yi masa izgili. Kuma a cikin wannan akwai ta'aziyya ga Manzo ﷺ. Kamar yadda waɗannan mushirikai suka yi maka, haka aka yi wa Manzannin da suka gabace ka.",
+   "backSentences": [
+    "\"And indeed We sent Messengers among the sects of the former peoples, before you\" [15:10, translation of the meanings by Gummi] – O Messenger –, and no Messenger came to them but they used to mock him.",
+    "And in this is consolation for the Messenger ﷺ.",
+    "Just as these polytheists did to you, so it was done to the Messengers before you."
+   ],
+   "backTranslation": "\"And indeed We sent Messengers among the sects of the former peoples, before you\" [15:10, translation of the meanings by Gummi] – O Messenger –, and no Messenger came to them but they used to mock him. And in this is consolation for the Messenger ﷺ. Just as these polytheists did to you, so it was done to the Messengers before you.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:10",
+     "sura": 15,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle ne, haƙĩƙa, Mun aika Manzanni a cikin ƙungiyõyin farko, gabãnin ka",
+     "ar": "وَلَقَدْ أَرْسَلْنَا مِن قَبْلِكَ فِي شِيَعِ الْأَوَّلِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:11",
+   "ar": "ولقد أرسلنا من قبلك -أيها الرسول- رسلا في فِرَق الأولين، فما من رسولٍ جاءهم إلا كانوا منه يسخرون. وفي هذا تسلية للرسول صلى الله عليه وسلم. فكما فَعَل بك هؤلاء المشركون فكذلك فُعِلَ بمن قبلك من الرسل.",
+   "sentences": [
+    "“Kuma lalle ne, haƙĩƙa, Mun aika Manzanni a cikin ƙungiyõyin farko, gabãnin ka” [Sũrar Al-Hijr 15:10, ma'anar Alƙur'ãni ta Gummi] – ya Manzo –, kuma babu wani Manzo da ya zo musu sai sun kasance suna yi masa izgili.",
+    "Kuma a cikin wannan akwai ta'aziyya ga Manzo ﷺ.",
+    "Kamar yadda waɗannan mushirikai suka yi maka, haka aka yi wa Manzannin da suka gabace ka."
+   ],
+   "text": "“Kuma lalle ne, haƙĩƙa, Mun aika Manzanni a cikin ƙungiyõyin farko, gabãnin ka” [Sũrar Al-Hijr 15:10, ma'anar Alƙur'ãni ta Gummi] – ya Manzo –, kuma babu wani Manzo da ya zo musu sai sun kasance suna yi masa izgili. Kuma a cikin wannan akwai ta'aziyya ga Manzo ﷺ. Kamar yadda waɗannan mushirikai suka yi maka, haka aka yi wa Manzannin da suka gabace ka.",
+   "backSentences": [
+    "\"And indeed We sent Messengers among the sects of the former peoples, before you\" [15:10, translation of the meanings by Gummi] – O Messenger –, and no Messenger came to them but they used to mock him.",
+    "And in this is consolation for the Messenger ﷺ.",
+    "Just as these polytheists did to you, so it was done to the Messengers before you."
+   ],
+   "backTranslation": "\"And indeed We sent Messengers among the sects of the former peoples, before you\" [15:10, translation of the meanings by Gummi] – O Messenger –, and no Messenger came to them but they used to mock him. And in this is consolation for the Messenger ﷺ. Just as these polytheists did to you, so it was done to the Messengers before you.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:10",
+     "sura": 15,
+     "aya": 10,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle ne, haƙĩƙa, Mun aika Manzanni a cikin ƙungiyõyin farko, gabãnin ka",
+     "ar": "وَلَقَدْ أَرْسَلْنَا مِن قَبْلِكَ فِي شِيَعِ الْأَوَّلِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:14",
+   "ar": "ولو فتحنا على كفار \"مكة\" بابًا من السماء فاستمروا صاعدين فيه حتى يشاهدوا ما في السماء من عجائب ملكوت الله، لما صدَّقوا، ولقالوا: سُحِرَتْ أبصارنا، حتى رأينا ما لم نرَ، وما نحن إلا مسحورون في عقولنا من محمد.",
+   "sentences": [
+    "“Kuma dã Mun bũɗe wata ƙõfa daga sama a kansu” [Sũrar Al-Hijr 15:14, ma'anar Alƙur'ãni ta Gummi] – a kan kãfiran “Makka” –, sai suka ci gaba da hawa a cikinta har suka ga abin da ke cikin sama na abubuwan mamaki na mulkin Allah, da ba su gaskata ba, kuma dã sun ce: An sihirce idanunmu ne, har muka ga abin da ba mu gani ba, kuma mu ba kõme ba ne fãce waɗanda Muhammadu ya sihirce a cikin hankulanmu."
+   ],
+   "text": "“Kuma dã Mun bũɗe wata ƙõfa daga sama a kansu” [Sũrar Al-Hijr 15:14, ma'anar Alƙur'ãni ta Gummi] – a kan kãfiran “Makka” –, sai suka ci gaba da hawa a cikinta har suka ga abin da ke cikin sama na abubuwan mamaki na mulkin Allah, da ba su gaskata ba, kuma dã sun ce: An sihirce idanunmu ne, har muka ga abin da ba mu gani ba, kuma mu ba kõme ba ne fãce waɗanda Muhammadu ya sihirce a cikin hankulanmu.",
+   "backSentences": [
+    "\"And if We opened a gate from the sky over them\" [15:14, translation of the meanings by Gummi] – over the disbelievers of \"Makkah\" –, and they kept ascending through it until they saw what is in the sky of the wonders of the dominion of Allah, they would not have believed, and they would have said: Our eyes have been bewitched, so that we saw what we did not see, and we are nothing but people whom Muhammad has bewitched in our minds."
+   ],
+   "backTranslation": "\"And if We opened a gate from the sky over them\" [15:14, translation of the meanings by Gummi] – over the disbelievers of \"Makkah\" –, and they kept ascending through it until they saw what is in the sky of the wonders of the dominion of Allah, they would not have believed, and they would have said: Our eyes have been bewitched, so that we saw what we did not see, and we are nothing but people whom Muhammad has bewitched in our minds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:14",
+     "sura": 15,
+     "aya": 14,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma dã Mun bũɗe wata ƙõfa daga sama a kansu",
+     "ar": "وَلَوْ فَتَحْنَا عَلَيْهِم بَابًا مِّنَ السَّمَاءِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:15",
+   "ar": "ولو فتحنا على كفار \"مكة\" بابًا من السماء فاستمروا صاعدين فيه حتى يشاهدوا ما في السماء من عجائب ملكوت الله، لما صدَّقوا، ولقالوا: سُحِرَتْ أبصارنا، حتى رأينا ما لم نرَ، وما نحن إلا مسحورون في عقولنا من محمد.",
+   "sentences": [
+    "“Kuma dã Mun bũɗe wata ƙõfa daga sama a kansu” [Sũrar Al-Hijr 15:14, ma'anar Alƙur'ãni ta Gummi] – a kan kãfiran “Makka” –, sai suka ci gaba da hawa a cikinta har suka ga abin da ke cikin sama na abubuwan mamaki na mulkin Allah, da ba su gaskata ba, kuma dã sun ce: An sihirce idanunmu ne, har muka ga abin da ba mu gani ba, kuma mu ba kõme ba ne fãce waɗanda Muhammadu ya sihirce a cikin hankulanmu."
+   ],
+   "text": "“Kuma dã Mun bũɗe wata ƙõfa daga sama a kansu” [Sũrar Al-Hijr 15:14, ma'anar Alƙur'ãni ta Gummi] – a kan kãfiran “Makka” –, sai suka ci gaba da hawa a cikinta har suka ga abin da ke cikin sama na abubuwan mamaki na mulkin Allah, da ba su gaskata ba, kuma dã sun ce: An sihirce idanunmu ne, har muka ga abin da ba mu gani ba, kuma mu ba kõme ba ne fãce waɗanda Muhammadu ya sihirce a cikin hankulanmu.",
+   "backSentences": [
+    "\"And if We opened a gate from the sky over them\" [15:14, translation of the meanings by Gummi] – over the disbelievers of \"Makkah\" –, and they kept ascending through it until they saw what is in the sky of the wonders of the dominion of Allah, they would not have believed, and they would have said: Our eyes have been bewitched, so that we saw what we did not see, and we are nothing but people whom Muhammad has bewitched in our minds."
+   ],
+   "backTranslation": "\"And if We opened a gate from the sky over them\" [15:14, translation of the meanings by Gummi] – over the disbelievers of \"Makkah\" –, and they kept ascending through it until they saw what is in the sky of the wonders of the dominion of Allah, they would not have believed, and they would have said: Our eyes have been bewitched, so that we saw what we did not see, and we are nothing but people whom Muhammad has bewitched in our minds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:14",
+     "sura": 15,
+     "aya": 14,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma dã Mun bũɗe wata ƙõfa daga sama a kansu",
+     "ar": "وَلَوْ فَتَحْنَا عَلَيْهِم بَابًا مِّنَ السَّمَاءِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:16",
+   "ar": "ومن أدلة قدرتنا: أنا جعلنا في السماء الدنيا منازل للكواكب تنزل فيها، ويستدل بذلك على الطرقات والأوقات والخِصْب والجَدْب، وزَيَّنَّا هذه السماء بالنجوم لمن ينظرون إليها، ويتأملون فيعتبرون.",
+   "sentences": [
+    "Kuma daga cikin dalilan ikonMu: lalle Mun sanya masaukai a cikin sama mafi kusa ga taurari suna sauka a cikinsu, kuma ana gane hanyoyi da lokuta da yalwa da fari da su, kuma Mun ƙawata wannan sama da taurari ga waɗanda suke kallonta, kuma suke yin tunani, sai su yi lura."
+   ],
+   "text": "Kuma daga cikin dalilan ikonMu: lalle Mun sanya masaukai a cikin sama mafi kusa ga taurari suna sauka a cikinsu, kuma ana gane hanyoyi da lokuta da yalwa da fari da su, kuma Mun ƙawata wannan sama da taurari ga waɗanda suke kallonta, kuma suke yin tunani, sai su yi lura.",
+   "backSentences": [
+    "And among the proofs of Our power: We placed in the nearest heaven stations for the stars in which they alight, and by them roads, times, plenty and drought are known; and We adorned this heaven with stars for those who look at it and reflect, and so take a lesson."
+   ],
+   "backTranslation": "And among the proofs of Our power: We placed in the nearest heaven stations for the stars in which they alight, and by them roads, times, plenty and drought are known; and We adorned this heaven with stars for those who look at it and reflect, and so take a lesson.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.dunya": "«السماء الدنيا» is the nearest heaven («sama mafi kusa»), not this world"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:17",
+   "ar": "وحفظنا السماء من كل شيطان مرجوم مطرود من رحمة الله؛ كي لا يصل إليها.",
+   "sentences": [
+    "Kuma Mun kiyaye sama daga kowane shaiɗani abin jifa, korarre daga rahamar Allah;",
+    "dõmin kada ya isa gare ta."
+   ],
+   "text": "Kuma Mun kiyaye sama daga kowane shaiɗani abin jifa, korarre daga rahamar Allah; dõmin kada ya isa gare ta.",
+   "backSentences": [
+    "And We guarded the heaven from every devil that is stoned and driven from the mercy of Allah;",
+    "so that he does not reach it."
+   ],
+   "backTranslation": "And We guarded the heaven from every devil that is stoned and driven from the mercy of Allah; so that he does not reach it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:18",
+   "ar": "إلا من اختلس السمع مِن كلام أهل الملأ الأعلى في بعض الأوقات، فأدركه ولحقه كوكب مضيء يحرقه. وقد يُلْقي الشيطان إلى وليه بعض ما استرقَه قبل أن يحرقه الشهاب.",
+   "sentences": [
+    "Sai dai wanda ya saci ji daga maganar mutanen al'umma mafi ɗaukaka a wasu lokuta, sai wani tauraro mai haske ya riske shi ya cim masa yana ƙone shi.",
+    "Kuma wani lokaci shaiɗani yakan jefa wa majiɓincinsa wani abu daga abin da ya sata kafin wutar yulan ta ƙone shi."
+   ],
+   "text": "Sai dai wanda ya saci ji daga maganar mutanen al'umma mafi ɗaukaka a wasu lokuta, sai wani tauraro mai haske ya riske shi ya cim masa yana ƙone shi. Kuma wani lokaci shaiɗani yakan jefa wa majiɓincinsa wani abu daga abin da ya sata kafin wutar yulan ta ƙone shi.",
+   "backSentences": [
+    "Except one who snatches a hearing of the speech of the people of the highest assembly at some times, then a shining star overtakes and catches him, burning him.",
+    "And sometimes the devil casts to his ally some of what he stole before the flame burns him."
+   ],
+   "backTranslation": "Except one who snatches a hearing of the speech of the people of the highest assembly at some times, then a shining star overtakes and catches him, burning him. And sometimes the devil casts to his ally some of what he stole before the flame burns him.",
+   "glossaryTerms": [
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:19",
+   "ar": "والأرض مددناها متسعة، وألقينا فيها جبالا تثبتها، وأنبتنا فيها من كل أنواع النبات ما هو مقدَّر معلوم مما يحتاج إليه العباد.",
+   "sentences": [
+    "Kuma ƙasa Mun shimfiɗa ta mai yalwa, “kuma Mun jẽfa duwãtsu tabbatattu a cikinta kuma Mun tsirar a cikinta, daga dukan abu” [Sũrar Al-Hijr 15:19, ma'anar Alƙur'ãni ta Gummi] – daga dukkan nau'o'in tsirrai – abin da yake ƙaddararre, sananne, daga abin da bayi suke bukata."
+   ],
+   "text": "Kuma ƙasa Mun shimfiɗa ta mai yalwa, “kuma Mun jẽfa duwãtsu tabbatattu a cikinta kuma Mun tsirar a cikinta, daga dukan abu” [Sũrar Al-Hijr 15:19, ma'anar Alƙur'ãni ta Gummi] – daga dukkan nau'o'in tsirrai – abin da yake ƙaddararre, sananne, daga abin da bayi suke bukata.",
+   "backSentences": [
+    "And the earth We spread out wide, \"and We cast firm mountains in it and We made to grow in it of every thing\" [15:19, translation of the meanings by Gummi] – of every kind of plant – what is measured and known of what the servants need."
+   ],
+   "backTranslation": "And the earth We spread out wide, \"and We cast firm mountains in it and We made to grow in it of every thing\" [15:19, translation of the meanings by Gummi] – of every kind of plant – what is measured and known of what the servants need.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:19",
+     "sura": 15,
+     "aya": 19,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuma Mun jẽfa duwãtsu tabbatattu a cikinta kuma Mun tsirar a cikinta, daga dukan abu",
+     "ar": "وَأَلْقَيْنَا فِيهَا رَوَاسِيَ وَأَنبَتْنَا فِيهَا مِن كُلِّ شَيْءٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:21",
+   "ar": "وما من شيء من منافع العباد إلا عندنا خزائنه من جميع الصنوف، وما ننزله إلا بمقدار محدد كما نشاء وكما نريد، فالخزائن بيد الله يعطي من يشاء ويمنع من يشاء، بحسب رحمته الواسعة، وحكمته البالغة.",
+   "sentences": [
+    "Kuma babu wani abu daga amfanonin bayi fãce taskokinsa suna wurinMu daga dukkan nau'o'i, kuma ba Ma saukar da shi sai da gwargwado ƙayyadadde yadda Muka so, kuma yadda Muke nufi; taskoki suna hannun Allah, Yana bai wa wanda Ya so, kuma Yana hana wanda Ya so, gwargwadon rahamarSa mai yalwa, da hikimarSa cikakkiya."
+   ],
+   "text": "Kuma babu wani abu daga amfanonin bayi fãce taskokinsa suna wurinMu daga dukkan nau'o'i, kuma ba Ma saukar da shi sai da gwargwado ƙayyadadde yadda Muka so, kuma yadda Muke nufi; taskoki suna hannun Allah, Yana bai wa wanda Ya so, kuma Yana hana wanda Ya so, gwargwadon rahamarSa mai yalwa, da hikimarSa cikakkiya.",
+   "backSentences": [
+    "And there is nothing of the benefits of the servants but its treasuries are with Us of every kind, and We send it down only in a set measure as We will and as We intend; the treasuries are in the hand of Allah, He gives to whom He wills and withholds from whom He wills, according to His vast mercy and His perfect wisdom."
+   ],
+   "backTranslation": "And there is nothing of the benefits of the servants but its treasuries are with Us of every kind, and We send it down only in a set measure as We will and as We intend; the treasuries are in the hand of Allah, He gives to whom He wills and withholds from whom He wills, according to His vast mercy and His perfect wisdom.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:22",
+   "ar": "وأرسلنا الرياح وسخرناها تُلَقِّح السحاب، وتحمل المطر والخير والنفع، فأنزلنا من السحاب ماء أعددناه لشرابكم وأرضكم ومواشيكم، وما أنتم بقادرين على خزنه وادِّخاره، ولكن نخزنه لكم رحمة بكم، وإحسانًا إليكم.",
+   "sentences": [
+    "Kuma Mun aika iskoki kuma Mun hõre su suna barbarar gajimare, kuma suna ɗaukar ruwan sama da alheri da amfani, sai Muka saukar da ruwa daga gajimare, Mun tanade shi dõmin abin shanku da ƙasarku da dabbobinku, kuma ba ku zama masu iya tara shi da adana shi ba, amma Mu ne Muke adana muku shi, rahama gare ku, kuma kyautatawa gare ku."
+   ],
+   "text": "Kuma Mun aika iskoki kuma Mun hõre su suna barbarar gajimare, kuma suna ɗaukar ruwan sama da alheri da amfani, sai Muka saukar da ruwa daga gajimare, Mun tanade shi dõmin abin shanku da ƙasarku da dabbobinku, kuma ba ku zama masu iya tara shi da adana shi ba, amma Mu ne Muke adana muku shi, rahama gare ku, kuma kyautatawa gare ku.",
+   "backSentences": [
+    "And We sent the winds and subjected them to fertilise the clouds and carry rain, good and benefit; then We sent down water from the clouds, which We prepared for your drink, your land and your livestock, and you are not able to store it and keep it, but We store it for you, as a mercy to you and a kindness to you."
+   ],
+   "backTranslation": "And We sent the winds and subjected them to fertilise the clouds and carry rain, good and benefit; then We sent down water from the clouds, which We prepared for your drink, your land and your livestock, and you are not able to store it and keep it, but We store it for you, as a mercy to you and a kindness to you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:23",
+   "ar": "وإنَّا لنحن نحيي مَن كان ميتًا بخلقه من العدم، ونميت من كان حيًا بعد انقضاء أجله، ونحن الوارثون الأرض ومَن عليها.",
+   "sentences": [
+    "Kuma lalle Mu ne Muke rayar da wanda ya kasance matacce ta hanyar halittarsa daga rashi, kuma Muke kashe wanda ya kasance rayayye bayan ajalinsa ya ƙare, kuma Mu ne magadan ƙasa da wanda yake a kanta."
+   ],
+   "text": "Kuma lalle Mu ne Muke rayar da wanda ya kasance matacce ta hanyar halittarsa daga rashi, kuma Muke kashe wanda ya kasance rayayye bayan ajalinsa ya ƙare, kuma Mu ne magadan ƙasa da wanda yake a kanta.",
+   "backSentences": [
+    "And surely it is We who give life to whoever was dead by creating him from nothing, and cause to die whoever was alive after his term has ended, and We are the inheritors of the earth and whoever is on it."
+   ],
+   "backTranslation": "And surely it is We who give life to whoever was dead by creating him from nothing, and cause to die whoever was alive after his term has ended, and We are the inheritors of the earth and whoever is on it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:24",
+   "ar": "ولقد علمنا مَن هلك منكم مِن لدن آدم، ومَن هو حيٌّ، ومَن سيأتي إلى يوم القيامة.",
+   "sentences": [
+    "Kuma lalle Mun san wanda ya halaka daga cikinku tun daga Ãdam, da wanda yake rayayye, da wanda zai zo har zuwa Ranar Ƙiyãma."
+   ],
+   "text": "Kuma lalle Mun san wanda ya halaka daga cikinku tun daga Ãdam, da wanda yake rayayye, da wanda zai zo har zuwa Ranar Ƙiyãma.",
+   "backSentences": [
+    "And We surely know who of you has perished since Adam, and who is alive, and who will come until the Day of Resurrection."
+   ],
+   "backTranslation": "And We surely know who of you has perished since Adam, and who is alive, and who will come until the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:25",
+   "ar": "وإن ربك هو يحشرهم للحساب والجزاء، إنه حكيم في تدبيره، عليم لا يخفى عليه شيء.",
+   "sentences": [
+    "“Kuma lalle ne Ubangijinka Shĩ ne Yake tãra su” dõmin lissafi da sakamako, “lalle Shĩ ne Mai hikima, Masani” [Sũrar Al-Hijr 15:25, ma'anar Alƙur'ãni ta Gummi] – Mai hikima a cikin jagorancinSa, Masani wanda babu abin da yake ɓuya gare Shi –."
+   ],
+   "text": "“Kuma lalle ne Ubangijinka Shĩ ne Yake tãra su” dõmin lissafi da sakamako, “lalle Shĩ ne Mai hikima, Masani” [Sũrar Al-Hijr 15:25, ma'anar Alƙur'ãni ta Gummi] – Mai hikima a cikin jagorancinSa, Masani wanda babu abin da yake ɓuya gare Shi –.",
+   "backSentences": [
+    "\"And surely your Lord, He is the One who gathers them\" for reckoning and recompense; \"surely He is the Wise, the Knowing\" [15:25, translation of the meanings by Gummi] – Wise in His disposing, Knowing, from whom nothing is hidden –."
+   ],
+   "backTranslation": "\"And surely your Lord, He is the One who gathers them\" for reckoning and recompense; \"surely He is the Wise, the Knowing\" [15:25, translation of the meanings by Gummi] – Wise in His disposing, Knowing, from whom nothing is hidden –.",
+   "glossaryTerms": [
+    "m.hisab",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:25",
+     "sura": 15,
+     "aya": 25,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle ne Ubangijinka Shĩ ne Yake tãra su",
+     "ar": "وَإِنَّ رَبَّكَ هُوَ يَحْشُرُهُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "15:25",
+     "sura": 15,
+     "aya": 25,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "lalle Shĩ ne Mai hikima, Masani",
+     "ar": "إِنَّهُ حَكِيمٌ عَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:26",
+   "ar": "ولقد خلقنا آدم مِن طين يابس إذا نُقِر عليه سُمع له صوت، وهذا الطين اليابس من طين أسود متغيِّر لونه وريحه؛ مِن طول مكثه.",
+   "sentences": [
+    "Kuma lalle Mun halicci Ãdam daga lãka busasshiya wadda idan aka buga ta ana jin ƙara gare ta, kuma wannan lãka busasshiya daga baƙin yumɓu ne wanda launinsa da warinsa suka canja;",
+    "sabõda daɗewar zamansa."
+   ],
+   "text": "Kuma lalle Mun halicci Ãdam daga lãka busasshiya wadda idan aka buga ta ana jin ƙara gare ta, kuma wannan lãka busasshiya daga baƙin yumɓu ne wanda launinsa da warinsa suka canja; sabõda daɗewar zamansa.",
+   "backSentences": [
+    "And We surely created Adam from dry clay which, when struck, gives a sound, and this dry clay is from black mud whose colour and smell had changed;",
+    "because of how long it had stayed."
+   ],
+   "backTranslation": "And We surely created Adam from dry clay which, when struck, gives a sound, and this dry clay is from black mud whose colour and smell had changed; because of how long it had stayed.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:28",
+   "ar": "واذكر -أيها النبي- حين قال ربك للملائكة: إني خالق إنسانًا من طين يابس، وهذا الطين اليابس من طين أسود متغيِّر اللون.",
+   "sentences": [
+    "Kuma ka tuna – ya Annabi – lokacin da “Ubangijinka ya ce wa malã'iku” [Sũrar Al-Hijr 15:28, ma'anar Alƙur'ãni ta Gummi]: “Lalle Nĩ mai halittar wani jiki ne” [Sũrar Al-Hijr 15:28, ma'anar Alƙur'ãni ta Gummi] – mutum – daga lãka busasshiya, kuma wannan lãka busasshiya daga baƙin yumɓu ne wanda launinsa ya canja."
+   ],
+   "text": "Kuma ka tuna – ya Annabi – lokacin da “Ubangijinka ya ce wa malã'iku” [Sũrar Al-Hijr 15:28, ma'anar Alƙur'ãni ta Gummi]: “Lalle Nĩ mai halittar wani jiki ne” [Sũrar Al-Hijr 15:28, ma'anar Alƙur'ãni ta Gummi] – mutum – daga lãka busasshiya, kuma wannan lãka busasshiya daga baƙin yumɓu ne wanda launinsa ya canja.",
+   "backSentences": [
+    "And remember – O Prophet – when \"your Lord told the angels\" [15:28, translation of the meanings by Gummi]: \"Surely I am the creator of a body\" [15:28, translation of the meanings by Gummi] – a human being – from dry clay, and this dry clay is from black mud whose colour had changed."
+   ],
+   "backTranslation": "And remember – O Prophet – when \"your Lord told the angels\" [15:28, translation of the meanings by Gummi]: \"Surely I am the creator of a body\" [15:28, translation of the meanings by Gummi] – a human being – from dry clay, and this dry clay is from black mud whose colour had changed.",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.malaikah": "rendered inside Gummi's quote by his own spelling «malã'iku»"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:28",
+     "sura": 15,
+     "aya": 28,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ubangijinka ya ce wa malã'iku",
+     "ar": "قَالَ رَبُّكَ لِلْمَلَائِكَةِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "15:28",
+     "sura": 15,
+     "aya": 28,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle Nĩ mai halittar wani jiki ne",
+     "ar": "إِنِّي خَالِقٌ بَشَرًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:30",
+   "ar": "فسجد الملائكة كلهم أجمعون كما أمرهم ربهم لم يمتنع منهم أحد، لكن إبليس امتنع أن يسجد لآدم مع الملائكة الساجدين.",
+   "sentences": [
+    "“Sai malã'iku suka yi sujada dukkansu gaba ɗaya” [Sũrar Al-Hijr 15:30, ma'anar Alƙur'ãni ta Gummi] kamar yadda Ubangijinsu Ya umurce su, babu ɗayansu da ya ƙi, amma Iblĩs ya ƙi ya yi sujada ga Ãdam tare da mala'iku masu sujada."
+   ],
+   "text": "“Sai malã'iku suka yi sujada dukkansu gaba ɗaya” [Sũrar Al-Hijr 15:30, ma'anar Alƙur'ãni ta Gummi] kamar yadda Ubangijinsu Ya umurce su, babu ɗayansu da ya ƙi, amma Iblĩs ya ƙi ya yi sujada ga Ãdam tare da mala'iku masu sujada.",
+   "backSentences": [
+    "\"Then the angels prostrated, all of them together\" [15:30, translation of the meanings by Gummi], as their Lord commanded them, none of them refusing; but Iblis refused to prostrate to Adam with the angels who prostrated."
+   ],
+   "backTranslation": "\"Then the angels prostrated, all of them together\" [15:30, translation of the meanings by Gummi], as their Lord commanded them, none of them refusing; but Iblis refused to prostrate to Adam with the angels who prostrated.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:30",
+     "sura": 15,
+     "aya": 30,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai malã'iku suka yi sujada dukkansu gaba ɗaya",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:31",
+   "ar": "فسجد الملائكة كلهم أجمعون كما أمرهم ربهم لم يمتنع منهم أحد، لكن إبليس امتنع أن يسجد لآدم مع الملائكة الساجدين.",
+   "sentences": [
+    "“Sai malã'iku suka yi sujada dukkansu gaba ɗaya” [Sũrar Al-Hijr 15:30, ma'anar Alƙur'ãni ta Gummi] kamar yadda Ubangijinsu Ya umurce su, babu ɗayansu da ya ƙi, amma Iblĩs ya ƙi ya yi sujada ga Ãdam tare da mala'iku masu sujada."
+   ],
+   "text": "“Sai malã'iku suka yi sujada dukkansu gaba ɗaya” [Sũrar Al-Hijr 15:30, ma'anar Alƙur'ãni ta Gummi] kamar yadda Ubangijinsu Ya umurce su, babu ɗayansu da ya ƙi, amma Iblĩs ya ƙi ya yi sujada ga Ãdam tare da mala'iku masu sujada.",
+   "backSentences": [
+    "\"Then the angels prostrated, all of them together\" [15:30, translation of the meanings by Gummi], as their Lord commanded them, none of them refusing; but Iblis refused to prostrate to Adam with the angels who prostrated."
+   ],
+   "backTranslation": "\"Then the angels prostrated, all of them together\" [15:30, translation of the meanings by Gummi], as their Lord commanded them, none of them refusing; but Iblis refused to prostrate to Adam with the angels who prostrated.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:30",
+     "sura": 15,
+     "aya": 30,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai malã'iku suka yi sujada dukkansu gaba ɗaya",
+     "ar": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:32",
+   "ar": "قال الله لإبليس: ما لك ألا تسجد مع الملائكة؟",
+   "sentences": [
+    "Allah Ya ce wa Iblĩs: Me ya same ka da ba ka yi sujada tare da mala'iku ba?"
+   ],
+   "text": "Allah Ya ce wa Iblĩs: Me ya same ka da ba ka yi sujada tare da mala'iku ba?",
+   "backSentences": [
+    "Allah said to Iblis: What is the matter with you that you did not prostrate with the angels?"
+   ],
+   "backTranslation": "Allah said to Iblis: What is the matter with you that you did not prostrate with the angels?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:33",
+   "ar": "قال إبليس مظهرًا كبره وحسده: لا يليق بي أن أسجد لإنسان أَوجدْتَهُ من طين يابس كان طينًا أسود متغيرًا.",
+   "sentences": [
+    "Iblĩs ya ce, yana mai bayyana girman kansa da hassadarsa: Bai dace da ni ba in yi sujada ga mutum wanda Ka samar da shi daga lãka busasshiya da ta kasance baƙin yumɓu mai canjawa."
+   ],
+   "text": "Iblĩs ya ce, yana mai bayyana girman kansa da hassadarsa: Bai dace da ni ba in yi sujada ga mutum wanda Ka samar da shi daga lãka busasshiya da ta kasance baƙin yumɓu mai canjawa.",
+   "backSentences": [
+    "Iblis said, showing his pride and envy: It does not befit me to prostrate to a human being whom You brought into being from dry clay that was black, altered mud."
+   ],
+   "backTranslation": "Iblis said, showing his pride and envy: It does not befit me to prostrate to a human being whom You brought into being from dry clay that was black, altered mud.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:16:1",
    "ar": "قَرُب قيام الساعة وقضاء الله بعذابكم -أيها الكفار- فلا تستعجلوا العذاب استهزاء بوعيد الرسول لكم. تنزَّه الله سبحانه وتعالى عن الشرك والشركاء.",
    "sentences": [
