@@ -3333,6 +3333,424 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3059:benefits",
+   "hadith": "3059",
+   "field": "benefits",
+   "ar": [
+    "بيان شفقة النبي -صلى الله عليه وسلم- على أصحابه.",
+    "وجوب الرحلة في طلب العلم، إن لم يتهيَّأ للإنسان في بلده.",
+    "من أراد العلم فعليه بالبحث عنه، والصبر على تحصيله، ومفارقة الأهل والأحبة من أجل الوصول إليه.",
+    "الشباب أقوى على حمل العلم والرحلة إليه.",
+    "وجوب الأمر بالمعروف والنهي عن المنكر.",
+    "وجوب تعليم العالم الناس الذين لا يعلمون وتفقيههم في الدين.",
+    "إذا عاد المتعلم إلى قوم هم أقل منه علما وجب عليه تعليمهم.",
+    "للصلوات المفروضة أوقات لا يحصل معرفتها إلا بالتعليم.",
+    "تقديم الأكبر سنا في الإمامة إذا استوى مع غيره في العلم أو كان أعلم منهم.",
+    "القوم يؤمهم أعلمهم بكتاب الله وسنة رسوله، ولكنهم لما كانوا قد تعلموا معا عند رسول الله -صلى الله عليه وسلم- وفي وقت واحد وكانوا جميعا يحرصون على مجلسه لم يبق في الإمامة إلا السن.",
+    "مشروعية الأذان للصلوات.",
+    "أنَّ النبي -صلَّى الله عليه وسلَّم- كان يعَلِّم الناس بالقول وبالفعل.",
+    "استحباب سؤال ولي الأمر أفراد رعيته عن حالهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3059",
+   "sentences": [
+    "Caddaynta naxariista Nabigu nabadgelyo iyo naxariis Allaha siiyee u hayay asxaabtiisa.",
+    "Waajibnimada u safridda doonidda cilmiga, haddii aanu qofka ugu diyaar ahayn dalkiisa.",
+    "Qofkii cilmi doona waa inuu raadiyaa, ku sabraa helitaankiisa, kana tagaa ehelka iyo kuwa uu jecel yahay si uu u gaaro.",
+    "Dhallinyaradu waxay ka awood badan yihiin qaadashada cilmiga iyo u safriddiisa.",
+    "Waajibnimada amarka wanaagga iyo reebidda xumaanta.",
+    "Waajibnimada in caalimku baro dadka aan aqoonin oo diinta ka fahamsiiyo.",
+    "Haddii ardaygu ku noqdo dad isaga ka cilmi yar, waxaa waajib ku ah inuu baro.",
+    "Salaadaha waajibka ah waxay leeyihiin waqtiyo aan la ogaan karin barasho la'aan.",
+    "Hormarinta qofka da'da ugu weyn imaamnimada haddii uu cilmiga kula siman yahay kuwa kale ama uu ka cilmi badan yahay.",
+    "Dadka waxaa imaam u noqda kan ugu aqoonta badan Kitaabka Ilaahay iyo Sunnada Rasuulkiisa; laakiin maadaama ay wada barteen Rasuulka nabadgelyo iyo naxariis Allaha siiyee agtiisa waqti keliya, oo dhammaantood ay ku dadaali jireen majlistiisa, imaamnimada waxba kuma harin da'da mooyee.",
+    "Sharciyadda aadaanka ee salaadaha.",
+    "In Nabigu nabadgelyo iyo naxariis Allaha siiyee dadka wax ku bari jiray hadal iyo fal.",
+    "In la jecel yahay in madaxa arrintu uu dadka uu u xilsaaran yahay ka warsado xaaladdooda."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "text": [
+    "Caddaynta naxariista Nabigu nabadgelyo iyo naxariis Allaha siiyee u hayay asxaabtiisa.",
+    "Waajibnimada u safridda doonidda cilmiga, haddii aanu qofka ugu diyaar ahayn dalkiisa.",
+    "Qofkii cilmi doona waa inuu raadiyaa, ku sabraa helitaankiisa, kana tagaa ehelka iyo kuwa uu jecel yahay si uu u gaaro.",
+    "Dhallinyaradu waxay ka awood badan yihiin qaadashada cilmiga iyo u safriddiisa.",
+    "Waajibnimada amarka wanaagga iyo reebidda xumaanta.",
+    "Waajibnimada in caalimku baro dadka aan aqoonin oo diinta ka fahamsiiyo.",
+    "Haddii ardaygu ku noqdo dad isaga ka cilmi yar, waxaa waajib ku ah inuu baro.",
+    "Salaadaha waajibka ah waxay leeyihiin waqtiyo aan la ogaan karin barasho la'aan.",
+    "Hormarinta qofka da'da ugu weyn imaamnimada haddii uu cilmiga kula siman yahay kuwa kale ama uu ka cilmi badan yahay.",
+    "Dadka waxaa imaam u noqda kan ugu aqoonta badan Kitaabka Ilaahay iyo Sunnada Rasuulkiisa; laakiin maadaama ay wada barteen Rasuulka nabadgelyo iyo naxariis Allaha siiyee agtiisa waqti keliya, oo dhammaantood ay ku dadaali jireen majlistiisa, imaamnimada waxba kuma harin da'da mooyee.",
+    "Sharciyadda aadaanka ee salaadaha.",
+    "In Nabigu nabadgelyo iyo naxariis Allaha siiyee dadka wax ku bari jiray hadal iyo fal.",
+    "In la jecel yahay in madaxa arrintu uu dadka uu u xilsaaran yahay ka warsado xaaladdooda."
+   ],
+   "backSentences": [
+    "Explaining the compassion of the Prophet, peace and blessings of Allah be upon him, for his Companions.",
+    "The obligation of travelling in search of knowledge, if it is not available to a person in his own land.",
+    "Whoever wants knowledge must search for it, be patient in acquiring it, and leave family and loved ones in order to reach it.",
+    "Young people are stronger in carrying knowledge and in travelling for it.",
+    "The obligation of enjoining good and forbidding evil.",
+    "The obligation of the scholar to teach people who do not know and to give them understanding of the religion.",
+    "If the learner returns to people who have less knowledge than he, it is obligatory on him to teach them.",
+    "The obligatory prayers have times that can only be known by being taught.",
+    "Putting forward the eldest in leading the prayer if he is equal to others in knowledge or more knowledgeable than them.",
+    "People are led in prayer by the one who knows the Book of Allah and the Sunnah of His Messenger best; but since they had learned together with the Messenger of Allah, peace and blessings of Allah be upon him, at the same time, and all were keen on his gathering, nothing remained for the imamate but age.",
+    "The legitimacy of the call to prayer for the prayers.",
+    "That the Prophet, peace and blessings of Allah be upon him, used to teach people by word and deed.",
+    "The recommendation of the ruler's asking the individuals under his care about their condition."
+   ],
+   "backTranslation": "Explaining the compassion of the Prophet, peace and blessings of Allah be upon him, for his Companions. The obligation of travelling in search of knowledge, if it is not available to a person in his own land. Whoever wants knowledge must search for it, be patient in acquiring it, and leave family and loved ones in order to reach it. Young people are stronger in carrying knowledge and in travelling for it. The obligation of enjoining good and forbidding evil. The obligation of the scholar to teach people who do not know and to give them understanding of the religion. If the learner returns to people who have less knowledge than he, it is obligatory on him to teach them. The obligatory prayers have times that can only be known by being taught. Putting forward the eldest in leading the prayer if he is equal to others in knowledge or more knowledgeable than them. People are led in prayer by the one who knows the Book of Allah and the Sunnah of His Messenger best; but since they had learned together with the Messenger of Allah, peace and blessings of Allah be upon him, at the same time, and all were keen on his gathering, nothing remained for the imamate but age. The legitimacy of the call to prayer for the prayers. That the Prophet, peace and blessings of Allah be upon him, used to teach people by word and deed. The recommendation of the ruler's asking the individuals under his care about their condition.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3065:sharh",
+   "hadith": "3065",
+   "field": "sharh",
+   "ar": "قَدِمَ النبي صلى الله عليه وسلم مكة في حجة الوداع ومعه هديه وقدم علي بن أبى طالب رضي الله عنه من اليمن، ومعه هدي، وبما أنها صدقة للفقراء والمساكين، فليس لمهديها حق التصرف بها، أو بشيء منها على طريقة المعاوضة، فقد نهاه أن يعطي جازرها منها، معاوضة له على عمله، وإنما أعطاه أجرته من غير لحمها وجلودها وأجلتها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3065",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu yimid Makka xajkii macsalaamaynta isagoo wata hadyadiisii, Cali ibnu Abii Daalibna, Allaha ka raali ahaade, wuxuu ka yimid Yaman isagoo wata hadyad; maadaama ay sadaqo u tahay faqiirrada iyo masaakiinta, qofka bixiyay xaq uma laha inuu iyada ama wax ka mid ah u isticmaalo si beddel ah; wuxuuna ka reebay inuu kawaankeeda wax ka siiyo iyadoo beddel u ah shaqadiisa, balse wuxuu siiyay mushaarkiisa wax aan ahayn hilibkeeda, haraggeeda iyo gogosheeda."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu yimid Makka xajkii macsalaamaynta isagoo wata hadyadiisii, Cali ibnu Abii Daalibna, Allaha ka raali ahaade, wuxuu ka yimid Yaman isagoo wata hadyad; maadaama ay sadaqo u tahay faqiirrada iyo masaakiinta, qofka bixiyay xaq uma laha inuu iyada ama wax ka mid ah u isticmaalo si beddel ah; wuxuuna ka reebay inuu kawaankeeda wax ka siiyo iyadoo beddel u ah shaqadiisa, balse wuxuu siiyay mushaarkiisa wax aan ahayn hilibkeeda, haraggeeda iyo gogosheeda.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, came to Makkah in the Farewell Hajj with his sacrificial animals, and Ali ibn Abi Talib, may Allah be pleased with him, came from Yemen with sacrificial animals; and since they are charity for the poor and the needy, the one who offers them has no right to dispose of them or of anything of them by way of exchange; so he forbade him to give its butcher any of it as payment for his work, and he only gave him his wage from other than its meat, its hides and its coverings."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, came to Makkah in the Farewell Hajj with his sacrificial animals, and Ali ibn Abi Talib, may Allah be pleased with him, came from Yemen with sacrificial animals; and since they are charity for the poor and the needy, the one who offers them has no right to dispose of them or of anything of them by way of exchange; so he forbade him to give its butcher any of it as payment for his work, and he only gave him his wage from other than its meat, its hides and its coverings.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3065:benefits",
+   "hadith": "3065",
+   "field": "benefits",
+   "ar": [
+    "مشروعية الهدي، وأنه من فعل النبي -صلى الله عليه وسلم-.",
+    "الأفضل كونه كثيرًا، عظيم النفع، فقد أهدى النبي -صلى الله عليه وسلم- مائة بدنة.",
+    "الأفضل أن يتصدق بها، وبما يتبعها، من جلود وأجلة، وله أن يأكل من هدي التطوع وما أهداه في الحج بأنواعه الثلث فأقل.",
+    "لا يعطى الجزار من الهدي شيئًا على سبيل المعاوضة والأجرة، أما إذا أعطي أجرته كاملة، ثم تصدق عليه صاحبها -إذا كان فقيرًا- فلا بأس.",
+    "جواز التوكيل في ذبحها والتصدق بها.",
+    "منع بيع شيء من الهدي كما يُمنع أن يجعل شيء من لحمها أجرة للجزار.",
+    "فضل علي بن أبي طالب -رضي الله عنه-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3065",
+   "sentences": [
+    "Sharciyadda hadyada, iyo inay ka mid tahay falka Nabiga nabadgelyo iyo naxariis Allaha siiyee.",
+    "Waxaa fiican inay badan tahay oo manfac weyn leedahay, waayo Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu hadyad ahaan u bixiyay boqol awr.",
+    "Waxaa fiican in lagu sadaqaysto iyada iyo waxa raacsan oo ah harag iyo gogol; wuxuuna cuni karaa hadyada naafilada ah iyo wixii uu ku bixiyay xajka noocyadiisa saddexda ah, saddex meelood meel ama ka yar.",
+    "«لا يعطى الجزار» waxba hadyada ka mid ah si beddel iyo mushaar ah; laakiin haddii la siiyo mushaarkiisa oo dhan, kaddib milkiiluhu ku sadaqaysto haddii uu faqiir yahay, dhib ma leh.",
+    "Bannaanaanta in loo wakiisho qalitaankeeda iyo ku sadaqaysigeeda.",
+    "Mamnuucidda iibinta wax hadyada ka mid ah, sida loo mamnuucay in wax hilibkeeda ka mid ah laga dhigo mushaarka kawaanka.",
+    "Fadliga Cali ibnu Abii Daalib, Allaha ka raali ahaade."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Sharciyadda hadyada, iyo inay ka mid tahay falka Nabiga nabadgelyo iyo naxariis Allaha siiyee.",
+    "Waxaa fiican inay badan tahay oo manfac weyn leedahay, waayo Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu hadyad ahaan u bixiyay boqol awr.",
+    "Waxaa fiican in lagu sadaqaysto iyada iyo waxa raacsan oo ah harag iyo gogol; wuxuuna cuni karaa hadyada naafilada ah iyo wixii uu ku bixiyay xajka noocyadiisa saddexda ah, saddex meelood meel ama ka yar.",
+    "«لا يعطى الجزار» waxba hadyada ka mid ah si beddel iyo mushaar ah; laakiin haddii la siiyo mushaarkiisa oo dhan, kaddib milkiiluhu ku sadaqaysto haddii uu faqiir yahay, dhib ma leh.",
+    "Bannaanaanta in loo wakiisho qalitaankeeda iyo ku sadaqaysigeeda.",
+    "Mamnuucidda iibinta wax hadyada ka mid ah, sida loo mamnuucay in wax hilibkeeda ka mid ah laga dhigo mushaarka kawaanka.",
+    "Fadliga Cali ibnu Abii Daalib, Allaha ka raali ahaade."
+   ],
+   "backSentences": [
+    "The legitimacy of the sacrificial offering, and that it is among the acts of the Prophet, peace and blessings of Allah be upon him.",
+    "It is better that it be plentiful and of great benefit, for the Prophet, peace and blessings of Allah be upon him, offered a hundred camels.",
+    "It is better to give it in charity together with what goes with it of hides and coverings; and he may eat of the voluntary offering and of what he offered in Hajj in its three kinds a third or less.",
+    "«لا يعطى الجزار» anything of the offering by way of exchange and wage; but if he is given his full wage, and then its owner gives him charity, if he is poor, there is no harm.",
+    "The permissibility of appointing an agent to slaughter it and give it in charity.",
+    "The prohibition of selling anything of the offering, just as it is prohibited to make anything of its meat the butcher's wage.",
+    "The merit of Ali ibn Abi Talib, may Allah be pleased with him."
+   ],
+   "backTranslation": "The legitimacy of the sacrificial offering, and that it is among the acts of the Prophet, peace and blessings of Allah be upon him. It is better that it be plentiful and of great benefit, for the Prophet, peace and blessings of Allah be upon him, offered a hundred camels. It is better to give it in charity together with what goes with it of hides and coverings; and he may eat of the voluntary offering and of what he offered in Hajj in its three kinds a third or less. «لا يعطى الجزار» anything of the offering by way of exchange and wage; but if he is given his full wage, and then its owner gives him charity, if he is poor, there is no harm. The permissibility of appointing an agent to slaughter it and give it in charity. The prohibition of selling anything of the offering, just as it is prohibited to make anything of its meat the butcher's wage. The merit of Ali ibn Abi Talib, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يعطى الجزار"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يعطى الجزار",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3069:sharh",
+   "hadith": "3069",
+   "field": "sharh",
+   "ar": "في الحديث أنَّ أكرم الناس من حيث النسب والمعادن والأصول، هم الخيار في الجاهلية، لكن بشرط إذا فقهوا، فمثلا بنو هاشم من المعروف هم خيار قريش في الإسلام، لكن بشرط أن يفقهوا في دين الله، وأن يتعلموا أحكامه، فإن لم يحصل لهم الفقه في الدين، فإنَّ شَرَف النَّسب لا يشفع لصاحبه، وإن عَلاَ نسبه وكان من خيار العرب نسبا ومعدِنا، فإنَّه ليس مِن أكرم الخلق عند الله، وليس مِن خيار الخلق، وعليه فالإنسان يشرف بنسبه، لكن بشرط الفقه في الدين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3069",
+   "sentences": [
+    "Xadiiska waxaa ku jira in dadka ugu sharafta badan dhanka nasabka, macdanta iyo asalka ay yihiin «الخيار في الجاهلية», laakiin shardi ah haddii ay fahmaan; tusaale ahaan Banu Haashim waxaa la yaqaan inay yihiin kuwa ugu wanaagsan Qureysh Islaamka, laakiin shardi ah inay fahmaan diinta Ilaahay oo bartaan xukummadeeda; haddii aysan helin fahamka diinta, sharafta nasabku uma shafeecayso qofka leh, xataa haddii nasabkiisu sarreeyo oo uu ka mid yahay kuwa ugu wanaagsan Carabta nasab iyo macdan ahaan; isagu kama mid aha kuwa ugu sharafta badan makhluuqa Ilaahay agtiisa, kamana mid aha kuwa ugu wanaagsan makhluuqa; sidaas darteed qofku wuxuu ku sharfaa nasabkiisa, laakiin shardi ah fahamka diinta."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Xadiiska waxaa ku jira in dadka ugu sharafta badan dhanka nasabka, macdanta iyo asalka ay yihiin «الخيار في الجاهلية», laakiin shardi ah haddii ay fahmaan; tusaale ahaan Banu Haashim waxaa la yaqaan inay yihiin kuwa ugu wanaagsan Qureysh Islaamka, laakiin shardi ah inay fahmaan diinta Ilaahay oo bartaan xukummadeeda; haddii aysan helin fahamka diinta, sharafta nasabku uma shafeecayso qofka leh, xataa haddii nasabkiisu sarreeyo oo uu ka mid yahay kuwa ugu wanaagsan Carabta nasab iyo macdan ahaan; isagu kama mid aha kuwa ugu sharafta badan makhluuqa Ilaahay agtiisa, kamana mid aha kuwa ugu wanaagsan makhluuqa; sidaas darteed qofku wuxuu ku sharfaa nasabkiisa, laakiin shardi ah fahamka diinta.",
+   "backSentences": [
+    "In the hadith is that the noblest of people in lineage, origins and roots are «الخيار في الجاهلية», but on condition that they understand; for example the Banu Hashim are known to be the best of Quraysh in Islam, but on condition that they understand the religion of Allah and learn its rulings; if they do not attain understanding of the religion, the honour of lineage does not intercede for its owner, even if his lineage is high and he is among the best of the Arabs in lineage and origin; he is not among the noblest of creation with Allah, nor among the best of creation; and so a person is honoured by his lineage, but on condition of understanding the religion."
+   ],
+   "backTranslation": "In the hadith is that the noblest of people in lineage, origins and roots are «الخيار في الجاهلية», but on condition that they understand; for example the Banu Hashim are known to be the best of Quraysh in Islam, but on condition that they understand the religion of Allah and learn its rulings; if they do not attain understanding of the religion, the honour of lineage does not intercede for its owner, even if his lineage is high and he is among the best of the Arabs in lineage and origin; he is not among the noblest of creation with Allah, nor among the best of creation; and so a person is honoured by his lineage, but on condition of understanding the religion.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam"
+   ],
+   "keptArabic": [
+    "الخيار في الجاهلية"
+   ],
+   "keptMore": [
+    {
+     "ar": "الخيار في الجاهلية",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3069:benefits",
+   "hadith": "3069",
+   "field": "benefits",
+   "ar": [
+    "يشرف الإنسان بشرف آبائه وعشيرته إذا كانوا أتقياء، وكان هو على شاكلتهم وطريقتهم.",
+    "أصحاب المروءات ومكارم الأخلاق في الجاهلية هم أصحابها في الإسلام إذا علموا أحكام الشرع.",
+    "النَّسب له أثر في الفضل بالشرط السابق، ولهذا كان بنو هاشم أطيب الناس وأشرفهم نسبا، ومن ثم كان رسول الله -صلى الله عليه وسلَّم- الذي هو أشرف الخلق  من سُلالتِهم، فلولا أنَّ هذا البطن من بني آدم أشرف البطون، ما كان فيه النبي -صلى الله عليه وسلم-، فلا يبعث الرسول إِلاَّ في أشرف البطون وأعلى الأنساب.",
+    "بيَّن الحديث أقسام الناس وشرف انتسابهم وأنسابهم، وأن من الأنساب شريف ومنها دون ذلك.",
+    "شرف النسب يعتبر إذا انضم إليه التقوى والخوف من الله، وإلا فلا.",
+    "الإنسان يكرم ويشرف بتقوى الله -عز وجل-، وأنَّ من كان تقيًّا كان له الخير في الدنيا رفيع الدرجة في الآخرة.",
+    "بيان فضيلة نبي الله يوسف -عليه الصلاة والسلام-، فقد جمع مكارم الأخلاق مع شرف النبوة مع شرف النسب، وانضم إليه شرف العلم بتعبير الرؤيا وتَمَكُّنِه من سياسة التدبير.",
+    "بيان فضل العلم وأنّه أفضل من النسب والحسب والجاه والمال."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3069",
+   "sentences": [
+    "Qofku wuxuu ku sharfaa sharafta aabbayaashiis iyo qabiilkiisa haddii ay ahaayeen dad Ilaah ka cabsi leh, isaguna uu ku jiro qaabkooda iyo jidkooda.",
+    "Dadka muruwadda iyo akhlaaqda wanaagsan lahaa jaahiliyadda waa kuwa leh Islaamka haddii ay bartaan xukummada shareecada.",
+    "Nasabku wuxuu saamayn ku leeyahay fadliga marka shardigii hore la helo; sidaas darteed Banu Haashim waxay ahaayeen dadka ugu wanaagsan uguna nasab sharafta badan, sidaas darteedna Rasuulka nabadgelyo iyo naxariis Allaha siiyee oo ah makhluuqa ugu sharafta badan wuxuu ka mid yahay farcankooda; haddii aanay qolodan bani-aadamka ahayn qolada ugu sharafta badan, Nabigu nabadgelyo iyo naxariis Allaha siiyee kuma jireen; waayo Rasuulka waxaa lagu soo diraa oo keliya qolooyinka ugu sharafta badan iyo nasabyada ugu sarreeya.",
+    "Xadiisku wuxuu caddeeyay qaybaha dadka iyo sharafta abtirsiintooda iyo nasabyadooda, iyo in nasabyada qaarkood sharaf leeyihiin qaarna ka hooseeyaan.",
+    "Sharafta nasabka waa la tixgeliyaa haddii lagu daro taqwada iyo ka cabsida Ilaahay, haddii kalese maya.",
+    "Qofku wuxuu ku sharfaa oo ku karaameeyaa taqwada Ilaahay Casa Wajala, qofkii Ilaah ka cabsi leh wuxuu helaa khayr aduunka iyo darajo sare aakhiro.",
+    "Caddaynta fadliga nabiga Ilaahay Yuusuf, nabadi korkiisa ha ahaatee, waayo wuxuu isku daray akhlaaqda wanaagsan, sharafta nabinimada iyo sharafta nasabka, waxaana loogu daray sharafta cilmiga fasiraadda riyada iyo awoodda maamulka.",
+    "Caddaynta fadliga cilmiga iyo inuu ka fadli badan yahay nasabka, sharafta abtirsiinta, jaahda iyo maalka."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Qofku wuxuu ku sharfaa sharafta aabbayaashiis iyo qabiilkiisa haddii ay ahaayeen dad Ilaah ka cabsi leh, isaguna uu ku jiro qaabkooda iyo jidkooda.",
+    "Dadka muruwadda iyo akhlaaqda wanaagsan lahaa jaahiliyadda waa kuwa leh Islaamka haddii ay bartaan xukummada shareecada.",
+    "Nasabku wuxuu saamayn ku leeyahay fadliga marka shardigii hore la helo; sidaas darteed Banu Haashim waxay ahaayeen dadka ugu wanaagsan uguna nasab sharafta badan, sidaas darteedna Rasuulka nabadgelyo iyo naxariis Allaha siiyee oo ah makhluuqa ugu sharafta badan wuxuu ka mid yahay farcankooda; haddii aanay qolodan bani-aadamka ahayn qolada ugu sharafta badan, Nabigu nabadgelyo iyo naxariis Allaha siiyee kuma jireen; waayo Rasuulka waxaa lagu soo diraa oo keliya qolooyinka ugu sharafta badan iyo nasabyada ugu sarreeya.",
+    "Xadiisku wuxuu caddeeyay qaybaha dadka iyo sharafta abtirsiintooda iyo nasabyadooda, iyo in nasabyada qaarkood sharaf leeyihiin qaarna ka hooseeyaan.",
+    "Sharafta nasabka waa la tixgeliyaa haddii lagu daro taqwada iyo ka cabsida Ilaahay, haddii kalese maya.",
+    "Qofku wuxuu ku sharfaa oo ku karaameeyaa taqwada Ilaahay Casa Wajala, qofkii Ilaah ka cabsi leh wuxuu helaa khayr aduunka iyo darajo sare aakhiro.",
+    "Caddaynta fadliga nabiga Ilaahay Yuusuf, nabadi korkiisa ha ahaatee, waayo wuxuu isku daray akhlaaqda wanaagsan, sharafta nabinimada iyo sharafta nasabka, waxaana loogu daray sharafta cilmiga fasiraadda riyada iyo awoodda maamulka.",
+    "Caddaynta fadliga cilmiga iyo inuu ka fadli badan yahay nasabka, sharafta abtirsiinta, jaahda iyo maalka."
+   ],
+   "backSentences": [
+    "A person is honoured by the honour of his fathers and his clan if they were pious and he is in their mould and on their way.",
+    "The people of manliness and noble morals in the Jahiliyyah are their people in Islam if they learn the rulings of the Sharia.",
+    "Lineage has an effect on merit with the previous condition; and for this the Banu Hashim were the best of people and the noblest in lineage, and so the Messenger of Allah, peace and blessings of Allah be upon him, the noblest of creation, is of their descent; were this branch of the children of Adam not the noblest branch, the Prophet, peace and blessings of Allah be upon him, would not have been in it; for the Messenger is only sent in the noblest branches and the highest lineages.",
+    "The hadith explained the classes of people and the honour of their descent and lineages, and that among lineages some are noble and some less than that.",
+    "The honour of lineage counts if piety and fear of Allah are joined to it, and otherwise not.",
+    "A person is honoured and ennobled by the fear of Allah, the Mighty and Majestic, and whoever is pious has good in this world and a high rank in the Hereafter.",
+    "Explaining the merit of the Prophet of Allah Yusuf, peace be upon him, for he combined noble morals with the honour of prophethood and the honour of lineage, and to that was added the honour of knowledge in interpreting dreams and his ability in managing affairs.",
+    "Explaining the merit of knowledge and that it is better than lineage, ancestry, rank and wealth."
+   ],
+   "backTranslation": "A person is honoured by the honour of his fathers and his clan if they were pious and he is in their mould and on their way. The people of manliness and noble morals in the Jahiliyyah are their people in Islam if they learn the rulings of the Sharia. Lineage has an effect on merit with the previous condition; and for this the Banu Hashim were the best of people and the noblest in lineage, and so the Messenger of Allah, peace and blessings of Allah be upon him, the noblest of creation, is of their descent; were this branch of the children of Adam not the noblest branch, the Prophet, peace and blessings of Allah be upon him, would not have been in it; for the Messenger is only sent in the noblest branches and the highest lineages. The hadith explained the classes of people and the honour of their descent and lineages, and that among lineages some are noble and some less than that. The honour of lineage counts if piety and fear of Allah are joined to it, and otherwise not. A person is honoured and ennobled by the fear of Allah, the Mighty and Majestic, and whoever is pious has good in this world and a high rank in the Hereafter. Explaining the merit of the Prophet of Allah Yusuf, peace be upon him, for he combined noble morals with the honour of prophethood and the honour of lineage, and to that was added the honour of knowledge in interpreting dreams and his ability in managing affairs. Explaining the merit of knowledge and that it is better than lineage, ancestry, rank and wealth.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.islam",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet Yusuf), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3073:benefits",
+   "hadith": "3073",
+   "field": "benefits",
+   "ar": [
+    "استحباب التبشير بالخير كما فعل رسول الله صلى الله عليه وسلم حيث بشر أصحابه الثلاثة بالجنة.",
+    "حرص الصحابة على ملازمة الرسول -صلى الله عليه وسلم-.",
+    "بيان فضائل أبي بكر وعمر وعثمان -رضي الله عنهم- وأنهم من أهل الجنة.",
+    "الحديث من دلائل النبوة؛ فقد أخبر رسول الله -صلى الله عليه وسلم- عثمان -رضي الله عنهم- بما سيصيب فوقع ما أخبر به رسول الله -صلى الله عليه وسلم-.",
+    "جواز رجاء الإنسان الخير لأهله وأخيه.",
+    "اشتمل الحديث على آداب الاستئذان؛ منها:لابد من الاستئذان قبل الدخول على الناس، ينبغي أن يكون الاستئذان بحسن أدب، ذكر الاسم عند الاستئذان،فلا يدخل المستأذن حتى يؤذن له.",
+    "جواز التبرع بخدمة الآخرين.",
+    "استحباب الجلوس عن يمين المقيم في المكان؛ لأنها أشرف الجهات.",
+    "جواز الجلوس إذا دخل مكانا حيث يجد فراغا.",
+    "تأويل سعيد بن المسيب -رحمه الله-، فأولتها قبورهم فيه وقوع التأويل في اليقظة، وهو ما يسمى الفراسة، ومراده اجتماع الصاحبين مع النبي -صلى الله عليه وسلم- في الدفن، وانفراد عثمان عنهم في البقيع، وفي الحديث تأويل آخر وهو دخولهم بهذا الترتيب مؤول بترتيبهم بعده في الخلافة.",
+    "الصبر على توقيع المصيبة، وحمد الله تعالى على السراء والضراء.",
+    "من استُعْمِل على أمر لاينبغي له التصرف بشيء إلا بإذن مُستعمِلِه.",
+    "حديث الآحاد الصحيح حجة بنفسه في العقيدة والأحكام الشرعية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3073",
+   "sentences": [
+    "In la jecel yahay in khayr lagu bishaareeyo, sida uu sameeyay Rasuulka nabadgelyo iyo naxariis Allaha siiyee markuu saddexdiisii asxaab ku bishaareeyay Janada.",
+    "Dadaalka asaxaabta ee ah inay la joogaan Rasuulka nabadgelyo iyo naxariis Allaha siiyee.",
+    "Caddaynta fadliyada Abuu Bakar, Cumar iyo Cusmaan, Allaha ka raali ahaadee, iyo inay ka mid yihiin ehelka Janada.",
+    "Xadiisku wuxuu ka mid yahay caddaymaha nabinimada;",
+    "waayo Rasuulka nabadgelyo iyo naxariis Allaha siiyee wuxuu Cusmaan, Allaha ka raali ahaadee, uga warramay waxa ku dhici doona, markaasaa dhacay wixii Rasuulka nabadgelyo iyo naxariis Allaha siiyee ka warramay.",
+    "Bannaanaanta in qofku khayr u rajeeyo ehelkiisa iyo walaalkiis.",
+    "Xadiisku wuxuu ka kooban yahay edebta idan-weydiisashada;",
+    "waxaa ka mid ah: waa in idan la weydiisto ka hor inta aan dadka loo gelin; idan-weydiisashaduna waa inay ahaato edeb wanaagsan; magaca oo la sheego marka idan la weydiisanayo; qofka idanka weydiisanayaana ma galo ilaa loo oggolaado.",
+    "Bannaanaanta in si mutadawacnimo ah loogu adeego dadka kale.",
+    "In la jecel yahay in la fadhiisto midigta qofka meesha jooga;",
+    "maxaa yeelay waa dhinaca ugu sharafta badan.",
+    "Bannaanaanta in qofku fadhiisto meeshii uu bannaan ka helo marka uu meel galo.",
+    "Fasiraaddii Saciid ibnu al-Musayyib, Ilaahay ha u naxariistee: «waxaan u fasiray qabuuradooda», waxaa ku jira in fasiraaddu dhacdo xaalad soo jeedin ah, taas oo loo yaqaan firaasada; ujeeddadiisuna waa in labada saaxiib ay Nabiga nabadgelyo iyo naxariis Allaha siiyee la wada aasan yihiin, Cusmaanna uu kaga gooni yahay al-Baqiic; xadiiskana waxaa ku jira fasiraad kale oo ah in gelitaankoodii habkan loo fasiray habka ay isugu xigeen ka dib isaga khilaafada.",
+    "Ku samirka dhicitaanka musiibada, iyo ku mahadinta Ilaahay ee sarreeya farxadda iyo dhibaatadaba.",
+    "Qofkii arrin loo xilsaaro waa inuusan waxba ku dhaqaaqin idanka kan xilsaaray mooyee.",
+    "Xadiiska aaxaadka ah ee saxda ah waa xujo laftiisa ah caqiidada iyo xukummada shareecada."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "In la jecel yahay in khayr lagu bishaareeyo, sida uu sameeyay Rasuulka nabadgelyo iyo naxariis Allaha siiyee markuu saddexdiisii asxaab ku bishaareeyay Janada.",
+    "Dadaalka asaxaabta ee ah inay la joogaan Rasuulka nabadgelyo iyo naxariis Allaha siiyee.",
+    "Caddaynta fadliyada Abuu Bakar, Cumar iyo Cusmaan, Allaha ka raali ahaadee, iyo inay ka mid yihiin ehelka Janada.",
+    "Xadiisku wuxuu ka mid yahay caddaymaha nabinimada; waayo Rasuulka nabadgelyo iyo naxariis Allaha siiyee wuxuu Cusmaan, Allaha ka raali ahaadee, uga warramay waxa ku dhici doona, markaasaa dhacay wixii Rasuulka nabadgelyo iyo naxariis Allaha siiyee ka warramay.",
+    "Bannaanaanta in qofku khayr u rajeeyo ehelkiisa iyo walaalkiis.",
+    "Xadiisku wuxuu ka kooban yahay edebta idan-weydiisashada; waxaa ka mid ah: waa in idan la weydiisto ka hor inta aan dadka loo gelin; idan-weydiisashaduna waa inay ahaato edeb wanaagsan; magaca oo la sheego marka idan la weydiisanayo; qofka idanka weydiisanayaana ma galo ilaa loo oggolaado.",
+    "Bannaanaanta in si mutadawacnimo ah loogu adeego dadka kale.",
+    "In la jecel yahay in la fadhiisto midigta qofka meesha jooga; maxaa yeelay waa dhinaca ugu sharafta badan.",
+    "Bannaanaanta in qofku fadhiisto meeshii uu bannaan ka helo marka uu meel galo.",
+    "Fasiraaddii Saciid ibnu al-Musayyib, Ilaahay ha u naxariistee: «waxaan u fasiray qabuuradooda», waxaa ku jira in fasiraaddu dhacdo xaalad soo jeedin ah, taas oo loo yaqaan firaasada; ujeeddadiisuna waa in labada saaxiib ay Nabiga nabadgelyo iyo naxariis Allaha siiyee la wada aasan yihiin, Cusmaanna uu kaga gooni yahay al-Baqiic; xadiiskana waxaa ku jira fasiraad kale oo ah in gelitaankoodii habkan loo fasiray habka ay isugu xigeen ka dib isaga khilaafada.",
+    "Ku samirka dhicitaanka musiibada, iyo ku mahadinta Ilaahay ee sarreeya farxadda iyo dhibaatadaba.",
+    "Qofkii arrin loo xilsaaro waa inuusan waxba ku dhaqaaqin idanka kan xilsaaray mooyee.",
+    "Xadiiska aaxaadka ah ee saxda ah waa xujo laftiisa ah caqiidada iyo xukummada shareecada."
+   ],
+   "backSentences": [
+    "The recommendation of giving glad tidings of good, as the Messenger of Allah, peace and blessings of Allah be upon him, did when he gave his three Companions glad tidings of Paradise.",
+    "The eagerness of the Companions to stay close to the Messenger, peace and blessings of Allah be upon him.",
+    "Explaining the merits of Abu Bakr, Umar and Uthman, may Allah be pleased with them, and that they are among the people of Paradise.",
+    "The hadith is among the proofs of prophethood;",
+    "for the Messenger of Allah, peace and blessings of Allah be upon him, told Uthman, may Allah be pleased with him, of what would befall him, and what the Messenger of Allah, peace and blessings of Allah be upon him, foretold happened.",
+    "The permissibility of a person's hoping good for his family and his brother.",
+    "The hadith contains the manners of asking permission;",
+    "among them: one must ask permission before entering upon people; asking permission should be with good manners; mentioning one's name when asking permission; and the one asking does not enter until he is given permission.",
+    "The permissibility of volunteering to serve others.",
+    "The recommendation of sitting to the right of the one staying in the place;",
+    "because it is the noblest side.",
+    "The permissibility of sitting, when one enters a place, where one finds a space.",
+    "The interpretation of Said ibn al-Musayyib, may Allah have mercy on him, «I interpreted it as their graves», shows that interpretation happens while awake, which is called insight; his meaning is the two companions being together with the Prophet, peace and blessings of Allah be upon him, in burial, and Uthman being apart from them in al-Baqi; and in the hadith is another interpretation: their entering in this order is interpreted as their order after him in the caliphate.",
+    "Patience when affliction occurs, and praising Allah the Exalted in prosperity and adversity.",
+    "Whoever is placed over a matter should not dispose of anything except with the permission of the one who placed him.",
+    "The authentic solitary hadith is a proof in itself in creed and in the rulings of the Sharia."
+   ],
+   "backTranslation": "The recommendation of giving glad tidings of good, as the Messenger of Allah, peace and blessings of Allah be upon him, did when he gave his three Companions glad tidings of Paradise. The eagerness of the Companions to stay close to the Messenger, peace and blessings of Allah be upon him. Explaining the merits of Abu Bakr, Umar and Uthman, may Allah be pleased with them, and that they are among the people of Paradise. The hadith is among the proofs of prophethood; for the Messenger of Allah, peace and blessings of Allah be upon him, told Uthman, may Allah be pleased with him, of what would befall him, and what the Messenger of Allah, peace and blessings of Allah be upon him, foretold happened. The permissibility of a person's hoping good for his family and his brother. The hadith contains the manners of asking permission; among them: one must ask permission before entering upon people; asking permission should be with good manners; mentioning one's name when asking permission; and the one asking does not enter until he is given permission. The permissibility of volunteering to serve others. The recommendation of sitting to the right of the one staying in the place; because it is the noblest side. The permissibility of sitting, when one enters a place, where one finds a space. The interpretation of Said ibn al-Musayyib, may Allah have mercy on him, «I interpreted it as their graves», shows that interpretation happens while awake, which is called insight; his meaning is the two companions being together with the Prophet, peace and blessings of Allah be upon him, in burial, and Uthman being apart from them in al-Baqi; and in the hadith is another interpretation: their entering in this order is interpreted as their order after him in the caliphate. Patience when affliction occurs, and praising Allah the Exalted in prosperity and adversity. Whoever is placed over a matter should not dispose of anything except with the permission of the one who placed him. The authentic solitary hadith is a proof in itself in creed and in the rulings of the Sharia.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -3801,6 +4219,14 @@
   {
    "id": "3058:sharh",
    "reason": "Sentence 1 quotes, in parentheses, «إذا ودع رجلا» and «أخذ بيده فلا يدعها», the words of another narration («وهذا ما جاء في بعض الروايات»), a hadith with no number in our data: translating them would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3059:sharh",
+   "reason": "Sentence 8 quotes «إذا قمت إلى الصلاة فأسبغ الوضوء، ثم استقبل القبلة، فكبر، ثم اقرأ ما تيسر معك من القرآن، ثم اركع» (the hadith of the man who prayed badly), which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near ids 3185, 10901): a hadith with no number here; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3073:sharh",
+   "reason": "Sentence 14 brings, unquoted, the Prophet's own words «ذهبت أنا وأبو بكر وعمر، وجئت أنا وأبو بكر وعمر», a hadith with no number in our data: translating it would translate a hadith (CLAUDE.md §1); decision 37, as 2935:sharh. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
