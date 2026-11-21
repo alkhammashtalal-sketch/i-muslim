@@ -24,7 +24,7 @@ import { HOME } from '../../strings'
 import { hadithPath, navigate } from '../../../../quran/route'
 import { bodies } from '../engine/astro'
 import { drawMilkyWay, drawMoon, drawStars, projectDate, type Hit } from '../engine/draw'
-import { DAY_MOON_LOOK, NIGHT_LOOK, bolt, drawFullClouds, drawGround, drawNightAir, drawPhoto, drawSun, drawTone, fullView, ridgeTop, streakTile, type FullTime } from '../engine/full'
+import { DAY_MOON_LOOK, NIGHT_LOOK, bolt, drawFullClouds, drawOpenDay, drawWisps, drawGround, drawNightAir, drawPhoto, drawSun, drawTone, fullView, ridgeTop, streakTile, type FullTime } from '../engine/full'
 import { fullPictures, loadFull, loadMilkyWay, type FullBundle, type FullPicture } from '../engine/load'
 import { attachGestures, type Zoom } from '../gestures'
 import { moonCard, starCard, type Card } from '../info'
@@ -34,7 +34,7 @@ import { DARK_INK, skyWeatherOf, weatherNow, type WeatherNow } from '../weather'
 import { creditText } from '../weather-credit'
 import { dustNow } from '../dust'
 import { watchIdle } from '../idle'
-import { CubeA, SealB } from '../QiblaGlyph'
+import { HorizonCube } from '../QiblaGlyph'
 import type { QiblaStyle } from '../look'
 import { openToday } from '../../../daily/Screen'
 import { SOURCES_PATH } from '../../../sources/place'
@@ -42,7 +42,7 @@ import RAIN from '../../../../../../data/sky-rain.json'
 import AFTER_RAIN from '../../../../../../data/sky-after-rain.json'
 import { startGlass, type Glass } from './glass'
 import { reducedMotion, useOnline, useStill } from './states'
-import { fullTimeOf, maghribPill, moves, nextFlashIn, photoOf } from './model'
+import { fullTimeOf, maghribPill, moves, nextFlashIn, openDay, photoOf, picturesOf } from './model'
 // the cards a tap opens and the rain's line are the instruments' own (sky-top.css), then the full sky's
 import '../sky-top.css'
 import './sky-full.css'
@@ -51,6 +51,9 @@ export const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', n
 const toSources = () => openToday(SOURCES_PATH)
 /** How far the sky runs under the cards, fading into the page (build.py's sky of 560 px from the page's top). */
 const TAIL = 140
+/** The band's gain on the home's night (decision 265 (أ) §2): the Night board's band, brighter than render.py's 0.55
+ *  because the board shows it at 100° of view where the home shows the whole sky to the zenith. */
+const HOME_BAND_GAIN = 0.85
 
 const tempText = (lang: string, c: number) => {
   const n = Math.round(c)
@@ -206,11 +209,8 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
   }, [look])
   const want = useMemo(() => {
     if (look !== 'sky') return [] as FullPicture[]
-    const p = photoOf(time, wx)
-    const out: FullPicture[] = p ? [p] : []
-    if (wx !== 'fog' && wx !== 'dust') out.push(night ? 'cloud-kl-night' : 'cloud-kl-day', night ? 'cloud-rg-night' : 'cloud-rg-day')
-    return out
-  }, [look, time, wx, night])
+    return picturesOf(time, wx)
+  }, [look, time, wx])
   const [pics, setPics] = useState<{ key: string; p: Partial<Record<FullPicture, CanvasImageSource & { width: number; height: number }>> } | null>(null)
   useEffect(() => {
     if (look !== 'sky') return
@@ -261,19 +261,21 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
     let starHits: Hit[] = []
     let moon: { x: number; y: number; r: number } | null = null
     const P = pics!.p
+    const open = openDay(time, wx)
     if (night) {
       const dim = wet ? 0.7 : wx === 'cloudy' ? 0.85 : 1
       drawNightAir(g, view, W, H, dim)
       const veiled = wet ? 0 : wx === 'cloudy' ? 0.3 : wx === 'fog' ? 0.25 : 1
       if (veiled > 0) {
-        drawMilkyWay(g, view, mw!, { ...NIGHT_LOOK, mw: { ...NIGHT_LOOK.mw, alpha: veiled } }, 0.75)
+        drawMilkyWay(g, view, mw!, { ...NIGHT_LOOK, mw: { ...NIGHT_LOOK.mw, gain: HOME_BAND_GAIN, alpha: veiled } }, 0.75)
         starHits = drawStars(g, view, data!.stars, { ...NIGHT_LOOK, star: { ...NIGHT_LOOK.star, alpha: veiled } })
       }
       moon = drawMoon(g, view, data!.moonTex, b, 30, dpr, NIGHT_LOOK)
     } else {
       const ph = photoOf(time, wx)
       const im = ph ? P[ph] : undefined
-      if (im) drawPhoto(g, im, W, H)
+      if (open) drawOpenDay(g, W, H, east)
+      else if (im) drawPhoto(g, im, W, H)
       drawTone(g, W, H, wx, false)
       if (time === 'asr' && !wet) {
         // Asr's warm light low in the west (build.py's .light-asr)
@@ -304,7 +306,13 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
     const M = 40
     const gf = prep(far.current, W + 2 * M, H, Math.min(2, dpr))
     const gn = prep(near.current, W + 2 * M, H, Math.min(2, dpr))
-    if (kl && rg && gf && gn) {
+    const alto = P['cloud-alto'], wisp = P['cloud-wisp']
+    if (open && alto && wisp && gf && gn) {
+      gf.translate(M, 0)
+      gn.translate(M, 0)
+      drawWisps(gf, alto, wisp, W, wx === 'partly', 'behind', east)
+      drawWisps(gn, alto, wisp, W, wx === 'partly', 'front', east)
+    } else if (kl && rg && gf && gn) {
       gf.translate(M, 0)
       gn.translate(M, 0)
       drawFullClouds(gf, kl, rg, W, H, dpr, wx, night, 'behind', hz - 30)
@@ -456,6 +464,16 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
   const wxLine = place && wxNow ? [wxName, wxNow.temp != null ? tempText(lang, wxNow.temp) : null].filter(Boolean).join(' ✦ ') : null
   const maghrib = line.today?.maghrib
   const pill = !!place && maghribPill(now.getTime(), maghrib?.getTime() ?? null, still)
+  // the occasion's pill in the sky: then the line under the ask card does not say it again (decision 265 (أ) §5)
+  const occPill = !!place && !(pill && maghrib) && !!occ && !wet
+  useEffect(() => {
+    const root = document.documentElement
+    if (occPill) root.dataset.lookOcc = ''
+    else delete root.dataset.lookOcc
+    return () => {
+      delete root.dataset.lookOcc
+    }
+  }, [occPill])
   const push = PUSH_TEXT[lang] ?? PUSH_TEXT.en
   const tt = TODAY[lang]
 
@@ -501,7 +519,9 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
             <>
               <p className="sf-hday">{hijri.day}</p>
               <p className="sf-hmonth">
-                {hijri.month} {hijri.year}
+                {/* «١٤٤٨ هـ» with its space, as the boards write it (decision 265 (أ) §5); the disc's own year
+                    (hijri-disc.ts, shared with the widgets) is left as it is */}
+                {hijri.month} {hijri.year.replace(/(\S)هـ$/, '$1 هـ')}
               </p>
             </>
           )}
@@ -524,7 +544,8 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
             <p className="sf-pill sf-maghrib" data-testid="sky-maghrib-pill">
               {fill(push.now, { p: push.prayer.maghrib })} ✦ <bdi>{timeOf(maghrib, lang, place.timeZone)}</bdi>
             </p>
-          ) : occ ? (
+          ) : occ && !wet ? (
+            // the Rain board has no pill: the rain's line takes its place (decision 265 (أ) §4)
             <a className="sf-pill sf-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="sky-occasion">
               <span aria-hidden="true">✦ </span>
               {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
@@ -553,27 +574,29 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
         {marks.qibla && look === 'sky' && (
           <div className="sf-qibla" style={{ left: marks.qibla.x, top: marks.qibla.y - geo.top }} data-testid="sky-qibla">
             <span className="sf-qibla-label">{t.qiblaLabel}</span>
-            <span className="sf-qibla-glyph" aria-hidden="true">
-              {qibla === 'A' ? <CubeA id="sfq-a" /> : <SealB id="sfq-b" angle={0} />}
+            {/* the NightHome board's mark for both choices: «رمز القبلة» (A or B) is the instruments' compass mark */}
+            <span className="sf-qibla-glyph" aria-hidden="true" data-qibla={qibla}>
+              <HorizonCube />
             </span>
+            <span className="sf-qibla-stem" aria-hidden="true" />
           </div>
         )}
         {wx === 'rain' || wx === 'thunder' ? (
           <a className="sky-rain-line sf-line" href={`/hadith/${RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${RAIN.id}`))} data-testid="sky-rain-line" lang="ar" dir="rtl">
             <span className="sky-rain-text">{RAIN.hadeeth}</span>
             <span className="sky-rain-ref">
-              {RAIN.grade} · {RAIN.attribution}
+              {RAIN.grade} ✦ {RAIN.attribution}
             </span>
           </a>
         ) : wx === 'after' ? (
           <a className="sky-rain-line sf-line" href={`/hadith/${AFTER_RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${AFTER_RAIN.id}`))} data-testid="sky-after-rain-line" lang="ar" dir="rtl">
             <span className="sky-rain-text">«{AFTER_RAIN.words}»</span>
             <span className="sky-rain-ref">
-              {AFTER_RAIN.grade} · {AFTER_RAIN.attribution}
+              {AFTER_RAIN.grade} ✦ {AFTER_RAIN.attribution}
             </span>
           </a>
         ) : null}
-        {card && <SkyCard card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
+        {card && <SkyCard board lang={lang} card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
       </section>
       {sheet && (
         <PlaceSheet

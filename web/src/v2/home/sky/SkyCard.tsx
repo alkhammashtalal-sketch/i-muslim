@@ -3,7 +3,9 @@
 import { useEffect, useRef } from 'react'
 import type { Card } from './info'
 
-export function SkyCard({ card, close, source, allSources, onSources, onClose }: { card: Card; close: string; source: string; allSources: string; onSources: () => void; onClose: () => void }) {
+/** `board`: the Night board's card on «السماء» (decision 265 (أ) §3): paper with its inset gold frame, a thin gold close,
+ *  the fields in two columns, and their sources in one line at its foot with «المصادر والشكر». */
+export function SkyCard({ card, close, source, allSources, onSources, onClose, board = false, lang }: { card: Card; close: string; source: string; allSources: string; onSources: () => void; onClose: () => void; board?: boolean; lang?: string }) {
   const btn = useRef<HTMLButtonElement>(null)
   useEffect(() => {
     btn.current?.focus({ preventScroll: true })
@@ -11,6 +13,70 @@ export function SkyCard({ card, close, source, allSources, onSources, onClose }:
     document.addEventListener('keydown', esc)
     return () => document.removeEventListener('keydown', esc)
   }, [card, onClose])
+  if (board) {
+    const ar = !lang || lang === 'ar' || lang === 'ur' || lang === 'fa'
+    // each source once, the one most fields rest on first (the catalogue before the names, as the board writes them)
+    const all = [...card.rows.map((r) => r.source), ...(card.foot ? [card.foot] : [])]
+    const srcs = [...new Set(all)].sort((a, b) => all.filter((x) => x === b).length - all.filter((x) => x === a).length)
+    return (
+      <div className="sky-card is-board" role="dialog" aria-modal="false" aria-labelledby="sky-card-title" data-testid={`sky-card-${card.kind}`}>
+        <div className="sky-card-head">
+          <h3 id="sky-card-title">
+            <bdi>{card.title}</bdi>
+          </h3>
+          <button ref={btn} type="button" className="sky-card-close" onClick={onClose} aria-label={close}>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+        {card.lines.map((l, k) => (
+          <p key={k} className={k === 0 ? 'sky-card-lead' : 'sky-card-line'}>
+            {l}
+          </p>
+        ))}
+        {card.rows.length > 0 && (
+          <dl className="sky-card-grid">
+            {card.rows.map((r, k) => (
+              <div key={k} className="sky-card-cell">
+                <dt>{r.label}</dt>
+                <dd>
+                  {r.ltr ? (
+                    <bdi dir="ltr" className="sky-card-num">
+                      {r.value}
+                    </bdi>
+                  ) : (
+                    <bdi>{r.value}</bdi>
+                  )}
+                  {r.sub && (
+                    <span className="sky-card-sub">
+                      <bdi>{r.sub}</bdi>
+                    </span>
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
+        {card.link && (
+          <a className="sky-card-link" href={card.link.href} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" data-testid="sky-card-link">
+            {card.link.text}
+          </a>
+        )}
+        <p className="sky-card-foot">
+          {srcs.length > 0 && (
+            <>
+              {source}: <bdi>{srcs.join(ar ? '؛ ' : '; ')}</bdi>
+              {ar ? '. ' : '. '}
+            </>
+          )}
+          <button type="button" className="sky-card-more" onClick={onSources} data-testid="sky-card-sources">
+            {allSources}
+          </button>
+        </p>
+      </div>
+    )
+  }
   return (
     <div className="sky-card" role="dialog" aria-modal="false" aria-labelledby="sky-card-title" data-testid={`sky-card-${card.kind}`}>
       <div className="sky-card-head">

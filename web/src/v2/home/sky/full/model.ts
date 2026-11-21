@@ -12,12 +12,30 @@ export function fullTimeOf(state: SkyState | null, sunAlt: number, evening: bool
   return skyTimeOf(state, sunAlt, evening)
 }
 
-/** The photograph a sky draws: none at night (the real sky); the overcast photograph under every heavy sky; else the
- *  hour's own (Fajr, the day, Maghrib). */
+const HEAVY: ReadonlySet<SkyWeather> = new Set<SkyWeather>(['cloudy', 'rain', 'thunder', 'fog', 'dust'])
+/** The day's open sky (decision 265 (أ), the Main and Weather boards approved in add220 §0 and add223): by day and at
+ *  Asr, clear, partly cloudy, after the rain or with no weather known, the boards' blue with the thin photographed
+ *  wisps (`cloud-wisp`, `cloud-alto`), not the grey `sky-day` photograph. */
+export const openDay = (time: FullTime, wx: SkyWeather | null) => (time === 'day' || time === 'asr') && !(wx && HEAVY.has(wx))
+
+/** The photograph a sky draws: none at night (the real sky) or on the open day (the boards' blue, openDay); the
+ *  overcast photograph under every heavy sky; else the hour's own (Fajr, Maghrib). */
 export function photoOf(time: FullTime, wx: SkyWeather | null): FullPicture | null {
   if (time === 'night') return null
-  if (wx === 'cloudy' || wx === 'rain' || wx === 'thunder' || wx === 'fog' || wx === 'dust') return 'sky-cloudy'
+  if (wx && HEAVY.has(wx)) return 'sky-cloudy'
+  if (openDay(time, wx)) return null
   return time === 'fajr' ? 'sky-fajr' : time === 'maghrib' ? 'sky-maghrib' : 'sky-day'
+}
+
+/** The pictures the full sky decodes for this hour and weather: its photograph, and its clouds (the wisps on the open
+ *  day, the cloud layers otherwise; none in fog or dust, their own air). */
+export function picturesOf(time: FullTime, wx: SkyWeather | null): FullPicture[] {
+  const p = photoOf(time, wx)
+  const out: FullPicture[] = p ? [p] : []
+  if (wx === 'fog' || wx === 'dust') return out
+  if (openDay(time, wx)) out.push('cloud-alto', 'cloud-wisp')
+  else out.push(time === 'night' ? 'cloud-kl-night' : 'cloud-kl-day', time === 'night' ? 'cloud-rg-night' : 'cloud-rg-day')
+  return out
 }
 
 /** Low power as far as the page can know it: a battery at 20 % or less and not charging, or the data saver on. */

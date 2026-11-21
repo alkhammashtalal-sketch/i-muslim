@@ -7,9 +7,10 @@ import { HOME_LOOKS, HOME_LOOK_DEFAULT, LOOK_HISTORY_MAX, changesSkyOnly, drawsQ
 import { toStored } from '../../web/src/settings'
 import { DARK_INK, hourOf, skyWeatherOf } from '../../web/src/v2/home/sky/weather'
 import { DUST_LOOK, DUST_THRESHOLD, dustUrl, dustyAt } from '../../web/src/v2/home/sky/dust'
-import { FLASH_GAP_MS, MAGHRIB_PILL_MS, fullTimeOf, lowPower, maghribPill, moves, nextFlashIn, photoOf } from '../../web/src/v2/home/sky/full/model'
+import { FLASH_GAP_MS, MAGHRIB_PILL_MS, fullTimeOf, lowPower, maghribPill, moves, nextFlashIn, openDay, photoOf, picturesOf } from '../../web/src/v2/home/sky/full/model'
 import { horizonInverse, horizonXY, project, type View } from '../../web/src/v2/home/sky/engine/draw'
-import { altOfRow, facing, nightAir, ridge } from '../../web/src/v2/home/sky/engine/full'
+import { altOfRow, bandFacing, facing, nightAir, ridge } from '../../web/src/v2/home/sky/engine/full'
+import { lstDeg } from '../../web/src/v2/home/sky/engine/astro'
 import { SKY_TEXT } from '../../web/src/v2/home/sky/strings'
 import { BASE_LANGS, PACK_LANGS } from '../../shared/langs'
 
@@ -145,8 +146,16 @@ describe('the fallbacks (add220 §4): a still frame; motion only on screen, in f
     expect(fullTimeOf('dhuhr', 60, false)).toBe('day')
     expect(fullTimeOf('night', -40, true)).toBe('night')
     expect(photoOf('night', 'rain')).toBeNull()
-    expect(photoOf('day', 'clear')).toBe('sky-day')
-    expect(photoOf('asr', 'partly')).toBe('sky-day')
+    // decision 265 (أ): the open day is the Main board's blue with its wisps, not the grey photograph
+    expect(photoOf('day', 'clear')).toBeNull()
+    expect(photoOf('asr', 'partly')).toBeNull()
+    expect(photoOf('day', null)).toBeNull()
+    expect(openDay('day', 'clear') && openDay('asr', 'after') && openDay('day', null)).toBe(true)
+    expect(openDay('day', 'cloudy') || openDay('maghrib', 'clear') || openDay('night', 'clear')).toBe(false)
+    expect(picturesOf('day', 'clear')).toEqual(['cloud-alto', 'cloud-wisp'])
+    expect(picturesOf('day', 'cloudy')).toEqual(['sky-cloudy', 'cloud-kl-day', 'cloud-rg-day'])
+    expect(picturesOf('night', 'clear')).toEqual(['cloud-kl-night', 'cloud-rg-night'])
+    expect(picturesOf('day', 'fog')).toEqual(['sky-cloudy'])
     expect(photoOf('fajr', null)).toBe('sky-fajr')
     expect(photoOf('maghrib', 'after')).toBe('sky-maghrib')
     for (const w of ['cloudy', 'rain', 'thunder', 'fog', 'dust'] as const) expect(photoOf('day', w)).toBe('sky-cloudy')
@@ -185,6 +194,18 @@ describe('the night on a flat horizon (render.py’s Braun projection, in draw.t
     expect(facing({ ...b, moon: { ...b.moon, alt: -5 } } as typeof b, -30, 'night', 55)).toBe(0)
     const m = facing(b, 24.7, 'maghrib', 55)
     expect(Math.abs(((250 - m + 540) % 360) - 180)).toBeLessThanOrEqual(55 * 0.6 + 1e-9)
+  })
+  it('at night the view faces the Milky Way when it is up (decision 265 (أ) §2, the Night board)', () => {
+    // Riyadh, 20 November 2026 19:45: the band stands in the west, as render.py drew the board (az 286)
+    const at = new Date('2026-11-20T19:45:00+03:00')
+    const a = bandFacing(lstDeg(at, 46.72), 24.69, 74)
+    expect(Number.isFinite(a)).toBe(true)
+    expect(Math.abs(((a - 286 + 540) % 360) - 180)).toBeLessThanOrEqual(45)
+    const b = { sun: { az: 250, alt: -30 }, moon: { az: 200, alt: 40 } } as Parameters<typeof facing>[0]
+    expect(facing(b, 24.7, 'night', 74, NaN, a)).toBe(a) // the Moon is not chased then
+    expect(facing(b, 24.7, 'night', 74)).not.toBe(a)
+    // by day nothing changes
+    expect(facing({ ...b, moon: { ...b.moon, alt: -5 } } as typeof b, 24.7, 'day', 55, NaN, a)).toBe(180)
   })
 })
 

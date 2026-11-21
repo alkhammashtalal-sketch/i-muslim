@@ -6,7 +6,7 @@
 //   rain.py    the falling streaks (two layers, a seamless vertical tile each) and the rain sky's tone;
 //   weather.py the eight skies: thunder's darker sky and its branching bolt, fog's banks from the foot, dust's haze;
 //   build.py   the veil behind the date (.scrim and .scrim-rain), drawn in CSS (sky-full.css).
-import { bodies, lstDeg, precessor, type Bodies, type LatLng } from './astro'
+import { bodies, horizontal, lstDeg, norm360, precessor, type Bodies, type LatLng } from './astro'
 import { veil, type Look, type View } from './draw'
 import type { SkyWeather } from '../weather'
 
@@ -26,19 +26,55 @@ export const NIGHT_LOOK: Look = {
 /** The Moon by day: no earthshine (its dark side is the sky's own blue), a faint halo, a little paler. */
 export const DAY_MOON_LOOK: Look = { ...NIGHT_LOOK, star: { ...NIGHT_LOOK.star, alpha: 0 }, moon: { halo: 0.12, haloRgb: [235, 240, 250], tint: [1, 1, 1.02], earthshine: 0, ring: 0, alpha: 0.88 } }
 
+// ---- The Milky Way's side of the night (decision 265 (أ) §2): the Night and NightHome boards face the band (render.py
+// rendered them toward the west, az 286, where it stood that evening). The galactic plane (b = 0) in J2000, sampled
+// every 5° of longitude, brighter toward the galactic centre; the azimuth where most of it stands well above the air.
+const NGP = { ra: 192.85948, de: 27.12825, l: 122.93192 }
+const GAL: { ra: number; de: number; w: number }[] = (() => {
+  const r = Math.PI / 180, out: { ra: number; de: number; w: number }[] = []
+  for (let l = 0; l < 360; l += 5) {
+    const d = (NGP.l - l) * r
+    const de = Math.asin(Math.cos(NGP.de * r) * Math.cos(d))
+    const ra = NGP.ra + Math.atan2(Math.sin(d), -Math.sin(NGP.de * r) * Math.cos(d)) / r
+    const dl = Math.min(l, 360 - l)
+    out.push({ ra: norm360(ra), de: de / r, w: 1 + 2 * Math.exp(-((dl / 45) ** 2)) })
+  }
+  return out
+})()
+/** The azimuth that shows most of the Milky Way at this sidereal time and latitude (its points between 18° and 80° of
+ *  altitude, inside 75 % of the view's half width), or NaN when too little of it is up to face. Pure; tested. */
+export function bandFacing(lst: number, lat: number, half: number): number {
+  const pts = GAL.map((p) => ({ ...horizontal(lst - p.ra, p.de, lat), w: p.w }))
+  const total = GAL.reduce((a, p) => a + p.w, 0)
+  let best = NaN, bs = 0
+  for (let a = 0; a < 360; a += 5) {
+    let sc = 0
+    for (const p of pts) {
+      if (p.alt < 18 || p.alt > 80) continue
+      const off = Math.abs(((((p.az - a) % 360) + 540) % 360) - 180)
+      if (off < half * 0.75) sc += p.w * Math.min(1, (p.alt - 18) / 12)
+    }
+    if (sc > bs) (bs = sc), (best = a)
+  }
+  return bs >= total * 0.08 ? best : NaN
+}
+
 /** Where the view faces (degrees of azimuth): toward the equator (south in the north), or toward the Sun at Fajr and
- *  Maghrib so it stands in the view, or toward the Moon when it is up but off to the side, so it can be tapped. */
-export function facing(b: Bodies, lat: number, time: FullTime, half: number, qibla = NaN): number {
-  const base = lat >= 0 ? 180 : 0
+ *  Maghrib so it stands in the view, or toward the Moon when it is up but off to the side, so it can be tapped; at
+ *  night toward the Milky Way when it is up (`band`, bandFacing: the Night board), the Moon then only if it fits. */
+export function facing(b: Bodies, lat: number, time: FullTime, half: number, qibla = NaN, band = NaN): number {
+  const base = time === 'night' && Number.isFinite(band) ? band : lat >= 0 ? 180 : 0
   const off = (a: number, from = base) => ((((a - from) % 360) + 540) % 360) - 180
   const toward = (from: number, a: number, keep: number) => {
     const d = off(a, from)
     return Math.abs(d) > half * keep ? (from + d - Math.sign(d) * half * keep + 360) % 360 : from
   }
   if (time === 'maghrib' || time === 'fajr') return toward(base, b.sun.az, 0.6)
-  let c = b.moon.alt > 2 ? toward(base, b.moon.az, 0.7) : base
+  // at night facing the band, the Moon is not chased (it is drawn when it falls in the view)
+  const chase = b.moon.alt > 2 && !(time === 'night' && Number.isFinite(band))
+  let c = chase ? toward(base, b.moon.az, 0.7) : base
   // the Moon kept off the date block's middle third, where the text stands (and its tap would sit under the words)
-  if (b.moon.alt > 2 && b.moon.alt < 70) {
+  if (chase && b.moon.alt < 70) {
     const d = off(b.moon.az, c)
     if (Math.abs(d) < half * 0.4) c = (c + d - (d < 0 ? -1 : 1) * half * 0.45 + 360) % 360
   }
@@ -47,7 +83,7 @@ export function facing(b: Bodies, lat: number, time: FullTime, half: number, qib
     const q = toward(c, qibla, 0.8)
     // …but never with the Moon moved behind the date block (its middle third) or out of the view
     const m = Math.abs(off(b.moon.az, q))
-    if (b.moon.alt <= 2 || (m <= half * 0.85 && m >= half * 0.4)) c = q
+    if (b.moon.alt <= 2 || (m <= half * 0.85 && m >= half * 0.4) || (!chase && (m > half || b.moon.alt >= 70))) c = q
   }
   return c
 }
@@ -59,7 +95,8 @@ export function fullView(o: { W: number; H: number; hz: number; at: Date; place:
   // pixels per radian: the zenith (2·s·tan 45° above the horizon) just above the top, never narrower than 150° of sky
   const scale = Math.max(o.W / 2.6, o.hz / 2 + 8)
   const half = (o.W / 2 / scale) * (180 / Math.PI)
-  const az0 = facing(b, o.place.lat, o.time, half, o.qibla)
+  const band = o.time === 'night' ? bandFacing(lstDeg(o.at, o.place.lng), o.place.lat, half) : NaN
+  const az0 = facing(b, o.place.lat, o.time, half, o.qibla, band)
   const view: View = {
     kind: 'horizon',
     cx: o.W / 2,
@@ -230,6 +267,65 @@ export function drawSun(g: CanvasRenderingContext2D, x: number, y: number, r: nu
 }
 
 type Bitmap = CanvasImageSource & { width: number; height: number }
+
+// ---- The open day (decision 265 (أ)): the Main board's sky (build.py's .sky, .sun and its three clouds), and the
+// Weather board's partly cloudy (weather.py's w-partly), both drawn from the boards' own numbers
+/** build.py's .sky: its stops over the sky's height, from the deep blue at the top to the paper at its foot. */
+export const OPEN_DAY_STOPS: [number, string][] = [[0, '#2c5aa0'], [0.22, '#3f6db3'], [0.42, '#5c88c6'], [0.58, '#86a9d6'], [0.7, '#b9c9dc'], [0.82, '#e0d6c6'], [0.94, '#f1e6cc']]
+export function drawOpenDay(g: CanvasRenderingContext2D, W: number, H: number, east: 1 | -1) {
+  const gr = g.createLinearGradient(0, 0, 0, H)
+  for (const [t, c] of OPEN_DAY_STOPS) gr.addColorStop(t, c)
+  g.fillStyle = gr
+  g.fillRect(0, 0, W, H)
+  // .sun: a soft warm light low on the west's side (left in the right-to-left board), screen-blended
+  const s = W / 430
+  const cx = east === 1 ? (-150 + 210) * s : W - (-150 + 210) * s, cy = (300 + 150) * s
+  g.save()
+  g.globalCompositeOperation = 'screen'
+  g.translate(cx, cy)
+  g.scale(1, 300 / 420)
+  const r = 210 * s
+  const sg = g.createRadialGradient(0, 0, 0, 0, 0, r)
+  sg.addColorStop(0, 'rgba(255,226,170,0.75)')
+  sg.addColorStop(0.45, 'rgba(255,206,140,0.32)')
+  sg.addColorStop(1, 'rgba(255,206,140,0)')
+  g.fillStyle = sg
+  g.beginPath()
+  g.arc(0, 0, r, 0, Math.PI * 2)
+  g.fill()
+  g.restore()
+}
+/** One cloud picture as the boards place it: its left, top and width in the board's own frame (`frame` px wide),
+ *  scaled to the width; mirrored for a left-to-right page (and `flip`, the board's scaleX(-1)). */
+function placeCloud(g: CanvasRenderingContext2D, im: Bitmap, W: number, frame: number, x: number, y: number, w: number, alpha: number, flip: boolean, east: 1 | -1) {
+  const s = W / frame, dw = w * s, dh = (im.height / im.width) * dw
+  let dx = x * s
+  if (east === -1) dx = W - dx - dw
+  g.save()
+  g.globalAlpha = alpha
+  if (flip !== (east === -1)) {
+    g.translate(dx + dw, y * s)
+    g.scale(-1, 1)
+    g.drawImage(im, 0, 0, dw, dh)
+  } else g.drawImage(im, dx, y * s, dw, dh)
+  g.restore()
+}
+/** The open day's clouds: behind, the high veil and the small wisp; in front, the long wisp low across the sky. */
+export function drawWisps(g: CanvasRenderingContext2D, alto: Bitmap, wisp: Bitmap, W: number, partly: boolean, which: 'behind' | 'front', east: 1 | -1) {
+  if (partly) {
+    // weather.py w-partly (its frame 410 wide)
+    if (which === 'behind') {
+      placeCloud(g, alto, W, 410, -160, -120, 600, 0.75, false, east)
+      placeCloud(g, wisp, W, 410, 60, 80, 480, 0.6, true, east)
+    } else placeCloud(g, wisp, W, 410, -220, 300, 720, 0.9, false, east)
+    return
+  }
+  // build.py's Main (430 wide)
+  if (which === 'behind') {
+    placeCloud(g, alto, W, 430, -120, -150, 620, 0.3, false, east)
+    placeCloud(g, wisp, W, 430, 120, -40, 520, 0.5, true, east)
+  } else placeCloud(g, wisp, W, 430, -260, 330, 760, 0.9, false, east)
+}
 /** The real cloud layers (cloud-kl and cloud-rg, by day or by night) over the whole width, through the engine's veil:
  *  behind, a broad deck at the top and the far depth at the sides; in front, a long band low across the sky. More and
  *  denser for cloudy and rain, thin veils for clear, none in fog or dust (their own air). */
