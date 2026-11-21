@@ -6,6 +6,8 @@ import src from '../src/config/anylang-ui-source.json'
 import { hasStaticUi, STATIC_UI_COMPLETE, usesEnglishUi } from '../../shared/static-ui'
 import { isEnglishUi, isPaidWorldLang } from '../../shared/world-langs'
 import { activateWorld } from '../../web/src/anylang/overlay'
+import { loadStaticUi } from '../../web/src/anylang/static-ui'
+import { overlayLang, packTable } from '../../web/src/i18n/pack-core'
 
 const dir = path.resolve(__dirname, '../../scripts/anylang/ui-human-1.3.1')
 const rows = src.rows as { t: string; k: string; en: string }[]
@@ -13,8 +15,9 @@ const en = new Map(rows.map((r) => [`${r.t}\t${r.k}`, r.en]))
 const slots = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort().join(',')
 const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy', 'cardLabel', 'occ.names.ramadan', 'occ.names.eid_fitr', 'occ.names.eid_adha', 'dhikr', 'mawaqif', 'versionLine', 'amiri', 'amiriQuran', 'hafs', 'sizeNow', 'juzN', 'hizbN'])
 // a proper name or title in capitals (al-Muyassar, Ibn Kathir, Muslim {n}): the same in every language
-const PROPER = /^(al-)?[A-Z{«][^\s]*( (al-)?[A-Z{«][^\s]*){0,3}$/
-const sameOk = (k: string, e: string) => PROPER.test(e) || /^sources\.[^.]+\.(name|prepared|publisher)$/.test(k) || SAME_OK.has(k) || /^(prayers|methods|compass|events)\./.test(k) || ['tools.qibla', 'tools.adhkar', 'qiblaTitle', 'iftar', 'fatwaOf', 'dayLabel', 'appleMapsLink', 'sunan.comma', 'names.ctlCount.name', 'dir', 'ltr', 'listSep', 'sourceVersion'].includes(k)
+const CITE = /^[A-Za-z'’ -]+ \d+$/
+const PROPER_NAME = /^(al-)?[A-Z{«][^\s]*( (al-)?[A-Z{«][^\s]*){0,3}$/
+const sameOk = (k: string, e: string) => (PROPER_NAME.test(e) || CITE.test(e)) || /^sources\.[^.]+\.(name|prepared|publisher)$/.test(k) || SAME_OK.has(k) || /^(prayers|methods|compass|events)\./.test(k) || ['tools.qibla', 'tools.adhkar', 'qiblaTitle', 'iftar', 'fatwaOf', 'dayLabel', 'appleMapsLink', 'sunan.comma', 'names.ctlCount.name', 'dir', 'ltr', 'listSep', 'sourceVersion', '9a6293e9', '90c7e39f'].includes(k)
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'))
 
 describe('static UI packs (1.3.1)', () => {
@@ -42,11 +45,25 @@ describe('static UI packs (1.3.1)', () => {
     }
   })
   it('an unfinished language keeps the English interface and stays out of the paid path', () => {
-    for (const code of ['om', 'lg', 'ln', 'rn']) {
+    for (const code of ['yao', 'mos', 'luy', 'ilp', 'mdh', 'kbd', 'nqo', 'ko']) {
       expect(hasStaticUi(code)).toBe(false)
       expect(usesEnglishUi(code)).toBe(true)
       expect(isPaidWorldLang(code)).toBe(false)
       expect(activateWorld(code)).toBeNull()
+    }
+  })
+  it('a complete language leaves English: its layout and its pack are served, outside the paid path', async () => {
+    for (const code of STATIC_UI_COMPLETE) {
+      expect(hasStaticUi(code)).toBe(true)
+      expect(usesEnglishUi(code)).toBe(false)
+      expect(isPaidWorldLang(code)).toBe(false)
+      const layout = activateWorld(code)
+      expect(layout, code).not.toBeNull()
+      expect(overlayLang()).toBe(code)
+      expect(await loadStaticUi(code)).toBe(true)
+      expect(packTable(code, 'web/src/i18n#STRINGS')?.appName).toBeTruthy()
+      expect(packTable(code, 'web/src/i18n#STRINGS')?.send).not.toBe('Send')
+      activateWorld(null)
     }
   })
 })

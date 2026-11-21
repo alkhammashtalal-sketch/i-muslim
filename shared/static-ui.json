@@ -1,1 +1,9 @@
-{ "_about": "Add-on 0072-add231 §2 (1.3.1): the codes of the englishUi languages whose static interface pack (scripts/anylang/ui-human-1.3.1/<code>.json) is complete (every key of worker/src/config/anylang-ui-source.json) and passed the gate (scripts/anylang/ui-gate-1.3.1.mjs, worker/test/static-ui-1.3.1.test.ts). A language is listed here only then; until then it keeps the English interface.", "complete": [] }
+{
+ "_about": "Add-on 0072-add231 §2 (1.3.1): the codes of the englishUi languages whose static interface pack (scripts/anylang/ui-human-1.3.1/<code>.json) is complete (every key of worker/src/config/anylang-ui-source.json) and passed the gate (scripts/anylang/ui-gate-1.3.1.mjs, worker/test/static-ui-1.3.1.test.ts). A language is listed here only then; until then it keeps the English interface.",
+ "complete": [
+  "om",
+  "lg",
+  "ln",
+  "rn"
+ ]
+}

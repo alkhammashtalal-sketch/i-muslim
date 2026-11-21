@@ -23,6 +23,7 @@ import { daySeqsIn, HADITH_LANGS, langOf } from '../src/hadith'
 import { ADD216 } from '../../scripts/ingest/lib/hadeethenc-langs.mjs'
 import { KEYS, KEYS_216, KEYS_ADD60 } from '../../scripts/ingest/quranenc-fetch.mjs'
 import { activateWorld } from '../../web/src/anylang/overlay'
+import { STATIC_UI_COMPLETE } from '../../shared/static-ui'
 import { contentDir, isServed, MEANINGS_ONLY, nativeName, servedRows, worldRows } from '../../web/src/v2/lang/served'
 import { searchLangs } from '../../web/src/v2/lang/search'
 import { hisnRow, type HisnFile } from '../../web/src/v2/daily/adhkar/hisn-model'
@@ -132,7 +133,7 @@ describe('the flag: listed with the English interface, no paid call (add216 §1)
     expect(fs.readFileSync(path.join(ROOT, 'web/src/trust/ExplainBox.tsx'), 'utf8')).toContain('isPaidWorldLang(world) ? world : lang')
     expect(fs.readFileSync(path.join(ROOT, 'web/src/lessons/lesson-host.tsx'), 'utf8')).toContain('isPaidWorldLang(world) ? richSlot : undefined')
     // English's frame: no strings, digits or direction of its own (N'Ko's interface stays English, left to right)
-    for (const c of SIXTEEN) expect(activateWorld(c), c).toBeNull()
+    for (const c of SIXTEEN.filter((x) => !STATIC_UI_COMPLETE.includes(x))) expect(activateWorld(c), c).toBeNull() // a language with its complete static pack (1.3.1) leaves English
     expect(activateWorld(null)).toBeNull()
   })
 })

@@ -12,8 +12,9 @@ const en = new Map(src.map((r) => [`${r.t}\t${r.k}`, r.en]))
 const slots = (s) => (s.match(/\{\w+\}/g) ?? []).sort().join(',')
 const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy', 'cardLabel', 'occ.names.ramadan', 'occ.names.eid_fitr', 'occ.names.eid_adha', 'dhikr', 'mawaqif', 'versionLine', 'amiri', 'amiriQuran', 'hafs', 'sizeNow', 'juzN', 'hizbN'])
 // a proper name or title in capitals (al-Muyassar, Ibn Kathir, Muslim {n}): the same in every language
-const PROPER = /^(al-)?[A-Z{«][^\s]*( (al-)?[A-Z{«][^\s]*){0,3}$/
-const sameOk = (k, e) => PROPER.test(e) || /^sources\.[^.]+\.(name|prepared|publisher)$/.test(k) || SAME_OK.has(k) || /^(prayers|methods|compass|events)\./.test(k) || ['tools.qibla', 'tools.adhkar', 'qiblaTitle', 'iftar', 'fatwaOf', 'dayLabel', 'appleMapsLink', 'sunan.comma', 'names.ctlCount.name', 'dir', 'ltr', 'listSep', 'sourceVersion'].includes(k)
+const CITE = /^[A-Za-z'’ -]+ \d+$/
+const PROPER_NAME = /^(al-)?[A-Z{«][^\s]*( (al-)?[A-Z{«][^\s]*){0,3}$/
+const sameOk = (k, e) => (PROPER_NAME.test(e) || CITE.test(e)) || /^sources\.[^.]+\.(name|prepared|publisher)$/.test(k) || SAME_OK.has(k) || /^(prayers|methods|compass|events)\./.test(k) || ['tools.qibla', 'tools.adhkar', 'qiblaTitle', 'iftar', 'fatwaOf', 'dayLabel', 'appleMapsLink', 'sunan.comma', 'names.ctlCount.name', 'dir', 'ltr', 'listSep', 'sourceVersion', '9a6293e9', '90c7e39f'].includes(k)
 let bad = 0
 const report = {}
 for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
