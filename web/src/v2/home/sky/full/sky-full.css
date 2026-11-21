@@ -472,9 +472,83 @@
   line-height: 1.25;
   margin: 2px 0 0 !important;
 }
-/* a tap's card at the foot of the sky, read from the start of the line */
+/* a tap's card at the foot of the sky, read from the start of the line: the Night board's card (build.py's star card,
+ * decision 265 (أ) §3): paper with the inset gold frame (.w::after), at the foot of the sky above the horizon, the
+ * title Amiri 25, a thin gold close, the fields in two columns, one source line at the foot */
 .sky-full .sky-card {
   text-align: start;
+}
+.sky-full .sky-card.is-board {
+  inset: auto 14px 14px;
+  max-height: calc(100% - 28px);
+  padding: 16px 22px 14px;
+  border: 0;
+  border-radius: 28px;
+  background: #f1e6cc url('/art/paper.png') center / 320px;
+  box-shadow: 0 1px 2px rgba(60, 40, 10, 0.18), 0 18px 34px -20px rgba(20, 28, 60, 0.55);
+  color: #2a1e14;
+}
+.sky-full .sky-card.is-board::after {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(167, 127, 51, 0.6);
+  border-radius: 22px;
+  pointer-events: none;
+}
+.sky-card.is-board h3 {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.5625rem;
+  line-height: 1.2;
+  color: #1b3466;
+}
+.sky-card.is-board .sky-card-close {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  border: 1px solid rgba(167, 127, 51, 0.55);
+  color: #77581c;
+}
+.sky-card-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px 16px;
+  margin: 8px 0 0;
+}
+.sky-card-cell dt {
+  font-size: 0.78125rem;
+  line-height: 1.5;
+  color: #5f5242;
+}
+.sky-card-cell dd {
+  margin: 1px 0 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #1b3466;
+  overflow-wrap: anywhere;
+}
+.sky-card-cell .sky-card-sub {
+  font-weight: 400;
+  font-size: 0.8125rem;
+  color: #5f5242;
+}
+.sky-card-foot {
+  margin: 8px 0 0;
+  font-size: 0.78125rem;
+  line-height: 1.6;
+  color: #5f5242;
+}
+.sky-card-foot .sky-card-more {
+  display: inline-flex;
+  align-items: center;
+  /* 44 px to tap, without opening the line: the margins give the height back to the line box */
+  margin: -12px 0;
+  min-height: 44px;
+  vertical-align: middle;
+  color: #77581c;
+  font-size: 0.78125rem;
 }
 /* a small phone: the same block, smaller, so the prayer card still shows under it */
 @media (max-height: 740px) {

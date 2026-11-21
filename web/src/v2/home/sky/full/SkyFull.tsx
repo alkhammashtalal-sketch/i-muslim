@@ -583,7 +583,7 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
             </span>
           </a>
         ) : null}
-        {card && <SkyCard card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
+        {card && <SkyCard board lang={lang} card={card} close={t.close} source={t.source} allSources={t.allSources} onSources={toSources} onClose={() => setCard(null)} />}
       </section>
       {sheet && (
         <PlaceSheet
