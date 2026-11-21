@@ -18,33 +18,114 @@
   font: inherit;
   cursor: pointer;
 }
-.v2-look img {
+/* each preview as the Looks board draws it (build2.py looks()): the full cell wide at 144:208, radius 14, a faint
+ * gold line; the chosen one in a 2.5 px gold ring with the gold ✓ in its corner */
+.v2-look-pic {
+  position: relative;
+  display: block;
   width: 100%;
-  max-width: 72px;
-  height: auto;
-  aspect-ratio: 72 / 104;
-  border-radius: 10px;
-  outline: 1px solid var(--border);
+  aspect-ratio: 144 / 208;
+  border-radius: 14px;
+  overflow: hidden;
   background: var(--surface-2, #e9e6df);
+  box-shadow: 0 0 0 1px rgba(167, 127, 51, 0.35), 0 10px 18px -12px rgba(20, 28, 60, 0.5);
 }
-.v2-look[aria-checked='true'] img {
-  outline: 2.5px solid var(--primary);
+.v2-look-pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v2-look[aria-checked='true'] .v2-look-pic {
+  box-shadow: 0 0 0 2.5px #c9a04e, 0 10px 18px -12px rgba(20, 28, 60, 0.7);
+}
+.v2-look-check {
+  position: absolute;
+  top: 6px;
+  inset-inline-end: 6px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #c9a04e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.v2-look:focus-visible {
+  outline: 2px solid var(--focus);
   outline-offset: 3px;
+  border-radius: 16px;
 }
 .v2-look-name {
   font-size: 0.875rem;
-  line-height: 1.45;
+  font-weight: 600;
+  line-height: 1.3;
   text-align: center;
+  color: #2a1e14;
   overflow-wrap: anywhere;
 }
-.v2-look[aria-checked='true'] .v2-look-name {
-  font-weight: 600;
-}
 .v2-look-default {
+  margin-top: -4px;
   font-size: 0.75rem;
+  font-weight: 600;
   line-height: 1.4;
   text-align: center;
-  color: var(--muted);
+  color: #77581c;
+}
+
+/* «مظهر يومك» as its own paper sheet in the settings (the Looks board, decision 265 (أ) §8): the paper, its inset gold
+ * line, the title Amiri 700 27 px in navy and its line under it, the previews straight on the paper */
+.v2-set-section.v2-look-sheet {
+  position: relative;
+  padding: 18px 20px 22px;
+  border-radius: 28px;
+  background: #f1e6cc url('/art/paper.png') center / 320px;
+  box-shadow: 0 1px 2px rgba(60, 40, 10, 0.18), 0 18px 34px -20px rgba(20, 28, 60, 0.55);
+  color: #2a1e14;
+  --muted: #5f5242;
+  --card: rgba(255, 250, 238, 0.55);
+}
+.v2-set-section.v2-look-sheet::after {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(167, 127, 51, 0.6);
+  border-radius: 22px;
+  pointer-events: none;
+}
+.v2-set-section.v2-look-sheet > * {
+  position: relative;
+  z-index: 1;
+}
+.v2-set-section.v2-look-sheet h3 {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.6875rem;
+  line-height: 1.35;
+  color: #1b3466;
+}
+.v2-look-sub {
+  margin: 2px 0 12px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #5f5242;
+}
+.v2-look-sheet .v2-set-group {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.v2-look-sheet .v2-looks {
+  gap: 14px 12px;
+  padding: 2px 0 6px;
+}
+.v2-look-sheet .v2-set-hint {
+  color: #5f5242;
+}
+.v2-look-sheet .v2-qibla-pick h4 {
+  color: #2a1e14;
+  font-size: 0.9375rem;
 }
 /* the largest text (200 %): two previews to a row, so a one-word «الافتراضي» (it «Predefinito», ru «По умолчанию»,
  * tr «Varsayılan») stays inside its look (add-on 0072-add230 §1). 16 rem is wider than the sheet on a phone at the
@@ -275,4 +356,7 @@
   .look-toast {
     animation: none;
   }
+}
+.v2-look-sheet .v2-qibla input:checked ~ .v2-qibla-tile {
+  outline-color: #c9a04e;
 }

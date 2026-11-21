@@ -29,8 +29,10 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
   const prev = history[0]
   const prev2 = history[1]
   return (
-    <section className="v2-set-section" aria-labelledby="set-home-look" data-testid="home-look-settings">
+    // its own paper sheet in the settings (the Looks board, decision 265 (أ) §8): «مظهر يومك» in Amiri, its line under it
+    <section className="v2-set-section v2-look-sheet" aria-labelledby="set-home-look" data-testid="home-look-settings">
       <h3 id="set-home-look">{t.section}</h3>
+      <p className="v2-look-sub">{t.hint}</p>
       {prev && prev !== value && (
         // «الشكل السابق» (add222 §2): the look before this one, back in one tap; and the one before that, named
         <div className="v2-look-prev" data-testid="look-prev">
@@ -54,14 +56,22 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
         <div className="v2-looks" role="radiogroup" aria-labelledby="set-home-look">
           {HOME_LOOKS.map((id) => (
             <button key={id} type="button" role="radio" className="v2-look" aria-checked={value === id} data-testid={`home-look-${id}`} onClick={() => pick(id)}>
-              <img src={`/sky/thumb-${id}.webp`} alt="" width={72} height={104} draggable={false} loading="lazy" decoding="async" />
+              <span className="v2-look-pic">
+                <img src={`/sky/thumb-${id}.webp`} alt="" width={144} height={208} draggable={false} loading="lazy" decoding="async" />
+                {value === id && (
+                  <span className="v2-look-check" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" focusable="false">
+                      <path d="M5 12l5 5 9-10" />
+                    </svg>
+                  </span>
+                )}
+              </span>
               <span className="v2-look-name">{t.names[id]}</span>
               {id === HOME_LOOK_DEFAULT && <span className="v2-look-default">{t.isDefault}</span>}
             </button>
           ))}
         </div>
       </div>
-      <p className="v2-set-hint">{t.hint}</p>
       {/* D7 (weather-credit.ts, approved: in every build): the weather's source under the sky's looks */}
       {changesSkyOnly(value) && <WeatherSource lang={lang} />}
       {onQibla && drawsQibla(value) && (
