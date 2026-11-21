@@ -857,6 +857,1020 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "2981:sharh",
+   "hadith": "2981",
+   "field": "sharh",
+   "ar": "أخبر النبيُّ صلى الله عليه وسلم أنه كان فيمن كان قبلنا رجل أصابه جرح، فجزع ولم يصبر على الألم، فأخذ سكينًا فقطع بها يده واستعجل الموت، فما انقطع الدم حتى مات، قال الله تعالى: بادرني عبدي بنفسه، قد حرمت عليه الجنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2981",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pé «كان فيمن كان قبلنا رجل» tí ọgbẹ́ ṣe, ọkàn rẹ̀ dàrú, kò sì ṣe sùúrù lórí ìrora náà, ó mú ọ̀bẹ, ó fi gé ọwọ́ rẹ̀, ó sì kánjú ikú, kò sì dáwọ́ dúró «الدم حتى مات، قال الله تعالى: بادرني عبدي بنفسه، قد حرمت عليه الجنة»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pé «كان فيمن كان قبلنا رجل» tí ọgbẹ́ ṣe, ọkàn rẹ̀ dàrú, kò sì ṣe sùúrù lórí ìrora náà, ó mú ọ̀bẹ, ó fi gé ọwọ́ rẹ̀, ó sì kánjú ikú, kò sì dáwọ́ dúró «الدم حتى مات، قال الله تعالى: بادرني عبدي بنفسه، قد حرمت عليه الجنة».",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that «كان فيمن كان قبلنا رجل» who was struck by a wound, and he became distressed and did not bear the pain patiently, so he took a knife and cut his hand with it and hastened death, and did not stop «الدم حتى مات، قال الله تعالى: بادرني عبدي بنفسه، قد حرمت عليه الجنة»."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that «كان فيمن كان قبلنا رجل» who was struck by a wound, and he became distressed and did not bear the pain patiently, so he took a knife and cut his hand with it and hastened death, and did not stop «الدم حتى مات، قال الله تعالى: بادرني عبدي بنفسه، قد حرمت عليه الجنة».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كان فيمن كان قبلنا رجل",
+    "الدم حتى مات، قال الله تعالى: بادرني عبدي بنفسه، قد حرمت عليه الجنة"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان فيمن كان قبلنا رجل",
+     "why": "speech"
+    },
+    {
+     "ar": "الدم حتى مات، قال الله تعالى: بادرني عبدي بنفسه، قد حرمت عليه الجنة",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2981:benefits",
+   "hadith": "2981",
+   "field": "benefits",
+   "ar": [
+    "فضيلة الصبر على البلاء، وترك التضجر من الآلام لئلا يُفْضِي إلى أشد منها.",
+    "التحديث عن الأمم الماضية بما فيه الخير والعظة.",
+    "قال ابن حجر: فيه الوقوف عند حقوق الله ورحمته بخلقه حيث حَرّم عليهم قتل نفوسهم وأن الأنفس ملك الله.",
+    "تحريم تعاطي الأسباب المفضية إلى قتل النفس، والوعيد الشديد في ذلك.",
+    "قال ابن حجر: ودل ذلك على أنه حزَّها لإرادة الموت لا لقصد المداواة التي يغلب على الظن الانتفاع بها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2981",
+   "sentences": [
+    "Ọlá sùúrù lórí àdánwò, àti fífi ìráhùn sílẹ̀ nípa ìrora kí ó má baà yọrí sí èyí tí ó le jù ú lọ.",
+    "Sísọ̀rọ̀ nípa àwọn ìjọ àtijọ́ pẹ̀lú ohun tí oore àti ìwáàsù wà nínú rẹ̀.",
+    "Ibn Hajar sọ pé: Nínú rẹ̀ ni dídúró ní ààlà àwọn ẹ̀tọ́ Ọlọhun àti àánú Rẹ̀ sí àwọn ẹ̀dá Rẹ̀, níbi tí Ó ti ṣe pípa ara wọn ní èèwọ̀ fún wọn, àti pé àwọn ẹ̀mí jẹ́ ti Ọlọhun.",
+    "Èèwọ̀ lílo àwọn ọ̀nà tí ó ń yọrí sí pípa ara ẹni, àti ìlérí ìyà líle nípa ìyẹn.",
+    "Ibn Hajar sọ pé: Èyí sì tọ́ka sí pé ó gé e nítorí ó fẹ́ kú, kì í ṣe láti fi ṣe ìtọ́jú tí ó ṣeé ṣe jùlọ kí ó ṣe àǹfààní."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ọlá sùúrù lórí àdánwò, àti fífi ìráhùn sílẹ̀ nípa ìrora kí ó má baà yọrí sí èyí tí ó le jù ú lọ.",
+    "Sísọ̀rọ̀ nípa àwọn ìjọ àtijọ́ pẹ̀lú ohun tí oore àti ìwáàsù wà nínú rẹ̀.",
+    "Ibn Hajar sọ pé: Nínú rẹ̀ ni dídúró ní ààlà àwọn ẹ̀tọ́ Ọlọhun àti àánú Rẹ̀ sí àwọn ẹ̀dá Rẹ̀, níbi tí Ó ti ṣe pípa ara wọn ní èèwọ̀ fún wọn, àti pé àwọn ẹ̀mí jẹ́ ti Ọlọhun.",
+    "Èèwọ̀ lílo àwọn ọ̀nà tí ó ń yọrí sí pípa ara ẹni, àti ìlérí ìyà líle nípa ìyẹn.",
+    "Ibn Hajar sọ pé: Èyí sì tọ́ka sí pé ó gé e nítorí ó fẹ́ kú, kì í ṣe láti fi ṣe ìtọ́jú tí ó ṣeé ṣe jùlọ kí ó ṣe àǹfààní."
+   ],
+   "backSentences": [
+    "The merit of patience in affliction, and leaving complaint about pains lest it lead to what is worse than them.",
+    "Telling about past nations what has good and admonition in it.",
+    "Ibn Hajar said: In it is stopping at the rights of Allah and His mercy to His creation, since He forbade them to kill themselves, and that souls are the property of Allah.",
+    "The prohibition of taking up the means that lead to killing oneself, and the severe threat about that.",
+    "Ibn Hajar said: And that shows that he cut it wanting death, not intending a treatment from which benefit is most likely."
+   ],
+   "backTranslation": "The merit of patience in affliction, and leaving complaint about pains lest it lead to what is worse than them. Telling about past nations what has good and admonition in it. Ibn Hajar said: In it is stopping at the rights of Allah and His mercy to His creation, since He forbade them to kill themselves, and that souls are the property of Allah. The prohibition of taking up the means that lead to killing oneself, and the severe threat about that. Ibn Hajar said: And that shows that he cut it wanting death, not intending a treatment from which benefit is most likely.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2986:sharh",
+   "hadith": "2986",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنه مَن لَبس الحريرَ من الرجال في الدنيا لم يَلبَسها في الآخرة إذا لم يتب عقابًا له.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2986",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ṣàlàyé pé «مَن لَبس الحريرَ» nínú àwọn ọkùnrin «في الدنيا لم يَلبَسها في الآخرة» bí kò bá ronú pìwà dà, gẹ́gẹ́ bí ìyà fún un."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ṣàlàyé pé «مَن لَبس الحريرَ» nínú àwọn ọkùnrin «في الدنيا لم يَلبَسها في الآخرة» bí kò bá ronú pìwà dà, gẹ́gẹ́ bí ìyà fún un.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, made clear that «مَن لَبس الحريرَ» among men «في الدنيا لم يَلبَسها في الآخرة» if he does not repent, as a punishment for him."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, made clear that «مَن لَبس الحريرَ» among men «في الدنيا لم يَلبَسها في الآخرة» if he does not repent, as a punishment for him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "مَن لَبس الحريرَ",
+    "في الدنيا لم يَلبَسها في الآخرة"
+   ],
+   "keptMore": [
+    {
+     "ar": "مَن لَبس الحريرَ",
+     "why": "speech"
+    },
+    {
+     "ar": "في الدنيا لم يَلبَسها في الآخرة",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2986:benefits",
+   "hadith": "2986",
+   "field": "benefits",
+   "ar": [
+    "المَقصود بالحرير الحرير الخالِص الطبيعي، أما الحرير الصناعي فلا يشمله الحديث.",
+    "تحريم لبس الحرير على الرجال.",
+    "النهي عن لبس الحرير يعم لُبسه وافتراشه.",
+    "يسمح للرجال ببعض الحرير في الثياب بما لا يُجاوِز عرضُه إصبعين إلى أربعة أصابع تتخذ أعلامًا أو حاشية للثوب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2986",
+   "sentences": [
+    "Ohun tí a ń gbà lérò pẹ̀lú síliki ni síliki tòótọ́ ti àdáyébá; ní ti síliki tí a ṣe ní ilé iṣẹ́, hadiisi náà kò kó o mọ́.",
+    "Èèwọ̀ wíwọ síliki fún àwọn ọkùnrin.",
+    "Ìkọ̀ síliki kó wíwọ̀ rẹ̀ àti títẹ́ ẹ sílẹ̀ láti jókòó lé e mọ́.",
+    "A yọ̀ǹda fún àwọn ọkùnrin díẹ̀ nínú síliki lára aṣọ, tí fífẹ̀ rẹ̀ kò ju ìka méjì dé ìka mẹ́rin lọ, tí a fi ṣe àmì tàbí etí aṣọ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ohun tí a ń gbà lérò pẹ̀lú síliki ni síliki tòótọ́ ti àdáyébá; ní ti síliki tí a ṣe ní ilé iṣẹ́, hadiisi náà kò kó o mọ́.",
+    "Èèwọ̀ wíwọ síliki fún àwọn ọkùnrin.",
+    "Ìkọ̀ síliki kó wíwọ̀ rẹ̀ àti títẹ́ ẹ sílẹ̀ láti jókòó lé e mọ́.",
+    "A yọ̀ǹda fún àwọn ọkùnrin díẹ̀ nínú síliki lára aṣọ, tí fífẹ̀ rẹ̀ kò ju ìka méjì dé ìka mẹ́rin lọ, tí a fi ṣe àmì tàbí etí aṣọ."
+   ],
+   "backSentences": [
+    "What is meant by silk is pure natural silk; as for artificial silk, the hadith does not include it.",
+    "The prohibition of wearing silk for men.",
+    "The prohibition of silk covers both wearing it and spreading it to sit on.",
+    "Men are allowed some silk in garments whose width does not exceed two fingers up to four fingers, taken as borders or a hem of the garment."
+   ],
+   "backTranslation": "What is meant by silk is pure natural silk; as for artificial silk, the hadith does not include it. The prohibition of wearing silk for men. The prohibition of silk covers both wearing it and spreading it to sit on. Men are allowed some silk in garments whose width does not exceed two fingers up to four fingers, taken as borders or a hem of the garment.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2989:sharh",
+   "hadith": "2989",
+   "field": "sharh",
+   "ar": "أخبر النبي صلى الله عليه وسلم أنه إذا اطلع إنسانٌ على أحدٍ بغير إذنه من وراء بابه، أو من فوق جداره، أو غير ذلك، ففقأ عينه بأن يرمي حصاة؛ فتصيب عينه، أو أن يطعن عينه بحديدة، فليس على هذا المتلِف إثمٌ ولا قصاصٌ؛ لأن الناظر هو المتعدي والجاني بفعله هذا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2989",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pé bí ènìyàn kan bá yọjú wo ẹnì kan láìgba ìyọ̀ǹda rẹ̀ láti ẹ̀yìn ilẹ̀kùn rẹ̀, tàbí láti orí ògiri rẹ̀, tàbí láti ibòmíràn, tí ó sì fọ́ ojú rẹ̀ nípa jíju òkúta kékeré;",
+    "tí ó sì bá ojú rẹ̀, tàbí tí ó gún ojú rẹ̀ pẹ̀lú irin, kò sí ẹ̀ṣẹ̀ tàbí ẹ̀san ìgbẹ̀san lórí ẹni tí ó ba á jẹ́ yìí;",
+    "nítorí pé ẹni tí ń wòran ni ẹni tí ó tayọ ààlà tí ó sì ṣẹ̀ pẹ̀lú ìwà rẹ̀ yìí."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sọ pé bí ènìyàn kan bá yọjú wo ẹnì kan láìgba ìyọ̀ǹda rẹ̀ láti ẹ̀yìn ilẹ̀kùn rẹ̀, tàbí láti orí ògiri rẹ̀, tàbí láti ibòmíràn, tí ó sì fọ́ ojú rẹ̀ nípa jíju òkúta kékeré; tí ó sì bá ojú rẹ̀, tàbí tí ó gún ojú rẹ̀ pẹ̀lú irin, kò sí ẹ̀ṣẹ̀ tàbí ẹ̀san ìgbẹ̀san lórí ẹni tí ó ba á jẹ́ yìí; nítorí pé ẹni tí ń wòran ni ẹni tí ó tayọ ààlà tí ó sì ṣẹ̀ pẹ̀lú ìwà rẹ̀ yìí.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that if a person looks in on someone without his permission from behind his door, or from above his wall, or otherwise, and he puts out his eye by throwing a pebble;",
+    "and it hits his eye, or by piercing his eye with a piece of iron, then there is no sin and no retaliation on the one who destroyed it;",
+    "because the one looking is the transgressor and the offender by this act of his."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that if a person looks in on someone without his permission from behind his door, or from above his wall, or otherwise, and he puts out his eye by throwing a pebble; and it hits his eye, or by piercing his eye with a piece of iron, then there is no sin and no retaliation on the one who destroyed it; because the one looking is the transgressor and the offender by this act of his.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2989:benefits",
+   "hadith": "2989",
+   "field": "benefits",
+   "ar": [
+    "تحريم الاطِّلاع على أحوال الناس في منازِلهم، والنَّظر إليهم والاستماعِ إِلى كَلامِهِم.",
+    "سُقُوطُ حُرْمَةِ مَنْ فَعَلَ ذَلِك، وإِهْدَارُ العضْو الذي يطَّلع بِهِ على أحْوَالِهِم.",
+    "أَنَّ لصاحب البَيتِ أن يَفْقَأ عينه وليس عليه إثمٌ ولا قَصاص.",
+    "ظاهِرُ الحديثِ أنَّ صَاحِبَ الدَّارِ لا يَحتاج إلى إنْذَارِه.",
+    "أنَّه لا يَلْتَحِق بِالنَّظَرِ غَيره كَالسَّمع؛ لأنَّه لا يُمْكِن دفْعُه كَالنَّظْر.",
+    "يُشْتَرطُ قَبْلَ إِهْدَارِ عَيْنِ النَّاظِرِ أنْ يكون صاحِب الدَّار قد احْتَاطَ بِوجُود ساتِر.",
+    "يَنْبَغِي لِلمُسْتأْذِنِ أَنْ يَقِفَ عَلى جَانِبِ البابِ ولا يُقَابِل فتحةَ الباب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2989",
+   "sentences": [
+    "Èèwọ̀ yíyọjú wo ipò àwọn ènìyàn nínú ilé wọn, wíwò wọ́n àti títẹ́tí sí ọ̀rọ̀ wọn.",
+    "Ọ̀wọ̀ ẹni tí ó ṣe bẹ́ẹ̀ bọ́, ẹ̀yà ara tí ó fi ń yọjú wo ipò wọn kò sì ní owó ìtanràn.",
+    "Pé onílé lè fọ́ ojú rẹ̀, kò sì sí ẹ̀ṣẹ̀ tàbí ẹ̀san ìgbẹ̀san lórí rẹ̀.",
+    "Ohun tí ó hàn nínú hadiisi ni pé onílé kò nílò láti kìlọ̀ fún un.",
+    "Pé ohun mìíràn yàtọ̀ sí wíwò, bí gbígbọ́, kò darapọ̀ mọ́ wíwò;",
+    "nítorí pé a kò lè lé e kúrò gẹ́gẹ́ bí wíwò.",
+    "A fi ṣe májẹ̀mú, kí ojú ẹni tí ń wòran tó di èyí tí kò ní owó ìtanràn, pé onílé ti ṣọ́ra nípa fífi aṣọ ìkélé sí i.",
+    "Ó yẹ kí ẹni tí ń tọrọ ìyọ̀ǹda dúró sí ẹ̀gbẹ́ ilẹ̀kùn, kí ó má sì kọjú sí ojú ilẹ̀kùn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": [
+    "Èèwọ̀ yíyọjú wo ipò àwọn ènìyàn nínú ilé wọn, wíwò wọ́n àti títẹ́tí sí ọ̀rọ̀ wọn.",
+    "Ọ̀wọ̀ ẹni tí ó ṣe bẹ́ẹ̀ bọ́, ẹ̀yà ara tí ó fi ń yọjú wo ipò wọn kò sì ní owó ìtanràn.",
+    "Pé onílé lè fọ́ ojú rẹ̀, kò sì sí ẹ̀ṣẹ̀ tàbí ẹ̀san ìgbẹ̀san lórí rẹ̀.",
+    "Ohun tí ó hàn nínú hadiisi ni pé onílé kò nílò láti kìlọ̀ fún un.",
+    "Pé ohun mìíràn yàtọ̀ sí wíwò, bí gbígbọ́, kò darapọ̀ mọ́ wíwò; nítorí pé a kò lè lé e kúrò gẹ́gẹ́ bí wíwò.",
+    "A fi ṣe májẹ̀mú, kí ojú ẹni tí ń wòran tó di èyí tí kò ní owó ìtanràn, pé onílé ti ṣọ́ra nípa fífi aṣọ ìkélé sí i.",
+    "Ó yẹ kí ẹni tí ń tọrọ ìyọ̀ǹda dúró sí ẹ̀gbẹ́ ilẹ̀kùn, kí ó má sì kọjú sí ojú ilẹ̀kùn."
+   ],
+   "backSentences": [
+    "The prohibition of looking into the affairs of people in their homes, looking at them and listening to their speech.",
+    "The inviolability of the one who does that falls, and the organ with which he looks into their affairs carries no compensation.",
+    "That the owner of the house may put out his eye and there is no sin and no retaliation on him.",
+    "The apparent meaning of the hadith is that the owner of the house does not need to warn him.",
+    "That other than looking, such as listening, is not joined to looking;",
+    "because it cannot be repelled as looking can.",
+    "It is a condition, before the eye of the one looking is left without compensation, that the owner of the house had taken precaution by having a screen.",
+    "The one asking permission should stand at the side of the door and not face the opening of the door."
+   ],
+   "backTranslation": "The prohibition of looking into the affairs of people in their homes, looking at them and listening to their speech. The inviolability of the one who does that falls, and the organ with which he looks into their affairs carries no compensation. That the owner of the house may put out his eye and there is no sin and no retaliation on him. The apparent meaning of the hadith is that the owner of the house does not need to warn him. That other than looking, such as listening, is not joined to looking; because it cannot be repelled as looking can. It is a condition, before the eye of the one looking is left without compensation, that the owner of the house had taken precaution by having a screen. The one asking permission should stand at the side of the door and not face the opening of the door.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3002:sharh",
+   "hadith": "3002",
+   "field": "sharh",
+   "ar": "أن رسول الله صلى الله عليه وسلم نهى الذكور عن لبس الحرير إلا ما استثني، والمستثنى في الحديث المتفق عليه أصبعين، وفي رواية مسلم أو ثلاث أو أربع، فيؤخذ بالأكثر؛ فلا بأس من مقدار أربعة أصابع من الحرير في اللباس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3002",
+   "sentences": [
+    "Pé Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, kọ̀ fún àwọn ọkùnrin «عن لبس الحرير إلا» ohun tí a yọ sílẹ̀, ohun tí a sì yọ sílẹ̀ nínú hadiisi tí wọ́n fohùn ṣọ̀kan lé lórí ni ìka méjì, nínú ẹ̀gbàwá Muslim sì ni tàbí mẹ́ta tàbí mẹ́rin, nítorí náà a ó mú èyí tí ó pọ̀ jùlọ;",
+    "nítorí náà kò sí ìṣòro nínú ìwọ̀n ìka mẹ́rin síliki lára aṣọ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Pé Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, kọ̀ fún àwọn ọkùnrin «عن لبس الحرير إلا» ohun tí a yọ sílẹ̀, ohun tí a sì yọ sílẹ̀ nínú hadiisi tí wọ́n fohùn ṣọ̀kan lé lórí ni ìka méjì, nínú ẹ̀gbàwá Muslim sì ni tàbí mẹ́ta tàbí mẹ́rin, nítorí náà a ó mú èyí tí ó pọ̀ jùlọ; nítorí náà kò sí ìṣòro nínú ìwọ̀n ìka mẹ́rin síliki lára aṣọ.",
+   "backSentences": [
+    "That the Messenger of Allah, peace and blessings of Allah be upon him, forbade males «عن لبس الحرير إلا» what was excepted, and what is excepted in the agreed-upon hadith is two fingers, and in the narration of Muslim, or three or four, so the most is taken;",
+    "so there is no harm in the amount of four fingers of silk in clothing."
+   ],
+   "backTranslation": "That the Messenger of Allah, peace and blessings of Allah be upon him, forbade males «عن لبس الحرير إلا» what was excepted, and what is excepted in the agreed-upon hadith is two fingers, and in the narration of Muslim, or three or four, so the most is taken; so there is no harm in the amount of four fingers of silk in clothing.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "عن لبس الحرير إلا"
+   ],
+   "keptMore": [
+    {
+     "ar": "عن لبس الحرير إلا",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3002:benefits",
+   "hadith": "3002",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الحديث تحريم لبس الحرير على الذكور من أمة محمد -صلى الله عليه وسلم- إلا ما استثني.",
+    "فيه استثناء قدر الإصبعين أو الثلاث أو الأربع، إذا كان تابعًا لغيره، أما المنفرد، فلا يحل منه، قليله ولا كثيره كخيط مسبحة، أو ساعة أو نحو ذلك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3002",
+   "sentences": [
+    "A mú láti inú hadiisi náà èèwọ̀ wíwọ síliki fún àwọn ọkùnrin nínú ijọ Muhammad, ki ikẹ ati ọla Ọlọhun maa ba a, àyàfi ohun tí a yọ sílẹ̀.",
+    "Nínú rẹ̀ ni yíyọ ìwọ̀n ìka méjì tàbí mẹ́ta tàbí mẹ́rin sílẹ̀, bí ó bá jẹ́ ohun tí ó tẹ̀lé nǹkan mìíràn; ní ti èyí tí ó dá dúró, kò sí èyí tí ó tọ́ nínú rẹ̀, díẹ̀ tàbí púpọ̀, bí okùn tẹsibaa, tàbí aago, tàbí irú rẹ̀."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "A mú láti inú hadiisi náà èèwọ̀ wíwọ síliki fún àwọn ọkùnrin nínú ijọ Muhammad, ki ikẹ ati ọla Ọlọhun maa ba a, àyàfi ohun tí a yọ sílẹ̀.",
+    "Nínú rẹ̀ ni yíyọ ìwọ̀n ìka méjì tàbí mẹ́ta tàbí mẹ́rin sílẹ̀, bí ó bá jẹ́ ohun tí ó tẹ̀lé nǹkan mìíràn; ní ti èyí tí ó dá dúró, kò sí èyí tí ó tọ́ nínú rẹ̀, díẹ̀ tàbí púpọ̀, bí okùn tẹsibaa, tàbí aago, tàbí irú rẹ̀."
+   ],
+   "backSentences": [
+    "From the hadith is taken the prohibition of wearing silk for the males of the Ummah of Muhammad, peace and blessings of Allah be upon him, except what was excepted.",
+    "In it is the exception of the amount of two, three or four fingers, if it is attached to something else; as for what stands alone, none of it is permitted, little or much, such as the string of prayer beads, or a watch, or the like."
+   ],
+   "backTranslation": "From the hadith is taken the prohibition of wearing silk for the males of the Ummah of Muhammad, peace and blessings of Allah be upon him, except what was excepted. In it is the exception of the amount of two, three or four fingers, if it is attached to something else; as for what stands alone, none of it is permitted, little or much, such as the string of prayer beads, or a watch, or the like.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3005:sharh",
+   "hadith": "3005",
+   "field": "sharh",
+   "ar": "في الحديث أنَّ رسول الله صلى الله عليه وسلم كان جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ رجال، فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد؛ فوقفا عند حلقة رسول الله صلى الله عليه وسلم ، فأما أحدهما فرأى مكاناً فارغاً في الْحَلْقَةِ فجلس فيها، والحلقة رجال جالسون على شكل دائرة أمام النبي صلى الله عليه وسلم وأما الآخر فجلس خلفهم، وأما الثالث فرجع وانصرف، فلما فرغ وانتهى رسول الله صلى الله عليه وسلم من حديثه الذي كان فيه، قال للصحابة ألا أُخْبِرُكُم عن الرجال الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه أي جلس في المكان الفارغ يستمع ذكر الله فأكرمه الله بفضيلة ذلك المجلس المبارك، وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه أي امتنع من المزاحمة؛ فجلس خلف الحلقة فلم يُمنع من بركة المجلس، وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه أي ذهب بلا عذر فمُنع بركة المجلس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "Nínú hadiisi náà ni pé Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, wà ní «جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ» ọkùnrin, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "Àwọn méjèèjì dúró níbi àyíká Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, «فأما أحدهما فرأى» àyè òfìfo kan «في الْحَلْقَةِ فجلس فيها», àyíká náà sì jẹ́ àwọn ọkùnrin tí wọ́n jókòó ní ìrísí òbìrí níwájú Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, «وأما الآخر فجلس خلفهم، وأما الثالث» padà ó sì lọ; nígbà tí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, parí ọ̀rọ̀ tí ó ń sọ, ó sọ fún àwọn Saabe pé «ألا أُخْبِرُكُم عن» àwọn ọkùnrin «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», ìyẹn ni pé ó jókòó sí àyè òfìfo náà ó ń tẹ́tí sí ìrántí Ọlọhun, Ọlọhun sì ṣe é lọ́lá pẹ̀lú ọlá àpéjọ ìbùkún náà, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», ìyẹn ni pé ó yàgò fún fífúnpọ̀;",
+    "ó jókòó sẹ́yìn àyíká náà, a kò sì dù ú ní ìbùkún àpéjọ náà, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», ìyẹn ni pé ó lọ láìní àwáwí, nítorí náà a dù ú ní ìbùkún àpéjọ náà."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nínú hadiisi náà ni pé Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, wà ní «جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ» ọkùnrin, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; Àwọn méjèèjì dúró níbi àyíká Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, «فأما أحدهما فرأى» àyè òfìfo kan «في الْحَلْقَةِ فجلس فيها», àyíká náà sì jẹ́ àwọn ọkùnrin tí wọ́n jókòó ní ìrísí òbìrí níwájú Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, «وأما الآخر فجلس خلفهم، وأما الثالث» padà ó sì lọ; nígbà tí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, parí ọ̀rọ̀ tí ó ń sọ, ó sọ fún àwọn Saabe pé «ألا أُخْبِرُكُم عن» àwọn ọkùnrin «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», ìyẹn ni pé ó jókòó sí àyè òfìfo náà ó ń tẹ́tí sí ìrántí Ọlọhun, Ọlọhun sì ṣe é lọ́lá pẹ̀lú ọlá àpéjọ ìbùkún náà, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», ìyẹn ni pé ó yàgò fún fífúnpọ̀; ó jókòó sẹ́yìn àyíká náà, a kò sì dù ú ní ìbùkún àpéjọ náà, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», ìyẹn ni pé ó lọ láìní àwáwí, nítorí náà a dù ú ní ìbùkún àpéjọ náà.",
+   "backSentences": [
+    "In the hadith is that the Messenger of Allah, peace and blessings of Allah be upon him, was «جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "so the two stood at the circle of the Messenger of Allah, peace and blessings of Allah be upon him, «فأما أحدهما فرأى» an empty place «في الْحَلْقَةِ فجلس فيها», and the circle is men sitting in the shape of a ring before the Prophet, peace and blessings of Allah be upon him, «وأما الآخر فجلس خلفهم، وأما الثالث» went back and left; when the Messenger of Allah, peace and blessings of Allah be upon him, had finished and ended the talk he was in, he said to the Companions «ألا أُخْبِرُكُم عن» the men «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», that is, he sat in the empty place listening to the remembrance of Allah, so Allah honoured him with the merit of that blessed gathering, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», that is, he refrained from crowding;",
+    "so he sat behind the circle and was not denied the blessing of the gathering, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», that is, he went away without excuse, so he was denied the blessing of the gathering."
+   ],
+   "backTranslation": "In the hadith is that the Messenger of Allah, peace and blessings of Allah be upon him, was «جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; so the two stood at the circle of the Messenger of Allah, peace and blessings of Allah be upon him, «فأما أحدهما فرأى» an empty place «في الْحَلْقَةِ فجلس فيها», and the circle is men sitting in the shape of a ring before the Prophet, peace and blessings of Allah be upon him, «وأما الآخر فجلس خلفهم، وأما الثالث» went back and left; when the Messenger of Allah, peace and blessings of Allah be upon him, had finished and ended the talk he was in, he said to the Companions «ألا أُخْبِرُكُم عن» the men «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», that is, he sat in the empty place listening to the remembrance of Allah, so Allah honoured him with the merit of that blessed gathering, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», that is, he refrained from crowding; so he sat behind the circle and was not denied the blessing of the gathering, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», that is, he went away without excuse, so he was denied the blessing of the gathering.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ",
+    "فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد",
+    "فأما أحدهما فرأى",
+    "في الْحَلْقَةِ فجلس فيها",
+    "وأما الآخر فجلس خلفهم، وأما الثالث",
+    "ألا أُخْبِرُكُم عن",
+    "الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه",
+    "وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه",
+    "وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه"
+   ],
+   "keptMore": [
+    {
+     "ar": "جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ",
+     "why": "sentence"
+    },
+    {
+     "ar": "فأما أحدهما فرأى",
+     "why": "sentence"
+    },
+    {
+     "ar": "في الْحَلْقَةِ فجلس فيها",
+     "why": "sentence"
+    },
+    {
+     "ar": "ألا أُخْبِرُكُم عن",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3005:benefits",
+   "hadith": "3005",
+   "field": "benefits",
+   "ar": [
+    "استحباب الجلوس في مجالس العلم.",
+    "استحباب الجلوس في المكان الفارغ لسد الخلل.",
+    "استحباب التحلق في مجالس العلم.",
+    "بيان فضيلة الحياء وعدم مضايقة الناس إذا لم يجد مكانًا فارغًا.",
+    "إثبات صفة الحياء لله -تعالى- بما يليق به سبحانه وليست كحياء المخلوقين.",
+    "الإعراض عن مجالس العلم بغير عذر سبب في إعراض الله عن العبد.",
+    "يستحب لطالب العلم أن يجلس حيث ينتهي به المجلس إذا لم يجد فراغاً.",
+    "جواز الإخبار عن أهل المعاصي وأحوالهم للزجر عنها، وأن ذلك لا يعد من الغيبة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti jókòó nínú àwọn àpéjọ ìmọ̀.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti jókòó sí àyè òfìfo láti dí àlàfo.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti jókòó ní àyíká nínú àwọn àpéjọ ìmọ̀.",
+    "Àlàyé ọlá ìtìjú àti àìfún àwọn ènìyàn lára bí kò bá rí àyè òfìfo.",
+    "Fífi ìdí ìròyìn ìtìjú múlẹ̀ fún Ọlọhun ti ọla Rẹ ga gẹ́gẹ́ bí ó ti yẹ Ẹ, mimọ ni fun Un, kì í sì ṣe bí ìtìjú àwọn ẹ̀dá.",
+    "Pípa àwọn àpéjọ ìmọ̀ tì láìní àwáwí jẹ́ okùnfà kí Ọlọhun pa ẹrú náà tì.",
+    "Ó jẹ́ ohun tí a fẹ́ràn fún akẹ́kọ̀ọ́ láti jókòó síbi tí àpéjọ náà parí sí bí kò bá rí àyè.",
+    "Ìyọ̀ǹda sísọ nípa àwọn oníṣẹ̀ àti ipò wọn láti fi kọ̀ wọ́n kúrò níbẹ̀, àti pé a kò ka ìyẹn sí òfófó."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti jókòó nínú àwọn àpéjọ ìmọ̀.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti jókòó sí àyè òfìfo láti dí àlàfo.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti jókòó ní àyíká nínú àwọn àpéjọ ìmọ̀.",
+    "Àlàyé ọlá ìtìjú àti àìfún àwọn ènìyàn lára bí kò bá rí àyè òfìfo.",
+    "Fífi ìdí ìròyìn ìtìjú múlẹ̀ fún Ọlọhun ti ọla Rẹ ga gẹ́gẹ́ bí ó ti yẹ Ẹ, mimọ ni fun Un, kì í sì ṣe bí ìtìjú àwọn ẹ̀dá.",
+    "Pípa àwọn àpéjọ ìmọ̀ tì láìní àwáwí jẹ́ okùnfà kí Ọlọhun pa ẹrú náà tì.",
+    "Ó jẹ́ ohun tí a fẹ́ràn fún akẹ́kọ̀ọ́ láti jókòó síbi tí àpéjọ náà parí sí bí kò bá rí àyè.",
+    "Ìyọ̀ǹda sísọ nípa àwọn oníṣẹ̀ àti ipò wọn láti fi kọ̀ wọ́n kúrò níbẹ̀, àti pé a kò ka ìyẹn sí òfófó."
+   ],
+   "backSentences": [
+    "The recommendation of sitting in gatherings of knowledge.",
+    "The recommendation of sitting in the empty place to fill the gap.",
+    "The recommendation of sitting in circles in gatherings of knowledge.",
+    "Explaining the merit of modesty and of not pressing on people if one does not find an empty place.",
+    "Affirming the attribute of modesty for Allah the Exalted in the way that befits Him, Glorified is He, and it is not like the modesty of created beings.",
+    "Turning away from gatherings of knowledge without excuse is a cause of Allah's turning away from the servant.",
+    "It is recommended for the student of knowledge to sit where the gathering ends for him if he does not find a space.",
+    "The permissibility of telling about the people of sins and their states to deter from them, and that this is not counted as backbiting."
+   ],
+   "backTranslation": "The recommendation of sitting in gatherings of knowledge. The recommendation of sitting in the empty place to fill the gap. The recommendation of sitting in circles in gatherings of knowledge. Explaining the merit of modesty and of not pressing on people if one does not find an empty place. Affirming the attribute of modesty for Allah the Exalted in the way that befits Him, Glorified is He, and it is not like the modesty of created beings. Turning away from gatherings of knowledge without excuse is a cause of Allah's turning away from the servant. It is recommended for the student of knowledge to sit where the gathering ends for him if he does not find a space. The permissibility of telling about the people of sins and their states to deter from them, and that this is not counted as backbiting.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3006:sharh",
+   "hadith": "3006",
+   "field": "sharh",
+   "ar": "هذا الذكر من الأذكار التي تقال في الصباح والمساء، والذي علَّمها النبي صلى الله عليه وسلم أبا بكر رضي الله عنه حيث قال: علمني.\n فعلمه النبي صلى الله عليه وسلم ذكرًا ودعاءً يدعو به كلما أصبح وكلما أمسى، وأمره أن يقول: (اللهم فاطر السماوات والأرض) يعني: يا الله يا فاطر السماوات والأرض وفاطرهما، يعني أنه خلقهما عز وجل على غير مثال سبق، بل أبدعهما وأوجدهما من العدم على غير مثال سبق.\n(عالم الغيب والشهادة) أي: عالم ما غاب عن الخلق وما شاهدوه؛ لأن الله تعالى يعلم الحاضر والمستقبل والماضي. \n(رب كل شيء ومليكه)، يعني: يا رب كل شيء ومليكه، والله تعالى هو رب كل شيء وهو مليك كل شيء.\n(أشهد أن لا إله إلا أنت): أعترف بلساني وقلبي أنه لا معبود حق إلا أنت، فكل ما عبد من دون الله فإنه باطل لا حق له في العبودية ولا حق في العبودية إلا لله وحده عز وجل .\nقوله: أ(عوذ بك من شر نفسي)؛ لأن النفس لها شرور كما قال تعالى : (وما أبرئ نفسي إن النفس لأمارة بالسوء إلا ما رحم ربي)، فإذا لم يعصمك الله من شرور نفسك فإنها تضرك وتأمرك بالسوء، ولكن الله إذا عصمك من شرها وفقك إلى كل خير.\nوختم النبي -عليه الصلاة والسلام- بقوله: (ومن شر الشيطان وشِرْكه) وفي لفظ وشَرَكه، يعني: تسأل الله أن يعيذك من شر الشيطان ومن شر شِركه، أي: ما يأمرك به من الشِّرك أو شَرَكه، والشَرَك: ما يصاد به الحوت والطير وما أشبه ذلك؛ لأن الشيطان له شرَك يصطاد به بني آدم إما شهوات أو شبهات أو غير ذلك، (وأن أقترف على نفسي سوءًا)، أي: أجر على نفسي سوءًا (أو أجره إلى مسلم).\nفهذا الذكر أمر النبي صلى الله عليه وسلم أبا بكر أن يقوله إذا أصبح وإذا أمسى وإذا أخذ مضجعه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3006",
+   "sentences": [
+    "Ìrántí yìí wà lára àwọn ìrántí tí a máa ń sọ ní òwúrọ̀ àti ní ìrọ̀lẹ́, èyí tí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kọ́ Abu Bakr, Ọlọhun yọnu si i, nígbà tí ó sọ pé: Kọ́ mi.",
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì kọ́ ọ ní ìrántí àti adua kan tí yóò máa fi tọrọ ní gbogbo ìgbà tí ó bá jí ní òwúrọ̀ àti ní gbogbo ìgbà tí ó bá di ìrọ̀lẹ́, ó sì pa á láṣẹ láti sọ pé: («اللهم فاطر السماوات والأرض»), ìtumọ̀ rẹ̀ ni: Ìwọ Ọlọhun, Ìwọ «فاطر السماوات والأرض» àti Ẹni tí ó ṣẹ̀dá wọn, ìtumọ̀ rẹ̀ ni pé Òun, ti O gbọnngbọn, ṣẹ̀dá wọn láìsí àpẹẹrẹ tí ó ṣáájú, bí kò ṣe pé Ó pilẹ̀ wọn, Ó sì mú wọn wà láti inú òfo láìsí àpẹẹrẹ tí ó ṣáájú.",
+    "(«عالم الغيب والشهادة»), ìyẹn ni: Onímọ̀ ohun tí ó pamọ́ fún àwọn ẹ̀dá àti ohun tí wọ́n rí;",
+    "nítorí pé Ọlọhun ti ọla Rẹ ga mọ ohun tí ó wà nísinsìnyí, ohun tí ń bọ̀ àti ohun tí ó ti kọjá.",
+    "(«رب كل شيء ومليكه»), ìtumọ̀ rẹ̀ ni: Ìwọ «رب كل شيء ومليكه», Ọlọhun ti ọla Rẹ ga sì ni Olúwa ohun gbogbo, Òun sì ni Ọba ohun gbogbo.",
+    "(«أشهد أن لا إله إلا أنت»): mo jẹ́wọ́ pẹ̀lú ahọ́n mi àti ọkàn mi pé kò sí ẹni tí a ń jọsìn fún ní òdodo àyàfi Ìwọ, nítorí náà gbogbo ohun tí a jọsìn fún lẹ́yìn Ọlọhun jẹ́ irọ́, kò ní ẹ̀tọ́ kankan nínú ìjọsìn, kò sì sí ẹ̀tọ́ nínú ìjọsìn àyàfi fún Ọlọhun nìkan, ti O gbọnngbọn.",
+    "Ọ̀rọ̀ rẹ̀: («عوذ بك من شر نفسي»);",
+    "nítorí pé ẹ̀mí ní àwọn aburú, gẹ́gẹ́ bí Ọlọhun ti ọla Rẹ ga ti sọ pé: (wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī) [12:53]; bí Ọlọhun kò bá dáàbò bò ọ́ kúrò nínú àwọn aburú ẹ̀mí rẹ, yóò pa ọ́ lára, yóò sì máa pàṣẹ aburú fún ọ, ṣùgbọ́n bí Ọlọhun bá dáàbò bò ọ́ kúrò nínú aburú rẹ̀, Yóò ṣe ọ́ ní kòńgẹ́ gbogbo oore.",
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì fi ọ̀rọ̀ rẹ̀ yìí parí rẹ̀: («ومن شر الشيطان وشِرْكه»), nínú ẹ̀gbàwá kan sì ni (sharak), ìtumọ̀ rẹ̀ ni: kí o tọrọ lọ́wọ́ Ọlọhun kí Ó dáàbò bò ọ́ kúrò nínú aburú Èṣù àti aburú ẹbọ rẹ̀, ìyẹn ni: ẹbọ tí ó ń pàṣẹ fún ọ, tàbí pańpẹ́ rẹ̀, pańpẹ́ sì ni ohun tí a fi ń mú ẹja, ẹyẹ àti irú wọn;",
+    "nítorí pé Èṣù ní pańpẹ́ tí ó fi ń dẹ àwọn ọmọ Ādam, yálà àwọn ìfẹ́kúfẹ̀ẹ́ tàbí àwọn iyèméjì tàbí nǹkan mìíràn; («وأن أقترف على نفسي سوءًا»), ìyẹn ni: kí n fa «على نفسي سوءًا» («أو أجره إلى مسلم»).",
+    "Ìrántí yìí ni Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, pa Abu Bakr láṣẹ láti máa sọ «إذا أصبح وإذا أمسى وإذا أخذ مضجعه»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
+   "text": "Ìrántí yìí wà lára àwọn ìrántí tí a máa ń sọ ní òwúrọ̀ àti ní ìrọ̀lẹ́, èyí tí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kọ́ Abu Bakr, Ọlọhun yọnu si i, nígbà tí ó sọ pé: Kọ́ mi.\n\nAnabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì kọ́ ọ ní ìrántí àti adua kan tí yóò máa fi tọrọ ní gbogbo ìgbà tí ó bá jí ní òwúrọ̀ àti ní gbogbo ìgbà tí ó bá di ìrọ̀lẹ́, ó sì pa á láṣẹ láti sọ pé: («اللهم فاطر السماوات والأرض»), ìtumọ̀ rẹ̀ ni: Ìwọ Ọlọhun, Ìwọ «فاطر السماوات والأرض» àti Ẹni tí ó ṣẹ̀dá wọn, ìtumọ̀ rẹ̀ ni pé Òun, ti O gbọnngbọn, ṣẹ̀dá wọn láìsí àpẹẹrẹ tí ó ṣáájú, bí kò ṣe pé Ó pilẹ̀ wọn, Ó sì mú wọn wà láti inú òfo láìsí àpẹẹrẹ tí ó ṣáájú.\n\n(«عالم الغيب والشهادة»), ìyẹn ni: Onímọ̀ ohun tí ó pamọ́ fún àwọn ẹ̀dá àti ohun tí wọ́n rí; nítorí pé Ọlọhun ti ọla Rẹ ga mọ ohun tí ó wà nísinsìnyí, ohun tí ń bọ̀ àti ohun tí ó ti kọjá.\n\n(«رب كل شيء ومليكه»), ìtumọ̀ rẹ̀ ni: Ìwọ «رب كل شيء ومليكه», Ọlọhun ti ọla Rẹ ga sì ni Olúwa ohun gbogbo, Òun sì ni Ọba ohun gbogbo.\n\n(«أشهد أن لا إله إلا أنت»): mo jẹ́wọ́ pẹ̀lú ahọ́n mi àti ọkàn mi pé kò sí ẹni tí a ń jọsìn fún ní òdodo àyàfi Ìwọ, nítorí náà gbogbo ohun tí a jọsìn fún lẹ́yìn Ọlọhun jẹ́ irọ́, kò ní ẹ̀tọ́ kankan nínú ìjọsìn, kò sì sí ẹ̀tọ́ nínú ìjọsìn àyàfi fún Ọlọhun nìkan, ti O gbọnngbọn.\n\nỌ̀rọ̀ rẹ̀: («عوذ بك من شر نفسي»); nítorí pé ẹ̀mí ní àwọn aburú, gẹ́gẹ́ bí Ọlọhun ti ọla Rẹ ga ti sọ pé: (wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī) [12:53]; bí Ọlọhun kò bá dáàbò bò ọ́ kúrò nínú àwọn aburú ẹ̀mí rẹ, yóò pa ọ́ lára, yóò sì máa pàṣẹ aburú fún ọ, ṣùgbọ́n bí Ọlọhun bá dáàbò bò ọ́ kúrò nínú aburú rẹ̀, Yóò ṣe ọ́ ní kòńgẹ́ gbogbo oore.\n\nAnabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì fi ọ̀rọ̀ rẹ̀ yìí parí rẹ̀: («ومن شر الشيطان وشِرْكه»), nínú ẹ̀gbàwá kan sì ni (sharak), ìtumọ̀ rẹ̀ ni: kí o tọrọ lọ́wọ́ Ọlọhun kí Ó dáàbò bò ọ́ kúrò nínú aburú Èṣù àti aburú ẹbọ rẹ̀, ìyẹn ni: ẹbọ tí ó ń pàṣẹ fún ọ, tàbí pańpẹ́ rẹ̀, pańpẹ́ sì ni ohun tí a fi ń mú ẹja, ẹyẹ àti irú wọn; nítorí pé Èṣù ní pańpẹ́ tí ó fi ń dẹ àwọn ọmọ Ādam, yálà àwọn ìfẹ́kúfẹ̀ẹ́ tàbí àwọn iyèméjì tàbí nǹkan mìíràn; («وأن أقترف على نفسي سوءًا»), ìyẹn ni: kí n fa «على نفسي سوءًا» («أو أجره إلى مسلم»).\n\nÌrántí yìí ni Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, pa Abu Bakr láṣẹ láti máa sọ «إذا أصبح وإذا أمسى وإذا أخذ مضجعه».",
+   "backSentences": [
+    "This remembrance is among the remembrances said in the morning and the evening, which the Prophet, peace and blessings of Allah be upon him, taught Abu Bakr, may Allah be pleased with him, when he said: Teach me.",
+    "So the Prophet, peace and blessings of Allah be upon him, taught him a remembrance and a supplication to supplicate with every morning and every evening, and ordered him to say: («اللهم فاطر السماوات والأرض»), meaning: O Allah, O «فاطر السماوات والأرض» and their Originator, meaning that He, the Mighty and Majestic, created them without a previous model; rather He originated them and brought them into being from nothing without a previous model.",
+    "(«عالم الغيب والشهادة»), that is: Knower of what is absent from the creation and what they witness;",
+    "because Allah the Exalted knows the present, the future and the past.",
+    "(«رب كل شيء ومليكه»), meaning: O «رب كل شيء ومليكه», and Allah the Exalted is the Lord of everything and He is the Sovereign of everything.",
+    "(«أشهد أن لا إله إلا أنت»): I acknowledge with my tongue and my heart that there is no true object of worship but You, so everything worshipped besides Allah is false and has no right to worship, and no one has the right to worship but Allah alone, the Mighty and Majestic.",
+    "His saying: («عوذ بك من شر نفسي»);",
+    "because the soul has evils, as the Exalted said: (wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī) [12:53]; so if Allah does not protect you from the evils of your soul, it harms you and commands you to evil, but if Allah protects you from its evil, He guides you to every good.",
+    "And the Prophet, peace and blessings be upon him, ended with his saying: («ومن شر الشيطان وشِرْكه»), and in another wording (sharak), meaning: you ask Allah to protect you from the evil of Satan and from the evil of his shirk, that is: the shirk he commands you to, or his snare, and the snare is what fish, birds and the like are caught with;",
+    "because Satan has a snare with which he hunts the children of Adam, whether desires or doubts or something else; («وأن أقترف على نفسي سوءًا»), that is: that I drag «على نفسي سوءًا» («أو أجره إلى مسلم»).",
+    "So this remembrance the Prophet, peace and blessings of Allah be upon him, ordered Abu Bakr to say «إذا أصبح وإذا أمسى وإذا أخذ مضجعه»."
+   ],
+   "backTranslation": "This remembrance is among the remembrances said in the morning and the evening, which the Prophet, peace and blessings of Allah be upon him, taught Abu Bakr, may Allah be pleased with him, when he said: Teach me. So the Prophet, peace and blessings of Allah be upon him, taught him a remembrance and a supplication to supplicate with every morning and every evening, and ordered him to say: («اللهم فاطر السماوات والأرض»), meaning: O Allah, O «فاطر السماوات والأرض» and their Originator, meaning that He, the Mighty and Majestic, created them without a previous model; rather He originated them and brought them into being from nothing without a previous model. («عالم الغيب والشهادة»), that is: Knower of what is absent from the creation and what they witness; because Allah the Exalted knows the present, the future and the past. («رب كل شيء ومليكه»), meaning: O «رب كل شيء ومليكه», and Allah the Exalted is the Lord of everything and He is the Sovereign of everything. («أشهد أن لا إله إلا أنت»): I acknowledge with my tongue and my heart that there is no true object of worship but You, so everything worshipped besides Allah is false and has no right to worship, and no one has the right to worship but Allah alone, the Mighty and Majestic. His saying: («عوذ بك من شر نفسي»); because the soul has evils, as the Exalted said: (wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī) [12:53]; so if Allah does not protect you from the evils of your soul, it harms you and commands you to evil, but if Allah protects you from its evil, He guides you to every good. And the Prophet, peace and blessings be upon him, ended with his saying: («ومن شر الشيطان وشِرْكه»), and in another wording (sharak), meaning: you ask Allah to protect you from the evil of Satan and from the evil of his shirk, that is: the shirk he commands you to, or his snare, and the snare is what fish, birds and the like are caught with; because Satan has a snare with which he hunts the children of Adam, whether desires or doubts or something else; («وأن أقترف على نفسي سوءًا»), that is: that I drag «على نفسي سوءًا» («أو أجره إلى مسلم»). So this remembrance the Prophet, peace and blessings of Allah be upon him, ordered Abu Bakr to say «إذا أصبح وإذا أمسى وإذا أخذ مضجعه».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dhikr",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.shaytan",
+    "s.shirk",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "اللهم فاطر السماوات والأرض",
+    "فاطر السماوات والأرض",
+    "عالم الغيب والشهادة",
+    "رب كل شيء ومليكه",
+    "أشهد أن لا إله إلا أنت",
+    "عوذ بك من شر نفسي",
+    "ومن شر الشيطان وشِرْكه",
+    "وأن أقترف على نفسي سوءًا",
+    "على نفسي سوءًا",
+    "أو أجره إلى مسلم",
+    "إذا أصبح وإذا أمسى وإذا أخذ مضجعه"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وما أبرئ نفسي إن النفس لأمارة بالسوء إلا ما رحم ربي",
+     "sura": 12,
+     "aya": 53,
+     "whole": false,
+     "translit": "wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "فاطر السماوات والأرض",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن شر الشيطان وشِرْكه",
+     "why": "speech"
+    },
+    {
+     "ar": "على نفسي سوءًا",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا أصبح وإذا أمسى وإذا أخذ مضجعه",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3006:benefits",
+   "hadith": "3006",
+   "field": "benefits",
+   "ar": [
+    "فضل الذكر في الصباح والمساء وهما أشرف الأوقات.",
+    "الخلق والأمر بيد الله -سبحانه وتعالى-.",
+    "الحذر من شر النفس والشيطان.",
+    "ينبغي على العبد الموفق المداومة على مثل هذه الأذكار المتضمنة لمعاني التوحيد والعبودية لله -تعالى- والمحذرة من خطورة الشيطان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3006",
+   "sentences": [
+    "Ọlá ìrántí ní òwúrọ̀ àti ìrọ̀lẹ́, àwọn méjèèjì sì ni àsìkò tí ó lọ́lá jùlọ.",
+    "Ìṣẹ̀dá àti àṣẹ wà lọ́wọ́ Ọlọhun, mimọ ni fun Un.",
+    "Ṣíṣọ́ra fún aburú ẹ̀mí àti Èṣù.",
+    "Ó yẹ kí ẹrú tí a ṣe ní kòńgẹ́ máa tẹpẹlẹ mọ́ irú àwọn ìrántí wọ̀nyí tí ó kó àwọn ìtumọ̀ imu Ọlọhun ni ọkan ṣoṣo àti ìjọsìn fún Ọlọhun ti ọla Rẹ ga sínú, tí ó sì ń kìlọ̀ nípa ewu Èṣù."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ọlá ìrántí ní òwúrọ̀ àti ìrọ̀lẹ́, àwọn méjèèjì sì ni àsìkò tí ó lọ́lá jùlọ.",
+    "Ìṣẹ̀dá àti àṣẹ wà lọ́wọ́ Ọlọhun, mimọ ni fun Un.",
+    "Ṣíṣọ́ra fún aburú ẹ̀mí àti Èṣù.",
+    "Ó yẹ kí ẹrú tí a ṣe ní kòńgẹ́ máa tẹpẹlẹ mọ́ irú àwọn ìrántí wọ̀nyí tí ó kó àwọn ìtumọ̀ imu Ọlọhun ni ọkan ṣoṣo àti ìjọsìn fún Ọlọhun ti ọla Rẹ ga sínú, tí ó sì ń kìlọ̀ nípa ewu Èṣù."
+   ],
+   "backSentences": [
+    "The merit of remembrance in the morning and the evening, and they are the noblest of times.",
+    "Creation and command are in the hand of Allah, Glorified and Exalted is He.",
+    "Being wary of the evil of the soul and of Satan.",
+    "The servant granted success should persist in remembrances like these, which contain the meanings of the Oneness of Allah and of servitude to Allah the Exalted, and which warn of the danger of Satan."
+   ],
+   "backTranslation": "The merit of remembrance in the morning and the evening, and they are the noblest of times. Creation and command are in the hand of Allah, Glorified and Exalted is He. Being wary of the evil of the soul and of Satan. The servant granted success should persist in remembrances like these, which contain the meanings of the Oneness of Allah and of servitude to Allah the Exalted, and which warn of the danger of Satan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.shaytan",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawhid"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3008:sharh",
+   "hadith": "3008",
+   "field": "sharh",
+   "ar": "كان من هديه -عليه الصلاة والسلام- عند دخول الصباح والمساء أن يقول هذه الأدعية المباركة، فقوله: (أمسينا وأمسى الملك لله) أي :دخلنا في المساء ودام الملك فيه لله مختصًا به، (والحمد لله) أي: جميع الحمد لله، أي: أمسينا وعرفنا فيه أن الملك لله وأن الحمد لله لا لغيره، (ولا إله إلا الله) أي: منفردًا بالألوهية.\nقوله: (رب أسألك من خير هذه الليلة) أي ذاتها وعينها (وخير ما فيها) أي: من خير ما ينشأ ويقع ويحدث فيها وخير ما يسكن فيها، (وأعوذ بك من شرها وشر ما فيها) أي من الليالي وما فيها من شر يلحق الدين والدنيا.\n(اللهم إني أعوذ بك من الكَسَل) أي التثاقل في الطاعة مع الاستطاعة، ويكون ذلك لعدم انبعاث النفس للخير مع ظهور الاستطاعة. \n(وسوء الكِبَر) بمعنى الهرم والخرف وكبر السن المؤدي إلى تساقط بعض القوى وضعفها وهو الرد إلى أرذل العمر؛ لأنه يفوت فيه المقصود بالحياة من العلم والعمل، لما يورثه كبر السن من ذهاب العقل، واختلاط الرأي والتخبط فيه، والقصور عن القيام بالطاعة وغير ذلك مما يسوء الحال، وروي بإسكان الباء بمعنى البطر أي الطغيان عند النعمة والتعاظم على الناس، (وعذاب القبر) أي من نفس عذابه أو مما يوجبه.\n(وإذا أصبح) أي دخل صلى الله عليه وسلم في الصباح (قال ذلك) أي: ما يقول في المساء (أيضًا) أي لكن يقول بدل \"أمسينا وأمسى الملك لله\" (أصبحنا وأصبح الملك لله) ويبدل اليوم بالليلة فيقول: اللهم إني أسالك من خير هذا اليوم، ويذكر الضمائر بعده.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3008",
+   "sentences": [
+    "Ó jẹ́ ara ìlànà rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a, nígbà tí òwúrọ̀ àti ìrọ̀lẹ́ bá wọlé, láti máa sọ àwọn adua ìbùkún wọ̀nyí; ọ̀rọ̀ rẹ̀: («أمسينا وأمسى الملك لله»), ìyẹn ni: a ti wọ ìrọ̀lẹ́, ìjọba sì ti dúró nínú rẹ̀ fún Ọlọhun, tí ó jẹ́ tirẹ̀ nìkan; («والحمد لله»), ìyẹn ni: gbogbo ọpẹ́ ni ti Ọlọhun; ìyẹn ni: a ti wọ ìrọ̀lẹ́, a sì ti mọ̀ nínú rẹ̀ pé ìjọba jẹ́ ti Ọlọhun àti pé ọpẹ́ jẹ́ ti Ọlọhun, kì í ṣe ti ẹlòmíràn; («ولا إله إلا الله»), ìyẹn ni: Òun nìkan ni ó ní jíjẹ́ Ọlọhun.",
+    "Ọ̀rọ̀ rẹ̀: («رب أسألك من خير هذه الليلة»), ìyẹn ni òun gan-an fúnra rẹ̀, («وخير ما فيها»), ìyẹn ni: nínú oore ohun tí ń ṣẹlẹ̀, tí ń wáyé, tí ó sì ń bẹ̀rẹ̀ nínú rẹ̀ àti oore ohun tí ń gbé inú rẹ̀; («وأعوذ بك من شرها وشر ما فيها»), ìyẹn ni nínú àwọn òru àti aburú tí ó wà nínú wọn tí ó ń kan ẹ̀sìn àti ayé.",
+    "(«اللهم إني أعوذ بك من الكَسَل»), ìyẹn ni wíwúwo nínú ìtẹ̀lé àṣẹ pẹ̀lú agbára, èyí sì máa ń wà nítorí pé ẹ̀mí kò ru sókè fún oore bí agbára tilẹ̀ hàn.",
+    "(«وسوء الكِبَر») ní ìtumọ̀ ọjọ́ ogbó, ìdààmú ọpọlọ àti ọjọ́ orí tí ó ga tí ó ń yọrí sí jíjá àti ìrẹ̀wẹ̀sì àwọn agbára kan, òun sì ni dídá ènìyàn padà sí ọjọ́ orí tí ó burú jùlọ;",
+    "nítorí pé ohun tí a ń fẹ́ nínú ìgbésí ayé, ìmọ̀ àti iṣẹ́, máa ń sọnù nínú rẹ̀, nítorí ohun tí ọjọ́ orí ńlá ń mú wá ní pípàdánù làákàyè, ìdàrúdàpọ̀ èrò àti ìkọsẹ̀ nínú rẹ̀, àti àìlágbára láti ṣe ìtẹ̀lé àṣẹ àti àwọn mìíràn tí ó ń ba ipò jẹ́; a sì tún gbà á wá gẹ́gẹ́ bí al-kibr (tí bā' kò ní fáwẹ̀lì), ní ìtumọ̀ ìgbéraga, ìyẹn ni ìkọjá ààlà nígbà ìdẹ̀ra àti fífi ara ẹni ga lórí àwọn ènìyàn; («وعذاب القبر»), ìyẹn ni láti inú ìyà rẹ̀ gan-an tàbí láti inú ohun tí ó ń fà á.",
+    "(«وإذا أصبح»), ìyẹn ni nígbà tí ó wọ òwúrọ̀, ki ikẹ ati ọla Ọlọhun maa ba a, («قال ذلك»), ìyẹn ni: ohun tí ó ń sọ ní ìrọ̀lẹ́, («أيضًا»), ìyẹn ni ṣùgbọ́n dípò \"أمسينا وأمسى الملك لله\" yóò sọ («أصبحنا وأصبح الملك لله»), yóò sì fi ọ̀sán rọ́pò òru, yóò sọ pé: «اللهم إني أسالك من خير هذا اليوم», yóò sì yí àwọn arọ́pò orúkọ tí ó tẹ̀lé e padà sí akọ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": "Ó jẹ́ ara ìlànà rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a, nígbà tí òwúrọ̀ àti ìrọ̀lẹ́ bá wọlé, láti máa sọ àwọn adua ìbùkún wọ̀nyí; ọ̀rọ̀ rẹ̀: («أمسينا وأمسى الملك لله»), ìyẹn ni: a ti wọ ìrọ̀lẹ́, ìjọba sì ti dúró nínú rẹ̀ fún Ọlọhun, tí ó jẹ́ tirẹ̀ nìkan; («والحمد لله»), ìyẹn ni: gbogbo ọpẹ́ ni ti Ọlọhun; ìyẹn ni: a ti wọ ìrọ̀lẹ́, a sì ti mọ̀ nínú rẹ̀ pé ìjọba jẹ́ ti Ọlọhun àti pé ọpẹ́ jẹ́ ti Ọlọhun, kì í ṣe ti ẹlòmíràn; («ولا إله إلا الله»), ìyẹn ni: Òun nìkan ni ó ní jíjẹ́ Ọlọhun.\n\nỌ̀rọ̀ rẹ̀: («رب أسألك من خير هذه الليلة»), ìyẹn ni òun gan-an fúnra rẹ̀, («وخير ما فيها»), ìyẹn ni: nínú oore ohun tí ń ṣẹlẹ̀, tí ń wáyé, tí ó sì ń bẹ̀rẹ̀ nínú rẹ̀ àti oore ohun tí ń gbé inú rẹ̀; («وأعوذ بك من شرها وشر ما فيها»), ìyẹn ni nínú àwọn òru àti aburú tí ó wà nínú wọn tí ó ń kan ẹ̀sìn àti ayé.\n\n(«اللهم إني أعوذ بك من الكَسَل»), ìyẹn ni wíwúwo nínú ìtẹ̀lé àṣẹ pẹ̀lú agbára, èyí sì máa ń wà nítorí pé ẹ̀mí kò ru sókè fún oore bí agbára tilẹ̀ hàn.\n\n(«وسوء الكِبَر») ní ìtumọ̀ ọjọ́ ogbó, ìdààmú ọpọlọ àti ọjọ́ orí tí ó ga tí ó ń yọrí sí jíjá àti ìrẹ̀wẹ̀sì àwọn agbára kan, òun sì ni dídá ènìyàn padà sí ọjọ́ orí tí ó burú jùlọ; nítorí pé ohun tí a ń fẹ́ nínú ìgbésí ayé, ìmọ̀ àti iṣẹ́, máa ń sọnù nínú rẹ̀, nítorí ohun tí ọjọ́ orí ńlá ń mú wá ní pípàdánù làákàyè, ìdàrúdàpọ̀ èrò àti ìkọsẹ̀ nínú rẹ̀, àti àìlágbára láti ṣe ìtẹ̀lé àṣẹ àti àwọn mìíràn tí ó ń ba ipò jẹ́; a sì tún gbà á wá gẹ́gẹ́ bí al-kibr (tí bā' kò ní fáwẹ̀lì), ní ìtumọ̀ ìgbéraga, ìyẹn ni ìkọjá ààlà nígbà ìdẹ̀ra àti fífi ara ẹni ga lórí àwọn ènìyàn; («وعذاب القبر»), ìyẹn ni láti inú ìyà rẹ̀ gan-an tàbí láti inú ohun tí ó ń fà á.\n\n(«وإذا أصبح»), ìyẹn ni nígbà tí ó wọ òwúrọ̀, ki ikẹ ati ọla Ọlọhun maa ba a, («قال ذلك»), ìyẹn ni: ohun tí ó ń sọ ní ìrọ̀lẹ́, («أيضًا»), ìyẹn ni ṣùgbọ́n dípò \"أمسينا وأمسى الملك لله\" yóò sọ («أصبحنا وأصبح الملك لله»), yóò sì fi ọ̀sán rọ́pò òru, yóò sọ pé: «اللهم إني أسالك من خير هذا اليوم», yóò sì yí àwọn arọ́pò orúkọ tí ó tẹ̀lé e padà sí akọ.",
+   "backSentences": [
+    "It was of his guidance, peace and blessings be upon him, when the morning and the evening came in, to say these blessed supplications; his saying: («أمسينا وأمسى الملك لله»), that is: we have entered the evening and the dominion in it has remained Allah's, belonging to Him alone; («والحمد لله»), that is: all praise is Allah's; that is: we have entered the evening and come to know in it that the dominion is Allah's and that praise is Allah's, not anyone else's; («ولا إله إلا الله»), that is: alone in divinity.",
+    "His saying: («رب أسألك من خير هذه الليلة»), that is, its very self, («وخير ما فيها»), that is: of the good of what arises, happens and occurs in it and the good of what dwells in it; («وأعوذ بك من شرها وشر ما فيها»), that is, of the nights and of the evil in them that affects religion and this world.",
+    "(«اللهم إني أعوذ بك من الكَسَل»), that is, heaviness in obedience while being able, and that comes from the soul's not rising to good though the ability is evident.",
+    "(«وسوء الكِبَر») in the meaning of old age, dotage and advanced age that leads to the falling away and weakening of some powers, and it is being returned to the most decrepit age;",
+    "because in it what is sought from life, knowledge and deeds, is lost, since advanced age brings loss of the mind, confusion of opinion and stumbling in it, and falling short of carrying out obedience and other things that spoil the state; and it was also narrated as al-kibr (with the b unvowelled), in the meaning of arrogance, that is, insolence at a blessing and haughtiness towards people; («وعذاب القبر»), that is, from its very punishment or from what brings it about.",
+    "(«وإذا أصبح»), that is, when he, peace and blessings of Allah be upon him, entered the morning, («قال ذلك»), that is: what he says in the evening, («أيضًا»), that is, but instead of \"أمسينا وأمسى الملك لله\" he says («أصبحنا وأصبح الملك لله»), and puts the day in place of the night and says: «اللهم إني أسالك من خير هذا اليوم», and makes the pronouns after it masculine."
+   ],
+   "backTranslation": "It was of his guidance, peace and blessings be upon him, when the morning and the evening came in, to say these blessed supplications; his saying: («أمسينا وأمسى الملك لله»), that is: we have entered the evening and the dominion in it has remained Allah's, belonging to Him alone; («والحمد لله»), that is: all praise is Allah's; that is: we have entered the evening and come to know in it that the dominion is Allah's and that praise is Allah's, not anyone else's; («ولا إله إلا الله»), that is: alone in divinity. His saying: («رب أسألك من خير هذه الليلة»), that is, its very self, («وخير ما فيها»), that is: of the good of what arises, happens and occurs in it and the good of what dwells in it; («وأعوذ بك من شرها وشر ما فيها»), that is, of the nights and of the evil in them that affects religion and this world. («اللهم إني أعوذ بك من الكَسَل»), that is, heaviness in obedience while being able, and that comes from the soul's not rising to good though the ability is evident. («وسوء الكِبَر») in the meaning of old age, dotage and advanced age that leads to the falling away and weakening of some powers, and it is being returned to the most decrepit age; because in it what is sought from life, knowledge and deeds, is lost, since advanced age brings loss of the mind, confusion of opinion and stumbling in it, and falling short of carrying out obedience and other things that spoil the state; and it was also narrated as al-kibr (with the b unvowelled), in the meaning of arrogance, that is, insolence at a blessing and haughtiness towards people; («وعذاب القبر»), that is, from its very punishment or from what brings it about. («وإذا أصبح»), that is, when he, peace and blessings of Allah be upon him, entered the morning, («قال ذلك»), that is: what he says in the evening, («أيضًا»), that is, but instead of \"أمسينا وأمسى الملك لله\" he says («أصبحنا وأصبح الملك لله»), and puts the day in place of the night and says: «اللهم إني أسالك من خير هذا اليوم», and makes the pronouns after it masculine.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أمسينا وأمسى الملك لله",
+    "والحمد لله",
+    "ولا إله إلا الله",
+    "رب أسألك من خير هذه الليلة",
+    "وخير ما فيها",
+    "وأعوذ بك من شرها وشر ما فيها",
+    "اللهم إني أعوذ بك من الكَسَل",
+    "وسوء الكِبَر",
+    "وعذاب القبر",
+    "وإذا أصبح",
+    "قال ذلك",
+    "أيضًا",
+    "أمسينا وأمسى الملك لله",
+    "أصبحنا وأصبح الملك لله",
+    "اللهم إني أسالك من خير هذا اليوم"
+   ],
+   "keptMore": [
+    {
+     "ar": "رب أسألك من خير هذه الليلة",
+     "why": "speech"
+    },
+    {
+     "ar": "وخير ما فيها",
+     "why": "speech"
+    },
+    {
+     "ar": "وعذاب القبر",
+     "why": "speech"
+    },
+    {
+     "ar": "اللهم إني أسالك من خير هذا اليوم",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3008:benefits",
+   "hadith": "3008",
+   "field": "benefits",
+   "ar": [
+    "حرص النبي -صلى الله عليه وسلم -على هذا الذكر و مواظبته عليه.",
+    "استحباب هذا الذكر في الصباح والمساء.",
+    "الله -سبحانه- واحد لا شريك له في ذاته ولا صفاته ولا أفعاله ولا في ملك شيء من مخلوقاته.",
+    "الكسل وسوء الكبر تمنع العبد من الطاعة والشكر؛ لذلك يستحب أن يستعيذ بالله منهما.",
+    "إثبات عذاب القبر نسأل الله العافية.",
+    "ينبغي على العبد الاجتهاد في الطاعة وإحسان العبادة لتحصيل النجاة في الدارين.",
+    "جواز إضافة الخير والشر إلى الليل.",
+    "فيه دليل على وجود النار وعذابها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3008",
+   "sentences": [
+    "Ìtara Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, lórí ìrántí yìí àti títẹpẹlẹ rẹ̀ mọ́ ọn.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti máa ṣe ìrántí yìí ní òwúrọ̀ àti ìrọ̀lẹ́.",
+    "Ọlọhun, mimọ ni fun Un, jẹ́ Ọ̀kan, kò ní akẹgbẹ́ nínú bí Ó ti rí, tàbí nínú àwọn ìròyìn Rẹ̀, tàbí nínú àwọn iṣẹ́ Rẹ̀, tàbí nínú níní ohunkóhun nínú àwọn ẹ̀dá Rẹ̀.",
+    "Ìmẹ̀lẹ́ àti aburú ọjọ́ ogbó máa ń dí ẹrú lọ́wọ́ ìtẹ̀lé àṣẹ àti ìdúpẹ́;",
+    "nítorí èyí, ó jẹ́ ohun tí a fẹ́ràn láti wá ààbò Ọlọhun kúrò nínú àwọn méjèèjì.",
+    "Fífi ìdí ìyà inú sàréè múlẹ̀; a ń tọrọ àlàáfíà lọ́wọ́ Ọlọhun.",
+    "Ó yẹ kí ẹrú gbìyànjú nínú ìtẹ̀lé àṣẹ àti ṣíṣe ìjọsìn dáadáa láti rí ìgbàlà nínú ilé méjèèjì.",
+    "Ìyọ̀ǹda fífi oore àti aburú ti òru.",
+    "Nínú rẹ̀ ni ẹ̀rí wíwà Iná àti ìyà rẹ̀."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Ìtara Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, lórí ìrántí yìí àti títẹpẹlẹ rẹ̀ mọ́ ọn.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti máa ṣe ìrántí yìí ní òwúrọ̀ àti ìrọ̀lẹ́.",
+    "Ọlọhun, mimọ ni fun Un, jẹ́ Ọ̀kan, kò ní akẹgbẹ́ nínú bí Ó ti rí, tàbí nínú àwọn ìròyìn Rẹ̀, tàbí nínú àwọn iṣẹ́ Rẹ̀, tàbí nínú níní ohunkóhun nínú àwọn ẹ̀dá Rẹ̀.",
+    "Ìmẹ̀lẹ́ àti aburú ọjọ́ ogbó máa ń dí ẹrú lọ́wọ́ ìtẹ̀lé àṣẹ àti ìdúpẹ́; nítorí èyí, ó jẹ́ ohun tí a fẹ́ràn láti wá ààbò Ọlọhun kúrò nínú àwọn méjèèjì.",
+    "Fífi ìdí ìyà inú sàréè múlẹ̀; a ń tọrọ àlàáfíà lọ́wọ́ Ọlọhun.",
+    "Ó yẹ kí ẹrú gbìyànjú nínú ìtẹ̀lé àṣẹ àti ṣíṣe ìjọsìn dáadáa láti rí ìgbàlà nínú ilé méjèèjì.",
+    "Ìyọ̀ǹda fífi oore àti aburú ti òru.",
+    "Nínú rẹ̀ ni ẹ̀rí wíwà Iná àti ìyà rẹ̀."
+   ],
+   "backSentences": [
+    "The eagerness of the Prophet, peace and blessings of Allah be upon him, for this remembrance and his persistence in it.",
+    "The recommendation of this remembrance in the morning and the evening.",
+    "Allah, Glorified is He, is One, with no partner in His essence, His attributes, His actions, or in owning anything of His creation.",
+    "Laziness and the evil of old age keep the servant from obedience and gratitude;",
+    "therefore it is recommended to seek refuge with Allah from them.",
+    "Affirming the punishment of the grave; we ask Allah for well-being.",
+    "The servant should strive in obedience and do worship well to attain salvation in the two abodes.",
+    "The permissibility of attributing good and evil to the night.",
+    "In it is proof of the existence of the Fire and its punishment."
+   ],
+   "backTranslation": "The eagerness of the Prophet, peace and blessings of Allah be upon him, for this remembrance and his persistence in it. The recommendation of this remembrance in the morning and the evening. Allah, Glorified is He, is One, with no partner in His essence, His attributes, His actions, or in owning anything of His creation. Laziness and the evil of old age keep the servant from obedience and gratitude; therefore it is recommended to seek refuge with Allah from them. Affirming the punishment of the grave; we ask Allah for well-being. The servant should strive in obedience and do worship well to attain salvation in the two abodes. The permissibility of attributing good and evil to the night. In it is proof of the existence of the Fire and its punishment.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.ibadah",
+    "s.nabi",
+    "s.nar",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3016:sharh",
+   "hadith": "3016",
+   "field": "sharh",
+   "ar": "يوضح الحديث أنَّ الأمانة تزول عن القلوب شيئاً فشيئا، فإذا زال أول جزء منها زال نوره وخلفه ظلمة كالوَكْت وهو أعراض لون مخالف اللون الذي قبله، فإذا زال شيء آخر صار كالمجل وهو أثر محكم لا يكاد يزول إلا بعد مدة، وهذه الظلمة فوق التي قبلها ثم شبَّه زوال ذلك النور بعد وقوعه في القلب وخروجه بعد استقراره فيه واعتقاب الظلمة إيَّاه بجمر يدحرجه على رجله حتى يؤثر فيها ثم يزول الجمر ويبقى النفط؛ وأخذه الحصاة ودحرجته إياها أراد به زيادة البيان والإيضاح.\n(فيصبح الناس) بعد تلك النومة التي رفع فيها الأمانة (يتبايعون فلا يكاد) أي: يقارب (أحد) منهم (يؤدي الأمانة) فضلاً عن أدائها بالفعل. \n(حتى يقال) لعزة هذا الوصف وشهرة ما يتصف به. \n(إن في بني فلان رجلاً أميناً) ذا أمانة.\n(حتى يقال للرجل ما أجلده) على العمل (ما أظرفه) من الظرف (ما أعقله) أي: ما أشد يقظته وفطانته (وما في قلبه مثقال حبة من خردل من إيمان) فضلاً عن الأمانة التي هي من شعبه. \n(ولقد أتى عليّ زمان وما أبالي أيكم بايعت) أي: لا أبالي بالذي بايعته لعلمي بأن الأمانة لم ترتفع وأن في الناس وفاء بالعهد، فكنت أقدم على مبايعة من لقيت غير باحث عن حاله وثوقاً بالناس وأمانتهم.\n(وأما اليوم) فقد ذهبت الأمانة إلا القليل فلذا قال: \n(فما كنت أبايع منكم إلا فلاناً وفلاناً) يعني أفراداً أعرفهم وأثق بهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3016",
+   "sentences": [
+    "Hadiisi náà ṣàlàyé pé àmànà máa ń kúrò nínú ọkàn díẹ̀díẹ̀; nígbà tí apá àkọ́kọ́ rẹ̀ bá kúrò, ìmọ́lẹ̀ rẹ̀ yóò kúrò, òkùnkùn bí al-wakt yóò sì rọ́pò rẹ̀, èyí tí í ṣe yíyọ àwọ̀ kan tí ó yàtọ̀ sí àwọ̀ tí ó ṣáájú rẹ̀; nígbà tí nǹkan mìíràn bá kúrò, yóò dà bí al-majl, èyí tí í ṣe àpá tí ó le tí kò fẹ́ẹ̀ lọ àyàfi lẹ́yìn ìgbà díẹ̀, òkùnkùn yìí sì ju èyí tí ó ṣáájú rẹ̀ lọ; lẹ́yìn náà ó fi kíkúrò ìmọ́lẹ̀ náà lẹ́yìn tí ó ti wọ ọkàn, jíjáde rẹ̀ lẹ́yìn tí ó ti fìdí kalẹ̀ nínú rẹ̀, àti òkùnkùn tí ó tẹ̀lé e, wé ẹyín iná tí ènìyàn «يدحرجه على رجله» títí yóò fi fi àpá sí i, lẹ́yìn náà ẹyín iná náà yóò lọ, ìroróró yóò sì ṣẹ́kù;",
+    "Bí ó ṣe mú òkúta kékeré náà tí ó sì yí i ni ó fi fẹ́ àlékún àlàyé àti ìṣípayá.",
+    "(«فيصبح الناس») lẹ́yìn oorun náà tí a gbé àmànà kúrò nínú rẹ̀, («يتبايعون فلا يكاد»), ìyẹn ni: kò fẹ́ẹ̀ sún mọ́, («أحد») nínú wọn («يؤدي الأمانة»), ká má tilẹ̀ sọ ti mímú un ṣẹ ní ti gidi.",
+    "(«حتى يقال») nítorí bí ìròyìn yìí ti ṣọ̀wọ́n tó àti bí ẹni tí ó ní in ti gbajúmọ̀ tó.",
+    "(«إن في بني فلان رجلاً أميناً»), ẹni tí ó ní àmànà.",
+    "(«حتى يقال للرجل ما أجلده») nínú iṣẹ́, («ما أظرفه») nínú ẹwà, («ما أعقله»), ìyẹn ni: báwo ni ìfura àti ọgbọ́n rẹ̀ ti pọ̀ tó, («وما في قلبه مثقال حبة من خردل من إيمان»), ká má tilẹ̀ sọ ti àmànà tí ó jẹ́ ẹ̀ka rẹ̀.",
+    "(«ولقد أتى عليّ زمان وما أبالي أيكم بايعت»), ìyẹn ni: èmi kì í bìkítà nípa ẹni tí mo bá dúnàádúrà, nítorí mo mọ̀ pé a kò tíì gbé àmànà kúrò àti pé mímú àdéhùn ṣẹ wà láàrin àwọn ènìyàn, nítorí náà mo máa ń bá ẹnikẹ́ni tí mo bá pàdé dúnàádúrà láìwádìí nípa ipò rẹ̀, ní fífọkàntán àwọn ènìyàn àti àmànà wọn.",
+    "(«وأما اليوم»), àmànà ti lọ àyàfi díẹ̀, nítorí náà ó sọ pé:",
+    "(«فما كنت أبايع منكم إلا فلاناً وفلاناً»), ó ń tọ́ka sí àwọn ẹnì kọ̀ọ̀kan tí mo mọ̀ tí mo sì fọkàn tán."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "Hadiisi náà ṣàlàyé pé àmànà máa ń kúrò nínú ọkàn díẹ̀díẹ̀; nígbà tí apá àkọ́kọ́ rẹ̀ bá kúrò, ìmọ́lẹ̀ rẹ̀ yóò kúrò, òkùnkùn bí al-wakt yóò sì rọ́pò rẹ̀, èyí tí í ṣe yíyọ àwọ̀ kan tí ó yàtọ̀ sí àwọ̀ tí ó ṣáájú rẹ̀; nígbà tí nǹkan mìíràn bá kúrò, yóò dà bí al-majl, èyí tí í ṣe àpá tí ó le tí kò fẹ́ẹ̀ lọ àyàfi lẹ́yìn ìgbà díẹ̀, òkùnkùn yìí sì ju èyí tí ó ṣáájú rẹ̀ lọ; lẹ́yìn náà ó fi kíkúrò ìmọ́lẹ̀ náà lẹ́yìn tí ó ti wọ ọkàn, jíjáde rẹ̀ lẹ́yìn tí ó ti fìdí kalẹ̀ nínú rẹ̀, àti òkùnkùn tí ó tẹ̀lé e, wé ẹyín iná tí ènìyàn «يدحرجه على رجله» títí yóò fi fi àpá sí i, lẹ́yìn náà ẹyín iná náà yóò lọ, ìroróró yóò sì ṣẹ́kù; Bí ó ṣe mú òkúta kékeré náà tí ó sì yí i ni ó fi fẹ́ àlékún àlàyé àti ìṣípayá.\n\n(«فيصبح الناس») lẹ́yìn oorun náà tí a gbé àmànà kúrò nínú rẹ̀, («يتبايعون فلا يكاد»), ìyẹn ni: kò fẹ́ẹ̀ sún mọ́, («أحد») nínú wọn («يؤدي الأمانة»), ká má tilẹ̀ sọ ti mímú un ṣẹ ní ti gidi.\n\n(«حتى يقال») nítorí bí ìròyìn yìí ti ṣọ̀wọ́n tó àti bí ẹni tí ó ní in ti gbajúmọ̀ tó.\n\n(«إن في بني فلان رجلاً أميناً»), ẹni tí ó ní àmànà.\n\n(«حتى يقال للرجل ما أجلده») nínú iṣẹ́, («ما أظرفه») nínú ẹwà, («ما أعقله»), ìyẹn ni: báwo ni ìfura àti ọgbọ́n rẹ̀ ti pọ̀ tó, («وما في قلبه مثقال حبة من خردل من إيمان»), ká má tilẹ̀ sọ ti àmànà tí ó jẹ́ ẹ̀ka rẹ̀.\n\n(«ولقد أتى عليّ زمان وما أبالي أيكم بايعت»), ìyẹn ni: èmi kì í bìkítà nípa ẹni tí mo bá dúnàádúrà, nítorí mo mọ̀ pé a kò tíì gbé àmànà kúrò àti pé mímú àdéhùn ṣẹ wà láàrin àwọn ènìyàn, nítorí náà mo máa ń bá ẹnikẹ́ni tí mo bá pàdé dúnàádúrà láìwádìí nípa ipò rẹ̀, ní fífọkàntán àwọn ènìyàn àti àmànà wọn.\n\n(«وأما اليوم»), àmànà ti lọ àyàfi díẹ̀, nítorí náà ó sọ pé:\n\n(«فما كنت أبايع منكم إلا فلاناً وفلاناً»), ó ń tọ́ka sí àwọn ẹnì kọ̀ọ̀kan tí mo mọ̀ tí mo sì fọkàn tán.",
+   "backSentences": [
+    "The hadith makes clear that trustworthiness disappears from hearts little by little; when its first part disappears, its light disappears and darkness like al-wakt takes its place, which is the appearance of a colour different from the colour before it; when something else disappears it becomes like al-majl, which is a firm mark that hardly disappears except after a time, and this darkness is above the one before it; then he likened the disappearance of that light after it entered the heart, its leaving after it had settled in it and the darkness following it, to an ember that one «يدحرجه على رجله» until it marks it, then the ember goes and the blister remains;",
+    "and his taking the pebble and rolling it was meant to add clarity and explanation.",
+    "(«فيصبح الناس») after that sleep in which trustworthiness was raised, («يتبايعون فلا يكاد»), that is: comes near, («أحد») of them («يؤدي الأمانة»), let alone actually fulfilling it.",
+    "(«حتى يقال») because of the rarity of this description and the fame of the one who has it.",
+    "(«إن في بني فلان رجلاً أميناً»), one who has trustworthiness.",
+    "(«حتى يقال للرجل ما أجلده») at work, («ما أظرفه») in elegance, («ما أعقله»), that is: how great his alertness and cleverness, («وما في قلبه مثقال حبة من خردل من إيمان»), let alone trustworthiness, which is one of its branches.",
+    "(«ولقد أتى عليّ زمان وما أبالي أيكم بايعت»), that is: I did not care whom I dealt with, because I knew that trustworthiness had not been raised and that among people there was keeping of covenants, so I would deal with whomever I met without looking into his state, trusting people and their trustworthiness.",
+    "(«وأما اليوم»), trustworthiness has gone except a little, so for this he said:",
+    "(«فما كنت أبايع منكم إلا فلاناً وفلاناً»), meaning individuals whom I know and trust."
+   ],
+   "backTranslation": "The hadith makes clear that trustworthiness disappears from hearts little by little; when its first part disappears, its light disappears and darkness like al-wakt takes its place, which is the appearance of a colour different from the colour before it; when something else disappears it becomes like al-majl, which is a firm mark that hardly disappears except after a time, and this darkness is above the one before it; then he likened the disappearance of that light after it entered the heart, its leaving after it had settled in it and the darkness following it, to an ember that one «يدحرجه على رجله» until it marks it, then the ember goes and the blister remains; and his taking the pebble and rolling it was meant to add clarity and explanation. («فيصبح الناس») after that sleep in which trustworthiness was raised, («يتبايعون فلا يكاد»), that is: comes near, («أحد») of them («يؤدي الأمانة»), let alone actually fulfilling it. («حتى يقال») because of the rarity of this description and the fame of the one who has it. («إن في بني فلان رجلاً أميناً»), one who has trustworthiness. («حتى يقال للرجل ما أجلده») at work, («ما أظرفه») in elegance, («ما أعقله»), that is: how great his alertness and cleverness, («وما في قلبه مثقال حبة من خردل من إيمان»), let alone trustworthiness, which is one of its branches. («ولقد أتى عليّ زمان وما أبالي أيكم بايعت»), that is: I did not care whom I dealt with, because I knew that trustworthiness had not been raised and that among people there was keeping of covenants, so I would deal with whomever I met without looking into his state, trusting people and their trustworthiness. («وأما اليوم»), trustworthiness has gone except a little, so for this he said: («فما كنت أبايع منكم إلا فلاناً وفلاناً»), meaning individuals whom I know and trust.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يدحرجه على رجله",
+    "فيصبح الناس",
+    "يتبايعون فلا يكاد",
+    "أحد",
+    "يؤدي الأمانة",
+    "حتى يقال",
+    "إن في بني فلان رجلاً أميناً",
+    "حتى يقال للرجل ما أجلده",
+    "ما أظرفه",
+    "ما أعقله",
+    "وما في قلبه مثقال حبة من خردل من إيمان",
+    "ولقد أتى عليّ زمان وما أبالي أيكم بايعت",
+    "وأما اليوم",
+    "فما كنت أبايع منكم إلا فلاناً وفلاناً"
+   ],
+   "keptMore": [
+    {
+     "ar": "يدحرجه على رجله",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3016:benefits",
+   "hadith": "3016",
+   "field": "benefits",
+   "ar": [
+    "عمق التصور الإسلامي للإصلاح الخُلُقي، حيث تجاوز الطرح الإسلامي للإصلاح الخُلُقي المرئيات إلى اللُّباب وسرائر النفوس.",
+    "تَعدِّي منَافع التَمَسُّك بالأخلاق الإسلامية الدارين= الدنيا والآخرة.",
+    "أنَّ الأمانة وهي المحافظة على التكاليف الشرعية، والصدق في المعاملة، وأداء الحقوق لأصحابها، سترتفع من بين الناس شيئا فشيئا لسوء أفعالهم.",
+    "أنَّه كلما زال شيء من الأمانة زال مع ذلك نوره وخلفه ظلمة، حتى لا يكاد يبقى من يتعامل بالأمانة.",
+    "الحديث من أعلام نبوَّته -صلى الله عليه وسلم-، فقد زالت الأمانة إلا ما قل منها من الصدور، وارتفعت من التعامل إلا في القليل من الناس.",
+    "أن هذا الحديث أصل في بيان فقه الأخلاق الإسلامية.",
+    "شمولية الأخلاق في الإسلام، حيث شملت الحيوان والنبات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3016",
+   "sentences": [
+    "Jíjìn òye Isilaamu nípa àtúnṣe ìwà, níbi tí ọ̀nà Isilaamu nípa àtúnṣe ìwà ti kọjá ohun tí a ń rí lọ sí kókó àti àṣírí ẹ̀mí.",
+    "Àǹfààní dídi ìwà Isilaamu mú dé ilé méjèèjì: ayé àti ọ̀run.",
+    "Pé àmànà, èyí tí í ṣe ṣíṣọ́ àwọn ojúṣe ẹ̀sìn, òdodo nínú ìbálò, àti fífi ẹ̀tọ́ fún àwọn tí ó ni ín, yóò di gbígbé kúrò láàrin àwọn ènìyàn díẹ̀díẹ̀ nítorí aburú iṣẹ́ wọn.",
+    "Pé nígbàkúùgbà tí nǹkan kan nínú àmànà bá kúrò, ìmọ́lẹ̀ rẹ̀ yóò kúrò pẹ̀lú rẹ̀, òkùnkùn yóò sì rọ́pò rẹ̀, títí kò fi fẹ́ẹ̀ sí ẹni tí yóò ṣẹ́kù tí ń fi àmànà bá ni lò.",
+    "Hadiisi náà wà lára àwọn àmì jíjẹ́ Anabi rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a, nítorí àmànà ti kúrò nínú àwọn ọkàn àyàfi díẹ̀ nínú rẹ̀, a sì ti gbé e kúrò nínú ìbálò àyàfi láàrin àwọn ènìyàn díẹ̀.",
+    "Pé hadiisi yìí jẹ́ ìpìlẹ̀ nínú àlàyé òye ìwà Isilaamu.",
+    "Bí ìwà nínú Isilaamu ti kárí tó, níbi tí ó ti kó àwọn ẹranko àti àwọn ohun ọ̀gbìn mọ́."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Jíjìn òye Isilaamu nípa àtúnṣe ìwà, níbi tí ọ̀nà Isilaamu nípa àtúnṣe ìwà ti kọjá ohun tí a ń rí lọ sí kókó àti àṣírí ẹ̀mí.",
+    "Àǹfààní dídi ìwà Isilaamu mú dé ilé méjèèjì: ayé àti ọ̀run.",
+    "Pé àmànà, èyí tí í ṣe ṣíṣọ́ àwọn ojúṣe ẹ̀sìn, òdodo nínú ìbálò, àti fífi ẹ̀tọ́ fún àwọn tí ó ni ín, yóò di gbígbé kúrò láàrin àwọn ènìyàn díẹ̀díẹ̀ nítorí aburú iṣẹ́ wọn.",
+    "Pé nígbàkúùgbà tí nǹkan kan nínú àmànà bá kúrò, ìmọ́lẹ̀ rẹ̀ yóò kúrò pẹ̀lú rẹ̀, òkùnkùn yóò sì rọ́pò rẹ̀, títí kò fi fẹ́ẹ̀ sí ẹni tí yóò ṣẹ́kù tí ń fi àmànà bá ni lò.",
+    "Hadiisi náà wà lára àwọn àmì jíjẹ́ Anabi rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a, nítorí àmànà ti kúrò nínú àwọn ọkàn àyàfi díẹ̀ nínú rẹ̀, a sì ti gbé e kúrò nínú ìbálò àyàfi láàrin àwọn ènìyàn díẹ̀.",
+    "Pé hadiisi yìí jẹ́ ìpìlẹ̀ nínú àlàyé òye ìwà Isilaamu.",
+    "Bí ìwà nínú Isilaamu ti kárí tó, níbi tí ó ti kó àwọn ẹranko àti àwọn ohun ọ̀gbìn mọ́."
+   ],
+   "backSentences": [
+    "The depth of the Islamic view of moral reform, as the Islamic approach to moral reform went beyond what is seen to the core and the secrets of souls.",
+    "The benefits of holding to Islamic morals reach the two abodes: this world and the Hereafter.",
+    "That trustworthiness, which is keeping the religious obligations, honesty in dealings and giving rights to their owners, will be raised from among people little by little because of their bad deeds.",
+    "That whenever something of trustworthiness disappears, its light disappears with it and darkness takes its place, until there hardly remains anyone who deals with trustworthiness.",
+    "The hadith is among the signs of his prophethood, peace and blessings of Allah be upon him, for trustworthiness has gone from hearts except a little of it, and been raised from dealings except among a few people.",
+    "That this hadith is a foundation in explaining the understanding of Islamic morals.",
+    "The comprehensiveness of morals in Islam, as they include animals and plants."
+   ],
+   "backTranslation": "The depth of the Islamic view of moral reform, as the Islamic approach to moral reform went beyond what is seen to the core and the secrets of souls. The benefits of holding to Islamic morals reach the two abodes: this world and the Hereafter. That trustworthiness, which is keeping the religious obligations, honesty in dealings and giving rights to their owners, will be raised from among people little by little because of their bad deeds. That whenever something of trustworthiness disappears, its light disappears with it and darkness takes its place, until there hardly remains anyone who deals with trustworthiness. The hadith is among the signs of his prophethood, peace and blessings of Allah be upon him, for trustworthiness has gone from hearts except a little of it, and been raised from dealings except among a few people. That this hadith is a foundation in explaining the understanding of Islamic morals. The comprehensiveness of morals in Islam, as they include animals and plants.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.islam",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3018:sharh",
+   "hadith": "3018",
+   "field": "sharh",
+   "ar": "كانَ النبيُّ صلى الله عليه وسلم يحبُّ ويفضِّل أن يبدأ باليمين في أموره اللائقة بالتكريم، ومن ذلك:\nأن يبدأ بالرِّجْل اليمين في لبس نعله، ويبدأ باليمين في ترجيل شعر رأسه ولحيته وتسريحِهما ودَهنِهما، وفي وضوئه يقدِّم اليمين على اليسار من اليدين والرجلين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3018",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, máa ń fẹ́ràn, ó sì máa ń yàn láti bẹ̀rẹ̀ pẹ̀lú ọ̀tún nínú àwọn ọ̀rọ̀ rẹ̀ tí ó yẹ fún àpọ́nlé, lára ìyẹn ni:",
+    "Kí ó bẹ̀rẹ̀ pẹ̀lú ẹsẹ̀ ọ̀tún nínú wíwọ bàtà rẹ̀, kí ó sì bẹ̀rẹ̀ pẹ̀lú ọ̀tún nínú yíya irun orí rẹ̀ àti irùngbọ̀n rẹ̀, títọ́ wọn àti fífi òróró pa wọ́n, àti nínú aluwala rẹ̀ kí ó ṣáájú ọ̀tún ṣíwájú òsì nínú ọwọ́ méjèèjì àti ẹsẹ̀ méjèèjì."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, máa ń fẹ́ràn, ó sì máa ń yàn láti bẹ̀rẹ̀ pẹ̀lú ọ̀tún nínú àwọn ọ̀rọ̀ rẹ̀ tí ó yẹ fún àpọ́nlé, lára ìyẹn ni:\n\nKí ó bẹ̀rẹ̀ pẹ̀lú ẹsẹ̀ ọ̀tún nínú wíwọ bàtà rẹ̀, kí ó sì bẹ̀rẹ̀ pẹ̀lú ọ̀tún nínú yíya irun orí rẹ̀ àti irùngbọ̀n rẹ̀, títọ́ wọn àti fífi òróró pa wọ́n, àti nínú aluwala rẹ̀ kí ó ṣáájú ọ̀tún ṣíwájú òsì nínú ọwọ́ méjèèjì àti ẹsẹ̀ méjèèjì.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, used to love and prefer to begin with the right in his matters that befit honour, and among that:",
+    "To begin with the right foot in putting on his sandals, to begin with the right in combing the hair of his head and his beard, grooming and oiling them, and in his ablution to put the right before the left of the hands and the feet."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, used to love and prefer to begin with the right in his matters that befit honour, and among that: To begin with the right foot in putting on his sandals, to begin with the right in combing the hair of his head and his beard, grooming and oiling them, and in his ablution to put the right before the left of the hands and the feet.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3018:benefits",
+   "hadith": "3018",
+   "field": "benefits",
+   "ar": [
+    "قال النووي: هذه قاعدة مستمرة في الشرع، وهي أنَّ ما كان من باب التكريم والتشريف كلبس الثوب والسراويل والخُفِّ ودُخول المسجد والسواك والاكتحال، وتقليم الأظفار، وقص الشارب، وتَرْجِيْل الشَّعَرِ وهو مَشْطُه، ونتف الإبط، وحلق الرأس، والسلام من الصلاة، وغسل أعضاء الطهارة، والخروج من الخلاء، والأكل والشرب، والمصافحة، واستلام الحجر الأسود، وغير ذلك مما هو في معناه يستحب التيامن فيه، وأما ما كان بضده كدخول الخلاء والخروج من المسجد والامتخاط والاستنجاء وخلع الثوب والسراويل والخف وما أشبه ذلك، فيستحب التياسر فيه، وذلك كله بكرامة اليمين وشرفها.",
+    "\"يعجبه التيمن\"، يشمل: الابتداء في الأفعال باليد اليمنى، والرجل اليمنى، والجانب الأيمن،  وتعاطي الشيء باليمين.",
+    "قال النووي: اعلم أن من أعضاء الوضوء ما لا يستحب فيه التيامن؛ وهو الأذنان والكفان والخدان بل يُطَهَّران دفعة واحدة، فإن تعذَّر ذلك كما في حق الأقطع ونحوه؛ قَدَّمَ اليمين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3018",
+   "sentences": [
+    "An-Nawawī sọ pé: Èyí jẹ́ òfin tí ó ń bá a lọ nínú Sharia, òun ni pé ohun tí ó jẹ́ ti àpọ́nlé àti ọlá, bí wíwọ aṣọ, ṣòkòtò àti bàtà awọ, wíwọ mọsalasi, pípa orín, lílo tìróò, gígé èékánná, gígé irun ètè òkè, yíya irun, fífa irun abíyá, fífá orí, sísálámọ̀ láti parí irun, fífọ àwọn ẹ̀yà ara ìmọ́tótó, jíjáde kúrò ní ilé ìgbọ̀nsẹ̀, jíjẹ àti mímu, bíbọ ọwọ́, fífọwọ́kan Òkúta Dúdú àti àwọn mìíràn tí ó wà ní ìtumọ̀ rẹ̀, a fẹ́ràn bíbẹ̀rẹ̀ pẹ̀lú ọ̀tún nínú rẹ̀; ní ti ohun tí ó jẹ́ òdì kejì rẹ̀, bí wíwọ ilé ìgbọ̀nsẹ̀, jíjáde kúrò ní mọsalasi, fífín imú, ìmọ́tótó lẹ́yìn ìgbọ̀nsẹ̀, bíbọ́ aṣọ, ṣòkòtò àti bàtà awọ àti irú rẹ̀, a fẹ́ràn bíbẹ̀rẹ̀ pẹ̀lú òsì nínú rẹ̀, gbogbo ìyẹn sì jẹ́ nítorí àpọ́nlé àti ọlá ọ̀tún.",
+    "\"يعجبه التيمن\" kó: bíbẹ̀rẹ̀ àwọn iṣẹ́ pẹ̀lú ọwọ́ ọ̀tún, ẹsẹ̀ ọ̀tún àti ẹ̀gbẹ́ ọ̀tún, àti gbígba nǹkan pẹ̀lú ọ̀tún mọ́.",
+    "An-Nawawī sọ pé: Mọ̀ pé lára àwọn ẹ̀yà ara aluwala ni èyí tí a kò fẹ́ràn bíbẹ̀rẹ̀ pẹ̀lú ọ̀tún nínú rẹ̀;",
+    "àwọn ni etí méjèèjì, àtẹ́lẹwọ́ méjèèjì àti ẹ̀rẹ̀kẹ́ méjèèjì, bí kò ṣe pé a ó fọ̀ wọ́n mọ́ lẹ́ẹ̀kan náà; bí ìyẹn kò bá ṣeé ṣe, bí ti ẹni tí a gé ọwọ́ rẹ̀ àti irú rẹ̀;",
+    "yóò ṣáájú ọ̀tún."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "An-Nawawī sọ pé: Èyí jẹ́ òfin tí ó ń bá a lọ nínú Sharia, òun ni pé ohun tí ó jẹ́ ti àpọ́nlé àti ọlá, bí wíwọ aṣọ, ṣòkòtò àti bàtà awọ, wíwọ mọsalasi, pípa orín, lílo tìróò, gígé èékánná, gígé irun ètè òkè, yíya irun, fífa irun abíyá, fífá orí, sísálámọ̀ láti parí irun, fífọ àwọn ẹ̀yà ara ìmọ́tótó, jíjáde kúrò ní ilé ìgbọ̀nsẹ̀, jíjẹ àti mímu, bíbọ ọwọ́, fífọwọ́kan Òkúta Dúdú àti àwọn mìíràn tí ó wà ní ìtumọ̀ rẹ̀, a fẹ́ràn bíbẹ̀rẹ̀ pẹ̀lú ọ̀tún nínú rẹ̀; ní ti ohun tí ó jẹ́ òdì kejì rẹ̀, bí wíwọ ilé ìgbọ̀nsẹ̀, jíjáde kúrò ní mọsalasi, fífín imú, ìmọ́tótó lẹ́yìn ìgbọ̀nsẹ̀, bíbọ́ aṣọ, ṣòkòtò àti bàtà awọ àti irú rẹ̀, a fẹ́ràn bíbẹ̀rẹ̀ pẹ̀lú òsì nínú rẹ̀, gbogbo ìyẹn sì jẹ́ nítorí àpọ́nlé àti ọlá ọ̀tún.",
+    "\"يعجبه التيمن\" kó: bíbẹ̀rẹ̀ àwọn iṣẹ́ pẹ̀lú ọwọ́ ọ̀tún, ẹsẹ̀ ọ̀tún àti ẹ̀gbẹ́ ọ̀tún, àti gbígba nǹkan pẹ̀lú ọ̀tún mọ́.",
+    "An-Nawawī sọ pé: Mọ̀ pé lára àwọn ẹ̀yà ara aluwala ni èyí tí a kò fẹ́ràn bíbẹ̀rẹ̀ pẹ̀lú ọ̀tún nínú rẹ̀; àwọn ni etí méjèèjì, àtẹ́lẹwọ́ méjèèjì àti ẹ̀rẹ̀kẹ́ méjèèjì, bí kò ṣe pé a ó fọ̀ wọ́n mọ́ lẹ́ẹ̀kan náà; bí ìyẹn kò bá ṣeé ṣe, bí ti ẹni tí a gé ọwọ́ rẹ̀ àti irú rẹ̀; yóò ṣáájú ọ̀tún."
+   ],
+   "backSentences": [
+    "An-Nawawi said: This is a constant rule in the Sharia: what belongs to honour and dignity, such as putting on a garment, trousers and leather socks, entering the mosque, the siwak, applying kohl, clipping the nails, trimming the moustache, combing the hair, plucking the armpit, shaving the head, the salam that ends the prayer, washing the limbs of purification, coming out of the toilet, eating and drinking, shaking hands, touching the Black Stone and other things of that meaning, beginning with the right is recommended in it; and what is its opposite, such as entering the toilet, leaving the mosque, blowing the nose, cleaning oneself after relieving oneself, taking off a garment, trousers and leather socks and the like, beginning with the left is recommended in it; and all that is because of the honour and dignity of the right.",
+    "\"يعجبه التيمن\" includes: beginning actions with the right hand, the right foot and the right side, and taking a thing with the right.",
+    "An-Nawawi said: Know that among the limbs of ablution there are those in which beginning with the right is not recommended;",
+    "they are the ears, the palms and the cheeks; rather they are purified at once, and if that is not possible, as for one whose hand is cut off and the like;",
+    "he puts the right first."
+   ],
+   "backTranslation": "An-Nawawi said: This is a constant rule in the Sharia: what belongs to honour and dignity, such as putting on a garment, trousers and leather socks, entering the mosque, the siwak, applying kohl, clipping the nails, trimming the moustache, combing the hair, plucking the armpit, shaving the head, the salam that ends the prayer, washing the limbs of purification, coming out of the toilet, eating and drinking, shaking hands, touching the Black Stone and other things of that meaning, beginning with the right is recommended in it; and what is its opposite, such as entering the toilet, leaving the mosque, blowing the nose, cleaning oneself after relieving oneself, taking off a garment, trousers and leather socks and the like, beginning with the left is recommended in it; and all that is because of the honour and dignity of the right. \"يعجبه التيمن\" includes: beginning actions with the right hand, the right foot and the right side, and taking a thing with the right. An-Nawawi said: Know that among the limbs of ablution there are those in which beginning with the right is not recommended; they are the ears, the palms and the cheeks; rather they are purified at once, and if that is not possible, as for one whose hand is cut off and the like; he puts the right first.",
+   "glossaryTerms": [
+    "s.masjid",
+    "s.salah",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "يعجبه التيمن"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -1303,6 +2317,14 @@
   {
    "id": "2979:benefits",
    "reason": "Benefit 2 (sentence 3) quotes «ابدأ بنفسك ثم بمن تعول», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3020:sharh",
+   "reason": "Sentence 5 quotes «أن رسول الله صلى الله عليه وسلم رمل من الحجر إلى الحجر ثلاثًا، ومشى أربعًا» (Muslim, from Jabir and Ibn Umar), a hadith with no number in our data (the near ids the checker lists share only common words): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3020:benefits",
+   "reason": "Benefit 2 quotes «كان ذلك إذا طاف الطواف الأول» (Sahih Muslim), a hadith with no number in our data: decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
