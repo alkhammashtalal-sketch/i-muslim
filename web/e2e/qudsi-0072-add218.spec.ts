@@ -58,6 +58,25 @@ const toHadith = (r: HRow) => ({
   categories: [], class: 'sahih', tier: '1', version: r.version ?? null, url: `https://hadeethenc.com/${r.lang}/browse/hadith/${r.id}`,
 })
 const POS = { n: 412, m: 1056 }
+/** With the day-hadith files in the build (scripts/ingest/hadith-day-bundle.mjs) the card's «N من M2» is the Worker's rule, not the stub's. */
+const DAY_FILES = fs.existsSync(path.resolve(import.meta.dirname, '../public/hadith-day/ar.json'))
+/** The Worker's dayPos (worker/src/hadith.ts) from the generated files: in the language's own list, else among the Arabic seqs that can take a day. */
+function dayPos(lang: string, at: number): { n: number; m: number } | null {
+  const day = Math.floor(Date.parse(`${new Date(at + 3 * 3600_000).toISOString().slice(0, 10)}T00:00:00Z`) / 86_400_000)
+  const read = (f: string) => JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, `../public/hadith-day/${f}.json`), 'utf8'))
+  const own: number[] = lang === 'ar' ? [] : read(lang).seqs
+  if (own.length) return { n: (day % own.length) + 1, m: own.length }
+  const ar = read('ar') as { n: number; long: number[]; exclude: number[] }
+  const skip = new Set([...ar.long, ...ar.exclude])
+  let seq = day % ar.n
+  if (skip.has(seq)) {
+    seq = (seq + Math.floor(ar.n / 2)) % ar.n
+    for (let k = 0; k < ar.n && skip.has(seq); k++) seq = (seq + 1) % ar.n
+  }
+  const list = Array.from({ length: ar.n }, (_, s) => s).filter((s) => !skip.has(s))
+  return { n: list.indexOf(seq) + 1, m: list.length }
+}
+const posFor = (lang: string) => (DAY_FILES ? dayPos(lang, START) ?? POS : POS)
 
 async function stub(page: Page) {
   const q = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/samples/quran.sample.jsonl'), 'utf8').split('\n')[0])
@@ -177,7 +196,7 @@ for (const lang of ['ar', 'en', 'ur'] as const)
 
     // «حديث اليوم»: «N من M2» from its own set
     const hh = page.locator('.yd-frame[data-card="hadith"] > [data-yd-head]')
-    const m2 = s.of.replace('{n}', digits(lang, POS.n)).replace('{m}', digits(lang, POS.m))
+    const m2 = s.of.replace('{n}', digits(lang, posFor(lang).n)).replace('{m}', digits(lang, posFor(lang).m))
     await expect(hh.locator('.wc-headrow .wc-meta')).toHaveText(m2)
     await hh.click()
     const hc = page.locator('.yd-frame[data-card="hadith"] .yd-body [data-testid="wc-hadith-body"]')
@@ -287,7 +306,7 @@ test.describe('the card without the server', () => {
       const asked: string[] = []
       await page.clock.install({ time: new Date(START) })
       await stub(page)
-      await page.route('**/api/qudsi/**', (r) => {
+      await page.route(/\/api\/(qudsi|today)/, (r) => {
         asked.push(r.request().url())
         return r.abort()
       })
@@ -303,8 +322,14 @@ test.describe('the card without the server', () => {
       await expect(head).toBeVisible({ timeout: 15000 })
       await head.click()
       const card = page.locator('.yd-frame[data-card="qudsi"] .yd-body [data-testid="qudsi-day"]')
-      await expect(card).toHaveAttribute('data-n', String(n))
+      await expect(head.getByTestId('qudsi-count')).toHaveText(QUDSI[lang].count.replace('{n}', digits(lang, n)).replace('{m}', digits(lang, book.m)))
       expect(norm(await card.getByTestId('qudsi-text').innerText())).toBe(norm(book.rows[n - 1].text))
+      // «حديث اليوم» likewise from its files: its «N من M2» is the Worker's rule, and /api/today is never asked
+      if (DAY_FILES) {
+        const hh = page.locator('.yd-frame[data-card="hadith"] > [data-yd-head]')
+        const pos = dayPos(lang, START)!
+        await expect(hh.locator('.wc-headrow .wc-meta')).toHaveText(QUDSI[lang].of.replace('{n}', digits(lang, pos.n)).replace('{m}', digits(lang, pos.m)))
+      }
       expect(asked).toEqual([])
     })
 })
