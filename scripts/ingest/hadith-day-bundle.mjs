@@ -80,7 +80,9 @@ for (const [seq, id] of idOf) {
   else dropped.push(seq)
 }
 const source = { name: 'HadeethEnc', url: 'https://hadeethenc.com', note: 'rows as HadeethEnc publishes them, unmodified; each row keeps its version, attribution and grade' }
-const sizes = { ar: write('ar.json', { v: 1, n: N, long: cfg.long_seq ?? [], exclude: cfg.exclude_seq ?? [], source, items }) }
+// the languages that have a day file: any other has no day list (the Worker gives it no hadith), so the app answers without a file or a request
+const hasFile = langs.filter((l) => bits(dl.langs[l]).some((s) => s < N && !skip.has(s)))
+const sizes = { ar: write('ar.json', { v: 1, n: N, long: cfg.long_seq ?? [], exclude: cfg.exclude_seq ?? [], langs: hasFile, source, items }) }
 let mism = 0
 for (const lang of langs) {
   const seqs = bits(dl.langs[lang]).filter((s) => s < N && !skip.has(s))

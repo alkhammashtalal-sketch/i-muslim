@@ -18,8 +18,12 @@ const DAY = 86_400_000
 const START = Date.parse('2026-11-21T12:00:00+03:00')
 const json = (o: unknown) => new Response(JSON.stringify(o), { status: 200, headers: { 'content-type': 'application/json' } })
 const row = (seq: number, lang: string) => ({ id: String(1000 + seq), lang, title: null, text: `${lang}${seq}`, intro: null, attribution: 'a', grade: 'صحيح', explanation: 'e', class: 'sahih', tier: '1', version: 'v', mawquf: false, url: 'u' })
-const arFile = { v: 1, n: N, long: LONG, exclude: EXCL, items: Object.fromEntries(Array.from({ length: N }, (_, s) => s).filter((s) => !EXCL.includes(s)).map((s) => [s, row(s, 'ar')])) }
+const WITH_FILE = Object.keys(dayLangs.langs).filter((l) => daySeqsIn(l).length)
+const arFile = { v: 1, n: N, long: LONG, exclude: EXCL, langs: WITH_FILE, items: Object.fromEntries(Array.from({ length: N }, (_, s) => s).filter((s) => !EXCL.includes(s)).map((s) => [s, row(s, 'ar')])) }
 const langFile = (lang: string) => ({ v: 1, lang, seqs: daySeqsIn(lang), tr: Object.fromEntries([...humanSeqsIn(lang)].filter((s) => daySeqsIn(lang).includes(s)).map((s) => [s, row(s, lang)])) })
+
+let native = false
+vi.mock('../../web/src/native/platform', () => ({ isNative: () => native }))
 
 describe('the day from the files is the Worker’s day', () => {
   const real = globalThis.fetch
@@ -70,9 +74,43 @@ describe('the day from the files is the Worker’s day', () => {
       else expect(humanSeqsIn('sw').has(seq)).toBe(false)
     }
   })
-  it('a language whose file is not there: null (the server route answers); no file for Arabic: null', async () => {
+  it('a language with no day list is answered here with no hadith, as the Worker does (no request, no server route)', async () => {
     const { bundledToday } = await import('../../web/src/v2/hadith/day-bundle')
-    expect(await bundledToday('zz', START)).toBeNull()
+    const noList = Object.keys(dayLangs.langs).find((l) => !daySeqsIn(l).length) ?? 'zz'
+    const got = await bundledToday(noList, START)
+    expect(got?.hadith).toBeNull()
+    expect(calls).toEqual(['/hadith-day/ar.json'])
+  })
+  it('ak ln mos om rn yao: their own file when it is on the device, their lists’ hadiths with HadeethEnc’s row', async () => {
+    const { bundledToday } = await import('../../web/src/v2/hadith/day-bundle')
+    for (const lang of ['ak', 'ln', 'mos', 'om', 'rn', 'yao']) {
+      expect(WITH_FILE, lang).toContain(lang)
+      for (let d = 0; d < 120; d++) {
+        const got = await bundledToday(lang, START + d * DAY)
+        expect(got?.hadith?.tr?.text, `${lang} ${d}`).toBe(`${lang}${daySeqIn(lang, START + d * DAY)}`)
+      }
+    }
+  })
+  it('native, the language’s file not on the device yet: the Arabic day’s hadith alone, never the server route', async () => {
+    native = true
+    globalThis.fetch = (async (u: string) => {
+      calls.push(String(u))
+      return String(u) === '/hadith-day/ar.json' ? json(arFile) : new Response('', { status: 404 })
+    }) as never
+    vi.resetModules()
+    const { bundledToday, bundledDays } = await import('../../web/src/v2/hadith/day-bundle')
+    for (const lang of ['ak', 'ln', 'mos', 'om', 'rn', 'yao']) {
+      const got = await bundledToday(lang, START)
+      expect(got?.hadith?.ar.id, lang).toBe(String(1000 + daySeq(START, N)))
+      expect(got?.hadith?.tr, lang).toBeUndefined()
+      expect(await bundledDays(5, lang, START), lang).toBeNull()
+    }
+    native = false
+  })
+  it('web, the file not there: null (the server route answers); no file for Arabic: null', async () => {
+    const { bundledToday } = await import('../../web/src/v2/hadith/day-bundle')
+    globalThis.fetch = (async (u: string) => (String(u) === '/hadith-day/ar.json' ? json(arFile) : new Response('', { status: 404 }))) as never
+    expect(await bundledToday('ak', START)).toBeNull()
     globalThis.fetch = (async () => new Response('', { status: 404 })) as never
     vi.resetModules()
     const again = await import('../../web/src/v2/hadith/day-bundle')
@@ -84,6 +122,7 @@ describe.skipIf(!fs.existsSync(path.join(PUB, 'ar.json')))('the generated files'
   it('Arabic: every day hadith but the excluded ones, with its explanation and version; one file per language with its seqs', () => {
     const ar = JSON.parse(fs.readFileSync(path.join(PUB, 'ar.json'), 'utf8'))
     expect(ar.n).toBe(N)
+    expect(ar.langs).toEqual(WITH_FILE)
     for (let s = 0; s < N; s++) {
       if (EXCL.includes(s)) continue
       expect(ar.items[s], `seq ${s}`).toBeTruthy()

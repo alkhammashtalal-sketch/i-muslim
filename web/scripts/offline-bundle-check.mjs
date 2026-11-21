@@ -22,6 +22,7 @@ const q = json('qudsi/ar.json')
 if (!q || q.items?.length !== q.m || !q.m) bad.push('qudsi/ar.json is missing or does not hold all its items')
 const h = json('hadith-day/ar.json')
 if (!h || !h.n || Object.keys(h.items ?? {}).length < h.n - (h.exclude?.length ?? 0) - 5) bad.push('hadith-day/ar.json is missing or does not hold the day hadiths')
+if (h && !Array.isArray(h.langs)) bad.push('hadith-day/ar.json has no `langs` (the languages with a day file): regenerate it with scripts/ingest/hadith-day-bundle.mjs')
 const dayDir = path.join(dist, 'hadith-day')
 const extra = fs.existsSync(dayDir) ? fs.readdirSync(dayDir).filter((f) => f !== 'ar.json') : []
 if (extra.length) bad.push(`hadith-day language files must not ship in the app (they come with the language packs): ${extra.slice(0, 5).join(', ')}`)

@@ -4,10 +4,11 @@
 // HadeethEnc rows: with the language's content-pack download in the native app, from the server's static file on the web;
 // scripts/ingest/hadith-day-bundle.mjs). Null means the files are not there (then, and only then, the server routes).
 import { riyadhDayOf } from '../../native/offline-data'
+import { isNative } from '../../native/platform'
 import type { DayPos, Hadith, HadithBrief, HadithPair } from './api'
 
 type Slim = Omit<Hadith, 'hints' | 'words' | 'reference' | 'categories'>
-type ArFile = { v: 1; n: number; long: number[]; exclude: number[]; items: Record<string, Slim> }
+type ArFile = { v: 1; n: number; long: number[]; exclude: number[]; items: Record<string, Slim>; langs?: string[] }
 type LangFile = { v: 1; lang: string; seqs: number[]; tr: Record<string, Slim> }
 export type BundledToday = { day: string; hadith: HadithPair | null; pos?: DayPos }
 export type BundledDays = { from: string; days: { day: string; hadith: HadithBrief | null }[] }
@@ -42,7 +43,16 @@ export function arabicSeq(now: number, n: number, skip: ReadonlySet<number>): nu
 }
 
 type Day = { pair: HadithPair | null; pos: DayPos | null }
-function dayOf(ar: ArFile, own: LangFile | null, lang: string, now: number): Day {
+function dayOf(ar: ArFile, own: LangFile | null, lang: string, now: number, pending = false): Day {
+  // the language's file is not on the device yet (a fresh install with no connection): the Arabic day's hadith, Arabic alone,
+  // never a request. The card keeps its rule outside Arabic: it shows the hadith only with our reviewed «معناه» under it, else nothing.
+  if (pending) {
+    const skip = new Set([...ar.long, ...ar.exclude])
+    const list = Array.from({ length: ar.n }, (_, s) => s).filter((s) => !skip.has(s))
+    const seq = arabicSeq(now, ar.n, skip)
+    const at = list.indexOf(seq)
+    return ar.items[seq] ? { pair: { ar: full(ar.items[seq]) }, pos: at >= 0 ? { n: at + 1, m: list.length } : null } : { pair: null, pos: null }
+  }
   const skip = new Set([...ar.long, ...ar.exclude])
   const seqs = own?.seqs ?? []
   const picked = lang === 'ar' || !seqs.length ? null : seqs[dayIndex(now) % seqs.length]
@@ -64,20 +74,24 @@ function dayOf(ar: ArFile, own: LangFile | null, lang: string, now: number): Day
   return picked !== null ? { pair, pos } : { pair: null, pos: null }
 }
 
-async function load(lang: string): Promise<{ ar: ArFile; own: LangFile | null } | null> {
+async function load(lang: string): Promise<{ ar: ArFile; own: LangFile | null; pending: boolean } | null> {
   const ar = await file<ArFile>('ar')
   if (!ar?.items) return null
-  if (lang === 'ar') return { ar, own: null }
-  // a language's file is not in the app until its pack is on the device: the server's route answers meanwhile
+  if (lang === 'ar') return { ar, own: null, pending: false }
+  // a language with no day list (not in ar.json's `langs`: the Worker gives it no hadith either): answered here, no file to wait for
+  if (ar.langs && !ar.langs.includes(lang)) return { ar, own: null, pending: false }
   const own = await file<LangFile>(lang)
-  return own ? { ar, own } : null
+  if (own) return { ar, own, pending: false }
+  // a language's file is on the device once its pack was downloaded (ensureDayFile). Until then the app, which has the Arabic
+  // file and no server to count on, answers from the Arabic one; the web build asks the server's route as before.
+  return isNative() ? { ar, own: null, pending: true } : null
 }
 
 /** GET /api/today from the files (the Worker's answer), or null. */
 export async function bundledToday(lang: string, now = Date.now()): Promise<BundledToday | null> {
   const f = await load(lang)
   if (!f) return null
-  const { pair, pos } = dayOf(f.ar, f.own, lang, now)
+  const { pair, pos } = dayOf(f.ar, f.own, lang, now, f.pending)
   return { day: riyadhDayOf(now), hadith: pair, ...(pair && pos ? { pos } : {}) }
 }
 
@@ -85,7 +99,8 @@ export async function bundledToday(lang: string, now = Date.now()): Promise<Bund
  *  HadeethEnc's row in the language carries a hadith. */
 export async function bundledDays(n: number, lang: string, now = Date.now()): Promise<BundledDays | null> {
   const f = await load(lang)
-  if (!f) return null
+  // the widgets' days: a language whose file is pending keeps the days it had (the server route, then the kept file), as before
+  if (!f || f.pending) return null
   const days = Array.from({ length: Math.min(60, Math.max(1, n)) }, (_, k) => {
     const at = now + k * DAY
     const { pair } = dayOf(f.ar, f.own, lang, at)
