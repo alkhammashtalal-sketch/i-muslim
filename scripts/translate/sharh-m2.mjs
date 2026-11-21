@@ -15,7 +15,7 @@
 //                                                                  "s": [sentences], "b": [English back-translation, one
 //                                                                  per sentence], "x": { "<term key>": "why the term is
 //                                                                  not rendered" }, "q": [ayahQuotes], "h": [hadithQuotes],
-//                                                                  "o": [otherQuotes], "k": [keptMore: { ar, why }] } | { "leave": "why the row is
+//                                                                  "o": [otherQuotes], "k": [keptMore: { ar, why }], "n": [notOwn: { ar, why }] } | { "leave": "why the row is
 //                                                                  left out" (decision 37) }, "_translator": "<model>" }
 //
 // `add` takes the Arabic from data/processed/hadith.jsonl itself (byte for byte, by id), builds each row (keptArabic and
@@ -102,6 +102,7 @@ export function buildRow(hadith, field, a, entry, A, gl) {
     ...(entry.o?.length ? { otherQuotes: entry.o } : {}),
     ...(entry.k?.length ? { keptMore: entry.k } : {}),
     ...(entry.x && Object.keys(entry.x).length ? { termExceptions: entry.x } : {}),
+    ...(entry.n?.length ? { notOwn: entry.n } : {}),
     mark: 'machine',
     label: 'ترجمة آلية',
     status: 'draft',
@@ -151,6 +152,7 @@ async function next(lang, n, set) {
         }
         for (const y of x.hadith) console.log(`   another hadith, kept in Arabic with «HadeethEnc ${y.ids[0]}» ${hadeethencUrl(y.ids[0])}${y.ids.length > 1 ? ` (or ${y.ids.slice(1).join(', ')})` : ''}: «${y.ar}»`)
         for (const y of x.other) console.log(`   declare in otherQuotes, or leave the row out if it is a hadith with no number in our data${y.near.length ? ` (near HadeethEnc ${y.near.join(', ')})` : ''}: «${y.ar}»`)
+        for (const [k, y] of x.near.entries()) console.log(`   @N${k + 1}@ near the hadith's words (tense changed or a name between, review 14): keep «${y.words.map(([p, q]) => x.ar.slice(p, q)).join('», «')}» in Arabic by keptMore (e.g. «${y.ar}»), or name it in notOwn: «${y.ar}»`)
         for (const w of x.warn) console.log(`   note: ${w}`)
       }
     }

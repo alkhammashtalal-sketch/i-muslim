@@ -39,6 +39,12 @@
 //      normWord folds) or follows «قوله/لقوله/وقوله»; it then counts as kept Arabic, like the spans the checker finds;
 //      a quote inside it that rule 7 asks to declare is excused only when it is the hadith's own words with one word
 //      added or changed (nearOwn); a row more than KEPT_SHARE_MAX Arabic words kept is left out («الشرح يعيد الحديث بلفظه»);
+//   5c. REVIEW 14: the hadith's own words with the tense changed (أدار → «يدير الماء على مرفقيه», 8383) or a name between
+//      («أن النبي ﷺ احتجم وهو محرم» for «احتجم رسول الله ﷺ وهو محرم», 65634; «لم يكن النبي ﷺ يترك في بيته شيئًا فيه»,
+//      66110), which rule 5 does not see (nearRuns: NEAR_RUN words, one by skeleton or a name skipped): each of its words
+//      that is neither a name nor LIGHT stands inside kept Arabic (keptMore, why "sentence"), or the row names the span in
+//      `notOwn: [{ ar, why }]` (not the hadith's words: the reviewer reads why). An error in NEAR_STRICT (the languages
+//      Opus translates under add-on 0072-add238 §2), a warning elsewhere (rows reviewed before review 14);
 //   3b. in a language not written in Latin letters, the letters of a part of an ayah declared in `ayahQuotes` (the
 //      `translit`, decisions 62 and 78) are exempt from the four-word rule when they are the ayah's own: whole words of
 //      it, byte for byte as data/processed/quran.jsonl writes them;
@@ -283,10 +289,11 @@ export async function analyse(ar, hadithId, ownText = null) {
   const idx = await hadithIndex()
   const HS = ownText != null ? padded(tokens(ownText).map((t) => t.w)) : (idx.texts.get(String(hadithId))?.s ?? '  ')
   const inOwn = (ws) => ws.length > 0 && holdsRun(HS, ws)
+  const HW = ownText != null ? tokens(ownText).map((t) => t.w) : (idx.texts.get(String(hadithId))?.ws ?? [])
   const out = []
   for (const p of paragraphsOf(ar)) {
     const sents = sentencesWithOffsets(p)
-    const res = sents.map(() => ({ kept: [], ayah: [], hadith: [], other: [], warn: [], unquoted: [] }))
+    const res = sents.map(() => ({ kept: [], ayah: [], hadith: [], other: [], warn: [], unquoted: [], near: [] }))
     const masked = new Array(p.length).fill(false)
     // the quoted spans, cut at the sentence bounds
     for (const m of p.matchAll(QUOTE)) {
@@ -384,8 +391,114 @@ export async function analyse(ar, hadithId, ownText = null) {
           i++
         }
       }
+      // review 14: the hadith's words with the tense changed or a name between, outside what is kept or quoted already
+      // (`ar`: from its first word to its last that is neither a name nor LIGHT, what `next` shows and sharh-fill's
+      // @N1@ writes; `words`: [start, end) of each such word in the sentence, each to stand inside kept Arabic)
+      const inside = (at, end) => [...res[si].kept, ...res[si].ayah.map((y) => y.ar)].some((k) => {
+        for (let p = s.s.indexOf(k); p >= 0; p = s.s.indexOf(k, p + 1)) if (p <= at && end <= p + k.length) return true
+        return false
+      })
+      for (const seg of segs)
+        for (const [, , ws] of nearRuns(seg, HW)) {
+          const words = ws.map((k) => [seg[k].start, seg[k].end]).filter(([at, end]) => !inside(at, end))
+          if (words.length) res[si].near.push({ ar: s.s.slice(seg[ws[0]].start, seg[ws[ws.length - 1]].end), words })
+        }
     })
     for (const [si, s] of sents.entries()) out.push({ ar: s.s, ...res[si] })
+  }
+  return out
+}
+// --- review 14: the hadith's own words with the tense changed or a name between ------------------------------------
+/** The words that name the Prophet or a narrator, which an explainer puts between the hadith's words («أن النبي ﷺ احتجم
+ *  وهو محرم» for «احتجم رسول الله ﷺ وهو محرم», 65634) or the hadith has between them; with the formulas, they are
+ *  skipped on either side of a near run (never at its ends). */
+const PERSON = new Set(['النبي', 'رسول', 'الرسول', 'لرسول', 'برسول', 'ورسول', 'صلي', 'عليه', 'وسلم', 'رضي', 'عنه', 'عنها', 'عنهما', 'عنهم', 'ابن', 'ابو', 'ابي', 'ام', 'بن', 'بنت', 'السلام', 'عز', 'وجل', 'تعالي'])
+/** Short words that do not make a run on their own. */
+const LIGHT = new Set(['في', 'من', 'علي', 'الي', 'عن', 'ما', 'لا', 'ان', 'او', 'ثم', 'قد', 'لم', 'لن', 'هو', 'هي', 'وهو', 'وهي', 'به', 'له', 'لها', 'فيه', 'فيها', 'الا', 'اذا', 'كان', 'كانت', 'يكن', 'و', 'ف', 'ب', 'ل', 'ك', 'هذا', 'هذه', 'ذلك', 'التي', 'الذي', 'قال', 'قالت'])
+/** A word's skeleton for a change of tense or person: no leading و/ف, no article, no verb prefix, no long vowels
+ *  (أدار and يدير → «در», 8383). Two letters at least, or none. */
+export function skeleton(w) {
+  let x = w
+  if (/^[وف]/.test(x) && x.length > 3) x = x.slice(1)
+  if (x.startsWith('ال') && x.length > 3) x = x.slice(2)
+  if (/^[ايتن]/.test(x) && x.length > 3) x = x.slice(1)
+  x = x.replace(/[اويء]/g, '')
+  return x.length >= 2 ? x : ''
+}
+const light = (w) => LIGHT.has(w) || (/^[وف]/.test(w) && LIGHT.has(w.slice(1)))
+const sameWord = (a, b) => a === b || conjunctionForms(a).includes(b)
+const nearWord = (a, b) => {
+  if (sameWord(a, b)) return 2
+  const sa = skeleton(a)
+  return sa && sa.length >= 2 && sa === skeleton(b) && !light(a) && !light(b) ? 1 : 0
+}
+/** NEAR_RUN: the words of the hadith a near run must match (exact or by skeleton), of which NEAR_FULL not light. */
+export const NEAR_RUN = 3
+export const NEAR_FULL = 2
+/**
+ * The near runs of the hadith's words in a sentence's tokens (review 14): runs that match the hadith's words in order
+ * where a word may change its tense or person (one word by skeleton, the rest exact) or where the Prophet's or a
+ * narrator's name (PERSON) stands between the words on either side; at least NEAR_RUN words matched, NEAR_FULL of them
+ * not LIGHT, and something near about it (a skeleton match or a skipped name). A plain run of exact words is rule 5b's
+ * (UNQUOTED_RUN). Returns [[a, b, words]]: token indexes, first and last matched, and those of the matched words that
+ * are neither a name nor LIGHT (the words that must stand inside kept Arabic).
+ */
+const KIN = new Set(['بن', 'ابن', 'ابو', 'ابي', 'ابا', 'ام', 'بنت'])
+/** Which of the words ws are a person's name: PERSON, or next to بن/أبو/أم…, or before «رضي» or «عليه السلام». */
+export function nameMask(ws) {
+  return ws.map((w, k) => PERSON.has(w) || (w === 'الله' && ['رسول', 'لرسول', 'برسول', 'ورسول', 'صلي', 'رضي'].includes(ws[k - 1])) || KIN.has(ws[k - 1]) || (KIN.has(ws[k + 1]) && !LIGHT.has(w)) || ws[k + 1] === 'رضي' || (ws[k + 1] === 'عليه' && ws[k + 2] === 'السلام'))
+}
+export function nearRuns(seg, H) {
+  const out = []
+  const sm = nameMask(seg.map((t) => t.w))
+  const hm = nameMask(H)
+  const P = (w, k, side = sm) => side[k]
+  let i = 0
+  while (i < seg.length) {
+    let best = null
+    if (!P(null, i))
+      for (let j = 0; j < H.length; j++) {
+        const m0 = nearWord(seg[i].w, H[j])
+        if (!m0) continue
+        let a = i
+        let b = i
+        const words = P(null, i) || light(seg[i].w) ? [] : [i]
+        let jj = j + 1
+        let ii = i + 1
+        let n = P(null, i) ? 0 : 1
+        let full = light(seg[i].w) || P(null, i) ? 0 : 1
+        let fuzzy = m0 === 1 ? 1 : 0
+        let skipped = 0
+        while (ii < seg.length && jj < H.length) {
+          const m = nearWord(seg[ii].w, H[jj])
+          if (m && (m === 2 || fuzzy === 0)) {
+            if (m === 1) fuzzy++
+            if (!P(null, ii)) n++
+            if (!light(seg[ii].w) && !P(null, ii)) (full++, words.push(ii))
+            b = ii
+            ii++
+            jj++
+            continue
+          }
+          // a name between, in the sentence or in the hadith (the formulas and the names alone)
+          let si = ii
+          while (si < seg.length && P(null, si) && si - ii < 6) si++
+          let sj = jj
+          while (sj < H.length && P(null, sj, hm) && sj - jj < 6) sj++
+          if ((si > ii || sj > jj) && si < seg.length && sj < H.length && nearWord(seg[si].w, H[sj]) === 2) {
+            skipped++
+            ii = si
+            jj = sj
+            continue
+          }
+          break
+        }
+        if (full >= NEAR_FULL && ((skipped && n >= NEAR_RUN) || (fuzzy && n >= NEAR_RUN + 1)) && (!best || b - a > best[1] - best[0])) best = [a, b, words]
+      }
+    if (best) {
+      out.push(best)
+      i = best[1] + 1
+    } else i++
   }
   return out
 }
@@ -651,6 +764,16 @@ export function quotedIn(s, piece, brackets = false) {
   return false
 }
 
+/** Does the word at [at, end) of the sentence s stand inside one of the spans (wherever each stands in s)? */
+function keptAround(s, spans, at, end) {
+  return spans.some((k) => {
+    for (let p = s.indexOf(k); p >= 0; p = s.indexOf(k, p + 1)) if (p <= at && end <= p + k.length) return true
+    return false
+  })
+}
+/** The languages where rule 5c is an error (add-on 0072-add238 §2: Opus translates and reviews them; 1.3.1); elsewhere a
+ *  warning, so the rows reviewed before review 14 are listed, not failed. */
+export const NEAR_STRICT = new Set(['so', 'yo', 'am', 'ps', 'ml', 'ta', 'ha', 'ff', 'aa', 'ak', 'dag', 'ilp', 'kbd', 'ko', 'lg', 'ln', 'luy', 'mdh', 'mos', 'nqo', 'om', 'rn', 'yao'])
 /** A text without the references a kept quote carries (HadeethEnc's number and link, an ayah's S:A): not our words. */
 const noRefs = (s) => s.replace(/https?:\/\/\S+/g, ' ').replace(/HadeethEnc \d+/g, ' ').replace(/\[?\d{1,3}:\d{1,3}(-\d{1,3}(:\d{1,3})?)?\]?/g, ' ')
 
@@ -691,6 +814,18 @@ export async function checkSharhRow(row, lang, ctx) {
   const oq = Array.isArray(row.otherQuotes) ? row.otherQuotes : []
   const humanTexts = aq.filter((q) => q.whole && typeof q.text === 'string').map((q) => q.text)
   const translits = aq.filter((q) => !q.whole && typeof q.translit === 'string').map((q) => q.translit)
+  // 5c. what the row declares is not the hadith's words though near them (review 14): { ar, why }, in a sentence
+  const no = row.notOwn ?? []
+  const notOwnAt = A.map(() => [])
+  if (!Array.isArray(no)) err('notOwn is a list of { ar, why }')
+  else
+    for (const e of no) {
+      const si = typeof e?.ar === 'string' && e.ar.trim() ? A.findIndex((x) => x.ar.includes(e.ar)) : -1
+      if (si < 0 || typeof e.why !== 'string' || !e.why.trim()) err(`notOwn «${String(e?.ar).slice(0, 30)}»: an Arabic span of a sentence byte for byte, with why`)
+      else if (!A[si].near.some((y) => y.words.some(([at, end]) => keptAround(A[si].ar, [e.ar], at, end)))) err(`notOwn «${e.ar.slice(0, 30)}»: the checker does not ask for it`)
+      else notOwnAt[si].push(e.ar)
+    }
+  const notOwnHere = (i) => notOwnAt[i] ?? []
   // 5. the hadith's own words, kept
   const kept = A.flatMap((x) => x.kept)
   if (JSON.stringify(row.keptArabic ?? []) !== JSON.stringify(kept)) err(`keptArabic should be ${JSON.stringify(kept)}`)
@@ -741,6 +876,14 @@ export async function checkSharhRow(row, lang, ctx) {
         err(`sentence ${i + 1}: the quote «${y.ar.slice(0, 40)}» is not the explained hadith, an ayah or a hadith in our data: name what it is in otherQuotes ({ ar, kind: ${OTHER_KINDS.join(' | ')}, why }); a hadith or a Companion's report with no number in our data leaves the row out (decision 37)`)
     }
     for (const w of x.warn) warnings.push(`${where}: sentence ${i + 1}: ${w}`)
+    // 5c. review 14: the hadith's words with the tense changed or a name between, each word inside kept Arabic
+    for (const y of x.near) {
+      const out = y.words.filter(([at, end]) => !keptAround(x.ar, [...x.kept, ...notOwnHere(i)], at, end))
+      if (!out.length) continue
+      const msg = `sentence ${i + 1}: «${y.ar.slice(0, 50)}» is the hadith's own words with the tense changed or a name between (review 14, decision 114): keep «${out.map(([a, b]) => x.ar.slice(a, b)).join('», «')}» in Arabic by keptMore ({ ar, why: "sentence" }), or name the span in notOwn ({ ar, why }) if it is not the hadith's words`
+      if (NEAR_STRICT.has(lang)) err(msg)
+      else warnings.push(`${where}: ${msg}`)
+    }
     // 2. length, the kept Arabic and the human quotes aside (decisions-1.3 #47)
     const humanHere = humanTexts.some((h) => t.includes(h))
     if (!humanHere) {

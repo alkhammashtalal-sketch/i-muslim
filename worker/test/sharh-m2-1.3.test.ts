@@ -17,7 +17,7 @@ import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
 import { withoutHumanQuotes } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
-import { analyse, applyKeptMore, conjunctionForms, holdsRun, checkSharh, checkSharhRow, keptShare, KEPT_SHARE_MAX, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
+import { analyse, applyKeptMore, conjunctionForms, holdsRun, checkSharh, checkSharhRow, keptShare, KEPT_SHARE_MAX, NEAR_STRICT, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, skeleton, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
 // @ts-expect-error a plain .mjs script
 import { hadithRows, scopeOf, scopeSets, sharhLangs } from '../../scripts/translate/sharh-scope.mjs'
 // @ts-expect-error a plain .mjs script
@@ -352,6 +352,47 @@ describe.skipIf(!DATA)('A2: the checker of the sharh rows', () => {
     const r = await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] })
     expect(await joined({ ...r, label: 'reviewed-mt' }, 'en')).toMatch(/ترجمة آلية/)
     expect(await joined({ ...r, reviewer: 'someone' }, 'en')).toMatch(/status draft with reviewer/)
+  })
+})
+
+describe.skipIf(!DATA)('A2: rule 5c, the hadith’s words with the tense changed or a name between (review 14)', () => {
+  // made-up hadiths and explanations in the three shapes review 14 found translated (8383, 65634, 66110)
+  const H1 = 'عن رجل قال: كان النبي صلى الله عليه وسلم إذا قام من الليل أطال القيام في صلاته.'
+  const E1 = 'يبين الحديث فضل قيام الليل، وأن النبي صلى الله عليه وسلم كان يطيل القيام في صلاته.'
+  const H2 = 'عن رجل قال: صام رسول الله صلى الله عليه وسلم وهو مسافر.'
+  const E2 = 'أخبر الرجل أن النبي صلى الله عليه وسلم صام وهو مسافر، وفيه جواز الصوم للمسافر.'
+  const H3 = 'أن النبي صلى الله عليه وسلم لم يكن يرد هدية فيها طيب إلا قبلها.'
+  const E3 = 'لم يكن النبي صلى الله عليه وسلم يرد هدية فيها عطر إلا قبلها وأثاب عليها.'
+  const near = async (e: string, h: string) => (await analyse(e, ID, h)).flatMap((x: Any) => x.near.map((y: Any) => y.ar))
+  it('finds the three shapes, which rule 5 (six words, or quoted) does not', { timeout: T }, async () => {
+    expect(skeleton('يدير')).toBe(skeleton('ادار'))
+    expect(await near(E1, H1)).toEqual(['يطيل القيام في صلاته']) // tense: أطال → يطيل
+    expect(await near(E2, H2)).toEqual(['صام وهو مسافر']) // the name between, another name in the hadith
+    expect(await near(E3, H3)).toEqual(['يرد هدية']) // five words with the name between
+    for (const [e, h] of [[E1, H1], [E2, H2], [E3, H3]]) expect((await analyse(e, ID, h)).flatMap((x: Any) => x.kept)).toEqual([])
+    // the explainer's own noun phrase is not a near run
+    expect(await near('وفي الحديث استحباب إطالة القيام في صلاة الليل.', H1)).toEqual([])
+  })
+  it('is an error in the languages Opus translates now, a warning elsewhere; keptMore or notOwn answers it', { timeout: T }, async () => {
+    expect(NEAR_STRICT.has('so') && NEAR_STRICT.has('ha') && !NEAR_STRICT.has('en')).toBe(true)
+    const c = (lang: string) => ctxFor(lang, { hadeeth: H2, explanation: E2 })
+    const bare = 'Ninkii ayaa sheegay in Nabigu ﷺ soomay isagoo safar ku jira, waxaana ku jira bannaanaanta soonka musaafirka.'
+    const kept = 'Ninkii ayaa sheegay in Nabigu ﷺ «صام وهو مسافر», waxaana ku jira bannaanaanta soonka musaafirka.'
+    const rowOf = async (lang: string, t: string, extra: Any = {}) => {
+      const A = await analyse(E2, ID, H2)
+      return buildRow(ID, 'sharh', c(lang).ar(ID), { s: [t], b: [t], ...extra }, A, c(lang).gl) as Any
+    }
+    expect(await joined(await rowOf('so', bare), 'so', c('so'))).toMatch(/«صام وهو مسافر» is the hadith's own words with the tense changed or a name between/)
+    const res = await checkSharhRow(await rowOf('en', 'The man told that the Prophet ﷺ fasted while travelling, and in it is the permission to fast for the traveller.'), 'en', c('en'))
+    expect(res.errors.join('\n')).not.toMatch(/review 14/)
+    expect(res.warnings.join('\n')).toMatch(/review 14/)
+    const k = await rowOf('so', kept, { k: [{ ar: 'صام وهو مسافر', why: 'sentence' }] })
+    expect(k.keptArabic).toEqual(['صام وهو مسافر'])
+    expect(await joined(k, 'so', c('so'))).not.toMatch(/review 14/)
+    // notOwn: named with why, it answers; without why, or a span the checker does not ask for, it is refused
+    expect(await joined(await rowOf('so', bare, { n: [{ ar: 'صام وهو مسافر', why: 'test' }] }), 'so', c('so'))).not.toMatch(/review 14|notOwn/)
+    expect(await joined(await rowOf('so', bare, { n: [{ ar: 'صام وهو مسافر', why: '' }] }), 'so', c('so'))).toMatch(/notOwn «صام وهو مسافر»: an Arabic span/)
+    expect(await joined(await rowOf('so', bare, { n: [{ ar: 'جواز الصوم', why: 'test' }] }), 'so', c('so'))).toMatch(/notOwn «جواز الصوم»: the checker does not ask for it/)
   })
 })
 
