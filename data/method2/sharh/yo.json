@@ -2863,6 +2863,474 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3052:sharh",
+   "hadith": "3052",
+   "field": "sharh",
+   "ar": "لما أتى النبي صلى الله عليه وسلم في حجة الوداع إلى منى يوم العيد رمى الجمرة، ثم ذهب إلى منزله ونحر هديه، ثم دعا بالحلاَّق فحلق رأسه؛ وأشار -صلى الله عليه وسلَّم- إلى الشق الأيمن فبدأ الحلاَّق بالشقِّ الأيمن، ثم دعا أبا طلحة -رضي الله عنه الأنصاري- وأعطاه شعر الشق الأيمن كله، ثم حلق بقية الرأس، ودعا أبا طلحة وأعطاه إياه، وقال: \"اقسمه بين الناس\" فقسمه، فمن الناس من ناله شعرة واحدة، ومنهم من ناله شعرتان، ومنهم من ناله أكثر حسب ما تيسر؛ وذلك لأجل التبرك بهذا الشعر الكريم؛ شعر النبي صلى الله عليه وسلم .\nوهذا جائز وخاص بآثاره صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3052",
+   "sentences": [
+    "Nígbà tí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, dé Minā nínú Hajj ìdágbére ní ọjọ́ ọdún, ó ju òkò sí Jamrah, lẹ́yìn náà ó lọ sí ibùdó rẹ̀, ó sì dú ẹran ọrẹ rẹ̀, lẹ́yìn náà ó pe onígbàjámọ̀, ó sì fá orí rẹ̀;",
+    "ó sì tọ́ka, ki ikẹ ati ọla Ọlọhun maa ba a, sí ẹ̀gbẹ́ ọ̀tún, onígbàjámọ̀ sì bẹ̀rẹ̀ láti ẹ̀gbẹ́ ọ̀tún; «ثم دعا أبا طلحة», Ọlọhun yọnu si i, al-Ansārī, ó sì fún un ní irun gbogbo ẹ̀gbẹ́ ọ̀tún, lẹ́yìn náà ó fá ìyókù orí, «ودعا أبا طلحة وأعطاه إياه», ó sì sọ pé: \"اقسمه بين الناس\", ó sì pín in, lára àwọn ènìyàn ni ẹni tí irun kan tẹ̀ lọ́wọ́, lára wọn ni ẹni tí irun méjì tẹ̀ lọ́wọ́, lára wọn sì ni ẹni tí èyí tí ó pọ̀ jù bẹ́ẹ̀ lọ tẹ̀ lọ́wọ́ gẹ́gẹ́ bí ó ti rọrùn;",
+    "èyí sì jẹ́ nítorí wíwá ìbùkún nínú irun alápọ̀ọ́nlé yìí;",
+    "irun Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Èyí sì jẹ́ ẹ̀tọ́, ó sì jẹ́ ti àwọn àmì rẹ̀ nìkan, ki ikẹ ati ọla Ọlọhun maa ba a."
+   ],
+   "breaks": [
+    0,
+    4
+   ],
+   "text": "Nígbà tí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, dé Minā nínú Hajj ìdágbére ní ọjọ́ ọdún, ó ju òkò sí Jamrah, lẹ́yìn náà ó lọ sí ibùdó rẹ̀, ó sì dú ẹran ọrẹ rẹ̀, lẹ́yìn náà ó pe onígbàjámọ̀, ó sì fá orí rẹ̀; ó sì tọ́ka, ki ikẹ ati ọla Ọlọhun maa ba a, sí ẹ̀gbẹ́ ọ̀tún, onígbàjámọ̀ sì bẹ̀rẹ̀ láti ẹ̀gbẹ́ ọ̀tún; «ثم دعا أبا طلحة», Ọlọhun yọnu si i, al-Ansārī, ó sì fún un ní irun gbogbo ẹ̀gbẹ́ ọ̀tún, lẹ́yìn náà ó fá ìyókù orí, «ودعا أبا طلحة وأعطاه إياه», ó sì sọ pé: \"اقسمه بين الناس\", ó sì pín in, lára àwọn ènìyàn ni ẹni tí irun kan tẹ̀ lọ́wọ́, lára wọn ni ẹni tí irun méjì tẹ̀ lọ́wọ́, lára wọn sì ni ẹni tí èyí tí ó pọ̀ jù bẹ́ẹ̀ lọ tẹ̀ lọ́wọ́ gẹ́gẹ́ bí ó ti rọrùn; èyí sì jẹ́ nítorí wíwá ìbùkún nínú irun alápọ̀ọ́nlé yìí; irun Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.\n\nÈyí sì jẹ́ ẹ̀tọ́, ó sì jẹ́ ti àwọn àmì rẹ̀ nìkan, ki ikẹ ati ọla Ọlọhun maa ba a.",
+   "backSentences": [
+    "When the Prophet, peace and blessings of Allah be upon him, came to Mina in the Farewell Hajj on the day of Eid, he stoned the Jamrah, then went to his lodging and slaughtered his sacrificial animal, then called for the barber, who shaved his head;",
+    "and he, peace and blessings of Allah be upon him, pointed to the right side, so the barber began with the right side; «ثم دعا أبا طلحة», may Allah be pleased with him, al-Ansari, and gave him the hair of the whole right side; then he shaved the rest of the head, «ودعا أبا طلحة وأعطاه إياه», and said: \"اقسمه بين الناس\", so he divided it, and among the people some received one hair, some two hairs, and some more, according to what was available;",
+    "and that was to seek blessing from this noble hair;",
+    "the hair of the Prophet, peace and blessings of Allah be upon him.",
+    "And this is permissible and specific to his relics, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "When the Prophet, peace and blessings of Allah be upon him, came to Mina in the Farewell Hajj on the day of Eid, he stoned the Jamrah, then went to his lodging and slaughtered his sacrificial animal, then called for the barber, who shaved his head; and he, peace and blessings of Allah be upon him, pointed to the right side, so the barber began with the right side; «ثم دعا أبا طلحة», may Allah be pleased with him, al-Ansari, and gave him the hair of the whole right side; then he shaved the rest of the head, «ودعا أبا طلحة وأعطاه إياه», and said: \"اقسمه بين الناس\", so he divided it, and among the people some received one hair, some two hairs, and some more, according to what was available; and that was to seek blessing from this noble hair; the hair of the Prophet, peace and blessings of Allah be upon him. And this is permissible and specific to his relics, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ثم دعا أبا طلحة",
+    "ودعا أبا طلحة وأعطاه إياه",
+    "اقسمه بين الناس"
+   ],
+   "keptMore": [
+    {
+     "ar": "ثم دعا أبا طلحة",
+     "why": "sentence"
+    },
+    {
+     "ar": "ودعا أبا طلحة وأعطاه إياه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3052:benefits",
+   "hadith": "3052",
+   "field": "benefits",
+   "ar": [
+    "استحباب البدء بيمين المحلوق، وهوشق الرأس الأيمن.",
+    "جواز التبرك بآثار الرسول -صلى الله عليه وسلم- في حدود ما أذن به.",
+    "جواز تخصيص بعض الناس بالخير دون غيرهم؛ لكونهم أهلًا لذلك، ولذلك دعا رسول الله -صلى الله عليه وسلم- أبا طلحة الأنصاري -رضي الله عنه وأرضاه-، وأعطاه شعره، وأمره أن يقسمه بين الناس.",
+    "فضيلة أبي طلحة، وهو زوج أم سليم، وهو الذي حفر قبر النبي -صلى الله عليه وسلم-.",
+    "توزيع شعره -صلى الله عليه وسلم- على الناس؛ ليكون بركة باقية عند الناس بعد موته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3052",
+   "sentences": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti bẹ̀rẹ̀ láti ọ̀tún ẹni tí a ń fá, èyí tí í ṣe ẹ̀gbẹ́ ọ̀tún orí.",
+    "Ìyọ̀ǹda wíwá ìbùkún nínú àwọn àmì Òjíṣẹ́ náà, ki ikẹ ati ọla Ọlọhun maa ba a, láàrin ààlà ohun tí a yọ̀ǹda.",
+    "Ìyọ̀ǹda yíyà àwọn ènìyàn kan sọ́tọ̀ fún oore láìkan àwọn mìíràn;",
+    "nítorí pé wọ́n tọ́ sí i; nítorí ìyẹn ni Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ṣe pe Abu Talhah al-Ansārī, kí Ọlọhun yọnu si i, kí Ó sì mú un yọ́nú, ó fún un ní irun rẹ̀, ó sì pa á láṣẹ «أن يقسمه بين الناس».",
+    "Ọlá Abu Talhah, òun ni ọkọ Umm Sulaym, òun sì ni ẹni tí ó gbẹ́ sàréè Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Pípín irun rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a, fún àwọn ènìyàn;",
+    "kí ó lè jẹ́ ìbùkún tí yóò wà lọ́dọ̀ àwọn ènìyàn lẹ́yìn ikú rẹ̀."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti bẹ̀rẹ̀ láti ọ̀tún ẹni tí a ń fá, èyí tí í ṣe ẹ̀gbẹ́ ọ̀tún orí.",
+    "Ìyọ̀ǹda wíwá ìbùkún nínú àwọn àmì Òjíṣẹ́ náà, ki ikẹ ati ọla Ọlọhun maa ba a, láàrin ààlà ohun tí a yọ̀ǹda.",
+    "Ìyọ̀ǹda yíyà àwọn ènìyàn kan sọ́tọ̀ fún oore láìkan àwọn mìíràn; nítorí pé wọ́n tọ́ sí i; nítorí ìyẹn ni Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ṣe pe Abu Talhah al-Ansārī, kí Ọlọhun yọnu si i, kí Ó sì mú un yọ́nú, ó fún un ní irun rẹ̀, ó sì pa á láṣẹ «أن يقسمه بين الناس».",
+    "Ọlá Abu Talhah, òun ni ọkọ Umm Sulaym, òun sì ni ẹni tí ó gbẹ́ sàréè Anabi, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "Pípín irun rẹ̀, ki ikẹ ati ọla Ọlọhun maa ba a, fún àwọn ènìyàn; kí ó lè jẹ́ ìbùkún tí yóò wà lọ́dọ̀ àwọn ènìyàn lẹ́yìn ikú rẹ̀."
+   ],
+   "backSentences": [
+    "The recommendation of beginning with the right of the one being shaved, which is the right side of the head.",
+    "The permissibility of seeking blessing from the relics of the Messenger, peace and blessings of Allah be upon him, within the limits of what was permitted.",
+    "The permissibility of singling out some people for good rather than others;",
+    "because they are worthy of it; and for that the Messenger of Allah, peace and blessings of Allah be upon him, called Abu Talhah al-Ansari, may Allah be pleased with him and please him, gave him his hair and ordered him «أن يقسمه بين الناس».",
+    "The merit of Abu Talhah, the husband of Umm Sulaym, who dug the grave of the Prophet, peace and blessings of Allah be upon him.",
+    "Distributing his hair, peace and blessings of Allah be upon him, to the people;",
+    "so that it would be a lasting blessing with the people after his death."
+   ],
+   "backTranslation": "The recommendation of beginning with the right of the one being shaved, which is the right side of the head. The permissibility of seeking blessing from the relics of the Messenger, peace and blessings of Allah be upon him, within the limits of what was permitted. The permissibility of singling out some people for good rather than others; because they are worthy of it; and for that the Messenger of Allah, peace and blessings of Allah be upon him, called Abu Talhah al-Ansari, may Allah be pleased with him and please him, gave him his hair and ordered him «أن يقسمه بين الناس». The merit of Abu Talhah, the husband of Umm Sulaym, who dug the grave of the Prophet, peace and blessings of Allah be upon him. Distributing his hair, peace and blessings of Allah be upon him, to the people; so that it would be a lasting blessing with the people after his death.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أن يقسمه بين الناس"
+   ],
+   "keptMore": [
+    {
+     "ar": "أن يقسمه بين الناس",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3055:sharh",
+   "hadith": "3055",
+   "field": "sharh",
+   "ar": "الحياء صفة في النفس تحمل الإنسان على فعل ما يجمل ويزين، وترك ما يدنس ويشين، فلذلك لا يأتي إلا بالخير، وسبب ورود الحديث أن رجلًا كان ينصح أخاه في الحياء، وينهاه عن الحياء، فقال له النبي صلى الله عليه وسلم هذا الكلام.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3055",
+   "sentences": [
+    "Ìtìjú jẹ́ ìwà kan nínú ẹ̀mí tí ó ń mú ènìyàn ṣe ohun tí ó ń mú ẹwà àti ọ̀ṣọ́ wá, tí ó sì ń mú un fi ohun tí ó ń bàjẹ́ tí ó sì ń kó ìtìjú bá ni sílẹ̀, nítorí náà «لا يأتي إلا بالخير»; ìdí hadiisi náà ni pé ọkùnrin kan ń bá arákùnrin rẹ̀ wí nípa ìtìjú, ó sì ń kọ̀ fún un láti máa tijú, Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì sọ ọ̀rọ̀ yìí fún un."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ìtìjú jẹ́ ìwà kan nínú ẹ̀mí tí ó ń mú ènìyàn ṣe ohun tí ó ń mú ẹwà àti ọ̀ṣọ́ wá, tí ó sì ń mú un fi ohun tí ó ń bàjẹ́ tí ó sì ń kó ìtìjú bá ni sílẹ̀, nítorí náà «لا يأتي إلا بالخير»; ìdí hadiisi náà ni pé ọkùnrin kan ń bá arákùnrin rẹ̀ wí nípa ìtìjú, ó sì ń kọ̀ fún un láti máa tijú, Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì sọ ọ̀rọ̀ yìí fún un.",
+   "backSentences": [
+    "Modesty is a quality in the soul that leads a person to do what beautifies and adorns and to leave what defiles and disgraces, and for that «لا يأتي إلا بالخير»; and the occasion of the hadith is that a man was admonishing his brother about modesty and forbidding him from modesty, so the Prophet, peace and blessings of Allah be upon him, said these words to him."
+   ],
+   "backTranslation": "Modesty is a quality in the soul that leads a person to do what beautifies and adorns and to leave what defiles and disgraces, and for that «لا يأتي إلا بالخير»; and the occasion of the hadith is that a man was admonishing his brother about modesty and forbidding him from modesty, so the Prophet, peace and blessings of Allah be upon him, said these words to him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يأتي إلا بالخير"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يأتي إلا بالخير",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3055:benefits",
+   "hadith": "3055",
+   "field": "benefits",
+   "ar": [
+    "الحث على التخلق بخلق الحياء.",
+    "الحياء خير للفرد والمجتمع.",
+    "ترك إنكار المنكر والجهر بالنصح والمطالبة بالحقوق ضعف وجبن وليس من الحياء في شيء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3055",
+   "sentences": [
+    "Ìgbaniníyànjú láti ní ìwà ìtìjú.",
+    "Ìtìjú jẹ́ oore fún ẹnì kọ̀ọ̀kan àti àwùjọ.",
+    "Fífi kíkọ ohun burúkú sílẹ̀, fífi gbangba ṣe ìmọ̀ràn àti bíbèèrè ẹ̀tọ́ jẹ́ àìlera àti ojo, kì í sì í ṣe ara ìtìjú rárá."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ìgbaniníyànjú láti ní ìwà ìtìjú.",
+    "Ìtìjú jẹ́ oore fún ẹnì kọ̀ọ̀kan àti àwùjọ.",
+    "Fífi kíkọ ohun burúkú sílẹ̀, fífi gbangba ṣe ìmọ̀ràn àti bíbèèrè ẹ̀tọ́ jẹ́ àìlera àti ojo, kì í sì í ṣe ara ìtìjú rárá."
+   ],
+   "backSentences": [
+    "Urging the adoption of the trait of modesty.",
+    "Modesty is good for the individual and society.",
+    "Leaving the denial of wrong, open advice and the demanding of rights is weakness and cowardice, and is nothing of modesty."
+   ],
+   "backTranslation": "Urging the adoption of the trait of modesty. Modesty is good for the individual and society. Leaving the denial of wrong, open advice and the demanding of rights is weakness and cowardice, and is nothing of modesty.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3056:sharh",
+   "hadith": "3056",
+   "field": "sharh",
+   "ar": "كان من دعاء النبي صلى الله عليه وسلم أنه كان يقول: (اللهم لك أسلمت) وانْقَدْتُ، (وبك آمنت) وصدقت وأقررت، (وعليك توكلت) وفوضت واعتمدت، (وإليك أنبت) ورجعت وأقبلت، (وبك خاصمت) وحاججت أعداءك، (اللهم إني أعوذ) وألتجئ (بعزتك) ومَنَعَتِك وغَلَبَتِك، (لا إله إلا أنت) ولا معبود بحق سواك، (أن تضلني) عن الهداية والتوفيق لرضاك، (أنت الحي الذي لا يموت) ولا يَفْنى، (والجن والإنس يموتون).",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3056",
+   "sentences": [
+    "Lára adua Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ni pé ó máa ń sọ pé: («اللهم لك أسلمت») mo sì tẹríba, («وبك آمنت») mo sì gbà gbọ́, mo sì jẹ́wọ́, («وعليك توكلت») mo sì fi lé Ọ lọ́wọ́, mo sì gbára lé Ọ, («وإليك أنبت») mo sì padà, mo sì kọjú sí Ọ, («وبك خاصمت») mo sì bá àwọn ọ̀tá Rẹ jiyàn, («اللهم إني أعوذ») mo sì sá di («بعزتك») àti ààbò Rẹ àti agbára Rẹ, («لا إله إلا أنت») kò sì sí ẹni tí a ń jọsìn fún ní òdodo yàtọ̀ sí Ọ, («أن تضلني») kúrò nínú ìmọ̀nà àti kòńgẹ́ ìyọ́nú Rẹ, («أنت الحي الذي لا يموت») tí kì í sì í parẹ́, («والجن والإنس يموتون»)."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Lára adua Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ni pé ó máa ń sọ pé: («اللهم لك أسلمت») mo sì tẹríba, («وبك آمنت») mo sì gbà gbọ́, mo sì jẹ́wọ́, («وعليك توكلت») mo sì fi lé Ọ lọ́wọ́, mo sì gbára lé Ọ, («وإليك أنبت») mo sì padà, mo sì kọjú sí Ọ, («وبك خاصمت») mo sì bá àwọn ọ̀tá Rẹ jiyàn, («اللهم إني أعوذ») mo sì sá di («بعزتك») àti ààbò Rẹ àti agbára Rẹ, («لا إله إلا أنت») kò sì sí ẹni tí a ń jọsìn fún ní òdodo yàtọ̀ sí Ọ, («أن تضلني») kúrò nínú ìmọ̀nà àti kòńgẹ́ ìyọ́nú Rẹ, («أنت الحي الذي لا يموت») tí kì í sì í parẹ́, («والجن والإنس يموتون»).",
+   "backSentences": [
+    "Of the supplication of the Prophet, peace and blessings of Allah be upon him, was that he used to say: («اللهم لك أسلمت») and I submitted, («وبك آمنت») and I believed and affirmed, («وعليك توكلت») and I entrusted and relied, («وإليك أنبت») and I returned and turned, («وبك خاصمت») and I argued against Your enemies, («اللهم إني أعوذ») and I take shelter («بعزتك») and Your protection and might, («لا إله إلا أنت») and there is none worshipped by right but You, («أن تضلني») from guidance and success in Your pleasure, («أنت الحي الذي لا يموت») and does not perish, («والجن والإنس يموتون»)."
+   ],
+   "backTranslation": "Of the supplication of the Prophet, peace and blessings of Allah be upon him, was that he used to say: («اللهم لك أسلمت») and I submitted, («وبك آمنت») and I believed and affirmed, («وعليك توكلت») and I entrusted and relied, («وإليك أنبت») and I returned and turned, («وبك خاصمت») and I argued against Your enemies, («اللهم إني أعوذ») and I take shelter («بعزتك») and Your protection and might, («لا إله إلا أنت») and there is none worshipped by right but You, («أن تضلني») from guidance and success in Your pleasure, («أنت الحي الذي لا يموت») and does not perish, («والجن والإنس يموتون»).",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اللهم لك أسلمت",
+    "وبك آمنت",
+    "وعليك توكلت",
+    "وإليك أنبت",
+    "وبك خاصمت",
+    "اللهم إني أعوذ",
+    "بعزتك",
+    "لا إله إلا أنت",
+    "أن تضلني",
+    "أنت الحي الذي لا يموت",
+    "والجن والإنس يموتون"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3056:benefits",
+   "hadith": "3056",
+   "field": "benefits",
+   "ar": [
+    "مشروعية تقديم الثناء على المسألة عند كل مطلوب.",
+    "وجوب التوكُّل على الله تعالى وحده وطلب الحفظ منه؛ لأنه مُتَّصف بصفات الكمال، فهو وحده الذي يُعتمد عليه، والخلق كلهم عاجزون ومنتهون إلى الموت، فهم ليسوا أهلًا للاعتماد عليهم.",
+    "التأسي بالنبي صلى الله عليه سلم في الدعاء بهذه الكلمات الجامعة المانعة التي تعبِّر عن صدق الإيمان وغاية اليقين.",
+    "قال السندي: قوله (أنت الحي) أي: فأنت الذي ينبغي به الاستعاذة لا غيرك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3056",
+   "sentences": [
+    "Jíjẹ́ òfin ṣíṣáájú ìyìn ṣíwájú ìbéèrè nínú gbogbo ohun tí a ń wá.",
+    "Jíjẹ́ dandan gbígbára lé Ọlọhun ti ọla Rẹ ga nìkan àti títọrọ ààbò lọ́dọ̀ Rẹ̀;",
+    "nítorí pé Ó ní àwọn ìròyìn pípé, nítorí náà Òun nìkan ni a ń gbára lé, gbogbo ẹ̀dá sì jẹ́ aláìlágbára, wọn yóò sì kú, nítorí náà wọn kò yẹ fún gbígbára lé.",
+    "Fífi Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ṣe àwòkọ́ṣe nínú ṣíṣe adua pẹ̀lú àwọn ọ̀rọ̀ tí ó kún tí ó sì pé wọ̀nyí, tí ó ń ṣàfihàn òdodo ìgbàgbọ́ àti òpin àmọ̀dájú.",
+    "As-Sindī sọ pé: ọ̀rọ̀ rẹ̀ («أنت الحي»), ìyẹn ni: Ìwọ ni Ẹni tí ó yẹ kí a máa wá ààbò lọ́dọ̀ Rẹ̀, kì í ṣe ẹlòmíràn."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": [
+    "Jíjẹ́ òfin ṣíṣáájú ìyìn ṣíwájú ìbéèrè nínú gbogbo ohun tí a ń wá.",
+    "Jíjẹ́ dandan gbígbára lé Ọlọhun ti ọla Rẹ ga nìkan àti títọrọ ààbò lọ́dọ̀ Rẹ̀; nítorí pé Ó ní àwọn ìròyìn pípé, nítorí náà Òun nìkan ni a ń gbára lé, gbogbo ẹ̀dá sì jẹ́ aláìlágbára, wọn yóò sì kú, nítorí náà wọn kò yẹ fún gbígbára lé.",
+    "Fífi Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, ṣe àwòkọ́ṣe nínú ṣíṣe adua pẹ̀lú àwọn ọ̀rọ̀ tí ó kún tí ó sì pé wọ̀nyí, tí ó ń ṣàfihàn òdodo ìgbàgbọ́ àti òpin àmọ̀dájú.",
+    "As-Sindī sọ pé: ọ̀rọ̀ rẹ̀ («أنت الحي»), ìyẹn ni: Ìwọ ni Ẹni tí ó yẹ kí a máa wá ààbò lọ́dọ̀ Rẹ̀, kì í ṣe ẹlòmíràn."
+   ],
+   "backSentences": [
+    "The legitimacy of putting praise before the request in every need.",
+    "The obligation of reliance on Allah the Exalted alone and of asking protection from Him;",
+    "because He has the attributes of perfection, so He alone is relied upon, and all creatures are incapable and end in death, so they are not worthy of being relied upon.",
+    "Following the Prophet, peace and blessings of Allah be upon him, in supplicating with these comprehensive, complete words that express truthful faith and the utmost certainty.",
+    "As-Sindi said: His saying («أنت الحي»), that is: You are the One with whom refuge should be sought, not anyone else."
+   ],
+   "backTranslation": "The legitimacy of putting praise before the request in every need. The obligation of reliance on Allah the Exalted alone and of asking protection from Him; because He has the attributes of perfection, so He alone is relied upon, and all creatures are incapable and end in death, so they are not worthy of being relied upon. Following the Prophet, peace and blessings of Allah be upon him, in supplicating with these comprehensive, complete words that express truthful faith and the utmost certainty. As-Sindi said: His saying («أنت الحي»), that is: You are the One with whom refuge should be sought, not anyone else.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.iman",
+    "s.nabi",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "أنت الحي"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3057:sharh",
+   "hadith": "3057",
+   "field": "sharh",
+   "ar": "سأل النبي صلى الله عليه وسلم ربه العلمَ والتوفيق للحق، وأن يُوفِّقه إلى امتثال ما أمر به وترك ما نهى عنه، وأن يعفه عن كل ما حرَّم عليه فيما يتعلق بجميع المحارم التي حرَّمها عز وجل ، وسأله كذلك الغنى عن الخلق، بحيث لا يفتقر إلى أحد سوى ربَّه عز وجل .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3057",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, tọrọ lọ́wọ́ Olúwa rẹ̀ ìmọ̀ àti kòńgẹ́ òdodo, kí Ó ṣe é ní kòńgẹ́ láti tẹ̀lé ohun tí Ó pa láṣẹ àti láti fi ohun tí Ó kọ̀ sílẹ̀, kí Ó sì pa á mọ́ kúrò nínú gbogbo ohun tí Ó ṣe ní èèwọ̀ fún un nínú gbogbo àwọn ohun èèwọ̀ tí Òun, ti O gbọnngbọn, ṣe ní èèwọ̀, ó sì tún tọrọ lọ́wọ́ Rẹ̀ ìrọ̀rọ̀ kúrò lọ́dọ̀ àwọn ẹ̀dá, kí ó má baà nílò ẹnikẹ́ni yàtọ̀ sí Olúwa rẹ̀, ti O gbọnngbọn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, tọrọ lọ́wọ́ Olúwa rẹ̀ ìmọ̀ àti kòńgẹ́ òdodo, kí Ó ṣe é ní kòńgẹ́ láti tẹ̀lé ohun tí Ó pa láṣẹ àti láti fi ohun tí Ó kọ̀ sílẹ̀, kí Ó sì pa á mọ́ kúrò nínú gbogbo ohun tí Ó ṣe ní èèwọ̀ fún un nínú gbogbo àwọn ohun èèwọ̀ tí Òun, ti O gbọnngbọn, ṣe ní èèwọ̀, ó sì tún tọrọ lọ́wọ́ Rẹ̀ ìrọ̀rọ̀ kúrò lọ́dọ̀ àwọn ẹ̀dá, kí ó má baà nílò ẹnikẹ́ni yàtọ̀ sí Olúwa rẹ̀, ti O gbọnngbọn.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, asked his Lord for knowledge and success in reaching the truth, that He grant him success in carrying out what He commanded and leaving what He forbade, that He keep him chaste from all that He made unlawful for him regarding all the forbidden things that He, the Mighty and Majestic, made unlawful, and he also asked Him for independence from the creation, so that he would not need anyone other than his Lord, the Mighty and Majestic."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, asked his Lord for knowledge and success in reaching the truth, that He grant him success in carrying out what He commanded and leaving what He forbade, that He keep him chaste from all that He made unlawful for him regarding all the forbidden things that He, the Mighty and Majestic, made unlawful, and he also asked Him for independence from the creation, so that he would not need anyone other than his Lord, the Mighty and Majestic.",
+   "glossaryTerms": [
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3057:benefits",
+   "hadith": "3057",
+   "field": "benefits",
+   "ar": [
+    "الخضوع إلى الله واللجوء إليه في كل الأحوال.",
+    "أن النبي -صلى الله عليه وسلم- لا يملك لنفسه نفعًا ولا ضرًّا، وأن الذي يملك ذلك هو الله.",
+    "إبطال التعلَّق بالأولياء والصالحين في جلب المنافع ودفع المضار.",
+    "حاجة النفس إلى مكارم الأخلاق؛ لتستقيم على أمر الله، ولتخاف عقابه وترجو رحمته.",
+    "وجوب التزام التقوى.",
+    "الكف عن مباشرة المعصية، وإن كان المكلف قد عزم على فعلها.",
+    "شرف هذه الخصال: الهدى والتقى والعفاف والغنى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3057",
+   "sentences": [
+    "Ìtẹríba fún Ọlọhun àti sísá di I nínú gbogbo ipò.",
+    "Pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kò ní agbára àǹfààní tàbí ìnira fún ara rẹ̀, àti pé Ẹni tí ó ní ìyẹn ni Ọlọhun.",
+    "Títako síso ọkàn mọ́ àwọn ààyò Ọlọhun àti àwọn ẹni rere fún mímú àǹfààní wá àti lílé ìnira lọ.",
+    "Bí ẹ̀mí ṣe nílò àwọn ìwà ọlọ́lá;",
+    "kí ó lè dúró ṣinṣin lórí àṣẹ Ọlọhun, kí ó bẹ̀rù ìyà Rẹ̀, kí ó sì retí àánú Rẹ̀.",
+    "Jíjẹ́ dandan dídi ìbẹ̀rù Ọlọhun mú.",
+    "Ṣíṣẹ́ra fún dídá ẹ̀ṣẹ̀, bí ẹni tí a là lẹ́rù tilẹ̀ ti pinnu láti ṣe é.",
+    "Ọlá àwọn ìwà wọ̀nyí: «الهدى والتقى والعفاف والغنى»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Ìtẹríba fún Ọlọhun àti sísá di I nínú gbogbo ipò.",
+    "Pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kò ní agbára àǹfààní tàbí ìnira fún ara rẹ̀, àti pé Ẹni tí ó ní ìyẹn ni Ọlọhun.",
+    "Títako síso ọkàn mọ́ àwọn ààyò Ọlọhun àti àwọn ẹni rere fún mímú àǹfààní wá àti lílé ìnira lọ.",
+    "Bí ẹ̀mí ṣe nílò àwọn ìwà ọlọ́lá; kí ó lè dúró ṣinṣin lórí àṣẹ Ọlọhun, kí ó bẹ̀rù ìyà Rẹ̀, kí ó sì retí àánú Rẹ̀.",
+    "Jíjẹ́ dandan dídi ìbẹ̀rù Ọlọhun mú.",
+    "Ṣíṣẹ́ra fún dídá ẹ̀ṣẹ̀, bí ẹni tí a là lẹ́rù tilẹ̀ ti pinnu láti ṣe é.",
+    "Ọlá àwọn ìwà wọ̀nyí: «الهدى والتقى والعفاف والغنى»."
+   ],
+   "backSentences": [
+    "Submission to Allah and resorting to Him in all states.",
+    "That the Prophet, peace and blessings of Allah be upon him, has no power to benefit or harm himself, and that the One who has that power is Allah.",
+    "Invalidating attachment to saints and righteous people for bringing benefits and warding off harms.",
+    "The soul's need for noble morals;",
+    "so that it keeps upright upon the command of Allah, fears His punishment and hopes for His mercy.",
+    "The obligation of holding to piety.",
+    "Refraining from committing sin, even if the accountable person had resolved to do it.",
+    "The honour of these traits: «الهدى والتقى والعفاف والغنى»."
+   ],
+   "backTranslation": "Submission to Allah and resorting to Him in all states. That the Prophet, peace and blessings of Allah be upon him, has no power to benefit or harm himself, and that the One who has that power is Allah. Invalidating attachment to saints and righteous people for bringing benefits and warding off harms. The soul's need for noble morals; so that it keeps upright upon the command of Allah, fears His punishment and hopes for His mercy. The obligation of holding to piety. Refraining from committing sin, even if the accountable person had resolved to do it. The honour of these traits: «الهدى والتقى والعفاف والغنى».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "الهدى والتقى والعفاف والغنى"
+   ],
+   "keptMore": [
+    {
+     "ar": "الهدى والتقى والعفاف والغنى",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3058:benefits",
+   "hadith": "3058",
+   "field": "benefits",
+   "ar": [
+    "استحباب توديع المسافر، كما صنع رسول الله -صلى الله عليه وسلم-.",
+    "حرص أصحاب رسول الله -صلى الله عليه وسلم- على هديه في أمورهم كلها.",
+    "استحباب دعاء المسلم لأخيه المسلم في كافة أحواله، سواء كان بظهر الغيب أو في وجهه.",
+    "أعظم ما يملك المرء في حياته ويخشى ضياعه هو الدين.",
+    "تمنِّي المسلم لأخيه خاتمة الخير كما يتمنى لنفسه أن يختم له بعمل صالح.",
+    "أن الخاتمة الحسنة منوطة بالتزام التقوى والمحافظة على الأمانات الشرعية.",
+    "التوفيق بيد الله -تعالى-، فعلى المسلم أن يطلب ذلك بتحري أسبابه وقرع بابه.",
+    "استحباب توديع ولي الأمر جيشه عند الذهاب للقتال وتوصيته بمثل هذه الكلمات السابقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3058",
+   "sentences": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti dágbére fún arìnrìn-àjò, gẹ́gẹ́ bí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ti ṣe.",
+    "Ìtara àwọn alábàárìn Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, lórí ìlànà rẹ̀ nínú gbogbo ọ̀rọ̀ wọn.",
+    "Jíjẹ́ ohun tí a fẹ́ràn kí Musulumi ṣe adua fún arákùnrin rẹ̀ Musulumi nínú gbogbo ipò rẹ̀, yálà ní ẹ̀yìn rẹ̀ tàbí ní ojú rẹ̀.",
+    "Ohun tí ó tóbi jùlọ tí ènìyàn ní nínú ìgbésí ayé rẹ̀ tí ó sì ń bẹ̀rù pípàdánù rẹ̀ ni ẹ̀sìn.",
+    "Kí Musulumi fẹ́ ìparí rere fún arákùnrin rẹ̀ gẹ́gẹ́ bí ó ti ń fẹ́ fún ara rẹ̀ kí a fi iṣẹ́ rere parí ìgbésí ayé rẹ̀.",
+    "Pé ìparí rere sinmi lórí dídi ìbẹ̀rù Ọlọhun mú àti ṣíṣọ́ àwọn àgbàfipamọ́ ti Sharia.",
+    "Kòńgẹ́ wà lọ́wọ́ Ọlọhun ti ọla Rẹ ga, nítorí náà ó yẹ kí Musulumi wá a nípa títọpa àwọn ọ̀nà rẹ̀ àti kíkan ilẹ̀kùn rẹ̀.",
+    "Jíjẹ́ ohun tí a fẹ́ràn kí olórí dágbére fún ọmọ ogun rẹ̀ nígbà tí wọ́n bá ń lọ jagun, kí ó sì gbà wọ́n níyànjú pẹ̀lú irú àwọn ọ̀rọ̀ ìṣáájú wọ̀nyí."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti dágbére fún arìnrìn-àjò, gẹ́gẹ́ bí Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, ti ṣe.",
+    "Ìtara àwọn alábàárìn Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a, lórí ìlànà rẹ̀ nínú gbogbo ọ̀rọ̀ wọn.",
+    "Jíjẹ́ ohun tí a fẹ́ràn kí Musulumi ṣe adua fún arákùnrin rẹ̀ Musulumi nínú gbogbo ipò rẹ̀, yálà ní ẹ̀yìn rẹ̀ tàbí ní ojú rẹ̀.",
+    "Ohun tí ó tóbi jùlọ tí ènìyàn ní nínú ìgbésí ayé rẹ̀ tí ó sì ń bẹ̀rù pípàdánù rẹ̀ ni ẹ̀sìn.",
+    "Kí Musulumi fẹ́ ìparí rere fún arákùnrin rẹ̀ gẹ́gẹ́ bí ó ti ń fẹ́ fún ara rẹ̀ kí a fi iṣẹ́ rere parí ìgbésí ayé rẹ̀.",
+    "Pé ìparí rere sinmi lórí dídi ìbẹ̀rù Ọlọhun mú àti ṣíṣọ́ àwọn àgbàfipamọ́ ti Sharia.",
+    "Kòńgẹ́ wà lọ́wọ́ Ọlọhun ti ọla Rẹ ga, nítorí náà ó yẹ kí Musulumi wá a nípa títọpa àwọn ọ̀nà rẹ̀ àti kíkan ilẹ̀kùn rẹ̀.",
+    "Jíjẹ́ ohun tí a fẹ́ràn kí olórí dágbére fún ọmọ ogun rẹ̀ nígbà tí wọ́n bá ń lọ jagun, kí ó sì gbà wọ́n níyànjú pẹ̀lú irú àwọn ọ̀rọ̀ ìṣáájú wọ̀nyí."
+   ],
+   "backSentences": [
+    "The recommendation of bidding farewell to the traveller, as the Messenger of Allah, peace and blessings of Allah be upon him, did.",
+    "The eagerness of the Companions of the Messenger of Allah, peace and blessings of Allah be upon him, for his guidance in all their matters.",
+    "The recommendation of a Muslim's supplicating for his Muslim brother in all his states, whether in his absence or to his face.",
+    "The greatest thing a person possesses in his life and fears to lose is religion.",
+    "The Muslim's wishing for his brother a good ending, as he wishes for himself to be ended with a righteous deed.",
+    "That a good ending depends on holding to piety and keeping the trusts of the Sharia.",
+    "Success is in the hand of Allah the Exalted, so the Muslim should seek it by pursuing its means and knocking at its door.",
+    "The recommendation of the ruler's bidding farewell to his army when going to fight and advising it with words like these."
+   ],
+   "backTranslation": "The recommendation of bidding farewell to the traveller, as the Messenger of Allah, peace and blessings of Allah be upon him, did. The eagerness of the Companions of the Messenger of Allah, peace and blessings of Allah be upon him, for his guidance in all their matters. The recommendation of a Muslim's supplicating for his Muslim brother in all his states, whether in his absence or to his face. The greatest thing a person possesses in his life and fears to lose is religion. The Muslim's wishing for his brother a good ending, as he wishes for himself to be ended with a righteous deed. That a good ending depends on holding to piety and keeping the trusts of the Sharia. Success is in the hand of Allah the Exalted, so the Muslim should seek it by pursuing its means and knocking at its door. The recommendation of the ruler's bidding farewell to his army when going to fight and advising it with words like these.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -3325,6 +3793,10 @@
   {
    "id": "3042:sharh",
    "reason": "Sentence 4 quotes «ولا يحل له أن يقيم عنده حتى يؤثمه», Muslim's wording of the hadith's second narration, not word for word the narration in our data (two words changed): it is neither the hadith's own words (nearOwn) nor another hadith with a number; decision 37: left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3058:sharh",
+   "reason": "Sentence 1 quotes, in parentheses, «إذا ودع رجلا» and «أخذ بيده فلا يدعها», the words of another narration («وهذا ما جاء في بعض الروايات»), a hadith with no number in our data: translating them would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
