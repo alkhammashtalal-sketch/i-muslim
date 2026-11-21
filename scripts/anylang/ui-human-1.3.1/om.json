@@ -2,7 +2,7 @@
  "_meta": {
   "lang": "om",
   "name": "Oromo",
-  "batch": 10,
+  "batch": 11,
   "source": "AI translation (Sonnet 5.5, medium) 1.3.1, add231 §2",
   "status": "pending-opus-review",
   "glossary": "QuranEnc meanings of the language",
@@ -813,7 +813,9 @@
   "privacyMosques": "Bakka tilmaamaa qofa ergina, kiloomeetira tokko naannoo, masjiidota fageenyaan bilbila kee irratti tartiibsina. Kallattiin appii kaartaa kee keessatti banama.",
   "openAppleMaps": "Apple Maps bani",
   "sourceAppleMaps": "Madda: Apple Maps",
-  "appleMapsLink": "Apple Maps"
+  "appleMapsLink": "Apple Maps",
+  "appleDirectionsTo": "Kallattii Apple Maps gara {m}",
+  "privacyMosquesApple": "Bakki tilmaamaa, nannoo kiloomeetira tokko, yeroo barbaadde Apple Maps itti ergama, nu hin ga'u. Masjiidota fageenyaan bilbila kee irratti tartiibsina, kallattiin Google Maps yookaan Apple Maps keessatti banama."
  },
  "web/src/v2/answer/strings.ts#ANSWER": {
   "ayatGroup": "Aayaatni deebii keessa",
@@ -2020,6 +2022,309 @@
   "sameReading": "Barreeffamni lamaanii barreeffamaan qofa adda; qiraa'ni tokko",
   "prev": "Duraa",
   "next": "Itti aanu",
-  "prevLabel": "Duraa, jecha {n} {m} keessaa"
+  "prevLabel": "Duraa, jecha {n} {m} keessaa",
+  "nextLabel": "Itti aanu, jecha {n} {m} keessaa",
+  "back": "Gara aayaatti deebi'i",
+  "tajweedBy": "Halluu Tajwiid: QUL (Quranic Universal Library)",
+  "meaningBy": "Hiika jechootaa: QuranWBW, QUL tiin",
+  "meaningByQf": "Hiika jechootaa irraa",
+  "ayahLabel": "Aayaa {n} {name} keessaa, tafsiiraaf altokko lama tuqi",
+  "switchLabel": "Tajwiid halluu qabu",
+  "switchHint": "«Fuula» mushaf Hafs keessatti, fi aayaa fuula isaa keessatti, seera tajwiidaatiin halluu godha. Dubbisuun halluu hin qabu yoo cufamee.",
+  "keyTitle": "Furtuu halluu",
+  "ayahName": "Aayaa {n} {name} keessaa",
+  "listenHint": "Qiraa'a qiraa'aa sagalee isaatiin dhaggeeffachuuf, button «{listen}» fayyadami."
+ },
+ "web/src/anylang/strings.ts#ANYLANG": {
+  "mtReport": "Hiika makiinaa — dogoggora nutti himi",
+  "mark": "Hiika makiinaan",
+  "supportLang": "Afaan deeggarsaa",
+  "supportHelp": "Afaan hiika namaa hiika Qur'aanaa fi hadiisotaa, barreeffama Arabaa bira agarsiifamu.",
+  "sacredLine": "Barreeffamni aayaa yookaan hadiisaa gonkumaa makiinaan hin hiikamu: Arabiffaadhaan, hiika namaa dhiyoo {lang} wajjin agarsiifama.",
+  "inMyLang": "Afaan kootiin agarsiisi",
+  "translating": "Amma hiikaa jira",
+  "laterEnglish": "Amma Ingiliffaan agarsiifama; afaan kee dhiyootti ni dhufa.",
+  "uiArriving": "Interfeesiin afaan keetii hiikamaa jira; hanga dhufutti Ingiliffaan mul'ata.",
+  "tier": "Sadarkaa: {tier}"
+ },
+ "web/src/components/about-strings.ts#ABOUT": {
+  "lead": "Appiin Muslim barreeffama Qur'aana Ulfina Qabeessaa fi Sunnaa Nabiyyii maddoota mirkanaa'an irraa, qubeedhaan qubee, wabii fi linkii isaanii wajjin, waan guyyaa kee si gargaaru wajjin si agarsiisa.",
+  "featuresTitle": "Appii keessatti",
+  "features.ask.name": "Gaafadhu",
+  "features.ask.text": "Waa'ee Islaamaa, utubaalee isaa fi ibaadaa isaa, barreeffamaa yookaan sagaleedhaan gaafadhu. Appiin barreeffama mirkanaa'e wabii isaa wajjin agarsiisa, wanta fatwaa barbaadu hundas aangoo ogummaa qabuuf ergama.",
+  "features.quran.name": "Mushaf",
+  "features.quran.text": "Qur'aana Ulfina Qabeessaa suuraa fi fuulaan. Aayaa hundaaf: Tafsiir al-Muyassar, Tafsiir al-Sa'dii fi Tafsiir Ibn Kasiir Arabiffaadhaan, fi hiika isaa afaan keetiin; fi, yoo sarvarri keenya kennuu danda'e, Tafsiir Ibn Kasiir (gabaabsame) Ingiliffaan Quran Foundation irraa.",
+  "features.listen.name": "Qiraa'aa",
+  "features.listen.text": "Suuraa yookaan aayaa sagalee qiraa'ota mp3quran.net irraa dhaggeeffadhu, suuraa yookaan Qur'aana guutuu buufadhu interneetii malee dhaggeeffachuuf.",
+  "features.hadith.name": "Hadiisa",
+  "features.hadith.text": "Hadiisni hundi fuula mataa isaa Ensaayiklopiidiyaa Hadiisa Nabiyyii Hiikaman irraa qaba: barreeffama isaa, sadarkaa fi madda, ibsa fi faayidaa isaa, fi hiika isaanii afaan keetiin ensaayiklopiidiyaan yoo hiikee.",
+  "features.day.name": "Kaardiiwwan har'aa",
+  "features.day.text": "Fuula mana irratti: guyyaa Hijrii fi Giriigoorii yeroo itti aanu fi hadiisa isaa jalatti, aayaa guyyaa, fi hadiisa guyyaa Sahiih al-Bukhaariitii yookaan Sahiih Muslim irraa. Samiin kaardii guyyaa fi mataa fuulaa yeroo guyyaa hordofa, faayaa qofaaf.",
+  "features.prayer.name": "Salaata",
+  "features.prayer.text": "Yeroo salaataa bakka keetiif, mala herregaa durtii biyya keetiin, kan jijjiiruu dandeessu, yeroo salaatni of-tuuluu itti hin salaatamne mallatteeffamee yeroo ati keessa jirtu; kallattii qiblaa kompaasii bilbila keetiin; fi masjiidota naannoo kee.",
+  "features.adhkar.name": "Adhkaaraa fi tasbiih",
+  "features.adhkar.text": "Adhkaara ganamaa, galgalaa, salaataa fi kan biraa, barreeffama isaanii Qur'aana Ulfina Qabeessaa fi Ensaayiklopiidiyaa Hadiisa Nabiyyii Hiikaman irraa; adhkaara yeroo hundaaf; fi lakkaa'aa tasbiihaa.",
+  "features.calendar.name": "Kaalaandarii",
+  "features.calendar.text": "Ji'a Hijrii kaalaandarii Umm al-Qura tiin, guyyoota soomuun itti filatamu wajjin, fi yeroowwan hadiisa isaanii wajjin.",
+  "features.goals.name": "Kaayyoowwan koo",
+  "features.goals.text": "Kaayyoowwan ofiin filattu, lakkaa'iinsa guyyoota isaanii wajjin, fi «Salaatota shanan»: mallattoo salaata hundaaf fi lakkaa'iinsa guyyoota shanan hunda salaatte. Hundi meeshaa kee irratti qofa.",
+  "features.names.name": "Inni Allaahii",
+  "features.names.text": "Maqaa Allaahii guyyaa guyyaan fuula mana irratti; kaardiin isaa fuula isaa ragaa isaa wajjin Qur'aana Ulfina Qabeessaa yookaan Sunnaa irraa bana, achiis tarree Maqaalee Bareedoo hundaa.",
+  "features.salaf.name": "Jechoota Salafootaa",
+  "features.salaf.text": "Fuula mana irratti, interfeesii Arabiffaa qofaa keessatti: jecha gabaabaa Salafootaa guyyaa guyyaan, jechoota isaanii kitaabota durii al-Maktaba al-Shamila keessaa, eenyutu jedhe, kitaaba, qabeenya fi fuula, fi linkii fuulaa wajjin. Hin hiikamu, kanaaf afaan biraa keessatti hin mul'atu.",
+  "features.books.name": "Kitaabota Aqiidaa",
+  "features.books.text": "al-Usuul ath-Thalaatha, Shuruut as-Salaah, al-Qawaa'id al-Arba' fi Kitaab at-Tawhiid, akkuma al-Maktaba al-Shamila keessa jiran, linkii fuula hundaa wajjin.",
+  "features.starter.name": "As irraa jalqabi",
+  "features.starter.text": "Warra Islaamaaf haaraadhaaf: tarkaanfii gabaabaa kudhan, tokkoon tokkoon isaa gaaffii tokko maddoota mirkanaa'an irraa deebifame wajjin.",
+  "features.lessons.name": "Barnoota wudu'aa fi salaataa",
+  "features.lessons.text": "«Asii jalqabi» keessatti: «Wudu'a na barsiisi» fi «Salaata na barsiisi», tarkaanfii tarkaanfiidhaan bocaa fuula hin qabne wajjin, tarkaanfiin hundi barreeffama isaa Qur'aana Ulfina Qabeessaa yookaan Sunnaa irraa, wabii fi linkii isaa wajjin. Arabiffaa fi Ingiliffaan.",
+  "features.app.name": "Appii bilbilaa keessatti",
+  "features.app.text": "Widjeetii fuula mana: salaata itti aanu, yeroo har'aa, guyyaa, aayaa guyyaa, hadiisa guyyaa, tasbiih fi adhkaara. Akeekkachiisa yeroo salaata filatteef. Barreeffamni Qur'aanaa, Tafsiir al-Muyassar fi adhkaarri appii keessa jira, interneetii malee dubbisuuf.",
+  "mukhtasarNotHere": "Al-Mukhtasar {name} keessatti hin jiru."
+ },
+ "web/src/components/witness-strings.ts#WITNESS": {
+  "bar": "Madda",
+  "of": "Madda {i} {n} keessaa"
+ },
+ "web/src/config/suggestions.ts#SUGGESTIONS": {
+  "0": "Islaamni maali?",
+  "1": "Utubaaleen Islaamaa maali?",
+  "2": "Utubaaleen iimaanaa maali?",
+  "3": "Maaliif Allaahn namoota uume?"
+ },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Hajjii fi Umraa na barsiisi"
+ },
+ "web/src/lessons/prayer/meta.ts#META.title": {
+  "": "Salaata na barsiisi"
+ },
+ "web/src/lessons/wudu/meta.ts#META.title": {
+  "": "Wudu'a na barsiisi"
+ },
+ "web/src/lessons/strings.ts#LESSON_CARD": {
+  "lead": "Barnoota tarkaanfii tarkaanfiidhaan, tarkaanfiin hundi barreeffama irratti hundaa'e wajjin.",
+  "loading": "Barnoota fe'aa jira…"
+ },
+ "web/src/lessons/tajweed/info.ts#TAJWEED_META.title": {
+  "": "Barnoota Tajwiidaa"
+ },
+ "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS": {
+  "dir": "ltr",
+  "sectionsH": "Kutaalee",
+  "count": "Kutaa {n} {total} keessaa",
+  "prev": "Duraa",
+  "next": "Itti aanu",
+  "toList": "Kutaalee hunda",
+  "noteH": "Ibsa",
+  "pageRef": "Shamela, f. {p}",
+  "sourceH": "Madda",
+  "openBook": "Kitaaba Shamela irratti",
+  "readOn": "Fuulonni isaa {d} dubbifamaniiru",
+  "arabicOnly": "Barnoonni kun kan jalqabaa Arabiffaa akkuma madda isaa, appii keessatti hiika malee.",
+  "booksH": "Kitaabota Tajwiidaa Ingiliffaan",
+  "booksNote": "IslamHouse irraa, tokkoon tokkoon mata duree fi gumaacheessota isaa akka fuulli isaa kennetti.",
+  "chapterKind": "Kitaaba boqonnaa Tajwiidaa qabu",
+  "openIH": "IslamHouse irratti bani",
+  "missing": "Barreeffamni barnootaa gara kanatti hin jiru."
+ },
+ "web/src/listen/strings.ts#LISTEN": {
+  "listen": "Dhaggeeffadhu",
+  "stop": "Dhaabi",
+  "listenAyah": "Aayaa dhaggeeffadhu",
+  "listenMeaning": "Hiika dhaggeeffadhu",
+  "listenName": "Dhaggeeffadhu",
+  "ariaRecite": "Aayaa qiraa'aan qiraame dhaggeeffadhu",
+  "ariaSpeak": "Barreeffama kana sagalee meeshaa irraa dhaggeeffadhu",
+  "installVoice": "Sagalee {lang} Qindaa'ina keessatti kaa'i"
+ },
+ "web/src/mock/questions.ts#REFERRAL_Q": {
+  "": "Gaa'ila koo keessatti kana raawwachuun naaf eeyyamamaa?"
+ },
+ "web/src/mock/questions.ts#ABSTAIN_Q": {
+  "": "Hadiisa waa'ee fadhii Roobii naaf kenni"
+ },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Sagaleen kam yeroo salaataa si akeekkachiisu?",
+  "downloading": "Amma buufachaa jira",
+  "done": "Xumurame",
+  "later": "Yeroo kamiyyuu Qindaa'ina keessatti jijjiiruu dandeessa",
+  "silentNow": "Bilbilli kee callisaa yookaan Focus irra jira, kanaaf sagaleen hin dhaga'amu",
+  "silentMaybe": "Bilbilli kee callisaa yookaan Focus irra yoo jiraate, sagaleen hin dhaga'amu ta'a"
+ },
+ "web/src/native/alarm-strings.ts#ALARM_TEXT": {
+  "section": "Alaarmii",
+  "alarm": "Alaarmii Fajrii",
+  "alarmHint": "Guyyaa hundaa yeroo Fajrii ni dhaga'ama, bilbilli callisaa yookaan Focus keessa yoo jiraate illee.",
+  "scheduled": "Guyyoota {n} itti aanuuf kaa'ameera, ofumaa haaromfama.",
+  "sound": "Sagalee alaarmii",
+  "soundDefault": "Sagalee alaarmii idilee",
+  "soundAdhan": "Adhaana, altokko",
+  "adhanNote": "Adhaanni Fajrii altokko taphata, irra deebi'ee hin taphatu.",
+  "adhanFailed": "Adhaanni buufachuu hin xumurre, kanaaf sagaleen alaarmii idilee hanga xumuramutti hafa.",
+  "denied": "Alaarmiin appii kanaaf hin hayyamamne. Qindaa'ina bilbilaa keessatti hayyamuu dandeessa.",
+  "noPlace": "Duraan magaalaa kee filadhu, itti aansuun alaarmii banii.",
+  "error": "Alaarmiin amma kaa'amuu hin dandeenye.",
+  "stop": "Dhaabi",
+  "showCountdown": "Lakkaa'iinsa iskiriinii cufaa irratti agarsiisi",
+  "hideCountdown": "Lakkaa'iinsa dhoksi",
+  "countdownOn": "Lakkaa'iinsi {p} amma iskiriinii cufaa irra jira.",
+  "countdownOff": "Gochaaleen Jiraataa appii kanaaf Qindaa'ina keessatti cufameera.",
+  "countdownTooFar": "Salaatni itti aanu sa'aatii kudha lamaa ol fagoo dha, kanaaf lakkaa'iinsa booda agarsiisi.",
+  "countdownError": "Lakkaa'iinsi amma jalqabuu hin dandeenye.",
+  "replacesRamadan": "Lakkaa'iinsi Ramadaanaa amma iskiriinii cufaa irra jira; lakkaa'iinsi salaataa yoo agarsiifte bakka isaa fudhata."
+ },
+ "web/src/native/android/alert-channels.ts#ENTRY_TEXT": {
+  "title": "Kanaala mataa isaa akeekkachiisa yeroo salaataa",
+  "hint": "Akeekkachiisni yeroo salaatni shanan hundi jalqabu kanaala ulfina ol'aanaa mataa isaa irratti dhufa, kanaaf Hin Dhiphisin keessatti qindaa'ina meeshaa Muslim jalatti, «Yeroon salaataa jalqaba» jalatti dhiisuu dandeessa. Baatiin aduu, qooda guyyaa fi adhkaarri hin dabalataman.",
+  "channel": "Yeroon salaataa jalqaba"
+ },
+ "web/src/native/android/maps.ts#MOSQUE_WORD": {
+  "": "masjiida"
+ },
+ "web/src/native/android/strings.ts#ANDROID": {
+  "mapsNote": "Google Maps keessatti banama",
+  "autoSub": "Mallattoo appii irraa, fuula mana kee, yookaan mallattoo tuquu irraa",
+  "iconTitle": "Mallattoo appii irraa",
+  "iconBody": "Mallattoo Muslim tuqii qabi adhkaara ganamaa, galgalaa, imalaa fi rafuu ilaaluuf; tokko tuqi ni banama.",
+  "iconSteps.0": "Mallattoo Muslim tuqii qabi.",
+  "iconSteps.1": "Zikrii barbaaddu tuqi.",
+  "iconSteps.2": "Fuula mana keetti harkisi mallattoo mataa isaa ni argata.",
+  "homeTitle": "Fuula mana kee irratti",
+  "homeBody": "Yeroon fuula mana keetti dabaltu kamiyyuu mallattoo tokkoon isa banu ni argata.",
+  "homeSteps.0": "Yeroo Adhkaara keessaa bani.",
+  "homeSteps.1": "Zikrii jalatti \"Fuula mana irratti dabali\" tuqi.",
+  "homeSteps.2": "Dabaluu mirkaneessi.",
+  "nfcBody": "Akka mallattoo ofirraa fannisanii: konkolaataa keessatti yookaan siree kee bira maxxansi, bilbila dhiʼeessi, zikriin filatte ni banama. Mallattoon NFC kamiyyuu ni gaga'a.",
+  "nfcSteps.0": "Yeroo Adhkaara keessaa bani, itti aansuun \"Linkii mallattoo garagalchi\" tuqi.",
+  "nfcSteps.1": "Appii mallattoo NFC barreessu kamiyyuu bani, linkii barreessuu filadhu.",
+  "nfcSteps.2": "Linkii maxxansi, bilbila mallattoo irratti qabi.",
+  "nfcSteps.3": "Eegalee, bilbilli yeroo isa tuqetti zikriin ni banama.",
+  "nfcNeeds": "Bilbila NFC qabu, banameera, barbaada.",
+  "ourPart": "Mallattoo fi linkii ni qopheessina; ati wanta dabaltu filatta.",
+  "pin": "Fuula mana irratti dabali",
+  "copyLink": "Linkii mallattoo garagalchi",
+  "copied": "Linkiin garagalfameera",
+  "voiceMissing": "Bilbilli kee afaan kanaaf sagalee hin qabu. Qindaa'ina → Sirna → Afaan → Barreeffama gara sagaleetti → Injiinii Google → Daataa sagalee kaa'i keessatti kaa'i.",
+  "installVoice": "Sagalee kaa'i"
+ },
+ "web/src/native/app-icon-strings.ts#APP_ICON_TEXT": {
+  "section": "Mallattoo appii",
+  "hint": "Aayfoonii kee yeroo jijjiiramu beeksisa agarsiisa.",
+  "names.ornate": "Faayaa",
+  "names.classic": "Durtii",
+  "names.framed": "Ramaadhaan",
+  "names.ivory": "Alaaba",
+  "isDefault": "Durtii",
+  "error": "Mallattoon yeroo kanaa jijjiiramuu hin dandeenye."
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Yaadachiisa yeroowwan kaalaandarii",
+  "hint": "Galgala yeroo hundaa dura, {t} irratti, guyyaa kaalaandarii appii tiin",
+  "others": "Guyyoonni adii fi Wiixata fi Kamisni yaadachiisa mataa isaanii olitti qabu",
+  "line.ramadan": "Boru guyyaa jalqabaa Ramadaana, kaalaandarii tiin",
+  "line.lastTen": "Har'a halkan jalqabaa halkan kudhan dhumaa Ramadaanaa, kaalaandarii tiin",
+  "line.shawwal": "Boru irraa jalqabee yeroon guyyoota ja'a Shawwaal jalqaba, kaalaandarii tiin",
+  "line.dhulHijjah": "Boru guyyaa jalqabaa guyyoota kudhan Dhul-Hijjah, kaalaandarii tiin",
+  "line.arafah": "Boru guyyaa Arafaa, kaalaandarii tiin",
+  "line.tasua": "Boru Tasu'aa, saglaffaa Muharram, kaalaandarii tiin",
+  "line.ashura": "Boru Aashuuraa, kudhaffaa Muharram, kaalaandarii tiin"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
+ },
+ "web/src/native/share-text.ts#SHARE_STRINGS": {
+  "fromApp": "Appii Muslim irraa"
+ },
+ "web/src/quran/recitation-strings.ts#RECITATION": {
+  "listen": "Dhaggeeffadhu",
+  "listenAyah": "Aayaa dhaggeeffadhu",
+  "pause": "Dhaabi",
+  "resume": "Itti fufi",
+  "stop": "Dhaabi",
+  "offline": "Qiraa'aan walqunnamtii barbaada",
+  "failed": "Qiraa'aan amma taphachuu hin dandeenye",
+  "credit": "Qiraa'a: mp3quran.net",
+  "creditNamed": "{name} qiraa'e · mp3quran.net",
+  "reciter": "Qiraa'aa",
+  "nowAyah": "Aayaa {n}",
+  "wholeOnly": "Suuraa guutuu qofa, aayaalee hordofuu malee",
+  "wholeGroup": "Qiraa'a suuraa guutuu"
+ },
+ "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
+  "": "Fonteewwan fuula Mushaf irraa"
+ },
+ "web/src/quran/qf-strings.ts#QF_RECITATION_CREDIT": {
+  "": "{name} qiraa'e, irraa"
+ },
+ "web/src/quran/qf-strings.ts#QF_RECITERS_NOTE": {
+  "": "Qiraa'ota kana keessaa tokko tokko irraa"
+ },
+ "web/src/quran/qf-strings.ts#QF_NO_OFFLINE": {
+  "": "Qiraa'aan kun interneetiin qofa dhaga'amuu danda'a; qiraa'i isaa interneetii malee dhaggeeffachuuf hin buufatamu."
+ },
+ "web/src/v2/daily/arabic-marks.ts#QUOTE_IN_ARABIC": {
+  "": "Barreeffama Arabiffaa"
+ },
+ "web/src/v2/daily/names/strings-name-day.ts#NAME_DAY": {
+  "title": "Inni Allaahii",
+  "cardLabel": "Inni Allaahii: {name}",
+  "evidence": "Ragaa",
+  "meaningAyah": "Ragaa Qur'aanaa hiika isaaf, jechoota maqaa sanaaf miti",
+  "duaQuran": "Du'aa Qur'aana irraa",
+  "praiseQuran": "Galata Qur'aana irraa",
+  "duaSunnah": "Du'aa yookaan zikrii Sunnaa irraa",
+  "moreTafsir": "Kan hafe {name} aayaa kana irratti",
+  "madeHeading": "Ibsi barnootaa appiin qopheesse, ulama'onni irraa hin fudhatamne",
+  "inArabic": "Ibsi Arabiffaan argama",
+  "more": "Dabalata waa'ee maqaa kanaa",
+  "prev": "Maqaa duraa",
+  "next": "Maqaa itti aanu",
+  "allNames": "Maqaalee hundaa",
+  "orderIntro": "Asitti tartiiba kaardii guyyaa «Inni Allaahii» hordofu, galmee {n} keessatti, tokkoon tokkoon isaa fuula mataa isaa bana; dhuma irratti, dabalataa kaardii keessa hin jirre.",
+  "appendixTitle": "Maqaalee walitti hidhaman, yookaan lakkaa'insi isaanii falmisiisu",
+  "appendixNote": "Yaada dabalataa",
+  "inBook": "Maqaan kun {book} keessatti",
+  "notInList": "Tarree {book} keessa hin jiru",
+  "meaningLabel": "Hiika:",
+  "easyLabel": "Dubbisa salphaa:",
+  "deepLabel": "Dubbisa gadi fageenya qabu:",
+  "share": "Qoodi",
+  "shareTitle": "Maqaa akka fakkiitti qoodi",
+  "shareAlt": "Fakkii «{name}» ragaa fi madda isaa wajjin"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Yaadachiisa qooda har'aatiif",
+  "when": "Daqiiqaa {n} {p} booda",
+  "afterWhich": "Salaata kam booda",
+  "note": "Yaadachiisa tasgabbaa'aa guyyaatti tokko; qooda kee bana",
+  "body": "Qooda har'aa, yeroo siif mijate kamiyyuu"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Kun yeroo walqunnamtii qabdu mul'ata."
+ },
+ "web/src/quran/mushaf/indopak-strings.ts#IP_STRINGS": {
+  "name": "Mushaf «Hafs Nastaaliiq» Kompleeksii Mootii Fahd irraa",
+  "line": "Barreeffama Hindii-Paakistaan — Hafs 'an 'Aasim",
+  "layout": "Fuulota 610, sararoota 15 tokkoon tokkoon, fuula faayilii Kompleeksii irratti.",
+  "failed": "Mushaf kun meeshaa kee irratti banamuu hin dandeenye. «Mushafoota» irraa deebitee buufadhu."
+ },
+ "web/src/quran/mushaf/package-strings.ts#PKG": {
+  "size": "Guddina {size}",
+  "preview": "Dursanii ilaali",
+  "previewHide": "Dursanii ilaaluu dhoksi",
+  "previewNote": "Fuula maxxansa kanaa interneetii irraa; homtuu meeshaa kee irra hin kuufamu.",
+  "previewOffline": "Dursanii ilaaluun interneetii barbaada.",
+  "download": "Buufadhu ({size})",
+  "progress": "Buufachaa jira… {got} {size} keessaa",
+  "progressLabel": "{name} buufachaa jira",
+  "cancel": "Buufachuu dhaabi",
+  "resume": "Buufachuu itti fufi",
+  "partial": "{got} {size} keessaa buufameera, kuufamaniiru.",
+  "retry": "Irra deebi'ii yaali",
+  "errIntegrity": "Faayiliin mallattoo appii keessa jiru wajjin wal hin gitne dhufe, kanaaf hin kuufamne, buufachuunis dhaabbateera.",
+  "errNetwork": "Buufachuun amma itti fufuu hin dandeenye. Wanti dhufe kuufameera; yeroo feetetti itti fufi.",
+  "errOffline": "Amma walqunnamtiin hin jiru, buufachuun interneetii barbaada.",
+  "errQuota": "Meeshaan kee maxxansa kanaaf iddoo hin qabu.",
+  "errStorage": "Meeshaa kee irratti olkaa'amuu hin dandeenye."
  }
 }

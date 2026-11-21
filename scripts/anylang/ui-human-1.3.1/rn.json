@@ -2,7 +2,7 @@
  "_meta": {
   "lang": "rn",
   "name": "Kirundi",
-  "batch": 10,
+  "batch": 11,
   "source": "AI translation (Sonnet 5.5, medium) 1.3.1, add231 §2",
   "status": "pending-opus-review",
   "glossary": "QuranEnc meanings of the language",
@@ -813,7 +813,9 @@
   "privacyMosques": "Twohereza gusa ahantu hagereranijwe, hafi y'ikilometero kimwe, tugatunganya imisigiti hakurikijwe intera kuri telefone yawe. Inzira zifungurwa muri porogaramu yawe y'amakarita.",
   "openAppleMaps": "Fungura Apple Maps",
   "sourceAppleMaps": "Isoko: Apple Maps",
-  "appleMapsLink": "Apple Maps"
+  "appleMapsLink": "Apple Maps",
+  "appleDirectionsTo": "Inzira za Apple Maps zijana kuri {m}",
+  "privacyMosquesApple": "Aho uri hagereranijwe, hafi y'ikilometero kimwe, hajana kuri Apple Maps iyo ushakisha, kandi ntitugeraho. Dutunganya imisigiti hakurikijwe intera kuri telefone yawe, kandi inzira zifungurwa muri Google Maps canke Apple Maps."
  },
  "web/src/v2/answer/strings.ts#ANSWER": {
   "ayatGroup": "Aya mu gisubizo",
@@ -2020,6 +2022,309 @@
   "sameReading": "Inyandiko zombi zitandukana mu kwandika gusa; ugusoma ni kumwe",
   "prev": "Iyabanje",
   "next": "Ikurikira",
-  "prevLabel": "Rwabanje, ijambo {n} rya {m}"
+  "prevLabel": "Rwabanje, ijambo {n} rya {m}",
+  "nextLabel": "Ikurikira, ijambo {n} rya {m}",
+  "back": "Subira kuri aya",
+  "tajweedBy": "Amabara ya Tajweed: QUL (Quranic Universal Library)",
+  "meaningBy": "Ibisobanuro vy'amajambo: QuranWBW, biciye kuri QUL",
+  "meaningByQf": "Ibisobanuro vy'amajambo biva kuri",
+  "ayahLabel": "Aya {n} ya {name}, kanda kabiri ku tafsiri",
+  "switchLabel": "Tajweed y'amabara",
+  "switchHint": "Irashira amabara «Urupapuro» muri mushaf ya Hafs, n'aya mu rupapuro rwayo, ukurikije amategeko ya tajweed. Ugusoma nta mabara gufise iyo vyazimijwe.",
+  "keyTitle": "Ikimenyetso c'amabara",
+  "ayahName": "Aya {n} ya {name}",
+  "listenHint": "Kugira wumve ugusoma mu ijwi ry'umusomyi, koresha agakanda «{listen}»."
+ },
+ "web/src/anylang/strings.ts#ANYLANG": {
+  "mtReport": "Ubuhinduzi bwa mashini — tubwire ikosa",
+  "mark": "Ukuvuguruzwa na mashini",
+  "supportLang": "Ururimi rw'ubufasha",
+  "supportHelp": "Ururimi rw'ubuhinduzi bw'abantu bw'ibisobanuro vya Qur'an na hadisi vyerekanwa iruhande rw'inyandiko y'Icarabu.",
+  "sacredLine": "Inyandiko y'aya canke ya hadisi ntihinduzwa na mashini: irerekanwa mu Gicarabu, hamwe n'ubuhinduzi bw'umuntu bwegereye, mu {lang}.",
+  "inMyLang": "Yerekane mu rurimi rwanje",
+  "translating": "Turahindura ubu",
+  "laterEnglish": "Icongereza ni co cerekanywe ubu; ururimi rwawe ruzokurikira vuba.",
+  "uiArriving": "Interface y'ururimi rwawe iriko irahindurwa; Icongereza kiboneka gushika ishitse.",
+  "tier": "Urugero: {tier}"
+ },
+ "web/src/components/about-strings.ts#ABOUT": {
+  "lead": "Porogaramu Muslim ikwereka inyandiko za Qur'an Iyubahwa na Sunna y'Intumwa ziva mu masoko yemewe, inyuguti ku yindi, hamwe n'iyerekezo n'ihuza ryazo, hamwe n'ivyo bigufasha mu musi wawe.",
+  "featuresTitle": "Muri porogaramu",
+  "features.ask.name": "Baza",
+  "features.ask.text": "Baza ku Bwislamu, inkingi zabwo n'ugusenga kwabwo, mu kwandika canke ku ijwi. Porogaramu irerekana inyandiko yemewe n'iyerekezo ryayo, ikerekeza ico ari co cose gikeneye fatwa ku bafise ububasha.",
+  "features.quran.name": "Mushaf",
+  "features.quran.text": "Qur'an Iyubahwa ku sura no ku rupapuro. Kuri buri aya: Tafsiri al-Muyassar, Tafsiri al-Sa'di na Tafsiri Ibn Kathir mu Gicarabu, n'ibisobanuro vyayo mu rurimi rwawe; kandi, aho seriveri yacu itanga, Tafsiri Ibn Kathir (ngufi) mu Congereza ivuye kuri Quran Foundation.",
+  "features.listen.name": "Ugusoma Qur'an",
+  "features.listen.text": "Umviriza sura canke aya mu majwi y'abasomyi ava kuri mp3quran.net, kandi umanure sura canke Qur'an yose kugira wumviriza nta interineti.",
+  "features.hadith.name": "Hadisi",
+  "features.hadith.text": "Buri hadisi ifise urupapuro rwayo ruva muri Encyclopedia ya Hadisi z'Intumwa zahinduwe: inyandiko yayo, urugero n'isoko, ibisobanuro n'inyungu zayo, n'ubuhinduzi bwavyo mu rurimi rwawe aho encyclopedia yavyahinduye.",
+  "features.day.name": "Amakarata y'uyu musi",
+  "features.day.text": "Ku rupapuro rwa mbere: itariki ya Hijri n'iya Gregori hamwe n'igihe gikurikira na hadisi yaco munsi yaco, aya y'uyu musi, na hadisi y'uyu musi ivuye muri Sahih al-Bukhari canke Sahih Muslim. Ijuru ry'ikarata y'itariki n'iry'umutwe w'urupapuro rikurikira ibihe vy'umusi, nk'ubwiza gusa.",
+  "features.prayer.name": "Isengesho",
+  "features.prayer.text": "Ibihe vy'amasengesho kuri aho uri, hakurikijwe uburyo busanzwe bw'ukubara bw'igihugu cawe, ushobora guhindura, hamwe n'igihe isengesho ry'ubushake ridasengwa ryerekanwa ukiri muri co; icerekezo ca qibla na kompasi ya telefone yawe; n'imisigiti iri hafi yawe.",
+  "features.adhkar.name": "Adhkar na tasbih",
+  "features.adhkar.text": "Adhkar z'igitondo, iz'nimugoroba, iz'isengesho n'izindi, n'inyandiko zazo ziva muri Qur'an Iyubahwa na Encyclopedia ya Hadisi z'Intumwa zahinduwe; adhkar za buri gihe; n'igikoresho c'ukubara cya tasbih.",
+  "features.calendar.name": "Kalendari",
+  "features.calendar.text": "Ukwezi kwa Hijri ukurikije kalendari ya Umm al-Qura, hamwe n'imisi ugufunga bisabwa, n'ibihe hamwe na hadisi zavyo.",
+  "features.goals.name": "Intumbero zanje",
+  "features.goals.text": "Intumbero wihitiramwo, hamwe n'ukubara imisi yazo, na «Amasengesho atanu»: ikimenyetso kuri buri sengesho n'ukubara imisi wasenze yose atanu. Vyose kuri igikoresho cawe gusa.",
+  "features.names.name": "Ni Allah",
+  "features.names.text": "Izina rya Allah buri musi ku rupapuro rwa mbere; ikarata yaryo irafungura urupapuro rwaryo n'ibimenyetso vyaryo biva muri Qur'an Iyubahwa canke Sunna, kandi kuva aho urutonde rw'Amazina Meza yose.",
+  "features.salaf.name": "Amajambo y'Abasokuruza",
+  "features.salaf.text": "Ku rupapuro rwa mbere, mu rurimi rw'Icarabu gusa: ijambo rigufi ry'Abasokuruza buri musi, mu majambo yabo aturuka mu bitabo vya kera muri al-Maktaba al-Shamila, hamwe n'uwaryavuze, igitabo, umuzingo n'urupapuro, n'ihuza ry'urupapuro. Ntirihinduka, nka ntirigaragara mu zindi ndimi.",
+  "features.books.name": "Ibitabo vya akida",
+  "features.books.text": "al-Usul al-Thalatha, Shurut al-Salah, al-Qawa'id al-Arba' na Kitab al-Tawhid, nk'uko biri muri al-Maktaba al-Shamila, hamwe n'ihuza ry'urupapuro rwose.",
+  "features.starter.name": "Tangurira hano",
+  "features.starter.text": "Ku bashasha mu Bwislamu: intambwe cumi zigufi, buri imwe ni ikibazo kimwe gisubizwa kiva mu masoko yemewe.",
+  "features.lessons.name": "Amasomo ya wudu n'isengesho",
+  "features.lessons.text": "Muri «Tangurira hano»: «Nyigisha wudu» na «Nyigisha isengesho», intambwe ku ntambwe n'ishusho y'umuntu atagira mu maso, buri ntambwe n'inyandiko yayo iva muri Qur'an Iyubahwa canke Sunna, iyerekezo n'ihuza ryayo. Mu Gicarabu no mu Congereza.",
+  "features.app.name": "Muri porogaramu ya telefone",
+  "features.app.text": "Amawidjeti yo ku rupapuro rwa mbere: isengesho rikurikira, ibihe vy'uyu musi, itariki, aya y'uyu musi, hadisi y'uyu musi, tasbih na adhkar. Ukwibutsa igihe c'isengesho cose wahisemwo. Inyandiko ya Qur'an, Tafsiri al-Muyassar na adhkar biri muri porogaramu, kugira usome nta interineti.",
+  "mukhtasarNotHere": "Al-Mukhtasar ntiboneka mu {name}."
+ },
+ "web/src/components/witness-strings.ts#WITNESS": {
+  "bar": "Amasoko",
+  "of": "Isoko {i} kuri {n}"
+ },
+ "web/src/config/suggestions.ts#SUGGESTIONS": {
+  "0": "Ubwislamu ni iki?",
+  "1": "Inkingi z'Ubwislamu ni izihe?",
+  "2": "Inkingi z'ukwemera ni izihe?",
+  "3": "Kubera iki Allah yaremye abantu?"
+ },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Nyigisha Hajj na Umrah"
+ },
+ "web/src/lessons/prayer/meta.ts#META.title": {
+  "": "Nyigisha isengesho"
+ },
+ "web/src/lessons/wudu/meta.ts#META.title": {
+  "": "Nyigisha wudu"
+ },
+ "web/src/lessons/strings.ts#LESSON_CARD": {
+  "lead": "Isomo intambwe ku ntambwe, buri ntambwe n'inyandiko ishingiyeho.",
+  "loading": "Turakura isomo…"
+ },
+ "web/src/lessons/tajweed/info.ts#TAJWEED_META.title": {
+  "": "Amasomo ya Tajweed"
+ },
+ "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS": {
+  "dir": "ltr",
+  "sectionsH": "Ibice",
+  "count": "Igice {n} kuri {total}",
+  "prev": "Iyabanje",
+  "next": "Ikurikira",
+  "toList": "Ibice vyose",
+  "noteH": "Igisobanuro",
+  "pageRef": "Shamela, urup. {p}",
+  "sourceH": "Isoko",
+  "openBook": "Igitabo kuri Shamela",
+  "readOn": "Impapuro zaco zasomwe {d}",
+  "arabicOnly": "Isomo ni inyandiko y'Icarabu y'ukuri nk'uko iri mu soko yaryo, nta buhinduzi muri porogaramu.",
+  "booksH": "Ibitabo vya Tajweed mu Congereza",
+  "booksNote": "Biva kuri IslamHouse, buri kimwe n'umutwe waco n'abagikozeko nk'uko urupapuro rwaco rubivuga.",
+  "chapterKind": "Igitabo gifise igice kuri tajweed",
+  "openIH": "Fungura kuri IslamHouse",
+  "missing": "Inyandiko y'amasomo ntiri muri iri capwa."
+ },
+ "web/src/listen/strings.ts#LISTEN": {
+  "listen": "Umviriza",
+  "stop": "Hagarika",
+  "listenAyah": "Umviriza aya",
+  "listenMeaning": "Umviriza ibisobanuro",
+  "listenName": "Umviriza",
+  "ariaRecite": "Umviriza aya, isomwe n'umusomyi",
+  "ariaSpeak": "Umviriza iyi nyandiko mu ijwi ry'igikoresho",
+  "installVoice": "Shiramwo ijwi rya {lang} mu Magenamiterere"
+ },
+ "web/src/mock/questions.ts#REFERRAL_Q": {
+  "": "Biremewe ko nkora ibi mu bukwe bwanje?"
+ },
+ "web/src/mock/questions.ts#ABSTAIN_Q": {
+  "": "Mpa hadisi ku mpera z'Ukuwa Gatatu"
+ },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Ni ijwi irihe ryokwibutsa igihe c'isengesho?",
+  "downloading": "Turamanura ubu",
+  "done": "Vyarangiye",
+  "later": "Urashobora kubihindura igihe cose mu Magenamiterere",
+  "silentNow": "Telefone yawe iceceka canke iri muri Focus, nka ijwi ntirizokwumvikana",
+  "silentMaybe": "Niba telefone yawe iceceka canke iri muri Focus, ijwi rishobora kutumvikana"
+ },
+ "web/src/native/alarm-strings.ts#ALARM_TEXT": {
+  "section": "Alamu",
+  "alarm": "Alamu ya Fajr",
+  "alarmHint": "Irakora ku gihe ca Fajr buri musi, n'iyo telefone iceceka canke iri muri Focus.",
+  "scheduled": "Yashizweho imisi {n} ikurikira, kandi yisubiriza yonyene.",
+  "sound": "Ijwi rya alamu",
+  "soundDefault": "Ijwi risanzwe rya alamu",
+  "soundAdhan": "Adhan, rimwe",
+  "adhanNote": "Adhan ya Fajr irakina rimwe kandi ntisubira.",
+  "adhanFailed": "Adhan ntirarangira gukururwa, nka ijwi risanzwe rya alamu rirakomeza gushika rirangiye.",
+  "denied": "Alamu ntiziremewe kuri iyi porogaramu. Urashobora kuzemera mu Magenamiterere ya telefone.",
+  "noPlace": "Banza uhitemwo umugi wawe, hanyuma ufungure alamu.",
+  "error": "Alamu ntiyashobotse gushirwaho ubu.",
+  "stop": "Hagarika",
+  "showCountdown": "Erekana ukubara kuri Lock Screen",
+  "hideCountdown": "Hisha ukubara",
+  "countdownOn": "Ukubara gushika {p} kuri kuri Lock Screen ubu.",
+  "countdownOff": "Live Activities zazimijwe kuri iyi porogaramu mu Magenamiterere.",
+  "countdownTooFar": "Isengesho rikurikira riri kure kurusha amasaha cumi n'abiri, nka erekana ukubara nyuma.",
+  "countdownError": "Ukubara ntiwashobotse gutangura ubu.",
+  "replacesRamadan": "Ukubara kwa Ramadan kuri kuri Lock Screen ubu; ukubara kw'isengesho gufata ikibanza caco nimba ukwerekana."
+ },
+ "web/src/native/android/alert-channels.ts#ENTRY_TEXT": {
+  "title": "Umuyoboro wihariye w'ukwibutsa igihe c'isengesho",
+  "hint": "Ukwibutsa igihe buri gihe c'isengesho muri atanu gitangura kuza ku muyoboro wihariye w'agaciro gakomeye, nka urashobora kuvyihorera muri Do Not Disturb mu magenamiterere y'igikoresho ya Muslim, munsi ya «Igihe c'isengesho gitangura». Izuba rirashe, umugabane w'umusi na adhkar ntibirimwo.",
+  "channel": "Igihe c'isengesho gitangura"
+ },
+ "web/src/native/android/maps.ts#MOSQUE_WORD": {
+  "": "umusigiti"
+ },
+ "web/src/native/android/strings.ts#ANDROID": {
+  "mapsNote": "Ifungurwa muri Google Maps",
+  "autoSub": "Kuva ku kimenyetso ca porogaramu, urupapuro rwawe rwa mbere, canke ukanda ku kimenyetso",
+  "iconTitle": "Kuva ku kimenyetso ca porogaramu",
+  "iconBody": "Fata ikimenyetso ca Muslim urabe adhkar z'igitondo, iz'nimugoroba, iz'urugendo n'iz'ukuryama; kanda imwe irafunguka.",
+  "iconSteps.0": "Fata ikimenyetso ca Muslim.",
+  "iconSteps.1": "Kanda dhikr ushaka.",
+  "iconSteps.2": "Cikurure ku rupapuro rwawe rwa mbere kandi gifata ikimenyetso caco.",
+  "homeTitle": "Ku rupapuro rwawe rwa mbere",
+  "homeBody": "Igihe cose wongeye ku rupapuro rwawe rwa mbere gifata ikimenyetso kigifungura ukanze rimwe.",
+  "homeSteps.0": "Fungura igihe ukuye muri Adhkar.",
+  "homeSteps.1": "Kanda \"Add to home screen\" munsi ya dhikr.",
+  "homeSteps.2": "Emeza ukongera.",
+  "nfcBody": "Nk'ikimenyetso gifunzwe: gifatire mu modoka canke iruhande rw'igitanda cawe, wegereze telefone, dhikr wahisemwo ikifungura. NFC tag iyo ari yo yose irakora.",
+  "nfcSteps.0": "Fungura igihe ukuye muri Adhkar hanyuma ukande \"Copy the tag link\".",
+  "nfcSteps.1": "Fungura porogaramu iyo ari yo yose yandika NFC tags uhitemwo kwandika ihuza.",
+  "nfcSteps.2": "Shiramwo ihuza hanyuma ufatire telefone kuri tag.",
+  "nfcSteps.3": "Kuva ubwo, dhikr ifungurwa igihe cose telefone ikoze kuri yo.",
+  "nfcNeeds": "Ikeneye telefone ifise NFC, ifunguye.",
+  "ourPart": "Dutegura ibimenyetso n'ihuza; wewe uhitamwo ivyo wongeraho.",
+  "pin": "Ongeramwo ku rupapuro rwa mbere",
+  "copyLink": "Kopa ihuza rya tag",
+  "copied": "Ihuza ryakopowe",
+  "voiceMissing": "Telefone yawe nta jwi ry'uru rurimi ifise. Shiramwo rimwe mu Magenamiterere → Sisitemu → Indimi → Text-to-speech → Google engine → Install voice data.",
+  "installVoice": "Shiramwo ijwi"
+ },
+ "web/src/native/app-icon-strings.ts#APP_ICON_TEXT": {
+  "section": "Ikimenyetso ca porogaramu",
+  "hint": "iPhone yawe yerekana inyandiko igihe ihindutse.",
+  "names.ornate": "Gihambaye",
+  "names.classic": "Gisanzwe",
+  "names.framed": "Gifite urukiko",
+  "names.ivory": "Ivory",
+  "isDefault": "Isanzwe",
+  "error": "Ikimenyetso ntikyashobotse guhindurwa ubu."
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Ukwibutsa ibihe vya kalendari",
+  "hint": "Nimugoroba imbere ya buri gihe, ku {t}, hakurikijwe itariki ya kalendari ya porogaramu",
+  "others": "Imisi yera na Kuwa Mbere na Kuwa Kane ifise ukwibutsa kwayo hejuru",
+  "line.ramadan": "Ejo ni umusi wa mbere wa Ramadan, ukurikije kalendari",
+  "line.lastTen": "Iri joro ni irya mbere mu majoro cumi yo mu mpera ya Ramadan, ukurikije kalendari",
+  "line.shawwal": "Guhera ejo, igihe c'imisi itandatu ya Shawwal gitangura, ukurikije kalendari",
+  "line.dhulHijjah": "Ejo ni umusi wa mbere w'imisi cumi ya Dhul-Hijjah, ukurikije kalendari",
+  "line.arafah": "Ejo ni umusi wa Arafah, ukurikije kalendari",
+  "line.tasua": "Ejo ni Tasu'a, uwa cenda wa Muharram, ukurikije kalendari",
+  "line.ashura": "Ejo ni Ashura, uwa cumi wa Muharram, ukurikije kalendari"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
+ },
+ "web/src/native/share-text.ts#SHARE_STRINGS": {
+  "fromApp": "Iva kuri porogaramu Muslim"
+ },
+ "web/src/quran/recitation-strings.ts#RECITATION": {
+  "listen": "Umviriza",
+  "listenAyah": "Umviriza aya",
+  "pause": "Hagarika",
+  "resume": "Subira",
+  "stop": "Hagarika",
+  "offline": "Ugusoma gukeneye uguhuza",
+  "failed": "Ugusoma ntikwashobotse gukina ubu",
+  "credit": "Ugusoma: mp3quran.net",
+  "creditNamed": "Yasomwe na {name} · mp3quran.net",
+  "reciter": "Umusomyi",
+  "nowAyah": "Aya {n}",
+  "wholeOnly": "Sura yose gusa, utarinze gukurikira aya",
+  "wholeGroup": "Ugusoma sura yose"
+ },
+ "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
+  "": "Inyuguti z'impapuro za Mushaf ziva kuri"
+ },
+ "web/src/quran/qf-strings.ts#QF_RECITATION_CREDIT": {
+  "": "Yasomwe na {name}, iva kuri"
+ },
+ "web/src/quran/qf-strings.ts#QF_RECITERS_NOTE": {
+  "": "Bimwe muri ubu busomyi biva kuri"
+ },
+ "web/src/quran/qf-strings.ts#QF_NO_OFFLINE": {
+  "": "Uyu musomyi yumvikana kuri interineti gusa; ugusoma kwiwe ntikumanurwa ngo wumvirize nta interineti."
+ },
+ "web/src/v2/daily/arabic-marks.ts#QUOTE_IN_ARABIC": {
+  "": "Inyandiko mu Gicarabu"
+ },
+ "web/src/v2/daily/names/strings-name-day.ts#NAME_DAY": {
+  "title": "Ni Allah",
+  "cardLabel": "Ni Allah: {name}",
+  "evidence": "Ibimenyetso",
+  "meaningAyah": "Ibimenyetso vya Qur'an ku bisobanuro, si ku majambo y'izina",
+  "duaQuran": "Isengesho riva muri Qur'an",
+  "praiseQuran": "Ishimwe riva muri Qur'an",
+  "duaSunnah": "Isengesho canke ukwibuka biva muri Sunna",
+  "moreTafsir": "Ivyasigaye vya {name} kuri iyi aya",
+  "madeHeading": "Ibisobanuro vyo kwigisha vyateguwe na porogaramu, ntivyakuwe ku bahinga",
+  "inArabic": "Ibisobanuro biboneka mu Gicarabu",
+  "more": "Ibindi kuri iri zina",
+  "prev": "Izina ribanziriza",
+  "next": "Izina rikurikira",
+  "allNames": "Amazina yose",
+  "orderIntro": "Hano akurikira urutonde rw'ikarata y'umusi «Ni Allah», mu bintu {n}, buri kimwe gifungura urupapuro rwaco; ku herezo, umugereka utari mu ikarata.",
+  "appendixTitle": "Amazina ari mu buryo bwo guhuza, canke ibarwa ryayo rirwanywa",
+  "appendixNote": "Icitonderwa c'umugereka",
+  "inBook": "Iri zina muri {book}",
+  "notInList": "Ntiri mu rutonde rwa {book}",
+  "meaningLabel": "Ibisobanuro:",
+  "easyLabel": "Ugusoma koroshe:",
+  "deepLabel": "Ugusoma kwimbitse:",
+  "share": "Sangiza",
+  "shareTitle": "Sangiza izina nk'ishusho",
+  "shareAlt": "Ishusho ya «{name}» n'ibimenyetso n'isoko vyayo"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Ukwibutsa umugabane w'uyu musi",
+  "when": "Iminota {n} nyuma ya {p}",
+  "afterWhich": "Nyuma y'isengesho irihe",
+  "note": "Ukwibutsa kumwe gutuje ku musi; kurafungura umugabane wawe",
+  "body": "Umugabane w'uyu musi, igihe cose bikuguye neza"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Ibi bigaragara igihe uri kuri interineti."
+ },
+ "web/src/quran/mushaf/indopak-strings.ts#IP_STRINGS": {
+  "name": "Mushaf «Hafs Nastaleeq» iva mu Kigo c'Umwami Fahd",
+  "line": "Inyandiko y'Indo-Pak — Hafs 'an 'Asim",
+  "layout": "Impapuro 610 z'imirongo 15, ku mapaji ya dosiye y'Ikigo.",
+  "failed": "Iyi mushaf ntiyashobotse gufungurwa kuri igikoresho cawe. Yongere uyimanure uyivanye kuri «Mushaf»."
+ },
+ "web/src/quran/mushaf/package-strings.ts#PKG": {
+  "size": "Ubunini {size}",
+  "preview": "Raba imbere",
+  "previewHide": "Hisha ukubona imbere",
+  "previewNote": "Urupapuro rw'iri capwa ruva kuri interineti; nta kintu gibikwa kuri igikoresho cawe.",
+  "previewOffline": "Ukubona imbere gukeneye interineti.",
+  "download": "Manura ({size})",
+  "progress": "Turamanura… {got} kuri {size}",
+  "progressLabel": "Turamanura {name}",
+  "cancel": "Hagarika ukumanura",
+  "resume": "Komeza ukumanura",
+  "partial": "{got} kuri {size} vyamanuwe, kandi vyabitswe.",
+  "retry": "Ongera ugerageze",
+  "errIntegrity": "Haje dosiye idahuye n'ikimenyetso cabitswe muri porogaramu, nka ntiyabitswe kandi ukumanura kwahagaze.",
+  "errNetwork": "Ukumanura ntikwashobotse gukomeza ubu. Ivyaje vyabitswe; komeza igihe ushaka.",
+  "errOffline": "Nta guhuza ubu, kandi ukumanura gukeneye interineti.",
+  "errQuota": "Igikoresho cawe nta kibanza gifise cy'iri capwa ubu.",
+  "errStorage": "Ntivyashobotse kubikwa kuri igikoresho cawe."
  }
 }

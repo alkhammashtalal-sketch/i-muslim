@@ -2,7 +2,7 @@
  "_meta": {
   "lang": "lg",
   "name": "Luganda",
-  "batch": 10,
+  "batch": 11,
   "source": "AI translation (Sonnet 5.5, medium) 1.3.1, add231 §2",
   "status": "pending-opus-review",
   "glossary": "QuranEnc meanings of the language",
@@ -813,7 +813,9 @@
   "privacyMosques": "Tuweereza ekifo ekigerageranyizibwa kyokka, okutuuka ku kilomita emu, ne tutegeka emizikiti ng'obuwanvu bwagyo bwe buli ku ssimu yo. Amakubo gaggulwa mu appu yo ey'ebifo.",
   "openAppleMaps": "Ggulawo Apple Maps",
   "sourceAppleMaps": "Ensonda: Apple Maps",
-  "appleMapsLink": "Apple Maps"
+  "appleMapsLink": "Apple Maps",
+  "appleDirectionsTo": "Amakubo ga Apple Maps agakutuusa ku {m}",
+  "privacyMosquesApple": "Ekifo ekigerageranyizibwa, okutuuka ku kilomita emu, kigenda ku Apple Maps ng'onoonya, era tekituuka gye tuli. Tutegeka emizikiti ng'obuwanvu bwagyo bwe buli ku ssimu yo, era amakubo gaggulwa mu Google Maps oba Apple Maps."
  },
  "web/src/v2/answer/strings.ts#ANSWER": {
   "ayatGroup": "Aya mu kuddamu",
@@ -2020,6 +2022,309 @@
   "sameReading": "Ennukuta zombi zeawukana mu buwandiike bwokka; okusoma kwe kumu",
   "prev": "Emabega",
   "next": "Eddako",
-  "prevLabel": "Ekyayita, ekigambo {n} ku {m}"
+  "prevLabel": "Ekyayita, ekigambo {n} ku {m}",
+  "nextLabel": "Eddako, ekigambo {n} ku {m}",
+  "back": "Ddayo ku aya",
+  "tajweedBy": "Langi za Tajweed: QUL (Quranic Universal Library)",
+  "meaningBy": "Amakulu g'ebigambo: QuranWBW, okuyita mu QUL",
+  "meaningByQf": "Amakulu g'ebigambo okuva ku",
+  "ayahLabel": "Aya {n} eya {name}, nyiga emirundi ebiri olw'tafsiiri",
+  "switchLabel": "Tajweed ey'enjawulo",
+  "switchHint": "Langi «Olupapula» mu mushaf ya Hafs, n'aya mu lupapula lwayo, ng'amateeka ga tajweed bwe gali. Okusoma tekulina langi nga kuzikiddwa.",
+  "keyTitle": "Ekisumuluzo kya langi",
+  "ayahName": "Aya {n} eya {name}",
+  "listenHint": "Okuwulira okusoma mu ddoboozi ly'omusomi, kozesa ekinyigo «{listen}»."
+ },
+ "web/src/anylang/strings.ts#ANYLANG": {
+  "mtReport": "Okuvvuunula kwa kompyuta — tutegeeze ku nsobi",
+  "mark": "Okuvvuunula kwa kompyuta",
+  "supportLang": "Olulimi olw'obuyambi",
+  "supportHelp": "Olulimi lw'okuvvuunula kw'abantu okw'amakulu ga Kur'ani n'aga hadiisi akulagibwa okumpi n'ekiwandiiko ky'Oluwarabu.",
+  "sacredLine": "Ekiwandiiko ky'aya oba hadiisi tekivvuunulwa kompyuta: kiragibwa mu Luwarabu, n'okuvvuunula kw'omuntu okusinga okumpi, mu {lang}.",
+  "inMyLang": "Kiraga mu lulimi lwange",
+  "translating": "Kati tuvvuunula",
+  "laterEnglish": "Oluzungu lwe luragibwa kati; olulimi lwo lujja mangu.",
+  "uiArriving": "Obuyambi bw'olulimi lwo buvvuunulwa; Oluzungu lwe luragibwa okutuusa lw'enaatuuka.",
+  "tier": "Eddaala: {tier}"
+ },
+ "web/src/components/about-strings.ts#ABOUT": {
+  "lead": "Appu ya Muslim ekulaga ebiwandiiko bya Kur'ani Entukuvu ne Sunna y'Omutume okuva mu nsonda ezikkirizibwa, ennukuta ku nnukuta, n'ekikozesebwa kyabyo n'ekiyungo, awamu n'ebikuyamba mu lunaku lwo.",
+  "featuresTitle": "Mu appu",
+  "features.ask.name": "Buuza",
+  "features.ask.text": "Buuza ku Busiraamu, empagi zaabwo n'okusinza kwabwo, mu buwandiike oba n'eddoboozi. Appu eraga ekiwandiiko ekikkirizibwa n'ekikozesebwa kyakyo, era esindika buli kyetaaga fatwa eri abalina obuyinza.",
+  "features.quran.name": "Mushaf",
+  "features.quran.text": "Kur'ani Entukuvu nga sura ne lupapula. Ku buli aya: Tafsiir al-Muyassar, Tafsiir al-Sa'di ne Tafsiir Ibn Kathir mu Luwarabu, n'amakulu gaayo mu lulimi lwo; era, seva yaffe we ziwa, Tafsiir Ibn Kathir (ekikendeezeddwa) mu Luzungu okuva ku Quran Foundation.",
+  "features.listen.name": "Okusoma Kur'ani",
+  "features.listen.text": "Wuliriza sura oba aya mu maloboozi g'abasomi okuva ku mp3quran.net, era wanula sura oba Kur'ani yonna okuwuliriza awatali yintaneeti.",
+  "features.hadith.name": "Hadiisi",
+  "features.hadith.text": "Buli hadiisi erina olupapula lwayo okuva mu Encyclopedia y'Hadiisi z'Omutume Ezivvuunuddwa: ekiwandiiko kyayo, eddaala n'ensonda, okunnyonnyola n'emigaso gyayo, n'okuvvuunula kwabyo mu lulimi lwo encyclopedia we yabivvuunula.",
+  "features.day.name": "Kaadi z'olwa leero",
+  "features.day.text": "Ku lupapula olusooka: olunaku lwa Hijri ne Gregory n'ekiseera ekiddako n'hadiisi yaakyo wansi waakyo, aya y'olunaku, ne hadiisi y'olunaku okuva mu Sahih al-Bukhari oba Sahih Muslim. Eggulu ku kaadi y'olunaku n'ku ntikko y'olupapula ligoberera ebiseera by'olunaku, nga bye bikozesebwa okuyonja byokka.",
+  "features.prayer.name": "Okusaala",
+  "features.prayer.text": "Ebiseera by'okusaala ku kifo kyo, ng'engeri y'okubala ey'ensi yo ey'enjawulo, gy'osobola okukyusa, ng'ekiseera ekitasaalibwamu kusaala okw'obwannakyewa kirabikira ng'oli mu kyo; ekkubo lya qibla ne kompasi y'essimu yo; n'emizikiti okumpi naawe.",
+  "features.adhkar.name": "Adhkar ne tasbih",
+  "features.adhkar.text": "Adhkar ez'enkya, ez'akawungeezi, ez'okusaala n'endala, n'ebiwandiiko byazo okuva mu Kur'ani Entukuvu ne Encyclopedia y'Hadiisi z'Omutume Ezivvuunuddwa; adhkar ez'buli kaseera; n'omubalirizi wa tasbih.",
+  "features.calendar.name": "Kalenda",
+  "features.calendar.text": "Omwezi gwa Hijri nga kalenda ya Umm al-Qura bw'eri, n'ennaku ezisemba okusiibamu, n'ebiseera n'hadiisi zaabyo.",
+  "features.goals.name": "Ebigendererwa byange",
+  "features.goals.text": "Ebigendererwa by'weeroboza, n'okubala ennaku zaabyo, ne «Okusaala kutaano»: akabonero ku buli kusaala n'okubala ennaku z'osaalidde zonna ttaano. Byonna ku kyuma kyo kyokka.",
+  "features.names.name": "Ye Allah",
+  "features.names.text": "Erinnya lya Allah buli lunaku ku lupapula olusooka; kaadi yaalyo eggulawo olupapula lwaalyo n'obujulizi bwalyo okuva mu Kur'ani Entukuvu oba Sunna, era okuva eyo olukalala lw'Amannya Amalungi gonna.",
+  "features.salaf.name": "Ebigambo bya Salaf",
+  "features.salaf.text": "Ku lupapula olusooka, mu buwandiike bw'Oluwarabu bwokka: ekigambo ekimpi eky'abaasooka buli lunaku, mu bigambo byabwe okuva mu bitabo eby'edda mu al-Maktaba al-Shamila, n'eyakyogera, ekitabo, omuzingo n'olupapula, n'ekiyungo ky'olupapula. Tekivvuunulwa, kale tekirabika mu nnimi ndala.",
+  "features.books.name": "Ebitabo bya Akidah",
+  "features.books.text": "al-Usul al-Thalatha, Shurut al-Salah, al-Qawa'id al-Arba' ne Kitab al-Tawhid, nga bwe biri mu al-Maktaba al-Shamila, n'ekiyungo ky'olupapula lwonna.",
+  "features.starter.name": "Tandikira wano",
+  "features.starter.text": "Eri abapya mu Busiraamu: emitendera kkumi emimpi, buli gumu nga kibuuzo kimu ekiddibwamu okuva mu nsonda ezikkirizibwa.",
+  "features.lessons.name": "Ebiyigirizo bya wudu n'okusaala",
+  "features.lessons.text": "Mu «Tandikira wano»: «Njigiriza wudu» ne «Njigiriza okusaala», omutendera ku mutendera n'ekifaananyi ekitaliiko maaso, buli mutendera n'ekiwandiiko kyagwo okuva mu Kur'ani Entukuvu oba Sunna, n'ekikozesebwa n'ekiyungo. Mu Luwarabu n'Oluzungu.",
+  "features.app.name": "Mu appu y'essimu",
+  "features.app.text": "Widget z'oku lupapula olusooka: okusaala okuddako, ebiseera by'olwa leero, olunaku, aya y'olunaku, hadiisi y'olunaku, tasbih ne adhkar. Okulabula ku kiseera ky'okusaala kwonna kw'olonze. Ekiwandiiko kya Kur'ani, Tafsiir al-Muyassar ne adhkar biri mu appu, okusoma awatali yintaneeti.",
+  "mukhtasarNotHere": "Al-Mukhtasar tali mu {name}."
+ },
+ "web/src/components/witness-strings.ts#WITNESS": {
+  "bar": "Ensonda",
+  "of": "Ensonda {i} ku {n}"
+ },
+ "web/src/config/suggestions.ts#SUGGESTIONS": {
+  "0": "Obusiraamu bwe ki?",
+  "1": "Empagi z'Obusiraamu ze zitya?",
+  "2": "Empagi z'okukkiriza ze zitya?",
+  "3": "Lwaki Allah yatonda abantu?"
+ },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Njigiriza Hajj ne Umrah"
+ },
+ "web/src/lessons/prayer/meta.ts#META.title": {
+  "": "Njigiriza okusaala"
+ },
+ "web/src/lessons/wudu/meta.ts#META.title": {
+  "": "Njigiriza wudu"
+ },
+ "web/src/lessons/strings.ts#LESSON_CARD": {
+  "lead": "Eky'okuyiga omutendera ku mutendera, buli mutendera n'ekiwandiiko ky'ayimiriddeko.",
+  "loading": "Tuleeta eky'okuyiga…"
+ },
+ "web/src/lessons/tajweed/info.ts#TAJWEED_META.title": {
+  "": "Ebiyigirizo bya Tajweed"
+ },
+ "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS": {
+  "dir": "ltr",
+  "sectionsH": "Ebitundu",
+  "count": "Ekitundu {n} ku {total}",
+  "prev": "Emabega",
+  "next": "Eddako",
+  "toList": "Ebitundu byonna",
+  "noteH": "Ennyonyola",
+  "pageRef": "Shamela, lup. {p}",
+  "sourceH": "Ensonda",
+  "openBook": "Ekitabo ku Shamela",
+  "readOn": "Empapula zaakyo zaasomebwa {d}",
+  "arabicOnly": "Eky'okuyiga kye kiwandiiko ky'Oluwarabu ekyasooka nga bwe kiri mu nsonda yaakyo, nga tewali kuvvuunula mu appu.",
+  "booksH": "Ebitabo bya Tajweed mu Luzungu",
+  "booksNote": "Okuva ku IslamHouse, buli kimu n'omutwe gwakyo n'abaakikolako nga olupapula lwakyo bwe lubawa.",
+  "chapterKind": "Ekitabo ekirina essuula ku tajweed",
+  "openIH": "Ggulawo ku IslamHouse",
+  "missing": "Ekiwandiiko ky'ebiyigirizo tekiri mu kikubo kino."
+ },
+ "web/src/listen/strings.ts#LISTEN": {
+  "listen": "Wuliriza",
+  "stop": "Yimiriza",
+  "listenAyah": "Wuliriza aya",
+  "listenMeaning": "Wuliriza amakulu",
+  "listenName": "Wuliriza",
+  "ariaRecite": "Wuliriza aya, esomeddwa omusomi",
+  "ariaSpeak": "Wuliriza ekiwandiiko kino mu ddoboozi ly'ekyuma",
+  "installVoice": "Teeka eddoboozi lya {lang} mu Nteekateeka"
+ },
+ "web/src/mock/questions.ts#REFERRAL_Q": {
+  "": "Kikkirizibwa gye ndi okukikola mu bufumbo bwange?"
+ },
+ "web/src/mock/questions.ts#ABSTAIN_Q": {
+  "": "Mpa hadiisi ku kitiibwa kya Lwokusatu"
+ },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Eddoboozi ki erikulabula ku kiseera ky'okusaala?",
+  "downloading": "Tuwanula kati",
+  "done": "Kiwedde",
+  "later": "Osobola okukikyusa buli kiseera mu Nteekateeka",
+  "silentNow": "Essimu yo eri ku kasirise oba Focus, kale eddoboozi teriwulirwa",
+  "silentMaybe": "Essimu yo bw'eba ku kasirise oba Focus, eddoboozi liyinza obutawulirwa"
+ },
+ "web/src/native/alarm-strings.ts#ALARM_TEXT": {
+  "section": "Alamu",
+  "alarm": "Alamu ya Fajr",
+  "alarmHint": "Evuga ku kiseera kya Fajr buli lunaku, ne bwe kiba nti essimu eri ku kasirise oba mu Focus.",
+  "scheduled": "Eteekeddwa ennaku {n} ezijja, era yeeddamu yokka.",
+  "sound": "Eddoboozi lya alamu",
+  "soundDefault": "Eddoboozi lya alamu erya bulijjo",
+  "soundAdhan": "Adhan, omulundi gumu",
+  "adhanNote": "Adhan ya Fajr evuga omulundi gumu so teddamu.",
+  "adhanFailed": "Adhan tennaba kuwanulwa, kale eddoboozi lya alamu erya bulijjo lisigala okutuusa lw'eggwa.",
+  "denied": "Alamu tezikkirizibwa ku appu eno. Osobola okuzikkiriza mu Nteekateeka z'essimu.",
+  "noPlace": "Sooka olonde ekibuga kyo, olwo ozzeemu alamu.",
+  "error": "Alamu tesobose kuteekebwawo kati.",
+  "stop": "Yimiriza",
+  "showCountdown": "Laga okubala ku Lock Screen",
+  "hideCountdown": "Kweka okubala",
+  "countdownOn": "Okubala okutuuka ku {p} kuli ku Lock Screen kati.",
+  "countdownOff": "Live Activities zizikiddwa ku appu eno mu Nteekateeka.",
+  "countdownTooFar": "Okusaala okuddako kuli wala okusinga essaawa kkumi na bbiri, kale laga okubala oluvannyuma.",
+  "countdownError": "Okubala tekusobose kutandika kati.",
+  "replacesRamadan": "Okubala kwa Ramadan kuli ku Lock Screen kati; okubala kw'okusaala kutwala ekifo kyakwo bw'okulaga."
+ },
+ "web/src/native/android/alert-channels.ts#ENTRY_TEXT": {
+  "title": "Ekkubo lyalyo ku lwa kulabula ku kiseera ky'okusaala",
+  "hint": "Okulabula buli kiseera ky'okusaala kwonna okutaano we kitandikira kujja ku kkubo lyakyo ery'obukulu obuggya, kale osobola okukuleka mu Do Not Disturb mu nteekateeka z'ekyuma eza Muslim, wansi wa «Ekiseera ky'okusaala kitandika». Enjuba okuvaayo, omugabo gw'olunaku ne adhkar tebirimu.",
+  "channel": "Ekiseera ky'okusaala kitandika"
+ },
+ "web/src/native/android/maps.ts#MOSQUE_WORD": {
+  "": "muzikiti"
+ },
+ "web/src/native/android/strings.ts#ANDROID": {
+  "mapsNote": "Kiggulwa mu Google Maps",
+  "autoSub": "Okuva ku kabonero ka appu, olupapula lwo olusooka, oba okunyiga ku tag",
+  "iconTitle": "Okuva ku kabonero ka appu",
+  "iconBody": "Kwata akabonero ka Muslim okulaba adhkar ez'enkya, ez'akawungeezi, ez'olugendo n'ez'okwebaka; nyiga emu ejja kuggulwawo.",
+  "iconSteps.0": "Kwata akabonero ka Muslim.",
+  "iconSteps.1": "Nyiga dhikr gy'oyagala.",
+  "iconSteps.2": "Gisikire ku lupapula lwo olusooka era efuna akabonero kaayo.",
+  "homeTitle": "Ku lupapula lwo olusooka",
+  "homeBody": "Ekiseera kyonna ky'oyongerako ku lupapula lwo olusooka kifuna akabonero akakiggulawo n'okunyiga omulundi gumu.",
+  "homeSteps.0": "Ggulawo ekiseera okuva mu Adhkar.",
+  "homeSteps.1": "Nyiga \"Add to home screen\" wansi wa dhikr.",
+  "homeSteps.2": "Kakasa okugattako.",
+  "nfcBody": "Ng'akabonero akawanikibwa: kakwate mu mmotoka oba okumpi n'ekitanda kyo, sembeza essimu era dhikr gy'olonze eggulwawo. NFC tag yonna ekola.",
+  "nfcSteps.0": "Ggulawo ekiseera okuva mu Adhkar olwo nyiga \"Copy the tag link\".",
+  "nfcSteps.1": "Ggulawo appu yonna ewandiika NFC tags olonde okuwandiika ekiyungo.",
+  "nfcSteps.2": "Kwata ekiyungo olwo osembeze essimu ku tag.",
+  "nfcSteps.3": "Okuva olwo, dhikr eggulawo essimu bw'ekwatagana nayo.",
+  "nfcNeeds": "Yeetaaga essimu ya NFC, eyaka.",
+  "ourPart": "Tutegeka obubonero n'ebiyungo; ggwe olonda by'oyongerako.",
+  "pin": "Yongerako ku lupapula olusooka",
+  "copyLink": "Koppa ekiyungo kya tag",
+  "copied": "Ekiyungo kikoppeddwa",
+  "voiceMissing": "Essimu yo terina ddoboozi lya lulimi luno. Liteeke mu Nteekateeka → Sisitemu → Ennimi → Text-to-speech → Google engine → Install voice data.",
+  "installVoice": "Teeka eddoboozi"
+ },
+ "web/src/native/app-icon-strings.ts#APP_ICON_TEXT": {
+  "section": "Akabonero ka appu",
+  "hint": "iPhone yo eraga ekirango bwe kikyuka.",
+  "names.ornate": "Ekyewuunyisa",
+  "names.classic": "Eky'edda",
+  "names.framed": "Ekiriko ekisenge",
+  "names.ivory": "Ivory",
+  "isDefault": "Ekya bulijjo",
+  "error": "Akabonero tekasobose kukyusibwa kati."
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Okujjukiza ebiseera bya kalenda",
+  "hint": "Akawungeezi akayita ku buli kiseera, ku {t}, ng'olunaku lwa kalenda ya appu bwe luli",
+  "others": "Ennaku enjeru ne Bbiri ne Lwokuna zirina okujjukiza kwazo waggulu",
+  "line.ramadan": "Enkya lwe lunaku olusooka olwa Ramadan, ng'ekalenda bw'eri",
+  "line.lastTen": "Ekiro kino kye kisooka mu biro ekkumi ebisembayo ebya Ramadan, ng'ekalenda bw'eri",
+  "line.shawwal": "Okuva enkya, ekiseera ky'ennaku mukaaga eza Shawwal kitandika, ng'ekalenda bw'eri",
+  "line.dhulHijjah": "Enkya lwe lunaku olusooka olw'ennaku kkumi eza Dhul-Hijjah, ng'ekalenda bw'eri",
+  "line.arafah": "Enkya lwe lunaku lwa Arafah, ng'ekalenda bw'eri",
+  "line.tasua": "Enkya ye Tasu'a, ey'omwenda ya Muharram, ng'ekalenda bw'eri",
+  "line.ashura": "Enkya ye Ashura, ey'ekkumi ya Muharram, ng'ekalenda bw'eri"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
+ },
+ "web/src/native/share-text.ts#SHARE_STRINGS": {
+  "fromApp": "Okuva ku appu ya Muslim"
+ },
+ "web/src/quran/recitation-strings.ts#RECITATION": {
+  "listen": "Wuliriza",
+  "listenAyah": "Wuliriza ennyiriri",
+  "pause": "Yimirira",
+  "resume": "Zzaawo",
+  "stop": "Yimiriza",
+  "offline": "Okusoma kwetaaga enkolagana",
+  "failed": "Okusoma tekusobose kuvugibwa kati",
+  "credit": "Okusoma: mp3quran.net",
+  "creditNamed": "Kusomeddwa {name} · mp3quran.net",
+  "reciter": "Omusomi",
+  "nowAyah": "Ennyiriri {n}",
+  "wholeOnly": "Sura yonna yokka, nga totuukirira nnyiriri",
+  "wholeGroup": "Okusoma sura yonna"
+ },
+ "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
+  "": "Ennukuta z'empapula za Mushaf okuva ku"
+ },
+ "web/src/quran/qf-strings.ts#QF_RECITATION_CREDIT": {
+  "": "Kusomeddwa {name}, okuva ku"
+ },
+ "web/src/quran/qf-strings.ts#QF_RECITERS_NOTE": {
+  "": "Ebimu ku kusoma kuno biva ku"
+ },
+ "web/src/quran/qf-strings.ts#QF_NO_OFFLINE": {
+  "": "Omusomi ono awulirwa ku yintaneeti yokka; okusoma kwe tekuwanulwa kuwuliriza awatali yintaneeti."
+ },
+ "web/src/v2/daily/arabic-marks.ts#QUOTE_IN_ARABIC": {
+  "": "Ekiwandiiko mu Luwarabu"
+ },
+ "web/src/v2/daily/names/strings-name-day.ts#NAME_DAY": {
+  "title": "Ye Allah",
+  "cardLabel": "Ye Allah: {name}",
+  "evidence": "Obujulizi",
+  "meaningAyah": "Obujulizi bwa Kur'ani ku makulu, si ku bigambo by'erinnya",
+  "duaQuran": "Dduwa okuva mu Kur'ani",
+  "praiseQuran": "Okutendereza okuva mu Kur'ani",
+  "duaSunnah": "Dduwa oba okujjukira okuva mu Sunna",
+  "moreTafsir": "Ekisigadde ku {name} ku aya eno",
+  "madeHeading": "Okunnyonnyola okw'okuyigiriza okwategekebwa appu, si kwe kuggibwa mu bayivu",
+  "inArabic": "Okunnyonnyola kuli mu Luwarabu",
+  "more": "Ebisingawo ku linnya lino",
+  "prev": "Erinnya eryayita",
+  "next": "Erinnya eddako",
+  "allNames": "Amannya gonna",
+  "orderIntro": "Wano gagoberera ensengeka ya kaadi y'olunaku «Ye Allah», mu bintu {n}, buli kimu nga kiggulawo olupapula lwakyo; ku nkomerero, ekirala ekitali mu kaadi.",
+  "appendixTitle": "Amannya agali mu ngeri ey'okuyunga, oba ag'okubala kwago kuwakanyizibwa",
+  "appendixNote": "Ekiwandiiko ky'ekirala",
+  "inBook": "Erinnya lino mu {book}",
+  "notInList": "Tali mu lukalala lwa {book}",
+  "meaningLabel": "Amakulu:",
+  "easyLabel": "Okusoma okwangu:",
+  "deepLabel": "Okusoma okuzitowa:",
+  "share": "Gabana",
+  "shareTitle": "Gabana erinnya ng'ekifaananyi",
+  "shareAlt": "Ekifaananyi kya «{name}» n'obujulizi n'ensonda yaakyo"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Okujjukiza omugabo gw'olwa leero",
+  "when": "Eddakiika {n} oluvannyuma lwa {p}",
+  "afterWhich": "Oluvannyuma lw'okusaala ki",
+  "note": "Okujjukiza kumu okusirise buli lunaku; kuggulawo omugabo gwo",
+  "body": "Omugabo gw'olwa leero, buli lw'oyagala"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Kino kirabika ng'oli ku yintaneeti."
+ },
+ "web/src/quran/mushaf/indopak-strings.ts#IP_STRINGS": {
+  "name": "Mushaf «Hafs Nastaleeq» okuva mu Kkompleekisi ya King Fahd",
+  "line": "Ennukuta y'Indo-Pak — Hafs 'an 'Asim",
+  "layout": "Empapula 610 ez'ennyiriri 15, ku mpapula za fayiro ya Kkompleekisi.",
+  "failed": "Mushaf eno tesobose kuggulwawo ku kyuma kyo. Wanula nate okuva ku «Mushaf»."
+ },
+ "web/src/quran/mushaf/package-strings.ts#PKG": {
+  "size": "Obunene {size}",
+  "preview": "Laba nga bukyali",
+  "previewHide": "Kweka okulaba nga bukyali",
+  "previewNote": "Olupapula lw'ekikubo kino okuva ku yintaneeti; tewali kitereka ku kyuma kyo.",
+  "previewOffline": "Okulaba nga bukyali kwetaaga yintaneeti.",
+  "download": "Wanula ({size})",
+  "progress": "Tuwanula… {got} ku {size}",
+  "progressLabel": "Tuwanula {name}",
+  "cancel": "Yimiriza okuwanula",
+  "resume": "Weeyongere n'okuwanula",
+  "partial": "{got} ku {size} biwanuddwa, era biterekeddwa.",
+  "retry": "Ddamu ogezeeko",
+  "errIntegrity": "Fayiro yatuuse etakwatagana n'akabonero akaterekeddwa mu appu, kale tekyaterekebwa era okuwanula kwayimirira.",
+  "errNetwork": "Okuwanula tekusobose kweyongera kati. Ebituuse biterekeddwa; weeyongere buli lw'oyagala.",
+  "errOffline": "Tewali nkolagana kati, era okuwanula kwetaaga yintaneeti.",
+  "errQuota": "Ekyuma kyo tekirina bbanga ly'ekikubo kino kati.",
+  "errStorage": "Tekisobose kuterekebwa ku kyuma kyo."
  }
 }

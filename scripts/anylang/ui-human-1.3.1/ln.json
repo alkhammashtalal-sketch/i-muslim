@@ -2,7 +2,7 @@
  "_meta": {
   "lang": "ln",
   "name": "Lingala",
-  "batch": 10,
+  "batch": 11,
   "source": "AI translation (Sonnet 5.5, medium) 1.3.1, add231 §2",
   "status": "pending-opus-review",
   "glossary": "QuranEnc meanings of the language",
@@ -813,7 +813,9 @@
   "privacyMosques": "Totindaka kaka esika ya kokanisa, pene ya kilometele moko, mpe tobongisaka bamosikiti na kolanda mosika na telefone na yo. Banzela efungwami na application ya bakarte na yo.",
   "openAppleMaps": "Fungola Apple Maps",
   "sourceAppleMaps": "Mokapo: Apple Maps",
-  "appleMapsLink": "Apple Maps"
+  "appleMapsLink": "Apple Maps",
+  "appleDirectionsTo": "Banzela ya Apple Maps mpo na kokende na {m}",
+  "privacyMosquesApple": "Esika ya kokanisa, pene ya kilometele moko, ekendaka na Apple Maps ntango ozali koluka, mpe eyaka epai na biso te. Totiaka bamosikiti na molongo na kolanda mosika na telefone na yo, mpe banzela efungwamaka na Google Maps to Apple Maps."
  },
  "web/src/v2/answer/strings.ts#ANSWER": {
   "ayatGroup": "Baaya na eyano",
@@ -2020,6 +2022,309 @@
   "sameReading": "Makomi mibale ekeseni na kokoma kaka; kotanga ezali moko",
   "prev": "Ya liboso",
   "next": "Oyo elandi",
-  "prevLabel": "Eleki, liloba {n} na {m}"
+  "prevLabel": "Eleki, liloba {n} na {m}",
+  "nextLabel": "Elandi, liloba {n} na {m}",
+  "back": "Zonga na aya",
+  "tajweedBy": "Langi ya Tajweed: QUL (Quranic Universal Library)",
+  "meaningBy": "Ndimbola ya maloba: QuranWBW, na nzela ya QUL",
+  "meaningByQf": "Ndimbola ya maloba uta na",
+  "ayahLabel": "Aya {n} ya {name}, fina mbala mibale mpo na tafsiri",
+  "switchLabel": "Tajweed ya langi",
+  "switchHint": "Elongo langi «Lokasa» na mushaf ya Hafs, mpe aya na lokasa na yango, na mibeko ya tajweed. Kotanga ezali na langi te soki ekangami.",
+  "keyTitle": "Mokinoli ya langi",
+  "ayahName": "Aya {n} ya {name}",
+  "listenHint": "Mpo na koyoka kotanga na mongongo ya mosomi, salela bouton «{listen}»."
+ },
+ "web/src/anylang/strings.ts#ANYLANG": {
+  "mtReport": "Bobongoli na masini — yebisa biso libunga",
+  "mark": "Bobongoli na masini",
+  "supportLang": "Lokota ya lisungi",
+  "supportHelp": "Lokota ya bobongoli ya bato ya ndimbola ya Kurani mpe ya bahadisi emonisami pene ya likomi ya Arabe.",
+  "sacredLine": "Likomi ya aya to ya hadisi ebongolami na masini ata mbala moko te: emonisami na Arabe, elongo na bobongoli ya moto ya pene, na {lang}.",
+  "inMyLang": "Monisa yango na lokota na ngai",
+  "translating": "Tozali kobongola sikoyo",
+  "laterEnglish": "Lingelesi emonisami sikoyo; lokota na yo ekoya noki.",
+  "uiArriving": "Interface ya lokota na yo ezali kobongolama; Lingelesi emonani tii ekoya.",
+  "tier": "Nivo: {tier}"
+ },
+ "web/src/components/about-strings.ts#ABOUT": {
+  "lead": "Application Muslim emonisi yo makomi ya Kurani Esantu mpe ya Sunna ya Mosakoli uta na mikapo endimami, nsima na nsima, elongo na litanga mpe lien na yango, mpe oyo esungaka yo na mokolo na yo.",
+  "featuresTitle": "Na application",
+  "features.ask.name": "Tuna",
+  "features.ask.text": "Tuna na tina ya Islamu, makonzi na yango mpe losambo na yango, na kokoma to na mongongo. Application emonisi likomi endimami elongo na litanga na yango, mpe etindaka nyonso oyo esengi fatwa epai ya bakonzi oyo bayebi.",
+  "features.quran.name": "Mushaf",
+  "features.quran.text": "Kurani Esantu na sura mpe na lokasa. Mpo na aya nyonso: Tafsiri al-Muyassar, Tafsiri al-Sa'di mpe Tafsiri Ibn Kathir na Arabe, mpe ndimbola na yango na lokota na yo; mpe, esika serveur na biso epesi, Tafsiri Ibn Kathir (mokuse) na Lingelesi uta na Quran Foundation.",
+  "features.listen.name": "Kotanga Kurani",
+  "features.listen.text": "Yoka sura to aya na bamongongo ya basomi uta na mp3quran.net, mpe bimisa sura to Kurani mobimba mpo na koyoka kozanga enternet.",
+  "features.hadith.name": "Hadisi",
+  "features.hadith.text": "Hadisi nyonso ezali na lokasa na yango uta na Encyclopédie ya Hadisi ya Mosakoli Ebongolami: likomi na yango, nivo mpe mokapo, ndimbola mpe litomba na yango, mpe bobongoli na yango na lokota na yo esika encyclopédie ebongoli yango.",
+  "features.day.name": "Bakarte ya lelo",
+  "features.day.text": "Na lokasa ya liboso: mokolo ya Hijri mpe ya Gregoire elongo na ntango oyo elandi mpe hadisi na yango na nse, aya ya mokolo, mpe hadisi ya mokolo uta na Sahih al-Bukhari to Sahih Muslim. Likolo ya karte ya mokolo mpe ya motó ya lokasa elandaka ngonga ya mokolo, mpo na kopesa kitoko kaka.",
+  "features.prayer.name": "Losambo",
+  "features.prayer.text": "Ngonga ya losambo mpo na esika na yo, na lolenge ya kotanga ya mboka na yo, oyo okoki kobongola, elongo na ngonga oyo bakosambela losambo ya bolingo te elakisami ntango ozali na kati na yango; nzela ya qibla na kompasi ya telefone na yo; mpe bamosikiti pene na yo.",
+  "features.adhkar.name": "Adhkar mpe tasbih",
+  "features.adhkar.text": "Adhkar ya ntongo, ya mpokwa, ya losambo mpe mosusu, elongo na makomi na yango uta na Kurani Esantu mpe Encyclopédie ya Hadisi ya Mosakoli Ebongolami; adhkar ya ngonga nyonso; mpe kotanga ya tasbih.",
+  "features.calendar.name": "Kalandriye",
+  "features.calendar.text": "Sanza ya Hijri na kalandriye ya Umm al-Qura, elongo na mikolo oyo kokila bilei ezali malamu, mpe bantango elongo na bahadisi na yango.",
+  "features.goals.name": "Mikano na ngai",
+  "features.goals.text": "Mikano oyo opona yo moko, elongo na kotanga mikolo na yango, mpe «Mabondeli mitano»: elembo mpo na losambo nyonso mpe kotanga mikolo osambeli mitano nyonso. Nyonso na eloko na yo kaka.",
+  "features.names.name": "Ye Allah",
+  "features.names.text": "Nkombo ya Allah mokolo na mokolo na lokasa ya liboso; karte na yango efungoli lokasa na yango elongo na ndakisa uta na Kurani Esantu to Sunna, mpe uta wana liste ya Nkombo Kitoko nyonso.",
+  "features.salaf.name": "Maloba ya Salaf",
+  "features.salaf.text": "Na lokasa ya liboso, na interface ya Arabe kaka: liloba mokuse ya basambisi ya liboso mokolo na mokolo, na maloba na bango uta na mikanda ya kala na al-Maktaba al-Shamila, elongo na nani alobaki yango, mokanda, tome mpe lokasa, mpe lien ya lokasa. Ebongolami te, boye emonani te na minoko mosusu.",
+  "features.books.name": "Mikanda ya akida",
+  "features.books.text": "al-Usul al-Thalatha, Shurut al-Salah, al-Qawa'id al-Arba' mpe Kitab al-Tawhid, ndenge ezali na al-Maktaba al-Shamila, elongo na lien ya lokasa nyonso.",
+  "features.starter.name": "Banda awa",
+  "features.starter.text": "Mpo na baye bazali sika na Islamu: matambe zomi mokuse, moko na moko ezali motuna moko eyanolami uta na mikapo endimami.",
+  "features.lessons.name": "Mateya ya wudu mpe ya losambo",
+  "features.lessons.text": "Na «Banda awa»: «Teya ngai wudu» mpe «Teya ngai losambo», etambe na etambe elongo na elilingi ya moto oyo azali na elongi te, etambe nyonso elongo na likomi na yango uta na Kurani Esantu to Sunna, litanga mpe lien na yango. Na Arabe mpe Lingelesi.",
+  "features.app.name": "Na application ya telefone",
+  "features.app.text": "Bawidjet ya lokasa ya liboso: losambo oyo elandi, ngonga ya lelo, mokolo, aya ya mokolo, hadisi ya mokolo, tasbih mpe adhkar. Likundoli na ngonga ya losambo nyonso oyo oponi. Likomi ya Kurani, Tafsiri al-Muyassar mpe adhkar ezali na application, mpo na kotanga kozanga enternet.",
+  "mukhtasarNotHere": "Al-Mukhtasar ezali te na {name}."
+ },
+ "web/src/components/witness-strings.ts#WITNESS": {
+  "bar": "Mikapo",
+  "of": "Mokapo {i} na {n}"
+ },
+ "web/src/config/suggestions.ts#SUGGESTIONS": {
+  "0": "Islamu ezali nini?",
+  "1": "Makonzi ya Islamu ezali nini?",
+  "2": "Makonzi ya kondima ezali nini?",
+  "3": "Mpo na nini Allah atongaki bato?"
+ },
+ "web/src/lessons/hajj/meta.ts#META.title": {
+  "": "Teya ngai Hajj mpe Umrah"
+ },
+ "web/src/lessons/prayer/meta.ts#META.title": {
+  "": "Teya ngai losambo"
+ },
+ "web/src/lessons/wudu/meta.ts#META.title": {
+  "": "Teya ngai wudu"
+ },
+ "web/src/lessons/strings.ts#LESSON_CARD": {
+  "lead": "Mateya etambe na etambe, etambe nyonso elongo na likomi oyo etalelaka.",
+  "loading": "Tozali kokotisa mateya…"
+ },
+ "web/src/lessons/tajweed/info.ts#TAJWEED_META.title": {
+  "": "Mateya ya Tajweed"
+ },
+ "web/src/lessons/tajweed/strings.ts#TAJWEED_STRINGS": {
+  "dir": "ltr",
+  "sectionsH": "Biteni",
+  "count": "Eteni {n} na {total}",
+  "prev": "Ya liboso",
+  "next": "Oyo elandi",
+  "toList": "Biteni nyonso",
+  "noteH": "Ndimbola",
+  "pageRef": "Shamela, lok. {p}",
+  "sourceH": "Mokapo",
+  "openBook": "Mokanda na Shamela",
+  "readOn": "Bilokasa na yango etangamaki {d}",
+  "arabicOnly": "Mateya ezali likomi ya liboso na Arabe ndenge ezali na mokapo na yango, kozanga bobongoli na application.",
+  "booksH": "Mikanda ya Tajweed na Lingelesi",
+  "booksNote": "Uta na IslamHouse, moko na moko elongo na motó na yango mpe bato basalaki yango ndenge lokasa na yango epesi bango.",
+  "chapterKind": "Mokanda oyo ezali na mokapo ya tajweed",
+  "openIH": "Fungola na IslamHouse",
+  "missing": "Likomi ya mateya ezali na edition oyo te."
+ },
+ "web/src/listen/strings.ts#LISTEN": {
+  "listen": "Yoka",
+  "stop": "Telema",
+  "listenAyah": "Yoka aya",
+  "listenMeaning": "Yoka ndimbola",
+  "listenName": "Yoka",
+  "ariaRecite": "Yoka aya, etangami na mosomi",
+  "ariaSpeak": "Yoka likomi oyo na mongongo ya eloko",
+  "installVoice": "Tia mongongo ya {lang} na Bibongisi"
+ },
+ "web/src/mock/questions.ts#REFERRAL_Q": {
+  "": "Endimami na ngai kosala oyo na libala na ngai?"
+ },
+ "web/src/mock/questions.ts#ABSTAIN_Q": {
+  "": "Pesa ngai hadisi na tina ya litomba ya Mosala misato"
+ },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Mongongo nini esengeli kokebisa yo na ngonga ya losambo?",
+  "downloading": "Tozali kobimisa sikoyo",
+  "done": "Esili",
+  "later": "Okoki kobongola yango ntango nyonso na Bibongisi",
+  "silentNow": "Telefone na yo ezali na kimia to Focus, boye mongongo ekoyokana te",
+  "silentMaybe": "Soki telefone na yo ezali na kimia to Focus, mongongo ekoki koyokana te"
+ },
+ "web/src/native/alarm-strings.ts#ALARM_TEXT": {
+  "section": "Alarme",
+  "alarm": "Alarme ya Fajr",
+  "alarmHint": "Ekoli na ngonga ya Fajr mokolo nyonso, ata telefone ezali na kimia to na Focus.",
+  "scheduled": "Etiami mpo na mikolo {n} ekoya, mpe ezongisami yango moko.",
+  "sound": "Mongongo ya alarme",
+  "soundDefault": "Mongongo ya alarme ya mikolo nyonso",
+  "soundAdhan": "Adhan, mbala moko",
+  "adhanNote": "Adhan ya Fajr ekoli mbala moko mpe ezongelami te.",
+  "adhanFailed": "Adhan esili naino kobimisama te, boye mongongo ya alarme ya mikolo nyonso etikali tii esila.",
+  "denied": "Bialarme endimami te mpo na application oyo. Okoki kondima yango na Bibongisi ya telefone.",
+  "noPlace": "Pona liboso engumba na yo, sima tia alarme.",
+  "error": "Alarme etiami te sikoyo.",
+  "stop": "Telema",
+  "showCountdown": "Monisa kotanga na Lock Screen",
+  "hideCountdown": "Bomba kotanga",
+  "countdownOn": "Kotanga tii {p} ezali na Lock Screen sikoyo.",
+  "countdownOff": "Live Activities ekangami mpo na application oyo na Bibongisi.",
+  "countdownTooFar": "Losambo oyo elandi ezali mosika koleka ngonga zomi na mibale, boye monisa kotanga sima.",
+  "countdownError": "Kotanga ebandi te sikoyo.",
+  "replacesRamadan": "Kotanga ya Ramadan ezali na Lock Screen sikoyo; kotanga ya losambo ezwi esika na yango soki omonisi yango."
+ },
+ "web/src/native/android/alert-channels.ts#ENTRY_TEXT": {
+  "title": "Kanaale na yango moko mpo na likundoli ya ngonga ya losambo",
+  "hint": "Likundoli ntango ngonga ya mabondeli mitano nyonso ebandi eyaka na kanaale na yango moko ya ntina monene, boye okoki kotika yango na Do Not Disturb na bibongisi ya eloko ya Muslim, na nse ya «Ngonga ya losambo ebandi». Moi kobima, eteni ya mokolo mpe adhkar ezali kati te.",
+  "channel": "Ngonga ya losambo ebandi"
+ },
+ "web/src/native/android/maps.ts#MOSQUE_WORD": {
+  "": "mosikiti"
+ },
+ "web/src/native/android/strings.ts#ANDROID": {
+  "mapsNote": "Efungwami na Google Maps",
+  "autoSub": "Uta na elembo ya application, lokasa na yo ya liboso, to kofina na tag",
+  "iconTitle": "Uta na elembo ya application",
+  "iconBody": "Kanga elembo ya Muslim mpo na komona adhkar ya ntongo, ya mpokwa, ya mobembo mpe ya kolala; fina moko mpe efungwami.",
+  "iconSteps.0": "Kanga elembo ya Muslim.",
+  "iconSteps.1": "Fina dhikr olingi.",
+  "iconSteps.2": "Buta yango na lokasa na yo ya liboso mpe ezwi elembo na yango moko.",
+  "homeTitle": "Na lokasa na yo ya liboso",
+  "homeBody": "Ngonga nyonso obakisi na lokasa na yo ya liboso ezwi elembo oyo efungolaka yango na kofina mbala moko.",
+  "homeSteps.0": "Fungola ngonga uta na Adhkar.",
+  "homeSteps.1": "Fina \"Add to home screen\" na nse ya dhikr.",
+  "homeSteps.2": "Kondimisa kobakisa.",
+  "nfcBody": "Lokola elembo ya kokanga: nata yango na motuka to pene ya mbeto, pusa telefone pene mpe dhikr oponi efungwami. NFC tag nyonso ekokani.",
+  "nfcSteps.0": "Fungola ngonga uta na Adhkar mpe fina \"Copy the tag link\".",
+  "nfcSteps.1": "Fungola application nyonso oyo ekomaka NFC tags mpe pona kokoma lien.",
+  "nfcSteps.2": "Tia lien mpe pusa telefone pene ya tag.",
+  "nfcSteps.3": "Uta wana, dhikr efungwami ntango nyonso telefone etuti yango.",
+  "nfcNeeds": "Esengi telefone ya NFC, efungwami.",
+  "ourPart": "Tobongisaka bilembo mpe bamlien; yo opona oyo okobakisa.",
+  "pin": "Bakisa na lokasa ya liboso",
+  "copyLink": "Kopi lien ya tag",
+  "copied": "Lien ekopami",
+  "voiceMissing": "Telefone na yo ezali na mongongo ya lokota oyo te. Tia yango na Bibongisi → Sisteme → Minoko → Text-to-speech → Google engine → Install voice data.",
+  "installVoice": "Tia mongongo"
+ },
+ "web/src/native/app-icon-strings.ts#APP_ICON_TEXT": {
+  "section": "Elembo ya application",
+  "hint": "iPhone na yo emonisaka nsango ntango ebongwani.",
+  "names.ornate": "Ya kitoko",
+  "names.classic": "Ya kala",
+  "names.framed": "Ezingami",
+  "names.ivory": "Ivory",
+  "isDefault": "Ya libosa",
+  "error": "Elembo ebongwani te sikoyo."
+ },
+ "web/src/native/occasion-strings.ts#OCCASION_TEXT": {
+  "title": "Bikundoli ya bantango ya kalandriye",
+  "hint": "Mpokwa liboso ya eleko moko na moko, na {t}, na mokolo ya kalandriye ya application",
+  "others": "Mikolo ya mpembe mpe Mosala mibale mpe Mosala minei ezali na bikundoli na yango na likolo",
+  "line.ramadan": "Lobi ezali mokolo ya liboso ya Ramadan, na kalandriye",
+  "line.lastTen": "Butu oyo ezali ya liboso ya butu zomi ya nsuka ya Ramadan, na kalandriye",
+  "line.shawwal": "Uta lobi, eleko ya mikolo motoba ya Shawwal ebandi, na kalandriye",
+  "line.dhulHijjah": "Lobi ezali mokolo ya liboso ya mikolo zomi ya Dhul-Hijjah, na kalandriye",
+  "line.arafah": "Lobi ezali mokolo ya Arafa, na kalandriye",
+  "line.tasua": "Lobi ezali Tasu'a, mokolo ya libwa ya Muharram, na kalandriye",
+  "line.ashura": "Lobi ezali Ashura, mokolo ya zomi ya Muharram, na kalandriye"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
+ },
+ "web/src/native/share-text.ts#SHARE_STRINGS": {
+  "fromApp": "Uta na application Muslim"
+ },
+ "web/src/quran/recitation-strings.ts#RECITATION": {
+  "listen": "Yoka",
+  "listenAyah": "Yoka aya",
+  "pause": "Telema",
+  "resume": "Kokoba",
+  "stop": "Telema",
+  "offline": "Kotanga esengi kokangana",
+  "failed": "Kotanga ekoki kosala te sikoyo",
+  "credit": "Kotanga: mp3quran.net",
+  "creditNamed": "Etangami na {name} · mp3quran.net",
+  "reciter": "Mosomi",
+  "nowAyah": "Aya {n}",
+  "wholeOnly": "Sura mobimba kaka, kozanga kolanda baaya",
+  "wholeGroup": "Kotanga ya sura mobimba"
+ },
+ "web/src/quran/qf-strings.ts#QF_PAGES_CREDIT": {
+  "": "Bakomi ya bilokasa ya Mushaf uta na"
+ },
+ "web/src/quran/qf-strings.ts#QF_RECITATION_CREDIT": {
+  "": "Etangami na {name}, uta na"
+ },
+ "web/src/quran/qf-strings.ts#QF_RECITERS_NOTE": {
+  "": "Mwa kotanga oyo euti na"
+ },
+ "web/src/quran/qf-strings.ts#QF_NO_OFFLINE": {
+  "": "Mosomi oyo ayokanaka kaka na enternet; kotanga na ye ebimisami te mpo na koyoka kozanga enternet."
+ },
+ "web/src/v2/daily/arabic-marks.ts#QUOTE_IN_ARABIC": {
+  "": "Likomi na Arabe"
+ },
+ "web/src/v2/daily/names/strings-name-day.ts#NAME_DAY": {
+  "title": "Ye Allah",
+  "cardLabel": "Ye Allah: {name}",
+  "evidence": "Ndakisa",
+  "meaningAyah": "Ndakisa ya Kurani mpo na ndimbola, mpo na maloba ya nkombo te",
+  "duaQuran": "Libondeli uta na Kurani",
+  "praiseQuran": "Lokumu uta na Kurani",
+  "duaSunnah": "Libondeli to kokanisa uta na Sunna",
+  "moreTafsir": "Eteni etikali ya {name} na aya oyo",
+  "madeHeading": "Ndimbola ya mateya ebongisami na application, ezwami te uta na basjeni",
+  "inArabic": "Ndimbola ezali na Arabe",
+  "more": "Mingi na tina ya nkombo oyo",
+  "prev": "Nkombo eleki",
+  "next": "Nkombo elandi",
+  "allNames": "Nkombo nyonso",
+  "orderIntro": "Awa elandi molongo ya karte ya mokolo «Ye Allah», na biteni {n}, moko na moko efungoli lokasa na yango; na suka, eteni ya kobakisa oyo ezali na karte te.",
+  "appendixTitle": "Nkombo oyo ekangami, to oyo kotanga na yango ekesani",
+  "appendixNote": "Maloba ya kobakisa",
+  "inBook": "Nkombo oyo na {book}",
+  "notInList": "Ezali te na liste ya {book}",
+  "meaningLabel": "Ndimbola:",
+  "easyLabel": "Kotanga ya pete:",
+  "deepLabel": "Kotanga ya mozindo:",
+  "share": "Kabola",
+  "shareTitle": "Kabola nkombo lokola elilingi",
+  "shareAlt": "Elilingi ya «{name}» elongo na ndakisa mpe mokapo na yango"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Likundoli ya eteni ya lelo",
+  "when": "Miniti {n} sima ya {p}",
+  "afterWhich": "Sima ya losambo nini",
+  "note": "Likundoli moko ya kimia mokolo na mokolo; efungoli eteni na yo",
+  "body": "Eteni ya lelo, ntango nyonso ekoki yo"
+ },
+ "web/src/offline-line/strings.ts#OFFLINE_LINE": {
+  "connect": "Oyo emonani ntango ozali na enternet."
+ },
+ "web/src/quran/mushaf/indopak-strings.ts#IP_STRINGS": {
+  "name": "Mushaf «Hafs Nastaleeq» uta na Complexe ya Mokonzi Fahd",
+  "line": "Makomi ya Indo-Pak — Hafs 'an 'Asim",
+  "layout": "Bilokasa 610 ya milongo 15, na bilokasa ya fichier ya Complexe.",
+  "failed": "Mushaf oyo efungwami te na eloko na yo. Bimisa yango lisusu uta na «Bamushaf»."
+ },
+ "web/src/quran/mushaf/package-strings.ts#PKG": {
+  "size": "Bonene {size}",
+  "preview": "Tala liboso",
+  "previewHide": "Bomba komona liboso",
+  "previewNote": "Lokasa ya edition oyo uta na enternet; eloko moko etikali na eloko na yo te.",
+  "previewOffline": "Komona liboso esengi enternet.",
+  "download": "Bimisa ({size})",
+  "progress": "Tozali kobimisa… {got} na {size}",
+  "progressLabel": "Tozali kobimisa {name}",
+  "cancel": "Telemisa kobimisa",
+  "resume": "Kokoba kobimisa",
+  "partial": "{got} na {size} ebimisami, mpe ebombami.",
+  "retry": "Meka lisusu",
+  "errIntegrity": "Fichier eyei oyo ekokani na elembo ebombami na application te, boye ebombami te mpe kobimisa etelemi.",
+  "errNetwork": "Kobimisa ekoki kokoba te sikoyo. Oyo eyei ebombami; kokoba ntango olingi.",
+  "errOffline": "Kokangana ezali te sikoyo, mpe kobimisa esengi enternet.",
+  "errQuota": "Eloko na yo ezali na esika mpo na edition oyo te sikoyo.",
+  "errStorage": "Ebombami te na eloko na yo."
  }
 }
