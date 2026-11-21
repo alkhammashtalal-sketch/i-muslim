@@ -9,6 +9,7 @@ import { BAR, barTracker } from './bar-hide'
  *  when the bar hides or comes back, not on each scroll event. */
 export function useBarAutoHide(navRef: RefObject<HTMLElement | null>, on: boolean, pageKey: string): boolean {
   const [hidden, setHidden] = useState(false)
+  const covering = useNightCover(navRef, on)
   const [{ step: dispatch }] = useState(() => barTracker(setHidden))
   useEffect(() => dispatch({ kind: 'reset' }), [pageKey, on, dispatch])
   useEffect(() => {
@@ -46,5 +47,56 @@ export function useBarAutoHide(navRef: RefObject<HTMLElement | null>, on: boolea
       nav?.removeEventListener('focusin', onFocus)
     }
   }, [on, navRef, dispatch])
-  return on && hidden
+  return on && (hidden || covering)
+}
+
+/** On the night page (decision 265 (أ) §9, the NightHome board): the bar never covers the circles' labels or «كل
+ *  الاختصارات». While one of them stands where the bar stands, the bar steps aside (as it does on scrolling down) and
+ *  comes back as soon as they move out of its place; the focus moving into the bar keeps it shown. */
+export const COVER_AVOID = '.sc-shortcuts.is-ringed .sc-label, .yd-alltiles'
+/** Whether a box overlaps the bar's place (pure; tested). */
+export const overlaps = (a: { top: number; bottom: number; left: number; right: number }, b: { top: number; bottom: number; left: number; right: number }) =>
+  a.top < b.bottom && a.bottom > b.top && a.left < b.right && a.right > b.left
+function useNightCover(navRef: RefObject<HTMLElement | null>, on: boolean): boolean {
+  const [cover, setCover] = useState(false)
+  useEffect(() => {
+    if (!on) return setCover(false)
+    const root = document.documentElement
+    let place: DOMRect | null = null
+    let raf = 0
+    const check = () => {
+      raf = 0
+      const nav = navRef.current
+      if (!nav || !('lookNight' in root.dataset) || nav.contains(document.activeElement)) return setCover(false)
+      // the bar's place where it stands when shown (kept from the last time it was seen there)
+      if (!nav.classList.contains('is-hidden')) place = nav.getBoundingClientRect()
+      if (!place) return
+      const hit = [...document.querySelectorAll<HTMLElement>(COVER_AVOID)].some((el) => {
+        const r = el.getBoundingClientRect()
+        return r.width > 0 && overlaps(r, place!)
+      })
+      setCover(hit)
+    }
+    const soon = () => (raf ||= requestAnimationFrame(check))
+    document.addEventListener('scroll', soon, { capture: true, passive: true })
+    window.addEventListener('resize', soon)
+    const mo = new MutationObserver(soon)
+    mo.observe(root, { attributes: true, attributeFilter: ['data-look-night'] })
+    const nav = navRef.current
+    nav?.addEventListener('focusin', soon)
+    nav?.addEventListener('focusout', soon)
+    // the page's content arrives after the first paint (the sky, the cards): look again for a few seconds
+    const t = [300, 1000, 2500].map((ms) => setTimeout(soon, ms))
+    soon()
+    return () => {
+      document.removeEventListener('scroll', soon, { capture: true })
+      window.removeEventListener('resize', soon)
+      mo.disconnect()
+      nav?.removeEventListener('focusin', soon)
+      nav?.removeEventListener('focusout', soon)
+      t.forEach(clearTimeout)
+      if (raf) cancelAnimationFrame(raf)
+    }
+  }, [on, navRef])
+  return cover
 }

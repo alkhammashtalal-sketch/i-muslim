@@ -73,3 +73,15 @@ describe('in the app', () => {
     expect(rm).toMatch(/^@media \(prefers-reduced-motion: reduce\) \{\s*\.v2-nav \{\s*transition: opacity 150ms linear;\s*\}\s*\.v2-nav\.is-hidden \{\s*transform: translateX\(-50%\);\s*opacity: 0;/)
   })
 })
+
+describe('the night page: the bar steps aside from the circles’ labels (decision 265 (أ) §9)', () => {
+  it('a label that meets the bar’s place counts; one beside or above it does not', async () => {
+    const { overlaps, COVER_AVOID } = await import('../../web/src/v2/nav/useBarAutoHide')
+    const bar = { top: 880, bottom: 940, left: 70, right: 370 }
+    expect(overlaps({ top: 900, bottom: 920, left: 20, right: 90 }, bar)).toBe(true)
+    expect(overlaps({ top: 800, bottom: 879, left: 100, right: 200 }, bar)).toBe(false)
+    expect(overlaps({ top: 900, bottom: 920, left: 371, right: 420 }, bar)).toBe(false)
+    expect(COVER_AVOID).toContain('.sc-label')
+    expect(COVER_AVOID).toContain('.yd-alltiles')
+  })
+})
