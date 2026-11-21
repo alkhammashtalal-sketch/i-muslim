@@ -47,8 +47,11 @@ export const SETS = ['daily', 'wird', 'lessons', 'starter', 'newMuslim', 'adhkar
 export async function sharhLangs() {
   // the 23 reviewed (METHOD2_REVIEWED_LANGS, what EXPLAIN_LANGS but Arabic was until add-on 0072-add178 §3.8 opened
   // «اشرح لي بلغتي» to the 32)
-  const { METHOD2_REVIEWED_LANGS } = await import(pathToFileURL(P('shared/langs.ts')).href)
-  return [...METHOD2_REVIEWED_LANGS]
+  const { METHOD2_REVIEWED_LANGS, ALL_LANGS } = await import(pathToFileURL(P('shared/langs.ts')).href)
+  // 1.3.1 (add-on 0072-add234 §2.2): SHARH_LANGS=so,yo,... names the weaker languages too (their rows stay drafts
+  // until the coordinator's Opus review); unset, the 23 reviewed as before.
+  const extra = (process.env.SHARH_LANGS ?? '').split(',').map((x) => x.trim()).filter((x) => x && ALL_LANGS.includes(x) && x !== 'ar')
+  return [...new Set([...METHOD2_REVIEWED_LANGS, ...extra])]
 }
 
 /** The Arabic rows and each language's row, as the scope needs them. Cached. */
