@@ -13,6 +13,416 @@
  },
  "rows": [
   {
+   "id": "2935:benefits",
+   "hadith": "2935",
+   "field": "benefits",
+   "ar": [
+    "لَعْقُ الْأَصَابِعِ، ومثلِه الإنَاء، لما فِيهِ مِنْ الْتِمَاسِ بَرَكَةِ الطَّعام التي لا يُعْلَم: هَلْ هِي في أَوَّلِهِ أَوْ آخِرِهِ ؟ وتَعْظِيمُ نِعَمِ الله، قَلِيلها و كثيرِها، وعَدَمُ التَّكَبُّرِ عَنْهَا.",
+    "صَوْنُ نِعَمِ الله وحِفْظُهَا؛ لِئَلَّا تَقَع في مَوْضِعٍ قَذِرٍ نَجِسٍ، أَوْ تُهَانُ فِيهِ.",
+    "النهي عن مسح الآكل يده بشيء قبل لعقها أو إلعاقها على الكراهة لا على التحريم والله أعلم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2935",
+   "sentences": [
+    "ጣቶችን መላስ፣ ዕቃውም እንደዚሁ፣ ምክንያቱም በውስጡ የማይታወቀውን የምግቡን በረከት መፈለግ አለ፤ በመጀመሪያው ነው ወይስ በመጨረሻው?",
+    "የአላህን ጸጋዎች ትንሹንም ብዙውንም ማክበር፣ በእነርሱም አለመኩራት።",
+    "የአላህን ጸጋዎች መጠበቅና መንከባከብ፤",
+    "ቆሻሻና ነጃሳ በሆነ ቦታ ላይ እንዳይወድቁ ወይም በዚያ እንዳይዋረዱ።",
+    "የሚበላ ሰው እጁን ሳይልሰው ወይም ሳያስልሰው በአንዳች ነገር መጥረጉ የተከለከለው የሚጠላ (መክሩህ) በመሆኑ ነው እንጂ የተከለከለ (ሐራም) በመሆኑ አይደለም፤ አላህ ይበልጥ ያውቃል።"
+   ],
+   "breaks": [
+    0,
+    2,
+    4
+   ],
+   "text": [
+    "ጣቶችን መላስ፣ ዕቃውም እንደዚሁ፣ ምክንያቱም በውስጡ የማይታወቀውን የምግቡን በረከት መፈለግ አለ፤ በመጀመሪያው ነው ወይስ በመጨረሻው? የአላህን ጸጋዎች ትንሹንም ብዙውንም ማክበር፣ በእነርሱም አለመኩራት።",
+    "የአላህን ጸጋዎች መጠበቅና መንከባከብ፤ ቆሻሻና ነጃሳ በሆነ ቦታ ላይ እንዳይወድቁ ወይም በዚያ እንዳይዋረዱ።",
+    "የሚበላ ሰው እጁን ሳይልሰው ወይም ሳያስልሰው በአንዳች ነገር መጥረጉ የተከለከለው የሚጠላ (መክሩህ) በመሆኑ ነው እንጂ የተከለከለ (ሐራም) በመሆኑ አይደለም፤ አላህ ይበልጥ ያውቃል።"
+   ],
+   "backSentences": [
+    "Licking the fingers, and the dish likewise, because in it is seeking the blessing of the food that is not known: is it at its beginning or at its end?",
+    "And honouring the favours of Allah, the little and the much of them, and not being proud towards them.",
+    "Guarding the favours of Allah and protecting them;",
+    "so that they do not fall in a dirty, impure place, or are not despised there.",
+    "The prohibition for the one eating to wipe his hand with something before he licks it or has it licked is by way of dislike (makruh), not of prohibition (haram); Allah knows best."
+   ],
+   "backTranslation": "Licking the fingers, and the dish likewise, because in it is seeking the blessing of the food that is not known: is it at its beginning or at its end? And honouring the favours of Allah, the little and the much of them, and not being proud towards them. Guarding the favours of Allah and protecting them; so that they do not fall in a dirty, impure place, or are not despised there. The prohibition for the one eating to wipe his hand with something before he licks it or has it licked is by way of dislike (makruh), not of prohibition (haram); Allah knows best.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2951:sharh",
+   "hadith": "2951",
+   "field": "sharh",
+   "ar": "أمر النبي صلى الله عليه وسلم أن يصنع له خاتم من ذهب، وكان إذا لبسه جعل فصه في باطن كفه اليمنى، فتبعه الصحابة على ذلك وصنعوا كما صنع، ثم بعد فترة جلس النبي صلى الله عليه وسلم على المنبر ليراه الناس، ثم قال: إني كنت ألبس هذا الخاتم، وأجعل فصه في داخل كفي، ثم رماه وقال: والله لا ألبسه أبدا، وكان ذلك بعد تحريمه، فرمى الصحابة خواتيمهم اقتداء برسول الله صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2951",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከወርቅ የሆነ ቀለበት እንዲሰራላቸው አዘዙ፣ ሲያደርጉትም «جعل فصه في باطن كفه» ቀኝ፣ ሶሐቦችም በዚህ ተከተሏቸውና እርሳቸው እንዳደረጉት አደረጉ፣ ከተወሰነ ጊዜ በኋላም ሰዎች እንዲያዩዋቸው «جلس النبي صلى الله عليه وسلم على المنبر»፣ ከዚያም «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» በመዳፌ ውስጥ፣ ከዚያም ወረወሩትና «والله لا ألبسه أبدا» አሉ፣ ይህም ከተከለከለ በኋላ ነበር፣ ሶሐቦችም የአላህን መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በመከተል ቀለበቶቻቸውን ወረወሩ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከወርቅ የሆነ ቀለበት እንዲሰራላቸው አዘዙ፣ ሲያደርጉትም «جعل فصه في باطن كفه» ቀኝ፣ ሶሐቦችም በዚህ ተከተሏቸውና እርሳቸው እንዳደረጉት አደረጉ፣ ከተወሰነ ጊዜ በኋላም ሰዎች እንዲያዩዋቸው «جلس النبي صلى الله عليه وسلم على المنبر»፣ ከዚያም «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» በመዳፌ ውስጥ፣ ከዚያም ወረወሩትና «والله لا ألبسه أبدا» አሉ፣ ይህም ከተከለከለ በኋላ ነበር፣ ሶሐቦችም የአላህን መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በመከተል ቀለበቶቻቸውን ወረወሩ።",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, ordered that a ring of gold be made for him, and when he wore it «جعل فصه في باطن كفه» right, and the Companions followed him in that and did as he did, then after a while «جلس النبي صلى الله عليه وسلم على المنبر» so that the people would see him, then «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» inside my palm, then he threw it and said: «والله لا ألبسه أبدا», and that was after it was made unlawful, and the Companions threw their rings following the Messenger of Allah, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, ordered that a ring of gold be made for him, and when he wore it «جعل فصه في باطن كفه» right, and the Companions followed him in that and did as he did, then after a while «جلس النبي صلى الله عليه وسلم على المنبر» so that the people would see him, then «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» inside my palm, then he threw it and said: «والله لا ألبسه أبدا», and that was after it was made unlawful, and the Companions threw their rings following the Messenger of Allah, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "جعل فصه في باطن كفه",
+    "جلس النبي صلى الله عليه وسلم على المنبر",
+    "قال: إني كنت ألبس هذا الخاتم، وأجعل فصه",
+    "والله لا ألبسه أبدا"
+   ],
+   "keptMore": [
+    {
+     "ar": "جعل فصه في باطن كفه",
+     "why": "sentence"
+    },
+    {
+     "ar": "جلس النبي صلى الله عليه وسلم على المنبر",
+     "why": "sentence"
+    },
+    {
+     "ar": "والله لا ألبسه أبدا",
+     "why": "speech"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "خاتم من ذهب",
+     "why": "decision 114 (1): a noun phrase naming the thing made (a ring of gold), after the explainer's own verb «أمر أن يصنع له»; not the hadith's sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2951:benefits",
+   "hadith": "2951",
+   "field": "benefits",
+   "ar": [
+    "جواز التختم اقتداءًا بالنبي -صلى الله عليه وسلم-.",
+    "جعل فصه من قبل الراحة ليقبض عليه في المحال القذرة، إذا كان فيه اسم الله -تعالى-.",
+    "أن التختم بخاتم الذهب كان مباحا للرجال أولا، ثم نسخ.",
+    "تحريم التختم بخاتم الذهب للرجال، ودليله نزع النبي -صلى الله عليه وسلم- الخاتم الذهبي ورميه به وقسمه ألا يلبسه أبدا.",
+    "فضل الصحابة، وسرعة اقتدائهم بالنبي -صلى الله عليه وسلم-، إذ نزعوا خواتيمهم ساعة نزع خاتمه -صلى الله عليه وسلم-.",
+    "أن يكون التختم باليد اليمنى، لأن اليمين لكل طيب، والشمال معدة لمباشرة الأشياء غير المستطابة.",
+    "الزجر عن لبس خواتم الذهب، وبيان أن عمل بعض من الناس اليوم بتختمهم بالذهب مناف للشرع.",
+    "إطلاق لفظ اللبس على التختم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2951",
+   "sentences": [
+    "ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በመከተል ቀለበት ማድረግ እንደሚፈቀድ።",
+    "የቀለበቱን ፈርጥ ወደ መዳፉ በኩል ያደረጉት በላዩ ላይ የአላህ ተዓላ ስም ካለ በቆሻሻ ቦታዎች እንዲጨብጡት ነው።",
+    "የወርቅ ቀለበት ማድረግ ለወንዶች መጀመሪያ የተፈቀደ እንደነበረ፣ ከዚያም እንደተሻረ።",
+    "የወርቅ ቀለበት ማድረግ ለወንዶች ሐራም መሆኑ፣ ማስረጃውም ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የወርቁን ቀለበት አውልቀው መወርወራቸውና «ألا يلبسه أبدا» ብለው መማላቸው ነው።",
+    "የሶሐቦች ደረጃና ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በፍጥነት መከተላቸው፣ እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ቀለበታቸውን ባወለቁበት ሰዓት ቀለበቶቻቸውን አውልቀዋልና።",
+    "ቀለበት በቀኝ እጅ መደረጉ፣ ምክንያቱም ቀኝ ለመልካም ነገር ሁሉ ነው፣ ግራ ደግሞ ያልተወደዱ ነገሮችን ለመንካት የተዘጋጀ ነው።",
+    "የወርቅ ቀለበቶችን ከመልበስ መገሰጽ፣ እና ዛሬ አንዳንድ ሰዎች ወርቅ ቀለበት የሚያደርጉት ከሸሪዓ ጋር የሚቃረን መሆኑን ማብራራት።",
+    "«መልበስ» የሚለውን ቃል ቀለበት ለማድረግ መጠቀም።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በመከተል ቀለበት ማድረግ እንደሚፈቀድ።",
+    "የቀለበቱን ፈርጥ ወደ መዳፉ በኩል ያደረጉት በላዩ ላይ የአላህ ተዓላ ስም ካለ በቆሻሻ ቦታዎች እንዲጨብጡት ነው።",
+    "የወርቅ ቀለበት ማድረግ ለወንዶች መጀመሪያ የተፈቀደ እንደነበረ፣ ከዚያም እንደተሻረ።",
+    "የወርቅ ቀለበት ማድረግ ለወንዶች ሐራም መሆኑ፣ ማስረጃውም ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና የወርቁን ቀለበት አውልቀው መወርወራቸውና «ألا يلبسه أبدا» ብለው መማላቸው ነው።",
+    "የሶሐቦች ደረጃና ነቢዩን የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በፍጥነት መከተላቸው፣ እርሳቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ቀለበታቸውን ባወለቁበት ሰዓት ቀለበቶቻቸውን አውልቀዋልና።",
+    "ቀለበት በቀኝ እጅ መደረጉ፣ ምክንያቱም ቀኝ ለመልካም ነገር ሁሉ ነው፣ ግራ ደግሞ ያልተወደዱ ነገሮችን ለመንካት የተዘጋጀ ነው።",
+    "የወርቅ ቀለበቶችን ከመልበስ መገሰጽ፣ እና ዛሬ አንዳንድ ሰዎች ወርቅ ቀለበት የሚያደርጉት ከሸሪዓ ጋር የሚቃረን መሆኑን ማብራራት።",
+    "«መልበስ» የሚለውን ቃል ቀለበት ለማድረግ መጠቀም።"
+   ],
+   "backSentences": [
+    "The permissibility of wearing a ring, following the Prophet, peace and blessings of Allah be upon him.",
+    "He turned the stone of the ring towards the palm so that he could hold it closed in dirty places, if the name of Allah the Exalted is on it.",
+    "That wearing a gold ring was first permitted for men, then it was abrogated.",
+    "Wearing a gold ring is forbidden for men, and its proof is that the Prophet, peace and blessings of Allah be upon him, took off the gold ring, threw it and swore «ألا يلبسه أبدا».",
+    "The merit of the Companions and their quick following of the Prophet, peace and blessings of Allah be upon him, since they took off their rings at the very moment he, peace and blessings of Allah be upon him, took off his ring.",
+    "That the ring is worn on the right hand, because the right is for everything good and the left is set aside for touching disliked things.",
+    "The rebuke against wearing gold rings, and the statement that some people's wearing of gold rings today is contrary to the Sharia.",
+    "Using the word «wearing» for putting on a ring."
+   ],
+   "backTranslation": "The permissibility of wearing a ring, following the Prophet, peace and blessings of Allah be upon him. He turned the stone of the ring towards the palm so that he could hold it closed in dirty places, if the name of Allah the Exalted is on it. That wearing a gold ring was first permitted for men, then it was abrogated. Wearing a gold ring is forbidden for men, and its proof is that the Prophet, peace and blessings of Allah be upon him, took off the gold ring, threw it and swore «ألا يلبسه أبدا». The merit of the Companions and their quick following of the Prophet, peace and blessings of Allah be upon him, since they took off their rings at the very moment he, peace and blessings of Allah be upon him, took off his ring. That the ring is worn on the right hand, because the right is for everything good and the left is set aside for touching disliked things. The rebuke against wearing gold rings, and the statement that some people's wearing of gold rings today is contrary to the Sharia. Using the word «wearing» for putting on a ring.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "ألا يلبسه أبدا"
+   ],
+   "keptMore": [
+    {
+     "ar": "ألا يلبسه أبدا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2952:sharh",
+   "hadith": "2952",
+   "field": "sharh",
+   "ar": "سئل النبي صلى الله عليه وسلم عن شرب البتع الذي هو نبيذ العسل، فأتى صلى الله عليه وسلم بجواب عام شامل، مفاده أنه لا عبرة باختلاف الأسماء، ما دام المعنى واحداً، والحقيقة واحدة.\nفكل شراب أسكر، فهو خمر محرَّم، من أي نوع أخذ.\nوهو من جوامع كَلِمه صلى الله عليه وسلم وحسن بيانه عن ربه، ولهذا جاء من العلم في مدة بعثته بما يسعد البشرية في الدنيا والآخرة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2952",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከማር የሚሰራውን መጠጥ (ጠጅ) ቢትዕ መጠጣትን አስመልክቶ ተጠየቁ፣ እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሁሉን አቀፍ አጠቃላይ መልስ ሰጡ፣ ትርጉሙም ፍሬ ነገሩ አንድ እስከሆነና እውነታው አንድ እስከሆነ ድረስ የስሞች መለያየት ዋጋ የለውም የሚል ነው።",
+    "«فكل شراب أسكر»፣ ከየትኛውም ዓይነት ቢሰራ የተከለከለ አስካሪ መጠጥ (ኸምር) ነው።",
+    "ይህም ከአጭርና ብዙ ትርጉም ካላቸው ንግግሮቻቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እና ከጌታቸው ካስተላለፉት መልካም ገለጻ ነው፣ ለዚህም በተላኩበት ዘመን የሰው ልጆችን በዱንያም በመጪው አለም የሚያስደስት እውቀት ይዘው መጡ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከማር የሚሰራውን መጠጥ (ጠጅ) ቢትዕ መጠጣትን አስመልክቶ ተጠየቁ፣ እርሳቸውም የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ሁሉን አቀፍ አጠቃላይ መልስ ሰጡ፣ ትርጉሙም ፍሬ ነገሩ አንድ እስከሆነና እውነታው አንድ እስከሆነ ድረስ የስሞች መለያየት ዋጋ የለውም የሚል ነው።\n\n«فكل شراب أسكر»፣ ከየትኛውም ዓይነት ቢሰራ የተከለከለ አስካሪ መጠጥ (ኸምር) ነው።\n\nይህም ከአጭርና ብዙ ትርጉም ካላቸው ንግግሮቻቸው የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እና ከጌታቸው ካስተላለፉት መልካም ገለጻ ነው፣ ለዚህም በተላኩበት ዘመን የሰው ልጆችን በዱንያም በመጪው አለም የሚያስደስት እውቀት ይዘው መጡ።",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, was asked about drinking al-bit', which is a drink of honey, and he, peace and blessings of Allah be upon him, gave a general, all-embracing answer, whose meaning is that the difference of names has no weight as long as the meaning is one and the reality is one.",
+    "«فكل شراب أسكر», it is forbidden wine, from whatever kind it is made.",
+    "And this is among his concise words of wide meaning, peace and blessings of Allah be upon him, and his fine explanation from his Lord, and for this in the time of his mission he brought knowledge that makes mankind happy in this world and the Hereafter."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, was asked about drinking al-bit', which is a drink of honey, and he, peace and blessings of Allah be upon him, gave a general, all-embracing answer, whose meaning is that the difference of names has no weight as long as the meaning is one and the reality is one. «فكل شراب أسكر», it is forbidden wine, from whatever kind it is made. And this is among his concise words of wide meaning, peace and blessings of Allah be upon him, and his fine explanation from his Lord, and for this in the time of his mission he brought knowledge that makes mankind happy in this world and the Hereafter.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فكل شراب أسكر"
+   ],
+   "keptMore": [
+    {
+     "ar": "فكل شراب أسكر",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2952:benefits",
+   "hadith": "2952",
+   "field": "benefits",
+   "ar": [
+    "تعليق الحرمة على الإسكار، فكل مسكر حرام، ويجب على من تناوله حد الخمر ولو كان القدر الذي أخذه لا يسكر.",
+    "أن المفتي يجيب السائل بزيادة عن ما سأل عنه إذا كان ذلك مما يحتاج إليه السائل",
+    "أنه لا فرق بين قليل المسكر وكثيره في التحريم.",
+    "تحريم ما يسكر ولو لم يكن شرابا, فيدخل في ذلك الحشيشة وغيرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2952",
+   "sentences": [
+    "ክልከላው በማስከር ላይ የተንጠለጠለ መሆኑ፣ ስለዚህ የሚያሰክር ሁሉ ሐራም ነው፣ የጠጣውም ሰው የወሰደው መጠን ባያሰክርም እንኳ የአስካሪ መጠጥ ቅጣት (ሐድ) ግዴታ ይሆንበታል።",
+    "ሙፍቲው ጠያቂው የሚያስፈልገው ነገር ከሆነ ከጠየቀው በላይ ጨምሮ እንደሚመልስለት",
+    "በክልከላው የሚያሰክር ነገር ትንሹና ብዙው ልዩነት እንደሌለው።",
+    "የሚያሰክር ነገር መጠጥ ባይሆንም እንኳ ሐራም መሆኑ፣ ስለዚህ ሐሺሽና ሌሎችም በዚህ ውስጥ ይገባሉ።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "ክልከላው በማስከር ላይ የተንጠለጠለ መሆኑ፣ ስለዚህ የሚያሰክር ሁሉ ሐራም ነው፣ የጠጣውም ሰው የወሰደው መጠን ባያሰክርም እንኳ የአስካሪ መጠጥ ቅጣት (ሐድ) ግዴታ ይሆንበታል።",
+    "ሙፍቲው ጠያቂው የሚያስፈልገው ነገር ከሆነ ከጠየቀው በላይ ጨምሮ እንደሚመልስለት",
+    "በክልከላው የሚያሰክር ነገር ትንሹና ብዙው ልዩነት እንደሌለው።",
+    "የሚያሰክር ነገር መጠጥ ባይሆንም እንኳ ሐራም መሆኑ፣ ስለዚህ ሐሺሽና ሌሎችም በዚህ ውስጥ ይገባሉ።"
+   ],
+   "backSentences": [
+    "Prohibition is tied to intoxication, so everything that intoxicates is forbidden, and the legal punishment for wine is obligatory on whoever consumed it even if the amount he took does not intoxicate.",
+    "That the mufti answers the questioner with more than what he asked if it is something the questioner needs",
+    "That in prohibition there is no difference between a little and a lot of what intoxicates.",
+    "The prohibition of what intoxicates even if it is not a drink, so hashish and the like are included in that."
+   ],
+   "backTranslation": "Prohibition is tied to intoxication, so everything that intoxicates is forbidden, and the legal punishment for wine is obligatory on whoever consumed it even if the amount he took does not intoxicate. That the mufti answers the questioner with more than what he asked if it is something the questioner needs That in prohibition there is no difference between a little and a lot of what intoxicates. The prohibition of what intoxicates even if it is not a drink, so hashish and the like are included in that.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2954:sharh",
+   "hadith": "2954",
+   "field": "sharh",
+   "ar": "خطب عمر بن الخطاب رضي الله عنه في مسجد رسول الله صلى الله عليه وسلم وعلى منبره هذه الخطبة، وقرر فيها رضي الله عنه أن الخمر ما خامر العقل، فالخمر لا يختص بالعنب، بل حتى الشراب المسكر المصنوع من التمر أو العسل أو الحنطة خمر، وقد ذكر عمر رضي الله عنه في خطبته أن ثلاث مسائل فيها إشكال عندهم، تمنى أن لو كان عهد النبي صلى الله عليه وسلم في هذه الثلاث المسائل عهداً إلى أمته ينتهون إليه فيها، وهي: ميراث الجد، وميراث كل ميت لا ولد له ولا والد، وبعض أبواب الربا، والحمد لله أن الحكم في هذه الثلاث المسائل معلوم، وليس معنى هذا أن النبي صلى الله عليه وسلم لم يبينهن، فقد أتم الرسالة، وأدى الأمانة، وبلغ عن الله ما هو أخفى وأقل شأنا منهن، ولكن عمر رضي الله عنه يريد أن يكون فيها نص صريح واضح لا يحتمل الاجتهاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2954",
+   "sentences": [
+    "ዑመር ኢብኑል ኸጣብ አላህ መልካም ሥራውን ይውደድለትና ይህን ኹጥባ በአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መስጂድ ውስጥ በሚንበራቸው ላይ አደረገ፣ በዚህም ውስጥ አላህ መልካም ሥራውን ይውደድለትና «الخمر ما خامر العقل» መሆኑን አረጋገጠ፣ ስለዚህ ኸምር በወይን ብቻ የተወሰነ አይደለም፣ ይልቁንም ከተምር፣ ከማር ወይም ከስንዴ የተሰራ የሚያሰክር መጠጥም ኸምር ነው፤ ዑመር አላህ መልካም ሥራውን ይውደድለትና በኹጥባው ሦስት ጉዳዮች በእነርሱ ዘንድ ግልጽ ያልሆኑ እንደነበሩ ጠቅሶ፣ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በእነዚህ ሦስት ጉዳዮች ለእርሳቸው ኡመት የሚቆሙበትን ግልጽ መመሪያ ቢተዉላቸው ኖሮ ብሎ ተመኘ፤ እነርሱም፦ የአያት ውርስ፣ ልጅም ወላጅም የሌለው የሞተ ሰው ሁሉ ውርስ፣ እና አንዳንድ የአራጣ (ሪባ) ምዕራፎች ናቸው፤ ምስጋና ለአላህ ይሁን፣ የእነዚህ ሦስት ጉዳዮች ብይን የታወቀ ነው፤ የዚህም ትርጉም ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አላብራሯቸውም ማለት አይደለም፣ መልክቱን አሟልተዋልና፣ አደራውንም ተወጥተዋል፣ ከእነርሱ የበለጠ የተሰወረውንና ደረጃው ያነሰውንም ከአላህ አድርሰዋል፤ ነገር ግን ዑመር አላህ መልካም ሥራውን ይውደድለትና በእነርሱ ላይ ኢጅቲሃድ የማይቀበል ግልጽና የማያሻማ ማስረጃ እንዲኖር ፈልጎ ነበር።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ዑመር ኢብኑል ኸጣብ አላህ መልካም ሥራውን ይውደድለትና ይህን ኹጥባ በአላህ መልክተኛ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና መስጂድ ውስጥ በሚንበራቸው ላይ አደረገ፣ በዚህም ውስጥ አላህ መልካም ሥራውን ይውደድለትና «الخمر ما خامر العقل» መሆኑን አረጋገጠ፣ ስለዚህ ኸምር በወይን ብቻ የተወሰነ አይደለም፣ ይልቁንም ከተምር፣ ከማር ወይም ከስንዴ የተሰራ የሚያሰክር መጠጥም ኸምር ነው፤ ዑመር አላህ መልካም ሥራውን ይውደድለትና በኹጥባው ሦስት ጉዳዮች በእነርሱ ዘንድ ግልጽ ያልሆኑ እንደነበሩ ጠቅሶ፣ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና በእነዚህ ሦስት ጉዳዮች ለእርሳቸው ኡመት የሚቆሙበትን ግልጽ መመሪያ ቢተዉላቸው ኖሮ ብሎ ተመኘ፤ እነርሱም፦ የአያት ውርስ፣ ልጅም ወላጅም የሌለው የሞተ ሰው ሁሉ ውርስ፣ እና አንዳንድ የአራጣ (ሪባ) ምዕራፎች ናቸው፤ ምስጋና ለአላህ ይሁን፣ የእነዚህ ሦስት ጉዳዮች ብይን የታወቀ ነው፤ የዚህም ትርጉም ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና አላብራሯቸውም ማለት አይደለም፣ መልክቱን አሟልተዋልና፣ አደራውንም ተወጥተዋል፣ ከእነርሱ የበለጠ የተሰወረውንና ደረጃው ያነሰውንም ከአላህ አድርሰዋል፤ ነገር ግን ዑመር አላህ መልካም ሥራውን ይውደድለትና በእነርሱ ላይ ኢጅቲሃድ የማይቀበል ግልጽና የማያሻማ ማስረጃ እንዲኖር ፈልጎ ነበር።",
+   "backSentences": [
+    "Umar ibn al-Khattab, may Allah be pleased with him, gave this sermon in the mosque of the Messenger of Allah, peace and blessings of Allah be upon him, and on his pulpit, and in it he, may Allah be pleased with him, established that «الخمر ما خامر العقل», so wine is not limited to grapes; rather even the intoxicating drink made from dates, honey or wheat is wine; and Umar, may Allah be pleased with him, mentioned in his sermon that three questions were unclear to them, and he wished that the Prophet, peace and blessings of Allah be upon him, had left his Ummah a clear instruction on these three questions at which they would stop, and they are: the inheritance of the grandfather, the inheritance of every dead person who has neither child nor parent, and some chapters of usury; praise be to Allah, the ruling on these three questions is known; and this does not mean that the Prophet, peace and blessings of Allah be upon him, did not explain them, for he completed the message, fulfilled the trust and conveyed from Allah what is more hidden and of less importance than them; but Umar, may Allah be pleased with him, wanted there to be an explicit, clear text on them that leaves no room for ijtihad."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, may Allah be pleased with him, gave this sermon in the mosque of the Messenger of Allah, peace and blessings of Allah be upon him, and on his pulpit, and in it he, may Allah be pleased with him, established that «الخمر ما خامر العقل», so wine is not limited to grapes; rather even the intoxicating drink made from dates, honey or wheat is wine; and Umar, may Allah be pleased with him, mentioned in his sermon that three questions were unclear to them, and he wished that the Prophet, peace and blessings of Allah be upon him, had left his Ummah a clear instruction on these three questions at which they would stop, and they are: the inheritance of the grandfather, the inheritance of every dead person who has neither child nor parent, and some chapters of usury; praise be to Allah, the ruling on these three questions is known; and this does not mean that the Prophet, peace and blessings of Allah be upon him, did not explain them, for he completed the message, fulfilled the trust and conveyed from Allah what is more hidden and of less importance than them; but Umar, may Allah be pleased with him, wanted there to be an explicit, clear text on them that leaves no room for ijtihad.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "الخمر ما خامر العقل"
+   ],
+   "keptMore": [
+    {
+     "ar": "الخمر ما خامر العقل",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2954:benefits",
+   "hadith": "2954",
+   "field": "benefits",
+   "ar": [
+    "أن الخمر التي أنزل تحريمها وفهمها الصحابة عند النزول، هي: كل ما خامر العقل، سواء كانت من عنب أو غيره.",
+    "أن العالم مهما بلغ من العلم، فإنه لا يحيط به، ويخفى عليه أشياء.",
+    "المسألة الأولى من المسائل الثلاث توريث الجد مع الإخوة الأشقاء أو لأب، والحكم فيها أن الجد يقوم مقام الأب، فلا يرث الإخوة مع وجود الجد، وهو حكم أبي بكر -رضي الله عنه- وغيره.",
+    "الثانية الكلالة ومعناها الذي يموت، وليس له ولد ولا والد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2954",
+   "sentences": [
+    "ክልከላው የወረደውና ሶሐቦች በወረደ ጊዜ የተረዱት ኸምር፦ ከወይንም ይሁን ከሌላ ነገር «ما خامر العقل» የሆነ ነገር ሁሉ መሆኑ።",
+    "ዓሊም ምንም ያህል እውቀት ላይ ቢደርስ እውቀትን ሁሉ እንደማያካብብ፣ የሚሰወሩበትም ነገሮች እንዳሉ።",
+    "ከሦስቱ ጉዳዮች የመጀመሪያው አያትን ከእናትና ከአባት ወንድሞች ወይም ከአባት ወንድሞች ጋር ማውረስ ነው፤ ብይኑም አያት በአባት ቦታ ይቆማል፣ ስለዚህ አያት እያለ ወንድሞች አይወርሱም፤ ይህም የአቡበክር አላህ መልካም ሥራውን ይውደድለትና እና የሌሎችም ብይን ነው።",
+    "ሁለተኛው ‹ከላላ› ነው፣ ትርጉሙም ልጅም ወላጅም ሳይኖረው የሚሞት ሰው ነው።"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "ክልከላው የወረደውና ሶሐቦች በወረደ ጊዜ የተረዱት ኸምር፦ ከወይንም ይሁን ከሌላ ነገር «ما خامر العقل» የሆነ ነገር ሁሉ መሆኑ።",
+    "ዓሊም ምንም ያህል እውቀት ላይ ቢደርስ እውቀትን ሁሉ እንደማያካብብ፣ የሚሰወሩበትም ነገሮች እንዳሉ።",
+    "ከሦስቱ ጉዳዮች የመጀመሪያው አያትን ከእናትና ከአባት ወንድሞች ወይም ከአባት ወንድሞች ጋር ማውረስ ነው፤ ብይኑም አያት በአባት ቦታ ይቆማል፣ ስለዚህ አያት እያለ ወንድሞች አይወርሱም፤ ይህም የአቡበክር አላህ መልካም ሥራውን ይውደድለትና እና የሌሎችም ብይን ነው።",
+    "ሁለተኛው ‹ከላላ› ነው፣ ትርጉሙም ልጅም ወላጅም ሳይኖረው የሚሞት ሰው ነው።"
+   ],
+   "backSentences": [
+    "That the wine whose prohibition was sent down, and which the Companions understood when it was sent down, is: everything that is «ما خامر العقل», whether it is from grapes or something else.",
+    "That the scholar, however much knowledge he reaches, does not encompass it all, and things are hidden from him.",
+    "The first of the three questions is the inheritance of the grandfather together with the full brothers or the paternal brothers, and its ruling is that the grandfather takes the place of the father, so the brothers do not inherit while the grandfather is present, and this is the ruling of Abu Bakr, may Allah be pleased with him, and others.",
+    "The second is al-kalalah, and its meaning is the one who dies having neither child nor parent."
+   ],
+   "backTranslation": "That the wine whose prohibition was sent down, and which the Companions understood when it was sent down, is: everything that is «ما خامر العقل», whether it is from grapes or something else. That the scholar, however much knowledge he reaches, does not encompass it all, and things are hidden from him. The first of the three questions is the inheritance of the grandfather together with the full brothers or the paternal brothers, and its ruling is that the grandfather takes the place of the father, so the brothers do not inherit while the grandfather is present, and this is the ruling of Abu Bakr, may Allah be pleased with him, and others. The second is al-kalalah, and its meaning is the one who dies having neither child nor parent.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.sahabah"
+   ],
+   "keptArabic": [
+    "ما خامر العقل"
+   ],
+   "keptMore": [
+    {
+     "ar": "ما خامر العقل",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2979:sharh",
+   "hadith": "2979",
+   "field": "sharh",
+   "ar": "كان كعب بن مالك الأنصاري رضي الله عنه أحد الثلاثة الذين خُلِّفُوا عن غزوة تبوك بلا نفاق ولا عذر، فلما رجع النبي صلى الله عليه وسلم من تلك الغزوة، هجرهم، وأمر أصحابه بهجرهم، ومازالوا مهجورين، حتى نزلت توبتهم ورضي الله عنهم، فرضي الرسول والصحابة، فكان من شدة فرح كعب برضا الله عنه وقبول توبته أن أراد أن يتصدق بكل ماله لوجه الله تعالى ، فأرشده النبي صلى الله عليه وسلم إلى غير ذلك بأن يمسك بعض ماله، فالله تعالى لما علم صدق نيته وحسن توبته، غفر له ذنبه، وتجاوز عنه، ولو لم يفعل هذا، فالله لا يكلف نفساً إلا وسعها، وقد أنفق بعض ماله، فرحا برضا الله تعالى ، وليجد ثوابه مُدَّخراً عنده وأبقى بعضه، ليقوم بمصالحه ونفقاته الواجبة من مؤونة نفسه، ومؤونة من يعول، والله رؤوف بعباده.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2979",
+   "sentences": [
+    "ከዕብ ኢብኑ ማሊክ አል-አንሷሪ አላህ መልካም ሥራውን ይውደድለትና ያለ ንፍቅና እና ያለ ምክንያት ከተቡክ ዘመቻ ከቀሩት ሦስቱ አንዱ ነበር፤ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከዚያ ዘመቻ በተመለሱ ጊዜ አገለሏቸው፣ ሶሐቦቻቸውንም እንዲያገልሏቸው አዘዙ፣ ተውበታቸው እስኪወርድና አላህ እስኪወድላቸው ድረስ እንደተገለሉ ቆዩ፣ ከዚያም መልክተኛውና ሶሐቦች ወደዱላቸው፤ ከዕብ አላህ በእርሱ በመውደዱና ተውበቱ በመቀበሉ ከነበረው የደስታ ብርታት የተነሳ ንብረቱን በሙሉ ለአላህ ተዓላ ፊት ብሎ ሶደቃ ሊሰጥ ፈለገ፣ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ግን ወደ ሌላ ነገር መሩት፣ ይኸውም «يمسك بعض ماله» እንዲያደርግ ነው፤ አላህ ተዓላ የኒያውን እውነተኛነትና የተውበቱን መልካምነት ባወቀ ጊዜ ይህን ባያደርግም እንኳ ኃጢአቱን ማረው፣ አለፈውም፣ አላህ ነፍስን ከአቅሟ በላይ አያስገድድምና፤ በአላህ ተዓላ ውዴታ በመደሰትና ምንዳውን እርሱ ዘንድ ተቀምጦ እንዲያገኘው ከንብረቱ ከፊሉን ሰጠ፣ ከፊሉንም ጉዳዮቹንና የራሱንና የሚያስተዳድራቸውን ሰዎች ቀለብ የመሳሰሉ ግዴታ ወጪዎቹን ለመሸፈን አስቀረ፤ አላህም ለባሮቹ ሩኅሩኅ ነው።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ከዕብ ኢብኑ ማሊክ አል-አንሷሪ አላህ መልካም ሥራውን ይውደድለትና ያለ ንፍቅና እና ያለ ምክንያት ከተቡክ ዘመቻ ከቀሩት ሦስቱ አንዱ ነበር፤ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ከዚያ ዘመቻ በተመለሱ ጊዜ አገለሏቸው፣ ሶሐቦቻቸውንም እንዲያገልሏቸው አዘዙ፣ ተውበታቸው እስኪወርድና አላህ እስኪወድላቸው ድረስ እንደተገለሉ ቆዩ፣ ከዚያም መልክተኛውና ሶሐቦች ወደዱላቸው፤ ከዕብ አላህ በእርሱ በመውደዱና ተውበቱ በመቀበሉ ከነበረው የደስታ ብርታት የተነሳ ንብረቱን በሙሉ ለአላህ ተዓላ ፊት ብሎ ሶደቃ ሊሰጥ ፈለገ፣ ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና ግን ወደ ሌላ ነገር መሩት፣ ይኸውም «يمسك بعض ماله» እንዲያደርግ ነው፤ አላህ ተዓላ የኒያውን እውነተኛነትና የተውበቱን መልካምነት ባወቀ ጊዜ ይህን ባያደርግም እንኳ ኃጢአቱን ማረው፣ አለፈውም፣ አላህ ነፍስን ከአቅሟ በላይ አያስገድድምና፤ በአላህ ተዓላ ውዴታ በመደሰትና ምንዳውን እርሱ ዘንድ ተቀምጦ እንዲያገኘው ከንብረቱ ከፊሉን ሰጠ፣ ከፊሉንም ጉዳዮቹንና የራሱንና የሚያስተዳድራቸውን ሰዎች ቀለብ የመሳሰሉ ግዴታ ወጪዎቹን ለመሸፈን አስቀረ፤ አላህም ለባሮቹ ሩኅሩኅ ነው።",
+   "backSentences": [
+    "Ka'b ibn Malik al-Ansari, may Allah be pleased with him, was one of the three who stayed behind from the expedition of Tabuk without hypocrisy and without excuse; when the Prophet, peace and blessings of Allah be upon him, returned from that expedition he shunned them and ordered his Companions to shun them, and they remained shunned until their repentance was sent down and Allah was pleased with them, so the Messenger and the Companions were pleased; and from the intensity of Ka'b's joy at Allah's pleasure with him and the acceptance of his repentance, he wanted to give all his wealth in charity for the sake of Allah the Exalted, so the Prophet, peace and blessings of Allah be upon him, guided him to something else, that he should «يمسك بعض ماله»; and Allah the Exalted, when He knew the truthfulness of his intention and the goodness of his repentance, forgave him his sin and pardoned him even if he had not done this, for Allah does not burden a soul beyond its capacity; and he spent part of his wealth out of joy at the pleasure of Allah the Exalted, and so that he would find its reward stored with Him, and he kept part of it to see to his needs and his obligatory expenses, his own provision and the provision of those he supports; and Allah is Kind to His servants."
+   ],
+   "backTranslation": "Ka'b ibn Malik al-Ansari, may Allah be pleased with him, was one of the three who stayed behind from the expedition of Tabuk without hypocrisy and without excuse; when the Prophet, peace and blessings of Allah be upon him, returned from that expedition he shunned them and ordered his Companions to shun them, and they remained shunned until their repentance was sent down and Allah was pleased with them, so the Messenger and the Companions were pleased; and from the intensity of Ka'b's joy at Allah's pleasure with him and the acceptance of his repentance, he wanted to give all his wealth in charity for the sake of Allah the Exalted, so the Prophet, peace and blessings of Allah be upon him, guided him to something else, that he should «يمسك بعض ماله»; and Allah the Exalted, when He knew the truthfulness of his intention and the goodness of his repentance, forgave him his sin and pardoned him even if he had not done this, for Allah does not burden a soul beyond its capacity; and he spent part of his wealth out of joy at the pleasure of Allah the Exalted, and so that he would find its reward stored with Him, and he kept part of it to see to his needs and his obligatory expenses, his own provision and the provision of those he supports; and Allah is Kind to His servants.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يمسك بعض ماله"
+   ],
+   "keptMore": [
+    {
+     "ar": "يمسك بعض ماله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -451,5 +861,14 @@
    "reviewer": null
   }
  ],
- "left": []
+ "left": [
+  {
+   "id": "2935:sharh",
+   "reason": "The explanation brings, without quotation marks, the words of another narration, the Prophet's own reason for the command («فإنه لا يدري في أي طعامه البركة», HadeethEnc 10103): a run of six words, under the checker's WARN_RUN, so it cannot be kept in Arabic with its number, and translating it would translate a hadith (CLAUDE.md §1; decision 167 (ب)). Left out as in Somali after review 14 (decisions 116 and 37). Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "2979:benefits",
+   "reason": "Benefit 2 (sentence 3) quotes «ابدأ بنفسك ثم بمن تعول», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  }
+ ]
 }
