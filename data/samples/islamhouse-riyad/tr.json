@@ -4,6 +4,24 @@
  "staged": "data/raw/staging-1.3/islamhouse-riyad/tr/tk_Riad_righteous.doc.txt",
  "rows": [
   {
+   "id": "4812",
+   "n": 2,
+   "text": "Mü’minlerin annesi Ümmü Abdullah diye künyelenen Aişe (Allah Ondan razı olsun) dan rivayete göre Rasûlullah (sallallahu aleyhi vesellem) şöyle buyurmuşlardır: “Kıyamete doğru bir ordu Kabe’ye saldırmak üzere yola çıkacak, çıplak çöl gibi bir yere geldiklerinde hepsi birden yerin dibine batırılacaklardır.” Aişe (Allah Ondan razı olsun); Ya Rasûlallah onların arasında kütü niyetli olmayanlar veya tıcaret yapmak için gelenler varken hepsi birden nasıl yerin dibine batar? diye sordum. Rasûlullah (sallallahu aleyhi vesellem): “Evet hepsi birden yerin dibine geçecektir. Ahirette de diriltilip niyetlerine göre hesaba çekileceklerdir.” (Buhârî, Büyu’ 49; Müslim, Fiten 4-8)",
+   "line": 39
+  },
+  {
+   "id": "4557",
+   "n": 4,
+   "text": "Ebû Abdullah Cabir İbn Abdullah el Ensarî (Allah Onlardan razı olsun)şöyle demiştir: Peygamberimiz (sallallahu aleyhi vesellem)’le birlikte bir savaşta beraberdik buyurdular ki: “Hasta olmaları yüzünden Medine’de kalıp savaşa katılamayan öyle kimseler var ki; siz bir yolda yürüdüğünüz ve bir vadiyi geçtiğinizde onlar niyetlerinden dolayı sizinle beraber gibidirler.” Başka bir rivayette ise: “Sevap kazanmakta onlar size ortak oldular.” şeklindedir. (Müslim, İmâra 159)\nYine Enes (Allah Ondan razı olsun)’den rivayet edildiğine göre şöyle buyurmuştur: Peygamber (sallallahu aleyhi vesellem) ile Tebük savaşından döndüğümüzde şöyle buyurdular: “Medine’de bizim arkamızda kalan öyle kimseler var ki; her hangi bir dağ yolunu veya bir vadiyi geçsek onlar da bizimle beraber sevap kazanırlar, onları özürleri alıkoymuştur.” (Buhârî, Meğâzî 81)",
+   "line": 43
+  },
+  {
+   "id": "4555",
+   "n": 7,
+   "text": "Ebû Hureyre (Allah Ondan razı olsun)’den rivayet edildiğine göre Rasûlullah (sallallahu aleyhi vesellem) şöyle buyurdu: “Allah sizin bedenlerinize ve yüzlerinize değil kalplerinize bakar. (Müslim, Birr 33; İbn i Mâce, Zühd 9.)",
+   "line": 50
+  },
+  {
    "id": "4304",
    "n": 9,
    "text": "Ebû Bekre Nüfey’ ibn Hâris es Sakafî (Allah Ondan razı olsun)’den rivayet edildiğine göre peygamberimiz (sallallahu aleyhi vesellem) şöyle buyurdu: “İki müslüman birbirine kılıç çektiğinde öldüren de ölen de cehennemdedir.” Bunun üzerine ben: Ey Allah’ın Rasûl’ü öldürenin durumu belli ama ölen niçin cehennemdedir? diye sordum. Peygamber (sallallahu aleyhi vesellem) efendimiz buyurdular ki: “Çünkü o da arkadaşını öldürmek istiyordu.” (Buhârî, İman 22; Müslim, Kasâme 33.)",
@@ -22,16 +40,28 @@
    "line": 60
   },
   {
+   "id": "4808",
+   "n": 13,
+   "text": "Ebû Hureyre (Allah Ondan razı olsun) Rasûlullah (sallallahu aleyhi vesellem)’i şöyle buyururken işittiğini söylemiştir: “Allah’a yemin ederim ki; ben günde yetmiş defadan fazla Allah’tan beni bağışlamasını diler ve tevbe ederim.” (Buhârî, Deavât 3)",
+   "line": 83
+  },
+  {
    "id": "4313",
    "n": 15,
    "text": "Rasûlullah (sallallahu aleyhi vesellem)’in hizmetçisi olan Ebû Hamza Enes ibn Mâlik el Ensârî (Allah Ondan razı olsun)’den rivayet edildiğine göre Rasûlullah (sallallahu aleyhi vesellem) şöyle buyurdular: “Kulunun tevbe etmesinden dolayı Allah’ın duyduğu memnuniyet sizden birinin ıssız çölde kaybettiği devesini bulduğu zamanki sevincinden daha çoktur.” (Buhârî, Deavât 4; Müslim tevbe 1)\nMüslim’in başka bir rivayeti de şöyledir: “Herhangi birinizin tevbesinden dolayı Allah’ın duyduğu hoşnutluk ıssız çölde giderken üzerindeki yiyecek ve içeceği ile birlikte devesini kaybetmiş ve tüm ümitlerini de yitirmiş halde bir ağacın gölgesine uzanıp yatan, derken devesinin yanına dikiliverdiğini gören ve yularına yapışarak aşırı sevincinden dolayı (ne söylediğini bilmeyerek Allah’ım sen benim Rabbim ben de senin kulunum diyeceği yerde,) sen benim kulumsun ben de senin Rabbinim diyen kimsenin sevincinden çok daha fazladır.” (Müslim, tevbe 7)",
    "line": 87
   },
   {
-   "id": "4318",
-   "n": 16,
-   "text": "Ebû Mûsâ Abdullah ibn Kays el Eşarî (Allah Ondan razı olsun)’den rivayet edildiğine göre Peygamberimiz (sallallahu aleyhi vesellem) şöyle buyurmuştur: “Allah gündüz günah işleyen kimsenin tevbesini kabul etmek için geceleyin rahmet elini açarak tevbeleri kabul eder, gece günah işleyen kimsenin tevbesini kabul etmek için gündüz rahmet elini açarak günahları bağışlar, güneş battığı yerden doğuncaya kadar (yani kıyamete) kadar bu böylece devam eder gider” (Müslim, tevbe 31)",
-   "line": 90
+   "id": "4797",
+   "n": 17,
+   "text": "Ebû Hureyre (Allah Ondan razı olsun)’den rivayet edildiğine göre Rasûlullah (sallallahu aleyhi vesellem) şöyle buyurdu: “Güneş batıdan doğmazdan önce kim tevbe ederse Allah onun tevbesini kabul eder.” (Müslim, Zikir 43)",
+   "line": 92
+  },
+  {
+   "id": "4315",
+   "n": 18,
+   "text": "Ebû Abdurrahman Abdullah ibn Ömer ibni’l Hattâb (Allah Onlardan razı olsun)’den rivayet edildiğine göre Rasûlullah (sallallahu aleyhi vesellem) şöyle buyurdu: “Bir kul can çekişmeye başlamadıkça Allah onun tevbesini kabul eder.” (Tirmîzî, Deavât 98)",
+   "line": 94
   },
   {
    "id": "4565",
@@ -92,36 +122,6 @@
    "n": 30,
    "text": "Suheyb (Allah Ondan razı olsun)’den rivayet edildiğine göre Rasûlullah (sallallahu aleyhi vesellem) şöyle buyurmuşlardır: “Sizden evvelkiler içinde bir padişah bir de onun sihirbazı vardı. Sihirbaz ihtiyarlayınca padişaha: Ben ihtiyarladım bana bir genç delikanlı gönder, ona sihirbazlığı öğreteyim dedi. Padişah da ona genç birini gönderdi.\nBu gencin gelip gideceği yol üzerinde bir rahip bulunuyordu, genç ona uğradı, yanında oturdu, konuşmalarını dinledi hoşuna gitti. Böylece sihirbaza her gittiğinde rahibe uğrar ve onun yanında bir süre kalırdı. Sihirbazın yanına geldiğinde sihirbaz niçin geç kaldın diye kızar ve delikanlıyı döverdi.\nDelikanlı durumu rahibe aktarınca o da şöyle akıl verdi; Sihirbazdan korktuğunda evden alıkoydular, ailenden çekindiğinde de sihirbaz alıkoydu dersin.\nDurum böyle devam edip giderken delikanlı günün birinde insanların yolunu kesen büyük bir hayvana rastladı. Bunun üzerine sihirbazın mı yoksa rahibin mi daha üstün olduğunu işte şimdi öğreneceğim diyerek, eline bir taş aldı ve dedi ki: Ey Allah’ım rahibin işlerini sihirbazın işlerinden daha çok seviyorsan şu hayvanı öldür ki insanlar yollarına devam etsinler dedi. taşı atıp hayvanı öldürdü halk da geçip gitti. Daha sonra delikanlı rahibe gelip olayı anlattı. Rahip ona: Delikanlı şimdi artık sen benden daha üstünsün, zira sen bu gördüğün dereceye ulaşmışsın. Muhakkak sen yakında imtihan edileceksin. Böyle birşey olursa benim bulunduğum yeri kimseye söyleme dedi.\nDelikanlı böylece doğuştan körleri, alaca hastalığına tutulmuş olanları kurtarır ve diğer hastalıkları da tedavi ederdi. Padişahın kör olan bir yakını bunu duydu, bir çok hediye ile delikanlının yanına gitti ve: Eğer beni hastalığımdan iyi edersen bu hediyeleri sana veririm dedi. Delikanlı da: Ben şifa veremem şifayı ancak Allah verir, eğer sen Allah’a inanırsan ben de O’na dua ederim O da sana şifa verir dedi.\nAdam iman etti, Allah ona şifa verdi, adam eskiden olduğu gibi padişahın yanına gelip toplantıdaki yerini aldı.\nPadişah: Senin gözünü kim iyi etti ? diye sordu. O da Rabbim iyi etti deyince bu defa padişah senin benden başka Rabbin mi var? dedi. O adam: Benim de senin de Rabbin Allah’tır dedi. Bunun üzerine padişah o adamı tutuklattı ve gencin yerini gösterinceye kadar ona işkence ettirdi. Sonunda adam gencin yerini söyledi. Genç getirildi, padişah ona: Oğlum demek ki senin sihrin körleri ve ala tenlileri iyi edecek dereceye geldi. Pek çok işler yapıyormuşsun öyle mi? diye sordu. Delikanlı da: Hayır ben kimseye şifa veremem şifa veren Allah’tır dedi.\nPadişah delikanlıyı da tutuklattı ve rahibin yerini gösterinceye kadar ona da işkence ettirdi. Hemen rahip getirildi, dininden dön denildi, o da bu işe yanaşmadı. Bunun üzerine padişah bir testere getirtip rahibin başını ortasından ikiye ayırdı ve her parçası bir yana düştü.\nSonra padişahın meclis arkadaşı getirildi, ona da dininden dön denildi o da kabul etmedi, padişah onun da başına bir testere koyarak onu da ikiye ayırdı. Sonra delikanlı getirildi, dininden dön denildi, fakat delikanlı direndi, padişah delikanlıyı adamlarından bir guruba teslim edip onlara şöyle dedi:\nBunu filan dağın en üst zirvesine götürün dininden dönerse ne hoş değilse dağın tepesinden atınız.\nDelikanlıyı götürdüler, dağın tepesine çıkardılar, delikanlı: Allah’ım istediğin bir şekilde bunlardab beni kurtar dedi. Dağ sarsıldı onlar da yuvarlandılar, delikanlı yürüyerek padişahın yanına geldi. Padişah ona: Arkadaşların ne oldu? dedi. Delikanlı: Allah beni onlardan kurtardı dedi. Bunun üzerine padişah adamlarından başka bir guruba delikanlıyı teslim ederek: Bunu Karkur denilen bir gemiye bindirip denizin ortasına götürün, dininden dönerse ne ala değilse denize atın dedi.\nDelikanlıyı alıp götürdüler. O da Allah’ım istediğin bir şekilde beni bunların elinden kurtar diye dua etti. Gemi alabora oldu, onlar boğuldular delikanlı yürüyerek padişahın yanına geldi. Padişah arkadaşların ne oldu? dedi. Delikanlı da Allah beni onların elinden kurtardı dedi ve şunu ilave etti:\nBenim emredeceğim işi yapmadıkça sen beni öldüremezsin. Padişah: Nedir o? deyince delikanlı şöyle dedi:\nHalkı geniş bir meydana topla, beni de bir hurma kütüğüne bağla sonra ok torbamdan bir ok al, yayın tam ortasına koy, sonra: “Delikanlının Rabbi olan Allah adıyle” diyerek oku at. Böyle yaparsan beni öldürebilirsin dedi.\nBunun üzerine padişah halkı geniş bir meydana topladı, delikanlıyı hurma kütüğüne bağladı, sonra delikanlının ok torbasından bir ok aldı, yayına yerleştirdi: “Delikanlının Rabbi olan Allah adıyla” deyip oku fırlattı, ok delikanlının şakağına rastladı, delikanlı elini şakağına koydu ve ruhunu teslim etti. Bunun üzerine tüm halk: “Biz delikanlının Rabbine iman ettik” dediler.\nDurum padişaha iletilerek: Korktuğun şey başına geldi ve halk iman etti dediler. Bunun üzerine padişah sokak başlarına büyük hendekler kazılmasını emretti ve hendekler ateşlerle dolduruldu. Padişah: Yeni dinden dönmeyen kimseleri hendeğe atınız yada atın dedi.\nBu işler böylece yapıldı gitti. Nihayet kucağında çocuğuyla bir kadın getirildi. Kadın ateşe girmekte biraz durakladı. Çocuk annesine:\nAnneciğim sabret, dirençli ol, çünkü sen hak din üzeresin diyerek annesini cesaretlendirdi. (Müslim, Zühd 73)",
    "line": 174
-  },
-  {
-   "id": "3701",
-   "n": 37,
-   "text": "Ebû Saîd ve Ebû Hureyre (Allah Onlardan razı olsun)’den rivayet edildiğine göre Rasûlullah (sallallahu aleyhi vesellem) şöyle buyurdu: “Herhangi bir müslümanın başına gelen yorgunluk, hastalık, tasa, keder, sıkıntı ve gamdan ayağına batan dikene kadar her şeyi Allah müslümanın hata ve günahlarının bağışlanmasına sebeb kılar.” (Buhârî, Merda 1; Müslim, Birr 49)",
-   "line": 205
-  },
-  {
-   "id": "4246",
-   "n": 41,
-   "text": "Ebû Abdullah Habbâb ibn Eret (Allah Ondan razı olsun) şöyle demiştir: Hırkasını yastık ederek dayamış Kâbe’nin gölgesinde istirahat ederken, biz Rasûlullah (sallallahu aleyhi vesellem)’e müşriklerden çektiğimiz sıkıntılardan dolayı şikayette bulunduk. Bizler için Allah’tan yardım dilemiyecek misiniz, bizim için dua etmeyecek misiniz? dedim. Rasûlullah (sallallahu aleyhi vesellem) de şöyle buyurdular: “Önceki toplumlardan bir mü’min yakalanır, yerde bir çukur kazılır ve onu çukura gömerler, sonra bir testere getirilir ve başından aşağı testereyle ikiye ayrılır, vücudu demir taraklarla etinin altındaki kemiği ve siniri taranırdı. Fakat bütün bu yapılanlar onu dininden döndüremezdi. Yemin ederim ki Allah mutlaka bu dini yeryüzüne hakim kılacaktır. Öylesine hakim kılacak ki, tek başına bir atlı San’adan Hadramevt’e kadar selametle gidecek, Allah’tan ve koyunlarına zarar verecek kurttan başka hiç bir şeyden korkmayacaktır. Ne var ki siz acele ediyorsunuz.” Buhârî’nin başka bir rivayetinde: Peygamber (sallallahu aleyhi vesellem) hırkasına bürünmüştü, bizler de müşriklerden çok işkence görüyorduk şeklindedir. (Buhârî, Menâkıb 25)",
-   "line": 214
-  },
-  {
-   "id": "3743",
-   "n": 42,
-   "text": "Abdullah ibn Mes’ûd (Allah Ondan razı olsun) şöyle demiştir: Huneyn savaşından gelen ganimetleri taksim ederken Rasûlullah (sallallahu aleyhi vesellem) bazı kimselere diğerlerinden fazla hisse vermişti.\nAkra’ ibn Hâbis’e yüz deve, Uyeyne ibn Hısn’a da bir o kadar, bazı arapların ileri gelenlerine de taksimde farklı hediyeler vererek onları bölüşmede üstün tuttu. Bunun üzerine bir kişi: Vallahi bu paylaştırmada ne adalet ne de Allah rızası gözetilmiştir dedi. Ben de: Vallahi bunu Peygamber (sallallahu aleyhi vesellem)’e söyleyeceğim dedim. Yanına gidip adamın söylediklerini haber verdim. Bunun üzerine Rasûlullah (sallallahu aleyhi vesellem)’in rengi kıpkırmızı kesildi, sonra da şöyle cevap verdi. “Allah ve Rasûlü adalet yapmazsa kim yapar” sonra şöyle buyurdu: “Allah Musa (a.s.)’a rahmet etsin. O bundan daha ağır sözlerle eziyete uğradı da sabretti” buyurdu. Ben de kendi kendime vallahi bundan sonra O’na hiçbir haberi iletmiyeceğim dedim. (Buhârî, Edeb 53)",
-   "line": 216
-  },
-  {
-   "id": "5351",
-   "n": 45,
-   "text": "Ebû Hureyre (Allah Ondan razı olsun)’den rivayet edildiğine göre Peygamber (sallallahu aleyhi vesellem) şöyle buyurdu: “Güçlü kimse insanları güreşte yenen kimse değil, öfkelendiği zaman kendine hâkim olan kimsedir.” (Buhârî, Edeb 102; Müslim, Birr 106)",
-   "line": 227
-  },
-  {
-   "id": "3578",
-   "n": 46,
-   "text": "Süleyman ibn Surâd (Allah Ondan razı olsun) şöyle demiştir: Günün birinde Peygamber (sallallahu aleyhi vesellem) ile oturuyorduk. İki kişi birbirine sövüp duruyordu. Bunlardan birinin yüzü kıpkırmızı olmuş ve şah damarları şişmişti. Bunun üzerine Peygamber (sallallahu aleyhi vesellem) şöyle demişti: “Ben bir söz biliyorum, eğer bu kişi Rahmetten kovulmuş, taşlanmış şeytandan Allah’a sığınırım derse üzerindeki bu kızgınlık hali geçer. Bunun üzerine Ashab bu adama Peygamber (sallallahu aleyhi vesellem): ”Şeytandan Allaha sığınsın” buyurdu, dediler. (Buhârî, Bed’ül Halk 11; Müslim, Birr 109)",
-   "line": 229
   }
  ]
 }

@@ -117,4 +117,21 @@ describe('Riyad al-Salihin from IslamHouse (add-on 0072-add178 §2)', () => {
     expect(m).toMatch(/s\.humanTr/)
     expect(m).toMatch(/import\.meta\.glob<RiyadFile>\('\.\.\/\.\.\/\.\.\/\.\.\/data\/processed\/riyad-meanings\/\*\.json'/)
   })
+
+  // Independent audit, 21 Nov 2026: hadiths matched into a section that is another hadith (the isnad alone matched), or
+  // only one clause of it; left out by scripts/ingest/islamhouse-riyad-build.py (matn rule, REVIEW_OUT)
+  it('does not link the hadiths the audit found were another hadith or only a part', () => {
+    const OUT: Record<string, string[]> = {
+      tr: ['6183'],
+      en: ['3565'],
+      fa: ['3270', '3279', '5402', '5733', '6373', '10115', '58099', '5374', '4204'],
+    }
+    for (const f of FILES) for (const id of OUT[f.lang] ?? []) expect(f.rows[id], `${f.lang} ${id}`).toBeUndefined()
+  })
+  it('the build is deterministic: ties by number, never by Python string hashing', () => {
+    const b = read('scripts/ingest/islamhouse-riyad-build.py')
+    expect(b).not.toMatch(/most_common\(/)
+    expect(b).toMatch(/def top_by_votes/)
+    expect(b).toMatch(/def matn_share/)
+  })
 })

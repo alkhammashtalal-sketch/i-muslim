@@ -12,7 +12,9 @@
 #   the translation: that section's text in the language, as it is, line by line; only its number at the start is left
 #   out. A book with no Arabic is not matched (add178 §2: «by its number and its Arabic text») and is listed.
 #
-#   python3 -I scripts/ingest/islamhouse-riyad-build.py [--dump <lang>]
+#   python3 -I scripts/ingest/islamhouse-riyad-build.py [--dump <lang>] [--out <dir>]
+# With --out the books are built into <dir> alone (<lang>.json and audit.json: the rows left out, and why), and the
+# samples and the report are not touched; used to diff a rebuild against the shipped files before replacing them.
 # Writes data/processed/riyad-meanings/<lang>.json (outside git; what the hadith page shows),
 # data/samples/islamhouse-riyad/<lang>.json (up to 20 rows) and relay/w1/0072-review-queue/riyad-1.3/report.json.
 import json, os, re, sys, unicodedata
@@ -50,6 +52,55 @@ def shingles(s, k=7):
     return {s[i:i + k] for i in range(0, max(0, len(s) - k + 1), 3)}
 
 
+# Independent audit (21 Nov 2026, relay/w1/0072-review-queue/riyad-audit-1.3.1/report.md), the rules the Bulugh build got
+# from Opus's review (scripts/ingest/islamhouse-bulugh-build.py): the letter cover alone can take a short hadith into a
+# section that shares only its isnad («عن أبي هريرة قال قال رسول الله …»). So the hadith's own words (its matn: inside
+# «…», else after the last «قال:») must also stand in the section, at least half of their content words; and every tie
+# is broken by number, never by the order Python's per-run string hashing gives (Counter.most_common).
+STOPW = None
+
+
+def toks(s):
+    return [norm(x) for x in unicodedata.normalize('NFKC', s).split()]
+
+
+def matn_share(app_text, section):
+    global STOPW
+    if STOPW is None:
+        STOPW = {norm(w) for w in 'عن قال قالت رسول الله صلى عليه وسلم رضي عنه عنها عنهما النبي ان أن في من على إلى ما لا و'.split()}
+    m = re.search(r'[«"“](.+)[»"”]', app_text, re.S)
+    t = m.group(1) if m and len(m.group(1)) > 15 else re.split(r'قال[ت]?\s*:', app_text)[-1]
+    mt = [w for w in toks(t) if w and w not in STOPW]
+    if not mt:
+        return 1.0
+    sec = set(toks(section))
+    return sum(1 for w in mt if w in sec) / len(mt)
+
+
+def top_by_votes(votes, k, size=None, own=1, k2=None):
+    """The k best-voted section numbers; equal votes by number (deterministic). With size (a section's shingle count) and
+    own (the hadith's), also the k best by votes over both sizes: a long section collects votes from any hadith, so a
+    short one that is the hadith itself (the audit: 3852, 6108) can be outvoted by twelve long ones."""
+    best = [n for n, _ in sorted(votes.items(), key=lambda x: (-x[1], x[0]))[:k]]
+    if size:
+        best += [n for n, _ in sorted(votes.items(), key=lambda x: (-x[1] / (size(x[0]) + own), x[0]))[:k2 or k] if n not in best]
+    return best
+
+
+# Read and left out by the audit, each with its reason (the section is not the same hadith, or only in part). Keyed by
+# language, then the app's HadeethEnc id.
+REVIEW_OUT = {
+    'en': {
+        '3565': "the section 1137 is Ibn Umar's «بادروا الصبح بالوتر»; the app's hadith (Aisha, the witr woken at the end) is the hadith before it, 1136, which the Arabic of 1137 carries in the PDF's text",
+    },
+    'tr': {},
+    'fa': {
+        '4204': "the app's hadith (Abu Hurairah, «من يرد الله به خيرا يصب منه») is not section 1276, which is Muawiya's «يفقهه في الدين»; the Persian text under 1276 is a different hadith again (Aisha on jihad), so the book's own numbering and translation do not agree there",
+        '58099': "the app's hadith (Ibn Umar, the curse on the wasila) is not section 1642, which is Asma's report of the woman whose daughter lost her hair",
+        '5374': "the app's hadith («من تسمع حديث قوم …») is one clause of the longer Ibn Abbas hadith of section 1544, whose translation leads with «من تحلم بحلم»",
+    },
+}
+
 # ---------------------------------------------------------------- the Arabic edition's numbers
 def edition():
     lines = open(os.path.join(STAGE, 'ar', 'ar_Riyad_usSaliheen.doc.txt')).read().split('\n')
@@ -85,8 +136,8 @@ def number_app(rows, ed):
     for r in rows:
         a = norm(r['text'])
         votes = Counter(n for s in shingles(a) for n in index.get(s, ()))
-        cands = [n for n, _ in votes.most_common(6)]
-        sc = sorted(((cover(a, en[n]), n) for n in cands), reverse=True)
+        cands = top_by_votes(votes, 12)
+        sc = sorted(((cover(a, en[n]), n) for n in cands), key=lambda x: (-x[0], x[1]))
         if not sc or sc[0][0] < 0.8:
             why['not in the Arabic edition'] += 1
             continue
@@ -189,11 +240,12 @@ def build(lang, cfg, rows, num, ed, dump=False):
     for fn in [cfg['file']] + cfg.get('more', []):
         lines += open(os.path.join(STAGE, lang, fn + '.txt')).read().split('\n')
     ar, tr = cfg['parse'](lines)
-    out, why = {}, Counter()
+    out, why, removed = {}, Counter(), {}
     # the book's own sections: the Arabic of number N and the translation of number N (the number ties them); each app
     # hadith is the section whose Arabic holds it (letters, or words where the PDF writes them in visual order)
     an = {n: norm(t) for n, t in ar.items()}
     aw = {n: Counter(words(t)) for n, t in ar.items()}
+    shn = {n: len(shingles(t)) for n, t in an.items()}
     index = defaultdict(set)
     for n, t in an.items():
         for sh in shingles(t):
@@ -207,21 +259,42 @@ def build(lang, cfg, rows, num, ed, dump=False):
         if cfg['check'] == 'letters':
             a = norm(r['text'])
             votes = Counter(n for sh in shingles(a) for n in index.get(sh, ()))
-            sc = sorted(((cover(a, an[n]), n) for n, _ in votes.most_common(6)), reverse=True)
+            sc = sorted(((cover(a, an[n]), n) for n in top_by_votes(votes, 12, shn.__getitem__, len(shingles(a)), 60 if len(a) < 200 else 12)), key=lambda x: (-x[0], x[1]))
             thr = 0.8
         else:
             ws = Counter(words(r['text']))
             tot = sum(ws.values()) or 1
             votes = Counter(n for w in ws for n in wordix.get(w, ()))
-            sc = sorted(((sum((ws & aw[n]).values()) / tot, n) for n, _ in votes.most_common(8)), reverse=True)
+            sc = sorted(((sum((ws & aw[n]).values()) / tot, n) for n in top_by_votes(votes, 12)), key=lambda x: (-x[0], x[1]))
             thr = 0.7
         if not sc or sc[0][0] < thr:
             why['no section with its Arabic'] += 1
+            removed[r['id']] = {'why': 'no section with its Arabic'}
             continue
-        if len(sc) > 1 and sc[1][0] >= thr and an.get(sc[1][1]) != an.get(sc[0][1]):
-            why['two sections with its Arabic'] += 1
+        # a long section holds a short hadith's letters by chance, so a rival counts only where its matn stands in it too;
+        # of two such sections the one the hadith fills (the same letters over both lengths, a margin of 0.1) is taken
+        viable = [(c, n) for c, n in sc if c >= thr and matn_share(r['text'], ar[n]) >= 0.5]
+        if not viable:
+            why['its matn is not in the section (the isnad alone matched)'] += 1
+            removed[r['id']] = {'n': sc[0][1], 'why': 'matn'}
             continue
-        n = sc[0][1]
+        if len(viable) > 1 and any(an.get(n) != an.get(viable[0][1]) for _, n in viable[1:]):
+            if cfg['check'] == 'letters':
+                dice = sorted(((2 * sum(m.size for m in SequenceMatcher(None, a, an[n], autojunk=False).get_matching_blocks()) / (len(a) + len(an[n])), n) for _, n in viable), key=lambda x: (-x[0], x[1]))
+            else:
+                dice = [(c, n) for c, n in viable]
+            # the same hadith written twice in the book (two chapters) has the same translation twice: not an ambiguity
+            same_tr = all(n in tr and dice[0][1] in tr and tr[n]['lines'] == tr[dice[0][1]]['lines'] for _, n in dice[1:])
+            if dice[0][0] - dice[1][0] < 0.1 and an.get(dice[1][1]) != an.get(dice[0][1]) and not same_tr:
+                why['two sections with its Arabic'] += 1
+                removed[r['id']] = {'why': 'two sections with its Arabic', 'n': dice[0][1], 'other': dice[1][1]}
+                continue
+            viable = [(0, dice[0][1])]
+        n = viable[0][1]
+        if r['id'] in REVIEW_OUT.get(lang, {}):
+            why['left out by the audit (not the same hadith, or only in part)'] += 1
+            removed[r['id']] = {'n': n, 'why': REVIEW_OUT[lang][r['id']]}
+            continue
         if n not in tr:
             why['no translation of that number'] += 1
             continue
@@ -246,11 +319,14 @@ def build(lang, cfg, rows, num, ed, dump=False):
         if dump and len(out) < 12:
             print(f"== {r['id']} n={n}\n   AR: {r['text'][:80]}\n   TR: {text[:240]}")
     why['the same number in the Arabic edition'] = agree
+    build.removed = removed
     return out, why
 
 
 if __name__ == '__main__':
     dump = sys.argv[sys.argv.index('--dump') + 1] if '--dump' in sys.argv else None
+    alt = os.path.abspath(sys.argv[sys.argv.index('--out') + 1]) if '--out' in sys.argv else None
+    audit = {}
     ed = edition()
     rows = app_rows()
     num, nwhy = number_app(rows, ed)
@@ -274,9 +350,13 @@ if __name__ == '__main__':
             'source': {'item': it['id'], 'url': it['url'], 'title': it['title'], 'by': by, 'file': cfg['file'], 'fileUrl': f['url'], 'version': (f['updated_at'] or '')[:10], 'fetched': f.get('read')},
             'rows': {k: {'text': v['text'], 'n': v['n']} for k, v in sorted(got.items(), key=lambda x: x[1]['n'])},
         }
-        os.makedirs(os.path.join(ROOT, 'data/processed/riyad-meanings'), exist_ok=True)
-        with open(os.path.join(ROOT, 'data/processed/riyad-meanings', f'{lang}.json'), 'w') as fh:
+        audit[lang] = build.removed
+        outdir = alt or os.path.join(ROOT, 'data/processed/riyad-meanings')
+        os.makedirs(outdir, exist_ok=True)
+        with open(os.path.join(outdir, f'{lang}.json'), 'w') as fh:
             json.dump(res, fh, ensure_ascii=False, indent=1); fh.write('\n')
+        if alt:
+            continue
         sample = {'_about': f'Up to 20 rows of data/processed/riyad-meanings/{lang}.json with where each stands in the staged text (outside git), for worker/test/riyad-meanings-1.3.test.ts. IslamHouse item {it["id"]}, {it["url"]}.',
                   'lang': lang, 'staged': f'data/raw/staging-1.3/islamhouse-riyad/{lang}/{cfg["file"]}.txt',
                   **({'glyphs': GLYPHS[lang]} if lang in GLYPHS else {}),
@@ -286,7 +366,9 @@ if __name__ == '__main__':
         with open(os.path.join(ROOT, 'data/samples/islamhouse-riyad', f'{lang}.json'), 'w') as fh:
             json.dump(sample, fh, ensure_ascii=False, indent=1); fh.write('\n')
         report['langs'][lang] = {'item': it['id'], 'file': cfg['file'], 'linked': len(got), 'of': len(rows), 'notTaken': dict(why)}
-    if not dump:
+    if alt and not dump:
+        json.dump(audit, open(os.path.join(alt, 'audit.json'), 'w'), ensure_ascii=False, indent=1)
+    elif not dump:
         os.makedirs(os.path.join(ROOT, 'relay/w1/0072-review-queue/riyad-1.3'), exist_ok=True)
         with open(os.path.join(ROOT, 'relay/w1/0072-review-queue/riyad-1.3/report.json'), 'w') as fh:
             json.dump(report, fh, ensure_ascii=False, indent=1); fh.write('\n')
