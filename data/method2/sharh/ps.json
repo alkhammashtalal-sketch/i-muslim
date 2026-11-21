@@ -79,16 +79,16 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/8354",
    "sentences": [
-    "د جنت اهل په خپلو منزلونو کې د خپلو فضیلت د درجو پر اساس توپیر لري، تر دې چې د لوړو درجو خلک به د هغوی لاندې خلک وويني، لکه ستورې."
+    "د جنت اهل په خپلو منزلونو کې د خپلو فضیلت د درجو پر اساس توپیر لري، تر دې چې د هغوی نه لاندې خلک به د لوړو درجو خلک داسې ویني لکه ستوري."
    ],
    "breaks": [
     0
    ],
-   "text": "د جنت اهل په خپلو منزلونو کې د خپلو فضیلت د درجو پر اساس توپیر لري، تر دې چې د لوړو درجو خلک به د هغوی لاندې خلک وويني، لکه ستورې.",
+   "text": "د جنت اهل په خپلو منزلونو کې د خپلو فضیلت د درجو پر اساس توپیر لري، تر دې چې د هغوی نه لاندې خلک به د لوړو درجو خلک داسې ویني لکه ستوري.",
    "backSentences": [
-    "The people of Paradise differ in their stations according to their degrees of merit, so that those in the highest degrees are seen by those below them, like the stars."
+    "The people of Paradise differ in their stations according to the degrees of their merit, so that those below them will see the people of the high degrees as one sees stars."
    ],
-   "backTranslation": "The people of Paradise differ in their stations according to their degrees of merit, so that those in the highest degrees are seen by those below them, like the stars.",
+   "backTranslation": "The people of Paradise differ in their stations according to the degrees of their merit, so that those below them will see the people of the high degrees as one sees stars.",
    "glossaryTerms": [
     "s.jannah"
    ],
@@ -167,25 +167,33 @@
    "url": "https://hadeethenc.com/ar/browse/hadith/8383",
    "sentences": [
     "حدیث د اودس په وخت د څنګلو د مینځلو د وجوب دلیل دی؛",
-    "ځکه چې نبي صلی الله علیه وسلم به اوبه د خپلو څنګلو شاوخوا ګرځولې."
+    "ځکه چې نبي صلی الله علیه وسلم «كان يدير الماء على مرفقيه»."
    ],
    "breaks": [
     0
    ],
    "text": [
-    "حدیث د اودس په وخت د څنګلو د مینځلو د وجوب دلیل دی؛ ځکه چې نبي صلی الله علیه وسلم به اوبه د خپلو څنګلو شاوخوا ګرځولې."
+    "حدیث د اودس په وخت د څنګلو د مینځلو د وجوب دلیل دی؛ ځکه چې نبي صلی الله علیه وسلم «كان يدير الماء على مرفقيه»."
    ],
    "backSentences": [
     "The hadith is evidence for the obligation of washing the elbows in ablution;",
-    "because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows."
+    "because the Prophet (peace and blessings of Allah be upon him) «كان يدير الماء على مرفقيه»."
    ],
-   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows.",
+   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings of Allah be upon him) «كان يدير الماء على مرفقيه».",
    "glossaryTerms": [
     "s.nabi",
     "s.saw",
     "s.wudu"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "كان يدير الماء على مرفقيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يدير الماء على مرفقيه",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -199,22 +207,30 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/65634",
    "sentences": [
-    "ابن عباس وايي (رضي الله عنهما) چې نبي صلی الله علیه وسلم په احرام کې حجامت (د وینې ایستل) وکړ، او حدیث دا ښيي چې حجامت د محرم لپاره جواز لري."
+    "ابن عباس وايي (رضي الله عنهما) چې نبي صلی الله علیه وسلم «احتجم وهو محرم»، او حدیث دا ښيي چې حجامت (د وینې ایستل) د محرم لپاره جواز لري."
    ],
    "breaks": [
     0
    ],
-   "text": "ابن عباس وايي (رضي الله عنهما) چې نبي صلی الله علیه وسلم په احرام کې حجامت (د وینې ایستل) وکړ، او حدیث دا ښيي چې حجامت د محرم لپاره جواز لري.",
+   "text": "ابن عباس وايي (رضي الله عنهما) چې نبي صلی الله علیه وسلم «احتجم وهو محرم»، او حدیث دا ښيي چې حجامت (د وینې ایستل) د محرم لپاره جواز لري.",
    "backSentences": [
-    "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) had cupping done (hijamah) while in ihram, and the hadith shows that cupping is permitted for the muhrim."
+    "Ibn Abbas says (may Allah be pleased with them both) that the Prophet (peace and blessings of Allah be upon him) «احتجم وهو محرم», and the hadith shows that cupping (drawing blood) is permissible for the muhrim."
    ],
-   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) had cupping done (hijamah) while in ihram, and the hadith shows that cupping is permitted for the muhrim.",
+   "backTranslation": "Ibn Abbas says (may Allah be pleased with them both) that the Prophet (peace and blessings of Allah be upon him) «احتجم وهو محرم», and the hadith shows that cupping (drawing blood) is permissible for the muhrim.",
    "glossaryTerms": [
     "s.nabi",
     "s.ra",
     "s.saw"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "احتجم وهو محرم"
+   ],
+   "keptMore": [
+    {
+     "ar": "احتجم وهو محرم",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -316,21 +332,29 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/66110",
    "sentences": [
-    "نبي صلی الله علیه وسلم به په خپل کور کې هیڅ هغه شی نه پرېښود چې انځورونه ولري، لکه صلیب، مګر دا چې ماته به یې کړ، باطل به یې کړ او شکل به یې بدل کړ."
+    "نبي صلی الله علیه وسلم داسې نه و چې «يترك في بيته شيئًا فيه» انځورونه، لکه صلیب، مګر دا چې ماته به یې کړ، باطل به یې کړ او شکل به یې بدل کړ."
    ],
    "breaks": [
     0
    ],
-   "text": "نبي صلی الله علیه وسلم به په خپل کور کې هیڅ هغه شی نه پرېښود چې انځورونه ولري، لکه صلیب، مګر دا چې ماته به یې کړ، باطل به یې کړ او شکل به یې بدل کړ.",
+   "text": "نبي صلی الله علیه وسلم داسې نه و چې «يترك في بيته شيئًا فيه» انځورونه، لکه صلیب، مګر دا چې ماته به یې کړ، باطل به یې کړ او شکل به یې بدل کړ.",
    "backSentences": [
-    "The Prophet (peace and blessings of Allah be upon him) would not leave in his house anything bearing images, such as a cross, without breaking it, nullifying it and altering its form."
+    "The Prophet (peace and blessings of Allah be upon him) was not such as to «يترك في بيته شيئًا فيه» images, like the cross, except that he would break it, nullify it and change its shape."
    ],
-   "backTranslation": "The Prophet (peace and blessings of Allah be upon him) would not leave in his house anything bearing images, such as a cross, without breaking it, nullifying it and altering its form.",
+   "backTranslation": "The Prophet (peace and blessings of Allah be upon him) was not such as to «يترك في بيته شيئًا فيه» images, like the cross, except that he would break it, nullify it and change its shape.",
    "glossaryTerms": [
     "s.nabi",
     "s.saw"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "يترك في بيته شيئًا فيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "يترك في بيته شيئًا فيه",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -373,16 +397,16 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/66398",
    "sentences": [
-    "د قیامت په ورځ به خلک خولې ونیسي، له بدنونو به یې راووځي تر دې چې «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
+    "د قیامت په ورځ به خلک خولې ونیسي، له بدنونو به یې راووځي تر دې چې ښکته شي «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
    ],
    "breaks": [
     0
    ],
-   "text": "د قیامت په ورځ به خلک خولې ونیسي، له بدنونو به یې راووځي تر دې چې «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
+   "text": "د قیامت په ورځ به خلک خولې ونیسي، له بدنونو به یې راووځي تر دې چې ښکته شي «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
    "backSentences": [
-    "Sweat afflicts the people on the Day of Resurrection and comes out of their bodies until «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
+    "On the Day of Resurrection sweat will seize the people, it will come out of their bodies until there descends «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
    ],
-   "backTranslation": "Sweat afflicts the people on the Day of Resurrection and comes out of their bodies until «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
+   "backTranslation": "On the Day of Resurrection sweat will seize the people, it will come out of their bodies until there descends «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
    "glossaryTerms": [
     "s.qiyamah"
    ],
