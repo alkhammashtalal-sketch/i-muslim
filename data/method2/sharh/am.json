@@ -1,0 +1,455 @@
+{
+ "lang": "am",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Amharic by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Amharic has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 892,
+  "rows": 1784
+ },
+ "rows": [
+  {
+   "id": "5349:sharh",
+   "hadith": "5349",
+   "field": "sharh",
+   "ar": "الحديث تضمن النهي عن أن يشرب الإنسان وهو قائم، وهذا النهي إذا لم تكن هناك حاجة للشرب قائما، وهو للكراهة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5349",
+   "sentences": [
+    "ሐዲሡ አንድ ሰው ቆሞ እንዳይጠጣ መከልከልን ያካተተ ነው፤ ይህ ክልከላ ቆሞ ለመጠጣት አስፈላጊነት በሌለ ጊዜ ነው፤ እርሱም የተጠላ (መክሩህ) ነው።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ሐዲሡ አንድ ሰው ቆሞ እንዳይጠጣ መከልከልን ያካተተ ነው፤ ይህ ክልከላ ቆሞ ለመጠጣት አስፈላጊነት በሌለ ጊዜ ነው፤ እርሱም የተጠላ (መክሩህ) ነው።",
+   "backSentences": [
+    "The hadith includes forbidding a person to drink while standing; this prohibition is when there is no need to drink standing; and it is disliked (makruh)."
+   ],
+   "backTranslation": "The hadith includes forbidding a person to drink while standing; this prohibition is when there is no need to drink standing; and it is disliked (makruh).",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5349:benefits",
+   "hadith": "5349",
+   "field": "benefits",
+   "ar": [
+    "كراهة الشرب قائمًا.",
+    "هذه الكراهة تزول عند الحاجة، كوجود زحام مكان الشرب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5349",
+   "sentences": [
+    "ቆሞ መጠጣት የተጠላ ነው።",
+    "ይህ መጠላት አስፈላጊነት ሲኖር ይወገዳል፤ ለምሳሌ በመጠጫው ስፍራ መጨናነቅ ሲኖር።"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "ቆሞ መጠጣት የተጠላ ነው።",
+    "ይህ መጠላት አስፈላጊነት ሲኖር ይወገዳል፤ ለምሳሌ በመጠጫው ስፍራ መጨናነቅ ሲኖር።"
+   ],
+   "backSentences": [
+    "The disapproval of drinking while standing.",
+    "This disapproval ends when there is a need, such as crowding at the place of drinking."
+   ],
+   "backTranslation": "The disapproval of drinking while standing. This disapproval ends when there is a need, such as crowding at the place of drinking.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "8354:sharh",
+   "hadith": "8354",
+   "field": "sharh",
+   "ar": "يتفاوت أهل الجنة في المنازل بحسب درجاتهم في الفضل، حتى إن أهل الدرجات العلى ليراهم من هو أسفل منهم، كالنجوم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8354",
+   "sentences": [
+    "የጀነት ሰዎች በብልጫ ደረጃቸው መጠን በሥፍራዎቻቸው ይለያያሉ፤ ከፍተኛ ደረጃ ላይ ያሉትን ከእነሱ በታች ያሉት እንደ ከዋክብት እስኪያዩዋቸው ድረስ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "የጀነት ሰዎች በብልጫ ደረጃቸው መጠን በሥፍራዎቻቸው ይለያያሉ፤ ከፍተኛ ደረጃ ላይ ያሉትን ከእነሱ በታች ያሉት እንደ ከዋክብት እስኪያዩዋቸው ድረስ።",
+   "backSentences": [
+    "The people of Paradise differ in their stations according to their degrees of merit, to the point that those below them see those in the highest degrees like the stars."
+   ],
+   "backTranslation": "The people of Paradise differ in their stations according to their degrees of merit, to the point that those below them see those in the highest degrees like the stars.",
+   "glossaryTerms": [
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "8354:benefits",
+   "hadith": "8354",
+   "field": "benefits",
+   "ar": [
+    "أهل الجنة متفاوتو المنازل بحسب درجاتهم في العمل والفضل."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8354",
+   "sentences": [
+    "የጀነት ሰዎች በሥራና በደረጃ ብልጫቸው መጠን በሥፍራዎቻቸው ይለያያሉ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "የጀነት ሰዎች በሥራና በደረጃ ብልጫቸው መጠን በሥፍራዎቻቸው ይለያያሉ።"
+   ],
+   "backSentences": [
+    "The people of Paradise differ in station according to their degrees in deeds and merit."
+   ],
+   "backTranslation": "The people of Paradise differ in station according to their degrees in deeds and merit.",
+   "glossaryTerms": [
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "8383:sharh",
+   "hadith": "8383",
+   "field": "sharh",
+   "ar": "يبين الحديث أن من واجبات الوضوء غسل اليدين إلى المرفقين، والتأكيد على تعميم المرفقين يبين دخولهما في غسل اليدين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8383",
+   "sentences": [
+    "ሐዲሡ ከውዱእ ግዴታዎች መካከል እጆችን እስከ ክርኖች ማጠብ እንደሆነ ያብራራል፤ ክርኖችን ሙሉ በሙሉ ማዳረስ ላይ የተደረገው ትኩረት ክርኖቹ በእጅ መታጠብ ውስጥ እንደሚካተቱ ያሳያል።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ሐዲሡ ከውዱእ ግዴታዎች መካከል እጆችን እስከ ክርኖች ማጠብ እንደሆነ ያብራራል፤ ክርኖችን ሙሉ በሙሉ ማዳረስ ላይ የተደረገው ትኩረት ክርኖቹ በእጅ መታጠብ ውስጥ እንደሚካተቱ ያሳያል።",
+   "backSentences": [
+    "The hadith shows that among the obligations of ablution is washing the hands up to the elbows, and the emphasis on covering the elbows shows that they are included in washing the hands."
+   ],
+   "backTranslation": "The hadith shows that among the obligations of ablution is washing the hands up to the elbows, and the emphasis on covering the elbows shows that they are included in washing the hands.",
+   "glossaryTerms": [
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "8383:benefits",
+   "hadith": "8383",
+   "field": "benefits",
+   "ar": [
+    "الحديث دليل على وجوب غسل المرفقين في الوضوء؛ لأن النبي -صلّى الله عليه وسلّم- كان يدير الماء على مرفقيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8383",
+   "sentences": [
+    "ሐዲሡ በውዱእ ክርኖችን ማጠብ ግዴታ መሆኑን የሚያሳይ ማስረጃ ነው፤",
+    "ምክንያቱም ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና «كان يدير الماء على مرفقيه»።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "ሐዲሡ በውዱእ ክርኖችን ማጠብ ግዴታ መሆኑን የሚያሳይ ማስረጃ ነው፤ ምክንያቱም ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና «كان يدير الماء على مرفقيه»።"
+   ],
+   "backSentences": [
+    "The hadith is evidence for the obligation of washing the elbows in ablution;",
+    "because the Prophet (peace and blessings of Allah be upon him) «كان يدير الماء على مرفقيه»."
+   ],
+   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings of Allah be upon him) «كان يدير الماء على مرفقيه».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "كان يدير الماء على مرفقيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يدير الماء على مرفقيه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65634:sharh",
+   "hadith": "65634",
+   "field": "sharh",
+   "ar": "أخبر ابن عباس رضي الله عنهما أن النبي صلى الله عليه وسلم احتجم وهو محرم، وفي الحديث جواز الحجامة للمحرم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65634",
+   "sentences": [
+    "ኢብን ዐባስ አላህ መልካም ሥራቸውን ይውደድላቸውና ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና «احتجم وهو محرم» በማለት ተናገሩ፤ ሐዲሡም ለሙሕሪም ሒጃማ (ደም ማስወጣት) ማድረግ እንደሚፈቀድ ያሳያል።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ኢብን ዐባስ አላህ መልካም ሥራቸውን ይውደድላቸውና ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና «احتجم وهو محرم» በማለት ተናገሩ፤ ሐዲሡም ለሙሕሪም ሒጃማ (ደም ማስወጣት) ማድረግ እንደሚፈቀድ ያሳያል።",
+   "backSentences": [
+    "Ibn Abbas, may Allah be pleased with them both, said that the Prophet (peace and blessings of Allah be upon him) «احتجم وهو محرم»; and the hadith shows that cupping (drawing blood) is permitted for the muhrim."
+   ],
+   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, said that the Prophet (peace and blessings of Allah be upon him) «احتجم وهو محرم»; and the hadith shows that cupping (drawing blood) is permitted for the muhrim.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "احتجم وهو محرم"
+   ],
+   "keptMore": [
+    {
+     "ar": "احتجم وهو محرم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65634:benefits",
+   "hadith": "65634",
+   "field": "benefits",
+   "ar": [
+    "جواز الحجامة للمحرم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65634",
+   "sentences": [
+    "ለኢሕራም ላይ ላለ ሰው ሒጃማ ማድረግ ተፈቅዷል።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "ለኢሕራም ላይ ላለ ሰው ሒጃማ ማድረግ ተፈቅዷል።"
+   ],
+   "backSentences": [
+    "The permissibility of cupping for the muhrim."
+   ],
+   "backTranslation": "The permissibility of cupping for the muhrim.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65676:sharh",
+   "hadith": "65676",
+   "field": "sharh",
+   "ar": "روى عبد الله بن عمر رضي الله عنهما أن النبي صلى الله عليه وسلم قال: من طاف بالكعبة وصلى ركعتين سنة الطواف كان أجره كأجر من أعتق رقبة، وفيه دلالة على فضل الطواف.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65676",
+   "sentences": [
+    "ዐብዱላህ ቢን ዑመር አላህ መልካም ሥራቸውን ይውደድላቸውና ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ እንዳሉ ተናገሩ፤ ካዕባን ጦዋፍ ያደረገና ሁለት ረከዓ የሰገደ፣ ማለትም የጦዋፍ ሱና፣ ምንዳው ባሪያ ነፃ እንዳወጣ ሰው ምንዳ ነው፤ በዚህም የጦዋፍ ብልጫ ማመልከቻ አለ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ዐብዱላህ ቢን ዑመር አላህ መልካም ሥራቸውን ይውደድላቸውና ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ እንዳሉ ተናገሩ፤ ካዕባን ጦዋፍ ያደረገና ሁለት ረከዓ የሰገደ፣ ማለትም የጦዋፍ ሱና፣ ምንዳው ባሪያ ነፃ እንዳወጣ ሰው ምንዳ ነው፤ በዚህም የጦዋፍ ብልጫ ማመልከቻ አለ።",
+   "backSentences": [
+    "Abdullah ibn Umar, may Allah be pleased with them both, reported that the Prophet (peace and blessings be upon him) said: whoever circumambulates the Kaaba and prays two rak'ahs, the sunnah of the circumambulation, his reward is like the reward of one who frees a slave, and in it is an indication of the merit of circumambulation."
+   ],
+   "backTranslation": "Abdullah ibn Umar, may Allah be pleased with them both, reported that the Prophet (peace and blessings be upon him) said: whoever circumambulates the Kaaba and prays two rak'ahs, the sunnah of the circumambulation, his reward is like the reward of one who frees a slave, and in it is an indication of the merit of circumambulation.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65676:benefits",
+   "hadith": "65676",
+   "field": "benefits",
+   "ar": [
+    "بيان ثواب الطواف وصلاة سنة الطواف."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65676",
+   "sentences": [
+    "የጦዋፍና የጦዋፍ ሱና ሶላት ምንዳ ማብራሪያ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "የጦዋፍና የጦዋፍ ሱና ሶላት ምንዳ ማብራሪያ።"
+   ],
+   "backSentences": [
+    "An explanation of the reward of circumambulation and of the sunnah prayer of circumambulation."
+   ],
+   "backTranslation": "An explanation of the reward of circumambulation and of the sunnah prayer of circumambulation.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66110:sharh",
+   "hadith": "66110",
+   "field": "sharh",
+   "ar": "لم يكن النبي صلى الله عليه وسلم يترك في بيته شيئًا فيه تصاوير كالصليب إلا كسره وأبطله وغير صورته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66110",
+   "sentences": [
+    "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንደ መስቀል ያሉ ምስሎችን በተመለከተ «يترك في بيته شيئًا فيه» የሚያደርጉ አልነበሩም፤ ሳይሰባብሩት፣ ሳያጠፉትና ቅርጹን ሳይቀይሩት አይተዉትም ነበር።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ነቢዩ የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንደ መስቀል ያሉ ምስሎችን በተመለከተ «يترك في بيته شيئًا فيه» የሚያደርጉ አልነበሩም፤ ሳይሰባብሩት፣ ሳያጠፉትና ቅርጹን ሳይቀይሩት አይተዉትም ነበር።",
+   "backSentences": [
+    "As for images such as the cross, the Prophet (peace and blessings of Allah be upon him) was not one to «يترك في بيته شيئًا فيه»; he would not leave it without breaking it, destroying it and changing its form."
+   ],
+   "backTranslation": "As for images such as the cross, the Prophet (peace and blessings of Allah be upon him) was not one to «يترك في بيته شيئًا فيه»; he would not leave it without breaking it, destroying it and changing its form.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يترك في بيته شيئًا فيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "يترك في بيته شيئًا فيه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66110:benefits",
+   "hadith": "66110",
+   "field": "benefits",
+   "ar": [
+    "تغيير صورة ما في صليب أو كسره وإبطاله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66110",
+   "sentences": [
+    "በመስቀል ላይ ያለውን ምስል መቀየር ወይም መስበርና ማጥፋት።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "በመስቀል ላይ ያለውን ምስል መቀየር ወይም መስበርና ማጥፋት።"
+   ],
+   "backSentences": [
+    "Altering the image of what is on a cross, or breaking it and nullifying it."
+   ],
+   "backTranslation": "Altering the image of what is on a cross, or breaking it and nullifying it.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66398:sharh",
+   "hadith": "66398",
+   "field": "sharh",
+   "ar": "يصيب الناس العرقَ يوم القيامة، فيخرج من أجسامهم حتى ينزل عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66398",
+   "sentences": [
+    "የትንሳኤ ቀን ሰዎችን ላብ ይይዛቸዋል፤ ከአካላቸው ይወጣል፣ «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» እስኪወርድ ድረስ።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "የትንሳኤ ቀን ሰዎችን ላብ ይይዛቸዋል፤ ከአካላቸው ይወጣል፣ «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» እስኪወርድ ድረስ።",
+   "backSentences": [
+    "On the Day of Resurrection sweat seizes the people; it comes out of their bodies, until there descends «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
+   ],
+   "backTranslation": "On the Day of Resurrection sweat seizes the people; it comes out of their bodies, until there descends «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
+   "glossaryTerms": [
+    "s.qiyamah"
+   ],
+   "keptArabic": [
+    "عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66398:benefits",
+   "hadith": "66398",
+   "field": "benefits",
+   "ar": [
+    "بيان شدة ما يصيب الناس يوم القيامة، نسأل الله العافية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66398",
+   "sentences": [
+    "በትንሳኤ ቀን በሰዎች ላይ የሚደርሰውን ክብደት ማብራራት፤ አላህን ደኅንነትን እንለምነዋለን።"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "በትንሳኤ ቀን በሰዎች ላይ የሚደርሰውን ክብደት ማብራራት፤ አላህን ደኅንነትን እንለምነዋለን።"
+   ],
+   "backSentences": [
+    "An explanation of the severity of what befalls the people on the Day of Resurrection; we ask Allah for well-being."
+   ],
+   "backTranslation": "An explanation of the severity of what befalls the people on the Day of Resurrection; we ask Allah for well-being.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}

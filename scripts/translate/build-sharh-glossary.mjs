@@ -19,6 +19,7 @@ import path from 'node:path'
 import { termOccurrences } from './check.mjs'
 import { P } from './sources.mjs'
 import { hadithRows, sharhLangs } from './sharh-scope.mjs'
+import { C131 } from './sharh-candidates-131.mjs'
 
 /** The terms: Arabic, its other forms, transliteration, English back-translation. */
 export const TERMS = {
@@ -94,6 +95,8 @@ const C = {
   th: [['อัลลอฮฺ', 'อัลลอฮ์'], ['ขอพรและความสันติจงมีแด่ท่าน', 'ศ็อลลัลลอฮุอะลัยฮิวะสัลลัม', 'ﷺ'], ['นบี'], ['ศาสนทูต', 'รอซูล', 'เราะสูล'], ['ขออัลลอฮฺทรงพอพระทัย', 'ทรงพอพระทัย', 'เราะฎิยัลลอฮุ'], ['ผู้ทรงสูงส่ง', 'สูงส่ง', 'ตะอาลา'], ['ผู้ทรงเกรียงไกร', 'ผู้ทรงยิ่งใหญ่', 'สูงส่ง'], ['มหาบริสุทธิ์', 'ผู้ทรงบริสุทธิ์', 'สูงส่ง'], ['ผู้ทรงจำเริญ', 'สูงส่ง'], ['ขอความสันติจงมีแด่ท่าน', 'อะลัยฮิสสลาม', 'ความสันติ'], ['ละหมาด'], ['ซะกาต'], ['ถือศีลอด', 'ศีลอด'], ['ฮัจญ์'], ['อุมเราะฮฺ', 'อุมเราะห์'], ['วุฎูอ์', 'น้ำละหมาด'], ['รุกูอ์', 'โค้ง'], ['สุญูด', 'สูญูด', 'กราบ'], ['สวรรค์'], ['นรก'], ['วันกิยามะฮฺ', 'กิยามะฮฺ', 'วันสิ้นโลก', 'วันแห่งการตัดสิน'], ['อาคิเราะฮฺ', 'โลกหน้า', 'ปรโลก'], ['ดุนยา', 'โลกนี้'], ['อัลกุรอาน', 'กุรอาน'], ['ซุนนะฮฺ', 'สุนนะฮฺ', 'ซุนนะห์'], ['อิสลาม'], ['อีมาน', 'ศรัทธา'], ['มุสลิม'], ['ผู้ศรัทธา', 'มุอ์มิน'], ['เศาะหาบะฮฺ', 'ซอฮาบะฮ์', 'สาวก'], ['ดุอาอ์', 'ขอดุอา', 'วิงวอน'], ['ซิกรุลลอฮฺ', 'รำลึก', 'ซิกรฺ'], ['ชัยฏอน', 'ชัยฎอน', 'มารร้าย'], ['มะลาอิกะฮฺ', 'มลาอิกะฮฺ', 'เทวทูต'], ['อิบาดะฮฺ', 'การเคารพภักดี', 'อิบาดะห์'], ['ชิรกฺ', 'การตั้งภาคี', 'ตั้งภาคี'], ['เตาฮีด', 'เอกภาพ'], ['เตาบะฮฺ', 'กลับเนื้อกลับตัว', 'สำนึกผิด'], ['ศอดะเกาะฮฺ', 'บริจาค', 'ทาน'], ['มัสยิด'], ['อุมมะฮฺ', 'ประชาชาติ'], ['ผลบุญ', 'รางวัล', 'ผลตอบแทน']],
 }
 
+Object.assign(C, C131) // 1.3.1: so yo ml ta am ps
+
 const lc = (s) => s.toLocaleLowerCase()
 
 /** The witnesses: for each term, the rows of the language that render it, by candidate. */
@@ -151,7 +154,8 @@ export async function buildSection(lang) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const dry = process.argv.includes('--dry-run')
-  for (const lang of await sharhLangs()) {
+  // SHARH_ONLY=so,yo limits the run to those languages, so the other glossaries are not rewritten
+  for (const lang of (await sharhLangs()).filter((l) => !process.env.SHARH_ONLY || process.env.SHARH_ONLY.split(',').includes(l))) {
     const f = path.join(P('scripts/translate/glossary'), `${lang}.json`)
     const gl = JSON.parse(fs.readFileSync(f, 'utf8'))
     const section = await buildSection(lang)

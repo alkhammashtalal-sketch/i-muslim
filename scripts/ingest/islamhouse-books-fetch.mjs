@@ -7,16 +7,16 @@
 // data/raw/staging-1.3/islamhouse-<book>/<lang>/ (outside git) with MANIFEST.json (each item's url, translator,
 // publisher, each file's url, IslamHouse's update time, size, sha256 and the date read). Resumable: a file already
 // there is kept.
-//   node scripts/ingest/islamhouse-books-fetch.mjs --book forty|riyad [--pdf] [--lang xx]
+//   node scripts/ingest/islamhouse-books-fetch.mjs --book forty|riyad|bulugh [--pdf] [--lang xx]
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { ALL_LANGS } from '../../shared/langs.ts'
 
-const BOOKS = { forty: 5271, riyad: 111275 }
+const BOOKS = { forty: 5271, riyad: 111275, bulugh: 2827180 }
 const arg = (k) => (process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : null)
 const BOOK = arg('--book')
-if (!BOOKS[BOOK]) throw new Error('--book forty|riyad')
+if (!BOOKS[BOOK]) throw new Error('--book forty|riyad|bulugh')
 const ITEM = BOOKS[BOOK]
 const ONLY = arg('--lang')
 const ALL_PDF = process.argv.includes('--pdf')

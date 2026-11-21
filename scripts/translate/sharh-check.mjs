@@ -87,7 +87,8 @@ export const KEPT_SHARE_MAX = 0.5
 /** The words after which a span is a citation of the hadith's words, as normWord folds them. Not «كقوله» («as in his
  *  saying»): it brings in another text to compare, an ayah or another hadith, not the explained hadith's words. */
 const CITE = new Set(['قوله', 'لقوله', 'وقوله', 'فقوله', 'بقوله'])
-const ARABIC_SCRIPT_LANGS = new Set(['ur', 'fa'])
+// 1.3.1: ps (Pashto) and ku (Sorani) are written in the Arabic script too, so the Arabic-letters rule cannot apply to them
+const ARABIC_SCRIPT_LANGS = new Set(['ur', 'fa', 'ps', 'ku'])
 /** Quotation marks (the hadith's words and another hadith are kept inside these), and the brackets a transliteration
  *  may take instead (decision 48). */
 const OPEN_Q = '«"“„‘「『‹'
