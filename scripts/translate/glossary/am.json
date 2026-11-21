@@ -2219,5 +2219,436 @@
    "t": "ገጽ {p}",
    "back": "p. {p}"
   }
+ },
+ "muyassar": {
+  "about": "Item A1 (add-on 0072-add234 §2.3): the recurring terms of al-Tafsir al-Muyassar as our method-2 translation into Amharic renders them, each in the wording of the human translation of the meanings in our data (amharic_sadiq, QuranEnc); a term with no human wording of its own there (the formulas «تبارك وتعالى», «سبحانه وتعالى») is left out, and the row translates it in its own words. «render» is the form written, «forms» its other written forms the checker accepts. Draft: status as the rows, until the independent review (Opus, high effort, for the weaker languages).",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "አላህ",
+    "back": "Allah",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "መልክተኛ",
+    "forms": [
+     "መልእክተኛ"
+    ],
+    "back": "the Messenger",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "ነቢይ",
+    "forms": [
+     "ነቢዩ",
+     "ነቢያት"
+    ],
+    "back": "the Prophet",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "ﷺ",
+    "back": "ﷺ (peace and blessings of Allah be upon him)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.as": {
+    "ar": "عليه السلام",
+    "translit": "ʿalayhi al-salām",
+    "render": "ዐለይሂ ሰላም",
+    "forms": [
+     "ዐለይሂ-ሰላም"
+    ],
+    "back": "peace be upon him",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.salah": {
+    "ar": "الصلاة",
+    "translit": "al-ṣalāh",
+    "render": "ሶላት",
+    "back": "the prayer (salah)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.zakah": {
+    "ar": "الزكاة",
+    "translit": "al-zakāh",
+    "render": "ዘካ",
+    "back": "zakah",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.siyam": {
+    "ar": "الصيام",
+    "arForms": [
+     "الصوم"
+    ],
+    "translit": "al-ṣiyām",
+    "render": "ጾም",
+    "forms": [
+     "ፆም"
+    ],
+    "back": "fasting",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.hajj": {
+    "ar": "الحج",
+    "translit": "al-ḥajj",
+    "render": "ሐጅ",
+    "back": "the Hajj",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.umrah": {
+    "ar": "العمرة",
+    "translit": "al-ʿumrah",
+    "render": "ዑምራ",
+    "back": "'Umrah",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.kabah": {
+    "ar": "الكعبة",
+    "translit": "al-Kaʿbah",
+    "render": "ካዕባ",
+    "forms": [
+     "ከዕባ"
+    ],
+    "back": "the Ka'bah",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.jannah": {
+    "ar": "الجنة",
+    "translit": "al-jannah",
+    "render": "ገነት",
+    "back": "Paradise",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.jahannam": {
+    "ar": "جهنم",
+    "translit": "jahannam",
+    "render": "ገሀነም",
+    "forms": [
+     "ጀሀነም"
+    ],
+    "back": "Hell (Jahannam)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.nar": {
+    "ar": "النار",
+    "translit": "al-nār",
+    "render": "እሳት",
+    "back": "the Fire",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.qiyamah": {
+    "ar": "يوم القيامة",
+    "translit": "yawm al-qiyāmah",
+    "render": "የትንሣኤ ቀን",
+    "forms": [
+     "በትንሣኤ ቀን",
+     "ትንሣኤ"
+    ],
+    "back": "the Day of Resurrection",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.akhirah": {
+    "ar": "الآخرة",
+    "translit": "al-ākhirah",
+    "render": "መጨረሻይቱ ዓለም",
+    "forms": [
+     "መጨረሻይቱ",
+     "በመጨረሻይቱ",
+     "መጨረሻው ቀን"
+    ],
+    "back": "the Hereafter",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "ቅርቢቱ ዓለም",
+    "forms": [
+     "ቅርቢቱ",
+     "ዱንያ"
+    ],
+    "back": "this world",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "ቁርኣን",
+    "forms": [
+     "ቁርአን"
+    ],
+    "back": "the Quran",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "እስልምና",
+    "forms": [
+     "ኢስላም"
+    ],
+    "back": "Islam",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "እምነት",
+    "forms": [
+     "ማመን",
+     "ያመኑ",
+     "አመኑ",
+     "አማኝ"
+    ],
+    "back": "faith (iman)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "ምእምናን",
+    "forms": [
+     "አማኞች",
+     "ያመኑት",
+     "ያመኑ"
+    ],
+    "back": "the believers",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.kuffar": {
+    "ar": "الكفار",
+    "arForms": [
+     "الكافرين",
+     "الكافرون"
+    ],
+    "translit": "al-kuffār",
+    "render": "ከሓዲዎች",
+    "forms": [
+     "ከሓዲ",
+     "የካዱ",
+     "ካዱ"
+    ],
+    "back": "the disbelievers",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "አጋሪዎች",
+    "forms": [
+     "አጋሪ"
+    ],
+    "back": "the polytheists (who associate others with Allah)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.shirk": {
+    "ar": "الشرك",
+    "translit": "al-shirk",
+    "render": "ማጋራት",
+    "forms": [],
+    "back": "associating others with Allah (shirk)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.malaikah": {
+    "ar": "الملائكة",
+    "translit": "al-malāʾikah",
+    "render": "መላእክት",
+    "forms": [
+     "መላእክትን"
+    ],
+    "back": "the angels",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.jibril": {
+    "ar": "جبريل",
+    "translit": "Jibrīl",
+    "render": "ጂብሪል",
+    "forms": [
+     "ጅብሪል"
+    ],
+    "back": "Jibril (Gabriel)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.shaytan": {
+    "ar": "الشيطان",
+    "arForms": [
+     "الشياطين"
+    ],
+    "translit": "al-shayṭān",
+    "render": "ሰይጣን",
+    "back": "Satan",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "ጌታ",
+    "forms": [
+     "ጌታችሁ",
+     "ጌታቸው",
+     "ጌታህ"
+    ],
+    "back": "Lord",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.taqwa": {
+    "ar": "التقوى",
+    "arForms": [
+     "المتقين",
+     "المتقون"
+    ],
+    "translit": "al-taqwā",
+    "render": "ጥንቃቄ",
+    "forms": [
+     "መፍራት",
+     "ፈራህያን",
+     "ፍራ"
+    ],
+    "back": "fear of Allah, mindfulness of Him (taqwa)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "መገዛት",
+    "forms": [
+     "ተገዙ",
+     "ይገዛሉ",
+     "አምልኮ"
+    ],
+    "back": "worship",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.huda": {
+    "ar": "الهدى",
+    "translit": "al-hudā",
+    "render": "መምራት",
+    "forms": [
+     "መመራት",
+     "ምራን",
+     "መሪ"
+    ],
+    "back": "guidance",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.bath": {
+    "ar": "البعث",
+    "translit": "al-baʿth",
+    "render": "ትንሣኤ",
+    "forms": [
+     "መቀስቀስ"
+    ],
+    "back": "the raising of the dead (resurrection)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.hisab": {
+    "ar": "الحساب",
+    "translit": "al-ḥisāb",
+    "render": "ምርመራ",
+    "forms": [
+     "ሒሳብ",
+     "ሂሳብ"
+    ],
+    "back": "the reckoning",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.surah": {
+    "ar": "السورة",
+    "translit": "al-sūrah",
+    "render": "ሱራ",
+    "forms": [
+     "ምዕራፍ"
+    ],
+    "back": "the sura",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.musa": {
+    "ar": "موسى",
+    "translit": "Mūsā",
+    "render": "ሙሳ",
+    "back": "Musa (Moses)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.ibrahim": {
+    "ar": "إبراهيم",
+    "translit": "Ibrāhīm",
+    "render": "ኢብራሂም",
+    "back": "Ibrahim (Abraham)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.isa": {
+    "ar": "عيسى",
+    "translit": "ʿĪsā",
+    "render": "ዒሳ",
+    "back": "'Isa (Jesus)",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.firawn": {
+    "ar": "فرعون",
+    "translit": "Firʿawn",
+    "render": "ፈርዖን",
+    "back": "Pharaoh",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.thamud": {
+    "ar": "ثمود",
+    "translit": "Thamūd",
+    "render": "ሰሙድ",
+    "back": "Thamud",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.quraysh": {
+    "ar": "قريش",
+    "translit": "Quraysh",
+    "render": "ቁረይሽ",
+    "back": "Quraysh",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   },
+   "m.makkah": {
+    "ar": "مكة",
+    "translit": "Makkah",
+    "render": "መካ",
+    "back": "Makkah",
+    "attested": "amharic_sadiq (QuranEnc) in our data"
+   }
+  }
  }
 }

@@ -1,0 +1,239 @@
+{
+ "lang": "am",
+ "set": "muyassar",
+ "about": "Item A1, batches 1, 2 and 3 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into Amharic by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28; 3: Juz' 27, then Juz' 26) that have no tafsir in Amharic by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, `sentences` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), `backSentences` the translation back into English for the reviewer, `glossaryTerms` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ)",
+ "translator": "Claude Opus 5.5 (claude-opus-5-5), the strongest model at hand, with scripts/translate/glossary/am.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 6197,
+ "rows": [
+  {
+   "id": "quran:1:2",
+   "ar": "(الحَمْدُ للهِ رَبِّ العَالَمِينَ) الثناء على الله بصفاته التي كلُّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، وفي ضمنه أَمْرٌ لعباده أن يحمدوه، فهو المستحق له وحده، وهو سبحانه المنشئ للخلق، القائم بأمورهم، المربي لجميع خلقه بنعمه، ولأوليائه بالإيمان والعمل الصالح.",
+   "sentences": [
+    "«ምስጋና ለአላህ ይገባው የዓለማት ጌታ ለኾነው፤» [አል-ፋቲሓ 1:2፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ ማለትም በአላህ ላይ ሁሉም ፍጹም በሆኑ ባሕርያቱ፣ ግልጽና ስውር በሆኑ፣ ሃይማኖታዊና ዓለማዊ በሆኑ ጸጋዎቹም ምስጋና ማቅረብ ነው፤ በውስጡም ባሪያዎቹ እንዲያመሰግኑት ትእዛዝ አለ፣ እርሱ ብቻ የሚገባው ነውና፤ እርሱም ጥራት የተገባው ከፍ ያለው የፍጡራን ፈጣሪ፣ ጉዳያቸውን የሚያስተዳድር፣ ፍጡራኑን ሁሉ በጸጋዎቹ የሚያሳድግ፣ ወዳጆቹንም በእምነትና በበጎ ሥራ የሚያሳድግ ነው።"
+   ],
+   "text": "«ምስጋና ለአላህ ይገባው የዓለማት ጌታ ለኾነው፤» [አል-ፋቲሓ 1:2፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ ማለትም በአላህ ላይ ሁሉም ፍጹም በሆኑ ባሕርያቱ፣ ግልጽና ስውር በሆኑ፣ ሃይማኖታዊና ዓለማዊ በሆኑ ጸጋዎቹም ምስጋና ማቅረብ ነው፤ በውስጡም ባሪያዎቹ እንዲያመሰግኑት ትእዛዝ አለ፣ እርሱ ብቻ የሚገባው ነውና፤ እርሱም ጥራት የተገባው ከፍ ያለው የፍጡራን ፈጣሪ፣ ጉዳያቸውን የሚያስተዳድር፣ ፍጡራኑን ሁሉ በጸጋዎቹ የሚያሳድግ፣ ወዳጆቹንም በእምነትና በበጎ ሥራ የሚያሳድግ ነው።",
+   "backSentences": [
+    "\"[All] praise is [due] to Allah, Lord of the worlds -\" [1:2, in the Sahih International translation], that is, praising Allah for His attributes, all of which are perfect attributes, and for His blessings, the apparent and the hidden, the religious and the worldly; within it is a command to His servants to praise Him, for He alone deserves it, and He – the Glorified, the Exalted – is the Creator of creation, the One who manages their affairs, who nurtures all His creation with His blessings, and His allies with faith and righteous deeds."
+   ],
+   "backTranslation": "\"[All] praise is [due] to Allah, Lord of the worlds -\" [1:2, in the Sahih International translation], that is, praising Allah for His attributes, all of which are perfect attributes, and for His blessings, the apparent and the hidden, the religious and the worldly; within it is a command to His servants to praise Him, for He alone deserves it, and He – the Glorified, the Exalted – is the Creator of creation, the One who manages their affairs, who nurtures all His creation with His blessings, and His allies with faith and righteous deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "1:2",
+     "sura": 1,
+     "aya": 2,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ምስጋና ለአላህ ይገባው የዓለማት ጌታ ለኾነው፤",
+     "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:3",
+   "ar": "(الرَّحْمَنِ) الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ)، بالمؤمنين، وهما اسمان من أسماء الله تعالى.",
+   "sentences": [
+    "(አር-ረሕማን) እዝነቱ ፍጡራንን ሁሉ የሸፈነ የሆነው፣ (አር-ረሒም) ለምእምናን አዛኝ የሆነው፤ ሁለቱም ከአላህ ስሞች የሆኑ ሁለት ስሞች ናቸው።"
+   ],
+   "text": "(አር-ረሕማን) እዝነቱ ፍጡራንን ሁሉ የሸፈነ የሆነው፣ (አር-ረሒም) ለምእምናን አዛኝ የሆነው፤ ሁለቱም ከአላህ ስሞች የሆኑ ሁለት ስሞች ናቸው።",
+   "backSentences": [
+    "(Ar-Rahman) the One whose mercy covers all creation, (Ar-Rahim) the One who is merciful to the believers; both are two of Allah's names."
+   ],
+   "backTranslation": "(Ar-Rahman) the One whose mercy covers all creation, (Ar-Rahim) the One who is merciful to the believers; both are two of Allah's names.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:4",
+   "ar": "وهو سبحانه وحده مالك يوم القيامة، وهو يوم الجزاء على الأعمال. وفي قراءة المسلم لهذه الآية في كل ركعة من صلواته تذكير له باليوم الآخر، وحثٌّ له على الاستعداد بالعمل الصالح، والكف عن المعاصي والسيئات.",
+   "sentences": [
+    "እርሱ ብቻ - ጥራት የተገባው ከፍ ያለው - የትንሣኤ ቀን ባለቤት ነው፤ እርሱም በሥራዎች ላይ የምንዳ ቀን ነው።",
+    "ሙስሊም ይህችን አንቀጽ በሶላቱ ውስጥ በእያንዳንዱ ረከዓ ማንበቡ ስለ መጨረሻው ቀን ማስታወሻ ነው፣ በበጎ ሥራ እንዲዘጋጅና ከኃጢአትና ከክፉ ሥራዎች እንዲታቀብ ማበረታቻ ነው።"
+   ],
+   "text": "እርሱ ብቻ - ጥራት የተገባው ከፍ ያለው - የትንሣኤ ቀን ባለቤት ነው፤ እርሱም በሥራዎች ላይ የምንዳ ቀን ነው። ሙስሊም ይህችን አንቀጽ በሶላቱ ውስጥ በእያንዳንዱ ረከዓ ማንበቡ ስለ መጨረሻው ቀን ማስታወሻ ነው፣ በበጎ ሥራ እንዲዘጋጅና ከኃጢአትና ከክፉ ሥራዎች እንዲታቀብ ማበረታቻ ነው።",
+   "backSentences": [
+    "He alone – the Glorified, the Exalted – is the Master of the Day of Resurrection, and it is the day of recompense for deeds.",
+    "The Muslim's reading this verse in every rak'ah within his prayer is a reminder of the Last Day, and an encouragement for him to prepare with good deeds and to refrain from sins and evil deeds."
+   ],
+   "backTranslation": "He alone – the Glorified, the Exalted – is the Master of the Day of Resurrection, and it is the day of recompense for deeds. The Muslim's reading this verse in every rak'ah within his prayer is a reminder of the Last Day, and an encouragement for him to prepare with good deeds and to refrain from sins and evil deeds.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:5",
+   "ar": "إنا نخصك وحدك بالعبادة، ونستعين بك وحدك في جميع أمورنا، فالأمر كله بيدك، لا يملك منه أحد مثقال ذرة. وفي هذه الآية دليل على أن العبد لا يجوز له أن يصرف شيئًا من أنواع العبادة كالدعاء والاستغاثة والذبح والطواف إلا لله وحده، وفيها شفاء القلوب من داء التعلق بغير الله، ومن أمراض الرياء والعجب، والكبرياء.",
+   "sentences": [
+    "አንተን ብቻ በመገዛት እንለይሃለን፣ አንተንም ብቻ በጉዳዮቻችን ሁሉ እርዳታ እንለምናለን፤ ነገሩ ሁሉ በእጅህ ነውና፣ ከርሱ የአቶም ክብደት ያህል የሚይዝ ማንም የለም።",
+    "በዚህችም አንቀጽ ባሪያ ከመገዛት ዓይነቶች እንደ ልመና፣ እርዳታ መጠየቅና ማረድ እንዲሁም ዙሪያውን መዞር ከአላህ ብቻ ውጭ ለሌላ ማድረግ እንደማይፈቀድለት ማስረጃ አለ፣ በውስጧም ከአላህ ሌላ በመጠጋት ደዌ፣ ከይታይልኝ ባይነት፣ ራስን ከማድነቅና ከትዕቢት ደዌዎች የልቦች መፈወስ አለ።"
+   ],
+   "text": "አንተን ብቻ በመገዛት እንለይሃለን፣ አንተንም ብቻ በጉዳዮቻችን ሁሉ እርዳታ እንለምናለን፤ ነገሩ ሁሉ በእጅህ ነውና፣ ከርሱ የአቶም ክብደት ያህል የሚይዝ ማንም የለም። በዚህችም አንቀጽ ባሪያ ከመገዛት ዓይነቶች እንደ ልመና፣ እርዳታ መጠየቅና ማረድ እንዲሁም ዙሪያውን መዞር ከአላህ ብቻ ውጭ ለሌላ ማድረግ እንደማይፈቀድለት ማስረጃ አለ፣ በውስጧም ከአላህ ሌላ በመጠጋት ደዌ፣ ከይታይልኝ ባይነት፣ ራስን ከማድነቅና ከትዕቢት ደዌዎች የልቦች መፈወስ አለ።",
+   "backSentences": [
+    "We set You alone apart by servitude, and You alone we ask for help in all our affairs, for the whole matter is in Your hand, and no one holds the weight of an atom of it.",
+    "In this verse is evidence that it is not permitted for the servant to do any of the kinds of servitude, such as supplication, asking for help, slaughtering and circumambulation, for other than Allah alone, and in it is the healing of hearts from the disease of attachment to other than Allah, from showing off, self-admiration and the diseases of pride."
+   ],
+   "backTranslation": "We set You alone apart by servitude, and You alone we ask for help in all our affairs, for the whole matter is in Your hand, and no one holds the weight of an atom of it. In this verse is evidence that it is not permitted for the servant to do any of the kinds of servitude, such as supplication, asking for help, slaughtering and circumambulation, for other than Allah alone, and in it is the healing of hearts from the disease of attachment to other than Allah, from showing off, self-admiration and the diseases of pride.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:6",
+   "ar": "دُلَّنا، وأرشدنا، ووفقنا إلى الطريق المستقيم، وثبتنا عليه حتى نلقاك، وهو الإسلام، الذي هو الطريق الواضح الموصل إلى رضوان الله وإلى جنته، الذي دلّ عليه خاتم رسله وأنبيائه محمد صلى الله عليه وسلم، فلا سبيل إلى سعادة العبد إلا بالاستقامة عليه.",
+   "sentences": [
+    "ምራን፣ አመልክተን፣ ወደ ቀጥተኛው መንገድም አብቃን፣ እስክንገናኝህ ድረስ በርሱ ላይ አጽናን፤ እርሱም እስልምና ነው፤ ይህም ወደ አላህ ውዴታና ወደ ገነቱ የሚያደርስ ግልጽ መንገድ ነው፣ የመልክተኞቹና የነቢያቱ ፍጻሜ ሙሐመድ ﷺ የጠቆመው፤ ስለዚህ ለባሪያ ደስታ በርሱ ላይ ከመጽናት በቀር መንገድ የለም።"
+   ],
+   "text": "ምራን፣ አመልክተን፣ ወደ ቀጥተኛው መንገድም አብቃን፣ እስክንገናኝህ ድረስ በርሱ ላይ አጽናን፤ እርሱም እስልምና ነው፤ ይህም ወደ አላህ ውዴታና ወደ ገነቱ የሚያደርስ ግልጽ መንገድ ነው፣ የመልክተኞቹና የነቢያቱ ፍጻሜ ሙሐመድ ﷺ የጠቆመው፤ ስለዚህ ለባሪያ ደስታ በርሱ ላይ ከመጽናት በቀር መንገድ የለም።",
+   "backSentences": [
+    "Guide us, point us, and enable us to reach the straight path, and keep us firm upon it until we meet You; it is Islam, which is the clear path leading to Allah's pleasure and to His Paradise, which the seal of His messengers and prophets, Muhammad ﷺ, pointed out; so there is no way to the servant's happiness except by steadfastness upon it."
+   ],
+   "backTranslation": "Guide us, point us, and enable us to reach the straight path, and keep us firm upon it until we meet You; it is Islam, which is the clear path leading to Allah's pleasure and to His Paradise, which the seal of His messengers and prophets, Muhammad ﷺ, pointed out; so there is no way to the servant's happiness except by steadfastness upon it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:2",
+   "ar": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به المتقون بالعلم النافع والعمل الصالح وهم الذين يخافون الله، ويتبعون أحكامه.",
+   "sentences": [
+    "ይህ ቁርኣን ከአላህ መሆኑ ምንም ጥርጥር የሌለበት ታላቅ መጽሐፍ ነው፤ ስለ ግልጽነቱ ማንም ሊጠራጠረው አይገባም፤ በጠቃሚ ዕውቀትና በበጎ ሥራ የሚጠቀሙበት ፈራህያን ናቸው፣ እነርሱም አላህን የሚፈሩና ሕጎቹን የሚከተሉ ናቸው።"
+   ],
+   "text": "ይህ ቁርኣን ከአላህ መሆኑ ምንም ጥርጥር የሌለበት ታላቅ መጽሐፍ ነው፤ ስለ ግልጽነቱ ማንም ሊጠራጠረው አይገባም፤ በጠቃሚ ዕውቀትና በበጎ ሥራ የሚጠቀሙበት ፈራህያን ናቸው፣ እነርሱም አላህን የሚፈሩና ሕጎቹን የሚከተሉ ናቸው።",
+   "backSentences": [
+    "This Quran is the great Book about which there is no doubt that it is from Allah; no one should doubt it because of its clarity; those who benefit from it with beneficial knowledge and righteous deeds are the God-fearing, and they are those who fear Allah and follow His rulings."
+   ],
+   "backTranslation": "This Quran is the great Book about which there is no doubt that it is from Allah; no one should doubt it because of its clarity; those who benefit from it with beneficial knowledge and righteous deeds are the God-fearing, and they are those who fear Allah and follow His rulings.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:5",
+   "ar": "أصحاب هذه الصفات يسيرون على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه هربوا.",
+   "sentences": [
+    "እነዚህ ባሕርያት ያሏቸው ሰዎች ከጌታቸው በሆነ ብርሃን ላይ ይጓዛሉ፣ ከፈጣሪያቸውና ከመሪያቸው በሆነ መመቻቸትም፣ እነርሱም የፈለጉትን ያገኙና ከሸሹት ነገር ክፋት የዳኑ አሸናፊዎች ናቸው።"
+   ],
+   "text": "እነዚህ ባሕርያት ያሏቸው ሰዎች ከጌታቸው በሆነ ብርሃን ላይ ይጓዛሉ፣ ከፈጣሪያቸውና ከመሪያቸው በሆነ መመቻቸትም፣ እነርሱም የፈለጉትን ያገኙና ከሸሹት ነገር ክፋት የዳኑ አሸናፊዎች ናቸው።",
+   "backSentences": [
+    "The people who have these characteristics walk on a light from their Lord, and with a facilitation from their Creator and Guide, and they are the victors who obtained what they sought and were saved from the evil of what they fled."
+   ],
+   "backTranslation": "The people who have these characteristics walk on a light from their Lord, and with a facilitation from their Creator and Guide, and they are the victors who obtained what they sought and were saved from the evil of what they fled.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:6",
+   "ar": "إن الذين جحدوا ما أُنزل إليك من ربك استكبارًا وطغيانًا، لن يقع منهم الإيمان، سواء أخوَّفتهم وحذرتهم من عذاب الله، أم تركت ذلك؛ لإصرارهم على باطلهم.",
+   "sentences": [
+    "እነዚያ ከጌታህ ወደ አንተ የተወረደውን በትዕቢትና በመጠጋት የካዱ፣ ከአላህ ቅጣት ብታስፈራራቸውም ብትተው እምነት ከእነርሱ አይመጣም፤ አንዱ ሁለቱ እኩል ነው፤",
+    "ይህም በመጥፎ ነገራቸው በመጽናታቸው ነው።"
+   ],
+   "text": "እነዚያ ከጌታህ ወደ አንተ የተወረደውን በትዕቢትና በመጠጋት የካዱ፣ ከአላህ ቅጣት ብታስፈራራቸውም ብትተው እምነት ከእነርሱ አይመጣም፤ አንዱ ሁለቱ እኩል ነው፤ ይህም በመጥፎ ነገራቸው በመጽናታቸው ነው።",
+   "backSentences": [
+    "Those who rejected what was sent down to you from your Lord out of arrogance and transgression, faith will not come from them, whether you frighten them of Allah's punishment or leave that; the two are equal;",
+    "this is because of their insistence on their falsehood."
+   ],
+   "backTranslation": "Those who rejected what was sent down to you from your Lord out of arrogance and transgression, faith will not come from them, whether you frighten them of Allah's punishment or leave that; the two are equal; this is because of their insistence on their falsehood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:8",
+   "ar": "ومن الناس فريق يتردد متحيِّرًا بين المؤمنين والكافرين، وهم المنافقون الذين يقولون بألسنتهم: صدَّقْنَا بالله وباليوم الآخر، وهم في باطنهم كاذبون لم يؤمنوا.",
+   "sentences": [
+    "ከሰዎች በምእምናንና በከሓዲዎች መካከል ግራ ተጋብቶ የሚዋልል ቡድን አለ፣ እነርሱም በአንደበታቸው «በአላህና በመጨረሻው ቀን አምነናል» የሚሉ ሙናፊቆች ናቸው፣ በውስጣቸው ግን ዋሾዎች ናቸው፣ አላመኑም።"
+   ],
+   "text": "ከሰዎች በምእምናንና በከሓዲዎች መካከል ግራ ተጋብቶ የሚዋልል ቡድን አለ፣ እነርሱም በአንደበታቸው «በአላህና በመጨረሻው ቀን አምነናል» የሚሉ ሙናፊቆች ናቸው፣ በውስጣቸው ግን ዋሾዎች ናቸው፣ አላመኑም።",
+   "backSentences": [
+    "Among the people is a group that wavers, confused between the believers and the disbelievers, and they are the hypocrites who say with their tongues \"we have believed in Allah and the Last Day\", but inwardly they are liars, they have not believed."
+   ],
+   "backTranslation": "Among the people is a group that wavers, confused between the believers and the disbelievers, and they are the hypocrites who say with their tongues \"we have believed in Allah and the Last Day\", but inwardly they are liars, they have not believed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:9",
+   "ar": "يعتقدون بجهلهم أنهم يخادعون الله والذين آمنوا بإظهارهم الإيمان وإضمارهم الكفر، وما يخدعون إلا أنفسهم؛ لأن عاقبة خداعهم تعود عليهم. ومِن فرط جهلهم لا يُحِسُّون بذلك؛ لفساد قلوبهم.",
+   "sentences": [
+    "በድንቁርናቸው እምነትን በማሳየትና ክህደትን በመደበቅ አላህንና ያመኑትን እንደሚያታልሉ ያምናሉ፤ ነገር ግን ራሳቸውን እንጂ ሌላ አያታልሉም፤",
+    "የማታለላቸው መጨረሻ በእነርሱ ላይ ይመለሳልና።",
+    "ከድንቁርናቸው መብዛት የተነሳ ይህንን አይሰማቸውም፤",
+    "ልቦቻቸው በመበላሸታቸው ምክንያት።"
+   ],
+   "text": "በድንቁርናቸው እምነትን በማሳየትና ክህደትን በመደበቅ አላህንና ያመኑትን እንደሚያታልሉ ያምናሉ፤ ነገር ግን ራሳቸውን እንጂ ሌላ አያታልሉም፤ የማታለላቸው መጨረሻ በእነርሱ ላይ ይመለሳልና። ከድንቁርናቸው መብዛት የተነሳ ይህንን አይሰማቸውም፤ ልቦቻቸው በመበላሸታቸው ምክንያት።",
+   "backSentences": [
+    "In their ignorance they believe they deceive Allah and those who believed by showing faith and concealing disbelief, but they deceive none but themselves;",
+    "for the end of their deception returns upon them.",
+    "Because of the abundance of their ignorance they do not feel this;",
+    "because of the corruption of their hearts."
+   ],
+   "backTranslation": "In their ignorance they believe they deceive Allah and those who believed by showing faith and concealing disbelief, but they deceive none but themselves; for the end of their deception returns upon them. Because of the abundance of their ignorance they do not feel this; because of the corruption of their hearts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}
