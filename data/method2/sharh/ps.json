@@ -2812,6 +2812,490 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3080:sharh",
+   "hadith": "3080",
+   "field": "sharh",
+   "ar": "أخبر عبد الله بن مغفلٍ ـرضي الله عنه- بأن النبي صلى الله عليه وسلم نهى عن الحذف، وقال: (إنه لا يقتل صيداً) وفي لفظ: (لا يصيد صيداً) (ولا ينكأ عدواً، وإنما يفقأ العين ويكسر).\nوالحذف: قال العلماء: معناه أن يضع الإنسان حصاة بين السبابة اليمنى والسبابة اليسرى أو بين السبابة والإبهام، فيضع على الإبهام حصاة يدفعها بالسبابة، أو يضع على السبابة ويدفعها بالإبهام. \nوقد نهى عنه النبي صلى الله عليه وسلم وعلَّل ذلك بأنَّه يفقأ العين ويكسر السن إذا أصابه، (ولا يصيد الصيد)؛ لأنه ليس له نفوذ (ولا ينكأ العدو) يعني لا يدفع العدو؛ لأن العدو إنما ينكأ بالسهام لا بهذه الحصاة الصغيرة.\nثم إن قريباً له خذف، فنهاه عن الخذف وأخبره أن النبي صلى الله عليه وسلم نهى عن الخذف، ثم إنه رآه مرة ثانية يخذف، فقال له: (أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!! لا أكلمك أبداً) فهجره؛ لأنه خالف نهي النبي صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3080",
+   "sentences": [
+    "عبدالله بن مغفل رضی الله عنه خبر ورکړ چې نبي صلی الله علیه وسلم له خذف (په ګوتو د وړې ډبرې ویشتلو) څخه منع کړې، او ویې ویل: («إنه لا يقتل صيداً»)، او په بل لفظ کې: («لا يصيد صيداً») («ولا ينكأ عدواً، وإنما يفقأ العين ويكسر»).",
+    "او خذف: علماوو ویلي: مانا یې دا ده چې انسان یوه وړه ډبره د ښي شهادت ګوتې او کیڼې شهادت ګوتې ترمنځ، یا د شهادت ګوتې او غټې ګوتې ترمنځ کېږدي، ډبره پر غټه ګوته کېږدي او په شهادت ګوته یې وغورځوي، یا یې پر شهادت ګوته کېږدي او په غټه ګوته یې وغورځوي.",
+    "او نبي صلی الله علیه وسلم ترې منع کړې او علت یې دا وښود چې که ولګېږي «يفقأ العين ويكسر السن»، («ولا يصيد الصيد»)؛",
+    "ځکه د ننوتلو قوت نه لري، («ولا ينكأ العدو»)، یعنې دښمن نه شړي؛",
+    "ځکه دښمن یوازې په غشو ټپي کېږي نه په دې وړې ډبرې.",
+    "بیا د هغه یوه خپلوان ډبره وویشته، نو هغه یې له خذف څخه منع کړ او ورته یې وویل چې نبي صلی الله علیه وسلم «نهى عن الخذف»، بیا یې دویم ځل ولید چې ډبرې ولي، نو ورته یې وویل: («أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!»",
+    "«لا أكلمك أبداً»)، نو له هغه یې پرېکړه وکړه؛",
+    "ځکه هغه د نبي صلی الله علیه وسلم له منع سره مخالفت وکړ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "text": "عبدالله بن مغفل رضی الله عنه خبر ورکړ چې نبي صلی الله علیه وسلم له خذف (په ګوتو د وړې ډبرې ویشتلو) څخه منع کړې، او ویې ویل: («إنه لا يقتل صيداً»)، او په بل لفظ کې: («لا يصيد صيداً») («ولا ينكأ عدواً، وإنما يفقأ العين ويكسر»).\n\nاو خذف: علماوو ویلي: مانا یې دا ده چې انسان یوه وړه ډبره د ښي شهادت ګوتې او کیڼې شهادت ګوتې ترمنځ، یا د شهادت ګوتې او غټې ګوتې ترمنځ کېږدي، ډبره پر غټه ګوته کېږدي او په شهادت ګوته یې وغورځوي، یا یې پر شهادت ګوته کېږدي او په غټه ګوته یې وغورځوي.\n\nاو نبي صلی الله علیه وسلم ترې منع کړې او علت یې دا وښود چې که ولګېږي «يفقأ العين ويكسر السن»، («ولا يصيد الصيد»)؛ ځکه د ننوتلو قوت نه لري، («ولا ينكأ العدو»)، یعنې دښمن نه شړي؛ ځکه دښمن یوازې په غشو ټپي کېږي نه په دې وړې ډبرې.\n\nبیا د هغه یوه خپلوان ډبره وویشته، نو هغه یې له خذف څخه منع کړ او ورته یې وویل چې نبي صلی الله علیه وسلم «نهى عن الخذف»، بیا یې دویم ځل ولید چې ډبرې ولي، نو ورته یې وویل: («أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!» «لا أكلمك أبداً»)، نو له هغه یې پرېکړه وکړه؛ ځکه هغه د نبي صلی الله علیه وسلم له منع سره مخالفت وکړ.",
+   "backSentences": [
+    "Abdullah ibn Mughaffal, may Allah be pleased with him, told that the Prophet, peace and blessings of Allah be upon him, forbade al-khadhf and said: («إنه لا يقتل صيداً»), and in another wording: («لا يصيد صيداً») («ولا ينكأ عدواً، وإنما يفقأ العين ويكسر»).",
+    "And al-khadhf: the scholars said: its meaning is that a person puts a pebble between the right index finger and the left index finger, or between the index finger and the thumb, putting the pebble on the thumb and pushing it with the index finger, or putting it on the index finger and pushing it with the thumb.",
+    "And the Prophet, peace and blessings of Allah be upon him, forbade it and gave as its reason that it «يفقأ العين ويكسر السن» if it hits, («ولا يصيد الصيد»);",
+    "because it has no penetration, («ولا ينكأ العدو»), meaning it does not repel the enemy;",
+    "because the enemy is only wounded with arrows, not with this small pebble.",
+    "Then a relative of his threw a pebble, so he forbade him from al-khadhf and told him that the Prophet, peace and blessings of Allah be upon him, «نهى عن الخذف»; then he saw him a second time throwing pebbles, so he said to him: («أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!»",
+    "«لا أكلمك أبداً»), so he shunned him;",
+    "because he went against the prohibition of the Prophet, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Abdullah ibn Mughaffal, may Allah be pleased with him, told that the Prophet, peace and blessings of Allah be upon him, forbade al-khadhf and said: («إنه لا يقتل صيداً»), and in another wording: («لا يصيد صيداً») («ولا ينكأ عدواً، وإنما يفقأ العين ويكسر»). And al-khadhf: the scholars said: its meaning is that a person puts a pebble between the right index finger and the left index finger, or between the index finger and the thumb, putting the pebble on the thumb and pushing it with the index finger, or putting it on the index finger and pushing it with the thumb. And the Prophet, peace and blessings of Allah be upon him, forbade it and gave as its reason that it «يفقأ العين ويكسر السن» if it hits, («ولا يصيد الصيد»); because it has no penetration, («ولا ينكأ العدو»), meaning it does not repel the enemy; because the enemy is only wounded with arrows, not with this small pebble. Then a relative of his threw a pebble, so he forbade him from al-khadhf and told him that the Prophet, peace and blessings of Allah be upon him, «نهى عن الخذف»; then he saw him a second time throwing pebbles, so he said to him: («أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!» «لا أكلمك أبداً»), so he shunned him; because he went against the prohibition of the Prophet, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إنه لا يقتل صيداً",
+    "لا يصيد صيداً",
+    "ولا ينكأ عدواً، وإنما يفقأ العين ويكسر",
+    "يفقأ العين ويكسر السن",
+    "ولا يصيد الصيد",
+    "ولا ينكأ العدو",
+    "نهى عن الخذف",
+    "أخبرتك أن النبي صلى الله عليه وسلم نهى عن الخذف، فجعلت تخذف!!",
+    "لا أكلمك أبداً"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يصيد صيداً",
+     "why": "speech"
+    },
+    {
+     "ar": "يفقأ العين ويكسر السن",
+     "why": "speech"
+    },
+    {
+     "ar": "ولا يصيد الصيد",
+     "why": "speech"
+    },
+    {
+     "ar": "نهى عن الخذف",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3080:benefits",
+   "hadith": "3080",
+   "field": "benefits",
+   "ar": [
+    "حُرمة الخذف؛ لأنه لا فائدة منه، وربما ترتب عليه ضرر بالآخرين.",
+    "الإسلام ينهى عن كل فعل لا فائدة فيه، أو يُلحِق الضرر بالمسلمين ولو ظنا ويدخل في ذلك اللهو الذي فيه أذى وليس فيه منفعة.",
+    "جواز هجران أصحاب المعاصي حتى يدَعوها.",
+    "يجوز هجر أهل البدع أبدًا.",
+    "دين الله أحب إلى المؤمن من نفسه ووالده وولده وأقاربه وأحبائه والناس أجمعين.",
+    "عظم تعظيم السلف الصالح لاتباع السنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3080",
+   "sentences": [
+    "د خذف حرمت؛",
+    "ځکه هیڅ ګټه نه لري، او کېدای شي نورو ته زیان ورسوي.",
+    "اسلام له هر هغه کار څخه منع کوي چې ګټه نه لري، یا مسلمانانو ته زیان رسوي که څه هم ګومان وي؛ او په دې کې هغه لوبه هم شامله ده چې ازار پکې وي او ګټه پکې نه وي.",
+    "د ګناهګارو د پرېښودو جواز تر هغه چې ګناه پرېږدي.",
+    "د بدعتیانو تل لپاره پرېښودل روا دي.",
+    "د الله دین مؤمن ته له خپل ځان، پلار، اولاد، خپلوانو، خوږو او ټولو خلکو څخه ډېر ګران دی.",
+    "د سنتو د پیروۍ لپاره د صالحو سلفو د درناوي لویوالی."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "د خذف حرمت؛ ځکه هیڅ ګټه نه لري، او کېدای شي نورو ته زیان ورسوي.",
+    "اسلام له هر هغه کار څخه منع کوي چې ګټه نه لري، یا مسلمانانو ته زیان رسوي که څه هم ګومان وي؛ او په دې کې هغه لوبه هم شامله ده چې ازار پکې وي او ګټه پکې نه وي.",
+    "د ګناهګارو د پرېښودو جواز تر هغه چې ګناه پرېږدي.",
+    "د بدعتیانو تل لپاره پرېښودل روا دي.",
+    "د الله دین مؤمن ته له خپل ځان، پلار، اولاد، خپلوانو، خوږو او ټولو خلکو څخه ډېر ګران دی.",
+    "د سنتو د پیروۍ لپاره د صالحو سلفو د درناوي لویوالی."
+   ],
+   "backSentences": [
+    "The prohibition of al-khadhf;",
+    "because there is no benefit in it, and it may lead to harm to others.",
+    "Islam forbids every act in which there is no benefit, or which brings harm to the Muslims even if only probably; and included in that is play in which there is harm and no benefit.",
+    "The permissibility of shunning the people of sins until they leave them.",
+    "It is permissible to shun the people of innovations forever.",
+    "The religion of Allah is dearer to the believer than himself, his father, his child, his relatives, his loved ones and all people.",
+    "The greatness of the righteous predecessors' veneration of following the Sunnah."
+   ],
+   "backTranslation": "The prohibition of al-khadhf; because there is no benefit in it, and it may lead to harm to others. Islam forbids every act in which there is no benefit, or which brings harm to the Muslims even if only probably; and included in that is play in which there is harm and no benefit. The permissibility of shunning the people of sins until they leave them. It is permissible to shun the people of innovations forever. The religion of Allah is dearer to the believer than himself, his father, his child, his relatives, his loved ones and all people. The greatness of the righteous predecessors' veneration of following the Sunnah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.mumin",
+    "s.muslim",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3084:sharh",
+   "hadith": "3084",
+   "field": "sharh",
+   "ar": "عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا عنده قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه من فِيه، وجاهدت معه في سبيل الله، وصليت خلفه؛ لقد أوتيت خيرًا كثيرًا، حدثنا يا زيد بما سمعت من رسول الله شِفاهًا، قال: يا ابن أخي والله لقد كبرت، وقدم عهدي، ونسيت بعض الذي كنت أحفظ من رسول الله صلى الله عليه وسلم ، فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني تحديثكم إياه، ثم قال محدثًا لنا: قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا عند واد فيه ماء اسمه خُم بين مكة والمدينة، فحمد الله وأثنى عليه، وذكرهم ما قد غفلوا عنه بمزاولة الأهل والعيال من التوجه للخدمة وأداء حق العبودية، ثم قال: أما بعد، ألا أيها الناس! فإنما أنا بشر يقرب إتيان رسول ربي يعني ملك الموت لقبض روحي فأجيبه، وأنا تارك فيكم شيئين عظيمين، أولهما القرآن فيه الهدى والنور، فخذوا به واطلبوا من أنفسكم الإمساك به. \nفحرض على الأخذ بالقرآن والتمسك بحبله، ورغب فيه، ثم قال: وأهل بيتي، آمركم بطاعة الله فيهم وبالقيام بحقهم قالها مرتين، فقال حصين ومن أهل بيته يا زيد؟ أليس نساؤه من أهل بيته؟ قال: نساؤه من أهل بيته الذين يساكنونه ويعولهم وأمرنا باحترامهم وإكرامهم، ولكن أهل بيته المرادون عند الإطلاق من حرم عليهم الصدقة الواجبة بعده، قال: ومن هم؟ قال: هم آل عليّ وآل عقيل وآل جعفر أولاد أبي طالب، وآل عباس، كل هؤلاء منعوا من أخذ الصدقة الواجبة من زكاة ونذر وكفارة.\nوفي رواية: ألا وإني تارك فيكم شيئين عظيمين، أحدهما كتاب الله، وهو عهده، والسبب الموصل إلى رضاه ورحمته، ونوره الذي يهدى به، من اتبعه مؤتمرًا بأوامره منتهيًا عن نواهيه كان على الهدى الذي هو ضد الضلالة، ومن أعرض عن أمره ونهيه كان على الضلالة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3084",
+   "sentences": [
+    "«عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا» د هغه سره، «قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه» د هغه له خولې، او له هغه سره دې د الله په لاره کې جهاد وکړ، او د هغه شاته دې لمونځ وکړ؛",
+    "تا ته ډېر خیر درکړل شوی؛ «حدثنا يا زيد» هغه څه چې دې له رسول الله څخه مخامخ اورېدلي؛ «قال: يا ابن أخي والله لقد كبرت»، «وقدم عهدي، ونسيت بعض الذي كنت» له رسول الله صلی الله علیه وسلم څخه یاد ساتل، «فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني» چې تاسو ته یې ووایم؛ بیا یې موږ ته د بیان په توګه وویل: «قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا» د یوې کندې سره چې اوبه پکې وې او نوم یې خم و، «بين مكة والمدينة، فحمد الله وأثنى عليه»، او هغوی ته یې هغه څه ور په یاد کړل چې د کورنۍ او اولاد په بوختیا یې ترې غفلت کړی و، یعنې خدمت ته مخ اړول او د بندګۍ د حق ادا کول؛ «ثم قال: أما بعد، ألا أيها الناس».",
+    "«فإنما أنا بشر»: زما د رب د استازي راتګ نږدې دی، یعنې د مرګ پرښته، چې زما روح واخلي، او زه به یې ومنم؛ «وأنا تارك فيكم» دوه لوی شیان، لومړی یې قرآن دی، «فيه الهدى والنور»، نو هغه ونیسئ او له ځانونو یې د ټینګ نیولو غوښتنه وکړئ.",
+    "نو د قرآن پر نیولو او د هغه پر رسۍ د منګولو لګولو یې هڅونه وکړه، «ورغب فيه، ثم قال: وأهل بيتي»: تاسو ته امر کوم چې د هغوی په اړه د الله اطاعت وکړئ او د هغوی حق ادا کړئ، دوه ځله یې وویل؛ نو «حصين ومن أهل بيته يا زيد»؟",
+    "آیا «نساؤه من أهل بيته» نه دي؟",
+    "هغه وویل: «نساؤه من أهل بيته»، هغوی چې ورسره اوسېږي او هغه یې نفقه ورکوي، او موږ ته یې د هغوی د احترام او درناوي امر کړی، «ولكن أهل بيته» چې په مطلق ډول مراد دي هغه کسان دي چې د هغه وروسته پرې واجبه صدقه حرامه شوې؛ هغه وویل: هغوی څوک دي؟",
+    "«قال: هم آل عليّ وآل عقيل وآل جعفر»، د ابو طالب اولاد، «وآل عباس»؛ دا ټول د زکات، نذر او کفارې له واجبې صدقې اخیستلو څخه منع شوي.",
+    "«وفي رواية: ألا وإني تارك فيكم» دوه لوی شیان، «أحدهما كتاب الله»، او هغه د هغه ژمنه ده، د هغه رضا او رحمت ته د رسېدو وسیله، او د هغه نور چې پرې لارښوونه کېږي؛ څوک چې یې پیروي وکړي، د هغه امرونه ومني او له منع شویو یې ډډه وکړي، هغه پر هغې لارښوونې دی چې د ګمراهۍ ضد ده، او څوک چې د هغه له امر او نهي څخه مخ واړوي هغه پر ګمراهۍ دی."
+   ],
+   "breaks": [
+    0,
+    3,
+    7
+   ],
+   "text": "«عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا» د هغه سره، «قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه» د هغه له خولې، او له هغه سره دې د الله په لاره کې جهاد وکړ، او د هغه شاته دې لمونځ وکړ؛ تا ته ډېر خیر درکړل شوی؛ «حدثنا يا زيد» هغه څه چې دې له رسول الله څخه مخامخ اورېدلي؛ «قال: يا ابن أخي والله لقد كبرت»، «وقدم عهدي، ونسيت بعض الذي كنت» له رسول الله صلی الله علیه وسلم څخه یاد ساتل، «فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني» چې تاسو ته یې ووایم؛ بیا یې موږ ته د بیان په توګه وویل: «قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا» د یوې کندې سره چې اوبه پکې وې او نوم یې خم و، «بين مكة والمدينة، فحمد الله وأثنى عليه»، او هغوی ته یې هغه څه ور په یاد کړل چې د کورنۍ او اولاد په بوختیا یې ترې غفلت کړی و، یعنې خدمت ته مخ اړول او د بندګۍ د حق ادا کول؛ «ثم قال: أما بعد، ألا أيها الناس». «فإنما أنا بشر»: زما د رب د استازي راتګ نږدې دی، یعنې د مرګ پرښته، چې زما روح واخلي، او زه به یې ومنم؛ «وأنا تارك فيكم» دوه لوی شیان، لومړی یې قرآن دی، «فيه الهدى والنور»، نو هغه ونیسئ او له ځانونو یې د ټینګ نیولو غوښتنه وکړئ.\n\nنو د قرآن پر نیولو او د هغه پر رسۍ د منګولو لګولو یې هڅونه وکړه، «ورغب فيه، ثم قال: وأهل بيتي»: تاسو ته امر کوم چې د هغوی په اړه د الله اطاعت وکړئ او د هغوی حق ادا کړئ، دوه ځله یې وویل؛ نو «حصين ومن أهل بيته يا زيد»؟ آیا «نساؤه من أهل بيته» نه دي؟ هغه وویل: «نساؤه من أهل بيته»، هغوی چې ورسره اوسېږي او هغه یې نفقه ورکوي، او موږ ته یې د هغوی د احترام او درناوي امر کړی، «ولكن أهل بيته» چې په مطلق ډول مراد دي هغه کسان دي چې د هغه وروسته پرې واجبه صدقه حرامه شوې؛ هغه وویل: هغوی څوک دي؟ «قال: هم آل عليّ وآل عقيل وآل جعفر»، د ابو طالب اولاد، «وآل عباس»؛ دا ټول د زکات، نذر او کفارې له واجبې صدقې اخیستلو څخه منع شوي.\n\n«وفي رواية: ألا وإني تارك فيكم» دوه لوی شیان، «أحدهما كتاب الله»، او هغه د هغه ژمنه ده، د هغه رضا او رحمت ته د رسېدو وسیله، او د هغه نور چې پرې لارښوونه کېږي؛ څوک چې یې پیروي وکړي، د هغه امرونه ومني او له منع شویو یې ډډه وکړي، هغه پر هغې لارښوونې دی چې د ګمراهۍ ضد ده، او څوک چې د هغه له امر او نهي څخه مخ واړوي هغه پر ګمراهۍ دی.",
+   "backSentences": [
+    "«عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا» with him, «قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه» from his mouth, and you strove with him in the path of Allah, and you prayed behind him;",
+    "you have been given much good; «حدثنا يا زيد» what you heard from the Messenger of Allah face to face; «قال: يا ابن أخي والله لقد كبرت», «وقدم عهدي، ونسيت بعض الذي كنت» memorizing from the Messenger of Allah, peace and blessings of Allah be upon him, «فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني» telling you; then he said, narrating to us: «قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا» at a valley in which there was water named Khumm, «بين مكة والمدينة، فحمد الله وأثنى عليه», and reminded them of what they had neglected, being busy with family and children, of turning to service and fulfilling the right of servitude; «ثم قال: أما بعد، ألا أيها الناس».",
+    "«فإنما أنا بشر»: the coming of the messenger of my Lord, that is, the angel of death, to take my soul is near, and I will answer him; «وأنا تارك فيكم» two great things, the first of them the Quran, «فيه الهدى والنور», so take it and ask of yourselves to hold fast to it.",
+    "So he urged taking the Quran and holding to its rope, «ورغب فيه، ثم قال: وأهل بيتي»: I command you to obey Allah regarding them and to fulfil their right, he said it twice; so said «حصين ومن أهل بيته يا زيد»?",
+    "Are not «نساؤه من أهل بيته»?",
+    "He said: «نساؤه من أهل بيته», those who live with him and whom he supports, and he commanded us to respect and honour them, «ولكن أهل بيته» meant when the term is used absolutely are those to whom the obligatory charity was forbidden after him; he said: And who are they?",
+    "«قال: هم آل عليّ وآل عقيل وآل جعفر», the children of Abu Talib, «وآل عباس»; all these were barred from taking the obligatory charity of zakah, vows and expiations.",
+    "«وفي رواية: ألا وإني تارك فيكم» two great things, «أحدهما كتاب الله», and it is His covenant, the means that leads to His pleasure and mercy, and His light by which one is guided; whoever follows it, carrying out its commands and keeping away from its prohibitions, is upon the guidance that is the opposite of misguidance, and whoever turns away from its command and prohibition is upon misguidance."
+   ],
+   "backTranslation": "«عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا» with him, «قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه» from his mouth, and you strove with him in the path of Allah, and you prayed behind him; you have been given much good; «حدثنا يا زيد» what you heard from the Messenger of Allah face to face; «قال: يا ابن أخي والله لقد كبرت», «وقدم عهدي، ونسيت بعض الذي كنت» memorizing from the Messenger of Allah, peace and blessings of Allah be upon him, «فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني» telling you; then he said, narrating to us: «قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا» at a valley in which there was water named Khumm, «بين مكة والمدينة، فحمد الله وأثنى عليه», and reminded them of what they had neglected, being busy with family and children, of turning to service and fulfilling the right of servitude; «ثم قال: أما بعد، ألا أيها الناس». «فإنما أنا بشر»: the coming of the messenger of my Lord, that is, the angel of death, to take my soul is near, and I will answer him; «وأنا تارك فيكم» two great things, the first of them the Quran, «فيه الهدى والنور», so take it and ask of yourselves to hold fast to it. So he urged taking the Quran and holding to its rope, «ورغب فيه، ثم قال: وأهل بيتي»: I command you to obey Allah regarding them and to fulfil their right, he said it twice; so said «حصين ومن أهل بيته يا زيد»? Are not «نساؤه من أهل بيته»? He said: «نساؤه من أهل بيته», those who live with him and whom he supports, and he commanded us to respect and honour them, «ولكن أهل بيته» meant when the term is used absolutely are those to whom the obligatory charity was forbidden after him; he said: And who are they? «قال: هم آل عليّ وآل عقيل وآل جعفر», the children of Abu Talib, «وآل عباس»; all these were barred from taking the obligatory charity of zakah, vows and expiations. «وفي رواية: ألا وإني تارك فيكم» two great things, «أحدهما كتاب الله», and it is His covenant, the means that leads to His pleasure and mercy, and His light by which one is guided; whoever follows it, carrying out its commands and keeping away from its prohibitions, is upon the guidance that is the opposite of misguidance, and whoever turns away from its command and prohibition is upon misguidance.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.quran",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "عن يزيد بن حيان قال: انطلقت أنا وحصين بن سبرة وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنه ، فلما جلسنا",
+    "قال له حصين: لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه",
+    "حدثنا يا زيد",
+    "قال: يا ابن أخي والله لقد كبرت",
+    "وقدم عهدي، ونسيت بعض الذي كنت",
+    "فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني",
+    "قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا",
+    "بين مكة والمدينة، فحمد الله وأثنى عليه",
+    "ثم قال: أما بعد، ألا أيها الناس",
+    "فإنما أنا بشر",
+    "وأنا تارك فيكم",
+    "فيه الهدى والنور",
+    "ورغب فيه، ثم قال: وأهل بيتي",
+    "حصين ومن أهل بيته يا زيد",
+    "نساؤه من أهل بيته",
+    "نساؤه من أهل بيته",
+    "ولكن أهل بيته",
+    "قال: هم آل عليّ وآل عقيل وآل جعفر",
+    "وآل عباس",
+    "وفي رواية: ألا وإني تارك فيكم",
+    "أحدهما كتاب الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "حدثنا يا زيد",
+     "why": "speech"
+    },
+    {
+     "ar": "فما حدثتكموه فاقبلوه، وما لا فلا تكلفوني",
+     "why": "speech"
+    },
+    {
+     "ar": "فإنما أنا بشر",
+     "why": "speech"
+    },
+    {
+     "ar": "وأنا تارك فيكم",
+     "why": "speech"
+    },
+    {
+     "ar": "فيه الهدى والنور",
+     "why": "speech"
+    },
+    {
+     "ar": "نساؤه من أهل بيته",
+     "why": "speech"
+    },
+    {
+     "ar": "نساؤه من أهل بيته",
+     "why": "speech"
+    },
+    {
+     "ar": "ولكن أهل بيته",
+     "why": "speech"
+    },
+    {
+     "ar": "وآل عباس",
+     "why": "speech"
+    },
+    {
+     "ar": "أحدهما كتاب الله",
+     "why": "speech"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "خُم",
+     "why": "decision 114 (1): the name of the place (Khumm), not a sentence of the hadith"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3084:benefits",
+   "hadith": "3084",
+   "field": "benefits",
+   "ar": [
+    "استحباب الثناء على العالم بالأوصاف اللائقة به، والدعاء له قبل طلب العلم منه.",
+    "أصحاب رسول الله -صلى الله عليه وسلم- من ذوي الفضل والخير.",
+    "يجوز للعالم أن يعتذر للسامعين قبل تحديثهم عن الخطأ أو الزلل الذي قد يقع منه.",
+    "الكبر مظنة النسيان وضعف الحافظة.",
+    "ينبغي على العالم ألا يحدث إلا بما يعلم، ولا يجوز التحدث من غير علم.",
+    "طالب العلم لا يحرج شيخه، ولا يكلفه ما لا يطيق في الإجابة إذا رأى أن شيخه اكتفى بما حدثه.",
+    "ينبغي على العالم أن يوصي أتباعه بما يصلحهم من بعده.",
+    "رسول الله صلى الله عليه وسلم بشر يأتيه الموت كما يأتي البشر \"إنك ميت وإنهم ميتون\".",
+    "وجوب التمسك بكتاب الله؛ لأنه حبل الله المتين، والصراط المستقيم، من اتبعه هدي، ومن تركه كان على ضلالة.",
+    "الوصية بآل النبي -صلى الله عليه وسلم- وأهل بيته وطلب العناية بشأنهم.",
+    "نساء النبي -صلى الله عليه وسلم- من أهل بيته.",
+    "حُرمة الصدقة الواجبة على أهل البيت، وإنما أحل لهم خُمُسُ النحر والغنائم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3084",
+   "sentences": [
+    "پر عالم د هغه د وړ صفتونو سره د ستاینې، او له هغه څخه د علم له غوښتلو مخکې د هغه لپاره د دعا استحباب.",
+    "د رسول الله صلی الله علیه وسلم ملګري د فضیلت او خیر خاوندان دي.",
+    "عالم کولی شي اورېدونکو ته د خبرو له کولو مخکې د هغې تېروتنې یا ښوییدنې عذر وغواړي چې کېدای شي ترې وشي.",
+    "زړښت د هېرېدو او د حافظې د کمزورۍ ځای دی.",
+    "عالم ته ښایي چې یوازې په هغه څه خبرې وکړي چې پوهېږي، او بې علمه خبرې کول روا نه دي.",
+    "د علم زده کوونکی خپل استاد نه شرموي، او په ځواب کې یې د هغه څه تکلیف نه ورکوي چې نه یې شي کولی، که ووینې چې استاد یې په هغه څه بسنه کړې چې ویلي یې دي.",
+    "عالم ته ښایي چې خپلو پیروانو ته د هغه څه سپارښتنه وکړي چې له هغه وروسته یې اصلاح کوي.",
+    "رسول الله صلی الله علیه وسلم یو انسان دی چې مرګ ورته راځي لکه څنګه چې انسانانو ته راځي: \"بېشكه ته مړ كېدونكى يې او دوى هم مړه كېدونكي دي.\" [39:30].",
+    "د الله پر کتاب د منګولو لګولو وجوب؛",
+    "ځکه هغه د الله کلکه رسۍ او سمه لاره ده؛ «من اتبعه هدي، ومن تركه كان على ضلالة».",
+    "د نبي صلی الله علیه وسلم د کورنۍ او اهل بیتو په اړه سپارښتنه او د هغوی د چارو د پاملرنې غوښتنه.",
+    "د نبي صلی الله علیه وسلم مېرمنې د هغه له اهل بیتو څخه دي.",
+    "پر اهل بیتو د واجبه صدقه حرمت، او هغوی ته یوازې د حلال شویو څارویو او غنیمتونو پنځمه برخه حلاله شوې."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "text": [
+    "پر عالم د هغه د وړ صفتونو سره د ستاینې، او له هغه څخه د علم له غوښتلو مخکې د هغه لپاره د دعا استحباب.",
+    "د رسول الله صلی الله علیه وسلم ملګري د فضیلت او خیر خاوندان دي.",
+    "عالم کولی شي اورېدونکو ته د خبرو له کولو مخکې د هغې تېروتنې یا ښوییدنې عذر وغواړي چې کېدای شي ترې وشي.",
+    "زړښت د هېرېدو او د حافظې د کمزورۍ ځای دی.",
+    "عالم ته ښایي چې یوازې په هغه څه خبرې وکړي چې پوهېږي، او بې علمه خبرې کول روا نه دي.",
+    "د علم زده کوونکی خپل استاد نه شرموي، او په ځواب کې یې د هغه څه تکلیف نه ورکوي چې نه یې شي کولی، که ووینې چې استاد یې په هغه څه بسنه کړې چې ویلي یې دي.",
+    "عالم ته ښایي چې خپلو پیروانو ته د هغه څه سپارښتنه وکړي چې له هغه وروسته یې اصلاح کوي.",
+    "رسول الله صلی الله علیه وسلم یو انسان دی چې مرګ ورته راځي لکه څنګه چې انسانانو ته راځي: \"بېشكه ته مړ كېدونكى يې او دوى هم مړه كېدونكي دي.\" [39:30].",
+    "د الله پر کتاب د منګولو لګولو وجوب؛ ځکه هغه د الله کلکه رسۍ او سمه لاره ده؛ «من اتبعه هدي، ومن تركه كان على ضلالة».",
+    "د نبي صلی الله علیه وسلم د کورنۍ او اهل بیتو په اړه سپارښتنه او د هغوی د چارو د پاملرنې غوښتنه.",
+    "د نبي صلی الله علیه وسلم مېرمنې د هغه له اهل بیتو څخه دي.",
+    "پر اهل بیتو د واجبه صدقه حرمت، او هغوی ته یوازې د حلال شویو څارویو او غنیمتونو پنځمه برخه حلاله شوې."
+   ],
+   "backSentences": [
+    "The recommendation of praising the scholar with the descriptions that befit him, and supplicating for him before seeking knowledge from him.",
+    "The Companions of the Messenger of Allah, peace and blessings of Allah be upon him, are people of virtue and good.",
+    "The scholar may apologize to the listeners, before narrating to them, for an error or slip that may occur from him.",
+    "Old age is a likely place of forgetfulness and weakness of memory.",
+    "The scholar should narrate only what he knows, and it is not permissible to speak without knowledge.",
+    "The student of knowledge does not embarrass his teacher or burden him beyond his capacity in answering if he sees that his teacher has sufficed with what he narrated.",
+    "The scholar should advise his followers with what will set them right after him.",
+    "The Messenger of Allah, peace and blessings of Allah be upon him, is a human being whom death comes to as it comes to human beings: \"Indeed, you are to die, and indeed, they are to die.\" [39:30].",
+    "The obligation of holding fast to the Book of Allah;",
+    "because it is the firm rope of Allah and the straight path; «من اتبعه هدي، ومن تركه كان على ضلالة».",
+    "The counsel regarding the family of the Prophet, peace and blessings of Allah be upon him, and his household, and the call to take care of their affairs.",
+    "The wives of the Prophet, peace and blessings of Allah be upon him, are of his household.",
+    "The prohibition of the obligatory charity for the household; only the fifth of the slaughter and of the spoils was made lawful for them."
+   ],
+   "backTranslation": "The recommendation of praising the scholar with the descriptions that befit him, and supplicating for him before seeking knowledge from him. The Companions of the Messenger of Allah, peace and blessings of Allah be upon him, are people of virtue and good. The scholar may apologize to the listeners, before narrating to them, for an error or slip that may occur from him. Old age is a likely place of forgetfulness and weakness of memory. The scholar should narrate only what he knows, and it is not permissible to speak without knowledge. The student of knowledge does not embarrass his teacher or burden him beyond his capacity in answering if he sees that his teacher has sufficed with what he narrated. The scholar should advise his followers with what will set them right after him. The Messenger of Allah, peace and blessings of Allah be upon him, is a human being whom death comes to as it comes to human beings: \"Indeed, you are to die, and indeed, they are to die.\" [39:30]. The obligation of holding fast to the Book of Allah; because it is the firm rope of Allah and the straight path; «من اتبعه هدي، ومن تركه كان على ضلالة». The counsel regarding the family of the Prophet, peace and blessings of Allah be upon him, and his household, and the call to take care of their affairs. The wives of the Prophet, peace and blessings of Allah be upon him, are of his household. The prohibition of the obligatory charity for the household; only the fifth of the slaughter and of the spoils was made lawful for them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.nabi",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "من اتبعه هدي، ومن تركه كان على ضلالة"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إنك ميت وإنهم ميتون",
+     "sura": 39,
+     "aya": 30,
+     "whole": true,
+     "sourceKey": "pashto_rwwad",
+     "source": "QuranEnc",
+     "text": "بېشكه ته مړ كېدونكى يې او دوى هم مړه كېدونكي دي."
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "من اتبعه هدي، ومن تركه كان على ضلالة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3100:sharh",
+   "hadith": "3100",
+   "field": "sharh",
+   "ar": "كان النبي صلى الله عليه وسلم من عادته أن يقرأ بعد سورة الفاتحة غيرها من القرآن في الركعتين الأُوليين من صلاة الظهر والعصر، ويطول في الأولى عن الثانية، ويسمع أصحابه ما يقرأ أحيانا، ويقرأ في الثالثة والرابعة بالفاتحة فقط، وكان يطول في صلاة الصبح في القراءة ويقصر في الثانية.\nلكن لو قرأ الإنسان أحيانًا في الثالثة أو الرابعة بسورة بعد الفاتحة جاز؛ لورود أدلة أخرى بذلك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3100",
+   "sentences": [
+    "د نبي صلی الله علیه وسلم دا عادت و چې د فاتحې سورت وروسته به یې د قرآن بل څه لوستل «في الركعتين الأُوليين من صلاة الظهر» او مازدیګر، «ويطول في الأولى» تر دویمې، او کله کله به یې خپلو ملګرو ته هغه څه اورول چې لوستل یې، او په درېیمه او څلورمه کې به یې یوازې فاتحه لوستله؛ او د سهار په لمانځه کې به یې لوستل اوږدول «ويقصر في الثانية».",
+    "خو که انسان کله کله په درېیمه یا څلورمه کې له فاتحې وروسته یو سورت ولولي، روا دي؛",
+    "ځکه په دې اړه نور دلیلونه راغلي."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "د نبي صلی الله علیه وسلم دا عادت و چې د فاتحې سورت وروسته به یې د قرآن بل څه لوستل «في الركعتين الأُوليين من صلاة الظهر» او مازدیګر، «ويطول في الأولى» تر دویمې، او کله کله به یې خپلو ملګرو ته هغه څه اورول چې لوستل یې، او په درېیمه او څلورمه کې به یې یوازې فاتحه لوستله؛ او د سهار په لمانځه کې به یې لوستل اوږدول «ويقصر في الثانية».\n\nخو که انسان کله کله په درېیمه یا څلورمه کې له فاتحې وروسته یو سورت ولولي، روا دي؛ ځکه په دې اړه نور دلیلونه راغلي.",
+   "backSentences": [
+    "It was the Prophet's habit, peace and blessings of Allah be upon him, to recite after Surat al-Fatihah something else of the Quran «في الركعتين الأُوليين من صلاة الظهر» and the afternoon prayer, «ويطول في الأولى» more than the second, to let his Companions hear what he recited sometimes, and to recite in the third and the fourth al-Fatihah only; and he used to lengthen the recitation in the dawn prayer «ويقصر في الثانية».",
+    "But if a person sometimes recites a surah after al-Fatihah in the third or the fourth, it is permissible;",
+    "because other evidences have come with that."
+   ],
+   "backTranslation": "It was the Prophet's habit, peace and blessings of Allah be upon him, to recite after Surat al-Fatihah something else of the Quran «في الركعتين الأُوليين من صلاة الظهر» and the afternoon prayer, «ويطول في الأولى» more than the second, to let his Companions hear what he recited sometimes, and to recite in the third and the fourth al-Fatihah only; and he used to lengthen the recitation in the dawn prayer «ويقصر في الثانية». But if a person sometimes recites a surah after al-Fatihah in the third or the fourth, it is permissible; because other evidences have come with that.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "في الركعتين الأُوليين من صلاة الظهر",
+    "ويطول في الأولى",
+    "ويقصر في الثانية"
+   ],
+   "keptMore": [
+    {
+     "ar": "ويطول في الأولى",
+     "why": "sentence"
+    },
+    {
+     "ar": "ويقصر في الثانية",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3100:benefits",
+   "hadith": "3100",
+   "field": "benefits",
+   "ar": [
+    "مشروعية القراءة بعد الفاتحة في الركعتين الأُوليين من صلاة الظهر والعصر.",
+    "تطويل الركعة الأولى على الثانية، من صلاة الظهر والعصر.",
+    "استحباب الإسرار بهاتين الصلاتين.",
+    "جواز الجهر ببعض الآيات، وخاصة لقصد التعليم.",
+    "استحباب الاقتصار على الفاتحة في الركعتين الأُخريين منهما في الغالب.",
+    "يستحب تطويل القراءة في الركعة الأولى قصدًا، وهو الموافق لظاهر السنة.",
+    "يؤخذ منه الإسرار في موضع الجهر والجهر في موضع الإسرار سهوًا لا يوجب سجود السهو، ولا يصح تعمُّد ذلك، لكنه لا يبطل الصلاة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3100",
+   "sentences": [
+    "له فاتحې وروسته د لوستلو مشروعیت «في الركعتين الأُوليين من صلاة الظهر» او مازدیګر.",
+    "د ماسپښین او مازدیګر په لمانځه کې د لومړي رکعت تر دویم اوږدول.",
+    "په دې دوو لمونځونو کې په پټه د لوستلو استحباب.",
+    "د ځینو آیتونو په لوړ غږ د لوستلو جواز، په ځانګړي ډول د ښوونې په موخه.",
+    "په ډېرو وختونو کې په وروستیو دوو رکعتونو کې یوازې پر فاتحې د بسنې استحباب.",
+    "په لومړي رکعت کې په قصد د لوستلو اوږدول مستحب دي، او دا د سنت له ظاهر سره سم دي.",
+    "له دې څخه اخیستل کېږي چې د لوړ غږ په ځای کې په پټه لوستل او د پټ په ځای کې په لوړ غږ لوستل، که په هېرې وي، د سهوې سجده نه واجبوي؛ په قصد یې کول سم نه دي، خو لمونځ نه باطلوي."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "له فاتحې وروسته د لوستلو مشروعیت «في الركعتين الأُوليين من صلاة الظهر» او مازدیګر.",
+    "د ماسپښین او مازدیګر په لمانځه کې د لومړي رکعت تر دویم اوږدول.",
+    "په دې دوو لمونځونو کې په پټه د لوستلو استحباب.",
+    "د ځینو آیتونو په لوړ غږ د لوستلو جواز، په ځانګړي ډول د ښوونې په موخه.",
+    "په ډېرو وختونو کې په وروستیو دوو رکعتونو کې یوازې پر فاتحې د بسنې استحباب.",
+    "په لومړي رکعت کې په قصد د لوستلو اوږدول مستحب دي، او دا د سنت له ظاهر سره سم دي.",
+    "له دې څخه اخیستل کېږي چې د لوړ غږ په ځای کې په پټه لوستل او د پټ په ځای کې په لوړ غږ لوستل، که په هېرې وي، د سهوې سجده نه واجبوي؛ په قصد یې کول سم نه دي، خو لمونځ نه باطلوي."
+   ],
+   "backSentences": [
+    "The legitimacy of reciting after al-Fatihah «في الركعتين الأُوليين من صلاة الظهر» and the afternoon prayer.",
+    "Making the first rak'ah longer than the second in the noon and afternoon prayers.",
+    "The recommendation of reciting silently in these two prayers.",
+    "The permissibility of reciting some ayat aloud, especially in order to teach.",
+    "The recommendation of keeping to al-Fatihah alone in the last two rak'ahs of them, mostly.",
+    "It is recommended to lengthen the recitation in the first rak'ah on purpose, and that agrees with the apparent Sunnah.",
+    "From it is taken that reciting silently where it should be aloud, or aloud where it should be silent, by forgetfulness does not require the prostration of forgetfulness; doing it on purpose is not correct, but it does not invalidate the prayer."
+   ],
+   "backTranslation": "The legitimacy of reciting after al-Fatihah «في الركعتين الأُوليين من صلاة الظهر» and the afternoon prayer. Making the first rak'ah longer than the second in the noon and afternoon prayers. The recommendation of reciting silently in these two prayers. The permissibility of reciting some ayat aloud, especially in order to teach. The recommendation of keeping to al-Fatihah alone in the last two rak'ahs of them, mostly. It is recommended to lengthen the recitation in the first rak'ah on purpose, and that agrees with the apparent Sunnah. From it is taken that reciting silently where it should be aloud, or aloud where it should be silent, by forgetfulness does not require the prostration of forgetfulness; doing it on purpose is not correct, but it does not invalidate the prayer.",
+   "glossaryTerms": [
+    "s.salah",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "في الركعتين الأُوليين من صلاة الظهر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
