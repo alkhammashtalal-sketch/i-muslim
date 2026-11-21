@@ -631,6 +631,473 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3035:sharh",
+   "hadith": "3035",
+   "field": "sharh",
+   "ar": "كان الصحابة رضي الله عنهم أحرص الناس على متابعة الرسول صلى الله عليه وسلم في كل صغيرة وكبيرة، حتى إنهم يتتبعون ممشاه في حياته، ومجلسه، وموطئه، وكل فعل علموا أنه فعله.\nوهذا الحديث يُؤَكِّد ذلك، ويحكي قصة أبي بكر وعمر، حيث زارا امرأة كان النبي صلى الله عليه وسلم يزورها، فزاراها من أجل زيارة النبي صلى الله عليه وسلم إياها.\nفلما جلسا عندها بكت، فقالا لها: ما يبكيك؟ أما تعلمين أن ما عند الله سبحانه وتعالى خير لرسوله؟ أي: خير له من الدنيا.\nفقالت: إني لا أبكي لذلك ولكن لانقطاع الوحي؛ لأن النبي صلى الله عليه وسلم لما مات انقطع الوحي، فلا وحي بعد رسول الله صلى الله عليه وسلم ، ولهذا أكمل الله شريعته قبل أن يتوفى، فقال تعالى {الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا}، فجعلا يبكيان؛ لأنها ذكرتهما بما كانا قد نسياه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3035",
+   "sentences": [
+    "Sahabbai Allah Ya yarda da su sun kasance mafi kwaɗayin mutane wajen bin Manzo tsira da amincin Allah su tabbata agare shi a kowane ƙarami da babba, har ta kai suna bibiyar wuraren da yake tafiya a rayuwarsa, da wuraren zamansa, da inda ƙafarsa ta taka, da kowane aiki da suka san ya aikata shi.",
+    "Wannan hadisin yana tabbatar da hakan, kuma yana ba da labarin Abubakar da Umar, inda suka ziyarci wata mace da Annabi tsira da amincin Allah su tabbata agare shi yake ziyarta, sai suka ziyarce ta saboda ziyarar da Annabi tsira da amincin Allah su tabbata agare shi yake yi mata.",
+    "Lokacin da suka zauna a wurinta «بكت، فقالا لها: ما يبكيك»?",
+    "«أما تعلمين أن ما عند الله», tsarki ya tabbata a gare Shi, «خير لرسوله»?",
+    "Wato: ya fi masa alheri fiye da duniya.",
+    "Sai ta ce: Ni ba don wannan nake kuka ba, sai dai don yankewar wahayi;",
+    "domin lokacin da Annabi tsira da amincin Allah su tabbata agare shi ya rasu wahayi ya yanke, babu wahayi bayan Manzon Allah tsira da amincin Allah su tabbata agare shi; saboda haka Allah Ya cika shari'arSa kafin ya rasu, kuma Allah Maɗaukakin sarki Ya ce: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; sai su biyun suka fara kuka;",
+    "domin ta tunatar da su abin da suka manta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "text": "Sahabbai Allah Ya yarda da su sun kasance mafi kwaɗayin mutane wajen bin Manzo tsira da amincin Allah su tabbata agare shi a kowane ƙarami da babba, har ta kai suna bibiyar wuraren da yake tafiya a rayuwarsa, da wuraren zamansa, da inda ƙafarsa ta taka, da kowane aiki da suka san ya aikata shi.\n\nWannan hadisin yana tabbatar da hakan, kuma yana ba da labarin Abubakar da Umar, inda suka ziyarci wata mace da Annabi tsira da amincin Allah su tabbata agare shi yake ziyarta, sai suka ziyarce ta saboda ziyarar da Annabi tsira da amincin Allah su tabbata agare shi yake yi mata.\n\nLokacin da suka zauna a wurinta «بكت، فقالا لها: ما يبكيك»? «أما تعلمين أن ما عند الله», tsarki ya tabbata a gare Shi, «خير لرسوله»? Wato: ya fi masa alheri fiye da duniya.\n\nSai ta ce: Ni ba don wannan nake kuka ba, sai dai don yankewar wahayi; domin lokacin da Annabi tsira da amincin Allah su tabbata agare shi ya rasu wahayi ya yanke, babu wahayi bayan Manzon Allah tsira da amincin Allah su tabbata agare shi; saboda haka Allah Ya cika shari'arSa kafin ya rasu, kuma Allah Maɗaukakin sarki Ya ce: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; sai su biyun suka fara kuka; domin ta tunatar da su abin da suka manta.",
+   "backSentences": [
+    "The Companions, may Allah be pleased with them, were the most eager of people to follow the Messenger, peace and blessings of Allah be upon him, in every small and great matter, so much so that they traced where he walked in his life, where he sat, where he stepped and every act they knew he had done.",
+    "And this hadith confirms that, and tells the story of Abu Bakr and Umar, as they visited a woman whom the Prophet, peace and blessings of Allah be upon him, used to visit; they visited her because the Prophet, peace and blessings of Allah be upon him, used to visit her.",
+    "When they sat with her, «بكت، فقالا لها: ما يبكيك»?",
+    "«أما تعلمين أن ما عند الله», Glorified and Exalted is He, «خير لرسوله»?",
+    "That is: better for him than this world.",
+    "So she said: I do not weep for that, but for the cutting off of revelation;",
+    "because when the Prophet, peace and blessings of Allah be upon him, died, revelation was cut off, so there is no revelation after the Messenger of Allah, peace and blessings of Allah be upon him; and for this Allah completed His Sharia before he died, and the Exalted said: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; so they both began to weep;",
+    "because she reminded them of what they had forgotten."
+   ],
+   "backTranslation": "The Companions, may Allah be pleased with them, were the most eager of people to follow the Messenger, peace and blessings of Allah be upon him, in every small and great matter, so much so that they traced where he walked in his life, where he sat, where he stepped and every act they knew he had done. And this hadith confirms that, and tells the story of Abu Bakr and Umar, as they visited a woman whom the Prophet, peace and blessings of Allah be upon him, used to visit; they visited her because the Prophet, peace and blessings of Allah be upon him, used to visit her. When they sat with her, «بكت، فقالا لها: ما يبكيك»? «أما تعلمين أن ما عند الله», Glorified and Exalted is He, «خير لرسوله»? That is: better for him than this world. So she said: I do not weep for that, but for the cutting off of revelation; because when the Prophet, peace and blessings of Allah be upon him, died, revelation was cut off, so there is no revelation after the Messenger of Allah, peace and blessings of Allah be upon him; and for this Allah completed His Sharia before he died, and the Exalted said: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; so they both began to weep; because she reminded them of what they had forgotten.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "بكت، فقالا لها: ما يبكيك",
+    "أما تعلمين أن ما عند الله",
+    "خير لرسوله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا",
+     "sura": 5,
+     "aya": 3,
+     "whole": false,
+     "translit": "al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "بكت، فقالا لها: ما يبكيك",
+     "why": "speech"
+    },
+    {
+     "ar": "خير لرسوله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3035:benefits",
+   "hadith": "3035",
+   "field": "benefits",
+   "ar": [
+    "زيارة الصالحين، وزيارة من كان صديقه يزوره.",
+    "جواز زيارة الصالح لمن هو دونه.",
+    "فضل أم أيمن -رضي الله عنها-.",
+    "تأسي الصحابة -رضي الله عنهم- برسول الله -صلى الله عليه وسلم- في كل أمر.",
+    "جواز البكاء حزنا على فِراق الصالحين والأصحاب.",
+    "جواز البكاء حزنا على فَقْد العلم والخير الذي كان يَتَنَزَّل بالوحي، فعند انقطاع الوحي؛ اختلفت الأهواء، وشاع التنازع، وحصلت الفتن والمصائب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3035",
+   "sentences": [
+    "Ziyartar salihai, da ziyartar wanda abokinsa yake ziyarta.",
+    "Halaccin mutumin kirki ya ziyarci wanda yake ƙasa da shi.",
+    "Falalar Ummu Aiman, Allah ya yarda da ita.",
+    "Koyi da Sahabbai Allah Ya yarda da su suka yi da Manzon Allah tsira da amincin Allah su tabbata agare shi a kowane al'amari.",
+    "Halaccin kuka don baƙin ciki a kan rabuwa da salihai da abokai.",
+    "Halaccin kuka don baƙin ciki a kan rasa ilimi da alherin da ke sauka da wahayi, domin a lokacin yankewar wahayi;",
+    "sha'awowi sun bambanta, jayayya ta yaɗu, kuma fitintinu da masifu sun auku."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Ziyartar salihai, da ziyartar wanda abokinsa yake ziyarta.",
+    "Halaccin mutumin kirki ya ziyarci wanda yake ƙasa da shi.",
+    "Falalar Ummu Aiman, Allah ya yarda da ita.",
+    "Koyi da Sahabbai Allah Ya yarda da su suka yi da Manzon Allah tsira da amincin Allah su tabbata agare shi a kowane al'amari.",
+    "Halaccin kuka don baƙin ciki a kan rabuwa da salihai da abokai.",
+    "Halaccin kuka don baƙin ciki a kan rasa ilimi da alherin da ke sauka da wahayi, domin a lokacin yankewar wahayi; sha'awowi sun bambanta, jayayya ta yaɗu, kuma fitintinu da masifu sun auku."
+   ],
+   "backSentences": [
+    "Visiting the righteous, and visiting the one whom one's friend used to visit.",
+    "The permissibility of a righteous person's visiting someone below him.",
+    "The merit of Umm Ayman, may Allah be pleased with her.",
+    "The Companions, may Allah be pleased with them, taking the Messenger of Allah, peace and blessings of Allah be upon him, as their example in every matter.",
+    "The permissibility of weeping out of grief at parting from the righteous and from companions.",
+    "The permissibility of weeping out of grief at the loss of the knowledge and good that used to come down with revelation, for when revelation was cut off;",
+    "desires differed, disputes spread, and trials and calamities happened."
+   ],
+   "backTranslation": "Visiting the righteous, and visiting the one whom one's friend used to visit. The permissibility of a righteous person's visiting someone below him. The merit of Umm Ayman, may Allah be pleased with her. The Companions, may Allah be pleased with them, taking the Messenger of Allah, peace and blessings of Allah be upon him, as their example in every matter. The permissibility of weeping out of grief at parting from the righteous and from companions. The permissibility of weeping out of grief at the loss of the knowledge and good that used to come down with revelation, for when revelation was cut off; desires differed, disputes spread, and trials and calamities happened.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3038:sharh",
+   "hadith": "3038",
+   "field": "sharh",
+   "ar": "يحكي الحديث شوق النبي صلى الله عليه وسلم لجبريل -عليه السلام-؛ لأنَّه يأتيه من الله عز وجل ، حيثُ أبطأ جبريل في النزول أربعين يوما فقال له النبي صلى الله عليه وسلم يا جبريل: (ما يمنعك أن تزورنا)؟، أي: ما نزلت حتى اشتقت إليك، وأوحى الله إلى جبريل قل له: (وما نتنزل إلا بأمر ربك) أي قال الله سبحانه قل يا جبريل ما نتنزل في أوقات متباعدة إلا بإذن الله على ما تقتضيه حكمته، فهو سبحانه: (له ما بين أيدينا) أي: أمامنا من أمور الآخرة، (وما خلفنا): من أمور الدنيا، وتمام الآية \"وما بين ذلك\" أي: ما يكون من هذا الوقت إلى قيام الساعة، أي: له علم ذلك جميعه وما كان ربك نسيا أي: ناسيا يعني تاركا لك بتأخير الوحي عنك. \nفالحاصل أن هذ الحديث يدل على أنه ينبغي للإنسان أن يصطحب الأخيار، وأن يزورهم ويزوروه لما في ذلك من الخير.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3038",
+   "sentences": [
+    "Hadisin yana ba da labarin kewar Annabi tsira da amincin Allah su tabbata agare shi ga Jibrilu aminci ya tabbata agare shi;",
+    "domin yana zuwa masa daga Allah Mai girma da ɗaukaka; lokacin da Jibrilu ya jinkirta saukowa kwana arba'in sai Annabi tsira da amincin Allah su tabbata agare shi ya ce masa: Ya Jibrilu, («ما يمنعك أن تزورنا»)?, wato: ba ka sauka ba sai da na yi kewarka; sai Allah Ya yi wa Jibrilu wahayi: ka ce masa: («وما نتنزل إلا بأمر ربك»), wato Allah tsarki ya tabbata a gare Shi Ya ce: ka ce Ya Jibrilu, ba ma sauka a lokuta masu nisa da juna sai da izinin Allah gwargwadon abin da hikimarSa ta hukunta, domin Shi tsarki ya tabbata a gare Shi: («له ما بين أيدينا»), wato: abin da ke gabanmu na al'amuran Lahira, («وما خلفنا»): na al'amuran duniya, kuma cikar ayar ita ce \"وما بين ذلك\", wato: abin da zai kasance daga wannan lokaci har zuwa tashin Sa'a, wato: Shi ne ke da sanin dukkan wannan; «وما كان ربك نسيا», wato: mai mantuwa, ma'ana mai barin ka ta hanyar jinkirta maka wahayi.",
+    "Abin da ake samu shi ne wannan hadisin yana nuna cewa ya kamata mutum ya yi abota da nagartattu, ya ziyarce su su ma su ziyarce shi, saboda alherin da ke cikin hakan."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Hadisin yana ba da labarin kewar Annabi tsira da amincin Allah su tabbata agare shi ga Jibrilu aminci ya tabbata agare shi; domin yana zuwa masa daga Allah Mai girma da ɗaukaka; lokacin da Jibrilu ya jinkirta saukowa kwana arba'in sai Annabi tsira da amincin Allah su tabbata agare shi ya ce masa: Ya Jibrilu, («ما يمنعك أن تزورنا»)?, wato: ba ka sauka ba sai da na yi kewarka; sai Allah Ya yi wa Jibrilu wahayi: ka ce masa: («وما نتنزل إلا بأمر ربك»), wato Allah tsarki ya tabbata a gare Shi Ya ce: ka ce Ya Jibrilu, ba ma sauka a lokuta masu nisa da juna sai da izinin Allah gwargwadon abin da hikimarSa ta hukunta, domin Shi tsarki ya tabbata a gare Shi: («له ما بين أيدينا»), wato: abin da ke gabanmu na al'amuran Lahira, («وما خلفنا»): na al'amuran duniya, kuma cikar ayar ita ce \"وما بين ذلك\", wato: abin da zai kasance daga wannan lokaci har zuwa tashin Sa'a, wato: Shi ne ke da sanin dukkan wannan; «وما كان ربك نسيا», wato: mai mantuwa, ma'ana mai barin ka ta hanyar jinkirta maka wahayi.\n\nAbin da ake samu shi ne wannan hadisin yana nuna cewa ya kamata mutum ya yi abota da nagartattu, ya ziyarce su su ma su ziyarce shi, saboda alherin da ke cikin hakan.",
+   "backSentences": [
+    "The hadith tells of the longing of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him;",
+    "because he came to him from Allah, the Mighty and Majestic; when Jibril was slow to come down for forty days, the Prophet, peace and blessings of Allah be upon him, said to him: O Jibril, («ما يمنعك أن تزورنا»)?, that is: you did not come down until I longed for you; and Allah revealed to Jibril: Say to him: («وما نتنزل إلا بأمر ربك»), that is, Allah, Glorified is He, said: Say, O Jibril, we do not come down at distant times except by the permission of Allah, according to what His wisdom requires, for He, Glorified is He: («له ما بين أيدينا»), that is: before us, of the matters of the Hereafter, («وما خلفنا»): of the matters of this world, and the end of the ayah is \"وما بين ذلك\", that is: what will be from this time until the Hour comes, that is: the knowledge of all that is His; «وما كان ربك نسيا», that is: forgetful, meaning leaving you by delaying the revelation from you.",
+    "So the conclusion is that this hadith shows that a person should keep company with the good, and visit them and be visited by them, because of the good in that."
+   ],
+   "backTranslation": "The hadith tells of the longing of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him; because he came to him from Allah, the Mighty and Majestic; when Jibril was slow to come down for forty days, the Prophet, peace and blessings of Allah be upon him, said to him: O Jibril, («ما يمنعك أن تزورنا»)?, that is: you did not come down until I longed for you; and Allah revealed to Jibril: Say to him: («وما نتنزل إلا بأمر ربك»), that is, Allah, Glorified is He, said: Say, O Jibril, we do not come down at distant times except by the permission of Allah, according to what His wisdom requires, for He, Glorified is He: («له ما بين أيدينا»), that is: before us, of the matters of the Hereafter, («وما خلفنا»): of the matters of this world, and the end of the ayah is \"وما بين ذلك\", that is: what will be from this time until the Hour comes, that is: the knowledge of all that is His; «وما كان ربك نسيا», that is: forgetful, meaning leaving you by delaying the revelation from you. So the conclusion is that this hadith shows that a person should keep company with the good, and visit them and be visited by them, because of the good in that.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.dunya",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "ما يمنعك أن تزورنا",
+    "وما نتنزل إلا بأمر ربك",
+    "له ما بين أيدينا",
+    "وما خلفنا",
+    "وما بين ذلك",
+    "وما كان ربك نسيا"
+   ],
+   "keptMore": [
+    {
+     "ar": "وما كان ربك نسيا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3038:benefits",
+   "hadith": "3038",
+   "field": "benefits",
+   "ar": [
+    "محبة النبي -صلى الله عليه وسلم- لجبريل عليه السلام وشوقه لرؤيته، وللعلم بما يحمل معه من وحي.",
+    "استحباب زيارة الإخوة في الله ودعوتهم للزيارة، والسؤال عند التأخر.",
+    "جواز استفسار المسلم من أخيه المسلم عن سبب تأخره عنه؛ لأن فيه علامة المحبة، وفيه من التحبب ما هو ممدوح شرعاً.",
+    "الملائكة لا تتصرف ولا تتنزل إلا بأمر الله.",
+    "طلب الصديق من صديقه كثرة زيارته، إذا لم يكن مانع من شغل أو غيره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3038",
+   "sentences": [
+    "Son Annabi tsira da amincin Allah su tabbata agare shi ga Jibrilu aminci ya tabbata agare shi da kewarsa ta ganinsa, da sanin wahayin da yake ɗauke da shi.",
+    "Mustahabbancin ziyartar 'yan'uwa saboda Allah da kiransu zuwa ziyara, da tambaya idan sun jinkirta.",
+    "Halaccin Musulmi ya tambayi ɗan'uwansa Musulmi game da dalilin jinkirinsa daga gare shi;",
+    "domin akwai alamar soyayya a cikinsa, kuma akwai nuna ƙauna da shari'a ta yaba da ita.",
+    "Mala'iku ba sa yin wani abu kuma ba sa sauka sai da umarnin Allah.",
+    "Aboki ya nemi abokinsa ya yawaita ziyartarsa, idan babu wani abin da zai hana na shagaltuwa ko waninsa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": [
+    "Son Annabi tsira da amincin Allah su tabbata agare shi ga Jibrilu aminci ya tabbata agare shi da kewarsa ta ganinsa, da sanin wahayin da yake ɗauke da shi.",
+    "Mustahabbancin ziyartar 'yan'uwa saboda Allah da kiransu zuwa ziyara, da tambaya idan sun jinkirta.",
+    "Halaccin Musulmi ya tambayi ɗan'uwansa Musulmi game da dalilin jinkirinsa daga gare shi; domin akwai alamar soyayya a cikinsa, kuma akwai nuna ƙauna da shari'a ta yaba da ita.",
+    "Mala'iku ba sa yin wani abu kuma ba sa sauka sai da umarnin Allah.",
+    "Aboki ya nemi abokinsa ya yawaita ziyartarsa, idan babu wani abin da zai hana na shagaltuwa ko waninsa."
+   ],
+   "backSentences": [
+    "The love of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him, and his longing to see him and to know the revelation he brings with him.",
+    "The recommendation of visiting brothers for the sake of Allah, inviting them to visit, and asking after them when they are late.",
+    "The permissibility of a Muslim's asking his Muslim brother about the reason for his staying away;",
+    "because in it is a sign of love, and in it is an endearment that the Sharia praises.",
+    "The angels do not act and do not come down except by the command of Allah.",
+    "A friend's asking his friend to visit him often, if there is no hindrance of work or other."
+   ],
+   "backTranslation": "The love of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him, and his longing to see him and to know the revelation he brings with him. The recommendation of visiting brothers for the sake of Allah, inviting them to visit, and asking after them when they are late. The permissibility of a Muslim's asking his Muslim brother about the reason for his staying away; because in it is a sign of love, and in it is an endearment that the Sharia praises. The angels do not act and do not come down except by the command of Allah. A friend's asking his friend to visit him often, if there is no hindrance of work or other.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.malaikah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3039:sharh",
+   "hadith": "3039",
+   "field": "sharh",
+   "ar": "قدم أنس بن مالك الشام، ولجلالة قدره وسعة علمه، استقبله الناس، وهكذا رواية مسلم (قدم الشام) ولكن معناها: تلقيناه في رجوعه حين قدم الشام، وإنما حذف ذكر الرجوع؛ للعلم به؛ لأنهم خرجوا من البصرة للقائه حين قدم من الشام.\nفذكر الراوي -وهو أحد المستقبلين- أنَّه رآه يصلى على حمار، وقد جعل القبلة عن يساره، فسأله عن ذلك، فأخبرهم أنه رأى النبي صلى الله عليه وسلم يفعل ذلك، وأنه لو لم يره يفعل هذا، لم يفعله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3039",
+   "sentences": [
+    "Anas ɗan Malik ya zo Sham, kuma saboda girman matsayinsa da yalwar iliminsa mutane suka tarbe shi; haka ma riwayar Muslim take (ya zo Sham), amma ma'anarta ita ce: mun tarbe shi a dawowarsa lokacin da ya zo daga Sham, an dai cire ambaton dawowar ne;",
+    "saboda sanin hakan;",
+    "domin sun fito daga Basra don su same shi lokacin da ya zo daga Sham.",
+    "Sai mai ruwayar, wanda yana ɗaya daga cikin masu tarbar, ya ambaci cewa ya gan shi «يصلى على حمار», ya kuma sanya alƙibla a hagunsa, sai ya tambaye shi game da hakan, sai ya ba su labari cewa ya ga Annabi tsira da amincin Allah su tabbata agare shi yana yin haka, kuma da bai gan shi yana yin wannan ba da bai yi shi ba."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Anas ɗan Malik ya zo Sham, kuma saboda girman matsayinsa da yalwar iliminsa mutane suka tarbe shi; haka ma riwayar Muslim take (ya zo Sham), amma ma'anarta ita ce: mun tarbe shi a dawowarsa lokacin da ya zo daga Sham, an dai cire ambaton dawowar ne; saboda sanin hakan; domin sun fito daga Basra don su same shi lokacin da ya zo daga Sham.\n\nSai mai ruwayar, wanda yana ɗaya daga cikin masu tarbar, ya ambaci cewa ya gan shi «يصلى على حمار», ya kuma sanya alƙibla a hagunsa, sai ya tambaye shi game da hakan, sai ya ba su labari cewa ya ga Annabi tsira da amincin Allah su tabbata agare shi yana yin haka, kuma da bai gan shi yana yin wannan ba da bai yi shi ba.",
+   "backSentences": [
+    "Anas ibn Malik came to Syria, and because of his high standing and the breadth of his knowledge the people went out to meet him; and so is the narration of Muslim (he came to Syria), but its meaning is: we met him on his return when he came from Syria; mention of the return was only dropped;",
+    "because it is known;",
+    "because they went out from Basra to meet him when he came from Syria.",
+    "So the narrator, who was one of those meeting him, mentioned that he saw him «يصلى على حمار» having put the qiblah on his left, so he asked him about that, and he told them that he had seen the Prophet, peace and blessings of Allah be upon him, doing that, and that if he had not seen him doing this he would not have done it."
+   ],
+   "backTranslation": "Anas ibn Malik came to Syria, and because of his high standing and the breadth of his knowledge the people went out to meet him; and so is the narration of Muslim (he came to Syria), but its meaning is: we met him on his return when he came from Syria; mention of the return was only dropped; because it is known; because they went out from Basra to meet him when he came from Syria. So the narrator, who was one of those meeting him, mentioned that he saw him «يصلى على حمار» having put the qiblah on his left, so he asked him about that, and he told them that he had seen the Prophet, peace and blessings of Allah be upon him, doing that, and that if he had not seen him doing this he would not have done it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يصلى على حمار"
+   ],
+   "keptMore": [
+    {
+     "ar": "يصلى على حمار",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3039:benefits",
+   "hadith": "3039",
+   "field": "benefits",
+   "ar": [
+    "استحباب تلقي المسافر.",
+    "أنَّ قبلة المصلى على الراحلة، حيث توجهت به راحلته.",
+    "جواز صلاة النافلة على الراحلة، في السفر، ولوكان المركوب عليه  حمارا.",
+    "حسن أدب ابن سيرين، ويظهر ذلك في تلطفه في سؤال أنس بن مالك -رضي الله عنه-.",
+    "أفعال النبي -صلى الله عليه وسلم- حجة.",
+    "العمل بالإشارة؛ في قوله: من ذا الجانب.",
+    "طهارة الحمار لأن ملامسته مع التحرز عنه متعذِّرة.",
+    "سؤال الطالب العالم عن مستند فعله، وجواب العالم بالدليل.",
+    "حسن اقتداء الصحابة -رضي الله عنهم- بالنبي -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3039",
+   "sentences": [
+    "Mustahabbancin tarbar matafiyi.",
+    "Alƙiblar mai salla a kan abin hawa ita ce inda abin hawansa ya fuskanta da shi.",
+    "Halaccin sallar nafila a kan abin hawa a tafiya, koda abin da aka hau jaki ne.",
+    "Kyakkyawan ladabin Ibnu Sirin, kuma hakan yana bayyana a cikin tausasawarsa wajen tambayar Anas ɗan Malik Allah Ya yarda da shi.",
+    "Ayyukan Annabi tsira da amincin Allah su tabbata agare shi hujja ne.",
+    "Aiki da nuni;",
+    "a cikin faɗinsa: «من ذا الجانب».",
+    "Tsarkin jaki, domin kiyaye taɓa shi abu ne mai wuyar gaske.",
+    "Tambayar ɗalibi ga malami game da dalilin aikinsa, da amsar malami da dalili.",
+    "Kyakkyawan koyi da Sahabbai Allah Ya yarda da su suka yi da Annabi tsira da amincin Allah su tabbata agare shi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "text": [
+    "Mustahabbancin tarbar matafiyi.",
+    "Alƙiblar mai salla a kan abin hawa ita ce inda abin hawansa ya fuskanta da shi.",
+    "Halaccin sallar nafila a kan abin hawa a tafiya, koda abin da aka hau jaki ne.",
+    "Kyakkyawan ladabin Ibnu Sirin, kuma hakan yana bayyana a cikin tausasawarsa wajen tambayar Anas ɗan Malik Allah Ya yarda da shi.",
+    "Ayyukan Annabi tsira da amincin Allah su tabbata agare shi hujja ne.",
+    "Aiki da nuni; a cikin faɗinsa: «من ذا الجانب».",
+    "Tsarkin jaki, domin kiyaye taɓa shi abu ne mai wuyar gaske.",
+    "Tambayar ɗalibi ga malami game da dalilin aikinsa, da amsar malami da dalili.",
+    "Kyakkyawan koyi da Sahabbai Allah Ya yarda da su suka yi da Annabi tsira da amincin Allah su tabbata agare shi."
+   ],
+   "backSentences": [
+    "The recommendation of going out to meet the traveller.",
+    "That the qiblah of one praying on a mount is wherever his mount turns with him.",
+    "The permissibility of the voluntary prayer on a mount during travel, even if the animal ridden is a donkey.",
+    "The good manners of Ibn Sirin, which show in his gentleness in asking Anas ibn Malik, may Allah be pleased with him.",
+    "The acts of the Prophet, peace and blessings of Allah be upon him, are a proof.",
+    "Acting on a gesture;",
+    "in his saying: «من ذا الجانب».",
+    "The purity of the donkey, because guarding against touching it is impracticable.",
+    "The student's asking the scholar about the basis of his act, and the scholar's answering with the evidence.",
+    "The good following of the Prophet, peace and blessings of Allah be upon him, by the Companions, may Allah be pleased with them."
+   ],
+   "backTranslation": "The recommendation of going out to meet the traveller. That the qiblah of one praying on a mount is wherever his mount turns with him. The permissibility of the voluntary prayer on a mount during travel, even if the animal ridden is a donkey. The good manners of Ibn Sirin, which show in his gentleness in asking Anas ibn Malik, may Allah be pleased with him. The acts of the Prophet, peace and blessings of Allah be upon him, are a proof. Acting on a gesture; in his saying: «من ذا الجانب». The purity of the donkey, because guarding against touching it is impracticable. The student's asking the scholar about the basis of his act, and the scholar's answering with the evidence. The good following of the Prophet, peace and blessings of Allah be upon him, by the Companions, may Allah be pleased with them.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "من ذا الجانب"
+   ],
+   "keptMore": [
+    {
+     "ar": "من ذا الجانب",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3043:sharh",
+   "hadith": "3043",
+   "field": "sharh",
+   "ar": "حديث جرير بن عبد الله البجلي رضي الله عنه فيه أنه رضي الله عنه كان في سفر فجعل يخدم رفقته وهم من الأنصار، ومنهم أنس رضي الله عنه وهو أصغر سنًّا منه، فقيل له في ذلك، يعني: كيف تخدمهم وأنت صاحب رسول الله صلى الله عليه وسلم ؟\nفقال: إني رأيت الأنصار تصنع برسول الله -صلى الله عيه وسلم- شيئًا؛ حلفت على نفسي ألا أصحب أحدا منهم إلا خدمته، وهذا من إكرام من يكرم النبي صلى الله عليه وسلم ، فإكرام أصحاب الرجل إكرام للرجل، واحترامهم احترام له، ولهذا جعل رضي الله عنه إكرام هؤلاء من إكرام النبي صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3043",
+   "sentences": [
+    "Hadisin Jarir ɗan Abdullahi al-Bajali Allah Ya yarda da shi yana ƙunshe da cewa shi Allah Ya yarda da shi ya kasance a wata tafiya, sai ya fara yi wa abokan tafiyarsa hidima, waɗanda suke daga Ansar, a cikinsu akwai Anas Allah Ya yarda da shi wanda ya fi shi ƙanƙantar shekaru, sai aka yi masa magana kan hakan, wato: yaya za ka yi musu hidima alhali kai abokin Manzon Allah ne tsira da amincin Allah su tabbata agare shi?",
+    "Sai ya ce: Ni «رأيت الأنصار تصنع برسول الله -صلى الله» tsira da amincin Allah su tabbata agare shi, wani abu;",
+    "Na yi rantsuwa «على نفسي ألا أصحب أحدا منهم إلا خدمته», kuma wannan yana daga girmama wanda yake girmama Annabi tsira da amincin Allah su tabbata agare shi, domin girmama abokan mutum girmama mutumin ne, kuma girmama su girmama shi ne; saboda haka shi Allah Ya yarda da shi ya sanya girmama waɗannan daga cikin girmama Annabi tsira da amincin Allah su tabbata agare shi."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Hadisin Jarir ɗan Abdullahi al-Bajali Allah Ya yarda da shi yana ƙunshe da cewa shi Allah Ya yarda da shi ya kasance a wata tafiya, sai ya fara yi wa abokan tafiyarsa hidima, waɗanda suke daga Ansar, a cikinsu akwai Anas Allah Ya yarda da shi wanda ya fi shi ƙanƙantar shekaru, sai aka yi masa magana kan hakan, wato: yaya za ka yi musu hidima alhali kai abokin Manzon Allah ne tsira da amincin Allah su tabbata agare shi?\n\nSai ya ce: Ni «رأيت الأنصار تصنع برسول الله -صلى الله» tsira da amincin Allah su tabbata agare shi, wani abu; Na yi rantsuwa «على نفسي ألا أصحب أحدا منهم إلا خدمته», kuma wannan yana daga girmama wanda yake girmama Annabi tsira da amincin Allah su tabbata agare shi, domin girmama abokan mutum girmama mutumin ne, kuma girmama su girmama shi ne; saboda haka shi Allah Ya yarda da shi ya sanya girmama waɗannan daga cikin girmama Annabi tsira da amincin Allah su tabbata agare shi.",
+   "backSentences": [
+    "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, has in it that he, may Allah be pleased with him, was on a journey and began to serve his companions, who were of the Ansar, among them Anas, may Allah be pleased with him, who was younger than him; so it was said to him about that, meaning: how can you serve them while you are a Companion of the Messenger of Allah, peace and blessings of Allah be upon him?",
+    "So he said: I «رأيت الأنصار تصنع برسول الله -صلى الله» [the rest of the blessing formula], something;",
+    "I swore «على نفسي ألا أصحب أحدا منهم إلا خدمته», and this is part of honouring the one who honours the Prophet, peace and blessings of Allah be upon him, for honouring a man's companions is honouring the man, and respecting them is respecting him; and for this he, may Allah be pleased with him, made honouring these people part of honouring the Prophet, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, has in it that he, may Allah be pleased with him, was on a journey and began to serve his companions, who were of the Ansar, among them Anas, may Allah be pleased with him, who was younger than him; so it was said to him about that, meaning: how can you serve them while you are a Companion of the Messenger of Allah, peace and blessings of Allah be upon him? So he said: I «رأيت الأنصار تصنع برسول الله -صلى الله» [the rest of the blessing formula], something; I swore «على نفسي ألا أصحب أحدا منهم إلا خدمته», and this is part of honouring the one who honours the Prophet, peace and blessings of Allah be upon him, for honouring a man's companions is honouring the man, and respecting them is respecting him; and for this he, may Allah be pleased with him, made honouring these people part of honouring the Prophet, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "رأيت الأنصار تصنع برسول الله -صلى الله",
+    "على نفسي ألا أصحب أحدا منهم إلا خدمته"
+   ],
+   "keptMore": [
+    {
+     "ar": "على نفسي ألا أصحب أحدا منهم إلا خدمته",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3043:benefits",
+   "hadith": "3043",
+   "field": "benefits",
+   "ar": [
+    "تواضع صحابة رسول الله -صلى الله عليه وسلم- وفضلهم.",
+    "توقير الكبير واحترامه.",
+    "فضائل الأنصار وسبقهم وخدمتهم لرسول الله -صلى الله عليه وسلم-.",
+    "تواضع جرير -رضي الله عنه- وفضيلته، وإكرامه للنبيّ -صلى الله عليه وسلم- وإحسانه إلى من انتسب إلى قومٍ أحسنوا إليه مع أن جرير كان سيدًا في قومه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3043",
+   "sentences": [
+    "Tawali'un Sahabban Manzon Allah tsira da amincin Allah su tabbata agare shi da falalarsu.",
+    "Girmama babba da mutunta shi.",
+    "Falalolin Ansar da rigayensu da hidimarsu ga Manzon Allah tsira da amincin Allah su tabbata agare shi.",
+    "Tawali'un Jarir Allah Ya yarda da shi da falalarsa, da girmama Annabi tsira da amincin Allah su tabbata agare shi da ya yi, da kyautatawarsa ga waɗanda suka danganta ga mutanen da suka kyautata masa, duk da cewa Jarir ya kasance shugaba a cikin mutanensa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Tawali'un Sahabban Manzon Allah tsira da amincin Allah su tabbata agare shi da falalarsu.",
+    "Girmama babba da mutunta shi.",
+    "Falalolin Ansar da rigayensu da hidimarsu ga Manzon Allah tsira da amincin Allah su tabbata agare shi.",
+    "Tawali'un Jarir Allah Ya yarda da shi da falalarsa, da girmama Annabi tsira da amincin Allah su tabbata agare shi da ya yi, da kyautatawarsa ga waɗanda suka danganta ga mutanen da suka kyautata masa, duk da cewa Jarir ya kasance shugaba a cikin mutanensa."
+   ],
+   "backSentences": [
+    "The humility of the Companions of the Messenger of Allah, peace and blessings of Allah be upon him, and their merit.",
+    "Revering and respecting the elder.",
+    "The merits of the Ansar, their precedence and their service to the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "The humility of Jarir, may Allah be pleased with him, his merit, his honouring of the Prophet, peace and blessings of Allah be upon him, and his kindness to those who belonged to a people who had been kind to him, although Jarir was a chief among his people."
+   ],
+   "backTranslation": "The humility of the Companions of the Messenger of Allah, peace and blessings of Allah be upon him, and their merit. Revering and respecting the elder. The merits of the Ansar, their precedence and their service to the Messenger of Allah, peace and blessings of Allah be upon him. The humility of Jarir, may Allah be pleased with him, his merit, his honouring of the Prophet, peace and blessings of Allah be upon him, and his kindness to those who belonged to a people who had been kind to him, although Jarir was a chief among his people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
