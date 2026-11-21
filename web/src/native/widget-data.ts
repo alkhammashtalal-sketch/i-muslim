@@ -17,6 +17,7 @@ import { localizeData } from '../i18n/pack-core'
 import { registerPlugin } from '@capacitor/core'
 import type { Lang } from '../../../shared/api'
 import { getAyah } from '../quran/api'
+import { bundledDays } from '../v2/hadith/day-bundle'
 import { uthmaniSura } from '../quran/uthmani'
 import { complexText } from '../quran/mushaf-ayah/glyphs'
 import { api } from '../api/base'
@@ -176,9 +177,11 @@ async function hadithDays(n: number, now: Date, content = 'ar'): Promise<Map<str
   const out = new Map<string, WidgetDay['hadith']>()
   try {
     // Arabic as before (the same request); another content language asks for HadeethEnc's row in it beside the Arabic
-    const r = await fetch(api(`/api/today/days?n=${n}${content !== 'ar' ? `&lang=${encodeURIComponent(content)}` : ''}`))
-    if (!r.ok) return out
-    const j = (await r.json()) as { days: { day: string; hadith: { id: string; text: string; grade: string | null; attribution: string | null; tr?: { lang: string; text: string } } | null }[] }
+    // the app's own files first (v2/hadith/day-bundle.ts), the server's route where they are not there
+    const own = await bundledDays(n, content, now.getTime())
+    const r = own ? null : await fetch(api(`/api/today/days?n=${n}${content !== 'ar' ? `&lang=${encodeURIComponent(content)}` : ''}`))
+    if (r && !r.ok) return out
+    const j = (own ?? (await r!.json())) as { days: { day: string; hadith: { id: string; text: string; grade: string | null; attribution: string | null; tr?: { lang: string; text: string } } | null }[] }
     for (const d of j.days) {
       const meaning = d.hadith ? hadithMeaningOf(d.hadith.tr, content) : undefined
       out.set(d.day, d.hadith ? { text: d.hadith.text, grade: d.hadith.grade ?? '', attribution: d.hadith.attribution ?? '', url: `imuslim://hadith/${d.hadith.id}`, ...(meaning && { meaning }) } : null)

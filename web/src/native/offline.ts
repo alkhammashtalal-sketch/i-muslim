@@ -218,6 +218,13 @@ export function createOffline(d: OfflineDeps) {
 
   /** The device's answer to a GET of `href`, or null when the app does not keep that read (it goes to the network). */
   async function answer(href: string): Promise<Response | null> {
+    // The language's day-hadith file (hadith-day/<lang>.json, v2/hadith/day-bundle.ts): not in the app's copy, but on the
+    // device once the language's content pack was downloaded (ensureDayFile, called with the pack's download by NativeDevice); else the request goes on (the app has none).
+    const day = href.match(/^\/hadith-day\/([a-z]{2,3})\.json(?:\?.*)?$/)
+    if (day && day[1] !== 'ar') {
+      const t = await d.kv.get(`hadith-day/${day[1]}.json`).catch(() => null)
+      return t ? ok(t) : null
+    }
     if (!d.apiBase || !href.startsWith(`${d.apiBase}/api/`)) return null
     const url = new URL(href)
     const route = offlineRoute(url, d.meaningLangs)
@@ -312,6 +319,29 @@ export function createOffline(d: OfflineDeps) {
   }
   /** The last state of a language's download in this session, or null. */
   const meaningsStatus = (lang: string) => statuses.get(lang) ?? null
+
+  /** «حديث اليوم» in the language (scripts/ingest/hadith-day-bundle.mjs): the server's static file hadith-day/<lang>.json
+   *  (about 0.1 to 3 MB: HadeethEnc's rows of the days the language understands), kept once, so the day card and the
+   *  widgets' days need no connection. A failure (offline) is silent; the next call asks again. */
+  const dayFiles = new Map<string, Promise<void>>()
+  function dayFile(lang: string): Promise<void> {
+    if (lang === 'ar' || !/^[a-z]{2,3}$/.test(lang)) return Promise.resolve()
+    let p = dayFiles.get(lang)
+    if (!p) {
+      p = (async () => {
+        if (await d.kv.get(`hadith-day/${lang}.json`).catch(() => null)) return
+        const r = await d.net(`${d.apiBase}/hadith-day/${lang}.json`)
+        if (!r.ok) return
+        const t = await r.text()
+        const j = parse<{ v?: number; lang?: string }>(t)
+        if (j?.v === 1 && j.lang === lang) await d.kv.put(`hadith-day/${lang}.json`, t)
+      })()
+        .catch(() => undefined)
+        .finally(() => dayFiles.delete(lang))
+      dayFiles.set(lang, p)
+    }
+    return p
+  }
 
   const running = new Map<string, Promise<MeaningsResult>>()
   /**
@@ -437,6 +467,6 @@ export function createOffline(d: OfflineDeps) {
     return failed ? 'partial' : 'done'
   }
 
-  return { answer, ensureMeanings, onMeanings, meaningsStatus, meaningOf, ensureKept }
+  return { answer, ensureMeanings, ensureDayFile: dayFile, onMeanings, meaningsStatus, meaningOf, ensureKept }
 }
 export type Offline = ReturnType<typeof createOffline>
