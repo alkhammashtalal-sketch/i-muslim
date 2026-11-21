@@ -7,7 +7,7 @@
   },
   "id": {
    "names": 99,
-   "complete": 96
+   "complete": 97
   },
   "ms": {
    "names": 99,
@@ -27,7 +27,7 @@
   },
   "sw": {
    "names": 99,
-   "complete": 98
+   "complete": 99
   },
   "ha": {
    "names": 99,
@@ -44,6 +44,10 @@
   "so": {
    "names": 99,
    "complete": 99
+  },
+  "yo": {
+   "names": 99,
+   "complete": 96
   },
   "tl": {
    "names": 99,
@@ -99,7 +103,7 @@
   },
   "zh": {
    "names": 99,
-   "complete": 91
+   "complete": 92
   },
   "ja": {
    "names": 99,

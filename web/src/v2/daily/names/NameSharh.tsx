@@ -31,7 +31,7 @@ export function SharhTr({ unit, file, lang, q }: { unit: SharhUnit | null; file:
   const dir = sharhDir(lang)
   const src = q ? sharhSource(file, q) : ''
   return (
-    <div className="nc-tr" lang={file.tag} dir={dir} data-testid="name-sharh" data-machine="true">
+    <div className="nc-tr" lang={file.tag} dir={dir} data-testid="name-sharh" data-machine={unit.human ? undefined : 'true'} data-human={unit.human ? 'true' : undefined}>
       <p className="nc-tr-text">
         {sharhPieces(unit).map((p, i) =>
           'text' in p ? (
@@ -65,7 +65,7 @@ export function SharhTr({ unit, file, lang, q }: { unit: SharhUnit | null; file:
             </span>
           ),
         )}
-        <M2Mark />
+        {!unit.human && <M2Mark />}
       </p>
       {src && (
         <p className="nc-tr-src" data-testid="name-sharh-src">

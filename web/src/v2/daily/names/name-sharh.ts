@@ -17,7 +17,8 @@ export type SharhQuote = {
   /** HadeethEnc's English translation of a kept Arabic hadith run (decision 135 (ب)). */
   en?: { text: string; source: string; translator?: string }
 }
-export type SharhUnit = { tr: string; quotes?: SharhQuote[] }
+/** `human`: the text is a human translator's, taken as it is from QuranEnc's al-Sa'di (1.3.1), not ours: no «ترجمة آلية». */
+export type SharhUnit = { tr: string; quotes?: SharhQuote[]; human?: true }
 export type SharhItem = SharhUnit & { basis?: SharhUnit }
 export type NamesSharhFile = {
   lang: string

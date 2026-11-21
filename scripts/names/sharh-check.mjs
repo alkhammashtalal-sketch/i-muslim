@@ -38,6 +38,7 @@ import { createHash } from 'node:crypto'
 import { fileURLToPath } from 'node:url'
 import { runsOf, index, tokens } from './sharh-runs.mjs'
 import { LANGS, ARABIC_SCRIPT, nameIn, allahIn, readFile as readShort } from './i18n-check.mjs'
+import { humanFaults, HUMAN_LABEL } from './sharh-human-lib.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const P = (...p) => path.join(ROOT, ...p)
@@ -343,6 +344,7 @@ export function persons(lang) {
 
 /** The faults of one translated text (an item or a basis): `unit` { ar, tr, quotes }, the card it belongs to. */
 export async function unitFaults(lang, id, unit, card) {
+  if (unit.human) return humanFaults(lang, id, unit) // 1.3.1: QuranEnc's human text of the same Arabic, verbatim, not ours
   const f = []
   const tr = typeof unit.tr === 'string' ? unit.tr.trim() : ''
   if (!tr) return [`${id}: empty`]
@@ -442,6 +444,12 @@ export async function itemFaults(lang, item, cur, card) {
       if (!fail) f.push(...(await unitFaults(lang, `${id} basis`, b, card)))
     }
   }
+  if (item.human) {
+    // a human text (scripts/names/sharh-human.mjs): marked as one, never «ترجمة آلية», reviewed by being the source's own
+    if (item.label !== HUMAN_LABEL || item.mark !== 'human') f.push(`${id}: a human text is marked «${HUMAN_LABEL}», mark human`)
+    if (!item.translator || item.status !== 'reviewed' || !item.reviewer) f.push(`${id}: a human text names its translator and stands reviewed as the source's own`)
+    return f
+  }
   if (item.label !== 'ترجمة آلية') f.push(`${id}: not marked «ترجمة آلية»`)
   if (item.mark !== 'machine') f.push(`${id}: mark is not machine`)
   if (!item.translator) f.push(`${id}: no translator`)
@@ -467,7 +475,7 @@ export function header(lang) {
     rows: [],
   }
 }
-function writeFile(lang, d) {
+export function writeFile(lang, d) {
   d.rows.sort((a, b) => a.n - b.n)
   fs.mkdirSync(P(SHARH_NAMES_DIR), { recursive: true })
   const f = fileOf(lang)

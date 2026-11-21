@@ -36,7 +36,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
       expect(s, lang).toMatchObject({ names: 99, items: 1038 })
       expect(s.reviewed, lang).toBeGreaterThan(0)
       for (const r of readFile(lang).rows) for (const it of r.items) {
-        if (it.status === 'reviewed') expect(it.reviewer, it.id).toMatch(/opus/)
+        if (it.status === 'reviewed' && !it.human) expect(it.reviewer, it.id).toMatch(/opus/) // a human text (1.3.1) is the source's own, not reviewed by a model
         if (failed(it)) expect(it.review.reason.length, it.id).toBeGreaterThan(20)
       }
     }
@@ -206,7 +206,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     // after batch 2 no item shows a hadith run in Arabic with nothing beside it
     for (const lang of ['en', 'id', 'tr']) for (const r of readFile(lang).rows) for (const it of r.items) for (const u of [it, it.basis].filter(Boolean)) {
       for (const q of u.quotes ?? []) if (q.kind === 'arabic') expect(q.en, `${lang} ${it.id}`).toBeTruthy()
-      if (it.status === 'reviewed') expect(it.reviewer, it.id).toMatch(/opus/)
+      if (it.status === 'reviewed' && !it.human) expect(it.reviewer, it.id).toMatch(/opus/) // a human text (1.3.1) is the source's own, not reviewed by a model
     }
   }, 300000)
 

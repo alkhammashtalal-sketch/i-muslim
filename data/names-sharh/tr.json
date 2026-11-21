@@ -26,13 +26,14 @@
      "tr": "As-Samad, bütün yaratılmışların her ihtiyacında ve her halinde kendisine yöneldiği Zât'tır."
     },
     "meaning.2": {
-     "tr": "«Allah Samed'dir», yani bütün ihtiyaçlarda kendisine yönelinen. Yukarı âlemin ve aşağı âlemin halkı O'na son derece muhtaçtır; ihtiyaçlarını O'ndan isterler ve önemli işlerinde O'na yönelirler.",
+     "tr": "«“Allah Sameddir.” Bütün ihtiyaçlar O’ndan istenir. Ulvî ve süflî âlemde bulunanların hepsi en ileri derecede O’na muhtaçtırlar. İhtiyaçlarını O’ndan ister ve ihtiyaçlarını görmek üzere O’na yalvarırlar.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Allah Samed'dir",
-       "source": "quran:112:2",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Allah Sameddir.” Bütün ihtiyaçlar O’ndan istenir. Ulvî ve süflî âlemde bulunanların hepsi en ileri derecede O’na muhtaçtırlar. İhtiyaçlarını O’ndan ister ve ihtiyaçlarını görmek üzere O’na yalvarırlar.",
+       "source": "saadi:112:2",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -61,13 +62,14 @@
      "tr": "O, bütün yaratılmışların alçalma, ihtiyaç ve muhtaçlık içinde kendisine yöneldiği As-Samad'dır."
     },
     "deep.2": {
-     "tr": "çünkü O sıfatlarında kâmildir: ilmi tam olan Al-ʿAlīm, hilmi tam olan Al-Halīm, rahmeti tam olan Ar-Rahīm; rahmeti «her şeyi kuşatmıştır»",
+     "tr": "«Çünkü sıfatları kâmil olan O’dur. O, ilmi kemal derecesinde olan el-Alîm, hilmi kemâl derecesinde olan el-Halîm, rahmeti her şeyi kuşatmış olan er-Rahîm’dir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "her şeyi kuşatmıştır",
-       "source": "quran:7:156",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Çünkü sıfatları kâmil olan O’dur. O, ilmi kemal derecesinde olan el-Alîm, hilmi kemâl derecesinde olan el-Halîm, rahmeti her şeyi kuşatmış olan er-Rahîm’dir.",
+       "source": "saadi:112:2",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -193,13 +195,14 @@
       }
      ],
      "basis": {
-      "tr": "Kullarını, özellikle mü'minleri, kendileri için hayırlı olana «bilmedikleri bir yerden» ve onların hesaba katmadığı biçimde ulaştıran Zât.",
+      "tr": "«Kullarına özellikle de mü’minlere bilmedikleri ve ummadıkları yerlerden kendileri için hayırlı şeyleri ulaştırır.»",
+      "human": true,
       "quotes": [
        {
         "kind": "human",
-        "text": "bilmedikleri bir yerden",
-        "source": "quran:7:182",
-        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+        "text": "Kullarına özellikle de mü’minlere bilmedikleri ve ummadıkları yerlerden kendileri için hayırlı şeyleri ulaştırır.",
+        "source": "saadi:42:19",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
        }
       ]
      }
@@ -343,13 +346,14 @@
      }
     },
     "deep.1": {
-     "tr": "Allah Teâlâ'nın, kendisinin kerîm zâtı hakkında, yukarı ve aşağı bütün âlemin yaratıcısı olduğunu ve «O, her şey üzerinde vekildir» diye bildirmesi",
+     "tr": "«Bu buyrukta buna delil olan husus şudur: Yüce Allah, kendi Kerim zatı hakkında, ulvi ve süfli âlemi bütünü ile kendisinin yaratmış olduğunu ve kendisinin her şeye vekil olduğunu haber vermektedir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "O, her şey üzerinde vekildir",
-       "source": "quran:6:102",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Bu buyrukta buna delil olan husus şudur: Yüce Allah, kendi Kerim zatı hakkında, ulvi ve süfli âlemi bütünü ile kendisinin yaratmış olduğunu ve kendisinin her şeye vekil olduğunu haber vermektedir.",
+       "source": "saadi:39:62",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -357,13 +361,14 @@
      "tr": "velî kullarını üstlenen, onlara kolay yolu kolaylaştıran, zor yoldan uzaklaştıran ve işlerinde onlara yeten"
     },
     "deep.3": {
-     "tr": "O'nun «O, her şey üzerinde vekildir» diye bildirmesi, ilminin her şeyi kuşattığına, onları idare etmeye kudretinin kâmil olduğuna, idaresinin kâmil olduğuna ve eşyayı yerli yerine koyduğu hikmetinin kâmil olduğuna delâlet eder",
+     "tr": "«Kendisinin her şeye vekil olduğunu haber vermesi de bilgisinin her şeyi kuşattığını, kudretinin -bütün yaratıkları idaresi yönünde- kemal derecesinde olduğunu, tedbirinin de hikmetinin de kemal derecesinde olduğunu göstermektedir ki O, bu hikmeti gereğince her bir şeyi yerli yerince koyar.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "O, her şey üzerinde vekildir",
-       "source": "quran:6:102",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Kendisinin her şeye vekil olduğunu haber vermesi de bilgisinin her şeyi kuşattığını, kudretinin -bütün yaratıkları idaresi yönünde- kemal derecesinde olduğunu, tedbirinin de hikmetinin de kemal derecesinde olduğunu göstermektedir ki O, bu hikmeti gereğince her bir şeyi yerli yerince koyar.",
+       "source": "saadi:39:62",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -463,7 +468,16 @@
      }
     },
     "deep.1": {
-     "tr": "Şükredicidir; çünkü iyiliklerimizi kabul etti ve katladı, amellerimizin de emellerimizin de ulaşamadığı şeyi fazlından bize verdi"
+     "tr": "«“Şekurdur.” Çünkü bizim iyiliklerimizi kabul buyurmuş, onları kat kat artırmış ve lütfuyla bizim amellerimizin ve hatta temennilerimizin dahi ulaşamayacağı nimetleri ihsan etmiştir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "“Şekurdur.” Çünkü bizim iyiliklerimizi kabul buyurmuş, onları kat kat artırmış ve lütfuyla bizim amellerimizin ve hatta temennilerimizin dahi ulaşamayacağı nimetleri ihsan etmiştir.",
+       "source": "saadi:35:34",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Kulu O'nun emirlerini yerine getirip itaat ettiğinde ona bu konuda yardım eder, onu över, anar ve kalbine nur, iman ve genişlik vererek karşılık verir"
@@ -561,13 +575,14 @@
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: hep af ile bilinen, kullarını bağışlamak ve hoş görmekle vasıflanan Zât."
     },
     "meaning.2": {
-     "tr": "«Şüphesiz O, çok bağışlayandır, çok merhamet edendir» yani: bağışlama ve rahmet O'nun sıfatlarıdır; zâtından ayrılmayan, zâtına lâzım iki sıfattır",
+     "tr": "«“Zira O, çok bağışlayıcıdır, pek merhametlidir.” Yani mağfiret etmek ve rahmet buyurmak, O’nun kendisinden ayrılmaz zatî sıfatlarıdır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Şüphesiz O, çok bağışlayandır, çok merhamet edendir",
-       "source": "quran:12:98",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Zira O, çok bağışlayıcıdır, pek merhametlidir.” Yani mağfiret etmek ve rahmet buyurmak, O’nun kendisinden ayrılmaz zatî sıfatlarıdır.",
+       "source": "saadi:39:53",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -635,7 +650,16 @@
      ]
     },
     "deep.7": {
-     "tr": "Dua eden örneğin şöyle der: Allah'ım, beni bağışla ve bana merhamet et, şüphesiz Sen Al-Ghafūr'sun, Ar-Rahīm'sin"
+     "tr": "«Mesela dua eden bir kimse, “Allah’ım bana mağfiret buyur, bana merhamet buyur, çünkü sen Ğafursun, Rahimsin.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Mesela dua eden bir kimse, “Allah’ım bana mağfiret buyur, bana merhamet buyur, çünkü sen Ğafursun, Rahimsin.",
+       "source": "saadi:7:180",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.8": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -689,13 +713,14 @@
      }
     },
     "deep.1": {
-     "tr": "«Şüphesiz ki Rabbim çok yakındır, duaları kabul edendir» yani: kendisine istek duası veya ibadet duasıyla dua edene yakındır; ona istediğini vererek ve ibadetini kabul ederek icabet eder",
+     "tr": "«“Şüphesiz ki Rabbim çok yakındır, duaları kabul edendir.” Kendisinden gerek dilekte bulunma gerekse de ibadet anlamındaki duayı yapanlara çok yakındır. Onların isteğini vermek, ibadetini kabul etmek, ibadeti dolayısı ile O’na en üstün mükâfatı vermekle duasını kabul eder.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Şüphesiz ki Rabbim çok yakındır, duaları kabul edendir",
-       "source": "quran:11:61",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Şüphesiz ki Rabbim çok yakındır, duaları kabul edendir.” Kendisinden gerek dilekte bulunma gerekse de ibadet anlamındaki duayı yapanlara çok yakındır. Onların isteğini vermek, ibadetini kabul etmek, ibadeti dolayısı ile O’na en üstün mükâfatı vermekle duasını kabul eder.",
+       "source": "saadi:11:61",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -703,13 +728,14 @@
      "tr": "O'nun bu yakınlığının hakikati idrak edilemez; ancak eserleri bilinir: kuluna lütfu, ona ilgisi, ona tevfiki ve doğruluğu nasip etmesi; eserlerinden biri de dua edenlere icabet ve ibadet edenlere sevap vermesidir"
     },
     "deep.3": {
-     "tr": "Öyleyse sizden sadır olan küfürden, şirkten ve günahlardan O'ndan bağışlanma dileyin ve onları bırakın; «Sonra O’na tevbe edin» yani: samimi tövbe ve yönelişle O'na dönün",
+     "tr": "«“O halde” işlediğiniz küfür, şirk ve masiyetlerden dolayı “O’ndan mağfiret dileyin, sonra” bunlardan büsbütün vazgeçerek “O’na tevbe edin.” Samimi bir tevbe ile O’na dönün.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Sonra O’na tevbe edin",
-       "source": "quran:11:61",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“O halde” işlediğiniz küfür, şirk ve masiyetlerden dolayı “O’ndan mağfiret dileyin, sonra” bunlardan büsbütün vazgeçerek “O’na tevbe edin.” Samimi bir tevbe ile O’na dönün.",
+       "source": "saadi:11:61",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -753,13 +779,14 @@
      "tr": "Allah ismi, bütün güzel isimleri ve yüce sıfatları kendinde toplayan isimdir"
     },
     "meaning.2": {
-     "tr": "«Şüphesiz ben, Allah’ım. Benden başka (hak) ilah yok» yani: ilâhlığa lâyık ve onunla vasıflanmış olan Allah; çünkü O, isimlerinde ve sıfatlarında kâmildir, fiillerinde tektir",
+     "tr": "«“Hiç şüphesiz ben, Allah’ım; benden başka (hak) ilâh yoktur.” Yani ulûhiyete müstehak ve onunla muttasıf olan Allah, Ben’im. Çünkü O, isimleri ve sıfatlarıyla kâmil, fiillerinde tek, eşi ve ortağı bulunmayan, dengi ve adaşı olmayandır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Şüphesiz ben, Allah’ım. Benden başka (hak) ilah yok",
-       "source": "quran:20:14",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Hiç şüphesiz ben, Allah’ım; benden başka (hak) ilâh yoktur.” Yani ulûhiyete müstehak ve onunla muttasıf olan Allah, Ben’im. Çünkü O, isimleri ve sıfatlarıyla kâmil, fiillerinde tek, eşi ve ortağı bulunmayan, dengi ve adaşı olmayandır.",
+       "source": "saadi:20:14",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -829,19 +856,14 @@
      "tr": "Al-Wāhid, Al-Ahad, bütün kemallerde bir olan, her kemalde, şerefte, celâlde, cemâlde, hamdde, hikmette, rahmette ve diğer kemal sıfatlarında tek olan Zât'tır; bunlarda O'nun misli ve benzeri yoktur"
     },
     "meaning.1": {
-     "tr": "«O Allah birdir» yani: ehadiyet O'nda toplanmıştır; O, kemalde tek olan Al-Ahad'dır; «En güzel isimler yalnız Onundur», kâmil ve yüce sıfatlar ve mukaddes fiiller de O'nundur; benzeri ve misli yoktur.",
+     "tr": "«Kat’i bir kararlılıkla, inanarak ve manasını bilerek “de ki: Allah birdir.” Yani bir ve tek olmak, O’na hastır. Tek başına kemal sıfatlarına sahip olan O’dur. En güzel isimler en yüce ve üstün sıfatlar, mukaddes fiiller O’na aittir, O’nun benzeri, dengi yoktur.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "O Allah birdir",
-       "source": "quran:112:1",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      },
-      {
-       "kind": "human",
-       "text": "En güzel isimler yalnız Onundur",
-       "source": "quran:20:8",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Kat’i bir kararlılıkla, inanarak ve manasını bilerek “de ki: Allah birdir.” Yani bir ve tek olmak, O’na hastır. Tek başına kemal sıfatlarına sahip olan O’dur. En güzel isimler en yüce ve üstün sıfatlar, mukaddes fiiller O’na aittir, O’nun benzeri, dengi yoktur.",
+       "source": "saadi:112:1",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -851,13 +873,14 @@
     "easy.0": {
      "tr": "Al-Ahad kemalde tek olandır; O'nun benzeri de dengi de yoktur.",
      "basis": {
-      "tr": "O, kemalde tek olan Al-Ahad'dır; «En güzel isimler yalnız Onundur», kâmil ve yüce sıfatlar ve mukaddes fiiller de O'nundur; benzeri ve misli yoktur.",
+      "tr": "«En güzel isimler en yüce ve üstün sıfatlar, mukaddes fiiller O’na aittir, O’nun benzeri, dengi yoktur.»",
+      "human": true,
       "quotes": [
        {
         "kind": "human",
-        "text": "En güzel isimler yalnız Onundur",
-        "source": "quran:20:8",
-        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+        "text": "En güzel isimler en yüce ve üstün sıfatlar, mukaddes fiiller O’na aittir, O’nun benzeri, dengi yoktur.",
+        "source": "saadi:112:1",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
        }
       ]
      }
@@ -920,7 +943,16 @@
      "tr": "yani O'nun Arş'ına istiva etmiş, bütün yaratılmışlarının üstünde ve onlardan ayrı olmasıdır; buna rağmen onların hallerinden haberdardır, onları görür, zâhirî ve bâtınî işlerini idare eder"
     },
     "meaning.2": {
-     "tr": "Yüce Allah, O'nu anmayı, O'na ibadeti, celâli karşısında boyun eğmeyi ve azameti karşısında alçak gönüllü olmayı kapsayan tesbihi emreder"
+     "tr": "«Yüce Allah tesbih edilmesini emretmektedir ki bu da zikrini, ibadetini, celâli ve azameti önünde saygı ile boyun eğmeyi, büyüklüğü karşısında itaat ile boyun bükmeyi ihtiva eder.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yüce Allah tesbih edilmesini emretmektedir ki bu da zikrini, ibadetini, celâli ve azameti önünde saygı ile boyun eğmeyi, büyüklüğü karşısında itaat ile boyun bükmeyi ihtiva eder.",
+       "source": "saadi:87:1",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Aʿlā bütün yüceliğe sahiptir: zâtının yüceliği, kadrinin yüceliği ve her şeye galip gelmesinin yüceliği.",
@@ -937,7 +969,16 @@
     "easy.2": {
      "tr": "Mü'min O'nu, güzel isimlerini büyük mânâlarıyla anarak tesbih eder.",
      "basis": {
-      "tr": "ve tesbihin Yüce Allah'ın azametine yakışır olması; yüce güzel isimlerinin her biri güzel ve büyük mânâsıyla anılarak"
+      "tr": "«Bu tesbihin Yüce Allah’ın azametine lâyık olmasını da istenmektedir. Bu da O’nu pek yüce ve pek güzel isimlerinin her birisinin büyük ve azametli anlamı ile ve fiillerinin zikredilmesi ile olur ki bu fiillerden biri de O’nun mahlukatı en sağlam ve en güzel şekilde yaratmış olmasıdır.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Bu tesbihin Yüce Allah’ın azametine lâyık olmasını da istenmektedir. Bu da O’nu pek yüce ve pek güzel isimlerinin her birisinin büyük ve azametli anlamı ile ve fiillerinin zikredilmesi ile olur ki bu fiillerden biri de O’nun mahlukatı en sağlam ve en güzel şekilde yaratmış olmasıdır.",
+        "source": "saadi:87:1",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -947,7 +988,16 @@
      "tr": "Kahır yüceliği de O'nundur; çünkü O, izzetiyle ve yüceliğiyle bütün yaratılmışları kahreden Al-Wāhid, Al-Qahhār'dır; alınları O'nun elindedir"
     },
     "deep.3": {
-     "tr": "O zâtında yücedir, çünkü bütün yaratılmışların üstündedir; kadrinde yücedir, çünkü sıfatları kâmildir; ve bütün yaratılmışlara kahrında yücedir"
+     "tr": "«“Gerçekten Allah çok yücedir, büyüktür.” O, zatı itibari ile yücedir ve bütün yarattıklarının üstündedir. O, kadri/değeri itibari ile de yücedir ki bu sebeple sıfatları kemal derecesindedir. Bütün mahlukatı emri altında tuttuğu için de kahrı itibaryle de yücdir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "“Gerçekten Allah çok yücedir, büyüktür.” O, zatı itibari ile yücedir ve bütün yarattıklarının üstündedir. O, kadri/değeri itibari ile de yücedir ki bu sebeple sıfatları kemal derecesindedir. Bütün mahlukatı emri altında tuttuğu için de kahrı itibaryle de yücdir.",
+       "source": "saadi:22:62",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.4": {
      "tr": "Bu, kudretinin kemali, meşietinin geçerliliği ve bütün yaratılmışların her yönden O'na şiddetle muhtaç olması sebebiyledir"
@@ -1063,13 +1113,14 @@
      "tr": "Al-Ilāh, bütün kemal sıfatlarını ve celâl vasıflarını toplayandır; bu isme bütün güzel isimler dahil olmuştur"
     },
     "meaning.1": {
-     "tr": "«tek bir ilahtır», yani: zâtında, isimlerinde, sıfatlarında ve fiillerinde tek ve biricik. Zâtında ortağı, adaşı, dengi, misli, benzeri, ve kendisinden başka yaratıcısı ve idarecisi yoktur",
+     "tr": "«Yüce Allah -ki O söz söyleyenlerin en doğrusudur- kendisinin “tek bir ilâh” olduğunu haber vermektedir. Yani zatı ile isimleri ile sıfatları ile ve fiilleri ile bir ve tektir. Zâtında ortağı yoktur. Ona benzer bir adaş bulunmaz. Onun misli, dengi, benzeri yoktur. Ondan başka yaratıcı, O’ndan başka kâinatı idare eden hiçbir kimse yoktur.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "tek bir ilahtır",
-       "source": "quran:2:163",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Yüce Allah -ki O söz söyleyenlerin en doğrusudur- kendisinin “tek bir ilâh” olduğunu haber vermektedir. Yani zatı ile isimleri ile sıfatları ile ve fiilleri ile bir ve tektir. Zâtında ortağı yoktur. Ona benzer bir adaş bulunmaz. Onun misli, dengi, benzeri yoktur. Ondan başka yaratıcı, O’ndan başka kâinatı idare eden hiçbir kimse yoktur.",
+       "source": "saadi:2:163",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -1079,7 +1130,16 @@
     "easy.0": {
      "tr": "Al-Ilāh, bütün sıfatlarında kâmil olduğu için tek başına ibadete layık olandır.",
      "basis": {
-      "tr": "Bu böyle olduğuna göre, O her türlü ibadetle tapılmaya ve ibadet edilmeye hak sahibidir ve yaratılmışlarından hiçbiri O'na ortak koşulmaz"
+      "tr": "«Durum böyle olduğuna göre, ilâh kabul edilmeye, bütün ibadet şekilleri ile ibadet olunmaya, yarattıklarından hiçbir kimsenin kendisine ortak koşulmamasına müstahak olan da O’dur.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Durum böyle olduğuna göre, ilâh kabul edilmeye, bütün ibadet şekilleri ile ibadet olunmaya, yarattıklarından hiçbir kimsenin kendisine ortak koşulmamasına müstahak olan da O’dur.",
+        "source": "saadi:2:163",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.1": {
@@ -1266,16 +1326,26 @@
      }
     },
     "deep.3": {
-     "tr": "yani: yeryüzündeki herkes, insan, cin, hayvan ve bütün diğer yaratılmışlar fâni olur, ölür ve yok olur"
-    },
-    "deep.4": {
-     "tr": "«Azamet ve ikram sahibi olan» yani: azamet, kibriyâ ve mecd sahibi; onun için tazim edilir, yüceltilir ve ululanır",
+     "tr": "«Yeryüzünde bulunan insan, cin, hayvan ve diğer bütün yaratıklar ölecek, yok olup gidecekler.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Azamet ve ikram sahibi olan",
-       "source": "quran:55:27",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Yeryüzünde bulunan insan, cin, hayvan ve diğer bütün yaratıklar ölecek, yok olup gidecekler.",
+       "source": "saadi:55:26",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "«O, “celâl ve ikrâm sahibi” yani azamet, kibriyâ ve şeref sahibidir. Bundan dolayı O, ta’zim edilip yüceltilir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "O, “celâl ve ikrâm sahibi” yani azamet, kibriyâ ve şeref sahibidir. Bundan dolayı O, ta’zim edilip yüceltilir.",
+       "source": "saadi:55:27",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -1431,19 +1501,14 @@
      "tr": "Al-Bātin, O'nun sırlardan, gönüllerden, gizlilerden, örtülülerden ve eşyanın ince ayrıntılarından haberdar olduğuna delâlet eder; yakınlığının ve yakınlaşmasının kemaline de delâlet eder"
     },
     "meaning.2": {
-     "tr": "ve Al-Bātin: «senden başka kuşatan yoktur». «O, her şeyi hakkıyla bilendir»: ilmi zâhirleri ve bâtınları, sırları ve gizlileri, öncekileri ve sonrakileri kuşatmıştır",
+     "tr": "«“O, her şeyi en iyi bilendir.” O’nun ilmi zâhirdekileri de bâtındakileri de, gizli ve saklı olanları da, öncekileri de sonrakileri de bütünüyle kuşatmıştır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "senden başka kuşatan yoktur",
-       "source": "hadith:6335",
-       "translator": "HadeethEnc"
-      },
-      {
-       "kind": "human",
-       "text": "O, her şeyi hakkıyla bilendir",
-       "source": "quran:57:3",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“O, her şeyi en iyi bilendir.” O’nun ilmi zâhirdekileri de bâtındakileri de, gizli ve saklı olanları da, öncekileri de sonrakileri de bütünüyle kuşatmıştır.",
+       "source": "saadi:57:3",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -1510,13 +1575,14 @@
      "tr": "Halk, takdir etmektir; berâ' ise el-ferydir; yani takdir ettiğini ve kararlaştırdığını yürütmek ve var etmektir"
     },
     "meaning.2": {
-     "tr": "«O Allah; yaratan»: bütün yaratılmışları O yaratmıştır; yaratılanları var eden Al-Bāriʾ, şekil verilenlere şekil veren Al-Musawwir O'dur; bu isimler yaratma, idare etme ve takdirle ilgilidir ve bunların hepsinde Allah tektir, kimse O'na ortak olmaz",
+     "tr": "«“O, Hâlık” her şeyi yaratan “Bâri”, bütün varlıklrı yoktan var eden “Musavvir” suret ve şekli olan bütün varlıklara suret veren “Allah’tır” Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "O Allah; yaratan",
-       "source": "quran:59:24",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“O, Hâlık” her şeyi yaratan “Bâri”, bütün varlıklrı yoktan var eden “Musavvir” suret ve şekli olan bütün varlıklara suret veren “Allah’tır” Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.",
+       "source": "saadi:59:24",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -1529,7 +1595,16 @@
     "easy.1": {
      "tr": "Gördüğün her yaratılmışı Allah var etmiş ve hikmetiyle düzenlemiştir; bunda hiç kimse O'na ortak olmamıştır.",
      "basis": {
-      "tr": "Bu isimler yaratma, idare etme ve takdirle ilgilidir ve bunların hepsinde Allah tektir, kimse O'na ortak olmaz"
+      "tr": "«Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.",
+        "source": "saadi:59:24",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -1542,16 +1617,26 @@
      "tr": "Bir şeyi takdir eden ve düzenleyen herkes onu yürütmeye ve var etmeye güç yetiremez; Azze ve Celle Allah dışında"
     },
     "deep.2": {
-     "tr": "Güzelliklerinden biri de Allah'ın onları sevmesi, onları sevenleri sevmesi ve kullarının O'na onlarla dua etmelerini ve istemelerini sevmesidir"
-    },
-    "deep.3": {
-     "tr": "«göklerde ve yerde olanların hepsi» her zaman O'na muhtaçtır; O'nu hamd ile tesbih ederler ve ihtiyaçlarını O'ndan isterler; O da rahmetinin ve hikmetinin gerektirdiği kadarını fazlından ve cömertliğinden onlara verir",
+     "tr": "«Bunların bir güzelliği de şudur: Yüce Allah, bu isimleri sever, bunları sevenleri de sever. O, kullarının bu isimlerle kendisine dua etmelerini ve bunları anarak kendisinden dilekte bulunmalarını da sever.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "göklerde ve yerde olanların hepsi",
-       "source": "quran:3:83",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Bunların bir güzelliği de şudur: Yüce Allah, bu isimleri sever, bunları sevenleri de sever. O, kullarının bu isimlerle kendisine dua etmelerini ve bunları anarak kendisinden dilekte bulunmalarını da sever.",
+       "source": "saadi:59:24",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "«Kemâlinin, güzel isimlerin ve yüce sıfatların yalnız kendisine ait olmasının bir tecellisi de şudur: Göklerde ve yerde bulunanların hepsi sürekli olarak O’na muhtaçtırlar. Hamd ile O’nu tesbih ederler. İhtiyaçlarını O’ndan isterler. O da lütuf ve keremi ile rahmet ve hikmetinin gerektirdiklerini onlara verir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kemâlinin, güzel isimlerin ve yüce sıfatların yalnız kendisine ait olmasının bir tecellisi de şudur: Göklerde ve yerde bulunanların hepsi sürekli olarak O’na muhtaçtırlar. Hamd ile O’nu tesbih ederler. İhtiyaçlarını O’ndan isterler. O da lütuf ve keremi ile rahmet ve hikmetinin gerektirdiklerini onlara verir.",
+       "source": "saadi:59:24",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -1578,13 +1663,14 @@
      "tr": "O'nun sıfatı iyiliktir; bu sıfatın eserleri zâhirî ve bâtınî bütün nimetlerdir; hiçbir yaratılmış, göz açıp kapayıncaya kadar bile O'nun ihsanından ve iyiliğinden müstağni olamaz"
     },
     "meaning.2": {
-     "tr": "«Gerçekten O, çokça iyilik sahibidir, çokça merhametlidir» O'nun bize iyiliğinden ve bize merhametinden dolayı bize rızasını ve cenneti verdi, gazabından ve ateşten korudu",
+     "tr": "«\"Şüphesiz O, çok lütufkardır, pek merhametlidir.” O’nun bize lütuf ve merhametinin bir tecellisi de bizi rızasına ve cennete ulaştırması, bizleri gazabından ve ateş azabından korumuş olmasıdır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Gerçekten O, çokça iyilik sahibidir, çokça merhametlidir",
-       "source": "quran:52:28",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "\"Şüphesiz O, çok lütufkardır, pek merhametlidir.” O’nun bize lütuf ve merhametinin bir tecellisi de bizi rızasına ve cennete ulaştırması, bizleri gazabından ve ateş azabından korumuş olmasıdır.",
+       "source": "saadi:52:28",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -1644,13 +1730,14 @@
      "tr": "Ayrıca hikmetine göre karşılığı hak edeni işiten ve gören Zât'tır; son mânâ O'nun hikmetine döner."
     },
     "meaning.2": {
-     "tr": "«O’nun benzeri hiçbir şey yoktur» yani: yaratılmışlarından hiçbir şey Yüce Allah'a benzemez ve eşit olmaz; ne zâtında, ne isimlerinde, ne sıfatlarında, ne de fiillerinde",
+     "tr": "«“O’nun benzeri hiçbir şey yoktur.” Yüce Allah’ın yaratıklarından O’na benzeyen, O’na denk olan hiçbir varlık yoktur. Ne zatında, ne isimlerinde, ne sıfatlarında, ne fiillerinde.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "O’nun benzeri hiçbir şey yoktur",
-       "source": "quran:42:11",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“O’nun benzeri hiçbir şey yoktur.” Yüce Allah’ın yaratıklarından O’na benzeyen, O’na denk olan hiçbir varlık yoktur. Ne zatında, ne isimlerinde, ne sıfatlarında, ne fiillerinde.",
+       "source": "saadi:42:11",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -1677,7 +1764,16 @@
       }
      ],
      "basis": {
-      "tr": "yaratılmışlarından hiçbir şey Yüce Allah'a benzemez ve eşit olmaz; ne zâtında, ne isimlerinde, ne sıfatlarında, ne de fiillerinde"
+      "tr": "«“O’nun benzeri hiçbir şey yoktur.” Yüce Allah’ın yaratıklarından O’na benzeyen, O’na denk olan hiçbir varlık yoktur. Ne zatında, ne isimlerinde, ne sıfatlarında, ne fiillerinde.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "“O’nun benzeri hiçbir şey yoktur.” Yüce Allah’ın yaratıklarından O’na benzeyen, O’na denk olan hiçbir varlık yoktur. Ne zatında, ne isimlerinde, ne sıfatlarında, ne fiillerinde.",
+        "source": "saadi:42:11",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -1707,7 +1803,16 @@
      "tr": "Allah çoğu zaman As-Samīʿ ile Al-Basīr'i yan yana anar"
     },
     "deep.3": {
-     "tr": "Bu âyet ve benzerleri, Ehl-i Sünnet ve'l-Cemaat'in mezhebine delildir: sıfatları isbat etmek ve yaratılmışlara benzemeyi nefyetmek"
+     "tr": "«Bu ve benzeri âyet-i kerimeler, ehl-i sünnet ve’l-cemaatin, Allah’ın sıfatlarını kabul etme (isbat) ve mahlukata benzerliğini reddetme (nefiy) şeklindeki görüşlerinin delilidir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bu ve benzeri âyet-i kerimeler, ehl-i sünnet ve’l-cemaatin, Allah’ın sıfatlarını kabul etme (isbat) ve mahlukata benzerliğini reddetme (nefiy) şeklindeki görüşlerinin delilidir.",
+       "source": "saadi:42:11",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.5": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -1737,13 +1842,14 @@
      ]
     },
     "meaning.1": {
-     "tr": "«Şüphesiz O, tövbeleri çok kabul edendir» kendisine tövbe eden ve dönen kimse için. Tövbeyi kabulü iki türlüdür: birincisi tövbeye muvaffak kılması; ikincisi şartları bir araya geldiğinde tövbeyi kabul etmesi",
+     "tr": "«Zira O, tevbeleri kabul edendir” tevbe edip kendisine dönen kimselerin tevbesini kabul eder. Allah’ın tevbeyi kabul etmesi iki türlüdür: Önce kişiyi tevbe etmeye muvaffak kılar, sonra da tevbe şartlarını taşıdığı takdirde tevbeyi kabul eder.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Şüphesiz O, tövbeleri çok kabul edendir",
-       "source": "quran:2:37",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Zira O, tevbeleri kabul edendir” tevbe edip kendisine dönen kimselerin tevbesini kabul eder. Allah’ın tevbeyi kabul etmesi iki türlüdür: Önce kişiyi tevbe etmeye muvaffak kılar, sonra da tevbe şartlarını taşıdığı takdirde tevbeyi kabul eder.",
+       "source": "saadi:2:37",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -1764,7 +1870,16 @@
     "easy.1": {
      "tr": "Kulu önce tövbeye muvaffak kılan, sonra onu ondan kabul eden O'dur.",
      "basis": {
-      "tr": "Tövbeyi kabulü iki türlüdür: birincisi tövbeye muvaffak kılması; ikincisi şartları bir araya geldiğinde tövbeyi kabul etmesi"
+      "tr": "«Allah’ın tevbeyi kabul etmesi iki türlüdür: Önce kişiyi tevbe etmeye muvaffak kılar, sonra da tevbe şartlarını taşıdığı takdirde tevbeyi kabul eder.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Allah’ın tevbeyi kabul etmesi iki türlüdür: Önce kişiyi tevbe etmeye muvaffak kılar, sonra da tevbe şartlarını taşıdığı takdirde tevbeyi kabul eder.",
+        "source": "saadi:2:37",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -1786,25 +1901,14 @@
      "tr": "İkincisi: kulunun tövbesini kabul etmesi, ona icabet etmesi ve onunla günahları silmesidir; zira samimi tövbe, ondan öncekini keser"
     },
     "deep.3": {
-     "tr": "«Âdem (vahy yoluyla) Rabbinden birtakım kelimeler aldı», yani: kavradı ve öğrendi; Allah ona «Rabbinden birtakım kelimeler» ilham etti ki o, O'nun şu sözüdür: «Rabbimiz! Biz kendimize zulmettik» âyet; böylece günahını itiraf etti ve Allah'tan mağfiret diledi",
+     "tr": "«“Âdem Rabb’inden birtakım kelimeler öğrendi” Yani o, Allah’tan ilham yoluyla bazı kelimeler öğrendi. Bu kelimeler de Yüce Allah’ın: “Rabbimiz biz kendimize zulmettik…” (el-A’raf, 7/23) âyetinde geçen sözlerdir. Böylelikle Âdem günahını itiraf etti ve Allah’tan günahının bağışlanmasını istedi.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Âdem (vahy yoluyla) Rabbinden birtakım kelimeler aldı",
-       "source": "quran:2:37",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      },
-      {
-       "kind": "human",
-       "text": "Rabbinden birtakım kelimeler",
-       "source": "quran:2:37",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      },
-      {
-       "kind": "human",
-       "text": "Rabbimiz! Biz kendimize zulmettik",
-       "source": "quran:7:23",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Âdem Rabb’inden birtakım kelimeler öğrendi” Yani o, Allah’tan ilham yoluyla bazı kelimeler öğrendi. Bu kelimeler de Yüce Allah’ın: “Rabbimiz biz kendimize zulmettik…” (el-A’raf, 7/23) âyetinde geçen sözlerdir. Böylelikle Âdem günahını itiraf etti ve Allah’tan günahının bağışlanmasını istedi.",
+       "source": "saadi:2:37",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -1850,7 +1954,16 @@
     "easy.1": {
      "tr": "Yakub aleyhisselam oğlu için korktuğunda, oğullarının vaatlerine güvenmedi, Allah'ın korumasına güvendi.",
      "basis": {
-      "tr": "bu yüzden sizin taahhüdünüze ve korumanıza güvenmem, ancak Yüce Allah'a güvenirim"
+      "tr": "«Bu yüzden ben sizin taahhüdünüze de korumanıza da güvenmiyorum. Ben, ancak Yüce Allah’a güvenirim: “Allah en hayırlı koruyucudur.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Bu yüzden ben sizin taahhüdünüze de korumanıza da güvenmiyorum. Ben, ancak Yüce Allah’a güvenirim: “Allah en hayırlı koruyucudur.",
+        "source": "saadi:12:64",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -1955,13 +2068,14 @@
      "tr": "yani: sana ve sana uyanlara yeter. Allah'ın kuluna yetmesi, onun Resûl'e zâhiren ve bâtınen uymasına ve Yüce Allah'a kulluğu yerine getirmesine göredir"
     },
     "deep.2": {
-     "tr": "Sonra Yüce Allah, iyilikler ve kötülükler işlemek konusunda şu sözüyle vaat ve tehdit etti: «Şüphesiz Allah, her şeyin üzerinde hesabı görendir»",
+     "tr": "«Daha sonra Yüce Allah iyilikleri işlemekten dolayı mükâfat vaadinde, kötülüklerin işlenmesi dolayısıyla da tehditte bulunmaktadır: “Şüphesiz Allah her şeyin hesabını hakkıyla görendir.” Kullarının iyi olsun, kötü olsun, küçük olsun, büyük olsun bütün amellerini tespit eder.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Şüphesiz Allah, her şeyin üzerinde hesabı görendir",
-       "source": "quran:4:86",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Daha sonra Yüce Allah iyilikleri işlemekten dolayı mükâfat vaadinde, kötülüklerin işlenmesi dolayısıyla da tehditte bulunmaktadır: “Şüphesiz Allah her şeyin hesabını hakkıyla görendir.” Kullarının iyi olsun, kötü olsun, küçük olsun, büyük olsun bütün amellerini tespit eder.",
+       "source": "saadi:4:86",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -2002,25 +2116,14 @@
      ]
     },
     "meaning.2": {
-     "tr": "«Allah, hakkın ta kendisidir» yani: Sâbit olan, hiç zâil olmayan ve olmayacak, Al-Awwal: «senden önce hiçbir varlık yoktur», Al-Ākhir: «senden sonra hiçbir varlık yoktur», isimleri ve sıfatları kâmil, vaadinde sâdık",
+     "tr": "«Çünkü Allah, hakkın ta kendisidir.” Asla sonu gelmez, yok olmaz. Kendisinden önce hiçbir şey bulunmayan ilk, kendisinden sonra hiçbir şey olmayacak olan Âhir/sondur. İsimleri de sıfatları da kemâl derecesindedir. Vaadini dosdoğru gerçekleştirendir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Allah, hakkın ta kendisidir",
-       "source": "quran:22:6",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      },
-      {
-       "kind": "human",
-       "text": "senden önce hiçbir varlık yoktur",
-       "source": "hadith:6335",
-       "translator": "HadeethEnc"
-      },
-      {
-       "kind": "human",
-       "text": "senden sonra hiçbir varlık yoktur",
-       "source": "hadith:6335",
-       "translator": "HadeethEnc"
+       "text": "Çünkü Allah, hakkın ta kendisidir.” Asla sonu gelmez, yok olmaz. Kendisinden önce hiçbir şey bulunmayan ilk, kendisinden sonra hiçbir şey olmayacak olan Âhir/sondur. İsimleri de sıfatları da kemâl derecesindedir. Vaadini dosdoğru gerçekleştirendir.",
+       "source": "saadi:22:62",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -2136,7 +2239,16 @@
      }
     },
     "deep.1": {
-     "tr": "O'nun büyük sıfatları haktır, fiilleri haktır, O'na ibadet haktır, O'na kavuşmak haktır, vaadi, tehdidi, dinî ve cezaî hükmü haktır, resûlleri haktır; Allah'ta ve Allah'tan olandan başka hak yoktur."
+     "tr": "«Yani O’nun yüce sıfatları da haktır, fiilleri de haktır. O’na ibadet haktır, O’nun huzuruna çıkmak haktır, O’nun vaadi ve tehdidi haktır, O’nun dinî ve cezaî hükümleri haktır, peygamberleri de haktır.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yani O’nun yüce sıfatları da haktır, fiilleri de haktır. O’na ibadet haktır, O’nun huzuruna çıkmak haktır, O’nun vaadi ve tehdidi haktır, O’nun dinî ve cezaî hükümleri haktır, peygamberleri de haktır.",
+       "source": "saadi:24:25",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Ve o zaman, dünyada kendilerine vaat ettiği konusunda şüpheye düşen münafıklardan şüphe zâil olur"
@@ -2214,7 +2326,16 @@
      "tr": "Dolayısıyla O, kaderî hükümlerinde, şer'î hükümlerinde ve cezaî hükümlerinde Al-Hakīm'dir."
     },
     "deep.5": {
-     "tr": "Al-Hakīm, şeyleri yerli yerine koyandır: izzetin ve hikmetin hürmetine bizi düşmanlarımıza karşı muzaffer kıl, günahlarımızı bağışla ve ayıplarımızı ıslah et"
+     "tr": "«“Çünkü” her şeye boyun eğdirici “Azîz” her şeyi yerli yerince koyan “Hakîm olan yalnız Sensin.” O halde izzetin ve hikmetin hakkı için düşmanlarımıza karşı bize zafer ver, günahlarımızı bağışla ve kusurlarımızı ıslah eyle!»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "“Çünkü” her şeye boyun eğdirici “Azîz” her şeyi yerli yerince koyan “Hakîm olan yalnız Sensin.” O halde izzetin ve hikmetin hakkı için düşmanlarımıza karşı bize zafer ver, günahlarımızı bağışla ve kusurlarımızı ıslah eyle!",
+       "source": "saadi:60:5",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.6": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -2247,7 +2368,16 @@
      "tr": "Al-Halīm, isyanlarına ve çok hatalarına rağmen yaratılmışlarına zâhirî ve bâtınî nimetleri yağdıran Zât'tır"
     },
     "meaning.2": {
-     "tr": "Halîm'dir; çünkü onlara güç yetirmesine rağmen âsilere isyanları yüzünden acele etmedi"
+     "tr": "«“Halimdir” Çünkü cezalandırma kudretine rağmen isyan edenlerin masiyetlerini cezalandırmakta acele etmez.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "“Halimdir” Çünkü cezalandırma kudretine rağmen isyan edenlerin masiyetlerini cezalandırmakta acele etmez.",
+       "source": "saadi:2:235",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Halīm isyankârlara cezayı acele vermez, tövbe etsinler diye onlara mühlet verir.",
@@ -2296,7 +2426,16 @@
      "tr": "Al-Hamīd, zâtında, isimlerinde, sıfatlarında ve fiillerinde: isimlerin en güzeli, sıfatların en kâmili, fiillerin en tamı ve en güzeli O'nundur; çünkü Yüce Allah'ın fiilleri fazl ile adalet arasında döner"
     },
     "meaning.1": {
-     "tr": "Al-Hamīd, zâtında ve isimlerinde, çünkü onlar en güzeldir; sıfatlarında, çünkü onlar en yücedir; ve fiillerinde, çünkü onlar fazl, ihsan, adalet, hikmet ve rahmettir"
+     "tr": "«Çünkü isimlerinin hepsi en güzeldir. Sıfatları ile de hamde layık olandır, çünkü hepsi yücedirler. Fiilleri ile de hamde layıktır. Çünkü O’nun fiilleri lütuftur, ihsandır, adalettir, hikmettir ve rahmettir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Çünkü isimlerinin hepsi en güzeldir. Sıfatları ile de hamde layık olandır, çünkü hepsi yücedirler. Fiilleri ile de hamde layıktır. Çünkü O’nun fiilleri lütuftur, ihsandır, adalettir, hikmettir ve rahmettir.",
+       "source": "saadi:35:15",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Hamīd zâtında, isimlerinde, sıfatlarında ve fiillerinde övülendir.",
@@ -2356,7 +2495,16 @@
      "tr": "Al-Hayy, hayatı kâmil olandır ve bu, Allah'ın ilim, izzet, kudret, irade, azamet ve kibriyâ gibi bütün zâtî sıfatlarını kapsar"
     },
     "meaning.2": {
-     "tr": "Al-Hayy, bütün zâtî sıfatları, yani işitme, görme, ilim ve kudret gibi sıfatları gerektiren kâmil hayata sahip olandır"
+     "tr": "«“Hayy’dır” Yani kâmil bir hayatın tüm manalarına ve bu hayatın gerektirdiği işitme, görme, kudret, irade vb. bütün zatî sıfatlara sahiptir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "“Hayy’dır” Yani kâmil bir hayatın tüm manalarına ve bu hayatın gerektirdiği işitme, görme, kudret, irade vb. bütün zatî sıfatlara sahiptir.",
+       "source": "saadi:2:255",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Hayy: O'nun hayatı kâmildir, hiçbir eksiklik ona ulaşmaz.",
@@ -2367,7 +2515,16 @@
     "easy.1": {
      "tr": "Hayatının kemalindendir: ilminin, kudretinin, işitmesinin ve görmesinin kemali.",
      "basis": {
-      "tr": "Al-Hayy, bütün zâtî sıfatları, yani işitme, görme, ilim ve kudret gibi sıfatları gerektiren kâmil hayata sahip olandır"
+      "tr": "«“Hayy’dır” Yani kâmil bir hayatın tüm manalarına ve bu hayatın gerektirdiği işitme, görme, kudret, irade vb. bütün zatî sıfatlara sahiptir.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "“Hayy’dır” Yani kâmil bir hayatın tüm manalarına ve bu hayatın gerektirdiği işitme, görme, kudret, irade vb. bütün zatî sıfatlara sahiptir.",
+        "source": "saadi:2:255",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -2493,13 +2650,14 @@
      ]
     },
     "meaning.1": {
-     "tr": "«O, lütuf sahibidir, her şeyden haberdardır» ilmi ve haberdarlığı o kadar ince olan ki sırlara, gönüllere ve gizli şeylere ulaşır",
+     "tr": "«“O Lâtiftir, her şeyden haberdardır.” O’nun ilmi ve haberdar oluşu o kadar incelikleri de kuşatır ki O, gizlilikleri, kalpleri, saklı tutulanları ve gaybı dahi bilir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "O, lütuf sahibidir, her şeyden haberdardır",
-       "source": "quran:6:103",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“O Lâtiftir, her şeyden haberdardır.” O’nun ilmi ve haberdar oluşu o kadar incelikleri de kuşatır ki O, gizlilikleri, kalpleri, saklı tutulanları ve gaybı dahi bilir.",
+       "source": "saadi:67:14",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -2602,7 +2760,16 @@
     "easy.2": {
      "tr": "Yaratmada ve idarede kimse O'na ortak olmadı.",
      "basis": {
-      "tr": "ve bunların hepsinde Allah tektir, kimse O'na ortak olmaz"
+      "tr": "«Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.",
+        "source": "saadi:59:24",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -2623,18 +2790,28 @@
      ]
     },
     "deep.4": {
-     "tr": "«göklerde ve yerde olanların hepsi» her zaman O'na muhtaçtır; O'nu hamd ile tesbih ederler ve ihtiyaçlarını O'ndan isterler; O da rahmetinin ve hikmetinin gerektirdiği kadarını fazlından ve cömertliğinden onlara verir",
+     "tr": "«Kemâlinin, güzel isimlerin ve yüce sıfatların yalnız kendisine ait olmasının bir tecellisi de şudur: Göklerde ve yerde bulunanların hepsi sürekli olarak O’na muhtaçtırlar. Hamd ile O’nu tesbih ederler. İhtiyaçlarını O’ndan isterler. O da lütuf ve keremi ile rahmet ve hikmetinin gerektirdiklerini onlara verir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "göklerde ve yerde olanların hepsi",
-       "source": "quran:3:83",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Kemâlinin, güzel isimlerin ve yüce sıfatların yalnız kendisine ait olmasının bir tecellisi de şudur: Göklerde ve yerde bulunanların hepsi sürekli olarak O’na muhtaçtırlar. Hamd ile O’nu tesbih ederler. İhtiyaçlarını O’ndan isterler. O da lütuf ve keremi ile rahmet ve hikmetinin gerektirdiklerini onlara verir.",
+       "source": "saadi:59:24",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
     "deep.5": {
-     "tr": "Hepsi en güzeldir, yani kemal sıfatlarıdır; hatta en kâmil ve en büyük sıfatlara delâlet eder; hiçbirinde hiçbir yönden eksiklik yoktur"
+     "tr": "«Bütün bu isimlerin hepsi de en güzel isimlerdir, yani kemâl sıfatlara hatta sıfatların en mükemmellerine ve en yücelerine delildirler. Bunların hiçbirisinde hiçbir bakımdan eksiklik yoktur.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bütün bu isimlerin hepsi de en güzel isimlerdir, yani kemâl sıfatlara hatta sıfatların en mükemmellerine ve en yücelerine delildirler. Bunların hiçbirisinde hiçbir bakımdan eksiklik yoktur.",
+       "source": "saadi:59:24",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.7": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -2653,13 +2830,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "«Elbette Rabbin, her şeyi yaratandır», her şeyi bilendir; bu yüzden ilminin kuşattığı ve yaratmasının üzerinden geçtiği şeylerin, yani bütün varlıkların hiçbiri O'nu âciz bırakamaz",
+     "tr": "«“Şüphesiz senin Rabbin” yaratılmış bulunan her şeyi “yaratan ve bilendir.” Her şeyi bilir. İlminin kuşattığı hiçbir şey ve yarattığı hiçbir varlık, O’nu aciz bırakamaz ki bunlar da Allah’ın dışındaki bütün varlıklardır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Elbette Rabbin, her şeyi yaratandır",
-       "source": "quran:15:86",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Şüphesiz senin Rabbin” yaratılmış bulunan her şeyi “yaratan ve bilendir.” Her şeyi bilir. İlminin kuşattığı hiçbir şey ve yarattığı hiçbir varlık, O’nu aciz bırakamaz ki bunlar da Allah’ın dışındaki bütün varlıklardır.",
+       "source": "saadi:15:86",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -2683,7 +2861,16 @@
     "easy.1": {
      "tr": "Al-Khallāq ismi, O'nun her şeyi bilmesiyle birlikte anılır; bu yüzden yarattıklarından hiçbiri O'nu âciz bırakamaz.",
      "basis": {
-      "tr": "her şeyi bilen; ilminin kuşattığı ve yaratmasının üzerinden geçtiği şeylerin hiçbiri O'nu âciz bırakamaz"
+      "tr": "«“Şüphesiz senin Rabbin” yaratılmış bulunan her şeyi “yaratan ve bilendir.” Her şeyi bilir. İlminin kuşattığı hiçbir şey ve yarattığı hiçbir varlık, O’nu aciz bırakamaz ki bunlar da Allah’ın dışındaki bütün varlıklardır.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "“Şüphesiz senin Rabbin” yaratılmış bulunan her şeyi “yaratan ve bilendir.” Her şeyi bilir. İlminin kuşattığı hiçbir şey ve yarattığı hiçbir varlık, O’nu aciz bırakamaz ki bunlar da Allah’ın dışındaki bütün varlıklardır.",
+        "source": "saadi:15:86",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -2695,7 +2882,16 @@
     "easy.3": {
      "tr": "Varlıktaki her şeyi Allah yaratmıştır; yaratmasında hiç kimse O'na ortak olmamıştır.",
      "basis": {
-      "tr": "Bu isimler yaratma, idare etme ve takdirle ilgilidir ve bunların hepsinde Allah tektir, kimse O'na ortak olmaz"
+      "tr": "«Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.",
+        "source": "saadi:59:24",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -2710,16 +2906,26 @@
      ]
     },
     "deep.2": {
-     "tr": "Bu isimler yaratma, idare etme ve takdirle ilgilidir ve bunların hepsinde Allah tektir, kimse O'na ortak olmaz"
-    },
-    "deep.3": {
-     "tr": "«göklerde ve yerde olanların hepsi» her zaman O'na muhtaçtır; O'nu hamd ile tesbih ederler ve ihtiyaçlarını O'ndan isterler",
+     "tr": "«Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "göklerde ve yerde olanların hepsi",
-       "source": "quran:3:83",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.",
+       "source": "saadi:59:24",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "«Kemâlinin, güzel isimlerin ve yüce sıfatların yalnız kendisine ait olmasının bir tecellisi de şudur: Göklerde ve yerde bulunanların hepsi sürekli olarak O’na muhtaçtırlar. Hamd ile O’nu tesbih ederler. İhtiyaçlarını O’ndan isterler.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kemâlinin, güzel isimlerin ve yüce sıfatların yalnız kendisine ait olmasının bir tecellisi de şudur: Göklerde ve yerde bulunanların hepsi sürekli olarak O’na muhtaçtırlar. Hamd ile O’nu tesbih ederler. İhtiyaçlarını O’ndan isterler.",
+       "source": "saadi:59:24",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -2775,7 +2981,16 @@
      "tr": "Şefkati ve rahmeti, kendileriyle hayırlara eriştikleri yolları onlara kolaylaştırdı; şefkati ve rahmeti, onları hoşlanmadıkları şeylere götüren yollardan sakındırdı"
     },
     "deep.2": {
-     "tr": "Ve bunun içine Kâbe'ye dönülmeden önce ölen mü'minler de girer; çünkü Allah onların imanını zayi etmez"
+     "tr": "«Bunun kapsamına kıblenin değiştirilmesinden önce vefat eden mü’minler de girmektedir. Allah onların da imanlarını boşa çıkarmaz.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bunun kapsamına kıblenin değiştirilmesinden önce vefat eden mü’minler de girmektedir. Allah onların da imanlarını boşa çıkarmaz.",
+       "source": "saadi:2:143",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.3": {
      "tr": "Bu yüzden Yüce Allah'tan, dosdoğru yola girmekle ve kendisine girenleri cehenneme götüren yollardan korunmakla ihsanını bize tamamlamasını dileriz"
@@ -2988,7 +3203,16 @@
      "tr": "Kul Rabbinden kendisini rızıklandırmasını istediğinde, bununla yalnız dinde ve bedende faydalı olan rızkı kastetmiş olur"
     },
     "deep.3": {
-     "tr": "Ve kuvvetinden biri de rızkını bütün âleme ulaştırmasıdır"
+     "tr": "«Rızkı bütün varlıklara ulaştırmış olması da O’nun bu kuvvetinin bir tecellisidir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Rızkı bütün varlıklara ulaştırmış olması da O’nun bu kuvvetinin bir tecellisidir.",
+       "source": "saadi:51:58",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.4": {
      "tr": "ve: Ey Rezzâk, bana rızık ver, ey Latîf, bana lütfet ve benzeri"
@@ -3210,7 +3434,16 @@
      ]
     },
     "meaning.1": {
-     "tr": "Ash-Shākir ve Ash-Shakūr, Yüce Allah'ın isimlerindendir; kullarından amelin azını kabul eder ve karşılığında büyük sevap verir"
+     "tr": "«“Gerçekten Allah Şakir ve Alîmdir.” Şakir ve Şekûr Yüce Allah’ın isimlerindendir. Yani O, kullarının az ve basit amellerini dahi kabul eder ve bu amelleri karşılığında onlara büyük mükâfatlar verir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "“Gerçekten Allah Şakir ve Alîmdir.” Şakir ve Şekûr Yüce Allah’ın isimlerindendir. Yani O, kullarının az ve basit amellerini dahi kabul eder ve bu amelleri karşılığında onlara büyük mükâfatlar verir.",
+       "source": "saadi:2:158",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ash-Shākir ihlasla yapılan az ameli kabul eder ve karşılığında çok sevap verir.",
@@ -3253,7 +3486,16 @@
      "tr": "Kulların amelleri gereği üzerine vâcip bir hak yoktur; o hakkı kendi üzerine vâcip kılan, cömertliği ve lütfundan dolayı O'dur"
     },
     "deep.3": {
-     "tr": "Bu, kulun Allah'a itaati arttıkça hayrının, kemalinin ve Allah katındaki derecesinin, imanı arttığı için arttığına delâlet eder"
+     "tr": "«Bu buyruk kul Allah’a ne kadar çok itaat ederse onun hayrının, kemalinin, Allah nezdindeki derecesinin -imanı da artmış olacağından- artacağını göstermektedir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bu buyruk kul Allah’a ne kadar çok itaat ederse onun hayrının, kemalinin, Allah nezdindeki derecesinin -imanı da artmış olacağından- artacağını göstermektedir.",
+       "source": "saadi:2:158",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.4": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -3275,13 +3517,14 @@
      "tr": "Ash-Shahīd, yani: her şeyden haberdar olan, gizli ve açık bütün sesleri işiten, ince ve büyük, küçük ve büyük bütün varlıkları gören, ilmi her şeyi kuşatan, kulları lehine ve aleyhine yaptıklarına şahitlik eden Zât"
     },
     "meaning.1": {
-     "tr": "«Allah, her şeye şahittir» ilim, işitme ve görme bakımından",
+     "tr": "«“Allah her şeye şahittir.” Her şeyi bilir, işitir ve görür.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Allah, her şeye şahittir",
-       "source": "quran:58:6",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Allah her şeye şahittir.” Her şeyi bilir, işitir ve görür.",
+       "source": "saadi:85:9",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -3310,13 +3553,14 @@
      "tr": "Bu yüzden kalplerin en yüce amellerinden olan murakabe, Allah'a Ar-Raqīb, Ash-Shahīd ismiyle kulluk etmektir"
     },
     "deep.3": {
-     "tr": "«Sen, her şeye hakkıyla şahitsin» ilim, işitme ve görme bakımından: ilmin malûmatı, işitmen işitilenleri ve görmen görülenleri kuşatmıştır",
+     "tr": "«“Sen her şeye” ilminle, işitmenle, görmenle “şahitsin.” Senin ilmin, ilme konu olan her şeyi; işitmen, işitmeye konu olan her şeyi; görmen de görülebilecek her şeyi kuşatmıştır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Sen, her şeye hakkıyla şahitsin",
-       "source": "quran:5:117",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Sen her şeye” ilminle, işitmenle, görmenle “şahitsin.” Senin ilmin, ilme konu olan her şeyi; işitmen, işitmeye konu olan her şeyi; görmen de görülebilecek her şeyi kuşatmıştır.",
+       "source": "saadi:5:117",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -3644,7 +3888,16 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "O, zâtıyla Arş'ının üstünde Al-ʿAliyy'dir; bütün yaratılmışlara kahrıyla Al-ʿAliyy'dir; sıfatlarının kemali sebebiyle kadriyle Al-ʿAliyy'dir"
+     "tr": "«“O Aliyy’dir,” Zatıyla bütün mahlukatın üstünde Arş’ın üzerindedir. Sıfatlarının azameti ile yücedir, bütün mahlukatı emir ve hükmüne tabi kılmış olması ile yücedir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "“O Aliyy’dir,” Zatıyla bütün mahlukatın üstünde Arş’ın üzerindedir. Sıfatlarının azameti ile yücedir, bütün mahlukatı emir ve hükmüne tabi kılmış olması ile yücedir.",
+       "source": "saadi:2:255",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Güzel isimlerinden biri (Al-ʿAliyy, Al-Aʿlā)'dır ve bu, yücelik mânâlarının hepsinin Allah için her yönden sabit olduğuna delâlet eder"
@@ -3699,19 +3952,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "O'nun sözü: «bağışlarım», yani: küfürden, bid'attan ve fısktan tövbe eden, «Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü» tasdik eden ve kalbin ve bedenin amellerinden ve dilin sözlerinden salih amel işleyen kimse için çok bağışlayıcı ve merhametli olandır",
+     "tr": "«Bundan dolayı Yüce Allah şöyle buyurmaktadır: “Şüphesiz Ben” küfürden, bidatlerden ve fasıklıktan “tevbe eden” Allah’a, meleklerine, kitaplarına, peygamberlerine ve âhiret gününe “iman eden ve” kalp ve beden amelleri ile dilin sözleri türünden “salih amel işleyip sonra da hidâyet üzere olanlara” yani dosdoğru yolu izleyip şerefli Rasûle uyan ve dosdoğru dinden ayrılmayan kimselere “karşı çok bağışlayıcıyım.” İşte böylesinin Allah, günahlarını bağışlar, daha önceki günahlarını ve günahlar üzerindeki ısrarını affeder.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "bağışlarım",
-       "source": "quran:20:82",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      },
-      {
-       "kind": "human",
-       "text": "Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü",
-       "source": "quran:4:136",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Bundan dolayı Yüce Allah şöyle buyurmaktadır: “Şüphesiz Ben” küfürden, bidatlerden ve fasıklıktan “tevbe eden” Allah’a, meleklerine, kitaplarına, peygamberlerine ve âhiret gününe “iman eden ve” kalp ve beden amelleri ile dilin sözleri türünden “salih amel işleyip sonra da hidâyet üzere olanlara” yani dosdoğru yolu izleyip şerefli Rasûle uyan ve dosdoğru dinden ayrılmayan kimselere “karşı çok bağışlayıcıyım.” İşte böylesinin Allah, günahlarını bağışlar, daha önceki günahlarını ve günahlar üzerindeki ısrarını affeder.",
+       "source": "saadi:20:82",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -3749,11 +3997,29 @@
     "easy.2": {
      "tr": "Mağfiret yollarından: ilim öğrenmek, Kur'an'ı ve hadisi tedebbür etmek ve hayra davet etmektir.",
      "basis": {
-      "tr": "ve her türlü hidayet yoluna girmek: ilim öğrenmek, bir âyeti veya hadisi, kendisine bir mânâ belirip onunla hidayet buluncaya kadar tedebbür etmek ve hak dine davet etmek"
+      "tr": "«İlim tahsil etmek, bir hususu açıklığa kavuşturuncaya kadar bir âyet yahut bir hadis üzerinde düşünmek, hak dine davet etmek, bir bidati, küfrü yahut sapıklığı reddetmek, cihad ve hicret etmek vb. gibi hidâyetin alt kolları ve türleri ile hidâyet üzere olmak da hem günahlara kefarettir hem de istenen en nihai maksadı gerçekleştirme özelliğine sahiptir.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "İlim tahsil etmek, bir hususu açıklığa kavuşturuncaya kadar bir âyet yahut bir hadis üzerinde düşünmek, hak dine davet etmek, bir bidati, küfrü yahut sapıklığı reddetmek, cihad ve hicret etmek vb. gibi hidâyetin alt kolları ve türleri ile hidâyet üzere olmak da hem günahlara kefarettir hem de istenen en nihai maksadı gerçekleştirme özelliğine sahiptir.",
+        "source": "saadi:20:82",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
-     "tr": "Zira tövbe, kendinden öncekini keser; iman ve İslâm, kendinden öncekini yıkar; salih amel, yani iyilikler, kötülükleri giderir"
+     "tr": "«Çünkü tevbe, kendisinden önceki günahları sildiği gibi iman ve İslâm da kendisinden öncekileri yok eder. İyiliklerin kendisi olan amel-i salih de kötülükleri giderir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Çünkü tevbe, kendisinden önceki günahları sildiği gibi iman ve İslâm da kendisinden öncekileri yok eder. İyiliklerin kendisi olan amel-i salih de kötülükleri giderir.",
+       "source": "saadi:20:82",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Herkes, rahmetine ve cömertliğine muhtaç olduğu gibi affına ve mağfiretine de muhtaçtır"
@@ -3958,7 +4224,16 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "yani: Yüce Allah, size her yönden azap göndermeye kâdirdir."
+     "tr": "«Yani Yüce Allah, her cihetten üzerinize azap göndermeye kadirdir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yani Yüce Allah, her cihetten üzerinize azap göndermeye kadirdir.",
+       "source": "saadi:6:65",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Bu büyük isimlerin mânâları birbirine yakındır: Yüce Allah kuvveti kâmil, kudreti büyük, izzeti kapsayıcıdır"
@@ -3975,7 +4250,16 @@
     "easy.1": {
      "tr": "Rahmetinden biri de, güç yetirmesine rağmen bu ümmetten istîsâl azabını kaldırmasıdır.",
      "basis": {
-      "tr": "Ancak rahmetinden biri de bu ümmetten üstlerinden gelecek azabı, taşlama, çakıl yağdırma ve benzeriyle, ayaklarının altından gelecek azabı da yere batırmayla kaldırmasıdır."
+      "tr": "«Ancak O, bu ümmetin üzerinden yukarıdan taş veya çakıl yağması şeklindeki azabı ve buna benzer azapların gelmesini, altlarından da yerin dibine geçirilme azabına uğratılmalarını rahmetinin bir tecellisi olarak kaldırmıştır.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Ancak O, bu ümmetin üzerinden yukarıdan taş veya çakıl yağması şeklindeki azabı ve buna benzer azapların gelmesini, altlarından da yerin dibine geçirilme azabına uğratılmalarını rahmetinin bir tecellisi olarak kaldırmıştır.",
+        "source": "saadi:6:65",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -4026,13 +4310,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "«O, kullarının üstünde kâhir/yegane tasarruf sahibidir» bu yüzden onlardan hiçbiri O'nun meşieti olmadan tasarruf etmez, hareket etmez, durmaz",
+     "tr": "«“O, kullarının üstünde kahirdir.” Tasarrufta bulunanların hiçbiri O dilemedikçe tasarrufta bulunamaz, hareket edenlerin hiçbiri O dilemedikçe hareket edemez, duranların hiçbiri de O dilemedikçe duramaz.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "O, kullarının üstünde kâhir/yegane tasarruf sahibidir",
-       "source": "quran:6:18",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“O, kullarının üstünde kahirdir.” Tasarrufta bulunanların hiçbiri O dilemedikçe tasarrufta bulunamaz, hareket edenlerin hiçbiri O dilemedikçe hareket edemez, duranların hiçbiri de O dilemedikçe duramaz.",
+       "source": "saadi:6:18",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -4160,13 +4445,14 @@
      "tr": "Al-Qadīr: kudreti kâmil; kudretiyle varlıkları var etti, kudretiyle onları idare etti, kudretiyle onları düzenleyip sağlam kıldı, kudretiyle diriltir ve öldürür, kulları karşılık için diriltir"
     },
     "meaning.1": {
-     "tr": "«Şüphesiz Allah her şeye gücü yetendir» bu yüzden hiçbir şey O'nu âciz bırakamaz; kudretinden biri de bir şeyi dilediğinde, engelleyen ve karşı çıkan olmaksızın yapmasıdır.",
+     "tr": "«“Şüphesiz ki Allah her şeye güç yetirendir.” O nedenle hiçbir şey O’nu aciz bırakamaz. O’nun kudretindendir ki bir şeyi diledi mi, herhangi bir engel ve karşı çıkma söz konusu olmaksızın onu yapar.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Şüphesiz Allah her şeye gücü yetendir",
-       "source": "quran:2:20",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Şüphesiz ki Allah her şeye güç yetirendir.” O nedenle hiçbir şey O’nu aciz bırakamaz. O’nun kudretindendir ki bir şeyi diledi mi, herhangi bir engel ve karşı çıkma söz konusu olmaksızın onu yapar.",
+       "source": "saadi:2:20",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -4205,7 +4491,16 @@
      }
     },
     "deep.1": {
-     "tr": "Ve bu âyette ve benzerlerinde, fiillerinin Yüce Allah'ın kudretine dahil olmadığını söyleyen Kaderiyye'ye reddiye vardır"
+     "tr": "«Bu ve benzeri âyet-i kerimelerde yaptıkları fiillerin Yüce Allah’ın kudretine dâhil olmadığını söyleyen Kaderiyenin görüşleri reddedilmektedir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bu ve benzeri âyet-i kerimelerde yaptıkları fiillerin Yüce Allah’ın kudretine dâhil olmadığını söyleyen Kaderiyenin görüşleri reddedilmektedir.",
+       "source": "saadi:2:20",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.2": {
      "tr": "İzzetinin ve kudretinin ve bunların kapsayıcılığının tamlığından biri, kulların yaratıcısı olduğu gibi onların amellerinin de yaratıcısı olmasıdır"
@@ -4394,25 +4689,27 @@
       }
      ],
      "basis": {
-      "tr": "azametinden ve kibriyâsından biri şu olan Zât: yer «onun avucundadır, kıyamet günü gökler de sağ elinde dürülmüş olacaktır»",
+      "tr": "«Kıyamet gününde yeryüzünün O’nun avucunda, göklerin de sağ elinde katlanıp dürülmüş olacak olması, O’nun bu azametinin ve büyüklüğünün bir tecellisidir.»",
+      "human": true,
       "quotes": [
        {
         "kind": "human",
-        "text": "onun avucundadır, kıyamet günü gökler de sağ elinde dürülmüş olacaktır",
-        "source": "quran:39:67",
-        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+        "text": "Kıyamet gününde yeryüzünün O’nun avucunda, göklerin de sağ elinde katlanıp dürülmüş olacak olması, O’nun bu azametinin ve büyüklüğünün bir tecellisidir.",
+        "source": "saadi:22:62",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
        }
       ]
      }
     },
     "deep.1": {
-     "tr": "Kibriyâsından biri de şudur: «O'nun Kürsü'sü gökleri ve yeri kaplamıştır»; azametinden ve kibriyâsından biri de kulların alınlarının O'nun elinde olmasıdır; bu yüzden ancak O'nun meşieti ile tasarruf ederler",
+     "tr": "«Yine O’nun Kürsisinin gökleri ve yeri kuşatmış olması da O’nun büyüklüğünün bir tecellisidir. Bütün kulların mukadderatının O’nun elinde olması da azamet ve kibriyâsındandır. O nedenle kullar, O’nun meşîeti/dilemesi olmaksızın hiçbir tasarrufta bulunamazlar.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "O'nun Kürsü'sü gökleri ve yeri kaplamıştır",
-       "source": "quran:2:255",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Yine O’nun Kürsisinin gökleri ve yeri kuşatmış olması da O’nun büyüklüğünün bir tecellisidir. Bütün kulların mukadderatının O’nun elinde olması da azamet ve kibriyâsındandır. O nedenle kullar, O’nun meşîeti/dilemesi olmaksızın hiçbir tasarrufta bulunamazlar.",
+       "source": "saadi:22:62",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -4528,7 +4825,16 @@
      "tr": "Al-Muʾmin, kendisini kemal sıfatlarıyla ve celâl ve cemâlin kemaliyle öven, resûllerini gönderen ve kitaplarını âyetler ve deliller ile indiren, resûllerini her âyet ve delille tasdik eden, bunlar onların doğruluğuna ve getirdiklerinin sıhhatine delâlet eder"
     },
     "meaning.1": {
-     "tr": "Al-Muʾmin, yani: resûllerini ve peygamberlerini getirdikleri konusunda apaçık âyetlerle, kesin delillerle ve açık hüccetlerle tasdik eden."
+     "tr": "«\"Mü’mindir.” Rasûllerini ve peygamberlerini getirdikleri apaçık âyetlerle, kesin belgelerle, açık ve seçik delillerle doğrulayandır, tasdik edendir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "\"Mü’mindir.” Rasûllerini ve peygamberlerini getirdikleri apaçık âyetlerle, kesin belgelerle, açık ve seçik delillerle doğrulayandır, tasdik edendir.",
+       "source": "saadi:59:23",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Al-Muʾmin: Dahhâk, İbn Abbâs'tan dedi ki: yani yarattıklarını kendisinin onlara zulmetmesinden emin kıldı"
@@ -4536,7 +4842,16 @@
     "easy.0": {
      "tr": "Al-Muʾmin, elçilerini mucizeler ve apaçık delillerle doğrulayandır.",
      "basis": {
-      "tr": "yani: resûllerini ve peygamberlerini getirdikleri konusunda apaçık âyetlerle tasdik eden"
+      "tr": "«\"Mü’mindir.” Rasûllerini ve peygamberlerini getirdikleri apaçık âyetlerle, kesin belgelerle, açık ve seçik delillerle doğrulayandır, tasdik edendir.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "\"Mü’mindir.” Rasûllerini ve peygamberlerini getirdikleri apaçık âyetlerle, kesin belgelerle, açık ve seçik delillerle doğrulayandır, tasdik edendir.",
+        "source": "saadi:59:23",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.1": {
@@ -4555,7 +4870,16 @@
      "tr": "Ve Katâde dedi ki: sözünün hak olduğunu tasdik etti. Ve İbn Zeyd dedi ki: mü'min kullarını O'na imanlarında tasdik etti"
     },
     "deep.2": {
-     "tr": "Bütün ayıplardan, zulümden ve haksızlıktan münezzeh."
+     "tr": "«Her türlü kusurdan, zulüm ve haksızlıktan münezzehtir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Her türlü kusurdan, zulüm ve haksızlıktan münezzehtir.",
+       "source": "saadi:59:23",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.3": {
      "tr": "resûllerini gönderen ve kitaplarını âyetler ve delillerle indiren"
@@ -4610,7 +4934,16 @@
      "tr": "Kahır yüceliği de O'nundur; çünkü O, izzetiyle ve yüceliğiyle bütün yaratılmışları kahreden Al-Wāhid, Al-Qahhār'dır; alınları O'nun elindedir"
     },
     "deep.3": {
-     "tr": "O, zâtıyla Arş'ının üstünde Al-ʿAliyy'dir; bütün yaratılmışlara kahrıyla Al-ʿAliyy'dir; sıfatlarının kemali sebebiyle kadriyle Al-ʿAliyy'dir"
+     "tr": "«“O Aliyy’dir,” Zatıyla bütün mahlukatın üstünde Arş’ın üzerindedir. Sıfatlarının azameti ile yücedir, bütün mahlukatı emir ve hükmüne tabi kılmış olması ile yücedir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "“O Aliyy’dir,” Zatıyla bütün mahlukatın üstünde Arş’ın üzerindedir. Sıfatlarının azameti ile yücedir, bütün mahlukatı emir ve hükmüne tabi kılmış olması ile yücedir.",
+       "source": "saadi:2:255",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.4": {
      "tr": "Al-Kabīr, zâtında, isimlerinde ve sıfatlarında"
@@ -4662,13 +4995,14 @@
      "tr": "Dördüncü bir mânâ da kastedilebilir: O'nun Al-Mutakabbir olması, her kötülükten, noksanlıktan, hiçbirine benzemekten, bir dengi, zıddı, adaşı veya hususiyetleri ve hakları konusunda ortağı olmaktan uzak ve yüce olmasıdır"
     },
     "deep.2": {
-     "tr": "«Allah, onların ortak koştuklarından münezzehtir/uzaktır» ve bu, O'na ortak koşanların ve O'na inat edenlerin O'nu nitelediği her şeyden genel bir tenzihtir.",
+     "tr": "«\"Allah, onların ortak koşmalarından/koştuklarından münezzehtir.” Bu ise Allah’a ortak koşan, O’na karşı çıkan herkesin Allah’ı nitelendirdiği her türlü sıfattan genel olarak O’nun tenzih edilmesini ifade eder.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Allah, onların ortak koştuklarından münezzehtir/uzaktır",
-       "source": "quran:52:43",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "\"Allah, onların ortak koşmalarından/koştuklarından münezzehtir.” Bu ise Allah’a ortak koşan, O’na karşı çıkan herkesin Allah’ı nitelendirdiği her türlü sıfattan genel olarak O’nun tenzih edilmesini ifade eder.",
+       "source": "saadi:59:23",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -4714,13 +5048,31 @@
     "easy.1": {
      "tr": "Hiçbir kaçan O'nu âciz bırakamaz ve hiç kimse O'nun saltanatından çıkamaz.",
      "basis": {
-      "tr": "hiçbir kaçan O'nu âciz bırakamaz ve hiç kimse O'nun saltanatından çıkamaz"
+      "tr": "«Kaçan O’nu âciz bırakamaz, kimse O’nun hükümranlığına karşı çıkamaz, egemenliğinin dışına çıkamaz.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Kaçan O’nu âciz bırakamaz, kimse O’nun hükümranlığına karşı çıkamaz, egemenliğinin dışına çıkamaz.",
+        "source": "saadi:51:58",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.2": {
      "tr": "Kuvvetinden biri de rızkını bütün âleme ulaştırmasıdır.",
      "basis": {
-      "tr": "Ve kuvvetinden biri de rızkını bütün âleme ulaştırmasıdır"
+      "tr": "«Rızkı bütün varlıklara ulaştırmış olması da O’nun bu kuvvetinin bir tecellisidir.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Rızkı bütün varlıklara ulaştırmış olması da O’nun bu kuvvetinin bir tecellisidir.",
+        "source": "saadi:51:58",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -4738,7 +5090,16 @@
      ]
     },
     "deep.3": {
-     "tr": "ve meşieti bütün yaratılmışlarda yürürlüğe girmiştir; dolayısıyla Allah'ın dilediği olur, dilemediği olmaz"
+     "tr": "«Meşîeti/dilemesi, bütün yaratıklar hakkında geçerlidir: Allah’ın dilediği olur, dilemediği olmaz.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Meşîeti/dilemesi, bütün yaratıklar hakkında geçerlidir: Allah’ın dilediği olur, dilemediği olmaz.",
+       "source": "saadi:51:58",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.4": {
      "tr": "Bu büyük isimlerin mânâları birbirine yakındır: Yüce Allah kuvveti kâmil, kudreti büyük, izzeti kapsayıcıdır"
@@ -4763,13 +5124,14 @@
      "tr": "İsimlerinden biri Al-Mujīb'dir: dua edenlerin duasına, isteyenlerin isteğine ve icabet eden kullarına karşılık verir; icabeti iki türlüdür"
     },
     "meaning.1": {
-     "tr": "«Şüphesiz ki Rabbim çok yakındır, duaları kabul edendir» yani: kendisine istek duası veya ibadet duasıyla dua edene yakındır; ona istediğini vererek ve ibadetini kabul ederek icabet eder",
+     "tr": "«“Şüphesiz ki Rabbim çok yakındır, duaları kabul edendir.” Kendisinden gerek dilekte bulunma gerekse de ibadet anlamındaki duayı yapanlara çok yakındır. Onların isteğini vermek, ibadetini kabul etmek, ibadeti dolayısı ile O’na en üstün mükâfatı vermekle duasını kabul eder.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Şüphesiz ki Rabbim çok yakındır, duaları kabul edendir",
-       "source": "quran:11:61",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Şüphesiz ki Rabbim çok yakındır, duaları kabul edendir.” Kendisinden gerek dilekte bulunma gerekse de ibadet anlamındaki duayı yapanlara çok yakındır. Onların isteğini vermek, ibadetini kabul etmek, ibadeti dolayısı ile O’na en üstün mükâfatı vermekle duasını kabul eder.",
+       "source": "saadi:11:61",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -4842,7 +5204,16 @@
      ]
     },
     "meaning.2": {
-     "tr": "Mecîd; mecd ise sıfatların azameti ve genişliğidir; O'nun kemal sıfatları vardır ve her kemal sıfatından en kâmilini, en tamını ve en kapsayıcısını taşır."
+     "tr": "«“Mecîddir.” Mecid olmak, sıfatların azametli ve kapsamlı olması demektir. Bütün kemal sıfatları yalnız O’nundur. O, bütün kemal sıfatların en mükemmeline, en eksiksiz ve en kapsamlı olanına sahiptir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "“Mecîddir.” Mecid olmak, sıfatların azametli ve kapsamlı olması demektir. Bütün kemal sıfatları yalnız O’nundur. O, bütün kemal sıfatların en mükemmeline, en eksiksiz ve en kapsamlı olanına sahiptir.",
+       "source": "saadi:11:73",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Majīd büyük şeref sahibidir; bu, sıfatlarının büyüklüğü ve genişliğidir.",
@@ -4879,13 +5250,14 @@
      }
     },
     "deep.1": {
-     "tr": "«Şüphesiz O, övülmeye lâyıktır, şanı yücedir» yani: sıfatları övülmüş, çünkü sıfatları kemal sıfatlarıdır; fiilleri övülmüş, çünkü fiilleri ihsan, cömertlik, iyilik, hikmet, adalet ve kıst'tır.",
+     "tr": "«“Şüphe yok ki O, Hamîddir” sıfatları övülendir. Çünkü O’nun bütün sıfatları kemal sıfatlarıdır. Fiilleri de övülendir. Çünkü O’nun fiilleri ihsandır, cömertliktir, iyiliktir, hikmettir, adalettir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Şüphesiz O, övülmeye lâyıktır, şanı yücedir",
-       "source": "quran:11:73",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Şüphe yok ki O, Hamîddir” sıfatları övülendir. Çünkü O’nun bütün sıfatları kemal sıfatlarıdır. Fiilleri de övülendir. Çünkü O’nun fiilleri ihsandır, cömertliktir, iyiliktir, hikmettir, adalettir.",
+       "source": "saadi:11:73",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -4923,7 +5295,16 @@
      ]
     },
     "meaning.1": {
-     "tr": "Ve bu kerîm âyette Yüce Allah'ın her şeyi kuşattığının beyanı vardır"
+     "tr": "«Bu âyet-i kerimede Yüce Allah’ın her şeyi kuşatıcı olduğu beyan edilmektedir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bu âyet-i kerimede Yüce Allah’ın her şeyi kuşatıcı olduğu beyan edilmektedir.",
+       "source": "saadi:4:126",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Muhīt, «her şeyi ilmiyle kuşattığı», kudret, rahmet ve kahırla da kuşattığı bilinen Zât'tır.",
@@ -4964,11 +5345,29 @@
     "easy.2": {
      "tr": "İlmi bilinen her şeyi, görmesi görülen her şeyi ve işitmesi işitilen her şeyi kuşatmıştır.",
      "basis": {
-      "tr": "İlmi bütün malûmatı, görmesi bütün görülenleri ve işitmesi bütün işitilenleri kuşatmıştır"
+      "tr": "«Görmesi, görülmeye konu olan her şeyi, işitmesi de işitilmeye konu olan her şeyi kuşatmıştır.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Görmesi, görülmeye konu olan her şeyi, işitmesi de işitilmeye konu olan her şeyi kuşatmıştır.",
+        "source": "saadi:4:126",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
-     "tr": "Meşieti ve kudreti bütün varlıklarda yürürlüğe girmiştir, rahmeti yer ve gök halkını kuşatmıştır; izzetiyle ve kahrıyla her yaratılmışı kahretmiştir ve her şey O'na boyun eğmiştir."
+     "tr": "«O’nun meşiet ve kudreti bütün varlıklar hakkında geçerlidir ve yürürlüktedir. Rahmeti göklerde ve yerde bulunan herkesi kuşatmıştır. O izzet ve kahrı ile bütün yaratıkları hâkimiyeti altına almıştır. Her şey O’na itaatle boyun eğmiştir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "O’nun meşiet ve kudreti bütün varlıklar hakkında geçerlidir ve yürürlüktedir. Rahmeti göklerde ve yerde bulunan herkesi kuşatmıştır. O izzet ve kahrı ile bütün yaratıkları hâkimiyeti altına almıştır. Her şey O’na itaatle boyun eğmiştir.",
+       "source": "saadi:4:126",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.2": {
      "tr": "ve O'ndan «Ne yerde, ne de gökte zerre ağırlığınca, (hatta) bu zerreden daha küçük veya daha büyük olsun» gizli kalmaz ve O gaflet etmez, unutmaz",
@@ -4985,7 +5384,16 @@
      "tr": "Ve bununla beraber onların hallerinden haberdardır, onları görür, zâhirî ve bâtınî işlerini idare eder"
     },
     "deep.4": {
-     "tr": "Yüce Allah onları kudret ve ilimle kuşatmıştır; bu yüzden O'ndan kaçamazlar ve O'nu âciz bırakamazlar; bilakis amellerini kaydeder ve onlara en tam karşılığı verir."
+     "tr": "«Zira Yüce Allah onları kudreti ve ilmi ile çepeçevre kuşatmıştır. Ne O’ndan kurtulabilirler, ne de O’nu aciz bırakabilirler. Aksine O, aleyhlerine olmak üzere amellerini tespit etmektedir ve eksiksiz bir şekilde amellerinin karşılığını verecektir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Zira Yüce Allah onları kudreti ve ilmi ile çepeçevre kuşatmıştır. Ne O’ndan kurtulabilirler, ne de O’nu aciz bırakabilirler. Aksine O, aleyhlerine olmak üzere amellerini tespit etmektedir ve eksiksiz bir şekilde amellerinin karşılığını verecektir.",
+       "source": "saadi:2:20",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.5": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -5058,10 +5466,28 @@
      ]
     },
     "deep.2": {
-     "tr": "Bu isimler yaratma, idare etme ve takdirle ilgilidir ve bunların hepsinde Allah tektir, kimse O'na ortak olmaz"
+     "tr": "«Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bütün bu isimler, yaratma, idare ve takdir etmekle alakalıdır. Bütün bunlar, yalnız Yüce Allah’a aittir ve bunlarda hiçbir kimse O’na ortak değildir.",
+       "source": "saadi:59:24",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.3": {
-     "tr": "Güzelliklerinden biri de Allah'ın onları sevmesi, onları sevenleri sevmesi ve kullarının O'na onlarla dua etmelerini ve istemelerini sevmesidir"
+     "tr": "«Bunların bir güzelliği de şudur: Yüce Allah, bu isimleri sever, bunları sevenleri de sever. O, kullarının bu isimlerle kendisine dua etmelerini ve bunları anarak kendisinden dilekte bulunmalarını da sever.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bunların bir güzelliği de şudur: Yüce Allah, bu isimleri sever, bunları sevenleri de sever. O, kullarının bu isimlerle kendisine dua etmelerini ve bunları anarak kendisinden dilekte bulunmalarını da sever.",
+       "source": "saadi:59:24",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.4": {
      "tr": "ve O bu büyük sıfatla hep vasıflanmıştır ve hep öyle olacaktır"
@@ -5124,7 +5550,16 @@
       }
      ],
      "basis": {
-      "tr": "Bundan sonra Rablerinin onlara ikramından ve cömertliğinden ne verdiğini ve ihsanından ve lütfundan neyle desteklediğini sorma"
+      "tr": "«“Kudret sahibi Melîk’in katında, hak meclisindedirler.” Artık bundan sonra Rablerinin lütuf ve ihsanından onlara neler vereceğini, onlara neleri bağışlayacağını sorma gitsin!»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "“Kudret sahibi Melîk’in katında, hak meclisindedirler.” Artık bundan sonra Rablerinin lütuf ve ihsanından onlara neler vereceğini, onlara neleri bağışlayacağını sorma gitsin!",
+        "source": "saadi:54:55",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -5145,7 +5580,16 @@
      ]
     },
     "deep.2": {
-     "tr": "Allah bizi onlardan kılsın ve bizdeki kötülük yüzünden yanındaki hayırdan bizi mahrum etmesin."
+     "tr": "«Allah bizleri bu mükâfatlara nail olacaklardan kılsın. Bizim kötülüklerimiz sebebi ile O’nun nezdindeki iyiliklerden bizi mahrum kılmasın.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah bizleri bu mükâfatlara nail olacaklardan kılsın. Bizim kötülüklerimiz sebebi ile O’nun nezdindeki iyiliklerden bizi mahrum kılmasın.",
+       "source": "saadi:54:55",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.3": {
      "tr": "Bu büyük isimlerin mânâları birbirine yakındır: Yüce Allah kuvveti kâmil, kudreti büyük, izzeti kapsayıcıdır"
@@ -5170,13 +5614,14 @@
      "tr": "Al-Muqīt, var olan her şeye geçinmesini sağlayanı ulaştıran, rızıklarını onlara ulaştıran ve onları hükmü ve hamdiyle dilediği gibi yönlendiren Zât'tır"
     },
     "meaning.1": {
-     "tr": "«Allah her şeyin karşılığını vericidir» yani: bu amellere şahit, koruyucu ve hesap sorucu; böylece herkese hak ettiğini öder.",
+     "tr": "«Yüce Allah bu hususu: “Allah her şeye kadir ve şahittir” buyruğu ile dile getirmektedir. Yani O, bütün bu amelleri gözetleyen, tespit eden ve bunlara tanık olandır. O nedenle herkese hak ettiği karşılığı verecektir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Allah her şeyin karşılığını vericidir",
-       "source": "quran:4:85",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Yüce Allah bu hususu: “Allah her şeye kadir ve şahittir” buyruğu ile dile getirmektedir. Yani O, bütün bu amelleri gözetleyen, tespit eden ve bunlara tanık olandır. O nedenle herkese hak ettiği karşılığı verecektir.",
+       "source": "saadi:4:85",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -5202,19 +5647,14 @@
      }
     },
     "deep.1": {
-     "tr": "Bu yüzden bunda «İyilik ve takva hususunda» iş birliğine büyük bir teşvik ve «Günah ve düşmanlık hususunda» iş birliğinden büyük bir sakındırma vardır",
+     "tr": "«Burada iyilik ve takvâ üzere yardımlaşmaya çok büyük bir teşvikte bulunulmakta, buna karşın günah ve düşmanlık üzerinde yardımlaşmak da sert bir şekilde yasaklanmaktadır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "İyilik ve takva hususunda",
-       "source": "quran:5:2",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      },
-      {
-       "kind": "human",
-       "text": "Günah ve düşmanlık hususunda",
-       "source": "quran:5:2",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "Burada iyilik ve takvâ üzere yardımlaşmaya çok büyük bir teşvikte bulunulmakta, buna karşın günah ve düşmanlık üzerinde yardımlaşmak da sert bir şekilde yasaklanmaktadır.",
+       "source": "saadi:4:85",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -5353,7 +5793,16 @@
     "easy.2": {
      "tr": "Bundan sonra onlara ikramından ve cömertliğinden ne verdiğini sorma.",
      "basis": {
-      "tr": "Bundan sonra Rablerinin onlara ikramından ve cömertliğinden ne verdiğini ve ihsanından ve lütfundan neyle desteklediğini sorma"
+      "tr": "«“Kudret sahibi Melîk’in katında, hak meclisindedirler.” Artık bundan sonra Rablerinin lütuf ve ihsanından onlara neler vereceğini, onlara neleri bağışlayacağını sorma gitsin!»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "“Kudret sahibi Melîk’in katında, hak meclisindedirler.” Artık bundan sonra Rablerinin lütuf ve ihsanından onlara neler vereceğini, onlara neleri bağışlayacağını sorma gitsin!",
+        "source": "saadi:54:55",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -5363,7 +5812,16 @@
      "tr": "Ve bütün yukarı ve aşağı âlem O'nundur; hepsi kul, mülk ve O'na muhtaç olmaya mecburdur"
     },
     "deep.3": {
-     "tr": "Allah bizi onlardan kılsın ve bizdeki kötülük yüzünden yanındaki hayırdan bizi mahrum etmesin."
+     "tr": "«Allah bizleri bu mükâfatlara nail olacaklardan kılsın. Bizim kötülüklerimiz sebebi ile O’nun nezdindeki iyiliklerden bizi mahrum kılmasın.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah bizleri bu mükâfatlara nail olacaklardan kılsın. Bizim kötülüklerimiz sebebi ile O’nun nezdindeki iyiliklerden bizi mahrum kılmasın.",
+       "source": "saadi:54:55",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.5": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -5382,7 +5840,16 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Sonra kendisinin onların mevlâsı ve yardımcısı olduğunu bildirdi; bunda onlara bunun haberi ve işlerini lütfuyla üstleneceğine, onları çeşitli kötülüklerden koruyacağına dair müjde vardır."
+     "tr": "«Daha sonra Yüce Allah bizzat kendisinin mü’minlerin dost ve yardımcısı olduğunu haber vermektedir. Bu buyruk onlara bu gerçeği bildirdiği gibi, mü’minlerin işlerini lütfu ile üzerine alanın ve onları çeşitli şerlerden koruyacak olanın kendisi olduğuna dair bir müjdeyi de içermektedir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Daha sonra Yüce Allah bizzat kendisinin mü’minlerin dost ve yardımcısı olduğunu haber vermektedir. Bu buyruk onlara bu gerçeği bildirdiği gibi, mü’minlerin işlerini lütfu ile üzerine alanın ve onları çeşitli şerlerden koruyacak olanın kendisi olduğuna dair bir müjdeyi de içermektedir.",
+       "source": "saadi:3:150",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Sonra onlara kendisine itaat etmelerini, O'nu mevlâ edinmelerini, O'ndan yardım istemelerini ve O'na tevekkül etmelerini emretti ve buyurdu: «Halbuki sizin mevlanız/yardımcınız Allah’tır. O, yardımcıların en hayırlısıdır.»",
@@ -5662,19 +6129,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "O'nun sözü: «Hepsinin sonrasında (herşeye )varis olanlar da bizleriz», O'nun şu sözünde olduğu gibi: «Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.»",
+     "tr": "«“Yeryüzüne) vâris olacaklar da biziz.” Buyruğu, Allah’ın: “Yeryüzüne ve üzerindekilere elbet biz mirasçı oluruz ve onlar yalnız bize döndürülürler.” (Meryem, 19/40) buyruğunu andırmaktadır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Hepsinin sonrasında (herşeye )varis olanlar da bizleriz",
-       "source": "quran:15:23",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      },
-      {
-       "kind": "human",
-       "text": "Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.",
-       "source": "quran:19:40",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Yeryüzüne) vâris olacaklar da biziz.” Buyruğu, Allah’ın: “Yeryüzüne ve üzerindekilere elbet biz mirasçı oluruz ve onlar yalnız bize döndürülürler.” (Meryem, 19/40) buyruğunu andırmaktadır.",
+       "source": "saadi:15:23",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -5745,7 +6207,16 @@
       }
      ],
      "basis": {
-      "tr": "yani: kalanların en hayırlısı ve benden sonra hayırla halef olanların en hayırlısı; ve Sen kullarına benden daha merhametlisin"
+      "tr": "«“Sen varislerin en hayırlısısın.” Sen baki kalacakların, benim arkamdan hayrı sürdüreceklerin en hayırlısısın ve sen kullarına benden daha merhametlisin.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "“Sen varislerin en hayırlısısın.” Sen baki kalacakların, benim arkamdan hayrı sürdüreceklerin en hayırlısısın ve sen kullarına benden daha merhametlisin.",
+        "source": "saadi:21:89",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -5755,7 +6226,16 @@
      "tr": "eceli yaklaşınca, kendisinden sonra Allah'a davette ve Allah'ın kullarına nasihatte yerini alacak kimsenin bulunmamasından korkmuş olduğu"
     },
     "deep.3": {
-     "tr": "ve bu, Allah için zor ve imkânsız değildir"
+     "tr": "«Bu, Allah için zor ve imkânsız bir şey değildir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bu, Allah için zor ve imkânsız bir şey değildir.",
+       "source": "saadi:15:23",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.5": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -5785,7 +6265,16 @@
      ]
     },
     "meaning.1": {
-     "tr": "Yüce Allah fazlı geniş ve sıfatları büyük olandır; sizin gizlilerinizi ve niyetlerinizi bilir."
+     "tr": "«Ayrıca yüce Rabb’imiz Vasi’dir, yani lütfu geniş ve sıfatları azametli olandır. Sizin gizlediklerinizi ve niyetlerinizi çok iyi bilendir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Ayrıca yüce Rabb’imiz Vasi’dir, yani lütfu geniş ve sıfatları azametli olandır. Sizin gizlediklerinizi ve niyetlerinizi çok iyi bilendir.",
+       "source": "saadi:2:115",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Wāsiʿ: O'nun sıfatları o kadar geniştir ki, hadisin sözleriyle, «Seni lâyık olduğun şekilde sena etmekten (övmekten) acizim».",
@@ -5822,13 +6311,14 @@
      }
     },
     "deep.1": {
-     "tr": "«Allah’ın ihsanı geniştir» yani: fazlı çok, rahmeti geniş; rahmeti ve ihsanı ilminin ulaştığı yere kadar ulaşır.",
+     "tr": "«“Şüphesiz Allah Vâsi’dir” Lütfu pek çok, rahmeti pek bol olandır. O’nun rahmet ve ihsanı, ilminin ulaştığı her yere ulaşmıştır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Allah’ın ihsanı geniştir",
-       "source": "quran:4:130",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Şüphesiz Allah Vâsi’dir” Lütfu pek çok, rahmeti pek bol olandır. O’nun rahmet ve ihsanı, ilminin ulaştığı her yere ulaşmıştır.",
+       "source": "saadi:4:130",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -5875,7 +6365,16 @@
     "easy.2": {
      "tr": "Ve kim O'na tövbe ederse onu bağışlar ve onu sever.",
      "basis": {
-      "tr": "böylece günah ehlinin Allah'a tövbe edip döndüklerinde günahlarını bağışladığına ve onları sevdiğine delâlet etsin"
+      "tr": "«Zira bu, günah işleyen kimselerin tevbe edip Allah’a dönmeleri halinde O’nun, onların günahlarını bağışlayacağını ve onları seveceğini göstermektedir.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Zira bu, günah işleyen kimselerin tevbe edip Allah’a dönmeleri halinde O’nun, onların günahlarını bağışlayacağını ve onları seveceğini göstermektedir.",
+        "source": "saadi:85:14",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -5888,7 +6387,16 @@
      "tr": "Böylece kulun Rabbine sevgisi, Rabbinden gelen iki sevgiyle kuşatılmıştır"
     },
     "deep.4": {
-     "tr": "Bu yüzden O'nun sevgisi kulluğun aslıdır ve bütün sevgilerin önüne geçen, onlara galip gelen sevgidir"
+     "tr": "«Bundan dolayı O’nu sevmek, kulluğun temelidir. Bu muhabbet, bütün sevgilerin önüne geçen ve hepsini geride bırakan bir muhabbettir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bundan dolayı O’nu sevmek, kulluğun temelidir. Bu muhabbet, bütün sevgilerin önüne geçen ve hepsini geride bırakan bir muhabbettir.",
+       "source": "saadi:85:14",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.5": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -6257,7 +6765,16 @@
      "tr": "Sonra onlara hüküm, tasarruf, meşiet ve mülkün hepsinin Allah'a ait olduğunu bildirdi"
     },
     "deep.4": {
-     "tr": "çünkü hüküm yalnız Allah'a aittir; O, emreden, yasaklayan, şeriatlar koyan ve hükümler tespit edendir"
+     "tr": "«Çünkü: “Hüküm ancak Allah’ındır.” Yalnız O’nundur. Emreden, yasak koyan, şeriat belirleyen, hükümleri koyan yalnızca O’dur.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Çünkü: “Hüküm ancak Allah’ındır.” Yalnız O’nundur. Emreden, yasak koyan, şeriat belirleyen, hükümleri koyan yalnızca O’dur.",
+       "source": "saadi:12:40",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.5": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",
@@ -6380,13 +6897,14 @@
      "tr": "Bundan daha özel olan, seçkin kullarını kalplerini, ruhlarını ve ahlâklarını ıslah ederek terbiye etmesidir; bu yüzden bu celîl isimle O'na çok dua ederler; çünkü O'ndan bu özel terbiyeyi isterler"
     },
     "meaning.2": {
-     "tr": "«âlemlerin Rabbi»: Ar-Rabb, bütün âlemleri, yani Allah'tan başka her şeyi, onları yaratmasıyla, onlara aletleri hazırlamasıyla ve büyük nimetler vermesiyle terbiye eden Zât'tır",
+     "tr": "«“Âlemlerin Rabbi” Rab; bütün âlemlerin -ki âlem Allah’ın dışındaki her şeydir- mürebbisi/terbiye edicisidir. O, onları yaratmış, birtakım aletler ile donatmış ve onlara kaybedecek olurlarsa varlıklarının devamına imkân bulamayacakları büyük nimetler bağışlamıştır.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "âlemlerin Rabbi",
-       "source": "quran:1:2",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Âlemlerin Rabbi” Rab; bütün âlemlerin -ki âlem Allah’ın dışındaki her şeydir- mürebbisi/terbiye edicisidir. O, onları yaratmış, birtakım aletler ile donatmış ve onlara kaybedecek olurlarsa varlıklarının devamına imkân bulamayacakları büyük nimetler bağışlamıştır.",
+       "source": "saadi:1:2",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -6439,10 +6957,28 @@
      }
     },
     "deep.2": {
-     "tr": "Yüce Allah'ın yaratılmışlarını terbiyesi iki türlüdür: genel ve özel. Genel olan: onları yaratması, onlara rızık vermesi ve onları maslahatlarının bulunduğu şeye hidayet etmesidir"
+     "tr": "«Yüce Allah’ın yarattıklarını (Rab olarak) terbiye etmesi, genel ve özel olmak üzere iki türlüdür: Genel terbiye O’nun bütün mahlûkatı yaratmış olması, onlara rızık ihsan etmesi ve onlara dünyada kalmalarını sağlayan maslahat ve menfaatlerinin yolunu göstermesidir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yüce Allah’ın yarattıklarını (Rab olarak) terbiye etmesi, genel ve özel olmak üzere iki türlüdür: Genel terbiye O’nun bütün mahlûkatı yaratmış olması, onlara rızık ihsan etmesi ve onlara dünyada kalmalarını sağlayan maslahat ve menfaatlerinin yolunu göstermesidir.",
+       "source": "saadi:1:2",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.3": {
-     "tr": "Özel olan ise: velî kullarını terbiye etmesidir; onları imanla terbiye eder, ona muvaffak kılar ve onlar için onu kemale erdirir"
+     "tr": "«Özel terbiye ise dostlarına yönelik terbiyedir. Onları iman ile terbiye eder, imana muvaffak kılar ve imanlaırnı kemâle erdirir.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Özel terbiye ise dostlarına yönelik terbiyedir. Onları iman ile terbiye eder, imana muvaffak kılar ve imanlaırnı kemâle erdirir.",
+       "source": "saadi:1:2",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.4": {
      "tr": "Ve onlar buna karşılık bütün ibadeti yalnız O'na halis kılarak O'na şükrederler"
@@ -6600,7 +7136,16 @@
      "tr": "Kul Rabbini överek Subhân Allah, ya da Takaddes Allah, ya da Teâlâ Allah ve benzerlerini söylediğinde, O'nu her noksandan salim olmakla ve her kemali isbat etmekle övmüş olur"
     },
     "deep.4": {
-     "tr": "Yüce Allah, O'nu anmayı, O'na ibadeti, celâli karşısında boyun eğmeyi ve azameti karşısında alçak gönüllü olmayı kapsayan tesbihi emreder"
+     "tr": "«Yüce Allah tesbih edilmesini emretmektedir ki bu da zikrini, ibadetini, celâli ve azameti önünde saygı ile boyun eğmeyi, büyüklüğü karşısında itaat ile boyun bükmeyi ihtiva eder.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yüce Allah tesbih edilmesini emretmektedir ki bu da zikrini, ibadetini, celâli ve azameti önünde saygı ile boyun eğmeyi, büyüklüğü karşısında itaat ile boyun bükmeyi ihtiva eder.",
+       "source": "saadi:87:1",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.5": {
      "tr": "Allah'a, kemaline ve celâline delâlet eden yüce sıfatlarıyla dua etmek müstehaptır."
@@ -7265,13 +7810,14 @@
      ]
     },
     "meaning.1": {
-     "tr": "«Zira o bana çok merhamet edip lütfeder» yani: halime karşı merhametli ve şefkatli, bana ilgi gösteren",
+     "tr": "«“Çünkü Rabbim gerçekten bana karşı lütufkârdır.” Bana çok merhametli ve şefkatlidir, halimle yakından ilgilenir.»",
+     "human": true,
      "quotes": [
       {
        "kind": "human",
-       "text": "Zira o bana çok merhamet edip lütfeder",
-       "source": "quran:19:47",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       "text": "“Çünkü Rabbim gerçekten bana karşı lütufkârdır.” Bana çok merhametli ve şefkatlidir, halimle yakından ilgilenir.",
+       "source": "saadi:19:47",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
       }
      ]
     },
@@ -7284,7 +7830,16 @@
     "easy.1": {
      "tr": "İbrahim aleyhisselam bunu, babasına Allah'a onun için hidayet ve mağfiret duası edeceğine söz verirken söyledi.",
      "basis": {
-      "tr": "yani: senin için Allah'a hidayet ve mağfiret duası etmeye devam edeceğim; seni, kendisiyle mağfiret hâsıl olan İslâm'a hidayet etsin diye"
+      "tr": "«“Ben Rabbimden senin için mağfiret isteyeceğim.” Yani Allah’ın kendisi sebebiyle mağfiretin gerçekleşeceği İslâm dinine hidâyet bulman için, hidâyet ve mağfirete nail olman için Allah’a dua edip duracağım.»",
+      "human": true,
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "“Ben Rabbimden senin için mağfiret isteyeceğim.” Yani Allah’ın kendisi sebebiyle mağfiretin gerçekleşeceği İslâm dinine hidâyet bulman için, hidâyet ve mağfirete nail olman için Allah’a dua edip duracağım.",
+        "source": "saadi:19:47",
+        "translator": "QuranEnc turkish_saadi 1.0.0"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -7294,7 +7849,16 @@
      }
     },
     "deep.1": {
-     "tr": "Böylece Halîl ona, cahiller hitap ettiğinde Rahmân'ın kullarının cevabıyla cevap verdi: ona sövmedi, bilakis sabretti ve babasına hoşlanmayacağı şeyle karşılık vermedi"
+     "tr": "«İbrahim aleyhisselam ise cahillerle hitap esnasında Rahmân’ın iyi kullarının üslûbuyla ona cevap verdi. Ona hakaret etmedi, aksine sabretti.»",
+     "human": true,
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "İbrahim aleyhisselam ise cahillerle hitap esnasında Rahmân’ın iyi kullarının üslûbuyla ona cevap verdi. Ona hakaret etmedi, aksine sabretti.",
+       "source": "saadi:19:47",
+       "translator": "QuranEnc turkish_saadi 1.0.0"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Ve Allah bize İbrahim'in dinine uymayı emretti; onun dinine uymanın bir kısmı da onun Allah'a davetteki yolunu, ilim, hikmet, yumuşaklık ve kolaylık yoluyla izlemektir"
