@@ -2817,6 +2817,424 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3059:benefits",
+   "hadith": "3059",
+   "field": "benefits",
+   "ar": [
+    "بيان شفقة النبي -صلى الله عليه وسلم- على أصحابه.",
+    "وجوب الرحلة في طلب العلم، إن لم يتهيَّأ للإنسان في بلده.",
+    "من أراد العلم فعليه بالبحث عنه، والصبر على تحصيله، ومفارقة الأهل والأحبة من أجل الوصول إليه.",
+    "الشباب أقوى على حمل العلم والرحلة إليه.",
+    "وجوب الأمر بالمعروف والنهي عن المنكر.",
+    "وجوب تعليم العالم الناس الذين لا يعلمون وتفقيههم في الدين.",
+    "إذا عاد المتعلم إلى قوم هم أقل منه علما وجب عليه تعليمهم.",
+    "للصلوات المفروضة أوقات لا يحصل معرفتها إلا بالتعليم.",
+    "تقديم الأكبر سنا في الإمامة إذا استوى مع غيره في العلم أو كان أعلم منهم.",
+    "القوم يؤمهم أعلمهم بكتاب الله وسنة رسوله، ولكنهم لما كانوا قد تعلموا معا عند رسول الله -صلى الله عليه وسلم- وفي وقت واحد وكانوا جميعا يحرصون على مجلسه لم يبق في الإمامة إلا السن.",
+    "مشروعية الأذان للصلوات.",
+    "أنَّ النبي -صلَّى الله عليه وسلَّم- كان يعَلِّم الناس بالقول وبالفعل.",
+    "استحباب سؤال ولي الأمر أفراد رعيته عن حالهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3059",
+   "sentences": [
+    "தமது தோழர்கள் மீது நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் கொண்டிருந்த இரக்கத்தைத் தெளிவுபடுத்துதல்.",
+    "ஒருவருக்குத் தமது ஊரில் கல்வி கிடைக்காவிட்டால், அதைத் தேடிப் பயணம் செய்வது கடமையாகும்.",
+    "கல்வியை நாடுபவர் அதைத் தேட வேண்டும், அதைப் பெறுவதில் பொறுமை காக்க வேண்டும், அதை அடைவதற்காகக் குடும்பத்தையும் அன்புக்குரியவர்களையும் பிரிய வேண்டும்.",
+    "கல்வியைச் சுமப்பதற்கும் அதற்காகப் பயணிப்பதற்கும் இளைஞர்கள் அதிக வலிமையுடையவர்கள்.",
+    "நன்மையை ஏவுவதும் தீமையைத் தடுப்பதும் கடமையாகும்.",
+    "அறியாத மக்களுக்கு அறிஞர் கற்றுக்கொடுப்பதும் மார்க்கத்தில் அவர்களுக்கு விளக்கம் அளிப்பதும் கடமையாகும்.",
+    "கற்றவர் தம்மை விடக் குறைந்த கல்வியுள்ள மக்களிடம் திரும்பினால் அவர்களுக்குக் கற்றுக்கொடுப்பது அவர் மீது கடமையாகும்.",
+    "கடமையான தொழுகைகளுக்குக் கற்றுக்கொள்வதன் மூலமே தவிர அறிய முடியாத நேரங்கள் உள்ளன.",
+    "கல்வியில் மற்றவர்களுடன் சமமாக இருந்தால் அல்லது அவர்களை விட அதிகம் அறிந்தவராக இருந்தால், இமாமத்தில் வயதில் மூத்தவரை முற்படுத்துதல்.",
+    "அல்லாஹ்வின் வேதத்தையும் அவனது தூதரின் சுன்னாவையும் அதிகம் அறிந்தவரே மக்களுக்கு இமாமத் செய்வார்; ஆனால் அவர்கள் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களிடம் ஒரே நேரத்தில் ஒன்றாகக் கற்று, அனைவரும் அவர்களின் சபையில் ஆர்வம் கொண்டிருந்ததால், இமாமத்தில் வயதைத் தவிர வேறெதுவும் மீதமிருக்கவில்லை.",
+    "தொழுகைகளுக்காக அதான் கூறுவது மார்க்கத்தில் உள்ளதாகும்.",
+    "நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் சொல்லாலும் செயலாலும் மக்களுக்குக் கற்றுக்கொடுத்து வந்தார்கள்.",
+    "ஆட்சியாளர் தமது குடிமக்களிடம் அவர்களின் நிலை பற்றிக் கேட்டறிவது விரும்பத்தக்கது."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "text": [
+    "தமது தோழர்கள் மீது நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் கொண்டிருந்த இரக்கத்தைத் தெளிவுபடுத்துதல்.",
+    "ஒருவருக்குத் தமது ஊரில் கல்வி கிடைக்காவிட்டால், அதைத் தேடிப் பயணம் செய்வது கடமையாகும்.",
+    "கல்வியை நாடுபவர் அதைத் தேட வேண்டும், அதைப் பெறுவதில் பொறுமை காக்க வேண்டும், அதை அடைவதற்காகக் குடும்பத்தையும் அன்புக்குரியவர்களையும் பிரிய வேண்டும்.",
+    "கல்வியைச் சுமப்பதற்கும் அதற்காகப் பயணிப்பதற்கும் இளைஞர்கள் அதிக வலிமையுடையவர்கள்.",
+    "நன்மையை ஏவுவதும் தீமையைத் தடுப்பதும் கடமையாகும்.",
+    "அறியாத மக்களுக்கு அறிஞர் கற்றுக்கொடுப்பதும் மார்க்கத்தில் அவர்களுக்கு விளக்கம் அளிப்பதும் கடமையாகும்.",
+    "கற்றவர் தம்மை விடக் குறைந்த கல்வியுள்ள மக்களிடம் திரும்பினால் அவர்களுக்குக் கற்றுக்கொடுப்பது அவர் மீது கடமையாகும்.",
+    "கடமையான தொழுகைகளுக்குக் கற்றுக்கொள்வதன் மூலமே தவிர அறிய முடியாத நேரங்கள் உள்ளன.",
+    "கல்வியில் மற்றவர்களுடன் சமமாக இருந்தால் அல்லது அவர்களை விட அதிகம் அறிந்தவராக இருந்தால், இமாமத்தில் வயதில் மூத்தவரை முற்படுத்துதல்.",
+    "அல்லாஹ்வின் வேதத்தையும் அவனது தூதரின் சுன்னாவையும் அதிகம் அறிந்தவரே மக்களுக்கு இமாமத் செய்வார்; ஆனால் அவர்கள் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களிடம் ஒரே நேரத்தில் ஒன்றாகக் கற்று, அனைவரும் அவர்களின் சபையில் ஆர்வம் கொண்டிருந்ததால், இமாமத்தில் வயதைத் தவிர வேறெதுவும் மீதமிருக்கவில்லை.",
+    "தொழுகைகளுக்காக அதான் கூறுவது மார்க்கத்தில் உள்ளதாகும்.",
+    "நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் சொல்லாலும் செயலாலும் மக்களுக்குக் கற்றுக்கொடுத்து வந்தார்கள்.",
+    "ஆட்சியாளர் தமது குடிமக்களிடம் அவர்களின் நிலை பற்றிக் கேட்டறிவது விரும்பத்தக்கது."
+   ],
+   "backSentences": [
+    "Explaining the compassion of the Prophet, peace and blessings of Allah be upon him, for his Companions.",
+    "The obligation of travelling in search of knowledge, if it is not available to a person in his own land.",
+    "Whoever wants knowledge must search for it, be patient in acquiring it, and leave family and loved ones in order to reach it.",
+    "Young people are stronger in carrying knowledge and in travelling for it.",
+    "The obligation of enjoining good and forbidding evil.",
+    "The obligation of the scholar to teach people who do not know and to give them understanding of the religion.",
+    "If the learner returns to people who have less knowledge than he, it is obligatory on him to teach them.",
+    "The obligatory prayers have times that can only be known by being taught.",
+    "Putting forward the eldest in leading the prayer if he is equal to others in knowledge or more knowledgeable than them.",
+    "People are led in prayer by the one who knows the Book of Allah and the Sunnah of His Messenger best; but since they had learned together with the Messenger of Allah, peace and blessings of Allah be upon him, at the same time, and all were keen on his gathering, nothing remained for the imamate but age.",
+    "The legitimacy of the call to prayer for the prayers.",
+    "That the Prophet, peace and blessings of Allah be upon him, used to teach people by word and deed.",
+    "The recommendation of the ruler's asking the individuals under his care about their condition."
+   ],
+   "backTranslation": "Explaining the compassion of the Prophet, peace and blessings of Allah be upon him, for his Companions. The obligation of travelling in search of knowledge, if it is not available to a person in his own land. Whoever wants knowledge must search for it, be patient in acquiring it, and leave family and loved ones in order to reach it. Young people are stronger in carrying knowledge and in travelling for it. The obligation of enjoining good and forbidding evil. The obligation of the scholar to teach people who do not know and to give them understanding of the religion. If the learner returns to people who have less knowledge than he, it is obligatory on him to teach them. The obligatory prayers have times that can only be known by being taught. Putting forward the eldest in leading the prayer if he is equal to others in knowledge or more knowledgeable than them. People are led in prayer by the one who knows the Book of Allah and the Sunnah of His Messenger best; but since they had learned together with the Messenger of Allah, peace and blessings of Allah be upon him, at the same time, and all were keen on his gathering, nothing remained for the imamate but age. The legitimacy of the call to prayer for the prayers. That the Prophet, peace and blessings of Allah be upon him, used to teach people by word and deed. The recommendation of the ruler's asking the individuals under his care about their condition.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3065:sharh",
+   "hadith": "3065",
+   "field": "sharh",
+   "ar": "قَدِمَ النبي صلى الله عليه وسلم مكة في حجة الوداع ومعه هديه وقدم علي بن أبى طالب رضي الله عنه من اليمن، ومعه هدي، وبما أنها صدقة للفقراء والمساكين، فليس لمهديها حق التصرف بها، أو بشيء منها على طريقة المعاوضة، فقد نهاه أن يعطي جازرها منها، معاوضة له على عمله، وإنما أعطاه أجرته من غير لحمها وجلودها وأجلتها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3065",
+   "sentences": [
+    "விடைபெறும் ஹஜ்ஜில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தமது பலிப்பிராணிகளுடன் மக்காவுக்கு வந்தார்கள்; அலீ இப்னு அபீ தாலிப் ரழியல்லாஹு அன்ஹு அவர்களும் பலிப்பிராணிகளுடன் யமனிலிருந்து வந்தார்கள்; அது ஏழைகளுக்கும் வறியோருக்குமான தர்மம் என்பதால், அதை அளித்தவருக்கு அதிலோ அதில் எதிலுமோ பரிவர்த்தனை முறையில் கையாள உரிமையில்லை; எனவே அதை அறுப்பவருக்கு அவரது வேலைக்குப் பதிலாக அதிலிருந்து எதையும் கொடுக்க வேண்டாம் என்று அவர்கள் தடுத்தார்கள்; அதன் இறைச்சி, தோல்கள், போர்வைகள் அல்லாதவற்றிலிருந்தே அவருக்குக் கூலியைக் கொடுத்தார்கள்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "விடைபெறும் ஹஜ்ஜில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தமது பலிப்பிராணிகளுடன் மக்காவுக்கு வந்தார்கள்; அலீ இப்னு அபீ தாலிப் ரழியல்லாஹு அன்ஹு அவர்களும் பலிப்பிராணிகளுடன் யமனிலிருந்து வந்தார்கள்; அது ஏழைகளுக்கும் வறியோருக்குமான தர்மம் என்பதால், அதை அளித்தவருக்கு அதிலோ அதில் எதிலுமோ பரிவர்த்தனை முறையில் கையாள உரிமையில்லை; எனவே அதை அறுப்பவருக்கு அவரது வேலைக்குப் பதிலாக அதிலிருந்து எதையும் கொடுக்க வேண்டாம் என்று அவர்கள் தடுத்தார்கள்; அதன் இறைச்சி, தோல்கள், போர்வைகள் அல்லாதவற்றிலிருந்தே அவருக்குக் கூலியைக் கொடுத்தார்கள்.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, came to Makkah in the Farewell Hajj with his sacrificial animals, and Ali ibn Abi Talib, may Allah be pleased with him, came from Yemen with sacrificial animals; and since they are charity for the poor and the needy, the one who offers them has no right to dispose of them or of anything of them by way of exchange; so he forbade him to give its butcher any of it as payment for his work, and he only gave him his wage from other than its meat, its hides and its coverings."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, came to Makkah in the Farewell Hajj with his sacrificial animals, and Ali ibn Abi Talib, may Allah be pleased with him, came from Yemen with sacrificial animals; and since they are charity for the poor and the needy, the one who offers them has no right to dispose of them or of anything of them by way of exchange; so he forbade him to give its butcher any of it as payment for his work, and he only gave him his wage from other than its meat, its hides and its coverings.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3065:benefits",
+   "hadith": "3065",
+   "field": "benefits",
+   "ar": [
+    "مشروعية الهدي، وأنه من فعل النبي -صلى الله عليه وسلم-.",
+    "الأفضل كونه كثيرًا، عظيم النفع، فقد أهدى النبي -صلى الله عليه وسلم- مائة بدنة.",
+    "الأفضل أن يتصدق بها، وبما يتبعها، من جلود وأجلة، وله أن يأكل من هدي التطوع وما أهداه في الحج بأنواعه الثلث فأقل.",
+    "لا يعطى الجزار من الهدي شيئًا على سبيل المعاوضة والأجرة، أما إذا أعطي أجرته كاملة، ثم تصدق عليه صاحبها -إذا كان فقيرًا- فلا بأس.",
+    "جواز التوكيل في ذبحها والتصدق بها.",
+    "منع بيع شيء من الهدي كما يُمنع أن يجعل شيء من لحمها أجرة للجزار.",
+    "فضل علي بن أبي طالب -رضي الله عنه-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3065",
+   "sentences": [
+    "ஹத்யு (பலிப்பிராணி) மார்க்கத்தில் உள்ளதாகும்; அது நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களின் செயல்களில் உள்ளதாகும்.",
+    "அது அதிகமாகவும் பெரும் பயனுள்ளதாகவும் இருப்பதே சிறந்தது; ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நூறு ஒட்டகங்களைப் பலியிட்டார்கள்.",
+    "அதையும் அதைத் தொடர்ந்து வரும் தோல்களையும் போர்வைகளையும் தர்மம் செய்வதே சிறந்தது; உபரியான பலியிலிருந்தும், ஹஜ்ஜில் அதன் மூன்று வகைகளிலும் அவர் பலியிட்டதிலிருந்தும் மூன்றில் ஒரு பங்கு அல்லது அதைவிடக் குறைவாக அவர் உண்ணலாம்.",
+    "«لا يعطى الجزار» பலிப்பிராணியிலிருந்து பரிவர்த்தனையாகவோ கூலியாகவோ எதுவும்; ஆனால் அவருக்கு முழுக் கூலியும் கொடுக்கப்பட்ட பின், அவர் ஏழையாக இருந்தால் அதன் உரிமையாளர் அவருக்குத் தர்மம் செய்வதில் தவறில்லை.",
+    "அதை அறுப்பதற்கும் தர்மம் செய்வதற்கும் பிரதிநிதியை நியமிப்பது ஆகுமானது.",
+    "அதன் இறைச்சியில் எதையும் அறுப்பவரின் கூலியாக ஆக்குவது தடுக்கப்பட்டது போலவே, பலிப்பிராணியில் எதையும் விற்பதும் தடுக்கப்பட்டுள்ளது.",
+    "அலீ இப்னு அபீ தாலிப் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பு."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "ஹத்யு (பலிப்பிராணி) மார்க்கத்தில் உள்ளதாகும்; அது நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களின் செயல்களில் உள்ளதாகும்.",
+    "அது அதிகமாகவும் பெரும் பயனுள்ளதாகவும் இருப்பதே சிறந்தது; ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் நூறு ஒட்டகங்களைப் பலியிட்டார்கள்.",
+    "அதையும் அதைத் தொடர்ந்து வரும் தோல்களையும் போர்வைகளையும் தர்மம் செய்வதே சிறந்தது; உபரியான பலியிலிருந்தும், ஹஜ்ஜில் அதன் மூன்று வகைகளிலும் அவர் பலியிட்டதிலிருந்தும் மூன்றில் ஒரு பங்கு அல்லது அதைவிடக் குறைவாக அவர் உண்ணலாம்.",
+    "«لا يعطى الجزار» பலிப்பிராணியிலிருந்து பரிவர்த்தனையாகவோ கூலியாகவோ எதுவும்; ஆனால் அவருக்கு முழுக் கூலியும் கொடுக்கப்பட்ட பின், அவர் ஏழையாக இருந்தால் அதன் உரிமையாளர் அவருக்குத் தர்மம் செய்வதில் தவறில்லை.",
+    "அதை அறுப்பதற்கும் தர்மம் செய்வதற்கும் பிரதிநிதியை நியமிப்பது ஆகுமானது.",
+    "அதன் இறைச்சியில் எதையும் அறுப்பவரின் கூலியாக ஆக்குவது தடுக்கப்பட்டது போலவே, பலிப்பிராணியில் எதையும் விற்பதும் தடுக்கப்பட்டுள்ளது.",
+    "அலீ இப்னு அபீ தாலிப் ரழியல்லாஹு அன்ஹு அவர்களின் சிறப்பு."
+   ],
+   "backSentences": [
+    "The legitimacy of the sacrificial offering, and that it is among the acts of the Prophet, peace and blessings of Allah be upon him.",
+    "It is better that it be plentiful and of great benefit, for the Prophet, peace and blessings of Allah be upon him, offered a hundred camels.",
+    "It is better to give it in charity together with what goes with it of hides and coverings; and he may eat of the voluntary offering and of what he offered in Hajj in its three kinds a third or less.",
+    "«لا يعطى الجزار» anything of the offering by way of exchange and wage; but if he is given his full wage, and then its owner gives him charity, if he is poor, there is no harm.",
+    "The permissibility of appointing an agent to slaughter it and give it in charity.",
+    "The prohibition of selling anything of the offering, just as it is prohibited to make anything of its meat the butcher's wage.",
+    "The merit of Ali ibn Abi Talib, may Allah be pleased with him."
+   ],
+   "backTranslation": "The legitimacy of the sacrificial offering, and that it is among the acts of the Prophet, peace and blessings of Allah be upon him. It is better that it be plentiful and of great benefit, for the Prophet, peace and blessings of Allah be upon him, offered a hundred camels. It is better to give it in charity together with what goes with it of hides and coverings; and he may eat of the voluntary offering and of what he offered in Hajj in its three kinds a third or less. «لا يعطى الجزار» anything of the offering by way of exchange and wage; but if he is given his full wage, and then its owner gives him charity, if he is poor, there is no harm. The permissibility of appointing an agent to slaughter it and give it in charity. The prohibition of selling anything of the offering, just as it is prohibited to make anything of its meat the butcher's wage. The merit of Ali ibn Abi Talib, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا يعطى الجزار"
+   ],
+   "keptMore": [
+    {
+     "ar": "لا يعطى الجزار",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3069:sharh",
+   "hadith": "3069",
+   "field": "sharh",
+   "ar": "في الحديث أنَّ أكرم الناس من حيث النسب والمعادن والأصول، هم الخيار في الجاهلية، لكن بشرط إذا فقهوا، فمثلا بنو هاشم من المعروف هم خيار قريش في الإسلام، لكن بشرط أن يفقهوا في دين الله، وأن يتعلموا أحكامه، فإن لم يحصل لهم الفقه في الدين، فإنَّ شَرَف النَّسب لا يشفع لصاحبه، وإن عَلاَ نسبه وكان من خيار العرب نسبا ومعدِنا، فإنَّه ليس مِن أكرم الخلق عند الله، وليس مِن خيار الخلق، وعليه فالإنسان يشرف بنسبه، لكن بشرط الفقه في الدين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3069",
+   "sentences": [
+    "வம்சம், மூலம், வேர்கள் ஆகியவற்றின் அடிப்படையில் மக்களில் மிகவும் கண்ணியமானவர்கள் «الخيار في الجاهلية» ஆவர், ஆனால் அவர்கள் விளங்கிக்கொண்டால் என்ற நிபந்தனையுடன் என்று ஹதீஸில் உள்ளது; உதாரணமாக, பனூ ஹாஷிம் இஸ்லாம் மார்க்கத்தில் குறைஷிகளில் சிறந்தவர்கள் என்பது அறியப்பட்டதே; ஆனால் அவர்கள் அல்லாஹ்வின் மார்க்கத்தை விளங்கி அதன் சட்டங்களைக் கற்க வேண்டும் என்ற நிபந்தனையுடன்; மார்க்கத்தில் விளக்கம் அவர்களுக்குக் கிடைக்கவில்லையென்றால், அவரது வம்சம் உயர்ந்ததாகவும் வம்சத்திலும் மூலத்திலும் அரபுகளில் சிறந்தவர்களில் ஒருவராகவும் இருந்தாலும், வம்சச் சிறப்பு அதன் உரிமையாளருக்குப் பரிந்துரைக்காது; அவர் அல்லாஹ்விடம் படைப்புகளில் மிகவும் கண்ணியமானவர்களில் ஒருவர் அல்லர், படைப்புகளில் சிறந்தவர்களில் ஒருவருமல்லர்; எனவே மனிதன் தனது வம்சத்தால் கண்ணியம் பெறுகிறான், ஆனால் மார்க்கத்தில் விளக்கம் என்ற நிபந்தனையுடன்."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "வம்சம், மூலம், வேர்கள் ஆகியவற்றின் அடிப்படையில் மக்களில் மிகவும் கண்ணியமானவர்கள் «الخيار في الجاهلية» ஆவர், ஆனால் அவர்கள் விளங்கிக்கொண்டால் என்ற நிபந்தனையுடன் என்று ஹதீஸில் உள்ளது; உதாரணமாக, பனூ ஹாஷிம் இஸ்லாம் மார்க்கத்தில் குறைஷிகளில் சிறந்தவர்கள் என்பது அறியப்பட்டதே; ஆனால் அவர்கள் அல்லாஹ்வின் மார்க்கத்தை விளங்கி அதன் சட்டங்களைக் கற்க வேண்டும் என்ற நிபந்தனையுடன்; மார்க்கத்தில் விளக்கம் அவர்களுக்குக் கிடைக்கவில்லையென்றால், அவரது வம்சம் உயர்ந்ததாகவும் வம்சத்திலும் மூலத்திலும் அரபுகளில் சிறந்தவர்களில் ஒருவராகவும் இருந்தாலும், வம்சச் சிறப்பு அதன் உரிமையாளருக்குப் பரிந்துரைக்காது; அவர் அல்லாஹ்விடம் படைப்புகளில் மிகவும் கண்ணியமானவர்களில் ஒருவர் அல்லர், படைப்புகளில் சிறந்தவர்களில் ஒருவருமல்லர்; எனவே மனிதன் தனது வம்சத்தால் கண்ணியம் பெறுகிறான், ஆனால் மார்க்கத்தில் விளக்கம் என்ற நிபந்தனையுடன்.",
+   "backSentences": [
+    "In the hadith is that the noblest of people in lineage, origins and roots are «الخيار في الجاهلية», but on condition that they understand; for example the Banu Hashim are known to be the best of Quraysh in Islam, but on condition that they understand the religion of Allah and learn its rulings; if they do not attain understanding of the religion, the honour of lineage does not intercede for its owner, even if his lineage is high and he is among the best of the Arabs in lineage and origin; he is not among the noblest of creation with Allah, nor among the best of creation; and so a person is honoured by his lineage, but on condition of understanding the religion."
+   ],
+   "backTranslation": "In the hadith is that the noblest of people in lineage, origins and roots are «الخيار في الجاهلية», but on condition that they understand; for example the Banu Hashim are known to be the best of Quraysh in Islam, but on condition that they understand the religion of Allah and learn its rulings; if they do not attain understanding of the religion, the honour of lineage does not intercede for its owner, even if his lineage is high and he is among the best of the Arabs in lineage and origin; he is not among the noblest of creation with Allah, nor among the best of creation; and so a person is honoured by his lineage, but on condition of understanding the religion.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam"
+   ],
+   "keptArabic": [
+    "الخيار في الجاهلية"
+   ],
+   "keptMore": [
+    {
+     "ar": "الخيار في الجاهلية",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3069:benefits",
+   "hadith": "3069",
+   "field": "benefits",
+   "ar": [
+    "يشرف الإنسان بشرف آبائه وعشيرته إذا كانوا أتقياء، وكان هو على شاكلتهم وطريقتهم.",
+    "أصحاب المروءات ومكارم الأخلاق في الجاهلية هم أصحابها في الإسلام إذا علموا أحكام الشرع.",
+    "النَّسب له أثر في الفضل بالشرط السابق، ولهذا كان بنو هاشم أطيب الناس وأشرفهم نسبا، ومن ثم كان رسول الله -صلى الله عليه وسلَّم- الذي هو أشرف الخلق  من سُلالتِهم، فلولا أنَّ هذا البطن من بني آدم أشرف البطون، ما كان فيه النبي -صلى الله عليه وسلم-، فلا يبعث الرسول إِلاَّ في أشرف البطون وأعلى الأنساب.",
+    "بيَّن الحديث أقسام الناس وشرف انتسابهم وأنسابهم، وأن من الأنساب شريف ومنها دون ذلك.",
+    "شرف النسب يعتبر إذا انضم إليه التقوى والخوف من الله، وإلا فلا.",
+    "الإنسان يكرم ويشرف بتقوى الله -عز وجل-، وأنَّ من كان تقيًّا كان له الخير في الدنيا رفيع الدرجة في الآخرة.",
+    "بيان فضيلة نبي الله يوسف -عليه الصلاة والسلام-، فقد جمع مكارم الأخلاق مع شرف النبوة مع شرف النسب، وانضم إليه شرف العلم بتعبير الرؤيا وتَمَكُّنِه من سياسة التدبير.",
+    "بيان فضل العلم وأنّه أفضل من النسب والحسب والجاه والمال."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3069",
+   "sentences": [
+    "ஒருவரின் தந்தையரும் குலத்தாரும் இறையச்சமுடையவர்களாக இருந்து, அவரும் அவர்களின் வடிவிலும் வழியிலும் இருந்தால், அவர்களின் சிறப்பால் அவர் சிறப்புப் பெறுகிறார்.",
+    "அறியாமைக் காலத்தில் ஆண்மையும் நற்குணங்களும் உடையவர்களாக இருந்தவர்கள், மார்க்கச் சட்டங்களைக் கற்றுக்கொண்டால் இஸ்லாம் மார்க்கத்திலும் அவற்றை உடையவர்களே.",
+    "முந்தைய நிபந்தனையுடன் வம்சத்திற்குச் சிறப்பில் தாக்கம் உண்டு; இதனால்தான் பனூ ஹாஷிம் மக்களில் மிகவும் நல்லவர்களாகவும் வம்சத்தில் மிகவும் சிறந்தவர்களாகவும் இருந்தார்கள்; எனவேதான் படைப்புகளில் மிகச் சிறந்தவரான அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் அவர்களின் வழித்தோன்றலில் இருந்தார்கள்; ஆதமின் மக்களில் இந்தக் கிளை கிளைகளில் மிகச் சிறந்ததாக இல்லாதிருந்தால், நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் அதில் இருந்திருக்க மாட்டார்கள்; ஏனெனில் தூதர் மிகச் சிறந்த கிளைகளிலும் உயர்ந்த வம்சங்களிலும் தவிர அனுப்பப்படுவதில்லை.",
+    "மக்களின் பிரிவுகளையும் அவர்களின் வம்சங்களின் சிறப்பையும், வம்சங்களில் சிறந்தவையும் அதைவிடக் குறைந்தவையும் உள்ளன என்பதையும் ஹதீஸ் தெளிவுபடுத்தியது.",
+    "இறையச்சமும் அல்லாஹ்வைப் பற்றிய பயமும் சேரும்போதுதான் வம்சச் சிறப்பு கருத்தில் கொள்ளப்படும்; இல்லையெனில் இல்லை.",
+    "அஸ்ஸ வஜல்ல ஆகிய அல்லாஹ்வைப் பற்றிய இறையச்சத்தால் மனிதன் கண்ணியமும் சிறப்பும் பெறுகிறான்; இறையச்சமுடையவருக்கு இவ்வுலகில் நன்மையும் மறுமையில் உயர்ந்த அந்தஸ்தும் உண்டு.",
+    "அல்லாஹ்வின் நபி யூஸுஃப் அலைஹிஸ்ஸலாம் அவர்களின் சிறப்பைத் தெளிவுபடுத்துதல்; ஏனெனில் அவர்கள் நற்குணங்களையும் நபித்துவச் சிறப்பையும் வம்சச் சிறப்பையும் ஒன்றிணைத்தார்கள்; கனவுகளுக்கு விளக்கமளிக்கும் கல்வியின் சிறப்பும் நிர்வாகத் திறமையும் அதனுடன் சேர்ந்தன.",
+    "கல்வியின் சிறப்பையும், அது வம்சம், குலப்பெருமை, அந்தஸ்து, செல்வம் ஆகியவற்றை விடச் சிறந்தது என்பதையும் தெளிவுபடுத்துதல்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "ஒருவரின் தந்தையரும் குலத்தாரும் இறையச்சமுடையவர்களாக இருந்து, அவரும் அவர்களின் வடிவிலும் வழியிலும் இருந்தால், அவர்களின் சிறப்பால் அவர் சிறப்புப் பெறுகிறார்.",
+    "அறியாமைக் காலத்தில் ஆண்மையும் நற்குணங்களும் உடையவர்களாக இருந்தவர்கள், மார்க்கச் சட்டங்களைக் கற்றுக்கொண்டால் இஸ்லாம் மார்க்கத்திலும் அவற்றை உடையவர்களே.",
+    "முந்தைய நிபந்தனையுடன் வம்சத்திற்குச் சிறப்பில் தாக்கம் உண்டு; இதனால்தான் பனூ ஹாஷிம் மக்களில் மிகவும் நல்லவர்களாகவும் வம்சத்தில் மிகவும் சிறந்தவர்களாகவும் இருந்தார்கள்; எனவேதான் படைப்புகளில் மிகச் சிறந்தவரான அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் அவர்களின் வழித்தோன்றலில் இருந்தார்கள்; ஆதமின் மக்களில் இந்தக் கிளை கிளைகளில் மிகச் சிறந்ததாக இல்லாதிருந்தால், நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் அதில் இருந்திருக்க மாட்டார்கள்; ஏனெனில் தூதர் மிகச் சிறந்த கிளைகளிலும் உயர்ந்த வம்சங்களிலும் தவிர அனுப்பப்படுவதில்லை.",
+    "மக்களின் பிரிவுகளையும் அவர்களின் வம்சங்களின் சிறப்பையும், வம்சங்களில் சிறந்தவையும் அதைவிடக் குறைந்தவையும் உள்ளன என்பதையும் ஹதீஸ் தெளிவுபடுத்தியது.",
+    "இறையச்சமும் அல்லாஹ்வைப் பற்றிய பயமும் சேரும்போதுதான் வம்சச் சிறப்பு கருத்தில் கொள்ளப்படும்; இல்லையெனில் இல்லை.",
+    "அஸ்ஸ வஜல்ல ஆகிய அல்லாஹ்வைப் பற்றிய இறையச்சத்தால் மனிதன் கண்ணியமும் சிறப்பும் பெறுகிறான்; இறையச்சமுடையவருக்கு இவ்வுலகில் நன்மையும் மறுமையில் உயர்ந்த அந்தஸ்தும் உண்டு.",
+    "அல்லாஹ்வின் நபி யூஸுஃப் அலைஹிஸ்ஸலாம் அவர்களின் சிறப்பைத் தெளிவுபடுத்துதல்; ஏனெனில் அவர்கள் நற்குணங்களையும் நபித்துவச் சிறப்பையும் வம்சச் சிறப்பையும் ஒன்றிணைத்தார்கள்; கனவுகளுக்கு விளக்கமளிக்கும் கல்வியின் சிறப்பும் நிர்வாகத் திறமையும் அதனுடன் சேர்ந்தன.",
+    "கல்வியின் சிறப்பையும், அது வம்சம், குலப்பெருமை, அந்தஸ்து, செல்வம் ஆகியவற்றை விடச் சிறந்தது என்பதையும் தெளிவுபடுத்துதல்."
+   ],
+   "backSentences": [
+    "A person is honoured by the honour of his fathers and his clan if they were pious and he is in their mould and on their way.",
+    "The people of manliness and noble morals in the Jahiliyyah are their people in Islam if they learn the rulings of the Sharia.",
+    "Lineage has an effect on merit with the previous condition; and for this the Banu Hashim were the best of people and the noblest in lineage, and so the Messenger of Allah, peace and blessings of Allah be upon him, the noblest of creation, is of their descent; were this branch of the children of Adam not the noblest branch, the Prophet, peace and blessings of Allah be upon him, would not have been in it; for the Messenger is only sent in the noblest branches and the highest lineages.",
+    "The hadith explained the classes of people and the honour of their descent and lineages, and that among lineages some are noble and some less than that.",
+    "The honour of lineage counts if piety and fear of Allah are joined to it, and otherwise not.",
+    "A person is honoured and ennobled by the fear of Allah, the Mighty and Majestic, and whoever is pious has good in this world and a high rank in the Hereafter.",
+    "Explaining the merit of the Prophet of Allah Yusuf, peace be upon him, for he combined noble morals with the honour of prophethood and the honour of lineage, and to that was added the honour of knowledge in interpreting dreams and his ability in managing affairs.",
+    "Explaining the merit of knowledge and that it is better than lineage, ancestry, rank and wealth."
+   ],
+   "backTranslation": "A person is honoured by the honour of his fathers and his clan if they were pious and he is in their mould and on their way. The people of manliness and noble morals in the Jahiliyyah are their people in Islam if they learn the rulings of the Sharia. Lineage has an effect on merit with the previous condition; and for this the Banu Hashim were the best of people and the noblest in lineage, and so the Messenger of Allah, peace and blessings of Allah be upon him, the noblest of creation, is of their descent; were this branch of the children of Adam not the noblest branch, the Prophet, peace and blessings of Allah be upon him, would not have been in it; for the Messenger is only sent in the noblest branches and the highest lineages. The hadith explained the classes of people and the honour of their descent and lineages, and that among lineages some are noble and some less than that. The honour of lineage counts if piety and fear of Allah are joined to it, and otherwise not. A person is honoured and ennobled by the fear of Allah, the Mighty and Majestic, and whoever is pious has good in this world and a high rank in the Hereafter. Explaining the merit of the Prophet of Allah Yusuf, peace be upon him, for he combined noble morals with the honour of prophethood and the honour of lineage, and to that was added the honour of knowledge in interpreting dreams and his ability in managing affairs. Explaining the merit of knowledge and that it is better than lineage, ancestry, rank and wealth.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.azza",
+    "s.dunya",
+    "s.islam",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet Yusuf), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3073:benefits",
+   "hadith": "3073",
+   "field": "benefits",
+   "ar": [
+    "استحباب التبشير بالخير كما فعل رسول الله صلى الله عليه وسلم حيث بشر أصحابه الثلاثة بالجنة.",
+    "حرص الصحابة على ملازمة الرسول -صلى الله عليه وسلم-.",
+    "بيان فضائل أبي بكر وعمر وعثمان -رضي الله عنهم- وأنهم من أهل الجنة.",
+    "الحديث من دلائل النبوة؛ فقد أخبر رسول الله -صلى الله عليه وسلم- عثمان -رضي الله عنهم- بما سيصيب فوقع ما أخبر به رسول الله -صلى الله عليه وسلم-.",
+    "جواز رجاء الإنسان الخير لأهله وأخيه.",
+    "اشتمل الحديث على آداب الاستئذان؛ منها:لابد من الاستئذان قبل الدخول على الناس، ينبغي أن يكون الاستئذان بحسن أدب، ذكر الاسم عند الاستئذان،فلا يدخل المستأذن حتى يؤذن له.",
+    "جواز التبرع بخدمة الآخرين.",
+    "استحباب الجلوس عن يمين المقيم في المكان؛ لأنها أشرف الجهات.",
+    "جواز الجلوس إذا دخل مكانا حيث يجد فراغا.",
+    "تأويل سعيد بن المسيب -رحمه الله-، فأولتها قبورهم فيه وقوع التأويل في اليقظة، وهو ما يسمى الفراسة، ومراده اجتماع الصاحبين مع النبي -صلى الله عليه وسلم- في الدفن، وانفراد عثمان عنهم في البقيع، وفي الحديث تأويل آخر وهو دخولهم بهذا الترتيب مؤول بترتيبهم بعده في الخلافة.",
+    "الصبر على توقيع المصيبة، وحمد الله تعالى على السراء والضراء.",
+    "من استُعْمِل على أمر لاينبغي له التصرف بشيء إلا بإذن مُستعمِلِه.",
+    "حديث الآحاد الصحيح حجة بنفسه في العقيدة والأحكام الشرعية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3073",
+   "sentences": [
+    "அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தமது மூன்று தோழர்களுக்குச் சொர்க்கத்தைக் கொண்டு நற்செய்தி கூறியது போல், நன்மையைக் கொண்டு நற்செய்தி கூறுவது விரும்பத்தக்கது.",
+    "தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களுடன் எப்போதும் இருப்பதில் நபித்தோழர்கள் கொண்டிருந்த ஆர்வம்.",
+    "அபூபக்ர், உமர், உஸ்மான் ரழியல்லாஹு அன்ஹும் ஆகியோரின் சிறப்புகளையும், அவர்கள் சொர்க்கவாசிகளில் உள்ளவர்கள் என்பதையும் தெளிவுபடுத்துதல்.",
+    "இந்த ஹதீஸ் நபித்துவத்தின் சான்றுகளில் ஒன்றாகும்;",
+    "ஏனெனில் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் உஸ்மான் ரழியல்லாஹு அன்ஹு அவர்களுக்கு அவருக்கு ஏற்படவிருப்பதை அறிவித்தார்கள்; அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் அறிவித்தது நிகழ்ந்தது.",
+    "ஒருவர் தமது குடும்பத்திற்கும் சகோதரருக்கும் நன்மையை ஆதரவு வைப்பது ஆகுமானது.",
+    "இந்த ஹதீஸ் அனுமதி கேட்பதன் ஒழுக்கங்களை உள்ளடக்கியுள்ளது;",
+    "அவற்றில்: மக்களிடம் நுழைவதற்கு முன் அனுமதி கேட்பது அவசியம்; அனுமதி கேட்பது அழகிய ஒழுக்கத்துடன் இருக்க வேண்டும்; அனுமதி கேட்கும்போது பெயரைக் குறிப்பிடுதல்; அனுமதி கேட்பவர் அனுமதி வழங்கப்படும் வரை நுழையக் கூடாது.",
+    "பிறருக்குத் தன்னார்வத்துடன் பணிவிடை செய்வது ஆகுமானது.",
+    "இடத்தில் இருப்பவரின் வலப்புறம் அமர்வது விரும்பத்தக்கது;",
+    "ஏனெனில் அதுவே திசைகளில் மிகச் சிறந்தது.",
+    "ஓர் இடத்தில் நுழைந்தால் காலியிடம் கிடைக்கும் இடத்தில் அமர்வது ஆகுமானது.",
+    "ஸஈத் இப்னுல் முஸய்யிப் ரஹிமஹுல்லாஹ் அவர்களின் விளக்கம்: «அதை அவர்களின் கப்ருகள் என்று நான் விளக்கினேன்» என்பதில், விழிப்பு நிலையிலும் விளக்கம் நிகழும் என்பது உள்ளது, அது ஃபிராஸா எனப்படும்; இரு தோழர்களும் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களுடன் அடக்கத்தில் ஒன்றுசேர்வதும், உஸ்மான் அவர்களிடமிருந்து தனித்து பகீஇல் இருப்பதுமே அவரது நோக்கம்; ஹதீஸில் மற்றொரு விளக்கமும் உள்ளது: இந்த வரிசையில் அவர்கள் நுழைந்தது, அவர்களுக்குப் பின் கிலாஃபத்தில் அவர்களின் வரிசையாக விளக்கப்பட்டுள்ளது.",
+    "சோதனை நிகழும்போது பொறுமை காத்தலும், மகிழ்ச்சியிலும் துன்பத்திலும் உயர்ந்த அல்லாஹ்வைப் புகழ்தலும்.",
+    "ஒரு விஷயத்திற்கு நியமிக்கப்பட்டவர் தம்மை நியமித்தவரின் அனுமதியின்றி எதிலும் செயல்படக் கூடாது.",
+    "ஸஹீஹான ஆஹாத் ஹதீஸ் கொள்கையிலும் மார்க்கச் சட்டங்களிலும் தானாகவே ஆதாரமாகும்."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "text": [
+    "அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தமது மூன்று தோழர்களுக்குச் சொர்க்கத்தைக் கொண்டு நற்செய்தி கூறியது போல், நன்மையைக் கொண்டு நற்செய்தி கூறுவது விரும்பத்தக்கது.",
+    "தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களுடன் எப்போதும் இருப்பதில் நபித்தோழர்கள் கொண்டிருந்த ஆர்வம்.",
+    "அபூபக்ர், உமர், உஸ்மான் ரழியல்லாஹு அன்ஹும் ஆகியோரின் சிறப்புகளையும், அவர்கள் சொர்க்கவாசிகளில் உள்ளவர்கள் என்பதையும் தெளிவுபடுத்துதல்.",
+    "இந்த ஹதீஸ் நபித்துவத்தின் சான்றுகளில் ஒன்றாகும்; ஏனெனில் அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் உஸ்மான் ரழியல்லாஹு அன்ஹு அவர்களுக்கு அவருக்கு ஏற்படவிருப்பதை அறிவித்தார்கள்; அல்லாஹ்வின் தூதர் ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் அறிவித்தது நிகழ்ந்தது.",
+    "ஒருவர் தமது குடும்பத்திற்கும் சகோதரருக்கும் நன்மையை ஆதரவு வைப்பது ஆகுமானது.",
+    "இந்த ஹதீஸ் அனுமதி கேட்பதன் ஒழுக்கங்களை உள்ளடக்கியுள்ளது; அவற்றில்: மக்களிடம் நுழைவதற்கு முன் அனுமதி கேட்பது அவசியம்; அனுமதி கேட்பது அழகிய ஒழுக்கத்துடன் இருக்க வேண்டும்; அனுமதி கேட்கும்போது பெயரைக் குறிப்பிடுதல்; அனுமதி கேட்பவர் அனுமதி வழங்கப்படும் வரை நுழையக் கூடாது.",
+    "பிறருக்குத் தன்னார்வத்துடன் பணிவிடை செய்வது ஆகுமானது.",
+    "இடத்தில் இருப்பவரின் வலப்புறம் அமர்வது விரும்பத்தக்கது; ஏனெனில் அதுவே திசைகளில் மிகச் சிறந்தது.",
+    "ஓர் இடத்தில் நுழைந்தால் காலியிடம் கிடைக்கும் இடத்தில் அமர்வது ஆகுமானது.",
+    "ஸஈத் இப்னுல் முஸய்யிப் ரஹிமஹுல்லாஹ் அவர்களின் விளக்கம்: «அதை அவர்களின் கப்ருகள் என்று நான் விளக்கினேன்» என்பதில், விழிப்பு நிலையிலும் விளக்கம் நிகழும் என்பது உள்ளது, அது ஃபிராஸா எனப்படும்; இரு தோழர்களும் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்களுடன் அடக்கத்தில் ஒன்றுசேர்வதும், உஸ்மான் அவர்களிடமிருந்து தனித்து பகீஇல் இருப்பதுமே அவரது நோக்கம்; ஹதீஸில் மற்றொரு விளக்கமும் உள்ளது: இந்த வரிசையில் அவர்கள் நுழைந்தது, அவர்களுக்குப் பின் கிலாஃபத்தில் அவர்களின் வரிசையாக விளக்கப்பட்டுள்ளது.",
+    "சோதனை நிகழும்போது பொறுமை காத்தலும், மகிழ்ச்சியிலும் துன்பத்திலும் உயர்ந்த அல்லாஹ்வைப் புகழ்தலும்.",
+    "ஒரு விஷயத்திற்கு நியமிக்கப்பட்டவர் தம்மை நியமித்தவரின் அனுமதியின்றி எதிலும் செயல்படக் கூடாது.",
+    "ஸஹீஹான ஆஹாத் ஹதீஸ் கொள்கையிலும் மார்க்கச் சட்டங்களிலும் தானாகவே ஆதாரமாகும்."
+   ],
+   "backSentences": [
+    "The recommendation of giving glad tidings of good, as the Messenger of Allah, peace and blessings of Allah be upon him, did when he gave his three Companions glad tidings of Paradise.",
+    "The eagerness of the Companions to stay close to the Messenger, peace and blessings of Allah be upon him.",
+    "Explaining the merits of Abu Bakr, Umar and Uthman, may Allah be pleased with them, and that they are among the people of Paradise.",
+    "The hadith is among the proofs of prophethood;",
+    "for the Messenger of Allah, peace and blessings of Allah be upon him, told Uthman, may Allah be pleased with him, of what would befall him, and what the Messenger of Allah, peace and blessings of Allah be upon him, foretold happened.",
+    "The permissibility of a person's hoping good for his family and his brother.",
+    "The hadith contains the manners of asking permission;",
+    "among them: one must ask permission before entering upon people; asking permission should be with good manners; mentioning one's name when asking permission; and the one asking does not enter until he is given permission.",
+    "The permissibility of volunteering to serve others.",
+    "The recommendation of sitting to the right of the one staying in the place;",
+    "because it is the noblest side.",
+    "The permissibility of sitting, when one enters a place, where one finds a space.",
+    "The interpretation of Said ibn al-Musayyib, may Allah have mercy on him, «I interpreted it as their graves», shows that interpretation happens while awake, which is called insight; his meaning is the two companions being together with the Prophet, peace and blessings of Allah be upon him, in burial, and Uthman being apart from them in al-Baqi; and in the hadith is another interpretation: their entering in this order is interpreted as their order after him in the caliphate.",
+    "Patience when affliction occurs, and praising Allah the Exalted in prosperity and adversity.",
+    "Whoever is placed over a matter should not dispose of anything except with the permission of the one who placed him.",
+    "The authentic solitary hadith is a proof in itself in creed and in the rulings of the Sharia."
+   ],
+   "backTranslation": "The recommendation of giving glad tidings of good, as the Messenger of Allah, peace and blessings of Allah be upon him, did when he gave his three Companions glad tidings of Paradise. The eagerness of the Companions to stay close to the Messenger, peace and blessings of Allah be upon him. Explaining the merits of Abu Bakr, Umar and Uthman, may Allah be pleased with them, and that they are among the people of Paradise. The hadith is among the proofs of prophethood; for the Messenger of Allah, peace and blessings of Allah be upon him, told Uthman, may Allah be pleased with him, of what would befall him, and what the Messenger of Allah, peace and blessings of Allah be upon him, foretold happened. The permissibility of a person's hoping good for his family and his brother. The hadith contains the manners of asking permission; among them: one must ask permission before entering upon people; asking permission should be with good manners; mentioning one's name when asking permission; and the one asking does not enter until he is given permission. The permissibility of volunteering to serve others. The recommendation of sitting to the right of the one staying in the place; because it is the noblest side. The permissibility of sitting, when one enters a place, where one finds a space. The interpretation of Said ibn al-Musayyib, may Allah have mercy on him, «I interpreted it as their graves», shows that interpretation happens while awake, which is called insight; his meaning is the two companions being together with the Prophet, peace and blessings of Allah be upon him, in burial, and Uthman being apart from them in al-Baqi; and in the hadith is another interpretation: their entering in this order is interpreted as their order after him in the caliphate. Patience when affliction occurs, and praising Allah the Exalted in prosperity and adversity. Whoever is placed over a matter should not dispose of anything except with the permission of the one who placed him. The authentic solitary hadith is a proof in itself in creed and in the rulings of the Sharia.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -3281,6 +3699,14 @@
   {
    "id": "3058:sharh",
    "reason": "Sentence 1 quotes, in parentheses, «إذا ودع رجلا» and «أخذ بيده فلا يدعها», the words of another narration («وهذا ما جاء في بعض الروايات»), a hadith with no number in our data: translating them would translate a hadith; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3059:sharh",
+   "reason": "Sentence 8 quotes «إذا قمت إلى الصلاة فأسبغ الوضوء، ثم استقبل القبلة، فكبر، ثم اقرأ ما تيسر معك من القرآن، ثم اركع» (the hadith of the man who prayed badly), which stands word for word in no HadeethEnc Arabic text in our data (the checker finds only near ids 3185, 10901): a hadith with no number here; decision 37: left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3073:sharh",
+   "reason": "Sentence 14 brings, unquoted, the Prophet's own words «ذهبت أنا وأبو بكر وعمر، وجئت أنا وأبو بكر وعمر», a hadith with no number in our data: translating it would translate a hadith (CLAUDE.md §1); decision 37, as 2935:sharh. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
