@@ -11,7 +11,9 @@ const src = JSON.parse(fs.readFileSync(path.join(ROOT, 'worker/src/config/anylan
 const en = new Map(src.map((r) => [`${r.t}\t${r.k}`, r.en]))
 const slots = (s) => (s.match(/\{\w+\}/g) ?? []).sort().join(',')
 const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy', 'cardLabel', 'occ.names.ramadan', 'occ.names.eid_fitr', 'occ.names.eid_adha', 'dhikr', 'mawaqif', 'versionLine', 'amiri', 'amiriQuran', 'hafs', 'sizeNow', 'juzN', 'hizbN'])
-const sameOk = (k) => SAME_OK.has(k) || /^(prayers|methods|compass|events)\./.test(k) || ['tools.qibla', 'tools.adhkar', 'qiblaTitle', 'iftar', 'fatwaOf', 'dayLabel', 'appleMapsLink'].includes(k)
+// a proper name or title in capitals (al-Muyassar, Ibn Kathir, Muslim {n}): the same in every language
+const PROPER = /^(al-)?[A-Z{«][^\s]*( (al-)?[A-Z{«][^\s]*){0,3}$/
+const sameOk = (k, e) => PROPER.test(e) || SAME_OK.has(k) || /^(prayers|methods|compass|events)\./.test(k) || ['tools.qibla', 'tools.adhkar', 'qiblaTitle', 'iftar', 'fatwaOf', 'dayLabel', 'appleMapsLink'].includes(k)
 let bad = 0
 const report = {}
 for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
@@ -23,7 +25,7 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
     for (const [k, v] of Object.entries(rows)) {
       n++
       const e = en.get(`${t}\t${k}`)
-      const why = e === undefined ? 'unknown key' : !String(v).trim() ? 'empty' : slots(e) !== slots(v) ? 'slots' : v === e && !sameOk(k) ? 'same as English' : /[\u0600-\u06FF]/.test(v) && !/[\u0600-\u06FF]/.test(e) && code !== 'nqo' ? 'arabic letters' : null
+      const why = e === undefined ? 'unknown key' : !String(v).trim() ? 'empty' : slots(e) !== slots(v) ? 'slots' : v === e && !sameOk(k, e) ? 'same as English' : /[\u0600-\u06FF]/.test(v) && !/[\u0600-\u06FF]/.test(e) && code !== 'nqo' ? 'arabic letters' : null
       if (why) { fail++; bad++; console.log(`FAIL ${code} ${t}#${k}: ${why}`) }
     }
   }
