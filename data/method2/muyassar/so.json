@@ -3845,6 +3845,681 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:154",
+   "ar": "ولا تقولوا -أيها المؤمنون- فيمن يُقتلون مجاهدين في سبيل الله: هم أموات، بل هم أحياء حياة خاصة بهم في قبورهم، لا يعلم كيفيتها إلا الله - تعالى-، ولكنكم لا تُحسُّون بها. وفي هذا دليل على نعيم القبر.",
+   "sentences": [
+    "“Ha ka odhannina kuwa lagu dilo jidka Alle waa meyd; mayee way nool yihiin” [al-Baqarah 2:154, tarjumaadda macnaha ee Yacob] – mu’miniintow, kuwa la dilo iyagoo jihaad ku jira –, nolol iyaga u gaar ah oo qabuuraha ku jirta, oo aan qofna ogayn sida ay tahay Alle Tacaalaa mooyaane, laakiin idinku ma dareemaysaan.",
+    "Tanna waxaa ku jira daliil u ah nicmada qabriga."
+   ],
+   "text": "“Ha ka odhannina kuwa lagu dilo jidka Alle waa meyd; mayee way nool yihiin” [al-Baqarah 2:154, tarjumaadda macnaha ee Yacob] – mu’miniintow, kuwa la dilo iyagoo jihaad ku jira –, nolol iyaga u gaar ah oo qabuuraha ku jirta, oo aan qofna ogayn sida ay tahay Alle Tacaalaa mooyaane, laakiin idinku ma dareemaysaan. Tanna waxaa ku jira daliil u ah nicmada qabriga.",
+   "backSentences": [
+    "\"Do not say of those who are killed in the path of Allah that they are dead; nay, they are alive\" [2:154, translation of the meanings by Yacob] – O believers, those killed while fighting in jihad –, with a life particular to them in their graves, whose manner no one knows except Allah the Exalted, but you do not perceive it.",
+    "And in this is a proof of the bliss of the grave."
+   ],
+   "backTranslation": "\"Do not say of those who are killed in the path of Allah that they are dead; nay, they are alive\" [2:154, translation of the meanings by Yacob] – O believers, those killed while fighting in jihad –, with a life particular to them in their graves, whose manner no one knows except Allah the Exalted, but you do not perceive it. And in this is a proof of the bliss of the grave.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:154",
+     "sura": 2,
+     "aya": 154,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ha ka odhannina kuwa lagu dilo jidka Alle waa meyd; mayee way nool yihiin",
+     "ar": "وَلَا تَقُولُوا لِمَن يُقْتَلُ فِي سَبِيلِ اللَّهِ أَمْوَاتٌ بَلْ أَحْيَاءٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:155",
+   "ar": "ولنختبرنكم بشيء يسير من الخوف، ومن الجوع، وبنقص من الأموال بتعسر الحصول عليها، أو ذهابها، ومن الأنفس: بالموت أو الشهادة في سبيل الله، وبنقص من ثمرات النخيل والأعناب والحبوب، بقلَّة ناتجها أو فسادها. وبشِّر -أيها النبي- الصابرين على هذا وأمثاله بما يفرحهم ويَسُرُّهم من حسن العاقبة في الدنيا والآخرة.",
+   "sentences": [
+    "Waxaan hubaal idinku imtixaameynaa wax yar oo cabsi ah, iyo gaajo, iyo maal yaraan – iyadoo ay adkaato helitaankiisa ama uu baaba’o –, iyo nafo – dhimasho ama shahiidnimo jidka Alle –, iyo midho yaraan – timirta, canabka iyo xubuubta –, iyadoo wax soo saarkoodu yaraado ama uu xumaado.",
+    "Ugu bishaaree – Nabiyow – kuwa ku sabra arrintan iyo wixii la mid ah waxa ka farxinaya oo ka raalli gelinaya oo ah cawaaqib wanaagsan adduunka iyo Aakhirada."
+   ],
+   "text": "Waxaan hubaal idinku imtixaameynaa wax yar oo cabsi ah, iyo gaajo, iyo maal yaraan – iyadoo ay adkaato helitaankiisa ama uu baaba’o –, iyo nafo – dhimasho ama shahiidnimo jidka Alle –, iyo midho yaraan – timirta, canabka iyo xubuubta –, iyadoo wax soo saarkoodu yaraado ama uu xumaado. Ugu bishaaree – Nabiyow – kuwa ku sabra arrintan iyo wixii la mid ah waxa ka farxinaya oo ka raalli gelinaya oo ah cawaaqib wanaagsan adduunka iyo Aakhirada.",
+   "backSentences": [
+    "We will surely test you with a little of fear, and hunger, and loss of wealth – by its becoming hard to obtain, or its perishing –, and of lives – by death or martyrdom in the path of Allah –, and loss of fruits – of date palms, grapes and grains –, by their yield becoming little or spoiling.",
+    "And give good tidings – O Prophet – to those patient with this and the like, of what will gladden and please them of a good outcome in this world and the Hereafter."
+   ],
+   "backTranslation": "We will surely test you with a little of fear, and hunger, and loss of wealth – by its becoming hard to obtain, or its perishing –, and of lives – by death or martyrdom in the path of Allah –, and loss of fruits – of date palms, grapes and grains –, by their yield becoming little or spoiling. And give good tidings – O Prophet – to those patient with this and the like, of what will gladden and please them of a good outcome in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:157",
+   "ar": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد.",
+   "sentences": [
+    "“Kuwaasi weeye kuwa ay korkooda ahaatay barakooyin xagga Rabbigood iyo naxariis” – kuwa sabra, waxay leeyihiin ammaan xagga Rabbigood ah iyo naxariis weyn oo xaggiisa ah, Subxaanahu –, “oo kuwaas weeye kuwa hanuunsan” [al-Baqarah 2:157, tarjumaadda macnaha ee Yacob] ee toosnaanta u hanuunay."
+   ],
+   "text": "“Kuwaasi weeye kuwa ay korkooda ahaatay barakooyin xagga Rabbigood iyo naxariis” – kuwa sabra, waxay leeyihiin ammaan xagga Rabbigood ah iyo naxariis weyn oo xaggiisa ah, Subxaanahu –, “oo kuwaas weeye kuwa hanuunsan” [al-Baqarah 2:157, tarjumaadda macnaha ee Yacob] ee toosnaanta u hanuunay.",
+   "backSentences": [
+    "\"Those are they on whom there have come blessings from the side of their Lord, and mercy\" – the patient have praise from their Lord and great mercy from Him, glory be to Him –, \"and those are the rightly guided\" [2:157, translation of the meanings by Yacob] who are guided to right conduct."
+   ],
+   "backTranslation": "\"Those are they on whom there have come blessings from the side of their Lord, and mercy\" – the patient have praise from their Lord and great mercy from Him, glory be to Him –, \"and those are the rightly guided\" [2:157, translation of the meanings by Yacob] who are guided to right conduct.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:157",
+     "sura": 2,
+     "aya": 157,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuwaasi weeye kuwa ay korkooda ahaatay barakooyin xagga Rabbigood iyo naxariis",
+     "ar": "أُولَٰئِكَ عَلَيْهِمْ صَلَوَاتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:157",
+     "sura": 2,
+     "aya": 157,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "oo kuwaas weeye kuwa hanuunsan",
+     "ar": "وَأُولَٰئِكَ هُمُ الْمُهْتَدُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:160",
+   "ar": "إلا الذين رجعوا مستغفرين الله من خطاياهم، وأصلحوا ما أفسدوه، وبَيَّنوا ما كتموه، فأولئك أقبل توبتهم وأجازيهم بالمغفرة، وأنا التواب على من تاب من عبادي، الرحيم بهم؛ إذ وفقتُهم للتوبة وقبلتها منهم.",
+   "sentences": [
+    "Kuwa u noqda iyagoo Alle dembi dhaaf ka baryaya gefafkooda mooyaane, oo hagaajiya wixii ay xumeeyeen, oo caddeeya wixii ay qariyeen, kuwaas ayaan aqbalaa tawbaddooda oo ugu abaal mariyaa dembi dhaaf; aniguna waxaan ahay kan tawbadda ka aqbala qofkii addoomadayda ka mid ah ee tawbad keena, oo u naxariista iyaga;",
+    "maxaa yeelay waan u waafajiyay tawbadda, waana ka aqbalay."
+   ],
+   "text": "Kuwa u noqda iyagoo Alle dembi dhaaf ka baryaya gefafkooda mooyaane, oo hagaajiya wixii ay xumeeyeen, oo caddeeya wixii ay qariyeen, kuwaas ayaan aqbalaa tawbaddooda oo ugu abaal mariyaa dembi dhaaf; aniguna waxaan ahay kan tawbadda ka aqbala qofkii addoomadayda ka mid ah ee tawbad keena, oo u naxariista iyaga; maxaa yeelay waan u waafajiyay tawbadda, waana ka aqbalay.",
+   "backSentences": [
+    "Except those who return asking Allah's forgiveness for their sins, and set right what they corrupted, and make clear what they concealed; those I accept their repentance and recompense them with forgiveness; and I am the One who accepts the repentance of whoever of My servants repents, Merciful to them;",
+    "for I granted them success in repentance and accepted it from them."
+   ],
+   "backTranslation": "Except those who return asking Allah's forgiveness for their sins, and set right what they corrupted, and make clear what they concealed; those I accept their repentance and recompense them with forgiveness; and I am the One who accepts the repentance of whoever of My servants repents, Merciful to them; for I granted them success in repentance and accepted it from them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:161",
+   "ar": "إن الذين جحدوا الإيمان وكتموا الحق، واستمروا على ذلك حتى ماتوا، أولئك عليهم لعنة الله والملائكة والناس أجمعين بالطرد من رحمته.",
+   "sentences": [
+    "Kuwa diiday iimaanka oo qariyay xaqa, oo sidaas ku sii socday ilaa ay dhinteen, “kuwaa weeye kuwa ay korkooda ahaatay Nacaladda Alle, iyo malaa’igta, iyo dadka oo dhan” [al-Baqarah 2:161, tarjumaadda macnaha ee Yacob] – iyagoo laga fogeeyay naxariistiisa –."
+   ],
+   "text": "Kuwa diiday iimaanka oo qariyay xaqa, oo sidaas ku sii socday ilaa ay dhinteen, “kuwaa weeye kuwa ay korkooda ahaatay Nacaladda Alle, iyo malaa’igta, iyo dadka oo dhan” [al-Baqarah 2:161, tarjumaadda macnaha ee Yacob] – iyagoo laga fogeeyay naxariistiisa –.",
+   "backSentences": [
+    "Those who rejected faith and concealed the truth, and continued in that until they died, \"those are the ones upon whom is the curse of Allah, and of the angels, and of all the people\" [2:161, translation of the meanings by Yacob] – being driven away from His mercy –."
+   ],
+   "backTranslation": "Those who rejected faith and concealed the truth, and continued in that until they died, \"those are the ones upon whom is the curse of Allah, and of the angels, and of all the people\" [2:161, translation of the meanings by Yacob] – being driven away from His mercy –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:161",
+     "sura": 2,
+     "aya": 161,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kuwaa weeye kuwa ay korkooda ahaatay Nacaladda Alle, iyo malaa’igta, iyo dadka oo dhan",
+     "ar": "أُولَٰئِكَ عَلَيْهِمْ لَعْنَةُ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:162",
+   "ar": "دائمين في اللعنة والنار، لا يخفف عنهم العذاب، ولا هم يمهلون بمعذرة يعتذرون بها.",
+   "sentences": [
+    "Iyagoo ku waaraya naclada iyo Naarta, “cadaabka lagama khafiifinayo, mana la siiinayo nafis” [al-Baqarah 2:162, tarjumaadda macnaha ee Yacob] – nafis ay cudurdaar ku keenaan –."
+   ],
+   "text": "Iyagoo ku waaraya naclada iyo Naarta, “cadaabka lagama khafiifinayo, mana la siiinayo nafis” [al-Baqarah 2:162, tarjumaadda macnaha ee Yacob] – nafis ay cudurdaar ku keenaan –.",
+   "backSentences": [
+    "Remaining forever in the curse and the Fire, \"the punishment will not be lightened for them, nor will they be given respite\" [2:162, translation of the meanings by Yacob] – a respite for an excuse they might offer –."
+   ],
+   "backTranslation": "Remaining forever in the curse and the Fire, \"the punishment will not be lightened for them, nor will they be given respite\" [2:162, translation of the meanings by Yacob] – a respite for an excuse they might offer –.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:162",
+     "sura": 2,
+     "aya": 162,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "cadaabka lagama khafiifinayo, mana la siiinayo nafis",
+     "ar": "لَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنظَرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:163",
+   "ar": "وإلهكم -أيها الناس- إله واحد متفرد في ذاته وأسمائه وصفاته وأفعاله وعبودية خلقه له، لا معبود بحق إلا هو، الرحمن المتصف بالرحمة في ذاته وأفعاله لجميع الخلق، الرحيم بالمؤمنين.",
+   "sentences": [
+    "Ilaahiinnu – dadow – waa Ilaah keliya oo kaligiis ku ah Zaatkiisa, magacyadiisa, sifooyinkiisa, falalkiisa iyo inay makhluuqiisu keligiis caabudaan, ma jiro wax xaq loo caabudo isaga mooyaane, waa Raxmaanka ee naxariista ku sifoobay Zaatkiisa iyo falalkiisa uunka oo dhan, ee u naxariista badan mu’miniinta."
+   ],
+   "text": "Ilaahiinnu – dadow – waa Ilaah keliya oo kaligiis ku ah Zaatkiisa, magacyadiisa, sifooyinkiisa, falalkiisa iyo inay makhluuqiisu keligiis caabudaan, ma jiro wax xaq loo caabudo isaga mooyaane, waa Raxmaanka ee naxariista ku sifoobay Zaatkiisa iyo falalkiisa uunka oo dhan, ee u naxariista badan mu’miniinta.",
+   "backSentences": [
+    "Your God – O people – is one God, unique in His essence, His names, His attributes, His acts and in His creatures' worship of Him alone; there is none rightly worshipped but He, the Most Merciful, described by mercy in His essence and acts towards all creation, the Especially Merciful to the believers."
+   ],
+   "backTranslation": "Your God – O people – is one God, unique in His essence, His names, His attributes, His acts and in His creatures' worship of Him alone; there is none rightly worshipped but He, the Most Merciful, described by mercy in His essence and acts towards all creation, the Especially Merciful to the believers.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:164",
+   "ar": "إن في خلق السماوات بارتفاعها واتساعها، والأرض بجبالها وسهولها وبحارها، وفي اختلاف الليل والنهار من الطول والقصر، والظلمة والنور، وتعاقبهما بأن يخلف كل منهما الآخر، وفي السفن الجارية في البحار، التي تحمل ما ينفع الناس، وما أنزل الله من السماء من ماء المطر، فأحيا به الأرض، فصارت مخضرَّة ذات بهجة بعد أن كانت يابسة لا نبات فيها، وما نشره الله فيها من كل ما دبَّ على وجه الأرض، وما أنعم به عليكم من تقليب الرياح وتوجيهها، والسحاب المسيَّر بين السماء والأرض -إن في كل الدلائل السابقة لآياتٍ على وحدانية الله، وجليل نعمه، لقوم يعقلون مواضع الحجج، ويفهمون أدلته سبحانه على وحدانيته، واستحقاقه وحده للعبادة.",
+   "sentences": [
+    "Hubaal abuuritaanka samooyinka – sarreyntooda iyo ballaadhkooda –, iyo dhulka – buuraheeda, bannaankeeda iyo badaheeda –, iyo is-beddelka habeenka iyo maalinta xagga dhererka iyo gaabnida, mugdiga iyo iftiinka, iyo is-xigxiggooda midba midka kale beddelkiisa yahay, iyo doonyaha ku socda badaha ee qaada “wax anfaca dadka” [al-Baqarah 2:164, tarjumaadda macnaha ee Yacob], “iyo wuxuu Alle ka soo shubo daruuraha oo biyo (roob) ah ee uu ku nooleeyo arlada” [al-Baqarah 2:164, tarjumaadda macnaha ee Yacob] – markaas ay noqotay cagaar qurux leh kaddib markay ahayd engegan oo aan dhir lahayn –, iyo wixii Alle ku kala firdhiyay oo ah wax kasta oo dulka dhulka ku socda, iyo waxa uu idinku nicmeeyay oo ah rogrogidda dabaylaha iyo jihaynteeda, iyo daruuraha la kaxeeyo ee u dhexeeya samada iyo dhulka – hubaal daliilladaas hore oo dhan waxaa ku jira calaamooyin tilmaamaya kaligiis ahaanshaha Alle iyo nicmooyinkiisa waaweyn, qoom garanaya meelaha xujooyinku ku jiraan, oo fahmaya daliillada uu Subxaanahu u dhigay kaligiis ahaanshihiisa iyo inuu keligiis mudan yahay cibaadada."
+   ],
+   "text": "Hubaal abuuritaanka samooyinka – sarreyntooda iyo ballaadhkooda –, iyo dhulka – buuraheeda, bannaankeeda iyo badaheeda –, iyo is-beddelka habeenka iyo maalinta xagga dhererka iyo gaabnida, mugdiga iyo iftiinka, iyo is-xigxiggooda midba midka kale beddelkiisa yahay, iyo doonyaha ku socda badaha ee qaada “wax anfaca dadka” [al-Baqarah 2:164, tarjumaadda macnaha ee Yacob], “iyo wuxuu Alle ka soo shubo daruuraha oo biyo (roob) ah ee uu ku nooleeyo arlada” [al-Baqarah 2:164, tarjumaadda macnaha ee Yacob] – markaas ay noqotay cagaar qurux leh kaddib markay ahayd engegan oo aan dhir lahayn –, iyo wixii Alle ku kala firdhiyay oo ah wax kasta oo dulka dhulka ku socda, iyo waxa uu idinku nicmeeyay oo ah rogrogidda dabaylaha iyo jihaynteeda, iyo daruuraha la kaxeeyo ee u dhexeeya samada iyo dhulka – hubaal daliilladaas hore oo dhan waxaa ku jira calaamooyin tilmaamaya kaligiis ahaanshaha Alle iyo nicmooyinkiisa waaweyn, qoom garanaya meelaha xujooyinku ku jiraan, oo fahmaya daliillada uu Subxaanahu u dhigay kaligiis ahaanshihiisa iyo inuu keligiis mudan yahay cibaadada.",
+   "backSentences": [
+    "Surely in the creation of the heavens – their height and vastness –, and the earth – its mountains, plains and seas –, and the alternation of the night and the day in length and shortness, darkness and light, and their succession, each replacing the other, and the ships sailing in the seas that carry \"something that benefits the people\" [2:164, translation of the meanings by Yacob], \"and what Allah pours down from the clouds of water (rain), by which He gives life to the earth\" [2:164, translation of the meanings by Yacob] – so that it became a beautiful green after it had been dry with no plants –, and what Allah scattered in it of every creature moving on the face of the earth, and what He favoured you with of turning the winds and directing them, and the clouds driven between the sky and the earth – surely in all these preceding proofs are signs pointing to the oneness of Allah and His great favours, for a people who understand where the arguments lie and comprehend the proofs He, glory be to Him, set for His oneness and for His alone deserving worship."
+   ],
+   "backTranslation": "Surely in the creation of the heavens – their height and vastness –, and the earth – its mountains, plains and seas –, and the alternation of the night and the day in length and shortness, darkness and light, and their succession, each replacing the other, and the ships sailing in the seas that carry \"something that benefits the people\" [2:164, translation of the meanings by Yacob], \"and what Allah pours down from the clouds of water (rain), by which He gives life to the earth\" [2:164, translation of the meanings by Yacob] – so that it became a beautiful green after it had been dry with no plants –, and what Allah scattered in it of every creature moving on the face of the earth, and what He favoured you with of turning the winds and directing them, and the clouds driven between the sky and the earth – surely in all these preceding proofs are signs pointing to the oneness of Allah and His great favours, for a people who understand where the arguments lie and comprehend the proofs He, glory be to Him, set for His oneness and for His alone deserving worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:164",
+     "sura": 2,
+     "aya": 164,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wax anfaca dadka",
+     "ar": "بِمَا يَنفَعُ النَّاسَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:164",
+     "sura": 2,
+     "aya": 164,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "iyo wuxuu Alle ka soo shubo daruuraha oo biyo (roob) ah ee uu ku nooleeyo arlada",
+     "ar": "وَمَا أَنزَلَ اللَّهُ مِنَ السَّمَاءِ مِن مَّاءٍ فَأَحْيَا بِهِ الْأَرْضَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:165",
+   "ar": "ومع هذه البراهين القاطعة يتخذ فريق من الناس من دون الله أصنامًا وأوثانًا وأولياء يجعلونهم نظراء لله تعالى، ويعطونهم من المحبة والتعظيم والطاعة، ما لا يليق إلا بالله وحده. والمؤمنون أعظم حبا لله من حب هؤلاء الكفار لله ولآلهتهم؛ لأن المؤمنين أخلصوا المحبة كلها لله، وأولئك أشركوا في المحبة. ولو يعلم الذين ظلموا أنفسهم بالشرك في الحياة الدنيا، حين يشاهدون عذاب الآخرة، أن الله هو المتفرد بالقوة جميعًا، وأن الله شديد العذاب، لما اتخذوا من دون الله آلهة يعبدونهم من دونه، ويتقربون بهم إليه.",
+   "sentences": [
+    "Daliilladan go’an oo dhan haddana, koox dadka ka mid ah waxay Alle ka sokow yeeshaan sanamyo, taaggag iyo awliyo ay ka dhigaan wax Alle Tacaalaa la mid ah, oo ay siiyaan jacayl, weynayn iyo adeecid aan ku habboonayn Alle keligiis mooyaane.",
+    "Mu’miniintuna jacaylka ay Alle u qabaan ayaa ka weyn jacaylka gaaladani u qabaan Alle iyo ilaahyadooda;",
+    "maxaa yeelay mu’miniintu jacaylka oo dhan Alle ayay u daacadeeyeen, kuwaasina jacaylka ayay shirki ku galeen.",
+    "Haddii ay ogaan lahaayeen kuwa nafahooda ku dulmiyay shirkiga nolosha adduunka, markay arkaan cadaabka Aakhirada, in Alle keligiis yahay kan xoogga oo dhan leh, iyo in Alle yahay mid cadaabkiisu daran yahay, ma ay yeesheen Alle ka sokow ilaahyo ay caabudaan oo ay isaga ugu dhowaadaan."
+   ],
+   "text": "Daliilladan go’an oo dhan haddana, koox dadka ka mid ah waxay Alle ka sokow yeeshaan sanamyo, taaggag iyo awliyo ay ka dhigaan wax Alle Tacaalaa la mid ah, oo ay siiyaan jacayl, weynayn iyo adeecid aan ku habboonayn Alle keligiis mooyaane. Mu’miniintuna jacaylka ay Alle u qabaan ayaa ka weyn jacaylka gaaladani u qabaan Alle iyo ilaahyadooda; maxaa yeelay mu’miniintu jacaylka oo dhan Alle ayay u daacadeeyeen, kuwaasina jacaylka ayay shirki ku galeen. Haddii ay ogaan lahaayeen kuwa nafahooda ku dulmiyay shirkiga nolosha adduunka, markay arkaan cadaabka Aakhirada, in Alle keligiis yahay kan xoogga oo dhan leh, iyo in Alle yahay mid cadaabkiisu daran yahay, ma ay yeesheen Alle ka sokow ilaahyo ay caabudaan oo ay isaga ugu dhowaadaan.",
+   "backSentences": [
+    "Despite these decisive proofs, a group of people take besides Allah idols, images and patrons whom they make equals of Allah the Exalted, and give them love, reverence and obedience that befit Allah alone.",
+    "And the believers are greater in love for Allah than these disbelievers in their love for Allah and their gods;",
+    "because the believers made all love sincerely for Allah, while those associated partners in love.",
+    "If those who wronged themselves by associating partners in the life of this world knew, when they see the punishment of the Hereafter, that Allah alone has all power, and that Allah is severe in punishment, they would not have taken gods besides Allah to worship and to seek nearness to Him through them."
+   ],
+   "backTranslation": "Despite these decisive proofs, a group of people take besides Allah idols, images and patrons whom they make equals of Allah the Exalted, and give them love, reverence and obedience that befit Allah alone. And the believers are greater in love for Allah than these disbelievers in their love for Allah and their gods; because the believers made all love sincerely for Allah, while those associated partners in love. If those who wronged themselves by associating partners in the life of this world knew, when they see the punishment of the Hereafter, that Allah alone has all power, and that Allah is severe in punishment, they would not have taken gods besides Allah to worship and to seek nearness to Him through them.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.muminun",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:166",
+   "ar": "عند معاينتهم عذاب الآخرة يتبرأ الرؤساء المتبوعون ممن اتبعهم على الشرك، وتنقطع بينهم كل الصلات التي ارتبطوا بها في الدنيا: من القرابة، والاتِّباع، والدين، وغير ذلك.",
+   "sentences": [
+    "Markay indhahooda ku arkaan cadaabka Aakhirada, madaxdii la raaci jiray waxay iska fogeeyaan kuwii ku raacay shirkiga, oo waxaa u kala go’a xidhiidh kasta oo ay adduunka isku xidhnaayeen: qaraabo, raacid, diin iyo wax kale."
+   ],
+   "text": "Markay indhahooda ku arkaan cadaabka Aakhirada, madaxdii la raaci jiray waxay iska fogeeyaan kuwii ku raacay shirkiga, oo waxaa u kala go’a xidhiidh kasta oo ay adduunka isku xidhnaayeen: qaraabo, raacid, diin iyo wax kale.",
+   "backSentences": [
+    "When they see with their eyes the punishment of the Hereafter, the leaders who were followed disown those who followed them in associating partners, and every tie that bound them in this world is cut between them: kinship, following, religion and other things."
+   ],
+   "backTranslation": "When they see with their eyes the punishment of the Hereafter, the leaders who were followed disown those who followed them in associating partners, and every tie that bound them in this world is cut between them: kinship, following, religion and other things.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:167",
+   "ar": "وقال التابعون: يا ليت لنا عودة إلى الدنيا، فنعلن براءتنا من هؤلاء الرؤساء، كما أعلنوا براءتهم مِنَّا. وكما أراهم الله شدة عذابه يوم القيامة يريهم أعمالهم الباطلة ندامات عليهم، وليسوا بخارجين من النار أبدًا.",
+   "sentences": [
+    "Kuwii raacay waxay yidhaahdeen: Waxaan jeclaan lahayn inaan adduunka ku noqonno, markaas aan ku dhawaaqno inaan iska fogaynay madaxdan, sidii ay ugu dhawaaqeen inay naga fogaadeen.",
+    "Sidii Alle u tusay darnaanta cadaabkiisa Maalinta Qiyaamaha ayuu u tusayaa camalladoodii baadilka ahaa iyagoo qoomammo ku ah, mana aha kuwo Naarta ka bixi doona weligood."
+   ],
+   "text": "Kuwii raacay waxay yidhaahdeen: Waxaan jeclaan lahayn inaan adduunka ku noqonno, markaas aan ku dhawaaqno inaan iska fogaynay madaxdan, sidii ay ugu dhawaaqeen inay naga fogaadeen. Sidii Alle u tusay darnaanta cadaabkiisa Maalinta Qiyaamaha ayuu u tusayaa camalladoodii baadilka ahaa iyagoo qoomammo ku ah, mana aha kuwo Naarta ka bixi doona weligood.",
+   "backSentences": [
+    "Those who followed said: If only we had a return to this world, so that we could declare our disowning of these leaders, as they declared their disowning of us.",
+    "And just as Allah showed them the severity of His punishment on the Day of Resurrection, He shows them their false deeds as regrets upon them, and they will never come out of the Fire."
+   ],
+   "backTranslation": "Those who followed said: If only we had a return to this world, so that we could declare our disowning of these leaders, as they declared their disowning of us. And just as Allah showed them the severity of His punishment on the Day of Resurrection, He shows them their false deeds as regrets upon them, and they will never come out of the Fire.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:170",
+   "ar": "وإذا قال المؤمنون ناصحين أهل الضلال: اتبعوا ما أنزل الله من القرآن والهدى، أصرُّوا على تقليد أسلافهم المشركين قائلين: لا نتبع دينكم، بل نتبع ما وجدنا عليه آباءنا. أيتبعون آباءهم ولو كانوا لا يعقلون عن الله شيئًا، ولا يدركون رشدًا؟",
+   "sentences": [
+    "Marka mu’miniintu ugu yidhaahdaan ehlu habowga iyagoo u naseexaynaya: Raaca waxa Alle soo dejiyay ee Qur’aanka iyo hanuunka ah, waxay ku adkaystaan raacidda awoowayaashoodii mushrikiinta ahaa iyagoo leh: Diintiinna ma raacayno, “Mayee! Waxaanu raaci waxaan ka hellay aabbayaashayo” [al-Baqarah 2:170, tarjumaadda macnaha ee Yacob].",
+    "Ma waxay raacayaan aabbayaashood xataa haddii aysan Alle waxba ka garanayn, oo aysan toosnaan helin?"
+   ],
+   "text": "Marka mu’miniintu ugu yidhaahdaan ehlu habowga iyagoo u naseexaynaya: Raaca waxa Alle soo dejiyay ee Qur’aanka iyo hanuunka ah, waxay ku adkaystaan raacidda awoowayaashoodii mushrikiinta ahaa iyagoo leh: Diintiinna ma raacayno, “Mayee! Waxaanu raaci waxaan ka hellay aabbayaashayo” [al-Baqarah 2:170, tarjumaadda macnaha ee Yacob]. Ma waxay raacayaan aabbayaashood xataa haddii aysan Alle waxba ka garanayn, oo aysan toosnaan helin?",
+   "backSentences": [
+    "When the believers say to the people of error, advising them: Follow what Allah has sent down of the Quran and guidance, they insist on imitating their polytheist forefathers, saying: We will not follow your religion; \"nay, we will follow what we found our fathers upon\" [2:170, translation of the meanings by Yacob].",
+    "Do they follow their fathers even if they understood nothing from Allah and did not find right guidance?"
+   ],
+   "backTranslation": "When the believers say to the people of error, advising them: Follow what Allah has sent down of the Quran and guidance, they insist on imitating their polytheist forefathers, saying: We will not follow your religion; \"nay, we will follow what we found our fathers upon\" [2:170, translation of the meanings by Yacob]. Do they follow their fathers even if they understood nothing from Allah and did not find right guidance?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.muminun",
+    "m.mushrikun",
+    "m.quran"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:170",
+     "sura": 2,
+     "aya": 170,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Mayee! Waxaanu raaci waxaan ka hellay aabbayaashayo",
+     "ar": "بَلْ نَتَّبِعُ مَا أَلْفَيْنَا عَلَيْهِ آبَاءَنَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:171",
+   "ar": "وصفة الذين كفروا وداعيهم إلى الهدى والإيمان كصفة الراعي الذي يصيح بالبهائم ويزجرها، وهي لا تفهم معاني كلامه، وإنما تسمع النداء ودَوِيَّ الصوت فقط. هؤلاء الكفار صُمٌّ سدُّوا أسماعهم عن الحق، بُكْم أخرسوا ألسنتهم عن النطق به، عُمْي لا ترى أعينهم براهينه الباهرة، فهم لا يعملون عقولهم فيما ينفعهم.",
+   "sentences": [
+    "Tilmaanta kuwa gaaloobay iyo kan ugu yeedhaya hanuunka iyo iimaanka waa sida tilmaanta adhijirka ku qayliya xoolaha oo canaanta, iyagoo aan fahmayn macnaha hadalkiisa, ee maqla uun dhawaaqa iyo guuxa codka.",
+    "Gaaladani waa dhego-la’ oo dhegahooda xaqa ka xidhay, af-la’ oo carrabkooda ka aamusiiyay inay ku hadlaan, indho-la’ oo aysan indhahoodu arkayn daliilladiisa cad, markaas caqligooda kuma shaqeeyaan waxa anfacaya."
+   ],
+   "text": "Tilmaanta kuwa gaaloobay iyo kan ugu yeedhaya hanuunka iyo iimaanka waa sida tilmaanta adhijirka ku qayliya xoolaha oo canaanta, iyagoo aan fahmayn macnaha hadalkiisa, ee maqla uun dhawaaqa iyo guuxa codka. Gaaladani waa dhego-la’ oo dhegahooda xaqa ka xidhay, af-la’ oo carrabkooda ka aamusiiyay inay ku hadlaan, indho-la’ oo aysan indhahoodu arkayn daliilladiisa cad, markaas caqligooda kuma shaqeeyaan waxa anfacaya.",
+   "backSentences": [
+    "The likeness of those who disbelieved and of the one who calls them to guidance and faith is the likeness of the herdsman who shouts at the animals and scolds them, while they do not understand the meanings of his words, but hear only the call and the noise of the voice.",
+    "These disbelievers are deaf, having stopped their ears to the truth, dumb, having silenced their tongues from speaking it, blind, their eyes not seeing its brilliant proofs, so they do not use their minds in what benefits them."
+   ],
+   "backTranslation": "The likeness of those who disbelieved and of the one who calls them to guidance and faith is the likeness of the herdsman who shouts at the animals and scolds them, while they do not understand the meanings of his words, but hear only the call and the noise of the voice. These disbelievers are deaf, having stopped their ears to the truth, dumb, having silenced their tongues from speaking it, blind, their eyes not seeing its brilliant proofs, so they do not use their minds in what benefits them.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.iman",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:173",
+   "ar": "إنما حرم الله عليكم ما يضركم كالميتة التي لم تذبح بطريقة شرعية، والدم المسفوح، ولحم الخنزير، والذبائح التي ذبحت لغير الله. ومِنْ فَضْلِ الله عليكم وتيسيره أنه أباح لكم أكل هذه المحرمات عند الضرورة. فمن ألجأته الضرورة إلى أكل شيء منها، غير ظالم في أكله فوق حاجته، ولا متجاوز حدود الله فيما أُبيح له، فلا ذنب عليه في ذلك. إن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Alle wuxuu uun idinka xarrimay waxa idin dhibaya, sida baqtiga aan si sharci ah loo gowracin, dhiigga la daadiyo, hilibka doofaarka, iyo xoolaha loo gowracay wax aan Alle ahayn.",
+    "Fadliga Alle ee idinku jira iyo fududayntiisa waxaa ka mid ah inuu idiin banneeyay cunidda waxyaalahan xaaraanta ah marka ay daruuri tahay.",
+    "Qofkii daruurigu ku qasbo inuu wax ka mid ah cuno, isagoo aan ku xadgudbin cunidda wixii baahidiisa ka badan, oo aan ka gudbin xuduudaha Alle wixii loo banneeyay, dembi kuma jiro arrintaas.",
+    "Hubaal Alle waa u dembi dhaaf badan yahay addoomadiisa, oo u naxariista."
+   ],
+   "text": "Alle wuxuu uun idinka xarrimay waxa idin dhibaya, sida baqtiga aan si sharci ah loo gowracin, dhiigga la daadiyo, hilibka doofaarka, iyo xoolaha loo gowracay wax aan Alle ahayn. Fadliga Alle ee idinku jira iyo fududayntiisa waxaa ka mid ah inuu idiin banneeyay cunidda waxyaalahan xaaraanta ah marka ay daruuri tahay. Qofkii daruurigu ku qasbo inuu wax ka mid ah cuno, isagoo aan ku xadgudbin cunidda wixii baahidiisa ka badan, oo aan ka gudbin xuduudaha Alle wixii loo banneeyay, dembi kuma jiro arrintaas. Hubaal Alle waa u dembi dhaaf badan yahay addoomadiisa, oo u naxariista.",
+   "backSentences": [
+    "Allah has only forbidden you what harms you, such as carrion not slaughtered in the lawful way, blood that is shed, the flesh of swine, and animals slaughtered for other than Allah.",
+    "Among the favour of Allah upon you and His easing is that He permitted you to eat these forbidden things in necessity.",
+    "Whoever is driven by necessity to eat something of them, not transgressing by eating beyond his need, nor overstepping the limits of Allah in what was permitted to him, there is no sin on him in that.",
+    "Surely Allah is Forgiving to His servants, Merciful to them."
+   ],
+   "backTranslation": "Allah has only forbidden you what harms you, such as carrion not slaughtered in the lawful way, blood that is shed, the flesh of swine, and animals slaughtered for other than Allah. Among the favour of Allah upon you and His easing is that He permitted you to eat these forbidden things in necessity. Whoever is driven by necessity to eat something of them, not transgressing by eating beyond his need, nor overstepping the limits of Allah in what was permitted to him, there is no sin on him in that. Surely Allah is Forgiving to His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:174",
+   "ar": "إن الذين يُخْفون ما أنزل الله في كتبه من صفة محمد صلى الله عليه وسلم وغير ذلك من الحق، ويحرصون على أخذ عوض قليل من عرض الحياة الدنيا مقابل هذا الإخفاء، هؤلاء ما يأكلون في مقابلة كتمان الحق إلا نار جهنم تتأجج في بطونهم، ولا يكلمهم الله يوم القيامة لغضبه وسخطه عليهم، ولا يطهرهم من دنس ذنوبهم وكفرهم، ولهم عذاب موجع.",
+   "sentences": [
+    "Kuwa qariya waxa Alle ku soo dejiyay kutubtiisa oo ah tilmaanta Muxammad ﷺ iyo xaq kale, oo ku dadaala inay qaataan beddel yar oo ka mid ah alaabta nolosha adduunka qarintaas beddelkeeda, kuwaasi waxay xaqa qarintiisa beddelkiisa ku cunaan dab Jahannam oo caloolahooda ka ololaya mooyaane, Allena lama hadlo Maalinta Qiyaamaha cadhadiisa iyo xanaaqiisa ay ku qabto awgeed, mana ka daahiriyo wasakhda dembiyadooda iyo gaalnimadooda, waxayna leeyihiin cadaab xanuun badan."
+   ],
+   "text": "Kuwa qariya waxa Alle ku soo dejiyay kutubtiisa oo ah tilmaanta Muxammad ﷺ iyo xaq kale, oo ku dadaala inay qaataan beddel yar oo ka mid ah alaabta nolosha adduunka qarintaas beddelkeeda, kuwaasi waxay xaqa qarintiisa beddelkiisa ku cunaan dab Jahannam oo caloolahooda ka ololaya mooyaane, Allena lama hadlo Maalinta Qiyaamaha cadhadiisa iyo xanaaqiisa ay ku qabto awgeed, mana ka daahiriyo wasakhda dembiyadooda iyo gaalnimadooda, waxayna leeyihiin cadaab xanuun badan.",
+   "backSentences": [
+    "Those who conceal what Allah sent down in His books of the description of Muhammad ﷺ and other truth, and are eager to take a small price of the goods of the life of this world in return for this concealment, these eat, in return for concealing the truth, nothing but the fire of Hell blazing in their bellies, and Allah will not speak to them on the Day of Resurrection because of His anger and displeasure with them, nor purify them from the filth of their sins and their disbelief, and they have a painful punishment."
+   ],
+   "backTranslation": "Those who conceal what Allah sent down in His books of the description of Muhammad ﷺ and other truth, and are eager to take a small price of the goods of the life of this world in return for this concealment, these eat, in return for concealing the truth, nothing but the fire of Hell blazing in their bellies, and Allah will not speak to them on the Day of Resurrection because of His anger and displeasure with them, nor purify them from the filth of their sins and their disbelief, and they have a painful punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jahannam",
+    "m.qiyamah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:175",
+   "ar": "أولئك المتصفون بهذه الصفات استبدلوا الضلالة بالهدى وعذاب الله بمغفرته، فما أشد جراءتهم على النار بعملهم أعمال أهل النار!! يعجب الله من إقدامهم على ذلك، فاعجبوا -أيها الناس- من جراءتهم، ومن صبرهم على النار ومكثهم فيها. وهذا على وجه الاستهانة بهم، والاستخفاف بأمرهم.",
+   "sentences": [
+    "Kuwaas ku sifoobay sifooyinkan waxay habowga ku beddeleen hanuunka, cadaabka Allena dembi dhaafkiisa, ee maxaa ka daran sida ay ugu dhiirradeen Naarta iyagoo camal fala camalka ehlu Naarta.",
+    "Alle wuxuu la yaabay sida ay arrintaas ugu dhiirradeen, ee la yaaba – dadow – dhiirranaantooda, iyo sida ay ugu adkaysanayaan Naarta oo ay ugu jirayaan.",
+    "Tanna waa iyaga oo la quudhsanayo, arrintoodana la fududaysanayo."
+   ],
+   "text": "Kuwaas ku sifoobay sifooyinkan waxay habowga ku beddeleen hanuunka, cadaabka Allena dembi dhaafkiisa, ee maxaa ka daran sida ay ugu dhiirradeen Naarta iyagoo camal fala camalka ehlu Naarta. Alle wuxuu la yaabay sida ay arrintaas ugu dhiirradeen, ee la yaaba – dadow – dhiirranaantooda, iyo sida ay ugu adkaysanayaan Naarta oo ay ugu jirayaan. Tanna waa iyaga oo la quudhsanayo, arrintoodana la fududaysanayo.",
+   "backSentences": [
+    "Those described by these qualities exchanged error for guidance, and the punishment of Allah for His forgiveness; how great is their boldness towards the Fire, doing the deeds of the people of the Fire.",
+    "Allah marvels at their rushing into that, so marvel – O people – at their boldness, and at their endurance of the Fire and their staying in it.",
+    "And this is by way of contempt for them, and making light of their affair."
+   ],
+   "backTranslation": "Those described by these qualities exchanged error for guidance, and the punishment of Allah for His forgiveness; how great is their boldness towards the Fire, doing the deeds of the people of the Fire. Allah marvels at their rushing into that, so marvel – O people – at their boldness, and at their endurance of the Fire and their staying in it. And this is by way of contempt for them, and making light of their affair.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:176",
+   "ar": "ذلك العذاب الذي استحقوه بسبب أن الله تعالى نزَّل كتبه على رسله مشتملة على الحق المبين، فكفروا به. وإن الذين اختلفوا في الكتاب فأمنوا ببعضه وكفروا ببعضه، لفي منازعة ومفارقة بعيدة عن الرشد والصواب.",
+   "sentences": [
+    "Cadaabkaas ay mudanaadeen waxaa sabab u ah in Alle Tacaalaa rusushiisa ku soo dejiyay kutubtiisa oo xambaarsan xaqa cad, markaasay ku gaaloobeen.",
+    "Kuwa isku khilaafay Kitaabka, oo qaar rumeeyay qaarna ku gaaloobay, waxay ku sugan yihiin muran iyo kala tag ka fog toosnaanta iyo saxa."
+   ],
+   "text": "Cadaabkaas ay mudanaadeen waxaa sabab u ah in Alle Tacaalaa rusushiisa ku soo dejiyay kutubtiisa oo xambaarsan xaqa cad, markaasay ku gaaloobeen. Kuwa isku khilaafay Kitaabka, oo qaar rumeeyay qaarna ku gaaloobay, waxay ku sugan yihiin muran iyo kala tag ka fog toosnaanta iyo saxa.",
+   "backSentences": [
+    "That punishment which they deserved is because Allah the Exalted sent down His books upon His messengers containing the clear truth, and they disbelieved in it.",
+    "And those who differed over the Book, believing in part of it and disbelieving in part, are in dispute and separation far from right guidance and what is correct."
+   ],
+   "backTranslation": "That punishment which they deserved is because Allah the Exalted sent down His books upon His messengers containing the clear truth, and they disbelieved in it. And those who differed over the Book, believing in part of it and disbelieving in part, are in dispute and separation far from right guidance and what is correct.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:178",
+   "ar": "يا أيها الذين صدقوا الله ورسوله وعملوا بشرعه فرض الله عليكم أن تقتصوا من القاتل عمدا بقتله، بشرط المساواة والمماثلة: يُقتل الحر بمثله، والعبد بمثله، والأنثى بمثلها. فمن سامحه ولي المقتول بالعفو عن الاقتصاص منه والاكتفاء بأخذ الدية -وهي قدر مالي محدد يدفعه الجاني مقابل العفو عنه- فليلتزم الطرفان بحسن الخلق، فيطالب الولي بالدية من غير عنف، ويدفع القاتل إليه حقه بإحسان، مِن غير تأخير ولا نقص. ذلك العفو مع أخذ الدية تخفيف من ربكم ورحمة بكم؛ لما فيه من التسهيل والانتفاع. فمَن قتل القاتل بعد العفو عنه وأَخْذِ الدية فله عذاب أليم بقتله قصاصًا في الدنيا، أو بالنار في الآخرة.",
+   "sentences": [
+    "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, Alle wuxuu idinku waajibiyay inaad qisaas ka qaaddaan qofka ula kas wax u dila, adigoo dila, shuruud ahaan sinnaan iyo isu ekaansho: xorka waxaa loo dilaa mid la mid ah, addoonkana mid la mid ah, dheddiggana mid la mid ah.",
+    "Qofkii uu ka saamaxo waliga qofka la dilay isagoo ka cafiya qisaasta oo ku qanca qaadashada diyada – waana qadar lacageed oo go’an oo dembiiluhu bixiyo cafiska beddelkiisa –, labada dhinac ha ku dhegaan akhlaaq wanaagsan: waligu ha weydiisto diyada isagoo aan adkayn, dilahuna ha u bixiyo xaqiisa si wanaagsan, isagoo aan dib u dhigin, waxna ka dhimin.",
+    "Cafiskaas oo ay la socoto qaadashada diyadu waa fududayn xagga Rabbigiin ah iyo naxariis aad idiin u leedahay;",
+    "waxa ku jira oo ah sahlanaan iyo ka faa’iidaysi awgeed.",
+    "Qofkii dila dilihii kaddib cafiska iyo qaadashada diyada, wuxuu leeyahay cadaab xanuun badan: in qisaas lagu dilo adduunka, ama Naarta Aakhirada."
+   ],
+   "text": "Kuwa rumeeyow Alle iyo Rasuulkiisa oo ku camal falay sharcigiisa, Alle wuxuu idinku waajibiyay inaad qisaas ka qaaddaan qofka ula kas wax u dila, adigoo dila, shuruud ahaan sinnaan iyo isu ekaansho: xorka waxaa loo dilaa mid la mid ah, addoonkana mid la mid ah, dheddiggana mid la mid ah. Qofkii uu ka saamaxo waliga qofka la dilay isagoo ka cafiya qisaasta oo ku qanca qaadashada diyada – waana qadar lacageed oo go’an oo dembiiluhu bixiyo cafiska beddelkiisa –, labada dhinac ha ku dhegaan akhlaaq wanaagsan: waligu ha weydiisto diyada isagoo aan adkayn, dilahuna ha u bixiyo xaqiisa si wanaagsan, isagoo aan dib u dhigin, waxna ka dhimin. Cafiskaas oo ay la socoto qaadashada diyadu waa fududayn xagga Rabbigiin ah iyo naxariis aad idiin u leedahay; waxa ku jira oo ah sahlanaan iyo ka faa’iidaysi awgeed. Qofkii dila dilihii kaddib cafiska iyo qaadashada diyada, wuxuu leeyahay cadaab xanuun badan: in qisaas lagu dilo adduunka, ama Naarta Aakhirada.",
+   "backSentences": [
+    "O you who believed Allah and His Messenger and acted by His law, Allah has made it obligatory upon you to take retaliation on the one who kills deliberately, by killing him, on the condition of equality and likeness: the free is killed for his like, the slave for his like, and the female for her like.",
+    "Whoever is pardoned by the guardian of the slain, who forgoes retaliation against him and is content with taking the blood money – a set amount of money the offender pays in return for being pardoned –, let both sides keep good conduct: let the guardian ask for the blood money without harshness, and let the killer pay him his right in a good way, without delay or reduction.",
+    "That pardon together with taking the blood money is a lightening from your Lord and a mercy to you;",
+    "because of the ease and benefit in it.",
+    "Whoever kills the killer after he has been pardoned and the blood money taken has a painful punishment: being killed in retaliation in this world, or the Fire in the Hereafter."
+   ],
+   "backTranslation": "O you who believed Allah and His Messenger and acted by His law, Allah has made it obligatory upon you to take retaliation on the one who kills deliberately, by killing him, on the condition of equality and likeness: the free is killed for his like, the slave for his like, and the female for her like. Whoever is pardoned by the guardian of the slain, who forgoes retaliation against him and is content with taking the blood money – a set amount of money the offender pays in return for being pardoned –, let both sides keep good conduct: let the guardian ask for the blood money without harshness, and let the killer pay him his right in a good way, without delay or reduction. That pardon together with taking the blood money is a lightening from your Lord and a mercy to you; because of the ease and benefit in it. Whoever kills the killer after he has been pardoned and the blood money taken has a painful punishment: being killed in retaliation in this world, or the Fire in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:179",
+   "ar": "ولكم في تشريع القصاص وتنفيذه حياة آمنة -يا أصحاب العقول السليمة-؛ رجاء تقوى الله وخشيته بطاعته دائمًا.",
+   "sentences": [
+    "Sharciyeynta qisaasta iyo fulinteeda waxaa idiin ku jira nolol aamin ah – kuwa caqliga saliimka ah lehow –;",
+    "iyadoo la rajaynayo inaad Alle ka dhowrsataan oo aad ka baqdaan idinkoo had iyo jeer adeeca."
+   ],
+   "text": "Sharciyeynta qisaasta iyo fulinteeda waxaa idiin ku jira nolol aamin ah – kuwa caqliga saliimka ah lehow –; iyadoo la rajaynayo inaad Alle ka dhowrsataan oo aad ka baqdaan idinkoo had iyo jeer adeeca.",
+   "backSentences": [
+    "In legislating retaliation and carrying it out there is for you a secure life – O people of sound minds –;",
+    "in the hope that you will guard yourselves against Allah and fear Him, always obeying Him."
+   ],
+   "backTranslation": "In legislating retaliation and carrying it out there is for you a secure life – O people of sound minds –; in the hope that you will guard yourselves against Allah and fear Him, always obeying Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:181",
+   "ar": "فمَن غَيَّر وصية الميت بعدما سمعها منه قبل موته، فإنما الذنب على مَن غيَّر وبدَّل. إن الله سميع لوصيتكم وأقوالكم، عليم بما تخفيه صدوركم من الميل إلى الحق والعدل أو الجور والحيف، وسيجازيكم على ذلك.",
+   "sentences": [
+    "Qofkii beddela dardaaranka qofka dhintay kaddib markuu ka maqlay ka hor dhimashadiisa, dembigu wuxuu uun saaran yahay kii beddelay oo wax ka beddelay.",
+    "Hubaal Alle wuu maqlaa dardaarankiinna iyo hadalladiinna, wuuna og yahay waxa laabihiinnu qariyaan oo ah u janjeedhka xaqa iyo caddaaladda ama xaqdarrada iyo eexda, wuuna idinkaga abaal marin doonaa."
+   ],
+   "text": "Qofkii beddela dardaaranka qofka dhintay kaddib markuu ka maqlay ka hor dhimashadiisa, dembigu wuxuu uun saaran yahay kii beddelay oo wax ka beddelay. Hubaal Alle wuu maqlaa dardaarankiinna iyo hadalladiinna, wuuna og yahay waxa laabihiinnu qariyaan oo ah u janjeedhka xaqa iyo caddaaladda ama xaqdarrada iyo eexda, wuuna idinkaga abaal marin doonaa.",
+   "backSentences": [
+    "Whoever changes the bequest of the dead person after hearing it from him before his death, the sin is only on the one who altered and changed it.",
+    "Surely Allah hears your bequests and your words, and knows what your breasts conceal of inclining to truth and justice or to injustice and partiality, and He will recompense you for it."
+   ],
+   "backTranslation": "Whoever changes the bequest of the dead person after hearing it from him before his death, the sin is only on the one who altered and changed it. Surely Allah hears your bequests and your words, and knows what your breasts conceal of inclining to truth and justice or to injustice and partiality, and He will recompense you for it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:185",
+   "ar": "شهر رمضان الذي ابتدأ الله فيه إنزال القرآن في ليلة القدر؛ هداية للناس إلى الحق، فيه أوضح الدلائل على هدى الله، وعلى الفارق بين الحق والباطل. فمن حضر منكم الشهر وكان صحيحًا مقيمًا فليصم نهاره. ويُرخَّص للمريض والمسافر في الفطر، ثم يقضيان عدد تلك الأيام. يريد الله تعالى بكم اليسر والسهولة في شرائعه، ولا يريد بكم العسر والمشقة، ولتكملوا عدة الصيام شهرًا، ولتختموا الصيام بتكبير الله في عيد الفطر، ولتعظموه على هدايته لكم، ولكي تشكروا له على ما أنعم به عليكم من الهداية والتوفيق والتيسير.",
+   "sentences": [
+    "“Bisha Ramadaan ee la soo dejiyey Qur’aanka” [al-Baqarah 2:185, tarjumaadda macnaha ee Yacob] – Alle wuxuu ku bilaabay soo dejinta Qur’aanka Habeenka Qadarka –;",
+    "isagoo hanuun dadka ugu ah xaqa, oo ay ku jiraan daliillada ugu cad ee hanuunka Alle, iyo kala saarista xaqa iyo baadilka.",
+    "Ee qofkii idinka mid ah ee bisha joogo isagoo caafimaad qaba oo dagan, ha soomo maalinteeda.",
+    "Kan bukaa iyo musaafirka waxaa loo fasaxay inay afuraan, kaddibna ha gudaan tirada maalmahaas.",
+    "Alle Tacaalaa wuxuu idinla doonayaa fududayn iyo sahlanaan sharciyadiisa, mana idinla doonayo dhib iyo culays, iyo inaad dhammaystirtaan tirada soonka oo ah bil, iyo inaad soonka ku khatimtaan weynaynta Alle Ciidda Fidriga, oo aad u weyneysaan hanuuninta uu idin hanuuniyay, iyo inaad ugu mahadnaqdaan wixii uu idinku nicmeeyay oo ah hanuun, waafajin iyo fududayn."
+   ],
+   "text": "“Bisha Ramadaan ee la soo dejiyey Qur’aanka” [al-Baqarah 2:185, tarjumaadda macnaha ee Yacob] – Alle wuxuu ku bilaabay soo dejinta Qur’aanka Habeenka Qadarka –; isagoo hanuun dadka ugu ah xaqa, oo ay ku jiraan daliillada ugu cad ee hanuunka Alle, iyo kala saarista xaqa iyo baadilka. Ee qofkii idinka mid ah ee bisha joogo isagoo caafimaad qaba oo dagan, ha soomo maalinteeda. Kan bukaa iyo musaafirka waxaa loo fasaxay inay afuraan, kaddibna ha gudaan tirada maalmahaas. Alle Tacaalaa wuxuu idinla doonayaa fududayn iyo sahlanaan sharciyadiisa, mana idinla doonayo dhib iyo culays, iyo inaad dhammaystirtaan tirada soonka oo ah bil, iyo inaad soonka ku khatimtaan weynaynta Alle Ciidda Fidriga, oo aad u weyneysaan hanuuninta uu idin hanuuniyay, iyo inaad ugu mahadnaqdaan wixii uu idinku nicmeeyay oo ah hanuun, waafajin iyo fududayn.",
+   "backSentences": [
+    "\"The month of Ramadan in which the Quran was sent down\" [2:185, translation of the meanings by Yacob] – Allah began the sending down of the Quran in it, on the Night of Decree –;",
+    "as guidance for people to the truth, containing the clearest proofs of the guidance of Allah, and the distinguishing between truth and falsehood.",
+    "So whoever of you is present in the month, healthy and resident, let him fast its days.",
+    "The sick person and the traveller are permitted to break the fast, then they make up the number of those days.",
+    "Allah the Exalted wants ease and facility for you in His laws, and does not want hardship and difficulty for you, and that you complete the number of the fast, a month, and close the fast with magnifying Allah at the Feast of Breaking the Fast, and glorify Him for His guiding you, and thank Him for what He favoured you with of guidance, success and ease."
+   ],
+   "backTranslation": "\"The month of Ramadan in which the Quran was sent down\" [2:185, translation of the meanings by Yacob] – Allah began the sending down of the Quran in it, on the Night of Decree –; as guidance for people to the truth, containing the clearest proofs of the guidance of Allah, and the distinguishing between truth and falsehood. So whoever of you is present in the month, healthy and resident, let him fast its days. The sick person and the traveller are permitted to break the fast, then they make up the number of those days. Allah the Exalted wants ease and facility for you in His laws, and does not want hardship and difficulty for you, and that you complete the number of the fast, a month, and close the fast with magnifying Allah at the Feast of Breaking the Fast, and glorify Him for His guiding you, and thank Him for what He favoured you with of guidance, success and ease.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.siyam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:185",
+     "sura": 2,
+     "aya": 185,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Bisha Ramadaan ee la soo dejiyey Qur’aanka",
+     "ar": "شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ",
+     "span": true
+    }
+   ],
+   "hadithExceptions": [
+    {
+     "run": "القرآن في ليلة القدر",
+     "reason": "the Muyassar's own statement that the Quran began to be sent down on the Night of Decree, explaining 2:185 (and 97:1); HadeethEnc 65232 (a report of Ibn Abbas) has the same four words inside a different sentence of his, which the Muyassar does not quote"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:188",
+   "ar": "ولا يأكل بعضكم مال بعض بسبب باطل كاليمين الكاذبة، والغصب، والسرقة، والرشوة، والربا ونحو ذلك، ولا تلقوا بالحجج الباطلة إلى الحكام؛ لتأكلوا عن طريق التخاصم أموال طائفة من الناس بالباطل، وأنتم تعلمون تحريم ذلك عليكم.",
+   "sentences": [
+    "Qaarkiin yaanu cunin maalka qaarka kale sabab baadil ah, sida dhaarta beenta ah, dhaca, xatooyada, laaluushka, ribada iyo wax la mid ah, hana u gudbinina xujooyin baadil ah xaakimiinta;",
+    "si aad dacwad ugu cuntaan maalka koox dadka ka mid ah si baadil ah, idinkoo og in taasi idinka xaaraan tahay."
+   ],
+   "text": "Qaarkiin yaanu cunin maalka qaarka kale sabab baadil ah, sida dhaarta beenta ah, dhaca, xatooyada, laaluushka, ribada iyo wax la mid ah, hana u gudbinina xujooyin baadil ah xaakimiinta; si aad dacwad ugu cuntaan maalka koox dadka ka mid ah si baadil ah, idinkoo og in taasi idinka xaaraan tahay.",
+   "backSentences": [
+    "Let none of you eat the wealth of another for a false reason, such as a lying oath, seizure, theft, bribery, usury and the like, and do not present false arguments to the rulers;",
+    "so that by way of litigation you eat the wealth of a group of people falsely, while you know that this is forbidden to you."
+   ],
+   "backTranslation": "Let none of you eat the wealth of another for a false reason, such as a lying oath, seizure, theft, bribery, usury and the like, and do not present false arguments to the rulers; so that by way of litigation you eat the wealth of a group of people falsely, while you know that this is forbidden to you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:190",
+   "ar": "وقاتلوا -أيها المؤمنون- لنصرة دين الله الذين يقاتلونكم، ولا ترتكبوا المناهي من المُثْلة، والغُلول، وقَتْلِ من لا يحل قتله من النساء والصبيان والشيوخ، ومن في حكمهم. إن الله لا يحب الذين يجاوزون حدوده، فيستحلون ما حرَّم الله ورسوله.",
+   "sentences": [
+    "La dagaallama – mu’miniintow – si aad u nusratosaan diinta Alle kuwa idinla dagaallama, hana falina waxyaalaha la reebay: meydka oo la gooyo, ghanimada oo la xado, iyo dilka qof aan dilkiisu bannaanayn sida haweenka, carruurta iyo odayaasha, iyo cid xukunkooda ah.",
+    "Hubaal Alle ma jecla kuwa ka gudba xuduudihiisa, ee bannaysta wixii Alle iyo Rasuulkiisu xarrimeen."
+   ],
+   "text": "La dagaallama – mu’miniintow – si aad u nusratosaan diinta Alle kuwa idinla dagaallama, hana falina waxyaalaha la reebay: meydka oo la gooyo, ghanimada oo la xado, iyo dilka qof aan dilkiisu bannaanayn sida haweenka, carruurta iyo odayaasha, iyo cid xukunkooda ah. Hubaal Alle ma jecla kuwa ka gudba xuduudihiisa, ee bannaysta wixii Alle iyo Rasuulkiisu xarrimeen.",
+   "backSentences": [
+    "Fight – O believers – to support the religion of Allah those who fight you, and do not commit what is forbidden: mutilation, stealing from the spoils, and killing those whose killing is not lawful, such as women, children and old men, and those in their position.",
+    "Surely Allah does not love those who overstep His limits and make lawful what Allah and His Messenger have forbidden."
+   ],
+   "backTranslation": "Fight – O believers – to support the religion of Allah those who fight you, and do not commit what is forbidden: mutilation, stealing from the spoils, and killing those whose killing is not lawful, such as women, children and old men, and those in their position. Surely Allah does not love those who overstep His limits and make lawful what Allah and His Messenger have forbidden.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:191",
+   "ar": "واقتلوا الذين يقاتلونكم من المشركين حيث وجدتموهم، وأخرجوهم من المكان الذي أخرجوكم منه وهو \"مكة\". والفتنة -وهي الكفر والشرك والصد عن الإسلام- أشد من قتلكم إياهم. ولا تبدؤوهم بالقتال عند المسجد الحرام تعظيمًا لحرماته حتى يبدؤوكم بالقتال فيه، فإن قاتلوكم في المسجد الحرام فاقتلوهم فيه. مثل ذلك الجزاء الرادع يكون جزاء الكافرين.",
+   "sentences": [
+    "Dila kuwa idinla dagaallama ee mushrikiinta ah meel kasta oo aad ka heshaan, oo ka saara meeshii ay idinka saareen, waana “Makkah”.",
+    "Fidnadu – waana gaalnimada, shirkiga iyo ka celinta Islaamka – ayaa ka daran inaad iyaga dishaan.",
+    "Hana ku bilaabina dagaal Masjidka Xurmada leh agtiisa iyadoo la weyneynayo xurmadiisa, ilaa ay idinku bilaabaan dagaal halkaas; haddii ay Masjidka Xurmada leh idinkula dagaallamaan, ku dila halkaas.",
+    "Abaalmarintaas oo kale ee celisa ayaa noqonaysa abaalmarinta gaalada."
+   ],
+   "text": "Dila kuwa idinla dagaallama ee mushrikiinta ah meel kasta oo aad ka heshaan, oo ka saara meeshii ay idinka saareen, waana “Makkah”. Fidnadu – waana gaalnimada, shirkiga iyo ka celinta Islaamka – ayaa ka daran inaad iyaga dishaan. Hana ku bilaabina dagaal Masjidka Xurmada leh agtiisa iyadoo la weyneynayo xurmadiisa, ilaa ay idinku bilaabaan dagaal halkaas; haddii ay Masjidka Xurmada leh idinkula dagaallamaan, ku dila halkaas. Abaalmarintaas oo kale ee celisa ayaa noqonaysa abaalmarinta gaalada.",
+   "backSentences": [
+    "Kill those of the polytheists who fight you wherever you find them, and drive them out of the place from which they drove you out, which is \"Makkah\".",
+    "And the persecution – which is disbelief, polytheism and barring from Islam – is worse than your killing them.",
+    "And do not begin fighting them at the Sacred Mosque, in reverence for its sanctity, until they begin fighting you there; if they fight you in the Sacred Mosque, kill them there.",
+    "Such deterring recompense is the recompense of the disbelievers."
+   ],
+   "backTranslation": "Kill those of the polytheists who fight you wherever you find them, and drive them out of the place from which they drove you out, which is \"Makkah\". And the persecution – which is disbelief, polytheism and barring from Islam – is worse than your killing them. And do not begin fighting them at the Sacred Mosque, in reverence for its sanctity, until they begin fighting you there; if they fight you in the Sacred Mosque, kill them there. Such deterring recompense is the recompense of the disbelievers.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.kuffar",
+    "m.makkah",
+    "m.mushrikun",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
