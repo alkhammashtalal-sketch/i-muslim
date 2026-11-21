@@ -523,6 +523,28 @@
    "reviewer": null
   },
   {
+   "id": "quran:2:27",
+   "ar": "الذين ينكثون عهد الله الذي أخذه عليهم بالتوحيد والطاعة، وقد أكَّده بإرسال الرسل، وإنزال الكتب، ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في الدنيا والآخرة.",
+   "sentences": [
+    "የአላህን በአንድነትና በመታዘዝ የያዘባቸውን ቃል ኪዳን የሚያፈርሱ፣ በመልክተኛ መላክና በመጻሕፍት መውረድ ያጸናው ሲሆን፣ እንደ ዝምድና መቁረጥና በምድር ላይ ብልሹነት ማሰራጨት ያሉ የአላህን ሃይማኖት የሚጥሱ፣ እነዚያ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ከሳሪዎች ናቸው።"
+   ],
+   "text": "የአላህን በአንድነትና በመታዘዝ የያዘባቸውን ቃል ኪዳን የሚያፈርሱ፣ በመልክተኛ መላክና በመጻሕፍት መውረድ ያጸናው ሲሆን፣ እንደ ዝምድና መቁረጥና በምድር ላይ ብልሹነት ማሰራጨት ያሉ የአላህን ሃይማኖት የሚጥሱ፣ እነዚያ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ከሳሪዎች ናቸው።",
+   "backSentences": [
+    "Those who break Allah's covenant that He took from them on oneness and obedience, which He confirmed by sending messengers and sending down books, and who violate Allah's religion such as cutting kinship and spreading corruption on the earth, those are the losers in this world and in the Hereafter."
+   ],
+   "backTranslation": "Those who break Allah's covenant that He took from them on oneness and obedience, which He confirmed by sending messengers and sending down books, and who violate Allah's religion such as cutting kinship and spreading corruption on the earth, those are the losers in this world and in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:28",
    "ar": "كيف تنكرون -أيُّها المشركون- وحدانية الله تعالى، وتشركون به غيره في العبادة مع البرهان القاطع عليها في أنفسكم؟ فلقد كنتم أمواتًا فأوجدكم ونفخ فيكم الحياة، ثم يميتكم بعد انقضاء آجالكم التي حددها لكم، ثم يعيدكم أحياء يوم البعث، ثم إليه ترجعون للحساب والجزاء.",
    "sentences": [
@@ -646,6 +668,175 @@
     "m.kuffar",
     "m.qiyamah"
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:49",
+   "ar": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، وترك بناتكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم.",
+   "sentences": [
+    "ከፈርዖንና ከተከታዮቹ በትር ባዳናችሁ ጊዜ በእናንተ ላይ ያለንን ጸጋ አስታውሱ፣ እነርሱ በከባድ ቅጣት ይቀጧችሁ፣ ወንዶች ልጆቻችሁን በብዛት ይገድሉና ሴቶች ልጆቻችሁን ለአገልግሎትና ለውርደት ይተዉ ነበር።",
+    "በዚህም ከጌታችሁ የሆነ ፈተና አለ፣ ከርሱም መዳናችሁ በሁሉም ዘመናችሁና ትውልዳችሁ አላህ ከፍ ያለውን ማመስገን የሚያስገድድ ታላቅ ጸጋ ነው።"
+   ],
+   "text": "ከፈርዖንና ከተከታዮቹ በትር ባዳናችሁ ጊዜ በእናንተ ላይ ያለንን ጸጋ አስታውሱ፣ እነርሱ በከባድ ቅጣት ይቀጧችሁ፣ ወንዶች ልጆቻችሁን በብዛት ይገድሉና ሴቶች ልጆቻችሁን ለአገልግሎትና ለውርደት ይተዉ ነበር። በዚህም ከጌታችሁ የሆነ ፈተና አለ፣ ከርሱም መዳናችሁ በሁሉም ዘመናችሁና ትውልዳችሁ አላህ ከፍ ያለውን ማመስገን የሚያስገድድ ታላቅ ጸጋ ነው።",
+   "backSentences": [
+    "Remember My blessing upon you when We saved you from Pharaoh and his followers, who punished you severely, killing your sons in great numbers and leaving your daughters for service and humiliation.",
+    "In this is a trial from your Lord, and your deliverance from it is a great blessing that obliges thanking Allah, the Exalted, in all your times and generations."
+   ],
+   "backTranslation": "Remember My blessing upon you when We saved you from Pharaoh and his followers, who punished you severely, killing your sons in great numbers and leaving your daughters for service and humiliation. In this is a trial from your Lord, and your deliverance from it is a great blessing that obliges thanking Allah, the Exalted, in all your times and generations.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:51",
+   "ar": "واذكروا نعمتنا عليكم: حين واعدنا موسى أربعين ليلة لإنزال التوراة هدايةً ونورًا لكم، فإذا بكم تنتهزون فرصة غيابه هذه المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله - وهذا أشنع الكفر بالله- وأنتم ظالمون باتخاذكم العجل إلهًا.",
+   "sentences": [
+    "በእናንተ ላይ ያለንን ጸጋ አስታውሱ፡ ሙሳን ለእናንተ መመሪያና ብርሃን የሆነውን ተውራት ለማውረድ አርባ ሌሊት ባቆምን ጊዜ፣ በዚህ አጭር ጊዜ በአለመኖሩ አጋጣሚ ተጠቅማችሁ በእጃችሁ የሠራችሁትን ጥጃ ከአላህ ሌላ አምላክ አደረጋችሁ – ይህም በአላህ ከሁሉ የከፋ ክህደት ነው –፣ ጥጃን አምላክ በማድረጋችሁ በደለኞች ነበራችሁ።"
+   ],
+   "text": "በእናንተ ላይ ያለንን ጸጋ አስታውሱ፡ ሙሳን ለእናንተ መመሪያና ብርሃን የሆነውን ተውራት ለማውረድ አርባ ሌሊት ባቆምን ጊዜ፣ በዚህ አጭር ጊዜ በአለመኖሩ አጋጣሚ ተጠቅማችሁ በእጃችሁ የሠራችሁትን ጥጃ ከአላህ ሌላ አምላክ አደረጋችሁ – ይህም በአላህ ከሁሉ የከፋ ክህደት ነው –፣ ጥጃን አምላክ በማድረጋችሁ በደለኞች ነበራችሁ።",
+   "backSentences": [
+    "Remember My blessing upon you: when We set forty nights for Moses for sending down the Torah as guidance and light for you, you took advantage of his absence in this short time and made the calf you made with your hands a god besides Allah – and this is the worst disbelief in Allah –, and you were wrongdoers by making the calf a god."
+   ],
+   "backTranslation": "Remember My blessing upon you: when We set forty nights for Moses for sending down the Torah as guidance and light for you, you took advantage of his absence in this short time and made the calf you made with your hands a god besides Allah – and this is the worst disbelief in Allah –, and you were wrongdoers by making the calf a god.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:52",
+   "ar": "ثمَّ تجاوزنا عن هذه الفعلة المنكرة، وقَبِلْنَا توبتكم بعد عودة موسى؛ رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+   "sentences": [
+    "ከዚያ ይህን ክፉ ድርጊት ይቅር አልን፣ ሙሳ ከተመለሰ በኋላ ንስሐችሁን ተቀበልን፤",
+    "በጸጋዎቹና በችሮታዎቹ አላህን እንድታመሰግኑና በክህደትና በትዕቢት እንዳትቀጥሉ ተስፋ በማድረግ።"
+   ],
+   "text": "ከዚያ ይህን ክፉ ድርጊት ይቅር አልን፣ ሙሳ ከተመለሰ በኋላ ንስሐችሁን ተቀበልን፤ በጸጋዎቹና በችሮታዎቹ አላህን እንድታመሰግኑና በክህደትና በትዕቢት እንዳትቀጥሉ ተስፋ በማድረግ።",
+   "backSentences": [
+    "Then We forgave this evil deed and accepted your repentance after Moses returned;",
+    "hoping that you would thank Allah for His blessings and favours and not continue in disbelief and arrogance."
+   ],
+   "backTranslation": "Then We forgave this evil deed and accepted your repentance after Moses returned; hoping that you would thank Allah for His blessings and favours and not continue in disbelief and arrogance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:55",
+   "ar": "واذكروا إذ قلتم: يا موسى لن نصدقك في أن الكلام الذي نسمعه منك هو كلام الله، حتى نرى الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعينكم، فقَتَلَتْكم بسبب ذنوبكم، وجُرْأتكم على الله تعالى.",
+   "sentences": [
+    "«ሙሳ ሆይ፣ ከአንተ የምንሰማው ቃል የአላህ ቃል መሆኑን አላህን በግልጽ እስክናይ ድረስ አናምንህም» ባላችሁ ጊዜ አስታውሱ፣ ስለዚህ ከሰማይ በዓይናችሁ ያያችሁት እሳት ወርዶ በኃጢአታችሁና በአላህ ከፍ ያለው ላይ በነበራችሁ ድፍረት ምክንያት ገደላችሁ።"
+   ],
+   "text": "«ሙሳ ሆይ፣ ከአንተ የምንሰማው ቃል የአላህ ቃል መሆኑን አላህን በግልጽ እስክናይ ድረስ አናምንህም» ባላችሁ ጊዜ አስታውሱ፣ ስለዚህ ከሰማይ በዓይናችሁ ያያችሁት እሳት ወርዶ በኃጢአታችሁና በአላህ ከፍ ያለው ላይ በነበራችሁ ድፍረት ምክንያት ገደላችሁ።",
+   "backSentences": [
+    "Remember when you said: Moses, we will not believe you that the speech we hear from you is the speech of Allah until we see Allah plainly, so a fire from the sky that you saw with your eyes came down and killed you because of your sins and your audacity toward Allah, the Exalted."
+   ],
+   "backTranslation": "Remember when you said: Moses, we will not believe you that the speech we hear from you is the speech of Allah until we see Allah plainly, so a fire from the sky that you saw with your eyes came down and killed you because of your sins and your audacity toward Allah, the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:56",
+   "ar": "ثم أحييناكم مِن بعد موتكم بالصاعقة؛ لتشكروا نعمة الله عليكم، فهذا الموت عقوبة لهم، ثم بعثهم الله لاستيفاء آجالهم.",
+   "sentences": [
+    "ከዚያ ከሞታችሁ በኋላ በመብረቅ ሕያው አደረግናችሁ፤",
+    "በእናንተ ላይ ያለውን የአላህ ጸጋ እንድታመሰግኑ፣ ይህ ሞት ለእነርሱ ቅጣት ነበር፣ ከዚያ አላህ ዘመናቸውን እንዲያጠናቅቁ አስነሳቸው።"
+   ],
+   "text": "ከዚያ ከሞታችሁ በኋላ በመብረቅ ሕያው አደረግናችሁ፤ በእናንተ ላይ ያለውን የአላህ ጸጋ እንድታመሰግኑ፣ ይህ ሞት ለእነርሱ ቅጣት ነበር፣ ከዚያ አላህ ዘመናቸውን እንዲያጠናቅቁ አስነሳቸው።",
+   "backSentences": [
+    "Then We brought you back to life after your death by the thunderbolt;",
+    "so that you thank Allah's blessing upon you, this death was a punishment for them, then Allah raised them to complete their terms."
+   ],
+   "backTranslation": "Then We brought you back to life after your death by the thunderbolt; so that you thank Allah's blessing upon you, this death was a punishment for them, then Allah raised them to complete their terms.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:63",
+   "ar": "واذكروا -يا بني إسرائيل- حين أَخَذْنا العهد المؤكَّد منكم بالإيمان بالله وإفراده بالعبادة، ورفعنا جبل الطور فوقكم، وقلنا لكم: خذوا الكتاب الذي أعطيناكم بجدٍ واجتهاد واحفظوه، وإلا أطبقنا عليكم الجبل، ولا تنسوا التوراة قولا وعملا كي تتقوني وتخافوا عقابي.",
+   "sentences": [
+    "– የእስራኤል ልጆች ሆይ – ከእናንተ በአላህ በማመንና እርሱን ብቻ በመገዛት ጠንካራ ቃል ኪዳን በወሰድንና የጡር ተራራን ከላያችሁ ባነሳን ጊዜ አስታውሱ፣ «የሰጠናችሁን መጽሐፍ በጥንቃቄና በጥረት ያዙ አጥኑትም፣ ያለበለዚያ ተራራውን እንደፈናባችሁ» አልናችሁ፣ ተውራትንም በቃልና በሥራ አትርሱ ትፈሩኝና ቅጣቴን ትጠነቀቁ ዘንድ።"
+   ],
+   "text": "– የእስራኤል ልጆች ሆይ – ከእናንተ በአላህ በማመንና እርሱን ብቻ በመገዛት ጠንካራ ቃል ኪዳን በወሰድንና የጡር ተራራን ከላያችሁ ባነሳን ጊዜ አስታውሱ፣ «የሰጠናችሁን መጽሐፍ በጥንቃቄና በጥረት ያዙ አጥኑትም፣ ያለበለዚያ ተራራውን እንደፈናባችሁ» አልናችሁ፣ ተውራትንም በቃልና በሥራ አትርሱ ትፈሩኝና ቅጣቴን ትጠነቀቁ ዘንድ።",
+   "backSentences": [
+    "Remember – O Children of Israel – when We took a firm covenant from you on believing in Allah and worshipping Him alone, and raised Mount Tur above you, and said: take the book We gave you with care and effort and study it, otherwise We will cover you with the mountain, and do not forget the Torah in word and deed, so that you fear Me and beware of My punishment."
+   ],
+   "backTranslation": "Remember – O Children of Israel – when We took a firm covenant from you on believing in Allah and worshipping Him alone, and raised Mount Tur above you, and said: take the book We gave you with care and effort and study it, otherwise We will cover you with the mountain, and do not forget the Torah in word and deed, so that you fear Me and beware of My punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:64",
+   "ar": "ثم خالفتم وعصيتم مرة أخرى، بعد أَخْذِ الميثاق ورَفْع الجبل كشأنكم دائمًا. فلولا فَضْلُ الله عليكم ورحمته بالتوبة، والتجاوز عن خطاياكم، لصرتم من الخاسرين في الدنيا والآخرة.",
+   "sentences": [
+    "ከዚያ ቃል ኪዳኑ ከተወሰደና ተራራው ከተነሳ በኋላ እንደ ልማዳችሁ እንደገና ተላለፋችሁ ዐመፃችሁም።",
+    "በእናንተ ላይ የአላህ ችሮታና በንስሐና በስህተቶቻችሁ ይቅርታ የሆነው እዝነቱ ባልኖረ ኖሮ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ከሳሪዎች ትሆኑ ነበር።"
+   ],
+   "text": "ከዚያ ቃል ኪዳኑ ከተወሰደና ተራራው ከተነሳ በኋላ እንደ ልማዳችሁ እንደገና ተላለፋችሁ ዐመፃችሁም። በእናንተ ላይ የአላህ ችሮታና በንስሐና በስህተቶቻችሁ ይቅርታ የሆነው እዝነቱ ባልኖረ ኖሮ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ከሳሪዎች ትሆኑ ነበር።",
+   "backSentences": [
+    "Then after the covenant was taken and the mountain raised, you transgressed and rebelled again as is your habit.",
+    "Were it not for Allah's favour upon you and His mercy, which is repentance and forgiveness of your errors, you would have been losers in this world and in the Hereafter."
+   ],
+   "backTranslation": "Then after the covenant was taken and the mountain raised, you transgressed and rebelled again as is your habit. Were it not for Allah's favour upon you and His mercy, which is repentance and forgiveness of your errors, you would have been losers in this world and in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:66",
+   "ar": "فجعلنا هذه القرية عبرة لمن بحضرتها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين؛ ليعلموا أنهم على الحق، فيثبتوا عليه.",
+   "sentences": [
+    "ስለዚህ ይህችን መንደር በዙሪያዋ ላሉ መንደሮች ዜናዋና የደረሰባት የደረሳቸው ትምህርት፣ ከርሷም በኋላ እንደዚህ ኃጢአት ለሚሠሩ ትምህርት፣ ለበጎዎችም ማስታወሻ አደረግናት፤",
+    "በእውነት ላይ መሆናቸውን አውቀው በርሱ ላይ እንዲጸኑ።"
+   ],
+   "text": "ስለዚህ ይህችን መንደር በዙሪያዋ ላሉ መንደሮች ዜናዋና የደረሰባት የደረሳቸው ትምህርት፣ ከርሷም በኋላ እንደዚህ ኃጢአት ለሚሠሩ ትምህርት፣ ለበጎዎችም ማስታወሻ አደረግናት፤ በእውነት ላይ መሆናቸውን አውቀው በርሱ ላይ እንዲጸኑ።",
+   "backSentences": [
+    "So We made this town a lesson for the towns around it to whom its news and what befell it reached, and a lesson for those who commit such sins after it, and a reminder for the righteous;",
+    "so that they know they are upon the truth and remain firm upon it."
+   ],
+   "backTranslation": "So We made this town a lesson for the towns around it to whom its news and what befell it reached, and a lesson for those who commit such sins after it, and a reminder for the righteous; so that they know they are upon the truth and remain firm upon it.",
+   "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
