@@ -2109,7 +2109,7 @@
   "v.now": "現在",
   "v.prevDay": "前の日",
   "v.nextDay": "次の日",
-  "v.hourStep": "{n} 時間",
+  "v.hourStep": "{n}時",
   "v.tz": "{place}の時刻",
   "v.timeLabel": "時刻"
  },
