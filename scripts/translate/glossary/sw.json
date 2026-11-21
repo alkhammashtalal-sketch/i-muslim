@@ -3399,5 +3399,384 @@
     "status": "draft"
    }
   }
+ },
+ "muyassar": {
+  "about": "Item A1 (add-on 0072-add234 §2.3): the recurring terms of al-Tafsir al-Muyassar as our method-2 translation into Swahili renders them, each in the wording of the human translation of the meanings in our data (swahili_rwwad, QuranEnc); the formulas «تبارك وتعالى», «سبحانه وتعالى» are left out (the row translates them in its own words). Draft until the independent review.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "Mwenyezi Mungu",
+    "back": "Allah",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "Mtume",
+    "forms": [
+     "mtume",
+     "Mitume",
+     "mitume"
+    ],
+    "back": "the Messenger",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "Nabii",
+    "forms": [
+     "nabii",
+     "Manabii",
+     "manabii"
+    ],
+    "back": "the Prophet",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "ﷺ",
+    "back": "ﷺ (peace and blessings of Allah be upon him)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.as": {
+    "ar": "عليه السلام",
+    "translit": "ʿalayhi al-salām",
+    "render": "amani iwe juu yake",
+    "back": "peace be upon him",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.salah": {
+    "ar": "الصلاة",
+    "translit": "al-ṣalāh",
+    "render": "Swala",
+    "forms": [
+     "swala",
+     "Sala"
+    ],
+    "back": "the prayer (salah)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.zakah": {
+    "ar": "الزكاة",
+    "translit": "al-zakāh",
+    "render": "Zaka",
+    "forms": [
+     "zaka"
+    ],
+    "back": "zakah",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.siyam": {
+    "ar": "الصيام",
+    "arForms": [
+     "الصوم"
+    ],
+    "translit": "al-ṣiyām",
+    "render": "funga",
+    "forms": [
+     "Funga"
+    ],
+    "back": "fasting",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.jannah": {
+    "ar": "الجنة",
+    "translit": "al-jannah",
+    "render": "Pepo",
+    "forms": [
+     "pepo"
+    ],
+    "back": "Paradise",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.jahannam": {
+    "ar": "جهنم",
+    "translit": "jahannam",
+    "render": "Jahannamu",
+    "back": "Hell (Jahannam)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.nar": {
+    "ar": "النار",
+    "translit": "al-nār",
+    "render": "Moto",
+    "forms": [
+     "moto"
+    ],
+    "back": "the Fire",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.qiyamah": {
+    "ar": "يوم القيامة",
+    "translit": "yawm al-qiyāmah",
+    "render": "Siku ya Kiyama",
+    "forms": [
+     "siku ya Kiyama"
+    ],
+    "back": "the Day of Resurrection",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.akhirah": {
+    "ar": "الآخرة",
+    "translit": "al-ākhirah",
+    "render": "Akhera",
+    "forms": [
+     "akhera"
+    ],
+    "back": "the Hereafter",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "dunia",
+    "forms": [
+     "Dunia"
+    ],
+    "back": "this world",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "Qur-ani",
+    "forms": [
+     "Qur'ani",
+     "Qur’ani"
+    ],
+    "back": "the Quran",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "Uislamu",
+    "forms": [
+     "Uislam",
+     "uislamu"
+    ],
+    "back": "Islam",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "imani",
+    "forms": [
+     "Imani"
+    ],
+    "back": "faith (iman)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "Waumini",
+    "forms": [
+     "waumini",
+     "muumini"
+    ],
+    "back": "the believers",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.kuffar": {
+    "ar": "الكفار",
+    "arForms": [
+     "الكافرين",
+     "الكافرون"
+    ],
+    "translit": "al-kuffār",
+    "render": "makafiri",
+    "forms": [
+     "Makafiri",
+     "kafiri"
+    ],
+    "back": "the disbelievers",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "washirikina",
+    "forms": [
+     "Washirikina",
+     "mshirikina"
+    ],
+    "back": "the polytheists (who associate others with Allah)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.shirk": {
+    "ar": "الشرك",
+    "translit": "al-shirk",
+    "render": "ushirikina",
+    "forms": [
+     "Ushirikina",
+     "kushirikisha"
+    ],
+    "back": "associating others with Allah (shirk)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.malaikah": {
+    "ar": "الملائكة",
+    "translit": "al-malāʾikah",
+    "render": "Malaika",
+    "forms": [
+     "malaika"
+    ],
+    "back": "the angels",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.shaytan": {
+    "ar": "الشيطان",
+    "arForms": [
+     "الشياطين"
+    ],
+    "translit": "al-shayṭān",
+    "render": "Shetani",
+    "forms": [
+     "shetani"
+    ],
+    "back": "Satan",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "Mola",
+    "forms": [
+     "mola"
+    ],
+    "back": "Lord",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "kuabudu",
+    "forms": [
+     "kumuabudu",
+     "ibada",
+     "Ibada"
+    ],
+    "back": "worship",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.huda": {
+    "ar": "الهدى",
+    "translit": "al-hudā",
+    "render": "uongofu",
+    "forms": [
+     "Uongofu"
+    ],
+    "back": "guidance",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.bath": {
+    "ar": "البعث",
+    "translit": "al-baʿth",
+    "render": "kufufuliwa",
+    "forms": [
+     "Kufufuliwa"
+    ],
+    "back": "the raising of the dead (resurrection)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.hisab": {
+    "ar": "الحساب",
+    "translit": "al-ḥisāb",
+    "render": "hesabu",
+    "forms": [
+     "Hesabu"
+    ],
+    "back": "the reckoning",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.surah": {
+    "ar": "السورة",
+    "translit": "al-sūrah",
+    "render": "sura",
+    "forms": [
+     "Sura"
+    ],
+    "back": "the sura",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.musa": {
+    "ar": "موسى",
+    "translit": "Mūsā",
+    "render": "Musa",
+    "back": "Musa (Moses)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.ibrahim": {
+    "ar": "إبراهيم",
+    "translit": "Ibrāhīm",
+    "render": "Ibrahim",
+    "back": "Ibrahim (Abraham)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.isa": {
+    "ar": "عيسى",
+    "translit": "ʿĪsā",
+    "render": "Isa",
+    "back": "'Isa (Jesus)",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.firawn": {
+    "ar": "فرعون",
+    "translit": "Firʿawn",
+    "render": "Firauni",
+    "back": "Pharaoh",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.thamud": {
+    "ar": "ثمود",
+    "translit": "Thamūd",
+    "render": "Thamudi",
+    "back": "Thamud",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   },
+   "m.makkah": {
+    "ar": "مكة",
+    "translit": "Makkah",
+    "render": "Makka",
+    "back": "Makkah",
+    "attested": "swahili_rwwad (QuranEnc) in our data"
+   }
+  }
  }
 }

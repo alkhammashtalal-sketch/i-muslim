@@ -3513,5 +3513,399 @@
     "status": "draft"
    }
   }
+ },
+ "muyassar": {
+  "about": "Item A1 (add-on 0072-add234 §2.3): the recurring terms of al-Tafsir al-Muyassar as our method-2 translation into Russian renders them, each in the wording of the human translation of the meanings in our data (russian_rwwad, QuranEnc); the formulas «تبارك وتعالى», «سبحانه وتعالى» are left out (the row translates them in its own words). Draft until the independent review.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "Аллах",
+    "forms": [
+     "Аллаха",
+     "Аллаху",
+     "Аллахом",
+     "Аллахе"
+    ],
+    "back": "Allah",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "Посланник",
+    "forms": [
+     "Посланника",
+     "Посланнику",
+     "Посланником",
+     "Посланники",
+     "Посланников",
+     "посланник",
+     "посланников"
+    ],
+    "back": "the Messenger",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "Пророк",
+    "forms": [
+     "Пророка",
+     "Пророку",
+     "Пророком",
+     "пророк",
+     "пророков",
+     "Пророки"
+    ],
+    "back": "the Prophet",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "ﷺ",
+    "back": "ﷺ (peace and blessings of Allah be upon him)",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.as": {
+    "ar": "عليه السلام",
+    "translit": "ʿalayhi al-salām",
+    "render": "мир ему",
+    "forms": [
+     "да благословит его Аллах",
+     "мир им"
+    ],
+    "back": "peace be upon him",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.salah": {
+    "ar": "الصلاة",
+    "translit": "al-ṣalāh",
+    "render": "молитва",
+    "forms": [
+     "молитвы",
+     "молитве",
+     "молитву",
+     "молитвой",
+     "молитв"
+    ],
+    "back": "the prayer (salah)",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.zakah": {
+    "ar": "الزكاة",
+    "translit": "al-zakāh",
+    "render": "закят",
+    "forms": [
+     "закята"
+    ],
+    "back": "zakah",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.siyam": {
+    "ar": "الصيام",
+    "arForms": [
+     "الصوم"
+    ],
+    "translit": "al-ṣiyām",
+    "render": "пост",
+    "forms": [
+     "поста",
+     "посту"
+    ],
+    "back": "fasting",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.hajj": {
+    "ar": "الحج",
+    "translit": "al-ḥajj",
+    "render": "хадж",
+    "forms": [
+     "хаджа"
+    ],
+    "back": "the Hajj",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.jannah": {
+    "ar": "الجنة",
+    "translit": "al-jannah",
+    "render": "Рай",
+    "forms": [
+     "рай",
+     "Рая",
+     "рая",
+     "Раю",
+     "раю"
+    ],
+    "back": "Paradise",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.jahannam": {
+    "ar": "جهنم",
+    "translit": "jahannam",
+    "render": "Джаханнам",
+    "forms": [
+     "Джаханнама"
+    ],
+    "back": "Hell (Jahannam)",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.nar": {
+    "ar": "النار",
+    "translit": "al-nār",
+    "render": "Огонь",
+    "forms": [
+     "Огня",
+     "огонь",
+     "огня"
+    ],
+    "back": "the Fire",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.akhirah": {
+    "ar": "الآخرة",
+    "translit": "al-ākhirah",
+    "render": "Последняя жизнь",
+    "forms": [
+     "Последней жизни",
+     "Последнюю жизнь",
+     "последняя жизнь",
+     "последней жизни",
+     "Последней жизнью"
+    ],
+    "back": "the Hereafter",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "ближайшая жизнь",
+    "forms": [
+     "ближайшей жизни",
+     "Ближайшая жизнь",
+     "мирская жизнь",
+     "мирской жизни"
+    ],
+    "back": "this world",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "Коран",
+    "forms": [
+     "Корана",
+     "Корану",
+     "Кораном",
+     "Коране"
+    ],
+    "back": "the Quran",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "ислам",
+    "forms": [
+     "ислама",
+     "Ислам"
+    ],
+    "back": "Islam",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "вера",
+    "forms": [
+     "веры",
+     "вере",
+     "веру",
+     "верой",
+     "уверовать",
+     "уверовали"
+    ],
+    "back": "faith (iman)",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "верующие",
+    "forms": [
+     "верующих",
+     "верующим",
+     "верующими",
+     "верующий"
+    ],
+    "back": "the believers",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.kuffar": {
+    "ar": "الكفار",
+    "arForms": [
+     "الكافرين",
+     "الكافرون"
+    ],
+    "translit": "al-kuffār",
+    "render": "неверующие",
+    "forms": [
+     "неверующих",
+     "неверующим",
+     "неверующими",
+     "неверные",
+     "неверных"
+    ],
+    "back": "the disbelievers",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "многобожники",
+    "forms": [
+     "многобожников",
+     "многобожникам",
+     "придающие Аллаху сотоварищей",
+     "придающих Аллаху сотоварищей",
+     "придающим Аллаху сотоварищей"
+    ],
+    "back": "the polytheists (who associate others with Allah)",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.shirk": {
+    "ar": "الشرك",
+    "translit": "al-shirk",
+    "render": "придание сотоварищей",
+    "forms": [
+     "многобожие",
+     "многобожия"
+    ],
+    "back": "associating others with Allah (shirk)",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.tawhid": {
+    "ar": "التوحيد",
+    "translit": "al-tawḥīd",
+    "render": "единобожие",
+    "forms": [
+     "единобожия",
+     "единобожию"
+    ],
+    "back": "the oneness of Allah (tawhid)",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.malaikah": {
+    "ar": "الملائكة",
+    "translit": "al-malāʾikah",
+    "render": "ангелы",
+    "forms": [
+     "ангелов",
+     "ангелам",
+     "ангелами"
+    ],
+    "back": "the angels",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.shaytan": {
+    "ar": "الشيطان",
+    "arForms": [
+     "الشياطين"
+    ],
+    "translit": "al-shayṭān",
+    "render": "шайтан",
+    "forms": [
+     "шайтана",
+     "шайтану",
+     "шайтаном",
+     "Шайтан"
+    ],
+    "back": "Satan",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "Господь",
+    "forms": [
+     "Господа",
+     "Господу",
+     "Господом",
+     "Господе",
+     "Господи"
+    ],
+    "back": "Lord",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "поклонение",
+    "forms": [
+     "поклонения",
+     "поклонению",
+     "поклонением",
+     "поклоняться",
+     "поклоняются"
+    ],
+    "back": "worship",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.huda": {
+    "ar": "الهدى",
+    "translit": "al-hudā",
+    "render": "руководство",
+    "forms": [
+     "руководства",
+     "прямой путь"
+    ],
+    "back": "guidance",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   },
+   "m.surah": {
+    "ar": "السورة",
+    "translit": "al-sūrah",
+    "render": "сура",
+    "forms": [
+     "суры",
+     "суре",
+     "суру"
+    ],
+    "back": "the sura",
+    "attested": "russian_rwwad (QuranEnc) in our data"
+   }
+  }
  }
 }
