@@ -391,15 +391,24 @@
 .sf-qibla-label {
   font-family: var(--font-ui);
   font-weight: 600;
-  font-size: 0.8125rem;
+  font-size: 0.78125rem;
   line-height: 1.4;
   color: #f1d391;
   text-shadow: 0 1px 4px rgba(4, 8, 24, 0.9);
 }
+.sf-qibla {
+  gap: 3px;
+}
+/* the NightHome board's mark (build2.py qibla_mark): 22 × 24, then a 6 px stem to the ridge */
 .sf-qibla-glyph svg {
-  width: 28px;
-  height: 28px;
-  filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.5));
+  display: block;
+  width: 22px;
+  height: 24px;
+}
+.sf-qibla-stem {
+  width: 1px;
+  height: 6px;
+  background: rgba(226, 194, 124, 0.7);
 }
 /* the rain's and the after-rain's lines (data/sky-rain.json, sky-after-rain.json, unchanged), on the sky as the Rain
  * board draws them: a dark glass, Amiri 19 px, the source line 12.5 px (add220 §5.6) */

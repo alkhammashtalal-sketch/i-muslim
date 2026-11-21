@@ -50,3 +50,13 @@ export const SealB = ({ id, angle }: { id: string; angle: number }) => (
     <rect x="-4.4" y="-4.4" width="8.8" height="8.8" rx="0.6" fill="none" stroke={BRASS.edge} strokeWidth="0.5" opacity="0.55" />
   </svg>
 )
+
+/** The qibla on «السماء»'s night horizon as the NightHome board draws it (build2.py qibla_mark, decision 265 (أ) §2):
+ *  the cube in outline, dark with a gold edge and its gold belt, and a thin stem down to the ridge. */
+export const HorizonCube = () => (
+  <svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true" focusable="false">
+    <path d="M11 2l9 4.5v11L11 22 2 17.5v-11z" fill="#11131a" stroke="#e2c27c" strokeWidth="1" />
+    <path d="M2 9.3l9 4.5 9-4.5" fill="none" stroke="#d4ad5e" strokeWidth="2.2" />
+    <path d="M11 13.8V22" stroke="#e2c27c" strokeWidth=".8" />
+  </svg>
+)
