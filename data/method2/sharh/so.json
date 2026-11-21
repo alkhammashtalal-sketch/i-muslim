@@ -145,6 +145,718 @@
    "reviewer": null
   },
   {
+   "id": "2936:sharh",
+   "hadith": "2936",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم أن الله تعالى إذا جمع يوم القيامة الأولين والآخرين لأجل الحساب، يَنصِب لكل خائن لم يفِ بعهدٍ التزم به مع الله أو مع الناس، علامةً يفضح بها على خيانته، ويُنادَى عليه يومئذ: \n\nهذه خيانة فلان بن فلان؛ لإظهار سوء صنيعه عند أهل المَحشر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2936",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in «الله تعالى إذا جمع يوم القيامة الأولين والآخرين» xisaabta awgeed, uu u taagi doono khaa'in kasta oo aan oofin ballan uu la galay Ilaahay ama dadka calaamad lagu fadeexeeyo khiyaanadiisa, maalintaasna lagu dul dhawaaqi doono:",
+    "Tani waa khiyaanadii hebel ina hebel;",
+    "si loo muujiyo xumaanta falkiisa dadka goobta la isugu soo ururiyo."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in «الله تعالى إذا جمع يوم القيامة الأولين والآخرين» xisaabta awgeed, uu u taagi doono khaa'in kasta oo aan oofin ballan uu la galay Ilaahay ama dadka calaamad lagu fadeexeeyo khiyaanadiisa, maalintaasna lagu dul dhawaaqi doono:\n\nTani waa khiyaanadii hebel ina hebel; si loo muujiyo xumaanta falkiisa dadka goobta la isugu soo ururiyo.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that «الله تعالى إذا جمع يوم القيامة الأولين والآخرين» for the reckoning, He will set up for every betrayer who did not fulfil a covenant he made with Allah or with people a sign by which he is disgraced for his betrayal, and that day it will be called out over him:",
+    "This is the betrayal of so-and-so son of so-and-so;",
+    "in order to show the evil of his deed to the people of the place of gathering."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that «الله تعالى إذا جمع يوم القيامة الأولين والآخرين» for the reckoning, He will set up for every betrayer who did not fulfil a covenant he made with Allah or with people a sign by which he is disgraced for his betrayal, and that day it will be called out over him: This is the betrayal of so-and-so son of so-and-so; in order to show the evil of his deed to the people of the place of gathering.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "الله تعالى إذا جمع يوم القيامة الأولين والآخرين"
+   ],
+   "keptMore": [
+    {
+     "ar": "الله تعالى إذا جمع يوم القيامة الأولين والآخرين",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2936:benefits",
+   "hadith": "2936",
+   "field": "benefits",
+   "ar": [
+    "تحريم الغدر وأنه من كبائر الذنوب؛ لأن فيه هذا الوعيد الشديد.",
+    "يشمل الغدر المتوعَّد عليه كل من ائتمنك على دمٍ، أو عِرْضٍ، أو سِرٍّ، أو مال فخنته، وأخلفت ظنه في أمانتك.",
+    "قال القرطبي: هذا خطاب منه للعرب بنحو ما كانت تفعل؛ لأنهم كانوا يرفعون للوفاء راية بيضاء، وللغدر راية سوداء، ليلوموا الغادر ويذموه، فاقتضى الحديث وقوع مثل ذلك للغادر؛ ليشتهر بصفته في القيامة فيذمه أهل الموقف.",
+    "قال ابن حجر: وفيه أن الناس يدعون يوم القيامة بآبائهم؛ لقوله فيه: \"هذه غدرة فلان ابن فلان\"."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2936",
+   "sentences": [
+    "Xaaraanimada khiyaanada iyo inay ka mid tahay dambiyada waaweyn;",
+    "maxaa yeelay waxaa ku jira hanjabaaddan adag.",
+    "Khiyaanada lagu hanjabay waxaa ku jira qof kasta oo kugu aaminay naf, sharaf, sir ama maal, aad khiyaamato oo aad ka baajiso fikirkii uu kaa qabay ee aaminnimadaada.",
+    "Al-Qurdubi wuxuu yiri: Kani waa khitaab uu Carabta kula hadlay sida ay iyagu wax u samayn jireen;",
+    "maxaa yeelay waxay oofinta u taagi jireen calan cad, khiyaanadana calan madow, si ay khaa'inka u canaantaan oo u caayaan, xadiiskuna wuxuu dhigayaa in khaa'inka wax la mid ah lagu sameeyo;",
+    "si uu sifadiisa ugu caan baxo Qiyaamaha, dadka goobta istaagga joogaana ay u caayaan.",
+    "Ibnu Xajar wuxuu yiri: Waxaa ku jira in dadka Maalinta Qiyaamaha loogu yeeri doono magacyada aabbayaashood;",
+    "maxaa yeelay xadiiska wuxuu ku yiri: \"هذه غدرة فلان ابن فلان\"."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    6
+   ],
+   "text": [
+    "Xaaraanimada khiyaanada iyo inay ka mid tahay dambiyada waaweyn; maxaa yeelay waxaa ku jira hanjabaaddan adag.",
+    "Khiyaanada lagu hanjabay waxaa ku jira qof kasta oo kugu aaminay naf, sharaf, sir ama maal, aad khiyaamato oo aad ka baajiso fikirkii uu kaa qabay ee aaminnimadaada.",
+    "Al-Qurdubi wuxuu yiri: Kani waa khitaab uu Carabta kula hadlay sida ay iyagu wax u samayn jireen; maxaa yeelay waxay oofinta u taagi jireen calan cad, khiyaanadana calan madow, si ay khaa'inka u canaantaan oo u caayaan, xadiiskuna wuxuu dhigayaa in khaa'inka wax la mid ah lagu sameeyo; si uu sifadiisa ugu caan baxo Qiyaamaha, dadka goobta istaagga joogaana ay u caayaan.",
+    "Ibnu Xajar wuxuu yiri: Waxaa ku jira in dadka Maalinta Qiyaamaha loogu yeeri doono magacyada aabbayaashood; maxaa yeelay xadiiska wuxuu ku yiri: \"هذه غدرة فلان ابن فلان\"."
+   ],
+   "backSentences": [
+    "The prohibition of betrayal and that it is among the major sins;",
+    "because there is this severe threat in it.",
+    "The betrayal that is threatened includes everyone who entrusted you with a life, honour, a secret or wealth and you betrayed him and failed the trust he placed in you.",
+    "Al-Qurtubi said: This is an address from him to the Arabs in the way they used to do;",
+    "because they used to raise a white banner for faithfulness and a black banner for betrayal, to blame and censure the betrayer, and the hadith requires that something like that happen to the betrayer;",
+    "so that he becomes known by his trait at the Resurrection and the people of the standing place censure him.",
+    "Ibn Hajar said: In it is that people will be called on the Day of Resurrection by their fathers;",
+    "because he said in it: \"هذه غدرة فلان ابن فلان\"."
+   ],
+   "backTranslation": "The prohibition of betrayal and that it is among the major sins; because there is this severe threat in it. The betrayal that is threatened includes everyone who entrusted you with a life, honour, a secret or wealth and you betrayed him and failed the trust he placed in you. Al-Qurtubi said: This is an address from him to the Arabs in the way they used to do; because they used to raise a white banner for faithfulness and a black banner for betrayal, to blame and censure the betrayer, and the hadith requires that something like that happen to the betrayer; so that he becomes known by his trait at the Resurrection and the people of the standing place censure him. Ibn Hajar said: In it is that people will be called on the Day of Resurrection by their fathers; because he said in it: \"هذه غدرة فلان ابن فلان\".",
+   "glossaryTerms": [
+    "s.qiyamah"
+   ],
+   "keptArabic": [
+    "هذه غدرة فلان ابن فلان"
+   ],
+   "termExceptions": {
+    "s.qiyamah": "«في القيامة» here is the Resurrection without «يوم»; rendered «Qiyaamaha»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2944:sharh",
+   "hadith": "2944",
+   "field": "sharh",
+   "ar": "أمر النبي صلى الله عليه وسلم المسلمين بسبع خصال ونهاهم عن سبع؛ فالتي أمرهم بها: \n\nأولها: زيارة المريض. \n\nوثانيها: اتباع الجنائز والمشاركة بالصلاة عليها ودفنها، والدعاء لها.\n\nوثالثها: الدعاء لمن عطس وحمد الله، بأن يقال له: يرحمك الله.\n\nورابعها: إبرار المقسم وتصديقه، بمعنى أنه لو حُلِفَ على أمر وأنت تقدر على جعله بارًّا فيه فأفعل؛ لئلا تحوجه إلى التكفير عن يمينه.\n\nوخامسها: نصر المظلوم، بمؤازرته ودفع ما يقع عليه من الظالم قدر الطاقة.\n\nوسادسها: إجابة الداعي إلى وليمة طعام، كوليمة عرس، أو عقيقة، أو غيرهما.\n\nوسابعها: إشاعة إلقاء السلام ونشره والرد عليه.\n\nوالتي نهاهم عنها: \n\nأولها: لبس خواتم الذهب والتحلي به.\n\nوثانيها: الشرب بآنية الفضة.\n\nوثالثها: الجلوس على المياثر، وهي فُرُش توضع على سَرج الفرس ورحل البعير من الحرير.\n\nورابعها: لبس الثوب المصنوع من كتان مخلوط بالحرير وتسمى: (القَسِّي).\n\nوخامسها: لبس الحرير.\n\nوسادسها: لبس الإستبرق، وهو: الحرير الغليظ.\n\nوسابعها: لبس الديباج، وهو: أفضل أنواع الحرير وأنفَسِه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2944",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu muslimiinta ku amray toddoba arrimood, «ونهاهم عن سبع»;",
+    "kuwa uu ku amray waa:",
+    "Midda kowaad: booqashada qofka buka.",
+    "Midda labaad: raacidda janaasooyinka iyo ka qaybgalka salaadda lagu tukanayo, aasniinkooda iyo duco loogu sameeyo.",
+    "Midda saddexaad: duco u samaynta qofka hindhisa ee Ilaahay ammaana, iyadoo lagu yiraahdo: Ilaahay ha kuu naxariisto.",
+    "Midda afraad: oofinta dhaarta qofka dhaarta iyo rumayntiisa, macnuhu waa haddii wax lagu dhaarto adiguna aad awood u leedahay inaad ka dhigto mid dhaartiisa oofiyay, samee;",
+    "si aadan ugu baahin inuu dhaartiisa kafaaro ka bixiyo.",
+    "Midda shanaad: u gargaaridda qofka la dulmiyay, adigoo garab istaagaya kana celinaya waxa dulmiluhu ku soo dejinayo inta awoodaada ah.",
+    "Midda lixaad: ka jawaabidda qofka kuugu yeera cunto, sida walimada aroosyada, caqiiqada ama wax kale.",
+    "Midda toddobaad: faafinta salaan bixinta, baahinteeda iyo ka jawaabideeda.",
+    "Kuwa uu ka reebayna waa:",
+    "Midda kowaad: xirashada kaatumada dahabka ah iyo isku qurxintiisa.",
+    "Midda labaad: ku cabbidda weelasha lacagta (fiddada).",
+    "Midda saddexaad: ku fadhiisashada al-mayaathir, oo ah gogol xariir ah oo la saaro kooraha faraska iyo heeryada geela.",
+    "Midda afraad: xirashada dharka laga sameeyay kattaan xariir lagu dhex daray, waxaana loo yaqaan: («القَسِّي»).",
+    "Midda shanaad: xirashada xariirta.",
+    "Midda lixaad: xirashada al-istabraq, oo ah: xariir qaro weyn.",
+    "Midda toddobaad: xirashada ad-diibaaj, oo ah: nooca xariirta ugu fiican uguna qaalisan."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu muslimiinta ku amray toddoba arrimood, «ونهاهم عن سبع»; kuwa uu ku amray waa:\n\nMidda kowaad: booqashada qofka buka.\n\nMidda labaad: raacidda janaasooyinka iyo ka qaybgalka salaadda lagu tukanayo, aasniinkooda iyo duco loogu sameeyo.\n\nMidda saddexaad: duco u samaynta qofka hindhisa ee Ilaahay ammaana, iyadoo lagu yiraahdo: Ilaahay ha kuu naxariisto.\n\nMidda afraad: oofinta dhaarta qofka dhaarta iyo rumayntiisa, macnuhu waa haddii wax lagu dhaarto adiguna aad awood u leedahay inaad ka dhigto mid dhaartiisa oofiyay, samee; si aadan ugu baahin inuu dhaartiisa kafaaro ka bixiyo.\n\nMidda shanaad: u gargaaridda qofka la dulmiyay, adigoo garab istaagaya kana celinaya waxa dulmiluhu ku soo dejinayo inta awoodaada ah.\n\nMidda lixaad: ka jawaabidda qofka kuugu yeera cunto, sida walimada aroosyada, caqiiqada ama wax kale.\n\nMidda toddobaad: faafinta salaan bixinta, baahinteeda iyo ka jawaabideeda.\n\nKuwa uu ka reebayna waa:\n\nMidda kowaad: xirashada kaatumada dahabka ah iyo isku qurxintiisa.\n\nMidda labaad: ku cabbidda weelasha lacagta (fiddada).\n\nMidda saddexaad: ku fadhiisashada al-mayaathir, oo ah gogol xariir ah oo la saaro kooraha faraska iyo heeryada geela.\n\nMidda afraad: xirashada dharka laga sameeyay kattaan xariir lagu dhex daray, waxaana loo yaqaan: («القَسِّي»).\n\nMidda shanaad: xirashada xariirta.\n\nMidda lixaad: xirashada al-istabraq, oo ah: xariir qaro weyn.\n\nMidda toddobaad: xirashada ad-diibaaj, oo ah: nooca xariirta ugu fiican uguna qaalisan.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, commanded the Muslims with seven things and «ونهاهم عن سبع»;",
+    "the ones he commanded them with are:",
+    "The first of them: visiting the sick.",
+    "The second: following funerals and taking part in the prayer over them, burying them and supplicating for them.",
+    "The third: supplicating for the one who sneezed and praised Allah, by saying to him: May Allah have mercy on you.",
+    "The fourth: fulfilling the oath of the one who swears and believing him, meaning that if an oath is sworn about a matter and you are able to make him fulfil it, then do it;",
+    "so that you do not make him need to expiate his oath.",
+    "The fifth: helping the wronged, by supporting him and repelling from him what the wrongdoer brings on him as far as one is able.",
+    "The sixth: answering the one who invites to a meal, like a wedding feast, an aqiqah or other than them.",
+    "The seventh: spreading the giving of the greeting of peace, making it widespread and returning it.",
+    "And the ones he forbade them are:",
+    "The first of them: wearing gold rings and adorning oneself with it.",
+    "The second: drinking from vessels of silver.",
+    "The third: sitting on al-mayathir, which are silk cushions placed on the saddle of the horse and the saddle of the camel.",
+    "The fourth: wearing the garment made of linen mixed with silk, which is called: («القَسِّي»).",
+    "The fifth: wearing silk.",
+    "The sixth: wearing al-istabraq, which is: thick silk.",
+    "The seventh: wearing ad-dibaj, which is: the best and most precious kind of silk."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, commanded the Muslims with seven things and «ونهاهم عن سبع»; the ones he commanded them with are: The first of them: visiting the sick. The second: following funerals and taking part in the prayer over them, burying them and supplicating for them. The third: supplicating for the one who sneezed and praised Allah, by saying to him: May Allah have mercy on you. The fourth: fulfilling the oath of the one who swears and believing him, meaning that if an oath is sworn about a matter and you are able to make him fulfil it, then do it; so that you do not make him need to expiate his oath. The fifth: helping the wronged, by supporting him and repelling from him what the wrongdoer brings on him as far as one is able. The sixth: answering the one who invites to a meal, like a wedding feast, an aqiqah or other than them. The seventh: spreading the giving of the greeting of peace, making it widespread and returning it. And the ones he forbade them are: The first of them: wearing gold rings and adorning oneself with it. The second: drinking from vessels of silver. The third: sitting on al-mayathir, which are silk cushions placed on the saddle of the horse and the saddle of the camel. The fourth: wearing the garment made of linen mixed with silk, which is called: («القَسِّي»). The fifth: wearing silk. The sixth: wearing al-istabraq, which is: thick silk. The seventh: wearing ad-dibaj, which is: the best and most precious kind of silk.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.muslim",
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ونهاهم عن سبع",
+    "القَسِّي"
+   ],
+   "keptMore": [
+    {
+     "ar": "ونهاهم عن سبع",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2944:benefits",
+   "hadith": "2944",
+   "field": "benefits",
+   "ar": [
+    "بيان شيء من حقوق المسلم على أخيه المسلم.",
+    "الأصل أن كل ما يرد في الشرع من أوامر أو نواهي يعم الرجال والنساء، إلا ما خُصَّ أنه من خصائص الرجال أو خصائص النساء.",
+    "دلت الأحاديث الأخرى على نهي المرأة عن اتباع الجنائز.",
+    "دلت الأحاديث الأخرى على جواز لبس الذهب والحرير للمرأة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2944",
+   "sentences": [
+    "Caddaynta qaar ka mid ah xuquuqda muslimku ku leeyahay walaalkiis muslimka ah.",
+    "Asalku waa in wax kasta oo shareecada ka yimaada oo amar ama reebid ah ay guud u yihiin ragga iyo haweenka, marka laga reebo wixii loo gaar yeelay inay ragga u gaar yihiin ama haweenka u gaar yihiin.",
+    "Axaadiis kale ayaa tilmaamay in haweenka laga reebay raacidda janaasooyinka.",
+    "Axaadiis kale ayaa tilmaamay bannaanaanta xirashada dahabka iyo xariirta ee haweenka."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Caddaynta qaar ka mid ah xuquuqda muslimku ku leeyahay walaalkiis muslimka ah.",
+    "Asalku waa in wax kasta oo shareecada ka yimaada oo amar ama reebid ah ay guud u yihiin ragga iyo haweenka, marka laga reebo wixii loo gaar yeelay inay ragga u gaar yihiin ama haweenka u gaar yihiin.",
+    "Axaadiis kale ayaa tilmaamay in haweenka laga reebay raacidda janaasooyinka.",
+    "Axaadiis kale ayaa tilmaamay bannaanaanta xirashada dahabka iyo xariirta ee haweenka."
+   ],
+   "backSentences": [
+    "Explaining some of the rights of the Muslim over his Muslim brother.",
+    "The principle is that every command or prohibition that comes in the Sharia covers men and women, except what was singled out as particular to men or particular to women.",
+    "Other hadiths indicated that women are forbidden to follow funerals.",
+    "Other hadiths indicated the permissibility of wearing gold and silk for women."
+   ],
+   "backTranslation": "Explaining some of the rights of the Muslim over his Muslim brother. The principle is that every command or prohibition that comes in the Sharia covers men and women, except what was singled out as particular to men or particular to women. Other hadiths indicated that women are forbidden to follow funerals. Other hadiths indicated the permissibility of wearing gold and silk for women.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2951:sharh",
+   "hadith": "2951",
+   "field": "sharh",
+   "ar": "أمر النبي صلى الله عليه وسلم أن يصنع له خاتم من ذهب، وكان إذا لبسه جعل فصه في باطن كفه اليمنى، فتبعه الصحابة على ذلك وصنعوا كما صنع، ثم بعد فترة جلس النبي صلى الله عليه وسلم على المنبر ليراه الناس، ثم قال: إني كنت ألبس هذا الخاتم، وأجعل فصه في داخل كفي، ثم رماه وقال: والله لا ألبسه أبدا، وكان ذلك بعد تحريمه، فرمى الصحابة خواتيمهم اقتداء برسول الله صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2951",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu amray in loo sameeyo kaatun dahab ah, markuu xirtana «جعل فصه في باطن كفه» midig, asaxaabtiina taas ayay ku raaceen oo sameeyeen sidii uu sameeyay, muddo ka dibna «جلس النبي صلى الله عليه وسلم على المنبر» si dadku u arkaan, dabadeedna «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» gudaha sacabkayga, kaddibna wuu tuuray oo yiri: «والله لا ألبسه أبدا», taasina waxay ahayd ka dib markii la xaaraameeyay, asaxaabtiina way tuureen kaatumadoodii iyagoo ku dayanaya Rasuulka nabadgelyo iyo naxariis Allaha siiyee."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu amray in loo sameeyo kaatun dahab ah, markuu xirtana «جعل فصه في باطن كفه» midig, asaxaabtiina taas ayay ku raaceen oo sameeyeen sidii uu sameeyay, muddo ka dibna «جلس النبي صلى الله عليه وسلم على المنبر» si dadku u arkaan, dabadeedna «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» gudaha sacabkayga, kaddibna wuu tuuray oo yiri: «والله لا ألبسه أبدا», taasina waxay ahayd ka dib markii la xaaraameeyay, asaxaabtiina way tuureen kaatumadoodii iyagoo ku dayanaya Rasuulka nabadgelyo iyo naxariis Allaha siiyee.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, ordered that a gold ring be made for him, and when he wore it «جعل فصه في باطن كفه» right, and the Companions followed him in that and did as he did, and after a while «جلس النبي صلى الله عليه وسلم على المنبر» so that the people would see him, then «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» inside my palm, then he threw it and said: «والله لا ألبسه أبدا», and that was after it was made unlawful, and the Companions threw their rings, following the Messenger, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, ordered that a gold ring be made for him, and when he wore it «جعل فصه في باطن كفه» right, and the Companions followed him in that and did as he did, and after a while «جلس النبي صلى الله عليه وسلم على المنبر» so that the people would see him, then «قال: إني كنت ألبس هذا الخاتم، وأجعل فصه» inside my palm, then he threw it and said: «والله لا ألبسه أبدا», and that was after it was made unlawful, and the Companions threw their rings, following the Messenger, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "جعل فصه في باطن كفه",
+    "جلس النبي صلى الله عليه وسلم على المنبر",
+    "قال: إني كنت ألبس هذا الخاتم، وأجعل فصه",
+    "والله لا ألبسه أبدا"
+   ],
+   "keptMore": [
+    {
+     "ar": "جعل فصه في باطن كفه",
+     "why": "sentence"
+    },
+    {
+     "ar": "جلس النبي صلى الله عليه وسلم على المنبر",
+     "why": "sentence"
+    },
+    {
+     "ar": "والله لا ألبسه أبدا",
+     "why": "speech"
+    }
+   ],
+   "notOwn": [
+    {
+     "ar": "خاتم من ذهب",
+     "why": "decision 114 (1): a noun phrase naming the thing made (a ring of gold), after the explainer's own verb «أمر أن يصنع له»; not the hadith's sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2951:benefits",
+   "hadith": "2951",
+   "field": "benefits",
+   "ar": [
+    "جواز التختم اقتداءًا بالنبي -صلى الله عليه وسلم-.",
+    "جعل فصه من قبل الراحة ليقبض عليه في المحال القذرة، إذا كان فيه اسم الله -تعالى-.",
+    "أن التختم بخاتم الذهب كان مباحا للرجال أولا، ثم نسخ.",
+    "تحريم التختم بخاتم الذهب للرجال، ودليله نزع النبي -صلى الله عليه وسلم- الخاتم الذهبي ورميه به وقسمه ألا يلبسه أبدا.",
+    "فضل الصحابة، وسرعة اقتدائهم بالنبي -صلى الله عليه وسلم-، إذ نزعوا خواتيمهم ساعة نزع خاتمه -صلى الله عليه وسلم-.",
+    "أن يكون التختم باليد اليمنى، لأن اليمين لكل طيب، والشمال معدة لمباشرة الأشياء غير المستطابة.",
+    "الزجر عن لبس خواتم الذهب، وبيان أن عمل بعض من الناس اليوم بتختمهم بالذهب مناف للشرع.",
+    "إطلاق لفظ اللبس على التختم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2951",
+   "sentences": [
+    "Bannaanaanta kaatun xirashada iyadoo lagu dayanayo Nabiga nabadgelyo iyo naxariis Allaha siiyee.",
+    "Inuu dhagaxa kaatunka ka dhigay dhinaca calaacasha si uu ugu qabto meelaha wasakhda ah, haddii uu ku qoran yahay magaca Ilaahay ee sarreeya.",
+    "In kaatunka dahabka ah xirashadiisu ragga markii hore u bannaanayd, kaddibna la nasakhay.",
+    "Xaaraanimada kaatunka dahabka ah ee ragga, caddayntiisuna waa in Nabigu nabadgelyo iyo naxariis Allaha siiyee iska siibay kaatunka dahabka ah, tuuray oo uu ku dhaartay «ألا يلبسه أبدا».",
+    "Fadliga asaxaabta iyo sida degdegga ah ee ay ugu dayan jireen Nabiga nabadgelyo iyo naxariis Allaha siiyee, maadaama ay kaatumadoodii iska siibeen isla saacaddii uu kaatunkiisa nabadgelyo iyo naxariis Allaha siiyee iska siibay.",
+    "In kaatunka lagu xirto gacanta midig, maxaa yeelay midigtu waxay u tahay wax kasta oo wanaagsan, bidixduna waxay u diyaarsan tahay taabashada waxyaabaha aan la jeclayn.",
+    "Ka reebidda xirashada kaatumada dahabka ah, iyo caddaynta in waxa dadka qaarkiis maanta sameeyaan ee ah inay dahab kaatun ka xirtaan uu ka soo horjeedo shareecada.",
+    "In erayga «xirasho» loo isticmaalo kaatun gelinta."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Bannaanaanta kaatun xirashada iyadoo lagu dayanayo Nabiga nabadgelyo iyo naxariis Allaha siiyee.",
+    "Inuu dhagaxa kaatunka ka dhigay dhinaca calaacasha si uu ugu qabto meelaha wasakhda ah, haddii uu ku qoran yahay magaca Ilaahay ee sarreeya.",
+    "In kaatunka dahabka ah xirashadiisu ragga markii hore u bannaanayd, kaddibna la nasakhay.",
+    "Xaaraanimada kaatunka dahabka ah ee ragga, caddayntiisuna waa in Nabigu nabadgelyo iyo naxariis Allaha siiyee iska siibay kaatunka dahabka ah, tuuray oo uu ku dhaartay «ألا يلبسه أبدا».",
+    "Fadliga asaxaabta iyo sida degdegga ah ee ay ugu dayan jireen Nabiga nabadgelyo iyo naxariis Allaha siiyee, maadaama ay kaatumadoodii iska siibeen isla saacaddii uu kaatunkiisa nabadgelyo iyo naxariis Allaha siiyee iska siibay.",
+    "In kaatunka lagu xirto gacanta midig, maxaa yeelay midigtu waxay u tahay wax kasta oo wanaagsan, bidixduna waxay u diyaarsan tahay taabashada waxyaabaha aan la jeclayn.",
+    "Ka reebidda xirashada kaatumada dahabka ah, iyo caddaynta in waxa dadka qaarkiis maanta sameeyaan ee ah inay dahab kaatun ka xirtaan uu ka soo horjeedo shareecada.",
+    "In erayga «xirasho» loo isticmaalo kaatun gelinta."
+   ],
+   "backSentences": [
+    "The permissibility of wearing a ring, following the Prophet, peace and blessings of Allah be upon him.",
+    "That he put the stone of the ring towards the palm so that he could hold it in unclean places, if the name of Allah the Exalted is on it.",
+    "That wearing a gold ring was first permitted for men, then it was abrogated.",
+    "The prohibition of the gold ring for men, and its proof is that the Prophet, peace and blessings of Allah be upon him, took off the gold ring, threw it and swore «ألا يلبسه أبدا».",
+    "The merit of the Companions and how quickly they followed the Prophet, peace and blessings of Allah be upon him, since they took off their rings the same hour he, peace and blessings of Allah be upon him, took off his ring.",
+    "That the ring is worn on the right hand, because the right is for everything good and the left is kept for touching things that are not liked.",
+    "The rebuke against wearing gold rings, and the statement that what some people do today in wearing gold rings is contrary to the Sharia.",
+    "That the word «wearing» is used for putting on a ring."
+   ],
+   "backTranslation": "The permissibility of wearing a ring, following the Prophet, peace and blessings of Allah be upon him. That he put the stone of the ring towards the palm so that he could hold it in unclean places, if the name of Allah the Exalted is on it. That wearing a gold ring was first permitted for men, then it was abrogated. The prohibition of the gold ring for men, and its proof is that the Prophet, peace and blessings of Allah be upon him, took off the gold ring, threw it and swore «ألا يلبسه أبدا». The merit of the Companions and how quickly they followed the Prophet, peace and blessings of Allah be upon him, since they took off their rings the same hour he, peace and blessings of Allah be upon him, took off his ring. That the ring is worn on the right hand, because the right is for everything good and the left is kept for touching things that are not liked. The rebuke against wearing gold rings, and the statement that what some people do today in wearing gold rings is contrary to the Sharia. That the word «wearing» is used for putting on a ring.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "ألا يلبسه أبدا"
+   ],
+   "keptMore": [
+    {
+     "ar": "ألا يلبسه أبدا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2952:sharh",
+   "hadith": "2952",
+   "field": "sharh",
+   "ar": "سئل النبي صلى الله عليه وسلم عن شرب البتع الذي هو نبيذ العسل، فأتى صلى الله عليه وسلم بجواب عام شامل، مفاده أنه لا عبرة باختلاف الأسماء، ما دام المعنى واحداً، والحقيقة واحدة.\nفكل شراب أسكر، فهو خمر محرَّم، من أي نوع أخذ.\nوهو من جوامع كَلِمه صلى الله عليه وسلم وحسن بيانه عن ربه، ولهذا جاء من العلم في مدة بعثته بما يسعد البشرية في الدنيا والآخرة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2952",
+   "sentences": [
+    "Nabiga nabadgelyo iyo naxariis Allaha siiyee waxaa la weydiiyay cabbitaanka al-bitc oo ah khamri malab laga sameeyay, wuxuuna nabadgelyo iyo naxariis Allaha siiyee keenay jawaab guud oo wax walba koobaysa, oo macnaheedu yahay in kala duwanaanshaha magacyadu aanu waxba ahayn inta macnuhu mid yahay, xaqiiqduna mid tahay.",
+    "«فكل شراب أسكر», waa khamri la xaaraameeyay, nooc kasta oo laga sameeyo.",
+    "Taasina waxay ka mid tahay erayadiisa kooban ee macnaha badan nabadgelyo iyo naxariis Allaha siiyee iyo sida wanaagsan ee uu wax uga caddeeyay Rabbigii, sidaas darteedna muddadii risaaladiisa wuxuu la yimid cilmi bini-aadamka ku farxad gelinaya aduunka iyo aakhiro."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "Nabiga nabadgelyo iyo naxariis Allaha siiyee waxaa la weydiiyay cabbitaanka al-bitc oo ah khamri malab laga sameeyay, wuxuuna nabadgelyo iyo naxariis Allaha siiyee keenay jawaab guud oo wax walba koobaysa, oo macnaheedu yahay in kala duwanaanshaha magacyadu aanu waxba ahayn inta macnuhu mid yahay, xaqiiqduna mid tahay.\n\n«فكل شراب أسكر», waa khamri la xaaraameeyay, nooc kasta oo laga sameeyo.\n\nTaasina waxay ka mid tahay erayadiisa kooban ee macnaha badan nabadgelyo iyo naxariis Allaha siiyee iyo sida wanaagsan ee uu wax uga caddeeyay Rabbigii, sidaas darteedna muddadii risaaladiisa wuxuu la yimid cilmi bini-aadamka ku farxad gelinaya aduunka iyo aakhiro.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, was asked about drinking al-bit', which is a wine made from honey, and he, peace and blessings of Allah be upon him, gave a general, comprehensive answer whose meaning is that the difference of names counts for nothing as long as the meaning is one and the reality is one.",
+    "«فكل شراب أسكر», it is forbidden wine, from whatever kind it is made.",
+    "And this is among his concise words of many meanings, peace and blessings of Allah be upon him, and his good explanation from his Lord, and for this reason in the time of his mission he brought knowledge that makes mankind happy in this world and the Hereafter."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, was asked about drinking al-bit', which is a wine made from honey, and he, peace and blessings of Allah be upon him, gave a general, comprehensive answer whose meaning is that the difference of names counts for nothing as long as the meaning is one and the reality is one. «فكل شراب أسكر», it is forbidden wine, from whatever kind it is made. And this is among his concise words of many meanings, peace and blessings of Allah be upon him, and his good explanation from his Lord, and for this reason in the time of his mission he brought knowledge that makes mankind happy in this world and the Hereafter.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فكل شراب أسكر"
+   ],
+   "keptMore": [
+    {
+     "ar": "فكل شراب أسكر",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2952:benefits",
+   "hadith": "2952",
+   "field": "benefits",
+   "ar": [
+    "تعليق الحرمة على الإسكار، فكل مسكر حرام، ويجب على من تناوله حد الخمر ولو كان القدر الذي أخذه لا يسكر.",
+    "أن المفتي يجيب السائل بزيادة عن ما سأل عنه إذا كان ذلك مما يحتاج إليه السائل",
+    "أنه لا فرق بين قليل المسكر وكثيره في التحريم.",
+    "تحريم ما يسكر ولو لم يكن شرابا, فيدخل في ذلك الحشيشة وغيرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2952",
+   "sentences": [
+    "Xaaraanimada waxaa lagu xiray sakhraamin, wax kasta oo sakhraamiyana waa xaaraan, qofkii cabbana waxaa waajib ku ah xadka khamriga xataa haddii qaddarka uu qaatay aanu sakhraamin.",
+    "In muftigu uu weydiiyaha uga jawaabo wax ka badan wixii uu weydiiyay haddii ay tahay wax uu weydiiyuhu u baahan yahay",
+    "In xaaraanimada aanay kala duwanayn waxa sakhraamiya yaraantiisa iyo badnaantiisa.",
+    "Xaaraanimada wax kasta oo sakhraamiya xataa haddii aanu cabbitaan ahayn, waxaana taas ku jira xashiishadda iyo wax kale."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Xaaraanimada waxaa lagu xiray sakhraamin, wax kasta oo sakhraamiyana waa xaaraan, qofkii cabbana waxaa waajib ku ah xadka khamriga xataa haddii qaddarka uu qaatay aanu sakhraamin.",
+    "In muftigu uu weydiiyaha uga jawaabo wax ka badan wixii uu weydiiyay haddii ay tahay wax uu weydiiyuhu u baahan yahay",
+    "In xaaraanimada aanay kala duwanayn waxa sakhraamiya yaraantiisa iyo badnaantiisa.",
+    "Xaaraanimada wax kasta oo sakhraamiya xataa haddii aanu cabbitaan ahayn, waxaana taas ku jira xashiishadda iyo wax kale."
+   ],
+   "backSentences": [
+    "Prohibition is tied to intoxicating, and everything that intoxicates is forbidden, and whoever drinks it is obliged to receive the legal punishment for wine even if the amount he took does not intoxicate.",
+    "That the mufti answers the questioner with more than what he asked about if it is something the questioner needs",
+    "That in prohibition there is no difference between a little and a lot of what intoxicates.",
+    "The prohibition of whatever intoxicates even if it is not a drink, and hashish and other things are included in that."
+   ],
+   "backTranslation": "Prohibition is tied to intoxicating, and everything that intoxicates is forbidden, and whoever drinks it is obliged to receive the legal punishment for wine even if the amount he took does not intoxicate. That the mufti answers the questioner with more than what he asked about if it is something the questioner needs That in prohibition there is no difference between a little and a lot of what intoxicates. The prohibition of whatever intoxicates even if it is not a drink, and hashish and other things are included in that.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2954:sharh",
+   "hadith": "2954",
+   "field": "sharh",
+   "ar": "خطب عمر بن الخطاب رضي الله عنه في مسجد رسول الله صلى الله عليه وسلم وعلى منبره هذه الخطبة، وقرر فيها رضي الله عنه أن الخمر ما خامر العقل، فالخمر لا يختص بالعنب، بل حتى الشراب المسكر المصنوع من التمر أو العسل أو الحنطة خمر، وقد ذكر عمر رضي الله عنه في خطبته أن ثلاث مسائل فيها إشكال عندهم، تمنى أن لو كان عهد النبي صلى الله عليه وسلم في هذه الثلاث المسائل عهداً إلى أمته ينتهون إليه فيها، وهي: ميراث الجد، وميراث كل ميت لا ولد له ولا والد، وبعض أبواب الربا، والحمد لله أن الحكم في هذه الثلاث المسائل معلوم، وليس معنى هذا أن النبي صلى الله عليه وسلم لم يبينهن، فقد أتم الرسالة، وأدى الأمانة، وبلغ عن الله ما هو أخفى وأقل شأنا منهن، ولكن عمر رضي الله عنه يريد أن يكون فيها نص صريح واضح لا يحتمل الاجتهاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2954",
+   "sentences": [
+    "Cumar ibnu al-Khaddaab, Allaha ka raali ahaade, wuxuu khudbadan ka jeediyay masaajidka Rasuulka nabadgelyo iyo naxariis Allaha siiyee iyo minbarkiisa dushiisa, wuxuuna, Allaha ka raali ahaade, ku caddeeyay in «الخمر ما خامر العقل», sidaas darteed khamrigu kuma koobna canabka, balse xataa cabbitaanka sakhraamiya ee laga sameeyo timirta, malabka ama sarreenka waa khamri; Cumar, Allaha ka raali ahaade, wuxuu khudbadiisa ku sheegay in saddex masalo ay ku adkaayeen iyaga, wuxuuna jeclaystay in Nabigu nabadgelyo iyo naxariis Allaha siiyee saddexdan masalo uga tago ummadda dardaaran ay ku joogsadaan, waxayna kala yihiin: dhaxalka awowga, dhaxalka qof kasta oo dhinta oo aan lahayn ilmo iyo waalid midna, iyo qaybo ka mid ah ribada; mahad waxaa leh Ilaahay, xukunka saddexdan masalo waa la og yahay; macnaha arrintani ma aha in Nabigu nabadgelyo iyo naxariis Allaha siiyee aanu caddayn, waayo wuxuu dhammaystiray risaaladii, gutay amaanadii, wuxuuna Ilaahay ka gaarsiiyay wax ka qarsoon kana ahmiyad yar iyaga; laakiin Cumar, Allaha ka raali ahaade, wuxuu doonayay inay ku jirto nas cad oo muuqda oo aan ijtihaad u baahnayn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Cumar ibnu al-Khaddaab, Allaha ka raali ahaade, wuxuu khudbadan ka jeediyay masaajidka Rasuulka nabadgelyo iyo naxariis Allaha siiyee iyo minbarkiisa dushiisa, wuxuuna, Allaha ka raali ahaade, ku caddeeyay in «الخمر ما خامر العقل», sidaas darteed khamrigu kuma koobna canabka, balse xataa cabbitaanka sakhraamiya ee laga sameeyo timirta, malabka ama sarreenka waa khamri; Cumar, Allaha ka raali ahaade, wuxuu khudbadiisa ku sheegay in saddex masalo ay ku adkaayeen iyaga, wuxuuna jeclaystay in Nabigu nabadgelyo iyo naxariis Allaha siiyee saddexdan masalo uga tago ummadda dardaaran ay ku joogsadaan, waxayna kala yihiin: dhaxalka awowga, dhaxalka qof kasta oo dhinta oo aan lahayn ilmo iyo waalid midna, iyo qaybo ka mid ah ribada; mahad waxaa leh Ilaahay, xukunka saddexdan masalo waa la og yahay; macnaha arrintani ma aha in Nabigu nabadgelyo iyo naxariis Allaha siiyee aanu caddayn, waayo wuxuu dhammaystiray risaaladii, gutay amaanadii, wuxuuna Ilaahay ka gaarsiiyay wax ka qarsoon kana ahmiyad yar iyaga; laakiin Cumar, Allaha ka raali ahaade, wuxuu doonayay inay ku jirto nas cad oo muuqda oo aan ijtihaad u baahnayn.",
+   "backSentences": [
+    "Umar ibn al-Khattab, may Allah be pleased with him, gave this sermon in the mosque of the Messenger of Allah, peace and blessings of Allah be upon him, and on his pulpit, and in it he, may Allah be pleased with him, established that «الخمر ما خامر العقل», so wine is not limited to grapes; rather even the intoxicating drink made from dates, honey or wheat is wine; and Umar, may Allah be pleased with him, mentioned in his sermon that three questions were unclear to them, and he wished that the Prophet, peace and blessings of Allah be upon him, had left his Ummah a clear instruction on these three questions at which they would stop, and they are: the inheritance of the grandfather, the inheritance of every dead person who has neither child nor parent, and some chapters of usury; praise be to Allah, the ruling on these three questions is known; and this does not mean that the Prophet, peace and blessings of Allah be upon him, did not explain them, for he completed the message, fulfilled the trust and conveyed from Allah what is more hidden and of less importance than them; but Umar, may Allah be pleased with him, wanted there to be an explicit, clear text on them that leaves no room for ijtihad."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, may Allah be pleased with him, gave this sermon in the mosque of the Messenger of Allah, peace and blessings of Allah be upon him, and on his pulpit, and in it he, may Allah be pleased with him, established that «الخمر ما خامر العقل», so wine is not limited to grapes; rather even the intoxicating drink made from dates, honey or wheat is wine; and Umar, may Allah be pleased with him, mentioned in his sermon that three questions were unclear to them, and he wished that the Prophet, peace and blessings of Allah be upon him, had left his Ummah a clear instruction on these three questions at which they would stop, and they are: the inheritance of the grandfather, the inheritance of every dead person who has neither child nor parent, and some chapters of usury; praise be to Allah, the ruling on these three questions is known; and this does not mean that the Prophet, peace and blessings of Allah be upon him, did not explain them, for he completed the message, fulfilled the trust and conveyed from Allah what is more hidden and of less importance than them; but Umar, may Allah be pleased with him, wanted there to be an explicit, clear text on them that leaves no room for ijtihad.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "الخمر ما خامر العقل"
+   ],
+   "keptMore": [
+    {
+     "ar": "الخمر ما خامر العقل",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2954:benefits",
+   "hadith": "2954",
+   "field": "benefits",
+   "ar": [
+    "أن الخمر التي أنزل تحريمها وفهمها الصحابة عند النزول، هي: كل ما خامر العقل، سواء كانت من عنب أو غيره.",
+    "أن العالم مهما بلغ من العلم، فإنه لا يحيط به، ويخفى عليه أشياء.",
+    "المسألة الأولى من المسائل الثلاث توريث الجد مع الإخوة الأشقاء أو لأب، والحكم فيها أن الجد يقوم مقام الأب، فلا يرث الإخوة مع وجود الجد، وهو حكم أبي بكر -رضي الله عنه- وغيره.",
+    "الثانية الكلالة ومعناها الذي يموت، وليس له ولد ولا والد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2954",
+   "sentences": [
+    "In khamriga xaaraantinimadiisa la soo dejiyay ee ay asaxaabtu fahmeen markii la soo dejiyay uu yahay: wax kasta oo ah «ما خامر العقل», ha ahaado mid canab ka yimid ama wax kale.",
+    "In caalimku, inta uu cilmi gaaro ha gaaree, aanu wada koobi karin, waxyaabona ay ka qarsoomaan.",
+    "Masalada koowaad ee saddexda masalo waa dhaxalsiinta awowga marka ay la joogaan walaalaha hooyo iyo aabbe wadaaga ama aabbe keliya wadaaga, xukunkeeduna waa in awowgu uu galo booska aabbaha, sidaas darteed walaaluhu ma dhaxlaan inta awowgu jiro, waana xukunkii Abuu Bakar, Allaha ka raali ahaade, iyo kuwo kale.",
+    "Midda labaad waa al-kalaalah, macnaheeduna waa qofka dhinta isagoo aan lahayn ilmo iyo waalid midna."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "In khamriga xaaraantinimadiisa la soo dejiyay ee ay asaxaabtu fahmeen markii la soo dejiyay uu yahay: wax kasta oo ah «ما خامر العقل», ha ahaado mid canab ka yimid ama wax kale.",
+    "In caalimku, inta uu cilmi gaaro ha gaaree, aanu wada koobi karin, waxyaabona ay ka qarsoomaan.",
+    "Masalada koowaad ee saddexda masalo waa dhaxalsiinta awowga marka ay la joogaan walaalaha hooyo iyo aabbe wadaaga ama aabbe keliya wadaaga, xukunkeeduna waa in awowgu uu galo booska aabbaha, sidaas darteed walaaluhu ma dhaxlaan inta awowgu jiro, waana xukunkii Abuu Bakar, Allaha ka raali ahaade, iyo kuwo kale.",
+    "Midda labaad waa al-kalaalah, macnaheeduna waa qofka dhinta isagoo aan lahayn ilmo iyo waalid midna."
+   ],
+   "backSentences": [
+    "That the wine whose prohibition was sent down, and which the Companions understood when it was sent down, is: everything that is «ما خامر العقل», whether it is from grapes or something else.",
+    "That the scholar, however much knowledge he reaches, does not encompass it all, and things are hidden from him.",
+    "The first of the three questions is the inheritance of the grandfather together with the full brothers or the paternal brothers, and its ruling is that the grandfather takes the place of the father, so the brothers do not inherit while the grandfather is present, and this is the ruling of Abu Bakr, may Allah be pleased with him, and others.",
+    "The second is al-kalalah, and its meaning is the one who dies having neither child nor parent."
+   ],
+   "backTranslation": "That the wine whose prohibition was sent down, and which the Companions understood when it was sent down, is: everything that is «ما خامر العقل», whether it is from grapes or something else. That the scholar, however much knowledge he reaches, does not encompass it all, and things are hidden from him. The first of the three questions is the inheritance of the grandfather together with the full brothers or the paternal brothers, and its ruling is that the grandfather takes the place of the father, so the brothers do not inherit while the grandfather is present, and this is the ruling of Abu Bakr, may Allah be pleased with him, and others. The second is al-kalalah, and its meaning is the one who dies having neither child nor parent.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.sahabah"
+   ],
+   "keptArabic": [
+    "ما خامر العقل"
+   ],
+   "keptMore": [
+    {
+     "ar": "ما خامر العقل",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2967:sharh",
+   "hadith": "2967",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم أن ملازمة المكان الذي بين المسلمين والكفار لحراسة المسلمين منهم ليوم واحد مُخلصًا لله خير من الدنيا وما فيها، وأن موضع السوط الذي يجاهد به في سبيل الله في الجنة خير من الدنيا وما فيها، وأن أجر وثواب السير في الوقت الذي من أول النهار إلى بداية وقت الظهر، أو الروحة: من وقت الظهر إلى الليل في سبيل الله مرة واحدة، خير من الدنيا وما فيها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2967",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in ku sugnaanshaha meesha u dhaxaysa muslimiinta iyo gaalada si muslimiinta looga ilaaliyo iyaga hal maalin, isagoo Ilaahay daacad ugu ah, uu yahay «خير من الدنيا وما» ku jira, iyo in meesha jeedalka lagu jihaado jidka Ilaahay ee Janada ku taal ay tahay «خير من الدنيا وما» ku jira, iyo in ajarka iyo abaalmarinta socodka hal mar jidka Ilaahay, waqtiga laga bilaabo bilowga maalinta ilaa bilowga waqtiga duhurka, ama ar-rawxah: laga bilaabo waqtiga duhurka ilaa habeenka, uu yahay «خير من الدنيا وما» ku jira."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in ku sugnaanshaha meesha u dhaxaysa muslimiinta iyo gaalada si muslimiinta looga ilaaliyo iyaga hal maalin, isagoo Ilaahay daacad ugu ah, uu yahay «خير من الدنيا وما» ku jira, iyo in meesha jeedalka lagu jihaado jidka Ilaahay ee Janada ku taal ay tahay «خير من الدنيا وما» ku jira, iyo in ajarka iyo abaalmarinta socodka hal mar jidka Ilaahay, waqtiga laga bilaabo bilowga maalinta ilaa bilowga waqtiga duhurka, ama ar-rawxah: laga bilaabo waqtiga duhurka ilaa habeenka, uu yahay «خير من الدنيا وما» ku jira.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, tells that staying at the place between the Muslims and the disbelievers to guard the Muslims from them for one day, sincerely for Allah, is «خير من الدنيا وما» in it, and that the place of the whip with which one strives in the path of Allah, in Paradise, is «خير من الدنيا وما» in it, and that the reward of travelling once in the path of Allah in the time from the beginning of the day to the start of the time of noon, or the rawhah: from the time of noon to the night, is «خير من الدنيا وما» in it."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, tells that staying at the place between the Muslims and the disbelievers to guard the Muslims from them for one day, sincerely for Allah, is «خير من الدنيا وما» in it, and that the place of the whip with which one strives in the path of Allah, in Paradise, is «خير من الدنيا وما» in it, and that the reward of travelling once in the path of Allah in the time from the beginning of the day to the start of the time of noon, or the rawhah: from the time of noon to the night, is «خير من الدنيا وما» in it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "خير من الدنيا وما"
+   ],
+   "keptMore": [
+    {
+     "ar": "خير من الدنيا وما",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2967:benefits",
+   "hadith": "2967",
+   "field": "benefits",
+   "ar": [
+    "فضل الرباط في سبيل الله، لما فيه من المخاطرة بالنفس، ولما يترتب عليه من إعلاء كلمة الله ونصر دينه؛ لذا فإن ثواب يوم واحد، خير من الدنيا وما فيها.",
+    "حقارة الدنيا بالنسبة للآخرة؛ لأن موضع السوط من الجنة، خير من الدنيا وما فيها.",
+    "فضل الجهاد في سبيل الله، وعظم ثوابه؛ لأن ثواب الروحة الواحدة أو الغدوة، خير من الدنيا وما فيها.",
+    "قوله: \"في سبيل الله\" فيه الدلالة على أهمية الإخلاص، وأن الأجر مترتب عليه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2967",
+   "sentences": [
+    "Fadliga ilaalinta xadka (ar-ribaad) ee jidka Ilaahay, waayo waxaa ku jira naf-halisayn, waxaana ka dhasha sarraynta erayga Ilaahay iyo gargaarka diintiisa;",
+    "sidaas darteed abaalmarinta hal maalin waa «خير من الدنيا وما» ku jira.",
+    "Liidashada aduunka marka la barbardhigo aakhiro;",
+    "maxaa yeelay meesha jeedalka «من الجنة، خير من الدنيا وما» ku jira.",
+    "Fadliga jihaadka jidka Ilaahay iyo weynaanta abaalmarintiisa;",
+    "maxaa yeelay abaalmarinta hal rawxah «أو الغدوة، خير من الدنيا وما» ku jira.",
+    "Erayga uu yiri: \"في سبيل الله\" waxaa ku jira tilmaanta muhiimadda daacadnimada (ikhlaaska), iyo in ajarku ku xiran yahay."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "text": [
+    "Fadliga ilaalinta xadka (ar-ribaad) ee jidka Ilaahay, waayo waxaa ku jira naf-halisayn, waxaana ka dhasha sarraynta erayga Ilaahay iyo gargaarka diintiisa; sidaas darteed abaalmarinta hal maalin waa «خير من الدنيا وما» ku jira.",
+    "Liidashada aduunka marka la barbardhigo aakhiro; maxaa yeelay meesha jeedalka «من الجنة، خير من الدنيا وما» ku jira.",
+    "Fadliga jihaadka jidka Ilaahay iyo weynaanta abaalmarintiisa; maxaa yeelay abaalmarinta hal rawxah «أو الغدوة، خير من الدنيا وما» ku jira.",
+    "Erayga uu yiri: \"في سبيل الله\" waxaa ku jira tilmaanta muhiimadda daacadnimada (ikhlaaska), iyo in ajarku ku xiran yahay."
+   ],
+   "backSentences": [
+    "The merit of guarding the frontier in the path of Allah, because of the risk to oneself in it, and what results from it of raising the word of Allah and supporting His religion;",
+    "therefore the reward of a single day is «خير من الدنيا وما» in it.",
+    "The insignificance of this world compared with the Hereafter;",
+    "because the place of the whip «من الجنة، خير من الدنيا وما» in it.",
+    "The merit of jihad in the path of Allah, and the greatness of its reward;",
+    "because the reward of one rawhah «أو الغدوة، خير من الدنيا وما» in it.",
+    "His saying \"في سبيل الله\" contains the indication of the importance of sincerity, and that the reward depends on it."
+   ],
+   "backTranslation": "The merit of guarding the frontier in the path of Allah, because of the risk to oneself in it, and what results from it of raising the word of Allah and supporting His religion; therefore the reward of a single day is «خير من الدنيا وما» in it. The insignificance of this world compared with the Hereafter; because the place of the whip «من الجنة، خير من الدنيا وما» in it. The merit of jihad in the path of Allah, and the greatness of its reward; because the reward of one rawhah «أو الغدوة، خير من الدنيا وما» in it. His saying \"في سبيل الله\" contains the indication of the importance of sincerity, and that the reward depends on it.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.allah",
+    "s.dunya"
+   ],
+   "keptArabic": [
+    "خير من الدنيا وما",
+    "من الجنة، خير من الدنيا وما",
+    "أو الغدوة، خير من الدنيا وما",
+    "في سبيل الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "خير من الدنيا وما",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "2979:sharh",
+   "hadith": "2979",
+   "field": "sharh",
+   "ar": "كان كعب بن مالك الأنصاري رضي الله عنه أحد الثلاثة الذين خُلِّفُوا عن غزوة تبوك بلا نفاق ولا عذر، فلما رجع النبي صلى الله عليه وسلم من تلك الغزوة، هجرهم، وأمر أصحابه بهجرهم، ومازالوا مهجورين، حتى نزلت توبتهم ورضي الله عنهم، فرضي الرسول والصحابة، فكان من شدة فرح كعب برضا الله عنه وقبول توبته أن أراد أن يتصدق بكل ماله لوجه الله تعالى ، فأرشده النبي صلى الله عليه وسلم إلى غير ذلك بأن يمسك بعض ماله، فالله تعالى لما علم صدق نيته وحسن توبته، غفر له ذنبه، وتجاوز عنه، ولو لم يفعل هذا، فالله لا يكلف نفساً إلا وسعها، وقد أنفق بعض ماله، فرحا برضا الله تعالى ، وليجد ثوابه مُدَّخراً عنده وأبقى بعضه، ليقوم بمصالحه ونفقاته الواجبة من مؤونة نفسه، ومؤونة من يعول، والله رؤوف بعباده.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2979",
+   "sentences": [
+    "Kacab ibnu Maalik al-Ansaari, Allaha ka raali ahaade, wuxuu ka mid ahaa saddexdii ka dib hartay duullaankii Tabuuk iyagoon nifaaq ahayn cudurdaarna lahayn; markii Nabigu nabadgelyo iyo naxariis Allaha siiyee ka soo laabtay duullaankaas wuu ka go'ay, wuxuuna asaxaabtiisa faray inay ka go'aan, waxayna ahaayeen kuwo laga go'ay ilaa towbadoodii la soo dejiyay oo Ilaahay ka raalli noqday, markaasaa Rasuulka iyo asaxaabtuna raalli noqdeen; farxadda xoogga badan ee Kacab ku farxay raallinimada Ilaahay iyo aqbalaadda towbadiisa awgeed wuxuu doonay inuu maalkiisa oo dhan sadaqo ku bixiyo wajiga Ilaahay ee sarreeya dartiis, markaasaa Nabigu nabadgelyo iyo naxariis Allaha siiyee ku hanuuniyay wax kale oo ah inuu «يمسك بعض ماله»; Ilaahay ee sarreeya markuu ogaaday runta niyaddiisa iyo wanaagga towbadiisa wuu u dambi dhaafay oo ka saamaxay xataa haddii uusan tan samayn, waayo Ilaahay naf kuma saaro wax aan awoodeeda ahayn; wuxuuna bixiyay qayb maalkiisa ah isagoo ku farxaya raallinimada Ilaahay ee sarreeya, iyo si uu u helo ajarkeeda oo u kaydsan agtiisa, qayb kalena wuu reebay si uu ugu fuliyo danihiisa iyo kharashaadkiisa waajibka ah ee quudkiisa iyo quudka kuwa uu masruufo; Ilaahayna waa u naxariis badan addoomadiisa."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Kacab ibnu Maalik al-Ansaari, Allaha ka raali ahaade, wuxuu ka mid ahaa saddexdii ka dib hartay duullaankii Tabuuk iyagoon nifaaq ahayn cudurdaarna lahayn; markii Nabigu nabadgelyo iyo naxariis Allaha siiyee ka soo laabtay duullaankaas wuu ka go'ay, wuxuuna asaxaabtiisa faray inay ka go'aan, waxayna ahaayeen kuwo laga go'ay ilaa towbadoodii la soo dejiyay oo Ilaahay ka raalli noqday, markaasaa Rasuulka iyo asaxaabtuna raalli noqdeen; farxadda xoogga badan ee Kacab ku farxay raallinimada Ilaahay iyo aqbalaadda towbadiisa awgeed wuxuu doonay inuu maalkiisa oo dhan sadaqo ku bixiyo wajiga Ilaahay ee sarreeya dartiis, markaasaa Nabigu nabadgelyo iyo naxariis Allaha siiyee ku hanuuniyay wax kale oo ah inuu «يمسك بعض ماله»; Ilaahay ee sarreeya markuu ogaaday runta niyaddiisa iyo wanaagga towbadiisa wuu u dambi dhaafay oo ka saamaxay xataa haddii uusan tan samayn, waayo Ilaahay naf kuma saaro wax aan awoodeeda ahayn; wuxuuna bixiyay qayb maalkiisa ah isagoo ku farxaya raallinimada Ilaahay ee sarreeya, iyo si uu u helo ajarkeeda oo u kaydsan agtiisa, qayb kalena wuu reebay si uu ugu fuliyo danihiisa iyo kharashaadkiisa waajibka ah ee quudkiisa iyo quudka kuwa uu masruufo; Ilaahayna waa u naxariis badan addoomadiisa.",
+   "backSentences": [
+    "Ka'b ibn Malik al-Ansari, may Allah be pleased with him, was one of the three who stayed behind from the expedition of Tabuk without hypocrisy and without excuse; when the Prophet, peace and blessings of Allah be upon him, returned from that expedition he shunned them and ordered his Companions to shun them, and they remained shunned until their repentance was sent down and Allah was pleased with them, so the Messenger and the Companions were pleased; and from the intensity of Ka'b's joy at Allah's pleasure with him and the acceptance of his repentance, he wanted to give all his wealth in charity for the sake of Allah the Exalted, so the Prophet, peace and blessings of Allah be upon him, guided him to something else, that he should «يمسك بعض ماله»; and Allah the Exalted, when He knew the truthfulness of his intention and the goodness of his repentance, forgave him his sin and pardoned him even if he had not done this, for Allah does not burden a soul beyond its capacity; and he spent part of his wealth out of joy at the pleasure of Allah the Exalted, and so that he would find its reward stored with Him, and he kept part of it to see to his needs and his obligatory expenses, his own provision and the provision of those he supports; and Allah is Kind to His servants."
+   ],
+   "backTranslation": "Ka'b ibn Malik al-Ansari, may Allah be pleased with him, was one of the three who stayed behind from the expedition of Tabuk without hypocrisy and without excuse; when the Prophet, peace and blessings of Allah be upon him, returned from that expedition he shunned them and ordered his Companions to shun them, and they remained shunned until their repentance was sent down and Allah was pleased with them, so the Messenger and the Companions were pleased; and from the intensity of Ka'b's joy at Allah's pleasure with him and the acceptance of his repentance, he wanted to give all his wealth in charity for the sake of Allah the Exalted, so the Prophet, peace and blessings of Allah be upon him, guided him to something else, that he should «يمسك بعض ماله»; and Allah the Exalted, when He knew the truthfulness of his intention and the goodness of his repentance, forgave him his sin and pardoned him even if he had not done this, for Allah does not burden a soul beyond its capacity; and he spent part of his wealth out of joy at the pleasure of Allah the Exalted, and so that he would find its reward stored with Him, and he kept part of it to see to his needs and his obligatory expenses, his own provision and the provision of those he supports; and Allah is Kind to His servants.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يمسك بعض ماله"
+   ],
+   "keptMore": [
+    {
+     "ar": "يمسك بعض ماله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -589,6 +1301,10 @@
   {
    "id": "2935:sharh",
    "reason": "The explanation brings, without quotation marks, the words of another narration, the Prophet's own reason for the command («فإنه لا يدري في أي طعامه البركة», HadeethEnc 10103): a run of six words, under the checker's WARN_RUN, so it cannot be kept in Arabic with its number, and translating it would translate a hadith (CLAUDE.md §1; decision 167 (ب)). Left out as 66511:benefits was (decisions 116 and 37). Independent review, Claude Opus 5.5, 21 Nov 2026."
+  },
+  {
+   "id": "2979:benefits",
+   "reason": "Benefit 2 (sentence 3) quotes «ابدأ بنفسك ثم بمن تعول», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
