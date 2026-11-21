@@ -10,6 +10,161 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:17:3",
+   "ar": "يا سلالة الذين أنجيناهم وحَمَلْناهم مع نوح في السفينة لا تشركوا بالله في عبادته، وكونوا شاكرين لنعمه، مقتدين بنوح عليه السلام؛ إنه كان عبدًا شكورًا لله بقلبه ولسانه وجوارحه.",
+   "sentences": [
+    "Yã zuriyar waɗanda Muka tsĩrar kuma Muka ɗauka tãre da Nũhu a cikin jirgi, kada ku yi shirki ga Allah a cikin bautarsa, kuma ku kasance masu gõde wa ni'imominsa, kuna kwaikwayon Nũhu, amincin Allah ya tabbata a gare shi;",
+    "lalle shi, ya kasance bãwa mai yawan gõdiya ga Allah da zuciyarsa da harshensa da gaɓãɓuwansa."
+   ],
+   "text": "Yã zuriyar waɗanda Muka tsĩrar kuma Muka ɗauka tãre da Nũhu a cikin jirgi, kada ku yi shirki ga Allah a cikin bautarsa, kuma ku kasance masu gõde wa ni'imominsa, kuna kwaikwayon Nũhu, amincin Allah ya tabbata a gare shi; lalle shi, ya kasance bãwa mai yawan gõdiya ga Allah da zuciyarsa da harshensa da gaɓãɓuwansa.",
+   "backSentences": [
+    "O descendants of those We saved and carried with Noah in the ship, do not associate partners with Allah in His worship, and be thankful for His blessings, following the example of Noah, peace be upon him;",
+    "indeed, he was a servant very thankful to Allah with his heart, his tongue and his limbs."
+   ],
+   "backTranslation": "O descendants of those We saved and carried with Noah in the ship, do not associate partners with Allah in His worship, and be thankful for His blessings, following the example of Noah, peace be upon him; indeed, he was a servant very thankful to Allah with his heart, his tongue and his limbs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:4",
+   "ar": "وأخبرنا بني إسرائيل في التوراة التي أُنزلت عليهم بأنه لا بد أن يقع منهم إفساد مرتين في \"بيت المقدس\" وما والاه بالظلم، وقَتْل الأنبياء والتكبر والطغيان والعدوان.",
+   "sentences": [
+    "Kuma Mun sanar da Banĩ Isrã'ĩla a cikin Attaura wadda aka saukar a gare su cewa lalle sai sun yi ɓarna sau biyu a \"Baitul Makdis\" da abin da yake kusa da shi, da zãlunci, da kashe annabãwa, da girman kai, da wuce iyãka da ta'addanci."
+   ],
+   "text": "Kuma Mun sanar da Banĩ Isrã'ĩla a cikin Attaura wadda aka saukar a gare su cewa lalle sai sun yi ɓarna sau biyu a \"Baitul Makdis\" da abin da yake kusa da shi, da zãlunci, da kashe annabãwa, da girman kai, da wuce iyãka da ta'addanci.",
+   "backSentences": [
+    "And We informed the Children of Israel in the Torah that was sent down to them that they would surely cause corruption twice in \"Bayt al-Maqdis\" and what is around it, through wrongdoing, the killing of prophets, arrogance, transgression and aggression."
+   ],
+   "backTranslation": "And We informed the Children of Israel in the Torah that was sent down to them that they would surely cause corruption twice in \"Bayt al-Maqdis\" and what is around it, through wrongdoing, the killing of prophets, arrogance, transgression and aggression.",
+   "glossaryTerms": [
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:6",
+   "ar": "ثم رَدَدْنا لكم -يا بني إسرائيل- الغلبة والظهور على أعدائكم الذين سُلِّطوا عليكم، وأكثرنا أرزاقكم وأولادكم، وقَوَّيناكم وجعلناكم أكثر عددًا من عدوكم؛ وذلك بسبب إحسانكم وخضوعكم لله.",
+   "sentences": [
+    "Sa'an nan Muka mayar muku – yã Banĩ Isrã'ĩla – da rinjaye da bayyana a kan maƙiyanku waɗanda aka bã su ƙarfi a kanku, kuma Muka ƙara muku arziƙinku da ƴaƴanku, kuma Muka ƙarfafa ku, Muka sanya ku mafi yawa a lamba daga maƙiyinku;",
+    "kuma wannan ya kasance saboda kyautatawarku da miƙa wuyanku ga Allah."
+   ],
+   "text": "Sa'an nan Muka mayar muku – yã Banĩ Isrã'ĩla – da rinjaye da bayyana a kan maƙiyanku waɗanda aka bã su ƙarfi a kanku, kuma Muka ƙara muku arziƙinku da ƴaƴanku, kuma Muka ƙarfafa ku, Muka sanya ku mafi yawa a lamba daga maƙiyinku; kuma wannan ya kasance saboda kyautatawarku da miƙa wuyanku ga Allah.",
+   "backSentences": [
+    "Then We returned to you – O Children of Israel – victory and ascendancy over your enemies who had been given power over you, and We increased your provisions and children, strengthened you and made you more numerous than your enemy;",
+    "and that was because of your good conduct and your submission to Allah."
+   ],
+   "backTranslation": "Then We returned to you – O Children of Israel – victory and ascendancy over your enemies who had been given power over you, and We increased your provisions and children, strengthened you and made you more numerous than your enemy; and that was because of your good conduct and your submission to Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:8",
+   "ar": "عسى ربكم -يا بني إسرائيل- أن يرحمكم بعد انتقامه إن تبتم وأصلحتم، وإن عدتم إلى الإفساد والظلم عُدْنا إلى عقابكم ومذلَّتكم. وجعلنا جهنم لكم وللكافرين عامة سجنًا لا خروج منه أبدا. وفي هذه الآية وما قبلها، تحذير لهذه الأمة من العمل بالمعاصي؛ لئلا يصيبها مثل ما أصاب بني إسرائيل، فسنن الله واحدة لا تبدل ولا تغير.",
+   "sentences": [
+    "Mai yiwuwa ne Ubangijinku – yã Banĩ Isrã'ĩla – ya yi muku rahama bayan ɗaukar fansarsa, idan kun tũba kuma kun gyãra; idan kuma kun koma ga ɓarna da zãlunci, sai Mu koma ga azabtar da ku da wulãkantã ku.",
+    "Kuma Mun sanya Jahannama ga ku da ga kãfirai gaba ɗaya, kurkuku wanda bã a fita daga gare shi har abada.",
+    "Kuma a cikin wannan aya da wadda ta gabace ta akwai gargaɗi ga wannan al'umma daga aikata sãɓo;",
+    "don kada abin da ya sãmi Banĩ Isrã'ĩla ya sãme ta, domin al'adun Allah ɗaya ne, bã a musanya su, bã a kuma sãuya su."
+   ],
+   "text": "Mai yiwuwa ne Ubangijinku – yã Banĩ Isrã'ĩla – ya yi muku rahama bayan ɗaukar fansarsa, idan kun tũba kuma kun gyãra; idan kuma kun koma ga ɓarna da zãlunci, sai Mu koma ga azabtar da ku da wulãkantã ku. Kuma Mun sanya Jahannama ga ku da ga kãfirai gaba ɗaya, kurkuku wanda bã a fita daga gare shi har abada. Kuma a cikin wannan aya da wadda ta gabace ta akwai gargaɗi ga wannan al'umma daga aikata sãɓo; don kada abin da ya sãmi Banĩ Isrã'ĩla ya sãme ta, domin al'adun Allah ɗaya ne, bã a musanya su, bã a kuma sãuya su.",
+   "backSentences": [
+    "Perhaps your Lord – O Children of Israel – will have mercy on you after His retribution, if you repent and reform; but if you return to corruption and wrongdoing, We will return to punishing you and humiliating you.",
+    "And We made Hell for you and for the disbelievers in general a prison from which there is no exit ever.",
+    "And in this verse and the one before it there is a warning to this nation against committing sins;",
+    "lest what befell the Children of Israel befall it, for the ways of Allah are one, not replaced and not changed."
+   ],
+   "backTranslation": "Perhaps your Lord – O Children of Israel – will have mercy on you after His retribution, if you repent and reform; but if you return to corruption and wrongdoing, We will return to punishing you and humiliating you. And We made Hell for you and for the disbelievers in general a prison from which there is no exit ever. And in this verse and the one before it there is a warning to this nation against committing sins; lest what befell the Children of Israel befall it, for the ways of Allah are one, not replaced and not changed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.kuffar",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:10",
+   "ar": "إن هذا القرآن الذي أنزلناه على عبدنا محمد يرشد الناس إلى أحسن الطرق، وهي ملة الإسلام، ويبشر المؤمنين الذين يعملون بما أمرهم الله به، وينتهون عمَّا نهاهم عنه، بأن لهم ثوابًا عظيمًا، وأن الذين لا يصدقون بالدار الآخرة وما فيها من الجزاء أعددنا لهم عذابًا موجعًا في النار.",
+   "sentences": [
+    "Lalle wannan Alƙur'ãni da Muka saukar a kan bãwanMu Muhammadu yanã shiryar da mutãne zuwa ga mafi kyawun hanyõyi, wato addinin Musulunci, kuma yanã bãyar da bushãra ga mũminai waɗanda suke aikata abin da Allah Ya umurce su da shi kuma suke hanuwa daga abin da Ya hana su, cewa suna da lãdã mai girma, kuma cewa waɗanda bã su yin ĩmãni da Lãhira da abin da yake cikinta na sakamako, Mun yi musu tanadin azãba mai raɗaɗi a cikin wuta."
+   ],
+   "text": "Lalle wannan Alƙur'ãni da Muka saukar a kan bãwanMu Muhammadu yanã shiryar da mutãne zuwa ga mafi kyawun hanyõyi, wato addinin Musulunci, kuma yanã bãyar da bushãra ga mũminai waɗanda suke aikata abin da Allah Ya umurce su da shi kuma suke hanuwa daga abin da Ya hana su, cewa suna da lãdã mai girma, kuma cewa waɗanda bã su yin ĩmãni da Lãhira da abin da yake cikinta na sakamako, Mun yi musu tanadin azãba mai raɗaɗi a cikin wuta.",
+   "backSentences": [
+    "Indeed this Quran that We sent down upon Our servant Muhammad guides people to the best of ways, namely the religion of Islam, and gives glad tidings to the believers who do what Allah commanded them and refrain from what He forbade them, that they have a great reward, and that those who do not believe in the Hereafter and the recompense in it, We have prepared for them a painful punishment in the Fire."
+   ],
+   "backTranslation": "Indeed this Quran that We sent down upon Our servant Muhammad guides people to the best of ways, namely the religion of Islam, and gives glad tidings to the believers who do what Allah commanded them and refrain from what He forbade them, that they have a great reward, and that those who do not believe in the Hereafter and the recompense in it, We have prepared for them a painful punishment in the Fire.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.islam",
+    "m.muminun",
+    "m.nar",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:12",
+   "ar": "وجعلنا الليل والنهار علامتين دالَّتين على وحدانيتنا وقدرتنا، فمَحَوْنا علامة الليل -وهي القمر- وجعلنا علامة النهار -وهي الشمس- مضيئة؛ ليبصر الإنسان في ضوء النهار كيف يتصرف في شؤون معاشه، ويخلد في الليل إلى السكن والراحة، وليعلم الناس -من تعاقب الليل والنهار- عدد السنين وحساب الأشهر والأيام، فيرتبون عليها ما يشاؤون من مصالحهم. وكل شيء بيَّناه تبيينًا كافيًا.",
+   "sentences": [
+    "Kuma Mun sanya dare da rãna alãmõmi biyu masu nũna kan kaɗaitakarMu da ĩkoMu, sai Muka shafe alãmar dare – ita ce wata – kuma Muka sanya alãmar rãna – ita ce rãna – mai haske;",
+    "don mutum ya gani a cikin hasken rãna yadda zai yi tsarin al'amuran rãyuwarsa, kuma ya samu natsuwa da hũtũ da dare, kuma don mutãne su san adadin shekaru da lissafin watanni da kwãnaki daga jũyawar dare da rãna, sai su tsara abin da suka so na maslahõlinsu.",
+    "Kuma kõwane abu Mun bayyana shi bayyanãwa wadda ta isa."
+   ],
+   "text": "Kuma Mun sanya dare da rãna alãmõmi biyu masu nũna kan kaɗaitakarMu da ĩkoMu, sai Muka shafe alãmar dare – ita ce wata – kuma Muka sanya alãmar rãna – ita ce rãna – mai haske; don mutum ya gani a cikin hasken rãna yadda zai yi tsarin al'amuran rãyuwarsa, kuma ya samu natsuwa da hũtũ da dare, kuma don mutãne su san adadin shekaru da lissafin watanni da kwãnaki daga jũyawar dare da rãna, sai su tsara abin da suka so na maslahõlinsu. Kuma kõwane abu Mun bayyana shi bayyanãwa wadda ta isa.",
+   "backSentences": [
+    "And We made the night and the day two signs indicating Our oneness and Our power, so We erased the sign of the night – which is the moon – and made the sign of the day – which is the sun – bright;",
+    "so that a person may see by the light of the day how to arrange the affairs of his livelihood, and settle into rest and repose at night, and so that people may know from the succession of night and day the number of years and the reckoning of months and days, and arrange whatever of their interests they wish.",
+    "And everything We have explained with a sufficient explanation."
+   ],
+   "backTranslation": "And We made the night and the day two signs indicating Our oneness and Our power, so We erased the sign of the night – which is the moon – and made the sign of the day – which is the sun – bright; so that a person may see by the light of the day how to arrange the affairs of his livelihood, and settle into rest and repose at night, and so that people may know from the succession of night and day the number of years and the reckoning of months and days, and arrange whatever of their interests they wish. And everything We have explained with a sufficient explanation.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:13",
+   "ar": "وكل إنسان يجعل الله ما عمله مِن خير أو شر ملازمًا له، فلا يحاسَب بعمل غيره، ولا يحاسَب غيره بعمله، ويخرج الله له يوم القيامة كتابًا قد سُجِّلت فيه أعماله يراه مفتوحًا.",
+   "sentences": [
+    "Kuma kõwane mutum, Allah Yanã sanya abin da ya aikata na alheri ko na sharri ya zama manne da shi, saboda haka bã a yi masa lissafi da aikin wani, kuma bã a yi wa wani lissafi da aikinsa; kuma Allah Yanã fitar masa a Ranar Ƙiyãma littafi wanda aka rubuta ayyukansa a cikinsa, yanã ganinsa a buɗe."
+   ],
+   "text": "Kuma kõwane mutum, Allah Yanã sanya abin da ya aikata na alheri ko na sharri ya zama manne da shi, saboda haka bã a yi masa lissafi da aikin wani, kuma bã a yi wa wani lissafi da aikinsa; kuma Allah Yanã fitar masa a Ranar Ƙiyãma littafi wanda aka rubuta ayyukansa a cikinsa, yanã ganinsa a buɗe.",
+   "backSentences": [
+    "And every person, Allah makes what he did of good or evil cling to him, so he is not called to account for another's deed, nor is another called to account for his; and Allah brings out for him on the Day of Resurrection a book in which his deeds are recorded, which he sees open."
+   ],
+   "backTranslation": "And every person, Allah makes what he did of good or evil cling to him, so he is not called to account for another's deed, nor is another called to account for his; and Allah brings out for him on the Day of Resurrection a book in which his deeds are recorded, which he sees open.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:18:1",
    "ar": "الثناء على الله بصفاته التي كلُّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، الذي تفضَّل فأنزل على عبده ورسوله محمد صلى الله عليه وسلم القرآن، ولم يجعل فيه شيئًا من الميل عن الحق.",
    "sentences": [
