@@ -72,8 +72,12 @@
   font-weight: 500;
 }
 .sv3-heading {
+  flex: 0 1 auto;
   min-width: 0;
-  white-space: nowrap;
+  padding-block: 4px;
+  border-radius: 22px;
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 .sv3-heading b {
   font-weight: 700;
