@@ -42,7 +42,7 @@ for fn in ['hadith.jsonl', 'hadith_weak.jsonl']:
     if '--apply' in sys.argv:
         shutil.copy(p, p + '.pre1.3.1') if not os.path.exists(p + '.pre1.3.1') else None
         with open(p + '.tmp', 'w', encoding='utf-8') as f:
-            f.write('\n'.join(json.dumps(x, ensure_ascii=False) for x in out) + '\n')
+            f.write('\n'.join(json.dumps(x, ensure_ascii=False, separators=(',', ':')) for x in out) + '\n')
         os.replace(p + '.tmp', p)
 ids = {str(json.loads(l)['id']) for fn in ['hadith.jsonl', 'hadith_weak.jsonl'] for l in open(os.path.join(ROOT, 'data/processed', fn)) if l.strip() and json.loads(l)['lang'] == 'bn'}
 report['csvIdsNotInApp'] = sorted(set(new) - ids)

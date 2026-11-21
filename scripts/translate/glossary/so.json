@@ -2863,5 +2863,871 @@
     "note": "decision 228(ب), 20 November: for the prophets other than the Prophet; not the grade/takhrij rows (228(ج))"
    }
   }
+ },
+ "sharh": {
+  "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49): the recurring religious terms and formulas of HadeethEnc's Arabic explanations and benefits, as our method-2 translation of «معناه» into this language writes them every time (data/method2/sharh/so.json, checked by scripts/translate/sharh-check.mjs). «render» is the form written; «forms» the other forms the checker accepts. «hadeethenc» is the witness from HadeethEnc's own human rows in this language (scripts/translate/build-sharh-glossary.mjs): the rendering, in how many («n») of the rows whose Arabic holds the term («of»), and the first hadith ids; null where HadeethEnc has no row to witness it. A row where the Arabic word does not carry the term's sense (al-nar as an ordinary fire, al-sunnah as a year) names the term in its «termExceptions» with the reason. Draft, every term: the independent reviewer settles them.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "s.allah": {
+    "ar": "الله",
+    "translit": "Allāh",
+    "render": "Ilaahay",
+    "forms": [
+     "Alle",
+     "Allaah"
+    ],
+    "back": "Allah",
+    "hadeethenc": {
+     "usage": "Ilaahay",
+     "n": 240,
+     "of": 254,
+     "ids": [
+      "2759",
+      "2941",
+      "2945",
+      "2960",
+      "2962"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "naxariis iyo nabadi korkiisa ha ahaatee",
+    "forms": [
+     "ﷺ"
+    ],
+    "back": "peace and blessings of Allah be upon him (ﷺ)",
+    "hadeethenc": {
+     "usage": "naxariis iyo nabadi korkiisa ha ahaatee",
+     "n": 69,
+     "of": 362,
+     "ids": [
+      "2753",
+      "2759",
+      "2945",
+      "2962",
+      "2969"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.nabi": {
+    "ar": "النبي",
+    "translit": "al-nabiyy",
+    "render": "Nabi",
+    "forms": [
+     "Nabiga"
+    ],
+    "back": "the Prophet",
+    "hadeethenc": {
+     "usage": "Nabi",
+     "n": 336,
+     "of": 344,
+     "ids": [
+      "2753",
+      "2758",
+      "2759",
+      "2941",
+      "2945"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.rasul": {
+    "ar": "رسول الله",
+    "arForms": [
+     "الرسول",
+     "رسوله"
+    ],
+    "translit": "rasūl Allāh",
+    "render": "Rasuulka",
+    "forms": [
+     "Rasuulka Ilaahay"
+    ],
+    "back": "the Messenger of Allah",
+    "hadeethenc": {
+     "usage": "Rasuulka",
+     "n": 44,
+     "of": 74,
+     "ids": [
+      "3007",
+      "3088",
+      "3095",
+      "3316",
+      "3330"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.ra": {
+    "ar": "رضي الله عنه",
+    "arForms": [
+     "رضي الله عنها",
+     "رضي الله عنهما",
+     "رضي الله عنهم"
+    ],
+    "translit": "raḍiya Allāhu ʿanhu",
+    "render": "Allaha ka raali ahaade",
+    "forms": [
+     "Allaha ka raali ahaado",
+     "Allaha ka raali ahaadee"
+    ],
+    "back": "may Allah be pleased with him",
+    "hadeethenc": {
+     "usage": "Allaha ka raali ahaade",
+     "n": 35,
+     "of": 64,
+     "ids": [
+      "2759",
+      "3007",
+      "3078",
+      "3310",
+      "3313"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.taala": {
+    "ar": "تعالى",
+    "translit": "taʿālā",
+    "render": "ee sarreeya",
+    "forms": [
+     "oo sarreeya",
+     "Sarreeye"
+    ],
+    "back": "the Exalted",
+    "hadeethenc": null,
+    "status": "draft"
+   },
+   "s.azza": {
+    "ar": "عز وجل",
+    "translit": "ʿazza wa-jall",
+    "render": "ee Adkaaday oo Sharaf weyn",
+    "forms": [
+     "oo adkaaday",
+     "sarreeya"
+    ],
+    "back": "the Mighty and Majestic",
+    "hadeethenc": null,
+    "status": "draft"
+   },
+   "s.subhanahu": {
+    "ar": "سبحانه وتعالى",
+    "arForms": [
+     "سبحانه"
+    ],
+    "translit": "subḥānahu wa-taʿālā",
+    "render": "Alle ee mudan ammaan",
+    "forms": [
+     "ammaan",
+     "sarreeya"
+    ],
+    "back": "Glorified and Exalted is He",
+    "hadeethenc": null,
+    "status": "draft"
+   },
+   "s.tabaraka": {
+    "ar": "تبارك وتعالى",
+    "translit": "tabāraka wa-taʿālā",
+    "render": "Alle ee barakeeyay",
+    "forms": [
+     "barakeeyay",
+     "sarreeya"
+    ],
+    "back": "Blessed and Exalted is He",
+    "hadeethenc": null,
+    "status": "draft"
+   },
+   "s.as": {
+    "ar": "عليه السلام",
+    "arForms": [
+     "عليهم السلام"
+    ],
+    "translit": "ʿalayhi al-salām",
+    "render": "nabad korkiisa ha ahaato",
+    "forms": [
+     "nabad korkiisa"
+    ],
+    "back": "peace be upon him",
+    "hadeethenc": null,
+    "status": "draft"
+   },
+   "s.salah": {
+    "ar": "الصلاة",
+    "arForms": [
+     "الصلوات"
+    ],
+    "translit": "al-ṣalāh",
+    "render": "salaad",
+    "forms": [
+     "salaadda",
+     "Salaadda"
+    ],
+    "back": "the prayer",
+    "hadeethenc": {
+     "usage": "salaad",
+     "n": 82,
+     "of": 105,
+     "ids": [
+      "3013",
+      "3029",
+      "3031",
+      "3086",
+      "3088"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.zakah": {
+    "ar": "الزكاة",
+    "translit": "al-zakāh",
+    "render": "sakada",
+    "back": "zakah (obligatory alms)",
+    "hadeethenc": {
+     "usage": "sakada",
+     "n": 8,
+     "of": 8,
+     "ids": [
+      "3512",
+      "3700",
+      "4211",
+      "4563",
+      "65000"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.siyam": {
+    "ar": "الصيام",
+    "arForms": [
+     "الصوم"
+    ],
+    "translit": "al-ṣiyām",
+    "render": "soonka",
+    "forms": [
+     "soon",
+     "Soon"
+    ],
+    "back": "fasting",
+    "hadeethenc": {
+     "usage": "soonka",
+     "n": 5,
+     "of": 6,
+     "ids": [
+      "3029",
+      "3700",
+      "4196",
+      "6255",
+      "10014"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.hajj": {
+    "ar": "الحج",
+    "translit": "al-ḥajj",
+    "render": "xajka",
+    "forms": [
+     "xaj",
+     "Xaj"
+    ],
+    "back": "Hajj",
+    "hadeethenc": {
+     "usage": "xajka",
+     "n": 10,
+     "of": 10,
+     "ids": [
+      "2753",
+      "2758",
+      "2759",
+      "3267",
+      "3575"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.umrah": {
+    "ar": "العمرة",
+    "translit": "al-ʿumrah",
+    "render": "cumrada",
+    "forms": [
+     "Cumrada"
+    ],
+    "back": "Umrah",
+    "hadeethenc": {
+     "usage": "cumrada",
+     "n": 1,
+     "of": 1,
+     "ids": [
+      "2753"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.wudu": {
+    "ar": "الوضوء",
+    "translit": "al-wuḍūʾ",
+    "render": "tahaarada",
+    "forms": [
+     "udhoodo",
+     "wuduuca",
+     "wudu"
+    ],
+    "back": "ablution",
+    "hadeethenc": null,
+    "status": "draft"
+   },
+   "s.ruku": {
+    "ar": "الركوع",
+    "translit": "al-rukūʿ",
+    "render": "rukuuc",
+    "forms": [
+     "rukuucda"
+    ],
+    "back": "bowing (in prayer)",
+    "hadeethenc": {
+     "usage": "rukuuc",
+     "n": 6,
+     "of": 6,
+     "ids": [
+      "3095",
+      "6254",
+      "65097",
+      "65098",
+      "65100"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.sujud": {
+    "ar": "السجود",
+    "translit": "al-sujūd",
+    "render": "sujuud",
+    "forms": [
+     "sujuuda"
+    ],
+    "back": "prostration",
+    "hadeethenc": {
+     "usage": "sujuud",
+     "n": 10,
+     "of": 10,
+     "ids": [
+      "3095",
+      "3220",
+      "3336",
+      "3732",
+      "5382"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.jannah": {
+    "ar": "الجنة",
+    "translit": "al-jannah",
+    "render": "jannada",
+    "forms": [
+     "janno",
+     "Jannada",
+     "Jannadii"
+    ],
+    "back": "Paradise",
+    "hadeethenc": null,
+    "status": "draft"
+   },
+   "s.nar": {
+    "ar": "النار",
+    "translit": "al-nār",
+    "render": "naarta",
+    "forms": [
+     "dabka",
+     "Naarta"
+    ],
+    "back": "the Fire (Hell)",
+    "hadeethenc": {
+     "usage": "naarta",
+     "n": 30,
+     "of": 38,
+     "ids": [
+      "3103",
+      "3110",
+      "3272",
+      "3414",
+      "3418"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.qiyamah": {
+    "ar": "يوم القيامة",
+    "translit": "yawm al-qiyāmah",
+    "render": "maalinta aakhiro",
+    "back": "the Day of Resurrection",
+    "hadeethenc": {
+     "usage": "maalinta aakhiro",
+     "n": 1,
+     "of": 32,
+     "ids": [
+      "5514"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.akhirah": {
+    "ar": "الآخرة",
+    "translit": "al-ākhirah",
+    "render": "aakhiro",
+    "forms": [
+     "Aakhiro"
+    ],
+    "back": "the Hereafter",
+    "hadeethenc": {
+     "usage": "aakhiro",
+     "n": 20,
+     "of": 28,
+     "ids": [
+      "2985",
+      "3272",
+      "3414",
+      "3475",
+      "3591"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "dunida",
+    "forms": [
+     "adduunka",
+     "Adduunka"
+    ],
+    "back": "this world",
+    "hadeethenc": {
+     "usage": "dunida",
+     "n": 2,
+     "of": 47,
+     "ids": [
+      "65039",
+      "65098"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.quran": {
+    "ar": "القرآن",
+    "translit": "al-qurʾān",
+    "render": "Quraanka",
+    "back": "the Quran",
+    "hadeethenc": {
+     "usage": "Quraanka",
+     "n": 6,
+     "of": 29,
+     "ids": [
+      "4309",
+      "5913",
+      "6275",
+      "8265",
+      "65053"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.sunnah": {
+    "ar": "السنة",
+    "translit": "al-sunnah",
+    "render": "sunnada",
+    "forms": [
+     "Sunnada",
+     "sunno"
+    ],
+    "back": "the Sunnah",
+    "hadeethenc": null,
+    "status": "draft"
+   },
+   "s.islam": {
+    "ar": "الإسلام",
+    "translit": "al-islām",
+    "render": "Islaam",
+    "forms": [
+     "Islaamka",
+     "islaamka"
+    ],
+    "back": "Islam",
+    "hadeethenc": {
+     "usage": "Islaam",
+     "n": 65,
+     "of": 66,
+     "ids": [
+      "3007",
+      "3079",
+      "3103",
+      "3144",
+      "3272"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "iimaan",
+    "forms": [
+     "iimaanka",
+     "Iimaan"
+    ],
+    "back": "faith",
+    "hadeethenc": {
+     "usage": "iimaan",
+     "n": 36,
+     "of": 46,
+     "ids": [
+      "3071",
+      "3110",
+      "3122",
+      "3138",
+      "3298"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.muslim": {
+    "ar": "المسلم",
+    "arForms": [
+     "المسلمين",
+     "المسلمون",
+     "المسلمة"
+    ],
+    "translit": "al-muslim",
+    "render": "muslim",
+    "forms": [
+     "muslin",
+     "muslimka"
+    ],
+    "back": "the Muslim",
+    "hadeethenc": {
+     "usage": "muslim",
+     "n": 83,
+     "of": 83,
+     "ids": [
+      "2949",
+      "2997",
+      "3061",
+      "3110",
+      "3156"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.mumin": {
+    "ar": "المؤمن",
+    "arForms": [
+     "المؤمنين",
+     "المؤمنون"
+    ],
+    "translit": "al-muʾmin",
+    "render": "rumaysan",
+    "back": "the believer",
+    "hadeethenc": {
+     "usage": "rumaysan",
+     "n": 1,
+     "of": 48,
+     "ids": [
+      "5437"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.sahabah": {
+    "ar": "الصحابة",
+    "translit": "al-ṣaḥābah",
+    "render": "saxaabada",
+    "forms": [
+     "saxaabi",
+     "Saxaabada"
+    ],
+    "back": "the Companions",
+    "hadeethenc": {
+     "usage": "saxaabada",
+     "n": 2,
+     "of": 39,
+     "ids": [
+      "65095",
+      "65105"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.dua": {
+    "ar": "الدعاء",
+    "translit": "al-duʿāʾ",
+    "render": "ducada",
+    "forms": [
+     "duco",
+     "Ducada",
+     "Duco"
+    ],
+    "back": "supplication",
+    "hadeethenc": {
+     "usage": "ducada",
+     "n": 19,
+     "of": 22,
+     "ids": [
+      "3096",
+      "3103",
+      "3107",
+      "3150",
+      "3567"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.dhikr": {
+    "ar": "الذكر",
+    "translit": "al-dhikr",
+    "render": "dikriga",
+    "back": "remembrance of Allah",
+    "hadeethenc": {
+     "usage": "dikriga",
+     "n": 9,
+     "of": 23,
+     "ids": [
+      "3007",
+      "3037",
+      "3567",
+      "3575",
+      "5507"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.shaytan": {
+    "ar": "الشيطان",
+    "translit": "al-shayṭān",
+    "render": "shaydaan",
+    "forms": [
+     "shaydaanka",
+     "Shaydaanka"
+    ],
+    "back": "Satan",
+    "hadeethenc": {
+     "usage": "shaydaan",
+     "n": 16,
+     "of": 16,
+     "ids": [
+      "3033",
+      "3037",
+      "3389",
+      "3574",
+      "3702"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.malaikah": {
+    "ar": "الملائكة",
+    "translit": "al-malāʾikah",
+    "render": "malaa'igta",
+    "back": "the angels",
+    "hadeethenc": {
+     "usage": "malaa'igta",
+     "n": 2,
+     "of": 6,
+     "ids": [
+      "4563",
+      "8951"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.ibadah": {
+    "ar": "العبادة",
+    "arForms": [
+     "العبادات"
+    ],
+    "translit": "al-ʿibādah",
+    "render": "cibaadada",
+    "forms": [
+     "cibaado",
+     "Cibaadada"
+    ],
+    "back": "worship",
+    "hadeethenc": {
+     "usage": "cibaadada",
+     "n": 29,
+     "of": 36,
+     "ids": [
+      "2941",
+      "3044",
+      "3135",
+      "3220",
+      "3390"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.shirk": {
+    "ar": "الشرك",
+    "translit": "al-shirk",
+    "render": "shirki",
+    "forms": [
+     "shirk"
+    ],
+    "back": "associating partners with Allah",
+    "hadeethenc": {
+     "usage": "shirki",
+     "n": 28,
+     "of": 31,
+     "ids": [
+      "2941",
+      "3330",
+      "3331",
+      "3336",
+      "3350"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.tawhid": {
+    "ar": "التوحيد",
+    "translit": "al-tawḥīd",
+    "render": "towxiid",
+    "forms": [
+     "Towxiidka",
+     "towxiidka",
+     "tawxiid"
+    ],
+    "back": "the Oneness of Allah",
+    "hadeethenc": {
+     "usage": "towxiid",
+     "n": 15,
+     "of": 26,
+     "ids": [
+      "3390",
+      "3417",
+      "3418",
+      "3419",
+      "3567"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.tawbah": {
+    "ar": "التوبة",
+    "translit": "al-tawbah",
+    "render": "toobad",
+    "back": "repentance",
+    "hadeethenc": {
+     "usage": "toobad",
+     "n": 1,
+     "of": 17,
+     "ids": [
+      "6263"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.sadaqah": {
+    "ar": "الصدقة",
+    "translit": "al-ṣadaqah",
+    "render": "sadaqa",
+    "forms": [
+     "sadaqada",
+     "sadaqo"
+    ],
+    "back": "charity",
+    "hadeethenc": {
+     "usage": "sadaqa",
+     "n": 12,
+     "of": 12,
+     "ids": [
+      "3575",
+      "4568",
+      "5346",
+      "5367",
+      "5512"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.masjid": {
+    "ar": "المسجد",
+    "translit": "al-masjid",
+    "render": "masaajid",
+    "forms": [
+     "masjidka",
+     "masjid",
+     "Masjidka"
+    ],
+    "back": "the mosque",
+    "hadeethenc": {
+     "usage": "masaajid",
+     "n": 13,
+     "of": 16,
+     "ids": [
+      "3007",
+      "3366",
+      "3375",
+      "3476",
+      "3574"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.ummah": {
+    "ar": "هذه الأمة",
+    "arForms": [
+     "أمته"
+    ],
+    "translit": "al-ummah",
+    "render": "ummadda",
+    "forms": [
+     "Ummadda"
+    ],
+    "back": "the Ummah (the Prophet’s nation)",
+    "hadeethenc": {
+     "usage": "ummadda",
+     "n": 9,
+     "of": 27,
+     "ids": [
+      "3406",
+      "4295",
+      "4322",
+      "4947",
+      "5518"
+     ]
+    },
+    "status": "draft"
+   },
+   "s.ajr": {
+    "ar": "الأجر",
+    "arForms": [
+     "الثواب"
+    ],
+    "translit": "al-ajr",
+    "render": "ajar",
+    "forms": [
+     "ajarka",
+     "Ajarka"
+    ],
+    "back": "the reward",
+    "hadeethenc": {
+     "usage": "ajar",
+     "n": 21,
+     "of": 21,
+     "ids": [
+      "2753",
+      "3135",
+      "3298",
+      "3366",
+      "3381"
+     ]
+    },
+    "status": "draft"
+   }
+  }
  }
 }

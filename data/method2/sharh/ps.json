@@ -1,0 +1,251 @@
+{
+ "lang": "ps",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Pashto by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Pashto has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 889,
+  "rows": 1778
+ },
+ "rows": [
+  {
+   "id": "8354:sharh",
+   "hadith": "8354",
+   "field": "sharh",
+   "ar": "يتفاوت أهل الجنة في المنازل بحسب درجاتهم في الفضل، حتى إن أهل الدرجات العلى ليراهم من هو أسفل منهم، كالنجوم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8354",
+   "sentences": [
+    "د جنت اهل په خپلو منزلونو کې د خپلو فضیلت د درجو پر اساس توپیر لري، تر دې چې د لوړو درجو خلک به د هغوی لاندې خلک وويني، لکه ستورې."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "د جنت اهل په خپلو منزلونو کې د خپلو فضیلت د درجو پر اساس توپیر لري، تر دې چې د لوړو درجو خلک به د هغوی لاندې خلک وويني، لکه ستورې.",
+   "backSentences": [
+    "The people of Paradise differ in their stations according to their degrees of merit, so that those in the highest degrees are seen by those below them, like the stars."
+   ],
+   "backTranslation": "The people of Paradise differ in their stations according to their degrees of merit, so that those in the highest degrees are seen by those below them, like the stars.",
+   "glossaryTerms": [
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "8354:benefits",
+   "hadith": "8354",
+   "field": "benefits",
+   "ar": [
+    "أهل الجنة متفاوتو المنازل بحسب درجاتهم في العمل والفضل."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/8354",
+   "sentences": [
+    "د جنت اهل په خپلو منزلونو کې د عمل او فضیلت د درجو پر اساس توپیر لري."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "د جنت اهل په خپلو منزلونو کې د عمل او فضیلت د درجو پر اساس توپیر لري."
+   ],
+   "backSentences": [
+    "The people of Paradise differ in station according to their degrees in deeds and merit."
+   ],
+   "backTranslation": "The people of Paradise differ in station according to their degrees in deeds and merit.",
+   "glossaryTerms": [
+    "s.jannah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65634:sharh",
+   "hadith": "65634",
+   "field": "sharh",
+   "ar": "أخبر ابن عباس رضي الله عنهما أن النبي صلى الله عليه وسلم احتجم وهو محرم، وفي الحديث جواز الحجامة للمحرم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65634",
+   "sentences": [
+    "ابن عباس وايي (رضي الله عنهما) چې نبي صلی الله علیه وسلم په احرام کې حجامت (د وینې ایستل) وکړ، او حدیث دا ښيي چې حجامت د محرم لپاره جواز لري."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ابن عباس وايي (رضي الله عنهما) چې نبي صلی الله علیه وسلم په احرام کې حجامت (د وینې ایستل) وکړ، او حدیث دا ښيي چې حجامت د محرم لپاره جواز لري.",
+   "backSentences": [
+    "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) had cupping done (hijamah) while in ihram, and the hadith shows that cupping is permitted for the muhrim."
+   ],
+   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) had cupping done (hijamah) while in ihram, and the hadith shows that cupping is permitted for the muhrim.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65634:benefits",
+   "hadith": "65634",
+   "field": "benefits",
+   "ar": [
+    "جواز الحجامة للمحرم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65634",
+   "sentences": [
+    "د محرم لپاره د حجامت جواز."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "د محرم لپاره د حجامت جواز."
+   ],
+   "backSentences": [
+    "The permissibility of cupping for the muhrim."
+   ],
+   "backTranslation": "The permissibility of cupping for the muhrim.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66110:sharh",
+   "hadith": "66110",
+   "field": "sharh",
+   "ar": "لم يكن النبي صلى الله عليه وسلم يترك في بيته شيئًا فيه تصاوير كالصليب إلا كسره وأبطله وغير صورته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66110",
+   "sentences": [
+    "نبي صلی الله علیه وسلم به په خپل کور کې هیڅ هغه شی نه پرېښود چې انځورونه ولري، لکه صلیب، مګر دا چې ماته به یې کړ، باطل به یې کړ او شکل به یې بدل کړ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "نبي صلی الله علیه وسلم به په خپل کور کې هیڅ هغه شی نه پرېښود چې انځورونه ولري، لکه صلیب، مګر دا چې ماته به یې کړ، باطل به یې کړ او شکل به یې بدل کړ.",
+   "backSentences": [
+    "The Prophet (peace and blessings of Allah be upon him) would not leave in his house anything bearing images, such as a cross, without breaking it, nullifying it and altering its form."
+   ],
+   "backTranslation": "The Prophet (peace and blessings of Allah be upon him) would not leave in his house anything bearing images, such as a cross, without breaking it, nullifying it and altering its form.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66110:benefits",
+   "hadith": "66110",
+   "field": "benefits",
+   "ar": [
+    "تغيير صورة ما في صليب أو كسره وإبطاله."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66110",
+   "sentences": [
+    "د صلیب د انځور بدلول، یا ماتول او باطلول یې."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "د صلیب د انځور بدلول، یا ماتول او باطلول یې."
+   ],
+   "backSentences": [
+    "Altering the image of what is on a cross, or breaking it and nullifying it."
+   ],
+   "backTranslation": "Altering the image of what is on a cross, or breaking it and nullifying it.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66398:sharh",
+   "hadith": "66398",
+   "field": "sharh",
+   "ar": "يصيب الناس العرقَ يوم القيامة، فيخرج من أجسامهم حتى ينزل عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66398",
+   "sentences": [
+    "د قیامت په ورځ به خلک خولې ونیسي، له بدنونو به یې راووځي تر دې چې «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "د قیامت په ورځ به خلک خولې ونیسي، له بدنونو به یې راووځي تر دې چې «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
+   "backSentences": [
+    "Sweat afflicts the people on the Day of Resurrection and comes out of their bodies until «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
+   ],
+   "backTranslation": "Sweat afflicts the people on the Day of Resurrection and comes out of their bodies until «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
+   "glossaryTerms": [
+    "s.qiyamah"
+   ],
+   "keptArabic": [
+    "عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66398:benefits",
+   "hadith": "66398",
+   "field": "benefits",
+   "ar": [
+    "بيان شدة ما يصيب الناس يوم القيامة، نسأل الله العافية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66398",
+   "sentences": [
+    "د هغه شدت بیان چې د قیامت په ورځ خلکو ته رسیږي؛ موږ له الله څخه عافیت غواړو."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": [
+    "د هغه شدت بیان چې د قیامت په ورځ خلکو ته رسیږي؛ موږ له الله څخه عافیت غواړو."
+   ],
+   "backSentences": [
+    "An explanation of the severity of what befalls the people on the Day of Resurrection; we ask Allah for well-being."
+   ],
+   "backTranslation": "An explanation of the severity of what befalls the people on the Day of Resurrection; we ask Allah for well-being.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.qiyamah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
