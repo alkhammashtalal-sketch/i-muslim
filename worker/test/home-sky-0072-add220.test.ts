@@ -18,10 +18,10 @@ const ROOT = path.resolve(__dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 
 describe('the looks (add221 §2, add222, add223 «Looks»)', () => {
-  it('six, in Talal’s order, «السماء» the default; none removed', () => {
-    expect(HOME_LOOKS).toEqual(['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi'])
+  it('seven (add236 §4 added «السماء كلها»), in Talal’s order, «السماء» the default; none removed', () => {
+    expect(HOME_LOOKS).toEqual(['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
     expect(HOME_LOOK_DEFAULT).toBe('sky')
-    for (const old of ['original', 'khalil', 'zaman', 'maghribi']) expect(HOME_LOOKS).toContain(old)
+    for (const old of ['original', 'drawn', 'khalil', 'zaman', 'maghribi']) expect(HOME_LOOKS).toContain(old)
   })
   it('a reader on the old default (nothing stored) moves to «السماء»; a reader who chose keeps it', () => {
     expect(homeLookOf(undefined)).toBe('sky')
@@ -31,9 +31,10 @@ describe('the looks (add221 §2, add222, add223 «Looks»)', () => {
     expect(toStored({ ...base, look: 'original' })).toEqual({ ...base, look: 'original' })
   })
   it('add226 §1: every look but «الأصلي» changes the sky alone; the instruments are the three', () => {
-    expect(HOME_LOOKS.filter(changesSkyOnly)).toEqual(['sky', 'drawn', 'khalil', 'zaman', 'maghribi'])
+    expect(HOME_LOOKS.filter(changesSkyOnly)).toEqual(['sky', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
     expect(HOME_LOOKS.filter(isInstrument)).toEqual(['khalil', 'zaman', 'maghribi'])
     expect(drawsQibla('sky')).toBe(true)
+    expect(drawsQibla('viewer')).toBe(true)
   })
 })
 
@@ -47,6 +48,25 @@ describe('«الشكل السابق» and «تراجع» (add222 §2): the last 
     // «ارجع إليه»: back to the one before, which leaves the history
     expect(lookChange('khalil', ['original', 'drawn', 'sky'], 'original')).toEqual({ look: 'original', lookHistory: ['khalil', 'drawn', 'sky'] })
     expect(LOOK_HISTORY_MAX).toBe(3)
+  })
+  it('the seventh look «السماء كلها» (add236 §4) goes through the same history and undo', () => {
+    // choosing it from «السماء»: «الشكل السابق» names «السماء», its undo puts back exactly the look and the history
+    const c = lookChange('sky', ['original'], 'viewer')!
+    expect(c).toEqual({ look: 'viewer', lookHistory: ['sky', 'original'] })
+    expect(lookChange(c.look, c.lookHistory, 'sky')).toEqual({ look: 'sky', lookHistory: ['viewer', 'original'] })
+    // «وقبله: الأصلي» one tap: from the viewer with history sky, original → original
+    expect(lookChange('viewer', ['sky', 'original'], 'original')).toEqual({ look: 'original', lookHistory: ['viewer', 'sky'] })
+    // leaving the viewer and returning: no repeat in the history, three at most
+    expect(lookChange('khalil', ['viewer', 'sky', 'original'], 'viewer')).toEqual({ look: 'viewer', lookHistory: ['khalil', 'sky', 'original'] })
+    expect(lookChange('viewer', ['khalil', 'sky', 'original'], 'zaman')!.lookHistory).toEqual(['viewer', 'khalil', 'sky'])
+    expect(lookHistoryOf(['viewer', 'sky', 'viewer'])).toEqual(['viewer', 'sky'])
+    expect(homeLookOf('viewer')).toBe('viewer')
+    const base = { lang: 'ar' as const, fontSize: 'md' as const, simple: false, content: 'ar' }
+    expect(toStored({ ...base, look: 'viewer', lookHistory: ['sky'] })).toEqual({ ...base, look: 'viewer', lookHistory: ['sky'] })
+  })
+  it('«وقبله: …» is a 44 px button', () => {
+    expect(read('web/src/v2/home/sky/look-settings.css')).toMatch(/\.v2-look-prev-before \{[^}]*min-height: 44px/)
+    expect(read('web/src/v2/home/sky/LookSettings.tsx')).toMatch(/<button type="button" className="v2-look-prev-before" onClick=\{\(\) => pick\(prev2\)\}/)
   })
   it('a stored history is read safely: known looks, no repeats, three at most', () => {
     expect(lookHistoryOf(undefined)).toEqual([])

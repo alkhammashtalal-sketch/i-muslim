@@ -4,9 +4,11 @@
 // - add222 §1 (a standing rule): no look is ever removed. «الأصلي» (today's home), «السماء المرسومة» (the earlier drawn
 //   design, add226 §1) and the three «سماء» instruments stay choices. A reader who chose a look keeps it; only a reader
 //   on the old default (nothing stored: «الأصلي» was never written while it was the default) moves to «السماء».
+// - add236 §4 (release 1.3.1): the seventh look, «السماء كلها» (`viewer`): the home shows «السماء» with a pill that opens the
+//   full sky viewer; added, never replacing (add222). Under it the home is the sky's own, as under «السماء».
 // - add223 «مظهر يومك» and «تراجع»: the six in this order, and the last three looks the reader left (`lookHistory`), so
 //   «الشكل السابق» and the toast's «تراجع» can bring one back in one tap.
-export const HOME_LOOKS = ['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi'] as const
+export const HOME_LOOKS = ['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const
 export type HomeLook = (typeof HOME_LOOKS)[number]
 export const HOME_LOOK_DEFAULT: HomeLook = 'sky'
 export const isHomeLook = (x: unknown): x is HomeLook => typeof x === 'string' && (HOME_LOOKS as readonly string[]).includes(x)
@@ -46,4 +48,8 @@ export const QIBLA_DEFAULT: QiblaStyle = 'B'
 export const qiblaOf = (x: unknown): QiblaStyle => (x === 'A' || x === 'B' ? x : QIBLA_DEFAULT)
 /** The looks that draw the qibla: the compass ring of options 1 and 3, and «السماء» on its horizon at night (add223
  *  NightHome; Muhammad Zaman's ring has none). */
-export const drawsQibla = (look: HomeLook) => look === 'khalil' || look === 'maghribi' || look === 'sky'
+export const drawsQibla = (look: HomeLook) => look === 'khalil' || look === 'maghribi' || look === 'sky' || look === 'viewer'
+
+/** The looks whose home is «السماء» (the full sky at the top, add220 §4): «السماء» itself and «السماء كلها», which adds the
+ *  pill that opens the viewer (release 1.3.1). */
+export const isFullSky = (look: HomeLook): look is 'sky' | 'viewer' => look === 'sky' || look === 'viewer'

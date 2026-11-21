@@ -48,7 +48,8 @@
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/places.doha",
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/v2/cards/strings.ts#CARDS/snap",
-   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/",
+   "web/src/v2/home/sky/strings.ts#SKY_TEXT/v.planet"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2130,7 +2131,22 @@
   "wx.dust": "Toz",
   "qiblaLabel": "Qiblə",
   "offline": "Siz oflaynsınız; göstərilənlər cihazınızda saxlanılıb",
-  "waitNet": "İnternet bağlantısı bərpa olunanda özü görünəcək."
+  "waitNet": "İnternet bağlantısı bərpa olunanda özü görünəcək.",
+  "names.viewer": "Bütün səma",
+  "v.facing": "{dir} istiqamətinə baxır, {deg}°",
+  "v.hint": "Ətrafa baxmaq üçün sürüşdürün. Ulduzu tanımaq üçün ona toxunun.",
+  "v.zoomIn": "Böyüt",
+  "v.zoomOut": "Kiçilt",
+  "v.planet": "Planet",
+  "v.direction": "İstiqamət",
+  "v.aboveHorizon": "Üfüqdən {n}° yuxarıda",
+  "v.sun": "Günəş",
+  "v.now": "İndi",
+  "v.prevDay": "Əvvəlki gün",
+  "v.nextDay": "Növbəti gün",
+  "v.hourStep": "Saat {n}",
+  "v.tz": "{place} vaxtı",
+  "v.timeLabel": "Vaxt"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

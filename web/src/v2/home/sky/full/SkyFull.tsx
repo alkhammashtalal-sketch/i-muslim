@@ -60,7 +60,8 @@ const tempText = (lang: string, c: number) => {
   return (n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°'
 }
 
-export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla: QiblaStyle }) {
+/** `viewer`: the look «السماء كلها» (release 1.3.1): the same sky, with the pill that opens the full sky viewer. */
+export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' | 'drawn'; qibla: QiblaStyle; viewer?: boolean }) {
   const { lang } = useI18n()
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const dir = langMeta(lang).dir
@@ -511,7 +512,7 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
   return (
     <>
       {back$}
-      <section ref={section} className={`sky-full is-${look} ink-${ink} t-${time}`} dir={dir} aria-label={fill(t.scene, { place: cityLine ?? STAND_IN.name })} data-testid="sky-full" data-time={time} data-weather={wx ?? ''} data-still={still ? '1' : undefined}>
+      <section ref={section} className={`sky-full is-${look} ink-${ink} t-${time}`} dir={dir} aria-label={fill(t.scene, { place: cityLine ?? STAND_IN.name })} data-testid="sky-full" data-time={time} data-weather={wx ?? ''} data-still={still ? "1" : undefined} data-viewer={viewer ? "1" : undefined}>
         {look === 'sky' && <div ref={pad} className="sf-pad" onPointerMove={onMove} data-testid="sky-pad" />}
         <div className="sf-date">
           {cityLine && <p className="sf-city">{cityLine}</p>}

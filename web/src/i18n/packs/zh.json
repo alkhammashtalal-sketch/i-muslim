@@ -2083,7 +2083,22 @@
   "wx.dust": "沙尘",
   "qiblaLabel": "朝向",
   "offline": "你已离线，显示的内容保存在你的设备上",
-  "waitNet": "网络恢复后会自动显示。"
+  "waitNet": "网络恢复后会自动显示。",
+  "names.viewer": "整个天空",
+  "v.facing": "面向{dir} {deg}°",
+  "v.hint": "拖动环顾四周。点按星星可了解它。",
+  "v.zoomIn": "放大",
+  "v.zoomOut": "缩小",
+  "v.planet": "行星",
+  "v.direction": "方向",
+  "v.aboveHorizon": "地平线上 {n}°",
+  "v.sun": "太阳",
+  "v.now": "现在",
+  "v.prevDay": "前一天",
+  "v.nextDay": "后一天",
+  "v.hourStep": "第 {n} 小时",
+  "v.tz": "{place}时间",
+  "v.timeLabel": "时间"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

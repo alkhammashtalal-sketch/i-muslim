@@ -315,18 +315,19 @@ test('the buttons of the top are 44 × 44 at least', async ({ page }) => {
   }
 })
 
-test('«مظهر يومك»: six looks, «الشكل السابق» with «ارجع إليه», and the toast with «تراجع» (8 s, a status)', async ({ page }) => {
+test('«مظهر يومك»: seven looks, «الشكل السابق» with «ارجع إليه», and the toast with «تراجع» (8 s, a status)', async ({ page }) => {
   await setup(page, { at: AT.day, wx: WX.clear, look: 'drawn', history: ['sky', 'original'] })
   await open(page, 'ar', false)
   await page.locator('.topbar.v2 .v2-icon-btn').last().click()
   const sheet = page.locator('[data-testid=home-look-settings]')
   await sheet.scrollIntoViewIfNeeded()
-  await expect(sheet.locator('[role=radio]')).toHaveCount(6)
-  await expect(sheet.locator('.v2-look-name')).toHaveText(['السماء', 'الأصلي', 'السماء المرسومة', 'عنكبوت خليل', 'حلقة محمد زمان', 'العنكبوت المغربي'])
+  await expect(sheet.locator('[role=radio]')).toHaveCount(7)
+  await expect(sheet.locator('.v2-look-name')).toHaveText(['السماء', 'الأصلي', 'السماء المرسومة', 'عنكبوت خليل', 'حلقة محمد زمان', 'العنكبوت المغربي', 'السماء كلها'])
   await expect(page.locator('[data-testid=look-prev]')).toContainText('السماء')
   await expect(page.locator('[data-testid=look-prev]')).toContainText('وقبله: الأصلي')
   const back = (await page.locator('[data-testid=look-back]').boundingBox())!
   expect(back.height).toBeGreaterThanOrEqual(44)
+  expect((await page.locator('[data-testid=look-back-2]').boundingBox())!.height).toBeGreaterThanOrEqual(44)
   await shot(page, 'looks-sheet', true)
   await page.locator('[data-testid=look-back]').click()
   const toast = page.locator('[data-testid=look-toast]')

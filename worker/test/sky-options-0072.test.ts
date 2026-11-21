@@ -193,10 +193,10 @@ describe('the map’s gestures (improvement 9)', () => {
   })
 })
 
-describe('«مظهر يومك» (improvement 6; since add-on 0072-add220 §4 «السماء» by default, add223 the six looks)', () => {
+describe('«مظهر يومك» (improvement 6; since add-on 0072-add220 §4 «السماء» by default, add223 the six looks, add236 the seventh)', () => {
   it('the default and the stored values: a reader on the old default (nothing stored) moves to «السماء», a chosen look stays', () => {
     expect(HOME_LOOK_DEFAULT).toBe('sky')
-    expect(HOME_LOOKS).toEqual(['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi'])
+    expect(HOME_LOOKS).toEqual(['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
     expect(homeLookOf(undefined)).toBe('sky')
     expect(homeLookOf('')).toBe('sky')
     expect(homeLookOf('nope')).toBe('sky')

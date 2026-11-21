@@ -2201,7 +2201,22 @@
   "wx.dust": "Alikabok",
   "qiblaLabel": "Qiblah",
   "offline": "Offline ka; ang nakikita mo ay naka-save sa iyong device",
-  "waitNet": "Kusang lalabas kapag bumalik ang koneksyon sa internet."
+  "waitNet": "Kusang lalabas kapag bumalik ang koneksyon sa internet.",
+  "names.viewer": "Ang buong langit",
+  "v.facing": "Nakaharap sa {dir} {deg}°",
+  "v.hint": "I-drag para tumingin sa paligid. Pindutin ang isang bituin para makilala ito.",
+  "v.zoomIn": "Palakihin",
+  "v.zoomOut": "Paliitin",
+  "v.planet": "Planeta",
+  "v.direction": "Direksyon",
+  "v.aboveHorizon": "{n}° sa itaas ng abot-tanaw",
+  "v.sun": "Araw",
+  "v.now": "Ngayon",
+  "v.prevDay": "Nakaraang araw",
+  "v.nextDay": "Susunod na araw",
+  "v.hourStep": "Oras {n}",
+  "v.tz": "Oras sa {place}",
+  "v.timeLabel": "Oras"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",

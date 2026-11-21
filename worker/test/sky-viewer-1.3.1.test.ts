@@ -1,6 +1,10 @@
 // The full sky viewer (release 1.3.1, add-on 0072-add236 §4): the engine's pure part, the look, its strings.
 import { Body, Equator, Observer } from '../../web/node_modules/astronomy-engine'
+import fs from 'node:fs'
+import path from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { BASE_LANGS, PACK_LANGS } from '../../shared/langs'
+import { SKY_TEXT } from '../../web/src/v2/home/sky/strings'
 import { PLANETS, bodies, horizontal, lstDeg, precessor, planets } from '../../web/src/v2/home/sky/engine/astro'
 import { COMPASS8, FOV_MAX, FOV_MIN, compass8, dayness, dragBy, offsetClamp, pickLabels, projectViewer, trackFrac, trackOffset, viewClamp, viewOpening, viewerSky, viewerTime, viewerXY, zoomBy, type ViewState } from '../../web/src/v2/home/sky/engine/viewer'
 
@@ -104,5 +108,33 @@ describe('the label picker', () => {
     ]
     const got = pickLabels(c, box, [{ x: 0, y: 0, w: 120, h: 60 }]).map((x) => x.id)
     expect(got).toEqual(['planet', 'free'])
+  })
+})
+
+describe('the viewer’s strings in the 32 languages (the existing strings.ts + packs pattern)', () => {
+  const ROOT = path.resolve(import.meta.dirname, '../..')
+  const KEYS = ['facing', 'hint', 'zoomIn', 'zoomOut', 'planet', 'direction', 'aboveHorizon', 'sun', 'now', 'prevDay', 'nextDay', 'hourStep', 'tz', 'timeLabel']
+  const TABLE = 'web/src/v2/home/sky/strings.ts#SKY_TEXT'
+  it('the ten base languages carry names.viewer and every key of v', () => {
+    for (const code of BASE_LANGS) {
+      const t = SKY_TEXT[code]
+      expect(t.names.viewer, code).toBeTruthy()
+      for (const k of KEYS) expect((t.v as Record<string, string>)[k], `${code}.${k}`).toBeTruthy()
+      for (const ph of ['{dir}', '{deg}']) expect(t.v.facing, code).toContain(ph)
+      expect(t.v.aboveHorizon, code).toContain('{n}')
+      expect(t.v.hourStep, code).toContain('{n}')
+      expect(t.v.tz, code).toContain('{place}')
+    }
+  })
+  it('the 22 packs carry the same, with the same placeholders, and names.viewer equals their «السماء كلها»', () => {
+    for (const code of PACK_LANGS) {
+      const t = JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/i18n/packs/${code}.json`), 'utf8'))[TABLE] as Record<string, string>
+      expect(t['names.viewer'], code).toBe(t.wholeSky)
+      for (const k of KEYS) expect(t['v.' + k], `${code}.${k}`).toBeTruthy()
+      for (const ph of ['{dir}', '{deg}']) expect(t['v.facing'], code).toContain(ph)
+      expect(t['v.aboveHorizon'], code).toContain('{n}')
+      expect(t['v.hourStep'], code).toContain('{n}')
+      expect(t['v.tz'], code).toContain('{place}')
+    }
   })
 })

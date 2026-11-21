@@ -2106,7 +2106,22 @@
   "wx.dust": "گرد و غبار",
   "qiblaLabel": "قبله",
   "offline": "شما آفلاین هستید و آنچه می‌بینید روی دستگاهتان ذخیره شده است",
-  "waitNet": "با برگشتن اتصال اینترنت، خودش نمایان می‌شود."
+  "waitNet": "با برگشتن اتصال اینترنت، خودش نمایان می‌شود.",
+  "names.viewer": "همهٔ آسمان",
+  "v.facing": "رو به {dir} {deg}°",
+  "v.hint": "برای نگاه کردن به اطراف بکشید. برای شناختن یک ستاره آن را لمس کنید.",
+  "v.zoomIn": "بزرگ‌نمایی",
+  "v.zoomOut": "کوچک‌نمایی",
+  "v.planet": "سیاره",
+  "v.direction": "جهت",
+  "v.aboveHorizon": "{n}° بالای افق",
+  "v.sun": "خورشید",
+  "v.now": "اکنون",
+  "v.prevDay": "روز قبل",
+  "v.nextDay": "روز بعد",
+  "v.hourStep": "ساعت {n}",
+  "v.tz": "به وقت {place}",
+  "v.timeLabel": "زمان"
  },
  "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT": {
   "name": "Open-Meteo",
