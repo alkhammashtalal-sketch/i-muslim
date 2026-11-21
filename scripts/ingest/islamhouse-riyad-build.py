@@ -97,6 +97,19 @@ REVIEW_OUT = {
         '4555': "the app's hadith (Abu Hurairah: «لا ينظر إلى صوركم وأموالكم ولكن إلى قلوبكم وأعمالكم») is section 7 whose Arabic reads «أجسامكم ولا إلى صوركم»; the Turkish («bedenlerinize ve yüzlerinize», no deeds) renders that other wording, so it says bodies where the app's Arabic says wealth, and leaves out «وأعمالكم»",
     },
     'fa': {
+        '4820': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '3155': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '4245': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '3377': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '5811': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '4206': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '3571': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '3601': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '8873': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '5001': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '3705': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '3861': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
+        '10404': 'verse lost in symbol font (the translation ends on a lead-in: half a text is not shown)',
         '4204': "the app's hadith (Abu Hurairah, «من يرد الله به خيرا يصب منه») is not section 1276, which is Muawiya's «يفقهه في الدين»; the Persian text under 1276 is a different hadith again (Aisha on jihad), so the book's own numbering and translation do not agree there",
         '58099': "the app's hadith (Ibn Umar, the curse on the wasila) is not section 1642, which is Asma's report of the woman whose daughter lost her hair",
         '5374': "the app's hadith («من تسمع حديث قوم …») is one clause of the longer Ibn Abbas hadith of section 1544, whose translation leads with «من تحلم بحلم»",
@@ -237,6 +250,20 @@ NO_ARABIC = {'de': [2829496, 328680], 'es': [175785], 'fr': [2830854, 260970], '
 NOT_READ = {'bn': '427546: the Word files give no Unicode text (a legacy Bengali font)', 'pt': '2829886: the Arabic layer is broken', 'so': '2836109: pages of images, and Vision has no Somali', 'ur': '238780: a RAR archive (Dar-us-Salam), not fetched'}
 
 
+# Parser artifacts of the NEXT chapter that the section's last lines pick up (Talal's coordinator, 21 Nov 2026): the
+# chapter heading («BÖLÜM: N …» in Turkish, «7. باب …» in Persian) and the chapter's opening «قال الله تعالى:» whose verse
+# is in a symbol font. They are cut from the end of the translation; the text before them stays byte for byte.
+TAIL = re.compile(r'(?:\s*[\u200e\u200f]*B[ÖO]L[ÜU]M\s*:.*$)|(?:\n\s*[\u200e\u200f]*\d{1,3}\s*\.\s*باب.*$)|(?:\n\s*(?:و\s*)?قال[\u200c\s]*(?:الله)?[\u200c\s]*تعالی\s*:\s*$)', re.S)
+
+
+def cut_tail(text):
+    while True:
+        t = TAIL.sub('', text).rstrip()
+        if t == text:
+            return text
+        text = t
+
+
 def build(lang, cfg, rows, num, ed, dump=False):
     lines = []
     for fn in [cfg['file']] + cfg.get('more', []):
@@ -311,6 +338,12 @@ def build(lang, cfg, rows, num, ed, dump=False):
             if ODD.search(text):
                 why['a symbol glyph left in the translation'] += 1
                 continue
+        text = cut_tail(text)
+        if lang != 'en' and re.search(r'[:：]\s*$', text):
+            # the text itself ends on a lead-in whose verse (a symbol font) was lost: half a text is not shown
+            why['verse lost in symbol font (ends on a lead-in)'] += 1
+            removed[r['id']] = {'n': n, 'why': 'verse lost in symbol font'}
+            continue
         ratio = len(text) / max(1, len(r['text']))
         if not 0.5 <= ratio <= 4:
             why['not the translation (length)'] += 1
