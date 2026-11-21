@@ -43,7 +43,7 @@ export function webOf(lang) {
     const items = {}
     for (const it of row.items) {
       if (it.status !== 'reviewed' || !showable(it)) continue
-      items[`${it.tier}.${it.i}`] = { tr: it.tr, ...(it.quotes?.length ? { quotes: quotesOf(it.quotes) } : {}), ...(it.basis ? { basis: { tr: it.basis.tr, ...(it.basis.quotes?.length ? { quotes: quotesOf(it.basis.quotes) } : {}) } } : {}) }
+      items[`${it.tier}.${it.i}`] = { tr: it.tr, ...(it.human ? { human: true } : {}), ...(it.quotes?.length ? { quotes: quotesOf(it.quotes) } : {}), ...(it.basis ? { basis: { tr: it.basis.tr, ...(it.basis.human ? { human: true } : {}), ...(it.basis.quotes?.length ? { quotes: quotesOf(it.basis.quotes) } : {}) } } : {}) }
       count++
     }
     if (Object.keys(items).length) names[row.n] = { complete: Object.keys(items).length === row.items.length, items }
