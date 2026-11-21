@@ -1170,6 +1170,518 @@
    "reviewer": null
   },
   {
+   "id": "quran:17:77",
+   "ar": "تلك سنة الله تعالى في إهلاك الأمة التي تُخرج رسولها من بينها، ولن تجد -أيها الرسول- لسنتنا تغييرًا، فلا خلف في وعدنا.",
+   "sentences": [
+    "Wannan ita ce al'adar Allah Maɗaukaki a halakar da al'umma wadda take fitar da Manzonta daga cikinta, kuma bã za ka sãmi – yã kai Manzo – sãɓãwa ga al'adarMu ba, saboda haka bãbu kãre a cikin alkawarinMu."
+   ],
+   "text": "Wannan ita ce al'adar Allah Maɗaukaki a halakar da al'umma wadda take fitar da Manzonta daga cikinta, kuma bã za ka sãmi – yã kai Manzo – sãɓãwa ga al'adarMu ba, saboda haka bãbu kãre a cikin alkawarinMu.",
+   "backSentences": [
+    "This is the way of Allah the Exalted in destroying the nation that expels its messenger from among it, and you will not find – O Messenger – any change in Our way, so there is no breach in Our promise."
+   ],
+   "backTranslation": "This is the way of Allah the Exalted in destroying the nation that expels its messenger from among it, and you will not find – O Messenger – any change in Our way, so there is no breach in Our promise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:81",
+   "ar": "وقل -أيها الرسول- للمشركين: جاء الإسلام وذهب الشرك، إن الباطل لا بقاء له ولا ثبات، والحق هو الثابت الباقي الذي لا يزول.",
+   "sentences": [
+    "Kuma ka ce – yã kai Manzo – ga mushirikai: Musulunci ya zo, shirki kuma ya tafi, lalle ƙarya bã ta da wanzuwa, bã ta da tabbata, kuma gaskiya ita ce mai tabbata, mai wanzuwa, wadda bã ta gushewa."
+   ],
+   "text": "Kuma ka ce – yã kai Manzo – ga mushirikai: Musulunci ya zo, shirki kuma ya tafi, lalle ƙarya bã ta da wanzuwa, bã ta da tabbata, kuma gaskiya ita ce mai tabbata, mai wanzuwa, wadda bã ta gushewa.",
+   "backSentences": [
+    "And say – O Messenger – to the polytheists: Islam has come and polytheism has gone; indeed falsehood has no permanence and no stability, and the truth is the stable, lasting, that does not vanish."
+   ],
+   "backTranslation": "And say – O Messenger – to the polytheists: Islam has come and polytheism has gone; indeed falsehood has no permanence and no stability, and the truth is the stable, lasting, that does not vanish.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.mushrikun",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:82",
+   "ar": "وننزل من آيات القرآن العظيم ما يشفي القلوب مِنَ الأمراض، كالشك والنفاق والجهالة، وما يشفي الأبدان برُقْيتها به، وما يكون سببًا للفوز برحمة الله بما فيه من الإيمان، ولا يزيد هذا القرآن الكفار عند سماعه إلا كفرًا وضلالا؛ لتكذيبهم به وعدم إيمانهم.",
+   "sentences": [
+    "Kuma Munã saukar da daga ãyõyin Alƙur'ãni mai girma abin da yake warkar da zukãta daga cũtutuka, kamar shakka da munãfunci da jãhilci, da abin da yake warkar da jikuna da yin rukiya da shi, da abin da yake zama sababin cin nasara da rahamar Allah saboda abin da yake a cikinsa na ĩmãni, kuma wannan Alƙur'ãni bã ya ƙara wa kãfirai a lõkacin jin sa sai kãfirci da ɓata;",
+    "saboda ƙaryatã su da shi da rashin ĩmãninsu."
+   ],
+   "text": "Kuma Munã saukar da daga ãyõyin Alƙur'ãni mai girma abin da yake warkar da zukãta daga cũtutuka, kamar shakka da munãfunci da jãhilci, da abin da yake warkar da jikuna da yin rukiya da shi, da abin da yake zama sababin cin nasara da rahamar Allah saboda abin da yake a cikinsa na ĩmãni, kuma wannan Alƙur'ãni bã ya ƙara wa kãfirai a lõkacin jin sa sai kãfirci da ɓata; saboda ƙaryatã su da shi da rashin ĩmãninsu.",
+   "backSentences": [
+    "And We send down of the verses of the great Quran what heals hearts from diseases such as doubt, hypocrisy and ignorance, and what heals bodies by reciting ruqyah with it, and what is a cause of attaining Allah's mercy through the faith it contains, and this Quran adds nothing to the disbelievers upon hearing it except disbelief and misguidance;",
+    "because of their denial of it and their lack of faith."
+   ],
+   "backTranslation": "And We send down of the verses of the great Quran what heals hearts from diseases such as doubt, hypocrisy and ignorance, and what heals bodies by reciting ruqyah with it, and what is a cause of attaining Allah's mercy through the faith it contains, and this Quran adds nothing to the disbelievers upon hearing it except disbelief and misguidance; because of their denial of it and their lack of faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:84",
+   "ar": "قل -أيها الرسول- للناس: كل واحد منكم يعمل على ما يليق به من الأحوال، فربكم أعلم بمن هو أهدى طريقًا إلى الحق.",
+   "sentences": [
+    "Ka ce – yã kai Manzo – ga mutãne: Kõwanne ɗaya daga cikinku yanã aiki a kan abin da ya dace da shi na hãlõli, sai Ubangijinku Shi ne Mafi sani ga wanda yake mafi shiriya a hanya zuwa ga gaskiya."
+   ],
+   "text": "Ka ce – yã kai Manzo – ga mutãne: Kõwanne ɗaya daga cikinku yanã aiki a kan abin da ya dace da shi na hãlõli, sai Ubangijinku Shi ne Mafi sani ga wanda yake mafi shiriya a hanya zuwa ga gaskiya.",
+   "backSentences": [
+    "Say – O Messenger – to the people: each one of you acts according to what suits him of states, and your Lord is the Most Knowing of who is better guided in the way to the truth."
+   ],
+   "backTranslation": "Say – O Messenger – to the people: each one of you acts according to what suits him of states, and your Lord is the Most Knowing of who is better guided in the way to the truth.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:85",
+   "ar": "ويسألك الكفار عن حقيقة الروح تعنتًا، فأجبهم بأن حقيقة الروح وأحوالها من الأمور التي استأثر الله بعلمها، وما أُعطيتم أنتم وجميع الناس من العلم إلا شيئًا قليلا.",
+   "sentences": [
+    "Kuma kãfirai suna tambayar ka game da gaskiyar rũhi, suna masa taurin kai, sai ka amsa musu da cewa gaskiyar rũhi da hãlõlinsa daga al'amuran da Allah Ya kebance su da saninsu, kuma ba a ba ku ba, ku da dukan mutãne, daga ilmi sai ɗan kaɗan."
+   ],
+   "text": "Kuma kãfirai suna tambayar ka game da gaskiyar rũhi, suna masa taurin kai, sai ka amsa musu da cewa gaskiyar rũhi da hãlõlinsa daga al'amuran da Allah Ya kebance su da saninsu, kuma ba a ba ku ba, ku da dukan mutãne, daga ilmi sai ɗan kaɗan.",
+   "backSentences": [
+    "And the disbelievers ask you about the reality of the soul, out of obstinacy, so answer them that the reality of the soul and its states are among the matters Allah has reserved to His knowledge, and you and all people were given of knowledge only a little."
+   ],
+   "backTranslation": "And the disbelievers ask you about the reality of the soul, out of obstinacy, so answer them that the reality of the soul and its states are among the matters Allah has reserved to His knowledge, and you and all people were given of knowledge only a little.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:86",
+   "ar": "ولئن شئنا مَحْوَ القرآن من قلبك لَقدَرْنا على ذلك، ثم لا تجد لنفسك ناصرًا يمنعنا من فعل ذلك، أو يرد عليك القرآن.",
+   "sentences": [
+    "Kuma lalle idan Mun so Mu shafe Alƙur'ãni daga zuciyarka, haƙĩƙa za Mu iya yin haka, sa'an nan ba za ka sãmi wani mai taimakon kanka ba wanda zai hana Mu yin haka, ko ya mayar maka da Alƙur'ãni."
+   ],
+   "text": "Kuma lalle idan Mun so Mu shafe Alƙur'ãni daga zuciyarka, haƙĩƙa za Mu iya yin haka, sa'an nan ba za ka sãmi wani mai taimakon kanka ba wanda zai hana Mu yin haka, ko ya mayar maka da Alƙur'ãni.",
+   "backSentences": [
+    "And if We willed to erase the Quran from your heart, We would be able to do that, then you would find no helper for yourself who would prevent Us from doing that, or return the Quran to you."
+   ],
+   "backTranslation": "And if We willed to erase the Quran from your heart, We would be able to do that, then you would find no helper for yourself who would prevent Us from doing that, or return the Quran to you.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:87",
+   "ar": "لكنَّ الله رحمك، فأثبت ذلك في قلبك، إن فضله كان عليك عظيمًا؛ فقد أعطاك هذا القرآن العظيم، والمقام المحمود، وغير ذلك مما لم يؤته أحدًا من العالمين.",
+   "sentences": [
+    "Amma Allah Ya yi maka rahama, sai Ya tabbatar da shi a cikin zuciyarka, lalle falalarSa ta kasance a kanka mai girma;",
+    "domin Ya ba ka wannan Alƙur'ãni mai girma, da matsayi abin yabo, da wanin haka da bai bai wa kõwa ba daga halittun duniya."
+   ],
+   "text": "Amma Allah Ya yi maka rahama, sai Ya tabbatar da shi a cikin zuciyarka, lalle falalarSa ta kasance a kanka mai girma; domin Ya ba ka wannan Alƙur'ãni mai girma, da matsayi abin yabo, da wanin haka da bai bai wa kõwa ba daga halittun duniya.",
+   "backSentences": [
+    "But Allah had mercy on you and fixed it in your heart; indeed His bounty upon you was great;",
+    "for He gave you this great Quran, and the praised station, and other than that which He gave to none of the worlds."
+   ],
+   "backTranslation": "But Allah had mercy on you and fixed it in your heart; indeed His bounty upon you was great; for He gave you this great Quran, and the praised station, and other than that which He gave to none of the worlds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:88",
+   "ar": "قل: لو اتفقت الإنس والجن على محاولة الإتيان بمثل هذا القرآن المعجز لا يستطيعون الإتيان به، ولو تعاونوا وتظاهروا على ذلك.",
+   "sentences": [
+    "Ka ce: Dã mutãne da aljannu sun yi yarjejeniya a kan ƙoƙarin zuwa da irin wannan Alƙur'ãni mai gãgãra, bã za su iya zuwa da shi ba, kõ da sun taimaki jũna, suka haɗu a kan haka."
+   ],
+   "text": "Ka ce: Dã mutãne da aljannu sun yi yarjejeniya a kan ƙoƙarin zuwa da irin wannan Alƙur'ãni mai gãgãra, bã za su iya zuwa da shi ba, kõ da sun taimaki jũna, suka haɗu a kan haka.",
+   "backSentences": [
+    "Say: if mankind and jinn agreed to try to bring the like of this inimitable Quran, they could not bring it, even if they helped one another and united upon that."
+   ],
+   "backTranslation": "Say: if mankind and jinn agreed to try to bring the like of this inimitable Quran, they could not bring it, even if they helped one another and united upon that.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:89",
+   "ar": "ولقد بيَّنَّا ونَوَّعنا للناس في هذا القرآن من كل مثل ينبغي الاعتبار به؛ احتجاجًا بذلك عليهم؛ ليتبعوه ويعملوا به، فأبى أكثر الناس إلا جحودًا للحق وإنكارًا لحجج الله وأدلته.",
+   "sentences": [
+    "Kuma haƙĩƙa Mun bayyana, Mun sassauya – “dõmin mutãne, a cikin wannan Alƙur'ãni, daga kõwane misãli” [Sũrar Al-Isrã' 17:89, ma'anar Alƙur'ãni ta Gummi] – wanda ya kamata a lura da shi;",
+    "don yin hujja da hakan a kansu;",
+    "don su bi shi, su yi aiki da shi, sai mafi yawan mutãne suka ƙi sai musun gaskiya da ƙaryatã hujjõjin Allah da dalilansa."
+   ],
+   "text": "Kuma haƙĩƙa Mun bayyana, Mun sassauya – “dõmin mutãne, a cikin wannan Alƙur'ãni, daga kõwane misãli” [Sũrar Al-Isrã' 17:89, ma'anar Alƙur'ãni ta Gummi] – wanda ya kamata a lura da shi; don yin hujja da hakan a kansu; don su bi shi, su yi aiki da shi, sai mafi yawan mutãne suka ƙi sai musun gaskiya da ƙaryatã hujjõjin Allah da dalilansa.",
+   "backSentences": [
+    "And We have clarified and varied – \"for people, in this Quran, of every parable\" [17:89, translation of the meanings by Gummi] – that by which lesson should be taken;",
+    "as an argument against them;",
+    "so that they follow it and act on it, but most people refused except denial of the truth and rejection of Allah's proofs and evidences."
+   ],
+   "backTranslation": "And We have clarified and varied – \"for people, in this Quran, of every parable\" [17:89, translation of the meanings by Gummi] – that by which lesson should be taken; as an argument against them; so that they follow it and act on it, but most people refused except denial of the truth and rejection of Allah's proofs and evidences.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "17:89",
+     "sura": 17,
+     "aya": 89,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dõmin mutãne, a cikin wannan Alƙur'ãni, daga kõwane misãli",
+     "ar": "لِلنَّاسِ فِي هَٰذَا الْقُرْآنِ مِن كُلِّ مَثَلٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:91",
+   "ar": "أو تكون لك حديقة فيها أنواع النخيل والأعناب، وتجعل الأنهار تجري في وسطها بغزارة.",
+   "sentences": [
+    "Ko kuma ka sãmi lambu a cikinsa akwai nau'ukan dabino da inabi, kuma ka sanya kõguna su gudana a tsakãninsa da yalwa."
+   ],
+   "text": "Ko kuma ka sãmi lambu a cikinsa akwai nau'ukan dabino da inabi, kuma ka sanya kõguna su gudana a tsakãninsa da yalwa.",
+   "backSentences": [
+    "Or you have a garden with kinds of date palms and grapes, and you make rivers flow through its midst abundantly."
+   ],
+   "backTranslation": "Or you have a garden with kinds of date palms and grapes, and you make rivers flow through its midst abundantly.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:92",
+   "ar": "أو تسقط السماء علينا قطعًا كما زَعَمْتَ، أو تأتي لنا بالله وملائكته، فنشاهدهم مقابلة وعِيانًا.",
+   "sentences": [
+    "Ko kuma sama ta fãɗo mana guntu-guntu kamar yadda ka yi zargi, ko ka zo mana da Allah da mala'ikunSa, sai mu gan su a gaba, a idanunmu."
+   ],
+   "text": "Ko kuma sama ta fãɗo mana guntu-guntu kamar yadda ka yi zargi, ko ka zo mana da Allah da mala'ikunSa, sai mu gan su a gaba, a idanunmu.",
+   "backSentences": [
+    "Or the sky falls upon us in pieces as you claimed, or you bring us Allah and His angels, so we see them face to face, with our eyes."
+   ],
+   "backTranslation": "Or the sky falls upon us in pieces as you claimed, or you bring us Allah and His angels, so we see them face to face, with our eyes.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:93",
+   "ar": "أو يكون لك بيت من ذهب، أو تصعد في درج إلى السماء، ولن نصدِّقك في صعودك حتى تعود، ومعك كتاب من الله منشور نقرأ فيه أنك رسول الله حقا. قل -أيها الرسول- متعجبًا مِن تعنُّت هؤلاء الكفار: سبحان ربي!! هل أنا إلا عبد من عباده مبلِّغ رسالته؟ فكيف أقدر على فعل ما تطلبون؟",
+   "sentences": [
+    "Ko kuma ka sãmi gida na zinariya, ko ka hau matakala zuwa sama, kuma ba za Mu gaskata ka ba a hawanka har sai ka komo, kuma kanã tãre da littafi daga Allah wanda aka buɗe, wanda muke karanta shi cewa kai Manzon Allah ne da gaske.",
+    "Ka ce – yã kai Manzo – kanã mamakin taurin kan waɗannan kãfirai: Tsarki ya tabbata ga Ubangijina.",
+    "Shin, ni ban zama ba face bãwa daga cikin bãyinSa mai isar da saƙonSa?",
+    "To, yãya zan iya yin abin da kuke nẽma?"
+   ],
+   "text": "Ko kuma ka sãmi gida na zinariya, ko ka hau matakala zuwa sama, kuma ba za Mu gaskata ka ba a hawanka har sai ka komo, kuma kanã tãre da littafi daga Allah wanda aka buɗe, wanda muke karanta shi cewa kai Manzon Allah ne da gaske. Ka ce – yã kai Manzo – kanã mamakin taurin kan waɗannan kãfirai: Tsarki ya tabbata ga Ubangijina. Shin, ni ban zama ba face bãwa daga cikin bãyinSa mai isar da saƙonSa? To, yãya zan iya yin abin da kuke nẽma?",
+   "backSentences": [
+    "Or you have a house of gold, or you ascend a ladder to the sky, and we will not believe you in your ascent until you return, with a book from Allah, spread open, in which we read that you are truly the Messenger of Allah.",
+    "Say – O Messenger – wondering at the obstinacy of these disbelievers: glory be to my Lord.",
+    "Am I anything but a servant among His servants who conveys His message?",
+    "So how can I do what you ask?"
+   ],
+   "backTranslation": "Or you have a house of gold, or you ascend a ladder to the sky, and we will not believe you in your ascent until you return, with a book from Allah, spread open, in which we read that you are truly the Messenger of Allah. Say – O Messenger – wondering at the obstinacy of these disbelievers: glory be to my Lord. Am I anything but a servant among His servants who conveys His message? So how can I do what you ask?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:94",
+   "ar": "وما منع الكفارَ من الإيمان بالله ورسوله وطاعتهما، حين جاءهم البيان الكافي من عند الله، إلا قولهم جهلا وإنكارًا: أبعث الله رسولا من جنس البشر؟",
+   "sentences": [
+    "Kuma abin da ya hana kãfirai ĩmãni da Allah da Manzonsa da biyayya gare su, a lõkacin da bayani wadatacce ya zo musu daga wurin Allah, sai maganarsu da jãhilci da musu: Shin, Allah ya aiko wani manzo daga jinsin mutãne?"
+   ],
+   "text": "Kuma abin da ya hana kãfirai ĩmãni da Allah da Manzonsa da biyayya gare su, a lõkacin da bayani wadatacce ya zo musu daga wurin Allah, sai maganarsu da jãhilci da musu: Shin, Allah ya aiko wani manzo daga jinsin mutãne?",
+   "backSentences": [
+    "And what prevented the disbelievers from believing in Allah and His Messenger and obeying them, when sufficient clarification came to them from Allah, was only their saying, out of ignorance and denial: did Allah send a messenger from the human kind?"
+   ],
+   "backTranslation": "And what prevented the disbelievers from believing in Allah and His Messenger and obeying them, when sufficient clarification came to them from Allah, was only their saying, out of ignorance and denial: did Allah send a messenger from the human kind?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:95",
+   "ar": "قل -أيها الرسول- ردًّا على المشركين إنكارهم أن يكون الرسول من البشر: لو كان في الأرض ملائكة يمشون عليها مطمئنين، لأرسلنا إليهم رسولا من جنسهم، ولكنَّ أهل الأرض بشر، فالرسول إليهم ينبغي أن يكون من جنسهم؛ ليمكنهم مخاطبته وفَهْم كلامه.",
+   "sentences": [
+    "Ka ce – yã kai Manzo – a mayar da martani ga mushirikai a kan musunsu cewa Manzo ya zama mutum: “Dã malã'iku sun kasance a cikin ƙasa, kuma sunã tafiya, sunã masu natsuwa” [Sũrar Al-Isrã' 17:95, ma'anar Alƙur'ãni ta Gummi], dã Mun aika musu manzo daga jinsinsu, amma mutanen ƙasa mutãne ne, saboda haka Manzon da ake aikõwa gare su ya kamata ya zama daga jinsinsu;",
+    "don su sãmi damar yin magana da shi kuma su fahimci maganarsa."
+   ],
+   "text": "Ka ce – yã kai Manzo – a mayar da martani ga mushirikai a kan musunsu cewa Manzo ya zama mutum: “Dã malã'iku sun kasance a cikin ƙasa, kuma sunã tafiya, sunã masu natsuwa” [Sũrar Al-Isrã' 17:95, ma'anar Alƙur'ãni ta Gummi], dã Mun aika musu manzo daga jinsinsu, amma mutanen ƙasa mutãne ne, saboda haka Manzon da ake aikõwa gare su ya kamata ya zama daga jinsinsu; don su sãmi damar yin magana da shi kuma su fahimci maganarsa.",
+   "backSentences": [
+    "Say – O Messenger – in reply to the polytheists on their denial that the messenger be human: \"Had there been angels in the earth, walking, tranquil\" [17:95, translation of the meanings by Gummi], We would have sent them a messenger of their own kind, but the people of the earth are human, so the messenger sent to them should be of their own kind;",
+    "so that they can address him and understand his speech."
+   ],
+   "backTranslation": "Say – O Messenger – in reply to the polytheists on their denial that the messenger be human: \"Had there been angels in the earth, walking, tranquil\" [17:95, translation of the meanings by Gummi], We would have sent them a messenger of their own kind, but the people of the earth are human, so the messenger sent to them should be of their own kind; so that they can address him and understand his speech.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "17:95",
+     "sura": 17,
+     "aya": 95,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dã malã'iku sun kasance a cikin ƙasa, kuma sunã tafiya, sunã masu natsuwa",
+     "ar": "لَّوْ كَانَ فِي الْأَرْضِ مَلَائِكَةٌ يَمْشُونَ مُطْمَئِنِّينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:96",
+   "ar": "قل لهم: كفى بالله شهيدًا بيني وبينكم على صِدْقي وحقيقة نبوَّتي. إنه سبحانه خبير بأحوال عباده، بصير بأعمالهم، وسيجازيهم عليها.",
+   "sentences": [
+    "Ka ce musu: Allah Ya isa Shaidã a tsakãnina da tsakãninku a kan gaskiyata da gaskiyar annabcina.",
+    "Lalle Shi – Mai tsarki – Masani ne ga hãlõlin bãyinSa, Mai gani ne ga ayyukansu, kuma zai sãka musu da su."
+   ],
+   "text": "Ka ce musu: Allah Ya isa Shaidã a tsakãnina da tsakãninku a kan gaskiyata da gaskiyar annabcina. Lalle Shi – Mai tsarki – Masani ne ga hãlõlin bãyinSa, Mai gani ne ga ayyukansu, kuma zai sãka musu da su.",
+   "backSentences": [
+    "Say to them: Allah suffices as a witness between me and you of my truthfulness and the reality of my prophethood.",
+    "Indeed He – the Glorified – is Aware of the states of His servants, Seeing of their deeds, and will recompense them for them."
+   ],
+   "backTranslation": "Say to them: Allah suffices as a witness between me and you of my truthfulness and the reality of my prophethood. Indeed He – the Glorified – is Aware of the states of His servants, Seeing of their deeds, and will recompense them for them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:97",
+   "ar": "ومن يهده الله فهو المهتدي إلى الحق، ومن يضلله فيخذلْه ويَكِلْه إلى نفسه فلا هادي له من دون الله، وهؤلاء الضُّلال يبعثهم الله يوم القيامة، ويحشرهم على وجوههم، وهم لا يرون ولا ينطقون ولا يسمعون، مصيرهم إلى نار جهنم الملتهبة، كلما سكن لهيبها، وخمدت نارها، زدناهم نارًا ملتهبة متأججة.",
+   "sentences": [
+    "“Kuma wanda Allah Ya shiryar, to, shĩ ne shiryayye, kuma wanda Ya ɓatar” [Sũrar Al-Isrã' 17:97, ma'anar Alƙur'ãni ta Gummi], wato wanda Allah Ya shiryar da shi shi ne mai shiriya zuwa ga gaskiya, wanda kuma Ya ɓatar da shi, sai Ya yashe shi, Ya bar shi ga kansa, to, bã shi da mai shiryarwa baicin Allah, kuma waɗannan ɓatattu Allah Zai tãyar da su a Ranar Ƙiyãma, Ya tãra su a kan fuskokinsu, alhãli bã sa gani, bã sa magana, bã sa ji, makõmarsu zuwa wutar Jahannama mai ci, duk lõkacin da wutarta ta lafa, ta mutu, sai Mu ƙara musu wuta mai ci, mai ruruwa."
+   ],
+   "text": "“Kuma wanda Allah Ya shiryar, to, shĩ ne shiryayye, kuma wanda Ya ɓatar” [Sũrar Al-Isrã' 17:97, ma'anar Alƙur'ãni ta Gummi], wato wanda Allah Ya shiryar da shi shi ne mai shiriya zuwa ga gaskiya, wanda kuma Ya ɓatar da shi, sai Ya yashe shi, Ya bar shi ga kansa, to, bã shi da mai shiryarwa baicin Allah, kuma waɗannan ɓatattu Allah Zai tãyar da su a Ranar Ƙiyãma, Ya tãra su a kan fuskokinsu, alhãli bã sa gani, bã sa magana, bã sa ji, makõmarsu zuwa wutar Jahannama mai ci, duk lõkacin da wutarta ta lafa, ta mutu, sai Mu ƙara musu wuta mai ci, mai ruruwa.",
+   "backSentences": [
+    "\"And whomever Allah guides, he is the guided one, and whomever He leaves astray\" [17:97, translation of the meanings by Gummi], that is, whomever Allah guides is the one guided to the truth, and whomever He leaves astray, He forsakes him and leaves him to himself, there is no guide for him besides Allah, and these astray ones Allah will raise on the Day of Resurrection, gathering them upon their faces, while they do not see, do not speak and do not hear; their destination is the blazing Fire of Hell, whenever its flame subsides and its fire dies down, We increase them in a blazing, flaring fire."
+   ],
+   "backTranslation": "\"And whomever Allah guides, he is the guided one, and whomever He leaves astray\" [17:97, translation of the meanings by Gummi], that is, whomever Allah guides is the one guided to the truth, and whomever He leaves astray, He forsakes him and leaves him to himself, there is no guide for him besides Allah, and these astray ones Allah will raise on the Day of Resurrection, gathering them upon their faces, while they do not see, do not speak and do not hear; their destination is the blazing Fire of Hell, whenever its flame subsides and its fire dies down, We increase them in a blazing, flaring fire.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "17:97",
+     "sura": 17,
+     "aya": 97,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma wanda Allah Ya shiryar, to, shĩ ne shiryayye, kuma wanda Ya ɓatar",
+     "ar": "وَمَن يَهْدِ اللَّهُ فَهُوَ الْمُهْتَدِ ۖ وَمَن يُضْلِلْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:98",
+   "ar": "هذا الذي وُصِف من العذاب عقاب للمشركين؛ بسبب كفرهم بآيات الله وحججه، وتكذيبهم رسله الذين دَعَوْهم إلى عبادته، وقولهم استنكارًا - إذا أُمروا بالتصديق بالبعث -: أإذا متنا وصِرْنا عظامًا بالية وأجزاءً متفتتة نُبعث بعد ذلك خَلْقًا جديدًا؟",
+   "sentences": [
+    "Wannan abin da aka siffanta shi na azãba, ukũba ce ga mushirikai;",
+    "saboda kãfircinsu da ãyõyin Allah da hujjõjinsa, da ƙaryata Manzanninsa waɗanda suka kira su zuwa bautarSa, da maganarsu da musu – idan an umurce su da gaskata tãyarwa –: Shin, idan mun mutu mun zama ƙasusuwa ruɓaɓɓu da gutsure-gutsure, anã tãyar da mu a bayan haka halitta sabuwa?"
+   ],
+   "text": "Wannan abin da aka siffanta shi na azãba, ukũba ce ga mushirikai; saboda kãfircinsu da ãyõyin Allah da hujjõjinsa, da ƙaryata Manzanninsa waɗanda suka kira su zuwa bautarSa, da maganarsu da musu – idan an umurce su da gaskata tãyarwa –: Shin, idan mun mutu mun zama ƙasusuwa ruɓaɓɓu da gutsure-gutsure, anã tãyar da mu a bayan haka halitta sabuwa?",
+   "backSentences": [
+    "This that has been described of punishment is a punishment for the polytheists;",
+    "because of their disbelief in Allah's verses and proofs, their denial of His messengers who called them to His worship, and their saying in denial – when commanded to believe in the resurrection –: when we have died and become decayed bones and crumbled pieces, are we raised after that as a new creation?"
+   ],
+   "backTranslation": "This that has been described of punishment is a punishment for the polytheists; because of their disbelief in Allah's verses and proofs, their denial of His messengers who called them to His worship, and their saying in denial – when commanded to believe in the resurrection –: when we have died and become decayed bones and crumbled pieces, are we raised after that as a new creation?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:102",
+   "ar": "فردَّ عليه موسى: لقد تيقَّنتَ -يا فرعون- أنه ما أنزل تلك المعجزات التسع الشاهدة على صدق نبوتي إلا رب السموات والأرض؛ لتكون دلالات يَستدِل بها أولو البصائر على وحدانية الله تعالى في ربوبيته وألوهيته، وإني لعلى يقين أنك -يا فرعون- هالك ملعون مغلوب.",
+   "sentences": [
+    "Sai Mũsã ya mayar masa da cewa: Haƙĩƙa ka tabbatar – yã Fir'auna – cewa bãbu wanda ya saukar da waɗannan mu'ujizõji tara masu shaida a kan gaskiyar annabcina face Ubangijin sammai da ƙasa;",
+    "don su zama dalilai da ma'abũta basĩra suke yin dalĩli da su a kan kaɗaita Allah Maɗaukaki a cikin ubangijintakarSa da bautãwarSa, kuma lalle ni ina da yaƙĩni cewa kai – yã Fir'auna – mai halaka ne, la'ananne, wanda aka rinjaya."
+   ],
+   "text": "Sai Mũsã ya mayar masa da cewa: Haƙĩƙa ka tabbatar – yã Fir'auna – cewa bãbu wanda ya saukar da waɗannan mu'ujizõji tara masu shaida a kan gaskiyar annabcina face Ubangijin sammai da ƙasa; don su zama dalilai da ma'abũta basĩra suke yin dalĩli da su a kan kaɗaita Allah Maɗaukaki a cikin ubangijintakarSa da bautãwarSa, kuma lalle ni ina da yaƙĩni cewa kai – yã Fir'auna – mai halaka ne, la'ananne, wanda aka rinjaya.",
+   "backSentences": [
+    "Moses replied to him: you have certainly known – O Pharaoh – that none sent down these nine miracles testifying to the truth of my prophethood except the Lord of the heavens and the earth;",
+    "so that they be signs by which the people of insight infer the oneness of Allah the Exalted in His lordship and His divinity, and I am certain that you – O Pharaoh – are doomed, cursed, defeated."
+   ],
+   "backTranslation": "Moses replied to him: you have certainly known – O Pharaoh – that none sent down these nine miracles testifying to the truth of my prophethood except the Lord of the heavens and the earth; so that they be signs by which the people of insight infer the oneness of Allah the Exalted in His lordship and His divinity, and I am certain that you – O Pharaoh – are doomed, cursed, defeated.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:103",
+   "ar": "فأراد فرعون أن يزعج موسى ويخرجه مع بني إسرائيل مِن أرض \"مصر\"، فأغرقناه ومَن معه مِن جندٍ في البحر عقابًا لهم.",
+   "sentences": [
+    "Sai Fir'auna ya yi nufin ya tsõratar da Mũsã, ya fitar da shi tãre da Banĩ Isrã'ĩla daga ƙasar \"Masar\", sai Muka nutsar da shi da waɗanda suke tãre da shi daga rundunõni a cikin tẽku ukũba ga su."
+   ],
+   "text": "Sai Fir'auna ya yi nufin ya tsõratar da Mũsã, ya fitar da shi tãre da Banĩ Isrã'ĩla daga ƙasar \"Masar\", sai Muka nutsar da shi da waɗanda suke tãre da shi daga rundunõni a cikin tẽku ukũba ga su.",
+   "backSentences": [
+    "So Pharaoh wanted to frighten Moses and drive him out with the Children of Israel from the land of \"Egypt\", so We drowned him and those with him of troops in the sea as a punishment for them."
+   ],
+   "backTranslation": "So Pharaoh wanted to frighten Moses and drive him out with the Children of Israel from the land of \"Egypt\", so We drowned him and those with him of troops in the sea as a punishment for them.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:105",
+   "ar": "وبالحق أنزلنا هذا القرآن على محمد صلى الله عليه وسلم لأمْرِ العباد ونهيهم وثوابهم وعقابهم، وبالصدق والعدل والحفظ من التغيير والتبديل نزل. وما أرسلناك -أيها الرسول- إلا مبشرًا بالجنة لمن أطاع، ومخوفًا بالنار لمن عصى وكفر.",
+   "sentences": [
+    "Kuma da gaskiya Muka saukar da wannan Alƙur'ãni a kan Muhammadu ﷺ domin umurnin bãyi da hanin su da lãdarsu da uƙũbarsu, kuma da gaskiya da adalci da kãriya daga canji da musãya ya sauka.",
+    "Kuma ba Mu aike ka ba – yã kai Manzo – sai mai bãyar da bushãra da Aljanna ga wanda ya yi biyayya, mai tsõratarwa da wuta ga wanda ya yi sãɓo ya kãfirta."
+   ],
+   "text": "Kuma da gaskiya Muka saukar da wannan Alƙur'ãni a kan Muhammadu ﷺ domin umurnin bãyi da hanin su da lãdarsu da uƙũbarsu, kuma da gaskiya da adalci da kãriya daga canji da musãya ya sauka. Kuma ba Mu aike ka ba – yã kai Manzo – sai mai bãyar da bushãra da Aljanna ga wanda ya yi biyayya, mai tsõratarwa da wuta ga wanda ya yi sãɓo ya kãfirta.",
+   "backSentences": [
+    "And in truth We sent down this Quran upon Muhammad ﷺ for the commanding and forbidding of the servants and their reward and punishment, and it came down with truth, justice and protection from change and substitution.",
+    "And We did not send you – O Messenger – except as a bearer of glad tidings of Paradise to whoever obeyed, and a warner of the Fire to whoever disobeyed and disbelieved."
+   ],
+   "backTranslation": "And in truth We sent down this Quran upon Muhammad ﷺ for the commanding and forbidding of the servants and their reward and punishment, and it came down with truth, justice and protection from change and substitution. And We did not send you – O Messenger – except as a bearer of glad tidings of Paradise to whoever obeyed, and a warner of the Fire to whoever disobeyed and disbelieved.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.nar",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:108",
+   "ar": "ويقول هؤلاء الذين أوتوا العلم عند سماع القرآن: تنزيهًا لربنا وتبرئة له مما يصفه المشركون به، ما كان وعد الله تعالى من ثواب وعقاب إلا واقعًا حقًا.",
+   "sentences": [
+    "Kuma waɗannan waɗanda aka ba su ilmi suna cewa a lõkacin jin Alƙur'ãni: Tsarkakẽwa ga Ubangijinmu da wanke Shi daga abin da mushirikai suke siffanta Shi da shi, alkawarin Allah Maɗaukaki na lãdã da azãba bai kasance ba sai mai auku, gaskiya ne."
+   ],
+   "text": "Kuma waɗannan waɗanda aka ba su ilmi suna cewa a lõkacin jin Alƙur'ãni: Tsarkakẽwa ga Ubangijinmu da wanke Shi daga abin da mushirikai suke siffanta Shi da shi, alkawarin Allah Maɗaukaki na lãdã da azãba bai kasance ba sai mai auku, gaskiya ne.",
+   "backSentences": [
+    "And those who were given knowledge say upon hearing the Quran: glorification of our Lord and exoneration of Him from what the polytheists describe Him with; the promise of Allah the Exalted of reward and punishment is only to occur, true."
+   ],
+   "backTranslation": "And those who were given knowledge say upon hearing the Quran: glorification of our Lord and exoneration of Him from what the polytheists describe Him with; the promise of Allah the Exalted of reward and punishment is only to occur, true.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.quran",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:109",
+   "ar": "ويقع هؤلاء ساجدين على وجوههم، يبكون تأثرًا بمواعظ القرآن، ويزيدهم سماع القرآن ومواعظه خضوعًا لأمر الله وعظيم قدرته.",
+   "sentences": [
+    "Kuma waɗannan sunã fãɗuwa sunã masu sujuda a kan fuskokinsu, sunã kuka sabõda tasirantuwa da wa'azin Alƙur'ãni, kuma jin Alƙur'ãni da wa'azinsa yanã ƙara musu nutsuwa ga umurnin Allah da girman ĩkonSa."
+   ],
+   "text": "Kuma waɗannan sunã fãɗuwa sunã masu sujuda a kan fuskokinsu, sunã kuka sabõda tasirantuwa da wa'azin Alƙur'ãni, kuma jin Alƙur'ãni da wa'azinsa yanã ƙara musu nutsuwa ga umurnin Allah da girman ĩkonSa.",
+   "backSentences": [
+    "And these fall down prostrating upon their faces, weeping because of being moved by the Quran's exhortations, and hearing the Quran and its exhortations increases them in humility to Allah's command and the greatness of His power."
+   ],
+   "backTranslation": "And these fall down prostrating upon their faces, weeping because of being moved by the Quran's exhortations, and hearing the Quran and its exhortations increases them in humility to Allah's command and the greatness of His power.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:18:1",
    "ar": "الثناء على الله بصفاته التي كلُّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، الذي تفضَّل فأنزل على عبده ورسوله محمد صلى الله عليه وسلم القرآن، ولم يجعل فيه شيئًا من الميل عن الحق.",
    "sentences": [
