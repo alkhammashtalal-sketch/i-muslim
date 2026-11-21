@@ -2321,6 +2321,550 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3035:sharh",
+   "hadith": "3035",
+   "field": "sharh",
+   "ar": "كان الصحابة رضي الله عنهم أحرص الناس على متابعة الرسول صلى الله عليه وسلم في كل صغيرة وكبيرة، حتى إنهم يتتبعون ممشاه في حياته، ومجلسه، وموطئه، وكل فعل علموا أنه فعله.\nوهذا الحديث يُؤَكِّد ذلك، ويحكي قصة أبي بكر وعمر، حيث زارا امرأة كان النبي صلى الله عليه وسلم يزورها، فزاراها من أجل زيارة النبي صلى الله عليه وسلم إياها.\nفلما جلسا عندها بكت، فقالا لها: ما يبكيك؟ أما تعلمين أن ما عند الله سبحانه وتعالى خير لرسوله؟ أي: خير له من الدنيا.\nفقالت: إني لا أبكي لذلك ولكن لانقطاع الوحي؛ لأن النبي صلى الله عليه وسلم لما مات انقطع الوحي، فلا وحي بعد رسول الله صلى الله عليه وسلم ، ولهذا أكمل الله شريعته قبل أن يتوفى، فقال تعالى {الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا}، فجعلا يبكيان؛ لأنها ذكرتهما بما كانا قد نسياه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3035",
+   "sentences": [
+    "Asaxaabtu, Allaha ka raali ahaadee, waxay ahaayeen dadka ugu dadaalka badan raacidda Rasuulka nabadgelyo iyo naxariis Allaha siiyee arrin kasta oo yar iyo weyn, xataa waxay raadin jireen meelihii uu ku socday noloshiisa, meelihii uu fadhiyi jiray, raadkiisa iyo fal kasta oo ay ogaadeen inuu sameeyay.",
+    "Xadiiskanna wuxuu xaqiijinayaa taas, wuxuuna ka sheekaynayaa sheekada Abuu Bakar iyo Cumar, markay booqdeen haweeney uu Nabigu nabadgelyo iyo naxariis Allaha siiyee booqan jiray, waxayna u booqdeen booqashadii Nabiga nabadgelyo iyo naxariis Allaha siiyee awgeed.",
+    "Markay agteeda fadhiisteen «بكت، فقالا لها: ما يبكيك»?",
+    "«أما تعلمين أن ما عند الله», isagaa nusqaan ka hufane, «خير لرسوله»?",
+    "Waa: uga khayr badan aduunka.",
+    "Markaasay tiri: Uma ooyayo taas laakiin waxaan u ooyayaa go'itaanka waxyiga;",
+    "maxaa yeelay Nabigu nabadgelyo iyo naxariis Allaha siiyee markuu dhintay waxyigii wuu go'ay, Rasuulka nabadgelyo iyo naxariis Allaha siiyee kaddib waxyi ma jiro, sidaas darteed Ilaahay wuxuu dhammaystiray shareecadiisa ka hor intuusan geeriyoon, wuxuuna yiri Ilaahay ee sarreeya: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; markaasay labadoodii bilaabeen inay ooyaan;",
+    "maxaa yeelay waxay xusuusisay wixii ay hilmaameen."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "text": "Asaxaabtu, Allaha ka raali ahaadee, waxay ahaayeen dadka ugu dadaalka badan raacidda Rasuulka nabadgelyo iyo naxariis Allaha siiyee arrin kasta oo yar iyo weyn, xataa waxay raadin jireen meelihii uu ku socday noloshiisa, meelihii uu fadhiyi jiray, raadkiisa iyo fal kasta oo ay ogaadeen inuu sameeyay.\n\nXadiiskanna wuxuu xaqiijinayaa taas, wuxuuna ka sheekaynayaa sheekada Abuu Bakar iyo Cumar, markay booqdeen haweeney uu Nabigu nabadgelyo iyo naxariis Allaha siiyee booqan jiray, waxayna u booqdeen booqashadii Nabiga nabadgelyo iyo naxariis Allaha siiyee awgeed.\n\nMarkay agteeda fadhiisteen «بكت، فقالا لها: ما يبكيك»? «أما تعلمين أن ما عند الله», isagaa nusqaan ka hufane, «خير لرسوله»? Waa: uga khayr badan aduunka.\n\nMarkaasay tiri: Uma ooyayo taas laakiin waxaan u ooyayaa go'itaanka waxyiga; maxaa yeelay Nabigu nabadgelyo iyo naxariis Allaha siiyee markuu dhintay waxyigii wuu go'ay, Rasuulka nabadgelyo iyo naxariis Allaha siiyee kaddib waxyi ma jiro, sidaas darteed Ilaahay wuxuu dhammaystiray shareecadiisa ka hor intuusan geeriyoon, wuxuuna yiri Ilaahay ee sarreeya: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; markaasay labadoodii bilaabeen inay ooyaan; maxaa yeelay waxay xusuusisay wixii ay hilmaameen.",
+   "backSentences": [
+    "The Companions, may Allah be pleased with them, were the most eager of people to follow the Messenger, peace and blessings of Allah be upon him, in every small and great matter, so much so that they traced where he walked in his life, where he sat, where he stepped and every act they knew he had done.",
+    "And this hadith confirms that, and tells the story of Abu Bakr and Umar, as they visited a woman whom the Prophet, peace and blessings of Allah be upon him, used to visit; they visited her because the Prophet, peace and blessings of Allah be upon him, used to visit her.",
+    "When they sat with her, «بكت، فقالا لها: ما يبكيك»?",
+    "«أما تعلمين أن ما عند الله», Glorified and Exalted is He, «خير لرسوله»?",
+    "That is: better for him than this world.",
+    "So she said: I do not weep for that, but for the cutting off of revelation;",
+    "because when the Prophet, peace and blessings of Allah be upon him, died, revelation was cut off, so there is no revelation after the Messenger of Allah, peace and blessings of Allah be upon him; and for this Allah completed His Sharia before he died, and the Exalted said: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; so they both began to weep;",
+    "because she reminded them of what they had forgotten."
+   ],
+   "backTranslation": "The Companions, may Allah be pleased with them, were the most eager of people to follow the Messenger, peace and blessings of Allah be upon him, in every small and great matter, so much so that they traced where he walked in his life, where he sat, where he stepped and every act they knew he had done. And this hadith confirms that, and tells the story of Abu Bakr and Umar, as they visited a woman whom the Prophet, peace and blessings of Allah be upon him, used to visit; they visited her because the Prophet, peace and blessings of Allah be upon him, used to visit her. When they sat with her, «بكت، فقالا لها: ما يبكيك»? «أما تعلمين أن ما عند الله», Glorified and Exalted is He, «خير لرسوله»? That is: better for him than this world. So she said: I do not weep for that, but for the cutting off of revelation; because when the Prophet, peace and blessings of Allah be upon him, died, revelation was cut off, so there is no revelation after the Messenger of Allah, peace and blessings of Allah be upon him; and for this Allah completed His Sharia before he died, and the Exalted said: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; so they both began to weep; because she reminded them of what they had forgotten.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "بكت، فقالا لها: ما يبكيك",
+    "أما تعلمين أن ما عند الله",
+    "خير لرسوله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا",
+     "sura": 5,
+     "aya": 3,
+     "whole": false,
+     "translit": "al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "بكت، فقالا لها: ما يبكيك",
+     "why": "speech"
+    },
+    {
+     "ar": "خير لرسوله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3035:benefits",
+   "hadith": "3035",
+   "field": "benefits",
+   "ar": [
+    "زيارة الصالحين، وزيارة من كان صديقه يزوره.",
+    "جواز زيارة الصالح لمن هو دونه.",
+    "فضل أم أيمن -رضي الله عنها-.",
+    "تأسي الصحابة -رضي الله عنهم- برسول الله -صلى الله عليه وسلم- في كل أمر.",
+    "جواز البكاء حزنا على فِراق الصالحين والأصحاب.",
+    "جواز البكاء حزنا على فَقْد العلم والخير الذي كان يَتَنَزَّل بالوحي، فعند انقطاع الوحي؛ اختلفت الأهواء، وشاع التنازع، وحصلت الفتن والمصائب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3035",
+   "sentences": [
+    "Booqashada dadka wanaagsan, iyo booqashada qofkii saaxiibkiis booqan jiray.",
+    "Bannaanaanta in qofka wanaagsan uu booqdo qof ka hooseeya.",
+    "Fadliga Umm Ayman, Allaha ka raali ahaado.",
+    "Ku dayashada asaxaabta, Allaha ka raali ahaadee, ee Rasuulka nabadgelyo iyo naxariis Allaha siiyee arrin kasta.",
+    "Bannaanaanta oohinta murugo ku saabsan kala tegidda dadka wanaagsan iyo asxaabta.",
+    "Bannaanaanta oohinta murugo ku saabsan lumitaanka cilmiga iyo khayrka la soo dejin jiray waxyiga, waayo markii waxyigu go'ay;",
+    "waxaa kala duwanaaday hawooyinkii, waxaa faafay muranka, waxaana dhacay fidmooyin iyo musiibooyin."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Booqashada dadka wanaagsan, iyo booqashada qofkii saaxiibkiis booqan jiray.",
+    "Bannaanaanta in qofka wanaagsan uu booqdo qof ka hooseeya.",
+    "Fadliga Umm Ayman, Allaha ka raali ahaado.",
+    "Ku dayashada asaxaabta, Allaha ka raali ahaadee, ee Rasuulka nabadgelyo iyo naxariis Allaha siiyee arrin kasta.",
+    "Bannaanaanta oohinta murugo ku saabsan kala tegidda dadka wanaagsan iyo asxaabta.",
+    "Bannaanaanta oohinta murugo ku saabsan lumitaanka cilmiga iyo khayrka la soo dejin jiray waxyiga, waayo markii waxyigu go'ay; waxaa kala duwanaaday hawooyinkii, waxaa faafay muranka, waxaana dhacay fidmooyin iyo musiibooyin."
+   ],
+   "backSentences": [
+    "Visiting the righteous, and visiting the one whom one's friend used to visit.",
+    "The permissibility of a righteous person's visiting someone below him.",
+    "The merit of Umm Ayman, may Allah be pleased with her.",
+    "The Companions, may Allah be pleased with them, taking the Messenger of Allah, peace and blessings of Allah be upon him, as their example in every matter.",
+    "The permissibility of weeping out of grief at parting from the righteous and from companions.",
+    "The permissibility of weeping out of grief at the loss of the knowledge and good that used to come down with revelation, for when revelation was cut off;",
+    "desires differed, disputes spread, and trials and calamities happened."
+   ],
+   "backTranslation": "Visiting the righteous, and visiting the one whom one's friend used to visit. The permissibility of a righteous person's visiting someone below him. The merit of Umm Ayman, may Allah be pleased with her. The Companions, may Allah be pleased with them, taking the Messenger of Allah, peace and blessings of Allah be upon him, as their example in every matter. The permissibility of weeping out of grief at parting from the righteous and from companions. The permissibility of weeping out of grief at the loss of the knowledge and good that used to come down with revelation, for when revelation was cut off; desires differed, disputes spread, and trials and calamities happened.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3038:sharh",
+   "hadith": "3038",
+   "field": "sharh",
+   "ar": "يحكي الحديث شوق النبي صلى الله عليه وسلم لجبريل -عليه السلام-؛ لأنَّه يأتيه من الله عز وجل ، حيثُ أبطأ جبريل في النزول أربعين يوما فقال له النبي صلى الله عليه وسلم يا جبريل: (ما يمنعك أن تزورنا)؟، أي: ما نزلت حتى اشتقت إليك، وأوحى الله إلى جبريل قل له: (وما نتنزل إلا بأمر ربك) أي قال الله سبحانه قل يا جبريل ما نتنزل في أوقات متباعدة إلا بإذن الله على ما تقتضيه حكمته، فهو سبحانه: (له ما بين أيدينا) أي: أمامنا من أمور الآخرة، (وما خلفنا): من أمور الدنيا، وتمام الآية \"وما بين ذلك\" أي: ما يكون من هذا الوقت إلى قيام الساعة، أي: له علم ذلك جميعه وما كان ربك نسيا أي: ناسيا يعني تاركا لك بتأخير الوحي عنك. \nفالحاصل أن هذ الحديث يدل على أنه ينبغي للإنسان أن يصطحب الأخيار، وأن يزورهم ويزوروه لما في ذلك من الخير.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3038",
+   "sentences": [
+    "Xadiisku wuxuu ka sheekaynayaa xiisaha Nabigu nabadgelyo iyo naxariis Allaha siiyee u qabay Jibriil nabadi korkiisa ha ahaatee;",
+    "maxaa yeelay wuxuu uga iman jiray Ilaahay Casa Wajala; markii Jibriil uu soo degidda ka raagay afartan maalmood ayuu Nabigu nabadgelyo iyo naxariis Allaha siiyee ku yiri: Jibriilow, («ما يمنعك أن تزورنا»)?, waa: imaan maysid ilaa aan ku xiisay; Ilaahayna wuxuu Jibriil u waxyooday: ku dheh: («وما نتنزل إلا بأمر ربك»), waa Ilaahay, isagaa nusqaan ka hufane, wuxuu yiri: dheh Jibriilow, uma soo degno waqtiyo kala fog idanka Ilaahay mooyee sida ay xikmaddiisu u baahato, waayo Isaga, isagaa nusqaan ka hufane: («له ما بين أيدينا»), waa: hortayada oo ah arrimaha aakhiro, («وما خلفنا»): oo ah arrimaha aduunka, dhammaadka aayadduna waa \"وما بين ذلك\", waa: waxa dhici doona waqtigan ilaa Saacaddu ka dhacayso, waa: cilmiga taas oo dhan isagaa leh; «وما كان ربك نسيا», waa: mid ilaawa, ujeeddaduna waa inuu kaa tagay markuu waxyiga kaa daahiyay.",
+    "Gunaanadku waa in xadiiskan uu tilmaamayo in qofku saaxiib la noqdo dadka wanaagsan, booqdo oo ay booqdaan, khayrka ku jira awgeed."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Xadiisku wuxuu ka sheekaynayaa xiisaha Nabigu nabadgelyo iyo naxariis Allaha siiyee u qabay Jibriil nabadi korkiisa ha ahaatee; maxaa yeelay wuxuu uga iman jiray Ilaahay Casa Wajala; markii Jibriil uu soo degidda ka raagay afartan maalmood ayuu Nabigu nabadgelyo iyo naxariis Allaha siiyee ku yiri: Jibriilow, («ما يمنعك أن تزورنا»)?, waa: imaan maysid ilaa aan ku xiisay; Ilaahayna wuxuu Jibriil u waxyooday: ku dheh: («وما نتنزل إلا بأمر ربك»), waa Ilaahay, isagaa nusqaan ka hufane, wuxuu yiri: dheh Jibriilow, uma soo degno waqtiyo kala fog idanka Ilaahay mooyee sida ay xikmaddiisu u baahato, waayo Isaga, isagaa nusqaan ka hufane: («له ما بين أيدينا»), waa: hortayada oo ah arrimaha aakhiro, («وما خلفنا»): oo ah arrimaha aduunka, dhammaadka aayadduna waa \"وما بين ذلك\", waa: waxa dhici doona waqtigan ilaa Saacaddu ka dhacayso, waa: cilmiga taas oo dhan isagaa leh; «وما كان ربك نسيا», waa: mid ilaawa, ujeeddaduna waa inuu kaa tagay markuu waxyiga kaa daahiyay.\n\nGunaanadku waa in xadiiskan uu tilmaamayo in qofku saaxiib la noqdo dadka wanaagsan, booqdo oo ay booqdaan, khayrka ku jira awgeed.",
+   "backSentences": [
+    "The hadith tells of the longing of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him;",
+    "because he came to him from Allah, the Mighty and Majestic; when Jibril was slow to come down for forty days, the Prophet, peace and blessings of Allah be upon him, said to him: O Jibril, («ما يمنعك أن تزورنا»)?, that is: you did not come down until I longed for you; and Allah revealed to Jibril: Say to him: («وما نتنزل إلا بأمر ربك»), that is, Allah, Glorified is He, said: Say, O Jibril, we do not come down at distant times except by the permission of Allah, according to what His wisdom requires, for He, Glorified is He: («له ما بين أيدينا»), that is: before us, of the matters of the Hereafter, («وما خلفنا»): of the matters of this world, and the end of the ayah is \"وما بين ذلك\", that is: what will be from this time until the Hour comes, that is: the knowledge of all that is His; «وما كان ربك نسيا», that is: forgetful, meaning leaving you by delaying the revelation from you.",
+    "So the conclusion is that this hadith shows that a person should keep company with the good, and visit them and be visited by them, because of the good in that."
+   ],
+   "backTranslation": "The hadith tells of the longing of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him; because he came to him from Allah, the Mighty and Majestic; when Jibril was slow to come down for forty days, the Prophet, peace and blessings of Allah be upon him, said to him: O Jibril, («ما يمنعك أن تزورنا»)?, that is: you did not come down until I longed for you; and Allah revealed to Jibril: Say to him: («وما نتنزل إلا بأمر ربك»), that is, Allah, Glorified is He, said: Say, O Jibril, we do not come down at distant times except by the permission of Allah, according to what His wisdom requires, for He, Glorified is He: («له ما بين أيدينا»), that is: before us, of the matters of the Hereafter, («وما خلفنا»): of the matters of this world, and the end of the ayah is \"وما بين ذلك\", that is: what will be from this time until the Hour comes, that is: the knowledge of all that is His; «وما كان ربك نسيا», that is: forgetful, meaning leaving you by delaying the revelation from you. So the conclusion is that this hadith shows that a person should keep company with the good, and visit them and be visited by them, because of the good in that.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.dunya",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "ما يمنعك أن تزورنا",
+    "وما نتنزل إلا بأمر ربك",
+    "له ما بين أيدينا",
+    "وما خلفنا",
+    "وما بين ذلك",
+    "وما كان ربك نسيا"
+   ],
+   "keptMore": [
+    {
+     "ar": "وما كان ربك نسيا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3038:benefits",
+   "hadith": "3038",
+   "field": "benefits",
+   "ar": [
+    "محبة النبي -صلى الله عليه وسلم- لجبريل عليه السلام وشوقه لرؤيته، وللعلم بما يحمل معه من وحي.",
+    "استحباب زيارة الإخوة في الله ودعوتهم للزيارة، والسؤال عند التأخر.",
+    "جواز استفسار المسلم من أخيه المسلم عن سبب تأخره عنه؛ لأن فيه علامة المحبة، وفيه من التحبب ما هو ممدوح شرعاً.",
+    "الملائكة لا تتصرف ولا تتنزل إلا بأمر الله.",
+    "طلب الصديق من صديقه كثرة زيارته، إذا لم يكن مانع من شغل أو غيره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3038",
+   "sentences": [
+    "Jacaylka Nabigu nabadgelyo iyo naxariis Allaha siiyee u qabay Jibriil nabadi korkiisa ha ahaatee iyo xiisaha uu u qabay arkiddiisa iyo ogaanshaha waxyiga uu la socdo.",
+    "In la jecel yahay booqashada walaalaha Ilaahay dartiis, ku martiqaadidda booqasho, iyo weydiinta marka ay raagaan.",
+    "Bannaanaanta in muslimku walaalkiis muslimka ah ka weydiiyo sababta uu uga raagay;",
+    "maxaa yeelay waxaa ku jira calaamad jacayl, waxaana ku jira is-jeclaysiin shareecadu ammaantay.",
+    "Malaa'igta wax ma qabato, mana soo degto amarka Ilaahay mooyee.",
+    "Saaxiibka oo saaxiibkiis ka codsada inuu badiyo booqashadiisa, haddii aysan jirin wax ka hor istaaga oo ah mashquul ama wax kale."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": [
+    "Jacaylka Nabigu nabadgelyo iyo naxariis Allaha siiyee u qabay Jibriil nabadi korkiisa ha ahaatee iyo xiisaha uu u qabay arkiddiisa iyo ogaanshaha waxyiga uu la socdo.",
+    "In la jecel yahay booqashada walaalaha Ilaahay dartiis, ku martiqaadidda booqasho, iyo weydiinta marka ay raagaan.",
+    "Bannaanaanta in muslimku walaalkiis muslimka ah ka weydiiyo sababta uu uga raagay; maxaa yeelay waxaa ku jira calaamad jacayl, waxaana ku jira is-jeclaysiin shareecadu ammaantay.",
+    "Malaa'igta wax ma qabato, mana soo degto amarka Ilaahay mooyee.",
+    "Saaxiibka oo saaxiibkiis ka codsada inuu badiyo booqashadiisa, haddii aysan jirin wax ka hor istaaga oo ah mashquul ama wax kale."
+   ],
+   "backSentences": [
+    "The love of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him, and his longing to see him and to know the revelation he brings with him.",
+    "The recommendation of visiting brothers for the sake of Allah, inviting them to visit, and asking after them when they are late.",
+    "The permissibility of a Muslim's asking his Muslim brother about the reason for his staying away;",
+    "because in it is a sign of love, and in it is an endearment that the Sharia praises.",
+    "The angels do not act and do not come down except by the command of Allah.",
+    "A friend's asking his friend to visit him often, if there is no hindrance of work or other."
+   ],
+   "backTranslation": "The love of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him, and his longing to see him and to know the revelation he brings with him. The recommendation of visiting brothers for the sake of Allah, inviting them to visit, and asking after them when they are late. The permissibility of a Muslim's asking his Muslim brother about the reason for his staying away; because in it is a sign of love, and in it is an endearment that the Sharia praises. The angels do not act and do not come down except by the command of Allah. A friend's asking his friend to visit him often, if there is no hindrance of work or other.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.malaikah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3039:sharh",
+   "hadith": "3039",
+   "field": "sharh",
+   "ar": "قدم أنس بن مالك الشام، ولجلالة قدره وسعة علمه، استقبله الناس، وهكذا رواية مسلم (قدم الشام) ولكن معناها: تلقيناه في رجوعه حين قدم الشام، وإنما حذف ذكر الرجوع؛ للعلم به؛ لأنهم خرجوا من البصرة للقائه حين قدم من الشام.\nفذكر الراوي -وهو أحد المستقبلين- أنَّه رآه يصلى على حمار، وقد جعل القبلة عن يساره، فسأله عن ذلك، فأخبرهم أنه رأى النبي صلى الله عليه وسلم يفعل ذلك، وأنه لو لم يره يفعل هذا، لم يفعله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3039",
+   "sentences": [
+    "Anas ibnu Maalik wuxuu yimid Shaam, sharaftiisa weyn iyo ballaca cilmigiisa awgeed dadku way soo dhaweeyeen; sidaasna waa riwaayadda Muslim (wuxuu yimid Shaam), laakiin macnaheedu waa: waxaan la kulannay isagoo soo laabanaya markuu Shaam ka yimid, xusidda soo laabashadana waa la tirtiray;",
+    "maxaa yeelay waa la og yahay;",
+    "maxaa yeelay waxay Basra uga baxeen inay la kulmaan markuu Shaam ka yimid.",
+    "Weriyuhu, oo ahaa mid ka mid ah kuwii soo dhaweeyay, wuxuu sheegay inuu arkay isagoo «يصلى على حمار», qiblada bidixdiisa ka dhigay, markaasuu wax ka weydiiyay, wuxuuna u sheegay inuu arkay Nabiga nabadgelyo iyo naxariis Allaha siiyee oo sidaas samaynaya, iyo in haddii uusan arkin isagoo tan samaynaya aanu samaynteen."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Anas ibnu Maalik wuxuu yimid Shaam, sharaftiisa weyn iyo ballaca cilmigiisa awgeed dadku way soo dhaweeyeen; sidaasna waa riwaayadda Muslim (wuxuu yimid Shaam), laakiin macnaheedu waa: waxaan la kulannay isagoo soo laabanaya markuu Shaam ka yimid, xusidda soo laabashadana waa la tirtiray; maxaa yeelay waa la og yahay; maxaa yeelay waxay Basra uga baxeen inay la kulmaan markuu Shaam ka yimid.\n\nWeriyuhu, oo ahaa mid ka mid ah kuwii soo dhaweeyay, wuxuu sheegay inuu arkay isagoo «يصلى على حمار», qiblada bidixdiisa ka dhigay, markaasuu wax ka weydiiyay, wuxuuna u sheegay inuu arkay Nabiga nabadgelyo iyo naxariis Allaha siiyee oo sidaas samaynaya, iyo in haddii uusan arkin isagoo tan samaynaya aanu samaynteen.",
+   "backSentences": [
+    "Anas ibn Malik came to Syria, and because of his high standing and the breadth of his knowledge the people went out to meet him; and so is the narration of Muslim (he came to Syria), but its meaning is: we met him on his return when he came from Syria; mention of the return was only dropped;",
+    "because it is known;",
+    "because they went out from Basra to meet him when he came from Syria.",
+    "So the narrator, who was one of those meeting him, mentioned that he saw him «يصلى على حمار» having put the qiblah on his left, so he asked him about that, and he told them that he had seen the Prophet, peace and blessings of Allah be upon him, doing that, and that if he had not seen him doing this he would not have done it."
+   ],
+   "backTranslation": "Anas ibn Malik came to Syria, and because of his high standing and the breadth of his knowledge the people went out to meet him; and so is the narration of Muslim (he came to Syria), but its meaning is: we met him on his return when he came from Syria; mention of the return was only dropped; because it is known; because they went out from Basra to meet him when he came from Syria. So the narrator, who was one of those meeting him, mentioned that he saw him «يصلى على حمار» having put the qiblah on his left, so he asked him about that, and he told them that he had seen the Prophet, peace and blessings of Allah be upon him, doing that, and that if he had not seen him doing this he would not have done it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يصلى على حمار"
+   ],
+   "keptMore": [
+    {
+     "ar": "يصلى على حمار",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3039:benefits",
+   "hadith": "3039",
+   "field": "benefits",
+   "ar": [
+    "استحباب تلقي المسافر.",
+    "أنَّ قبلة المصلى على الراحلة، حيث توجهت به راحلته.",
+    "جواز صلاة النافلة على الراحلة، في السفر، ولوكان المركوب عليه  حمارا.",
+    "حسن أدب ابن سيرين، ويظهر ذلك في تلطفه في سؤال أنس بن مالك -رضي الله عنه-.",
+    "أفعال النبي -صلى الله عليه وسلم- حجة.",
+    "العمل بالإشارة؛ في قوله: من ذا الجانب.",
+    "طهارة الحمار لأن ملامسته مع التحرز عنه متعذِّرة.",
+    "سؤال الطالب العالم عن مستند فعله، وجواب العالم بالدليل.",
+    "حسن اقتداء الصحابة -رضي الله عنهم- بالنبي -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3039",
+   "sentences": [
+    "In la jecel yahay soo dhaweynta socotada.",
+    "In qiblada qofka ku tukanaya gaadiidka ay tahay meeshii uu gaadiidkiisu u jeesto.",
+    "Bannaanaanta salaadda naafilada ah ee gaadiidka dushiisa safarka, xataa haddii waxa la fuulay ay dameer tahay.",
+    "Edebta wanaagsan ee Ibnu Siiriin, taasina waxay ka muuqataa naxariista uu ku weydiiyay Anas ibnu Maalik, Allaha ka raali ahaade.",
+    "Falalka Nabiga nabadgelyo iyo naxariis Allaha siiyee waa xujo.",
+    "Ku camal falidda tilmaanta;",
+    "erayga uu yiri: «من ذا الجانب».",
+    "Daahirnimada dameerka, maxaa yeelay is-ilaalinta taabashadiisa waa suurtagal la'aan.",
+    "Ardaygu inuu caalimka weydiiyo waxa uu falkiisa ku salaynayo, caalimkuna inuu daliil ku jawaabo.",
+    "Ku dayashada wanaagsan ee asaxaabta, Allaha ka raali ahaadee, ee Nabiga nabadgelyo iyo naxariis Allaha siiyee."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "text": [
+    "In la jecel yahay soo dhaweynta socotada.",
+    "In qiblada qofka ku tukanaya gaadiidka ay tahay meeshii uu gaadiidkiisu u jeesto.",
+    "Bannaanaanta salaadda naafilada ah ee gaadiidka dushiisa safarka, xataa haddii waxa la fuulay ay dameer tahay.",
+    "Edebta wanaagsan ee Ibnu Siiriin, taasina waxay ka muuqataa naxariista uu ku weydiiyay Anas ibnu Maalik, Allaha ka raali ahaade.",
+    "Falalka Nabiga nabadgelyo iyo naxariis Allaha siiyee waa xujo.",
+    "Ku camal falidda tilmaanta; erayga uu yiri: «من ذا الجانب».",
+    "Daahirnimada dameerka, maxaa yeelay is-ilaalinta taabashadiisa waa suurtagal la'aan.",
+    "Ardaygu inuu caalimka weydiiyo waxa uu falkiisa ku salaynayo, caalimkuna inuu daliil ku jawaabo.",
+    "Ku dayashada wanaagsan ee asaxaabta, Allaha ka raali ahaadee, ee Nabiga nabadgelyo iyo naxariis Allaha siiyee."
+   ],
+   "backSentences": [
+    "The recommendation of going out to meet the traveller.",
+    "That the qiblah of one praying on a mount is wherever his mount turns with him.",
+    "The permissibility of the voluntary prayer on a mount during travel, even if the animal ridden is a donkey.",
+    "The good manners of Ibn Sirin, which show in his gentleness in asking Anas ibn Malik, may Allah be pleased with him.",
+    "The acts of the Prophet, peace and blessings of Allah be upon him, are a proof.",
+    "Acting on a gesture;",
+    "in his saying: «من ذا الجانب».",
+    "The purity of the donkey, because guarding against touching it is impracticable.",
+    "The student's asking the scholar about the basis of his act, and the scholar's answering with the evidence.",
+    "The good following of the Prophet, peace and blessings of Allah be upon him, by the Companions, may Allah be pleased with them."
+   ],
+   "backTranslation": "The recommendation of going out to meet the traveller. That the qiblah of one praying on a mount is wherever his mount turns with him. The permissibility of the voluntary prayer on a mount during travel, even if the animal ridden is a donkey. The good manners of Ibn Sirin, which show in his gentleness in asking Anas ibn Malik, may Allah be pleased with him. The acts of the Prophet, peace and blessings of Allah be upon him, are a proof. Acting on a gesture; in his saying: «من ذا الجانب». The purity of the donkey, because guarding against touching it is impracticable. The student's asking the scholar about the basis of his act, and the scholar's answering with the evidence. The good following of the Prophet, peace and blessings of Allah be upon him, by the Companions, may Allah be pleased with them.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "من ذا الجانب"
+   ],
+   "keptMore": [
+    {
+     "ar": "من ذا الجانب",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3042:benefits",
+   "hadith": "3042",
+   "field": "benefits",
+   "ar": [
+    "وجوب إكرام الضيف.",
+    "يستحب للضيف التخفيف في الزيارة.",
+    "الضيافة ثلاثة أيام من حقوق الأخوة، والزيادة على ذلك صدقة و وزيادة فضل.",
+    "المطلوب من المُضيف أن يُبالغ في إكرام ضيفه في اليوم الأول وليلته، وأما في باقي اليومين فيأتي بما تيسر.",
+    "يكره للمسلم أن ينزل ضيفاً عند أخيه وهو يعلم أنه فقير ليس عنده ما يُضيفه حتى لا يوقعه في الإثم، كالغيبة له والوقيعة فيه، أو يقترض المال من أجل ضيافته.",
+    "التنفير من أكل أموال الصدقات؛ لأنها أوساخ الناس."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3042",
+   "sentences": [
+    "Waajibnimada sharfidda martida.",
+    "Waxaa la jecel yahay in martidu booqashada fududeyso.",
+    "«الضيافة ثلاثة أيام» waxay ka mid tahay xuquuqda walaalnimada, wixii ka badanna waa sadaqo iyo fadli dheeraad ah.",
+    "Waxa laga doonayo martigeliyaha waa inuu aad ugu dadaalo sharfidda martidiisa maalinta koowaad iyo habeenkeeda, labada maalmood ee harayna wuxuu keenaa wixii fudud.",
+    "Waxaa karaahiyo ah in muslimku uu marti ku noqdo walaalkiis isagoo og inuu faqiir yahay oo aanu haysan wax uu ku martigeliyo, si aanu ugu ridin dembi, sida inuu xamto ama ceebeeyo, ama inuu lacag u amaahdo martigelintiisa awgeed.",
+    "Ka naxsiinta cunidda maalka sadaqooyinka;",
+    "maxaa yeelay waa wasakhda dadka."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Waajibnimada sharfidda martida.",
+    "Waxaa la jecel yahay in martidu booqashada fududeyso.",
+    "«الضيافة ثلاثة أيام» waxay ka mid tahay xuquuqda walaalnimada, wixii ka badanna waa sadaqo iyo fadli dheeraad ah.",
+    "Waxa laga doonayo martigeliyaha waa inuu aad ugu dadaalo sharfidda martidiisa maalinta koowaad iyo habeenkeeda, labada maalmood ee harayna wuxuu keenaa wixii fudud.",
+    "Waxaa karaahiyo ah in muslimku uu marti ku noqdo walaalkiis isagoo og inuu faqiir yahay oo aanu haysan wax uu ku martigeliyo, si aanu ugu ridin dembi, sida inuu xamto ama ceebeeyo, ama inuu lacag u amaahdo martigelintiisa awgeed.",
+    "Ka naxsiinta cunidda maalka sadaqooyinka; maxaa yeelay waa wasakhda dadka."
+   ],
+   "backSentences": [
+    "The obligation of honouring the guest.",
+    "It is recommended for the guest to keep the visit light.",
+    "«الضيافة ثلاثة أيام» is among the rights of brotherhood, and more than that is charity and additional virtue.",
+    "What is required of the host is to go to great lengths in honouring his guest on the first day and its night, and on the remaining two days he brings what is easy.",
+    "It is disliked for a Muslim to stay as a guest with his brother while he knows that he is poor and has nothing to host him with, lest he cause him to fall into sin, such as backbiting him and speaking ill of him, or borrowing money to host him.",
+    "Making people averse to eating the wealth of charity;",
+    "because it is the dirt of people."
+   ],
+   "backTranslation": "The obligation of honouring the guest. It is recommended for the guest to keep the visit light. «الضيافة ثلاثة أيام» is among the rights of brotherhood, and more than that is charity and additional virtue. What is required of the host is to go to great lengths in honouring his guest on the first day and its night, and on the remaining two days he brings what is easy. It is disliked for a Muslim to stay as a guest with his brother while he knows that he is poor and has nothing to host him with, lest he cause him to fall into sin, such as backbiting him and speaking ill of him, or borrowing money to host him. Making people averse to eating the wealth of charity; because it is the dirt of people.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [
+    "الضيافة ثلاثة أيام"
+   ],
+   "keptMore": [
+    {
+     "ar": "الضيافة ثلاثة أيام",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3043:sharh",
+   "hadith": "3043",
+   "field": "sharh",
+   "ar": "حديث جرير بن عبد الله البجلي رضي الله عنه فيه أنه رضي الله عنه كان في سفر فجعل يخدم رفقته وهم من الأنصار، ومنهم أنس رضي الله عنه وهو أصغر سنًّا منه، فقيل له في ذلك، يعني: كيف تخدمهم وأنت صاحب رسول الله صلى الله عليه وسلم ؟\nفقال: إني رأيت الأنصار تصنع برسول الله -صلى الله عيه وسلم- شيئًا؛ حلفت على نفسي ألا أصحب أحدا منهم إلا خدمته، وهذا من إكرام من يكرم النبي صلى الله عليه وسلم ، فإكرام أصحاب الرجل إكرام للرجل، واحترامهم احترام له، ولهذا جعل رضي الله عنه إكرام هؤلاء من إكرام النبي صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3043",
+   "sentences": [
+    "Xadiiska Jariir ibnu Cabdillaahi al-Bajali, Allaha ka raali ahaade, waxaa ku jira inuu, Allaha ka raali ahaade, safar ku jiray oo uu bilaabay inuu u adeego saaxiibbadiisii oo ahaa Ansaarta, waxaana ka mid ahaa Anas, Allaha ka raali ahaade, oo ka yaraa da' ahaan, markaasaa arrintaas wax laga yiri, waa: sidee ayaad ugu adeegaysaa adigoo ah saaxiibkii Rasuulka nabadgelyo iyo naxariis Allaha siiyee?",
+    "Markaasuu yiri: Anigu «رأيت الأنصار تصنع برسول الله -صلى الله» nabadgelyo iyo naxariis Allaha siiyee, wax;",
+    "Waxaan ku dhaartay «على نفسي ألا أصحب أحدا منهم إلا خدمته», tanina waxay ka mid tahay sharfidda qofka sharfa Nabiga nabadgelyo iyo naxariis Allaha siiyee, waayo sharfidda saaxiibbada ninka waa sharfidda ninka, ixtiraamkoodana waa ixtiraamkiisa, sidaas darteed wuxuu, Allaha ka raali ahaade, sharfidda kuwan ka dhigay sharfidda Nabiga nabadgelyo iyo naxariis Allaha siiyee."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Xadiiska Jariir ibnu Cabdillaahi al-Bajali, Allaha ka raali ahaade, waxaa ku jira inuu, Allaha ka raali ahaade, safar ku jiray oo uu bilaabay inuu u adeego saaxiibbadiisii oo ahaa Ansaarta, waxaana ka mid ahaa Anas, Allaha ka raali ahaade, oo ka yaraa da' ahaan, markaasaa arrintaas wax laga yiri, waa: sidee ayaad ugu adeegaysaa adigoo ah saaxiibkii Rasuulka nabadgelyo iyo naxariis Allaha siiyee?\n\nMarkaasuu yiri: Anigu «رأيت الأنصار تصنع برسول الله -صلى الله» nabadgelyo iyo naxariis Allaha siiyee, wax; Waxaan ku dhaartay «على نفسي ألا أصحب أحدا منهم إلا خدمته», tanina waxay ka mid tahay sharfidda qofka sharfa Nabiga nabadgelyo iyo naxariis Allaha siiyee, waayo sharfidda saaxiibbada ninka waa sharfidda ninka, ixtiraamkoodana waa ixtiraamkiisa, sidaas darteed wuxuu, Allaha ka raali ahaade, sharfidda kuwan ka dhigay sharfidda Nabiga nabadgelyo iyo naxariis Allaha siiyee.",
+   "backSentences": [
+    "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, has in it that he, may Allah be pleased with him, was on a journey and began to serve his companions, who were of the Ansar, among them Anas, may Allah be pleased with him, who was younger than him; so it was said to him about that, meaning: how can you serve them while you are a Companion of the Messenger of Allah, peace and blessings of Allah be upon him?",
+    "So he said: I «رأيت الأنصار تصنع برسول الله -صلى الله» [the rest of the blessing formula], something;",
+    "I swore «على نفسي ألا أصحب أحدا منهم إلا خدمته», and this is part of honouring the one who honours the Prophet, peace and blessings of Allah be upon him, for honouring a man's companions is honouring the man, and respecting them is respecting him; and for this he, may Allah be pleased with him, made honouring these people part of honouring the Prophet, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, has in it that he, may Allah be pleased with him, was on a journey and began to serve his companions, who were of the Ansar, among them Anas, may Allah be pleased with him, who was younger than him; so it was said to him about that, meaning: how can you serve them while you are a Companion of the Messenger of Allah, peace and blessings of Allah be upon him? So he said: I «رأيت الأنصار تصنع برسول الله -صلى الله» [the rest of the blessing formula], something; I swore «على نفسي ألا أصحب أحدا منهم إلا خدمته», and this is part of honouring the one who honours the Prophet, peace and blessings of Allah be upon him, for honouring a man's companions is honouring the man, and respecting them is respecting him; and for this he, may Allah be pleased with him, made honouring these people part of honouring the Prophet, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "رأيت الأنصار تصنع برسول الله -صلى الله",
+    "على نفسي ألا أصحب أحدا منهم إلا خدمته"
+   ],
+   "keptMore": [
+    {
+     "ar": "على نفسي ألا أصحب أحدا منهم إلا خدمته",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.allah": "«الله» outside the formulas here is only in the name «جرير بن عبد الله»; the name is written Cabdillaahi"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3043:benefits",
+   "hadith": "3043",
+   "field": "benefits",
+   "ar": [
+    "تواضع صحابة رسول الله -صلى الله عليه وسلم- وفضلهم.",
+    "توقير الكبير واحترامه.",
+    "فضائل الأنصار وسبقهم وخدمتهم لرسول الله -صلى الله عليه وسلم-.",
+    "تواضع جرير -رضي الله عنه- وفضيلته، وإكرامه للنبيّ -صلى الله عليه وسلم- وإحسانه إلى من انتسب إلى قومٍ أحسنوا إليه مع أن جرير كان سيدًا في قومه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3043",
+   "sentences": [
+    "Is-hoosaysiinta asaxaabta Rasuulka nabadgelyo iyo naxariis Allaha siiyee iyo fadligooda.",
+    "Weynaynta iyo ixtiraamka qofka weyn.",
+    "Fadliyada Ansaarta, horumarkooda iyo u adeegiddooda Rasuulka nabadgelyo iyo naxariis Allaha siiyee.",
+    "Is-hoosaysiinta Jariir, Allaha ka raali ahaade, iyo fadligiisa, sharfiddiisa Nabiga nabadgelyo iyo naxariis Allaha siiyee iyo wanaagga uu u sameeyay kuwa ka abtirsada qoom isaga wanaag u falay, iyadoo Jariir uu ahaa sayid qoomkiisa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Is-hoosaysiinta asaxaabta Rasuulka nabadgelyo iyo naxariis Allaha siiyee iyo fadligooda.",
+    "Weynaynta iyo ixtiraamka qofka weyn.",
+    "Fadliyada Ansaarta, horumarkooda iyo u adeegiddooda Rasuulka nabadgelyo iyo naxariis Allaha siiyee.",
+    "Is-hoosaysiinta Jariir, Allaha ka raali ahaade, iyo fadligiisa, sharfiddiisa Nabiga nabadgelyo iyo naxariis Allaha siiyee iyo wanaagga uu u sameeyay kuwa ka abtirsada qoom isaga wanaag u falay, iyadoo Jariir uu ahaa sayid qoomkiisa."
+   ],
+   "backSentences": [
+    "The humility of the Companions of the Messenger of Allah, peace and blessings of Allah be upon him, and their merit.",
+    "Revering and respecting the elder.",
+    "The merits of the Ansar, their precedence and their service to the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "The humility of Jarir, may Allah be pleased with him, his merit, his honouring of the Prophet, peace and blessings of Allah be upon him, and his kindness to those who belonged to a people who had been kind to him, although Jarir was a chief among his people."
+   ],
+   "backTranslation": "The humility of the Companions of the Messenger of Allah, peace and blessings of Allah be upon him, and their merit. Revering and respecting the elder. The merits of the Ansar, their precedence and their service to the Messenger of Allah, peace and blessings of Allah be upon him. The humility of Jarir, may Allah be pleased with him, his merit, his honouring of the Prophet, peace and blessings of Allah be upon him, and his kindness to those who belonged to a people who had been kind to him, although Jarir was a chief among his people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -2781,6 +3325,10 @@
   {
    "id": "3024:sharh",
    "reason": "The explanation restates the hadith by its words: the checker keeps «فقبله، فقال: إني أعلم أنك حجر …» as the hadith's own words, 58% of its Arabic words (kept_share above 0.5, decision 79 «الشرح يعيد الحديث بلفظه»): left out. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3042:sharh",
+   "reason": "Sentence 4 quotes «ولا يحل له أن يقيم عنده حتى يؤثمه», Muslim's wording of the hadith's second narration, not word for word the narration in our data (two words changed): it is neither the hadith's own words (nearOwn) nor another hadith with a number; decision 37: left out, never translated. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
