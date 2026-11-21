@@ -96,7 +96,7 @@ describe('in its own chunks, before the first screen', () => {
 
   it('awaited with the language\'s strings: the first screen and the picker\'s choice', () => {
     expect(read('src/i18n/pack-load.ts')).toContain('await Promise.all([loadStrings(code), ensureIntl(code)])')
-    expect(read('src/main.tsx')).toContain('void loadPack(initialLang()).finally(start)')
+    expect(read('src/main.tsx')).toMatch(/void Promise\.all\(\[loadPack\(initialLang\(\)\), .*\]\)\.finally\(start\)/)
   })
 
   it('the five FormatJS packages at exact versions, in the components register', () => {
