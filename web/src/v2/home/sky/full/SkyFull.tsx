@@ -464,6 +464,16 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
   const wxLine = place && wxNow ? [wxName, wxNow.temp != null ? tempText(lang, wxNow.temp) : null].filter(Boolean).join(' ✦ ') : null
   const maghrib = line.today?.maghrib
   const pill = !!place && maghribPill(now.getTime(), maghrib?.getTime() ?? null, still)
+  // the occasion's pill in the sky: then the line under the ask card does not say it again (decision 265 (أ) §5)
+  const occPill = !!place && !(pill && maghrib) && !!occ && !wet
+  useEffect(() => {
+    const root = document.documentElement
+    if (occPill) root.dataset.lookOcc = ''
+    else delete root.dataset.lookOcc
+    return () => {
+      delete root.dataset.lookOcc
+    }
+  }, [occPill])
   const push = PUSH_TEXT[lang] ?? PUSH_TEXT.en
   const tt = TODAY[lang]
 
@@ -509,7 +519,9 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
             <>
               <p className="sf-hday">{hijri.day}</p>
               <p className="sf-hmonth">
-                {hijri.month} {hijri.year}
+                {/* «١٤٤٨ هـ» with its space, as the boards write it (decision 265 (أ) §5); the disc's own year
+                    (hijri-disc.ts, shared with the widgets) is left as it is */}
+                {hijri.month} {hijri.year.replace(/(\S)هـ$/, '$1 هـ')}
               </p>
             </>
           )}

@@ -311,7 +311,8 @@
   padding: 6px 18px;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.42);
-  background: rgba(20, 44, 96, 0.6);
+  /* build.py's .glass with the pill's own tint: rgba(20, 44, 96, .42) over the blurred sky (decision 265 (أ) §5) */
+  background: rgba(20, 44, 96, 0.42);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   color: #fff;
@@ -446,6 +447,15 @@
 .sf-line:focus-visible {
   outline: 2px solid #e2c27c;
   outline-offset: 3px;
+}
+/* the header's wordmark at the boards' size (build.py: Amiri 700, 34 px, line-height 1; decision 265 (أ) §5) */
+:root[data-look='sky'] .topbar.v2 .v2-brand,
+:root[data-look='drawn'] .topbar.v2 .v2-brand {
+  font-size: 2.125rem;
+}
+/* the occasion named once: in the sky's pill, not again under the ask card (decision 265 (أ) §5) */
+:root[data-look-occ] .dc-occasion {
+  display: none;
 }
 /* the header's wordmark over a dark or a light sky */
 :root[data-look='sky'][data-look-ink='light'] .v2-brand,
