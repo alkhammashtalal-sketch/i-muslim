@@ -532,7 +532,8 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
             <p className="sf-pill sf-maghrib" data-testid="sky-maghrib-pill">
               {fill(push.now, { p: push.prayer.maghrib })} ✦ <bdi>{timeOf(maghrib, lang, place.timeZone)}</bdi>
             </p>
-          ) : occ ? (
+          ) : occ && !wet ? (
+            // the Rain board has no pill: the rain's line takes its place (decision 265 (أ) §4)
             <a className="sf-pill sf-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="sky-occasion">
               <span aria-hidden="true">✦ </span>
               {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
@@ -572,14 +573,14 @@ export default function SkyFull({ look, qibla }: { look: 'sky' | 'drawn'; qibla:
           <a className="sky-rain-line sf-line" href={`/hadith/${RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${RAIN.id}`))} data-testid="sky-rain-line" lang="ar" dir="rtl">
             <span className="sky-rain-text">{RAIN.hadeeth}</span>
             <span className="sky-rain-ref">
-              {RAIN.grade} · {RAIN.attribution}
+              {RAIN.grade} ✦ {RAIN.attribution}
             </span>
           </a>
         ) : wx === 'after' ? (
           <a className="sky-rain-line sf-line" href={`/hadith/${AFTER_RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${AFTER_RAIN.id}`))} data-testid="sky-after-rain-line" lang="ar" dir="rtl">
             <span className="sky-rain-text">«{AFTER_RAIN.words}»</span>
             <span className="sky-rain-ref">
-              {AFTER_RAIN.grade} · {AFTER_RAIN.attribution}
+              {AFTER_RAIN.grade} ✦ {AFTER_RAIN.attribution}
             </span>
           </a>
         ) : null}
