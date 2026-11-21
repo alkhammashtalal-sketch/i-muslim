@@ -140,12 +140,306 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "3005:sharh",
+   "hadith": "3005",
+   "field": "sharh",
+   "ar": "في الحديث أنَّ رسول الله صلى الله عليه وسلم كان جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ رجال، فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد؛ فوقفا عند حلقة رسول الله صلى الله عليه وسلم ، فأما أحدهما فرأى مكاناً فارغاً في الْحَلْقَةِ فجلس فيها، والحلقة رجال جالسون على شكل دائرة أمام النبي صلى الله عليه وسلم وأما الآخر فجلس خلفهم، وأما الثالث فرجع وانصرف، فلما فرغ وانتهى رسول الله صلى الله عليه وسلم من حديثه الذي كان فيه، قال للصحابة ألا أُخْبِرُكُم عن الرجال الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه أي جلس في المكان الفارغ يستمع ذكر الله فأكرمه الله بفضيلة ذلك المجلس المبارك، وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه أي امتنع من المزاحمة؛ فجلس خلف الحلقة فلم يُمنع من بركة المجلس، وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه أي ذهب بلا عذر فمُنع بركة المجلس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "A cikin hadisin akwai cewa Manzon Allah tsira da amincin Allah su tabbata agare shi ya kasance «جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ» mutane, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "Sai su biyun suka tsaya a wurin da'irar Manzon Allah tsira da amincin Allah su tabbata agare shi, «فأما أحدهما فرأى» wani wuri maras kowa «في الْحَلْقَةِ فجلس فيها», da'irar kuwa ita ce mutanen da ke zaune a sigar zobe a gaban Annabi tsira da amincin Allah su tabbata agare shi, «وأما الآخر فجلس خلفهم، وأما الثالث» ya koma ya tafi; lokacin da Manzon Allah tsira da amincin Allah su tabbata agare shi ya gama ya kammala maganar da yake ciki, ya ce wa Sahabbai «ألا أُخْبِرُكُم عن» mutanen «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», wato ya zauna a wurin da babu kowa yana sauraron ambaton Allah, sai Allah Ya girmama shi da falalar wannan majalisi mai albarka, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», wato ya kame kansa daga turmutsitsi;",
+    "ya zauna a bayan da'irar, ba a hana shi albarkar majalisin ba, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», wato ya tafi ba tare da uzuri ba, sai aka hana shi albarkar majalisin."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "A cikin hadisin akwai cewa Manzon Allah tsira da amincin Allah su tabbata agare shi ya kasance «جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ» mutane, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; Sai su biyun suka tsaya a wurin da'irar Manzon Allah tsira da amincin Allah su tabbata agare shi, «فأما أحدهما فرأى» wani wuri maras kowa «في الْحَلْقَةِ فجلس فيها», da'irar kuwa ita ce mutanen da ke zaune a sigar zobe a gaban Annabi tsira da amincin Allah su tabbata agare shi, «وأما الآخر فجلس خلفهم، وأما الثالث» ya koma ya tafi; lokacin da Manzon Allah tsira da amincin Allah su tabbata agare shi ya gama ya kammala maganar da yake ciki, ya ce wa Sahabbai «ألا أُخْبِرُكُم عن» mutanen «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», wato ya zauna a wurin da babu kowa yana sauraron ambaton Allah, sai Allah Ya girmama shi da falalar wannan majalisi mai albarka, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», wato ya kame kansa daga turmutsitsi; ya zauna a bayan da'irar, ba a hana shi albarkar majalisin ba, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», wato ya tafi ba tare da uzuri ba, sai aka hana shi albarkar majalisin.",
+   "backSentences": [
+    "In the hadith is that the Messenger of Allah, peace and blessings of Allah be upon him, was «جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "so the two stood at the circle of the Messenger of Allah, peace and blessings of Allah be upon him, «فأما أحدهما فرأى» an empty place «في الْحَلْقَةِ فجلس فيها», and the circle is men sitting in the shape of a ring before the Prophet, peace and blessings of Allah be upon him, «وأما الآخر فجلس خلفهم، وأما الثالث» went back and left; when the Messenger of Allah, peace and blessings of Allah be upon him, had finished and ended the talk he was in, he said to the Companions «ألا أُخْبِرُكُم عن» the men «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», that is, he sat in the empty place listening to the remembrance of Allah, so Allah honoured him with the merit of that blessed gathering, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», that is, he refrained from crowding;",
+    "so he sat behind the circle and was not denied the blessing of the gathering, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», that is, he went away without excuse, so he was denied the blessing of the gathering."
+   ],
+   "backTranslation": "In the hadith is that the Messenger of Allah, peace and blessings of Allah be upon him, was «جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; so the two stood at the circle of the Messenger of Allah, peace and blessings of Allah be upon him, «فأما أحدهما فرأى» an empty place «في الْحَلْقَةِ فجلس فيها», and the circle is men sitting in the shape of a ring before the Prophet, peace and blessings of Allah be upon him, «وأما الآخر فجلس خلفهم، وأما الثالث» went back and left; when the Messenger of Allah, peace and blessings of Allah be upon him, had finished and ended the talk he was in, he said to the Companions «ألا أُخْبِرُكُم عن» the men «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», that is, he sat in the empty place listening to the remembrance of Allah, so Allah honoured him with the merit of that blessed gathering, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», that is, he refrained from crowding; so he sat behind the circle and was not denied the blessing of the gathering, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», that is, he went away without excuse, so he was denied the blessing of the gathering.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ",
+    "فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد",
+    "فأما أحدهما فرأى",
+    "في الْحَلْقَةِ فجلس فيها",
+    "وأما الآخر فجلس خلفهم، وأما الثالث",
+    "ألا أُخْبِرُكُم عن",
+    "الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه",
+    "وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه",
+    "وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه"
+   ],
+   "keptMore": [
+    {
+     "ar": "جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ",
+     "why": "sentence"
+    },
+    {
+     "ar": "فأما أحدهما فرأى",
+     "why": "sentence"
+    },
+    {
+     "ar": "في الْحَلْقَةِ فجلس فيها",
+     "why": "sentence"
+    },
+    {
+     "ar": "ألا أُخْبِرُكُم عن",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3005:benefits",
+   "hadith": "3005",
+   "field": "benefits",
+   "ar": [
+    "استحباب الجلوس في مجالس العلم.",
+    "استحباب الجلوس في المكان الفارغ لسد الخلل.",
+    "استحباب التحلق في مجالس العلم.",
+    "بيان فضيلة الحياء وعدم مضايقة الناس إذا لم يجد مكانًا فارغًا.",
+    "إثبات صفة الحياء لله -تعالى- بما يليق به سبحانه وليست كحياء المخلوقين.",
+    "الإعراض عن مجالس العلم بغير عذر سبب في إعراض الله عن العبد.",
+    "يستحب لطالب العلم أن يجلس حيث ينتهي به المجلس إذا لم يجد فراغاً.",
+    "جواز الإخبار عن أهل المعاصي وأحوالهم للزجر عنها، وأن ذلك لا يعد من الغيبة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "Mustahabbancin zama a majalisan ilimi.",
+    "Mustahabbancin zama a wuri maras kowa don toshe giɓi.",
+    "Mustahabbancin zama a da'ira a majalisan ilimi.",
+    "Bayanin falalar kunya da rashin takura wa mutane idan bai sami wuri maras kowa ba.",
+    "Tabbatar da siffar kunya ga Allah Maɗaukakin sarki kamar yadda ya dace da Shi, tsarki ya tabbata a gare Shi, kuma ba kamar kunyar halittu ba ce.",
+    "Bijirewa majalisan ilimi ba tare da uzuri ba sababi ne na bijirewar Allah ga bawa.",
+    "Ana son ɗalibin ilimi ya zauna inda majalisin ya ƙare masa idan bai sami fili ba.",
+    "Halaccin bayar da labari game da masu saɓo da halayensu don hana su, kuma hakan ba a ƙidaya shi a matsayin gulma ba."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Mustahabbancin zama a majalisan ilimi.",
+    "Mustahabbancin zama a wuri maras kowa don toshe giɓi.",
+    "Mustahabbancin zama a da'ira a majalisan ilimi.",
+    "Bayanin falalar kunya da rashin takura wa mutane idan bai sami wuri maras kowa ba.",
+    "Tabbatar da siffar kunya ga Allah Maɗaukakin sarki kamar yadda ya dace da Shi, tsarki ya tabbata a gare Shi, kuma ba kamar kunyar halittu ba ce.",
+    "Bijirewa majalisan ilimi ba tare da uzuri ba sababi ne na bijirewar Allah ga bawa.",
+    "Ana son ɗalibin ilimi ya zauna inda majalisin ya ƙare masa idan bai sami fili ba.",
+    "Halaccin bayar da labari game da masu saɓo da halayensu don hana su, kuma hakan ba a ƙidaya shi a matsayin gulma ba."
+   ],
+   "backSentences": [
+    "The recommendation of sitting in gatherings of knowledge.",
+    "The recommendation of sitting in the empty place to fill the gap.",
+    "The recommendation of sitting in circles in gatherings of knowledge.",
+    "Explaining the merit of modesty and of not pressing on people if one does not find an empty place.",
+    "Affirming the attribute of modesty for Allah the Exalted in the way that befits Him, Glorified is He, and it is not like the modesty of created beings.",
+    "Turning away from gatherings of knowledge without excuse is a cause of Allah's turning away from the servant.",
+    "It is recommended for the student of knowledge to sit where the gathering ends for him if he does not find a space.",
+    "The permissibility of telling about the people of sins and their states to deter from them, and that this is not counted as backbiting."
+   ],
+   "backTranslation": "The recommendation of sitting in gatherings of knowledge. The recommendation of sitting in the empty place to fill the gap. The recommendation of sitting in circles in gatherings of knowledge. Explaining the merit of modesty and of not pressing on people if one does not find an empty place. Affirming the attribute of modesty for Allah the Exalted in the way that befits Him, Glorified is He, and it is not like the modesty of created beings. Turning away from gatherings of knowledge without excuse is a cause of Allah's turning away from the servant. It is recommended for the student of knowledge to sit where the gathering ends for him if he does not find a space. The permissibility of telling about the people of sins and their states to deter from them, and that this is not counted as backbiting.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3006:sharh",
+   "hadith": "3006",
+   "field": "sharh",
+   "ar": "هذا الذكر من الأذكار التي تقال في الصباح والمساء، والذي علَّمها النبي صلى الله عليه وسلم أبا بكر رضي الله عنه حيث قال: علمني.\n فعلمه النبي صلى الله عليه وسلم ذكرًا ودعاءً يدعو به كلما أصبح وكلما أمسى، وأمره أن يقول: (اللهم فاطر السماوات والأرض) يعني: يا الله يا فاطر السماوات والأرض وفاطرهما، يعني أنه خلقهما عز وجل على غير مثال سبق، بل أبدعهما وأوجدهما من العدم على غير مثال سبق.\n(عالم الغيب والشهادة) أي: عالم ما غاب عن الخلق وما شاهدوه؛ لأن الله تعالى يعلم الحاضر والمستقبل والماضي. \n(رب كل شيء ومليكه)، يعني: يا رب كل شيء ومليكه، والله تعالى هو رب كل شيء وهو مليك كل شيء.\n(أشهد أن لا إله إلا أنت): أعترف بلساني وقلبي أنه لا معبود حق إلا أنت، فكل ما عبد من دون الله فإنه باطل لا حق له في العبودية ولا حق في العبودية إلا لله وحده عز وجل .\nقوله: أ(عوذ بك من شر نفسي)؛ لأن النفس لها شرور كما قال تعالى : (وما أبرئ نفسي إن النفس لأمارة بالسوء إلا ما رحم ربي)، فإذا لم يعصمك الله من شرور نفسك فإنها تضرك وتأمرك بالسوء، ولكن الله إذا عصمك من شرها وفقك إلى كل خير.\nوختم النبي -عليه الصلاة والسلام- بقوله: (ومن شر الشيطان وشِرْكه) وفي لفظ وشَرَكه، يعني: تسأل الله أن يعيذك من شر الشيطان ومن شر شِركه، أي: ما يأمرك به من الشِّرك أو شَرَكه، والشَرَك: ما يصاد به الحوت والطير وما أشبه ذلك؛ لأن الشيطان له شرَك يصطاد به بني آدم إما شهوات أو شبهات أو غير ذلك، (وأن أقترف على نفسي سوءًا)، أي: أجر على نفسي سوءًا (أو أجره إلى مسلم).\nفهذا الذكر أمر النبي صلى الله عليه وسلم أبا بكر أن يقوله إذا أصبح وإذا أمسى وإذا أخذ مضجعه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3006",
+   "sentences": [
+    "Wannan zikiri yana daga cikin azkar da ake faɗa safe da yamma, wanda Annabi tsira da amincin Allah su tabbata agare shi ya koya wa Abubakar Allah Ya yarda da shi lokacin da ya ce: koya mini.",
+    "Sai Annabi tsira da amincin Allah su tabbata agare shi ya koya masa wani zikiri da addu'a da zai riƙa yin addu'a da su a duk lokacin da ya wayi gari da duk lokacin da ya yi yammaci, ya umarce shi ya ce: («اللهم فاطر السماوات والأرض»), ma'ana: Ya Allah, Ya «فاطر السماوات والأرض» kuma Mahaliccinsu, ma'ana Shi Mai girma da ɗaukaka ya halicce su ba tare da wani misali da ya gabata ba, a'a, Ya ƙago su Ya samar da su daga rashi ba tare da misali da ya gabata ba.",
+    "(«عالم الغيب والشهادة»), wato: Masanin abin da ya ɓoyu ga halitta da abin da suke gani;",
+    "domin Allah Maɗaukakin sarki Yana sanin abin da ke yanzu, da abin da zai zo, da abin da ya wuce.",
+    "(«رب كل شيء ومليكه»), ma'ana: Ya «رب كل شيء ومليكه», kuma Allah Maɗaukakin sarki Shi ne Ubangijin kowane abu kuma Shi ne Mamallakin kowane abu.",
+    "(«أشهد أن لا إله إلا أنت»): ina furtawa da harshena da zuciyata cewa babu abin bautawa da gaskiya sai Kai, don haka duk abin da ake bautawa ba Allah ba ƙarya ne, ba shi da wani haƙƙi a bauta, kuma babu wani mai haƙƙin bauta sai Allah Shi kaɗai, Mai girma da ɗaukaka.",
+    "Faɗinsa: («عوذ بك من شر نفسي»);",
+    "domin rai yana da sharri, kamar yadda Allah Maɗaukakin sarki Ya ce: (wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī) [12:53]; idan Allah bai kare ka daga sharrin ranka ba, zai cuce ka ya umarce ka da mummuna, amma idan Allah Ya kare ka daga sharrinsa, zai datar da kai ga kowane alheri.",
+    "Annabi tsira da amincin Allah su tabbata agare shi ya ƙare da faɗinsa: («ومن شر الشيطان وشِرْكه»), a wani lafazin kuma (sharak), ma'ana: kana roƙon Allah Ya tsare ka daga sharrin Shaiɗan da sharrin shirkarsa, wato: shirkar da yake umartar ka da ita, ko tarkonsa, tarko kuwa shi ne abin da ake kama kifi da tsuntsaye da makamantansu da shi;",
+    "domin Shaiɗan yana da tarko da yake farautar 'yan Adam da shi, ko sha'awowi ko shubuhohi ko waninsu; («وأن أقترف على نفسي سوءًا»), wato: in ja «على نفسي سوءًا» («أو أجره إلى مسلم»).",
+    "Wannan zikiri Annabi tsira da amincin Allah su tabbata agare shi ya umarci Abubakar ya faɗe shi «إذا أصبح وإذا أمسى وإذا أخذ مضجعه»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
+   "text": "Wannan zikiri yana daga cikin azkar da ake faɗa safe da yamma, wanda Annabi tsira da amincin Allah su tabbata agare shi ya koya wa Abubakar Allah Ya yarda da shi lokacin da ya ce: koya mini.\n\nSai Annabi tsira da amincin Allah su tabbata agare shi ya koya masa wani zikiri da addu'a da zai riƙa yin addu'a da su a duk lokacin da ya wayi gari da duk lokacin da ya yi yammaci, ya umarce shi ya ce: («اللهم فاطر السماوات والأرض»), ma'ana: Ya Allah, Ya «فاطر السماوات والأرض» kuma Mahaliccinsu, ma'ana Shi Mai girma da ɗaukaka ya halicce su ba tare da wani misali da ya gabata ba, a'a, Ya ƙago su Ya samar da su daga rashi ba tare da misali da ya gabata ba.\n\n(«عالم الغيب والشهادة»), wato: Masanin abin da ya ɓoyu ga halitta da abin da suke gani; domin Allah Maɗaukakin sarki Yana sanin abin da ke yanzu, da abin da zai zo, da abin da ya wuce.\n\n(«رب كل شيء ومليكه»), ma'ana: Ya «رب كل شيء ومليكه», kuma Allah Maɗaukakin sarki Shi ne Ubangijin kowane abu kuma Shi ne Mamallakin kowane abu.\n\n(«أشهد أن لا إله إلا أنت»): ina furtawa da harshena da zuciyata cewa babu abin bautawa da gaskiya sai Kai, don haka duk abin da ake bautawa ba Allah ba ƙarya ne, ba shi da wani haƙƙi a bauta, kuma babu wani mai haƙƙin bauta sai Allah Shi kaɗai, Mai girma da ɗaukaka.\n\nFaɗinsa: («عوذ بك من شر نفسي»); domin rai yana da sharri, kamar yadda Allah Maɗaukakin sarki Ya ce: (wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī) [12:53]; idan Allah bai kare ka daga sharrin ranka ba, zai cuce ka ya umarce ka da mummuna, amma idan Allah Ya kare ka daga sharrinsa, zai datar da kai ga kowane alheri.\n\nAnnabi tsira da amincin Allah su tabbata agare shi ya ƙare da faɗinsa: («ومن شر الشيطان وشِرْكه»), a wani lafazin kuma (sharak), ma'ana: kana roƙon Allah Ya tsare ka daga sharrin Shaiɗan da sharrin shirkarsa, wato: shirkar da yake umartar ka da ita, ko tarkonsa, tarko kuwa shi ne abin da ake kama kifi da tsuntsaye da makamantansu da shi; domin Shaiɗan yana da tarko da yake farautar 'yan Adam da shi, ko sha'awowi ko shubuhohi ko waninsu; («وأن أقترف على نفسي سوءًا»), wato: in ja «على نفسي سوءًا» («أو أجره إلى مسلم»).\n\nWannan zikiri Annabi tsira da amincin Allah su tabbata agare shi ya umarci Abubakar ya faɗe shi «إذا أصبح وإذا أمسى وإذا أخذ مضجعه».",
+   "backSentences": [
+    "This remembrance is among the remembrances said in the morning and the evening, which the Prophet, peace and blessings of Allah be upon him, taught Abu Bakr, may Allah be pleased with him, when he said: Teach me.",
+    "So the Prophet, peace and blessings of Allah be upon him, taught him a remembrance and a supplication to supplicate with every morning and every evening, and ordered him to say: («اللهم فاطر السماوات والأرض»), meaning: O Allah, O «فاطر السماوات والأرض» and their Originator, meaning that He, the Mighty and Majestic, created them without a previous model; rather He originated them and brought them into being from nothing without a previous model.",
+    "(«عالم الغيب والشهادة»), that is: Knower of what is absent from the creation and what they witness;",
+    "because Allah the Exalted knows the present, the future and the past.",
+    "(«رب كل شيء ومليكه»), meaning: O «رب كل شيء ومليكه», and Allah the Exalted is the Lord of everything and He is the Sovereign of everything.",
+    "(«أشهد أن لا إله إلا أنت»): I acknowledge with my tongue and my heart that there is no true object of worship but You, so everything worshipped besides Allah is false and has no right to worship, and no one has the right to worship but Allah alone, the Mighty and Majestic.",
+    "His saying: («عوذ بك من شر نفسي»);",
+    "because the soul has evils, as the Exalted said: (wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī) [12:53]; so if Allah does not protect you from the evils of your soul, it harms you and commands you to evil, but if Allah protects you from its evil, He guides you to every good.",
+    "And the Prophet, peace and blessings be upon him, ended with his saying: («ومن شر الشيطان وشِرْكه»), and in another wording (sharak), meaning: you ask Allah to protect you from the evil of Satan and from the evil of his shirk, that is: the shirk he commands you to, or his snare, and the snare is what fish, birds and the like are caught with;",
+    "because Satan has a snare with which he hunts the children of Adam, whether desires or doubts or something else; («وأن أقترف على نفسي سوءًا»), that is: that I drag «على نفسي سوءًا» («أو أجره إلى مسلم»).",
+    "So this remembrance the Prophet, peace and blessings of Allah be upon him, ordered Abu Bakr to say «إذا أصبح وإذا أمسى وإذا أخذ مضجعه»."
+   ],
+   "backTranslation": "This remembrance is among the remembrances said in the morning and the evening, which the Prophet, peace and blessings of Allah be upon him, taught Abu Bakr, may Allah be pleased with him, when he said: Teach me. So the Prophet, peace and blessings of Allah be upon him, taught him a remembrance and a supplication to supplicate with every morning and every evening, and ordered him to say: («اللهم فاطر السماوات والأرض»), meaning: O Allah, O «فاطر السماوات والأرض» and their Originator, meaning that He, the Mighty and Majestic, created them without a previous model; rather He originated them and brought them into being from nothing without a previous model. («عالم الغيب والشهادة»), that is: Knower of what is absent from the creation and what they witness; because Allah the Exalted knows the present, the future and the past. («رب كل شيء ومليكه»), meaning: O «رب كل شيء ومليكه», and Allah the Exalted is the Lord of everything and He is the Sovereign of everything. («أشهد أن لا إله إلا أنت»): I acknowledge with my tongue and my heart that there is no true object of worship but You, so everything worshipped besides Allah is false and has no right to worship, and no one has the right to worship but Allah alone, the Mighty and Majestic. His saying: («عوذ بك من شر نفسي»); because the soul has evils, as the Exalted said: (wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī) [12:53]; so if Allah does not protect you from the evils of your soul, it harms you and commands you to evil, but if Allah protects you from its evil, He guides you to every good. And the Prophet, peace and blessings be upon him, ended with his saying: («ومن شر الشيطان وشِرْكه»), and in another wording (sharak), meaning: you ask Allah to protect you from the evil of Satan and from the evil of his shirk, that is: the shirk he commands you to, or his snare, and the snare is what fish, birds and the like are caught with; because Satan has a snare with which he hunts the children of Adam, whether desires or doubts or something else; («وأن أقترف على نفسي سوءًا»), that is: that I drag «على نفسي سوءًا» («أو أجره إلى مسلم»). So this remembrance the Prophet, peace and blessings of Allah be upon him, ordered Abu Bakr to say «إذا أصبح وإذا أمسى وإذا أخذ مضجعه».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dhikr",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.shaytan",
+    "s.shirk",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "اللهم فاطر السماوات والأرض",
+    "فاطر السماوات والأرض",
+    "عالم الغيب والشهادة",
+    "رب كل شيء ومليكه",
+    "أشهد أن لا إله إلا أنت",
+    "عوذ بك من شر نفسي",
+    "ومن شر الشيطان وشِرْكه",
+    "وأن أقترف على نفسي سوءًا",
+    "على نفسي سوءًا",
+    "أو أجره إلى مسلم",
+    "إذا أصبح وإذا أمسى وإذا أخذ مضجعه"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "وما أبرئ نفسي إن النفس لأمارة بالسوء إلا ما رحم ربي",
+     "sura": 12,
+     "aya": 53,
+     "whole": false,
+     "translit": "wa mā ubarri'u nafsī, inna an-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "فاطر السماوات والأرض",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن شر الشيطان وشِرْكه",
+     "why": "speech"
+    },
+    {
+     "ar": "على نفسي سوءًا",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا أصبح وإذا أمسى وإذا أخذ مضجعه",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.salah": "«الصلاة» here is inside the formula «عليه الصلاة والسلام» (blessings on the Prophet), rendered by the blessing formula, not «prayer»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3006:benefits",
+   "hadith": "3006",
+   "field": "benefits",
+   "ar": [
+    "فضل الذكر في الصباح والمساء وهما أشرف الأوقات.",
+    "الخلق والأمر بيد الله -سبحانه وتعالى-.",
+    "الحذر من شر النفس والشيطان.",
+    "ينبغي على العبد الموفق المداومة على مثل هذه الأذكار المتضمنة لمعاني التوحيد والعبودية لله -تعالى- والمحذرة من خطورة الشيطان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3006",
+   "sentences": [
+    "Falalar zikiri a safiya da yamma, kuma su ne mafi darajar lokuta.",
+    "Halitta da umarni suna hannun Allah, tsarki ya tabbata a gare Shi.",
+    "Kiyaye sharrin rai da na Shaiɗan.",
+    "Ya kamata ga bawan da aka datar ya dawwama a kan irin waɗannan azkar da suka ƙunshi ma'anonin Tauhidi da bauta ga Allah Maɗaukakin sarki, kuma suke gargaɗi game da haɗarin Shaiɗan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Falalar zikiri a safiya da yamma, kuma su ne mafi darajar lokuta.",
+    "Halitta da umarni suna hannun Allah, tsarki ya tabbata a gare Shi.",
+    "Kiyaye sharrin rai da na Shaiɗan.",
+    "Ya kamata ga bawan da aka datar ya dawwama a kan irin waɗannan azkar da suka ƙunshi ma'anonin Tauhidi da bauta ga Allah Maɗaukakin sarki, kuma suke gargaɗi game da haɗarin Shaiɗan."
+   ],
+   "backSentences": [
+    "The merit of remembrance in the morning and the evening, and they are the noblest of times.",
+    "Creation and command are in the hand of Allah, Glorified and Exalted is He.",
+    "Being wary of the evil of the soul and of Satan.",
+    "The servant granted success should persist in remembrances like these, which contain the meanings of the Oneness of Allah and of servitude to Allah the Exalted, and which warn of the danger of Satan."
+   ],
+   "backTranslation": "The merit of remembrance in the morning and the evening, and they are the noblest of times. Creation and command are in the hand of Allah, Glorified and Exalted is He. Being wary of the evil of the soul and of Satan. The servant granted success should persist in remembrances like these, which contain the meanings of the Oneness of Allah and of servitude to Allah the Exalted, and which warn of the danger of Satan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.shaytan",
+    "s.subhanahu",
+    "s.taala",
+    "s.tawhid"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
   {
    "id": "2979:benefits",
    "reason": "Benefit 2 (sentence 3) quotes «ابدأ بنفسك ثم بمن تعول», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3020:sharh",
+   "reason": "Sentence 5 quotes «أن رسول الله صلى الله عليه وسلم رمل من الحجر إلى الحجر ثلاثًا، ومشى أربعًا» (Muslim, from Jabir and Ibn Umar), a hadith with no number in our data (the near ids the checker lists share only common words): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3020:benefits",
+   "reason": "Benefit 2 quotes «كان ذلك إذا طاف الطواف الأول» (Sahih Muslim), a hadith with no number in our data: decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
