@@ -1480,6 +1480,548 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3035:sharh",
+   "hadith": "3035",
+   "field": "sharh",
+   "ar": "كان الصحابة رضي الله عنهم أحرص الناس على متابعة الرسول صلى الله عليه وسلم في كل صغيرة وكبيرة، حتى إنهم يتتبعون ممشاه في حياته، ومجلسه، وموطئه، وكل فعل علموا أنه فعله.\nوهذا الحديث يُؤَكِّد ذلك، ويحكي قصة أبي بكر وعمر، حيث زارا امرأة كان النبي صلى الله عليه وسلم يزورها، فزاراها من أجل زيارة النبي صلى الله عليه وسلم إياها.\nفلما جلسا عندها بكت، فقالا لها: ما يبكيك؟ أما تعلمين أن ما عند الله سبحانه وتعالى خير لرسوله؟ أي: خير له من الدنيا.\nفقالت: إني لا أبكي لذلك ولكن لانقطاع الوحي؛ لأن النبي صلى الله عليه وسلم لما مات انقطع الوحي، فلا وحي بعد رسول الله صلى الله عليه وسلم ، ولهذا أكمل الله شريعته قبل أن يتوفى، فقال تعالى {الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا}، فجعلا يبكيان؛ لأنها ذكرتهما بما كانا قد نسياه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3035",
+   "sentences": [
+    "ചെറുതും വലുതുമായ എല്ലാ കാര്യങ്ങളിലും റസൂൽ ﷺ-യെ പിൻപറ്റുന്നതിൽ ജനങ്ങളിൽ ഏറ്റവും താൽപര്യമുള്ളവരായിരുന്നു സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും; അദ്ദേഹത്തിന്റെ ജീവിതകാലത്ത് അദ്ദേഹം നടന്ന സ്ഥലങ്ങളും ഇരുന്ന സ്ഥലങ്ങളും കാൽ വെച്ച സ്ഥലങ്ങളും അദ്ദേഹം ചെയ്തതായി അവർ അറിഞ്ഞ എല്ലാ പ്രവൃത്തികളും അവർ പിന്തുടരുമായിരുന്നു.",
+    "ഈ ഹദീഥ് അത് ഉറപ്പിക്കുന്നു; അബൂബക്റിന്റെയും ഉമറിന്റെയും കഥ ഇത് പറയുന്നു; നബി ﷺ സന്ദർശിക്കാറുണ്ടായിരുന്ന ഒരു സ്ത്രീയെ അവർ സന്ദർശിച്ചു; നബി ﷺ അവരെ സന്ദർശിച്ചിരുന്നതിനാലാണ് അവർ അവരെ സന്ദർശിച്ചത്.",
+    "അവർ അവരുടെ അടുക്കൽ ഇരുന്നപ്പോൾ «بكت، فقالا لها: ما يبكيك»?",
+    "«أما تعلمين أن ما عند الله», സുബ്ഹാനഹു വ തആലാ, «خير لرسوله»?",
+    "അതായത്: അദ്ദേഹത്തിന് ഇഹലോകത്തെക്കാൾ ഉത്തമമാണ്.",
+    "അപ്പോൾ അവർ പറഞ്ഞു: ഞാൻ അതിനുവേണ്ടിയല്ല കരയുന്നത്, മറിച്ച് വഹ്‌യ് നിലച്ചതിനാലാണ്;",
+    "കാരണം നബി ﷺ മരണപ്പെട്ടപ്പോൾ വഹ്‌യ് നിലച്ചു; അല്ലാഹുവിന്റെ റസൂൽ ﷺ-ക്ക് ശേഷം വഹ്‌യ് ഇല്ല; അതുകൊണ്ടാണ് അദ്ദേഹം മരണപ്പെടുന്നതിന് മുമ്പ് അല്ലാഹു തന്റെ ശരീഅത്ത് പൂർത്തിയാക്കിയത്; അല്ലാഹു തആലാ പറഞ്ഞു: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; അപ്പോൾ അവർ രണ്ടുപേരും കരയാൻ തുടങ്ങി;",
+    "കാരണം അവർ മറന്നുപോയിരുന്ന കാര്യം അവർ അവരെ ഓർമിപ്പിച്ചു."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "text": "ചെറുതും വലുതുമായ എല്ലാ കാര്യങ്ങളിലും റസൂൽ ﷺ-യെ പിൻപറ്റുന്നതിൽ ജനങ്ങളിൽ ഏറ്റവും താൽപര്യമുള്ളവരായിരുന്നു സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും; അദ്ദേഹത്തിന്റെ ജീവിതകാലത്ത് അദ്ദേഹം നടന്ന സ്ഥലങ്ങളും ഇരുന്ന സ്ഥലങ്ങളും കാൽ വെച്ച സ്ഥലങ്ങളും അദ്ദേഹം ചെയ്തതായി അവർ അറിഞ്ഞ എല്ലാ പ്രവൃത്തികളും അവർ പിന്തുടരുമായിരുന്നു.\n\nഈ ഹദീഥ് അത് ഉറപ്പിക്കുന്നു; അബൂബക്റിന്റെയും ഉമറിന്റെയും കഥ ഇത് പറയുന്നു; നബി ﷺ സന്ദർശിക്കാറുണ്ടായിരുന്ന ഒരു സ്ത്രീയെ അവർ സന്ദർശിച്ചു; നബി ﷺ അവരെ സന്ദർശിച്ചിരുന്നതിനാലാണ് അവർ അവരെ സന്ദർശിച്ചത്.\n\nഅവർ അവരുടെ അടുക്കൽ ഇരുന്നപ്പോൾ «بكت، فقالا لها: ما يبكيك»? «أما تعلمين أن ما عند الله», സുബ്ഹാനഹു വ തആലാ, «خير لرسوله»? അതായത്: അദ്ദേഹത്തിന് ഇഹലോകത്തെക്കാൾ ഉത്തമമാണ്.\n\nഅപ്പോൾ അവർ പറഞ്ഞു: ഞാൻ അതിനുവേണ്ടിയല്ല കരയുന്നത്, മറിച്ച് വഹ്‌യ് നിലച്ചതിനാലാണ്; കാരണം നബി ﷺ മരണപ്പെട്ടപ്പോൾ വഹ്‌യ് നിലച്ചു; അല്ലാഹുവിന്റെ റസൂൽ ﷺ-ക്ക് ശേഷം വഹ്‌യ് ഇല്ല; അതുകൊണ്ടാണ് അദ്ദേഹം മരണപ്പെടുന്നതിന് മുമ്പ് അല്ലാഹു തന്റെ ശരീഅത്ത് പൂർത്തിയാക്കിയത്; അല്ലാഹു തആലാ പറഞ്ഞു: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; അപ്പോൾ അവർ രണ്ടുപേരും കരയാൻ തുടങ്ങി; കാരണം അവർ മറന്നുപോയിരുന്ന കാര്യം അവർ അവരെ ഓർമിപ്പിച്ചു.",
+   "backSentences": [
+    "The Companions, may Allah be pleased with them, were the most eager of people to follow the Messenger, peace and blessings of Allah be upon him, in every small and great matter, so much so that they traced where he walked in his life, where he sat, where he stepped and every act they knew he had done.",
+    "And this hadith confirms that, and tells the story of Abu Bakr and Umar, as they visited a woman whom the Prophet, peace and blessings of Allah be upon him, used to visit; they visited her because the Prophet, peace and blessings of Allah be upon him, used to visit her.",
+    "When they sat with her, «بكت، فقالا لها: ما يبكيك»?",
+    "«أما تعلمين أن ما عند الله», Glorified and Exalted is He, «خير لرسوله»?",
+    "That is: better for him than this world.",
+    "So she said: I do not weep for that, but for the cutting off of revelation;",
+    "because when the Prophet, peace and blessings of Allah be upon him, died, revelation was cut off, so there is no revelation after the Messenger of Allah, peace and blessings of Allah be upon him; and for this Allah completed His Sharia before he died, and the Exalted said: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; so they both began to weep;",
+    "because she reminded them of what they had forgotten."
+   ],
+   "backTranslation": "The Companions, may Allah be pleased with them, were the most eager of people to follow the Messenger, peace and blessings of Allah be upon him, in every small and great matter, so much so that they traced where he walked in his life, where he sat, where he stepped and every act they knew he had done. And this hadith confirms that, and tells the story of Abu Bakr and Umar, as they visited a woman whom the Prophet, peace and blessings of Allah be upon him, used to visit; they visited her because the Prophet, peace and blessings of Allah be upon him, used to visit her. When they sat with her, «بكت، فقالا لها: ما يبكيك»? «أما تعلمين أن ما عند الله», Glorified and Exalted is He, «خير لرسوله»? That is: better for him than this world. So she said: I do not weep for that, but for the cutting off of revelation; because when the Prophet, peace and blessings of Allah be upon him, died, revelation was cut off, so there is no revelation after the Messenger of Allah, peace and blessings of Allah be upon him; and for this Allah completed His Sharia before he died, and the Exalted said: (al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā) [5:3]; so they both began to weep; because she reminded them of what they had forgotten.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "بكت، فقالا لها: ما يبكيك",
+    "أما تعلمين أن ما عند الله",
+    "خير لرسوله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا",
+     "sura": 5,
+     "aya": 3,
+     "whole": false,
+     "translit": "al-yawma akmaltu lakum dīnakum wa atmamtu ʿalaykum niʿmatī wa raḍītu lakumu l-islāma dīnā"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "بكت، فقالا لها: ما يبكيك",
+     "why": "speech"
+    },
+    {
+     "ar": "خير لرسوله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3035:benefits",
+   "hadith": "3035",
+   "field": "benefits",
+   "ar": [
+    "زيارة الصالحين، وزيارة من كان صديقه يزوره.",
+    "جواز زيارة الصالح لمن هو دونه.",
+    "فضل أم أيمن -رضي الله عنها-.",
+    "تأسي الصحابة -رضي الله عنهم- برسول الله -صلى الله عليه وسلم- في كل أمر.",
+    "جواز البكاء حزنا على فِراق الصالحين والأصحاب.",
+    "جواز البكاء حزنا على فَقْد العلم والخير الذي كان يَتَنَزَّل بالوحي، فعند انقطاع الوحي؛ اختلفت الأهواء، وشاع التنازع، وحصلت الفتن والمصائب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3035",
+   "sentences": [
+    "സജ്ജനങ്ങളെ സന്ദർശിക്കലും, തന്റെ സുഹൃത്ത് സന്ദർശിക്കാറുണ്ടായിരുന്നവരെ സന്ദർശിക്കലും.",
+    "സജ്ജനന് തന്നെക്കാൾ താഴെയുള്ളവനെ സന്ദർശിക്കൽ അനുവദനീയമാണ്.",
+    "ഉമ്മു അയ്മൻ റദിയല്ലാഹു അൻഹായുടെ ശ്രേഷ്ഠത.",
+    "എല്ലാ കാര്യത്തിലും അല്ലാഹുവിന്റെ റസൂൽ ﷺ-യെ സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും മാതൃകയാക്കിയത്.",
+    "സജ്ജനങ്ങളെയും സുഹൃത്തുക്കളെയും പിരിയുന്നതിലുള്ള ദുഃഖം കാരണം കരയൽ അനുവദനീയമാണ്.",
+    "വഹ്‌യിലൂടെ ഇറങ്ങിയിരുന്ന അറിവും നന്മയും നഷ്ടപ്പെട്ടതിലുള്ള ദുഃഖം കാരണം കരയൽ അനുവദനീയമാണ്; കാരണം വഹ്‌യ് നിലച്ചപ്പോൾ;",
+    "ദേഹേച്ഛകൾ ഭിന്നിച്ചു, തർക്കം വ്യാപിച്ചു, ഫിത്നകളും ദുരന്തങ്ങളും സംഭവിച്ചു."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "സജ്ജനങ്ങളെ സന്ദർശിക്കലും, തന്റെ സുഹൃത്ത് സന്ദർശിക്കാറുണ്ടായിരുന്നവരെ സന്ദർശിക്കലും.",
+    "സജ്ജനന് തന്നെക്കാൾ താഴെയുള്ളവനെ സന്ദർശിക്കൽ അനുവദനീയമാണ്.",
+    "ഉമ്മു അയ്മൻ റദിയല്ലാഹു അൻഹായുടെ ശ്രേഷ്ഠത.",
+    "എല്ലാ കാര്യത്തിലും അല്ലാഹുവിന്റെ റസൂൽ ﷺ-യെ സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും മാതൃകയാക്കിയത്.",
+    "സജ്ജനങ്ങളെയും സുഹൃത്തുക്കളെയും പിരിയുന്നതിലുള്ള ദുഃഖം കാരണം കരയൽ അനുവദനീയമാണ്.",
+    "വഹ്‌യിലൂടെ ഇറങ്ങിയിരുന്ന അറിവും നന്മയും നഷ്ടപ്പെട്ടതിലുള്ള ദുഃഖം കാരണം കരയൽ അനുവദനീയമാണ്; കാരണം വഹ്‌യ് നിലച്ചപ്പോൾ; ദേഹേച്ഛകൾ ഭിന്നിച്ചു, തർക്കം വ്യാപിച്ചു, ഫിത്നകളും ദുരന്തങ്ങളും സംഭവിച്ചു."
+   ],
+   "backSentences": [
+    "Visiting the righteous, and visiting the one whom one's friend used to visit.",
+    "The permissibility of a righteous person's visiting someone below him.",
+    "The merit of Umm Ayman, may Allah be pleased with her.",
+    "The Companions, may Allah be pleased with them, taking the Messenger of Allah, peace and blessings of Allah be upon him, as their example in every matter.",
+    "The permissibility of weeping out of grief at parting from the righteous and from companions.",
+    "The permissibility of weeping out of grief at the loss of the knowledge and good that used to come down with revelation, for when revelation was cut off;",
+    "desires differed, disputes spread, and trials and calamities happened."
+   ],
+   "backTranslation": "Visiting the righteous, and visiting the one whom one's friend used to visit. The permissibility of a righteous person's visiting someone below him. The merit of Umm Ayman, may Allah be pleased with her. The Companions, may Allah be pleased with them, taking the Messenger of Allah, peace and blessings of Allah be upon him, as their example in every matter. The permissibility of weeping out of grief at parting from the righteous and from companions. The permissibility of weeping out of grief at the loss of the knowledge and good that used to come down with revelation, for when revelation was cut off; desires differed, disputes spread, and trials and calamities happened.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3038:sharh",
+   "hadith": "3038",
+   "field": "sharh",
+   "ar": "يحكي الحديث شوق النبي صلى الله عليه وسلم لجبريل -عليه السلام-؛ لأنَّه يأتيه من الله عز وجل ، حيثُ أبطأ جبريل في النزول أربعين يوما فقال له النبي صلى الله عليه وسلم يا جبريل: (ما يمنعك أن تزورنا)؟، أي: ما نزلت حتى اشتقت إليك، وأوحى الله إلى جبريل قل له: (وما نتنزل إلا بأمر ربك) أي قال الله سبحانه قل يا جبريل ما نتنزل في أوقات متباعدة إلا بإذن الله على ما تقتضيه حكمته، فهو سبحانه: (له ما بين أيدينا) أي: أمامنا من أمور الآخرة، (وما خلفنا): من أمور الدنيا، وتمام الآية \"وما بين ذلك\" أي: ما يكون من هذا الوقت إلى قيام الساعة، أي: له علم ذلك جميعه وما كان ربك نسيا أي: ناسيا يعني تاركا لك بتأخير الوحي عنك. \nفالحاصل أن هذ الحديث يدل على أنه ينبغي للإنسان أن يصطحب الأخيار، وأن يزورهم ويزوروه لما في ذلك من الخير.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3038",
+   "sentences": [
+    "ജിബ്‌രീൽ അലൈഹിസ്സലാം എന്നവരോട് നബി ﷺ-ക്കുണ്ടായിരുന്ന ആഗ്രഹം ഹദീഥ് വിവരിക്കുന്നു;",
+    "കാരണം അദ്ദേഹം അസ്സ വ ജല്ല ആയ അല്ലാഹുവിങ്കൽ നിന്നാണ് വന്നിരുന്നത്; ജിബ്‌രീൽ നാൽപത് ദിവസം ഇറങ്ങാൻ വൈകിയപ്പോൾ നബി ﷺ അദ്ദേഹത്തോട് പറഞ്ഞു: ജിബ്‌രീലേ, («ما يمنعك أن تزورنا»)?, അതായത്: ഞാൻ നിന്നെ കാണാൻ കൊതിക്കുന്നതുവരെ നീ ഇറങ്ങിയില്ല; അല്ലാഹു ജിബ്‌രീലിന് വഹ്‌യ് നൽകി: അദ്ദേഹത്തോട് പറയുക: («وما نتنزل إلا بأمر ربك»), അതായത് അല്ലാഹു സുബ്ഹാനഹു പറഞ്ഞു: ജിബ്‌രീലേ, പറയുക: അല്ലാഹുവിന്റെ യുക്തി താൽപര്യപ്പെടുന്നതനുസരിച്ച് അവന്റെ അനുവാദത്തോടെയല്ലാതെ അകന്ന സമയങ്ങളിൽ ഞങ്ങൾ ഇറങ്ങുന്നില്ല; അവൻ സുബ്ഹാനഹു: («له ما بين أيدينا»), അതായത്: ഞങ്ങളുടെ മുന്നിലുള്ള പരലോക കാര്യങ്ങൾ, («وما خلفنا»): ഇഹലോക കാര്യങ്ങൾ, ആയത്തിന്റെ അവസാനം \"وما بين ذلك\" ആണ്, അതായത്: ഈ സമയം മുതൽ അന്ത്യസമയം വരെ ഉണ്ടാകുന്നത്, അതായത്: അതിന്റെയെല്ലാം അറിവ് അവനുള്ളതാണ്; «وما كان ربك نسيا», അതായത്: മറക്കുന്നവൻ, വഹ്‌യ് വൈകിപ്പിച്ചുകൊണ്ട് നിന്നെ കൈവിടുന്നവൻ എന്നർഥം.",
+    "ചുരുക്കത്തിൽ, ഒരാൾ സജ്ജനങ്ങളുമായി സഹവസിക്കുകയും അവരെ സന്ദർശിക്കുകയും അവർ അയാളെ സന്ദർശിക്കുകയും വേണമെന്ന് ഈ ഹദീഥ് അറിയിക്കുന്നു; അതിലുള്ള നന്മ കാരണം."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "ജിബ്‌രീൽ അലൈഹിസ്സലാം എന്നവരോട് നബി ﷺ-ക്കുണ്ടായിരുന്ന ആഗ്രഹം ഹദീഥ് വിവരിക്കുന്നു; കാരണം അദ്ദേഹം അസ്സ വ ജല്ല ആയ അല്ലാഹുവിങ്കൽ നിന്നാണ് വന്നിരുന്നത്; ജിബ്‌രീൽ നാൽപത് ദിവസം ഇറങ്ങാൻ വൈകിയപ്പോൾ നബി ﷺ അദ്ദേഹത്തോട് പറഞ്ഞു: ജിബ്‌രീലേ, («ما يمنعك أن تزورنا»)?, അതായത്: ഞാൻ നിന്നെ കാണാൻ കൊതിക്കുന്നതുവരെ നീ ഇറങ്ങിയില്ല; അല്ലാഹു ജിബ്‌രീലിന് വഹ്‌യ് നൽകി: അദ്ദേഹത്തോട് പറയുക: («وما نتنزل إلا بأمر ربك»), അതായത് അല്ലാഹു സുബ്ഹാനഹു പറഞ്ഞു: ജിബ്‌രീലേ, പറയുക: അല്ലാഹുവിന്റെ യുക്തി താൽപര്യപ്പെടുന്നതനുസരിച്ച് അവന്റെ അനുവാദത്തോടെയല്ലാതെ അകന്ന സമയങ്ങളിൽ ഞങ്ങൾ ഇറങ്ങുന്നില്ല; അവൻ സുബ്ഹാനഹു: («له ما بين أيدينا»), അതായത്: ഞങ്ങളുടെ മുന്നിലുള്ള പരലോക കാര്യങ്ങൾ, («وما خلفنا»): ഇഹലോക കാര്യങ്ങൾ, ആയത്തിന്റെ അവസാനം \"وما بين ذلك\" ആണ്, അതായത്: ഈ സമയം മുതൽ അന്ത്യസമയം വരെ ഉണ്ടാകുന്നത്, അതായത്: അതിന്റെയെല്ലാം അറിവ് അവനുള്ളതാണ്; «وما كان ربك نسيا», അതായത്: മറക്കുന്നവൻ, വഹ്‌യ് വൈകിപ്പിച്ചുകൊണ്ട് നിന്നെ കൈവിടുന്നവൻ എന്നർഥം.\n\nചുരുക്കത്തിൽ, ഒരാൾ സജ്ജനങ്ങളുമായി സഹവസിക്കുകയും അവരെ സന്ദർശിക്കുകയും അവർ അയാളെ സന്ദർശിക്കുകയും വേണമെന്ന് ഈ ഹദീഥ് അറിയിക്കുന്നു; അതിലുള്ള നന്മ കാരണം.",
+   "backSentences": [
+    "The hadith tells of the longing of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him;",
+    "because he came to him from Allah, the Mighty and Majestic; when Jibril was slow to come down for forty days, the Prophet, peace and blessings of Allah be upon him, said to him: O Jibril, («ما يمنعك أن تزورنا»)?, that is: you did not come down until I longed for you; and Allah revealed to Jibril: Say to him: («وما نتنزل إلا بأمر ربك»), that is, Allah, Glorified is He, said: Say, O Jibril, we do not come down at distant times except by the permission of Allah, according to what His wisdom requires, for He, Glorified is He: («له ما بين أيدينا»), that is: before us, of the matters of the Hereafter, («وما خلفنا»): of the matters of this world, and the end of the ayah is \"وما بين ذلك\", that is: what will be from this time until the Hour comes, that is: the knowledge of all that is His; «وما كان ربك نسيا», that is: forgetful, meaning leaving you by delaying the revelation from you.",
+    "So the conclusion is that this hadith shows that a person should keep company with the good, and visit them and be visited by them, because of the good in that."
+   ],
+   "backTranslation": "The hadith tells of the longing of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him; because he came to him from Allah, the Mighty and Majestic; when Jibril was slow to come down for forty days, the Prophet, peace and blessings of Allah be upon him, said to him: O Jibril, («ما يمنعك أن تزورنا»)?, that is: you did not come down until I longed for you; and Allah revealed to Jibril: Say to him: («وما نتنزل إلا بأمر ربك»), that is, Allah, Glorified is He, said: Say, O Jibril, we do not come down at distant times except by the permission of Allah, according to what His wisdom requires, for He, Glorified is He: («له ما بين أيدينا»), that is: before us, of the matters of the Hereafter, («وما خلفنا»): of the matters of this world, and the end of the ayah is \"وما بين ذلك\", that is: what will be from this time until the Hour comes, that is: the knowledge of all that is His; «وما كان ربك نسيا», that is: forgetful, meaning leaving you by delaying the revelation from you. So the conclusion is that this hadith shows that a person should keep company with the good, and visit them and be visited by them, because of the good in that.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.dunya",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "ما يمنعك أن تزورنا",
+    "وما نتنزل إلا بأمر ربك",
+    "له ما بين أيدينا",
+    "وما خلفنا",
+    "وما بين ذلك",
+    "وما كان ربك نسيا"
+   ],
+   "keptMore": [
+    {
+     "ar": "وما كان ربك نسيا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3038:benefits",
+   "hadith": "3038",
+   "field": "benefits",
+   "ar": [
+    "محبة النبي -صلى الله عليه وسلم- لجبريل عليه السلام وشوقه لرؤيته، وللعلم بما يحمل معه من وحي.",
+    "استحباب زيارة الإخوة في الله ودعوتهم للزيارة، والسؤال عند التأخر.",
+    "جواز استفسار المسلم من أخيه المسلم عن سبب تأخره عنه؛ لأن فيه علامة المحبة، وفيه من التحبب ما هو ممدوح شرعاً.",
+    "الملائكة لا تتصرف ولا تتنزل إلا بأمر الله.",
+    "طلب الصديق من صديقه كثرة زيارته، إذا لم يكن مانع من شغل أو غيره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3038",
+   "sentences": [
+    "ജിബ്‌രീൽ അലൈഹിസ്സലാം എന്നവരോട് നബി ﷺ-ക്കുള്ള സ്നേഹവും അദ്ദേഹത്തെ കാണാനും അദ്ദേഹം കൊണ്ടുവരുന്ന വഹ്‌യ് അറിയാനുമുള്ള ആഗ്രഹവും.",
+    "അല്ലാഹുവിന് വേണ്ടി സഹോദരങ്ങളെ സന്ദർശിക്കലും അവരെ സന്ദർശനത്തിന് ക്ഷണിക്കലും വൈകുമ്പോൾ അന്വേഷിക്കലും അഭികാമ്യമാണ്.",
+    "ഒരു മുസ്‌ലിം തന്റെ മുസ്‌ലിം സഹോദരനോട് അയാൾ വൈകിയതിന്റെ കാരണം അന്വേഷിക്കൽ അനുവദനീയമാണ്;",
+    "കാരണം അതിൽ സ്നേഹത്തിന്റെ അടയാളമുണ്ട്; ശറഇൽ പ്രശംസിക്കപ്പെട്ട സ്നേഹപ്രകടനവും അതിലുണ്ട്.",
+    "അല്ലാഹുവിന്റെ കൽപനയില്ലാതെ മലക്കുകൾ പ്രവർത്തിക്കുകയോ ഇറങ്ങുകയോ ചെയ്യുന്നില്ല.",
+    "ജോലിയോ മറ്റോ തടസ്സമില്ലെങ്കിൽ, തന്നെ കൂടുതൽ സന്ദർശിക്കാൻ ഒരു സുഹൃത്ത് തന്റെ സുഹൃത്തിനോട് ആവശ്യപ്പെടൽ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "text": [
+    "ജിബ്‌രീൽ അലൈഹിസ്സലാം എന്നവരോട് നബി ﷺ-ക്കുള്ള സ്നേഹവും അദ്ദേഹത്തെ കാണാനും അദ്ദേഹം കൊണ്ടുവരുന്ന വഹ്‌യ് അറിയാനുമുള്ള ആഗ്രഹവും.",
+    "അല്ലാഹുവിന് വേണ്ടി സഹോദരങ്ങളെ സന്ദർശിക്കലും അവരെ സന്ദർശനത്തിന് ക്ഷണിക്കലും വൈകുമ്പോൾ അന്വേഷിക്കലും അഭികാമ്യമാണ്.",
+    "ഒരു മുസ്‌ലിം തന്റെ മുസ്‌ലിം സഹോദരനോട് അയാൾ വൈകിയതിന്റെ കാരണം അന്വേഷിക്കൽ അനുവദനീയമാണ്; കാരണം അതിൽ സ്നേഹത്തിന്റെ അടയാളമുണ്ട്; ശറഇൽ പ്രശംസിക്കപ്പെട്ട സ്നേഹപ്രകടനവും അതിലുണ്ട്.",
+    "അല്ലാഹുവിന്റെ കൽപനയില്ലാതെ മലക്കുകൾ പ്രവർത്തിക്കുകയോ ഇറങ്ങുകയോ ചെയ്യുന്നില്ല.",
+    "ജോലിയോ മറ്റോ തടസ്സമില്ലെങ്കിൽ, തന്നെ കൂടുതൽ സന്ദർശിക്കാൻ ഒരു സുഹൃത്ത് തന്റെ സുഹൃത്തിനോട് ആവശ്യപ്പെടൽ."
+   ],
+   "backSentences": [
+    "The love of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him, and his longing to see him and to know the revelation he brings with him.",
+    "The recommendation of visiting brothers for the sake of Allah, inviting them to visit, and asking after them when they are late.",
+    "The permissibility of a Muslim's asking his Muslim brother about the reason for his staying away;",
+    "because in it is a sign of love, and in it is an endearment that the Sharia praises.",
+    "The angels do not act and do not come down except by the command of Allah.",
+    "A friend's asking his friend to visit him often, if there is no hindrance of work or other."
+   ],
+   "backTranslation": "The love of the Prophet, peace and blessings of Allah be upon him, for Jibril, peace be upon him, and his longing to see him and to know the revelation he brings with him. The recommendation of visiting brothers for the sake of Allah, inviting them to visit, and asking after them when they are late. The permissibility of a Muslim's asking his Muslim brother about the reason for his staying away; because in it is a sign of love, and in it is an endearment that the Sharia praises. The angels do not act and do not come down except by the command of Allah. A friend's asking his friend to visit him often, if there is no hindrance of work or other.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.malaikah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3039:sharh",
+   "hadith": "3039",
+   "field": "sharh",
+   "ar": "قدم أنس بن مالك الشام، ولجلالة قدره وسعة علمه، استقبله الناس، وهكذا رواية مسلم (قدم الشام) ولكن معناها: تلقيناه في رجوعه حين قدم الشام، وإنما حذف ذكر الرجوع؛ للعلم به؛ لأنهم خرجوا من البصرة للقائه حين قدم من الشام.\nفذكر الراوي -وهو أحد المستقبلين- أنَّه رآه يصلى على حمار، وقد جعل القبلة عن يساره، فسأله عن ذلك، فأخبرهم أنه رأى النبي صلى الله عليه وسلم يفعل ذلك، وأنه لو لم يره يفعل هذا، لم يفعله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3039",
+   "sentences": [
+    "അനസ് ബിൻ മാലിക് ശാമിൽ വന്നു; അദ്ദേഹത്തിന്റെ മഹത്തായ സ്ഥാനവും അറിവിന്റെ വിശാലതയും കാരണം ജനങ്ങൾ അദ്ദേഹത്തെ സ്വീകരിക്കാൻ ചെന്നു; മുസ്‌ലിമിന്റെ റിപ്പോർട്ടും ഇങ്ങനെയാണ് (ശാമിൽ വന്നു), എന്നാൽ അതിന്റെ അർഥം: അദ്ദേഹം ശാമിൽ നിന്ന് വന്നപ്പോൾ മടക്കയാത്രയിൽ ഞങ്ങൾ അദ്ദേഹത്തെ സ്വീകരിച്ചു എന്നാണ്; മടക്കയാത്രയുടെ പരാമർശം ഒഴിവാക്കിയതാണ്;",
+    "അത് അറിയപ്പെട്ടതായതിനാൽ;",
+    "കാരണം അദ്ദേഹം ശാമിൽ നിന്ന് വന്നപ്പോൾ അദ്ദേഹത്തെ കാണാൻ അവർ ബസ്വറയിൽ നിന്ന് പുറപ്പെട്ടിരുന്നു.",
+    "സ്വീകരിക്കാൻ ചെന്നവരിൽ ഒരാളായ നിവേദകൻ, അദ്ദേഹം «يصلى على حمار» എന്നും ഖിബ്‌ലയെ തന്റെ ഇടതുവശത്താക്കിയിരുന്നു എന്നും താൻ കണ്ടതായി പറഞ്ഞു; അതിനെക്കുറിച്ച് അദ്ദേഹത്തോട് ചോദിച്ചപ്പോൾ, നബി ﷺ അങ്ങനെ ചെയ്യുന്നത് താൻ കണ്ടിട്ടുണ്ടെന്നും അദ്ദേഹം ഇത് ചെയ്യുന്നത് കണ്ടിരുന്നില്ലെങ്കിൽ താനിത് ചെയ്യുമായിരുന്നില്ലെന്നും അദ്ദേഹം അവരെ അറിയിച്ചു."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "അനസ് ബിൻ മാലിക് ശാമിൽ വന്നു; അദ്ദേഹത്തിന്റെ മഹത്തായ സ്ഥാനവും അറിവിന്റെ വിശാലതയും കാരണം ജനങ്ങൾ അദ്ദേഹത്തെ സ്വീകരിക്കാൻ ചെന്നു; മുസ്‌ലിമിന്റെ റിപ്പോർട്ടും ഇങ്ങനെയാണ് (ശാമിൽ വന്നു), എന്നാൽ അതിന്റെ അർഥം: അദ്ദേഹം ശാമിൽ നിന്ന് വന്നപ്പോൾ മടക്കയാത്രയിൽ ഞങ്ങൾ അദ്ദേഹത്തെ സ്വീകരിച്ചു എന്നാണ്; മടക്കയാത്രയുടെ പരാമർശം ഒഴിവാക്കിയതാണ്; അത് അറിയപ്പെട്ടതായതിനാൽ; കാരണം അദ്ദേഹം ശാമിൽ നിന്ന് വന്നപ്പോൾ അദ്ദേഹത്തെ കാണാൻ അവർ ബസ്വറയിൽ നിന്ന് പുറപ്പെട്ടിരുന്നു.\n\nസ്വീകരിക്കാൻ ചെന്നവരിൽ ഒരാളായ നിവേദകൻ, അദ്ദേഹം «يصلى على حمار» എന്നും ഖിബ്‌ലയെ തന്റെ ഇടതുവശത്താക്കിയിരുന്നു എന്നും താൻ കണ്ടതായി പറഞ്ഞു; അതിനെക്കുറിച്ച് അദ്ദേഹത്തോട് ചോദിച്ചപ്പോൾ, നബി ﷺ അങ്ങനെ ചെയ്യുന്നത് താൻ കണ്ടിട്ടുണ്ടെന്നും അദ്ദേഹം ഇത് ചെയ്യുന്നത് കണ്ടിരുന്നില്ലെങ്കിൽ താനിത് ചെയ്യുമായിരുന്നില്ലെന്നും അദ്ദേഹം അവരെ അറിയിച്ചു.",
+   "backSentences": [
+    "Anas ibn Malik came to Syria, and because of his high standing and the breadth of his knowledge the people went out to meet him; and so is the narration of Muslim (he came to Syria), but its meaning is: we met him on his return when he came from Syria; mention of the return was only dropped;",
+    "because it is known;",
+    "because they went out from Basra to meet him when he came from Syria.",
+    "So the narrator, who was one of those meeting him, mentioned that he saw him «يصلى على حمار» having put the qiblah on his left, so he asked him about that, and he told them that he had seen the Prophet, peace and blessings of Allah be upon him, doing that, and that if he had not seen him doing this he would not have done it."
+   ],
+   "backTranslation": "Anas ibn Malik came to Syria, and because of his high standing and the breadth of his knowledge the people went out to meet him; and so is the narration of Muslim (he came to Syria), but its meaning is: we met him on his return when he came from Syria; mention of the return was only dropped; because it is known; because they went out from Basra to meet him when he came from Syria. So the narrator, who was one of those meeting him, mentioned that he saw him «يصلى على حمار» having put the qiblah on his left, so he asked him about that, and he told them that he had seen the Prophet, peace and blessings of Allah be upon him, doing that, and that if he had not seen him doing this he would not have done it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يصلى على حمار"
+   ],
+   "keptMore": [
+    {
+     "ar": "يصلى على حمار",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3039:benefits",
+   "hadith": "3039",
+   "field": "benefits",
+   "ar": [
+    "استحباب تلقي المسافر.",
+    "أنَّ قبلة المصلى على الراحلة، حيث توجهت به راحلته.",
+    "جواز صلاة النافلة على الراحلة، في السفر، ولوكان المركوب عليه  حمارا.",
+    "حسن أدب ابن سيرين، ويظهر ذلك في تلطفه في سؤال أنس بن مالك -رضي الله عنه-.",
+    "أفعال النبي -صلى الله عليه وسلم- حجة.",
+    "العمل بالإشارة؛ في قوله: من ذا الجانب.",
+    "طهارة الحمار لأن ملامسته مع التحرز عنه متعذِّرة.",
+    "سؤال الطالب العالم عن مستند فعله، وجواب العالم بالدليل.",
+    "حسن اقتداء الصحابة -رضي الله عنهم- بالنبي -صلى الله عليه وسلم-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3039",
+   "sentences": [
+    "യാത്രക്കാരനെ സ്വീകരിക്കാൻ ചെല്ലൽ അഭികാമ്യമാണ്.",
+    "വാഹനപ്പുറത്ത് നിസ്കരിക്കുന്നവന്റെ ഖിബ്‌ല അവന്റെ വാഹനം തിരിയുന്നിടത്താണ്.",
+    "യാത്രയിൽ വാഹനപ്പുറത്ത് ഐച്ഛിക നിസ്കാരം നിർവഹിക്കൽ അനുവദനീയമാണ്, വാഹനം കഴുതയാണെങ്കിലും.",
+    "ഇബ്‌നു സീരീന്റെ നല്ല മര്യാദ; അനസ് ബിൻ മാലിക് റദിയല്ലാഹു അൻഹുവിനോട് ചോദിക്കുന്നതിലെ സൗമ്യതയിൽ അത് പ്രകടമാണ്.",
+    "നബി ﷺ-യുടെ പ്രവൃത്തികൾ തെളിവാണ്.",
+    "ആംഗ്യം കൊണ്ട് പ്രവർത്തിക്കൽ;",
+    "അദ്ദേഹത്തിന്റെ ഈ വാക്കിൽ: «من ذا الجانب».",
+    "കഴുതയുടെ ശുദ്ധി; കാരണം അതിനെ സ്പർശിക്കുന്നതിൽ നിന്ന് സൂക്ഷിക്കൽ പ്രയാസകരമാണ്.",
+    "വിദ്യാർഥി പണ്ഡിതനോട് അദ്ദേഹത്തിന്റെ പ്രവൃത്തിയുടെ അടിസ്ഥാനത്തെക്കുറിച്ച് ചോദിക്കലും പണ്ഡിതൻ തെളിവ് കൊണ്ട് മറുപടി നൽകലും.",
+    "സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും നബി ﷺ-യെ നന്നായി പിൻപറ്റിയത്."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "text": [
+    "യാത്രക്കാരനെ സ്വീകരിക്കാൻ ചെല്ലൽ അഭികാമ്യമാണ്.",
+    "വാഹനപ്പുറത്ത് നിസ്കരിക്കുന്നവന്റെ ഖിബ്‌ല അവന്റെ വാഹനം തിരിയുന്നിടത്താണ്.",
+    "യാത്രയിൽ വാഹനപ്പുറത്ത് ഐച്ഛിക നിസ്കാരം നിർവഹിക്കൽ അനുവദനീയമാണ്, വാഹനം കഴുതയാണെങ്കിലും.",
+    "ഇബ്‌നു സീരീന്റെ നല്ല മര്യാദ; അനസ് ബിൻ മാലിക് റദിയല്ലാഹു അൻഹുവിനോട് ചോദിക്കുന്നതിലെ സൗമ്യതയിൽ അത് പ്രകടമാണ്.",
+    "നബി ﷺ-യുടെ പ്രവൃത്തികൾ തെളിവാണ്.",
+    "ആംഗ്യം കൊണ്ട് പ്രവർത്തിക്കൽ; അദ്ദേഹത്തിന്റെ ഈ വാക്കിൽ: «من ذا الجانب».",
+    "കഴുതയുടെ ശുദ്ധി; കാരണം അതിനെ സ്പർശിക്കുന്നതിൽ നിന്ന് സൂക്ഷിക്കൽ പ്രയാസകരമാണ്.",
+    "വിദ്യാർഥി പണ്ഡിതനോട് അദ്ദേഹത്തിന്റെ പ്രവൃത്തിയുടെ അടിസ്ഥാനത്തെക്കുറിച്ച് ചോദിക്കലും പണ്ഡിതൻ തെളിവ് കൊണ്ട് മറുപടി നൽകലും.",
+    "സ്വഹാബികൾ റദിയല്ലാഹു അൻഹും നബി ﷺ-യെ നന്നായി പിൻപറ്റിയത്."
+   ],
+   "backSentences": [
+    "The recommendation of going out to meet the traveller.",
+    "That the qiblah of one praying on a mount is wherever his mount turns with him.",
+    "The permissibility of the voluntary prayer on a mount during travel, even if the animal ridden is a donkey.",
+    "The good manners of Ibn Sirin, which show in his gentleness in asking Anas ibn Malik, may Allah be pleased with him.",
+    "The acts of the Prophet, peace and blessings of Allah be upon him, are a proof.",
+    "Acting on a gesture;",
+    "in his saying: «من ذا الجانب».",
+    "The purity of the donkey, because guarding against touching it is impracticable.",
+    "The student's asking the scholar about the basis of his act, and the scholar's answering with the evidence.",
+    "The good following of the Prophet, peace and blessings of Allah be upon him, by the Companions, may Allah be pleased with them."
+   ],
+   "backTranslation": "The recommendation of going out to meet the traveller. That the qiblah of one praying on a mount is wherever his mount turns with him. The permissibility of the voluntary prayer on a mount during travel, even if the animal ridden is a donkey. The good manners of Ibn Sirin, which show in his gentleness in asking Anas ibn Malik, may Allah be pleased with him. The acts of the Prophet, peace and blessings of Allah be upon him, are a proof. Acting on a gesture; in his saying: «من ذا الجانب». The purity of the donkey, because guarding against touching it is impracticable. The student's asking the scholar about the basis of his act, and the scholar's answering with the evidence. The good following of the Prophet, peace and blessings of Allah be upon him, by the Companions, may Allah be pleased with them.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "من ذا الجانب"
+   ],
+   "keptMore": [
+    {
+     "ar": "من ذا الجانب",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3042:benefits",
+   "hadith": "3042",
+   "field": "benefits",
+   "ar": [
+    "وجوب إكرام الضيف.",
+    "يستحب للضيف التخفيف في الزيارة.",
+    "الضيافة ثلاثة أيام من حقوق الأخوة، والزيادة على ذلك صدقة و وزيادة فضل.",
+    "المطلوب من المُضيف أن يُبالغ في إكرام ضيفه في اليوم الأول وليلته، وأما في باقي اليومين فيأتي بما تيسر.",
+    "يكره للمسلم أن ينزل ضيفاً عند أخيه وهو يعلم أنه فقير ليس عنده ما يُضيفه حتى لا يوقعه في الإثم، كالغيبة له والوقيعة فيه، أو يقترض المال من أجل ضيافته.",
+    "التنفير من أكل أموال الصدقات؛ لأنها أوساخ الناس."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3042",
+   "sentences": [
+    "അതിഥിയെ ആദരിക്കൽ നിർബന്ധമാണ്.",
+    "സന്ദർശനം ലഘുവാക്കൽ അതിഥിക്ക് അഭികാമ്യമാണ്.",
+    "«الضيافة ثلاثة أيام» സാഹോദര്യത്തിന്റെ അവകാശങ്ങളിൽ പെട്ടതാണ്; അതിൽ കൂടുതലുള്ളത് ദാനവും അധിക ശ്രേഷ്ഠതയുമാണ്.",
+    "ആതിഥേയനിൽ നിന്ന് ആവശ്യപ്പെടുന്നത് ഒന്നാം ദിവസവും അതിന്റെ രാത്രിയും തന്റെ അതിഥിയെ ആദരിക്കുന്നതിൽ അങ്ങേയറ്റം ശ്രമിക്കലാണ്; ബാക്കി രണ്ട് ദിവസങ്ങളിൽ എളുപ്പമുള്ളത് നൽകാം.",
+    "തന്റെ സഹോദരൻ ദരിദ്രനാണെന്നും ആതിഥ്യമരുളാൻ അയാളുടെ പക്കൽ ഒന്നുമില്ലെന്നും അറിഞ്ഞുകൊണ്ട് ഒരു മുസ്‌ലിം അയാളുടെ അടുക്കൽ അതിഥിയായി ചെല്ലുന്നത് കറാഹത്താണ്; പരദൂഷണം, കുറ്റം പറയൽ പോലുള്ള പാപത്തിൽ അയാളെ വീഴ്ത്താതിരിക്കാനും, ആതിഥ്യത്തിനായി അയാൾ കടം വാങ്ങാതിരിക്കാനും.",
+    "ദാനധനം ഭക്ഷിക്കുന്നതിനോട് വെറുപ്പുണ്ടാക്കൽ;",
+    "കാരണം അത് ജനങ്ങളുടെ അഴുക്കാണ്."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "അതിഥിയെ ആദരിക്കൽ നിർബന്ധമാണ്.",
+    "സന്ദർശനം ലഘുവാക്കൽ അതിഥിക്ക് അഭികാമ്യമാണ്.",
+    "«الضيافة ثلاثة أيام» സാഹോദര്യത്തിന്റെ അവകാശങ്ങളിൽ പെട്ടതാണ്; അതിൽ കൂടുതലുള്ളത് ദാനവും അധിക ശ്രേഷ്ഠതയുമാണ്.",
+    "ആതിഥേയനിൽ നിന്ന് ആവശ്യപ്പെടുന്നത് ഒന്നാം ദിവസവും അതിന്റെ രാത്രിയും തന്റെ അതിഥിയെ ആദരിക്കുന്നതിൽ അങ്ങേയറ്റം ശ്രമിക്കലാണ്; ബാക്കി രണ്ട് ദിവസങ്ങളിൽ എളുപ്പമുള്ളത് നൽകാം.",
+    "തന്റെ സഹോദരൻ ദരിദ്രനാണെന്നും ആതിഥ്യമരുളാൻ അയാളുടെ പക്കൽ ഒന്നുമില്ലെന്നും അറിഞ്ഞുകൊണ്ട് ഒരു മുസ്‌ലിം അയാളുടെ അടുക്കൽ അതിഥിയായി ചെല്ലുന്നത് കറാഹത്താണ്; പരദൂഷണം, കുറ്റം പറയൽ പോലുള്ള പാപത്തിൽ അയാളെ വീഴ്ത്താതിരിക്കാനും, ആതിഥ്യത്തിനായി അയാൾ കടം വാങ്ങാതിരിക്കാനും.",
+    "ദാനധനം ഭക്ഷിക്കുന്നതിനോട് വെറുപ്പുണ്ടാക്കൽ; കാരണം അത് ജനങ്ങളുടെ അഴുക്കാണ്."
+   ],
+   "backSentences": [
+    "The obligation of honouring the guest.",
+    "It is recommended for the guest to keep the visit light.",
+    "«الضيافة ثلاثة أيام» is among the rights of brotherhood, and more than that is charity and additional virtue.",
+    "What is required of the host is to go to great lengths in honouring his guest on the first day and its night, and on the remaining two days he brings what is easy.",
+    "It is disliked for a Muslim to stay as a guest with his brother while he knows that he is poor and has nothing to host him with, lest he cause him to fall into sin, such as backbiting him and speaking ill of him, or borrowing money to host him.",
+    "Making people averse to eating the wealth of charity;",
+    "because it is the dirt of people."
+   ],
+   "backTranslation": "The obligation of honouring the guest. It is recommended for the guest to keep the visit light. «الضيافة ثلاثة أيام» is among the rights of brotherhood, and more than that is charity and additional virtue. What is required of the host is to go to great lengths in honouring his guest on the first day and its night, and on the remaining two days he brings what is easy. It is disliked for a Muslim to stay as a guest with his brother while he knows that he is poor and has nothing to host him with, lest he cause him to fall into sin, such as backbiting him and speaking ill of him, or borrowing money to host him. Making people averse to eating the wealth of charity; because it is the dirt of people.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [
+    "الضيافة ثلاثة أيام"
+   ],
+   "keptMore": [
+    {
+     "ar": "الضيافة ثلاثة أيام",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3043:sharh",
+   "hadith": "3043",
+   "field": "sharh",
+   "ar": "حديث جرير بن عبد الله البجلي رضي الله عنه فيه أنه رضي الله عنه كان في سفر فجعل يخدم رفقته وهم من الأنصار، ومنهم أنس رضي الله عنه وهو أصغر سنًّا منه، فقيل له في ذلك، يعني: كيف تخدمهم وأنت صاحب رسول الله صلى الله عليه وسلم ؟\nفقال: إني رأيت الأنصار تصنع برسول الله -صلى الله عيه وسلم- شيئًا؛ حلفت على نفسي ألا أصحب أحدا منهم إلا خدمته، وهذا من إكرام من يكرم النبي صلى الله عليه وسلم ، فإكرام أصحاب الرجل إكرام للرجل، واحترامهم احترام له، ولهذا جعل رضي الله عنه إكرام هؤلاء من إكرام النبي صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3043",
+   "sentences": [
+    "ജരീർ ബിൻ അബ്ദില്ല അൽബജലി റദിയല്ലാഹു അൻഹുവിന്റെ ഹദീഥിൽ ഇങ്ങനെയുണ്ട്: അദ്ദേഹം റദിയല്ലാഹു അൻഹു ഒരു യാത്രയിലായിരുന്നു; അൻസ്വാറുകളിൽ പെട്ട തന്റെ സഹയാത്രികർക്ക് അദ്ദേഹം സേവനം ചെയ്യാൻ തുടങ്ങി; അവരിൽ തന്നെക്കാൾ പ്രായം കുറഞ്ഞ അനസ് റദിയല്ലാഹു അൻഹുവും ഉണ്ടായിരുന്നു; അതിനെക്കുറിച്ച് അദ്ദേഹത്തോട് ചോദിക്കപ്പെട്ടു, അതായത്: അല്ലാഹുവിന്റെ റസൂൽ ﷺ-യുടെ സഹചാരിയായിരിക്കെ നിങ്ങൾ എങ്ങനെ അവർക്ക് സേവനം ചെയ്യുന്നു?",
+    "അദ്ദേഹം പറഞ്ഞു: ഞാൻ «رأيت الأنصار تصنع برسول الله -صلى الله» അലൈഹി വസല്ലം, ഒരു കാര്യം;",
+    "ഞാൻ സത്യം ചെയ്തു: «على نفسي ألا أصحب أحدا منهم إلا خدمته»; നബി ﷺ-യെ ആദരിക്കുന്നവരെ ആദരിക്കുന്നതിൽ പെട്ടതാണിത്; കാരണം ഒരാളുടെ സഹചാരികളെ ആദരിക്കൽ ആ വ്യക്തിയെ ആദരിക്കലാണ്; അവരെ ബഹുമാനിക്കൽ അദ്ദേഹത്തെ ബഹുമാനിക്കലാണ്; അതുകൊണ്ടാണ് അദ്ദേഹം റദിയല്ലാഹു അൻഹു ഇവരെ ആദരിക്കുന്നത് നബി ﷺ-യെ ആദരിക്കുന്നതിന്റെ ഭാഗമാക്കിയത്."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "ജരീർ ബിൻ അബ്ദില്ല അൽബജലി റദിയല്ലാഹു അൻഹുവിന്റെ ഹദീഥിൽ ഇങ്ങനെയുണ്ട്: അദ്ദേഹം റദിയല്ലാഹു അൻഹു ഒരു യാത്രയിലായിരുന്നു; അൻസ്വാറുകളിൽ പെട്ട തന്റെ സഹയാത്രികർക്ക് അദ്ദേഹം സേവനം ചെയ്യാൻ തുടങ്ങി; അവരിൽ തന്നെക്കാൾ പ്രായം കുറഞ്ഞ അനസ് റദിയല്ലാഹു അൻഹുവും ഉണ്ടായിരുന്നു; അതിനെക്കുറിച്ച് അദ്ദേഹത്തോട് ചോദിക്കപ്പെട്ടു, അതായത്: അല്ലാഹുവിന്റെ റസൂൽ ﷺ-യുടെ സഹചാരിയായിരിക്കെ നിങ്ങൾ എങ്ങനെ അവർക്ക് സേവനം ചെയ്യുന്നു?\n\nഅദ്ദേഹം പറഞ്ഞു: ഞാൻ «رأيت الأنصار تصنع برسول الله -صلى الله» അലൈഹി വസല്ലം, ഒരു കാര്യം; ഞാൻ സത്യം ചെയ്തു: «على نفسي ألا أصحب أحدا منهم إلا خدمته»; നബി ﷺ-യെ ആദരിക്കുന്നവരെ ആദരിക്കുന്നതിൽ പെട്ടതാണിത്; കാരണം ഒരാളുടെ സഹചാരികളെ ആദരിക്കൽ ആ വ്യക്തിയെ ആദരിക്കലാണ്; അവരെ ബഹുമാനിക്കൽ അദ്ദേഹത്തെ ബഹുമാനിക്കലാണ്; അതുകൊണ്ടാണ് അദ്ദേഹം റദിയല്ലാഹു അൻഹു ഇവരെ ആദരിക്കുന്നത് നബി ﷺ-യെ ആദരിക്കുന്നതിന്റെ ഭാഗമാക്കിയത്.",
+   "backSentences": [
+    "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, has in it that he, may Allah be pleased with him, was on a journey and began to serve his companions, who were of the Ansar, among them Anas, may Allah be pleased with him, who was younger than him; so it was said to him about that, meaning: how can you serve them while you are a Companion of the Messenger of Allah, peace and blessings of Allah be upon him?",
+    "So he said: I «رأيت الأنصار تصنع برسول الله -صلى الله» [the rest of the blessing formula], something;",
+    "I swore «على نفسي ألا أصحب أحدا منهم إلا خدمته», and this is part of honouring the one who honours the Prophet, peace and blessings of Allah be upon him, for honouring a man's companions is honouring the man, and respecting them is respecting him; and for this he, may Allah be pleased with him, made honouring these people part of honouring the Prophet, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "The hadith of Jarir ibn Abdullah al-Bajali, may Allah be pleased with him, has in it that he, may Allah be pleased with him, was on a journey and began to serve his companions, who were of the Ansar, among them Anas, may Allah be pleased with him, who was younger than him; so it was said to him about that, meaning: how can you serve them while you are a Companion of the Messenger of Allah, peace and blessings of Allah be upon him? So he said: I «رأيت الأنصار تصنع برسول الله -صلى الله» [the rest of the blessing formula], something; I swore «على نفسي ألا أصحب أحدا منهم إلا خدمته», and this is part of honouring the one who honours the Prophet, peace and blessings of Allah be upon him, for honouring a man's companions is honouring the man, and respecting them is respecting him; and for this he, may Allah be pleased with him, made honouring these people part of honouring the Prophet, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "رأيت الأنصار تصنع برسول الله -صلى الله",
+    "على نفسي ألا أصحب أحدا منهم إلا خدمته"
+   ],
+   "keptMore": [
+    {
+     "ar": "على نفسي ألا أصحب أحدا منهم إلا خدمته",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3043:benefits",
+   "hadith": "3043",
+   "field": "benefits",
+   "ar": [
+    "تواضع صحابة رسول الله -صلى الله عليه وسلم- وفضلهم.",
+    "توقير الكبير واحترامه.",
+    "فضائل الأنصار وسبقهم وخدمتهم لرسول الله -صلى الله عليه وسلم-.",
+    "تواضع جرير -رضي الله عنه- وفضيلته، وإكرامه للنبيّ -صلى الله عليه وسلم- وإحسانه إلى من انتسب إلى قومٍ أحسنوا إليه مع أن جرير كان سيدًا في قومه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3043",
+   "sentences": [
+    "അല്ലാഹുവിന്റെ റസൂൽ ﷺ-യുടെ സഹചാരികളുടെ വിനയവും ശ്രേഷ്ഠതയും.",
+    "മുതിർന്നവരെ ആദരിക്കലും ബഹുമാനിക്കലും.",
+    "അൻസ്വാറുകളുടെ ശ്രേഷ്ഠതകളും അവരുടെ മുൻഗണനയും അല്ലാഹുവിന്റെ റസൂൽ ﷺ-ക്ക് അവർ ചെയ്ത സേവനവും.",
+    "ജരീർ റദിയല്ലാഹു അൻഹുവിന്റെ വിനയവും ശ്രേഷ്ഠതയും, നബി ﷺ-യോടുള്ള അദ്ദേഹത്തിന്റെ ആദരവും, തനിക്ക് നന്മ ചെയ്ത ഒരു ജനതയിലേക്ക് ചേർക്കപ്പെടുന്നവരോടുള്ള അദ്ദേഹത്തിന്റെ നന്മയും; ജരീർ തന്റെ ജനതയിൽ ഒരു നേതാവായിരുന്നിട്ടും."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "അല്ലാഹുവിന്റെ റസൂൽ ﷺ-യുടെ സഹചാരികളുടെ വിനയവും ശ്രേഷ്ഠതയും.",
+    "മുതിർന്നവരെ ആദരിക്കലും ബഹുമാനിക്കലും.",
+    "അൻസ്വാറുകളുടെ ശ്രേഷ്ഠതകളും അവരുടെ മുൻഗണനയും അല്ലാഹുവിന്റെ റസൂൽ ﷺ-ക്ക് അവർ ചെയ്ത സേവനവും.",
+    "ജരീർ റദിയല്ലാഹു അൻഹുവിന്റെ വിനയവും ശ്രേഷ്ഠതയും, നബി ﷺ-യോടുള്ള അദ്ദേഹത്തിന്റെ ആദരവും, തനിക്ക് നന്മ ചെയ്ത ഒരു ജനതയിലേക്ക് ചേർക്കപ്പെടുന്നവരോടുള്ള അദ്ദേഹത്തിന്റെ നന്മയും; ജരീർ തന്റെ ജനതയിൽ ഒരു നേതാവായിരുന്നിട്ടും."
+   ],
+   "backSentences": [
+    "The humility of the Companions of the Messenger of Allah, peace and blessings of Allah be upon him, and their merit.",
+    "Revering and respecting the elder.",
+    "The merits of the Ansar, their precedence and their service to the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "The humility of Jarir, may Allah be pleased with him, his merit, his honouring of the Prophet, peace and blessings of Allah be upon him, and his kindness to those who belonged to a people who had been kind to him, although Jarir was a chief among his people."
+   ],
+   "backTranslation": "The humility of the Companions of the Messenger of Allah, peace and blessings of Allah be upon him, and their merit. Revering and respecting the elder. The merits of the Ansar, their precedence and their service to the Messenger of Allah, peace and blessings of Allah be upon him. The humility of Jarir, may Allah be pleased with him, his merit, his honouring of the Prophet, peace and blessings of Allah be upon him, and his kindness to those who belonged to a people who had been kind to him, although Jarir was a chief among his people.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -1936,6 +2478,10 @@
   {
    "id": "3020:benefits",
    "reason": "Benefit 2 quotes «كان ذلك إذا طاف الطواف الأول» (Sahih Muslim), a hadith with no number in our data: decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3042:sharh",
+   "reason": "Sentence 4 quotes «ولا يحل له أن يقيم عنده حتى يؤثمه», Muslim's wording of the hadith's second narration, not word for word the narration in our data (two words changed): it is neither the hadith's own words (nearOwn) nor another hadith with a number; decision 37: left out, never translated. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
