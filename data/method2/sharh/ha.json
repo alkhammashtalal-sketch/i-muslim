@@ -1,0 +1,151 @@
+{
+ "lang": "ha",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Hausa by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Hausa has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Opus 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 671,
+  "rows": 1342
+ },
+ "rows": [
+  {
+   "id": "2952:sharh",
+   "hadith": "2952",
+   "field": "sharh",
+   "ar": "سئل النبي صلى الله عليه وسلم عن شرب البتع الذي هو نبيذ العسل، فأتى صلى الله عليه وسلم بجواب عام شامل، مفاده أنه لا عبرة باختلاف الأسماء، ما دام المعنى واحداً، والحقيقة واحدة.\nفكل شراب أسكر، فهو خمر محرَّم، من أي نوع أخذ.\nوهو من جوامع كَلِمه صلى الله عليه وسلم وحسن بيانه عن ربه، ولهذا جاء من العلم في مدة بعثته بما يسعد البشرية في الدنيا والآخرة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2952",
+   "sentences": [
+    "An tambayi Annabi tsira da amincin Allah su tabbata agare shi game da shan al-bit'u, wanda shi ne abin sha na zuma, sai ya kawo, tsira da amincin Allah su tabbata agare shi, amsa gamammiya mai game komai, ma'anarta ita ce bambancin sunaye ba shi da wani tasiri matuƙar ma'ana ɗaya ce, kuma haƙiƙa ɗaya ce.",
+    "«فكل شراب أسكر», giya ce haramtacciya, daga kowane irin abu aka yi ta.",
+    "Kuma wannan yana daga cikin taƙaitattun maganganunsa masu faɗin ma'ana, tsira da amincin Allah su tabbata agare shi, da kyakkyawan bayaninsa daga Ubangijinsa, saboda haka a lokacin aikensa ya zo da ilimin da ke sa ɗan Adam farin ciki a duniya da Lahira."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "An tambayi Annabi tsira da amincin Allah su tabbata agare shi game da shan al-bit'u, wanda shi ne abin sha na zuma, sai ya kawo, tsira da amincin Allah su tabbata agare shi, amsa gamammiya mai game komai, ma'anarta ita ce bambancin sunaye ba shi da wani tasiri matuƙar ma'ana ɗaya ce, kuma haƙiƙa ɗaya ce.\n\n«فكل شراب أسكر», giya ce haramtacciya, daga kowane irin abu aka yi ta.\n\nKuma wannan yana daga cikin taƙaitattun maganganunsa masu faɗin ma'ana, tsira da amincin Allah su tabbata agare shi, da kyakkyawan bayaninsa daga Ubangijinsa, saboda haka a lokacin aikensa ya zo da ilimin da ke sa ɗan Adam farin ciki a duniya da Lahira.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, was asked about drinking al-bit', which is a drink of honey, and he, peace and blessings of Allah be upon him, gave a general, all-embracing answer, whose meaning is that the difference of names has no weight as long as the meaning is one and the reality is one.",
+    "«فكل شراب أسكر», it is forbidden wine, from whatever kind it is made.",
+    "And this is among his concise words of wide meaning, peace and blessings of Allah be upon him, and his fine explanation from his Lord, and for this in the time of his mission he brought knowledge that makes mankind happy in this world and the Hereafter."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, was asked about drinking al-bit', which is a drink of honey, and he, peace and blessings of Allah be upon him, gave a general, all-embracing answer, whose meaning is that the difference of names has no weight as long as the meaning is one and the reality is one. «فكل شراب أسكر», it is forbidden wine, from whatever kind it is made. And this is among his concise words of wide meaning, peace and blessings of Allah be upon him, and his fine explanation from his Lord, and for this in the time of his mission he brought knowledge that makes mankind happy in this world and the Hereafter.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.dunya",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فكل شراب أسكر"
+   ],
+   "keptMore": [
+    {
+     "ar": "فكل شراب أسكر",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "2952:benefits",
+   "hadith": "2952",
+   "field": "benefits",
+   "ar": [
+    "تعليق الحرمة على الإسكار، فكل مسكر حرام، ويجب على من تناوله حد الخمر ولو كان القدر الذي أخذه لا يسكر.",
+    "أن المفتي يجيب السائل بزيادة عن ما سأل عنه إذا كان ذلك مما يحتاج إليه السائل",
+    "أنه لا فرق بين قليل المسكر وكثيره في التحريم.",
+    "تحريم ما يسكر ولو لم يكن شرابا, فيدخل في ذلك الحشيشة وغيرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2952",
+   "sentences": [
+    "Rataya haramci a kan sanya maye, don haka duk abin da ke sanya maye haramun ne, kuma haddin giya ya wajaba a kan wanda ya sha shi koda gwargwadon da ya sha ba ya sanya maye.",
+    "Mai fatawa yana amsa wa mai tambaya fiye da abin da ya tambaya idan hakan yana daga abin da mai tambayar yake bukata",
+    "Babu bambanci tsakanin kaɗan da yawan abin da ke sanya maye a cikin haramci.",
+    "Haramcin abin da ke sanya maye koda ba abin sha ba ne, don haka wiwi da makamantansa suna shiga cikin wannan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Rataya haramci a kan sanya maye, don haka duk abin da ke sanya maye haramun ne, kuma haddin giya ya wajaba a kan wanda ya sha shi koda gwargwadon da ya sha ba ya sanya maye.",
+    "Mai fatawa yana amsa wa mai tambaya fiye da abin da ya tambaya idan hakan yana daga abin da mai tambayar yake bukata",
+    "Babu bambanci tsakanin kaɗan da yawan abin da ke sanya maye a cikin haramci.",
+    "Haramcin abin da ke sanya maye koda ba abin sha ba ne, don haka wiwi da makamantansa suna shiga cikin wannan."
+   ],
+   "backSentences": [
+    "Prohibition is tied to intoxication, so everything that intoxicates is forbidden, and the legal punishment for wine is obligatory on whoever consumed it even if the amount he took does not intoxicate.",
+    "That the mufti answers the questioner with more than what he asked if it is something the questioner needs",
+    "That in prohibition there is no difference between a little and a lot of what intoxicates.",
+    "The prohibition of what intoxicates even if it is not a drink, so hashish and the like are included in that."
+   ],
+   "backTranslation": "Prohibition is tied to intoxication, so everything that intoxicates is forbidden, and the legal punishment for wine is obligatory on whoever consumed it even if the amount he took does not intoxicate. That the mufti answers the questioner with more than what he asked if it is something the questioner needs That in prohibition there is no difference between a little and a lot of what intoxicates. The prohibition of what intoxicates even if it is not a drink, so hashish and the like are included in that.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "2979:sharh",
+   "hadith": "2979",
+   "field": "sharh",
+   "ar": "كان كعب بن مالك الأنصاري رضي الله عنه أحد الثلاثة الذين خُلِّفُوا عن غزوة تبوك بلا نفاق ولا عذر، فلما رجع النبي صلى الله عليه وسلم من تلك الغزوة، هجرهم، وأمر أصحابه بهجرهم، ومازالوا مهجورين، حتى نزلت توبتهم ورضي الله عنهم، فرضي الرسول والصحابة، فكان من شدة فرح كعب برضا الله عنه وقبول توبته أن أراد أن يتصدق بكل ماله لوجه الله تعالى ، فأرشده النبي صلى الله عليه وسلم إلى غير ذلك بأن يمسك بعض ماله، فالله تعالى لما علم صدق نيته وحسن توبته، غفر له ذنبه، وتجاوز عنه، ولو لم يفعل هذا، فالله لا يكلف نفساً إلا وسعها، وقد أنفق بعض ماله، فرحا برضا الله تعالى ، وليجد ثوابه مُدَّخراً عنده وأبقى بعضه، ليقوم بمصالحه ونفقاته الواجبة من مؤونة نفسه، ومؤونة من يعول، والله رؤوف بعباده.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/2979",
+   "sentences": [
+    "Ka'abu ɗan Malik al-Ansari Allah Ya yarda da shi ya kasance ɗaya daga cikin mutum ukun da suka saura a baya daga yaƙin Tabuka ba tare da munafunci ba kuma ba tare da uzuri ba; lokacin da Annabi tsira da amincin Allah su tabbata agare shi ya dawo daga wannan yaƙin, ya ƙauracewa musu, ya kuma umarci sahabbansa da su ƙauracewa musu, suka ci gaba da kasancewa an ƙaurace musu har tubansu ya sauka kuma Allah Ya yarda da su, sai Manzo da Sahabbai suka yarda; daga tsananin farin cikin Ka'abu da yardar Allah gare shi da karɓar tubansa, sai ya so ya yi sadaka da dukkan dukiyarsa don neman yardar Allah Maɗaukakin sarki, sai Annabi tsira da amincin Allah su tabbata agare shi ya shiryar da shi zuwa ga waninsa, wato ya «يمسك بعض ماله»; Allah Maɗaukakin sarki lokacin da Ya san gaskiyar niyyarsa da kyawun tubansa, Ya gafarta masa zunubinsa, Ya kuma yafe masa, koda bai aikata wannan ba, domin Allah ba Ya ɗora wa rai sai abin da take iyawa; kuma ya ciyar da wani ɓangare na dukiyarsa saboda farin ciki da yardar Allah Maɗaukakin sarki, kuma domin ya sami ladansa a ajiye a wurinsa, ya kuma bar wani ɓangare don ya tsaya da bukatunsa da ciyarwarsa ta wajibi ta abincin kansa da na waɗanda yake ɗauka; kuma Allah Mai tausayi ne ga bayinsa."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ka'abu ɗan Malik al-Ansari Allah Ya yarda da shi ya kasance ɗaya daga cikin mutum ukun da suka saura a baya daga yaƙin Tabuka ba tare da munafunci ba kuma ba tare da uzuri ba; lokacin da Annabi tsira da amincin Allah su tabbata agare shi ya dawo daga wannan yaƙin, ya ƙauracewa musu, ya kuma umarci sahabbansa da su ƙauracewa musu, suka ci gaba da kasancewa an ƙaurace musu har tubansu ya sauka kuma Allah Ya yarda da su, sai Manzo da Sahabbai suka yarda; daga tsananin farin cikin Ka'abu da yardar Allah gare shi da karɓar tubansa, sai ya so ya yi sadaka da dukkan dukiyarsa don neman yardar Allah Maɗaukakin sarki, sai Annabi tsira da amincin Allah su tabbata agare shi ya shiryar da shi zuwa ga waninsa, wato ya «يمسك بعض ماله»; Allah Maɗaukakin sarki lokacin da Ya san gaskiyar niyyarsa da kyawun tubansa, Ya gafarta masa zunubinsa, Ya kuma yafe masa, koda bai aikata wannan ba, domin Allah ba Ya ɗora wa rai sai abin da take iyawa; kuma ya ciyar da wani ɓangare na dukiyarsa saboda farin ciki da yardar Allah Maɗaukakin sarki, kuma domin ya sami ladansa a ajiye a wurinsa, ya kuma bar wani ɓangare don ya tsaya da bukatunsa da ciyarwarsa ta wajibi ta abincin kansa da na waɗanda yake ɗauka; kuma Allah Mai tausayi ne ga bayinsa.",
+   "backSentences": [
+    "Ka'b ibn Malik al-Ansari, may Allah be pleased with him, was one of the three who stayed behind from the expedition of Tabuk without hypocrisy and without excuse; when the Prophet, peace and blessings of Allah be upon him, returned from that expedition he shunned them and ordered his Companions to shun them, and they remained shunned until their repentance was sent down and Allah was pleased with them, so the Messenger and the Companions were pleased; and from the intensity of Ka'b's joy at Allah's pleasure with him and the acceptance of his repentance, he wanted to give all his wealth in charity for the sake of Allah the Exalted, so the Prophet, peace and blessings of Allah be upon him, guided him to something else, that he should «يمسك بعض ماله»; and Allah the Exalted, when He knew the truthfulness of his intention and the goodness of his repentance, forgave him his sin and pardoned him even if he had not done this, for Allah does not burden a soul beyond its capacity; and he spent part of his wealth out of joy at the pleasure of Allah the Exalted, and so that he would find its reward stored with Him, and he kept part of it to see to his needs and his obligatory expenses, his own provision and the provision of those he supports; and Allah is Kind to His servants."
+   ],
+   "backTranslation": "Ka'b ibn Malik al-Ansari, may Allah be pleased with him, was one of the three who stayed behind from the expedition of Tabuk without hypocrisy and without excuse; when the Prophet, peace and blessings of Allah be upon him, returned from that expedition he shunned them and ordered his Companions to shun them, and they remained shunned until their repentance was sent down and Allah was pleased with them, so the Messenger and the Companions were pleased; and from the intensity of Ka'b's joy at Allah's pleasure with him and the acceptance of his repentance, he wanted to give all his wealth in charity for the sake of Allah the Exalted, so the Prophet, peace and blessings of Allah be upon him, guided him to something else, that he should «يمسك بعض ماله»; and Allah the Exalted, when He knew the truthfulness of his intention and the goodness of his repentance, forgave him his sin and pardoned him even if he had not done this, for Allah does not burden a soul beyond its capacity; and he spent part of his wealth out of joy at the pleasure of Allah the Exalted, and so that he would find its reward stored with Him, and he kept part of it to see to his needs and his obligatory expenses, his own provision and the provision of those he supports; and Allah is Kind to His servants.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "يمسك بعض ماله"
+   ],
+   "keptMore": [
+    {
+     "ar": "يمسك بعض ماله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": [
+  {
+   "id": "2979:benefits",
+   "reason": "Benefit 2 (sentence 3) quotes «ابدأ بنفسك ثم بمن تعول», a hadith with no number in our data (the checker finds it in no HadeethEnc Arabic text): decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  }
+ ]
+}
