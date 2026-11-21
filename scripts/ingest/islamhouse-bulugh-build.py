@@ -50,6 +50,33 @@ def sections_fa(lines):
     return ar, tr
 
 
+# Independent review (Claude Opus 5.5, 21 Nov 2026; relay/w1/0072-review-queue/bulugh-1.3.1/review.md): the 80% letter
+# cover alone took six short hadiths into a section that shares only their isnad («عن أبي هريرة قال قال رسول الله …»):
+# 11252, 64718, 66036, 66179, 65668, 66145. So the hadith's own words (its matn: inside «…», else after the last «قال:»)
+# must also stand in the section, at least half of its content words (66179 «تهادوا تحابوا»: two words, both absent).
+STOPW = None
+
+
+def matn_share(app_text, section):
+    global STOPW
+    if STOPW is None:
+        STOPW = {R.norm(w) for w in 'عن قال قالت رسول الله صلى عليه وسلم رضي عنه عنها عنهما النبي ان أن في من على إلى ما لا و'.split()}
+    m = re.search(r'[«"“](.+)[»"”]', app_text, re.S)
+    t = m.group(1) if m and len(m.group(1)) > 15 else re.split(r'قال[ت]?\s*:', app_text)[-1]
+    mt = [w for w in (R.norm(x) for x in t.split()) if w and w not in STOPW]
+    if not mt:
+        return 1.0
+    sec = {R.norm(x) for x in section.split()}
+    return sum(1 for w in mt if w in sec) / len(mt)
+
+
+# Read and left out by the review, each with its reason: the section is the same hadith only in part.
+REVIEW_OUT = {
+    '58073': "the app's narration adds «وبنى بها وهو حلال، وماتت بسرف», which the section (846) does not have, and the section adds Maymuna's own contrary report",
+    '10604': "the app's hadith (Uqba ibn Amir) is a narration inside section 136 («وله عن عقبة…»), whose translation leads with another hadith (Abu Said al-Khudri)",
+    '11251': "the app's hadith («من حافظ على أربع قبل الظهر…») is a narration at the end of section 284 («وللخمسة عنها…»), whose translation leads with another hadith («من صلى اثنتي عشرة ركعة…»)",
+}
+
 ODD = re.compile(r'[Ͱ-Ͽ∃∉∈⇓⊇∩⎝⎠⎞⌠⎟⎜⎮]')
 
 if __name__ == '__main__':
@@ -67,12 +94,18 @@ if __name__ == '__main__':
     for r in app:
         a = R.norm(r['text'])
         votes = Counter(n for sh in R.shingles(a) for n in index.get(sh, ()))
-        sc = sorted(((R.cover(a, an[n]), n) for n, _ in votes.most_common(6)), reverse=True)
+        # the review: most_common(6) broke ties in the order Python's per-run string hashing gave the shingles, so a run
+        # could miss the right section (5351, 58093 in one run, 11232, 5375 in another); ties now by number, and twelve
+        sc = sorted(((R.cover(a, an[n]), n) for n, _ in sorted(votes.items(), key=lambda x: (-x[1], x[0]))[:12]), reverse=True)
         if not sc or sc[0][0] < 0.8:
             why['no section with its Arabic'] += 1; continue
         if len(sc) > 1 and sc[1][0] >= 0.8 and an[sc[1][1]] != an[sc[0][1]]:
             why['two sections with its Arabic'] += 1; continue
         n = sc[0][1]
+        if matn_share(r['text'], ar[n]) < 0.5:
+            why['its matn is not in the section (the isnad alone matched)'] += 1; continue
+        if r['id'] in REVIEW_OUT:
+            why['left out by the review (the section is the same hadith only in part)'] += 1; continue
         if n not in tr:
             why['no translation of that number'] += 1; continue
         text = '\n'.join(x for x in tr[n]['lines'] if x.strip()).strip()
