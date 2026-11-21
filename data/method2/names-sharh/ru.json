@@ -27497,15 +27497,31 @@
      "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
      "ref": "ص16",
      "url": "https://shamela.ws/book/8874/20#p3",
-     "tr": "Это то, что мы избрали путём изучения: восемьдесят одно имя в Книге Аллаха Всевышнего и восемнадцать имён в Сунне Посланника Аллаха, мир ему и благословение",
-     "quotes": [],
-     "back": "This is what we have chosen by tracing: eighty-one names in the Book of Allah the Exalted and eighteen names in the Sunnah of the Messenger of Allah, peace and blessings be upon him",
-     "mark": "machine",
-     "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "tr": "«В такой последовательности я расположил восемьдесят одно имя из писания Всевышнего Аллаха и восемнадцать имен из Сунны посланника Аллаха, мир ему и благословение Аллаха.»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "В такой последовательности я расположил восемьдесят одно имя из писания Всевышнего Аллаха и восемнадцать имен из Сунны посланника Аллаха, мир ему и благословение Аллаха.",
+       "source": "qawaid:289735",
+       "translator": "IslamHouse 289735: Кулиев Эльмир"
+      }
+     ],
+     "mark": "human",
+     "label": "ترجمة بشرية",
+     "translator": "IslamHouse 289735: Кулиев Эльмир",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "This is what we chose by tracing: eighty-one names in the Book of Allah, the Exalted, and eighteen names in the Sunnah of the Messenger of Allah, peace and blessings be upon him"
+     "reviewer": "a human translation (IslamHouse), taken as it is",
+     "machineTr": "Это то, что мы избрали путём изучения: восемьдесят одно имя в Книге Аллаха Всевышнего и восемнадцать имён в Сунне Посланника Аллаха, мир ему и благословение",
+     "machineQuotes": [],
+     "human": {
+      "kind": "islamhouse",
+      "id": 289735,
+      "title": "Идеальные правила к прекрасным Именам и Атрибутам Аллаха",
+      "translator": "Кулиев Эльмир",
+      "year": "2010 (1431 H)",
+      "url": "https://islamhouse.com/ru/books/289735/",
+      "file": "qawaid-ru-289735/book.txt"
+     }
     },
     {
      "id": "name-96.deep.5",
@@ -27525,8 +27541,26 @@
       "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
       "ref": "ص16",
       "url": "https://shamela.ws/book/8874/20#p3",
-      "tr": "Это то, что мы избрали путём изучения: восемьдесят одно имя в Книге Аллаха Всевышнего и восемнадцать имён в Сунне Посланника Аллаха, мир ему и благословение",
-      "quotes": []
+      "tr": "«В такой последовательности я расположил восемьдесят одно имя из писания Всевышнего Аллаха и восемнадцать имен из Сунны посланника Аллаха, мир ему и благословение Аллаха.»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "В такой последовательности я расположил восемьдесят одно имя из писания Всевышнего Аллаха и восемнадцать имен из Сунны посланника Аллаха, мир ему и благословение Аллаха.",
+        "source": "qawaid:289735",
+        "translator": "IslamHouse 289735: Кулиев Эльмир"
+       }
+      ],
+      "machineTr": "Это то, что мы избрали путём изучения: восемьдесят одно имя в Книге Аллаха Всевышнего и восемнадцать имён в Сунне Посланника Аллаха, мир ему и благословение",
+      "machineQuotes": [],
+      "human": {
+       "kind": "islamhouse",
+       "id": 289735,
+       "title": "Идеальные правила к прекрасным Именам и Атрибутам Аллаха",
+       "translator": "Кулиев Эльмир",
+       "year": "2010 (1431 H)",
+       "url": "https://islamhouse.com/ru/books/289735/",
+       "file": "qawaid-ru-289735/book.txt"
+      }
      },
      "back": "The name As-Sittir is not in the list Ibn ʿUthaymin counted, but it is established by an authentic hadith.",
      "mark": "machine",
@@ -27586,8 +27620,22 @@
      "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
      "ref": "ص16",
      "url": "https://shamela.ws/book/8874/20#p3",
-     "tr": "И хотя у нас есть колебание насчёт включения (Аль-Хафий), потому что оно приходит лишь ограниченным в словах Всевышнего об Ибрахиме: «Воистину, Он был ко мне благосклонен»",
+     "tr": "«При этом я сомневался, следует ли относить к прекрасным именам Аллаха имя “аль-Хафи” (Радушный, Снисходительный), потому что в Священном Коране этот эпитет связан с пророком Ибрахимом. Он сказал: «Мир тебе! Я буду просить Господа моего ниспослать тебе прощение, так как Он снисходителен ко мне».»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "При этом я сомневался, следует ли относить к прекрасным именам Аллаха имя “аль-Хафи” (Радушный, Снисходительный), потому что в Священном Коране этот эпитет связан с пророком Ибрахимом. Он сказал: «Мир тебе! Я буду просить Господа моего ниспослать тебе прощение, так как Он снисходителен ко мне».",
+       "source": "qawaid:289735",
+       "translator": "IslamHouse 289735: Кулиев Эльмир"
+      }
+     ],
+     "mark": "human",
+     "label": "ترجمة بشرية",
+     "translator": "IslamHouse 289735: Кулиев Эльмир",
+     "status": "reviewed",
+     "reviewer": "a human translation (IslamHouse), taken as it is",
+     "machineTr": "И хотя у нас есть колебание насчёт включения (Аль-Хафий), потому что оно приходит лишь ограниченным в словах Всевышнего об Ибрахиме: «Воистину, Он был ко мне благосклонен»",
+     "machineQuotes": [
       {
        "kind": "human",
        "text": "Воистину, Он был ко мне благосклонен",
@@ -27596,13 +27644,15 @@
        "span": true
       }
      ],
-     "back": "And though we hesitate to include (Al-Hafiyy), because it comes only qualified, in the words of the Exalted about Ibrahim: «Indeed, He has been ever gracious to me»",
-     "mark": "machine",
-     "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "And although we hesitate to include (Al-Hafiyy), because it comes only restricted in the words of the Exalted about Ibrahim: Indeed, He was gracious to me"
+     "human": {
+      "kind": "islamhouse",
+      "id": 289735,
+      "title": "Идеальные правила к прекрасным Именам и Атрибутам Аллаха",
+      "translator": "Кулиев Эльмир",
+      "year": "2010 (1431 H)",
+      "url": "https://islamhouse.com/ru/books/289735/",
+      "file": "qawaid-ru-289735/book.txt"
+     }
     },
     {
      "id": "name-97.meaning.1",
@@ -27857,15 +27907,31 @@
      "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
      "ref": "ص16",
      "url": "https://shamela.ws/book/8874/20#p3",
-     "tr": "И так же (Аль-Мухсин), потому что мы не ознакомились с его передатчиками у ат-Табарани, а Шейх аль-Ислам упомянул его среди имён",
-     "quotes": [],
-     "back": "And likewise (Al-Muhsin), because we have not come across its narrators in at-Tabarani, and Shaykh al-Islam mentioned it among the names",
-     "mark": "machine",
-     "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "tr": "«Я также колебался в связи с именем “аль-Мухсин” (Добродетельный), потому что не нашел соответствующий хадис в сборнике ат-Табарани, однако шейх-уль-ислам Ибн Теймийя упоминал это имя наряду с другими.»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Я также колебался в связи с именем “аль-Мухсин” (Добродетельный), потому что не нашел соответствующий хадис в сборнике ат-Табарани, однако шейх-уль-ислам Ибн Теймийя упоминал это имя наряду с другими.",
+       "source": "qawaid:289735",
+       "translator": "IslamHouse 289735: Кулиев Эльмир"
+      }
+     ],
+     "mark": "human",
+     "label": "ترجمة بشرية",
+     "translator": "IslamHouse 289735: Кулиев Эльмир",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ru), 2026-11-19",
-     "translatorBack": "And likewise (Al-Muhsin), because we did not look into its narrators in at-Tabarani, and Shaykh al-Islam mentioned it among the names"
+     "reviewer": "a human translation (IslamHouse), taken as it is",
+     "machineTr": "И так же (Аль-Мухсин), потому что мы не ознакомились с его передатчиками у ат-Табарани, а Шейх аль-Ислам упомянул его среди имён",
+     "machineQuotes": [],
+     "human": {
+      "kind": "islamhouse",
+      "id": 289735,
+      "title": "Идеальные правила к прекрасным Именам и Атрибутам Аллаха",
+      "translator": "Кулиев Эльмир",
+      "year": "2010 (1431 H)",
+      "url": "https://islamhouse.com/ru/books/289735/",
+      "file": "qawaid-ru-289735/book.txt"
+     }
     },
     {
      "id": "name-98.easy.0",

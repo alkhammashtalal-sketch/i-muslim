@@ -172,3 +172,44 @@ if (cmd === 'band') {
     if (v.j < ss.length) console.log(`   (+${v.j + 1}. ${cut(ss[v.j], 50)})`)
   }
 }
+
+// qawaid <lang> <spec.json>: «القواعد المثلى» of Ibn Uthaymin, IslamHouse's translation of it, for the items that carry its Arabic
+// (the book's text, extracted to data/raw/staging-1.3/islamhouse-names/<file>): spec { book, file, texts: { "<the item's Arabic>":
+// { from, until|to } } } cuts the passage from the marker `from` to just before `until` (or through `to`), verbatim.
+if (cmd === 'qawaid') {
+  const d = readFile(lang)
+  const spec = JSON.parse(fs.readFileSync(process.argv[4], 'utf8'))[lang]
+  const book = fs.readFileSync(P('data/raw/staging-1.3/islamhouse-names', spec.file), 'utf8')
+  const norm = (t) => t.replace(/\s+/g, ' ').trim()
+  const full = norm(book)
+  let n = 0
+  const left = new Set(Object.keys(spec.texts))
+  for (const row of d.rows) for (const it of row.items) for (const u of [it, it.basis]) {
+    const w = u && spec.texts[u.ar]
+    if (!w) continue
+    const a = full.indexOf(norm(w.from))
+    const b = w.until ? full.indexOf(norm(w.until), a + 1) : full.indexOf(norm(w.to), a) + norm(w.to).length
+    if (a < 0 || b <= a) { console.error(`not found: ${w.from}`); process.exit(1) }
+    const text = full.slice(a, b).trim()
+    u.machineTr ??= u.tr
+    u.machineQuotes ??= u.quotes
+    u.tr = `«${text}»`
+    u.quotes = [{ kind: 'human', text, source: `qawaid:${spec.book.id}`, translator: `IslamHouse ${spec.book.id}: ${spec.book.translator}` }]
+    u.human = { kind: 'islamhouse', id: spec.book.id, title: spec.book.title, translator: spec.book.translator, year: spec.book.year, url: spec.book.url, file: spec.file }
+    left.delete(u.ar)
+    if (u === it) {
+      it.mark = 'human'
+      it.label = HUMAN_LABEL
+      it.translator = `IslamHouse ${spec.book.id}: ${spec.book.translator}`
+      it.status = 'reviewed'
+      it.reviewer = 'a human translation (IslamHouse), taken as it is'
+      delete it.back
+      delete it.translatorBack
+      delete it.review
+    }
+    n++
+  }
+  if (left.size) { console.error(`texts not on the cards: ${[...left].join(' | ')}`); process.exit(1) }
+  writeFile(lang, d)
+  console.log(`${lang}: ${n} unit(s) now IslamHouse ${spec.book.id}`)
+}

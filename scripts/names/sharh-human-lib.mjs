@@ -51,6 +51,7 @@ export function humanFaults(lang, id, unit) {
   const f = []
   const h = unit.human
   if (!h || typeof h !== 'object') return [`${id}: no human source`]
+  if (h.kind === 'islamhouse') return islamhouseFaults(lang, id, unit)
   if (SADI_KEYS[lang] !== h.key) f.push(`${id}: ${h.key} is not QuranEnc's al-Sa'di in ${lang}`)
   const q = unit.quotes
   if (!(Array.isArray(q) && q.length === 1 && q[0].kind === 'human' && typeof q[0].text === 'string' && q[0].text.trim())) return [...f, `${id}: a human unit holds one human quote`]
@@ -66,5 +67,21 @@ export function humanFaults(lang, id, unit) {
     else if (r.version !== h.version) f.push(`${id}: the version is not the staged ${r.version}`)
     else if (ss.slice(h.from - 1, h.to).join(' ') !== q[0].text) f.push(`${id}: the text is not sentences ${h.from}-${h.to} of QuranEnc's block, verbatim`)
   }
+  return f
+}
+
+const norm = (t) => String(t).replace(/\s+/g, ' ').trim()
+/** A unit that takes a passage of a translated book of IslamHouse (the book's text is the same Arabic's translation): `human` { kind:
+ *  'islamhouse', id, title, translator, year, url, file }; verbatim in the staged text of the book when this machine has it. */
+function islamhouseFaults(lang, id, unit) {
+  const f = []
+  const h = unit.human
+  const q = unit.quotes
+  if (!(Array.isArray(q) && q.length === 1 && q[0].kind === 'human' && typeof q[0].text === 'string' && q[0].text.trim())) return [`${id}: a human unit holds one human quote`]
+  if (unit.tr !== `«${q[0].text}»`) f.push(`${id}: tr is not the human text between « »`)
+  if (!(h.id && h.title && h.translator && h.url && h.file)) f.push(`${id}: an IslamHouse text names its book, its translator, its link and its file`)
+  const file = P('data/raw/staging-1.3/islamhouse-names', String(h.file ?? ''))
+  if (h.file && fs.existsSync(file) && !norm(fs.readFileSync(file, 'utf8')).includes(norm(q[0].text))) f.push(`${id}: the text is not in ${h.file}, verbatim`)
+  if (hasLatin(lang, q[0].text)) f.push(`${id}: Latin letters in a human text of a language written in another script`)
   return f
 }

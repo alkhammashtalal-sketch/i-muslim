@@ -8666,7 +8666,10 @@
      "review": {
       "status": "fail",
       "reviewer": "claude-opus-5-5, independent review (yo), 2026-11-20",
-      "reason": "41:42 [1] (coordinator's list, decision 164(ج)): the run «لا يأتيه الباطل من بين يديه ولا من خلفه» is the whole first sentence of Mikail's ayah, and his footnote on it reads «that is, no heavenly book foretold before its revelation that there is a lie in the Quran, nor will any book come from heaven after it, let alone call the Quran a lie». It narrows «الباطل» and «من بين يديه ولا من خلفه» to scriptures before and after, while HadeethEnc's explanation of 8285 here says Allah's word is true and just and nothing false reaches it from any side. A footnote that narrows the quote's meaning means the span is cut before the mark or the item falls; the run needs the whole sentence, no shorter span says it, and no other ayah has these words, so the item falls. «وقولك الحق» (8285, no yo text) was right as Arabic with HadeethEnc's English (decision 199(ب))."
+      "reason": "41:42 [1] (coordinator's list, decision 164(ج)): the run «لا يأتيه الباطل من بين يديه ولا من خلفه» is the whole first sentence of Mikail's ayah, and his footnote on it reads «that is, no heavenly book foretold before its revelation that there is a lie in the Quran, nor will any book come from heaven after it, let alone call the Quran a lie». It narrows «الباطل» and «من بين يديه ولا من خلفه» to scriptures before and after, while HadeethEnc's explanation of 8285 here says Allah's word is true and just and nothing false reaches it from any side. A footnote that narrows the quote's meaning means the span is cut before the mark or the item falls; the run needs the whole sentence, no shorter span says it, and no other ayah has these words, so the item falls. «وقولك الحق» (8285, no yo text) was right as Arabic with HadeethEnc's English (decision 199(ب)).",
+      "footnotes": [
+       "41:42 [1]"
+      ]
      }
     },
     {
@@ -22173,7 +22176,10 @@
      "review": {
       "status": "fail",
       "reviewer": "claude-opus-5-5, independent review (yo), 2026-11-20",
-      "reason": "FAIL CONFIRMED (211 (ب)): Mikail's «Alágbára» (the Able) holds neither the card's Name nor the scholar's «شاهدًا حفيظًا حسيبًا» in this sentence. His footnote 4:85 [1] glosses «Muƙīt» «alágbára, olùṣọ́, olùṣírò, arínú-róde àti alámòójútó» (able, guardian, reckoner, all-seeing, overseer), which does hold the gloss; but a footnote is not in the span the reader sees (the names screen drops the marks, 164), unlike the ps and ku brackets inside the quote (215 (أ)). No shorter span, no other human text, no fallback for an ayah run (152, 158): stays failed, as ms, pt, es, id, ur and ha"
+      "reason": "FAIL CONFIRMED (211 (ب)): Mikail's «Alágbára» (the Able) holds neither the card's Name nor the scholar's «شاهدًا حفيظًا حسيبًا» in this sentence. His footnote 4:85 [1] glosses «Muƙīt» «alágbára, olùṣọ́, olùṣírò, arínú-róde àti alámòójútó» (able, guardian, reckoner, all-seeing, overseer), which does hold the gloss; but a footnote is not in the span the reader sees (the names screen drops the marks, 164), unlike the ps and ku brackets inside the quote (215 (أ)). No shorter span, no other human text, no fallback for an ayah run (152, 158): stays failed, as ms, pt, es, id, ur and ha",
+      "footnotes": [
+       "4:85 [1]"
+      ]
      }
     },
     {
