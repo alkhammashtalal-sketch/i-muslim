@@ -1,7 +1,10 @@
 // «الحديث القدسي لليوم» (add-ons 0072-add217, 0072-add218): the day's hadith from the Worker (worker/src/qudsi.ts),
 // GET /api/qudsi/today?lang=xx. The texts are shown as the server returns them, never edited.
+// Since 1.3.1 (add-on 0072-add236 §2) the day's hadith is read from the app's own files first (./bundle.ts); the server
+// route answers only where those files are not there (a build without them), never for a day the files answer.
 import { api } from '../../../api/base'
 import type { Hadith } from '../../hadith/api'
+import { bundledQudsi } from './bundle'
 
 export type QudsiMore = { text: string; takhrij?: string; grade?: string }
 /** The day's hadith, without the book (add-on 0072-add225 §1): its text, its grade as written, its takhrij in words where
@@ -15,10 +18,14 @@ const memo = new Map<string, Promise<QudsiDay>>()
 export function getQudsiToday(lang: string): Promise<QudsiDay> {
   let p = memo.get(lang)
   if (!p) {
-    p = fetch(api(`/api/qudsi/today?lang=${lang}`)).then((r) => {
-      if (!r.ok) throw new Error(`HTTP ${r.status}`)
-      return r.json() as Promise<QudsiDay>
-    })
+    p = bundledQudsi(lang).then(
+      (day) =>
+        day ??
+        fetch(api(`/api/qudsi/today?lang=${lang}`)).then((r) => {
+          if (!r.ok) throw new Error(`HTTP ${r.status}`)
+          return r.json() as Promise<QudsiDay>
+        }),
+    )
     p.catch(() => memo.delete(lang))
     memo.set(lang, p)
   }

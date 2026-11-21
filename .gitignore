@@ -8,6 +8,10 @@ data/raw
 data/processed
 # QUL's files as downloaded (scripts/ingest/qul-fetch.mjs, manifest.json): full source texts stay out of git (CLAUDE.md §7)
 data/sources
+# «الحديث القدسي» bundled in the app (scripts/ingest/qudsi-bundle.mjs): generated at build from data/processed, never committed
+web/public/qudsi
+# «حديث اليوم» bundled (scripts/ingest/hadith-day-bundle.mjs): generated at build, never committed
+web/public/hadith-day
 .DS_Store
 *.log
 test-results

@@ -459,6 +459,26 @@ describe('offline: the layer', () => {
     expect(await h.offline.answer('https://elsewhere.test/api/suras')).toBeNull()
   })
 
+  it('a content language’s day-hadith file comes with its pack, is kept, and is answered from the device; Arabic’s is the app’s own', async () => {
+    const h = harness({ online: true })
+    const file = JSON.stringify({ v: 1, lang: 'ur', seqs: [3], tr: {} })
+    h.net.answers.set('/hadith-day/ur.json', { status: 200, body: file })
+    // not on the device yet: no answer (the request goes on)
+    expect(await h.offline.answer('/hadith-day/ur.json')).toBeNull()
+    await h.offline.ensureDayFile('ur')
+    expect(h.files.get('hadith-day/ur.json')).toBe(file)
+    h.net.online = false
+    h.net.calls.length = 0
+    expect(await (await h.offline.answer('/hadith-day/ur.json'))!.text()).toBe(file)
+    expect(h.net.calls).toEqual([])
+    // Arabic's file is never kept by the layer (it is in the app's copy), and a file naming another language is not kept
+    expect(await h.offline.answer('/hadith-day/ar.json')).toBeNull()
+    h.net.online = true
+    h.net.answers.set('/hadith-day/fr.json', { status: 200, body: JSON.stringify({ v: 1, lang: 'xx' }) })
+    await h.offline.ensureDayFile('fr')
+    expect(h.files.has('hadith-day/fr.json')).toBe(false)
+  })
+
   it('a content language: the network until its meanings are on the device, then the device', async () => {
     const h = harness({ online: false })
     // Offline and not downloaded: the text without the meaning.
@@ -594,7 +614,7 @@ describe('lock screen and the native project', () => {
     const pkg = JSON.parse(read('web/package.json'))
     for (const p of ['local-notifications', 'geolocation', 'share', 'haptics', 'filesystem']) expect(pkg.dependencies[`@capacitor/${p}`]).toMatch(/^\d+\.\d+\.\d+$/)
     // …then the check that the reminders' hadiths are not in the build while unapproved (add-on 0072-add30 §5).
-    expect(pkg.scripts['build:native']).toMatch(/vite build --mode native && node scripts\/native-offline\.mjs && node scripts\/reminders-dist-check\.mjs$/)
+    expect(pkg.scripts['build:native']).toMatch(/vite build --mode native && node scripts\/native-offline\.mjs && node scripts\/offline-bundle-check\.mjs && node scripts\/reminders-dist-check\.mjs$/)
     // The offline layer stands before anything reads the API.
     expect(read('web/src/main.tsx').match(/^import .*$/m)![0]).toBe("import './native/boot'")
     // The meaning languages the app downloads (ensureMeanings, through boot.ts's ML) are exactly those /api/meanings

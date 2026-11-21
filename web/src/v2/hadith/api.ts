@@ -1,5 +1,6 @@
 // The HadeethEnc routes of worker/src/hadith.ts (reply 0032 B). Every text is shown as the server returns it.
 import { api } from '../../api/base'
+import { bundledToday } from './day-bundle'
 export type Hadith = {
   id: string
   lang: string
@@ -62,7 +63,9 @@ export const getQuiz = (id: string, lang: string) =>
   once(`q:${id}:${lang}`, () => getJson<HadithQuiz>(api(`/api/hadith/${encodeURIComponent(id)}/quiz?lang=${lang}`)).then((r) => r.questions ?? []))
 /** `pos`: the day's hadith's place in its own set, «N من M2» (add-on 0072-add217 §2); absent from a server before it. */
 export type DayPos = { n: number; m: number }
-export const getToday = (lang: string) => once(`t:${lang}`, () => getJson<{ day: string; hadith: HadithPair | null; pos?: DayPos }>(api(`/api/today?lang=${lang}`)))
+// The day's hadith from the app's own files first (./day-bundle.ts, add-on 0072-add236 §2); the server route only where they are not there.
+export const getToday = (lang: string) =>
+  once(`t:${lang}`, async () => (await bundledToday(lang)) ?? (await getJson<{ day: string; hadith: HadithPair | null; pos?: DayPos }>(api(`/api/today?lang=${lang}`))))
 /** The day's hadith when this visit already asked for it (the home page's «حديث اليوم»), with no request of its own. */
 export const knownToday = (lang: string) => memo.get(`t:${lang}`) as ReturnType<typeof getToday> | undefined
 /** «سبب النزول» under an ayah (reply 0036 §أ; worker/src/asbab.ts): the hadiths in their order, read by key. */

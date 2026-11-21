@@ -105,6 +105,8 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
 
   useEffect(() => {
     void offline?.ensureMeanings(content)
+    // «حديث اليوم» in the language goes with its pack (hadith-day/<lang>.json, kept on the device)
+    void offline?.ensureDayFile(content)
   }, [content])
 
   // «بلا إنترنت» (B11 of 1.3): the hadiths of «أذكار المواقف», the calendar, the lessons and the reminders, and the
@@ -138,6 +140,7 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
       // Then «منبّه الفجر» with «الأذان مرة» takes a new edition of the short adhan, once (fajr-alarm.ts).
       void rescheduleAlerts(now.current.lang).then(() => refreshAlarmSoundNow(now.current.lang))
       void offline?.ensureMeanings(now.current.content)
+      void offline?.ensureDayFile(now.current.content)
       void warmKept(now.current.content)
       void syncWidgets()
       noteLaunch()

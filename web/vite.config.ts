@@ -115,6 +115,10 @@ export default defineConfig(({ mode }) => {
     closeBundle() {
       const dir = path.resolve(outDir, 'sounds')
       for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (serverOnly(`sounds/${f}`)) fs.rmSync(path.join(dir, f))
+      // «حديث اليوم»'s language files (scripts/ingest/hadith-day-bundle.mjs, up to 3 MB each, 54 MB in all): not in the app's
+      // copy; each comes with its language's content-pack download (src/native/offline.ts dayFile). Arabic's stays.
+      const dayDir = path.resolve(outDir, 'hadith-day')
+      for (const f of fs.existsSync(dayDir) ? fs.readdirSync(dayDir) : []) if (f !== 'ar.json') fs.rmSync(path.join(dayDir, f))
       // The 1439 print's package files (Talal, 5 Nov 2026: its header and «عن المصحف» inside the 1439 package, not in
       // the base app): the phones download them from the server on request (web/src/quran/mushaf/packages.ts), so
       // they leave the app's copy of public/. The web build keeps them: it is that server.
@@ -293,6 +297,24 @@ export default defineConfig(({ mode }) => {
                   options: {
                     cacheName: 'qul',
                     expiration: { maxEntries: 400 },
+                    cacheableResponse: { statuses: [200] },
+                    plugins: [
+                      {
+                        cacheWillUpdate: async ({ response }) => (response && /json/.test(response.headers.get('content-type') ?? '') ? response : null),
+                      },
+                    ],
+                  },
+                },
+                {
+                  // «الحديث القدسي لليوم» (add-on 0072-add236 §2; scripts/ingest/qudsi-bundle.mjs): ar.json (about 0.7 MB) and
+                  // the reader's language file are read by the card on the home, and «حديث اليوم»'s hadith-day/ar.json and language
+                  // file (scripts/ingest/hadith-day-bundle.mjs) likewise; kept for offline, renewed when online.
+                  // JSON only (a missing file is answered with the app's page, which must not stay).
+                  urlPattern: ({ url }) => /^\/(qudsi|hadith-day)\/[a-z]{2,3}\.json$/.test(url.pathname),
+                  handler: 'StaleWhileRevalidate',
+                  options: {
+                    cacheName: 'qudsi',
+                    expiration: { maxEntries: 8 },
                     cacheableResponse: { statuses: [200] },
                     plugins: [
                       {
