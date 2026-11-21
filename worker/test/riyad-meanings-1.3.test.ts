@@ -110,7 +110,7 @@ describe('Riyad al-Salihin from IslamHouse (add-on 0072-add178 §2)', () => {
 
   it('the hadith page shows it under the Arabic only where HadeethEnc has no translation, credited and linked', () => {
     const src = read('web/src/v2/hadith/HadithPage.tsx')
-    expect(src).toMatch(/\{content !== 'ar' && !showTr && <RiyadMeaning file=\{riyad\} id=\{ar\.id\} \/>\}/)
+    expect(src).toMatch(/\{content !== 'ar' && !showTr && <RiyadMeaning file=\{riyadRow\(riyad, ar\.id\) \|\| !bulugh \? riyad : bulugh\} id=\{ar\.id\} \/>\}/)
     const m = read('web/src/v2/hadith/riyad-meanings.tsx')
     expect(m).toMatch(/href=\{file\.source\.url\}/)
     expect(m).toMatch(/riyadCredit\(file\)/)
