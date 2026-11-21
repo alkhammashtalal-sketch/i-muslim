@@ -1,0 +1,380 @@
+{
+ "lang": "so",
+ "set": "muyassar",
+ "about": "Item A1, batches 1, 2 and 3 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into Somali by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28; 3: Juz' 27, then Juz' 26) that have no tafsir in Somali by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, `sentences` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), `backSentences` the translation back into English for the reviewer, `glossaryTerms` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ)",
+ "translator": "Claude Opus 5.5 (claude-opus-5-5), the strongest model at hand, with scripts/translate/glossary/so.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 5099,
+ "rows": [
+  {
+   "id": "quran:1:1",
+   "ar": "سورة الفاتحة سميت هذه السورة بالفاتحة؛ لأنه يفتتح بها القرآن العظيم، وتسمى المثاني؛ لأنها تقرأ في كل ركعة، ولها أسماء أخر. أبتدئ قراءة القرآن باسم الله مستعينا به، (اللهِ) علم على الرب -تبارك وتعالى- المعبود بحق دون سواه، وهو أخص أسماء الله تعالى، ولا يسمى به غيره سبحانه. (الرَّحْمَنِ) ذي الرحمة العامة الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ) بالمؤمنين، وهما اسمان من أسمائه تعالى، يتضمنان إثبات صفة الرحمة لله تعالى كما يليق بجلاله.",
+   "sentences": [
+    "Suuradda Faatixa: suuraddan waxaa loo bixiyay Faatixa;",
+    "sababtoo ah waxaa lagu furaa Qur’aanka weyn, waxaana loo yaqaan Mathaani;",
+    "sababtoo ah waxaa lagu akhriyaa rakcad walba, waxayna leedahay magacyo kale.",
+    "Waxaan ku bilaabayaa akhriska Qur’aanka magaca Alle, anigoo ka caawimaad doonaya; (Allaah) waa magac u gaar ah Rabbiga – Tabaaraka wa Tacaalaa – ee xaqa lagu caabudo kuwa kale ka sokow, waana magaca ugu gaarka ah magacyada Alle Tacaalaa, midna kale lagu magacaabi maayo – Subxaanahu wa Tacaalaa.",
+    "(Ar-Raxmaan) waa Mid leh naxariis guud oo naxariistiisu ay ku fidday khaliqa oo dhan, (Ar-Raxiim) waa Mid u naxariista mu’miniinta, labaduna waa laba magac oo Alle Tacaalaa ka mid ah, waxayna xambaarsan yihiin xaqiijinta sifada naxariista ee Alle Tacaalaa sida ku habboon sharaftiisa."
+   ],
+   "text": "Suuradda Faatixa: suuraddan waxaa loo bixiyay Faatixa; sababtoo ah waxaa lagu furaa Qur’aanka weyn, waxaana loo yaqaan Mathaani; sababtoo ah waxaa lagu akhriyaa rakcad walba, waxayna leedahay magacyo kale. Waxaan ku bilaabayaa akhriska Qur’aanka magaca Alle, anigoo ka caawimaad doonaya; (Allaah) waa magac u gaar ah Rabbiga – Tabaaraka wa Tacaalaa – ee xaqa lagu caabudo kuwa kale ka sokow, waana magaca ugu gaarka ah magacyada Alle Tacaalaa, midna kale lagu magacaabi maayo – Subxaanahu wa Tacaalaa. (Ar-Raxmaan) waa Mid leh naxariis guud oo naxariistiisu ay ku fidday khaliqa oo dhan, (Ar-Raxiim) waa Mid u naxariista mu’miniinta, labaduna waa laba magac oo Alle Tacaalaa ka mid ah, waxayna xambaarsan yihiin xaqiijinta sifada naxariista ee Alle Tacaalaa sida ku habboon sharaftiisa.",
+   "backSentences": [
+    "Surat al-Fatiha: this sura was named al-Fatiha;",
+    "because the great Quran is opened with it, and it is called al-Mathani;",
+    "because it is recited in every rak'ah, and it has other names.",
+    "I begin reciting the Quran in the name of Allah, seeking His help; (Allah) is a name specific to the Lord – the Blessed, the Exalted – who is truly worshipped, to the exclusion of others, and it is the most particular of Allah's names, and no other is named by it – the Glorified, the Exalted.",
+    "(Ar-Rahman) is the One of general mercy whose mercy encompasses all creation, (Ar-Rahim) is the One merciful to the believers, and the two are among the names of Allah, containing the affirmation of the attribute of mercy for Allah as befits His majesty."
+   ],
+   "backTranslation": "Surat al-Fatiha: this sura was named al-Fatiha; because the great Quran is opened with it, and it is called al-Mathani; because it is recited in every rak'ah, and it has other names. I begin reciting the Quran in the name of Allah, seeking His help; (Allah) is a name specific to the Lord – the Blessed, the Exalted – who is truly worshipped, to the exclusion of others, and it is the most particular of Allah's names, and no other is named by it – the Glorified, the Exalted. (Ar-Rahman) is the One of general mercy whose mercy encompasses all creation, (Ar-Rahim) is the One merciful to the believers, and the two are among the names of Allah, containing the affirmation of the attribute of mercy for Allah as befits His majesty.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.quran",
+    "m.rabb",
+    "m.surah",
+    "m.tabaraka"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:2",
+   "ar": "(الحَمْدُ للهِ رَبِّ العَالَمِينَ) الثناء على الله بصفاته التي كلُّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، وفي ضمنه أَمْرٌ لعباده أن يحمدوه، فهو المستحق له وحده، وهو سبحانه المنشئ للخلق، القائم بأمورهم، المربي لجميع خلقه بنعمه، ولأوليائه بالإيمان والعمل الصالح.",
+   "sentences": [
+    "“Ammaan idilkeed iyo mahad waxaa leh Allaah, Rabbiga uumanka.” [Al-Faatixa 1:2, tarjumaadda macnaha ee Yacob], waa ammaanta Alle ee sifooyinkiisa oo dhan ay yihiin sifooyin kamaal ah, iyo nicmooyinkiisa muuqda iyo kuwa qarsoon, kuwa diinta iyo kuwa adduunka; waxaa ku jira amar addoomadiisa loo faray inay ammaanaan, isagaa si gaar ah u mudan, isagoo Subxaanahu wa Tacaalaa ah Abuuraha khalqiga, Mid maamula arrimahooda, kuna tarbiyeeya khalqigiisa oo dhan nicmooyinkiisa, awliyadiisana iimaan iyo camal wanaagsan."
+   ],
+   "text": "“Ammaan idilkeed iyo mahad waxaa leh Allaah, Rabbiga uumanka.” [Al-Faatixa 1:2, tarjumaadda macnaha ee Yacob], waa ammaanta Alle ee sifooyinkiisa oo dhan ay yihiin sifooyin kamaal ah, iyo nicmooyinkiisa muuqda iyo kuwa qarsoon, kuwa diinta iyo kuwa adduunka; waxaa ku jira amar addoomadiisa loo faray inay ammaanaan, isagaa si gaar ah u mudan, isagoo Subxaanahu wa Tacaalaa ah Abuuraha khalqiga, Mid maamula arrimahooda, kuna tarbiyeeya khalqigiisa oo dhan nicmooyinkiisa, awliyadiisana iimaan iyo camal wanaagsan.",
+   "backSentences": [
+    "\"[All] praise is [due] to Allah, Lord of the worlds -\" [1:2, in the Sahih International translation], is the praise of Allah for His attributes, all of which are attributes of perfection, and for His blessings, the apparent and the hidden, the religious and the worldly; within it is a command to His servants to praise Him, for He alone deserves it, and He – the Glorified, the Exalted – is the Creator of creation, the One who manages their affairs, who nurtures all His creation with His blessings, and His allies with faith and righteous deeds."
+   ],
+   "backTranslation": "\"[All] praise is [due] to Allah, Lord of the worlds -\" [1:2, in the Sahih International translation], is the praise of Allah for His attributes, all of which are attributes of perfection, and for His blessings, the apparent and the hidden, the religious and the worldly; within it is a command to His servants to praise Him, for He alone deserves it, and He – the Glorified, the Exalted – is the Creator of creation, the One who manages their affairs, who nurtures all His creation with His blessings, and His allies with faith and righteous deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "1:2",
+     "sura": 1,
+     "aya": 2,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ammaan idilkeed iyo mahad waxaa leh Allaah, Rabbiga uumanka.",
+     "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:5",
+   "ar": "إنا نخصك وحدك بالعبادة، ونستعين بك وحدك في جميع أمورنا، فالأمر كله بيدك، لا يملك منه أحد مثقال ذرة. وفي هذه الآية دليل على أن العبد لا يجوز له أن يصرف شيئًا من أنواع العبادة كالدعاء والاستغاثة والذبح والطواف إلا لله وحده، وفيها شفاء القلوب من داء التعلق بغير الله، ومن أمراض الرياء والعجب، والكبرياء.",
+   "sentences": [
+    "Adiga keliya ayaannu kuu gaarsiinaa cibaad, adiga keliya ayaannu kaa caawimaad weydiisanaa arrimahayaga oo dhan, maxaa yeelay arrinka oo dhan gacantaada ayuu ku jiraa, qofna ma haysto wax ka mid ah miisaanka xabbad yar.",
+    "Aayaddan waxaa ku jira caddayn ah in addoonka aan loo ogolayn inuu wax ka mid ah noocyada cibaad, sida ducada, gargaar-weydiista, gowracaadda iyo dawaafka, u jeediyo mid aan ahayn Alle keligiis, waxaana ku jira daaweynta quluubta ee cudurka ku tiirsanaanta kuwa aan Alle ahayn, iyo cudurrada muuqaal-u-sheegidda, is-weynaynta iyo kibirka."
+   ],
+   "text": "Adiga keliya ayaannu kuu gaarsiinaa cibaad, adiga keliya ayaannu kaa caawimaad weydiisanaa arrimahayaga oo dhan, maxaa yeelay arrinka oo dhan gacantaada ayuu ku jiraa, qofna ma haysto wax ka mid ah miisaanka xabbad yar. Aayaddan waxaa ku jira caddayn ah in addoonka aan loo ogolayn inuu wax ka mid ah noocyada cibaad, sida ducada, gargaar-weydiista, gowracaadda iyo dawaafka, u jeediyo mid aan ahayn Alle keligiis, waxaana ku jira daaweynta quluubta ee cudurka ku tiirsanaanta kuwa aan Alle ahayn, iyo cudurrada muuqaal-u-sheegidda, is-weynaynta iyo kibirka.",
+   "backSentences": [
+    "You alone we devote worship to, and You alone we ask for help in all our affairs, for the whole matter is in Your hand, and no one possesses of it the weight of a tiny speck.",
+    "In this verse is evidence that it is not permissible for the servant to direct any kind of worship, such as supplication, calling for aid, slaughtering and circumambulation, to other than Allah alone, and in it is the healing of hearts from the disease of attachment to other than Allah, and from the sicknesses of showing off, self-admiration and pride."
+   ],
+   "backTranslation": "You alone we devote worship to, and You alone we ask for help in all our affairs, for the whole matter is in Your hand, and no one possesses of it the weight of a tiny speck. In this verse is evidence that it is not permissible for the servant to direct any kind of worship, such as supplication, calling for aid, slaughtering and circumambulation, to other than Allah alone, and in it is the healing of hearts from the disease of attachment to other than Allah, and from the sicknesses of showing off, self-admiration and pride.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:6",
+   "ar": "دُلَّنا، وأرشدنا، ووفقنا إلى الطريق المستقيم، وثبتنا عليه حتى نلقاك، وهو الإسلام، الذي هو الطريق الواضح الموصل إلى رضوان الله وإلى جنته، الذي دلّ عليه خاتم رسله وأنبيائه محمد صلى الله عليه وسلم، فلا سبيل إلى سعادة العبد إلا بالاستقامة عليه.",
+   "sentences": [
+    "Hanuuni, tilmaamna, oo ina guulee dariiqa toosan, noona sii ahaysii ilaa aan kuu kulano; waana Islaamka, kaas oo ah dariiqa cad ee gaarsiiya raalli-ahaanshaha Alle iyo Jannadiisa, kaas oo ku tilmaamay kan ugu dambeeyay rasuusha iyo nabiyadiisa, Muxammad ﷺ; sidaas darteed ma jirto waddo u horseedda farxadda addoonka marka laga reebo adkaysiga dariiqaas."
+   ],
+   "text": "Hanuuni, tilmaamna, oo ina guulee dariiqa toosan, noona sii ahaysii ilaa aan kuu kulano; waana Islaamka, kaas oo ah dariiqa cad ee gaarsiiya raalli-ahaanshaha Alle iyo Jannadiisa, kaas oo ku tilmaamay kan ugu dambeeyay rasuusha iyo nabiyadiisa, Muxammad ﷺ; sidaas darteed ma jirto waddo u horseedda farxadda addoonka marka laga reebo adkaysiga dariiqaas.",
+   "backSentences": [
+    "Guide us, direct us and grant us success to the straight path, and keep us firm upon it until we meet You; it is Islam, which is the clear path that leads to Allah's good pleasure and to His Paradise, which was pointed out by the seal of His messengers and prophets, Muhammad ﷺ; so there is no way to the servant's happiness except by steadfastness upon it."
+   ],
+   "backTranslation": "Guide us, direct us and grant us success to the straight path, and keep us firm upon it until we meet You; it is Islam, which is the clear path that leads to Allah's good pleasure and to His Paradise, which was pointed out by the seal of His messengers and prophets, Muhammad ﷺ; so there is no way to the servant's happiness except by steadfastness upon it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:5",
+   "ar": "أصحاب هذه الصفات يسيرون على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه هربوا.",
+   "sentences": [
+    "Dadka sifooyinkan leh waxay ku socdaan iftiin Rabbigood ka timid iyo guul ay ka heleen Abuurahooda iyo Hanuuniyahooda, waana guuleystayaasha gaaray wixii ay doonayeen, ka nabadgalay xumaanta waxa ay ka carareen."
+   ],
+   "text": "Dadka sifooyinkan leh waxay ku socdaan iftiin Rabbigood ka timid iyo guul ay ka heleen Abuurahooda iyo Hanuuniyahooda, waana guuleystayaasha gaaray wixii ay doonayeen, ka nabadgalay xumaanta waxa ay ka carareen.",
+   "backSentences": [
+    "The people of these attributes walk upon a light from their Lord and by the success granted by their Creator and Guide, and they are the triumphant who attained what they sought and were saved from the evil of what they fled."
+   ],
+   "backTranslation": "The people of these attributes walk upon a light from their Lord and by the success granted by their Creator and Guide, and they are the triumphant who attained what they sought and were saved from the evil of what they fled.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:6",
+   "ar": "إن الذين جحدوا ما أُنزل إليك من ربك استكبارًا وطغيانًا، لن يقع منهم الإيمان، سواء أخوَّفتهم وحذرتهم من عذاب الله، أم تركت ذلك؛ لإصرارهم على باطلهم.",
+   "sentences": [
+    "Kuwa diiday waxa lagugu soo dejiyay ee Rabbigaa kaa yimid iyagoo kibray oo xad-gudbay, iimaan kama iman doonto, hadday u siman tahay inaad u baqdiso oo uga digtid cadaabka Alle ama aad ka tagto;",
+    "sababtoo ah waxay ku madax adag yihiin been-abuurkooda."
+   ],
+   "text": "Kuwa diiday waxa lagugu soo dejiyay ee Rabbigaa kaa yimid iyagoo kibray oo xad-gudbay, iimaan kama iman doonto, hadday u siman tahay inaad u baqdiso oo uga digtid cadaabka Alle ama aad ka tagto; sababtoo ah waxay ku madax adag yihiin been-abuurkooda.",
+   "backSentences": [
+    "Those who rejected what was sent down to you from your Lord out of arrogance and transgression, faith will not come from them, whether you frighten them and warn them of Allah's punishment or leave that;",
+    "because of their insistence on their falsehood."
+   ],
+   "backTranslation": "Those who rejected what was sent down to you from your Lord out of arrogance and transgression, faith will not come from them, whether you frighten them and warn them of Allah's punishment or leave that; because of their insistence on their falsehood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:9",
+   "ar": "يعتقدون بجهلهم أنهم يخادعون الله والذين آمنوا بإظهارهم الإيمان وإضمارهم الكفر، وما يخدعون إلا أنفسهم؛ لأن عاقبة خداعهم تعود عليهم. ومِن فرط جهلهم لا يُحِسُّون بذلك؛ لفساد قلوبهم.",
+   "sentences": [
+    "Waxay iyagoo jaahil ah u malaynayaan inay khiyaamayaan Alle iyo kuwa rumeeyay iyagoo muujinaya iimaan oo qarinaya gaalnimo, mana khiyaamaan waxaan naftooda ahayn;",
+    "maxaa yeelay cawaaqibka khiyaanadooda ayaa ku soo laabanaya.",
+    "Jaahilnimadooda xad-dhaafka ah awgeed ma dareemaan taas;",
+    "sababtoo ah quluubtooda way xumaadeen."
+   ],
+   "text": "Waxay iyagoo jaahil ah u malaynayaan inay khiyaamayaan Alle iyo kuwa rumeeyay iyagoo muujinaya iimaan oo qarinaya gaalnimo, mana khiyaamaan waxaan naftooda ahayn; maxaa yeelay cawaaqibka khiyaanadooda ayaa ku soo laabanaya. Jaahilnimadooda xad-dhaafka ah awgeed ma dareemaan taas; sababtoo ah quluubtooda way xumaadeen.",
+   "backSentences": [
+    "In their ignorance they think they deceive Allah and those who believe by showing faith and concealing disbelief, and they deceive none but themselves;",
+    "because the outcome of their deception returns upon them.",
+    "Because of the excess of their ignorance they do not feel that;",
+    "because of the corruption of their hearts."
+   ],
+   "backTranslation": "In their ignorance they think they deceive Allah and those who believe by showing faith and concealing disbelief, and they deceive none but themselves; because the outcome of their deception returns upon them. Because of the excess of their ignorance they do not feel that; because of the corruption of their hearts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:10",
+   "ar": "في قلوبهم شكٌّ وفساد فابْتُلوا بالمعاصي الموجبة لعقوبتهم، فزادهم الله شكًا، ولهم عقوبة موجعة بسبب كذبهم ونفاقهم.",
+   "sentences": [
+    "Quluubtooda waxaa ku jira shaki iyo fasaad, sidaas darteed waxaa lagu imtixaamay macaasi mudan ciqaabtooda, markaas Alle wuxuu ku kordhiyay shaki, waxayna leeyihiin ciqaab xanuun badan been-abuurkooda iyo munaafaqnimadooda daraaddeed."
+   ],
+   "text": "Quluubtooda waxaa ku jira shaki iyo fasaad, sidaas darteed waxaa lagu imtixaamay macaasi mudan ciqaabtooda, markaas Alle wuxuu ku kordhiyay shaki, waxayna leeyihiin ciqaab xanuun badan been-abuurkooda iyo munaafaqnimadooda daraaddeed.",
+   "backSentences": [
+    "In their hearts is doubt and corruption, so they were tried with sins that necessitate their punishment, and Allah increased them in doubt, and they have a painful punishment because of their lying and their hypocrisy."
+   ],
+   "backTranslation": "In their hearts is doubt and corruption, so they were tried with sins that necessitate their punishment, and Allah increased them in doubt, and they have a painful punishment because of their lying and their hypocrisy.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:11",
+   "ar": "وإذا نُصحوا ليكفُّوا عن الإفساد في الأرض بالكفر والمعاصي، وإفشاء أسرار المؤمنين، وموالاة الكافرين، قالوا كذبًا وجدالا إنما نحن أهل الإصلاح.",
+   "sentences": [
+    "Marka lagu pariyo inay ka joojiyaan fasaadka dhulka gaalnimo iyo macaasi, iyo qaadaadhigidda sirta mu’miniinta, iyo taageerida gaalo, waxay ku yidhaahdaan been iyo muran: annagu waxaan ahnaa dad wanaajiya."
+   ],
+   "text": "Marka lagu pariyo inay ka joojiyaan fasaadka dhulka gaalnimo iyo macaasi, iyo qaadaadhigidda sirta mu’miniinta, iyo taageerida gaalo, waxay ku yidhaahdaan been iyo muran: annagu waxaan ahnaa dad wanaajiya.",
+   "backSentences": [
+    "When they are advised to stop corrupting the earth through disbelief and sins, disclosing the secrets of the believers and allying with the disbelievers, they say, falsely and argumentatively: we are only people who set things right."
+   ],
+   "backTranslation": "When they are advised to stop corrupting the earth through disbelief and sins, disclosing the secrets of the believers and allying with the disbelievers, they say, falsely and argumentatively: we are only people who set things right.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:12",
+   "ar": "إنَّ هذا الذي يفعلونه ويزعمون أنه إصلاح هو عين الفساد، لكنهم بسبب جهلهم وعنادهم لا يُحِسُّون.",
+   "sentences": [
+    "Arrinkan ay sameeyaan oo ay u malaynayaan inuu yahay wanaajin, isagu waa fasaadka laftiisa, laakiin jaahilnimadooda iyo madax-adayntooda aawadood ma dareemaan."
+   ],
+   "text": "Arrinkan ay sameeyaan oo ay u malaynayaan inuu yahay wanaajin, isagu waa fasaadka laftiisa, laakiin jaahilnimadooda iyo madax-adayntooda aawadood ma dareemaan.",
+   "backSentences": [
+    "This that they do and claim to be setting right is itself the corruption, but because of their ignorance and obstinacy they do not feel it."
+   ],
+   "backTranslation": "This that they do and claim to be setting right is itself the corruption, but because of their ignorance and obstinacy they do not feel it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:15",
+   "ar": "الله يستهزئ بهم ويُمهلهم؛ ليزدادوا ضلالا وحَيْرة وترددًا، ويجازيهم على استهزائهم بالمؤمنين.",
+   "sentences": [
+    "Alle wuxuu ku jees-jeesaa oo wuu u daayaa;",
+    "si ay u sii kordhaan lumis iyo wareer iyo labalabayn, oo uu ugu abaalgudo jees-jeesidooda mu’miniinta."
+   ],
+   "text": "Alle wuxuu ku jees-jeesaa oo wuu u daayaa; si ay u sii kordhaan lumis iyo wareer iyo labalabayn, oo uu ugu abaalgudo jees-jeesidooda mu’miniinta.",
+   "backSentences": [
+    "Allah mocks them and gives them respite;",
+    "so that they increase in misguidance, confusion and hesitation, and He requites them for their mocking of the believers."
+   ],
+   "backTranslation": "Allah mocks them and gives them respite; so that they increase in misguidance, confusion and hesitation, and He requites them for their mocking of the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:16",
+   "ar": "أولئك المنافقون باعوا أنفسهم في صفقة خاسرة، فأخذوا الكفر، وتركوا الإيمان، فما كسبوا شيئًا، بل خَسِروا الهداية. وهذا هو الخسران المبين.",
+   "sentences": [
+    "Munaafiqiintaas waxay naftooda ku iibiyeen heshiis khasaare ah, waxay qaateen gaalnimo, waxayna ka tageen iimaan, markaas waxba ma ay kasbanin, balse waxay lumiyeen hanuun.",
+    "Kani waa khasaaraha cad."
+   ],
+   "text": "Munaafiqiintaas waxay naftooda ku iibiyeen heshiis khasaare ah, waxay qaateen gaalnimo, waxayna ka tageen iimaan, markaas waxba ma ay kasbanin, balse waxay lumiyeen hanuun. Kani waa khasaaraha cad.",
+   "backSentences": [
+    "Those hypocrites sold themselves in a losing bargain, they took disbelief and left faith, so they gained nothing, but rather lost guidance.",
+    "This is the clear loss."
+   ],
+   "backTranslation": "Those hypocrites sold themselves in a losing bargain, they took disbelief and left faith, so they gained nothing, but rather lost guidance. This is the clear loss.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:18",
+   "ar": "هم صُمٌّ عن سماع الحق سماع تدبر، بُكْم عن النطق به، عُمْي عن إبصار نور الهداية؛ لذلك لا يستطيعون الرجوع إلى الإيمان الذي تركوه، واستعاضوا عنه بالضلال.",
+   "sentences": [
+    "Waxay yihiin dhego-la'aan ka maqlidda xaqa maqlid is-fiirin ah, aamusnaan ka ah ku hadlistiisa, indho-la'aan ka ah arkidda iftiinka hanuunka;",
+    "sidaas darteed ma awoodaan inay ku laabtaan iimaankii ay ka tageen, oo ay beddeleen lumis."
+   ],
+   "text": "Waxay yihiin dhego-la'aan ka maqlidda xaqa maqlid is-fiirin ah, aamusnaan ka ah ku hadlistiisa, indho-la'aan ka ah arkidda iftiinka hanuunka; sidaas darteed ma awoodaan inay ku laabtaan iimaankii ay ka tageen, oo ay beddeleen lumis.",
+   "backSentences": [
+    "They are deaf to hearing the truth with reflective hearing, mute in speaking it, blind to seeing the light of guidance;",
+    "therefore they cannot return to the faith they abandoned and replaced with misguidance."
+   ],
+   "backTranslation": "They are deaf to hearing the truth with reflective hearing, mute in speaking it, blind to seeing the light of guidance; therefore they cannot return to the faith they abandoned and replaced with misguidance.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:21",
+   "ar": "نداء من الله للبشر جميعًا: أن اعبدوا الله الذي ربَّاكم بنعمه، وخافوه ولا تخالفوا دينه؛ فقد أوجدكم من العدم، وأوجد الذين من قبلكم؛ لتكونوا من المتقين الذين رضي الله عنهم ورضوا عنه.",
+   "sentences": [
+    "Wicitaan ka timid Alle dadka oo dhan: caabuda Alle kan idinku tarbiyeeyay nicmooyinkiisa, oo ka dhowrsanaada, hana ka horyaaqina diintiisa;",
+    "waayo isagaa idinka abuuray waxba-la'aan, wuxuuna abuuray kuwii ka horreeyay;",
+    "si aad u noqotaan kuwa dhowrsan ee Alle ka raalli noqday oo ay iyaguna ka raalli noqdeen."
+   ],
+   "text": "Wicitaan ka timid Alle dadka oo dhan: caabuda Alle kan idinku tarbiyeeyay nicmooyinkiisa, oo ka dhowrsanaada, hana ka horyaaqina diintiisa; waayo isagaa idinka abuuray waxba-la'aan, wuxuuna abuuray kuwii ka horreeyay; si aad u noqotaan kuwa dhowrsan ee Alle ka raalli noqday oo ay iyaguna ka raalli noqdeen.",
+   "backSentences": [
+    "A call from Allah to all people: worship Allah who nurtured you with His blessings, and be wary of Him, and do not oppose His religion;",
+    "for He created you from nothing, and created those before you;",
+    "so that you may be among the God-fearing with whom Allah is pleased and who are pleased with Him."
+   ],
+   "backTranslation": "A call from Allah to all people: worship Allah who nurtured you with His blessings, and be wary of Him, and do not oppose His religion; for He created you from nothing, and created those before you; so that you may be among the God-fearing with whom Allah is pleased and who are pleased with Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:23",
+   "ar": "وإن كنتم -أيها الكافرون المعاندون- في شَكٍّ من القرآن الذي نَزَّلناه على عبدنا محمد صلى الله عليه وسلم، وتزعمون أنه ليس من عند الله، فهاتوا سورة تماثل سورة من القرآن، واستعينوا بمن تقدرون عليه مِن أعوانكم، إن كنتم صادقين في دعواكم.",
+   "sentences": [
+    "Haddii aad – kuwa gaalo ah ee madax-adag – ku jirtaan shaki ku saabsan Qur’aanka aannu ku dhiibnay addoonkayaga Muxammad ﷺ, oo aad sheegtaan inaanu Alle ka imaan, kaalaya suurad la mid ah suurad Qur’aanka ka mid ah, oo caawimaad ka raadsada kuwa aad awoodaan ee kaalmeeyayaashiinna ka mid ah, haddaad runta sheegaysaan sheegashadiinna."
+   ],
+   "text": "Haddii aad – kuwa gaalo ah ee madax-adag – ku jirtaan shaki ku saabsan Qur’aanka aannu ku dhiibnay addoonkayaga Muxammad ﷺ, oo aad sheegtaan inaanu Alle ka imaan, kaalaya suurad la mid ah suurad Qur’aanka ka mid ah, oo caawimaad ka raadsada kuwa aad awoodaan ee kaalmeeyayaashiinna ka mid ah, haddaad runta sheegaysaan sheegashadiinna.",
+   "backSentences": [
+    "If you – O disbelievers, obstinate ones – are in doubt about the Quran that We sent down upon Our servant Muhammad ﷺ, and you claim it is not from Allah, then bring a sura like a sura of the Quran, and seek help from whomever you are able among your helpers, if you are truthful in your claim."
+   ],
+   "backTranslation": "If you – O disbelievers, obstinate ones – are in doubt about the Quran that We sent down upon Our servant Muhammad ﷺ, and you claim it is not from Allah, then bring a sura like a sura of the Quran, and seek help from whomever you are able among your helpers, if you are truthful in your claim.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:24",
+   "ar": "فإن عجَزتم الآن -وستعجزون مستقبلا لا محالة- فاتقوا النار بالإيمان بالنبي صلى الله عليه وسلم وطاعة الله تعالى. هذه النار التي حَطَبُها الناس والحجارة، أُعِدَّتْ للكافرين بالله ورسله.",
+   "sentences": [
+    "Haddii aad hadda curyaamaan – oo aad mustaqbalka sida xaqiiqada ah curyaami doontaan – ka dhowrsada Naarta iimaanka Nabiga ﷺ iyo addeecidda Alle Tacaalaa.",
+    "Naartan oo shidaalkeedu yahay dadka iyo dhagaxyada, waxaa loo diyaariyay gaalo ku gaaloobay Alle iyo rasuushiisa."
+   ],
+   "text": "Haddii aad hadda curyaamaan – oo aad mustaqbalka sida xaqiiqada ah curyaami doontaan – ka dhowrsada Naarta iimaanka Nabiga ﷺ iyo addeecidda Alle Tacaalaa. Naartan oo shidaalkeedu yahay dadka iyo dhagaxyada, waxaa loo diyaariyay gaalo ku gaaloobay Alle iyo rasuushiisa.",
+   "backSentences": [
+    "If you are unable now – and you will certainly be unable in the future – then guard yourselves against the Fire through faith in the Prophet ﷺ and obedience to Allah, the Exalted.",
+    "This Fire, whose fuel is people and stones, has been prepared for the disbelievers in Allah and His messengers."
+   ],
+   "backTranslation": "If you are unable now – and you will certainly be unable in the future – then guard yourselves against the Fire through faith in the Prophet ﷺ and obedience to Allah, the Exalted. This Fire, whose fuel is people and stones, has been prepared for the disbelievers in Allah and His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.nabi",
+    "m.nar",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}
