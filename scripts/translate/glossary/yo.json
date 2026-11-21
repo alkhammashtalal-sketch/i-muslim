@@ -2219,8 +2219,8 @@
  },
  "sharh": {
   "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49): the recurring religious terms and formulas of HadeethEnc's Arabic explanations and benefits, as our method-2 translation of «معناه» into this language writes them every time (data/method2/sharh/yo.json, checked by scripts/translate/sharh-check.mjs). «render» is the form written; «forms» the other forms the checker accepts. «hadeethenc» is the witness from HadeethEnc's own human rows in this language (scripts/translate/build-sharh-glossary.mjs): the rendering, in how many («n») of the rows whose Arabic holds the term («of»), and the first hadith ids; null where HadeethEnc has no row to witness it. A row where the Arabic word does not carry the term's sense (al-nar as an ordinary fire, al-sunnah as a year) names the term in its «termExceptions» with the reason. Draft, every term: the independent reviewer settles them.",
-  "status": "draft",
-  "reviewer": null,
+  "status": "reviewed",
+  "reviewer": "Claude Opus 5.5, independent review, 21 Nov 2026 (relay/w1/0072-review-queue/sharh-m2-1.3/glossary-notes-yo.md); renders re-witnessed from HadeethEnc by scripts/translate/sharh-candidates-131.mjs",
   "terms": {
    "s.allah": {
     "ar": "الله",
@@ -2243,7 +2243,7 @@
       "2960"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.saw": {
     "ar": "صلى الله عليه وسلم",
@@ -2266,12 +2266,15 @@
       "2949"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.nabi": {
     "ar": "النبي",
     "translit": "al-nabiyy",
     "render": "Anabi",
+    "forms": [
+     "Anọbi"
+    ],
     "back": "the Prophet",
     "hadeethenc": {
      "usage": "Anabi",
@@ -2285,7 +2288,7 @@
       "2945"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.rasul": {
     "ar": "رسول الله",
@@ -2294,25 +2297,25 @@
      "رسوله"
     ],
     "translit": "rasūl Allāh",
-    "render": "Òjíṣẹ́",
+    "render": "Ojiṣẹ Ọlọhun",
     "forms": [
      "Òjíṣẹ́ Ọlọhun",
-     "Ojisẹ Ọlọhun"
+     "Òjíṣẹ́"
     ],
     "back": "the Messenger of Allah",
     "hadeethenc": {
-     "usage": "Òjíṣẹ́",
-     "n": 9,
+     "usage": "Ojiṣẹ Ọlọhun",
+     "n": 48,
      "of": 80,
      "ids": [
-      "4314",
-      "4322",
-      "5330",
-      "5953",
-      "65005"
+      "2945",
+      "3007",
+      "3088",
+      "3095",
+      "3316"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ra": {
     "ar": "رضي الله عنه",
@@ -2340,34 +2343,51 @@
       "3014"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.taala": {
     "ar": "تعالى",
     "translit": "taʿālā",
-    "render": "tó ga",
+    "render": "ti ọla Rẹ ga",
+    "forms": [
+     "tó ga"
+    ],
     "back": "the Exalted",
     "hadeethenc": {
-     "usage": "tó ga",
-     "n": 1,
+     "usage": "ti ọla Rẹ ga",
+     "n": 95,
      "of": 134,
      "ids": [
-      "3347"
+      "2941",
+      "2945",
+      "2949",
+      "2960",
+      "2962"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.azza": {
     "ar": "عز وجل",
     "translit": "ʿazza wa-jall",
-    "render": "Alágbára",
+    "render": "ti O gbọnngbọn",
     "forms": [
-     "Ọba tó lágbára, tó lọ́lá",
-     "alágbára"
+     "O gbọnngbọn"
     ],
     "back": "the Mighty and Majestic",
-    "hadeethenc": null,
-    "status": "draft"
+    "hadeethenc": {
+     "usage": "ti O gbọnngbọn",
+     "n": 40,
+     "of": 58,
+     "ids": [
+      "3007",
+      "3096",
+      "3104",
+      "3298",
+      "3313"
+     ]
+    },
+    "status": "reviewed"
    },
    "s.subhanahu": {
     "ar": "سبحانه وتعالى",
@@ -2375,14 +2395,24 @@
      "سبحانه"
     ],
     "translit": "subḥānahu wa-taʿālā",
-    "render": "ọpẹ́ ni fún",
+    "render": "mimọ ni fun Un",
     "forms": [
-     "mímọ́ ni fún",
-     "mímọ́"
+     "mimọ ni fun"
     ],
     "back": "Glorified and Exalted is He",
-    "hadeethenc": null,
-    "status": "draft"
+    "hadeethenc": {
+     "usage": "mimọ ni fun Un",
+     "n": 13,
+     "of": 39,
+     "ids": [
+      "3053",
+      "3095",
+      "3359",
+      "3383",
+      "4810"
+     ]
+    },
+    "status": "reviewed"
    },
    "s.tabaraka": {
     "ar": "تبارك وتعالى",
@@ -2398,7 +2428,7 @@
       "65014"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.as": {
     "ar": "عليه السلام",
@@ -2421,7 +2451,7 @@
       "5517"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.salah": {
     "ar": "الصلاة",
@@ -2446,23 +2476,28 @@
       "3095"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.zakah": {
     "ar": "الزكاة",
     "translit": "al-zakāh",
-    "render": "zakah",
+    "render": "saka",
+    "forms": [
+     "zakah"
+    ],
     "back": "zakah (obligatory alms)",
     "hadeethenc": {
-     "usage": "zakah",
-     "n": 2,
+     "usage": "saka",
+     "n": 4,
      "of": 8,
      "ids": [
-      "65000",
-      "66512"
+      "3512",
+      "3700",
+      "4211",
+      "65097"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.siyam": {
     "ar": "الصيام",
@@ -2470,13 +2505,13 @@
      "الصوم"
     ],
     "translit": "al-ṣiyām",
-    "render": "awẹ",
+    "render": "aawẹ",
     "forms": [
-     "aawẹ"
+     "awẹ"
     ],
     "back": "fasting",
     "hadeethenc": {
-     "usage": "awẹ",
+     "usage": "aawẹ",
      "n": 6,
      "of": 6,
      "ids": [
@@ -2487,7 +2522,7 @@
       "6255"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.hajj": {
     "ar": "الحج",
@@ -2509,7 +2544,7 @@
       "3575"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.umrah": {
     "ar": "العمرة",
@@ -2522,7 +2557,7 @@
     ],
     "back": "Umrah",
     "hadeethenc": null,
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.wudu": {
     "ar": "الوضوء",
@@ -2544,7 +2579,7 @@
       "3348"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ruku": {
     "ar": "الركوع",
@@ -2566,37 +2601,48 @@
       "65100"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.sujud": {
     "ar": "السجود",
     "translit": "al-sujūd",
-    "render": "sujuud",
-    "forms": [
-     "sujūd",
-     "ìforíkanlẹ̀",
-     "ifori kanlẹ"
-    ],
+    "render": "iforikanlẹ",
     "back": "prostration",
-    "hadeethenc": null,
-    "status": "draft"
+    "hadeethenc": {
+     "usage": "iforikanlẹ",
+     "n": 9,
+     "of": 11,
+     "ids": [
+      "3220",
+      "3566",
+      "3732",
+      "5382",
+      "6254"
+     ]
+    },
+    "status": "reviewed"
    },
    "s.jannah": {
     "ar": "الجنة",
     "translit": "al-jannah",
-    "render": "Ọgbà Idẹra",
+    "render": "Alujanna",
+    "forms": [
+     "Ọgbà Idẹra"
+    ],
     "back": "Paradise",
     "hadeethenc": {
-     "usage": "Ọgbà Idẹra",
-     "n": 3,
+     "usage": "Alujanna",
+     "n": 45,
      "of": 47,
      "ids": [
-      "3469",
-      "3503",
-      "3573"
+      "3110",
+      "3361",
+      "3417",
+      "3418",
+      "3419"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.nar": {
     "ar": "النار",
@@ -2618,29 +2664,31 @@
       "3272"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.qiyamah": {
     "ar": "يوم القيامة",
     "translit": "yawm al-qiyāmah",
-    "render": "Ọjọ́ Àjíǹde",
+    "render": "Ọjọ igbedide",
     "forms": [
+     "Ọjọ Igbende",
+     "Ọjọ́ Àjíǹde",
      "Ọjọ Ajinde"
     ],
     "back": "the Day of Resurrection",
     "hadeethenc": {
-     "usage": "Ọjọ́ Àjíǹde",
-     "n": 9,
+     "usage": "Ọjọ igbedide",
+     "n": 16,
      "of": 40,
      "ids": [
-      "3753",
-      "4186",
-      "5331",
-      "5514",
-      "5811"
+      "2962",
+      "2985",
+      "3103",
+      "3381",
+      "3700"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.akhirah": {
     "ar": "الآخرة",
@@ -2663,7 +2711,7 @@
       "3719"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.dunya": {
     "ar": "الدنيا",
@@ -2685,22 +2733,29 @@
       "4563"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.quran": {
     "ar": "القرآن",
     "translit": "al-qurʾān",
-    "render": "Al-Ƙur’ān",
+    "render": "Kuraani",
     "forms": [
-     "Kuru’ani",
-     "al-Ƙurʾān",
-     "Alkurani",
-     "Alukurani",
-     "Alqur’an"
+     "Alukuraani"
     ],
     "back": "the Quran",
-    "hadeethenc": null,
-    "status": "draft"
+    "hadeethenc": {
+     "usage": "Kuraani",
+     "n": 23,
+     "of": 33,
+     "ids": [
+      "3096",
+      "4202",
+      "4309",
+      "4563",
+      "5273"
+     ]
+    },
+    "status": "reviewed"
    },
    "s.sunnah": {
     "ar": "السنة",
@@ -2723,7 +2778,7 @@
       "3566"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.islam": {
     "ar": "الإسلام",
@@ -2745,7 +2800,7 @@
       "3272"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.iman": {
     "ar": "الإيمان",
@@ -2767,7 +2822,7 @@
       "6258"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.muslim": {
     "ar": "المسلم",
@@ -2795,7 +2850,7 @@
       "3156"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.mumin": {
     "ar": "المؤمن",
@@ -2804,39 +2859,44 @@
      "المؤمنون"
     ],
     "translit": "al-muʾmin",
-    "render": "onigbagbọ",
+    "render": "olugbagbọ",
     "forms": [
-     "mumin"
+     "onigbagbọ",
+     "mumini"
     ],
     "back": "the believer",
     "hadeethenc": {
-     "usage": "onigbagbọ",
-     "n": 11,
+     "usage": "olugbagbọ",
+     "n": 26,
      "of": 55,
      "ids": [
-      "3017",
-      "3071",
+      "3053",
       "3298",
-      "4204",
-      "4566"
+      "3310",
+      "3354",
+      "3364"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.sahabah": {
     "ar": "الصحابة",
     "translit": "al-ṣaḥābah",
-    "render": "Sahabah",
-    "forms": [
-     "Sahaabi",
-     "sọhaabi",
-     "àwọn Sọhaabah",
-     "sahaabah",
-     "Sahaabah"
-    ],
+    "render": "Saabe",
     "back": "the Companions",
-    "hadeethenc": null,
-    "status": "draft"
+    "hadeethenc": {
+     "usage": "Saabe",
+     "n": 36,
+     "of": 44,
+     "ids": [
+      "2759",
+      "2941",
+      "3104",
+      "3156",
+      "3381"
+     ]
+    },
+    "status": "reviewed"
    },
    "s.dua": {
     "ar": "الدعاء",
@@ -2860,7 +2920,7 @@
       "3566"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.dhikr": {
     "ar": "الذكر",
@@ -2883,7 +2943,7 @@
       "3719"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.shaytan": {
     "ar": "الشيطان",
@@ -2906,7 +2966,7 @@
       "3586"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.malaikah": {
     "ar": "الملائكة",
@@ -2925,7 +2985,7 @@
       "4563"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ibadah": {
     "ar": "العبادة",
@@ -2950,7 +3010,7 @@
       "3331"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.shirk": {
     "ar": "الشرك",
@@ -2974,22 +3034,26 @@
       "3342"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.tawhid": {
     "ar": "التوحيد",
     "translit": "al-tawḥīd",
-    "render": "Alááni",
-    "forms": [
-     "ìṣọ̀kan Ọlọhun",
-     "tawhid",
-     "ìṣọ̀kanṣoṣo",
-     "iṣọkan Ọlọhun",
-     "Tawhid"
-    ],
+    "render": "imu Ọlọhun ni ọkan ṣoṣo",
     "back": "the Oneness of Allah",
-    "hadeethenc": null,
-    "status": "draft"
+    "hadeethenc": {
+     "usage": "imu Ọlọhun ni ọkan ṣoṣo",
+     "n": 10,
+     "of": 27,
+     "ids": [
+      "3330",
+      "3419",
+      "3512",
+      "4206",
+      "4211"
+     ]
+    },
+    "status": "reviewed"
    },
    "s.tawbah": {
     "ar": "التوبة",
@@ -3012,7 +3076,7 @@
       "6254"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.sadaqah": {
     "ar": "الصدقة",
@@ -3034,23 +3098,30 @@
       "5808"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.masjid": {
     "ar": "المسجد",
     "translit": "al-masjid",
-    "render": "mọṣalaṣi",
+    "render": "mọsalasi",
+    "forms": [
+     "mọṣalaṣi",
+     "masalaasi"
+    ],
     "back": "the mosque",
     "hadeethenc": {
-     "usage": "mọṣalaṣi",
-     "n": 2,
+     "usage": "mọsalasi",
+     "n": 7,
      "of": 16,
      "ids": [
-      "4566",
-      "11287"
+      "3375",
+      "3476",
+      "3574",
+      "3575",
+      "65089"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ummah": {
     "ar": "هذه الأمة",
@@ -3075,7 +3146,7 @@
       "3364"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ajr": {
     "ar": "الأجر",
@@ -3100,7 +3171,7 @@
       "3366"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    }
   }
  }
