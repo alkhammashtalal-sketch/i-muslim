@@ -17,7 +17,7 @@ import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
 import { MUYASSAR_BACKLOG_LANGS, MUYASSAR_LANGS, MUYASSAR_RATIO, ayahWordsOf, checkMuyassar, checkMuyassarRow, hadithHumanOf as hadithHumanOfRow, humanHadithText, muyassarEntries, muyassarGlossaryTerms, partOfMarked, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
-import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
+import { HELD_IDS, passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
 // @ts-expect-error a plain .mjs script
 import { buildRow } from '../../scripts/translate/muyassar-m2.mjs'
@@ -785,16 +785,24 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
     }
   })
 
-  it("batch 3 is Juz' 27 (51:31–57:29) and Juz' 26 (46:1–51:30) whole, but 55:13 in ms and de (a quoted saying with no source in our data)", async () => {
+  it("batch 3 is Juz' 27 (51:31–57:29) and Juz' 26 (46:1–51:30); 55:13 and 2:237 are held ids: a draft row may exist but is never published (decision 37)", async () => {
     const sets = batchSets() as Record<string, { ids: string[] }>
     expect([sets.juz27.ids.length, sets.juz27.ids[0], sets.juz27.ids.at(-1)]).toEqual([399, 'quran:51:31', 'quran:57:29'])
     expect([sets.juz26.ids.length, sets.juz26.ids[0], sets.juz26.ids.at(-1)]).toEqual([195, 'quran:46:1', 'quran:51:30'])
+    expect([...HELD_IDS].sort()).toEqual(['quran:2:237', 'quran:55:13'])
     const batch3 = new Set([...sets.juz27.ids, ...sets.juz26.ids])
     for (const lang of ['ms', 'de', 'pt', 'ur']) {
       const done = new Set((read(`data/method2/muyassar/${lang}.json`) as { rows: Row[] }).rows.map((r) => r.id))
-      const missing = ((await scopeOf(lang)) as { ids: string[] }).ids.filter((id) => batch3.has(id) && !done.has(id))
-      expect(missing, lang).toEqual(lang === 'ms' || lang === 'de' ? ['quran:55:13'] : [])
+      const missing = ((await scopeOf(lang)) as { ids: string[] }).ids.filter((id) => batch3.has(id) && !done.has(id) && !HELD_IDS.has(id))
+      expect(missing, lang).toEqual([])
     }
+    // no language has a published file for a held id, and the publisher refuses one even with a passing verdict
+    for (const lang of fs.readdirSync(path.join(ROOT, 'web/public/explain'))) for (const id of HELD_IDS) expect(fs.existsSync(path.join(ROOT, 'web/public/explain', lang, `${id.split(':')[1]}_${id.split(':')[2]}.json`)), `${lang} ${id}`).toBe(false)
+    const out = fs.mkdtempSync(path.join(os.tmpdir(), 'held-'))
+    const r = await publishMuyassar({ verdicts: JSON.stringify({ pass: ['quran:55:13|de', 'quran:2:237|ms'] }), reviewedAt: '2026-11-21', outDir: out })
+    expect(r.held.sort()).toEqual(['quran:2:237|ms', 'quran:55:13|de'])
+    expect(r.written).toEqual([])
+    expect(fs.readdirSync(out)).toEqual([])
   })
   it('decision 144 (ب) and 147: the named 1.2-era ayat are in the scope though a reviewed file or a shown tafsir stands; the seven languages hold only those', async () => {
     expect(Object.keys(BACKLOG_144)).toEqual(['ms', 'ur', 'bn', 'en', 'es', 'fr', 'hi', 'id', 'tr'])
