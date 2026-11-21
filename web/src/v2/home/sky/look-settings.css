@@ -43,7 +43,19 @@
 .v2-look-default {
   font-size: 0.75rem;
   line-height: 1.4;
+  text-align: center;
   color: var(--muted);
+}
+/* the largest text (200 %): two previews to a row, so a one-word «الافتراضي» (it «Predefinito», ru «По умолчанию»,
+ * tr «Varsayılan») stays inside its look (add-on 0072-add230 §1). 16 rem is wider than the sheet on a phone at the
+ * default and «كبير» sizes, so they keep three to a row. */
+[data-testid='home-look-settings'] .v2-set-group {
+  container-type: inline-size;
+}
+@container (max-width: 16rem) {
+  .v2-looks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* «رمز القبلة» (Talal's consolidated decision 1.2): two choices on the compass looks, each over a small lapis tile with
@@ -127,6 +139,9 @@
 .v2-look-prev {
   display: flex;
   align-items: center;
+  /* at the largest text in a long language (ru, ms at 200 %) «ارجع إليه» takes its own row under the text, at the
+   * end, instead of running out of its pill (add-on 0072-add230 §1); one row as before wherever both fit */
+  flex-wrap: wrap;
   gap: 12px;
   margin: 0 0 10px;
   padding: 12px 14px;
@@ -142,7 +157,7 @@
   outline: 1px solid var(--border);
 }
 .v2-look-prev-text {
-  flex: 1;
+  flex: 1 0 6rem;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -169,8 +184,9 @@
   gap: 6px;
   min-height: 44px;
   min-width: 44px;
-  max-width: 50%;
-  padding: 0 16px;
+  max-width: 100%;
+  margin-inline-start: auto;
+  padding: 4px 16px;
   border-radius: 999px;
   border: 1px solid rgba(201, 160, 78, 0.9);
   background: #13306b;
@@ -178,6 +194,13 @@
   font: inherit;
   font-weight: 700;
   cursor: pointer;
+}
+.v2-look-back svg {
+  flex: none;
+}
+.v2-look-back > span:not(.sr-only) {
+  min-width: 0;
+  text-align: start;
 }
 [dir='rtl'] .v2-look-back svg {
   transform: scaleX(-1);
@@ -193,6 +216,9 @@
   transform: translateX(-50%);
   width: min(calc(100% - 28px), 460px);
   display: flex;
+  /* at the largest text in a long language (uz at 200 % on the SE) «تراجع» goes under the line instead of squeezing it
+   * to a letter a row (add-on 0072-add230 §1); one row as before wherever both fit */
+  flex-wrap: wrap;
   align-items: center;
   gap: 12px;
   padding: 10px 12px 10px 18px;
@@ -208,7 +234,7 @@
   padding: 10px 18px 10px 12px;
 }
 .look-toast-text {
-  flex: 1;
+  flex: 1 0 8rem;
   min-width: 0;
   margin: 0;
   font-size: 0.9375rem;
@@ -223,6 +249,8 @@
   gap: 6px;
   min-height: 44px;
   min-width: 44px;
+  max-width: 100%;
+  margin-inline-start: auto;
   padding: 0 16px;
   border-radius: 999px;
   border: 1px solid #e2c27c;
