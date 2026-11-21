@@ -1871,6 +1871,456 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3021:sharh",
+   "hadith": "3021",
+   "field": "sharh",
+   "ar": "سأل عمر بن الخطاب رضي الله عنه النبي صلى الله عليه وسلم : إن أصابت أحدهم الجنابة من أول الليل، بأن جامع امرأته ولو لم ينزل أو احتلم، فهل يرقد أي ينام وهو جنب؟ فأذن لهم صلى الله عليه وسلم بذلك، على أن يخفف هذا الحدث الأكبر بالوضوء الشرعي؛ وحينئذ لا بأس من النوم مع الجنابة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3021",
+   "sentences": [
+    "Cumar ibnu al-Khaddaab, Allaha ka raali ahaade, wuxuu Nabiga nabadgelyo iyo naxariis Allaha siiyee weydiiyay: haddii mid ka mid ah ay janaabo ku dhacdo bilowga habeenka, isagoo xaaskiisa u galmooday xataa haddii aanu biyo bixin, ama uu riyooday, ma seexan karaa, waa ma hurdi karaa, isagoo janaabo qaba?",
+    "Markaasuu nabadgelyo iyo naxariis Allaha siiyee u oggolaaday taas, iyadoo shardi ah in xadathkan weyn lagu fududeeyo weysada shareecada;",
+    "markaas dhib kuma jiro in la seexdo iyadoo janaabo la qabo."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Cumar ibnu al-Khaddaab, Allaha ka raali ahaade, wuxuu Nabiga nabadgelyo iyo naxariis Allaha siiyee weydiiyay: haddii mid ka mid ah ay janaabo ku dhacdo bilowga habeenka, isagoo xaaskiisa u galmooday xataa haddii aanu biyo bixin, ama uu riyooday, ma seexan karaa, waa ma hurdi karaa, isagoo janaabo qaba? Markaasuu nabadgelyo iyo naxariis Allaha siiyee u oggolaaday taas, iyadoo shardi ah in xadathkan weyn lagu fududeeyo weysada shareecada; markaas dhib kuma jiro in la seexdo iyadoo janaabo la qabo.",
+   "backSentences": [
+    "Umar ibn al-Khattab, may Allah be pleased with him, asked the Prophet, peace and blessings of Allah be upon him: if one of them is struck by major impurity at the beginning of the night, by having intercourse with his wife even without ejaculation, or by a wet dream, may he lie down, that is, sleep, while he is in major impurity?",
+    "So he, peace and blessings of Allah be upon him, permitted them that, on condition that this major ritual impurity is lightened by the lawful ablution;",
+    "and then there is no harm in sleeping in major impurity."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, may Allah be pleased with him, asked the Prophet, peace and blessings of Allah be upon him: if one of them is struck by major impurity at the beginning of the night, by having intercourse with his wife even without ejaculation, or by a wet dream, may he lie down, that is, sleep, while he is in major impurity? So he, peace and blessings of Allah be upon him, permitted them that, on condition that this major ritual impurity is lightened by the lawful ablution; and then there is no harm in sleeping in major impurity.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3021:benefits",
+   "hadith": "3021",
+   "field": "benefits",
+   "ar": [
+    "حرص الصحابة -رضي الله عنهم- على السؤال عمَّا تدعو له الحاجة.",
+    "غسل الجنابة ليس على الفور، وإنما يتضيق عند القيام إلى الصلاة.",
+    "الكمال أن لا ينام الجنب حتى يغتسل؛ لأن الاكتفاء بالوضوء رخصة.",
+    "مشروعية الوضوء قبل النوم للجنب، إذا لم يغتسل.",
+    "جواز نوم الجنب قبل الغسل إذا توضأ.",
+    "كراهة نوم الجنب بلا غسل ولا وضوء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3021",
+   "sentences": [
+    "Dadaalka asaxaabta, Allaha ka raali ahaadee, ee ay ugu dadaali jireen inay weydiiyaan waxa baahidu u yeerto.",
+    "Qubeyska janaabada ma aha mid degdeg ah, balse wuxuu waajib noqdaa marka loo istaago salaadda.",
+    "Kamaalku waa in qofka janaabada qaba aanu seexan ilaa uu ka qubeysto;",
+    "maxaa yeelay ku ekaanshaha weysada waa sahlid (rukhso).",
+    "Sharciyadda weysada ka hor hurdada ee qofka janaabada qaba, haddii aanu qubeysan.",
+    "Bannaanaanta hurdada qofka janaabada qaba ka hor qubeyska haddii uu weysaystay.",
+    "Karaahiyada hurdada qofka janaabada qaba isagoo aan qubeysan oo aan weysaysan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Dadaalka asaxaabta, Allaha ka raali ahaadee, ee ay ugu dadaali jireen inay weydiiyaan waxa baahidu u yeerto.",
+    "Qubeyska janaabada ma aha mid degdeg ah, balse wuxuu waajib noqdaa marka loo istaago salaadda.",
+    "Kamaalku waa in qofka janaabada qaba aanu seexan ilaa uu ka qubeysto; maxaa yeelay ku ekaanshaha weysada waa sahlid (rukhso).",
+    "Sharciyadda weysada ka hor hurdada ee qofka janaabada qaba, haddii aanu qubeysan.",
+    "Bannaanaanta hurdada qofka janaabada qaba ka hor qubeyska haddii uu weysaystay.",
+    "Karaahiyada hurdada qofka janaabada qaba isagoo aan qubeysan oo aan weysaysan."
+   ],
+   "backSentences": [
+    "The eagerness of the Companions, may Allah be pleased with them, to ask about what need calls for.",
+    "The bath for major impurity is not immediate; rather it becomes binding when standing up for the prayer.",
+    "Perfection is that the one in major impurity does not sleep until he has bathed;",
+    "because being content with ablution is a concession.",
+    "The legitimacy of ablution before sleep for the one in major impurity, if he has not bathed.",
+    "The permissibility of the one in major impurity sleeping before the bath if he has made ablution.",
+    "It is disliked for the one in major impurity to sleep without a bath and without ablution."
+   ],
+   "backTranslation": "The eagerness of the Companions, may Allah be pleased with them, to ask about what need calls for. The bath for major impurity is not immediate; rather it becomes binding when standing up for the prayer. Perfection is that the one in major impurity does not sleep until he has bathed; because being content with ablution is a concession. The legitimacy of ablution before sleep for the one in major impurity, if he has not bathed. The permissibility of the one in major impurity sleeping before the bath if he has made ablution. It is disliked for the one in major impurity to sleep without a bath and without ablution.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.sahabah",
+    "s.salah",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3024:benefits",
+   "hadith": "3024",
+   "field": "benefits",
+   "ar": [
+    "مشروعية تقبيل الحجر الأسود للطائفين عندما يحاذونه، إن أمكن بسهولة.",
+    "المقصود من تقبيل الحجر الأسود، هو الاتباع لرسول الله صلى الله عليه وسلم.",
+    "قال النووي: معناه أنه لا قدرة له على نفع ولا ضر، وأنه حجر مخلوق كباقي المخلوقات التي لا تضر ولا تنفع، وأشاع عمر هذا في الموسم؛ ليشهد في البلدان، ويحفظه عنه أهل الموسم المختلفوا الأوطان.",
+    "العبادات توقيفية؛ فلا يشرع منها إلا ما شرعه الله ورسوله.",
+    "إذا صحت العبادة عُمل بها ولو لم تُعلم حكمتها؛ لأنَّ امتثال الناس وطاعتهم في القيام بها من الحِكم المقصودة.",
+    "النهي عن تقبيل ما لم يَرد الشرع بتقبيله على سبيل التعبد من الأحجار وغيرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3024",
+   "sentences": [
+    "Sharciyadda dhunkashada Dhagaxa Madow ee kuwa dawaafaya marka ay la simaan, haddii ay si fudud u suurtowdo.",
+    "Ujeedada laga leeyahay dhunkashada Dhagaxa Madow waa raacidda Rasuulka nabadgelyo iyo naxariis Allaha siiyee.",
+    "An-Nawawi wuxuu yiri: Macnaheedu waa inaanu awood u lahayn anfac iyo dhib midna, iyo inuu yahay dhagax la abuuray sida makhluuqaadka kale ee aan dhibin aanna anfacin, Cumarna wuxuu tan ku faafiyay xilligii xajka;",
+    "si looga marag furo dalalka, oo ay uga xifdiyaan dadkii xilligaas joogay ee waddammada kala duwan ka yimid.",
+    "Cibaadooyinku waa kuwo ku xiran waxyiga;",
+    "sidaas darteed waxba lagama sharciyeeyo marka laga reebo wixii Ilaahay iyo Rasuulka sharciyeeyeen.",
+    "Haddii cibaadadu sax tahay waa lagu camal falaa xataa haddii aan xikmaddeeda la ogeyn;",
+    "maxaa yeelay hoggaansanaanta dadka iyo addeecitaankooda marka ay fulinayaan waxay ka mid tahay xikmadaha loo jeedo.",
+    "Ka reebidda in si cibaado ah loo dhunkado dhagaxyada iyo wax kale oo shareecadu aanay dhunkashadooda soo sheegin."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8
+   ],
+   "text": [
+    "Sharciyadda dhunkashada Dhagaxa Madow ee kuwa dawaafaya marka ay la simaan, haddii ay si fudud u suurtowdo.",
+    "Ujeedada laga leeyahay dhunkashada Dhagaxa Madow waa raacidda Rasuulka nabadgelyo iyo naxariis Allaha siiyee.",
+    "An-Nawawi wuxuu yiri: Macnaheedu waa inaanu awood u lahayn anfac iyo dhib midna, iyo inuu yahay dhagax la abuuray sida makhluuqaadka kale ee aan dhibin aanna anfacin, Cumarna wuxuu tan ku faafiyay xilligii xajka; si looga marag furo dalalka, oo ay uga xifdiyaan dadkii xilligaas joogay ee waddammada kala duwan ka yimid.",
+    "Cibaadooyinku waa kuwo ku xiran waxyiga; sidaas darteed waxba lagama sharciyeeyo marka laga reebo wixii Ilaahay iyo Rasuulka sharciyeeyeen.",
+    "Haddii cibaadadu sax tahay waa lagu camal falaa xataa haddii aan xikmaddeeda la ogeyn; maxaa yeelay hoggaansanaanta dadka iyo addeecitaankooda marka ay fulinayaan waxay ka mid tahay xikmadaha loo jeedo.",
+    "Ka reebidda in si cibaado ah loo dhunkado dhagaxyada iyo wax kale oo shareecadu aanay dhunkashadooda soo sheegin."
+   ],
+   "backSentences": [
+    "The legitimacy of kissing the Black Stone for those performing tawaf when they come level with it, if it is easily possible.",
+    "What is intended by kissing the Black Stone is following the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "An-Nawawi said: Its meaning is that it has no power to benefit or harm, and that it is a created stone like the other created things that neither harm nor benefit; and Umar made this known in the season;",
+    "so that it would be witnessed in the lands and the people of the season, from different homelands, would preserve it from him.",
+    "Acts of worship are fixed by revelation;",
+    "so nothing of them is legislated except what Allah and His Messenger legislated.",
+    "If an act of worship is authentic, it is acted upon even if its wisdom is not known;",
+    "because people's compliance and obedience in performing it is among the wisdoms intended.",
+    "The prohibition of kissing, by way of worship, stones and other things whose kissing the Sharia has not mentioned."
+   ],
+   "backTranslation": "The legitimacy of kissing the Black Stone for those performing tawaf when they come level with it, if it is easily possible. What is intended by kissing the Black Stone is following the Messenger of Allah, peace and blessings of Allah be upon him. An-Nawawi said: Its meaning is that it has no power to benefit or harm, and that it is a created stone like the other created things that neither harm nor benefit; and Umar made this known in the season; so that it would be witnessed in the lands and the people of the season, from different homelands, would preserve it from him. Acts of worship are fixed by revelation; so nothing of them is legislated except what Allah and His Messenger legislated. If an act of worship is authentic, it is acted upon even if its wisdom is not known; because people's compliance and obedience in performing it is among the wisdoms intended. The prohibition of kissing, by way of worship, stones and other things whose kissing the Sharia has not mentioned.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3026:sharh",
+   "hadith": "3026",
+   "field": "sharh",
+   "ar": "لم يكن النبي صلى الله عليه وسلم يستلم من الأركان الأربعة للكعبة إلا الركن الأسود والركن اليماني، فللبيت أربعة أركان، فللركن الشرقي منها فضيلتان:\n1. كونه على قواعد إبراهيم.\n2. وكون الحجر الأسود فيه. والركن اليماني له فضيلة واحدة، وهو كونه على قواعد إبراهيم. \nوليس للشامي والعراقي شيء من هذا، فإن تأسيسهما خارج عن أساس إبراهيم حيث أخرج الحجر من الكعبة من جهتهما؛ ولهذا فإنه يشرع استلام الحجر الأسود وتقبيله، ويشرع استلام الركن اليماني بلا تقبيل، ولا يشرع في حق الركنين الباقيين استلام ولا تقبيل، والشرع مبناه على الاتباع، لا على الإحداث والابتداع، ولله في شرعه حكم وأسرار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3026",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee kama taaban jirin afarta tiir ee Kacbada midna marka laga reebo tiirka Dhagaxa Madow iyo tiirka Yamaaniga; Baytku wuxuu leeyahay afar tiir, tiirka bari ee ka mid ahna wuxuu leeyahay laba fadli:",
+    "1.",
+    "Inuu ku yaal aasaaskii Ibraahiim.",
+    "2.",
+    "Iyo in Dhagaxa Madow uu ku yaal.",
+    "Tiirka Yamaaniguna wuxuu leeyahay hal fadli, waana inuu ku yaal aasaaskii Ibraahiim.",
+    "Tiirka Shaamiga iyo kan Ciraaqiguna waxba kama laha arrintan, waayo dhismahoodu wuxuu ka baxsan yahay aasaaskii Ibraahiim, maadaama al-Xijr laga reebay Kacbada dhinacooda;",
+    "sidaas darteed waxaa la sharciyeeyay taabashada Dhagaxa Madow iyo dhunkashadiisa, waxaana la sharciyeeyay taabashada tiirka Yamaaniga iyadoo aan la dhunkan, labada tiir ee haray lagama sharciyeeyin taabasho iyo dhunkasho midna; shareecaduna waxay ku dhisan tahay raacid, ee kuma dhisna hal-abuur iyo bidco, Ilaahayna wuxuu shareecadiisa ku leeyahay xikmado iyo siro."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    6
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee kama taaban jirin afarta tiir ee Kacbada midna marka laga reebo tiirka Dhagaxa Madow iyo tiirka Yamaaniga; Baytku wuxuu leeyahay afar tiir, tiirka bari ee ka mid ahna wuxuu leeyahay laba fadli:\n\n1. Inuu ku yaal aasaaskii Ibraahiim.\n\n2. Iyo in Dhagaxa Madow uu ku yaal. Tiirka Yamaaniguna wuxuu leeyahay hal fadli, waana inuu ku yaal aasaaskii Ibraahiim.\n\nTiirka Shaamiga iyo kan Ciraaqiguna waxba kama laha arrintan, waayo dhismahoodu wuxuu ka baxsan yahay aasaaskii Ibraahiim, maadaama al-Xijr laga reebay Kacbada dhinacooda; sidaas darteed waxaa la sharciyeeyay taabashada Dhagaxa Madow iyo dhunkashadiisa, waxaana la sharciyeeyay taabashada tiirka Yamaaniga iyadoo aan la dhunkan, labada tiir ee haray lagama sharciyeeyin taabasho iyo dhunkasho midna; shareecaduna waxay ku dhisan tahay raacid, ee kuma dhisna hal-abuur iyo bidco, Ilaahayna wuxuu shareecadiisa ku leeyahay xikmado iyo siro.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, used to touch, of the four corners of the Kaaba, only the corner of the Black Stone and the Yemeni corner; the House has four corners, and the eastern corner of them has two merits:",
+    "1.",
+    "That it is on the foundations of Ibrahim.",
+    "2.",
+    "And that the Black Stone is in it.",
+    "And the Yemeni corner has one merit, which is that it is on the foundations of Ibrahim.",
+    "And the Syrian and the Iraqi corners have none of this, for their foundation is outside the foundation of Ibrahim, since al-Hijr was left outside the Kaaba on their side;",
+    "and for this it is legislated to touch the Black Stone and kiss it, and it is legislated to touch the Yemeni corner without kissing, and for the two remaining corners neither touching nor kissing is legislated; the Sharia is built on following, not on innovating and inventing, and Allah has wisdoms and secrets in His Sharia."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, used to touch, of the four corners of the Kaaba, only the corner of the Black Stone and the Yemeni corner; the House has four corners, and the eastern corner of them has two merits: 1. That it is on the foundations of Ibrahim. 2. And that the Black Stone is in it. And the Yemeni corner has one merit, which is that it is on the foundations of Ibrahim. And the Syrian and the Iraqi corners have none of this, for their foundation is outside the foundation of Ibrahim, since al-Hijr was left outside the Kaaba on their side; and for this it is legislated to touch the Black Stone and kiss it, and it is legislated to touch the Yemeni corner without kissing, and for the two remaining corners neither touching nor kissing is legislated; the Sharia is built on following, not on innovating and inventing, and Allah has wisdoms and secrets in His Sharia.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3026:benefits",
+   "hadith": "3026",
+   "field": "benefits",
+   "ar": [
+    "استحباب استلام الركنين اليمانيين.",
+    "عدم مشروعية استلام غير الركنين اليمانيين من أركان الكعبة ولا غيرها من المقدسات.",
+    "السنة كما تكون في الأفعال تكون كذلك في المتروكات، فإذا وُجِد سبب الفعل في عهد النبي -صلى الله عليه وسلم-  فلم يفعل؛ دل هذا على أن السنة تركه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3026",
+   "sentences": [
+    "In la jecel yahay taabashada labada tiir ee Yamaaniga.",
+    "In aan la sharciyeynin taabashada wax aan ahayn labada tiir ee Yamaaniga, ha ahaadeen tiirarka Kacbada ama meelaha kale ee barakaysan.",
+    "Sunada sida ay falalka ugu jirto ayay waxyaabaha la dayacay ugu jirtaa; haddii sababta fal ay jirtay waqtigii Nabiga nabadgelyo iyo naxariis Allaha siiyee oo uusan samayn;",
+    "taasi waxay tilmaamaysaa in Sunada ay tahay ka tagiddiisa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "In la jecel yahay taabashada labada tiir ee Yamaaniga.",
+    "In aan la sharciyeynin taabashada wax aan ahayn labada tiir ee Yamaaniga, ha ahaadeen tiirarka Kacbada ama meelaha kale ee barakaysan.",
+    "Sunada sida ay falalka ugu jirto ayay waxyaabaha la dayacay ugu jirtaa; haddii sababta fal ay jirtay waqtigii Nabiga nabadgelyo iyo naxariis Allaha siiyee oo uusan samayn; taasi waxay tilmaamaysaa in Sunada ay tahay ka tagiddiisa."
+   ],
+   "backSentences": [
+    "The recommendation of touching the two Yemeni corners.",
+    "That touching other than the two Yemeni corners, of the corners of the Kaaba or of other sacred places, is not legislated.",
+    "The Sunnah, as it is in deeds, is likewise in things left undone; so if the cause of an act existed in the time of the Prophet, peace and blessings of Allah be upon him, and he did not do it;",
+    "this shows that the Sunnah is to leave it."
+   ],
+   "backTranslation": "The recommendation of touching the two Yemeni corners. That touching other than the two Yemeni corners, of the corners of the Kaaba or of other sacred places, is not legislated. The Sunnah, as it is in deeds, is likewise in things left undone; so if the cause of an act existed in the time of the Prophet, peace and blessings of Allah be upon him, and he did not do it; this shows that the Sunnah is to leave it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3030:sharh",
+   "hadith": "3030",
+   "field": "sharh",
+   "ar": "يخبر أنس بن مالك رضي الله عنه أنه كان هو وخادم مقارب لسِنِّهِ يَتْبعان النبي صلى الله عليه وسلم إذا خرج لقضاء حاجته، يحملان معهما عصًا لها سنان مثل سنان الرمح ليجعلها سترة يعلق عليها شيء ساتر أو سترة لصلاته، ويحملان معهما أيضًا إناء صغير من جلد مملوءًا بالماء، فإذا فرغ النبي صلى الله عليه وسلم من قضاء حاجته ناوله أحدهما الإناء، فيستنجي بالماء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3030",
+   "sentences": [
+    "Anas ibnu Maalik, Allaha ka raali ahaade, wuxuu sheegay inuu isaga iyo adeege da'diisa ku dhow ay raaci jireen Nabiga nabadgelyo iyo naxariis Allaha siiyee markuu u baxo inuu xaajadiisa gudto, iyagoo sita ul leh af fiiqan oo la mid ah afka warmaha, si uu uga dhigo dabool wax qarinaya lagu sudho ama sutro salaaddiisa, waxayna sidoo kale sidan jireen weel yar oo harag ah oo biyo ka buuxaan; markii Nabigu nabadgelyo iyo naxariis Allaha siiyee dhammeeyo xaajadiisa midkood ayaa u dhiibi jiray weelka, markaasuu biyaha ku istinjaysan jiray."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anas ibnu Maalik, Allaha ka raali ahaade, wuxuu sheegay inuu isaga iyo adeege da'diisa ku dhow ay raaci jireen Nabiga nabadgelyo iyo naxariis Allaha siiyee markuu u baxo inuu xaajadiisa gudto, iyagoo sita ul leh af fiiqan oo la mid ah afka warmaha, si uu uga dhigo dabool wax qarinaya lagu sudho ama sutro salaaddiisa, waxayna sidoo kale sidan jireen weel yar oo harag ah oo biyo ka buuxaan; markii Nabigu nabadgelyo iyo naxariis Allaha siiyee dhammeeyo xaajadiisa midkood ayaa u dhiibi jiray weelka, markaasuu biyaha ku istinjaysan jiray.",
+   "backSentences": [
+    "Anas ibn Malik, may Allah be pleased with him, tells that he and a servant close to his age used to follow the Prophet, peace and blessings of Allah be upon him, when he went out to relieve himself, carrying with them a stick with a point like the point of a spear, to make it a screen on which something covering is hung, or a sutrah for his prayer, and they also carried with them a small vessel of leather filled with water; when the Prophet, peace and blessings of Allah be upon him, had finished relieving himself, one of them handed him the vessel, and he cleaned himself with the water."
+   ],
+   "backTranslation": "Anas ibn Malik, may Allah be pleased with him, tells that he and a servant close to his age used to follow the Prophet, peace and blessings of Allah be upon him, when he went out to relieve himself, carrying with them a stick with a point like the point of a spear, to make it a screen on which something covering is hung, or a sutrah for his prayer, and they also carried with them a small vessel of leather filled with water; when the Prophet, peace and blessings of Allah be upon him, had finished relieving himself, one of them handed him the vessel, and he cleaned himself with the water.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3030:benefits",
+   "hadith": "3030",
+   "field": "benefits",
+   "ar": [
+    "استعداد المسلم بطَهوره عند قضاء الحاجة؛ لئلا يُحْوِجَه إلى القيام فيتلوّث.",
+    "حفظ العورة عند قضاء الحاجة عن أن ينظر إليها أحد؛ لأن النظر إلى العورة محرم، فكان يركز العصا في الأرض وينصب عليها الثوب الساتر.",
+    "تعليم الأبناء الآداب الإسلامية وتربيتهم عليها؛ ليتوارثوها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3030",
+   "sentences": [
+    "Isu diyaarinta muslimka ee biyaha daahirnimadiisa marka uu xaajadiisa gudanayo;",
+    "si aanu ugu baahan inuu kaco oo wasakhoobo.",
+    "Ilaalinta cawrada marka xaajada la gudanayo si aanu cidina u eegin;",
+    "maxaa yeelay eegidda cawradu waa xaaraan, sidaas darteed wuxuu ushii dhulka ku taagi jiray oo maradii qarinaysay ku dul kor taagi jiray.",
+    "Barashada carruurta akhlaaqda Islaamka iyo ku korinteeda;",
+    "si ay u dhaxlaan."
+   ],
+   "breaks": [
+    0,
+    2,
+    4
+   ],
+   "text": [
+    "Isu diyaarinta muslimka ee biyaha daahirnimadiisa marka uu xaajadiisa gudanayo; si aanu ugu baahan inuu kaco oo wasakhoobo.",
+    "Ilaalinta cawrada marka xaajada la gudanayo si aanu cidina u eegin; maxaa yeelay eegidda cawradu waa xaaraan, sidaas darteed wuxuu ushii dhulka ku taagi jiray oo maradii qarinaysay ku dul kor taagi jiray.",
+    "Barashada carruurta akhlaaqda Islaamka iyo ku korinteeda; si ay u dhaxlaan."
+   ],
+   "backSentences": [
+    "The Muslim's preparing his water for purification when relieving himself;",
+    "so that he is not forced to stand up and become soiled.",
+    "Guarding the private parts when relieving oneself from anyone looking at them;",
+    "because looking at the private parts is forbidden, so he used to fix the stick in the ground and set up the covering cloth on it.",
+    "Teaching children Islamic manners and raising them on them;",
+    "so that they inherit them."
+   ],
+   "backTranslation": "The Muslim's preparing his water for purification when relieving himself; so that he is not forced to stand up and become soiled. Guarding the private parts when relieving oneself from anyone looking at them; because looking at the private parts is forbidden, so he used to fix the stick in the ground and set up the covering cloth on it. Teaching children Islamic manners and raising them on them; so that they inherit them.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3034:sharh",
+   "hadith": "3034",
+   "field": "sharh",
+   "ar": "أنَّ النبي صلى الله عليه وسلم أفاض من عرفة فسمع وراءه صوتًا شديدًا وضربًا وزجرًا للإبل وأصواتًا للإبل، وكان هذا المشهد من الناس نتيجة ما تعودوه زمن الجاهلية؛ لأنهم كانوا في أيام الجاهلية إذا دفعوا من عرفة أسرعوا إسراعًا عظيمًا يبادرون النهار قبل أن يظلم الجو، فكانوا يضربون الإبل ضربًا شديدًا، فأشار النبي صلى الله عليه وسلم إليهم بسوطه، وقال: أيها الناس الزموا الطمأنينة والهدوء، فإن البر والخير ليس بالإسراع والإيضاع وهو نوع من السير سريع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3034",
+   "sentences": [
+    "In Nabigu nabadgelyo iyo naxariis Allaha siiyee uu ka dhaqaaqay «عرفة فسمع وراءه» cod xoog leh, garaacid iyo kaxaynta geela iyo codadka geela, muuqaalkan dadka ka muuqdayna wuxuu ahaa natiijada wixii ay caadaysteen waqtigii jaahiliyadda;",
+    "maxaa yeelay waqtiyadii jaahiliyadda markay ka dhaqaaqaan Carafo waxay u degdegi jireen si aad ah, iyagoo ka horrayn rabay maalinta inta aan hawadu madoobaan, geelana si xoog leh ayay u garaaci jireen; markaasaa Nabigu nabadgelyo iyo naxariis Allaha siiyee jeedalkiisa ugu tilmaamay oo yiri: Dadow, ku dhegga xasilloonida iyo degganaanta, waayo wanaagga iyo khayrku kuma jiraan degdegga iyo al-iidaac, oo ah nooc socod degdeg ah."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "In Nabigu nabadgelyo iyo naxariis Allaha siiyee uu ka dhaqaaqay «عرفة فسمع وراءه» cod xoog leh, garaacid iyo kaxaynta geela iyo codadka geela, muuqaalkan dadka ka muuqdayna wuxuu ahaa natiijada wixii ay caadaysteen waqtigii jaahiliyadda; maxaa yeelay waqtiyadii jaahiliyadda markay ka dhaqaaqaan Carafo waxay u degdegi jireen si aad ah, iyagoo ka horrayn rabay maalinta inta aan hawadu madoobaan, geelana si xoog leh ayay u garaaci jireen; markaasaa Nabigu nabadgelyo iyo naxariis Allaha siiyee jeedalkiisa ugu tilmaamay oo yiri: Dadow, ku dhegga xasilloonida iyo degganaanta, waayo wanaagga iyo khayrku kuma jiraan degdegga iyo al-iidaac, oo ah nooc socod degdeg ah.",
+   "backSentences": [
+    "That the Prophet, peace and blessings of Allah be upon him, set out from «عرفة فسمع وراءه» a loud sound, beating and driving of the camels and the cries of camels, and this scene from the people was the result of what they had grown used to in the time of ignorance;",
+    "because in the days of ignorance, when they set out from Arafah, they hurried greatly, racing the daylight before the air grew dark, and they would beat the camels hard; so the Prophet, peace and blessings of Allah be upon him, pointed to them with his whip and said: O people, keep to calm and quiet, for righteousness and good are not in hurrying and in al-idaa', which is a fast kind of travel."
+   ],
+   "backTranslation": "That the Prophet, peace and blessings of Allah be upon him, set out from «عرفة فسمع وراءه» a loud sound, beating and driving of the camels and the cries of camels, and this scene from the people was the result of what they had grown used to in the time of ignorance; because in the days of ignorance, when they set out from Arafah, they hurried greatly, racing the daylight before the air grew dark, and they would beat the camels hard; so the Prophet, peace and blessings of Allah be upon him, pointed to them with his whip and said: O people, keep to calm and quiet, for righteousness and good are not in hurrying and in al-idaa', which is a fast kind of travel.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "عرفة فسمع وراءه"
+   ],
+   "keptMore": [
+    {
+     "ar": "عرفة فسمع وراءه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3034:benefits",
+   "hadith": "3034",
+   "field": "benefits",
+   "ar": [
+    "شفقة الرسول -صلى الله عليه وسلم- بأمته؛ فقد نهاهم عن الإسراع لئلا يتعبوا أنفسهم مع بُعد المسافة.",
+    "استحباب التأني والخشوع عند أداء العبادات.",
+    "أن ثواب العبادة إنما يكون بقدر الخشوع وحضور القلب فيها.",
+    "تكلف الإسراع في السير ليس مما يتقرب إلى الله به.",
+    "أنَّ البر ليس بالعجلة وإنما هو بالخضوع والخشوع والاستكانة لمن لا يخفى عليه شيء في الأرض ولا في السماء.",
+    "الهدوء والسكينة أعون على حضور القلب.",
+    "الحكمة في النهي عن الإسراع في قصد العبادة ما يفضي إليه الإسراع من التزاحم والتدافع وأذية المسلمين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3034",
+   "sentences": [
+    "Naxariista Rasuulka nabadgelyo iyo naxariis Allaha siiyee uu u hayay ummadda;",
+    "waayo wuxuu ka reebay degdegga si aysan naftooda u daalin iyadoo masaafadu dheer tahay.",
+    "In la jecel yahay tartiibsashada iyo khushuucda marka cibaadooyinka la gudanayo.",
+    "In abaalmarinta cibaadadu ay tahay oo keliya qaddarka khushuucda iyo joogitaanka qalbiga ee ku jira.",
+    "Isku dirqinta degdegga socodka kama mid aha waxa Ilaahay loogu dhowaado.",
+    "In wanaaggu aanu ku jirin degdegga, balse uu ku jiro is-hoosaysiinta, khushuucda iyo is-yareynta Kan (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5].",
+    "Degganaanta iyo xasilloonidu waxay aad ugu gargaaraan joogitaanka qalbiga.",
+    "Xikmadda ka reebidda degdegga marka cibaado loo socdo waa waxa degdeggu keeno oo ah is-buuxin, is-riixid iyo dhibaataynta muslimiinta."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Naxariista Rasuulka nabadgelyo iyo naxariis Allaha siiyee uu u hayay ummadda; waayo wuxuu ka reebay degdegga si aysan naftooda u daalin iyadoo masaafadu dheer tahay.",
+    "In la jecel yahay tartiibsashada iyo khushuucda marka cibaadooyinka la gudanayo.",
+    "In abaalmarinta cibaadadu ay tahay oo keliya qaddarka khushuucda iyo joogitaanka qalbiga ee ku jira.",
+    "Isku dirqinta degdegga socodka kama mid aha waxa Ilaahay loogu dhowaado.",
+    "In wanaaggu aanu ku jirin degdegga, balse uu ku jiro is-hoosaysiinta, khushuucda iyo is-yareynta Kan (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5].",
+    "Degganaanta iyo xasilloonidu waxay aad ugu gargaaraan joogitaanka qalbiga.",
+    "Xikmadda ka reebidda degdegga marka cibaado loo socdo waa waxa degdeggu keeno oo ah is-buuxin, is-riixid iyo dhibaataynta muslimiinta."
+   ],
+   "backSentences": [
+    "The compassion of the Messenger, peace and blessings of Allah be upon him, for his Ummah;",
+    "for he forbade them to hurry lest they tire themselves with the long distance.",
+    "The recommendation of deliberateness and humility when performing acts of worship.",
+    "That the reward of worship is only according to the humility and the presence of heart in it.",
+    "Straining to hurry in travel is not among the things by which one draws near to Allah.",
+    "That righteousness is not in haste, but in submission, humility and lowliness before the One (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5].",
+    "Calm and tranquillity help more towards presence of heart.",
+    "The wisdom in forbidding hurrying when going to worship is what hurrying leads to of crowding, pushing and harming the Muslims."
+   ],
+   "backTranslation": "The compassion of the Messenger, peace and blessings of Allah be upon him, for his Ummah; for he forbade them to hurry lest they tire themselves with the long distance. The recommendation of deliberateness and humility when performing acts of worship. That the reward of worship is only according to the humility and the presence of heart in it. Straining to hurry in travel is not among the things by which one draws near to Allah. That righteousness is not in haste, but in submission, humility and lowliness before the One (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5]. Calm and tranquillity help more towards presence of heart. The wisdom in forbidding hurrying when going to worship is what hurrying leads to of crowding, pushing and harming the Muslims.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "لا يخفى عليه شيء في الأرض ولا في السماء",
+     "sura": 3,
+     "aya": 5,
+     "whole": false,
+     "translit": "lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā'"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -2327,6 +2777,10 @@
   {
    "id": "3020:benefits",
    "reason": "Benefit 2 quotes «كان ذلك إذا طاف الطواف الأول» (Sahih Muslim), a hadith with no number in our data: decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3024:sharh",
+   "reason": "The explanation restates the hadith by its words: the checker keeps «فقبله، فقال: إني أعلم أنك حجر …» as the hadith's own words, 58% of its Arabic words (kept_share above 0.5, decision 79 «الشرح يعيد الحديث بلفظه»): left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
