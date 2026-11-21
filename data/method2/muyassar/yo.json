@@ -1,0 +1,256 @@
+{
+ "lang": "yo",
+ "set": "muyassar",
+ "about": "Item A1, batches 1, 2 and 3 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into Yoruba by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28; 3: Juz' 27, then Juz' 26) that have no tafsir in Yoruba by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, `sentences` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), `backSentences` the translation back into English for the reviewer, `glossaryTerms` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ)",
+ "translator": "Claude Opus 5.5 (claude-opus-5-5), the strongest model at hand, with scripts/translate/glossary/yo.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 5342,
+ "rows": [
+  {
+   "id": "quran:1:3",
+   "ar": "(الرَّحْمَنِ) الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ)، بالمؤمنين، وهما اسمان من أسماء الله تعالى.",
+   "sentences": [
+    "(Àjọkẹ́-ayé) Ẹni tí ìkẹ́ Rẹ̀ gbòòrò mọ́ gbogbo ẹ̀dá, (Àṣàkẹ́-ọ̀run) fún àwọn onígbàgbọ́ òdodo; àwọn méjèèjì jẹ́ orúkọ méjì nínú àwọn orúkọ Allāhu, Ẹni tí Ó ga."
+   ],
+   "text": "(Àjọkẹ́-ayé) Ẹni tí ìkẹ́ Rẹ̀ gbòòrò mọ́ gbogbo ẹ̀dá, (Àṣàkẹ́-ọ̀run) fún àwọn onígbàgbọ́ òdodo; àwọn méjèèjì jẹ́ orúkọ méjì nínú àwọn orúkọ Allāhu, Ẹni tí Ó ga.",
+   "backSentences": [
+    "(The Beneficent) the One whose mercy extends to all creation, (the Merciful) to the believers; the two are two of the names of Allah, the Exalted."
+   ],
+   "backTranslation": "(The Beneficent) the One whose mercy extends to all creation, (the Merciful) to the believers; the two are two of the names of Allah, the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:4",
+   "ar": "وهو سبحانه وحده مالك يوم القيامة، وهو يوم الجزاء على الأعمال. وفي قراءة المسلم لهذه الآية في كل ركعة من صلواته تذكير له باليوم الآخر، وحثٌّ له على الاستعداد بالعمل الصالح، والكف عن المعاصي والسيئات.",
+   "sentences": [
+    "Òun - Ó mọ́, Ó ga - nìkan ni Olùkápá Ọjọ́ Àjíǹde, òun sì ni ọjọ́ ẹ̀san lórí àwọn iṣẹ́.",
+    "Kíkà tí Mùsùlùmí ń ka āyah yìí ní gbogbo rak‘ah nínú àwọn ìrun rẹ̀ jẹ́ ìrántí fún un nípa Ọjọ́ Ìkẹ́yìn, àti ìrọ́nilágbára fún un láti múra sílẹ̀ pẹ̀lú iṣẹ́ rere, àti láti jáwọ́ nínú àwọn àìgbọràn àti àwọn iṣẹ́ ibi."
+   ],
+   "text": "Òun - Ó mọ́, Ó ga - nìkan ni Olùkápá Ọjọ́ Àjíǹde, òun sì ni ọjọ́ ẹ̀san lórí àwọn iṣẹ́. Kíkà tí Mùsùlùmí ń ka āyah yìí ní gbogbo rak‘ah nínú àwọn ìrun rẹ̀ jẹ́ ìrántí fún un nípa Ọjọ́ Ìkẹ́yìn, àti ìrọ́nilágbára fún un láti múra sílẹ̀ pẹ̀lú iṣẹ́ rere, àti láti jáwọ́ nínú àwọn àìgbọràn àti àwọn iṣẹ́ ibi.",
+   "backSentences": [
+    "He alone – the Glorified, the Exalted – is the Master of the Day of Resurrection, and it is the day of recompense for deeds.",
+    "The Muslim's reciting this verse in every rak'ah of his prayers is a reminder to him of the Last Day, and an urging for him to prepare with righteous deeds and to refrain from disobedience and evil deeds."
+   ],
+   "backTranslation": "He alone – the Glorified, the Exalted – is the Master of the Day of Resurrection, and it is the day of recompense for deeds. The Muslim's reciting this verse in every rak'ah of his prayers is a reminder to him of the Last Day, and an urging for him to prepare with righteous deeds and to refrain from disobedience and evil deeds.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:2",
+   "ar": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به المتقون بالعلم النافع والعمل الصالح وهم الذين يخافون الله، ويتبعون أحكامه.",
+   "sentences": [
+    "Ìyẹn ni al-Ƙur’ān, ó jẹ́ Tírà ńlá tí kò sí iyèméjì pé ó wá láti ọ̀dọ̀ Allāhu, nítorí náà kò tọ́ kí ẹnikẹ́ni ṣiyèméjì nípa rẹ̀ nítorí ìtànmọ́lẹ̀ rẹ̀; àwọn olùbẹ̀rù ló ń jẹ àǹfààní rẹ̀ pẹ̀lú ìmọ̀ àǹfààní àti iṣẹ́ rere, àwọn sì ni àwọn tó ń bẹ̀rù Allāhu, tí wọ́n ń tẹ̀lé àwọn òfin Rẹ̀."
+   ],
+   "text": "Ìyẹn ni al-Ƙur’ān, ó jẹ́ Tírà ńlá tí kò sí iyèméjì pé ó wá láti ọ̀dọ̀ Allāhu, nítorí náà kò tọ́ kí ẹnikẹ́ni ṣiyèméjì nípa rẹ̀ nítorí ìtànmọ́lẹ̀ rẹ̀; àwọn olùbẹ̀rù ló ń jẹ àǹfààní rẹ̀ pẹ̀lú ìmọ̀ àǹfààní àti iṣẹ́ rere, àwọn sì ni àwọn tó ń bẹ̀rù Allāhu, tí wọ́n ń tẹ̀lé àwọn òfin Rẹ̀.",
+   "backSentences": [
+    "That is the Quran, the great Book about which there is no doubt that it is from Allah, so it is not right for anyone to doubt it because of its clarity; the God-fearing benefit from it with beneficial knowledge and righteous deeds, and they are those who fear Allah and follow His rulings."
+   ],
+   "backTranslation": "That is the Quran, the great Book about which there is no doubt that it is from Allah, so it is not right for anyone to doubt it because of its clarity; the God-fearing benefit from it with beneficial knowledge and righteous deeds, and they are those who fear Allah and follow His rulings.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:5",
+   "ar": "أصحاب هذه الصفات يسيرون على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه هربوا.",
+   "sentences": [
+    "Àwọn tó ní àwọn ìwà wọ̀nyí ń rìn lórí ìmọ́lẹ̀ láti ọ̀dọ̀ Olúwa wọn àti pẹ̀lú àṣeyọrí láti ọ̀dọ̀ Ẹlẹ́dàá wọn àti Olùtọ́nisọ́nà wọn, àwọn sì ni olùjèrè tí wọ́n rí ohun tí wọ́n ń wá, tí wọ́n sì bọ́ lọ́wọ́ aburú ohun tí wọ́n ń sá fún."
+   ],
+   "text": "Àwọn tó ní àwọn ìwà wọ̀nyí ń rìn lórí ìmọ́lẹ̀ láti ọ̀dọ̀ Olúwa wọn àti pẹ̀lú àṣeyọrí láti ọ̀dọ̀ Ẹlẹ́dàá wọn àti Olùtọ́nisọ́nà wọn, àwọn sì ni olùjèrè tí wọ́n rí ohun tí wọ́n ń wá, tí wọ́n sì bọ́ lọ́wọ́ aburú ohun tí wọ́n ń sá fún.",
+   "backSentences": [
+    "Those who have these characteristics walk upon a light from their Lord and with success from their Creator and Guide, and they are the successful who found what they sought and were saved from the evil of what they fled."
+   ],
+   "backTranslation": "Those who have these characteristics walk upon a light from their Lord and with success from their Creator and Guide, and they are the successful who found what they sought and were saved from the evil of what they fled.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:7",
+   "ar": "طبع الله على قلوب هؤلاء وعلى سمعهم، وجعل على أبصارهم غطاء؛ بسبب كفرهم وعنادهم مِن بعد ما تبيَّن لهم الحق، فلم يوفقهم للهدى، ولهم عذاب شديد في نار جهنم.",
+   "sentences": [
+    "“Allāhu fi èdídí dí ọkàn wọn àti ìgbọ́rọ̀ wọn. Èbìbò sì bo ìríran wọn. Ìyà ńlá sì wà fún wọn.” [al-Baƙarah 2:7, ìtumọ̀ al-Ƙur’ān ti Mikail], ìyẹn ni pé Allāhu pa ọkàn àwọn wọ̀nyí àti etí wọn mọ́, Ó sì fi ìbòjú bo ojú wọn;",
+    "nítorí àìgbàgbọ́ wọn àti agídí wọn lẹ́yìn ìgbà tí òdodo ti hàn sí wọn, nítorí náà kò fún wọn ní ìmọ̀nà, ìyà tó lágbára sì wà fún wọn nínú Iná Jahanamọ."
+   ],
+   "text": "“Allāhu fi èdídí dí ọkàn wọn àti ìgbọ́rọ̀ wọn. Èbìbò sì bo ìríran wọn. Ìyà ńlá sì wà fún wọn.” [al-Baƙarah 2:7, ìtumọ̀ al-Ƙur’ān ti Mikail], ìyẹn ni pé Allāhu pa ọkàn àwọn wọ̀nyí àti etí wọn mọ́, Ó sì fi ìbòjú bo ojú wọn; nítorí àìgbàgbọ́ wọn àti agídí wọn lẹ́yìn ìgbà tí òdodo ti hàn sí wọn, nítorí náà kò fún wọn ní ìmọ̀nà, ìyà tó lágbára sì wà fún wọn nínú Iná Jahanamọ.",
+   "backSentences": [
+    "\"Allah has set a seal upon their hearts and upon their hearing, and over their vision is a veil. And for them is a great punishment.\" [2:7, in the Sahih International translation], that is, Allah sealed the hearts of these people and their hearing, and placed a covering over their eyes;",
+    "because of their disbelief and obstinacy after the truth had become clear to them, so He did not grant them guidance, and a severe punishment is for them in the Fire of Hell."
+   ],
+   "backTranslation": "\"Allah has set a seal upon their hearts and upon their hearing, and over their vision is a veil. And for them is a great punishment.\" [2:7, in the Sahih International translation], that is, Allah sealed the hearts of these people and their hearing, and placed a covering over their eyes; because of their disbelief and obstinacy after the truth had become clear to them, so He did not grant them guidance, and a severe punishment is for them in the Fire of Hell.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.jahannam"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:7",
+     "sura": 2,
+     "aya": 7,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu fi èdídí dí ọkàn wọn àti ìgbọ́rọ̀ wọn. Èbìbò sì bo ìríran wọn. Ìyà ńlá sì wà fún wọn.",
+     "ar": "خَتَمَ اللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ ۖ وَعَلَىٰ أَبْصَارِهِمْ غِشَاوَةٌ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:8",
+   "ar": "ومن الناس فريق يتردد متحيِّرًا بين المؤمنين والكافرين، وهم المنافقون الذين يقولون بألسنتهم: صدَّقْنَا بالله وباليوم الآخر، وهم في باطنهم كاذبون لم يؤمنوا.",
+   "sentences": [
+    "Àwọn ènìyàn kan wà tó ń ṣiyèméjì tí wọ́n sì ń ṣe ìdàrúdàpọ̀ láàrin àwọn onígbàgbọ́ òdodo àti àwọn aláìgbàgbọ́, àwọn ni àwọn ṣekárími tí wọ́n ń fi ahọ́n wọn sọ pé: a gba Allāhu gbọ́ àti Ọjọ́ Ìkẹ́yìn, ṣùgbọ́n nínú ọkàn wọn, òpùrọ́ ni wọ́n, wọn kò gbàgbọ́."
+   ],
+   "text": "Àwọn ènìyàn kan wà tó ń ṣiyèméjì tí wọ́n sì ń ṣe ìdàrúdàpọ̀ láàrin àwọn onígbàgbọ́ òdodo àti àwọn aláìgbàgbọ́, àwọn ni àwọn ṣekárími tí wọ́n ń fi ahọ́n wọn sọ pé: a gba Allāhu gbọ́ àti Ọjọ́ Ìkẹ́yìn, ṣùgbọ́n nínú ọkàn wọn, òpùrọ́ ni wọ́n, wọn kò gbàgbọ́.",
+   "backSentences": [
+    "Among the people is a group that hesitates, confused between the believers and the disbelievers, and they are the hypocrites who say with their tongues: we believe in Allah and the Last Day, but in their hearts they are liars, they have not believed."
+   ],
+   "backTranslation": "Among the people is a group that hesitates, confused between the believers and the disbelievers, and they are the hypocrites who say with their tongues: we believe in Allah and the Last Day, but in their hearts they are liars, they have not believed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:9",
+   "ar": "يعتقدون بجهلهم أنهم يخادعون الله والذين آمنوا بإظهارهم الإيمان وإضمارهم الكفر، وما يخدعون إلا أنفسهم؛ لأن عاقبة خداعهم تعود عليهم. ومِن فرط جهلهم لا يُحِسُّون بذلك؛ لفساد قلوبهم.",
+   "sentences": [
+    "Wọ́n ń rò nínú àìmọ̀kan wọn pé àwọn ń tan Allāhu àti àwọn tó gbàgbọ́ ní òdodo nípa fífi ìgbàgbọ́ hàn àti fífi àìgbàgbọ́ pamọ́, wọn kò sì tan ẹnì kan bí kò ṣe ẹ̀mí ara wọn;",
+    "nítorí pé àyọrísí ẹ̀tàn wọn padà sórí wọn.",
+    "Nítorí ìwọ̀nba àìmọ̀kan wọn, wọn kò ní ìmọ̀lára ìyẹn;",
+    "nítorí ìbàjẹ́ ọkàn wọn."
+   ],
+   "text": "Wọ́n ń rò nínú àìmọ̀kan wọn pé àwọn ń tan Allāhu àti àwọn tó gbàgbọ́ ní òdodo nípa fífi ìgbàgbọ́ hàn àti fífi àìgbàgbọ́ pamọ́, wọn kò sì tan ẹnì kan bí kò ṣe ẹ̀mí ara wọn; nítorí pé àyọrísí ẹ̀tàn wọn padà sórí wọn. Nítorí ìwọ̀nba àìmọ̀kan wọn, wọn kò ní ìmọ̀lára ìyẹn; nítorí ìbàjẹ́ ọkàn wọn.",
+   "backSentences": [
+    "They think in their ignorance that they deceive Allah and those who believed by showing faith and concealing disbelief, and they deceive none but themselves;",
+    "because the outcome of their deception returns upon them.",
+    "Because of the extent of their ignorance they do not feel that;",
+    "because of the corruption of their hearts."
+   ],
+   "backTranslation": "They think in their ignorance that they deceive Allah and those who believed by showing faith and concealing disbelief, and they deceive none but themselves; because the outcome of their deception returns upon them. Because of the extent of their ignorance they do not feel that; because of the corruption of their hearts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:11",
+   "ar": "وإذا نُصحوا ليكفُّوا عن الإفساد في الأرض بالكفر والمعاصي، وإفشاء أسرار المؤمنين، وموالاة الكافرين، قالوا كذبًا وجدالا إنما نحن أهل الإصلاح.",
+   "sentences": [
+    "Nígbà tí wọ́n bá gbà wọ́n níyànjú láti jáwọ́ nínú ìbàjẹ́ ilẹ̀ nípasẹ̀ àìgbàgbọ́ àti àwọn ẹ̀ṣẹ̀, àti títú àṣírí àwọn onígbàgbọ́ òdodo àti ṣíṣe ọ̀rẹ́ àwọn aláìgbàgbọ́, wọ́n á wí, ní irọ́ àti àríyànjiyàn, pé: àwa kúkú ni alátùn-únṣe."
+   ],
+   "text": "Nígbà tí wọ́n bá gbà wọ́n níyànjú láti jáwọ́ nínú ìbàjẹ́ ilẹ̀ nípasẹ̀ àìgbàgbọ́ àti àwọn ẹ̀ṣẹ̀, àti títú àṣírí àwọn onígbàgbọ́ òdodo àti ṣíṣe ọ̀rẹ́ àwọn aláìgbàgbọ́, wọ́n á wí, ní irọ́ àti àríyànjiyàn, pé: àwa kúkú ni alátùn-únṣe.",
+   "backSentences": [
+    "When they are advised to desist from corrupting the earth through disbelief and sins, disclosing the secrets of the believers and befriending the disbelievers, they say, in falsehood and argument: we are only the ones who set things right."
+   ],
+   "backTranslation": "When they are advised to desist from corrupting the earth through disbelief and sins, disclosing the secrets of the believers and befriending the disbelievers, they say, in falsehood and argument: we are only the ones who set things right.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:12",
+   "ar": "إنَّ هذا الذي يفعلونه ويزعمون أنه إصلاح هو عين الفساد، لكنهم بسبب جهلهم وعنادهم لا يُحِسُّون.",
+   "sentences": [
+    "Dájúdájú èyí tí wọ́n ń ṣe, tí wọ́n sì ń fojú sí pé àtúnṣe ni, òun gan-an ni ìbàjẹ́, ṣùgbọ́n nítorí àìmọ̀kan wọn àti agídí wọn, wọn kò fura."
+   ],
+   "text": "Dájúdájú èyí tí wọ́n ń ṣe, tí wọ́n sì ń fojú sí pé àtúnṣe ni, òun gan-an ni ìbàjẹ́, ṣùgbọ́n nítorí àìmọ̀kan wọn àti agídí wọn, wọn kò fura.",
+   "backSentences": [
+    "Indeed what they do and regard as setting right is itself the corruption, but because of their ignorance and obstinacy they do not perceive."
+   ],
+   "backTranslation": "Indeed what they do and regard as setting right is itself the corruption, but because of their ignorance and obstinacy they do not perceive.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:13",
+   "ar": "وإذا قيل للمنافقين: آمِنُوا -مثل إيمان الصحابة، وهو الإيمان بالقلب واللسان والجوارح-، جادَلوا وقالوا: أَنُصَدِّق مثل تصديق ضعاف العقل والرأي، فنكون نحن وهم في السَّفَهِ سواء؟ فردَّ الله عليهم بأن السَّفَهَ مقصور عليهم، وهم لا يعلمون أن ما هم فيه هو الضلال والخسران.",
+   "sentences": [
+    "Nígbà tí wọ́n bá sọ fún àwọn ṣekárími pé: ẹ gbàgbọ́ – bí ìgbàgbọ́ àwọn Sọhābah, èyí tí ó jẹ́ ìgbàgbọ́ pẹ̀lú ọkàn àti ahọ́n àti àwọn ẹ̀yà ara –, wọ́n á jiyàn, wọ́n á sì wí pé: ṣé kí á gbà bí àwọn aláìlérò àti aláìlóye ṣe gbà, kí á sì dà bí wọn nínú òmùgọ̀?",
+    "Allāhu sì fèsì pé òmùgọ̀ jẹ́ tiwọn nìkan, wọn kò sì mọ̀ pé ohun tí wọ́n wà nínú rẹ̀ ni ìṣìnà àti òfò."
+   ],
+   "text": "Nígbà tí wọ́n bá sọ fún àwọn ṣekárími pé: ẹ gbàgbọ́ – bí ìgbàgbọ́ àwọn Sọhābah, èyí tí ó jẹ́ ìgbàgbọ́ pẹ̀lú ọkàn àti ahọ́n àti àwọn ẹ̀yà ara –, wọ́n á jiyàn, wọ́n á sì wí pé: ṣé kí á gbà bí àwọn aláìlérò àti aláìlóye ṣe gbà, kí á sì dà bí wọn nínú òmùgọ̀? Allāhu sì fèsì pé òmùgọ̀ jẹ́ tiwọn nìkan, wọn kò sì mọ̀ pé ohun tí wọ́n wà nínú rẹ̀ ni ìṣìnà àti òfò.",
+   "backSentences": [
+    "When it is said to the hypocrites: believe – like the faith of the Companions, which is faith with the heart, the tongue and the limbs –, they argue and say: shall we accept as the weak of mind and opinion accepted, so that we and they are alike in foolishness?",
+    "And Allah replied that foolishness is restricted to them, and they do not know that what they are in is misguidance and loss."
+   ],
+   "backTranslation": "When it is said to the hypocrites: believe – like the faith of the Companions, which is faith with the heart, the tongue and the limbs –, they argue and say: shall we accept as the weak of mind and opinion accepted, so that we and they are alike in foolishness? And Allah replied that foolishness is restricted to them, and they do not know that what they are in is misguidance and loss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:14",
+   "ar": "هؤلاء المنافقون إذا قابلوا المؤمنين قالوا: صدَّقنا بالإسلام مثلكم، وإذا انصرفوا وذهبوا إلى زعمائهم الكفرة المتمردين على الله أكَّدوا لهم أنهم على ملة الكفر لم يتركوها، وإنما كانوا يَسْتَخِفُّون بالمؤمنين، ويسخرون منهم.",
+   "sentences": [
+    "Àwọn ṣekárími wọ̀nyí, nígbà tí wọ́n bá pàdé àwọn onígbàgbọ́ òdodo, wọ́n á wí pé: a gbàgbọ́ nínú Islām bí ẹ̀yin ṣe gbàgbọ́; nígbà tí wọ́n bá padà lọ bá àwọn olórí wọn, àwọn aláìgbàgbọ́ oníwà ọlọ̀tẹ̀ sí Allāhu, wọ́n á fi dá wọn lójú pé àwọn wà lórí ẹ̀sìn àìgbàgbọ́, àwọn kò fi í sílẹ̀, ṣùgbọ́n àwọn ń fi àwọn onígbàgbọ́ òdodo ṣe yẹ̀yẹ́ ni, wọ́n sì ń fi wọ́n ṣẹ̀sín."
+   ],
+   "text": "Àwọn ṣekárími wọ̀nyí, nígbà tí wọ́n bá pàdé àwọn onígbàgbọ́ òdodo, wọ́n á wí pé: a gbàgbọ́ nínú Islām bí ẹ̀yin ṣe gbàgbọ́; nígbà tí wọ́n bá padà lọ bá àwọn olórí wọn, àwọn aláìgbàgbọ́ oníwà ọlọ̀tẹ̀ sí Allāhu, wọ́n á fi dá wọn lójú pé àwọn wà lórí ẹ̀sìn àìgbàgbọ́, àwọn kò fi í sílẹ̀, ṣùgbọ́n àwọn ń fi àwọn onígbàgbọ́ òdodo ṣe yẹ̀yẹ́ ni, wọ́n sì ń fi wọ́n ṣẹ̀sín.",
+   "backSentences": [
+    "These hypocrites, when they meet the believers, say: we believed in Islam as you did; when they go back to their leaders, the disbelievers who are rebellious against Allah, they assure them that they are on the religion of disbelief, they have not left it, but they were only mocking the believers and ridiculing them."
+   ],
+   "backTranslation": "These hypocrites, when they meet the believers, say: we believed in Islam as you did; when they go back to their leaders, the disbelievers who are rebellious against Allah, they assure them that they are on the religion of disbelief, they have not left it, but they were only mocking the believers and ridiculing them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}
