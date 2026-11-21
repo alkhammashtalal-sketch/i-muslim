@@ -20,12 +20,12 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/5349",
    "sentences": [
-    "നിന്നുകൊണ്ട് വെള്ളം കുടിക്കുന്നതിനുള്ള വിലക്ക് ഈ ഹദീഥിൽ ഉൾപ്പെടുന്നു; നിന്ന് കുടിക്കേണ്ട ആവശ്യമില്ലാത്തപ്പോഴാണ് ഈ വിലക്ക്, അത് കറാഹത്താണ്."
+    "നിന്നുകൊണ്ട് കുടിക്കുന്നതിനുള്ള വിലക്ക് ഈ ഹദീഥിൽ ഉൾപ്പെടുന്നു; നിന്ന് കുടിക്കേണ്ട ആവശ്യമില്ലാത്തപ്പോഴാണ് ഈ വിലക്ക്, അത് കറാഹത്താണ്."
    ],
    "breaks": [
     0
    ],
-   "text": "നിന്നുകൊണ്ട് വെള്ളം കുടിക്കുന്നതിനുള്ള വിലക്ക് ഈ ഹദീഥിൽ ഉൾപ്പെടുന്നു; നിന്ന് കുടിക്കേണ്ട ആവശ്യമില്ലാത്തപ്പോഴാണ് ഈ വിലക്ക്, അത് കറാഹത്താണ്.",
+   "text": "നിന്നുകൊണ്ട് കുടിക്കുന്നതിനുള്ള വിലക്ക് ഈ ഹദീഥിൽ ഉൾപ്പെടുന്നു; നിന്ന് കുടിക്കേണ്ട ആവശ്യമില്ലാത്തപ്പോഴാണ് ഈ വിലക്ക്, അത് കറാഹത്താണ്.",
    "backSentences": [
     "The hadith includes the prohibition of a person drinking while standing; this prohibition applies when there is no need to drink standing, and it is one of disapproval."
    ],
@@ -167,25 +167,33 @@
    "url": "https://hadeethenc.com/ar/browse/hadith/8383",
    "sentences": [
     "വുദൂഅ് ചെയ്യുമ്പോൾ മുട്ടുകൾ കഴുകൽ നിർബന്ധമാണെന്നതിന് ഹദീഥ് തെളിവാണ്;",
-    "കാരണം നബി ﷺ തന്റെ മുട്ടുകളിൽ വെള്ളം ചുറ്റിക്കാറുണ്ടായിരുന്നു."
+    "കാരണം നബി ﷺ «كان يدير الماء على مرفقيه»."
    ],
    "breaks": [
     0
    ],
    "text": [
-    "വുദൂഅ് ചെയ്യുമ്പോൾ മുട്ടുകൾ കഴുകൽ നിർബന്ധമാണെന്നതിന് ഹദീഥ് തെളിവാണ്; കാരണം നബി ﷺ തന്റെ മുട്ടുകളിൽ വെള്ളം ചുറ്റിക്കാറുണ്ടായിരുന്നു."
+    "വുദൂഅ് ചെയ്യുമ്പോൾ മുട്ടുകൾ കഴുകൽ നിർബന്ധമാണെന്നതിന് ഹദീഥ് തെളിവാണ്; കാരണം നബി ﷺ «كان يدير الماء على مرفقيه»."
    ],
    "backSentences": [
     "The hadith is evidence for the obligation of washing the elbows in ablution;",
-    "because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows."
+    "because the Prophet (peace and blessings of Allah be upon him) «كان يدير الماء على مرفقيه»."
    ],
-   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows.",
+   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings of Allah be upon him) «كان يدير الماء على مرفقيه».",
    "glossaryTerms": [
     "s.nabi",
     "s.saw",
     "s.wudu"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "كان يدير الماء على مرفقيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يدير الماء على مرفقيه",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -199,22 +207,30 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/65634",
    "sentences": [
-    "ഇബ്‌നു അബ്ബാസ് റദിയല്ലാഹു അൻഹുമാ അറിയിച്ചു: നബി ﷺ ഇഹ്‌റാമിലായിരിക്കെ ഹിജാമ (കൊമ്പ് വെക്കൽ) ചെയ്തു; ഇഹ്‌റാമിലുള്ളവന് ഹിജാമ ചെയ്യാമെന്ന് ഈ ഹദീഥ് വ്യക്തമാക്കുന്നു."
+    "ഇബ്‌നു അബ്ബാസ് റദിയല്ലാഹു അൻഹുമാ അറിയിച്ചു: നബി ﷺ «احتجم وهو محرم»; ഇഹ്‌റാമിലുള്ളവന് ഹിജാമ (കൊമ്പ് വെക്കൽ) ചെയ്യാമെന്ന് ഈ ഹദീഥ് വ്യക്തമാക്കുന്നു."
    ],
    "breaks": [
     0
    ],
-   "text": "ഇബ്‌നു അബ്ബാസ് റദിയല്ലാഹു അൻഹുമാ അറിയിച്ചു: നബി ﷺ ഇഹ്‌റാമിലായിരിക്കെ ഹിജാമ (കൊമ്പ് വെക്കൽ) ചെയ്തു; ഇഹ്‌റാമിലുള്ളവന് ഹിജാമ ചെയ്യാമെന്ന് ഈ ഹദീഥ് വ്യക്തമാക്കുന്നു.",
+   "text": "ഇബ്‌നു അബ്ബാസ് റദിയല്ലാഹു അൻഹുമാ അറിയിച്ചു: നബി ﷺ «احتجم وهو محرم»; ഇഹ്‌റാമിലുള്ളവന് ഹിജാമ (കൊമ്പ് വെക്കൽ) ചെയ്യാമെന്ന് ഈ ഹദീഥ് വ്യക്തമാക്കുന്നു.",
    "backSentences": [
-    "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) had cupping done (hijamah) while in ihram, and the hadith shows that cupping is permitted for the muhrim."
+    "Ibn Abbas, may Allah be pleased with them both, reported: the Prophet (peace and blessings of Allah be upon him) «احتجم وهو محرم»; this hadith makes clear that the one in ihram may have cupping (hijamah) done."
    ],
-   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) had cupping done (hijamah) while in ihram, and the hadith shows that cupping is permitted for the muhrim.",
+   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, reported: the Prophet (peace and blessings of Allah be upon him) «احتجم وهو محرم»; this hadith makes clear that the one in ihram may have cupping (hijamah) done.",
    "glossaryTerms": [
     "s.nabi",
     "s.ra",
     "s.saw"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "احتجم وهو محرم"
+   ],
+   "keptMore": [
+    {
+     "ar": "احتجم وهو محرم",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -257,12 +273,12 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/65676",
    "sentences": [
-    "അബ്ദുല്ലാഹ് ഇബ്‌നു ഉമർ റദിയല്ലാഹു അൻഹുമാ അറിയിച്ചു: നബി ﷺ പറഞ്ഞു: കഅ്ബയെ ത്വവാഫ് ചെയ്ത് രണ്ട് റക്അത്ത് നമസ്കരിക്കുന്നവൻ, അതായത് ത്വവാഫിന്റെ സുന്നത്ത്, അവന്റെ പ്രതിഫലം ഒരു അടിമയെ മോചിപ്പിച്ചവന്റെ പ്രതിഫലം പോലെയാണ്; ത്വവാഫിന്റെ ശ്രേഷ്ഠതയ്ക്ക് ഇതിൽ സൂചനയുണ്ട്."
+    "അബ്ദുല്ലാഹ് ഇബ്‌നു ഉമർ റദിയല്ലാഹു അൻഹുമാ അറിയിച്ചു: നബി ﷺ പറഞ്ഞു: കഅ്ബയെ ത്വവാഫ് ചെയ്ത് രണ്ട് റക്അത്ത് നിസ്കരിക്കുന്നവൻ, അതായത് ത്വവാഫിന്റെ സുന്നത്ത്, അവന്റെ പ്രതിഫലം ഒരു അടിമയെ മോചിപ്പിച്ചവന്റെ പ്രതിഫലം പോലെയാണ്; ത്വവാഫിന്റെ ശ്രേഷ്ഠതയ്ക്ക് ഇതിൽ സൂചനയുണ്ട്."
    ],
    "breaks": [
     0
    ],
-   "text": "അബ്ദുല്ലാഹ് ഇബ്‌നു ഉമർ റദിയല്ലാഹു അൻഹുമാ അറിയിച്ചു: നബി ﷺ പറഞ്ഞു: കഅ്ബയെ ത്വവാഫ് ചെയ്ത് രണ്ട് റക്അത്ത് നമസ്കരിക്കുന്നവൻ, അതായത് ത്വവാഫിന്റെ സുന്നത്ത്, അവന്റെ പ്രതിഫലം ഒരു അടിമയെ മോചിപ്പിച്ചവന്റെ പ്രതിഫലം പോലെയാണ്; ത്വവാഫിന്റെ ശ്രേഷ്ഠതയ്ക്ക് ഇതിൽ സൂചനയുണ്ട്.",
+   "text": "അബ്ദുല്ലാഹ് ഇബ്‌നു ഉമർ റദിയല്ലാഹു അൻഹുമാ അറിയിച്ചു: നബി ﷺ പറഞ്ഞു: കഅ്ബയെ ത്വവാഫ് ചെയ്ത് രണ്ട് റക്അത്ത് നിസ്കരിക്കുന്നവൻ, അതായത് ത്വവാഫിന്റെ സുന്നത്ത്, അവന്റെ പ്രതിഫലം ഒരു അടിമയെ മോചിപ്പിച്ചവന്റെ പ്രതിഫലം പോലെയാണ്; ത്വവാഫിന്റെ ശ്രേഷ്ഠതയ്ക്ക് ഇതിൽ സൂചനയുണ്ട്.",
    "backSentences": [
     "Abdullah ibn Umar, may Allah be pleased with them both, reported that the Prophet (peace and blessings be upon him) said: whoever circumambulates the Kaaba and prays two rak'ahs, the sunnah of the circumambulation, his reward is like the reward of one who frees a slave, and in it is an indication of the merit of circumambulation."
    ],
@@ -291,13 +307,13 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/65676",
    "sentences": [
-    "ത്വവാഫിന്റെയും ത്വവാഫിന്റെ സുന്നത്ത് നമസ്കാരത്തിന്റെയും പ്രതിഫലത്തിന്റെ വിവരണം."
+    "ത്വവാഫിന്റെയും ത്വവാഫിന്റെ സുന്നത്ത് നിസ്കാരത്തിന്റെയും പ്രതിഫലത്തിന്റെ വിവരണം."
    ],
    "breaks": [
     0
    ],
    "text": [
-    "ത്വവാഫിന്റെയും ത്വവാഫിന്റെ സുന്നത്ത് നമസ്കാരത്തിന്റെയും പ്രതിഫലത്തിന്റെ വിവരണം."
+    "ത്വവാഫിന്റെയും ത്വവാഫിന്റെ സുന്നത്ത് നിസ്കാരത്തിന്റെയും പ്രതിഫലത്തിന്റെ വിവരണം."
    ],
    "backSentences": [
     "An explanation of the reward of circumambulation and of the sunnah prayer of circumambulation."
@@ -318,21 +334,29 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/66110",
    "sentences": [
-    "കുരിശ് പോലെ ചിത്രങ്ങളുള്ള ഒന്നും നബി ﷺ തന്റെ വീട്ടിൽ വെച്ചേക്കാറില്ല; അത് തകർത്ത് നിഷ്ഫലമാക്കി അതിന്റെ രൂപം മാറ്റാതെ അദ്ദേഹം അത് വിടാറില്ല."
+    "കുരിശ് പോലെയുള്ള ചിത്രങ്ങളുടെ കാര്യത്തിൽ നബി ﷺ «يترك في بيته شيئًا فيه» എന്ന രീതി സ്വീകരിച്ചിരുന്നില്ല; അത് തകർത്ത്, നിഷ്ഫലമാക്കി, അതിന്റെ രൂപം മാറ്റാതെ അദ്ദേഹം വിടാറില്ലായിരുന്നു."
    ],
    "breaks": [
     0
    ],
-   "text": "കുരിശ് പോലെ ചിത്രങ്ങളുള്ള ഒന്നും നബി ﷺ തന്റെ വീട്ടിൽ വെച്ചേക്കാറില്ല; അത് തകർത്ത് നിഷ്ഫലമാക്കി അതിന്റെ രൂപം മാറ്റാതെ അദ്ദേഹം അത് വിടാറില്ല.",
+   "text": "കുരിശ് പോലെയുള്ള ചിത്രങ്ങളുടെ കാര്യത്തിൽ നബി ﷺ «يترك في بيته شيئًا فيه» എന്ന രീതി സ്വീകരിച്ചിരുന്നില്ല; അത് തകർത്ത്, നിഷ്ഫലമാക്കി, അതിന്റെ രൂപം മാറ്റാതെ അദ്ദേഹം വിടാറില്ലായിരുന്നു.",
    "backSentences": [
-    "The Prophet (peace and blessings of Allah be upon him) would not leave in his house anything bearing images, such as a cross, without breaking it, nullifying it and altering its form."
+    "As for images such as the cross, the Prophet (peace and blessings of Allah be upon him) did not follow the way «يترك في بيته شيئًا فيه»; he would not leave it without breaking it, nullifying it and changing its form."
    ],
-   "backTranslation": "The Prophet (peace and blessings of Allah be upon him) would not leave in his house anything bearing images, such as a cross, without breaking it, nullifying it and altering its form.",
+   "backTranslation": "As for images such as the cross, the Prophet (peace and blessings of Allah be upon him) did not follow the way «يترك في بيته شيئًا فيه»; he would not leave it without breaking it, nullifying it and changing its form.",
    "glossaryTerms": [
     "s.nabi",
     "s.saw"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "يترك في بيته شيئًا فيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "يترك في بيته شيئًا فيه",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -375,16 +399,16 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/66398",
    "sentences": [
-    "ഖിയാമത്ത് നാളിൽ ജനങ്ങളെ വിയർപ്പ് ബാധിക്കും; അത് അവരുടെ ശരീരങ്ങളിൽ നിന്ന് പുറപ്പെട്ട് «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» എന്ന അവസ്ഥയിൽ എത്തും."
+    "അന്ത്യനാളിൽ ജനങ്ങളെ വിയർപ്പ് ബാധിക്കും; അത് അവരുടെ ശരീരങ്ങളിൽ നിന്ന് പുറപ്പെടും, «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» എന്ന വിധം ഇറങ്ങുന്നതുവരെ."
    ],
    "breaks": [
     0
    ],
-   "text": "ഖിയാമത്ത് നാളിൽ ജനങ്ങളെ വിയർപ്പ് ബാധിക്കും; അത് അവരുടെ ശരീരങ്ങളിൽ നിന്ന് പുറപ്പെട്ട് «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» എന്ന അവസ്ഥയിൽ എത്തും.",
+   "text": "അന്ത്യനാളിൽ ജനങ്ങളെ വിയർപ്പ് ബാധിക്കും; അത് അവരുടെ ശരീരങ്ങളിൽ നിന്ന് പുറപ്പെടും, «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» എന്ന വിധം ഇറങ്ങുന്നതുവരെ.",
    "backSentences": [
-    "Sweat afflicts the people on the Day of Resurrection and comes out of their bodies until «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
+    "Sweat afflicts the people on the Day of Resurrection; it comes out of their bodies, until there descends «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
    ],
-   "backTranslation": "Sweat afflicts the people on the Day of Resurrection and comes out of their bodies until «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
+   "backTranslation": "Sweat afflicts the people on the Day of Resurrection; it comes out of their bodies, until there descends «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
    "glossaryTerms": [
     "s.qiyamah"
    ],
@@ -406,13 +430,13 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/66398",
    "sentences": [
-    "ഖിയാമത്ത് നാളിൽ ജനങ്ങൾക്ക് നേരിടേണ്ടിവരുന്നതിന്റെ കാഠിന്യത്തിന്റെ വിവരണം; നാം അല്ലാഹുവിനോട് സൗഖ്യം ചോദിക്കുന്നു."
+    "അന്ത്യനാളിൽ ജനങ്ങൾക്ക് നേരിടേണ്ടിവരുന്നതിന്റെ കാഠിന്യത്തിന്റെ വിവരണം; നാം അല്ലാഹുവിനോട് സൗഖ്യം ചോദിക്കുന്നു."
    ],
    "breaks": [
     0
    ],
    "text": [
-    "ഖിയാമത്ത് നാളിൽ ജനങ്ങൾക്ക് നേരിടേണ്ടിവരുന്നതിന്റെ കാഠിന്യത്തിന്റെ വിവരണം; നാം അല്ലാഹുവിനോട് സൗഖ്യം ചോദിക്കുന്നു."
+    "അന്ത്യനാളിൽ ജനങ്ങൾക്ക് നേരിടേണ്ടിവരുന്നതിന്റെ കാഠിന്യത്തിന്റെ വിവരണം; നാം അല്ലാഹുവിനോട് സൗഖ്യം ചോദിക്കുന്നു."
    ],
    "backSentences": [
     "An explanation of the severity of what befalls the people on the Day of Resurrection; we ask Allah for well-being."
