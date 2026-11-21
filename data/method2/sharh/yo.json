@@ -1871,6 +1871,456 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3021:sharh",
+   "hadith": "3021",
+   "field": "sharh",
+   "ar": "سأل عمر بن الخطاب رضي الله عنه النبي صلى الله عليه وسلم : إن أصابت أحدهم الجنابة من أول الليل، بأن جامع امرأته ولو لم ينزل أو احتلم، فهل يرقد أي ينام وهو جنب؟ فأذن لهم صلى الله عليه وسلم بذلك، على أن يخفف هذا الحدث الأكبر بالوضوء الشرعي؛ وحينئذ لا بأس من النوم مع الجنابة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3021",
+   "sentences": [
+    "Umar ọmọ al-Khattab, Ọlọhun yọnu si i, bèèrè lọ́wọ́ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a: bí janaba bá ṣe ẹnì kan nínú wọn ní ìbẹ̀rẹ̀ òru, nípa bíbá ìyàwó rẹ̀ lò pọ̀ bí kò tilẹ̀ da àtọ̀, tàbí nípa àlá, ṣé ó lè dùbúlẹ̀, ìyẹn ni kí ó sùn, nígbà tí ó wà ní ipò janaba?",
+    "Ó sì yọ̀ǹda ìyẹn fún wọn, ki ikẹ ati ọla Ọlọhun maa ba a, pẹ̀lú májẹ̀mú pé kí a dín ẹ̀gbin ńlá yìí kù pẹ̀lú aluwala tí ó tọ́ ní Sharia;",
+    "nígbà náà kò sí ìṣòro nínú sísùn pẹ̀lú janaba."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Umar ọmọ al-Khattab, Ọlọhun yọnu si i, bèèrè lọ́wọ́ Anabi, ki ikẹ ati ọla Ọlọhun maa ba a: bí janaba bá ṣe ẹnì kan nínú wọn ní ìbẹ̀rẹ̀ òru, nípa bíbá ìyàwó rẹ̀ lò pọ̀ bí kò tilẹ̀ da àtọ̀, tàbí nípa àlá, ṣé ó lè dùbúlẹ̀, ìyẹn ni kí ó sùn, nígbà tí ó wà ní ipò janaba? Ó sì yọ̀ǹda ìyẹn fún wọn, ki ikẹ ati ọla Ọlọhun maa ba a, pẹ̀lú májẹ̀mú pé kí a dín ẹ̀gbin ńlá yìí kù pẹ̀lú aluwala tí ó tọ́ ní Sharia; nígbà náà kò sí ìṣòro nínú sísùn pẹ̀lú janaba.",
+   "backSentences": [
+    "Umar ibn al-Khattab, may Allah be pleased with him, asked the Prophet, peace and blessings of Allah be upon him: if one of them is struck by major impurity at the beginning of the night, by having intercourse with his wife even without ejaculation, or by a wet dream, may he lie down, that is, sleep, while he is in major impurity?",
+    "So he, peace and blessings of Allah be upon him, permitted them that, on condition that this major ritual impurity is lightened by the lawful ablution;",
+    "and then there is no harm in sleeping in major impurity."
+   ],
+   "backTranslation": "Umar ibn al-Khattab, may Allah be pleased with him, asked the Prophet, peace and blessings of Allah be upon him: if one of them is struck by major impurity at the beginning of the night, by having intercourse with his wife even without ejaculation, or by a wet dream, may he lie down, that is, sleep, while he is in major impurity? So he, peace and blessings of Allah be upon him, permitted them that, on condition that this major ritual impurity is lightened by the lawful ablution; and then there is no harm in sleeping in major impurity.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3021:benefits",
+   "hadith": "3021",
+   "field": "benefits",
+   "ar": [
+    "حرص الصحابة -رضي الله عنهم- على السؤال عمَّا تدعو له الحاجة.",
+    "غسل الجنابة ليس على الفور، وإنما يتضيق عند القيام إلى الصلاة.",
+    "الكمال أن لا ينام الجنب حتى يغتسل؛ لأن الاكتفاء بالوضوء رخصة.",
+    "مشروعية الوضوء قبل النوم للجنب، إذا لم يغتسل.",
+    "جواز نوم الجنب قبل الغسل إذا توضأ.",
+    "كراهة نوم الجنب بلا غسل ولا وضوء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3021",
+   "sentences": [
+    "Ìtara àwọn Saabe, kí Ọlọhun yọnu si wọn, lórí bíbèèrè nípa ohun tí bùkátà bá pè fún.",
+    "Wíwẹ̀ janaba kì í ṣe lẹ́sẹ̀kẹsẹ̀, ṣùgbọ́n ó máa ń di dandan nígbà tí a bá fẹ́ dìde fún irun.",
+    "Ohun tí ó pé jùlọ ni kí ẹni tí ó ní janaba má sùn títí yóò fi wẹ̀;",
+    "nítorí pé ìtẹ́lọ́rùn pẹ̀lú aluwala jẹ́ ìgbàláàyè.",
+    "Jíjẹ́ òfin aluwala ṣáájú oorun fún ẹni tí ó ní janaba, bí kò bá wẹ̀.",
+    "Ìyọ̀ǹda oorun ẹni tí ó ní janaba ṣáájú wíwẹ̀ bí ó bá ṣe aluwala.",
+    "Ìkórìíra oorun ẹni tí ó ní janaba láìwẹ̀ àti láìṣe aluwala."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Ìtara àwọn Saabe, kí Ọlọhun yọnu si wọn, lórí bíbèèrè nípa ohun tí bùkátà bá pè fún.",
+    "Wíwẹ̀ janaba kì í ṣe lẹ́sẹ̀kẹsẹ̀, ṣùgbọ́n ó máa ń di dandan nígbà tí a bá fẹ́ dìde fún irun.",
+    "Ohun tí ó pé jùlọ ni kí ẹni tí ó ní janaba má sùn títí yóò fi wẹ̀; nítorí pé ìtẹ́lọ́rùn pẹ̀lú aluwala jẹ́ ìgbàláàyè.",
+    "Jíjẹ́ òfin aluwala ṣáájú oorun fún ẹni tí ó ní janaba, bí kò bá wẹ̀.",
+    "Ìyọ̀ǹda oorun ẹni tí ó ní janaba ṣáájú wíwẹ̀ bí ó bá ṣe aluwala.",
+    "Ìkórìíra oorun ẹni tí ó ní janaba láìwẹ̀ àti láìṣe aluwala."
+   ],
+   "backSentences": [
+    "The eagerness of the Companions, may Allah be pleased with them, to ask about what need calls for.",
+    "The bath for major impurity is not immediate; rather it becomes binding when standing up for the prayer.",
+    "Perfection is that the one in major impurity does not sleep until he has bathed;",
+    "because being content with ablution is a concession.",
+    "The legitimacy of ablution before sleep for the one in major impurity, if he has not bathed.",
+    "The permissibility of the one in major impurity sleeping before the bath if he has made ablution.",
+    "It is disliked for the one in major impurity to sleep without a bath and without ablution."
+   ],
+   "backTranslation": "The eagerness of the Companions, may Allah be pleased with them, to ask about what need calls for. The bath for major impurity is not immediate; rather it becomes binding when standing up for the prayer. Perfection is that the one in major impurity does not sleep until he has bathed; because being content with ablution is a concession. The legitimacy of ablution before sleep for the one in major impurity, if he has not bathed. The permissibility of the one in major impurity sleeping before the bath if he has made ablution. It is disliked for the one in major impurity to sleep without a bath and without ablution.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.sahabah",
+    "s.salah",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3024:benefits",
+   "hadith": "3024",
+   "field": "benefits",
+   "ar": [
+    "مشروعية تقبيل الحجر الأسود للطائفين عندما يحاذونه، إن أمكن بسهولة.",
+    "المقصود من تقبيل الحجر الأسود، هو الاتباع لرسول الله صلى الله عليه وسلم.",
+    "قال النووي: معناه أنه لا قدرة له على نفع ولا ضر، وأنه حجر مخلوق كباقي المخلوقات التي لا تضر ولا تنفع، وأشاع عمر هذا في الموسم؛ ليشهد في البلدان، ويحفظه عنه أهل الموسم المختلفوا الأوطان.",
+    "العبادات توقيفية؛ فلا يشرع منها إلا ما شرعه الله ورسوله.",
+    "إذا صحت العبادة عُمل بها ولو لم تُعلم حكمتها؛ لأنَّ امتثال الناس وطاعتهم في القيام بها من الحِكم المقصودة.",
+    "النهي عن تقبيل ما لم يَرد الشرع بتقبيله على سبيل التعبد من الأحجار وغيرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3024",
+   "sentences": [
+    "Jíjẹ́ òfin fífẹnukò Òkúta Dúdú fún àwọn tí ń ṣe ṭawāf nígbà tí wọ́n bá dé ọ̀gangan rẹ̀, bí ó bá ṣeé ṣe ní ìrọ̀rùn.",
+    "Ohun tí a ń gbà lérò pẹ̀lú fífẹnukò Òkúta Dúdú ni títẹ̀lé Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "An-Nawawī sọ pé: Ìtumọ̀ rẹ̀ ni pé kò ní agbára láti ṣe àǹfààní tàbí ìnira, àti pé òkúta tí a ṣẹ̀dá ni, gẹ́gẹ́ bí àwọn ẹ̀dá yòókù tí kì í ṣe ìnira tí kì í sì í ṣe àǹfààní; Umar sì kéde èyí ní àsìkò Hajj;",
+    "kí ó lè di mímọ̀ ní àwọn ìlú, kí àwọn ará àsìkò náà tí wọ́n wá láti oríṣiríṣi ilẹ̀ sì há a sórí láti ọ̀dọ̀ rẹ̀.",
+    "Àwọn ìjọsìn dúró lórí ìfihàn;",
+    "nítorí náà kò sí ohun tí a ṣe ní òfin nínú wọn àyàfi ohun tí Ọlọhun àti Òjíṣẹ́ Rẹ̀ ṣe ní òfin.",
+    "Bí ìjọsìn bá fìdí múlẹ̀, a ó máa ṣe é bí a kò tilẹ̀ mọ ọgbọ́n rẹ̀;",
+    "nítorí pé ìtẹríba àti ìgbọ́ràn àwọn ènìyàn nínú ṣíṣe é wà lára àwọn ọgbọ́n tí a ń gbà lérò.",
+    "Ìkọ̀ fífẹnukò àwọn òkúta àti àwọn nǹkan mìíràn tí Sharia kò mẹ́nu bà fífẹnukò wọn ní ọ̀nà ìjọsìn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8
+   ],
+   "text": [
+    "Jíjẹ́ òfin fífẹnukò Òkúta Dúdú fún àwọn tí ń ṣe ṭawāf nígbà tí wọ́n bá dé ọ̀gangan rẹ̀, bí ó bá ṣeé ṣe ní ìrọ̀rùn.",
+    "Ohun tí a ń gbà lérò pẹ̀lú fífẹnukò Òkúta Dúdú ni títẹ̀lé Ojiṣẹ Ọlọhun, ki ikẹ ati ọla Ọlọhun maa ba a.",
+    "An-Nawawī sọ pé: Ìtumọ̀ rẹ̀ ni pé kò ní agbára láti ṣe àǹfààní tàbí ìnira, àti pé òkúta tí a ṣẹ̀dá ni, gẹ́gẹ́ bí àwọn ẹ̀dá yòókù tí kì í ṣe ìnira tí kì í sì í ṣe àǹfààní; Umar sì kéde èyí ní àsìkò Hajj; kí ó lè di mímọ̀ ní àwọn ìlú, kí àwọn ará àsìkò náà tí wọ́n wá láti oríṣiríṣi ilẹ̀ sì há a sórí láti ọ̀dọ̀ rẹ̀.",
+    "Àwọn ìjọsìn dúró lórí ìfihàn; nítorí náà kò sí ohun tí a ṣe ní òfin nínú wọn àyàfi ohun tí Ọlọhun àti Òjíṣẹ́ Rẹ̀ ṣe ní òfin.",
+    "Bí ìjọsìn bá fìdí múlẹ̀, a ó máa ṣe é bí a kò tilẹ̀ mọ ọgbọ́n rẹ̀; nítorí pé ìtẹríba àti ìgbọ́ràn àwọn ènìyàn nínú ṣíṣe é wà lára àwọn ọgbọ́n tí a ń gbà lérò.",
+    "Ìkọ̀ fífẹnukò àwọn òkúta àti àwọn nǹkan mìíràn tí Sharia kò mẹ́nu bà fífẹnukò wọn ní ọ̀nà ìjọsìn."
+   ],
+   "backSentences": [
+    "The legitimacy of kissing the Black Stone for those performing tawaf when they come level with it, if it is easily possible.",
+    "What is intended by kissing the Black Stone is following the Messenger of Allah, peace and blessings of Allah be upon him.",
+    "An-Nawawi said: Its meaning is that it has no power to benefit or harm, and that it is a created stone like the other created things that neither harm nor benefit; and Umar made this known in the season;",
+    "so that it would be witnessed in the lands and the people of the season, from different homelands, would preserve it from him.",
+    "Acts of worship are fixed by revelation;",
+    "so nothing of them is legislated except what Allah and His Messenger legislated.",
+    "If an act of worship is authentic, it is acted upon even if its wisdom is not known;",
+    "because people's compliance and obedience in performing it is among the wisdoms intended.",
+    "The prohibition of kissing, by way of worship, stones and other things whose kissing the Sharia has not mentioned."
+   ],
+   "backTranslation": "The legitimacy of kissing the Black Stone for those performing tawaf when they come level with it, if it is easily possible. What is intended by kissing the Black Stone is following the Messenger of Allah, peace and blessings of Allah be upon him. An-Nawawi said: Its meaning is that it has no power to benefit or harm, and that it is a created stone like the other created things that neither harm nor benefit; and Umar made this known in the season; so that it would be witnessed in the lands and the people of the season, from different homelands, would preserve it from him. Acts of worship are fixed by revelation; so nothing of them is legislated except what Allah and His Messenger legislated. If an act of worship is authentic, it is acted upon even if its wisdom is not known; because people's compliance and obedience in performing it is among the wisdoms intended. The prohibition of kissing, by way of worship, stones and other things whose kissing the Sharia has not mentioned.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3026:sharh",
+   "hadith": "3026",
+   "field": "sharh",
+   "ar": "لم يكن النبي صلى الله عليه وسلم يستلم من الأركان الأربعة للكعبة إلا الركن الأسود والركن اليماني، فللبيت أربعة أركان، فللركن الشرقي منها فضيلتان:\n1. كونه على قواعد إبراهيم.\n2. وكون الحجر الأسود فيه. والركن اليماني له فضيلة واحدة، وهو كونه على قواعد إبراهيم. \nوليس للشامي والعراقي شيء من هذا، فإن تأسيسهما خارج عن أساس إبراهيم حيث أخرج الحجر من الكعبة من جهتهما؛ ولهذا فإنه يشرع استلام الحجر الأسود وتقبيله، ويشرع استلام الركن اليماني بلا تقبيل، ولا يشرع في حق الركنين الباقيين استلام ولا تقبيل، والشرع مبناه على الاتباع، لا على الإحداث والابتداع، ولله في شرعه حكم وأسرار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3026",
+   "sentences": [
+    "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kì í fọwọ́ kan nínú igun mẹ́rẹ̀ẹ̀rin Kaaba àyàfi igun Òkúta Dúdú àti igun Yemen; Ilé náà ní igun mẹ́rin, igun ìlà-oòrùn nínú wọn sì ní ọlá méjì:",
+    "1.",
+    "Jíjẹ́ pé ó wà lórí ìpìlẹ̀ Ibrāhīm.",
+    "2.",
+    "Àti jíjẹ́ pé Òkúta Dúdú wà nínú rẹ̀.",
+    "Igun Yemen sì ní ọlá kan ṣoṣo, òun ni jíjẹ́ pé ó wà lórí ìpìlẹ̀ Ibrāhīm.",
+    "Igun Shām àti igun Iraq kò sì ní nǹkan kan nínú èyí, nítorí ìpìlẹ̀ wọn wà lẹ́yìn ìpìlẹ̀ Ibrāhīm, níwọ̀n bí a ti fi al-Ḥijr sílẹ̀ lẹ́yìn Kaaba ní ẹ̀gbẹ́ wọn;",
+    "nítorí èyí ni ó fi jẹ́ òfin láti fọwọ́ kan Òkúta Dúdú kí a sì fẹnu kò ó, ó sì jẹ́ òfin láti fọwọ́ kan igun Yemen láìfẹnukò ó, kò sì jẹ́ òfin fún igun méjì yòókù láti fọwọ́ kàn wọ́n tàbí láti fẹnu kò wọ́n; Sharia sì dúró lórí títẹ̀lé, kì í ṣe lórí àdádáálẹ̀ àti bidʿah, Ọlọhun sì ní àwọn ọgbọ́n àti àṣírí nínú Sharia Rẹ̀."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    6
+   ],
+   "text": "Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kì í fọwọ́ kan nínú igun mẹ́rẹ̀ẹ̀rin Kaaba àyàfi igun Òkúta Dúdú àti igun Yemen; Ilé náà ní igun mẹ́rin, igun ìlà-oòrùn nínú wọn sì ní ọlá méjì:\n\n1. Jíjẹ́ pé ó wà lórí ìpìlẹ̀ Ibrāhīm.\n\n2. Àti jíjẹ́ pé Òkúta Dúdú wà nínú rẹ̀. Igun Yemen sì ní ọlá kan ṣoṣo, òun ni jíjẹ́ pé ó wà lórí ìpìlẹ̀ Ibrāhīm.\n\nIgun Shām àti igun Iraq kò sì ní nǹkan kan nínú èyí, nítorí ìpìlẹ̀ wọn wà lẹ́yìn ìpìlẹ̀ Ibrāhīm, níwọ̀n bí a ti fi al-Ḥijr sílẹ̀ lẹ́yìn Kaaba ní ẹ̀gbẹ́ wọn; nítorí èyí ni ó fi jẹ́ òfin láti fọwọ́ kan Òkúta Dúdú kí a sì fẹnu kò ó, ó sì jẹ́ òfin láti fọwọ́ kan igun Yemen láìfẹnukò ó, kò sì jẹ́ òfin fún igun méjì yòókù láti fọwọ́ kàn wọ́n tàbí láti fẹnu kò wọ́n; Sharia sì dúró lórí títẹ̀lé, kì í ṣe lórí àdádáálẹ̀ àti bidʿah, Ọlọhun sì ní àwọn ọgbọ́n àti àṣírí nínú Sharia Rẹ̀.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, used to touch, of the four corners of the Kaaba, only the corner of the Black Stone and the Yemeni corner; the House has four corners, and the eastern corner of them has two merits:",
+    "1.",
+    "That it is on the foundations of Ibrahim.",
+    "2.",
+    "And that the Black Stone is in it.",
+    "And the Yemeni corner has one merit, which is that it is on the foundations of Ibrahim.",
+    "And the Syrian and the Iraqi corners have none of this, for their foundation is outside the foundation of Ibrahim, since al-Hijr was left outside the Kaaba on their side;",
+    "and for this it is legislated to touch the Black Stone and kiss it, and it is legislated to touch the Yemeni corner without kissing, and for the two remaining corners neither touching nor kissing is legislated; the Sharia is built on following, not on innovating and inventing, and Allah has wisdoms and secrets in His Sharia."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, used to touch, of the four corners of the Kaaba, only the corner of the Black Stone and the Yemeni corner; the House has four corners, and the eastern corner of them has two merits: 1. That it is on the foundations of Ibrahim. 2. And that the Black Stone is in it. And the Yemeni corner has one merit, which is that it is on the foundations of Ibrahim. And the Syrian and the Iraqi corners have none of this, for their foundation is outside the foundation of Ibrahim, since al-Hijr was left outside the Kaaba on their side; and for this it is legislated to touch the Black Stone and kiss it, and it is legislated to touch the Yemeni corner without kissing, and for the two remaining corners neither touching nor kissing is legislated; the Sharia is built on following, not on innovating and inventing, and Allah has wisdoms and secrets in His Sharia.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3026:benefits",
+   "hadith": "3026",
+   "field": "benefits",
+   "ar": [
+    "استحباب استلام الركنين اليمانيين.",
+    "عدم مشروعية استلام غير الركنين اليمانيين من أركان الكعبة ولا غيرها من المقدسات.",
+    "السنة كما تكون في الأفعال تكون كذلك في المتروكات، فإذا وُجِد سبب الفعل في عهد النبي -صلى الله عليه وسلم-  فلم يفعل؛ دل هذا على أن السنة تركه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3026",
+   "sentences": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti fọwọ́ kan igun Yemen méjèèjì.",
+    "Àìjẹ́ òfin fífọwọ́kan èyí tí kì í ṣe igun Yemen méjèèjì nínú àwọn igun Kaaba tàbí àwọn ibi mímọ́ mìíràn.",
+    "Sunnah, gẹ́gẹ́ bí ó ti wà nínú àwọn iṣẹ́, bẹ́ẹ̀ náà ló wà nínú àwọn ohun tí a fi sílẹ̀; bí ìdí iṣẹ́ kan bá wà ní ìgbà Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, tí kò sì ṣe é;",
+    "èyí tọ́ka sí pé Sunnah ni láti fi í sílẹ̀."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Jíjẹ́ ohun tí a fẹ́ràn láti fọwọ́ kan igun Yemen méjèèjì.",
+    "Àìjẹ́ òfin fífọwọ́kan èyí tí kì í ṣe igun Yemen méjèèjì nínú àwọn igun Kaaba tàbí àwọn ibi mímọ́ mìíràn.",
+    "Sunnah, gẹ́gẹ́ bí ó ti wà nínú àwọn iṣẹ́, bẹ́ẹ̀ náà ló wà nínú àwọn ohun tí a fi sílẹ̀; bí ìdí iṣẹ́ kan bá wà ní ìgbà Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, tí kò sì ṣe é; èyí tọ́ka sí pé Sunnah ni láti fi í sílẹ̀."
+   ],
+   "backSentences": [
+    "The recommendation of touching the two Yemeni corners.",
+    "That touching other than the two Yemeni corners, of the corners of the Kaaba or of other sacred places, is not legislated.",
+    "The Sunnah, as it is in deeds, is likewise in things left undone; so if the cause of an act existed in the time of the Prophet, peace and blessings of Allah be upon him, and he did not do it;",
+    "this shows that the Sunnah is to leave it."
+   ],
+   "backTranslation": "The recommendation of touching the two Yemeni corners. That touching other than the two Yemeni corners, of the corners of the Kaaba or of other sacred places, is not legislated. The Sunnah, as it is in deeds, is likewise in things left undone; so if the cause of an act existed in the time of the Prophet, peace and blessings of Allah be upon him, and he did not do it; this shows that the Sunnah is to leave it.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3030:sharh",
+   "hadith": "3030",
+   "field": "sharh",
+   "ar": "يخبر أنس بن مالك رضي الله عنه أنه كان هو وخادم مقارب لسِنِّهِ يَتْبعان النبي صلى الله عليه وسلم إذا خرج لقضاء حاجته، يحملان معهما عصًا لها سنان مثل سنان الرمح ليجعلها سترة يعلق عليها شيء ساتر أو سترة لصلاته، ويحملان معهما أيضًا إناء صغير من جلد مملوءًا بالماء، فإذا فرغ النبي صلى الله عليه وسلم من قضاء حاجته ناوله أحدهما الإناء، فيستنجي بالماء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3030",
+   "sentences": [
+    "Anas ọmọ Mālik, Ọlọhun yọnu si i, sọ pé òun àti ọmọ ọ̀dọ̀ kan tí ọjọ́ orí rẹ̀ súnmọ́ tirẹ̀ máa ń tẹ̀lé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, nígbà tí ó bá jáde lọ láti gbọ̀nsẹ̀, wọ́n máa ń gbé ọ̀pá kan tí ó ní ṣóńṣó bí ṣóńṣó ọ̀kọ̀ dání, kí ó lè fi ṣe ìbòjú tí a ó so nǹkan ìbora kọ́ sí, tàbí sutrah fún irun rẹ̀, wọ́n sì tún máa ń gbé ìkòkò kékeré ti awọ tí ó kún fún omi dání; nígbà tí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, bá parí gbígbọ̀nsẹ̀ rẹ̀, ọ̀kan nínú wọn yóò fún un ní ìkòkò náà, yóò sì fi omi ṣe ìmọ́tótó."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Anas ọmọ Mālik, Ọlọhun yọnu si i, sọ pé òun àti ọmọ ọ̀dọ̀ kan tí ọjọ́ orí rẹ̀ súnmọ́ tirẹ̀ máa ń tẹ̀lé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, nígbà tí ó bá jáde lọ láti gbọ̀nsẹ̀, wọ́n máa ń gbé ọ̀pá kan tí ó ní ṣóńṣó bí ṣóńṣó ọ̀kọ̀ dání, kí ó lè fi ṣe ìbòjú tí a ó so nǹkan ìbora kọ́ sí, tàbí sutrah fún irun rẹ̀, wọ́n sì tún máa ń gbé ìkòkò kékeré ti awọ tí ó kún fún omi dání; nígbà tí Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, bá parí gbígbọ̀nsẹ̀ rẹ̀, ọ̀kan nínú wọn yóò fún un ní ìkòkò náà, yóò sì fi omi ṣe ìmọ́tótó.",
+   "backSentences": [
+    "Anas ibn Malik, may Allah be pleased with him, tells that he and a servant close to his age used to follow the Prophet, peace and blessings of Allah be upon him, when he went out to relieve himself, carrying with them a stick with a point like the point of a spear, to make it a screen on which something covering is hung, or a sutrah for his prayer, and they also carried with them a small vessel of leather filled with water; when the Prophet, peace and blessings of Allah be upon him, had finished relieving himself, one of them handed him the vessel, and he cleaned himself with the water."
+   ],
+   "backTranslation": "Anas ibn Malik, may Allah be pleased with him, tells that he and a servant close to his age used to follow the Prophet, peace and blessings of Allah be upon him, when he went out to relieve himself, carrying with them a stick with a point like the point of a spear, to make it a screen on which something covering is hung, or a sutrah for his prayer, and they also carried with them a small vessel of leather filled with water; when the Prophet, peace and blessings of Allah be upon him, had finished relieving himself, one of them handed him the vessel, and he cleaned himself with the water.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3030:benefits",
+   "hadith": "3030",
+   "field": "benefits",
+   "ar": [
+    "استعداد المسلم بطَهوره عند قضاء الحاجة؛ لئلا يُحْوِجَه إلى القيام فيتلوّث.",
+    "حفظ العورة عند قضاء الحاجة عن أن ينظر إليها أحد؛ لأن النظر إلى العورة محرم، فكان يركز العصا في الأرض وينصب عليها الثوب الساتر.",
+    "تعليم الأبناء الآداب الإسلامية وتربيتهم عليها؛ ليتوارثوها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3030",
+   "sentences": [
+    "Ìmúrasílẹ̀ Musulumi pẹ̀lú omi ìmọ́tótó rẹ̀ nígbà gbígbọ̀nsẹ̀;",
+    "kí ó má baà nílò láti dìde, kí ó sì di ẹlẹ́gbin.",
+    "Ṣíṣọ́ ihò ìtìjú nígbà gbígbọ̀nsẹ̀ kí ẹnikẹ́ni má wò ó;",
+    "nítorí pé wíwo ihò ìtìjú jẹ́ èèwọ̀, nítorí náà ó máa ń gbé ọ̀pá náà sínú ilẹ̀, yóò sì na aṣọ ìbora lé e lórí.",
+    "Kíkọ́ àwọn ọmọ ní ẹ̀kọ́ ìwà Isilaamu àti títọ́ wọn dàgbà lórí rẹ̀;",
+    "kí wọ́n lè jogún rẹ̀."
+   ],
+   "breaks": [
+    0,
+    2,
+    4
+   ],
+   "text": [
+    "Ìmúrasílẹ̀ Musulumi pẹ̀lú omi ìmọ́tótó rẹ̀ nígbà gbígbọ̀nsẹ̀; kí ó má baà nílò láti dìde, kí ó sì di ẹlẹ́gbin.",
+    "Ṣíṣọ́ ihò ìtìjú nígbà gbígbọ̀nsẹ̀ kí ẹnikẹ́ni má wò ó; nítorí pé wíwo ihò ìtìjú jẹ́ èèwọ̀, nítorí náà ó máa ń gbé ọ̀pá náà sínú ilẹ̀, yóò sì na aṣọ ìbora lé e lórí.",
+    "Kíkọ́ àwọn ọmọ ní ẹ̀kọ́ ìwà Isilaamu àti títọ́ wọn dàgbà lórí rẹ̀; kí wọ́n lè jogún rẹ̀."
+   ],
+   "backSentences": [
+    "The Muslim's preparing his water for purification when relieving himself;",
+    "so that he is not forced to stand up and become soiled.",
+    "Guarding the private parts when relieving oneself from anyone looking at them;",
+    "because looking at the private parts is forbidden, so he used to fix the stick in the ground and set up the covering cloth on it.",
+    "Teaching children Islamic manners and raising them on them;",
+    "so that they inherit them."
+   ],
+   "backTranslation": "The Muslim's preparing his water for purification when relieving himself; so that he is not forced to stand up and become soiled. Guarding the private parts when relieving oneself from anyone looking at them; because looking at the private parts is forbidden, so he used to fix the stick in the ground and set up the covering cloth on it. Teaching children Islamic manners and raising them on them; so that they inherit them.",
+   "glossaryTerms": [
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3034:sharh",
+   "hadith": "3034",
+   "field": "sharh",
+   "ar": "أنَّ النبي صلى الله عليه وسلم أفاض من عرفة فسمع وراءه صوتًا شديدًا وضربًا وزجرًا للإبل وأصواتًا للإبل، وكان هذا المشهد من الناس نتيجة ما تعودوه زمن الجاهلية؛ لأنهم كانوا في أيام الجاهلية إذا دفعوا من عرفة أسرعوا إسراعًا عظيمًا يبادرون النهار قبل أن يظلم الجو، فكانوا يضربون الإبل ضربًا شديدًا، فأشار النبي صلى الله عليه وسلم إليهم بسوطه، وقال: أيها الناس الزموا الطمأنينة والهدوء، فإن البر والخير ليس بالإسراع والإيضاع وهو نوع من السير سريع.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3034",
+   "sentences": [
+    "Pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kúrò ní «عرفة فسمع وراءه» ohùn líle, lílù àti líle ràkúnmí àti igbe àwọn ràkúnmí, ìran yìí láti ọ̀dọ̀ àwọn ènìyàn sì jẹ́ àbájáde ohun tí wọ́n ti mọ́ lára ní ìgbà àìmọ̀kan;",
+    "nítorí pé ní ìgbà àìmọ̀kan, nígbà tí wọ́n bá kúrò ní Arafah, wọ́n máa ń yára gidigidi, wọ́n ń bá ọ̀sán sáré kí ojú ọjọ́ tó ṣókùnkùn, wọ́n sì máa ń lu ràkúnmí gidigidi; Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì fi pàṣán rẹ̀ tọ́ka sí wọn, ó sì sọ pé: Ẹ̀yin ènìyàn, ẹ dúró lórí ìfọ̀kànbalẹ̀ àti ìdákẹ́jẹ́ẹ́, nítorí pé rere àti oore kò sí nínú kíkánjú àti al-īḍāʿ, èyí tí í ṣe irú ìrìn kan tí ó yára."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Pé Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, kúrò ní «عرفة فسمع وراءه» ohùn líle, lílù àti líle ràkúnmí àti igbe àwọn ràkúnmí, ìran yìí láti ọ̀dọ̀ àwọn ènìyàn sì jẹ́ àbájáde ohun tí wọ́n ti mọ́ lára ní ìgbà àìmọ̀kan; nítorí pé ní ìgbà àìmọ̀kan, nígbà tí wọ́n bá kúrò ní Arafah, wọ́n máa ń yára gidigidi, wọ́n ń bá ọ̀sán sáré kí ojú ọjọ́ tó ṣókùnkùn, wọ́n sì máa ń lu ràkúnmí gidigidi; Anabi, ki ikẹ ati ọla Ọlọhun maa ba a, sì fi pàṣán rẹ̀ tọ́ka sí wọn, ó sì sọ pé: Ẹ̀yin ènìyàn, ẹ dúró lórí ìfọ̀kànbalẹ̀ àti ìdákẹ́jẹ́ẹ́, nítorí pé rere àti oore kò sí nínú kíkánjú àti al-īḍāʿ, èyí tí í ṣe irú ìrìn kan tí ó yára.",
+   "backSentences": [
+    "That the Prophet, peace and blessings of Allah be upon him, set out from «عرفة فسمع وراءه» a loud sound, beating and driving of the camels and the cries of camels, and this scene from the people was the result of what they had grown used to in the time of ignorance;",
+    "because in the days of ignorance, when they set out from Arafah, they hurried greatly, racing the daylight before the air grew dark, and they would beat the camels hard; so the Prophet, peace and blessings of Allah be upon him, pointed to them with his whip and said: O people, keep to calm and quiet, for righteousness and good are not in hurrying and in al-idaa', which is a fast kind of travel."
+   ],
+   "backTranslation": "That the Prophet, peace and blessings of Allah be upon him, set out from «عرفة فسمع وراءه» a loud sound, beating and driving of the camels and the cries of camels, and this scene from the people was the result of what they had grown used to in the time of ignorance; because in the days of ignorance, when they set out from Arafah, they hurried greatly, racing the daylight before the air grew dark, and they would beat the camels hard; so the Prophet, peace and blessings of Allah be upon him, pointed to them with his whip and said: O people, keep to calm and quiet, for righteousness and good are not in hurrying and in al-idaa', which is a fast kind of travel.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "عرفة فسمع وراءه"
+   ],
+   "keptMore": [
+    {
+     "ar": "عرفة فسمع وراءه",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3034:benefits",
+   "hadith": "3034",
+   "field": "benefits",
+   "ar": [
+    "شفقة الرسول -صلى الله عليه وسلم- بأمته؛ فقد نهاهم عن الإسراع لئلا يتعبوا أنفسهم مع بُعد المسافة.",
+    "استحباب التأني والخشوع عند أداء العبادات.",
+    "أن ثواب العبادة إنما يكون بقدر الخشوع وحضور القلب فيها.",
+    "تكلف الإسراع في السير ليس مما يتقرب إلى الله به.",
+    "أنَّ البر ليس بالعجلة وإنما هو بالخضوع والخشوع والاستكانة لمن لا يخفى عليه شيء في الأرض ولا في السماء.",
+    "الهدوء والسكينة أعون على حضور القلب.",
+    "الحكمة في النهي عن الإسراع في قصد العبادة ما يفضي إليه الإسراع من التزاحم والتدافع وأذية المسلمين."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3034",
+   "sentences": [
+    "Àánú Òjíṣẹ́ náà, ki ikẹ ati ọla Ọlọhun maa ba a, sí ijọ rẹ̀;",
+    "nítorí ó kọ̀ fún wọn láti máa kánjú kí wọ́n má baà dá ara wọn lágara pẹ̀lú jíjìn ìrìn àjò náà.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti farabalẹ̀ àti láti tẹríba nígbà ṣíṣe àwọn ìjọsìn.",
+    "Pé ẹ̀san ìjọsìn wà ní ìwọ̀n ìtẹríba àti wíwà ọkàn níbẹ̀ nínú rẹ̀.",
+    "Fífi agbára mú kíkánjú nínú ìrìn kì í ṣe ohun tí a fi ń súnmọ́ Ọlọhun.",
+    "Pé rere kò sí nínú ìkánjú, bí kò ṣe nínú ìtẹríba, ìrẹ̀lẹ̀ àti ìpalọ́lọ́ fún Ẹni tí (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5].",
+    "Ìdákẹ́jẹ́ẹ́ àti ìfọ̀kànbalẹ̀ ló ń ṣèrànwọ́ jùlọ fún wíwà ọkàn níbẹ̀.",
+    "Ọgbọ́n tí ó wà nínú kíkọ̀ kíkánjú nígbà lílọ sí ìjọsìn ni ohun tí kíkánjú ń yọrí sí, ní fífúnpọ̀, títì ara wọn àti fífi ìnira kan àwọn Musulumi."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Àánú Òjíṣẹ́ náà, ki ikẹ ati ọla Ọlọhun maa ba a, sí ijọ rẹ̀; nítorí ó kọ̀ fún wọn láti máa kánjú kí wọ́n má baà dá ara wọn lágara pẹ̀lú jíjìn ìrìn àjò náà.",
+    "Jíjẹ́ ohun tí a fẹ́ràn láti farabalẹ̀ àti láti tẹríba nígbà ṣíṣe àwọn ìjọsìn.",
+    "Pé ẹ̀san ìjọsìn wà ní ìwọ̀n ìtẹríba àti wíwà ọkàn níbẹ̀ nínú rẹ̀.",
+    "Fífi agbára mú kíkánjú nínú ìrìn kì í ṣe ohun tí a fi ń súnmọ́ Ọlọhun.",
+    "Pé rere kò sí nínú ìkánjú, bí kò ṣe nínú ìtẹríba, ìrẹ̀lẹ̀ àti ìpalọ́lọ́ fún Ẹni tí (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5].",
+    "Ìdákẹ́jẹ́ẹ́ àti ìfọ̀kànbalẹ̀ ló ń ṣèrànwọ́ jùlọ fún wíwà ọkàn níbẹ̀.",
+    "Ọgbọ́n tí ó wà nínú kíkọ̀ kíkánjú nígbà lílọ sí ìjọsìn ni ohun tí kíkánjú ń yọrí sí, ní fífúnpọ̀, títì ara wọn àti fífi ìnira kan àwọn Musulumi."
+   ],
+   "backSentences": [
+    "The compassion of the Messenger, peace and blessings of Allah be upon him, for his Ummah;",
+    "for he forbade them to hurry lest they tire themselves with the long distance.",
+    "The recommendation of deliberateness and humility when performing acts of worship.",
+    "That the reward of worship is only according to the humility and the presence of heart in it.",
+    "Straining to hurry in travel is not among the things by which one draws near to Allah.",
+    "That righteousness is not in haste, but in submission, humility and lowliness before the One (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5].",
+    "Calm and tranquillity help more towards presence of heart.",
+    "The wisdom in forbidding hurrying when going to worship is what hurrying leads to of crowding, pushing and harming the Muslims."
+   ],
+   "backTranslation": "The compassion of the Messenger, peace and blessings of Allah be upon him, for his Ummah; for he forbade them to hurry lest they tire themselves with the long distance. The recommendation of deliberateness and humility when performing acts of worship. That the reward of worship is only according to the humility and the presence of heart in it. Straining to hurry in travel is not among the things by which one draws near to Allah. That righteousness is not in haste, but in submission, humility and lowliness before the One (lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā') [3:5]. Calm and tranquillity help more towards presence of heart. The wisdom in forbidding hurrying when going to worship is what hurrying leads to of crowding, pushing and harming the Muslims.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.rasul",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "ayahQuotes": [
+    {
+     "ar": "لا يخفى عليه شيء في الأرض ولا في السماء",
+     "sura": 3,
+     "aya": 5,
+     "whole": false,
+     "translit": "lā yakhfā ʿalayhi shay'un fil-arḍi wa lā fis-samā'"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -2325,6 +2775,10 @@
   {
    "id": "3020:benefits",
    "reason": "Benefit 2 quotes «كان ذلك إذا طاف الطواف الأول» (Sahih Muslim), a hadith with no number in our data: decision 37, the row is left out, never translated. Claude Opus 5.5, 22 Nov 2026."
+  },
+  {
+   "id": "3024:sharh",
+   "reason": "The explanation restates the hadith by its words: the checker keeps «فقبله، فقال: إني أعلم أنك حجر …» as the hadith's own words, 58% of its Arabic words (kept_share above 0.5, decision 79 «الشرح يعيد الحديث بلفظه»): left out. Claude Opus 5.5, 22 Nov 2026."
   }
  ]
 }
