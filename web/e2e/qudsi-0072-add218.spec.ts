@@ -277,3 +277,34 @@ test('A: a layout saved by an earlier 1.3 build (the card after «حديث ال�
   const expected = ['shortcuts', 'hadith', 'ayah', 'mawaqif', 'ramadan', 'name', 'qudsi', 'salaf', 'shareAjr'].filter((id) => order.includes(id))
   expect(order).toEqual(expected)
 })
+
+// Offline (add-on 0072-add236 §2, 1.3.1): with the files in the app's copy (scripts/ingest/qudsi-bundle.mjs, made at build)
+// the card needs no server: the qudsi route answers nothing and is never asked, and the day's text is still the book's.
+test.describe('the card without the server', () => {
+  test.skip(!fs.existsSync(path.join(ROOT, 'web/public/qudsi/ar.json')), 'needs web/public/qudsi (generated at build from data/processed)')
+  for (const lang of ['ar', 'en'] as const)
+    test(`${lang}: the day's hadith from the app's own files, no request to /api/qudsi`, async ({ page }) => {
+      const asked: string[] = []
+      await page.clock.install({ time: new Date(START) })
+      await stub(page)
+      await page.route('**/api/qudsi/**', (r) => {
+        asked.push(r.request().url())
+        return r.abort()
+      })
+      await page.addInitScript(() => {
+        localStorage.setItem('muslim.welcome.v1', '1')
+        localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
+      })
+      await page.setViewportSize({ width: 390, height: 844 })
+      await page.goto(`/?lang=${lang}&theme=light`)
+      await expect(page.locator('.v2-home')).toBeVisible({ timeout: 15000 })
+      const n = numberFor(lang)
+      const head = page.locator('.yd-frame[data-card="qudsi"] > [data-yd-head]')
+      await expect(head).toBeVisible({ timeout: 15000 })
+      await head.click()
+      const card = page.locator('.yd-frame[data-card="qudsi"] .yd-body [data-testid="qudsi-day"]')
+      await expect(card).toHaveAttribute('data-n', String(n))
+      expect(norm(await card.getByTestId('qudsi-text').innerText())).toBe(norm(book.rows[n - 1].text))
+      expect(asked).toEqual([])
+    })
+})

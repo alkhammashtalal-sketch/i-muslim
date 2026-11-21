@@ -302,6 +302,23 @@ export default defineConfig(({ mode }) => {
                   },
                 },
                 {
+                  // «الحديث القدسي لليوم» (add-on 0072-add236 §2; scripts/ingest/qudsi-bundle.mjs): ar.json (about 0.7 MB) and
+                  // the reader's language file are read by the card on the home; kept for offline, renewed when online.
+                  // JSON only (a missing file is answered with the app's page, which must not stay).
+                  urlPattern: ({ url }) => /^\/qudsi\/[a-z]{2,3}\.json$/.test(url.pathname),
+                  handler: 'StaleWhileRevalidate',
+                  options: {
+                    cacheName: 'qudsi',
+                    expiration: { maxEntries: 4 },
+                    cacheableResponse: { statuses: [200] },
+                    plugins: [
+                      {
+                        cacheWillUpdate: async ({ response }) => (response && /json/.test(response.headers.get('content-type') ?? '') ? response : null),
+                      },
+                    ],
+                  },
+                },
+                {
                   // Search by root's data (add-on 0072-add144 §2; scripts/ingest/roots-build.mjs): fetched when «الجذر» is
                   // first chosen, kept for offline, renewed when online. JSON only (a missing file is answered with the
                   // app's page, which must not stay).
