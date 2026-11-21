@@ -1,0 +1,846 @@
+{
+ "lang": "am",
+ "set": "muyassar",
+ "about": "Item A1, batches 1, 2 and 3 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into Amharic by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28; 3: Juz' 27, then Juz' 26) that have no tafsir in Amharic by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, `sentences` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), `backSentences` the translation back into English for the reviewer, `glossaryTerms` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ)",
+ "translator": "Claude Opus 5.5 (claude-opus-5-5), the strongest model at hand, with scripts/translate/glossary/am.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 6197,
+ "rows": [
+  {
+   "id": "quran:1:2",
+   "ar": "(الحَمْدُ للهِ رَبِّ العَالَمِينَ) الثناء على الله بصفاته التي كلُّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، وفي ضمنه أَمْرٌ لعباده أن يحمدوه، فهو المستحق له وحده، وهو سبحانه المنشئ للخلق، القائم بأمورهم، المربي لجميع خلقه بنعمه، ولأوليائه بالإيمان والعمل الصالح.",
+   "sentences": [
+    "«ምስጋና ለአላህ ይገባው የዓለማት ጌታ ለኾነው፤» [አል-ፋቲሓ 1:2፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ ማለትም ሁሉም የፍጽምና ባሕርያት በሆኑት ባሕርያቱ፣ ግልጽና ስውር፣ ሃይማኖታዊና ዓለማዊ በሆኑት ጸጋዎቹም አላህን ማወደስ ነው፤ በውስጡም ባሪያዎቹ እንዲያመሰግኑት ትእዛዝ አለ፣ እርሱ ብቻ የሚገባው ነውና፤ እርሱም ጥራት የተገባው ከፍ ያለው የፍጡራን ፈጣሪ፣ ጉዳያቸውን የሚያስተዳድር፣ ፍጡራኑን ሁሉ በጸጋዎቹ የሚያሳድግ፣ ወዳጆቹንም በእምነትና በበጎ ሥራ የሚያሳድግ ነው።"
+   ],
+   "text": "«ምስጋና ለአላህ ይገባው የዓለማት ጌታ ለኾነው፤» [አል-ፋቲሓ 1:2፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ]፣ ማለትም ሁሉም የፍጽምና ባሕርያት በሆኑት ባሕርያቱ፣ ግልጽና ስውር፣ ሃይማኖታዊና ዓለማዊ በሆኑት ጸጋዎቹም አላህን ማወደስ ነው፤ በውስጡም ባሪያዎቹ እንዲያመሰግኑት ትእዛዝ አለ፣ እርሱ ብቻ የሚገባው ነውና፤ እርሱም ጥራት የተገባው ከፍ ያለው የፍጡራን ፈጣሪ፣ ጉዳያቸውን የሚያስተዳድር፣ ፍጡራኑን ሁሉ በጸጋዎቹ የሚያሳድግ፣ ወዳጆቹንም በእምነትና በበጎ ሥራ የሚያሳድግ ነው።",
+   "backSentences": [
+    "\"[All] praise is [due] to Allah, Lord of the worlds -\" [1:2, in the Sahih International translation], that is, praising Allah for His attributes, all of which are attributes of perfection, and for His blessings, apparent and hidden, religious and worldly; within it is a command to His servants to praise Him, for He alone deserves it, and He – the Glorified, the Exalted – is the Creator of creation, the One who manages their affairs, who nurtures all His creation with His blessings, and His allies with faith and righteous deeds."
+   ],
+   "backTranslation": "\"[All] praise is [due] to Allah, Lord of the worlds -\" [1:2, in the Sahih International translation], that is, praising Allah for His attributes, all of which are attributes of perfection, and for His blessings, apparent and hidden, religious and worldly; within it is a command to His servants to praise Him, for He alone deserves it, and He – the Glorified, the Exalted – is the Creator of creation, the One who manages their affairs, who nurtures all His creation with His blessings, and His allies with faith and righteous deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "1:2",
+     "sura": 1,
+     "aya": 2,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ምስጋና ለአላህ ይገባው የዓለማት ጌታ ለኾነው፤",
+     "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:3",
+   "ar": "(الرَّحْمَنِ) الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ)، بالمؤمنين، وهما اسمان من أسماء الله تعالى.",
+   "sentences": [
+    "(አር-ረሕማን) እዝነቱ ፍጡራንን ሁሉ የሸፈነ የሆነው፣ (አር-ረሒም) ለምእምናን አዛኝ የሆነው፤ ሁለቱም ከአላህ ስሞች የሆኑ ሁለት ስሞች ናቸው።"
+   ],
+   "text": "(አር-ረሕማን) እዝነቱ ፍጡራንን ሁሉ የሸፈነ የሆነው፣ (አር-ረሒም) ለምእምናን አዛኝ የሆነው፤ ሁለቱም ከአላህ ስሞች የሆኑ ሁለት ስሞች ናቸው።",
+   "backSentences": [
+    "(Ar-Rahman) the One whose mercy covers all creation, (Ar-Rahim) the One who is merciful to the believers; both are two of Allah's names."
+   ],
+   "backTranslation": "(Ar-Rahman) the One whose mercy covers all creation, (Ar-Rahim) the One who is merciful to the believers; both are two of Allah's names.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:4",
+   "ar": "وهو سبحانه وحده مالك يوم القيامة، وهو يوم الجزاء على الأعمال. وفي قراءة المسلم لهذه الآية في كل ركعة من صلواته تذكير له باليوم الآخر، وحثٌّ له على الاستعداد بالعمل الصالح، والكف عن المعاصي والسيئات.",
+   "sentences": [
+    "እርሱ ብቻ - ጥራት የተገባው ከፍ ያለው - የትንሣኤ ቀን ባለቤት ነው፤ እርሱም በሥራዎች ላይ የምንዳ ቀን ነው።",
+    "ሙስሊም ይህችን አንቀጽ በሶላቱ ውስጥ በእያንዳንዱ ረከዓ ማንበቡ ስለ መጨረሻው ቀን ማስታወሻ ነው፣ በበጎ ሥራ እንዲዘጋጅና ከኃጢአትና ከክፉ ሥራዎች እንዲታቀብ ማበረታቻ ነው።"
+   ],
+   "text": "እርሱ ብቻ - ጥራት የተገባው ከፍ ያለው - የትንሣኤ ቀን ባለቤት ነው፤ እርሱም በሥራዎች ላይ የምንዳ ቀን ነው። ሙስሊም ይህችን አንቀጽ በሶላቱ ውስጥ በእያንዳንዱ ረከዓ ማንበቡ ስለ መጨረሻው ቀን ማስታወሻ ነው፣ በበጎ ሥራ እንዲዘጋጅና ከኃጢአትና ከክፉ ሥራዎች እንዲታቀብ ማበረታቻ ነው።",
+   "backSentences": [
+    "He alone – the Glorified, the Exalted – is the Master of the Day of Resurrection, and it is the day of recompense for deeds.",
+    "The Muslim's reading this verse in every rak'ah within his prayer is a reminder of the Last Day, and an encouragement for him to prepare with good deeds and to refrain from sins and evil deeds."
+   ],
+   "backTranslation": "He alone – the Glorified, the Exalted – is the Master of the Day of Resurrection, and it is the day of recompense for deeds. The Muslim's reading this verse in every rak'ah within his prayer is a reminder of the Last Day, and an encouragement for him to prepare with good deeds and to refrain from sins and evil deeds.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:5",
+   "ar": "إنا نخصك وحدك بالعبادة، ونستعين بك وحدك في جميع أمورنا، فالأمر كله بيدك، لا يملك منه أحد مثقال ذرة. وفي هذه الآية دليل على أن العبد لا يجوز له أن يصرف شيئًا من أنواع العبادة كالدعاء والاستغاثة والذبح والطواف إلا لله وحده، وفيها شفاء القلوب من داء التعلق بغير الله، ومن أمراض الرياء والعجب، والكبرياء.",
+   "sentences": [
+    "አንተን ብቻ በመገዛት እንለይሃለን፣ አንተንም ብቻ በጉዳዮቻችን ሁሉ እርዳታ እንለምናለን፤ ነገሩ ሁሉ በእጅህ ነውና፣ ከርሱ የብናኝ ክብደት ያህል የሚይዝ ማንም የለም።",
+    "በዚህችም አንቀጽ ባሪያ ከመገዛት ዓይነቶች እንደ ልመና፣ እርዳታ መጠየቅና ማረድ እንዲሁም ዙሪያውን መዞር ከአላህ ብቻ ውጭ ለሌላ ማድረግ እንደማይፈቀድለት ማስረጃ አለ፣ በውስጧም ከአላህ ሌላ በመጠጋት ደዌ፣ ከይታይልኝ ባይነት፣ ራስን ከማድነቅና ከትዕቢት ደዌዎች የልቦች መፈወስ አለ።"
+   ],
+   "text": "አንተን ብቻ በመገዛት እንለይሃለን፣ አንተንም ብቻ በጉዳዮቻችን ሁሉ እርዳታ እንለምናለን፤ ነገሩ ሁሉ በእጅህ ነውና፣ ከርሱ የብናኝ ክብደት ያህል የሚይዝ ማንም የለም። በዚህችም አንቀጽ ባሪያ ከመገዛት ዓይነቶች እንደ ልመና፣ እርዳታ መጠየቅና ማረድ እንዲሁም ዙሪያውን መዞር ከአላህ ብቻ ውጭ ለሌላ ማድረግ እንደማይፈቀድለት ማስረጃ አለ፣ በውስጧም ከአላህ ሌላ በመጠጋት ደዌ፣ ከይታይልኝ ባይነት፣ ራስን ከማድነቅና ከትዕቢት ደዌዎች የልቦች መፈወስ አለ።",
+   "backSentences": [
+    "We set You alone apart by servitude, and You alone we ask for help in all our affairs, for the whole matter is in Your hand, and no one holds the weight of a mote of it.",
+    "In this verse is evidence that it is not permitted for the servant to do any of the kinds of servitude, such as supplication, asking for help, slaughtering and circumambulation, for other than Allah alone, and in it is the healing of hearts from the disease of attachment to other than Allah, from showing off, self-admiration and the diseases of pride."
+   ],
+   "backTranslation": "We set You alone apart by servitude, and You alone we ask for help in all our affairs, for the whole matter is in Your hand, and no one holds the weight of a mote of it. In this verse is evidence that it is not permitted for the servant to do any of the kinds of servitude, such as supplication, asking for help, slaughtering and circumambulation, for other than Allah alone, and in it is the healing of hearts from the disease of attachment to other than Allah, from showing off, self-admiration and the diseases of pride.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:6",
+   "ar": "دُلَّنا، وأرشدنا، ووفقنا إلى الطريق المستقيم، وثبتنا عليه حتى نلقاك، وهو الإسلام، الذي هو الطريق الواضح الموصل إلى رضوان الله وإلى جنته، الذي دلّ عليه خاتم رسله وأنبيائه محمد صلى الله عليه وسلم، فلا سبيل إلى سعادة العبد إلا بالاستقامة عليه.",
+   "sentences": [
+    "ምራን፣ አመልክተን፣ ወደ ቀጥተኛው መንገድም አብቃን፣ እስክንገናኝህ ድረስ በርሱ ላይ አጽናን፤ እርሱም እስልምና ነው፤ ይህም ወደ አላህ ውዴታና ወደ ገነቱ የሚያደርስ ግልጽ መንገድ ነው፣ የመልክተኞቹና የነቢያቱ ፍጻሜ ሙሐመድ ﷺ የጠቆመው፤ ስለዚህ ለባሪያ ደስታ በርሱ ላይ ከመጽናት በቀር መንገድ የለም።"
+   ],
+   "text": "ምራን፣ አመልክተን፣ ወደ ቀጥተኛው መንገድም አብቃን፣ እስክንገናኝህ ድረስ በርሱ ላይ አጽናን፤ እርሱም እስልምና ነው፤ ይህም ወደ አላህ ውዴታና ወደ ገነቱ የሚያደርስ ግልጽ መንገድ ነው፣ የመልክተኞቹና የነቢያቱ ፍጻሜ ሙሐመድ ﷺ የጠቆመው፤ ስለዚህ ለባሪያ ደስታ በርሱ ላይ ከመጽናት በቀር መንገድ የለም።",
+   "backSentences": [
+    "Guide us, point us, and enable us to reach the straight path, and keep us firm upon it until we meet You; it is Islam, which is the clear path leading to Allah's pleasure and to His Paradise, which the seal of His messengers and prophets, Muhammad ﷺ, pointed out; so there is no way to the servant's happiness except by steadfastness upon it."
+   ],
+   "backTranslation": "Guide us, point us, and enable us to reach the straight path, and keep us firm upon it until we meet You; it is Islam, which is the clear path leading to Allah's pleasure and to His Paradise, which the seal of His messengers and prophets, Muhammad ﷺ, pointed out; so there is no way to the servant's happiness except by steadfastness upon it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:2",
+   "ar": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به المتقون بالعلم النافع والعمل الصالح وهم الذين يخافون الله، ويتبعون أحكامه.",
+   "sentences": [
+    "ይህ ቁርኣን ከአላህ መሆኑ ምንም ጥርጥር የሌለበት ታላቅ መጽሐፍ ነው፤ ስለ ግልጽነቱ ማንም ሊጠራጠረው አይገባም፤ በጠቃሚ ዕውቀትና በበጎ ሥራ የሚጠቀሙበት ፈራህያን ናቸው፣ እነርሱም አላህን የሚፈሩና ሕጎቹን የሚከተሉ ናቸው።"
+   ],
+   "text": "ይህ ቁርኣን ከአላህ መሆኑ ምንም ጥርጥር የሌለበት ታላቅ መጽሐፍ ነው፤ ስለ ግልጽነቱ ማንም ሊጠራጠረው አይገባም፤ በጠቃሚ ዕውቀትና በበጎ ሥራ የሚጠቀሙበት ፈራህያን ናቸው፣ እነርሱም አላህን የሚፈሩና ሕጎቹን የሚከተሉ ናቸው።",
+   "backSentences": [
+    "This Quran is the great Book about which there is no doubt that it is from Allah; no one should doubt it because of its clarity; those who benefit from it with beneficial knowledge and righteous deeds are the God-fearing, and they are those who fear Allah and follow His rulings."
+   ],
+   "backTranslation": "This Quran is the great Book about which there is no doubt that it is from Allah; no one should doubt it because of its clarity; those who benefit from it with beneficial knowledge and righteous deeds are the God-fearing, and they are those who fear Allah and follow His rulings.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:5",
+   "ar": "أصحاب هذه الصفات يسيرون على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه هربوا.",
+   "sentences": [
+    "እነዚህ ባሕርያት ያሏቸው ሰዎች ከጌታቸው በሆነ ብርሃን ላይ ይጓዛሉ፣ ከፈጣሪያቸውና ከመሪያቸው በሆነ መመቻቸትም፣ እነርሱም የፈለጉትን ያገኙና ከሸሹት ነገር ክፋት የዳኑ አሸናፊዎች ናቸው።"
+   ],
+   "text": "እነዚህ ባሕርያት ያሏቸው ሰዎች ከጌታቸው በሆነ ብርሃን ላይ ይጓዛሉ፣ ከፈጣሪያቸውና ከመሪያቸው በሆነ መመቻቸትም፣ እነርሱም የፈለጉትን ያገኙና ከሸሹት ነገር ክፋት የዳኑ አሸናፊዎች ናቸው።",
+   "backSentences": [
+    "The people who have these characteristics walk on a light from their Lord, and with a facilitation from their Creator and Guide, and they are the victors who obtained what they sought and were saved from the evil of what they fled."
+   ],
+   "backTranslation": "The people who have these characteristics walk on a light from their Lord, and with a facilitation from their Creator and Guide, and they are the victors who obtained what they sought and were saved from the evil of what they fled.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:6",
+   "ar": "إن الذين جحدوا ما أُنزل إليك من ربك استكبارًا وطغيانًا، لن يقع منهم الإيمان، سواء أخوَّفتهم وحذرتهم من عذاب الله، أم تركت ذلك؛ لإصرارهم على باطلهم.",
+   "sentences": [
+    "እነዚያ ከጌታህ ወደ አንተ የተወረደውን በትዕቢትና ወሰን በማለፍ የካዱ፣ ከአላህ ቅጣት ብታስፈራራቸውና ብታስጠነቅቃቸውም ይህንን ብትተውም እምነት ከእነርሱ አይገኝም፤ ሁለቱም እኩል ነው፤",
+    "ይህም በከንቱ ነገራቸው ላይ በመጽናታቸው ነው።"
+   ],
+   "text": "እነዚያ ከጌታህ ወደ አንተ የተወረደውን በትዕቢትና ወሰን በማለፍ የካዱ፣ ከአላህ ቅጣት ብታስፈራራቸውና ብታስጠነቅቃቸውም ይህንን ብትተውም እምነት ከእነርሱ አይገኝም፤ ሁለቱም እኩል ነው፤ ይህም በከንቱ ነገራቸው ላይ በመጽናታቸው ነው።",
+   "backSentences": [
+    "Those who rejected what was sent down to you from your Lord out of arrogance and transgression, faith will not come from them, whether you frighten and warn them of Allah's punishment or leave that; both are the same;",
+    "this is because of their persistence in their falsehood."
+   ],
+   "backTranslation": "Those who rejected what was sent down to you from your Lord out of arrogance and transgression, faith will not come from them, whether you frighten and warn them of Allah's punishment or leave that; both are the same; this is because of their persistence in their falsehood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:8",
+   "ar": "ومن الناس فريق يتردد متحيِّرًا بين المؤمنين والكافرين، وهم المنافقون الذين يقولون بألسنتهم: صدَّقْنَا بالله وباليوم الآخر، وهم في باطنهم كاذبون لم يؤمنوا.",
+   "sentences": [
+    "ከሰዎች በምእምናንና በከሓዲዎች መካከል ግራ ተጋብቶ የሚዋልል ቡድን አለ፣ እነርሱም በአንደበታቸው «በአላህና በመጨረሻው ቀን አምነናል» የሚሉ መናፍቃን ናቸው፣ በውስጣቸው ግን ዋሾዎች ናቸው፣ አላመኑም።"
+   ],
+   "text": "ከሰዎች በምእምናንና በከሓዲዎች መካከል ግራ ተጋብቶ የሚዋልል ቡድን አለ፣ እነርሱም በአንደበታቸው «በአላህና በመጨረሻው ቀን አምነናል» የሚሉ መናፍቃን ናቸው፣ በውስጣቸው ግን ዋሾዎች ናቸው፣ አላመኑም።",
+   "backSentences": [
+    "Among the people is a group that wavers, confused between the believers and the disbelievers, and they are the hypocrites who say with their tongues \"we have believed in Allah and the Last Day\", but inwardly they are liars, they have not believed."
+   ],
+   "backTranslation": "Among the people is a group that wavers, confused between the believers and the disbelievers, and they are the hypocrites who say with their tongues \"we have believed in Allah and the Last Day\", but inwardly they are liars, they have not believed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:9",
+   "ar": "يعتقدون بجهلهم أنهم يخادعون الله والذين آمنوا بإظهارهم الإيمان وإضمارهم الكفر، وما يخدعون إلا أنفسهم؛ لأن عاقبة خداعهم تعود عليهم. ومِن فرط جهلهم لا يُحِسُّون بذلك؛ لفساد قلوبهم.",
+   "sentences": [
+    "በድንቁርናቸው እምነትን በማሳየትና ክህደትን በመደበቅ አላህንና ያመኑትን እንደሚያታልሉ ያምናሉ፤ ነገር ግን ራሳቸውን እንጂ ሌላ አያታልሉም፤",
+    "የማታለላቸው መጨረሻ በእነርሱ ላይ ይመለሳልና።",
+    "ከድንቁርናቸው መብዛት የተነሳ ይህንን አይሰማቸውም፤",
+    "ልቦቻቸው በመበላሸታቸው ምክንያት።"
+   ],
+   "text": "በድንቁርናቸው እምነትን በማሳየትና ክህደትን በመደበቅ አላህንና ያመኑትን እንደሚያታልሉ ያምናሉ፤ ነገር ግን ራሳቸውን እንጂ ሌላ አያታልሉም፤ የማታለላቸው መጨረሻ በእነርሱ ላይ ይመለሳልና። ከድንቁርናቸው መብዛት የተነሳ ይህንን አይሰማቸውም፤ ልቦቻቸው በመበላሸታቸው ምክንያት።",
+   "backSentences": [
+    "In their ignorance they believe they deceive Allah and those who believed by showing faith and concealing disbelief, but they deceive none but themselves;",
+    "for the end of their deception returns upon them.",
+    "Because of the abundance of their ignorance they do not feel this;",
+    "because of the corruption of their hearts."
+   ],
+   "backTranslation": "In their ignorance they believe they deceive Allah and those who believed by showing faith and concealing disbelief, but they deceive none but themselves; for the end of their deception returns upon them. Because of the abundance of their ignorance they do not feel this; because of the corruption of their hearts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:10",
+   "ar": "في قلوبهم شكٌّ وفساد فابْتُلوا بالمعاصي الموجبة لعقوبتهم، فزادهم الله شكًا، ولهم عقوبة موجعة بسبب كذبهم ونفاقهم.",
+   "sentences": [
+    "በልቦቻቸው ውስጥ ጥርጣሬና ብልሹነት አለ፤ ስለዚህ ቅጣታቸውን በሚያስገኙ ኃጢአቶች ተፈተኑ፣ አላህም ጥርጣሬን ጨመረባቸው፣ በውሸታቸውና በንፍቅናቸውም ምክንያት አሳማሚ ቅጣት አለባቸው።"
+   ],
+   "text": "በልቦቻቸው ውስጥ ጥርጣሬና ብልሹነት አለ፤ ስለዚህ ቅጣታቸውን በሚያስገኙ ኃጢአቶች ተፈተኑ፣ አላህም ጥርጣሬን ጨመረባቸው፣ በውሸታቸውና በንፍቅናቸውም ምክንያት አሳማሚ ቅጣት አለባቸው።",
+   "backSentences": [
+    "In their hearts is doubt and corruption, so they were tried with sins that necessitate their punishment, and Allah increased them in doubt, and they have a painful punishment because of their lying and their hypocrisy."
+   ],
+   "backTranslation": "In their hearts is doubt and corruption, so they were tried with sins that necessitate their punishment, and Allah increased them in doubt, and they have a painful punishment because of their lying and their hypocrisy.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:11",
+   "ar": "وإذا نُصحوا ليكفُّوا عن الإفساد في الأرض بالكفر والمعاصي، وإفشاء أسرار المؤمنين، وموالاة الكافرين، قالوا كذبًا وجدالا إنما نحن أهل الإصلاح.",
+   "sentences": [
+    "በምድር ላይ በክህደትና በኃጢአት ከማበላሸት፣ የምእምናንን ምስጢር ከማሰራጨትና ከሓዲዎችን ከመወዳጀት እንዲታቀቡ በተመከሩ ጊዜ፣ በውሸትና በክርክር «እኛ የማሻሻል ሰዎች ብቻ ነን» አሉ።"
+   ],
+   "text": "በምድር ላይ በክህደትና በኃጢአት ከማበላሸት፣ የምእምናንን ምስጢር ከማሰራጨትና ከሓዲዎችን ከመወዳጀት እንዲታቀቡ በተመከሩ ጊዜ፣ በውሸትና በክርክር «እኛ የማሻሻል ሰዎች ብቻ ነን» አሉ።",
+   "backSentences": [
+    "When they are advised to refrain from corrupting the earth through disbelief and sins, spreading the secrets of the believers and befriending the disbelievers, they said, falsely and argumentatively: we are only people of reform."
+   ],
+   "backTranslation": "When they are advised to refrain from corrupting the earth through disbelief and sins, spreading the secrets of the believers and befriending the disbelievers, they said, falsely and argumentatively: we are only people of reform.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:12",
+   "ar": "إنَّ هذا الذي يفعلونه ويزعمون أنه إصلاح هو عين الفساد، لكنهم بسبب جهلهم وعنادهم لا يُحِسُّون.",
+   "sentences": [
+    "እነርሱ የሚሠሩትና ማሻሻል ነው ብለው የሚያስቡት ነገር ራሱ ብልሹነት ነው፣ ግን በድንቁርናቸውና በእልከኝነታቸው የተነሳ አይሰማቸውም።"
+   ],
+   "text": "እነርሱ የሚሠሩትና ማሻሻል ነው ብለው የሚያስቡት ነገር ራሱ ብልሹነት ነው፣ ግን በድንቁርናቸውና በእልከኝነታቸው የተነሳ አይሰማቸውም።",
+   "backSentences": [
+    "What they do and think to be setting right is itself corruption, but because of their ignorance and obstinacy they do not feel it."
+   ],
+   "backTranslation": "What they do and think to be setting right is itself corruption, but because of their ignorance and obstinacy they do not feel it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:13",
+   "ar": "وإذا قيل للمنافقين: آمِنُوا -مثل إيمان الصحابة، وهو الإيمان بالقلب واللسان والجوارح-، جادَلوا وقالوا: أَنُصَدِّق مثل تصديق ضعاف العقل والرأي، فنكون نحن وهم في السَّفَهِ سواء؟ فردَّ الله عليهم بأن السَّفَهَ مقصور عليهم، وهم لا يعلمون أن ما هم فيه هو الضلال والخسران.",
+   "sentences": [
+    "ለመናፍቃን «እመኑ – እንደ ሰሓቦች እምነት፣ እርሱም በልብ፣ በምላስና በአካል ክፍሎች ማመን ነው –» በተባሉ ጊዜ ተከራከሩ፤ «ደካማ አእምሮና አስተሳሰብ ያላቸው እንዳመኑት እናምናለንን? ያኔ እኛና እነሱ በሞኝነት እኩል እንሆናለን» አሉ።",
+    "አላህም ሞኝነት የእነርሱ ብቻ እንደሆነ መለሰላቸው፣ እነርሱም ያሉበት ነገር ጥመትና ኪሳራ መሆኑን አያውቁም።"
+   ],
+   "text": "ለመናፍቃን «እመኑ – እንደ ሰሓቦች እምነት፣ እርሱም በልብ፣ በምላስና በአካል ክፍሎች ማመን ነው –» በተባሉ ጊዜ ተከራከሩ፤ «ደካማ አእምሮና አስተሳሰብ ያላቸው እንዳመኑት እናምናለንን? ያኔ እኛና እነሱ በሞኝነት እኩል እንሆናለን» አሉ። አላህም ሞኝነት የእነርሱ ብቻ እንደሆነ መለሰላቸው፣ እነርሱም ያሉበት ነገር ጥመትና ኪሳራ መሆኑን አያውቁም።",
+   "backSentences": [
+    "When it was said to the hypocrites: believe – like the faith of the Companions, which is believing with the heart, the tongue and the limbs –, they argued: shall we believe as the weak of mind and opinion believed? Then we and they would be equal in foolishness.",
+    "And Allah replied that foolishness is theirs alone, and they do not know that what they are in is misguidance and loss."
+   ],
+   "backTranslation": "When it was said to the hypocrites: believe – like the faith of the Companions, which is believing with the heart, the tongue and the limbs –, they argued: shall we believe as the weak of mind and opinion believed? Then we and they would be equal in foolishness. And Allah replied that foolishness is theirs alone, and they do not know that what they are in is misguidance and loss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:14",
+   "ar": "هؤلاء المنافقون إذا قابلوا المؤمنين قالوا: صدَّقنا بالإسلام مثلكم، وإذا انصرفوا وذهبوا إلى زعمائهم الكفرة المتمردين على الله أكَّدوا لهم أنهم على ملة الكفر لم يتركوها، وإنما كانوا يَسْتَخِفُّون بالمؤمنين، ويسخرون منهم.",
+   "sentences": [
+    "እነዚህ መናፍቃን ምእምናንን በተገናኙ ጊዜ «እንደ እናንተ በእስልምና አምነናል» ይላሉ፣ ወደ አላህ የሚያምፁ የከሓዲ መሪዎቻቸው ዘንድ በተመለሱ ጊዜ በክህደት ሃይማኖት ላይ እንደሆኑና እንዳልተዉት ያረጋግጡላቸዋል፣ ምእምናንን የሚያሾፉባቸውና የሚያፌዙባቸው ብቻ ነበሩ።"
+   ],
+   "text": "እነዚህ መናፍቃን ምእምናንን በተገናኙ ጊዜ «እንደ እናንተ በእስልምና አምነናል» ይላሉ፣ ወደ አላህ የሚያምፁ የከሓዲ መሪዎቻቸው ዘንድ በተመለሱ ጊዜ በክህደት ሃይማኖት ላይ እንደሆኑና እንዳልተዉት ያረጋግጡላቸዋል፣ ምእምናንን የሚያሾፉባቸውና የሚያፌዙባቸው ብቻ ነበሩ።",
+   "backSentences": [
+    "These hypocrites, when they meet the believers, say: we have believed in Islam like you; when they return to their disbelieving leaders who rebel against Allah, they assure them that they are on the religion of disbelief and have not left it, and that they were only mocking and ridiculing the believers."
+   ],
+   "backTranslation": "These hypocrites, when they meet the believers, say: we have believed in Islam like you; when they return to their disbelieving leaders who rebel against Allah, they assure them that they are on the religion of disbelief and have not left it, and that they were only mocking and ridiculing the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:15",
+   "ar": "الله يستهزئ بهم ويُمهلهم؛ ليزدادوا ضلالا وحَيْرة وترددًا، ويجازيهم على استهزائهم بالمؤمنين.",
+   "sentences": [
+    "አላህ ያፌዝባቸዋል ጊዜም ይሰጣቸዋል፤",
+    "ጥመታቸው፣ ግራ መጋባታቸውና መወላወላቸው እንዲጨምር፣ ምእምናንን በማሾፋቸውም ይቀጣቸዋል።"
+   ],
+   "text": "አላህ ያፌዝባቸዋል ጊዜም ይሰጣቸዋል፤ ጥመታቸው፣ ግራ መጋባታቸውና መወላወላቸው እንዲጨምር፣ ምእምናንን በማሾፋቸውም ይቀጣቸዋል።",
+   "backSentences": [
+    "Allah mocks them and gives them respite;",
+    "so that their misguidance, confusion and wavering increase, and He punishes them for their mocking of the believers."
+   ],
+   "backTranslation": "Allah mocks them and gives them respite; so that their misguidance, confusion and wavering increase, and He punishes them for their mocking of the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:16",
+   "ar": "أولئك المنافقون باعوا أنفسهم في صفقة خاسرة، فأخذوا الكفر، وتركوا الإيمان، فما كسبوا شيئًا، بل خَسِروا الهداية. وهذا هو الخسران المبين.",
+   "sentences": [
+    "እነዚያ መናፍቃን ራሳቸውን በኪሳራ ንግድ ሸጡ፣ ክህደትን ወሰዱ እምነትንም ተዉ፣ ምንም አላተረፉም፣ ይልቁንም መመራትን አጡ።",
+    "ይህም ግልጽ ኪሳራ ነው።"
+   ],
+   "text": "እነዚያ መናፍቃን ራሳቸውን በኪሳራ ንግድ ሸጡ፣ ክህደትን ወሰዱ እምነትንም ተዉ፣ ምንም አላተረፉም፣ ይልቁንም መመራትን አጡ። ይህም ግልጽ ኪሳራ ነው።",
+   "backSentences": [
+    "Those hypocrites sold themselves in a losing deal, took disbelief and left faith, so they gained nothing, rather they lost guidance.",
+    "This is the clear loss."
+   ],
+   "backTranslation": "Those hypocrites sold themselves in a losing deal, took disbelief and left faith, so they gained nothing, rather they lost guidance. This is the clear loss.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:17",
+   "ar": "حال المنافقين الذين آمنوا -ظاهرًا لا باطنًا- برسالة محمد صلى الله عليه وسلم، ثم كفروا، فصاروا يتخبطون في ظلماتِ ضلالهم وهم لا يشعرون، ولا أمل لهم في الخروج منها، تُشْبه حالَ جماعة في ليلة مظلمة، وأوقد أحدهم نارًا عظيمة للدفء والإضاءة، فلما سطعت النار وأنارت ما حوله، انطفأت وأعتمت، فصار أصحابها في ظلمات لا يرون شيئًا، ولا يهتدون إلى طريق ولا مخرج.",
+   "sentences": [
+    "በሙሐመድ ﷺ መልእክት – በውጭ እንጂ በውስጥ ሳይሆን – አምነው ከዚያም የካዱ መናፍቃን ሁኔታ፣ ሳይሰማቸው በጥመታቸው ጨለማዎች ውስጥ የሚደናበሩና ከርሷ የመውጣት ተስፋ የሌላቸው፣ በጨለማ ሌሊት ላይ ያሉ ሰዎችን ሁኔታ ይመስላል፤ ከመካከላቸው አንዱ ለሙቀትና ለብርሃን ትልቅ እሳት አቀጣጠለ፣ እሳቱ በደመቀና በዙሪያው ያለውን ባበራ ጊዜ ጠፋና ጨለመ፣ ስለዚህ ባለቤቶቹ ምንም በማያዩባቸው ጨለማዎች ውስጥ ሆኑ፣ ወደ መንገድም ሆነ ወደ መውጫ አይመሩም።"
+   ],
+   "text": "በሙሐመድ ﷺ መልእክት – በውጭ እንጂ በውስጥ ሳይሆን – አምነው ከዚያም የካዱ መናፍቃን ሁኔታ፣ ሳይሰማቸው በጥመታቸው ጨለማዎች ውስጥ የሚደናበሩና ከርሷ የመውጣት ተስፋ የሌላቸው፣ በጨለማ ሌሊት ላይ ያሉ ሰዎችን ሁኔታ ይመስላል፤ ከመካከላቸው አንዱ ለሙቀትና ለብርሃን ትልቅ እሳት አቀጣጠለ፣ እሳቱ በደመቀና በዙሪያው ያለውን ባበራ ጊዜ ጠፋና ጨለመ፣ ስለዚህ ባለቤቶቹ ምንም በማያዩባቸው ጨለማዎች ውስጥ ሆኑ፣ ወደ መንገድም ሆነ ወደ መውጫ አይመሩም።",
+   "backSentences": [
+    "The state of the hypocrites who believed – outwardly, not inwardly – in the message of Muhammad ﷺ, then disbelieved, who stumble in the darknesses of their misguidance without feeling it and have no hope of leaving them, is like the state of people on a dark night; one of them kindled a great fire for warmth and light, and when the fire blazed and lit what was around it, it went out and darkened, so its owners were in darknesses in which they see nothing, and they are not guided to a road or an exit."
+   ],
+   "backTranslation": "The state of the hypocrites who believed – outwardly, not inwardly – in the message of Muhammad ﷺ, then disbelieved, who stumble in the darknesses of their misguidance without feeling it and have no hope of leaving them, is like the state of people on a dark night; one of them kindled a great fire for warmth and light, and when the fire blazed and lit what was around it, it went out and darkened, so its owners were in darknesses in which they see nothing, and they are not guided to a road or an exit.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.saw"
+   ],
+   "termExceptions": {
+    "m.nar": "an ordinary fire kindled by a man in the similitude, not the Fire of Hell"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:18",
+   "ar": "هم صُمٌّ عن سماع الحق سماع تدبر، بُكْم عن النطق به، عُمْي عن إبصار نور الهداية؛ لذلك لا يستطيعون الرجوع إلى الإيمان الذي تركوه، واستعاضوا عنه بالضلال.",
+   "sentences": [
+    "እነርሱ እውነትን በማስተዋል ከመስማት ደንቆሮዎች፣ እርሱን ከመናገር ዲዳዎች፣ የመመራትን ብርሃን ከማየት ዕውሮች ናቸው፤",
+    "ስለዚህ ወደ ተዉት እምነት መመለስ አይችሉም፣ በጥመትም ለውጠውታል።"
+   ],
+   "text": "እነርሱ እውነትን በማስተዋል ከመስማት ደንቆሮዎች፣ እርሱን ከመናገር ዲዳዎች፣ የመመራትን ብርሃን ከማየት ዕውሮች ናቸው፤ ስለዚህ ወደ ተዉት እምነት መመለስ አይችሉም፣ በጥመትም ለውጠውታል።",
+   "backSentences": [
+    "They are deaf to hearing the truth with reflection, mute from speaking it, blind to seeing the light of guidance;",
+    "so they cannot return to the faith they left, and they have exchanged it for misguidance."
+   ],
+   "backTranslation": "They are deaf to hearing the truth with reflection, mute from speaking it, blind to seeing the light of guidance; so they cannot return to the faith they left, and they have exchanged it for misguidance.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:19",
+   "ar": "أو تُشْبه حالُ فريق آخر من المنافقين يظهر لهم الحق تارة، ويشكون فيه تارة أخرى، حالَ جماعة يمشون في العراء، فينصب عليهم مطر شديد، تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في آذانهم؛ خوفًا من الهلاك. والله تعالى محيط بالكافرين لا يفوتونه ولا يعجزونه.",
+   "sentences": [
+    "ወይም ሌላ የመናፍቃን ቡድን ሁኔታ ይመስላል፣ እውነት አንዳንድ ጊዜ ለእነርሱ የሚገለጥላቸው፣ አንዳንድ ጊዜም የሚጠራጠሩበት፣ በበረሃ እንደሚጓዙ ሰዎች ሁኔታ፣ ኃይለኛ ዝናብ በላያቸው የሚወርድባቸው፣ አንዱ በሌላው ላይ የሆኑ ጨለማዎች፣ የነጎድጓድ ድምፅ፣ የመብረቅ ብልጭታና የሚያቃጥሉ መብረቆች ተከትለው፣ ከታላቅ ፍርሃት የተነሳ ጣቶቻቸውን በጆሮዎቻቸው የሚያስገቡበት፤",
+    "ከጥፋት በመፍራት።",
+    "አላህ ከፍ ያለው ከሓዲዎችን ከቦ ይዟል፣ አያመልጡትም አያሸንፉትምም።"
+   ],
+   "text": "ወይም ሌላ የመናፍቃን ቡድን ሁኔታ ይመስላል፣ እውነት አንዳንድ ጊዜ ለእነርሱ የሚገለጥላቸው፣ አንዳንድ ጊዜም የሚጠራጠሩበት፣ በበረሃ እንደሚጓዙ ሰዎች ሁኔታ፣ ኃይለኛ ዝናብ በላያቸው የሚወርድባቸው፣ አንዱ በሌላው ላይ የሆኑ ጨለማዎች፣ የነጎድጓድ ድምፅ፣ የመብረቅ ብልጭታና የሚያቃጥሉ መብረቆች ተከትለው፣ ከታላቅ ፍርሃት የተነሳ ጣቶቻቸውን በጆሮዎቻቸው የሚያስገቡበት፤ ከጥፋት በመፍራት። አላህ ከፍ ያለው ከሓዲዎችን ከቦ ይዟል፣ አያመልጡትም አያሸንፉትምም።",
+   "backSentences": [
+    "Or it is like the state of another group of hypocrites to whom the truth sometimes appears and sometimes they doubt it, like the state of people walking in the open, on whom heavy rain pours, with darknesses one above another, with the roar of thunder, the flash of lightning and burning thunderbolts, which make them, from great fear, put their fingers in their ears;",
+    "fearing destruction.",
+    "Allah, the Exalted, encompasses the disbelievers; they do not escape Him nor overpower Him."
+   ],
+   "backTranslation": "Or it is like the state of another group of hypocrites to whom the truth sometimes appears and sometimes they doubt it, like the state of people walking in the open, on whom heavy rain pours, with darknesses one above another, with the roar of thunder, the flash of lightning and burning thunderbolts, which make them, from great fear, put their fingers in their ears; fearing destruction. Allah, the Exalted, encompasses the disbelievers; they do not escape Him nor overpower Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:23",
+   "ar": "وإن كنتم -أيها الكافرون المعاندون- في شَكٍّ من القرآن الذي نَزَّلناه على عبدنا محمد صلى الله عليه وسلم، وتزعمون أنه ليس من عند الله، فهاتوا سورة تماثل سورة من القرآن، واستعينوا بمن تقدرون عليه مِن أعوانكم، إن كنتم صادقين في دعواكم.",
+   "sentences": [
+    "እናንተ – እልከኛ ከሓዲዎች – በባሪያችን ሙሐመድ ﷺ ላይ ባወረድነው ቁርኣን ላይ ጥርጣሬ ካላችሁ፣ ከአላህ እንዳልሆነ ከተናገራችሁም፣ ከቁርኣን እንደ አንዱ ሱራ ያለ ሱራ አምጡ፣ ከረዳቶቻችሁም ከቻላችሁት እርዳታ ጠይቁ፣ በንግግራችሁ እውነተኞች ከሆናችሁ።"
+   ],
+   "text": "እናንተ – እልከኛ ከሓዲዎች – በባሪያችን ሙሐመድ ﷺ ላይ ባወረድነው ቁርኣን ላይ ጥርጣሬ ካላችሁ፣ ከአላህ እንዳልሆነ ከተናገራችሁም፣ ከቁርኣን እንደ አንዱ ሱራ ያለ ሱራ አምጡ፣ ከረዳቶቻችሁም ከቻላችሁት እርዳታ ጠይቁ፣ በንግግራችሁ እውነተኞች ከሆናችሁ።",
+   "backSentences": [
+    "If you – obstinate disbelievers – are in doubt about the Quran that We sent down upon Our servant Muhammad ﷺ, and you say it is not from Allah, bring a sura like one sura of the Quran, and seek help from whomever of your helpers you are able to, if you are truthful in your claim."
+   ],
+   "backTranslation": "If you – obstinate disbelievers – are in doubt about the Quran that We sent down upon Our servant Muhammad ﷺ, and you say it is not from Allah, bring a sura like one sura of the Quran, and seek help from whomever of your helpers you are able to, if you are truthful in your claim.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:24",
+   "ar": "فإن عجَزتم الآن -وستعجزون مستقبلا لا محالة- فاتقوا النار بالإيمان بالنبي صلى الله عليه وسلم وطاعة الله تعالى. هذه النار التي حَطَبُها الناس والحجارة، أُعِدَّتْ للكافرين بالله ورسله.",
+   "sentences": [
+    "አሁን ካልቻላችሁ – ወደፊትም በእርግጥ አትችሉም – በነቢዩ ﷺ እምነትና አላህ ከፍ ያለውን በመታዘዝ እሳትን ተጠንቀቁ።",
+    "ይህች ማገዶዋ ሰዎችና ድንጋዮች የሆነች እሳት በአላህና በመልክተኞቹ ለካዱ ለከሓዲዎች ተዘጋጅታለች።"
+   ],
+   "text": "አሁን ካልቻላችሁ – ወደፊትም በእርግጥ አትችሉም – በነቢዩ ﷺ እምነትና አላህ ከፍ ያለውን በመታዘዝ እሳትን ተጠንቀቁ። ይህች ማገዶዋ ሰዎችና ድንጋዮች የሆነች እሳት በአላህና በመልክተኞቹ ለካዱ ለከሓዲዎች ተዘጋጅታለች።",
+   "backSentences": [
+    "If you cannot now – and you certainly will not be able in the future – guard yourselves against the Fire through faith in the Prophet ﷺ and obedience to Allah, the Exalted.",
+    "This Fire, whose fuel is people and stones, has been prepared for the disbelievers who disbelieved in Allah and His messengers."
+   ],
+   "backTranslation": "If you cannot now – and you certainly will not be able in the future – guard yourselves against the Fire through faith in the Prophet ﷺ and obedience to Allah, the Exalted. This Fire, whose fuel is people and stones, has been prepared for the disbelievers who disbelieved in Allah and His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.nabi",
+    "m.nar",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:25",
+   "ar": "وأخبر -أيها الرسول- أهل الإيمان والعمل الصالح خبرًا يملؤهم سرورًا، بأن لهم في الآخرة حدائق عجيبة، تجري الأنهار تحت قصورها العالية وأشجارها الظليلة. كلَّما رزقهم الله فيها نوعًا من الفاكهة اللذيذة قالوا: قد رَزَقَنا الله هذا النوع من قبل، فإذا ذاقوه وجدوه شيئًا جديدًا في طعمه ولذته، وإن تشابه مع سابقه في اللون والمنظر والاسم. ولهم في الجنَّات زوجات مطهَّرات من كل ألوان الدنس الحسيِّ كالبول والحيض، والمعنوي كالكذب وسوء الخُلُق. وهم في الجنة ونعيمها دائمون، لا يموتون فيها ولا يخرجون منها.",
+   "sentences": [
+    "– አንተ መልክተኛ ሆይ – ለእምነትና ለበጎ ሥራ ባለቤቶች በደስታ የሚሞላቸውን ወሬ ንገራቸው፤ በመጨረሻይቱ ዓለም ከፍ ያሉ ቤተ መንግሥቶቻቸውና ጥላ ያላቸው ዛፎቻቸው ሥር ወንዞች የሚፈሱባቸው አስደናቂ የአትክልት ስፍራዎች እንዳሏቸው።",
+    "አላህ በውስጧ ጣፋጭ የፍሬ ዓይነት በሰጣቸው ቁጥር «ከዚህ በፊት አላህ ይህን ዓይነት ሰጥቶናል» ይላሉ፤ በቀመሱት ጊዜ በጣዕሙና በጣፋጭነቱ አዲስ ሆኖ ያገኙታል፣ ምንም እንኳ ከቀድሞው ጋር በቀለም፣ በመልክና በስም ቢመሳሰልም።",
+    "በገነቶችም ውስጥ እንደ ሽንትና የወር አበባ ካሉ አካላዊ እድፍ፣ እንደ ውሸትና መጥፎ ስነ ምግባር ካሉ ሞራላዊ እድፍ ሁሉ የጸዱ ሚስቶች አሏቸው።",
+    "እነርሱም በገነትና በፀጋዋ ዘላለም ይኖራሉ፣ አይሞቱባትም አይወጡባትምም።"
+   ],
+   "text": "– አንተ መልክተኛ ሆይ – ለእምነትና ለበጎ ሥራ ባለቤቶች በደስታ የሚሞላቸውን ወሬ ንገራቸው፤ በመጨረሻይቱ ዓለም ከፍ ያሉ ቤተ መንግሥቶቻቸውና ጥላ ያላቸው ዛፎቻቸው ሥር ወንዞች የሚፈሱባቸው አስደናቂ የአትክልት ስፍራዎች እንዳሏቸው። አላህ በውስጧ ጣፋጭ የፍሬ ዓይነት በሰጣቸው ቁጥር «ከዚህ በፊት አላህ ይህን ዓይነት ሰጥቶናል» ይላሉ፤ በቀመሱት ጊዜ በጣዕሙና በጣፋጭነቱ አዲስ ሆኖ ያገኙታል፣ ምንም እንኳ ከቀድሞው ጋር በቀለም፣ በመልክና በስም ቢመሳሰልም። በገነቶችም ውስጥ እንደ ሽንትና የወር አበባ ካሉ አካላዊ እድፍ፣ እንደ ውሸትና መጥፎ ስነ ምግባር ካሉ ሞራላዊ እድፍ ሁሉ የጸዱ ሚስቶች አሏቸው። እነርሱም በገነትና በፀጋዋ ዘላለም ይኖራሉ፣ አይሞቱባትም አይወጡባትምም።",
+   "backSentences": [
+    "Inform – O Messenger – the people of faith and righteous deeds with news that fills them with joy: that in the Hereafter they have wondrous gardens beneath whose lofty palaces and shady trees rivers flow.",
+    "Whenever Allah gives them a kind of sweet fruit in it they say: Allah gave us this kind before; when they taste it they find it new in taste and sweetness, though it resembles the earlier one in colour, appearance and name.",
+    "And in the Gardens they have spouses purified from all physical filth such as urine and menstruation, and moral filth such as lying and bad character.",
+    "And they remain in Paradise and its bounty forever; they do not die in it and do not leave it."
+   ],
+   "backTranslation": "Inform – O Messenger – the people of faith and righteous deeds with news that fills them with joy: that in the Hereafter they have wondrous gardens beneath whose lofty palaces and shady trees rivers flow. Whenever Allah gives them a kind of sweet fruit in it they say: Allah gave us this kind before; when they taste it they find it new in taste and sweetness, though it resembles the earlier one in colour, appearance and name. And in the Gardens they have spouses purified from all physical filth such as urine and menstruation, and moral filth such as lying and bad character. And they remain in Paradise and its bounty forever; they do not die in it and do not leave it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:27",
+   "ar": "الذين ينكثون عهد الله الذي أخذه عليهم بالتوحيد والطاعة، وقد أكَّده بإرسال الرسل، وإنزال الكتب، ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في الدنيا والآخرة.",
+   "sentences": [
+    "የአላህን በአንድነትና በመታዘዝ የያዘባቸውን ቃል ኪዳን የሚያፈርሱ፣ መልክተኞችን በመላክና መጻሕፍትን በማውረድ ያጸናው ሲሆን፣ እንደ ዝምድና መቁረጥና በምድር ላይ ብልሹነት ማሰራጨት ያሉ የአላህን ሃይማኖት የሚጥሱ፣ እነዚያ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ከሳሪዎች ናቸው።"
+   ],
+   "text": "የአላህን በአንድነትና በመታዘዝ የያዘባቸውን ቃል ኪዳን የሚያፈርሱ፣ መልክተኞችን በመላክና መጻሕፍትን በማውረድ ያጸናው ሲሆን፣ እንደ ዝምድና መቁረጥና በምድር ላይ ብልሹነት ማሰራጨት ያሉ የአላህን ሃይማኖት የሚጥሱ፣ እነዚያ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ከሳሪዎች ናቸው።",
+   "backSentences": [
+    "Those who break Allah's covenant that He took from them on oneness and obedience, which He confirmed by sending messengers and sending down books, and who violate Allah's religion such as cutting kinship and spreading corruption on the earth, those are the losers in this world and in the Hereafter."
+   ],
+   "backTranslation": "Those who break Allah's covenant that He took from them on oneness and obedience, which He confirmed by sending messengers and sending down books, and who violate Allah's religion such as cutting kinship and spreading corruption on the earth, those are the losers in this world and in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:28",
+   "ar": "كيف تنكرون -أيُّها المشركون- وحدانية الله تعالى، وتشركون به غيره في العبادة مع البرهان القاطع عليها في أنفسكم؟ فلقد كنتم أمواتًا فأوجدكم ونفخ فيكم الحياة، ثم يميتكم بعد انقضاء آجالكم التي حددها لكم، ثم يعيدكم أحياء يوم البعث، ثم إليه ترجعون للحساب والجزاء.",
+   "sentences": [
+    "እናንተ – አጋሪዎች ሆይ – ከፍ ያለውን የአላህን አንድነት እንዴት ትክዳላችሁ፣ በራሳችሁ ውስጥ ቁርጥ ማስረጃ እያለ ሌሎችን በመገዛት ታጋሩበታላችሁ?",
+    "ሙታን ነበራችሁ፣ ፈጠራችሁም በእናንተም ሕይወትን ነፋ፣ ከዚያም የወሰነላችሁ ዘመናችሁ ካለቀ በኋላ ይገድላችኋል፣ ከዚያም በትንሣኤ ቀን ሕያው አድርጎ ይመልሳችኋል፣ ከዚያም ለምርመራና ለምንዳ ወደ እርሱ ትመለሳላችሁ።"
+   ],
+   "text": "እናንተ – አጋሪዎች ሆይ – ከፍ ያለውን የአላህን አንድነት እንዴት ትክዳላችሁ፣ በራሳችሁ ውስጥ ቁርጥ ማስረጃ እያለ ሌሎችን በመገዛት ታጋሩበታላችሁ? ሙታን ነበራችሁ፣ ፈጠራችሁም በእናንተም ሕይወትን ነፋ፣ ከዚያም የወሰነላችሁ ዘመናችሁ ካለቀ በኋላ ይገድላችኋል፣ ከዚያም በትንሣኤ ቀን ሕያው አድርጎ ይመልሳችኋል፣ ከዚያም ለምርመራና ለምንዳ ወደ እርሱ ትመለሳላችሁ።",
+   "backSentences": [
+    "How do you deny – O polytheists – the oneness of Allah the Exalted, associating others with Him in worship, though there is decisive proof within yourselves?",
+    "You were dead, then He created you and breathed life into you, then He causes you to die after your terms that He set for you are over, then on the Day of Resurrection He brings you back alive, then to Him you return for reckoning and recompense."
+   ],
+   "backTranslation": "How do you deny – O polytheists – the oneness of Allah the Exalted, associating others with Him in worship, though there is decisive proof within yourselves? You were dead, then He created you and breathed life into you, then He causes you to die after your terms that He set for you are over, then on the Day of Resurrection He brings you back alive, then to Him you return for reckoning and recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.hisab",
+    "m.ibadah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:33",
+   "ar": "قال الله: يا آدم أخبرهم بأسماء هذه الأشياء التي عجَزوا عن معرفتها. فلما أخبرهم آدم بها، قال الله للملائكة: لقد أخبرتكم أني أعلم ما خفي عنكم في السموات والأرض، وأعلم ما تظهرونه وما تخفونه.",
+   "sentences": [
+    "አላህ «አደም ሆይ፣ ለመረዳት ያልቻሉትን የእነዚህን ነገሮች ስሞች ንገራቸው» አለ።",
+    "አደም በነገራቸው ጊዜ አላህ ለመላእክት «በሰማያትና በምድር ከእናንተ የተሰወረውን እንደማውቅ፣ የምትገልጹትንና የምትደብቁትንም እንደማውቅ ነግሬአችኋለሁ» አለ።"
+   ],
+   "text": "አላህ «አደም ሆይ፣ ለመረዳት ያልቻሉትን የእነዚህን ነገሮች ስሞች ንገራቸው» አለ። አደም በነገራቸው ጊዜ አላህ ለመላእክት «በሰማያትና በምድር ከእናንተ የተሰወረውን እንደማውቅ፣ የምትገልጹትንና የምትደብቁትንም እንደማውቅ ነግሬአችኋለሁ» አለ።",
+   "backSentences": [
+    "Allah said: Adam, tell them the names of these things that they were unable to know.",
+    "When Adam told them, Allah said to the angels: I told you that I know what is hidden from you in the heavens and the earth, and I know what you show and what you hide."
+   ],
+   "backTranslation": "Allah said: Adam, tell them the names of these things that they were unable to know. When Adam told them, Allah said to the angels: I told you that I know what is hidden from you in the heavens and the earth, and I know what you show and what you hide.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:36",
+   "ar": "فأوقعهما الشيطان في الخطيئة: بأنْ وسوس لهما حتى أكلا من الشجرة، فتسبب في إخراجهما من الجنة ونعيمها. وقال الله لهم: اهبطوا إلى الأرض، يعادي بعضكم بعضًا -أي آدم وحواء والشيطان- ولكم في الأرض استقرار وإقامة، وانتفاع بما فيها إلى وقت انتهاء آجالكم.",
+   "sentences": [
+    "ሰይጣንም ከዛፉ እስኪበሉ ድረስ በመጎትጎት ሁለቱን ወደ ስህተት ጣላቸው፣ ከገነትና ከጸጋዋም ለመውጣታቸው ምክንያት ሆነ።",
+    "አላህም «ወደ ምድር ውረዱ፣ አንዳንዶቻችሁ ለአንዳንዶቹ ጠላት ናችሁ – እነርሱም አደም፣ ሐዋና ሰይጣን –፣ በምድር ላይ እስከ ዘመናችሁ ማብቂያ ድረስ መኖሪያና መቆያ፣ መጠቀሚያም አላችሁ» አላቸው።"
+   ],
+   "text": "ሰይጣንም ከዛፉ እስኪበሉ ድረስ በመጎትጎት ሁለቱን ወደ ስህተት ጣላቸው፣ ከገነትና ከጸጋዋም ለመውጣታቸው ምክንያት ሆነ። አላህም «ወደ ምድር ውረዱ፣ አንዳንዶቻችሁ ለአንዳንዶቹ ጠላት ናችሁ – እነርሱም አደም፣ ሐዋና ሰይጣን –፣ በምድር ላይ እስከ ዘመናችሁ ማብቂያ ድረስ መኖሪያና መቆያ፣ መጠቀሚያም አላችሁ» አላቸው።",
+   "backSentences": [
+    "Satan made the two of them fall into error by whispering to them until they ate from the tree, and he became the cause of their leaving Paradise and its bounty.",
+    "And Allah said to them: descend to the earth, some of you enemies of others – they are Adam, Eve and Satan –, and you have on the earth a dwelling, a stay and benefit until the end of your lives."
+   ],
+   "backTranslation": "Satan made the two of them fall into error by whispering to them until they ate from the tree, and he became the cause of their leaving Paradise and its bounty. And Allah said to them: descend to the earth, some of you enemies of others – they are Adam, Eve and Satan –, and you have on the earth a dwelling, a stay and benefit until the end of your lives.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:39",
+   "ar": "والذين جحدوا وكذبوا بآياتنا المتلوة ودلائل توحيدنا، أولئك الذين يلازمون النار، هم فيها خالدون، لا يخرجون منها.",
+   "sentences": [
+    "እነዚያ የካዱና የሚነበቡትን አንቀጾቻችንንና የአንድነታችንን ማስረጃዎች ያስተባበሉ፣ እነዚያ የእሳት ባለቤቶች ናቸው፣ በውስጧ ዘላለም ይኖራሉ፣ አይወጡባትምም።"
+   ],
+   "text": "እነዚያ የካዱና የሚነበቡትን አንቀጾቻችንንና የአንድነታችንን ማስረጃዎች ያስተባበሉ፣ እነዚያ የእሳት ባለቤቶች ናቸው፣ በውስጧ ዘላለም ይኖራሉ፣ አይወጡባትምም።",
+   "backSentences": [
+    "Those who disbelieved and denied Our recited verses and the proofs of Our oneness, those are the people of the Fire; they remain in it forever and do not leave it."
+   ],
+   "backTranslation": "Those who disbelieved and denied Our recited verses and the proofs of Our oneness, those are the people of the Fire; they remain in it forever and do not leave it.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:47",
+   "ar": "يا ذرية يعقوب تذكَّروا نعمي الكثيرة عليكم، واشكروا لي عليها، وتذكروا أني فَضَّلْتكم على عالَمي زمانكم بكثرة الأنبياء، والكتب المنزَّلة كالتوراة والإنجيل.",
+   "sentences": [
+    "የያዕቆብ ዘሮች ሆይ፣ በእናንተ ላይ ያለኝን ብዙ ጸጋዬን አስታውሱ፣ ስለ እርሱም አመስግኑኝ፣ ከነቢያት ብዛትና እንደ ተውራትና ኢንጅል ከተወረዱ መጻሕፍት የተነሳ በዘመናችሁ ዓለማት ላይ እንዳበለጥኳችሁ አስታውሱ።"
+   ],
+   "text": "የያዕቆብ ዘሮች ሆይ፣ በእናንተ ላይ ያለኝን ብዙ ጸጋዬን አስታውሱ፣ ስለ እርሱም አመስግኑኝ፣ ከነቢያት ብዛትና እንደ ተውራትና ኢንጅል ከተወረዱ መጻሕፍት የተነሳ በዘመናችሁ ዓለማት ላይ እንዳበለጥኳችሁ አስታውሱ።",
+   "backSentences": [
+    "Descendants of Jacob, remember My many blessings upon you, be thankful to Me for them, and remember that I favoured you over the worlds of your time because of the abundance of prophets and revealed books such as the Torah and the Gospel."
+   ],
+   "backTranslation": "Descendants of Jacob, remember My many blessings upon you, be thankful to Me for them, and remember that I favoured you over the worlds of your time because of the abundance of prophets and revealed books such as the Torah and the Gospel.",
+   "glossaryTerms": [
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:48",
+   "ar": "وخافوا يوم القيامة، يوم لا يغني أحد عن أحد شيئًا، ولا يقبل الله شفاعة في الكافرين، ولا يقبل منهم فدية، ولو كانت أموال الأرض جميعًا، ولا يملك أحد في هذا اليوم أن يتقدم لنصرتهم وإنقاذهم من العذاب.",
+   "sentences": [
+    "የትንሣኤ ቀንን ፍሩ፣ አንዲት ነፍስ ለሌላይቱ ምንም የማትጠቅምበትን ቀን፣ አላህም ለከሓዲዎች የሚደረግን አማላጅነት አይቀበልም፣ ከእነርሱም ቤዛን አይቀበልም፣ የምድር ሀብት ሁሉ ቢሆንም፣ በዚህ ቀን እነርሱን ለመርዳትና ከቅጣት ለማዳን ወደ ፊት መቅረብ የሚችል ማንም የለም።"
+   ],
+   "text": "የትንሣኤ ቀንን ፍሩ፣ አንዲት ነፍስ ለሌላይቱ ምንም የማትጠቅምበትን ቀን፣ አላህም ለከሓዲዎች የሚደረግን አማላጅነት አይቀበልም፣ ከእነርሱም ቤዛን አይቀበልም፣ የምድር ሀብት ሁሉ ቢሆንም፣ በዚህ ቀን እነርሱን ለመርዳትና ከቅጣት ለማዳን ወደ ፊት መቅረብ የሚችል ማንም የለም።",
+   "backSentences": [
+    "Fear the Day of Resurrection, a day when no soul avails another at all, and Allah does not accept intercession made for the disbelievers, nor accepts a ransom from them, even if it were all the wealth of the earth, and no one on this day can step forward to help them and save them from the punishment."
+   ],
+   "backTranslation": "Fear the Day of Resurrection, a day when no soul avails another at all, and Allah does not accept intercession made for the disbelievers, nor accepts a ransom from them, even if it were all the wealth of the earth, and no one on this day can step forward to help them and save them from the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:49",
+   "ar": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، وترك بناتكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم.",
+   "sentences": [
+    "ከፈርዖንና ከተከታዮቹ በትር ባዳናችሁ ጊዜ በእናንተ ላይ ያለንን ጸጋ አስታውሱ፣ እነርሱ በከባድ ቅጣት ይቀጧችሁ፣ ወንዶች ልጆቻችሁን በብዛት ይገድሉና ሴቶች ልጆቻችሁን ለአገልግሎትና ለውርደት ይተዉ ነበር።",
+    "በዚህም ከጌታችሁ የሆነ ፈተና አለ፣ ከርሱም መዳናችሁ በሁሉም ዘመናችሁና ትውልዳችሁ አላህ ከፍ ያለውን ማመስገን የሚያስገድድ ታላቅ ጸጋ ነው።"
+   ],
+   "text": "ከፈርዖንና ከተከታዮቹ በትር ባዳናችሁ ጊዜ በእናንተ ላይ ያለንን ጸጋ አስታውሱ፣ እነርሱ በከባድ ቅጣት ይቀጧችሁ፣ ወንዶች ልጆቻችሁን በብዛት ይገድሉና ሴቶች ልጆቻችሁን ለአገልግሎትና ለውርደት ይተዉ ነበር። በዚህም ከጌታችሁ የሆነ ፈተና አለ፣ ከርሱም መዳናችሁ በሁሉም ዘመናችሁና ትውልዳችሁ አላህ ከፍ ያለውን ማመስገን የሚያስገድድ ታላቅ ጸጋ ነው።",
+   "backSentences": [
+    "Remember My blessing upon you when We saved you from Pharaoh and his followers, who punished you severely, killing your sons in great numbers and leaving your daughters for service and humiliation.",
+    "In this is a trial from your Lord, and your deliverance from it is a great blessing that obliges thanking Allah, the Exalted, in all your times and generations."
+   ],
+   "backTranslation": "Remember My blessing upon you when We saved you from Pharaoh and his followers, who punished you severely, killing your sons in great numbers and leaving your daughters for service and humiliation. In this is a trial from your Lord, and your deliverance from it is a great blessing that obliges thanking Allah, the Exalted, in all your times and generations.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:51",
+   "ar": "واذكروا نعمتنا عليكم: حين واعدنا موسى أربعين ليلة لإنزال التوراة هدايةً ونورًا لكم، فإذا بكم تنتهزون فرصة غيابه هذه المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله - وهذا أشنع الكفر بالله- وأنتم ظالمون باتخاذكم العجل إلهًا.",
+   "sentences": [
+    "በእናንተ ላይ ያለንን ጸጋ አስታውሱ፤ ለእናንተ መመሪያና ብርሃን የሆነውን ተውራት ለማውረድ ሙሳን አርባ ሌሊት በቀጠርነው ጊዜ፣ እናንተም በዚህች አጭር ጊዜ መቅረቱን እንደ አጋጣሚ ተጠቅማችሁ በእጃችሁ የሠራችሁትን ጥጃ ከአላህ ሌላ አምላክ አደረጋችሁ – ይህም በአላህ ከሁሉ የከፋ ክህደት ነው –፣ ጥጃን አምላክ በማድረጋችሁም በደለኞች ናችሁ።"
+   ],
+   "text": "በእናንተ ላይ ያለንን ጸጋ አስታውሱ፤ ለእናንተ መመሪያና ብርሃን የሆነውን ተውራት ለማውረድ ሙሳን አርባ ሌሊት በቀጠርነው ጊዜ፣ እናንተም በዚህች አጭር ጊዜ መቅረቱን እንደ አጋጣሚ ተጠቅማችሁ በእጃችሁ የሠራችሁትን ጥጃ ከአላህ ሌላ አምላክ አደረጋችሁ – ይህም በአላህ ከሁሉ የከፋ ክህደት ነው –፣ ጥጃን አምላክ በማድረጋችሁም በደለኞች ናችሁ።",
+   "backSentences": [
+    "Remember Our blessing upon you: when We appointed forty nights with Moses for sending down the Torah as guidance and light for you, and you took advantage of his absence in this short time and made the calf you made with your hands a god besides Allah – and this is the worst disbelief in Allah –, and you are wrongdoers by making the calf a god."
+   ],
+   "backTranslation": "Remember Our blessing upon you: when We appointed forty nights with Moses for sending down the Torah as guidance and light for you, and you took advantage of his absence in this short time and made the calf you made with your hands a god besides Allah – and this is the worst disbelief in Allah –, and you are wrongdoers by making the calf a god.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:52",
+   "ar": "ثمَّ تجاوزنا عن هذه الفعلة المنكرة، وقَبِلْنَا توبتكم بعد عودة موسى؛ رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+   "sentences": [
+    "ከዚያ ይህን ክፉ ድርጊት ይቅር አልን፣ ሙሳ ከተመለሰ በኋላ ንስሐችሁን ተቀበልን፤",
+    "በጸጋዎቹና በችሮታዎቹ አላህን እንድታመሰግኑና በክህደትና በትዕቢት እንዳትቀጥሉ ተስፋ በማድረግ።"
+   ],
+   "text": "ከዚያ ይህን ክፉ ድርጊት ይቅር አልን፣ ሙሳ ከተመለሰ በኋላ ንስሐችሁን ተቀበልን፤ በጸጋዎቹና በችሮታዎቹ አላህን እንድታመሰግኑና በክህደትና በትዕቢት እንዳትቀጥሉ ተስፋ በማድረግ።",
+   "backSentences": [
+    "Then We forgave this evil deed and accepted your repentance after Moses returned;",
+    "hoping that you would thank Allah for His blessings and favours and not continue in disbelief and arrogance."
+   ],
+   "backTranslation": "Then We forgave this evil deed and accepted your repentance after Moses returned; hoping that you would thank Allah for His blessings and favours and not continue in disbelief and arrogance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:55",
+   "ar": "واذكروا إذ قلتم: يا موسى لن نصدقك في أن الكلام الذي نسمعه منك هو كلام الله، حتى نرى الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعينكم، فقَتَلَتْكم بسبب ذنوبكم، وجُرْأتكم على الله تعالى.",
+   "sentences": [
+    "«ሙሳ ሆይ፣ ከአንተ የምንሰማው ቃል የአላህ ቃል መሆኑን አላህን በግልጽ እስክናይ ድረስ አናምንህም» ባላችሁ ጊዜ አስታውሱ፣ ስለዚህ ከሰማይ በዓይናችሁ ያያችሁት እሳት ወርዶ በኃጢአታችሁና በአላህ ከፍ ያለው ላይ በነበራችሁ ድፍረት ምክንያት ገደላችሁ።"
+   ],
+   "text": "«ሙሳ ሆይ፣ ከአንተ የምንሰማው ቃል የአላህ ቃል መሆኑን አላህን በግልጽ እስክናይ ድረስ አናምንህም» ባላችሁ ጊዜ አስታውሱ፣ ስለዚህ ከሰማይ በዓይናችሁ ያያችሁት እሳት ወርዶ በኃጢአታችሁና በአላህ ከፍ ያለው ላይ በነበራችሁ ድፍረት ምክንያት ገደላችሁ።",
+   "backSentences": [
+    "Remember when you said: Moses, we will not believe you that the speech we hear from you is the speech of Allah until we see Allah plainly, so a fire from the sky that you saw with your eyes came down and killed you because of your sins and your audacity toward Allah, the Exalted."
+   ],
+   "backTranslation": "Remember when you said: Moses, we will not believe you that the speech we hear from you is the speech of Allah until we see Allah plainly, so a fire from the sky that you saw with your eyes came down and killed you because of your sins and your audacity toward Allah, the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:56",
+   "ar": "ثم أحييناكم مِن بعد موتكم بالصاعقة؛ لتشكروا نعمة الله عليكم، فهذا الموت عقوبة لهم، ثم بعثهم الله لاستيفاء آجالهم.",
+   "sentences": [
+    "ከዚያ ከሞታችሁ በኋላ በመብረቅ ሕያው አደረግናችሁ፤",
+    "በእናንተ ላይ ያለውን የአላህ ጸጋ እንድታመሰግኑ፣ ይህ ሞት ለእነርሱ ቅጣት ነበር፣ ከዚያ አላህ ዘመናቸውን እንዲያጠናቅቁ አስነሳቸው።"
+   ],
+   "text": "ከዚያ ከሞታችሁ በኋላ በመብረቅ ሕያው አደረግናችሁ፤ በእናንተ ላይ ያለውን የአላህ ጸጋ እንድታመሰግኑ፣ ይህ ሞት ለእነርሱ ቅጣት ነበር፣ ከዚያ አላህ ዘመናቸውን እንዲያጠናቅቁ አስነሳቸው።",
+   "backSentences": [
+    "Then We brought you back to life after your death by the thunderbolt;",
+    "so that you thank Allah's blessing upon you, this death was a punishment for them, then Allah raised them to complete their terms."
+   ],
+   "backTranslation": "Then We brought you back to life after your death by the thunderbolt; so that you thank Allah's blessing upon you, this death was a punishment for them, then Allah raised them to complete their terms.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:63",
+   "ar": "واذكروا -يا بني إسرائيل- حين أَخَذْنا العهد المؤكَّد منكم بالإيمان بالله وإفراده بالعبادة، ورفعنا جبل الطور فوقكم، وقلنا لكم: خذوا الكتاب الذي أعطيناكم بجدٍ واجتهاد واحفظوه، وإلا أطبقنا عليكم الجبل، ولا تنسوا التوراة قولا وعملا كي تتقوني وتخافوا عقابي.",
+   "sentences": [
+    "– የእስራኤል ልጆች ሆይ – በአላህ በማመንና እርሱን ብቻ በመገዛት ከእናንተ ጠንካራ ቃል ኪዳን በወሰድንና የጡርን ተራራ ከበላያችሁ ባነሳን ጊዜ አስታውሱ፤ «የሰጠናችሁን መጽሐፍ በቁርጠኝነትና በጥረት ያዙ፣ ጠብቁትም፣ ያለበለዚያ ተራራውን በላያችሁ ላይ እንደፋዋለን፤ ተውራትንም በቃልም በሥራም አትርሱ፤ እኔን እንድትፈሩና ቅጣቴን እንድትጠነቀቁ» አልናችሁ።"
+   ],
+   "text": "– የእስራኤል ልጆች ሆይ – በአላህ በማመንና እርሱን ብቻ በመገዛት ከእናንተ ጠንካራ ቃል ኪዳን በወሰድንና የጡርን ተራራ ከበላያችሁ ባነሳን ጊዜ አስታውሱ፤ «የሰጠናችሁን መጽሐፍ በቁርጠኝነትና በጥረት ያዙ፣ ጠብቁትም፣ ያለበለዚያ ተራራውን በላያችሁ ላይ እንደፋዋለን፤ ተውራትንም በቃልም በሥራም አትርሱ፤ እኔን እንድትፈሩና ቅጣቴን እንድትጠነቀቁ» አልናችሁ።",
+   "backSentences": [
+    "Remember – O Children of Israel – when We took a firm covenant from you on believing in Allah and worshipping Him alone, and raised Mount Tur above you, and said to you: take the book We gave you with determination and effort, and preserve it, otherwise We will overturn the mountain upon you; and do not forget the Torah in word and deed, so that you fear Me and beware of My punishment."
+   ],
+   "backTranslation": "Remember – O Children of Israel – when We took a firm covenant from you on believing in Allah and worshipping Him alone, and raised Mount Tur above you, and said to you: take the book We gave you with determination and effort, and preserve it, otherwise We will overturn the mountain upon you; and do not forget the Torah in word and deed, so that you fear Me and beware of My punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:64",
+   "ar": "ثم خالفتم وعصيتم مرة أخرى، بعد أَخْذِ الميثاق ورَفْع الجبل كشأنكم دائمًا. فلولا فَضْلُ الله عليكم ورحمته بالتوبة، والتجاوز عن خطاياكم، لصرتم من الخاسرين في الدنيا والآخرة.",
+   "sentences": [
+    "ከዚያ ቃል ኪዳኑ ከተወሰደና ተራራው ከተነሳ በኋላ እንደ ልማዳችሁ እንደገና ተላለፋችሁ ዐመፃችሁም።",
+    "በእናንተ ላይ የአላህ ችሮታና በንስሐና በስህተቶቻችሁ ይቅርታ የሆነው እዝነቱ ባልኖረ ኖሮ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ከሳሪዎች ትሆኑ ነበር።"
+   ],
+   "text": "ከዚያ ቃል ኪዳኑ ከተወሰደና ተራራው ከተነሳ በኋላ እንደ ልማዳችሁ እንደገና ተላለፋችሁ ዐመፃችሁም። በእናንተ ላይ የአላህ ችሮታና በንስሐና በስህተቶቻችሁ ይቅርታ የሆነው እዝነቱ ባልኖረ ኖሮ በቅርቢቱ ዓለምና በመጨረሻይቱ ዓለም ከሳሪዎች ትሆኑ ነበር።",
+   "backSentences": [
+    "Then after the covenant was taken and the mountain raised, you transgressed and rebelled again as is your habit.",
+    "Were it not for Allah's favour upon you and His mercy, which is repentance and forgiveness of your errors, you would have been losers in this world and in the Hereafter."
+   ],
+   "backTranslation": "Then after the covenant was taken and the mountain raised, you transgressed and rebelled again as is your habit. Were it not for Allah's favour upon you and His mercy, which is repentance and forgiveness of your errors, you would have been losers in this world and in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:66",
+   "ar": "فجعلنا هذه القرية عبرة لمن بحضرتها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين؛ ليعلموا أنهم على الحق، فيثبتوا عليه.",
+   "sentences": [
+    "ስለዚህ ይህችን መንደር በዙሪያዋ ላሉ መንደሮች ዜናዋና የደረሰባት የደረሳቸው ትምህርት፣ ከርሷም በኋላ እንደዚህ ኃጢአት ለሚሠሩ ትምህርት፣ ለበጎዎችም ማስታወሻ አደረግናት፤",
+    "በእውነት ላይ መሆናቸውን አውቀው በርሱ ላይ እንዲጸኑ።"
+   ],
+   "text": "ስለዚህ ይህችን መንደር በዙሪያዋ ላሉ መንደሮች ዜናዋና የደረሰባት የደረሳቸው ትምህርት፣ ከርሷም በኋላ እንደዚህ ኃጢአት ለሚሠሩ ትምህርት፣ ለበጎዎችም ማስታወሻ አደረግናት፤ በእውነት ላይ መሆናቸውን አውቀው በርሱ ላይ እንዲጸኑ።",
+   "backSentences": [
+    "So We made this town a lesson for the towns around it to whom its news and what befell it reached, and a lesson for those who commit such sins after it, and a reminder for the righteous;",
+    "so that they know they are upon the truth and remain firm upon it."
+   ],
+   "backTranslation": "So We made this town a lesson for the towns around it to whom its news and what befell it reached, and a lesson for those who commit such sins after it, and a reminder for the righteous; so that they know they are upon the truth and remain firm upon it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}

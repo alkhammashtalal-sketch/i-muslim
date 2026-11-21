@@ -3174,5 +3174,467 @@
     "status": "reviewed"
    }
   }
+ },
+ "muyassar": {
+  "about": "Item A1 (add-on 0072-add234 §2.3): the recurring terms of al-Tafsir al-Muyassar as our method-2 translation into Yoruba renders them, each in the wording of the human translation of the meanings in our data (yoruba_mikail, QuranEnc); a term with no human wording of its own there (the formulas «تبارك وتعالى», «سبحانه وتعالى») is left out, and the row translates it in its own words. «render» is the form written, «forms» its other written forms the checker accepts. Draft: status as the rows, until the independent review (Opus, high effort, for the weaker languages).",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "Allāhu",
+    "forms": [
+     "Allāh",
+     "Allah",
+     "Allahu"
+    ],
+    "back": "Allah",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "Òjíṣẹ́",
+    "forms": [
+     "òjíṣẹ́",
+     "Òjíṣẹ́ Allāhu"
+    ],
+    "back": "the Messenger",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "Ànábì",
+    "forms": [
+     "ànábì"
+    ],
+    "back": "the Prophet",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "ﷺ",
+    "back": "ﷺ (peace and blessings of Allah be upon him)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.as": {
+    "ar": "عليه السلام",
+    "translit": "ʿalayhi al-salām",
+    "render": "kí ìkẹ́ Ọlọ́hun máa bá a",
+    "back": "peace be upon him",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.salah": {
+    "ar": "الصلاة",
+    "translit": "al-ṣalāh",
+    "render": "ìrun",
+    "forms": [
+     "Ìrun",
+     "kírun",
+     "kí ìrun"
+    ],
+    "back": "the prayer (salah)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.zakah": {
+    "ar": "الزكاة",
+    "translit": "al-zakāh",
+    "render": "zakāh",
+    "forms": [
+     "Zakāh",
+     "zakat",
+     "Zakat"
+    ],
+    "back": "zakah",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.siyam": {
+    "ar": "الصيام",
+    "arForms": [
+     "الصوم"
+    ],
+    "translit": "al-ṣiyām",
+    "render": "ààwẹ̀",
+    "forms": [
+     "Ààwẹ̀"
+    ],
+    "back": "fasting",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.hajj": {
+    "ar": "الحج",
+    "translit": "al-ḥajj",
+    "render": "Hajj",
+    "forms": [
+     "hajj"
+    ],
+    "back": "the Hajj",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.umrah": {
+    "ar": "العمرة",
+    "translit": "al-ʿumrah",
+    "render": "‘Umrah",
+    "forms": [
+     "Umrah",
+     "'Umrah"
+    ],
+    "back": "'Umrah",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.kabah": {
+    "ar": "الكعبة",
+    "translit": "al-Kaʿbah",
+    "render": "Kaaba",
+    "forms": [
+     "Ka‘bah",
+     "Ka'bah",
+     "Kaabah"
+    ],
+    "back": "the Ka'bah",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.jannah": {
+    "ar": "الجنة",
+    "translit": "al-jannah",
+    "render": "Ọgbà Ìdẹ̀ra",
+    "forms": [
+     "ọgbà ìdẹ̀ra"
+    ],
+    "back": "Paradise",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.jahannam": {
+    "ar": "جهنم",
+    "translit": "jahannam",
+    "render": "Jahanamọ",
+    "forms": [
+     "Jahannam"
+    ],
+    "back": "Hell (Jahannam)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.nar": {
+    "ar": "النار",
+    "translit": "al-nār",
+    "render": "Iná",
+    "forms": [
+     "iná"
+    ],
+    "back": "the Fire",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.qiyamah": {
+    "ar": "يوم القيامة",
+    "translit": "yawm al-qiyāmah",
+    "render": "Ọjọ́ Àjíǹde",
+    "forms": [
+     "ọjọ́ àjíǹde"
+    ],
+    "back": "the Day of Resurrection",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.akhirah": {
+    "ar": "الآخرة",
+    "translit": "al-ākhirah",
+    "render": "Ọjọ́ Ìkẹ́yìn",
+    "forms": [
+     "ọjọ́ ìkẹ́yìn",
+     "Ọ̀run",
+     "ọ̀run",
+     "Ilé Ìkẹ́yìn"
+    ],
+    "back": "the Hereafter",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "ayé",
+    "forms": [
+     "ìṣẹ̀mí ayé",
+     "ìgbésí ayé",
+     "Ayé"
+    ],
+    "back": "this world",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "al-Ƙur’ān",
+    "forms": [
+     "Ƙur’ān",
+     "al-Qur’ān",
+     "Al-Ƙur’ān"
+    ],
+    "back": "the Quran",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "Islām",
+    "forms": [
+     "’Islām",
+     "Islaam"
+    ],
+    "back": "Islam",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "ìgbàgbọ́",
+    "forms": [
+     "gbàgbọ́",
+     "Ìgbàgbọ́"
+    ],
+    "back": "faith (iman)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "onígbàgbọ́ òdodo",
+    "forms": [
+     "àwọn onígbàgbọ́ òdodo",
+     "onígbàgbọ́"
+    ],
+    "back": "the believers",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.kuffar": {
+    "ar": "الكفار",
+    "arForms": [
+     "الكافرين",
+     "الكافرون"
+    ],
+    "translit": "al-kuffār",
+    "render": "aláìgbàgbọ́",
+    "forms": [
+     "àwọn aláìgbàgbọ́",
+     "ṣàì gbàgbọ́",
+     "àwọn tó ṣàì gbàgbọ́"
+    ],
+    "back": "the disbelievers",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "ọ̀ṣẹbọ",
+    "forms": [
+     "àwọn ọ̀ṣẹbọ"
+    ],
+    "back": "the polytheists (who associate others with Allah)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.shirk": {
+    "ar": "الشرك",
+    "translit": "al-shirk",
+    "render": "ẹbọ ṣíṣe",
+    "forms": [
+     "ṣẹbọ",
+     "ṣíṣẹbọ",
+     "ẹbọ"
+    ],
+    "back": "associating others with Allah (shirk)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.malaikah": {
+    "ar": "الملائكة",
+    "translit": "al-malāʾikah",
+    "render": "mọlāika",
+    "forms": [
+     "àwọn mọlāika",
+     "Mọlāika"
+    ],
+    "back": "the angels",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.jibril": {
+    "ar": "جبريل",
+    "translit": "Jibrīl",
+    "render": "Jibrīl",
+    "back": "Jibril (Gabriel)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.shaytan": {
+    "ar": "الشيطان",
+    "arForms": [
+     "الشياطين"
+    ],
+    "translit": "al-shayṭān",
+    "render": "aṣ-Ṣaetọ̄n",
+    "forms": [
+     "Ṣaetọ̄n"
+    ],
+    "back": "Satan",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "Olúwa",
+    "back": "Lord",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.taqwa": {
+    "ar": "التقوى",
+    "arForms": [
+     "المتقين",
+     "المتقون"
+    ],
+    "translit": "al-taqwā",
+    "render": "ìbẹ̀rù Allāhu",
+    "forms": [
+     "olùbẹ̀rù",
+     "bẹ̀rù",
+     "ìbẹ̀rù"
+    ],
+    "back": "fear of Allah, mindfulness of Him (taqwa)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "ìjọ́sìn",
+    "forms": [
+     "jọ́sìn",
+     "Ìjọ́sìn"
+    ],
+    "back": "worship",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.huda": {
+    "ar": "الهدى",
+    "translit": "al-hudā",
+    "render": "ìmọ̀nà",
+    "back": "guidance",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.bath": {
+    "ar": "البعث",
+    "translit": "al-baʿth",
+    "render": "àjíǹde",
+    "forms": [
+     "Àjíǹde"
+    ],
+    "back": "the raising of the dead (resurrection)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.hisab": {
+    "ar": "الحساب",
+    "translit": "al-ḥisāb",
+    "render": "ìṣírò",
+    "forms": [
+     "Ìṣírò",
+     "ìṣírò-iṣẹ́"
+    ],
+    "back": "the reckoning",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.surah": {
+    "ar": "السورة",
+    "translit": "al-sūrah",
+    "render": "sūrah",
+    "forms": [
+     "Sūrah"
+    ],
+    "back": "the sura",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.musa": {
+    "ar": "موسى",
+    "translit": "Mūsā",
+    "render": "Mūsā",
+    "back": "Musa (Moses)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.ibrahim": {
+    "ar": "إبراهيم",
+    "translit": "Ibrāhīm",
+    "render": "’Ibrọ̄hīm",
+    "forms": [
+     "Ibrọ̄hīm"
+    ],
+    "back": "Ibrahim (Abraham)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.isa": {
+    "ar": "عيسى",
+    "translit": "ʿĪsā",
+    "render": "‘Īsā",
+    "forms": [
+     "Īsā"
+    ],
+    "back": "'Isa (Jesus)",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.firawn": {
+    "ar": "فرعون",
+    "translit": "Firʿawn",
+    "render": "Fir‘aon",
+    "forms": [
+     "Firaon"
+    ],
+    "back": "Pharaoh",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.thamud": {
+    "ar": "ثمود",
+    "translit": "Thamūd",
+    "render": "Thamūd",
+    "back": "Thamud",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.quraysh": {
+    "ar": "قريش",
+    "translit": "Quraysh",
+    "render": "Ƙuraeṣ",
+    "back": "Quraysh",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   },
+   "m.makkah": {
+    "ar": "مكة",
+    "translit": "Makkah",
+    "render": "Mọkkah",
+    "back": "Makkah",
+    "attested": "yoruba_mikail (QuranEnc) in our data"
+   }
+  }
  }
 }

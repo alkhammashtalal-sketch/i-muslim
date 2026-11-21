@@ -344,13 +344,13 @@ export function withoutHumanQuotes(text, quotes) {
 /** Decision 147: the seven languages of the 1.2 era whose published Muyassar files translate the ayah's words (bn, en, es, fr, hi, id, tr).
  *  A named list, never a rule: method 2 reaches them only for the ayat BACKLOG_144 names (muyassar-scope.mjs), never for a new batch. */
 export const MUYASSAR_BACKLOG_LANGS = ['bn', 'en', 'es', 'fr', 'hi', 'id', 'tr']
-export const MUYASSAR_LANGS = ['ms', 'de', 'pt', 'ur', 'ha', 'so', 'yo', 'am', ...MUYASSAR_BACKLOG_LANGS]
+export const MUYASSAR_LANGS = ['ms', 'de', 'pt', 'ur', 'ha', 'so', 'yo', 'am', 'ru', 'sw', ...MUYASSAR_BACKLOG_LANGS]
 /** The languages whose script is not Latin that the Muyassar covers: the ayah's words stay as Arabic bytes (decision 62), no Latin letter
  *  in the text (a hadith's reference aside), the language's own script is the body of the text. */
-export const MUYASSAR_NON_LATIN = { ur: /\p{Script=Arabic}/gu, bn: /[\p{Script=Bengali}]/gu, hi: /[\p{Script=Devanagari}]/gu }
+export const MUYASSAR_NON_LATIN = { ur: /\p{Script=Arabic}/gu, bn: /[\p{Script=Bengali}]/gu, hi: /[\p{Script=Devanagari}]/gu, ru: /[\p{Script=Cyrillic}]/gu }
 export const MUYASSAR_DIR = 'data/method2/muyassar'
 /** The whole translation against the whole Arabic, in characters (Arabic is written without its vowels). */
-export const MUYASSAR_RATIO = { ms: [0.8, 2.6], de: [0.8, 2.6], pt: [0.8, 2.6], ur: [0.7, 2.2], ha: [0.8, 2.6], so: [0.8, 2.6], yo: [0.8, 2.6], am: [0.5, 1.8], bn: [0.7, 2.6], en: [0.8, 2.6], es: [0.8, 2.6], fr: [0.8, 2.6], hi: [0.7, 2.6], id: [0.8, 2.6], tr: [0.7, 2.6] }
+export const MUYASSAR_RATIO = { ms: [0.8, 2.6], de: [0.8, 2.6], pt: [0.8, 2.6], ur: [0.7, 2.2], ha: [0.8, 2.6], so: [0.8, 2.6], yo: [0.8, 2.6], am: [0.5, 1.8], ru: [0.7, 2.6], sw: [0.8, 2.6], bn: [0.7, 2.6], en: [0.8, 2.6], es: [0.8, 2.6], fr: [0.8, 2.6], hi: [0.7, 2.6], id: [0.8, 2.6], tr: [0.7, 2.6] }
 /** al-Muyassar in sentences, as the app's guard splits it (worker/src/explain.ts splitSentences). */
 export const splitSentences = (text) => text.split(/(?<=[.؛؟!])\s+/u).map((s) => s.trim()).filter(Boolean)
 
@@ -857,7 +857,7 @@ export async function checkMuyassarRow(row, lang, ctx) {
     const noRef = hq6.reduce((a, q) => a.split(q.url).join(' ').split(`HadeethEnc ${q.hadith}`).join(' '), textOut)
     const own = (noRef.match(MUYASSAR_NON_LATIN[lang]) ?? []).length
     const all = (noRef.match(/[\p{L}\p{M}]/gu) ?? []).filter((c) => !/\p{Script=Arabic}/u.test(c)).length || 1
-    if (own / all < 0.8) err(`not_target_language: under 80% ${lang === 'bn' ? 'Bengali' : 'Devanagari'} script`)
+    if (own / all < 0.8) err(`not_target_language: under 80% ${lang === 'bn' ? 'Bengali' : lang === 'ru' ? 'Cyrillic' : 'Devanagari'} script`)
     const latin = noRef.match(/[A-Za-zÀ-ɏ]+/g)
     if (latin) err(`Latin letters in ${lang}: ${latin.slice(0, 5).join(' ')}`)
   } else if (share(/\p{Script=Latin}/gu) < 0.8) err('not_target_language: under 80% Latin script')

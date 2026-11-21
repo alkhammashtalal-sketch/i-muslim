@@ -1,0 +1,771 @@
+{
+ "lang": "yo",
+ "set": "muyassar",
+ "about": "Item A1, batches 1, 2 and 3 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into Yoruba by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28; 3: Juz' 27, then Juz' 26) that have no tafsir in Yoruba by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, `sentences` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), `backSentences` the translation back into English for the reviewer, `glossaryTerms` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ)",
+ "translator": "Claude Opus 5.5 (claude-opus-5-5), the strongest model at hand, with scripts/translate/glossary/yo.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 5342,
+ "rows": [
+  {
+   "id": "quran:1:3",
+   "ar": "(الرَّحْمَنِ) الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ)، بالمؤمنين، وهما اسمان من أسماء الله تعالى.",
+   "sentences": [
+    "(Ar-Raḥmọ̄n) Ẹni tí ìkẹ́ Rẹ̀ gbòòrò ká gbogbo ẹ̀dá, (Ar-Raḥīm) fún àwọn onígbàgbọ́ òdodo; àwọn méjèèjì jẹ́ orúkọ méjì nínú àwọn orúkọ Allāhu, Ẹni tí Ó ga."
+   ],
+   "text": "(Ar-Raḥmọ̄n) Ẹni tí ìkẹ́ Rẹ̀ gbòòrò ká gbogbo ẹ̀dá, (Ar-Raḥīm) fún àwọn onígbàgbọ́ òdodo; àwọn méjèèjì jẹ́ orúkọ méjì nínú àwọn orúkọ Allāhu, Ẹni tí Ó ga.",
+   "backSentences": [
+    "(Ar-Rahman) the One whose mercy extends to all creation, (Ar-Rahim) to the believers; the two are two of the names of Allah, the Exalted."
+   ],
+   "backTranslation": "(Ar-Rahman) the One whose mercy extends to all creation, (Ar-Rahim) to the believers; the two are two of the names of Allah, the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:1:4",
+   "ar": "وهو سبحانه وحده مالك يوم القيامة، وهو يوم الجزاء على الأعمال. وفي قراءة المسلم لهذه الآية في كل ركعة من صلواته تذكير له باليوم الآخر، وحثٌّ له على الاستعداد بالعمل الصالح، والكف عن المعاصي والسيئات.",
+   "sentences": [
+    "Òun - Ó mọ́, Ó ga - nìkan ni Olùkápá Ọjọ́ Àjíǹde, òun sì ni ọjọ́ ẹ̀san lórí àwọn iṣẹ́.",
+    "Kíkà tí Mùsùlùmí ń ka āyah yìí ní gbogbo rak‘ah nínú àwọn ìrun rẹ̀ jẹ́ ìrántí fún un nípa Ọjọ́ Ìkẹ́yìn, àti ìrọ́nilágbára fún un láti múra sílẹ̀ pẹ̀lú iṣẹ́ rere, àti láti jáwọ́ nínú àwọn àìgbọràn àti àwọn iṣẹ́ ibi."
+   ],
+   "text": "Òun - Ó mọ́, Ó ga - nìkan ni Olùkápá Ọjọ́ Àjíǹde, òun sì ni ọjọ́ ẹ̀san lórí àwọn iṣẹ́. Kíkà tí Mùsùlùmí ń ka āyah yìí ní gbogbo rak‘ah nínú àwọn ìrun rẹ̀ jẹ́ ìrántí fún un nípa Ọjọ́ Ìkẹ́yìn, àti ìrọ́nilágbára fún un láti múra sílẹ̀ pẹ̀lú iṣẹ́ rere, àti láti jáwọ́ nínú àwọn àìgbọràn àti àwọn iṣẹ́ ibi.",
+   "backSentences": [
+    "He alone – the Glorified, the Exalted – is the Master of the Day of Resurrection, and it is the day of recompense for deeds.",
+    "The Muslim's reciting this verse in every rak'ah of his prayers is a reminder to him of the Last Day, and an urging for him to prepare with righteous deeds and to refrain from disobedience and evil deeds."
+   ],
+   "backTranslation": "He alone – the Glorified, the Exalted – is the Master of the Day of Resurrection, and it is the day of recompense for deeds. The Muslim's reciting this verse in every rak'ah of his prayers is a reminder to him of the Last Day, and an urging for him to prepare with righteous deeds and to refrain from disobedience and evil deeds.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:2",
+   "ar": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به المتقون بالعلم النافع والعمل الصالح وهم الذين يخافون الله، ويتبعون أحكامه.",
+   "sentences": [
+    "Ìyẹn ni al-Ƙur’ān, ó jẹ́ Tírà ńlá tí kò sí iyèméjì pé ó wá láti ọ̀dọ̀ Allāhu, nítorí náà kò tọ́ kí ẹnikẹ́ni ṣiyèméjì nípa rẹ̀ nítorí ìtànmọ́lẹ̀ rẹ̀; àwọn olùbẹ̀rù ló ń jẹ àǹfààní rẹ̀ pẹ̀lú ìmọ̀ àǹfààní àti iṣẹ́ rere, àwọn sì ni àwọn tó ń bẹ̀rù Allāhu, tí wọ́n ń tẹ̀lé àwọn òfin Rẹ̀."
+   ],
+   "text": "Ìyẹn ni al-Ƙur’ān, ó jẹ́ Tírà ńlá tí kò sí iyèméjì pé ó wá láti ọ̀dọ̀ Allāhu, nítorí náà kò tọ́ kí ẹnikẹ́ni ṣiyèméjì nípa rẹ̀ nítorí ìtànmọ́lẹ̀ rẹ̀; àwọn olùbẹ̀rù ló ń jẹ àǹfààní rẹ̀ pẹ̀lú ìmọ̀ àǹfààní àti iṣẹ́ rere, àwọn sì ni àwọn tó ń bẹ̀rù Allāhu, tí wọ́n ń tẹ̀lé àwọn òfin Rẹ̀.",
+   "backSentences": [
+    "That is the Quran, the great Book about which there is no doubt that it is from Allah, so it is not right for anyone to doubt it because of its clarity; the God-fearing benefit from it with beneficial knowledge and righteous deeds, and they are those who fear Allah and follow His rulings."
+   ],
+   "backTranslation": "That is the Quran, the great Book about which there is no doubt that it is from Allah, so it is not right for anyone to doubt it because of its clarity; the God-fearing benefit from it with beneficial knowledge and righteous deeds, and they are those who fear Allah and follow His rulings.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:5",
+   "ar": "أصحاب هذه الصفات يسيرون على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه هربوا.",
+   "sentences": [
+    "Àwọn tó ní àwọn ìwà wọ̀nyí ń rìn lórí ìmọ́lẹ̀ láti ọ̀dọ̀ Olúwa wọn àti pẹ̀lú àṣeyọrí láti ọ̀dọ̀ Ẹlẹ́dàá wọn àti Olùtọ́nisọ́nà wọn, àwọn sì ni olùjèrè tí wọ́n rí ohun tí wọ́n ń wá, tí wọ́n sì bọ́ lọ́wọ́ aburú ohun tí wọ́n ń sá fún."
+   ],
+   "text": "Àwọn tó ní àwọn ìwà wọ̀nyí ń rìn lórí ìmọ́lẹ̀ láti ọ̀dọ̀ Olúwa wọn àti pẹ̀lú àṣeyọrí láti ọ̀dọ̀ Ẹlẹ́dàá wọn àti Olùtọ́nisọ́nà wọn, àwọn sì ni olùjèrè tí wọ́n rí ohun tí wọ́n ń wá, tí wọ́n sì bọ́ lọ́wọ́ aburú ohun tí wọ́n ń sá fún.",
+   "backSentences": [
+    "Those who have these characteristics walk upon a light from their Lord and with success from their Creator and Guide, and they are the successful who found what they sought and were saved from the evil of what they fled."
+   ],
+   "backTranslation": "Those who have these characteristics walk upon a light from their Lord and with success from their Creator and Guide, and they are the successful who found what they sought and were saved from the evil of what they fled.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:7",
+   "ar": "طبع الله على قلوب هؤلاء وعلى سمعهم، وجعل على أبصارهم غطاء؛ بسبب كفرهم وعنادهم مِن بعد ما تبيَّن لهم الحق، فلم يوفقهم للهدى، ولهم عذاب شديد في نار جهنم.",
+   "sentences": [
+    "“Allāhu fi èdídí dí ọkàn wọn àti ìgbọ́rọ̀ wọn” [al-Baƙarah 2:7, ìtumọ̀ al-Ƙur’ān ti Mikail] – ọkàn àwọn wọ̀nyí –, “Èbìbò sì bo ìríran wọn” [al-Baƙarah 2:7, ìtumọ̀ al-Ƙur’ān ti Mikail];",
+    "nítorí àìgbàgbọ́ wọn àti agídí wọn lẹ́yìn ìgbà tí òdodo ti hàn sí wọn, nítorí náà kò fún wọn ní ìmọ̀nà, ìyà tó lágbára sì wà fún wọn nínú Iná Jahanamọ."
+   ],
+   "text": "“Allāhu fi èdídí dí ọkàn wọn àti ìgbọ́rọ̀ wọn” [al-Baƙarah 2:7, ìtumọ̀ al-Ƙur’ān ti Mikail] – ọkàn àwọn wọ̀nyí –, “Èbìbò sì bo ìríran wọn” [al-Baƙarah 2:7, ìtumọ̀ al-Ƙur’ān ti Mikail]; nítorí àìgbàgbọ́ wọn àti agídí wọn lẹ́yìn ìgbà tí òdodo ti hàn sí wọn, nítorí náà kò fún wọn ní ìmọ̀nà, ìyà tó lágbára sì wà fún wọn nínú Iná Jahanamọ.",
+   "backSentences": [
+    "\"Allah has put a seal over their hearts and their hearing\" [2:7, translation of the meanings by Mikail] – the hearts of these people –, \"and a covering lies over their sight\" [2:7, translation of the meanings by Mikail];",
+    "because of their disbelief and obstinacy after the truth had become clear to them, so He did not grant them guidance, and a severe punishment is for them in the Fire of Hell."
+   ],
+   "backTranslation": "\"Allah has put a seal over their hearts and their hearing\" [2:7, translation of the meanings by Mikail] – the hearts of these people –, \"and a covering lies over their sight\" [2:7, translation of the meanings by Mikail]; because of their disbelief and obstinacy after the truth had become clear to them, so He did not grant them guidance, and a severe punishment is for them in the Fire of Hell.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.jahannam"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah's human translation (Mikail, source أ) quoted verbatim (decisions 65, 185)"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:7",
+     "sura": 2,
+     "aya": 7,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu fi èdídí dí ọkàn wọn àti ìgbọ́rọ̀ wọn",
+     "ar": "خَتَمَ اللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:7",
+     "sura": 2,
+     "aya": 7,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Èbìbò sì bo ìríran wọn",
+     "ar": "وَعَلَىٰ أَبْصَارِهِمْ غِشَاوَةٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:8",
+   "ar": "ومن الناس فريق يتردد متحيِّرًا بين المؤمنين والكافرين، وهم المنافقون الذين يقولون بألسنتهم: صدَّقْنَا بالله وباليوم الآخر، وهم في باطنهم كاذبون لم يؤمنوا.",
+   "sentences": [
+    "Àwọn ènìyàn kan wà tí wọ́n ń ṣiyèméjì, tí ọkàn wọn dàrú láàrin àwọn onígbàgbọ́ òdodo àti àwọn aláìgbàgbọ́, àwọn ni àwọn ṣekárími tí wọ́n ń fi ahọ́n wọn sọ pé: a gba Allāhu gbọ́ àti Ọjọ́ Ìkẹ́yìn, ṣùgbọ́n nínú ọkàn wọn, òpùrọ́ ni wọ́n, wọn kò gbàgbọ́."
+   ],
+   "text": "Àwọn ènìyàn kan wà tí wọ́n ń ṣiyèméjì, tí ọkàn wọn dàrú láàrin àwọn onígbàgbọ́ òdodo àti àwọn aláìgbàgbọ́, àwọn ni àwọn ṣekárími tí wọ́n ń fi ahọ́n wọn sọ pé: a gba Allāhu gbọ́ àti Ọjọ́ Ìkẹ́yìn, ṣùgbọ́n nínú ọkàn wọn, òpùrọ́ ni wọ́n, wọn kò gbàgbọ́.",
+   "backSentences": [
+    "Among the people are some who waver, their hearts confused, between the believers and the disbelievers; they are the hypocrites who say with their tongues: we believe in Allah and the Last Day, but within themselves they are liars, they have not believed."
+   ],
+   "backTranslation": "Among the people are some who waver, their hearts confused, between the believers and the disbelievers; they are the hypocrites who say with their tongues: we believe in Allah and the Last Day, but within themselves they are liars, they have not believed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:9",
+   "ar": "يعتقدون بجهلهم أنهم يخادعون الله والذين آمنوا بإظهارهم الإيمان وإضمارهم الكفر، وما يخدعون إلا أنفسهم؛ لأن عاقبة خداعهم تعود عليهم. ومِن فرط جهلهم لا يُحِسُّون بذلك؛ لفساد قلوبهم.",
+   "sentences": [
+    "Wọ́n ń rò nínú àìmọ̀kan wọn pé àwọn ń tan Allāhu àti àwọn tó gbàgbọ́ ní òdodo nípa fífi ìgbàgbọ́ hàn àti fífi àìgbàgbọ́ pamọ́, wọn kò sì tan ẹnì kan bí kò ṣe ẹ̀mí ara wọn;",
+    "nítorí pé àyọrísí ẹ̀tàn wọn padà sórí wọn.",
+    "Nítorí bí àìmọ̀kan wọn ti pọ̀ jù, wọn kò ní ìmọ̀lára ìyẹn;",
+    "nítorí ìbàjẹ́ ọkàn wọn."
+   ],
+   "text": "Wọ́n ń rò nínú àìmọ̀kan wọn pé àwọn ń tan Allāhu àti àwọn tó gbàgbọ́ ní òdodo nípa fífi ìgbàgbọ́ hàn àti fífi àìgbàgbọ́ pamọ́, wọn kò sì tan ẹnì kan bí kò ṣe ẹ̀mí ara wọn; nítorí pé àyọrísí ẹ̀tàn wọn padà sórí wọn. Nítorí bí àìmọ̀kan wọn ti pọ̀ jù, wọn kò ní ìmọ̀lára ìyẹn; nítorí ìbàjẹ́ ọkàn wọn.",
+   "backSentences": [
+    "They think in their ignorance that they deceive Allah and those who believed by showing faith and concealing disbelief, and they deceive none but themselves;",
+    "because the outcome of their deception returns upon them.",
+    "Because of how excessive their ignorance is, they do not feel that;",
+    "because of the corruption of their hearts."
+   ],
+   "backTranslation": "They think in their ignorance that they deceive Allah and those who believed by showing faith and concealing disbelief, and they deceive none but themselves; because the outcome of their deception returns upon them. Because of how excessive their ignorance is, they do not feel that; because of the corruption of their hearts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:11",
+   "ar": "وإذا نُصحوا ليكفُّوا عن الإفساد في الأرض بالكفر والمعاصي، وإفشاء أسرار المؤمنين، وموالاة الكافرين، قالوا كذبًا وجدالا إنما نحن أهل الإصلاح.",
+   "sentences": [
+    "Nígbà tí wọ́n bá gbà wọ́n níyànjú láti jáwọ́ nínú ìbàjẹ́ ilẹ̀ nípasẹ̀ àìgbàgbọ́ àti àwọn ẹ̀ṣẹ̀, àti títú àṣírí àwọn onígbàgbọ́ òdodo àti ṣíṣe ọ̀rẹ́ àwọn aláìgbàgbọ́, wọ́n á wí, ní irọ́ àti àríyànjiyàn, pé: àwa kúkú ni alátùn-únṣe."
+   ],
+   "text": "Nígbà tí wọ́n bá gbà wọ́n níyànjú láti jáwọ́ nínú ìbàjẹ́ ilẹ̀ nípasẹ̀ àìgbàgbọ́ àti àwọn ẹ̀ṣẹ̀, àti títú àṣírí àwọn onígbàgbọ́ òdodo àti ṣíṣe ọ̀rẹ́ àwọn aláìgbàgbọ́, wọ́n á wí, ní irọ́ àti àríyànjiyàn, pé: àwa kúkú ni alátùn-únṣe.",
+   "backSentences": [
+    "When they are advised to desist from corrupting the earth through disbelief and sins, disclosing the secrets of the believers and befriending the disbelievers, they say, in falsehood and argument: we are only the ones who set things right."
+   ],
+   "backTranslation": "When they are advised to desist from corrupting the earth through disbelief and sins, disclosing the secrets of the believers and befriending the disbelievers, they say, in falsehood and argument: we are only the ones who set things right.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:12",
+   "ar": "إنَّ هذا الذي يفعلونه ويزعمون أنه إصلاح هو عين الفساد، لكنهم بسبب جهلهم وعنادهم لا يُحِسُّون.",
+   "sentences": [
+    "Dájúdájú èyí tí wọ́n ń ṣe, tí wọ́n sì ń fojú sí pé àtúnṣe ni, òun gan-an ni ìbàjẹ́, ṣùgbọ́n nítorí àìmọ̀kan wọn àti agídí wọn, wọn kò fura."
+   ],
+   "text": "Dájúdájú èyí tí wọ́n ń ṣe, tí wọ́n sì ń fojú sí pé àtúnṣe ni, òun gan-an ni ìbàjẹ́, ṣùgbọ́n nítorí àìmọ̀kan wọn àti agídí wọn, wọn kò fura.",
+   "backSentences": [
+    "Indeed what they do and regard as setting right is itself the corruption, but because of their ignorance and obstinacy they do not perceive."
+   ],
+   "backTranslation": "Indeed what they do and regard as setting right is itself the corruption, but because of their ignorance and obstinacy they do not perceive.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:13",
+   "ar": "وإذا قيل للمنافقين: آمِنُوا -مثل إيمان الصحابة، وهو الإيمان بالقلب واللسان والجوارح-، جادَلوا وقالوا: أَنُصَدِّق مثل تصديق ضعاف العقل والرأي، فنكون نحن وهم في السَّفَهِ سواء؟ فردَّ الله عليهم بأن السَّفَهَ مقصور عليهم، وهم لا يعلمون أن ما هم فيه هو الضلال والخسران.",
+   "sentences": [
+    "Nígbà tí wọ́n bá sọ fún àwọn ṣekárími pé: ẹ gbàgbọ́ – bí ìgbàgbọ́ àwọn Sọhābah, èyí tí ó jẹ́ ìgbàgbọ́ pẹ̀lú ọkàn àti ahọ́n àti àwọn ẹ̀yà ara –, wọ́n á jiyàn, wọ́n á sì wí pé: ṣé kí á gbà bí àwọn aláìlérò àti aláìlóye ṣe gbà, kí á sì dà bí wọn nínú òmùgọ̀?",
+    "Allāhu sì fèsì pé òmùgọ̀ jẹ́ tiwọn nìkan, wọn kò sì mọ̀ pé ohun tí wọ́n wà nínú rẹ̀ ni ìṣìnà àti òfò."
+   ],
+   "text": "Nígbà tí wọ́n bá sọ fún àwọn ṣekárími pé: ẹ gbàgbọ́ – bí ìgbàgbọ́ àwọn Sọhābah, èyí tí ó jẹ́ ìgbàgbọ́ pẹ̀lú ọkàn àti ahọ́n àti àwọn ẹ̀yà ara –, wọ́n á jiyàn, wọ́n á sì wí pé: ṣé kí á gbà bí àwọn aláìlérò àti aláìlóye ṣe gbà, kí á sì dà bí wọn nínú òmùgọ̀? Allāhu sì fèsì pé òmùgọ̀ jẹ́ tiwọn nìkan, wọn kò sì mọ̀ pé ohun tí wọ́n wà nínú rẹ̀ ni ìṣìnà àti òfò.",
+   "backSentences": [
+    "When it is said to the hypocrites: believe – like the faith of the Companions, which is faith with the heart, the tongue and the limbs –, they argue and say: shall we accept as the weak of mind and opinion accepted, so that we and they are alike in foolishness?",
+    "And Allah replied that foolishness is restricted to them, and they do not know that what they are in is misguidance and loss."
+   ],
+   "backTranslation": "When it is said to the hypocrites: believe – like the faith of the Companions, which is faith with the heart, the tongue and the limbs –, they argue and say: shall we accept as the weak of mind and opinion accepted, so that we and they are alike in foolishness? And Allah replied that foolishness is restricted to them, and they do not know that what they are in is misguidance and loss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:14",
+   "ar": "هؤلاء المنافقون إذا قابلوا المؤمنين قالوا: صدَّقنا بالإسلام مثلكم، وإذا انصرفوا وذهبوا إلى زعمائهم الكفرة المتمردين على الله أكَّدوا لهم أنهم على ملة الكفر لم يتركوها، وإنما كانوا يَسْتَخِفُّون بالمؤمنين، ويسخرون منهم.",
+   "sentences": [
+    "Àwọn ṣekárími wọ̀nyí, nígbà tí wọ́n bá pàdé àwọn onígbàgbọ́ òdodo, wọ́n á wí pé: a gbàgbọ́ nínú Islām bí ẹ̀yin ṣe gbàgbọ́; nígbà tí wọ́n bá padà lọ bá àwọn olórí wọn, àwọn aláìgbàgbọ́ oníwà ọlọ̀tẹ̀ sí Allāhu, wọ́n á fi dá wọn lójú pé àwọn wà lórí ẹ̀sìn àìgbàgbọ́, àwọn kò fi í sílẹ̀, ṣùgbọ́n àwọn ń fi àwọn onígbàgbọ́ òdodo ṣe yẹ̀yẹ́ ni, wọ́n sì ń fi wọ́n ṣẹ̀sín."
+   ],
+   "text": "Àwọn ṣekárími wọ̀nyí, nígbà tí wọ́n bá pàdé àwọn onígbàgbọ́ òdodo, wọ́n á wí pé: a gbàgbọ́ nínú Islām bí ẹ̀yin ṣe gbàgbọ́; nígbà tí wọ́n bá padà lọ bá àwọn olórí wọn, àwọn aláìgbàgbọ́ oníwà ọlọ̀tẹ̀ sí Allāhu, wọ́n á fi dá wọn lójú pé àwọn wà lórí ẹ̀sìn àìgbàgbọ́, àwọn kò fi í sílẹ̀, ṣùgbọ́n àwọn ń fi àwọn onígbàgbọ́ òdodo ṣe yẹ̀yẹ́ ni, wọ́n sì ń fi wọ́n ṣẹ̀sín.",
+   "backSentences": [
+    "These hypocrites, when they meet the believers, say: we believed in Islam as you did; when they go back to their leaders, the disbelievers who are rebellious against Allah, they assure them that they are on the religion of disbelief, they have not left it, but they were only mocking the believers and ridiculing them."
+   ],
+   "backTranslation": "These hypocrites, when they meet the believers, say: we believed in Islam as you did; when they go back to their leaders, the disbelievers who are rebellious against Allah, they assure them that they are on the religion of disbelief, they have not left it, but they were only mocking the believers and ridiculing them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:17",
+   "ar": "حال المنافقين الذين آمنوا -ظاهرًا لا باطنًا- برسالة محمد صلى الله عليه وسلم، ثم كفروا، فصاروا يتخبطون في ظلماتِ ضلالهم وهم لا يشعرون، ولا أمل لهم في الخروج منها، تُشْبه حالَ جماعة في ليلة مظلمة، وأوقد أحدهم نارًا عظيمة للدفء والإضاءة، فلما سطعت النار وأنارت ما حوله، انطفأت وأعتمت، فصار أصحابها في ظلمات لا يرون شيئًا، ولا يهتدون إلى طريق ولا مخرج.",
+   "sentences": [
+    "Ìhùwàsí àwọn ṣekárími tí wọ́n gbàgbọ́ – ní gbangba, kì í ṣe ní inú – nínú iṣẹ́ òjíṣẹ́ Muhammad ﷺ, lẹ́yìn náà wọ́n ṣàì gbàgbọ́, nítorí náà wọ́n ń ṣubú nínú òkùnkùn ìṣìnà wọn láì fura, wọn kò sì ní ìrètí láti jáde kúrò nínú rẹ̀, ó dà bí ìhùwàsí àwọn ènìyàn kan ní òru òkùnkùn, ọ̀kan nínú wọn sì dá iná ńlá fún ooru àti ìmọ́lẹ̀, nígbà tí iná náà tan, tí ó sì tan ìmọ́lẹ̀ sí ohun tó wà ní àyíká rẹ̀, ó kú, ó sì ṣókùnkùn, nítorí náà àwọn tó ni iná náà wà nínú àwọn òkùnkùn tí wọn kò rí nǹkan kan, wọn kò sì mọ ọ̀nà tàbí ibùjáde."
+   ],
+   "text": "Ìhùwàsí àwọn ṣekárími tí wọ́n gbàgbọ́ – ní gbangba, kì í ṣe ní inú – nínú iṣẹ́ òjíṣẹ́ Muhammad ﷺ, lẹ́yìn náà wọ́n ṣàì gbàgbọ́, nítorí náà wọ́n ń ṣubú nínú òkùnkùn ìṣìnà wọn láì fura, wọn kò sì ní ìrètí láti jáde kúrò nínú rẹ̀, ó dà bí ìhùwàsí àwọn ènìyàn kan ní òru òkùnkùn, ọ̀kan nínú wọn sì dá iná ńlá fún ooru àti ìmọ́lẹ̀, nígbà tí iná náà tan, tí ó sì tan ìmọ́lẹ̀ sí ohun tó wà ní àyíká rẹ̀, ó kú, ó sì ṣókùnkùn, nítorí náà àwọn tó ni iná náà wà nínú àwọn òkùnkùn tí wọn kò rí nǹkan kan, wọn kò sì mọ ọ̀nà tàbí ibùjáde.",
+   "backSentences": [
+    "The state of the hypocrites who believed – outwardly, not inwardly – in the message of Muhammad ﷺ, then disbelieved, so they stumble in the darkness of their misguidance without noticing, with no hope of leaving it, is like the state of some people on a dark night, one of whom lit a great fire for warmth and light; when the fire blazed and lit what was around it, it died out and darkened, so the people of the fire were in darknesses in which they saw nothing, and they knew no road or way out."
+   ],
+   "backTranslation": "The state of the hypocrites who believed – outwardly, not inwardly – in the message of Muhammad ﷺ, then disbelieved, so they stumble in the darkness of their misguidance without noticing, with no hope of leaving it, is like the state of some people on a dark night, one of whom lit a great fire for warmth and light; when the fire blazed and lit what was around it, it died out and darkened, so the people of the fire were in darknesses in which they saw nothing, and they knew no road or way out.",
+   "glossaryTerms": [
+    "m.nar",
+    "m.saw"
+   ],
+   "termExceptions": {
+    "m.nar": "an ordinary fire lit by a man in the similitude, not the Fire of Hell"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:18",
+   "ar": "هم صُمٌّ عن سماع الحق سماع تدبر، بُكْم عن النطق به، عُمْي عن إبصار نور الهداية؛ لذلك لا يستطيعون الرجوع إلى الإيمان الذي تركوه، واستعاضوا عنه بالضلال.",
+   "sentences": [
+    "Wọ́n jẹ́ adití sí gbígbọ́ òdodo ní gbígbọ́ àròjinlẹ̀, odi sí sísọ ọ́, afọ́jú sí rírí ìmọ́lẹ̀ ìmọ̀nà;",
+    "nítorí náà wọn kò lè padà sí ìgbàgbọ́ tí wọ́n fi sílẹ̀, tí wọ́n sì fi ìṣìnà dípò rẹ̀."
+   ],
+   "text": "Wọ́n jẹ́ adití sí gbígbọ́ òdodo ní gbígbọ́ àròjinlẹ̀, odi sí sísọ ọ́, afọ́jú sí rírí ìmọ́lẹ̀ ìmọ̀nà; nítorí náà wọn kò lè padà sí ìgbàgbọ́ tí wọ́n fi sílẹ̀, tí wọ́n sì fi ìṣìnà dípò rẹ̀.",
+   "backSentences": [
+    "They are deaf to hearing the truth with a hearing of deep reflection, mute to speaking it, blind to seeing the light of guidance;",
+    "therefore they cannot return to the faith they left, having replaced it with misguidance."
+   ],
+   "backTranslation": "They are deaf to hearing the truth with a hearing of deep reflection, mute to speaking it, blind to seeing the light of guidance; therefore they cannot return to the faith they left, having replaced it with misguidance.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:19",
+   "ar": "أو تُشْبه حالُ فريق آخر من المنافقين يظهر لهم الحق تارة، ويشكون فيه تارة أخرى، حالَ جماعة يمشون في العراء، فينصب عليهم مطر شديد، تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في آذانهم؛ خوفًا من الهلاك. والله تعالى محيط بالكافرين لا يفوتونه ولا يعجزونه.",
+   "sentences": [
+    "Tàbí ó dà bí ìhùwàsí ìjọ mìíràn nínú àwọn ṣekárími, tí òdodo fi ara hàn fún wọn nígbà kan, tí wọ́n sì ń ṣiyèméjì nípa rẹ̀ nígbà mìíràn, bí ìhùwàsí àwọn ènìyàn tí wọ́n ń rìn nínú aginjù, tí òjò líle sì rọ̀ lé wọn lórí, tí àwọn òkùnkùn kan wà lórí òmíràn pẹ̀lú ìró ààrá, mímọ́lẹ̀ mọ̀nàmọ́ná àti àwọn ààrá tó ń jóni, èyí tó ń mú wọn, nítorí ìbẹ̀rù ńlá, fi ìka wọn sínú etí wọn;",
+    "nítorí ìbẹ̀rù ìparun.",
+    "Allāhu, Ẹni tí Ó ga, sì yí àwọn aláìgbàgbọ́ ká, wọn kò lè bọ́ lọ́wọ́ Rẹ̀, wọn kò sì lè borí Rẹ̀."
+   ],
+   "text": "Tàbí ó dà bí ìhùwàsí ìjọ mìíràn nínú àwọn ṣekárími, tí òdodo fi ara hàn fún wọn nígbà kan, tí wọ́n sì ń ṣiyèméjì nípa rẹ̀ nígbà mìíràn, bí ìhùwàsí àwọn ènìyàn tí wọ́n ń rìn nínú aginjù, tí òjò líle sì rọ̀ lé wọn lórí, tí àwọn òkùnkùn kan wà lórí òmíràn pẹ̀lú ìró ààrá, mímọ́lẹ̀ mọ̀nàmọ́ná àti àwọn ààrá tó ń jóni, èyí tó ń mú wọn, nítorí ìbẹ̀rù ńlá, fi ìka wọn sínú etí wọn; nítorí ìbẹ̀rù ìparun. Allāhu, Ẹni tí Ó ga, sì yí àwọn aláìgbàgbọ́ ká, wọn kò lè bọ́ lọ́wọ́ Rẹ̀, wọn kò sì lè borí Rẹ̀.",
+   "backSentences": [
+    "Or it is like the state of another group of the hypocrites to whom the truth appears at one time and who doubt it at another, like the state of people walking in the open, on whom heavy rain pours, with darknesses one over another, with the roar of thunder, the flash of lightning and burning thunderbolts, which make them, because of great fear, put their fingers in their ears;",
+    "for fear of destruction.",
+    "And Allah, the Exalted, encompasses the disbelievers; they cannot escape from Him and cannot overpower Him."
+   ],
+   "backTranslation": "Or it is like the state of another group of the hypocrites to whom the truth appears at one time and who doubt it at another, like the state of people walking in the open, on whom heavy rain pours, with darknesses one over another, with the roar of thunder, the flash of lightning and burning thunderbolts, which make them, because of great fear, put their fingers in their ears; for fear of destruction. And Allah, the Exalted, encompasses the disbelievers; they cannot escape from Him and cannot overpower Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:23",
+   "ar": "وإن كنتم -أيها الكافرون المعاندون- في شَكٍّ من القرآن الذي نَزَّلناه على عبدنا محمد صلى الله عليه وسلم، وتزعمون أنه ليس من عند الله، فهاتوا سورة تماثل سورة من القرآن، واستعينوا بمن تقدرون عليه مِن أعوانكم، إن كنتم صادقين في دعواكم.",
+   "sentences": [
+    "Tí ẹ̀yin – àwọn aláìgbàgbọ́ oníwà agídí – bá wà nínú iyèméjì nípa al-Ƙur’ān tí A sọ̀kalẹ̀ fún ẹrú Wa Muhammad ﷺ, tí ẹ sì ń sọ pé kì í ṣe láti ọ̀dọ̀ Allāhu, ẹ mú sūrah kan wá tó dà bí sūrah kan nínú al-Ƙur’ān, kí ẹ sì wá ìrànlọ́wọ́ lọ́dọ̀ ẹni tí ẹ bá lágbára láàrin àwọn olùrànlọ́wọ́ yín, tí ẹ bá jẹ́ olóòótọ́ nínú ohun tí ẹ ń sọ."
+   ],
+   "text": "Tí ẹ̀yin – àwọn aláìgbàgbọ́ oníwà agídí – bá wà nínú iyèméjì nípa al-Ƙur’ān tí A sọ̀kalẹ̀ fún ẹrú Wa Muhammad ﷺ, tí ẹ sì ń sọ pé kì í ṣe láti ọ̀dọ̀ Allāhu, ẹ mú sūrah kan wá tó dà bí sūrah kan nínú al-Ƙur’ān, kí ẹ sì wá ìrànlọ́wọ́ lọ́dọ̀ ẹni tí ẹ bá lágbára láàrin àwọn olùrànlọ́wọ́ yín, tí ẹ bá jẹ́ olóòótọ́ nínú ohun tí ẹ ń sọ.",
+   "backSentences": [
+    "If you – the disbelievers, obstinate ones – are in doubt about the Quran that We sent down to Our servant Muhammad ﷺ, and you claim it is not from Allah, bring a sura like a sura of the Quran, and seek help from whomever you are able among your helpers, if you are truthful in your claim."
+   ],
+   "backTranslation": "If you – the disbelievers, obstinate ones – are in doubt about the Quran that We sent down to Our servant Muhammad ﷺ, and you claim it is not from Allah, bring a sura like a sura of the Quran, and seek help from whomever you are able among your helpers, if you are truthful in your claim.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:24",
+   "ar": "فإن عجَزتم الآن -وستعجزون مستقبلا لا محالة- فاتقوا النار بالإيمان بالنبي صلى الله عليه وسلم وطاعة الله تعالى. هذه النار التي حَطَبُها الناس والحجارة، أُعِدَّتْ للكافرين بالله ورسله.",
+   "sentences": [
+    "Tí ẹ kò bá lè ṣe é báyìí – ẹ kò sì ní lè ṣe é ní ọjọ́ iwájú dájúdájú – ẹ ṣọ́ra fún Iná nípa ìgbàgbọ́ nínú Ànábì ﷺ àti ìgbọràn sí Allāhu, Ẹni tí Ó ga.",
+    "Iná yìí tí igi ìdáná rẹ̀ jẹ́ àwọn ènìyàn àti òkúta, wọ́n ti pèsè rẹ̀ fún àwọn aláìgbàgbọ́ nínú Allāhu àti àwọn òjíṣẹ́ Rẹ̀."
+   ],
+   "text": "Tí ẹ kò bá lè ṣe é báyìí – ẹ kò sì ní lè ṣe é ní ọjọ́ iwájú dájúdájú – ẹ ṣọ́ra fún Iná nípa ìgbàgbọ́ nínú Ànábì ﷺ àti ìgbọràn sí Allāhu, Ẹni tí Ó ga. Iná yìí tí igi ìdáná rẹ̀ jẹ́ àwọn ènìyàn àti òkúta, wọ́n ti pèsè rẹ̀ fún àwọn aláìgbàgbọ́ nínú Allāhu àti àwọn òjíṣẹ́ Rẹ̀.",
+   "backSentences": [
+    "If you cannot do it now – and you certainly will not be able to in the future – guard yourselves against the Fire through faith in the Prophet ﷺ and obedience to Allah, the Exalted.",
+    "This Fire, whose fuel is people and stones, has been prepared for the disbelievers in Allah and His messengers."
+   ],
+   "backTranslation": "If you cannot do it now – and you certainly will not be able to in the future – guard yourselves against the Fire through faith in the Prophet ﷺ and obedience to Allah, the Exalted. This Fire, whose fuel is people and stones, has been prepared for the disbelievers in Allah and His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.nabi",
+    "m.nar",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:25",
+   "ar": "وأخبر -أيها الرسول- أهل الإيمان والعمل الصالح خبرًا يملؤهم سرورًا، بأن لهم في الآخرة حدائق عجيبة، تجري الأنهار تحت قصورها العالية وأشجارها الظليلة. كلَّما رزقهم الله فيها نوعًا من الفاكهة اللذيذة قالوا: قد رَزَقَنا الله هذا النوع من قبل، فإذا ذاقوه وجدوه شيئًا جديدًا في طعمه ولذته، وإن تشابه مع سابقه في اللون والمنظر والاسم. ولهم في الجنَّات زوجات مطهَّرات من كل ألوان الدنس الحسيِّ كالبول والحيض، والمعنوي كالكذب وسوء الخُلُق. وهم في الجنة ونعيمها دائمون، لا يموتون فيها ولا يخرجون منها.",
+   "sentences": [
+    "Fún – Ìwọ Òjíṣẹ́ – àwọn olóhun ìgbàgbọ́ àti iṣẹ́ rere ní ìró ìdùnnú tó ń kún wọn pẹ̀lú ayọ̀: pé wọ́n ní àwọn ọgbà àràmọ̀ǹdà ní Ọjọ́ Ìkẹ́yìn, tí àwọn odò ń ṣàn ní ìsàlẹ̀ àwọn ààfin gíga wọn àti àwọn igi tó ní òjìji wọn.",
+    "Ìgbàkígbà tí Allāhu bá pèsè irú èso dídùn kan fún wọn nínú rẹ̀, wọ́n á sọ pé: Allāhu ti pèsè irú èyí fún wa ṣíwájú; nígbà tí wọ́n bá tọ́ ọ wò, wọ́n á rí i bí ohun tuntun nínú adùn rẹ̀ àti dídùn rẹ̀, bí ó tilẹ̀ jọ ti àtẹ̀yìnwá ní àwọ̀, ìrísí àti orúkọ.",
+    "Wọ́n sì ní àwọn ìyàwó tí a ti fọ̀ mọ́ kúrò nínú gbogbo àwọn ẹ̀gbin ara bí ìtọ̀ àti nǹkan oṣù, àti ti ìwà bí irọ́ pípa àti ìwà burúkú nínú àwọn Ọgbà Ìdẹ̀ra.",
+    "Wọ́n sì máa wà títí láé nínú Ọgbà Ìdẹ̀ra àti ìdẹ̀ra rẹ̀, wọn kò níí kú nínú rẹ̀, wọn kò sì níí jáde kúrò nínú rẹ̀."
+   ],
+   "text": "Fún – Ìwọ Òjíṣẹ́ – àwọn olóhun ìgbàgbọ́ àti iṣẹ́ rere ní ìró ìdùnnú tó ń kún wọn pẹ̀lú ayọ̀: pé wọ́n ní àwọn ọgbà àràmọ̀ǹdà ní Ọjọ́ Ìkẹ́yìn, tí àwọn odò ń ṣàn ní ìsàlẹ̀ àwọn ààfin gíga wọn àti àwọn igi tó ní òjìji wọn. Ìgbàkígbà tí Allāhu bá pèsè irú èso dídùn kan fún wọn nínú rẹ̀, wọ́n á sọ pé: Allāhu ti pèsè irú èyí fún wa ṣíwájú; nígbà tí wọ́n bá tọ́ ọ wò, wọ́n á rí i bí ohun tuntun nínú adùn rẹ̀ àti dídùn rẹ̀, bí ó tilẹ̀ jọ ti àtẹ̀yìnwá ní àwọ̀, ìrísí àti orúkọ. Wọ́n sì ní àwọn ìyàwó tí a ti fọ̀ mọ́ kúrò nínú gbogbo àwọn ẹ̀gbin ara bí ìtọ̀ àti nǹkan oṣù, àti ti ìwà bí irọ́ pípa àti ìwà burúkú nínú àwọn Ọgbà Ìdẹ̀ra. Wọ́n sì máa wà títí láé nínú Ọgbà Ìdẹ̀ra àti ìdẹ̀ra rẹ̀, wọn kò níí kú nínú rẹ̀, wọn kò sì níí jáde kúrò nínú rẹ̀.",
+   "backSentences": [
+    "Give good news – O Messenger – to the people of faith and righteous deeds, news that fills them with joy: that they have wondrous gardens in the Hereafter, with rivers flowing beneath their lofty palaces and their shady trees.",
+    "Whenever Allah provides them with a kind of delicious fruit in it, they say: Allah provided us with this kind before; when they taste it they find it new in its taste and delight, though it resembles the earlier one in colour, appearance and name.",
+    "And they have spouses purified of all bodily filth such as urine and menstruation, and of conduct such as lying and bad character, in the Gardens.",
+    "They remain forever in Paradise and its bliss; they will not die in it and will not leave it."
+   ],
+   "backTranslation": "Give good news – O Messenger – to the people of faith and righteous deeds, news that fills them with joy: that they have wondrous gardens in the Hereafter, with rivers flowing beneath their lofty palaces and their shady trees. Whenever Allah provides them with a kind of delicious fruit in it, they say: Allah provided us with this kind before; when they taste it they find it new in its taste and delight, though it resembles the earlier one in colour, appearance and name. And they have spouses purified of all bodily filth such as urine and menstruation, and of conduct such as lying and bad character, in the Gardens. They remain forever in Paradise and its bliss; they will not die in it and will not leave it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:27",
+   "ar": "الذين ينكثون عهد الله الذي أخذه عليهم بالتوحيد والطاعة، وقد أكَّده بإرسال الرسل، وإنزال الكتب، ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في الدنيا والآخرة.",
+   "sentences": [
+    "Àwọn tí wọ́n ń yẹ àdéhùn Allāhu tí Ó gbà lọ́wọ́ wọn lórí ọ̀rọ̀ ìkan-ṣoṣo àti ìgbọràn, tí Ó sì tún fi rírán àwọn òjíṣẹ́ àti sísọ àwọn tírà kalẹ̀ fìdí rẹ̀ múlẹ̀, tí wọ́n sì ń yapa sí ẹ̀sìn Allāhu bíi gígé okùn ìbátan àti títan ìbàjẹ́ ká lórí ilẹ̀, àwọn wọ̀nyẹn ni ẹni òfò nínú ayé àti nínú Ọjọ́ Ìkẹ́yìn."
+   ],
+   "text": "Àwọn tí wọ́n ń yẹ àdéhùn Allāhu tí Ó gbà lọ́wọ́ wọn lórí ọ̀rọ̀ ìkan-ṣoṣo àti ìgbọràn, tí Ó sì tún fi rírán àwọn òjíṣẹ́ àti sísọ àwọn tírà kalẹ̀ fìdí rẹ̀ múlẹ̀, tí wọ́n sì ń yapa sí ẹ̀sìn Allāhu bíi gígé okùn ìbátan àti títan ìbàjẹ́ ká lórí ilẹ̀, àwọn wọ̀nyẹn ni ẹni òfò nínú ayé àti nínú Ọjọ́ Ìkẹ́yìn.",
+   "backSentences": [
+    "Those who break Allah's covenant that He took from them on oneness and obedience, which He confirmed by sending messengers and sending down books, and who oppose Allah's religion such as by cutting kinship ties and spreading corruption on the earth, those are the losers in this world and in the Hereafter."
+   ],
+   "backTranslation": "Those who break Allah's covenant that He took from them on oneness and obedience, which He confirmed by sending messengers and sending down books, and who oppose Allah's religion such as by cutting kinship ties and spreading corruption on the earth, those are the losers in this world and in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:33",
+   "ar": "قال الله: يا آدم أخبرهم بأسماء هذه الأشياء التي عجَزوا عن معرفتها. فلما أخبرهم آدم بها، قال الله للملائكة: لقد أخبرتكم أني أعلم ما خفي عنكم في السموات والأرض، وأعلم ما تظهرونه وما تخفونه.",
+   "sentences": [
+    "Allāhu sọ pé: Ādam, sọ àwọn orúkọ àwọn nǹkan wọ̀nyí fún wọn, àwọn tí wọn kò lágbára láti mọ̀.",
+    "Nígbà tí Ādam sọ wọ́n fún wọn, Allāhu sọ fún àwọn mọlāika pé: Mo ti sọ fún yín pé Mo mọ ohun tó pamọ́ fún yín nínú àwọn sánmọ̀ àti ilẹ̀, Mo sì mọ ohun tí ẹ ń fi hàn àti ohun tí ẹ ń fi pamọ́."
+   ],
+   "text": "Allāhu sọ pé: Ādam, sọ àwọn orúkọ àwọn nǹkan wọ̀nyí fún wọn, àwọn tí wọn kò lágbára láti mọ̀. Nígbà tí Ādam sọ wọ́n fún wọn, Allāhu sọ fún àwọn mọlāika pé: Mo ti sọ fún yín pé Mo mọ ohun tó pamọ́ fún yín nínú àwọn sánmọ̀ àti ilẹ̀, Mo sì mọ ohun tí ẹ ń fi hàn àti ohun tí ẹ ń fi pamọ́.",
+   "backSentences": [
+    "Allah said: Adam, tell them the names of these things, which they were unable to know.",
+    "When Adam told them of them, Allah said to the angels: I told you that I know what is hidden from you in the heavens and the earth, and I know what you show and what you hide."
+   ],
+   "backTranslation": "Allah said: Adam, tell them the names of these things, which they were unable to know. When Adam told them of them, Allah said to the angels: I told you that I know what is hidden from you in the heavens and the earth, and I know what you show and what you hide.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:36",
+   "ar": "فأوقعهما الشيطان في الخطيئة: بأنْ وسوس لهما حتى أكلا من الشجرة، فتسبب في إخراجهما من الجنة ونعيمها. وقال الله لهم: اهبطوا إلى الأرض، يعادي بعضكم بعضًا -أي آدم وحواء والشيطان- ولكم في الأرض استقرار وإقامة، وانتفاع بما فيها إلى وقت انتهاء آجالكم.",
+   "sentences": [
+    "Aṣ-Ṣaetọ̄n sì mú àwọn méjèèjì ṣubú sínú àṣìṣe: nípa kíkó ròyíròyí bá wọn títí wọ́n fi jẹ nínú igi náà, ó sì di ohun tó fa gbígbé wọn jáde kúrò nínú Ọgbà Ìdẹ̀ra àti ìdẹ̀ra rẹ̀.",
+    "Allāhu sì sọ fún wọn pé: Ẹ sọ̀kalẹ̀ sórí ilẹ̀, apá kan yín ń jẹ́ ọ̀tá fún apá kan – ìyẹn Ādam, Hawwā’ àti aṣ-Ṣaetọ̄n –, ẹ sì ní ibùgbé àti ìdúró àti n̄ǹkan ìgbádùn lórí ilẹ̀ títí di àkókò òpin ọjọ́ ayé yín."
+   ],
+   "text": "Aṣ-Ṣaetọ̄n sì mú àwọn méjèèjì ṣubú sínú àṣìṣe: nípa kíkó ròyíròyí bá wọn títí wọ́n fi jẹ nínú igi náà, ó sì di ohun tó fa gbígbé wọn jáde kúrò nínú Ọgbà Ìdẹ̀ra àti ìdẹ̀ra rẹ̀. Allāhu sì sọ fún wọn pé: Ẹ sọ̀kalẹ̀ sórí ilẹ̀, apá kan yín ń jẹ́ ọ̀tá fún apá kan – ìyẹn Ādam, Hawwā’ àti aṣ-Ṣaetọ̄n –, ẹ sì ní ibùgbé àti ìdúró àti n̄ǹkan ìgbádùn lórí ilẹ̀ títí di àkókò òpin ọjọ́ ayé yín.",
+   "backSentences": [
+    "Satan caused the two of them to fall into error: by whispering to them until they ate from the tree, so he became the cause of their being removed from Paradise and its bliss.",
+    "And Allah said to them: descend to the earth, some of you enemies of others – meaning Adam, Eve and Satan – and you have on the earth a dwelling and settlement and enjoyment until the end of your lives."
+   ],
+   "backTranslation": "Satan caused the two of them to fall into error: by whispering to them until they ate from the tree, so he became the cause of their being removed from Paradise and its bliss. And Allah said to them: descend to the earth, some of you enemies of others – meaning Adam, Eve and Satan – and you have on the earth a dwelling and settlement and enjoyment until the end of your lives.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:39",
+   "ar": "والذين جحدوا وكذبوا بآياتنا المتلوة ودلائل توحيدنا، أولئك الذين يلازمون النار، هم فيها خالدون، لا يخرجون منها.",
+   "sentences": [
+    "Àwọn tó ṣàì gbàgbọ́, tí wọ́n sì pe àwọn āyah Wa tí à ń kà àti àwọn ẹ̀rí ìkan-ṣoṣo Wa ní irọ́, àwọn wọ̀nyẹn ni ẹlẹgbẹ́ Iná, olùṣegbére ni wọ́n nínú rẹ̀, wọn kò níí jáde kúrò nínú rẹ̀."
+   ],
+   "text": "Àwọn tó ṣàì gbàgbọ́, tí wọ́n sì pe àwọn āyah Wa tí à ń kà àti àwọn ẹ̀rí ìkan-ṣoṣo Wa ní irọ́, àwọn wọ̀nyẹn ni ẹlẹgbẹ́ Iná, olùṣegbére ni wọ́n nínú rẹ̀, wọn kò níí jáde kúrò nínú rẹ̀.",
+   "backSentences": [
+    "Those who disbelieved and denied Our recited verses and the proofs of Our oneness, those are the companions of the Fire; they remain in it forever, and will not leave it."
+   ],
+   "backTranslation": "Those who disbelieved and denied Our recited verses and the proofs of Our oneness, those are the companions of the Fire; they remain in it forever, and will not leave it.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:47",
+   "ar": "يا ذرية يعقوب تذكَّروا نعمي الكثيرة عليكم، واشكروا لي عليها، وتذكروا أني فَضَّلْتكم على عالَمي زمانكم بكثرة الأنبياء، والكتب المنزَّلة كالتوراة والإنجيل.",
+   "sentences": [
+    "Ẹ̀yin ìran Ya‘ƙūb, ẹ rántí àwọn ìkẹ́ Mi púpọ̀ lórí yín, kí ẹ dúpẹ́ fún Mi lórí wọn, kí ẹ sì rántí pé Mo ṣe yín lọ́lá lórí àwọn ènìyàn ayé yín nípa pípọ̀ àwọn ànábì àti àwọn tírà tí a sọ̀kalẹ̀ bí at-Taorāh àti al-’Injīl."
+   ],
+   "text": "Ẹ̀yin ìran Ya‘ƙūb, ẹ rántí àwọn ìkẹ́ Mi púpọ̀ lórí yín, kí ẹ dúpẹ́ fún Mi lórí wọn, kí ẹ sì rántí pé Mo ṣe yín lọ́lá lórí àwọn ènìyàn ayé yín nípa pípọ̀ àwọn ànábì àti àwọn tírà tí a sọ̀kalẹ̀ bí at-Taorāh àti al-’Injīl.",
+   "backSentences": [
+    "Descendants of Jacob, remember My many blessings upon you, be thankful to Me for them, and remember that I favoured you over the people of your time by the abundance of prophets and revealed books such as the Torah and the Gospel."
+   ],
+   "backTranslation": "Descendants of Jacob, remember My many blessings upon you, be thankful to Me for them, and remember that I favoured you over the people of your time by the abundance of prophets and revealed books such as the Torah and the Gospel.",
+   "glossaryTerms": [
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:49",
+   "ar": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، وترك بناتكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم.",
+   "sentences": [
+    "Ẹ rántí ìkẹ́ Wa lórí yín nígbà tí A gbà yín là lọ́wọ́ ìkà Fir‘aon àti àwọn ọmọlẹ́yìn rẹ̀, tí wọ́n ń fi ìyà tó burú jùlọ jẹ yín, tí wọ́n ń pa àwọn ọmọkùnrin yín lọ́pọ̀lọpọ̀, tí wọ́n sì ń fi àwọn ọmọbìnrin yín sílẹ̀ fún iṣẹ́ ìránṣẹ́ àti ìyẹpẹrẹ.",
+    "Àdánwò láti ọ̀dọ̀ Olúwa yín ni ìyẹn, ìgbàlà yín kúrò nínú rẹ̀ sì jẹ́ ìkẹ́ ńlá tó ń fi dandan mú ìdúpẹ́ fún Allāhu, Ẹni tí Ó ga, ní gbogbo ìgbà yín àti ìran yín."
+   ],
+   "text": "Ẹ rántí ìkẹ́ Wa lórí yín nígbà tí A gbà yín là lọ́wọ́ ìkà Fir‘aon àti àwọn ọmọlẹ́yìn rẹ̀, tí wọ́n ń fi ìyà tó burú jùlọ jẹ yín, tí wọ́n ń pa àwọn ọmọkùnrin yín lọ́pọ̀lọpọ̀, tí wọ́n sì ń fi àwọn ọmọbìnrin yín sílẹ̀ fún iṣẹ́ ìránṣẹ́ àti ìyẹpẹrẹ. Àdánwò láti ọ̀dọ̀ Olúwa yín ni ìyẹn, ìgbàlà yín kúrò nínú rẹ̀ sì jẹ́ ìkẹ́ ńlá tó ń fi dandan mú ìdúpẹ́ fún Allāhu, Ẹni tí Ó ga, ní gbogbo ìgbà yín àti ìran yín.",
+   "backSentences": [
+    "Remember Our blessing upon you when We saved you from the tyranny of Pharaoh and his followers, who afflicted you with the worst punishment, killing your sons in great numbers and leaving your daughters for service and contempt.",
+    "That was a trial from your Lord, and your deliverance from it was a great blessing that necessitates thanks to Allah, the Exalted, in all your times and generations."
+   ],
+   "backTranslation": "Remember Our blessing upon you when We saved you from the tyranny of Pharaoh and his followers, who afflicted you with the worst punishment, killing your sons in great numbers and leaving your daughters for service and contempt. That was a trial from your Lord, and your deliverance from it was a great blessing that necessitates thanks to Allah, the Exalted, in all your times and generations.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:51",
+   "ar": "واذكروا نعمتنا عليكم: حين واعدنا موسى أربعين ليلة لإنزال التوراة هدايةً ونورًا لكم، فإذا بكم تنتهزون فرصة غيابه هذه المدة القليلة، وتجعلون العجل الذي صنعتموه بأيديكم معبودًا لكم من دون الله - وهذا أشنع الكفر بالله- وأنتم ظالمون باتخاذكم العجل إلهًا.",
+   "sentences": [
+    "Ẹ rántí ìkẹ́ Wa lórí yín: nígbà tí A ṣe àdéhùn ogójì òru pẹ̀lú Mūsā fún sísọ at-Taorāh kalẹ̀ gẹ́gẹ́ bí ìmọ̀nà àti ìmọ́lẹ̀ fún yín, ẹ wá ń lo àǹfààní àìsí rẹ̀ ní àkókò kúkúrú yìí, ẹ sì sọ ọmọ màálù tí ẹ fi ọwọ́ yín ṣe di ọlọ́hun fún yín yàtọ̀ sí Allāhu – èyí sì ni àìgbàgbọ́ tó burú jùlọ sí Allāhu –, alábòsí sì ni yín nípa mímú ọmọ màálù ní ọlọ́hun."
+   ],
+   "text": "Ẹ rántí ìkẹ́ Wa lórí yín: nígbà tí A ṣe àdéhùn ogójì òru pẹ̀lú Mūsā fún sísọ at-Taorāh kalẹ̀ gẹ́gẹ́ bí ìmọ̀nà àti ìmọ́lẹ̀ fún yín, ẹ wá ń lo àǹfààní àìsí rẹ̀ ní àkókò kúkúrú yìí, ẹ sì sọ ọmọ màálù tí ẹ fi ọwọ́ yín ṣe di ọlọ́hun fún yín yàtọ̀ sí Allāhu – èyí sì ni àìgbàgbọ́ tó burú jùlọ sí Allāhu –, alábòsí sì ni yín nípa mímú ọmọ màálù ní ọlọ́hun.",
+   "backSentences": [
+    "Remember My blessing upon you: when We set a forty-night appointment with Moses for sending down the Torah as guidance and light for you, you then seized the opportunity of his absence in this short period and made the calf you made with your hands a god for yourselves besides Allah – and this is the most abominable disbelief in Allah –, and you were wrongdoers by taking the calf as a god."
+   ],
+   "backTranslation": "Remember My blessing upon you: when We set a forty-night appointment with Moses for sending down the Torah as guidance and light for you, you then seized the opportunity of his absence in this short period and made the calf you made with your hands a god for yourselves besides Allah – and this is the most abominable disbelief in Allah –, and you were wrongdoers by taking the calf as a god.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:52",
+   "ar": "ثمَّ تجاوزنا عن هذه الفعلة المنكرة، وقَبِلْنَا توبتكم بعد عودة موسى؛ رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+   "sentences": [
+    "Lẹ́yìn náà A ṣàforíjìn iṣẹ́ burúkú yìí, A sì gba ìronúpìwàdà yín lẹ́yìn ìpadàbọ̀ Mūsā;",
+    "kí ẹ lè dúpẹ́ fún Allāhu lórí àwọn ìkẹ́ àti ìdẹ̀ra Rẹ̀, kí ẹ má sì tẹ̀ síwájú nínú àìgbàgbọ́ àti ìgbéraga."
+   ],
+   "text": "Lẹ́yìn náà A ṣàforíjìn iṣẹ́ burúkú yìí, A sì gba ìronúpìwàdà yín lẹ́yìn ìpadàbọ̀ Mūsā; kí ẹ lè dúpẹ́ fún Allāhu lórí àwọn ìkẹ́ àti ìdẹ̀ra Rẹ̀, kí ẹ má sì tẹ̀ síwájú nínú àìgbàgbọ́ àti ìgbéraga.",
+   "backSentences": [
+    "Then We forgave this evil deed and accepted your repentance after Moses returned;",
+    "hoping that you would thank Allah for His blessings and favours and not persist in disbelief and tyranny."
+   ],
+   "backTranslation": "Then We forgave this evil deed and accepted your repentance after Moses returned; hoping that you would thank Allah for His blessings and favours and not persist in disbelief and tyranny.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:54",
+   "ar": "واذكروا نعمتنا عليكم حين قال موسى لقومه: إنكم ظلمتم أنفسكم باتخاذكم العجل إلهًا، فتوبوا إلى خالقكم: بأن يَقْتل بعضكم بعضًا، وهذا خير لكم عند خالقكم من الخلود الأبدي في النار، فامتثلتم ذلك، فمنَّ الله عليكم بقَبول توبتكم. إنه تعالى هو التواب لمن تاب مِن عباده، الرحيم بهم.",
+   "sentences": [
+    "Ẹ rántí ìkẹ́ Wa lórí yín nígbà tí Mūsā sọ fún ìjọ rẹ̀ pé: “dájúdájú ẹ̀yin ṣàbòsí sí ẹ̀mí ara yín nípa sísọ ọ̀bọrọgidi ọmọ màálù di òrìṣà. Nítorí náà, ẹ ronú pìwàdà sí ọ̀dọ̀ Ẹlẹ́dàá yín” [al-Baƙarah 2:54, ìtumọ̀ al-Ƙur’ān ti Mikail], ìyẹn ni pé kí apá kan yín pa apá kan, èyí sì dára fún yín lọ́dọ̀ Ẹlẹ́dàá yín ju ṣíṣegbére nínú Iná lọ, ẹ sì tẹ̀lé e, nítorí náà Allāhu ṣe yín lóore nípa gbígba ìronúpìwàdà yín.",
+    "Dájúdájú Òun – Ẹni tí Ó ga – ni Olùgbàrònúpìwàdà fún ẹni tó bá ronú pìwà dà nínú àwọn ẹrú Rẹ̀, Aláàánú fún wọn."
+   ],
+   "text": "Ẹ rántí ìkẹ́ Wa lórí yín nígbà tí Mūsā sọ fún ìjọ rẹ̀ pé: “dájúdájú ẹ̀yin ṣàbòsí sí ẹ̀mí ara yín nípa sísọ ọ̀bọrọgidi ọmọ màálù di òrìṣà. Nítorí náà, ẹ ronú pìwàdà sí ọ̀dọ̀ Ẹlẹ́dàá yín” [al-Baƙarah 2:54, ìtumọ̀ al-Ƙur’ān ti Mikail], ìyẹn ni pé kí apá kan yín pa apá kan, èyí sì dára fún yín lọ́dọ̀ Ẹlẹ́dàá yín ju ṣíṣegbére nínú Iná lọ, ẹ sì tẹ̀lé e, nítorí náà Allāhu ṣe yín lóore nípa gbígba ìronúpìwàdà yín. Dájúdájú Òun – Ẹni tí Ó ga – ni Olùgbàrònúpìwàdà fún ẹni tó bá ronú pìwà dà nínú àwọn ẹrú Rẹ̀, Aláàánú fún wọn.",
+   "backSentences": [
+    "Remember Our blessing upon you when Moses said to his people: \"surely you wronged your own souls by turning the stupid calf into an idol. So turn in repentance to your Creator\" [2:54, translation of the meanings by Mikail], that is, by some of you killing others, and that is better for you with your Creator than abiding forever in the Fire, and you complied, so Allah favoured you by accepting your repentance.",
+    "Indeed He – the Exalted – is the Accepter of repentance from whoever repents among His servants, Merciful to them."
+   ],
+   "backTranslation": "Remember Our blessing upon you when Moses said to his people: \"surely you wronged your own souls by turning the stupid calf into an idol. So turn in repentance to your Creator\" [2:54, translation of the meanings by Mikail], that is, by some of you killing others, and that is better for you with your Creator than abiding forever in the Fire, and you complied, so Allah favoured you by accepting your repentance. Indeed He – the Exalted – is the Accepter of repentance from whoever repents among His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:54",
+     "sura": 2,
+     "aya": 54,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dájúdájú ẹ̀yin ṣàbòsí sí ẹ̀mí ara yín nípa sísọ ọ̀bọrọgidi ọmọ màálù di òrìṣà. Nítorí náà, ẹ ronú pìwàdà sí ọ̀dọ̀ Ẹlẹ́dàá yín",
+     "ar": "إِنَّكُمْ ظَلَمْتُمْ أَنفُسَكُم بِاتِّخَاذِكُمُ الْعِجْلَ فَتُوبُوا إِلَىٰ بَارِئِكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:55",
+   "ar": "واذكروا إذ قلتم: يا موسى لن نصدقك في أن الكلام الذي نسمعه منك هو كلام الله، حتى نرى الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعينكم، فقَتَلَتْكم بسبب ذنوبكم، وجُرْأتكم على الله تعالى.",
+   "sentences": [
+    "Ẹ rántí nígbà tí ẹ sọ pé: Mūsā, a kò níí gbà ọ́ gbọ́ pé ọ̀rọ̀ tí a ń gbọ́ lẹ́nu rẹ jẹ́ ọ̀rọ̀ Allāhu títí a ó fi rí Allāhu ní ojúkojú, nítorí náà iná kan sọ̀kalẹ̀ láti sánmọ̀ tí ẹ fi ojú yín rí, ó pa yín nítorí ẹ̀ṣẹ̀ yín àti ìgbójúfò yín sí Allāhu, Ẹni tí Ó ga."
+   ],
+   "text": "Ẹ rántí nígbà tí ẹ sọ pé: Mūsā, a kò níí gbà ọ́ gbọ́ pé ọ̀rọ̀ tí a ń gbọ́ lẹ́nu rẹ jẹ́ ọ̀rọ̀ Allāhu títí a ó fi rí Allāhu ní ojúkojú, nítorí náà iná kan sọ̀kalẹ̀ láti sánmọ̀ tí ẹ fi ojú yín rí, ó pa yín nítorí ẹ̀ṣẹ̀ yín àti ìgbójúfò yín sí Allāhu, Ẹni tí Ó ga.",
+   "backSentences": [
+    "Remember when you said: Moses, we will not believe you that the speech we hear from you is the speech of Allah until we see Allah face to face, so a fire came down from the sky that you saw with your eyes, and it killed you because of your sins and your audacity toward Allah, the Exalted."
+   ],
+   "backTranslation": "Remember when you said: Moses, we will not believe you that the speech we hear from you is the speech of Allah until we see Allah face to face, so a fire came down from the sky that you saw with your eyes, and it killed you because of your sins and your audacity toward Allah, the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:56",
+   "ar": "ثم أحييناكم مِن بعد موتكم بالصاعقة؛ لتشكروا نعمة الله عليكم، فهذا الموت عقوبة لهم، ثم بعثهم الله لاستيفاء آجالهم.",
+   "sentences": [
+    "Lẹ́yìn náà A jí yín dìde lẹ́yìn ikú yín nípa ààrá;",
+    "kí ẹ lè dúpẹ́ fún ìkẹ́ Allāhu lórí yín, nítorí náà ikú yìí jẹ́ ìyà fún wọn, lẹ́yìn náà Allāhu jí wọn dìde láti parí àwọn àkókò wọn."
+   ],
+   "text": "Lẹ́yìn náà A jí yín dìde lẹ́yìn ikú yín nípa ààrá; kí ẹ lè dúpẹ́ fún ìkẹ́ Allāhu lórí yín, nítorí náà ikú yìí jẹ́ ìyà fún wọn, lẹ́yìn náà Allāhu jí wọn dìde láti parí àwọn àkókò wọn.",
+   "backSentences": [
+    "Then We revived you after your death by the thunderbolt;",
+    "so that you thank Allah's blessing upon you, for this death was a punishment for them, then Allah raised them to complete their terms."
+   ],
+   "backTranslation": "Then We revived you after your death by the thunderbolt; so that you thank Allah's blessing upon you, for this death was a punishment for them, then Allah raised them to complete their terms.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:60",
+   "ar": "واذكروا نعمتنا عليكم -وأنتم عطاش في التِّيْه- حين دعانا موسى -بضراعة- أن نسقي قومه، فقلنا: اضرب بعصاك الحجر، فضرب، فانفجرت منه اثنتا عشرة عينًا، بعدد القبائل، مع إعلام كل قبيلة بالعين الخاصة بها حتى لا يتنازعوا. وقلنا لهم: كلوا واشربوا من رزق الله، ولا تسعوا في الأرض مفسدين.",
+   "sentences": [
+    "Ẹ rántí ìkẹ́ Wa lórí yín – ẹ̀yin sì ń gbẹ ní aginjù – nígbà tí Mūsā pè Wá pẹ̀lú ìrẹ̀lẹ̀ pé kí A fún ìjọ rẹ̀ ní omi mu, “A sì sọ pé: “Fi ọ̀pá rẹ na òkúta.”” [al-Baƙarah 2:60, ìtumọ̀ al-Ƙur’ān ti Mikail] Ó sì nà án, “Orísun omi méjìlá sì ṣàn jáde láti inú rẹ̀” [al-Baƙarah 2:60, ìtumọ̀ al-Ƙur’ān ti Mikail], gẹ́gẹ́ bí iye àwọn ẹ̀yà, tí a sì mú ẹ̀yà kọ̀ọ̀kan mọ orísun tirẹ̀ kí wọ́n má baà jà.",
+    "A sì sọ fún wọn pé: Ẹ jẹ, ẹ mu nínú arísìkí Allāhu, ẹ má sì ṣe ṣe ìbàjẹ́ lórí ilẹ̀."
+   ],
+   "text": "Ẹ rántí ìkẹ́ Wa lórí yín – ẹ̀yin sì ń gbẹ ní aginjù – nígbà tí Mūsā pè Wá pẹ̀lú ìrẹ̀lẹ̀ pé kí A fún ìjọ rẹ̀ ní omi mu, “A sì sọ pé: “Fi ọ̀pá rẹ na òkúta.”” [al-Baƙarah 2:60, ìtumọ̀ al-Ƙur’ān ti Mikail] Ó sì nà án, “Orísun omi méjìlá sì ṣàn jáde láti inú rẹ̀” [al-Baƙarah 2:60, ìtumọ̀ al-Ƙur’ān ti Mikail], gẹ́gẹ́ bí iye àwọn ẹ̀yà, tí a sì mú ẹ̀yà kọ̀ọ̀kan mọ orísun tirẹ̀ kí wọ́n má baà jà. A sì sọ fún wọn pé: Ẹ jẹ, ẹ mu nínú arísìkí Allāhu, ẹ má sì ṣe ṣe ìbàjẹ́ lórí ilẹ̀.",
+   "backSentences": [
+    "Remember Our blessing upon you – you were thirsty in the wilderness – when Moses called upon Us humbly to give his people water to drink, \"And We said: Hit the rock with your staff.\" [2:60, translation of the meanings by Mikail] So he struck it, \"and twelve springs of water flowed out from inside it\" [2:60, translation of the meanings by Mikail], according to the number of the tribes, each tribe being made to know its own spring so that they would not quarrel.",
+    "And We said to them: eat and drink of Allah's provision, and do not cause corruption on the earth."
+   ],
+   "backTranslation": "Remember Our blessing upon you – you were thirsty in the wilderness – when Moses called upon Us humbly to give his people water to drink, \"And We said: Hit the rock with your staff.\" [2:60, translation of the meanings by Mikail] So he struck it, \"and twelve springs of water flowed out from inside it\" [2:60, translation of the meanings by Mikail], according to the number of the tribes, each tribe being made to know its own spring so that they would not quarrel. And We said to them: eat and drink of Allah's provision, and do not cause corruption on the earth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:60",
+     "sura": 2,
+     "aya": 60,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A sì sọ pé: “Fi ọ̀pá rẹ na òkúta.”",
+     "ar": "فَقُلْنَا اضْرِب بِّعَصَاكَ الْحَجَرَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:60",
+     "sura": 2,
+     "aya": 60,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Orísun omi méjìlá sì ṣàn jáde láti inú rẹ̀",
+     "ar": "فَانفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:63",
+   "ar": "واذكروا -يا بني إسرائيل- حين أَخَذْنا العهد المؤكَّد منكم بالإيمان بالله وإفراده بالعبادة، ورفعنا جبل الطور فوقكم، وقلنا لكم: خذوا الكتاب الذي أعطيناكم بجدٍ واجتهاد واحفظوه، وإلا أطبقنا عليكم الجبل، ولا تنسوا التوراة قولا وعملا كي تتقوني وتخافوا عقابي.",
+   "sentences": [
+    "Ẹ rántí – ẹ̀yin ọmọ ’Isrọ̄’īl – nígbà tí A gba àdéhùn tó fìdí múlẹ̀ lọ́wọ́ yín lórí ìgbàgbọ́ nínú Allāhu àti ṣíṣe Òun nìkan ní ìjọ́sìn, tí A sì gbé òkè Tọ̄r sókè lórí yín, A sì sọ fún yín pé: Ẹ gba tírà tí A fún yín pẹ̀lú ìfọkànsìn àti ìsapá, ẹ sì há a sórí, bí kò bá rí bẹ́ẹ̀ A ó kó òkè bò yín, ẹ má sì gbàgbé at-Taorāh ní ọ̀rọ̀ àti iṣẹ́ kí ẹ lè bẹ̀rù Mi, kí ẹ sì páyà ìyà Mi."
+   ],
+   "text": "Ẹ rántí – ẹ̀yin ọmọ ’Isrọ̄’īl – nígbà tí A gba àdéhùn tó fìdí múlẹ̀ lọ́wọ́ yín lórí ìgbàgbọ́ nínú Allāhu àti ṣíṣe Òun nìkan ní ìjọ́sìn, tí A sì gbé òkè Tọ̄r sókè lórí yín, A sì sọ fún yín pé: Ẹ gba tírà tí A fún yín pẹ̀lú ìfọkànsìn àti ìsapá, ẹ sì há a sórí, bí kò bá rí bẹ́ẹ̀ A ó kó òkè bò yín, ẹ má sì gbàgbé at-Taorāh ní ọ̀rọ̀ àti iṣẹ́ kí ẹ lè bẹ̀rù Mi, kí ẹ sì páyà ìyà Mi.",
+   "backSentences": [
+    "Remember – O Children of Israel – when We took the firm covenant from you on faith in Allah and singling Him out in worship, and raised Mount Tur above you, and said to you: take the book We gave you with earnestness and effort and memorise it, or We will close the mountain upon you, and do not forget the Torah in word and deed so that you fear Me and dread My punishment."
+   ],
+   "backTranslation": "Remember – O Children of Israel – when We took the firm covenant from you on faith in Allah and singling Him out in worship, and raised Mount Tur above you, and said to you: take the book We gave you with earnestness and effort and memorise it, or We will close the mountain upon you, and do not forget the Torah in word and deed so that you fear Me and dread My punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:64",
+   "ar": "ثم خالفتم وعصيتم مرة أخرى، بعد أَخْذِ الميثاق ورَفْع الجبل كشأنكم دائمًا. فلولا فَضْلُ الله عليكم ورحمته بالتوبة، والتجاوز عن خطاياكم، لصرتم من الخاسرين في الدنيا والآخرة.",
+   "sentences": [
+    "Lẹ́yìn náà ẹ tún yapa, ẹ sì tún ṣàìgbọràn, lẹ́yìn gbígba àdéhùn àti gbígbé òkè sókè gẹ́gẹ́ bí àṣà yín nígbà gbogbo.",
+    "Tí kì í bá ṣe oore Allāhu lórí yín àti àánú Rẹ̀ pẹ̀lú ìronúpìwàdà àti àmójúkúrò lórí àwọn àṣìṣe yín, ẹ̀yin ìbá ti di ẹni òfò nínú ayé àti nínú Ọjọ́ Ìkẹ́yìn."
+   ],
+   "text": "Lẹ́yìn náà ẹ tún yapa, ẹ sì tún ṣàìgbọràn, lẹ́yìn gbígba àdéhùn àti gbígbé òkè sókè gẹ́gẹ́ bí àṣà yín nígbà gbogbo. Tí kì í bá ṣe oore Allāhu lórí yín àti àánú Rẹ̀ pẹ̀lú ìronúpìwàdà àti àmójúkúrò lórí àwọn àṣìṣe yín, ẹ̀yin ìbá ti di ẹni òfò nínú ayé àti nínú Ọjọ́ Ìkẹ́yìn.",
+   "backSentences": [
+    "Then you turned away and disobeyed again, after the covenant was taken and the mountain raised, as is always your way.",
+    "Were it not for Allah's favour upon you and His mercy in repentance and the overlooking of your errors, you would have been among the losers in this world and the Hereafter."
+   ],
+   "backTranslation": "Then you turned away and disobeyed again, after the covenant was taken and the mountain raised, as is always your way. Were it not for Allah's favour upon you and His mercy in repentance and the overlooking of your errors, you would have been among the losers in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:66",
+   "ar": "فجعلنا هذه القرية عبرة لمن بحضرتها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين؛ ليعلموا أنهم على الحق، فيثبتوا عليه.",
+   "sentences": [
+    "Nítorí náà A ṣe ìlú yìí ní ẹ̀kọ́ fún àwọn ìlú tó wà ní àyíká rẹ̀, ìró rẹ̀ àti ohun tó bá a ń dé bá wọn, àti ẹ̀kọ́ fún àwọn tó máa ṣe irú àwọn ẹ̀ṣẹ̀ wọ̀nyí lẹ́yìn rẹ̀, A sì ṣe é ní ìrántí fún àwọn ẹni rere;",
+    "kí wọ́n lè mọ̀ pé àwọn wà lórí òdodo, kí wọ́n sì dúró lórí rẹ̀."
+   ],
+   "text": "Nítorí náà A ṣe ìlú yìí ní ẹ̀kọ́ fún àwọn ìlú tó wà ní àyíká rẹ̀, ìró rẹ̀ àti ohun tó bá a ń dé bá wọn, àti ẹ̀kọ́ fún àwọn tó máa ṣe irú àwọn ẹ̀ṣẹ̀ wọ̀nyí lẹ́yìn rẹ̀, A sì ṣe é ní ìrántí fún àwọn ẹni rere; kí wọ́n lè mọ̀ pé àwọn wà lórí òdodo, kí wọ́n sì dúró lórí rẹ̀.",
+   "backSentences": [
+    "So We made this town a lesson for the towns near it, to whom its news and what befell it reached, and a lesson for those who would commit such sins after it, and We made it a reminder for the righteous;",
+    "so that they know they are upon the truth and remain firm upon it."
+   ],
+   "backTranslation": "So We made this town a lesson for the towns near it, to whom its news and what befell it reached, and a lesson for those who would commit such sins after it, and We made it a reminder for the righteous; so that they know they are upon the truth and remain firm upon it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}

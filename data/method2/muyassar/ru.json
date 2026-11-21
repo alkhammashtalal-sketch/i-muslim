@@ -1,0 +1,376 @@
+{
+ "lang": "ru",
+ "set": "muyassar",
+ "about": "Item A1, batches 1, 2 and 3 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into Russian by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28; 3: Juz' 27, then Juz' 26) that have no tafsir in Russian by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, `sentences` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), `backSentences` the translation back into English for the reviewer, `glossaryTerms` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ)",
+ "translator": "Claude Opus 5.5 (claude-opus-5-5), the strongest model at hand, with scripts/translate/glossary/ru.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 18,
+ "rows": [
+  {
+   "id": "quran:1:3",
+   "ar": "(الرَّحْمَنِ) الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ)، بالمؤمنين، وهما اسمان من أسماء الله تعالى.",
+   "sentences": [
+    "(الرَّحْمَنِ) — Тот, чья милость объемлет все творения, (الرَّحِيمِ) — милосердный к верующим; это два имени из имён Аллаха Всевышнего."
+   ],
+   "text": "(الرَّحْمَنِ) — Тот, чья милость объемлет все творения, (الرَّحِيمِ) — милосердный к верующим; это два имени из имён Аллаха Всевышнего.",
+   "backSentences": [
+    "(Ar-Rahman) – the One whose mercy encompasses all creatures, (Ar-Rahim) – merciful to the believers; these are two of the names of Allah the Exalted."
+   ],
+   "backTranslation": "(Ar-Rahman) – the One whose mercy encompasses all creatures, (Ar-Rahim) – merciful to the believers; these are two of the names of Allah the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:63",
+   "ar": "فإن أعرضوا عن تصديقك واتباعك فهم المفسدون، والله عليم بهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Если они отвернутся от признания твоей правдивости и следования за тобой, то они — сеющие нечестие, и Аллах знает о них и воздаст им за это."
+   ],
+   "text": "Если они отвернутся от признания твоей правдивости и следования за тобой, то они — сеющие нечестие, и Аллах знает о них и воздаст им за это.",
+   "backSentences": [
+    "If they turn away from acknowledging your truthfulness and following you, then they are the corrupters, and Allah knows them and will requite them for that."
+   ],
+   "backTranslation": "If they turn away from acknowledging your truthfulness and following you, then they are the corrupters, and Allah knows them and will requite them for that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:105",
+   "ar": "وكما بيَّنَّا في هذا القرآن للمشركين البراهين الظاهرة في أمر التوحيد والنبوة والمعاد نبيِّن لهم البراهين في كل ما جهلوه فيقولون عند ذلك كذبًا: تعلمت من أهل الكتاب، ولنبين -بتصريفنا الآيات- الحقَّ لقوم يعلمونه، فيقبلونه ويتبعونه، وهم المؤمنون برسول الله محمد صلى الله عليه وسلم وما أنزل عليه.",
+   "sentences": [
+    "Как Мы разъяснили в этом Коране многобожникам ясные доводы относительно единобожия, пророчества и воскрешения, так Мы разъясним им доводы во всём, чего они не знали, и тогда они скажут ложно: «Ты научился у людей Писания»; и чтобы Мы разъяснили, разнообразя знамения, истину людям, которые знают её, принимают и следуют ей, а это — верующие в Посланника Аллаха Мухаммада ﷺ и в то, что было ниспослано ему."
+   ],
+   "text": "Как Мы разъяснили в этом Коране многобожникам ясные доводы относительно единобожия, пророчества и воскрешения, так Мы разъясним им доводы во всём, чего они не знали, и тогда они скажут ложно: «Ты научился у людей Писания»; и чтобы Мы разъяснили, разнообразя знамения, истину людям, которые знают её, принимают и следуют ей, а это — верующие в Посланника Аллаха Мухаммада ﷺ и в то, что было ниспослано ему.",
+   "backSentences": [
+    "Just as We clarified in this Quran for the polytheists the clear proofs regarding the oneness of God, prophethood and resurrection, We will clarify to them the proofs in everything they were ignorant of, and then they will say falsely: \"You learned from the People of the Book\"; and so that We clarify, by diversifying the signs, the truth to a people who know it, accept it and follow it, and they are the believers in the Messenger of Allah Muhammad ﷺ and in what was sent down to him."
+   ],
+   "backTranslation": "Just as We clarified in this Quran for the polytheists the clear proofs regarding the oneness of God, prophethood and resurrection, We will clarify to them the proofs in everything they were ignorant of, and then they will say falsely: \"You learned from the People of the Book\"; and so that We clarify, by diversifying the signs, the truth to a people who know it, accept it and follow it, and they are the believers in the Messenger of Allah Muhammad ﷺ and in what was sent down to him.",
+   "glossaryTerms": [
+    "m.muminun",
+    "m.mushrikun",
+    "m.quran",
+    "m.rasul",
+    "m.saw",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:106",
+   "ar": "اتبع -أيها الرسول- ما أوحيناه إليك من الأوامر والنواهي التي أعظمُها توحيد الله سبحانه والدعوة إليه، ولا تُبال بعناد المشركين، وادعائهم الباطل.",
+   "sentences": [
+    "Следуй, о Посланник, тому, что Мы внушили тебе из повелений и запретов, величайшее из которых — единобожие Аллаха Всевышнего и призыв к Нему, и не обращай внимания на упрямство многобожников и их ложные утверждения."
+   ],
+   "text": "Следуй, о Посланник, тому, что Мы внушили тебе из повелений и запретов, величайшее из которых — единобожие Аллаха Всевышнего и призыв к Нему, и не обращай внимания на упрямство многобожников и их ложные утверждения.",
+   "backSentences": [
+    "Follow, O Messenger, what We have revealed to you of commands and prohibitions, the greatest of which is the oneness of Allah the Exalted and the call to Him, and pay no heed to the obstinacy of the polytheists and their false claims."
+   ],
+   "backTranslation": "Follow, O Messenger, what We have revealed to you of commands and prohibitions, the greatest of which is the oneness of Allah the Exalted and the call to Him, and pay no heed to the obstinacy of the polytheists and their false claims.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:107",
+   "ar": "ولو شاء الله تعالى أن لا يشرك هؤلاء المشركون لما أشركوا، لكنه تعالى عليم بما سيكون من سوء اختيارهم واتباعهم أهواءهم المنحرفة. وما جعلناك -أيها الرسول- عليهم رقيبًا تحفظ عليهم أعمالهم، وما أنت بقَيِّمٍ عليهم تدبر مصالحهم.",
+   "sentences": [
+    "Если бы Аллах Всевышний пожелал, чтобы эти многобожники не придавали Ему сотоварищей, они бы не придавали Ему сотоварищей, но Он, Всевышний, знает о дурном выборе, который они сделают, и о том, что они последуют своим извращённым страстям.",
+    "Мы не сделали тебя, о Посланник, надзирателем над ними, который ведёт счёт их деяниям, и ты — не попечитель над ними, который управляет их делами."
+   ],
+   "text": "Если бы Аллах Всевышний пожелал, чтобы эти многобожники не придавали Ему сотоварищей, они бы не придавали Ему сотоварищей, но Он, Всевышний, знает о дурном выборе, который они сделают, и о том, что они последуют своим извращённым страстям. Мы не сделали тебя, о Посланник, надзирателем над ними, который ведёт счёт их деяниям, и ты — не попечитель над ними, который управляет их делами.",
+   "backSentences": [
+    "If Allah the Exalted had willed that these polytheists not associate partners with Him, they would not have associated partners with Him, but He, the Exalted, knows of the bad choice they will make and that they will follow their deviant desires.",
+    "We did not make you, O Messenger, a watcher over them who keeps count of their deeds, and you are not a custodian over them who manages their affairs."
+   ],
+   "backTranslation": "If Allah the Exalted had willed that these polytheists not associate partners with Him, they would not have associated partners with Him, but He, the Exalted, knows of the bad choice they will make and that they will follow their deviant desires. We did not make you, O Messenger, a watcher over them who keeps count of their deeds, and you are not a custodian over them who manages their affairs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:131",
+   "ar": "إنما أعذرنا إلى الثقلين بإرسال الرسل وإنزال الكتب، لئلا يؤاخَذَ أحد بظلمه، وهو لم تبلغه دعوة، ولكن أعذرنا إلى الأمم، وما عذَّبنا أحدًا إلا بعد إرسال الرسل إليهم.",
+   "sentences": [
+    "Мы лишили оправданий людей и джиннов тем, что посылали посланников и ниспосылали писания, чтобы никто не был наказан за свою несправедливость, если до него не дошёл призыв; Мы лишили оправданий общины и никого не наказывали иначе как после того, как посылали к ним посланников."
+   ],
+   "text": "Мы лишили оправданий людей и джиннов тем, что посылали посланников и ниспосылали писания, чтобы никто не был наказан за свою несправедливость, если до него не дошёл призыв; Мы лишили оправданий общины и никого не наказывали иначе как после того, как посылали к ним посланников.",
+   "backSentences": [
+    "We left humans and jinn no excuse by sending messengers and sending down scriptures, so that no one is punished for his wrongdoing if the call did not reach him; We left the nations no excuse, and punished no one except after sending messengers to them."
+   ],
+   "backTranslation": "We left humans and jinn no excuse by sending messengers and sending down scriptures, so that no one is punished for his wrongdoing if the call did not reach him; We left the nations no excuse, and punished no one except after sending messengers to them.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:16:64",
+   "ar": "وما أنزلنا عليك القرآن -أيها الرسول- إلا لتوضح للناس ما اختلفوا فيه من الدين والأحكام؛ لتقوم الحجة عليهم ببيانك ورشدًا ورحمة لقوم يؤمنون.",
+   "sentences": [
+    "Мы ниспослали тебе Коран, о Посланник, лишь для того, чтобы ты разъяснил людям то, в чём они разошлись в делах религии и в её установлениях;",
+    "чтобы довод против них был утверждён твоим разъяснением, и как верный путь и милость для людей, которые веруют."
+   ],
+   "text": "Мы ниспослали тебе Коран, о Посланник, лишь для того, чтобы ты разъяснил людям то, в чём они разошлись в делах религии и в её установлениях; чтобы довод против них был утверждён твоим разъяснением, и как верный путь и милость для людей, которые веруют.",
+   "backSentences": [
+    "We sent down the Quran to you, O Messenger, only so that you clarify for people what they differed about in matters of religion and its rulings;",
+    "so that the proof is established against them by your clarification, and as right guidance and mercy for a people who believe."
+   ],
+   "backTranslation": "We sent down the Quran to you, O Messenger, only so that you clarify for people what they differed about in matters of religion and its rulings; so that the proof is established against them by your clarification, and as right guidance and mercy for a people who believe.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:1",
+   "ar": "(كهيعص) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(كهيعص) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара»."
+   ],
+   "text": "(كهيعص) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара».",
+   "backSentences": [
+    "(Kaf-Ha-Ya-Ain-Sad) The disjoined letters were already discussed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Kaf-Ha-Ya-Ain-Sad) The disjoined letters were already discussed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:81",
+   "ar": "واتخذ المشركون آلهة يعبدونها من دون الله؛ لتنصرهم، ويعتزوا بها.",
+   "sentences": [
+    "Многобожники взяли себе богов помимо Аллаха, которым они поклоняются;",
+    "чтобы те помогали им, и чтобы они обрели через них силу."
+   ],
+   "text": "Многобожники взяли себе богов помимо Аллаха, которым они поклоняются; чтобы те помогали им, и чтобы они обрели через них силу.",
+   "backSentences": [
+    "The polytheists took gods besides Allah whom they worship;",
+    "so that they would help them and so that they would gain strength through them."
+   ],
+   "backTranslation": "The polytheists took gods besides Allah whom they worship; so that they would help them and so that they would gain strength through them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:82",
+   "ar": "ليس الأمر كما يزعمون، لن تكون لهم الآلهة عزًا، بل ستكفر هذه الآلهة في الآخرة بعبادتهم لها، وتكون عليهم أعوانًا في خصومتهم وتكذيبهم بخلاف ما ظنوه فيها.",
+   "sentences": [
+    "Дело обстоит не так, как они утверждают: боги не станут для них источником могущества, напротив, эти боги отвергнут в Последней жизни их поклонение им и станут помощниками против них, препираясь с ними и называя их лжецами, вопреки тому, что они о них думали."
+   ],
+   "text": "Дело обстоит не так, как они утверждают: боги не станут для них источником могущества, напротив, эти боги отвергнут в Последней жизни их поклонение им и станут помощниками против них, препираясь с ними и называя их лжецами, вопреки тому, что они о них думали.",
+   "backSentences": [
+    "The matter is not as they claim: the gods will not be a source of might for them; rather, these gods will reject in the Hereafter their worship of them and will be helpers against them, disputing with them and calling them liars, contrary to what they thought of them."
+   ],
+   "backTranslation": "The matter is not as they claim: the gods will not be a source of might for them; rather, these gods will reject in the Hereafter their worship of them and will be helpers against them, disputing with them and calling them liars, contrary to what they thought of them.",
+   "glossaryTerms": [
+    "m.akhirah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:22:10",
+   "ar": "ويقال له: ذلك العذاب بسبب ما فَعَلْتَ من المعاصي واكتسبت من الآثام، والله لا يعذب أحدًا بغير ذنب.",
+   "sentences": [
+    "И ему будет сказано: это наказание — за ослушания, которые ты совершал, и за грехи, которые ты приобрёл, а Аллах никого не наказывает без вины."
+   ],
+   "text": "И ему будет сказано: это наказание — за ослушания, которые ты совершал, и за грехи, которые ты приобрёл, а Аллах никого не наказывает без вины.",
+   "backSentences": [
+    "And it will be said to him: this punishment is for the acts of disobedience you committed and the sins you earned, and Allah punishes no one without guilt."
+   ],
+   "backTranslation": "And it will be said to him: this punishment is for the acts of disobedience you committed and the sins you earned, and Allah punishes no one without guilt.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:28:1",
+   "ar": "(طسم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(طسم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара»."
+   ],
+   "text": "(طسم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара».",
+   "backSentences": [
+    "(Ta-Sin-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Ta-Sin-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:31:1",
+   "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(الم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара»."
+   ],
+   "text": "(الم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара».",
+   "backSentences": [
+    "(Alif-Lam-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Alif-Lam-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:32:1",
+   "ar": "(الم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(الم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара»."
+   ],
+   "text": "(الم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара».",
+   "backSentences": [
+    "(Alif-Lam-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Alif-Lam-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:1",
+   "ar": "(يس) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(يس) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара»."
+   ],
+   "text": "(يس) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара».",
+   "backSentences": [
+    "(Ya-Sin) The disjoined letters were already discussed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Ya-Sin) The disjoined letters were already discussed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:41:1",
+   "ar": "(حم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(حم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара»."
+   ],
+   "text": "(حم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара».",
+   "backSentences": [
+    "(Ha-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Ha-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:43:14",
+   "ar": "لكي تستووا على ظهور ما تركبون، ثم تذكروا نعمة ربكم إذا ركبتم عليه، وتقولوا: الحمد لله الذي سخر لنا هذا، وما كنا له مطيقين، ولتقولوا أيضًا: وإنا إلى ربنا بعد مماتنا لصائرون إليه راجعون. وفي هذا بيان أن الله المنعم على عباده بشتَّى النعم، هو المستحق للعبادة في كل حال.",
+   "sentences": [
+    "Чтобы вы утвердились на спинах того, на чём ездите, затем вспомнили милость вашего Господа, когда вы сели на него, и сказали: хвала Аллаху, «Кто подчинил нам это, ведь сами мы не смогли бы с этим совладать» [43:13, перевод смыслов Рувваад], и чтобы вы сказали также: и мы после нашей смерти к нашему Господу вернёмся.",
+    "И в этом разъяснение того, что Аллах, Дарующий Своим рабам различные милости, достоин поклонения в любом состоянии."
+   ],
+   "text": "Чтобы вы утвердились на спинах того, на чём ездите, затем вспомнили милость вашего Господа, когда вы сели на него, и сказали: хвала Аллаху, «Кто подчинил нам это, ведь сами мы не смогли бы с этим совладать» [43:13, перевод смыслов Рувваад], и чтобы вы сказали также: и мы после нашей смерти к нашему Господу вернёмся. И в этом разъяснение того, что Аллах, Дарующий Своим рабам различные милости, достоин поклонения в любом состоянии.",
+   "backSentences": [
+    "So that you settle upon the backs of what you ride, then remember the favour of your Lord when you have mounted it, and say: praise be to Allah, \"who has subjected this to us, for we could not have managed it\" [43:13, translation of the meanings by Rowwad], and so that you say also: and after our death we will return to our Lord.",
+    "And in this is a clarification that Allah, the Bestower of various favours upon His servants, is worthy of worship in every state."
+   ],
+   "backTranslation": "So that you settle upon the backs of what you ride, then remember the favour of your Lord when you have mounted it, and say: praise be to Allah, \"who has subjected this to us, for we could not have managed it\" [43:13, translation of the meanings by Rowwad], and so that you say also: and after our death we will return to our Lord. And in this is a clarification that Allah, the Bestower of various favours upon His servants, is worthy of worship in every state.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "43:13",
+     "sura": 43,
+     "aya": 13,
+     "sourceKey": "russian_rwwad",
+     "source": "the russian_rwwad translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Кто подчинил нам это, ведь сами мы не смогли бы с этим совладать",
+     "ar": "الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:46:1",
+   "ar": "(حم) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(حم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара»."
+   ],
+   "text": "(حم) О разрозненных буквах уже говорилось в начале суры «Аль-Бакара».",
+   "backSentences": [
+    "(Ha-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Ha-Mim) The disjoined letters were already discussed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}

@@ -46,11 +46,14 @@ export function replaceKeys(raw) {
   return new Set(list)
 }
 
+/** Decision 37 and Talal's open question on 2:237: these ayat are never published, in any language, whatever a verdict says. */
+export const HELD_IDS = new Set(['quran:55:13', 'quran:2:237'])
+
 /** Publish. Returns what was written, replaced, refused and left; writes nothing on a dry run. */
 export async function publishMuyassar({ verdicts, dataDir = path.join(ROOT, MUYASSAR_DIR), outDir = path.join(ROOT, 'web/public/explain'), reviewedAt, dryRun = false, ctxOf = muyassarContext, replace = new Set() }) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(reviewedAt ?? '')) throw new Error('reviewedAt: YYYY-MM-DD')
   const passed = passedKeys(verdicts)
-  const res = { written: [], replaced: [], refused: [], exists: [], notInData: [], replaceNotPassed: [...replace].filter((k) => !passed.has(k)), replaceNotOurs: [] }
+  const res = { written: [], replaced: [], refused: [], exists: [], notInData: [], replaceNotPassed: [...replace].filter((k) => !passed.has(k)), replaceNotOurs: [], held: [] }
   const byLang = {}
   for (const k of passed) {
     const [id, lang] = k.split('|')
@@ -61,6 +64,10 @@ export async function publishMuyassar({ verdicts, dataDir = path.join(ROOT, MUYA
     const rows = MUYASSAR_LANGS.includes(lang) && fs.existsSync(f) ? new Map(JSON.parse(fs.readFileSync(f, 'utf8')).rows.map((r) => [r.id, r])) : new Map()
     const ctx = rows.size ? await ctxOf(lang) : null
     for (const id of ids) {
+      if (HELD_IDS.has(id)) {
+        res.held.push(`${id}|${lang}`)
+        continue
+      }
       const row = rows.get(id)
       if (!row) {
         res.notInData.push(`${id}|${lang}`)

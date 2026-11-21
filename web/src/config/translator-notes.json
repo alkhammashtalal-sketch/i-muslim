@@ -7,6 +7,13 @@
    "translator": "Ali Mohsin Al-Barwani",
    "version": "1.0.1",
    "staged": "data/raw/staging-1.3/quranenc/sw/swahili_barawani"
+  },
+  "am": {
+   "key": "amharic_zain",
+   "title": "Amharic Translation - Africa Academy",
+   "translator": "Muhammad Zain Zahruddin (Africa Academy)",
+   "version": "1.0.3",
+   "staged": "data/raw/staging-1.3/quranenc/am/amharic_zain"
   }
  }
 }

@@ -1,0 +1,54 @@
+{
+ "lang": "sw",
+ "set": "muyassar",
+ "about": "Item A1, batches 1, 2 and 3 (relay/w1/0072-review-queue/decisions-1.3.md #28 (ب)): al-Tafsir al-Muyassar translated into Swahili by method 2 (CLAUDE.md §1, rule 2), for the ayat of the batches (1: al-Fatiha, Juz' 'Amma, and the ayat the app shows by itself; 2: Juz' 29, then Juz' 28; 3: Juz' 27, then Juz' 26) that have no tafsir in Swahili by the language-barrier audit's rule (scripts/translate/muyassar-scope.mjs). Our own translation, not a source text: `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte, `sentences` one per Arabic sentence (split after . ؛ ؟ !, as worker/src/explain.ts splitSentences), `backSentences` the translation back into English for the reviewer, `glossaryTerms` the terms of the glossary's muyassar section it renders. The ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs); shown then marked «ترجمة آلية» with the Arabic beside it.",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ)",
+ "translator": "Claude Opus 5.5 (claude-opus-5-5), the strongest model at hand, with scripts/translate/glossary/sw.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 2,
+ "rows": [
+  {
+   "id": "quran:19:81",
+   "ar": "واتخذ المشركون آلهة يعبدونها من دون الله؛ لتنصرهم، ويعتزوا بها.",
+   "sentences": [
+    "Washirikina walijichukulia miungu badala ya Mwenyezi Mungu, wanayoiabudu;",
+    "ili iwasaidie, na wapate nguvu kupitia hiyo."
+   ],
+   "text": "Washirikina walijichukulia miungu badala ya Mwenyezi Mungu, wanayoiabudu; ili iwasaidie, na wapate nguvu kupitia hiyo.",
+   "backSentences": [
+    "The polytheists took gods for themselves instead of Allah, which they worship;",
+    "so that they would help them, and so that they would gain strength through them."
+   ],
+   "backTranslation": "The polytheists took gods for themselves instead of Allah, which they worship; so that they would help them, and so that they would gain strength through them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:82",
+   "ar": "ليس الأمر كما يزعمون، لن تكون لهم الآلهة عزًا، بل ستكفر هذه الآلهة في الآخرة بعبادتهم لها، وتكون عليهم أعوانًا في خصومتهم وتكذيبهم بخلاف ما ظنوه فيها.",
+   "sentences": [
+    "Jambo si kama wanavyodai: hiyo miungu haitakuwa nguvu kwao, bali miungu hii itaikanusha huko Akhera ibada yao waliyoifanyia, na itakuwa wasaidizi dhidi yao katika kuwapinga na kuwakadhibisha, kinyume na walivyodhani juu yake."
+   ],
+   "text": "Jambo si kama wanavyodai: hiyo miungu haitakuwa nguvu kwao, bali miungu hii itaikanusha huko Akhera ibada yao waliyoifanyia, na itakuwa wasaidizi dhidi yao katika kuwapinga na kuwakadhibisha, kinyume na walivyodhani juu yake.",
+   "backSentences": [
+    "The matter is not as they claim: those gods will not be strength for them, rather these gods will reject in the Hereafter the worship they performed for them, and will be helpers against them in opposing them and calling them liars, contrary to what they thought about them."
+   ],
+   "backTranslation": "The matter is not as they claim: those gods will not be strength for them, rather these gods will reject in the Hereafter the worship they performed for them, and will be helpers against them in opposing them and calling them liars, contrary to what they thought about them.",
+   "glossaryTerms": [
+    "m.akhirah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}
