@@ -137,12 +137,12 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/8383",
    "sentences": [
-    "உளூவின் கடமைகளில் கைகளை முழங்கைகள் வரை கழுவுவதும் ஒன்று என்பதை இந்த ஹதீஸ் விளக்குகிறது; முழங்கைகள் முழுவதும் நனைய வேண்டும் என்ற வலியுறுத்தல், அவை கைகளைக் கழுவுவதில் அடங்கும் என்பதைக் காட்டுகிறது."
+    "வுழுவின் கடமைகளில் கைகளை முழங்கைகள் வரை கழுவுவதும் ஒன்று என்பதை இந்த ஹதீஸ் விளக்குகிறது; முழங்கைகள் முழுவதும் நனைய வேண்டும் என்ற வலியுறுத்தல், அவை கைகளைக் கழுவுவதில் அடங்கும் என்பதைக் காட்டுகிறது."
    ],
    "breaks": [
     0
    ],
-   "text": "உளூவின் கடமைகளில் கைகளை முழங்கைகள் வரை கழுவுவதும் ஒன்று என்பதை இந்த ஹதீஸ் விளக்குகிறது; முழங்கைகள் முழுவதும் நனைய வேண்டும் என்ற வலியுறுத்தல், அவை கைகளைக் கழுவுவதில் அடங்கும் என்பதைக் காட்டுகிறது.",
+   "text": "வுழுவின் கடமைகளில் கைகளை முழங்கைகள் வரை கழுவுவதும் ஒன்று என்பதை இந்த ஹதீஸ் விளக்குகிறது; முழங்கைகள் முழுவதும் நனைய வேண்டும் என்ற வலியுறுத்தல், அவை கைகளைக் கழுவுவதில் அடங்கும் என்பதைக் காட்டுகிறது.",
    "backSentences": [
     "The hadith shows that among the obligations of ablution is washing the hands up to the elbows, and the emphasis on covering the elbows shows that they are included in washing the hands."
    ],
@@ -166,26 +166,34 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/8383",
    "sentences": [
-    "உளூவில் முழங்கைகளைக் கழுவுவது கடமை என்பதற்கு இந்த ஹதீஸ் ஆதாரம்;",
-    "ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தம் முழங்கைகளின் மீது தண்ணீரைச் சுற்றி ஊற்றுவார்கள்."
+    "வுழுவில் முழங்கைகளைக் கழுவுவது கடமை என்பதற்கு இந்த ஹதீஸ் ஆதாரம்;",
+    "ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் «كان يدير الماء على مرفقيه»."
    ],
    "breaks": [
     0
    ],
    "text": [
-    "உளூவில் முழங்கைகளைக் கழுவுவது கடமை என்பதற்கு இந்த ஹதீஸ் ஆதாரம்; ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தம் முழங்கைகளின் மீது தண்ணீரைச் சுற்றி ஊற்றுவார்கள்."
+    "வுழுவில் முழங்கைகளைக் கழுவுவது கடமை என்பதற்கு இந்த ஹதீஸ் ஆதாரம்; ஏனெனில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் «كان يدير الماء على مرفقيه»."
    ],
    "backSentences": [
     "The hadith is evidence for the obligation of washing the elbows in ablution;",
-    "because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows."
+    "because the Prophet (peace and blessings of Allah be upon him) «كان يدير الماء على مرفقيه»."
    ],
-   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings be upon him) used to circulate the water over his elbows.",
+   "backTranslation": "The hadith is evidence for the obligation of washing the elbows in ablution; because the Prophet (peace and blessings of Allah be upon him) «كان يدير الماء على مرفقيه».",
    "glossaryTerms": [
     "s.nabi",
     "s.saw",
     "s.wudu"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "كان يدير الماء على مرفقيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يدير الماء على مرفقيه",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -199,22 +207,30 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/65634",
    "sentences": [
-    "இப்னு அப்பாஸ் ரழியல்லாஹு அன்ஹுமா அவர்கள், நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் இஹ்ராம் நிலையில் இருக்கும்போது ஹிஜாமா (கொம்பு வைத்து இரத்தம் எடுத்தல்) செய்தார்கள் என்று அறிவித்தார்கள்; இஹ்ராம் அணிந்தவருக்கு ஹிஜாமா செய்வது அனுமதிக்கப்பட்டது என்பதை இந்த ஹதீஸ் காட்டுகிறது."
+    "இப்னு அப்பாஸ் ரழியல்லாஹு அன்ஹுமா அவர்கள், நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் «احتجم وهو محرم» என்று அறிவித்தார்கள்; இஹ்ராம் அணிந்தவருக்கு ஹிஜாமா (கொம்பு வைத்து இரத்தம் எடுத்தல்) செய்வது அனுமதிக்கப்பட்டது என்பதை இந்த ஹதீஸ் காட்டுகிறது."
    ],
    "breaks": [
     0
    ],
-   "text": "இப்னு அப்பாஸ் ரழியல்லாஹு அன்ஹுமா அவர்கள், நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் இஹ்ராம் நிலையில் இருக்கும்போது ஹிஜாமா (கொம்பு வைத்து இரத்தம் எடுத்தல்) செய்தார்கள் என்று அறிவித்தார்கள்; இஹ்ராம் அணிந்தவருக்கு ஹிஜாமா செய்வது அனுமதிக்கப்பட்டது என்பதை இந்த ஹதீஸ் காட்டுகிறது.",
+   "text": "இப்னு அப்பாஸ் ரழியல்லாஹு அன்ஹுமா அவர்கள், நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் «احتجم وهو محرم» என்று அறிவித்தார்கள்; இஹ்ராம் அணிந்தவருக்கு ஹிஜாமா (கொம்பு வைத்து இரத்தம் எடுத்தல்) செய்வது அனுமதிக்கப்பட்டது என்பதை இந்த ஹதீஸ் காட்டுகிறது.",
    "backSentences": [
-    "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) had cupping done (hijamah) while in ihram, and the hadith shows that cupping is permitted for the muhrim."
+    "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) «احتجم وهو محرم»; this hadith shows that cupping (hijamah, drawing blood with a horn) is permitted for the one in ihram."
    ],
-   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) had cupping done (hijamah) while in ihram, and the hadith shows that cupping is permitted for the muhrim.",
+   "backTranslation": "Ibn Abbas, may Allah be pleased with them both, reported that the Prophet (peace and blessings of Allah be upon him) «احتجم وهو محرم»; this hadith shows that cupping (hijamah, drawing blood with a horn) is permitted for the one in ihram.",
    "glossaryTerms": [
     "s.nabi",
     "s.ra",
     "s.saw"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "احتجم وهو محرم"
+   ],
+   "keptMore": [
+    {
+     "ar": "احتجم وهو محرم",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -318,21 +334,29 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/66110",
    "sentences": [
-    "சிலுவை போன்ற உருவங்கள் உள்ள எதையும் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தம் வீட்டில் விட்டு வைக்கமாட்டார்கள்; அதை உடைத்து, செயலிழக்கச் செய்து, அதன் உருவத்தை மாற்றாமல் விடமாட்டார்கள்."
+    "சிலுவை போன்ற உருவங்கள் விஷயத்தில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் «يترك في بيته شيئًا فيه» என்ற வழக்கமுடையவர்களாக இருக்கவில்லை; அதை உடைத்து, செயலிழக்கச் செய்து, அதன் உருவத்தை மாற்றாமல் விடமாட்டார்கள்."
    ],
    "breaks": [
     0
    ],
-   "text": "சிலுவை போன்ற உருவங்கள் உள்ள எதையும் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் தம் வீட்டில் விட்டு வைக்கமாட்டார்கள்; அதை உடைத்து, செயலிழக்கச் செய்து, அதன் உருவத்தை மாற்றாமல் விடமாட்டார்கள்.",
+   "text": "சிலுவை போன்ற உருவங்கள் விஷயத்தில் நபி ஸல்லல்லாஹு அலைஹிவஸல்லம் அவர்கள் «يترك في بيته شيئًا فيه» என்ற வழக்கமுடையவர்களாக இருக்கவில்லை; அதை உடைத்து, செயலிழக்கச் செய்து, அதன் உருவத்தை மாற்றாமல் விடமாட்டார்கள்.",
    "backSentences": [
-    "The Prophet (peace and blessings of Allah be upon him) would not leave in his house anything bearing images, such as a cross, without breaking it, nullifying it and altering its form."
+    "As for images such as the cross, the Prophet (peace and blessings of Allah be upon him) did not have the way «يترك في بيته شيئًا فيه»; he would not leave it without breaking it, disabling it and changing its form."
    ],
-   "backTranslation": "The Prophet (peace and blessings of Allah be upon him) would not leave in his house anything bearing images, such as a cross, without breaking it, nullifying it and altering its form.",
+   "backTranslation": "As for images such as the cross, the Prophet (peace and blessings of Allah be upon him) did not have the way «يترك في بيته شيئًا فيه»; he would not leave it without breaking it, disabling it and changing its form.",
    "glossaryTerms": [
     "s.nabi",
     "s.saw"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "يترك في بيته شيئًا فيه"
+   ],
+   "keptMore": [
+    {
+     "ar": "يترك في بيته شيئًا فيه",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -375,16 +399,16 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/66398",
    "sentences": [
-    "மறுமை நாளில் மக்களை வியர்வை பீடிக்கும்; அது அவர்களின் உடல்களிலிருந்து வெளிப்பட்டு «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» என்ற நிலையை அடையும்."
+    "மறுமை நாளில் மக்களை வியர்வை பீடிக்கும்; அது அவர்களின் உடல்களிலிருந்து வெளிப்பட்டு, «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» என்று இறங்கும் வரை செல்லும்."
    ],
    "breaks": [
     0
    ],
-   "text": "மறுமை நாளில் மக்களை வியர்வை பீடிக்கும்; அது அவர்களின் உடல்களிலிருந்து வெளிப்பட்டு «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» என்ற நிலையை அடையும்.",
+   "text": "மறுமை நாளில் மக்களை வியர்வை பீடிக்கும்; அது அவர்களின் உடல்களிலிருந்து வெளிப்பட்டு, «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم» என்று இறங்கும் வரை செல்லும்.",
    "backSentences": [
-    "Sweat afflicts the people on the Day of Resurrection and comes out of their bodies until «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
+    "Sweat afflicts the people on the Day of Resurrection; it comes out of their bodies and goes on until there descends «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم»."
    ],
-   "backTranslation": "Sweat afflicts the people on the Day of Resurrection and comes out of their bodies until «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
+   "backTranslation": "Sweat afflicts the people on the Day of Resurrection; it comes out of their bodies and goes on until there descends «عرقهم في الأرض سبعين ذراعًا، ويلجمهم حتى يبلغ آذانهم».",
    "glossaryTerms": [
     "s.qiyamah"
    ],

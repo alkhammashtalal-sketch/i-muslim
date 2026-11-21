@@ -2308,8 +2308,8 @@
  },
  "sharh": {
   "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49): the recurring religious terms and formulas of HadeethEnc's Arabic explanations and benefits, as our method-2 translation of «معناه» into this language writes them every time (data/method2/sharh/ta.json, checked by scripts/translate/sharh-check.mjs). «render» is the form written; «forms» the other forms the checker accepts. «hadeethenc» is the witness from HadeethEnc's own human rows in this language (scripts/translate/build-sharh-glossary.mjs): the rendering, in how many («n») of the rows whose Arabic holds the term («of»), and the first hadith ids; null where HadeethEnc has no row to witness it. A row where the Arabic word does not carry the term's sense (al-nar as an ordinary fire, al-sunnah as a year) names the term in its «termExceptions» with the reason. Draft, every term: the independent reviewer settles them.",
-  "status": "draft",
-  "reviewer": null,
+  "status": "reviewed",
+  "reviewer": "Claude Opus 5.5, independent review, 21 Nov 2026 (relay/w1/0072-review-queue/sharh-m2-1.3/glossary-notes-ta.md); renders re-witnessed from HadeethEnc by scripts/translate/sharh-candidates-131.mjs",
   "terms": {
    "s.allah": {
     "ar": "الله",
@@ -2328,7 +2328,7 @@
       "2945"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.saw": {
     "ar": "صلى الله عليه وسلم",
@@ -2352,7 +2352,7 @@
       "2932"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.nabi": {
     "ar": "النبي",
@@ -2371,7 +2371,7 @@
       "2759"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.rasul": {
     "ar": "رسول الله",
@@ -2397,7 +2397,7 @@
       "3316"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ra": {
     "ar": "رضي الله عنه",
@@ -2425,7 +2425,7 @@
       "2985"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.taala": {
     "ar": "تعالى",
@@ -2448,7 +2448,7 @@
       "3700"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.azza": {
     "ar": "عز وجل",
@@ -2464,7 +2464,7 @@
       "3686"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.subhanahu": {
     "ar": "سبحانه وتعالى",
@@ -2483,7 +2483,7 @@
       "10947"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.tabaraka": {
     "ar": "تبارك وتعالى",
@@ -2495,7 +2495,7 @@
     ],
     "back": "Blessed and Exalted is He",
     "hadeethenc": null,
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.as": {
     "ar": "عليه السلام",
@@ -2520,7 +2520,7 @@
       "3711"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.salah": {
     "ar": "الصلاة",
@@ -2546,7 +2546,7 @@
       "3086"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.zakah": {
     "ar": "الزكاة",
@@ -2568,7 +2568,7 @@
       "4940"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.siyam": {
     "ar": "الصيام",
@@ -2593,7 +2593,7 @@
       "3728"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.hajj": {
     "ar": "الحج",
@@ -2615,7 +2615,7 @@
       "2758"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.umrah": {
     "ar": "العمرة",
@@ -2633,25 +2633,30 @@
       "4535"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.wudu": {
     "ar": "الوضوء",
     "translit": "al-wuḍūʾ",
-    "render": "உளூ",
+    "render": "வுழு",
     "forms": [
-     "அங்கத் தூய்மை"
+     "வுழூ",
+     "உளூ"
     ],
     "back": "ablution",
     "hadeethenc": {
-     "usage": "உளூ",
-     "n": 1,
+     "usage": "வுழு",
+     "n": 21,
      "of": 29,
      "ids": [
-      "3731"
+      "3014",
+      "3018",
+      "3033",
+      "3310",
+      "3313"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ruku": {
     "ar": "الركوع",
@@ -2674,7 +2679,7 @@
       "11303"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.sujud": {
     "ar": "السجود",
@@ -2696,7 +2701,7 @@
       "5212"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.jannah": {
     "ar": "الجنة",
@@ -2719,7 +2724,7 @@
       "3418"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.nar": {
     "ar": "النار",
@@ -2742,7 +2747,7 @@
       "3261"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.qiyamah": {
     "ar": "يوم القيامة",
@@ -2765,7 +2770,7 @@
       "3345"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.akhirah": {
     "ar": "الآخرة",
@@ -2787,7 +2792,7 @@
       "3087"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.dunya": {
     "ar": "الدنيا",
@@ -2810,7 +2815,7 @@
       "3138"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.quran": {
     "ar": "القرآن",
@@ -2832,7 +2837,7 @@
       "4309"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.sunnah": {
     "ar": "السنة",
@@ -2849,7 +2854,7 @@
       "6820"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.islam": {
     "ar": "الإسلام",
@@ -2871,7 +2876,7 @@
       "3355"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.iman": {
     "ar": "الإيمان",
@@ -2893,7 +2898,7 @@
       "3361"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.muslim": {
     "ar": "المسلم",
@@ -2917,7 +2922,7 @@
       "3061"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.mumin": {
     "ar": "المؤمن",
@@ -2945,7 +2950,7 @@
       "3087"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.sahabah": {
     "ar": "الصحابة",
@@ -2969,7 +2974,7 @@
       "3370"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.dua": {
     "ar": "الدعاء",
@@ -2991,7 +2996,7 @@
       "3142"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.dhikr": {
     "ar": "الذكر",
@@ -3015,7 +3020,7 @@
       "3731"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.shaytan": {
     "ar": "الشيطان",
@@ -3037,7 +3042,7 @@
       "3402"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.malaikah": {
     "ar": "الملائكة",
@@ -3061,7 +3066,7 @@
       "4322"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ibadah": {
     "ar": "العبادة",
@@ -3088,7 +3093,7 @@
       "3135"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.shirk": {
     "ar": "الشرك",
@@ -3111,7 +3116,7 @@
       "3410"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.tawhid": {
     "ar": "التوحيد",
@@ -3134,7 +3139,7 @@
       "3418"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.tawbah": {
     "ar": "التوبة",
@@ -3157,7 +3162,7 @@
       "4180"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.sadaqah": {
     "ar": "الصدقة",
@@ -3180,7 +3185,7 @@
       "4498"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.masjid": {
     "ar": "المسجد",
@@ -3203,7 +3208,7 @@
       "3375"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ummah": {
     "ar": "هذه الأمة",
@@ -3211,24 +3216,25 @@
      "أمته"
     ],
     "translit": "al-ummah",
-    "render": "உம்மத்",
+    "render": "சமூக",
     "forms": [
+     "உம்மத்",
      "சமுதாயம்"
     ],
     "back": "the Ummah (the Prophet’s nation)",
     "hadeethenc": {
-     "usage": "உம்மத்",
-     "n": 9,
+     "usage": "சமூக",
+     "n": 33,
      "of": 51,
      "ids": [
-      "3157",
-      "3779",
-      "4457",
-      "4947",
-      "5403"
+      "3110",
+      "3156",
+      "3272",
+      "3330",
+      "3331"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    },
    "s.ajr": {
     "ar": "الأجر",
@@ -3255,7 +3261,7 @@
       "3284"
      ]
     },
-    "status": "draft"
+    "status": "reviewed"
    }
   }
  }
