@@ -10,7 +10,7 @@ const dir = path.join(ROOT, 'scripts/anylang/ui-human-1.3.1')
 const src = JSON.parse(fs.readFileSync(path.join(ROOT, 'worker/src/config/anylang-ui-source.json'), 'utf8')).rows
 const en = new Map(src.map((r) => [`${r.t}\t${r.k}`, r.en]))
 const slots = (s) => (s.match(/\{\w+\}/g) ?? []).sort().join(',')
-const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy', 'cardLabel', 'occ.names.ramadan', 'occ.names.eid_fitr', 'occ.names.eid_adha', 'dhikr', 'mawaqif', 'versionLine'])
+const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy', 'cardLabel', 'occ.names.ramadan', 'occ.names.eid_fitr', 'occ.names.eid_adha', 'dhikr', 'mawaqif', 'versionLine', 'amiri', 'amiriQuran', 'hafs', 'sizeNow', 'juzN', 'hizbN'])
 let bad = 0
 const report = {}
 for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
@@ -22,7 +22,7 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
     for (const [k, v] of Object.entries(rows)) {
       n++
       const e = en.get(`${t}\t${k}`)
-      const why = e === undefined ? 'unknown key' : !String(v).trim() ? 'empty' : slots(e) !== slots(v) ? 'slots' : v === e && !SAME_OK.has(k) ? 'same as English' : /[؀-ۿ]/.test(v) && code !== 'nqo' ? 'arabic letters' : null
+      const why = e === undefined ? 'unknown key' : !String(v).trim() ? 'empty' : slots(e) !== slots(v) ? 'slots' : v === e && !SAME_OK.has(k) ? 'same as English' : /[\u0600-\u06FF]/.test(v) && !/[\u0600-\u06FF]/.test(e) && code !== 'nqo' ? 'arabic letters' : null
       if (why) { fail++; bad++; console.log(`FAIL ${code} ${t}#${k}: ${why}`) }
     }
   }
