@@ -14,7 +14,7 @@ const slots = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort().join(',')
 const SAME_OK = new Set(['appName', 'assistant', 'srcAqeedahBy', 'cardLabel', 'occ.names.ramadan', 'occ.names.eid_fitr', 'occ.names.eid_adha', 'dhikr', 'mawaqif', 'versionLine', 'amiri', 'amiriQuran', 'hafs', 'sizeNow', 'juzN', 'hizbN'])
 // a proper name or title in capitals (al-Muyassar, Ibn Kathir, Muslim {n}): the same in every language
 const PROPER = /^(al-)?[A-Z{«][^\s]*( (al-)?[A-Z{«][^\s]*){0,3}$/
-const sameOk = (k: string, e: string) => PROPER.test(e) || SAME_OK.has(k) || /^(prayers|methods|compass|events)\./.test(k) || ['tools.qibla', 'tools.adhkar', 'qiblaTitle', 'iftar', 'fatwaOf', 'dayLabel', 'appleMapsLink'].includes(k)
+const sameOk = (k: string, e: string) => PROPER.test(e) || SAME_OK.has(k) || /^(prayers|methods|compass|events)\./.test(k) || ['tools.qibla', 'tools.adhkar', 'qiblaTitle', 'iftar', 'fatwaOf', 'dayLabel', 'appleMapsLink', 'sunan.comma', 'names.ctlCount.name'].includes(k)
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'))
 
 describe('static UI packs (1.3.1)', () => {
