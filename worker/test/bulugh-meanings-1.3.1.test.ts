@@ -27,4 +27,12 @@ describe('Bulugh al-Maram (IslamHouse 255802), Persian', () => {
     const f = JSON.parse(fs.readFileSync(P('data/processed/bulugh-meanings/fa.json'), 'utf8')) as { rows: Record<string, { text: string; n: number }> }
     for (const r of sample.rows) expect(f.rows[r.id]).toEqual({ text: r.text, n: r.n })
   })
+  it('is wired on the hadith page after Riyad al-Salihin, with the same credit', () => {
+    const page = fs.readFileSync(P('web/src/v2/hadith/HadithPage.tsx'), 'utf8')
+    expect(page).toContain("from './bulugh-meanings'")
+    expect(page).toContain('riyadRow(riyad, ar.id) || !bulugh ? riyad : bulugh')
+    const hook = fs.readFileSync(P('web/src/v2/hadith/bulugh-meanings.tsx'), 'utf8')
+    expect(hook).toContain('data/processed/bulugh-meanings/*.json')
+    expect(hook).toContain("content === 'ar'")
+  })
 })
