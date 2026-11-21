@@ -855,9 +855,13 @@
   color: #f3ead6;
   font-weight: 700;
 }
-:root[data-look='sky'] .v2-nav a:not([aria-current='page']) svg,
-:root[data-look='drawn'] .v2-nav a:not([aria-current='page']) svg {
+:root[data-look='sky'] .v2-nav a svg,
+:root[data-look='drawn'] .v2-nav a svg {
   display: none;
+}
+:root[data-look='sky'] .v2-nav a[aria-current='page'] svg,
+:root[data-look='drawn'] .v2-nav a[aria-current='page'] svg {
+  display: block;
 }
 
 /* ---- the foot (decision 265 (أ) §10): build.py's line, 13 px in #5f5242 on the day's page (the instruments' light ink

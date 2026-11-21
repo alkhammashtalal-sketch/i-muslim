@@ -133,6 +133,7 @@
 [data-testid='home-look-settings'] .v2-set-group {
   container-type: inline-size;
 }
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- where it is not read (WebView 74, Safari 15) the looks stay three to a row, as before */
 @container (max-width: 16rem) {
   .v2-looks {
     grid-template-columns: repeat(2, minmax(0, 1fr));
