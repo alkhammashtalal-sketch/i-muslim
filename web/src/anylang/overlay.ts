@@ -13,6 +13,8 @@ import { layoutOf, rootAttrs, type Layout } from './layout'
 import { ANYLANG_AR, ANYLANG_EN, ANYLANG_TABLE_ID, type AnyKey } from './strings'
 import { registerStored } from './ui-pack'
 import { readyUi } from './ready-ui'
+import { hasStaticUi, usesEnglishUi } from '../../../shared/static-ui'
+import { loadStaticUi } from './static-ui'
 
 /** The world language chosen, if any (a code no longer listed is dropped). */
 export const worldOf = (code: unknown): WorldLang | null => (isWorldLang(code) ? worldLang(code)! : null)
@@ -21,19 +23,20 @@ export const worldOf = (code: unknown): WorldLang | null => (isWorldLang(code) ?
  *  interface (add-on 0072-add216 §1) is English's own: no strings, digits or layout of its own. */
 export function activateWorld(code: string | null): Layout | null {
   const w = worldOf(code)
-  if (!w || (isEnglishUi(w.code) && !readyUi(w.code))) {
+  if (!w || (usesEnglishUi(w.code) && !readyUi(w.code))) {
     setOverlay(null)
     setWorldDigits(null)
     return null
   }
   // one of the 16 whose interface the app carries (ready-ui.ts, release 1.3.1): its own digits and strings, from the file
-  if (isEnglishUi(w.code)) {
+  if (isEnglishUi(w.code) && readyUi(w.code)) {
     setWorldDigits({ tag: w.tag, numbering: w.numbering })
     setOverlay(w.code)
     return layoutOf(w)
   }
   // its digits with its strings: from the start when some of its interface is stored, else once a part arrives (App)
-  setWorldDigits(registerStored(w.code) ? { tag: w.tag, numbering: w.numbering } : null)
+  if (hasStaticUi(w.code)) void loadStaticUi(w.code)
+  setWorldDigits(registerStored(w.code) || hasStaticUi(w.code) ? { tag: w.tag, numbering: w.numbering } : null)
   setOverlay(w.code)
   return layoutOf(w)
 }
