@@ -165,6 +165,567 @@
    "reviewer": null
   },
   {
+   "id": "quran:17:14",
+   "ar": "يقال له: اقرأ كتاب أعمالك، فيقرأ، وإن لم يكن يعرف القراءة في الدنيا، تكفيك نفسك اليوم محصية عليك عملك، فتعرف ما عليها من جزاء. وهذا من أعظم العدل والإنصاف أن يقال للعبد: حاسِبْ نفسك، كفى بها حسيبًا عليك.",
+   "sentences": [
+    "Ana ce masa: Karanta littafin ayyukanka, sai ya karanta, ko da bai san karatu ba a dũniya; ranar nan ranka ya isa lissafi a kanka da aikinka, sai ka san abin da yake gare shi na sakamako.",
+    "Kuma wannan yana daga mafi girman adalci da gaskiya a ce wa bãwa: Yi wa kanka lissafi, ranka ya isa lissafi a kanka."
+   ],
+   "text": "Ana ce masa: Karanta littafin ayyukanka, sai ya karanta, ko da bai san karatu ba a dũniya; ranar nan ranka ya isa lissafi a kanka da aikinka, sai ka san abin da yake gare shi na sakamako. Kuma wannan yana daga mafi girman adalci da gaskiya a ce wa bãwa: Yi wa kanka lissafi, ranka ya isa lissafi a kanka.",
+   "backSentences": [
+    "It is said to him: read the book of your deeds, and he reads, even if he did not know reading in the world; your own self suffices today as a reckoner against you of your deed, so you know what is due upon it of recompense.",
+    "And this is among the greatest of justice and fairness, that it is said to the servant: take account of yourself, your own self suffices as a reckoner against you."
+   ],
+   "backTranslation": "It is said to him: read the book of your deeds, and he reads, even if he did not know reading in the world; your own self suffices today as a reckoner against you of your deed, so you know what is due upon it of recompense. And this is among the greatest of justice and fairness, that it is said to the servant: take account of yourself, your own self suffices as a reckoner against you.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:15",
+   "ar": "من اهتدى فاتبع طريق الحق فإنما يعود ثواب ذلك عليه وحده، ومن حاد واتبع طريق الباطل فإنما يعود عقاب ذلك عليه وحده، ولا تحمل نفس مذنبة إثم نفس مذنبة أخرى. ولا يعذب الله أحدًا إلا بعد إقامة الحجة عليه بإرسال الرسل وإنزال الكتب.",
+   "sentences": [
+    "Wanda ya shiriya, ya bi hanyar gaskiya, to, lãdarsa tanã komãwa gare shi kaɗai; wanda kuma ya kauce, ya bi hanyar ƙarya, to, azãbarsa tanã komãwa gare shi kaɗai; kuma rai mai zunubi bã ya ɗaukar laifin wani rai mai zunubi.",
+    "Kuma Allah bã Ya azabtar da kõwa sai bayan tabbatar da hujja a kansa da aikõwar Manzanni da saukar da littattafai."
+   ],
+   "text": "Wanda ya shiriya, ya bi hanyar gaskiya, to, lãdarsa tanã komãwa gare shi kaɗai; wanda kuma ya kauce, ya bi hanyar ƙarya, to, azãbarsa tanã komãwa gare shi kaɗai; kuma rai mai zunubi bã ya ɗaukar laifin wani rai mai zunubi. Kuma Allah bã Ya azabtar da kõwa sai bayan tabbatar da hujja a kansa da aikõwar Manzanni da saukar da littattafai.",
+   "backSentences": [
+    "Whoever is guided and follows the way of truth, its reward returns to him alone; and whoever deviates and follows the way of falsehood, its punishment returns to him alone; and no sinful soul bears the burden of another sinful soul.",
+    "And Allah punishes no one except after the proof is established against him by sending messengers and sending down books."
+   ],
+   "backTranslation": "Whoever is guided and follows the way of truth, its reward returns to him alone; and whoever deviates and follows the way of falsehood, its punishment returns to him alone; and no sinful soul bears the burden of another sinful soul. And Allah punishes no one except after the proof is established against him by sending messengers and sending down books.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:16",
+   "ar": "وإذا أردنا إهلاك أهل قرية لظلمهم أَمَرْنا مترفيهم بطاعة الله وتوحيده وتصديق رسله، وغيرهم تبع لهم، فعصَوا أمر ربهم وكذَّبوا رسله، فحقَّ عليهم القول بالعذاب الذي لا مردَّ له، فاستأصلناهم بالهلاك التام.",
+   "sentences": [
+    "Kuma idan Mun yi nufin halaka mazaunan wani gari saboda zãluncinsu, sai Mu umurci mawadatansu da biyayya ga Allah da tauhidinSa da gaskata Manzanninsa, sauran kuma mabiya ne gare su, sai suka saɓa wa umurnin Ubangijinsu suka ƙaryata Manzanninsa, sai maganar azãba ta wajaba a kansu wadda bã ta da mai mayar da ita, sai Muka tumɓuke su da halaka ta cikakke."
+   ],
+   "text": "Kuma idan Mun yi nufin halaka mazaunan wani gari saboda zãluncinsu, sai Mu umurci mawadatansu da biyayya ga Allah da tauhidinSa da gaskata Manzanninsa, sauran kuma mabiya ne gare su, sai suka saɓa wa umurnin Ubangijinsu suka ƙaryata Manzanninsa, sai maganar azãba ta wajaba a kansu wadda bã ta da mai mayar da ita, sai Muka tumɓuke su da halaka ta cikakke.",
+   "backSentences": [
+    "And when We intend to destroy the inhabitants of a town because of their wrongdoing, We command its affluent ones to obey Allah and His oneness and to believe His messengers, and the rest are followers of them, so they disobeyed the command of their Lord and denied His messengers, so the word of punishment became due upon them that has none to turn it back, so We uprooted them with total destruction."
+   ],
+   "backTranslation": "And when We intend to destroy the inhabitants of a town because of their wrongdoing, We command its affluent ones to obey Allah and His oneness and to believe His messengers, and the rest are followers of them, so they disobeyed the command of their Lord and denied His messengers, so the word of punishment became due upon them that has none to turn it back, so We uprooted them with total destruction.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:17",
+   "ar": "وكثيرا أهلكنا من الأمم المكذبة رسلها مِن بعد نبي الله نوح. وكفى بربك -أيها الرسول- أنه عالم بجميع أعمال عباده، لا تخفى عليه خافية.",
+   "sentences": [
+    "Kuma Mun halaka da yawa daga al'ummomi masu ƙaryata Manzanninsu daga bayan Annabin Allah Nũhu.",
+    "Kuma Ubangijinka – yã kai Manzo – ya isa ya zama Masani ga dukan ayyukan bãyinSa, bãbu abin da yake ɓoyuwa a gare Shi."
+   ],
+   "text": "Kuma Mun halaka da yawa daga al'ummomi masu ƙaryata Manzanninsu daga bayan Annabin Allah Nũhu. Kuma Ubangijinka – yã kai Manzo – ya isa ya zama Masani ga dukan ayyukan bãyinSa, bãbu abin da yake ɓoyuwa a gare Shi.",
+   "backSentences": [
+    "And We destroyed many of the nations that denied their messengers after the Prophet of Allah Noah.",
+    "And your Lord – O Messenger – suffices as One who knows all the deeds of His servants; nothing is hidden from Him."
+   ],
+   "backTranslation": "And We destroyed many of the nations that denied their messengers after the Prophet of Allah Noah. And your Lord – O Messenger – suffices as One who knows all the deeds of His servants; nothing is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:18",
+   "ar": "من كان طلبه الدنيا العاجلة، وسعى لها وحدها، ولم يصدِّق بالآخرة، ولم يعمل لها، عجَّل الله له فيها ما يشاؤه اللّه ويريده مما كتبه له في اللوح المحفوظ، ثم يجعل الله له في الآخرة جهنم، يدخلها ملومًا مطرودًا من رحمته عز وجل؛ وذلك بسبب إرادته الدنيا وسعيه لها دون الآخرة.",
+   "sentences": [
+    "Wanda neman sa dũniya ta gaggawa ce, ya yi ƙoƙari gare ta kaɗai, bai kuma gaskata Lãhira ba, bai yi aiki dominta ba, Allah Yanã gaggauta masa a cikinta abin da Allah Yake so, Yake nufi, daga abin da Ya rubuta masa a cikin Allo Kãre, sa'an nan Allah Ya sanya masa Jahannama a Lãhira, ya shige ta yanã abin zargi, abin kora daga rahamarSa mai girma da ɗaukaka;",
+    "Kuma wannan saboda nufinsa da dũniya da ƙoƙarinsa gare ta, bã Lãhira ba."
+   ],
+   "text": "Wanda neman sa dũniya ta gaggawa ce, ya yi ƙoƙari gare ta kaɗai, bai kuma gaskata Lãhira ba, bai yi aiki dominta ba, Allah Yanã gaggauta masa a cikinta abin da Allah Yake so, Yake nufi, daga abin da Ya rubuta masa a cikin Allo Kãre, sa'an nan Allah Ya sanya masa Jahannama a Lãhira, ya shige ta yanã abin zargi, abin kora daga rahamarSa mai girma da ɗaukaka; Kuma wannan saboda nufinsa da dũniya da ƙoƙarinsa gare ta, bã Lãhira ba.",
+   "backSentences": [
+    "Whoever's seeking is the hasty world, and strives for it alone, and does not believe in the Hereafter nor works for it, Allah hastens for him in it what Allah wills and intends of what He has written for him in the Preserved Tablet, then Allah makes for him Hell in the Hereafter, which he enters blameworthy, driven away from His mercy, the Mighty and Exalted;",
+    "And this is because of his intending the world and his striving for it, not the Hereafter."
+   ],
+   "backTranslation": "Whoever's seeking is the hasty world, and strives for it alone, and does not believe in the Hereafter nor works for it, Allah hastens for him in it what Allah wills and intends of what He has written for him in the Preserved Tablet, then Allah makes for him Hell in the Hereafter, which he enters blameworthy, driven away from His mercy, the Mighty and Exalted; And this is because of his intending the world and his striving for it, not the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:19",
+   "ar": "ومَن قصد بعمله الصالح ثواب الدار الآخرة الباقية، وسعى لها بطاعة الله تعالى، وهو مؤمن بالله وثوابه وعظيم جزائه، فأولئك كان عملهم مقبولا مُدَّخرًا لهم عند ربهم، وسيثابون عليه.",
+   "sentences": [
+    "Wanda kuma ya yi nufi da aikinsa na gari lãdar Lãhira mai wanzuwa, ya yi ƙoƙari gare ta da biyayya ga Allah Maɗaukaki, alhãli yanã mai ĩmãni da Allah da lãdarSa da girman sakamakonSa, to, waɗannan aikinsu ya kasance abin karɓa, abin ajiyewa a gare su a wurin Ubangijinsu, kuma za a saka musu da shi."
+   ],
+   "text": "Wanda kuma ya yi nufi da aikinsa na gari lãdar Lãhira mai wanzuwa, ya yi ƙoƙari gare ta da biyayya ga Allah Maɗaukaki, alhãli yanã mai ĩmãni da Allah da lãdarSa da girman sakamakonSa, to, waɗannan aikinsu ya kasance abin karɓa, abin ajiyewa a gare su a wurin Ubangijinsu, kuma za a saka musu da shi.",
+   "backSentences": [
+    "And whoever intends by his righteous deed the reward of the lasting Hereafter, and strives for it by obedience to Allah the Exalted, while he is a believer in Allah and His reward and the greatness of His recompense, those, their deed is accepted, stored for them with their Lord, and they will be rewarded for it."
+   ],
+   "backTranslation": "And whoever intends by his righteous deed the reward of the lasting Hereafter, and strives for it by obedience to Allah the Exalted, while he is a believer in Allah and His reward and the greatness of His recompense, those, their deed is accepted, stored for them with their Lord, and they will be rewarded for it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:20",
+   "ar": "كل فريق من العاملين للدنيا الفانية، والعاملين للآخرة الباقية نزيده مِن رزقنا، فنرزق المؤمنين والكافرين في الدنيا؛ فإن الرزق مِن عطاء ربك تفضلا منه، وما كان عطاء ربك ممنوعا من أحد مؤمنًا كان أم كافرًا.",
+   "sentences": [
+    "Kõwane ɓangare daga masu aiki dominsa dũniya mai ƙarewa, da masu aiki domin Lãhira mai wanzuwa, Munã ƙara musu daga arzikinMu, sai Mu azurta mũminai da kãfirai a dũniya;",
+    "domin arziki yanã daga kyautar Ubangijinka, falala ce daga gare Shi, kuma kyautar Ubangijinka bã a hana ta ga kõwa, ya zama mũmini ko kãfiri."
+   ],
+   "text": "Kõwane ɓangare daga masu aiki dominsa dũniya mai ƙarewa, da masu aiki domin Lãhira mai wanzuwa, Munã ƙara musu daga arzikinMu, sai Mu azurta mũminai da kãfirai a dũniya; domin arziki yanã daga kyautar Ubangijinka, falala ce daga gare Shi, kuma kyautar Ubangijinka bã a hana ta ga kõwa, ya zama mũmini ko kãfiri.",
+   "backSentences": [
+    "Each group, of those working for the perishing world and those working for the lasting Hereafter, We increase from Our provision, so We provide for believers and disbelievers in the world;",
+    "for provision is from the gift of your Lord, a bounty from Him, and the gift of your Lord is withheld from none, whether he is a believer or a disbeliever."
+   ],
+   "backTranslation": "Each group, of those working for the perishing world and those working for the lasting Hereafter, We increase from Our provision, so We provide for believers and disbelievers in the world; for provision is from the gift of your Lord, a bounty from Him, and the gift of your Lord is withheld from none, whether he is a believer or a disbeliever.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.kuffar",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:21",
+   "ar": "تأمل -أيها الرسول- في كيفية تفضيل الله بعض الناس على بعض في الدنيا في الرزق والعمل، ولَلآخرة أكبرُ درجات للمؤمنين وأكبر تفضيلا.",
+   "sentences": [
+    "Yi tunãni – yã kai Manzo – a kan yadda Allah Ya fifita sãshen mutãne a kan sãshe a dũniya a cikin arziki da aiki, kuma lalle Lãhira ita ce mafi girma a darajõji ga mũminai, kuma mafi girma a falala."
+   ],
+   "text": "Yi tunãni – yã kai Manzo – a kan yadda Allah Ya fifita sãshen mutãne a kan sãshe a dũniya a cikin arziki da aiki, kuma lalle Lãhira ita ce mafi girma a darajõji ga mũminai, kuma mafi girma a falala.",
+   "backSentences": [
+    "Reflect – O Messenger – on how Allah has favoured some people over others in the world in provision and work, and the Hereafter is greater in ranks for the believers and greater in favour."
+   ],
+   "backTranslation": "Reflect – O Messenger – on how Allah has favoured some people over others in the world in provision and work, and the Hereafter is greater in ranks for the believers and greater in favour.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:22",
+   "ar": "لا تجعل -أيها الإنسان- مع الله شريكًا له في عبادته، فتبوء بالمذمة والخِذْلان.",
+   "sentences": [
+    "Kada ka sanya – yã kai mutum – abõkin tãrayya ga Allah a cikin bautarSa, sai ka koma abin zargi, abin ƙasƙantãwa."
+   ],
+   "text": "Kada ka sanya – yã kai mutum – abõkin tãrayya ga Allah a cikin bautarSa, sai ka koma abin zargi, abin ƙasƙantãwa.",
+   "backSentences": [
+    "Do not set – O human – a partner with Allah in His worship, for you will end up blameworthy and forsaken."
+   ],
+   "backTranslation": "Do not set – O human – a partner with Allah in His worship, for you will end up blameworthy and forsaken.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:23",
+   "ar": "وأَمَر ربك -أيها الإنسان- وألزم وأوجب أن يفرد سبحانه وتعالى وحده بالعبادة، وأمر بالإحسان إلى الأب والأم، وبخاصة حالةُ الشيخوخة، فلا تضجر ولا تستثقل شيئًا تراه من أحدهما أو منهما، ولا تسمعهما قولا سيئًا، حتى ولا التأفيف الذي هو أدنى مراتب القول السيئ، ولا يصدر منك إليهما فعل قبيح، ولكن ارفق بهما، وقل لهما -دائما- قولا لينًا لطيفًا.",
+   "sentences": [
+    "Kuma Ubangijinka – yã kai mutum – Ya umurta, Ya wajabta, Ya tabbatar da cewa a kaɗaita Shi, Mai tsarki, Maɗaukaki, shi kaɗai da bauta, kuma Ya yi umurni da kyautatãwa ga uba da uwa, musamman a halin tsufa, saboda haka kada ka yi gunaguni kuma kada ka ji wani abu nauyi daga abin da kake gani daga ɗayansu ko daga dukansu, kuma kada ka saurara musu magana mummuna, har ma da furta «uf», wanda yake mafi ƙarancin mataki na mummunar magana, kuma kada wani mummunan aiki ya fito daga gare ka zuwa gare su, sai dai ka yi musu tausayi, kuma ka riƙa ce musu – kullum – magana mai taushi, mai dãɗi."
+   ],
+   "text": "Kuma Ubangijinka – yã kai mutum – Ya umurta, Ya wajabta, Ya tabbatar da cewa a kaɗaita Shi, Mai tsarki, Maɗaukaki, shi kaɗai da bauta, kuma Ya yi umurni da kyautatãwa ga uba da uwa, musamman a halin tsufa, saboda haka kada ka yi gunaguni kuma kada ka ji wani abu nauyi daga abin da kake gani daga ɗayansu ko daga dukansu, kuma kada ka saurara musu magana mummuna, har ma da furta «uf», wanda yake mafi ƙarancin mataki na mummunar magana, kuma kada wani mummunan aiki ya fito daga gare ka zuwa gare su, sai dai ka yi musu tausayi, kuma ka riƙa ce musu – kullum – magana mai taushi, mai dãɗi.",
+   "backSentences": [
+    "And your Lord – O human – commanded, obligated and established that He, the Glorified, the Exalted, be singled out alone with worship, and commanded kindness to father and mother, especially in old age, so do not grumble and do not find burdensome anything you see from one of them or both, and do not make them hear a bad word, not even saying \"uff\", which is the lowest level of bad speech, and let no ugly act come from you to them, but be gentle with them, and always say to them gentle, kind speech."
+   ],
+   "backTranslation": "And your Lord – O human – commanded, obligated and established that He, the Glorified, the Exalted, be singled out alone with worship, and commanded kindness to father and mother, especially in old age, so do not grumble and do not find burdensome anything you see from one of them or both, and do not make them hear a bad word, not even saying \"uff\", which is the lowest level of bad speech, and let no ugly act come from you to them, but be gentle with them, and always say to them gentle, kind speech.",
+   "glossaryTerms": [
+    "m.ibadah",
+    "m.rabb",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:24",
+   "ar": "وكُنْ لأمك وأبيك ذليلا متواضعًا رحمة بهما، واطلب من ربك أن يرحمهما برحمته الواسعة أحياءً وأمواتًا، كما صبرا على تربيتك طفلا ضعيف الحول والقوة.",
+   "sentences": [
+    "Kuma ka zama ƙasƙantacce mai kaskar da kai ga uwarka da babanka saboda tausayi gare su, kuma ka roƙi Ubangijinka Ya yi musu rahama da rahamarSa mai yawa, a rayayyu da matattu, kamar yadda suka yi haƙuri wajen rainonka kana yaro rarrauna, mai ƙarancin ƙarfi da iko."
+   ],
+   "text": "Kuma ka zama ƙasƙantacce mai kaskar da kai ga uwarka da babanka saboda tausayi gare su, kuma ka roƙi Ubangijinka Ya yi musu rahama da rahamarSa mai yawa, a rayayyu da matattu, kamar yadda suka yi haƙuri wajen rainonka kana yaro rarrauna, mai ƙarancin ƙarfi da iko.",
+   "backSentences": [
+    "And be humble and lowly to your mother and your father out of mercy for them, and ask your Lord to have mercy on them with His vast mercy, living and dead, as they were patient in raising you as a weak child, with little strength and power."
+   ],
+   "backTranslation": "And be humble and lowly to your mother and your father out of mercy for them, and ask your Lord to have mercy on them with His vast mercy, living and dead, as they were patient in raising you as a weak child, with little strength and power.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:25",
+   "ar": "ربكم -أيها الناس- أعلم بما في ضمائركم من خير وشر. إن تكن إرادتكم ومقاصدكم مرضاة الله وما يقربكم إليه، فإنه كان -سبحانه- للراجعين إليه في جميع الأوقات غفورًا، فمَن عَلِمَ الله أنه ليس في قلبه إلا الإنابة إليه ومحبته، فإنه يعفو عنه، ويغفر له ما يعرض من صغائر الذنوب، مما هو من مقتضى الطبائع البشرية.",
+   "sentences": [
+    "Ubangijinku – yã ku mutãne – Shi ne Mafi sani ga abin da yake a cikin zukatanku na alheri da sharri.",
+    "Idan nufinku da manufofinku sun kasance neman yardar Allah da abin da yake kusantar da ku zuwa gare Shi, to, lalle Shi – Mai tsarki – Ya kasance Mai gafara ga masu komawa zuwa gare Shi a dukan lõkuta; wanda Allah ya san cewa bãbu a cikin zuciyarsa sai komawa zuwa gare Shi da sõyayyarSa, to, lalle Yanã yi masa afuwa, Yanã gafarta masa abin da ya fita daga ƙananan zunubai, wanda yake daga abin da halayen mutum suke buƙata."
+   ],
+   "text": "Ubangijinku – yã ku mutãne – Shi ne Mafi sani ga abin da yake a cikin zukatanku na alheri da sharri. Idan nufinku da manufofinku sun kasance neman yardar Allah da abin da yake kusantar da ku zuwa gare Shi, to, lalle Shi – Mai tsarki – Ya kasance Mai gafara ga masu komawa zuwa gare Shi a dukan lõkuta; wanda Allah ya san cewa bãbu a cikin zuciyarsa sai komawa zuwa gare Shi da sõyayyarSa, to, lalle Yanã yi masa afuwa, Yanã gafarta masa abin da ya fita daga ƙananan zunubai, wanda yake daga abin da halayen mutum suke buƙata.",
+   "backSentences": [
+    "Your Lord – O people – is the Most Knowing of what is in your hearts of good and evil.",
+    "If your intentions and aims are seeking the pleasure of Allah and what brings you near to Him, then indeed He – the Glorified – is Forgiving to those who return to Him at all times; whoever Allah knows has in his heart only turning to Him and love of Him, He pardons him and forgives him what befalls of minor sins, which is from what human nature requires."
+   ],
+   "backTranslation": "Your Lord – O people – is the Most Knowing of what is in your hearts of good and evil. If your intentions and aims are seeking the pleasure of Allah and what brings you near to Him, then indeed He – the Glorified – is Forgiving to those who return to Him at all times; whoever Allah knows has in his heart only turning to Him and love of Him, He pardons him and forgives him what befalls of minor sins, which is from what human nature requires.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:27",
+   "ar": "إن المسرفين والمنفقين أموالهم في معاصي الله هم أشباه الشياطين في الشر والفساد والمعصية، وكان الشيطان كثير الكفران شديدَ الجحود لنعمة ربه.",
+   "sentences": [
+    "Lalle masu almubazzaranci da waɗanda suke ɓãta dũkiyarsu a cikin sãɓon Allah, su ne kamar Shaiɗanu a cikin sharri da ɓarna da sãɓo, kuma Shaiɗan ya kasance mai yawan butulcewa, mai tsananin musãntawa ga ni'imar Ubangijinsa."
+   ],
+   "text": "Lalle masu almubazzaranci da waɗanda suke ɓãta dũkiyarsu a cikin sãɓon Allah, su ne kamar Shaiɗanu a cikin sharri da ɓarna da sãɓo, kuma Shaiɗan ya kasance mai yawan butulcewa, mai tsananin musãntawa ga ni'imar Ubangijinsa.",
+   "backSentences": [
+    "Indeed the wasteful and those who spend their wealth in disobedience to Allah are like the devils in evil, corruption and disobedience, and Satan was very ungrateful, severely denying the blessing of his Lord."
+   ],
+   "backTranslation": "Indeed the wasteful and those who spend their wealth in disobedience to Allah are like the devils in evil, corruption and disobedience, and Satan was very ungrateful, severely denying the blessing of his Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:28",
+   "ar": "وإن أعرضت عن إعطاء هؤلاء الذين أُمِرْت بإعطائهم؛ لعدم وجود ما تعطيهم منه طلبًا لرزق تنتظره من عند ربك، فقل لهم قولا ليِّنًا لطيفًا، كالدعاء لهم بالغنى وسعة الرزق، وعِدْهم بأن الله إذا أيسر من فضله رزقًا أنك تعطيهم منه.",
+   "sentences": [
+    "Kuma idan ka kauce daga bai wa waɗannan waɗanda aka umurce ka da ka bã su;",
+    "saboda rashin samun abin da za ka ba su daga gare shi, kanã neman arziƙin da kake jira daga wurin Ubangijinka, to, ka ce musu magana mai taushi, mai dãɗi, kamar addu'a a gare su da wadata da yalwar arziki, kuma ka yi musu alkawarin cewa idan Allah Ya sauƙaƙa arziki daga falalarSa, za ka ba su daga gare shi."
+   ],
+   "text": "Kuma idan ka kauce daga bai wa waɗannan waɗanda aka umurce ka da ka bã su; saboda rashin samun abin da za ka ba su daga gare shi, kanã neman arziƙin da kake jira daga wurin Ubangijinka, to, ka ce musu magana mai taushi, mai dãɗi, kamar addu'a a gare su da wadata da yalwar arziki, kuma ka yi musu alkawarin cewa idan Allah Ya sauƙaƙa arziki daga falalarSa, za ka ba su daga gare shi.",
+   "backSentences": [
+    "And if you turn away from giving these whom you were commanded to give;",
+    "because of having nothing to give them from, seeking a provision you await from your Lord, then say to them gentle, kind speech, such as supplicating for them with wealth and abundant provision, and promise them that if Allah eases provision from His bounty, you will give them from it."
+   ],
+   "backTranslation": "And if you turn away from giving these whom you were commanded to give; because of having nothing to give them from, seeking a provision you await from your Lord, then say to them gentle, kind speech, such as supplicating for them with wealth and abundant provision, and promise them that if Allah eases provision from His bounty, you will give them from it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:30",
+   "ar": "إن ربك يوسِّع الرزق على بعض الناس، ويضيِّقه على بعضهم، وَفْق علمه وحكمته سبحانه وتعالى. إنه هو المطَّلِع على خفايا عباده، لا يغيب عن علمه شيء من أحوالهم.",
+   "sentences": [
+    "Lalle Ubangijinka Yanã yalwata arziki ga sãshen mutãne, Yanã kuma kuntata shi ga sãshensu, bisa ga saninSa da hikimarSa, Mai tsarki, Maɗaukaki.",
+    "Lalle Shi ne Mai sanin ɓõyayyun al'amuran bãyinSa, bãbu abin da yake ɓacewa daga saninSa na halin da suke ciki."
+   ],
+   "text": "Lalle Ubangijinka Yanã yalwata arziki ga sãshen mutãne, Yanã kuma kuntata shi ga sãshensu, bisa ga saninSa da hikimarSa, Mai tsarki, Maɗaukaki. Lalle Shi ne Mai sanin ɓõyayyun al'amuran bãyinSa, bãbu abin da yake ɓacewa daga saninSa na halin da suke ciki.",
+   "backSentences": [
+    "Indeed your Lord expands provision for some people and restricts it for others, according to His knowledge and wisdom, the Glorified, the Exalted.",
+    "Indeed He is the One who knows the hidden affairs of His servants; nothing of their condition is lost from His knowledge."
+   ],
+   "backTranslation": "Indeed your Lord expands provision for some people and restricts it for others, according to His knowledge and wisdom, the Glorified, the Exalted. Indeed He is the One who knows the hidden affairs of His servants; nothing of their condition is lost from His knowledge.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:31",
+   "ar": "وإذا علمتم أن الرزق بيد الله سبحانه فلا تقتلوا -أيها الناس- أولادكم خوفًا من الفقر؛ فإنه -سبحانه- هو الرزاق لعباده، يرزق الأبناء كما يرزق الآباء، إنَّ قَتْلَ الأولاد ذنب عظيم.",
+   "sentences": [
+    "Kuma idan kun san cewa arziki yanã hannun Allah, Mai tsarki, to, kada ku kashe – yã ku mutãne – ƴaƴanku don tsõron talauci;",
+    "domin Shi – Mai tsarki – ne Mai azurta bãyinSa, Yanã azurta ƴaƴa kamar yadda Yake azurta iyãye, lalle kashe ƴaƴa babban zunubi ne."
+   ],
+   "text": "Kuma idan kun san cewa arziki yanã hannun Allah, Mai tsarki, to, kada ku kashe – yã ku mutãne – ƴaƴanku don tsõron talauci; domin Shi – Mai tsarki – ne Mai azurta bãyinSa, Yanã azurta ƴaƴa kamar yadda Yake azurta iyãye, lalle kashe ƴaƴa babban zunubi ne.",
+   "backSentences": [
+    "And if you know that provision is in the hand of Allah, the Glorified, then do not kill – O people – your children for fear of poverty;",
+    "for He – the Glorified – is the Provider for His servants, He provides for children as He provides for parents; indeed killing children is a great sin."
+   ],
+   "backTranslation": "And if you know that provision is in the hand of Allah, the Glorified, then do not kill – O people – your children for fear of poverty; for He – the Glorified – is the Provider for His servants, He provides for children as He provides for parents; indeed killing children is a great sin.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:32",
+   "ar": "ولا تقربوا الزنى ودواعيه؛ كي لا تقعوا فيه، إنه كان فعلا بالغ القبح، وبئس الطريق طريقه.",
+   "sentences": [
+    "Kuma kada ku kusanci zina da abubuwan da suke kaiwa zuwa gare ta;",
+    "don kada ku fãɗa a cikinta, lalle ita ta kasance aiki mai tsananin muni, kuma hanyarta ta munana."
+   ],
+   "text": "Kuma kada ku kusanci zina da abubuwan da suke kaiwa zuwa gare ta; don kada ku fãɗa a cikinta, lalle ita ta kasance aiki mai tsananin muni, kuma hanyarta ta munana.",
+   "backSentences": [
+    "And do not approach adultery and what leads to it;",
+    "so that you do not fall into it; indeed it was an extremely ugly act, and its way is evil."
+   ],
+   "backTranslation": "And do not approach adultery and what leads to it; so that you do not fall into it; indeed it was an extremely ugly act, and its way is evil.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:33",
+   "ar": "ولا تقتلوا النفس التي حرم الله قَتْلها إلا بالحق الشرعي كالقصاص أو رجم الزاني المحصن أو قتل المرتد. ومن قُتِل بغير حق شرعي فقد جعلنا لولي أمره مِن وارث أو حاكم حجة في طلب قَتْل قاتله أو الدية، ولا يصح لولي أمر المقتول أن يجاوز حدَّ الله في القصاص كأن يقتل بالواحد اثنين أو جماعة، أو يُمَثِّل بالقاتل، إن الله معين وليَّ المقتول على القاتل حتى يتمكن مِن قَتْله قصاصًا.",
+   "sentences": [
+    "“Kuma kada ku kashe rai wanda Allah Ya haramta fãce da haƙƙi” [Sũrar Al-Isrã' 17:33, ma'anar Alƙur'ãni ta Gummi], wato sai da hakki na shari'a kamar ƙisãsi ko jifan mazinãci mai aure ko kashe mai ridda.",
+    "Kuma wanda aka kashe shi bã da hakki na shari'a ba, to, haƙĩƙa Mun sanya wa waliyyinsa, na magãdi ko mai mulki, hujja a neman kashe mai kashe shi ko diyya, kuma bã ya halatta ga waliyyin wanda aka kashe ya wuce iyakar Allah a cikin ƙisãsi kamar ya kashe biyu ko jama'a a kan ɗaya, ko ya yi wa mai kisa mãsha, lalle Allah Yanã taimakon waliyyin wanda aka kashe a kan mai kisa har ya sãmi ikon kashe shi ƙisãsi."
+   ],
+   "text": "“Kuma kada ku kashe rai wanda Allah Ya haramta fãce da haƙƙi” [Sũrar Al-Isrã' 17:33, ma'anar Alƙur'ãni ta Gummi], wato sai da hakki na shari'a kamar ƙisãsi ko jifan mazinãci mai aure ko kashe mai ridda. Kuma wanda aka kashe shi bã da hakki na shari'a ba, to, haƙĩƙa Mun sanya wa waliyyinsa, na magãdi ko mai mulki, hujja a neman kashe mai kashe shi ko diyya, kuma bã ya halatta ga waliyyin wanda aka kashe ya wuce iyakar Allah a cikin ƙisãsi kamar ya kashe biyu ko jama'a a kan ɗaya, ko ya yi wa mai kisa mãsha, lalle Allah Yanã taimakon waliyyin wanda aka kashe a kan mai kisa har ya sãmi ikon kashe shi ƙisãsi.",
+   "backSentences": [
+    "\"And do not kill a soul that Allah has forbidden except with right\" [17:33, translation of the meanings by Gummi], that is, except with a legal right, such as retribution, or the stoning of the married adulterer, or the killing of the apostate.",
+    "And whoever is killed without a legal right, We have given his guardian, whether heir or ruler, a proof in seeking the killing of his killer or the blood-money, and it is not valid for the guardian of the killed to exceed the limit of Allah in retribution, such as killing two or a group for one, or mutilating the killer; indeed Allah helps the guardian of the killed against the killer until he is able to kill him in retribution."
+   ],
+   "backTranslation": "\"And do not kill a soul that Allah has forbidden except with right\" [17:33, translation of the meanings by Gummi], that is, except with a legal right, such as retribution, or the stoning of the married adulterer, or the killing of the apostate. And whoever is killed without a legal right, We have given his guardian, whether heir or ruler, a proof in seeking the killing of his killer or the blood-money, and it is not valid for the guardian of the killed to exceed the limit of Allah in retribution, such as killing two or a group for one, or mutilating the killer; indeed Allah helps the guardian of the killed against the killer until he is able to kill him in retribution.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "17:33",
+     "sura": 17,
+     "aya": 33,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma kada ku kashe rai wanda Allah Ya haramta fãce da haƙƙi",
+     "ar": "وَلَا تَقْتُلُوا النَّفْسَ الَّتِي حَرَّمَ اللَّهُ إِلَّا بِالْحَقِّ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:34",
+   "ar": "ولا تتصرَّفوا في أموال الأطفال الذين مات آباؤهم، وصاروا في كفالتكم، إلا بالطريقة التي هي أحسن لهم، وهي التثمير والتنمية، حتى يبلغ الطفل اليتيم سنَّ البلوغ، وحسن التصرف في المال، وأتموا الوفاء بكل عهد التزمتم به. إن العهد يسأل الله عنه صاحبه يوم القيامة، فيثيبه إذا أتمه ووفَّاه، ويعاقبه إذا خان فيه.",
+   "sentences": [
+    "Kuma kada ku yi tasarrufi a cikin dũkiyar yara waɗanda ubanninsu suka mutu, suka kasance a cikin rainonku, sai da hanyar da take mafi kyau a gare su, ita ce haɓaka da ƙaruwa, har yaro maraya ya kai shekarun balaga da kyautata tasarrufi a cikin dũkiya, kuma ku cika dukan alkawarin da kuka riƙe.",
+    "Lalle alkawari Allah Yanã tambayar mai shi a kansa a Ranar Ƙiyãma, sai Ya saka masa idan ya cika shi, Ya kuma azabtar da shi idan ya ci amãna a cikinsa."
+   ],
+   "text": "Kuma kada ku yi tasarrufi a cikin dũkiyar yara waɗanda ubanninsu suka mutu, suka kasance a cikin rainonku, sai da hanyar da take mafi kyau a gare su, ita ce haɓaka da ƙaruwa, har yaro maraya ya kai shekarun balaga da kyautata tasarrufi a cikin dũkiya, kuma ku cika dukan alkawarin da kuka riƙe. Lalle alkawari Allah Yanã tambayar mai shi a kansa a Ranar Ƙiyãma, sai Ya saka masa idan ya cika shi, Ya kuma azabtar da shi idan ya ci amãna a cikinsa.",
+   "backSentences": [
+    "And do not deal with the wealth of children whose fathers died and who became in your care, except in the way that is best for them, which is investing and growing it, until the orphan child reaches the age of puberty and good handling of wealth, and fulfil every covenant you have undertaken.",
+    "Indeed Allah asks the one who made a covenant about it on the Day of Resurrection, then rewards him if he fulfilled it, and punishes him if he betrayed in it."
+   ],
+   "backTranslation": "And do not deal with the wealth of children whose fathers died and who became in your care, except in the way that is best for them, which is investing and growing it, until the orphan child reaches the age of puberty and good handling of wealth, and fulfil every covenant you have undertaken. Indeed Allah asks the one who made a covenant about it on the Day of Resurrection, then rewards him if he fulfilled it, and punishes him if he betrayed in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:35",
+   "ar": "وأتموا الكيل، ولا تنقصوه إذا كِلْتم لغيركم، وزِنوا بالميزان السوي، إن العدل في الكيل والوزن خير لكم في الدنيا، وأحسن عاقبة عند الله في الآخرة.",
+   "sentences": [
+    "Kuma ku cika mudu, kuma kada ku rage shi idan kun yi mudu wa waninku, kuma ku auna da ma'auni madaidaici, lalle adalci a cikin mudu da ma'auni ya fi alheri a gare ku a dũniya, kuma ya fi kyau a ƙarshe a wurin Allah a Lãhira."
+   ],
+   "text": "Kuma ku cika mudu, kuma kada ku rage shi idan kun yi mudu wa waninku, kuma ku auna da ma'auni madaidaici, lalle adalci a cikin mudu da ma'auni ya fi alheri a gare ku a dũniya, kuma ya fi kyau a ƙarshe a wurin Allah a Lãhira.",
+   "backSentences": [
+    "And fulfil the measure, and do not reduce it when you measure for others, and weigh with a straight scale; indeed justice in measure and weight is better for you in the world, and better in outcome with Allah in the Hereafter."
+   ],
+   "backTranslation": "And fulfil the measure, and do not reduce it when you measure for others, and weigh with a straight scale; indeed justice in measure and weight is better for you in the world, and better in outcome with Allah in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:36",
+   "ar": "ولا تتبع -أيها الإنسان- ما لا تعلم، بل تأكَّد وتثبَّت. إن الإنسان مسؤول عما استعمَل فيه سمعه وبصره وفؤاده، فإذا استعمَلها في الخير نال الثواب، وإذا استعملها في الشر نال العقاب.",
+   "sentences": [
+    "Kuma kada ka bi – yã kai mutum – abin da ba ka da sani a kansa, sai dai ka tabbatar, ka kuma yi lũra.",
+    "Lalle mutum anã tambayar sa a kan abin da ya yi amfani da jinsa da ganinsa da zuciyarsa, idan ya yi amfani da su a cikin alheri ya sãmi lãdã, idan kuma ya yi amfani da su a cikin sharri ya sãmi azãba."
+   ],
+   "text": "Kuma kada ka bi – yã kai mutum – abin da ba ka da sani a kansa, sai dai ka tabbatar, ka kuma yi lũra. Lalle mutum anã tambayar sa a kan abin da ya yi amfani da jinsa da ganinsa da zuciyarsa, idan ya yi amfani da su a cikin alheri ya sãmi lãdã, idan kuma ya yi amfani da su a cikin sharri ya sãmi azãba.",
+   "backSentences": [
+    "And do not follow – O human – what you have no knowledge of, but verify and be sure.",
+    "Indeed the human is questioned about what he used his hearing, sight and heart for; if he used them for good he gets reward, and if he used them for evil he gets punishment."
+   ],
+   "backTranslation": "And do not follow – O human – what you have no knowledge of, but verify and be sure. Indeed the human is questioned about what he used his hearing, sight and heart for; if he used them for good he gets reward, and if he used them for evil he gets punishment.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:37",
+   "ar": "ولا تمش في الأرض مختالا متكبرا؛ فإنك لن تَخْرِق الأرض بالمشي عليها، ولن تبلغ الجبال طولا خيلاء وتكبرًا.",
+   "sentences": [
+    "Kuma kada ka yi tafiya a ƙasa kanã yin girman kai da fariya;",
+    "domin lalle kai bã za ka tsage ƙasa ba da tafiya a kanta, kuma bã za ka kai tsaunuka a tsawo ba da fariya da girman kai."
+   ],
+   "text": "Kuma kada ka yi tafiya a ƙasa kanã yin girman kai da fariya; domin lalle kai bã za ka tsage ƙasa ba da tafiya a kanta, kuma bã za ka kai tsaunuka a tsawo ba da fariya da girman kai.",
+   "backSentences": [
+    "And do not walk on the earth arrogantly and boastfully;",
+    "for you will never tear the earth by walking on it, and you will never reach the mountains in height by boasting and arrogance."
+   ],
+   "backTranslation": "And do not walk on the earth arrogantly and boastfully; for you will never tear the earth by walking on it, and you will never reach the mountains in height by boasting and arrogance.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:38",
+   "ar": "جميع ما تقدَّم ذِكْرُه من أوامر ونواهٍ، يكره الله سيِّئَه، ولا يرضاه لعباده.",
+   "sentences": [
+    "Dukan abin da ya gabata na umurnai da hani, Allah Yanã ƙin mummunansa, kuma bã Ya yarda da shi ga bãyinSa."
+   ],
+   "text": "Dukan abin da ya gabata na umurnai da hani, Allah Yanã ƙin mummunansa, kuma bã Ya yarda da shi ga bãyinSa.",
+   "backSentences": [
+    "All that has preceded of commands and prohibitions, Allah dislikes its evil and does not approve it for His servants."
+   ],
+   "backTranslation": "All that has preceded of commands and prohibitions, Allah dislikes its evil and does not approve it for His servants.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:41",
+   "ar": "ولقد وضَّحْنا ونوَّعْنا في هذا القرآن الأحكام والأمثال والمواعظ؛ ليتعظ الناس ويتدبروا ما ينفعهم فيأخذوه، وما يضرهم فيدَعوه، وما يزيد البيان والتوضيح الظالمين إلا تباعدًا عن الحق، وغفلة عن النظر والاعتبار.",
+   "sentences": [
+    "Kuma haƙĩƙa Mun bayyana, Mun sassauya a cikin wannan Alƙur'ãni hukunce-hukunce da misãlai da wa'azozi;",
+    "don mutãne su yi tunãni, su lura da abin da yake amfaninsu su karɓe shi, da abin da yake cũtar da su su bar shi, kuma bayyanawa da fayyacewa bã sa ƙara wa azzãlumai kõme sai nĩsantar gaskiya da gafala daga duba da ɗaukar darasi."
+   ],
+   "text": "Kuma haƙĩƙa Mun bayyana, Mun sassauya a cikin wannan Alƙur'ãni hukunce-hukunce da misãlai da wa'azozi; don mutãne su yi tunãni, su lura da abin da yake amfaninsu su karɓe shi, da abin da yake cũtar da su su bar shi, kuma bayyanawa da fayyacewa bã sa ƙara wa azzãlumai kõme sai nĩsantar gaskiya da gafala daga duba da ɗaukar darasi.",
+   "backSentences": [
+    "And We have clarified and varied in this Quran the rulings, parables and exhortations;",
+    "so that people take heed and reflect on what benefits them and take it, and what harms them and leave it, and the clarification and explanation add nothing to the wrongdoers except distance from the truth and heedlessness of looking and taking a lesson."
+   ],
+   "backTranslation": "And We have clarified and varied in this Quran the rulings, parables and exhortations; so that people take heed and reflect on what benefits them and take it, and what harms them and leave it, and the clarification and explanation add nothing to the wrongdoers except distance from the truth and heedlessness of looking and taking a lesson.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:43",
+   "ar": "تنزَّه الله وتقدَّس عَمَّا يقوله المشركون وتعالى علوًا كبيرًا.",
+   "sentences": [
+    "Allah Ya tsarkaka, Ya tsarkaka daga abin da mushirikai suke faɗa, kuma Ya ɗaukaka ɗaukaka mai girma."
+   ],
+   "text": "Allah Ya tsarkaka, Ya tsarkaka daga abin da mushirikai suke faɗa, kuma Ya ɗaukaka ɗaukaka mai girma.",
+   "backSentences": [
+    "Allah is glorified and sanctified above what the polytheists say, and He is exalted with a great exaltation."
+   ],
+   "backTranslation": "Allah is glorified and sanctified above what the polytheists say, and He is exalted with a great exaltation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:44",
+   "ar": "تُسَبِّح له -سبحانه- السموات السبع والأرضون، ومَن فيهن مِن جميع المخلوقات، وكل شيء في هذا الوجود ينزه الله تعالى تنزيهًا مقرونًا بالثناء والحمد له سبحانه، ولكن لا تدركون -أيها الناس- ذلك. إنه سبحانه كان حليمًا بعباده لا يعاجل مَن عصاه بالعقوبة، غفورًا لهم.",
+   "sentences": [
+    "Sammai bakwai da ƙasãshe da waɗanda suke a cikinsu na dukan halittu suna tasbĩhi gare Shi – Mai tsarki – kuma kõwane abu a cikin wannan halitta yanã tsarkake Allah Maɗaukaki tsarkakewa mai haɗe da yabo da godiya gare Shi – Mai tsarki – amma ba ku fahimta, yã ku mutãne, wannan.",
+    "Lalle Shi – Mai tsarki – Ya kasance Mai haƙuri ga bãyinSa, bã Ya gaggauta wa wanda ya sãɓa masa da uƙũba, Mai gãfara gare su."
+   ],
+   "text": "Sammai bakwai da ƙasãshe da waɗanda suke a cikinsu na dukan halittu suna tasbĩhi gare Shi – Mai tsarki – kuma kõwane abu a cikin wannan halitta yanã tsarkake Allah Maɗaukaki tsarkakewa mai haɗe da yabo da godiya gare Shi – Mai tsarki – amma ba ku fahimta, yã ku mutãne, wannan. Lalle Shi – Mai tsarki – Ya kasance Mai haƙuri ga bãyinSa, bã Ya gaggauta wa wanda ya sãɓa masa da uƙũba, Mai gãfara gare su.",
+   "backSentences": [
+    "The seven heavens and the earths and those within them of all creatures glorify Him – the Glorified – and everything in this existence declares Allah the Exalted free of imperfection, a declaration joined with praise and thanks to Him – the Glorified – but you do not understand, O people, that.",
+    "Indeed He – the Glorified – was Forbearing toward His servants, He does not hasten punishment on whoever disobeys Him, Forgiving to them."
+   ],
+   "backTranslation": "The seven heavens and the earths and those within them of all creatures glorify Him – the Glorified – and everything in this existence declares Allah the Exalted free of imperfection, a declaration joined with praise and thanks to Him – the Glorified – but you do not understand, O people, that. Indeed He – the Glorified – was Forbearing toward His servants, He does not hasten punishment on whoever disobeys Him, Forgiving to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:18:1",
    "ar": "الثناء على الله بصفاته التي كلُّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، الذي تفضَّل فأنزل على عبده ورسوله محمد صلى الله عليه وسلم القرآن، ولم يجعل فيه شيئًا من الميل عن الحق.",
    "sentences": [
