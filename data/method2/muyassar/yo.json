@@ -3057,6 +3057,393 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:144",
+   "ar": "قد نرى تحوُّل وجهك -أيها الرسول- في جهة السماء، مرة بعد مرة؛ انتظارًا لنزول الوحي إليك في شأن القبلة، فلنصرفنك عن \"بيت المقدس\" إلى قبلة تحبها وترضاها، وهي وجهة المسجد الحرام بـ \"مكة\"، فولِّ وجهك إليها. وفي أي مكان كنتم -أيها المسلمون- وأردتم الصلاة فتوجهوا نحو المسجد الحرام. وإن الذين أعطاهم الله علم الكتاب من اليهود والنصارى لَيعلمون أن تحويلك إلى الكعبة هو الحق الثابت في كتبهم. وما الله بغافل عما يعمل هؤلاء المعترضون المشككون، وسيجازيهم على ذلك.",
+   "sentences": [
+    "A kúkú ń rí bí ojú rẹ – ìwọ Òjíṣẹ́ – ṣe ń yí sí agbègbè sánmọ̀ léraléra;",
+    "ní ìrètí ìmísí tí ó máa sọ̀kalẹ̀ fún ọ nípa ọ̀rọ̀ Ƙiblah; nítorí náà, dájúdájú A máa yí ọ kúrò níbi «Baitul-Maƙdis» sí Ƙiblah kan tí o fẹ́ràn, tí o sì yọ́nú sí, òun ni agbègbè Mọ́sálásí Haram ní «Mọkkah»; nítorí náà, kọjú rẹ sí i.",
+    "Ibikíbi tí ẹ bá wà – ẹ̀yin Mùsùlùmí –, tí ẹ sì fẹ́ kírun, ẹ kọjú sí Mọ́sálásí Haram.",
+    "Dájúdájú àwọn tí Allāhu fún ní ìmọ̀ Tírà nínú àwọn yẹhudi àti nasọ̄rọ̄ mọ̀ pé yíyí rẹ sí Kaaba ni òdodo tó fẹsẹ̀ rinlẹ̀ nínú àwọn tírà wọn.",
+    "Allāhu kò sì gbàgbé ohun tí àwọn olùtako, olùfúnrúgbìn iyèméjì wọ̀nyí ń ṣe, Ó sì máa san wọ́n ní ẹ̀san rẹ̀."
+   ],
+   "text": "A kúkú ń rí bí ojú rẹ – ìwọ Òjíṣẹ́ – ṣe ń yí sí agbègbè sánmọ̀ léraléra; ní ìrètí ìmísí tí ó máa sọ̀kalẹ̀ fún ọ nípa ọ̀rọ̀ Ƙiblah; nítorí náà, dájúdájú A máa yí ọ kúrò níbi «Baitul-Maƙdis» sí Ƙiblah kan tí o fẹ́ràn, tí o sì yọ́nú sí, òun ni agbègbè Mọ́sálásí Haram ní «Mọkkah»; nítorí náà, kọjú rẹ sí i. Ibikíbi tí ẹ bá wà – ẹ̀yin Mùsùlùmí –, tí ẹ sì fẹ́ kírun, ẹ kọjú sí Mọ́sálásí Haram. Dájúdájú àwọn tí Allāhu fún ní ìmọ̀ Tírà nínú àwọn yẹhudi àti nasọ̄rọ̄ mọ̀ pé yíyí rẹ sí Kaaba ni òdodo tó fẹsẹ̀ rinlẹ̀ nínú àwọn tírà wọn. Allāhu kò sì gbàgbé ohun tí àwọn olùtako, olùfúnrúgbìn iyèméjì wọ̀nyí ń ṣe, Ó sì máa san wọ́n ní ẹ̀san rẹ̀.",
+   "backSentences": [
+    "We surely see how your face – O Messenger – turns towards the sky again and again;",
+    "in hope of revelation coming down to you about the matter of the qiblah; so We will surely turn you away from \"Bayt al-Maqdis\" to a qiblah you love and are pleased with, which is the direction of the Sacred Mosque in \"Makkah\"; so turn your face to it.",
+    "Wherever you are – O Muslims – and wish to pray, turn towards the Sacred Mosque.",
+    "Surely those to whom Allah gave knowledge of the Book among the Jews and Christians know that your turning to the Ka'bah is the established truth in their books.",
+    "And Allah is not unmindful of what these objectors and sowers of doubt do, and He will recompense them for it."
+   ],
+   "backTranslation": "We surely see how your face – O Messenger – turns towards the sky again and again; in hope of revelation coming down to you about the matter of the qiblah; so We will surely turn you away from \"Bayt al-Maqdis\" to a qiblah you love and are pleased with, which is the direction of the Sacred Mosque in \"Makkah\"; so turn your face to it. Wherever you are – O Muslims – and wish to pray, turn towards the Sacred Mosque. Surely those to whom Allah gave knowledge of the Book among the Jews and Christians know that your turning to the Ka'bah is the established truth in their books. And Allah is not unmindful of what these objectors and sowers of doubt do, and He will recompense them for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kabah",
+    "m.makkah",
+    "m.rasul",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:145",
+   "ar": "ولئن جئت -أيها الرسول- الذين أُعطوا التوراة والإنجيل بكل حجة وبرهان على أن توجُّهك إلى الكعبة في الصلاة هو الحق من عند الله، ما تبعوا قبلتك عنادًا واستكبارًا، وما أنت بتابع قبلتهم مرة أخرى، وما بعضهم بتابع قبلة بعض. ولئن اتبعت أهواءهم في شأن القبلة وغيرها بعد ما جاءك من العلم بأنك على الحق وهم على الباطل، إنك حينئذ لمن الظالمين لأنفسهم. وهذا خطاب لجميع الأمة وهو تهديد ووعيد لمن يتبع أهواء المخالفين لشريعة الإسلام.",
+   "sentences": [
+    "Tí o bá mú gbogbo ẹ̀rí àti àrídájú wá – ìwọ Òjíṣẹ́ – fún àwọn tí wọ́n fún ní at-Taorāh àti al-’Injīl lórí pé kíkọjú rẹ sí Kaaba nínú ìrun ni òdodo láti ọ̀dọ̀ Allāhu, “wọn kò níí tẹ̀lé Ƙiblah rẹ” [al-Baƙarah 2:145, ìtumọ̀ al-Ƙur’ān ti Mikail] nítorí agídí àti ìgbéraga; “Ìwọ náà kò gbọdọ̀ tẹ̀lé Ƙiblah wọn” [al-Baƙarah 2:145, ìtumọ̀ al-Ƙur’ān ti Mikail] mọ́; “Apá kan wọn kò sì níí tẹ̀lé Ƙiblah apá kan” [al-Baƙarah 2:145, ìtumọ̀ al-Ƙur’ān ti Mikail].",
+    "“tí o bá tẹ̀lé ìfẹ́-inú wọn lẹ́yìn ohun tí ó dé bá ọ nínú ìmọ̀, dájúdájú nígbà náà ìwọ wà nínú àwọn alábòsí” [al-Baƙarah 2:145, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú ọ̀rọ̀ Ƙiblah àti èyí tí ó yàtọ̀ sí i, lẹ́yìn tí ìmọ̀ dé bá ọ pé ìwọ wà lórí òdodo, àwọn sì wà lórí irọ́; àwọn tó ń ṣàbòsí sí ẹ̀mí ara wọn –.",
+    "Ọ̀rọ̀ yìí ń kan gbogbo ìjọ, ìhalẹ̀ àti ìkìlọ̀ sì ni fún ẹni tí ó bá tẹ̀lé ìfẹ́-inú àwọn tó tako òfin Islām."
+   ],
+   "text": "Tí o bá mú gbogbo ẹ̀rí àti àrídájú wá – ìwọ Òjíṣẹ́ – fún àwọn tí wọ́n fún ní at-Taorāh àti al-’Injīl lórí pé kíkọjú rẹ sí Kaaba nínú ìrun ni òdodo láti ọ̀dọ̀ Allāhu, “wọn kò níí tẹ̀lé Ƙiblah rẹ” [al-Baƙarah 2:145, ìtumọ̀ al-Ƙur’ān ti Mikail] nítorí agídí àti ìgbéraga; “Ìwọ náà kò gbọdọ̀ tẹ̀lé Ƙiblah wọn” [al-Baƙarah 2:145, ìtumọ̀ al-Ƙur’ān ti Mikail] mọ́; “Apá kan wọn kò sì níí tẹ̀lé Ƙiblah apá kan” [al-Baƙarah 2:145, ìtumọ̀ al-Ƙur’ān ti Mikail]. “tí o bá tẹ̀lé ìfẹ́-inú wọn lẹ́yìn ohun tí ó dé bá ọ nínú ìmọ̀, dájúdájú nígbà náà ìwọ wà nínú àwọn alábòsí” [al-Baƙarah 2:145, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú ọ̀rọ̀ Ƙiblah àti èyí tí ó yàtọ̀ sí i, lẹ́yìn tí ìmọ̀ dé bá ọ pé ìwọ wà lórí òdodo, àwọn sì wà lórí irọ́; àwọn tó ń ṣàbòsí sí ẹ̀mí ara wọn –. Ọ̀rọ̀ yìí ń kan gbogbo ìjọ, ìhalẹ̀ àti ìkìlọ̀ sì ni fún ẹni tí ó bá tẹ̀lé ìfẹ́-inú àwọn tó tako òfin Islām.",
+   "backSentences": [
+    "If you brought every proof and evidence – O Messenger – to those who were given the Torah and the Gospel that your turning to the Ka'bah in prayer is the truth from Allah, \"they will not follow your Qiblah\" [2:145, translation of the meanings by Mikail] out of stubbornness and arrogance; \"you too must not follow their Qiblah\" [2:145, translation of the meanings by Mikail] again; \"and some of them will not follow the Qiblah of others\" [2:145, translation of the meanings by Mikail].",
+    "\"if you follow their desires after what has come to you of knowledge, surely you will then be among the wrongdoers\" [2:145, translation of the meanings by Mikail] – in the matter of the qiblah and other things, after knowledge has come to you that you are upon the truth and they upon falsehood; those who wrong themselves –.",
+    "This concerns the whole community, and it is a threat and warning for whoever follows the desires of those who oppose the law of Islam."
+   ],
+   "backTranslation": "If you brought every proof and evidence – O Messenger – to those who were given the Torah and the Gospel that your turning to the Ka'bah in prayer is the truth from Allah, \"they will not follow your Qiblah\" [2:145, translation of the meanings by Mikail] out of stubbornness and arrogance; \"you too must not follow their Qiblah\" [2:145, translation of the meanings by Mikail] again; \"and some of them will not follow the Qiblah of others\" [2:145, translation of the meanings by Mikail]. \"if you follow their desires after what has come to you of knowledge, surely you will then be among the wrongdoers\" [2:145, translation of the meanings by Mikail] – in the matter of the qiblah and other things, after knowledge has come to you that you are upon the truth and they upon falsehood; those who wrong themselves –. This concerns the whole community, and it is a threat and warning for whoever follows the desires of those who oppose the law of Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.kabah",
+    "m.rasul",
+    "m.salah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:145",
+     "sura": 2,
+     "aya": 145,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "wọn kò níí tẹ̀lé Ƙiblah rẹ",
+     "ar": "مَّا تَبِعُوا قِبْلَتَكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:145",
+     "sura": 2,
+     "aya": 145,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ìwọ náà kò gbọdọ̀ tẹ̀lé Ƙiblah wọn",
+     "ar": "وَمَا أَنتَ بِتَابِعٍ قِبْلَتَهُمْ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:145",
+     "sura": 2,
+     "aya": 145,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Apá kan wọn kò sì níí tẹ̀lé Ƙiblah apá kan",
+     "ar": "وَمَا أَنتَ بِتَابِعٍ قِبْلَتَهُمْ وَمَا بَعْضُهُم بِتَابِعٍ قِبْلَةَ بَعْضٍ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:145",
+     "sura": 2,
+     "aya": 145,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tí o bá tẹ̀lé ìfẹ́-inú wọn lẹ́yìn ohun tí ó dé bá ọ nínú ìmọ̀, dájúdájú nígbà náà ìwọ wà nínú àwọn alábòsí",
+     "ar": "وَلَئِنْ أَتَيْتَ الَّذِينَ أُوتُوا الْكِتَابَ بِكُلِّ آيَةٍ مَّا تَبِعُوا قِبْلَتَكَ وَمَا أَنتَ بِتَابِعٍ قِبْلَتَهُمْ وَمَا بَعْضُهُم بِتَابِعٍ قِبْلَةَ بَعْضٍ وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم مِّن بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ إِنَّكَ إِذًا لَّمِنَ الظَّالِمِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:146",
+   "ar": "الذين أعطيناهم التوراة والإنجيل من أحبار اليهود وعلماء النصارى يعرفون أنَّ محمدًا صلى الله عليه وسلم رسول الله بأوصافه المذكورة في كتبهم، مثل معرفتهم بأبنائهم. وإن فريقًا منهم ليكتمون الحق وهم يعلمون صِدْقه، وثبوت أوصافه.",
+   "sentences": [
+    "Àwọn tí A fún ní at-Taorāh àti al-’Injīl nínú àwọn onímọ̀ yẹhudi àti àwọn onímọ̀ nasọ̄rọ̄ mọ̀ pé Muhammad ﷺ ni Òjíṣẹ́ Allāhu nípa àwọn ìròyìn rẹ̀ tí wọ́n dárúkọ nínú àwọn tírà wọn, gẹ́gẹ́ bí wọ́n ṣe mọ àwọn ọmọ wọn.",
+    "“àwọn ìjọ kan wà nínú wọn tí wọ́n kúkú ń fi òdodo pamọ́, wọ́n sì mọ̀” [al-Baƙarah 2:146, ìtumọ̀ al-Ƙur’ān ti Mikail] – wọ́n mọ òdodo rẹ̀ àti ìfẹsẹ̀múlẹ̀ àwọn ìròyìn rẹ̀ –."
+   ],
+   "text": "Àwọn tí A fún ní at-Taorāh àti al-’Injīl nínú àwọn onímọ̀ yẹhudi àti àwọn onímọ̀ nasọ̄rọ̄ mọ̀ pé Muhammad ﷺ ni Òjíṣẹ́ Allāhu nípa àwọn ìròyìn rẹ̀ tí wọ́n dárúkọ nínú àwọn tírà wọn, gẹ́gẹ́ bí wọ́n ṣe mọ àwọn ọmọ wọn. “àwọn ìjọ kan wà nínú wọn tí wọ́n kúkú ń fi òdodo pamọ́, wọ́n sì mọ̀” [al-Baƙarah 2:146, ìtumọ̀ al-Ƙur’ān ti Mikail] – wọ́n mọ òdodo rẹ̀ àti ìfẹsẹ̀múlẹ̀ àwọn ìròyìn rẹ̀ –.",
+   "backSentences": [
+    "Those to whom We gave the Torah and the Gospel among the Jewish and Christian scholars know that Muhammad ﷺ is the Messenger of Allah by his descriptions mentioned in their books, as they know their own children.",
+    "\"there are groups among them who surely hide the truth, while they know\" [2:146, translation of the meanings by Mikail] – they know his truthfulness and the firmness of his descriptions –."
+   ],
+   "backTranslation": "Those to whom We gave the Torah and the Gospel among the Jewish and Christian scholars know that Muhammad ﷺ is the Messenger of Allah by his descriptions mentioned in their books, as they know their own children. \"there are groups among them who surely hide the truth, while they know\" [2:146, translation of the meanings by Mikail] – they know his truthfulness and the firmness of his descriptions –.",
+   "glossaryTerms": [
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:146",
+     "sura": 2,
+     "aya": 146,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "àwọn ìjọ kan wà nínú wọn tí wọ́n kúkú ń fi òdodo pamọ́, wọ́n sì mọ̀",
+     "ar": "وَإِنَّ فَرِيقًا مِّنْهُمْ لَيَكْتُمُونَ الْحَقَّ وَهُمْ يَعْلَمُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:147",
+   "ar": "الذي أنزل إليك -أيها النبي- هو الحق من ربك، فلا تكونن من الشاكين فيه. وهذا وإن كان خطابا للرسول صلى الله عليه وسلم فهو موجه للأمة.",
+   "sentences": [
+    "Ohun tí wọ́n sọ̀kalẹ̀ fún ọ – ìwọ Ànábì – ni èyí: “Òdodo náà wá láti ọ̀dọ̀ Olúwa rẹ. Nítorí náà, o ò gbọdọ̀ wà lára àwọn oníyèméjì” [al-Baƙarah 2:147, ìtumọ̀ al-Ƙur’ān ti Mikail] nípa rẹ̀.",
+    "Èyí, bí ó tilẹ̀ jẹ́ pé ọ̀rọ̀ sí Òjíṣẹ́ ﷺ ni, ó ń kan ìjọ."
+   ],
+   "text": "Ohun tí wọ́n sọ̀kalẹ̀ fún ọ – ìwọ Ànábì – ni èyí: “Òdodo náà wá láti ọ̀dọ̀ Olúwa rẹ. Nítorí náà, o ò gbọdọ̀ wà lára àwọn oníyèméjì” [al-Baƙarah 2:147, ìtumọ̀ al-Ƙur’ān ti Mikail] nípa rẹ̀. Èyí, bí ó tilẹ̀ jẹ́ pé ọ̀rọ̀ sí Òjíṣẹ́ ﷺ ni, ó ń kan ìjọ.",
+   "backSentences": [
+    "What was sent down to you – O Prophet – is this: \"The truth comes from your Lord. So you must not be among the doubters\" [2:147, translation of the meanings by Mikail] about it.",
+    "This, even though it is an address to the Messenger ﷺ, concerns the community."
+   ],
+   "backTranslation": "What was sent down to you – O Prophet – is this: \"The truth comes from your Lord. So you must not be among the doubters\" [2:147, translation of the meanings by Mikail] about it. This, even though it is an address to the Messenger ﷺ, concerns the community.",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "termExceptions": {
+    "m.rabb": "rendered inside Mikail's quote «láti ọ̀dọ̀ Olúwa rẹ», which our data writes in decomposed Unicode (NFD), so the byte match misses the render"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:147",
+     "sura": 2,
+     "aya": 147,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Òdodo náà wá láti ọ̀dọ̀ Olúwa rẹ. Nítorí náà, o ò gbọdọ̀ wà lára àwọn oníyèméjì",
+     "ar": "الْحَقُّ مِن رَّبِّكَ فَلَا تَكُونَنَّ مِنَ الْمُمْتَرِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:148",
+   "ar": "ولكل أمة من الأمم قبلة يتوجَّه إليها كل واحد منها في صلاته، فبادروا - أيها المؤمنون- متسابقين إلى فِعْل الأعمال الصالحة التي شرعها الله لكم في دين الإسلام. وسيجمعكم الله جميعا يوم القيامة من أي موضع كنتم فيه. إن الله على كل شيء قدير.",
+   "sentences": [
+    "Ìjọ kọ̀ọ̀kan nínú àwọn ìjọ ló ní Ƙiblah tí ẹnìkọ̀ọ̀kan wọn ń kọjú sí nínú ìrun rẹ̀; nítorí náà, ẹ yára – ẹ̀yin onígbàgbọ́ òdodo – kí ẹ máa figagbága nínú ṣíṣe àwọn iṣẹ́ rere tí Allāhu ṣe ní òfin fún yín nínú ẹ̀sìn Islām.",
+    "Allāhu yóò kó gbogbo yín jọ ní Ọjọ́ Àjíǹde láti ibikíbi tí ẹ bá wà.",
+    "“Dájúdájú Alágbára ni Allāhu lórí gbogbo n̄ǹkan” [al-Baƙarah 2:148, ìtumọ̀ al-Ƙur’ān ti Mikail]."
+   ],
+   "text": "Ìjọ kọ̀ọ̀kan nínú àwọn ìjọ ló ní Ƙiblah tí ẹnìkọ̀ọ̀kan wọn ń kọjú sí nínú ìrun rẹ̀; nítorí náà, ẹ yára – ẹ̀yin onígbàgbọ́ òdodo – kí ẹ máa figagbága nínú ṣíṣe àwọn iṣẹ́ rere tí Allāhu ṣe ní òfin fún yín nínú ẹ̀sìn Islām. Allāhu yóò kó gbogbo yín jọ ní Ọjọ́ Àjíǹde láti ibikíbi tí ẹ bá wà. “Dájúdájú Alágbára ni Allāhu lórí gbogbo n̄ǹkan” [al-Baƙarah 2:148, ìtumọ̀ al-Ƙur’ān ti Mikail].",
+   "backSentences": [
+    "Each nation among the nations has a qiblah to which each of them turns in his prayer; so hasten – O believers –, competing in doing the good deeds that Allah laid down for you in the religion of Islam.",
+    "Allah will gather you all on the Day of Resurrection from wherever you are.",
+    "\"Surely Allah is All-Powerful over all things\" [2:148, translation of the meanings by Mikail]."
+   ],
+   "backTranslation": "Each nation among the nations has a qiblah to which each of them turns in his prayer; so hasten – O believers –, competing in doing the good deeds that Allah laid down for you in the religion of Islam. Allah will gather you all on the Day of Resurrection from wherever you are. \"Surely Allah is All-Powerful over all things\" [2:148, translation of the meanings by Mikail].",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:148",
+     "sura": 2,
+     "aya": 148,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dájúdájú Alágbára ni Allāhu lórí gbogbo n̄ǹkan",
+     "ar": "إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:149",
+   "ar": "ومن أي مكان خَرَجْتَ -أيها النبي- مسافرًا، وأردت الصلاة، فوجِّه وجهك نحو المسجد الحرام. وإنَّ توجُّهك إليه لهو الحق الثابت من ربك. وما الله بغافل عما تعملونه، وسيجازيكم على ذلك.",
+   "sentences": [
+    "Láti ibikíbi tí o bá ti jáde lọ – ìwọ Ànábì – ní ìrìn-àjò, tí o sì fẹ́ kírun, kọjú rẹ sí agbègbè Mọ́sálásí Haram.",
+    "Kíkọjú rẹ sí i – “dájúdájú òdodo ni láti ọ̀dọ̀ Olúwa rẹ” [al-Baƙarah 2:149, ìtumọ̀ al-Ƙur’ān ti Mikail] – ni òdodo tó fẹsẹ̀ rinlẹ̀.",
+    "“Allāhu kò sì níí gbàgbé ohun tí ẹ̀ ń ṣe níṣẹ́” [al-Baƙarah 2:149, ìtumọ̀ al-Ƙur’ān ti Mikail], Allāhu sì máa san yín ní ẹ̀san rẹ̀."
+   ],
+   "text": "Láti ibikíbi tí o bá ti jáde lọ – ìwọ Ànábì – ní ìrìn-àjò, tí o sì fẹ́ kírun, kọjú rẹ sí agbègbè Mọ́sálásí Haram. Kíkọjú rẹ sí i – “dájúdájú òdodo ni láti ọ̀dọ̀ Olúwa rẹ” [al-Baƙarah 2:149, ìtumọ̀ al-Ƙur’ān ti Mikail] – ni òdodo tó fẹsẹ̀ rinlẹ̀. “Allāhu kò sì níí gbàgbé ohun tí ẹ̀ ń ṣe níṣẹ́” [al-Baƙarah 2:149, ìtumọ̀ al-Ƙur’ān ti Mikail], Allāhu sì máa san yín ní ẹ̀san rẹ̀.",
+   "backSentences": [
+    "From wherever you go out – O Prophet – on a journey and wish to pray, turn your face towards the direction of the Sacred Mosque.",
+    "Your turning to it – \"surely it is the truth from your Lord\" [2:149, translation of the meanings by Mikail] – is the established truth.",
+    "\"And Allah will not be heedless of what you do as deeds\" [2:149, translation of the meanings by Mikail], and Allah will recompense you for it."
+   ],
+   "backTranslation": "From wherever you go out – O Prophet – on a journey and wish to pray, turn your face towards the direction of the Sacred Mosque. Your turning to it – \"surely it is the truth from your Lord\" [2:149, translation of the meanings by Mikail] – is the established truth. \"And Allah will not be heedless of what you do as deeds\" [2:149, translation of the meanings by Mikail], and Allah will recompense you for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.salah"
+   ],
+   "termExceptions": {
+    "m.rabb": "rendered inside Mikail's quote «láti ọ̀dọ̀ Olúwa rẹ», which our data writes in decomposed Unicode (NFD), so the byte match misses the render"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:149",
+     "sura": 2,
+     "aya": 149,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dájúdájú òdodo ni láti ọ̀dọ̀ Olúwa rẹ",
+     "ar": "وَإِنَّهُ لَلْحَقُّ مِن رَّبِّكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:149",
+     "sura": 2,
+     "aya": 149,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Allāhu kò sì níí gbàgbé ohun tí ẹ̀ ń ṣe níṣẹ́",
+     "ar": "وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:153",
+   "ar": "يا أيها المؤمنون اطلبوا العون من الله في كل أموركم: بالصبر على النوائب والمصائب، وترك المعاصي والذنوب، والصبر على الطاعات والقربات، والصلاة التي تطمئن بها النفس، وتنهى عن الفحشاء والمنكر. إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين، المقتضية لما سلف ذكره؛ أما المعية العامة، المقتضية للعلم والإحاطة فهي لجميع الخلق.",
+   "sentences": [
+    "Ẹ̀yin onígbàgbọ́ òdodo, ẹ tọrọ ìrànlọ́wọ́ lọ́dọ̀ Allāhu nínú gbogbo ọ̀rọ̀ yín: nípa sùúrù lórí àwọn àjálù àti àwọn ìṣòro, nípa fífi àwọn ìyapa àti ẹ̀ṣẹ̀ sílẹ̀, nípa sùúrù lórí àwọn ìtẹ̀lé àti àwọn iṣẹ́ tí ó ń sún ènìyàn mọ́ Allāhu, àti nípa ìrun tí ẹ̀mí ń balẹ̀ pẹ̀lú rẹ̀, tí ó sì ń kọ̀ fún ìwà ìbàjẹ́ àti ohun burúkú.",
+    "Dájúdájú Allāhu wà pẹ̀lú àwọn onísùúrù pẹ̀lú ìrànlọ́wọ́ Rẹ̀, àṣeyọrí tí Ó ń fún wọn àti ìtọ́sọ́nà Rẹ̀.",
+    "Nínú āyah yìí ni ìfìdímúlẹ̀ wíwà pẹ̀lú Allāhu tí ó jẹ́ àkànṣe fún àwọn onígbàgbọ́ òdodo wà, èyí tí ó ń mú ohun tí a ti mẹ́nu bà wá;",
+    "ṣùgbọ́n wíwà pẹ̀lú tí ó jẹ́ gbogbogbò, tí ó ń mú ìmọ̀ àti yíyíká wá, wà fún gbogbo ẹ̀dá."
+   ],
+   "text": "Ẹ̀yin onígbàgbọ́ òdodo, ẹ tọrọ ìrànlọ́wọ́ lọ́dọ̀ Allāhu nínú gbogbo ọ̀rọ̀ yín: nípa sùúrù lórí àwọn àjálù àti àwọn ìṣòro, nípa fífi àwọn ìyapa àti ẹ̀ṣẹ̀ sílẹ̀, nípa sùúrù lórí àwọn ìtẹ̀lé àti àwọn iṣẹ́ tí ó ń sún ènìyàn mọ́ Allāhu, àti nípa ìrun tí ẹ̀mí ń balẹ̀ pẹ̀lú rẹ̀, tí ó sì ń kọ̀ fún ìwà ìbàjẹ́ àti ohun burúkú. Dájúdájú Allāhu wà pẹ̀lú àwọn onísùúrù pẹ̀lú ìrànlọ́wọ́ Rẹ̀, àṣeyọrí tí Ó ń fún wọn àti ìtọ́sọ́nà Rẹ̀. Nínú āyah yìí ni ìfìdímúlẹ̀ wíwà pẹ̀lú Allāhu tí ó jẹ́ àkànṣe fún àwọn onígbàgbọ́ òdodo wà, èyí tí ó ń mú ohun tí a ti mẹ́nu bà wá; ṣùgbọ́n wíwà pẹ̀lú tí ó jẹ́ gbogbogbò, tí ó ń mú ìmọ̀ àti yíyíká wá, wà fún gbogbo ẹ̀dá.",
+   "backSentences": [
+    "O believers, seek help from Allah in all your affairs: through patience in calamities and difficulties, through leaving disobedience and sins, through patience in acts of obedience and deeds that bring a person near to Allah, and through the prayer by which the soul finds rest and which forbids indecency and evil.",
+    "Surely Allah is with the patient with His help, the success He gives them and His guidance.",
+    "In this verse is the affirmation of Allah's being with the believers in a special way, which brings what was mentioned;",
+    "but the general being-with, which brings knowledge and encompassing, is for all creatures."
+   ],
+   "backTranslation": "O believers, seek help from Allah in all your affairs: through patience in calamities and difficulties, through leaving disobedience and sins, through patience in acts of obedience and deeds that bring a person near to Allah, and through the prayer by which the soul finds rest and which forbids indecency and evil. Surely Allah is with the patient with His help, the success He gives them and His guidance. In this verse is the affirmation of Allah's being with the believers in a special way, which brings what was mentioned; but the general being-with, which brings knowledge and encompassing, is for all creatures.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:155",
+   "ar": "ولنختبرنكم بشيء يسير من الخوف، ومن الجوع، وبنقص من الأموال بتعسر الحصول عليها، أو ذهابها، ومن الأنفس: بالموت أو الشهادة في سبيل الله، وبنقص من ثمرات النخيل والأعناب والحبوب، بقلَّة ناتجها أو فسادها. وبشِّر -أيها النبي- الصابرين على هذا وأمثاله بما يفرحهم ويَسُرُّهم من حسن العاقبة في الدنيا والآخرة.",
+   "sentences": [
+    "Dájúdájú A máa dán yín wò pẹ̀lú díẹ̀ nínú ẹ̀rù, àti ebi, àti àdínkù nínú àwọn dúkìá – nípa bí ó ṣe ń le láti rí i tàbí bí ó ṣe ń ṣègbé –, àti nínú àwọn ẹ̀mí – nípa ikú tàbí jíjẹ́ ajẹ́rìíkú ní ojú ọ̀nà Allāhu –, àti àdínkù nínú àwọn èso dàbínù, èso àjàrà àti àwọn ọkà – nípa bí èso wọn ṣe ń kéré tàbí bí ó ṣe ń bàjẹ́ –.",
+    "Fún àwọn onísùúrù – ìwọ Ànábì – lórí èyí àti èyí tó jọ ọ́ ní ìró ìdùnnú ohun tí ó máa mú inú wọn dùn nínú ìkángun rere ní ayé àti ní Ọjọ́ Ìkẹ́yìn."
+   ],
+   "text": "Dájúdájú A máa dán yín wò pẹ̀lú díẹ̀ nínú ẹ̀rù, àti ebi, àti àdínkù nínú àwọn dúkìá – nípa bí ó ṣe ń le láti rí i tàbí bí ó ṣe ń ṣègbé –, àti nínú àwọn ẹ̀mí – nípa ikú tàbí jíjẹ́ ajẹ́rìíkú ní ojú ọ̀nà Allāhu –, àti àdínkù nínú àwọn èso dàbínù, èso àjàrà àti àwọn ọkà – nípa bí èso wọn ṣe ń kéré tàbí bí ó ṣe ń bàjẹ́ –. Fún àwọn onísùúrù – ìwọ Ànábì – lórí èyí àti èyí tó jọ ọ́ ní ìró ìdùnnú ohun tí ó máa mú inú wọn dùn nínú ìkángun rere ní ayé àti ní Ọjọ́ Ìkẹ́yìn.",
+   "backSentences": [
+    "We will surely test you with some fear, and hunger, and loss of wealth – by its becoming hard to obtain or its perishing –, and of lives – by death or martyrdom in the path of Allah –, and loss of the fruits of date palms, grapes and grains – by their yield becoming small or spoiling –.",
+    "Give the patient – O Prophet – in this and the like good tidings of what will gladden them of a good end in this world and in the Hereafter."
+   ],
+   "backTranslation": "We will surely test you with some fear, and hunger, and loss of wealth – by its becoming hard to obtain or its perishing –, and of lives – by death or martyrdom in the path of Allah –, and loss of the fruits of date palms, grapes and grains – by their yield becoming small or spoiling –. Give the patient – O Prophet – in this and the like good tidings of what will gladden them of a good end in this world and in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:157",
+   "ar": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد.",
+   "sentences": [
+    "“Àwọn wọ̀nyẹn ni àforíjìn àti ìkẹ́ yó máa bẹ fún láti ọ̀dọ̀ Olúwa wọn” – àwọn onísùúrù ni ẹyìn láti ọ̀dọ̀ Olúwa wọn àti ìkẹ́ ńlá láti ọ̀dọ̀ Rẹ̀, mímọ́ ni fún Un, ń bẹ fún –, “Àwọn wọ̀nyẹn, àwọn sì ni olùmọ̀nà” [al-Baƙarah 2:157, ìtumọ̀ al-Ƙur’ān ti Mikail] sí ìmọ̀nà."
+   ],
+   "text": "“Àwọn wọ̀nyẹn ni àforíjìn àti ìkẹ́ yó máa bẹ fún láti ọ̀dọ̀ Olúwa wọn” – àwọn onísùúrù ni ẹyìn láti ọ̀dọ̀ Olúwa wọn àti ìkẹ́ ńlá láti ọ̀dọ̀ Rẹ̀, mímọ́ ni fún Un, ń bẹ fún –, “Àwọn wọ̀nyẹn, àwọn sì ni olùmọ̀nà” [al-Baƙarah 2:157, ìtumọ̀ al-Ƙur’ān ti Mikail] sí ìmọ̀nà.",
+   "backSentences": [
+    "\"Those are the ones for whom there will be forgiveness and mercy from their Lord\" – the patient have praise from their Lord and great mercy from Him, glory be to Him –, \"those, they are the rightly guided\" [2:157, translation of the meanings by Mikail] to right guidance."
+   ],
+   "backTranslation": "\"Those are the ones for whom there will be forgiveness and mercy from their Lord\" – the patient have praise from their Lord and great mercy from Him, glory be to Him –, \"those, they are the rightly guided\" [2:157, translation of the meanings by Mikail] to right guidance.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.rabb": "rendered inside Mikail's quote «láti ọ̀dọ̀ Olúwa wọn», which our data writes in decomposed Unicode (NFD), so the byte match misses the render"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:157",
+     "sura": 2,
+     "aya": 157,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Àwọn wọ̀nyẹn ni àforíjìn àti ìkẹ́ yó máa bẹ fún láti ọ̀dọ̀ Olúwa wọn",
+     "ar": "أُولَٰئِكَ عَلَيْهِمْ صَلَوَاتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:157",
+     "sura": 2,
+     "aya": 157,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Àwọn wọ̀nyẹn, àwọn sì ni olùmọ̀nà",
+     "ar": "وَأُولَٰئِكَ هُمُ الْمُهْتَدُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:160",
+   "ar": "إلا الذين رجعوا مستغفرين الله من خطاياهم، وأصلحوا ما أفسدوه، وبَيَّنوا ما كتموه، فأولئك أقبل توبتهم وأجازيهم بالمغفرة، وأنا التواب على من تاب من عبادي، الرحيم بهم؛ إذ وفقتُهم للتوبة وقبلتها منهم.",
+   "sentences": [
+    "Àfi àwọn tí wọ́n padà, tí wọ́n ń tọrọ àforíjìn lọ́dọ̀ Allāhu fún àwọn àṣìṣe wọn, tí wọ́n tún ohun tí wọ́n bàjẹ́ ṣe, tí wọ́n sì ṣàlàyé ohun tí wọ́n fi pamọ́, àwọn wọ̀nyẹn ni Mo máa gba ìronúpìwàdà wọn, tí Mo sì máa san wọ́n ní ẹ̀san àforíjìn; Èmi sì ni Olùgba-ìronúpìwàdà ẹni tí ó bá ronú pìwàdà nínú àwọn ẹrú Mi, Aláàánú wọn;",
+    "nítorí pé Mo fún wọn ní àṣeyọrí sí ìronúpìwàdà, Mo sì gbà á lọ́wọ́ wọn."
+   ],
+   "text": "Àfi àwọn tí wọ́n padà, tí wọ́n ń tọrọ àforíjìn lọ́dọ̀ Allāhu fún àwọn àṣìṣe wọn, tí wọ́n tún ohun tí wọ́n bàjẹ́ ṣe, tí wọ́n sì ṣàlàyé ohun tí wọ́n fi pamọ́, àwọn wọ̀nyẹn ni Mo máa gba ìronúpìwàdà wọn, tí Mo sì máa san wọ́n ní ẹ̀san àforíjìn; Èmi sì ni Olùgba-ìronúpìwàdà ẹni tí ó bá ronú pìwàdà nínú àwọn ẹrú Mi, Aláàánú wọn; nítorí pé Mo fún wọn ní àṣeyọrí sí ìronúpìwàdà, Mo sì gbà á lọ́wọ́ wọn.",
+   "backSentences": [
+    "Except those who return asking Allah's forgiveness for their errors, who set right what they corrupted and made clear what they hid; those I will accept their repentance and recompense them with forgiveness; and I am the Accepter of the repentance of whoever of My servants repents, Merciful to them;",
+    "for I granted them success in repentance and accepted it from them."
+   ],
+   "backTranslation": "Except those who return asking Allah's forgiveness for their errors, who set right what they corrupted and made clear what they hid; those I will accept their repentance and recompense them with forgiveness; and I am the Accepter of the repentance of whoever of My servants repents, Merciful to them; for I granted them success in repentance and accepted it from them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
