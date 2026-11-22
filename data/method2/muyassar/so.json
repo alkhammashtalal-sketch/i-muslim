@@ -13253,6 +13253,252 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:4:81",
+   "ar": "ويُظْهر هؤلاء المعرضون، وهم في مجلس رسول الله صلى الله عليه وسلم، طاعتهم للرسول وما جاء به، فإذا ابتعدوا عنه وانصرفوا عن مجلسه، دبَّر جماعة منهم ليلا غير ما أعلنوه من الطاعة، وما علموا أن الله يحصي عليهم ما يدبرون، وسيجازيهم عليه أتم الجزاء، فتول عنهم -أيها الرسول- ولا تبال بهم، فإنهم لن يضروك، وتوكل على الله، وحسبك به وليّاً وناصرًا.",
+   "sentences": [
+    "Kuwan jeedsadayaasha ah, iyagoo jooga fadhiga Rasuulka Alle ﷺ, waxay muujiyaan inay adeecayaan Rasuulka iyo waxa uu la yimid; markay ka fogaadaan oo ka tagaan fadhigiisa, koox ka mid ah ayaa habeenkii goosata wax aan ahayn adeecidda ay caddeeyeen; mana ay ogaan in Alle uu ku tiriyo waxay goostaan, oo uu ugu abaalmarin doono abaalmarinta ugu dhammaystiran; ee ka jeeso – Rasuulow – hana dan ka gelin, iyagu waxba kuuma dhimi doonaan; oo Alle talo saaro, Alle ayaana kugu filan Sokeeye iyo Gargaare ahaan."
+   ],
+   "text": "Kuwan jeedsadayaasha ah, iyagoo jooga fadhiga Rasuulka Alle ﷺ, waxay muujiyaan inay adeecayaan Rasuulka iyo waxa uu la yimid; markay ka fogaadaan oo ka tagaan fadhigiisa, koox ka mid ah ayaa habeenkii goosata wax aan ahayn adeecidda ay caddeeyeen; mana ay ogaan in Alle uu ku tiriyo waxay goostaan, oo uu ugu abaalmarin doono abaalmarinta ugu dhammaystiran; ee ka jeeso – Rasuulow – hana dan ka gelin, iyagu waxba kuuma dhimi doonaan; oo Alle talo saaro, Alle ayaana kugu filan Sokeeye iyo Gargaare ahaan.",
+   "backSentences": [
+    "These turners-away, while in the gathering of the Messenger of Allah ﷺ, show that they obey the Messenger and what he brought; and when they move away from him and leave his gathering, a group of them plots by night other than the obedience they declared; and they did not know that Allah counts against them what they plot, and will recompense them for it with the fullest recompense; so turn away from them – O Messenger – and pay them no heed, they will not harm you at all; and rely upon Allah, and Allah is sufficient for you as Protector and Helper."
+   ],
+   "backTranslation": "These turners-away, while in the gathering of the Messenger of Allah ﷺ, show that they obey the Messenger and what he brought; and when they move away from him and leave his gathering, a group of them plots by night other than the obedience they declared; and they did not know that Allah counts against them what they plot, and will recompense them for it with the fullest recompense; so turn away from them – O Messenger – and pay them no heed, they will not harm you at all; and rely upon Allah, and Allah is sufficient for you as Protector and Helper.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:82",
+   "ar": "أفلا ينظر هؤلاء في القرآن، وما جاء به من الحق، نظر تأمل وتدبر، حيث جاء على نسق محكم يقطع بأنه من عند الله وحده؟ ولو كان مِن عند غيره لوجدوا فيه اختلافًا كثيرًا.",
+   "sentences": [
+    "Kuwani miyeysan Qur’aanka iyo xaqa uu la yimid u fiirin fiirin ka fikir iyo dhug yeelasho leh, maadaama uu u yimid nidaam adag oo si go’an u caddeynaya inuu ka yimid xagga Alle oo keliya?",
+    "Haddii uu ka iman lahaa cid kale, waxay ka heli lahaayeen dhexdiisa kala duwanaansho badan."
+   ],
+   "text": "Kuwani miyeysan Qur’aanka iyo xaqa uu la yimid u fiirin fiirin ka fikir iyo dhug yeelasho leh, maadaama uu u yimid nidaam adag oo si go’an u caddeynaya inuu ka yimid xagga Alle oo keliya? Haddii uu ka iman lahaa cid kale, waxay ka heli lahaayeen dhexdiisa kala duwanaansho badan.",
+   "backSentences": [
+    "Do these not look into the Qur'an and the truth it brought with a look of reflection and pondering, since it came in a firm order that shows decisively that it is from Allah alone?",
+    "Had it come from someone else, they would have found in it much divergence."
+   ],
+   "backTranslation": "Do these not look into the Qur'an and the truth it brought with a look of reflection and pondering, since it came in a firm order that shows decisively that it is from Allah alone? Had it come from someone else, they would have found in it much divergence.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:83",
+   "ar": "وإذا جاء هؤلاء الذين لم يستقر الإيمان في قلوبهم أمْرٌ يجب كتمانه متعلقًا بالأمن الذي يعود خيره على الإسلام والمسلمين، أو بالخوف الذي يلقي في قلوبهم عدم الاطمئنان، أفشوه وأذاعوا به في الناس، ولو ردَّ هؤلاء ما جاءهم إلى رسول الله صلى الله عليه وسلم وإلى أهل العلم والفقه لَعَلِمَ حقيقة معناه أهل الاستنباط منهم. ولولا أنْ تَفَضَّلَ الله عليكم ورحمكم لاتبعتم الشيطان ووساوسه إلا قليلا منكم.",
+   "sentences": [
+    "Markay u yimaadaan kuwan aan iimaanku ka degin quluubtooda arrin waajib ah in la qariyo, oo la xiriirta nabadgelyo khayrkeedu ku soo noqonayo Islaamka iyo Muslimiinta, ama cabsi quluubtooda ku riddaysa degganaan la’aan, way faafiyaan oo dadka ku dhex sheegaan; haddii kuwani waxa u yimid u celin lahaayeen Rasuulka Alle ﷺ iyo ehlu cilmiga iyo fiqiga, waxaa ogaan lahaa xaqiiqada macnihiisa kuwa ka mid ah ee sal gaari kara.",
+    "Haddaan Alle idiin fadli fallin oo uu idiin naxariisan, waxaad raaci lahaydeen Shaydaanka iyo waswaasiskiisa, in yar oo idinka mid ah mooyee."
+   ],
+   "text": "Markay u yimaadaan kuwan aan iimaanku ka degin quluubtooda arrin waajib ah in la qariyo, oo la xiriirta nabadgelyo khayrkeedu ku soo noqonayo Islaamka iyo Muslimiinta, ama cabsi quluubtooda ku riddaysa degganaan la’aan, way faafiyaan oo dadka ku dhex sheegaan; haddii kuwani waxa u yimid u celin lahaayeen Rasuulka Alle ﷺ iyo ehlu cilmiga iyo fiqiga, waxaa ogaan lahaa xaqiiqada macnihiisa kuwa ka mid ah ee sal gaari kara. Haddaan Alle idiin fadli fallin oo uu idiin naxariisan, waxaad raaci lahaydeen Shaydaanka iyo waswaasiskiisa, in yar oo idinka mid ah mooyee.",
+   "backSentences": [
+    "When there comes to these, in whose hearts faith has not settled, a matter that must be kept hidden, related to security whose good returns to Islam and the Muslims, or to fear that casts unease into their hearts, they spread it and announce it among the people; had these referred what came to them to the Messenger of Allah ﷺ and to the people of knowledge and understanding, those among them who can get to the root would have known the truth of its meaning.",
+    "Had Allah not bestowed favour on you and had mercy on you, you would have followed the Shaytan and his whisperings, except for a few of you."
+   ],
+   "backTranslation": "When there comes to these, in whose hearts faith has not settled, a matter that must be kept hidden, related to security whose good returns to Islam and the Muslims, or to fear that casts unease into their hearts, they spread it and announce it among the people; had these referred what came to them to the Messenger of Allah ﷺ and to the people of knowledge and understanding, those among them who can get to the root would have known the truth of its meaning. Had Allah not bestowed favour on you and had mercy on you, you would have followed the Shaytan and his whisperings, except for a few of you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.rasul",
+    "m.saw",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:84",
+   "ar": "فجاهد -أيها النبي- في سبيل الله لإعلاء كلمته، لا تلزم فعل غيرك ولا تؤاخذ به، وحُضَّ المؤمنين على القتال والجهاد، ورغِّبهم فيه، لعل الله يمنع بك وبهم بأس الكافرين وشدتهم. والله تعالى أشد قوة وأعظم عقوبة للكافرين.",
+   "sentences": [
+    "Ee u jihaad gal – Nabiyow – Jidka Alle si kalimadiisa kor loogu qaado; laguuma waajibiyo falka qof kale, laguuguma qabto; oo ku guubaabi mu’miniinta dagaalka iyo jihaadka, oo ku dhiirrigeli; waxaa laga yaabaa in Alle adiga iyo iyaga idinku celiyo xoogga gaalada iyo adkaantooda.",
+    "Alle Sarreeyaha ah ayaa xoog ku daran, oo ciqaab ku weyn gaalada."
+   ],
+   "text": "Ee u jihaad gal – Nabiyow – Jidka Alle si kalimadiisa kor loogu qaado; laguuma waajibiyo falka qof kale, laguuguma qabto; oo ku guubaabi mu’miniinta dagaalka iyo jihaadka, oo ku dhiirrigeli; waxaa laga yaabaa in Alle adiga iyo iyaga idinku celiyo xoogga gaalada iyo adkaantooda. Alle Sarreeyaha ah ayaa xoog ku daran, oo ciqaab ku weyn gaalada.",
+   "backSentences": [
+    "So wage jihad – O Prophet – in the way of Allah to raise His word high; the deed of others is not made binding on you, nor are you taken to account for it; and urge the believers to fighting and jihad, and encourage them in it; perhaps Allah will hold back through you and them the might of the disbelievers and their harshness.",
+    "And Allah the Exalted is stronger in might and greater in punishment for the disbelievers."
+   ],
+   "backTranslation": "So wage jihad – O Prophet – in the way of Allah to raise His word high; the deed of others is not made binding on you, nor are you taken to account for it; and urge the believers to fighting and jihad, and encourage them in it; perhaps Allah will hold back through you and them the might of the disbelievers and their harshness. And Allah the Exalted is stronger in might and greater in punishment for the disbelievers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:85",
+   "ar": "من يَسْعَ لحصول غيره على الخير يكن له بشفاعته نصيب من الثواب، ومن يَسْعَ لإيصال الشر إلى غيره يكن له نصيب من الوزر والإثم. وكان الله على كل شيء شاهدًا وحفيظًا.",
+   "sentences": [
+    "Qofkii ku dadaala in qof kale khayr helo, wuxuu shafeecadiisa ku leeyahay qayb ka mid ah ajarka; qofkiise ku dadaala in shar loo geysiyo qof kale, wuxuu leeyahay qayb ka mid ah culeyska iyo denbiga.",
+    "Alle baana wax walba u ahaa Marag iyo Ilaaliye."
+   ],
+   "text": "Qofkii ku dadaala in qof kale khayr helo, wuxuu shafeecadiisa ku leeyahay qayb ka mid ah ajarka; qofkiise ku dadaala in shar loo geysiyo qof kale, wuxuu leeyahay qayb ka mid ah culeyska iyo denbiga. Alle baana wax walba u ahaa Marag iyo Ilaaliye.",
+   "backSentences": [
+    "Whoever strives for someone else to obtain good will have, by his intercession, a share of the reward; and whoever strives to bring evil to someone else will have a share of the burden and the sin.",
+    "And Allah has been over everything Witness and Keeper."
+   ],
+   "backTranslation": "Whoever strives for someone else to obtain good will have, by his intercession, a share of the reward; and whoever strives to bring evil to someone else will have a share of the burden and the sin. And Allah has been over everything Witness and Keeper.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:86",
+   "ar": "وإذا سلَّم عليكم المسلم فردُّوا عليه بأفضل مما سلَّم لفظًا وبشاشةً، أو ردوا عليه بمثل ما سلَّم، ولكل ثوابه وجزاؤه. إن الله تعالى كان على كل شيء مجازيًا.",
+   "sentences": [
+    "Marka Muslimku idin salaamo, ugu jawaaba mid ka wanaagsan wuxuu idiin salaamay xagga erayga iyo wejiga furan, ama ugu jawaaba wixii la mid ah wuxuu idiin salaamay; mid kastaana wuxuu leeyahay ajarkiisa iyo abaalkiisa.",
+    "“Hubaal, Alle waa wax kasta” [An-Nisaa 4:86, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah – Abaalmariye."
+   ],
+   "text": "Marka Muslimku idin salaamo, ugu jawaaba mid ka wanaagsan wuxuu idiin salaamay xagga erayga iyo wejiga furan, ama ugu jawaaba wixii la mid ah wuxuu idiin salaamay; mid kastaana wuxuu leeyahay ajarkiisa iyo abaalkiisa. “Hubaal, Alle waa wax kasta” [An-Nisaa 4:86, tarjumaadda macnaha ee Yacob] – Sarreeyaha ah – Abaalmariye.",
+   "backSentences": [
+    "When the Muslim greets you, respond to him with better than what he greeted you with, in wording and a cheerful face, or respond to him with the like of what he greeted you with; and each has his reward and his recompense.",
+    "\"Surely, Allah is to everything\" [4:86, translation of the meanings by Yacob] – the Exalted – a Recompenser."
+   ],
+   "backTranslation": "When the Muslim greets you, respond to him with better than what he greeted you with, in wording and a cheerful face, or respond to him with the like of what he greeted you with; and each has his reward and his recompense. \"Surely, Allah is to everything\" [4:86, translation of the meanings by Yacob] – the Exalted – a Recompenser.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:86",
+     "sura": 4,
+     "aya": 86,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hubaal, Alle waa wax kasta",
+     "ar": "إِنَّ اللَّهَ كَانَ عَلَىٰ كُلِّ شَيْءٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:87",
+   "ar": "الله وحده المتفرد بالألوهية لجميع الخلق، ليجمعنكم يوم القيامة، الذي لا شك فيه، للحساب والجزاء. ولا أحد أصدق من الله حديثًا فيما أخبر به.",
+   "sentences": [
+    "Alle oo keliya ayaa ku gaar ah ilaahnimada dhammaan khalqiga; wuxuu idiin soo kulmin doonaa Maalinta Qiyaamaha oo aan shaki ku jirin, xisaab iyo abaalmarin darteed.",
+    "Ma jiro qof ka run sheeg badan Alle hadal ahaan, waxa uu ka warramo."
+   ],
+   "text": "Alle oo keliya ayaa ku gaar ah ilaahnimada dhammaan khalqiga; wuxuu idiin soo kulmin doonaa Maalinta Qiyaamaha oo aan shaki ku jirin, xisaab iyo abaalmarin darteed. Ma jiro qof ka run sheeg badan Alle hadal ahaan, waxa uu ka warramo.",
+   "backSentences": [
+    "Allah alone is unique in divinity over all creation; He will surely gather you on the Day of Resurrection, in which there is no doubt, for the reckoning and the recompense.",
+    "There is no one more truthful than Allah in speech, in what He tells of."
+   ],
+   "backTranslation": "Allah alone is unique in divinity over all creation; He will surely gather you on the Day of Resurrection, in which there is no doubt, for the reckoning and the recompense. There is no one more truthful than Allah in speech, in what He tells of.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:89",
+   "ar": "تمنَّى المنافقون لكم أيها المؤمنون، لو تنكرون حقيقة ما آمنت به قلوبكم، مثلما أنكروه بقلوبهم، فتكونون معهم في الإنكار سواء، فلا تتخذوا منهم أصفياء لكم، حتى يهاجروا في سبيل الله، برهانًا على صدق إيمانهم، فإن أعرضوا عما دعوا إليه، فخذوهم أينما كانوا واقتلوهم، ولا تتخذوا منهم وليّاً من دون الله ولا نصيرًا تستنصرونه به.",
+   "sentences": [
+    "Munaafiqiintu waxay jeclaadeen – mu’miniintow – inaad diiddaan xaqiiqada waxa quluubtiinnu rumaysay, sidii ay quluubtooda ugu diideen, oo aad diidmada isku mid ku wada noqotaan; ee ha ka yeelannina xaggooda saaxiibo idiin gaar ah, ilaa ay u haajiraan Jidka Alle, caddayn u ah runta iimaankooda; haddiise ay ka jeestaan waxa loogu yeeray, qabqabta meel kasta oo ay joogaan oo dila, hana ka yeelannina xaggooda sokeeye Alle ka sokow, iyo gargaare aad ku gargaarsataan."
+   ],
+   "text": "Munaafiqiintu waxay jeclaadeen – mu’miniintow – inaad diiddaan xaqiiqada waxa quluubtiinnu rumaysay, sidii ay quluubtooda ugu diideen, oo aad diidmada isku mid ku wada noqotaan; ee ha ka yeelannina xaggooda saaxiibo idiin gaar ah, ilaa ay u haajiraan Jidka Alle, caddayn u ah runta iimaankooda; haddiise ay ka jeestaan waxa loogu yeeray, qabqabta meel kasta oo ay joogaan oo dila, hana ka yeelannina xaggooda sokeeye Alle ka sokow, iyo gargaare aad ku gargaarsataan.",
+   "backSentences": [
+    "The hypocrites wished – O believers – that you would deny the truth of what your hearts believed, as they denied it with their hearts, so that you would be equal with them in denial; so do not take from among them close friends of your own until they emigrate in the way of Allah, as proof of the truthfulness of their faith; but if they turn away from what they were called to, seize them wherever they are and kill them, and do not take from among them a protector besides Allah, nor a helper whose help you seek."
+   ],
+   "backTranslation": "The hypocrites wished – O believers – that you would deny the truth of what your hearts believed, as they denied it with their hearts, so that you would be equal with them in denial; so do not take from among them close friends of your own until they emigrate in the way of Allah, as proof of the truthfulness of their faith; but if they turn away from what they were called to, seize them wherever they are and kill them, and do not take from among them a protector besides Allah, nor a helper whose help you seek.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:90",
+   "ar": "لكن الذين يتصلون بقوم بينكم وبينهم عهد وميثاق فلا تقاتلوهم، وكذلك الذين أتَوا إليكم وقد ضاقت صدورهم وكرهوا أن يقاتلوكم، كما كرهوا أن يقاتلوا قومهم، فلم يكونوا معكم ولا مع قومهم، فلا تقاتلوهم، ولو شاء الله تعالى لسلَّطهم عليكم، فلقاتلوكم مع أعدائكم من المشركين، ولكن الله تعالى صرفهم عنكم بفضله وقدرته، فإن تركوكم فلم يقاتلوكم، وانقادوا اليكم مستسلمين، فليس لكم عليهم من طريق لقتالهم.",
+   "sentences": [
+    "Laakiin kuwa ku xiriira qolo idinka iyo iyaga ay heshiis iyo ballan idin dhex yaallaan, ha la dagaallamina; sidoo kale kuwa idiin yimid iyagoo laabahoodu cidhiidhyoonayaan oo neceb inay idinla dagaallamaan, sida ay u neceb yihiin inay la dagaallamaan qolodooda, oo aan idinla jirin, qolodoodana la jirin, ha la dagaallamina; “Hadduu doono Alle, wuu idinku salladi lahaa, wayna idinla dagaallami lahaayeen” [An-Nisaa 4:90, tarjumaadda macnaha ee Yacob] iyagoo la jira cadowgiinna mushrikiinta ah, laakiin Alle Sarreeyaha ah ayaa idinka leexiyey fadligiisa iyo awooddiisa; haddii ay idin daayaan oo aanay idinla dagaallamin, oo ay idiin hoggaansamaan iyagoo is dhiibaya, idinma lihidin jid aad ugu dagaallantaan."
+   ],
+   "text": "Laakiin kuwa ku xiriira qolo idinka iyo iyaga ay heshiis iyo ballan idin dhex yaallaan, ha la dagaallamina; sidoo kale kuwa idiin yimid iyagoo laabahoodu cidhiidhyoonayaan oo neceb inay idinla dagaallamaan, sida ay u neceb yihiin inay la dagaallamaan qolodooda, oo aan idinla jirin, qolodoodana la jirin, ha la dagaallamina; “Hadduu doono Alle, wuu idinku salladi lahaa, wayna idinla dagaallami lahaayeen” [An-Nisaa 4:90, tarjumaadda macnaha ee Yacob] iyagoo la jira cadowgiinna mushrikiinta ah, laakiin Alle Sarreeyaha ah ayaa idinka leexiyey fadligiisa iyo awooddiisa; haddii ay idin daayaan oo aanay idinla dagaallamin, oo ay idiin hoggaansamaan iyagoo is dhiibaya, idinma lihidin jid aad ugu dagaallantaan.",
+   "backSentences": [
+    "But those who join a people between whom and you there is a treaty and a covenant, do not fight them; likewise those who came to you with their breasts constricted, disliking to fight you, as they dislike to fight their own people, being neither with you nor with their people, do not fight them; \"Had Allah willed, He would have given them power over you, and they would have fought you\" [4:90, translation of the meanings by Yacob] along with your enemies among the polytheists, but Allah the Exalted turned them away from you by His favour and His power; so if they leave you and do not fight you, and submit to you surrendering, you have no way to fight them."
+   ],
+   "backTranslation": "But those who join a people between whom and you there is a treaty and a covenant, do not fight them; likewise those who came to you with their breasts constricted, disliking to fight you, as they dislike to fight their own people, being neither with you nor with their people, do not fight them; \"Had Allah willed, He would have given them power over you, and they would have fought you\" [4:90, translation of the meanings by Yacob] along with your enemies among the polytheists, but Allah the Exalted turned them away from you by His favour and His power; so if they leave you and do not fight you, and submit to you surrendering, you have no way to fight them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:90",
+     "sura": 4,
+     "aya": 90,
+     "sourceKey": "somali_yacob",
+     "source": "the somali_yacob translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Hadduu doono Alle, wuu idinku salladi lahaa, wayna idinla dagaallami lahaayeen",
+     "ar": "وَلَوْ شَاءَ اللَّهُ لَسَلَّطَهُمْ عَلَيْكُمْ فَلَقَاتَلُوكُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:91",
+   "ar": "ستجدون قومًا آخرين من المنافقين يودون الاطمئنان على أنفسهم من جانبكم، فيظهرون لكم الإيمان، ويودون الاطمئنان على أنفسهم من جانب قومهم الكافرين، فيظهرون لهم الكفر، كلما أعيدوا إلى موطن الكفر والكافرين، وقعوا في أسوأ حال. فهؤلاء إن لم ينصرفوا عنكم، ويقدموا إليكم الاستسلام التام، ويمنعوا أنفسهم عن قتالكم فخذوهم بقوة واقتلوهم أينما كانوا، وأولئك الذين بلغوا في هذا المسلك السيِّئ حدّاً يميزهم عمَّن عداهم، فهم الذين جعلنا لكم الحجة البينة على قتلهم وأسرهم.",
+   "sentences": [
+    "Waxaad heli doontaan qolo kale oo munaafiqiin ah oo jecel inay naftooda kaga nabad galaan dhinaciinna, markaa waxay idiin muujiyaan iimaan, oo jecel inay naftooda kaga nabad galaan dhinaca qolodooda gaalada ah, markaa waxay u muujiyaan gaalnimo; mar kasta oo dib loogu celiyo meesha gaalnimada iyo gaalada, waxay ku dhacaan xaalka ugu xun.",
+    "Kuwaas haddaysan idinka leexan, oo aysan idiin soo bandhigin is dhiibid buuxda, oo aysan naftooda ka celin dagaalkiinna, xoog ku qabqabta oo dila meel kasta oo ay joogaan; kuwaasi waa kuwa jidkan xun ku gaaray heer ka sooca kuwa kale, waana kuwa aan idiin siinnay xujo cad oo ku saabsan dilkooda iyo qabashadooda."
+   ],
+   "text": "Waxaad heli doontaan qolo kale oo munaafiqiin ah oo jecel inay naftooda kaga nabad galaan dhinaciinna, markaa waxay idiin muujiyaan iimaan, oo jecel inay naftooda kaga nabad galaan dhinaca qolodooda gaalada ah, markaa waxay u muujiyaan gaalnimo; mar kasta oo dib loogu celiyo meesha gaalnimada iyo gaalada, waxay ku dhacaan xaalka ugu xun. Kuwaas haddaysan idinka leexan, oo aysan idiin soo bandhigin is dhiibid buuxda, oo aysan naftooda ka celin dagaalkiinna, xoog ku qabqabta oo dila meel kasta oo ay joogaan; kuwaasi waa kuwa jidkan xun ku gaaray heer ka sooca kuwa kale, waana kuwa aan idiin siinnay xujo cad oo ku saabsan dilkooda iyo qabashadooda.",
+   "backSentences": [
+    "You will find another people of the hypocrites who wish to make themselves safe from your side, so they show you faith, and wish to make themselves safe from the side of their disbelieving people, so they show them disbelief; every time they are returned to the place of disbelief and the disbelievers, they fall into the worst state.",
+    "These, if they do not withdraw from you, and do not offer you full surrender, and do not hold themselves back from fighting you, seize them with force and kill them wherever they are; those are the ones who have reached in this evil course a degree that marks them off from others, and they are the ones against whom We have given you a clear proof for killing them and capturing them."
+   ],
+   "backTranslation": "You will find another people of the hypocrites who wish to make themselves safe from your side, so they show you faith, and wish to make themselves safe from the side of their disbelieving people, so they show them disbelief; every time they are returned to the place of disbelief and the disbelievers, they fall into the worst state. These, if they do not withdraw from you, and do not offer you full surrender, and do not hold themselves back from fighting you, seize them with force and kill them wherever they are; those are the ones who have reached in this evil course a degree that marks them off from others, and they are the ones against whom We have given you a clear proof for killing them and capturing them.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
