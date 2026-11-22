@@ -4107,6 +4107,334 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:2:196",
+   "ar": "وأدُّوا الحج والعمرة تامَّيْنِ، خالصين لوجه الله تعالى. فإن منعكم عن الذهاب لإتمامهما بعد الإحرام بهما مانع كالعدو والمرض، فالواجب عليكم ذَبْحُ ما تيسر لكم من الإبل أو البقر أو الغنم تقربًا إلى الله تعالى؛ لكي تَخْرُجوا من إحرامكم بحلق شعر الرأس أو تقصيره، ولا تحلقوا رؤوسكم إذا كنتم محصرين حتى ينحر المحصر هديه في الموضع الذي حُصر فيه ثم يحل من إحرامه، كما نحر النبي صلى الله عليه وسلم في \"الحديبية\" ثم حلق رأسه، وغير المحصر لا ينحر الهدي إلا في الحرم، الذي هو محله في يوم العيد، اليوم العاشر وما بعده من أيام التشريق. فمن كان منكم مريضًا، أو به أذى من رأسه يحتاج معه إلى الحلق -وهو مُحْرِم- حَلَق، وعليه فدية: بأن يصوم ثلاثة أيام، أو يتصدق على ستة مساكين لكل مسكين نصف صاع من طعام، أو يذبح شاة لفقراء الحرم. فإذا كنتم في أمن وصحَّة: فمن استمتع بالعمرة إلى الحج وذلك باستباحة ما حُرِّم عليه بسبب الإحرام بعد انتهاء عمرته، فعليه ذبح ما تيسر من الهدي، فمن لم يجد هَدْيًا يذبحه فعليه صيام ثلاثة أيام في أشهر الحج، وسبعة إذا فرغتم من أعمال الحج ورجعتم إلى أهليكم، تلك عشرة كاملة لا بد من صيامها. ذلك الهَدْيُ وما ترتب عليه من الصيام لمن لم يكن أهله من ساكني أرض الحرم، وخافوا الله تعالى وحافظوا على امتثال أوامره واجتناب نواهيه، واعلموا أن الله شديد العقاب لمن خالف أمره، وارتكب ما عنه زجر.",
+   "sentences": [
+    "Ẹ ṣe Hajj àti ‘Umrah ní pípé, ní mímọ́ fún Ojú Allāhu – Ẹni gíga –.",
+    "Tí ohun kan bá dí yín lọ́wọ́ láti lọ parí wọn lẹ́yìn tí ẹ ti gbé ihram fún wọn, bí ọ̀tá tàbí àìsàn, ọ̀ran-anyàn ni lórí yín láti pa èyí tí ó bá rọrùn fún yín nínú ràkúnmí tàbí màálù tàbí àgùntàn, láti fi wá ìsúnmọ́ Allāhu – Ẹni gíga –;",
+    "kí ẹ lè jáde kúrò nínú ihram yín nípa fífá irun orí tàbí gígé e kúrú; ẹ má sì ṣe fá orí yín nígbà tí wọ́n bá dí yín lọ́wọ́, títí ẹni tí wọ́n dí lọ́wọ́ yóò fi pa ẹran ọrẹ rẹ̀ ní àyè tí wọ́n ti dí i lọ́wọ́, lẹ́yìn náà kí ó tú ihram rẹ̀, gẹ́gẹ́ bí Ànábì ﷺ ṣe pa ẹran ní \"Hudaybiyah\", lẹ́yìn náà ó fá orí rẹ̀; ẹni tí wọn kò dí lọ́wọ́ kò níí pa ẹran ọrẹ àfi nínú Haram, èyí tí í ṣe àyè rẹ̀, ní ọjọ́ ọdún, ọjọ́ kẹwàá àti àwọn ọjọ́ Tashrīq tí ó tẹ̀lé e.",
+    "“Ẹnikẹ́ni nínú yín tí ó bá jẹ́ aláìsàn tàbí ìnira kan ń bẹ ní orí rẹ̀” [al-Baƙarah 2:196, ìtumọ̀ al-Ƙur’ān ti Mikail] – tí ó ní láti fá orí nígbà tí ó wà nínú ihram – kí ó fá a, ìtánràn sì wà lórí rẹ̀: kí ó gba ààwẹ̀ ọjọ́ mẹ́ta, tàbí kí ó ṣe sàráà fún mẹ́fà nínú àwọn mẹ̀kúnnù, ààbọ̀ ṣā‘ oúnjẹ fún mẹ̀kúnnù kọ̀ọ̀kan, tàbí kí ó pa àgùntàn kan fún àwọn aláìní Haram.",
+    "Nígbà tí ẹ bá wà nínú ìfọ̀kànbalẹ̀ àti àlàáfíà: ẹni tí ó bá jẹ ìgbádùn ‘Umrah títí di Hajj – ìyẹn ni ṣíṣe ẹ̀tọ́ ohun tí ihram ṣe ní èèwọ̀ fún un lẹ́yìn tí ó parí ‘Umrah rẹ̀ –, ó máa pa èyí tí ó bá rọrùn nínú ẹran ọrẹ; ẹni tí kò bá rí ẹran ọrẹ tí yóò pa, “kí ó gba ààwẹ̀ ọjọ́ mẹ́ta nínú (iṣẹ́) hajj, méje nígbà tí ẹ bá darí wálé” [al-Baƙarah 2:196, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú àwọn oṣù Hajj, àti méje nígbà tí ẹ bá parí iṣẹ́ Hajj, tí ẹ sì padà sí ọ̀dọ̀ ará ilé yín –; ìwọ̀nyẹn ni mẹ́wàá tí ó pé, tí ó di dandan láti gba ààwẹ̀ wọn.",
+    "Ẹran ọrẹ yẹn àti ààwẹ̀ tí ó tẹ̀lé e wà fún ẹni tí ará ilé rẹ̀ kì í ṣe olùgbé ilẹ̀ Haram; ẹ bẹ̀rù Allāhu – Ẹni gíga –, kí ẹ sì máa ṣọ́ títẹ̀lé àwọn àṣẹ Rẹ̀ àti jíjìnnà sí àwọn ohun tí Ó kọ̀, kí ẹ sì mọ̀ pé Allāhu le níbi ìyà fún ẹni tí ó bá yapa àṣẹ Rẹ̀, tí ó sì ṣe ohun tí Ó kọ̀."
+   ],
+   "text": "Ẹ ṣe Hajj àti ‘Umrah ní pípé, ní mímọ́ fún Ojú Allāhu – Ẹni gíga –. Tí ohun kan bá dí yín lọ́wọ́ láti lọ parí wọn lẹ́yìn tí ẹ ti gbé ihram fún wọn, bí ọ̀tá tàbí àìsàn, ọ̀ran-anyàn ni lórí yín láti pa èyí tí ó bá rọrùn fún yín nínú ràkúnmí tàbí màálù tàbí àgùntàn, láti fi wá ìsúnmọ́ Allāhu – Ẹni gíga –; kí ẹ lè jáde kúrò nínú ihram yín nípa fífá irun orí tàbí gígé e kúrú; ẹ má sì ṣe fá orí yín nígbà tí wọ́n bá dí yín lọ́wọ́, títí ẹni tí wọ́n dí lọ́wọ́ yóò fi pa ẹran ọrẹ rẹ̀ ní àyè tí wọ́n ti dí i lọ́wọ́, lẹ́yìn náà kí ó tú ihram rẹ̀, gẹ́gẹ́ bí Ànábì ﷺ ṣe pa ẹran ní \"Hudaybiyah\", lẹ́yìn náà ó fá orí rẹ̀; ẹni tí wọn kò dí lọ́wọ́ kò níí pa ẹran ọrẹ àfi nínú Haram, èyí tí í ṣe àyè rẹ̀, ní ọjọ́ ọdún, ọjọ́ kẹwàá àti àwọn ọjọ́ Tashrīq tí ó tẹ̀lé e. “Ẹnikẹ́ni nínú yín tí ó bá jẹ́ aláìsàn tàbí ìnira kan ń bẹ ní orí rẹ̀” [al-Baƙarah 2:196, ìtumọ̀ al-Ƙur’ān ti Mikail] – tí ó ní láti fá orí nígbà tí ó wà nínú ihram – kí ó fá a, ìtánràn sì wà lórí rẹ̀: kí ó gba ààwẹ̀ ọjọ́ mẹ́ta, tàbí kí ó ṣe sàráà fún mẹ́fà nínú àwọn mẹ̀kúnnù, ààbọ̀ ṣā‘ oúnjẹ fún mẹ̀kúnnù kọ̀ọ̀kan, tàbí kí ó pa àgùntàn kan fún àwọn aláìní Haram. Nígbà tí ẹ bá wà nínú ìfọ̀kànbalẹ̀ àti àlàáfíà: ẹni tí ó bá jẹ ìgbádùn ‘Umrah títí di Hajj – ìyẹn ni ṣíṣe ẹ̀tọ́ ohun tí ihram ṣe ní èèwọ̀ fún un lẹ́yìn tí ó parí ‘Umrah rẹ̀ –, ó máa pa èyí tí ó bá rọrùn nínú ẹran ọrẹ; ẹni tí kò bá rí ẹran ọrẹ tí yóò pa, “kí ó gba ààwẹ̀ ọjọ́ mẹ́ta nínú (iṣẹ́) hajj, méje nígbà tí ẹ bá darí wálé” [al-Baƙarah 2:196, ìtumọ̀ al-Ƙur’ān ti Mikail] – nínú àwọn oṣù Hajj, àti méje nígbà tí ẹ bá parí iṣẹ́ Hajj, tí ẹ sì padà sí ọ̀dọ̀ ará ilé yín –; ìwọ̀nyẹn ni mẹ́wàá tí ó pé, tí ó di dandan láti gba ààwẹ̀ wọn. Ẹran ọrẹ yẹn àti ààwẹ̀ tí ó tẹ̀lé e wà fún ẹni tí ará ilé rẹ̀ kì í ṣe olùgbé ilẹ̀ Haram; ẹ bẹ̀rù Allāhu – Ẹni gíga –, kí ẹ sì máa ṣọ́ títẹ̀lé àwọn àṣẹ Rẹ̀ àti jíjìnnà sí àwọn ohun tí Ó kọ̀, kí ẹ sì mọ̀ pé Allāhu le níbi ìyà fún ẹni tí ó bá yapa àṣẹ Rẹ̀, tí ó sì ṣe ohun tí Ó kọ̀.",
+   "backSentences": [
+    "Perform Hajj and 'Umrah completely, pure for the Face of Allah – the Exalted –.",
+    "If something prevents you from going on to complete them after you have entered ihram for them, such as an enemy or illness, it is obligatory on you to slaughter what is easy for you of camels, cattle or sheep, seeking nearness to Allah – the Exalted –;",
+    "so that you may come out of your ihram by shaving or shortening the hair of the head; and do not shave your heads while you are prevented, until the prevented person slaughters his offering at the place where he was prevented, then leaves his ihram, as the Prophet ﷺ slaughtered at \"Hudaybiyah\" and then shaved his head; one not prevented slaughters the offering only in the Sanctuary, which is its place, on the day of the Eid, the tenth day, and the days of Tashriq after it.",
+    "\"Whoever among you is ill, or has some ailment in his head\" [2:196, translation of the meanings by Mikail] – needing to shave the head while in ihram – may shave it, and a ransom is upon him: to fast three days, or give charity to six poor persons, half a sa' of food for each poor person, or slaughter a sheep for the needy of the Sanctuary.",
+    "When you are in safety and health: whoever enjoys the 'Umrah until the Hajj – that is, making lawful what the ihram had made forbidden to him after finishing his 'Umrah – must slaughter what is easy of offerings; whoever does not find an offering to slaughter, \"let him fast three days in (the rites of) Hajj, seven when you return home\" [2:196, translation of the meanings by Mikail] – in the months of Hajj, and seven when you finish the rites of Hajj and return to your families –; those are ten complete, which must be fasted.",
+    "That offering and the fasting that follows it are for one whose family is not of the dwellers of the land of the Sanctuary; fear Allah – the Exalted –, and keep to following His commands and avoiding what He forbids, and know that Allah is severe in punishment to whoever goes against His command and does what He forbade."
+   ],
+   "backTranslation": "Perform Hajj and 'Umrah completely, pure for the Face of Allah – the Exalted –. If something prevents you from going on to complete them after you have entered ihram for them, such as an enemy or illness, it is obligatory on you to slaughter what is easy for you of camels, cattle or sheep, seeking nearness to Allah – the Exalted –; so that you may come out of your ihram by shaving or shortening the hair of the head; and do not shave your heads while you are prevented, until the prevented person slaughters his offering at the place where he was prevented, then leaves his ihram, as the Prophet ﷺ slaughtered at \"Hudaybiyah\" and then shaved his head; one not prevented slaughters the offering only in the Sanctuary, which is its place, on the day of the Eid, the tenth day, and the days of Tashriq after it. \"Whoever among you is ill, or has some ailment in his head\" [2:196, translation of the meanings by Mikail] – needing to shave the head while in ihram – may shave it, and a ransom is upon him: to fast three days, or give charity to six poor persons, half a sa' of food for each poor person, or slaughter a sheep for the needy of the Sanctuary. When you are in safety and health: whoever enjoys the 'Umrah until the Hajj – that is, making lawful what the ihram had made forbidden to him after finishing his 'Umrah – must slaughter what is easy of offerings; whoever does not find an offering to slaughter, \"let him fast three days in (the rites of) Hajj, seven when you return home\" [2:196, translation of the meanings by Mikail] – in the months of Hajj, and seven when you finish the rites of Hajj and return to your families –; those are ten complete, which must be fasted. That offering and the fasting that follows it are for one whose family is not of the dwellers of the land of the Sanctuary; fear Allah – the Exalted –, and keep to following His commands and avoiding what He forbids, and know that Allah is severe in punishment to whoever goes against His command and does what He forbade.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hajj",
+    "m.nabi",
+    "m.saw",
+    "m.siyam",
+    "m.umrah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:196",
+     "sura": 2,
+     "aya": 196,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ẹnikẹ́ni nínú yín tí ó bá jẹ́ aláìsàn tàbí ìnira kan ń bẹ ní orí rẹ̀",
+     "ar": "فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ بِهِ أَذًى مِّن رَّأْسِهِ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:196",
+     "sura": 2,
+     "aya": 196,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "kí ó gba ààwẹ̀ ọjọ́ mẹ́ta nínú (iṣẹ́) hajj, méje nígbà tí ẹ bá darí wálé",
+     "ar": "فَصِيَامُ ثَلَاثَةِ أَيَّامٍ فِي الْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:197",
+   "ar": "وقت الحج أشهر معلومات، وهي: شوال، وذو القعدة، وعشر من ذي الحجة. فمن أوجب الحج على نفسه فيهن بالإحرام، فيحرم عليه الجماع ومقدماته القولية والفعلية، ويحرم عليه الخروج عن طاعة الله تعالى بفعل المعاصي، والجدال في الحج الذي يؤدي إلى الغضب والكراهية. وما تفعلوا من خير يعلمه الله، فيجازي كلا على عمله. وخذوا لأنفسكم زادًا من الطعام والشراب لسفر الحج، وزادًا من صالح الأعمال للدار الآخرة، فإن خير الزاد تقوى الله، وخافوني يا أصحاب العقول السليمة.",
+   "sentences": [
+    "Àkókò Hajj ni àwọn oṣù tí a mọ̀: Shawwāl, Dhul-Ƙa‘dah àti mẹ́wàá nínú Dhul-Hijjah.",
+    "Ẹnikẹ́ni tí ó bá ṣe Hajj ní ọ̀ran-anyàn lórí ara rẹ̀ nínú wọn nípa gbígbé ihram, súnmọ́ obìnrin àti àwọn ohun tí ó ń ṣáájú rẹ̀ ní ọ̀rọ̀ àti ní ìṣe di èèwọ̀ fún un; jíjáde kúrò níbi títẹ̀lé àṣẹ Allāhu – Ẹni gíga – nípa ṣíṣe àwọn ẹ̀ṣẹ̀ sì di èèwọ̀ fún un, àti àríyànjiyàn nínú Hajj tí ó ń yọrí sí ìbínú àti ìkórìíra.",
+    "“Ohunkóhun tí ẹ bá ṣe ní rere, Allāhu mọ̀ ọ́n” [al-Baƙarah 2:197, ìtumọ̀ al-Ƙur’ān ti Mikail], Ó sì máa san ẹnì kọ̀ọ̀kan ní ẹ̀san iṣẹ́ rẹ̀.",
+    "Ẹ mú èsè oúnjẹ àti ohun mímu lọ́wọ́ fún ara yín fún ìrìn-àjò Hajj, àti èsè iṣẹ́ rere fún Ilé Ìkẹ́yìn, nítorí pé èsè tí ó lóore jùlọ ni ìbẹ̀rù Allāhu; ẹ bẹ̀rù Mi, ẹ̀yin onílàákàyè tí ó yè kooro."
+   ],
+   "text": "Àkókò Hajj ni àwọn oṣù tí a mọ̀: Shawwāl, Dhul-Ƙa‘dah àti mẹ́wàá nínú Dhul-Hijjah. Ẹnikẹ́ni tí ó bá ṣe Hajj ní ọ̀ran-anyàn lórí ara rẹ̀ nínú wọn nípa gbígbé ihram, súnmọ́ obìnrin àti àwọn ohun tí ó ń ṣáájú rẹ̀ ní ọ̀rọ̀ àti ní ìṣe di èèwọ̀ fún un; jíjáde kúrò níbi títẹ̀lé àṣẹ Allāhu – Ẹni gíga – nípa ṣíṣe àwọn ẹ̀ṣẹ̀ sì di èèwọ̀ fún un, àti àríyànjiyàn nínú Hajj tí ó ń yọrí sí ìbínú àti ìkórìíra. “Ohunkóhun tí ẹ bá ṣe ní rere, Allāhu mọ̀ ọ́n” [al-Baƙarah 2:197, ìtumọ̀ al-Ƙur’ān ti Mikail], Ó sì máa san ẹnì kọ̀ọ̀kan ní ẹ̀san iṣẹ́ rẹ̀. Ẹ mú èsè oúnjẹ àti ohun mímu lọ́wọ́ fún ara yín fún ìrìn-àjò Hajj, àti èsè iṣẹ́ rere fún Ilé Ìkẹ́yìn, nítorí pé èsè tí ó lóore jùlọ ni ìbẹ̀rù Allāhu; ẹ bẹ̀rù Mi, ẹ̀yin onílàákàyè tí ó yè kooro.",
+   "backSentences": [
+    "The time of Hajj is the known months: Shawwal, Dhu al-Qa'dah and ten of Dhu al-Hijjah.",
+    "Whoever makes Hajj obligatory on himself in them by entering ihram, approaching women and what precedes it in word and deed become forbidden to him; and going out of obedience to Allah – the Exalted – by committing sins becomes forbidden to him, and disputing in Hajj that leads to anger and hatred.",
+    "\"Whatever good you do, Allah knows it\" [2:197, translation of the meanings by Mikail], and He will recompense each one for his deed.",
+    "Take provision of food and drink for yourselves for the journey of Hajj, and provision of good deeds for the Last Abode, for the best provision is fear of Allah; and fear Me, O people of sound minds."
+   ],
+   "backTranslation": "The time of Hajj is the known months: Shawwal, Dhu al-Qa'dah and ten of Dhu al-Hijjah. Whoever makes Hajj obligatory on himself in them by entering ihram, approaching women and what precedes it in word and deed become forbidden to him; and going out of obedience to Allah – the Exalted – by committing sins becomes forbidden to him, and disputing in Hajj that leads to anger and hatred. \"Whatever good you do, Allah knows it\" [2:197, translation of the meanings by Mikail], and He will recompense each one for his deed. Take provision of food and drink for yourselves for the journey of Hajj, and provision of good deeds for the Last Abode, for the best provision is fear of Allah; and fear Me, O people of sound minds.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.hajj"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:197",
+     "sura": 2,
+     "aya": 197,
+     "sourceKey": "yoruba_mikail",
+     "source": "the yoruba_mikail translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Ohunkóhun tí ẹ bá ṣe ní rere, Allāhu mọ̀ ọ́n",
+     "ar": "وَمَا تَفْعَلُوا مِنْ خَيْرٍ يَعْلَمْهُ اللَّهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:198",
+   "ar": "ليس عليكم حرج في أن تطلبوا رزقًا من ربكم بالربح من التجارة في أيام الحج. فإذا دفعتم بعد غروب الشمس راجعين من \"عرفات\" -وهي المكان الذي يقف فيه الحجاج يوم التاسع من ذي الحجة- فاذكروا الله بالتسبيح والتلبية والدعاء عند المشعر الحرام -\"المزدلفة\"-، واذكروا الله على الوجه الصحيح الذي هداكم إليه، ولقد كنتم من قبل هذا الهدى في ضلال لا تعرفون معه الحق.",
+   "sentences": [
+    "Kò sí ìnira fún yín láti wá arísìkí láti ọ̀dọ̀ Olúwa yín nípa èrè òwò ní àwọn ọjọ́ Hajj.",
+    "Nígbà tí ẹ bá ń dà kúrò lẹ́yìn wíwọ̀ òòrùn, tí ẹ ń padà bọ̀ láti \"‘Arafāt\" – òun ni àyè tí àwọn alálàjí ń dúró sí ní ọjọ́ kẹsàn-án Dhul-Hijjah –, ẹ ṣèrántí Allāhu pẹ̀lú ṣíṣe àfọ̀mọ́ fún Un, títalbiyah àti àdúà ní ẹ̀gbẹ́ àyè àpọ́nlé – \"Muzdalifah\" –, kí ẹ sì ṣèrántí Allāhu ní ọ̀nà tó tọ́ tí Ó tọ́ yín sí; dájúdájú ṣíwájú ìmọ̀nà yìí ẹ wà nínú ìṣìnà tí ẹ kò fi mọ òdodo."
+   ],
+   "text": "Kò sí ìnira fún yín láti wá arísìkí láti ọ̀dọ̀ Olúwa yín nípa èrè òwò ní àwọn ọjọ́ Hajj. Nígbà tí ẹ bá ń dà kúrò lẹ́yìn wíwọ̀ òòrùn, tí ẹ ń padà bọ̀ láti \"‘Arafāt\" – òun ni àyè tí àwọn alálàjí ń dúró sí ní ọjọ́ kẹsàn-án Dhul-Hijjah –, ẹ ṣèrántí Allāhu pẹ̀lú ṣíṣe àfọ̀mọ́ fún Un, títalbiyah àti àdúà ní ẹ̀gbẹ́ àyè àpọ́nlé – \"Muzdalifah\" –, kí ẹ sì ṣèrántí Allāhu ní ọ̀nà tó tọ́ tí Ó tọ́ yín sí; dájúdájú ṣíwájú ìmọ̀nà yìí ẹ wà nínú ìṣìnà tí ẹ kò fi mọ òdodo.",
+   "backSentences": [
+    "There is no hardship on you in seeking provision from your Lord through the profit of trade in the days of Hajj.",
+    "When you pour forth after sunset, returning from \"Arafat\" – the place where the pilgrims stand on the ninth day of Dhu al-Hijjah –, remember Allah with glorifying Him, the talbiyah and supplication at the place of honour – \"Muzdalifah\" –, and remember Allah in the right way to which He guided you; indeed before this guidance you were in misguidance in which you did not know the truth."
+   ],
+   "backTranslation": "There is no hardship on you in seeking provision from your Lord through the profit of trade in the days of Hajj. When you pour forth after sunset, returning from \"Arafat\" – the place where the pilgrims stand on the ninth day of Dhu al-Hijjah –, remember Allah with glorifying Him, the talbiyah and supplication at the place of honour – \"Muzdalifah\" –, and remember Allah in the right way to which He guided you; indeed before this guidance you were in misguidance in which you did not know the truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hajj",
+    "m.huda",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:199",
+   "ar": "وليكن اندفاعكم من \"عرفات\" التي أفاض منها إبراهيم عليه السلام مخالفين بذلك من لا يقف بها من أهل الجاهلية، واسألوا الله أن يغفر لكم ذنوبكم. إن الله غفور لعباده المستغفرين التائبين، رحيم بهم.",
+   "sentences": [
+    "Kí ìdàkúrò yín jẹ́ láti \"‘Arafāt\" tí ’Ibrọ̄hīm – kí ìkẹ́ Ọlọ́hun máa bá a – ti dà kúrò, kí ẹ fi bẹ́ẹ̀ yapa àwọn ara àìmọ̀kan tí wọn kì í dúró síbẹ̀, kí ẹ sì tọrọ lọ́wọ́ Allāhu pé kí Ó forí àwọn ẹ̀ṣẹ̀ yín jìn yín.",
+    "Dájúdájú Allāhu ni Aláforíjìn fún àwọn ẹrú Rẹ̀ tí ń tọrọ àforíjìn, tí wọ́n sì ń ronú pìwàdà, Aláàánú wọn."
+   ],
+   "text": "Kí ìdàkúrò yín jẹ́ láti \"‘Arafāt\" tí ’Ibrọ̄hīm – kí ìkẹ́ Ọlọ́hun máa bá a – ti dà kúrò, kí ẹ fi bẹ́ẹ̀ yapa àwọn ara àìmọ̀kan tí wọn kì í dúró síbẹ̀, kí ẹ sì tọrọ lọ́wọ́ Allāhu pé kí Ó forí àwọn ẹ̀ṣẹ̀ yín jìn yín. Dájúdájú Allāhu ni Aláforíjìn fún àwọn ẹrú Rẹ̀ tí ń tọrọ àforíjìn, tí wọ́n sì ń ronú pìwàdà, Aláàánú wọn.",
+   "backSentences": [
+    "Let your pouring forth be from \"Arafat\", from which Abraham – may the mercy of Allah be upon him – poured forth, thereby going against the people of ignorance who did not stand there, and ask Allah to forgive you your sins.",
+    "Indeed Allah is Forgiving to His servants who seek forgiveness and repent, Merciful to them."
+   ],
+   "backTranslation": "Let your pouring forth be from \"Arafat\", from which Abraham – may the mercy of Allah be upon him – poured forth, thereby going against the people of ignorance who did not stand there, and ask Allah to forgive you your sins. Indeed Allah is Forgiving to His servants who seek forgiveness and repent, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:200",
+   "ar": "فإذا أتممتم عبادتكم، وفرغتم من أعمال الحج، فأكثروا من ذكر الله والثناء عليه، مثل ذكركم مفاخر آبائكم وأعظم من ذلك. فمن الناس فريق يجعل همه الدنيا فقط، فيدعو قائلا ربنا آتنا في الدنيا صحة، ومالا وأولادًا، وهؤلاء ليس لهم في الآخرة حظ ولا نصيب؛ لرغبتهم عنها وقَصْرِ هَمِّهم على الدنيا.",
+   "sentences": [
+    "Nígbà tí ẹ bá parí ìjọ́sìn yín, tí ẹ sì ti parí iṣẹ́ Hajj, ẹ máa ṣe ìrántí Allāhu àti ìyìn Rẹ̀ ní ọ̀pọ̀lọpọ̀, gẹ́gẹ́ bí ẹ ṣe ń ṣèrántí àwọn ìgbéraga àwọn bàbá yín, tàbí jù bẹ́ẹ̀ lọ.",
+    "Apá kan nínú àwọn ènìyàn ń sọ ayé nìkan di àníyàn wọn, wọ́n á máa ṣe àdúà pé: Olúwa wa, fún wa ní àlàáfíà ara, owó àti ọmọ ní ayé; àwọn wọ̀nyí kò ní ìpín tàbí ojú rere kankan ní Ọjọ́ Ìkẹ́yìn;",
+    "nítorí pé wọ́n kọ ẹ̀yìn sí i, wọ́n sì fi àníyàn wọn mọ ayé nìkan."
+   ],
+   "text": "Nígbà tí ẹ bá parí ìjọ́sìn yín, tí ẹ sì ti parí iṣẹ́ Hajj, ẹ máa ṣe ìrántí Allāhu àti ìyìn Rẹ̀ ní ọ̀pọ̀lọpọ̀, gẹ́gẹ́ bí ẹ ṣe ń ṣèrántí àwọn ìgbéraga àwọn bàbá yín, tàbí jù bẹ́ẹ̀ lọ. Apá kan nínú àwọn ènìyàn ń sọ ayé nìkan di àníyàn wọn, wọ́n á máa ṣe àdúà pé: Olúwa wa, fún wa ní àlàáfíà ara, owó àti ọmọ ní ayé; àwọn wọ̀nyí kò ní ìpín tàbí ojú rere kankan ní Ọjọ́ Ìkẹ́yìn; nítorí pé wọ́n kọ ẹ̀yìn sí i, wọ́n sì fi àníyàn wọn mọ ayé nìkan.",
+   "backSentences": [
+    "When you have completed your worship and finished the rites of Hajj, remember Allah and praise Him much, as you used to remember the boasts of your fathers, or more than that.",
+    "A group of people make the world alone their concern, praying: Our Lord, give us health, wealth and children in the world; these have no share or portion in the Hereafter;",
+    "because they turned their backs on it and confined their concern to the world."
+   ],
+   "backTranslation": "When you have completed your worship and finished the rites of Hajj, remember Allah and praise Him much, as you used to remember the boasts of your fathers, or more than that. A group of people make the world alone their concern, praying: Our Lord, give us health, wealth and children in the world; these have no share or portion in the Hereafter; because they turned their backs on it and confined their concern to the world.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.hajj",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:201",
+   "ar": "ومن الناس فريق مؤمن يقول في دعائه: ربنا آتنا في الدنيا عافية ورزقًا وعلمًا نافعًا، وعملا صالحًا، وغير ذلك من أمور الدين والدنيا، وفي الآخرة الجنة، واصرف عنَّا عذاب النار. وهذا الدعاء من أجمع الأدعية، ولهذا كان أكثر دعاء النبي صلى الله عليه وسلم، كما ثبت في الصحيحين.",
+   "sentences": [
+    "Apá kan nínú àwọn ènìyàn jẹ́ onígbàgbọ́ òdodo, tí ó ń sọ nínú àdúà rẹ̀ pé: Olúwa wa, fún wa ní àlàáfíà, arísìkí, ìmọ̀ tí ó ṣàǹfààní àti iṣẹ́ rere ní ayé, àti àwọn ọ̀rọ̀ ẹ̀sìn àti ti ayé mìíràn, kí O sì fún wa ní Ọgbà Ìdẹ̀ra ní Ọjọ́ Ìkẹ́yìn, kí O sì ṣẹ́rí ìyà Iná kúrò lọ́dọ̀ wa.",
+    "Àdúà yìí wà nínú àwọn àdúà tí ó kó n̄ǹkan jọ jùlọ; nítorí èyí ni, gẹ́gẹ́ bí ó ti fìdí múlẹ̀ nínú Ṣahīh méjèèjì, \"كان أكثر دعاء النبي\" (HadeethEnc 5502: https://hadeethenc.com/ar/browse/hadith/5502) ﷺ."
+   ],
+   "text": "Apá kan nínú àwọn ènìyàn jẹ́ onígbàgbọ́ òdodo, tí ó ń sọ nínú àdúà rẹ̀ pé: Olúwa wa, fún wa ní àlàáfíà, arísìkí, ìmọ̀ tí ó ṣàǹfààní àti iṣẹ́ rere ní ayé, àti àwọn ọ̀rọ̀ ẹ̀sìn àti ti ayé mìíràn, kí O sì fún wa ní Ọgbà Ìdẹ̀ra ní Ọjọ́ Ìkẹ́yìn, kí O sì ṣẹ́rí ìyà Iná kúrò lọ́dọ̀ wa. Àdúà yìí wà nínú àwọn àdúà tí ó kó n̄ǹkan jọ jùlọ; nítorí èyí ni, gẹ́gẹ́ bí ó ti fìdí múlẹ̀ nínú Ṣahīh méjèèjì, \"كان أكثر دعاء النبي\" (HadeethEnc 5502: https://hadeethenc.com/ar/browse/hadith/5502) ﷺ.",
+   "backSentences": [
+    "A group of people are believers who say in their supplication: Our Lord, give us well-being, provision, beneficial knowledge and good deeds in the world, and other matters of religion and the world, and give us Paradise in the Hereafter, and turn the punishment of the Fire away from us.",
+    "This supplication is among the most comprehensive supplications; for this reason, as is established in the two Sahihs, \"it was the most frequent supplication of the Prophet\" (HadeethEnc 5502, kept in Arabic) ﷺ."
+   ],
+   "backTranslation": "A group of people are believers who say in their supplication: Our Lord, give us well-being, provision, beneficial knowledge and good deeds in the world, and other matters of religion and the world, and give us Paradise in the Hereafter, and turn the punishment of the Fire away from us. This supplication is among the most comprehensive supplications; for this reason, as is established in the two Sahihs, \"it was the most frequent supplication of the Prophet\" (HadeethEnc 5502, kept in Arabic) ﷺ.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.jannah",
+    "m.nar",
+    "m.rabb",
+    "m.saw"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "كان أكثر دعاء النبي",
+     "source": "HadeethEnc",
+     "hadith": "5502",
+     "url": "https://hadeethenc.com/ar/browse/hadith/5502",
+     "ref": "HadeethEnc 5502 (متفق عليه, صحيح): the report of the Prophet's most frequent supplication, as the Muyassar refers to it"
+    }
+   ],
+   "hadithHuman": [
+    {
+     "kind": "hadith-human",
+     "hadith": "5502",
+     "lang": "yo",
+     "ar": "كان أكثر دعاء النبي",
+     "text": "Adura ti Anabi maa n ṣe loorekoore ju",
+     "source": "HadeethEnc",
+     "url": "https://hadeethenc.com/yo/browse/hadith/5502"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:202",
+   "ar": "أولئك الداعون بهذا الدعاء لهم ثواب عظيم بسبب ما كسبوه من الأعمال الصالحة. والله سريع الحساب، مُحْصٍ أعمال عباده، ومجازيهم بها.",
+   "sentences": [
+    "Àwọn tí ń ṣe àdúà yìí, ẹ̀san ńlá ń bẹ fún wọn nítorí àwọn iṣẹ́ rere tí wọ́n ṣe.",
+    "Allāhu sì ni Olùyára níbi ìṣírò, Ó ń ka àwọn iṣẹ́ àwọn ẹrú Rẹ̀, Ó sì máa san wọ́n ní ẹ̀san rẹ̀."
+   ],
+   "text": "Àwọn tí ń ṣe àdúà yìí, ẹ̀san ńlá ń bẹ fún wọn nítorí àwọn iṣẹ́ rere tí wọ́n ṣe. Allāhu sì ni Olùyára níbi ìṣírò, Ó ń ka àwọn iṣẹ́ àwọn ẹrú Rẹ̀, Ó sì máa san wọ́n ní ẹ̀san rẹ̀.",
+   "backSentences": [
+    "Those who make this supplication have a great reward because of the good deeds they earned.",
+    "And Allah is swift in reckoning; He counts the deeds of His servants and will recompense them for them."
+   ],
+   "backTranslation": "Those who make this supplication have a great reward because of the good deeds they earned. And Allah is swift in reckoning; He counts the deeds of His servants and will recompense them for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:204",
+   "ar": "وبعض الناس من المنافقين يعجبك -أيها الرسول- كلامه الفصيح الذي يريد به حظًّا من حظوظ الدنيا لا الآخرة، ويحلف مستشهدًا بالله على ما في قلبه من محبة الإسلام، وفي هذا غاية الجرأة على الله، وهو شديد العداوة والخصومة للإسلام والمسلمين.",
+   "sentences": [
+    "Apá kan nínú àwọn ènìyàn, nínú àwọn ṣọ̀bẹ-ṣèlu, ọ̀rọ̀ ẹnu rẹ̀ tí ó já gaara ń ṣe ọ́ ní kàyéfì – ìwọ Òjíṣẹ́ –, èyí tí ó fi ń wá ìpín kan nínú ìpín ayé, kì í ṣe ti Ọjọ́ Ìkẹ́yìn; ó sì ń búra, ó ń fi Allāhu jẹ́rìí sí ohun tí ó wà nínú ọkàn rẹ̀ nínú ìfẹ́ Islām; nínú èyí sì ni òpin ìkọjá-àyè sí Allāhu wà; òun sì ni ẹni tí ọ̀tá rẹ̀ àti ìjà rẹ̀ le jùlọ sí Islām àti àwọn mùsùlùmí."
+   ],
+   "text": "Apá kan nínú àwọn ènìyàn, nínú àwọn ṣọ̀bẹ-ṣèlu, ọ̀rọ̀ ẹnu rẹ̀ tí ó já gaara ń ṣe ọ́ ní kàyéfì – ìwọ Òjíṣẹ́ –, èyí tí ó fi ń wá ìpín kan nínú ìpín ayé, kì í ṣe ti Ọjọ́ Ìkẹ́yìn; ó sì ń búra, ó ń fi Allāhu jẹ́rìí sí ohun tí ó wà nínú ọkàn rẹ̀ nínú ìfẹ́ Islām; nínú èyí sì ni òpin ìkọjá-àyè sí Allāhu wà; òun sì ni ẹni tí ọ̀tá rẹ̀ àti ìjà rẹ̀ le jùlọ sí Islām àti àwọn mùsùlùmí.",
+   "backSentences": [
+    "Among people, among the hypocrites, is one whose eloquent speech amazes you – O Messenger –, by which he seeks a share of the shares of the world, not of the Hereafter; and he swears, calling Allah to witness to what is in his heart of love for Islam; and in this is the utmost audacity towards Allah; and he is the most severe in enmity and dispute against Islam and the Muslims."
+   ],
+   "backTranslation": "Among people, among the hypocrites, is one whose eloquent speech amazes you – O Messenger –, by which he seeks a share of the shares of the world, not of the Hereafter; and he swears, calling Allah to witness to what is in his heart of love for Islam; and in this is the utmost audacity towards Allah; and he is the most severe in enmity and dispute against Islam and the Muslims.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:205",
+   "ar": "وإذا خرج من عندك أيها الرسول، جَدَّ ونَشِط في الأرض ليفسد فيها، ويتلف زروع الناس، ويقتل ماشيتهم. والله لا يحب الفساد.",
+   "sentences": [
+    "Nígbà tí ó bá kúrò lọ́dọ̀ rẹ – ìwọ Òjíṣẹ́ –, yóò làkàkà, yóò sì takuntakun lórí ilẹ̀ láti ṣèbàjẹ́ nínú rẹ̀, yóò ba àwọn n̄ǹkan oko àwọn ènìyàn jẹ́, yóò sì pa àwọn ẹran-ọ̀sìn wọn.",
+    "Allāhu kò sì nífẹ̀ẹ́ ìbàjẹ́."
+   ],
+   "text": "Nígbà tí ó bá kúrò lọ́dọ̀ rẹ – ìwọ Òjíṣẹ́ –, yóò làkàkà, yóò sì takuntakun lórí ilẹ̀ láti ṣèbàjẹ́ nínú rẹ̀, yóò ba àwọn n̄ǹkan oko àwọn ènìyàn jẹ́, yóò sì pa àwọn ẹran-ọ̀sìn wọn. Allāhu kò sì nífẹ̀ẹ́ ìbàjẹ́.",
+   "backSentences": [
+    "When he leaves you – O Messenger –, he strives and labours in the land to spread corruption in it, ruins people's crops and kills their livestock.",
+    "And Allah does not love corruption."
+   ],
+   "backTranslation": "When he leaves you – O Messenger –, he strives and labours in the land to spread corruption in it, ruins people's crops and kills their livestock. And Allah does not love corruption.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:206",
+   "ar": "وإذا نُصِح ذلك المنافق المفسد، وقيل له: اتق الله واحذر عقابه، وكُفَّ عن الفساد في الأرض، لم يقبل النصيحة، بل يحمله الكبر وحميَّة الجاهلية على مزيد من الآثام، فَحَسْبُه جهنم وكافيته عذابًا، ولبئس الفراش هي.",
+   "sentences": [
+    "Nígbà tí wọ́n bá gba ṣọ̀bẹ-ṣèlu olùbàjẹ́ yẹn ní ìmọ̀ràn, tí wọ́n sọ fún un pé: Bẹ̀rù Allāhu, ṣọ́ra fún ìyà Rẹ̀, kí o sì jáwọ́ nínú ìbàjẹ́ lórí ilẹ̀, kò níí gba ìmọ̀ràn náà, ṣùgbọ́n ìgbéraga àti ìtara àìmọ̀kan yóò tì í sí ẹ̀ṣẹ̀ míràn sí i; nítorí náà Jahanamọ ti tó o, ó sì tó o ní ìyà; ibùsùn náà sì burú."
+   ],
+   "text": "Nígbà tí wọ́n bá gba ṣọ̀bẹ-ṣèlu olùbàjẹ́ yẹn ní ìmọ̀ràn, tí wọ́n sọ fún un pé: Bẹ̀rù Allāhu, ṣọ́ra fún ìyà Rẹ̀, kí o sì jáwọ́ nínú ìbàjẹ́ lórí ilẹ̀, kò níí gba ìmọ̀ràn náà, ṣùgbọ́n ìgbéraga àti ìtara àìmọ̀kan yóò tì í sí ẹ̀ṣẹ̀ míràn sí i; nítorí náà Jahanamọ ti tó o, ó sì tó o ní ìyà; ibùsùn náà sì burú.",
+   "backSentences": [
+    "When that corrupting hypocrite is advised and told: Fear Allah, beware of His punishment and stop spreading corruption in the land, he does not accept the advice; rather arrogance and the zeal of ignorance push him to more sins; so Hell is enough for him and suffices him as punishment; and evil indeed is that bed."
+   ],
+   "backTranslation": "When that corrupting hypocrite is advised and told: Fear Allah, beware of His punishment and stop spreading corruption in the land, he does not accept the advice; rather arrogance and the zeal of ignorance push him to more sins; so Hell is enough for him and suffices him as punishment; and evil indeed is that bed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:207",
+   "ar": "وبعض الناس يبيع نفسه طلبًا لرضا الله عنه، بالجهاد في سبيله، والتزام طاعته. والله رءوف بالعباد، يرحم عباده المؤمنين رحمة واسعة في عاجلهم وآجلهم، فيجازبهم أحسن الجزاء.",
+   "sentences": [
+    "Apá kan nínú àwọn ènìyàn ń ta ẹ̀mí ara rẹ̀ láti wá ìyọ́nú Allāhu sí i, nípa jíjagun ẹ̀sìn ní ojú ọ̀nà Rẹ̀ àti rírọ̀ mọ́ títẹ̀lé àṣẹ Rẹ̀.",
+    "Allāhu sì ni Aláàánú fún àwọn ẹrú Rẹ̀; Ó ń ṣàánú àwọn ẹrú Rẹ̀ onígbàgbọ́ òdodo ní àánú tí ó gbòòrò ní ayé àti ní ọ̀run, Ó sì máa san wọ́n ní ẹ̀san tí ó dára jùlọ."
+   ],
+   "text": "Apá kan nínú àwọn ènìyàn ń ta ẹ̀mí ara rẹ̀ láti wá ìyọ́nú Allāhu sí i, nípa jíjagun ẹ̀sìn ní ojú ọ̀nà Rẹ̀ àti rírọ̀ mọ́ títẹ̀lé àṣẹ Rẹ̀. Allāhu sì ni Aláàánú fún àwọn ẹrú Rẹ̀; Ó ń ṣàánú àwọn ẹrú Rẹ̀ onígbàgbọ́ òdodo ní àánú tí ó gbòòrò ní ayé àti ní ọ̀run, Ó sì máa san wọ́n ní ẹ̀san tí ó dára jùlọ.",
+   "backSentences": [
+    "Among people is one who sells his soul seeking the pleasure of Allah with him, by striving in His way and holding to obedience to Him.",
+    "And Allah is Kind to His servants; He has vast mercy on His believing servants in this world and the next, and will recompense them with the best recompense."
+   ],
+   "backTranslation": "Among people is one who sells his soul seeking the pleasure of Allah with him, by striving in His way and holding to obedience to Him. And Allah is Kind to His servants; He has vast mercy on His believing servants in this world and the next, and will recompense them with the best recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
