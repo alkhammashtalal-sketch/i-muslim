@@ -15328,6 +15328,303 @@
    "translator": "Claude Opus 5.5"
   },
   {
+   "id": "3633:sharh",
+   "hadith": "3633",
+   "field": "sharh",
+   "ar": "إن من أشدِّ الكذبِ على الله تعالى : أن يَنْسبَ الرجل نفسه إلى غير أبيه الحقيقي أو يَنْسِبَه أحدٌ إلى غير أبيه فيُقِرَّه على ذلك. فهذا من أشدِّ أنواع الكذب، وإن من أعظم الكذب وأشده عند الله تعالى كذلك أن يدعي المرء أنه رأى في المنام شيئًا ولم يره أصلًا، وإن من أعظم الكذب وأشده عند الله تعالى أيضًا أن ينسب للنبي صلى الله عليه وسلم قولًا أو فعلًا أو تقريرًا ولم يوجد منه صلى الله عليه وسلم .",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "Waxaa ka mid ah beenta ugu daran ee Ilaahay ee sarreeya laga sheego: in ninku isku abtiriyo nin aan ahayn aabbihiis dhabta ah, ama qof kale u abtiriyo nin aan aabbihiis ahayn oo uu taas ku qirto.",
+    "Tani waa beenta noocyadeeda ugu daran, sidoo kale waxaa ka mid ah beenta ugu weyn uguna daran Ilaahay ee sarreeya agtiisa in qofku sheegto inuu riyo ku arkay wax aanu marnaba arkin, sidoo kale waxaa ka mid ah beenta ugu weyn uguna daran Ilaahay ee sarreeya agtiisa in Nabiga nabadgelyo iyo naxariis Allaha siiyee loo nisbeeyo hadal, fal ama ogolaansho aan isaga nabadgelyo iyo naxariis Allaha siiyee ka imaan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Waxaa ka mid ah beenta ugu daran ee Ilaahay ee sarreeya laga sheego: in ninku isku abtiriyo nin aan ahayn aabbihiis dhabta ah, ama qof kale u abtiriyo nin aan aabbihiis ahayn oo uu taas ku qirto. Tani waa beenta noocyadeeda ugu daran, sidoo kale waxaa ka mid ah beenta ugu weyn uguna daran Ilaahay ee sarreeya agtiisa in qofku sheegto inuu riyo ku arkay wax aanu marnaba arkin, sidoo kale waxaa ka mid ah beenta ugu weyn uguna daran Ilaahay ee sarreeya agtiisa in Nabiga nabadgelyo iyo naxariis Allaha siiyee loo nisbeeyo hadal, fal ama ogolaansho aan isaga nabadgelyo iyo naxariis Allaha siiyee ka imaan.",
+   "backSentences": [
+    "Among the gravest lies told against Allah the Exalted: that a man ascribes himself to someone other than his real father, or that someone else ascribes him to someone other than his father and he accepts it.",
+    "This is among the gravest kinds of lying; likewise, among the greatest and gravest lies before Allah the Exalted is that a person claims he saw something in a dream which he never saw at all; and likewise among the greatest and gravest lies before Allah the Exalted is that a saying, a deed or an approval is ascribed to the Prophet, peace and blessings of Allah be upon him, which did not come from him, peace and blessings of Allah be upon him."
+   ],
+   "backTranslation": "Among the gravest lies told against Allah the Exalted: that a man ascribes himself to someone other than his real father, or that someone else ascribes him to someone other than his father and he accepts it. This is among the gravest kinds of lying; likewise, among the greatest and gravest lies before Allah the Exalted is that a person claims he saw something in a dream which he never saw at all; and likewise among the greatest and gravest lies before Allah the Exalted is that a saying, a deed or an approval is ascribed to the Prophet, peace and blessings of Allah be upon him, which did not come from him, peace and blessings of Allah be upon him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3633:benefits",
+   "hadith": "3633",
+   "field": "benefits",
+   "ar": [
+    "أن الانتساب إلى غير أبيه كبيرة؛لأن فيها تضييعًا للأنساب، وإدخال على الأسر ما ليس منه، ويترتب على ذلك محاذير شرعية كثيرة.",
+    "الكذب في الرؤيا كبيرة؛ لأنه كذِبٌ على الله -تعالى-.",
+    "الكذب على رسول الله -صلى الله عليه وسلم- كبيرة من كبائر الذنوب.",
+    "حرص الإسلام على تربية أتباعه على الصدق في كل الأحوال في النوم واليقظة، ومع الله -تعالى- ومع رسوله -صلى الله عليه وسلم- ومع النفس؛ فالصدق منجاة وطمأنينة وسكينة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3633",
+   "sentences": [
+    "In qofku isku abtiriyo nin aan aabbihiis ahayn waa dembi weyn; maxaa yeelay waxaa ku jira lumin abtirsiinta, iyo in qoysaska lagu daro qof aan ka mid ahayn, waxaana taas ka dhasha waxyaabo badan oo sharcigu reebay.",
+    "Been ka sheegidda riyada waa dembi weyn;",
+    "maxaa yeelay waa been laga sheegay Ilaahay ee sarreeya.",
+    "Been ka sheegidda Rasuulka nabadgelyo iyo naxariis Allaha siiyee waa dembi ka mid ah dembiyada waaweyn.",
+    "Danaynta Islaamku u leeyahay inuu raacsankiisa ku barbaariyo runta xaalad kasta, hurdada iyo soo jeedka, Ilaahay ee sarreeya la joogo, Rasuulkiisa nabadgelyo iyo naxariis Allaha siiyee la joogo iyo naftaba;",
+    "maxaa yeelay runtu waa badbaado, xasilooni iyo degganaan."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": [
+    "In qofku isku abtiriyo nin aan aabbihiis ahayn waa dembi weyn; maxaa yeelay waxaa ku jira lumin abtirsiinta, iyo in qoysaska lagu daro qof aan ka mid ahayn, waxaana taas ka dhasha waxyaabo badan oo sharcigu reebay.",
+    "Been ka sheegidda riyada waa dembi weyn; maxaa yeelay waa been laga sheegay Ilaahay ee sarreeya.",
+    "Been ka sheegidda Rasuulka nabadgelyo iyo naxariis Allaha siiyee waa dembi ka mid ah dembiyada waaweyn.",
+    "Danaynta Islaamku u leeyahay inuu raacsankiisa ku barbaariyo runta xaalad kasta, hurdada iyo soo jeedka, Ilaahay ee sarreeya la joogo, Rasuulkiisa nabadgelyo iyo naxariis Allaha siiyee la joogo iyo naftaba; maxaa yeelay runtu waa badbaado, xasilooni iyo degganaan."
+   ],
+   "backSentences": [
+    "That ascribing oneself to someone other than one's father is a major sin, because in it lineages are lost and someone not of a family is brought into it, and many things the Sharia forbids follow from that.",
+    "Lying about a dream is a major sin;",
+    "because it is a lie told against Allah the Exalted.",
+    "Lying against the Messenger, peace and blessings of Allah be upon him, is one of the major sins.",
+    "Islam's care to raise its followers on truthfulness in every state, in sleep and in waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself;",
+    "for truthfulness is salvation, reassurance and tranquillity."
+   ],
+   "backTranslation": "That ascribing oneself to someone other than one's father is a major sin, because in it lineages are lost and someone not of a family is brought into it, and many things the Sharia forbids follow from that. Lying about a dream is a major sin; because it is a lie told against Allah the Exalted. Lying against the Messenger, peace and blessings of Allah be upon him, is one of the major sins. Islam's care to raise its followers on truthfulness in every state, in sleep and in waking, with Allah the Exalted, with His Messenger, peace and blessings of Allah be upon him, and with oneself; for truthfulness is salvation, reassurance and tranquillity.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3636:sharh",
+   "hadith": "3636",
+   "field": "sharh",
+   "ar": "أَخْبَرَ النبيُّ صلى الله عليه وسلم أنَّ اللهَ تعالى يقول: \n\nأنا عند ظن عبدي بي، فأُعَامِلُ عبدي على حسب ظَنِّهِ بي وذلك بالرجاء وتأميل العفو، وأَفْعَل به ما يَتَوَقَّعَه مني من خير أو غير ذلك؛ وأنا معه بالرحمة والتوفيق والهداية والرعاية والتأييد إذا ذكرني.\n\nفإنْ ذَكَرَني في نفسه مُنفردًا خاليًا بالتسبيح والتهليل أو غيرها؛ ذَكرتُه في نفسي.\n\nوإنْ ذَكَرَني في جماعة؛ ذكرتُه في جماعة أكثر منهم وأطيب.\n\nومَن تَقَرّب إلى الله مقدار شِبْر زاده الله فتقرب إليه بذراع.\n\nوإن تقرب إليه مقدار ذراع تقرب إليه مقدار باع.\n\nوإن جاء إلى الله يمشي جاءه هَرولة.\n\nفالعبد إذا تقرب إلى ربه بطاعته والإقبال عليه، فإن الرب تعالى يَزِيده قُرْبًا إليه جزاءً مِن جنس عمله. \n\nفكلما كَمُلَتْ عبودية المؤمن لربه قَرُبَ إليه تعالى، فعطاء الله وثوابه أكثر من عمل العبد وكدحه، والحاصل أنّ ثواب الله راجِحٌ على العمل بطريق الكيف والكم. \n\nفالمؤمن يُحسِنُ الظن، ويعمل، ويسارع ويزداد حتى يلقى الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3636",
+   "sentences": [
+    "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in Ilaahay ee sarreeya leeyahay:",
+    "«أنا عند ظن عبدي بي», sidaas darteed waxaan addoonkayga ula dhaqmaa sida uu iga filayo, taasina waa rajada iyo rajaynta cafiska, waxaanan ku sameeyaa wixii uu iga sugayo oo khayr ah ama wax kale;",
+    "Anigu waan la jiraa isaga, naxariis, waafajin, hanuunin, daryeel iyo taageero, markuu i xuso.",
+    "«فإنْ ذَكَرَني في نفسه» isagoo keli ah oo cidla ah, tasbiix iyo tahliil ama wax kale ah;",
+    "«ذَكرتُه في نفسي».",
+    "Haddii uu igu xuso koox dhexdeed;",
+    "waxaan ku xusaa koox ka badan kana wanaagsan.",
+    "Qofkii Ilaahay ugu dhowaada qiyaas taako ah, Ilaahay wuu u kordhiyaa oo wuxuu ugu dhowaadaa dhudhun.",
+    "Haddii uu ugu dhowaado qiyaas dhudhun ah, wuxuu ugu dhowaadaa qiyaasta labada gacmood oo la kala fidiyo.",
+    "Haddii uu Ilaahay ugu yimaado isagoo socda, wuxuu ugu yimaadaa isagoo orod-yar ku socda.",
+    "Addoonka markuu Rabbigiis ugu dhowaado adeecitaankiisa iyo u soo jeedistiisa, Rabbiga oo sarreeya wuxuu u kordhiyaa dhowaansho isaga, abaalmarin ka mid ah nooca camalkiisa.",
+    "Mar kasta oo addoonnimada muuminka ee Rabbigiis ay dhammaystirmato, wuxuu u dhowaadaa isaga oo sarreeya; deeqda Ilaahay iyo ajarkiisu way ka badan yihiin camalka addoonka iyo dadaalkiisa, gunaanadkuna waa in ajarka Ilaahay uu ka culus yahay camalka xagga tayada iyo tirada.",
+    "Qofka muuminka ah wuxuu wanaajiyaa malaha, wuu camal falaa, wuu degdegaa wuuna kordhiyaa ilaa uu Ilaahay la kulmo."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in Ilaahay ee sarreeya leeyahay:\n\n«أنا عند ظن عبدي بي», sidaas darteed waxaan addoonkayga ula dhaqmaa sida uu iga filayo, taasina waa rajada iyo rajaynta cafiska, waxaanan ku sameeyaa wixii uu iga sugayo oo khayr ah ama wax kale; Anigu waan la jiraa isaga, naxariis, waafajin, hanuunin, daryeel iyo taageero, markuu i xuso.\n\n«فإنْ ذَكَرَني في نفسه» isagoo keli ah oo cidla ah, tasbiix iyo tahliil ama wax kale ah; «ذَكرتُه في نفسي».\n\nHaddii uu igu xuso koox dhexdeed; waxaan ku xusaa koox ka badan kana wanaagsan.\n\nQofkii Ilaahay ugu dhowaada qiyaas taako ah, Ilaahay wuu u kordhiyaa oo wuxuu ugu dhowaadaa dhudhun.\n\nHaddii uu ugu dhowaado qiyaas dhudhun ah, wuxuu ugu dhowaadaa qiyaasta labada gacmood oo la kala fidiyo.\n\nHaddii uu Ilaahay ugu yimaado isagoo socda, wuxuu ugu yimaadaa isagoo orod-yar ku socda.\n\nAddoonka markuu Rabbigiis ugu dhowaado adeecitaankiisa iyo u soo jeedistiisa, Rabbiga oo sarreeya wuxuu u kordhiyaa dhowaansho isaga, abaalmarin ka mid ah nooca camalkiisa.\n\nMar kasta oo addoonnimada muuminka ee Rabbigiis ay dhammaystirmato, wuxuu u dhowaadaa isaga oo sarreeya; deeqda Ilaahay iyo ajarkiisu way ka badan yihiin camalka addoonka iyo dadaalkiisa, gunaanadkuna waa in ajarka Ilaahay uu ka culus yahay camalka xagga tayada iyo tirada.\n\nQofka muuminka ah wuxuu wanaajiyaa malaha, wuu camal falaa, wuu degdegaa wuuna kordhiyaa ilaa uu Ilaahay la kulmo.",
+   "backSentences": [
+    "The Prophet, peace and blessings of Allah be upon him, told that Allah the Exalted says:",
+    "«أنا عند ظن عبدي بي», so I deal with My servant according to what he expects of Me, and that is hope and hoping for pardon, and I do with him what he awaits from Me, good or otherwise;",
+    "I am with him with mercy, granting success, guidance, care and support, when he remembers Me.",
+    "«فإنْ ذَكَرَني في نفسه» alone and in seclusion, with tasbih and tahlil or other;",
+    "«ذَكرتُه في نفسي».",
+    "If he remembers Me among a group;",
+    "I remember him among a group larger and better.",
+    "Whoever draws near to Allah the measure of a span, Allah gives him more and draws near to him a cubit.",
+    "If he draws near to Him the measure of a cubit, He draws near to him the measure of the two arms stretched out.",
+    "If he comes to Allah walking, He comes to him jogging.",
+    "When the servant draws near to his Lord by obeying Him and turning to Him, the Lord, the Exalted, increases him in nearness to Him, a reward of the kind of his deed.",
+    "Whenever the believer's servitude to his Lord becomes complete, he draws nearer to Him, the Exalted; Allah's giving and His reward are more than the servant's deed and toil, and the upshot is that Allah's reward outweighs the deed in quality and quantity.",
+    "The believer thinks well, does deeds, hastens and increases until he meets Allah."
+   ],
+   "backTranslation": "The Prophet, peace and blessings of Allah be upon him, told that Allah the Exalted says: «أنا عند ظن عبدي بي», so I deal with My servant according to what he expects of Me, and that is hope and hoping for pardon, and I do with him what he awaits from Me, good or otherwise; I am with him with mercy, granting success, guidance, care and support, when he remembers Me. «فإنْ ذَكَرَني في نفسه» alone and in seclusion, with tasbih and tahlil or other; «ذَكرتُه في نفسي». If he remembers Me among a group; I remember him among a group larger and better. Whoever draws near to Allah the measure of a span, Allah gives him more and draws near to him a cubit. If he draws near to Him the measure of a cubit, He draws near to him the measure of the two arms stretched out. If he comes to Allah walking, He comes to him jogging. When the servant draws near to his Lord by obeying Him and turning to Him, the Lord, the Exalted, increases him in nearness to Him, a reward of the kind of his deed. Whenever the believer's servitude to his Lord becomes complete, he draws nearer to Him, the Exalted; Allah's giving and His reward are more than the servant's deed and toil, and the upshot is that Allah's reward outweighs the deed in quality and quantity. The believer thinks well, does deeds, hastens and increases until he meets Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "أنا عند ظن عبدي بي",
+    "فإنْ ذَكَرَني في نفسه",
+    "ذَكرتُه في نفسي"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنا عند ظن عبدي بي",
+     "why": "speech"
+    },
+    {
+     "ar": "فإنْ ذَكَرَني في نفسه",
+     "why": "speech"
+    },
+    {
+     "ar": "ذَكرتُه في نفسي",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:sharh",
+   "hadith": "3645",
+   "field": "sharh",
+   "ar": "أهل الصفة هم أصحاب النبي صلى الله عليه وسلم من المهاجرين الفقراء الذين تركوا ديارهم وأموالهم في مكة وهاجروا منها إلى المدينة بعد أن كانت أحب البلاد إليهم.\nوكان أهل الصفة أكثر من سبعين رجلاً، والصفة سقيفة مظللة كانت موجودة في آخر مسجد النبي صلى الله عليه وسلم ينام تحتها هؤلاء الفقراء من المهاجرين.\nأما ثيابهم التي كانوا يرتدونها في الصيف وفي الشتاء فيخبرنا عنها أبو هريرة رضي الله عنه وقد كان أحد أصحاب الصفة فيقول: (ما منهم رجل عليه رداء إما إزار وإما كساء)، إذ إنه من أجل أن يلبس أحدهم رداء لا بد أن يلبس تحته إزارا فالرداء يقال عنه اليوم البدلة وكانت تسمى أيضا حُلة، وأبو هريرة يذكر أن أحدهم ما كان يلقى هذا الشيء، بل هو ثوب واحد يستر به نفسه من أعلى إلى أسفل يشبه ما يسمى اليوم الملاية القصيرة.\nقال أبو هريرة: (قد ربطوا في أعناقهم) أي: يربطها أحدهم في رقبته كما يربط الصبي ثوبه في رقبته؛ لأنه لا يكفيه الثوب الذي عليه أن يفصله ويلبسه، وإنما طرفه في رقبته رضي الله عنهم. \nثم قال أبو هريرة: (فمنها ما يبلغ نصف الساقين) أي: أن الطول لهذا الثوب من المنكب إلى نصف الساقين، فلا يصل إلى الكعبين.\nثم قال: (ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته) أي: أنه في أثناء الصلاة يلمه على نفسه حتى لا ترى عورته وهو راكع أو ساجد رضي الله تبارك وتعالى عنهم أجمعين.\nوهذا هو حال كثير من الصحابة رضي الله عنهم، فقد عاشوا على الفقر والحاجة ولم يركنوا إلى الدنيا وزينتها، حتى لما فتحت عليهم الدنيا لم ينشغلوا بها ، وظلوا على قناعتهم وزهدهم، حتى توفاهم الله تعالى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "Ehlu-Suffah waa asxaabta Nabiga nabadgelyo iyo naxariis Allaha siiyee oo ka mid ahaa muhaajiriintii saboolka ahaa ee guryahoodii iyo maalkoodii Makka kaga tagay, kana soo haajiray una haajiray Madiina, iyadoo Makka ahayd dalka ay ugu jeclaayeen.",
+    "Ehlu-Suffah waxay ahaayeen in ka badan toddobaatan nin, Suffahduna waxay ahayd saqaf hoos-hadh leh oo ku yiil dhammaadka masjidka Nabiga nabadgelyo iyo naxariis Allaha siiyee, oo ay hoostiisa seexan jireen saboolkaas muhaajiriinta ahaa.",
+    "Dharkoodii ay xiran jireen xagaaga iyo jiilaalka waxaa noogu warramaya Abuu Hureyra Allaha ka raali ahaade, oo isaguna ka mid ahaa Ehlu-Suffah, wuxuuna leeyahay: «ما منهم رجل عليه رداء إما إزار وإما كساء», maxaa yeelay si uu midkood u xirto go' sare waa inuu hoostiisa ku xirtaa go' hoose; go'a sare maanta waxaa la yiraahdaa suudh, waxaana sidoo kale la oran jiray xulla, Abuu Hureyrana wuxuu sheegayaa in midkood aanu helin waxaas, balse uu ahaa hal maro oo uu naftiisa kaga asturayay kor ilaa hoos, oo u eg waxa maanta la yiraahdo go' gaaban.",
+    "Abuu Hureyra wuxuu yiri: «قد ربطوا في أعناقهم», taas oo ah: midkood wuxuu ku xiran jiray qoortiisa sida ilmuhu dharkiisa qoorta ugu xirto;",
+    "maxaa yeelay marada saaran kuma filna inuu kala gooyo oo uu xirto, balse daraf ka mid ah ayaa qoortiisa ku jira, Allaha ka raali ahaado dhammaantood.",
+    "Kaddib Abuu Hureyra wuxuu yiri: «فمنها ما يبلغ نصف الساقين», taas oo ah: dhererka maradani wuxuu ahaa garbaha ilaa badhka labada lugood, mana gaarin labada canqow.",
+    "Kaddibna wuxuu yiri: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», taas oo ah: inta salaadda lagu jiro ayuu isku duubaa si aan cawradiisa loo arkin isagoo rukuucsan ama sujuudsan, Allaha barakeeyay oo sarreeyaa ka raali ahaado dhammaantood.",
+    "Tani waa xaaladda asxaabta badankood Allaha ka raali ahaado, waxay ku noolaayeen saboolnimo iyo baahi, umana ay iscuskin aduunka iyo quruxdiisa, xitaa markii aduunka loo furay kuma mashquulin, waxayna ku sii jireen qanacsanaantoodii iyo zuhdigoodii, ilaa Ilaahay ee sarreeya ka oofsaday."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "text": "Ehlu-Suffah waa asxaabta Nabiga nabadgelyo iyo naxariis Allaha siiyee oo ka mid ahaa muhaajiriintii saboolka ahaa ee guryahoodii iyo maalkoodii Makka kaga tagay, kana soo haajiray una haajiray Madiina, iyadoo Makka ahayd dalka ay ugu jeclaayeen.\n\nEhlu-Suffah waxay ahaayeen in ka badan toddobaatan nin, Suffahduna waxay ahayd saqaf hoos-hadh leh oo ku yiil dhammaadka masjidka Nabiga nabadgelyo iyo naxariis Allaha siiyee, oo ay hoostiisa seexan jireen saboolkaas muhaajiriinta ahaa.\n\nDharkoodii ay xiran jireen xagaaga iyo jiilaalka waxaa noogu warramaya Abuu Hureyra Allaha ka raali ahaade, oo isaguna ka mid ahaa Ehlu-Suffah, wuxuuna leeyahay: «ما منهم رجل عليه رداء إما إزار وإما كساء», maxaa yeelay si uu midkood u xirto go' sare waa inuu hoostiisa ku xirtaa go' hoose; go'a sare maanta waxaa la yiraahdaa suudh, waxaana sidoo kale la oran jiray xulla, Abuu Hureyrana wuxuu sheegayaa in midkood aanu helin waxaas, balse uu ahaa hal maro oo uu naftiisa kaga asturayay kor ilaa hoos, oo u eg waxa maanta la yiraahdo go' gaaban.\n\nAbuu Hureyra wuxuu yiri: «قد ربطوا في أعناقهم», taas oo ah: midkood wuxuu ku xiran jiray qoortiisa sida ilmuhu dharkiisa qoorta ugu xirto; maxaa yeelay marada saaran kuma filna inuu kala gooyo oo uu xirto, balse daraf ka mid ah ayaa qoortiisa ku jira, Allaha ka raali ahaado dhammaantood.\n\nKaddib Abuu Hureyra wuxuu yiri: «فمنها ما يبلغ نصف الساقين», taas oo ah: dhererka maradani wuxuu ahaa garbaha ilaa badhka labada lugood, mana gaarin labada canqow.\n\nKaddibna wuxuu yiri: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», taas oo ah: inta salaadda lagu jiro ayuu isku duubaa si aan cawradiisa loo arkin isagoo rukuucsan ama sujuudsan, Allaha barakeeyay oo sarreeyaa ka raali ahaado dhammaantood.\n\nTani waa xaaladda asxaabta badankood Allaha ka raali ahaado, waxay ku noolaayeen saboolnimo iyo baahi, umana ay iscuskin aduunka iyo quruxdiisa, xitaa markii aduunka loo furay kuma mashquulin, waxayna ku sii jireen qanacsanaantoodii iyo zuhdigoodii, ilaa Ilaahay ee sarreeya ka oofsaday.",
+   "backSentences": [
+    "The People of the Suffah are the Companions of the Prophet, peace and blessings of Allah be upon him, among the poor emigrants who left their homes and their wealth in Makkah and emigrated from it to Madinah, though Makkah was the land dearest to them.",
+    "The People of the Suffah were more than seventy men, and the Suffah was a shaded roof at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor emigrants slept.",
+    "As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the People of the Suffah, tells us of them and says: «ما منهم رجل عليه رداء إما إزار وإما كساء», because for one of them to wear an upper garment he must wear a lower wrap beneath it; the upper garment is called today a suit, and it was also called hullah, and Abu Hurayrah mentions that none of them found this, rather it was a single cloth with which he covered himself from top to bottom, resembling what is called today a short sheet.",
+    "Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them would tie it at his neck as a boy ties his garment at his neck;",
+    "because the cloth on him is not enough for him to cut it and wear it, rather one end of it is at his neck, may Allah be pleased with them all.",
+    "Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this cloth was from the shoulder to the middle of the shins, and it did not reach the ankles.",
+    "Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while bowing or prostrating, may Allah, Blessed and Exalted, be pleased with them all.",
+    "This was the state of most of the Companions, may Allah be pleased with them: they lived in poverty and need and did not lean on this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and their abstinence until Allah the Exalted took them."
+   ],
+   "backTranslation": "The People of the Suffah are the Companions of the Prophet, peace and blessings of Allah be upon him, among the poor emigrants who left their homes and their wealth in Makkah and emigrated from it to Madinah, though Makkah was the land dearest to them. The People of the Suffah were more than seventy men, and the Suffah was a shaded roof at the back of the mosque of the Prophet, peace and blessings of Allah be upon him, under which these poor emigrants slept. As for the clothes they wore in summer and winter, Abu Hurayrah, may Allah be pleased with him, who was one of the People of the Suffah, tells us of them and says: «ما منهم رجل عليه رداء إما إزار وإما كساء», because for one of them to wear an upper garment he must wear a lower wrap beneath it; the upper garment is called today a suit, and it was also called hullah, and Abu Hurayrah mentions that none of them found this, rather it was a single cloth with which he covered himself from top to bottom, resembling what is called today a short sheet. Abu Hurayrah said: «قد ربطوا في أعناقهم», that is: one of them would tie it at his neck as a boy ties his garment at his neck; because the cloth on him is not enough for him to cut it and wear it, rather one end of it is at his neck, may Allah be pleased with them all. Then Abu Hurayrah said: «فمنها ما يبلغ نصف الساقين», that is: the length of this cloth was from the shoulder to the middle of the shins, and it did not reach the ankles. Then he said: «ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته», that is: during the prayer he gathers it around himself so that his private parts are not seen while bowing or prostrating, may Allah, Blessed and Exalted, be pleased with them all. This was the state of most of the Companions, may Allah be pleased with them: they lived in poverty and need and did not lean on this world and its adornment; even when this world was opened to them they were not occupied with it, and they remained in their contentment and their abstinence until Allah the Exalted took them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.tabaraka"
+   ],
+   "keptArabic": [
+    "ما منهم رجل عليه رداء إما إزار وإما كساء",
+    "قد ربطوا في أعناقهم",
+    "فمنها ما يبلغ نصف الساقين",
+    "ومنها ما يبلغ الكعبين فيجمعه بيده كراهية أن ترى عورته"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
+   "id": "3645:benefits",
+   "hadith": "3645",
+   "field": "benefits",
+   "ar": [
+    "جواز لبس الثوب الواحد.",
+    "جواز المبيت في المسجد.",
+    "زهد أهل الصفة وانقطاعهم للعلم والجهاد في سبيل الله.",
+    "فيه دليل على أنه ليس من شرط صحة الصلاة ستر العاتقين.",
+    "حرص المؤمن على ستر عورته.",
+    "فضيلة الصحابة رضي الله عنهم، وصبرهم على الفقر، وضيق الحال، والاجتزاء من اللباس على ما يستر العورة، وقد أثابهم الله على ذلك فاستخلفهم في الأرض، ومكن لهم دينهم وبدلهم من بعد فقرهم غنى، ومن بعد خوفهم أمنا مع ما أعد الله لهم في الآخرة من الثواب في الجنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3645",
+   "sentences": [
+    "Bannaanaanta in la xirto hal maro.",
+    "Bannaanaanta in masjidka lagu seexdo.",
+    "Zuhdiga Ehlu-Suffah iyo inay isu huriyeen cilmiga iyo jihaadka jidka Ilaahay.",
+    "Waxaa ku jira caddayn in qarinta labada garab aysan shardi u ahayn ansaxnimada salaadda.",
+    "Danaynta muuminka u leeyahay qarinta cawradiisa.",
+    "Fadliga asxaabta Allaha ka raali ahaado, iyo samirkooda saboolnimada iyo xaaladda cidhiidhiga ah, iyo inay dharka ku qanceen wixii cawrada qariya; Ilaahayna taas wuu ugu abaal mariyay, wuxuuna ka dhigay kuwa dhulka ku khaliifa, wuxuuna u xoojiyay diintooda, wuxuuna saboolnimadooda kaddib ugu beddelay hodantinimo, cabsidoodana kaddib nabadgelyo, iyo waxa Ilaahay ugu diyaariyay aakhiro oo ah ajarka Janada."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Bannaanaanta in la xirto hal maro.",
+    "Bannaanaanta in masjidka lagu seexdo.",
+    "Zuhdiga Ehlu-Suffah iyo inay isu huriyeen cilmiga iyo jihaadka jidka Ilaahay.",
+    "Waxaa ku jira caddayn in qarinta labada garab aysan shardi u ahayn ansaxnimada salaadda.",
+    "Danaynta muuminka u leeyahay qarinta cawradiisa.",
+    "Fadliga asxaabta Allaha ka raali ahaado, iyo samirkooda saboolnimada iyo xaaladda cidhiidhiga ah, iyo inay dharka ku qanceen wixii cawrada qariya; Ilaahayna taas wuu ugu abaal mariyay, wuxuuna ka dhigay kuwa dhulka ku khaliifa, wuxuuna u xoojiyay diintooda, wuxuuna saboolnimadooda kaddib ugu beddelay hodantinimo, cabsidoodana kaddib nabadgelyo, iyo waxa Ilaahay ugu diyaariyay aakhiro oo ah ajarka Janada."
+   ],
+   "backSentences": [
+    "The permissibility of wearing a single cloth.",
+    "The permissibility of spending the night in the mosque.",
+    "The abstinence of the People of the Suffah and their devoting themselves to knowledge and striving in the path of Allah.",
+    "In it is evidence that covering the two shoulders is not a condition for the validity of the prayer.",
+    "The believer's care to cover his private parts.",
+    "The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content, in clothing, with what covers the private parts; and Allah rewarded them for that: He made them successors on the earth, established their religion for them, and replaced their poverty with wealth and their fear with safety, together with what Allah has prepared for them in the Hereafter of the reward of Paradise."
+   ],
+   "backTranslation": "The permissibility of wearing a single cloth. The permissibility of spending the night in the mosque. The abstinence of the People of the Suffah and their devoting themselves to knowledge and striving in the path of Allah. In it is evidence that covering the two shoulders is not a condition for the validity of the prayer. The believer's care to cover his private parts. The merit of the Companions, may Allah be pleased with them, their patience with poverty and straitened circumstances, and their being content, in clothing, with what covers the private parts; and Allah rewarded them for that: He made them successors on the earth, established their religion for them, and replaced their poverty with wealth and their fear with safety, together with what Allah has prepared for them in the Hereafter of the reward of Paradise.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.akhirah",
+    "s.allah",
+    "s.jannah",
+    "s.masjid",
+    "s.mumin",
+    "s.ra",
+    "s.sahabah",
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "translator": "Claude Opus 5.5"
+  },
+  {
    "id": "5349:sharh",
    "hadith": "5349",
    "field": "sharh",
@@ -15908,6 +16205,10 @@
   {
    "id": "3607:benefits",
    "reason": "Benefit 2 (sentence 3) gives, unquoted, «لأن العبد رَاعٍ في مال سيده، وهو مسؤول عن رعيته», the words of the hadith «كلكم راع… والعبد راع في مال سيده وهو مسؤول عن رعيته» (al-Bukhari and Muslim), which stands in no HadeethEnc Arabic text in our data (the checker does not flag it: unquoted and under its run threshold); translating it would translate a hadith with no number here (CLAUDE.md §1); decision 37: left out, as yo am ps ml ta (opus6). Claude Opus 5.5, 23 Nov 2026."
+  },
+  {
+   "id": "3636:benefits",
+   "reason": "Benefit 6 (sentence 7) gives al-Qurtubi quoting «فليظن بي عبدي ما شاء» «كما في بعض طرق الحديث المذكور», another narration of this hadith which stands in no HadeethEnc Arabic text in our data (the checker asks to declare it or leave the row): a narration with no number here; translating it would translate a hadith (CLAUDE.md §1); decision 37: left out. Claude Opus 5.5, 23 Nov 2026."
   }
  ]
 }
