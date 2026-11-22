@@ -11303,6 +11303,371 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:3:107",
+   "ar": "وأما الذين ابيضَّتْ وجوهم بنضرة النعيم، وما بُشِّروا به من الخير، فهم في جنة الله ونعيمها، وهم باقون فيها، لا يخرجون منها أبدًا.",
+   "sentences": [
+    "“እነዚያም ፊቶቻቸው ያበሩትማ” [ኣሊ ዒምራን 3:107፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በድሎት ውበትና በተበሰሩበት በጎ ነገር –፣ እነርሱ በአላህ ገነትና በድሎቷ ውስጥ ናቸው፤ በእርሷም ውስጥ የሚቆዩ ናቸው፤ ከእርሷ ፈጽሞ አይወጡም።"
+   ],
+   "text": "“እነዚያም ፊቶቻቸው ያበሩትማ” [ኣሊ ዒምራን 3:107፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በድሎት ውበትና በተበሰሩበት በጎ ነገር –፣ እነርሱ በአላህ ገነትና በድሎቷ ውስጥ ናቸው፤ በእርሷም ውስጥ የሚቆዩ ናቸው፤ ከእርሷ ፈጽሞ አይወጡም።",
+   "backSentences": [
+    "\"And as for those whose faces shone\" [3:107, translation of the meanings by Sadiq] – with the radiance of bliss and the good they were given glad tidings of –, they are in the Paradise of Allah and its bliss; and they remain in it; they will never leave it."
+   ],
+   "backTranslation": "\"And as for those whose faces shone\" [3:107, translation of the meanings by Sadiq] – with the radiance of bliss and the good they were given glad tidings of –, they are in the Paradise of Allah and its bliss; and they remain in it; they will never leave it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:107",
+     "sura": 3,
+     "aya": 107,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነዚያም ፊቶቻቸው ያበሩትማ",
+     "ar": "وَأَمَّا الَّذِينَ ابْيَضَّتْ وُجُوهُهُمْ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:108",
+   "ar": "هذه آيات الله وبراهينه الساطعة، نتلوها ونقصُّها عليك -أيها الرسول- بالصدق واليقين. وما الله بظالم أحدًا من خلقه، ولا بمنقص شيئًا من أعمالهم؛ لأنه الحاكم العدل الذي لا يجور.",
+   "sentences": [
+    "እነዚህ የአላህ አንቀጾችና ደማቅ ማስረጃዎቹ ናቸው፤ – መልክተኛው ሆይ – በእውነትና በእርግጠኝነት በአንተ ላይ እናነባቸዋለን፤ እንተርካቸዋለንም።",
+    "አላህ ከፍጡራኑ አንድንም የሚበድል አይደለም፤ ከሥራዎቻቸውም ምንንም የሚያጎድል አይደለም፤",
+    "ምክንያቱም እርሱ የማይበድል ፍትሐዊ ፈራጅ ነውና።"
+   ],
+   "text": "እነዚህ የአላህ አንቀጾችና ደማቅ ማስረጃዎቹ ናቸው፤ – መልክተኛው ሆይ – በእውነትና በእርግጠኝነት በአንተ ላይ እናነባቸዋለን፤ እንተርካቸዋለንም። አላህ ከፍጡራኑ አንድንም የሚበድል አይደለም፤ ከሥራዎቻቸውም ምንንም የሚያጎድል አይደለም፤ ምክንያቱም እርሱ የማይበድል ፍትሐዊ ፈራጅ ነውና።",
+   "backSentences": [
+    "These are the ayat of Allah and His shining proofs; – O Messenger – We recite them to you with truth and certainty; and We relate them.",
+    "Allah is not one who wrongs anyone of His creatures; nor one who lessens anything of their deeds;",
+    "because He is the just Judge who does not wrong."
+   ],
+   "backTranslation": "These are the ayat of Allah and His shining proofs; – O Messenger – We recite them to you with truth and certainty; and We relate them. Allah is not one who wrongs anyone of His creatures; nor one who lessens anything of their deeds; because He is the just Judge who does not wrong.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:109",
+   "ar": "ولله ما في السموات وما في الأرض، ملكٌ له وحده خلقًا وتدبيرًا، ومصير جميع الخلائق إليه وحده، فيجازي كلا على قدر استحقاقه.",
+   "sentences": [
+    "“በሰማያት ያለውና በምድር ያለውም ሁሉ የአላህ ነው” [ኣሊ ዒምራን 3:109፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በመፍጠርም በማስተናበርም ለእርሱ ብቻ የሆነ ንብረት ነው –፤ የፍጡራን ሁሉ መመለሻም ወደ እርሱ ብቻ ነው፤ እያንዳንዱንም እንደሚገባው ይመነዳዋል።"
+   ],
+   "text": "“በሰማያት ያለውና በምድር ያለውም ሁሉ የአላህ ነው” [ኣሊ ዒምራን 3:109፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በመፍጠርም በማስተናበርም ለእርሱ ብቻ የሆነ ንብረት ነው –፤ የፍጡራን ሁሉ መመለሻም ወደ እርሱ ብቻ ነው፤ እያንዳንዱንም እንደሚገባው ይመነዳዋል።",
+   "backSentences": [
+    "\"All that is in the heavens and all that is in the earth is Allah's\" [3:109, translation of the meanings by Sadiq] – a possession of His alone, in creating and in governing –; and the return of all creatures is to Him alone; and He requites each according to what he deserves."
+   ],
+   "backTranslation": "\"All that is in the heavens and all that is in the earth is Allah's\" [3:109, translation of the meanings by Sadiq] – a possession of His alone, in creating and in governing –; and the return of all creatures is to Him alone; and He requites each according to what he deserves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:109",
+     "sura": 3,
+     "aya": 109,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "በሰማያት ያለውና በምድር ያለውም ሁሉ የአላህ ነው",
+     "ar": "وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:110",
+   "ar": "أنتم - يا أمة محمد - خير الأمم وأنفع الناس للناس، تأمرون بالمعروف، وهو ما عُرف حسنه شرعًا وعقلا وتنهون عن المنكر، وهو ما عُرف قبحه شرعًا وعقلا وتصدقون بالله تصديقًا جازمًا يؤيده العمل. ولو آمن أهل الكتاب من اليهود والنصارى بمحمد صلى الله عليه وسلم وما جاءهم به من عند الله كما آمنتم، لكان خيرا لهم في الدنيا والآخرة، منهم المؤمنون المصدقون برسالة محمد صلى الله عليه وسلم العاملون بها، وهم قليل، وأكثرهم الخارجون عن دين الله وطاعته.",
+   "sentences": [
+    "እናንተ – የሙሐመድ ሕዝቦች ሆይ – ከሕዝቦች ሁሉ በላጮችና ለሰዎች ከሰዎች ሁሉ ይበልጥ ጠቃሚዎች ናችሁ፤ በመልካም ታዛላችሁ – መልካም ማለት በሕግም በአእምሮም መልካምነቱ የታወቀ ነው –፣ ከመጥፎም ትከለክላላችሁ – መጥፎ ማለት በሕግም በአእምሮም መጥፎነቱ የታወቀ ነው –፣ በአላህም ሥራ የሚደግፈውን ቁርጥ እምነት ታምናላችሁ።",
+    "ከአይሁድና ከክርስቲያኖች የሆኑት የመጽሐፉ ባለቤቶች እናንተ እንዳመናችሁት በሙሐመድ ﷺ እና ከአላህ ዘንድ ባመጣላቸው ቢያምኑ ኖሮ በቅርቢቱ ዓለምም በመጨረሻይቱ ዓለምም ለእነርሱ የተሻለ በሆነ ነበር፤ ከእነርሱ ውስጥ የሙሐመድን ﷺ መልክተኝነት ያረጋገጡና በእርሱ የሚሠሩ አማኞች አሉ፤ እነርሱም ጥቂቶች ናቸው፤ አብዛኞቻቸው ግን ከአላህ ሃይማኖትና ከመታዘዙ የወጡ ናቸው።"
+   ],
+   "text": "እናንተ – የሙሐመድ ሕዝቦች ሆይ – ከሕዝቦች ሁሉ በላጮችና ለሰዎች ከሰዎች ሁሉ ይበልጥ ጠቃሚዎች ናችሁ፤ በመልካም ታዛላችሁ – መልካም ማለት በሕግም በአእምሮም መልካምነቱ የታወቀ ነው –፣ ከመጥፎም ትከለክላላችሁ – መጥፎ ማለት በሕግም በአእምሮም መጥፎነቱ የታወቀ ነው –፣ በአላህም ሥራ የሚደግፈውን ቁርጥ እምነት ታምናላችሁ። ከአይሁድና ከክርስቲያኖች የሆኑት የመጽሐፉ ባለቤቶች እናንተ እንዳመናችሁት በሙሐመድ ﷺ እና ከአላህ ዘንድ ባመጣላቸው ቢያምኑ ኖሮ በቅርቢቱ ዓለምም በመጨረሻይቱ ዓለምም ለእነርሱ የተሻለ በሆነ ነበር፤ ከእነርሱ ውስጥ የሙሐመድን ﷺ መልክተኝነት ያረጋገጡና በእርሱ የሚሠሩ አማኞች አሉ፤ እነርሱም ጥቂቶች ናቸው፤ አብዛኞቻቸው ግን ከአላህ ሃይማኖትና ከመታዘዙ የወጡ ናቸው።",
+   "backSentences": [
+    "You – O nation of Muhammad – are the best of nations and the most beneficial of people to people; you enjoin what is right – what is right is that whose goodness is known by the law and by reason –, and you forbid what is wrong – what is wrong is that whose ugliness is known by the law and by reason –, and you believe in Allah with a firm belief that deeds support.",
+    "If the people of the Book, of the Jews and the Christians, believed in Muhammad ﷺ and in what he brought them from Allah as you believed, it would have been better for them in this world and the Hereafter; among them are believers who affirmed the message of Muhammad ﷺ and act by it; and they are few; but most of them have gone out of the religion of Allah and obedience to Him."
+   ],
+   "backTranslation": "You – O nation of Muhammad – are the best of nations and the most beneficial of people to people; you enjoin what is right – what is right is that whose goodness is known by the law and by reason –, and you forbid what is wrong – what is wrong is that whose ugliness is known by the law and by reason –, and you believe in Allah with a firm belief that deeds support. If the people of the Book, of the Jews and the Christians, believed in Muhammad ﷺ and in what he brought them from Allah as you believed, it would have been better for them in this world and the Hereafter; among them are believers who affirmed the message of Muhammad ﷺ and act by it; and they are few; but most of them have gone out of the religion of Allah and obedience to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.muminun",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:111",
+   "ar": "لن يضركم هؤلاء الفاسقون من أهل الكتاب إلا ما يؤذي أسماعكم من ألفاظ الشرك والكفر وغير ذلك، فإن يقاتلوكم يُهْزَموا، ويهربوا مولِّين الأدبار، ثم لا ينصرون عليكم بأي حال.",
+   "sentences": [
+    "እነዚህ ከመጽሐፉ ባለቤቶች የሆኑት አመጸኞች የማጋራትና የክህደት ቃላትንና የመሳሰሉትን ጆሮዎቻችሁን የሚያስከፋውን እንጅ ፈጽሞ አይጎዷችሁም፤ ቢዋጓችሁ ይሸነፋሉ፤ ጀርባዎቻቸውን አዙረው ይሸሻሉ፤ ከዚያም በምንም ሁኔታ በእናንተ ላይ አይረዱም።"
+   ],
+   "text": "እነዚህ ከመጽሐፉ ባለቤቶች የሆኑት አመጸኞች የማጋራትና የክህደት ቃላትንና የመሳሰሉትን ጆሮዎቻችሁን የሚያስከፋውን እንጅ ፈጽሞ አይጎዷችሁም፤ ቢዋጓችሁ ይሸነፋሉ፤ ጀርባዎቻቸውን አዙረው ይሸሻሉ፤ ከዚያም በምንም ሁኔታ በእናንተ ላይ አይረዱም።",
+   "backSentences": [
+    "These defiantly disobedient ones of the people of the Book will never harm you except by what offends your ears of words of associating partners and disbelief and the like; if they fight you they will be defeated; they will turn their backs and flee; then they will not be helped against you in any way."
+   ],
+   "backTranslation": "These defiantly disobedient ones of the people of the Book will never harm you except by what offends your ears of words of associating partners and disbelief and the like; if they fight you they will be defeated; they will turn their backs and flee; then they will not be helped against you in any way.",
+   "glossaryTerms": [
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:112",
+   "ar": "جعل الله الهوان والصغار أمرًا لازمًا لا يفارق اليهود، فهم أذلاء محتقرون أينما وُجِدوا، إلا بعهد من الله وعهد من الناس يأمنون به على أنفسهم وأموالهم، وذلك هو عقد الذمة لهم وإلزامهم أحكام الإسلام، ورجعوا بغضب من الله مستحقين له، وضُربت عليهم الذلَّة والمسكنة، فلا ترى اليهوديَّ إلا وعليه الخوف والرعب من أهل الإيمان؛ ذلك الذي جعله الله عليهم بسبب كفرهم بالله، وتجاوزهم حدوده، وقَتْلهم الأنبياء ظلمًا واعتداء، وما جرَّأهم على هذا إلا ارتكابهم للمعاصي، وتجاوزهم حدود الله.",
+   "sentences": [
+    "አላህ ውርደትንና ዝቅተኝነትን ከአይሁድ የማይለይ የተጣበቀ ነገር አደረገ፤ እነርሱም በየትም ቦታ ቢገኙ የተዋረዱና የተናቁ ናቸው፤ ከአላህ በሆነ ቃል ኪዳንና ከሰዎችም በሆነ ቃል ኪዳን በነፍሶቻቸውና በገንዘቦቻቸው ላይ ደኅንነትን የሚያገኙበት ካልሆነ በስተቀር – ይህም ለእነርሱ የጥበቃ ውል መስጠትና የኢስላምን ፍርዶች በእነርሱ ላይ ማስገደድ ነው –፤ ከአላህም የሆነ ቁጣ የሚገባቸው ሆነው ተመለሱ፤ ውርደትና ድህነትም በእነርሱ ላይ ተመታ፤ አይሁዳዊውን በእርሱ ላይ የእምነት ባለቤቶች ፍርሃትና ሽብር ያለበት ሆኖ እንጅ አታየውም፤",
+    "ይህ አላህ በእነርሱ ላይ ያደረገው በአላህ በመካዳቸው፣ ወሰኖቹን በማለፋቸውና ነቢያትን በበደልና በወሰን ማለፍ በመግደላቸው ምክንያት ነው፤ በዚህም ላይ ያደፋፈራቸው ወንጀሎችን መፈጸማቸውና የአላህን ወሰኖች ማለፋቸው ብቻ ነው።"
+   ],
+   "text": "አላህ ውርደትንና ዝቅተኝነትን ከአይሁድ የማይለይ የተጣበቀ ነገር አደረገ፤ እነርሱም በየትም ቦታ ቢገኙ የተዋረዱና የተናቁ ናቸው፤ ከአላህ በሆነ ቃል ኪዳንና ከሰዎችም በሆነ ቃል ኪዳን በነፍሶቻቸውና በገንዘቦቻቸው ላይ ደኅንነትን የሚያገኙበት ካልሆነ በስተቀር – ይህም ለእነርሱ የጥበቃ ውል መስጠትና የኢስላምን ፍርዶች በእነርሱ ላይ ማስገደድ ነው –፤ ከአላህም የሆነ ቁጣ የሚገባቸው ሆነው ተመለሱ፤ ውርደትና ድህነትም በእነርሱ ላይ ተመታ፤ አይሁዳዊውን በእርሱ ላይ የእምነት ባለቤቶች ፍርሃትና ሽብር ያለበት ሆኖ እንጅ አታየውም፤ ይህ አላህ በእነርሱ ላይ ያደረገው በአላህ በመካዳቸው፣ ወሰኖቹን በማለፋቸውና ነቢያትን በበደልና በወሰን ማለፍ በመግደላቸው ምክንያት ነው፤ በዚህም ላይ ያደፋፈራቸው ወንጀሎችን መፈጸማቸውና የአላህን ወሰኖች ማለፋቸው ብቻ ነው።",
+   "backSentences": [
+    "Allah made humiliation and lowliness a thing bound to the Jews that does not leave them; they are humiliated and despised wherever they are found; except by a covenant from Allah and a covenant from people by which they are safe in their persons and their wealth – that is giving them the covenant of protection and binding them to the rulings of Islam –; and they returned with anger from Allah, deserving it; and humiliation and destitution were struck upon them; you do not see a Jew but that fear and dread of the people of faith are upon him;",
+    "this which Allah laid upon them is because of their disbelief in Allah, their overstepping His bounds and their killing the prophets wrongfully and in transgression; and nothing emboldened them to this but their committing sins and their overstepping the bounds of Allah."
+   ],
+   "backTranslation": "Allah made humiliation and lowliness a thing bound to the Jews that does not leave them; they are humiliated and despised wherever they are found; except by a covenant from Allah and a covenant from people by which they are safe in their persons and their wealth – that is giving them the covenant of protection and binding them to the rulings of Islam –; and they returned with anger from Allah, deserving it; and humiliation and destitution were struck upon them; you do not see a Jew but that fear and dread of the people of faith are upon him; this which Allah laid upon them is because of their disbelief in Allah, their overstepping His bounds and their killing the prophets wrongfully and in transgression; and nothing emboldened them to this but their committing sins and their overstepping the bounds of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:113",
+   "ar": "ليس أهل الكتاب متساوين: فمنهم جماعة مستقيمة على أمر الله مؤمنة برسوله محمد صلى الله عليه وسلم، يقومون الليل مرتلين آيات القرآن الكريم، مقبلين على مناجاة الله في صلواتهم.",
+   "sentences": [
+    "የመጽሐፉ ባለቤቶች እኩል አይደሉም፤ ከእነርሱ በአላህ ትእዛዝ ላይ ቀጥ ያለች፣ በመልክተኛው በሙሐመድ ﷺ ያመነች ቡድን አለች፤ የተከበረውን የቁርኣን አንቀጾች በእርጋታ እያነበቡ ሌሊትን ይቆማሉ፤ በሶላቶቻቸውም አላህን በሚስጥር ወደ መለመን ይዞራሉ።"
+   ],
+   "text": "የመጽሐፉ ባለቤቶች እኩል አይደሉም፤ ከእነርሱ በአላህ ትእዛዝ ላይ ቀጥ ያለች፣ በመልክተኛው በሙሐመድ ﷺ ያመነች ቡድን አለች፤ የተከበረውን የቁርኣን አንቀጾች በእርጋታ እያነበቡ ሌሊትን ይቆማሉ፤ በሶላቶቻቸውም አላህን በሚስጥር ወደ መለመን ይዞራሉ።",
+   "backSentences": [
+    "The people of the Book are not equal; among them is a group upright on the command of Allah, believing in His Messenger Muhammad ﷺ; they stand the night reciting the ayat of the noble Qur'an in measured calm; and in their prayers they turn to supplicating Allah in private."
+   ],
+   "backTranslation": "The people of the Book are not equal; among them is a group upright on the command of Allah, believing in His Messenger Muhammad ﷺ; they stand the night reciting the ayat of the noble Qur'an in measured calm; and in their prayers they turn to supplicating Allah in private.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:114",
+   "ar": "يؤمنون بالله واليوم الآخر، ويأمرون بالخير كله، وينهون عن الشر كلِّه، ويبادرون إلى فعل الخيرات، وأولئك مِن عباد الله الصالحين.",
+   "sentences": [
+    "በአላህና በመጨረሻው ቀን ያምናሉ፤ በበጎ ነገር ሁሉ ያዛሉ፤ ከክፉ ነገርም ሁሉ ይከለክላሉ፤ በጎ ሥራዎችን ለመሥራትም ይጣደፋሉ፤ እነዚያም ከአላህ መልካም ባሮች ናቸው።"
+   ],
+   "text": "በአላህና በመጨረሻው ቀን ያምናሉ፤ በበጎ ነገር ሁሉ ያዛሉ፤ ከክፉ ነገርም ሁሉ ይከለክላሉ፤ በጎ ሥራዎችን ለመሥራትም ይጣደፋሉ፤ እነዚያም ከአላህ መልካም ባሮች ናቸው።",
+   "backSentences": [
+    "They believe in Allah and the Last Day; they enjoin all good; and they forbid all evil; and they hasten to do good deeds; and those are of the righteous servants of Allah."
+   ],
+   "backTranslation": "They believe in Allah and the Last Day; they enjoin all good; and they forbid all evil; and they hasten to do good deeds; and those are of the righteous servants of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:115",
+   "ar": "وأيُّ عمل قلَّ أو كَثُر من أعمال الخير تعمله هذه الطائفة المؤمنة فلن يضيع عند الله، بل يُشكر لهم، ويجازون عليه. والله عليم بالمتقين الذين فعلوا الخيرات وابتعدوا عن المحرمات؛ ابتغاء رضوان الله، وطلبًا لثوابه.",
+   "sentences": [
+    "ይህች ያመነች ቡድን የምትሠራው ትንሽም ይሁን ብዙ ማንኛውም በጎ ሥራ ከአላህ ዘንድ አይጠፋም፤ ይልቁንም ይመሰገንላቸዋል፤ ይመነዱበታልም።",
+    "“አላህም ጥንቁቆቹን ዐዋቂ ነው” [ኣሊ ዒምራን 3:115፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እነርሱም በጎ ሥራዎችን የሠሩትና ከእርም ነገሮች የራቁት ፈራህያን ናቸው –፤",
+    "የአላህን ውዴታ በመሻትና ምንዳውን በመፈለግ።"
+   ],
+   "text": "ይህች ያመነች ቡድን የምትሠራው ትንሽም ይሁን ብዙ ማንኛውም በጎ ሥራ ከአላህ ዘንድ አይጠፋም፤ ይልቁንም ይመሰገንላቸዋል፤ ይመነዱበታልም። “አላህም ጥንቁቆቹን ዐዋቂ ነው” [ኣሊ ዒምራን 3:115፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – እነርሱም በጎ ሥራዎችን የሠሩትና ከእርም ነገሮች የራቁት ፈራህያን ናቸው –፤ የአላህን ውዴታ በመሻትና ምንዳውን በመፈለግ።",
+   "backSentences": [
+    "Any good deed, little or much, that this believing group does will not be lost with Allah; rather it will be appreciated for them; and they will be rewarded for it.",
+    "\"And Allah knows the God-fearing\" [3:115, translation of the meanings by Sadiq] – they are the God-fearing who did good deeds and kept away from forbidden things –;",
+    "seeking the good pleasure of Allah and seeking His reward."
+   ],
+   "backTranslation": "Any good deed, little or much, that this believing group does will not be lost with Allah; rather it will be appreciated for them; and they will be rewarded for it. \"And Allah knows the God-fearing\" [3:115, translation of the meanings by Sadiq] – they are the God-fearing who did good deeds and kept away from forbidden things –; seeking the good pleasure of Allah and seeking His reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:115",
+     "sura": 3,
+     "aya": 115,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህም ጥንቁቆቹን ዐዋቂ ነው",
+     "ar": "وَاللَّهُ عَلِيمٌ بِالْمُتَّقِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:116",
+   "ar": "إن الذين كفروا بآيات الله، وكذبوا رسله، لن تدفع عنهم أموالهم ولا أولادهم شيئًا من عذاب الله في الدنيا ولا في الآخرة، وأولئك أصحاب النار الملازمون لها، لا يخرجون منها.",
+   "sentences": [
+    "እነዚያ በአላህ አንቀጾች የካዱና መልክተኞቹን ያስተባበሉ ገንዘቦቻቸውም ልጆቻቸውም ከአላህ ቅጣት በቅርቢቱ ዓለምም በመጨረሻይቱ ዓለምም ምንም አይከላከሉላቸውም፤ “እነዚያም የእሳት ጓዶች ናቸው” [ኣሊ ዒምራን 3:116፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከእሳቱ ጋር የተቆራኙ፣ ከእርሷ የማይወጡ –።"
+   ],
+   "text": "እነዚያ በአላህ አንቀጾች የካዱና መልክተኞቹን ያስተባበሉ ገንዘቦቻቸውም ልጆቻቸውም ከአላህ ቅጣት በቅርቢቱ ዓለምም በመጨረሻይቱ ዓለምም ምንም አይከላከሉላቸውም፤ “እነዚያም የእሳት ጓዶች ናቸው” [ኣሊ ዒምራን 3:116፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ከእሳቱ ጋር የተቆራኙ፣ ከእርሷ የማይወጡ –።",
+   "backSentences": [
+    "Those who disbelieved in the ayat of Allah and denied His messengers, neither their wealth nor their children will ward off anything of the punishment of Allah from them in this world or in the Hereafter; \"and those are the comrades of the Fire\" [3:116, translation of the meanings by Sadiq] – bound to the Fire, not leaving it –."
+   ],
+   "backTranslation": "Those who disbelieved in the ayat of Allah and denied His messengers, neither their wealth nor their children will ward off anything of the punishment of Allah from them in this world or in the Hereafter; \"and those are the comrades of the Fire\" [3:116, translation of the meanings by Sadiq] – bound to the Fire, not leaving it –.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:116",
+     "sura": 3,
+     "aya": 116,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "እነዚያም የእሳት ጓዶች ናቸው",
+     "ar": "وَأُولَٰئِكَ أَصْحَابُ النَّارِ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:117",
+   "ar": "مَثَلُ ما ينفق الكافرون في وجوه الخير في هذه الحياة الدنيا وما يؤملونه من ثواب، كمثل ريح فيها برد شديد هَبَّتْ على زرع قوم كانوا يرجون خيره، وبسبب ذنوبهم لم تُبْقِ الريح منه شيئًا. وهؤلاء الكافرون لا يجدون في الآخرة ثوابًا، وما ظلمهم الله بذلك، ولكنهم ظلموا أنفسهم بكفرهم وعصيانهم.",
+   "sentences": [
+    "ከሓዲዎች በበጎ መንገዶች በዚህች ቅርቢቱ ሕይወት የሚለግሱትና የሚከጅሉት ምንዳ ምሳሌ ጽኑ ብርድ ያለባት ነፋስ ደጉን የሚከጅሉ ሕዝቦችን አዝመራ እንደመታችና በኃጢአቶቻቸው ምክንያት ከእርሱ ምንንም እንዳላስቀረች ብጤ ነው።",
+    "እነዚህ ከሓዲዎች በመጨረሻይቱ ዓለም ምንዳን አያገኙም፤ “አላህ አልበደላቸውም” [ኣሊ ዒምራን 3:117፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በዚህ –፤ ግን በክህደታቸውና በአመጻቸው ነፍሶቻቸውን በደሉ።"
+   ],
+   "text": "ከሓዲዎች በበጎ መንገዶች በዚህች ቅርቢቱ ሕይወት የሚለግሱትና የሚከጅሉት ምንዳ ምሳሌ ጽኑ ብርድ ያለባት ነፋስ ደጉን የሚከጅሉ ሕዝቦችን አዝመራ እንደመታችና በኃጢአቶቻቸው ምክንያት ከእርሱ ምንንም እንዳላስቀረች ብጤ ነው። እነዚህ ከሓዲዎች በመጨረሻይቱ ዓለም ምንዳን አያገኙም፤ “አላህ አልበደላቸውም” [ኣሊ ዒምራን 3:117፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – በዚህ –፤ ግን በክህደታቸውና በአመጻቸው ነፍሶቻቸውን በደሉ።",
+   "backSentences": [
+    "The likeness of what the disbelievers spend in the ways of good in this near life, and the reward they hope for, is like a wind with severe cold that struck the crops of a people hoping for their yield, and because of their sins left nothing of it.",
+    "These disbelievers will find no reward in the Hereafter; \"Allah did not wrong them\" [3:117, translation of the meanings by Sadiq] – by that –; but they wronged themselves by their disbelief and their disobedience."
+   ],
+   "backTranslation": "The likeness of what the disbelievers spend in the ways of good in this near life, and the reward they hope for, is like a wind with severe cold that struck the crops of a people hoping for their yield, and because of their sins left nothing of it. These disbelievers will find no reward in the Hereafter; \"Allah did not wrong them\" [3:117, translation of the meanings by Sadiq] – by that –; but they wronged themselves by their disbelief and their disobedience.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:117",
+     "sura": 3,
+     "aya": 117,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "አላህ አልበደላቸውም",
+     "ar": "وَمَا ظَلَمَهُمُ اللَّهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:118",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، لا تتخذوا الكافرين أولياء من دون المؤمنين، تُطْلعونهم على أسراركم، فهؤلاء لا يَفْتُرون عن إفساد حالكم، وهم يفرحون بما يصيبكم من ضرر ومكروه، وقد ظهرت شدة البغض في كلامهم، وما تخفي صدورهم من العداوة لكم أكبر وأعظم. قد بيَّنَّا لكم البراهين والحجج، لتتعظوا وتحذروا، إن كنتم تعقلون عن الله مواعظه وأمره ونهيه.",
+   "sentences": [
+    "እናንተ አላህንና መልክተኛውን ያመናችሁ በሕጉም የሠራችሁ ሆይ፣ “ከምእምናን ሌላ ከሓዲዎችን ወዳጆች አድርጋችሁ አትያዙ” [አን-ኒሳእ 4:144፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ምስጢሮቻችሁን የምታሳውቋቸው –፤ እነዚህ ሁኔታችሁን ከማበላሸት አይቦዝኑም፤ በሚደርስባችሁ ጉዳትና በሚጠላ ነገርም ይደሰታሉ፤ የጥላቻቸው ብርታት በንግግራቸው ተገልጧል፤ “ልቦቻቸውም የሚደብቁት ይበልጥ ትልቅ ነው” [ኣሊ ዒምራን 3:118፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ለእናንተ ያላቸው ጠላትነት የበለጠና የገዘፈ ነው –።",
+    "“ልብ የምታደርጉ እንደኾናችሁ ለእናንተ ማብራሪያዎችን በእርግጥ ገለጽን” [ኣሊ ዒምራን 3:118፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ማስረጃዎችንና አስረጂዎችን፣ እንድትገሠጹና እንድትጠነቀቁ፤ ከአላህ ምክሮቹን፣ ትእዛዙንና ክልከላውን ልብ የምታደርጉ ከሆናችሁ –።"
+   ],
+   "text": "እናንተ አላህንና መልክተኛውን ያመናችሁ በሕጉም የሠራችሁ ሆይ፣ “ከምእምናን ሌላ ከሓዲዎችን ወዳጆች አድርጋችሁ አትያዙ” [አን-ኒሳእ 4:144፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ምስጢሮቻችሁን የምታሳውቋቸው –፤ እነዚህ ሁኔታችሁን ከማበላሸት አይቦዝኑም፤ በሚደርስባችሁ ጉዳትና በሚጠላ ነገርም ይደሰታሉ፤ የጥላቻቸው ብርታት በንግግራቸው ተገልጧል፤ “ልቦቻቸውም የሚደብቁት ይበልጥ ትልቅ ነው” [ኣሊ ዒምራን 3:118፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ለእናንተ ያላቸው ጠላትነት የበለጠና የገዘፈ ነው –። “ልብ የምታደርጉ እንደኾናችሁ ለእናንተ ማብራሪያዎችን በእርግጥ ገለጽን” [ኣሊ ዒምራን 3:118፣ የሙሐመድ ሳዲቅ የመጽሐፉ ትርጓሜ] – ማስረጃዎችንና አስረጂዎችን፣ እንድትገሠጹና እንድትጠነቀቁ፤ ከአላህ ምክሮቹን፣ ትእዛዙንና ክልከላውን ልብ የምታደርጉ ከሆናችሁ –።",
+   "backSentences": [
+    "O you who believed in Allah and His Messenger and acted by His law, \"do not take the disbelievers as friends instead of the believers\" [4:144, translation of the meanings by Sadiq] – telling them your secrets –; these do not cease to corrupt your affairs; and they rejoice at the harm and the hateful things that befall you; the intensity of their hatred has appeared in their speech; \"and what their hearts conceal is greater still\" [3:118, translation of the meanings by Sadiq] – their enmity towards you is greater and bigger –.",
+    "\"We have truly made the explanations clear to you, if you take heed\" [3:118, translation of the meanings by Sadiq] – the proofs and the arguments, so that you take admonition and beware; if you understand from Allah His admonitions, His command and His prohibition –."
+   ],
+   "backTranslation": "O you who believed in Allah and His Messenger and acted by His law, \"do not take the disbelievers as friends instead of the believers\" [4:144, translation of the meanings by Sadiq] – telling them your secrets –; these do not cease to corrupt your affairs; and they rejoice at the harm and the hateful things that befall you; the intensity of their hatred has appeared in their speech; \"and what their hearts conceal is greater still\" [3:118, translation of the meanings by Sadiq] – their enmity towards you is greater and bigger –. \"We have truly made the explanations clear to you, if you take heed\" [3:118, translation of the meanings by Sadiq] – the proofs and the arguments, so that you take admonition and beware; if you understand from Allah His admonitions, His command and His prohibition –.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:144",
+     "sura": 4,
+     "aya": 144,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ከምእምናን ሌላ ከሓዲዎችን ወዳጆች አድርጋችሁ አትያዙ",
+     "ar": "لَا تَتَّخِذُوا الْكَافِرِينَ أَوْلِيَاءَ مِن دُونِ الْمُؤْمِنِينَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:118",
+     "sura": 3,
+     "aya": 118,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ልቦቻቸውም የሚደብቁት ይበልጥ ትልቅ ነው",
+     "ar": "وَمَا تُخْفِي صُدُورُهُمْ أَكْبَرُ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:118",
+     "sura": 3,
+     "aya": 118,
+     "sourceKey": "amharic_sadiq",
+     "source": "the amharic_sadiq translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "ልብ የምታደርጉ እንደኾናችሁ ለእናንተ ማብራሪያዎችን በእርግጥ ገለጽን",
+     "ar": "قَدْ بَيَّنَّا لَكُمُ الْآيَاتِ ۖ إِن كُنتُمْ تَعْقِلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ]
 }
